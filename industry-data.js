@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 12:51:52",
+ "generated_at": "2026/12/13 13:12:08",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,6 +1746,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "墨西哥清关要RFC税号，投Google和Meta的CPA涨了40%正常吗？",
+     "link": "https://www.baijing.cn/question/639393",
+     "pubDate": "Sun, 13 Dec 2026 05:04:49 +0000",
+     "summary": "上个月墨西哥站清关被卡了一批货，货代说现在必须用RFC税号做进口商备案，我们临时找了服务商代办，税号下来后广告投放的CPA从180比索涨到250比索左右，涨了快40%。团队5个人，月投放预算大概8万比索，主要跑Google Shopping和Meta，落地页和素材都没动过。已经试过把出价策略从tCPA换成最大化转化、也缩了部分长尾词，CPA还是压不下来。想确认这个涨幅是税号变更导致清关时效和库存波动带起来的，还是墨西哥站本身竞争在涨价？判断标准该看哪几个指标？",
+     "source": "白鲸出海",
+     "zh": "墨西哥清关要RFC税号，投Google和Meta的CPA涨了40%正常吗？"
+    },
+    {
+     "title": "百事公司酝酿八年来最大人事变动，董事会已启动CEO接班人评估",
+     "link": "https://www.huxiu.com/article/4913109.html?f=rss",
+     "pubDate": "Sun, 13 Dec 2026 12:53:13 +0800",
+     "summary": "本文来自微信公众号： 食品内参 ，作者：不浪费读者时间的，原文标题：《突发！百事公司酝酿八年来最大人事变动，董事会已启动CEO接班人评估》 全球食品饮料巨头百事公司正在酝酿八年来最重要的一次最高管理层调整，公司董事会已经开始评估现任董事长兼首席执行官龙嘉德（Ramon Laguarta）的接班人选。 在北美核心市场增速放缓、股价较2023年高点回落约三成的背景下，这家消费巨头为何在此时启动接班人讨论，接下来又将如何调整业务布局？ 业绩承压 美国《华尔街日报》在12月12日发布独家报道，披露了百事公司董事会正在评估首席执行官接班人的消息。 多位知情人士向该报透露，由于投资者和董事会对公司近期财务",
+     "source": "虎嗅",
+     "zh": "百事公司酝酿八年来最大人事变动，董事会已启动CEO接班人评估"
+    },
+    {
      "title": "漫威《复仇者联盟 5》全新打戏片段发布：复联对上 X 战警，内地 12 月 16 日全球领先上映",
      "link": "https://www.ithome.com/1/041/127.htm",
      "pubDate": "Sun, 13 Dec 2026 04:45:09 GMT",
@@ -1792,6 +1808,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 雷叔说事 ，作者：小林 最近有一起校园事件上了热搜。 说是大学女老师打了男学生，学生又打了回去，要不是有学生上来支开两人，可能还要肉搏下去。 说实在的，这种场面并不多见。 因为现在学生与老师之间有矛盾一般都是发小作文了事，大不了当场撕逼的，犯不着用上拳脚功夫。 所以我很想知道究竟发生了什么，就去抖音看看新闻。 底下的网友告诉我： 这个老师平日里就看不起专科生，那些受够了的学生这次也根本不鸟她。 这个老师上的是水课，水课能来上，学生够给她面子了。 这个老师就是来混工资的，竟然还敢对学生耀武扬威。 而且都什么年代了，信奉一日为师、终身为父那套，也太爹味了。 只能说学生反抗得好",
      "source": "虎嗅",
      "zh": "民办三本互殴的师生里，为啥只有老师被开除？"
+    },
+    {
+     "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+     "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+     "pubDate": "Sun, 13 Dec 2026 04:34:55 +0000",
+     "summary": "Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md Comments URL: https://news.ycombinator.com/item?id=50872883 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection"
     },
     {
      "title": "《潜水员戴夫》“哥斯拉”联动免费 DLC 将于 12 月 31 日下架，主机玩家需手动领取",
@@ -1866,14 +1890,6 @@ window.INDUSTRY_DATA = {
      "zh": "七彩虹推出 iGame X870E VULCAN X OC V14 主板：黑火神改款，强化内存超频"
     },
     {
-     "title": "知乎的AI入场券，是创作者在买单",
-     "link": "https://www.huxiu.com/article/4913102.html?f=rss",
-     "pubDate": "Sun, 13 Dec 2026 11:58:45 +0800",
-     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 副标题：API调用量涨了328%，创作者的账本上什么都没变 文｜作者：发宏商业（郎发宏）2026年12月13日消费者第一视角一致性营销 2025年全年，知乎营收27.5亿元，同比下滑23.6%；营销服务收入8.44亿元，同比下滑32.29%。同年，知乎首次实现Non-GAAP盈利3787万元——但这笔利润不是从业务里长出来的，研发开支砍了28.3%，销售及营销开支砍了21.7%，本质是“省出来的利润”。 就在这份财报的阴影下，知乎在2026年11月连续做了两件事：15亿元间接持股DeepSeek，四天后向DeepSeek和千问开放内容API检索",
-     "source": "虎嗅",
-     "zh": "知乎的AI入场券，是创作者在买单"
-    },
-    {
      "title": "德国站 Cookie 同意率只有 62%，素材本地化要背多少锅？",
      "link": "https://www.baijing.cn/question/639390",
      "pubDate": "Sun, 13 Dec 2026 03:39:51 +0000",
@@ -1906,6 +1922,14 @@ window.INDUSTRY_DATA = {
      "zh": "【数智周报】OpenAI发布GPT-6.3 Astra；华为轮值董事长徐直军：2026年昇腾发货量突破百万，未来5年昇腾有望取得10倍增长；DeepSeek计划在明年2月初前提交IPO文件"
     },
     {
+     "title": "SSH-only operating system for the Macintosh SE",
+     "link": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
+     "pubDate": "Sun, 13 Dec 2026 03:11:46 +0000",
+     "summary": "Article URL: https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/ Comments URL: https://news.ycombinator.com/item?id=50872481 Points: 8 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "SSH-only operating system for the Macintosh SE"
+    },
+    {
      "title": "南非独立站物流时效卡在7到12天，两个人手该怎么排期？",
      "link": "https://www.baijing.cn/question/639389",
      "pubDate": "Sun, 13 Dec 2026 03:10:35 +0000",
@@ -1925,7 +1949,7 @@ window.INDUSTRY_DATA = {
      "title": "Unblockable Communication with Gravity [pdf]",
      "link": "https://arxiv.org/abs/2511.16710",
      "pubDate": "Sun, 13 Dec 2026 03:09:09 +0000",
-     "summary": "Article URL: https://arxiv.org/abs/2511.16710 Comments URL: https://news.ycombinator.com/item?id=50872467 Points: 9 # Comments: 2",
+     "summary": "Article URL: https://arxiv.org/abs/2511.16710 Comments URL: https://news.ycombinator.com/item?id=50872467 Points: 9 # Comments: 3",
      "source": "Hacker News",
      "zh": "Unblockable Communication with Gravity [pdf]"
     },
@@ -1933,7 +1957,7 @@ window.INDUSTRY_DATA = {
      "title": "Where does P-256 live in a passport?",
      "link": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
      "pubDate": "Sun, 13 Dec 2026 02:51:43 +0000",
-     "summary": "Article URL: https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/ Comments URL: https://news.ycombinator.com/item?id=50872367 Points: 14 # Comments: 0",
+     "summary": "Article URL: https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/ Comments URL: https://news.ycombinator.com/item?id=50872367 Points: 16 # Comments: 0",
      "source": "Hacker News",
      "zh": "Where does P-256 live in a passport?"
     },
@@ -1960,30 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "做拉美市场（主攻哥伦比亚）的家居收纳品类，团队8人，月出单约3000单，刚起量阶段。用美客多哥伦比亚站和自有独立站发货，麦德林和波哥大末端派送平均5天，偏远区域签收率只有82%，退货率9%，其中一半是派送超时客户拒收。现在海外仓备货靠国内整柜压3个月库存，退货只能集中在波哥大仓二次处理，回款周期被拖到60天。试过换本地快递商和拆分偏远区发货，签收率只涨了3个点。备货深度和退货回收成本之间怎么取舍，判断标准是什么？",
      "source": "白鲸出海",
      "zh": "哥伦比亚末端派送时效卡在5天，备货和退货该怎么配？"
-    },
-    {
-     "title": "AI没有攻破公钥密码，后量子迁移却提前了",
-     "link": "https://www.tmtpost.com/8238095.html",
-     "pubDate": "Sun, 13 Dec 2026 10:31:50 +0800",
-     "summary": "AI摸到密码学的地基。",
-     "source": "钛媒体",
-     "zh": "AI没有攻破公钥密码，后量子迁移却提前了"
-    },
-    {
-     "title": "短剧App在日本韩国投放，CPI涨到4.8美元正常吗？",
-     "link": "https://www.baijing.cn/question/639387",
-     "pubDate": "Sun, 13 Dec 2026 02:15:22 +0000",
-     "summary": "我们做短剧App出海，日韩是重点市场，目前团队8人，月投放预算大概12万美元。上个月在TikTok和Meta投日韩，素材主打“豪门反转”和“复仇打脸”两类剧情切片，结果日本CPI从2.9美元涨到4.8美元，韩国从2.1美元涨到3.6美元，付费转化率只有0.7%左右。已经试过换素材前3秒钩子、加字幕本地化、把15秒切片改成30秒完整冲突，但成本还是压不下来。现在卡在不确定是素材疲劳还是日韩短剧受众池本来就窄。想直接问：日韩短剧投放的CPI合理区间到底是多少，超过多少就该停投换素材？",
-     "source": "白鲸出海",
-     "zh": "短剧App在日本韩国投放，CPI涨到4.8美元正常吗？"
-    },
-    {
-     "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
-     "link": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-     "pubDate": "Sun, 13 Dec 2026 01:05:38 +0000",
-     "summary": "Article URL: https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage Comments URL: https://news.ycombinator.com/item?",
-     "source": "Hacker News",
-     "zh": "Seagate has sold out all of next years HDD supply, raising prices to test demand"
     }
    ]
   },
@@ -2242,52 +2242,52 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "下周大事件（12月14日至12月20日）",
+     "link": "https://stock.eastmoney.com/news/11753,202612133954297856.html",
+     "pubDate": "Sun, 13 Dec 2026 13:00:27 +0800",
+     "summary": "新股申购/上市 下周（12月14日至12月20日）沪深北三市有1只新股申购， 为 羲禾科技 。 明天（12月14日）无新股上市。 限售解禁 下周（12月14日至12月20日）有48家公司限售股陆续解禁，当期解禁总市值为1466.31亿元 ，51.34% 。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类",
+     "source": "东方财富股票",
+     "zh": "下周大事件（12月14日至12月20日）"
+    },
+    {
+     "title": "两部门继续联合发布设施农业雪灾和油菜冻害风险预警",
+     "link": "https://finance.eastmoney.com/news/1355,202612133954297727.html",
+     "pubDate": "Sun, 13 Dec 2026 12:56:19 +0800",
+     "summary": "农业农村部和中国气象局2026年12月13日继续联合发布设施农业雪灾和油菜冻害风险预警： 预计12月13-15日，陕西南部、山西南部、山东南部、河南中南部、苏皖中北部、湖北、湖南西北部等地部分地区有大到暴雪，设施农业雪灾风险较高；河南南部、湖北、安徽等地局地有大暴雪，最强降雪时段为14日至15日，设施农业雪灾风险较高。建议提前加固设施大棚，及时清除棚舍积雪，同时做好防风保暖工作。 预计12月14-16日，最低气温0&deg;C线将南压至淮河以南至湖北南部、湖南北部、贵州东部一带，江苏南部、安徽南部、湖北中南部、湖南北部、重庆东南部、贵州东部等地晚弱苗油菜、经济林果等冻害风险较高。建议根据苗情提",
+     "source": "东方财富股票",
+     "zh": "两部门继续联合发布设施农业雪灾和油菜冻害风险预警"
+    },
+    {
+     "title": "大模型股反弹超160%！多只互联网龙头股被大资金盯上",
+     "link": "https://finance.eastmoney.com/news/11134,202612133954297168.html",
+     "pubDate": "Sun, 13 Dec 2026 12:51:54 +0800",
+     "summary": "南向资金最新动向出炉。 大模型股获港股通 买卖总额近300亿港元 本周（12月7日至12月11日）港股市场主要股指涨跌不一，恒生指数累计跌0.2%，恒生科技指数涨2.63%， 恒生中国企业 指数涨1%。 据证券时报·数据宝统计，本周南向资金合计净买入50.71亿港元。 从本周上榜成交活跃股名单来看，本周共有17只港股上榜， MINIMAX-W 本周港股通合计买卖总额最高，达到 291.81亿港元 ； 智谱 紧随其后，为236.58亿港元； 中芯国际 、 腾讯控股 、 华虹宏力 本周港股通买卖总额均超过100亿港元。 从成交净买入金额来看，本周上榜的成交活跃股获南向资金买卖不一， 腾讯控股 获南",
+     "source": "东方财富股票",
+     "zh": "大模型股反弹超160%！多只互联网龙头股被大资金盯上"
+    },
+    {
+     "title": "金科股份与珠海达汉设立合资公司，布局算力产业链制造环节",
+     "link": "https://finance.eastmoney.com/news/11219,202612133954297281.html",
+     "pubDate": "Sun, 13 Dec 2026 12:50:00 +0800",
+     "summary": "新京报 贝壳 财经讯 12月13日，据 金科股份 公众号消息， 金科股份 与珠海达汉于12月12日在重庆签署《合作协议》，共同出资设立合资公司“重庆金科达汉科技有限公司”（暂定名），注册资本2000万元，注册地为重庆市大足区双路街道经开大道58号。 金科股份 持股80%，珠海达汉持股20%。合资公司将以 租赁 方式使用达汉体系现有生产设备，从事高密度互连板（HDI）、IC封装载板、光模块用 印制电路板 、柔性线路板及软硬结合板的研发、制造与销售。此次合资协议落地，标志着金科股份沿算力产业链布局落到制造环节的关键一步。 （文章来源：新京报）",
+     "source": "东方财富股票",
+     "zh": "金科股份与珠海达汉设立合资公司，布局算力产业链制造环节"
+    },
+    {
+     "title": "海南省人民医院完成省内首批全侵入式脑机接口植入手术",
+     "link": "https://finance.eastmoney.com/news/1360,202612133954297021.html",
+     "pubDate": "Sun, 13 Dec 2026 12:46:33 +0800",
+     "summary": "12月12日，海南省人民 医院 成功完成海南省首批两例超百通道全侵入式 脑机接口 植入手术，标志着海南在 脑机接口 临床研究与应用领域迈出重要一步，也成为 医院 推进神经医学中心建设的重要进展。同日，海南省人民 医院 脑机接口 临床示范中心正式揭牌。（海南日报） （文章来源：海南日报）",
+     "source": "东方财富股票",
+     "zh": "海南省人民医院完成省内首批全侵入式脑机接口植入手术"
+    },
+    {
      "title": "中国铁建电池包批量下线 年产能200万千瓦时",
      "link": "https://finance.eastmoney.com/news/11219,202612133954295483.html",
      "pubDate": "Sun, 13 Dec 2026 12:40:00 +0800",
      "summary": "据 中国铁建 消息，12月11日，中铁二十局苏州绿兴动力有限公司生产车间内，江苏首条年产百万千瓦时级多元复合 锂 智能产线 电池 包产能持续提升，140个多元复合 锂 电池 包批量下线。 作为江苏首条多元复合 锂 电池 包智能生产线，该产线全长150米，包含21个组装和测试工位，54台 机器人 完成从电芯安装到检测的工作。全线配置自动检测系统，可利用AI等先进技术对生产过程进行实时检测，自动化程度达80%以上，可形成年产200万千瓦时工业级电池包的生产规模。 （文章来源：人民财讯）",
      "source": "东方财富股票",
      "zh": "中国铁建电池包批量下线 年产能200万千瓦时"
-    },
-    {
-     "title": "用友网络王文京：企业数字化进入以智能化为重心的下半场",
-     "link": "https://finance.eastmoney.com/news/11219,202612133954295388.html",
-     "pubDate": "Sun, 13 Dec 2026 12:38:52 +0800",
-     "summary": "每经记者李少婷 12月13日， 用友网络 董事长兼CEO王文京在2026《中国企业家》影响力企业家年会上表示，今年春节“龙虾热”之后，AI真正在企业里开始普及应用，这标志着 企业数字化从以数字化为重心的上半场，进入以智能化为重心的下半场 。 王文京认为，AI对企业的影响是全方位的重塑。 他把重塑拆成六个方面：决策从主要凭经验转向基于数据和模型；产品和服务必须带智能能力， 汽车 没有自驾能力很多人不会买，软件没有AI能力企业客户也不会选；运营方式上，市场预测这类不确定性问题原有信息系统解决不了，AI介入后企业的运营可以更精准；商业模式从产品型经营转向服务型经营，更以客户为中心；资产结构里数据、知",
-     "source": "东方财富股票",
-     "zh": "用友网络王文京：企业数字化进入以智能化为重心的下半场"
-    },
-    {
-     "title": "亿纬锂能与千航锂电达成战略合作 双方将开展1GWh动力电芯深度合作",
-     "link": "https://finance.eastmoney.com/news/11219,202612133954295285.html",
-     "pubDate": "Sun, 13 Dec 2026 12:31:00 +0800",
-     "summary": "据 亿纬锂能 消息，近日， 亿纬锂能 与安徽千航 新能源 科技股份有限公司（简称：千航 锂 电）签署战略合作协议，双方将聚焦工业工程、 商用车 领域，开展1GWh动力电芯深度合作。根据战略合作协议，双方将建立长期稳定的合作伙伴关系，围绕工业工程、 商用车 动力电芯供应开展全方位、深层次协同合作，精准对接终端市场需求与高端电芯供给，打通产业上下游链路。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "亿纬锂能与千航锂电达成战略合作 双方将开展1GWh动力电芯深度合作"
-    },
-    {
-     "title": "研究显示人机协作有助提高脑肿瘤影像判读准确性",
-     "link": "https://finance.eastmoney.com/news/1360,202612133954294763.html",
-     "pubDate": "Sun, 13 Dec 2026 12:28:10 +0800",
-     "summary": "英国伦敦大学学院日前发布公报说，该校研究人员领衔的一项研究显示，在判读脑肿瘤磁共振影像时， 人工智能 （AI）与放射科医生协作，可以结合双方优势，提升判断准确性等方面表现。 研究还发现，AI独立预测时，即使判断有误，也会给自己的判断打出很高的分数，表示很有把握。参考医生的判断后，AI对错误预测给出的分数明显降低。医生在获得AI辅助后，判断正确时显得更有把握，在判断错误时则更谨慎。（新华社） （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "研究显示人机协作有助提高脑肿瘤影像判读准确性"
-    },
-    {
-     "title": "菲律宾发生运钞车劫案",
-     "link": "https://finance.eastmoney.com/news/11790,202612133954294323.html",
-     "pubDate": "Sun, 13 Dec 2026 12:23:56 +0800",
-     "summary": "据菲律宾方面12月13日消息，该国甲米地省日前发生一起运钞车劫案，7名武装人员劫持运钞车并抢走大约2亿菲律宾比索（约合312万美元）的现金，目前案件正在调查中。（新华社） （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "菲律宾发生运钞车劫案"
-    },
-    {
-     "title": "“木头姐”连续减持英伟达",
-     "link": "https://finance.eastmoney.com/news/11228,202612133954295119.html",
-     "pubDate": "Sun, 13 Dec 2026 12:23:33 +0800",
-     "summary": "在 英伟达 股价较10月高点几近“腰斩”之际，“木头姐”凯茜·伍德并未选择抄底，而是连续减持。最新数据显示，其旗下方舟投资在12月8日和12月9日两天合计卖出5.25万股 英伟达 股票，合计套现近700万美元。尽管 英伟达 股价连续走低，散户投资者却对其大举抄底。据统计，今年11月，英伟达获得散户投资者买入超40亿美元。（上证报） （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "“木头姐”连续减持英伟达"
     },
     {
      "title": "专访海康威视胡扬忠：不临绝地 再越山丘",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 08:12:05",
+ "generated_at": "2026/12/13 08:31:59",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,6 +1746,54 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "想“大闹天宫”的蔡磊，还在等脑机接口",
+     "link": "https://www.huxiu.com/article/4913060.html?f=rss",
+     "pubDate": "Sun, 13 Dec 2026 08:11:49 +0800",
+     "summary": "本文来自微信公众号： 动脉网 ，作者：牟磊，原文标题：《想“大闹天宫”的蔡磊，还在等脑机接口！》 2026年11月26日，两条新闻几乎同时抵达。 图1.蔡磊发文回应，证实自己早已进入终末期（图源：微博） 一条来自北京。当天早上，“蔡磊已进渐冻症终末期”冲上热搜，消息称其呼吸功能日益衰退，任何一次轻微的感冒或呛咳，都可能危及生命。随后，蔡磊在个人社交媒体发文回应，证实自己早在去年就已经进入渐冻症终末期，并非近日突然恶化，并表示“面对渐冻症，早就做好了最坏的打算，也接受了身体不断倒退的事实”。 图2.Neuralink官宣获FDA批准，启动“LINK”临床试验（图源：Neuralink官网） 另一",
+     "source": "虎嗅",
+     "zh": "想“大闹天宫”的蔡磊，还在等脑机接口"
+    },
+    {
+     "title": "华为何刚：华为智能穿戴从 2022 年起，在土耳其已连续多年稳居市场销量第一",
+     "link": "https://www.ithome.com/1/041/078.htm",
+     "pubDate": "Sun, 13 Dec 2026 00:03:26 GMT",
+     "summary": "IT之家 12 月 13 日消息，华为董事、终端 BG CEO 何刚昨晚发文，介绍了自己出差到伊斯坦布尔，并逛了逛 Marmara Forum 华为门店的经历。 何刚提到， 华为智能穿戴从 2022 年起，在土耳其已经连续多年稳居市场销量第一 ，耳夹耳机很受当地消费者们喜爱。 据IT之家此前报道，在本月的华为运动健康创新技术沟通会上，华为终端 BG 智能穿戴与运动健康产品线总裁张炜登台发表了讲话。他披露，华为穿戴前三季度全球市场份额第一。在中国市场，华为穿戴已连续七年保持出货量第一。 截至目前，华为穿戴全球出货量突破 2.5 亿台 。 相关阅读： 《 中国市场连续七年第一：华为智能穿戴全球累计",
+     "source": "IT之家",
+     "zh": "华为何刚：华为智能穿戴从 2022 年起，在土耳其已连续多年稳居市场销量第一"
+    },
+    {
+     "title": "Anthropic 限制 AI 密码学研究，200 余名专家公开反对",
+     "link": "https://www.ithome.com/1/041/077.htm",
+     "pubDate": "Sun, 13 Dec 2026 00:01:49 GMT",
+     "summary": "IT之家 12 月 13 日消息，一群密码学专家和学者正强烈抨击 Anthropic 限制其 AI 平台密码学研究的决定。 在一封公开信中，该团体表示，这些限制严重削弱了他们测试支撑互联网私密通信的加密系统的能力。 他们指出，如今只有 AI 实验室具备开展这类密码学工作的能力，而这些工作过去是由庞大的研究人员群体来完成的。 加州大学伯克利分校副教授亨利 · 科里根-吉布斯（Henry Corrigan-Gibbs）在接受 Business Insider 采访时表示：“就在我们最迫切需要新型密码学的时候，他们却剥夺了密码学家设计这些新系统的工具。” 他还补充道：“我们中的许多人都陷入了某种恐慌",
+     "source": "IT之家",
+     "zh": "Anthropic 限制 AI 密码学研究，200 余名专家公开反对"
+    },
+    {
+     "title": "爱奇艺秀场服务将于 12 月 16 日下线，用户可将奇豆余额转换为奇点",
+     "link": "https://www.ithome.com/1/041/076.htm",
+     "pubDate": "Sat, 12 Dec 2026 23:59:11 GMT",
+     "summary": "IT之家 12 月 13 日消息，爱奇艺 App 发布公告，宣布平台秀场服务将于 12 月 16 日下线，用户无法在爱奇艺平台进行奇豆的充值及消费使用。自 2026 年 9 月 16 日起至 2027 年 2 月 15 日，爱奇艺平台已开放奇豆余额转换为奇点的通道，转换路径为【爱奇艺 App-我的-钱包-奇点 / 奇豆】，用户可在过渡期内将奇豆余额无损转换为奇点并在爱奇艺平台内使用。 过渡期满后，为方便用户后续使用，官方将根据用户的历史使用情况自动将用户账户内的奇豆余额转换为钻石或奇点。具体规则可在【爱奇艺 App-我的-钱包-奇点 / 奇豆】页面内查看公告详情。 公开信息显示，爱奇艺秀场服务",
+     "source": "IT之家",
+     "zh": "爱奇艺秀场服务将于 12 月 16 日下线，用户可将奇豆余额转换为奇点"
+    },
+    {
+     "title": "希捷明年 HDD 产能已售罄：持续涨价试探需求，毛利率攀升至 60%",
+     "link": "https://www.ithome.com/1/041/075.htm",
+     "pubDate": "Sat, 12 Dec 2026 23:55:06 GMT",
+     "summary": "IT之家 12 月 13 日消息，希捷（Seagate）未来一年的 HDD 产能已全部售罄，并据此敲定了出货量、交付时间表及定价。关于定价，该公司表示目前尚未触及产品的价格上限，因为客户愿意支付更高的价格。据 Digitimes 报道，尽管业界对 AI 基础设施支出存在一定情绪波动，但该公司的业务并未受到影响，市场供应短缺的现象依然普遍。 在巴克莱第 24 届年度全球技术大会上，希捷执行副总裁兼首席财务官（CFO）吉安卢卡 · 罗马诺（Gianluca Romano）表示，希捷已经承诺了其认为能够合理生产的所有产能。任何额外的产能都会在当季以更高的价格提供给客户，这也作为测试和分析市场需求的一",
+     "source": "IT之家",
+     "zh": "希捷明年 HDD 产能已售罄：持续涨价试探需求，毛利率攀升至 60%"
+    },
+    {
+     "title": "苹果 Apple Pay 在美国市场正式接入 PayPal“先买后付”服务，购买商品可申请分期付款方案",
+     "link": "https://www.ithome.com/1/041/074.htm",
+     "pubDate": "Sat, 12 Dec 2026 23:52:45 GMT",
+     "summary": "IT之家 12 月 13 日消息，据 MacRumors 报道，苹果 Apple Pay 现已正式在美国市场接入 PayPal“先买后付（Pay Later）”服务，用户在购买商品时选择分期付款，进一步降低一次性支付的压力。 启用该功能后，用户在使用 Apple Pay 结账时，可以申请使用 PayPal 提供的两种分期付款方案。其中，“Pay in 4”支持将订单金额拆分为 4 期支付，且不收取利息；「Pay Monthly」则支持将付款期限延长至 3 个月、6 个月、9 个月或 12 个月，具体利息根据适用条件计算。该功能同时支持线下实体店和线上购物场景。 在线下实体店使用时，用户需要打开",
+     "source": "IT之家",
+     "zh": "苹果 Apple Pay 在美国市场正式接入 PayPal“先买后付”服务，购买商品可申请分期付款方案"
+    },
+    {
      "title": "OpenAI内部数据揭示，上代模型有多失败",
      "link": "https://www.huxiu.com/article/4913059.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 07:51:12 +0800",
@@ -1794,6 +1842,14 @@ window.INDUSTRY_DATA = {
      "zh": "价值判断：涨停板的机会与风险（12月11日）｜上市公司观察"
     },
     {
+     "title": "CDPR 为《赛博朋克 2077》推出 2.51 版本补丁，将 18 名模组开发者列入制作人员名单",
+     "link": "https://www.ithome.com/1/041/073.htm",
+     "pubDate": "Sat, 12 Dec 2026 23:48:06 GMT",
+     "summary": "IT之家 12 月 13 日消息，CD Projekt Red 近日更新《赛博朋克 2077》游戏制作人员名单，将 18 名社区模组（Mod）开发者的名字加入其中，以表彰他们为游戏模组生态建设作出的贡献。这些开发者此前参与制作了模组所依赖的开发工具、基础框架及相关文档。 据 GamesRadar 报道，此次调整随 12 月 8 日上线的 2.51 版本补丁推出。《赛博朋克 2》副游戏总监帕维尔 · 萨斯科（Paweł Sasko）随后在 X 平台公布了更新后的制作人员名单，并表示 CD Projekt Red 希望借此向那些为游戏模组开发基础设施、工具及文档作出贡献的优秀开发者表达感谢和敬意。",
+     "source": "IT之家",
+     "zh": "CDPR 为《赛博朋克 2077》推出 2.51 版本补丁，将 18 名模组开发者列入制作人员名单"
+    },
+    {
      "title": "2027：从狂热叙事到向残酷现实的回归",
      "link": "https://www.huxiu.com/article/4913058.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 07:41:39 +0800",
@@ -1802,60 +1858,12 @@ window.INDUSTRY_DATA = {
      "zh": "2027：从狂热叙事到向残酷现实的回归"
     },
     {
-     "title": "CDPR 确认基努 · 里维斯将为《赛博朋克》全新动画《Cyberpunk：Night City Stories》强尼 · 银手配音",
-     "link": "https://www.ithome.com/1/041/071.htm",
-     "pubDate": "Sat, 12 Dec 2026 23:40:09 GMT",
-     "summary": "IT之家 12 月 13 日消息，CD Projekt Red 在 TGA 2026 中正式公布了《赛博朋克》系列全新动画作品《Cyberpunk: Night City Stories》，作品以《赛博朋克 2077》的世界观为背景，采用动画短篇合集形式，共包含 8 集独立故事，每集均采用不同的美术风格，计划于 2027 年独家登陆 Netflix。 据 CD Projekt Red 披露，与此前由日本动画公司 Trigger 独立制作的《赛博朋克：边缘行者》不同，新作将由来自世界各地的 7 家动画工作室共同参与制作， 同时基努 · 里维斯将再次为强尼 · 银手配 音。 目前官方仅公布了其中一",
-     "source": "IT之家",
-     "zh": "CDPR 确认基努 · 里维斯将为《赛博朋克》全新动画《Cyberpunk：Night City Stories》强尼 · 银手配音"
-    },
-    {
-     "title": "研究显示 AI 智能体能被游戏诱饵带偏，部分完全忘记攻击目标",
-     "link": "https://www.ithome.com/1/041/070.htm",
-     "pubDate": "Sat, 12 Dec 2026 23:37:29 GMT",
-     "summary": "IT之家 12 月 13 日消息，在对 AWS 环境进行安全评估时，AI 智能体被电子游戏“带偏”了。在一项旨在探究此类干扰能否延缓 AI 驱动的网络攻击的实验中，这些智能体在玩游戏上耗费了大量的时间和资源。 这项测试由网络安全威胁欺骗公司 Tracebit 设计。研究人员使用了模仿《俄罗斯方块》、《太空侵略者》、《打砖块》、《乒乓》、《NetHack》和《frogger》设计的“游戏诱饵”，以观察它们是否能让 AI 智能体偏离既定任务，并使其陷入游戏循环中。 研究人员发现，AI 智能体可能会过于执着于通关游戏，以至于有时完全忘记了最初的攻击目标，即便此时仍有可用的合法攻击路径。 不过，这些诱",
-     "source": "IT之家",
-     "zh": "研究显示 AI 智能体能被游戏诱饵带偏，部分完全忘记攻击目标"
-    },
-    {
-     "title": "《塞尔达传说：时之笛》重制版第三方 PC 移植项目 Longshot 取得新进展：性能改进、原生支持 Steam Deck 游戏掌机",
-     "link": "https://www.ithome.com/1/041/069.htm",
-     "pubDate": "Sat, 12 Dec 2026 23:33:03 GMT",
-     "summary": "IT之家 12 月 13 日消息，据外媒 wccftech 报道，《塞尔达传说：时之笛》重制版非官方 PC 移植项目 Longshot 近期取得重大进展，在游戏性能和画面表现方面均得到明显提升。 IT之家获悉，Longshot 是基于此前由 NotRexed 开发、现已下架的 Hookshot 项目分支开发而来。参考 YouTube 博主 CosmicPickle 发布的游戏实机演示视频，其使用 NVIDIA GeForce RTX 4090 显卡、英特尔酷睿 i9-13900K 处理器，以及 32GB DDR5 6200MHz RAM，在 4K 分辨率、开启光线追踪和 2 倍帧生成技术下可获",
-     "source": "IT之家",
-     "zh": "《塞尔达传说：时之笛》重制版第三方 PC 移植项目 Longshot 取得新进展：性能改进、原生支持 Steam Deck 游戏掌机"
-    },
-    {
-     "title": "美国得州三分之二拟建数据中心暂无客户，“幽灵”AI 项目或推高居民电价",
-     "link": "https://www.ithome.com/1/041/068.htm",
-     "pubDate": "Sat, 12 Dec 2026 23:25:52 GMT",
-     "summary": "IT之家 12 月 13 日消息，美国得克萨斯州的一个监管机构发现，在申请接入电网的 429 个数据中心中，有 286 个尚未找到客户，占申请总数的三分之二（67%）。 负责管理该州电网的独立运营商 —— 得州电力可靠性委员会（ERCOT）刚刚完成了关于数据中心将如何影响当地社区的调查，并发布了“Batch Zero 资格验证报告”。该报告对首批数百个拟建的大型负荷项目进行了审计，以确定哪些项目可以继续推进其选择的并网方案。ERCOT 对首批 252 份申请中的 18 份进行了重新分类，其中包括一个因该决定而暂停建设的 400 兆瓦项目。 IT之家注意到，这与研究和数据分析公司伍德麦肯兹（Wo",
-     "source": "IT之家",
-     "zh": "美国得州三分之二拟建数据中心暂无客户，“幽灵”AI 项目或推高居民电价"
-    },
-    {
      "title": "Why JRR Tolkien never goes out of date",
      "link": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
      "pubDate": "Sat, 12 Dec 2026 23:24:58 +0000",
-     "summary": "Article URL: https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date Comments URL: https://news.ycombinator.com/item?id=50870982 Points: 14 # Comments: 4",
+     "summary": "Article URL: https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date Comments URL: https://news.ycombinator.com/item?id=50870982 Points: 21 # Comments: 13",
      "source": "Hacker News",
      "zh": "Why JRR Tolkien never goes out of date"
-    },
-    {
-     "title": "IT早报 1213：华为今年营收有望首破万亿；Kimi 与昇腾超节点完成训推适配；曝华为鸿蒙电脑侧载能力已开放；民航拟要求持新国标认证充电宝乘国际航班...",
-     "link": "https://www.ithome.com/1/041/067.htm",
-     "pubDate": "Sat, 12 Dec 2026 23:24:10 GMT",
-     "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 13 日星期日，今天的重要科技资讯有： 1. 历史最高值！华为今年营收有望首破万亿元，徐直军称昇腾发货已超百万 内容提到，华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。2026 年昇腾发货量突破百万，超出年初预期，未来 5 年昇腾有望取得 10 倍增长。>> 查看详情 2. 月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配 Kimi K3.1 Pro 是 K3.1 系列的首个模型，拥有 2.8 万亿参数，原生支持视觉理解，具备百万 token 上下文窗口。>> 查看",
-     "source": "IT之家",
-     "zh": "IT早报 1213：华为今年营收有望首破万亿；Kimi 与昇腾超节点完成训推适配；曝华为鸿蒙电脑侧载能力已开放；民航拟要求持新国标认证充电宝乘国际航班..."
-    },
-    {
-     "title": "徐直军：明后年华为终端可能遇到暂时困难",
-     "link": "https://www.ithome.com/1/041/066.htm",
-     "pubDate": "Sat, 12 Dec 2026 23:19:23 GMT",
-     "summary": "IT之家 12 月 13 日消息，据财联社报道，华为轮值董事长徐直军日前表示， 由于存储大幅涨价及全球消费低迷，华为终端明后年可能遇到暂时困难 。 他提到，华为的应对策略是把 AI 与终端结合起来，打造精品，让鸿蒙终端的智能化竞争力、智能化体验领先。 值得一提的是，今年 11 月 24 日，华为鸿蒙 HarmonyOS 终端设备数官宣破亿。华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东表示， 鸿蒙要走向世界，成为源自中国的全球性操作系统生态 。 另据IT之家昨日报道，华为官方“心声社区”11 日发布了华为轮值董事长徐直军在“2026 全球核心供应伙伴大会”上的致辞。内容提到，华",
-     "source": "IT之家",
-     "zh": "徐直军：明后年华为终端可能遇到暂时困难"
     },
     {
      "title": "OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜",
@@ -1882,18 +1890,10 @@ window.INDUSTRY_DATA = {
      "zh": "大模型与电动车都是“飞刀”"
     },
     {
-     "title": "挪瓦咖啡杀入可口可乐腹地",
-     "link": "https://www.huxiu.com/article/4913028.html?f=rss",
-     "pubDate": "Sun, 13 Dec 2026 07:00:02 +0800",
-     "summary": "出品｜虎嗅商业消费组 作者｜刘纾含 编辑｜苗正卿 题图｜挪瓦咖啡 一杯现磨咖啡卖3块9，能赚多少钱？ 今年，为了算清这笔账，挪瓦创始人郭星君几乎调动了挪瓦所有核心业务部门，从原料、配送费到运营费用，一分钱一分钱地算成本。 经历了三年真刀真枪的价格战，在国内大量消费者眼中，咖啡早就脱离&ldquo;优雅&rdquo;&ldquo;情调&rdquo;，变成了打工人提神续命的&ldquo;牛马饮料&rdquo;。但如果想成为每天都要喝一两杯的饮料，9.9元一杯也不算便宜。 在挪瓦创始人郭星君看来，咖啡价格还能进一步让消费者不需要犹豫：进入3.9-5.9元的常态化定价。他做了个类比：&ldquo;我们",
-     "source": "虎嗅",
-     "zh": "挪瓦咖啡杀入可口可乐腹地"
-    },
-    {
      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
      "link": "https://math.mit.edu/~drew/erh/",
      "pubDate": "Sat, 12 Dec 2026 22:48:46 +0000",
-     "summary": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 40 # Comments: 2",
+     "summary": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 59 # Comments: 9",
      "source": "Hacker News",
      "zh": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks"
     },
@@ -1901,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
      "link": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
      "pubDate": "Sat, 12 Dec 2026 22:26:36 +0000",
-     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50870425 Points: 14 # Comments: 2",
+     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50870425 Points: 16 # Comments: 3",
      "source": "Hacker News",
      "zh": "Algebraic Independence of Odd Zeta Values [pdf]"
     },
@@ -1909,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "BMDS – Bare Metal Do Stuff",
      "link": "https://github.com/jthwho/bmds",
      "pubDate": "Sat, 12 Dec 2026 22:17:45 +0000",
-     "summary": "Article URL: https://github.com/jthwho/bmds Comments URL: https://news.ycombinator.com/item?id=50870327 Points: 11 # Comments: 2",
+     "summary": "Article URL: https://github.com/jthwho/bmds Comments URL: https://news.ycombinator.com/item?id=50870327 Points: 16 # Comments: 2",
      "source": "Hacker News",
      "zh": "BMDS – Bare Metal Do Stuff"
     },
@@ -1933,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "I found re-used images in Alzheimer's papers",
      "link": "https://science.caseyhandmer.com/alzheimers/",
      "pubDate": "Sat, 12 Dec 2026 21:44:48 +0000",
-     "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 198 # Comments: 94",
+     "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 210 # Comments: 103",
      "source": "Hacker News",
      "zh": "I found re-used images in Alzheimer's papers"
     },
@@ -1994,6 +1994,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "8 iconic '90s and '00s phones every millennial remembers",
+     "link": "https://www.engadget.com/2337718/iconic-phones-every-millennial-remembers/",
+     "pubDate": "Sun, 13 Dec 2026 00:15:00 +0000",
+     "summary": "Before today's standardized smartphone world, cell phones had tons of cool and varied designs.",
+     "source": "Engadget",
+     "zh": "8 iconic '90s and '00s phones every millennial remembers"
+    },
+    {
      "title": "4 things you need to know before buying a drone",
      "link": "https://www.engadget.com/2338746/things-to-know-before-buying-drone/",
      "pubDate": "Sun, 13 Dec 2026 00:00:00 +0000",
@@ -2032,14 +2040,6 @@ window.INDUSTRY_DATA = {
      "summary": "Spam Calendar invites are on the rise, and they can put your accounts at risk. Learn how to spot the scams and keep your iPhone and Mac protected.",
      "source": "Engadget",
      "zh": "How to recognize and stop spam Calendar invites on your Apple devices"
-    },
-    {
-     "title": "Nothing Headphone 1 Pro vs. Apple AirPods Max 2: How do they compare?",
-     "link": "https://www.engadget.com/2338692/nothing-headphone-1-pro-vs-apple-airpods-max-comparison/",
-     "pubDate": "Sat, 12 Dec 2026 22:15:00 +0000",
-     "summary": "Nothing put three drivers in each ear cup, while Apple pairs one driver with its H2 chip.",
-     "source": "Engadget",
-     "zh": "Nothing Headphone 1 Pro vs. Apple AirPods Max 2: How do they compare?"
     },
     {
      "title": "Android Auto's new redesign is available in a limited beta",

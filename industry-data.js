@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 23:07:03",
+ "generated_at": "2026/12/13 23:12:05",
  "recent_days": 7,
  "industries": [
   {
@@ -2250,6 +2250,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "伊朗外长阿拉格齐：伊朗准备扩大与利比亚在政治、经济和安全领域的联系",
+     "link": "https://finance.eastmoney.com/news/1351,202612133954381981.html",
+     "pubDate": "Sun, 13 Dec 2026 23:05:03 +0800",
+     "summary": "伊朗外长阿拉格齐：伊朗准备扩大与利比亚在政治、经济和安全领域的联系。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "伊朗外长阿拉格齐：伊朗准备扩大与利比亚在政治、经济和安全领域的联系"
+    },
+    {
+     "title": "俄罗斯国防部：袭击了位于敖德萨的一个物流中心和彼得罗夫斯克地区的火车站",
+     "link": "https://finance.eastmoney.com/news/1351,202612133954381879.html",
+     "pubDate": "Sun, 13 Dec 2026 23:01:26 +0800",
+     "summary": "俄罗斯国防部：我们袭击了位于敖德萨地区的一个 物流 中心和位于第聂伯罗彼得罗夫斯克地区的一个火车站。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "俄罗斯国防部：袭击了位于敖德萨的一个物流中心和彼得罗夫斯克地区的火车站"
+    },
+    {
      "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
      "link": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
      "pubDate": "Sun, 13 Dec 2026 15:00:00 GMT",
@@ -2266,6 +2282,22 @@ window.INDUSTRY_DATA = {
      "zh": "Icahn Enterprises faces mounting financial pressure as $1.4B debt payment looms"
     },
     {
+     "title": "创业板公司积极响应中央经济工作会议部署安排：把信心转化为研发和订单",
+     "link": "https://finance.eastmoney.com/news/11215,202612133954381492.html",
+     "pubDate": "Sun, 13 Dec 2026 22:56:00 +0800",
+     "summary": "证券时报记者吴少龙 近日，中央经济工作会议召开。会议围绕“ 因地制宜发展新质生产力、加快建设现代化产业体系 ”“ 推动科技创新和产业创新深度融合 ”等作出一系列部署。会后， 汇川技术 、 长盈精密 、 鼎龙股份 、 华大九天 、 长华化学 等创业板公司先后发声。 汇川技术 相关负责人表示，这次会议为制造业高质量发展进一步指明了方向，也让工业科技企业深受鼓舞、倍增信心。该名负责人称， 新质生产力已经成为制造业实实在在的转型升级主战场 。 汇川技术 所处的工业自动化领域，正是连接传统产业改造与新兴产业培育的枢纽——变频器、伺服系统、PLC等自动化核心部件，既是传统制造提质增效的“倍增器”，也是智能",
+     "source": "东方财富股票",
+     "zh": "创业板公司积极响应中央经济工作会议部署安排：把信心转化为研发和订单"
+    },
+    {
+     "title": "人工智能热潮推动多国电脑价格创纪录上涨",
+     "link": "https://finance.eastmoney.com/news/1351,202612133954379291.html",
+     "pubDate": "Sun, 13 Dec 2026 22:54:32 +0800",
+     "summary": "英国《金融时报》分析的数据显示，截至11月，美国电脑价格同比上涨10.5％；截至10月，欧元区电脑价格同比上涨超过13％，加拿大上涨10.8％，英国上涨近8％。尽管各个国家和地区统计机构对“电脑”的界定不尽相同，但相关涨幅均创各自现行统计序列启动约十年来的新高，并达到当地整体通胀率的两倍以上。 摩根大通 经济学家阿比尔·莱因哈特表示， 存储芯片 价格上涨预计将为美国核心通胀贡献20至40个基点，其中约一半影响已经显现。莱因哈特认为， 人工智能 投资浪潮虽不是美国通胀前景面临的“最主要风险”，但正通过科技产品涨价及其对家庭财富的影响推升通胀。此外，涨价压力还出现向电脑以外领域扩散的迹象。野村证券",
+     "source": "东方财富股票",
+     "zh": "人工智能热潮推动多国电脑价格创纪录上涨"
+    },
+    {
      "title": "Stocks sidestepping AI-driven volatility - Goldman",
      "link": "https://seekingalpha.com/news/4681927-stocks-sidestepping-ai-driven-volatility-goldman?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 13 Dec 2026 09:54:24 -0500",
@@ -2280,6 +2312,22 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Ahead of G20, Vance presses corporate leaders to share AI-driven wealth with workers"
+    },
+    {
+     "title": "新股优邦科技，23201个中签号出炉！发行价28.08元/股，股东包括富士康与社保基金等",
+     "link": "https://finance.eastmoney.com/news/11215,202612133954380324.html",
+     "pubDate": "Sun, 13 Dec 2026 22:53:59 +0800",
+     "summary": "12月14日， 优邦科技 （301639.SZ）正式发布首次公开发行股票并在创业板上市网上摇号中签结果公告。本次网上定价发行共摇出 23201个中签号码 ，每个中签号码可认购500股 优邦科技 A股股票，中签投资者须在当日完成认购资金缴款。具体中签结果如下： 图片来源：公告截图 此前，公司于2026年12月10日晚披露了网上申购情况与中签率，最终网上发行中签率为 0.0165826342% 。 发行市盈率低于行业平均静态市盈率 优邦科技 是一家主营 电子 装联材料及配套 自动化设备 研发、生产与销售的高新技术企业。公司拥有 电子 胶粘剂、 电子 焊接材料、湿化学品及 自动化设备 四大业务板块，",
+     "source": "东方财富股票",
+     "zh": "新股优邦科技，23201个中签号出炉！发行价28.08元/股，股东包括富士康与社保基金等"
+    },
+    {
+     "title": "时隔15年，伊朗外长访问利比亚，庞大的外交和经济代表团，谋求打破外交孤立、协调国际立场",
+     "link": "https://finance.eastmoney.com/news/1959,202612133954380621.html",
+     "pubDate": "Sun, 13 Dec 2026 22:52:42 +0800",
+     "summary": "伊朗外交部长阿拉格齐时隔15年首次访问利比亚西部，与受联合国承认的利比亚政府官员会面，就国际问题协调立场。 利比亚代外长巴乌尔（右）与伊朗外交部长阿拉格齐12月13日在的黎波里的记者会上，手持纪念礼物合影。（法新社） 法新社引述伊朗官方媒体报道，阿拉格齐12月13日夜间率领一个庞大的外交和经济代表团抵达利比亚黎波里。 阿拉格齐与利比亚代外长巴乌尔（Taher El-Baour）举行了会谈，并预计会见总理德贝巴（Abdelhamid Dbeibah）以及总统委员会主席门菲（Mohamed al-Menfi）。 利比亚外交部说，阿拉格齐此行旨在“深化政治磋商”，并就国际问题协调立场。外交部也说，这",
+     "source": "东方财富股票",
+     "zh": "时隔15年，伊朗外长访问利比亚，庞大的外交和经济代表团，谋求打破外交孤立、协调国际立场"
     },
     {
      "title": "财政部明年将发行超长期特别国债 支持“两重”建设“两新”工作",
@@ -2344,6 +2392,14 @@ window.INDUSTRY_DATA = {
      "summary": "Thirteen people confirmed dead as a result of blasts outside Belgrade, with almost 2,000 injured",
      "source": "Financial Times",
      "zh": "Serbia seeks cause of arms factory explosions as death toll rises"
+    },
+    {
+     "title": "12月13日晚间央视新闻联播要闻集锦",
+     "link": "https://finance.eastmoney.com/news/1345,202612133954347588.html",
+     "pubDate": "Sun, 13 Dec 2026 21:00:08 +0800",
+     "summary": "今日摘要 习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会。 2013年以来，习近平主席多次出席或主持二十国集团领导人峰会，就世界经济与全球治理的共同关切，提出倡议、推动合作、传递信心。系列报道【新思想引领新征程】今天播出：笃行多边主义，建设共同发展的公正世界。 各地干部群众深入学习贯彻习近平总书记在中央经济工作会议上的重要讲话精神。 中共中央、国务院在南京举行2026年南京大屠杀死难者国家公祭仪式。 各地丰富市场供给，保障冬季“菜篮子”。 第十六届中国航展闭幕，成交额再创新高。 国际人士期待习近平主席出席二十国集团领导人第二十一次峰会。 日本民众举行集会反对日本政府扩军备武动向，呼吁反省",
+     "source": "东方财富资讯",
+     "zh": "12月13日晚间央视新闻联播要闻集锦"
     },
     {
      "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
@@ -2426,68 +2482,12 @@ window.INDUSTRY_DATA = {
      "zh": "Exxon to approve LNG plants in $45bn push to become global gas ‘powerhouse’"
     },
     {
-     "title": "英伟达“只租不卖”转型的启示",
-     "link": "https://wallstreetcn.com/articles/3787988",
-     "pubDate": "Sun, 13 Dec 2026 19:09:53 +0800",
-     "summary": "英伟达不再向海外区域性云服务商直接出售芯片——取而代之的，是一套由公司终身保留硬件所有权的“只租不卖”新模式。 当地时间2026年12月10日，英伟达CEO黄仁勋在提交给美国众议院情报委员会闭门听证会的书面陈述中披露了这一“端到端合规商业模式”，拟自最新一代Vera Rubin架构AI处理器起立即实施。 国盛证券分析师宋嘉吉在12月13日的最新研究中判断，此番转型通过“散单变整单”进一步强化了英伟达的产业链主导权，不仅将触发供应链利益再分配、重塑公司自身的营收节奏与利润结构，也将倒逼海外客户多元化布局，并推动国内算力国产替代提速。 市场影响正沿算力链条迅速传导。中游服务器代工厂的渠道自主权与定",
-     "source": "华尔街见闻",
-     "zh": "英伟达“只租不卖”转型的启示"
-    },
-    {
-     "title": "“买下”华盛顿！前白宫“AI沙皇”：Anthropic是最危险的公司",
-     "link": "https://wallstreetcn.com/articles/3787977",
-     "pubDate": "Sun, 13 Dec 2026 14:45:27 +0800",
-     "summary": "围绕人工智能监管主导权的博弈正演变为一场激烈的华盛顿游说战。前白宫人工智能与加密货币专员David Sacks日前公开指责AI巨头Anthropic正通过巨额资金进行“监管俘获”，试图利用严苛的合规门槛打压竞争对手与开源生态。 在最新一期All-In播客中，现任总统科学技术顾问委员会联合主席的David Sacks表示，Anthropic首席执行官Dario Amodei已在华盛顿建立起前所未有的跨党派影响力网络。这一表态紧随Amodei本周的公开声明——Amodei在文中承认推动了六个州的AI立法，Sacks并指出，Amodei也在文中坦承2025至2026年间曾在幕后阻击特朗普政府所希望推",
-     "source": "华尔街见闻",
-     "zh": "“买下”华盛顿！前白宫“AI沙皇”：Anthropic是最危险的公司"
-    },
-    {
-     "title": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20",
-     "link": "https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5?syn-25a6b1a6=1",
-     "pubDate": "Sun, 13 Dec 2026 05:00:17 GMT",
-     "summary": "The president will hold court at his Doral golf course as his standing at home and abroad is at a low point",
-     "source": "Financial Times",
-     "zh": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20"
-    },
-    {
-     "title": "Kremlin-backed fintech laundered $10bn using Tether",
-     "link": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
-     "pubDate": "Sun, 13 Dec 2026 05:00:09 GMT",
-     "summary": "Moscow’s A7 scheme leaned heavily on stablecoin USDT to help Russian businesses pay for imports despite western sanctions",
-     "source": "Financial Times",
-     "zh": "Kremlin-backed fintech laundered $10bn using Tether"
-    },
-    {
-     "title": "The horribly high cost of jerks at work",
-     "link": "https://www.ft.com/content/86dca238-6e84-4786-9bda-f6226d77ebf7?syn-25a6b1a6=1",
-     "pubDate": "Sun, 13 Dec 2026 05:00:09 GMT",
-     "summary": "There is growing evidence they cause measurable financial harm",
-     "source": "Financial Times",
-     "zh": "The horribly high cost of jerks at work"
-    },
-    {
-     "title": "AI退潮后资金挤爆“Cloud 9”！美银Hartnett：“美股最后的避风港”将是最佳做空对象",
-     "link": "https://wallstreetcn.com/articles/3787973",
-     "pubDate": "Sun, 13 Dec 2026 11:22:05 +0800",
-     "summary": "美股年内回报已经落后于现金，资金正高度拥挤在九只大盘避险股中。美国银行首席投资策略师Michael Hartnett在最新周报中发出警告：市场对经济“硬着陆”风险定价不足，一旦机构被迫减股买债，这些撑起大盘的避险蓝筹将成为最佳做空标的。 这已经是 Hartnett 在《Flow Show》周报里连续第九期维持\"避险\"立场。本期报告题为《Off Cloud 9》，报告中，他点名开市客、沃尔玛、礼来、伯克希尔哈撒韦、苹果、宝洁、渤健、Visa 和万事达，说这9大蓝筹股是资金扎堆的“Cloud 9”避风港。 自10月初以来，这九只股票等权重组合逆势大涨19%，同期标普500指数却下跌9%。在2026",
-     "source": "华尔街见闻",
-     "zh": "AI退潮后资金挤爆“Cloud 9”！美银Hartnett：“美股最后的避风港”将是最佳做空对象"
-    },
-    {
-     "title": "下周，欧英日一起加息？",
-     "link": "https://wallstreetcn.com/articles/3787974",
-     "pubDate": "Sun, 13 Dec 2026 11:02:22 +0800",
-     "summary": "下周，欧洲央行、英国央行与日本央行预计将同步加息，发达经济体正以协同的鹰派立场为2026年画上句号，以全面控制通胀。 继美联储和加拿大央行近期上调借贷成本后， 市场预期欧洲央行和英国央行将于周四采取行动，日本央行则将于周五紧随其后。这一系列举措凸显出七国集团（G7）在应对消费者价格上涨方面的强硬态度，进一步强化了投资者对于高利率环境将延续至2027年的预期。 此次全球货币政策的同步收紧，与今年年初各经济体分化的政策立场形成鲜明对比。2月下旬中东爆发冲突并导致能源价格飙升，成为促使央行政策转向的关键催化剂。随着借贷成本上升，投资者正密切研判新一轮紧缩周期对全球固定收益和股票市场的直接影响。 作为",
-     "source": "华尔街见闻",
-     "zh": "下周，欧英日一起加息？"
-    },
-    {
-     "title": "AI交易退潮，资金重回“旧经济”：美股价值股创2000年以来最大领先优势",
-     "link": "https://wallstreetcn.com/articles/3787972",
-     "pubDate": "Sun, 13 Dec 2026 09:51:25 +0800",
-     "summary": "美股价值股今年跑赢高成长股的幅度创2000年以来新高。据道琼斯市场数据，年初至今，罗素1000价值指数涨18%，同期罗素1000成长指数跌9.8%。 过去几年推动美股屡创新高的AI交易近期全面下挫，资金正大举涌入估值更低、现金流稳定的金融、能源、工业与公用事业等“老经济”板块避险。 罗素1000价值指数权重股显著受益：埃克森美孚今年涨27%，强生涨25%，沃尔玛涨超11%；坐拥铁路、糖果和儿童玩具业务的伯克希尔·哈撒韦A类股亦涨11%。 不过，部分分析师已发出警示：这轮反弹并非无懈可击，价值股也已不再便宜。 AI基建遇冷叠加加息，退潮远未结束 不少华尔街人士认为，近几周科技股重挫不同于过去两年",
-     "source": "华尔街见闻",
-     "zh": "AI交易退潮，资金重回“旧经济”：美股价值股创2000年以来最大领先优势"
+     "title": "12月13日晚间沪深上市公司重大事项公告最新快递",
+     "link": "https://finance.eastmoney.com/news/1345,202612133954345455.html",
+     "pubDate": "Sun, 13 Dec 2026 19:30:05 +0800",
+     "summary": "沪深两市多家上市公司12月13日晚间发布公司公告，以下为重要公告汇总。 【品大事】 冀中能源 ：涉嫌未按规定披露2025年度与关联方交易情况，公司及关联方被证监会立案 冀中能源 (000937)12月13日公告，公司及公司关联方 冀中能源 峰峰集团有限公司（简称“峰峰集团”）12月12日收到中国证监会下发的《立案告知书》，因涉嫌未按规定披露2025年度与关联方交易情况，中国证监会决定对公司及峰峰集团立案。经自查发现，2025年度，公司全资子公司与峰峰集团发生关联交易，公司未按规定进行信息披露。立案调查期间，公司将积极配合中国证监会的调查工作，并严格按照相关法律法规和监管要求及时履行信息披露义务",
+     "source": "东方财富资讯",
+     "zh": "12月13日晚间沪深上市公司重大事项公告最新快递"
     }
    ]
   },

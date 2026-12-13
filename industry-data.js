@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 09:35:10",
+ "generated_at": "2026/12/13 09:39:44",
  "recent_days": 7,
  "industries": [
   {
@@ -1754,12 +1754,28 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "认知债务与认知外包：守住判断权，对抗AI时代的伪共识",
+     "link": "https://www.huxiu.com/article/4913072.html?f=rss",
+     "pubDate": "Sun, 13 Dec 2026 09:32:22 +0800",
+     "summary": "本文来自微信公众号： 路演时间 ，作者：向未知探索 厘清人机边界，脱离AI之后，什么才是真正属于我们的能力 机器替人算完之后，人还剩什么 苏格拉底反对过文字。他怕人写下来就不再记，灵魂变得健忘。 这事后来没应验。但他说对了一件：每回把脑力交给外面的工具，人都会少一样本事，也多一样自由。 这一回交出去的，比以前多。 过去外包的是记忆、检索、算数，拿主意还是自己的事。现在AI能把一份结构完整的答案直接递过来——推演、初稿、梳理，都行。人第一次连\"判断\"这一步都能交出去。 同时，东西还在变多，日子还在变好。所以下面这三句得同时成立：AI在变强，一部分人在变弱，人类整体的富足还在往上走。 这篇要说清三",
+     "source": "虎嗅",
+     "zh": "认知债务与认知外包：守住判断权，对抗AI时代的伪共识"
+    },
+    {
      "title": "Shopify 北美站素材本地化后转化率反降 22%，问题出在哪？",
      "link": "https://www.baijing.cn/question/639385",
      "pubDate": "Sun, 13 Dec 2026 01:26:55 +0000",
      "summary": "我们做户外储能配件，独立站 Shopify 刚起量，月广告预算 1.2 万美元左右，团队 5 人。北美（美国 / 加拿大）投放时发现一个怪现象：把首页 banner 和产品视频换成美式露营场景、找了本地摄影师重拍，素材点击率涨了 15%，但加购到支付的转化率从 3.1% 掉到 2.4%，整体转化率跌了约 22%。已经试过调整落地页首屏文案、把加币和美元分站拆开、用 Google Analytics 4 对比美加两地的跳出率，还是没找到原因。卡在判断到底是素材里的场景太“广告感”让用户不信任，还是本地化后价格锚点和配送时效没跟上。想直接问：北美用户对本地化素材的信任判断标准到底是什么，素材改版后",
      "source": "白鲸出海",
      "zh": "Shopify 北美站素材本地化后转化率反降 22%，问题出在哪？"
+    },
+    {
+     "title": "算法透明，不是把源代码公开",
+     "link": "https://www.huxiu.com/article/4913069.html?f=rss",
+     "pubDate": "Sun, 13 Dec 2026 09:24:52 +0800",
+     "summary": "本文来自微信公众号： 交叉验证 ，作者：参验 一名网约车司机发现派单突然减少，一名外卖骑手的账号因“异常行为”被限制，一名自由职业者的服务排名在没有通知的情况下下降。面对询问，平台往往只能给出一个笼统答案：这是系统根据综合数据作出的判断。 劳动者希望知道原因，平台则强调算法复杂、涉及商业秘密，公开规则还可能被人利用。双方最后常把解决方案归结为一句话：提高算法透明度。 但如果平台真的公开全部源代码，一名骑手就能理解自己为什么被处罚吗？一个普通劳动者有能力审查不断更新的模型、参数、数据管道和实时调度系统吗？ 答案显然是否定的。算法治理真正需要的，不是让每个人看见所有代码，而是让受影响的人知道哪些数",
+     "source": "虎嗅",
+     "zh": "算法透明，不是把源代码公开"
     },
     {
      "title": "房地产何以乘杠杆而上，股票市场何以久经沉浮？",
@@ -1826,6 +1842,14 @@ window.INDUSTRY_DATA = {
      "zh": "华为徐直军：要有底线思维，提前做好 AI 关键供应产能准备和国产化替代"
     },
     {
+     "title": "英国人工智能安全研究所发布首批《前沿 AI 模型安全开发技术指南》，面向社会征求意见",
+     "link": "https://www.ithome.com/1/041/085.htm",
+     "pubDate": "Sun, 13 Dec 2026 00:42:07 GMT",
+     "summary": "IT之家 12 月 13 日消息，据外媒 The Decoder 报道，英国人工智能安全研究所（AISI）近日发布首批《前沿 AI 模型安全开发技术指南》，旨在为开发能力最强的 AI 系统制定更完善的安全规范。 IT之家注意到，此次公布的《技术指南》目前处于征求意见阶段，相应《指南》主要涉及“高风险 AI 内部应用监控”、“自动化 AI 研究透明度”，以及“重大项目关键阶段前的风险记录”三大领域，针对“如何监控前沿 AI 系统的高风险内部使用场景”、“如何提高自动化 AI 研发过程的透明度”，以及“如何在项目进入关键阶段前记录和评估潜在风险”提出了一系列建议。 英国人工智能安全研究所指出，AI",
+     "source": "IT之家",
+     "zh": "英国人工智能安全研究所发布首批《前沿 AI 模型安全开发技术指南》，面向社会征求意见"
+    },
+    {
      "title": "解读Agent 时代AI 应用的商业模式与创业机会",
      "link": "https://www.huxiu.com/article/4913062.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 08:39:20 +0800",
@@ -1834,10 +1858,18 @@ window.INDUSTRY_DATA = {
      "zh": "解读Agent 时代AI 应用的商业模式与创业机会"
     },
     {
+     "title": "小米 AI 音箱、智能家庭面板、Xiaomi Sound Move 等停止更新维护",
+     "link": "https://www.ithome.com/1/041/083.htm",
+     "pubDate": "Sun, 13 Dec 2026 00:37:41 GMT",
+     "summary": "IT之家 12 月 13 日消息，小米官网安全中心现更新智能硬件产品终止软件支持产品列表。IT之家注意到，物联网产品板块显示，多款智能音箱停止更新维护，具体如下： 小爱音箱 mini 小米小爱音箱 Play (LX05) Redmi 小爱音箱 Play 小米小爱音箱万能遥控版 小米小爱音箱 HD 小米 AI 音箱 小米小爱音箱 Pro（LX06） 小米 AI 音箱（第二代） 小爱触屏音箱 小爱音箱 小米智能家庭面板 Redmi 小爱触屏音箱 8 小爱触屏音箱 Pro 8 Xiaomi Sound 小爱音箱 Art Redmi 小爱触屏音箱 Pro 8 英寸 小爱音箱 Art 电池版 Xiaom",
+     "source": "IT之家",
+     "zh": "小米 AI 音箱、智能家庭面板、Xiaomi Sound Move 等停止更新维护"
+    },
+    {
      "title": "Installing PWA just became way easier",
      "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
      "pubDate": "Sun, 13 Dec 2026 00:21:40 +0000",
-     "summary": "Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL: https://news.ycombinator.com/item?id=50871407 Points: 25 # Comments: 2",
+     "summary": "Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL: https://news.ycombinator.com/item?id=50871407 Points: 36 # Comments: 3",
      "source": "Hacker News",
      "zh": "Installing PWA just became way easier"
     },
@@ -1850,26 +1882,50 @@ window.INDUSTRY_DATA = {
      "zh": "想“大闹天宫”的蔡磊，还在等脑机接口"
     },
     {
-     "title": "OpenAI内部数据揭示，上代模型有多失败",
-     "link": "https://www.huxiu.com/article/4913059.html?f=rss",
-     "pubDate": "Sun, 13 Dec 2026 07:51:12 +0800",
-     "summary": "本文来自微信公众号： 财联社 ，作者：史正丞 就在OpenAI为上一代旗舰模型的糟糕表现公开致歉，并拿出3倍使用额度试图挽回付费用户的同一天，一系列最新曝光的内部财务数据，揭示了这家人工智能巨头为何如此急于翻篇。 当地时间周五，距离上一代旗舰模型GPT-6.2 Astra问世还不到一个月，OpenAI便推出了继任者GPT-6.3 Astra。 除了强调新模型在编程、视觉设计和专业工作等方面取得的进步外，OpenAI还宣布，在不额外收费的情况下，将ChatGPT Plus、Pro和Business订阅用户使用旗舰模型的额度提高至原来的3倍。 公司首席执行官奥尔特曼更是在社交媒体上直言：“请原谅上",
-     "source": "虎嗅",
-     "zh": "OpenAI内部数据揭示，上代模型有多失败"
+     "title": "创新药加速进入临床与市场，医药企业如何把研发成果转化为长期价值？",
+     "link": "https://www.tmtpost.com/8238512.html",
+     "pubDate": "Sun, 13 Dec 2026 07:50:54 +0800",
+     "summary": "对于医药企业而言，行业竞争已不只是研发管线数量的竞争，还包括临床价值、研发效率、质量体系、合规经营、支付可及性和商业化能力的综合较量。",
+     "source": "钛媒体",
+     "zh": "创新药加速进入临床与市场，医药企业如何把研发成果转化为长期价值？"
     },
     {
-     "title": "2027：从狂热叙事到向残酷现实的回归",
-     "link": "https://www.huxiu.com/article/4913058.html?f=rss",
-     "pubDate": "Sun, 13 Dec 2026 07:41:39 +0800",
-     "summary": "本文来自微信公众号： 老孙荐读 ，作者：立平坐看云起，原文标题：《孙立平｜2027：从狂热叙事到向残酷现实的回归》 2027年，很可能是人工智能从狂热叙事回归残酷现实的转折之年。支撑AI热潮的乐观预期，将陆续遭遇资本回报压力、社会分配矛盾与底层安全风险的三重拷问，高速扩张的浪潮或将迎来一次强劲的反噬。 投入与产出的巨大敞口，资本开支面临严峻考验 大模型与算力集群是典型的重资产赛道。显卡、机房、电力持续消耗着巨量的资金，但绝大多数AI业务至今还没有能够形成稳定、高毛利的现金流。 在过去一段时间，资本市场默认的是一种增长优先、盈利延后的叙事，这套逻辑支撑着全球AI资本开支快速膨胀。有数据显示，仅美",
-     "source": "虎嗅",
-     "zh": "2027：从狂热叙事到向残酷现实的回归"
+     "title": "腾讯济安价值100A股指数第二十八期成分股更新",
+     "link": "https://www.tmtpost.com/8238508.html",
+     "pubDate": "Sun, 13 Dec 2026 07:50:43 +0800",
+     "summary": "腾讯济安价值100指数旨在发掘市场中的价值低估个股组合，形成“黑马”指数。该指数既可以作为基金指数化投资标的，又可以作为普通投资者的“股票池”。腾安价值100指数成份股全部公开，普通投资者也可以参考。",
+     "source": "钛媒体",
+     "zh": "腾讯济安价值100A股指数第二十八期成分股更新"
+    },
+    {
+     "title": "A股牛市六阶段：从启动到退潮的时间结构、技术特征与风险监控",
+     "link": "https://www.tmtpost.com/8238498.html",
+     "pubDate": "Sun, 13 Dec 2026 07:49:44 +0800",
+     "summary": "指数是权重与情绪合成的结果，盈利是滞后披露的事实，估值是资金价格的倒数。任何单一维度，都不足以定位一轮行情所处的位置。",
+     "source": "钛媒体",
+     "zh": "A股牛市六阶段：从启动到退潮的时间结构、技术特征与风险监控"
+    },
+    {
+     "title": "价值判断：跌停板的机会与风险（12月11日）｜上市公司观察",
+     "link": "https://www.tmtpost.com/8238491.html",
+     "pubDate": "Sun, 13 Dec 2026 07:49:27 +0800",
+     "summary": "本期3只标的均为首次跌停且处溢价一端：捷荣技术三大热门概念被公司公告澄清占比极低、基于济安定价溢价291.21%，东方海洋主业亏损与治理不确定、溢价75.37%，拓维信息AI与鸿蒙业务尚未形成规模、溢价69.87%。",
+     "source": "钛媒体",
+     "zh": "价值判断：跌停板的机会与风险（12月11日）｜上市公司观察"
+    },
+    {
+     "title": "价值判断：涨停板的机会与风险（12月11日）｜上市公司观察",
+     "link": "https://www.tmtpost.com/8238483.html",
+     "pubDate": "Sun, 13 Dec 2026 07:49:12 +0800",
+     "summary": "本期4只标的分处估值两端：九安医疗首板、按济安定价折价68.16%；西安饮食5连板、电子城2连板、冰山冷热2连板3只标的处溢价一端，分别溢价135.57%、127.27%与68.72%。",
+     "source": "钛媒体",
+     "zh": "价值判断：涨停板的机会与风险（12月11日）｜上市公司观察"
     },
     {
      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
      "link": "https://math.mit.edu/~drew/erh/",
      "pubDate": "Sat, 12 Dec 2026 22:48:46 +0000",
-     "summary": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 121 # Comments: 73",
+     "summary": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 132 # Comments: 84",
      "source": "Hacker News",
      "zh": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks"
     },
@@ -1877,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
      "link": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
      "pubDate": "Sat, 12 Dec 2026 22:26:36 +0000",
-     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50870425 Points: 29 # Comments: 7",
+     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50870425 Points: 33 # Comments: 9",
      "source": "Hacker News",
      "zh": "Algebraic Independence of Odd Zeta Values [pdf]"
     },
@@ -1885,7 +1941,7 @@ window.INDUSTRY_DATA = {
      "title": "BMDS – Bare Metal Do Stuff",
      "link": "https://github.com/jthwho/bmds",
      "pubDate": "Sat, 12 Dec 2026 22:17:45 +0000",
-     "summary": "Article URL: https://github.com/jthwho/bmds Comments URL: https://news.ycombinator.com/item?id=50870327 Points: 32 # Comments: 9",
+     "summary": "Article URL: https://github.com/jthwho/bmds Comments URL: https://news.ycombinator.com/item?id=50870327 Points: 34 # Comments: 9",
      "source": "Hacker News",
      "zh": "BMDS – Bare Metal Do Stuff"
     },
@@ -1909,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "I found re-used images in Alzheimer's papers",
      "link": "https://science.caseyhandmer.com/alzheimers/",
      "pubDate": "Sat, 12 Dec 2026 21:44:48 +0000",
-     "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 266 # Comments: 121",
+     "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 280 # Comments: 126",
      "source": "Hacker News",
      "zh": "I found re-used images in Alzheimer's papers"
     },
@@ -2194,12 +2250,36 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "比尔·盖茨，发出警告",
+     "link": "https://finance.eastmoney.com/news/1360,202612133954278431.html",
+     "pubDate": "Sun, 13 Dec 2026 09:21:38 +0800",
+     "summary": "央视财经12月13日消息，美国 微软 公司联合创始人比尔·盖茨近日发出警示， AI技术进步正在降低网络攻击门槛 ，预计明年网络攻击活动将会维持在较高水平。 盖茨表示，黑客正借助能力更强的AI模型发起攻击。他预计明年网络攻击活动将明显增加， 可能每周都会发生相关安全事件 。他透露，自己近期已向美国政府官员提示了相关风险，这类 网络安全 事件可能造成企业数据丢失，甚至导致业务停摆。他特别说明，这不是夸大风险，而是基于AI发展现状作出的现实判断。 盖茨同时提出，现有各类数字系统需要借助AI工具彻底重建，而 完成全面重写可能需要五年时间 。 （文章来源：政事儿）",
+     "source": "东方财富股票",
+     "zh": "比尔·盖茨，发出警告"
+    },
+    {
+     "title": "“行政标杆”奥迪A6L低至26万，换代后月销不到5000辆",
+     "link": "https://finance.eastmoney.com/news/1348,202612133954278553.html",
+     "pubDate": "Sun, 13 Dec 2026 09:20:00 +0800",
+     "summary": "蓝鲸新闻12月13日讯（记者陆鹏鹏） 曾经动辄四五十万元的 豪华 行政级轿车奥迪A6L，如今正经历 量价双跌 。 蓝鲸记者注意到，目前经销商端A6L 最低26万元起 。懂车帝显示，2026款奥迪A6L 40 TFSI 豪华 动感型补贴后26.71万元起， 汽车之家 同一车型报价26.96万元起，置换价格低至25.66万元。 该车型指导价为42.79万元，较指导价优惠约16万元。 对此，蓝鲸记者致电多家奥迪经销商核实。销售人员表示，上述26万元起的车型为第八代（C8）A6L 豪华 动感型，此前终端优惠后售价一度低至26万元，目前该车型已售罄停产，第八代A6L中，45 TFSI臻选动感型仍在售，裸",
+     "source": "东方财富股票",
+     "zh": "“行政标杆”奥迪A6L低至26万，换代后月销不到5000辆"
+    },
+    {
      "title": "上万股民踩雷！新老实控人双双被立案 去年狂涨16倍 如今年内跌超七成",
      "link": "https://finance.eastmoney.com/news/1345,202612133954277990.html",
      "pubDate": "Sun, 13 Dec 2026 09:18:34 +0800",
      "summary": "12月11日晚间， 天普股份 发布公告称，公司实际控制人、董事长杨龚轶凡，控股股东一致行动人中昊芯英（杭州）科技股份有限公司，原实际控制人尤建义，于当日收到证监会下发的《立案告知书》。因涉嫌信息披露违法违规，证监会决定对上述三方进行立案。 天普股份 称，公司将持续关注该事项的进展情况，并严格按照相关法律法规的规定和监管要求及时履行信息披露义务。敬请广大投资者理性投资，注意投资风险。 公开资料显示， 天普股份 的主营业务是 汽车 用高分子材料流体管路系统和密封系统零件及总成的研发、生产及销售。公司的主要产品是 汽车 用高分子流体管路系统、密封系统零件及总成。截至2026年9月末，天普股份股东户数",
-     "source": "东方财富资讯",
+     "source": "东方财富股票",
      "zh": "上万股民踩雷！新老实控人双双被立案 去年狂涨16倍 如今年内跌超七成"
+    },
+    {
+     "title": "中东部雨雪冰冻天气持续影响 12月中旬大部气温将处于偏低状态",
+     "link": "https://finance.eastmoney.com/news/11790,202612133954277771.html",
+     "pubDate": "Sun, 13 Dec 2026 09:15:23 +0800",
+     "summary": "未来三天（12月13日至15日），中东部仍有大范围雨雪冰冻天气，雪线将继续南压，可至湖南中部至贵州东部，局地降雪量同期罕见，具有一定极端性，公众需关注预警预报，外出注意交通安全。同时，大部地区气温持续走低，南北方气温将大面积创新低，河南、湖北、陕西气温将接近或跌破历史极值，需加强保暖措施。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "中东部雨雪冰冻天气持续影响 12月中旬大部气温将处于偏低状态"
     },
     {
      "title": "抢购罐头、取消航班：美国消费者开始为“科技飓风”做准备",
@@ -2208,6 +2288,22 @@ window.INDUSTRY_DATA = {
      "summary": "过去一个月，一连串科技故障促使美国消费者囤积应急物资、更改出行计划。网络攻击和 AI 相关故障已经和飓风、暴风雪一样，成了搅动零售需求的新因素。 11月中旬，微软服务中断，全美航班停飞，摩根大通、人力资源平台 Workday 和美国国家安全局（NSA）等机构的系统接连离线，市场与公众的担忧情绪随之升温。 零售商已经看到了直接的业绩拉动。开市客（Costco）本周披露，应急商品抢购助推其截至11月下旬的季度净销售额同比增长12.7%，达到743.6亿美元。沃尔玛也向投资者证实，门店出现了\"囤积食品或恐慌性抢购\"。 航空业受到的反向冲击更明显。据英国《金融时报》报道，西南航空指出，此前对今年机票大",
      "source": "华尔街见闻",
      "zh": "抢购罐头、取消航班：美国消费者开始为“科技飓风”做准备"
+    },
+    {
+     "title": "受降雪大雾影响 河南境内多条高速公路临时管控",
+     "link": "https://finance.eastmoney.com/news/11790,202612133954277673.html",
+     "pubDate": "Sun, 13 Dec 2026 09:12:32 +0800",
+     "summary": "据河南省 高速公路 路警联合指挥中心，受降雪和大雾天气影响，河南境内多条 高速公路 路面因道路湿滑、能见度下降，不具备安全通行条件，为此，交管部门实施临时交通管制。 截至今天7时15分： 因降雪，禁止所有车辆上站的路段有： 京港澳高速：西平站—明港站； 二广高速：济源北站—下汤西站； 盐洛高速：吕店大谷关站—宣化站； 宁洛高速：叶县北站—温泉站； 大广高速：滑县站—慈周寨站、平舆杨埠站—正阳岳城站； 许广高速：平顶山站—泌阳东站； 沪陕高速：泌阳站； 淮内高速：明港 机场 南站—正阳南站； 商南高速：小岳寺站—杨庄站； 许信高速：西平西站—薄山湖站； 菏宝高速：邵原站—济源南站； 呼北高速：灵",
+     "source": "东方财富股票",
+     "zh": "受降雪大雾影响 河南境内多条高速公路临时管控"
+    },
+    {
+     "title": "物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相",
+     "link": "https://stock.eastmoney.com/news/11134,202612133954278020.html",
+     "pubDate": "Sun, 13 Dec 2026 09:08:05 +0800",
+     "summary": "迎来60周年的国际消费类 电子 产品展览会（CES）正在完成一次清晰的路线切换。 近日，美国消费技术协会（CTA）召开发布会，披露CES 2027整体规划。本届展会定于明年1月6日至9日在拉斯维加斯举办。这场长期以消费家电、终端产品见长的科技大展，将把 物理AI 、人形 机器人 落地应用设为核心主线 ，AI基础设施、 机器人 产业链B2B展区规模显著扩容，标志着具身智能从概念演示加速走向产业落地验证。 据悉，此次整体展览面积将从 24.2万平方米扩大至26.7万平方米 ，增幅为10.4%，预计吸引全球至少4100家企业参展。 机器人 产业企业的展览空间将大幅扩大，CTA将在主展馆拉斯维加斯会展",
+     "source": "东方财富股票",
+     "zh": "物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相"
     },
     {
      "title": "孩子爱说这4句话，说明他骨子里很自卑，家长要多留意",
@@ -2264,14 +2360,6 @@ window.INDUSTRY_DATA = {
      "summary": "数据来源 京东消费及产业发展研究院 寒风一起，火锅便成了中国人餐桌上的“顶流”。从川渝的麻辣红汤到潮汕的鲜切牛肉，从老北京的铜锅涮肉...",
      "source": "经济观察网",
      "zh": "“火锅在家吃”带来行业新课题"
-    },
-    {
-     "title": "环球下周看点：多家央行料宣布加息 甲骨文、美光财报考验AI行情",
-     "link": "https://stock.eastmoney.com/news/11215,202612133954270561.html",
-     "pubDate": "Sun, 13 Dec 2026 07:11:37 +0800",
-     "summary": "刚刚过去的一周， 美联储年内第二次加息 引发金融市场剧烈震荡，叠加投资者对 人工智能 产业融资前景的担忧再度升温，美股三大指数悉数录得显著跌幅。 进入下周，全球市场将迎来2026年最后一轮超级议息周。继美联储之后，更多央行有望加入加息行列，美国最新通胀和消费数据也将进一步影响市场对明年加息路径的判断。 与此同时，近期饱受争议的AI投资热潮也将迎来两份极具分量的财报。从大举举债建设 数据中心 的 甲骨文 ，到凭借 存储芯片 涨价赚得盆满钵满的 美光科技 ，投资者将有机会从两个截然不同的角度审视这轮科技投资浪潮。 全球央行“超级加息周”持续 按照日程安排，英国央行、欧洲央行将在北京时间下周四晚间先",
-     "source": "东方财富资讯",
-     "zh": "环球下周看点：多家央行料宣布加息 甲骨文、美光财报考验AI行情"
     },
     {
      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
@@ -2400,38 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Microsoft 365 outage hits desktop clients, company says"
-    },
-    {
-     "title": "中邮证券黄付生：消费有望回到前期高点 未来要扩大服务型消费",
-     "link": "http://www.eeo.com.cn/2026/1212/1123726.shtml",
-     "pubDate": "Sat, 12 Dec 2026 23:52:09 +0800",
-     "summary": "21世纪经济报道记者肖夏 上海报道 12月11日，21世纪经济报道2026新消费大会在上海举行。 会上，中邮证券副总裁、首席经济学家黄付生发表题为“以政策之进，促消费之暖——消费扩容的增量逻辑”的演讲。",
-     "source": "经济观察网",
-     "zh": "中邮证券黄付生：消费有望回到前期高点 未来要扩大服务型消费"
-    },
-    {
-     "title": "从分发内容到分发关系，小红书距离社交生意还有多远",
-     "link": "https://wallstreetcn.com/articles/3787967",
-     "pubDate": "Sat, 12 Dec 2026 22:50:26 +0800",
-     "summary": "小红书正在孵化一款名为PhaseNow的成长陪伴产品，尝试将找搭子需求进一步产品化。 12月10日，小红书回应称，PhaseNow属于站内社交功能探索，目前通过站内小程序测试用户需求和习惯，仍在持续孵化、迭代和验证，并非已经推出的独立App。 这并不是小红书第一次探索社交。此前，平台已经出现找搭子、兴趣群聊等功能，用户也习惯通过笔记和评论寻找共同爱好的人。 过去，用户在小红书发笔记找人，再通过评论、私信逐个确认。PhaseNow把阶段、目标和活动安排单独收集起来，尝试缩短这段过程。把内容推给感兴趣的人，与促成一次双方都愿意参与的邀约，并不是同一种效率。 从内容到关系 华尔街见闻体验发现，用户可",
-     "source": "华尔街见闻",
-     "zh": "从分发内容到分发关系，小红书距离社交生意还有多远"
-    },
-    {
-     "title": "Iran expands attacks to throttle Gulf oil exports",
-     "link": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
-     "pubDate": "Sat, 12 Dec 2026 14:00:06 GMT",
-     "summary": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman",
-     "source": "Financial Times",
-     "zh": "Iran expands attacks to throttle Gulf oil exports"
-    },
-    {
-     "title": "一年多生30万个娃！辅助生殖进医保",
-     "link": "http://www.eeo.com.cn/2026/1212/1123699.shtml",
-     "pubDate": "Sat, 12 Dec 2026 21:52:12 +0800",
-     "summary": "据央视新闻报道，记者从今天召开的2026年全国医疗保障工作会议上获悉，国家医保局全面将适宜的辅助生殖项目纳入医保报销范围，2026年1—11月全国医保辅助生殖共惠及334.34万人次，涉及152.03万名参保人员，辅助生殖直接医保基金支出38.16亿元，支持诞生新生儿达31.73万人。 国家医保局稳步提升住院分娩医疗费用保障水平，全国基本实现生育保险政策范围内住院分娩“无自付”，有力减轻参保群众生育分娩费用负担。",
-     "source": "经济观察网",
-     "zh": "一年多生30万个娃！辅助生殖进医保"
     }
    ]
   },

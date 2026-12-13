@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 23:01:51",
+ "generated_at": "2026/12/13 23:07:03",
  "recent_days": 7,
  "industries": [
   {
@@ -346,12 +346,28 @@ window.INDUSTRY_DATA = {
      "zh": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip"
     },
     {
+     "title": "ecsn predicts growth for early 2027 but slow in second half",
+     "link": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/ecsn-predicts-growth-for-early-2027-but-slow-in-second-half-2026-12/",
+     "pubDate": "Fri, 11 Dec 2026 17:01:10 +0000",
+     "summary": "The latest forecast released today by ecsn’s leadership group is for continued and quick growth for the UK and Ireland in the first half of 2027 but this will slow […] The post ecsn predicts growth for early 2027 but slow in second half appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "ecsn predicts growth for early 2027 but slow in second half"
+    },
+    {
      "title": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377061-semiconductor-packaging-is-becoming-a-bigger-part-of-the-chip-innovation-race/",
      "pubDate": "Fri, 11 Dec 2026 16:00:55 +0000",
      "summary": "An AI accelerator can perform enormous numbers of calculations, but it can only work as fast as its memory supplies the data. Making the transistors smaller can improve the compute engine. Moving memory closer and giving it a wider connection can improve how much of that engine gets used. That secon",
      "source": "SemiWiki",
      "zh": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race"
+    },
+    {
+     "title": "Antaris space AI company raises $3m investment for expansion",
+     "link": "https://www.electronicsweekly.com/news/business/finance/antaris-space-ai-company-raises-3m-investment-for-expansion-2026-12/",
+     "pubDate": "Fri, 11 Dec 2026 15:35:45 +0000",
+     "summary": "Antaris, a space AI company, has raised $3 million in funding from Japanese investors including the Mirai Creation Fund IV managed by SPARX Asset Management. The Los Altos, California-based company […] The post Antaris space AI company raises $3m investment for expansion appeared first on Electronic",
+     "source": "Electronics Weekly",
+     "zh": "Antaris space AI company raises $3m investment for expansion"
     },
     {
      "title": "Sabi and AMD Control AI with Your Thoughts",
@@ -362,12 +378,44 @@ window.INDUSTRY_DATA = {
      "zh": "Sabi and AMD Control AI with Your Thoughts"
     },
     {
+     "title": "Dissension In Comms",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dissension-in-comms-2026-12/",
+     "pubDate": "Fri, 11 Dec 2026 14:20:12 +0000",
+     "summary": "There was dissension in the ranks over the forthcoming mobile variant of the WiMAX 802.16e wireless access standard at the 1996 3GSM World Congress. “The mass market is for ‘e’ […] The post Dissension In Comms appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Dissension In Comms"
+    },
+    {
      "title": "Panther Lake: Intel’s First Chip on 18A",
      "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377310-panther-lake-intels-first-chip-on-18a/",
      "pubDate": "Fri, 11 Dec 2026 14:00:26 +0000",
      "summary": "A processor launch makes years of engineering look like a single event. Intel Technology’s Talking Tech documentary The Making of Panther Lake stretches that moment back out, following the chip that became Intel Core Ultra Series 3 from product planning to its first customer shipment. Interviews rec",
      "source": "SemiWiki",
      "zh": "Panther Lake: Intel’s First Chip on 18A"
+    },
+    {
+     "title": "Raytheon completes radar manufacturing facility expansion for LTAMDS",
+     "link": "https://www.electronicsweekly.com/news/business/raytheon-completes-radar-manufacturing-facility-expansion-for-ltamds-2026-12/",
+     "pubDate": "Fri, 11 Dec 2026 11:20:12 +0000",
+     "summary": "Raytheon has completed a 23,000 square-foot expansion of its radar manufacturing facility in Andover, Massachusetts. Supported by a $53 million capital investment, it will speed production of its Lower Tier […] The post Raytheon completes radar manufacturing facility expansion for LTAMDS appeared fi",
+     "source": "Electronics Weekly",
+     "zh": "Raytheon completes radar manufacturing facility expansion for LTAMDS"
+    },
+    {
+     "title": "UK Space Agency calls for proposals to update hydrographic PNT capability",
+     "link": "https://www.electronicsweekly.com/news/business/uk-space-agency-calls-for-proposals-to-update-hydrographic-pnt-capability-2026-12/",
+     "pubDate": "Fri, 11 Dec 2026 10:06:52 +0000",
+     "summary": "The UK Space Agency (UKSA) is making a call for proposals to deliver what it describes as a critical PNT (Position, Navigation and Timing) capability for hydrographic studies. For example, […] The post UK Space Agency calls for proposals to update hydrographic PNT capability appeared first on Electr",
+     "source": "Electronics Weekly",
+     "zh": "UK Space Agency calls for proposals to update hydrographic PNT capability"
+    },
+    {
+     "title": "Most Read – Elektra winners, TSMC fab, Airbus and Toshiba",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-elektra-winners-tsmc-fab-airbus-and-toshiba-2026-12/",
+     "pubDate": "Fri, 11 Dec 2026 10:06:37 +0000",
+     "summary": "The most popular articles on the site cover electric propulsion for hydrogen-powered aircraft, UK semiconductor funding increasing sixfold, and Nscale postponing its IPO to Q1 2027. The post Most Read – Elektra winners, TSMC fab, Airbus and Toshiba appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – Elektra winners, TSMC fab, Airbus and Toshiba"
     },
     {
      "title": "CUMI partners with Infineon to manufacture silicon carbide substrates in India",
@@ -448,46 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width. The post Closing The Silicon Photonics Verification Gap appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Closing The Silicon Photonics Verification Gap"
-    },
-    {
-     "title": "A Little AI Goes A Long Way",
-     "link": "https://semiengineering.com/a-little-ai-goes-a-long-way/",
-     "pubDate": "Thu, 10 Dec 2026 08:04:39 +0000",
-     "summary": "Everyone is staring at the 1,000 TOPS end of the AI spectrum. The bigger opportunity, and very likely your next design win, is at the other end. The post A Little AI Goes A Long Way appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "A Little AI Goes A Long Way"
-    },
-    {
-     "title": "Scaling Data Centers Exposes An Interconnect Gap",
-     "link": "https://semiengineering.com/scaling-data-centers-exposes-an-interconnect-gap/",
-     "pubDate": "Thu, 10 Dec 2026 08:02:49 +0000",
-     "summary": "Expanding scale-up domains are driving new connectivity options where copper and optics overlap, with competing tradeoffs in power, reach, bandwidth, cost, and reliability. The post Scaling Data Centers Exposes An Interconnect Gap appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Scaling Data Centers Exposes An Interconnect Gap"
-    },
-    {
-     "title": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/modulight-091226.shtml",
-     "pubDate": "Wed, 9 Dec 2026 12:52:05 GMT",
-     "summary": "Modulight Corp of Tampere, Finland (an ISO-certified designer and manufacturer of biomedical lasers and systems for genetics, oncology and ophthalmology, as well as flow cytometry, microscopy, semiconductor, quantum, and defense applications) has received production supplier status for its first pro",
-     "source": "Semiconductor Today",
-     "zh": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers"
-    },
-    {
-     "title": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nims-ngk-091226.shtml",
-     "pubDate": "Wed, 9 Dec 2026 11:11:27 GMT",
-     "summary": "Japan’s National Institute for Materials Science (NIMS) and NGK Corp have achieved the highest electron mobility reported for alpha-phase gallium oxide (α-Ga2O3). Their findings could help to improve the energy efficiency of future power electronic devices (Science and Technology of Advanced Materia",
-     "source": "Semiconductor Today",
-     "zh": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide"
-    },
-    {
-     "title": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/scintil-seminex-081226.shtml",
-     "pubDate": "Tue, 8 Dec 2026 22:16:28 GMT",
-     "summary": "Scintil Photonics of Grenoble, France (a fabless firm developing and commercializing silicon photonic integrated circuits with integrated lasers for AI data centers) and SemiNex Corp of Danvers, MA, USA – which designs and makes indium phosphide (InP) semiconductor optical amplifiers (SOAs), DFB las",
-     "source": "Semiconductor Today",
-     "zh": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects"
     }
    ]
   },
@@ -1282,6 +1290,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)",
+     "link": "https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed",
+     "pubDate": "Sun, 13 Dec 2026 15:00:00 +0000",
+     "summary": "In designing the infrastructure over which our satellites will communicate, we have to consider what means of decryption might be available to foreign intelligence services in 20 or 30 years.",
+     "source": "Space.com",
+     "zh": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)"
+    },
+    {
      "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
      "link": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
      "pubDate": "Sun, 13 Dec 2026 13:23:52 +0000",
@@ -1344,14 +1360,6 @@ window.INDUSTRY_DATA = {
      "summary": "'You really feel your place in the universe. How small of a speck we are in the universe.'",
      "source": "Space.com",
      "zh": "Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)"
-    },
-    {
-     "title": "The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it",
-     "link": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it",
-     "pubDate": "Sat, 12 Dec 2026 11:00:00 +0000",
-     "summary": "One of the best meteor showers of the year is here.",
-     "source": "Space.com",
-     "zh": "The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it"
     },
     {
      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
@@ -1746,6 +1754,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+     "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+     "pubDate": "Sun, 13 Dec 2026 15:00:00 +0000",
+     "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+     "source": "TechCrunch",
+     "zh": "Researchers found that video games like Tetris can hinder AI cyberattacks"
+    },
+    {
      "title": "货不对板：高中生花 3286 元买“i9 级处理器”电脑、使用卡顿严重，法院判决商家全额退款并赔偿",
      "link": "https://www.ithome.com/1/041/254.htm",
      "pubDate": "Sun, 13 Dec 2026 14:43:54 GMT",
@@ -1797,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "First Steps on a New Server",
      "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
      "pubDate": "Sun, 13 Dec 2026 14:28:14 +0000",
-     "summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 16 # Comments: 2",
+     "summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 41 # Comments: 26",
      "source": "Hacker News",
      "zh": "First Steps on a New Server"
     },
@@ -1810,18 +1826,18 @@ window.INDUSTRY_DATA = {
      "zh": "海贝 R6 III Ultimate Edition 音乐播放器上市，3298 元"
     },
     {
-     "title": "Has anyone written a complex software system with Claude?",
-     "link": "https://news.ycombinator.com/item?id=50876719",
-     "pubDate": "Sun, 13 Dec 2026 14:22:07 +0000",
-     "summary": "has anyone written a complex software system with Claude? does it work? how do you know the output is correct? Claude has (in my opinion) fallen off a cliff since that IPO - the hallucinations are becoming endemic and catastrophic - the only ai danger is its sheer incompetence and inability to do an",
+     "title": "A list of 300+ Android phones running iOS 16.7 to iOS 27",
+     "link": "https://hackios.appaiproxy.com/",
+     "pubDate": "Sun, 13 Dec 2026 14:21:09 +0000",
+     "summary": "Article URL: https://hackios.appaiproxy.com/ Comments URL: https://news.ycombinator.com/item?id=50876712 Points: 5 # Comments: 0",
      "source": "Hacker News",
-     "zh": "Has anyone written a complex software system with Claude?"
+     "zh": "A list of 300+ Android phones running iOS 16.7 to iOS 27"
     },
     {
      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
      "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
      "pubDate": "Sun, 13 Dec 2026 14:14:38 +0000",
-     "summary": "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=50876644 Points: 9 # Comments: 0",
+     "summary": "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=50876644 Points: 17 # Comments: 5",
      "source": "Hacker News",
      "zh": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot"
     },
@@ -1874,14 +1890,6 @@ window.INDUSTRY_DATA = {
      "zh": "综艺观察室，怎么越来越像《新老娘舅》"
     },
     {
-     "title": "Ask HN: Best Podcasts of 2026?",
-     "link": "https://news.ycombinator.com/item?id=50876124",
-     "pubDate": "Sun, 13 Dec 2026 13:22:22 +0000",
-     "summary": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint Comments URL: https://news.ycombinator.com/item?id=50876124 Points: 16 # Comments: 28",
-     "source": "Hacker News",
-     "zh": "Ask HN: Best Podcasts of 2026?"
-    },
-    {
      "title": "OpenAI 发布扩展黎曼猜想证明",
      "link": "https://www.solidot.org/story?sid=86154",
      "pubDate": "Sun, 13 Dec 2026 20:56:10 +0800",
@@ -1893,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "Apple's password reset is offline with error 503",
      "link": "https://iforgot.apple.com/",
      "pubDate": "Sun, 13 Dec 2026 12:37:27 +0000",
-     "summary": "Article URL: https://iforgot.apple.com/ Comments URL: https://news.ycombinator.com/item?id=50875702 Points: 66 # Comments: 22",
+     "summary": "Article URL: https://iforgot.apple.com/ Comments URL: https://news.ycombinator.com/item?id=50875702 Points: 83 # Comments: 24",
      "source": "Hacker News",
      "zh": "Apple's password reset is offline with error 503"
     },
@@ -1928,6 +1936,14 @@ window.INDUSTRY_DATA = {
      "summary": "Ben Cohen / Wall Street Journal : Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alp&ouml;ge, sees record enrollment of 70 students as AI transforms math &nbsp; &mdash;&nbsp; A notoriously difficult class at Harvard has never been more popular.&nbsp; Now its",
      "source": "Techmeme",
      "zh": "Harvard&apos;s Math 55, dubbed the world&apos;s hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (Ben Cohen/Wall Street Journal)"
+    },
+    {
+     "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+     "link": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+     "pubDate": "Sun, 13 Dec 2026 11:30:43 +0000",
+     "summary": "Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat Comments URL: https://news.ycombinator.com/item?id=50875205 Points: 72 # Comments: 42",
+     "source": "Hacker News",
+     "zh": "Engineered fabric cools skin by up to 12°C in extreme heat"
     },
     {
      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
@@ -1976,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "别到最后，双方终于弄明白了娃哈哈究竟属于谁，却发现消费者已经不属于娃哈哈了。",
      "source": "钛媒体",
      "zh": "宗馥莉，正在打一场没有赢家的战争"
-    },
-    {
-     "title": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500&apos;s top 10 gainers, each up over 100% (Financial Times)",
-     "link": "https://www.techmeme.com/261213/p11#a261213p11",
-     "pubDate": "Sun, 13 Dec 2026 04:35:05 -0500",
-     "summary": "Financial Times : A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% &nbsp; &mdash;&nbsp; Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
-     "source": "Techmeme",
-     "zh": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500&apos;s top 10 gainers, each up over 100% (Financial Times)"
     }
    ]
   },
@@ -1993,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "What the small water drop icon means on your Samsung Galaxy phone",
+     "link": "https://www.engadget.com/2338784/samsung-galaxy-phone-water-drop-icon-meaning/",
+     "pubDate": "Sun, 13 Dec 2026 15:00:00 +0000",
+     "summary": "Here's how to fix the problem.",
+     "source": "Engadget",
+     "zh": "What the small water drop icon means on your Samsung Galaxy phone"
+    },
     {
      "title": "4 limited-time perks you can get when you purchase a new Googlebook",
      "link": "https://www.engadget.com/2338783/googlebook-limited-time-perks-buying-new/",
@@ -2048,14 +2064,6 @@ window.INDUSTRY_DATA = {
      "summary": "After years of shooting full-frame and medium format, I found myself itching for something smaller.",
      "source": "DPReview",
      "zh": "Gear of the Year: The OM System PEN made me rethink what I need from a camera"
-    },
-    {
-     "title": "Change these 5 Samsung camera settings to get better quality photos",
-     "link": "https://www.engadget.com/2338767/change-samsung-camera-settings-for-better-photos/",
-     "pubDate": "Sun, 13 Dec 2026 13:45:00 +0000",
-     "summary": "Samsung smartphones take decent photos by default, but there are several settings you can tweak to get even more out of the camera hardware.",
-     "source": "Engadget",
-     "zh": "Change these 5 Samsung camera settings to get better quality photos"
     },
     {
      "title": "Huawei Pura X Max camera samples: A walk through Istanbul",
@@ -2242,6 +2250,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+     "link": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+     "pubDate": "Sun, 13 Dec 2026 15:00:00 GMT",
+     "summary": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
+     "source": "MarketWatch",
+     "zh": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week."
+    },
+    {
+     "title": "Icahn Enterprises faces mounting financial pressure as $1.4B debt payment looms",
+     "link": "https://seekingalpha.com/news/4681928-icahn-enterprises-faces-mounting-financial-pressure-as-1_4b-debt-payment-looms?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 13 Dec 2026 09:59:19 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Icahn Enterprises faces mounting financial pressure as $1.4B debt payment looms"
+    },
+    {
      "title": "Stocks sidestepping AI-driven volatility - Goldman",
      "link": "https://seekingalpha.com/news/4681927-stocks-sidestepping-ai-driven-volatility-goldman?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 13 Dec 2026 09:54:24 -0500",
@@ -2266,54 +2290,6 @@ window.INDUSTRY_DATA = {
      "zh": "财政部明年将发行超长期特别国债 支持“两重”建设“两新”工作"
     },
     {
-     "title": "不只是冬天的生意 冰雪消费的账本正在变厚",
-     "link": "https://finance.eastmoney.com/news/1352,202612133954378576.html",
-     "pubDate": "Sun, 13 Dec 2026 22:49:32 +0800",
-     "summary": "降雪叠加国际赛事，北京冰雪消费迎来旺季。从专业赛场到近郊滑雪场、商圈冰雪体验项目，多元供给丰富市民选择。北京商报记者日前调查发现， 冰雪不再是北方专属 ，不少南方城市布局室内冰雪场馆、冰雪主题活动，抢抓年轻消费群体，盘活本地休闲文旅资源，不靠天然雪也能掘金冰雪消费，打造差异化区域消费新赛道。 票根联动激活冬日消费 这个冬天，北京的促消费“先手棋”密集落子。北京将发放 2万张冰雪消费券 ，票根联动激活冬日消费。 线上推广也同步展开，北京市文化和旅游局在高德地图平台的“北京市”城市门户冬季内容上线，冰雪温泉主题游线路、京郊滑雪场指南、绿道冰雪地图等内容已在页面呈现；此外还推出“绿道寻冬趣·冰雪悦京",
-     "source": "东方财富股票",
-     "zh": "不只是冬天的生意 冰雪消费的账本正在变厚"
-    },
-    {
-     "title": "美国共和党参议员肯尼迪表示，参议院可能计划就黄仁勋一事质询鲁比奥和贝森特",
-     "link": "https://finance.eastmoney.com/news/1351,202612133954377969.html",
-     "pubDate": "Sun, 13 Dec 2026 22:49:27 +0800",
-     "summary": "美国共和党参议员肯尼迪表示，参议院可能计划就黄仁勋一事质询鲁比奥和贝森特。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国共和党参议员肯尼迪表示，参议院可能计划就黄仁勋一事质询鲁比奥和贝森特"
-    },
-    {
-     "title": "117.5亿美元！印度“药王”收购欧加隆，后者能否走出业绩颓势？",
-     "link": "https://finance.eastmoney.com/news/11228,202612133954378047.html",
-     "pubDate": "Sun, 13 Dec 2026 22:45:35 +0800",
-     "summary": "当地时间12月11日，印度药企太阳制药（Sun Pharma）宣布完成对知名跨国药企欧加隆（Organon）的收购。这笔企业价值高达 117.5亿美元 （约合人民币785亿元）、股权对价约39.9亿美元（约合人民币267亿元）的全现金交易正式落地后，欧加隆成为太阳制药的全资子公司。合并后的太阳制药年总营收达到约127亿美元，按市值计算跻身 全球制药企业25强 。 对于此次收购，太阳制药董事总经理Kirti Ganorkar表示：“现阶段，我们的首要任务是有序推进整合，在确保业务连续性的同时，保持卓越运营。我们将着力探索业务增长的新机遇，充分发挥全球商业化平台的优势。” 12月13日，《每日经济",
-     "source": "东方财富股票",
-     "zh": "117.5亿美元！印度“药王”收购欧加隆，后者能否走出业绩颓势？"
-    },
-    {
-     "title": "美国贸易代表格里尔表示：美国与加拿大的谈判仍有一些悬而未决的问题",
-     "link": "https://finance.eastmoney.com/news/1959,202612133954377763.html",
-     "pubDate": "Sun, 13 Dec 2026 22:44:43 +0800",
-     "summary": "美国贸易代表格里尔表示，美国与加拿大的谈判仍有一些悬而未决的问题。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国贸易代表格里尔表示：美国与加拿大的谈判仍有一些悬而未决的问题"
-    },
-    {
-     "title": "新华都一子公司缴纳税款及滞纳金合计近5508万元，不久前另一子公司刚缴纳税款1.3亿元",
-     "link": "https://finance.eastmoney.com/news/11215,202612133954379130.html",
-     "pubDate": "Sun, 13 Dec 2026 22:42:54 +0800",
-     "summary": "12月13日， 新华都 （002264）发布公告，公司下属子公司久爱致和(北京)科技有限公司（以下简称“久爱致和”）根据相关税收法律法规要求对涉税事项进行调整处理，久爱致和需缴纳税款3,729.46万元，滞纳金1,778.21万元， 合计5,507.67万元 。上述税款已全部缴纳完毕，滞纳金将于后续缴纳，本次缴纳税款事项不涉及行政处罚。 截至公告披露日，上述税款已全部缴纳完毕，滞纳金将于后续缴纳，本次缴纳税款事项不涉及行政处罚。 根据相关规定，上述事项不属于前期会计差错，不涉及前期财务数据追溯调整。本次缴纳的款项将计入公司2026年当期损益，对公司2026年度归属于上市公司股东净利润的具体影响",
-     "source": "东方财富股票",
-     "zh": "新华都一子公司缴纳税款及滞纳金合计近5508万元，不久前另一子公司刚缴纳税款1.3亿元"
-    },
-    {
-     "title": "格里尔：北美汽车、钢铁贸易方面与加拿大存在分歧",
-     "link": "https://finance.eastmoney.com/news/1351,202612133954376083.html",
-     "pubDate": "Sun, 13 Dec 2026 22:42:32 +0800",
-     "summary": "格里尔：北美 汽车 、 钢铁 贸易方面与加拿大存在分歧。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "格里尔：北美汽车、钢铁贸易方面与加拿大存在分歧"
-    },
-    {
      "title": "Armani is said to near deal to sell 15% stake by year-end",
      "link": "https://seekingalpha.com/news/4681925-armani-is-said-to-near-deal-to-sell-15-percent-stake-by-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 13 Dec 2026 09:36:03 -0500",
@@ -2336,14 +2312,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "‘Dunesday’ could deliver record $500M weekend for movie theaters"
-    },
-    {
-     "title": "Anthropic’s early investor calls for AI training pause as market pressures mount",
-     "link": "https://seekingalpha.com/news/4681922-anthropic-s-early-investor-calls-for-ai-training-pause-as-market-pressures-mount?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 13 Dec 2026 09:18:59 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Anthropic’s early investor calls for AI training pause as market pressures mount"
     },
     {
      "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
@@ -2376,14 +2344,6 @@ window.INDUSTRY_DATA = {
      "summary": "Thirteen people confirmed dead as a result of blasts outside Belgrade, with almost 2,000 injured",
      "source": "Financial Times",
      "zh": "Serbia seeks cause of arms factory explosions as death toll rises"
-    },
-    {
-     "title": "12月13日晚间央视新闻联播要闻集锦",
-     "link": "https://finance.eastmoney.com/news/1345,202612133954347588.html",
-     "pubDate": "Sun, 13 Dec 2026 21:00:08 +0800",
-     "summary": "今日摘要 习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会。 2013年以来，习近平主席多次出席或主持二十国集团领导人峰会，就世界经济与全球治理的共同关切，提出倡议、推动合作、传递信心。系列报道【新思想引领新征程】今天播出：笃行多边主义，建设共同发展的公正世界。 各地干部群众深入学习贯彻习近平总书记在中央经济工作会议上的重要讲话精神。 中共中央、国务院在南京举行2026年南京大屠杀死难者国家公祭仪式。 各地丰富市场供给，保障冬季“菜篮子”。 第十六届中国航展闭幕，成交额再创新高。 国际人士期待习近平主席出席二十国集团领导人第二十一次峰会。 日本民众举行集会反对日本政府扩军备武动向，呼吁反省",
-     "source": "东方财富资讯",
-     "zh": "12月13日晚间央视新闻联播要闻集锦"
     },
     {
      "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
@@ -2466,20 +2426,68 @@ window.INDUSTRY_DATA = {
      "zh": "Exxon to approve LNG plants in $45bn push to become global gas ‘powerhouse’"
     },
     {
-     "title": "12月13日晚间沪深上市公司重大事项公告最新快递",
-     "link": "https://finance.eastmoney.com/news/1345,202612133954345455.html",
-     "pubDate": "Sun, 13 Dec 2026 19:30:05 +0800",
-     "summary": "沪深两市多家上市公司12月13日晚间发布公司公告，以下为重要公告汇总。 【品大事】 冀中能源 ：涉嫌未按规定披露2025年度与关联方交易情况，公司及关联方被证监会立案 冀中能源 (000937)12月13日公告，公司及公司关联方 冀中能源 峰峰集团有限公司（简称“峰峰集团”）12月12日收到中国证监会下发的《立案告知书》，因涉嫌未按规定披露2025年度与关联方交易情况，中国证监会决定对公司及峰峰集团立案。经自查发现，2025年度，公司全资子公司与峰峰集团发生关联交易，公司未按规定进行信息披露。立案调查期间，公司将积极配合中国证监会的调查工作，并严格按照相关法律法规和监管要求及时履行信息披露义务",
-     "source": "东方财富资讯",
-     "zh": "12月13日晚间沪深上市公司重大事项公告最新快递"
-    },
-    {
      "title": "英伟达“只租不卖”转型的启示",
      "link": "https://wallstreetcn.com/articles/3787988",
      "pubDate": "Sun, 13 Dec 2026 19:09:53 +0800",
      "summary": "英伟达不再向海外区域性云服务商直接出售芯片——取而代之的，是一套由公司终身保留硬件所有权的“只租不卖”新模式。 当地时间2026年12月10日，英伟达CEO黄仁勋在提交给美国众议院情报委员会闭门听证会的书面陈述中披露了这一“端到端合规商业模式”，拟自最新一代Vera Rubin架构AI处理器起立即实施。 国盛证券分析师宋嘉吉在12月13日的最新研究中判断，此番转型通过“散单变整单”进一步强化了英伟达的产业链主导权，不仅将触发供应链利益再分配、重塑公司自身的营收节奏与利润结构，也将倒逼海外客户多元化布局，并推动国内算力国产替代提速。 市场影响正沿算力链条迅速传导。中游服务器代工厂的渠道自主权与定",
      "source": "华尔街见闻",
      "zh": "英伟达“只租不卖”转型的启示"
+    },
+    {
+     "title": "“买下”华盛顿！前白宫“AI沙皇”：Anthropic是最危险的公司",
+     "link": "https://wallstreetcn.com/articles/3787977",
+     "pubDate": "Sun, 13 Dec 2026 14:45:27 +0800",
+     "summary": "围绕人工智能监管主导权的博弈正演变为一场激烈的华盛顿游说战。前白宫人工智能与加密货币专员David Sacks日前公开指责AI巨头Anthropic正通过巨额资金进行“监管俘获”，试图利用严苛的合规门槛打压竞争对手与开源生态。 在最新一期All-In播客中，现任总统科学技术顾问委员会联合主席的David Sacks表示，Anthropic首席执行官Dario Amodei已在华盛顿建立起前所未有的跨党派影响力网络。这一表态紧随Amodei本周的公开声明——Amodei在文中承认推动了六个州的AI立法，Sacks并指出，Amodei也在文中坦承2025至2026年间曾在幕后阻击特朗普政府所希望推",
+     "source": "华尔街见闻",
+     "zh": "“买下”华盛顿！前白宫“AI沙皇”：Anthropic是最危险的公司"
+    },
+    {
+     "title": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20",
+     "link": "https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5?syn-25a6b1a6=1",
+     "pubDate": "Sun, 13 Dec 2026 05:00:17 GMT",
+     "summary": "The president will hold court at his Doral golf course as his standing at home and abroad is at a low point",
+     "source": "Financial Times",
+     "zh": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20"
+    },
+    {
+     "title": "Kremlin-backed fintech laundered $10bn using Tether",
+     "link": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
+     "pubDate": "Sun, 13 Dec 2026 05:00:09 GMT",
+     "summary": "Moscow’s A7 scheme leaned heavily on stablecoin USDT to help Russian businesses pay for imports despite western sanctions",
+     "source": "Financial Times",
+     "zh": "Kremlin-backed fintech laundered $10bn using Tether"
+    },
+    {
+     "title": "The horribly high cost of jerks at work",
+     "link": "https://www.ft.com/content/86dca238-6e84-4786-9bda-f6226d77ebf7?syn-25a6b1a6=1",
+     "pubDate": "Sun, 13 Dec 2026 05:00:09 GMT",
+     "summary": "There is growing evidence they cause measurable financial harm",
+     "source": "Financial Times",
+     "zh": "The horribly high cost of jerks at work"
+    },
+    {
+     "title": "AI退潮后资金挤爆“Cloud 9”！美银Hartnett：“美股最后的避风港”将是最佳做空对象",
+     "link": "https://wallstreetcn.com/articles/3787973",
+     "pubDate": "Sun, 13 Dec 2026 11:22:05 +0800",
+     "summary": "美股年内回报已经落后于现金，资金正高度拥挤在九只大盘避险股中。美国银行首席投资策略师Michael Hartnett在最新周报中发出警告：市场对经济“硬着陆”风险定价不足，一旦机构被迫减股买债，这些撑起大盘的避险蓝筹将成为最佳做空标的。 这已经是 Hartnett 在《Flow Show》周报里连续第九期维持\"避险\"立场。本期报告题为《Off Cloud 9》，报告中，他点名开市客、沃尔玛、礼来、伯克希尔哈撒韦、苹果、宝洁、渤健、Visa 和万事达，说这9大蓝筹股是资金扎堆的“Cloud 9”避风港。 自10月初以来，这九只股票等权重组合逆势大涨19%，同期标普500指数却下跌9%。在2026",
+     "source": "华尔街见闻",
+     "zh": "AI退潮后资金挤爆“Cloud 9”！美银Hartnett：“美股最后的避风港”将是最佳做空对象"
+    },
+    {
+     "title": "下周，欧英日一起加息？",
+     "link": "https://wallstreetcn.com/articles/3787974",
+     "pubDate": "Sun, 13 Dec 2026 11:02:22 +0800",
+     "summary": "下周，欧洲央行、英国央行与日本央行预计将同步加息，发达经济体正以协同的鹰派立场为2026年画上句号，以全面控制通胀。 继美联储和加拿大央行近期上调借贷成本后， 市场预期欧洲央行和英国央行将于周四采取行动，日本央行则将于周五紧随其后。这一系列举措凸显出七国集团（G7）在应对消费者价格上涨方面的强硬态度，进一步强化了投资者对于高利率环境将延续至2027年的预期。 此次全球货币政策的同步收紧，与今年年初各经济体分化的政策立场形成鲜明对比。2月下旬中东爆发冲突并导致能源价格飙升，成为促使央行政策转向的关键催化剂。随着借贷成本上升，投资者正密切研判新一轮紧缩周期对全球固定收益和股票市场的直接影响。 作为",
+     "source": "华尔街见闻",
+     "zh": "下周，欧英日一起加息？"
+    },
+    {
+     "title": "AI交易退潮，资金重回“旧经济”：美股价值股创2000年以来最大领先优势",
+     "link": "https://wallstreetcn.com/articles/3787972",
+     "pubDate": "Sun, 13 Dec 2026 09:51:25 +0800",
+     "summary": "美股价值股今年跑赢高成长股的幅度创2000年以来新高。据道琼斯市场数据，年初至今，罗素1000价值指数涨18%，同期罗素1000成长指数跌9.8%。 过去几年推动美股屡创新高的AI交易近期全面下挫，资金正大举涌入估值更低、现金流稳定的金融、能源、工业与公用事业等“老经济”板块避险。 罗素1000价值指数权重股显著受益：埃克森美孚今年涨27%，强生涨25%，沃尔玛涨超11%；坐拥铁路、糖果和儿童玩具业务的伯克希尔·哈撒韦A类股亦涨11%。 不过，部分分析师已发出警示：这轮反弹并非无懈可击，价值股也已不再便宜。 AI基建遇冷叠加加息，退潮远未结束 不少华尔街人士认为，近几周科技股重挫不同于过去两年",
+     "source": "华尔街见闻",
+     "zh": "AI交易退潮，资金重回“旧经济”：美股价值股创2000年以来最大领先优势"
     }
    ]
   },

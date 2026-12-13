@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 18:51:57",
+ "generated_at": "2026/12/13 19:12:32",
  "recent_days": 7,
  "industries": [
   {
@@ -1290,6 +1290,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "A distant star's dusty disk may hold a portrait of our solar system as a baby",
+     "link": "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby",
+     "pubDate": "Sun, 13 Dec 2026 11:00:00 +0000",
+     "summary": "Simulations suggest that PDS 70, a young star 370 light-years away, may offer a glimpse of what our solar system looked like as its planets formed.",
+     "source": "Space.com",
+     "zh": "A distant star's dusty disk may hold a portrait of our solar system as a baby"
+    },
+    {
      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
      "pubDate": "Sun, 13 Dec 2026 05:05:00 +0000",
@@ -1352,14 +1360,6 @@ window.INDUSTRY_DATA = {
      "summary": "On Dec. 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. Here's why it mattered.",
      "source": "Space.com",
      "zh": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century"
-    },
-    {
-     "title": "Too cold for meteors? How to make your camera watch the Geminid meteor shower for you",
-     "link": "https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you",
-     "pubDate": "Fri, 11 Dec 2026 21:00:00 +0000",
-     "summary": "The Geminid meteor shower peaks overnight on Dec. 13–14. Here's how to capture shooting stars without spending hours out in the cold.",
-     "source": "Space.com",
-     "zh": "Too cold for meteors? How to make your camera watch the Geminid meteor shower for you"
     },
     {
      "title": "Historical Wind Tunnel Gallery",
@@ -1754,6 +1754,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "百度前员工到《时代》年度人物：救世主，还是最危险的人？",
+     "link": "https://www.huxiu.com/article/4913149.html?f=rss",
+     "pubDate": "Sun, 13 Dec 2026 18:46:31 +0800",
+     "summary": "本文来自微信公众号： 书单SHUDAN ，作者：关注商业人生的→ 父亲因丙肝特效药晚到几年去世，成了达里奥一生的梦魇。他因此迷上奇点论，想用AI加速科学、改写生死。 他被《时代》评为2026年年度人物，但颁奖词里，却不全是好话。 “如果他能铺出这条路，阿莫代伊或许会被铭记为本世纪最关键的人物之一。如果他错了，他的名字可能被添进人类历史与神话里那串漫长的悲剧人物名单——他们的傲慢是坠落的前奏。” 达里奥·阿莫代伊计算过很多种死亡。 2009年，还在读博的他拿出1万美元积蓄，认真比较两个慈善项目：一个预防成人结核病，一个为非洲婴儿接种疫苗。 根据一番计算，他认定成年人更值得拯救。 “成年人拥有比婴",
+     "source": "虎嗅",
+     "zh": "百度前员工到《时代》年度人物：救世主，还是最危险的人？"
+    },
+    {
      "title": "Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools",
      "link": "https://www.wired.com/story/dyson-holiday-sale-december-2026/",
      "pubDate": "Sun, 13 Dec 2026 10:45:00 +0000",
@@ -1768,6 +1776,22 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 先摆一个数字对比。 截至2026年9月4日，美国食品药品监督管理局（FDA）季度更新的“AI赋能医疗器械”清单累计授权数量定格在1614项。放射科一家吃掉1230项，占76.2%；510(k)通道占96.2%；2025年单年335项创历史峰值。 但在这1614项里，有一个格子是空的：用于精神或心理疾病治疗的生成式AI产品，数量是0。 不是1，不是个位数，是0。 FDA设备评估和放射健康中心（CDRH）主任Michelle Tarver在2025年11月6日的数字健康顾问委员会上亲口承认：授权过的AI医疗器械“超过1200项”，但“没有一项涉",
      "source": "虎嗅",
      "zh": "AI 疗法为什么还没有获批：数字疗法的第二本账"
+    },
+    {
+     "title": "Unicode 联盟从微软接手 OpenType 规范，将于 2027 年完成移交",
+     "link": "https://www.ithome.com/1/041/226.htm",
+     "pubDate": "Sun, 13 Dec 2026 10:31:46 GMT",
+     "summary": "IT之家 12 月 13 日消息，当地时间 12 月 10 日，微软与 Unicode 联盟宣布，双方已达成协议，微软将 OpenType 规范的管理权移交给 Unicode 联盟，移交工作将于 2027 年完成。 OpenType 是一种字体格式，由微软和 Adobe 联合开发，是苹果公司 TrueType 字体格式的扩展。OpenType 的首个版本于 1997 年发布， OpenType 字体格式规范此前一直由微软负责维护 。 据介绍，多年来微软与包括 Adobe、苹果和谷歌在内的行业合作伙伴以及其他字体设计相关方持续合作，共同推动了该格式的发展。如今这四家公司携手支持将 OpenTyp",
+     "source": "IT之家",
+     "zh": "Unicode 联盟从微软接手 OpenType 规范，将于 2027 年完成移交"
+    },
+    {
+     "title": "金山办公 CEO 章庆元：员工用 AI 写 PPT 对企业的价值并不大",
+     "link": "https://www.ithome.com/1/041/225.htm",
+     "pubDate": "Sun, 13 Dec 2026 10:27:40 GMT",
+     "summary": "IT之家 12 月 13 日消息，据睿见 Economy 消息，第二十四届《中国企业家》影响力企业家年会于 12 月 11 日-13 日在北京举行，金山办公 CEO 章庆元出席并演讲。 IT之家从原报道获悉，章庆元表示，AI 其实已经发展了很多年，很多用户和企业也都开始在内部投入、使用 AI 产品。但他发现一个问题：员工个人用 AI 用得很开心，企业用下来，感觉却跟每个员工的个体体验不一样。 这名 CEO 认为，这种问题本质上是因为员工个体和企业的关注点不一样，员工可能关心的是少加班，而企业首先关心的是 AI 能不能帮它提效、增收、降本，还关心可控、可运营、安全等，以及是不是对业务真的有帮助。",
+     "source": "IT之家",
+     "zh": "金山办公 CEO 章庆元：员工用 AI 写 PPT 对企业的价值并不大"
     },
     {
      "title": "身陷「甩卖」传闻，万豪中国冤不冤？",
@@ -1866,18 +1890,10 @@ window.INDUSTRY_DATA = {
      "zh": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500&apos;s top 10 gainers, each up over 100% (Financial Times)"
     },
     {
-     "title": "国盾量子发布国产量子计算操作系统 ez-Q OS，两条指令完成量子比特翻转再测量",
-     "link": "https://www.ithome.com/1/041/211.htm",
-     "pubDate": "Sun, 13 Dec 2026 09:34:30 GMT",
-     "summary": "IT之家 12 月 13 日消息，据上海证券报报道，12 月 13 日，国盾量子在 2026 量子科技和产业大会上正式发布国产量子计算操作系统 ez-Q OS，该项成果技术来源于中国科学技术大学。 报道提到，长期以来，量子计算实验高度依赖科研人员的专业经验。以基础操作“翻转量子比特，再测量”为例，看似简单，背后涉及解析指令、匹配硬件通道、调取校准参数、生成控制波形，以及协调多台仪器同步输出与采集信号等一系列复杂流程。如今借助 ez-Q OS， 用户仅需输入 2 条指令即可完成上述操作 。 据介绍，ez-Q OS 提供全栈式量子计算操作环境， 功能覆盖自动校准、实时反馈控制、实验测量、任务调度和",
-     "source": "IT之家",
-     "zh": "国盾量子发布国产量子计算操作系统 ez-Q OS，两条指令完成量子比特翻转再测量"
-    },
-    {
      "title": "Ace Music V1 Flash: Local open weight text to song",
      "link": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
      "pubDate": "Sun, 13 Dec 2026 09:30:38 +0000",
-     "summary": "Article URL: https://github.com/ACE-Music/ACE-Music-V1-Flash Comments URL: https://news.ycombinator.com/item?id=50874344 Points: 16 # Comments: 10",
+     "summary": "Article URL: https://github.com/ACE-Music/ACE-Music-V1-Flash Comments URL: https://news.ycombinator.com/item?id=50874344 Points: 19 # Comments: 13",
      "source": "Hacker News",
      "zh": "Ace Music V1 Flash: Local open weight text to song"
     },
@@ -1896,22 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 中信出版 ，作者：阿信 2026年12月13日，第13个国家公祭日。距离那个冬天，已经过去了89年。 89年，足以覆盖大部分人的一生。就在今年12月3日，南京大屠杀幸存者阮定东离世，享年89岁。1937年，他还是襁褓中的婴儿。老人生前曾说：“有我们这些幸存者在，侵略历史想赖是赖不掉的。” 今年10月7日上午，另一位南京大屠杀幸存者郭秀兰在家中离世，享年94岁。 那一年她只有5岁。12月13日日军进城后，某天上午九十点钟，三个日本兵闯进巷子。父母带着她和两个妹妹，和近百名邻居一起，躲进张龙桥附近的一个防空洞。孩子的哭声暴露了位置，日军站在洞口，用机枪朝洞里扫射了半个小时。 ",
      "source": "虎嗅",
      "zh": "89年过去，南京大屠杀幸存者只剩19位"
-    },
-    {
-     "title": "消息称比亚迪天神之眼辅助驾驶明年将在欧洲正式启用，包含城市领航",
-     "link": "https://www.ithome.com/1/041/198.htm",
-     "pubDate": "Sun, 13 Dec 2026 09:17:28 GMT",
-     "summary": "IT之家 12 月 13 日消息，博主 @向北不断电 今日爆料称，明年（2027 年）天神之眼将在欧洲正式启用，包含城市领航。 据IT之家此前报道，比亚迪汽车于 11 月 14 日公布的最新数据显示， 其辅助驾驶车型保有量已超过 419 万辆 ， 天神之眼系统每天生成的数据量超过 2.6 亿公里 。 比亚迪执行副总裁李柯在 2026 巴黎车展上披露，比亚迪将在欧洲大规模投资制造， 比亚迪匈牙利工厂计划在今年第四季度启动大规模生产 。同时，比亚迪也将在欧洲建立第二、第三工厂。 12 月 8 日，比亚迪表示， 公司计划于 2027 年底前在欧洲 30 多个国家建设 3000 座闪充站 。",
-     "source": "IT之家",
-     "zh": "消息称比亚迪天神之眼辅助驾驶明年将在欧洲正式启用，包含城市领航"
-    },
-    {
-     "title": "算力签在纸上，四道门砍掉八成",
-     "link": "https://www.huxiu.com/article/4913138.html?f=rss",
-     "pubDate": "Sun, 13 Dec 2026 17:03:43 +0800",
-     "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中ivan｜泇鸣 内蒙古乌兰察布签下的算力中心项目，机架规模超过700万架，IT负荷超过25GW。 这个数单看没有参照。放三个数在旁边，参照就出来了。 全国在用的标准机架，截至2026年3月底是1445万架。一个城市签的机架，相当于全国的48%。全国在运的数据中心IT负载，2025年是20.6GW。一个城市签的负荷，是全国的121%。 再看美国得州。电网运营商ERCOT的并网队列里排着429个数据中心项目，其中286个尚未确定客户，占66.7%；另有18个项目、合计11GW的用电需求被推迟接入。 三个数放在一起，指向同一件事：算力项目的“签约量”和“",
-     "source": "虎嗅",
-     "zh": "算力签在纸上，四道门砍掉八成"
     },
     {
      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
@@ -2001,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Weekly poll: What do you think about the Xiaomi 18? Would you rather have it or the Xiaomi 18 Pro?",
+     "link": "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_xiaomi_18_would_you_rather_have_it_or_the_xiaomi_18_pro-news-75856.php",
+     "pubDate": "Sun, 13 Dec 2026 12:02:02 +0100",
+     "summary": "We ran two polls for the Xiaomi 18 Pro and the 18 Pro Max. The first one was after the Pro pair was announced in China and was won by the larger phone. The second poll was after the steep global pricing was unveiled and the smaller, cheaper 18 Pro took the win. But did it win because it was smaller ",
+     "source": "GSMArena",
+     "zh": "Weekly poll: What do you think about the Xiaomi 18? Would you rather have it or the Xiaomi 18 Pro?"
+    },
     {
      "title": "Tested: How much data does Spotify really use, and 3 ways to cut it",
      "link": "https://www.androidauthority.com/save-data-on-spotify-3744029/",
@@ -2130,14 +2138,6 @@ window.INDUSTRY_DATA = {
      "zh": "Here’s why Apple TV gaming isn’t more prominent, despite the powerful hardware"
     },
     {
-     "title": "The Samsung Galaxy S26 is down to $705",
-     "link": "https://www.gsmarena.com/the_samsung_galaxy_s26_is_down_to_705-news-75883.php",
-     "pubDate": "Sat, 12 Dec 2026 20:32:02 +0100",
-     "summary": "At the start of the Black Friday sale, the Samsung Galaxy S26 12/256GB was selling for $850. That later dropped to $800 for Cyber Monday, but we can do even better. The vanilla S26 is currently $705 on Walmart. This is only for the 256GB model, however, as Walmart doesn’t have 512GB units in stock. ",
-     "source": "GSMArena",
-     "zh": "The Samsung Galaxy S26 is down to $705"
-    },
-    {
      "title": "Gemini Live redesign now lets you talk and type in real time",
      "link": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/",
      "pubDate": "Sat, 12 Dec 2026 19:14:06 +0000",
@@ -2258,14 +2258,6 @@ window.INDUSTRY_DATA = {
      "zh": "“买下”华盛顿！前白宫“AI沙皇”：Anthropic是最危险的公司"
     },
     {
-     "title": "欧英日央行，下周或集体加息",
-     "link": "http://www.eeo.com.cn/2026/1213/1124275.shtml",
-     "pubDate": "Sun, 13 Dec 2026 14:26:10 +0800",
-     "summary": "中新经纬12月13日电 据彭博社12月13日报道，下周，英国央行、欧洲央行和日本央行预计都将加息，推动通胀重新回到可控水平。 报道称，英国央行预计将实施中东冲突爆发以来的第二次加息，欧洲央行则是冲突以来的第三次加息，二者都将在周四(当地时间12月17日)采取行动。 市场预计，日本央行将在周五(当地时间12月18日)跟进加息，经济学家预计，该行将把政策利率上调25个基点至1.5% 本周，美联储和加拿大央行相...",
-     "source": "经济观察网",
-     "zh": "欧英日央行，下周或集体加息"
-    },
-    {
      "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
      "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
      "pubDate": "Sun, 13 Dec 2026 06:00:01 GMT",
@@ -2280,14 +2272,6 @@ window.INDUSTRY_DATA = {
      "summary": "Germany’s auto slump is helping defense firms find skilled workers as they race to expand production, the CEO of tank transmission maker RENK told CNBC.",
      "source": "CNBC",
      "zh": "Auto industry slump gives booming defense sector a hiring boost"
-    },
-    {
-     "title": "AI重构汽车研发：效率红利背后的边界在哪",
-     "link": "http://www.eeo.com.cn/2026/1213/1124155.shtml",
-     "pubDate": "Sun, 13 Dec 2026 13:11:07 +0800",
-     "summary": "在汽车行业竞争转向体系能力比拼的背景下，AI大模型、Agent工具正在深度改造车企的研发全流程。但AI幻觉、数据局限、量产一致性等风险，也让行业开始思考AI的应用边界。",
-     "source": "经济观察网",
-     "zh": "AI重构汽车研发：效率红利背后的边界在哪"
     },
     {
      "title": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20",
@@ -2488,6 +2472,22 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Ryanair, Wizz Air, Jet2 report data breaches affecting over half a million customers"
+    },
+    {
+     "title": "Microsoft 365 outage hits desktop clients, company says",
+     "link": "https://seekingalpha.com/news/4681911-microsoft-365-outage-hits-desktop-clients?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 12 Dec 2026 12:01:42 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Microsoft 365 outage hits desktop clients, company says"
+    },
+    {
+     "title": "Why the largest used car auction in the U.S. isn&apos;t worried about Carvana",
+     "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+     "pubDate": "Sat, 12 Dec 2026 12:00:01 GMT",
+     "summary": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
+     "source": "CNBC",
+     "zh": "Why the largest used car auction in the U.S. isn&apos;t worried about Carvana"
     }
    ]
   },
@@ -2497,6 +2497,14 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Geminid meteor shower peaks under moonless skies: How to spot up to 120 shooting stars per hour",
+     "link": "https://www.livescience.com/space/meteoroids/geminid-meteor-shower-peaks-under-moonless-skies-how-to-spot-up-to-120-shooting-stars-per-hour",
+     "pubDate": "Sun, 13 Dec 2026 11:00:00 +0000",
+     "summary": "The Geminids, the year's most prolific meteor shower, peaks in the early hours of Dec. 14, when up to 120 shooting stars per hour may be visible in moonless skies.",
+     "source": "Live Science",
+     "zh": "Geminid meteor shower peaks under moonless skies: How to spot up to 120 shooting stars per hour"
+    },
     {
      "title": "What would it take to swing all the way around a swing set?",
      "link": "https://www.livescience.com/physics-mathematics/what-would-it-take-to-swing-all-the-way-around-a-swing-set",
@@ -2584,14 +2592,6 @@ window.INDUSTRY_DATA = {
      "summary": "The famous ancient Egyptian queen's life after her husband’s death is largely unknown",
      "source": "Live Science",
      "zh": "What happened to Nefertiti?"
-    },
-    {
-     "title": "Inflammation linked to mitochondria may explain lupus and Crohn's disease, early study hints",
-     "link": "https://www.livescience.com/health/immune-system/inflammation-linked-to-mitochondria-may-explain-lupus-and-crohns-disease-early-study-hints",
-     "pubDate": "Fri, 11 Dec 2026 22:10:00 +0000",
-     "summary": "A protein in mitochondria, the powerhouses of cells, has a second job that may explain inflammation in autoimmune diseases.",
-     "source": "Live Science",
-     "zh": "Inflammation linked to mitochondria may explain lupus and Crohn's disease, early study hints"
     },
     {
      "title": "From Earth, a new view of the universe",

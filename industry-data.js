@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 15:51:59",
+ "generated_at": "2026/12/13 16:12:04",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,6 +1746,38 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Lazada 泰国跨境店履约时效压到几天，小团队排期怎么排得过来？",
+     "link": "https://www.baijing.cn/question/639401",
+     "pubDate": "Sun, 13 Dec 2026 07:59:32 +0000",
+     "summary": "我们做泰国跨境店，主卖手机配件，团队只有 4 个人：1 个运营、1 个客服兼审单、2 个负责打包对接货代。上个月 Lazada 泰国站后台提示履约时效考核收紧，我们店铺平均发货时长从 2.1 天掉到 3.4 天，超时订单占比升到 8% 左右，店铺流量也跟着下滑。已经试过把打包环节外包给曼谷海外仓，但对接和库存同步又占掉运营一半时间，客服白天还要处理泰语咨询根本排不开。现在纠结的是：是先补一个人专门盯履约，还是把海外仓全托管、自己只留运营和客服？想听听同样小团队做泰国跨境的，人手和排期上怎么取舍。",
+     "source": "白鲸出海",
+     "zh": "Lazada 泰国跨境店履约时效压到几天，小团队排期怎么排得过来？"
+    },
+    {
+     "title": "实测GPT-6.3 Astra：VibeResearch，等来了它的Persistent Mode",
+     "link": "https://www.tmtpost.com/8238444.html",
+     "pubDate": "Sun, 13 Dec 2026 15:47:23 +0800",
+     "summary": "单次任务最长可设置24小时的执行时间。",
+     "source": "钛媒体",
+     "zh": "实测GPT-6.3 Astra：VibeResearch，等来了它的Persistent Mode"
+    },
+    {
+     "title": "两场负作用代言，波司登营销部年终奖要没了",
+     "link": "https://www.tmtpost.com/8238427.html",
+     "pubDate": "Sun, 13 Dec 2026 15:47:21 +0800",
+     "summary": "营销部心在滴血，消费者钱包在观望",
+     "source": "钛媒体",
+     "zh": "两场负作用代言，波司登营销部年终奖要没了"
+    },
+    {
+     "title": "岚图汽车换帅，卢放留下了怎样的家底？",
+     "link": "https://www.tmtpost.com/8238453.html",
+     "pubDate": "Sun, 13 Dec 2026 15:47:20 +0800",
+     "summary": "岚图汽车换帅，卢放留下了怎样的家底？",
+     "source": "钛媒体",
+     "zh": "岚图汽车换帅，卢放留下了怎样的家底？"
+    },
+    {
      "title": "传音推出 itel VistaTab 32 平板：11 英寸 2.5K 屏幕、联发科 Helio G200 芯片",
      "link": "https://www.ithome.com/1/041/179.htm",
      "pubDate": "Sun, 13 Dec 2026 07:47:01 GMT",
@@ -1946,44 +1978,12 @@ window.INDUSTRY_DATA = {
      "zh": "德国独立站红人营销 CPA 涨到 38 欧，是红人报价问题还是选品问题？"
     },
     {
-     "title": "M-Pesa 收款通道突然要求补充合规材料，肯尼亚这波规则变化怎么应对？",
-     "link": "https://www.baijing.cn/question/639395",
-     "pubDate": "Sun, 13 Dec 2026 05:50:11 +0000",
-     "summary": "我们做肯尼亚市场的 B2C 电商，团队 12 人，月交易额大概 8 万美元，主用 M-Pesa 收款，接的是 Daraja API。上周开始，部分订单在 STK Push 回调后进入待结算状态，比例从平时的 2% 涨到 11%，客服那边也收到用户反馈说付款后没到账。我们查了后台，怀疑跟最近 M-Pesa 对商户账户实名信息和业务用途的补充核验有关，但官方文档写得很笼统。已经试过重新提交 KYC 资料、换了短码测试，还是卡在结算审核这一步。想问问有在肯尼亚落地的同行，你们是怎么判断这次规则变化具体卡在哪一环的？",
-     "source": "白鲸出海",
-     "zh": "M-Pesa 收款通道突然要求补充合规材料，肯尼亚这波规则变化怎么应对？"
-    },
-    {
      "title": "Memory safe C and C++, checked at compile time",
      "link": "https://safe-c-project.github.io/",
      "pubDate": "Sun, 13 Dec 2026 05:21:47 +0000",
-     "summary": "Article URL: https://safe-c-project.github.io/ Comments URL: https://news.ycombinator.com/item?id=50873078 Points: 68 # Comments: 19",
+     "summary": "Article URL: https://safe-c-project.github.io/ Comments URL: https://news.ycombinator.com/item?id=50873078 Points: 78 # Comments: 24",
      "source": "Hacker News",
      "zh": "Memory safe C and C++, checked at compile time"
-    },
-    {
-     "title": "OriDomi – fold the DOM like paper",
-     "link": "https://oridomi.dmotz.net/",
-     "pubDate": "Sun, 13 Dec 2026 05:05:25 +0000",
-     "summary": "Article URL: https://oridomi.dmotz.net/ Comments URL: https://news.ycombinator.com/item?id=50873021 Points: 21 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "OriDomi – fold the DOM like paper"
-    },
-    {
-     "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-     "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-     "pubDate": "Sun, 13 Dec 2026 04:34:55 +0000",
-     "summary": "Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md Comments URL: https://news.ycombinator.com/item?id=50872883 Points: 54 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection"
-    },
-    {
-     "title": "Ask HN: What Are You Optimistic About?",
-     "link": "https://news.ycombinator.com/item?id=50872798",
-     "pubDate": "Sun, 13 Dec 2026 04:16:47 +0000",
-     "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about) Comments URL: https://news.ycombinator.com/item?id=50872798 Points: 29 # Comments: 28",
-     "source": "Hacker News",
-     "zh": "Ask HN: What Are You Optimistic About?"
     }
    ]
   },
@@ -1993,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Deals: Pixel 11 phones pair discounts with a free watch or buds, Poco X8 Pro and Pro Max also on sale",
+     "link": "https://www.gsmarena.com/deals_pixel_11_phones_pair_discounts_with_a_free_watch_or_buds_poco_x8_pro_and_pro_max_also_on_sale-news-75879.php",
+     "pubDate": "Sun, 13 Dec 2026 09:02:02 +0100",
+     "summary": "This week, we look at more than just discounts – several of the offers include freebies like TWS buds or even a smartwatch. The Google Pixel 11 Pro XL starts at £1,050 for the base 12/256GB model. Note that this year only 512GB models and above have 16GB of RAM. Here’s how the Pixel 11 Pro XL compar",
+     "source": "GSMArena",
+     "zh": "Deals: Pixel 11 phones pair discounts with a free watch or buds, Poco X8 Pro and Pro Max also on sale"
+    },
     {
      "title": "Phones of the year poll results: here are your favorite flagship, foldable and compact phones of 2026",
      "link": "https://www.gsmarena.com/readers_choice_results_here_are_your_favorite_flagship_foldable_and_compact_phones_of_2026-news-75853.php",
@@ -2138,14 +2146,6 @@ window.INDUSTRY_DATA = {
      "zh": "Apple Pay gets another way to buy now and pay later"
     },
     {
-     "title": "Motorola's next earbuds have built-in cameras, here's what they look like",
-     "link": "https://www.gsmarena.com/motorolas_next_earbuds_have_builtin_cameras_heres_what_they_look_like-news-75890.php",
-     "pubDate": "Sat, 12 Dec 2026 18:02:02 +0100",
-     "summary": "Motorola introduced the Moto Buds Loop, its first open-ear earbuds, back in April 2025. Now, an image of what looks like their successor has surfaced, and this pair reportedly comes with a camera built into each earbud. Motorola hasn't named the new earbuds yet, but they could end up being called th",
-     "source": "GSMArena",
-     "zh": "Motorola's next earbuds have built-in cameras, here's what they look like"
-    },
-    {
      "title": "Matic made the iPhone of robot vacuums, and now it’s giving us a look at what’s next",
      "link": "https://9to5mac.com/2026/12/12/matic-home-robot-spring-2027/",
      "pubDate": "Sat, 12 Dec 2026 16:33:49 +0000",
@@ -2242,52 +2242,60 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "2连板冰山冷热：2026年截至目前冰雪场馆业务尚未确认收入",
-     "link": "https://stock.eastmoney.com/news/11215,202612133954312195.html",
-     "pubDate": "Sun, 13 Dec 2026 15:38:27 +0800",
-     "summary": "冰山冷热 (000530.SZ)公告称，公司股票连续两个交易日收盘价格涨幅偏离值累计超20%，属于股票交易异常波动。 公司关注到近期市场对“ 冰雪经济 ”、“ 数据中心 液冷”相关热点概念关注度较高。经核查，公司2026年截至目前冰雪场馆业务尚未确认收入，对公司2026年度营业收入、利润影响较小；公司产品不涉及造雪机。 同时，公司液冷相关业务主要处于研发试制、初步推广阶段，相关产品2026年收入低于100万元，营收占比极低，部分产品可投入商用时间尚不确定，不会对公司经营业绩产生重大影响。 （文章来源：财联社）",
+     "title": "锐科激光：筹划向特定对象发行股票",
+     "link": "https://finance.eastmoney.com/news/11215,202612133954315215.html",
+     "pubDate": "Sun, 13 Dec 2026 15:55:00 +0800",
+     "summary": "锐科激光 (300747)12月13日公告，公司正在筹划向特定对象发行A股股票事项，公司拟向不超过35名特定投资者发行股票，募集资金拟用于公司项目建设和日常经营，本次向特定对象拟发行的股票数量不超过发行前公司股本总数的30%。目前向特定对象发行股票方案正在筹划阶段，尚需经公司董事会、股东会审议及国家相关监管部门批准，能否取得上述批准及最终取得时间存在不确定性。 （文章来源：人民财讯）",
      "source": "东方财富股票",
-     "zh": "2连板冰山冷热：2026年截至目前冰雪场馆业务尚未确认收入"
+     "zh": "锐科激光：筹划向特定对象发行股票"
     },
     {
-     "title": "金丹科技：拟投资20.41亿元建设年产25万吨高纯L-乳酸项目",
-     "link": "https://finance.eastmoney.com/news/11219,202612133954311653.html",
-     "pubDate": "Sun, 13 Dec 2026 15:34:41 +0800",
-     "summary": "金丹科技 (300829.SZ)公告称，公司董事会审议通过议案，拟以自筹资金及 银行 贷款投资建设“ 年产25万吨高纯L-乳酸项目 ”， 总投资预计约20.41亿元 。项目分两期建设，每期年产12.5万吨，一期投资12.41亿元，建设周期预计24个月。项目位于河南省周口市郸城县高新区，建成后将新增年产25万吨高纯L-乳酸产能，主要用于满足公司下游聚乳酸项目原料需求及对外销售。本次投资尚需提交股东会审议。 （文章来源：财联社）",
+     "title": "封关近一年，境外旅客热“游”海南这片海",
+     "link": "https://finance.eastmoney.com/news/1355,202612133954315080.html",
+     "pubDate": "Sun, 13 Dec 2026 15:53:19 +0800",
+     "summary": "中新社海口12月13日电 题：封关近一年，境外旅客热“游”海南这片海 中新社记者黄欣欣 在海南海口经营帆船帆板运动俱乐部十余年的戴军，今年多了一项新技能——熟练使用 人工智能 软件“豆包”翻译外语。 近日，记者在海口西秀海滩见到他时，他正和新加坡游客线上沟通，“这位家长想带孩子来体验帆船，等风小一些我通知他们过来”。 戴军介绍，类似的游客今年明显多了起来。“以前少见的外国散客今年几乎每个月都有，来自俄罗斯、新加坡、法国、瑞士等地。”他说，甚至有外籍旅客在海口转机，特意留出几小时空档来海边体验帆板。 语言不通曾是挡在戴军和团队教练面前的一道坎。尤其是面对今年激增的俄罗斯游客，他们摸索出一套方法，",
      "source": "东方财富股票",
-     "zh": "金丹科技：拟投资20.41亿元建设年产25万吨高纯L-乳酸项目"
+     "zh": "封关近一年，境外旅客热“游”海南这片海"
     },
     {
-     "title": "厦门空港：翔安机场计划2027年1月21日投运 高崎机场同步关闭",
-     "link": "https://finance.eastmoney.com/news/11215,202612133954311583.html",
-     "pubDate": "Sun, 13 Dec 2026 15:33:04 +0800",
-     "summary": "12月13日， 厦门空港 公告称，根据控股股东厦门翔业集团公告，翔安 机场 已具备投用条件，计划于2027年1月21日零时起投入运营，届时公司运营的厦门高崎国际 机场 将同步关闭。公司拟通过“专业化经营+资产购买+资产 租赁 ”组合模式参与翔安 机场 经营，目前正有序推进转场相关工作，后续将依规履行信息披露义务。 （文章来源：每日经济新闻）",
+     "title": "*ST动力首次公告“面值退”风险",
+     "link": "https://finance.eastmoney.com/news/11215,202612133954314917.html",
+     "pubDate": "Sun, 13 Dec 2026 15:52:49 +0800",
+     "summary": "*ST动力 公告，2026年12月11日，公司股票收盘价为0.99元/股，公司股票收盘价首次低于1元。 根据《深圳证券交易所创业板股票上市规则(2026年修订)》第10.2.3条的规定，上市公司首次出现股票收盘价低于1元情形的，应当在次一交易日披露公司股票可能被终止上市的 风险提示 公告。根据第10.2.1条的规定，若公司出现连续二十个交易日的股票收盘价均低于1元，公司股票将被终止上市。 本次公告为公司股票存在可能因股价低于面值被终止上市的第一次 风险提示 公告。 （文章来源：财闻）",
      "source": "东方财富股票",
-     "zh": "厦门空港：翔安机场计划2027年1月21日投运 高崎机场同步关闭"
+     "zh": "*ST动力首次公告“面值退”风险"
     },
     {
-     "title": "博迈科：全资子公司签订22-28亿元FPSO上部模块建造合同",
-     "link": "https://finance.eastmoney.com/news/11215,202612133954311422.html",
-     "pubDate": "Sun, 13 Dec 2026 15:33:04 +0800",
-     "summary": "博迈科 (603727.SH)公告称，公司全资子公司天津 博迈科 与SBM及SBM集团关联公司签署海上浮式生产储卸油船(FPSO)上部模块建造合同，合同金额约22-28亿元，涵盖设计、采购及建造等工作。合同自签字后生效，计划2030年4月完工，将为公司当期及未来业绩产生积极影响。 （文章来源：财联社）",
+     "title": "*ST启环：股价连续10个交易日低于1元 存终止上市风险",
+     "link": "https://finance.eastmoney.com/news/11215,202612133954314866.html",
+     "pubDate": "Sun, 13 Dec 2026 15:49:18 +0800",
+     "summary": "每经AI快讯，12月13日，*ST启环公告称，截至2026年12月11日，公司股票收盘价已连续十个交易日低于1元，若连续20个交易日收盘价低于1元，公司股票将被深交所终止上市交易，且不进入退市整理期。截至2026年9月30日，公司归属于母公司净资产为-32.51亿元，2026年度经审计归母净资产仍为负值、财务报告被出具非标准审计意见的可能性较高，年报披露后终止上市可能性较高。目前公司处于预重整阶段，法院暂未受理重整申请，能否进入重整程序存在重大不确定性。 （文章来源：每日经济新闻）",
      "source": "东方财富股票",
-     "zh": "博迈科：全资子公司签订22-28亿元FPSO上部模块建造合同"
+     "zh": "*ST启环：股价连续10个交易日低于1元 存终止上市风险"
     },
     {
-     "title": "中国银河策略：政策暖风来临 如何博弈A股？",
-     "link": "https://finance.eastmoney.com/news/1344,202612133954310324.html",
-     "pubDate": "Sun, 13 Dec 2026 15:30:08 +0800",
-     "summary": "本周A股行情： （1）本周（12月7日-12月11日），A股市场震荡分化。全A指数上涨0.69%，中证1000、上证指数录得上涨，涨幅分别为1.09%、0.29%，北证50、创业板指跌幅居前，分别下跌2.21%、1.58%。（2）从风格来看，本周市场风格向中小盘消费切换，沪深300（-0.40%）表现弱于中证1000（+1.09%）；消费、周期风格表现较强，分别涨3.42%、2.64%，金融、成长风格表现偏弱。（3）从行业来看，本周一级行业多数上涨。 美容护理 、 社会服务 、 商贸零售 涨幅靠前； 通信 、国防 军工 、 电子 跌幅靠前。 本周资金流向： （1）A股交投活跃度回落。本周日均成",
+     "title": "皓宸医疗再陷“零对价”合同无效纠纷，原告主张损害其债权，德伦医疗51%股权遭冻结",
+     "link": "https://finance.eastmoney.com/news/11215,202612133954314569.html",
+     "pubDate": "Sun, 13 Dec 2026 15:49:05 +0800",
+     "summary": "12月11日晚间， 皓宸医疗 (002622)发布公告称，公司收到全资子公司植钰医疗转发的广州市越秀区人民法院《传票》《民事裁定书》等文书。 本案为确认合同无效纠纷，尚未开庭审理，所涉2022年无偿转让合同金额为0元。 具体来看，原告浙江浙捌仙女湖企业管理合伙企业（有限合伙）向法院申请保全，法院裁定 冻结植钰医疗持有的德伦医疗51%股权 ；紫金财产保险股份有限公司深圳分公司为保全提供信用担保。 据起诉状，德伦医疗51%股权系 皓宸医疗 核心优质资产。公告显示，其2025年度营业收入6.38亿元， 占公司2025年度经审计营业收入的90.74% ；被冻结股权对应注册资本2652万元。 本案被告为",
      "source": "东方财富股票",
-     "zh": "中国银河策略：政策暖风来临 如何博弈A股？"
+     "zh": "皓宸医疗再陷“零对价”合同无效纠纷，原告主张损害其债权，德伦医疗51%股权遭冻结"
     },
     {
-     "title": "美墨或在G20峰会期间难达成贸易协议",
-     "link": "https://finance.eastmoney.com/news/1351,202612133954310289.html",
-     "pubDate": "Sun, 13 Dec 2026 15:27:10 +0800",
-     "summary": "一名美国政府高级官员12日说，美国正在继续与墨西哥进行贸易谈判，但预计双方不会在二十国集团（G20）领导人第二十一次峰会期间宣布达成协议。贸易专家指出，华盛顿意在向墨西哥施加压力，同时维持谈判进程。 据路透社报道，墨西哥总统辛鲍姆此前希望与美国总统特朗普在峰会期间就降低 汽车 、 钢铁 和 铝 产品关税达成协议，这些是两国高度融合的制造业供应链中的核心产业，但上述不愿公开姓名的官员的话令辛鲍姆的希望蒙上阴影。（新华社） （文章来源：新华社）",
+     "title": "金丹科技：拟逾20亿元投资建设年产25万吨高纯L-乳酸项目",
+     "link": "https://finance.eastmoney.com/news/11219,202612133954314452.html",
+     "pubDate": "Sun, 13 Dec 2026 15:49:00 +0800",
+     "summary": "金丹科技 (300829)12月13日公告，公司董事会会议审议通过了《关于投资建设年产25万吨高纯L-乳酸项目的议案》，同意公司以自筹资金及 银行 贷款投资建设“年产25万吨高纯L-乳酸项目”，项目总投资预计约为20.41亿元。项目分两期建设，每期投资建设年产12.5万吨高纯L-乳酸项目装置。 （文章来源：人民财讯）",
      "source": "东方财富股票",
-     "zh": "美墨或在G20峰会期间难达成贸易协议"
+     "zh": "金丹科技：拟逾20亿元投资建设年产25万吨高纯L-乳酸项目"
+    },
+    {
+     "title": "房企发债融资迎新规！专家解读来了",
+     "link": "https://stock.eastmoney.com/news/11219,202612133954312536.html",
+     "pubDate": "Sun, 13 Dec 2026 15:36:39 +0800",
+     "summary": "房企发债融资的 “紧箍咒”松动了 ！过去几年，房企发债大多只能“借新还旧”来救急，但现在不仅能还旧债，还能拿钱去盖新楼、收购项目。 12月11日，沪深北交易所同步出炉一份重磅文件，正式打开了房企新增融资的大门。这意味着，只要项目好、家底厚，房企就能融到“活钱”去搞建设。这不仅是近十年来最全面的一次专项松绑，更标志着房企融资逻辑发生了重要变化—— 从主要看主体信用，转向更重视项目质量 。 政策力度大 沪深北交易所12月11日发布《关于 房地产 企业发行公司债券有关事项的通知》（简称《通知》），自发布之日起施行。《通知》明确，住宅 房地产开发 企业可以发行公司债券募集资金用于偿还存量债券。 今年8",
+     "source": "东方财富资讯",
+     "zh": "房企发债融资迎新规！专家解读来了"
     },
     {
      "title": "美联储大消息！欧洲央行、日本央行、英国央行将发布！",
@@ -2304,6 +2312,14 @@ window.INDUSTRY_DATA = {
      "summary": "围绕人工智能监管主导权的博弈正演变为一场激烈的华盛顿游说战。前白宫人工智能与加密货币专员David Sacks日前公开指责AI巨头Anthropic正通过巨额资金进行“监管俘获”，试图利用严苛的合规门槛打压竞争对手与开源生态。 在最新一期All-In播客中，现任总统科学技术顾问委员会联合主席的David Sacks表示，Anthropic首席执行官Dario Amodei已在华盛顿建立起前所未有的跨党派影响力网络。这一表态紧随Amodei本周的公开声明——Amodei在文中承认推动了六个州的AI立法，Sacks并指出，Amodei也在文中坦承2025至2026年间曾在幕后阻击特朗普政府所希望推",
      "source": "华尔街见闻",
      "zh": "“买下”华盛顿！前白宫“AI沙皇”：Anthropic是最危险的公司"
+    },
+    {
+     "title": "欧英日央行，下周或集体加息",
+     "link": "http://www.eeo.com.cn/2026/1213/1124275.shtml",
+     "pubDate": "Sun, 13 Dec 2026 14:26:10 +0800",
+     "summary": "中新经纬12月13日电 据彭博社12月13日报道，下周，英国央行、欧洲央行和日本央行预计都将加息，推动通胀重新回到可控水平。 报道称，英国央行预计将实施中东冲突爆发以来的第二次加息，欧洲央行则是冲突以来的第三次加息，二者都将在周四(当地时间12月17日)采取行动。 市场预计，日本央行将在周五(当地时间12月18日)跟进加息，经济学家预计，该行将把政策利率上调25个基点至1.5% 本周，美联储和加拿大央行相...",
+     "source": "经济观察网",
+     "zh": "欧英日央行，下周或集体加息"
     },
     {
      "title": "下周1只新股可申购 系AI硅光集成芯片龙头之一",
@@ -2346,6 +2362,30 @@ window.INDUSTRY_DATA = {
      "zh": "罕见集体大跌！资金抛售 警报拉响！美股这一板块发生了什么？"
     },
     {
+     "title": "AI重构汽车研发：效率红利背后的边界在哪",
+     "link": "http://www.eeo.com.cn/2026/1213/1124155.shtml",
+     "pubDate": "Sun, 13 Dec 2026 13:11:07 +0800",
+     "summary": "在汽车行业竞争转向体系能力比拼的背景下，AI大模型、Agent工具正在深度改造车企的研发全流程。但AI幻觉、数据局限、量产一致性等风险，也让行业开始思考AI的应用边界。",
+     "source": "经济观察网",
+     "zh": "AI重构汽车研发：效率红利背后的边界在哪"
+    },
+    {
+     "title": "奔驰董事会调整：每一步都写着“重塑中国业务”的诉求",
+     "link": "http://www.eeo.com.cn/2026/1213/1124153.shtml",
+     "pubDate": "Sun, 13 Dec 2026 13:10:48 +0800",
+     "summary": "某种意义上，经历此次调整后，奔驰集团董事会已形成围绕中国业务的核心决策层。",
+     "source": "经济观察网",
+     "zh": "奔驰董事会调整：每一步都写着“重塑中国业务”的诉求"
+    },
+    {
+     "title": "汽车技术装备论坛举办 产业谋“十五五”协同升级",
+     "link": "http://www.eeo.com.cn/2026/1213/1124151.shtml",
+     "pubDate": "Sun, 13 Dec 2026 13:10:33 +0800",
+     "summary": "与会人士认为，高端装备与标准体系是汽车产业高质量发展的底层底座，只有打通政策、技术、制造、验证全链条，才能支撑新技术实现大规模量产落地。",
+     "source": "经济观察网",
+     "zh": "汽车技术装备论坛举办 产业谋“十五五”协同升级"
+    },
+    {
      "title": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20",
      "link": "https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5?syn-25a6b1a6=1",
      "pubDate": "Sun, 13 Dec 2026 05:00:17 GMT",
@@ -2386,12 +2426,12 @@ window.INDUSTRY_DATA = {
      "zh": "The horribly high cost of jerks at work"
     },
     {
-     "title": "Defence deals hit record as race for modern battlefield tech heats up",
+     "title": "Defence deals hit a high as race for modern battlefield tech heats up",
      "link": "https://www.ft.com/content/808c78dc-30e4-42fb-932b-45c7bfd6c61a?syn-25a6b1a6=1",
      "pubDate": "Sun, 13 Dec 2026 05:00:09 GMT",
      "summary": "Arms groups and investors deploy cash from booming order books to step up M&A",
      "source": "Financial Times",
-     "zh": "Defence deals hit record as race for modern battlefield tech heats up"
+     "zh": "Defence deals hit a high as race for modern battlefield tech heats up"
     },
     {
      "title": "大模型股反弹超160%！多只互联网龙头股被大资金盯上",
@@ -2402,12 +2442,20 @@ window.INDUSTRY_DATA = {
      "zh": "大模型股反弹超160%！多只互联网龙头股被大资金盯上"
     },
     {
-     "title": "冯骥谈GPT-6.3“惨绝人寰” 但他劝你别焦虑 靠AI获得竞争力基本是幻觉",
-     "link": "https://finance.eastmoney.com/news/1360,202612133954290696.html",
-     "pubDate": "Sun, 13 Dec 2026 11:32:03 +0800",
-     "summary": "12月12日下午，游戏科学创始人、《黑神话：悟空》制作人冯骥（ 微博 ID：Yocar-冯骥）发文，谈及自己观看“GPT-6.3 Astra”许愿实测后的感受，引发关注。截至目前，该 微博 的 视频观看量已超56万 。 冯骥坦言，即便自认对AI的情绪“已相当稳定”，看到这一波实测仍“很难完全平静”。他表示，仅看AI自己干活时的过程输出，“也是一种降维打击”，并用“ 惨绝人寰 ”四个字概括这种感受——取四个字拆开后的字面意思。 他判断，AI的覆盖率目前仍受先进制程产能瓶颈、组织惯性与“原子世界摩擦力”的限制，在各行各业渗透率还非常低，“ 真正的大冲击还远远没有开始，真正的大风暴还根本没有到岸 。",
-     "source": "东方财富资讯",
-     "zh": "冯骥谈GPT-6.3“惨绝人寰” 但他劝你别焦虑 靠AI获得竞争力基本是幻觉"
+     "title": "专访海康威视胡扬忠：不临绝地 再越山丘",
+     "link": "http://www.eeo.com.cn/2026/1213/1121305.shtml",
+     "pubDate": "Sun, 13 Dec 2026 12:10:01 +0800",
+     "summary": "25年来，海康威视从视频监控走向智能物联，服务越来越多的行业和场景。但稳健经营，是这家企业持续作出的路径选择。",
+     "source": "经济观察网",
+     "zh": "专访海康威视胡扬忠：不临绝地 再越山丘"
+    },
+    {
+     "title": "Anthropic遭早期投资者指责：将利润置于安全之上，呼吁暂停训练新模型",
+     "link": "http://www.eeo.com.cn/2026/1213/1124015.shtml",
+     "pubDate": "Sun, 13 Dec 2026 11:52:09 +0800",
+     "summary": "中新经纬12月13日电 据英国《金融时报》中文网12月12日报道，Anthropic的首位主要投资者指责这家估值达万亿美元的公司及其他领先人工智能实验室，让市场压力凌驾于安全考量之上，并呼吁暂停训练新模型。 报道称，共同创立网络电话服务Skype、并于2021年领投Anthropic首轮融资的Jaan Tallinn认为，当前的AI正处于一个“恰到好处”的阶段：它已经足够强大，能够帮助提升模型安全性，最终还可以更详细地解释自身的工作原理。...",
+     "source": "经济观察网",
+     "zh": "Anthropic遭早期投资者指责：将利润置于安全之上，呼吁暂停训练新模型"
     },
     {
      "title": "AI退潮后资金挤爆“Cloud 9”！美银Hartnett：美国若“硬着陆”，这是最佳美股做空对象",
@@ -2432,54 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "12月13日 - 12月21日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： G20峰会开幕。 14日至15日在迈阿密举行，特朗普主持。据新华社，中方将出席。俄方由拉夫罗夫率团，普京是否出席未定；场边还有美墨贸易谈判。 日本央行预计加息。 市场预期加息25个基点至1.5%，为1995年以来最高，央行行长对2027年路径的表述是看点。欧洲和英国央行利率决议同周出炉。 国内数据落地。 11月工业增加值、社零与固定资产投资等经济数据出炉，10月三项为4.8%、0.4%、-21.6%，中金与华创预计工业回升至4.9%；国新办随后举行发布会。 海光国产高端GPU有望亮相。 光合",
      "source": "华尔街见闻",
      "zh": "下周重磅日程：迈阿密G20峰会、欧日英或加息、甲骨文美光财报"
-    },
-    {
-     "title": "AI交易退潮，资金重回“旧经济”：美股价值股创2000年以来最大领先优势",
-     "link": "https://wallstreetcn.com/articles/3787972",
-     "pubDate": "Sun, 13 Dec 2026 09:51:25 +0800",
-     "summary": "美股价值股今年跑赢高成长股的幅度创2000年以来新高。据道琼斯市场数据，年初至今，罗素1000价值指数涨18%，同期罗素1000成长指数跌9.8%。 过去几年推动美股屡创新高的AI交易近期全面下挫，资金正大举涌入估值更低、现金流稳定的金融、能源、工业与公用事业等“老经济”板块避险。 罗素1000价值指数权重股显著受益：埃克森美孚今年涨27%，强生涨25%，沃尔玛涨超11%；坐拥铁路、糖果和儿童玩具业务的伯克希尔·哈撒韦A类股亦涨11%。 不过，部分分析师已发出警示：这轮反弹并非无懈可击，价值股也已不再便宜。 AI基建遇冷叠加加息，退潮远未结束 不少华尔街人士认为，近几周科技股重挫不同于过去两年",
-     "source": "华尔街见闻",
-     "zh": "AI交易退潮，资金重回“旧经济”：美股价值股创2000年以来最大领先优势"
-    },
-    {
-     "title": "资深央行记者：压不住通胀，美联储可能扼杀美国经济",
-     "link": "https://wallstreetcn.com/articles/3787971",
-     "pubDate": "Sun, 13 Dec 2026 09:46:49 +0800",
-     "summary": "尽管美国经济依然保持强劲增长且失业率处于低位，但由于通胀问题迟迟未解，衰退风险正在显著上升。美联储已准备好持续加息直至击退通胀，这使其成为当前美国经济扩张面临的最大威胁。 这一威胁在近期被进一步放大。美联储在上周将基准利率上调25个基点至4%至4.25%区间，为年内第二次加息。更关键的是， 决策者明确释放信号，指出高通胀将持续存在，未来还需进行多次加息。由美联储主席Kevin Warsh领导的央行，正顶住来自特朗普总统要求降息的私下施压，将抗击通胀作为首要任务。 货币紧缩政策已对金融市场产生直接冲击。随着投资者对人工智能（AI）前景的乐观情绪降温，股市已从高点下跌约10%。同时，高盛编制的金融",
-     "source": "华尔街见闻",
-     "zh": "资深央行记者：压不住通胀，美联储可能扼杀美国经济"
-    },
-    {
-     "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-     "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 23:00:00 GMT",
-     "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-     "source": "MarketWatch",
-     "zh": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?"
-    },
-    {
-     "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-     "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 22:45:00 GMT",
-     "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-     "source": "MarketWatch",
-     "zh": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?"
-    },
-    {
-     "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-     "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 22:30:00 GMT",
-     "summary": "“I finally decided on two separate brokerage accounts.”",
-     "source": "MarketWatch",
-     "zh": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?"
-    },
-    {
-     "title": "PepsiCo board evaluating replacements for CEO Ramon Laguarta - WSJ",
-     "link": "https://seekingalpha.com/news/4681916-pepsico-board-evaluating-replacements-for-ceo-ramon-laguarta---wsj?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 12 Dec 2026 17:13:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "PepsiCo board evaluating replacements for CEO Ramon Laguarta - WSJ"
     }
    ]
   },

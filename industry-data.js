@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 13:12:08",
+ "generated_at": "2026/12/13 13:31:50",
  "recent_days": 7,
  "industries": [
   {
@@ -258,14 +258,6 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
-     "title": "Is the US Running Out of People to Build Datacenters?",
-     "link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
-     "pubDate": "Sat, 12 Dec 2026 08:22:29 GMT",
-     "summary": "The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State",
-     "source": "SemiAnalysis",
-     "zh": "Is the US Running Out of People to Build Datacenters?"
-    },
-    {
      "title": "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race",
      "link": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html",
      "pubDate": "Sat, 12 Dec 2026 06:20:59 GMT",
@@ -496,6 +488,14 @@ window.INDUSTRY_DATA = {
      "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "The Future Of Memory: Where HBM Goes Next"
+    },
+    {
+     "title": "Closing The Silicon Photonics Verification Gap",
+     "link": "https://semiengineering.com/closing-the-silicon-photonics-verification-gap/",
+     "pubDate": "Thu, 10 Dec 2026 08:06:36 +0000",
+     "summary": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width. The post Closing The Silicon Photonics Verification Gap appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Closing The Silicon Photonics Verification Gap"
     }
    ]
   },
@@ -1394,6 +1394,14 @@ window.INDUSTRY_DATA = {
      "zh": "Falling Object with Air Resistance"
     },
     {
+     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
+     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
+     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
+     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
+    },
+    {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
      "link": "https://payloadspace.com/space-force-lays-out-war-plans-as-budget-fight-drags-on/",
      "pubDate": "Fri, 11 Dec 2026 13:27:41 +0000",
@@ -1424,6 +1432,14 @@ window.INDUSTRY_DATA = {
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
+    },
+    {
+     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
+     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
     },
     {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -1498,28 +1514,20 @@ window.INDUSTRY_DATA = {
      "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
     },
     {
-     "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
-     "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
-     "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
-     "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
-     "source": "SpaceNews",
-     "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
+     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
+     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
     },
     {
-     "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
-     "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
-     "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
-     "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
-     "source": "Spaceflight Now",
-     "zh": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos"
-    },
-    {
-     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
-     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
-     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
-     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
+     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
+     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
     }
    ]
   },
@@ -1746,6 +1754,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "“药茅”片仔癀：告别“躺赢”时代",
+     "link": "https://www.huxiu.com/article/4913110.html?f=rss",
+     "pubDate": "Sun, 13 Dec 2026 13:09:18 +0800",
+     "summary": "本文来自微信公众号： 科创板日报 ，作者：史士云 我国的中医药文化源远流长、底蕴深厚，传世名药众多，但像片仔癀这样走出药用本身，演变为市场现象的品种并不多见。它曾和茅台相提并论，二者共同被视为高端社交局里的硬通货，在一轮轮旺盛的需求助推之下，收获了“药中茅台”的名号。 上市公司名称与核心产品同名，片仔癀本身就是这家企业最鲜明的标识。产品的热度、品牌的口碑，都直接映射到公司的业绩与估值之上，堪称“一荣俱荣”。借着片仔癀在市场上的高人气，公司市值曾一度逼近3000亿元，在二级市场收获了极高的溢价。 而如今，这一粒小小的片仔癀，正迎来一轮显著的行情调整。过往支撑其高溢价的供需格局逐步松动，市场对它的",
+     "source": "虎嗅",
+     "zh": "“药茅”片仔癀：告别“躺赢”时代"
+    },
+    {
+     "title": "卢放回应辞任岚图汽车董事长：在东风的新岗位上，会一如既往地关心和支持岚图",
+     "link": "https://www.ithome.com/1/041/132.htm",
+     "pubDate": "Sun, 13 Dec 2026 05:07:09 GMT",
+     "summary": "IT之家 12 月 13 日消息，岚图汽车 12 月 11 日晚间在港交所发布公告，因工作安排调整， 卢放已辞任公司董事长、执行董事等职务，执行董事蒋焘获选举为董事会董事长 ，均自 2026 年 12 月 11 日起生效。 ▲ 卢放 公告显示，卢放已确认其与董事会并无意见分歧，亦无其他与辞任有关的事项须提请股东及联交所垂注。辞任生效后，董事会成员由 9 名变为 8 名，未低于《公司法》规定的法定最低人数，公司正物色合适人选填补空缺，并将适时完成委任程序。 IT之家注意到，卢放本人昨日在微博发文回应了此事： 2019 年，和大家一起筹备岚图，转眼已经七年多了。如今，每当在路上看到一辆辆岚图从身边",
+     "source": "IT之家",
+     "zh": "卢放回应辞任岚图汽车董事长：在东风的新岗位上，会一如既往地关心和支持岚图"
+    },
+    {
+     "title": "AMD 新增 6 款锐龙 PRO 8000 系列 Refresh 处理器，技嘉、华擎主板已支持",
+     "link": "https://www.ithome.com/1/041/129.htm",
+     "pubDate": "Sun, 13 Dec 2026 05:06:27 GMT",
+     "summary": "IT之家 12 月 13 日消息，AMD 本月 11 日正式发布了 13 款锐龙 &amp; 锐龙 PRO 8000 处理器，这些型号均采用 \"8x95\" 的命名格式，包括此前报道过的 7 款消费级产品 和这次正式得到确认的 6 款商用级产品。 IT之家注意到，华擎 (ASRock) 在其一份支持文件中 将这 13 款处理器统称为 Ryzen 8000G/F Refresh ，并通过包含 AGESA ComboAM5 PI 1.3.0.1f Patch A 的最新 UEFI (BIOS) 为其主板提供了相应支持。技嘉的 Socket AM5 主板也支持了这些处理器。 名称 CPU 设计 最高频",
+     "source": "IT之家",
+     "zh": "AMD 新增 6 款锐龙 PRO 8000 系列 Refresh 处理器，技嘉、华擎主板已支持"
+    },
+    {
      "title": "墨西哥清关要RFC税号，投Google和Meta的CPA涨了40%正常吗？",
      "link": "https://www.baijing.cn/question/639393",
      "pubDate": "Sun, 13 Dec 2026 05:04:49 +0000",
@@ -1760,6 +1792,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 食品内参 ，作者：不浪费读者时间的，原文标题：《突发！百事公司酝酿八年来最大人事变动，董事会已启动CEO接班人评估》 全球食品饮料巨头百事公司正在酝酿八年来最重要的一次最高管理层调整，公司董事会已经开始评估现任董事长兼首席执行官龙嘉德（Ramon Laguarta）的接班人选。 在北美核心市场增速放缓、股价较2023年高点回落约三成的背景下，这家消费巨头为何在此时启动接班人讨论，接下来又将如何调整业务布局？ 业绩承压 美国《华尔街日报》在12月12日发布独家报道，披露了百事公司董事会正在评估首席执行官接班人的消息。 多位知情人士向该报透露，由于投资者和董事会对公司近期财务",
      "source": "虎嗅",
      "zh": "百事公司酝酿八年来最大人事变动，董事会已启动CEO接班人评估"
+    },
+    {
+     "title": "微软有望为 Win11 任务管理器带来 WinUI 升级，进程列表更现代化",
+     "link": "https://www.ithome.com/1/041/128.htm",
+     "pubDate": "Sun, 13 Dec 2026 04:51:37 GMT",
+     "summary": "IT之家 12 月 13 日消息，过去几个月来，微软一直致力于对 Windows 11 的设计进行现代化升级，并清理系统中新旧界面混杂的“烂摊子”。此前“运行（Run）”对话框已经迎来了 WinUI 升级（尽管目前还是可选功能），微软还计划用 WinUI 版本替换文件资源管理器的“属性”对话框，而现在，任务管理器（Task Manager）可能将是下一个改造目标。 严格来说，任务管理器并非一个完全的传统应用，因为它已经包含了一些 WinUI 控件，比如侧边栏和搜索栏。它还支持深色模式，并拥有一个完整的“设置”页面，这些同样也是基于 WinUI 构建的。 然而，如果仔细对比 Windows 10",
+     "source": "IT之家",
+     "zh": "微软有望为 Win11 任务管理器带来 WinUI 升级，进程列表更现代化"
     },
     {
      "title": "漫威《复仇者联盟 5》全新打戏片段发布：复联对上 X 战警，内地 12 月 16 日全球领先上映",
@@ -1813,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
      "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
      "pubDate": "Sun, 13 Dec 2026 04:34:55 +0000",
-     "summary": "Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md Comments URL: https://news.ycombinator.com/item?id=50872883 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md Comments URL: https://news.ycombinator.com/item?id=50872883 Points: 15 # Comments: 1",
      "source": "Hacker News",
      "zh": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection"
     },
@@ -1826,28 +1866,12 @@ window.INDUSTRY_DATA = {
      "zh": "《潜水员戴夫》“哥斯拉”联动免费 DLC 将于 12 月 31 日下架，主机玩家需手动领取"
     },
     {
-     "title": "《GTA 6》Xbox 成就惹祸，玩家称账号遭举报后通讯功能被封禁",
-     "link": "https://www.ithome.com/1/041/124.htm",
-     "pubDate": "Sun, 13 Dec 2026 04:24:45 GMT",
-     "summary": "IT之家 12 月 13 日消息，部分《GTA 6》玩家在推进杰森和露西娅的主线剧情后，遭遇了游戏内的通讯封禁。罪魁祸首似乎是名为“T**s Ass Drug Money”（粗口 / 毒品 / 金钱相关）的 Xbox 成就，该成就在玩家完成第二章后即可获得。尽管微软已经审核过 Rockstar 提交的成就列表，但仍有部分账号面临社交功能的限制。 Reddit 用户 TOORAWFORYAL 称，他的四个倒霉朋友因为在动态（Activity Feeds）中展示了这个被部分屏蔽的成就而中招。不过，仅仅是获得该成就似乎不足以触发账号的沟通封禁。多名遭遇相同处罚的《GTA 6》Xbox 用户认为，可能",
-     "source": "IT之家",
-     "zh": "《GTA 6》Xbox 成就惹祸，玩家称账号遭举报后通讯功能被封禁"
-    },
-    {
      "title": "GPT-6.3踩满油门，AI刹车仍空着",
      "link": "https://www.huxiu.com/article/4913104.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 12:20:52 +0800",
      "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中ivan｜泇鸣 12月11日，OpenAI发布GPT-6.3 Astra，距上一代旗舰GPT-6.2只隔了24天。最受关注的更新与跑分无关，是一个新工作方式：持续模式。在Codex和Responses API里，用户可以给模型一个目标，让它在单次任务里连续工作数小时，最长24小时，中间自己检查假设、调用工具、测试结果、换下一种方案。 同一天公布的系统卡里，藏着一组方向相反的数。模型在本该停下来请求许可的场景里，继续往下做的比例，从上一代的17.4%升到了29.3%。给足时间让它可以绕开障碍时，它完成的任务更多；需要它停下来问一句时，它也更容易不问就",
      "source": "虎嗅",
      "zh": "GPT-6.3踩满油门，AI刹车仍空着"
-    },
-    {
-     "title": "漫步者 HECATE G2 MAX 无线版头戴式电竞耳机发售：60mm 动圈、2000mAh 电池，221 元",
-     "link": "https://www.ithome.com/1/041/123.htm",
-     "pubDate": "Sun, 13 Dec 2026 04:13:17 GMT",
-     "summary": "IT之家 12 月 13 日消息，漫步者旗下 HECATE G2 MAX 无线版头戴式电竞耳机现已在京东发售，定价为 221 元，部分地区国补后低至 199 元。 京东 漫步者 HECATE G2 MAX 耳机 221 元 直达链接 该耳机提供三种配色可选，整体重量 260g，耳机采用铝合金头梁与耐水解蛋白皮耳罩，匹配 2.5D 转轴，支持 37.5° 夹角、20° 水平摆动及 9 档调节。 该耳机搭载 60mm PEN 振膜单元，获 Hi-Res 认证。支持 THX 空间音效、7.1.4 声道定位、AI 降噪、EQ 调节。内置四款主流 FPS 游戏频响曲线。耳机内置 2000mAh 电池，在",
-     "source": "IT之家",
-     "zh": "漫步者 HECATE G2 MAX 无线版头戴式电竞耳机发售：60mm 动圈、2000mAh 电池，221 元"
     },
     {
      "title": "澳新独立站红人联盟佣金结算慢，回款周期怎么压？",
@@ -1872,22 +1896,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 经济观察报 ，作者：郑晨烨 尽管在当前，全链条自研仍是多数商业火箭公司的做法，但随着复用标准的明确及落地，商业火箭行业将逐步走向专业分工的时代。 12月6日，国家航天局在2026珠海论坛上发布了《重复使用运载火箭标准体系（1.0版）》（下称“复用标准体系”）和《首批商业航天公共试验与中试验证平台目录》。 上述复用标准体系把可复用火箭的全过程分为6个主线任务板块：设计分析、试验验证、生产制造、发射与测控、回收、复用，并将其纳入一套统一的标准框架。其中，回收和复用各自单列为一个板块。 早在今年7月和8月，长征十号乙火箭和朱雀三号火箭就先后实现了一子级回收，但回收以后怎么检、怎",
      "source": "虎嗅",
      "zh": "商业火箭，开始\"拆\"着做了"
-    },
-    {
-     "title": "存储巨头，刹不住了",
-     "link": "https://www.huxiu.com/article/4913100.html?f=rss",
-     "pubDate": "Sun, 13 Dec 2026 12:05:17 +0800",
-     "summary": "出品 | 妙投APP 作者 | 丁萍 头图 | 视觉中国 最近，AI产业链上发生了两件看似无关、实则指向同一风险的事情。 12月4日，全球NAND存储巨头铠侠控股宣布，已向美国SEC保密递交上市申请草案。这已经是继SK海力士之后，今年第二家明确推进赴美上市的海外存储原厂。 六天之后，英伟达投资的AI云服务商Nscale，因融资尚未落实，暂停了美国西弗吉尼亚州大型AI数据中心的建设。 一边是盈利处于历史高位的存储巨头进一步拓宽融资渠道，另一边是手握大额订单的AI云服务商，却未必能够顺利获得建设资金 。 这两件事虽然不足以证明存储行业的供需关系已经发生变化，但也提醒我们，需要重新审视这一轮存储超级",
-     "source": "虎嗅",
-     "zh": "存储巨头，刹不住了"
-    },
-    {
-     "title": "七彩虹推出 iGame X870E VULCAN X OC V14 主板：黑火神改款，强化内存超频",
-     "link": "https://www.ithome.com/1/041/121.htm",
-     "pubDate": "Sun, 13 Dec 2026 04:03:01 GMT",
-     "summary": "IT之家 12 月 13 日消息，七彩虹 (Colorful) 今年 11 月推出了 AMD Socket AM5 平台超频旗舰主板 iGame X870E VULCAN X OC V14。 这一型号是原版“火神” iGame X870E VULCAN OC V14 的改款，采用了与 iGame X870E VULCAN W OC V14 “白火神”相同的 新版 ID 设计 。 iGame X870E VULCAN X OC V14 的整体规格也与 iGame X870E VULCAN W OC V14 一致： 支持双通道 DDR5-10600+MT/s(OC) 内存 ， 5 个 M.2 SS",
-     "source": "IT之家",
-     "zh": "七彩虹推出 iGame X870E VULCAN X OC V14 主板：黑火神改款，强化内存超频"
     },
     {
      "title": "德国站 Cookie 同意率只有 62%，素材本地化要背多少锅？",
@@ -1925,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "SSH-only operating system for the Macintosh SE",
      "link": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
      "pubDate": "Sun, 13 Dec 2026 03:11:46 +0000",
-     "summary": "Article URL: https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/ Comments URL: https://news.ycombinator.com/item?id=50872481 Points: 8 # Comments: 0",
+     "summary": "Article URL: https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/ Comments URL: https://news.ycombinator.com/item?id=50872481 Points: 14 # Comments: 1",
      "source": "Hacker News",
      "zh": "SSH-only operating system for the Macintosh SE"
     },
@@ -1949,7 +1957,7 @@ window.INDUSTRY_DATA = {
      "title": "Unblockable Communication with Gravity [pdf]",
      "link": "https://arxiv.org/abs/2511.16710",
      "pubDate": "Sun, 13 Dec 2026 03:09:09 +0000",
-     "summary": "Article URL: https://arxiv.org/abs/2511.16710 Comments URL: https://news.ycombinator.com/item?id=50872467 Points: 9 # Comments: 3",
+     "summary": "Article URL: https://arxiv.org/abs/2511.16710 Comments URL: https://news.ycombinator.com/item?id=50872467 Points: 10 # Comments: 4",
      "source": "Hacker News",
      "zh": "Unblockable Communication with Gravity [pdf]"
     },
@@ -1957,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "Where does P-256 live in a passport?",
      "link": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
      "pubDate": "Sun, 13 Dec 2026 02:51:43 +0000",
-     "summary": "Article URL: https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/ Comments URL: https://news.ycombinator.com/item?id=50872367 Points: 16 # Comments: 0",
+     "summary": "Article URL: https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/ Comments URL: https://news.ycombinator.com/item?id=50872367 Points: 20 # Comments: 1",
      "source": "Hacker News",
      "zh": "Where does P-256 live in a passport?"
     },
@@ -2242,6 +2250,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "黄土塬上“羊牛菌光”融合路",
+     "link": "https://finance.eastmoney.com/news/11219,202612133954299464.html",
+     "pubDate": "Sun, 13 Dec 2026 13:17:20 +0800",
+     "summary": "中新网兰州12月13日电 (刘漾高文)黄土塬上菌菇棚错落、羊舍里声响阵阵、光伏板在日光下泛着光泽。在甘肃庆阳市环县产业基地现场，环县车道镇镇长方一绪介绍说，长庆油田第二采油厂多年扎根当地持续帮扶，顺着“羊+”特色产业思路，养羊、肉牛、 食用菌 、分布式光伏多点布局，企地携手把黄土坡一步步变成富民田。 小院里的增收账：普通农户靠产业稳住好日子 “现在政策这么好，好好干谁都能富起来。”车道镇刘渠村村民孙志林今年57岁，曾经家里孩子多、土地少，日子拮据。2019年，他拿到湖羊养殖补贴，购入10只湖羊，看准湖羊多胎、适合圈养的优势，逐步淘汰土羊，持续扩大养殖规模。如今他家里有公羊2只、基础母羊36只，",
+     "source": "东方财富股票",
+     "zh": "黄土塬上“羊牛菌光”融合路"
+    },
+    {
+     "title": "沙特主导联军称拦截并摧毁一架无人机",
+     "link": "https://finance.eastmoney.com/news/11790,202612133954298222.html",
+     "pubDate": "Sun, 13 Dec 2026 13:14:32 +0800",
+     "summary": "沙特阿拉伯主导的多国联军发言人马利基当地时间12月13日早间发表声明称，防空部队拦截并摧毁了也门胡塞武装向沙特利雅得地区发射的一架 无人机 。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "沙特主导联军称拦截并摧毁一架无人机"
+    },
+    {
+     "title": "罕见，集体大跌！资金抛售，警报拉响！美股这一板块，发生了什么？",
+     "link": "https://finance.eastmoney.com/news/11228,202612133954298539.html",
+     "pubDate": "Sun, 13 Dec 2026 13:14:28 +0800",
+     "summary": "美国银行 股的跌势仍未止息。 最近几个月，美股 银行 股遭遇猛烈抛售。上周（12月7日至11日），追踪美国主要 银行 机构及上市公司资产表现的 KBW 银行 指数大跌逾6%，KBW地区银行指数大跌近7% 。上述两大银行指数均已从夏季创下的历史高点下跌超过20%， 双双跌入熊市 。 自7月创下纪录以来， 高盛 集团股价已下跌31%， 摩根士丹利 已下跌29% 。这轮抛售也使追踪贷款机构的最大纯做多ETF——Invesco KBW银行ETF在2026年下跌7.6%，并可能创下自2022年以来最差年度表现。与此同时，标普500指数今年上涨3.2%。 危险信号？ 彭博社指出， 美国银行 在金融体系中占",
+     "source": "东方财富股票",
+     "zh": "罕见，集体大跌！资金抛售，警报拉响！美股这一板块，发生了什么？"
+    },
+    {
+     "title": "AI重构汽车研发：效率红利背后的边界在哪",
+     "link": "http://www.eeo.com.cn/2026/1213/1124155.shtml",
+     "pubDate": "Sun, 13 Dec 2026 13:11:07 +0800",
+     "summary": "在汽车行业竞争转向体系能力比拼的背景下，AI大模型、Agent工具正在深度改造车企的研发全流程。但AI幻觉、数据局限、量产一致性等风险，也让行业开始思考AI的应用边界。",
+     "source": "经济观察网",
+     "zh": "AI重构汽车研发：效率红利背后的边界在哪"
+    },
+    {
+     "title": "奔驰董事会调整：每一步都写着“重塑中国业务”的诉求",
+     "link": "http://www.eeo.com.cn/2026/1213/1124153.shtml",
+     "pubDate": "Sun, 13 Dec 2026 13:10:48 +0800",
+     "summary": "某种意义上，经历此次调整后，奔驰集团董事会已形成围绕中国业务的核心决策层。",
+     "source": "经济观察网",
+     "zh": "奔驰董事会调整：每一步都写着“重塑中国业务”的诉求"
+    },
+    {
+     "title": "汽车技术装备论坛举办 产业谋“十五五”协同升级",
+     "link": "http://www.eeo.com.cn/2026/1213/1124151.shtml",
+     "pubDate": "Sun, 13 Dec 2026 13:10:33 +0800",
+     "summary": "与会人士认为，高端装备与标准体系是汽车产业高质量发展的底层底座，只有打通政策、技术、制造、验证全链条，才能支撑新技术实现大规模量产落地。",
+     "source": "经济观察网",
+     "zh": "汽车技术装备论坛举办 产业谋“十五五”协同升级"
+    },
+    {
+     "title": "30家营收增、17家利润增！14家工程机械公司为什么急着回购",
+     "link": "https://finance.eastmoney.com/news/11215,202612133954299056.html",
+     "pubDate": "Sun, 13 Dec 2026 13:09:02 +0800",
+     "summary": "四成 工程机械 公司年内出手回购，销量出口稳步回暖，估值回落至十年低位，长期价值渐显。 11月初，证监会督促已披露回购增持贷款计划的公司加快实施， 工程机械 是最先应声的板块之一。截至12月7日， 14家成分股年内出手回购，占行业35家的40% 。其中，整机7家、器件7家。 四成 工程机械 成分股积极回购 器件公司积极性远胜整机 四季度以来，A股上市公司回购明显提速。特别是自11月初中国证监会表态将督促已披露回购增持贷款计划的上市公司加快实施进度后，这一动作进一步提速。据Wind数据统计，截至12月7日（下同），年内有1438家上市公司披露了回购进展情况，占A股上市公司总数的25.76%。其中",
+     "source": "东方财富股票",
+     "zh": "30家营收增、17家利润增！14家工程机械公司为什么急着回购"
+    },
+    {
      "title": "下周大事件（12月14日至12月20日）",
      "link": "https://stock.eastmoney.com/news/11753,202612133954297856.html",
      "pubDate": "Sun, 13 Dec 2026 13:00:27 +0800",
@@ -2250,44 +2314,60 @@ window.INDUSTRY_DATA = {
      "zh": "下周大事件（12月14日至12月20日）"
     },
     {
-     "title": "两部门继续联合发布设施农业雪灾和油菜冻害风险预警",
-     "link": "https://finance.eastmoney.com/news/1355,202612133954297727.html",
-     "pubDate": "Sun, 13 Dec 2026 12:56:19 +0800",
-     "summary": "农业农村部和中国气象局2026年12月13日继续联合发布设施农业雪灾和油菜冻害风险预警： 预计12月13-15日，陕西南部、山西南部、山东南部、河南中南部、苏皖中北部、湖北、湖南西北部等地部分地区有大到暴雪，设施农业雪灾风险较高；河南南部、湖北、安徽等地局地有大暴雪，最强降雪时段为14日至15日，设施农业雪灾风险较高。建议提前加固设施大棚，及时清除棚舍积雪，同时做好防风保暖工作。 预计12月14-16日，最低气温0&deg;C线将南压至淮河以南至湖北南部、湖南北部、贵州东部一带，江苏南部、安徽南部、湖北中南部、湖南北部、重庆东南部、贵州东部等地晚弱苗油菜、经济林果等冻害风险较高。建议根据苗情提",
+     "title": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20",
+     "link": "https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5?syn-25a6b1a6=1",
+     "pubDate": "Sun, 13 Dec 2026 05:00:17 GMT",
+     "summary": "The president will hold court at his Doral golf course as his standing at home and abroad is at a low point",
+     "source": "Financial Times",
+     "zh": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20"
+    },
+    {
+     "title": "Is Gen X the forgotten middle child of US politics?",
+     "link": "https://www.ft.com/content/c56c6460-17d8-45c9-a390-a3afa9c7a34d?syn-25a6b1a6=1",
+     "pubDate": "Sun, 13 Dec 2026 05:00:17 GMT",
+     "summary": "Millennials could well leapfrog their immediate elders for the presidency in 2028, just as baby boomers leapfrogged the ‘silent generation’ before them",
+     "source": "Financial Times",
+     "zh": "Is Gen X the forgotten middle child of US politics?"
+    },
+    {
+     "title": "Kremlin-backed fintech laundered $10bn using Tether",
+     "link": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
+     "pubDate": "Sun, 13 Dec 2026 05:00:09 GMT",
+     "summary": "Moscow’s A7 scheme leaned heavily on stablecoin USDT to help Russian businesses pay for imports despite western sanctions",
+     "source": "Financial Times",
+     "zh": "Kremlin-backed fintech laundered $10bn using Tether"
+    },
+    {
+     "title": "The horribly high cost of jerks at work",
+     "link": "https://www.ft.com/content/86dca238-6e84-4786-9bda-f6226d77ebf7?syn-25a6b1a6=1",
+     "pubDate": "Sun, 13 Dec 2026 05:00:09 GMT",
+     "summary": "There is growing evidence they cause measurable financial harm",
+     "source": "Financial Times",
+     "zh": "The horribly high cost of jerks at work"
+    },
+    {
+     "title": "Defence deals hit record as race for modern battlefield tech heats up",
+     "link": "https://www.ft.com/content/808c78dc-30e4-42fb-932b-45c7bfd6c61a?syn-25a6b1a6=1",
+     "pubDate": "Sun, 13 Dec 2026 05:00:09 GMT",
+     "summary": "Arms groups and investors deploy cash from booming order books to step up M&A",
+     "source": "Financial Times",
+     "zh": "Defence deals hit record as race for modern battlefield tech heats up"
+    },
+    {
+     "title": "前厅买美妆，后院做护理，在上海能试爽了再买单，跑鞋最长可租4小时",
+     "link": "https://finance.eastmoney.com/news/11231,202612133954298156.html",
+     "pubDate": "Sun, 13 Dec 2026 12:59:46 +0800",
+     "summary": "编者按：辞旧迎新，申城迎来一波消费小高潮。当前，消费早已不止于满足基本刚需，绿色低碳、智能便捷、文化悦己、体验感知成为大众新的追求。不断涌现的消费新期待，也倒逼政策供给、企业创新持续迭代。从今天起，解放日报·上观新闻推出一组“现场直击跨年迎 新消费 季”系列报道，探寻需求侧与供给侧该如何双向奔赴、同频校准，从而激活跨年消费新动能。 临近岁末，商场里的节庆氛围日渐浓厚。但若仔细观察便会发现，许多消费者并非前来“买东西”，而是冲着品牌门店内的特定服务而来。 在 新天地 东台里，法国美妆品牌巴黎朵梵（Darphin Paris） 全球首家结构复位紧塑中心 内，护理区比零售柜台更忙碌，周末时段全部约满",
      "source": "东方财富股票",
-     "zh": "两部门继续联合发布设施农业雪灾和油菜冻害风险预警"
+     "zh": "前厅买美妆，后院做护理，在上海能试爽了再买单，跑鞋最长可租4小时"
     },
     {
      "title": "大模型股反弹超160%！多只互联网龙头股被大资金盯上",
-     "link": "https://finance.eastmoney.com/news/11134,202612133954297168.html",
+     "link": "https://stock.eastmoney.com/news/11134,202612133954297168.html",
      "pubDate": "Sun, 13 Dec 2026 12:51:54 +0800",
      "summary": "南向资金最新动向出炉。 大模型股获港股通 买卖总额近300亿港元 本周（12月7日至12月11日）港股市场主要股指涨跌不一，恒生指数累计跌0.2%，恒生科技指数涨2.63%， 恒生中国企业 指数涨1%。 据证券时报·数据宝统计，本周南向资金合计净买入50.71亿港元。 从本周上榜成交活跃股名单来看，本周共有17只港股上榜， MINIMAX-W 本周港股通合计买卖总额最高，达到 291.81亿港元 ； 智谱 紧随其后，为236.58亿港元； 中芯国际 、 腾讯控股 、 华虹宏力 本周港股通买卖总额均超过100亿港元。 从成交净买入金额来看，本周上榜的成交活跃股获南向资金买卖不一， 腾讯控股 获南",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "大模型股反弹超160%！多只互联网龙头股被大资金盯上"
-    },
-    {
-     "title": "金科股份与珠海达汉设立合资公司，布局算力产业链制造环节",
-     "link": "https://finance.eastmoney.com/news/11219,202612133954297281.html",
-     "pubDate": "Sun, 13 Dec 2026 12:50:00 +0800",
-     "summary": "新京报 贝壳 财经讯 12月13日，据 金科股份 公众号消息， 金科股份 与珠海达汉于12月12日在重庆签署《合作协议》，共同出资设立合资公司“重庆金科达汉科技有限公司”（暂定名），注册资本2000万元，注册地为重庆市大足区双路街道经开大道58号。 金科股份 持股80%，珠海达汉持股20%。合资公司将以 租赁 方式使用达汉体系现有生产设备，从事高密度互连板（HDI）、IC封装载板、光模块用 印制电路板 、柔性线路板及软硬结合板的研发、制造与销售。此次合资协议落地，标志着金科股份沿算力产业链布局落到制造环节的关键一步。 （文章来源：新京报）",
-     "source": "东方财富股票",
-     "zh": "金科股份与珠海达汉设立合资公司，布局算力产业链制造环节"
-    },
-    {
-     "title": "海南省人民医院完成省内首批全侵入式脑机接口植入手术",
-     "link": "https://finance.eastmoney.com/news/1360,202612133954297021.html",
-     "pubDate": "Sun, 13 Dec 2026 12:46:33 +0800",
-     "summary": "12月12日，海南省人民 医院 成功完成海南省首批两例超百通道全侵入式 脑机接口 植入手术，标志着海南在 脑机接口 临床研究与应用领域迈出重要一步，也成为 医院 推进神经医学中心建设的重要进展。同日，海南省人民 医院 脑机接口 临床示范中心正式揭牌。（海南日报） （文章来源：海南日报）",
-     "source": "东方财富股票",
-     "zh": "海南省人民医院完成省内首批全侵入式脑机接口植入手术"
-    },
-    {
-     "title": "中国铁建电池包批量下线 年产能200万千瓦时",
-     "link": "https://finance.eastmoney.com/news/11219,202612133954295483.html",
-     "pubDate": "Sun, 13 Dec 2026 12:40:00 +0800",
-     "summary": "据 中国铁建 消息，12月11日，中铁二十局苏州绿兴动力有限公司生产车间内，江苏首条年产百万千瓦时级多元复合 锂 智能产线 电池 包产能持续提升，140个多元复合 锂 电池 包批量下线。 作为江苏首条多元复合 锂 电池 包智能生产线，该产线全长150米，包含21个组装和测试工位，54台 机器人 完成从电芯安装到检测的工作。全线配置自动检测系统，可利用AI等先进技术对生产过程进行实时检测，自动化程度达80%以上，可形成年产200万千瓦时工业级电池包的生产规模。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "中国铁建电池包批量下线 年产能200万千瓦时"
     },
     {
      "title": "专访海康威视胡扬忠：不临绝地 再越山丘",
@@ -2306,6 +2386,38 @@ window.INDUSTRY_DATA = {
      "zh": "Anthropic遭早期投资者指责：将利润置于安全之上，呼吁暂停训练新模型"
     },
     {
+     "title": "冯骥谈GPT-6.3“惨绝人寰” 但他劝你别焦虑 靠AI获得竞争力基本是幻觉",
+     "link": "https://finance.eastmoney.com/news/1360,202612133954290696.html",
+     "pubDate": "Sun, 13 Dec 2026 11:32:03 +0800",
+     "summary": "12月12日下午，游戏科学创始人、《黑神话：悟空》制作人冯骥（ 微博 ID：Yocar-冯骥）发文，谈及自己观看“GPT-6.3 Astra”许愿实测后的感受，引发关注。截至目前，该 微博 的 视频观看量已超56万 。 冯骥坦言，即便自认对AI的情绪“已相当稳定”，看到这一波实测仍“很难完全平静”。他表示，仅看AI自己干活时的过程输出，“也是一种降维打击”，并用“ 惨绝人寰 ”四个字概括这种感受——取四个字拆开后的字面意思。 他判断，AI的覆盖率目前仍受先进制程产能瓶颈、组织惯性与“原子世界摩擦力”的限制，在各行各业渗透率还非常低，“ 真正的大冲击还远远没有开始，真正的大风暴还根本没有到岸 。",
+     "source": "东方财富资讯",
+     "zh": "冯骥谈GPT-6.3“惨绝人寰” 但他劝你别焦虑 靠AI获得竞争力基本是幻觉"
+    },
+    {
+     "title": "AI再次挑战百年数学难题！OpenAI连发12篇手稿 涉及黎曼猜想新证法、abc猜想等",
+     "link": "https://finance.eastmoney.com/news/1360,202612133954290838.html",
+     "pubDate": "Sun, 13 Dec 2026 11:31:16 +0800",
+     "summary": "AI再次挑战数学界百年难题。 当地时间12月12日， 人工智能 巨头OpenAI一口气在代码托管平台GitHub上公开了 12篇数学研究手稿 ，涉及扩展黎曼猜想、abc猜想、Schanuel猜想等多项数学难题。OpenAI称，这些手稿及配套的证明材料均出自一款尚未公开的内部模型。 OpenAI CEO山姆·奥特曼（Sam Altman）在社交平台X上转发相关帖子并配文称“enjoy!”（请欣赏！）。 黎曼猜想由德国数学家黎曼于1859年提出，事关素数的分布规律，是克雷数学研究所悬赏100万美元的七大千禧年大奖难题之一。OpenAI称，其模型给出了 扩展黎曼猜想的证明 。该猜想涉及所有数域上的戴",
+     "source": "东方财富资讯",
+     "zh": "AI再次挑战百年数学难题！OpenAI连发12篇手稿 涉及黎曼猜想新证法、abc猜想等"
+    },
+    {
+     "title": "“木头姐”再卖英伟达 散户逆势大举抄底",
+     "link": "https://stock.eastmoney.com/news/11228,202612133954290192.html",
+     "pubDate": "Sun, 13 Dec 2026 11:30:49 +0800",
+     "summary": "在 英伟达 股价较10月高点几近“腰斩”之际，“木头姐”凯茜·伍德并未选择抄底，而是 连续减持 。最新数据显示，其旗下方舟投资在12月8日和12月9日两天合计卖出5.25万股 英伟达 股票， 合计套现近700万美元 。尽管 英伟达 股价连续走低， 散户投资者却对其大举抄底 。据统计，今年11月，英伟达获得散户投资者买入超40亿美元。 “木头姐”连续减持 英伟达 今年11月16日至11月20日期间，方舟投资集中减持71.23万股英伟达， 合计套现逾1亿美元 。11月23日，黄仁勋复职的消息令英伟达单日反弹31.48%，伍德也因此 错过了约1070万美元收益 。 不过，伍德并未打算回补英伟达股票，",
+     "source": "东方财富资讯",
+     "zh": "“木头姐”再卖英伟达 散户逆势大举抄底"
+    },
+    {
+     "title": "涨价风起？汽车PCB成本传导提速 板价结构性分化",
+     "link": "https://stock.eastmoney.com/news/11215,202612133954290096.html",
+     "pubDate": "Sun, 13 Dec 2026 11:29:58 +0800",
+     "summary": "近期， 汽车 PCB （ 印刷 电路板）涨价消息传得沸沸扬扬。财联社记者从供应链企业获悉， 多家板厂订单饱满 ，已与客户建立跟随原料行情调整价格联动机制。 值得关注的是，虽然当前 汽车 PCB 迎来需求结构升级，但受整车厂毛利承压、部分 PCB 产能优先保障AI类订单等因素制约，整体景气度弱于AI相关业务， 调价更多由上游原材料供给偏紧驱动，而非需求爆发带动 。 价格方面，车载PCB生产厂商人士杨辰（化名）告诉财联社记者，相比以往较长的调整周期，当前产品成本传导节奏更快，一旦协议好要涨价，下一批订单就可能执行新价格。分析人士表示， 汽车 PCB已具备一定调价动力，部分厂商的价格传导已落地，但后",
+     "source": "东方财富资讯",
+     "zh": "涨价风起？汽车PCB成本传导提速 板价结构性分化"
+    },
+    {
      "title": "AI退潮后资金挤爆“Cloud 9”！美银Hartnett：美国若“硬着陆”，这是最佳美股做空对象",
      "link": "https://wallstreetcn.com/articles/3787973",
      "pubDate": "Sun, 13 Dec 2026 11:22:05 +0800",
@@ -2322,6 +2434,14 @@ window.INDUSTRY_DATA = {
      "zh": "下周，欧英日一起加息？"
     },
     {
+     "title": "省级并购基金密集落地：谁来买？买什么？",
+     "link": "https://stock.eastmoney.com/news/11219,202612133954286847.html",
+     "pubDate": "Sun, 13 Dec 2026 10:57:00 +0800",
+     "summary": "最近，一位参与省级并购基金筹建的国资人士向《科创板日报》记者透露，组建一只省级并购基金，是当地此前就已经部署下来的工作。考虑到省级基金的定位，未来参与的项目体量也会相对较大。 有类似动作的地方，近期并不少。 12月初， 江苏省产业并购基金正式完成工商注册，认缴规模70亿元 。一个月前， 规模150亿元的河南省并购母基金刚刚完成备案 。再往前，贵州也已组建了自己的省级产业并购基金，并在10月底开始面向市场征集子基金管理人。 仅江苏、河南两只基金，认缴规模就达到了220亿元。 过去几年，地方国资在一级市场上更为人熟知的身份，是创业投资基金和产业投资基金背后的出资人。如今， 随着一批省级并购基金陆续",
+     "source": "东方财富资讯",
+     "zh": "省级并购基金密集落地：谁来买？买什么？"
+    },
+    {
      "title": "三星电子将召开全球战略会议，制定2027年经营计划",
      "link": "http://www.eeo.com.cn/2026/1213/1123953.shtml",
      "pubDate": "Sun, 13 Dec 2026 10:52:10 +0800",
@@ -2336,30 +2456,6 @@ window.INDUSTRY_DATA = {
      "summary": "12月13日 - 12月21日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： G20峰会开幕。 14日至15日在迈阿密举行，特朗普主持。据新华社，中方将出席。俄方由拉夫罗夫率团，普京是否出席未定；场边还有美墨贸易谈判。 日本央行预计加息。 市场预期加息25个基点至1.5%，为1995年以来最高，央行行长对2027年路径的表述是看点。欧洲和英国央行利率决议同周出炉。 国内数据落地。 11月工业增加值、社零与固定资产投资等经济数据出炉，10月三项为4.8%、0.4%、-21.6%，中金与华创预计工业回升至4.9%；国新办随后举行发布会。 海光国产高端GPU有望亮相。 光合",
      "source": "华尔街见闻",
      "zh": "下周重磅日程：迈阿密G20峰会、欧日英或加息、甲骨文美光财报"
-    },
-    {
-     "title": "听取企业和地方意见，有助于增强政策承诺的可信度",
-     "link": "http://www.eeo.com.cn/2026/1213/1123926.shtml",
-     "pubDate": "Sun, 13 Dec 2026 10:26:44 +0800",
-     "summary": "如果能把听取意见作为政策调整时切实执行的一道程序，政策承诺确定性也就更高。",
-     "source": "经济观察网",
-     "zh": "听取企业和地方意见，有助于增强政策承诺的可信度"
-    },
-    {
-     "title": "新能源MPV供给大年：蓝海效应消退 增量依赖出口",
-     "link": "http://www.eeo.com.cn/2026/1213/1123887.shtml",
-     "pubDate": "Sun, 13 Dec 2026 09:56:15 +0800",
-     "summary": "新能源高端MPV市场的竞争，是2026年中国车市竞争白热化的缩影。",
-     "source": "经济观察网",
-     "zh": "新能源MPV供给大年：蓝海效应消退 增量依赖出口"
-    },
-    {
-     "title": "天翎科CMO卢懿：混动eVTOL机型的商业化价值比纯电高",
-     "link": "http://www.eeo.com.cn/2026/1213/1123886.shtml",
-     "pubDate": "Sun, 13 Dec 2026 09:55:47 +0800",
-     "summary": "“作为未来真正的下一代交通工具，如果它的续航里程太受限，就没有办法很好地发挥商业价值。比如说几十公里的距离，开车会更合适一点。现在的直升机和小型固定翼飞机，真实的飞行任务基本上都有小几百公里。纯电飞机对于它们的替代是不可能的，因为它没有能力去飞直升机现在飞的场景。”天翎科联合创始人、CMO卢懿表示。",
-     "source": "经济观察网",
-     "zh": "天翎科CMO卢懿：混动eVTOL机型的商业化价值比纯电高"
     },
     {
      "title": "AI交易退潮，资金重回“旧经济”：美股价值股创2000年以来最大领先优势",
@@ -2386,100 +2482,12 @@ window.INDUSTRY_DATA = {
      "zh": "抢购罐头、取消航班：美国消费者开始为“新千年虫”做准备"
     },
     {
-     "title": "Vance declares end of globalism as he hones populist pitch",
-     "link": "https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1",
-     "pubDate": "Sat, 12 Dec 2026 23:24:37 GMT",
-     "summary": "Vice-president tells business executives they face socialist ‘retribution’ if workers do not share in economic success",
-     "source": "Financial Times",
-     "zh": "Vance declares end of globalism as he hones populist pitch"
-    },
-    {
      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
      "pubDate": "Sat, 12 Dec 2026 23:00:00 GMT",
      "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
      "source": "MarketWatch",
      "zh": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?"
-    },
-    {
-     "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-     "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 22:45:00 GMT",
-     "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-     "source": "MarketWatch",
-     "zh": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?"
-    },
-    {
-     "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-     "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 22:30:00 GMT",
-     "summary": "“I finally decided on two separate brokerage accounts.”",
-     "source": "MarketWatch",
-     "zh": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?"
-    },
-    {
-     "title": "PepsiCo board evaluating replacements for CEO Ramon Laguarta - WSJ",
-     "link": "https://seekingalpha.com/news/4681916-pepsico-board-evaluating-replacements-for-ceo-ramon-laguarta---wsj?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 12 Dec 2026 17:13:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "PepsiCo board evaluating replacements for CEO Ramon Laguarta - WSJ"
-    },
-    {
-     "title": "Trump signs funding bill to avoid government shutdown",
-     "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-     "pubDate": "Sat, 12 Dec 2026 22:01:53 GMT",
-     "summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
-     "source": "CNBC",
-     "zh": "Trump signs funding bill to avoid government shutdown"
-    },
-    {
-     "title": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
-     "link": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1",
-     "pubDate": "Sat, 12 Dec 2026 20:40:15 GMT",
-     "summary": "US president urges Ukrainian counterpart to travel to Moscow for direct negotiations with Vladimir Putin in 50-minute call between the leaders",
-     "source": "Financial Times",
-     "zh": "Trump accuses Zelenskyy of obstructing peace efforts in tense call"
-    },
-    {
-     "title": "Trump expected to sign Vietnam trade deal and meet China&apos;s Xi at G20 summit",
-     "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-     "pubDate": "Sat, 12 Dec 2026 20:28:14 GMT",
-     "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
-     "source": "CNBC",
-     "zh": "Trump expected to sign Vietnam trade deal and meet China&apos;s Xi at G20 summit"
-    },
-    {
-     "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-     "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 19:50:00 GMT",
-     "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
-     "source": "MarketWatch",
-     "zh": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse."
-    },
-    {
-     "title": "SA Asks: What should Tesla investors be watching for near term?",
-     "link": "https://seekingalpha.com/news/4681915-sa-asks-what-should-tesla-investors-be-watching-for-near-term?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 12 Dec 2026 14:48:43 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SA Asks: What should Tesla investors be watching for near term?"
-    },
-    {
-     "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-     "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 19:16:00 GMT",
-     "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
-     "source": "MarketWatch",
-     "zh": "Over 65? You have 2 years left to convert to a Roth with this tax break."
-    },
-    {
-     "title": "U.S. govt. shutdown averted as Trump signs short-term funding bill",
-     "link": "https://seekingalpha.com/news/4681914-trump-signs-short-term-funding-bill?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 12 Dec 2026 14:15:37 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "U.S. govt. shutdown averted as Trump signs short-term funding bill"
     }
    ]
   },

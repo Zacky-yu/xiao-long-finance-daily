@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 10:07:00",
+ "generated_at": "2026/12/13 10:12:11",
  "recent_days": 7,
  "industries": [
   {
@@ -258,14 +258,6 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
-     "title": "Is the US Running Out of People to Build Datacenters?",
-     "link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
-     "pubDate": "Sat, 12 Dec 2026 08:22:29 GMT",
-     "summary": "The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State",
-     "source": "SemiAnalysis",
-     "zh": "Is the US Running Out of People to Build Datacenters?"
-    },
-    {
      "title": "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race",
      "link": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html",
      "pubDate": "Sat, 12 Dec 2026 06:20:59 GMT",
@@ -496,6 +488,14 @@ window.INDUSTRY_DATA = {
      "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "The Future Of Memory: Where HBM Goes Next"
+    },
+    {
+     "title": "Closing The Silicon Photonics Verification Gap",
+     "link": "https://semiengineering.com/closing-the-silicon-photonics-verification-gap/",
+     "pubDate": "Thu, 10 Dec 2026 08:06:36 +0000",
+     "summary": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width. The post Closing The Silicon Photonics Verification Gap appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Closing The Silicon Photonics Verification Gap"
     }
    ]
   },
@@ -1394,6 +1394,14 @@ window.INDUSTRY_DATA = {
      "zh": "Falling Object with Air Resistance"
     },
     {
+     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
+     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
+     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
+     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
+    },
+    {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
      "link": "https://payloadspace.com/space-force-lays-out-war-plans-as-budget-fight-drags-on/",
      "pubDate": "Fri, 11 Dec 2026 13:27:41 +0000",
@@ -1424,6 +1432,14 @@ window.INDUSTRY_DATA = {
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
+    },
+    {
+     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
+     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
     },
     {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -1498,28 +1514,20 @@ window.INDUSTRY_DATA = {
      "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
     },
     {
-     "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
-     "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
-     "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
-     "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
-     "source": "SpaceNews",
-     "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
+     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
+     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
     },
     {
-     "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
-     "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
-     "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
-     "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
-     "source": "Spaceflight Now",
-     "zh": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos"
-    },
-    {
-     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
-     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
-     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
-     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
+     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
+     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
     }
    ]
   },
@@ -1826,6 +1834,14 @@ window.INDUSTRY_DATA = {
      "zh": "房地产何以乘杠杆而上，股票市场何以久经沉浮？"
     },
     {
+     "title": "Edge AI Daily 早报（12月13日）",
+     "link": "https://www.tmtpost.com/8238468.html",
+     "pubDate": "Sun, 13 Dec 2026 09:12:49 +0800",
+     "summary": "OpenAI发布GPT-6.3 Astra，强化编程与音视频理解、引入持续模式，竞争从单轮回答转向任务交付、成本与权限安全，并同步重置付费用户额度、API价格不变。Google暂停与数据标注商Mercor合作，AI数据供应链被推入地缘政治与模型安全交汇点。微软呼吁2027年上半年AI安全立法与算力分级KYC，遭开源阵营质疑；75名密码学家联署要求OpenAI、Anthropic开放前沿模型以支撑防御性密码学研究。英伟达先进芯片出口管制难自动放开，美股科技股定价从单一产业基本面转向产业与政治博弈，AI资本周期泡沫风险受警惕。美国《2026年联网汽车安全法》切割全球供应链，商务部约谈通用汽车。欧洲",
+     "source": "钛媒体",
+     "zh": "Edge AI Daily 早报（12月13日）"
+    },
+    {
      "title": "“接住泼天流量”多么粗鄙，市川动物园的克制才是体面",
      "link": "https://www.huxiu.com/article/4913067.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 09:10:28 +0800",
@@ -1848,6 +1864,14 @@ window.INDUSTRY_DATA = {
      "summary": "Article URL: https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage Comments URL: https://news.ycombinator.com/item?",
      "source": "Hacker News",
      "zh": "Seagate has sold out all of next years HDD supply, raising prices to test demand"
+    },
+    {
+     "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+     "link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+     "pubDate": "Sun, 13 Dec 2026 01:03:29 +0000",
+     "summary": "Article URL: https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/ Comments URL: https://news.ycombinator.com/item?id=50871717 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors"
     },
     {
      "title": "就两岁儿子抚养权纠纷，马斯克与 28 岁网红圣克莱尔达成和解",
@@ -1877,15 +1901,55 @@ window.INDUSTRY_DATA = {
      "title": "Installing PWA just became way easier",
      "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
      "pubDate": "Sun, 13 Dec 2026 00:21:40 +0000",
-     "summary": "Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL: https://news.ycombinator.com/item?id=50871407 Points: 41 # Comments: 6",
+     "summary": "Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL: https://news.ycombinator.com/item?id=50871407 Points: 47 # Comments: 6",
      "source": "Hacker News",
      "zh": "Installing PWA just became way easier"
+    },
+    {
+     "title": "创新药加速进入临床与市场，医药企业如何把研发成果转化为长期价值？",
+     "link": "https://www.tmtpost.com/8238512.html",
+     "pubDate": "Sun, 13 Dec 2026 07:50:54 +0800",
+     "summary": "对于医药企业而言，行业竞争已不只是研发管线数量的竞争，还包括临床价值、研发效率、质量体系、合规经营、支付可及性和商业化能力的综合较量。",
+     "source": "钛媒体",
+     "zh": "创新药加速进入临床与市场，医药企业如何把研发成果转化为长期价值？"
+    },
+    {
+     "title": "腾讯济安价值100A股指数第二十八期成分股更新",
+     "link": "https://www.tmtpost.com/8238508.html",
+     "pubDate": "Sun, 13 Dec 2026 07:50:43 +0800",
+     "summary": "腾讯济安价值100指数旨在发掘市场中的价值低估个股组合，形成“黑马”指数。该指数既可以作为基金指数化投资标的，又可以作为普通投资者的“股票池”。腾安价值100指数成份股全部公开，普通投资者也可以参考。",
+     "source": "钛媒体",
+     "zh": "腾讯济安价值100A股指数第二十八期成分股更新"
+    },
+    {
+     "title": "A股牛市六阶段：从启动到退潮的时间结构、技术特征与风险监控",
+     "link": "https://www.tmtpost.com/8238498.html",
+     "pubDate": "Sun, 13 Dec 2026 07:49:44 +0800",
+     "summary": "指数是权重与情绪合成的结果，盈利是滞后披露的事实，估值是资金价格的倒数。任何单一维度，都不足以定位一轮行情所处的位置。",
+     "source": "钛媒体",
+     "zh": "A股牛市六阶段：从启动到退潮的时间结构、技术特征与风险监控"
+    },
+    {
+     "title": "价值判断：跌停板的机会与风险（12月11日）｜上市公司观察",
+     "link": "https://www.tmtpost.com/8238491.html",
+     "pubDate": "Sun, 13 Dec 2026 07:49:27 +0800",
+     "summary": "本期3只标的均为首次跌停且处溢价一端：捷荣技术三大热门概念被公司公告澄清占比极低、基于济安定价溢价291.21%，东方海洋主业亏损与治理不确定、溢价75.37%，拓维信息AI与鸿蒙业务尚未形成规模、溢价69.87%。",
+     "source": "钛媒体",
+     "zh": "价值判断：跌停板的机会与风险（12月11日）｜上市公司观察"
+    },
+    {
+     "title": "价值判断：涨停板的机会与风险（12月11日）｜上市公司观察",
+     "link": "https://www.tmtpost.com/8238483.html",
+     "pubDate": "Sun, 13 Dec 2026 07:49:12 +0800",
+     "summary": "本期4只标的分处估值两端：九安医疗首板、按济安定价折价68.16%；西安饮食5连板、电子城2连板、冰山冷热2连板3只标的处溢价一端，分别溢价135.57%、127.27%与68.72%。",
+     "source": "钛媒体",
+     "zh": "价值判断：涨停板的机会与风险（12月11日）｜上市公司观察"
     },
     {
      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
      "link": "https://math.mit.edu/~drew/erh/",
      "pubDate": "Sat, 12 Dec 2026 22:48:46 +0000",
-     "summary": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 142 # Comments: 93",
+     "summary": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 154 # Comments: 94",
      "source": "Hacker News",
      "zh": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks"
     },
@@ -1893,7 +1957,7 @@ window.INDUSTRY_DATA = {
      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
      "link": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
      "pubDate": "Sat, 12 Dec 2026 22:26:36 +0000",
-     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50870425 Points: 34 # Comments: 9",
+     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50870425 Points: 37 # Comments: 10",
      "source": "Hacker News",
      "zh": "Algebraic Independence of Odd Zeta Values [pdf]"
     },
@@ -1901,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "BMDS – Bare Metal Do Stuff",
      "link": "https://github.com/jthwho/bmds",
      "pubDate": "Sat, 12 Dec 2026 22:17:45 +0000",
-     "summary": "Article URL: https://github.com/jthwho/bmds Comments URL: https://news.ycombinator.com/item?id=50870327 Points: 35 # Comments: 10",
+     "summary": "Article URL: https://github.com/jthwho/bmds Comments URL: https://news.ycombinator.com/item?id=50870327 Points: 37 # Comments: 10",
      "source": "Hacker News",
      "zh": "BMDS – Bare Metal Do Stuff"
     },
@@ -1922,68 +1986,12 @@ window.INDUSTRY_DATA = {
      "zh": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party"
     },
     {
-     "title": "I found re-used images in Alzheimer's papers",
-     "link": "https://science.caseyhandmer.com/alzheimers/",
-     "pubDate": "Sat, 12 Dec 2026 21:44:48 +0000",
-     "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 291 # Comments: 128",
-     "source": "Hacker News",
-     "zh": "I found re-used images in Alzheimer's papers"
-    },
-    {
      "title": "Deep dive on the online gambling boom&apos;s effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ&apos;s AG unveiled rules to flag at-risk bettors (NBC News)",
      "link": "https://www.techmeme.com/261212/p19#a261212p19",
      "pubDate": "Sat, 12 Dec 2026 16:26:04 -0500",
      "summary": "NBC News : Deep dive on the online gambling boom's effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ's AG unveiled rules to flag at-risk bettors &nbsp; &mdash;&nbsp; An NBC News investigation based on exclusively obtained data revealed a wave of debt and despair in New Jer",
      "source": "Techmeme",
      "zh": "Deep dive on the online gambling boom&apos;s effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ&apos;s AG unveiled rules to flag at-risk bettors (NBC News)"
-    },
-    {
-     "title": "A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X&apos;s Lovot, Sharp&apos;s Poketomo, and more (Bloomberg)",
-     "link": "https://www.techmeme.com/261212/p18#a261212p18",
-     "pubDate": "Sat, 12 Dec 2026 15:26:06 -0500",
-     "summary": "Bloomberg : A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X's Lovot, Sharp's Poketomo, and more &nbsp; &mdash;&nbsp; Facing old age alone, people are dressing, cuddling and caring for robots &mdash; offering a glimpse of how ",
-     "source": "Techmeme",
-     "zh": "A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X&apos;s Lovot, Sharp&apos;s Poketomo, and more (Bloomberg)"
-    },
-    {
-     "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-     "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-     "pubDate": "Sat, 12 Dec 2026 20:00:00 +0000",
-     "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
-     "source": "TechCrunch",
-     "zh": "Done obsessing over Spotify Wrapped? Meet the copycats"
-    },
-    {
-     "title": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters)",
-     "link": "https://www.techmeme.com/261212/p17#a261212p17",
-     "pubDate": "Sat, 12 Dec 2026 14:00:01 -0500",
-     "summary": "Dietrich Knauth / Reuters : Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog &nbsp; &mdash;&nbsp; Bankrupt Character.AI may have collected data from more than 100 million users under the age of 18,",
-     "source": "Techmeme",
-     "zh": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters)"
-    },
-    {
-     "title": "Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst (Will Maddox/Axios)",
-     "link": "https://www.techmeme.com/261212/p16#a261212p16",
-     "pubDate": "Sat, 12 Dec 2026 12:56:08 -0500",
-     "summary": "Will Maddox / Axios : Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst &nbsp; &mdash;&nbsp; Zoomlogi raised $28 million in seed and Series A funding to scale its AI-powered biopharma logis",
-     "source": "Techmeme",
-     "zh": "Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst (Will Maddox/Axios)"
-    },
-    {
-     "title": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work (Eli Tan/New York Times)",
-     "link": "https://www.techmeme.com/261212/p15#a261212p15",
-     "pubDate": "Sat, 12 Dec 2026 12:05:01 -0500",
-     "summary": "Eli Tan / New York Times : Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work &nbsp; &mdash;&nbsp; As the agriculture world muddles through a debt-fueled crisis, some farmers now see agents, ",
-     "source": "Techmeme",
-     "zh": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work (Eli Tan/New York Times)"
-    },
-    {
-     "title": "德州拟建数据中心项目大部分未找到客户",
-     "link": "https://www.solidot.org/story?sid=86153",
-     "pubDate": "Sun, 13 Dec 2026 00:55:09 +0800",
-     "summary": "德州电网运营商 The Electric Reliability Council of Texa 表示，拟建数据中心项目大部分未找到客户，引发了 AI 热中数据中心项目财务可行性上的质疑。在申请电力供应的 429 个拟建项目中 67% 属于尚未找到客户的情况。传统数据中心运营商通常会先找到客户，再向电网运营商提交接入申请，随着大量资本涌入 AI 领域，投机者纷纷入场，试图将土地与电力资源打包成项目，再向科技公司兜售。在这消息公布前，一家数据中心运营商 Nscale 因筹资困难被迫暂停一处为 Anthropic 公司提供算力的数据中心项目。",
-     "source": "Solidot",
-     "zh": "德州拟建数据中心项目大部分未找到客户"
     }
    ]
   },
@@ -2282,54 +2290,6 @@ window.INDUSTRY_DATA = {
      "zh": "AI交易退潮，资金重回“旧经济”：美股价值股创2000年以来最大领先优势"
     },
     {
-     "title": "传奇生物公布西达基奥仑赛最新临床研究数据",
-     "link": "https://finance.eastmoney.com/news/11228,202612133954281169.html",
-     "pubDate": "Sun, 13 Dec 2026 09:49:19 +0800",
-     "summary": "当地时间12月12日，传奇生物宣布在第68届美国血液学会（ASH）年会上公布了 CARVYKTI?（西达基奥仑赛，cilta-cel）的最新数据。在CARTITUDE-4研究中，达雷妥尤单抗难治性多发性骨髓瘤患者在接受单次输注CARVYKTI后，近60%的患者在第30个月时仍存活且无疾病进展；该研究评估了最早在二线接受CARVYKTI治疗的人群。对可溶性B细胞成熟抗原（sBCMA）水平的最新分析结果表明，除对桥接治疗的疗效响应外，CARVYKTI输注时的绝对肿瘤负荷同样具有重要意义。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "传奇生物公布西达基奥仑赛最新临床研究数据"
-    },
-    {
-     "title": "普京将以视频方式出席G20峰会",
-     "link": "https://finance.eastmoney.com/news/1959,202612133954281495.html",
-     "pubDate": "Sun, 13 Dec 2026 09:49:00 +0800",
-     "summary": "当地时间12月12日，美国总统特朗普表示，俄罗斯总统普京将以视频方式出席即将在美国举行的二十国集团（G20）峰会。 ▌ 来 源：@CCTV国际时讯 （文章来源：新黄河）",
-     "source": "东方财富股票",
-     "zh": "普京将以视频方式出席G20峰会"
-    },
-    {
-     "title": "付18元锅底费却不让打包油！员工：这个成本很高，还要卖；网友炸锅",
-     "link": "https://finance.eastmoney.com/news/1348,202612133954281667.html",
-     "pubDate": "Sun, 13 Dec 2026 09:48:53 +0800",
-     "summary": "近日，有消费者发帖反映，在重庆一家火锅店就餐后，剩余菜品打算打包带走，门店员工却表示“可以打包菜，但不要打包油”，并直言：“只付了18元的锅底费，但是这个锅底成本很高，还要卖。” 消费者晒出的消费单据显示，其于12月6日在该店共消费133元，其中红汤锅底标价18元。 店主称， 店内火锅废油会卖给专门的回收企业处置，并非门店回收后再次用于 餐饮 。回收废油所得属于员工福利，可能是因为这笔收益，店员当时才不愿顾客打包油。 此事引发热议 有网友质疑 收了锅底费为什么不让打包 也有网友猜测 门店或将回收锅底油重复使用 综合 经视直播、网友评论 （文章来源：上观新闻）",
-     "source": "东方财富股票",
-     "zh": "付18元锅底费却不让打包油！员工：这个成本很高，还要卖；网友炸锅"
-    },
-    {
-     "title": "美股“23×5”首周复盘！科技股和杠杆ETF成夜盘交易“C位”，机构仍在观望",
-     "link": "https://finance.eastmoney.com/news/1360,202612133954281255.html",
-     "pubDate": "Sun, 13 Dec 2026 09:48:17 +0800",
-     "summary": "美东时间12月6日晚，美股正式迈入“23×5”交易时代。 纳斯达克 、NYSE Arca、Cboe EDGX、MEMX和24X National Exchange等交易所陆续开启夜盘交易，美股交易时间由此延长至每周五天、每天23小时。 从首周运行情况看，夜盘交易的结构性特征已经显现： 科技股和 半导体 杠杆ETF占据成交榜前列 ，亚洲投资者成为重要参与力量。但受流动性不足等因素制约， 传统机构投资者整体仍以观望为主 。 科技股与杠杆ETF领跑夜盘成交 从首周的运行情况来看，最直观的特点，是夜盘交易高度集中于少数科技股和相关ETF。 据彭博12月12日报道，交易所推出夜盘交易后，夜盘成交仅温和上",
-     "source": "东方财富股票",
-     "zh": "美股“23×5”首周复盘！科技股和杠杆ETF成夜盘交易“C位”，机构仍在观望"
-    },
-    {
-     "title": "20余名中方员工受塞尔维亚军工厂爆炸波及，均无生命危险，中国驻塞尔维亚大使馆发布提醒",
-     "link": "https://finance.eastmoney.com/news/1351,202612133954281747.html",
-     "pubDate": "Sun, 13 Dec 2026 09:48:06 +0800",
-     "summary": "塞尔维亚当地时间12月12日凌晨，贝尔格莱德郊区奥布雷诺瓦茨区一家 军工 厂发生爆炸，附近两家中资企业受到波及， 20余名中方员工不同程度受伤，均无生命危险 。塞消防、警察、医务人员赴现场救援，火势已得到控制，善后工作正平稳有序进行。塞内务部发布紧急安全警报，封锁附近道路交通，提醒居民采取相应防范措施。 中国驻塞尔维亚大使馆发布提醒： 塞尔维亚当地时间12月12日凌晨，贝尔格莱德郊区奥布雷诺瓦茨区一家 军工 厂发生爆炸，附近两家中资企业受到波及， 20余名中方员工不同程度受伤，均无生命危险 。塞消防、警察、医务人员赴现场救援，火势已得到控制，善后工作正平稳有序进行。塞内务部发布紧急安全警报，封",
-     "source": "东方财富股票",
-     "zh": "20余名中方员工受塞尔维亚军工厂爆炸波及，均无生命危险，中国驻塞尔维亚大使馆发布提醒"
-    },
-    {
-     "title": "中东部仍有大范围雨雪！南北方气温将大面积创新低",
-     "link": "https://finance.eastmoney.com/news/1348,202612133954281574.html",
-     "pubDate": "Sun, 13 Dec 2026 09:46:00 +0800",
-     "summary": "未来三天（12月13日至15日），中东部仍有大范围雨雪冰冻天气，雪线将继续南压，可至湖南中部至贵州东部，局地降雪量同期罕见，具有一定极端性，公众需关注预警预报，外出注意交通安全。 同时，大部地区气温持续走低， 南北方气温将大面积创新低 ，河南、湖北、陕西气温将接近或跌破历史极值，需加强保暖措施。 中东部雨雪冰冻天气持续 陕西河南等地降雪具有一定极端性 昨天，中东部大范围雨雪冰冻天气开启，淮河以北地区以雪为主，河南、湖北部分地区降雪较强，同时，南方出现大范围降雨。 监测显示，昨天，西北地区东部、华北南部、黄淮北部和西部、江汉西部等地出现小到中雪或雨夹雪，山西东南部、山东中部和西南部、河南中北部、",
-     "source": "东方财富股票",
-     "zh": "中东部仍有大范围雨雪！南北方气温将大面积创新低"
-    },
-    {
      "title": "周末利好频出 下周一、周二大事落地！A股怎么走？机构建议关注这些方向",
      "link": "https://stock.eastmoney.com/news/11215,202612133954280237.html",
      "pubDate": "Sun, 13 Dec 2026 09:36:00 +0800",
@@ -2480,6 +2440,54 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "SA Asks: What should Tesla investors be watching for near term?"
+    },
+    {
+     "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+     "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 19:16:00 GMT",
+     "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
+     "source": "MarketWatch",
+     "zh": "Over 65? You have 2 years left to convert to a Roth with this tax break."
+    },
+    {
+     "title": "U.S. govt. shutdown averted as Trump signs short-term funding bill",
+     "link": "https://seekingalpha.com/news/4681914-trump-signs-short-term-funding-bill?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 12 Dec 2026 14:15:37 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "U.S. govt. shutdown averted as Trump signs short-term funding bill"
+    },
+    {
+     "title": "These investors didn’t blink when their retirement accounts fell 30%",
+     "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 18:41:00 GMT",
+     "summary": "Lessons about whether to “sell or stay” as prices fall off a cliff.",
+     "source": "MarketWatch",
+     "zh": "These investors didn’t blink when their retirement accounts fell 30%"
+    },
+    {
+     "title": "Trump to dine with Xi after G20 summit next week",
+     "link": "https://seekingalpha.com/news/4681913-trump-to-dine-with-xi-after-g20-summit-next-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 12 Dec 2026 13:33:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Trump to dine with Xi after G20 summit next week"
+    },
+    {
+     "title": "&apos;Not crawl under your desk&apos; situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+     "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+     "pubDate": "Sat, 12 Dec 2026 18:00:01 GMT",
+     "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+     "source": "CNBC",
+     "zh": "&apos;Not crawl under your desk&apos; situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb"
+    },
+    {
+     "title": "Ryanair, Wizz Air, Jet2 report data breaches affecting over half a million customers",
+     "link": "https://seekingalpha.com/news/4681912-ryanair-wizz-air-jet2-report-data-breaches?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 12 Dec 2026 12:29:12 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Ryanair, Wizz Air, Jet2 report data breaches affecting over half a million customers"
     }
    ]
   },

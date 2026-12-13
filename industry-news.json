@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/13 11:12:01",
+ "generated_at": "2026/12/13 11:31:55",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+     "link": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+     "pubDate": "Sun, 13 Dec 2026 03:17:46 +0000",
+     "summary": "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1. The post OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price appeared first o",
+     "source": "MarkTechPost",
+     "zh": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price"
+    },
     {
      "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
      "link": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
@@ -239,14 +247,6 @@
      "summary": "智东西 作者 | 云鹏 编辑 | 心缘 智东西12月11日报道，刚刚，消费级AR品牌雷鸟创新正式发布了第四代彩色光学系统，并亮出了即将首发搭载这一光学系统的双目全彩AI眼镜雷鸟iO+，这款产品将于明年春天正式发布，雷鸟创新创始人兼CEO李宏伟透露其售价近万元。 第四代彩色光学系统主要在核心器件微型化、光学工艺创新与精密制造等环节进行了升级。 具体来看，萤火光引擎2.0，将全彩光机体积压缩至0.15cm³，据称是全球最小量产全彩Micro-LED光引擎。 配套的蓝湖光波导DUV将半导体制造中的深紫外光刻与干法刻蚀工艺引入光波导制造，提升显示效果与镜片通透性。 除了硬件技术，雷鸟创新在发布会上公布",
      "source": "智东西",
      "zh": "万元级国产AI眼镜王炸！雷鸟iO+用上芯片光刻工艺、自研4B大模型，联合腾讯阿里字节搞定生态"
-    },
-    {
-     "title": "See Inside an LLM: Visualize Mixture-of-Experts Routing with Python",
-     "link": "https://www.kdnuggets.com/see-inside-an-llm-visualize-mixture-of-experts-routing-with-python",
-     "pubDate": "Fri, 11 Dec 2026 13:00:00 +0000",
-     "summary": "Learn how to use Python, MoE Lightup, and OLMoE to explore interactive animations of token routing, expert activation, and batch processing inside large language models.",
-     "source": "KDnuggets",
-     "zh": "See Inside an LLM: Visualize Mixture-of-Experts Routing with Python"
     }
    ]
   },
@@ -1753,12 +1753,116 @@
    "total": 18,
    "items": [
     {
+     "title": "香港科学园手记：一座城市想连接来自内地和世界的“蜂鸣”",
+     "link": "https://www.huxiu.com/article/4912958.html?f=rss",
+     "pubDate": "Sun, 13 Dec 2026 11:21:51 +0800",
+     "summary": "出品｜虎嗅科技组 作者｜陈伊凡 编辑｜苗正卿 头图｜WAIC官方提供 中美成了全球 AI 竞争的两极。这两年我有一个很明显的感受：中国的 AI 公司很想走出去，国际展会也很想把中国 AI 公司请过去。两头都有意愿，中间却一直隔着一个鸿沟。 这几年，罗湖口岸越来越繁华。从罗湖过关到香港，也就半个小时。很多在香港读书的留学生，已经不选择住在香港，而是干脆就住在罗湖口岸一带。过了关，到大学站下车，再坐大巴去香港科学园，前后不到一个小时。 十年看下来，能感受到这两个地方连得越来越深。 目前看，香港是填这个&nbsp;gap&nbsp;的一个更好的选择。 12月10日，2027 WAIC HONG KO",
+     "source": "虎嗅",
+     "zh": "香港科学园手记：一座城市想连接来自内地和世界的“蜂鸣”"
+    },
+    {
+     "title": "【数智周报】OpenAI发布GPT-6.3 Astra；华为轮值董事长徐直军：2026年昇腾发货量突破百万，未来5年昇腾有望取得10倍增长；DeepSeek计划在明年2月初前提交IPO文件",
+     "link": "https://www.tmtpost.com/8238548.html",
+     "pubDate": "Sun, 13 Dec 2026 11:15:07 +0800",
+     "summary": "（12月7日-12日）华为今年营收有望首次突破万亿元；阿里发布新一代视频大模型HappyWan；字节跳动组织调整，打造以产品技术驱动的职能型组织；马斯克：未来两至三年AI智能体Token消耗量将达人类用户1000倍；Anthropic首席执行官：黄仁勋、扎克伯格不了解AI的复杂性...",
+     "source": "钛媒体",
+     "zh": "【数智周报】OpenAI发布GPT-6.3 Astra；华为轮值董事长徐直军：2026年昇腾发货量突破百万，未来5年昇腾有望取得10倍增长；DeepSeek计划在明年2月初前提交IPO文件"
+    },
+    {
+     "title": "当诱惑成为一门科学，不自律还是一种过错吗？",
+     "link": "https://www.huxiu.com/article/4913093.html?f=rss",
+     "pubDate": "Sun, 13 Dec 2026 11:12:05 +0800",
+     "summary": "本文来自微信公众号： 防冷书斋 ，作者：防冷涂的蜡 现代社会有两门生意，做得都相当不错。一门研究怎么让你多吃一点、多买一点、多玩一会儿；另一门研究怎么让你少吃一点、少买一点、早点睡觉。前者卖奶茶、零食、游戏和娱乐，后者卖减肥课程、时间管理工具和自律训练营。 两门生意的客户，经常是同一批人。 一个人白天还在研究怎么减肥，晚上就打开了外卖软件；花钱买了专注力课程，转头又刷了一个小时短视频。到了月底，除了为自己的消费买单，可能还要再花一笔钱，学习怎么控制消费。 有意思的是，当一个人反复陷入这样的循环，最后受到批评的往往是他自己：意志力太薄弱，不够自律，管不住自己。 但仔细想想，经不起诱惑，真的是现代",
+     "source": "虎嗅",
+     "zh": "当诱惑成为一门科学，不自律还是一种过错吗？"
+    },
+    {
+     "title": "南非独立站物流时效卡在7到12天，两个人手该怎么排期？",
+     "link": "https://www.baijing.cn/question/639389",
+     "pubDate": "Sun, 13 Dec 2026 03:10:35 +0000",
+     "summary": "我们做南非独立站，卖手机配件和小家电，刚起量阶段，月订单大概600单，团队就我和一个运营，两个人轮着盯后台。现在约堡和开普敦的签收时效普遍7到12天，用The Courier Guy和Pargo自提点都试过，Pargo自提点覆盖偏远区域好些但用户取件慢，整体妥投率只有八成多。客服消息全压在我身上，每天处理二三十条催单，运营还要兼顾上新和投放，排期已经排不过来。试过提前备货到约堡海外仓，但SKU太杂压资金。卡在怎么在两个人力的节奏下取舍：是砍SKU集中备货，还是把偏远区域改成预售后集中发货？",
+     "source": "白鲸出海",
+     "zh": "南非独立站物流时效卡在7到12天，两个人手该怎么排期？"
+    },
+    {
+     "title": "一次性补齐多项能力：华为 WATCH 5 推 HarmonyOS 7.0.0.112 升级，表端接挂微信来电等上线",
+     "link": "https://www.ithome.com/1/041/113.htm",
+     "pubDate": "Sun, 13 Dec 2026 03:10:26 GMT",
+     "summary": "IT之家 12 月 13 日消息，华为官方宣布，HUAWEI WATCH 5 系列智能手表已开启鸿蒙 HarmonyOS 7.0.0.112SP20 版本升级。本次更新新增身体状态准备度、腕上家庭空间，同时支持更多实况消息、翻腕手势等功能。 IT之家附华为 WATCH 5 本次更新内容如下： 适配机型 HUAWEI WATCH 5 42mm（含十周年款）（SOC-AL00） HUAWEI WATCH 5 46mm（含十周年款）（RTS-AL00） 版本更新日志 7.0.0.107SP18/7.0.0.107SP21/7.0.0.107SP25/7.0.0.107SP30/7.0.0.107SP",
+     "source": "IT之家",
+     "zh": "一次性补齐多项能力：华为 WATCH 5 推 HarmonyOS 7.0.0.112 升级，表端接挂微信来电等上线"
+    },
+    {
+     "title": "Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access (Anthropic)",
+     "link": "https://www.techmeme.com/261212/p21#a261212p21",
+     "pubDate": "Sat, 12 Dec 2026 22:10:01 -0500",
+     "summary": "Anthropic : Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access &nbsp; &mdash;&nbsp; In October 2026, we interviewed 490,074 people about what they wanted from Al.&nbsp; Here's what they had to say. 01 Gl",
+     "source": "Techmeme",
+     "zh": "Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access (Anthropic)"
+    },
+    {
+     "title": "马斯克炮轰比尔 · 盖茨：花钱买正面报道",
+     "link": "https://www.ithome.com/1/041/112.htm",
+     "pubDate": "Sun, 13 Dec 2026 03:09:38 GMT",
+     "summary": "IT之家 12 月 13 日消息，当地时间 2026 年 12 月 11 日，特斯拉及 SpaceX 首席执行官埃隆 · 马斯克在 X 平台回复一条批评帖文时表示：“盖茨花钱收买他们以换取正面报道。”该帖文质疑比尔及梅琳达 · 盖茨基金会（现称盖茨基金会）向 CNN、NPR、BBC 等媒体机构提供超过 5 亿美元 （IT之家注：现汇率约合 33.48 亿元人民币） 资助，认为此举更像是公关投资而非真正帮助贫困人群的慈善行为。 原帖由用户 @XFreeze 发布，指出盖茨基金会向其视为“左翼宣传机器”的媒体开出巨额支票，并质疑若真正在“拯救世界”，媒体本会免费报道，无需直接买通传统媒体。 根据盖",
+     "source": "IT之家",
+     "zh": "马斯克炮轰比尔 · 盖茨：花钱买正面报道"
+    },
+    {
+     "title": "省级并购基金密集落地：谁来买，买什么？",
+     "link": "https://www.huxiu.com/article/4913094.html?f=rss",
+     "pubDate": "Sun, 13 Dec 2026 11:09:19 +0800",
+     "summary": "本文来自微信公众号： 科创板日报 ，作者：余诗琪 最近，一位参与省级并购基金筹建的国资人士向《科创板日报》记者透露，组建一只省级并购基金，是当地此前就已经部署下来的工作。考虑到省级基金的定位，未来参与的项目体量也会相对较大。 有类似动作的地方，近期并不少。 12月初，江苏省产业并购基金正式完成工商注册，认缴规模70亿元。一个月前，规模150亿元的河南省并购母基金刚刚完成备案。再往前，贵州也已组建了自己的省级产业并购基金，并在10月底开始面向市场征集子基金管理人。 仅江苏、河南两只基金，认缴规模就达到了220亿元。 过去几年，地方国资在一级市场上更为人熟知的身份，是创业投资基金和产业投资基金背后",
+     "source": "虎嗅",
+     "zh": "省级并购基金密集落地：谁来买，买什么？"
+    },
+    {
+     "title": "RK R87HE 亮相：业界首款搭载英特尔智能语音助手的磁轴电竞键盘",
+     "link": "https://www.ithome.com/1/041/111.htm",
+     "pubDate": "Sun, 13 Dec 2026 03:01:43 GMT",
+     "summary": "IT之家 12 月 13 日消息，京恒腾伟旗下外设品牌 ROYALKLUDGE (RK) 近日公布了 业界首款搭载英特尔智能语音助手的磁轴电竞键盘 R87HE。 这款键盘由 RK 和英特尔合作开发， 内置的樱桃语音助手依托英特尔平台本地离线运行 ，近两百条指令开口即达，无需联网。用户仅需按下一个按键或是呼叫“樱桃樱桃”即可利用 AI 实现对 PC 的控制。 而在键盘方面，RK R87HE 基于 75% 配列，可选冰透白 / 冰透蓝 2 种外观，其采用 3MCU 方案， 支持 8kHz 回报率、0.001mm Rapid Trigger 精度 ，配备上下双灯位背光，灯效、性能、按键、行程均可自定",
+     "source": "IT之家",
+     "zh": "RK R87HE 亮相：业界首款搭载英特尔智能语音助手的磁轴电竞键盘"
+    },
+    {
      "title": "去年刚过千亿，今年增速跳到 7.0%，临海靠的是一辆车一颗药",
      "link": "https://www.huxiu.com/article/4913091.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 11:01:33 +0800",
      "summary": "本文来自微信公众号： 投融湾智库 ，作者：投融产业官，原文标题：《去年刚过千亿，今年增速跳到 7.0%，临海靠的是一辆车一颗药》 1998年8月8日，临海一个厂区里升起一只大气球，下面挂着红幅，红幅上写着“为老百姓造买得起的好车”。一辆白色的两厢车缓缓开出生产线，车头扎着一朵大红花。 那辆车是几个人用榔头一锤一锤敲出来的。一个座椅装不上，试了几百次，一个车门合不拢，关了几千次。厂叫吉利，车叫豪情，城叫临海。 这是中国民营企业造出来的第一辆轿车（中新网、浙江日报对吉利造车历程的记述一致）；当时民企造车没有“准生证”，吉利拿到轿车生产资质是三年之后的事。 28年过去，那座厂还在，车还在下线，只是换",
      "source": "虎嗅",
      "zh": "去年刚过千亿，今年增速跳到 7.0%，临海靠的是一辆车一颗药"
+    },
+    {
+     "title": "华擎推出 WS-T3000P 工作站电源：铂金能效，180mm 长度，4 组 12V-2×6",
+     "link": "https://www.ithome.com/1/041/109.htm",
+     "pubDate": "Sun, 13 Dec 2026 02:54:00 GMT",
+     "summary": "IT之家 12 月 13 日消息，华擎 (ASRock) 现已推出 ATX 电源 WS-T3000P。这一产品面向工作站装机，采用全模组线材设计，符合 ATX12V 3.1 和 PCIe CEM 5.1 规范， 获得 80 PLUS 铂金 230V EU 能效认证 。 WS-T3000P 长度 180mm，基于全桥 LLC 谐振拓扑，选用全日系电容，散热方面为 135mm 条纹扇叶 + 双滚珠轴承风扇；提供 4 组 12V-2×6 输出，配套双色端子线材， 整合基于 NTC 的线材过温保护 。 该电源具备 SCP、OPP、OCP、UVP、NLO、OTP、OVP、SIP 安全防护机制， 享受 1",
+     "source": "IT之家",
+     "zh": "华擎推出 WS-T3000P 工作站电源：铂金能效，180mm 长度，4 组 12V-2×6"
+    },
+    {
+     "title": "DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作",
+     "link": "https://www.ithome.com/1/041/108.htm",
+     "pubDate": "Sun, 13 Dec 2026 02:53:45 GMT",
+     "summary": "IT之家 12 月 13 日现场消息，昨日，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，在北京中关村国际创新中心成功举办。大会现场，华为副总裁、计算产品线总裁张熙伟发表致辞。 IT之家在大会现场了解到，除了 DeepSeek 外， 其他大模型厂商也在围绕算子、推理、训练适配及超节点等层面与昇腾开展合作 。 目前，MiniMax M4 联合昇腾创新 MSA2 及 MFlashKV 技术，通过芯模协同和算子深度优化实现单 Token 需要的 KV 容量下降 4 倍；模型 K3.1 Pro 已在昇腾超节点上完成 0Day 推理适配；中电信 Xing4.1-Preview 千亿参",
+     "source": "IT之家",
+     "zh": "DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作"
+    },
+    {
+     "title": "玩家成功在 PC 平台通关第三方移植版《GTA6》游戏",
+     "link": "https://www.ithome.com/1/041/107.htm",
+     "pubDate": "Sun, 13 Dec 2026 02:53:00 GMT",
+     "summary": "IT之家 12 月 13 日消息，据外媒 VideoCardz 报道，距离 Rockstar Games 推出《GTA6》主机版还不到一个月，已有玩家 IllustriousHeat5898 宣称使用 PC 第三方移植版本通关了本作。 据 IllustriousHeat5898 透露，其 PC 采用 AMD 锐龙 5 8400F 处理器、GeForce RTX 5060 8GB 显卡和 32GB DDR5 RAM，开启帧生成技术后，游戏运行帧率约为 25 至 40 FPS。 该玩家透露，自己在通关过程中使用了多个非官方移植版本，在游戏进度达到 30% 后切换至 LarpCity 版本，随后使用",
+     "source": "IT之家",
+     "zh": "玩家成功在 PC 平台通关第三方移植版《GTA6》游戏"
+    },
+    {
+     "title": "Where does P-256 live in a passport?",
+     "link": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
+     "pubDate": "Sun, 13 Dec 2026 02:51:43 +0000",
+     "summary": "Article URL: https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/ Comments URL: https://news.ycombinator.com/item?id=50872367 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Where does P-256 live in a passport?"
     },
     {
      "title": "字节收权：App工厂到了交权的时候",
@@ -1785,14 +1889,6 @@
      "zh": "哥伦比亚末端派送时效卡在5天，备货和退货该怎么配？"
     },
     {
-     "title": "撼讯半高三风扇 RX 9050 8GB 显卡实物现身，售价 6 万日元以内",
-     "link": "https://www.ithome.com/1/041/106.htm",
-     "pubDate": "Sun, 13 Dec 2026 02:38:26 GMT",
-     "summary": "IT之家 12 月 13 日消息，PowerColor（撼讯）日本市场贴牌合作伙伴 Crowxis（即原 玄人志向 ）在当地时间昨日举行的 AMD FAN FES 活动上展出了 撼讯半高三风扇 Radeon RX 9050 8GB 显卡 的实物。 ▲ 图源： ASCII.jp 这一产品被 Crowxis 称为 CXA-RX9050-8G/TF/LP/BK ，不含挡板三维 203×56×35 (mm)，提供半高和全高挡板。其 GPU、VRAM 频率遵循 AMD 设定 ，配备 PCIe Gen5 ×16“金手指”，提供 1 个 HDMI 2.1b、1 个 DisplayPort 2.1a，需求 1",
-     "source": "IT之家",
-     "zh": "撼讯半高三风扇 RX 9050 8GB 显卡实物现身，售价 6 万日元以内"
-    },
-    {
      "title": "药不能乱吃：这些用药误区，很多人都中招了",
      "link": "https://www.huxiu.com/article/4913077.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 10:34:56 +0800",
@@ -1807,14 +1903,6 @@
      "summary": "AI摸到密码学的地基。",
      "source": "钛媒体",
      "zh": "AI没有攻破公钥密码，后量子迁移却提前了"
-    },
-    {
-     "title": "华为平板官宣已支持近 600 款鸿蒙 PC 应用，覆盖 QQ、微信、WPS 等",
-     "link": "https://www.ithome.com/1/041/105.htm",
-     "pubDate": "Sun, 13 Dec 2026 02:27:22 GMT",
-     "summary": "IT之家 12 月 13 日消息，华为官方宣布， 平板类产品已支持近 600 款鸿蒙 PC 应用 ，覆盖办公、AI、学习、设计、工具、社交、金融等领域，包括 QQ、微信、WPS 等。 据IT之家此前报道，华为终端 BG 平板与 PC 产品线总裁朱懂东在华为开发者大会 HDC 2025 上透露，未来继续发展下去，可能不会沿用平板产品线和 PC 产品线的叫法，因为平板、电脑的芯片和操作系统在未来大方向上将会是一套，芯片性能会根据用户的使用场景有所不同，但架构相同。 他表示，鸿蒙电脑和鸿蒙平板将打破设备壁垒，体验逐渐归一，包括设备融合（硬件逐渐趋同）、智慧体验（鸿蒙 AI / 智慧交互）、无缝协同（",
-     "source": "IT之家",
-     "zh": "华为平板官宣已支持近 600 款鸿蒙 PC 应用，覆盖 QQ、微信、WPS 等"
     },
     {
      "title": "是时候对谷爱凌祛魅了",
@@ -1833,68 +1921,12 @@
      "zh": "逃脱审判的元凶：日本天皇和皇室在南京大屠杀，扮演什么角色？"
     },
     {
-     "title": "全美悼念梁杰财，亚裔是该站出来了",
-     "link": "https://www.huxiu.com/article/4913083.html?f=rss",
-     "pubDate": "Sun, 13 Dec 2026 10:22:43 +0800",
-     "summary": "本文来自微信公众号： 元淦恭说 ，作者：元淦恭 这周末，全美乃至许多其他国家，都有许多围绕悼念梁杰财的集会和维权运动。长期以来，一直被认为在政治上温驯且不善表达的亚裔群体集体行动，过去并不多见。 不同的人对梁杰财的死，仍然有着不同的认知。有人就不认为这三个小孩是针对亚裔的“仇恨犯罪”，他们有着累累前科，也伤害过其他非亚裔的人群，这可能更是一个治安问题或者是青少年教育问题。但其实，对于一场社会运动而言，这三个小孩是不是“仇恨犯罪”，重要吗？ 任何一个恶性案件的发生，都是多因性的，都可以有多维度的解释。一项社会运动的组织者，总要选择某种特定的叙事，为自己的行动构建合法性。说得更直白点，就是“借题发",
-     "source": "虎嗅",
-     "zh": "全美悼念梁杰财，亚裔是该站出来了"
-    },
-    {
-     "title": "海信大白闺蜜机 X8 Pro Max 发售：搭 32 英寸 4K 面板，6999 元",
-     "link": "https://www.ithome.com/1/041/103.htm",
-     "pubDate": "Sun, 13 Dec 2026 02:21:49 GMT",
-     "summary": "IT之家 12 月 13 日消息，海信大白闺蜜机 X8 Pro Max 现已在京东发售，新品配备 32 英寸 4K 面板，支持移动 &amp; 桌面两种使用模式，售价 6999 元。 京东 海信大白闺蜜机 X8 Pro Max 6999 元 直达链接 据IT之家了解，这款产品配备天鹅颈无界架构，支持前后 105 度俯仰调节、35cm 升降，屏幕支持快拆。具备大容量电池，配备无线快充基站。 同时，该产品搭载 32 英寸 4K 面板，拥有 2.2 环绕立体声场，配备旗舰八核 AI 芯片、8+256GB 旗舰存储。支持全学龄 AI 伴学、智慧白板、家长管控 2.0。 此外，该产品配备 1300 万像",
-     "source": "IT之家",
-     "zh": "海信大白闺蜜机 X8 Pro Max 发售：搭 32 英寸 4K 面板，6999 元"
-    },
-    {
-     "title": "TGA 2026《巫师 4》预告片非实机游玩画面引争议，CDPR 回应“素材全部取自游戏”",
-     "link": "https://www.ithome.com/1/041/102.htm",
-     "pubDate": "Sun, 13 Dec 2026 02:19:08 GMT",
-     "summary": "IT之家 12 月 13 日消息，不少玩家对 CD Projekt Red 在 TGA 颁奖典礼上再次选择播放《巫师 4》电影式预告片感到有些失望，认为开发商本应展示游戏实机游玩画面。 对此，《巫师 4》过场动画总监 Kajetan Kapuscinski 在接受 Find Your Next Game 采访时解释称，这段预告片能够较为真实地展现游戏最终的实际效果，其采用游戏引擎渲染画面打造。尽管其中的场景是专门为预告片设计的，但全部构建于游戏实际世界之中，旨在展现项目未来的创作方向以及开发团队的野心。 游戏总监 Sebastian Kalemba 进一步透露， 预告片中的动画也直接取自实际游",
-     "source": "IT之家",
-     "zh": "TGA 2026《巫师 4》预告片非实机游玩画面引争议，CDPR 回应“素材全部取自游戏”"
-    },
-    {
-     "title": "《狂徒末路》第一出品方为假国企",
-     "link": "https://www.huxiu.com/article/4913082.html?f=rss",
-     "pubDate": "Sun, 13 Dec 2026 10:17:38 +0800",
-     "summary": "本文来自微信公众号： 界面新闻 ，作者：赵孟 2026年12月12日，公安部新闻传媒中心（下称传媒中心）发布声明称，电影《狂徒末路》剧组冒用该中心名义，持虚假文件、伪造公章，违规调用警力。声明同时明确，该中心并非《狂徒末路》的指导单位，从未参与该影片的摄制。 界面新闻核查工商登记、监管文件及影片公开宣传信息发现，该片对外宣传中的“国企出品”亦不实。位列第一的出品方四川中农云启航数据科技集团有限公司（下称中农云启航），在股权链条上可追溯至中国蓝田总公司，但后者与农业农村部的关系，已被证券监管文件与农业农村部公开否认。 2026年3月，农业农村部计划财务司发布风险提示，指中国蓝田总公司及其所属企业",
-     "source": "虎嗅",
-     "zh": "《狂徒末路》第一出品方为假国企"
-    },
-    {
-     "title": "消息称微信鸿蒙电脑版 App 更新上线触屏单指滑动功能，支持快速浏览、切换会话",
-     "link": "https://www.ithome.com/1/041/101.htm",
-     "pubDate": "Sun, 13 Dec 2026 02:17:05 GMT",
-     "summary": "IT之家 12 月 13 日消息，据博主 @Adak封狼居胥 分享， 微信鸿蒙电脑版 App 更新上线了触屏单指滑动功能 ，支持快速浏览、切换会话。 参考IT之家此前报道，微信鸿蒙电脑版 App 在 12 月 10 日发布了 4.1.13.7 正式版更新，支持语音输入文字、群接龙等功能。主要新功能如下： 支持语音输入文字； 可发送语音消息； 图片视频发送后可合并展示； 支持群接龙； 表情可以预览动态效果； 在单聊中邀请人时可分享聊天记录； 在发消息时，支持边写边译为指定的语言； 消息可连续翻译； 一次发出的多条消息可以同时撤回； 删除联系人时可保留聊天记录； 在视频或语音通话中，可以接听新的通",
-     "source": "IT之家",
-     "zh": "消息称微信鸿蒙电脑版 App 更新上线触屏单指滑动功能，支持快速浏览、切换会话"
-    },
-    {
      "title": "短剧App在日本韩国投放，CPI涨到4.8美元正常吗？",
      "link": "https://www.baijing.cn/question/639387",
      "pubDate": "Sun, 13 Dec 2026 02:15:22 +0000",
      "summary": "我们做短剧App出海，日韩是重点市场，目前团队8人，月投放预算大概12万美元。上个月在TikTok和Meta投日韩，素材主打“豪门反转”和“复仇打脸”两类剧情切片，结果日本CPI从2.9美元涨到4.8美元，韩国从2.1美元涨到3.6美元，付费转化率只有0.7%左右。已经试过换素材前3秒钩子、加字幕本地化、把15秒切片改成30秒完整冲突，但成本还是压不下来。现在卡在不确定是素材疲劳还是日韩短剧受众池本来就窄。想直接问：日韩短剧投放的CPI合理区间到底是多少，超过多少就该停投换素材？",
      "source": "白鲸出海",
      "zh": "短剧App在日本韩国投放，CPI涨到4.8美元正常吗？"
-    },
-    {
-     "title": "117条留言：走出纪念馆，人们写下什么",
-     "link": "https://www.huxiu.com/article/4913079.html?f=rss",
-     "pubDate": "Sun, 13 Dec 2026 10:08:47 +0800",
-     "summary": "本文来自微信公众号： 新潮 ，指导老师：白净，编辑：|王笑童，作者：十二岁的新潮 “六年级时第一次走进纪念馆，买了一本《金陵血泪史》，看完后很多年都会害怕、做噩梦，再不敢翻阅。人到中年，欣慰自己已经可以平静直面这段历史，并愈来愈想了解它。铭记历史，从历史中走来，珍惜当下。”陈睿睿在参观侵华日军南京大屠杀遇难同胞纪念馆时，于留言簿上写下思考与感受。 1937年12月13日，侵华日军野蛮侵入南京，制造了惨绝人寰的南京大屠杀惨案，三十万以上同胞惨遭杀戮。这是骇人听闻的反人类罪行，是人类历史上十分黑暗的一页。 如今，登记在册的南京大屠杀在世幸存者仅剩19位，亲历者的声音渐渐远去；侵华日军南京大屠杀遇难",
-     "source": "虎嗅",
-     "zh": "117条留言：走出纪念馆，人们写下什么"
-    },
-    {
-     "title": "联合创新推出“D27U1”27 英寸显示器：4K 60Hz、USB-C 65W 接口，1119 元",
-     "link": "https://www.ithome.com/1/041/100.htm",
-     "pubDate": "Sun, 13 Dec 2026 02:06:26 GMT",
-     "summary": "IT之家 12 月 13 日消息，联合创新现已在京东上架“D27U1”27 英寸显示器，该机为 4K 60Hz 规格，定价为 1299 元，首发价 1119 元。 京东 联合创新 D27U1 显示器 券后 1119 元 领 80 元券 该机配备一块 3840x2160 分辨率 60Hz IPS 面板，显示器亮度 400 尼特，对比度 1000:1，显示器支持 10-Bit 色彩（8-Bit + FRC）。 该机支持 VESA 100x100mm 壁挂，支架支持升降 / 倾斜 / 旋转，提供 USB-C 65W、DP 1.4、HDMI 2.0、3.5mm 音频接口。 IT之家附产品参数：",
-     "source": "IT之家",
-     "zh": "联合创新推出“D27U1”27 英寸显示器：4K 60Hz、USB-C 65W 接口，1119 元"
     },
     {
      "title": "TikTok Shop 马来短视频挂车转化率 1.8%，是不是 COD 回款慢拖累的？",
@@ -1932,7 +1964,7 @@
      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
      "link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
      "pubDate": "Sun, 13 Dec 2026 01:03:29 +0000",
-     "summary": "Article URL: https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/ Comments URL: https://news.ycombinator.com/item?id=50871717 Points: 22 # Comments: 5",
+     "summary": "Article URL: https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/ Comments URL: https://news.ycombinator.com/item?id=50871717 Points: 24 # Comments: 5",
      "source": "Hacker News",
      "zh": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors"
     },
@@ -1948,49 +1980,17 @@
      "title": "Installing PWA just became way easier",
      "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
      "pubDate": "Sun, 13 Dec 2026 00:21:40 +0000",
-     "summary": "Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL: https://news.ycombinator.com/item?id=50871407 Points: 74 # Comments: 12",
+     "summary": "Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL: https://news.ycombinator.com/item?id=50871407 Points: 81 # Comments: 17",
      "source": "Hacker News",
      "zh": "Installing PWA just became way easier"
-    },
-    {
-     "title": "创新药加速进入临床与市场，医药企业如何把研发成果转化为长期价值？",
-     "link": "https://www.tmtpost.com/8238512.html",
-     "pubDate": "Sun, 13 Dec 2026 07:50:54 +0800",
-     "summary": "对于医药企业而言，行业竞争已不只是研发管线数量的竞争，还包括临床价值、研发效率、质量体系、合规经营、支付可及性和商业化能力的综合较量。",
-     "source": "钛媒体",
-     "zh": "创新药加速进入临床与市场，医药企业如何把研发成果转化为长期价值？"
     },
     {
      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
      "link": "https://math.mit.edu/~drew/erh/",
      "pubDate": "Sat, 12 Dec 2026 22:48:46 +0000",
-     "summary": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 196 # Comments: 117",
+     "summary": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 205 # Comments: 122",
      "source": "Hacker News",
      "zh": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks"
-    },
-    {
-     "title": "Algebraic Independence of Odd Zeta Values [pdf]",
-     "link": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
-     "pubDate": "Sat, 12 Dec 2026 22:26:36 +0000",
-     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50870425 Points: 40 # Comments: 12",
-     "source": "Hacker News",
-     "zh": "Algebraic Independence of Odd Zeta Values [pdf]"
-    },
-    {
-     "title": "BMDS – Bare Metal Do Stuff",
-     "link": "https://github.com/jthwho/bmds",
-     "pubDate": "Sat, 12 Dec 2026 22:17:45 +0000",
-     "summary": "Article URL: https://github.com/jthwho/bmds Comments URL: https://news.ycombinator.com/item?id=50870327 Points: 46 # Comments: 12",
-     "source": "Hacker News",
-     "zh": "BMDS – Bare Metal Do Stuff"
-    },
-    {
-     "title": "Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they&apos;d spent a lot or all their free time differently (Derek Thompson)",
-     "link": "https://www.techmeme.com/261212/p20#a261212p20",
-     "pubDate": "Sat, 12 Dec 2026 17:11:06 -0500",
-     "summary": "Derek Thompson : Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their free time differently &nbsp; &mdash;&nbsp; Several months ago, an executive at Spotify told me something I couldn't shake out of my head.",
-     "source": "Techmeme",
-     "zh": "Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they&apos;d spent a lot or all their free time differently (Derek Thompson)"
     }
    ]
   },
@@ -2249,12 +2249,68 @@
    "total": 13,
    "items": [
     {
-     "title": "OpenAI，炸场！",
-     "link": "https://finance.eastmoney.com/news/1416,202612133954286468.html",
-     "pubDate": "Sun, 13 Dec 2026 10:54:10 +0800",
-     "summary": "【导读】应该是AI的利好了 中国基金报记者泰勒 大家好啊，这个周末，属于OpenAI最新发布的新模型——GPT-6.3 Astra！全市场赞不绝口。 OpenAI发布了新款 人工智能 模型GPT-6.3 Astra。该公司表示，与其他主流模型相比，GPT-6.3 Astra在大多数基准测试中表现更出色，同时使用成本更低。 一位开发者在谈及新模型时表示，GPT-6.3 Astra的表现让他不再优先选择Claude。 还有开发者分享了使用新模型完成复杂代码任务的经历，认为其在代码生成、项目设计和执行效率方面都有明显改善。 第三方测评机构Artificial Analysis发布的最新评估，GPT-",
+     "title": "普陀区老百姓家门口新剧院首度开放，听见“海心第一声”",
+     "link": "https://finance.eastmoney.com/news/1348,202612133954288293.html",
+     "pubDate": "Sun, 13 Dec 2026 11:21:50 +0800",
+     "summary": "12月12日，普陀真如城市副中心，一座崭新的剧院悄然推开大门。这是普陀区海心剧院 首度面向公众开放 ，首批参加内测的观众中既有新住民，也有剧院所在原红旗村村民。夜幕降临前，沿着绿廊步道走近，可以看到清水混凝土的硬朗线条与江南庭院的留白意境相映成趣。走进敞亮的剧院，前厅的迎新文创市集热气腾腾，不少人边逛边等开场。 当晚，苏州民族管弦乐团以一曲《我的祖国》为新剧场奏响“ 海心第一声 ”。这座上海西北片区的高标准专业剧场，距2027年1月1日启幕进入倒计时。 把真如绿廊装进露台 拾级而上，最先感受到的是剧院与自然的浑然天成。整座建筑简洁硬朗的线条里藏着江南园林式的从容与静谧。登上顶层露台俯瞰，豁然开",
      "source": "东方财富股票",
-     "zh": "OpenAI，炸场！"
+     "zh": "普陀区老百姓家门口新剧院首度开放，听见“海心第一声”"
+    },
+    {
+     "title": "国家网络与信息安全信息通报中心：TeamViewer远程代码执行高危漏洞预警",
+     "link": "https://finance.eastmoney.com/news/1360,202612133954287826.html",
+     "pubDate": "Sun, 13 Dec 2026 11:13:08 +0800",
+     "summary": "据国家网络与信息安全信息通报中心通报，近日，TeamViewer披露了一项严重安全漏洞（CVE-2026-125690），攻击者无需身份认证即可通过网络在受影响的设备上执行任意代码。TeamViewer远程控制软件在全球部署广泛，常用于远程运维场景，极易成为网络攻击的重点目标。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "国家网络与信息安全信息通报中心：TeamViewer远程代码执行高危漏洞预警"
+    },
+    {
+     "title": "万物云董事长朱保全：让老房子历久弥新，面临三道坎",
+     "link": "https://finance.eastmoney.com/news/11261,202612133954286750.html",
+     "pubDate": "Sun, 13 Dec 2026 11:11:14 +0800",
+     "summary": "新京报 贝壳 财经讯 随着城市存量住宅持续老化，小区设施损耗、维修治理难题日益凸显，物业服务正从基础看管转向深度运营，以绣花功夫深耕社区治理，探索长效运营路径。“房子变老之后，历史上的维修资金肯定是不够的，而修好一栋老房子，有时比盖一栋新房子更难。 物业管理 的价值，在于让房子老有所养、坏有所修。” 万物云 董事长朱保全在12月11日举行的 万物云 2026年睿见大会上表示，让老房子历久弥新，面临 三道坎：业主共识、资金和专业能力 。 以万科物业在管项目为例，房龄超过10年的项目占比，将由2026年底的约四分之一增至2031年底的近六成。与房龄5年以内的小区相比，房龄超过15年的小区 年度维修",
+     "source": "东方财富股票",
+     "zh": "万物云董事长朱保全：让老房子历久弥新，面临三道坎"
+    },
+    {
+     "title": "百事公司考虑更换CEO",
+     "link": "https://finance.eastmoney.com/news/1416,202612133954286624.html",
+     "pubDate": "Sun, 13 Dec 2026 11:06:04 +0800",
+     "summary": "据报道， 百事 公司董事会正在考虑接替董事长兼首席执行官龙嘉德（Ramon Laguarta）的人选，并就更广泛的战略调整进行评估。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "百事公司考虑更换CEO"
+    },
+    {
+     "title": "下周，欧英日一起加息？",
+     "link": "https://wallstreetcn.com/articles/3787974",
+     "pubDate": "Sun, 13 Dec 2026 11:02:22 +0800",
+     "summary": "下周，欧洲央行、英国央行与日本央行预计将同步加息，发达经济体正以协同的鹰派立场为2026年画上句号，以全面控制通胀。 继美联储和加拿大央行近期上调借贷成本后， 市场预期欧洲央行和英国央行将于周四采取行动，日本央行则将于周五紧随其后。这一系列举措凸显出七国集团（G7）在应对消费者价格上涨方面的强硬态度，进一步强化了投资者对于高利率环境将延续至2027年的预期。 此次全球货币政策的同步收紧，与今年年初各经济体分化的政策立场形成鲜明对比。2月下旬中东爆发冲突并导致能源价格飙升，成为促使央行政策转向的关键催化剂。随着借贷成本上升，投资者正密切研判新一轮紧缩周期对全球固定收益和股票市场的直接影响。 作为",
+     "source": "华尔街见闻",
+     "zh": "下周，欧英日一起加息？"
+    },
+    {
+     "title": "外媒：中央经济工作会议释放重要政策信号",
+     "link": "https://finance.eastmoney.com/news/1351,202612133954287181.html",
+     "pubDate": "Sun, 13 Dec 2026 10:59:47 +0800",
+     "summary": "全球媒体聚焦｜外媒：中央经济工作会议释放重要政策信号 近日，中央经济工作会议在北京举行。多家外媒持续关注，并围绕会议释放的政策信号进行分析报道。 新加坡《海峡时报》报道，为期两天的会议被广泛视为中国明年经济政策的年度“风向标”。这次会议重申了12月7日中央政治局会议提出的要求，即实施更加积极有效的财政政策和适度宽松的货币政策，并且更加强调支出效率。 报道援引法国外贸 银行 驻香港高级经济学家的分析指出，会议释放的主要信号是“更加注重稳定，并将国内需求和就业置于中心位置”。 《越南新闻报》报道，这次会议围绕中国经济发展释放出一系列重要政策信号。首先，扩大内需仍是明年中国经济工作的重点之一。但与此",
+     "source": "东方财富股票",
+     "zh": "外媒：中央经济工作会议释放重要政策信号"
+    },
+    {
+     "title": "省级并购基金密集落地：谁来买？买什么？",
+     "link": "https://stock.eastmoney.com/news/11219,202612133954286847.html",
+     "pubDate": "Sun, 13 Dec 2026 10:57:00 +0800",
+     "summary": "最近，一位参与省级并购基金筹建的国资人士向《科创板日报》记者透露，组建一只省级并购基金，是当地此前就已经部署下来的工作。考虑到省级基金的定位，未来参与的项目体量也会相对较大。 有类似动作的地方，近期并不少。 12月初， 江苏省产业并购基金正式完成工商注册，认缴规模70亿元 。一个月前， 规模150亿元的河南省并购母基金刚刚完成备案 。再往前，贵州也已组建了自己的省级产业并购基金，并在10月底开始面向市场征集子基金管理人。 仅江苏、河南两只基金，认缴规模就达到了220亿元。 过去几年，地方国资在一级市场上更为人熟知的身份，是创业投资基金和产业投资基金背后的出资人。如今， 随着一批省级并购基金陆续",
+     "source": "东方财富资讯",
+     "zh": "省级并购基金密集落地：谁来买？买什么？"
+    },
+    {
+     "title": "炸场！OpenAI发布新款人工智能模型GPT-6.3 Astra",
+     "link": "https://stock.eastmoney.com/news/1416,202612133954286468.html",
+     "pubDate": "Sun, 13 Dec 2026 10:54:10 +0800",
+     "summary": "【导读】应该是AI的利好了 大家好啊，这个周末，属于OpenAI最新发布的新模型——GPT-6.3 Astra！全市场赞不绝口。 OpenAI发布了新款 人工智能 模型GPT-6.3 Astra。该公司表示，与其他主流模型相比，GPT-6.3 Astra在大多数基准测试中表现更出色，同时使用成本更低。 一位开发者在谈及新模型时表示，GPT-6.3 Astra的表现让他不再优先选择Claude。 还有开发者分享了使用新模型完成复杂代码任务的经历，认为其在代码生成、项目设计和执行效率方面都有明显改善。 第三方测评机构Artificial Analysis发布的最新评估，GPT-6.3 Astra以",
+     "source": "东方财富资讯",
+     "zh": "炸场！OpenAI发布新款人工智能模型GPT-6.3 Astra"
     },
     {
      "title": "三星电子将召开全球战略会议，制定2027年经营计划",
@@ -2263,46 +2319,6 @@
      "summary": "【三星电子将召开全球战略会议，制定2027年经营计划】据韩联社报道，业内人士12月13日表示，三星电子将召开一系列全球战略会议，制定2027年经营计划，重点是在全球经济不确定性中提高盈利能力和培育新的增长业务。(中新经纬APP)",
      "source": "经济观察网",
      "zh": "三星电子将召开全球战略会议，制定2027年经营计划"
-    },
-    {
-     "title": "受天气影响 陕西境内多条高速公路国省道临时管控",
-     "link": "https://finance.eastmoney.com/news/11790,202612133954286214.html",
-     "pubDate": "Sun, 13 Dec 2026 10:50:20 +0800",
-     "summary": "记者从陕西省公安厅交管总队指挥中心获悉，受天气影响，截至12月13日上午8时，陕西境内高速管制13处，国省道管制3处，秦岭陕西段峪口全部管制。（央视新闻） （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "受天气影响 陕西境内多条高速公路国省道临时管控"
-    },
-    {
-     "title": "柳鑫股份创业板IPO12月18日上会",
-     "link": "https://finance.eastmoney.com/news/11215,202612133954285331.html",
-     "pubDate": "Sun, 13 Dec 2026 10:47:39 +0800",
-     "summary": "北京商报讯 （记者马换换李佳雪）根据安排，深交所上市审核委员会定于12月18日召开2026年第69次上市审核委员会审议会议，审核深圳市柳鑫实业股份有限公司（以下简称“柳鑫股份”）首发事项。 据悉，柳鑫股份是一家专注于 PCB 功能材料研发、生产及销售的高新技术企业，产品主要应用于 PCB 精密钻孔制程等领域，下游客户主要为 PCB 制造企业。公司创业板IPO于2026年6月获得受理，并于今年7月进入问询阶段。 本次冲击上市，柳鑫股份拟募集资金约5.69亿元。 （文章来源：北京商报）",
-     "source": "东方财富股票",
-     "zh": "柳鑫股份创业板IPO12月18日上会"
-    },
-    {
-     "title": "森鹏电子、昌亚股份IPO辅导验收，欲闯关北交所上市",
-     "link": "https://stock.eastmoney.com/news/11376,202612133954285859.html",
-     "pubDate": "Sun, 13 Dec 2026 10:47:39 +0800",
-     "summary": "北京商报讯 （记者马换换李佳雪）近日，证监会官网显示，郑州森鹏 电子 技术股份有限公司（以下简称“森鹏 电子 ”）、宁波昌亚 新材料 科技股份有限公司（以下简称“昌亚股份”）两家公司IPO已辅导验收，均拟申请在北交所上市。 证监会官网显示，森鹏 电子 、昌亚股份IPO备案时间分别为2026年3月17日、2025年12月29日。 （文章来源：北京商报）",
-     "source": "东方财富股票",
-     "zh": "森鹏电子、昌亚股份IPO辅导验收，欲闯关北交所上市"
-    },
-    {
-     "title": "欲冲击北交所上市！锐智智能启动上市辅导",
-     "link": "https://finance.eastmoney.com/news/11376,202612133954285692.html",
-     "pubDate": "Sun, 13 Dec 2026 10:47:38 +0800",
-     "summary": "北京商报讯 （记者马换换李佳雪）近日，证监会官网显示，青岛锐智智能装备科技股份有限公司（以下简称“锐智智能”）启动上市辅导，辅导机构为 中泰证券 股份有限公司，拟冲击北交所上市。 上市辅导备案报告显示，锐智智能成立于2011年，公司控股股东、实际控制人为曹民智。 资料显示，锐智智能主营食品工业智能装备的研发、生产与销售。公司主要产品分为称重分级定量包装设备、禽类屠宰分割设备、 熟食 调理品加工设备、通用辅助设备四大产品体系。 （文章来源：北京商报）",
-     "source": "东方财富股票",
-     "zh": "欲冲击北交所上市！锐智智能启动上市辅导"
-    },
-    {
-     "title": "老百姓挣钱和花钱的事，被摆在同等突出位置",
-     "link": "https://finance.eastmoney.com/news/11383,202612133954286050.html",
-     "pubDate": "Sun, 13 Dec 2026 10:45:27 +0800",
-     "summary": "【大河财立方记者司高妍史冰倩】 这两年，不少人花钱越来越谨慎：能不买的先不买，能省的先省下来。倒不是没有需求，而是心里没底——工作稳不稳、往后收入怎么样，谁也说不准。这些问号不消除，消费就很难真正热起来。就业稳，才有消费的底气。 如何把饭碗端稳、让人们对收入有底，正是宏观政策发力的重要方向。12月9日至10日，中央经济工作会议在北京举行，在定调明年经济工作时， 扩大内需与就业优先两大战略同步摆在突出位置 ，就业优先政策紧随财政、货币政策部署，被放到与之并列的高度，这在近年宏观政策安排中尚属首次。 围绕就业和扩内需的工作部署，大河财立方记者采访了多名专家，详细解读这一变化背后的逻辑。 你的就业、",
-     "source": "东方财富股票",
-     "zh": "老百姓挣钱和花钱的事，被摆在同等突出位置"
     },
     {
      "title": "下周重磅日程：迈阿密G20峰会、欧日英或加息、甲骨文美光财报",
@@ -2401,28 +2417,12 @@
      "zh": "周末利好频出 下周一、周二大事落地！A股怎么走？机构建议关注这些方向"
     },
     {
-     "title": "上万股民踩雷！新老实控人双双被立案 去年狂涨16倍 如今年内跌超七成",
-     "link": "https://finance.eastmoney.com/news/1345,202612133954277990.html",
-     "pubDate": "Sun, 13 Dec 2026 09:18:34 +0800",
-     "summary": "12月11日晚间， 天普股份 发布公告称，公司实际控制人、董事长杨龚轶凡，控股股东一致行动人中昊芯英（杭州）科技股份有限公司，原实际控制人尤建义，于当日收到证监会下发的《立案告知书》。因涉嫌信息披露违法违规，证监会决定对上述三方进行立案。 天普股份 称，公司将持续关注该事项的进展情况，并严格按照相关法律法规的规定和监管要求及时履行信息披露义务。敬请广大投资者理性投资，注意投资风险。 公开资料显示， 天普股份 的主营业务是 汽车 用高分子材料流体管路系统和密封系统零件及总成的研发、生产及销售。公司的主要产品是 汽车 用高分子流体管路系统、密封系统零件及总成。截至2026年9月末，天普股份股东户数",
-     "source": "东方财富资讯",
-     "zh": "上万股民踩雷！新老实控人双双被立案 去年狂涨16倍 如今年内跌超七成"
-    },
-    {
      "title": "抢购罐头、取消航班：美国消费者开始为“新千年虫”做准备",
      "link": "https://wallstreetcn.com/articles/3787969",
      "pubDate": "Sun, 13 Dec 2026 09:12:45 +0800",
      "summary": "过去一个月，一连串科技故障促使美国消费者囤积应急物资、更改出行计划。网络攻击和 AI 相关故障已经和飓风、暴风雪一样，成了搅动零售需求的新因素。 11月中旬，微软服务中断，全美航班停飞，摩根大通、人力资源平台 Workday 和美国国家安全局（NSA）等机构的系统接连离线，市场与公众的担忧情绪随之升温。 零售商已经看到了直接的业绩拉动。开市客（Costco）本周披露，应急商品抢购助推其截至11月下旬的季度净销售额同比增长12.7%，达到743.6亿美元。沃尔玛也向投资者证实，门店出现了\"囤积食品或恐慌性抢购\"。 航空业受到的反向冲击更明显。据英国《金融时报》报道，西南航空指出，此前对今年机票大",
      "source": "华尔街见闻",
      "zh": "抢购罐头、取消航班：美国消费者开始为“新千年虫”做准备"
-    },
-    {
-     "title": "物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相",
-     "link": "https://stock.eastmoney.com/news/11134,202612133954278020.html",
-     "pubDate": "Sun, 13 Dec 2026 09:08:05 +0800",
-     "summary": "迎来60周年的国际消费类 电子 产品展览会（CES）正在完成一次清晰的路线切换。 近日，美国消费技术协会（CTA）召开发布会，披露CES 2027整体规划。本届展会定于明年1月6日至9日在拉斯维加斯举办。这场长期以消费家电、终端产品见长的科技大展，将把 物理AI 、人形 机器人 落地应用设为核心主线 ，AI基础设施、 机器人 产业链B2B展区规模显著扩容，标志着具身智能从概念演示加速走向产业落地验证。 据悉，此次整体展览面积将从 24.2万平方米扩大至26.7万平方米 ，增幅为10.4%，预计吸引全球至少4100家企业参展。 机器人 产业企业的展览空间将大幅扩大，CTA将在主展馆拉斯维加斯会展",
-     "source": "东方财富资讯",
-     "zh": "物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相"
     },
     {
      "title": "Vance declares end of globalism as he hones populist pitch",

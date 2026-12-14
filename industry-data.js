@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/15 06:12:13",
+ "generated_at": "2026/12/15 06:32:05",
  "recent_days": 7,
  "industries": [
   {
@@ -298,6 +298,14 @@ window.INDUSTRY_DATA = {
      "zh": "CTO Interview with Adrian Simionescu of AMIQ EDA"
     },
     {
+     "title": "GamerCard Compute device evolves with Raspberry Pi Compute Module Zero",
+     "link": "https://www.electronicsweekly.com/blogs/gadget-master/consumer-electronics/gamercard-compute-device-evolves-with-raspberry-pi-compute-module-zero-2026-12/",
+     "pubDate": "Mon, 14 Dec 2026 17:55:51 +0000",
+     "summary": "Back in July we wrote about the GamerCard system and it’s now evolved into the GamerCard Compute, which is described as “Grab & Go Raspberry Pi Gaming”. Before, the system […] The post GamerCard Compute device evolves with Raspberry Pi Compute Module Zero appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "GamerCard Compute device evolves with Raspberry Pi Compute Module Zero"
+    },
+    {
      "title": "Inside Teradyne: How nearly every data-center hard drive likely passes through its testers",
      "link": "https://www.digitimes.com/news/a20261214VL209/teradyne-seagate-western-digital-toshiba-tester.html",
      "pubDate": "Mon, 14 Dec 2026 17:40:00 GMT",
@@ -330,12 +338,28 @@ window.INDUSTRY_DATA = {
      "zh": "Ceva’s Wireless Lead Gains New Relevance in the AI Device Era"
     },
     {
+     "title": "Crescent Artemis is body-worn AI computing for the dismounted edge",
+     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/crescent-artemis-is-body-worn-ai-computing-for-the-dismounted-edge-2026-12/",
+     "pubDate": "Mon, 14 Dec 2026 15:08:48 +0000",
+     "summary": "Ultralife has launched Crescent Artemis, an Intel-based body-worn edge computer to runs AI applications without a network connection. The idea is to bring AI processing to operators in the field, […] The post Crescent Artemis is body-worn AI computing for the dismounted edge appeared first on Electr",
+     "source": "Electronics Weekly",
+     "zh": "Crescent Artemis is body-worn AI computing for the dismounted edge"
+    },
+    {
      "title": "Vision and Connectivity for Autonomous Agricultural Machinery",
      "link": "https://www.eetimes.com/vision-and-connectivity-for-autonomous-agricultural-machinery/",
      "pubDate": "Mon, 14 Dec 2026 15:00:00 +0000",
      "summary": "Autonomous farm machinery depends on cameras, but long cable runs, harsh field conditions and tight latency limits make reliable video transport difficult. This paper explains how Analog Devices’ GMSL technology meets those demands with a single-cable link for video, control and power. It covers ada",
      "source": "EE Times",
      "zh": "Vision and Connectivity for Autonomous Agricultural Machinery"
+    },
+    {
+     "title": "Supply Chain Disruptions",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/markets/supply-chain-disruptions-2026-12/",
+     "pubDate": "Mon, 14 Dec 2026 14:22:32 +0000",
+     "summary": "Global supply chain pressures have risen majorly in 2026 and as of October still surpassed levels seen during the height of pandemic-related disruptions in 2022. According to the Global Supply […] The post Supply Chain Disruptions appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Supply Chain Disruptions"
     },
     {
      "title": "WEBINAR: AI Alone Won’t Make Your First Chip Decisions",
@@ -360,6 +384,22 @@ window.INDUSTRY_DATA = {
      "summary": "Agentic AI is reviving CPU demand in data centers, giving Arm new opportunities to challenge x86 through power efficiency and licensing flexibility. The post Arm Challenges x86’s CPU Dominance in the Agentic AI Era appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Arm Challenges x86’s CPU Dominance in the Agentic AI Era"
+    },
+    {
+     "title": "TDK automotive SMD NTCs sense temperature up to +175 °C",
+     "link": "https://www.electronicsweekly.com/news/products/sensors-products/tdk-automotive-smd-ntcs-sense-temperature-up-to-175-c-2026-12/",
+     "pubDate": "Mon, 14 Dec 2026 11:28:17 +0000",
+     "summary": "TDK has introduced a portfolio of surface-mount NTC (Negative Temperature Coefficient) thermistors for precise temperature measurement in automotive applications. For example, traction inverters, on-board chargers, ECUs and DC-DC converters. With […] The post TDK automotive SMD NTCs sense temperatur",
+     "source": "Electronics Weekly",
+     "zh": "TDK automotive SMD NTCs sense temperature up to +175 °C"
+    },
+    {
+     "title": "Defence spending reshapes the commercial satcom market – Novaspace",
+     "link": "https://www.electronicsweekly.com/news/business/defence-spending-reshapes-the-commercial-satcom-market-novaspace-2026-12/",
+     "pubDate": "Mon, 14 Dec 2026 10:14:32 +0000",
+     "summary": "National defence demands are reshaping the commercial satcom market, finds Novaspace for its latest report on Military Satellite Communications. The French space consulting company, has released the latest edition of […] The post Defence spending reshapes the commercial satcom market – Novaspace app",
+     "source": "Electronics Weekly",
+     "zh": "Defence spending reshapes the commercial satcom market – Novaspace"
     },
     {
      "title": "Beyond hardware: AbonMax pivots to AI models, local computing, and software as drone margins tighten",
@@ -426,6 +466,14 @@ window.INDUSTRY_DATA = {
      "zh": "Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms"
     },
     {
+     "title": "ChipStart UK looking for recruits",
+     "link": "https://www.electronicsweekly.com/news/business/chipstart-uk-looking-for-recruits-2026-12/",
+     "pubDate": "Mon, 14 Dec 2026 06:13:16 +0000",
+     "summary": "ChipStart UK, the UK’s silicon incubator, is now recruiting applicants for Cohort #5. ChipStart UK is a government-backed semiconductor incubator delivered by SiliconCatalyst.UK that helps early-stage UK chip startups commercialise […] The post ChipStart UK looking for recruits appeared first on Ele",
+     "source": "Electronics Weekly",
+     "zh": "ChipStart UK looking for recruits"
+    },
+    {
      "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
      "link": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/",
      "pubDate": "Mon, 14 Dec 2026 00:19:15 +0000",
@@ -448,46 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Margot Blouin is Founder and CEO of Cadstrom, the continuous AI validation platform for PCB design. A computer hardware engineer by training, she spent nearly six years at Microsoft as the first program manager for Azure Quantum, where she launched its cloud quantum computing service, and before tha",
      "source": "SemiWiki",
      "zh": "CEO Interview with Margot Blouin of Cadstrom"
-    },
-    {
-     "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
-     "link": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders/",
-     "pubDate": "Fri, 11 Dec 2026 23:00:00 +0000",
-     "summary": "Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military business. The post Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders"
-    },
-    {
-     "title": "Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare",
-     "link": "https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare/",
-     "pubDate": "Fri, 11 Dec 2026 21:11:05 +0000",
-     "summary": "See how Macronix NVM tackles AI, automotive and healthcare storage with secure, high-performance flash, 3D NOR, and sNOVA manufacturing. The post Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare"
-    },
-    {
-     "title": "CUMI partners with Infineon to manufacture silicon carbide substrates in India",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-cumi-111226.shtml",
-     "pubDate": "Fri, 11 Dec 2026 09:25:33 GMT",
-     "summary": "Carborundum Universal Ltd (CUMI) of Chennai, India and Infineon Technologies AG of Munich, Germany have announced a strategic partnership to establish the largest silicon carbide (SiC) substrate wafer fabrication plant in India, supplying to compound semiconductor device manufacturers...",
-     "source": "Semiconductor Today",
-     "zh": "CUMI partners with Infineon to manufacture silicon carbide substrates in India"
-    },
-    {
-     "title": "Nexstrom expands into Taiwan, partnering with ITRI to deploy 2D semiconductor technology towards foundry adoption",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nexstrom-111226.shtml",
-     "pubDate": "Fri, 11 Dec 2026 08:55:36 GMT",
-     "summary": "Singapore-based Nexstrom Pte Ltd – which was founded in 2024 and, backed by Xora Innovation, Foothill Ventures, and SEEDS (an arm of SG Growth Capital), is developing the first 12-inch wafer-scale platform for producing single-crystal 2D semiconductor materials, targeting next-generation AI and high",
-     "source": "Semiconductor Today",
-     "zh": "Nexstrom expands into Taiwan, partnering with ITRI to deploy 2D semiconductor technology towards foundry adoption"
-    },
-    {
-     "title": "TechWorks becomes UK Semiconductor to Systems Industry Association",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/techworks-uksia-101226.shtml",
-     "pubDate": "Thu, 10 Dec 2026 11:42:41 GMT",
-     "summary": "Thirty years after its foundation as the National Microelectronics Institute (NMI), TechWorks is becoming the UK Semiconductor to Systems Industry Association (UKSIA), bringing the UK’s semiconductor and electronic systems communities together under one identity...",
-     "source": "Semiconductor Today",
-     "zh": "TechWorks becomes UK Semiconductor to Systems Industry Association"
     }
    ]
   },
@@ -626,12 +634,12 @@ window.INDUSTRY_DATA = {
      "zh": "Lucid (LCID) recalls nearly 28,000 Air EVs, and a software update won’t fix this one"
     },
     {
-     "title": "Energy Dept again forces WA’s last coal plant open, costing $43m for nothing",
+     "title": "Energy Dept has forced WA to pay $43m to keep a nonworking coal plant open",
      "link": "https://electrek.co/2026/12/14/energy-dept-again-forces-was-last-coal-plant-open-costing-43m-for-nothing/",
      "pubDate": "Mon, 14 Dec 2026 18:53:46 +0000",
      "summary": "The Department of Energy has issued a fifth illegal “emergency” order forcing Centralia coal plant in Washington to remain open, nearly a year after its planned retirement. The orders have cost ratepayers at least $43 million and counting, causing electricity prices to increase amid a global energy ",
      "source": "Electrek",
-     "zh": "Energy Dept again forces WA’s last coal plant open, costing $43m for nothing"
+     "zh": "Energy Dept has forced WA to pay $43m to keep a nonworking coal plant open"
     },
     {
      "title": "Faraday Future calls it quits on EVs after $4 billion, tries to sell car business",
@@ -869,7 +877,7 @@ window.INDUSTRY_DATA = {
      "title": "Power groups call on DOE to avoid ‘blanket restrictions’ on foreign grid parts",
      "link": "https://www.utilitydive.com/news/power-groups-call-on-doe-to-avoid-blanket-restrictions-on-foreign-parts/877209/",
      "pubDate": "Mon, 14 Dec 2026 09:31:22 -0500",
-     "summary": "A diverse coalition, including renewable energy and oil and gas trade associations, says the federal government must include &ldquo;sufficient transition periods&rdquo; in any new restrictions.",
+     "summary": "A diverse coalition, including renewable energy and oil and gas trade associations, say the federal government must include &ldquo;sufficient transition periods&rdquo; in any new restrictions.",
      "source": "Utility Dive",
      "zh": "Power groups call on DOE to avoid ‘blanket restrictions’ on foreign grid parts"
     },
@@ -914,12 +922,12 @@ window.INDUSTRY_DATA = {
      "zh": "China Huaneng completes ‘typhoon-resistant’ offshore wind-solar demonstration project"
     },
     {
-     "title": "Southeast utilities stymie regional transmission planning to boost profits, complaint alleges",
+     "title": "Southeast utilities stymie regional transmission planning to boost profits: Complaint",
      "link": "https://www.utilitydive.com/news/southern-duke-southeast-regional-transmission-planning-ferc/877181/",
      "pubDate": "Mon, 14 Dec 2026 08:28:42 -0500",
-     "summary": "The Southeastern Regional Transmission Planning process favors utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
+     "summary": "The Southeastern Regional Transmission Planning process is designed to support utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
      "source": "Utility Dive",
-     "zh": "Southeast utilities stymie regional transmission planning to boost profits, complaint alleges"
+     "zh": "Southeast utilities stymie regional transmission planning to boost profits: Complaint"
     },
     {
      "title": "Fire hits Deye inverter factory in China",
@@ -1058,12 +1066,12 @@ window.INDUSTRY_DATA = {
      "zh": "STAT+: Relay Therapeutics drug shrinks lesions in patients with rare blood vessel disorder"
     },
     {
-     "title": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing",
+     "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
      "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
      "pubDate": "Mon, 14 Dec 2026 15:05:00 -0500",
      "summary": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie&rsquo;s blockbuster biologic Skyrizi, lifting Oruka&rsquo;s market value past $7 billion.",
      "source": "BioPharma Dive",
-     "zh": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing"
+     "zh": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing"
     },
     {
      "title": "Bristol Myers’ latest setback puts its future in cardiovascular medicine in question",
@@ -1234,6 +1242,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "NASA Invites Media to Boeing’s Starliner Launch",
+     "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+     "pubDate": "Mon, 14 Dec 2026 21:57:22 +0000",
+     "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the s",
+     "source": "NASA",
+     "zh": "NASA Invites Media to Boeing’s Starliner Launch"
+    },
+    {
      "title": "On this day in space! Dec. 14, 1962: NASA's Mariner 2 spacecraft flies by Venus to make the 1st successful interplanetary flyby",
      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-14-2026",
      "pubDate": "Mon, 14 Dec 2026 20:44:58 +0000",
@@ -1368,14 +1384,6 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
      "source": "Spaceflight Now",
      "zh": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy"
-    },
-    {
-     "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
-     "pubDate": "Sun, 13 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes"
     },
     {
      "title": "What comes next for the Space Development Agency",
@@ -1698,6 +1706,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Oracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80% to $14.3B, both above est., and forecasts Q3 revenue above estimates (Jordan Novet/CNBC)",
+     "link": "https://www.techmeme.com/261214/p49#a261214p49",
+     "pubDate": "Mon, 14 Dec 2026 17:10:01 -0500",
+     "summary": "Jordan Novet / CNBC : Oracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80% to $14.3B, both above est., and forecasts Q3 revenue above estimates &nbsp; &mdash;&nbsp; Oracle reported better-than-expected quarterly results on Monday and issued strong guidance for the current period.&",
+     "source": "Techmeme",
+     "zh": "Oracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80% to $14.3B, both above est., and forecasts Q3 revenue above estimates (Jordan Novet/CNBC)"
+    },
+    {
      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
      "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
      "pubDate": "Mon, 14 Dec 2026 21:38:06 +0000",
@@ -1733,7 +1749,7 @@ window.INDUSTRY_DATA = {
      "title": "Unauthorized access to the information system of France's Ministry of Finance",
      "link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
      "pubDate": "Mon, 14 Dec 2026 21:12:33 +0000",
-     "summary": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 9 # Comments: 0",
+     "summary": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 20 # Comments: 3",
      "source": "Hacker News",
      "zh": "Unauthorized access to the information system of France's Ministry of Finance"
     },
@@ -1746,18 +1762,18 @@ window.INDUSTRY_DATA = {
      "zh": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man"
     },
     {
-     "title": "MacBook can feel what you type: read keystrokes from the built-in motion sensor",
+     "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
      "link": "https://github.com/ds-kimi/keytremor",
      "pubDate": "Mon, 14 Dec 2026 20:43:21 +0000",
-     "summary": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 56 # Comments: 15",
+     "summary": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 75 # Comments: 23",
      "source": "Hacker News",
-     "zh": "MacBook can feel what you type: read keystrokes from the built-in motion sensor"
+     "zh": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor"
     },
     {
      "title": "Show HN: SVG that boots Linux",
      "link": "https://svglinux.pages.dev",
      "pubDate": "Mon, 14 Dec 2026 20:42:31 +0000",
-     "summary": "Article URL: https://svglinux.pages.dev Comments URL: https://news.ycombinator.com/item?id=50896787 Points: 15 # Comments: 7",
+     "summary": "Article URL: https://svglinux.pages.dev Comments URL: https://news.ycombinator.com/item?id=50896787 Points: 22 # Comments: 9",
      "source": "Hacker News",
      "zh": "Show HN: SVG that boots Linux"
     },
@@ -1781,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Ant Colony Simulation",
      "link": "https://antcolonysimulation.com/",
      "pubDate": "Mon, 14 Dec 2026 20:04:48 +0000",
-     "summary": "Article URL: https://antcolonysimulation.com/ Comments URL: https://news.ycombinator.com/item?id=50896194 Points: 48 # Comments: 11",
+     "summary": "Article URL: https://antcolonysimulation.com/ Comments URL: https://news.ycombinator.com/item?id=50896194 Points: 57 # Comments: 16",
      "source": "Hacker News",
      "zh": "Ant Colony Simulation"
     },
@@ -1805,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "Technical Review at Oxide",
      "link": "https://rfd.shared.oxide.computer/rfd/0801",
      "pubDate": "Mon, 14 Dec 2026 19:25:33 +0000",
-     "summary": "Article URL: https://rfd.shared.oxide.computer/rfd/0801 Comments URL: https://news.ycombinator.com/item?id=50895419 Points: 11 # Comments: 1",
+     "summary": "Article URL: https://rfd.shared.oxide.computer/rfd/0801 Comments URL: https://news.ycombinator.com/item?id=50895419 Points: 29 # Comments: 3",
      "source": "Hacker News",
      "zh": "Technical Review at Oxide"
     },
@@ -1829,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "I got hacked and now treat local security with more care",
      "link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
      "pubDate": "Mon, 14 Dec 2026 19:14:50 +0000",
-     "summary": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 61 # Comments: 22",
+     "summary": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 74 # Comments: 29",
      "source": "Hacker News",
      "zh": "I got hacked and now treat local security with more care"
     },
@@ -1848,14 +1864,6 @@ window.INDUSTRY_DATA = {
      "summary": "Ina Fried / Axios : OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS &nbsp; &mdash;&nbsp; Since personal computers took off nearly 50 years ago, using them has meant learning an array of c",
      "source": "Techmeme",
      "zh": "OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS (Ina Fried/Axios)"
-    },
-    {
-     "title": "Disney partners with TikTok to add curated, fan-created TikTok videos to Disney+&apos;s short-form feed Verts, starting with the upcoming Avengers: Doomsday movie (Sarah Perez/TechCrunch)",
-     "link": "https://www.techmeme.com/261214/p43#a261214p43",
-     "pubDate": "Mon, 14 Dec 2026 14:00:37 -0500",
-     "summary": "Sarah Perez / TechCrunch : Disney partners with TikTok to add curated, fan-created TikTok videos to Disney+'s short-form feed Verts, starting with the upcoming Avengers: Doomsday movie &nbsp; &mdash;&nbsp; TikTok content is coming to Disney's streaming service, Disney+, later this week through the p",
-     "source": "Techmeme",
-     "zh": "Disney partners with TikTok to add curated, fan-created TikTok videos to Disney+&apos;s short-form feed Verts, starting with the upcoming Avengers: Doomsday movie (Sarah Perez/TechCrunch)"
     },
     {
      "title": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs",
@@ -1945,6 +1953,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "New FCC rules will change how Amazon and other retailers list wireless gadgets next year",
+     "link": "https://www.androidauthority.com/marketplaces-fcc-id-rules-for-gadgets-3746376/",
+     "pubDate": "Mon, 14 Dec 2026 22:14:17 +0000",
+     "summary": "The changes could make it harder for unauthorized gadgets to find their way into your online shopping cart.",
+     "source": "Android Authority",
+     "zh": "New FCC rules will change how Amazon and other retailers list wireless gadgets next year"
+    },
+    {
+     "title": "Claude can now make widgets for your Android home screen",
+     "link": "https://www.androidauthority.com/claude-widget-generator-3746353/",
+     "pubDate": "Mon, 14 Dec 2026 22:10:15 +0000",
+     "summary": "Don’t have Gemini's Create My Widget? You can now have Claude make widgets for you.",
+     "source": "Android Authority",
+     "zh": "Claude can now make widgets for your Android home screen"
+    },
     {
      "title": "Lumines Arise has absolutely entranced me on Quest, and it’s just the beginning for Camouflaj",
      "link": "https://9to5google.com/2026/12/14/lumines-arise-has-absolutely-entranced-me-on-quest-and-its-just-the-beginning-for-camouflaj/",
@@ -2066,14 +2090,6 @@ window.INDUSTRY_DATA = {
      "zh": "This Android Find Hub wallet tracker disguises itself as a normal credit card"
     },
     {
-     "title": "XREAL AURA update tackles overheating, hand tracking, and more",
-     "link": "https://www.androidauthority.com/xreal-aura-software-update-3746298/",
-     "pubDate": "Mon, 14 Dec 2026 20:16:35 +0000",
-     "summary": "The update aims to fix the AURA’s biggest problems.",
-     "source": "Android Authority",
-     "zh": "XREAL AURA update tackles overheating, hand tracking, and more"
-    },
-    {
      "title": "WhatsApp is getting a useful new calendar integration on iOS",
      "link": "https://9to5mac.com/2026/12/14/whatsapp-is-getting-a-useful-new-calendar-integration-on-ios/",
      "pubDate": "Mon, 14 Dec 2026 20:06:02 +0000",
@@ -2088,14 +2104,6 @@ window.INDUSTRY_DATA = {
      "summary": "Apple released iOS 27.3 today with many new features for iPhone , but also a huge list of security fixes. Here’s what’s fixed in iOS 27.3. more…",
      "source": "9to5Mac",
      "zh": "iOS 27.3 has fixes for 100+ security issues on iPhone, details here"
-    },
-    {
-     "title": "LineageOS brings Android 17 to the Odin 3 Portal and Retroid Pocket Duo",
-     "link": "https://www.androidauthority.com/lineageos-24-android-17-odin-3-portal-retroid-pocket-duo-3746290/",
-     "pubDate": "Mon, 14 Dec 2026 20:00:05 +0000",
-     "summary": "The two gaming handhelds now have another avenue for software updates.",
-     "source": "Android Authority",
-     "zh": "LineageOS brings Android 17 to the Odin 3 Portal and Retroid Pocket Duo"
     },
     {
      "title": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
@@ -2194,20 +2202,92 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Oruka Therapeutics announces proposed $500M stock offering",
-     "link": "https://seekingalpha.com/news/4682378-oruka-therapeutics-announces-proposed-500m-stock-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 17:00:10 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Oruka Therapeutics announces proposed $500M stock offering"
+     "title": "Apple delays AI listening features for Apple Watch to &apos;address feedback&apos;",
+     "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+     "pubDate": "Mon, 14 Dec 2026 22:27:41 GMT",
+     "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
+     "source": "CNBC",
+     "zh": "Apple delays AI listening features for Apple Watch to &apos;address feedback&apos;"
     },
     {
-     "title": "Carl Icahn sells $194M in stocks over the last 5 weeks",
-     "link": "https://seekingalpha.com/news/4682370-carl-icahn-sells-194m-in-stocks-over-last-5-weeks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 16:59:12 -0500",
+     "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+     "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+     "pubDate": "Mon, 14 Dec 2026 22:22:17 GMT",
+     "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+     "source": "CNBC",
+     "zh": "Oracle stock pops on earnings beat and 80% jump in cloud revenue"
+    },
+    {
+     "title": "Western Gold increases non-brokered private placement offering to raise C$2.67",
+     "link": "https://seekingalpha.com/news/4682383-western-gold-increases-non-brokered-private-placement-offering-to-raise-c267?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 17:21:25 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Carl Icahn sells $194M in stocks over the last 5 weeks"
+     "zh": "Western Gold increases non-brokered private placement offering to raise C$2.67"
+    },
+    {
+     "title": "Judge dismisses criminal leak case against James Comey",
+     "link": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+     "pubDate": "Mon, 14 Dec 2026 22:20:58 GMT",
+     "summary": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
+     "source": "CNBC",
+     "zh": "Judge dismisses criminal leak case against James Comey"
+    },
+    {
+     "title": "Tianci International, Inc. reports FY results",
+     "link": "https://seekingalpha.com/news/4682385-tianci-international-inc-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 17:19:27 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Tianci International, Inc. reports FY results"
+    },
+    {
+     "title": "45秒直出、价格不到竞品一半！可灵4.5预览版突袭上线",
+     "link": "https://wallstreetcn.com/articles/3788084",
+     "pubDate": "Tue, 15 Dec 2026 06:19:15 +0800",
+     "summary": "12月14日晚间，快手可灵AI正式发布全新视频生成模型 Kling 4.5 Preview （预览版）。 距离12月11日该模型启动超前内测仅过去三天，可灵便迅速将其推向订阅用户，并同步向部分企业客户和开发者开放API接入，同时支持MCP和CLI。 在技术指标跃升的同时， 真正引爆行业神经的，是其极具侵略性的定价策略。 据《每日经济新闻》报道，Kling 4.5 Preview在国内C端市场的会员优惠价分别为： 480p最低0.11元/秒（5折），1080p最低0.57元/秒（6.6折） 。而可灵在社媒X上披露， 海外市场480p最低0.014美元/秒，1080p则为0.072美元/秒 。 作",
+     "source": "华尔街见闻",
+     "zh": "45秒直出、价格不到竞品一半！可灵4.5预览版突袭上线"
+    },
+    {
+     "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
+     "link": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
+     "pubDate": "Mon, 14 Dec 2026 22:12:00 GMT",
+     "summary": "Sen. Jeff Merkley’s proposal could extend program’s solvency another 50 years, one analysis says",
+     "source": "MarketWatch",
+     "zh": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’"
+    },
+    {
+     "title": "Beyond Oil revises private placement terms",
+     "link": "https://seekingalpha.com/news/4682384-beyond-oil-revises-private-placement-terms?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 17:10:49 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Beyond Oil revises private placement terms"
+    },
+    {
+     "title": "SAIHEAT GAAP EPS of -$2.12, revenue of $0.07M",
+     "link": "https://seekingalpha.com/news/4682382-saiheat-gaap-eps-of-2_12-revenue-of-0_07m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 17:07:33 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "SAIHEAT GAAP EPS of -$2.12, revenue of $0.07M"
+    },
+    {
+     "title": "Invesco Mortgage Capital's estimated book value per share falls 2.9% in November",
+     "link": "https://seekingalpha.com/news/4682379-invesco-mortgage-capital-estimated-book-value-per-share-falls-2_9-percent-in-november?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 17:06:42 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Invesco Mortgage Capital's estimated book value per share falls 2.9% in November"
+    },
+    {
+     "title": "Santander Holdings USA, Inc. Santhol 12/31/2099 Fix Usd Corporate reports Q3 results",
+     "link": "https://seekingalpha.com/news/4682380-santander-holdings-usa-inc-santhol-12-31-2099-fix-usd-corporate-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 17:05:25 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Santander Holdings USA, Inc. Santhol 12/31/2099 Fix Usd Corporate reports Q3 results"
     },
     {
      "title": "Why this stock-market correction still hasn’t hit bottom",
@@ -2218,52 +2298,12 @@ window.INDUSTRY_DATA = {
      "zh": "Why this stock-market correction still hasn’t hit bottom"
     },
     {
-     "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
-     "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-     "pubDate": "Mon, 14 Dec 2026 21:56:04 GMT",
-     "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
-     "source": "CNBC",
-     "zh": "Oracle stock pops on earnings beat and 80% jump in cloud revenue"
-    },
-    {
-     "title": "Seacor Marine to be bought by Britoil in take-private deal for $9.50/share",
-     "link": "https://seekingalpha.com/news/4682375-seacor-marine-to-be-bought-by-britoil-in-take-private-deal-for-950share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 16:54:35 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Seacor Marine to be bought by Britoil in take-private deal for $9.50/share"
-    },
-    {
-     "title": "President Trump drops Jamie Dimon from lawsuit against JPMorgan - report",
-     "link": "https://seekingalpha.com/news/4682373-president-trump-drops-jamie-dimon-from-lawsuit-against-jpmorgan---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 16:54:10 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "President Trump drops Jamie Dimon from lawsuit against JPMorgan - report"
-    },
-    {
      "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
      "link": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
      "pubDate": "Mon, 14 Dec 2026 21:52:00 GMT",
      "summary": "The latest bout of weakness in the U.S. stock market Monday pushed major indexes like the S&P 500 and the Nasdaq Composite past a critical, make-or-break threshold.",
      "source": "MarketWatch",
      "zh": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead"
-    },
-    {
-     "title": "Mettler-Toledo CEO Patrick Kaltenbach steps down, Roland Rott to succeed",
-     "link": "https://seekingalpha.com/news/4682372-mettler-toledo-ceo-patrick-kaltenbach-steps-down-roland-rott-to-succeed?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 16:51:55 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Mettler-Toledo CEO Patrick Kaltenbach steps down, Roland Rott to succeed"
-    },
-    {
-     "title": "Friedman Industries announces a new buyback of up to 1.08M shares",
-     "link": "https://seekingalpha.com/news/4682376-friedman-industries-announces-a-new-buyback-of-up-to-108m-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 16:51:40 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Friedman Industries announces a new buyback of up to 1.08M shares"
     },
     {
      "title": "黄仁勋G20晚宴行程一波三折：从未列入宾客名单、据悉受邀但不出席，到最新消息称将赴宴",
@@ -2288,14 +2328,6 @@ window.INDUSTRY_DATA = {
      "summary": "周一美股三大指数集体下跌，道琼斯指数跌1.01%， 纳斯达克 综合 指数跌1.18%，标普500指数跌1.15%。大型科技股涨跌互现， 特斯拉 涨3.84%、 亚马逊 涨0.35%， 英伟达 跌3.07%、Meta跌4.03%、 微软 跌2.66%、 苹果 跌1.77%、谷歌跌0.84%。 美股ETF升幅榜Top5 1. Tradr 2X Long XNDU Daily ETF (XNDX.US) 升14.45%，成交额406.90万美元。 2. 二倍做空AAOI ETF-Tradr (AAOZ.US) 升11.88%，成交额655.82万美元。 3. 二倍做多PURR ETF-Defianc",
      "source": "东方财富股票",
      "zh": "美股ETF追踪 | 金银跳水稀土股重挫 做空杠杆ETF霸榜"
-    },
-    {
-     "title": "Judge dismisses criminal leak case against James Comey",
-     "link": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-     "pubDate": "Mon, 14 Dec 2026 21:45:50 GMT",
-     "summary": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
-     "source": "CNBC",
-     "zh": "Judge dismisses criminal leak case against James Comey"
     },
     {
      "title": "SK海力士将日本圆晶工厂选址范围缩小至日本东北部宫城县",
@@ -2354,14 +2386,6 @@ window.INDUSTRY_DATA = {
      "zh": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says"
     },
     {
-     "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
-     "link": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
-     "pubDate": "Mon, 14 Dec 2026 21:23:00 GMT",
-     "summary": "Bipartisan group of four senators calls for an end to certain export licenses that let Nvidia sell AI chips and server systems",
-     "source": "MarketWatch",
-     "zh": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia"
-    },
-    {
      "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
      "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
      "pubDate": "Mon, 14 Dec 2026 21:18:33 GMT",
@@ -2378,12 +2402,12 @@ window.INDUSTRY_DATA = {
      "zh": "全球市场：美股三大指数均跌超1% 费城半导体指数跌逾3% 国际金银价格下挫"
     },
     {
-     "title": "谷歌推出Gemini AI智能体，正面迎战Meta与OpenAI",
+     "title": "谷歌免费推出Gemini智能体，正面迎战Meta和OpenAI，瞄准下一个数十亿用户",
      "link": "https://wallstreetcn.com/articles/3788072",
      "pubDate": "Tue, 15 Dec 2026 05:11:18 +0800",
-     "summary": "Alphabet旗下Google正式推出面向消费者的Gemini AI智能体，直接切入AI代理这一当下科技行业竞争最激烈的新赛道，标志着其从信息提供者向\"行动执行者\"的战略转型迈出实质性一步。 Google周一宣布，新发布的Gemini智能体可以代替用户拨打电话、预约服务、追踪优惠并自动完成购物结账等日常琐事。 Google Labs及Gemini应用副总裁Josh Woodward在发布前的媒体简报会上表示，公司已准备好在这一领域深度发力。\"我们如何让Gemini真正擅长在Google生态内横向运作？这是所有人都期待我们做好的事情。\" 此次发布在AI智能体赛道竞争已白热化之际到来。Meta此",
+     "summary": "继Meta和OpenAI相继推出个人AI智能体后，谷歌终于入局，试图凭借庞大的应用生态和用户基础，在新一轮AI竞争中迎头赶上。 当地时间12月14日， 谷歌宣布推出全新Gemini智能体，首批面向美国、加拿大、澳大利亚和韩国用户免费开放。该智能体能够主动管理日程、致电商家询价、预约服务、监控商品折扣，甚至代替用户完成购物和支付。 谷歌负责Google Labs及Gemini应用的副总裁Josh Woodward表示， Gemini活跃用户已突破10亿，谷歌将智能体视为“未来获取下一个数十亿用户的途径”。 此次发布标志着谷歌迄今为止最直接地进军消费级AI智能体市场。此前，Meta推出的Muse迅",
      "source": "华尔街见闻",
-     "zh": "谷歌推出Gemini AI智能体，正面迎战Meta与OpenAI"
+     "zh": "谷歌免费推出Gemini智能体，正面迎战Meta和OpenAI，瞄准下一个数十亿用户"
     },
     {
      "title": "AI黑客攻击席卷美国政府机构！微软漏洞遭利用，NASA、能源部等约80家机构受波及",
@@ -2416,22 +2440,6 @@ window.INDUSTRY_DATA = {
      "summary": "OpenAI introduced a new interface called Skydive that lets users control a computer by speaking to it.",
      "source": "CNBC",
      "zh": "OpenAI rolls out AI that lets users control a computer by talking to it"
-    },
-    {
-     "title": "Putin appearance at G20 overshadows Trump’s Miami summit",
-     "link": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1",
-     "pubDate": "Mon, 14 Dec 2026 20:11:51 GMT",
-     "summary": "Russian president’s hardline comments condemned by European leaders",
-     "source": "Financial Times",
-     "zh": "Putin appearance at G20 overshadows Trump’s Miami summit"
-    },
-    {
-     "title": "伊朗高级官员：若美望与伊直接沟通 必须以书面形式接受“七项条件”",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955057112.html",
-     "pubDate": "Tue, 15 Dec 2026 03:56:15 +0800",
-     "summary": "当地时间14日，伊朗最高国家安全委员会秘书雷扎伊表示，在今年8月美国退出《伊斯兰堡谅解备忘录》时，伊朗针对多个领域进行了全面评估，伊朗得出的结论是，必须彻底放弃对谈判的任何乐观幻想。 针对未来伊美局势， 雷扎伊表示，如果美国挑起下一场战争，伊朗将跨越地理边界进行反击 。他表示，伊朗已为战争做好了充分准备，若敌人胆敢采取任何行动，伊朗将给予毁灭性回击。 针对谈判，雷扎伊强调，只有在获得明确保证，即未来不会再出现违背承诺的情况，也不会爆发新的战争之后，伊朗才会考虑进行谈判。 如果美国希望绕过调解方与伊朗沟通，就必须以书面形式明确清晰地接受伊朗提出的“七项条件” 。 他还表示，所谓“非战非和”的说法",
-     "source": "东方财富资讯",
-     "zh": "伊朗高级官员：若美望与伊直接沟通 必须以书面形式接受“七项条件”"
     }
    ]
   },

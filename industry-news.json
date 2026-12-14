@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/14 13:39:12",
+ "generated_at": "2026/12/14 13:47:36",
  "recent_days": 7,
  "industries": [
   {
@@ -1761,12 +1761,20 @@
      "zh": "Downdetector: thousands of US users report that Instagram, Facebook, Muse, and WhatsApp have been down since around 11:36pm ET (Bipasha Dey/Reuters)"
     },
     {
-     "title": "曝追觅系航天公司星梭科技业务停摆，总部搬迁、大规模裁员",
-     "link": "https://www.ithome.com/1/041/480.htm",
-     "pubDate": "Mon, 14 Dec 2026 05:31:30 GMT",
-     "summary": "IT之家 12 月 14 日消息，据界面新闻今日报道，追觅系商业航天企业 —— 星梭科技（北京）有限公司（下称“星梭科技”）的业务已陷入停摆。 有接近星梭科技的人士对该媒体称，星梭科技总部办公室已搬离原地址， 并进行了大规模裁员，只保留了少数员工负责善后事宜 ，“包括供应商欠款等问题”。 报道还称，星梭科技此前登记地址 —— 北京亦庄两岸科技创新中心的大楼安保人员于 11 月底表示，星梭科技约一个月前已搬离。该公司在亦庄登记的另一处地址则无人应门。 星梭科技官方公众号介绍称，星梭科技是一家以创新驱动的商业航天企业，致力于通过可复用运载火箭和太空科技生态。公司“以航天的科技创新服务人类与地球的未",
-     "source": "IT之家",
-     "zh": "曝追觅系航天公司星梭科技业务停摆，总部搬迁、大规模裁员"
+     "title": "为AI“蒸馏”自己的打工人，偷偷磨洋工",
+     "link": "https://www.huxiu.com/article/4913285.html?f=rss",
+     "pubDate": "Mon, 14 Dec 2026 13:29:43 +0800",
+     "summary": "本文来自微信公众号： 北纬实验室 ，作者：陈默&nbsp;&nbsp;魏未 她在网上看到有的数据采集员酬劳是一小时45元，但她没有因此跟分包商争取过，“你不做也有人做，他只能给到这个价”。 在一个多月的时间里，她一共做了185个小时的数据采集，按照85%的有效完成率，她一共赚了1572元。 但问题是，她做完这185个小时的数据采集工作之后，有关做鱼线的数据采集够了，她没有再接到过别的数据采集活儿。 01 宝妈和生意人的新兼职 今年9月底，湖南岳阳的90后秦佳楠，迎来了一个新兼职：具身智能数据采集员。 工作机会是一位具身智能数据采集分包商带来的。后者来到当地的一个建材市场寻找采集场景，发现她家亲",
+     "source": "虎嗅",
+     "zh": "为AI“蒸馏”自己的打工人，偷偷磨洋工"
+    },
+    {
+     "title": "一连多起“亚裔仇视”，我决定教孩子不忍了",
+     "link": "https://www.huxiu.com/article/4913286.html?f=rss",
+     "pubDate": "Mon, 14 Dec 2026 13:27:54 +0800",
+     "summary": "本文来自微信公众号： 谷雨星球 ，作者：静思，原文标题：《一连多起「亚裔仇视」，我决定教孩子不忍了》 大家好，我是静思，一位生活在海外的华人家长。 这两天，我和几乎身边所有亚裔，都在为被残忍杀害的梁杰财流泪痛惜。就在昨天，全美100多个城市也举办了「梁杰财纪念日」活动，数万人举着牌子走上街头。 人群里有华人医生、僧侣、同乡会，也有日本人和韩国人，还有年龄大的第一代移民，也学着用AI制作海报，一起为梁杰财伸张正义，为亚裔这个大群体发声。 每每看到社交媒体上的照片，都忍不住热泪盈眶。来美国这么多年，我们看过、经历过的这类事件实在太多，新闻热两天就没了下文，人们习惯了忍。从未有一个普通人，能引发全美",
+     "source": "虎嗅",
+     "zh": "一连多起“亚裔仇视”，我决定教孩子不忍了"
     },
     {
      "title": "七彩虹 1kg 笔电源 Air 14 Pro 上架：酷睿 Ultra 7 处理器 256V，6299 元起",
@@ -1823,6 +1831,14 @@
      "summary": "IT之家 12 月 14 日消息，腾讯公司公关总监张军今日宣布， CodeBuddy 正式更名为 WorkBuddy Code 。 根据规划， CodeBuddy 会在明日同步推出 5.0 全新版本 ，将带来更稳定的长任务执行、更灵活的人机协作、更完善的自动化验证能力， 以及全新升级的 AI 研发工作台 。 IT之家注：CodeBuddy 全名为 Tencent Cloud CodeBuddy，是腾讯云于 2024 年 5 月 22 日正式对外开放的 AI 代码助手。CodeBuddy 有插件、IDE、CLI 三种形态，支持自然语言编程、多文件代码生成、代码补全及单元测试等功能。CodeBud",
      "source": "IT之家",
      "zh": "腾讯 CodeBuddy 正式更名为 WorkBuddy Code"
+    },
+    {
+     "title": "TortoiseGit for Everyone",
+     "link": "https://github.com/TurkeyMan/tortilla",
+     "pubDate": "Mon, 14 Dec 2026 05:10:43 +0000",
+     "summary": "Article URL: https://github.com/TurkeyMan/tortilla Comments URL: https://news.ycombinator.com/item?id=50885546 Points: 7 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "TortoiseGit for Everyone"
     },
     {
      "title": "年底了，建议你假装离职一次。",
@@ -1889,14 +1905,6 @@
      "zh": "二线电池厂商的最终归宿，是成为车企的代工厂？"
     },
     {
-     "title": "贾跃亭又一次永不放弃了",
-     "link": "https://www.huxiu.com/article/4913278.html?f=rss",
-     "pubDate": "Mon, 14 Dec 2026 12:40:43 +0800",
-     "summary": "本文来自微信公众号： 华商韬略 ，作者：华商韬略，原文标题：《厉害！贾跃亭又一次永不放弃了》 一个人能吹，不算本事；能一直吹，才是本事。 如果他背着几十亿美元的债，在万众瞩目里，在质疑和嘲笑声中，一吹就是十来年，那他身上一定有你看不见的东西。 12月14日，贾跃亭宣布：FF不造车了。12年，花了近40亿美元，卖出的FF91不到20辆。 他转身去做机器人，说要“极限All in，永不放弃”。 12月14日一早，法拉第未来发布公告：董事会已批准整体出售整车业务及相关资产，分阶段退出整车制造。一家美国投行已经替它向全球发出竞售邀请，FF91的技术平台、工厂产线、牌照资质、600多项知识产权，统统打包",
-     "source": "虎嗅",
-     "zh": "贾跃亭又一次永不放弃了"
-    },
-    {
      "title": "为什么牛肉涨价，牛肉火锅反而越火？",
      "link": "https://www.tmtpost.com/8239062.html",
      "pubDate": "Mon, 14 Dec 2026 12:38:07 +0800",
@@ -1929,20 +1937,20 @@
      "zh": "中美大模型差距又拉开了，国产算力要过预训练这一关"
     },
     {
+     "title": "腾讯《全境封锁 2》国服今日停止运营：服务器、官网关闭，用户无法登录游戏",
+     "link": "https://www.ithome.com/1/041/472.htm",
+     "pubDate": "Mon, 14 Dec 2026 04:34:00 GMT",
+     "summary": "IT之家 12 月 14 日消息， 腾讯《全境封锁 2》国服今日（2026 年 12 月 14 日）11 点正式停止运营 ，关闭游戏服务器，关闭游戏官网，用户无法登录游戏。 IT之家注：《全境封锁 2》是一款由育碧上海、育碧 Massive 等多个工作室联合研发的 3A 级开放世界冒险射击游戏，游戏采用第三人称视角。 国服由腾讯代理，于 2023 年 11 月正式上线 。 游戏官方已推出补偿活动，该补偿活动所涉及的礼包 / 点券 / 抽奖同时也将作为对用户游戏账号内未消耗代币（高级点数）及未失效游戏服务（若有）的替换。一旦用户参与补偿活动，即视为对补偿 / 替换方案的认可。若用户未在前述期限内",
+     "source": "IT之家",
+     "zh": "腾讯《全境封锁 2》国服今日停止运营：服务器、官网关闭，用户无法登录游戏"
+    },
+    {
      "title": "一场风险投资的 Agent 实测：几乎全军覆没",
      "link": "https://www.tmtpost.com/8239277.html",
      "pubDate": "Mon, 14 Dec 2026 12:30:30 +0800",
      "summary": "风险发现不了、结论飘忽不定，估值支撑就无从谈起，测试接近全军覆没，没有一份报告可以直接签字上桌。",
      "source": "钛媒体",
      "zh": "一场风险投资的 Agent 实测：几乎全军覆没"
-    },
-    {
-     "title": "马斯克收入构成：发射、星链、特斯拉与其他",
-     "link": "https://www.huxiu.com/article/4913273.html?f=rss",
-     "pubDate": "Mon, 14 Dec 2026 12:27:24 +0800",
-     "summary": "本文来自微信公众号： 太空与网络 ，作者：李刚 余宏 老谭，原文标题：《马斯克收入构成：发射、星链、特斯拉与其他 【商业航天发展阶段的反思⑩】》 《从投资驱动走向2C驱动——商业航天发展阶段的反思》 专题目录 第一部分商业航天的钱是什么钱 第二部分商业航天的三条赛道 第三部分我们还要不要星辰大海？ 第四部分解构马斯克 4-1重新审视马斯克——深度思考商业航天的中国逻辑 4-2马斯克收入构成：发射、星链、特斯拉与其他 4-3订单即战略：美国政府如何托举SpaceX成为航天巨头 4-4为什么成为中国偶像？ 4-5星链之后，马斯克的太空超级智能蓝图 4-6马斯克太空蓝天之工程与边界 4-7登月活动的",
-     "source": "虎嗅",
-     "zh": "马斯克收入构成：发射、星链、特斯拉与其他"
     },
     {
      "title": "Dario Amodei says \"traditional technology\" people don&apos;t \"understand the nature\" of AI, and that he uses Claude for decisions but has no personal version of it (Joe Walsh/CBS News)",
@@ -1972,7 +1980,7 @@
      "title": "MIT professors envision a new university to address engineer shortage",
      "link": "https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57",
      "pubDate": "Mon, 14 Dec 2026 03:58:33 +0000",
-     "summary": "Article URL: https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57 Comments URL: https://news.ycombinator.com/item?id=50884989 Points: 8 # Comments: 5",
+     "summary": "Article URL: https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57 Comments URL: https://news.ycombinator.com/item?id=50884989 Points: 12 # Comments: 6",
      "source": "Hacker News",
      "zh": "MIT professors envision a new university to address engineer shortage"
     },
@@ -1983,14 +1991,6 @@
      "summary": "我们做中东美妆个护，TikTok Shop 沙特站刚起量，月 GMV 大概 8 万里亚尔，团队一共 6 个人，其中直播这块只有 2 名女性主播能出镜，本地招聘女性主播的周期比预期长很多。现在每天只能排 2 场、每场 2 小时，斋月期间晚间流量明显上来，但主播排期一拉长就出现状态下滑、在线人数从峰值 400 掉到 150 左右，转化也跟着掉。已经试过把直播切片交给男性运营做短视频引流、也试过缩短单场时长增加场次，但人手还是卡在主播这一环。想请教在这种人力约束下，是先压缩场次保质量，还是把预算转去投流和达人分销？",
      "source": "白鲸出海",
      "zh": "沙特 TikTok Shop 直播，只招到 2 名女性主播，排班怎么撑住斋月节奏？"
-    },
-    {
-     "title": "小鹏人形机器人定价超30万元：何小鹏的机器人会比汽车更赚钱吗？",
-     "link": "https://www.tmtpost.com/8238912.html",
-     "pubDate": "Mon, 14 Dec 2026 11:48:23 +0800",
-     "summary": "野心显然不止于卖出几千台机器人。",
-     "source": "钛媒体",
-     "zh": "小鹏人形机器人定价超30万元：何小鹏的机器人会比汽车更赚钱吗？"
     }
    ]
   },
@@ -2249,52 +2249,60 @@
    "total": 13,
    "items": [
     {
-     "title": "三羊马：截至11月30日最新股东户数2.63万户，较上期增加0.72%",
-     "link": "https://stock.eastmoney.com/news/11111,202612143954595057.html",
-     "pubDate": "Mon, 14 Dec 2026 13:28:32 +0800",
-     "summary": "三羊马 最新披露数据显示，截至11月30日公司股东户数为2.63万户，较上期(2026年11月20日) 增加188户，增幅为0.72% 。户均持有流通股数量 由上期的3278股下降至3255股， 户均持股金额 由上期的11.20万元增加至12.79万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型",
-     "source": "东方财富股票",
-     "zh": "三羊马：截至11月30日最新股东户数2.63万户，较上期增加0.72%"
+     "title": "Mixed Signals for Japan: Factory production contracts while BoJ sentiment reaches 35-year peak",
+     "link": "https://seekingalpha.com/news/4681961-mixed-signals-for-japan-factory-production-contracts-while-boj-sentiment-reaches-35-year-peak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 00:35:25 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Mixed Signals for Japan: Factory production contracts while BoJ sentiment reaches 35-year peak"
     },
     {
-     "title": "机构：日本金融环境仍宽松 进一步加息障碍有望消除",
-     "link": "https://finance.eastmoney.com/news/1351,202612143954595333.html",
-     "pubDate": "Mon, 14 Dec 2026 13:27:56 +0800",
-     "summary": "SMBC日兴证券经济学家Koya Miyamae表示，日本央行12月短观调查表明，日本央行将维持金融环境依然宽松的判断，从而消除进一步加息的一个潜在障碍。他指出， 银行 放贷态度等指标显示，宽松的信贷环境并未改变。与此同时，企业对未来一年、三年和五年的总体物价涨幅预期均为2.5%，表明尽管通胀预期处于高位，但并未进一步升温。Miyamae表示：“目前还不能说形势已发展到需要将政策利率上调至中性利率以上的程度。” （文章来源：金十数据快讯）",
+     "title": "机构：中央经济工作会议部署重大工程建设 关注AI应用及“六张网”投资机会",
+     "link": "https://finance.eastmoney.com/news/11158,202612143954599493.html",
+     "pubDate": "Mon, 14 Dec 2026 13:33:22 +0800",
+     "summary": "近日， 国泰海通 研报指出，中央经济工作会议部署重大 工程建设 ，关注 AI应用 及“六张网”投资机会 。 中央经济工作会议强调深入推进“ 人工智能 +”行动，加快重大工程及“六张网”建设，科技创新与有效投资有望共同带动建筑行业结构性需求。建议关注 机器人 及建筑 AI应用 、算力基础设施和 国际工程 等方向。 中央经济工作会议深入推进“ 人工智能 +”行动， 机器人 及AI 应用有望加快商业化落地 。（1） 12月9-10日 中央经济工作会议提出深入推进“ 人工智能 +”行动，推动科技创新和产业创新深度融合，模型泛化及规模化降本有望加快工业制造、建筑施工等场景应用。（2）建筑企业积极推进AI",
      "source": "东方财富股票",
-     "zh": "机构：日本金融环境仍宽松 进一步加息障碍有望消除"
+     "zh": "机构：中央经济工作会议部署重大工程建设 关注AI应用及“六张网”投资机会"
     },
     {
-     "title": "古鳌科技：截至12月10日最新股东户数2.11万户，较上期增加1.96%",
-     "link": "https://stock.eastmoney.com/news/11111,202612143954594886.html",
-     "pubDate": "Mon, 14 Dec 2026 13:27:39 +0800",
-     "summary": "古鳌科技 最新披露数据显示，截至12月10日公司股东户数为2.11万户，较上期(2026年11月30日) 增加406户，增幅为1.96% 。户均持有流通股数量 由上期的1.58万股下降至1.55万股， 户均持股金额 由上期的13.73万元减少至13.12万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
+     "title": "创业板指翻绿 早盘一度涨近1.5%",
+     "link": "https://finance.eastmoney.com/news/11215,202612143954599638.html",
+     "pubDate": "Mon, 14 Dec 2026 13:33:06 +0800",
+     "summary": "指数冲高回落，创业板指午后翻绿，早盘一度涨近1.5%。",
      "source": "东方财富股票",
-     "zh": "古鳌科技：截至12月10日最新股东户数2.11万户，较上期增加1.96%"
+     "zh": "创业板指翻绿 早盘一度涨近1.5%"
     },
     {
-     "title": "宝鼎科技：截至12月10日最新股东户数5.88万户，较上期增加4.32%",
-     "link": "https://stock.eastmoney.com/news/11111,202612143954594732.html",
-     "pubDate": "Mon, 14 Dec 2026 13:27:31 +0800",
-     "summary": "宝鼎科技 最新披露数据显示，截至12月10日公司股东户数为5.88万户，较上期(2026年11月30日) 增加2436户，增幅为4.32% 。户均持有流通股数量 由上期的6535股下降至6264股， 户均持股金额 由上期的20.92万元减少至18.96万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何",
+     "title": "可孚医疗(01187)盘中涨超8%",
+     "link": "https://finance.eastmoney.com/news/11219,202612143954600063.html",
+     "pubDate": "Mon, 14 Dec 2026 13:33:00 +0800",
+     "summary": "12月14日， 可孚医疗 盘中涨超8%，截至发稿，涨6.80%，报32.98港元，成交额577万港元。 消息面上， 可孚医疗 作为首家开源鸿蒙生态家用健康 医疗器械 行业伙伴，受邀出席2026《鸿蒙星光盛典》。 2026年前三季度，公司实现营业总收入31.91亿元，同比增长33.1%；归母净利润3.05亿元，同比增长17.3%。其中第三季度实现营业总收入11.19亿元，同比增长24.1%；归母净利润1.03亿元，同比增长10.9%。 （文章来源：财中社）",
      "source": "东方财富股票",
-     "zh": "宝鼎科技：截至12月10日最新股东户数5.88万户，较上期增加4.32%"
+     "zh": "可孚医疗(01187)盘中涨超8%"
     },
     {
-     "title": "松延动力推出全新仿生机器人产品X-Head 1全身版",
-     "link": "https://finance.eastmoney.com/news/1360,202612143954595265.html",
-     "pubDate": "Mon, 14 Dec 2026 13:27:00 +0800",
-     "summary": "12月14日，松延动力推出全新仿生 机器人 产品X-Head 1全身版，并发布基于该产品打造的IP形象“默渊”。全新设计的骨架兼顾灵活性与稳定性，支持手动调整四肢姿态、变换造型，无需外部支架便可保持站立。在功能上，X-Head 1全身版能够理解用户意图与语义信息，并借助仿生交互大模型，实现语音、口型、面部表情、眼神及头部动作的协调，呈现自然、细腻的情感表达。目前，松延动力的仿生 机器人 已实现在康养、文旅、科研等场景的落地。 （文章来源：人民财讯）",
+     "title": "苏常柴A：截至11月30日最新股东户数4.70万户，较上期减少0.35%",
+     "link": "https://stock.eastmoney.com/news/11111,202612143954599026.html",
+     "pubDate": "Mon, 14 Dec 2026 13:32:33 +0800",
+     "summary": "苏常柴A 最新披露数据显示，截至11月30日公司股东户数为4.70万户，较上期(2026年11月20日) 减少164户，降幅为0.35% 。户均持有流通股数量 由上期的1.49万股上升至1.50万股， 户均持股金额 由上期的6.56万元增加至6.72万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类",
      "source": "东方财富股票",
-     "zh": "松延动力推出全新仿生机器人产品X-Head 1全身版"
+     "zh": "苏常柴A：截至11月30日最新股东户数4.70万户，较上期减少0.35%"
     },
     {
-     "title": "浙江宁波年内外贸出口首次突破万亿元",
-     "link": "https://finance.eastmoney.com/news/1355,202612143954596092.html",
-     "pubDate": "Mon, 14 Dec 2026 13:26:47 +0800",
-     "summary": "据宁波海关统计，今年1-11月，浙江省宁波市进出口1.48万亿元，比去年同期增长11.5%。其中，出口1.02万亿元，增长14.1%，年内出口首次突破万亿元大关，成为全国第4个外贸出口万亿级城市。 （文章来源：财联社）",
+     "title": "大摩：2027—2029年中国在芯片上游硬件设备领域会出现更多“DeepSeek时刻”",
+     "link": "https://finance.eastmoney.com/news/1350,202612143954599121.html",
+     "pubDate": "Mon, 14 Dec 2026 13:32:07 +0800",
+     "summary": "12月14日，财闻海外资讯援引路透社报道， 摩根士丹利 中国首席经济学家邢自强表示，中国AI发展可能会走差异化的路径，在2027-2029年中国在芯片上游硬件设备领域会出现更多的“DeepSeek时刻”，如通过更多超节点、3D堆叠等方式，打破单个芯片的不足、实现良率产能上升。 （文章来源：财闻）",
      "source": "东方财富股票",
-     "zh": "浙江宁波年内外贸出口首次突破万亿元"
+     "zh": "大摩：2027—2029年中国在芯片上游硬件设备领域会出现更多“DeepSeek时刻”"
+    },
+    {
+     "title": "山东发布软件产业新计划，五年培育省级首版次高端软件1000个以上",
+     "link": "https://finance.eastmoney.com/news/1355,202612143954597355.html",
+     "pubDate": "Mon, 14 Dec 2026 13:29:12 +0800",
+     "summary": "山东省工业和信息化厅等九部门近日联合印发《山东省软件和信息技术服务业高质量发展行动计划（2026—2030年）》（下称《计划》）。《计划》提出，到2030年，山东将培育千亿级软件企业2家以上、百亿级软件企业10家以上，形成国家鼓励的重点软件企业10家以上，软件产业规模年均增速保持在10%以上，对服务业支撑作用更加显著。基础软件、工业软件、 人工智能 等关键领域实现重大突破，新建省级软件工程技术中心100家以上、培育省级首版次高端软件1000个以上，打造10个以上运营机制完善的活力开源社区，开源生态建设进入全国前列。软件服务、 人工智能 与实体经济深度融合，在工业、农业、服务业等领域形成一批典型",
+     "source": "东方财富股票",
+     "zh": "山东发布软件产业新计划，五年培育省级首版次高端软件1000个以上"
     },
     {
      "title": "田轩：发展新质生产力，需要真正的耐心资本",
@@ -2367,14 +2375,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Monday's Economic Calendar"
-    },
-    {
-     "title": "TransAlta Corporation CUM RED PFD B declares CAD 0.289 dividend",
-     "link": "https://seekingalpha.com/news/4681963-transalta-corporation-cum-red-pfd-b-declares-cad-0289-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 13 Dec 2026 23:59:36 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "TransAlta Corporation CUM RED PFD B declares CAD 0.289 dividend"
     },
     {
      "title": "搪胶毛绒之后，名创优品带着「YOYO」瞄向数字互动",
@@ -2481,12 +2481,12 @@
      "zh": "精准预测沃什“言行”，Citadel证券预言：美联储不会对美股“视而不见”，明年3月后停止加息"
     },
     {
-     "title": "Japan Inc reports most bullish sentiment in three decades",
-     "link": "https://www.ft.com/content/2b3bebcf-c6f1-499e-a272-aef47725c4e0?syn-25a6b1a6=1",
-     "pubDate": "Mon, 14 Dec 2026 02:50:56 GMT",
-     "summary": "Bank of Japan’s quarterly business confidence survey notches longest streak of optimism in 25 years",
-     "source": "Financial Times",
-     "zh": "Japan Inc reports most bullish sentiment in three decades"
+     "title": "Canadian fintech hires David Merriby as CEO of future Koho Bank",
+     "link": "https://www.finextra.com/newsarticle/48891/canadian-fintech-hires-david-merriby-as-ceo-of-future-koho-bank?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Mon, 14 Dec 2026 00:01:00 GMT",
+     "summary": "Canadian fintech Koho has put together an executive team, led by American Express and Capital One veteran David Merriby, for its planned future bank.",
+     "source": "Finextra",
+     "zh": "Canadian fintech hires David Merriby as CEO of future Koho Bank"
     }
    ]
   },

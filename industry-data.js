@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/15 07:32:06",
+ "generated_at": "2026/12/15 07:36:59",
  "recent_days": 7,
  "industries": [
   {
@@ -1754,6 +1754,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "大模型的“军备竞赛”",
+     "link": "https://www.huxiu.com/article/4913523.html?f=rss",
+     "pubDate": "Tue, 15 Dec 2026 07:28:44 +0800",
+     "summary": "本文来自微信公众号： 唐僧的碎碎念 ，作者：唐二僧 前无畏舰，还是无畏舰 Anthropic的阿莫代达里奥在自己的模型领先的时候又来了一句：“建议中美都放缓新模型的开发速度以保证安全”。 达里奥是个聪明人，就知道什么时候该说这句话：上车以后就焊死车门这一招用的实在是太溜了。 我要是达里奥，我也烦。一堆中国模型拿着破铜烂铁差一个量级的算力，在后面吭哧吭哧的使劲追，怎么不讲武德呢？按照历史上资本的惯例，三个回合明显占优，对面就该过来跟我谈被收购的事宜了啊，然后只要我出点小钱加换股合并，尽快把所有竞争对手都消灭掉，然后就可以凭借技术上的领先优势随意定价卖个好价，然后靠高估值过上好日子了啊。 老子的模",
+     "source": "虎嗅",
+     "zh": "大模型的“军备竞赛”"
+    },
+    {
+     "title": "为AI“蒸馏”自己的打工人，偷偷磨洋工",
+     "link": "https://www.huxiu.com/article/4913285.html?f=rss",
+     "pubDate": "Tue, 15 Dec 2026 07:22:52 +0800",
+     "summary": "本文来自微信公众号： 北纬实验室 ，作者：陈默、魏未，题图来自：视觉中国 宝妈和生意人的新兼职 今年9月底，湖南岳阳的90后秦佳楠，迎来了一个新兼职：具身智能数据采集员。 工作机会是一位具身智能数据采集分包商带来的。后者来到当地的一个建材市场寻找采集场景，发现她家亲戚一边守店，一边兼职做鱼线，就希望后者做鱼线的同时，在头部戴上一个穿戴式电子设备，采集手部动作。 秦佳楠是一位宝妈，带着两个儿子，最大的五岁，最小的两岁多。亲戚此前就将做鱼线的兼职介绍给了秦佳楠，让居家的她在自家客厅做，她除了接送孩子去幼儿园和做饭之外，每天会从早晨8点做到晚上12点，一天能挣上80块钱。现在，亲戚又将这个数据采集的",
+     "source": "虎嗅",
+     "zh": "为AI“蒸馏”自己的打工人，偷偷磨洋工"
+    },
+    {
      "title": "【钛晨报】证监会最新发声：进一步健全用好稳市机制；豆包手机助手12月14日22时下线系统级智能体服务，涉及努比亚两款机型；Anthropic CEO称公司尚无危险到无法发布的AI模型",
      "link": "https://www.tmtpost.com/8240125.html",
      "pubDate": "Tue, 15 Dec 2026 07:20:00 +0800",
@@ -1976,22 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "I tried four sets of these retro-inspired LED bulbs on my tree, in my windows, and above my front door. All had the warm glow I remember from vintage incandescent bulbs.",
      "source": "WIRED",
      "zh": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs"
-    },
-    {
-     "title": "苹果 iOS 27.3 发布：Apple 智能中国首秀，增强 iPhone Duo",
-     "link": "https://www.ithome.com/1/041/820.htm",
-     "pubDate": "Mon, 14 Dec 2026 18:25:20 GMT",
-     "summary": "IT之家 12 月 15 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS / iPadOS 27.3 更新（内部版本号：24C69），本次更新距离上次发布正式版间隔 35 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 图源： @Kille IT之家附上本次更新内容如下： 本更新在中国境内推出了由 Apple 智能提供支持的初代核心功能。本更新还包括 Safari 浏览器中的“竖排标签页”和“自适应深色模式”、针对 iPhone Duo 的增强功能，以及适用于 iPhone 的其他功能、错误修复和安",
-     "source": "IT之家",
-     "zh": "苹果 iOS 27.3 发布：Apple 智能中国首秀，增强 iPhone Duo"
-    },
-    {
-     "title": "The 8 Best Movies to Stream Right Now (December 2026)",
-     "link": "https://www.wired.com/story/the-8-best-movies-to-stream-in-december/",
-     "pubDate": "Mon, 14 Dec 2026 18:18:03 +0000",
-     "summary": "Ray Gunn, Junk Head, and Klaus are among the films deserving of your eyeballs this month.",
-     "source": "WIRED",
-     "zh": "The 8 Best Movies to Stream Right Now (December 2026)"
     }
    ]
   },
@@ -2001,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "4 reasons why an HDMI cable might not always be your best option",
+     "link": "https://www.engadget.com/2340029/reason-using-hdmi-cables-not-always-best-option/",
+     "pubDate": "Mon, 14 Dec 2026 23:30:00 +0000",
+     "summary": "Virtually every TV, gaming console and computer has an HDMI port. But depending on your setup, an HDMI cable might not be the best fit.",
+     "source": "Engadget",
+     "zh": "4 reasons why an HDMI cable might not always be your best option"
+    },
     {
      "title": "DPReview Awards 2026: A $799 lens is Product of the Year, plus every other winner",
      "link": "https://www.dpreview.com/articles/dpreview-awards-2026/",
@@ -2194,14 +2202,6 @@ window.INDUSTRY_DATA = {
      "zh": "Monday’s Android app deals and freebies: Balatro, SENTINEL 519, Branch Line, more"
     },
     {
-     "title": "Why you should avoid pressing your router's reset button instead of the power button",
-     "link": "https://www.engadget.com/2339646/why-avoid-pressing-router-reset-button/",
-     "pubDate": "Mon, 14 Dec 2026 19:30:00 +0000",
-     "summary": "Power cycling your router is a normal step, but make sure you use the right button for it.",
-     "source": "Engadget",
-     "zh": "Why you should avoid pressing your router's reset button instead of the power button"
-    },
-    {
      "title": "Honor Magic9 Lite is coming alongside the Lite+, new certifications reveal",
      "link": "https://www.gsmarena.com/honor_magic9_lite_is_coming_alongside_the_lite_new_certifications_reveal-news-75905.php",
      "pubDate": "Mon, 14 Dec 2026 20:12:02 +0100",
@@ -2250,12 +2250,36 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+     "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+     "pubDate": "Mon, 14 Dec 2026 23:30:00 GMT",
+     "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+     "source": "MarketWatch",
+     "zh": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?"
+    },
+    {
+     "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+     "link": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+     "pubDate": "Mon, 14 Dec 2026 23:29:10 GMT",
+     "summary": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
+     "source": "CNBC",
+     "zh": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company"
+    },
+    {
      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
      "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
      "pubDate": "Mon, 14 Dec 2026 23:28:34 GMT",
      "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
      "source": "CNBC",
      "zh": "Oracle beats on earnings and guidance as cloud revenue jumps 80%"
+    },
+    {
+     "title": "TransAlta coal-fired plant ordered by DoE to stay online but has not produced electricity in a year",
+     "link": "https://seekingalpha.com/news/4682390-transalta-coal-fired-plant-ordered-by-doe-to-stay-online-but-has-not-produced-electricity-in-a-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 18:28:30 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "TransAlta coal-fired plant ordered by DoE to stay online but has not produced electricity in a year"
     },
     {
      "title": "甲骨文2027财年第二季度总营收221亿美元，同比增长38%",
@@ -2426,14 +2450,6 @@ window.INDUSTRY_DATA = {
      "zh": "HEICO Q4 2026 Earnings Preview"
     },
     {
-     "title": "Worthington Enterprises Q2 2027 Earnings Preview",
-     "link": "https://seekingalpha.com/news/4682206-worthington-enterprises-q2-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 17:35:33 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Worthington Enterprises Q2 2027 Earnings Preview"
-    },
-    {
      "title": "Apple delays AI listening features for Apple Watch to &apos;address feedback&apos;",
      "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
      "pubDate": "Mon, 14 Dec 2026 22:27:41 GMT",
@@ -2472,22 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "12月15日(星期二)，今日报刊头条主要内容精华如下： 中国证券报 央行发布重要数据 中国人民 银行 12月14日发布的金融数据显示，11月末，社会融资规模存量470.67万亿元，同比增长7.0%；广义货币（M2）余额361.04万亿元，同比增长7.1%，均高于同期名义GDP增速，金融支持充分有力，为经济持续向好向优创造适宜的货币金融环境。 证监会最新发声 中国证监会12月14日消息，近日，证监会党委书记、主席吴清主持召开党委（扩大）会议，深入学习中央经济工作会议精神，落实国务院常务会议和全国金融系统工作会议要求，研究部署贯彻落实举措。 朱一明出手 超9000万增持兆易创新 12月14日晚， ",
      "source": "东方财富资讯",
      "zh": "12月15日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
-    },
-    {
-     "title": "东方财富财经早餐 12月15日周二",
-     "link": "https://finance.eastmoney.com/news/1345,202612143955027079.html",
-     "pubDate": "Tue, 15 Dec 2026 06:00:31 +0800",
-     "summary": "每日精选 二十国集团领导人第二十一次峰会： 当地时间12月14日上午，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。在峰会第一阶段会议围绕“增 长和 去监管”议题讨论时， 习 近平 发表题为《建设合作伙伴关系 促进世界经济增长》的重要讲话 。习近平指出，二十国集团发挥着世界经济稳定器、国际合作催化器的重要作用。当前，世界经济面临诸多挑战，二十国集团成员应该展现应有担当，为世界经济谋增长，为全球治理谋动力，为各国人民谋福祉。 证监会学习中央经济工作会议精神： 中国证监会党委书记、主席吴清主持召开党委（扩大）会议，深入学习中央经济工作会议精神，落实国务院常务会议和全国金融系统工作会议要",
-     "source": "东方财富资讯",
-     "zh": "东方财富财经早餐 12月15日周二"
-    },
-    {
-     "title": "Why this stock-market correction still hasn’t hit bottom",
-     "link": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
-     "pubDate": "Mon, 14 Dec 2026 21:59:00 GMT",
-     "summary": "A contrarian analysis of stock-market timers’ sentiment indicates things need to get worse before they’ll get better",
-     "source": "MarketWatch",
-     "zh": "Why this stock-market correction still hasn’t hit bottom"
     }
    ]
   },

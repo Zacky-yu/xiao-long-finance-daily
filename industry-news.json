@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/15 05:52:12",
+ "generated_at": "2026/12/15 06:12:13",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+     "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+     "pubDate": "Mon, 14 Dec 2026 21:49:44 GMT",
+     "summary": "",
+     "source": "Hugging Face",
+     "zh": "Programmatic Inference: Compiling Requests into Self-Verifying Programs"
+    },
     {
      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
@@ -239,14 +247,6 @@
      "summary": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from A",
      "source": "arXiv cs.AI",
      "zh": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem"
-    },
-    {
-     "title": "LLMs as Automated Trading Strategy Generators",
-     "link": "https://arxiv.org/abs/2612.17405",
-     "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic fr",
-     "source": "arXiv cs.AI",
-     "zh": "LLMs as Automated Trading Strategy Generators"
     }
    ]
   },
@@ -256,6 +256,14 @@
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "Inside Teradyne: Robots take over socket swaps in mobile chip testing",
+     "link": "https://www.digitimes.com/news/a20261214VL213/teradyne-testing-mobile-qualcomm-mediatek.html",
+     "pubDate": "Mon, 14 Dec 2026 21:41:00 GMT",
+     "summary": "Teradyne's system-level testers for mobile processors from Qualcomm and MediaTek are built to keep running. When a socket gets dirty, or a slot fails, the carrier is swapped out, or the slot is isolated, and testing carries on.",
+     "source": "DIGITIMES",
+     "zh": "Inside Teradyne: Robots take over socket swaps in mobile chip testing"
+    },
     {
      "title": "Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)",
      "link": "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale/",
@@ -287,14 +295,6 @@
      "summary": "Adrian Simionescu (Simi) is Chief Technology Officer at AMIQ EDA, where he helps guide the evolution of integrated development environments (IDEs) for hardware design and verification and platform-independent software tools for efficient code development and analysis. What brought you to AMIQ EDA? I",
      "source": "SemiWiki",
      "zh": "CTO Interview with Adrian Simionescu of AMIQ EDA"
-    },
-    {
-     "title": "GamerCard Compute device evolves with Raspberry Pi Compute Module Zero",
-     "link": "https://www.electronicsweekly.com/blogs/gadget-master/consumer-electronics/gamercard-compute-device-evolves-with-raspberry-pi-compute-module-zero-2026-12/",
-     "pubDate": "Mon, 14 Dec 2026 17:55:51 +0000",
-     "summary": "Back in July we wrote about the GamerCard system and it’s now evolved into the GamerCard Compute, which is described as “Grab & Go Raspberry Pi Gaming”. Before, the system […] The post GamerCard Compute device evolves with Raspberry Pi Compute Module Zero appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "GamerCard Compute device evolves with Raspberry Pi Compute Module Zero"
     },
     {
      "title": "Inside Teradyne: How nearly every data-center hard drive likely passes through its testers",
@@ -329,28 +329,12 @@
      "zh": "Ceva’s Wireless Lead Gains New Relevance in the AI Device Era"
     },
     {
-     "title": "Crescent Artemis is body-worn AI computing for the dismounted edge",
-     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/crescent-artemis-is-body-worn-ai-computing-for-the-dismounted-edge-2026-12/",
-     "pubDate": "Mon, 14 Dec 2026 15:08:48 +0000",
-     "summary": "Ultralife has launched Crescent Artemis, an Intel-based body-worn edge computer to runs AI applications without a network connection. The idea is to bring AI processing to operators in the field, […] The post Crescent Artemis is body-worn AI computing for the dismounted edge appeared first on Electr",
-     "source": "Electronics Weekly",
-     "zh": "Crescent Artemis is body-worn AI computing for the dismounted edge"
-    },
-    {
      "title": "Vision and Connectivity for Autonomous Agricultural Machinery",
      "link": "https://www.eetimes.com/vision-and-connectivity-for-autonomous-agricultural-machinery/",
      "pubDate": "Mon, 14 Dec 2026 15:00:00 +0000",
      "summary": "Autonomous farm machinery depends on cameras, but long cable runs, harsh field conditions and tight latency limits make reliable video transport difficult. This paper explains how Analog Devices’ GMSL technology meets those demands with a single-cable link for video, control and power. It covers ada",
      "source": "EE Times",
      "zh": "Vision and Connectivity for Autonomous Agricultural Machinery"
-    },
-    {
-     "title": "Supply Chain Disruptions",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/markets/supply-chain-disruptions-2026-12/",
-     "pubDate": "Mon, 14 Dec 2026 14:22:32 +0000",
-     "summary": "Global supply chain pressures have risen majorly in 2026 and as of October still surpassed levels seen during the height of pandemic-related disruptions in 2022. According to the Global Supply […] The post Supply Chain Disruptions appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Supply Chain Disruptions"
     },
     {
      "title": "WEBINAR: AI Alone Won’t Make Your First Chip Decisions",
@@ -377,22 +361,6 @@
      "zh": "Arm Challenges x86’s CPU Dominance in the Agentic AI Era"
     },
     {
-     "title": "TDK automotive SMD NTCs sense temperature up to +175 °C",
-     "link": "https://www.electronicsweekly.com/news/products/sensors-products/tdk-automotive-smd-ntcs-sense-temperature-up-to-175-c-2026-12/",
-     "pubDate": "Mon, 14 Dec 2026 11:28:17 +0000",
-     "summary": "TDK has introduced a portfolio of surface-mount NTC (Negative Temperature Coefficient) thermistors for precise temperature measurement in automotive applications. For example, traction inverters, on-board chargers, ECUs and DC-DC converters. With […] The post TDK automotive SMD NTCs sense temperatur",
-     "source": "Electronics Weekly",
-     "zh": "TDK automotive SMD NTCs sense temperature up to +175 °C"
-    },
-    {
-     "title": "Defence spending reshapes the commercial satcom market – Novaspace",
-     "link": "https://www.electronicsweekly.com/news/business/defence-spending-reshapes-the-commercial-satcom-market-novaspace-2026-12/",
-     "pubDate": "Mon, 14 Dec 2026 10:14:32 +0000",
-     "summary": "National defence demands are reshaping the commercial satcom market, finds Novaspace for its latest report on Military Satellite Communications. The French space consulting company, has released the latest edition of […] The post Defence spending reshapes the commercial satcom market – Novaspace app",
-     "source": "Electronics Weekly",
-     "zh": "Defence spending reshapes the commercial satcom market – Novaspace"
-    },
-    {
      "title": "Beyond hardware: AbonMax pivots to AI models, local computing, and software as drone margins tighten",
      "link": "https://www.digitimes.com/news/a20261214PD224/taiwan-hardware-software-competition-market.html",
      "pubDate": "Mon, 14 Dec 2026 09:29:00 GMT",
@@ -407,14 +375,6 @@
      "summary": "NAND flash prices could start falling in the first quarter of 2027 and conventional DRAM prices in the second, earlier than previously expected, as demand for PCs and smartphones weakens, South Korea's Kiwoom Securities said.",
      "source": "DIGITIMES",
      "zh": "NAND prices could fall in 1Q27, conventional DRAM in 2Q27"
-    },
-    {
-     "title": "US opens national security probe into imported batteries and energy storage",
-     "link": "https://www.digitimes.com/news/a20261214PD238/security-investigation-materials-equipment-2025.html",
-     "pubDate": "Mon, 14 Dec 2026 09:20:00 GMT",
-     "summary": "The Trump administration has opened a national security investigation into imported batteries, energy storage systems and related components, raising the prospect of new tariffs on Chinese and other Asian suppliers. The US Department of Commerce announced the action on December 11, having initiated ",
-     "source": "DIGITIMES",
-     "zh": "US opens national security probe into imported batteries and energy storage"
     },
     {
      "title": "Smartphone shipments to fall by 13.9% to 1072.4 million units in 2026, as ASP rises by a record 27.5% to $596",
@@ -465,14 +425,6 @@
      "zh": "Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms"
     },
     {
-     "title": "ChipStart UK looking for recruits",
-     "link": "https://www.electronicsweekly.com/news/business/chipstart-uk-looking-for-recruits-2026-12/",
-     "pubDate": "Mon, 14 Dec 2026 06:13:16 +0000",
-     "summary": "ChipStart UK, the UK’s silicon incubator, is now recruiting applicants for Cohort #5. ChipStart UK is a government-backed semiconductor incubator delivered by SiliconCatalyst.UK that helps early-stage UK chip startups commercialise […] The post ChipStart UK looking for recruits appeared first on Ele",
-     "source": "Electronics Weekly",
-     "zh": "ChipStart UK looking for recruits"
-    },
-    {
      "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
      "link": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/",
      "pubDate": "Mon, 14 Dec 2026 00:19:15 +0000",
@@ -495,6 +447,46 @@
      "summary": "Margot Blouin is Founder and CEO of Cadstrom, the continuous AI validation platform for PCB design. A computer hardware engineer by training, she spent nearly six years at Microsoft as the first program manager for Azure Quantum, where she launched its cloud quantum computing service, and before tha",
      "source": "SemiWiki",
      "zh": "CEO Interview with Margot Blouin of Cadstrom"
+    },
+    {
+     "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
+     "link": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders/",
+     "pubDate": "Fri, 11 Dec 2026 23:00:00 +0000",
+     "summary": "Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military business. The post Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders"
+    },
+    {
+     "title": "Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare",
+     "link": "https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare/",
+     "pubDate": "Fri, 11 Dec 2026 21:11:05 +0000",
+     "summary": "See how Macronix NVM tackles AI, automotive and healthcare storage with secure, high-performance flash, 3D NOR, and sNOVA manufacturing. The post Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare"
+    },
+    {
+     "title": "CUMI partners with Infineon to manufacture silicon carbide substrates in India",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-cumi-111226.shtml",
+     "pubDate": "Fri, 11 Dec 2026 09:25:33 GMT",
+     "summary": "Carborundum Universal Ltd (CUMI) of Chennai, India and Infineon Technologies AG of Munich, Germany have announced a strategic partnership to establish the largest silicon carbide (SiC) substrate wafer fabrication plant in India, supplying to compound semiconductor device manufacturers...",
+     "source": "Semiconductor Today",
+     "zh": "CUMI partners with Infineon to manufacture silicon carbide substrates in India"
+    },
+    {
+     "title": "Nexstrom expands into Taiwan, partnering with ITRI to deploy 2D semiconductor technology towards foundry adoption",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nexstrom-111226.shtml",
+     "pubDate": "Fri, 11 Dec 2026 08:55:36 GMT",
+     "summary": "Singapore-based Nexstrom Pte Ltd – which was founded in 2024 and, backed by Xora Innovation, Foothill Ventures, and SEEDS (an arm of SG Growth Capital), is developing the first 12-inch wafer-scale platform for producing single-crystal 2D semiconductor materials, targeting next-generation AI and high",
+     "source": "Semiconductor Today",
+     "zh": "Nexstrom expands into Taiwan, partnering with ITRI to deploy 2D semiconductor technology towards foundry adoption"
+    },
+    {
+     "title": "TechWorks becomes UK Semiconductor to Systems Industry Association",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/techworks-uksia-101226.shtml",
+     "pubDate": "Thu, 10 Dec 2026 11:42:41 GMT",
+     "summary": "Thirty years after its foundation as the National Microelectronics Institute (NMI), TechWorks is becoming the UK Semiconductor to Systems Industry Association (UKSIA), bringing the UK’s semiconductor and electronic systems communities together under one identity...",
+     "source": "Semiconductor Today",
+     "zh": "TechWorks becomes UK Semiconductor to Systems Industry Association"
     }
    ]
   },
@@ -593,6 +585,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Kia’s first hydrogen-powered EV spotted, and it’s a Carnival [Images]",
+     "link": "https://electrek.co/2026/12/14/kias-first-hydrogen-powered-ev-carnival-images/",
+     "pubDate": "Mon, 14 Dec 2026 22:08:07 +0000",
+     "summary": "Kia is preparing to launch its first hydrogen fuel-cell electric vehicle based on its Carnival minivan. Ahead of its debut, the Kia Carnival Hydrogen was spotted for the first time in public on a car carrier. more…",
+     "source": "Electrek",
+     "zh": "Kia’s first hydrogen-powered EV spotted, and it’s a Carnival [Images]"
+    },
+    {
      "title": "The next Lexus LFA may not be 100% electric after all",
      "link": "https://electrek.co/2026/12/14/next-lexus-lfa-not-100-electric-after-all/",
      "pubDate": "Mon, 14 Dec 2026 20:36:39 +0000",
@@ -639,14 +639,6 @@
      "summary": "Faraday Future is getting out of the car business. The company announced Sunday night that it’s putting its entire automotive business and related assets up for sale and exiting EV manufacturing, after 12 years and what it calls “nearly $4 billion” in investment. All that money got fewer than 20 FF ",
      "source": "Electrek",
      "zh": "Faraday Future calls it quits on EVs after $4 billion, tries to sell car business"
-    },
-    {
-     "title": "BMW’s smallest electric SUV looks like it’s getting rid of this one controversial feature",
-     "link": "https://electrek.co/2026/12/14/bmws-smallest-ev-suv-getting-rid-of-feature/",
-     "pubDate": "Mon, 14 Dec 2026 17:43:43 +0000",
-     "summary": "The second-generation BMW iX1 is a smaller, more affordable sibling to the new iX3, but it appears to be ditching this one controversial design feature. more…",
-     "source": "Electrek",
-     "zh": "BMW’s smallest electric SUV looks like it’s getting rid of this one controversial feature"
     },
     {
      "title": "Vay is bringing its remotely driven cars to robotaxi country",
@@ -793,6 +785,14 @@
    "total": 9,
    "items": [
     {
+     "title": "5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger",
+     "link": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-Holiday-Trading-Thins-and-Gulf-Risks-Linger.html",
+     "pubDate": "Mon, 14 Dec 2026 16:00:00 -0600",
+     "summary": "The energy sector's main exchange-traded fund fell 4.8% on Friday, as Brent settled at $84.77 a barrel, its lowest close since August. Traders were betting that Benjamin Netanyahu's ouster as Israel's prime minister and a House vote to limit U.S. military action against Iran would drain the war prem",
+     "source": "OilPrice",
+     "zh": "5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger"
+    },
+    {
      "title": "California homes and businesses face tax hike for solar and batteries",
      "link": "https://www.canarymedia.com/articles/solar/california-tax-hike-for-solar-batteries",
      "pubDate": "Mon, 14 Dec 2026 16:30:00 -0500",
@@ -841,14 +841,6 @@
      "zh": "Has the U.S. Really Stopped Iranian Oil, Or Is It Just Repeating 2018?"
     },
     {
-     "title": "India’s Midwest Energy to Boost Domestic Rare Earth Output",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Midwest-Energy-to-Boost-Domestic-Rare-Earth-Output.html",
-     "pubDate": "Mon, 14 Dec 2026 11:30:00 -0600",
-     "summary": "Indian clean technology company Midwest Energy has just opened India’s first manufacturing site for sintered neodymium-iron-boron magnets, and plans to boost rare earth magnet capacity by 2029. Midwest Energy opened on Monday a manufacturing plant in Hyderabad, India’s first commercial rare earth fa",
-     "source": "OilPrice",
-     "zh": "India’s Midwest Energy to Boost Domestic Rare Earth Output"
-    },
-    {
      "title": "Japan tests faster way to mount flexible solar on weak factory roofs",
      "link": "https://www.pv-magazine.com/2026/12/14/http-japan-tests-faster-way-to-mount-flexible-solar-on-weak-roofs/",
      "pubDate": "Mon, 14 Dec 2026 16:00:00 +0000",
@@ -876,7 +868,7 @@
      "title": "Power groups call on DOE to avoid ‘blanket restrictions’ on foreign grid parts",
      "link": "https://www.utilitydive.com/news/power-groups-call-on-doe-to-avoid-blanket-restrictions-on-foreign-parts/877209/",
      "pubDate": "Mon, 14 Dec 2026 09:31:22 -0500",
-     "summary": "A diverse coalition, including renewable energy and oil and gas trade associations, say the federal government must include &ldquo;sufficient transition periods&rdquo; in any new restrictions.",
+     "summary": "A diverse coalition, including renewable energy and oil and gas trade associations, says the federal government must include &ldquo;sufficient transition periods&rdquo; in any new restrictions.",
      "source": "Utility Dive",
      "zh": "Power groups call on DOE to avoid ‘blanket restrictions’ on foreign grid parts"
     },
@@ -921,12 +913,12 @@
      "zh": "China Huaneng completes ‘typhoon-resistant’ offshore wind-solar demonstration project"
     },
     {
-     "title": "Southeast utilities stymie regional transmission planning to boost profits: Complaint",
+     "title": "Southeast utilities stymie regional transmission planning to boost profits, complaint alleges",
      "link": "https://www.utilitydive.com/news/southern-duke-southeast-regional-transmission-planning-ferc/877181/",
      "pubDate": "Mon, 14 Dec 2026 08:28:42 -0500",
-     "summary": "The Southeastern Regional Transmission Planning process is designed to support utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
+     "summary": "The Southeastern Regional Transmission Planning process favors utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
      "source": "Utility Dive",
-     "zh": "Southeast utilities stymie regional transmission planning to boost profits: Complaint"
+     "zh": "Southeast utilities stymie regional transmission planning to boost profits, complaint alleges"
     },
     {
      "title": "Fire hits Deye inverter factory in China",
@@ -1489,6 +1481,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+     "pubDate": "Mon, 14 Dec 2026 16:56:54 -0500",
+     "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+     "source": "BleepingComputer",
+     "zh": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites"
+    },
+    {
      "title": "Official Windows Mailbird installer compromised to push malware",
      "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
      "pubDate": "Mon, 14 Dec 2026 15:59:49 -0500",
@@ -1607,14 +1607,6 @@
      "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, ",
      "source": "The Hacker News",
      "zh": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS"
-    },
-    {
-     "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-     "pubDate": "Mon, 14 Dec 2026 07:53:26 -0500",
-     "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
-     "source": "BleepingComputer",
-     "zh": "Microsoft: Windows Server 2016 reaches end of support next month"
     },
     {
      "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
@@ -1740,7 +1732,7 @@
      "title": "Unauthorized access to the information system of France's Ministry of Finance",
      "link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
      "pubDate": "Mon, 14 Dec 2026 21:12:33 +0000",
-     "summary": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 9 # Comments: 0",
      "source": "Hacker News",
      "zh": "Unauthorized access to the information system of France's Ministry of Finance"
     },
@@ -1753,18 +1745,10 @@
      "zh": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man"
     },
     {
-     "title": "PqSniff – find TLS and SSH connections on your network that are post-quantum",
-     "link": "https://github.com/xydac/pqsniff",
-     "pubDate": "Mon, 14 Dec 2026 20:59:53 +0000",
-     "summary": "Article URL: https://github.com/xydac/pqsniff Comments URL: https://news.ycombinator.com/item?id=50897024 Points: 4 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "PqSniff – find TLS and SSH connections on your network that are post-quantum"
-    },
-    {
      "title": "MacBook can feel what you type: read keystrokes from the built-in motion sensor",
      "link": "https://github.com/ds-kimi/keytremor",
      "pubDate": "Mon, 14 Dec 2026 20:43:21 +0000",
-     "summary": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 36 # Comments: 11",
+     "summary": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 56 # Comments: 15",
      "source": "Hacker News",
      "zh": "MacBook can feel what you type: read keystrokes from the built-in motion sensor"
     },
@@ -1772,7 +1756,7 @@
      "title": "Show HN: SVG that boots Linux",
      "link": "https://svglinux.pages.dev",
      "pubDate": "Mon, 14 Dec 2026 20:42:31 +0000",
-     "summary": "Article URL: https://svglinux.pages.dev Comments URL: https://news.ycombinator.com/item?id=50896787 Points: 11 # Comments: 6",
+     "summary": "Article URL: https://svglinux.pages.dev Comments URL: https://news.ycombinator.com/item?id=50896787 Points: 15 # Comments: 7",
      "source": "Hacker News",
      "zh": "Show HN: SVG that boots Linux"
     },
@@ -1796,7 +1780,7 @@
      "title": "Ant Colony Simulation",
      "link": "https://antcolonysimulation.com/",
      "pubDate": "Mon, 14 Dec 2026 20:04:48 +0000",
-     "summary": "Article URL: https://antcolonysimulation.com/ Comments URL: https://news.ycombinator.com/item?id=50896194 Points: 41 # Comments: 7",
+     "summary": "Article URL: https://antcolonysimulation.com/ Comments URL: https://news.ycombinator.com/item?id=50896194 Points: 48 # Comments: 11",
      "source": "Hacker News",
      "zh": "Ant Colony Simulation"
     },
@@ -1815,6 +1799,14 @@
      "summary": "Bloomberg : An interview with Sam Altman, who likens controlling a Mac by voice at human speed through Skydive to the shift from mouse and keyboard to multitouch &nbsp; &mdash;&nbsp; OpenAI is rolling out a new ChatGPT feature that lets users control their computers by voice at speeds meant to match",
      "source": "Techmeme",
      "zh": "An interview with Sam Altman, who likens controlling a Mac by voice at human speed through Skydive to the shift from mouse and keyboard to multitouch (Bloomberg)"
+    },
+    {
+     "title": "Technical Review at Oxide",
+     "link": "https://rfd.shared.oxide.computer/rfd/0801",
+     "pubDate": "Mon, 14 Dec 2026 19:25:33 +0000",
+     "summary": "Article URL: https://rfd.shared.oxide.computer/rfd/0801 Comments URL: https://news.ycombinator.com/item?id=50895419 Points: 11 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Technical Review at Oxide"
     },
     {
      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
@@ -1836,7 +1828,7 @@
      "title": "I got hacked and now treat local security with more care",
      "link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
      "pubDate": "Mon, 14 Dec 2026 19:14:50 +0000",
-     "summary": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 51 # Comments: 17",
+     "summary": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 61 # Comments: 22",
      "source": "Hacker News",
      "zh": "I got hacked and now treat local security with more care"
     },
@@ -1952,6 +1944,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Lumines Arise has absolutely entranced me on Quest, and it’s just the beginning for Camouflaj",
+     "link": "https://9to5google.com/2026/12/14/lumines-arise-has-absolutely-entranced-me-on-quest-and-its-just-the-beginning-for-camouflaj/",
+     "pubDate": "Mon, 14 Dec 2026 22:00:09 +0000",
+     "summary": "The Batman Arkham Shadow and Iron Man VR developer is back, and I got a chance to sit down with Ryan Payton, Founder & Studio Director of Camouflaj, to find out more about the company’s newfound freedom from Meta. more…",
+     "source": "9to5Google",
+     "zh": "Lumines Arise has absolutely entranced me on Quest, and it’s just the beginning for Camouflaj"
+    },
     {
      "title": "Google Calendar now lets you temporarily switch time zones",
      "link": "https://www.androidauthority.com/google-calendar-temporary-time-zone-switching-3746329/",
@@ -2169,14 +2169,6 @@
      "zh": "‘Gemini agent’ in the Gemini app is a new continuous chat that proactively messages you"
     },
     {
-     "title": "Deals: Galaxy Watch 9/Ultra 2 up to $192 off, aluminum Kindle, AirFly Drive Android Auto $32, Nothing Headphone (a), more",
-     "link": "https://9to5google.com/2026/12/14/deals-galaxy-watch-9-ultra-2-kindle-airfly-drive/",
-     "pubDate": "Mon, 14 Dec 2026 16:48:41 +0000",
-     "summary": "Today’s 9to5Toys Lunch Break is headlined by the latest Galaxy Watch releases – Galaxy Watch 9 and Galaxy Watch Ultra 2 have hit Amazon all-time lows, but you can score them for even less down below with the Ultra 2 at up to $192 off and Watch 9 up to $125 off . Those offers join the all-new Amazon ",
-     "source": "9to5Google",
-     "zh": "Deals: Galaxy Watch 9/Ultra 2 up to $192 off, aluminum Kindle, AirFly Drive Android Auto $32, Nothing Headphone (a), more"
-    },
-    {
      "title": "Samsung reportedly moves HBM4E mass production up to March",
      "link": "https://www.gsmarena.com/samsung_reportedly_moves_hbm4e_mass_production_up_to_march-news-75906.php",
      "pubDate": "Mon, 14 Dec 2026 17:31:02 +0100",
@@ -2201,12 +2193,100 @@
    "total": 13,
    "items": [
     {
+     "title": "Oruka Therapeutics announces proposed $500M stock offering",
+     "link": "https://seekingalpha.com/news/4682378-oruka-therapeutics-announces-proposed-500m-stock-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 17:00:10 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Oruka Therapeutics announces proposed $500M stock offering"
+    },
+    {
+     "title": "Carl Icahn sells $194M in stocks over the last 5 weeks",
+     "link": "https://seekingalpha.com/news/4682370-carl-icahn-sells-194m-in-stocks-over-last-5-weeks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 16:59:12 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Carl Icahn sells $194M in stocks over the last 5 weeks"
+    },
+    {
+     "title": "Why this stock-market correction still hasn’t hit bottom",
+     "link": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
+     "pubDate": "Mon, 14 Dec 2026 21:59:00 GMT",
+     "summary": "A contrarian analysis of stock-market timers’ sentiment indicates things need to get worse before they’ll get better",
+     "source": "MarketWatch",
+     "zh": "Why this stock-market correction still hasn’t hit bottom"
+    },
+    {
      "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
      "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-     "pubDate": "Mon, 14 Dec 2026 21:48:11 GMT",
+     "pubDate": "Mon, 14 Dec 2026 21:56:04 GMT",
      "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
      "source": "CNBC",
      "zh": "Oracle stock pops on earnings beat and 80% jump in cloud revenue"
+    },
+    {
+     "title": "Seacor Marine to be bought by Britoil in take-private deal for $9.50/share",
+     "link": "https://seekingalpha.com/news/4682375-seacor-marine-to-be-bought-by-britoil-in-take-private-deal-for-950share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 16:54:35 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Seacor Marine to be bought by Britoil in take-private deal for $9.50/share"
+    },
+    {
+     "title": "President Trump drops Jamie Dimon from lawsuit against JPMorgan - report",
+     "link": "https://seekingalpha.com/news/4682373-president-trump-drops-jamie-dimon-from-lawsuit-against-jpmorgan---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 16:54:10 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "President Trump drops Jamie Dimon from lawsuit against JPMorgan - report"
+    },
+    {
+     "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+     "link": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+     "pubDate": "Mon, 14 Dec 2026 21:52:00 GMT",
+     "summary": "The latest bout of weakness in the U.S. stock market Monday pushed major indexes like the S&P 500 and the Nasdaq Composite past a critical, make-or-break threshold.",
+     "source": "MarketWatch",
+     "zh": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead"
+    },
+    {
+     "title": "Mettler-Toledo CEO Patrick Kaltenbach steps down, Roland Rott to succeed",
+     "link": "https://seekingalpha.com/news/4682372-mettler-toledo-ceo-patrick-kaltenbach-steps-down-roland-rott-to-succeed?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 16:51:55 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Mettler-Toledo CEO Patrick Kaltenbach steps down, Roland Rott to succeed"
+    },
+    {
+     "title": "Friedman Industries announces a new buyback of up to 1.08M shares",
+     "link": "https://seekingalpha.com/news/4682376-friedman-industries-announces-a-new-buyback-of-up-to-108m-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 16:51:40 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Friedman Industries announces a new buyback of up to 1.08M shares"
+    },
+    {
+     "title": "黄仁勋G20晚宴行程一波三折：从未列入宾客名单、据悉受邀但不出席，到最新消息称将赴宴",
+     "link": "https://wallstreetcn.com/articles/3788078",
+     "pubDate": "Tue, 15 Dec 2026 05:50:28 +0800",
+     "summary": "短短数小时内，围绕英伟达CEO黄仁勋是否出席特朗普G20峰会晚宴的消息接连出现反转。 美东时间12月14日周一，彭博援引知情人士报道称， 英伟达首席执行官黄仁勋预计将在佛罗里达州南部举行的二十国集团（G20）峰会期间，出席美国总统特朗普与其他G20领导人共同参加的晚宴。 当天早些时候，福克斯新闻披露了由白宫官员提供的晚宴初步宾客名单。 名单汇集了美国科技界多位重量级人物，包括特斯拉CEO马斯克、OpenAI CEO奥特曼、Anthropic CEO阿莫迪、谷歌CEO皮查伊以及苹果执行董事长库克。 然而，作为全球AI芯片领域的领军企业，英伟达及其CEO黄仁勋均未出现在这份初步名单上。 随后，美国",
+     "source": "华尔街见闻",
+     "zh": "黄仁勋G20晚宴行程一波三折：从未列入宾客名单、据悉受邀但不出席，到最新消息称将赴宴"
+    },
+    {
+     "title": "耶路撒冷一栋高层建筑发生火灾 恐有数百人被困 以色列中部已调派更多消防队增援",
+     "link": "https://finance.eastmoney.com/news/1351,202612153955073458.html",
+     "pubDate": "Tue, 15 Dec 2026 05:48:49 +0800",
+     "summary": "耶路撒冷一栋高层建筑发生火灾，恐有数百人被困，以色列中部已调派更多消防队增援。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "耶路撒冷一栋高层建筑发生火灾 恐有数百人被困 以色列中部已调派更多消防队增援"
+    },
+    {
+     "title": "美股ETF追踪 | 金银跳水稀土股重挫 做空杠杆ETF霸榜",
+     "link": "https://finance.eastmoney.com/news/1351,202612153955073321.html",
+     "pubDate": "Tue, 15 Dec 2026 05:46:50 +0800",
+     "summary": "周一美股三大指数集体下跌，道琼斯指数跌1.01%， 纳斯达克 综合 指数跌1.18%，标普500指数跌1.15%。大型科技股涨跌互现， 特斯拉 涨3.84%、 亚马逊 涨0.35%， 英伟达 跌3.07%、Meta跌4.03%、 微软 跌2.66%、 苹果 跌1.77%、谷歌跌0.84%。 美股ETF升幅榜Top5 1. Tradr 2X Long XNDU Daily ETF (XNDX.US) 升14.45%，成交额406.90万美元。 2. 二倍做空AAOI ETF-Tradr (AAOZ.US) 升11.88%，成交额655.82万美元。 3. 二倍做多PURR ETF-Defianc",
+     "source": "东方财富股票",
+     "zh": "美股ETF追踪 | 金银跳水稀土股重挫 做空杠杆ETF霸榜"
     },
     {
      "title": "Judge dismisses criminal leak case against James Comey",
@@ -2217,20 +2297,36 @@
      "zh": "Judge dismisses criminal leak case against James Comey"
     },
     {
-     "title": "Hawkishness has peaked for the Fed, says Morgan Stanley’s Mike Wilson",
-     "link": "https://seekingalpha.com/news/4682374-hawkishness-has-peaked-for-the-fed-says-morgan-stanley-s-mike-wilson?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 16:42:05 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Hawkishness has peaked for the Fed, says Morgan Stanley’s Mike Wilson"
+     "title": "SK海力士将日本圆晶工厂选址范围缩小至日本东北部宫城县",
+     "link": "https://stock.eastmoney.com/news/1611,202612153955073520.html",
+     "pubDate": "Tue, 15 Dec 2026 05:45:33 +0800",
+     "summary": "SK海力士 将日本圆晶工厂选址范围缩小至日本东北部宫城县，投资预计将在数千亿日元范围内，开工日期尚未确定。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "SK海力士将日本圆晶工厂选址范围缩小至日本东北部宫城县"
     },
     {
-     "title": "人工智能融资成本飙升 Anthropic罕见出手为数据中心出租方分担利息",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955069540.html",
-     "pubDate": "Tue, 15 Dec 2026 05:41:12 +0800",
-     "summary": "Anthropic PBC已同意承担 TeraWulf Inc .一笔52.5亿美元融资的部分利息支出，这笔资金将用于建设一座由 Anthropic 向TeraWulf 租赁 的 数据中心 。这是首个已知的 人工智能 (AI)算力客户出面为 数据中心 出租方分担借贷成本的案例。知情人士透露，TeraWulf已告知投资者，公司在此次垃圾债发行中所承担的收益率将不超过约8.6%，超出这一水平的部分将由 Anthropic 承担。 （文章来源：财联社）",
+     "title": "【图解财报】甲骨文中报盈利97.18亿美元，同比增加7.24%",
+     "link": "https://stock.eastmoney.com/news/11837,202612153955070541.html",
+     "pubDate": "Tue, 15 Dec 2026 05:44:01 +0800",
+     "summary": "甲骨文 12月14日发布 中期 业绩，截至2026年11月30日的 6 个月内，该公司营业收入414.34亿美元，同比 增长33.73%； 公司权益持有人应占溢利（归母净利润）97.18亿美元， 同比增长7.24% 。 甲骨文 中期 分红方案为 不分配不转增， 上年同期为 10 派5美元 。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的",
      "source": "东方财富股票",
-     "zh": "人工智能融资成本飙升 Anthropic罕见出手为数据中心出租方分担利息"
+     "zh": "【图解财报】甲骨文中报盈利97.18亿美元，同比增加7.24%"
+    },
+    {
+     "title": "图解财报：甲骨文中报盈利97.18亿美元，同比增加7.24%",
+     "link": "https://stock.eastmoney.com/news/11836,202612153955070398.html",
+     "pubDate": "Tue, 15 Dec 2026 05:43:49 +0800",
+     "summary": "甲骨文 12月14日发布 中期 业绩，截至2026年11月30日的 6 个月内，该公司营业收入414.34亿美元，同比 增长33.73%； 公司权益持有人应占溢利（归母净利润）97.18亿美元， 同比增长7.24% 。 甲骨文 中期 分红方案为 不分配不转增， 上年同期为 10 派5美元 。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的",
+     "source": "东方财富股票",
+     "zh": "图解财报：甲骨文中报盈利97.18亿美元，同比增加7.24%"
+    },
+    {
+     "title": "澳大利亚3年期国债收益率跌至3月以来最低水平",
+     "link": "https://finance.eastmoney.com/news/1351,202612153955072936.html",
+     "pubDate": "Tue, 15 Dec 2026 05:43:16 +0800",
+     "summary": "澳大利亚3年期国债收益率跌至3月以来最低水平。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "澳大利亚3年期国债收益率跌至3月以来最低水平"
     },
     {
      "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
@@ -2239,78 +2335,6 @@
      "summary": "Fresh production delays are in stock for Boeing, this time impacting a new model of one of its most storied, and massive, airplanes.",
      "source": "MarketWatch",
      "zh": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp"
-    },
-    {
-     "title": "三大股指期货拉升 印度计划在未来五年内向美国采购价值5000亿美元的产品",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955068266.html",
-     "pubDate": "Tue, 15 Dec 2026 05:36:41 +0800",
-     "summary": "三大股指 期货 拉升，印度政府：印度计划在未来五年内向美国采购价值5000亿美元的产品。印度打算采购美国产品，包括能源、飞机和飞机发动机、GPU及其他 数据中心 相关产品。 （文章来源： 东方财富 (国际)快讯）",
-     "source": "东方财富股票",
-     "zh": "三大股指期货拉升 印度计划在未来五年内向美国采购价值5000亿美元的产品"
-    },
-    {
-     "title": "AT&T Inc. 4.750% PFD SER C declares $0.2969 dividend",
-     "link": "https://seekingalpha.com/news/4682371-at-and-t-inc-4_750-percent-pfd-ser-c-declares-0_2969-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 16:36:20 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "AT&T Inc. 4.750% PFD SER C declares $0.2969 dividend"
-    },
-    {
-     "title": "MillerKnoll drops 10%, adding to recent slide",
-     "link": "https://seekingalpha.com/news/4682324-millerknoll-drops-10-adding-to-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 16:35:33 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "MillerKnoll drops 10%, adding to recent slide"
-    },
-    {
-     "title": "Energy Services of America GAAP EPS of $0.10 misses by $0.08, revenue of $124.1M misses by $12.63M",
-     "link": "https://seekingalpha.com/news/4682369-energy-services-of-america-gaap-eps-of-0_10-misses-by-0_08-revenue-of-124_1m-misses-by-12_63m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 16:35:08 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Energy Services of America GAAP EPS of $0.10 misses by $0.08, revenue of $124.1M misses by $12.63M"
-    },
-    {
-     "title": "AT&T Inc. 5 DEP RP PFD A declares $0.3125 dividend",
-     "link": "https://seekingalpha.com/news/4682368-at-and-t-inc-5-dep-rp-pfd-a-declares-0_3125-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 16:34:34 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "AT&T Inc. 5 DEP RP PFD A declares $0.3125 dividend"
-    },
-    {
-     "title": "AT&T declares $0.2775 dividend",
-     "link": "https://seekingalpha.com/news/4682367-at-and-t-declares-0_2775-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 16:33:09 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "AT&T declares $0.2775 dividend"
-    },
-    {
-     "title": "印度政府称 印度计划在未来五年内向美国采购价值5000亿美元的产品",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955065998.html",
-     "pubDate": "Tue, 15 Dec 2026 05:33:05 +0800",
-     "summary": "印度政府称，印度计划在未来五年内向美国采购价值5000亿美元的产品。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "印度政府称 印度计划在未来五年内向美国采购价值5000亿美元的产品"
-    },
-    {
-     "title": "印度政府：与美国的协议将在最终文本签署并完成国内法律程序后生效",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955068660.html",
-     "pubDate": "Tue, 15 Dec 2026 05:32:42 +0800",
-     "summary": "印度政府：与美国的协议将在最终文本签署并完成国内法律程序后生效。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "印度政府：与美国的协议将在最终文本签署并完成国内法律程序后生效"
-    },
-    {
-     "title": "印度政府：印度拟采购美国产品，包括能源、飞机及飞机发动机、GPU及其他数据中心产品",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955068762.html",
-     "pubDate": "Tue, 15 Dec 2026 05:32:05 +0800",
-     "summary": "印度政府：印度拟采购美国产品，包括能源、飞机及飞机发动机、GPU及其他 数据中心 产品。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "印度政府：印度拟采购美国产品，包括能源、飞机及飞机发动机、GPU及其他数据中心产品"
     },
     {
      "title": "Oracle’s shares jump after earnings beat and new cloud deals",
@@ -2345,12 +2369,12 @@
      "zh": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs"
     },
     {
-     "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
-     "link": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
-     "pubDate": "Mon, 14 Dec 2026 21:13:00 GMT",
-     "summary": "Shares of Bristol-Myers Squibb closed 8.4% lower on Monday.",
-     "source": "MarketWatch",
-     "zh": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks"
+     "title": "全球市场：美股三大指数均跌超1% 费城半导体指数跌逾3% 国际金银价格下挫",
+     "link": "https://stock.eastmoney.com/news/11784,202612153955060712.html",
+     "pubDate": "Tue, 15 Dec 2026 05:16:01 +0800",
+     "summary": "美股市场： 美股三大指数12月14日收盘全线下跌。截至收盘，道琼斯工业平均指数比前一交易日下跌494.33点，收于48499.55点，跌幅为1.01%； 标准普尔 500种股票指数下跌81.59点，收于6984.58点，跌幅为1.15%； 纳斯达克 综合 指数下跌279.21点，收于23308.75点，跌幅为1.18%。 大型科技股多数下跌，Meta跌4.03%， 英伟达 跌3.07%， 微软 跌2.66%， 苹果 跌1.77%，谷歌跌0.84%； 特斯拉 涨3.84%， SpaceX 涨1.51%， 亚马逊 涨0.35%；其中， 英伟达 创出年内收盘新低。 半导体 板块整体回落，费城 半导体",
+     "source": "东方财富资讯",
+     "zh": "全球市场：美股三大指数均跌超1% 费城半导体指数跌逾3% 国际金银价格下挫"
     },
     {
      "title": "谷歌推出Gemini AI智能体，正面迎战Meta与OpenAI",
@@ -2375,22 +2399,6 @@
      "summary": "特朗普媒体与科技集团（Trump Media & Technology Group，简称TMTG）股东正式批准与私营核聚变能源公司TAE Technologies的全股票合并交易。 12月14日，据路透社报道，特朗普媒体与科技集团在周一举行的特别股东大会上，超过98.8%的投票股东赞成该合并案，预计将于本周末正式完成交割。 华尔街见闻此前提及 ，这笔交易最初估值达60亿美元，若获批通过，特朗普将通过其信托基金获得这家核能公司22%的股权。 受合并消息与公司基本面拖累，TMTG股价周一下午报3.07美元，日内下挫3.46%，较去年12月首次宣布该交易时下跌约70%。 据路透社估算，以周五3.18",
      "source": "华尔街见闻",
      "zh": "99%股东赞成合并，币圈折戟后的特朗普传媒正式牵手核聚变公司"
-    },
-    {
-     "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-     "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-     "pubDate": "Mon, 14 Dec 2026 21:01:00 GMT",
-     "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-     "source": "MarketWatch",
-     "zh": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?"
-    },
-    {
-     "title": "美股三大指数高开低走均收跌超1% 英伟达跌超3%创年内新低",
-     "link": "https://finance.eastmoney.com/news/1345,202612143954994250.html",
-     "pubDate": "Tue, 15 Dec 2026 05:00:09 +0800",
-     "summary": "美东时间周一，美股三大指数高开低走，截至收盘，道指跌1.01%，标普500指数跌1.16%，纳指跌1.18%。 费城半导体指数跌超3%，大型科技股多数下跌，Meta跌超4%，英伟达跌逾3%，微软跌超2%，苹果跌超1%，谷歌小幅下跌；特斯拉涨超3%，SpaceX涨超1%，亚马逊小幅上涨。 其中， 英伟达 创年内收盘新低。 Anthropic 涨超1%，盘中再创新高。 法拉第未来 涨超20%，公司计划整体出售整车业务和相关资产。 纳斯达克 中国金龙指数收跌0.08%，JDZG跌13.55%， 爱奇艺 跌12%，亿航跌7.56%，DCX跌6.34%， 天演药业 跌5.84%。 商品市场方面，国际金银",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数高开低走均收跌超1% 英伟达跌超3%创年内新低"
     },
     {
      "title": "Trump says US and Turkey agree a deal on F-35 jets",
@@ -2423,22 +2431,6 @@
      "summary": "当地时间14日，伊朗最高国家安全委员会秘书雷扎伊表示，在今年8月美国退出《伊斯兰堡谅解备忘录》时，伊朗针对多个领域进行了全面评估，伊朗得出的结论是，必须彻底放弃对谈判的任何乐观幻想。 针对未来伊美局势， 雷扎伊表示，如果美国挑起下一场战争，伊朗将跨越地理边界进行反击 。他表示，伊朗已为战争做好了充分准备，若敌人胆敢采取任何行动，伊朗将给予毁灭性回击。 针对谈判，雷扎伊强调，只有在获得明确保证，即未来不会再出现违背承诺的情况，也不会爆发新的战争之后，伊朗才会考虑进行谈判。 如果美国希望绕过调解方与伊朗沟通，就必须以书面形式明确清晰地接受伊朗提出的“七项条件” 。 他还表示，所谓“非战非和”的说法",
      "source": "东方财富资讯",
      "zh": "伊朗高级官员：若美望与伊直接沟通 必须以书面形式接受“七项条件”"
-    },
-    {
-     "title": "谷歌出手争夺AI智能体市场 能帮用户打电话、比价格、下订单",
-     "link": "https://stock.eastmoney.com/news/11228,202612153955057232.html",
-     "pubDate": "Tue, 15 Dec 2026 03:46:54 +0800",
-     "summary": "周一（12月14日），谷歌宣布推出面向个人用户的新版Gemini智能体，能够帮助用户处理打电话询价、预约服务、购买商品等日常事务，进一步加大与Meta和OpenAI在智能体领域的竞争力度。 根据谷歌发布的新闻稿，新版Gemini智能体将从即日起陆续向美国、加拿大、澳大利亚和韩国的符合条件用户免费开放，支持安卓、iOS、网页版以及Windows和macOS平台，并计划于明年初扩展至更多国家。 谷歌表示，这是公司朝着将Gemini打造为通用AI助手的愿景迈出的重要一步。 从回答问题到代替用户办事 此前，Gemini已在全球190多个国家免费提供日常任务处理功能。此次更新的一大变化在于，用户可以在同",
-     "source": "东方财富资讯",
-     "zh": "谷歌出手争夺AI智能体市场 能帮用户打电话、比价格、下订单"
-    },
-    {
-     "title": "Apple delays AI listening features for Apple Watch to &apos;address feedback&apos;",
-     "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-     "pubDate": "Mon, 14 Dec 2026 19:46:06 GMT",
-     "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
-     "source": "CNBC",
-     "zh": "Apple delays AI listening features for Apple Watch to &apos;address feedback&apos;"
     }
    ]
   },

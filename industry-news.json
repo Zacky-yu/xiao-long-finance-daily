@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/14 13:11:59",
+ "generated_at": "2026/12/14 13:31:59",
  "recent_days": 7,
  "industries": [
   {
@@ -385,14 +385,6 @@
      "zh": "CEO Interview with Patrik Millsjö of InfiniNode Technologies"
     },
     {
-     "title": "Is the US Running Out of People to Build Datacenters?",
-     "link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
-     "pubDate": "Sat, 12 Dec 2026 08:22:29 GMT",
-     "summary": "The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State",
-     "source": "SemiAnalysis",
-     "zh": "Is the US Running Out of People to Build Datacenters?"
-    },
-    {
      "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
      "link": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders/",
      "pubDate": "Fri, 11 Dec 2026 23:00:00 +0000",
@@ -495,6 +487,14 @@
      "summary": "Singapore-based Nexstrom Pte Ltd – which was founded in 2024 and, backed by Xora Innovation, Foothill Ventures, and SEEDS (an arm of SG Growth Capital), is developing the first 12-inch wafer-scale platform for producing single-crystal 2D semiconductor materials, targeting next-generation AI and high",
      "source": "Semiconductor Today",
      "zh": "Nexstrom expands into Taiwan, partnering with ITRI to deploy 2D semiconductor technology towards foundry adoption"
+    },
+    {
+     "title": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?",
+     "link": "https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/",
+     "pubDate": "Fri, 11 Dec 2026 08:41:41 +0000",
+     "summary": "Why demand sensing is a resilience function, not just a sales function—and how to build supply networks that can withstand the next cycle. The post Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book? appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?"
     }
    ]
   },
@@ -641,6 +641,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Buick to take Electra E7 global as China deliveries exceed 40,000",
+     "link": "https://cnevpost.com/2026/12/14/buick-to-take-electra-e7-global/",
+     "pubDate": "Mon, 14 Dec 2026 05:20:08 +0000",
+     "summary": "The SUV has exceeded 40,000 deliveries since its China launch in April and received a refreshed version in September. Read the full article on CnEVPost : Buick to take Electra E7 global as China deliveries exceed 40,000",
+     "source": "CnEVPost",
+     "zh": "Buick to take Electra E7 global as China deliveries exceed 40,000"
+    },
+    {
      "title": "Nio releases official images of all-new ET5 Touring, revealing more exterior and towing details",
      "link": "https://cnevpost.com/2026/12/14/nio-releases-official-images-all-new-et5-touring/",
      "pubDate": "Mon, 14 Dec 2026 04:24:41 +0000",
@@ -751,14 +759,6 @@
      "summary": "The collector's edition is priced at 181,800 yuan ($27,100) including the battery, a 51.8% premium over the base Firefly model. Read the full article on CnEVPost : Nio Firefly launches Glow Rod collector's edition limited to 3 units, sells out instantly",
      "source": "CnEVPost",
      "zh": "Nio Firefly launches Glow Rod collector's edition limited to 3 units, sells out instantly"
-    },
-    {
-     "title": "China summons GM and other US automakers, criticizing firms that benefit from ties yet make harmful remarks",
-     "link": "https://cnevpost.com/2026/12/12/china-summons-gm-other-us-automakers/",
-     "pubDate": "Sat, 12 Dec 2026 11:13:21 +0000",
-     "summary": "The move is intended to gain insight into a US bill and to remind US automakers not to undermine the stability of US-China economic and trade relations. Read the full article on CnEVPost : China summons GM and other US automakers, criticizing firms that benefit from ties yet make harmful remarks",
-     "source": "CnEVPost",
-     "zh": "China summons GM and other US automakers, criticizing firms that benefit from ties yet make harmful remarks"
     },
     {
      "title": "Fully electric cars just outsold ICE cars in China over 12 months",
@@ -1313,12 +1313,12 @@
      "zh": "NASA Eyes Northrop Kick Stage for Artemis Moon Landings"
     },
     {
-     "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
+     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
      "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
      "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
-     "summary": "The mission is the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
+     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
      "source": "Spaceflight Now",
-     "zh": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets"
+     "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
     },
     {
      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
@@ -1343,6 +1343,14 @@
      "summary": "In designing the infrastructure over which our satellites will communicate, we have to consider what means of decryption might be available to foreign intelligence services in 20 or 30 years.",
      "source": "Space.com",
      "zh": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)"
+    },
+    {
+     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+     "link": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+     "pubDate": "Sun, 13 Dec 2026 13:23:52 +0000",
+     "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC"
     },
     {
      "title": "'Mars Attacks!' at 30: Why Tim Burton's box-office bomb is actually a blast",
@@ -1425,6 +1433,14 @@
      "zh": "Motion of Free Falling Object"
     },
     {
+     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
+     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
+     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
+     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
+    },
+    {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
      "link": "https://payloadspace.com/space-force-lays-out-war-plans-as-budget-fight-drags-on/",
      "pubDate": "Fri, 11 Dec 2026 13:27:41 +0000",
@@ -1455,6 +1471,14 @@
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
+    },
+    {
+     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
+     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
     },
     {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -1503,30 +1527,6 @@
      "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the gaps in space situational awareness appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "Finding the gaps in space situational awareness"
-    },
-    {
-     "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
-     "link": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
-     "pubDate": "Wed, 09 Dec 2026 14:03:21 +0000",
-     "summary": "The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station.",
-     "source": "Spaceflight Now",
-     "zh": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station"
-    },
-    {
-     "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
-     "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
-     "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
-     "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […] The post AnySignal Launches AstroModem S1, the First SDN-Compatible Rad",
-     "source": "SpaceNews",
-     "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
-    },
-    {
-     "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
-     "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
-     "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
-     "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
-     "source": "SpaceNews",
-     "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
     }
    ]
   },
@@ -1753,6 +1753,54 @@
    "total": 18,
    "items": [
     {
+     "title": "七彩虹 1kg 笔电源 Air 14 Pro 上架：酷睿 Ultra 7 处理器 256V，6299 元起",
+     "link": "https://www.ithome.com/1/041/479.htm",
+     "pubDate": "Mon, 14 Dec 2026 05:25:03 GMT",
+     "summary": "IT之家 12 月 14 日消息，七彩虹 (Colorful) 现已在电商平台上架轻薄笔记本电脑源 Air 14 Pro。这一型号采用与更高阶 Ultra 型号相同的外部模具，但整体配置进行了调整，定价也相对较低。 源 Air 14 Pro 基于英特尔酷睿 Ultra 7 处理器 256V ，集成 16GB LPDDR5X-8533 内存；512GB 存储配置标价 6,299 元、1TB 存储配置标价 6,699 元。 该机型依旧采用镁合金机身，厚度保持在最薄处 14.85mm，质量则略增至 1000g； 配备 2880×1800 120Hz LCD 屏幕 ，色域 100% sRGB；内部为双",
+     "source": "IT之家",
+     "zh": "七彩虹 1kg 笔电源 Air 14 Pro 上架：酷睿 Ultra 7 处理器 256V，6299 元起"
+    },
+    {
+     "title": "Ascertain, whose agentic AI helps healthcare providers with admin tasks like eligibility checks and referrals, raised $24M co-led by Deerfield and Alive VC (Heather Landi/Fierce Healthcare)",
+     "link": "https://www.techmeme.com/261214/p1#a261214p1",
+     "pubDate": "Mon, 14 Dec 2026 00:25:00 -0500",
+     "summary": "Heather Landi / Fierce Healthcare : Ascertain, whose agentic AI helps healthcare providers with admin tasks like eligibility checks and referrals, raised $24M co-led by Deerfield and Alive VC &nbsp; &mdash;&nbsp; Deerfield Management Aegis Ventures agentic AI funding&nbsp; &mdash;&nbsp; Health tech ",
+     "source": "Techmeme",
+     "zh": "Ascertain, whose agentic AI helps healthcare providers with admin tasks like eligibility checks and referrals, raised $24M co-led by Deerfield and Alive VC (Heather Landi/Fierce Healthcare)"
+    },
+    {
+     "title": "尼日利亚站支付页素材本地化后转化反而跌了，问题出在哪？",
+     "link": "https://www.baijing.cn/question/639416",
+     "pubDate": "Mon, 14 Dec 2026 05:22:26 +0000",
+     "summary": "我们做的是面向尼日利亚市场的独立站，主推手机配件，月订单量在3000单左右，团队8人。上个月把支付页的素材从英文通用版换成了带本地生活场景的版本，Paystack和Flutterwave两个通道都接了，结果支付页到下单的转化率从12%掉到8.5%，尤其是银行卡支付那一栏跳出明显变多。素材里我们加了本地市场、街头场景和奈拉标价，本来以为接受度会更高。现在不确定是素材风格太“接地气”反而让用户觉得不正规，还是支付页信息密度出了问题。想问问有尼日利亚本地化素材经验的同行，判断素材接受度该看哪些具体指标，而不是只盯转化率？",
+     "source": "白鲸出海",
+     "zh": "尼日利亚站支付页素材本地化后转化反而跌了，问题出在哪？"
+    },
+    {
+     "title": "平替2000元电费取暖，年轻人穿上了几十块的“充电秋裤”",
+     "link": "https://www.huxiu.com/article/4913283.html?f=rss",
+     "pubDate": "Mon, 14 Dec 2026 13:22:21 +0800",
+     "summary": "本文来自微信公众号： 惊蛰青年 ，作者：一休姐，编辑：安菲尔德 入冬之后，武汉上班族妍妍每天坐到工位的第一件事，就是悄悄撩起牛仔裤的裤腿，把两块沉甸甸的充电宝，塞进小腿肚的绑带里。 连上导线、按下开关，几分钟后，热量就会从脚底蔓延到小腿。在电商平台的详情页，它往往是为滑雪、徒步、钓鱼而生，但越来越需要它的，是在工位上被冻得直跺脚的人。 这是当下年轻人最典型的局部过冬方式。当集中供暖覆盖不到、大空调费电又干燥，传统取暖解决不了的细碎冷意，就开始被一件件小巧的取暖神器补上。 早在10月底，北方部分地区都还未开始供暖，处在南北交界的安徽人，就在一场早早到来的寒潮中，把“工位正式供暖”的话题送上热搜。",
+     "source": "虎嗅",
+     "zh": "平替2000元电费取暖，年轻人穿上了几十块的“充电秋裤”"
+    },
+    {
+     "title": "县城抢着建高铁，乘客都不够分了",
+     "link": "https://www.huxiu.com/article/4913280.html?f=rss",
+     "pubDate": "Mon, 14 Dec 2026 13:16:48 +0800",
+     "summary": "本文来自微信公众号： 读城记工作室 ，编辑：潘展虹，作者：王晨婷，题图来自：AI生成 因为工作的原因，这些年去过不少县城的高铁站。 它们大多长得相像：一个安检入口，一两个站台，候车厅一览无余，空旷的空间被白炽灯照得格外明亮，稀稀拉拉地坐着等车的人。 新开通的蒙城站（图源：安徽发布） 安静，是这些高铁站的共性之一。 站内一般没有热食可买，商业只有小超市。车站的外形往往会融入当地特色，如船帆、大鹏、吊脚楼。 和那些通常在县城最热闹区域的老火车站或者客运站不同，这些新建的高铁站宏伟地立在远离县城中心的新区。 公交会根据高铁到站的点等在门口，一两块钱就能摇摇晃晃地深入县城。如果不想几百米一停，黑车司机",
+     "source": "虎嗅",
+     "zh": "县城抢着建高铁，乘客都不够分了"
+    },
+    {
+     "title": "腾讯 CodeBuddy 正式更名为 WorkBuddy Code",
+     "link": "https://www.ithome.com/1/041/477.htm",
+     "pubDate": "Mon, 14 Dec 2026 05:15:48 GMT",
+     "summary": "IT之家 12 月 14 日消息，腾讯公司公关总监张军今日宣布， CodeBuddy 正式更名为 WorkBuddy Code 。 根据规划， CodeBuddy 会在明日同步推出 5.0 全新版本 ，将带来更稳定的长任务执行、更灵活的人机协作、更完善的自动化验证能力， 以及全新升级的 AI 研发工作台 。 IT之家注：CodeBuddy 全名为 Tencent Cloud CodeBuddy，是腾讯云于 2024 年 5 月 22 日正式对外开放的 AI 代码助手。CodeBuddy 有插件、IDE、CLI 三种形态，支持自然语言编程、多文件代码生成、代码补全及单元测试等功能。CodeBud",
+     "source": "IT之家",
+     "zh": "腾讯 CodeBuddy 正式更名为 WorkBuddy Code"
+    },
+    {
      "title": "年底了，建议你假装离职一次。",
      "link": "https://www.huxiu.com/article/4913281.html?f=rss",
      "pubDate": "Mon, 14 Dec 2026 13:06:34 +0800",
@@ -1761,20 +1809,20 @@
      "zh": "年底了，建议你假装离职一次。"
     },
     {
+     "title": "PureDarwin 操作系统 2026.12 发布：8 年来首个版本更新，基于苹果开源代码构建",
+     "link": "https://www.ithome.com/1/041/476.htm",
+     "pubDate": "Mon, 14 Dec 2026 05:01:13 GMT",
+     "summary": "IT之家 12 月 14 日消息，PureDarwin 操作系统于昨日发布了 2026.12 版本， 这是该项目八年来的第一个新版本 。 PureDarwin 是一个基于苹果的开源 Darwin 发行版构建的免费操作系统，项目本身已有约二十年历史。 苹果开源的 Darwin 25.5 包含内核与用户态组件，但单有这些并不足以启动计算机。 PureDarwin 开发团队结合并扩展现有的开源项目，自己编写代码提供了引导加载程序、驱动程序、框架、桌面，以及将它们组合在一起的构建系统，最终让开源 Darwin 变成可交互的操作系统。 在此前 20.5 版本的基础上，开发团队基于苹果最新的 XNU 版本",
+     "source": "IT之家",
+     "zh": "PureDarwin 操作系统 2026.12 发布：8 年来首个版本更新，基于苹果开源代码构建"
+    },
+    {
      "title": "TikTok Shop马来站短视频挂车转化3%，是选品备货节奏错了还是供应链跟不上？",
      "link": "https://www.baijing.cn/question/639415",
      "pubDate": "Mon, 14 Dec 2026 04:56:56 +0000",
      "summary": "马来站小店起量中，团队6人，主做厨房小家电，客单价RM45左右。近30天短视频挂车整体转化率只有3.1%，比刚上线时跌了近一半。复盘发现两个卡点：一是爆过的两款单品备货周期要25天，海运加清关，断货后视频还在跑但挂车点进去是缺货状态，流量白烧；二是退货率冲到11%，主要是插头规格和电压说明不清，退回来的货压在当地海外仓没法二次销售。现在纠结的是该压哪几个SKU的深度备货、还是先换掉高退货品类重新测款。想问问做过马来站家电的同行，这个转化和退货结构下，选品和备货节奏该怎么取舍？",
      "source": "白鲸出海",
      "zh": "TikTok Shop马来站短视频挂车转化3%，是选品备货节奏错了还是供应链跟不上？"
-    },
-    {
-     "title": "县城抢着建高铁，乘客都不够分了",
-     "link": "https://www.huxiu.com/article/4913280.html?f=rss",
-     "pubDate": "Mon, 14 Dec 2026 12:55:18 +0800",
-     "summary": "本文来自微信公众号： 读城记工作室 ，编辑：潘展虹，作者：王晨婷 因为工作的原因，这些年去过不少县城的高铁站。 它们大多长得相像：一个安检入口，一两个站台，候车厅一览无余，空旷的空间被白炽灯照得格外明亮，稀稀拉拉地坐着等车的人。 新开通的蒙城站（图源：安徽发布） 安静，是这些高铁站的共性之一。站内一般没有热食可买，商业只有小超市。车站的外形往往会融入当地特色，如船帆、大鹏、吊脚楼。 和那些通常在县城最热闹区域的老火车站或者客运站不同，这些新建的高铁站宏伟地立在远离县城中心的新区。 公交会根据高铁到站的点等在门口，一两块钱就能摇摇晃晃地深入县城。如果不想几百米一停，黑车司机也会跟公交一起等在出站",
-     "source": "虎嗅",
-     "zh": "县城抢着建高铁，乘客都不够分了"
     },
     {
      "title": "Perimeter Compute, which builds GPU inference hubs in metro-area buildings for low-latency access to frontier models, raised a $41M seed led by Prelude Ventures (Ventureburn)",
@@ -1865,14 +1913,6 @@
      "zh": "腾讯《全境封锁 2》国服今日停止运营：服务器、官网关闭，用户无法登录游戏"
     },
     {
-     "title": "澳大利亚生殖医疗服务机构 Monash IVF 遭网络攻击，患者数据被黑客发到网上",
-     "link": "https://www.ithome.com/1/041/471.htm",
-     "pubDate": "Mon, 14 Dec 2026 04:30:39 GMT",
-     "summary": "IT之家 12 月 14 日消息，澳大利亚生殖医疗服务机构 Monash IVF 当地时间周一表示，网络犯罪分子已将本月初网络攻击中窃取的患者数据发布到了网上。 上周，该生育服务机构表示，网络犯罪分子获取了 53 名患者的财务信息，主要包括银行账户详情以及少量信用卡信息。此外，姓名、地址、出生日期或电话号码等个人信息，以及包括驾照、护照和医疗保险（Medicare）号码在内的政府身份识别信息也遭到了访问。 周一，Monash IVF 表示，已从新南威尔士州最高法院获得临时禁令，以防止被盗数据被进一步访问、发布和传播。 该生育服务机构表示，其旗下诊所、实验室和日间医院均维持正常运营，储存的卵子、",
-     "source": "IT之家",
-     "zh": "澳大利亚生殖医疗服务机构 Monash IVF 遭网络攻击，患者数据被黑客发到网上"
-    },
-    {
      "title": "一场风险投资的 Agent 实测：几乎全军覆没",
      "link": "https://www.tmtpost.com/8239277.html",
      "pubDate": "Mon, 14 Dec 2026 12:30:30 +0800",
@@ -1887,22 +1927,6 @@
      "summary": "本文来自微信公众号： 太空与网络 ，作者：李刚 余宏 老谭，原文标题：《马斯克收入构成：发射、星链、特斯拉与其他 【商业航天发展阶段的反思⑩】》 《从投资驱动走向2C驱动——商业航天发展阶段的反思》 专题目录 第一部分商业航天的钱是什么钱 第二部分商业航天的三条赛道 第三部分我们还要不要星辰大海？ 第四部分解构马斯克 4-1重新审视马斯克——深度思考商业航天的中国逻辑 4-2马斯克收入构成：发射、星链、特斯拉与其他 4-3订单即战略：美国政府如何托举SpaceX成为航天巨头 4-4为什么成为中国偶像？ 4-5星链之后，马斯克的太空超级智能蓝图 4-6马斯克太空蓝天之工程与边界 4-7登月活动的",
      "source": "虎嗅",
      "zh": "马斯克收入构成：发射、星链、特斯拉与其他"
-    },
-    {
-     "title": "重新审视马斯克：深度思考商业航天的中国逻辑",
-     "link": "https://www.huxiu.com/article/4913272.html?f=rss",
-     "pubDate": "Mon, 14 Dec 2026 12:27:11 +0800",
-     "summary": "本文来自微信公众号： 太空与网络 ，作者：沉怀 刘雨菲，原文标题：《重新审视马斯克——深度思考商业航天的中国逻辑【商业航天发展阶段的反思⑨】》 《从投资驱动走向2C驱动——商业航天发展阶段的反思》 专题目录 第一部分商业航天的钱是什么钱 第二部分商业航天的三条赛道 第三部分我们还要不要星辰大海？ 第四部分解构马斯克 4-1重新审视马斯克——深度思考商业航天的中国逻辑 4-2马斯克收入构成：发射、星链、特斯拉与其他 4-3订单即战略：美国政府如何托举SpaceX成为航天巨头 4-4为什么成为中国偶像？ 4-5星链之后，马斯克的太空超级智能蓝图 4-6马斯克太空蓝天之工程与边界 4-7登月活动的成",
-     "source": "虎嗅",
-     "zh": "重新审视马斯克：深度思考商业航天的中国逻辑"
-    },
-    {
-     "title": "一加 Turbo 7 Pro 新机游戏适配情况公布：支持《王者荣耀》原生 165Hz、《和平精英》等 185Hz",
-     "link": "https://www.ithome.com/1/041/470.htm",
-     "pubDate": "Mon, 14 Dec 2026 04:21:47 GMT",
-     "summary": "IT之家 12 月 14 日消息，一加中国区总裁李杰今日宣布，一加 Turbo 7 系列手机发布会正式定档 12 月 17 日 19:00 。 IT之家注意到，一加手机官方刚刚公布了 Turbo 7 Pro 新机游戏适配情况： 支持《王者荣耀》原生 165Hz 超高帧模式； 通过和平精英 PEL 技术实验室赛事环境测试； Turbo 档率先支持原生 185Hz 超高帧：《和平精英》、《三角洲行动》、《无畏契约：源能行动》、《穿越火线-枪战王者》、《使命召唤手游》、《逆战：未来》、《萤火突击》、《火影忍者》手游、《跑跑卡丁车官方竞速版》等。 据IT之家了解，一加 Turbo 7 Pro 拥有曜影",
-     "source": "IT之家",
-     "zh": "一加 Turbo 7 Pro 新机游戏适配情况公布：支持《王者荣耀》原生 165Hz、《和平精英》等 185Hz"
     },
     {
      "title": "Dario Amodei says \"traditional technology\" people don&apos;t \"understand the nature\" of AI, and that he uses Claude for decisions but has no personal version of it (Joe Walsh/CBS News)",
@@ -1929,20 +1953,20 @@
      "zh": "An interview with Dario Amodei on AI&apos;s existential risks, RSI speeding up model development by 20%+, Trump, staying ahead of China, biology progress, and more (Ross Douthat/CBS News)"
     },
     {
-     "title": "荣耀推出 HONOR Life Watch H3 腕式电子血压计：气泵式专业血压检测，国补价 1274.15 元",
-     "link": "https://www.ithome.com/1/041/469.htm",
-     "pubDate": "Mon, 14 Dec 2026 04:09:32 GMT",
-     "summary": "IT之家 12 月 14 日消息，HONOR Life Watch H3 腕式电子血压计于今日正式发布，厂商指导价为 1499 元，当前可享国补优惠，国补后到手价 1274.15 元。 京东 HONOR Life Watch H3 国补后到手价 1274.15 元 直达链接 HONOR Life Watch H3 通过药品监督管理局二类医疗器械注册证和市场监督管理局计量器具型式批准证书，通过国际 AAMI / ISO 81060-2 临床标准。产品采用示波法测量原理，使用微气泵平稳地为 TPU 腕带气囊加压，协同传感器在手表上实时显示血压数据。 手表支持 24 小时动态血压监测，可将自动测量安",
-     "source": "IT之家",
-     "zh": "荣耀推出 HONOR Life Watch H3 腕式电子血压计：气泵式专业血压检测，国补价 1274.15 元"
-    },
-    {
      "title": "Tapstitch, which is building an AI-powered fashion-on-demand platform, raised a $42M Series A, and says it surpassed $150M in annualized revenue (Clinton Nwachukwu/Ventureburn)",
      "link": "https://www.techmeme.com/261213/p27#a261213p27",
      "pubDate": "Sun, 13 Dec 2026 23:00:14 -0500",
      "summary": "Clinton Nwachukwu / Ventureburn : Tapstitch, which is building an AI-powered fashion-on-demand platform, raised a $42M Series A, and says it surpassed $150M in annualized revenue &nbsp; &mdash;&nbsp; Tapstitch Raises $42M to Expand Fashion Commerce&nbsp; &mdash;&nbsp; Fashion technology startup Taps",
      "source": "Techmeme",
      "zh": "Tapstitch, which is building an AI-powered fashion-on-demand platform, raised a $42M Series A, and says it surpassed $150M in annualized revenue (Clinton Nwachukwu/Ventureburn)"
+    },
+    {
+     "title": "MIT professors envision a new university to address engineer shortage",
+     "link": "https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57",
+     "pubDate": "Mon, 14 Dec 2026 03:58:33 +0000",
+     "summary": "Article URL: https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57 Comments URL: https://news.ycombinator.com/item?id=50884989 Points: 8 # Comments: 5",
+     "source": "Hacker News",
+     "zh": "MIT professors envision a new university to address engineer shortage"
     },
     {
      "title": "沙特 TikTok Shop 直播，只招到 2 名女性主播，排班怎么撑住斋月节奏？",
@@ -1967,30 +1991,6 @@
      "summary": "外资赌的不是暴利，赌的是时间，以及精细化的运营能力。",
      "source": "钛媒体",
      "zh": "亿元买楼，外资为何扎堆上海做公寓？"
-    },
-    {
-     "title": "Dario Amodei says Anthropic has no models considered too dangerous to release; Anthropic said in a report this week that its internal Model 7 was hard to assess (Micah Barkley/Bloomberg)",
-     "link": "https://www.techmeme.com/261213/p26#a261213p26",
-     "pubDate": "Sun, 13 Dec 2026 22:35:03 -0500",
-     "summary": "Micah Barkley / Bloomberg : Dario Amodei says Anthropic has no models considered too dangerous to release; Anthropic said in a report this week that its internal Model 7 was hard to assess &nbsp; &mdash;&nbsp; Anthropic PBC Chief Executive Officer Dario Amodei said the artificial intelligence compan",
-     "source": "Techmeme",
-     "zh": "Dario Amodei says Anthropic has no models considered too dangerous to release; Anthropic said in a report this week that its internal Model 7 was hard to assess (Micah Barkley/Bloomberg)"
-    },
-    {
-     "title": "Shopify 独立站转化率卡在 1.1%，三个人排期怎么砍才不误投放？",
-     "link": "https://www.baijing.cn/question/639411",
-     "pubDate": "Mon, 14 Dec 2026 03:26:28 +0000",
-     "summary": "北美独立站做户外露营配件，起量中阶段，团队只有三个人：一个投 Meta 和 Google，一个管站内运营，一个兼客服和发货。上个月站内转化率从 1.6% 掉到 1.1%，加购率还行但结账页流失明显，移动端结账完成率只有 38%。已经试过改结账页文案、加信任徽章、把运费门槛从 79 美元降到 59 美元，都没拉回来。现在手上排期是投放那边等着上新素材、站内还要改 PDP 主图和评论模块，三个人一周只能推进两件事。这种人手约束下，先砍哪块排期去查结账漏斗，判断优先级的标准是什么？",
-     "source": "白鲸出海",
-     "zh": "Shopify 独立站转化率卡在 1.1%，三个人排期怎么砍才不误投放？"
-    },
-    {
-     "title": "德国独立站红人营销单次合作成本涨到多少了？",
-     "link": "https://www.baijing.cn/question/639410",
-     "pubDate": "Mon, 14 Dec 2026 02:57:07 +0000",
-     "summary": "去年Q4在德国站找5个中腰部家居类Instagram红人做测评，单条报价从800欧涨到1300欧，CPM算下来接近28欧，比Meta信息流高出快一倍。我们团队6个人，独立站月流水刚过8万欧，起量阶段，试过用Aspire和HypeAuditor筛人、给专属折扣码追踪转化，但红人内容带来的加购率只有1.8%，折扣码核销不到60单。现在卡在预算分配上：同样的钱是继续加注德国红人，还是转投法国、西班牙单价更低的创作者？想直接问，以你们跑德国独立站的经验，红人合作的可接受CPA上限一般卡在多少欧？",
-     "source": "白鲸出海",
-     "zh": "德国独立站红人营销单次合作成本涨到多少了？"
     }
    ]
   },
@@ -2249,6 +2249,62 @@
    "total": 13,
    "items": [
     {
+     "title": "田轩：发展新质生产力，需要真正的耐心资本",
+     "link": "http://www.eeo.com.cn/2026/1214/1125056.shtml",
+     "pubDate": "Mon, 14 Dec 2026 13:23:32 +0800",
+     "summary": "田轩表示，发展新质生产力要打通从科技到产业深度融合的全链条，实现科技创新和产业创新深度融合；CVC（企业风险投资）以母公司自有资金为来源，没有退出压力、存续期长，与创新周期长、不确定性大、失败率高的特征高度吻合，是真正的耐心资本。",
+     "source": "经济观察网",
+     "zh": "田轩：发展新质生产力，需要真正的耐心资本"
+    },
+    {
+     "title": "卫宁健康：截至12月10日最新股东户数10.48万户，较上期增加0.40%",
+     "link": "https://stock.eastmoney.com/news/11111,202612143954590295.html",
+     "pubDate": "Mon, 14 Dec 2026 13:22:33 +0800",
+     "summary": "卫宁健康 最新披露数据显示，截至12月10日公司股东户数为10.48万户，较上期(2026年11月30日) 增加416户，增幅为0.40% 。户均持有流通股数量 由上期的1.78万股下降至1.77万股， 户均持股金额 由上期的11.55万元减少至10.69万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作",
+     "source": "东方财富股票",
+     "zh": "卫宁健康：截至12月10日最新股东户数10.48万户，较上期增加0.40%"
+    },
+    {
+     "title": "美国正对关键量子和半导体商品实施全球范围出口许可要求",
+     "link": "https://finance.eastmoney.com/news/1351,202612143954590361.html",
+     "pubDate": "Mon, 14 Dec 2026 13:22:21 +0800",
+     "summary": "12月14日，财闻海外资讯援引路透社报道，《联邦公报》通知，美国正在对某些关键的量子和 半导体 商品实施全球范围的出口许可要求。美国商务部工业与安全局出台的这项要求将适用于大型氦制冷系统、低温 电子 计算机 设计自动化软件（Cryo-ECAD）、超稳定谐振腔以及背面供电软件和技术。 （文章来源：财闻）",
+     "source": "东方财富股票",
+     "zh": "美国正对关键量子和半导体商品实施全球范围出口许可要求"
+    },
+    {
+     "title": "航天发展：截至12月10日最新股东户数38.08万户，较上期增加1.91%",
+     "link": "https://stock.eastmoney.com/news/11111,202612143954590132.html",
+     "pubDate": "Mon, 14 Dec 2026 13:21:34 +0800",
+     "summary": "航天发展 最新披露数据显示，截至12月10日公司股东户数为38.08万户，较上期(2026年11月30日) 增加7128户，增幅为1.91% 。户均持有流通股数量 由上期的4252股下降至4172股， 户均持股金额 由上期的4.78万元减少至4.71万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类",
+     "source": "东方财富股票",
+     "zh": "航天发展：截至12月10日最新股东户数38.08万户，较上期增加1.91%"
+    },
+    {
+     "title": "慧谷新材：截至12月10日最新股东户数9384户，较上期减少2.13%",
+     "link": "https://stock.eastmoney.com/news/11111,202612143954589835.html",
+     "pubDate": "Mon, 14 Dec 2026 13:20:31 +0800",
+     "summary": "慧谷新材 最新披露数据显示，截至12月10日公司股东户数为9384户，较上期(2026年11月30日) 减少204户，降幅为2.13% 。户均持有流通股数量 由上期的1572股上升至1606股， 户均持股金额 由上期的13.75万元减少至13.63万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型",
+     "source": "东方财富股票",
+     "zh": "慧谷新材：截至12月10日最新股东户数9384户，较上期减少2.13%"
+    },
+    {
+     "title": "新广益：截至12月10日最新股东户数1.41万户，较上期增加1.44%",
+     "link": "https://stock.eastmoney.com/news/11111,202612143954588767.html",
+     "pubDate": "Mon, 14 Dec 2026 13:19:41 +0800",
+     "summary": "新广益 最新披露数据显示，截至12月10日公司股东户数为1.41万户，较上期(2026年11月20日) 增加200户，增幅为1.44% 。户均持有流通股数量 由上期的2241股下降至2209股， 户均持股金额 由上期的7.00万元增加至7.29万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担",
+     "source": "东方财富股票",
+     "zh": "新广益：截至12月10日最新股东户数1.41万户，较上期增加1.44%"
+    },
+    {
+     "title": "哈焊华通：截至12月10日最新股东户数2.43万户，较上期增加7.74%",
+     "link": "https://stock.eastmoney.com/news/11111,202612143954588658.html",
+     "pubDate": "Mon, 14 Dec 2026 13:19:33 +0800",
+     "summary": "哈焊华通 最新披露数据显示，截至12月10日公司股东户数为2.43万户，较上期(2026年11月30日) 增加1747户，增幅为7.74% 。户均持有流通股数量 由上期的8052股下降至7474股， 户均持股金额 由上期的19.73万元减少至18.90万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何",
+     "source": "东方财富股票",
+     "zh": "哈焊华通：截至12月10日最新股东户数2.43万户，较上期增加7.74%"
+    },
+    {
      "title": "TransAlta Corporation 5.3% CUM PFD G declares CAD 0.4233 dividend",
      "link": "https://seekingalpha.com/news/4681967-transalta-corporation-53-cum-pfd-g-declares-cad-04233-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 14 Dec 2026 00:02:08 -0500",
@@ -2271,6 +2327,30 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "TransAlta Corporation CUM RED PFD D declares CAD 0.355 dividend"
+    },
+    {
+     "title": "China keeps disappointing even the pessimists",
+     "link": "https://www.ft.com/content/aa930e3b-a67f-4e36-8bf4-41514d1b7e58?syn-25a6b1a6=1",
+     "pubDate": "Mon, 14 Dec 2026 05:00:19 GMT",
+     "summary": "The world’s worst-performing major stock market reveals a lot about the country’s problems",
+     "source": "Financial Times",
+     "zh": "China keeps disappointing even the pessimists"
+    },
+    {
+     "title": "The local lawmakers reining in AI",
+     "link": "https://www.ft.com/content/57b389d7-7037-46c9-9c7d-f4fc1eeed99e?syn-25a6b1a6=1",
+     "pubDate": "Mon, 14 Dec 2026 05:00:10 GMT",
+     "summary": "Trump opposes robust regulation. Statehouses are stepping it up",
+     "source": "Financial Times",
+     "zh": "The local lawmakers reining in AI"
+    },
+    {
+     "title": "SoftBank bet the house on AI. Now its gamble is under threat",
+     "link": "https://www.ft.com/content/9a22fea9-e9da-4a3e-b09e-592d91b2d919?syn-25a6b1a6=1",
+     "pubDate": "Mon, 14 Dec 2026 05:00:10 GMT",
+     "summary": "Collapsing share prices and credit market warning signs are forcing Masayoshi Son’s Japanese investment group on to the defensive",
+     "source": "Financial Times",
+     "zh": "SoftBank bet the house on AI. Now its gamble is under threat"
     },
     {
      "title": "TransAlta Corporation PFD-C declares CAD 0.3659 dividend",
@@ -2297,62 +2377,6 @@
      "zh": "TransAlta Corporation CUM RED PFD B declares CAD 0.289 dividend"
     },
     {
-     "title": "印度Black Box斩获逾5亿美元美国数据中心合同",
-     "link": "https://finance.eastmoney.com/news/1351,202612143954574934.html",
-     "pubDate": "Mon, 14 Dec 2026 12:58:46 +0800",
-     "summary": "印度公司Black Box宣布与一家未披露名称的全球性企业达成价值逾5亿美元的协议，涉及美国一项大型 数据中心 基础设施项目，为该公司有史以来规模最大的合同。Black Box周一在提交给证券交易所的文件中表示，该协议将把此前已获得的约2亿美元订单转化为正式合同，同时新增逾3亿美元的业务。该公司股价在孟买早盘交易中一度上涨7.6%，使今年以来的累计涨幅超过100%。印度总理莫迪正推动扩大该国 数字经济 规模，这项战略获得了超过2000亿美元的资金支持，用于建设覆盖全国的计算中心网络，其中许多项目由印度知名企业集团主导，包括信实集团和阿达尼集团，且通常与Alphabet旗下谷歌等美国科技巨头合作",
-     "source": "东方财富股票",
-     "zh": "印度Black Box斩获逾5亿美元美国数据中心合同"
-    },
-    {
-     "title": "会宁5.8级地震已致61人遇难、百余人受伤",
-     "link": "https://finance.eastmoney.com/news/11790,202612143954574848.html",
-     "pubDate": "Mon, 14 Dec 2026 12:56:55 +0800",
-     "summary": "记者从甘肃省会宁县、宁夏回族自治区西吉县相关部门获悉，会宁5.8级地震已致甘肃59人遇难、116人受伤，现场搜救基本结束；宁夏2人遇难、5人受伤。记者在会宁县看到，当地降雪天气仍在持续，道路结冰。（新华社） （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "会宁5.8级地震已致61人遇难、百余人受伤"
-    },
-    {
-     "title": "股市、房租、物价承压 李在明支持率走低",
-     "link": "https://finance.eastmoney.com/news/1351,202612143954574751.html",
-     "pubDate": "Mon, 14 Dec 2026 12:56:47 +0800",
-     "summary": "12月14日，财闻海外资讯援引首尔经济报消息，Realmeter民调显示，韩国总统李在明施政好评率连续第三周下滑至33.2%，创三个月新低；差评率升至64.3%。执政党共同民主党支持率跌至两周来低点31.5%。 此次调查于12月7日至11日面向全国2515名18岁及以上选民进行。 Realmeter分析指出，股市大跌及全租房市场紧缩、物价上涨加重家庭经济负担，加速了中间派及年轻群体支持流失。 （文章来源：财闻）",
-     "source": "东方财富股票",
-     "zh": "股市、房租、物价承压 李在明支持率走低"
-    },
-    {
-     "title": "有研硅方永义：预计明后年硅片需求较为旺盛 AI需求正向功率器件领域延伸",
-     "link": "https://finance.eastmoney.com/news/11134,202612143954574686.html",
-     "pubDate": "Mon, 14 Dec 2026 12:54:49 +0800",
-     "summary": "有研硅 董事长方永义今日在业绩会上表示，从硅片行业供需节奏来看，2027年至2028年将是需求较为旺盛的阶段。AI相关需求正从先进逻辑与存储扩展至功率器件领域，AI服务器功耗激增拉动了电源管理类功率器件需求，也为成熟制程硅片提供了额外的需求支撑。其认为，受AI 数据中心 建设、电网升级带动，未来功率 半导体 将受益于产能挤压与需求上行。 （科创板日报记者戴嘉怡） （文章来源：科创板日报）",
-     "source": "东方财富股票",
-     "zh": "有研硅方永义：预计明后年硅片需求较为旺盛 AI需求正向功率器件领域延伸"
-    },
-    {
-     "title": "脉脉：AI岗位量同比增长173.1% AI科学家平均月薪约13.5万元",
-     "link": "https://finance.eastmoney.com/news/1350,202612143954574582.html",
-     "pubDate": "Mon, 14 Dec 2026 12:53:45 +0800",
-     "summary": "12月14日，脉脉近日在2026 MAX年度职场力量盛典上发布《脉脉2026年度新经济人才趋势报告》。报告显示， 2026年1至10月，新经济行业AI岗位量同比增长173.1%，每5个新发布的岗位中，约有2个与AI相关 。 从城市分布来看，深圳、上海AI招聘增幅均超过250%，北京新发布的AI岗位占比过半。DeepSeek、宇树科技、 英伟达 等企业均在扩大招聘规模，AI科学家及负责人岗位平均月薪约13.5万元。 AI能力也正在成为非技术岗位的重要竞争力。报告显示，在HR、销售等五类非技术岗位的AI技能需求前三名中，均出现了“智能体”。19.5%的招聘方愿意为AI能力较强的求职者突破原定薪资区",
-     "source": "东方财富股票",
-     "zh": "脉脉：AI岗位量同比增长173.1% AI科学家平均月薪约13.5万元"
-    },
-    {
-     "title": "有研硅：Q4产品价格较前期上涨超5% 明年上半年价格正在谈判中",
-     "link": "https://finance.eastmoney.com/news/11134,202612143954574484.html",
-     "pubDate": "Mon, 14 Dec 2026 12:52:49 +0800",
-     "summary": "在今日举行的2026年第三季度业绩说明会上， 有研硅 董事长方永义表示，功率硅片回暖趋势与逻辑、存储硅片基本一致。受益于 新能源 及AI服务器电源需求，功率硅片呈现结构性回暖，公司相关产线满负荷生产。该公司财务总监、董事会秘书杨波表示，今年四季度产品价格较前期上涨超过5%，明年上半年价格正在谈判中。 （科创板日报记者戴嘉怡） （文章来源：科创板日报）",
-     "source": "东方财富股票",
-     "zh": "有研硅：Q4产品价格较前期上涨超5% 明年上半年价格正在谈判中"
-    },
-    {
-     "title": "000409，高开秒涨停！OpenAI发布GPT-6.3 Astra 机构资金悄然加仓这些成交活跃的概念股",
-     "link": "https://stock.eastmoney.com/news/11215,202612143954572778.html",
-     "pubDate": "Mon, 14 Dec 2026 12:36:19 +0800",
-     "summary": "国产大模型与自主算力基座正从“单点跑通”迈向“全栈咬合”，我国 人工智能 产业体系化重构迈出重要步伐。 OpenAI发布GPT-6.3 Astra 北京时间12月12日，OpenAI发布新一代旗舰模型 GPT-6.3 Astra ，距上一代GPT-6.2 Astra发布仅24天。新模型重点升级代码开发、音视频理解和长时间复杂任务处理能力。 官方公布的数据显示，GPT-6.3 Astra在Terminal-Bench 4.1上的得分超过Gemini 4 Neon和Claude Fable 5.2，单项任务的成本仅为Fable的十分之一。 OpenAI称，Astra系列首次具备直接感知动态与声音的",
-     "source": "东方财富资讯",
-     "zh": "000409，高开秒涨停！OpenAI发布GPT-6.3 Astra 机构资金悄然加仓这些成交活跃的概念股"
-    },
-    {
      "title": "搪胶毛绒之后，名创优品带着「YOYO」瞄向数字互动",
      "link": "https://wallstreetcn.com/articles/3788019",
      "pubDate": "Mon, 14 Dec 2026 12:28:25 +0800",
@@ -2369,20 +2393,12 @@
      "zh": "&apos;Finish it all up&apos;: Trump says U.S. could go on the &apos;offensive&apos; against Iran"
     },
     {
-     "title": "宁王大消息！储能出货火热 个股迎涨停潮(附股)",
-     "link": "https://finance.eastmoney.com/news/11139,202612143954565590.html",
-     "pubDate": "Mon, 14 Dec 2026 12:04:04 +0800",
-     "summary": "周一 储能概念 表现强势，截至午间收盘， 新特电气 20CM涨停 ， 华光环能 、 四方股份 、 中恒电气 等多股涨停。 年末储能出货火热 消息面上，据证券时报，临近年底，储能出货端火热。便携储能与家庭储能产品在欧洲、北美持续走俏，部分型号出现脱销。订单压力迅速传到产线，企业满负荷运转、两班倒赶交付，有厂商 排产已排至明年一季度 。深圳市省油灯网络科技有限公司透露，便携储能在美国、加拿大及欧洲销量抬升，近几个月整体较此前增长三四倍，佛罗里达州、得克萨斯州等地涨幅达五六倍。 据 宁德时代 12月10日消息， 宁德时代 钠电储能系统近日实现批量下线 ，首批产品已完成发运并进入“整站交付”阶段，即将",
-     "source": "东方财富资讯",
-     "zh": "宁王大消息！储能出货火热 个股迎涨停潮(附股)"
-    },
-    {
-     "title": "刚刚直线拉升！20%涨停！汽车赛道传来大消息",
-     "link": "https://finance.eastmoney.com/news/1344,202612143954565341.html",
-     "pubDate": "Mon, 14 Dec 2026 12:02:55 +0800",
-     "summary": "汽车 板块异动！ 今日盘中，A股 汽车 产业链集体异动。 精锻科技 盘中直线拉升，封死20%涨停； 长城汽车 、 德赛西威 、 明新旭腾 等均封10%涨停， 浙江荣泰 、 比亚迪 、 江铃汽车 、 江淮汽车 、 海马汽车 、 旭升集团 等纷纷冲高。港股 汽车 股亦集体走强， 长城汽车 涨超13%， 蔚来 、 比亚迪 股份涨超5%， 零跑汽车 、 理想汽车 涨超4%，小米集团涨3.7%。 消息面上，12月12日晚间，商务部新闻发言人就约谈 通用汽车 等美国车企有关问题答记者问称，长期以来，中国政府欢迎美国车企来华投资兴业，并致力于提供稳定、公平和可预期的营商环境，使得所有外国企业能够在华与中国企",
-     "source": "东方财富资讯",
-     "zh": "刚刚直线拉升！20%涨停！汽车赛道传来大消息"
+     "title": "记者手记：别让品质败给流量",
+     "link": "http://www.eeo.com.cn/2026/1214/1124969.shtml",
+     "pubDate": "Mon, 14 Dec 2026 12:05:21 +0800",
+     "summary": "利润被谁吞掉了？多位受访者给出的答案一致：营销费用越来越高，尤其是投向电商平台的成本，成为既砍不掉又拿不到“大结果”的大额支出。",
+     "source": "经济观察网",
+     "zh": "记者手记：别让品质败给流量"
     },
     {
      "title": "A股三大股指早盘冲高回落，沪指接近平盘，汽车、电力爆发，恒科指涨超1%，科网股普遍上涨，",
@@ -2401,6 +2417,14 @@
      "zh": "China’s Xi warns EU against ‘de-Sinicising’ trade as G20 opens"
     },
     {
+     "title": "驳斥传言 伊拉克称无意退出欧佩克",
+     "link": "http://www.eeo.com.cn/2026/1214/1124938.shtml",
+     "pubDate": "Mon, 14 Dec 2026 11:52:19 +0800",
+     "summary": "新华财经北京12月14日电（郑昊宁）伊拉克石油部长巴西姆·穆罕默德·胡达伊尔13日驳斥了伊拉克打算退出石油输出国组织（欧佩克）的传言，称伊方正与欧佩克磋商提高日均产量配额一事。 胡达伊尔告诉伊拉克通讯社，伊拉克是欧佩克的创始成员国之一，多年来欧佩克为原油销售提供了稳定市场环境，有关伊拉克打算退出欧佩克的说法“毫无依据”，伊拉克将继续留在该组织内。 <img id=\"image5sm...",
+     "source": "经济观察网",
+     "zh": "驳斥传言 伊拉克称无意退出欧佩克"
+    },
+    {
      "title": "科技股反弹，日韩股市双双走高，韩国KOSPI指数涨超2%，SK海力士涨超4%",
      "link": "https://wallstreetcn.com/articles/3788013",
      "pubDate": "Mon, 14 Dec 2026 11:52:10 +0800",
@@ -2409,36 +2433,12 @@
      "zh": "科技股反弹，日韩股市双双走高，韩国KOSPI指数涨超2%，SK海力士涨超4%"
     },
     {
-     "title": "产业利好+海外ETF重仓！人形机器人多股涨停 机构密集调研TOP20来了",
-     "link": "https://finance.eastmoney.com/news/11139,202612143954562569.html",
-     "pubDate": "Mon, 14 Dec 2026 11:45:24 +0800",
-     "summary": "人形 机器人 板块12月14日早盘表现强势，板块中 精锻科技 、 传智教育 、 五洲新春 、 嘉立创 、 明新旭腾 涨停 ； 丰立智能 涨超10%。 产业利好消息不断 在日前的 特斯拉 股东大会上，马斯克预计人形 机器人 将于 2027年四季度前后实现规模化生产 ，并表示目前几乎所有制造设备均由 特斯拉 自主生产。 特斯拉 人形 机器人 已在弗里蒙特工厂的大规模生产线上投产，目标年产能达到100万台。 而根据第三方机构的预测，当前 人形机器人 出货量呈显著增长态势。Counterpoint Research报告称，2026年第三季度 人形机器人 出货量将超过16000台， 全年出货量将超过38",
-     "source": "东方财富资讯",
-     "zh": "产业利好+海外ETF重仓！人形机器人多股涨停 机构密集调研TOP20来了"
-    },
-    {
      "title": "Microsoft president warns lack of public trust could hold back AI innovation",
      "link": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
      "pubDate": "Mon, 14 Dec 2026 03:39:23 GMT",
      "summary": "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
      "source": "CNBC",
      "zh": "Microsoft president warns lack of public trust could hold back AI innovation"
-    },
-    {
-     "title": "创业板指上涨0.32% 全市场超3400股飘红 汽车股领涨",
-     "link": "https://finance.eastmoney.com/news/1345,202612143954558794.html",
-     "pubDate": "Mon, 14 Dec 2026 11:30:52 +0800",
-     "summary": "A股三大指数小幅上涨，盘面上， 乘用车 、 地热能 、 电网设备 、 商用车 、特钢、 电力 涨幅居前， 电子身份证 、 数字货币 、 数据安全 、 AI芯片 、 数字水印 、 白色家电 表现不佳，位于跌幅榜前列。 截至午间收盘，沪指上涨0.03%，报3630.10点；深成指上涨0.72%，报10761.06点；创业板指上涨0.32%，报2324.44点；科创50指数下跌1.16%，报1332.27点；北证50指数上涨1.25%，报820.93点。全市场上涨个股有3452家，下跌个股有1904家，46只股涨停。两市半日合计成交9913亿。 今日要闻 A股重大调整 今日起实施！（附名单） 据深交",
-     "source": "东方财富资讯",
-     "zh": "创业板指上涨0.32% 全市场超3400股飘红 汽车股领涨"
-    },
-    {
-     "title": "油价暴跌叠加冬游火热！航空机场板块迎双重催化 6股获融资客加仓(名单)",
-     "link": "https://finance.eastmoney.com/news/11822,202612143954554761.html",
-     "pubDate": "Mon, 14 Dec 2026 11:25:25 +0800",
-     "summary": "国际油价单周重挫逾7%创8月以来新低，航司成本端压力显著缓解。冬游升温叠加免签红利释放，机构看好板块底部布局价值。 国际油价创8月以来新低 冰雪避寒航线双向走热 12月11日，国际油价大幅跳水， WTI原油 期货 结算价报77.2美元/桶，跌幅5.75% ；布伦特原油 期货 结算价报84.77美元/桶，跌幅6%，双双创8月以来新低。当周WTI、布伦特原油分别累跌7.15%、7.49%。消息面上，美国众议院通过一项寻求限制对伊朗军事行动的决议，以色列政局变化也缓解了市场对中东冲突进一步升级的担忧，原油此前累积的地缘政治风险溢价有所回落。此外，美国原油及成品油库存超预期增加、美元走强，以及市场对2",
-     "source": "东方财富资讯",
-     "zh": "油价暴跌叠加冬游火热！航空机场板块迎双重催化 6股获融资客加仓(名单)"
     },
     {
      "title": "India&apos;s largest airline cancels hundreds of flights amid global Microsoft outage",
@@ -2481,12 +2481,12 @@
      "zh": "精准预测沃什“言行”，Citadel证券预言：美联储不会对美股“视而不见”，明年3月后停止加息"
     },
     {
-     "title": "Canadian fintech hires David Merriby as CEO of future Koho Bank",
-     "link": "https://www.finextra.com/newsarticle/48891/canadian-fintech-hires-david-merriby-as-ceo-of-future-koho-bank?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Mon, 14 Dec 2026 00:01:00 GMT",
-     "summary": "Canadian fintech Koho has put together an executive team, led by American Express and Capital One veteran David Merriby, for its planned future bank.",
-     "source": "Finextra",
-     "zh": "Canadian fintech hires David Merriby as CEO of future Koho Bank"
+     "title": "Japan Inc reports most bullish sentiment in three decades",
+     "link": "https://www.ft.com/content/2b3bebcf-c6f1-499e-a272-aef47725c4e0?syn-25a6b1a6=1",
+     "pubDate": "Mon, 14 Dec 2026 02:50:56 GMT",
+     "summary": "Bank of Japan’s quarterly business confidence survey notches longest streak of optimism in 25 years",
+     "source": "Financial Times",
+     "zh": "Japan Inc reports most bullish sentiment in three decades"
     }
    ]
   },

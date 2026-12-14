@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/15 07:25:20",
+ "generated_at": "2026/12/15 07:32:06",
  "recent_days": 7,
  "industries": [
   {
@@ -505,6 +505,22 @@
    "total": 5,
    "items": [
     {
+     "title": "Which features matter most when comparing cyber risk platforms",
+     "link": "https://roboticsandautomationnews.com/2026/12/14/which-features-matter-most-when-comparing-cyber-risk-platforms/108674/",
+     "pubDate": "Mon, 14 Dec 2026 23:26:44 +0000",
+     "summary": "Third-party cyber risk platforms help security teams assess suppliers whose systems, data or services connect to their own.",
+     "source": "Robotics & Automation",
+     "zh": "Which features matter most when comparing cyber risk platforms"
+    },
+    {
+     "title": "Meet the robots helping FedEx deliver packages through the holidays",
+     "link": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/",
+     "pubDate": "Mon, 14 Dec 2026 21:06:41 +0000",
+     "summary": "Right now, FedEx is using the latest robotics and AI technologies to keep up with the holiday season rush. The post Meet the robots helping FedEx deliver packages through the holidays appeared first on The Robot Report .",
+     "source": "The Robot Report",
+     "zh": "Meet the robots helping FedEx deliver packages through the holidays"
+    },
+    {
      "title": "Georgia Tech to investigate how robots can learn like humans",
      "link": "https://roboticsandautomationnews.com/2026/12/14/georgia-tech-to-investigate-how-robots-can-learn-like-humans/108641/",
      "pubDate": "Mon, 14 Dec 2026 20:35:18 +0000",
@@ -545,14 +561,6 @@
      "zh": "ENCY Tuner 3.2 adds whole-program verification for multichannel CNC machines"
     },
     {
-     "title": "SanDisk sees automakers expanding into robotics as AI changes vehicle computing",
-     "link": "https://roboticsandautomationnews.com/2026/12/14/sandisk-sees-automakers-expanding-into-robotics-as-ai-changes-vehicle-computing/108633/",
-     "pubDate": "Mon, 14 Dec 2026 20:10:32 +0000",
-     "summary": "SanDisk predicts that automakers could become more prominent in robotics by the end of 2027, as artificial intelligence reshapes vehicle software and computing needs, according to Russell Ruben, the company’s director of technical segment marketing. Ruben’s outlook links three developments: vehicles",
-     "source": "Robotics & Automation",
-     "zh": "SanDisk sees automakers expanding into robotics as AI changes vehicle computing"
-    },
-    {
      "title": "Call for robot holiday videos 2026",
      "link": "https://robohub.org/call-for-robot-holiday-videos-2026/",
      "pubDate": "Mon, 14 Dec 2026 10:20:09 +0000",
@@ -561,12 +569,52 @@
      "zh": "Call for robot holiday videos 2026"
     },
     {
+     "title": "The hidden data problem holding back physical AI",
+     "link": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+     "pubDate": "Fri, 11 Dec 2026 22:37:08 +0000",
+     "summary": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale. The post The hidden data problem holding back physical AI appeared first on The Robot Report .",
+     "source": "The Robot Report",
+     "zh": "The hidden data problem holding back physical AI"
+    },
+    {
+     "title": "Why cataract surgery is an eye-opening challenge for robots",
+     "link": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
+     "pubDate": "Fri, 11 Dec 2026 18:52:13 +0000",
+     "summary": "Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. The post Why cataract surgery is an eye-opening challenge for robots appeared first on The Robot Report .",
+     "source": "The Robot Report",
+     "zh": "Why cataract surgery is an eye-opening challenge for robots"
+    },
+    {
      "title": "Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian",
      "link": "https://robohub.org/robot-talk-episode-174-resilient-aquatic-robots-with-nina-mahmoudian/",
      "pubDate": "Fri, 11 Dec 2026 13:52:24 +0000",
      "summary": "Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions. Nina Mahmoudian is a Professor of Mechanical Engineering at Purdue University. Her research integrates machine learning, adaptive control, mission planning, and multi-r",
      "source": "Robohub",
      "zh": "Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian"
+    },
+    {
+     "title": "How Hai Robotics doubled its contracted robots in three months",
+     "link": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+     "pubDate": "Thu, 10 Dec 2026 23:49:12 +0000",
+     "summary": "HaiPick Climb is a simplified ASRS that uses tall, mobile robots which navigate narrow aisles to pick bins up to 12 meters high (39.4 ft). The post How Hai Robotics doubled its contracted robots in three months appeared first on The Robot Report .",
+     "source": "The Robot Report",
+     "zh": "How Hai Robotics doubled its contracted robots in three months"
+    },
+    {
+     "title": "Black Forest Labs acquires mimic robotics",
+     "link": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+     "pubDate": "Thu, 10 Dec 2026 21:46:09 +0000",
+     "summary": "mimic robotics will be joining Black Forest Labs and operate as Black Forest Labs Robotics, the company's dedicated robotics division. The post Black Forest Labs acquires mimic robotics appeared first on The Robot Report .",
+     "source": "The Robot Report",
+     "zh": "Black Forest Labs acquires mimic robotics"
+    },
+    {
+     "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
+     "link": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+     "pubDate": "Thu, 10 Dec 2026 16:27:27 +0000",
+     "summary": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu. The post Teradyne Robotics sues China’s Dobot over cobot patents appeared first on The Robot Report .",
+     "source": "The Robot Report",
+     "zh": "Teradyne Robotics sues China’s Dobot over cobot patents"
     },
     {
      "title": "Can you lend me a hand? Researchers are developing wearable robotic limbs",
@@ -1241,14 +1289,6 @@
    "total": 6,
    "items": [
     {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "pubDate": "Mon, 14 Dec 2026 22:58:33 +0000",
-     "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week"
-    },
-    {
      "title": "NASA Invites Media to Boeing’s Starliner Launch",
      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
      "pubDate": "Mon, 14 Dec 2026 21:57:22 +0000",
@@ -1377,14 +1417,6 @@
      "zh": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year"
     },
     {
-     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
-     "link": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
-     "pubDate": "Sun, 13 Dec 2026 13:23:52 +0000",
-     "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC"
-    },
-    {
      "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
      "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
      "pubDate": "Sun, 13 Dec 2026 12:59:40 +0000",
@@ -1399,14 +1431,6 @@
      "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "What comes next for the Space Development Agency"
-    },
-    {
-     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
-     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
-     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
-     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
     },
     {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
@@ -1441,14 +1465,6 @@
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
     },
     {
-     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
-     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
-     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
-     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
-    },
-    {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
      "link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
      "pubDate": "Thu, 10 Dec 2026 15:36:06 +0000",
@@ -1479,6 +1495,38 @@
      "summary": "The NROL-53 mission saw a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base occurred at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches classified payload for the National Reconnaissance Office"
+    },
+    {
+     "title": "Finding the gaps in space situational awareness",
+     "link": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
+     "pubDate": "Wed, 09 Dec 2026 18:01:26 +0000",
+     "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the gaps in space situational awareness appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "Finding the gaps in space situational awareness"
+    },
+    {
+     "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
+     "link": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
+     "pubDate": "Wed, 09 Dec 2026 14:03:21 +0000",
+     "summary": "The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station.",
+     "source": "Spaceflight Now",
+     "zh": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station"
+    },
+    {
+     "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+     "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+     "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
+     "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […] The post AnySignal Launches AstroModem S1, the First SDN-Compatible Rad",
+     "source": "SpaceNews",
+     "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
+    },
+    {
+     "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+     "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+     "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
+     "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
+     "source": "SpaceNews",
+     "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
     }
    ]
   },
@@ -1704,6 +1752,14 @@
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "【钛晨报】证监会最新发声：进一步健全用好稳市机制；豆包手机助手12月14日22时下线系统级智能体服务，涉及努比亚两款机型；Anthropic CEO称公司尚无危险到无法发布的AI模型",
+     "link": "https://www.tmtpost.com/8240125.html",
+     "pubDate": "Tue, 15 Dec 2026 07:20:00 +0800",
+     "summary": "千问办公“应用”上线，首批上架20款SaaS软件；奇瑞、蔚来、江淮等拟新设合营企业，从事纯电动乘用车相关技术研发；阅文推进组织扁平化，汇报关系不超过三层；阿斯利康据报接近以超105亿美元收购Rhythm Pharmaceuticals；中央财办：要优化货币、财税、国资、金融监管等相关政策与维护资本市场稳定的协同联动，合力营造股市稳定的良好环境；2027年1月1日起，中国调整部分消费税征收环节、税目、税率；金融监管总局：加大对科技创新、“六张网”建设等领域支持力度，稳妥实施房地产发展新模式相关融资制度；外汇局：有序扩大外汇领域高水平自主开放，积极服务对外开放新格局；美团CEO王兴连续8个交易日减",
+     "source": "钛媒体",
+     "zh": "【钛晨报】证监会最新发声：进一步健全用好稳市机制；豆包手机助手12月14日22时下线系统级智能体服务，涉及努比亚两款机型；Anthropic CEO称公司尚无危险到无法发布的AI模型"
+    },
     {
      "title": "苹果 macOS 27.3 正式版发布：首次原生支持实时活动，Safari 新增垂直标签",
      "link": "https://www.ithome.com/1/041/817.htm",
@@ -1935,14 +1991,6 @@
      "summary": "Ray Gunn, Junk Head, and Klaus are among the films deserving of your eyeballs this month.",
      "source": "WIRED",
      "zh": "The 8 Best Movies to Stream Right Now (December 2026)"
-    },
-    {
-     "title": "MultiPail’s Creator Has Big Plans for His Viral Bucket",
-     "link": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/",
-     "pubDate": "Mon, 14 Dec 2026 18:03:33 +0000",
-     "summary": "The internet is losing its mind over a blue 5-gallon pail. The inventor spoke to WIRED about how his MultiPail became “Bucket 2.”",
-     "source": "WIRED",
-     "zh": "MultiPail’s Creator Has Big Plans for His Viral Bucket"
     }
    ]
   },
@@ -1952,6 +2000,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "DPReview Awards 2026: A $799 lens is Product of the Year, plus every other winner",
+     "link": "https://www.dpreview.com/articles/dpreview-awards-2026/",
+     "pubDate": "Mon, 14 Dec 2026 23:24:30 +0000",
+     "summary": "Our editors pick the best cameras and lenses of the year across six categories, with the Sony a7 V and OM System PEN taking honorable mentions for the top prize.",
+     "source": "DPReview",
+     "zh": "DPReview Awards 2026: A $799 lens is Product of the Year, plus every other winner"
+    },
     {
      "title": "Huawei Pura X Max sales reportedly pass 1.33 million units",
      "link": "https://www.gsmarena.com/huawei_pura_x_max_sales_reportedly_pass_133_million_units-news-75907.php",
@@ -2183,14 +2239,6 @@
      "summary": "Following last week’s enterprise announcement , Google today introduced its agent for personal use. The Gemini app is adding a new “Gemini agent” that serves as a continuous, proactive chat. more…",
      "source": "9to5Google",
      "zh": "‘Gemini agent’ in the Gemini app is a new continuous chat that proactively messages you"
-    },
-    {
-     "title": "Samsung reportedly moves HBM4E mass production up to March",
-     "link": "https://www.gsmarena.com/samsung_reportedly_moves_hbm4e_mass_production_up_to_march-news-75906.php",
-     "pubDate": "Mon, 14 Dec 2026 17:31:02 +0100",
-     "summary": "Samsung started shipping HBM4 memory back in February, becoming the first to do so, and in May it began shipping samples of its successor, HBM4E. Today, a report from Korea suggests that it will also be the first memory maker to mass produce HBM4E, in March 2027. The company had previously said it w",
-     "source": "GSMArena",
-     "zh": "Samsung reportedly moves HBM4E mass production up to March"
     }
    ]
   },
@@ -2201,12 +2249,52 @@
    "total": 13,
    "items": [
     {
+     "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+     "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+     "pubDate": "Mon, 14 Dec 2026 23:28:34 GMT",
+     "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+     "source": "CNBC",
+     "zh": "Oracle beats on earnings and guidance as cloud revenue jumps 80%"
+    },
+    {
+     "title": "甲骨文2027财年第二季度总营收221亿美元，同比增长38%",
+     "link": "https://finance.eastmoney.com/news/11228,202612153955101157.html",
+     "pubDate": "Tue, 15 Dec 2026 07:19:24 +0800",
+     "summary": "当地时间12月1日， 甲骨文 公布 2027财年 第二季度财报，营收与利润均实现强劲增长。公司第二季度 总营收同比增长38%，达到221亿美元 ；云业务营收同比增长80%，达到143亿美元。其中， 云基础设施营收增长146%，达100亿美元 ；云应用营收增长10%，达43亿美元。 软件业务营收同比下降4%，至56亿美元；硬件业务营收同比下降7%，至0.7亿美元。 甲骨文 表示，这反映出客户正持续从本地部署环境向云端迁移。服务业务营收同比下降2%，至14.4亿美元。 在云基础设施和云应用业务广泛需求的持续推动下， 甲骨文 的 GAAP营业利润同比增长57%，达到74亿美元 ；非GAAP营业利润同",
+     "source": "东方财富股票",
+     "zh": "甲骨文2027财年第二季度总营收221亿美元，同比增长38%"
+    },
+    {
      "title": "华尔街见闻早餐FM-Radio | 2026年12月15日",
      "link": "https://wallstreetcn.com/articles/3788090",
      "pubDate": "Tue, 15 Dec 2026 07:19:12 +0800",
      "summary": "华见早安之声 要闻精选 中国 习近平出席二十国集团领导人第二十一次峰会并发表重要讲话。 中国11月新增社融1.6万亿元，新增人民币贷款2200亿元，M2-M1剪刀差扩大。 财政部主管媒体：消费税部分品目征收环节后移，稳妥推进消费税收下划地方。 中央财办有关负责同志详解2026年中央经济工作会议精神：首次单独强调就业优先政策，充分发挥中央汇金公司类“平准基金”功能，关键时刻该出手时就出手。 证监会：坚持稳字当头，加力发挥“国家队”稳市作用，支持新型消费、现代服务业以及传统产业等领域优质企业融资发展。 加速“国芯配国模”，昇腾携手DeepSeek、Kimi等迈向“原生共建”。 45秒直出、价格不到",
      "source": "华尔街见闻",
      "zh": "华尔街见闻早餐FM-Radio | 2026年12月15日"
+    },
+    {
+     "title": "OpenAI发布新模型 32只概念股12月以来日均成交额环比增长10%以上",
+     "link": "https://finance.eastmoney.com/news/11215,202612153955100582.html",
+     "pubDate": "Tue, 15 Dec 2026 07:18:22 +0800",
+     "summary": "OpenAI发布新模型GPT-6.3 Astra，首次具备直接感知动态与声音的能力，并理解声音与画面的对应关系。今年国产大模型也持续迭代升级，进一步强化了多项核心能力。证券时报·数据宝统计，截至12月14日收盘，AI大模型概念股合计A股市值为1.33万亿元。12月以来，日均成交额环比增长10%以上的AI大模型概念股有32只。资金层面，数据宝统计，上述32只成交活跃度提升的AI大模型概念股中，截至12月14日收盘，12月以来机构资金净买入逾1亿元的有5只，分别是 利欧股份 、 云鼎科技 、 盛视科技 、 中科金财 、 竞业达 。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "OpenAI发布新模型 32只概念股12月以来日均成交额环比增长10%以上"
+    },
+    {
+     "title": "美团CEO王兴，套现超8亿港元",
+     "link": "https://finance.eastmoney.com/news/11223,202612153955101485.html",
+     "pubDate": "Tue, 15 Dec 2026 07:17:46 +0800",
+     "summary": "美团CEO王兴再次减持 理想汽车 。 12月14日，据港交所披露文件显示，美团创始人、 理想汽车 非执行董事王兴，在12月1日至10日期间， 连续8个交易日卖出 理想汽车 A类普通股，累计约1866.82万股，套现约8.28亿港元 。 港交所披露信息显示，12月1日王兴以每股47.0528港元的均价减持276.83万股；12月4日单日减持规模最大，以44.58港元均价卖出400万股，套现约1.78亿港元。12月10日，以41.6384港元均价卖出146.25万股。王兴持有的理想 汽车 A类普通股的比例 从21.44%降至20.36% 。 据Wind，理想 汽车 港股年内累计跌幅近三成，11月2",
+     "source": "东方财富股票",
+     "zh": "美团CEO王兴，套现超8亿港元"
+    },
+    {
+     "title": "OpenAI推出电脑交互界面Skydive，支持语音实时操控电脑",
+     "link": "https://finance.eastmoney.com/news/1416,202612153955100145.html",
+     "pubDate": "Tue, 15 Dec 2026 07:17:24 +0800",
+     "summary": "当地时间12月14日，OpenAI推出电脑交互界面Skydive，支持用户以语音或文字指令实时操控电脑，操作速度较原有电脑使用能力提升十倍以上。该功能率先在Mac版ChatGPT桌面端逐步推送，面向欧洲经济区、英国、瑞士以外的ChatGPT Pro用户以及全球全部Business Premium商业高级用户；公司计划后续落地Windows版本并扩大开放地区范围。Skydive依托GPT-6系列模型，可识别屏幕画面、跨应用点击与输入，用户可实时干预、调整任务方向。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "OpenAI推出电脑交互界面Skydive，支持语音实时操控电脑"
     },
     {
      "title": "十二家券商增资境外子公司 国际业务逐渐成为收入增长来源",
@@ -2225,28 +2313,12 @@
      "zh": "地缘溢价逐步退潮 明年油价运行中枢或有所下移"
     },
     {
-     "title": "摩根士丹利将澳大利亚国民银行目标价下调2.9%至每股33.00澳元",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955099723.html",
-     "pubDate": "Tue, 15 Dec 2026 07:13:12 +0800",
-     "summary": "摩根士丹利 将澳大利亚国民 银行 目标价下调2.9%至每股33.00澳元。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "摩根士丹利将澳大利亚国民银行目标价下调2.9%至每股33.00澳元"
-    },
-    {
-     "title": "2027年消费税调整 变化在哪？",
-     "link": "https://finance.eastmoney.com/news/1352,202612153955096762.html",
-     "pubDate": "Tue, 15 Dec 2026 07:13:06 +0800",
-     "summary": "财政部、海关总署、税务总局12月14日发布公告： 2027年1月1日起 ，小 汽车 、 摩托车 、游艇、其他贵重首饰和珠宝玉石的消费税， 从生产、进口环节后移到零售环节 ；烟花爆竹调整为生产、批发两个环节征收。 纳税人还是 汽车 4S店、珠宝店这些销售方，消费者不需要自行申报纳税。 我国消费税自1994年起开征，以前基本由生产厂家缴纳，税额计入商品成本。消费者买商品付的钱本来就是含税价，所以平时感觉不到这笔税的存在。这次是把征收环节后移， 不是新增税种 。15个税目里，动的是其中5个。 普通纯电车本来就不缴消费税 ，不受这次调整影响。受影响的主要是燃油车和插电式混合动力 乘用车 。100万元以",
-     "source": "东方财富股票",
-     "zh": "2027年消费税调整 变化在哪？"
-    },
-    {
-     "title": "今日数据精选：上海AI岗位招聘增幅超250%；视频大模型价格战开打",
-     "link": "https://finance.eastmoney.com/news/11134,202612153955098727.html",
-     "pubDate": "Tue, 15 Dec 2026 07:12:41 +0800",
-     "summary": "【宏观经济及政策】 明年起，我国将调整消费税部分应税消费品征收环节 12月14日，财政部、海关总署、税务总局对外发布公告，明确 自2027年1月1日起 ，调整消费税部分应税消费品征收环节、税目、税率。根据此次发布的公告， 自2027年1月1日起 ，小 汽车 、 摩托车 、游艇、其他贵重首饰和珠宝玉石的征收环节，由生产（进口）环节后移至零售环节；鞭炮焰火（此次税目调整为烟花爆竹）的征收环节，由生产环节调整为生产和批发 双环 节。此外，公告还对部分税目、税率进行了调整优化。（ 新华网 ） 央行：前十一个月人民币贷款增加11.64万亿元 12月14日，央行数据显示，11月末，本外币贷款余额287.4",
-     "source": "东方财富股票",
-     "zh": "今日数据精选：上海AI岗位招聘增幅超250%；视频大模型价格战开打"
+     "title": "US in talks to sell F-35 jets to Turkey after Russia missile pledge, Trump says",
+     "link": "https://www.ft.com/content/83ff11d8-be45-4821-b7db-2ee32900dd04?syn-25a6b1a6=1",
+     "pubDate": "Mon, 14 Dec 2026 23:13:48 GMT",
+     "summary": "US president says Ankara will give up S-400 missiles after meeting with Recep Tayyip Erdoğan at G20 summit",
+     "source": "Financial Times",
+     "zh": "US in talks to sell F-35 jets to Turkey after Russia missile pledge, Trump says"
     },
     {
      "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
@@ -2257,20 +2329,28 @@
      "zh": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part"
     },
     {
-     "title": "调研 | 骑手保障横跨劳动权益与城市公共服务，协同治理仍需加强",
-     "link": "https://finance.eastmoney.com/news/1355,202612153955098877.html",
-     "pubDate": "Tue, 15 Dec 2026 07:10:47 +0800",
-     "summary": "算法规则与申诉处理、社区商场配送通行是各类骑手共同排在前两位的改善事项； 对于需要晚间订单增加收入的骑手来说，接孩子和跑单有时难以兼顾； 在有随迁子女的骑手家庭中，约三分之一面临学费等 教育 支出困难； 社保方面，缴费档位、参保方式和办理流程等信息，都会影响骑手实际的参保安排。 近日，复旦大学经济学院宋弘教授团队与上观智库联合发布研究报告《订单之外：新就业形态下骑手的群体多样性与保障需求研究》（以下简称《报告》）。《报告》结合骑手问卷、城市汇总数据及上海、合肥等地多个站点的骑手访谈，梳理骑手在工作、家庭生活和社会保障方面的现实需求。 从配送通行、休息就餐，到看病、住房、子女 教育 和社保办理，",
-     "source": "东方财富股票",
-     "zh": "调研 | 骑手保障横跨劳动权益与城市公共服务，协同治理仍需加强"
+     "title": "中际旭创：已就涉及公司管理层不实信息向公安机关报案",
+     "link": "https://stock.eastmoney.com/news/11215,202612153955099078.html",
+     "pubDate": "Tue, 15 Dec 2026 07:09:24 +0800",
+     "summary": "12月15日凌晨， 中际旭创 发布声明：公司关注到，2026年12月14日晚间，部分网络平台出现涉及公司管理层的不实信息，相关内容被传播扩散，引发市场关注。对此，公司高度重视，并已第一时间开展核查。现就有关情况郑重声明如下： 一、相关网络传闻均不属实。 经核实，网络传播的涉及公司管理层的相关信息均无事实依据，系恶意编造的不实信息。此类信息不仅严重损害公司及管理层个人声誉，也扰乱了正常的市场信息传播秩序。 二、公司已采取法律措施，坚决维护合法权益。 针对上述恶意编造、传播不实信息的行为，公司已向公安机关报案，并对相关信息及传播线索进行了证据留存与保全。公司将持续跟进相关事项，并依据法律法规追究相",
+     "source": "东方财富资讯",
+     "zh": "中际旭创：已就涉及公司管理层不实信息向公安机关报案"
     },
     {
-     "title": "Trump says US and Turkey agree a deal on F-35 jets",
+     "title": "贾跃亭All in具身机器人！2027年出货或翻倍 多股业绩倍增可期(名单)",
+     "link": "https://finance.eastmoney.com/news/11822,202612153955093640.html",
+     "pubDate": "Tue, 15 Dec 2026 07:07:51 +0800",
+     "summary": "贾跃亭宣布FF不再造车、全面转向具身 机器人 ，人形 机器人 赛道再添变量。 机构预计，2027年全球人形 机器人 出货量有望翻倍至20万台。 FF弃车入局，产业预期再升温 12月14日，贾跃亭在其个人 微博 发文表示，12年来其在美国造车累计投入近40亿美元，经过长期考量并与团队反复商议， 法拉第未来 （FF）正式决定 放弃整车制造业务、不再造车 。后续FFAI将和控股子公司FFR构建分工协同的双上市公司体系：FFAI聚焦Physical AI 机器人 产业链AI技术、AI视舱平台应用，同步推进相关投融资与产业合作；FFR则专注\"四核全智\"EAI 机器人 生态建设。FFAI计划将整车业务及相",
+     "source": "东方财富资讯",
+     "zh": "贾跃亭All in具身机器人！2027年出货或翻倍 多股业绩倍增可期(名单)"
+    },
+    {
+     "title": "UK PM warns world ‘possibly weeks away’ from dangerous AI incident",
      "link": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
      "pubDate": "Mon, 14 Dec 2026 23:05:51 GMT",
-     "summary": "Burnham hosts meeting with tech leaders on eve of summit in Miami",
+     "summary": "Andy Burnham met with tech leaders ahead of G20 summit in Miami",
      "source": "Financial Times",
-     "zh": "Trump says US and Turkey agree a deal on F-35 jets"
+     "zh": "UK PM warns world ‘possibly weeks away’ from dangerous AI incident"
     },
     {
      "title": "芯片股领跌拖累美股，标普、道指跌入调整区间，英伟达创年内新低，美债走强，黄金下跌",
@@ -2321,6 +2401,14 @@
      "zh": "Village Super Market approves $10M share buyback program"
     },
     {
+     "title": "Judge dismisses criminal leak case against James Comey",
+     "link": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+     "pubDate": "Mon, 14 Dec 2026 22:42:01 GMT",
+     "summary": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
+     "source": "CNBC",
+     "zh": "Judge dismisses criminal leak case against James Comey"
+    },
+    {
      "title": "Gold price extends retreat on strong dollar, outlook for more Fed rate hikes",
      "link": "https://seekingalpha.com/news/4682381-gold-price-extends-retreat-on-strong-dollar-outlook-for-more-fed-rate-hikes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 14 Dec 2026 17:40:04 -0500",
@@ -2343,6 +2431,14 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Worthington Enterprises Q2 2027 Earnings Preview"
+    },
+    {
+     "title": "Apple delays AI listening features for Apple Watch to &apos;address feedback&apos;",
+     "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+     "pubDate": "Mon, 14 Dec 2026 22:27:41 GMT",
+     "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
+     "source": "CNBC",
+     "zh": "Apple delays AI listening features for Apple Watch to &apos;address feedback&apos;"
     },
     {
      "title": "45秒直出、价格不到竞品一半！可灵4.5预览版突袭上线",
@@ -2391,54 +2487,6 @@
      "summary": "A contrarian analysis of stock-market timers’ sentiment indicates things need to get worse before they’ll get better",
      "source": "MarketWatch",
      "zh": "Why this stock-market correction still hasn’t hit bottom"
-    },
-    {
-     "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
-     "link": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
-     "pubDate": "Mon, 14 Dec 2026 21:52:00 GMT",
-     "summary": "The latest bout of weakness in the U.S. stock market Monday pushed major indexes like the S&P 500 and the Nasdaq Composite past a critical, make-or-break threshold.",
-     "source": "MarketWatch",
-     "zh": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead"
-    },
-    {
-     "title": "黄仁勋G20晚宴行程一波三折：从未列入宾客名单、据悉受邀但不出席，到最新消息称将赴宴",
-     "link": "https://wallstreetcn.com/articles/3788078",
-     "pubDate": "Tue, 15 Dec 2026 05:50:28 +0800",
-     "summary": "短短数小时内，围绕英伟达CEO黄仁勋是否出席特朗普G20峰会晚宴的消息接连出现反转。 美东时间12月14日周一，彭博援引知情人士报道称， 英伟达首席执行官黄仁勋预计将在佛罗里达州南部举行的二十国集团（G20）峰会期间，出席美国总统特朗普与其他G20领导人共同参加的晚宴。 当天早些时候，福克斯新闻披露了由白宫官员提供的晚宴初步宾客名单。 名单汇集了美国科技界多位重量级人物，包括特斯拉CEO马斯克、OpenAI CEO奥特曼、Anthropic CEO阿莫迪、谷歌CEO皮查伊以及苹果执行董事长库克。 然而，作为全球AI芯片领域的领军企业，英伟达及其CEO黄仁勋均未出现在这份初步名单上。 随后，美国",
-     "source": "华尔街见闻",
-     "zh": "黄仁勋G20晚宴行程一波三折：从未列入宾客名单、据悉受邀但不出席，到最新消息称将赴宴"
-    },
-    {
-     "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
-     "link": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
-     "pubDate": "Mon, 14 Dec 2026 21:39:00 GMT",
-     "summary": "Fresh production delays are in stock for Boeing, this time impacting a new model of one of its most storied, and massive, airplanes.",
-     "source": "MarketWatch",
-     "zh": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp"
-    },
-    {
-     "title": "Oracle’s shares jump after earnings beat and new cloud deals",
-     "link": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
-     "pubDate": "Mon, 14 Dec 2026 21:30:00 GMT",
-     "summary": "New cloud contracts with Google and Meta are giving investors confidence in Oracle’s AI push",
-     "source": "MarketWatch",
-     "zh": "Oracle’s shares jump after earnings beat and new cloud deals"
-    },
-    {
-     "title": "OpenAI再推重磅新功能 用户开口就能让ChatGPT操控电脑",
-     "link": "https://stock.eastmoney.com/news/1416,202612153955058432.html",
-     "pubDate": "Tue, 15 Dec 2026 04:49:54 +0800",
-     "summary": "周一（12月14日），OpenAI宣布推出名为Skydive的全新AI交互界面，用户只需通过语音发出指令，就能让ChatGPT代替自己操作电脑。 根据OpenAI发布的新闻稿，Skydive能够实时识别用户电脑屏幕上的内容，并在不同应用程序之间切换，执行点击、打字等操作。用户可以全程观察AI的操作，并随时提出修改意见。 OpenAI表示，得益于GPT-6系列模型在电脑操作速度和准确性等方面取得的进展，Skydive的操作速度已达到ChatGPT现有电脑操控功能的10倍以上。 OpenAI首席执行官萨姆·奥尔特曼（Sam Altman）在一段预录视频中表示，“你可以用一种全新的方式与电脑协作。我",
-     "source": "东方财富资讯",
-     "zh": "OpenAI再推重磅新功能 用户开口就能让ChatGPT操控电脑"
-    },
-    {
-     "title": "Putin appearance at G20 overshadows Trump’s Miami summit",
-     "link": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1",
-     "pubDate": "Mon, 14 Dec 2026 20:11:51 GMT",
-     "summary": "Russian president’s hardline comments condemned by European leaders",
-     "source": "Financial Times",
-     "zh": "Putin appearance at G20 overshadows Trump’s Miami summit"
     }
    ]
   },

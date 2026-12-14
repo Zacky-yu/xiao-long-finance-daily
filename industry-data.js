@@ -1914,14 +1914,6 @@ window.INDUSTRY_DATA = {
      "zh": "B轮投资人：项目很红，我很穷"
     },
     {
-     "title": "微星 MPG OLED 322URDY24 显示器上市：UHD 240Hz 双模，5799 元",
-     "link": "https://www.ithome.com/1/041/481.htm",
-     "pubDate": "Mon, 14 Dec 2026 05:38:42 GMT",
-     "summary": "IT之家 12 月 14 日消息，微星 (MSI) 显示器新品 MPG OLED 322URDY24 现已上市。其基于 31.46\" &nbsp;四层串联 WOLED 面板， 支持 UHD 240Hz / FHD 480Hz 双模切换 ，售价 5,799 元。 京东 微星 MPG OLED 322URDY24 显示器 5799 元 直达链接 这款显示器 获得 VESA DisplayHDR True Black 500 与 ClearMR 13000 认证 ；覆盖 PureBlack 无雾度光学层；SDR 亮度 335nits、HDR 峰值亮度 1500nits；色域 99.5% DCI-P3",
-     "source": "IT之家",
-     "zh": "微星 MPG OLED 322URDY24 显示器上市：UHD 240Hz 双模，5799 元"
-    },
-    {
      "title": "Downdetector: thousands of US users report that Instagram, Facebook, Muse, and WhatsApp have been down since around 11:36pm ET (Bipasha Dey/Reuters)",
      "link": "https://www.techmeme.com/261214/p2#a261214p2",
      "pubDate": "Mon, 14 Dec 2026 00:35:00 -0500",

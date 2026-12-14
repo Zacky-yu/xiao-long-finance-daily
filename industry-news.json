@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/15 03:52:20",
+ "generated_at": "2026/12/15 04:12:44",
  "recent_days": 7,
  "industries": [
   {
@@ -1049,6 +1049,22 @@
    "total": 7,
    "items": [
     {
+     "title": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing",
+     "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
+     "pubDate": "Mon, 14 Dec 2026 15:05:00 -0500",
+     "summary": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie&rsquo;s blockbuster biologic Skyrizi, lifting Oruka&rsquo;s market value past $7 billion.",
+     "source": "BioPharma Dive",
+     "zh": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing"
+    },
+    {
+     "title": "Bristol Myers’ latest setback puts its future in cardiovascular medicine in question",
+     "link": "https://endpoints.news/bristol-myers-latest-setback-puts-its-future-in-cardiovascular-medicine-in-question/",
+     "pubDate": "Mon, 14 Dec 2026 19:53:11 +0000",
+     "summary": "For decades, cardiovascular medicine has been a mainstay for Bristol Myers Squibb. Its best-selling drug, the blood thinner Eliquis, accounted for nearly a third of its revenues last year. Before that, the antiplatelet pill Plavix ...",
+     "source": "Endpoints News",
+     "zh": "Bristol Myers’ latest setback puts its future in cardiovascular medicine in question"
+    },
+    {
      "title": "STAT+: Who’s making nine figures in health care, and the hospital scene in GTA 6",
      "link": "https://www.statnews.com/2026/12/14/health-care-ceo-compensation-humana-medicare-advantage-strategy-health-care-inc/?utm_campaign=rss",
      "pubDate": "Mon, 14 Dec 2026 19:37:06 +0000",
@@ -1153,14 +1169,6 @@
      "zh": "STAT+: Capricor Therapeutics replaces CEO following FDA rejection"
     },
     {
-     "title": "Oruka surges after it touts yearly data for Skyrizi challenger, pushes up Phase 3 trial",
-     "link": "https://endpoints.news/oruka-surges-after-it-touts-yearly-data-for-skyrizi-challenger-pushes-up-phase-3-trial/",
-     "pubDate": "Mon, 14 Dec 2026 14:51:17 +0000",
-     "summary": "Oruka Therapeutics released a small but promising long-term dataset on Monday suggesting its experimental psoriasis drug could challenge the dominance of AbbVie’s Skyrizi. The biotech said 89% (25 of 28) of ...",
-     "source": "Endpoints News",
-     "zh": "Oruka surges after it touts yearly data for Skyrizi challenger, pushes up Phase 3 trial"
-    },
-    {
      "title": "STAT+: Pharmalittle: We’re reading about a nearing AstraZeneca deal, U.K. rules on mRNA cancer therapies, and more",
      "link": "https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/?utm_campaign=rss",
      "pubDate": "Mon, 14 Dec 2026 14:28:32 +0000",
@@ -1215,14 +1223,6 @@
      "summary": "About one-third of adults with SCD develop pulmonary hypertension, chronic kidney disease, or both, which puts them at higher risk of hospitalization and death. Led by investigators at the University of Maryland School of Medicine, the study reports a 34% reduction in hospitalizations, deaths, and e",
      "source": "GEN",
      "zh": "Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Disease"
-    },
-    {
-     "title": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
-     "link": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
-     "pubDate": "Fri, 11 Dec 2026 12:12:00 -0500",
-     "summary": "The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Elsewhere, Alumis turned to layoffs while MBX scored with its monthly obesity drug.",
-     "source": "BioPharma Dive",
-     "zh": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO"
     },
     {
      "title": "Parkinson’s-Related Protein Changes Linked to Early Cognitive Decline and Potential Drug Targets",
@@ -1297,20 +1297,20 @@
      "zh": "NASA Data to Discovery Challenge"
     },
     {
-     "title": "Canon EOS R1 review: Is the Canon EOS R1 everything astrophotographers dream of?",
-     "link": "https://www.space.com/stargazing/skywatching-kit/canon-eos-r1-review-is-the-canon-eos-r1-everything-astrophotographers-dream-of",
-     "pubDate": "Mon, 14 Dec 2026 14:00:00 +0000",
-     "summary": "The Canon EOS R1 is an impressive flagship camera built for sports and wildlife photography, but it’s no slouch for astrophotography.",
-     "source": "Space.com",
-     "zh": "Canon EOS R1 review: Is the Canon EOS R1 everything astrophotographers dream of?"
-    },
-    {
      "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
      "link": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
      "pubDate": "Mon, 14 Dec 2026 14:00:00 +0000",
      "summary": "SpaceX didn't launch a single Starlink mission with its Falcon 9 rocket in November, the first time such a drought had occurred since November 2022.",
      "source": "Space.com",
      "zh": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth"
+    },
+    {
+     "title": "Canon EOS R1 review: Is the Canon EOS R1 everything astrophotographers dream of?",
+     "link": "https://www.space.com/stargazing/skywatching-kit/canon-eos-r1-review-is-the-canon-eos-r1-everything-astrophotographers-dream-of",
+     "pubDate": "Mon, 14 Dec 2026 14:00:00 +0000",
+     "summary": "The Canon EOS R1 is an impressive flagship camera built for sports and wildlife photography, but it’s no slouch for astrophotography.",
+     "source": "Space.com",
+     "zh": "Canon EOS R1 review: Is the Canon EOS R1 everything astrophotographers dream of?"
     },
     {
      "title": "ILRS Member Kazakhstan Joins the Artemis Accords",
@@ -1713,6 +1713,14 @@
    "total": 18,
    "items": [
     {
+     "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+     "link": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+     "pubDate": "Mon, 14 Dec 2026 19:47:27 +0000",
+     "summary": "Tooling and permissions issues led to a delay in automated recovery.",
+     "source": "Ars Technica",
+     "zh": "A month after declaring \"Code Red,\" Microsoft suffers another outage"
+    },
+    {
      "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
      "link": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
      "pubDate": "Mon, 14 Dec 2026 19:42:07 +0000",
@@ -1764,7 +1772,7 @@
      "title": "Skydive",
      "link": "https://openai.com/index/meet-skydive/",
      "pubDate": "Mon, 14 Dec 2026 19:02:44 +0000",
-     "summary": "Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 191 # Comments: 135",
+     "summary": "Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 277 # Comments: 230",
      "source": "Hacker News",
      "zh": "Skydive"
     },
@@ -1796,7 +1804,7 @@
      "title": "Simulating iOS and Android",
      "link": "https://peachsim.com/why",
      "pubDate": "Mon, 14 Dec 2026 18:45:56 +0000",
-     "summary": "Article URL: https://peachsim.com/why Comments URL: https://news.ycombinator.com/item?id=50894740 Points: 20 # Comments: 0",
+     "summary": "Article URL: https://peachsim.com/why Comments URL: https://news.ycombinator.com/item?id=50894740 Points: 33 # Comments: 2",
      "source": "Hacker News",
      "zh": "Simulating iOS and Android"
     },
@@ -1804,7 +1812,7 @@
      "title": "Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%",
      "link": "https://jobs.mobiusengine.ai/research/manager-jobs",
      "pubDate": "Mon, 14 Dec 2026 18:43:02 +0000",
-     "summary": "Article URL: https://jobs.mobiusengine.ai/research/manager-jobs Comments URL: https://news.ycombinator.com/item?id=50894685 Points: 14 # Comments: 13",
+     "summary": "Article URL: https://jobs.mobiusengine.ai/research/manager-jobs Comments URL: https://news.ycombinator.com/item?id=50894685 Points: 16 # Comments: 19",
      "source": "Hacker News",
      "zh": "Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%"
     },
@@ -1820,7 +1828,7 @@
      "title": "Permission received from Arm to keep running this site",
      "link": "https://arm.jonpalmisc.com/?date=20261214",
      "pubDate": "Mon, 14 Dec 2026 18:28:49 +0000",
-     "summary": "Article URL: https://arm.jonpalmisc.com/?date=20261214 Comments URL: https://news.ycombinator.com/item?id=50894458 Points: 335 # Comments: 39",
+     "summary": "Article URL: https://arm.jonpalmisc.com/?date=20261214 Comments URL: https://news.ycombinator.com/item?id=50894458 Points: 366 # Comments: 44",
      "source": "Hacker News",
      "zh": "Permission received from Arm to keep running this site"
     },
@@ -1884,7 +1892,7 @@
      "title": "No home",
      "link": "https://ethanmarcotte.com/wrote/no-home/",
      "pubDate": "Mon, 14 Dec 2026 18:15:13 +0000",
-     "summary": "Article URL: https://ethanmarcotte.com/wrote/no-home/ Comments URL: https://news.ycombinator.com/item?id=50894248 Points: 73 # Comments: 22",
+     "summary": "Article URL: https://ethanmarcotte.com/wrote/no-home/ Comments URL: https://news.ycombinator.com/item?id=50894248 Points: 87 # Comments: 30",
      "source": "Hacker News",
      "zh": "No home"
     },
@@ -1900,7 +1908,7 @@
      "title": "I cut GTA Online loading times by 70% (2021)",
      "link": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
      "pubDate": "Mon, 14 Dec 2026 18:00:33 +0000",
-     "summary": "Article URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/ Comments URL: https://news.ycombinator.com/item?id=50893962 Points: 78 # Comments: 21",
+     "summary": "Article URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/ Comments URL: https://news.ycombinator.com/item?id=50893962 Points: 90 # Comments: 24",
      "source": "Hacker News",
      "zh": "I cut GTA Online loading times by 70% (2021)"
     },
@@ -1943,14 +1951,6 @@
      "summary": "Evidence suggests they identify an upper bounds on the best possible result.",
      "source": "Ars Technica",
      "zh": "Monkeys solve the \"knapsack problem\" using approaches like algorithms"
-    },
-    {
-     "title": "Mexican Cattle Ranchers Are Using Kalshi to Hedge Against Screwworms",
-     "link": "https://www.wired.com/story/mexican-cattle-ranchers-are-using-kalshi-to-hedge-against-screwworms/",
-     "pubDate": "Mon, 14 Dec 2026 17:03:51 +0000",
-     "summary": "A flesh-eating parasite has disrupted the cross-border cattle trade. Now, ranchers are wagering on when they could sell their livestock to the US.",
-     "source": "WIRED",
-     "zh": "Mexican Cattle Ranchers Are Using Kalshi to Hedge Against Screwworms"
     }
    ]
   },
@@ -1960,6 +1960,46 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "WhatsApp is getting a useful new calendar integration on iOS",
+     "link": "https://9to5mac.com/2026/12/14/whatsapp-is-getting-a-useful-new-calendar-integration-on-ios/",
+     "pubDate": "Mon, 14 Dec 2026 20:06:02 +0000",
+     "summary": "Users who rely on WhatsApp for work-related calls will soon be able to schedule them directly from select calendar platforms. Here are the details. more…",
+     "source": "9to5Mac",
+     "zh": "WhatsApp is getting a useful new calendar integration on iOS"
+    },
+    {
+     "title": "iOS 27.3 has fixes for 100+ security issues on iPhone, details here",
+     "link": "https://9to5mac.com/2026/12/14/ios-27-3-has-fixes-for-100-security-issues-on-iphone-details-here/",
+     "pubDate": "Mon, 14 Dec 2026 20:00:30 +0000",
+     "summary": "Apple released iOS 27.3 today with many new features for iPhone , but also a huge list of security fixes. Here’s what’s fixed in iOS 27.3. more…",
+     "source": "9to5Mac",
+     "zh": "iOS 27.3 has fixes for 100+ security issues on iPhone, details here"
+    },
+    {
+     "title": "LineageOS brings Android 17 to the Odin 3 Portal and Retroid Pocket Duo",
+     "link": "https://www.androidauthority.com/lineageos-24-android-17-odin-3-portal-retroid-pocket-duo-3746290/",
+     "pubDate": "Mon, 14 Dec 2026 20:00:05 +0000",
+     "summary": "The two gaming handhelds now have another avenue for software updates.",
+     "source": "Android Authority",
+     "zh": "LineageOS brings Android 17 to the Odin 3 Portal and Retroid Pocket Duo"
+    },
+    {
+     "title": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
+     "link": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
+     "pubDate": "Mon, 14 Dec 2026 19:51:45 +0000",
+     "summary": "If you opt in, these features will eventually turn the Series 12 and Ultra 4 into always-listening devices.",
+     "source": "Engadget",
+     "zh": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models"
+    },
+    {
+     "title": "Monday’s Android app deals and freebies: Balatro, SENTINEL 519, Branch Line, more",
+     "link": "https://9to5toys.com/2026/12/14/todays-highlight-google-play-deals-61/",
+     "pubDate": "Mon, 14 Dec 2026 19:33:30 +0000",
+     "summary": "Today’s best Google Play app and game deals are ready, including SENTINEL 519: SAGA – GENESIS, Balatro, RPG Asdivine Dios, Tokyo Debunker: Urban Legends, Paths & Danger, Branch Line, Duriano, and more. Just be sure to dive into the Amazon all-time low on Galaxy Watch 9 and Galaxy Watch Ultra 2 at up",
+     "source": "9to5Google",
+     "zh": "Monday’s Android app deals and freebies: Balatro, SENTINEL 519, Branch Line, more"
+    },
     {
      "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
      "link": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
@@ -2073,36 +2113,12 @@
      "zh": "Libernovo’s Omni Pro office chair adjusted to me way before I could do the same"
     },
     {
-     "title": "iPhone Handoff now rolling out on Verizon for $10 per month",
-     "link": "https://9to5mac.com/2026/12/14/iphone-handoff-now-rolling-out-on-verizon-for-10-per-month/",
-     "pubDate": "Mon, 14 Dec 2026 18:29:50 +0000",
-     "summary": "Apple’s clever new iPhone Handoff features is now available on Verizon. Verizon marks the second carrier in the United States to support the feature, following T-Mobile, which has supported iPhone Handoff since launch. 9to5Mac is supported by Sony : Score Sony’s latest Bravia 6 OLED TVs at up to $1,",
-     "source": "9to5Mac",
-     "zh": "iPhone Handoff now rolling out on Verizon for $10 per month"
-    },
-    {
-     "title": "Here are Apple’s full iOS 27.3 release notes for iPhone",
-     "link": "https://9to5mac.com/2026/12/14/ios-27-3-release-notes/",
-     "pubDate": "Mon, 14 Dec 2026 18:25:43 +0000",
-     "summary": "Apple has released iOS 27.3 for iPhone with a redesigned Health app, Vertical Tabs in Safari, and a long list of new tricks for Siri AI. Here are Apple’s full iOS 27.3 release notes. more…",
-     "source": "9to5Mac",
-     "zh": "Here are Apple’s full iOS 27.3 release notes for iPhone"
-    },
-    {
      "title": "Android Auto’s big redesign has a treat for music lovers: Dolby Atmos",
      "link": "https://www.androidauthority.com/android-auto-dolby-atmos-3746240/",
      "pubDate": "Mon, 14 Dec 2026 18:16:31 +0000",
      "summary": "This upgrade is music to your ears.",
      "source": "Android Authority",
      "zh": "Android Auto’s big redesign has a treat for music lovers: Dolby Atmos"
-    },
-    {
-     "title": "5 hidden Tesla features you probably didn't realize existed",
-     "link": "https://www.engadget.com/2339584/tesla-hidden-features-didnt-realize-existed/",
-     "pubDate": "Mon, 14 Dec 2026 18:15:00 +0000",
-     "summary": "Most people know about supervised self-driving and Sentry Mode, but these hidden functions can make your Tesla even better, especially if you valet it often.",
-     "source": "Engadget",
-     "zh": "5 hidden Tesla features you probably didn't realize existed"
     },
     {
      "title": "Deals: Sony wireless headphones (over-ear and TWS) are on sale at Amazon US",
@@ -2119,14 +2135,6 @@
      "summary": "The Sonos Roam 2 is 22% off on Amazon, the speaker that works over Wi-Fi at home and Bluetooth away.",
      "source": "Android Authority",
      "zh": "Sonos Roam 2 drops $40, back to its Black Friday price"
-    },
-    {
-     "title": "Save $350 on the Roborock Qrevo 2 Pro robot vacuum and mop",
-     "link": "https://www.androidauthority.com/roborock-qrevo-2-pro-deal-3746227/",
-     "pubDate": "Mon, 14 Dec 2026 17:25:10 +0000",
-     "summary": "The Roborock Qrevo 2 Pro is 44% off on Amazon, matching its lowest price so far.",
-     "source": "Android Authority",
-     "zh": "Save $350 on the Roborock Qrevo 2 Pro robot vacuum and mop"
     },
     {
      "title": "Gemini agent will soon get Google Messages access as Gemini Live goes agentic",
@@ -2169,14 +2177,6 @@
      "zh": "Review: AAWireless Nano is the tiny wireless Android Auto adapter my car needed"
     },
     {
-     "title": "The excellent Nothing Headphone (a) are down to just $109 right now",
-     "link": "https://9to5google.com/2026/12/14/the-excellent-nothing-headphone-a-are-down-to-just-109-right-now/",
-     "pubDate": "Mon, 14 Dec 2026 15:29:27 +0000",
-     "summary": "If you’re looking for a great-sounding and striking pair of cans for day-to-day wear, the Nothing Headphone (a) are just $109 right now on Amazon, knocking almost 50% off the MSRP. more…",
-     "source": "9to5Google",
-     "zh": "The excellent Nothing Headphone (a) are down to just $109 right now"
-    },
-    {
      "title": "Motorola Razr 27 has its name confirmed by a new certification",
      "link": "https://www.gsmarena.com/motorola_razr_27_has_its_name_confirmed_by_a_new_certification-news-75903.php",
      "pubDate": "Mon, 14 Dec 2026 16:27:02 +0100",
@@ -2209,6 +2209,86 @@
    "total": 13,
    "items": [
     {
+     "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
+     "link": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html",
+     "pubDate": "Mon, 14 Dec 2026 20:06:50 GMT",
+     "summary": "Principal Financial Group on Monday said customers can now log in and view their accounts after an outage lasting more than one week.",
+     "source": "CNBC",
+     "zh": "Principal says customers can view accounts after outage, but full functionality not yet restored"
+    },
+    {
+     "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+     "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+     "pubDate": "Mon, 14 Dec 2026 20:00:00 GMT",
+     "summary": "“He was with a man in a black suit, asking her to sign a document.”",
+     "source": "MarketWatch",
+     "zh": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you."
+    },
+    {
+     "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+     "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+     "pubDate": "Mon, 14 Dec 2026 20:00:00 GMT",
+     "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+     "source": "MarketWatch",
+     "zh": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?"
+    },
+    {
+     "title": "GE Vernova jumps as Citi upgrades on strong earnings outlook",
+     "link": "https://seekingalpha.com/news/4682311-ge-vernova-jumps-as-citi-upgrades-on-strong-earnings-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 14:58:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "GE Vernova jumps as Citi upgrades on strong earnings outlook"
+    },
+    {
+     "title": "EverCommerce climbs 14% alongside a rebound from recent losses",
+     "link": "https://seekingalpha.com/news/4682296-evercommerce-climbs-14-percent-alongside-a-rebound-from-recent-losses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 14:56:28 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "EverCommerce climbs 14% alongside a rebound from recent losses"
+    },
+    {
+     "title": "伊朗高级官员：若美望与伊直接沟通 必须以书面形式接受“七项条件”",
+     "link": "https://finance.eastmoney.com/news/1351,202612153955057112.html",
+     "pubDate": "Tue, 15 Dec 2026 03:56:15 +0800",
+     "summary": "当地时间14日，伊朗最高国家安全委员会秘书雷扎伊表示，在今年8月美国退出《伊斯兰堡谅解备忘录》时，伊朗针对多个领域进行了全面评估，伊朗得出的结论是，必须彻底放弃对谈判的任何乐观幻想。 针对未来伊美局势， 雷扎伊表示，如果美国挑起下一场战争，伊朗将跨越地理边界进行反击 。他表示，伊朗已为战争做好了充分准备，若敌人胆敢采取任何行动，伊朗将给予毁灭性回击。 针对谈判，雷扎伊强调，只有在获得明确保证，即未来不会再出现违背承诺的情况，也不会爆发新的战争之后，伊朗才会考虑进行谈判。 如果美国希望绕过调解方与伊朗沟通，就必须以书面形式明确清晰地接受伊朗提出的“七项条件” 。 他还表示，所谓“非战非和”的说法",
+     "source": "东方财富股票",
+     "zh": "伊朗高级官员：若美望与伊直接沟通 必须以书面形式接受“七项条件”"
+    },
+    {
+     "title": "Industrial Logistics Properties Trust advances 11% as industrial REIT peers rise",
+     "link": "https://seekingalpha.com/news/4682287-industrial-logistics-properties-trust-advances-11-percent-as-industrial-reit-peers-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 14:54:31 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Industrial Logistics Properties Trust advances 11% as industrial REIT peers rise"
+    },
+    {
+     "title": "Alumis slumps 12%, continuing volatile trading",
+     "link": "https://seekingalpha.com/news/4682301-alumis-slumps-12-continuing-volatile-trading?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 14:53:31 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Alumis slumps 12%, continuing volatile trading"
+    },
+    {
+     "title": "Take-Two taking a hit despite record-breaking GTA VI debut",
+     "link": "https://seekingalpha.com/news/4682303-take-two-taking-a-hit-despite-record-breaking-gta-vi-debut?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 14:46:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Take-Two taking a hit despite record-breaking GTA VI debut"
+    },
+    {
+     "title": "谷歌出手争夺AI智能体市场 能帮用户打电话、比价格、下订单",
+     "link": "https://finance.eastmoney.com/news/11228,202612153955057232.html",
+     "pubDate": "Tue, 15 Dec 2026 03:46:54 +0800",
+     "summary": "周一（12月14日），谷歌宣布推出面向个人用户的新版Gemini智能体，能够帮助用户处理打电话询价、预约服务、购买商品等日常事务，进一步加大与Meta和OpenAI在智能体领域的竞争力度。 根据谷歌发布的新闻稿，新版Gemini智能体将从即日起陆续向美国、加拿大、澳大利亚和韩国的符合条件用户免费开放，支持安卓、iOS、网页版以及Windows和macOS平台，并计划于明年初扩展至更多国家。 谷歌表示，这是公司朝着将Gemini打造为通用AI助手的愿景迈出的重要一步。 从回答问题到代替用户办事 此前，Gemini已在全球190多个国家免费提供日常任务处理功能。此次更新的一大变化在于，用户可以在同",
+     "source": "东方财富股票",
+     "zh": "谷歌出手争夺AI智能体市场 能帮用户打电话、比价格、下订单"
+    },
+    {
      "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
      "link": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
      "pubDate": "Mon, 14 Dec 2026 19:46:20 GMT",
@@ -2217,12 +2297,20 @@
      "zh": "OpenAI rolls out AI that lets users control a computer by talking to it"
     },
     {
-     "title": "Principal Financial says customers can log in and view their accounts after outage",
-     "link": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html",
-     "pubDate": "Mon, 14 Dec 2026 19:43:40 GMT",
-     "summary": "Principal Financial Group on Monday said customers can now log in and view their accounts after an outage lasting more than one week.",
+     "title": "Apple delays AI listening features for Apple Watch to &apos;address feedback&apos;",
+     "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+     "pubDate": "Mon, 14 Dec 2026 19:46:06 GMT",
+     "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
      "source": "CNBC",
-     "zh": "Principal Financial says customers can log in and view their accounts after outage"
+     "zh": "Apple delays AI listening features for Apple Watch to &apos;address feedback&apos;"
+    },
+    {
+     "title": "Plaid eyes early 2027 IPO - WSJ",
+     "link": "https://www.finextra.com/newsarticle/48897/plaid-eyes-early-2027-ipo---wsj?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Mon, 14 Dec 2026 19:44:00 GMT",
+     "summary": "Open finance fintech Plaid is targeting an initial public offering at a valuation of around $15 billion in early 2027, according to the Wall Street Journal.",
+     "source": "Finextra",
+     "zh": "Plaid eyes early 2027 IPO - WSJ"
     },
     {
      "title": "Bally's drops 10% to reach new 52-week low",
@@ -2233,14 +2321,6 @@
      "zh": "Bally's drops 10% to reach new 52-week low"
     },
     {
-     "title": "U.S. stocks trade lower to start the week; tech stocks decline",
-     "link": "https://seekingalpha.com/news/4682155-sp500-nasdaq-composite-dow-jones-wall-street-news?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 14:41:41 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "U.S. stocks trade lower to start the week; tech stocks decline"
-    },
-    {
      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
      "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
      "pubDate": "Mon, 14 Dec 2026 19:41:38 GMT",
@@ -2249,44 +2329,12 @@
      "zh": "Google overhauls its Gemini AI agent to better compete with Muse and Dots"
     },
     {
-     "title": "Prnc",
-     "link": "https://seekingalpha.com/news/4682275-prnc?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 14:41:25 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Prnc"
-    },
-    {
-     "title": "Rolls-Royce wins $773M U.K. submarine reactor manufacturing contract",
-     "link": "https://seekingalpha.com/news/4682310-rolls-royce-wins-773m-u-k-submarine-reactor-manufacturing-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 14:39:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Rolls-Royce wins $773M U.K. submarine reactor manufacturing contract"
-    },
-    {
-     "title": "‘Now not the time to invest in value stocks,’ says Matrix Asset Advisors’ David Katz",
-     "link": "https://seekingalpha.com/news/4682308-now-not-the-time-to-invest-in-value-stocks-says-matrix-asset-advisors-david-katz?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 14:37:26 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "‘Now not the time to invest in value stocks,’ says Matrix Asset Advisors’ David Katz"
-    },
-    {
      "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
      "link": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
      "pubDate": "Mon, 14 Dec 2026 19:37:00 GMT",
      "summary": "Bipartisan group of four senators calls for an end to certain export licenses that let Nvidia sell AI chips and server systems",
      "source": "MarketWatch",
      "zh": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia"
-    },
-    {
-     "title": "Boeing to cut 835 jobs in Washington amid production challenges",
-     "link": "https://seekingalpha.com/news/4682309-boeing-to-cut-835-jobs-in-washington-amid-production-challenges?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 14:36:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Boeing to cut 835 jobs in Washington amid production challenges"
     },
     {
      "title": "美国总统特朗普表示 美国正与印度、越南签署贸易协议",
@@ -2319,22 +2367,6 @@
      "summary": "默茨在G20峰会上表示，不要低估 人工智能 的风险。 （文章来源：财联社）",
      "source": "东方财富股票",
      "zh": "默茨在G20峰会上表示 不要低估人工智能的风险"
-    },
-    {
-     "title": "在岸人民币兑美元较上周五夜盘收盘跌130点",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955055156.html",
-     "pubDate": "Tue, 15 Dec 2026 03:28:51 +0800",
-     "summary": "在岸人民币兑美元（CNY）北京时间03:00收报6.6959元，较上周五夜盘收盘跌130点。成交量521.72亿美元。",
-     "source": "东方财富股票",
-     "zh": "在岸人民币兑美元较上周五夜盘收盘跌130点"
-    },
-    {
-     "title": "在“稳”与“进”中看中国经济韧性潜力",
-     "link": "https://finance.eastmoney.com/news/1352,202612153955056237.html",
-     "pubDate": "Tue, 15 Dec 2026 03:28:31 +0800",
-     "summary": "中央经济工作会议日前闭幕，释放的鲜明信号引发广泛关注。面对外部接踵而至的冲击挑战和国内艰巨繁重的改革发展稳定任务，会议为中国经济持续向新向优向好发展指明方向。 “稳”与“进”，是贯穿会议的重要主线。展望新的一年，坚持稳中求进、以进促稳，不断增强韧性、释放潜力，中国经济将在奋进实干中开创新局。 看运行：“稳”的基础更牢 观察当前中国经济，既要看增长速度，也要看动能和结构。 会议指出，我国经济稳健前行，动能向新、结构向优态势更趋明显，新质生产力引领带动作用增强，改革开放不断深化，民生保障力度加大，安全屏障持续筑牢，社会大局保持稳定，实现“十五五”良好开局。 这既是对一年来经济运行的集中概括，也为观",
-     "source": "东方财富股票",
-     "zh": "在“稳”与“进”中看中国经济韧性潜力"
     },
     {
      "title": "Feeling checked out at work? Here’s how to get your spark back.",
@@ -2385,28 +2417,12 @@
      "zh": "特朗普G20晚宴没有邀请黄仁勋及英伟达代表，马斯克、Dario等科技巨头均在列"
     },
     {
-     "title": "Why value investor Bill Nygren says the S&P 500 should not be your only investment",
-     "link": "https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2?mod=mw_rss_topstories",
-     "pubDate": "Mon, 14 Dec 2026 18:45:00 GMT",
-     "summary": "The Oakmark Fund manager explains why a 50-50 mix of the S&P 500 and a value fund can lower risk, how he decides whether to buy or sell a falling stock and what the market is missing about Meta",
-     "source": "MarketWatch",
-     "zh": "Why value investor Bill Nygren says the S&P 500 should not be your only investment"
-    },
-    {
      "title": "Wall Street banks bullish on Anthropic as quiet period ends",
      "link": "https://www.ft.com/content/4a3c8979-9f9e-4fe6-9953-5224e02bf491?syn-25a6b1a6=1",
      "pubDate": "Mon, 14 Dec 2026 18:30:36 GMT",
      "summary": "A total of 46 out of 50 lenders and research groups open coverage with ‘buy’ ratings",
      "source": "Financial Times",
      "zh": "Wall Street banks bullish on Anthropic as quiet period ends"
-    },
-    {
-     "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that wise?",
-     "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-     "pubDate": "Mon, 14 Dec 2026 18:00:00 GMT",
-     "summary": "“I finally decided on two separate brokerage accounts.”",
-     "source": "MarketWatch",
-     "zh": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that wise?"
     },
     {
      "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
@@ -2431,22 +2447,6 @@
      "summary": "Oracle is heading into earnings with a challenging backdrop as capital costs are rising.",
      "source": "CNBC",
      "zh": "Oracle set to report earnings after the bell. Investors are nervous about capital costs"
-    },
-    {
-     "title": "纵深推进“人工智能+”行动 释放技术红利",
-     "link": "http://www.eeo.com.cn/2026/1215/1125541.shtml",
-     "pubDate": "Tue, 15 Dec 2026 00:52:21 +0800",
-     "summary": "我国拥有全球规模最大、门类最完整的产业体系和海量真实场景，数据资源丰富，依托“人工智能+”行动，可以把场景优势转化为技术迭代优势，在落地实践中反哺基础模型优化，走出一条应用牵引技术进步的路径，避免技术研发和产业需求脱节。 12月14日，中央财办有关负责同志详解2026年中央经济工作会议精神时表示，坚持技术惠民、科技向善，推动人工智能赋能千行百业。要坚持统筹发展和安全，一方面要着力夯实算力、数据、模...",
-     "source": "经济观察网",
-     "zh": "纵深推进“人工智能+”行动 释放技术红利"
-    },
-    {
-     "title": "对外开放扎实推进 多措并举育新机",
-     "link": "http://www.eeo.com.cn/2026/1215/1125540.shtml",
-     "pubDate": "Tue, 15 Dec 2026 00:52:18 +0800",
-     "summary": "中央财办有关负责同志详解2026年中央经济工作会议精神时表示，在对外开放不断取得新成绩基础上，中央经济工作会议深入分析国际国内环境出现的新变化，提出推进百年变局下高水平对外开放，要高举开放合作旗帜，努力塑造自主推动、安全韧性、合作共赢的对外开放新格局。 2026年以来，我国持续推进制度建设。例如，自2026年2月1日起，《鼓励外商投资产业目录（2025年版）》正式施行。6月份，商务部等三部门联合印发的《利用...",
-     "source": "经济观察网",
-     "zh": "对外开放扎实推进 多措并举育新机"
     }
    ]
   },
@@ -2479,6 +2479,14 @@
      "summary": "A drop in overall drug overdose deaths began in 2022, while fentanyl-related deaths peaked in 2023 before plunging over 50 percent among adolescents.",
      "source": "Science News",
      "zh": "The number of U.S. kids dying from drug overdoses has fallen sharply"
+    },
+    {
+     "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
+     "link": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+     "pubDate": "Mon, 14 Dec 2026 15:38:29 +0000",
+     "summary": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life.",
+     "source": "Ars Technica Science",
+     "zh": "\"Zombie Planets\" appear to harbor life, but that may be an illusion"
     },
     {
      "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
@@ -2687,14 +2695,6 @@
      "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
      "source": "MIT News",
      "zh": "Data centers can produce pollution that is detectable from space, MIT study finds"
-    },
-    {
-     "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-     "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-     "pubDate": "Wed, 09 Dec 2026 17:05:25 +0000",
-     "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem first appeared on Quanta Magazine",
-     "source": "Quanta Magazine",
-     "zh": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem"
     }
    ]
   }

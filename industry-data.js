@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/15 05:12:20",
+ "generated_at": "2026/12/15 05:32:17",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Room-Temp Deposition Of Low-k Boron Nitride Dielectrics For Advanced Interconnects (UT Austin, TEL)",
+     "link": "https://semiengineering.com/room-temp-deposition-of-low-k-boron-nitride-dielectrics-for-advanced-interconnects-ut-austin-tel/",
+     "pubDate": "Mon, 14 Dec 2026 21:11:08 +0000",
+     "summary": "Researchers at The University of Texas at Austin and Tokyo Electron published “Room-temperature plasma-enhanced growth of low-κ amorphous boron nitride thin films integrated on silicon.” Abstract excerpt “Here, we show that plasma-enhanced growth with borazine at 25 °C produces stoichiometric a-BN f",
+     "source": "Semiconductor Engineering",
+     "zh": "Room-Temp Deposition Of Low-k Boron Nitride Dielectrics For Advanced Interconnects (UT Austin, TEL)"
+    },
+    {
      "title": "What New Backside Power Delivery Export Controls Mean for Chip Designers and Foundries",
      "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377483-what-new-backside-power-delivery-export-controls-mean-for-chip-designers-and-foundries/",
      "pubDate": "Mon, 14 Dec 2026 20:00:13 +0000",
@@ -266,12 +274,12 @@ window.INDUSTRY_DATA = {
      "zh": "What New Backside Power Delivery Export Controls Mean for Chip Designers and Foundries"
     },
     {
-     "title": "CTO Interview with Adrian Simionescu AMIQ EDA",
+     "title": "CTO Interview with Adrian Simionescu of AMIQ EDA",
      "link": "https://semiwiki.com/eda/amiq-eda/377384-cto-interview-with-adrian-simionescu-amiq-eda/",
      "pubDate": "Mon, 14 Dec 2026 18:00:52 +0000",
      "summary": "Adrian Simionescu (Simi) is Chief Technology Officer at AMIQ EDA, where he helps guide the evolution of integrated development environments (IDEs) for hardware design and verification and platform-independent software tools for efficient code development and analysis. What brought you to AMIQ EDA? I",
      "source": "SemiWiki",
-     "zh": "CTO Interview with Adrian Simionescu AMIQ EDA"
+     "zh": "CTO Interview with Adrian Simionescu of AMIQ EDA"
     },
     {
      "title": "GamerCard Compute device evolves with Raspberry Pi Compute Module Zero",
@@ -482,14 +490,6 @@ window.INDUSTRY_DATA = {
      "zh": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)"
     },
     {
-     "title": "Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems)",
-     "link": "https://semiengineering.com/accelerating-parallel-rtl-simulation-with-wafer-scale-spatial-architectures-u-of-toronto-cerebras-systems/",
-     "pubDate": "Sun, 13 Dec 2026 23:54:54 +0000",
-     "summary": "Researchers at the University of Toronto and Cerebras Systems published “WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation.” Abstract excerpt “Cycle-accurate RTL simulation is indispensable for hardware development, yet growing design complexity drives simu",
-     "source": "Semiconductor Engineering",
-     "zh": "Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems)"
-    },
-    {
      "title": "CEO Interview with Margot Blouin of Cadstrom",
      "link": "https://semiwiki.com/ceo-interviews/377305-ceo-interview-with-margot-blouin-of-cadstrom/",
      "pubDate": "Sun, 13 Dec 2026 18:00:58 +0000",
@@ -562,60 +562,12 @@ window.INDUSTRY_DATA = {
      "zh": "Call for robot holiday videos 2026"
     },
     {
-     "title": "The hidden data problem holding back physical AI",
-     "link": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
-     "pubDate": "Fri, 11 Dec 2026 22:37:08 +0000",
-     "summary": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale. The post The hidden data problem holding back physical AI appeared first on The Robot Report .",
-     "source": "The Robot Report",
-     "zh": "The hidden data problem holding back physical AI"
-    },
-    {
-     "title": "Why cataract surgery is an eye-opening challenge for robots",
-     "link": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
-     "pubDate": "Fri, 11 Dec 2026 18:52:13 +0000",
-     "summary": "Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. The post Why cataract surgery is an eye-opening challenge for robots appeared first on The Robot Report .",
-     "source": "The Robot Report",
-     "zh": "Why cataract surgery is an eye-opening challenge for robots"
-    },
-    {
      "title": "Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian",
      "link": "https://robohub.org/robot-talk-episode-174-resilient-aquatic-robots-with-nina-mahmoudian/",
      "pubDate": "Fri, 11 Dec 2026 13:52:24 +0000",
      "summary": "Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions. Nina Mahmoudian is a Professor of Mechanical Engineering at Purdue University. Her research integrates machine learning, adaptive control, mission planning, and multi-r",
      "source": "Robohub",
      "zh": "Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian"
-    },
-    {
-     "title": "How Hai Robotics doubled its contracted robots in three months",
-     "link": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
-     "pubDate": "Thu, 10 Dec 2026 23:49:12 +0000",
-     "summary": "HaiPick Climb is a simplified ASRS that uses tall, mobile robots which navigate narrow aisles to pick bins up to 12 meters high (39.4 ft). The post How Hai Robotics doubled its contracted robots in three months appeared first on The Robot Report .",
-     "source": "The Robot Report",
-     "zh": "How Hai Robotics doubled its contracted robots in three months"
-    },
-    {
-     "title": "Black Forest Labs acquires mimic robotics",
-     "link": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
-     "pubDate": "Thu, 10 Dec 2026 21:46:09 +0000",
-     "summary": "mimic robotics will be joining Black Forest Labs and operate as Black Forest Labs Robotics, the company's dedicated robotics division. The post Black Forest Labs acquires mimic robotics appeared first on The Robot Report .",
-     "source": "The Robot Report",
-     "zh": "Black Forest Labs acquires mimic robotics"
-    },
-    {
-     "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
-     "link": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
-     "pubDate": "Thu, 10 Dec 2026 16:27:27 +0000",
-     "summary": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu. The post Teradyne Robotics sues China’s Dobot over cobot patents appeared first on The Robot Report .",
-     "source": "The Robot Report",
-     "zh": "Teradyne Robotics sues China’s Dobot over cobot patents"
-    },
-    {
-     "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
-     "link": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
-     "pubDate": "Wed, 09 Dec 2026 23:29:14 +0000",
-     "summary": "ARLOG launched an AI-vision robotic piece-picking system that turns AutoStore ports into continuous automated stations for varied warehouse goods. The post ARLOG turns AutoStore ports into 24/7 automated picking stations appeared first on The Robot Report .",
-     "source": "The Robot Report",
-     "zh": "ARLOG turns AutoStore ports into 24/7 automated picking stations"
     },
     {
      "title": "Can you lend me a hand? Researchers are developing wearable robotic limbs",
@@ -1090,6 +1042,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "STAT+: ASH highlights: Data on a drug for a rare blood vessel disorder and a look at ‘financial toxicity’",
+     "link": "https://www.statnews.com/2026/12/14/ash-highlights-relay-therapeutics-financial-toxicity/?utm_campaign=rss",
+     "pubDate": "Mon, 14 Dec 2026 21:20:00 +0000",
+     "summary": "Highlights from a hematology meeting include fresh data on a drug for a rare blood vessel disorder and Merck’s acquired treatment for chronic myeloid leukemia.",
+     "source": "STAT News",
+     "zh": "STAT+: ASH highlights: Data on a drug for a rare blood vessel disorder and a look at ‘financial toxicity’"
+    },
+    {
      "title": "#ASH26: Relay touts plan for accelerated approval of vascular anomalies drug",
      "link": "https://endpoints.news/ash26-relay-touts-plan-for-accelerated-approval-of-vascular-anomalies-drug/",
      "pubDate": "Mon, 14 Dec 2026 21:00:18 +0000",
@@ -1106,12 +1066,12 @@ window.INDUSTRY_DATA = {
      "zh": "STAT+: Relay Therapeutics drug shrinks lesions in patients with rare blood vessel disorder"
     },
     {
-     "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
+     "title": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing",
      "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
      "pubDate": "Mon, 14 Dec 2026 15:05:00 -0500",
      "summary": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie&rsquo;s blockbuster biologic Skyrizi, lifting Oruka&rsquo;s market value past $7 billion.",
      "source": "BioPharma Dive",
-     "zh": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing"
+     "zh": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing"
     },
     {
      "title": "Bristol Myers’ latest setback puts its future in cardiovascular medicine in question",
@@ -1208,14 +1168,6 @@ window.INDUSTRY_DATA = {
      "summary": "Bristol Myers Squibb's incoming head of R&D entered drug development after watching cancer patients die and seeing his father suffer dementia. For him, the work is personal.",
      "source": "STAT News",
      "zh": "STAT+: Bristol Myers Squibb is facing a big year. For its new R&D chief, it’s personal"
-    },
-    {
-     "title": "STAT+: Capricor Therapeutics replaces CEO following FDA rejection",
-     "link": "https://www.statnews.com/2026/12/14/capricor-therapeutics-replaces-ceo-following-fda-rejection/?utm_campaign=rss",
-     "pubDate": "Mon, 14 Dec 2026 15:01:46 +0000",
-     "summary": "The CEO of the embattled biotech Capricor Therapeutics is out, following last month’s rejection of the company’s Duchenne muscular dystrophy treatment by the FDA.",
-     "source": "STAT News",
-     "zh": "STAT+: Capricor Therapeutics replaces CEO following FDA rejection"
     },
     {
      "title": "ASH ‘26: Carvykti’s edge, Disc’s second act and a Jakafi successor",
@@ -1410,14 +1362,6 @@ window.INDUSTRY_DATA = {
      "zh": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year"
     },
     {
-     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
-     "link": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
-     "pubDate": "Sun, 13 Dec 2026 13:23:52 +0000",
-     "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC"
-    },
-    {
      "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
      "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
      "pubDate": "Sun, 13 Dec 2026 12:59:40 +0000",
@@ -1440,14 +1384,6 @@ window.INDUSTRY_DATA = {
      "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "What comes next for the Space Development Agency"
-    },
-    {
-     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
-     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
-     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
-     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
     },
     {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
@@ -1480,14 +1416,6 @@ window.INDUSTRY_DATA = {
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
-    },
-    {
-     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
-     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
-     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
-     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
     },
     {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -1528,6 +1456,30 @@ window.INDUSTRY_DATA = {
      "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the gaps in space situational awareness appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "Finding the gaps in space situational awareness"
+    },
+    {
+     "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
+     "link": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
+     "pubDate": "Wed, 09 Dec 2026 14:03:21 +0000",
+     "summary": "The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station.",
+     "source": "Spaceflight Now",
+     "zh": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station"
+    },
+    {
+     "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+     "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+     "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
+     "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […] The post AnySignal Launches AstroModem S1, the First SDN-Compatible Rad",
+     "source": "SpaceNews",
+     "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
+    },
+    {
+     "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+     "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+     "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
+     "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
+     "source": "SpaceNews",
+     "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
     }
    ]
   },
@@ -1754,12 +1706,52 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+     "link": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+     "pubDate": "Mon, 14 Dec 2026 21:18:21 +0000",
+     "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
+     "source": "Ars Technica",
+     "zh": "Apple’s messy compliance with Russia sanctions hits developers who left country"
+    },
+    {
+     "title": "Source: Jensen Huang was invited to a dinner with President Trump on Monday at the G20 summit, but could not attend due to business (David Zimmermann/Washington Examiner)",
+     "link": "https://www.techmeme.com/261214/p48#a261214p48",
+     "pubDate": "Mon, 14 Dec 2026 16:15:01 -0500",
+     "summary": "David Zimmermann / Washington Examiner : Source: Jensen Huang was invited to a dinner with President Trump on Monday at the G20 summit, but could not attend due to business &nbsp; &mdash;&nbsp; Nvidia CEO and President Jensen Huang is noticeably absent from the guest list for President Donald Trump'",
+     "source": "Techmeme",
+     "zh": "Source: Jensen Huang was invited to a dinner with President Trump on Monday at the G20 summit, but could not attend due to business (David Zimmermann/Washington Examiner)"
+    },
+    {
      "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
      "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
      "pubDate": "Mon, 14 Dec 2026 21:00:25 +0000",
      "summary": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
      "source": "Ars Technica",
      "zh": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man"
+    },
+    {
+     "title": "PqSniff – find TLS and SSH connections on your network that are post-quantum",
+     "link": "https://github.com/xydac/pqsniff",
+     "pubDate": "Mon, 14 Dec 2026 20:59:53 +0000",
+     "summary": "Article URL: https://github.com/xydac/pqsniff Comments URL: https://news.ycombinator.com/item?id=50897024 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "PqSniff – find TLS and SSH connections on your network that are post-quantum"
+    },
+    {
+     "title": "MacBook can feel what you type: read keystrokes from the built-in motion sensor",
+     "link": "https://github.com/ds-kimi/keytremor",
+     "pubDate": "Mon, 14 Dec 2026 20:43:21 +0000",
+     "summary": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 22 # Comments: 6",
+     "source": "Hacker News",
+     "zh": "MacBook can feel what you type: read keystrokes from the built-in motion sensor"
+    },
+    {
+     "title": "Show HN: SVG that boots Linux",
+     "link": "https://svglinux.pages.dev",
+     "pubDate": "Mon, 14 Dec 2026 20:42:31 +0000",
+     "summary": "Article URL: https://svglinux.pages.dev Comments URL: https://news.ycombinator.com/item?id=50896787 Points: 3 # Comments: 4",
+     "source": "Hacker News",
+     "zh": "Show HN: SVG that boots Linux"
     },
     {
      "title": "Source: Jensen Huang is expected to attend a dinner with President Trump and other leaders, including President Xi Jinping, on Monday at the G20 summit (Jennifer A Dlouhy/Bloomberg)",
@@ -1781,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "Ant Colony Simulation",
      "link": "https://antcolonysimulation.com/",
      "pubDate": "Mon, 14 Dec 2026 20:04:48 +0000",
-     "summary": "Article URL: https://antcolonysimulation.com/ Comments URL: https://news.ycombinator.com/item?id=50896194 Points: 16 # Comments: 1",
+     "summary": "Article URL: https://antcolonysimulation.com/ Comments URL: https://news.ycombinator.com/item?id=50896194 Points: 32 # Comments: 6",
      "source": "Hacker News",
      "zh": "Ant Colony Simulation"
     },
@@ -1829,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "I got hacked and now treat local security with more care",
      "link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
      "pubDate": "Mon, 14 Dec 2026 19:14:50 +0000",
-     "summary": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 21 # Comments: 9",
+     "summary": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 44 # Comments: 14",
      "source": "Hacker News",
      "zh": "I got hacked and now treat local security with more care"
     },
@@ -1853,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "Skydive",
      "link": "https://openai.com/index/meet-skydive/",
      "pubDate": "Mon, 14 Dec 2026 19:02:44 +0000",
-     "summary": "Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 523 # Comments: 467",
+     "summary": "Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 600 # Comments: 569",
      "source": "Hacker News",
      "zh": "Skydive"
     },
@@ -1866,36 +1858,12 @@ window.INDUSTRY_DATA = {
      "zh": "Disney partners with TikTok to add curated, fan-created TikTok videos to Disney+&apos;s short-form feed Verts, starting with the upcoming Avengers: Doomsday movie (Sarah Perez/TechCrunch)"
     },
     {
-     "title": "Apple releases macOS Golden Gate 27.3, adding Live Activities, AI privacy controls, including stronger Full Disk Access warnings, Safari vertical tabs, and more (Juli Clover/MacRumors)",
-     "link": "https://www.techmeme.com/261214/p42#a261214p42",
-     "pubDate": "Mon, 14 Dec 2026 13:55:01 -0500",
-     "summary": "Juli Clover / MacRumors : Apple releases macOS Golden Gate 27.3, adding Live Activities, AI privacy controls, including stronger Full Disk Access warnings, Safari vertical tabs, and more &nbsp; &mdash;&nbsp; Apple today released macOS Golden Gate 27.3, an update for the macOS 27.3 operating system t",
-     "source": "Techmeme",
-     "zh": "Apple releases macOS Golden Gate 27.3, adding Live Activities, AI privacy controls, including stronger Full Disk Access warnings, Safari vertical tabs, and more (Juli Clover/MacRumors)"
-    },
-    {
-     "title": "Simulating iOS and Android",
-     "link": "https://peachsim.com/why",
-     "pubDate": "Mon, 14 Dec 2026 18:45:56 +0000",
-     "summary": "Article URL: https://peachsim.com/why Comments URL: https://news.ycombinator.com/item?id=50894740 Points: 62 # Comments: 8",
-     "source": "Hacker News",
-     "zh": "Simulating iOS and Android"
-    },
-    {
      "title": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs",
      "link": "https://www.wired.com/review/tru-tone-christmas-lights/",
      "pubDate": "Mon, 14 Dec 2026 18:32:41 +0000",
      "summary": "I tried four sets of these retro-inspired LED bulbs on my tree, in my windows, and above my front door. All had the warm glow I remember from vintage incandescent bulbs.",
      "source": "WIRED",
      "zh": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs"
-    },
-    {
-     "title": "Permission received from Arm to keep running this site",
-     "link": "https://arm.jonpalmisc.com/?date=20261214",
-     "pubDate": "Mon, 14 Dec 2026 18:28:49 +0000",
-     "summary": "Article URL: https://arm.jonpalmisc.com/?date=20261214 Comments URL: https://news.ycombinator.com/item?id=50894458 Points: 457 # Comments: 63",
-     "source": "Hacker News",
-     "zh": "Permission received from Arm to keep running this site"
     },
     {
      "title": "苹果 iOS/iPadOS 27.3 正式版发布",
@@ -1954,14 +1922,6 @@ window.INDUSTRY_DATA = {
      "zh": "Disney+ will soon include TikTok videos from fans and creators"
     },
     {
-     "title": "No home",
-     "link": "https://ethanmarcotte.com/wrote/no-home/",
-     "pubDate": "Mon, 14 Dec 2026 18:15:13 +0000",
-     "summary": "Article URL: https://ethanmarcotte.com/wrote/no-home/ Comments URL: https://news.ycombinator.com/item?id=50894248 Points: 143 # Comments: 54",
-     "source": "Hacker News",
-     "zh": "No home"
-    },
-    {
      "title": "MultiPail’s Creator Has Big Plans for His Viral Bucket",
      "link": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/",
      "pubDate": "Mon, 14 Dec 2026 18:03:33 +0000",
@@ -1984,14 +1944,6 @@ window.INDUSTRY_DATA = {
      "summary": "The STOP CSAM Act, attached to a defense bill the House hopes to pass this week, would let survivors sue platforms for reckless conduct but may also push companies to scan encrypted files.",
      "source": "WIRED",
      "zh": "A Child Safety Bill Would Make Using Encryption a Liability for Companies"
-    },
-    {
-     "title": "The Nissan Sentra review: Someone remembered how to make a good car",
-     "link": "https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/",
-     "pubDate": "Mon, 14 Dec 2026 17:20:58 +0000",
-     "summary": "The sub-$30,000 sedan still exists, and this one is actually rather decent.",
-     "source": "Ars Technica",
-     "zh": "The Nissan Sentra review: Someone remembered how to make a good car"
     }
    ]
   },
@@ -2001,6 +1953,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "iOS 27.3 just upgraded iPhone Duo with three new features",
+     "link": "https://9to5mac.com/2026/12/14/iphone-duo-upgraded-three-new-features-in-ios-27-3/",
+     "pubDate": "Mon, 14 Dec 2026 21:18:16 +0000",
+     "summary": "iOS 27.3 just launched with several exciting changes for iPhone Duo, here’s what’s new for Apple’s foldable model. more…",
+     "source": "9to5Mac",
+     "zh": "iOS 27.3 just upgraded iPhone Duo with three new features"
+    },
+    {
+     "title": "Here’s your first look at Safety Check in Google Messages",
+     "link": "https://www.androidauthority.com/google-messages-safety-check-first-look-3746316/",
+     "pubDate": "Mon, 14 Dec 2026 21:16:33 +0000",
+     "summary": "Miss a check-in, and your contact gets your location.",
+     "source": "Android Authority",
+     "zh": "Here’s your first look at Safety Check in Google Messages"
+    },
     {
      "title": "Xcode 27.3 adds GitHub Copilot support, expands agentic coding tools and skills, more",
      "link": "https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant/",
@@ -2122,14 +2090,6 @@ window.INDUSTRY_DATA = {
      "zh": "Monday’s Android app deals and freebies: Balatro, SENTINEL 519, Branch Line, more"
     },
     {
-     "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
-     "link": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
-     "pubDate": "Mon, 14 Dec 2026 19:33:08 +0000",
-     "summary": "Following this morning’s “Dive in” teaser , OpenAI has unveiled Skydive, a new feature in ChatGPT for Mac. OpenAI says Skydive can often get to work before you’ve even finished telling it what to do. more…",
-     "source": "9to5Mac",
-     "zh": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT"
-    },
-    {
      "title": "Why you should avoid pressing your router's reset button instead of the power button",
      "link": "https://www.engadget.com/2339646/why-avoid-pressing-router-reset-button/",
      "pubDate": "Mon, 14 Dec 2026 19:30:00 +0000",
@@ -2176,14 +2136,6 @@ window.INDUSTRY_DATA = {
      "summary": "Solid-state drives are supposed to get way cheaper as years go by, but that's no longer the case. Hope the fun pictures of your dog driving a car were worth it.",
      "source": "Engadget",
      "zh": "How much did a 512GB SSD cost in 2016 vs. 2026?"
-    },
-    {
-     "title": "This Android Auto user figured out how to play GTA 6 on their car’s display",
-     "link": "https://www.androidauthority.com/gta-6-stream-to-android-auto-3746254/",
-     "pubDate": "Mon, 14 Dec 2026 18:48:09 +0000",
-     "summary": "We got GTA 6 on Android Auto before a PC release.",
-     "source": "Android Authority",
-     "zh": "This Android Auto user figured out how to play GTA 6 on their car’s display"
     },
     {
      "title": "Libernovo’s Omni Pro office chair adjusted to me way before I could do the same",
@@ -2250,60 +2202,172 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Greystone Housing Impact declares $0.14 dividend",
+     "link": "https://seekingalpha.com/news/4682365-greystone-housing-impact-declares-0_14-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 16:28:41 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Greystone Housing Impact declares $0.14 dividend"
+    },
+    {
+     "title": "Relay Therapeutics rises 10% after hours amid updated zovegalisib data",
+     "link": "https://seekingalpha.com/news/4682354-relay-therapeutics-rises-10-after-hours-amid-updated-zovegalisib-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 16:28:25 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Relay Therapeutics rises 10% after hours amid updated zovegalisib data"
+    },
+    {
+     "title": "Akso Health Group reports 1H results",
+     "link": "https://seekingalpha.com/news/4682364-akso-health-group-reports-1h-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 16:28:04 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Akso Health Group reports 1H results"
+    },
+    {
      "title": "Judge dismisses criminal leak case against James Comey",
      "link": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-     "pubDate": "Mon, 14 Dec 2026 21:07:37 GMT",
+     "pubDate": "Mon, 14 Dec 2026 21:27:42 GMT",
      "summary": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
      "source": "CNBC",
      "zh": "Judge dismisses criminal leak case against James Comey"
     },
     {
+     "title": "Earnings Snapshot: Oracle Q2 revenue jumps 38% as $42B cloud deals lift RPO to $638B",
+     "link": "https://seekingalpha.com/news/4682363-earnings-snapshot-oracle-q2-revenue-jumps-38-as-42b-cloud-deals-lift-rpo-to-638b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 16:27:37 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Earnings Snapshot: Oracle Q2 revenue jumps 38% as $42B cloud deals lift RPO to $638B"
+    },
+    {
      "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
      "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-     "pubDate": "Mon, 14 Dec 2026 21:07:10 GMT",
+     "pubDate": "Mon, 14 Dec 2026 21:27:25 GMT",
      "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
      "source": "CNBC",
      "zh": "Oracle stock pops on earnings beat and 80% jump in cloud revenue"
     },
     {
-     "title": "Kestra Medical Technologies, Ltd. GAAP EPS of -$0.60 beats by $0.01, revenue of $33.8M beats by $1.71M",
-     "link": "https://seekingalpha.com/news/4682331-kestra-medical-technologies-ltd-gaap-eps-of-0_60-beats-by-0_01-revenue-of-33_8m-beats-by?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 16:04:34 -0500",
+     "title": "Kestra Medical Technologies loses 13% after hours on fiscal Q2 results",
+     "link": "https://seekingalpha.com/news/4682355-kestra-medical-technologies-loses-13-percent-after-hours-on-fiscal-q2-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 16:27:14 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Kestra Medical Technologies, Ltd. GAAP EPS of -$0.60 beats by $0.01, revenue of $33.8M beats by $1.71M"
+     "zh": "Kestra Medical Technologies loses 13% after hours on fiscal Q2 results"
     },
     {
-     "title": "Champions Oncology Q2 non-GAAP EPS of $0.06, revenue of $16.17M",
-     "link": "https://seekingalpha.com/news/4682330-champions-oncology-q2-non-gaap-eps-of-006-revenue-of-1617m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 16:04:04 -0500",
+     "title": "EPR Properties Cum Conv Pfd Shs Series G declares $0.3594 dividend",
+     "link": "https://seekingalpha.com/news/4682361-epr-properties-cum-conv-pfd-shs-series-g-declares-0_3594-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 16:26:34 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Champions Oncology Q2 non-GAAP EPS of $0.06, revenue of $16.17M"
+     "zh": "EPR Properties Cum Conv Pfd Shs Series G declares $0.3594 dividend"
     },
     {
-     "title": "CoinShares added to Russell 3000® & Russell 2000® indexes",
-     "link": "https://seekingalpha.com/news/4682329-coinshares-added-to-russell-3000-russell-2000-indexes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 16:03:40 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "CoinShares added to Russell 3000® & Russell 2000® indexes"
+     "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
+     "link": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+     "pubDate": "Mon, 14 Dec 2026 21:25:00 GMT",
+     "summary": "An analyst cut his estimates for the chip maker’s future revenue as its neocloud partners face challenges with financing.",
+     "source": "MarketWatch",
+     "zh": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says"
     },
     {
-     "title": "纳斯达克中国金龙指数收跌0.08%",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955059115.html",
-     "pubDate": "Tue, 15 Dec 2026 05:01:51 +0800",
-     "summary": "JDZG跌13.55%， 爱奇艺 跌12%，亿航跌7.56%，DCX跌6.34%， 天演药业 跌5.84%。",
+     "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+     "link": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
+     "pubDate": "Mon, 14 Dec 2026 21:23:00 GMT",
+     "summary": "Bipartisan group of four senators calls for an end to certain export licenses that let Nvidia sell AI chips and server systems",
+     "source": "MarketWatch",
+     "zh": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia"
+    },
+    {
+     "title": "Cloudflare盘后涨超6% 宣布与领先的人工智能公司达成价值超过86亿美元的协议",
+     "link": "https://finance.eastmoney.com/news/1351,202612153955062212.html",
+     "pubDate": "Tue, 15 Dec 2026 05:22:04 +0800",
+     "summary": "Cloudflare盘后涨超6%，宣布与领先的 人工智能 公司达成价值超过86亿美元的协议，预计Q4营收为8.75亿至8.76亿美元，宣布推出Cloudflare Everywhere，将其平台引入客户自己的 数据中心 和私有云。 （文章来源： 东方财富 (国际)快讯）",
      "source": "东方财富股票",
-     "zh": "纳斯达克中国金龙指数收跌0.08%"
+     "zh": "Cloudflare盘后涨超6% 宣布与领先的人工智能公司达成价值超过86亿美元的协议"
     },
     {
-     "title": "美股三大指数均收跌超1% Anthropic盘中再创新高",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955059016.html",
-     "pubDate": "Tue, 15 Dec 2026 05:01:50 +0800",
-     "summary": "美股高开低走，三大指数集体收跌。道指跌1.01%，标普500指数跌1.16%，纳指跌1.18%。 Anthropic 涨超1%，盘中再创新高。",
+     "title": "特朗普：已于13日同普京通话，希望看到俄乌永久停火，结束冲突需要双方共同努力；泽连斯基：各方已就岁末年初的三个时段停火安排达成一致",
+     "link": "https://finance.eastmoney.com/news/1959,202612153955062955.html",
+     "pubDate": "Tue, 15 Dec 2026 05:20:00 +0800",
+     "summary": "美东时间12月14日，美国总统特朗普表示，他于13日与俄罗斯总统普京通话。他希望看到俄乌永久停火，结束俄乌冲突需要双方共同努力。 当地时间14日，乌克兰总统泽连斯基表示，各方已就岁末年初的三个时段停火达成共识。乌方正推进分阶段战俘交换工作，相关行动预计近期实施；他同时呼吁国际社会继续加大对俄罗斯施压，推动战事结束。 来源：央视新闻 （文章来源：东西问）",
      "source": "东方财富股票",
-     "zh": "美股三大指数均收跌超1% Anthropic盘中再创新高"
+     "zh": "特朗普：已于13日同普京通话，希望看到俄乌永久停火，结束冲突需要双方共同努力；泽连斯基：各方已就岁末年初的三个时段停火安排达成一致"
+    },
+    {
+     "title": "富时A50期指连续夜盘收跌0.54% 报12598点",
+     "link": "https://finance.eastmoney.com/news/1351,202612153955061193.html",
+     "pubDate": "Tue, 15 Dec 2026 05:19:26 +0800",
+     "summary": "富时A50期指连续夜盘收跌0.54%，报12598点。",
+     "source": "东方财富股票",
+     "zh": "富时A50期指连续夜盘收跌0.54% 报12598点"
+    },
+    {
+     "title": "特朗普称赞印度总理莫迪",
+     "link": "https://finance.eastmoney.com/news/1351,202612153955062317.html",
+     "pubDate": "Tue, 15 Dec 2026 05:19:16 +0800",
+     "summary": "特朗普称赞印度总理莫迪。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "特朗普称赞印度总理莫迪"
+    },
+    {
+     "title": "美国钢铁公司截至12月12日当周产能利用率为79.9%",
+     "link": "https://finance.eastmoney.com/news/1351,202612153955062466.html",
+     "pubDate": "Tue, 15 Dec 2026 05:18:36 +0800",
+     "summary": "美国 钢铁 公司截至12月12日当周产能利用率为79.9%。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国钢铁公司截至12月12日当周产能利用率为79.9%"
+    },
+    {
+     "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+     "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+     "pubDate": "Mon, 14 Dec 2026 21:18:33 GMT",
+     "summary": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
+     "source": "CNBC",
+     "zh": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs"
+    },
+    {
+     "title": "特朗普：愿意再次访问印度",
+     "link": "https://finance.eastmoney.com/news/1351,202612153955062586.html",
+     "pubDate": "Tue, 15 Dec 2026 05:16:38 +0800",
+     "summary": "特朗普：愿意再次访问印度。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "特朗普：愿意再次访问印度"
+    },
+    {
+     "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
+     "link": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
+     "pubDate": "Mon, 14 Dec 2026 21:13:00 GMT",
+     "summary": "Shares of Bristol-Myers Squibb closed 8.4% lower on Monday.",
+     "source": "MarketWatch",
+     "zh": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks"
+    },
+    {
+     "title": "谷歌推出Gemini AI智能体，正面迎战Meta与OpenAI",
+     "link": "https://wallstreetcn.com/articles/3788072",
+     "pubDate": "Tue, 15 Dec 2026 05:11:18 +0800",
+     "summary": "Alphabet旗下Google正式推出面向消费者的Gemini AI智能体，直接切入AI代理这一当下科技行业竞争最激烈的新赛道，标志着其从信息提供者向\"行动执行者\"的战略转型迈出实质性一步。 Google周一宣布，新发布的Gemini智能体可以代替用户拨打电话、预约服务、追踪优惠并自动完成购物结账等日常琐事。 Google Labs及Gemini应用副总裁Josh Woodward在发布前的媒体简报会上表示，公司已准备好在这一领域深度发力。\"我们如何让Gemini真正擅长在Google生态内横向运作？这是所有人都期待我们做好的事情。\" 此次发布在AI智能体赛道竞争已白热化之际到来。Meta此",
+     "source": "华尔街见闻",
+     "zh": "谷歌推出Gemini AI智能体，正面迎战Meta与OpenAI"
+    },
+    {
+     "title": "AI黑客攻击席卷美国政府机构！微软漏洞遭利用，NASA、能源部等约80家机构受波及",
+     "link": "https://wallstreetcn.com/articles/3788079",
+     "pubDate": "Tue, 15 Dec 2026 05:10:43 +0800",
+     "summary": "人工智能正在加速网络安全威胁的扩散，一款广泛使用的微软软件成为最新攻击的突破口。 据路透社12月14日报道， 在微软一项软件漏洞被披露后，新一轮AI驱动的网络攻击波及美国国家航空航天局（NASA）、美国能源部、美国专利商标局等约80家联邦、州及地方政府机构。目前尚无法确定相关入侵事件的严重程度。 此次攻击利用了微软互联网信息服务（Internet Information Services，简称IIS）软件近期披露的一项漏洞。该软件被广泛用于运行网站及其他在线服务。 网络安全公司Hudson Rock和SocRadar披露的数据显示， 仅此次事件涉及的两名黑客，其攻击的潜在受害者总数就已超过30",
+     "source": "华尔街见闻",
+     "zh": "AI黑客攻击席卷美国政府机构！微软漏洞遭利用，NASA、能源部等约80家机构受波及"
+    },
+    {
+     "title": "99%股东赞成合并，币圈折戟后的特朗普传媒正式牵手核聚变公司",
+     "link": "https://wallstreetcn.com/articles/3788081",
+     "pubDate": "Tue, 15 Dec 2026 05:10:32 +0800",
+     "summary": "特朗普媒体与科技集团（Trump Media & Technology Group，简称TMTG）股东正式批准与私营核聚变能源公司TAE Technologies的全股票合并交易。 12月14日，据路透社报道，特朗普媒体与科技集团在周一举行的特别股东大会上，超过98.8%的投票股东赞成该合并案，预计将于本周末正式完成交割。 华尔街见闻此前提及 ，这笔交易最初估值达60亿美元，若获批通过，特朗普将通过其信托基金获得这家核能公司22%的股权。 受合并消息与公司基本面拖累，TMTG股价周一下午报3.07美元，日内下挫3.46%，较去年12月首次宣布该交易时下跌约70%。 据路透社估算，以周五3.18",
+     "source": "华尔街见闻",
+     "zh": "99%股东赞成合并，币圈折戟后的特朗普传媒正式牵手核聚变公司"
     },
     {
      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
@@ -2314,60 +2378,12 @@ window.INDUSTRY_DATA = {
      "zh": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?"
     },
     {
-     "title": "上海中心城区留人新探索，长宁发布“十五五”新质人才战略",
-     "link": "https://finance.eastmoney.com/news/1355,202612153955059258.html",
-     "pubDate": "Tue, 15 Dec 2026 05:00:04 +0800",
-     "summary": "12月14日， “宁聚英才城就未来”长宁区人才创新发展大会 在“上海硅巷”科创街区举行。在中心城区土地资源紧约束、科创回归都市需求日益显著的背景下，长宁正探索以城市更新重塑空间、以出海服务提升制度供给、培育OPC（一人公司）创业生态等举措服务创新人才。会上现场发布 “十五五”期间“新质人才集聚”战略和十大重点支持举措 。 记者从会上了解到，十大重点支持举措聚焦 “加强重点人才集聚”和“优化人才发展生态” 两方面。前者包括构建“高层次人才领航、科技和产业人才引育、海外人才荟聚、青年人才成长、社会事业人才提质”的 五大支持体系 ，后者重在实施“产教融合协同育人、人才创新创业平台、人才品牌活动、人才",
-     "source": "东方财富股票",
-     "zh": "上海中心城区留人新探索，长宁发布“十五五”新质人才战略"
-    },
-    {
-     "title": "国际油价14日微涨",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955058975.html",
-     "pubDate": "Tue, 15 Dec 2026 04:58:30 +0800",
-     "summary": "截至当天收盘，纽约商品交易所1月交货的轻质原油 期货 价格上涨32美分，收于每桶77.52美元，涨幅为0.41%；2月交货的伦敦布伦特原油 期货 价格上涨1美分，收于每桶84.78美元，涨幅为0.01%。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "国际油价14日微涨"
-    },
-    {
-     "title": "美元指数14日上涨",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955058853.html",
-     "pubDate": "Tue, 15 Dec 2026 04:57:19 +0800",
-     "summary": "衡量美元对六种主要货币的美元指数当天上涨0.39%，在汇市尾市收于105.919。 截至纽约汇市尾市，1欧元兑换1.0744美元，低于前一交易日的1.0783美元；1英镑兑换1.2850美元，低于前一交易日的1.2915美元。 1美元兑换161.82日元，高于前一交易日的161.40日元；1美元兑换0.8666瑞士法郎，高于前一交易日的0.8628瑞士法郎；1美元兑换1.4422加元，高于前一交易日的1.4379加元；1美元兑换10.5432瑞典克朗，高于前一交易日的10.4551瑞典克朗。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "美元指数14日上涨"
-    },
-    {
-     "title": "伊朗称数艘油轮在霍尔木兹海峡触雷",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955058669.html",
-     "pubDate": "Tue, 15 Dec 2026 04:57:17 +0800",
-     "summary": "伊朗伊斯兰革命卫队海军14日发表声明说，2艘油轮在霍尔木兹海峡触雷爆炸。伊朗海军当天则称，有6艘油轮在霍尔木兹海峡东部水域触雷起火。 据伊朗伊斯兰革命卫队海军声明，2艘油轮当天在美军空中护航下试图驶出霍尔木兹海峡，分别在阿曼盖奈姆岛以北水域和霍尔木兹海峡东部水域触雷爆炸，无法继续航行。声明说，美军中央司令部司令布拉德·库珀此前曾向油轮所有者保证其船只可安全通过霍尔木兹海峡，“美军中央司令部的承诺与事实不符”，霍尔木兹海峡仍处于伊朗伊斯兰革命卫队海军的控制之下，未经该部队许可，任何船只不得通行。 据伊朗法尔斯通讯社报道，伊朗海军14日发表声明说，自当天凌晨以来，已有6艘“违规”油轮在霍尔木兹海峡",
-     "source": "东方财富股票",
-     "zh": "伊朗称数艘油轮在霍尔木兹海峡触雷"
-    },
-    {
-     "title": "Ormat upgraded at JPM on high-quality, recurring cash flow model",
-     "link": "https://seekingalpha.com/news/4682316-ormat-upgraded-at-jpm-on-high-quality-recurring-cash-flow-model?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 15:57:08 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Ormat upgraded at JPM on high-quality, recurring cash flow model"
-    },
-    {
-     "title": "Aecon Group Inc. declares CAD 0.1925 dividend",
-     "link": "https://seekingalpha.com/news/4682320-aecon-group-inc-declares-cad-0_1925-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 15:49:57 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Aecon Group Inc. declares CAD 0.1925 dividend"
-    },
-    {
-     "title": "Ares Dynamic Credit Allocation Fund declares $0.1125 dividend",
-     "link": "https://seekingalpha.com/news/4682319-ares-dynamic-credit-allocation-fund-declares-0_1125-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 15:48:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Ares Dynamic Credit Allocation Fund declares $0.1125 dividend"
+     "title": "美股三大指数高开低走均收跌超1% 英伟达跌超3%创年内新低",
+     "link": "https://finance.eastmoney.com/news/1345,202612143954994250.html",
+     "pubDate": "Tue, 15 Dec 2026 05:00:09 +0800",
+     "summary": "美东时间周一，美股三大指数高开低走，截至收盘，道指跌1.01%，标普500指数跌1.16%，纳指跌1.18%。 费城半导体指数跌超3%，大型科技股多数下跌，Meta跌超4%，英伟达跌逾3%，微软跌超2%，苹果跌超1%，谷歌小幅下跌；特斯拉涨超3%，SpaceX涨超1%，亚马逊小幅上涨。 其中， 英伟达 创年内收盘新低。 Anthropic 涨超1%，盘中再创新高。 法拉第未来 涨超20%，公司计划整体出售整车业务和相关资产。 纳斯达克 中国金龙指数收跌0.08%，JDZG跌13.55%， 爱奇艺 跌12%，亿航跌7.56%，DCX跌6.34%， 天演药业 跌5.84%。 商品市场方面，国际金银",
+     "source": "东方财富资讯",
+     "zh": "美股三大指数高开低走均收跌超1% 英伟达跌超3%创年内新低"
     },
     {
      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
@@ -2386,44 +2402,20 @@ window.INDUSTRY_DATA = {
      "zh": "Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data"
     },
     {
-     "title": "Here’s how we will know if U.S. inflation is starting to slow",
-     "link": "https://www.marketwatch.com/story/heres-how-we-will-know-if-know-u-s-inflation-is-starting-to-slow-d36c927b?mod=mw_rss_topstories",
-     "pubDate": "Mon, 14 Dec 2026 20:24:00 GMT",
-     "summary": "If inflation in the U.S. starts to cool off, the first signs should appear in the wholesale prices that businesses pays for supplies. Just don’t expect much evidence of that before the end of the year.",
-     "source": "MarketWatch",
-     "zh": "Here’s how we will know if U.S. inflation is starting to slow"
-    },
-    {
-     "title": "Trump says US to sign trade deals with India and Vietnam",
+     "title": "Trump says US and Turkey agree a deal on F-35 jets",
      "link": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
      "pubDate": "Mon, 14 Dec 2026 20:21:54 GMT",
      "summary": "Several world leaders condemn Russia’s war against Ukraine as Putin takes aim at sanctions and Kyiv’s leadership",
      "source": "Financial Times",
-     "zh": "Trump says US to sign trade deals with India and Vietnam"
+     "zh": "Trump says US and Turkey agree a deal on F-35 jets"
     },
     {
-     "title": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?",
-     "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-     "pubDate": "Mon, 14 Dec 2026 20:15:00 GMT",
-     "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
-     "source": "MarketWatch",
-     "zh": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?"
-    },
-    {
-     "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
-     "link": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html",
-     "pubDate": "Mon, 14 Dec 2026 20:13:44 GMT",
-     "summary": "Principal Financial Group on Monday said customers can now log in and view their accounts after an outage lasting more than one week.",
+     "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+     "link": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+     "pubDate": "Mon, 14 Dec 2026 20:12:47 GMT",
+     "summary": "OpenAI introduced a new interface called Skydive that lets users control a computer by speaking to it.",
      "source": "CNBC",
-     "zh": "Principal says customers can view accounts after outage, but full functionality not yet restored"
-    },
-    {
-     "title": "美股三大指数高开低走 美元指数持续攀升 国际金银价格下挫",
-     "link": "https://finance.eastmoney.com/news/1345,202612143954994250.html",
-     "pubDate": "Tue, 15 Dec 2026 04:13:09 +0800",
-     "summary": "美东时间周一，美股三大指数高开低走，截至发稿，道琼斯指数跌0.71%，标普500指数跌0.70%， 纳斯达克 综合 指数跌0.62%。 存储、光 通信 板块表现强势，截至发稿， 闪迪 涨3.18%， 西部数据 涨4.44%， 美光科技 涨1.50%， 希捷科技 涨3.57%， 迈威尔科技 涨2.24%，Lumentum涨3.04%，Coherent涨1.50%， Ciena科技 涨5.12%。 其他明星科技股方面，截至发稿， Anthropic 涨4.19%，公司进入IPO后的首轮大规模股票解禁阶段； 甲骨文 涨2.61%，公司将于盘后发布财报。 美元指数持续攀升，盘中创21个月新高，截至发稿",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数高开低走 美元指数持续攀升 国际金银价格下挫"
+     "zh": "OpenAI rolls out AI that lets users control a computer by talking to it"
     },
     {
      "title": "Putin appearance at G20 overshadows Trump’s Miami summit",
@@ -2434,60 +2426,20 @@ window.INDUSTRY_DATA = {
      "zh": "Putin appearance at G20 overshadows Trump’s Miami summit"
     },
     {
-     "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-     "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-     "pubDate": "Mon, 14 Dec 2026 20:00:00 GMT",
-     "summary": "“He was with a man in a black suit, asking her to sign a document.”",
-     "source": "MarketWatch",
-     "zh": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you."
+     "title": "伊朗高级官员：若美望与伊直接沟通 必须以书面形式接受“七项条件”",
+     "link": "https://finance.eastmoney.com/news/1351,202612153955057112.html",
+     "pubDate": "Tue, 15 Dec 2026 03:56:15 +0800",
+     "summary": "当地时间14日，伊朗最高国家安全委员会秘书雷扎伊表示，在今年8月美国退出《伊斯兰堡谅解备忘录》时，伊朗针对多个领域进行了全面评估，伊朗得出的结论是，必须彻底放弃对谈判的任何乐观幻想。 针对未来伊美局势， 雷扎伊表示，如果美国挑起下一场战争，伊朗将跨越地理边界进行反击 。他表示，伊朗已为战争做好了充分准备，若敌人胆敢采取任何行动，伊朗将给予毁灭性回击。 针对谈判，雷扎伊强调，只有在获得明确保证，即未来不会再出现违背承诺的情况，也不会爆发新的战争之后，伊朗才会考虑进行谈判。 如果美国希望绕过调解方与伊朗沟通，就必须以书面形式明确清晰地接受伊朗提出的“七项条件” 。 他还表示，所谓“非战非和”的说法",
+     "source": "东方财富资讯",
+     "zh": "伊朗高级官员：若美望与伊直接沟通 必须以书面形式接受“七项条件”"
     },
     {
-     "title": "Apple delays AI listening features for Apple Watch to &apos;address feedback&apos;",
-     "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-     "pubDate": "Mon, 14 Dec 2026 19:46:06 GMT",
-     "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
-     "source": "CNBC",
-     "zh": "Apple delays AI listening features for Apple Watch to &apos;address feedback&apos;"
-    },
-    {
-     "title": "Plaid eyes early 2027 IPO - WSJ",
-     "link": "https://www.finextra.com/newsarticle/48897/plaid-eyes-early-2027-ipo---wsj?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Mon, 14 Dec 2026 19:44:00 GMT",
-     "summary": "Open finance fintech Plaid is targeting an initial public offering at a valuation of around $15 billion in early 2027, according to the Wall Street Journal.",
-     "source": "Finextra",
-     "zh": "Plaid eyes early 2027 IPO - WSJ"
-    },
-    {
-     "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-     "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-     "pubDate": "Mon, 14 Dec 2026 19:41:38 GMT",
-     "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
-     "source": "CNBC",
-     "zh": "Google overhauls its Gemini AI agent to better compete with Muse and Dots"
-    },
-    {
-     "title": "特朗普G20晚宴宾客名单没有黄仁勋与英伟达代表，马斯克、Dario等科技大佬均在列",
-     "link": "https://wallstreetcn.com/articles/3788078",
-     "pubDate": "Tue, 15 Dec 2026 02:56:52 +0800",
-     "summary": "特朗普将在G20峰会期间设宴招待全球政商界领袖，美国科技巨头云集，但AI芯片巨头英伟达却未出现在初步宾客名单中。 据福克斯新闻12月14日报道，一名白宫官员提供的初步宾客名单显示， 特斯拉及SpaceX CEO马斯克、OpenAI CEO Sam Altman、Anthropic CEO Dario Amodei、谷歌CEO Sundar Pichai以及苹果执行董事长Tim Cook均预计出席当晚在海湖庄园举行的晚宴。 值得关注的是， 英伟达CEO黄仁勋及该公司其他代表均未被列入初步名单。但随后据彭博援引知情人士透露，黄仁勋将出席G20晚宴。 与此同时，包括美国财政部长贝森特、商务部长How",
-     "source": "华尔街见闻",
-     "zh": "特朗普G20晚宴宾客名单没有黄仁勋与英伟达代表，马斯克、Dario等科技大佬均在列"
-    },
-    {
-     "title": "Trump Media group’s merger with nuclear fusion company approved",
-     "link": "https://www.ft.com/content/a8e673c4-2763-442a-8576-5835e762ce70?syn-25a6b1a6=1",
-     "pubDate": "Mon, 14 Dec 2026 17:52:19 GMT",
-     "summary": "Lossmaking companies to merge in bid to commercialise reaction that powers the Sun in latest pivot for the entity behind Truth Social",
-     "source": "Financial Times",
-     "zh": "Trump Media group’s merger with nuclear fusion company approved"
-    },
-    {
-     "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-     "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
-     "pubDate": "Mon, 14 Dec 2026 17:51:44 GMT",
-     "summary": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
-     "source": "CNBC",
-     "zh": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs"
+     "title": "谷歌出手争夺AI智能体市场 能帮用户打电话、比价格、下订单",
+     "link": "https://stock.eastmoney.com/news/11228,202612153955057232.html",
+     "pubDate": "Tue, 15 Dec 2026 03:46:54 +0800",
+     "summary": "周一（12月14日），谷歌宣布推出面向个人用户的新版Gemini智能体，能够帮助用户处理打电话询价、预约服务、购买商品等日常事务，进一步加大与Meta和OpenAI在智能体领域的竞争力度。 根据谷歌发布的新闻稿，新版Gemini智能体将从即日起陆续向美国、加拿大、澳大利亚和韩国的符合条件用户免费开放，支持安卓、iOS、网页版以及Windows和macOS平台，并计划于明年初扩展至更多国家。 谷歌表示，这是公司朝着将Gemini打造为通用AI助手的愿景迈出的重要一步。 从回答问题到代替用户办事 此前，Gemini已在全球190多个国家免费提供日常任务处理功能。此次更新的一大变化在于，用户可以在同",
+     "source": "东方财富资讯",
+     "zh": "谷歌出手争夺AI智能体市场 能帮用户打电话、比价格、下订单"
     }
    ]
   },
@@ -2497,6 +2449,22 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "4,500-year-old burial chamber of pharaoh finally discovered in Egyptian pyramid, fixing a nearly 200-year-old mistake",
+     "link": "https://www.livescience.com/archaeology/ancient-egyptians/4-500-year-old-burial-chamber-of-pharaoh-finally-discovered-in-egyptian-pyramid-fixing-a-nearly-200-year-old-mistake",
+     "pubDate": "Mon, 14 Dec 2026 21:22:08 +0000",
+     "summary": "The long-elusive burial chamber of King Sahure has been discovered within an ancient pyramid in Egypt.",
+     "source": "Live Science",
+     "zh": "4,500-year-old burial chamber of pharaoh finally discovered in Egyptian pyramid, fixing a nearly 200-year-old mistake"
+    },
+    {
+     "title": "'Like the dinosaur had died the day before': Newfound predator with short arms had extremely well-preserved 'killing claw'",
+     "link": "https://www.livescience.com/animals/dinosaurs/like-the-dinosaur-had-died-the-day-before-newfound-predator-with-short-arms-had-extremely-well-preserved-killing-claw",
+     "pubDate": "Mon, 14 Dec 2026 21:11:56 +0000",
+     "summary": "Scientists have discovered stunning claws on a newfound dinosaur fossil from Mongolia — a specimen that sheds light on the evolution of birds.",
+     "source": "Live Science",
+     "zh": "'Like the dinosaur had died the day before': Newfound predator with short arms had extremely well-preserved 'killing claw'"
+    },
     {
      "title": "Electrifying new NASA video captures solar wind in 3D for the first time",
      "link": "https://www.livescience.com/space/electrifying-new-nasa-video-captures-solar-wind-in-3d-for-the-first-time",
@@ -2594,14 +2562,6 @@ window.INDUSTRY_DATA = {
      "zh": "5 things Stanford scientists say you’re getting wrong about protein"
     },
     {
-     "title": "Why are glass and liquid water transparent?",
-     "link": "https://www.livescience.com/chemistry/why-are-glass-and-liquid-water-transparent",
-     "pubDate": "Mon, 14 Dec 2026 10:00:00 +0000",
-     "summary": "Water and ice are very different materials, but they're both transparent.",
-     "source": "Live Science",
-     "zh": "Why are glass and liquid water transparent?"
-    },
-    {
      "title": "Diamonds aren’t forever at eight times the speed of sound",
      "link": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
      "pubDate": "Sun, 13 Dec 2026 23:16:38 EST",
@@ -2616,14 +2576,6 @@ window.INDUSTRY_DATA = {
      "summary": "Researchers estimate that nearly three-quarters of former NFL players who died between 2008 and 2023 had CTE, a degenerative brain disease associated with repeated head impacts. The striking findings reveal the potential extent of football’s long-term neurological toll and highlight the urgent need ",
      "source": "ScienceDaily",
      "zh": "Nearly 3 in 4 deceased NFL players had a degenerative brain disease, study estimates"
-    },
-    {
-     "title": "How Albert Einstein lost the biggest fight of his career to Neils Bohr — over the nature of reality",
-     "link": "https://www.livescience.com/health/how-albert-einstein-lost-the-biggest-fight-of-his-career-to-neils-bohr-over-the-nature-of-reality",
-     "pubDate": "Sun, 13 Dec 2026 13:00:00 +0000",
-     "summary": "In \"The Man Who Broke Reality: Niels Bohr and the Making of Modern Physics,\" historian Phillip Ball recounts the fight to define the underlying nature of reality that would guide physics for a century.",
-     "source": "Live Science",
-     "zh": "How Albert Einstein lost the biggest fight of his career to Neils Bohr — over the nature of reality"
     },
     {
      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/15 04:12:44",
+ "generated_at": "2026/12/15 04:32:19",
  "recent_days": 7,
  "industries": [
   {
@@ -21,7 +21,7 @@ window.INDUSTRY_DATA = {
      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
      "pubDate": "Mon, 14 Dec 2026 19:38:11 +0000",
-     "summary": "Skydive allows you to control your computer by speaking to OpenAI's models",
+     "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
      "source": "TechCrunch AI",
      "zh": "OpenAI’s Skydive offers high-speed voice-controlled computer use"
     },
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "What New Backside Power Delivery Export Controls Mean for Chip Designers and Foundries",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377483-what-new-backside-power-delivery-export-controls-mean-for-chip-designers-and-foundries/",
+     "pubDate": "Mon, 14 Dec 2026 20:00:13 +0000",
+     "summary": "The U.S. Bureau of Industry and Security (BIS) is adding worldwide licensing requirements for certain software and technology used to develop or manufacture chips with backside power delivery. For the EDA and semiconductor industry, the rule matters because it reaches upstream into chip design and f",
+     "source": "SemiWiki",
+     "zh": "What New Backside Power Delivery Export Controls Mean for Chip Designers and Foundries"
+    },
+    {
      "title": "CTO Interview with Adrian Simionescu AMIQ EDA",
      "link": "https://semiwiki.com/eda/amiq-eda/377384-cto-interview-with-adrian-simionescu-amiq-eda/",
      "pubDate": "Mon, 14 Dec 2026 18:00:52 +0000",
@@ -488,14 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Margot Blouin is Founder and CEO of Cadstrom, the continuous AI validation platform for PCB design. A computer hardware engineer by training, she spent nearly six years at Microsoft as the first program manager for Azure Quantum, where she launched its cloud quantum computing service, and before tha",
      "source": "SemiWiki",
      "zh": "CEO Interview with Margot Blouin of Cadstrom"
-    },
-    {
-     "title": "TSMC Pioneers New Green Air Freight Solutions, Achieving Carbon Reduction Equal to More Than 10,000 Trees",
-     "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376995-tsmc-pioneers-new-green-air-freight-solutions-achieving-carbon-reduction-equal-to-more-than-10000-trees/",
-     "pubDate": "Sun, 13 Dec 2026 16:00:47 +0000",
-     "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) is advancing sustainable semiconductor logistics through innovative packaging and air freight optimization. As the world’s leading dedicated semiconductor foundry continues expanding its global manufacturing footprint, the company is demonstrating ho",
-     "source": "SemiWiki",
-     "zh": "TSMC Pioneers New Green Air Freight Solutions, Achieving Carbon Reduction Equal to More Than 10,000 Trees"
     }
    ]
   },
@@ -505,6 +505,46 @@ window.INDUSTRY_DATA = {
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "Why humanoid hands don’t need to look like human hands",
+     "link": "https://roboticsandautomationnews.com/2026/12/14/why-humanoid-hands-dont-need-to-look-like-human-hands/108640/",
+     "pubDate": "Mon, 14 Dec 2026 20:21:23 +0000",
+     "summary": "By Frank Tanner, VP of robotics and computer vision at Innodata My colleague Skyler dons a reflective suit and wields a PVC pipe like a lightsaber. Vicon cameras track every twist of his wrist and bend of his fingers. Near-instantaneously, the software turns him into a digital twin moving in perfect",
+     "source": "Robotics & Automation",
+     "zh": "Why humanoid hands don’t need to look like human hands"
+    },
+    {
+     "title": "Would older people welcome humanoid robots into their homes?",
+     "link": "https://roboticsandautomationnews.com/2026/12/14/would-older-people-welcome-humanoid-robots-into-their-homes/108639/",
+     "pubDate": "Mon, 14 Dec 2026 20:18:41 +0000",
+     "summary": "Given a hypothetical choice between moving into a care home and remaining at home with a humanoid robot, 19 of 27 older adults participating in a session at the University of Valencia chose the robot-assisted option. The findings come from a citizen science project led by essayist Hugo Alder, which ",
+     "source": "Robotics & Automation",
+     "zh": "Would older people welcome humanoid robots into their homes?"
+    },
+    {
+     "title": "Teradyne files new European patent case against Dobot and distributors",
+     "link": "https://roboticsandautomationnews.com/2026/12/14/teradyne-files-new-european-patent-case-against-dobot-and-distributors/108632/",
+     "pubDate": "Mon, 14 Dec 2026 20:14:55 +0000",
+     "summary": "Teradyne Robotics says it has started a patent infringement case against Chinese robot maker Dobot, its German subsidiary and several European distributors. The allegations have not been decided by a court, and Dobot says no ruling has been made on whether its products infringe the patents. The comp",
+     "source": "Robotics & Automation",
+     "zh": "Teradyne files new European patent case against Dobot and distributors"
+    },
+    {
+     "title": "ENCY Tuner 3.2 adds whole-program verification for multichannel CNC machines",
+     "link": "https://roboticsandautomationnews.com/2026/12/14/ency-tuner-3-2-adds-whole-program-verification-for-multichannel-cnc-machines/108631/",
+     "pubDate": "Mon, 14 Dec 2026 20:12:46 +0000",
+     "summary": "ENCY Tuner 3.2 adds simultaneous simulation of all channels and spindles on multichannel CNC machines, along with a report of NC commands the software’s interpreter skips. The update is intended to help users check a complete machining program before it reaches the machine tool. ENCY Tuner is ENCY’s",
+     "source": "Robotics & Automation",
+     "zh": "ENCY Tuner 3.2 adds whole-program verification for multichannel CNC machines"
+    },
+    {
+     "title": "SanDisk sees automakers expanding into robotics as AI changes vehicle computing",
+     "link": "https://roboticsandautomationnews.com/2026/12/14/sandisk-sees-automakers-expanding-into-robotics-as-ai-changes-vehicle-computing/108633/",
+     "pubDate": "Mon, 14 Dec 2026 20:10:32 +0000",
+     "summary": "SanDisk predicts that automakers could become more prominent in robotics by the end of 2027, as artificial intelligence reshapes vehicle software and computing needs, according to Russell Ruben, the company’s director of technical segment marketing. Ruben’s outlook links three developments: vehicles",
+     "source": "Robotics & Automation",
+     "zh": "SanDisk sees automakers expanding into robotics as AI changes vehicle computing"
+    },
     {
      "title": "Call for robot holiday videos 2026",
      "link": "https://robohub.org/call-for-robot-holiday-videos-2026/",
@@ -520,46 +560,6 @@ window.INDUSTRY_DATA = {
      "summary": "Advasolutions says a refrigerated warehouse in Germany was automated while day-to-day operations continued, offering an example of how produce wholesalers can modernize existing facilities without building a new site. The company will present the project at Fruit Logistica in Berlin, February 3 – 5,",
      "source": "Robotics & Automation",
      "zh": "Advasolutions shows how existing cold stores can be automated"
-    },
-    {
-     "title": "Comau advances industrial AI in battery manufacturing and intralogistics",
-     "link": "https://roboticsandautomationnews.com/2026/12/12/comau-advances-industrial-ai-in-battery-manufacturing-and-intralogistics/108623/",
-     "pubDate": "Sat, 12 Dec 2026 13:00:04 +0000",
-     "summary": "Comau is applying industrial artificial intelligence to battery manufacturing and intralogistics through two European research projects, euroFMX and GRAIL. The projects are intended to test how generative AI and robotics can support industrial processes under real operating conditions, with Comau co",
-     "source": "Robotics & Automation",
-     "zh": "Comau advances industrial AI in battery manufacturing and intralogistics"
-    },
-    {
-     "title": "GITEX 2026 highlights physical AI in cities, transport and factories",
-     "link": "https://roboticsandautomationnews.com/2026/12/12/gitex-2026-highlights-physical-ai-in-cities-transport-and-factories/108608/",
-     "pubDate": "Sat, 12 Dec 2026 11:21:00 +0000",
-     "summary": "GITEX Global 2026 concluded in Dubai with demonstrations of physical AI spanning urban infrastructure, autonomous mobility and industrial robotics. The event ran at Dubai Exhibition Centre in Expo City Dubai from December 8 to 11, following the GITEX Summit on December 7. Its programme examined how ",
-     "source": "Robotics & Automation",
-     "zh": "GITEX 2026 highlights physical AI in cities, transport and factories"
-    },
-    {
-     "title": "Interview with Aseon Labs engineer: Robotic pit stops for robotaxis",
-     "link": "https://roboticsandautomationnews.com/2026/12/12/interview-with-aseon-labs-engineer-robotic-pit-stops-for-robotaxis/108604/",
-     "pubDate": "Sat, 12 Dec 2026 11:16:38 +0000",
-     "summary": "Aseon Labs is developing robotic pit stops intended to handle recurring charging, cleaning and inspection work for autonomous vehicle fleets. In a written interview with Robotics & Automation News, founding robotics engineer Archana Kashikar describes the company’s plan to place service pods close t",
-     "source": "Robotics & Automation",
-     "zh": "Interview with Aseon Labs engineer: Robotic pit stops for robotaxis"
-    },
-    {
-     "title": "FMC³ Robotics wins both RoboSynChallenge stages",
-     "link": "https://roboticsandautomationnews.com/2026/12/12/fmc%c2%b3-robotics-wins-both-robosynchallenge-stages/108603/",
-     "pubDate": "Sat, 12 Dec 2026 11:02:32 +0000",
-     "summary": "FMC³ Robotics ranked first in both the simulation evaluation and real-robot final of RoboSynChallenge, a NeurIPS 2026 Competition Track event that tested how robots could learn two-arm manipulation tasks from limited demonstrations and simulated training data. The team said it began with 60 real dem",
-     "source": "Robotics & Automation",
-     "zh": "FMC³ Robotics wins both RoboSynChallenge stages"
-    },
-    {
-     "title": "Teleport uses AI to monitor workplace safety at logistics hub",
-     "link": "https://roboticsandautomationnews.com/2026/12/12/teleport-uses-ai-to-monitor-workplace-safety-at-logistics-hub/108602/",
-     "pubDate": "Sat, 12 Dec 2026 11:00:55 +0000",
-     "summary": "Teleport, the logistics arm of Capital A, says it is using AI software from viAct to analyze existing CCTV footage at its 24-hour e-commerce hub near Kuala Lumpur International Airport, turning the cameras into a workplace safety and operations monitoring system without installing new hardware. The ",
-     "source": "Robotics & Automation",
-     "zh": "Teleport uses AI to monitor workplace safety at logistics hub"
     },
     {
      "title": "Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian",
@@ -1250,14 +1250,6 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
-     "title": "Cyclones Spinning in Opposite Directions",
-     "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-     "pubDate": "Mon, 14 Dec 2026 19:08:48 +0000",
-     "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the i",
-     "source": "NASA",
-     "zh": "Cyclones Spinning in Opposite Directions"
-    },
-    {
      "title": "Avengers: Doomsday homework guide: 7 essential post-Endgame movies and shows to watch before Doom arrives",
      "link": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-homework-guide-7-essential-post-endgame-movies-and-shows-to-watch-before-doom-arrives",
      "pubDate": "Mon, 14 Dec 2026 19:00:00 +0000",
@@ -1290,14 +1282,6 @@ window.INDUSTRY_DATA = {
      "zh": "Sprawling panorama reveals Curiosity's big year on Mars | Space photo of the day for Dec. 14, 2026"
     },
     {
-     "title": "NASA Data to Discovery Challenge",
-     "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-     "pubDate": "Mon, 14 Dec 2026 14:44:48 +0000",
-     "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
-     "source": "NASA",
-     "zh": "NASA Data to Discovery Challenge"
-    },
-    {
      "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
      "link": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
      "pubDate": "Mon, 14 Dec 2026 14:00:00 +0000",
@@ -1320,22 +1304,6 @@ window.INDUSTRY_DATA = {
      "summary": "Kazakhstan became the 79th member of the Artemis Accords on Sunday, making it the fourth nation to sign on to both Artemis and ILRS. The post ILRS Member Kazakhstan Joins the Artemis Accords appeared first on Payload .",
      "source": "Payload",
      "zh": "ILRS Member Kazakhstan Joins the Artemis Accords"
-    },
-    {
-     "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
-     "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
-     "pubDate": "Mon, 14 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 14 – Wings of the Seagull Nebula"
-    },
-    {
-     "title": "Record Heat in California’s Coastal Waters",
-     "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-     "pubDate": "Mon, 14 Dec 2026 05:01:00 +0000",
-     "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
-     "source": "NASA",
-     "zh": "Record Heat in California’s Coastal Waters"
     },
     {
      "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
@@ -1362,14 +1330,6 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
     },
     {
-     "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-     "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-     "pubDate": "Sun, 13 Dec 2026 16:59:26 +0000",
-     "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026",
-     "source": "NASA",
-     "zh": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year"
-    },
-    {
      "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
      "link": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
      "pubDate": "Sun, 13 Dec 2026 13:23:52 +0000",
@@ -1384,14 +1344,6 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
      "source": "Spaceflight Now",
      "zh": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy"
-    },
-    {
-     "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
-     "pubDate": "Sun, 13 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes"
     },
     {
      "title": "What comes next for the Space Development Agency",
@@ -1488,6 +1440,54 @@ window.INDUSTRY_DATA = {
      "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the gaps in space situational awareness appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "Finding the gaps in space situational awareness"
+    },
+    {
+     "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
+     "link": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
+     "pubDate": "Wed, 09 Dec 2026 14:03:21 +0000",
+     "summary": "The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station.",
+     "source": "Spaceflight Now",
+     "zh": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station"
+    },
+    {
+     "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+     "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+     "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
+     "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […] The post AnySignal Launches AstroModem S1, the First SDN-Compatible Rad",
+     "source": "SpaceNews",
+     "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
+    },
+    {
+     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
+     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
+    },
+    {
+     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
+     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
+    },
+    {
+     "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+     "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+     "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
+     "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
+     "source": "SpaceNews",
+     "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
+    },
+    {
+     "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
+     "link": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
+     "pubDate": "Tue, 08 Dec 2026 02:45:00 +0000",
+     "summary": "On Aug. 30, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space… The post NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope"
     }
    ]
   },
@@ -1714,6 +1714,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Source: Jensen Huang is expected to attend a dinner with President Trump and other leaders, including President Xi Jinping, on Monday at the G20 summit (Jennifer A Dlouhy/Bloomberg)",
+     "link": "https://www.techmeme.com/261214/p47#a261214p47",
+     "pubDate": "Mon, 14 Dec 2026 15:25:01 -0500",
+     "summary": "Jennifer A Dlouhy / Bloomberg : Source: Jensen Huang is expected to attend a dinner with President Trump and other leaders, including President Xi Jinping, on Monday at the G20 summit &nbsp; &mdash;&nbsp; Nvidia Corp. Chief Executive Officer Jensen Huang is expected to attend a dinner with President",
+     "source": "Techmeme",
+     "zh": "Source: Jensen Huang is expected to attend a dinner with President Trump and other leaders, including President Xi Jinping, on Monday at the G20 summit (Jennifer A Dlouhy/Bloomberg)"
+    },
+    {
+     "title": "Two of NASA’s next three private astronaut missions have no ride to space",
+     "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
+     "pubDate": "Mon, 14 Dec 2026 20:12:41 +0000",
+     "summary": "Only Vast Space has secured transportation for its mission to the ISS.",
+     "source": "Ars Technica",
+     "zh": "Two of NASA’s next three private astronaut missions have no ride to space"
+    },
+    {
+     "title": "Ant Colony Simulation",
+     "link": "https://antcolonysimulation.com/",
+     "pubDate": "Mon, 14 Dec 2026 20:04:48 +0000",
+     "summary": "Article URL: https://antcolonysimulation.com/ Comments URL: https://news.ycombinator.com/item?id=50896194 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Ant Colony Simulation"
+    },
+    {
      "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
      "link": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
      "pubDate": "Mon, 14 Dec 2026 19:47:27 +0000",
@@ -1754,6 +1778,14 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI says Skydive uses a live video feed to inform its actions and is built on top of GPT-6.1 Terra (Nat Rubio-Licht/The Deep View)"
     },
     {
+     "title": "I got hacked and now treat local security with more care",
+     "link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+     "pubDate": "Mon, 14 Dec 2026 19:14:50 +0000",
+     "summary": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 6 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "I got hacked and now treat local security with more care"
+    },
+    {
      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
      "link": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
      "pubDate": "Mon, 14 Dec 2026 19:13:47 +0000",
@@ -1773,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "Skydive",
      "link": "https://openai.com/index/meet-skydive/",
      "pubDate": "Mon, 14 Dec 2026 19:02:44 +0000",
-     "summary": "Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 277 # Comments: 230",
+     "summary": "Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 404 # Comments: 355",
      "source": "Hacker News",
      "zh": "Skydive"
     },
@@ -1794,18 +1826,10 @@ window.INDUSTRY_DATA = {
      "zh": "Apple releases macOS Golden Gate 27.3, adding Live Activities, AI privacy controls, including stronger Full Disk Access warnings, Safari vertical tabs, and more (Juli Clover/MacRumors)"
     },
     {
-     "title": "The UK CMA imposes an interim order requiring Meta to keep rival AI agents on WhatsApp as it probes whether the company is favoring its own AI tools on the app (Unnamalai L/Reuters)",
-     "link": "https://www.techmeme.com/261214/p41#a261214p41",
-     "pubDate": "Mon, 14 Dec 2026 13:50:01 -0500",
-     "summary": "Unnamalai L / Reuters : The UK CMA imposes an interim order requiring Meta to keep rival AI agents on WhatsApp as it probes whether the company is favoring its own AI tools on the app &nbsp; &mdash;&nbsp; Britain's competition regulator said on Monday it has imposed an interim order requiring Meta (",
-     "source": "Techmeme",
-     "zh": "The UK CMA imposes an interim order requiring Meta to keep rival AI agents on WhatsApp as it probes whether the company is favoring its own AI tools on the app (Unnamalai L/Reuters)"
-    },
-    {
      "title": "Simulating iOS and Android",
      "link": "https://peachsim.com/why",
      "pubDate": "Mon, 14 Dec 2026 18:45:56 +0000",
-     "summary": "Article URL: https://peachsim.com/why Comments URL: https://news.ycombinator.com/item?id=50894740 Points: 33 # Comments: 2",
+     "summary": "Article URL: https://peachsim.com/why Comments URL: https://news.ycombinator.com/item?id=50894740 Points: 49 # Comments: 6",
      "source": "Hacker News",
      "zh": "Simulating iOS and Android"
     },
@@ -1813,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%",
      "link": "https://jobs.mobiusengine.ai/research/manager-jobs",
      "pubDate": "Mon, 14 Dec 2026 18:43:02 +0000",
-     "summary": "Article URL: https://jobs.mobiusengine.ai/research/manager-jobs Comments URL: https://news.ycombinator.com/item?id=50894685 Points: 16 # Comments: 19",
+     "summary": "Article URL: https://jobs.mobiusengine.ai/research/manager-jobs Comments URL: https://news.ycombinator.com/item?id=50894685 Points: 25 # Comments: 22",
      "source": "Hacker News",
      "zh": "Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%"
     },
@@ -1829,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "Permission received from Arm to keep running this site",
      "link": "https://arm.jonpalmisc.com/?date=20261214",
      "pubDate": "Mon, 14 Dec 2026 18:28:49 +0000",
-     "summary": "Article URL: https://arm.jonpalmisc.com/?date=20261214 Comments URL: https://news.ycombinator.com/item?id=50894458 Points: 366 # Comments: 44",
+     "summary": "Article URL: https://arm.jonpalmisc.com/?date=20261214 Comments URL: https://news.ycombinator.com/item?id=50894458 Points: 407 # Comments: 53",
      "source": "Hacker News",
      "zh": "Permission received from Arm to keep running this site"
     },
@@ -1890,28 +1914,12 @@ window.INDUSTRY_DATA = {
      "zh": "Disney+ will soon include TikTok videos from fans and creators"
     },
     {
-     "title": "No home",
-     "link": "https://ethanmarcotte.com/wrote/no-home/",
-     "pubDate": "Mon, 14 Dec 2026 18:15:13 +0000",
-     "summary": "Article URL: https://ethanmarcotte.com/wrote/no-home/ Comments URL: https://news.ycombinator.com/item?id=50894248 Points: 87 # Comments: 30",
-     "source": "Hacker News",
-     "zh": "No home"
-    },
-    {
      "title": "MultiPail’s Creator Has Big Plans for His Viral Bucket",
      "link": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/",
      "pubDate": "Mon, 14 Dec 2026 18:03:33 +0000",
      "summary": "The internet is losing its mind over a blue 5-gallon pail. The inventor spoke to WIRED about how his MultiPail became “Bucket 2.”",
      "source": "WIRED",
      "zh": "MultiPail’s Creator Has Big Plans for His Viral Bucket"
-    },
-    {
-     "title": "I cut GTA Online loading times by 70% (2021)",
-     "link": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-     "pubDate": "Mon, 14 Dec 2026 18:00:33 +0000",
-     "summary": "Article URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/ Comments URL: https://news.ycombinator.com/item?id=50893962 Points: 90 # Comments: 24",
-     "source": "Hacker News",
-     "zh": "I cut GTA Online loading times by 70% (2021)"
     },
     {
      "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
@@ -1944,14 +1952,6 @@ window.INDUSTRY_DATA = {
      "summary": "The sub-$30,000 sedan still exists, and this one is actually rather decent.",
      "source": "Ars Technica",
      "zh": "The Nissan Sentra review: Someone remembered how to make a good car"
-    },
-    {
-     "title": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
-     "link": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
-     "pubDate": "Mon, 14 Dec 2026 17:10:12 +0000",
-     "summary": "Evidence suggests they identify an upper bounds on the best possible result.",
-     "source": "Ars Technica",
-     "zh": "Monkeys solve the \"knapsack problem\" using approaches like algorithms"
     }
    ]
   },
@@ -1961,6 +1961,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "XREAL AURA update tackles overheating, hand tracking, and more",
+     "link": "https://www.androidauthority.com/xreal-aura-software-update-3746298/",
+     "pubDate": "Mon, 14 Dec 2026 20:16:35 +0000",
+     "summary": "The update aims to fix the AURA’s biggest problems.",
+     "source": "Android Authority",
+     "zh": "XREAL AURA update tackles overheating, hand tracking, and more"
+    },
     {
      "title": "WhatsApp is getting a useful new calendar integration on iOS",
      "link": "https://9to5mac.com/2026/12/14/whatsapp-is-getting-a-useful-new-calendar-integration-on-ios/",
@@ -2130,14 +2138,6 @@ window.INDUSTRY_DATA = {
      "zh": "Deals: Sony wireless headphones (over-ear and TWS) are on sale at Amazon US"
     },
     {
-     "title": "Sonos Roam 2 drops $40, back to its Black Friday price",
-     "link": "https://www.androidauthority.com/sonos-roam-2-speaker-deal-3746225/",
-     "pubDate": "Mon, 14 Dec 2026 17:32:05 +0000",
-     "summary": "The Sonos Roam 2 is 22% off on Amazon, the speaker that works over Wi-Fi at home and Bluetooth away.",
-     "source": "Android Authority",
-     "zh": "Sonos Roam 2 drops $40, back to its Black Friday price"
-    },
-    {
      "title": "Gemini agent will soon get Google Messages access as Gemini Live goes agentic",
      "link": "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/",
      "pubDate": "Mon, 14 Dec 2026 17:01:00 +0000",
@@ -2210,12 +2210,84 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data",
+     "link": "https://www.marketwatch.com/story/retirement-services-company-athene-is-latest-victim-of-sweeping-cyberattacks-compromising-personal-data-99e1c6d1?mod=mw_rss_topstories",
+     "pubDate": "Mon, 14 Dec 2026 20:25:00 GMT",
+     "summary": "Targets have ranged from state unemployment systems to NASA",
+     "source": "MarketWatch",
+     "zh": "Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data"
+    },
+    {
+     "title": "Six Flags Entertainment retreats 7% as five-day slide continues",
+     "link": "https://seekingalpha.com/news/4682284-six-flags-entertainment-retreats-7-percent-as-five-day-slide-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 15:24:36 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Six Flags Entertainment retreats 7% as five-day slide continues"
+    },
+    {
+     "title": "Here’s how we will know if know U.S. inflation is starting to slow",
+     "link": "https://www.marketwatch.com/story/heres-how-we-will-know-if-know-u-s-inflation-is-starting-to-slow-d36c927b?mod=mw_rss_topstories",
+     "pubDate": "Mon, 14 Dec 2026 20:24:00 GMT",
+     "summary": "If inflation in the U.S. starts to cool off, the first signs should appear in the wholesale prices that businesses pays for supplies. Just don’t expect much evidence of that before the end of the year.",
+     "source": "MarketWatch",
+     "zh": "Here’s how we will know if know U.S. inflation is starting to slow"
+    },
+    {
+     "title": "Newell Brands declines 8%, last week's drop",
+     "link": "https://seekingalpha.com/news/4682292-newell-brands-declines-8-last-weeks-drop?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 15:19:41 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Newell Brands declines 8%, last week's drop"
+    },
+    {
+     "title": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?",
+     "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+     "pubDate": "Mon, 14 Dec 2026 20:15:00 GMT",
+     "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+     "source": "MarketWatch",
+     "zh": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?"
+    },
+    {
+     "title": "Under Armour drops 10% to new 52-week low",
+     "link": "https://seekingalpha.com/news/4682283-under-armour-drops-10-to-new-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 15:13:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Under Armour drops 10% to new 52-week low"
+    },
+    {
      "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
      "link": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html",
-     "pubDate": "Mon, 14 Dec 2026 20:06:50 GMT",
+     "pubDate": "Mon, 14 Dec 2026 20:13:44 GMT",
      "summary": "Principal Financial Group on Monday said customers can now log in and view their accounts after an outage lasting more than one week.",
      "source": "CNBC",
      "zh": "Principal says customers can view accounts after outage, but full functionality not yet restored"
+    },
+    {
+     "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+     "link": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+     "pubDate": "Mon, 14 Dec 2026 20:12:47 GMT",
+     "summary": "OpenAI introduced a new interface called Skydive that lets users control a computer by speaking to it.",
+     "source": "CNBC",
+     "zh": "OpenAI rolls out AI that lets users control a computer by talking to it"
+    },
+    {
+     "title": "Putin appearance at G20 overshadows Trump’s Miami summit",
+     "link": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1",
+     "pubDate": "Mon, 14 Dec 2026 20:11:51 GMT",
+     "summary": "Russian president’s hardline comments condemned by European leaders",
+     "source": "Financial Times",
+     "zh": "Putin appearance at G20 overshadows Trump’s Miami summit"
+    },
+    {
+     "title": "Immunome sheds 11% as it presents initial IM-1021 clinical data",
+     "link": "https://seekingalpha.com/news/4682286-immunome-sheds-11-percent-as-it-presents-initial-imminus-1021-clinical-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 15:10:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Immunome sheds 11% as it presents initial IM-1021 clinical data"
     },
     {
      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
@@ -2258,44 +2330,12 @@ window.INDUSTRY_DATA = {
      "zh": "伊朗高级官员：若美望与伊直接沟通 必须以书面形式接受“七项条件”"
     },
     {
-     "title": "Industrial Logistics Properties Trust advances 11% as industrial REIT peers rise",
-     "link": "https://seekingalpha.com/news/4682287-industrial-logistics-properties-trust-advances-11-percent-as-industrial-reit-peers-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 14:54:31 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Industrial Logistics Properties Trust advances 11% as industrial REIT peers rise"
-    },
-    {
-     "title": "Alumis slumps 12%, continuing volatile trading",
-     "link": "https://seekingalpha.com/news/4682301-alumis-slumps-12-continuing-volatile-trading?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 14:53:31 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Alumis slumps 12%, continuing volatile trading"
-    },
-    {
-     "title": "Take-Two taking a hit despite record-breaking GTA VI debut",
-     "link": "https://seekingalpha.com/news/4682303-take-two-taking-a-hit-despite-record-breaking-gta-vi-debut?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 14:46:54 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Take-Two taking a hit despite record-breaking GTA VI debut"
-    },
-    {
      "title": "谷歌出手争夺AI智能体市场 能帮用户打电话、比价格、下订单",
      "link": "https://finance.eastmoney.com/news/11228,202612153955057232.html",
      "pubDate": "Tue, 15 Dec 2026 03:46:54 +0800",
      "summary": "周一（12月14日），谷歌宣布推出面向个人用户的新版Gemini智能体，能够帮助用户处理打电话询价、预约服务、购买商品等日常事务，进一步加大与Meta和OpenAI在智能体领域的竞争力度。 根据谷歌发布的新闻稿，新版Gemini智能体将从即日起陆续向美国、加拿大、澳大利亚和韩国的符合条件用户免费开放，支持安卓、iOS、网页版以及Windows和macOS平台，并计划于明年初扩展至更多国家。 谷歌表示，这是公司朝着将Gemini打造为通用AI助手的愿景迈出的重要一步。 从回答问题到代替用户办事 此前，Gemini已在全球190多个国家免费提供日常任务处理功能。此次更新的一大变化在于，用户可以在同",
      "source": "东方财富股票",
      "zh": "谷歌出手争夺AI智能体市场 能帮用户打电话、比价格、下订单"
-    },
-    {
-     "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
-     "link": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
-     "pubDate": "Mon, 14 Dec 2026 19:46:20 GMT",
-     "summary": "",
-     "source": "CNBC",
-     "zh": "OpenAI rolls out AI that lets users control a computer by talking to it"
     },
     {
      "title": "Apple delays AI listening features for Apple Watch to &apos;address feedback&apos;",
@@ -2312,14 +2352,6 @@ window.INDUSTRY_DATA = {
      "summary": "Open finance fintech Plaid is targeting an initial public offering at a valuation of around $15 billion in early 2027, according to the Wall Street Journal.",
      "source": "Finextra",
      "zh": "Plaid eyes early 2027 IPO - WSJ"
-    },
-    {
-     "title": "Bally's drops 10% to reach new 52-week low",
-     "link": "https://seekingalpha.com/news/4682298-ballys-drops-10-to-reach-new-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 14:42:39 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Bally's drops 10% to reach new 52-week low"
     },
     {
      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
@@ -2370,34 +2402,10 @@ window.INDUSTRY_DATA = {
      "zh": "默茨在G20峰会上表示 不要低估人工智能的风险"
     },
     {
-     "title": "Feeling checked out at work? Here’s how to get your spark back.",
-     "link": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
-     "pubDate": "Mon, 14 Dec 2026 19:19:00 GMT",
-     "summary": "U.S. worker engagement fell to 29% this year — the lowest it’s been since 2011.",
-     "source": "MarketWatch",
-     "zh": "Feeling checked out at work? Here’s how to get your spark back."
-    },
-    {
-     "title": "Subprime déjà vu? BofA sees 2008-style risks building amid the AI boom.",
-     "link": "https://www.marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5?mod=mw_rss_topstories",
-     "pubDate": "Mon, 14 Dec 2026 19:15:00 GMT",
-     "summary": "A bear market would cut the value of stocks held by U.S. residents by roughly $25 trillion, J.P. Morgan Asset Management said.",
-     "source": "MarketWatch",
-     "zh": "Subprime déjà vu? BofA sees 2008-style risks building amid the AI boom."
-    },
-    {
-     "title": "Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data",
-     "link": "https://www.marketwatch.com/story/retirement-services-company-athene-is-latest-victim-of-sweeping-cyberattacks-compromising-personal-data-99e1c6d1?mod=mw_rss_topstories",
-     "pubDate": "Mon, 14 Dec 2026 19:07:00 GMT",
-     "summary": "Targets have ranged from state unemployment systems to NASA",
-     "source": "MarketWatch",
-     "zh": "Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data"
-    },
-    {
      "title": "美股三大指数高开低走 美元指数持续攀升 国际金银价格下挫",
      "link": "https://finance.eastmoney.com/news/1345,202612143954994250.html",
      "pubDate": "Tue, 15 Dec 2026 03:00:09 +0800",
-     "summary": "美东时间周一，美股三大指数高开低走，截至发稿，道琼斯指数跌0.42%，标普500指数跌0.38%， 纳斯达克 综合 指数跌0.25%。 存储、光 通信 板块表现强势，截至发稿， 闪迪 涨3.18%， 西部数据 涨4.44%， 美光科技 涨1.50%， 希捷科技 涨3.57%， 迈威尔科技 涨2.24%，Lumentum涨3.04%，Coherent涨1.50%， Ciena科技 涨5.12%。 其他明星科技股方面，截至发稿， Anthropic 涨4.19%，公司进入IPO后的首轮大规模股票解禁阶段； 甲骨文 涨2.61%，公司将于盘后发布财报。 美元指数持续攀升，盘中创21个月新高，截至发稿",
+     "summary": "美东时间周一，美股三大指数高开低走，截至发稿，道琼斯指数跌0.71%，标普500指数跌0.70%， 纳斯达克 综合 指数跌0.62%。 存储、光 通信 板块表现强势，截至发稿， 闪迪 涨3.18%， 西部数据 涨4.44%， 美光科技 涨1.50%， 希捷科技 涨3.57%， 迈威尔科技 涨2.24%，Lumentum涨3.04%，Coherent涨1.50%， Ciena科技 涨5.12%。 其他明星科技股方面，截至发稿， Anthropic 涨4.19%，公司进入IPO后的首轮大规模股票解禁阶段； 甲骨文 涨2.61%，公司将于盘后发布财报。 美元指数持续攀升，盘中创21个月新高，截至发稿",
      "source": "东方财富资讯",
      "zh": "美股三大指数高开低走 美元指数持续攀升 国际金银价格下挫"
     },
@@ -2418,12 +2426,12 @@ window.INDUSTRY_DATA = {
      "zh": "特朗普G20晚宴没有邀请黄仁勋及英伟达代表，马斯克、Dario等科技巨头均在列"
     },
     {
-     "title": "Wall Street banks bullish on Anthropic as quiet period ends",
-     "link": "https://www.ft.com/content/4a3c8979-9f9e-4fe6-9953-5224e02bf491?syn-25a6b1a6=1",
-     "pubDate": "Mon, 14 Dec 2026 18:30:36 GMT",
-     "summary": "A total of 46 out of 50 lenders and research groups open coverage with ‘buy’ ratings",
+     "title": "Trump Media group’s merger with nuclear fusion company approved",
+     "link": "https://www.ft.com/content/a8e673c4-2763-442a-8576-5835e762ce70?syn-25a6b1a6=1",
+     "pubDate": "Mon, 14 Dec 2026 17:52:19 GMT",
+     "summary": "Lossmaking companies to merge in bid to commercialise reaction that powers the Sun in latest pivot for the entity behind Truth Social",
      "source": "Financial Times",
-     "zh": "Wall Street banks bullish on Anthropic as quiet period ends"
+     "zh": "Trump Media group’s merger with nuclear fusion company approved"
     },
     {
      "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
@@ -2440,14 +2448,6 @@ window.INDUSTRY_DATA = {
      "summary": "Range of issues from AI regulation and cyber security to trade tensions and wars will be discussed at US president’s golf resort",
      "source": "Financial Times",
      "zh": "Putin takes aim at sanctions and Ukraine’s leadership in G20 address"
-    },
-    {
-     "title": "Oracle set to report earnings after the bell. Investors are nervous about capital costs",
-     "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-     "pubDate": "Mon, 14 Dec 2026 17:00:01 GMT",
-     "summary": "Oracle is heading into earnings with a challenging backdrop as capital costs are rising.",
-     "source": "CNBC",
-     "zh": "Oracle set to report earnings after the bell. Investors are nervous about capital costs"
     }
    ]
   },
@@ -2457,6 +2457,14 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Electrifying new NASA video captures solar wind in 3D for the first time",
+     "link": "https://www.livescience.com/space/electrifying-new-nasa-video-captures-solar-wind-in-3d-for-the-first-time",
+     "pubDate": "Mon, 14 Dec 2026 20:06:41 +0000",
+     "summary": "NASA's PUNCH spacecraft has spent years observing the sun's plasma wind — and a new video shows the first-ever view of the phenomenon in 3D.",
+     "source": "Live Science",
+     "zh": "Electrifying new NASA video captures solar wind in 3D for the first time"
+    },
     {
      "title": "Exercise is a potent medicine",
      "link": "https://www.sciencenews.org/article/exercise-activity-health-life-benefits",
@@ -2576,14 +2584,6 @@ window.INDUSTRY_DATA = {
      "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
      "source": "Ars Technica Science",
      "zh": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?"
-    },
-    {
-     "title": "NASA's Roman telescope could find 100,000 new planets in this star-studded image",
-     "link": "https://www.livescience.com/space/astronomy/nasas-roman-telescope-could-find-100-000-new-planets-in-this-star-studded-image-space-photo-of-the-week",
-     "pubDate": "Sun, 13 Dec 2026 12:00:00 +0000",
-     "summary": "NASA's Nancy Grace Roman Space Telescope is expected to find at least 100,000 transiting exoplanets in its five-year survey of the Milky Way's crowded heart.",
-     "source": "Live Science",
-     "zh": "NASA's Roman telescope could find 100,000 new planets in this star-studded image"
     },
     {
      "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",

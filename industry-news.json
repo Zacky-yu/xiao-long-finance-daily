@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/15 05:32:17",
+ "generated_at": "2026/12/15 05:52:12",
  "recent_days": 7,
  "industries": [
   {
@@ -63,6 +63,14 @@
      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
      "source": "OpenAI",
      "zh": "Meet Skydive"
+    },
+    {
+     "title": "Is insurance the answer?",
+     "link": "https://openai.com/index/is-insurance-the-answer",
+     "pubDate": "Mon, 14 Dec 2026 18:00:00 GMT",
+     "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+     "source": "OpenAI",
+     "zh": "Is insurance the answer?"
     },
     {
      "title": "Google’s new Gemini agent takes on Muse and Instinct",
@@ -137,6 +145,14 @@
      "zh": "这场具身“图灵测试”，把机器人丢进了真实荒野"
     },
     {
+     "title": "BAIR at CDC 2026",
+     "link": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+     "pubDate": "Mon, 14 Dec 2026 01:00:00 -0800",
+     "summary": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi",
+     "source": "BAIR Blog",
+     "zh": "BAIR at CDC 2026"
+    },
+    {
      "title": "不靠喂题，全自动推进优化领域！北大推出前沿自主科研系统",
      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748782&idx=3&sn=d970150fd3f9a9f4c5312ec25b1e79da",
      "pubDate": "Mon, 14 Dec 2026 16:43:00 +0800",
@@ -167,6 +183,14 @@
      "summary": "调库侠的尽头是手搓算子",
      "source": "量子位",
      "zh": "2万+大学生涌入CANN开源社区搞开发"
+    },
+    {
+     "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+     "link": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+     "pubDate": "Mon, 14 Dec 2026 00:00:00 -0800",
+     "summary": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their populati",
+     "source": "BAIR Blog",
+     "zh": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization"
     },
     {
      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
@@ -223,30 +247,6 @@
      "summary": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic fr",
      "source": "arXiv cs.AI",
      "zh": "LLMs as Automated Trading Strategy Generators"
-    },
-    {
-     "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
-     "link": "https://arxiv.org/abs/2612.17422",
-     "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experimen",
-     "source": "arXiv cs.AI",
-     "zh": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards"
-    },
-    {
-     "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
-     "link": "https://arxiv.org/abs/2612.17425",
-     "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.17425v1 Announce Type: new Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypo",
-     "source": "arXiv cs.AI",
-     "zh": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports"
-    },
-    {
-     "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
-     "link": "https://arxiv.org/abs/2612.17446",
-     "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.17446v1 Announce Type: new Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technolog",
-     "source": "arXiv cs.AI",
-     "zh": "Proof-carrying hypothesis testing: certified statistical inference by AI"
     }
    ]
   },
@@ -256,6 +256,14 @@
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)",
+     "link": "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale/",
+     "pubDate": "Mon, 14 Dec 2026 21:36:42 +0000",
+     "summary": "Researchers at University of Southern California (USC), Stanford University, and Yale University published “Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory.” Abstract “As computation and memory demands for AI workloads grow, 2.5D accelerators offer a scalable",
+     "source": "Semiconductor Engineering",
+     "zh": "Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)"
+    },
     {
      "title": "Room-Temp Deposition Of Low-k Boron Nitride Dielectrics For Advanced Interconnects (UT Austin, TEL)",
      "link": "https://semiengineering.com/room-temp-deposition-of-low-k-boron-nitride-dielectrics-for-advanced-interconnects-ut-austin-tel/",
@@ -479,14 +487,6 @@
      "summary": "Researchers at Pivotal Research, MATS, George Washington University, and Intelligence Security Laboratories (ISL) published “Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels.” Abstract excerpt “We evaluated the capability of six open-weights models to autonom",
      "source": "Semiconductor Engineering",
      "zh": "Sandboxed AI Agents Discover GPU Side Channels For Communication"
-    },
-    {
-     "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
-     "link": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu/",
-     "pubDate": "Mon, 14 Dec 2026 00:02:00 +0000",
-     "summary": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.” Abstract excerpt “Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations with high throughpu",
-     "source": "Semiconductor Engineering",
-     "zh": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)"
     },
     {
      "title": "CEO Interview with Margot Blouin of Cadstrom",
@@ -793,6 +793,14 @@
    "total": 9,
    "items": [
     {
+     "title": "California homes and businesses face tax hike for solar and batteries",
+     "link": "https://www.canarymedia.com/articles/solar/california-tax-hike-for-solar-batteries",
+     "pubDate": "Mon, 14 Dec 2026 16:30:00 -0500",
+     "summary": "Since 1980, California law has protected property owners from paying higher taxes if they install solar or batteries. That protection is about to go away, which could have a devastating effect on the state’s already-struggling rooftop solar market. Absent a legislative fix, starting Jan. 1, 2027, ev",
+     "source": "Canary Media",
+     "zh": "California homes and businesses face tax hike for solar and batteries"
+    },
+    {
      "title": "Who Owns Serica, the £2.8 Billon Buyer of BP’s North Sea Business?",
      "link": "https://oilprice.com/Energy/Energy-General/Who-Owns-Serica-the-28-Billon-Buyer-of-BPs-North-Sea-Business.html",
      "pubDate": "Mon, 14 Dec 2026 15:00:00 -0600",
@@ -1023,14 +1031,6 @@
      "summary": "This article originally appeared on Inside Climate News , a nonprofit, non-partisan news organization that covers climate, energy, and the environment. Sign up for its newsletters . On a Tuesday morning in early December, students at South Philadelphia’s Furness High School assembled in the century-",
      "source": "Canary Media",
      "zh": "Pennsylvania Dems unveil a 100-day plan for clean, affordable energy"
-    },
-    {
-     "title": "Floating solar is on the rise on Ohio reservoirs",
-     "link": "https://www.canarymedia.com/articles/solar/floating-solar-ohio-reservoirs",
-     "pubDate": "Mon, 14 Dec 2026 03:30:00 -0500",
-     "summary": "It’s not easy to build a new solar installation in Ohio, but one form of photovoltaics is faring better than the rest: floating solar. Ohio’s floating solar capacity has grown fivefold this year. Meanwhile, the state continues to hobble utility-scale solar with onerous permitting requirements while ",
-     "source": "Canary Media",
-     "zh": "Floating solar is on the rise on Ohio reservoirs"
     }
    ]
   },
@@ -1361,6 +1361,14 @@
      "zh": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year"
     },
     {
+     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+     "link": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+     "pubDate": "Sun, 13 Dec 2026 13:23:52 +0000",
+     "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC"
+    },
+    {
      "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
      "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
      "pubDate": "Sun, 13 Dec 2026 12:59:40 +0000",
@@ -1383,6 +1391,14 @@
      "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "What comes next for the Space Development Agency"
+    },
+    {
+     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
+     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
+     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
+     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
     },
     {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
@@ -1415,6 +1431,14 @@
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
+    },
+    {
+     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
+     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
     },
     {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -1455,30 +1479,6 @@
      "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the gaps in space situational awareness appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "Finding the gaps in space situational awareness"
-    },
-    {
-     "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
-     "link": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
-     "pubDate": "Wed, 09 Dec 2026 14:03:21 +0000",
-     "summary": "The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station.",
-     "source": "Spaceflight Now",
-     "zh": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station"
-    },
-    {
-     "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
-     "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
-     "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
-     "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […] The post AnySignal Launches AstroModem S1, the First SDN-Compatible Rad",
-     "source": "SpaceNews",
-     "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
-    },
-    {
-     "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
-     "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
-     "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
-     "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
-     "source": "SpaceNews",
-     "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
     }
    ]
   },
@@ -1705,6 +1705,22 @@
    "total": 18,
    "items": [
     {
+     "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+     "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+     "pubDate": "Mon, 14 Dec 2026 21:38:06 +0000",
+     "summary": "The NemesIIS fallout is still very much in play.",
+     "source": "Ars Technica",
+     "zh": "One of the most critical Windows vulnerabilities ever keeps getting hammered"
+    },
+    {
+     "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+     "link": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+     "pubDate": "Mon, 14 Dec 2026 21:28:02 +0000",
+     "summary": "\"The booster is meant to land with tiny residuals.\"",
+     "source": "Ars Technica",
+     "zh": "SpaceX's next Starship flight will shut main engines down 1 second earlier"
+    },
+    {
      "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
      "link": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
      "pubDate": "Mon, 14 Dec 2026 21:18:21 +0000",
@@ -1719,6 +1735,14 @@
      "summary": "David Zimmermann / Washington Examiner : Source: Jensen Huang was invited to a dinner with President Trump on Monday at the G20 summit, but could not attend due to business &nbsp; &mdash;&nbsp; Nvidia CEO and President Jensen Huang is noticeably absent from the guest list for President Donald Trump'",
      "source": "Techmeme",
      "zh": "Source: Jensen Huang was invited to a dinner with President Trump on Monday at the G20 summit, but could not attend due to business (David Zimmermann/Washington Examiner)"
+    },
+    {
+     "title": "Unauthorized access to the information system of France's Ministry of Finance",
+     "link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+     "pubDate": "Mon, 14 Dec 2026 21:12:33 +0000",
+     "summary": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 6 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Unauthorized access to the information system of France's Ministry of Finance"
     },
     {
      "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
@@ -1740,7 +1764,7 @@
      "title": "MacBook can feel what you type: read keystrokes from the built-in motion sensor",
      "link": "https://github.com/ds-kimi/keytremor",
      "pubDate": "Mon, 14 Dec 2026 20:43:21 +0000",
-     "summary": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 22 # Comments: 6",
+     "summary": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 36 # Comments: 11",
      "source": "Hacker News",
      "zh": "MacBook can feel what you type: read keystrokes from the built-in motion sensor"
     },
@@ -1748,7 +1772,7 @@
      "title": "Show HN: SVG that boots Linux",
      "link": "https://svglinux.pages.dev",
      "pubDate": "Mon, 14 Dec 2026 20:42:31 +0000",
-     "summary": "Article URL: https://svglinux.pages.dev Comments URL: https://news.ycombinator.com/item?id=50896787 Points: 3 # Comments: 4",
+     "summary": "Article URL: https://svglinux.pages.dev Comments URL: https://news.ycombinator.com/item?id=50896787 Points: 11 # Comments: 6",
      "source": "Hacker News",
      "zh": "Show HN: SVG that boots Linux"
     },
@@ -1772,7 +1796,7 @@
      "title": "Ant Colony Simulation",
      "link": "https://antcolonysimulation.com/",
      "pubDate": "Mon, 14 Dec 2026 20:04:48 +0000",
-     "summary": "Article URL: https://antcolonysimulation.com/ Comments URL: https://news.ycombinator.com/item?id=50896194 Points: 32 # Comments: 6",
+     "summary": "Article URL: https://antcolonysimulation.com/ Comments URL: https://news.ycombinator.com/item?id=50896194 Points: 41 # Comments: 7",
      "source": "Hacker News",
      "zh": "Ant Colony Simulation"
     },
@@ -1783,14 +1807,6 @@
      "summary": "Tooling and permissions issues led to a delay in automated recovery.",
      "source": "Ars Technica",
      "zh": "A month after declaring \"Code Red,\" Microsoft suffers another outage"
-    },
-    {
-     "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
-     "link": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
-     "pubDate": "Mon, 14 Dec 2026 19:42:07 +0000",
-     "summary": "It even tests modded EVs to ensure their range isn't too diminished.",
-     "source": "Ars Technica",
-     "zh": "Are those mods California-compliant? Ars visits SEMA's emissions lab."
     },
     {
      "title": "An interview with Sam Altman, who likens controlling a Mac by voice at human speed through Skydive to the shift from mouse and keyboard to multitouch (Bloomberg)",
@@ -1820,7 +1836,7 @@
      "title": "I got hacked and now treat local security with more care",
      "link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
      "pubDate": "Mon, 14 Dec 2026 19:14:50 +0000",
-     "summary": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 44 # Comments: 14",
+     "summary": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 51 # Comments: 17",
      "source": "Hacker News",
      "zh": "I got hacked and now treat local security with more care"
     },
@@ -1839,14 +1855,6 @@
      "summary": "Ina Fried / Axios : OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS &nbsp; &mdash;&nbsp; Since personal computers took off nearly 50 years ago, using them has meant learning an array of c",
      "source": "Techmeme",
      "zh": "OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS (Ina Fried/Axios)"
-    },
-    {
-     "title": "Skydive",
-     "link": "https://openai.com/index/meet-skydive/",
-     "pubDate": "Mon, 14 Dec 2026 19:02:44 +0000",
-     "summary": "Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 600 # Comments: 569",
-     "source": "Hacker News",
-     "zh": "Skydive"
     },
     {
      "title": "Disney partners with TikTok to add curated, fan-created TikTok videos to Disney+&apos;s short-form feed Verts, starting with the upcoming Avengers: Doomsday movie (Sarah Perez/TechCrunch)",
@@ -1929,14 +1937,6 @@
      "zh": "MultiPail’s Creator Has Big Plans for His Viral Bucket"
     },
     {
-     "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
-     "link": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
-     "pubDate": "Mon, 14 Dec 2026 17:55:56 +0000",
-     "summary": "Microsoft says it has fixed an issue that \"incorrectly suspended\" many players.",
-     "source": "Ars Technica",
-     "zh": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement"
-    },
-    {
      "title": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
      "link": "https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/",
      "pubDate": "Mon, 14 Dec 2026 17:55:49 +0000",
@@ -1952,6 +1952,30 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Google Calendar now lets you temporarily switch time zones",
+     "link": "https://www.androidauthority.com/google-calendar-temporary-time-zone-switching-3746329/",
+     "pubDate": "Mon, 14 Dec 2026 21:37:37 +0000",
+     "summary": "Check in on someone else's schedule without messing up your notifications.",
+     "source": "Android Authority",
+     "zh": "Google Calendar now lets you temporarily switch time zones"
+    },
+    {
+     "title": "Google Messages could soon automatically upscale the low-res photos people send you",
+     "link": "https://www.androidauthority.com/google-messages-upscaling-3746313/",
+     "pubDate": "Mon, 14 Dec 2026 21:32:01 +0000",
+     "summary": "Sadly, potato-quality MMS pics may not be supported.",
+     "source": "Android Authority",
+     "zh": "Google Messages could soon automatically upscale the low-res photos people send you"
+    },
+    {
+     "title": "Claude can build widgets for iOS and Android devices",
+     "link": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+     "pubDate": "Mon, 14 Dec 2026 21:21:53 +0000",
+     "summary": "The feature is in beta, but its utility may vary depending on your plan's usage limits.",
+     "source": "Engadget",
+     "zh": "Claude can build widgets for iOS and Android devices"
+    },
     {
      "title": "iOS 27.3 just upgraded iPhone Duo with three new features",
      "link": "https://9to5mac.com/2026/12/14/iphone-duo-upgraded-three-new-features-in-ios-27-3/",
@@ -2097,14 +2121,6 @@
      "zh": "Why you should avoid pressing your router's reset button instead of the power button"
     },
     {
-     "title": "Google takes on ChatGPT Dots and Claude Duet with its free Gemini Agent",
-     "link": "https://www.androidauthority.com/google-gemini-agent-launch-3746276/",
-     "pubDate": "Mon, 14 Dec 2026 19:12:40 +0000",
-     "summary": "Google's ecosystem is its biggest advantage.",
-     "source": "Android Authority",
-     "zh": "Google takes on ChatGPT Dots and Claude Duet with its free Gemini Agent"
-    },
-    {
      "title": "Honor Magic9 Lite is coming alongside the Lite+, new certifications reveal",
      "link": "https://www.gsmarena.com/honor_magic9_lite_is_coming_alongside_the_lite_new_certifications_reveal-news-75905.php",
      "pubDate": "Mon, 14 Dec 2026 20:12:02 +0100",
@@ -2113,28 +2129,12 @@
      "zh": "Honor Magic9 Lite is coming alongside the Lite+, new certifications reveal"
     },
     {
-     "title": "Gemini Live can now keep working on tasks you’ve assigned after you put your phone away",
-     "link": "https://www.androidauthority.com/gemini-live-agentic-3746274/",
-     "pubDate": "Mon, 14 Dec 2026 19:08:03 +0000",
-     "summary": "Gemini Live adds free agentic task support, with notifications when work is done.",
-     "source": "Android Authority",
-     "zh": "Gemini Live can now keep working on tasks you’ve assigned after you put your phone away"
-    },
-    {
      "title": "Apple's redesigned Health app is here as iOS 27.3 goes live",
      "link": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
      "pubDate": "Mon, 14 Dec 2026 19:00:11 +0000",
      "summary": "With AI-powered insights, Apple's aiming to help you make more sense of your health data.",
      "source": "Engadget",
      "zh": "Apple's redesigned Health app is here as iOS 27.3 goes live"
-    },
-    {
-     "title": "How much did a 512GB SSD cost in 2016 vs. 2026?",
-     "link": "https://www.engadget.com/2339591/how-much-512-gb-ssd-cost-2016-vs-2026/",
-     "pubDate": "Mon, 14 Dec 2026 19:00:00 +0000",
-     "summary": "Solid-state drives are supposed to get way cheaper as years go by, but that's no longer the case. Hope the fun pictures of your dog driving a car were worth it.",
-     "source": "Engadget",
-     "zh": "How much did a 512GB SSD cost in 2016 vs. 2026?"
     },
     {
      "title": "Libernovo’s Omni Pro office chair adjusted to me way before I could do the same",
@@ -2201,68 +2201,124 @@
    "total": 13,
    "items": [
     {
-     "title": "Greystone Housing Impact declares $0.14 dividend",
-     "link": "https://seekingalpha.com/news/4682365-greystone-housing-impact-declares-0_14-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 16:28:41 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Greystone Housing Impact declares $0.14 dividend"
-    },
-    {
-     "title": "Relay Therapeutics rises 10% after hours amid updated zovegalisib data",
-     "link": "https://seekingalpha.com/news/4682354-relay-therapeutics-rises-10-after-hours-amid-updated-zovegalisib-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 16:28:25 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Relay Therapeutics rises 10% after hours amid updated zovegalisib data"
-    },
-    {
-     "title": "Akso Health Group reports 1H results",
-     "link": "https://seekingalpha.com/news/4682364-akso-health-group-reports-1h-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 16:28:04 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Akso Health Group reports 1H results"
-    },
-    {
-     "title": "Judge dismisses criminal leak case against James Comey",
-     "link": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-     "pubDate": "Mon, 14 Dec 2026 21:27:42 GMT",
-     "summary": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
-     "source": "CNBC",
-     "zh": "Judge dismisses criminal leak case against James Comey"
-    },
-    {
-     "title": "Earnings Snapshot: Oracle Q2 revenue jumps 38% as $42B cloud deals lift RPO to $638B",
-     "link": "https://seekingalpha.com/news/4682363-earnings-snapshot-oracle-q2-revenue-jumps-38-as-42b-cloud-deals-lift-rpo-to-638b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 16:27:37 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Earnings Snapshot: Oracle Q2 revenue jumps 38% as $42B cloud deals lift RPO to $638B"
-    },
-    {
      "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
      "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-     "pubDate": "Mon, 14 Dec 2026 21:27:25 GMT",
+     "pubDate": "Mon, 14 Dec 2026 21:48:11 GMT",
      "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
      "source": "CNBC",
      "zh": "Oracle stock pops on earnings beat and 80% jump in cloud revenue"
     },
     {
-     "title": "Kestra Medical Technologies loses 13% after hours on fiscal Q2 results",
-     "link": "https://seekingalpha.com/news/4682355-kestra-medical-technologies-loses-13-percent-after-hours-on-fiscal-q2-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 16:27:14 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Kestra Medical Technologies loses 13% after hours on fiscal Q2 results"
+     "title": "Judge dismisses criminal leak case against James Comey",
+     "link": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+     "pubDate": "Mon, 14 Dec 2026 21:45:50 GMT",
+     "summary": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
+     "source": "CNBC",
+     "zh": "Judge dismisses criminal leak case against James Comey"
     },
     {
-     "title": "EPR Properties Cum Conv Pfd Shs Series G declares $0.3594 dividend",
-     "link": "https://seekingalpha.com/news/4682361-epr-properties-cum-conv-pfd-shs-series-g-declares-0_3594-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 16:26:34 -0500",
+     "title": "Hawkishness has peaked for the Fed, says Morgan Stanley’s Mike Wilson",
+     "link": "https://seekingalpha.com/news/4682374-hawkishness-has-peaked-for-the-fed-says-morgan-stanley-s-mike-wilson?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 16:42:05 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "EPR Properties Cum Conv Pfd Shs Series G declares $0.3594 dividend"
+     "zh": "Hawkishness has peaked for the Fed, says Morgan Stanley’s Mike Wilson"
+    },
+    {
+     "title": "人工智能融资成本飙升 Anthropic罕见出手为数据中心出租方分担利息",
+     "link": "https://finance.eastmoney.com/news/1351,202612153955069540.html",
+     "pubDate": "Tue, 15 Dec 2026 05:41:12 +0800",
+     "summary": "Anthropic PBC已同意承担 TeraWulf Inc .一笔52.5亿美元融资的部分利息支出，这笔资金将用于建设一座由 Anthropic 向TeraWulf 租赁 的 数据中心 。这是首个已知的 人工智能 (AI)算力客户出面为 数据中心 出租方分担借贷成本的案例。知情人士透露，TeraWulf已告知投资者，公司在此次垃圾债发行中所承担的收益率将不超过约8.6%，超出这一水平的部分将由 Anthropic 承担。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "人工智能融资成本飙升 Anthropic罕见出手为数据中心出租方分担利息"
+    },
+    {
+     "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
+     "link": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
+     "pubDate": "Mon, 14 Dec 2026 21:39:00 GMT",
+     "summary": "Fresh production delays are in stock for Boeing, this time impacting a new model of one of its most storied, and massive, airplanes.",
+     "source": "MarketWatch",
+     "zh": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp"
+    },
+    {
+     "title": "三大股指期货拉升 印度计划在未来五年内向美国采购价值5000亿美元的产品",
+     "link": "https://finance.eastmoney.com/news/1351,202612153955068266.html",
+     "pubDate": "Tue, 15 Dec 2026 05:36:41 +0800",
+     "summary": "三大股指 期货 拉升，印度政府：印度计划在未来五年内向美国采购价值5000亿美元的产品。印度打算采购美国产品，包括能源、飞机和飞机发动机、GPU及其他 数据中心 相关产品。 （文章来源： 东方财富 (国际)快讯）",
+     "source": "东方财富股票",
+     "zh": "三大股指期货拉升 印度计划在未来五年内向美国采购价值5000亿美元的产品"
+    },
+    {
+     "title": "AT&T Inc. 4.750% PFD SER C declares $0.2969 dividend",
+     "link": "https://seekingalpha.com/news/4682371-at-and-t-inc-4_750-percent-pfd-ser-c-declares-0_2969-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 16:36:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "AT&T Inc. 4.750% PFD SER C declares $0.2969 dividend"
+    },
+    {
+     "title": "MillerKnoll drops 10%, adding to recent slide",
+     "link": "https://seekingalpha.com/news/4682324-millerknoll-drops-10-adding-to-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 16:35:33 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "MillerKnoll drops 10%, adding to recent slide"
+    },
+    {
+     "title": "Energy Services of America GAAP EPS of $0.10 misses by $0.08, revenue of $124.1M misses by $12.63M",
+     "link": "https://seekingalpha.com/news/4682369-energy-services-of-america-gaap-eps-of-0_10-misses-by-0_08-revenue-of-124_1m-misses-by-12_63m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 16:35:08 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Energy Services of America GAAP EPS of $0.10 misses by $0.08, revenue of $124.1M misses by $12.63M"
+    },
+    {
+     "title": "AT&T Inc. 5 DEP RP PFD A declares $0.3125 dividend",
+     "link": "https://seekingalpha.com/news/4682368-at-and-t-inc-5-dep-rp-pfd-a-declares-0_3125-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 16:34:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "AT&T Inc. 5 DEP RP PFD A declares $0.3125 dividend"
+    },
+    {
+     "title": "AT&T declares $0.2775 dividend",
+     "link": "https://seekingalpha.com/news/4682367-at-and-t-declares-0_2775-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 16:33:09 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "AT&T declares $0.2775 dividend"
+    },
+    {
+     "title": "印度政府称 印度计划在未来五年内向美国采购价值5000亿美元的产品",
+     "link": "https://finance.eastmoney.com/news/1351,202612153955065998.html",
+     "pubDate": "Tue, 15 Dec 2026 05:33:05 +0800",
+     "summary": "印度政府称，印度计划在未来五年内向美国采购价值5000亿美元的产品。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "印度政府称 印度计划在未来五年内向美国采购价值5000亿美元的产品"
+    },
+    {
+     "title": "印度政府：与美国的协议将在最终文本签署并完成国内法律程序后生效",
+     "link": "https://finance.eastmoney.com/news/1351,202612153955068660.html",
+     "pubDate": "Tue, 15 Dec 2026 05:32:42 +0800",
+     "summary": "印度政府：与美国的协议将在最终文本签署并完成国内法律程序后生效。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "印度政府：与美国的协议将在最终文本签署并完成国内法律程序后生效"
+    },
+    {
+     "title": "印度政府：印度拟采购美国产品，包括能源、飞机及飞机发动机、GPU及其他数据中心产品",
+     "link": "https://finance.eastmoney.com/news/1351,202612153955068762.html",
+     "pubDate": "Tue, 15 Dec 2026 05:32:05 +0800",
+     "summary": "印度政府：印度拟采购美国产品，包括能源、飞机及飞机发动机、GPU及其他 数据中心 产品。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "印度政府：印度拟采购美国产品，包括能源、飞机及飞机发动机、GPU及其他数据中心产品"
+    },
+    {
+     "title": "Oracle’s shares jump after earnings beat and new cloud deals",
+     "link": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+     "pubDate": "Mon, 14 Dec 2026 21:30:00 GMT",
+     "summary": "New cloud contracts with Google and Meta are giving investors confidence in Oracle’s AI push",
+     "source": "MarketWatch",
+     "zh": "Oracle’s shares jump after earnings beat and new cloud deals"
     },
     {
      "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
@@ -2281,60 +2337,12 @@
      "zh": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia"
     },
     {
-     "title": "Cloudflare盘后涨超6% 宣布与领先的人工智能公司达成价值超过86亿美元的协议",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955062212.html",
-     "pubDate": "Tue, 15 Dec 2026 05:22:04 +0800",
-     "summary": "Cloudflare盘后涨超6%，宣布与领先的 人工智能 公司达成价值超过86亿美元的协议，预计Q4营收为8.75亿至8.76亿美元，宣布推出Cloudflare Everywhere，将其平台引入客户自己的 数据中心 和私有云。 （文章来源： 东方财富 (国际)快讯）",
-     "source": "东方财富股票",
-     "zh": "Cloudflare盘后涨超6% 宣布与领先的人工智能公司达成价值超过86亿美元的协议"
-    },
-    {
-     "title": "特朗普：已于13日同普京通话，希望看到俄乌永久停火，结束冲突需要双方共同努力；泽连斯基：各方已就岁末年初的三个时段停火安排达成一致",
-     "link": "https://finance.eastmoney.com/news/1959,202612153955062955.html",
-     "pubDate": "Tue, 15 Dec 2026 05:20:00 +0800",
-     "summary": "美东时间12月14日，美国总统特朗普表示，他于13日与俄罗斯总统普京通话。他希望看到俄乌永久停火，结束俄乌冲突需要双方共同努力。 当地时间14日，乌克兰总统泽连斯基表示，各方已就岁末年初的三个时段停火达成共识。乌方正推进分阶段战俘交换工作，相关行动预计近期实施；他同时呼吁国际社会继续加大对俄罗斯施压，推动战事结束。 来源：央视新闻 （文章来源：东西问）",
-     "source": "东方财富股票",
-     "zh": "特朗普：已于13日同普京通话，希望看到俄乌永久停火，结束冲突需要双方共同努力；泽连斯基：各方已就岁末年初的三个时段停火安排达成一致"
-    },
-    {
-     "title": "富时A50期指连续夜盘收跌0.54% 报12598点",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955061193.html",
-     "pubDate": "Tue, 15 Dec 2026 05:19:26 +0800",
-     "summary": "富时A50期指连续夜盘收跌0.54%，报12598点。",
-     "source": "东方财富股票",
-     "zh": "富时A50期指连续夜盘收跌0.54% 报12598点"
-    },
-    {
-     "title": "特朗普称赞印度总理莫迪",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955062317.html",
-     "pubDate": "Tue, 15 Dec 2026 05:19:16 +0800",
-     "summary": "特朗普称赞印度总理莫迪。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "特朗普称赞印度总理莫迪"
-    },
-    {
-     "title": "美国钢铁公司截至12月12日当周产能利用率为79.9%",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955062466.html",
-     "pubDate": "Tue, 15 Dec 2026 05:18:36 +0800",
-     "summary": "美国 钢铁 公司截至12月12日当周产能利用率为79.9%。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国钢铁公司截至12月12日当周产能利用率为79.9%"
-    },
-    {
      "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
      "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
      "pubDate": "Mon, 14 Dec 2026 21:18:33 GMT",
      "summary": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
      "source": "CNBC",
      "zh": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs"
-    },
-    {
-     "title": "特朗普：愿意再次访问印度",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955062586.html",
-     "pubDate": "Tue, 15 Dec 2026 05:16:38 +0800",
-     "summary": "特朗普：愿意再次访问印度。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "特朗普：愿意再次访问印度"
     },
     {
      "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
@@ -2385,22 +2393,6 @@
      "zh": "美股三大指数高开低走均收跌超1% 英伟达跌超3%创年内新低"
     },
     {
-     "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-     "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-     "pubDate": "Mon, 14 Dec 2026 20:30:00 GMT",
-     "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-     "source": "MarketWatch",
-     "zh": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?"
-    },
-    {
-     "title": "Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data",
-     "link": "https://www.marketwatch.com/story/retirement-services-company-athene-is-latest-victim-of-sweeping-cyberattacks-compromising-personal-data-99e1c6d1?mod=mw_rss_topstories",
-     "pubDate": "Mon, 14 Dec 2026 20:25:00 GMT",
-     "summary": "Targets have ranged from state unemployment systems to NASA",
-     "source": "MarketWatch",
-     "zh": "Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data"
-    },
-    {
      "title": "Trump says US and Turkey agree a deal on F-35 jets",
      "link": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
      "pubDate": "Mon, 14 Dec 2026 20:21:54 GMT",
@@ -2439,6 +2431,14 @@
      "summary": "周一（12月14日），谷歌宣布推出面向个人用户的新版Gemini智能体，能够帮助用户处理打电话询价、预约服务、购买商品等日常事务，进一步加大与Meta和OpenAI在智能体领域的竞争力度。 根据谷歌发布的新闻稿，新版Gemini智能体将从即日起陆续向美国、加拿大、澳大利亚和韩国的符合条件用户免费开放，支持安卓、iOS、网页版以及Windows和macOS平台，并计划于明年初扩展至更多国家。 谷歌表示，这是公司朝着将Gemini打造为通用AI助手的愿景迈出的重要一步。 从回答问题到代替用户办事 此前，Gemini已在全球190多个国家免费提供日常任务处理功能。此次更新的一大变化在于，用户可以在同",
      "source": "东方财富资讯",
      "zh": "谷歌出手争夺AI智能体市场 能帮用户打电话、比价格、下订单"
+    },
+    {
+     "title": "Apple delays AI listening features for Apple Watch to &apos;address feedback&apos;",
+     "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+     "pubDate": "Mon, 14 Dec 2026 19:46:06 GMT",
+     "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
+     "source": "CNBC",
+     "zh": "Apple delays AI listening features for Apple Watch to &apos;address feedback&apos;"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/15 19:29:54",
+ "generated_at": "2026/12/15 19:49:46",
  "recent_days": 7,
  "industries": [
   {
@@ -266,6 +266,14 @@ window.INDUSTRY_DATA = {
      "zh": "Bourns 电阻器工作电压高达 1,000 V，TCR 选项低至 ±10 ppm/°C"
     },
     {
+     "title": "Finwave announces global distribution agreement with Mouser",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/finwave-151226.shtml",
+     "pubDate": "Tue, 15 Dec 2026 10:07:05 GMT",
+     "summary": "Finwave Semiconductor Inc of Waltham, MA, USA has announced a global distribution agreement with Mouser Electronics...",
+     "source": "Semiconductor Today",
+     "zh": "Finwave 宣布与 Mouser 达成全球分销协议"
+    },
+    {
      "title": "Vietnam and US reach trade consensus as tariff rates remain undisclosed",
      "link": "https://www.digitimes.com/news/a20261215PD234/g20-vietnam-exports-tariffs-2025.html?chid=10",
      "pubDate": "Tue, 15 Dec 2026 09:55:15 GMT",
@@ -458,36 +466,36 @@ window.INDUSTRY_DATA = {
      "zh": "Arm在Agentic AI时代挑战x86的CPU统治地位"
     },
     {
+     "title": "Smartphone shipments to fall by 13.9% to 1072.4 million units in 2026, as ASP rises by a record 27.5% to $596",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/omdia-141226.shtml",
+     "pubDate": "Mon, 14 Dec 2026 09:11:44 GMT",
+     "summary": "Global smartphone shipments will decline 8.4% year-over-year (YoY) to 982.5 million units in 2027, falling below 1 billion units for the first time since surpassing that threshold in 2013, forecasts Omdia. The global average selling price (ASP) of smartphones is projected to rise 6.7% to an all-time",
+     "source": "Semiconductor Today",
+     "zh": "2026 年智能手机出货量将下降 13.9%，至 10.724 亿部，而平均售价将创纪录地上涨 27.5%，至 596 美元"
+    },
+    {
+     "title": "Enphase demos IQ SST technology converting 34.5kVAC to 800VDC for AI data centers",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/emphase-141226.shtml",
+     "pubDate": "Mon, 14 Dec 2026 08:56:16 GMT",
+     "summary": "Enphase Energy Inc of Fremont, CA, USA (which supplies microinverter-based solar and battery systems) has demonstrated its IQ Solid-State Transformer (IQ SST), converting 34.5kVAC to 800VDC for next-generation AI data centers, with 342 power modules operating as a single system under distributed con",
+     "source": "Semiconductor Today",
+     "zh": "Enphase 演示 IQ SST 技术，为 AI 数据中心将 34.5kVAC 转换为 800VDC"
+    },
+    {
+     "title": "Renesas files counterclaims against Navitas",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/renesas-mavitas-141226.shtml",
+     "pubDate": "Mon, 14 Dec 2026 08:41:28 GMT",
+     "summary": "Together with its subsidiary Transphorm Inc, Renesas Electronics Corp of Tokyo, Japan has filed counterclaims against Navitas Semiconductor Corp of Torrance, CA, USA in response to the lawsuits filed in the US District Court for the Eastern District of Texas by Navitas against Renesas on 10 August 1",
+     "source": "Semiconductor Today",
+     "zh": "瑞萨对纳维提出反诉"
+    },
+    {
      "title": "Architecting AI Factories: What The Next AI Stack Makes Possible",
      "link": "https://semiengineering.com/architecting-ai-factories-what-the-next-ai-stack-makes-possible/",
      "pubDate": "Mon, 14 Dec 2026 08:01:43 +0000",
      "summary": "As racks march toward one megawatt, token per dollar, performance per watt, and total cost of ownership depend on how well the whole system works together. The post Architecting AI Factories: What The Next AI Stack Makes Possible appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "构建人工智能工厂：下一代人工智能堆栈将带来什么"
-    },
-    {
-     "title": "New Approaches Open The Door To Mass-Market Chiplets",
-     "link": "https://semiengineering.com/new-approaches-open-the-door-to-mass-market-chiplets/",
-     "pubDate": "Mon, 14 Dec 2026 08:01:03 +0000",
-     "summary": "Standardized interfaces, packaging advances, and better visibility into multi-die systems are making reusable chiplets more commercially viable. The post New Approaches Open The Door To Mass-Market Chiplets appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "新方法为大众市场小芯片打开了大门"
-    },
-    {
-     "title": "Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms",
-     "link": "https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms/",
-     "pubDate": "Mon, 14 Dec 2026 06:59:29 +0000",
-     "summary": "Lambda 51° chips for assisted driving, infotainment, and physical AI will be developed at Transparent Factory in Dresden. The post Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "大众汽车将设计内部芯片以支持人工智能、SDV 平台"
-    },
-    {
-     "title": "CEO Interview with Margot Blouin of Cadstrom",
-     "link": "https://semiwiki.com/ceo-interviews/377305-ceo-interview-with-margot-blouin-of-cadstrom/",
-     "pubDate": "Sun, 13 Dec 2026 18:00:58 +0000",
-     "summary": "Margot Blouin is Founder and CEO of Cadstrom, the continuous AI validation platform for PCB design. A computer hardware engineer by training, she spent nearly six years at Microsoft as the first program manager for Azure Quantum, where she launched its cloud quantum computing service, and before tha",
-     "source": "SemiWiki",
-     "zh": "Cadstrom 首席执行官 Margot Blouin 访谈"
     }
    ]
   },
@@ -593,6 +601,14 @@ window.INDUSTRY_DATA = {
    "accent": "#fb7185",
    "total": 5,
    "items": [
+    {
+     "title": "Faraday Future Is Done Building EVs",
+     "link": "https://insideevs.com/news/818885/faraday-future-dead/",
+     "pubDate": "Tue, 15 Dec 2026 11:41:14 +0000",
+     "summary": "The company is selling its electric car-making business after delivering fewer than 20 FF 91 EVs in almost a decade.",
+     "source": "InsideEVs",
+     "zh": "法拉第未来已完成电动汽车制造"
+    },
     {
      "title": "Huawei-backed Aito launches new M7 SUV with lower starting price, upgraded 800V platform",
      "link": "https://cnevpost.com/2026/12/15/aito-launches-new-m7/",
@@ -746,14 +762,6 @@ window.INDUSTRY_DATA = {
      "zh": "特斯拉工程师揭示了增加冬季续航里程的巧妙新方法"
     },
     {
-     "title": "GM Wants To Keep Chinese Cars Out Of America. China Wants A Word",
-     "link": "https://insideevs.com/news/818735/gm-china-out-of-america/",
-     "pubDate": "Mon, 14 Dec 2026 13:06:45 +0000",
-     "summary": "Just months after signing up for 20 more years in China, GM is pushing for a 15-year ban on Chinese cars at home.",
-     "source": "InsideEVs",
-     "zh": "通用汽车希望将中国汽车排除在美国之外。中国需要一个说法"
-    },
-    {
      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
      "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
      "pubDate": "Sun, 13 Dec 2026 17:05:00 +0000",
@@ -793,6 +801,30 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%",
+     "link": "https://www.pv-tech.org/europe-add-record-69-gw-solar-pv-2026-miss-2030-target/",
+     "pubDate": "Tue, 15 Dec 2026 11:45:20 +0000",
+     "summary": "SolarPower Europe expects the EU to add a record 69.2GW of new solar capacity in 2026, but to miss its 2030 solar deployment target by 5%.",
+     "source": "PV Tech",
+     "zh": "欧洲预计 2026 年新增太阳能光伏发电量达创纪录的 69.2GW，但未达到 2030 年目标 5%"
+    },
+    {
+     "title": "Aypa Power receives County approval for 9.2GWh California BESS project",
+     "link": "https://www.energy-storage.news/aypa-power-receives-county-approval-for-9-2gwh-california-bess-project/",
+     "pubDate": "Tue, 15 Dec 2026 11:44:33 +0000",
+     "summary": "Developer-operator Aypa Power has received approval for its 1,150MW/9,200MWh Euismod Energy Storage Project in Kern County, California, US.",
+     "source": "Energy Storage News",
+     "zh": "Aypa Power 获得县政府批准 9.2GWh 加州 BESS 项目"
+    },
+    {
+     "title": "EU committees back tougher Industrial Accelerator Act for PV, gaps remain",
+     "link": "https://www.pv-tech.org/europe-industrial-accelerator-act-solar-tougher-lanuage/",
+     "pubDate": "Tue, 15 Dec 2026 11:34:37 +0000",
+     "summary": "Europe’s solar industry says the European Parliament’s latest Industrial Accelerator Act vote strengthens support for EU-made PV, but warns key gaps remain before it can deliver meaningful protection for manufacturers.",
+     "source": "PV Tech",
+     "zh": "欧盟委员会支持更严格的光伏工业加速器法案，但差距仍然存在"
+    },
     {
      "title": "Currys first UK high street retailer to sell plug-in solar",
      "link": "https://www.pv-magazine.com/2026/12/15/currys-first-uk-high-street-retailer-to-sell-plug-in-solar/",
@@ -1008,30 +1040,6 @@ window.INDUSTRY_DATA = {
      "summary": "Since 1980, California law has protected property owners from paying higher taxes if they install solar or batteries. That protection is about to go away, which could have a devastating effect on the state’s already-struggling rooftop solar market. Absent a legislative fix, starting Jan. 1, 2027, ev",
      "source": "Canary Media",
      "zh": "加州家庭和企业面临太阳能和电池增税"
-    },
-    {
-     "title": "DEWA sets lowest solar-plus-storage LCOE in latest tender for Al Maktoum Solar Park",
-     "link": "https://www.pv-tech.org/dewa-lowest-solar-plus-storage-lcoe-latest-tender/",
-     "pubDate": "Mon, 14 Dec 2026 15:05:36 +0000",
-     "summary": "The Dubai Electricity & Water Authority (DEWA) has awarded the lowest LCOE for a solar-plus-storage project at 2.485 US cents per kWh.",
-     "source": "PV Tech",
-     "zh": "DEWA 在阿勒马克图姆太阳能园区最新招标中设定最低太阳能+储能 LCOE"
-    },
-    {
-     "title": "Power groups call on DOE to avoid ‘blanket restrictions’ on foreign grid parts",
-     "link": "https://www.utilitydive.com/news/power-groups-call-on-doe-to-avoid-blanket-restrictions-on-foreign-parts/877209/",
-     "pubDate": "Mon, 14 Dec 2026 09:31:22 -0500",
-     "summary": "A diverse coalition, including renewable energy and oil and gas trade associations, say the federal government must include &ldquo;sufficient transition periods&rdquo; in any new restrictions.",
-     "source": "Utility Dive",
-     "zh": "电力组织呼吁能源部避免对外国电网部分进行“全面限制”"
-    },
-    {
-     "title": "T1 Energy files Section 232 onshoring plan to US Commerce",
-     "link": "https://www.pv-tech.org/t1-energy-files-section-232-onshoring-plan-us-commerce/",
-     "pubDate": "Mon, 14 Dec 2026 14:07:56 +0000",
-     "summary": "Solar module manufacturer T1 Energy has filed a Section 232 onshoring plan application with the US Department of Commerce (DoC).",
-     "source": "PV Tech",
-     "zh": "T1 Energy 向美国商务部提交 232 条款在岸计划"
     }
    ]
   },
@@ -1490,6 +1498,22 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+     "link": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+     "pubDate": "Tue, 15 Dec 2026 11:37:57 +0000",
+     "summary": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "美国安全公司被指控用零日漏洞武装 Predator 间谍软件制造商"
+    },
+    {
+     "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+     "link": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+     "pubDate": "Tue, 15 Dec 2026 11:29:22 +0000",
+     "summary": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "Akira 勒索软件遭到破坏，Bulletproof 托管提供商被捕"
+    },
+    {
      "title": "Woolworths reports $180 million sales loss after cyberattacks",
      "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
      "pubDate": "Tue, 15 Dec 2026 06:14:19 -0500",
@@ -1642,22 +1666,6 @@ window.INDUSTRY_DATA = {
      "zh": "研究人员确定 Kryptos Logic 是掠夺者间谍软件攻击中使用的零日漏洞的供应商"
     },
     {
-     "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
-     "link": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
-     "pubDate": "Mon, 14 Dec 2026 12:53:15 +0000",
-     "summary": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared first on SecurityWeek .",
-     "source": "SecurityWeek",
-     "zh": "社会保障管理局在网络攻击中切断了与各州的部分计算机连接"
-    },
-    {
-     "title": "MedCom Solutions Data Breach Affects 500,000 People",
-     "link": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
-     "pubDate": "Mon, 14 Dec 2026 12:19:01 +0000",
-     "summary": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek .",
-     "source": "SecurityWeek",
-     "zh": "MedCom 解决方案数据泄露影响 500,000 人"
-    },
-    {
      "title": "International Police Take Down Chaos Ransomware, Arrest 4",
      "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
      "pubDate": "Fri, 11 Dec 2026 21:13:30 GMT",
@@ -1705,6 +1713,38 @@ window.INDUSTRY_DATA = {
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "OpenAI warns that delegating decisions to increasingly capable AI models risks eroding human judgment and agency; preserving human comprehension is paramount (Kai Chen/OpenAI)",
+     "link": "https://www.techmeme.com/261215/p15#a261215p15",
+     "pubDate": "Tue, 15 Dec 2026 06:40:01 -0500",
+     "summary": "Kai Chen / OpenAI : OpenAI warns that delegating decisions to increasingly capable AI models risks eroding human judgment and agency; preserving human comprehension is paramount &nbsp; &mdash;&nbsp; - Human comprehension is not fixed. &hellip; - A comprehensible future can still be transformative. &",
+     "source": "Techmeme",
+     "zh": "OpenAI 警告称，将决策委托给能力日益增强的人工智能模型可能会削弱人类的判断力和能动性；保持人类的理解力至关重要（Kai Chen/OpenAI）"
+    },
+    {
+     "title": "“海鲜火锅第一股”，主动摘牌",
+     "link": "https://www.huxiu.com/article/4913753.html?f=rss",
+     "pubDate": "Tue, 15 Dec 2026 19:39:16 +0800",
+     "summary": "本文来自微信公众号： 红餐网 ，作者：红餐编辑部，编辑：洪君 从单店年入半亿到主动摘牌，红鼎豆捞经历了什么？ 挂牌近十年后，“海鲜火锅第一股”摘牌了。 12月14日，武汉红鼎豆捞正式终止在新三板挂牌。这家成立于2007年的餐饮企业，甚至比海底捞还早两年多进入资本市场。 在如今如火如荼的火锅行业，红鼎豆捞或许算不上什么明星品牌。但在十年前，这家武汉火锅企业的生意做得相当气派：主打中高端海鲜火锅，人均消费超过200元，9家门店，3万多平方米的营业面积，鼎盛时期，武汉一家门店的年营收就超过半个亿。 彼时，红鼎豆捞已经有了全国化的野心。但此后的故事却没有按照预想中的剧本发展，短暂进军北京、上海失利后，",
+     "source": "虎嗅",
+     "zh": "“海鲜火锅第一股”，主动摘牌"
+    },
+    {
+     "title": "Principles of Loop Engineering",
+     "link": "https://jonathannen.com/principles-of-loop-engineering/",
+     "pubDate": "Tue, 15 Dec 2026 11:35:41 +0000",
+     "summary": "Article URL: https://jonathannen.com/principles-of-loop-engineering/ Comments URL: https://news.ycombinator.com/item?id=50903585 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "循环工程原理"
+    },
+    {
+     "title": "11 Peculiar Gifts Sure to Please the Weirdest Person You Know",
+     "link": "https://www.wired.com/story/curious-gifts-for-the-weirdest-person-you-know/",
+     "pubDate": "Tue, 15 Dec 2026 11:30:00 +0000",
+     "summary": "The oddball in your life will love you that much more.",
+     "source": "WIRED",
+     "zh": "11 件奇特的礼物肯定会让你认识的最奇怪的人高兴"
+    },
     {
      "title": "Filing: Shuwei \"Sam\" Shao, whom the DOJ accused last week of smuggling Nvidia chips into China on behalf of Megaspeed, resigns from Jiangsu Lettall Electronic (Mark Anderson/Bloomberg)",
      "link": "https://www.techmeme.com/261215/p14#a261215p14",
@@ -1818,14 +1858,6 @@ window.INDUSTRY_DATA = {
      "zh": "医保｜集采的下半场：定额报销"
     },
     {
-     "title": "国家在强基层，外资药企为什么想撤？",
-     "link": "https://www.huxiu.com/article/4913741.html?f=rss",
-     "pubDate": "Tue, 15 Dec 2026 19:02:08 +0800",
-     "summary": "本文来自微信公众号： 西直门洞健 ，作者：老孙去也 十五年前，跨国药企争先恐后地往中国县城派人。如今，一些企业开始往回撤人。 据媒体报道，今年年初，诺华解散了约500人的县域团队，转向第三方商业化合作。曾经拥有超过4000人县域销售队伍的阿斯利康，也在重新整合相关业务。 进入四季度，辉瑞、百济神州等药企相继传出营销组织调整的消息。 另一边，12月10日闭幕的中央经济工作会议，再次提出实施医疗卫生强基工程。 去年，国家发展改革委等部门启动这项工程，仅2025年就统筹各类中央资金约88亿元，用于县级医院、重点中心乡镇卫生院及县域医疗资源共享中心建设。 国家花钱往基层送医疗资源，药企却在削减基层销售",
-     "source": "虎嗅",
-     "zh": "国家在强基层，外资药企为什么想撤？"
-    },
-    {
      "title": "Atomico, EQT, and other VCs and founders launch Startups for Europe, a Brussels-based lobbying group to cut red tape and push for a single European tech market (Bloomberg)",
      "link": "https://www.techmeme.com/261215/p12#a261215p12",
      "pubDate": "Tue, 15 Dec 2026 06:01:19 -0500",
@@ -1920,30 +1952,6 @@ window.INDUSTRY_DATA = {
      "summary": "心动的情绪价值+柴米油盐的生活刚需。",
      "source": "钛媒体",
      "zh": "从B站到无限谷，蔡懋想把AI男友做成Personal Agent"
-    },
-    {
-     "title": "闪存现货已跌两成，这波存储涨价还有多久？",
-     "link": "https://www.tmtpost.com/8241123.html",
-     "pubDate": "Tue, 15 Dec 2026 18:16:16 +0800",
-     "summary": "NAND现货已回调两成多，DRAM合约价还在涨但涨幅收窄，HBM和服务器内存最紧。结合集邦预测和五家云厂商资本开支，拆开几种存储为什么走法不同，以及美光财报前后要盯的四件事。",
-     "source": "钛媒体",
-     "zh": "闪存现货已跌两成，这波存储涨价还有多久？"
-    },
-    {
-     "title": "The Best 3-in-1 Apple Charging Stations After Testing 30+ Models",
-     "link": "https://www.wired.com/gallery/best-apple-3-in-1-wireless-chargers/",
-     "pubDate": "Tue, 15 Dec 2026 10:15:00 +0000",
-     "summary": "I tried all the top models to find the best 3-in-1 Apple charging stations, pads, and more. Keep your iPhone, Apple Watch, and AirPods topped up with these WIRED-tested docking systems.",
-     "source": "WIRED",
-     "zh": "测试 30 多个型号后的最佳三合一苹果充电站"
-    },
-    {
-     "title": "拍立得相机纸崩盘，没加价囤货的年轻人赚大了",
-     "link": "https://www.tmtpost.com/8241615.html",
-     "pubDate": "Tue, 15 Dec 2026 18:06:12 +0800",
-     "summary": "天亮了吗?",
-     "source": "钛媒体",
-     "zh": "拍立得相机纸崩盘，没加价囤货的年轻人赚大了"
     }
    ]
   },
@@ -2202,68 +2210,92 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "RBC Capital turns bearish on PUMA due to 'challenging' outlook",
+     "link": "https://seekingalpha.com/news/4682474-rbc-capital-turns-bearish-on-puma-due-to-challenging-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 06:46:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "由于前景“具有挑战性”，加拿大皇家银行资本转而看空 PUMA"
+    },
+    {
+     "title": "佳发教育：拟投资9094.37万元取得英思嘉9.75%股权",
+     "link": "https://finance.eastmoney.com/news/11215,202612153955933546.html",
+     "pubDate": "Tue, 15 Dec 2026 19:38:33 +0800",
+     "summary": "佳发教育 12月15日公告，公司拟以自有或自筹资金9,094.37万元，通过认缴新增注册资本及受让老股的组合方式，投资持有成都英思嘉 半导体 技术有限公司9.75%的股权。本次投资完成后，目标公司将成为公司参股公司，不纳入公司合并报表范围。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "佳发教育：拟投资9094.37万元取得英思嘉9.75%股权"
+    },
+    {
+     "title": "奥赛康子公司创新药ASKC202一线治疗适应症Ⅲ期临床研究完成首例患者入组",
+     "link": "https://finance.eastmoney.com/news/11215,202612153955932617.html",
+     "pubDate": "Tue, 15 Dec 2026 19:38:14 +0800",
+     "summary": "北京商报讯 （记者董亮实习记者胡庆姝）12月15日晚间， 奥赛康 （002755）披露公告称，公司全资子公司江苏 奥赛康 药业有限公司开发的1类 创新药 ASKC202片与利厄替尼片（奥壹新&reg;）联合一线治疗EGFR敏感突变伴MET蛋白过表达的局部晚期或转移性非小细胞肺癌（NSCLC）的Ⅲ期临床研究，已完成首例患者入组。 据悉，ASKC202片拟开发适应症为与利厄替尼片联合一线治疗EGFR敏感突变伴MET蛋白过表达的局部晚期或转移性非小细胞肺癌（NSCLC）患者。 （文章来源：北京商报）",
+     "source": "东方财富股票",
+     "zh": "奥赛康子公司创新药ASKC202一线治疗适应症Ⅲ期临床研究完成首例患者入组"
+    },
+    {
+     "title": "四川长虹3个交易日收盘价格跌幅偏离值超20%",
+     "link": "https://finance.eastmoney.com/news/11215,202612153955934547.html",
+     "pubDate": "Tue, 15 Dec 2026 19:37:00 +0800",
+     "summary": "四川长虹 （600839）发布公告，公司股票在2026年12月11日、12月14日和12月15日连续3个交易日，收盘价格跌幅偏离值累计超过20%。 2026年前三季度， 四川长虹 实现收入854.43亿元，归母净利润5899万元。 （文章来源：财中社）",
+     "source": "东方财富股票",
+     "zh": "四川长虹3个交易日收盘价格跌幅偏离值超20%"
+    },
+    {
+     "title": "【调研快报】周大生接待兴业证券等7家机构调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612153955929951.html",
+     "pubDate": "Tue, 15 Dec 2026 19:36:29 +0800",
+     "summary": "周大生 12月16日公告称， 12月15日 接待 兴业证券 等7家机构 调研。 接待人员包括证券事务代表 荣欢。 公司就以下问题进行了回复： 一、问答环节 投资者参观了公司展厅,同时就公司终端销售情况、产品结构、 周大生 ×国家宝藏门店情况、加盟业务、电商业务、关店节奏、分红政策、存货跌价准备计提方法等事项进行了交流。可参阅前次活动记录表之问答和已披露公告。 接待过程中,公司严格按照《信息披露管理制度》等规定,保证信息披露的真实、... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东",
+     "source": "东方财富股票",
+     "zh": "【调研快报】周大生接待兴业证券等7家机构调研"
+    },
+    {
+     "title": "美国工业合伙公司完成最新基金募集 规模达80亿美元",
+     "link": "https://finance.eastmoney.com/news/11246,202612153955933941.html",
+     "pubDate": "Tue, 15 Dec 2026 19:35:53 +0800",
+     "summary": "美国工业合伙公司完成最新基金募集，规模达80亿美元。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国工业合伙公司完成最新基金募集 规模达80亿美元"
+    },
+    {
+     "title": "特斯拉获批在欧盟全面推出辅助驾驶系统",
+     "link": "https://stock.eastmoney.com/news/1611,202612153955935177.html",
+     "pubDate": "Tue, 15 Dec 2026 19:35:46 +0800",
+     "summary": "欧盟成员国投票支持了一项提案，为 特斯拉 在欧盟27个成员国范围内推出辅助驾驶技术扫清道路，同时消除了该系统面临的一项关键监管障碍。 特斯拉 CEO马斯克此前曾称，这项技术是推动公司需求增长的最大动力。根据 特斯拉 发布的消息，欧盟委员会机动车辆技术委员会投票决定，允许荷兰向特斯拉辅助驾驶系统颁发欧盟范围内的使用许可。特斯拉表示，待欧盟委员会正式公布批准结果后，该系统将开始逐步推送。欧盟各成员国已投票支持在欧洲各地批准辅助驾驶系统。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "特斯拉获批在欧盟全面推出辅助驾驶系统"
+    },
+    {
+     "title": "Tesla shares rise as Musk&apos;s EV maker gets EU approval for assisted driving system",
+     "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+     "pubDate": "Tue, 15 Dec 2026 11:35:01 GMT",
+     "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
+     "source": "CNBC",
+     "zh": "随着马斯克的电动汽车制造商获得欧盟批准其辅助驾驶系统，特斯拉股价上涨"
+    },
+    {
+     "title": "The prediction market industry faces a volatile legal and regulatory path",
+     "link": "https://seekingalpha.com/news/4682472-the-prediction-market-industry-faces-a-volatile-legal-and-regulatory-path?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 06:33:58 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "预测市场行业面临不稳定的法律和监管路径"
+    },
+    {
+     "title": "12月15日晚间沪深上市公司重大事项公告最新快递",
+     "link": "https://finance.eastmoney.com/news/1345,202612153955933297.html",
+     "pubDate": "Tue, 15 Dec 2026 19:32:29 +0800",
+     "summary": "沪深两市多家上市公司12月15日晚间发布公司公告，以下为重要公告汇总。 【品大事】 惠柏新材 ：拟约3亿元投建年产12.5万吨高功能先进复合材料扩建项目 惠柏新材 (301555)12月15日公告，公司全资子公司 惠柏新材 料科技（珠海）有限公司拟通过招拍挂方式购买珠海经济技术开发区约38亩工业用地（使用年限50年），投资建设“年产12.5万吨高功能先进复合材料扩建生产项目”，投资总额约3亿元。同时取消全资子公司上海帝福 新材料 科技有限公司在上海市奉贤区购买约35亩工业用地并投资建设“纤维复合材料生产项目”的事项，原计划投资总额约1.78亿元。 南亚新材 ：子公司拟8.2亿元投建高性能覆 铜",
+     "source": "东方财富资讯",
+     "zh": "12月15日晚间沪深上市公司重大事项公告最新快递"
+    },
+    {
      "title": "Australia's central bank sells nearly half of its gold reserves",
      "link": "https://seekingalpha.com/news/4682431-australia-central-bank-sells-nearly-half-of-its-gold-reserves?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 15 Dec 2026 06:24:49 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "澳大利亚央行出售近一半黄金储备"
-    },
-    {
-     "title": "交易员：印度买家因海关调查避开尼日尔产大豆，转向贝宁和多哥",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955921846.html",
-     "pubDate": "Tue, 15 Dec 2026 19:20:37 +0800",
-     "summary": "交易员：印度买家因海关调查避开尼日尔产大豆，转向贝宁和多哥。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "交易员：印度买家因海关调查避开尼日尔产大豆，转向贝宁和多哥"
-    },
-    {
-     "title": "印度行业机构预计，进口减少和厄尔尼诺现象导致产量下降，将令印度大豆价格维持高位",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955921717.html",
-     "pubDate": "Tue, 15 Dec 2026 19:20:37 +0800",
-     "summary": "印度行业机构预计，进口减少和厄尔尼诺现象导致产量下降，将令印度大豆价格维持高位。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "印度行业机构预计，进口减少和厄尔尼诺现象导致产量下降，将令印度大豆价格维持高位"
-    },
-    {
-     "title": "印度行业机构预计，印度2026/27年度大豆进口量将降至50万吨，较去年创纪录高位减半",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955921620.html",
-     "pubDate": "Tue, 15 Dec 2026 19:20:37 +0800",
-     "summary": "印度行业机构预计，印度2026/27年度大豆进口量将降至50万吨，较去年创纪录高位减半。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "印度行业机构预计，印度2026/27年度大豆进口量将降至50万吨，较去年创纪录高位减半"
-    },
-    {
-     "title": "西班牙政府批准2027年养老金上调3.5%",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955921577.html",
-     "pubDate": "Tue, 15 Dec 2026 19:20:37 +0800",
-     "summary": "西班牙政府批准2027年 养老金 上调3.5%。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "西班牙政府批准2027年养老金上调3.5%"
-    },
-    {
-     "title": "Tesla shares rise as Musk&apos;s EV maker gets EU approval for assisted driving system",
-     "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-     "pubDate": "Tue, 15 Dec 2026 11:20:30 GMT",
-     "summary": "",
-     "source": "CNBC",
-     "zh": "随着马斯克的电动汽车制造商获得欧盟批准其辅助驾驶系统，特斯拉股价上涨"
-    },
-    {
-     "title": "【调研快报】沪电股份接待浙商证券等2家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612153955918243.html",
-     "pubDate": "Tue, 15 Dec 2026 19:19:28 +0800",
-     "summary": "沪电股份 12月16日公告称， 12月15日 接待 浙商证券 等2家机构 调研。 接待人员包括钱元君,王术梅。 公司就以下问题进行了回复： 近期资本市场行情波动比较大,基于对公司长期价值的认可和对公司未来发展的坚定信心,并结合公司经营状况、主营业务发展前景、财务状况等因素,公司董事会决议通过集中竞价交易方式回购部分公司股份,本次回购的资金总额不低于人民币5亿元(含)且不超过人民币10亿元(含),同时公司实际控制人拟增持金额为不低于人民币... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关",
-     "source": "东方财富股票",
-     "zh": "【调研快报】沪电股份接待浙商证券等2家机构调研"
-    },
-    {
-     "title": "老纺织厂6.62亿“智算”并购一年半后终止：华升股份未回应“海口480个机柜仅16个上架” 称最新数据不便披露",
-     "link": "https://stock.eastmoney.com/news/11215,202612153955919490.html",
-     "pubDate": "Tue, 15 Dec 2026 19:19:02 +0800",
-     "summary": "“本次终止的原因我们公告里面写的是由于审核时间较长，市场环境发生了变化，并交易各方协商一致以后达成的意见。”12月15日，在接受蓝鲸新闻采访时， 华升股份 （600156.SH）证券部如此表示。 12月15日，老牌麻纺企业 华升股份 再次跌停，报6.16元/股，收跌9.94%，总市值约25亿元。这是公司自12月13日晚间公告终止收购深圳易信科技股份有限公司（下简称：易信科技）以来的 第二个跌停板 。 12月15日，蓝鲸新闻就并购终止的核心原因是否因“易信科技海口480个机柜仅上架16个”“标的业绩承诺不达预期”“资兴智算中心投资进度动态调整的最新进展”等问题向公司求证时， 华升股份 证券部多以",
-     "source": "东方财富股票",
-     "zh": "老纺织厂6.62亿“智算”并购一年半后终止：华升股份未回应“海口480个机柜仅16个上架” 称最新数据不便披露"
     },
     {
      "title": "Europe just cleared Tesla’s assisted-driving software — with a few notable catches",
@@ -2312,22 +2344,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "PHX Energy Services 宣布派发 0.20 加元股息"
-    },
-    {
-     "title": "Most undervalued technology stocks to watch before year-end",
-     "link": "https://seekingalpha.com/news/4682465-most-undervalued-technology-stocks-to-watch-before-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 06:05:33 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "年底前值得关注的最被低估的科技股"
-    },
-    {
-     "title": "Elemental Altus Royalties declares $0.03 dividend",
-     "link": "https://seekingalpha.com/news/4682468-elemental-altus-royalties-declares-0_03-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 06:04:50 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Elemental Altus 特许权使用费宣布股息 0.03 美元"
     },
     {
      "title": "美股盘前科技股齐涨！今晚重要数据要来了",
@@ -2400,14 +2416,6 @@ window.INDUSTRY_DATA = {
      "summary": "AI基础设施投资热潮正在推动 存储芯片 市场经历一轮罕见的超级周期，但这场持续数年的涨价行情可能已经开始显现转折信号。 当地时间周二，市场研究机构Omdia高级首席分析师M.S. Song在首尔举行的一场行业论坛上表示，受AI基础设施投资放缓及 存储芯片 产量增长加快影响，全球 存储芯片 市场可能在2028年进入供应超过需求的新阶段。 根据其演示材料，普通DRAM芯片价格预计将在2026年大涨322%，2027年继续上涨30%，但到 2028年将下跌12%，2029年跌幅进一步扩大至30% 。这意味着，经历连续两年的大幅涨价后，存储芯片市场可能在短短两年内完成从供应短缺到供应过剩的转变。 AI",
      "source": "东方财富资讯",
      "zh": "AI投资放缓与产能扩张形成双重压力！Omdia预计存储芯片价格2028年开始回落"
-    },
-    {
-     "title": "明年规模破6000亿？6类机器人概念梳理",
-     "link": "https://finance.eastmoney.com/news/11137,202612153955868522.html",
-     "pubDate": "Tue, 15 Dec 2026 18:17:34 +0800",
-     "summary": "机器人 产业链12月15日表现强势 ， 华昌达 、 兆威机电 、 巨轮智能 、 德昌股份 、 华新精科 、 万向钱潮 、 福莱新材 、 浙江荣泰 等涨停。 一方面，近期 物理AI （主要是大模型方向）的进步，带动了具身智能落地场景的想象。比如OpenAI在近日推出的旗舰大模型最新迭代版本——GPT-6.3 Astra，首次具备了直接感知动态和声音的能力，可以像处理文本一样直接将声音和视频帧作为Token联合处理。 长江证券 认为，GPT-6.3 Astra具身末端执行能力突出，是通用大模型向具身大脑延伸的代表进展。 另一方面，市场对于具身 智能未来 市场空间的乐观预期，也提振了板块的市场人气。",
-     "source": "东方财富资讯",
-     "zh": "明年规模破6000亿？6类机器人概念梳理"
     },
     {
      "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",

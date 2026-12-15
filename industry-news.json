@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/16 01:03:04",
+ "generated_at": "2026/12/16 01:08:01",
  "recent_days": 7,
  "industries": [
   {
@@ -273,6 +273,14 @@
      "zh": "The Places Where Silicon Valley Was Born: Then and Now"
     },
     {
+     "title": "Kilmarnock Academy drone scoops first prize at 2026 RTX Quadcopter Challenge",
+     "link": "https://www.electronicsweekly.com/news/design/stem/kilmarnock-academy-drone-scoops-first-prize-at-2026-rtx-quadcopter-challenge-2026-12/",
+     "pubDate": "Tue, 15 Dec 2026 15:13:41 +0000",
+     "summary": "A group of students, dubbed Drawn up Drones, from Kilmarnock Academy in East Ayrshire, are champions of the 2026 RTX Quadcopter Challenge. The theme for this year’s challenge was “Innovators […] The post Kilmarnock Academy drone scoops first prize at 2026 RTX Quadcopter Challenge appeared first on E",
+     "source": "Electronics Weekly",
+     "zh": "Kilmarnock Academy drone scoops first prize at 2026 RTX Quadcopter Challenge"
+    },
+    {
      "title": "Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”",
      "link": "https://www.eetimes.com/research-on-the-huaqiangbei-shanzhai-knockoff-mobile-phone/",
      "pubDate": "Tue, 15 Dec 2026 14:28:33 +0000",
@@ -287,6 +295,22 @@
      "summary": "Join this webinar as our expert explores how 3D IC design is evolving toward a more connected, system-level approach. The post Designing What’s Next: Breaking Down Silos for the Future of 3D IC appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Designing What’s Next: Breaking Down Silos for the Future of 3D IC"
+    },
+    {
+     "title": "Poaching In Texas",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/poaching-in-texas-2026-12/",
+     "pubDate": "Tue, 15 Dec 2026 14:00:58 +0000",
+     "summary": "Ironically, Elon is said to be poaching the very engineers who are to provide his latest chip. According to the Chinese news service Kuaikeji, Tesla is offering $200,000 salaries plus […] The post Poaching In Texas appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Poaching In Texas"
+    },
+    {
+     "title": "How tactical radios allow maintaining command in the fog of war",
+     "link": "https://www.electronicsweekly.com/news/business/how-tactical-radios-allow-maintaining-command-in-the-fog-of-war-2026-12/",
+     "pubDate": "Tue, 15 Dec 2026 14:00:34 +0000",
+     "summary": "In an era of next-generation warfare, the most critical investments are moving away from heavy iron and towards tactical communications, especially radios, writes Chandana Patnaik. A nation’s safety remains the […] The post How tactical radios allow maintaining command in the fog of war appeared fir",
+     "source": "Electronics Weekly",
+     "zh": "How tactical radios allow maintaining command in the fog of war"
     },
     {
      "title": "What Semiconductor Manufacturing Will Look Like in the Agentic Era",
@@ -311,6 +335,14 @@
      "summary": "As AI shakes up global chip demand, Brussels seeks to address six key industrial gaps while aligning new funding with the 2028 to 2034 EU budget. The post EU Chips Act 2.0 Targets Demand and Supply Chain Gaps appeared first on EE Times .",
      "source": "EE Times",
      "zh": "EU Chips Act 2.0 Targets Demand and Supply Chain Gaps"
+    },
+    {
+     "title": "Bourns resistors work up to 1,000 V with TCR options down to ±10 ppm/°C",
+     "link": "https://www.electronicsweekly.com/news/products/passives/bourns-resistors-work-up-to-1000-v-with-tcr-options-down-to-%c2%b110-ppm-c-2026-12/",
+     "pubDate": "Tue, 15 Dec 2026 11:15:13 +0000",
+     "summary": "Bourns has released CRT-HV Series high voltage thin film chip resistors for applications requiring high-voltage handling and precise resistance stability in compact surface mount packages. The series provides maximum working […] The post Bourns resistors work up to 1,000 V with TCR options down to ±",
+     "source": "Electronics Weekly",
+     "zh": "Bourns resistors work up to 1,000 V with TCR options down to ±10 ppm/°C"
     },
     {
      "title": "Finwave announces global distribution agreement with Mouser",
@@ -393,6 +425,22 @@
      "zh": "Apple delays Apple Watch AI features over privacy and performance concerns"
     },
     {
+     "title": "UK tech raises $41bn – a snapshot",
+     "link": "https://www.electronicsweekly.com/news/quick-guide-to-uk-tech-funding-in-2026-2026-12/",
+     "pubDate": "Tue, 15 Dec 2026 06:15:39 +0000",
+     "summary": "UK tech companies raised $41 billion in 2026, up 114% from last year, even as the number of funding rounds fell 21% to 1,047. Late-stage funding more than doubled to […] The post UK tech raises $41bn – a snapshot appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "UK tech raises $41bn – a snapshot"
+    },
+    {
+     "title": "Nscale merger talks end without a deal",
+     "link": "https://www.electronicsweekly.com/news/business/nscale-merger-talks-end-without-a-deal-2026-12/",
+     "pubDate": "Tue, 15 Dec 2026 06:14:57 +0000",
+     "summary": "Nscale, the London neocloud which has Nick Clegg on the board, has been talking to other AI companies about possible deals now that it’s IPO has been put back until […] The post Nscale merger talks end without a deal appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Nscale merger talks end without a deal"
+    },
+    {
      "title": "PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design",
      "link": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-drive-changes-in-power-electronics-design/",
      "pubDate": "Mon, 14 Dec 2026 23:00:00 +0000",
@@ -447,46 +495,6 @@
      "summary": "Global smartphone shipments will decline 8.4% year-over-year (YoY) to 982.5 million units in 2027, falling below 1 billion units for the first time since surpassing that threshold in 2013, forecasts Omdia. The global average selling price (ASP) of smartphones is projected to rise 6.7% to an all-time",
      "source": "Semiconductor Today",
      "zh": "Smartphone shipments to fall by 13.9% to 1072.4 million units in 2026, as ASP rises by a record 27.5% to $596"
-    },
-    {
-     "title": "Enphase demos IQ SST technology converting 34.5kVAC to 800VDC for AI data centers",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/emphase-141226.shtml",
-     "pubDate": "Mon, 14 Dec 2026 08:56:16 GMT",
-     "summary": "Enphase Energy Inc of Fremont, CA, USA (which supplies microinverter-based solar and battery systems) has demonstrated its IQ Solid-State Transformer (IQ SST), converting 34.5kVAC to 800VDC for next-generation AI data centers, with 342 power modules operating as a single system under distributed con",
-     "source": "Semiconductor Today",
-     "zh": "Enphase demos IQ SST technology converting 34.5kVAC to 800VDC for AI data centers"
-    },
-    {
-     "title": "Renesas files counterclaims against Navitas",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/renesas-mavitas-141226.shtml",
-     "pubDate": "Mon, 14 Dec 2026 08:41:28 GMT",
-     "summary": "Together with its subsidiary Transphorm Inc, Renesas Electronics Corp of Tokyo, Japan has filed counterclaims against Navitas Semiconductor Corp of Torrance, CA, USA in response to the lawsuits filed in the US District Court for the Eastern District of Texas by Navitas against Renesas on 10 August 1",
-     "source": "Semiconductor Today",
-     "zh": "Renesas files counterclaims against Navitas"
-    },
-    {
-     "title": "Architecting AI Factories: What The Next AI Stack Makes Possible",
-     "link": "https://semiengineering.com/architecting-ai-factories-what-the-next-ai-stack-makes-possible/",
-     "pubDate": "Mon, 14 Dec 2026 08:01:43 +0000",
-     "summary": "As racks march toward one megawatt, token per dollar, performance per watt, and total cost of ownership depend on how well the whole system works together. The post Architecting AI Factories: What The Next AI Stack Makes Possible appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Architecting AI Factories: What The Next AI Stack Makes Possible"
-    },
-    {
-     "title": "New Approaches Open The Door To Mass-Market Chiplets",
-     "link": "https://semiengineering.com/new-approaches-open-the-door-to-mass-market-chiplets/",
-     "pubDate": "Mon, 14 Dec 2026 08:01:03 +0000",
-     "summary": "Standardized interfaces, packaging advances, and better visibility into multi-die systems are making reusable chiplets more commercially viable. The post New Approaches Open The Door To Mass-Market Chiplets appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "New Approaches Open The Door To Mass-Market Chiplets"
-    },
-    {
-     "title": "CUMI partners with Infineon to manufacture silicon carbide substrates in India",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-cumi-111226.shtml",
-     "pubDate": "Fri, 11 Dec 2026 09:25:33 GMT",
-     "summary": "Carborundum Universal Ltd (CUMI) of Chennai, India and Infineon Technologies AG of Munich, Germany have announced a strategic partnership to establish the largest silicon carbide (SiC) substrate wafer fabrication plant in India, supplying to compound semiconductor device manufacturers...",
-     "source": "Semiconductor Today",
-     "zh": "CUMI partners with Infineon to manufacture silicon carbide substrates in India"
     }
    ]
   },
@@ -592,6 +600,14 @@
    "accent": "#fb7185",
    "total": 5,
    "items": [
+    {
+     "title": "The Microverdi Is Europe’s Tiny (And Cheap) Answer To The Slate Truck",
+     "link": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
+     "pubDate": "Tue, 15 Dec 2026 17:00:00 +0000",
+     "summary": "Made by the same people behind the retro Microlino, the Microverdi is just 118 inches long.",
+     "source": "InsideEVs",
+     "zh": "The Microverdi Is Europe’s Tiny (And Cheap) Answer To The Slate Truck"
+    },
     {
      "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
      "link": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
@@ -743,14 +759,6 @@
      "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
      "source": "TechCrunch Transport",
      "zh": "Kodiak AI makes the leap to commercial driverless trucking on public highways"
-    },
-    {
-     "title": "The BMW i3 Hits 80% In 21 Minutes. But Charging Is Painfully Slow After That",
-     "link": "https://insideevs.com/news/818783/bmw-i3-full-charging-slow/",
-     "pubDate": "Mon, 14 Dec 2026 19:18:46 +0000",
-     "summary": "The electric sedan needed more time to add its final 5% than it did to go from 10% to 80%.",
-     "source": "InsideEVs",
-     "zh": "The BMW i3 Hits 80% In 21 Minutes. But Charging Is Painfully Slow After That"
     },
     {
      "title": "Vay is bringing its remotely driven cars to robotaxi country",
@@ -1041,6 +1049,14 @@
    "total": 7,
    "items": [
     {
+     "title": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study",
+     "link": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
+     "pubDate": "Tue, 15 Dec 2026 11:57:00 -0500",
+     "summary": "While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug&rsquo;s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease.",
+     "source": "BioPharma Dive",
+     "zh": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study"
+    },
+    {
      "title": "STAT+: FDA grants broad approval to Grail’s cancer detection blood test",
      "link": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
      "pubDate": "Tue, 15 Dec 2026 16:45:31 +0000",
@@ -1209,14 +1225,6 @@
      "zh": "The expanding role of testing in clinical trial design"
     },
     {
-     "title": "From risk to readiness: Building safety evidence before submission",
-     "link": "https://www.biopharmadive.com/spons/from-risk-to-readiness-building-safety-evidence-before-submission/876637/",
-     "pubDate": "Mon, 14 Dec 2026 05:00:00 -0500",
-     "summary": "How early risk assessments can help cell and gene therapy developers avoid regulatory delays.",
-     "source": "BioPharma Dive",
-     "zh": "From risk to readiness: Building safety evidence before submission"
-    },
-    {
      "title": "StockWatch: Inventiva Shares Crater as Readability Setback Pushes Back Timing of Topline Data",
      "link": "https://www.genengnews.com/topics/translational-medicine/stockwatch-inventiva-shares-crater-as-readability-setback-pushes-back-timing-of-topline-data/",
      "pubDate": "Sun, 13 Dec 2026 21:22:19 +0000",
@@ -1240,6 +1248,22 @@
    "accent": "#8b5cf6",
    "total": 6,
    "items": [
+    {
+     "title": "The 8 best space and sci-fi games on Nintendo Switch 2",
+     "link": "https://www.space.com/entertainment/space-games/best-space-and-sci-fi-games-on-nintendo-switch-2",
+     "pubDate": "Tue, 15 Dec 2026 17:00:00 +0000",
+     "summary": "Enjoy some sci-fi gaming on the go with these 8 excellent space and sci-fi games on Nintendo Switch 2.",
+     "source": "Space.com",
+     "zh": "The 8 best space and sci-fi games on Nintendo Switch 2"
+    },
+    {
+     "title": "Great Egret at NASA Kennedy",
+     "link": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+     "pubDate": "Tue, 15 Dec 2026 16:32:13 +0000",
+     "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bi",
+     "source": "NASA",
+     "zh": "Great Egret at NASA Kennedy"
+    },
     {
      "title": "Two asteroids snuggle close together | Space photo of the day for Dec. 15, 2026",
      "link": "https://www.space.com/space-exploration/asteroid-comet-missions/two-asteroids-snuggle-close-together-space-photo-of-the-day-for-dec-15-2026",
@@ -1313,14 +1337,6 @@
      "zh": "Rocket Lab Wins $591M Viasat Order for 160 Flatellites"
     },
     {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "pubDate": "Mon, 14 Dec 2026 22:58:33 +0000",
-     "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week"
-    },
-    {
      "title": "NASA Invites Media to Boeing’s Starliner Launch",
      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
      "pubDate": "Mon, 14 Dec 2026 21:57:22 +0000",
@@ -1343,22 +1359,6 @@
      "summary": "SpaceX test-fired its Super Heavy booster ahead of the next Starship test flight, which could occur as soon as Dec. 20. The company is also gearing up for the first Starship launch from Florida.",
      "source": "Space.com",
      "zh": "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)"
-    },
-    {
-     "title": "Cyclones Spinning in Opposite Directions",
-     "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-     "pubDate": "Mon, 14 Dec 2026 19:08:48 +0000",
-     "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the i",
-     "source": "NASA",
-     "zh": "Cyclones Spinning in Opposite Directions"
-    },
-    {
-     "title": "Avengers: Doomsday homework guide: 7 essential post-Endgame movies and shows to watch before Doom arrives",
-     "link": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-homework-guide-7-essential-post-endgame-movies-and-shows-to-watch-before-doom-arrives",
-     "pubDate": "Mon, 14 Dec 2026 19:00:00 +0000",
-     "summary": "Haven’t kept up with the MCU since Endgame? Don't worry, we've got your back with our Avengers: Doomsday homework guide.",
-     "source": "Space.com",
-     "zh": "Avengers: Doomsday homework guide: 7 essential post-Endgame movies and shows to watch before Doom arrives"
     },
     {
      "title": "ILRS Member Kazakhstan Joins the Artemis Accords",
@@ -1393,14 +1393,6 @@
      "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
     },
     {
-     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
-     "link": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
-     "pubDate": "Sun, 13 Dec 2026 13:23:52 +0000",
-     "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC"
-    },
-    {
      "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
      "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
      "pubDate": "Sun, 13 Dec 2026 12:59:40 +0000",
@@ -1415,14 +1407,6 @@
      "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "What comes next for the Space Development Agency"
-    },
-    {
-     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
-     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
-     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
-     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
     },
     {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
@@ -1449,14 +1433,6 @@
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
     },
     {
-     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
-     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
-     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
-     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
-    },
-    {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
      "link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
      "pubDate": "Thu, 10 Dec 2026 15:36:06 +0000",
@@ -1479,6 +1455,30 @@
      "summary": "The NROL-53 mission saw a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base occurred at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches classified payload for the National Reconnaissance Office"
+    },
+    {
+     "title": "Finding the gaps in space situational awareness",
+     "link": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
+     "pubDate": "Wed, 09 Dec 2026 18:01:26 +0000",
+     "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the gaps in space situational awareness appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "Finding the gaps in space situational awareness"
+    },
+    {
+     "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
+     "link": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
+     "pubDate": "Wed, 09 Dec 2026 14:03:21 +0000",
+     "summary": "The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station.",
+     "source": "Spaceflight Now",
+     "zh": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station"
+    },
+    {
+     "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+     "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+     "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
+     "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […] The post AnySignal Launches AstroModem S1, the First SDN-Compatible Rad",
+     "source": "SpaceNews",
+     "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
     }
    ]
   },
@@ -1953,6 +1953,22 @@
    "total": 7,
    "items": [
     {
+     "title": "Bose QuietComfort Earbuds fall to $119, their lowest price in months",
+     "link": "https://www.androidauthority.com/bose-quietcomfort-earbuds-deal-amazon-3746824/",
+     "pubDate": "Tue, 15 Dec 2026 17:01:20 +0000",
+     "summary": "Save $60 on the Bose QuietComfort Earbuds on Amazon, with Bose noise canceling and a wireless charging case.",
+     "source": "Android Authority",
+     "zh": "Bose QuietComfort Earbuds fall to $119, their lowest price in months"
+    },
+    {
+     "title": "Save $60 on the Anker Prime Power Bank 20K, back at its record low",
+     "link": "https://www.androidauthority.com/anker-prime-power-bank-20k-offer-3746823/",
+     "pubDate": "Tue, 15 Dec 2026 16:58:29 +0000",
+     "summary": "The Anker Prime Power Bank 20K is down to $119.98 on Amazon, matching its lowest price.",
+     "source": "Android Authority",
+     "zh": "Save $60 on the Anker Prime Power Bank 20K, back at its record low"
+    },
+    {
      "title": "Deals: Pixel Watch 5 $170 off, Sony 1000XM4C $120 off, Amazon Bee AI devices from $52, more",
      "link": "https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/",
      "pubDate": "Tue, 15 Dec 2026 16:53:02 +0000",
@@ -1967,6 +1983,14 @@
      "summary": "Last week, OpenAI made it possible to CC your ChatGPT Dot on an email. This week, your Dot can send the first email and CC you. more…",
      "source": "9to5Mac",
      "zh": "OpenAI updates Dotmail so ChatGPT Dots can email other people for you"
+    },
+    {
+     "title": "Why you should never point a laser pointer at a smartphone camera",
+     "link": "https://www.engadget.com/2339734/why-you-should-never-point-laser-pointer-at-smartphone-camera/",
+     "pubDate": "Tue, 15 Dec 2026 16:45:00 +0000",
+     "summary": "There are a smorgasbord of rules to follow when using laser pointers, whether that's never pointing a laser at an aircraft or your own eyes.",
+     "source": "Engadget",
+     "zh": "Why you should never point a laser pointer at a smartphone camera"
     },
     {
      "title": "Ultimate Ears Boom 4 drops to $94.99, saving you $55 on Amazon",
@@ -2073,22 +2097,6 @@
      "zh": "The simplest way to move your Android Auto taskbar anywhere you want"
     },
     {
-     "title": "Shokz OpenFit Air 2 open earbuds are back under $90 on Amazon",
-     "link": "https://www.androidauthority.com/shokz-openfit-air-2-offer-3746811/",
-     "pubDate": "Tue, 15 Dec 2026 15:36:19 +0000",
-     "summary": "Save $40 on the Shokz OpenFit Air 2, matching the lowest price we've tracked for these open earbuds.",
-     "source": "Android Authority",
-     "zh": "Shokz OpenFit Air 2 open earbuds are back under $90 on Amazon"
-    },
-    {
-     "title": "Nothing’s flagship Phone 3 is back at its lowest price on Amazon",
-     "link": "https://www.androidauthority.com/nothing-phone-3-offer-3746810/",
-     "pubDate": "Tue, 15 Dec 2026 15:34:31 +0000",
-     "summary": "Save $200 on the Nothing Phone 3 on Amazon, with a Glyph Matrix display and four 50MP cameras.",
-     "source": "Android Authority",
-     "zh": "Nothing’s flagship Phone 3 is back at its lowest price on Amazon"
-    },
-    {
      "title": "Batman Arkham Shadow’s developer is back and better than ever, and Lumines Arise for Meta Quest is just the start",
      "link": "https://9to5google.com/2026/12/15/lumines-arise-has-absolutely-entranced-me-on-quest-and-its-just-the-beginning-for-camouflaj/",
      "pubDate": "Tue, 15 Dec 2026 15:34:16 +0000",
@@ -2153,14 +2161,6 @@
      "zh": "What do the icons and buttons in your Gmail toolbar actually mean?"
     },
     {
-     "title": "The Apple Home Collection will be available on December 16",
-     "link": "https://www.engadget.com/2346239/apple-home-collection-available/",
-     "pubDate": "Tue, 15 Dec 2026 14:00:00 +0000",
-     "summary": "You can now buy Apple's lineup of smart home devices by LG and Schneider Electric.",
-     "source": "Engadget",
-     "zh": "The Apple Home Collection will be available on December 16"
-    },
-    {
      "title": "The iPhone Duo is now available for immediate in-store pickup",
      "link": "https://www.gsmarena.com/the_iphone_duo_is_now_available_for_immediate_instore_pickup-news-75916.php",
      "pubDate": "Tue, 15 Dec 2026 14:39:02 +0100",
@@ -2201,6 +2201,38 @@
    "total": 13,
    "items": [
     {
+     "title": "Dimensional Ultrashort Fixed Income ETF declares $0.344 dividend",
+     "link": "https://seekingalpha.com/news/4682793-dimensional-ultrashort-fixed-income-etf-declares-0344-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 12:03:18 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Dimensional Ultrashort Fixed Income ETF declares $0.344 dividend"
+    },
+    {
+     "title": "Wall Street is mixed after hotter-than-expected core PPI, Oracle's earnings-led gains",
+     "link": "https://seekingalpha.com/news/4682665-wall-street-is-mixed-after-hotter-than-expected-core-ppi-oracles-earnings-led-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 12:02:23 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Wall Street is mixed after hotter-than-expected core PPI, Oracle's earnings-led gains"
+    },
+    {
+     "title": "Vince Non-GAAP EPS of $0.48 beats by $0.13, revenue of $98.2M beats by $3.84M",
+     "link": "https://seekingalpha.com/news/4682795-vince-non-gaap-eps-of-0_48-beats-by-0_13-revenue-of-98_2m-beats-by-3_84m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 12:01:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Vince Non-GAAP EPS of $0.48 beats by $0.13, revenue of $98.2M beats by $3.84M"
+    },
+    {
+     "title": "Financial system lacks capacity to bail out tech industry if a crisis is triggered – Allianz’s Mohamed El-Erian",
+     "link": "https://seekingalpha.com/news/4682796-financial-system-lacks-capacity-to-bail-out-tech-industry-if-a-crisis-is-triggered-allianz-s?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 12:00:03 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Financial system lacks capacity to bail out tech industry if a crisis is triggered – Allianz’s Mohamed El-Erian"
+    },
+    {
      "title": "Defense tech faces potential shakeout as venture capitalists reassess investments",
      "link": "https://seekingalpha.com/news/4682792-defense-tech-faces-potential-shakeout-as-venture-capitalists-reassess-investments?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 15 Dec 2026 11:59:15 -0500",
@@ -2225,12 +2257,52 @@
      "zh": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation"
     },
     {
+     "title": "德国金属工业工会首席谈判代表：难以想象谈判委员会不会推进，以为警告性罢工铺路",
+     "link": "https://finance.eastmoney.com/news/1351,202612163956165160.html",
+     "pubDate": "Wed, 16 Dec 2026 00:53:54 +0800",
+     "summary": "德国金属工业工会首席谈判代表：难以想象谈判委员会不会推进，以为警告性罢工铺路。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "德国金属工业工会首席谈判代表：难以想象谈判委员会不会推进，以为警告性罢工铺路"
+    },
+    {
+     "title": "伊拉克总理扎伊迪：取消第45、46、47旅的真主党，并将其合并到其他编制中",
+     "link": "https://finance.eastmoney.com/news/1351,202612163956165067.html",
+     "pubDate": "Wed, 16 Dec 2026 00:53:54 +0800",
+     "summary": "伊拉克总理扎伊迪：取消第45、46、47旅的真主党，并将其合并到其他编制中。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "伊拉克总理扎伊迪：取消第45、46、47旅的真主党，并将其合并到其他编制中"
+    },
+    {
      "title": "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter",
      "link": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
      "pubDate": "Tue, 15 Dec 2026 16:53:22 GMT",
      "summary": "The Los Angeles Lakers responded to Charter's threat of shutting down the team's regional sports network with a letter accusing the company of possible \"theft.\"",
      "source": "CNBC",
      "zh": "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter"
+    },
+    {
+     "title": "一线城市房价同比转涨",
+     "link": "http://www.eeo.com.cn/2026/1216/1127055.shtml",
+     "pubDate": "Wed, 16 Dec 2026 00:52:18 +0800",
+     "summary": "12月15日，国家统计局发布数据显示，2026年11月份，70个大中城市中，一线城市商品住宅销售价格环比涨跌互现，同比由降转涨；二三线城市商品住宅销售价格环比降幅与10月份相同，同比降幅继续收窄。 58安居客研究院院长张波在接受《证券日报》记者采访时表示，11月份70城房价数据中，最值得关注的是一线城市商品住宅销售价格同比由降转涨，这表明底部特征在积累，结构性修复持续显现。核心城市的供给出清已经见效，同比转正...",
+     "source": "经济观察网",
+     "zh": "一线城市房价同比转涨"
+    },
+    {
+     "title": "金融服务实体经济要提升适配性",
+     "link": "http://www.eeo.com.cn/2026/1216/1127054.shtml",
+     "pubDate": "Wed, 16 Dec 2026 00:52:14 +0800",
+     "summary": "■刘琪 近日，中国人民银行党委召开会议传达学习贯彻中央经济工作会议精神，研究部署贯彻落实举措。会议要求“深化金融供给侧结构性改革，提升金融服务实体经济的适配性”，并明确提出，发挥结构性货币政策工具引导激励作用，加强与财政政策的协同，引导金融机构加大对科技创新、“六张网”建设、民营和中小微企业、服务消费等领域的支持力度。这一部署紧扣高质量发展主线，将推动金融供给更好适配实体经济发展。 ...",
+     "source": "经济观察网",
+     "zh": "金融服务实体经济要提升适配性"
+    },
+    {
+     "title": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》",
+     "link": "http://www.eeo.com.cn/2026/1216/1127053.shtml",
+     "pubDate": "Wed, 16 Dec 2026 00:52:11 +0800",
+     "summary": "新华社北京12月15日电 12月16日出版的第24期《求是》杂志将发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《扎扎实实建设现代化产业体系》。这是习近平总书记2017年10月至2026年1月期间有关重要论述的节录。 文章指出，现代化产业体系是现代化国家的物质技术基础，必须把发展经济的着力点放在实体经济上，为实现第二个百年奋斗目标提供坚强物质支撑。把建设现代化产业体系摆在“十五五”时期各项战略任务...",
+     "source": "经济观察网",
+     "zh": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》"
     },
     {
      "title": "据美联社：美国总统特朗普将在针对英国广播公司提起的100亿美元诽谤诉讼中",
@@ -2249,14 +2321,6 @@
      "zh": "西孟加拉邦首席部长：印度煤矿28层以下已确认四具遗体"
     },
     {
-     "title": "iShares Transportation Average ETF declares quarterly distribution of $0.1872",
-     "link": "https://seekingalpha.com/news/4682791-ishares-transportation-average-etf-declares-quarterly-distribution-of-01872?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 11:51:33 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares Transportation Average ETF declares quarterly distribution of $0.1872"
-    },
-    {
      "title": "加拿大总理卡尼：不会与美国达成“糟糕协议”",
      "link": "https://finance.eastmoney.com/news/1351,202612163956164525.html",
      "pubDate": "Wed, 16 Dec 2026 00:50:48 +0800",
@@ -2271,46 +2335,6 @@
      "summary": "德国金属工业工会首席谈判代表：与大众 汽车 的谈判持续约3小时后结束，未取得结果。 （文章来源：金十数据快讯）",
      "source": "东方财富股票",
      "zh": "德国金属工业工会首席谈判代表：与大众汽车的谈判持续约3小时后结束，未取得结果"
-    },
-    {
-     "title": "五名美国参议员要求美国航空公司首席执行官就退款问题和航班延误作出答复",
-     "link": "https://stock.eastmoney.com/news/1611,202612163956164328.html",
-     "pubDate": "Wed, 16 Dec 2026 00:49:54 +0800",
-     "summary": "五名美国参议员要求 美国航空 公司首席执行官就退款问题和航班延误作出答复。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "五名美国参议员要求美国航空公司首席执行官就退款问题和航班延误作出答复"
-    },
-    {
-     "title": "欧盟天然气协调小组表示，欧盟已为冬季做好准备",
-     "link": "https://finance.eastmoney.com/news/1351,202612163956164872.html",
-     "pubDate": "Wed, 16 Dec 2026 00:49:22 +0800",
-     "summary": "欧盟 天然气 协调小组表示，欧盟已为冬季做好准备。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "欧盟天然气协调小组表示，欧盟已为冬季做好准备"
-    },
-    {
-     "title": "iShares MSCI Emerging Markets Value Factor ETF declares semi-annual distribution of $7.7313",
-     "link": "https://seekingalpha.com/news/4682788-ishares-msci-emerging-markets-value-factor-etf-declares-semi-annual-distribution-of-77313?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 11:48:08 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares MSCI Emerging Markets Value Factor ETF declares semi-annual distribution of $7.7313"
-    },
-    {
-     "title": "iShares MSCI Europe Financials ETF declares semi-annual distribution of $0.6167",
-     "link": "https://seekingalpha.com/news/4682787-ishares-msci-europe-financials-etf-declares-semi-annual-distribution-of-06167?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 11:46:14 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares MSCI Europe Financials ETF declares semi-annual distribution of $0.6167"
-    },
-    {
-     "title": "Coinbase launches stock perpetual futures in the US",
-     "link": "https://seekingalpha.com/news/4682777-coinbase-launches-stock-perpetual-futures-in-the-us?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 11:45:33 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Coinbase launches stock perpetual futures in the US"
     },
     {
      "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
@@ -2369,6 +2393,14 @@
      "zh": "海南自由贸易港封关运作一年主题巡展启幕"
     },
     {
+     "title": "美股三大指数高开低走 道指跌超1% 存储芯片股多数上涨 Anthropic创上市以来新高",
+     "link": "https://finance.eastmoney.com/news/1345,202612153956107351.html",
+     "pubDate": "Wed, 16 Dec 2026 00:06:19 +0800",
+     "summary": "美东时间周二，美股三大指数高开低走，截至发稿，道琼斯指数跌1.01%，标普500指数跌0.54%， 纳斯达克 综合 指数跌0.10%；其中，道指跌破去年年底收盘位，年内表现转跌。 大型科技股走势分化，截至发稿， 甲骨文 涨8.06%， Anthropic 涨4.29%、盘中刷新上市以来新高， 特斯拉 涨1.44%，Meta涨1.42%， 微软 跌0.20%， 亚马逊 涨0.29%， 谷歌-A 跌0.46%。消息面上， 甲骨文 此前公布2027财年第二财季业绩，营收同比增长38%至221亿美元，调整后每股收益2.04美元，均超过市场预期； 特斯拉 的辅助驾驶系统获欧盟批准。 存储芯片 股多数上涨",
+     "source": "东方财富资讯",
+     "zh": "美股三大指数高开低走 道指跌超1% 存储芯片股多数上涨 Anthropic创上市以来新高"
+    },
+    {
      "title": "Trump-Xi bonhomie conceals deep US-China tensions",
      "link": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
      "pubDate": "Tue, 15 Dec 2026 16:04:23 GMT",
@@ -2401,44 +2433,12 @@
      "zh": "美股高开低走，Anthropic解锁日大涨7%，美元指数站上106关口，比特币击穿4.5万美元"
     },
     {
-     "title": "MetLife confirms data breach",
-     "link": "https://www.finextra.com/newsarticle/48901/metlife-confirms-data-breach?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Tue, 15 Dec 2026 15:37:00 GMT",
-     "summary": "MetLife is the latest in string of financial services firms to confirm that it has suffered a data breach that has left some information exposed.",
-     "source": "Finextra",
-     "zh": "MetLife confirms data breach"
-    },
-    {
      "title": "报道：欧盟拟禁止AI直接解雇员工，重大雇佣决策必须由人类做出",
      "link": "https://wallstreetcn.com/articles/3788178",
      "pubDate": "Tue, 15 Dec 2026 23:34:45 +0800",
      "summary": "欧盟正试图通过立法，为人工智能重塑职场划定边界。随着AI逐渐参与员工绩效评估、人事管理乃至解雇决策，如何确保重大雇佣决定仍由人类掌握，成为此次立法的核心议题。 据报道，当地时间周二，欧盟委员会正式公布《优质就业法案》（Quality Jobs Act）。根据媒体此前获得的草案文件，法 案拟禁止算法管理系统直接作出解雇决定，要求终止劳动合同等重大雇佣决策必须由人类作出，同时限制企业采集和使用员工大脑数据，并计划在全部27个成员国推行“离线权”。 不过，法案尚未正式公布，劳资双方已出现分歧。此前积极推动相关立法的欧洲工会，如今反而要求欧盟委员会推迟发布，认为现有草案仍存在关键监管盲区：企业可以利用",
      "source": "华尔街见闻",
      "zh": "报道：欧盟拟禁止AI直接解雇员工，重大雇佣决策必须由人类做出"
-    },
-    {
-     "title": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
-     "link": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
-     "pubDate": "Tue, 15 Dec 2026 15:28:00 GMT",
-     "summary": "Investors are worried about future AI spending, but one analyst sees Broadcom being sustained by two major customers",
-     "source": "MarketWatch",
-     "zh": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts"
-    },
-    {
-     "title": "布局罕见肥胖症，阿斯利康签署最终协议，拟以最高112亿美元收购Rhythm",
-     "link": "https://wallstreetcn.com/articles/3788174",
-     "pubDate": "Tue, 15 Dec 2026 23:22:35 +0800",
-     "summary": "阿斯利康迈出其历史上第二大并购交易，以最高112亿美元收购罕见病生物技术公司Rhythm Pharmaceuticals，进一步押注罕见病赛道，同时在专利悬崖来临前为未来营收夯实基础。 根据协议， 阿斯利康将以每股128美元的价格现金收购Rhythm全部股份，对应股权价值约101亿美元。若Rhythm达成特定监管里程碑，其股东还将额外获得每股14美元现金，合计约11亿美元。 两家公司的董事会均已一致批准这笔交易。交易预计在2027年上半年完成，但仍需经Rhythm股东投票通过，并获得监管机构批准。 此次交易较Rhythm于11月初（即首次媒体报道潜在交易前）的收盘价溢价48%，若里程碑条款全部",
-     "source": "华尔街见闻",
-     "zh": "布局罕见肥胖症，阿斯利康签署最终协议，拟以最高112亿美元收购Rhythm"
-    },
-    {
-     "title": "亚马逊争夺下一批中国卖家：试水托管式履约，加码供应链与AI",
-     "link": "https://wallstreetcn.com/articles/3788179",
-     "pubDate": "Tue, 15 Dec 2026 23:22:30 +0800",
-     "summary": "让中国制造企业学会做零售，不再是亚马逊帮助商家出海的唯一方式。 12月15日，2026亚马逊全球开店跨境峰会在厦门开幕。会上，亚马逊发布2027年“开售即全球”战略，同步推出20余项涉及产品开发、全球供应链及AI运营的新举措。 其中，启动试运营的源仓全球履约服务（FFO）具有一定的托管色彩：中国卖家只需提报供货价，将商品送至东莞仓库，商品上架、清关、配送及售后均由亚马逊负责。 同期，亚马逊还扩大全球智能枢纽仓的服务范围、上线全球共享库存池，并进一步升级AI卖家助手。 过去几年，Temu、速卖通等平台凭借全托管模式，将大量缺乏海外运营经验的中国工厂接入全球零售市场，这也是亚马逊希望进一步争取的商",
-     "source": "华尔街见闻",
-     "zh": "亚马逊争夺下一批中国卖家：试水托管式履约，加码供应链与AI"
     }
    ]
   },

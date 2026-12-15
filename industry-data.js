@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/15 09:11:59",
+ "generated_at": "2026/12/15 09:31:54",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Silicon semiconductor device  lab at Gem Mill",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/ferranti-set-up-silicon-semiconductor-device-testing-lab-2026-12/",
+     "pubDate": "Tue, 15 Dec 2026 01:01:45 +0000",
+     "summary": "A 3,000-SQ-FT. LABORATORY, devoted to proving the design and serviceability of silicon semiconductor devices, has been established by Ferranti Ltd., in their Gem Mill factory at Oldham, Lancashire. So, 65 […] The post Silicon semiconductor device lab at Gem Mill appeared first on Electronics Weekly ",
+     "source": "Electronics Weekly",
+     "zh": "Silicon semiconductor device  lab at Gem Mill"
+    },
+    {
      "title": "China's AI chip startups face survival test as SMIC co-founder urges integrated approach",
      "link": "https://www.digitimes.com/news/a20261214VL221/ai-chip-smic-manufacturing-design-president.html",
      "pubDate": "Mon, 14 Dec 2026 23:37:05 GMT",
@@ -474,14 +482,6 @@ window.INDUSTRY_DATA = {
      "zh": "Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms"
     },
     {
-     "title": "ChipStart UK looking for recruits",
-     "link": "https://www.electronicsweekly.com/news/business/chipstart-uk-looking-for-recruits-2026-12/",
-     "pubDate": "Mon, 14 Dec 2026 06:13:16 +0000",
-     "summary": "ChipStart UK, the UK’s silicon incubator, is now recruiting applicants for Cohort #5. ChipStart UK is a government-backed semiconductor incubator delivered by SiliconCatalyst.UK that helps early-stage UK chip startups commercialise […] The post ChipStart UK looking for recruits appeared first on Ele",
-     "source": "Electronics Weekly",
-     "zh": "ChipStart UK looking for recruits"
-    },
-    {
      "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
      "link": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/",
      "pubDate": "Mon, 14 Dec 2026 00:19:15 +0000",
@@ -505,6 +505,14 @@ window.INDUSTRY_DATA = {
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "Why downtime minutes cost more than hydraulic repairs",
+     "link": "https://roboticsandautomationnews.com/2026/12/15/why-downtime-minutes-cost-more-than-hydraulic-repairs/108675/",
+     "pubDate": "Tue, 15 Dec 2026 01:11:21 +0000",
+     "summary": "Learn how to estimate the hourly cost of downtime, then decide when hydraulic repair services or a new pump, motor or valve fit the failure.",
+     "source": "Robotics & Automation",
+     "zh": "Why downtime minutes cost more than hydraulic repairs"
+    },
     {
      "title": "How to Choose an RF Power Amplifier Module Without Guesswork",
      "link": "https://roboticsandautomationnews.com/2026/12/14/how-to-choose-an-rf-power-amplifier-module-without-guesswork/108679/",
@@ -544,14 +552,6 @@ window.INDUSTRY_DATA = {
      "summary": "Given a hypothetical choice between moving into a care home and remaining at home with a humanoid robot, 19 of 27 older adults participating in a session at the University of Valencia chose the robot-assisted option. The findings come from a citizen science project led by essayist Hugo Alder, which ",
      "source": "Robotics & Automation",
      "zh": "Would older people welcome humanoid robots into their homes?"
-    },
-    {
-     "title": "Teradyne files new European patent case against Dobot and distributors",
-     "link": "https://roboticsandautomationnews.com/2026/12/14/teradyne-files-new-european-patent-case-against-dobot-and-distributors/108632/",
-     "pubDate": "Mon, 14 Dec 2026 20:14:55 +0000",
-     "summary": "Teradyne Robotics says it has started a patent infringement case against Chinese robot maker Dobot, its German subsidiary and several European distributors. The allegations have not been decided by a court, and Dobot says no ruling has been made on whether its products infringe the patents. The comp",
-     "source": "Robotics & Automation",
-     "zh": "Teradyne files new European patent case against Dobot and distributors"
     },
     {
      "title": "Call for robot holiday videos 2026",
@@ -794,6 +794,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "The Decline of the ICE Industry: Is the Tipping Point Closer Than We Think?",
+     "link": "https://cleantechnica.com/2026/12/14/the-decline-of-the-ice-industry-is-the-tipping-point-closer-than-we-think/",
+     "pubDate": "Tue, 15 Dec 2026 01:15:54 +0000",
+     "summary": "I would argue that the tipping point for full transition to electric vehicles has already been reached — just not everywhere. A Facebook post sharing a YouTube video has provoked an interesting conversation amongst my fellow electric vehicle advocates. Here is the video where Alan Kohler discusses w",
+     "source": "CleanTechnica",
+     "zh": "The Decline of the ICE Industry: Is the Tipping Point Closer Than We Think?"
+    },
+    {
      "title": "China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t",
      "link": "https://oilprice.com/Energy/Crude-Oil/Chinas-Oil-Demand-Has-Peaked-but-Its-Crude-Imports-Havent.html",
      "pubDate": "Mon, 14 Dec 2026 19:00:00 -0600",
@@ -1024,14 +1032,6 @@ window.INDUSTRY_DATA = {
      "summary": "Energy consultancy Rystad Energy expects 467GW of new solar PV capacity additions in 2027, a “return to growth” of 4% after 2026 saw a market contraction.",
      "source": "PV Tech",
      "zh": "Rystad Energy forecasts ‘return to growth’ for solar PV in 2027 and end of ‘duck curve’"
-    },
-    {
-     "title": "What utilities must balance in the year ahead",
-     "link": "https://www.utilitydive.com/spons/what-utilities-must-balance-in-the-year-ahead/876459/",
-     "pubDate": "Mon, 14 Dec 2026 05:00:00 -0500",
-     "summary": "The trends shaping Energy &amp; Utilities in 2027.",
-     "source": "Utility Dive",
-     "zh": "What utilities must balance in the year ahead"
     }
    ]
   },
@@ -1242,12 +1242,12 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "pubDate": "Mon, 14 Dec 2026 22:58:33 +0000",
-     "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week"
+     "title": "Rocket Lab Wins $591M Viasat Order for 160 Flatellites",
+     "link": "https://payloadspace.com/rocket-lab-wins-591m-viasat-order-for-160-flatellites/",
+     "pubDate": "Tue, 15 Dec 2026 01:10:44 +0000",
+     "summary": "Rocket Lab ($RKLB) will provide 160 satellite buses for Viasat ($VSAT) Equatys’ initial LEO constellation, the companies announced Monday. The post Rocket Lab Wins $591M Viasat Order for 160 Flatellites appeared first on Payload .",
+     "source": "Payload",
+     "zh": "Rocket Lab Wins $591M Viasat Order for 160 Flatellites"
     },
     {
      "title": "NASA Invites Media to Boeing’s Starliner Launch",
@@ -1378,14 +1378,6 @@ window.INDUSTRY_DATA = {
      "zh": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year"
     },
     {
-     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
-     "link": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
-     "pubDate": "Sun, 13 Dec 2026 13:23:52 +0000",
-     "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC"
-    },
-    {
      "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
      "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
      "pubDate": "Sun, 13 Dec 2026 12:59:40 +0000",
@@ -1400,14 +1392,6 @@ window.INDUSTRY_DATA = {
      "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "What comes next for the Space Development Agency"
-    },
-    {
-     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
-     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
-     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
-     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
     },
     {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
@@ -1442,14 +1426,6 @@ window.INDUSTRY_DATA = {
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
     },
     {
-     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
-     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
-     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
-     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
-    },
-    {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
      "link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
      "pubDate": "Thu, 10 Dec 2026 15:36:06 +0000",
@@ -1466,20 +1442,44 @@ window.INDUSTRY_DATA = {
      "zh": "A new test for Space Force acquisition"
     },
     {
-     "title": "What Dueling NDAA Bills Mean for Space",
-     "link": "https://payloadspace.com/what-dueling-ndaa-bills-mean-for-space/",
-     "pubDate": "Thu, 10 Dec 2026 13:00:00 +0000",
-     "summary": "The House and Senate each released text of the FY27 NDAA—providing an outlook on the future of the Space Force's big programs. The post What Dueling NDAA Bills Mean for Space appeared first on Payload .",
-     "source": "Payload",
-     "zh": "What Dueling NDAA Bills Mean for Space"
-    },
-    {
      "title": "SpaceX launches classified payload for the National Reconnaissance Office",
      "link": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
      "pubDate": "Thu, 10 Dec 2026 02:03:43 +0000",
      "summary": "The NROL-53 mission saw a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base occurred at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches classified payload for the National Reconnaissance Office"
+    },
+    {
+     "title": "Finding the gaps in space situational awareness",
+     "link": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
+     "pubDate": "Wed, 09 Dec 2026 18:01:26 +0000",
+     "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the gaps in space situational awareness appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "Finding the gaps in space situational awareness"
+    },
+    {
+     "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
+     "link": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
+     "pubDate": "Wed, 09 Dec 2026 14:03:21 +0000",
+     "summary": "The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station.",
+     "source": "Spaceflight Now",
+     "zh": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station"
+    },
+    {
+     "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+     "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+     "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
+     "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […] The post AnySignal Launches AstroModem S1, the First SDN-Compatible Rad",
+     "source": "SpaceNews",
+     "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
+    },
+    {
+     "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+     "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+     "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
+     "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
+     "source": "SpaceNews",
+     "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
     }
    ]
   },
@@ -1706,6 +1706,78 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Temu 沙特半托管入驻，3 人团队怎么排期才不耽误现有站点？",
+     "link": "https://www.baijing.cn/question/639429",
+     "pubDate": "Tue, 15 Dec 2026 01:24:58 +0000",
+     "summary": "我们做家居收纳类目，团队 3 个人，一个运营一个客服一个打包，目前 Temu 阿联酋半托管已经起量，日均 60 单左右。上周收到平台招商通知说沙特半托管开放入驻，要求备货到指定仓，但我们算了下：沙特 SKU 如果要铺到和阿联酋一样的 40 个，光翻译合规标签、重新拍图、核对阿拉伯语属性就要占掉运营两周，客服还要多开一个时段的在线。现在卡在是先砍一半 SKU 小步试沙特，还是等阿联酋这边把退货率从 8% 压下来再动。人手就这么多，想问问有做过沙特半托管的朋友，你们当初是按什么标准决定铺货深度和上线节奏的？",
+     "source": "白鲸出海",
+     "zh": "Temu 沙特半托管入驻，3 人团队怎么排期才不耽误现有站点？"
+    },
+    {
+     "title": "聊聊为何我如此喜欢GPT-6.3 Astra",
+     "link": "https://www.huxiu.com/article/4913539.html?f=rss",
+     "pubDate": "Tue, 15 Dec 2026 09:16:34 +0800",
+     "summary": "本文来自微信公众号： 数字生命卡兹克 ，作者：数字生命卡兹克，题图来自：AI生成 过去这三天，我真的过得非常非常开心。 久违的感受到了创作的乐趣。 做出了一些被人喜欢的作品，一个周末，就扔出来了3个视频，单视频号，就被这么多人看过，特别开心。 也解锁了一个人生新成就，靠作品，拿下了微博热搜第一。 我已经很久没有这么强烈的创作欲了。 其实这三年多，我玩过的大模型已经非常多了，也经历过无数次所谓的&ldquo;史诗级&rdquo;更新。 但这一次，可能是我这近3年时光里，最兴奋的一次。 我也想跟大家聊聊，为什么我如此喜欢GPT-6.3 Astra这个模型，以及它到底有着什么的神奇魔力和意义。 一.",
+     "source": "虎嗅",
+     "zh": "聊聊为何我如此喜欢GPT-6.3 Astra"
+    },
+    {
+     "title": "天价注册资本公司，为何层出不穷？",
+     "link": "https://www.huxiu.com/article/4913548.html?f=rss",
+     "pubDate": "Tue, 15 Dec 2026 09:15:03 +0800",
+     "summary": "本文来自微信公众号： 财联社 ，作者：徐锐 《“纸面巨人”乱象调查：天价注册资本沦为数字游戏》12月12日经财联社刊发后，引起广泛反响。短视频平台过百万的播放量、近万条的评论，显示出社会对该事件的关注。 仔细梳理后台留言可以发现，读者的疑惑主要聚焦在两方面：一是它们（指注册资本千亿乃至万亿的“纸面巨人”企业）凭什么敢申报那么大的金额？二是此类“纸面巨人”为什么能被注册下来，而且还层出不穷？ “凭什么”和“为什么”背后，答案简单也复杂。 答案的第一层，藏在“时间”里：五年期限被当成了可以钻的“空子”。 2013年，公司法曾作修改，注册资本认缴登记制随后全面实施，有效解决了此前实缴登记制下市场准入",
+     "source": "虎嗅",
+     "zh": "天价注册资本公司，为何层出不穷？"
+    },
+    {
+     "title": "A bipartisan coalition of 24 states, led by Ohio and New York, sues the CFTC, claiming its new prediction market rules unlawfully permit sports betting (Marshall Cohen/CNN)",
+     "link": "https://www.techmeme.com/261214/p55#a261214p55",
+     "pubDate": "Mon, 14 Dec 2026 20:15:00 -0500",
+     "summary": "Marshall Cohen / CNN : A bipartisan coalition of 24 states, led by Ohio and New York, sues the CFTC, claiming its new prediction market rules unlawfully permit sports betting &nbsp; &mdash;&nbsp; A dozen Republican-run states teamed up with staunch critics of President Donald Trump to sue his admini",
+     "source": "Techmeme",
+     "zh": "A bipartisan coalition of 24 states, led by Ohio and New York, sues the CFTC, claiming its new prediction market rules unlawfully permit sports betting (Marshall Cohen/CNN)"
+    },
+    {
+     "title": "车企卷向海外",
+     "link": "https://www.huxiu.com/article/4913547.html?f=rss",
+     "pubDate": "Tue, 15 Dec 2026 09:11:56 +0800",
+     "summary": "本文来自微信公众号： 定焦One ，作者：定焦One团队，编辑：魏佳 海外市场，正在重排新势力的竞争座次。 定焦One（dingjiaoone）原创 过去几年，只做中国市场足以支撑一家新势力做到几十万辆的年销量。如今，这门生意越来越不好做了。 今年11月，国内新能源乘用车零售渗透率达到72.6%，每卖出十辆乘用车，就有七辆以上是新能源汽车。与此同时，国内新能源乘用车零售量同比下降5.8%。随着燃油车的市场份额缩小，新能源车企越来越需要从同行手中争夺用户。 于是，海外市场成为新的增长来源。据中汽协统计，今年前11个月，中国新能源汽车总销量同比增长11.4%，其中国内销量同比下降9.4%，出口量同",
+     "source": "虎嗅",
+     "zh": "车企卷向海外"
+    },
+    {
+     "title": "华为美的联手，AI台灯要翻身了？",
+     "link": "https://www.huxiu.com/article/4913546.html?f=rss",
+     "pubDate": "Tue, 15 Dec 2026 09:11:32 +0800",
+     "summary": "本文来自微信公众号： 商业评论零售现场 ，作者：响马 “天王”刘德华的救星，可能是一款AI台灯。 近日，刘德华在访谈节目《梨事会》里公开自嘲，称自己是“刘烦恼”。原来，他在为辅导女儿功课烦恼，“这算不上温馨的亲子时间，沟通过程很容易产生冲突，一不小心就心态爆炸”。 刘德华还颇有共鸣地表示，很多家长应该都有同感，耐心教孩子写作业，讲了好几遍，孩子就是听不懂。 随着AI快速发展，辅导作业的难题不断催生新解法，正如业内人士朱庆峰所言：“平时孩子要问问题，要么问手机，要么问家长。现在，他可以直接通过这个AI台灯获得辅助。” 最新消息是，华为、美的联手入局，也做起了AI台灯。上个月，在移动网络大会上，华",
+     "source": "虎嗅",
+     "zh": "华为美的联手，AI台灯要翻身了？"
+    },
+    {
+     "title": "Astra如何冲击腾讯的游戏机器",
+     "link": "https://www.huxiu.com/article/4913545.html?f=rss",
+     "pubDate": "Tue, 15 Dec 2026 09:08:30 +0800",
+     "summary": "本文来自微信公众号： 全天候科技 ，作者：全天候科技，原文标题：《6.3Astra如何冲击腾讯的游戏机器》 多年以后，面对一个新游戏多到玩家根本看不过来的市场，中国游戏行业的从业者也许会想起2026年2月的那个周末。 字节Seedance 2.0在那个周末悄悄上线。两天后游戏科学冯骥在微博上称它“地表最强”，感慨“AIGC的童年时代，结束了”。 接下来的10个月里，短剧行业被这个模型改写了一遍。国家广电总局披露，今年1到9月全国上线了49万部微短剧，相当于2025年全年的13倍，前8个月上线的作品里有九成以上是AI剧。 观众的时间并没有跟着供给涨十几倍，这场洗牌里笑到最后的是握着分发入口的平台",
+     "source": "虎嗅",
+     "zh": "Astra如何冲击腾讯的游戏机器"
+    },
+    {
+     "title": "20 分钟“搓”出一个王者荣耀，AI做游戏是认真的吗？",
+     "link": "https://www.tmtpost.com/8240137.html",
+     "pubDate": "Tue, 15 Dec 2026 09:08:07 +0800",
+     "summary": "“惨绝人寰”。",
+     "source": "钛媒体",
+     "zh": "20 分钟“搓”出一个王者荣耀，AI做游戏是认真的吗？"
+    },
+    {
+     "title": "战魔田默｜降价容易涨价难，订单抢到了，企业的定价权还在吗？",
+     "link": "https://www.huxiu.com/article/4913542.html?f=rss",
+     "pubDate": "Tue, 15 Dec 2026 09:07:02 +0800",
+     "summary": "本文来自微信公众号： 商战最优解 ，作者：战魔田默，原文标题：《战魔田默｜降价容易涨价难，订单抢到了，企业的定价权还在吗？》 假设一杯咖啡标价20元，领券卖15元，连续卖了三个月。第四个月，老板把券收了。菜单一个字没改，老客点开手机看了一眼，怎么涨了5块？ 老板有他的账，20元是原价，15元是优惠。顾客也有他的账，过去三个月，每次付款都是15元。今天，同一杯咖啡，同一个取餐口，凭什么多付5块？两个人都记得过去卖多少钱，却对今天发生了什么有完全不同的理解。 古茗以买赠争取下一次消费，乐乐茶以直接降价降低购买门槛。两种做法都在改变今天的交易条件，却也可能改变明天的竞争条件。 标价是企业写在菜单上的",
+     "source": "虎嗅",
+     "zh": "战魔田默｜降价容易涨价难，订单抢到了，企业的定价权还在吗？"
+    },
+    {
      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
      "link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
      "pubDate": "Tue, 15 Dec 2026 01:06:42 +0000",
@@ -1730,28 +1802,12 @@ window.INDUSTRY_DATA = {
      "zh": "停服维护 28 小时后，《逃离塔科夫》已重新上线"
     },
     {
-     "title": "微软AI 产品负责人谈AGI 虚无主义：软件创始人做对了一切，还是输了",
-     "link": "https://www.huxiu.com/article/4913540.html?f=rss",
-     "pubDate": "Tue, 15 Dec 2026 08:57:50 +0800",
-     "summary": "本文来自微信公众号： 深思圈 ，作者：深思圈，原文标题：《微软 AI 产品负责人谈 AGI 虚无主义：软件创始人做对了一切，还是输了》 几乎每天，都有不同的软件公司创始人私下找Nicolas Bustamante聊天，说一句他们绝对不敢对员工、也不敢对投资人说的话：我不再相信自己的公司了。 这些人里有不少融过几千万甚至上亿美金、带了几百号人的明星创始人。他们觉得自己不再有壁垒，担心辛辛苦苦做出来的产品其实只是大模型的一个小功能，不管怎么努力，前沿实验室迟早会做得更好。Nicolas给这种在硅谷创始人圈子里蔓延的情绪起了一个名字，叫AGI虚无主义。 他最近把这段观察发在X上，不到两天就被看了八十",
-     "source": "虎嗅",
-     "zh": "微软AI 产品负责人谈AGI 虚无主义：软件创始人做对了一切，还是输了"
-    },
-    {
      "title": "欧美市场多语言客服SaaS，投放CPA涨到180欧还能继续投吗？",
      "link": "https://www.baijing.cn/question/639428",
      "pubDate": "Tue, 15 Dec 2026 00:57:41 +0000",
      "summary": "欧洲市场，我们做的是面向中小电商的多语言客服SaaS，团队8人，产品上线刚满一年，目前处于起量阶段。上季度在LinkedIn和Google投放，单条试用注册CPA从90欧涨到180欧，试用转付费率只有6%，月投放预算约1.5万欧。已经试过换落地页文案、把多语言支持从5种砍到3种做卖点聚焦，也试过把投放定向从泛电商缩到Shopify独立站卖家，CPA只降到150欧左右就卡住了。现在不确定是欧洲中小电商对客服工具的付费意愿本来就低，还是我们的定价和试用流程有问题。想直接问：在欧美做这类SaaS，CPA到150-180欧这个区间还值得继续放量，还是应该先停下来改转化路径？",
      "source": "白鲸出海",
      "zh": "欧美市场多语言客服SaaS，投放CPA涨到180欧还能继续投吗？"
-    },
-    {
-     "title": "“换一种活法”，一汽-大众更紧迫的事",
-     "link": "https://www.huxiu.com/article/4913538.html?f=rss",
-     "pubDate": "Tue, 15 Dec 2026 08:50:48 +0800",
-     "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：黄大路，作者：推动新汽车向前进 2026年12月14日，一汽奥迪销售有限责任公司执行副总经理易人，郭永锋卸任，王浩接任，部分销售管理岗位同步调整。郭永锋去年9月1日到任，在这个位置上干了一年零三个月。 这是过去一年里，一汽-大众又一次关键岗位变动。 2025年12月31日，董修惠出任一汽-大众党委书记、总经理。 此后不到一年，几个主干岗位接连换人：王胜利接替吴迎凯任商务副总经理，班永盛接替盛晔华任大众品牌执行总监，如今王浩又接替郭永锋执掌一汽奥迪销售。 同期，新设与升格的业务条线也在陆续补位——国桐回归执掌商品经营部，原一汽奥迪销售公司副总经理刘洪涛",
-     "source": "虎嗅",
-     "zh": "“换一种活法”，一汽-大众更紧迫的事"
     },
     {
      "title": "Cloudflare 宣布与美国头部 AI 企业达成超 86 亿美元 7 年期 CPU 算力交易",
@@ -1765,17 +1821,9 @@ window.INDUSTRY_DATA = {
      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
      "pubDate": "Tue, 15 Dec 2026 00:41:50 +0000",
-     "summary": "Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/ Comments URL: https://news.ycombinator.com/item?id=50899404 Points: 6 # Comments: 1",
+     "summary": "Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/ Comments URL: https://news.ycombinator.com/item?id=50899404 Points: 20 # Comments: 5",
      "source": "Hacker News",
      "zh": "GPT-6.3 Astra is a beast at video creation and 3D modeling"
-    },
-    {
-     "title": "瑜伽裤越好卖，lululemon越难卖",
-     "link": "https://www.huxiu.com/article/4913537.html?f=rss",
-     "pubDate": "Tue, 15 Dec 2026 08:40:56 +0800",
-     "summary": "本文来自微信公众号： 版面之外 ，作者：画画 穿瑜伽裤的人越来越多，缔造了这门生意的鼻祖，却卖不动了。 根据lululemon最新财报，2026财年第三季度，全球营收23亿美元，同比下降9%，占全球收入62%的美洲市场，营收下滑16%。女装整体收入同比下降9%，管理层也承认，曾经撑起大盘的女式紧身裤，销售趋势相比上一季度进一步恶化。 中国大陆地区营收仍在增长，但含金量已经变了。本季度营收增长主要依靠新开门店拉动，固定汇率口径下同店销售持平，对比此前高速增长阶段，增长拐点信号已经显现。 最近，履新仅三个月的全球CEO Heidi O'Neill宣布，lululemon计划在2027年上半年停止销",
-     "source": "虎嗅",
-     "zh": "瑜伽裤越好卖，lululemon越难卖"
     },
     {
      "title": "三星 Galaxy S27 Pro 手机认证图公开，后摄“胶囊轮廓”仍存悬念",
@@ -1784,22 +1832,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 15 日消息，科技媒体 sammyguru 昨日（12 月 14 日）发布博文， 报道称三星 Galaxy S27 Pro 手机已通过美国联邦通信委员会（FCC）认证。 外观方面，从认证文件来看，机身背部两枚大型镜头采用纵向排列，右侧另有一条药丸形轮廓包裹着三个小部件。按照位置推断，顶部的圆形开孔为闪光灯，中间的小点为麦克风，下方较大的圆孔则对应长焦镜头。 这一结构与 8 月渲染图中黑色条带整合副摄组件的方案几乎一致，也与 Thinborne 和 Sonny Dickson 此前分享的样机布局相互印证。IT之家附上相关图片如下： 此前曝光的机模图片和渲染图 不过消息源 @i",
      "source": "IT之家",
      "zh": "三星 Galaxy S27 Pro 手机认证图公开，后摄“胶囊轮廓”仍存悬念"
-    },
-    {
-     "title": "两年撤稿32篇，权威学者涉嫌跨越26年持续造假",
-     "link": "https://www.huxiu.com/article/4913536.html?f=rss",
-     "pubDate": "Tue, 15 Dec 2026 08:38:27 +0800",
-     "summary": "本文来自微信公众号： 返朴 ，作者：木木 他曾执掌美国国家老龄化研究所神经科学部，每年手握数以十亿美元计的科研预算，合著论文逾800篇，是阿尔茨海默病与帕金森病领域的领军人物。 如今，埃利泽·马斯利亚的合著论文已撤回32篇，仅今年就有15篇。他曾支撑的新药研发路线被卷入其中，期刊开始逐篇追索原图，这位昔日学术权威数十年的信誉，正在被一篇一篇地重审。 32篇论文被撤回，其中15篇就在今年。 2026年11月17日，《撤稿观察》（Retraction Watch）披露了神经科学家埃利泽·马斯利亚（Eliezer Masliah）的最新撤稿统计。 2016年至2024年，他曾执掌美国国家老龄化研究所",
-     "source": "虎嗅",
-     "zh": "两年撤稿32篇，权威学者涉嫌跨越26年持续造假"
-    },
-    {
-     "title": "鲁汇智、许云霄：中企非洲出海：从“市场深耕”到“本土共生”的范式跃迁",
-     "link": "https://www.huxiu.com/article/4913535.html?f=rss",
-     "pubDate": "Tue, 15 Dec 2026 08:37:32 +0800",
-     "summary": "本文来自微信公众号： 复旦金融评论 ，作者：鲁汇智 许云霄 ■作者：鲁汇智北京大学城市软实力研究院教授；许云霄北京大学经济学院教授、北京大学城市软实力研究院院长 ■‍公众号：复旦金融评论 非洲出海竞争的核心已不再是资本实力和成本优势，而是企业能否构建跨周期、跨区域、跨文化的本地化经营能力。 鲁汇智 北京大学城市软实力研究院教授 许云霄 北京大学经济学院教授 北京大学城市软实力研究院院长 从发展阶段看，中国企业出海非洲正在经历由“市场深耕”向“本土共生”的模式转变。前者主要依托产品、资本和产业优势，通过市场拓展和业务布局实现增长；后者则强调企业与当地产业体系、人才体系和社会生态深度融合，在创造商",
-     "source": "虎嗅",
-     "zh": "鲁汇智、许云霄：中企非洲出海：从“市场深耕”到“本土共生”的范式跃迁"
     },
     {
      "title": "斥资数千亿日元，消息称 SK 海力士拟在日本建设其首座晶圆厂",
@@ -1816,14 +1848,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 15 日消息，Omdia 英国当地时间昨日发布预测，认为 今年的全球半导体收入将达到 1.9 万亿美元 （IT之家注：现汇率约合 12.73 万亿元人民币） ，其中存储器集成电路 (IC) 将突破 1 万亿美元 （现汇率约合 6.7 万亿元人民币） 大关。 该机构指出，全球半导体市场规模在 2026Q3 达到 5,212 亿美元 （现汇率约合 3.49 万亿元人民币） ， 同比增幅约 137% 、环比增长近 19%，季对季增长率是 2022 年开始统计以来的第三高。 存储器 IC 在 2026Q3 连续第二个季度占据总营收的一半以上 ，远高于 1/4 的历史平均水平。其季度",
      "source": "IT之家",
      "zh": "Omdia 预测：2026 年全球半导体收入达 1.9 万亿美元，存储器集成电路破万亿美元大关"
-    },
-    {
-     "title": "下架谷爱凌，波司登的焦虑藏不住了",
-     "link": "https://www.huxiu.com/article/4913533.html?f=rss",
-     "pubDate": "Tue, 15 Dec 2026 08:30:33 +0800",
-     "summary": "本文来自微信公众号： 斑马消费 ，作者：陈碧婷 波司登下架谷爱凌，一个为了避免非议的动作，最终引发了一场新的争议。 寒冬正在降临，波司登不想错过每年最重要的销售旺季，才下此决策。背后更深层次的原因在于，面对业务压力，波司登太过谨小慎微，反而因小失大。 今年4-9月，波司登公司收入增长仅2.0%，其中主品牌波司登羽绒服业务，增速仅0.2%。全靠雪中飞和定制业务，才勉强维持了增长。 今年入冬较晚，羽绒服市场继续维持高端和大众的哑铃型增长趋势，以及投入大量资源的AREAL系列遭遇争议，都让波司登在这个冬天感受到寒意。 争议 北美洲的一只蝴蝶扇动翅膀，没想到吹动了远在中国的一件羽绒服。近期全球舆论圈广",
-     "source": "虎嗅",
-     "zh": "下架谷爱凌，波司登的焦虑藏不住了"
     },
     {
      "title": "Sources: as Trump pushed for Huang&apos;s return, DNI Clayton connected Nvidia&apos;s counsel to Vance&apos;s national security adviser, who said Huang was not a natsec threat (New York Times)",
@@ -1845,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
      "link": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
      "pubDate": "Tue, 15 Dec 2026 00:05:28 +0000",
-     "summary": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/index.html Comments URL: https://news.ycombinator.com/item?id=50899093 Points: 17 # Comments: 11",
+     "summary": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/index.html Comments URL: https://news.ycombinator.com/item?id=50899093 Points: 28 # Comments: 18",
      "source": "Hacker News",
      "zh": "Verification of the Alpöge–Anonymous–Claude Lean Proofs"
     },
@@ -1898,18 +1922,10 @@ window.INDUSTRY_DATA = {
      "zh": "Sources: Nscale explored a merger with data center partner Ionic to gain a backdoor public listing and tap Ionic&apos;s $561M cash, but the talks recently ended (Reuters)"
     },
     {
-     "title": "Oracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80% to $14.3B, both above est., and forecasts Q3 revenue above estimates (Jordan Novet/CNBC)",
-     "link": "https://www.techmeme.com/261214/p49#a261214p49",
-     "pubDate": "Mon, 14 Dec 2026 17:10:01 -0500",
-     "summary": "Jordan Novet / CNBC : Oracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80% to $14.3B, both above est., and forecasts Q3 revenue above estimates &nbsp; &mdash;&nbsp; Oracle reported better-than-expected quarterly results on Monday and issued strong guidance for the current period.&",
-     "source": "Techmeme",
-     "zh": "Oracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80% to $14.3B, both above est., and forecasts Q3 revenue above estimates (Jordan Novet/CNBC)"
-    },
-    {
      "title": "360-JEPA: Latent Prediction Is All You Need (2026)",
      "link": "https://deepcybo-physai.github.io/360-JEPA/",
      "pubDate": "Mon, 14 Dec 2026 22:02:43 +0000",
-     "summary": "Article URL: https://deepcybo-physai.github.io/360-JEPA/ Comments URL: https://news.ycombinator.com/item?id=50897868 Points: 27 # Comments: 3",
+     "summary": "Article URL: https://deepcybo-physai.github.io/360-JEPA/ Comments URL: https://news.ycombinator.com/item?id=50897868 Points: 28 # Comments: 3",
      "source": "Hacker News",
      "zh": "360-JEPA: Latent Prediction Is All You Need (2026)"
     },
@@ -1928,22 +1944,6 @@ window.INDUSTRY_DATA = {
      "summary": "\"The booster is meant to land with tiny residuals.\"",
      "source": "Ars Technica",
      "zh": "SpaceX's next Starship flight will shut main engines down 1 second earlier"
-    },
-    {
-     "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
-     "link": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-     "pubDate": "Mon, 14 Dec 2026 21:18:21 +0000",
-     "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
-     "source": "Ars Technica",
-     "zh": "Apple’s messy compliance with Russia sanctions hits developers who left country"
-    },
-    {
-     "title": "Unauthorized access to the information system of France's Ministry of Finance",
-     "link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-     "pubDate": "Mon, 14 Dec 2026 21:12:33 +0000",
-     "summary": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 113 # Comments: 20",
-     "source": "Hacker News",
-     "zh": "Unauthorized access to the information system of France's Ministry of Finance"
     }
    ]
   },
@@ -1968,6 +1968,14 @@ window.INDUSTRY_DATA = {
      "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Lexar : Meet Lexar Muse, the world’s thinnest portab",
      "source": "9to5Mac",
      "zh": "9to5Mac Daily: December 14, 2026 – iOS 28 and watchOS 28 rumors"
+    },
+    {
+     "title": "派早报：vivo 发布 vivo S70 系列新机等",
+     "link": "https://sspai.com/post/120722",
+     "pubDate": "Tue, 15 Dec 2026 08:20:30 +0800",
+     "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章不靠摆拍留住氛围，vivoS70旗舰版 ... 查看全文",
+     "source": "少数派",
+     "zh": "派早报：vivo 发布 vivo S70 系列新机等"
     },
     {
      "title": "What are considered good specs for a power bank?",
@@ -2184,14 +2192,6 @@ window.INDUSTRY_DATA = {
      "summary": "Amazon US has a massive sales campaign that covers most Sony headphones. We’ll skip over the wired headphones since barely any phones have a 3.5mm plug these days and we’ll head straight for the wireless options. The Sony WH-1000XM6 are some of the company’s most popular headphones – they have class",
      "source": "GSMArena",
      "zh": "Deals: Sony wireless headphones (over-ear and TWS) are on sale at Amazon US"
-    },
-    {
-     "title": "Gemini agent will soon get Google Messages access as Gemini Live goes agentic",
-     "link": "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/",
-     "pubDate": "Mon, 14 Dec 2026 17:01:00 +0000",
-     "summary": "Besides the Gemini agent , Google is announcing agentic capabilities for Gemini Live on Android and iOS today. more…",
-     "source": "9to5Google",
-     "zh": "Gemini agent will soon get Google Messages access as Gemini Live goes agentic"
     }
    ]
   },
@@ -2202,6 +2202,86 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "充电宝乘机要求拟再升级：小米、倍思、安克等抢跑，新国标版更贵，售价多超200元",
+     "link": "http://www.eeo.com.cn/2026/1215/1125672.shtml",
+     "pubDate": "Tue, 15 Dec 2026 09:26:27 +0800",
+     "summary": "蓝鲸新闻12月15日讯（记者 陆鹏鹏）去年为了坐飞机换了带3C标识的充电宝，明年还得再换一次吗？ 12月11日，中国民航局就旅客携带充电宝乘机的规定公开征求意见。根据征求意见稿，民航局拟要求旅客携带在境内购买的充电宝乘机，除具备3C认证外，还须符合强制性国家标准《...",
+     "source": "经济观察网",
+     "zh": "充电宝乘机要求拟再升级：小米、倍思、安克等抢跑，新国标版更贵，售价多超200元"
+    },
+    {
+     "title": "福安药业：融资净买入10.01万元，融资余额3.03亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612153955523147.html",
+     "pubDate": "Tue, 15 Dec 2026 09:23:52 +0800",
+     "summary": "交易所最新数据显示， 福安药业 于2026年12月14日获融资买入471.22万元，融资偿还461.21万元， 当日融资净买入10.01万元。 目前，该股融资余额3.03亿，占流通市值比例为9.24%。 该股当日融券卖出0股，融券偿还1700股， 融券净偿还1700股。 目前，该股融券余量3.08万股，融券余额10.44万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致",
+     "source": "东方财富股票",
+     "zh": "福安药业：融资净买入10.01万元，融资余额3.03亿元"
+    },
+    {
+     "title": "捷强装备：融资净偿还207.86万元，融资余额7080.36万元",
+     "link": "https://stock.eastmoney.com/news/1697,202612153955522870.html",
+     "pubDate": "Tue, 15 Dec 2026 09:23:50 +0800",
+     "summary": "交易所最新数据显示， 捷强装备 于2026年12月14日获融资买入164.59万元，融资偿还372.45万元， 当日融资净偿还207.86万元。 目前，该股融资余额7080.36万，占流通市值比例为3.34%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "捷强装备：融资净偿还207.86万元，融资余额7080.36万元"
+    },
+    {
+     "title": "川润股份：融资净买入925.32万元，融资余额3.13亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612153955522794.html",
+     "pubDate": "Tue, 15 Dec 2026 09:23:49 +0800",
+     "summary": "交易所最新数据显示， 川润股份 于2026年12月14日获融资买入4597.87万元，融资偿还3672.54万元， 当日融资净买入925.32万元。 目前，该股融资余额3.13亿，占流通市值比例为5.95%。 该股当日融券卖出0股，融券偿还100股， 融券净偿还100股。 目前，该股融券余量2.13万股，融券余额26.73万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引",
+     "source": "东方财富股票",
+     "zh": "川润股份：融资净买入925.32万元，融资余额3.13亿元"
+    },
+    {
+     "title": "蜂助手：融资净偿还58.1万元，融资余额4.95亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612153955522574.html",
+     "pubDate": "Tue, 15 Dec 2026 09:23:48 +0800",
+     "summary": "交易所最新数据显示，蜂助手于2026年12月14日获融资买入1303.39万元，融资偿还1361.49万元， 当日融资净偿还58.1万元。 目前，该股融资余额4.95亿，占流通市值比例为8.16%。 该股当日无融券交易。目前，该股融券余量4400股，融券余额11.30万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作",
+     "source": "东方财富股票",
+     "zh": "蜂助手：融资净偿还58.1万元，融资余额4.95亿元"
+    },
+    {
+     "title": "蓝盾光电：融资净偿还821.09万元，融资余额3.99亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612153955522689.html",
+     "pubDate": "Tue, 15 Dec 2026 09:23:47 +0800",
+     "summary": "交易所最新数据显示，蓝盾光电于2026年12月14日获融资买入1417.13万元，融资偿还2238.23万元， 当日融资净偿还821.09万元。 目前，该股融资余额3.99亿，占流通市值比例为10.40%。 该股当日融券卖出0股，融券偿还1400股， 融券净偿还1400股。 目前，该股融券余量6500股，融券余额16.48万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担",
+     "source": "东方财富股票",
+     "zh": "蓝盾光电：融资净偿还821.09万元，融资余额3.99亿元"
+    },
+    {
+     "title": "浙江恒威：融资净买入60.28万元，融资余额9947.03万元",
+     "link": "https://stock.eastmoney.com/news/1697,202612153955522445.html",
+     "pubDate": "Tue, 15 Dec 2026 09:23:47 +0800",
+     "summary": "交易所最新数据显示， 浙江恒威 于2026年12月14日获融资买入1376.33万元，融资偿还1316.05万元， 当日融资净买入60.28万元。 目前，该股融资余额9947.03万，占流通市值比例为4.14%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保",
+     "source": "东方财富股票",
+     "zh": "浙江恒威：融资净买入60.28万元，融资余额9947.03万元"
+    },
+    {
+     "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+     "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+     "pubDate": "Tue, 15 Dec 2026 01:15:00 GMT",
+     "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+     "source": "MarketWatch",
+     "zh": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?"
+    },
+    {
+     "title": "数据资产入表将满3年：超130家A股公司参与 操作细则仍待下沉",
+     "link": "https://finance.eastmoney.com/news/1352,202612153955468350.html",
+     "pubDate": "Tue, 15 Dec 2026 09:11:56 +0800",
+     "summary": "数据资产入表，施行即将满三年。 2024年1月1日，财政部《企业数据资源相关会计处理暂行规定》施行，数据资源首次作为资产进入企业财务报表。当年一季报，25家上市公司率先披露数据资源入表。 政策仍在加码。仅2026年下半年：7月1日，国家数据局印发《数据产权登记工作指引（试行）》（下称《指引》），提出统一登记对象、登记类型、登记流程、审查标准、登记效力、登记系统的“六统一”；9月11日，国家数据产权登记服务系统上线试运行；9月21日，首批56份数据产权登记凭证陆续发放，覆盖医疗健康、 交通运输 、信息技术等10余个行业。 数据显示，今年前三季度， 超130家A股上市公司参与数据资产入表工作 ，入",
+     "source": "东方财富资讯",
+     "zh": "数据资产入表将满3年：超130家A股公司参与 操作细则仍待下沉"
+    },
+    {
+     "title": "巴菲特遗嘱公布：伯克希尔总部员工每人10万美元，助理300万美元，最爱的美女主播也有份",
+     "link": "https://wallstreetcn.com/articles/3788101",
+     "pubDate": "Tue, 15 Dec 2026 09:09:43 +0800",
+     "summary": "巴菲特去世后，其遗嘱正式对外公开，受益人名单横跨家人、多年共事的员工与媒体界旧友。 华尔街日报12月14日报道，根据提交至内布拉斯加州道格拉斯县法院的遗嘱， 遗孀Astrid Buffett获得奥马哈故居、个人物品及1亿美元 ，三名子女Susie、Howie和Peter各得 2000万美元 。在伯克希尔体系内， 助理Debbie Bosanek获赠300万美元 ，前首席财务官 Marc Hamburg获200万美元 ，金融资产总监 Mark Millard获100万美元 ；奥马哈总部数十名员工、亲友及一位邻居也各获不低于 10万美元 的遗赠。 遗嘱中出现的媒体人名字引发外界关注。CNBC《Sq",
+     "source": "华尔街见闻",
+     "zh": "巴菲特遗嘱公布：伯克希尔总部员工每人10万美元，助理300万美元，最爱的美女主播也有份"
+    },
+    {
      "title": "Oracle projects FY2027 revenue of $90B+ and raises non-GAAP EPS outlook to $8.10+ as it expects ~(-$5B) free cash flow in 2H FY2027",
      "link": "https://seekingalpha.com/news/4682395-oracle-projects-fy2027-revenue-of-90b-and-raises-non-gaap-eps-outlook-to-8_10-plus-as-it?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 14 Dec 2026 20:05:21 -0500",
@@ -2210,52 +2290,12 @@ window.INDUSTRY_DATA = {
      "zh": "Oracle projects FY2027 revenue of $90B+ and raises non-GAAP EPS outlook to $8.10+ as it expects ~(-$5B) free cash flow in 2H FY2027"
     },
     {
-     "title": "蒙泰高新：融资净偿还12.8万元，融资余额6022.82万元",
-     "link": "https://stock.eastmoney.com/news/1697,202612153955387645.html",
-     "pubDate": "Tue, 15 Dec 2026 09:00:24 +0800",
-     "summary": "交易所最新数据显示，蒙泰高新于2026年12月14日获融资买入184.36万元，融资偿还197.15万元， 当日融资净偿还12.8万元。 目前，该股融资余额6022.82万，占流通市值比例为4.68%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "蒙泰高新：融资净偿还12.8万元，融资余额6022.82万元"
-    },
-    {
-     "title": "西子洁能：融资净偿还641.9万元，融资余额2.48亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612153955387412.html",
-     "pubDate": "Tue, 15 Dec 2026 09:00:23 +0800",
-     "summary": "交易所最新数据显示，西子洁能于2026年12月14日获融资买入1513.23万元，融资偿还2155.13万元， 当日融资净偿还641.9万元。 目前，该股融资余额2.48亿，占流通市值比例为1.98%。 该股当日融券卖出1500股，融券偿还2600股， 融券净偿还1100股。 目前，该股融券余量19万股，融券余额285.76万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承",
-     "source": "东方财富股票",
-     "zh": "西子洁能：融资净偿还641.9万元，融资余额2.48亿元"
-    },
-    {
-     "title": "天顺风能：融资净买入268.93万元，融资余额3.34亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612153955387158.html",
-     "pubDate": "Tue, 15 Dec 2026 09:00:22 +0800",
-     "summary": "交易所最新数据显示，天顺风能于2026年12月14日获融资买入2044.18万元，融资偿还1775.25万元， 当日融资净买入268.93万元。 目前，该股融资余额3.34亿，占流通市值比例为3.18%。 该股当日融券卖出4.58万股，融券偿还7.44万股， 融券净偿还2.86万股。 目前，该股融券余量29.46万股，融券余额173.22万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容",
-     "source": "东方财富股票",
-     "zh": "天顺风能：融资净买入268.93万元，融资余额3.34亿元"
-    },
-    {
-     "title": "科瑞技术：融资净买入239.82万元，融资余额2.91亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612153955387055.html",
-     "pubDate": "Tue, 15 Dec 2026 09:00:22 +0800",
-     "summary": "交易所最新数据显示，科瑞技术于2026年12月14日获融资买入1522.74万元，融资偿还1282.92万元， 当日融资净买入239.82万元。 目前，该股融资余额2.91亿，占流通市值比例为2.81%。 该股当日融券卖出1.05万股，融券偿还500股， 融券净卖出1万股。 目前，该股融券余量2.18万股，融券余额53.76万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承",
-     "source": "东方财富股票",
-     "zh": "科瑞技术：融资净买入239.82万元，融资余额2.91亿元"
-    },
-    {
-     "title": "北化股份：融资净买入1715.81万元，融资余额6.11亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612153955386297.html",
-     "pubDate": "Tue, 15 Dec 2026 09:00:08 +0800",
-     "summary": "交易所最新数据显示， 北化股份 于2026年12月14日获融资买入8952.99万元，融资偿还7237.17万元， 当日融资净买入1715.81万元。 目前，该股融资余额6.11亿，占流通市值比例为5.56%。 该股当日融券卖出6500股，融券偿还1700股， 融券净卖出4800股。 目前，该股融券余量11.7万股，融券余额234万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分",
-     "source": "东方财富股票",
-     "zh": "北化股份：融资净买入1715.81万元，融资余额6.11亿元"
-    },
-    {
-     "title": "百洋制药：融资净买入867.14万元，融资余额4.96亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612153955385689.html",
-     "pubDate": "Tue, 15 Dec 2026 09:00:08 +0800",
-     "summary": "交易所最新数据显示， 百洋制药 于2026年12月14日获融资买入1804.10万元，融资偿还936.95万元， 当日融资净买入867.14万元。 目前，该股融资余额4.96亿，占流通市值比例为3.71%。 该股当日融券卖出1800股，融券偿还1.89万股， 融券净偿还1.71万股。 目前，该股融券余量7.74万股，融券余额196.75万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部",
-     "source": "东方财富股票",
-     "zh": "百洋制药：融资净买入867.14万元，融资余额4.96亿元"
+     "title": "Putin’s appearance at G20 overshadows Trump’s Miami summit",
+     "link": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1",
+     "pubDate": "Tue, 15 Dec 2026 01:03:07 GMT",
+     "summary": "Russian president’s hardline comments condemned by European leaders",
+     "source": "Financial Times",
+     "zh": "Putin’s appearance at G20 overshadows Trump’s Miami summit"
     },
     {
      "title": "长大后不孝顺的孩子，小时候都有这4个特征，希望你家孩子一个都没有",
@@ -2272,6 +2312,14 @@ window.INDUSTRY_DATA = {
      "summary": "The final tally of his estate reads much like his investment decisions.",
      "source": "MarketWatch",
      "zh": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part"
+    },
+    {
+     "title": "盘后上涨！甲骨文季度财报表现强劲 宣布2030财年前不再新增融资",
+     "link": "https://stock.eastmoney.com/news/11228,202612153955428488.html",
+     "pubDate": "Tue, 15 Dec 2026 08:57:52 +0800",
+     "summary": "美东时间周一盘后，美国科技大厂 甲骨文 公布了一份超出市场预期的强劲季度业绩报告，同时给出当期强劲业绩指引， 盘后股价走高1.42% 。 以下为公司2027财年第二财季（截至2026年11月30日）截至表现对比LSEG一致预期： 调整后每股收益：2.04 美元，预期1.89美元 营收：221亿美元，预期 213.2亿美元 公告显示，2027财年第二季度 营收同比增长 38% ，上年同期为 160.6 亿美元。净利润从上年同期的 61.4 亿美元（合每股 2.10 美元）降至 49.6 亿美元（合每股 1.58 美元）。 值得注意的是，本季度调整后每股收益受益于一笔税前收益： 甲骨文 将芯片企业",
+     "source": "东方财富资讯",
+     "zh": "盘后上涨！甲骨文季度财报表现强劲 宣布2030财年前不再新增融资"
     },
     {
      "title": "OpenAI凌晨炸场推出Skydive：AI以26倍人类手速接管电脑！键鼠时代要终结了？",
@@ -2362,44 +2410,12 @@ window.INDUSTRY_DATA = {
      "zh": "电价远高于世界，拖累数据中心建设！摩根大通警告：“依赖进口能源”已成欧洲最大“战略脆弱”"
     },
     {
-     "title": "美股回调是良机？大摩：美联储鹰派已见顶 半导体、AI基建明年企稳！",
-     "link": "https://stock.eastmoney.com/news/11722,202612153955333348.html",
-     "pubDate": "Tue, 15 Dec 2026 08:19:28 +0800",
-     "summary": "摩根士丹利 首席美国股票策略师迈克尔·威尔逊（Michael Wilson）表示，12月的FOMC会议印证了美联储鹰派立场已经见顶，他建议投资者借金融条件见顶、市场二次测试支撑的机会布局。 威尔逊在研报中写道： “我们认为 12 月 FOMC 会议印证了此前判断，从利率走向来看，美联储鹰派立场已到顶点。” 他同时提到，上周四市场回调幅度超出预期，但本质是对三周前恐慌低点的典型技术性二次测试，“属于已经消化的旧信号”。 他还指出，债券市场已经提前反映预期变化：尽管美联储加息 25 个基点、点阵图偏鹰，但会议之后两年期美债收益率反而下行。威尔逊强调，美联储主席沃什也承认金融环境已经收紧，通胀预期指",
-     "source": "东方财富资讯",
-     "zh": "美股回调是良机？大摩：美联储鹰派已见顶 半导体、AI基建明年企稳！"
-    },
-    {
-     "title": "股价暴跌至2010年水平，下一个坠落的运动大牌会是安德玛吗？",
-     "link": "https://wallstreetcn.com/articles/3788095",
-     "pubDate": "Tue, 15 Dec 2026 08:12:35 +0800",
-     "summary": "曾被视为Nike主要挑战者的运动服饰巨头安德玛（Under Armour） 正陷入品牌危机 ，股价跌至2010年6月以来最低水平，市场对这家公司能否重获消费者青睐的信心持续削弱。 最新数据揭示出更深层的困境 。据彭博Second Measure交易数据，截至12月6日当周，安德玛的交易支出同比下降约10%，交易客户数更是骤降近12%。虽然平均交易额上升约5.7%，但无法抵消客户流量的流失——更少的消费者正在光顾这个品牌。 受此影响，安德玛股价周一盘中 最多下跌11% ，创下近15年来的新低。这一跌势与公司11月初下调全年毛利率展望、季度收益指引低于华尔街预期的警告相呼应，市场对其盈利能力的担忧",
-     "source": "华尔街见闻",
-     "zh": "股价暴跌至2010年水平，下一个坠落的运动大牌会是安德玛吗？"
-    },
-    {
-     "title": "GPT-6.3靠写代码“拍片” 冯骥直呼“惨绝人寰” 专业视频模型的护城河还剩多少？",
-     "link": "https://hk.eastmoney.com/news/11362,202612153955312128.html",
-     "pubDate": "Tue, 15 Dec 2026 08:10:31 +0800",
-     "summary": "一句话给家乡做宣传片，花24小时“重建”圆明园，看着笔尾晃动就猜出纸上写了什么……这两天，OpenAI新模型 GPT-6.3 Astra 的实测视频在社交平台刷屏。 网友们用“眩晕瘫坐”形容自己的感受。《黑神话：悟空》制作人、游戏科学创始人冯骥也直言，看完这波“许愿”实测，脑子里第一个蹦出来的词是“ 惨绝人寰 ”。 “哪怕只是看它自己干活时的那些过程输出，也是一种降维打击。”冯骥写道。 当地时间12月11日，OpenAI发布GPT-6.3 Astra。据OpenAI介绍，这是Astra系列首个能直接感知声音和动态画面的旗舰通用大模型，连发布视频也由它制作。 12月13日凌晨，OpenAI的Co",
-     "source": "东方财富资讯",
-     "zh": "GPT-6.3靠写代码“拍片” 冯骥直呼“惨绝人寰” 专业视频模型的护城河还剩多少？"
-    },
-    {
      "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
      "link": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
      "pubDate": "Tue, 15 Dec 2026 00:07:00 GMT",
      "summary": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
      "source": "MarketWatch",
      "zh": "Why Oracle’s earnings beat could bring good news for the AI trade"
-    },
-    {
-     "title": "UK fintech hiring growth slows in 2026",
-     "link": "https://www.finextra.com/newsarticle/48896/uk-fintech-hiring-growth-slows-in-2026?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Tue, 15 Dec 2026 00:01:00 GMT",
-     "summary": "UK fintech vacancies are forecast to rise by just six per cent in 2026, a slowdown from growth of 28% in 2025, according to a report from Morgan McKinley and Vacancysoft Fintech.",
-     "source": "Finextra",
-     "zh": "UK fintech hiring growth slows in 2026"
     },
     {
      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
@@ -2424,22 +2440,6 @@ window.INDUSTRY_DATA = {
      "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
      "source": "MarketWatch",
      "zh": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?"
-    },
-    {
-     "title": "Sportsman's Warehouse jumps after Great American Outdoors agrees to buy",
-     "link": "https://seekingalpha.com/news/4682391-sportsmans-warehouse-jumps-after-great-american-outdoors-agrees-to-buy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 18:44:59 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Sportsman's Warehouse jumps after Great American Outdoors agrees to buy"
-    },
-    {
-     "title": "CNBC&apos;s The China Connection newsletter: Trump and Xi haven&apos;t solved the rare earths problem",
-     "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
-     "pubDate": "Mon, 14 Dec 2026 23:41:35 GMT",
-     "summary": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
-     "source": "CNBC",
-     "zh": "CNBC&apos;s The China Connection newsletter: Trump and Xi haven&apos;t solved the rare earths problem"
     }
    ]
   },

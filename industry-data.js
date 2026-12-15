@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/16 00:32:24",
+ "generated_at": "2026/12/16 00:52:24",
  "recent_days": 7,
  "industries": [
   {
@@ -322,12 +322,12 @@ window.INDUSTRY_DATA = {
      "zh": "The 24-Month Vehicle: Rethinking Automotive Development"
     },
     {
-     "title": "EU Chips Act 2.0. Targets Demand and Supply Chain Gaps",
+     "title": "EU Chips Act 2.0 Targets Demand and Supply Chain Gaps",
      "link": "https://www.eetimes.com/eu-chips-act-2-0-targets-demand-and-supply-chain-gaps/",
      "pubDate": "Tue, 15 Dec 2026 13:24:38 +0000",
-     "summary": "As AI shakes up global chip demand, Brussels seeks to address six key industrial gaps while aligning new funding with the 2028 to 2034 EU budget. The post EU Chips Act 2.0. Targets Demand and Supply Chain Gaps appeared first on EE Times .",
+     "summary": "As AI shakes up global chip demand, Brussels seeks to address six key industrial gaps while aligning new funding with the 2028 to 2034 EU budget. The post EU Chips Act 2.0 Targets Demand and Supply Chain Gaps appeared first on EE Times .",
      "source": "EE Times",
-     "zh": "EU Chips Act 2.0. Targets Demand and Supply Chain Gaps"
+     "zh": "EU Chips Act 2.0 Targets Demand and Supply Chain Gaps"
     },
     {
      "title": "Bourns resistors work up to 1,000 V with TCR options down to ±10 ppm/°C",
@@ -336,14 +336,6 @@ window.INDUSTRY_DATA = {
      "summary": "Bourns has released CRT-HV Series high voltage thin film chip resistors for applications requiring high-voltage handling and precise resistance stability in compact surface mount packages. The series provides maximum working […] The post Bourns resistors work up to 1,000 V with TCR options down to ±",
      "source": "Electronics Weekly",
      "zh": "Bourns resistors work up to 1,000 V with TCR options down to ±10 ppm/°C"
-    },
-    {
-     "title": "Finwave announces global distribution agreement with Mouser",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/finwave-151226.shtml",
-     "pubDate": "Tue, 15 Dec 2026 10:07:05 GMT",
-     "summary": "Finwave Semiconductor Inc of Waltham, MA, USA has announced a global distribution agreement with Mouser Electronics...",
-     "source": "Semiconductor Today",
-     "zh": "Finwave announces global distribution agreement with Mouser"
     },
     {
      "title": "Vietnam and US reach trade consensus as tariff rates remain undisclosed",
@@ -482,20 +474,20 @@ window.INDUSTRY_DATA = {
      "zh": "Ceva’s Wireless Lead Gains New Relevance in the AI Device Era"
     },
     {
-     "title": "Smartphone shipments to fall by 13.9% to 1072.4 million units in 2026, as ASP rises by a record 27.5% to $596",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/omdia-141226.shtml",
-     "pubDate": "Mon, 14 Dec 2026 09:11:44 GMT",
-     "summary": "Global smartphone shipments will decline 8.4% year-over-year (YoY) to 982.5 million units in 2027, falling below 1 billion units for the first time since surpassing that threshold in 2013, forecasts Omdia. The global average selling price (ASP) of smartphones is projected to rise 6.7% to an all-time",
-     "source": "Semiconductor Today",
-     "zh": "Smartphone shipments to fall by 13.9% to 1072.4 million units in 2026, as ASP rises by a record 27.5% to $596"
+     "title": "Architecting AI Factories: What The Next AI Stack Makes Possible",
+     "link": "https://semiengineering.com/architecting-ai-factories-what-the-next-ai-stack-makes-possible/",
+     "pubDate": "Mon, 14 Dec 2026 08:01:43 +0000",
+     "summary": "As racks march toward one megawatt, token per dollar, performance per watt, and total cost of ownership depend on how well the whole system works together. The post Architecting AI Factories: What The Next AI Stack Makes Possible appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Architecting AI Factories: What The Next AI Stack Makes Possible"
     },
     {
-     "title": "Enphase demos IQ SST technology converting 34.5kVAC to 800VDC for AI data centers",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/emphase-141226.shtml",
-     "pubDate": "Mon, 14 Dec 2026 08:56:16 GMT",
-     "summary": "Enphase Energy Inc of Fremont, CA, USA (which supplies microinverter-based solar and battery systems) has demonstrated its IQ Solid-State Transformer (IQ SST), converting 34.5kVAC to 800VDC for next-generation AI data centers, with 342 power modules operating as a single system under distributed con",
-     "source": "Semiconductor Today",
-     "zh": "Enphase demos IQ SST technology converting 34.5kVAC to 800VDC for AI data centers"
+     "title": "New Approaches Open The Door To Mass-Market Chiplets",
+     "link": "https://semiengineering.com/new-approaches-open-the-door-to-mass-market-chiplets/",
+     "pubDate": "Mon, 14 Dec 2026 08:01:03 +0000",
+     "summary": "Standardized interfaces, packaging advances, and better visibility into multi-die systems are making reusable chiplets more commercially viable. The post New Approaches Open The Door To Mass-Market Chiplets appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "New Approaches Open The Door To Mass-Market Chiplets"
     }
    ]
   },
@@ -601,6 +593,14 @@ window.INDUSTRY_DATA = {
    "accent": "#fb7185",
    "total": 5,
    "items": [
+    {
+     "title": "'Wake Up And Smell The Bloody Coffee:' This UK Car Reviewer Was Blown Away By The Li Auto L9",
+     "link": "https://insideevs.com/news/818804/chris-harris-li-auto-livis/",
+     "pubDate": "Tue, 15 Dec 2026 16:44:09 +0000",
+     "summary": "The L9, a large extended-range electric SUV, managed to impress former Top Gear host Chris Harris.",
+     "source": "InsideEVs",
+     "zh": "'Wake Up And Smell The Bloody Coffee:' This UK Car Reviewer Was Blown Away By The Li Auto L9"
+    },
     {
      "title": "Does your teenager want an e-moto? Get them this cool (and safer) e-bike instead",
      "link": "https://electrek.co/2026/12/15/does-your-teenager-want-an-e-moto-get-them-this-cool-and-safer-e-bike-instead/",
@@ -754,14 +754,6 @@ window.INDUSTRY_DATA = {
      "zh": "Vay is bringing its remotely driven cars to robotaxi country"
     },
     {
-     "title": "This Tiny Two-Seater EV Promises Up To 35 Miles Of Range A Day From The Sun",
-     "link": "https://insideevs.com/news/818769/inti-solar-lsv-ev/",
-     "pubDate": "Mon, 14 Dec 2026 14:23:56 +0000",
-     "summary": "The Inti Neighborhood Solar Car is on sale right now for just under $20,000.",
-     "source": "InsideEVs",
-     "zh": "This Tiny Two-Seater EV Promises Up To 35 Miles Of Range A Day From The Sun"
-    },
-    {
      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
      "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
      "pubDate": "Sun, 13 Dec 2026 17:05:00 +0000",
@@ -801,6 +793,22 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "European Parliament Backs Weaker Car CO2 Rules, Making Consumers Wait Longer For More Affordable Electric Cars",
+     "link": "https://cleantechnica.com/2026/12/15/european-parliament-backs-weaker-car-co2-rules-making-consumers-wait-longer-for-more-affordable-electric-cars/",
+     "pubDate": "Tue, 15 Dec 2026 16:43:59 +0000",
+     "summary": "T&E warns that the deal would also let combustion vehicles count as zero-emission The European Parliament today adopted its position on revised CO2 standards for new cars and vans, backing a compromise that weakens the rules. T&E warns that the deal would delay the arrival of more affordable electri",
+     "source": "CleanTechnica",
+     "zh": "European Parliament Backs Weaker Car CO2 Rules, Making Consumers Wait Longer For More Affordable Electric Cars"
+    },
+    {
+     "title": "China’s Massive Oil Stock Build May Not Be Sustainable",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Massive-Oil-Stock-Build-May-Not-Be-Sustainable.html",
+     "pubDate": "Tue, 15 Dec 2026 10:30:00 -0600",
+     "summary": "China likely stashed as much as 2.24 million barrels per day (bpd) of crude oil in storage in November, the highest volume sent to storage in 11 months, but the massive stock build could prove unsustainable in the coming months. China’s refinery throughput averaged 14.35 million bpd last month, down",
+     "source": "OilPrice",
+     "zh": "China’s Massive Oil Stock Build May Not Be Sustainable"
+    },
     {
      "title": "Lessons From The New “Blue Zones:” Seeing Is Believing",
      "link": "https://cleantechnica.com/2026/12/15/blue-zones-healthy-living-nature-ai-community-crafts/",
@@ -904,14 +912,6 @@ window.INDUSTRY_DATA = {
      "summary": "The highest court in the European Union found in favor of a group of Irish renewable generators who took a case against the Irish energy regulator, the CRU, over the regulator’s interpretation of Ireland’s curtailment compensation outside the market. Despite the win, it is only a preliminary ruling,",
      "source": "pv magazine",
      "zh": "Irish renewable generators should be compensated for curtailment, finds EU court"
-    },
-    {
-     "title": "China Builds Oil Stocks Again as Refining Rates Slide",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/China-Builds-Oil-Stocks-Again-as-Refining-Rates-Slide.html",
-     "pubDate": "Tue, 15 Dec 2026 06:30:00 -0600",
-     "summary": "China is back to building its oil stocks, likely sending more than 2 million barrels per day (bpd) of crude to commercial and strategic storage in November, as its crude oil imports surged to pre-war levels while refinery rates slumped by 3%. China’s refinery throughput averaged 14.35 million bpd la",
-     "source": "OilPrice",
-     "zh": "China Builds Oil Stocks Again as Refining Rates Slide"
     },
     {
      "title": "Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%",
@@ -1032,14 +1032,6 @@ window.INDUSTRY_DATA = {
      "summary": "A new T&E study finds that announced global production capacity for synthetic sustainable aviation fuels projects (also called e-SAF or e-kerosene) has grown by almost 30% since June 2025, with 20 new large scale projects in less than two years. The global e-SAF pipeline now counts 78 large-scale pr",
      "source": "CleanTechnica",
      "zh": "The EU Can Meet Its First Aviation Targets on Sustainable Synthetic Fuels, New Global Analysis Suggests"
-    },
-    {
-     "title": "7 Solar Facts Every New Policymaker Needs to Know",
-     "link": "https://cleantechnica.com/2026/12/14/7-solar-facts-every-new-policymaker-needs-to-know/",
-     "pubDate": "Tue, 15 Dec 2026 02:14:04 +0000",
-     "summary": "The 2026 midterm elections brought a wave of new state and federal lawmakers who campaigned specifically on addressing the rising cost of electricity. The candidates who championed solar and storage now have an opportunity to use America’s fastest, most affordable, most popular energy source to do p",
-     "source": "CleanTechnica",
-     "zh": "7 Solar Facts Every New Policymaker Needs to Know"
     }
    ]
   },
@@ -1049,6 +1041,30 @@ window.INDUSTRY_DATA = {
    "accent": "#ec4899",
    "total": 7,
    "items": [
+    {
+     "title": "STAT+: FDA grants broad approval to Grail’s cancer detection blood test",
+     "link": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
+     "pubDate": "Tue, 15 Dec 2026 16:45:31 +0000",
+     "summary": "The FDA for the first time has approved a test meant to screen for multiple types of cancer, green-lighting the Galleri test developed by Grail.",
+     "source": "STAT News",
+     "zh": "STAT+: FDA grants broad approval to Grail’s cancer detection blood test"
+    },
+    {
+     "title": "FDA approves Grail's multi-cancer test",
+     "link": "https://endpoints.news/fda-approves-grails-multi-cancer-test/",
+     "pubDate": "Tue, 15 Dec 2026 16:43:49 +0000",
+     "summary": "Grail’s multi-cancer detection test earned FDA approval on Tuesday, paving the way for Medicare coverage and broader adoption. This is the first time the FDA has approved a test that can screen for multiple types ...",
+     "source": "Endpoints News",
+     "zh": "FDA approves Grail's multi-cancer test"
+    },
+    {
+     "title": "Absci shares surge, then fall off a cliff, after early look at baldness results",
+     "link": "https://endpoints.news/absci-shares-surge-then-fall-off-a-cliff-after-early-look-at-baldness-results/",
+     "pubDate": "Tue, 15 Dec 2026 16:31:24 +0000",
+     "summary": "Absci’s Tuesday trial readout advertised two of the buzziest topics in biotech: pattern baldness and AI. But when the dust settled a few hours after the data release, its shares {$ABSI} were in tatters, turning ...",
+     "source": "Endpoints News",
+     "zh": "Absci shares surge, then fall off a cliff, after early look at baldness results"
+    },
     {
      "title": "STAT+: Medicare’s obesity drug pilot cost almost $900 million in five months, attracts 1.1 million seniors",
      "link": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/?utm_campaign=rss",
@@ -1114,14 +1130,6 @@ window.INDUSTRY_DATA = {
      "zh": "Congress bans disability discrimination in organ transplants"
     },
     {
-     "title": "J&J debuts CALR drug; Immunome slips; Oruka's $500M offering",
-     "link": "https://endpoints.news/j-immunome-slips-orukas-500m-offering/",
-     "pubDate": "Tue, 15 Dec 2026 15:20:23 +0000",
-     "summary": "J&J’s early results for T cell engager that targets mutant CALR and CD3: The company presented data at ASH from a Phase 1 trial that recruited patients with essential thrombocythemia ...",
-     "source": "Endpoints News",
-     "zh": "J&J debuts CALR drug; Immunome slips; Oruka's $500M offering"
-    },
-    {
      "title": "STAT+: Major health package is in Senate’s hands",
      "link": "https://www.statnews.com/2026/12/15/major-healthcare-policy-package-passes-house-dc-diagnosis/?utm_campaign=rss",
      "pubDate": "Tue, 15 Dec 2026 15:04:02 +0000",
@@ -1146,28 +1154,12 @@ window.INDUSTRY_DATA = {
      "zh": "STAT+: The top earning health tech CEOs"
     },
     {
-     "title": "STAT+: Pharmalittle: We’re reading about AstraZeneca buying Rhythm, a Bristol Myers setback, and more",
-     "link": "https://www.statnews.com/pharmalot/2026/12/15/astrazeneca-buying-rhythm-bristol-myers-blood-thinner-milvexian-setback/?utm_campaign=rss",
-     "pubDate": "Tue, 15 Dec 2026 14:20:21 +0000",
-     "summary": "AstraZeneca agreed to acquire Rhythm Pharmaceuticals, which makes a medicine for rare forms of obesity, for $10.1 billion",
-     "source": "STAT News",
-     "zh": "STAT+: Pharmalittle: We’re reading about AstraZeneca buying Rhythm, a Bristol Myers setback, and more"
-    },
-    {
-     "title": "Arul Health raises $2M to build a personal AI assistant for chronic care",
-     "link": "https://endpoints.news/arul-health-raises-2m-to-build-a-personal-ai-assistant-for-chronic-care/",
-     "pubDate": "Tue, 15 Dec 2026 14:00:35 +0000",
-     "summary": "Personal AI agents have emerged as a way to help people carry out everyday tasks. One startup that wants to build one for people with chronic illnesses has raised $2.1 million, Endpoints News learned exclusively. ...",
-     "source": "Endpoints News",
-     "zh": "Arul Health raises $2M to build a personal AI assistant for chronic care"
-    },
-    {
-     "title": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing",
+     "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
      "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
      "pubDate": "Mon, 14 Dec 2026 15:05:00 -0500",
      "summary": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie&rsquo;s blockbuster biologic Skyrizi, lifting Oruka&rsquo;s market value past $7 billion.",
      "source": "BioPharma Dive",
-     "zh": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing"
+     "zh": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing"
     },
     {
      "title": "Gut Microbiome Changes Linked to Brain Aging and Neurodegeneration in Preclinical Study",
@@ -1498,6 +1490,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Aurascape Raises $55 Million in Series B Funding",
+     "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+     "pubDate": "Tue, 15 Dec 2026 16:32:56 +0000",
+     "summary": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "Aurascape Raises $55 Million in Series B Funding"
+    },
+    {
      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
      "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
      "pubDate": "Tue, 15 Dec 2026 11:18:25 -0500",
@@ -1584,14 +1584,6 @@ window.INDUSTRY_DATA = {
      "summary": "From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek .",
      "source": "SecurityWeek",
      "zh": "Webinar Today: Testing and Verifying AI Agents"
-    },
-    {
-     "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-     "link": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
-     "pubDate": "Tue, 15 Dec 2026 11:37:57 +0000",
-     "summary": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .",
-     "source": "SecurityWeek",
-     "zh": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days"
     },
     {
      "title": "Woolworths reports $180 million sales loss after cyberattacks",
@@ -1714,6 +1706,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+     "link": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
+     "pubDate": "Tue, 15 Dec 2026 16:42:22 +0000",
+     "summary": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
+     "source": "WIRED",
+     "zh": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s"
+    },
+    {
+     "title": "GPT-6.3 Astra users praise it for conversation, coding, 3D, music, and its persistent mode, but some report increased sycophancy and broader misalignment issues (Zvi Mowshowitz/Don&apos;t Worry About the Vase)",
+     "link": "https://www.techmeme.com/261215/p31#a261215p31",
+     "pubDate": "Tue, 15 Dec 2026 11:40:00 -0500",
+     "summary": "Zvi Mowshowitz / Don't Worry About the Vase : GPT-6.3 Astra users praise it for conversation, coding, 3D, music, and its persistent mode, but some report increased sycophancy and broader misalignment issues &nbsp; &mdash;&nbsp; To the extent that OpenAI was ever gone, OpenAI is back.&nbsp; &mdash;&n",
+     "source": "Techmeme",
+     "zh": "GPT-6.3 Astra users praise it for conversation, coding, 3D, music, and its persistent mode, but some report increased sycophancy and broader misalignment issues (Zvi Mowshowitz/Don&apos;t Worry About the Vase)"
+    },
+    {
+     "title": "Amazon is stealing your voice",
+     "link": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+     "pubDate": "Tue, 15 Dec 2026 16:28:08 +0000",
+     "summary": "Article URL: https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/ Comments URL: https://news.ycombinator.com/item?id=50906896 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Amazon is stealing your voice"
+    },
+    {
      "title": "“一格电”时代",
      "link": "https://www.huxiu.com/article/4913819.html?f=rss",
      "pubDate": "Wed, 16 Dec 2026 00:10:00 +0800",
@@ -1738,6 +1754,14 @@ window.INDUSTRY_DATA = {
      "zh": "Apple expands the App Store’s business model by letting devs offer group subscriptions"
     },
     {
+     "title": "韩国全民 AI 服务启用第一天故障频发",
+     "link": "https://www.solidot.org/story?sid=86175",
+     "pubDate": "Wed, 16 Dec 2026 00:06:54 +0800",
+     "summary": "韩国政府携手民企推出的全民人工智能（AI）服务“大家的 AI”启用首日便出现故障。“大家的 AI”由政府携手电信运营商 SK 电讯、韩国电信（KT）以及 IT 巨头 Kakao 联合推出，15 日上午 10 时正式上线。三家公司提供该服务的平台当天均一度出现故障，故障类型包括答案生成有误、信息搜索功能失灵、访问不畅、卡顿等。“大家的 AI”为免费服务，用户可通过手机应用、电话、短信、电视等多种方式使用该服务。",
+     "source": "Solidot",
+     "zh": "韩国全民 AI 服务启用第一天故障频发"
+    },
+    {
      "title": "SentiLink, which helps 14 of the 15 largest US banks flag identity theft and other fraud, hit a $1B valuation in a $70M secondary sale, up from $430M in 2021 (Jeff Kauflin/Forbes)",
      "link": "https://www.techmeme.com/261215/p30#a261215p30",
      "pubDate": "Tue, 15 Dec 2026 11:05:02 -0500",
@@ -1749,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "Researcher releases iOS zero-day after no response from Apple",
      "link": "https://github.com/lostfnm/hotd0g",
      "pubDate": "Tue, 15 Dec 2026 16:03:32 +0000",
-     "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 88 # Comments: 11",
+     "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 196 # Comments: 42",
      "source": "Hacker News",
      "zh": "Researcher releases iOS zero-day after no response from Apple"
     },
@@ -1781,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
      "link": "https://twitter.com/ProtonVPN/status/2132843995231666445",
      "pubDate": "Tue, 15 Dec 2026 15:46:38 +0000",
-     "summary": "Article URL: https://twitter.com/ProtonVPN/status/2132843995231666445 Comments URL: https://news.ycombinator.com/item?id=50906352 Points: 10 # Comments: 2",
+     "summary": "Article URL: https://twitter.com/ProtonVPN/status/2132843995231666445 Comments URL: https://news.ycombinator.com/item?id=50906352 Points: 28 # Comments: 7",
      "source": "Hacker News",
      "zh": "Spanish court has ordered Proton to comply with LaLiga's request and block sites"
     },
@@ -1853,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Perplexity: The Browser in the Agent API",
      "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
      "pubDate": "Tue, 15 Dec 2026 15:13:59 +0000",
-     "summary": "Article URL: https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api Comments URL: https://news.ycombinator.com/item?id=50905922 Points: 30 # Comments: 12",
+     "summary": "Article URL: https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api Comments URL: https://news.ycombinator.com/item?id=50905922 Points: 39 # Comments: 15",
      "source": "Hacker News",
      "zh": "Perplexity: The Browser in the Agent API"
     },
@@ -1893,7 +1917,7 @@ window.INDUSTRY_DATA = {
      "title": "This Weight Does Not Spark Joy",
      "link": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
      "pubDate": "Tue, 15 Dec 2026 14:54:02 +0000",
-     "summary": "Article URL: https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/ Comments URL: https://news.ycombinator.com/item?id=50905672 Points: 22 # Comments: 1",
+     "summary": "Article URL: https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/ Comments URL: https://news.ycombinator.com/item?id=50905672 Points: 28 # Comments: 2",
      "source": "Hacker News",
      "zh": "This Weight Does Not Spark Joy"
     },
@@ -1920,38 +1944,6 @@ window.INDUSTRY_DATA = {
      "summary": "Samantha Subin / CNBC : Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to expand its ~60-person staff and upgrade testing environments &nbsp; &mdash;&nbsp; Irregular, the startup linked to rogue agent breaches from OpenAI, Anthropic and Meta, sees a ma",
      "source": "Techmeme",
      "zh": "Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to expand its ~60-person staff and upgrade testing environments (Samantha Subin/CNBC)"
-    },
-    {
-     "title": "Auckland-founded Halter, which makes AI cow collars for remote herding, raised a $255M Series F co-led by Iconiq, DST, and Blackbird at a $5.3B valuation (Rebecca Torrence/Bloomberg)",
-     "link": "https://www.techmeme.com/261215/p26#a261215p26",
-     "pubDate": "Tue, 15 Dec 2026 09:15:01 -0500",
-     "summary": "Rebecca Torrence / Bloomberg : Auckland-founded Halter, which makes AI cow collars for remote herding, raised a $255M Series F co-led by Iconiq, DST, and Blackbird at a $5.3B valuation &nbsp; &mdash;&nbsp; Iconiq, DST Global and Thiel's VC fund are part of the $255 million funding round.&nbsp; &mdas",
-     "source": "Techmeme",
-     "zh": "Auckland-founded Halter, which makes AI cow collars for remote herding, raised a $255M Series F co-led by Iconiq, DST, and Blackbird at a $5.3B valuation (Rebecca Torrence/Bloomberg)"
-    },
-    {
-     "title": "DeepSeek Trains Models on Huawei Chips, Steps Up AI Agent",
-     "link": "https://www.tmtpost.com/8241990.html",
-     "pubDate": "Tue, 15 Dec 2026 22:00:22 +0800",
-     "summary": "DeepSeek confirmed for the first time that it had trained its model using Huawei chips.",
-     "source": "钛媒体",
-     "zh": "DeepSeek Trains Models on Huawei Chips, Steps Up AI Agent"
-    },
-    {
-     "title": "从制造到调用，187页报告，拆解中美算力布局",
-     "link": "https://www.tmtpost.com/8239519.html",
-     "pubDate": "Tue, 15 Dec 2026 21:51:56 +0800",
-     "summary": "73倍、11倍和8倍。",
-     "source": "钛媒体",
-     "zh": "从制造到调用，187页报告，拆解中美算力布局"
-    },
-    {
-     "title": "Global crime groups are targeting AI chips and crypto hardware via US cargo theft, often in transit; in November 2025, $3.8M of Supermicro servers disappeared (Bloomberg)",
-     "link": "https://www.techmeme.com/261215/p25#a261215p25",
-     "pubDate": "Tue, 15 Dec 2026 08:50:00 -0500",
-     "summary": "Bloomberg : Global crime groups are targeting AI chips and crypto hardware via US cargo theft, often in transit; in November 2025, $3.8M of Supermicro servers disappeared &nbsp; &mdash;&nbsp; Thieves are impersonating truckers and using sham brokers to fill black-market orders for overseas buyers.",
-     "source": "Techmeme",
-     "zh": "Global crime groups are targeting AI chips and crypto hardware via US cargo theft, often in transit; in November 2025, $3.8M of Supermicro servers disappeared (Bloomberg)"
     }
    ]
   },
@@ -1962,12 +1954,44 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "OpenAI updates Dotmail so ChatGPT Dots can email other people for you",
+     "link": "https://9to5mac.com/2026/12/15/chatgpt-dots-send-emails-on-your-behalf/",
+     "pubDate": "Tue, 15 Dec 2026 16:46:53 +0000",
+     "summary": "Last week, OpenAI made it possible to CC your ChatGPT Dot on an email. This week, your Dot can send the first email and CC you. more…",
+     "source": "9to5Mac",
+     "zh": "OpenAI updates Dotmail so ChatGPT Dots can email other people for you"
+    },
+    {
+     "title": "Ultimate Ears Boom 4 drops to $94.99, saving you $55 on Amazon",
+     "link": "https://www.androidauthority.com/ultimate-ears-boom-4-deal-3746822/",
+     "pubDate": "Tue, 15 Dec 2026 16:35:58 +0000",
+     "summary": "The rugged Ultimate Ears Boom 4 speaker is 37% off on Amazon, its lowest price in months.",
+     "source": "Android Authority",
+     "zh": "Ultimate Ears Boom 4 drops to $94.99, saving you $55 on Amazon"
+    },
+    {
+     "title": "Lenovo’s Legion Go 2 refresh looks a lot like the original, but with Intel inside",
+     "link": "https://www.androidauthority.com/lenovo-legion-go-2-intel-arc-g3-extreme-leak-3746787/",
+     "pubDate": "Tue, 15 Dec 2026 16:34:54 +0000",
+     "summary": "Pricing is still unknown.",
+     "source": "Android Authority",
+     "zh": "Lenovo’s Legion Go 2 refresh looks a lot like the original, but with Intel inside"
+    },
+    {
      "title": "Deals: M5 MacBook Air $400 off, AirPods Pro 3 $100 off, official Watch bands, chargers, more",
      "link": "https://9to5mac.com/2026/12/15/deals-m5-macbook-air-airpods-pro-3-official-watch-bands/",
      "pubDate": "Tue, 15 Dec 2026 16:29:38 +0000",
      "summary": "The clocking is ticking now if you want to land $400 off , and the holiday deals on MacBook Neo starting from $629 . We also have a sizable collection of rare deals on official Apple Watch bands , Apple’s 40W Dynamic Power iPhone Duo fast charger at $29 , and some exclusive discounts for 9to5 reader",
      "source": "9to5Mac",
      "zh": "Deals: M5 MacBook Air $400 off, AirPods Pro 3 $100 off, official Watch bands, chargers, more"
+    },
+    {
+     "title": "Philips Hue’s highly requested backup feature is coming in early 2027",
+     "link": "https://www.androidauthority.com/philips-hue-bridge-backup-functionality-launch-window-3746802/",
+     "pubDate": "Tue, 15 Dec 2026 16:28:40 +0000",
+     "summary": "You'll be able to start backing up your setups soon.",
+     "source": "Android Authority",
+     "zh": "Philips Hue’s highly requested backup feature is coming in early 2027"
     },
     {
      "title": "Soundcore P31i noise canceling earbuds are 45% off on Amazon",
@@ -2058,14 +2082,6 @@ window.INDUSTRY_DATA = {
      "zh": "Nothing’s flagship Phone 3 is back at its lowest price on Amazon"
     },
     {
-     "title": "Motorola’s new Razr Flex 2027 teaser shows the wide-body foldable in motion",
-     "link": "https://www.androidauthority.com/razr-flex-teaser-video-3746794/",
-     "pubDate": "Tue, 15 Dec 2026 15:34:26 +0000",
-     "summary": "How much will Motorola end up showing us ahead of January 6?",
-     "source": "Android Authority",
-     "zh": "Motorola’s new Razr Flex 2027 teaser shows the wide-body foldable in motion"
-    },
-    {
      "title": "Batman Arkham Shadow’s developer is back and better than ever, and Lumines Arise for Meta Quest is just the start",
      "link": "https://9to5google.com/2026/12/15/lumines-arise-has-absolutely-entranced-me-on-quest-and-its-just-the-beginning-for-camouflaj/",
      "pubDate": "Tue, 15 Dec 2026 15:34:16 +0000",
@@ -2082,14 +2098,6 @@ window.INDUSTRY_DATA = {
      "zh": "Here’s a potential way to make sense of the iPhone 20 Pro rumors"
     },
     {
-     "title": "TCL’s S60K Dolby Atmos soundbar is half price on Amazon",
-     "link": "https://www.androidauthority.com/tcl-s60k-deal-3746778/",
-     "pubDate": "Tue, 15 Dec 2026 15:18:34 +0000",
-     "summary": "Save $150 on the TCL S60K, a 3.1-channel Dolby Atmos soundbar with a wireless subwoofer.",
-     "source": "Android Authority",
-     "zh": "TCL’s S60K Dolby Atmos soundbar is half price on Amazon"
-    },
-    {
      "title": "Three Garmin watches are now under $200 for a limited time (and several more are just $250)",
      "link": "https://9to5google.com/2026/12/15/three-garmin-watches-are-now-under-200-for-a-limited-time-and-several-more-are-just-250/",
      "pubDate": "Tue, 15 Dec 2026 15:12:40 +0000",
@@ -2104,14 +2112,6 @@ window.INDUSTRY_DATA = {
      "summary": "iOS 27.3 is officially here , with big upgrades for Siri AI including many new actions for Apple apps. Here are 30+ new actions Apple says are now supported. more…",
      "source": "9to5Mac",
      "zh": "iOS 27.3 gives Siri AI these 30+ new app actions, as revealed by Apple"
-    },
-    {
-     "title": "Switch 2 storage running low? Samsung’s 512GB P9 Express is 40% off",
-     "link": "https://www.androidauthority.com/samsung-p9-express-512gb-deal-3746776/",
-     "pubDate": "Tue, 15 Dec 2026 15:08:21 +0000",
-     "summary": "Samsung's 512GB microSD Express card is $60 off on Amazon, an easy way to expand your Switch 2.",
-     "source": "Android Authority",
-     "zh": "Switch 2 storage running low? Samsung’s 512GB P9 Express is 40% off"
     },
     {
      "title": "Our favorite reader photos of 2026",
@@ -2136,14 +2136,6 @@ window.INDUSTRY_DATA = {
      "summary": "We got our first look at the Infinix Note 70 Pro last week through a set of leaked live images. Now, the same source has shared the key specifications of the upcoming phone. According to the leak, the Infinix Note 70 Pro will be powered by the yet-to-be-announced Snapdragon 7s Gen 5 chipset. It is a",
      "source": "GSMArena",
      "zh": "Infinix Note 70 Pro key specifications leak"
-    },
-    {
-     "title": "iCloud+ now includes Apple TV and Apple Arcade free in more countries",
-     "link": "https://9to5mac.com/2026/12/15/icloud-now-includes-apple-tv-and-apple-arcade-free-in-more-countries/",
-     "pubDate": "Tue, 15 Dec 2026 14:34:01 +0000",
-     "summary": "Earlier this fall, Apple upgraded iCloud+ in over 100 countries with free access to Apple TV and Apple Arcade. The US, UK, and many other countries are still excluded, but today Apple has brought these expanded iCloud+ perks to seven additional markets. more…",
-     "source": "9to5Mac",
-     "zh": "iCloud+ now includes Apple TV and Apple Arcade free in more countries"
     },
     {
      "title": "What do the icons and buttons in your Gmail toolbar actually mean?",
@@ -2210,12 +2202,124 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "iShares Morningstar Growth ETF declares $0.1876 dividend",
-     "link": "https://seekingalpha.com/news/4682767-ishares-morningstar-growth-etf-declares-0_1876-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 11:25:11 -0500",
+     "title": "iShares MSCI Europe Financials ETF declares semi-annual distribution of $0.6167",
+     "link": "https://seekingalpha.com/news/4682787-ishares-msci-europe-financials-etf-declares-semi-annual-distribution-of-06167?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 11:46:14 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "iShares Morningstar Growth ETF declares $0.1876 dividend"
+     "zh": "iShares MSCI Europe Financials ETF declares semi-annual distribution of $0.6167"
+    },
+    {
+     "title": "Coinbase launches stock perpetual futures in the US",
+     "link": "https://seekingalpha.com/news/4682777-coinbase-launches-stock-perpetual-futures-in-the-us?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 11:45:33 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Coinbase launches stock perpetual futures in the US"
+    },
+    {
+     "title": "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter",
+     "link": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
+     "pubDate": "Tue, 15 Dec 2026 16:45:06 GMT",
+     "summary": "The Los Angeles Lakers responded to Charter's threat of shutting down the team's regional sports network with a letter accusing the company of possible \"theft.\"",
+     "source": "CNBC",
+     "zh": "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter"
+    },
+    {
+     "title": "iShares Breakthrough Environmental Solutions ETF declares semi-annual distribution of $0.0713",
+     "link": "https://seekingalpha.com/news/4682786-ishares-breakthrough-environmental-solutions-etf-declares-semi-annual-distribution-of-00713?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 11:45:02 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares Breakthrough Environmental Solutions ETF declares semi-annual distribution of $0.0713"
+    },
+    {
+     "title": "HubSpot refounding is a 'necessary reset' under new management, Jefferies says",
+     "link": "https://seekingalpha.com/news/4682779-hubspot-refounding-is-a-necessary-reset-under-new-management-jefferies-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 11:43:49 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "HubSpot refounding is a 'necessary reset' under new management, Jefferies says"
+    },
+    {
+     "title": "iShares ESG Aware MSCI EM ETF declares semi-annual distribution of $1.0072",
+     "link": "https://seekingalpha.com/news/4682785-ishares-esg-aware-msci-em-etf-declares-semi-annual-distribution-of-10072?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 11:43:46 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares ESG Aware MSCI EM ETF declares semi-annual distribution of $1.0072"
+    },
+    {
+     "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+     "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
+     "pubDate": "Tue, 15 Dec 2026 16:43:00 GMT",
+     "summary": "The drug company expects lower-than-expected sales next year. Its stock is sliding.",
+     "source": "MarketWatch",
+     "zh": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why."
+    },
+    {
+     "title": "iShares ESG Aware MSCI EAFE ETF declares semi-annual distribution of $0.5433",
+     "link": "https://seekingalpha.com/news/4682784-ishares-esg-aware-msci-eafe-etf-declares-semi-annual-distribution-of-05433?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 11:42:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares ESG Aware MSCI EAFE ETF declares semi-annual distribution of $0.5433"
+    },
+    {
+     "title": "欧洲主要股指集体收跌 德国DAX30指数跌1.12%",
+     "link": "https://finance.eastmoney.com/news/1438,202612163956162924.html",
+     "pubDate": "Wed, 16 Dec 2026 00:41:35 +0800",
+     "summary": "欧洲主要股指集体收跌，德国DAX30指数跌1.12%，英国富时100指数跌1.43%，法国CAC40指数跌1.12%，欧洲斯托克50指数跌1.14%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "欧洲主要股指集体收跌 德国DAX30指数跌1.12%"
+    },
+    {
+     "title": "德国总理默茨：决定已经作出，无法逆转",
+     "link": "https://finance.eastmoney.com/news/1351,202612163956162821.html",
+     "pubDate": "Wed, 16 Dec 2026 00:34:12 +0800",
+     "summary": "德国总理默茨：决定已经作出，无法逆转。如果我们试图推翻这一决定，无论政治支持问题如何，都将耗费数年时间。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "德国总理默茨：决定已经作出，无法逆转"
+    },
+    {
+     "title": "德国总理默茨：25年前，德国当时决定放弃核能的和平利用",
+     "link": "https://finance.eastmoney.com/news/1351,202612163956162610.html",
+     "pubDate": "Wed, 16 Dec 2026 00:33:38 +0800",
+     "summary": "德国总理默茨：25年前，德国当时决定放弃核能的和平利用。大约10至15年前，福岛核事故后，这一进程加速。2023年，我们关闭了德国最后三座仍在运行的核电站。但这是无法挽回的。决定已经作出。我们曾经拥有的多达37座核电站都已拆除并完成去污，其中一些已被夷平。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "德国总理默茨：25年前，德国当时决定放弃核能的和平利用"
+    },
+    {
+     "title": "美国至12月15日6周国债竞拍-得标利率配置百分比62.48%，前值75.9%",
+     "link": "https://finance.eastmoney.com/news/1351,202612163956161962.html",
+     "pubDate": "Wed, 16 Dec 2026 00:33:31 +0800",
+     "summary": "美国至12月15日6周国债竞拍-得标利率配置百分比62.48%，前值75.9%。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国至12月15日6周国债竞拍-得标利率配置百分比62.48%，前值75.9%"
+    },
+    {
+     "title": "无人机袭击伊拉克巴士拉石油港附近油轮",
+     "link": "https://finance.eastmoney.com/news/1351,202612163956162170.html",
+     "pubDate": "Wed, 16 Dec 2026 00:33:30 +0800",
+     "summary": "据路透社报道，三名安全及 港口 消息人士透露，一艘油轮周二在伊拉克巴士拉石油港附近装载燃料时遭 无人机 袭击。 港口 官员表示，油轮受轻微损坏，所有船员均安全。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "无人机袭击伊拉克巴士拉石油港附近油轮"
+    },
+    {
+     "title": "美国至12月15日6周国债竞拍-投标倍数2.88，前值2.78",
+     "link": "https://finance.eastmoney.com/news/1351,202612163956161838.html",
+     "pubDate": "Wed, 16 Dec 2026 00:33:30 +0800",
+     "summary": "美国至12月15日6周国债竞拍-投标倍数2.88，前值2.78。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国至12月15日6周国债竞拍-投标倍数2.88，前值2.78"
+    },
+    {
+     "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+     "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+     "pubDate": "Tue, 15 Dec 2026 16:31:00 GMT",
+     "summary": "“My career was in finance, so I am savvier than many about money.”",
+     "source": "MarketWatch",
+     "zh": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?"
     },
     {
      "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
@@ -2224,46 +2328,6 @@ window.INDUSTRY_DATA = {
      "summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
      "source": "MarketWatch",
      "zh": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group."
-    },
-    {
-     "title": "iShares Morningstar U.S. Equity ETF declares $0.3975 dividend",
-     "link": "https://seekingalpha.com/news/4682765-ishares-morningstar-u-s-equity-etf-declares-0_3975-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 11:24:01 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares Morningstar U.S. Equity ETF declares $0.3975 dividend"
-    },
-    {
-     "title": "MoonLake gains September 2027 PDUFA date for sonelokimab BLA",
-     "link": "https://seekingalpha.com/news/4682746-moonlake-gains-september-2027-pdufa-date-sonelokimab-bla?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 11:22:48 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "MoonLake gains September 2027 PDUFA date for sonelokimab BLA"
-    },
-    {
-     "title": "iShares S&P Small-Cap 600 Growth ETF declares $0.6174 dividend",
-     "link": "https://seekingalpha.com/news/4682764-ishares-s-and-p-small-cap-600-growth-etf-declares-0_6174-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 11:22:43 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares S&P Small-Cap 600 Growth ETF declares $0.6174 dividend"
-    },
-    {
-     "title": "Banco Santander expects 2026 underlying profit over €15B, exceeding targets",
-     "link": "https://seekingalpha.com/news/4682734-banco-santander-expects-2026-underlying-profit-over-15b-exceeding-targets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 11:22:21 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Banco Santander expects 2026 underlying profit over €15B, exceeding targets"
-    },
-    {
-     "title": "iShares S&P Small-Cap 600 Value ETF declares $0.7775 dividend",
-     "link": "https://seekingalpha.com/news/4682763-ishares-s-and-p-small-cap-600-value-etf-declares-0_7775-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 11:20:24 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares S&P Small-Cap 600 Value ETF declares $0.7775 dividend"
     },
     {
      "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
@@ -2346,22 +2410,6 @@ window.INDUSTRY_DATA = {
      "zh": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts"
     },
     {
-     "title": "美股三大指数涨跌不一 存储芯片股多数上涨 Anthropic刷新上市以来新高",
-     "link": "https://finance.eastmoney.com/news/1345,202612153956107351.html",
-     "pubDate": "Tue, 15 Dec 2026 23:24:57 +0800",
-     "summary": "美东时间周二，美股三大指数高开低走，截至发稿，道琼斯指数跌1.01%，标普500指数跌0.54%， 纳斯达克 综合 指数跌0.10%；其中，道指跌破去年年底收盘位，年内表现转跌。 大型科技股走势分化，截至发稿， 甲骨文 涨8.06%， Anthropic 涨4.29%、盘中刷新上市以来新高， 特斯拉 涨1.44%，Meta涨1.42%， 微软 跌0.20%， 亚马逊 涨0.29%， 谷歌-A 跌0.46%。消息面上， 甲骨文 此前公布2027财年第二财季业绩，营收同比增长38%至221亿美元，调整后每股收益2.04美元，均超过市场预期； 特斯拉 的辅助驾驶系统获欧盟批准。 存储芯片 股多数上涨",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数涨跌不一 存储芯片股多数上涨 Anthropic刷新上市以来新高"
-    },
-    {
-     "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
-     "link": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
-     "pubDate": "Tue, 15 Dec 2026 15:23:00 GMT",
-     "summary": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
-     "source": "MarketWatch",
-     "zh": "Why Oracle’s earnings beat could bring good news for the AI trade"
-    },
-    {
      "title": "布局罕见肥胖症，阿斯利康签署最终协议，拟以最高112亿美元收购Rhythm",
      "link": "https://wallstreetcn.com/articles/3788174",
      "pubDate": "Tue, 15 Dec 2026 23:22:35 +0800",
@@ -2378,14 +2426,6 @@ window.INDUSTRY_DATA = {
      "zh": "亚马逊争夺下一批中国卖家：试水托管式履约，加码供应链与AI"
     },
     {
-     "title": "Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom",
-     "link": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
-     "pubDate": "Tue, 15 Dec 2026 15:22:00 GMT",
-     "summary": "The chip giant gave Amazon 364 days to pay for deliveries of its graphics processing units, according to a published report.",
-     "source": "MarketWatch",
-     "zh": "Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom"
-    },
-    {
      "title": "Go.AI partners Microsoft to bring private AI infrastructure to financial institutions",
      "link": "https://www.finextra.com/newsarticle/48900/goai-partners-microsoft-to-bring-private-ai-infrastructure-to-financial-institutions?utm_medium=rssfinextra&utm_source=finextrafeed",
      "pubDate": "Tue, 15 Dec 2026 15:06:00 GMT",
@@ -2400,54 +2440,6 @@ window.INDUSTRY_DATA = {
      "summary": "人工智能正在重塑企业软件行业的竞争格局，其影响也开始向私人信贷市场传导。随着AI工具加速渗透，部分传统软件公司的客户支出和现金流承压，相关贷款违约风险随之上升，养老基金、保险公司和大学捐赠基金等机构投资者面临的潜在损失也在扩大。 12月15日，据《华尔街日报》报道， MSCI独家数据显示，私人软件贷款的减记规模已升至近年来最高水平。截至今年第二季度，14%的相关贷款被减记20%以上，另有9%的贷款价值缩水超过一半。 若MSCI样本具有代表性，这意味着在规模达2万亿美元的私人信贷市场中，相关账面损失可能超过200亿美元。 贷款减记正在拖累私人信贷整体回报。MSCI追踪私人信贷基金表现的指数第二季",
      "source": "华尔街见闻",
      "zh": "AI挤压软件订阅收入，私募信贷也受伤：14%的软件私募贷款被减记至少两成"
-    },
-    {
-     "title": "OpenAI&apos;s Altman, Brockman try to shape DC&apos;s AI regulation push",
-     "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-     "pubDate": "Tue, 15 Dec 2026 14:43:24 GMT",
-     "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
-     "source": "CNBC",
-     "zh": "OpenAI&apos;s Altman, Brockman try to shape DC&apos;s AI regulation push"
-    },
-    {
-     "title": "Lloyds and Ordnance Survey test AI to match property addresses",
-     "link": "https://www.finextra.com/newsarticle/48899/lloyds-and-ordnance-survey-test-ai-to-match-property-addresses?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Tue, 15 Dec 2026 14:27:00 GMT",
-     "summary": "Lloyds Banking Group has teamed up with UK mapping agency Ordnance Survey to develop an AI-powered property address matching system designed to smooth mortgage applications and customer onboarding.",
-     "source": "Finextra",
-     "zh": "Lloyds and Ordnance Survey test AI to match property addresses"
-    },
-    {
-     "title": "上海市委书记张国清继续调研“五个中心”建设",
-     "link": "https://finance.eastmoney.com/news/1345,202612153956100748.html",
-     "pubDate": "Tue, 15 Dec 2026 22:24:46 +0800",
-     "summary": "上海市委书记张国清今天（12月15日）继续调研“五个中心”建设。他强调，要牢记习近平总书记殷殷嘱托，把加快建设“五个中心”作为主攻方向，充分发挥全面从严治党的根本保障作用，扎实抓好各项战略举措和重大任务的落地落实，进一步强化全球资源配置功能、科技创新策源功能、高端产业引领功能、开放枢纽门户功能，推动“五个中心”建设不断提升能级、取得更大进展。 加强“五个中心”建设协同联动，扎实做好科技金融、绿色金融、普惠金融、 养老金 融、数字金融“五篇大文章”，更好服务实体经济和科技创新 上午，张国清围绕推进国际金融中心建设，先后前往重要金融基础设施、金融业发展集聚区调研，在 银行 间市场清算所股份有限公司",
-     "source": "东方财富资讯",
-     "zh": "上海市委书记张国清继续调研“五个中心”建设"
-    },
-    {
-     "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-     "link": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
-     "pubDate": "Tue, 15 Dec 2026 14:11:38 GMT",
-     "summary": "Principal Financial Group on Tuesday said its core systems have been restored after a roughly 12-day outage. Here's what to know.",
-     "source": "CNBC",
-     "zh": "Principal 401(k) customers can transact again after nearly two weeks of disruptions"
-    },
-    {
-     "title": "Circle applies for Brazilian license",
-     "link": "https://www.finextra.com/newsarticle/48898/circle-applies-for-brazilian-license?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Tue, 15 Dec 2026 14:03:00 GMT",
-     "summary": "USDC issuer Circle Internet Group is targeting the lucrative Brazilian market, applying for a virtual asset service provider (Vasp) license in the country and opening a São Paulo office.",
-     "source": "Finextra",
-     "zh": "Circle applies for Brazilian license"
-    },
-    {
-     "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-     "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-     "pubDate": "Tue, 15 Dec 2026 13:46:00 GMT",
-     "summary": "General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.",
-     "source": "CNBC",
-     "zh": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation"
     }
    ]
   },

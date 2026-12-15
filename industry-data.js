@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/16 01:08:01",
+ "generated_at": "2026/12/16 01:12:24",
  "recent_days": 7,
  "industries": [
   {
@@ -34,6 +34,14 @@ window.INDUSTRY_DATA = {
      "zh": "Nvidia reportedly pauses AI chip shipments to China"
     },
     {
+     "title": "Beyond None: Using Sentinel Values in Python the Right Way",
+     "link": "https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way",
+     "pubDate": "Tue, 15 Dec 2026 15:00:00 +0000",
+     "summary": "three distinct sentinel patterns to cope with empty values' ambiguity, through easy-to-follow examples.",
+     "source": "KDnuggets",
+     "zh": "Beyond None: Using Sentinel Values in Python the Right Way"
+    },
+    {
      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
      "pubDate": "Tue, 15 Dec 2026 14:00:00 +0000",
@@ -56,6 +64,14 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | 毕伟豪 编辑｜漠影 一段提示词直出，话不多说，先看效果： 丝滑的打斗、复杂的运镜、大幅度的角色动作、科幻电影质感的画面 ，说实话，这已经跟我收藏的那些精品漫剧不相上下了。 今天，LibTV全球联合首发了两款国产视频生成模型Kling 4.5 Preview以及PixVerse V7，上面的视频就是 我用Kling 4.5 Preview在LibTV里一段提示词直出的 。 如前面视频所示，Kling 4.5 Preview 在动画创作方面展现出了非常大的突破 ，大动态、高难度运镜，以及细腻的角色表演都能胜任。 可灵还 新增了“样片模式” ，帮助创作者降低前期试错成本，并支持最高",
      "source": "智东西",
      "zh": "超燃45秒末世大片直出！LibTV全球联合首发Kling 4.5 Preview、PixVerse V7"
+    },
+    {
+     "title": "Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment",
+     "link": "https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment",
+     "pubDate": "Tue, 15 Dec 2026 13:00:00 +0000",
+     "summary": "I launched three independent AI agents to solve a miniature version of Bitcoin's cryptographic problem and explored what their results mean for the future of Bitcoin.",
+     "source": "KDnuggets",
+     "zh": "Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment"
     },
     {
      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
@@ -232,22 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "如果人类消失了，AI还会等待下一条指令吗？",
      "source": "机器之心",
      "zh": "当5个AI在没有人类的互联网中醒来..."
-    },
-    {
-     "title": "单请求输出 1300 Token/s，清程极智首发华为昇腾 950 + DeepSeek 超高速推理方案",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080768&idx=1&sn=14f7d9ba9ce2e2abde68f0630247962a",
-     "pubDate": "Tue, 15 Dec 2026 11:34:00 +0800",
-     "summary": "现已开放下载，即刻体验",
-     "source": "机器之心",
-     "zh": "单请求输出 1300 Token/s，清程极智首发华为昇腾 950 + DeepSeek 超高速推理方案"
-    },
-    {
-     "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-     "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-     "pubDate": "Tue, 15 Dec 2026 00:46:47 +0000",
-     "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-     "source": "TechCrunch AI",
-     "zh": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out"
     }
    ]
   },
@@ -1338,6 +1338,14 @@ window.INDUSTRY_DATA = {
      "zh": "Rocket Lab Wins $591M Viasat Order for 160 Flatellites"
     },
     {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "pubDate": "Mon, 14 Dec 2026 22:58:33 +0000",
+     "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week"
+    },
+    {
      "title": "NASA Invites Media to Boeing’s Starliner Launch",
      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
      "pubDate": "Mon, 14 Dec 2026 21:57:22 +0000",
@@ -1394,6 +1402,14 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
     },
     {
+     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+     "link": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+     "pubDate": "Sun, 13 Dec 2026 13:23:52 +0000",
+     "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC"
+    },
+    {
      "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
      "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
      "pubDate": "Sun, 13 Dec 2026 12:59:40 +0000",
@@ -1408,6 +1424,14 @@ window.INDUSTRY_DATA = {
      "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "What comes next for the Space Development Agency"
+    },
+    {
+     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
+     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
+     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
+     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
     },
     {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
@@ -1434,6 +1458,14 @@ window.INDUSTRY_DATA = {
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
     },
     {
+     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
+     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
+    },
+    {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
      "link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
      "pubDate": "Thu, 10 Dec 2026 15:36:06 +0000",
@@ -1456,30 +1488,6 @@ window.INDUSTRY_DATA = {
      "summary": "The NROL-53 mission saw a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base occurred at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches classified payload for the National Reconnaissance Office"
-    },
-    {
-     "title": "Finding the gaps in space situational awareness",
-     "link": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
-     "pubDate": "Wed, 09 Dec 2026 18:01:26 +0000",
-     "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the gaps in space situational awareness appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "Finding the gaps in space situational awareness"
-    },
-    {
-     "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
-     "link": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
-     "pubDate": "Wed, 09 Dec 2026 14:03:21 +0000",
-     "summary": "The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station.",
-     "source": "Spaceflight Now",
-     "zh": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station"
-    },
-    {
-     "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
-     "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
-     "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
-     "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […] The post AnySignal Launches AstroModem S1, the First SDN-Compatible Rad",
-     "source": "SpaceNews",
-     "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
     }
    ]
   },
@@ -1706,6 +1714,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "At the G20, Trump says the US \"rejects any attempt to construct a globalist regime to restrict or overregulate SI\" and he will discuss guardrails with Xi (Reuters)",
+     "link": "https://www.techmeme.com/261215/p32#a261215p32",
+     "pubDate": "Tue, 15 Dec 2026 12:05:02 -0500",
+     "summary": "Reuters : At the G20, Trump says the US &ldquo;rejects any attempt to construct a globalist regime to restrict or overregulate SI&rdquo; and he will discuss guardrails with Xi &nbsp; &mdash;&nbsp; US President Donald Trump said on Tuesday the United States would discuss potential AI safeguards with ",
+     "source": "Techmeme",
+     "zh": "At the G20, Trump says the US \"rejects any attempt to construct a globalist regime to restrict or overregulate SI\" and he will discuss guardrails with Xi (Reuters)"
+    },
+    {
+     "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+     "link": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+     "pubDate": "Tue, 15 Dec 2026 17:03:32 +0000",
+     "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
+     "source": "Ars Technica",
+     "zh": "Neanderthals used ocher to work reindeer hides during the last Ice Age"
+    },
+    {
      "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
      "link": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
      "pubDate": "Tue, 15 Dec 2026 16:42:22 +0000",
@@ -1725,7 +1749,7 @@ window.INDUSTRY_DATA = {
      "title": "Amazon is stealing your voice",
      "link": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
      "pubDate": "Tue, 15 Dec 2026 16:28:08 +0000",
-     "summary": "Article URL: https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/ Comments URL: https://news.ycombinator.com/item?id=50906896 Points: 24 # Comments: 5",
+     "summary": "Article URL: https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/ Comments URL: https://news.ycombinator.com/item?id=50906896 Points: 54 # Comments: 18",
      "source": "Hacker News",
      "zh": "Amazon is stealing your voice"
     },
@@ -1773,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Researcher releases iOS zero-day after no response from Apple",
      "link": "https://github.com/lostfnm/hotd0g",
      "pubDate": "Tue, 15 Dec 2026 16:03:32 +0000",
-     "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 286 # Comments: 82",
+     "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 370 # Comments: 116",
      "source": "Hacker News",
      "zh": "Researcher releases iOS zero-day after no response from Apple"
     },
@@ -1805,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
      "link": "https://twitter.com/ProtonVPN/status/2132843995231666445",
      "pubDate": "Tue, 15 Dec 2026 15:46:38 +0000",
-     "summary": "Article URL: https://twitter.com/ProtonVPN/status/2132843995231666445 Comments URL: https://news.ycombinator.com/item?id=50906352 Points: 34 # Comments: 15",
+     "summary": "Article URL: https://twitter.com/ProtonVPN/status/2132843995231666445 Comments URL: https://news.ycombinator.com/item?id=50906352 Points: 43 # Comments: 22",
      "source": "Hacker News",
      "zh": "Spanish court has ordered Proton to comply with LaLiga's request and block sites"
     },
@@ -1829,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
      "link": "https://arxiv.org/abs/2612.19018",
      "pubDate": "Tue, 15 Dec 2026 15:44:26 +0000",
-     "summary": "Article URL: https://arxiv.org/abs/2612.19018 Comments URL: https://news.ycombinator.com/item?id=50906326 Points: 7 # Comments: 0",
+     "summary": "Article URL: https://arxiv.org/abs/2612.19018 Comments URL: https://news.ycombinator.com/item?id=50906326 Points: 9 # Comments: 0",
      "source": "Hacker News",
      "zh": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering"
     },
@@ -1869,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "ZRuby: A Ruby Implementation in Zig",
      "link": "https://github.com/tenderlove/zruby",
      "pubDate": "Tue, 15 Dec 2026 15:31:05 +0000",
-     "summary": "Article URL: https://github.com/tenderlove/zruby Comments URL: https://news.ycombinator.com/item?id=50906148 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://github.com/tenderlove/zruby Comments URL: https://news.ycombinator.com/item?id=50906148 Points: 15 # Comments: 0",
      "source": "Hacker News",
      "zh": "ZRuby: A Ruby Implementation in Zig"
     },
@@ -1928,22 +1952,6 @@ window.INDUSTRY_DATA = {
      "summary": "\"Once upon a time, long before the wardrobe, there was a lion who sang a world to life.\"",
      "source": "Ars Technica",
      "zh": "A majestic Aslan is front and center in new Magician's Nephew trailer"
-    },
-    {
-     "title": "MetLife confirms data breach after November cyberattack",
-     "link": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
-     "pubDate": "Tue, 15 Dec 2026 14:28:43 +0000",
-     "summary": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
-     "source": "TechCrunch",
-     "zh": "MetLife confirms data breach after November cyberattack"
-    },
-    {
-     "title": "Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to expand its ~60-person staff and upgrade testing environments (Samantha Subin/CNBC)",
-     "link": "https://www.techmeme.com/261215/p27#a261215p27",
-     "pubDate": "Tue, 15 Dec 2026 09:25:09 -0500",
-     "summary": "Samantha Subin / CNBC : Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to expand its ~60-person staff and upgrade testing environments &nbsp; &mdash;&nbsp; Irregular, the startup linked to rogue agent breaches from OpenAI, Anthropic and Meta, sees a ma",
-     "source": "Techmeme",
-     "zh": "Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to expand its ~60-person staff and upgrade testing environments (Samantha Subin/CNBC)"
     }
    ]
   },
@@ -1960,6 +1968,14 @@ window.INDUSTRY_DATA = {
      "summary": "Save $60 on the Bose QuietComfort Earbuds on Amazon, with Bose noise canceling and a wireless charging case.",
      "source": "Android Authority",
      "zh": "Bose QuietComfort Earbuds fall to $119, their lowest price in months"
+    },
+    {
+     "title": "Ming-Chi Kuo: OpenAI's first hardware device delayed to Q2",
+     "link": "https://www.gsmarena.com/mingchi_kuo_openais_first_hardware_device_delayed_to_q2-news-75919.php",
+     "pubDate": "Tue, 15 Dec 2026 18:01:02 +0100",
+     "summary": "Back in February, we got our first set of details on OpenAI’s camera-equipped smart speaker. The report specified that it would be one of the first hardware devices from the ChatGPT maker alongside an AI pen and earbuds, and we now have some additional details. Industry insider Ming-Chi Kuo believes",
+     "source": "GSMArena",
+     "zh": "Ming-Chi Kuo: OpenAI's first hardware device delayed to Q2"
     },
     {
      "title": "Save $60 on the Anker Prime Power Bank 20K, back at its record low",
@@ -1984,14 +2000,6 @@ window.INDUSTRY_DATA = {
      "summary": "Last week, OpenAI made it possible to CC your ChatGPT Dot on an email. This week, your Dot can send the first email and CC you. more…",
      "source": "9to5Mac",
      "zh": "OpenAI updates Dotmail so ChatGPT Dots can email other people for you"
-    },
-    {
-     "title": "Why you should never point a laser pointer at a smartphone camera",
-     "link": "https://www.engadget.com/2339734/why-you-should-never-point-laser-pointer-at-smartphone-camera/",
-     "pubDate": "Tue, 15 Dec 2026 16:45:00 +0000",
-     "summary": "There are a smorgasbord of rules to follow when using laser pointers, whether that's never pointing a laser at an aircraft or your own eyes.",
-     "source": "Engadget",
-     "zh": "Why you should never point a laser pointer at a smartphone camera"
     },
     {
      "title": "Ultimate Ears Boom 4 drops to $94.99, saving you $55 on Amazon",
@@ -2162,6 +2170,14 @@ window.INDUSTRY_DATA = {
      "zh": "What do the icons and buttons in your Gmail toolbar actually mean?"
     },
     {
+     "title": "The Apple Home Collection will be available on December 16",
+     "link": "https://www.engadget.com/2346239/apple-home-collection-available/",
+     "pubDate": "Tue, 15 Dec 2026 14:00:00 +0000",
+     "summary": "You can now buy Apple's lineup of smart home devices by LG and Schneider Electric.",
+     "source": "Engadget",
+     "zh": "The Apple Home Collection will be available on December 16"
+    },
+    {
      "title": "The iPhone Duo is now available for immediate in-store pickup",
      "link": "https://www.gsmarena.com/the_iphone_duo_is_now_available_for_immediate_instore_pickup-news-75916.php",
      "pubDate": "Tue, 15 Dec 2026 14:39:02 +0100",
@@ -2184,14 +2200,6 @@ window.INDUSTRY_DATA = {
      "summary": "Samsung’s rugged Active line of devices is about to get a new member with the Tab Active 6. The upcoming device, which will succeed 2024’s Tab Active 5, was spotted in a listing on Safety Korea’s database. Samsung SM-X316N on SafetyKorea database The listing confirms the device’s model number (SM-X3",
      "source": "GSMArena",
      "zh": "Samsung Galaxy Tab Active 6 emerges in listing"
-    },
-    {
-     "title": "Entire iPhone 20 Pro lineup tipped to be eSIM only",
-     "link": "https://www.gsmarena.com/entire_iphone_20_pro_lineup_tipped_to_be_esim_only-news-75913.php",
-     "pubDate": "Tue, 15 Dec 2026 11:52:02 +0100",
-     "summary": "Apple will celebrate the iPhone's 20th anniversary next year and is reportedly preparing four new models for the occasion. A new rumor now suggests that the entire lineup will ditch physical SIM card slots in favor of eSIM support. The 20th anniversary iPhone lineup is rumored to include the iPhone ",
-     "source": "GSMArena",
-     "zh": "Entire iPhone 20 Pro lineup tipped to be eSIM only"
     }
    ]
   },
@@ -2202,12 +2210,52 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "DFA Dimensional California Municipal Bond ETF declares $0.2309 dividend",
+     "link": "https://seekingalpha.com/news/4682798-dfa-dimensional-california-municipal-bond-etf-declares-0_2309-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 12:08:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "DFA Dimensional California Municipal Bond ETF declares $0.2309 dividend"
+    },
+    {
+     "title": "iShares MSCI Canada ETF declares semi-annual distribution of $0.4515",
+     "link": "https://seekingalpha.com/news/4682809-ishares-msci-canada-etf-declares-semi-annual-distribution-of-04515?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 12:08:05 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares MSCI Canada ETF declares semi-annual distribution of $0.4515"
+    },
+    {
+     "title": "DAVIDsTEA reports Q3 results",
+     "link": "https://seekingalpha.com/news/4682807-davidstea-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 12:07:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "DAVIDsTEA reports Q3 results"
+    },
+    {
+     "title": "iShares MSCI Australia ETF declares semi-annual distribution of $0.4890",
+     "link": "https://seekingalpha.com/news/4682808-ishares-msci-australia-etf-declares-semi-annual-distribution-of-04890?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 12:06:39 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares MSCI Australia ETF declares semi-annual distribution of $0.4890"
+    },
+    {
      "title": "Dimensional Ultrashort Fixed Income ETF declares $0.344 dividend",
      "link": "https://seekingalpha.com/news/4682793-dimensional-ultrashort-fixed-income-etf-declares-0344-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 15 Dec 2026 12:03:18 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Dimensional Ultrashort Fixed Income ETF declares $0.344 dividend"
+    },
+    {
+     "title": "波兰东南部一架小型飞机坠毁致2人死亡",
+     "link": "https://finance.eastmoney.com/news/1351,202612163956165828.html",
+     "pubDate": "Wed, 16 Dec 2026 01:03:06 +0800",
+     "summary": "据波兰媒体15日报道，一架小型飞机当天在波兰东南部梅莱茨县一座 机场 附近坠毁并起火，造成2人死亡。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "波兰东南部一架小型飞机坠毁致2人死亡"
     },
     {
      "title": "Wall Street is mixed after hotter-than-expected core PPI, Oracle's earnings-led gains",
@@ -2218,36 +2266,44 @@ window.INDUSTRY_DATA = {
      "zh": "Wall Street is mixed after hotter-than-expected core PPI, Oracle's earnings-led gains"
     },
     {
-     "title": "Vince Non-GAAP EPS of $0.48 beats by $0.13, revenue of $98.2M beats by $3.84M",
-     "link": "https://seekingalpha.com/news/4682795-vince-non-gaap-eps-of-0_48-beats-by-0_13-revenue-of-98_2m-beats-by-3_84m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 12:01:00 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Vince Non-GAAP EPS of $0.48 beats by $0.13, revenue of $98.2M beats by $3.84M"
+     "title": "阿塞拜疆总统称石油天然气产业迎来转机一切都功劳归于特朗普",
+     "link": "https://finance.eastmoney.com/news/1351,202612163956165928.html",
+     "pubDate": "Wed, 16 Dec 2026 01:02:16 +0800",
+     "summary": "阿塞拜疆总统阿利耶夫在G20峰会上对美国总统特朗普表示，特朗普上任前，石油和 天然气 企业曾受到 环保 活动人士批评，部分企业甚至从公司名称中删除了“石油”一词。如今化石燃料产业重新回归正轨。阿利耶夫认为，尽管各国重视可再生能源，但在可预见的未来， 风能 和 太阳能 仍无法取代石油和 天然气 ，并将这一变化归功于特朗普。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "阿塞拜疆总统称石油天然气产业迎来转机一切都功劳归于特朗普"
     },
     {
-     "title": "Financial system lacks capacity to bail out tech industry if a crisis is triggered – Allianz’s Mohamed El-Erian",
-     "link": "https://seekingalpha.com/news/4682796-financial-system-lacks-capacity-to-bail-out-tech-industry-if-a-crisis-is-triggered-allianz-s?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 12:00:03 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Financial system lacks capacity to bail out tech industry if a crisis is triggered – Allianz’s Mohamed El-Erian"
+     "title": "户用储能和便携储能产品海外热销 产业链企业生产线高负荷运转",
+     "link": "https://stock.eastmoney.com/news/11219,202612163956160574.html",
+     "pubDate": "Wed, 16 Dec 2026 01:01:18 +0800",
+     "summary": "进入冬季，北美、欧洲市场户用储能、便携储能产品迎来销售旺季。我国企业生产的产品在海外市场受到热捧，产业链优质企业 订单充沛、产线高负荷运行 。 广州 鹏辉能源 科技股份有限公司（以下简称“ 鹏辉能源 ”）相关负责人在接受《证券日报》记者采访时表示：“目前公司户储电芯在手订单饱满，部分主力型号产能已由长期合作客户提前锁定。公司生产线保持高负荷运行，按客户提货计划组织生产、分批交付，交付节奏总体平稳。” 苏商 银行 特约研究员武泽伟对《证券日报》记者表示：“随着全球多个成熟市场电价峰谷价差持续扩大，叠加分布式光伏加速普及，户用储能、便携储能产品延伸出峰谷套利、自发自用等多元价值，未来市场规模具备长",
+     "source": "东方财富股票",
+     "zh": "户用储能和便携储能产品海外热销 产业链企业生产线高负荷运转"
     },
     {
-     "title": "Defense tech faces potential shakeout as venture capitalists reassess investments",
-     "link": "https://seekingalpha.com/news/4682792-defense-tech-faces-potential-shakeout-as-venture-capitalists-reassess-investments?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 11:59:15 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Defense tech faces potential shakeout as venture capitalists reassess investments"
+     "title": "德银预测CLO ETF将在2027年实现超预期增长",
+     "link": "https://finance.eastmoney.com/news/1351,202612163956165795.html",
+     "pubDate": "Wed, 16 Dec 2026 01:00:25 +0800",
+     "summary": "德意志银行 在12月14日的一份报告中表示，随着持续的通胀和对更高利率的预期提振了对浮息债务的需求，美国贷款抵押债券（CLO）ETF有望在2027年迎来又一年的强劲增长。 在2025年第四季度资金流入几乎停滞之后，美国CLO ETF在2026年打破了需求放缓的预期，规模扩张至超过620亿美元。 策略师Conor OToole和Jamie Flannick写道，对未来一年高利率背景的预测应“有利于资金持续流入”，而CLO ETF可能成为“2027年最大的惊喜”。 德意志银行 预测，到2027年底，CLO ETF的规模将增长至近900亿美元，占美国未偿CLO总量的近8%。 CLO ETF代表了一个",
+     "source": "东方财富股票",
+     "zh": "德银预测CLO ETF将在2027年实现超预期增长"
     },
     {
-     "title": "Santander cuts proposed layoffs number in Spain's tech unit - report",
-     "link": "https://seekingalpha.com/news/4682783-santander-cuts-proposed-layoffs-number-in-spains-tech-unit---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 11:56:22 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Santander cuts proposed layoffs number in Spain's tech unit - report"
+     "title": "官员：无人机袭击伊拉克巴士拉石油港附近油轮",
+     "link": "https://finance.eastmoney.com/news/1351,202612163956165694.html",
+     "pubDate": "Wed, 16 Dec 2026 01:00:25 +0800",
+     "summary": "三名安全及 港口 官员说，周二，一架 无人机 袭击了在伊拉克巴士拉石油港附近正在装载燃料的一艘油轮。 伊拉克石油部随后证实了这起 无人机 袭击。目前尚不清楚是谁发动的袭击。 一名伊拉克 港口 官员表示，这艘名为“Pure Point”的油轮因 无人机 爆炸导致船头受损。该官员称，所有船员均安全。 两名伊拉克 港口 官员称，第二架无人机坠落在巴士拉石油港附近的海域。 自2月28日美国和以色列对伊朗开战以来，多个伊拉克石油港口一直面临无人机袭击和安全威胁。由于霍尔木兹海峡实质关闭，这场战争已扰乱了伊拉克南部终端的石油出口。 （文章来源：华尔街见闻）",
+     "source": "东方财富股票",
+     "zh": "官员：无人机袭击伊拉克巴士拉石油港附近油轮"
+    },
+    {
+     "title": "法国总统府：应美国财政部请求，美国财长贝森特与法国总统马克龙举行了会晤",
+     "link": "https://finance.eastmoney.com/news/1351,202612163956165581.html",
+     "pubDate": "Wed, 16 Dec 2026 00:58:17 +0800",
+     "summary": "法国总统府：应美国财政部请求，美国财长贝森特与法国总统马克龙举行了会晤。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "法国总统府：应美国财政部请求，美国财长贝森特与法国总统马克龙举行了会晤"
     },
     {
      "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
@@ -2256,22 +2312,6 @@ window.INDUSTRY_DATA = {
      "summary": "General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.",
      "source": "CNBC",
      "zh": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation"
-    },
-    {
-     "title": "德国金属工业工会首席谈判代表：难以想象谈判委员会不会推进，以为警告性罢工铺路",
-     "link": "https://finance.eastmoney.com/news/1351,202612163956165160.html",
-     "pubDate": "Wed, 16 Dec 2026 00:53:54 +0800",
-     "summary": "德国金属工业工会首席谈判代表：难以想象谈判委员会不会推进，以为警告性罢工铺路。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "德国金属工业工会首席谈判代表：难以想象谈判委员会不会推进，以为警告性罢工铺路"
-    },
-    {
-     "title": "伊拉克总理扎伊迪：取消第45、46、47旅的真主党，并将其合并到其他编制中",
-     "link": "https://finance.eastmoney.com/news/1351,202612163956165067.html",
-     "pubDate": "Wed, 16 Dec 2026 00:53:54 +0800",
-     "summary": "伊拉克总理扎伊迪：取消第45、46、47旅的真主党，并将其合并到其他编制中。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "伊拉克总理扎伊迪：取消第45、46、47旅的真主党，并将其合并到其他编制中"
     },
     {
      "title": "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter",
@@ -2304,38 +2344,6 @@ window.INDUSTRY_DATA = {
      "summary": "新华社北京12月15日电 12月16日出版的第24期《求是》杂志将发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《扎扎实实建设现代化产业体系》。这是习近平总书记2017年10月至2026年1月期间有关重要论述的节录。 文章指出，现代化产业体系是现代化国家的物质技术基础，必须把发展经济的着力点放在实体经济上，为实现第二个百年奋斗目标提供坚强物质支撑。把建设现代化产业体系摆在“十五五”时期各项战略任务...",
      "source": "经济观察网",
      "zh": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》"
-    },
-    {
-     "title": "据美联社：美国总统特朗普将在针对英国广播公司提起的100亿美元诽谤诉讼中",
-     "link": "https://finance.eastmoney.com/news/1351,202612163956164620.html",
-     "pubDate": "Wed, 16 Dec 2026 00:51:55 +0800",
-     "summary": "据美联社：美国总统特朗普将在针对英国广播公司提起的100亿美元诽谤诉讼中，于1月19日开始接受庭审前证词询问。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "据美联社：美国总统特朗普将在针对英国广播公司提起的100亿美元诽谤诉讼中"
-    },
-    {
-     "title": "西孟加拉邦首席部长：印度煤矿28层以下已确认四具遗体",
-     "link": "https://finance.eastmoney.com/news/1351,202612163956164730.html",
-     "pubDate": "Wed, 16 Dec 2026 00:51:54 +0800",
-     "summary": "西孟加拉邦首席部长：印度煤矿28层以下已确认四具遗体。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "西孟加拉邦首席部长：印度煤矿28层以下已确认四具遗体"
-    },
-    {
-     "title": "加拿大总理卡尼：不会与美国达成“糟糕协议”",
-     "link": "https://finance.eastmoney.com/news/1351,202612163956164525.html",
-     "pubDate": "Wed, 16 Dec 2026 00:50:48 +0800",
-     "summary": "加拿大总理卡尼表示，他不会签署任何仅以保护美国 汽车 行业为目的的贸易协议，而此前距离华盛顿表示将提高对加拿大该行业进口产品征收的关税已不到三周。 “我们不会为了避免美国 汽车 行业出现更糟糕的结果，而签署一份糟糕的协议，”卡尼在佛罗里达州举行的二十国集团（G20）峰会上对记者表示。 美国总统特朗普曾表示，若无法达成协议，他计划从1月1日起将从加拿大进口的 汽车 及零部件关税提高至50%。 本田汽车 表示，此举将对该行业造成“灾难性”影响。 美国贸易代表格里尔表示，特朗普仍对与加拿大达成协议持开放态度。“我会将当前局面描述为‘五码线’。只要能克服汽车、 钢铁 和 铝 方面的一些障碍，协议随时都",
-     "source": "东方财富股票",
-     "zh": "加拿大总理卡尼：不会与美国达成“糟糕协议”"
-    },
-    {
-     "title": "德国金属工业工会首席谈判代表：与大众汽车的谈判持续约3小时后结束，未取得结果",
-     "link": "https://finance.eastmoney.com/news/1351,202612163956164466.html",
-     "pubDate": "Wed, 16 Dec 2026 00:49:54 +0800",
-     "summary": "德国金属工业工会首席谈判代表：与大众 汽车 的谈判持续约3小时后结束，未取得结果。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "德国金属工业工会首席谈判代表：与大众汽车的谈判持续约3小时后结束，未取得结果"
     },
     {
      "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
@@ -2434,12 +2442,12 @@ window.INDUSTRY_DATA = {
      "zh": "美股高开低走，Anthropic解锁日大涨7%，美元指数站上106关口，比特币击穿4.5万美元"
     },
     {
-     "title": "报道：欧盟拟禁止AI直接解雇员工，重大雇佣决策必须由人类做出",
-     "link": "https://wallstreetcn.com/articles/3788178",
-     "pubDate": "Tue, 15 Dec 2026 23:34:45 +0800",
-     "summary": "欧盟正试图通过立法，为人工智能重塑职场划定边界。随着AI逐渐参与员工绩效评估、人事管理乃至解雇决策，如何确保重大雇佣决定仍由人类掌握，成为此次立法的核心议题。 据报道，当地时间周二，欧盟委员会正式公布《优质就业法案》（Quality Jobs Act）。根据媒体此前获得的草案文件，法 案拟禁止算法管理系统直接作出解雇决定，要求终止劳动合同等重大雇佣决策必须由人类作出，同时限制企业采集和使用员工大脑数据，并计划在全部27个成员国推行“离线权”。 不过，法案尚未正式公布，劳资双方已出现分歧。此前积极推动相关立法的欧洲工会，如今反而要求欧盟委员会推迟发布，认为现有草案仍存在关键监管盲区：企业可以利用",
-     "source": "华尔街见闻",
-     "zh": "报道：欧盟拟禁止AI直接解雇员工，重大雇佣决策必须由人类做出"
+     "title": "MetLife confirms data breach",
+     "link": "https://www.finextra.com/newsarticle/48901/metlife-confirms-data-breach?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Tue, 15 Dec 2026 15:37:00 GMT",
+     "summary": "MetLife is the latest in string of financial services firms to confirm that it has suffered a data breach that has left some information exposed.",
+     "source": "Finextra",
+     "zh": "MetLife confirms data breach"
     }
    ]
   },
@@ -2626,14 +2634,6 @@ window.INDUSTRY_DATA = {
      "zh": "The AI Avalanche Continues to Sweep Over Math"
     },
     {
-     "title": "We may have spotted the first exomoons",
-     "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
-     "pubDate": "Fri, 11 Dec 2026 16:08:58 +0000",
-     "summary": "We're not sure if the planet they're orbiting orbits a star.",
-     "source": "Ars Technica Science",
-     "zh": "We may have spotted the first exomoons"
-    },
-    {
      "title": "This gene makes roller pigeons do backflips",
      "link": "https://www.sciencenews.org/article/glrx2-gene-roller-pigeons-backflips",
      "pubDate": "Fri, 11 Dec 2026 16:00:00 +0000",
@@ -2688,6 +2688,14 @@ window.INDUSTRY_DATA = {
      "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
      "source": "MIT News",
      "zh": "Data centers can produce pollution that is detectable from space, MIT study finds"
+    },
+    {
+     "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+     "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+     "pubDate": "Wed, 09 Dec 2026 17:05:25 +0000",
+     "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem first appeared on Quanta Magazine",
+     "source": "Quanta Magazine",
+     "zh": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem"
     }
    ]
   }

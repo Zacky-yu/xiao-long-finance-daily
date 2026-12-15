@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/15 18:10:00",
+ "generated_at": "2026/12/15 18:29:45",
  "recent_days": 7,
  "industries": [
   {
@@ -158,7 +158,7 @@
      "pubDate": "Mon, 14 Dec 2026 17:00:00 +0000",
      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
      "source": "TechCrunch AI",
-     "zh": "Kara 筹集了 820 万美元，用实验室制造的钻石冷却 AI 芯片"
+     "zh": "Kara 融资 820 万美元，用实验室制造的钻石冷却 AI 芯片"
     },
     {
      "title": "Google’s new Gemini agent takes on Muse and Instinct",
@@ -646,7 +646,7 @@
      "pubDate": "Tue, 15 Dec 2026 07:32:44 +0000",
      "summary": "China's domestic EV battery installations rose 31.8% year-on-year to 123.3 GWh in November, setting a record for the second consecutive month. Read the full article on CnEVPost .",
      "source": "CnEVPost",
-     "zh": "中国电动汽车电池月度装机量首次突破100GWh"
+     "zh": "中国电动汽车电池月装机量首次突破100GWh"
     },
     {
      "title": "Seres launches AIROB brand to enter consumer robotics market",
@@ -800,6 +800,14 @@
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "US Policy Focus: solar tax credits could be back on the table after the midterms",
+     "link": "https://www.pv-tech.org/us-policy-focus-solar-tax-credits-on-table-after-midterms/",
+     "pubDate": "Tue, 15 Dec 2026 10:26:42 +0000",
+     "summary": "Following the Democratic sweep in the US midterms, clean energy lobby groups have turned their attention to securing victories in the new Congress.",
+     "source": "PV Tech",
+     "zh": "美国政策焦点：太阳能税收抵免可能在中期选举后重新回到桌面上"
+    },
     {
      "title": "LONGi to launch Hi-MO X12 in Europe in January",
      "link": "https://www.pv-magazine.com/2026/12/15/longi-to-launch-hi-mo-x12-in-europe-in-january/",
@@ -1031,14 +1039,6 @@
      "summary": "The Southeastern Regional Transmission Planning process is designed to support utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
      "source": "Utility Dive",
      "zh": "东南公用事业公司阻碍区域输电计划以提高利润：投诉"
-    },
-    {
-     "title": "What PJM’s capacity auction is telling us about the electricity market: COO Stu Bresler",
-     "link": "https://www.utilitydive.com/news/what-pjms-capacity-auction-is-telling-us-about-electricity-market/876787/",
-     "pubDate": "Mon, 14 Dec 2026 08:03:35 -0500",
-     "summary": "PJM has fallen short of procuring the capacity required to meet its reliability standard in the last two auctions, and we should be prepared for the possibility that this happens again, writes Bresler.",
-     "source": "Utility Dive",
-     "zh": "PJM 的容量拍卖告诉我们有关电力市场的信息：首席运营官 Stu Bresler"
     }
    ]
   },
@@ -1110,7 +1110,7 @@
      "pubDate": "Mon, 14 Dec 2026 19:37:06 +0000",
      "summary": "We reveal the highest-paid CEOs in health care, in this week's Health Care Inc. newsletter.",
      "source": "STAT News",
-     "zh": "STAT+：谁在医疗保健领域赚了九位数，以及 GTA 6 中的医院场景"
+     "zh": "STAT+：谁在医疗保健领域赚了九位数的钱，以及 GTA 6 中的医院场景"
     },
     {
      "title": "How Sanofi and Insmed negotiated their lightning-fast $41B deal",
@@ -1230,7 +1230,7 @@
      "pubDate": "Fri, 11 Dec 2026 16:51:15 +0000",
      "summary": "Preclinical study results indicate that Parkinson’s disease may be altering around 1,000 proteins involved in how neurons fire electrical signals in the brain’s cortex to cause cortical dysfunction, identifying links with kinase enzymes and pointing to potential therapeutic targets. The post Parkins",
      "source": "GEN",
-     "zh": "帕金森病相关蛋白质变化与早期认知能力下降和潜在药物靶点有关"
+     "zh": "帕金森病相关蛋白质变化与早期认知能力下降和潜在药物靶点相关"
     },
     {
      "title": "Multiomic Study Supports Testing IL-1 Blockade for Lung Precancer",
@@ -1430,7 +1430,7 @@
      "pubDate": "Fri, 11 Dec 2026 13:27:41 +0000",
      "summary": "Space Force officials gathered in Orlando, FL this week for the annual Spacepower Conference among budget fights on the Hill. The post Space Force Lays Out War Plans as Budget Fight Drags On appeared first on Payload .",
      "source": "Payload",
-     "zh": "随着预算斗争的持续，太空部队制定了战争计划"
+     "zh": "随着预算之争的拖延，太空部队制定了战争计划"
     },
     {
      "title": "Amazon Leo Signs Launch Deal with Relativity Space",
@@ -1694,7 +1694,7 @@
      "pubDate": "Fri, 11 Dec 2026 13:07:34 +0000",
      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a",
      "source": "Krebs on Security",
-     "zh": "受制裁的交易所 Cryptomus 重塑品牌，采用僵尸网络模式"
+     "zh": "受制裁的交易所 Cryptomus 重塑品牌，拥抱僵尸网络模式"
     },
     {
      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
@@ -1713,6 +1713,102 @@
    "total": 18,
    "items": [
     {
+     "title": "一纸停收通知，搅动千亿槟榔产业",
+     "link": "https://www.huxiu.com/article/4913719.html?f=rss",
+     "pubDate": "Tue, 15 Dec 2026 18:17:18 +0800",
+     "summary": "本文来自微信公众号： 经济观察网 ，作者：闫玉巧 槟榔被列为一类致癌物已二十余年，健康风险早有定论，监管持续收紧。一边是千亿产业背后产地农户的高度依赖，一边是公共健康底线不容退让。千亿槟榔产业，归处和出路到底在哪？ 一纸停收通知，搅动槟榔鲜果市场。据公开报道，2026年11月30日，口味王、伍子醉等湖南槟榔加工龙头企业以政策不确定性为由暂停收果。海南槟榔价两天内大幅下挫，不少农户鲜果滞销、只能观望。数日之后收购重启，价格随之反弹。 据媒体报道，11月24日，安徽省市场监督管理局一份处室函披露，国家市场监督管理总局近期专门召开会议部署，强化槟榔及其制品监管。今年下半年以来，全国多地市场监管部门、",
+     "source": "虎嗅",
+     "zh": "一纸停收通知，搅动千亿槟榔产业"
+    },
+    {
+     "title": "低位套现8.28亿，王兴连续减持理想汽车",
+     "link": "https://www.tmtpost.com/8240083.html",
+     "pubDate": "Tue, 15 Dec 2026 18:16:54 +0800",
+     "summary": "王兴低位减持理想汽车。",
+     "source": "钛媒体",
+     "zh": "低位套现8.28亿，王兴连续减持理想汽车"
+    },
+    {
+     "title": "豆包手机智能体今晚下线，先行者的试错换来了什么？",
+     "link": "https://www.tmtpost.com/8239965.html",
+     "pubDate": "Tue, 15 Dec 2026 18:16:30 +0800",
+     "summary": "字节旗下备受瞩目的手机智能体服务正式宣布下线，这场耗费真金白银的先锋探索为何会以退场告终。",
+     "source": "钛媒体",
+     "zh": "豆包手机智能体今晚下线，先行者的试错换来了什么？"
+    },
+    {
+     "title": "从B站到无限谷，蔡懋想把AI男友做成Personal Agent",
+     "link": "https://www.tmtpost.com/8239983.html",
+     "pubDate": "Tue, 15 Dec 2026 18:16:27 +0800",
+     "summary": "心动的情绪价值+柴米油盐的生活刚需。",
+     "source": "钛媒体",
+     "zh": "从B站到无限谷，蔡懋想把AI男友做成Personal Agent"
+    },
+    {
+     "title": "GPT-6.3 Astra 被网友直呼“恐怖如斯”，可通过分析声音或动作轨迹判断用户写的字",
+     "link": "https://www.ithome.com/1/042/380.htm",
+     "pubDate": "Tue, 15 Dec 2026 10:16:20 GMT",
+     "summary": "IT之家 12 月 15 日消息，本月 12 日， OpenAI 最强 AI 模型 —— GPT-6.3 Astra 发布 ，官方称其更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作领域全面拓展能力边界。 随着使用者逐渐增多，模型更多玩法被探索了出来。其中一项能力 —— 看写字的动作猜字（没有拍到纸上所写的内容），让网友直呼“恐怖如斯”。具体来看，GPT-6.3 Astra 可以通过分析声音或动作轨迹，判断出用户所写的字。 博主 @螺蛳粉哥 随后分享了自己的测试过程，并提醒：“以后你取款时记得遮挡严实了！” 据IT之家今日早些时候报道，由首席执行官蒂姆 · 斯威尼（Tim Sweene",
+     "source": "IT之家",
+     "zh": "GPT-6.3 Astra 被网友直呼“恐怖如斯”，可通过分析声音或动作轨迹判断用户写的字"
+    },
+    {
+     "title": "闪存现货已跌两成，这波存储涨价还有多久？",
+     "link": "https://www.tmtpost.com/8241123.html",
+     "pubDate": "Tue, 15 Dec 2026 18:16:16 +0800",
+     "summary": "NAND现货已回调两成多，DRAM合约价还在涨但涨幅收窄，HBM和服务器内存最紧。结合集邦预测和五家云厂商资本开支，拆开几种存储为什么走法不同，以及美光财报前后要盯的四件事。",
+     "source": "钛媒体",
+     "zh": "闪存现货已跌两成，这波存储涨价还有多久？"
+    },
+    {
+     "title": "The Best 3-in-1 Apple Charging Stations After Testing 30+ Models",
+     "link": "https://www.wired.com/gallery/best-apple-3-in-1-wireless-chargers/",
+     "pubDate": "Tue, 15 Dec 2026 10:15:00 +0000",
+     "summary": "I tried all the top models to find the best 3-in-1 Apple charging stations, pads, and more. Keep your iPhone, Apple Watch, and AirPods topped up with these WIRED-tested docking systems.",
+     "source": "WIRED",
+     "zh": "测试 30 多个型号后的最佳三合一苹果充电站"
+    },
+    {
+     "title": "大象康法被罚，“要医生坐牢”如何成了一门生意？",
+     "link": "https://www.huxiu.com/article/4913718.html?f=rss",
+     "pubDate": "Tue, 15 Dec 2026 18:13:29 +0800",
+     "summary": "本文来自微信公众号： 医学界 ，责编：汪航，作者：科学·专业·善良 大象康法及关联律所双双被罚引发业内关注。 围绕医疗维权市场的乱象与医患权益保障，“医学界”请教了多位医疗律师、临床医生及医院管理人员。 曾因儿科医生韩杰案引发关注的“大象康法”，因虚假商业宣传被罚70万元，其关联律所也被处罚。 据《南方周末》报道，10月30日，上海市闵行区市场监督管理局对上海大象康法互联网科技有限公司（下称“大象康法”）开出上述罚单。同日，闵行区司法局对云南天外天（上海）律师事务所（下称“上海天外天”）予以警告、罚款10万元，并对负责人李军罚款2万元。 让这家律所进入公众视野的，是江西抚州的一起医疗纠纷。李军",
+     "source": "虎嗅",
+     "zh": "大象康法被罚，“要医生坐牢”如何成了一门生意？"
+    },
+    {
+     "title": "当AI开始冲击密码安全：风波背后的事实、误读与悬念",
+     "link": "https://www.huxiu.com/article/4913701.html?f=rss",
+     "pubDate": "Tue, 15 Dec 2026 18:13:05 +0800",
+     "summary": "本文来自微信公众号： 划重点KeyPoints ，作者：林易，编辑：重点君 12月5日，平时互为竞争对手的OpenAI与Anthropic，发布了一份联合安全公告。 两家公司在公告中确认，双方研究人员在测试未发布模型时，各自发现了部分现用密码底层数学中的弱点。就在同一周，美国国家安全局（NSA）发文呼吁加快密码迁移，苹果、谷歌、微软、亚马逊等九家科技企业同日发表联合声明，Cloudflare也把全面切换后量子密码的目标从2029年提前到了2027年。 十几天里，大模型实验室、安全机构与云厂商接连表态，讨论很快从密码学圈扩散到科技界与金融圈。由于几条消息集中在同一周释放，外界容易把“远期理论算法",
+     "source": "虎嗅",
+     "zh": "当AI开始冲击密码安全：风波背后的事实、误读与悬念"
+    },
+    {
+     "title": "HTC AI 吊坠现身美国 FCC 数据库，外观曝光",
+     "link": "https://www.ithome.com/1/042/375.htm",
+     "pubDate": "Tue, 15 Dec 2026 10:11:19 GMT",
+     "summary": "IT之家 12 月 15 日消息，HTC 一款名为 Wearable AI Device 004 的 AI 设备近日现身美国 FCC 数据库，外观照片、说明书等细节悉数曝光。 照片显示，这款 AI 吊坠采用圆形塑料外壳，外观让人联想到智能防丢追踪器。设备正面还配备了一块屏幕，位于 HTC Logo 上方。该机提供橙色、黄色、红色和白色等配色， 具备 400mAh 电池 。 IT之家注意到，该设备通过充电盒进行充电，仅支持蓝牙连接手机。 支持特性包括离线翻译、同声传译、音视频翻译以及疑似声音克隆的功能 ，其中大部分需要连接手机使用。 此外，该款 AI 吊坠的配套应用程序名为“ZNP”，目前仅允许",
+     "source": "IT之家",
+     "zh": "HTC AI 吊坠现身美国 FCC 数据库，外观曝光"
+    },
+    {
+     "title": "商汤发布 SenseNova 6.9 Flash：主打三维空间构建与代码生成视频，目标 2027 年国产芯片承载八成推理",
+     "link": "https://www.ithome.com/1/042/374.htm",
+     "pubDate": "Tue, 15 Dec 2026 10:10:57 GMT",
+     "summary": "IT之家 12 月 15 日消息，商汤科技昨日发布了商汤日日新 SenseNova 6.9 Flash。官方将其定位为以理解与生成统一架构重塑三维与动态视觉创作的 Flash 级模型，主打在较小体量下提供接近旗舰模型的生产力表现。 在视觉创作上，新版本打通了从空间结构、动态演进理解到可交互内容生成的链路。与 Blender 协同完成复杂 3D 创作时，模型可根据创意描述构建三维场景，处理建筑结构、空间关系、物体运动与视角变化。 动态影像方面，模型支持通过代码生成视频（Code2Video）。相较于静态场景生成，这一链路需要同时处理物体运动、镜头变化、场景衔接与叙事节奏，官方以动画短片《鹈鹕和小",
+     "source": "IT之家",
+     "zh": "商汤发布 SenseNova 6.9 Flash：主打三维空间构建与代码生成视频，目标 2027 年国产芯片承载八成推理"
+    },
+    {
+     "title": "2027年A股，券商们开始押注下半年了",
+     "link": "https://www.huxiu.com/article/4913715.html?f=rss",
+     "pubDate": "Tue, 15 Dec 2026 18:09:08 +0800",
+     "summary": "本文来自微信公众号： 和讯 ，作者：和讯财经研究 多家券商将2027年下半年视为值得关注的市场窗口，但对行情启动时间和上涨条件的判断并不完全一致。 2027年的A股，可能不会缺少机会，但或许需要更多耐心。 临近岁末，多家券商陆续发布2027年A股年度策略报告。尽管各家对明年市场走势的判断不尽相同，但几个变化已经逐渐清晰：市场普遍预期全年以震荡和结构性行情为主，下半年可能迎来新的上涨窗口；AI仍是重要产业主线，但投资逻辑正从资本开支转向商业化兑现；而在市场风格和企业盈利预期上，机构之间仍存在明显分歧。 01 多数券商看好下半年，但行情并非没有条件 从全年市场走势来看，震荡和结构性机会是多家券商策",
+     "source": "虎嗅",
+     "zh": "2027年A股，券商们开始押注下半年了"
+    },
+    {
      "title": "拍立得相机纸崩盘，没加价囤货的年轻人赚大了",
      "link": "https://www.tmtpost.com/8241615.html",
      "pubDate": "Tue, 15 Dec 2026 18:06:12 +0800",
@@ -1729,12 +1825,12 @@
      "zh": "最热门的AI超创赛道，劝你先别碰"
     },
     {
-     "title": "2026医疗器械年度成绩单：增长逻辑重写，六成融资额只进了四个赛道",
-     "link": "https://www.tmtpost.com/8241348.html",
-     "pubDate": "Tue, 15 Dec 2026 18:06:01 +0800",
-     "summary": "行业的增长逻辑正从规模扩张与国产替代，转向临床价值、商业化能力与全球化竞争力的综合驱动。",
-     "source": "钛媒体",
-     "zh": "2026医疗器械年度成绩单：增长逻辑重写，六成融资额只进了四个赛道"
+     "title": "《流放之路 2》转免后人气飙升：首周末全平台在线 95.8 万人，Steam 峰值 68.2 万",
+     "link": "https://www.ithome.com/1/042/364.htm",
+     "pubDate": "Tue, 15 Dec 2026 10:03:39 GMT",
+     "summary": "IT之家 12 月 15 日消息，《流放之路 2》（Path of Exile 2）于当地时间 12 月 11 日正式推出 1.0 版本并转为免费游玩，后续迎来玩家数量大幅增长。 开发商 Grinding Gear Games（GGG）宣布，游戏在转免后的首个周末、新西兰时间 12 月 14 日 6:00，《流放之路 2》全平台同时在线玩家人数达到 95.8 万，接近百万大关。 Steam 单平台的数据同样创下新纪录。据 SteamDB 数据，《流放之路 2》在 Steam 平台的同时在线人数峰值达到 682105 人，刷新该游戏在 Steam 平台的历史纪录。此前，该游戏在 2024 年 1",
+     "source": "IT之家",
+     "zh": "《流放之路 2》转免后人气飙升：首周末全平台在线 95.8 万人，Steam 峰值 68.2 万"
     },
     {
      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
@@ -1745,30 +1841,6 @@
      "zh": "谷歌最新的人工智能模型让我脱掉自拍照，然后把内裤拉下来"
     },
     {
-     "title": "票价卷到19块8，滑雪终于不只是中产运动了",
-     "link": "https://www.tmtpost.com/8241561.html",
-     "pubDate": "Tue, 15 Dec 2026 17:58:47 +0800",
-     "summary": "机票、雪票、教练都便宜了。",
-     "source": "钛媒体",
-     "zh": "票价卷到19块8，滑雪终于不只是中产运动了"
-    },
-    {
-     "title": "历时一年半的跨界重组终止，华升股份放弃6.6亿元算力并购",
-     "link": "https://www.tmtpost.com/8241541.html",
-     "pubDate": "Tue, 15 Dec 2026 17:58:42 +0800",
-     "summary": "“纺织+智算”进入下一场考验。",
-     "source": "钛媒体",
-     "zh": "历时一年半的跨界重组终止，华升股份放弃6.6亿元算力并购"
-    },
-    {
-     "title": "密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
-     "link": "https://www.tmtpost.com/8241411.html",
-     "pubDate": "Tue, 15 Dec 2026 17:58:38 +0800",
-     "summary": "当AI学会伪装，安全防线该建在哪里?",
-     "source": "钛媒体",
-     "zh": "密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来"
-    },
-    {
      "title": "被杀的53岁站街女，养出了三个不孝女？",
      "link": "https://www.huxiu.com/article/4913712.html?f=rss",
      "pubDate": "Tue, 15 Dec 2026 17:58:02 +0800",
@@ -1777,12 +1849,20 @@
      "zh": "被杀的53岁站街女，养出了三个不孝女？"
     },
     {
-     "title": "安卓手机运行 Darwin 内核：HackiOS 团队称“苹果无意对项目采取法律行动”",
-     "link": "https://www.ithome.com/1/042/317.htm",
-     "pubDate": "Tue, 15 Dec 2026 09:44:28 GMT",
-     "summary": "IT之家 12 月 15 日消息，HackiOS 是由独立开发团队 OOSexGang 发起的开源实验项目，旨在将苹果开源的 XNU（Darwin）内核移植到搭载高通骁龙 SoC 的安卓手机及 QEMU 环境中运行。 不过部分用户担心苹果法务可能会对该项目采取行动，对此 HackiOS 团队称，据团队成员联系苹果北京法务部门后获得的信息，苹果已知晓 HackiOS 和 uniXNU 等项目，无意对 HackiOS 团队的活动采取法律行动。 团队还称，HackiOS 将于 12 月 31 日在中国正式亮相，届时团队将介绍项目进展和后续开发计划。",
+     "title": "英特尔遭勒索组织点名：限期 12 月 21 日前支付赎金，目前尚无入侵证据",
+     "link": "https://www.ithome.com/1/042/343.htm",
+     "pubDate": "Tue, 15 Dec 2026 09:55:32 GMT",
+     "summary": "IT之家 12 月 15 日消息，勒索软件组织 The Gentlemen 已将英特尔列入其数据泄露网站的受害者名单，并设置了 2026 年 12 月 21 日的最后期限，要求英特尔支付赎金，否则将公开其声称掌握的数据。 据网络安全媒体 Escudo Digital 当地时间 12 月 14 日报道，The Gentlemen 要求英特尔在 12 月 21 日前支付赎金。不过截至IT之家发稿，该组织尚未披露赎金金额、数据类型及所谓入侵途径，英特尔也尚未公开确认遭到网络攻击。 网络安全监测机构 Skylance Security 对此次事件的追踪信息显示，The Gentlemen 发布的页面目",
      "source": "IT之家",
-     "zh": "安卓手机运行 Darwin 内核：HackiOS 团队称“苹果无意对项目采取法律行动”"
+     "zh": "英特尔遭勒索组织点名：限期 12 月 21 日前支付赎金，目前尚无入侵证据"
+    },
+    {
+     "title": "消息称甲骨文裁掉 VirtualBox 虚拟机开发团队：项目代码活跃度自 9 月骤降、多名核心人员已离职",
+     "link": "https://www.ithome.com/1/042/339.htm",
+     "pubDate": "Tue, 15 Dec 2026 09:54:50 GMT",
+     "summary": "IT之家 12 月 15 日消息，据科技媒体 Phoronix 昨天报道，甲骨文 VirtualBox 虚拟机开发团队的多名成员已于近期离职，代码仓库活跃度大幅下降，该项目可能面临停止开发的命运。 据报道，近期有开发者在 GitHub 上发起讨论，考虑将 VirtualBox 引入 Linux 应用分发平台 Flathub。长期参与 VirtualBox 开发的克劳斯 · 埃斯彭劳布（IT之家注：Klaus Espenlaub）透露， 讨论中点名的多名甲骨文员工 ， 如今已无法更新 VirtualBox 官方代码仓库 。 数小时后，一名新注册的 GitHub 用户声称甲骨文裁掉了整个 Virt",
+     "source": "IT之家",
+     "zh": "消息称甲骨文裁掉 VirtualBox 虚拟机开发团队：项目代码活跃度自 9 月骤降、多名核心人员已离职"
     },
     {
      "title": "AI 说替你干活，可它既挑活，也不见得真提效",
@@ -1791,78 +1871,6 @@
      "summary": "本文来自微信公众号： 青萍见 ，作者：shushuhn 十二月中的这几天，消息很密。OpenAI让AI直接接管了电脑，说人类的活它两分钟能干完；谷歌的AI学会了替你打电话、比价、下单；苹果把阿里的模型装进了系统。宣传口径出奇地一致：AI终于要替你干活了。 这句话听着让人松弛。但如果你真去翻每一场发布会的demo，会发现一件奇怪的事——它们演示的那些活，长得都特别像。替你订机票，替你预约餐厅，替你比价然后把订单下掉，替你把日程排好。 这些任务有一个共同的气质：做对了没什么，做错了也没什么。边界清晰、结果可验证、失败几乎零代价——而且，全都天然地挨着一笔交易。 干活这个词，在不知不觉中被重新定义过",
      "source": "虎嗅",
      "zh": "AI 说替你干活，可它既挑活，也不见得真提效"
-    },
-    {
-     "title": "克什米尔三百年：锡克帝国、印巴冲突与末代大君的抉择",
-     "link": "https://www.huxiu.com/article/4913706.html?f=rss",
-     "pubDate": "Tue, 15 Dec 2026 17:40:33 +0800",
-     "summary": "本文来自微信公众号： 忽左忽右Leftright ，编辑：思钊，作者：忽友功德箱，原文标题：《播客｜克什米尔三百年：锡克帝国、印巴冲突与末代大君的抉择》 位于南亚次大陆西北部的克什米尔，曾是印度教文化与佛教传播的重要地区，如今其部分地区则是印巴两国长期争端的焦点。从莫卧儿王朝、阿富汗杜兰尼王朝到锡克帝国，克什米尔经历了多次统治更迭。1846年，英国通过《阿姆利则条约》将克什米尔地区转让给查谟王公古拉卜·辛格，查谟与克什米尔土邦由此建立，并处于英国宗主权之下。18世纪，阿富汗杜兰尼王朝多次入侵印度北部，第三次帕尼帕特战役又如何重塑北印度格局，并间接为英国势力的扩张创造条件？1947年印巴分治之际",
-     "source": "虎嗅",
-     "zh": "克什米尔三百年：锡克帝国、印巴冲突与末代大君的抉择"
-    },
-    {
-     "title": "对华强硬与商业利益交织，美国芯片管制走向何方？",
-     "link": "https://www.huxiu.com/article/4913705.html?f=rss",
-     "pubDate": "Tue, 15 Dec 2026 17:36:50 +0800",
-     "summary": "本文来自微信公众号： 数字经济发展评论 ，作者：数字经济发展评论 导语 美国收紧先进AI芯片出口管制，试图堵住海外数据中心向中国企业提供远程算力服务的监管漏洞，但新规出台并未消除华盛顿内部的政策分歧。围绕管制力度、对华科技战略与企业商业利益，美国政府不同部门立场不一，出口管制的执行权限也成为争议焦点。如何在国家安全、商业利益与对华竞争之间寻求平衡？ 《基督教科学箴言报》刊文分析了美国芯片出口新规背后的三重博弈：限制海外数据中心的芯片使用，强化出口管制；商务部与财政部围绕对华政策和监管力度展开分歧；国会两党推动调查英伟达并进一步收紧监管。文章强调，美国芯片出口管制已不只是技术和贸易问题，更牵涉政",
-     "source": "虎嗅",
-     "zh": "对华强硬与商业利益交织，美国芯片管制走向何方？"
-    },
-    {
-     "title": "Thread 联盟推出新一代 Mesh 组网标准 Tweed，工作频段由 2.4GHz 转为 Sub-GHz",
-     "link": "https://www.ithome.com/1/042/295.htm",
-     "pubDate": "Tue, 15 Dec 2026 09:36:25 GMT",
-     "summary": "IT之家 12 月 15 日消息，Thread 协议背后的组织 Thread Group（Thread 联盟）近日推出 Tweed 标准，希望解决传统 Mesh 组网在室内环境不稳定的问题。 据介绍，Tweed 标准相比 Thread， 将工作频段由 2.4GHz 降至 Sub-GHz（IT之家注：1GHz 以下） ，在欧洲使用 868MHz，在美国则使用 915MHz。 同时，Tweed 使用与 Thread 相同的低功耗 IPv6 Mesh 网络架构，针对传输距离、穿墙能力进行专项优化。 不过 Tweed 并非面向智能家居，而是定位为商业楼宇的解决方案。我们更有可能看到它被部署在设施自动化",
-     "source": "IT之家",
-     "zh": "Thread 联盟推出新一代 Mesh 组网标准 Tweed，工作频段由 2.4GHz 转为 Sub-GHz"
-    },
-    {
-     "title": "出清加速，又一支付机构退场",
-     "link": "https://www.huxiu.com/article/4913704.html?f=rss",
-     "pubDate": "Tue, 15 Dec 2026 17:33:33 +0800",
-     "summary": "本文来自微信公众号： 界面新闻 ，作者：曾令俊，原文标题：《出清加速！又一支付机构退场》 又一支付机构退场。 近日，中国人民银行官网支付业务许可信息公示栏目更新，北京安心支付有限公司（下称安心支付）正式进入已注销许可机构名录，注销日期为2026年12月9日。至此，2026年以来全国范围内已有13张支付牌照完成注销程序，支付行业存量优化节奏持续加快。 博通咨询金融行业首席分析师王蓬博对界面新闻记者表示，各个平台完成支付牌照收购布局之后，支付行业经过多年发展，牌照稀缺性已经明显下降。此外，存量机构之间的分化也在持续，很多中小支付机构业务体量有限，叠加新规之后监管标准收紧，一部分机构本身缺少差异化的",
-     "source": "虎嗅",
-     "zh": "出清加速，又一支付机构退场"
-    },
-    {
-     "title": "OpenAI 宣布不追求完全 RSI，同日 DeepSeek 高调宣布迈向国产 RSI",
-     "link": "https://www.ithome.com/1/042/286.htm",
-     "pubDate": "Tue, 15 Dec 2026 09:33:15 GMT",
-     "summary": "IT之家 12 月 15 日消息，OpenAI 和 DeepSeek 两大 AI 公司均在 12 月 14 日发文，对 AI 模型的 RSI（Recursive Self-Improvement，递归式自我改进）进行了表态。 OpenAI 于 12 月 14 日发文《Preserving human understanding in the age of superintelligence（在超级智能时代保持人类的理解力）》， 表示打算在人类指导下维持模型的 RSI 。 OpenAI 表示，完全的 RSI 是一个闭环开发循环，在该循环中，AI 系统设计、训练和使用连续多代模型，而无需人类对研究",
-     "source": "IT之家",
-     "zh": "OpenAI 宣布不追求完全 RSI，同日 DeepSeek 高调宣布迈向国产 RSI"
-    },
-    {
-     "title": "小米 REDMI Pad 3 平板粉色官图公开：万级电池、学玩双界面，12 月 18 日发布",
-     "link": "https://www.ithome.com/1/042/282.htm",
-     "pubDate": "Tue, 15 Dec 2026 09:32:27 GMT",
-     "summary": "IT之家 12 月 15 日消息，小米 REDMI Pad 3 平板官宣将于 12 月 18 日 10:00 上市，主打大屏长续航，学习、娱乐多场景使用。 IT之家注意到，REDMI 红米手机官方微博今日发布了该平板的粉色官图。 根据官方最新预热，小米 REDMI Pad 3 平板采用 11″ 黄金尺寸设计，配备一块 2.5K 超清护眼屏幕（ 276 PPI 像素密度 + 600nits 峰值亮度 ），并通过德国莱茵 TÜV 三重护眼认证。 新平板拥有万级续航， 内置 10000mAh 超大电池 ，宣称“连续看视频长达 13 小时、待机长达 70 天”，1600 次循环后电池容量≥80%，号称",
-     "source": "IT之家",
-     "zh": "小米 REDMI Pad 3 平板粉色官图公开：万级电池、学玩双界面，12 月 18 日发布"
-    },
-    {
-     "title": "不卷1v1“恋陪”，AI世界模拟器冲上日本分类榜第9，月流水50万美元",
-     "link": "https://www.huxiu.com/article/4913703.html?f=rss",
-     "pubDate": "Tue, 15 Dec 2026 17:30:48 +0800",
-     "summary": "本文来自微信公众号： 扬帆出海 ，作者：以南，编辑：火狐狸 用AI“捏”出一个虚拟世界，让任何人都可以参与其中并二次“改编”。近期，我们注意到一款名为「WorldOS」的产品，把这类世界创造与策略模拟玩法带进AI互动产品，并在短期内跑出了增长。 点点数据显示，「WorldOS」于今年9月20日率先在Google Play上架，12月12日登上日本地区Google Play「图书与工具书」分类第9名。近30天，其全球双端收入达到53.5万美元，主要来自日本市场。 2026年11月13日至12月12日「WorldOS」全球收入地区分布。图源：点点数据 事实上，该赛道还有更早入局的一批玩家。今年4月",
-     "source": "虎嗅",
-     "zh": "不卷1v1“恋陪”，AI世界模拟器冲上日本分类榜第9，月流水50万美元"
-    },
-    {
-     "title": "联想旗下 Moto Vision Buds Pro 耳机曝光：自带摄像头，预计 CES 2027 亮相",
-     "link": "https://www.ithome.com/1/042/276.htm",
-     "pubDate": "Tue, 15 Dec 2026 09:29:13 GMT",
-     "summary": "IT之家 12 月 15 日消息，消息源 Evan Blass 现已曝光了联想旗下摩托罗拉 Vision Buds Pro 耳机更多信息，该产品在耳机柄处配备了摄像头用于 AI 识别，有望于 2027 年 1 月 6 日举办的 CES 2027 中亮相。 这款耳机采用了 Moto Buds Loop 的环绕式耳挂设计，在耳机柄上增加了摄像头，使其具备一定的视觉感知能力，预计其能够与摩托罗拉 Qira AI 助手深度结合，用户能够通过耳机拍摄周围环境，让 AI 识别眼前的物体、回答有关周边事物的问题，甚至实现类似 Meta 智能眼镜的视觉交互体验。 事实上，为耳机配备摄像头并非摩托罗拉首次涉足的",
-     "source": "IT之家",
-     "zh": "联想旗下 Moto Vision Buds Pro 耳机曝光：自带摄像头，预计 CES 2027 亮相"
-    },
-    {
-     "title": "阿里发布实时视频生成世界模型快乐生蚝 HappyOyster 1.5，从指令输入到画面响应快至 1 秒",
-     "link": "https://www.ithome.com/1/042/270.htm",
-     "pubDate": "Tue, 15 Dec 2026 09:24:07 GMT",
-     "summary": "IT之家 12 月 15 日消息，阿里巴巴 ATH 今日宣布推出新一代实时视频生成世界模型 HappyOyster 1.5（“快乐生蚝 1.5”）。 阿里云官方将其定位为“全球首个主动式实时交互的开放式世界模型”，1.5 版本的核心升级集中在三处：长程画质与动态表现的提升、实时文本指令控制的加入，以及 3D 增强型时空记忆的引入。 画质方面，官方称 1.5 版本针对长程持续生成中出现的画面闪烁与纹理漂移做了优化，支持的分辨率提升至 720p，持续生成时长在 3 分钟以上，写实场景的光影、材质与运动表现更自然，风格化视频也能更稳定地延续首帧画风。 IT之家注：世界模型是一类以多模态输入生成可交互",
-     "source": "IT之家",
-     "zh": "阿里发布实时视频生成世界模型快乐生蚝 HappyOyster 1.5，从指令输入到画面响应快至 1 秒"
     },
     {
      "title": "A comparison of Meta&apos;s Muse Ember 1.1 and Claude Haiku 5.5: Ember is not smarter than Haiku, but greater patience makes it more thorough at 20% of the cost (Jessica Wachtel/The New Stack)",
@@ -1892,7 +1900,7 @@
      "title": "Beal's Conjecture Solved [pdf]",
      "link": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
      "pubDate": "Tue, 15 Dec 2026 08:37:12 +0000",
-     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50902382 Points: 53 # Comments: 36",
+     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50902382 Points: 61 # Comments: 45",
      "source": "Hacker News",
      "zh": "比尔猜想的解决 [pdf]"
     },
@@ -1943,14 +1951,6 @@
      "summary": "Newley Purnell / Bloomberg : OpenAI taps Chinese ad agencies like BlueMedia, Meetsocial, and Tec-Do, which place ads for Chinese companies abroad, to boost revenue ahead of its 2027 IPO &nbsp; &mdash;&nbsp; OpenAI has begun tapping Chinese advertising firms in an effort to boost revenue ahead of a c",
      "source": "Techmeme",
      "zh": "OpenAI 利用 BlueMedia、Meetsocial 和 Tec-Do 等中国广告代理机构为中国公司在海外投放广告，以在 2027 年 IPO 之前增加收入（Newley Purnell/彭博社）"
-    },
-    {
-     "title": "微软用 Rust 重写 Xbox app，将启动时间减少到 1.7 秒",
-     "link": "https://www.solidot.org/story?sid=86168",
-     "pubDate": "Tue, 15 Dec 2026 15:24:16 +0800",
-     "summary": "微软内部团队用 Rust 语言重写了 Xbox app，将启动时间减少到 1.7 秒。Xbox 业务 CEO Asha Sharma 称，重写后的应用启动时间不到两秒，且内存占用降低了 70%。相比下，目前的 Xbox app 启动需要 10.7 秒，而即将推出的新版本启动时间为 4.6 秒，但暂时不清楚用 Rust 开发的版本何时会推出。Discord 公司最近也在用 Rust 语言重构其桌面和移动客户端，与微软的结果类似，早期测试显示大幅降低了内存占用和减少了启动时间。",
-     "source": "Solidot",
-     "zh": "微软用 Rust 重写 Xbox app，将启动时间减少到 1.7 秒"
     }
    ]
   },
@@ -2209,12 +2209,76 @@
    "total": 13,
    "items": [
     {
+     "title": "AM Need to Know: UnitedHealth scores legal win, Bitcoin slides below $44K",
+     "link": "https://seekingalpha.com/news/4682462-am-need-to-know-unitedhealth-scores-legal-win-bitcoin-slides-below-44k?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 05:25:39 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "AM 须知：UnitedHealth 取得法律胜利，比特币跌破 4.4 万美元"
+    },
+    {
+     "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
+     "link": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
+     "pubDate": "Tue, 15 Dec 2026 10:16:00 GMT",
+     "summary": "The year hasn’t even ended and the first of the big Wall Street investment banks’ S&P 500 target prices for 2027 are starting to buckle already.",
+     "source": "MarketWatch",
+     "zh": "凯文·沃什 (Kevin Warsh) 领导的美联储令前景蒙上阴影，摩根大通和杰富瑞大幅削减 2027 年标准普尔 500 指数目标"
+    },
+    {
+     "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+     "link": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
+     "pubDate": "Tue, 15 Dec 2026 10:15:42 GMT",
+     "summary": "Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.",
+     "source": "CNBC",
+     "zh": "西方领导人在特朗普 G20 峰会上就乌克兰战争与普京对峙"
+    },
+    {
+     "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+     "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+     "pubDate": "Tue, 15 Dec 2026 10:15:00 GMT",
+     "summary": "“My career was in finance, so I am savvier than many about money.”",
+     "source": "MarketWatch",
+     "zh": "“我们永远不会缺钱”：我和丈夫退休时拥有 300 万美元。为什么我对我们的成功感到内疚？"
+    },
+    {
+     "title": "Michael Burry steps up buying in Hong Kong stocks",
+     "link": "https://seekingalpha.com/news/4682427-michael-burry-steps-up-buying-in-hong-kong-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 05:10:09 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "迈克尔·伯里 (Michael Burry) 加大买入港股力度"
+    },
+    {
+     "title": "美银基金经理调查：无视AI风险， 投资者12月继续增持股市，做多美元重登最拥挤交易",
+     "link": "https://wallstreetcn.com/articles/3788155",
+     "pubDate": "Tue, 15 Dec 2026 18:00:49 +0800",
+     "summary": "全球投资者对经济软着陆的信心进一步增强，股票配置持续走高，现金持仓则降至历史低位。尽管AI泡沫和相关信用风险已成为市场最受关注的尾部风险，基金经理仍在12月延续对风险资产的乐观押注。 美国银行（Bank of America）周二发布的12月基金经理月度调查显示， 59%的受访者预计经济将实现软着陆，高于11月的50%；仅4%预计出现硬着陆。全球股票配置升至高于历史均值一个标准差的水平，现金持仓则降至3.5%，处于美银定义的“超低”水平。 资金配置方面，做多美元时隔近两年重返最拥挤交易榜首，做多半导体和防御性资产紧随其后。与此同时，净33%的受访者认为黄金被低估，比例创调查历史纪录。 不过，乐",
+     "source": "华尔街见闻",
+     "zh": "美银基金经理调查：无视AI风险， 投资者12月继续增持股市，做多美元重登最拥挤交易"
+    },
+    {
+     "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+     "link": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
+     "pubDate": "Tue, 15 Dec 2026 10:00:01 GMT",
+     "summary": "CNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.",
+     "source": "CNBC",
+     "zh": "埃克森美孚告诉参议员拟议的石油暴利税将提高燃料成本"
+    },
+    {
      "title": "Webuy to take 49% stake in Malaysia’s Hongly Group",
      "link": "https://seekingalpha.com/news/4682464-webuy-to-take-49-stake-in-malaysias-hongly-group?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 15 Dec 2026 04:59:03 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Webuy将收购马来西亚鸿利集团49%股权"
+    },
+    {
+     "title": "明年业绩大反转 35股上榜 12股上涨空间超40%（附名单）",
+     "link": "https://finance.eastmoney.com/news/1345,202612153955854596.html",
+     "pubDate": "Tue, 15 Dec 2026 17:56:47 +0800",
+     "summary": "三大板块被看好。 金科股份 巨量封跌停 继昨日放量跌停后， 金科股份 （000656）今天（12月15日）再度重挫，全天保持一字跌停态势，收盘封单超过912万手。截至收盘，该股报0.7元/股，且已经连续15个交易日低于面值，面值退市风险高悬。 除了 金科股份 ， *ST发展 、 荣盛发展 等地产股最新收盘价也均跌破面值。其中， *ST发展 最新收盘价为0.72元/股，且连续4个跌停板； 荣盛发展 最新收盘价0.8元/股，今天跌停。此外， 绿地控股 、 福星股份 、 ST云城 等20多只地产股股价在1元至2元之间。 业绩反转预期浓 三大板块被看好 岁末年初，A股市场或将上演一波估值切换行情。所谓",
+     "source": "东方财富资讯",
+     "zh": "明年业绩大反转 35股上榜 12股上涨空间超40%（附名单）"
     },
     {
      "title": "浦东建设：公司中标多项重大项目合计金额13.55亿元",
@@ -2297,14 +2361,6 @@
      "zh": "英伟达芯片走私案中被指控的中国高管辞职"
     },
     {
-     "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
-     "link": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
-     "pubDate": "Tue, 15 Dec 2026 09:50:26 GMT",
-     "summary": "Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.",
-     "source": "CNBC",
-     "zh": "西方领导人在特朗普 G20 峰会上就乌克兰战争与普京对峙"
-    },
-    {
      "title": "高盛下调美国2027年增长预测，衰退概率升至20%",
      "link": "https://wallstreetcn.com/articles/3788143",
      "pubDate": "Tue, 15 Dec 2026 17:49:02 +0800",
@@ -2337,14 +2393,6 @@
      "zh": "为什么甲骨文的盈利好于预期可能为人工智能行业带来好消息"
     },
     {
-     "title": "公募冠军争夺战：胜负在下半场",
-     "link": "http://www.eeo.com.cn/2026/1215/1126811.shtml",
-     "pubDate": "Tue, 15 Dec 2026 17:32:00 +0800",
-     "summary": "下半年以来的市场震荡与风格转换，重塑了基金年度业绩排行榜，也改变了这场排名争夺战的胜负逻辑。上半年比拼的是谁能赚得更多，下半年比拼的则是谁能留住更多收益。",
-     "source": "经济观察网",
-     "zh": "公募冠军争夺战：胜负在下半场"
-    },
-    {
      "title": "Wall Street futures advance ahead of key PPI inflation reading",
      "link": "https://seekingalpha.com/news/4682461-wall-street-futures-advance-ahead-of-key-ppi-inflation-reading?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 15 Dec 2026 04:27:06 -0500",
@@ -2353,12 +2401,20 @@
      "zh": "华尔街期货在关键 PPI 通胀数据公布前上涨"
     },
     {
-     "title": "一纸停收通知，搅动千亿槟榔产业",
-     "link": "http://www.eeo.com.cn/2026/1215/1126701.shtml",
-     "pubDate": "Tue, 15 Dec 2026 17:21:07 +0800",
-     "summary": "槟榔被列为一类致癌物已二十余年，健康风险早有定论，监管持续收紧。一边是千亿产业背后产地农户的高度依赖，一边是公共健康底线不容退让。千亿槟榔产业，归处和出路到底在哪？",
-     "source": "经济观察网",
-     "zh": "一纸停收通知，搅动千亿槟榔产业"
+     "title": "思特威两个月跌超15% 裘国根一股没卖",
+     "link": "https://finance.eastmoney.com/news/1345,202612153955824078.html",
+     "pubDate": "Tue, 15 Dec 2026 17:24:29 +0800",
+     "summary": "上市公司回购公告透露出不少知名百亿级私募的调仓动作。 思特威（688213）最新公告显示，截至12月11日，裘国根执掌的重阳战略投资旗下产品持有该公司755.4万股，相较10月12日持股数量不变。值得注意的是，在这期间，思特威股价下跌超15%，裘国根一股没卖，可见其对这家公司以及市场中长期走势的信心。 此外， 美畅股份 近期公告显示，截至12月7日，宁泉资产旗下产品现身该公司前十大流通股东名单。Choice数据显示，该公司下半年以来股价震荡回撤。 多位业内人士表示，尽管地缘政治扰动、海外流动性收紧与交易结构再平衡带来短期波动，但不少企业的盈利修复仍在逐步兑现，叠加政策积极信号的持续释放，A股结",
+     "source": "东方财富资讯",
+     "zh": "思特威两个月跌超15% 裘国根一股没卖"
+    },
+    {
+     "title": "2连板后突然变脸！大单猛砸 劲旅环境放量跌停 股民：“是被我买崩了的吗”",
+     "link": "https://finance.eastmoney.com/news/1345,202612153955817543.html",
+     "pubDate": "Tue, 15 Dec 2026 17:19:03 +0800",
+     "summary": "12月15日14时43分， 劲旅环境 (001230)放量跌停，报14.59元，当日成交3.01亿元，换手率18.31%，近5日涨8.96%，最新市值27亿元。 此前，该股12月11日、14日连续2个交易日均录得涨停。 对此，有网友在其股吧表示：“根本顶不住”“进来就吃了个跌停”“是被我买崩了的吗”...... 消息面上，公司昨晚发布股票交易异常波动公告，公司股票于12月11日和12月14日连续二个交易日收盘价格涨幅偏离值累计达到20.99%，经核查公司前期披露信息不存在需要更正补充之处，经营情况及内外部经营环境未发生重大变化。 公开资料显示， 劲旅环境 主营业务是环卫服务及环卫装备制造，正在",
+     "source": "东方财富资讯",
+     "zh": "2连板后突然变脸！大单猛砸 劲旅环境放量跌停 股民：“是被我买崩了的吗”"
     },
     {
      "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
@@ -2369,20 +2425,20 @@
      "zh": "自黄仁勋重新担任首席执行官以来，英伟达股价抹去了所有涨幅"
     },
     {
-     "title": "UnitedHealth wins dismissal of DOJ’s $2.1B Medicare fraud case",
-     "link": "https://seekingalpha.com/news/4682419-unitedhealth-wins-dismissal-of-dojs-21b-medicare-fraud-case?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 04:09:43 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "UnitedHealth 赢得驳回司法部 2.1B 美元医疗保险欺诈案"
+     "title": "英伟达罕见放宽付款条件 允许亚马逊收到芯片后一年内完成付款",
+     "link": "https://stock.eastmoney.com/news/11228,202612153955793489.html",
+     "pubDate": "Tue, 15 Dec 2026 16:53:14 +0800",
+     "summary": "英伟达 似乎正在改变其在芯片交付方面的条款。据悉，该公司与客户 亚马逊 签署了一份协议， 允许 亚马逊 先收到 英伟达 芯片，然后延期付款 。 知情人士透露， 英伟达 根据另一份协议，还给予Meta公司 90天的芯片付款期限 。这两笔交易都有别于英伟达传统的钱货两讫原则，这可能意味着正在放宽交易条款以锁定顶级客户。 英伟达此前几乎不会提供这样的条件，因为其芯片对于 人工智能 公司来说供不应求。目前尚不清楚英伟达在哪些芯片上做出了这样的承诺，也没有关于交易规模的更多细节。 分析师认为，英伟达放宽付款条件一方面有助于维持超大规模云服务提供商的GPU采购速度，但另一方面， 更长的应收账款周期可能会对",
+     "source": "东方财富资讯",
+     "zh": "英伟达罕见放宽付款条件 允许亚马逊收到芯片后一年内完成付款"
     },
     {
-     "title": "Biggest stock movers Tuesday: ORCL, PLAY, and more",
-     "link": "https://seekingalpha.com/news/4682459-biggest-stock-movers-tuesday-orcl-play-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 04:02:50 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "周二涨幅最大的股票：ORCL、PLAY 等"
+     "title": "英伟达多重利空压顶！“木头姐”抛不停 “华尔街之狼”直言不符选股标准",
+     "link": "https://stock.eastmoney.com/news/11228,202612153955793760.html",
+     "pubDate": "Tue, 15 Dec 2026 16:52:25 +0800",
+     "summary": "周一，由凯茜·伍德（Cathie Wood，人称“木头姐”）掌舵的方舟投资（Ark Invest） 抛售了价值约530万美元的 英伟达 股票 。 此举正值 英伟达 面临日益严厉的审查、对经营模式进行重大调整以及 AI芯片 市场竞争日益激烈之际。 英伟达 首席执行官黄仁勋上周宣布，公司将开始向部分“区域”云服务商出租芯片，而非出售芯片。 方舟投资周一通过方舟创新ETF（ARKK）出售了42518股英伟达股票。按123.62美元的收盘价计算，此次抛售价值约530万美元。 此次交易延续了方舟投资近期对英伟达的减持操作。 仅本月以来，方舟投资就已减持 英伟达 三次，累计抛售90332股，总价值约为11",
+     "source": "东方财富资讯",
+     "zh": "英伟达多重利空压顶！“木头姐”抛不停 “华尔街之狼”直言不符选股标准"
     },
     {
      "title": "A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
@@ -2391,62 +2447,6 @@
      "summary": "This fund manager will avoid sectors whose revenues are determined by externalities — and bet against the stocks his firm has researched on the long side.",
      "source": "MarketWatch",
      "zh": "一家获胜的欧洲对冲基金分享了它的前五只股票精选——以及它所押注的前景光明的制药公司"
-    },
-    {
-     "title": "Apple智能首批功能在中国正式推出，部分体验接入千问，暂不含Siri AI",
-     "link": "https://wallstreetcn.com/articles/3788127",
-     "pubDate": "Tue, 15 Dec 2026 16:37:32 +0800",
-     "summary": "苹果公司正式向中国用户推送其首批端侧人工智能服务。 12月15日 ，苹果宣布首批 Apple智能 核心功能正式面向中国用户推出。此次更新随 iOS 27.3、iPadOS 27.3和macOS Golden Gate 27.3 系统发布，全面覆盖符合硬件条件的iPhone、iPad和Mac设备，依托苹果自研的生成式模型为用户提供系统级AI体验。 本次更新的核心看点在于本土化合作。 部分Apple智能体验正式接入阿里巴巴旗下的千问大模型 ，用户在系统设置中自行启用后，即可在 Siri、写作工具和视觉智能 三大场景中调用千问的文本与图像理解能力。 需要注意的是， 本次更新暂不包含Siri AI，以",
-     "source": "华尔街见闻",
-     "zh": "Apple智能首批功能在中国正式推出，部分体验接入千问，暂不含Siri AI"
-    },
-    {
-     "title": "韩国“AI for All”服务正式上线，全民免费使用",
-     "link": "https://wallstreetcn.com/articles/3788147",
-     "pubDate": "Tue, 15 Dec 2026 16:37:27 +0800",
-     "summary": "韩国正将AI服务从科技产品推向公共基础设施，试图让全体国民都能便捷使用本土AI智能体。 12月15日，韩国科学技术信息通信部主导的公私合作项目“全民AI”（AI for All）正式向公众开放。 SK电讯、KT和Kakao三家本土科技巨头分别推出A.ll、eeumcube和Dr.TalkTalk三款AI智能体，用户可通过手机应用、网站、电话、短信、即时通讯软件及电视等多种渠道免费使用，部分服务甚至无需下载专门应用。 此次上线的服务不再局限于传统聊天机器人的信息查询和文本生成，还具备一定的任务执行能力，可帮助用户办理公共证件、预订火车票、查询福利资格，甚至代为拨打电话和预约。 不过，服务上线后不",
-     "source": "华尔街见闻",
-     "zh": "韩国“AI for All”服务正式上线，全民免费使用"
-    },
-    {
-     "title": "创业板探底回升午后翻红，科创50逆势上涨，半导体、机器人拉升，恒科指跌超1%，MiniMax午后跳水大跌12%",
-     "link": "https://wallstreetcn.com/articles/3788107",
-     "pubDate": "Tue, 15 Dec 2026 16:34:28 +0800",
-     "summary": "12月15日，A股三大指数涨跌不一，全天探底回升，创业板指、深证成指午后翻红，此前一度跌超1%，科创50指数低开高走，盘中一度涨超1%，午后维持涨势，得益于权重股中芯国集、寒武纪等走高，半导体产业链的拉升。板块方面，人形机器人、半导体、先进封装、固态电池、汽车整车、燃气涨幅居前，旅游及景区、保险、影视院线、白酒、农林牧渔走弱。光模块、电路板、光通信、光芯片等算力硬件股午后回暖。 港股全天维持弱势，早盘低开低走，恒指、恒科指双双跌超1%，午后延续疲态，恒科指仍跌超1%，恒生生物科技一度大跌超3%，权重科网股、生物医药等板块下挫，腾讯、美团、阿里跌超1%；算力硬件局部回暖，剑桥科技、兆易创新翻红，",
-     "source": "华尔街见闻",
-     "zh": "创业板探底回升午后翻红，科创50逆势上涨，半导体、机器人拉升，恒科指跌超1%，MiniMax午后跳水大跌12%"
-    },
-    {
-     "title": "Trump touts $500 billion India trade deal as &apos;one of the biggest ever.&apos; Here are 3 big takeaways",
-     "link": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
-     "pubDate": "Tue, 15 Dec 2026 08:33:48 GMT",
-     "summary": "Despite the enthusiastic announcements from both sides, details around the deal are scant.",
-     "source": "CNBC",
-     "zh": "特朗普将 5000 亿美元的印度贸易协议称为“有史以来最大的协议之一”。这里有 3 个要点"
-    },
-    {
-     "title": "Treasury yields steady as traders brace for wholesale inflation data",
-     "link": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
-     "pubDate": "Tue, 15 Dec 2026 07:26:04 GMT",
-     "summary": "Treasury yields steadied as traders looked ahead to the latest producer price inflation print for November.",
-     "source": "CNBC",
-     "zh": "交易员等待批发通胀数据，国债收益率稳定"
-    },
-    {
-     "title": "大摩Wilson：美联储鹰派立场见顶，美股第二次抄底机会来了",
-     "link": "https://wallstreetcn.com/articles/3788139",
-     "pubDate": "Tue, 15 Dec 2026 15:25:11 +0800",
-     "summary": "市场回调往往伴随着预期重置，而在悲观情绪占据上风时，机会也可能悄然出现。 摩根士丹利首席美股策略师、首席投资官Mike Wilson在周一发布的每周策略报告中表示， 12月美联储议息会议释放的信号表明，鹰派立场可能已经见顶。他建议投资者把握当前回调带来的“第二次绝佳买点”。 值得注意的是，他早在11月就曾提出类似观点，但此后的市场表现并未印证这一判断。 Wilson认为，上周四标普500指数的大幅下跌并非基本面恶化的新信号，而是对三周前恐慌性抛售低点的一次技术性回测。尽管美联储本次加息25个基点，点阵图也维持鹰派基调，但2年期美债收益率却从11月高点4.89%回落至4.78%，反映债券市场已经",
-     "source": "华尔街见闻",
-     "zh": "大摩Wilson：美联储鹰派立场见顶，美股第二次抄底机会来了"
-    },
-    {
-     "title": "The case of the time-travelling CVs",
-     "link": "https://www.ft.com/content/fa2f3a8b-f163-450c-8f5e-8eadc8d00521?syn-25a6b1a6=1",
-     "pubDate": "Tue, 15 Dec 2026 05:00:28 GMT",
-     "summary": "We are all trying to market ourselves to a world that keeps shifting beneath our feet",
-     "source": "Financial Times",
-     "zh": "穿越时空的简历案例"
     }
    ]
   },
@@ -2582,7 +2582,7 @@
      "pubDate": "Sun, 13 Dec 2026 23:16:38 EST",
      "summary": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected beha",
      "source": "ScienceDaily",
-     "zh": "钻石不会永远保持八倍音速"
+     "zh": "钻石不可能永远保持八倍音速"
     },
     {
      "title": "Nearly 3 in 4 deceased NFL players had a degenerative brain disease, study estimates",

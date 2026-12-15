@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-12-15T10:09:22.449Z",
+  "generatedAt": "2026-12-15T10:29:26.040Z",
   "count": 40,
   "items": [
+    {
+      "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
+      "link": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
+      "pubDate": "Tue, 15 Dec 2026 10:16:00 GMT",
+      "content": "The year hasn’t even ended and the first of the big Wall Street investment banks’ S&P 500 target prices for 2027 are starting to buckle already.",
+      "source": "FED",
+      "category": "美联储"
+    },
+    {
+      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+      "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "pubDate": "Tue, 15 Dec 2026 10:15:00 GMT",
+      "content": "“My career was in finance, so I am savvier than many about money.”",
+      "source": "US",
+      "category": "全球综合"
+    },
     {
       "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
       "link": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
@@ -65,22 +81,6 @@
       "content": "The latest bout of weakness in the U.S. stock market Monday pushed major indexes like the S&P 500 and the Nasdaq Composite past a critical, make-or-break threshold.",
       "source": "US",
       "category": "美股市场"
-    },
-    {
-      "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
-      "link": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
-      "pubDate": "Mon, 14 Dec 2026 21:39:00 GMT",
-      "content": "Fresh production delays are in stock for Boeing, this time impacting a new model of one of its most storied, and massive, airplanes.",
-      "source": "US",
-      "category": "美股市场"
-    },
-    {
-      "title": "Oracle’s shares jump after earnings beat and new cloud deals",
-      "link": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
-      "pubDate": "Mon, 14 Dec 2026 21:30:00 GMT",
-      "content": "New cloud contracts with Google and Meta are giving investors confidence in Oracle’s AI push",
-      "source": "US",
-      "category": "全球综合"
     },
     {
       "title": "Jobless claims fall to lowest level since mid-May",

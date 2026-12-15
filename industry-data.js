@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/15 11:31:43",
+ "generated_at": "2026/12/15 11:51:52",
  "recent_days": 7,
  "industries": [
   {
@@ -9,14 +9,6 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
-    {
-     "title": "即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待",
-     "link": "https://zhidx.com/p/620387.html",
-     "pubDate": "Tue, 15 Dec 2026 11:27:59 +0800",
-     "summary": "随着内容进入常态化批量产出阶段，大家对工具也有了新的诉求。它需要贴合真实的创作习惯，能够快速调取本地素材，承接重复性事务，打通不同软件的协作链路，以稳定算力支撑批量制作，同时配套灵活的资源规则，适配项目时紧时松的节奏。 即梦桌面端正式对外推出，面向短剧漫剧创作者、影视设计从业者、各类内容机构，产品围绕高性能本地创作、Computer Use本地Agent、团队实时协作三大方向完成能力迭代。与此同时，即梦携手英特尔、联想，推出软硬一体创作一体机方案，搭建“云端生成+本地创作+专业后期”的端云协同工作模式。平台同步上线订阅积分延期卡权益，从软件功能、硬件配套到算力资源规则，全方位匹配现阶段内容生产",
-     "source": "智东西",
-     "zh": "即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待"
-    },
     {
      "title": "2899元起！vivo S70系列发布，4K、3D Live拍摄黑科技拉满，全系8000mAh电池",
      "link": "https://zhidx.com/p/620308.html",
@@ -192,6 +184,14 @@ window.INDUSTRY_DATA = {
      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st",
      "source": "MIT Tech Review AI",
      "zh": "Doctors are getting paid $500 an hour to create AI clones of themselves"
+    },
+    {
+     "title": "这场具身“图灵测试”，把机器人丢进了真实荒野",
+     "link": "https://zhidx.com/p/619981.html",
+     "pubDate": "Mon, 14 Dec 2026 17:58:56 +0800",
+     "summary": "智东西 作者 | 许丽思 编辑 | 漠影 今年以来，国内机器人量产的消息频频刷屏，连马斯克前两天都公开感慨， 目前不知道除了中国以外，有哪家公司能把机器人制造规模做上去。 但在密集的演示之外，很多看起来惊艳的动作，背后仍依赖提前采集场地数据、针对性训练和反复调试。一旦把机器人放进完全陌生的真实环境，撤掉人工干预的「拐杖」， 它们究竟能独立完成多少工作？ 70多年前，英国数学家艾伦·图灵提出了著名的 「图灵测试」， 试图通过机器与人类的交流判断机器是否具备智能。现在，AI加速进入物理世界，行业也需要一场 面向真实物理环境的「图灵测试」 ， 检验机器人的自主感知、决策、行动和解决问题能力。 这正是",
+     "source": "智东西",
+     "zh": "这场具身“图灵测试”，把机器人丢进了真实荒野"
     },
     {
      "title": "BAIR at CDC 2026",
@@ -434,30 +434,6 @@ window.INDUSTRY_DATA = {
      "zh": "Defence spending reshapes the commercial satcom market – Novaspace"
     },
     {
-     "title": "Smartphone shipments to fall by 13.9% to 1072.4 million units in 2026, as ASP rises by a record 27.5% to $596",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/omdia-141226.shtml",
-     "pubDate": "Mon, 14 Dec 2026 09:11:44 GMT",
-     "summary": "Global smartphone shipments will decline 8.4% year-over-year (YoY) to 982.5 million units in 2027, falling below 1 billion units for the first time since surpassing that threshold in 2013, forecasts Omdia. The global average selling price (ASP) of smartphones is projected to rise 6.7% to an all-time",
-     "source": "Semiconductor Today",
-     "zh": "Smartphone shipments to fall by 13.9% to 1072.4 million units in 2026, as ASP rises by a record 27.5% to $596"
-    },
-    {
-     "title": "Enphase demos IQ SST technology converting 34.5kVAC to 800VDC for AI data centers",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/emphase-141226.shtml",
-     "pubDate": "Mon, 14 Dec 2026 08:56:16 GMT",
-     "summary": "Enphase Energy Inc of Fremont, CA, USA (which supplies microinverter-based solar and battery systems) has demonstrated its IQ Solid-State Transformer (IQ SST), converting 34.5kVAC to 800VDC for next-generation AI data centers, with 342 power modules operating as a single system under distributed con",
-     "source": "Semiconductor Today",
-     "zh": "Enphase demos IQ SST technology converting 34.5kVAC to 800VDC for AI data centers"
-    },
-    {
-     "title": "Renesas files counterclaims against Navitas",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/renesas-mavitas-141226.shtml",
-     "pubDate": "Mon, 14 Dec 2026 08:41:28 GMT",
-     "summary": "Together with its subsidiary Transphorm Inc, Renesas Electronics Corp of Tokyo, Japan has filed counterclaims against Navitas Semiconductor Corp of Torrance, CA, USA in response to the lawsuits filed in the US District Court for the Eastern District of Texas by Navitas against Renesas on 10 August 1",
-     "source": "Semiconductor Today",
-     "zh": "Renesas files counterclaims against Navitas"
-    },
-    {
      "title": "Architecting AI Factories: What The Next AI Stack Makes Possible",
      "link": "https://semiengineering.com/architecting-ai-factories-what-the-next-ai-stack-makes-possible/",
      "pubDate": "Mon, 14 Dec 2026 08:01:43 +0000",
@@ -496,6 +472,22 @@ window.INDUSTRY_DATA = {
      "summary": "Researchers at Pivotal Research, MATS, George Washington University, and Intelligence Security Laboratories (ISL) published “Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels.” Abstract excerpt “We evaluated the capability of six open-weights models to autonom",
      "source": "Semiconductor Engineering",
      "zh": "Sandboxed AI Agents Discover GPU Side Channels For Communication"
+    },
+    {
+     "title": "CEO Interview with Margot Blouin of Cadstrom",
+     "link": "https://semiwiki.com/ceo-interviews/377305-ceo-interview-with-margot-blouin-of-cadstrom/",
+     "pubDate": "Sun, 13 Dec 2026 18:00:58 +0000",
+     "summary": "Margot Blouin is Founder and CEO of Cadstrom, the continuous AI validation platform for PCB design. A computer hardware engineer by training, she spent nearly six years at Microsoft as the first program manager for Azure Quantum, where she launched its cloud quantum computing service, and before tha",
+     "source": "SemiWiki",
+     "zh": "CEO Interview with Margot Blouin of Cadstrom"
+    },
+    {
+     "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
+     "link": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders/",
+     "pubDate": "Fri, 11 Dec 2026 23:00:00 +0000",
+     "summary": "Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military business. The post Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders"
     }
    ]
   },
@@ -594,6 +586,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Nio previews all-new ET5 Touring's interior with design cues from ES8",
+     "link": "https://cnevpost.com/2026/12/15/nio-previews-all-new-et5-tourings-interior/",
+     "pubDate": "Tue, 15 Dec 2026 03:31:27 +0000",
+     "summary": "The all-new ET5T's interior takes design cues from the ES8 large SUV, including the dashboard layout and door-mounted seat controls. Read the full article on CnEVPost .",
+     "source": "CnEVPost",
+     "zh": "Nio previews all-new ET5 Touring's interior with design cues from ES8"
+    },
+    {
      "title": "Nio Firefly now allows existing owners to upgrade standard-range batteries to long-range packs",
      "link": "https://cnevpost.com/2026/12/15/nio-firefly-allows-upgrade-standard-range-batteries-long-range/",
      "pubDate": "Tue, 15 Dec 2026 02:46:15 +0000",
@@ -647,7 +647,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 15 Dec 2026 00:00:56 +0000",
      "summary": "The UK’s first public BYD Flash Charger is headed to Manchester, where BYD says drivers will be able to add 223 miles of range in five minutes – provided they’re driving a Denza Z9GT . more…",
      "source": "Electrek",
-     "zh": "BYD’s 5-minute EV chargers are coming to the UK"
+     "zh": "比亚迪的 5 分钟电动汽车充电器即将登陆英国"
     },
     {
      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
@@ -746,14 +746,6 @@ window.INDUSTRY_DATA = {
      "zh": "China reforms car consumption tax collection, poised to boost consumption"
     },
     {
-     "title": "Tesla adds China to FSD subscription regions while local site still only offers $9,540 buyout",
-     "link": "https://cnevpost.com/2026/12/14/tesla-site-adds-china-fsd-subscription-regions/",
-     "pubDate": "Mon, 14 Dec 2026 06:44:02 +0000",
-     "summary": "Tesla's English support page shows China has been added to the list of markets where monthly FSD (Supervised) subscriptions are available. Read the full article on CnEVPost .",
-     "source": "CnEVPost",
-     "zh": "Tesla adds China to FSD subscription regions while local site still only offers $9,540 buyout"
-    },
-    {
      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
      "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
      "pubDate": "Sun, 13 Dec 2026 17:05:00 +0000",
@@ -793,6 +785,14 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "The EU Can Meet Its First Aviation Targets on Sustainable Synthetic Fuels, New Global Analysis Suggests",
+     "link": "https://cleantechnica.com/2026/12/14/the-eu-can-meet-its-first-aviation-targets-on-sustainable-synthetic-fuels-new-global-analysis-suggests/",
+     "pubDate": "Tue, 15 Dec 2026 03:47:05 +0000",
+     "summary": "A new T&E study finds that announced global production capacity for synthetic sustainable aviation fuels projects (also called e-SAF or e-kerosene) has grown by almost 30% since June 2025, with 20 new large scale projects in less than two years. The global e-SAF pipeline now counts 78 large-scale pr",
+     "source": "CleanTechnica",
+     "zh": "The EU Can Meet Its First Aviation Targets on Sustainable Synthetic Fuels, New Global Analysis Suggests"
+    },
     {
      "title": "7 Solar Facts Every New Policymaker Needs to Know",
      "link": "https://cleantechnica.com/2026/12/14/7-solar-facts-every-new-policymaker-needs-to-know/",
@@ -848,14 +848,6 @@ window.INDUSTRY_DATA = {
      "summary": "Assessing the global project pipeline, offtake and policy dynamics The global e-SAF project pipeline is expanding fast enough that the debate is no longer if e-SAF will reach the market by 2030, but where it will be produced. While Europe still holds the largest project pipeline on paper, it has ...",
      "source": "CleanTechnica",
      "zh": "The Global e-SAF Outlook"
-    },
-    {
-     "title": "Sierra Club Sounds Alarm on Congressional Passage of Supersonic Aviation Bill, Citing Climate & Health Risks",
-     "link": "https://cleantechnica.com/2026/12/14/sierra-club-sounds-alarm-on-congressional-passage-of-supersonic-aviation-bill-citing-climate-health-risks/",
-     "pubDate": "Mon, 14 Dec 2026 23:29:25 +0000",
-     "summary": "WASHINGTON, D.C. — Today, Congress passed the Supersonic Aviation Modernization Act, which will require the FAA to quickly advance commercial supersonic flight despite the lack of data supporting its safety, putting our climate and public health at risk. Aircraft are the most carbon intensive means ",
-     "source": "CleanTechnica",
-     "zh": "Sierra Club Sounds Alarm on Congressional Passage of Supersonic Aviation Bill, Citing Climate & Health Risks"
     },
     {
      "title": "China’s Shale Oil Bet Pays Off",
@@ -935,7 +927,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 13:51:45 +0000",
      "summary": "An international research team has used a paired-module approach to quantify snow and frost-related energy losses in southern Norway. Its findings show that the widely used Marion snow loss model systematically overestimates losses, particularly under partial snow coverage. The post Rooftop PV study",
      "source": "pv magazine",
-     "zh": "Rooftop PV study finds snow, frost can reduce winter solar yield by nearly 17%"
+     "zh": "屋顶光伏研究发现雪、霜会使冬季太阳能发电量减少近 17%"
     },
     {
      "title": "Solar recycling looks to the next generation of PV technology",
@@ -991,7 +983,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 12:45:50 +0000",
      "summary": "The European Union (EU) has selected seven solar PV projects in Finland and one solar-plus-storage facility in Bulgaria to receive €38.18 million (US$41 million) of funding.",
      "source": "PV Tech",
-     "zh": "EU awards cross-border tender deals to 500MW solar PV capacity"
+     "zh": "欧盟授予500MW太阳能光伏产能跨境招标协议"
     },
     {
      "title": "US government opens tariff probes into imported batteries, energy storage systems",
@@ -1007,7 +999,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 12:00:12 +0000",
      "summary": "The US Department of Commerce has been conducting a national security investigation into battery imports for over a month and now seeks public comment.",
      "source": "Energy Storage News",
-     "zh": "US Department of Commerce seeks comments in Section 232 National Security Investigation on battery imports"
+     "zh": "美国商务部就电池进口232国家安全调查征求意见"
     },
     {
      "title": "Greenko begins construction of 1.6 GW pumped storage project in India",
@@ -1031,7 +1023,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 11:36:49 +0000",
      "summary": "Energy consultancy Rystad Energy expects 467GW of new solar PV capacity additions in 2027, a “return to growth” of 4% after 2026 saw a market contraction.",
      "source": "PV Tech",
-     "zh": "Rystad Energy forecasts ‘return to growth’ for solar PV in 2027 and end of ‘duck curve’"
+     "zh": "Rystad Energy预测太阳能光伏将于2027年“恢复增长”并结束“鸭子曲线”"
     }
    ]
   },
@@ -1047,7 +1039,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 22:32:01 +0000",
      "summary": "Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned.",
      "source": "STAT News",
-     "zh": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap"
+     "zh": "太平洋西北地区爆发的双重流感增加了令人担忧的基因交换的风险"
     },
     {
      "title": "STAT+: ASH highlights: Data on a drug for a rare blood vessel disorder and a look at ‘financial toxicity’",
@@ -1074,12 +1066,12 @@ window.INDUSTRY_DATA = {
      "zh": "STAT+: Relay Therapeutics drug shrinks lesions in patients with rare blood vessel disorder"
     },
     {
-     "title": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing",
+     "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
      "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
      "pubDate": "Mon, 14 Dec 2026 15:05:00 -0500",
      "summary": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie&rsquo;s blockbuster biologic Skyrizi, lifting Oruka&rsquo;s market value past $7 billion.",
      "source": "BioPharma Dive",
-     "zh": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing"
+     "zh": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing"
     },
     {
      "title": "Bristol Myers’ latest setback puts its future in cardiovascular medicine in question",
@@ -1103,7 +1095,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 19:34:13 +0000",
      "summary": "It took Sanofi just six weeks to lock up biopharma’s biggest deal in more than three years. Financial documents filed on Monday show how Sanofi’s new CEO Belén Garijo went from a dinner in Paris ...",
      "source": "Endpoints News",
-     "zh": "How Sanofi and Insmed negotiated their lightning-fast $41B deal"
+     "zh": "赛诺菲 (Sanofi) 和 Insmed 如何快速达成 41B 美元交易"
     },
     {
      "title": "Cabaletta halts its autoimmune CAR-T program following patient death",
@@ -1183,7 +1175,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 11:28:04 +0000",
      "summary": "Scientists at Oxford and Radboud University have developed new experimental models to study vivax malaria infection, transmission, and relapse, creating opportunities to accelerate vaccine and treatment development. The post New Vivax Malaria Research Model Paves the Way to Test Vaccines and Treatme",
      "source": "GEN",
-     "zh": "New Vivax Malaria Research Model Paves the Way to Test Vaccines and Treatments"
+     "zh": "新的间日疟疾研究模型为测试疫苗和治疗方法铺平了道路"
     },
     {
      "title": "The expanding role of testing in clinical trial design",
@@ -1199,7 +1191,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 05:00:00 -0500",
      "summary": "How early risk assessments can help cell and gene therapy developers avoid regulatory delays.",
      "source": "BioPharma Dive",
-     "zh": "From risk to readiness: Building safety evidence before submission"
+     "zh": "从风险到准备就绪：提交前建立安全证据"
     },
     {
      "title": "StockWatch: Inventiva Shares Crater as Readability Setback Pushes Back Timing of Topline Data",
@@ -1215,7 +1207,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 12 Dec 2026 15:00:05 +0000",
      "summary": "About one-third of adults with SCD develop pulmonary hypertension, chronic kidney disease, or both, which puts them at higher risk of hospitalization and death. Led by investigators at the University of Maryland School of Medicine, the study reports a 34% reduction in hospitalizations, deaths, and e",
      "source": "GEN",
-     "zh": "Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Disease"
+     "zh": "红波：新研究显示血液交换对患有镰状细胞病的成年人有益"
     },
     {
      "title": "Parkinson’s-Related Protein Changes Linked to Early Cognitive Decline and Potential Drug Targets",
@@ -1263,7 +1255,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 21:57:22 +0000",
      "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the s",
      "source": "NASA",
-     "zh": "NASA Invites Media to Boeing’s Starliner Launch"
+     "zh": "美国宇航局邀请媒体观看波音公司的星际客机发射"
     },
     {
      "title": "On this day in space! Dec. 14, 1962: NASA's Mariner 2 spacecraft flies by Venus to make the 1st successful interplanetary flyby",
@@ -1279,7 +1271,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 20:36:19 +0000",
      "summary": "SpaceX test-fired its Super Heavy booster ahead of the next Starship test flight, which could occur as soon as Dec. 20. The company is also gearing up for the first Starship launch from Florida.",
      "source": "Space.com",
-     "zh": "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)"
+     "zh": "SpaceX 发射超级重型火箭，欢迎不同的星舰助推器抵达佛罗里达州进行第一次太空海岸发射（视频、照片）"
     },
     {
      "title": "Cyclones Spinning in Opposite Directions",
@@ -1287,7 +1279,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 19:08:48 +0000",
      "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the i",
      "source": "NASA",
-     "zh": "Cyclones Spinning in Opposite Directions"
+     "zh": "旋风分离器沿相反方向旋转"
     },
     {
      "title": "Avengers: Doomsday homework guide: 7 essential post-Endgame movies and shows to watch before Doom arrives",
@@ -1327,7 +1319,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 14:44:48 +0000",
      "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
      "source": "NASA",
-     "zh": "NASA Data to Discovery Challenge"
+     "zh": "NASA 数据发现挑战"
     },
     {
      "title": "ILRS Member Kazakhstan Joins the Artemis Accords",
@@ -1343,7 +1335,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 05:05:00 +0000",
      "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
      "source": "NASA",
-     "zh": "APOD: 2026 December 14 – Wings of the Seagull Nebula"
+     "zh": "APOD：2026 年 12 月 14 日——海鸥星云之翼"
     },
     {
      "title": "Record Heat in California’s Coastal Waters",
@@ -1359,7 +1351,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
      "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
      "source": "Spaceflight Now",
-     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
+     "zh": "SpaceX 的 Starship Super Heavy 助推器抵达佛罗里达州进行发射前测试"
     },
     {
      "title": "NASA Eyes Northrop Kick Stage for Artemis Moon Landings",
@@ -1367,7 +1359,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 02:33:29 +0000",
      "summary": "NASA announced plans to work with Northrop Grumman on a kick stage that would give Orion an extra push into low lunar orbit on future Artemis missions. The post NASA Eyes Northrop Kick Stage for Artemis Moon Landings appeared first on Payload .",
      "source": "Payload",
-     "zh": "NASA Eyes Northrop Kick Stage for Artemis Moon Landings"
+     "zh": "美国宇航局关注诺斯罗普阿耳忒弥斯登月启动阶段"
     },
     {
      "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
@@ -1375,7 +1367,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
      "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
      "source": "Spaceflight Now",
-     "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
+     "zh": "SpaceX 为太空军发射卫星以帮助追踪空中目标"
     },
     {
      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
@@ -1383,7 +1375,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sun, 13 Dec 2026 16:59:26 +0000",
      "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026",
      "source": "NASA",
-     "zh": "随着美国宇航局签署创纪录年份，哈萨克斯坦加入阿耳忒弥斯协议"
+     "zh": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year"
     },
     {
      "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
@@ -1399,7 +1391,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sun, 13 Dec 2026 12:59:40 +0000",
      "summary": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
      "source": "Spaceflight Now",
-     "zh": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy"
+     "zh": "观看直播：首艘前往佛罗里达州发射的星舰助推器在肯尼迪发射"
     },
     {
      "title": "What comes next for the Space Development Agency",
@@ -1407,7 +1399,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 12 Dec 2026 01:10:18 +0000",
      "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews .",
      "source": "SpaceNews",
-     "zh": "What comes next for the Space Development Agency"
+     "zh": "太空发展局的下一步是什么"
     },
     {
      "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
@@ -1415,7 +1407,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
      "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "BepiColombo的MPO和MMO在水星轨道成功分离，为调试活动做准备"
+     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
     },
     {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
@@ -1423,7 +1415,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 13:27:41 +0000",
      "summary": "Space Force officials gathered in Orlando, FL this week for the annual Spacepower Conference among budget fights on the Hill. The post Space Force Lays Out War Plans as Budget Fight Drags On appeared first on Payload .",
      "source": "Payload",
-     "zh": "随着预算斗争的持续，太空部队制定了战争计划"
+     "zh": "Space Force Lays Out War Plans as Budget Fight Drags On"
     },
     {
      "title": "Amazon Leo Signs Launch Deal with Relativity Space",
@@ -1431,7 +1423,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 12:58:56 +0000",
      "summary": "Launch is big business—even, apparently, for companies who’ve yet to reach orbit. The post Amazon Leo Signs Launch Deal with Relativity Space appeared first on Payload .",
      "source": "Payload",
-     "zh": "Amazon Leo Signs Launch Deal with Relativity Space"
+     "zh": "亚马逊 Leo 与 Relativity Space 签署启动协议"
     },
     {
      "title": "NATO DIANA Backs Dozens of Space Startups",
@@ -1439,7 +1431,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 07:00:00 +0000",
      "summary": "NATO looks to be preparing for a fight—don’t tell Putin. The post NATO DIANA Backs Dozens of Space Startups appeared first on Payload .",
      "source": "Payload",
-     "zh": "NATO DIANA Backs Dozens of Space Startups"
+     "zh": "北约戴安娜支持数十家太空初创公司"
     },
     {
      "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
@@ -1479,7 +1471,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 10 Dec 2026 02:03:43 +0000",
      "summary": "The NROL-53 mission saw a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base occurred at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
      "source": "Spaceflight Now",
-     "zh": "SpaceX launches classified payload for the National Reconnaissance Office"
+     "zh": "SpaceX 为国家侦察办公室发射机密有效载荷"
     }
    ]
   },
@@ -1511,7 +1503,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 15:59:49 -0500",
      "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
      "source": "BleepingComputer",
-     "zh": "Official Windows Mailbird installer compromised to push malware"
+     "zh": "官方 Windows Mailbird 安装程序遭到破坏以推送恶意软件"
     },
     {
      "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
@@ -1519,7 +1511,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 20:49:59 GMT",
      "summary": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
      "source": "Dark Reading",
-     "zh": "StormBamboo Uses Nepali Disaster to Phish Tibetans"
+     "zh": "StormBamboo 利用尼泊尔灾难对藏人进行网络钓鱼"
     },
     {
      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
@@ -1527,7 +1519,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 14:32:22 -0500",
      "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
      "source": "BleepingComputer",
-     "zh": "Python fastcore 关键缺陷在披露 5 个月后仍未修复"
+     "zh": "Critical Python fastcore flaw unpatched 5 months after disclosure"
     },
     {
      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
@@ -1551,7 +1543,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 11:36:17 -0500",
      "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
      "source": "BleepingComputer",
-     "zh": "Akira 勒索软件在全球范围内摧毁了 300 台服务器和域名"
+     "zh": "Akira ransomware disrupted in global takedown of 300 servers, domains"
     },
     {
      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
@@ -1567,7 +1559,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 15:33:19 GMT",
      "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.",
      "source": "Dark Reading",
-     "zh": "Shai-Hulud Returns, This Time Targeting AI Agents"
+     "zh": "Shai-Hulud 回归，这次的目标是 AI 代理"
     },
     {
      "title": "Backup is now a security control: Building the 2027 MSP stack",
@@ -1583,7 +1575,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 14:27:10 +0000",
      "summary": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "Suspected Kazu Ransomware Operator Arrested in Morocco"
+     "zh": "Kazu 勒索软件嫌疑人在摩洛哥被捕"
     },
     {
      "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
@@ -1599,7 +1591,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 09:04:56 -0500",
      "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
      "source": "BleepingComputer",
-     "zh": "Microsoft 365 漏洞让黑客在网络钓鱼电子邮件中欺骗 100 多个品牌"
+     "zh": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails"
     },
     {
      "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
@@ -1615,7 +1607,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 18:46:33 +0530",
      "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with In",
      "source": "The Hacker News",
-     "zh": "研究人员确定 Kryptos Logic 是掠夺者间谍软件攻击中使用的零日漏洞的供应商"
+     "zh": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks"
     },
     {
      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
@@ -1687,7 +1679,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 13:07:34 +0000",
      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a",
      "source": "Krebs on Security",
-     "zh": "受制裁的交易所 Cryptomus 重塑品牌，采用僵尸网络模式"
+     "zh": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model"
     },
     {
      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
@@ -1695,7 +1687,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 09 Dec 2026 00:42:14 +0000",
      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from v",
      "source": "Krebs on Security",
-     "zh": "Microsoft 修补了 1,300 多个缺陷，并警告 Exchange 零日漏洞"
+     "zh": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day"
     }
    ]
   },
@@ -1705,6 +1697,38 @@ window.INDUSTRY_DATA = {
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "华尔街押注：明年美股大涨20%",
+     "link": "https://www.huxiu.com/article/4913600.html?f=rss",
+     "pubDate": "Tue, 15 Dec 2026 11:33:17 +0800",
+     "summary": "本文来自微信公众号： 财联社 ，作者：史正丞 时值年末，经历了近两个月令人心惊胆战的科技股抛售后，华尔街各大投行又来给股民们“画饼”了。 据媒体周一统计，高盛、摩根士丹利、摩根大通、美国银行、德意志银行、瑞银、巴克莱、法国巴黎银行和法国兴业银行等九家欧美金融巨头，对2027年底标普500指数的平均目标点位略高于8500点，意味着美股较当前水平仍有约20%的上涨空间。 作为对比，去年这个时候，华尔街各大投行普遍预计美股将在2026年上涨10%左右。 今年上半年，在人工智能投资热潮的推动下，美股一度轻松超越了这一目标。然而，随着秋季抛售潮席卷市场，截至发稿，标普500指数年内涨幅仅剩约3.5%，有",
+     "source": "虎嗅",
+     "zh": "华尔街押注：明年美股大涨20%"
+    },
+    {
+     "title": "公关之所以比市场老实，是因为穷",
+     "link": "https://www.huxiu.com/article/4913595.html?f=rss",
+     "pubDate": "Tue, 15 Dec 2026 11:31:38 +0800",
+     "summary": "本文来自微信公众号： 一口老炮 ，作者：杨丁Frank，题图来自：视觉中国 01 前段时间，我看可隆花钱找了一大堆媒体，解读了自己和胡歌的第三部品牌短片&ldquo;拯救梅准备&rdquo;，我当时就很纳闷，这都2026年了，这种预算怎么还能批得出来？这些公司的老板知道下面人在这么花钱吗？ 于是，我又开始犯贱了，在一个快消品行业的聚会上，我问了几个老板一个问题，如果你们公司市场的人，做完一个案例之后，花钱去买媒体内容，吹嘘自己的案例，然后再拿给你看，你会有何感想？ 这些老板马上变脸，妈的，他们要敢这么干，我回去就把他们开了。 事实上，这种花钱肯定自己的行为，在市场营销领域一直是家常便饭，甚至是",
+     "source": "虎嗅",
+     "zh": "公关之所以比市场老实，是因为穷"
+    },
+    {
+     "title": "七彩虹 COLORFIRE 灵创 Mini Pro 迷你主机即将上市，基于 \"Gorgon Halo\"",
+     "link": "https://www.ithome.com/1/041/947.htm",
+     "pubDate": "Tue, 15 Dec 2026 03:22:30 GMT",
+     "summary": "IT之家 12 月 15 日消息，七彩虹 (Colorful) 今日宣布将于 12 月 17 日 14:00 与 AMD、京东合作举行 COLORFIRE 灵创 Mini Pro“超级 AI 智能体主机”的新品上市品鉴会。 这款迷你主机 基于 AMD 锐龙 AI Max+ PRO 495 旗舰 \"Gorgon Halo\" 处理器 ，最高可选 192GB LPDDR5X-8533 内存，支持 AMD PRO 企业级安全架构和可选管理套件。 从图中可以看出，COLORFIRE 灵创 Mini Pro 正面提供 1 个 USB-C、2 个 USB-A、1 个音频插孔、1 个 SD 读卡器。 相关阅读",
+     "source": "IT之家",
+     "zh": "七彩虹 COLORFIRE 灵创 Mini Pro 迷你主机即将上市，基于 \"Gorgon Halo\""
+    },
+    {
+     "title": "三星 Galaxy Z Fold9/Ultra 国际版折叠手机曝光，深灰色打头阵",
+     "link": "https://www.ithome.com/1/041/946.htm",
+     "pubDate": "Tue, 15 Dec 2026 03:21:44 GMT",
+     "summary": "IT之家 12 月 15 日消息，科技媒体 SamMobile 昨日（12 月 14 日）发布博文，报道称三星国际版 Galaxy Z Fold9 和 Galaxy Z Fold9 Ultra 两款手机已现身数据库， 分别为 SM-F981B 和 SM-F986B。 IT之家援引博文介绍，Galaxy Z Fold9 系列沿用 Z Fold8 系列命名规则，后缀 B 代表国际版，主要覆盖中国、美国、加拿大、韩国以外的绝大多数地区。 颜色方面，消息称 Galaxy Z Fold9 系列都将提供黑色选项，不过预估沿用 Z Fold8 系列所用的石墨色或相近的深灰色。 Z Fold8 系列所用的石墨",
+     "source": "IT之家",
+     "zh": "三星 Galaxy Z Fold9/Ultra 国际版折叠手机曝光，深灰色打头阵"
+    },
     {
      "title": "北美独立站复购邮件拉不动，是投放成本太高还是邮件策略有问题？",
      "link": "https://www.baijing.cn/question/639434",
@@ -1730,12 +1754,12 @@ window.INDUSTRY_DATA = {
      "zh": "雪茄吧六年开店翻八倍，这门生意真赚钱吗？"
     },
     {
-     "title": "公关之所以比市场老实，是因为穷",
-     "link": "https://www.huxiu.com/article/4913595.html?f=rss",
-     "pubDate": "Tue, 15 Dec 2026 11:14:48 +0800",
-     "summary": "本文来自微信公众号： 一口老炮 ，作者：杨丁Frank 关于这个话题，我群里有个群友说了一段很实在的话。 “我干了活做的广告搞的活动，除了让用户看到，还得让老板知道同行对我干的活是很认可的，我是很牛逼的，这样子才能保住饭碗。顺带还能向行业证明，我们市场部是很牛的”。 所以年底各种广告案例评选活动，大公司市场部都会积极报名参加，出钱赞助。 “01 前段时间，我看可隆花钱找了一大堆媒体，解读了自己和胡歌的第三部品牌短片“拯救梅准备”，我当时就很纳闷，这都2026年了，这种预算怎么还能批得出来？这些公司的老板知道下面人在这么花钱吗？ 于是，我又开始犯贱了，在一个快消品行业的聚会上，我问了几个老板一个",
-     "source": "虎嗅",
-     "zh": "公关之所以比市场老实，是因为穷"
+     "title": "甲骨文：微软退租的 GPU 集群快速售出，还多赚了 12%",
+     "link": "https://www.ithome.com/1/041/942.htm",
+     "pubDate": "Tue, 15 Dec 2026 03:14:39 GMT",
+     "summary": "IT之家 12 月 15 日消息，甲骨文（Oracle）在当地时间周一的季度财报电话会议上证实，微软已终止了一份使用甲骨文云服务的大型合同。 不过，这家数据库与云计算巨头表示，得益于市场对 GPU 的旺盛需求，他们最终依然实现了盈利。 在电话会上，甲骨文联席首席执行官克莱 · 马古尔克（Clay Magouyrk）指出，“甲骨文与微软有着长期的合作历史。”这或许不假，但双方的关系有时也颇为紧张。毕竟，作为竞争对手，两家公司在几乎所有主要领域（包括数据库、营销和财务规划）都销售着相互竞争的企业软件和 SaaS 产品。 然而，当微软选择不续签一个大型 GPU 集群的合同时，马古尔克暗示甲骨文才是最",
+     "source": "IT之家",
+     "zh": "甲骨文：微软退租的 GPU 集群快速售出，还多赚了 12%"
     },
     {
      "title": "长得一模一样等于不好吃？餐饮业正在逃离“复制粘贴”",
@@ -1746,12 +1770,28 @@ window.INDUSTRY_DATA = {
      "zh": "长得一模一样等于不好吃？餐饮业正在逃离“复制粘贴”"
     },
     {
+     "title": "大众汽车被印度追税 12 亿美元：申诉遭法院驳回，80 年才能赚回来",
+     "link": "https://www.ithome.com/1/041/940.htm",
+     "pubDate": "Tue, 15 Dec 2026 03:11:20 GMT",
+     "summary": "IT之家 12 月 15 日消息，据路透社 12 月 14 日报道，印度法院当地时间周一驳回了大众汽车针对一项 12 亿美元 （IT之家注：现汇率约合 80.42 亿元人民币） 税款要求的上诉。 印度当局称大众汽车 12 年来被分到了错误的进口商品类别，从而规避了更高的关税。此次追税是印度有史以来最大的未付进口税金额。 在裁决中，印度孟买高等法院表示， 税务机关可以继续对大众汽车展开调查 ，实质上允许印度税务机关审查最久至 12 年前的进口货物。 报道提到，大众汽车将其所面临的这一争议形容为其印度业务的“生死攸关”问题。大众汽车否认所有关于错误分类进口的指控。该公司表示，这 12 年的期限不合",
+     "source": "IT之家",
+     "zh": "大众汽车被印度追税 12 亿美元：申诉遭法院驳回，80 年才能赚回来"
+    },
+    {
      "title": "教育难在，知识能被传递，疼痛不能",
      "link": "https://www.huxiu.com/article/4913592.html?f=rss",
      "pubDate": "Tue, 15 Dec 2026 11:10:29 +0800",
      "summary": "本文来自微信公众号： 散人懂四六 ，作者：飞哥爱思考 你管不着 昨天晚上吃过饭，我招呼大家来吃水果。 我拿了一把平时切蔬菜的长刀，切了一个橙子。上五年级的姐姐在旁边看着，觉得很好玩，伸手就要把刀抢过去。 我说： 不行不行，我得先告诉你怎么切。 大概是怕切到自己的手，她不愿意用手扶橙子，而是把刀刃放在橙子上，两只手按住刀背，试图一下子把橙子切开。 圆滚滚的橙子在刀下面并不那么听话。 我在旁边给她讲怎么按住橙子，控制刀尖轻轻划出小口，再以此固定一点点加力，避免刀在光滑的橙子表皮上打滑。她很快就学会了其中一个动作，觉得很好玩。 等到橙子已经切成了两半、再往下切的时候，她仍然执着于刚刚学会的那个动作。",
      "source": "虎嗅",
      "zh": "教育难在，知识能被传递，疼痛不能"
+    },
+    {
+     "title": "蔚来公布全新 ET5T 座舱预告：主驾零重力座椅、天际屏、氛围灯上车",
+     "link": "https://www.ithome.com/1/041/939.htm",
+     "pubDate": "Tue, 15 Dec 2026 03:08:39 GMT",
+     "summary": "IT之家 12 月 15 日消息，今天（15 日）上午，蔚来汽车公布了全新 ET5T 的部分座舱设计，号称“流光溢彩，温润如玉，跃级而来”。 IT之家从官方的预告图中获悉，新车将采用全新样式的扁形方向盘和橙色缝线座椅，主驾座椅还将支持零重力功能。车内多处配备氛围灯带，还搭载一块横贯整个中控台的细长形“天际屏”。 车门饰板上，还可看到座椅调节按钮、门板氛围灯和镂空面板音响，集成发光件更显豪华质感。不仅如此，后排座椅还有望支持靠背、坐垫的调节。 就在昨天（14 日），蔚来公布了新车的外观。 12 月 2 日，蔚来联合创始人、总裁秦力洪在 2026 年第三季度财报媒体沟通会上披露，全新 ET5T 将",
+     "source": "IT之家",
+     "zh": "蔚来公布全新 ET5T 座舱预告：主驾零重力座椅、天际屏、氛围灯上车"
     },
     {
      "title": "爱诗科技发布新旗舰视频模型PixVerse V7，更在意可控性与规模化生产",
@@ -1768,6 +1808,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 量子商业社 ，作者：奎奎 智驾的账单，正在从车价里挪出来。 12月4日，特斯拉开始向中国大陆符合条件的HW4.0车型分批推送辅助驾驶功能，官网同步下架3.2万元的增强版自动辅助驾驶入口，只留一个选项：6.4万元一次性买断。 四天后的12月8日，“多家车企智驾要收费”冲上热搜。 今天#智驾收费争议再起#成了新的讨论标题。 把时间往前拨两周。 11月25日的小鹏科技日上，何小鹏宣布，图灵AI智驾将于2027年第二季度面向全球新购车用户推出订阅服务，价格待定。 而2024年10月，他说的是“没有Pro、Max这个概念，也没有收费订阅的方式”；2025年3月，他讲的是“不选装、不",
      "source": "虎嗅",
      "zh": "智驾也要迎来VIP和SVIP？"
+    },
+    {
+     "title": "八位堂 GC 蓝牙手柄国行发售：设计灵感源自 GameCube 控制器，本体 269 元",
+     "link": "https://www.ithome.com/1/041/938.htm",
+     "pubDate": "Tue, 15 Dec 2026 03:07:16 GMT",
+     "summary": "IT之家 12 月 15 日消息，八位堂 (8BitDo) 现已启动 GC 蓝牙手柄的国行销售。这一型号 设计灵感源自 GameCube 控制器 ，机身造型、按键布局、哑光表面、外壳纹理均得到继承，本体到手价 269 元。 八位堂 GC 蓝牙手柄 配备霍尔效应传感器线性扳机 、 八角限位 TMR 传感器摇杆 ，内嵌单转子马达， 新增与原版 Z 肩键对称的 ZL 按键 ，并添加了截图按键。 该设备支持三模连接， 兼容 Windows 以及 Nintendo Switch 1/2 ，三维 140.1 × 102.95 × 67.6 (mm)，质量 218.1g。 天猫 八位堂 GC 蓝牙手柄 26",
+     "source": "IT之家",
+     "zh": "八位堂 GC 蓝牙手柄国行发售：设计灵感源自 GameCube 控制器，本体 269 元"
     },
     {
      "title": "mRNA TCE血液瘤全球首秀，背后的关键信号",
@@ -1794,14 +1842,6 @@ window.INDUSTRY_DATA = {
      "zh": "安序源科技：资本宠儿“断粮”四年，累计亏损超1亿美元"
     },
     {
-     "title": "一年5例死亡，自免CAR-T的安全账怎么算？",
-     "link": "https://www.huxiu.com/article/4913588.html?f=rss",
-     "pubDate": "Tue, 15 Dec 2026 11:03:08 +0800",
-     "summary": "本文来自微信公众号： 同写意Biotech ，作者：写意君 自免CAR-T领域再度遭遇安全警示。 12月14日，美国生物技术企业Cabaletta Bio宣布，因肌炎临床试验中出现一例受试者死亡，自愿全面暂停其核心候选产品rese‑cel（resecabtagene autoleucel）整个RESET临床开发项目。 受此消息暴击，Cabaletta股价大跌70.84%，管线发展计划遭遇重大挫折。 而Cabaletta并非今年首家遭遇自身免疫CAR‑T安全危机的企业，今年早些时候，诺华、BMS两家大MNC，也先后暂停自免CAR-T的临床入组，并曝出死亡案例。 接二连三的死亡事件，正在促使行业重",
-     "source": "虎嗅",
-     "zh": "一年5例死亡，自免CAR-T的安全账怎么算？"
-    },
-    {
      "title": "创15年最大单月跌幅：铜的狂热、幻灭与再定价",
      "link": "https://www.tmtpost.com/8240455.html",
      "pubDate": "Tue, 15 Dec 2026 11:01:00 +0800",
@@ -1818,22 +1858,6 @@ window.INDUSTRY_DATA = {
      "zh": "日本手游预约期买量成本涨到多少，才该反过来压素材备货？"
     },
     {
-     "title": "“新”瓶装旧酒：曝部分复产英伟达 GeForce RTX 3070 Ti 显卡采用 2022 年产 GPU 核心",
-     "link": "https://www.ithome.com/1/041/929.htm",
-     "pubDate": "Tue, 15 Dec 2026 02:54:07 GMT",
-     "summary": "IT之家 12 月 15 日消息，台媒 BenchLife.info 今日表示，少数 AIC 复产的 NVIDIA（英伟达）GeForce RTX 3070 Ti 8GB 显卡将 采用具体型号为 \"GA102-150-KDC\" 的核心 。 这一核心由 \"GA102-225\" 更名而来，原本用于更高定位的 GeForce RTX 3080 Ti 显卡。英伟达早前也供应过 GA102 版 GeForce RTX 3070 Ti，那时采用的是 \"GA102-150-A1\" 核心。 报道指出，\"GA102-150-KDC\" 核心 有部分是在 2022 年 14 周左右生产 ，距今已有 4 年以上的历史",
-     "source": "IT之家",
-     "zh": "“新”瓶装旧酒：曝部分复产英伟达 GeForce RTX 3070 Ti 显卡采用 2022 年产 GPU 核心"
-    },
-    {
-     "title": "到手 179 元：小米智能屏显开关 2（双开四键）开售，单火、零火均可用",
-     "link": "https://www.ithome.com/1/041/923.htm",
-     "pubDate": "Tue, 15 Dec 2026 02:45:52 GMT",
-     "summary": "IT之家 12 月 15 日消息，小米智能屏显开关 2（双开四键）于今日正式发布，定价为 198.8 元，到手价 178.92 元。 京东 小米智能屏显开关 2 (双开四键) 178.92 元 直达链接 据IT之家了解，其采用四键双开设计，左下键、右下键默认作为灯控开关直接控制两路灯光负载，左上键、右上键默认为无线开关，可用于触发各类智能家居自动化场景；所有按键均可在米家 App 中自定义名称与功能。 该产品采用 单零火兼容设计 ，接线端标注「N 可选（零）、L 火、L1 灯、L2 灯」，既可以接入零线获得更稳定的常亮体验，也可在老旧房屋没有零线的单火布线环境下直接安装使用，让单火场景也能用上",
-     "source": "IT之家",
-     "zh": "到手 179 元：小米智能屏显开关 2（双开四键）开售，单火、零火均可用"
-    },
-    {
      "title": "Researchers: hackers used a Microsoft .NET flaw to target 80+ federal, state, and municipal government agencies in recent days, including NASA, DOE, and USPTO (Maggie Miller/Politico)",
      "link": "https://www.techmeme.com/261214/p56#a261214p56",
      "pubDate": "Mon, 14 Dec 2026 21:45:01 -0500",
@@ -1842,44 +1866,12 @@ window.INDUSTRY_DATA = {
      "zh": "Researchers: hackers used a Microsoft .NET flaw to target 80+ federal, state, and municipal government agencies in recent days, including NASA, DOE, and USPTO (Maggie Miller/Politico)"
     },
     {
-     "title": "巴菲特遗嘱细节曝光：妻子获 1 亿美元，三个子女每人 2000 万美元",
-     "link": "https://www.ithome.com/1/041/922.htm",
-     "pubDate": "Tue, 15 Dec 2026 02:36:18 GMT",
-     "summary": "IT之家 12 月 15 日消息，沃伦 · 巴菲特的遗嘱明确规定，他的妻子将获得 1 亿美元 （IT之家注：现汇率约合 6.7 亿元人民币） ，三个子女每人将获得 2,000 万美元 （现汇率约合 1.34 亿元人民币） 。此外，这位亿万富翁还为伯克希尔 · 哈撒韦总部的所有长期员工预留了遗产。 巴菲特长期以来一直表示，他庞大财富中超过 99% 的伯克希尔 · 哈撒韦股票将在他死后捐赠给慈善机构，而当地时间周五提交给法院的遗嘱副本，则详细说明了其其余财富的分配方式。 巴菲特的助理黛比 · 博萨内克（Debbie Bosanek）将获得 300 万美元 （现汇率约合 2,010.5 万元人民币）",
-     "source": "IT之家",
-     "zh": "巴菲特遗嘱细节曝光：妻子获 1 亿美元，三个子女每人 2000 万美元"
-    },
-    {
-     "title": "库克和特努斯齐发声：苹果将捐款支持甘肃地震救援和灾后重建工作",
-     "link": "https://www.ithome.com/1/041/921.htm",
-     "pubDate": "Tue, 15 Dec 2026 02:35:35 GMT",
-     "summary": "IT之家 12 月 15 日消息，据应急管理部消息，12 月 14 日 5 时 13 分许，甘肃白银市会宁县发生 5.8 级地震，造成重大人员伤亡。 灾害发生后，苹果 CEO 约翰・特努斯（John Ternus）今日凌晨在微博发文： 甘肃地震造成的破坏令人心痛。Apple 将捐款支持当地帮助受灾社区的组织 。 IT之家注意到，苹果董事会执行主席蒂姆 · 库克（Tim Cook）随后转发该微博，并表示： 我们心系所有受甘肃地震影响的家庭和社区。Apple 将捐款支持救援和灾后重建工作 。 据央视新闻报道，截至 12 月 14 日 17 时 20 分，会宁 5.8 级地震已导致甘肃 60 人遇难",
-     "source": "IT之家",
-     "zh": "库克和特努斯齐发声：苹果将捐款支持甘肃地震救援和灾后重建工作"
-    },
-    {
      "title": "Flipkart 入驻后回款周期 14 天，但物流妥投要 6 天，这账怎么算得过来？",
      "link": "https://www.baijing.cn/question/639432",
      "pubDate": "Tue, 15 Dec 2026 02:32:27 +0000",
      "summary": "刚拿到 Flipkart 卖家后台权限，做手机配件，团队 5 人，起量阶段月预算约 8 万人民币。平台结算显示回款周期 T+14，可实际用 Flipkart 指定物流发孟买、班加罗尔，妥投平均 6 天，遇降雨内涝能拖到 11 天，货款压在途中的时间比账期还长。试过改用第三方仓备货缩短时效，但入库预约排到一周后，卡在履约时效和回款节奏对不上。想确认做 Flipkart 印度站的前辈，是优先压物流时效保评分，还是接受慢妥投换低仓配成本？",
      "source": "白鲸出海",
      "zh": "Flipkart 入驻后回款周期 14 天，但物流妥投要 6 天，这账怎么算得过来？"
-    },
-    {
-     "title": "ROG 龙鳞 2 ACE Mini 鼠标首发：常规版 799 元，Demon1 联名款 899 元",
-     "link": "https://www.ithome.com/1/041/920.htm",
-     "pubDate": "Tue, 15 Dec 2026 02:31:12 GMT",
-     "summary": "IT之家 12 月 15 日消息，华硕 (ASUS) 上月公布的 ROG 龙鳞 2 ACE Mini (Harpe 2 Ace Mini) 鼠标现已启动国行销售。 该型号由华硕与《无畏契约》世界冠军选手 Max \"Demon1\" Mazanov 共同打造，采用面向抓握与指握用户的紧凑型半对称模具， 常规版首发价 799 元 、 Demon1 联名款则是 899 元 。 龙鳞 2 Ace Mini 三维 118.2 × 61.3 × 40.2 (mm)，质量 47g； 配备 ROG AimPoint Pro 65K 传感器 、ROG 100M 光学微动开关；支持三模连接，搭载第二代 ROG Sp",
-     "source": "IT之家",
-     "zh": "ROG 龙鳞 2 ACE Mini 鼠标首发：常规版 799 元，Demon1 联名款 899 元"
-    },
-    {
-     "title": "美团 AI 浏览器 Tabbit 2.0 上线，中文名“页问”同步启用",
-     "link": "https://www.ithome.com/1/041/919.htm",
-     "pubDate": "Tue, 15 Dec 2026 02:28:56 GMT",
-     "summary": "IT之家 12 月 15 日消息，美团 14 日宣布，旗下 AI 浏览器 Tabbit 2.0 版本正式上线，中文名“页问”同时启用。根据介绍，“页问”是为数不多同时满足“贴合产品、朗朗上口、商标能过、域名还买得到”这四个条件的名字。 与此同时，全功能 Linux 版也迎来正式发布。 新版本将 AI 执行环境从云端延伸至本机，推出“本地任务模式”与“妙用”应用搭建功能，用户可直接在电脑上处理大文件、用一句话打造专属桌面小软件；同步上线定制首页、多账户数据隔离与全功能 Linux 客户端，推动 AI 浏览器从“能回答”迈向“帮完成”。 根据介绍，经过数百次更新，Tabbit 浏览器陆续带来了如下",
-     "source": "IT之家",
-     "zh": "美团 AI 浏览器 Tabbit 2.0 上线，中文名“页问”同步启用"
     },
     {
      "title": "北美 AI 应用订阅页素材本地化后转化反而降了，问题出在哪？",
@@ -1901,15 +1893,15 @@ window.INDUSTRY_DATA = {
      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
      "link": "https://taggart-tech.com/edge/",
      "pubDate": "Tue, 15 Dec 2026 01:44:10 +0000",
-     "summary": "Article URL: https://taggart-tech.com/edge/ Comments URL: https://news.ycombinator.com/item?id=50899866 Points: 25 # Comments: 4",
+     "summary": "Article URL: https://taggart-tech.com/edge/ Comments URL: https://news.ycombinator.com/item?id=50899866 Points: 30 # Comments: 4",
      "source": "Hacker News",
-     "zh": "杀死你的宠儿：你的网络边缘需要消失"
+     "zh": "Kill Your Darlings: Your Network Edge Needs to Go"
     },
     {
      "title": "Haiku Activity and Contract Report, November 2026",
      "link": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
      "pubDate": "Tue, 15 Dec 2026 01:41:33 +0000",
-     "summary": "Article URL: https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026 Comments URL: https://news.ycombinator.com/item?id=50899849 Points: 24 # Comments: 6",
+     "summary": "Article URL: https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026 Comments URL: https://news.ycombinator.com/item?id=50899849 Points: 32 # Comments: 7",
      "source": "Hacker News",
      "zh": "Haiku Activity and Contract Report, November 2026"
     },
@@ -1938,12 +1930,12 @@ window.INDUSTRY_DATA = {
      "zh": "Oracle said it immediately sold Microsoft’s abandoned GPUs"
     },
     {
-     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-     "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-     "pubDate": "Tue, 15 Dec 2026 00:41:50 +0000",
-     "summary": "Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/ Comments URL: https://news.ycombinator.com/item?id=50899404 Points: 217 # Comments: 93",
+     "title": "Vaught's Conjecture Is False",
+     "link": "https://hexagonmath.org/2612.01919v1",
+     "pubDate": "Tue, 15 Dec 2026 00:42:17 +0000",
+     "summary": "Article URL: https://hexagonmath.org/2612.01919v1 Comments URL: https://news.ycombinator.com/item?id=50899414 Points: 19 # Comments: 9",
      "source": "Hacker News",
-     "zh": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽"
+     "zh": "Vaught's Conjecture Is False"
     }
    ]
   },
@@ -1968,6 +1960,14 @@ window.INDUSTRY_DATA = {
      "summary": "Ars Technica reports that several developers who left Russia years ago have had their Apple Developer accounts suspended as part of the company’s efforts to comply with new European Union sanctions. Here are the details. more…",
      "source": "9to5Mac",
      "zh": "Report: Apple’s enforcement of EU sanctions hits developers who left Russia years ago"
+    },
+    {
+     "title": "国行 Apple 智能正式发布：这些功能已经准备好",
+     "link": "https://sspai.com/post/118404",
+     "pubDate": "Tue, 15 Dec 2026 10:45:02 +0800",
+     "summary": "iOS 27.3 Beta 带来了姗姗来迟的国行版 Apple 智能，这些细节你值得了解。 查看全文",
+     "source": "少数派",
+     "zh": "国行 Apple 智能正式发布：这些功能已经准备好"
     },
     {
      "title": "UK orders Meta to open WhatsApp to third-party AI agents",
@@ -2015,7 +2015,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 15 Dec 2026 00:28:43 +0000",
      "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Lexar : Meet Lexar Muse, the world’s thinnest portab",
      "source": "9to5Mac",
-     "zh": "9to5Mac Daily：2026 年 12 月 14 日 – iOS 28 和 watchOS 28 传闻"
+     "zh": "9to5Mac Daily: December 14, 2026 – iOS 28 and watchOS 28 rumors"
     },
     {
      "title": "派早报：vivo 发布 vivo S70 系列新机等",
@@ -2063,7 +2063,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 15 Dec 2026 00:02:02 +0100",
      "summary": "Huawei unveiled the Pura X Max earlier this year, and the wide foldable went on sale in China in May. Today, sales figures shared by RD Observation, a blogger who tracks Huawei's foldable sales, show that it has now passed 1.33 million units sold. [#InlinePriceWidget,14607,1#] As of week 48 of 2026 ",
      "source": "GSMArena",
-     "zh": "华为Pura X Max销量突破133万台"
+     "zh": "Huawei Pura X Max sales reportedly pass 1.33 million units"
     },
     {
      "title": "How long do SSDs typically last?",
@@ -2079,7 +2079,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 22:49:57 +0000",
      "summary": "Apple Original Films today announced “Bola,” a new psychological thriller that will be hitting theaters ahead of its global streaming debut in February. Here are the details. more…",
      "source": "9to5Mac",
-     "zh": "Apple TV 宣布推出由伊德里斯·艾尔巴主演和导演的新心理惊悚片"
+     "zh": "Apple TV announces new psychological thriller starring and directed by Idris Elba"
     },
     {
      "title": "In SCOTUS reply, Apple argues Epic injunction never barred its 27% commission",
@@ -2095,7 +2095,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 22:14:17 +0000",
      "summary": "The changes could make it harder for unauthorized gadgets to find their way into your online shopping cart.",
      "source": "Android Authority",
-     "zh": "新的 FCC 规则将改变亚马逊和其他零售商明年列出无线设备的方式"
+     "zh": "New FCC rules will change how Amazon and other retailers list wireless gadgets next year"
     },
     {
      "title": "Claude can now make widgets for your Android home screen",
@@ -2127,7 +2127,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 21:32:01 +0000",
      "summary": "Sadly, potato-quality MMS pics may not be supported.",
      "source": "Android Authority",
-     "zh": "谷歌消息很快就会自动升级人们发送给你的低分辨率照片"
+     "zh": "Google Messages could soon automatically upscale the low-res photos people send you"
     },
     {
      "title": "Here’s your first look at Safety Check in Google Messages",
@@ -2135,7 +2135,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 21:16:33 +0000",
      "summary": "Miss a check-in, and your contact gets your location.",
      "source": "Android Authority",
-     "zh": "Here’s your first look at Safety Check in Google Messages"
+     "zh": "这是您第一次了解 Google Messages 中的安全检查"
     },
     {
      "title": "iOS 27.3 is out with face unlock for the iPhone Duo and a new Health app",
@@ -2151,7 +2151,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 20:58:21 +0000",
      "summary": "Paetina puts a verified name on every listing and tracks each item's past owners, but it leaves inspecting the gear to the sellers.",
      "source": "DPReview",
-     "zh": "Jason Momoa collects Leicas. Now he’s advising a marketplace for used cameras"
+     "zh": "杰森·莫玛 (Jason Momoa) 收藏徕卡相机。现在他正在为二手相机市场提供建议"
     },
     {
      "title": "This Android Find Hub wallet tracker disguises itself as a normal credit card",
@@ -2183,15 +2183,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 18:30:00 +0000",
      "summary": "“Don’t forget to charge your chair batteries” wasn’t on my 2026 bingo card, but the Libernovo Omni Pro changed that. more…",
      "source": "9to5Google",
-     "zh": "Libernovo’s Omni Pro office chair adjusted to me way before I could do the same"
-    },
-    {
-     "title": "Deals: Sony wireless headphones (over-ear and TWS) are on sale at Amazon US",
-     "link": "https://www.gsmarena.com/deals_sony_wireless_headphones_overear_and_tws_are_on_sale_at_amazon_us-news-75901.php",
-     "pubDate": "Mon, 14 Dec 2026 18:49:03 +0100",
-     "summary": "Amazon US has a massive sales campaign that covers most Sony headphones. We’ll skip over the wired headphones since barely any phones have a 3.5mm plug these days and we’ll head straight for the wireless options. The Sony WH-1000XM6 are some of the company’s most popular headphones – they have class",
-     "source": "GSMArena",
-     "zh": "Deals: Sony wireless headphones (over-ear and TWS) are on sale at Amazon US"
+     "zh": "Libernovo 的 Omni Pro 办公椅在我能做同样的事情之前就已经适应了我"
     }
    ]
   },
@@ -2202,52 +2194,84 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "阿里巴巴在杭州拿地 成交价约6亿元",
-     "link": "https://stock.eastmoney.com/news/11231,202612153955601624.html",
-     "pubDate": "Tue, 15 Dec 2026 11:26:15 +0800",
-     "summary": "本文来源：时代周报 12月15日，杭州市余杭区南湖单元5宗地块挂牌成交。浙江土地网成交信息显示， 阿里巴巴 以60048万元底价竞得上述地块，成交楼面价约2947元/平方米。 5宗地块总出让面积约12.73万平方米，总计容建筑面积约20.37万平方米。根据出让要求，竞买人须整体报名、整体竞得。规划用途以 酒店 为主， 酒店 计容建筑面积约15.4万平方米，约占总计容建筑面积的四分之三，另有街区商业、商务办公等配套。5宗地中仅1宗涉及住宅，住宅计容建筑面积上限为2万平方米，占比不足一成。 上述地块位于杭州城西科创大走廊南湖科学中心板块，南侧紧邻地铁16号线南湖站，东侧靠近南湖公园，周边有之江实验",
+     "title": "夏凡捷出任中信建投证券策略联席首席分析师",
+     "link": "https://finance.eastmoney.com/news/11219,202612153955610710.html",
+     "pubDate": "Tue, 15 Dec 2026 11:38:11 +0800",
+     "summary": "12月15日， 中信建投证券 宣布，夏凡捷正式担任 中信建投证券 策略联席首席分析师。简历显示，夏凡捷，本硕毕业于武汉大学金融工程专业，曾任安信证券高级策略分析师，长期从事市场策略、专题研究和资产配置方面的工作。 （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "阿里巴巴在杭州拿地 成交价约6亿元"
+     "zh": "夏凡捷出任中信建投证券策略联席首席分析师"
     },
     {
-     "title": "湖北：AI助力精准应对低温雨雪冰冻天气",
-     "link": "https://finance.eastmoney.com/news/1350,202612153955606068.html",
-     "pubDate": "Tue, 15 Dec 2026 11:24:29 +0800",
-     "summary": "“数字哨兵”全天“站岗”为道路除雪抢时间、“鹰眼”系统秒级锁定隐蔽缺陷让电网巡检更高效、智能体自动生成预警督办信息助力风险早处置……连日来，湖北多地遭遇低温雨雪冰冻灾害，各地各部门积极利用 人工智能 技术 ，推动保供保畅工作更加精准、更加科学。 12月12日凌晨到15日8时，十堰、襄阳等地出现雪或雨夹雪，最大积雪深度达29厘米。 高速公路 是保畅主战场。在湖北交投鄂西北运营公司，有了 人工智能 技术辅助，除雪作业更加有条不紊。原来，雨雪到来前，公司就在所辖十堰区域650多公里 高速公路 的重点桥梁、背阴弯道、隧道出入口等易积雪结冰路段，布设“ 数字哨兵 ”全天“站岗”。 湖北交投鄂西北运营公司",
+     "title": "焦炭开启首轮提涨！煤炭板块催化不断 多股获杠杆资金加仓(名单)",
+     "link": "https://finance.eastmoney.com/news/11822,202612153955610618.html",
+     "pubDate": "Tue, 15 Dec 2026 11:38:01 +0800",
+     "summary": "寒潮推升电煤日耗，焦炭开启首轮提涨， 煤炭 板块催化不断。机构指出，成本中枢上移叠加供需格局改善，煤价有望获得持续支撑。 寒潮推升电煤日耗秦港库存创近五年同期新低 消息面上， 焦炭开启首轮提涨 。据Mysteel消息，12月14日，邢台市场及山东潍坊、滨州、德州、济宁、枣庄等多地市场焦炭价格计划提涨，湿熄焦上调50元/吨，干熄焦上调55元/吨，均自12月16日0时起执行。现货方面，截至12月11日， 焦煤 现货价格已涨至2071.25元/吨，近一周累计上涨1.22%。 需求端来看， 寒潮显著提振取暖及发电用煤需求 。截至12月11日，秦皇岛港5500大卡 动力煤 价格报1023元/吨，周涨11",
      "source": "东方财富股票",
-     "zh": "湖北：AI助力精准应对低温雨雪冰冻天气"
+     "zh": "焦炭开启首轮提涨！煤炭板块催化不断 多股获杠杆资金加仓(名单)"
     },
     {
-     "title": "2027年起消费税调整 跟你我有啥关系？",
-     "link": "https://finance.eastmoney.com/news/11158,202612153955605830.html",
-     "pubDate": "Tue, 15 Dec 2026 11:22:51 +0800",
-     "summary": "买车、买首饰、过年放烟花??这些贴近大众生活的事，将迎来税收政策变化。 2027年1月1日起，部分消费税将进行调整。这一变化，对普通民众的日常生活会带来哪些影响？ 作为消费者，消费环节要缴税吗？ 目前，我国消费税有15个税目，绝大部分都在生产或进口环节征收。这次针对其中5个品类进行调整—— 小 汽车 、 摩托车 、游艇、其他贵重首饰和珠宝玉石，征收环节从生产(进口)端后移到零售端； 烟花爆竹则调整为生产、批发两个环节征收。 那么，消费税调整至零售端，是指买东西需要消费者自己交税吗？ 这点无需担心。我国消费税自1994年起开征，以前基本上是由生产厂家来缴纳，税额计入商品成本，消费者购买商品的钱其",
+     "title": "金证股份子公司金微蓝中标某券商网上营业厅信创项目",
+     "link": "https://finance.eastmoney.com/news/11219,202612153955610826.html",
+     "pubDate": "Tue, 15 Dec 2026 11:37:00 +0800",
+     "summary": "近日， 金证股份 创新业务子公司金微蓝中标某券商网上营业厅 信创 项目。项目将建设券商APP与H5网上营业厅办理入口，配套视频坐席与业务审核平台，为开户、账户服务和预约办理提供全链路服务。 （文章来源：人民财讯）",
      "source": "东方财富股票",
-     "zh": "2027年起消费税调整 跟你我有啥关系？"
+     "zh": "金证股份子公司金微蓝中标某券商网上营业厅信创项目"
     },
     {
-     "title": "瑞声科技：3.2MW/4.5MW档位液冷CDU规模化量产",
-     "link": "https://finance.eastmoney.com/news/11362,202612153955605425.html",
-     "pubDate": "Tue, 15 Dec 2026 11:21:25 +0800",
-     "summary": "12月15日， 瑞声科技 宣布，旗下远地科技ATAHORAN系列3.2MW/4.5MW超高功率集中式液冷CDU正式实现全球规模化交付，成为业内首个完成该档位超大功率CDU量产供应的企业。 （文章来源：界面新闻）",
+     "title": "LV发力高端户外赛道",
+     "link": "https://finance.eastmoney.com/news/1355,202612153955610517.html",
+     "pubDate": "Tue, 15 Dec 2026 11:35:51 +0800",
+     "summary": "当地时间12月14日，路易威登（LOUIS VUITTON）男装创意总监法瑞尔 威廉姆斯 （Pharrell Williams）推出全新男装支线LV LVTITUDE（谐音“latitude”）。该系列将于明年1月1日正式登陆全球门店，并计划保持每年两次的固定更新频率。 在目标客群方面，该系列主要瞄准具备户外生活需求的商务人士。 威廉姆斯 称，新系列试图打破商务与户外两种场景的着装壁垒，以兼顾品牌传统工艺与功能工程设计的产品，满足目标消费者在办公会议与户外活动之间切换的日常需求。 （文章来源：每日经济新闻）",
      "source": "东方财富股票",
-     "zh": "瑞声科技：3.2MW/4.5MW档位液冷CDU规模化量产"
+     "zh": "LV发力高端户外赛道"
     },
     {
-     "title": "传郡科技6亿元杭州拿地",
-     "link": "https://finance.eastmoney.com/news/11261,202612153955605618.html",
-     "pubDate": "Tue, 15 Dec 2026 11:20:15 +0800",
-     "summary": "杭州今日出让2宗地，起拍价36.05亿元。最终，这2宗地均完成出让，成交总金额36.15亿元。 其中，滨江区长河单元宅地被建发以30.14亿元的价格竞得，成交楼面价21064元/平方米，溢价率0.33%。位于余杭区南湖5幅商业类组合用地，被传郡科技（杭州）有限公司以6亿元的价格竞得，成交楼面价2947元/平方米，溢价率0.00%。 据天眼查信息，位于杭州的传郡科技（杭州）有限公司成立于2021年，系 阿里巴巴 集团成员，是一家以从事软件和信息技术服务业为主的企业。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "传郡科技6亿元杭州拿地"
+     "title": "华尔街Anthropic首批覆盖报告发布！“近乎无限增长、迈向奇点首选”，投行夸得要词穷了",
+     "link": "https://wallstreetcn.com/articles/3788112",
+     "pubDate": "Tue, 15 Dec 2026 11:35:16 +0800",
+     "summary": "上市一个月之际，Anthropic迎来华尔街投行首批集中覆盖。 截至目前，覆盖Anthropic的全部17家华尔街投行无一例外给予“买入”或“增持”评级，持有和卖出评级均为零，平均目标价为159美元。其中，高盛、摩根士丹利、摩根大通、花旗、瑞银、杰富瑞和德意志银行七家机构均是 “买入”或“增持”评级，目标价集中在160美元至185美元区间 ，较12月11日121.64美元的收盘价对应约32%至52%的上涨空间。 上述华尔街投行集中发布长达数十页至上百页的深度研报。投行分析师在报告标题中集中给出高规格评价， 瑞银称其拥有“近乎无限的增长”，杰富瑞则将Anthropic列为首选标的，称其正引领行业",
+     "source": "华尔街见闻",
+     "zh": "华尔街Anthropic首批覆盖报告发布！“近乎无限增长、迈向奇点首选”，投行夸得要词穷了"
     },
     {
-     "title": "甲骨文：微软退租的GPU集群快速售出 还多赚了12%",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955605175.html",
-     "pubDate": "Tue, 15 Dec 2026 11:19:16 +0800",
-     "summary": "12 月 15 日消息， 甲骨文 （Oracle）在当地时间周一的季度财报电话会议上证实， 微软 已终止了一份使用 甲骨文 云服务的大型合同 。 不过，这家数据库与 云计算 巨头表示，得益于市场对 GPU 的旺盛需求，他们最终依然实现了盈利。 在电话会上， 甲骨文 联席首席执行官克莱 · 马古尔克（Clay Magouyrk）指出，“甲骨文与 微软 有着长期的合作历史。”这或许不假，但双方的关系有时也颇为紧张。毕竟，作为竞争对手，两家公司在几乎所有主要领域（包括数据库、营销和财务规划）都销售着相互竞争的企业软件和 SaaS 产品。 然而，当 微软 选择不续签一个大型 GPU 集群的合同时，马古",
+     "title": "神州数码两募投项目延期两年至2028年年底，考虑市场需求及技术变化",
+     "link": "https://finance.eastmoney.com/news/11215,202612153955611656.html",
+     "pubDate": "Tue, 15 Dec 2026 11:35:10 +0800",
+     "summary": "12月14日， 神州数码 （000034）发布公告，公司于12月14日审议通过了部分募投项目延期议案，决定对“神州鲲泰生产基地项目”和“ 信创 实验室项目”进行延期，达到预定可使用状态时间从2026年12月26日调整至 2028年12月26日 。 截至2026年9月30日，神州鲲泰生产基地项目总投资6.54亿元、拟投入募集资金5.78亿元、已累计投入金额1.98亿元、实际投资进度 34.36% ； 信创 实验室项目总投资3.31亿元、拟投入募集资金2.39亿元、已累计投入金额1.57亿元、实际投资进度 65.38% 。 延期后，尚未使用的募集资金将结合项目实际建设、研发及设备采购进度分阶段合理",
      "source": "东方财富股票",
-     "zh": "甲骨文：微软退租的GPU集群快速售出 还多赚了12%"
+     "zh": "神州数码两募投项目延期两年至2028年年底，考虑市场需求及技术变化"
+    },
+    {
+     "title": "中国稀土集团增资至约94.7亿 增幅约9365%",
+     "link": "https://finance.eastmoney.com/news/1416,202612153955610431.html",
+     "pubDate": "Tue, 15 Dec 2026 11:35:01 +0800",
+     "summary": "天眼查App显示，近日， 中国稀土 集团有限公司发生工商变更，注册资本由1亿人民币增至约94.7亿人民币，增幅约9365%。 中国稀土 集团有限公司成立于2021年12月，法定代表人为刘雷云，经营范围包括稀有 稀土 金属矿采选、稀有 稀土 金属冶炼、 有色金属 压延加工等。股东信息显示，该公司由 中国铝业 集团有限公司、中国五矿股份有限公司、赣州工业投资控股集团有限公司等共同持股。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "中国稀土集团增资至约94.7亿 增幅约9365%"
+    },
+    {
+     "title": "China&apos;s economy shows continued weakness in November as key economic indicators disappoint",
+     "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+     "pubDate": "Tue, 15 Dec 2026 03:30:00 GMT",
+     "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
+     "source": "CNBC",
+     "zh": "China&apos;s economy shows continued weakness in November as key economic indicators disappoint"
+    },
+    {
+     "title": "11月份一线城市房价同比转涨！",
+     "link": "http://www.eeo.com.cn/2026/1215/1125910.shtml",
+     "pubDate": "Tue, 15 Dec 2026 11:26:22 +0800",
+     "summary": "12月15日，国家统计局发布数据显示，2026年11月份，70个大中城市中，一线城市商品住宅销售价格环比涨跌互现，同比由降转涨；二三线城市商品住宅销售价格环比降幅与上月相同，同比降幅继续收窄。 一线城市商品住宅销售价格同比由降转涨 11月份，一线城市新建商品住宅销售价格环比由上月持平转为上涨0.1%。其中，上海、广州和深圳分别上涨0.4%、0.1%和0.3%，北京下降0.2%。二手住宅销售价格环比由上月上涨0.2%转为下...",
+     "source": "经济观察网",
+     "zh": "11月份一线城市房价同比转涨！"
+    },
+    {
+     "title": "Putin’s appearance at G20 overshadows Trump’s Miami summit",
+     "link": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1",
+     "pubDate": "Tue, 15 Dec 2026 03:20:46 GMT",
+     "summary": "Russian president’s hardline comments condemned by European leaders",
+     "source": "Financial Times",
+     "zh": "Putin’s appearance at G20 overshadows Trump’s Miami summit"
     },
     {
      "title": "Read the email threatening to end the Lakers&apos; TV deal",
@@ -2256,14 +2280,6 @@ window.INDUSTRY_DATA = {
      "summary": "Charter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.",
      "source": "CNBC",
      "zh": "Read the email threatening to end the Lakers&apos; TV deal"
-    },
-    {
-     "title": "China&apos;s economy shows continued weakness in November as key economic indicators disappoint",
-     "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-     "pubDate": "Tue, 15 Dec 2026 03:06:55 GMT",
-     "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
-     "source": "CNBC",
-     "zh": "China&apos;s economy shows continued weakness in November as key economic indicators disappoint"
     },
     {
      "title": "The defence show open to the US, North Korea and Iran",
@@ -2322,14 +2338,6 @@ window.INDUSTRY_DATA = {
      "zh": "500亿、6GW！选址亚利桑那沙漠，马斯克的顶尖算力集群Colossus 3获批"
     },
     {
-     "title": "国家统计局：11月份经济运行总体平稳 向新向优态势明显",
-     "link": "http://www.eeo.com.cn/2026/1215/1125832.shtml",
-     "pubDate": "Tue, 15 Dec 2026 10:41:11 +0800",
-     "summary": "各地区各部门认真贯彻落实党中央和国务院决策部署，坚持稳中求进工作总基调，扎实推动高质量发展，生产供给平稳增长，市场销售规模扩大，对外贸易快速增长，就业物价总体稳定，新质生产力引领带动作用增强，国民经济运行总体平稳，动能向新、结构向优态势明显。",
-     "source": "经济观察网",
-     "zh": "国家统计局：11月份经济运行总体平稳 向新向优态势明显"
-    },
-    {
      "title": "中国11月社零同比增0.5%，线上及服务消费持续发力，汽车仍是最大拖累",
      "link": "https://wallstreetcn.com/articles/3788108",
      "pubDate": "Tue, 15 Dec 2026 10:39:57 +0800",
@@ -2346,20 +2354,12 @@ window.INDUSTRY_DATA = {
      "zh": "中国11月规模以上工业增加值同比 4.6%，装备制造业贡献突出"
     },
     {
-     "title": "2027见闻历，财经人的桌面必备“神历”",
-     "link": "https://wallstreetcn.com/articles/3782813",
-     "pubDate": "Tue, 15 Dec 2026 10:24:56 +0800",
-     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
-     "source": "华尔街见闻",
-     "zh": "2027见闻历，财经人的桌面必备“神历”"
-    },
-    {
      "title": "Dave & Buster’s expects over $30M in Q4 free cash flow as cost savings rise to $45M",
      "link": "https://seekingalpha.com/news/4682397-dave-and-buster-s-expects-over-30m-in-q4-free-cash-flow-as-cost-savings-rise-to-45m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 14 Dec 2026 21:15:20 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Dave & Buster’s 预计第四季度自由现金流将超过 3000 万美元，成本节省将增至 4500 万美元"
+     "zh": "Dave & Buster’s expects over $30M in Q4 free cash flow as cost savings rise to $45M"
     },
     {
      "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
@@ -2394,14 +2394,6 @@ window.INDUSTRY_DATA = {
      "zh": "Oracle projects FY2027 revenue of $90B+ and raises non-GAAP EPS outlook to $8.10+ as it expects ~(-$5B) free cash flow in 2H FY2027"
     },
     {
-     "title": "Putin’s appearance at G20 overshadows Trump’s Miami summit",
-     "link": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1",
-     "pubDate": "Tue, 15 Dec 2026 01:03:07 GMT",
-     "summary": "Russian president’s hardline comments condemned by European leaders",
-     "source": "Financial Times",
-     "zh": "Putin’s appearance at G20 overshadows Trump’s Miami summit"
-    },
-    {
      "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
      "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
      "pubDate": "Tue, 15 Dec 2026 01:00:00 GMT",
@@ -2415,7 +2407,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 19:50:11 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "特朗普寻求将美国原油运往中国进行炼油的协议，分析师对此表示怀疑"
+     "zh": "Analysts skeptical as Trump seeks deal to ship U.S. crude oil to China for refining"
     },
     {
      "title": "Nscale explored Ionic Digital merger in recent days - Reuters",
@@ -2431,7 +2423,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 15 Dec 2026 00:07:00 GMT",
      "summary": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
      "source": "MarketWatch",
-     "zh": "为什么甲骨文的盈利好于预期可能为人工智能行业带来好消息"
+     "zh": "Why Oracle’s earnings beat could bring good news for the AI trade"
     },
     {
      "title": "UK fintech hiring growth slows in 2026",
@@ -2455,7 +2447,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 21:22:08 +0000",
      "summary": "The long-elusive burial chamber of King Sahure has been discovered within an ancient pyramid in Egypt.",
      "source": "Live Science",
-     "zh": "4,500-year-old burial chamber of pharaoh finally discovered in Egyptian pyramid, fixing a nearly 200-year-old mistake"
+     "zh": "埃及金字塔终于发现4500年前的法老墓室，修复了近200年的错误"
     },
     {
      "title": "'Like the dinosaur had died the day before': Newfound predator with short arms had extremely well-preserved 'killing claw'",
@@ -2479,7 +2471,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 18:00:00 +0000",
      "summary": "When it comes to longevity, scientists argue that physical activity gives you more bang for your buck than a healthy diet.",
      "source": "Science News",
-     "zh": "运动是一剂良药"
+     "zh": "Exercise is a potent medicine"
     },
     {
      "title": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
@@ -2503,7 +2495,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 16:00:00 +0000",
      "summary": "A drop in overall drug overdose deaths began in 2022, while fentanyl-related deaths peaked in 2023 before plunging over 50 percent among adolescents.",
      "source": "Science News",
-     "zh": "美国因吸毒过量死亡的儿童人数大幅下降"
+     "zh": "The number of U.S. kids dying from drug overdoses has fallen sharply"
     },
     {
      "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
@@ -2527,7 +2519,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 08:19:35 EST",
      "summary": "A popular class of diabetes medications may protect the heart in ways that go far beyond lowering blood sugar and promoting weight loss. Researchers have demonstrated for the first time in humans that an SGLT2 inhibitor can significantly reduce inflammatory cell clusters implicated in cardiovascular",
      "source": "ScienceDaily",
-     "zh": "Common diabetes drug fights heart-damaging inflammation in just two weeks"
+     "zh": "普通糖尿病药物在短短两周内就能对抗损害心脏的炎症"
     },
     {
      "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
@@ -2535,7 +2527,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 08:02:35 EST",
      "summary": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The proposed planet is distinct from the larger and ",
      "source": "ScienceDaily",
-     "zh": "一颗质量是地球两倍的行星可能隐藏在海王星之外"
+     "zh": "A planet up to twice Earth’s mass may be hiding beyond Neptune"
     },
     {
      "title": "An automated spaghetti fork? A centrifugal birthing device? No wonder these inventions never made it off the drawing board",
@@ -2551,7 +2543,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 11:00:00 +0000",
      "summary": "The only known examples of Viking sleighs were found in the Oseberg ship burial in 1904.",
      "source": "Live Science",
-     "zh": "古斯塔夫森的雪橇：拥有 1,200 年历史的雄伟雪橇，适合维京女王"
+     "zh": "Gustafson's sleigh: 1,200-year-old majestic snow transportation fit for a Viking queen"
     },
     {
      "title": "5 things Stanford scientists say you’re getting wrong about protein",
@@ -2559,7 +2551,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 05:31:34 EST",
      "summary": "From protein-packed potato chips to fortified bottled water, America’s obsession with protein has reached extraordinary levels. But Stanford Medicine experts say the science may not justify the hype, especially since most Americans already consume plenty of protein.",
      "source": "ScienceDaily",
-     "zh": "斯坦福大学科学家认为你对蛋白质的误解有五件事"
+     "zh": "5 things Stanford scientists say you’re getting wrong about protein"
     },
     {
      "title": "Diamonds aren’t forever at eight times the speed of sound",
@@ -2591,7 +2583,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sun, 13 Dec 2026 00:47:04 EST",
      "summary": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
      "source": "ScienceDaily",
-     "zh": "呕吐物化石揭示了侏罗纪海怪的秘密生活"
+     "zh": "Fossilized vomit reveals the secret lives of Jurassic sea monsters"
     },
     {
      "title": "From Earth, a new view of the universe",
@@ -2599,7 +2591,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 13:55:00 -0500",
      "summary": "With National Science Foundation support, MIT researchers are adapting fusion experiments to investigate stellar reactions and improve understanding of how stars form elements.",
      "source": "MIT News",
-     "zh": "从地球看宇宙的新视角"
+     "zh": "From Earth, a new view of the universe"
     },
     {
      "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
@@ -2615,7 +2607,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 16:15:03 +0000",
      "summary": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine",
      "source": "Quanta Magazine",
-     "zh": "人工智能雪崩继续席卷数学"
+     "zh": "The AI Avalanche Continues to Sweep Over Math"
     },
     {
      "title": "We may have spotted the first exomoons",
@@ -2631,7 +2623,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 16:00:00 +0000",
      "summary": "Multiple breeds of roller pigeons do spontaneous backflips, even in the air. The cause may be a broken gene.",
      "source": "Science News",
-     "zh": "这个基因让滚轴鸽子能够后空翻"
+     "zh": "This gene makes roller pigeons do backflips"
     },
     {
      "title": "An AI ‘smellorator’ serves up made-to-order scents",
@@ -2663,7 +2655,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 10 Dec 2026 15:00:00 +0000",
      "summary": "In February, the Trump administration rescinded a rule to regulate greenhouse gas emissions if they pose a health threat. This is researchers’ response.",
      "source": "Science News",
-     "zh": "Evidence for climate change’s impact on health continues to mount"
+     "zh": "气候变化对健康影响的证据持续增加"
     },
     {
      "title": "A second person has died from alpha-gal syndrome",

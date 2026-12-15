@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/15 07:52:05",
+ "generated_at": "2026/12/15 08:11:57",
  "recent_days": 7,
  "industries": [
   {
@@ -641,6 +641,14 @@
    "total": 5,
    "items": [
     {
+     "title": "BYD’s 5-minute EV chargers are coming to the UK",
+     "link": "https://electrek.co/2026/12/14/byd-5-minute-ev-chargers-are-coming-to-the-uk/",
+     "pubDate": "Tue, 15 Dec 2026 00:00:56 +0000",
+     "summary": "The UK’s first public BYD Flash Charger is headed to Manchester, where BYD says drivers will be able to add 223 miles of range in five minutes – provided they’re driving a Denza Z9GT . more…",
+     "source": "Electrek",
+     "zh": "BYD’s 5-minute EV chargers are coming to the UK"
+    },
+    {
      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
      "link": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
      "pubDate": "Mon, 14 Dec 2026 23:13:28 +0000",
@@ -695,14 +703,6 @@
      "summary": "Lucid Motors (LCID) issued a recall affecting nearly 28,000 Air sedans due to a potentially faulty front passenger airbag, but this one will require a visit to a service center. more…",
      "source": "Electrek",
      "zh": "Lucid (LCID) recalls nearly 28,000 Air EVs, and a software update won’t fix this one"
-    },
-    {
-     "title": "Energy Dept has forced WA to pay $43m to keep a nonworking coal plant open",
-     "link": "https://electrek.co/2026/12/14/energy-dept-again-forces-was-last-coal-plant-open-costing-43m-for-nothing/",
-     "pubDate": "Mon, 14 Dec 2026 18:53:46 +0000",
-     "summary": "The Department of Energy has issued a fifth illegal “emergency” order forcing Centralia coal plant in Washington to remain open, nearly a year after its planned retirement. The orders have cost ratepayers at least $43 million and counting, causing electricity prices to increase amid a global energy ",
-     "source": "Electrek",
-     "zh": "Energy Dept has forced WA to pay $43m to keep a nonworking coal plant open"
     },
     {
      "title": "Vay is bringing its remotely driven cars to robotaxi country",
@@ -841,6 +841,22 @@
    "total": 9,
    "items": [
     {
+     "title": "Trinidad Is Feeding Its LNG Plant and Starving Its Chemical Industry",
+     "link": "https://oilprice.com/Energy/Natural-Gas/Trinidad-Is-Feeding-Its-LNG-Plant-and-Starving-Its-Chemical-Industry.html",
+     "pubDate": "Mon, 14 Dec 2026 18:00:00 -0600",
+     "summary": "Trinidad and Tobago no longer produces enough natural gas to run both its LNG export terminal and the ammonia and methanol plants on which its economy was built. Output has fallen to 2.4 billion cubic feet a day from a peak of 4.4 billion in 2014, according to the government's 2027 budget statement.",
+     "source": "OilPrice",
+     "zh": "Trinidad Is Feeding Its LNG Plant and Starving Its Chemical Industry"
+    },
+    {
+     "title": "The Global e-SAF Outlook",
+     "link": "https://cleantechnica.com/2026/12/14/the-global-e-saf-outlook/",
+     "pubDate": "Mon, 14 Dec 2026 23:52:51 +0000",
+     "summary": "Assessing the global project pipeline, offtake and policy dynamics The global e-SAF project pipeline is expanding fast enough that the debate is no longer if e-SAF will reach the market by 2030, but where it will be produced. While Europe still holds the largest project pipeline on paper, it has ...",
+     "source": "CleanTechnica",
+     "zh": "The Global e-SAF Outlook"
+    },
+    {
      "title": "Sierra Club Sounds Alarm on Congressional Passage of Supersonic Aviation Bill, Citing Climate & Health Risks",
      "link": "https://cleantechnica.com/2026/12/14/sierra-club-sounds-alarm-on-congressional-passage-of-supersonic-aviation-bill-citing-climate-health-risks/",
      "pubDate": "Mon, 14 Dec 2026 23:29:25 +0000",
@@ -895,14 +911,6 @@
      "summary": "Investors frequently refer to copper as Dr. Copper, the metal with a Ph.D. in economics. That's because movements in its price often closely track overall economic activity. And, that's because the metal is so ubiquitous in our infrastructure, for example, in construction, electronics and electrical",
      "source": "OilPrice",
      "zh": "Dr. Copper Is Flashing a Global Recession Warning"
-    },
-    {
-     "title": "Trump Wants China to Refine American Oil",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Wants-China-to-Refine-American-Oil.html",
-     "pubDate": "Mon, 14 Dec 2026 12:54:43 -0600",
-     "summary": "President Donald Trump said on Monday he hopes to reach a deal with Chinese President Xi Jinping to send U.S. oil to China for refining. \"They built some incredible refineries, and we're going to be hopefully making a deal with President Xi where we send oil to China for refinery, for refinement,\" T",
-     "source": "OilPrice",
-     "zh": "Trump Wants China to Refine American Oil"
     },
     {
      "title": "Japan tests faster way to mount flexible solar on weak factory roofs",
@@ -1071,14 +1079,6 @@
      "summary": "For power generators, recovery time is a measure of risk.",
      "source": "Utility Dive",
      "zh": "Power demand is outpacing infrastructure: What does that mean for generation reliability?"
-    },
-    {
-     "title": "VIDEO: The next generation of BESS, from integrated storage solutions to grid-forming capabilities",
-     "link": "https://www.energy-storage.news/video-the-next-generation-of-bess-from-integrated-storage-solutions-to-grid-forming-capabilities/",
-     "pubDate": "Mon, 14 Dec 2026 09:01:31 +0000",
-     "summary": "Energy-Storage.news proudly presents our sponsored webinar with Trina Storage, 'The next generation of BESS: From integrated storage solutions to grid-forming capabilities.'",
-     "source": "Energy Storage News",
-     "zh": "VIDEO: The next generation of BESS, from integrated storage solutions to grid-forming capabilities"
     }
    ]
   },
@@ -1121,12 +1121,12 @@
      "zh": "STAT+: Relay Therapeutics drug shrinks lesions in patients with rare blood vessel disorder"
     },
     {
-     "title": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing",
+     "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
      "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
      "pubDate": "Mon, 14 Dec 2026 15:05:00 -0500",
      "summary": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie&rsquo;s blockbuster biologic Skyrizi, lifting Oruka&rsquo;s market value past $7 billion.",
      "source": "BioPharma Dive",
-     "zh": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing"
+     "zh": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing"
     },
     {
      "title": "Bristol Myers’ latest setback puts its future in cardiovascular medicine in question",
@@ -1753,6 +1753,86 @@
    "total": 18,
    "items": [
     {
+     "title": "探展2026珠海航展：真正被展示的，是一整套“不用看别人脸色”的体系",
+     "link": "https://www.huxiu.com/article/4912828.html?f=rss",
+     "pubDate": "Tue, 15 Dec 2026 08:00:00 +0800",
+     "summary": "逛展珠海航展，歼-35A真机无遮挡静态展示，运-20B换上国产涡扇-20，055、075首次向公众开放，天问二号与&ldquo;算力上天&rdquo;同框，反无人机&ldquo;天穹&rdquo;成体系亮相，eVTOL、低空经济蓬勃发展。 三十年中国航展，看见的不只是大国重器，更是创新底气、工业实力与科技自信。",
+     "source": "虎嗅",
+     "zh": "探展2026珠海航展：真正被展示的，是一整套“不用看别人脸色”的体系"
+    },
+    {
+     "title": "4200万战报背后，如何看懂“纯稚”商务飞升？",
+     "link": "https://www.huxiu.com/article/4913524.html?f=rss",
+     "pubDate": "Tue, 15 Dec 2026 07:59:40 +0800",
+     "summary": "本文来自微信公众号： 剁椒Spicy ，作者：王半仙，题图来自：视觉中国 在《后会友期》之前，谁也没想到两个&ldquo;竞男&rdquo;竟然能创造如此高的带货实绩。 先是青稚官宣谷雨品牌挚友，24小时全渠道GMV突破1000万。再是白小纯官宣骆驼品牌挚友，24小时全渠道销售额4200万。 两个人的综艺外口号应该从&ldquo;纯纯稚稚和好吧&rdquo;改为&ldquo;纯纯稚稚飞升吧&rdquo;。因为这样的实绩，在当下明星商务坐标中，已经可以比肩头部流量明星&mdash;&mdash;要知道成毅官宣绽家全球代言人时，24小时全渠道GMV为4140&nbsp;万。 接下来白小纯的待宣商务",
+     "source": "虎嗅",
+     "zh": "4200万战报背后，如何看懂“纯稚”商务飞升？"
+    },
+    {
+     "title": "或利好欧盟用户：苹果 iOS 27.2 上线应用替换功能，可迁移原应用数据与设置",
+     "link": "https://www.ithome.com/1/041/837.htm",
+     "pubDate": "Mon, 14 Dec 2026 23:56:21 GMT",
+     "summary": "IT之家 12 月 15 日消息，推出 iOS / iPadOS 27.3 正式版的同时，苹果在 iOS 27.2 和 iPadOS 27.2 中新增了 App Replacement（应用替换）功能， 开发者可将现有用户转移至一款用途和功能与原应用相同的新应用 。 新应用可以直接接管原应用的图标及主屏幕位置，用户原有的数据和设置也能得到保留。 据外媒 MacRumors 今天（15 日）上午报道，这项功能有望解决 Mozilla、谷歌等浏览器厂商此前提出的问题。自 iOS 17.4 起，苹果已允许欧盟地区的应用使用非 WebKit 浏览器引擎，但浏览器厂商一直认为，苹果设置的条件使其他引擎难",
+     "source": "IT之家",
+     "zh": "或利好欧盟用户：苹果 iOS 27.2 上线应用替换功能，可迁移原应用数据与设置"
+    },
+    {
+     "title": "英特尔示警：AI 逼近现有加密防线，RSA 等主流算法首当其冲",
+     "link": "https://www.ithome.com/1/041/815.htm",
+     "pubDate": "Mon, 14 Dec 2026 23:56:12 GMT",
+     "summary": "IT之家 12 月 15 日消息，英特尔公司首席技术官普什卡尔 · 拉纳德（Pushkar Ranade）昨日（12 月 14 日）发布博文， 指出密码学领域正面临一种新的紧迫威胁。 IT之家援引博文介绍，在过去十余年时间里，业界一直在为量子计算机破解 RSA、Diffie-Hellman 和 ECDSA 等主流加密算法做准备，并由此开发出后量子密码学（PQC）算法。 后量子密码（PQC）算法通过复杂度高到经典计算机和量子计算机都无法实施暴力破解的数学机制保护数据安全。 然而，过去几周的相关消息显示出一种全新威胁：运行在传统计算机上的先进人工智能模型，可能比量子计算机更早削弱现有加密体系。 这",
+     "source": "IT之家",
+     "zh": "英特尔示警：AI 逼近现有加密防线，RSA 等主流算法首当其冲"
+    },
+    {
+     "title": "称 GPT-6.3 Astra 数月就能做出媲美《GTA 6》规模的游戏，Epic Games 高管言论引争议",
+     "link": "https://www.ithome.com/1/041/836.htm",
+     "pubDate": "Mon, 14 Dec 2026 23:52:05 GMT",
+     "summary": "IT之家 12 月 15 日消息，由首席执行官蒂姆 · 斯威尼（Tim Sweeney）领导的 Epic Games 认为，生成式 AI 将彻底颠覆整个游戏行业。该公司首席运营官丹尼尔 · 沃格尔（Daniel Vogel）对这项技术以及全新的 GPT-6.3 Astra 模型尤为欢迎。他表示，由于该模型更擅长处理大型项目，因此只需几个月时间，就能创造出一个在开放世界规模上足以媲美《GTA 6》地图的作品。 Assembly 联合创始人马龙 · 米斯拉（Marlon Misra）探讨了 GPT-6.3 Astra 本可以将 Rockstar 长达十年的开发周期缩短多少。尽管他估计这一周期最少可",
+     "source": "IT之家",
+     "zh": "称 GPT-6.3 Astra 数月就能做出媲美《GTA 6》规模的游戏，Epic Games 高管言论引争议"
+    },
+    {
+     "title": "联想英特尔版 Legion Go Gen 2 掌机曝光：至高搭载锐炫 G3 Extreme 处理器",
+     "link": "https://www.ithome.com/1/041/835.htm",
+     "pubDate": "Mon, 14 Dec 2026 23:51:41 GMT",
+     "summary": "IT之家 12 月 15 日消息，外媒 Windows Latest 当地时间昨日曝光了采用英特尔处理器的联想 (Lenovo) Legion Go Gen 2 掌机。联想此前在 2025 年推出了搭载 AMD 锐龙 Z2 系列处理器的 同系列机型 。 ▲ 图源：Windows Latest 英特尔版 Legion Go Gen 2 的整体设计与原版基本一致，但 处理器调整为“至高英特尔锐炫 G3 Extreme” ；此外其 换装 TMR 传感器摇杆 ，相较前代的霍尔效应传感器摇杆提供更佳功耗与可靠性。 ▲ 图源：Windows Latest 联想将在当地时间 1 月 6 日 17:00 举行",
+     "source": "IT之家",
+     "zh": "联想英特尔版 Legion Go Gen 2 掌机曝光：至高搭载锐炫 G3 Extreme 处理器"
+    },
+    {
+     "title": "Sources: in a first, Anthropic agreed to subsidize financing for a data center, covering interest costs above an 8.6% yield on a $5.25B TeraWulf junk bond (Bloomberg)",
+     "link": "https://www.techmeme.com/261214/p53#a261214p53",
+     "pubDate": "Mon, 14 Dec 2026 18:50:14 -0500",
+     "summary": "Bloomberg : Sources: in a first, Anthropic agreed to subsidize financing for a data center, covering interest costs above an 8.6% yield on a $5.25B TeraWulf junk bond &nbsp; &mdash;&nbsp; Anthropic PBC has agreed to cover part of the interest expense on a $5.25 billion financing for a data center it",
+     "source": "Techmeme",
+     "zh": "Sources: in a first, Anthropic agreed to subsidize financing for a data center, covering interest costs above an 8.6% yield on a $5.25B TeraWulf junk bond (Bloomberg)"
+    },
+    {
+     "title": "小米穿越逆境",
+     "link": "https://www.huxiu.com/article/4913085.html?f=rss",
+     "pubDate": "Tue, 15 Dec 2026 07:47:21 +0800",
+     "summary": "作者｜Eastland 头图｜视觉中国 2026年11月24日，小米集团（ HK：01810 ）披露了2026年第三季度业绩&mdash;&mdash;营收1072.4亿元、同比下降5.2%；经调整净利润48.8亿、同比下降56.8%；交付汽车10.1万辆、同比下降7.2%。 目前手机、汽车均处于下行周期，加之原材料价格上涨，相关企业日子都不好过。资本市场对此早有预期，小米三季度业绩公布后，股价波幅不大。截至12月9日收盘，小米最新市值6300亿港元，动态市盈率22.4倍。 2026年，智能手机、新能源车都陷入销量下滑、成本上升的困境，小米的两大支柱同时承压。股价也一路跌至2025年7月峰值的",
+     "source": "虎嗅",
+     "zh": "小米穿越逆境"
+    },
+    {
+     "title": "微软确认 2027 年起 Win11 新版本不再支持传统 BIOS，UEFI 成硬性要求",
+     "link": "https://www.ithome.com/1/041/834.htm",
+     "pubDate": "Mon, 14 Dec 2026 23:44:31 GMT",
+     "summary": "IT之家 12 月 15 日消息，微软已证实，从 2027 年开始，Windows 操作系统的新预览版及未来版本将不再支持在传统 BIOS 的电脑上启动。尽管 Windows 11 官方一直要求使用现代的 UEFI 固件，但此前用户可以通过绕过该限制在传统 BIOS 电脑上运行，不过这种“宽容”即将成为历史。 微软确认：“自 2027 年 1 月初起，Windows Insider 预览版将仅支持 UEFI 固件。使用传统 BIOS 的设备（包括 Hyper-V 第一代虚拟机）将不再收到新版本，且这些设备也无法启动新版本。” 微软表示，这一变化仅针对 Windows 的新版本，不会影响目前正在",
+     "source": "IT之家",
+     "zh": "微软确认 2027 年起 Win11 新版本不再支持传统 BIOS，UEFI 成硬性要求"
+    },
+    {
+     "title": "史上最强量产 M 车型：宝马新世代纯电 M3 确认明年 1 月 6 日首秀",
+     "link": "https://www.ithome.com/1/041/833.htm",
+     "pubDate": "Mon, 14 Dec 2026 23:43:39 GMT",
+     "summary": "IT之家 12 月 15 日消息，宝马确认，旗下首款纯电 M3 将在 2027 年拉斯维加斯 CES 展全球首发，时间和地点落在美东时间 1 月 6 日上午 10 时 15 分的拉斯维加斯会议中心。 据IT之家了解，动力系统无疑是新车最大的变化。新世代的纯电 M3 将采用四电机布局， 每个车轮分别配备一台电机，目标输出功率约为 862 马力，峰值扭矩接近 1220N·m 。如果最终达到这一水平，新车成为宝马有史以来动力最强的量产 M 车型。 新车采用宝马 M eDrive 技术，基于为新世代平台开发的第六代电驱系统。前后轴各配备两台电机，可以独立控制四个车轮的动力输出，为动力分配提供更大的灵活",
+     "source": "IT之家",
+     "zh": "史上最强量产 M 车型：宝马新世代纯电 M3 确认明年 1 月 6 日首秀"
+    },
+    {
      "title": "万豪盯上OYO，杂牌酒店要翻身？",
      "link": "https://www.huxiu.com/article/4913525.html?f=rss",
      "pubDate": "Tue, 15 Dec 2026 07:37:51 +0800",
@@ -1761,12 +1841,12 @@
      "zh": "万豪盯上OYO，杂牌酒店要翻身？"
     },
     {
-     "title": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast Food Chains Use It",
+     "title": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It",
      "link": "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/",
      "pubDate": "Mon, 14 Dec 2026 23:36:08 +0000",
      "summary": "After weeks of outrage, Chipotle has ditched a new clamshell grill design that has been an uncontroversial staple of McDonald’s, Chili’s, and other fast-food restaurants for years.",
      "source": "WIRED",
-     "zh": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast Food Chains Use It"
+     "zh": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It"
     },
     {
      "title": "大模型的“军备竞赛”",
@@ -1785,68 +1865,12 @@
      "zh": "为AI“蒸馏”自己的打工人，偷偷磨洋工"
     },
     {
-     "title": "Azure 刚恢复，微软多个 Microsoft 365 服务又崩了",
-     "link": "https://www.ithome.com/1/041/829.htm",
-     "pubDate": "Mon, 14 Dec 2026 23:20:06 GMT",
-     "summary": "IT之家 12 月 15 日消息，微软刚在当地时间周一解决了其云计算服务 Azure 的周末宕机问题，随后又表示正在调查一个导致多个 Microsoft 365 服务瘫痪的新问题，其中包括 Teams 和网页版 Office。目前，大多数故障报告来自欧洲地区，但微软表示，此次中断的完整影响范围仍在调查中。 根据 X 平台上的帖子以及 Microsoft 365 状态页面的信息，部分用户将无法访问多项 Microsoft 365 服务。不过，与 11 月份那次导致全球邮件服务和 Teams 瘫痪超过一天的故障不同，Outlook 目前尚未被列入受影响的服务名单。 此次故障波及了 Teams、Sh",
-     "source": "IT之家",
-     "zh": "Azure 刚恢复，微软多个 Microsoft 365 服务又崩了"
-    },
-    {
      "title": "【钛晨报】证监会最新发声：进一步健全用好稳市机制；豆包手机助手12月14日22时下线系统级智能体服务，涉及努比亚两款机型；Anthropic CEO称公司尚无危险到无法发布的AI模型",
      "link": "https://www.tmtpost.com/8240125.html",
      "pubDate": "Tue, 15 Dec 2026 07:20:00 +0800",
      "summary": "千问办公“应用”上线，首批上架20款SaaS软件；奇瑞、蔚来、江淮等拟新设合营企业，从事纯电动乘用车相关技术研发；阅文推进组织扁平化，汇报关系不超过三层；阿斯利康据报接近以超105亿美元收购Rhythm Pharmaceuticals；中央财办：要优化货币、财税、国资、金融监管等相关政策与维护资本市场稳定的协同联动，合力营造股市稳定的良好环境；2027年1月1日起，中国调整部分消费税征收环节、税目、税率；金融监管总局：加大对科技创新、“六张网”建设等领域支持力度，稳妥实施房地产发展新模式相关融资制度；外汇局：有序扩大外汇领域高水平自主开放，积极服务对外开放新格局；美团CEO王兴连续8个交易日减",
      "source": "钛媒体",
      "zh": "【钛晨报】证监会最新发声：进一步健全用好稳市机制；豆包手机助手12月14日22时下线系统级智能体服务，涉及努比亚两款机型；Anthropic CEO称公司尚无危险到无法发布的AI模型"
-    },
-    {
-     "title": "微软软件曝出安全漏洞后，美国约 80 个各级政府机构遭新一轮 AI 黑客攻击",
-     "link": "https://www.ithome.com/1/041/828.htm",
-     "pubDate": "Mon, 14 Dec 2026 23:16:26 GMT",
-     "summary": "IT之家 12 月 15 日消息，路透社今天（15 日）凌晨的报道公布数据称，微软软件曝出安全漏洞后，美国国家航空航天局（NASA）、能源部、专利商标局以及其他近 80 个联邦、州和地方政府机构遭遇新一轮黑客攻击，黑客在攻击过程中使用了 AI 工具。 此次入侵事件的严重程度暂时还无法确定。黑客利用的是微软互联网信息服务（IIS）软件近期曝光的一个漏洞，而微软 IIS 广泛用于运行网站及其他在线服务。 一款广泛使用的软件仅仅曝出一个漏洞，就可能在短时间内引发全球网络犯罪潮，事态发展之快令专家震惊。 总部位于美国特拉华州的网络安全公司 SocRadar 参与了此次攻击活动的追踪工作。公司 CEO ",
-     "source": "IT之家",
-     "zh": "微软软件曝出安全漏洞后，美国约 80 个各级政府机构遭新一轮 AI 黑客攻击"
-    },
-    {
-     "title": "苹果 watchOS 27.3 正式版发布：Siri AI 支持一句话控制多个设备",
-     "link": "https://www.ithome.com/1/041/819.htm",
-     "pubDate": "Mon, 14 Dec 2026 23:14:38 GMT",
-     "summary": "yIT之家 12 月 15 日消息， 苹果今日向 Apple Watch 用户推送了 watchOS 27.3 更新（内部版本号：24S310） ，本次更新距离上次发布正式版间隔 35 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 在 Siri AI 方面（国行暂未上线），在本次更新中，苹果更新支持在单次请求中操控多个智能家居配件和场景，例如 \" 关掉客厅灯并启动电影之夜场景 \"，无需分多次下达指令。Siri 还新增了对信息、备忘录、日历、天气等内置应用的深层操作支持，可在手腕上完成更复杂的任务。 苹果还扩展语言支持",
-     "source": "IT之家",
-     "zh": "苹果 watchOS 27.3 正式版发布：Siri AI 支持一句话控制多个设备"
-    },
-    {
-     "title": "谷歌发布全新 AI 智能体 Gemini Agent，能帮你打电话买东西",
-     "link": "https://www.ithome.com/1/041/827.htm",
-     "pubDate": "Mon, 14 Dec 2026 23:14:29 GMT",
-     "summary": "IT之家 12 月 15 日消息，谷歌当地时间周一又推出了一款 AI 智能体（AI Agent），进一步扩充其面向消费者和企业的智能体产品阵容。这一次，它的目标是直接挑战 Instinct 和 Muse。 这款名为 Gemini Agent 的新产品， 核心理念是提供一个能够跨消息传递上下文的单一对话流 。它将用户引导至一个专属标签页和对话线程中，这与 Instinct 或 OpenAI 的 Dot 所提供的体验非常相似。 此外，该公司还宣布为其实时对话功能 Gemini Live 增加了新能力。 据IT之家了解，Gemini Agent 将驻留在一个全新的“Agent（智能体）”标签页中。与",
-     "source": "IT之家",
-     "zh": "谷歌发布全新 AI 智能体 Gemini Agent，能帮你打电话买东西"
-    },
-    {
-     "title": "苹果 macOS 27.3 正式版发布：首次原生支持实时活动，Safari 新增垂直标签",
-     "link": "https://www.ithome.com/1/041/817.htm",
-     "pubDate": "Mon, 14 Dec 2026 23:09:00 GMT",
-     "summary": "IT之家 12 月 15 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3 更新（内部版本号：26C62），本次更新距离上次发布正式版间隔 35 天。 本次更新重点升级 Siri AI、Safari 浏览器，并首次为 Mac 带来实时活动功能。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 在 Siri AI 方面（国行暂未上线），新版 Siri AI 支持在单次请求中查找并处理大量邮件、消息、照片和文件，还可通过描述内容在照片库中搜索视频。 苹果还在「信息」「邮件」「Safari」等应用中深度整合 Sir",
-     "source": "IT之家",
-     "zh": "苹果 macOS 27.3 正式版发布：首次原生支持实时活动，Safari 新增垂直标签"
-    },
-    {
-     "title": "阿莫迪为什么看不上黄仁勋和扎克伯格",
-     "link": "https://www.huxiu.com/article/4913522.html?f=rss",
-     "pubDate": "Tue, 15 Dec 2026 07:07:16 +0800",
-     "summary": "本文来自微信公众号： 涌流商业 ，作者：林耕 小时候，达里奥·阿莫迪（Dario Amodei）经常被其他孩子欺负。好在他有一项优势——跑得快，别人追不上他。 后来，阿莫迪参加了田径和越野跑。 “你可以加速。”（You could accelerate.）美国哥伦比亚广播公司（CBS）的记者罗斯·杜塔特（Ross Douthat）打趣道。 几十年后，加速成了阿莫迪最焦虑事情。他领导着全球发展最快的人工智能公司之一Anthropic，又在四处游说，希望整个行业能够慢下来。 12月10日，《时代》周刊将阿莫迪评为2026年度人物。三天后，CBS的知名电视新闻节目《60分钟》播出了对他的专访。这次在",
-     "source": "虎嗅",
-     "zh": "阿莫迪为什么看不上黄仁勋和扎克伯格"
-    },
-    {
-     "title": "需继续打磨，苹果推迟上线 Apple Watch 的 Siri Recap 和 Live Rewind 功能",
-     "link": "https://www.ithome.com/1/041/826.htm",
-     "pubDate": "Mon, 14 Dec 2026 23:05:34 GMT",
-     "summary": "IT之家 12 月 15 日消息，苹果最新发布的软件更新为其设备带来了全新的 Siri AI 功能，但并未包含 Siri 回顾（Siri Recap）和 Live Rewind 这两项音频智能工具。相反，该公司表示，27.3 版软件更新将专注于提升 Siri AI 在应用程序中的操作能力，并将升级后的 Siri 扩展到更多设备中，包括 HomePod mini 2 和 iPad 的相机应用。 IT之家注意到，苹果在当地时间周一的公告中表示，这两项音频智能功能将继续在开发者测试版和公测版中提供。这表明，尽管这些功能存在一定争议，但它们并未被取消。 这些功能允许用户借助 Apple Watch 录",
-     "source": "IT之家",
-     "zh": "需继续打磨，苹果推迟上线 Apple Watch 的 Siri Recap 和 Live Rewind 功能"
     },
     {
      "title": "Florida AG Uthmeier launches an investigation into Muse over allegations that it accesses info, like private messages, users had not intended to share with Meta (Wendy Davis/MediaPost)",
@@ -1879,6 +1903,14 @@
      "summary": "Jordan Novet / CNBC : Oracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80% to $14.3B, both above est., and forecasts Q3 revenue above estimates &nbsp; &mdash;&nbsp; Oracle reported better-than-expected quarterly results on Monday and issued strong guidance for the current period.&",
      "source": "Techmeme",
      "zh": "Oracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80% to $14.3B, both above est., and forecasts Q3 revenue above estimates (Jordan Novet/CNBC)"
+    },
+    {
+     "title": "360-JEPA: Latent Prediction Is All You Need (2026)",
+     "link": "https://deepcybo-physai.github.io/360-JEPA/",
+     "pubDate": "Mon, 14 Dec 2026 22:02:43 +0000",
+     "summary": "Article URL: https://deepcybo-physai.github.io/360-JEPA/ Comments URL: https://news.ycombinator.com/item?id=50897868 Points: 18 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "360-JEPA: Latent Prediction Is All You Need (2026)"
     },
     {
      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -1916,7 +1948,7 @@
      "title": "Unauthorized access to the information system of France's Ministry of Finance",
      "link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
      "pubDate": "Mon, 14 Dec 2026 21:12:33 +0000",
-     "summary": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 67 # Comments: 8",
+     "summary": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 83 # Comments: 14",
      "source": "Hacker News",
      "zh": "Unauthorized access to the information system of France's Ministry of Finance"
     },
@@ -1932,17 +1964,9 @@
      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
      "link": "https://github.com/ds-kimi/keytremor",
      "pubDate": "Mon, 14 Dec 2026 20:43:21 +0000",
-     "summary": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 118 # Comments: 41",
+     "summary": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 135 # Comments: 49",
      "source": "Hacker News",
      "zh": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor"
-    },
-    {
-     "title": "Source: Jensen Huang is expected to attend a dinner with President Trump and other leaders, including President Xi Jinping, on Monday at the G20 summit (Jennifer A Dlouhy/Bloomberg)",
-     "link": "https://www.techmeme.com/261214/p47#a261214p47",
-     "pubDate": "Mon, 14 Dec 2026 15:25:01 -0500",
-     "summary": "Jennifer A Dlouhy / Bloomberg : Source: Jensen Huang is expected to attend a dinner with President Trump and other leaders, including President Xi Jinping, on Monday at the G20 summit &nbsp; &mdash;&nbsp; Nvidia Corp. Chief Executive Officer Jensen Huang is expected to attend a dinner with President",
-     "source": "Techmeme",
-     "zh": "Source: Jensen Huang is expected to attend a dinner with President Trump and other leaders, including President Xi Jinping, on Monday at the G20 summit (Jennifer A Dlouhy/Bloomberg)"
     },
     {
      "title": "The looming shortage of astronaut transportation is no longer theoretical",
@@ -1956,7 +1980,7 @@
      "title": "Ant Colony Simulation",
      "link": "https://antcolonysimulation.com/",
      "pubDate": "Mon, 14 Dec 2026 20:04:48 +0000",
-     "summary": "Article URL: https://antcolonysimulation.com/ Comments URL: https://news.ycombinator.com/item?id=50896194 Points: 77 # Comments: 22",
+     "summary": "Article URL: https://antcolonysimulation.com/ Comments URL: https://news.ycombinator.com/item?id=50896194 Points: 87 # Comments: 22",
      "source": "Hacker News",
      "zh": "Ant Colony Simulation"
     },
@@ -1967,30 +1991,6 @@
      "summary": "Tooling and permissions issues led to a delay in automated recovery.",
      "source": "Ars Technica",
      "zh": "A month after declaring \"Code Red,\" Microsoft suffers another outage"
-    },
-    {
-     "title": "Technical Review at Oxide",
-     "link": "https://rfd.shared.oxide.computer/rfd/0801",
-     "pubDate": "Mon, 14 Dec 2026 19:25:33 +0000",
-     "summary": "Article URL: https://rfd.shared.oxide.computer/rfd/0801 Comments URL: https://news.ycombinator.com/item?id=50895419 Points: 98 # Comments: 27",
-     "source": "Hacker News",
-     "zh": "Technical Review at Oxide"
-    },
-    {
-     "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-     "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-     "pubDate": "Mon, 14 Dec 2026 19:20:57 +0000",
-     "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
-     "source": "TechCrunch",
-     "zh": "ClickHouse raises $500M at $25B valuation from Goldman Sachs"
-    },
-    {
-     "title": "I got hacked and now treat local security with more care",
-     "link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-     "pubDate": "Mon, 14 Dec 2026 19:14:50 +0000",
-     "summary": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 126 # Comments: 44",
-     "source": "Hacker News",
-     "zh": "I got hacked and now treat local security with more care"
     }
    ]
   },
@@ -2000,6 +2000,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "What’s new in Android’s December 2026 Google System Updates [U]",
+     "link": "https://9to5google.com/2026/12/14/december-2026-google-system-updates/",
+     "pubDate": "Mon, 14 Dec 2026 23:59:00 +0000",
+     "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC. Some features apply to end users, while others are aimed at developers. more…",
+     "source": "9to5Google",
+     "zh": "What’s new in Android’s December 2026 Google System Updates [U]"
+    },
     {
      "title": "4 reasons why an HDMI cable might not always be your best option",
      "link": "https://www.engadget.com/2340029/reason-using-hdmi-cables-not-always-best-option/",
@@ -2231,14 +2239,6 @@
      "summary": "Besides the Gemini agent , Google is announcing agentic capabilities for Gemini Live on Android and iOS today. more…",
      "source": "9to5Google",
      "zh": "Gemini agent will soon get Google Messages access as Gemini Live goes agentic"
-    },
-    {
-     "title": "‘Gemini agent’ in the Gemini app is a new continuous chat that proactively messages you",
-     "link": "https://9to5google.com/2026/12/14/gemini-app-agent/",
-     "pubDate": "Mon, 14 Dec 2026 17:00:00 +0000",
-     "summary": "Following last week’s enterprise announcement , Google today introduced its agent for personal use. The Gemini app is adding a new “Gemini agent” that serves as a continuous, proactive chat. more…",
-     "source": "9to5Google",
-     "zh": "‘Gemini agent’ in the Gemini app is a new continuous chat that proactively messages you"
     }
    ]
   },
@@ -2248,6 +2248,86 @@
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "神工股份：融资净买入2231.06万元，融资余额5.28亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612153955208141.html",
+     "pubDate": "Tue, 15 Dec 2026 07:58:21 +0800",
+     "summary": "交易所最新数据显示， 神工股份 于2026年12月14日获融资买入5719.56万元，融资偿还3488.51万元， 当日融资净买入2231.06万元。 目前，该股融资余额5.28亿，占流通市值比例为5.35%。 该股当日无融券交易。目前，该股融券余量3300股，融券余额19.09万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承",
+     "source": "东方财富股票",
+     "zh": "神工股份：融资净买入2231.06万元，融资余额5.28亿元"
+    },
+    {
+     "title": "海南橡胶：融资净偿还905.82万元，融资余额7.97亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612153955208244.html",
+     "pubDate": "Tue, 15 Dec 2026 07:58:20 +0800",
+     "summary": "交易所最新数据显示， 海南橡胶 于2026年12月14日获融资买入3030.06万元，融资偿还3935.89万元， 当日融资净偿还905.82万元。 目前，该股融资余额7.97亿，占流通市值比例为3.20%。 该股当日融券卖出2.85万股，融券偿还3.84万股， 融券净偿还9900股。 目前，该股融券余量151.92万股，融券余额882.66万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资",
+     "source": "东方财富股票",
+     "zh": "海南橡胶：融资净偿还905.82万元，融资余额7.97亿元"
+    },
+    {
+     "title": "龙旗科技：融资净买入1008.96万元，融资余额5.62亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612153955208037.html",
+     "pubDate": "Tue, 15 Dec 2026 07:58:20 +0800",
+     "summary": "交易所最新数据显示， 龙旗科技 于2026年12月14日获融资买入2770.95万元，融资偿还1762.00万元， 当日融资净买入1008.96万元。 目前，该股融资余额5.62亿，占流通市值比例为6.73%。 该股当日融券卖出3.01万股，融券偿还1800股， 融券净卖出2.83万股。 目前，该股融券余量20.79万股，融券余额648.86万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资",
+     "source": "东方财富股票",
+     "zh": "龙旗科技：融资净买入1008.96万元，融资余额5.62亿元"
+    },
+    {
+     "title": "安杰思：融资净偿还65.91万元，融资余额1.05亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612153955207982.html",
+     "pubDate": "Tue, 15 Dec 2026 07:58:20 +0800",
+     "summary": "交易所最新数据显示， 安杰思 于2026年12月14日获融资买入130.10万元，融资偿还196.01万元， 当日融资净偿还65.91万元。 目前，该股融资余额1.05亿，占流通市值比例为2.38%。 该股当日融券卖出0股，融券偿还200股， 融券净偿还200股。 目前，该股融券余量4753股，融券余额25.93万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承",
+     "source": "东方财富股票",
+     "zh": "安杰思：融资净偿还65.91万元，融资余额1.05亿元"
+    },
+    {
+     "title": "富吉瑞：融资净买入139.14万元，融资余额5007.65万元",
+     "link": "https://stock.eastmoney.com/news/1697,202612153955207842.html",
+     "pubDate": "Tue, 15 Dec 2026 07:58:19 +0800",
+     "summary": "交易所最新数据显示， 富吉瑞 于2026年12月14日获融资买入646.95万元，融资偿还507.81万元， 当日融资净买入139.14万元。 目前，该股融资余额5007.65万，占流通市值比例为3.21%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "富吉瑞：融资净买入139.14万元，融资余额5007.65万元"
+    },
+    {
+     "title": "华海清科：融资净买入8685.01万元，融资余额13.82亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612153955207750.html",
+     "pubDate": "Tue, 15 Dec 2026 07:58:17 +0800",
+     "summary": "交易所最新数据显示， 华海清科 于2026年12月14日获融资买入2.53亿元，融资偿还1.66亿元， 当日融资净买入8685.01万元。 目前，该股融资余额13.82亿，占流通市值比例为1.34%。 该股当日融券卖出1300股，融券偿还1.92万股， 融券净偿还1.79万股。 目前，该股融券余量22.82万股，融券余额4719.51万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或",
+     "source": "东方财富股票",
+     "zh": "华海清科：融资净买入8685.01万元，融资余额13.82亿元"
+    },
+    {
+     "title": "主动ETF最新调仓揭秘 14股获集中持仓（附名单）",
+     "link": "https://finance.eastmoney.com/news/1344,202612153955213575.html",
+     "pubDate": "Tue, 15 Dec 2026 07:57:28 +0800",
+     "summary": "14股获10只及以上主动ETF最新持仓。 上市三周，首批主动ETF的调仓方向已不再“整齐划一”。每个交易日披露的申购赎回清单，让基金经理的调仓轨迹变得清晰可见。18只产品在核心重仓上保持稳定，但边缘仓位的走势明显分化，成为观察主动管理在ETF形态下如何运转的一扇窗口。 证券时报·数据宝根据每日披露的PCF（申购赎回清单）信息估算，将12月14日披露的数据与11月23日首次披露的数据相比， 电子 行业、 医药生物 行业获主动ETF新进持仓的次数最多，分别为81次、56次（将每只基金的个股新进、清仓行为各计1次）。其中， 电子 虽新进次数最多，但清仓也达51次，属于高换手， 医药生物 净增次数居前",
+     "source": "东方财富资讯",
+     "zh": "主动ETF最新调仓揭秘 14股获集中持仓（附名单）"
+    },
+    {
+     "title": "V观财报｜甲骨文公司第二财季营收同比增近四成，盘后一度飙涨超6%",
+     "link": "http://www.eeo.com.cn/2026/1215/1125594.shtml",
+     "pubDate": "Tue, 15 Dec 2026 07:52:11 +0800",
+     "summary": "中新经纬12月15日电 据美国消费者新闻与商业频道(CNBC)14日报道，甲骨文公司周一披露季度业绩超市场预期，盘后一度大涨超6%。 该公司第二财季营收220.9亿美元，同比增长38%，其中云业务营收增长超80%至143.3亿美元；第二财季调整后每股收益(EPS)为2.04美元，分析师预期1.89美元。 据报道，甲骨文公司近年通过从英伟达采购昂贵的芯片和系统，并将产能出租给OpenAI和SpaceX等公司。这项工程消耗了甲骨文公司的现金储...",
+     "source": "经济观察网",
+     "zh": "V观财报｜甲骨文公司第二财季营收同比增近四成，盘后一度飙涨超6%"
+    },
+    {
+     "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+     "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+     "pubDate": "Mon, 14 Dec 2026 23:51:05 GMT",
+     "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+     "source": "CNBC",
+     "zh": "Oracle beats on earnings and guidance as cloud revenue jumps 80%"
+    },
+    {
+     "title": "LSB Industries wins $185M jury verdict against Leidos in Arkansas ammonia plant case",
+     "link": "https://seekingalpha.com/news/4682392-lsb-industries-wins-185m-jury-verdict-against-leidos-in-arkansas-ammonia-plant-case?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 14 Dec 2026 18:48:22 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "LSB Industries wins $185M jury verdict against Leidos in Arkansas ammonia plant case"
+    },
     {
      "title": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?",
      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
@@ -2265,52 +2345,28 @@
      "zh": "Sportsman's Warehouse jumps after Great American Outdoors agrees to buy"
     },
     {
-     "title": "鼓励创新要从“给项目”转向“给场景”",
-     "link": "https://finance.eastmoney.com/news/1352,202612153955075961.html",
-     "pubDate": "Tue, 15 Dec 2026 07:40:22 +0800",
-     "summary": "“给场景”通过开放真实使用场景，加快技术验证与数据积累。这要求在政策端着力扩大场景开放，细化复杂场景各环节的使用机制，完善数据保护与可信数据空间建设。 国家数据局近期组织实施 数字经济 发展“十五五”行动计划，明确提出加强数据共性技术和设备研发与供给，支持 数字经济 创新型企业发展，加快行业高质量数据集建设，基于场景应用发展数据、算力等数智服务交付新业态。近几年，以 人工智能 为代表的 数字经济 快速发展，技术创新越来越注重在真实世界的落地应用。与之对应，企业对试验场景的需求愈发强烈，各地培育数字经济创新型企业， 重心要从“给项目”逐渐转向“给场景” 。 大规模落地应用是发展数字技术的主要目的",
-     "source": "东方财富股票",
-     "zh": "鼓励创新要从“给项目”转向“给场景”"
-    },
-    {
-     "title": "英国海上贸易行动办公室：已收到经核实的霍尔木兹海峡内事件报告",
-     "link": "https://finance.eastmoney.com/news/1351,202612153955128020.html",
-     "pubDate": "Tue, 15 Dec 2026 07:40:09 +0800",
-     "summary": "英国海上贸易行动办公室：已收到经核实的霍尔木兹海峡内事件报告。一艘过境油轮报告称遭不明抛射物击中。所有船员均已确认安全，未报告重大损坏；目前环境影响尚不清楚。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "英国海上贸易行动办公室：已收到经核实的霍尔木兹海峡内事件报告"
-    },
-    {
-     "title": "管线入廊释放城市空间 六网协同赋能湾区发展",
-     "link": "https://finance.eastmoney.com/news/1355,202612153955055711.html",
-     "pubDate": "Tue, 15 Dec 2026 07:38:56 +0800",
-     "summary": "在广州天河清湾中学旁的绿油油的草坪底下某处，隐藏着一块不起眼的盖板，这里是智慧城 综合 管廊的入口。打开盖板沿台阶下行，便进入廊内。管廊的上层是高压电缆的“高速路”，下层是给水与 通信 管线的“专用车道”，多类管线各行其道、高效有序。这便是“ 六张网 ”统筹建设的一个缩影，通过管线入廊和统筹建设，进一步释放了城市空间，赋能 湾区发展 。 科学谋划系统共建一条管廊容纳多张网 在管廊建设之初，南方电网广东广州供电局便提前对接管廊建设单位广东恒建管廊投资建设有限公司，联合开展舱位布局与入廊方案评审，同步落实 电力 管线等各项防护方案。2026年8月，220千伏木村甲乙线顺利完成架空下地，电缆全部进入",
-     "source": "东方财富股票",
-     "zh": "管线入廊释放城市空间 六网协同赋能湾区发展"
+     "title": "CNBC&apos;s The China Connection newsletter: Trump and Xi haven&apos;t solved the rare earths problem",
+     "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
+     "pubDate": "Mon, 14 Dec 2026 23:41:35 GMT",
+     "summary": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
+     "source": "CNBC",
+     "zh": "CNBC&apos;s The China Connection newsletter: Trump and Xi haven&apos;t solved the rare earths problem"
     },
     {
      "title": "清晨集体跳水！英伟达尾盘杀跌！发生了啥？",
      "link": "https://finance.eastmoney.com/news/1344,202612153955127984.html",
      "pubDate": "Tue, 15 Dec 2026 07:38:47 +0800",
      "summary": "美股尾盘突然杀跌！ 昨夜今晨，美股三大指数集体跳水，尾盘跌幅进一步扩大。截至收盘，纳指跌1.18%，标普500指数跌1.15%，道指跌1.01%。 芯片股集体下挫，费城 半导体 指数跌超3%， 英特尔 、 德州仪器 跌超5%， 高通 、 恩智浦半导体 、 安森美半导体 、 应用材料 跌超4%， 阿斯麦 、ARM跌超3%， 超威半导体 （AMD）跌2.80%。光 通信 概念股多数下跌，Credo Technology跌超5%， AXT Inc 跌3.71%， 迈威尔科技 跌近1%。 大型科技股多数下跌， 英伟达 跌超3%，该股尾盘直线跳水，创年内收盘新低。Meta跌超4%， 微软 跌2.66%，",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "清晨集体跳水！英伟达尾盘杀跌！发生了啥？"
     },
     {
-     "title": "智算如何再造西部城市产业版图 ——“算力西行”走访调研",
-     "link": "https://stock.eastmoney.com/news/11215,202612153955056660.html",
-     "pubDate": "Tue, 15 Dec 2026 07:37:24 +0800",
-     "summary": "时下，AI短剧热播刷屏，各类算力应用场景日益拓展、多元，海量词元（Token）调用需求随之井喷。作为新生事物，业内这样形容：如果芯片是发动机，绿电是原料，那么 数据中心 好比炼油厂，最终产出的“成品油”，就是 人工智能 时代的基础资源“词元”。 记者采访发现，黄土高原深处的甘肃省庆阳市，借助“ 东数西算 ”工程，把一座座 数据中心 变成“词元工厂”。当绿电进了机房，词元出了山海，一座城市的产业版图就此改写。 AI订单攀升 日前，2026甘肃（庆阳）数字产业发展大会举办。来自全国 数字经济 领域的11家科研机构、企事业单位发布了一批基于算力研发的引领性应用成果。记者注意到，“词元”成为会场内外企",
-     "source": "东方财富股票",
-     "zh": "智算如何再造西部城市产业版图 ——“算力西行”走访调研"
-    },
-    {
-     "title": "新疆天业：融资净买入271.75万元，融资余额1.44亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612153955127398.html",
-     "pubDate": "Tue, 15 Dec 2026 07:37:22 +0800",
-     "summary": "交易所最新数据显示，新疆天业于2026年12月14日获融资买入542.04万元，融资偿还270.29万元， 当日融资净买入271.75万元。 目前，该股融资余额1.44亿，占流通市值比例为2.35%。 该股当日融券卖出1.12万股，融券偿还6400股， 融券净卖出4800股。 目前，该股融券余量67.8万股，融券余额244.08万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈",
-     "source": "东方财富股票",
-     "zh": "新疆天业：融资净买入271.75万元，融资余额1.44亿元"
+     "title": "巴菲特巨额遗嘱细节曝光：给妻子1亿美元 三个孩子每人2000万美元",
+     "link": "https://stock.eastmoney.com/news/1416,202612153955131015.html",
+     "pubDate": "Tue, 15 Dec 2026 07:33:02 +0800",
+     "summary": "东西问 综合 彭博社、美联社、CNN、《纽约邮报》等多家美媒报道，股神巴菲特的巨额遗嘱细节近日曝光。 这是一份慷慨的遗嘱。根据遗嘱，他给妻子留下了 1 亿美元 ，给他的三个孩子每人留下了 2000 万美元 ，并向伯克希尔·哈撒韦公司奥马哈总部的每位员工支付至少 10 万美元 。 这位亿万富翁的遗嘱于周五提交法院，涵盖了巴菲特除伯克希尔股票以外的个人财富，这些股票仍将捐赠给慈善机构。 巴菲特的助理黛比·博萨内克将获得 300 万美元 ，长期担任首席财务官的马克·汉堡将获得 200 万美元。 他还设立了一个 2000 万美元的 信托 基金 ，用于支付 28 人的医疗费用和应对财务紧急情况——其中大",
+     "source": "东方财富资讯",
+     "zh": "巴菲特巨额遗嘱细节曝光：给妻子1亿美元 三个孩子每人2000万美元"
     },
     {
      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
@@ -2327,14 +2383,6 @@
      "summary": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
      "source": "CNBC",
      "zh": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company"
-    },
-    {
-     "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-     "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-     "pubDate": "Mon, 14 Dec 2026 23:28:34 GMT",
-     "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
-     "source": "CNBC",
-     "zh": "Oracle beats on earnings and guidance as cloud revenue jumps 80%"
     },
     {
      "title": "TransAlta coal-fired plant ordered by DoE to stay online but has not produced electricity in a year",
@@ -2439,54 +2487,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Johnson & Johnson reports promising first data for novel investigational CALRmut×CD3 T-cell"
-    },
-    {
-     "title": "Village Super Market approves $10M share buyback program",
-     "link": "https://seekingalpha.com/news/4682387-village-super-market-approves-10m-share-buyback-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 17:43:07 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Village Super Market approves $10M share buyback program"
-    },
-    {
-     "title": "Judge dismisses criminal leak case against James Comey",
-     "link": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-     "pubDate": "Mon, 14 Dec 2026 22:42:01 GMT",
-     "summary": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
-     "source": "CNBC",
-     "zh": "Judge dismisses criminal leak case against James Comey"
-    },
-    {
-     "title": "Gold price extends retreat on strong dollar, outlook for more Fed rate hikes",
-     "link": "https://seekingalpha.com/news/4682381-gold-price-extends-retreat-on-strong-dollar-outlook-for-more-fed-rate-hikes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 14 Dec 2026 17:40:04 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Gold price extends retreat on strong dollar, outlook for more Fed rate hikes"
-    },
-    {
-     "title": "Apple delays AI listening features for Apple Watch to &apos;address feedback&apos;",
-     "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-     "pubDate": "Mon, 14 Dec 2026 22:27:41 GMT",
-     "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
-     "source": "CNBC",
-     "zh": "Apple delays AI listening features for Apple Watch to &apos;address feedback&apos;"
-    },
-    {
-     "title": "45秒直出、价格不到竞品一半！可灵4.5预览版突袭上线",
-     "link": "https://wallstreetcn.com/articles/3788084",
-     "pubDate": "Tue, 15 Dec 2026 06:19:15 +0800",
-     "summary": "12月14日晚间，快手可灵AI正式发布全新视频生成模型 Kling 4.5 Preview （预览版）。 距离12月11日该模型启动超前内测仅过去三天，可灵便迅速将其推向订阅用户，并同步向部分企业客户和开发者开放API接入，同时支持MCP和CLI。 在技术指标跃升的同时， 真正引爆行业神经的，是其极具侵略性的定价策略。 据《每日经济新闻》报道，Kling 4.5 Preview在国内C端市场的会员优惠价分别为： 480p最低0.11元/秒（5折），1080p最低0.57元/秒（6.6折） 。而可灵在社媒X上披露， 海外市场480p最低0.014美元/秒，1080p则为0.072美元/秒 。 作",
-     "source": "华尔街见闻",
-     "zh": "45秒直出、价格不到竞品一半！可灵4.5预览版突袭上线"
-    },
-    {
-     "title": "苹果手表两项AI功能延期上线 隐私风险受到关注",
-     "link": "https://stock.eastmoney.com/news/1416,202612153955082198.html",
-     "pubDate": "Tue, 15 Dec 2026 06:17:13 +0800",
-     "summary": "周一（12月14日）， 苹果 公司发布了最新的watchOS 27.3系统，但9月发布新款 苹果 手表时重点介绍的两项AI功能，却未能如期上线。 据报道，在引发隐私争议后， 苹果 已决定无限期推迟推出这两项能够收听和分析用户日常对话的功能。 这两项功能分别名为Siri Recap（Siri摘要）和Live Rewind（实时回放），均属于苹果推出的“音频智能”（Audio Intelligence）功能。 苹果发言人在声明中表示，公司将继续完善这两项功能，并回应用户及社会各界的反馈。 Siri Recap可以将一段谈话整理成几条要点，Live Rewind则可以将过去15秒的对话转成文字。比如",
-     "source": "东方财富资讯",
-     "zh": "苹果手表两项AI功能延期上线 隐私风险受到关注"
     }
    ]
   },

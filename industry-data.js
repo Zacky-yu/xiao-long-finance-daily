@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/16 00:52:24",
+ "generated_at": "2026/12/16 01:03:04",
  "recent_days": 7,
  "industries": [
   {
@@ -34,14 +34,6 @@ window.INDUSTRY_DATA = {
      "zh": "Nvidia reportedly pauses AI chip shipments to China"
     },
     {
-     "title": "Beyond None: Using Sentinel Values in Python the Right Way",
-     "link": "https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way",
-     "pubDate": "Tue, 15 Dec 2026 15:00:00 +0000",
-     "summary": "three distinct sentinel patterns to cope with empty values' ambiguity, through easy-to-follow examples.",
-     "source": "KDnuggets",
-     "zh": "Beyond None: Using Sentinel Values in Python the Right Way"
-    },
-    {
      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
      "pubDate": "Tue, 15 Dec 2026 14:00:00 +0000",
@@ -64,14 +56,6 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | 毕伟豪 编辑｜漠影 一段提示词直出，话不多说，先看效果： 丝滑的打斗、复杂的运镜、大幅度的角色动作、科幻电影质感的画面 ，说实话，这已经跟我收藏的那些精品漫剧不相上下了。 今天，LibTV全球联合首发了两款国产视频生成模型Kling 4.5 Preview以及PixVerse V7，上面的视频就是 我用Kling 4.5 Preview在LibTV里一段提示词直出的 。 如前面视频所示，Kling 4.5 Preview 在动画创作方面展现出了非常大的突破 ，大动态、高难度运镜，以及细腻的角色表演都能胜任。 可灵还 新增了“样片模式” ，帮助创作者降低前期试错成本，并支持最高",
      "source": "智东西",
      "zh": "超燃45秒末世大片直出！LibTV全球联合首发Kling 4.5 Preview、PixVerse V7"
-    },
-    {
-     "title": "Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment",
-     "link": "https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment",
-     "pubDate": "Tue, 15 Dec 2026 13:00:00 +0000",
-     "summary": "I launched three independent AI agents to solve a miniature version of Bitcoin's cryptographic problem and explored what their results mean for the future of Bitcoin.",
-     "source": "KDnuggets",
-     "zh": "Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment"
     },
     {
      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
@@ -248,6 +232,22 @@ window.INDUSTRY_DATA = {
      "summary": "如果人类消失了，AI还会等待下一条指令吗？",
      "source": "机器之心",
      "zh": "当5个AI在没有人类的互联网中醒来..."
+    },
+    {
+     "title": "单请求输出 1300 Token/s，清程极智首发华为昇腾 950 + DeepSeek 超高速推理方案",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080768&idx=1&sn=14f7d9ba9ce2e2abde68f0630247962a",
+     "pubDate": "Tue, 15 Dec 2026 11:34:00 +0800",
+     "summary": "现已开放下载，即刻体验",
+     "source": "机器之心",
+     "zh": "单请求输出 1300 Token/s，清程极智首发华为昇腾 950 + DeepSeek 超高速推理方案"
+    },
+    {
+     "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+     "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+     "pubDate": "Tue, 15 Dec 2026 00:46:47 +0000",
+     "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+     "source": "TechCrunch AI",
+     "zh": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out"
     }
    ]
   },
@@ -258,20 +258,20 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "PicoJool names Ajit Barve as VP of engineering",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/picojool-151226.shtml",
+     "pubDate": "Tue, 15 Dec 2026 16:35:09 GMT",
+     "summary": "PicoJool Inc of Palo Alto, CA, USA (which is developing optical chips and modules for high-bandwidth, low-cost VCSEL-based connectivity in hyperscale AI data centers) says that Ajit Barve has joined it as vice president of engineering. He will lead all engineering, with a focus on the company’s core",
+     "source": "Semiconductor Today",
+     "zh": "PicoJool names Ajit Barve as VP of engineering"
+    },
+    {
      "title": "The Places Where Silicon Valley Was Born: Then and Now",
      "link": "https://semiwiki.com/semiconductor-manufacturers/377363-the-places-where-silicon-valley-was-born-then-and-now/",
      "pubDate": "Tue, 15 Dec 2026 16:00:31 +0000",
      "summary": "Part 1: From Shockley to Fairchild In my earlier SemiWiki article, The Pivotal Moments That Gave Rise to Silicon Valley , I chronicled some of the seminal events of the 1950s and 1960s that transformed a predominantly agricultural region of Northern California into the technological innovation capit",
      "source": "SemiWiki",
      "zh": "The Places Where Silicon Valley Was Born: Then and Now"
-    },
-    {
-     "title": "Kilmarnock Academy drone scoops first prize at 2026 RTX Quadcopter Challenge",
-     "link": "https://www.electronicsweekly.com/news/design/stem/kilmarnock-academy-drone-scoops-first-prize-at-2026-rtx-quadcopter-challenge-2026-12/",
-     "pubDate": "Tue, 15 Dec 2026 15:13:41 +0000",
-     "summary": "A group of students, dubbed Drawn up Drones, from Kilmarnock Academy in East Ayrshire, are champions of the 2026 RTX Quadcopter Challenge. The theme for this year’s challenge was “Innovators […] The post Kilmarnock Academy drone scoops first prize at 2026 RTX Quadcopter Challenge appeared first on E",
-     "source": "Electronics Weekly",
-     "zh": "Kilmarnock Academy drone scoops first prize at 2026 RTX Quadcopter Challenge"
     },
     {
      "title": "Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”",
@@ -288,22 +288,6 @@ window.INDUSTRY_DATA = {
      "summary": "Join this webinar as our expert explores how 3D IC design is evolving toward a more connected, system-level approach. The post Designing What’s Next: Breaking Down Silos for the Future of 3D IC appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Designing What’s Next: Breaking Down Silos for the Future of 3D IC"
-    },
-    {
-     "title": "Poaching In Texas",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/poaching-in-texas-2026-12/",
-     "pubDate": "Tue, 15 Dec 2026 14:00:58 +0000",
-     "summary": "Ironically, Elon is said to be poaching the very engineers who are to provide his latest chip. According to the Chinese news service Kuaikeji, Tesla is offering $200,000 salaries plus […] The post Poaching In Texas appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Poaching In Texas"
-    },
-    {
-     "title": "How tactical radios allow maintaining command in the fog of war",
-     "link": "https://www.electronicsweekly.com/news/business/how-tactical-radios-allow-maintaining-command-in-the-fog-of-war-2026-12/",
-     "pubDate": "Tue, 15 Dec 2026 14:00:34 +0000",
-     "summary": "In an era of next-generation warfare, the most critical investments are moving away from heavy iron and towards tactical communications, especially radios, writes Chandana Patnaik. A nation’s safety remains the […] The post How tactical radios allow maintaining command in the fog of war appeared fir",
-     "source": "Electronics Weekly",
-     "zh": "How tactical radios allow maintaining command in the fog of war"
     },
     {
      "title": "What Semiconductor Manufacturing Will Look Like in the Agentic Era",
@@ -330,12 +314,12 @@ window.INDUSTRY_DATA = {
      "zh": "EU Chips Act 2.0 Targets Demand and Supply Chain Gaps"
     },
     {
-     "title": "Bourns resistors work up to 1,000 V with TCR options down to ±10 ppm/°C",
-     "link": "https://www.electronicsweekly.com/news/products/passives/bourns-resistors-work-up-to-1000-v-with-tcr-options-down-to-%c2%b110-ppm-c-2026-12/",
-     "pubDate": "Tue, 15 Dec 2026 11:15:13 +0000",
-     "summary": "Bourns has released CRT-HV Series high voltage thin film chip resistors for applications requiring high-voltage handling and precise resistance stability in compact surface mount packages. The series provides maximum working […] The post Bourns resistors work up to 1,000 V with TCR options down to ±",
-     "source": "Electronics Weekly",
-     "zh": "Bourns resistors work up to 1,000 V with TCR options down to ±10 ppm/°C"
+     "title": "Finwave announces global distribution agreement with Mouser",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/finwave-151226.shtml",
+     "pubDate": "Tue, 15 Dec 2026 10:07:05 GMT",
+     "summary": "Finwave Semiconductor Inc of Waltham, MA, USA has announced a global distribution agreement with Mouser Electronics...",
+     "source": "Semiconductor Today",
+     "zh": "Finwave announces global distribution agreement with Mouser"
     },
     {
      "title": "Vietnam and US reach trade consensus as tariff rates remain undisclosed",
@@ -410,22 +394,6 @@ window.INDUSTRY_DATA = {
      "zh": "Apple delays Apple Watch AI features over privacy and performance concerns"
     },
     {
-     "title": "UK tech raises $41bn – a snapshot",
-     "link": "https://www.electronicsweekly.com/news/quick-guide-to-uk-tech-funding-in-2026-2026-12/",
-     "pubDate": "Tue, 15 Dec 2026 06:15:39 +0000",
-     "summary": "UK tech companies raised $41 billion in 2026, up 114% from last year, even as the number of funding rounds fell 21% to 1,047. Late-stage funding more than doubled to […] The post UK tech raises $41bn – a snapshot appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "UK tech raises $41bn – a snapshot"
-    },
-    {
-     "title": "Nscale merger talks end without a deal",
-     "link": "https://www.electronicsweekly.com/news/business/nscale-merger-talks-end-without-a-deal-2026-12/",
-     "pubDate": "Tue, 15 Dec 2026 06:14:57 +0000",
-     "summary": "Nscale, the London neocloud which has Nick Clegg on the board, has been talking to other AI companies about possible deals now that it’s IPO has been put back until […] The post Nscale merger talks end without a deal appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Nscale merger talks end without a deal"
-    },
-    {
      "title": "PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design",
      "link": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-drive-changes-in-power-electronics-design/",
      "pubDate": "Mon, 14 Dec 2026 23:00:00 +0000",
@@ -474,6 +442,30 @@ window.INDUSTRY_DATA = {
      "zh": "Ceva’s Wireless Lead Gains New Relevance in the AI Device Era"
     },
     {
+     "title": "Smartphone shipments to fall by 13.9% to 1072.4 million units in 2026, as ASP rises by a record 27.5% to $596",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/omdia-141226.shtml",
+     "pubDate": "Mon, 14 Dec 2026 09:11:44 GMT",
+     "summary": "Global smartphone shipments will decline 8.4% year-over-year (YoY) to 982.5 million units in 2027, falling below 1 billion units for the first time since surpassing that threshold in 2013, forecasts Omdia. The global average selling price (ASP) of smartphones is projected to rise 6.7% to an all-time",
+     "source": "Semiconductor Today",
+     "zh": "Smartphone shipments to fall by 13.9% to 1072.4 million units in 2026, as ASP rises by a record 27.5% to $596"
+    },
+    {
+     "title": "Enphase demos IQ SST technology converting 34.5kVAC to 800VDC for AI data centers",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/emphase-141226.shtml",
+     "pubDate": "Mon, 14 Dec 2026 08:56:16 GMT",
+     "summary": "Enphase Energy Inc of Fremont, CA, USA (which supplies microinverter-based solar and battery systems) has demonstrated its IQ Solid-State Transformer (IQ SST), converting 34.5kVAC to 800VDC for next-generation AI data centers, with 342 power modules operating as a single system under distributed con",
+     "source": "Semiconductor Today",
+     "zh": "Enphase demos IQ SST technology converting 34.5kVAC to 800VDC for AI data centers"
+    },
+    {
+     "title": "Renesas files counterclaims against Navitas",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/renesas-mavitas-141226.shtml",
+     "pubDate": "Mon, 14 Dec 2026 08:41:28 GMT",
+     "summary": "Together with its subsidiary Transphorm Inc, Renesas Electronics Corp of Tokyo, Japan has filed counterclaims against Navitas Semiconductor Corp of Torrance, CA, USA in response to the lawsuits filed in the US District Court for the Eastern District of Texas by Navitas against Renesas on 10 August 1",
+     "source": "Semiconductor Today",
+     "zh": "Renesas files counterclaims against Navitas"
+    },
+    {
      "title": "Architecting AI Factories: What The Next AI Stack Makes Possible",
      "link": "https://semiengineering.com/architecting-ai-factories-what-the-next-ai-stack-makes-possible/",
      "pubDate": "Mon, 14 Dec 2026 08:01:43 +0000",
@@ -488,6 +480,14 @@ window.INDUSTRY_DATA = {
      "summary": "Standardized interfaces, packaging advances, and better visibility into multi-die systems are making reusable chiplets more commercially viable. The post New Approaches Open The Door To Mass-Market Chiplets appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "New Approaches Open The Door To Mass-Market Chiplets"
+    },
+    {
+     "title": "CUMI partners with Infineon to manufacture silicon carbide substrates in India",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-cumi-111226.shtml",
+     "pubDate": "Fri, 11 Dec 2026 09:25:33 GMT",
+     "summary": "Carborundum Universal Ltd (CUMI) of Chennai, India and Infineon Technologies AG of Munich, Germany have announced a strategic partnership to establish the largest silicon carbide (SiC) substrate wafer fabrication plant in India, supplying to compound semiconductor device manufacturers...",
+     "source": "Semiconductor Today",
+     "zh": "CUMI partners with Infineon to manufacture silicon carbide substrates in India"
     }
    ]
   },
@@ -593,6 +593,14 @@ window.INDUSTRY_DATA = {
    "accent": "#fb7185",
    "total": 5,
    "items": [
+    {
+     "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+     "link": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+     "pubDate": "Tue, 15 Dec 2026 16:50:53 +0000",
+     "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to Chair and CEO Mary Barra.",
+     "source": "TechCrunch Transport",
+     "zh": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics"
+    },
     {
      "title": "'Wake Up And Smell The Bloody Coffee:' This UK Car Reviewer Was Blown Away By The Li Auto L9",
      "link": "https://insideevs.com/news/818804/chris-harris-li-auto-livis/",
@@ -776,14 +784,6 @@ window.INDUSTRY_DATA = {
      "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
      "source": "TechCrunch Transport",
      "zh": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers"
-    },
-    {
-     "title": "Uber launches EV charging features to get more drivers to go electric",
-     "link": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
-     "pubDate": "Thu, 10 Dec 2026 13:00:00 +0000",
-     "summary": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.",
-     "source": "TechCrunch Transport",
-     "zh": "Uber launches EV charging features to get more drivers to go electric"
     }
    ]
   },
@@ -793,6 +793,14 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "UK Hits Russia With New Sanctions Over Energy Cyberattack",
+     "link": "https://oilprice.com/Energy/Energy-General/UK-Hits-Russia-With-New-Sanctions-Over-Energy-Cyberattack.html",
+     "pubDate": "Tue, 15 Dec 2026 11:00:00 -0600",
+     "summary": "Andy Burnham has said it is “almost certain” that Russia was behind a cyberattack that targeted the UK’s energy sector back in June. The Prime Minister has said the UK would place sanctions on FSB Centre 16, a signals intelligence unit in Russia’s Federal Security Service, for the attempted targetin",
+     "source": "OilPrice",
+     "zh": "UK Hits Russia With New Sanctions Over Energy Cyberattack"
+    },
     {
      "title": "European Parliament Backs Weaker Car CO2 Rules, Making Consumers Wait Longer For More Affordable Electric Cars",
      "link": "https://cleantechnica.com/2026/12/15/european-parliament-backs-weaker-car-co2-rules-making-consumers-wait-longer-for-more-affordable-electric-cars/",
@@ -896,14 +904,6 @@ window.INDUSTRY_DATA = {
      "summary": "The European Parliament is seeking stricter EU content requirements for renewable energy auctions, covering at least 40% of annual auction volumes or 8 GW per member state. The proposed measures also include the exclusion of high-risk suppliers and tighter conditions on foreign investment in strateg",
      "source": "pv magazine",
      "zh": "European Parliament moves to strengthen EU content requirements for renewables auctions"
-    },
-    {
-     "title": "Russia Bans LPG Exports as Fuel Crisis Deepens",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-LPG-Exports-as-Fuel-Crisis-Deepens.html",
-     "pubDate": "Tue, 15 Dec 2026 07:30:00 -0600",
-     "summary": "Russia is banning for more than four months exports of liquefied petroleum gas (LPG) by non-producers as the raging fuel crisis saps all sources of motor fuel in the country. The temporary ban is in effect until April 30, 2027, the Russian government said on Tuesday. “This refers to liquefied petrol",
-     "source": "OilPrice",
-     "zh": "Russia Bans LPG Exports as Fuel Crisis Deepens"
     },
     {
      "title": "Irish renewable generators should be compensated for curtailment, finds EU court",
@@ -1242,14 +1242,6 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
-     "title": "Protected: The Space Industry’s Next Giant Leap Starts at Purdue",
-     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-     "pubDate": "Tue, 15 Dec 2026 15:36:14 +0000",
-     "summary": "There is no excerpt because this is a protected post. The post Protected: The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "Protected: The Space Industry’s Next Giant Leap Starts at Purdue"
-    },
-    {
      "title": "Two asteroids snuggle close together | Space photo of the day for Dec. 15, 2026",
      "link": "https://www.space.com/space-exploration/asteroid-comet-missions/two-asteroids-snuggle-close-together-space-photo-of-the-day-for-dec-15-2026",
      "pubDate": "Tue, 15 Dec 2026 15:00:00 +0000",
@@ -1480,6 +1472,14 @@ window.INDUSTRY_DATA = {
      "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A new test for Space Force acquisition appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "A new test for Space Force acquisition"
+    },
+    {
+     "title": "SpaceX launches classified payload for the National Reconnaissance Office",
+     "link": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+     "pubDate": "Thu, 10 Dec 2026 02:03:43 +0000",
+     "summary": "The NROL-53 mission saw a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base occurred at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches classified payload for the National Reconnaissance Office"
     }
    ]
   },
@@ -1725,7 +1725,7 @@ window.INDUSTRY_DATA = {
      "title": "Amazon is stealing your voice",
      "link": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
      "pubDate": "Tue, 15 Dec 2026 16:28:08 +0000",
-     "summary": "Article URL: https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/ Comments URL: https://news.ycombinator.com/item?id=50906896 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/ Comments URL: https://news.ycombinator.com/item?id=50906896 Points: 24 # Comments: 5",
      "source": "Hacker News",
      "zh": "Amazon is stealing your voice"
     },
@@ -1773,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "Researcher releases iOS zero-day after no response from Apple",
      "link": "https://github.com/lostfnm/hotd0g",
      "pubDate": "Tue, 15 Dec 2026 16:03:32 +0000",
-     "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 196 # Comments: 42",
+     "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 286 # Comments: 82",
      "source": "Hacker News",
      "zh": "Researcher releases iOS zero-day after no response from Apple"
     },
@@ -1805,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
      "link": "https://twitter.com/ProtonVPN/status/2132843995231666445",
      "pubDate": "Tue, 15 Dec 2026 15:46:38 +0000",
-     "summary": "Article URL: https://twitter.com/ProtonVPN/status/2132843995231666445 Comments URL: https://news.ycombinator.com/item?id=50906352 Points: 28 # Comments: 7",
+     "summary": "Article URL: https://twitter.com/ProtonVPN/status/2132843995231666445 Comments URL: https://news.ycombinator.com/item?id=50906352 Points: 34 # Comments: 15",
      "source": "Hacker News",
      "zh": "Spanish court has ordered Proton to comply with LaLiga's request and block sites"
     },
@@ -1824,6 +1824,14 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 15 日消息，路透社报道称，市场研究公司 Omdia 高级首席分析师 MS Song 在当地时间今日于韩国首尔举行的一场论坛上表示， 预计 通用 DRAM 价格将在 2028 年转向下跌 。 分析师在报告中指出，大宗内存产品价格在 2026~2029 年的变化将分别是 +322%、+30%、-12%、-30%。这意味着 其 在 2029 年的价格仍将达到 2025 年水平的 3.4 倍左右 。 与此同时，随着新晶圆厂的逐步上线和工艺的持续升级， DRAM 整体产能将加速增长 ，以容量计算的产出增幅将从 2027 年的 22% 上升至 2028 年的 23% 和 2029 年",
      "source": "IT之家",
      "zh": "Omdia：通用 DRAM 内存价格将在 2028 年转跌 12%，2029 年再跌 30%"
+    },
+    {
+     "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+     "link": "https://arxiv.org/abs/2612.19018",
+     "pubDate": "Tue, 15 Dec 2026 15:44:26 +0000",
+     "summary": "Article URL: https://arxiv.org/abs/2612.19018 Comments URL: https://news.ycombinator.com/item?id=50906326 Points: 7 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering"
     },
     {
      "title": "The NYT strikes an AI licensing deal with Google; source: the multiyear deal lets Google train models on NYT text and show real-time summaries and excerpts (A.J. Katz/TheWrap)",
@@ -1858,6 +1866,14 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI：2027 年将成为智能体企业元年"
     },
     {
+     "title": "ZRuby: A Ruby Implementation in Zig",
+     "link": "https://github.com/tenderlove/zruby",
+     "pubDate": "Tue, 15 Dec 2026 15:31:05 +0000",
+     "summary": "Article URL: https://github.com/tenderlove/zruby Comments URL: https://news.ycombinator.com/item?id=50906148 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "ZRuby: A Ruby Implementation in Zig"
+    },
+    {
      "title": "Ask HN: How do I stop getting dumber",
      "link": "https://news.ycombinator.com/item?id=50906074",
      "pubDate": "Tue, 15 Dec 2026 15:26:14 +0000",
@@ -1872,14 +1888,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 15 日消息，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 12 月 8 日 - 2026 年 12 月 15 日，剔除免费游戏），新作《酒鬼女神的酒诡》空降全球收费游戏榜首。 同时，上周冠军《战锤 40K：战争黎明 4》退居第二，《空洞骑士：丝之歌》在国区飙升 31 位进入收费游戏前三。IT之家汇总如下： 全球榜单： 《酒鬼女神的酒诡》 《战锤 40K：战争黎明 4》 《黎明杀机》 《GTA 5 增强版》 《EA SPORTS FC 27》 《僵尸毁灭工程》 《Dirt Town》 《方舟：生存飞升》 《战锤 40K：暗潮》 国区榜单： 《酒鬼女神的酒诡",
      "source": "IT之家",
      "zh": "Steam 新一周游戏销量榜：《酒鬼女神的酒诡》登顶，《GTA 5 增强版》依然在榜"
-    },
-    {
-     "title": "Perplexity: The Browser in the Agent API",
-     "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-     "pubDate": "Tue, 15 Dec 2026 15:13:59 +0000",
-     "summary": "Article URL: https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api Comments URL: https://news.ycombinator.com/item?id=50905922 Points: 39 # Comments: 15",
-     "source": "Hacker News",
-     "zh": "Perplexity: The Browser in the Agent API"
     },
     {
      "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
@@ -1914,14 +1922,6 @@ window.INDUSTRY_DATA = {
      "zh": "A draft G20 communique refers to AI as \"Super Intelligence\" in the text; a footnote says it adopted the terminology \"out of respect for the US presidency\" (Alberto Nardelli/Bloomberg)"
     },
     {
-     "title": "This Weight Does Not Spark Joy",
-     "link": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
-     "pubDate": "Tue, 15 Dec 2026 14:54:02 +0000",
-     "summary": "Article URL: https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/ Comments URL: https://news.ycombinator.com/item?id=50905672 Points: 28 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "This Weight Does Not Spark Joy"
-    },
-    {
      "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
      "link": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
      "pubDate": "Tue, 15 Dec 2026 14:32:10 +0000",
@@ -1953,6 +1953,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Deals: Pixel Watch 5 $170 off, Sony 1000XM4C $120 off, Amazon Bee AI devices from $52, more",
+     "link": "https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/",
+     "pubDate": "Tue, 15 Dec 2026 16:53:02 +0000",
+     "summary": "Alongside the ongoing Galaxy Watch 9 and Galaxy Watch Ultra 2 deals, we are taking another look at the best Google holiday deals today before they are gone for good – $100 off all Pixel Watch 5 models (this one is $170 off ), the massive $450 price drops on Google Pixel 11 Pro XL , and open-box offe",
+     "source": "9to5Google",
+     "zh": "Deals: Pixel Watch 5 $170 off, Sony 1000XM4C $120 off, Amazon Bee AI devices from $52, more"
+    },
     {
      "title": "OpenAI updates Dotmail so ChatGPT Dots can email other people for you",
      "link": "https://9to5mac.com/2026/12/15/chatgpt-dots-send-emails-on-your-behalf/",
@@ -2184,14 +2192,6 @@ window.INDUSTRY_DATA = {
      "summary": "Apple will celebrate the iPhone's 20th anniversary next year and is reportedly preparing four new models for the occasion. A new rumor now suggests that the entire lineup will ditch physical SIM card slots in favor of eSIM support. The 20th anniversary iPhone lineup is rumored to include the iPhone ",
      "source": "GSMArena",
      "zh": "Entire iPhone 20 Pro lineup tipped to be eSIM only"
-    },
-    {
-     "title": "Galaxy S27 Pro's FCC filing shows its camera design, CAD leak reveals its thickness",
-     "link": "https://www.gsmarena.com/galaxy_s27_pros_fcc_filing_backs_an_earlier_camera_design_cad_leak_shows_how_far_the_cameras_stick_o-news-75909.php",
-     "pubDate": "Tue, 15 Dec 2026 10:12:01 +0100",
-     "summary": "The Galaxy S27 Pro's camera design has been the subject of conflicting leaks for a while now. Today, Samsung's FCC filing for the phone has turned up a detail that matches the renders that leaked back in August. In the filing's diagrams, the two large camera rings are stacked on top of each other. J",
-     "source": "GSMArena",
-     "zh": "Galaxy S27 Pro's FCC filing shows its camera design, CAD leak reveals its thickness"
     }
    ]
   },
@@ -2201,6 +2201,102 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Defense tech faces potential shakeout as venture capitalists reassess investments",
+     "link": "https://seekingalpha.com/news/4682792-defense-tech-faces-potential-shakeout-as-venture-capitalists-reassess-investments?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 11:59:15 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Defense tech faces potential shakeout as venture capitalists reassess investments"
+    },
+    {
+     "title": "Santander cuts proposed layoffs number in Spain's tech unit - report",
+     "link": "https://seekingalpha.com/news/4682783-santander-cuts-proposed-layoffs-number-in-spains-tech-unit---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 11:56:22 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Santander cuts proposed layoffs number in Spain's tech unit - report"
+    },
+    {
+     "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+     "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+     "pubDate": "Tue, 15 Dec 2026 16:54:45 GMT",
+     "summary": "General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.",
+     "source": "CNBC",
+     "zh": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation"
+    },
+    {
+     "title": "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter",
+     "link": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
+     "pubDate": "Tue, 15 Dec 2026 16:53:22 GMT",
+     "summary": "The Los Angeles Lakers responded to Charter's threat of shutting down the team's regional sports network with a letter accusing the company of possible \"theft.\"",
+     "source": "CNBC",
+     "zh": "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter"
+    },
+    {
+     "title": "据美联社：美国总统特朗普将在针对英国广播公司提起的100亿美元诽谤诉讼中",
+     "link": "https://finance.eastmoney.com/news/1351,202612163956164620.html",
+     "pubDate": "Wed, 16 Dec 2026 00:51:55 +0800",
+     "summary": "据美联社：美国总统特朗普将在针对英国广播公司提起的100亿美元诽谤诉讼中，于1月19日开始接受庭审前证词询问。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "据美联社：美国总统特朗普将在针对英国广播公司提起的100亿美元诽谤诉讼中"
+    },
+    {
+     "title": "西孟加拉邦首席部长：印度煤矿28层以下已确认四具遗体",
+     "link": "https://finance.eastmoney.com/news/1351,202612163956164730.html",
+     "pubDate": "Wed, 16 Dec 2026 00:51:54 +0800",
+     "summary": "西孟加拉邦首席部长：印度煤矿28层以下已确认四具遗体。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "西孟加拉邦首席部长：印度煤矿28层以下已确认四具遗体"
+    },
+    {
+     "title": "iShares Transportation Average ETF declares quarterly distribution of $0.1872",
+     "link": "https://seekingalpha.com/news/4682791-ishares-transportation-average-etf-declares-quarterly-distribution-of-01872?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 11:51:33 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares Transportation Average ETF declares quarterly distribution of $0.1872"
+    },
+    {
+     "title": "加拿大总理卡尼：不会与美国达成“糟糕协议”",
+     "link": "https://finance.eastmoney.com/news/1351,202612163956164525.html",
+     "pubDate": "Wed, 16 Dec 2026 00:50:48 +0800",
+     "summary": "加拿大总理卡尼表示，他不会签署任何仅以保护美国 汽车 行业为目的的贸易协议，而此前距离华盛顿表示将提高对加拿大该行业进口产品征收的关税已不到三周。 “我们不会为了避免美国 汽车 行业出现更糟糕的结果，而签署一份糟糕的协议，”卡尼在佛罗里达州举行的二十国集团（G20）峰会上对记者表示。 美国总统特朗普曾表示，若无法达成协议，他计划从1月1日起将从加拿大进口的 汽车 及零部件关税提高至50%。 本田汽车 表示，此举将对该行业造成“灾难性”影响。 美国贸易代表格里尔表示，特朗普仍对与加拿大达成协议持开放态度。“我会将当前局面描述为‘五码线’。只要能克服汽车、 钢铁 和 铝 方面的一些障碍，协议随时都",
+     "source": "东方财富股票",
+     "zh": "加拿大总理卡尼：不会与美国达成“糟糕协议”"
+    },
+    {
+     "title": "德国金属工业工会首席谈判代表：与大众汽车的谈判持续约3小时后结束，未取得结果",
+     "link": "https://finance.eastmoney.com/news/1351,202612163956164466.html",
+     "pubDate": "Wed, 16 Dec 2026 00:49:54 +0800",
+     "summary": "德国金属工业工会首席谈判代表：与大众 汽车 的谈判持续约3小时后结束，未取得结果。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "德国金属工业工会首席谈判代表：与大众汽车的谈判持续约3小时后结束，未取得结果"
+    },
+    {
+     "title": "五名美国参议员要求美国航空公司首席执行官就退款问题和航班延误作出答复",
+     "link": "https://stock.eastmoney.com/news/1611,202612163956164328.html",
+     "pubDate": "Wed, 16 Dec 2026 00:49:54 +0800",
+     "summary": "五名美国参议员要求 美国航空 公司首席执行官就退款问题和航班延误作出答复。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "五名美国参议员要求美国航空公司首席执行官就退款问题和航班延误作出答复"
+    },
+    {
+     "title": "欧盟天然气协调小组表示，欧盟已为冬季做好准备",
+     "link": "https://finance.eastmoney.com/news/1351,202612163956164872.html",
+     "pubDate": "Wed, 16 Dec 2026 00:49:22 +0800",
+     "summary": "欧盟 天然气 协调小组表示，欧盟已为冬季做好准备。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "欧盟天然气协调小组表示，欧盟已为冬季做好准备"
+    },
+    {
+     "title": "iShares MSCI Emerging Markets Value Factor ETF declares semi-annual distribution of $7.7313",
+     "link": "https://seekingalpha.com/news/4682788-ishares-msci-emerging-markets-value-factor-etf-declares-semi-annual-distribution-of-77313?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 15 Dec 2026 11:48:08 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares MSCI Emerging Markets Value Factor ETF declares semi-annual distribution of $7.7313"
+    },
     {
      "title": "iShares MSCI Europe Financials ETF declares semi-annual distribution of $0.6167",
      "link": "https://seekingalpha.com/news/4682787-ishares-msci-europe-financials-etf-declares-semi-annual-distribution-of-06167?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -2218,38 +2314,6 @@ window.INDUSTRY_DATA = {
      "zh": "Coinbase launches stock perpetual futures in the US"
     },
     {
-     "title": "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter",
-     "link": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
-     "pubDate": "Tue, 15 Dec 2026 16:45:06 GMT",
-     "summary": "The Los Angeles Lakers responded to Charter's threat of shutting down the team's regional sports network with a letter accusing the company of possible \"theft.\"",
-     "source": "CNBC",
-     "zh": "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter"
-    },
-    {
-     "title": "iShares Breakthrough Environmental Solutions ETF declares semi-annual distribution of $0.0713",
-     "link": "https://seekingalpha.com/news/4682786-ishares-breakthrough-environmental-solutions-etf-declares-semi-annual-distribution-of-00713?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 11:45:02 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares Breakthrough Environmental Solutions ETF declares semi-annual distribution of $0.0713"
-    },
-    {
-     "title": "HubSpot refounding is a 'necessary reset' under new management, Jefferies says",
-     "link": "https://seekingalpha.com/news/4682779-hubspot-refounding-is-a-necessary-reset-under-new-management-jefferies-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 11:43:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "HubSpot refounding is a 'necessary reset' under new management, Jefferies says"
-    },
-    {
-     "title": "iShares ESG Aware MSCI EM ETF declares semi-annual distribution of $1.0072",
-     "link": "https://seekingalpha.com/news/4682785-ishares-esg-aware-msci-em-etf-declares-semi-annual-distribution-of-10072?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 11:43:46 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares ESG Aware MSCI EM ETF declares semi-annual distribution of $1.0072"
-    },
-    {
      "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
      "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
      "pubDate": "Tue, 15 Dec 2026 16:43:00 GMT",
@@ -2258,60 +2322,12 @@ window.INDUSTRY_DATA = {
      "zh": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why."
     },
     {
-     "title": "iShares ESG Aware MSCI EAFE ETF declares semi-annual distribution of $0.5433",
-     "link": "https://seekingalpha.com/news/4682784-ishares-esg-aware-msci-eafe-etf-declares-semi-annual-distribution-of-05433?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 15 Dec 2026 11:42:20 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares ESG Aware MSCI EAFE ETF declares semi-annual distribution of $0.5433"
-    },
-    {
-     "title": "欧洲主要股指集体收跌 德国DAX30指数跌1.12%",
-     "link": "https://finance.eastmoney.com/news/1438,202612163956162924.html",
-     "pubDate": "Wed, 16 Dec 2026 00:41:35 +0800",
-     "summary": "欧洲主要股指集体收跌，德国DAX30指数跌1.12%，英国富时100指数跌1.43%，法国CAC40指数跌1.12%，欧洲斯托克50指数跌1.14%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "欧洲主要股指集体收跌 德国DAX30指数跌1.12%"
-    },
-    {
-     "title": "德国总理默茨：决定已经作出，无法逆转",
-     "link": "https://finance.eastmoney.com/news/1351,202612163956162821.html",
-     "pubDate": "Wed, 16 Dec 2026 00:34:12 +0800",
-     "summary": "德国总理默茨：决定已经作出，无法逆转。如果我们试图推翻这一决定，无论政治支持问题如何，都将耗费数年时间。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "德国总理默茨：决定已经作出，无法逆转"
-    },
-    {
-     "title": "德国总理默茨：25年前，德国当时决定放弃核能的和平利用",
-     "link": "https://finance.eastmoney.com/news/1351,202612163956162610.html",
-     "pubDate": "Wed, 16 Dec 2026 00:33:38 +0800",
-     "summary": "德国总理默茨：25年前，德国当时决定放弃核能的和平利用。大约10至15年前，福岛核事故后，这一进程加速。2023年，我们关闭了德国最后三座仍在运行的核电站。但这是无法挽回的。决定已经作出。我们曾经拥有的多达37座核电站都已拆除并完成去污，其中一些已被夷平。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "德国总理默茨：25年前，德国当时决定放弃核能的和平利用"
-    },
-    {
-     "title": "美国至12月15日6周国债竞拍-得标利率配置百分比62.48%，前值75.9%",
-     "link": "https://finance.eastmoney.com/news/1351,202612163956161962.html",
-     "pubDate": "Wed, 16 Dec 2026 00:33:31 +0800",
-     "summary": "美国至12月15日6周国债竞拍-得标利率配置百分比62.48%，前值75.9%。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国至12月15日6周国债竞拍-得标利率配置百分比62.48%，前值75.9%"
-    },
-    {
-     "title": "无人机袭击伊拉克巴士拉石油港附近油轮",
-     "link": "https://finance.eastmoney.com/news/1351,202612163956162170.html",
-     "pubDate": "Wed, 16 Dec 2026 00:33:30 +0800",
-     "summary": "据路透社报道，三名安全及 港口 消息人士透露，一艘油轮周二在伊拉克巴士拉石油港附近装载燃料时遭 无人机 袭击。 港口 官员表示，油轮受轻微损坏，所有船员均安全。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "无人机袭击伊拉克巴士拉石油港附近油轮"
-    },
-    {
-     "title": "美国至12月15日6周国债竞拍-投标倍数2.88，前值2.78",
-     "link": "https://finance.eastmoney.com/news/1351,202612163956161838.html",
-     "pubDate": "Wed, 16 Dec 2026 00:33:30 +0800",
-     "summary": "美国至12月15日6周国债竞拍-投标倍数2.88，前值2.78。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国至12月15日6周国债竞拍-投标倍数2.88，前值2.78"
+     "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+     "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+     "pubDate": "Tue, 15 Dec 2026 16:42:27 GMT",
+     "summary": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.",
+     "source": "CNBC",
+     "zh": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December"
     },
     {
      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
@@ -2424,22 +2440,6 @@ window.INDUSTRY_DATA = {
      "summary": "让中国制造企业学会做零售，不再是亚马逊帮助商家出海的唯一方式。 12月15日，2026亚马逊全球开店跨境峰会在厦门开幕。会上，亚马逊发布2027年“开售即全球”战略，同步推出20余项涉及产品开发、全球供应链及AI运营的新举措。 其中，启动试运营的源仓全球履约服务（FFO）具有一定的托管色彩：中国卖家只需提报供货价，将商品送至东莞仓库，商品上架、清关、配送及售后均由亚马逊负责。 同期，亚马逊还扩大全球智能枢纽仓的服务范围、上线全球共享库存池，并进一步升级AI卖家助手。 过去几年，Temu、速卖通等平台凭借全托管模式，将大量缺乏海外运营经验的中国工厂接入全球零售市场，这也是亚马逊希望进一步争取的商",
      "source": "华尔街见闻",
      "zh": "亚马逊争夺下一批中国卖家：试水托管式履约，加码供应链与AI"
-    },
-    {
-     "title": "Go.AI partners Microsoft to bring private AI infrastructure to financial institutions",
-     "link": "https://www.finextra.com/newsarticle/48900/goai-partners-microsoft-to-bring-private-ai-infrastructure-to-financial-institutions?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Tue, 15 Dec 2026 15:06:00 GMT",
-     "summary": "Go.AI, a private AI infrastructure platform for regulated industries has stuck a deal to bring its technology to Microsoft's financial services customers.",
-     "source": "Finextra",
-     "zh": "Go.AI partners Microsoft to bring private AI infrastructure to financial institutions"
-    },
-    {
-     "title": "AI挤压软件订阅收入，私募信贷也受伤：14%的软件私募贷款被减记至少两成",
-     "link": "https://wallstreetcn.com/articles/3788172",
-     "pubDate": "Tue, 15 Dec 2026 23:03:17 +0800",
-     "summary": "人工智能正在重塑企业软件行业的竞争格局，其影响也开始向私人信贷市场传导。随着AI工具加速渗透，部分传统软件公司的客户支出和现金流承压，相关贷款违约风险随之上升，养老基金、保险公司和大学捐赠基金等机构投资者面临的潜在损失也在扩大。 12月15日，据《华尔街日报》报道， MSCI独家数据显示，私人软件贷款的减记规模已升至近年来最高水平。截至今年第二季度，14%的相关贷款被减记20%以上，另有9%的贷款价值缩水超过一半。 若MSCI样本具有代表性，这意味着在规模达2万亿美元的私人信贷市场中，相关账面损失可能超过200亿美元。 贷款减记正在拖累私人信贷整体回报。MSCI追踪私人信贷基金表现的指数第二季",
-     "source": "华尔街见闻",
-     "zh": "AI挤压软件订阅收入，私募信贷也受伤：14%的软件私募贷款被减记至少两成"
     }
    ]
   },

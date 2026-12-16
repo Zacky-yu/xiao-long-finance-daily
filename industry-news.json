@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/17 05:12:23",
+ "generated_at": "2026/12/17 05:32:21",
  "recent_days": 7,
  "industries": [
   {
@@ -1345,14 +1345,6 @@
      "zh": "A distant alien worlds could be 'faking' signs of habitability, fooling scientists in the hunt for life"
     },
     {
-     "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-     "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-     "pubDate": "Wed, 16 Dec 2026 18:53:01 +0000",
-     "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the pote",
-     "source": "NASA",
-     "zh": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites"
-    },
-    {
      "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
      "link": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
      "pubDate": "Wed, 16 Dec 2026 18:25:37 +0000",
@@ -1367,22 +1359,6 @@
      "summary": "The final frontier is becoming increasingly contested, as the U.S., China and Russia ramp up their off-Earth capabilities. But a space war is not inevitable, said the head of U.S. Space Command.",
      "source": "Space.com",
      "zh": "'War in space is not inevitable' despite weapons in orbit, head of US Space Command says"
-    },
-    {
-     "title": "OSIRIS-APEX Sees Earth from a Distance",
-     "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-     "pubDate": "Wed, 16 Dec 2026 16:45:01 +0000",
-     "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-",
-     "source": "NASA",
-     "zh": "OSIRIS-APEX Sees Earth from a Distance"
-    },
-    {
-     "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-     "link": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
-     "pubDate": "Wed, 16 Dec 2026 16:00:54 +0000",
-     "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Reso",
-     "source": "NASA",
-     "zh": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt"
     },
     {
      "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
@@ -1401,36 +1377,12 @@
      "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
     },
     {
-     "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-     "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
-     "pubDate": "Wed, 16 Dec 2026 13:16:11 +0000",
-     "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex sys",
-     "source": "NASA",
-     "zh": "Contractor to Civil Servant: NASA Welcomes Micah Jones"
-    },
-    {
-     "title": "NASA’s Hubble Catches an Exploding Star",
-     "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
-     "pubDate": "Wed, 16 Dec 2026 13:06:22 +0000",
-     "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
-     "source": "NASA",
-     "zh": "NASA’s Hubble Catches an Exploding Star"
-    },
-    {
      "title": "Skynopy and Airbus Partner to Expand Ground Network",
      "link": "https://payloadspace.com/skynopy-and-airbus-partner-to-expand-ground-network/",
      "pubDate": "Wed, 16 Dec 2026 13:00:00 +0000",
      "summary": "The number of satellites in orbit is expected to balloon in the coming years, and the ground networks managing the connections to these fleets are growing to keep pace. The post Skynopy and Airbus Partner to Expand Ground Network appeared first on Payload .",
      "source": "Payload",
      "zh": "Skynopy and Airbus Partner to Expand Ground Network"
-    },
-    {
-     "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
-     "pubDate": "Wed, 16 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation w",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula"
     },
     {
      "title": "iSEE Raises €11M Seed to Build Radar-Led Bodyguard Satellites",
@@ -1543,6 +1495,38 @@
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
+    },
+    {
+     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
+     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
+    },
+    {
+     "title": "Space Force targets budget and procurement rules in next phase of reforms",
+     "link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
+     "pubDate": "Thu, 10 Dec 2026 15:36:06 +0000",
+     "summary": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress. The post Space Force targets budget and procurement rules in next phase of reforms appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "Space Force targets budget and procurement rules in next phase of reforms"
+    },
+    {
+     "title": "A new test for Space Force acquisition",
+     "link": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
+     "pubDate": "Thu, 10 Dec 2026 15:03:03 +0000",
+     "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A new test for Space Force acquisition appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "A new test for Space Force acquisition"
+    },
+    {
+     "title": "SpaceX launches classified payload for the National Reconnaissance Office",
+     "link": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+     "pubDate": "Thu, 10 Dec 2026 02:03:43 +0000",
+     "summary": "The NROL-53 mission saw a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base occurred at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches classified payload for the National Reconnaissance Office"
     }
    ]
   },
@@ -1769,12 +1753,36 @@
    "total": 18,
    "items": [
     {
+     "title": "Pirate library Anna&apos;s Archive says it is ceasing operations after losing access to its servers, data, and most donations in a suspected enforcement action (Alex Lekander/CyberInsider)",
+     "link": "https://www.techmeme.com/261216/p65#a261216p65",
+     "pubDate": "Wed, 16 Dec 2026 16:25:01 -0500",
+     "summary": "Alex Lekander / CyberInsider : Pirate library Anna's Archive says it is ceasing operations after losing access to its servers, data, and most donations in a suspected enforcement action &nbsp; &mdash;&nbsp; Anna's Archive, one of the world's largest shadow libraries, has announced it is ceasing oper",
+     "source": "Techmeme",
+     "zh": "Pirate library Anna&apos;s Archive says it is ceasing operations after losing access to its servers, data, and most donations in a suspected enforcement action (Alex Lekander/CyberInsider)"
+    },
+    {
+     "title": "Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren&apos;t supported yet (Karissa Bell/Engadget)",
+     "link": "https://www.techmeme.com/261216/p64#a261216p64",
+     "pubDate": "Wed, 16 Dec 2026 16:15:03 -0500",
+     "summary": "Karissa Bell / Engadget : Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet &nbsp; &mdash;&nbsp; You'll have to choose between the company's two assistants.&nbsp; &mdash;&nbsp; Keep up with Engadget:",
+     "source": "Techmeme",
+     "zh": "Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren&apos;t supported yet (Karissa Bell/Engadget)"
+    },
+    {
      "title": "Google&apos;s Gemini Live Duplex 1 ranks #1 on Artificial Analysis&apos; Speech to Speech Index, just above Phonic 1.1; Gemini Live 1 is #3 at under half Duplex 1&apos;s price (@artificialanlys)",
      "link": "https://www.techmeme.com/261216/p63#a261216p63",
      "pubDate": "Wed, 16 Dec 2026 16:00:57 -0500",
      "summary": "@artificialanlys : Google's Gemini Live Duplex 1 ranks #1 on Artificial Analysis' Speech to Speech Index, just above Phonic 1.1; Gemini Live 1 is #3 at under half Duplex 1's price &nbsp; &mdash;&nbsp; Google's Gemini Live Duplex 1 (Medium) takes #1 on the Artificial Analysis Speech to Speech Index a",
      "source": "Techmeme",
      "zh": "Google&apos;s Gemini Live Duplex 1 ranks #1 on Artificial Analysis&apos; Speech to Speech Index, just above Phonic 1.1; Gemini Live 1 is #3 at under half Duplex 1&apos;s price (@artificialanlys)"
+    },
+    {
+     "title": "OpenCode – Degraded Performance",
+     "link": "https://opencode.ai/status/",
+     "pubDate": "Wed, 16 Dec 2026 20:58:30 +0000",
+     "summary": "Article URL: https://opencode.ai/status/ Comments URL: https://news.ycombinator.com/item?id=50926021 Points: 7 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "OpenCode – Degraded Performance"
     },
     {
      "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
@@ -1801,12 +1809,44 @@
      "zh": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live (Google)"
     },
     {
+     "title": "Muse Ember 1.1",
+     "link": "https://dev.meta.ai/models/muse-ember",
+     "pubDate": "Wed, 16 Dec 2026 20:31:53 +0000",
+     "summary": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 18 # Comments: 9",
+     "source": "Hacker News",
+     "zh": "Muse Ember 1.1"
+    },
+    {
      "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
      "link": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
      "pubDate": "Wed, 16 Dec 2026 20:22:00 +0000",
      "summary": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
      "source": "TechCrunch",
      "zh": "Making embarrassing home videos is fun again, thanks to this mini camcorder"
+    },
+    {
+     "title": "Gemini Live 1 and Gemini Live Duplex 1",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+     "pubDate": "Wed, 16 Dec 2026 20:07:25 +0000",
+     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 92 # Comments: 28",
+     "source": "Hacker News",
+     "zh": "Gemini Live 1 and Gemini Live Duplex 1"
+    },
+    {
+     "title": "Own Your Phone Initiative",
+     "link": "https://www.ownyourphone.org/",
+     "pubDate": "Wed, 16 Dec 2026 19:58:25 +0000",
+     "summary": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 177 # Comments: 40",
+     "source": "Hacker News",
+     "zh": "Own Your Phone Initiative"
+    },
+    {
+     "title": "Xorg-Server 26.1.0",
+     "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+     "pubDate": "Wed, 16 Dec 2026 19:55:58 +0000",
+     "summary": "Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html Comments URL: https://news.ycombinator.com/item?id=50925118 Points: 41 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "Xorg-Server 26.1.0"
     },
     {
      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
@@ -1841,6 +1881,14 @@
      "zh": "豆包手机核心功能下线：AI想接管手机，为什么这么难？"
     },
     {
+     "title": "Missouri governor declares state of emergency over escalating cyber threats",
+     "link": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
+     "pubDate": "Wed, 16 Dec 2026 19:22:42 +0000",
+     "summary": "Article URL: https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further Comments URL: https://news.ycombinator.com/item?id=50924605 Points: 89 # Comments: 48",
+     "source": "Hacker News",
+     "zh": "Missouri governor declares state of emergency over escalating cyber threats"
+    },
+    {
      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
      "pubDate": "Wed, 16 Dec 2026 18:47:34 +0000",
@@ -1849,28 +1897,12 @@
      "zh": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools"
     },
     {
-     "title": "Apple is scaling back Vision Pro sales, with online pickup unavailable at 99% of US stores; retail staff: Apple seems set to sell it only until supplies run out (Mark Gurman/Bloomberg)",
-     "link": "https://www.techmeme.com/261216/p59#a261216p59",
-     "pubDate": "Wed, 16 Dec 2026 13:35:01 -0500",
-     "summary": "Mark Gurman / Bloomberg : Apple is scaling back Vision Pro sales, with online pickup unavailable at 99% of US stores; retail staff: Apple seems set to sell it only until supplies run out &nbsp; &mdash;&nbsp; Apple Inc. is scaling back sales of its $3,699 Vision Pro headset less than three years afte",
-     "source": "Techmeme",
-     "zh": "Apple is scaling back Vision Pro sales, with online pickup unavailable at 99% of US stores; retail staff: Apple seems set to sell it only until supplies run out (Mark Gurman/Bloomberg)"
-    },
-    {
      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
      "pubDate": "Wed, 16 Dec 2026 17:49:10 +0000",
      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
      "source": "Ars Technica",
      "zh": "Google’s hard stance on AI search in schools just cost it $1 billion"
-    },
-    {
-     "title": "Speaker-designee Hakeem Jeffries releases an \"AI Bill of Rights\", laying out 10 pillars that detail Democrats&apos; plan to regulate the tech in the next Congress (Justin Papp/CNBC)",
-     "link": "https://www.techmeme.com/261216/p58#a261216p58",
-     "pubDate": "Wed, 16 Dec 2026 12:45:01 -0500",
-     "summary": "Justin Papp / CNBC : Speaker-designee Hakeem Jeffries releases an &ldquo;AI Bill of Rights&rdquo;, laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress &nbsp; &mdash;&nbsp; Choose CNBC as your preferred source on Google and never miss a moment from the most tru",
-     "source": "Techmeme",
-     "zh": "Speaker-designee Hakeem Jeffries releases an \"AI Bill of Rights\", laying out 10 pillars that detail Democrats&apos; plan to regulate the tech in the next Congress (Justin Papp/CNBC)"
     },
     {
      "title": "How to use evals to make GitHub Copilot more effective",
@@ -1959,54 +1991,6 @@
      "summary": "IT之家 12 月 16 日消息， Comma.ai 是由美国知名黑客 George Hotz 在 2016 年成立的自动驾驶初创公司，其旗下开源高级驾驶辅助系统 Openpilot 在发布十年后， 正式推出了 1.0 版本 （依旧开源免费）。 据介绍，openpilot 1.0 是迄今为止最重要的 openpilot 版本，也是为在 openpilot 中实现全端到端驾驶而开展的十年项目的结晶。 在 1.0 版本中， Autospeed（原实验模式）不再处于测试阶段，而是默认始终启用 。这意味着 openpilot 可以根据路况自主决策车速：红灯停车、绿灯通行、弯道减速、跟随车流。驾驶员还可",
      "source": "IT之家",
      "zh": "开源辅助驾驶系统 openpilot 发布十年后正式推出 1.0 版本，支持来自 26 个品牌的 335 款汽车"
-    },
-    {
-     "title": "Everyone's pivoting to military space—except this deep space startup",
-     "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-     "pubDate": "Wed, 16 Dec 2026 14:43:16 +0000",
-     "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
-     "source": "Ars Technica",
-     "zh": "Everyone's pivoting to military space—except this deep space startup"
-    },
-    {
-     "title": "欧盟成员国同意启动自己的载人航天项目",
-     "link": "https://www.solidot.org/story?sid=86187",
-     "pubDate": "Wed, 16 Dec 2026 22:20:12 +0800",
-     "summary": "欧盟成员国同意启动自己的载人航天项目。周二 ESA 召集的成员国部长级会议批准了一项 2.6 亿欧元的启动资金。这笔资金原本是为与 NASA 的联合项目所预留的，但由于预算削减以及美国特朗普政府政策的转变，联合项目现已搁置。这笔拨款代表着为期十年的欧洲载人航天计划的第一阶段。该计划总耗资将达到 100 亿欧元，旨在减少欧洲在载人航天上对美国的依赖，加强欧洲在月球的存在感，为未来开展火星机器人探测任务做准备。欧洲此前从未独立将宇航员送入太空。ESA 局长 Josef Aschbacher 表示这是一个历史性的决定。",
-     "source": "Solidot",
-     "zh": "欧盟成员国同意启动自己的载人航天项目"
-    },
-    {
-     "title": "张忠谋谈 AI：不是泡沫，但要控制",
-     "link": "https://www.tmtpost.com/8242853.html",
-     "pubDate": "Wed, 16 Dec 2026 22:07:56 +0800",
-     "summary": "“全球化已死”，如今几乎没有人再否认。",
-     "source": "钛媒体",
-     "zh": "张忠谋谈 AI：不是泡沫，但要控制"
-    },
-    {
-     "title": "My Pay Package Shrinks From RMB 2 million to RMB 600,000 in a Year",
-     "link": "https://www.tmtpost.com/8243822.html",
-     "pubDate": "Wed, 16 Dec 2026 21:58:08 +0800",
-     "summary": "A doctoral degree holder from a top-tier university once received a job offer from ByteDance, with an annual salary of 2 million yuan. After extending her doctoral studies by one year, the only offer she received came from a small autonomous-driving company, with her annual salary dropping to 600,00",
-     "source": "钛媒体",
-     "zh": "My Pay Package Shrinks From RMB 2 million to RMB 600,000 in a Year"
-    },
-    {
-     "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
-     "link": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
-     "pubDate": "Wed, 16 Dec 2026 13:57:42 +0000",
-     "summary": "Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far.",
-     "source": "WIRED",
-     "zh": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA"
-    },
-    {
-     "title": "尼安德特人曾用赭石处理兽皮",
-     "link": "https://www.solidot.org/story?sid=86186",
-     "pubDate": "Wed, 16 Dec 2026 20:58:41 +0800",
-     "summary": "考古学家在三件距今 51,000 年的皮革加工工具上发现了红赭石留下的痕迹。这表明生活在今天德国境内的尼安德特人曾使用赭石处理兽皮——可能是为延长兽皮使用寿命，使其在冰河时代能更好抵御潮湿，或者可能只是为了美观。尼安德特人会使用多种骨制工具加工皮革，还会收集赭石。这是考古学家首次发现尼安德特人将这两者结合使用的直接证据。赭石具有抗菌作用，它能形成一层保护膜，延长皮革使用寿命，即便在更新世北欧潮湿的气候条件下，也能防止皮革腐烂或发霉。它还能提供一定的防水性能——对于一件旨在让使用者在真正的冰河时代保温的衣物而言，这一特性非常有帮助。",
-     "source": "Solidot",
-     "zh": "尼安德特人曾用赭石处理兽皮"
     }
    ]
   },
@@ -2016,6 +2000,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Android 17 QPR3 Beta 6 rolling out for Pixel",
+     "link": "https://9to5google.com/2026/12/16/android-17-qpr3-beta-6-pixel/",
+     "pubDate": "Wed, 16 Dec 2026 21:13:29 +0000",
+     "summary": "Following last week’s patch , Google is rolling out Android 17 QPR3 Beta 6 to Pixel devices today. more…",
+     "source": "9to5Google",
+     "zh": "Android 17 QPR3 Beta 6 rolling out for Pixel"
+    },
+    {
+     "title": "Link to Windows could soon let you change your PC’s wallpaper from your Android phone",
+     "link": "https://www.androidauthority.com/link-to-windows-pc-wallpaper-android-3747376/",
+     "pubDate": "Wed, 16 Dec 2026 21:05:27 +0000",
+     "summary": "There are two methods, including a share sheet integration.",
+     "source": "Android Authority",
+     "zh": "Link to Windows could soon let you change your PC’s wallpaper from your Android phone"
+    },
     {
      "title": "Spotify could soon let users stream their own content across devices",
      "link": "https://www.androidauthority.com/spotify-local-files-cloud-sharing-3747325/",
@@ -2169,14 +2169,6 @@
      "zh": "Spotify offers 15 more hours of Audiobooks+ per month with new add-on"
     },
     {
-     "title": "The Moto Watch Ultra fills a OnePlus-sized gap in Wear OS smartwatches, sort of",
-     "link": "https://9to5google.com/2026/12/16/moto-watch-ultra-wear-os-hands-on/",
-     "pubDate": "Wed, 16 Dec 2026 19:30:00 +0000",
-     "summary": "The “wild west” days of Wear OS are over, but that’s also led to fewer options on the market. With the death of OnePlus earlier this year also went one of the best Wear OS smartwatch lineups, and the Moto Watch Ultra mostly fills the gap. more…",
-     "source": "9to5Google",
-     "zh": "The Moto Watch Ultra fills a OnePlus-sized gap in Wear OS smartwatches, sort of"
-    },
-    {
      "title": "New batch of Motorola Razr Flex 27 renders and specs leaves few question marks",
      "link": "https://www.gsmarena.com/new_batch_of_motorola_razr_flex_27_renders_and_specs_leaves_few_question_marks-news-75936.php",
      "pubDate": "Wed, 16 Dec 2026 20:19:02 +0100",
@@ -2207,14 +2199,6 @@
      "summary": "Your Galaxy Watch may get a new tool to keep your data private when resetting.",
      "source": "Android Authority",
      "zh": "Samsung’s working on a ‘Deep erase’ tool to securely overwrite Galaxy Watch data"
-    },
-    {
-     "title": "Google Vids increases free monthly AI video limit from 4 to 25 for the holiday season",
-     "link": "https://www.androidauthority.com/google-vids-extends-free-video-limit-3747318/",
-     "pubDate": "Wed, 16 Dec 2026 18:36:06 +0000",
-     "summary": "Google just raised its free AI video limit, but only for a limited time.",
-     "source": "Android Authority",
-     "zh": "Google Vids increases free monthly AI video limit from 4 to 25 for the holiday season"
     },
     {
      "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
@@ -2265,20 +2249,124 @@
    "total": 13,
    "items": [
     {
-     "title": "3 things to look out for on Thursday",
-     "link": "https://seekingalpha.com/news/4683568-3-things-to-look-out-for-on-thursday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 16 Dec 2026 16:07:41 -0500",
+     "title": "Arqit Quantum slumps 14% as recent retreat resumes",
+     "link": "https://seekingalpha.com/news/4683505-arqit-quantum-slumps-14-as-recent-retreat-resumes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 16 Dec 2026 16:28:16 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "3 things to look out for on Thursday"
+     "zh": "Arqit Quantum slumps 14% as recent retreat resumes"
     },
     {
-     "title": "Damora Therapeutics launches underwritten public offering",
-     "link": "https://seekingalpha.com/news/4683570-damora-therapeutics-launches-underwritten-public-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 16 Dec 2026 16:07:02 -0500",
+     "title": "Banner CEO Mark Grescovich to step down in 2027; successor revealed",
+     "link": "https://seekingalpha.com/news/4683586-banner-ceo-mark-grescovich-to-step-down-in-2027-successor-revealed?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 16 Dec 2026 16:26:48 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Damora Therapeutics launches underwritten public offering"
+     "zh": "Banner CEO Mark Grescovich to step down in 2027; successor revealed"
+    },
+    {
+     "title": "HBT Financial sets new $30M stock buyback plan",
+     "link": "https://seekingalpha.com/news/4683584-hbt-financial-sets-new-30m-stock-buyback-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 16 Dec 2026 16:26:06 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "HBT Financial sets new $30M stock buyback plan"
+    },
+    {
+     "title": "ReeXploration launches $0.3M non-brokered private placement offering",
+     "link": "https://seekingalpha.com/news/4683579-reexploration-launches-03m-non-brokered-private-placement-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 16 Dec 2026 16:25:05 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "ReeXploration launches $0.3M non-brokered private placement offering"
+    },
+    {
+     "title": "FirstEnergy declares $0.465 dividend",
+     "link": "https://seekingalpha.com/news/4683589-firstenergy-declares-0_465-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 16 Dec 2026 16:24:50 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "FirstEnergy declares $0.465 dividend"
+    },
+    {
+     "title": "Qnity Electronics climbs 7% as technology shares advance",
+     "link": "https://seekingalpha.com/news/4683562-qnity-electronics-climbs-7-as-technology-shares-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 16 Dec 2026 16:24:30 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Qnity Electronics climbs 7% as technology shares advance"
+    },
+    {
+     "title": "据财富杂志：OpenAI最新一轮融资仍未完成",
+     "link": "https://finance.eastmoney.com/news/1351,202612173957270957.html",
+     "pubDate": "Thu, 17 Dec 2026 05:20:46 +0800",
+     "summary": "据财富杂志：OpenAI最新一轮融资仍未完成。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "据财富杂志：OpenAI最新一轮融资仍未完成"
+    },
+    {
+     "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+     "link": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+     "pubDate": "Wed, 16 Dec 2026 21:18:51 GMT",
+     "summary": "After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.",
+     "source": "CNBC",
+     "zh": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000"
+    },
+    {
+     "title": "富时A50期指连续夜盘收涨0.19% 报12686点",
+     "link": "https://finance.eastmoney.com/news/1351,202612173957271167.html",
+     "pubDate": "Thu, 17 Dec 2026 05:15:45 +0800",
+     "summary": "富时A50期指连续夜盘收涨0.19%，报12686点。",
+     "source": "东方财富股票",
+     "zh": "富时A50期指连续夜盘收涨0.19% 报12686点"
+    },
+    {
+     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+     "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+     "pubDate": "Wed, 16 Dec 2026 21:15:00 GMT",
+     "summary": "“I cannot get my head around spending.”",
+     "source": "MarketWatch",
+     "zh": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
+    },
+    {
+     "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
+     "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+     "pubDate": "Wed, 16 Dec 2026 21:13:00 GMT",
+     "summary": "Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.",
+     "source": "MarketWatch",
+     "zh": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says"
+    },
+    {
+     "title": "SpaceX据悉正与博通合作开发自研AI芯片最早于2028年生产",
+     "link": "https://stock.eastmoney.com/news/1611,202612173957270553.html",
+     "pubDate": "Thu, 17 Dec 2026 05:12:02 +0800",
+     "summary": "据外媒援引两名知情人士表示， SpaceX 正与 博通 合作开发一款 人工智能 (AI)芯片，此举可能降低 SpaceX 对 英伟达 的依赖。其中一名知情人士表示， SpaceX 计划最早于2028年中期生产这款芯片。但两名知情人士均表示，SpaceX和 博通 也可能要到2029年才能完成芯片设计，使其达到可量产的阶段。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "SpaceX据悉正与博通合作开发自研AI芯片最早于2028年生产"
+    },
+    {
+     "title": "欧乌推进联合研发“弗雷娅”反导系统 谋求防务自主",
+     "link": "https://finance.eastmoney.com/news/1351,202612173957269949.html",
+     "pubDate": "Thu, 17 Dec 2026 05:11:58 +0800",
+     "summary": "乌克兰与欧洲多国组建的所谓“反导联盟”16日在巴黎举行会议，会议聚焦推进该联盟合作的主要项目“弗雷娅”反导系统的研发。乌克兰总统泽连斯基出席会议。 马克龙表示，当天在巴黎召开的“反导联盟”会议旨在整合欧洲的技术专 长和 乌克兰的实战经验，构建能够拦截俄罗斯弹道导弹的防御体系。 今年7月，在“意愿联盟”峰会上，乌克兰与法国、德国、英国等九个欧洲国家联合发表声明，宣布启动建立“一体化反弹道导弹联盟”，启动“弗雷娅”联合反导项目，后续波兰于9月加入，参与国扩容至11国。 “弗雷娅”反导系统是由乌克兰主导、欧洲多国联合研发的一款模块化弹道导弹防御系统，目标是提供一种比美国“爱国者”反导系统成本更低、更",
+     "source": "东方财富股票",
+     "zh": "欧乌推进联合研发“弗雷娅”反导系统 谋求防务自主"
+    },
+    {
+     "title": "纳斯达克中国金龙指数收跌0.48%，DCX跌26.95%",
+     "link": "https://finance.eastmoney.com/news/11223,202612173957269619.html",
+     "pubDate": "Thu, 17 Dec 2026 05:10:59 +0800",
+     "summary": "每经AI快讯，12月17日， 纳斯达克 中国金龙指数收跌0.48%，DCX跌26.95%， 爱奇艺 跌13.44%， 文远知行 跌9.83%，亿航跌8.10%， 名创优品 跌7.97%。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "纳斯达克中国金龙指数收跌0.48%，DCX跌26.95%"
+    },
+    {
+     "title": "辉瑞股价两日下跌8.9%",
+     "link": "https://finance.eastmoney.com/news/11228,202612173957269534.html",
+     "pubDate": "Thu, 17 Dec 2026 05:10:58 +0800",
+     "summary": "每经AI快讯，12月17日， 辉瑞 股价两日下跌8.9%，创2020年3月以来最大跌幅。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "辉瑞股价两日下跌8.9%"
     },
     {
      "title": "Charles Schwab&apos;s thinkorswim trading platform experiencing outage",
@@ -2287,38 +2375,6 @@
      "summary": "Users of the online trading platform's desktop version reported issues on Wednesday morning, which the company confirmed it was aware of in the afternoon.",
      "source": "CNBC",
      "zh": "Charles Schwab&apos;s thinkorswim trading platform experiencing outage"
-    },
-    {
-     "title": "Galaxy Digital leads mid-cap financials with weakest momentum grades",
-     "link": "https://seekingalpha.com/news/4683481-galaxy-digital-leads-mid-cap-financials-with-weakest-momentum-grades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 16 Dec 2026 16:05:50 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Galaxy Digital leads mid-cap financials with weakest momentum grades"
-    },
-    {
-     "title": "Great Southern Bancorp declares $0.43 dividend",
-     "link": "https://seekingalpha.com/news/4683567-great-southern-bancorp-declares-0_43-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 16 Dec 2026 16:04:04 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Great Southern Bancorp declares $0.43 dividend"
-    },
-    {
-     "title": "Costco Wholesale shares snapped seven-session losing streak",
-     "link": "https://seekingalpha.com/news/4683461-costco-wholesale-shares-snap-seven-session-losing-streak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 16 Dec 2026 16:04:03 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Costco Wholesale shares snapped seven-session losing streak"
-    },
-    {
-     "title": "Scholastic declares $0.25 dividend",
-     "link": "https://seekingalpha.com/news/4683566-scholastic-declares-0_25-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 16 Dec 2026 16:03:33 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Scholastic declares $0.25 dividend"
     },
     {
      "title": "美股散户仍未“逢低买入”：美银客户单周抛售96亿美元，散户连续九周领衔卖出",
@@ -2345,12 +2401,12 @@
      "zh": "最早2月下旬公开申报文件，OpenAI部分高管讨论春季IPO，计划仍未敲定"
     },
     {
-     "title": "美股三大指数集体收涨 费城半导体指数大涨约6%",
-     "link": "https://finance.eastmoney.com/news/1351,202612173957268424.html",
-     "pubDate": "Thu, 17 Dec 2026 05:00:51 +0800",
-     "summary": "美股三大指数集体收涨，纳指涨1.48%，标普500指数涨1.16%，道指涨0.42%。费城 半导体 指数涨5.99%。",
-     "source": "东方财富股票",
-     "zh": "美股三大指数集体收涨 费城半导体指数大涨约6%"
+     "title": "Top Fed official warns of threat to financial stability from AI boom",
+     "link": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
+     "pubDate": "Wed, 16 Dec 2026 21:01:39 GMT",
+     "summary": "Vice-chair for supervision highlights concerns over increasingly opaque financing underpinning data centre build-out",
+     "source": "Financial Times",
+     "zh": "Top Fed official warns of threat to financial stability from AI boom"
     },
     {
      "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
@@ -2361,6 +2417,14 @@
      "zh": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year"
     },
     {
+     "title": "美股三大指数集体收涨 费城半导体指数涨近6% 芯片、存储、云计算服务商板块大涨",
+     "link": "https://finance.eastmoney.com/news/1345,202612163957182491.html",
+     "pubDate": "Thu, 17 Dec 2026 05:00:07 +0800",
+     "summary": "美东时间周三，美股三大指数集体收涨，截止收盘，纳指涨1.48%，标普500指数涨1.17%，道指涨0.43%。 费城 半导体 指数涨5.99%，创逾三周来最大涨幅。芯片股大涨，ARM涨超9%， 高通 涨超7%， 英特尔 涨超4%，Meta、 英伟达 涨超3%。 存储股大幅上涨， 闪迪 、 希捷科技 、 西部数据 涨超11%， SK海力士 涨超9%， 美光科技 涨超7%。 云计算 服务商延续昨日升势，Cerebras Systems涨逾17%，CoreWeave涨逾14%，NEBIUS涨超9%， 甲骨文 、IREN涨超3%。 纳斯达克 中国金龙指数收跌0.55%，热门中概股多数下跌， 爱奇艺 跌",
+     "source": "东方财富资讯",
+     "zh": "美股三大指数集体收涨 费城半导体指数涨近6% 芯片、存储、云计算服务商板块大涨"
+    },
+    {
      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
      "pubDate": "Wed, 16 Dec 2026 21:00:00 GMT",
@@ -2369,68 +2433,12 @@
      "zh": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?"
     },
     {
-     "title": "苹果Vision Pro前景堪忧 销售规模和研发投入双双缩减",
-     "link": "https://finance.eastmoney.com/news/1416,202612173957268394.html",
-     "pubDate": "Thu, 17 Dec 2026 04:56:00 +0800",
-     "summary": "财联社12月17日讯（编辑赵昊） 知名 苹果 爆料人马克·古尔曼发文称， 苹果 正逐步收缩Vision Pro头显的销售规模。 古尔曼写道，查询 苹果 官网后发现，在苹果全美269家零售店中， 仅有3家仍支持消费者在线订购Vision Pro后到店取货 ，而且最早也要等到明年2月才能取货。 与此同时，苹果已大幅缩减新款Vision Pro硬件的研发工作，取消了多个软件项目，并将工程师调往智能眼镜和Siri 人工智能 （AI）助手等项目。 部分门店数月卖不出一台 古尔曼透露，苹果曾对这款上市不到三年的产品寄予厚望，一度希望它能成为与iPhone同等重要的产品。 眼下正值美国年末假日购物季，但Vi",
-     "source": "东方财富股票",
-     "zh": "苹果Vision Pro前景堪忧 销售规模和研发投入双双缩减"
-    },
-    {
-     "title": "据消息人士称：SpaceX正与博通合作开发自主研发的AI芯片",
-     "link": "https://finance.eastmoney.com/news/11228,202612173957268270.html",
-     "pubDate": "Thu, 17 Dec 2026 04:53:41 +0800",
-     "summary": "据消息人士称， SpaceX 正与 博通 合作开发自主研发的 AI芯片 。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "据消息人士称：SpaceX正与博通合作开发自主研发的AI芯片"
-    },
-    {
-     "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
-     "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
-     "pubDate": "Wed, 16 Dec 2026 20:52:00 GMT",
-     "summary": "Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.",
-     "source": "MarketWatch",
-     "zh": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says"
-    },
-    {
-     "title": "产业趋势向好叠加资金助推 机构看好国产自主可控板块",
-     "link": "https://stock.eastmoney.com/news/11215,202612173957253510.html",
-     "pubDate": "Thu, 17 Dec 2026 04:48:45 +0800",
-     "summary": "国产自主可控板块正在成为机构布局的方向之一 。从近期资金流向看，大量资金持续流向 半导体 芯片、 半导体 设备等方向，机构也在 密集调研 相关上市公司。在部分基金经理看来，AI产业趋势向好，吸引大量资金涌入，国产算力建设与 AI应用 规模化落地有望持续，推动自主可控产业链相关公司业绩强劲增长。 从资金流向看，据Choice测算，11月以来，截至12月15日， 半导体 主题ETF资金净流入454.81亿元 。从具体产品看，科创半导体ETF华夏净流入304.82亿元，科创 半导体设备 ETF华泰柏瑞净流入68.49亿元， 半导体设备 ETF易方达、科创芯片ETF嘉实、科创 半导体设备 ETF鹏华等",
-     "source": "东方财富股票",
-     "zh": "产业趋势向好叠加资金助推 机构看好国产自主可控板块"
-    },
-    {
-     "title": "美国众议员梅克斯公布黄仁勋证词文字稿",
-     "link": "https://finance.eastmoney.com/news/1351,202612173957268018.html",
-     "pubDate": "Thu, 17 Dec 2026 04:47:38 +0800",
-     "summary": "美国众议员梅克斯公布黄仁勋证词文字稿。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国众议员梅克斯公布黄仁勋证词文字稿"
-    },
-    {
      "title": "‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
      "pubDate": "Wed, 16 Dec 2026 20:46:00 GMT",
      "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
      "source": "MarketWatch",
      "zh": "‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?"
-    },
-    {
-     "title": "北欧多国秘密组建网络战联盟，拟对俄罗斯发动网络攻击",
-     "link": "https://finance.eastmoney.com/news/1351,202612173957267972.html",
-     "pubDate": "Thu, 17 Dec 2026 04:45:38 +0800",
-     "summary": "据英国《每日电讯报》报道，北欧多个国家已经组建了一个秘密网络战联盟，旨在通过网络攻击扰乱莫斯科的战争机器，以此支持乌克兰。该联盟的成员名单受到严格保密，目前尚不清楚英国是否参与其中。该行动代号为“乐高乐园行动”（Operation Legoland），而这也是英国军情六处（MI6）位于伦敦沃克斯豪尔总部的昵称。上个月，英国网络部队负责人首次公开承认，英国已经对俄罗斯开展了进攻性网络行动。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "北欧多国秘密组建网络战联盟，拟对俄罗斯发动网络攻击"
-    },
-    {
-     "title": "Howard Lutnick will testify Thursday. He&apos;s already started answering questions",
-     "link": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
-     "pubDate": "Wed, 16 Dec 2026 20:42:53 GMT",
-     "summary": "Howard Lutnick's social media posts preview what he will say in his testimony before the Senate banking committee on Thursday at 9 a.m. ET.",
-     "source": "CNBC",
-     "zh": "Howard Lutnick will testify Thursday. He&apos;s already started answering questions"
     },
     {
      "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
@@ -2457,22 +2465,6 @@
      "zh": "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off."
     },
     {
-     "title": "美股三大指数震荡上涨 费城半导体指数涨超6% 国际油价走强、金银价格下挫",
-     "link": "https://finance.eastmoney.com/news/1345,202612163957182491.html",
-     "pubDate": "Thu, 17 Dec 2026 04:00:07 +0800",
-     "summary": "美东时间周三，美股三大指数震荡上涨，截至发稿，道琼斯指数涨0.62%，标普500指数涨1.26%， 纳斯达克 综合 指数涨1.69%。 芯片板块涨幅居前， 截至发稿， 费城 半导体 指数涨超6%。个股方面，Cerebras涨15.39%， 希捷科技 涨10.76%， 西部数据 涨10.49%，ARM涨9.43%，AMD涨9.16%， 美光科技 涨8.01%。消息面上， 美光科技 宣布与 苹果 达成战略合作，将为 苹果 自研5G蜂窝基带芯片供应LPDDR5X内存，相关产品将在美光位于美国弗吉尼亚州马纳萨斯的工厂生产，预计2028年投产。 商品市场方面，国际油价走强、金银价格下挫，截至发稿，布伦特",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数震荡上涨 费城半导体指数涨超6% 国际油价走强、金银价格下挫"
-    },
-    {
-     "title": "‘I cannot get my head around spending’: I retired at 45 with $5 million and no kids — yet I only splurge on business-class flights",
-     "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-     "pubDate": "Wed, 16 Dec 2026 20:00:00 GMT",
-     "summary": "It’s not cheap to live without a care in the world.",
-     "source": "MarketWatch",
-     "zh": "‘I cannot get my head around spending’: I retired at 45 with $5 million and no kids — yet I only splurge on business-class flights"
-    },
-    {
      "title": "报道：美国司法部遭AI网络攻击，微软IIS漏洞波及全球56国",
      "link": "https://wallstreetcn.com/articles/3788282",
      "pubDate": "Thu, 17 Dec 2026 03:58:06 +0800",
@@ -2495,14 +2487,6 @@
      "summary": "人工智能（AI）龙头Anthropic正寻求通过大规模债务融资扩充算力储备，此举将成为英伟达今年宣布的5000亿美元合作框架落地的首笔交易。 据美东时间12月16日周三的媒体报道，Anthropic正与贷款方洽谈筹集约170亿美元债务融资，所得资金将用于购买英伟达芯片。高盛、阿波罗全球管理公司（Apollo Global Management）和黑石正在参与安排这笔融资的谈判。知情人士表示，交易目前仍处于早期阶段，规模和结构均可能发生变化。 报道传出后，Anthropic、高盛、阿波罗和黑石均拒绝置评，英伟达未回应置评请求。 若交易最终落地，这将是英伟达今年早些时候与六家全球大型资产管理机构达",
      "source": "华尔街见闻",
      "zh": "5000亿合作首笔？Anthropic据称洽谈170亿美元债务融资购买英伟达芯片"
-    },
-    {
-     "title": "Missed retirement withdrawals cost Americans over $1 billion a year. Here’s an easy fix.",
-     "link": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
-     "pubDate": "Wed, 16 Dec 2026 19:12:00 GMT",
-     "summary": "A missed RMD costs the average person more than $1,000 in IRS penalties that could be avoided.",
-     "source": "MarketWatch",
-     "zh": "Missed retirement withdrawals cost Americans over $1 billion a year. Here’s an easy fix."
     }
    ]
   },

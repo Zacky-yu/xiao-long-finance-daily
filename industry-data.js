@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/17 01:12:17",
+ "generated_at": "2026/12/17 01:31:37",
  "recent_days": 7,
  "industries": [
   {
@@ -610,6 +610,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "The Kia EV3 Is A Cheap EV That Actually Feels Cool. That’s Why It’s An Editor’s Choice",
+     "link": "https://insideevs.com/features/818960/2027-kia-ev3-editors-choice/",
+     "pubDate": "Wed, 16 Dec 2026 17:15:00 +0000",
+     "summary": "The 2027 Kia EV3 is one of America's cheapest EVs. Its great style, comfortable ride, and long range also make it one of the best.",
+     "source": "InsideEVs",
+     "zh": "The Kia EV3 Is A Cheap EV That Actually Feels Cool. That’s Why It’s An Editor’s Choice"
+    },
+    {
      "title": "The BMW iX3 Solved Range Anxiety. That's Why It's An InsideEVs' Editors' Choice",
      "link": "https://insideevs.com/features/818965/bmw-ix3-editors-choice/",
      "pubDate": "Wed, 16 Dec 2026 16:30:00 +0000",
@@ -688,14 +696,6 @@ window.INDUSTRY_DATA = {
      "summary": "CATL will supply Tener battery energy storage systems for the La Alegría solar-plus-storage project in Mexico. Read the full article on CnEVPost .",
      "source": "CnEVPost",
      "zh": "CATL wins 1.64 GWh energy storage order for Mexico's first GWh-scale project"
-    },
-    {
-     "title": "Here’s The BMW i3 Touring Before You’re Supposed To See It",
-     "link": "https://insideevs.com/news/819031/bmw-i3-touring-wagon-patent-images/",
-     "pubDate": "Wed, 16 Dec 2026 09:54:11 +0000",
-     "summary": "Wagons aren’t dead, and BMW is one of the companies keeping the body style alive, even in the EV era.",
-     "source": "InsideEVs",
-     "zh": "Here’s The BMW i3 Touring Before You’re Supposed To See It"
     },
     {
      "title": "China NEV retail sales rise 1% year-on-year in December 1-13, penetration reaches 73.4%",
@@ -810,6 +810,22 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Dallas Fed: America's Oil Patch Is No Longer Chasing Higher Prices",
+     "link": "https://oilprice.com/Energy/Crude-Oil/Americas-Oil-Patch-Is-No-Longer-Chasing-Higher-Prices.html",
+     "pubDate": "Wed, 16 Dec 2026 11:23:00 -0600",
+     "summary": "Higher oil prices are no longer enough to convince America's oil producers to accelerate expansion, with the latest Dallas Fed Energy Survey pointing to a more selective approach to investment heading into 2027. Nearly three-quarters of oil and gas executives surveyed by the Dallas Fed said sustaine",
+     "source": "OilPrice",
+     "zh": "Dallas Fed: America's Oil Patch Is No Longer Chasing Higher Prices"
+    },
+    {
+     "title": "Norway Stopped Funding Hydrogen Truck Stations. It Is Still Backing Hydrogen Ships.",
+     "link": "https://cleantechnica.com/2026/12/16/norway-hydrogen-truck-stations-enova-ships/",
+     "pubDate": "Wed, 16 Dec 2026 17:07:46 +0000",
+     "summary": "Norway offered Vireon more than €10 million to build four hydrogen truck refuelling stations on the routes between Oslo and Trondheim. The company announced the awards in February 2025, then declined them in April. Six earlier Enova-backed station projects had failed to get built. By June, Norway’s ",
+     "source": "CleanTechnica",
+     "zh": "Norway Stopped Funding Hydrogen Truck Stations. It Is Still Backing Hydrogen Ships."
+    },
+    {
      "title": "Rising costs, new risks",
      "link": "https://www.pv-magazine.com/2026/12/16/rising-costs-new-risks/",
      "pubDate": "Wed, 16 Dec 2026 17:00:00 +0000",
@@ -922,14 +938,6 @@ window.INDUSTRY_DATA = {
      "zh": "Key Barriers to the Electrification of European Ports & Airports"
     },
     {
-     "title": "Europe's Gas Price Drops Below €70 for First Time Since September",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Price-Drops-Below-70-for-First-Time-Since-September.html",
-     "pubDate": "Wed, 16 Dec 2026 08:30:00 -0600",
-     "summary": "Amid record LNG flows into European terminals, Europe’s benchmark natural gas tumbled by 3.6% early on Wednesday in Amsterdam, extending a week-long decline and sending prices to the lowest level in nearly three months. The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark ",
-     "source": "OilPrice",
-     "zh": "Europe's Gas Price Drops Below €70 for First Time Since September"
-    },
-    {
      "title": "Japanese company testing solar-integrated materials for slope protection",
      "link": "https://www.pv-magazine.com/2026/12/16/japanese-company-testing-solar-integrated-materials-for-slope-protection/",
      "pubDate": "Wed, 16 Dec 2026 13:47:19 +0000",
@@ -1040,14 +1048,6 @@ window.INDUSTRY_DATA = {
      "summary": "Proof of the heat trapped in the Icelandic earth is everywhere you go in the Nordic country. Wisps of steam rise constantly from fissures in the volcanic rock around the capital city of Reykjavík. Tourists and locals alike soak in pools naturally warmed by underground heat. Basically all buildings a",
      "source": "Canary Media",
      "zh": "What Iceland’s embrace of geothermal energy can teach the US"
-    },
-    {
-     "title": "Owner-operators complete c.600MWh of BESS projects in Belgium, Netherlands, Estonia and Latvia",
-     "link": "https://www.energy-storage.news/owner-operators-complete-c-600mwh-of-bess-projects-in-belgium-netherlands-estonia-and-latvia/",
-     "pubDate": "Wed, 16 Dec 2026 07:49:46 +0000",
-     "summary": "TotalEnergies and Saft commission BESS in Belgium, NOP Agrowind and Alfen have done so in the Netherlands, alongside project completion news from Estonia and Latvia.",
-     "source": "Energy Storage News",
-     "zh": "Owner-operators complete c.600MWh of BESS projects in Belgium, Netherlands, Estonia and Latvia"
     }
    ]
   },
@@ -1057,6 +1057,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ec4899",
    "total": 7,
    "items": [
+    {
+     "title": "Alkermes pops on new data for sleep drug",
+     "link": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
+     "pubDate": "Wed, 16 Dec 2026 12:14:00 -0500",
+     "summary": "Results from a study focused on &ldquo;idiopathic hypersomnia&rdquo; reinforced, at least to some analysts, that Alkermes is the leading developer in a market labeled as a multibillion-dollar opportunity.",
+     "source": "BioPharma Dive",
+     "zh": "Alkermes pops on new data for sleep drug"
+    },
     {
      "title": "STAT+: Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals",
      "link": "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/?utm_campaign=rss",
@@ -1141,7 +1149,7 @@ window.INDUSTRY_DATA = {
      "title": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
      "link": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
      "pubDate": "Wed, 16 Dec 2026 10:13:00 -0500",
-     "summary": "An AI-designed drug demonstrated &ldquo;proof-of-concept&rdquo; in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval left the door open for competitors.",
+     "summary": "An AI-designed drug demonstrated &ldquo;proof-of-concept&rdquo; in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval opened the door for competitors.",
      "source": "BioPharma Dive",
      "zh": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns"
     },
@@ -1240,14 +1248,6 @@ window.INDUSTRY_DATA = {
      "summary": "While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug&rsquo;s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease.",
      "source": "BioPharma Dive",
      "zh": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study"
-    },
-    {
-     "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
-     "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
-     "pubDate": "Mon, 14 Dec 2026 15:05:00 -0500",
-     "summary": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie&rsquo;s blockbuster biologic Skyrizi, lifting Oruka&rsquo;s market value past $7 billion.",
-     "source": "BioPharma Dive",
-     "zh": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing"
     }
    ]
   },
@@ -1506,6 +1506,22 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+     "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+     "pubDate": "Wed, 16 Dec 2026 22:30:55 +0530",
+     "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, o",
+     "source": "The Hacker News",
+     "zh": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself"
+    },
+    {
+     "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+     "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+     "pubDate": "Wed, 16 Dec 2026 22:26:17 +0530",
+     "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not belie",
+     "source": "The Hacker News",
+     "zh": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens"
+    },
+    {
      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
      "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
      "pubDate": "Wed, 16 Dec 2026 11:46:07 -0500",
@@ -1642,28 +1658,12 @@ window.INDUSTRY_DATA = {
      "zh": "Microsoft fixes Windows Hello issues caused by December updates"
     },
     {
-     "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-     "pubDate": "Wed, 16 Dec 2026 15:54:02 +0530",
-     "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ",
-     "source": "The Hacker News",
-     "zh": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts"
-    },
-    {
      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
      "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
      "pubDate": "Wed, 16 Dec 2026 04:34:00 -0500",
      "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
      "source": "BleepingComputer",
      "zh": "Allstate blames service disruptions on AI-driven cyberattacks"
-    },
-    {
-     "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-     "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-     "pubDate": "Wed, 16 Dec 2026 12:44:09 +0530",
-     "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli ",
-     "source": "The Hacker News",
-     "zh": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data"
     },
     {
      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -1722,6 +1722,54 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Sources: some OpenAI executives have discussed making its IPO filing public as early as late February, setting up an IPO possibly in the spring (Valida Pau/The Information)",
+     "link": "https://www.techmeme.com/261216/p56#a261216p56",
+     "pubDate": "Wed, 16 Dec 2026 12:20:03 -0500",
+     "summary": "Valida Pau / The Information : Sources: some OpenAI executives have discussed making its IPO filing public as early as late February, setting up an IPO possibly in the spring &nbsp; &mdash;&nbsp; Some OpenAI executives have discussed making its IPO filing public as early as late February, setting up",
+     "source": "Techmeme",
+     "zh": "Sources: some OpenAI executives have discussed making its IPO filing public as early as late February, setting up an IPO possibly in the spring (Valida Pau/The Information)"
+    },
+    {
+     "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+     "link": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+     "pubDate": "Wed, 16 Dec 2026 17:17:57 +0000",
+     "summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
+     "source": "TechCrunch",
+     "zh": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google"
+    },
+    {
+     "title": "Gambit: hackers hit the DOJ as part of AI cyberattacks exploiting vulnerable Microsoft IIS servers; source: hackers stole data on law enforcement personnel (Thomas Brewster/Forbes)",
+     "link": "https://www.techmeme.com/261216/p55#a261216p55",
+     "pubDate": "Wed, 16 Dec 2026 12:15:00 -0500",
+     "summary": "Thomas Brewster / Forbes : Gambit: hackers hit the DOJ as part of AI cyberattacks exploiting vulnerable Microsoft IIS servers; source: hackers stole data on law enforcement personnel &nbsp; &mdash;&nbsp; Hacking groups have targeted the Department of Justice using AI-powered tools, attacking the DOJ",
+     "source": "Techmeme",
+     "zh": "Gambit: hackers hit the DOJ as part of AI cyberattacks exploiting vulnerable Microsoft IIS servers; source: hackers stole data on law enforcement personnel (Thomas Brewster/Forbes)"
+    },
+    {
+     "title": "How the US Commerce Department&apos;s BIS became mired in dysfunction during the second Trump administration as it expedited Nvidia&apos;s requests while delaying others (Washington Post)",
+     "link": "https://www.techmeme.com/261216/p54#a261216p54",
+     "pubDate": "Wed, 16 Dec 2026 12:10:16 -0500",
+     "summary": "Washington Post : How the US Commerce Department's BIS became mired in dysfunction during the second Trump administration as it expedited Nvidia's requests while delaying others &nbsp; &mdash;&nbsp; Commerce Secretary Howard Lutnick had a tight grip over export controls as his agency handled Nvidia'",
+     "source": "Techmeme",
+     "zh": "How the US Commerce Department&apos;s BIS became mired in dysfunction during the second Trump administration as it expedited Nvidia&apos;s requests while delaying others (Washington Post)"
+    },
+    {
+     "title": "Statular (YC S23) Is Hiring a Founding Engineer",
+     "link": "https://www.workatastartup.com/jobs/130698",
+     "pubDate": "Wed, 16 Dec 2026 17:00:27 +0000",
+     "summary": "Article URL: https://www.workatastartup.com/jobs/130698 Comments URL: https://news.ycombinator.com/item?id=50922351 Points: 0 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Statular (YC S23) Is Hiring a Founding Engineer"
+    },
+    {
+     "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+     "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+     "pubDate": "Wed, 16 Dec 2026 16:53:55 +0000",
+     "summary": "Article URL: https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark Comments URL: https://news.ycombinator.com/item?id=50922254 Points: 15 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark"
+    },
+    {
      "title": "Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026 (Bloomberg)",
      "link": "https://www.techmeme.com/261216/p53#a261216p53",
      "pubDate": "Wed, 16 Dec 2026 11:45:01 -0500",
@@ -1749,15 +1797,23 @@ window.INDUSTRY_DATA = {
      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
      "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
      "pubDate": "Wed, 16 Dec 2026 16:24:50 +0000",
-     "summary": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 17 # Comments: 14",
+     "summary": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 49 # Comments: 46",
      "source": "Hacker News",
      "zh": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI"
+    },
+    {
+     "title": "AI Undermines Decades of Research on Effective Problem Solving",
+     "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+     "pubDate": "Wed, 16 Dec 2026 16:23:17 +0000",
+     "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 6 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "AI Undermines Decades of Research on Effective Problem Solving"
     },
     {
      "title": "Allstate has been attacked almost continuously by AI tools",
      "link": "https://www.allstate.com/serviceupdate",
      "pubDate": "Wed, 16 Dec 2026 16:22:03 +0000",
-     "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 24 # Comments: 6",
+     "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 80 # Comments: 36",
      "source": "Hacker News",
      "zh": "Allstate has been attacked almost continuously by AI tools"
     },
@@ -1770,14 +1826,6 @@ window.INDUSTRY_DATA = {
      "zh": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入"
     },
     {
-     "title": "Google says Titanium helped researchers discover 100+ zero-days in widely used software in 48 hours; Titanium is priced at $6/1M input and $30/1M output tokens (Carl Franzen/VentureBeat)",
-     "link": "https://www.techmeme.com/261216/p50#a261216p50",
-     "pubDate": "Wed, 16 Dec 2026 11:15:02 -0500",
-     "summary": "Carl Franzen / VentureBeat : Google says Titanium helped researchers discover 100+ zero-days in widely used software in 48 hours; Titanium is priced at $6/1M input and $30/1M output tokens &nbsp; &mdash;&nbsp; Google says Titanium performs certain enterprise security tasks using 40% fewer external t",
-     "source": "Techmeme",
-     "zh": "Google says Titanium helped researchers discover 100+ zero-days in widely used software in 48 hours; Titanium is priced at $6/1M input and $30/1M output tokens (Carl Franzen/VentureBeat)"
-    },
-    {
      "title": "分享一个能让生活彻底变好的心态",
      "link": "https://www.huxiu.com/article/4914132.html?f=rss",
      "pubDate": "Thu, 17 Dec 2026 00:10:28 +0800",
@@ -1786,44 +1834,20 @@ window.INDUSTRY_DATA = {
      "zh": "分享一个能让生活彻底变好的心态"
     },
     {
-     "title": "Google unveils Gemini Titanium, its new frontier cybersecurity model, available to approved partners through Fairwind Beacon, a new tier of its Fairwind Program (Raluca Ada Popa/Google)",
-     "link": "https://www.techmeme.com/261216/p49#a261216p49",
-     "pubDate": "Wed, 16 Dec 2026 11:10:03 -0500",
-     "summary": "Raluca Ada Popa / Google : Google unveils Gemini Titanium, its new frontier cybersecurity model, available to approved partners through Fairwind Beacon, a new tier of its Fairwind Program &nbsp; &mdash;&nbsp; Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for c",
-     "source": "Techmeme",
-     "zh": "Google unveils Gemini Titanium, its new frontier cybersecurity model, available to approved partners through Fairwind Beacon, a new tier of its Fairwind Program (Raluca Ada Popa/Google)"
-    },
-    {
-     "title": "North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026",
+     "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
      "link": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
      "pubDate": "Wed, 16 Dec 2026 16:03:47 +0000",
      "summary": "That can fund a lot of nuclear weapons.",
      "source": "TechCrunch",
-     "zh": "North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026"
+     "zh": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026"
     },
     {
      "title": "Gemini Titanium",
      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
      "pubDate": "Wed, 16 Dec 2026 16:03:28 +0000",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 156 # Comments: 72",
+     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 237 # Comments: 110",
      "source": "Hacker News",
      "zh": "Gemini Titanium"
-    },
-    {
-     "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-     "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-     "pubDate": "Wed, 16 Dec 2026 15:54:59 +0000",
-     "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 132 # Comments: 35",
-     "source": "Hacker News",
-     "zh": "Google to pay $1B, let schools opt out of AI mode in FTC settlement"
-    },
-    {
-     "title": "Despite Anthropic being potentially the best VC investment ever, Dario Amodei faces intense animosity from many VCs, who cite issues like regulatory capture (Dan Primack/Axios)",
-     "link": "https://www.techmeme.com/261216/p48#a261216p48",
-     "pubDate": "Wed, 16 Dec 2026 10:45:01 -0500",
-     "summary": "Dan Primack / Axios : Despite Anthropic being potentially the best VC investment ever, Dario Amodei faces intense animosity from many VCs, who cite issues like regulatory capture &nbsp; &mdash;&nbsp; Dario Amodei co-founded and leads a company that is looking like the best venture capital investment",
-     "source": "Techmeme",
-     "zh": "Despite Anthropic being potentially the best VC investment ever, Dario Amodei faces intense animosity from many VCs, who cite issues like regulatory capture (Dan Primack/Axios)"
     },
     {
      "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
@@ -1848,14 +1872,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 16 日消息，据路透社今日援引知情人士消息，OpenAI 寻求在 IPO（首次公开募股）前获得更多信贷支持， 但遭到部分银行抵制 。 两名知情人士透露，OpenAI 近几周已接洽多家银行，希望扩大循环信贷额度。该公司曾在今年 3 月表示，该笔信贷额度已增至 52 亿美元 （IT之家注：现汇率约合 348.78 亿元人民币） 左右，提供银行包括摩根大通、花旗集团、高盛和摩根士丹利等。 部分银行对该计划表达担忧 ，随着投资者对长距离盈利企业愈发谨慎， 这些银行也不愿进一步增加对 OpenAI 的风险敞口 。 据悉，投资者们一直担心 OpenAI、甲骨文和软银等企业的盈利能力、现",
      "source": "IT之家",
      "zh": "消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制"
-    },
-    {
-     "title": "Opensky – Open-source alternative to OpenAI Skydive",
-     "link": "https://github.com/saadkamal/opensky",
-     "pubDate": "Wed, 16 Dec 2026 15:19:06 +0000",
-     "summary": "Article URL: https://github.com/saadkamal/opensky Comments URL: https://news.ycombinator.com/item?id=50920909 Points: 109 # Comments: 37",
-     "source": "Hacker News",
-     "zh": "Opensky – Open-source alternative to OpenAI Skydive"
     },
     {
      "title": "飞牛推出 EVO6 PRO 六盘位 NAS：AMD R7 H255、英特尔 i5-13500H 双平台可选，285W 内置电源 + 万兆网口",
@@ -1906,28 +1922,12 @@ window.INDUSTRY_DATA = {
      "zh": "Everyone's pivoting to military space—except this deep space startup"
     },
     {
-     "title": "Micron and Apple expand partnership with American-made memory",
-     "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-     "pubDate": "Wed, 16 Dec 2026 14:29:14 +0000",
-     "summary": "Article URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ Comments URL: https://news.ycombinator.com/item?id=50920167 Points: 172 # Comments: 53",
-     "source": "Hacker News",
-     "zh": "Micron and Apple expand partnership with American-made memory"
-    },
-    {
      "title": "欧盟成员国同意启动自己的载人航天项目",
      "link": "https://www.solidot.org/story?sid=86187",
      "pubDate": "Wed, 16 Dec 2026 22:20:12 +0800",
      "summary": "欧盟成员国同意启动自己的载人航天项目。周二 ESA 召集的成员国部长级会议批准了一项 2.6 亿欧元的启动资金。这笔资金原本是为与 NASA 的联合项目所预留的，但由于预算削减以及美国特朗普政府政策的转变，联合项目现已搁置。这笔拨款代表着为期十年的欧洲载人航天计划的第一阶段。该计划总耗资将达到 100 亿欧元，旨在减少欧洲在载人航天上对美国的依赖，加强欧洲在月球的存在感，为未来开展火星机器人探测任务做准备。欧洲此前从未独立将宇航员送入太空。ESA 局长 Josef Aschbacher 表示这是一个历史性的决定。",
      "source": "Solidot",
      "zh": "欧盟成员国同意启动自己的载人航天项目"
-    },
-    {
-     "title": "DoorDash因其拟与Instacart合并再次成为舆论焦点",
-     "link": "https://www.tmtpost.com/8243842.html",
-     "pubDate": "Wed, 16 Dec 2026 22:13:49 +0800",
-     "summary": "拟议中的170亿美元收购案刚刚又多了一位反对者。参议员伊丽莎白·沃纳要求给出答复。",
-     "source": "钛媒体",
-     "zh": "DoorDash因其拟与Instacart合并再次成为舆论焦点"
     },
     {
      "title": "张忠谋谈 AI：不是泡沫，但要控制",
@@ -1969,6 +1969,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
+     "link": "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/",
+     "pubDate": "Wed, 16 Dec 2026 17:10:53 +0000",
+     "summary": "This toggle is also coming to Illustrator, InDesign, Premiere and After Effects.",
+     "source": "Engadget",
+     "zh": "Adobe Photoshop now has an AI killswitch for those who just don't want it"
+    },
     {
      "title": "Spotify is working on podcast-specific volume control to smooth out jarring loudness shifts",
      "link": "https://www.androidauthority.com/spotify-podcast-volume-control-3747275/",
@@ -2090,6 +2098,14 @@ window.INDUSTRY_DATA = {
      "zh": "Skullcandy Crusher Evo headphones fall under $100 with $110 off"
     },
     {
+     "title": "The best tech gifts under $50: Stocking stuffer deals they’ll actually use",
+     "link": "https://www.androidauthority.com/tech-gift-deals-under-50-3744775/",
+     "pubDate": "Wed, 16 Dec 2026 16:00:11 +0000",
+     "summary": "From speakers to stocking stuffers, our regularly update list of discounted tech gifts all cost less than $50.",
+     "source": "Android Authority",
+     "zh": "The best tech gifts under $50: Stocking stuffer deals they’ll actually use"
+    },
+    {
      "title": "Gemini Titanium is Google’s new frontier cybersecurity model",
      "link": "https://9to5google.com/2026/12/16/gemini-titanium/",
      "pubDate": "Wed, 16 Dec 2026 16:00:01 +0000",
@@ -2104,14 +2120,6 @@ window.INDUSTRY_DATA = {
      "summary": "I’d be willing to bet that if you give someone a thermal camera for Christmas, you’ll know which window in the living room needs new weatherstripping before everyone’s finished opening presents. And if you’re already thinking about which window you’d check first, you might want to pick one up for yo",
      "source": "9to5Google",
      "zh": "Give the gift that finds the draft: Thermal Master’s thermal cameras are all on sale"
-    },
-    {
-     "title": "Shokz OpenRun Air 2 Mini running headphones drop under $100",
-     "link": "https://www.androidauthority.com/shokz-openrun-air-2-mini-deal-3747284/",
-     "pubDate": "Wed, 16 Dec 2026 15:49:37 +0000",
-     "summary": "Save $30 on the Shokz OpenRun Air 2 Mini, bone conduction headphones sized for smaller heads.",
-     "source": "Android Authority",
-     "zh": "Shokz OpenRun Air 2 Mini running headphones drop under $100"
     },
     {
      "title": "iOS 27.3 makes Apple One Premier better than ever",
@@ -2200,14 +2208,6 @@ window.INDUSTRY_DATA = {
      "summary": "Futuristic design and modern comforts will have you revisiting your music collection with the Trettitre Retro Ambient Audio System.",
      "source": "Engadget",
      "zh": "Trettitre Retro Ambient Audio System review: A compact, stylish hub for all your physical music"
-    },
-    {
-     "title": "Motorola shares the first official look at its upcoming wide foldable",
-     "link": "https://www.gsmarena.com/motorola_shares_the_first_official_look_at_its_upcoming_wide_foldable-news-75927.php",
-     "pubDate": "Wed, 16 Dec 2026 13:13:02 +0100",
-     "summary": "Motorola recently confirmed that it will unveil a new wide foldable, expected to be called the Razr Flex 27, on January 6 during CES 2027. The company has now shared the first official look at the upcoming foldable. In a teaser video shared on social media, Motorola showed off the shape of its upcom",
-     "source": "GSMArena",
-     "zh": "Motorola shares the first official look at its upcoming wide foldable"
     }
    ]
   },
@@ -2218,36 +2218,132 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Mark Walter, TWG Global in talks to resolve criminal probe - report",
-     "link": "https://seekingalpha.com/news/4683451-mark-walter-twg-global-in-talks-to-resolve-criminal-probe-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 16 Dec 2026 12:06:33 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Mark Walter, TWG Global in talks to resolve criminal probe - report"
+     "title": "豆包的生态攻防战",
+     "link": "https://wallstreetcn.com/articles/3788280",
+     "pubDate": "Thu, 17 Dec 2026 01:26:08 +0800",
+     "summary": "字节跳动的豆包大模型家族再度扩容。 12月16日，在上海举办的火山引擎FORCE原动力大会上，字节跳动发布了新一代视频生成模型Seedance 2.6、语言模型Seed 2.2 Turbo以及世界模型Seed-World 1.0 Preview等。 据火山引擎总裁谭待介绍，豆包大模型最新日均Tokens调用量已达400万亿，同比增长6倍。截至11月底，字节跳动大模型业务ARR（年度经常性收入）突破500亿元。 首次现场出席FORCE大会的字节跳动CEO梁汝波则带来了另一组数据： 上线不足4个月，豆包工作日活跃用户数已突破1200万，与飞书的企业客户ARR合计超过65亿元。 作为今年下半年才加入",
+     "source": "华尔街见闻",
+     "zh": "豆包的生态攻防战"
     },
     {
-     "title": "S&P 500 rises after two back-to-back negative sessions, Nasdaq struggles to stay up on the year",
-     "link": "https://seekingalpha.com/news/4683347-nasdaq-composite-sp500-dow-jones-wall-street?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 16 Dec 2026 12:04:42 -0500",
+     "title": "Leidos sensor technology advances in Lockheed Martin missile program",
+     "link": "https://seekingalpha.com/news/4683465-leidos-sensor-technology-advances-in-lockheed-martin-missile-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 16 Dec 2026 12:26:00 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "S&P 500 rises after two back-to-back negative sessions, Nasdaq struggles to stay up on the year"
+     "zh": "Leidos sensor technology advances in Lockheed Martin missile program"
     },
     {
-     "title": "伊朗伊斯兰革命卫队称，周三在霍尔木兹海峡有四艘油轮触雷",
-     "link": "https://finance.eastmoney.com/news/1351,202612173957245125.html",
-     "pubDate": "Thu, 17 Dec 2026 01:00:16 +0800",
-     "summary": "伊朗伊斯兰革命卫队称，周三在霍尔木兹海峡有四艘油轮触雷。 （文章来源：新浪财经快讯）",
+     "title": "Merck RSV shot approved for additional indication in EU",
+     "link": "https://seekingalpha.com/news/4683464-merck-rsv-shot-granted-additional-indication-in-eu?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 16 Dec 2026 12:25:37 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Merck RSV shot approved for additional indication in EU"
+    },
+    {
+     "title": "Rheinmetall wins air defense order from new international customer",
+     "link": "https://seekingalpha.com/news/4683460-rheinmetall-wins-air-defense-order-from-new-international-customer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 16 Dec 2026 12:22:16 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Rheinmetall wins air defense order from new international customer"
+    },
+    {
+     "title": "Imperial Oil forecasts higher 2027 production, flat spending",
+     "link": "https://seekingalpha.com/news/4683454-imperial-oil-forecasts-higher-2027-production-flat-spending?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 16 Dec 2026 12:21:26 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Imperial Oil forecasts higher 2027 production, flat spending"
+    },
+    {
+     "title": "Cracks in the AI investment theses are forming as tech dominates economic growth – Apollo’s Torsten Slok",
+     "link": "https://seekingalpha.com/news/4683462-cracks-in-the-ai-investment-theses-are-forming-as-tech-dominates-economic-growth-apollo-s?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 16 Dec 2026 12:19:45 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Cracks in the AI investment theses are forming as tech dominates economic growth – Apollo’s Torsten Slok"
+    },
+    {
+     "title": "也门胡塞武装：在过去24小时内，沙特战斗机进行了97次空袭和导弹攻击",
+     "link": "https://finance.eastmoney.com/news/1351,202612173957247428.html",
+     "pubDate": "Thu, 17 Dec 2026 01:18:35 +0800",
+     "summary": "也门胡塞武装：在过去24小时内，沙特战斗机进行了97次空袭和导弹攻击，目标是萨达、塔伊兹、拉赫吉、阿尔乔夫、马里布、达赫和伊布等省的民用设施。自冲突升级以来，沙特和美国的空袭总数已达到8024次。 （文章来源：金十数据快讯）",
      "source": "东方财富股票",
-     "zh": "伊朗伊斯兰革命卫队称，周三在霍尔木兹海峡有四艘油轮触雷"
+     "zh": "也门胡塞武装：在过去24小时内，沙特战斗机进行了97次空袭和导弹攻击"
     },
     {
-     "title": "FuboTV, Uniti Group among small-cap communications services stocks with weakest momentum grades",
-     "link": "https://seekingalpha.com/news/4683355-fubotv-uniti-group-among-small-cap-communications-services-stocks-with-weakest-momentum?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 16 Dec 2026 12:00:13 -0500",
+     "title": "Altria, Japan Tobacco make £38/share cash offer for Imperial Brands",
+     "link": "https://seekingalpha.com/news/4683450-altria-japan-tobacco-make-38share-cash-offer-for-imperial-brands?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 16 Dec 2026 12:18:22 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "FuboTV, Uniti Group among small-cap communications services stocks with weakest momentum grades"
+     "zh": "Altria, Japan Tobacco make £38/share cash offer for Imperial Brands"
+    },
+    {
+     "title": "曝OpenAI高管讨论春季上市计划最早2月底公开提交IPO申请",
+     "link": "https://finance.eastmoney.com/news/1351,202612173957247323.html",
+     "pubDate": "Thu, 17 Dec 2026 01:16:35 +0800",
+     "summary": "据The Information援引知情人士透露，OpenAI部分高管已讨论最早于2027年2月底公开提交IPO申请，为春季上市铺路，但具体时间仍未确定，公司正评估不同上市方案，市场环境可能影响进度。OpenAI此前已于6月秘密提交IPO申请，后推迟上市计划。公司预计2026年营收350亿美元、现金消耗450亿美元，2027年现金消耗还将达400亿美元，目前正推进一轮200亿美元融资，估值1.25万亿美元。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "曝OpenAI高管讨论春季上市计划最早2月底公开提交IPO申请"
+    },
+    {
+     "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+     "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+     "pubDate": "Wed, 16 Dec 2026 17:16:00 GMT",
+     "summary": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.",
+     "source": "MarketWatch",
+     "zh": "Nvidia’s stock edges higher, but the company’s challenges are mounting"
+    },
+    {
+     "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+     "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+     "pubDate": "Wed, 16 Dec 2026 17:15:00 GMT",
+     "summary": "“My career was in finance, so I am savvier than many about money.”",
+     "source": "MarketWatch",
+     "zh": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?"
+    },
+    {
+     "title": "‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
+     "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+     "pubDate": "Wed, 16 Dec 2026 17:15:00 GMT",
+     "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+     "source": "MarketWatch",
+     "zh": "‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?"
+    },
+    {
+     "title": "依视路陆逊梯卡集团与阿玛尼集团将合作关系延长至2042年",
+     "link": "https://stock.eastmoney.com/news/1611,202612173957247244.html",
+     "pubDate": "Thu, 17 Dec 2026 01:14:13 +0800",
+     "summary": "依视路陆逊梯卡集团与阿玛尼集团将合作关系延长至2042年。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "依视路陆逊梯卡集团与阿玛尼集团将合作关系延长至2042年"
+    },
+    {
+     "title": "雪佛龙获批在美国得州建设数据中心发电厂",
+     "link": "https://stock.eastmoney.com/news/1611,202612173957247136.html",
+     "pubDate": "Thu, 17 Dec 2026 01:13:51 +0800",
+     "summary": "雪佛龙 获得建厂许可批准，将建造一座燃气发电厂，为位于美国得克萨斯州的 微软 数据中心 提供支持，这标志着这家美国石油生产商进军 数据中心 行业迈出了重要一步。 得克萨斯州环境质量委员会在周三的听证会上， 批准了 雪佛龙 “基尔比项目” （Project Kilby）的空气质量和排放许可。 得克萨斯州环境质量委员会（TCEQ）驳回了两项听证请求和一项关于许可申请的复议请求。该委员会表示，请求人提供的地址距离位于西得克萨斯州的拟建发电设施超过20英里，且未说明该设施将如何对其个人造成影响。 雪佛龙 于6月与 微软 签署协议，将共同开发这一名为“基尔比项目”的燃气发电厂，并在未来20年内为 微软 ",
+     "source": "东方财富股票",
+     "zh": "雪佛龙获批在美国得州建设数据中心发电厂"
+    },
+    {
+     "title": "欧盟理事会发言人表示，乌克兰总统泽连斯基将于周三晚间在布鲁塞尔向欧盟领导人发表讲话",
+     "link": "https://finance.eastmoney.com/news/1351,202612173957247039.html",
+     "pubDate": "Thu, 17 Dec 2026 01:10:05 +0800",
+     "summary": "欧盟理事会发言人表示，乌克兰总统泽连斯基将于周三晚间在布鲁塞尔向欧盟领导人发表讲话。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "欧盟理事会发言人表示，乌克兰总统泽连斯基将于周三晚间在布鲁塞尔向欧盟领导人发表讲话"
+    },
+    {
+     "title": "依视路陆逊梯卡：欧莱雅将收购 10% 股份并获得董事会席位",
+     "link": "https://stock.eastmoney.com/news/1611,202612173957246966.html",
+     "pubDate": "Thu, 17 Dec 2026 01:09:46 +0800",
+     "summary": "依视路陆逊梯卡：欧莱雅将收购 10% 股份并获得董事会席位；阿玛尼继承人收购 3%，依视路陆逊梯卡收购 2%。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "依视路陆逊梯卡：欧莱雅将收购 10% 股份并获得董事会席位"
     },
     {
      "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
@@ -2258,22 +2354,6 @@ window.INDUSTRY_DATA = {
      "zh": "United Airlines taps former American exec Raja to run lucrative loyalty program"
     },
     {
-     "title": "市场消息：美国司法部遭人工智能驱动的网络攻击浪潮",
-     "link": "https://finance.eastmoney.com/news/1351,202612173957245059.html",
-     "pubDate": "Thu, 17 Dec 2026 00:58:02 +0800",
-     "summary": "市场消息：美国司法部遭 人工智能 驱动的网络攻击浪潮。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "市场消息：美国司法部遭人工智能驱动的网络攻击浪潮"
-    },
-    {
-     "title": "据悉 摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资",
-     "link": "https://finance.eastmoney.com/news/1355,202612173957244570.html",
-     "pubDate": "Thu, 17 Dec 2026 00:58:02 +0800",
-     "summary": "据报道， 摩根大通 、 美国银行 将为日本出资的纽约芯片工厂提供合计210亿美元融资。日本贸易保险（NEXI）将为 摩根大通 和 美国银行 在该融资中的份额提供担保，以最大限度降低损失风险。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "据悉 摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资"
-    },
-    {
      "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
      "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
      "pubDate": "Wed, 16 Dec 2026 16:57:30 GMT",
@@ -2282,60 +2362,12 @@ window.INDUSTRY_DATA = {
      "zh": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California"
     },
     {
-     "title": "据日经新闻：摩根大通、美国银行将为纽约州获日本支持的210亿美元芯片工厂提供融资",
-     "link": "https://stock.eastmoney.com/news/1611,202612173957244773.html",
-     "pubDate": "Thu, 17 Dec 2026 00:57:06 +0800",
-     "summary": "据日经新闻： 摩根大通 (JPM.N)、 美国银行 (BAC.N)将为纽约州获日本支持的210亿美元芯片工厂提供融资。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "据日经新闻：摩根大通、美国银行将为纽约州获日本支持的210亿美元芯片工厂提供融资"
-    },
-    {
-     "title": "报道：印度信实工业将加入雷普索尔和ONGC在委内瑞拉的重油项目",
-     "link": "https://finance.eastmoney.com/news/1351,202612173957244988.html",
-     "pubDate": "Thu, 17 Dec 2026 00:55:37 +0800",
-     "summary": "据三位接近筹备工作的消息人士称，印度炼油商信实工业预计将加入西班牙雷普索尔和印度ONGC的行列，共同开发委内瑞拉奥里诺科重油带的一个石油项目，协议最快将于周三签署。信实工业的加入预计将把负责该项目开发的合资企业转变为一份产量分成合同（production sharing contract），由雷普索尔、信实工业和ONGC各保留三分之一的权益。 这笔交易将标志着信实工业正式进入该OPEC成员国的石油勘探与生产业务。几十年来，信实工业一直是委内瑞拉国家石油公司（PDVSA）的重要客户，进口大量委内瑞拉重质原油在印度进行炼制。 自今年1月委内瑞拉对其主要石油法进行改革以来，该国已签署了80多份油气合",
-     "source": "东方财富股票",
-     "zh": "报道：印度信实工业将加入雷普索尔和ONGC在委内瑞拉的重油项目"
-    },
-    {
      "title": "Micron’s stock pops as the company reveals an $8.5 billion chip deal with Apple",
      "link": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
      "pubDate": "Wed, 16 Dec 2026 16:54:00 GMT",
      "summary": "The iPhone maker has said that rising memory-chip costs have weighed on profitability.",
      "source": "MarketWatch",
      "zh": "Micron’s stock pops as the company reveals an $8.5 billion chip deal with Apple"
-    },
-    {
-     "title": "英国政府：该措施将于2026年12月17日起生效",
-     "link": "https://finance.eastmoney.com/news/1351,202612173957244466.html",
-     "pubDate": "Thu, 17 Dec 2026 00:53:06 +0800",
-     "summary": "英国政府：该措施将于2026年12月17日起生效。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "英国政府：该措施将于2026年12月17日起生效"
-    },
-    {
-     "title": "Lutnick's Senate testimony to reportedly focus on his AI oversight, Nvidia chip controls",
-     "link": "https://seekingalpha.com/news/4683452-lutnicks-senate-testimony-to-reportedly-focus-on-his-ai-oversight-nvidia-chip-controls?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 16 Dec 2026 11:51:58 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Lutnick's Senate testimony to reportedly focus on his AI oversight, Nvidia chip controls"
-    },
-    {
-     "title": "Jabil outlines FY 2027 revenue of $50.4B and core EPS of $22.25, driven by AI demand",
-     "link": "https://seekingalpha.com/news/4683453-jabil-outlines-fy-2027-revenue-of-50_4b-and-core-eps-of-22_25-driven-by-ai-demand?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 16 Dec 2026 11:50:53 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Jabil outlines FY 2027 revenue of $50.4B and core EPS of $22.25, driven by AI demand"
-    },
-    {
-     "title": "Reddit, Netflix among large-cap communications services stocks with weakest momentum grades",
-     "link": "https://seekingalpha.com/news/4683338-reddit-netflix-among-large-cap-communications-services-stocks-with-weakest-momentum-grades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 16 Dec 2026 11:50:40 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Reddit, Netflix among large-cap communications services stocks with weakest momentum grades"
     },
     {
      "title": "‘I cannot get my head around spending’: I retired at 45 with $5 million and no kids — yet I only splurge on business-class flights",
@@ -2352,14 +2384,6 @@ window.INDUSTRY_DATA = {
      "summary": "The policy cannot act on the supply factors — military conflicts, trade wars, resource shortages — behind inflationary pressures.",
      "source": "MarketWatch",
      "zh": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead"
-    },
-    {
-     "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-     "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
-     "pubDate": "Wed, 16 Dec 2026 16:41:00 GMT",
-     "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
-     "source": "MarketWatch",
-     "zh": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns"
     },
     {
      "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
@@ -2394,28 +2418,12 @@ window.INDUSTRY_DATA = {
      "zh": "美股三大指数涨跌不一 费城半导体指数涨超3% 国际油价走强、金银价格下挫"
     },
     {
-     "title": "Your doctor is probably distracted. How to make them listen to you anyway.",
-     "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
-     "pubDate": "Wed, 16 Dec 2026 16:23:00 GMT",
-     "summary": "I’m an ER doctor. When I needed care, I felt gaslit in the exam room.",
-     "source": "MarketWatch",
-     "zh": "Your doctor is probably distracted. How to make them listen to you anyway."
-    },
-    {
      "title": "高盛、阿波罗考虑为Anthropic达成170亿美元芯片债务协议",
      "link": "https://stock.eastmoney.com/news/1416,202612173957238772.html",
      "pubDate": "Thu, 17 Dec 2026 00:21:06 +0800",
      "summary": "Anthropic PBC正与贷款机构洽谈筹集约170亿美元资金，用于购买 英伟达 芯片。这将是 英伟达 今年早些时候宣布的5000亿美元合作计划下的首笔此类交易。据知情人士透露， 高盛 集团、 阿波罗全球管理 和 黑石集团 正就安排这笔芯片交易进行磋商。 （文章来源：财联社）",
      "source": "东方财富资讯",
      "zh": "高盛、阿波罗考虑为Anthropic达成170亿美元芯片债务协议"
-    },
-    {
-     "title": "Google unveils new AI cybersecurity model that it says is so powerful you aren’t allowed to use it",
-     "link": "https://www.marketwatch.com/story/google-unveils-new-ai-cybersecurity-model-that-it-says-is-so-powerful-you-arent-allowed-to-use-it-614789e0?mod=mw_rss_topstories",
-     "pubDate": "Wed, 16 Dec 2026 16:04:00 GMT",
-     "summary": "Google’s latest cybersecurity model is capable of finding software vulnerabilities much faster than its other Gemini offerings, the company says.",
-     "source": "MarketWatch",
-     "zh": "Google unveils new AI cybersecurity model that it says is so powerful you aren’t allowed to use it"
     },
     {
      "title": "Ramp raises $3bn at $78bn valuation",
@@ -2448,14 +2456,6 @@ window.INDUSTRY_DATA = {
      "summary": "美国杠杆贷款市场的议价权正在向债权人倾斜，融资环境收紧正加剧不同借款方之间的分化。 12月16日，据彭博报道，布鲁克菲尔德为收购澳大利亚管道配件供应商Reliance Worldwide筹集的13.5亿美元贷款，因投资者担忧其面临美国房地产市场疲软和盈利下滑，最终不得不下调发行价格，并增加多项债权人保护条款。类似情况也出现在ADT、Utz Brands等公司的融资交易中， 部分借款方正被迫接受更严格的贷款条件。 不过，债权人并非在所有交易中都占据上风。当GTCR与Elliott Investment Management为收购CCC Intelligent Solutions Holdings",
      "source": "华尔街见闻",
      "zh": "美国杠杆贷款市场分化：弱资质企业折价融资，热门并购贷却能压低利率"
-    },
-    {
-     "title": "银行会盯上你的每一笔现金流",
-     "link": "https://wallstreetcn.com/articles/3788278",
-     "pubDate": "Wed, 16 Dec 2026 23:50:28 +0800",
-     "summary": "1909年12月，当年的圣诞节还没过，美国宾夕法尼亚州的卡莱尔信托公司已经开始为下一年的圣诞节招揽储户。 这家银行在当地报纸上刊登广告，招募圣诞储蓄俱乐部会员。储户每周存入一小笔钱，等到来年圣诞节前再一次性取出，置办过节所需的礼物。 （图源：1909年，美国卡莱尔信托公司圣诞储蓄俱乐部会员凭证） 瞄准居民集中挣钱、集中花钱的日子做生意，几乎是各国银行业共有的本能。 在中国，岁末年初居民集中领取奖金、安排家庭收支的日子，恰好也是银行一年一度备战“开门红”的时候。 不过，今年冬天，银行争夺年终奖的方式正在悄然改变。 12月上旬，招行在手机银行首页挂出年终奖打理攻略，中信银行、邮储银行也在同一天推送",
-     "source": "华尔街见闻",
-     "zh": "银行会盯上你的每一笔现金流"
     }
    ]
   },

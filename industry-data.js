@@ -1850,12 +1850,36 @@ window.INDUSTRY_DATA = {
      "zh": "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs (Jyoti Mann/The Information)"
     },
     {
+     "title": "Meta 发布 Muse Video 2 和 Muse Image 2 模型，支持生成最长 30 秒音画同步视频",
+     "link": "https://www.ithome.com/1/043/188.htm",
+     "pubDate": "Wed, 16 Dec 2026 23:02:43 GMT",
+     "summary": "IT之家 12 月 17 日消息，Meta 已经把 Muse Video 2 和 Muse Image 2 模型上架到了自家的 API 平台，这意味着开发者现在可以直接调用公司最新的图像和视频生成器了。 这两个模型已于当地时间 2026 年 12 月 16 日通过 Meta Model API 正式开放。这次最大的升级在于视频时长：Muse Video 2 现在能生成最长 30 秒的视频片段，并且音频能与画面完美同步。 如果你想讲述更长的故事，只需下达一个指令，Muse 就会为你生成多个场景的片段，并将它们自动拼接成一段完整的视频。 借助 Muse Video 2，你可以在 Muse 中直接延",
+     "source": "IT之家",
+     "zh": "Meta 发布 Muse Video 2 和 Muse Image 2 模型，支持生成最长 30 秒音画同步视频"
+    },
+    {
+     "title": "谷歌发布 Gemini Live Duplex 1，其首款能同时看、听、说的全双工模型",
+     "link": "https://www.ithome.com/1/043/187.htm",
+     "pubDate": "Wed, 16 Dec 2026 22:51:49 GMT",
+     "summary": "IT之家 12 月 17 日消息，在当地时间 12 月 2 日发布 Gemini 4 Live 之后，谷歌正用一款名为 Gemini Live 1 的新音频模型将其取代。此外，谷歌今天还推出了 Gemini Live Duplex 1，这是其“首款能够同时看、听、说的全双工模型”。 据IT之家了解，Gemini Live 1 和 Gemini Live Duplex 1“共享了基于 [谷歌] Gemini 4 Live 模型的升级底座”。不过，此次采用了全新的命名方案，旨在标志着“随着 [该公司] 在该领域研究的不断加速，音频模型迎来了一个新时代”。 Gemini Live Duplex 1 ",
+     "source": "IT之家",
+     "zh": "谷歌发布 Gemini Live Duplex 1，其首款能同时看、听、说的全双工模型"
+    },
+    {
      "title": "Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API (Meta Newsroom)",
      "link": "https://www.techmeme.com/261216/p67#a261216p67",
      "pubDate": "Wed, 16 Dec 2026 17:50:02 -0500",
      "summary": "Meta Newsroom : Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API &nbsp; &mdash;&nbsp; Takeaways&nbsp; &mdash; Muse can now take on complex image and video creation, bringing characters, dia",
      "source": "Techmeme",
      "zh": "Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API (Meta Newsroom)"
+    },
+    {
+     "title": "Steam 客户端 12-16 更新发布：告别启动卡死，断网离线体验史诗级进化",
+     "link": "https://www.ithome.com/1/043/185.htm",
+     "pubDate": "Wed, 16 Dec 2026 22:46:41 GMT",
+     "summary": "IT之家 12 月 17 日消息， Valve 现已推送 12 月 16 日新版 Steam 客户端正式版更新，更新包将自动下载安装。 本次更新覆盖离线体验、通用性能、成就系统、Remote Play 远程游玩、Steam Input 手柄支持等多个模块，核心亮点是为客户端持久连接引入了后量子密码学 ML-KEM 密钥交换机制。 据IT之家此前报道，该批改动最初于 11 月至 12 月间在 Beta 通道陆续验证，此次正式面向全体用户推送。IT之家附 Steam 官方公告链接（ https://store.steampowered.com/news/group/4145017 ）。 断网与离线",
+     "source": "IT之家",
+     "zh": "Steam 客户端 12-16 更新发布：告别启动卡死，断网离线体验史诗级进化"
     },
     {
      "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/16 16:07:03",
+ "generated_at": "2026/12/16 16:10:08",
  "recent_days": 7,
  "industries": [
   {
@@ -382,7 +382,7 @@
      "pubDate": "Tue, 15 Dec 2026 18:17:38 +0000",
      "summary": "Power Integrations’ railway-grade 1SP0330V2M1R gate driver targets 4.5/6.5-kV IGBTs with plug-and-play reliability. The post Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs appeared first on EE Times .",
      "source": "EE Times",
-     "zh": "Power Integrations 推出用于高压 IGBT 的铁路级栅极驱动器"
+     "zh": "Power Integrations 推出适用于高压 IGBT 的铁路级栅极驱动器"
     },
     {
      "title": "Building confidence in parasitic extraction through netlist verification",
@@ -526,7 +526,7 @@
      "pubDate": "Tue, 15 Dec 2026 19:45:48 +0000",
      "summary": "Most practices still run on paper charts, intake packets and billing files spread across cabinets and shared drives. With document management for healthcare organizations, administrators get one place to set rules for retention, access and release. The software supplies the controls. Whether those c",
      "source": "Robotics & Automation",
-     "zh": "医疗保健组织如何保持记录符合文档管理"
+     "zh": "医疗保健组织如何使记录符合文档管理要求"
     },
     {
      "title": "CyberHero showcases EngineAI humanoid robot teleoperation in Shenzhen",
@@ -550,7 +550,7 @@
      "pubDate": "Tue, 15 Dec 2026 18:13:16 +0000",
      "summary": "UK engineering research organization NCC is working with RootCause and Authentise to develop an open-source benchmark for evaluating advanced AI models in composite materials research. The Materials AI Training and Research Infrastructure for Comparative Standards (MATRICS) project will draw on 14 y",
      "source": "Robotics & Automation",
-     "zh": "NCC 将为先进工程的前沿人工智能进行基准测试"
+     "zh": "NCC 将为先进工程领域的前沿人工智能进行基准测试"
     },
     {
      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
@@ -582,7 +582,7 @@
      "pubDate": "Fri, 11 Dec 2026 13:52:24 +0000",
      "summary": "Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions. Nina Mahmoudian is a Professor of Mechanical Engineering at Purdue University. Her research integrates machine learning, adaptive control, mission planning, and multi-r",
      "source": "Robohub",
-     "zh": "机器人谈话第 174 集 – 有弹性的水生机器人，与 Nina Mahmoudian"
+     "zh": "机器人谈话第 174 集 – 有弹性的水生机器人，与 Nina Mahmoudian 合作"
     },
     {
      "title": "Can you lend me a hand? Researchers are developing wearable robotic limbs",
@@ -638,7 +638,7 @@
      "pubDate": "Tue, 15 Dec 2026 21:02:40 +0000",
      "summary": "The new electric Mercedes-AMG GLC 53 packs up to 671 hp, rockets to 60 mph in 3.3 seconds, and even mimics the sound and feel of a six-cylinder AMG. more…",
      "source": "Electrek",
-     "zh": "梅赛德斯-AMG 的新款电动 SUV 绝不是典型的家庭运输车 [图片]"
+     "zh": "梅赛德斯-AMG 的新型电动 SUV 绝不是典型的家庭运输车 [图片]"
     },
     {
      "title": "This adorable new $16k electric mini pickup truck is actually street legal",
@@ -1318,7 +1318,7 @@
      "pubDate": "Tue, 15 Dec 2026 19:39:38 +0000",
      "summary": "On Dec. 15, 1612, the Andromeda galaxy was seen through a telescope for the first time by a German astronomer named Simon Marius. Here's why it mattered.",
      "source": "Space.com",
-     "zh": "在太空的这一天！ 1612 年 12 月 15 日：一位天文学家第一次用望远镜观测仙女座星系"
+     "zh": "在太空的这一天！ 1612 年 12 月 15 日：一位天文学家第一次用望远镜观察仙女座星系"
     },
     {
      "title": "'Avengers: Doomsday': What is Battleworld?",
@@ -1393,14 +1393,6 @@
      "zh": "Rocket Lab 赢得 160 台 Flatellites 价值 5.91 亿美元的 Viasat 订单"
     },
     {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "pubDate": "Mon, 14 Dec 2026 22:58:33 +0000",
-     "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "发射预览：SatNet、Starlink 和 Amazon Leo 计划在繁忙的发射周期间执行任务"
-    },
-    {
      "title": "ILRS Member Kazakhstan Joins the Artemis Accords",
      "link": "https://payloadspace.com/ilrs-member-kazakhstan-joins-the-artemis-accords/",
      "pubDate": "Mon, 14 Dec 2026 13:00:00 +0000",
@@ -1425,14 +1417,6 @@
      "zh": "SpaceX 为太空军发射卫星以帮助追踪空中目标"
     },
     {
-     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
-     "link": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
-     "pubDate": "Sun, 13 Dec 2026 13:23:52 +0000",
-     "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "星舰 16 号航班完成飞行前测试，助推器 24 抵达肯尼迪航天中心"
-    },
-    {
      "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
      "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
      "pubDate": "Sun, 13 Dec 2026 12:59:40 +0000",
@@ -1449,28 +1433,12 @@
      "zh": "太空发展局的下一步是什么"
     },
     {
-     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
-     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
-     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
-     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "BepiColombo的MPO和MMO在水星轨道成功分离，为调试活动做准备"
-    },
-    {
      "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
      "link": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
      "pubDate": "Fri, 11 Dec 2026 02:11:23 +0000",
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "亚马逊确保 Relativity 未飞行的 Terran R 火箭至少进行 70 次发射"
-    },
-    {
-     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
-     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
-     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
-     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Relativity 计划为 Terran R 提供第二个 Cape pad，同时扩大亚马逊 Leo 交易"
     },
     {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -1487,6 +1455,30 @@
      "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A new test for Space Force acquisition appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "太空部队采购的新测试"
+    },
+    {
+     "title": "SpaceX launches classified payload for the National Reconnaissance Office",
+     "link": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+     "pubDate": "Thu, 10 Dec 2026 02:03:43 +0000",
+     "summary": "The NROL-53 mission saw a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base occurred at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX 为国家侦察办公室发射机密有效载荷"
+    },
+    {
+     "title": "Finding the gaps in space situational awareness",
+     "link": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
+     "pubDate": "Wed, 09 Dec 2026 18:01:26 +0000",
+     "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the gaps in space situational awareness appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "寻找空间态势感知的差距"
+    },
+    {
+     "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+     "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+     "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
+     "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […] The post AnySignal Launches AstroModem S1, the First SDN-Compatible Rad",
+     "source": "SpaceNews",
+     "zh": "AnySignal 推出 AstroModem S1，这是首款商业规模的 SDN 兼容无线电"
     }
    ]
   },
@@ -1670,7 +1662,7 @@
      "pubDate": "Tue, 15 Dec 2026 12:54:33 +0000",
      "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "针对发动机制造商的供应链攻击影响了数百家组织"
+     "zh": "针对发动机制造商的供应链攻击影响了数百个组织"
     },
     {
      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
@@ -1702,7 +1694,7 @@
      "pubDate": "Fri, 11 Dec 2026 13:07:34 +0000",
      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a",
      "source": "Krebs on Security",
-     "zh": "受制裁的交易所 Cryptomus 重塑品牌，采用僵尸网络模式"
+     "zh": "受制裁的交易所 Cryptomus 重塑品牌，拥抱僵尸网络模式"
     }
    ]
   },
@@ -1713,12 +1705,84 @@
    "total": 18,
    "items": [
     {
+     "title": "荣耀与阿莱宣布联合影像实验室",
+     "link": "https://www.ithome.com/1/042/850.htm",
+     "pubDate": "Wed, 16 Dec 2026 08:06:02 GMT",
+     "summary": "IT之家 12 月 16 日消息，在今日于深圳大鹏金沙湾举行的 2026 荣耀全球创作者盛典暨腰果派对上，荣耀与全球知名电影摄影机制造商阿莱（ARRI）宣布开启全方位合作升级，将创建“联合影像实验室”“联合影像学院”与“联合影像大赛”。 IT之家现场了解到，双方合作的联合影像实验室也将更加聚焦光影、色彩和人像。三大项目同步创建与推进，意味着双方的合作不仅聚焦于底层光学与影像算法的联合攻关，还将进一步向专业影像人才培养及全球创作者生态建设延伸。 此前，荣耀与阿莱的影像共创成果已在今年 9 月底发布的 荣耀 Magic9 Pro Max 上率先落地。该机搭载双 2 亿像素阿莱影像系统，辅以 6nm",
+     "source": "IT之家",
+     "zh": "荣耀与阿莱宣布联合影像实验室"
+    },
+    {
+     "title": "让 AI 告别“看表头晕”：英伟达开源 Kumo 新模型，7.1 万行表格轻松拿捏",
+     "link": "https://www.ithome.com/1/042/845.htm",
+     "pubDate": "Wed, 16 Dec 2026 08:05:18 GMT",
+     "summary": "IT之家 12 月 16 日消息， 英伟达昨日（12 月 15 日）发布 Kumo-Labs 表格语言预测模型（TLP），尝试让 AI 大语言模型直接“读懂”表格。 相关成果已发表于 Hugging Face ，模型权重与代码同步开源。 IT之家援引官方介绍，英伟达指出传统大模型处理表格时，需要先把数据转成文本，这不仅容易破坏结构，还会迅速占满上下文窗口。 TLP 另辟蹊径，借鉴视觉语言模型的思路，把表格视为一种全新的输入模态。它由 Kumo Tabular 表格基础模型负责读取数据，再由 Nemotron 3 Nano 语言模型完成推理，中间通过一个小型投影器把表格信息压缩成少量词元。 在实",
+     "source": "IT之家",
+     "zh": "让 AI 告别“看表头晕”：英伟达开源 Kumo 新模型，7.1 万行表格轻松拿捏"
+    },
+    {
+     "title": "“模型会有非常大的变化”，字节火山引擎谭待称 Seedance 3.0 预计明年春节前后推出",
+     "link": "https://www.ithome.com/1/042/844.htm",
+     "pubDate": "Wed, 16 Dec 2026 08:04:45 GMT",
+     "summary": "IT之家 12 月 16 日消息，在今天的 2026 火山引擎原动力大会上，字节跳动火山引擎正式推出 Seedance 2.6 模型。 据新浪科技报道，在媒体沟通会上，火山引擎总裁谭待表示，Seedance 2.0 于今年春节前推出， Seedance 3.0 预计明年春节前后推出 ，模型会有非常大的变化。 谈及推出 Seedance 2.6 的原因，谭待说道：“我们在训练过程中发现部分能力可以直接平移过来，也能形成一个不错的版本，因此决定先推出 Seedance 2.6，让创作者能更早获得前沿模型能力的支持。” IT之家注意到，Seedance 2.6 在 多模态任务、基础稳定性、专业视频质",
+     "source": "IT之家",
+     "zh": "“模型会有非常大的变化”，字节火山引擎谭待称 Seedance 3.0 预计明年春节前后推出"
+    },
+    {
+     "title": "穿越周期，问界新M7全维度进阶，打开增长新局面",
+     "link": "https://www.tmtpost.com/8243106.html",
+     "pubDate": "Wed, 16 Dec 2026 16:04:34 +0800",
+     "summary": "正是这套体系能力，支撑了问界每一款新车在产品质量、可靠性和耐久性上的表现",
+     "source": "钛媒体",
+     "zh": "穿越周期，问界新M7全维度进阶，打开增长新局面"
+    },
+    {
+     "title": "一加 Turbo 7 Pro 配备 9000mAh 冰川电池与 100W 超级闪充，支持 IP66/68/69/69K 防尘防水",
+     "link": "https://www.ithome.com/1/042/836.htm",
+     "pubDate": "Wed, 16 Dec 2026 08:00:04 GMT",
+     "summary": "IT之家 12 月 16 日消息，一加官方今日透露，一加 Turbo 7 Pro 手机将配备 9000mAh 冰川电池，以及 100W 超级闪充，搭载 OPPO 冰川电池聚能芯片，号称“同样电量续航更久”，并支持旁路供电。 这台手机还将支持 IP66/68/69/69K 防尘防水，日常意外多一份从容。 IT之家注意到，一加 Turbo 7 Pro 将在 12 月 17 日发布。博主 @数码闲聊站 曾透露，该机预计将搭载 6.78 英寸 1.5K+185Hz 直屏，支持全局 165Hz 超高刷，采用骁龙 8 Gen 5 芯片，拥有 PIN 风扇外壳，具备 2 亿像素大底影像。 此外，一加 Tur",
+     "source": "IT之家",
+     "zh": "一加 Turbo 7 Pro 配备 9000mAh 冰川电池与 100W 超级闪充，支持 IP66/68/69/69K 防尘防水"
+    },
+    {
+     "title": "为了造超级工程，中国把水泥研究成了什么样？",
+     "link": "https://www.huxiu.com/article/4913660.html?f=rss",
+     "pubDate": "Wed, 16 Dec 2026 16:00:00 +0800",
+     "summary": "盖住宅楼需要水泥，盖核电站和大型水坝也需要水泥，同样是这个名字，它们之间有什么不一样？ 今天我们来看看，为了建造看似不可能的超级工程，水泥究竟是怎么扛下来的？",
+     "source": "虎嗅",
+     "zh": "为了造超级工程，中国把水泥研究成了什么样？"
+    },
+    {
+     "title": "几片落叶，如何逼停一辆几百吨的火车？",
+     "link": "https://www.huxiu.com/article/4913625.html?f=rss",
+     "pubDate": "Wed, 16 Dec 2026 16:00:00 +0800",
+     "summary": "几片平平无奇的树叶，被火车反复碾压后，竟能变成比机油还滑的物质，让火车制动失灵。为了搞清楚其中的原理，科学家们研究了快50年。最后，他们竟然从中世纪的墨水里获得了关键线索...",
+     "source": "虎嗅",
+     "zh": "几片落叶，如何逼停一辆几百吨的火车？"
+    },
+    {
+     "title": "小站只停 1 分钟？12306 回应称按运行图和客流安排，车站会等旅客上下完再关门",
+     "link": "https://www.ithome.com/1/042/835.htm",
+     "pubDate": "Wed, 16 Dec 2026 07:59:37 GMT",
+     "summary": "IT之家 12 月 16 日消息，12 月 14 日有博主晒出 T7319 次列车时刻截图，称铁路调图后部分小站停靠时间由 2 分钟缩短至 1 分钟，引发网友对“乘客是否来得及上下车”话题展开讨论并登上热搜。 13206 官网显示，12 月 28 日 T7319 次列车 9 时 35 分从上海站始发，12 时 45 分抵达黄山北站。全程停站时间差异明显：上海虹桥 5 分钟、杭州东 4 分钟、嘉兴南 2 分钟，而富阳、建德、千岛湖三站均为 1 分钟。 针对“小站只停 1 分钟”的说法，铁路 12306 客服回应称，停靠时长由铁路部门根据运行图与车站客流综合安排，客流较小的车站通常为 1 至 3 ",
+     "source": "IT之家",
+     "zh": "小站只停 1 分钟？12306 回应称按运行图和客流安排，车站会等旅客上下完再关门"
+    },
+    {
      "title": "韩国短剧平台分账回款周期普遍多久，结算卡在运营商代扣这一步正常吗？",
      "link": "https://www.baijing.cn/question/639466",
      "pubDate": "Wed, 16 Dec 2026 07:57:59 +0000",
      "summary": "我们做竖屏短剧出海，韩国是主力市场，起量阶段月流水大概 8 万美元，团队 12 人。内容走本地拍摄加译制，变现主要靠平台分账和运营商小额代扣两条路。现在遇到的问题是：通过本地平台分账的部分，从结算单确认到实际到账平均要 45 天，比合同写的 30 天晚了半个月；运营商代扣那条线更慢，上月有一笔 1.2 万美元的款子卡在 CP 结算环节，已经 60 天还没回。我们试过换结算主体、提前对账、找本地代理催单，都只能快几天。想确认的是：在韩国短剧这个盘子里，这种回款周期是行业常态还是我们渠道选错了，判断标准应该看合同账期还是实际到账？",
      "source": "白鲸出海",
      "zh": "韩国短剧平台分账回款周期普遍多久，结算卡在运营商代扣这一步正常吗？"
+    },
+    {
+     "title": "【IT之家开箱】一加 Turbo 7 Pro「决胜紫」图赏：外置风神“战甲”，解锁更强实力",
+     "link": "https://www.ithome.com/1/042/828.htm",
+     "pubDate": "Wed, 16 Dec 2026 07:51:45 GMT",
+     "summary": "一加 Turbo 7 Pro 手机新品将于 12 月 17 日晚正式发布，新机拥有「曜影灰」、「决胜紫」、「追光白」三种配色，专属风冷手机壳配件，搭载第五代骁龙 8 处理器，9000mAh 冰川电池和 100W 超级闪充，主打极致游戏体验。 IT之家拿到了主打色「决胜紫」版本，接下来就给大家带来开箱图赏。 一加 Turbo 7 Pro 延续了经典的家族式设计，全金属机身的质感依旧在线，涂层手感细腻光滑，完全不输旗舰。我们手上的「决胜紫」配色后壳有点特别，采用 3D 光刻技术印上了三条独特的闪蓝色竞速箭头，并且能随光线变化“隐藏”和“显现”，寓意向上突破的势能，凸显出 Turbo 系列的电竞速度",
+     "source": "IT之家",
+     "zh": "【IT之家开箱】一加 Turbo 7 Pro「决胜紫」图赏：外置风神“战甲”，解锁更强实力"
     },
     {
      "title": "豆包开始截流了，可能要颠覆整个电商导购行业",
@@ -1729,14 +1793,6 @@
      "zh": "豆包开始截流了，可能要颠覆整个电商导购行业"
     },
     {
-     "title": "美国警方破获重大盗窃案：两辆半挂卡车载有超 2 亿美元英伟达芯片，两名嫌疑人拒不认罪",
-     "link": "https://www.ithome.com/1/042/827.htm",
-     "pubDate": "Wed, 16 Dec 2026 07:48:49 GMT",
-     "summary": "IT之家 12 月 16 日消息，美国加州警方成功追回了两辆被盗的大型半挂卡车以及其中价值超 2 亿美元 （IT之家注：现汇率约合 13.41 亿元人民币） 的英伟达芯片，两名男子因涉嫌参与盗窃被捕。 加州方塔纳警察局（Fontana Police Department）公告显示，南加州内陆帝国（Inland Empire，简称 I.E .）地区多个执法机构联合调查了这起案件，成功追回价值超 2 亿美元的英伟达芯片。 此次调查始于当地时间 12 月 9 日。当时，加州安大略市警方接到一辆半挂卡车被盗的报案，随后警员在高速公路上发现了涉事车辆。车辆停下后，警方确认驾驶员为 25 岁的阿姆林德・辛",
-     "source": "IT之家",
-     "zh": "美国警方破获重大盗窃案：两辆半挂卡车载有超 2 亿美元英伟达芯片，两名嫌疑人拒不认罪"
-    },
-    {
      "title": "北京现代沧州工厂半价没人买",
      "link": "https://www.huxiu.com/article/4913980.html?f=rss",
      "pubDate": "Wed, 16 Dec 2026 15:48:34 +0800",
@@ -1745,52 +1801,12 @@
      "zh": "北京现代沧州工厂半价没人买"
     },
     {
-     "title": "小鹏集团官宣在香港成立研发中心：联动深圳、广州，主攻机器人和通用智能",
-     "link": "https://www.ithome.com/1/042/826.htm",
-     "pubDate": "Wed, 16 Dec 2026 07:47:41 GMT",
-     "summary": "IT之家 12 月 16 日消息，小鹏汽车官方今日宣布，小鹏集团正式在香港成立研发中心，目标打造小鹏最大国际研发枢纽。香港研发中心将联动深圳、广州， 聚焦机器人与通用智能两大方向 ，主攻前沿基础研究与高端算法研发。 据IT之家此前报道，在今年 3 月的业绩电话会议上，小鹏汽车董事长兼 CEO 何小鹏表示，2026 年开始，物理 AI 的技术进步将会极大地加速，物理 AI Agent 的量产应用开启，规模即将进入陡峭的增长曲线。公司将持续加大 AI 相关研发投入， 今年物理 AI 相关研发投入预计提升至 70 亿元 。 另外，在今年的两会期间，何小鹏还分享了自己对未来的思考： 2026 年将会是",
-     "source": "IT之家",
-     "zh": "小鹏集团官宣在香港成立研发中心：联动深圳、广州，主攻机器人和通用智能"
-    },
-    {
-     "title": "保时捷骆明楷：永远不会推出纯电动 911",
-     "link": "https://www.ithome.com/1/042/825.htm",
-     "pubDate": "Wed, 16 Dec 2026 07:44:56 GMT",
-     "summary": "IT之家 12 月 16 日消息，保时捷 CEO 骆明楷（Michael Leiters）在当地时间 12 月 11 日发布的保时捷官方专访中重申，911 永远不会完全电动化。 骆明楷表示，911 是保时捷整个公司的基石 —— 它独一无二的设计、持续的演进以及其背后的理念都使其与众不同。 八代以来，它始终保持着那份独特的跑车基因。正因如此，我才明确表示， 我们永远不会推出纯电动 911 。 它的架构之所以独特，是因为它打造了一款非常适合日常驾驶的跑车。而这正是我们在第九代车型中需要保留的。 目前，911 全系车型均搭载内燃机，其中部分版本配备了混动系统。除 2019 年推出的纯电动跑车 Tay",
-     "source": "IT之家",
-     "zh": "保时捷骆明楷：永远不会推出纯电动 911"
-    },
-    {
      "title": "“我花了一年时间与Anthropic员工交谈，这是他们所相信的”",
      "link": "https://www.huxiu.com/article/4913951.html?f=rss",
      "pubDate": "Wed, 16 Dec 2026 15:44:26 +0800",
      "summary": "本文来自微信公众号： ParaDaily ，作者: Jasmine Sun，&ldquo;I Spent a Year Talking to Anthropic Employees. Here&rsquo;s What They Believe&rdquo;.Source: The New York Times &middot; Opinion，Date: 2026.11.18，编译：ParaDaily，头图来自：AI生成 前言 如果把硅谷对 AGI 的信仰比作一种宗教，那么 OpenAI 的员工或许更像每周日去教堂的普通基督徒，而 Anthropic 的员工则更接近虔诚的福音派。 两者都相信",
      "source": "虎嗅",
      "zh": "“我花了一年时间与Anthropic员工交谈，这是他们所相信的”"
-    },
-    {
-     "title": "“全球最小英文文本转语音 AI 模型”：Phonon 4.5M 开源，iPhone 16 Pro 上实时系数可达 86.2x",
-     "link": "https://www.ithome.com/1/042/823.htm",
-     "pubDate": "Wed, 16 Dec 2026 07:43:54 GMT",
-     "summary": "IT之家 12 月 16 日消息，法国语音 AI 公司 Gradium 昨日（12 月 15 日）开源了 3 款超轻量级 Phonon 英文文本转语音（TTS）模型， 其中最小的下载体积确实只有 11.5 MB，声称是“全球最小的 TTS 模型”。 上述 3 款英文文本转语音（TTS）模型属于端侧模型，无需服务器和网络即可离线运行，可放进浏览器标签、手机或笔记本 CPU 中。 模型 参数量 q8 量化体积 全精度体积 内置音色 Phonon 4.5M 4.5M 11.5 MB 21.9 MB 9 种内置音色 Phonon 6.8M 6.8M 14.6 MB 26.2 MB 支持自定义 / 克隆",
-     "source": "IT之家",
-     "zh": "“全球最小英文文本转语音 AI 模型”：Phonon 4.5M 开源，iPhone 16 Pro 上实时系数可达 86.2x"
-    },
-    {
-     "title": "中国移动 03 星成功发射，主要用于开展手机宽带直连卫星等技术试验验证",
-     "link": "https://www.ithome.com/1/042/822.htm",
-     "pubDate": "Wed, 16 Dec 2026 07:42:39 GMT",
-     "summary": "IT之家 12 月 16 日消息，据央视新闻报道，北京时间 2026 年 12 月 16 日 11 时 21 分，我国太原卫星发射中心在山东日照附近海域使用力箭一号遥十六运载火箭， 成功将中国移动 03 星、泰景六号卫星发射升空 ，卫星顺利进入预定轨道，发射任务取得圆满成功。 中国移动官方介绍， 中国移动 03 星主要用于开展手机宽带直连卫星、卫星物联网和天地网络融合等技术试验验证 。 前期，工业和信息化部指导完成了相关卫星的国内频率协调，颁发了空间无线电台执照和无线电频率使用许可，为上述卫星的顺利发射提供了有力支撑。 据《科创板日报》报道 ，中国移动 03 星将搭载 星载基站 ，与今年发射的",
-     "source": "IT之家",
-     "zh": "中国移动 03 星成功发射，主要用于开展手机宽带直连卫星等技术试验验证"
-    },
-    {
-     "title": "《GTA6》XBOX 版玩家反馈 Bug：使用快速恢复后，终极版专属物品突然消失",
-     "link": "https://www.ithome.com/1/042/821.htm",
-     "pubDate": "Wed, 16 Dec 2026 07:40:48 GMT",
-     "summary": "IT之家 12 月 16 日消息，多名玩家近期在 Reddit 论坛反馈，XBOX Series X|S 版《GTA6》游戏存在一项 Bug，导致终极版专属内容突然消失。 这些玩家表示，他们在 XBOX Series X|S 使用快速恢复（IT之家注：Quick Resume）恢复此前挂起的游戏时，终极版专属的美发沙龙、改车店和服装店会从地图消失，玩家即使站在店门口也无法使用这些设施。部分终极版专属载具仍会出现在“飞车兄弟”应用中，但无法配送。 有玩家发现， 只需要彻底关闭游戏并重新启动就可以解决上述问题 。但另一名玩家表示，每次出现 Bug 他都得重新去大围栏 305 购买服装。 有玩家建议",
-     "source": "IT之家",
-     "zh": "《GTA6》XBOX 版玩家反馈 Bug：使用快速恢复后，终极版专属物品突然消失"
     },
     {
      "title": "红果不能大过抖音",
@@ -1825,14 +1841,6 @@
      "zh": "好莱坞电影中被杀死次数最多的人艾尔·梁去世，享年 74 岁"
     },
     {
-     "title": "半年关门、一年亏700万，餐秀是门好生意吗？",
-     "link": "https://www.huxiu.com/article/4913744.html?f=rss",
-     "pubDate": "Wed, 16 Dec 2026 15:30:00 +0800",
-     "summary": "1500平方米实景剧场，14米挑高，演员近80人，人均300元，开业一票难求。这两年，把一顿饭做成一场戏的重餐秀，成了餐饮圈最风光的风口。可风光退得比想象快。成都有店开业不到半年就关门、老板失联，乌鲁木齐一家硬撑一年半，亏掉700万，连扩张最快的连锁品牌，北京首店也歇了业。一平米装修6500元，一天最多三场，这门生意到底谁在赚钱？",
-     "source": "虎嗅",
-     "zh": "半年关门、一年亏700万，餐秀是门好生意吗？"
-    },
-    {
      "title": "加拿大尾程派送时效从4天涨到9天，回款周期被拉长该怎么调？",
      "link": "https://www.baijing.cn/question/639465",
      "pubDate": "Wed, 16 Dec 2026 07:27:40 +0000",
@@ -1863,14 +1871,6 @@
      "summary": "Financial Times : Sources: since Anthropic's crackdown, Chinese traders have enlisted intermediaries, many in Southeast Asia, to open and resell Claude accounts to Chinese buyers &nbsp; &mdash;&nbsp; A global network of bootleggers has sprung up to allow Chinese companies to access Anthropic's Claud",
      "source": "Techmeme",
      "zh": "资料来源：自 Anthropic 镇压以来，中国交易商已聘请中介机构（其中许多位于东南亚）向中国买家开设和转售 Claude 账户（《金融时报》）"
-    },
-    {
-     "title": "明亚保险或第三次“易主”，还剩多少独立性？",
-     "link": "https://www.huxiu.com/article/4913972.html?f=rss",
-     "pubDate": "Wed, 16 Dec 2026 15:07:21 +0800",
-     "summary": "本文来自微信公众号： 正经社 ，作者：智者正叔 12月11日，第一财经报道，控股股东太盟投资集团（PAG）正在就转让所持明亚股份，与英国保诚集团洽谈。保诚的答复是“不对市场传言和猜测发表评论”，太盟没有回应，价格、比例、时间表，一样都没有披露。 正经社分析师发现，报道里有一句更值得关注的话，创始人杨臣不认可这笔交易。理由是保诚一旦控股，明亚就不再是那个“代表客户去跟保险公司谈”的第三方，而会陷入“精神撕裂”。 把明亚22年的履历摊开看，这件事其实并不突然，它的控股权已经被交易过两次，每一次都以上一轮的价格为起点往上加，第一次在合同里给“独立”留了位置，独立的是表决权委托，而第二次创始人已经没有",
-     "source": "虎嗅",
-     "zh": "明亚保险或第三次“易主”，还剩多少独立性？"
     },
     {
      "title": "阿联酋独立站COD素材本地化后转化反而掉了，是内容方向错了还是投放人群不对？",
@@ -1943,14 +1943,6 @@
      "summary": "近期 Anthropic 创始人、CEO 达里奥·阿莫代伊在做客《60 分钟》的深度专访，在访谈中，他直面递归自我改进、密码安全、AI 末日论、监管博弈等行业最议题。",
      "source": "钛媒体",
      "zh": "Anthropic 创始人深度访谈：AI 命运看人类选择"
-    },
-    {
-     "title": "当白领担心被AI取代，水管工已经用AI接单了",
-     "link": "https://www.tmtpost.com/8242938.html",
-     "pubDate": "Wed, 16 Dec 2026 14:33:27 +0800",
-     "summary": "美国水管工用AI接单，印度草编作坊接到1500万卢比海外订单，失业后的香皂制作者每月花20美元组建AI团队。那些看似与AI八竿子打不着的小生意，正在发生什么变化？",
-     "source": "钛媒体",
-     "zh": "当白领担心被AI取代，水管工已经用AI接单了"
     }
    ]
   },
@@ -2217,12 +2209,36 @@
      "zh": "美股重演2018年圣诞暴跌？摩根大通警告：美联储“救市底线”抬高 ，坚定做多美元"
     },
     {
+     "title": "Caesarstone files for Chapter 11 bankruptcy, secures up to $35M in DIP financing",
+     "link": "https://seekingalpha.com/news/4683130-caesarstone-files-for-chapter-11-bankruptcy-secures-up-to-35m-in-dip-financing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 16 Dec 2026 03:02:44 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Caesarstone 根据美国破产法第 11 章申请破产，获得高达 3500 万美元的 DIP 融资"
+    },
+    {
      "title": "Tecogen jumps 10% after $150M AI infrastructure financing partnership",
      "link": "https://seekingalpha.com/news/4683113-tecogen-jumps-10-after-150m-ai-infrastructure-financing-partnership?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 16 Dec 2026 02:59:10 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Tecogen 在 1.5 亿美元的人工智能基础设施融资合作伙伴关系后股价上涨 10%"
+    },
+    {
+     "title": "豆包手机，生不逢时",
+     "link": "http://www.eeo.com.cn/2026/1216/1128071.shtml",
+     "pubDate": "Wed, 16 Dec 2026 15:59:00 +0800",
+     "summary": "佘宗明/文 曾被不少人寄予“重新定义AI（人工智能）时代手机”厚望的豆包手机，走到了尽头。&nbsp; 12月14日，豆包手机助手发布公告称，于当晚22时正式下线系统级智能体服务，涉及努比亚M153与NaviX Ultra两款机型。此时距离NaviX Ultra以“全球首款量产AI智能体手机”名头开售，尚不足三个月。&nbsp; 豆包手机终究没能逆势扛下去。回...",
+     "source": "经济观察网",
+     "zh": "豆包手机，生不逢时"
+    },
+    {
+     "title": "保时捷骆明楷：永远不会推出纯电动 911",
+     "link": "https://finance.eastmoney.com/news/1354,202612163956860265.html",
+     "pubDate": "Wed, 16 Dec 2026 15:58:42 +0800",
+     "summary": "12 月 16 日消息，保时捷 CEO 骆明楷（Michael Leiters）在当地时间 12 月 11 日发布的保时捷官方专访中重申，911 永远不会完全电动化。 骆明楷表示，911 是保时捷整个公司的基石 —— 它独一无二的设计、持续的演进以及其背后的理念都使其与众不同。 八代以来，它始终保持着那份独特的跑车基因。正因如此，我才明确表示， 我们永远不会推出纯电动 911 。 它的架构之所以独特，是因为它打造了一款非常适合日常驾驶的跑车。而这正是我们在第九代车型中需要保留的。 目前，911 全系车型均搭载内燃机，其中部分版本配备了混动系统。除 2019 年推出的纯电动跑车 Taycan 外",
+     "source": "东方财富股票",
+     "zh": "保时捷骆明楷：永远不会推出纯电动 911"
     },
     {
      "title": "比特币今年跌超50% 跑输黄金、股票、大宗商品所有主流资产！",
@@ -2281,22 +2297,6 @@
      "zh": "尾盘异动！603040，直线封涨停！"
     },
     {
-     "title": "外交部：中方将建设新兴技术治理联合研究中心",
-     "link": "https://finance.eastmoney.com/news/1345,202612163956845415.html",
-     "pubDate": "Wed, 16 Dec 2026 15:38:45 +0800",
-     "summary": "12月16日，外交部发言人郭嘉昆主持例行记者会。有记者提问：中美两国是否就新的AI管控措施达成一致？ 郭嘉昆表示，中方将建设新兴技术治理联合研究中心，我们欢迎二十国集团的成员积极参与。 （文章来源：央视新闻客户端）",
-     "source": "东方财富资讯",
-     "zh": "外交部：中方将建设新兴技术治理联合研究中心"
-    },
-    {
-     "title": "中美是否就关税、稀土等问题的休战延长达成协议？外交部回应",
-     "link": "https://finance.eastmoney.com/news/1345,202612163956842373.html",
-     "pubDate": "Wed, 16 Dec 2026 15:37:27 +0800",
-     "summary": "12月16日，外交部发言人郭嘉昆主持例行记者会。《 纽约时报 》记者提问，中美双方是否就关税、 稀土 及其他贸易问题的休战延长至明年1月10日之后达成任何协议？ “具体问题建议向中方主管部门询问。”郭嘉昆指出，中美双方应当共同落实好两国元首达成的重要共识，维护中美经贸关系稳定发展态势。 （文章来源：澎湃新闻）",
-     "source": "东方财富资讯",
-     "zh": "中美是否就关税、稀土等问题的休战延长达成协议？外交部回应"
-    },
-    {
      "title": "Whitecap Resources declares CAD 0.0617 dividend",
      "link": "https://seekingalpha.com/news/4683126-whitecap-resources-declares-cad-0_0617-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 16 Dec 2026 02:36:34 -0500",
@@ -2337,14 +2337,6 @@
      "zh": "国家卫生健康委印发“十五五”大型医用设备配置的规划数量和标准"
     },
     {
-     "title": "马斯克回应！Optimus被曝明年上岗清洁Cybercab 人形机器人应用场景再拓展",
-     "link": "https://stock.eastmoney.com/news/11228,202612163956833662.html",
-     "pubDate": "Wed, 16 Dec 2026 15:27:42 +0800",
-     "summary": "除了进厂打工和做家务，人形 机器人 还能有哪些应用场景？ 今日， 特斯拉 投资者兼财经自媒体创作者Dave Lee在社交平台X上爆料称，明年 Optimus人形 机器人 将在私人超级充电站为Cybercab提供清洁服务 。叠加Cybercab明年的大规模落地推广，届时场面会非常壮观，不少人都会被Cybercab带来的出色体验惊艳到。 随后，马斯克对该推文作出了回复：“100分”。 这被市场解读为， Optimus的应用场景，或即将延伸至 特斯拉 Robotaxi车队的日常运维中。 日前， 特斯拉 官方充电账号官宣，于得克萨斯州奥斯汀投用两座专属Robotaxi车队的私人超级充电站。共设有120",
-     "source": "东方财富资讯",
-     "zh": "马斯克回应！Optimus被曝明年上岗清洁Cybercab 人形机器人应用场景再拓展"
-    },
-    {
      "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
      "link": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
      "pubDate": "Wed, 16 Dec 2026 07:26:47 GMT",
@@ -2377,14 +2369,6 @@
      "zh": "消息人士称，英伟达的黄承认与更多外国人有染"
     },
     {
-     "title": "早盘“易中天”大涨带动反弹 午后A股却回落翻绿！原因找到了",
-     "link": "https://stock.eastmoney.com/news/11215,202612163956834917.html",
-     "pubDate": "Wed, 16 Dec 2026 15:22:01 +0800",
-     "summary": "12月16日，三大指数集体冲高回落，创业板指、深成指午后涨幅收窄，沪指、科创50指数收绿。截至收盘， 沪指跌0.15%，深成指涨0.32%，创业板指涨1.29% 。 盘面上，CPO、 机器人 、 半导体 表现活跃， 锂 电池 板块走强。下跌方面，大消费板块走弱， 旅游酒店 、零售方向领跌。 全市场 超3900只个股下跌 。沪深两市成交额 1.4万亿元 ，较上一个交易日放量502亿。 众所周知，A股本轮反弹始于11月27日。当天，双创指数携手大涨，取得了迄今为止的主要涨幅。 对资金而言，尽管创业板指与科创50还对应“海外链”和“国产线”两个不同方向，但11月27日的盘口说明——笼统地看，“大科技",
-     "source": "东方财富资讯",
-     "zh": "早盘“易中天”大涨带动反弹 午后A股却回落翻绿！原因找到了"
-    },
-    {
      "title": "K-Bro Linen declares CAD 0.10 dividend",
      "link": "https://seekingalpha.com/news/4683125-k-bro-linen-declares-cad-0_10-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 16 Dec 2026 02:21:32 -0500",
@@ -2409,30 +2393,6 @@
      "zh": "中国称特朗普和习近平同意在芯片方面“合作”"
     },
     {
-     "title": "全球利率明年将大转向？市场身处“加息月” 心系“降息年”！",
-     "link": "https://forex.eastmoney.com/news/11142,202612163956833564.html",
-     "pubDate": "Wed, 16 Dec 2026 15:11:19 +0800",
-     "summary": "财联社周二曾介绍过，不出意外的话，本月很可能将载入全球货币政策的史册：美联储、英国央行、欧洲央行(早期以德国央行为统计样本)与日本央行将史上首次在同一个月内携手加息。 然而，很有意思的是，在这个G4央行一同采取紧缩行动的 “加息月” ，金融市场的参与者却似乎有些“身在曹营心在汉”——人们并没有被各主要央行的加息行动所唬住， 随着油价大幅下跌以及各国经济在更高借贷成本的重压下举步维艰，全球债券收益率的普遍下行反而显露出，不少市场人士正积极地对明年潜在的降息做起准备…… 越来越多的迹象显示，不少交易员正试图押注哪些央行将最快逆转今年令人痛苦的加息进程——它们中的许多人正大举买入澳大利亚和挪威等国的",
-     "source": "东方财富资讯",
-     "zh": "全球利率明年将大转向？市场身处“加息月” 心系“降息年”！"
-    },
-    {
-     "title": "上交所：加强IPO、再融资、融资融券等逆周期调节 积极推动中长期资金入市",
-     "link": "https://finance.eastmoney.com/news/1345,202612163956828490.html",
-     "pubDate": "Wed, 16 Dec 2026 15:10:13 +0800",
-     "summary": "近日，上海证券交易所党委书记、理事长邱勇主持召开党委会议，深入学习中央经济工作会议精神，落实国务院常务会议和全国金融系统工作会议要求，传达学习证监会党委工作部署，研究贯彻落实举措。 会议认为，习近平总书记在中央经济工作会议上的重要讲话，高屋建瓴、思想深邃、内涵丰富，系统阐述了抓好经济工作的一系列重大理论和实践问题，具有很强的政治性、思想性、前瞻性、指导性，为做好明年和今后一个时期的经济工作指明了前进方向，提供了根本遵循。 会议指出，今年以来，以习近平同志为核心的党中央团结带领全党全国各族人民锐意进取、攻坚克难，推动经济稳健前行，动能向新、结构向优态势更趋明显，新质生产力引领带动作用增强，经济社",
-     "source": "东方财富资讯",
-     "zh": "上交所：加强IPO、再融资、融资融券等逆周期调节 积极推动中长期资金入市"
-    },
-    {
-     "title": "UK inflation holds at 3.6% in November, below expectations",
-     "link": "https://seekingalpha.com/news/4683122-uk-inflation-holds-at-36-in-november-below-expectations?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 16 Dec 2026 02:09:03 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "英国11月通胀维持在3.6%，低于预期"
-    },
-    {
      "title": "字节发布Seedance2.6等新品，梁汝波：将长期、坚定地投入企业服务",
      "link": "http://www.eeo.com.cn/2026/1216/1127882.shtml",
      "pubDate": "Wed, 16 Dec 2026 14:52:26 +0800",
@@ -2447,6 +2407,38 @@
      "summary": "国家税务总局最新数据显示，今年1—11月，我国职工基本医疗保险缴费收入2.22万亿元，同比增长6.9%；职工缴费人数达2.75亿人，同比增长1.6%。",
      "source": "经济观察网",
      "zh": "国家税务总局：1—11月我国职工医保费收入同比增长6.9%"
+    },
+    {
+     "title": "巴菲特遗嘱全文曝光：99%财富捐慈善，严禁轻易抛售伯克希尔，1.2亿私人信托建议90%买标普、10%配短债！",
+     "link": "https://wallstreetcn.com/articles/3788228",
+     "pubDate": "Wed, 16 Dec 2026 14:33:17 +0800",
+     "summary": "12月1日，96岁的沃伦·巴菲特谢幕离场；10天后，他生前签署的26页最后遗嘱正式解封。没有神秘的离岸黑箱，也没有繁复的避税迷宫，这位执掌近1600亿美元财富帝国的投资巨匠，用人生最后一份公开契约，交出了关于慈善散财、筹码锁定与被动投资的终极答卷。 千亿身家去向上，巴菲特兑现99%以上裸捐承诺，将全部伯克希尔·哈撒韦股票注入新设的家族基金会，交由三名子女在20年内散尽，盖茨基金会分文未得 。为封死遗产清算期的砸盘隐患，遗嘱严令非到“最后手段”禁售一股伯克希尔，要求尽可能久持A类股并保留两个董事席位护航公司治理。 对家人与身边人的安排则克制而精明：三名子女每人仅直分2000万美元现金，总部合资格",
+     "source": "华尔街见闻",
+     "zh": "巴菲特遗嘱全文曝光：99%财富捐慈善，严禁轻易抛售伯克希尔，1.2亿私人信托建议90%买标普、10%配短债！"
+    },
+    {
+     "title": "美银调查：三大恐慌指标全部未达标，基金经理反而越跌越买",
+     "link": "https://wallstreetcn.com/articles/3788155",
+     "pubDate": "Wed, 16 Dec 2026 14:20:57 +0800",
+     "summary": "在市场已进入调整、美联储再度加息、AI数据中心建设传出停工消息的背景下，全球基金经理非但没有减仓，反而在12月大幅加码股票。美国银行策略师Michael Hartnett此前设定的三项\"恐慌门槛\"无一达到，令其坚持维持避险立场。 美国银行12月基金经理月度调查显示，全球股票净超配比例从41%跃升至51%，现金持仓从3.6%降至3.5%，创8月以来新低，仅4%的受访者预计经济硬着陆。 这三项指标均与Hartnett所设定的\"可以入场买恐慌\"的阈值背道而驰——他要求现金升破4%、股票超配降至25%以下、硬着陆预期升至20%，三项条件无一满足。 Hartnett在调查报告中写道，基金经理情绪仍偏多而",
+     "source": "华尔街见闻",
+     "zh": "美银调查：三大恐慌指标全部未达标，基金经理反而越跌越买"
+    },
+    {
+     "title": "火箭助推器不再一次性丢弃！SpaceX本周末“双回收”可能成为新里程碑",
+     "link": "https://wallstreetcn.com/articles/3788223",
+     "pubDate": "Wed, 16 Dec 2026 14:19:01 +0800",
+     "summary": "SpaceX计划本周日（12月20日）美东时间下午4时从Starbase发射星舰第16次飞行任务（Flight 16）， 同时尝试回收飞船与助推器 。大摩认为，若成功，将是人类历史上首次完整回收一枚轨道级运载火箭的全部组件。 此次任务的核心看点在于助推器回收。 第15次飞行中，助推器因燃料储量不足自动中止回收程序，SpaceX随后对助推器进行了调整， 增加了备用推进剂储量 。 据追风交易台消息，摩根士丹利分析师Adam Jonas在12月15日发布的研报中指出，市场对Flight 15的反应较为平淡，投资者未必能充分理解此次任务的技术意义，但这一进展对SpaceX迈向 2027年全面快速复用 ",
+     "source": "华尔街见闻",
+     "zh": "火箭助推器不再一次性丢弃！SpaceX本周末“双回收”可能成为新里程碑"
+    },
+    {
+     "title": "How should Europe deal with a mercantilist China?",
+     "link": "https://www.ft.com/content/03583f89-f8b2-4b82-8fc3-ee14fea4a323?syn-25a6b1a6=1",
+     "pubDate": "Wed, 16 Dec 2026 05:00:25 GMT",
+     "summary": "The EU response to the flexing of Chinese economic muscle cannot be purely defensive",
+     "source": "Financial Times",
+     "zh": "欧洲应该如何应对重商主义的中国？"
     }
    ]
   },

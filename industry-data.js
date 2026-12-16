@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/17 04:06:48",
+ "generated_at": "2026/12/17 04:12:24",
  "recent_days": 7,
  "industries": [
   {
@@ -1482,6 +1482,14 @@ window.INDUSTRY_DATA = {
      "zh": "Rocket Lab Wins $591M Viasat Order for 160 Flatellites"
     },
     {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "pubDate": "Mon, 14 Dec 2026 22:58:33 +0000",
+     "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week"
+    },
+    {
      "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
      "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
      "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
@@ -1496,6 +1504,14 @@ window.INDUSTRY_DATA = {
      "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
+    },
+    {
+     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+     "link": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+     "pubDate": "Sun, 13 Dec 2026 13:23:52 +0000",
+     "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC"
     },
     {
      "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
@@ -1514,36 +1530,20 @@ window.INDUSTRY_DATA = {
      "zh": "What comes next for the Space Development Agency"
     },
     {
+     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
+     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
+     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
+     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
+    },
+    {
      "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
      "link": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
      "pubDate": "Fri, 11 Dec 2026 02:11:23 +0000",
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
-    },
-    {
-     "title": "Space Force targets budget and procurement rules in next phase of reforms",
-     "link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
-     "pubDate": "Thu, 10 Dec 2026 15:36:06 +0000",
-     "summary": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress. The post Space Force targets budget and procurement rules in next phase of reforms appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "Space Force targets budget and procurement rules in next phase of reforms"
-    },
-    {
-     "title": "A new test for Space Force acquisition",
-     "link": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
-     "pubDate": "Thu, 10 Dec 2026 15:03:03 +0000",
-     "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A new test for Space Force acquisition appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "A new test for Space Force acquisition"
-    },
-    {
-     "title": "SpaceX launches classified payload for the National Reconnaissance Office",
-     "link": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
-     "pubDate": "Thu, 10 Dec 2026 02:03:43 +0000",
-     "summary": "The NROL-53 mission saw a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base occurred at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches classified payload for the National Reconnaissance Office"
     }
    ]
   },
@@ -1802,60 +1802,12 @@ window.INDUSTRY_DATA = {
      "zh": "豆包手机核心功能下线：AI想接管手机，为什么这么难？"
     },
     {
-     "title": "Missouri governor declares state of emergency over escalating cyber threats",
-     "link": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
-     "pubDate": "Wed, 16 Dec 2026 19:22:42 +0000",
-     "summary": "Article URL: https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further Comments URL: https://news.ycombinator.com/item?id=50924605 Points: 36 # Comments: 13",
-     "source": "Hacker News",
-     "zh": "Missouri governor declares state of emergency over escalating cyber threats"
-    },
-    {
-     "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-     "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-     "pubDate": "Wed, 16 Dec 2026 19:19:40 +0000",
-     "summary": "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 25 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Tapping Don't Allow did not stop an app from accessing camera in iOS"
-    },
-    {
-     "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-     "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-     "pubDate": "Wed, 16 Dec 2026 19:15:05 +0000",
-     "summary": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html Comments URL: https://news.ycombinator.com/item?id=50924467 Points: 21 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude"
-    },
-    {
-     "title": "Show HN: A relief map you can pour water on",
-     "link": "https://tactile.earth/cloudburst/",
-     "pubDate": "Wed, 16 Dec 2026 19:01:09 +0000",
-     "summary": "Find your hometown and grow a cloud above it. Then watch the rain trickle down the relief map. Built with Mapbox/OSM Comments URL: https://news.ycombinator.com/item?id=50924255 Points: 13 # Comments: 5",
-     "source": "Hacker News",
-     "zh": "Show HN: A relief map you can pour water on"
-    },
-    {
-     "title": "The End of Anna's Archive",
-     "link": "https://annas-archive.gl/",
-     "pubDate": "Wed, 16 Dec 2026 18:58:40 +0000",
-     "summary": "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 494 # Comments: 95",
-     "source": "Hacker News",
-     "zh": "The End of Anna's Archive"
-    },
-    {
      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
      "pubDate": "Wed, 16 Dec 2026 18:47:34 +0000",
      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
      "source": "Ars Technica",
      "zh": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools"
-    },
-    {
-     "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-     "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-     "pubDate": "Wed, 16 Dec 2026 18:45:47 +0000",
-     "summary": "Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 40 # Comments: 10",
-     "source": "Hacker News",
-     "zh": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken"
     },
     {
      "title": "Apple is scaling back Vision Pro sales, with online pickup unavailable at 99% of US stores; retail staff: Apple seems set to sell it only until supplies run out (Mark Gurman/Bloomberg)",
@@ -2008,6 +1960,54 @@ window.INDUSTRY_DATA = {
      "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
      "source": "Ars Technica",
      "zh": "Everyone's pivoting to military space—except this deep space startup"
+    },
+    {
+     "title": "欧盟成员国同意启动自己的载人航天项目",
+     "link": "https://www.solidot.org/story?sid=86187",
+     "pubDate": "Wed, 16 Dec 2026 22:20:12 +0800",
+     "summary": "欧盟成员国同意启动自己的载人航天项目。周二 ESA 召集的成员国部长级会议批准了一项 2.6 亿欧元的启动资金。这笔资金原本是为与 NASA 的联合项目所预留的，但由于预算削减以及美国特朗普政府政策的转变，联合项目现已搁置。这笔拨款代表着为期十年的欧洲载人航天计划的第一阶段。该计划总耗资将达到 100 亿欧元，旨在减少欧洲在载人航天上对美国的依赖，加强欧洲在月球的存在感，为未来开展火星机器人探测任务做准备。欧洲此前从未独立将宇航员送入太空。ESA 局长 Josef Aschbacher 表示这是一个历史性的决定。",
+     "source": "Solidot",
+     "zh": "欧盟成员国同意启动自己的载人航天项目"
+    },
+    {
+     "title": "张忠谋谈 AI：不是泡沫，但要控制",
+     "link": "https://www.tmtpost.com/8242853.html",
+     "pubDate": "Wed, 16 Dec 2026 22:07:56 +0800",
+     "summary": "“全球化已死”，如今几乎没有人再否认。",
+     "source": "钛媒体",
+     "zh": "张忠谋谈 AI：不是泡沫，但要控制"
+    },
+    {
+     "title": "My Pay Package Shrinks From RMB 2 million to RMB 600,000 in a Year",
+     "link": "https://www.tmtpost.com/8243822.html",
+     "pubDate": "Wed, 16 Dec 2026 21:58:08 +0800",
+     "summary": "A doctoral degree holder from a top-tier university once received a job offer from ByteDance, with an annual salary of 2 million yuan. After extending her doctoral studies by one year, the only offer she received came from a small autonomous-driving company, with her annual salary dropping to 600,00",
+     "source": "钛媒体",
+     "zh": "My Pay Package Shrinks From RMB 2 million to RMB 600,000 in a Year"
+    },
+    {
+     "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
+     "link": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
+     "pubDate": "Wed, 16 Dec 2026 13:57:42 +0000",
+     "summary": "Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far.",
+     "source": "WIRED",
+     "zh": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA"
+    },
+    {
+     "title": "尼安德特人曾用赭石处理兽皮",
+     "link": "https://www.solidot.org/story?sid=86186",
+     "pubDate": "Wed, 16 Dec 2026 20:58:41 +0800",
+     "summary": "考古学家在三件距今 51,000 年的皮革加工工具上发现了红赭石留下的痕迹。这表明生活在今天德国境内的尼安德特人曾使用赭石处理兽皮——可能是为延长兽皮使用寿命，使其在冰河时代能更好抵御潮湿，或者可能只是为了美观。尼安德特人会使用多种骨制工具加工皮革，还会收集赭石。这是考古学家首次发现尼安德特人将这两者结合使用的直接证据。赭石具有抗菌作用，它能形成一层保护膜，延长皮革使用寿命，即便在更新世北欧潮湿的气候条件下，也能防止皮革腐烂或发霉。它还能提供一定的防水性能——对于一件旨在让使用者在真正的冰河时代保温的衣物而言，这一特性非常有帮助。",
+     "source": "Solidot",
+     "zh": "尼安德特人曾用赭石处理兽皮"
+    },
+    {
+     "title": "四个月干到行业第一，豆包工作没有什么魔法",
+     "link": "https://www.tmtpost.com/8243539.html",
+     "pubDate": "Wed, 16 Dec 2026 20:25:58 +0800",
+     "summary": "没有什么一夜改写行业的奇迹，不过是别人还在PPT里画Agent的终局，豆包工作先弯下腰，替打工人和老板把眼前最烦人的活干了。",
+     "source": "钛媒体",
+     "zh": "四个月干到行业第一，豆包工作没有什么魔法"
     }
    ]
   },
@@ -2266,6 +2266,30 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Cohu climbs 8% as chip stocks rally broadly",
+     "link": "https://seekingalpha.com/news/4683513-cohu-climbs-8-percent-as-chip-stocks-rally-broadly?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 16 Dec 2026 15:08:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Cohu climbs 8% as chip stocks rally broadly"
+    },
+    {
+     "title": "Rambus climbs 7% as semiconductor shares rally",
+     "link": "https://seekingalpha.com/news/4683508-rambus-climbs-7-as-semiconductor-shares-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 16 Dec 2026 15:07:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Rambus climbs 7% as semiconductor shares rally"
+    },
+    {
+     "title": "Flex continues recent upswing, climbs 8%",
+     "link": "https://seekingalpha.com/news/4683529-flex-continues-recent-upswing-climbs-8?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 16 Dec 2026 15:05:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Flex continues recent upswing, climbs 8%"
+    },
+    {
      "title": "Options Action: A massive trade just happened in Anthropic",
      "link": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
      "pubDate": "Wed, 16 Dec 2026 20:02:07 GMT",
@@ -2322,14 +2346,6 @@ window.INDUSTRY_DATA = {
      "zh": "Extreme Networks climbs 8% alongside broad tech rally"
     },
     {
-     "title": "Cleveland-Cliffs upgraded at Goldman Sachs on outlook for higher-for-longer steel prices",
-     "link": "https://seekingalpha.com/news/4683503-cleveland-cliffs-upgraded-at-goldman-sachs-on-outlook-for-higher-for-longer-steel-prices?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 16 Dec 2026 14:52:52 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Cleveland-Cliffs upgraded at Goldman Sachs on outlook for higher-for-longer steel prices"
-    },
-    {
      "title": "美国财长贝森特表示：人工智能基础设施建设可能放缓",
      "link": "https://finance.eastmoney.com/news/1360,202612173957258886.html",
      "pubDate": "Thu, 17 Dec 2026 03:41:47 +0800",
@@ -2360,22 +2376,6 @@ window.INDUSTRY_DATA = {
      "summary": "美国财长贝森特表示，美国2026年经济增长率将达到3%。 （文章来源：财联社）",
      "source": "东方财富股票",
      "zh": "美国财长贝森特表示：美国2026年经济增长率将达到3%"
-    },
-    {
-     "title": "Large-cap REITs with weak momentum grades: GLPI, VICI lead double-digit decliners",
-     "link": "https://seekingalpha.com/news/4683344-large-cap-reits-with-weak-momentum-grades-glpi-vici-lead-double-digit-decliners?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 16 Dec 2026 14:30:40 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Large-cap REITs with weak momentum grades: GLPI, VICI lead double-digit decliners"
-    },
-    {
-     "title": "Sign of the times? Fast-fashion Inditex passes luxury player LVMH in market cap",
-     "link": "https://seekingalpha.com/news/4683317-sign-of-the-times-fast-fashion-inditex-passes-luxury-player-lvmh-in-market-cap?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 16 Dec 2026 14:29:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Sign of the times? Fast-fashion Inditex passes luxury player LVMH in market cap"
     },
     {
      "title": "5000亿合作首笔？Anthropic据称洽谈170亿美元债务融资购买英伟达芯片",
@@ -2410,12 +2410,12 @@ window.INDUSTRY_DATA = {
      "zh": "存储芯片，将迎暴跌？最新预测→"
     },
     {
-     "title": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
+     "title": "Missed retirement withdrawals cost Americans over $1 billion a year. Here’s an easy fix.",
      "link": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
      "pubDate": "Wed, 16 Dec 2026 19:12:00 GMT",
      "summary": "A missed RMD costs the average person more than $1,000 in IRS penalties that could be avoided.",
      "source": "MarketWatch",
-     "zh": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix."
+     "zh": "Missed retirement withdrawals cost Americans over $1 billion a year. Here’s an easy fix."
     },
     {
      "title": "Here’s how to get your spark back at work",
@@ -2429,7 +2429,7 @@ window.INDUSTRY_DATA = {
      "title": "美股三大指数震荡上涨 费城半导体指数涨超5% 国际油价走强、金银价格下挫",
      "link": "https://finance.eastmoney.com/news/1345,202612163957182491.html",
      "pubDate": "Thu, 17 Dec 2026 03:00:07 +0800",
-     "summary": "美东时间周三，美股三大指数震荡上涨，截至发稿，道琼斯指数涨0.71%，标普500指数涨1.29%， 纳斯达克 综合 指数涨1.65%。 芯片板块涨幅居前， 截至发稿， 费城 半导体 指数涨超5%。个股方面，Cerebras涨14.21%， 希捷科技 涨8.93%， 西部数据 涨8.27%，ARM涨9.26%，AMD涨8.74%， 美光科技 涨7.71%。消息面上， 美光科技 宣布与 苹果 达成战略合作，将为 苹果 自研5G蜂窝基带芯片供应LPDDR5X内存，相关产品将在美光位于美国弗吉尼亚州马纳萨斯的工厂生产，预计2028年投产。 商品市场方面，国际油价走强、金银价格下挫，截至发稿，布伦特原油",
+     "summary": "美东时间周三，美股三大指数震荡上涨，截至发稿，道琼斯指数涨0.62%，标普500指数涨1.26%， 纳斯达克 综合 指数涨1.69%。 芯片板块涨幅居前， 截至发稿， 费城 半导体 指数涨超6%。个股方面，Cerebras涨15.39%， 希捷科技 涨10.76%， 西部数据 涨10.49%，ARM涨9.43%，AMD涨9.16%， 美光科技 涨8.01%。消息面上， 美光科技 宣布与 苹果 达成战略合作，将为 苹果 自研5G蜂窝基带芯片供应LPDDR5X内存，相关产品将在美光位于美国弗吉尼亚州马纳萨斯的工厂生产，预计2028年投产。 商品市场方面，国际油价走强、金银价格下挫，截至发稿，布伦特",
      "source": "东方财富资讯",
      "zh": "美股三大指数震荡上涨 费城半导体指数涨超5% 国际油价走强、金银价格下挫"
     },
@@ -2482,28 +2482,28 @@ window.INDUSTRY_DATA = {
      "zh": "Trump made a fortune in crypto. Now billions in family wealth are evaporating"
     },
     {
-     "title": "支付牌照缩至150张 年内13家机构“离场”",
-     "link": "http://www.eeo.com.cn/2026/1217/1128530.shtml",
-     "pubDate": "Thu, 17 Dec 2026 01:52:16 +0800",
-     "summary": "12月15日，江苏爱心消费支付服务有限公司（以下简称“爱心消费支付”）发布公告称，公司因支付牌照即将到期，决定进行业务发展战略的调整，即日起停止售卡和线下特约商户消费。所有线下特约商户未结款项将在公告后3个工作日内全部结清。不同于直接申请注销牌照或是等待续展审查结果，这家预付卡类持牌支付机构选择提前收缩业务、平稳处置存量资金。 公开资料显示，爱心消费支付（原常州市爱心消费经纪服务有限公司更名）...",
-     "source": "经济观察网",
-     "zh": "支付牌照缩至150张 年内13家机构“离场”"
-    },
-    {
-     "title": "第二批个人养老金“固收+”基金陆续登场",
-     "link": "http://www.eeo.com.cn/2026/1217/1128529.shtml",
-     "pubDate": "Thu, 17 Dec 2026 01:52:14 +0800",
-     "summary": "个人养老金基金市场迎来新一轮产品扩容。自9月底首批26只“固收+”基金增设养老Y份额后，12月份以来，多家公募基金先后披露旗下二级债基增设养老Y份额。 12月16日，嘉实基金发布关于嘉实双利债券型证券投资基金增加Y类基金份额类别并修改基金合同、托管协议的公告；12月15日，景顺长城基金发布公告称，旗下景顺长城稳健增益债券型证券投资基金增设Y类基金份额，并同步修订基金合同、托管协议部分条款。此前，还有万家基金...",
-     "source": "经济观察网",
-     "zh": "第二批个人养老金“固收+”基金陆续登场"
-    },
-    {
      "title": "豆包的生态攻防战",
      "link": "https://wallstreetcn.com/articles/3788280",
      "pubDate": "Thu, 17 Dec 2026 01:26:08 +0800",
      "summary": "字节跳动的豆包大模型家族再度扩容。 12月16日，在上海举办的火山引擎FORCE原动力大会上，字节跳动发布了新一代视频生成模型Seedance 2.6、语言模型Seed 2.2 Turbo以及世界模型Seed-World 1.0 Preview等。 据火山引擎总裁谭待介绍，豆包大模型最新日均Tokens调用量已达400万亿，同比增长6倍。截至11月底，字节跳动大模型业务ARR（年度经常性收入）突破500亿元。 首次现场出席FORCE大会的字节跳动CEO梁汝波则带来了另一组数据： 上线不足4个月，豆包工作日活跃用户数已突破1200万，与飞书的企业客户ARR合计超过65亿元。 作为今年下半年才加入",
      "source": "华尔街见闻",
      "zh": "豆包的生态攻防战"
+    },
+    {
+     "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+     "link": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
+     "pubDate": "Wed, 16 Dec 2026 16:36:33 GMT",
+     "summary": "Ships suffer one of the heaviest weeks of attacks since US and Israel launched the latest war",
+     "source": "Financial Times",
+     "zh": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade"
+    },
+    {
+     "title": "Top Fed official warns of threat to financial stability from AI boom",
+     "link": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
+     "pubDate": "Wed, 16 Dec 2026 16:29:09 GMT",
+     "summary": "Michelle Bowman, vice-chair for supervision, warns equities could tumble if returns on tech investments fall short",
+     "source": "Financial Times",
+     "zh": "Top Fed official warns of threat to financial stability from AI boom"
     }
    ]
   },

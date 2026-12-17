@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/18 03:27:52",
+ "generated_at": "2026/12/18 03:50:13",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Small pipes could be a big business—if Autofac can automate it",
+     "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+     "pubDate": "Thu, 17 Dec 2026 19:30:32 +0000",
+     "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one?",
+     "source": "TechCrunch AI",
+     "zh": "Small pipes could be a big business—if Autofac can automate it"
+    },
     {
      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -71,14 +79,6 @@
      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
      "source": "OpenAI",
      "zh": "Global post-election report"
-    },
-    {
-     "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-     "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-     "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
-     "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-     "source": "TechCrunch AI",
-     "zh": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation"
     },
     {
      "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
@@ -609,6 +609,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
+     "link": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
+     "pubDate": "Thu, 17 Dec 2026 19:27:56 +0000",
+     "summary": "Tesla says its driverless “Robotaxi” fleet has injured zero people. Count its crashes the way Waymo counts its own, and Tesla has two injury crashes. That puts the two companies at practically the same rate: 0.64 injury crashes per million miles for Tesla and 0.63 for Waymo. But Waymo has 339 millio",
+     "source": "Electrek",
+     "zh": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two"
+    },
+    {
      "title": "Yozma launches IN 11 Pro e-dirt bike + $395 exclusive savings, Bluetti 1,005Wh Elite 100 Mini power station hits new $379 low, more",
      "link": "https://electrek.co/2026/12/17/yozma-launches-in-11-pro-electric-dirt-bike/",
      "pubDate": "Thu, 17 Dec 2026 19:00:00 +0000",
@@ -671,14 +679,6 @@
      "summary": "Is this the perfect city car, or an adorable plastic accessory? Or both?",
      "source": "InsideEVs",
      "zh": "The Fiat Topolino Is A Charming Accessory, Even If It Isn't A Real Car"
-    },
-    {
-     "title": "Nissan kills $30,000 LEAF in the US, raising starting price by $5,200",
-     "link": "https://electrek.co/2026/12/17/nissan-leaf-2027-us-price-30000-model-killed/",
-     "pubDate": "Thu, 17 Dec 2026 16:10:58 +0000",
-     "summary": "The Nissan LEAF’s starting price in the US is jumping by $5,200 for 2027. Nissan announced the new pricing today , and the LEAF now starts at $35,190, up from $29,990. That’s because the S+, the entry-level version, is gone. It was also the LEAF with the most range, at 303 miles. more…",
-     "source": "Electrek",
-     "zh": "Nissan kills $30,000 LEAF in the US, raising starting price by $5,200"
     },
     {
      "title": "Voltpost’s Lamppost EV Chargers Are Now Live Across Connecticut",
@@ -889,6 +889,14 @@
      "zh": "This could be the most consequential part of BAAJA"
     },
     {
+     "title": "The long, slow boil of California’s rooftop solar market",
+     "link": "https://www.canarymedia.com/articles/solar/long-slow-boil-california-solar",
+     "pubDate": "Thu, 17 Dec 2026 11:00:00 -0500",
+     "summary": "This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it weekly via Substack. Welcome back to California Wire! I’m sure you’re familiar with the metaphor of the boiling frog: Put a frog in a pot of boiling water, and it will immedia",
+     "source": "Canary Media",
+     "zh": "The long, slow boil of California’s rooftop solar market"
+    },
+    {
      "title": "Flower, R.Power and ZE Energy secure offtake for 400MW+ of BESS in Germany, Poland and France",
      "link": "https://www.energy-storage.news/flower-r-power-and-ze-energy-secure-offtake-for-400mw-of-bess-in-germany-poland-and-france/",
      "pubDate": "Thu, 17 Dec 2026 15:47:40 +0000",
@@ -1039,14 +1047,6 @@
      "summary": "NEWTON COUNTY, Ind. — Mike Blanding could easily have left Newton County behind. His family’s roots in this part of northwest Indiana trace back to the 1860s. He still farms the land, but has also built a lucrative career as a private equity investor and entrepreneur. He loves professional sports, l",
      "source": "Canary Media",
      "zh": "Could wind and solar reinvigorate this rural Indiana county?"
-    },
-    {
-     "title": "Waymo Partners with San Francisco 49ers",
-     "link": "https://cleantechnica.com/2026/12/16/waymo-partners-with-san-francisco-49ers/",
-     "pubDate": "Thu, 17 Dec 2026 03:45:49 +0000",
-     "summary": "Whether it’s toward a touchdown or a dropoff, both the 49ers and Waymo have one thing in common: drive. Now, the Faithful have a brand-new way to travel to kickoff as Waymo launches a multiyear partnership as the team’s Official Ride-Hailing Partner. Waymo provides a seamless, door-to-door ride so t",
-     "source": "CleanTechnica",
-     "zh": "Waymo Partners with San Francisco 49ers"
     }
    ]
   },
@@ -1721,6 +1721,46 @@
    "total": 18,
    "items": [
     {
+     "title": "Internal memo: Chief Product Officer Chris Cox lays out Meta&apos;s 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents (Jyoti Mann/The Information)",
+     "link": "https://www.techmeme.com/261217/p54#a261217p54",
+     "pubDate": "Thu, 17 Dec 2026 14:45:01 -0500",
+     "summary": "Jyoti Mann / The Information : Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents &nbsp; &mdash;&nbsp; Meta Platforms plans to launch a version of its Muse AI assistant for large corporations",
+     "source": "Techmeme",
+     "zh": "Internal memo: Chief Product Officer Chris Cox lays out Meta&apos;s 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents (Jyoti Mann/The Information)"
+    },
+    {
+     "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault But His Own",
+     "link": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+     "pubDate": "Thu, 17 Dec 2026 19:36:49 +0000",
+     "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren't buying it.",
+     "source": "WIRED",
+     "zh": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault But His Own"
+    },
+    {
+     "title": "Nvidia stock jumps 10%+, on track for its best day since Jensen Huang was reinstated, as traders conclude Lutnick&apos;s testimony did not intensify the scandal (Matt Egan/CNN)",
+     "link": "https://www.techmeme.com/261217/p53#a261217p53",
+     "pubDate": "Thu, 17 Dec 2026 14:35:01 -0500",
+     "summary": "Matt Egan / CNN : Nvidia stock jumps 10%+, on track for its best day since Jensen Huang was reinstated, as traders conclude Lutnick's testimony did not intensify the scandal &nbsp; &mdash;&nbsp; US stocks raced back to life Thursday as traders concluded the bipartisan grilling of Commerce Secretary ",
+     "source": "Techmeme",
+     "zh": "Nvidia stock jumps 10%+, on track for its best day since Jensen Huang was reinstated, as traders conclude Lutnick&apos;s testimony did not intensify the scandal (Matt Egan/CNN)"
+    },
+    {
+     "title": "macOS Binaries for FFmpeg",
+     "link": "https://github.com/jauderho/ffmpeg4apple",
+     "pubDate": "Thu, 17 Dec 2026 19:32:04 +0000",
+     "summary": "Article URL: https://github.com/jauderho/ffmpeg4apple Comments URL: https://news.ycombinator.com/item?id=50941241 Points: 5 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "macOS Binaries for FFmpeg"
+    },
+    {
+     "title": "Anthropic launches quick write in beta in the Claude desktop app, letting users talk instead of type in almost any app, and adds live translation on mobile (Claude)",
+     "link": "https://www.techmeme.com/261217/p52#a261217p52",
+     "pubDate": "Thu, 17 Dec 2026 14:25:02 -0500",
+     "summary": "Claude : Anthropic launches quick write in beta in the Claude desktop app, letting users talk instead of type in almost any app, and adds live translation on mobile &nbsp; &mdash;&nbsp; Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud. &hel",
+     "source": "Techmeme",
+     "zh": "Anthropic launches quick write in beta in the Claude desktop app, letting users talk instead of type in almost any app, and adds live translation on mobile (Claude)"
+    },
+    {
      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
      "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
      "pubDate": "Thu, 17 Dec 2026 19:18:22 +0000",
@@ -1745,12 +1785,20 @@
      "zh": "Sources: Nvidia&apos;s model for non-US cloud providers involves multi-year commitments, taking the first ~$5/hour rental fee and splitting revenue above $8/hour (Bloomberg)"
     },
     {
-     "title": "Congress Quietly Bans Chinese Car Sales from the US for at Least 15 Years",
+     "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
      "link": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/",
      "pubDate": "Thu, 17 Dec 2026 19:02:36 +0000",
      "summary": "Lawmakers say the ban protects national security. Critics say it locks Americans out of cheap EVs.",
      "source": "WIRED",
-     "zh": "Congress Quietly Bans Chinese Car Sales from the US for at Least 15 Years"
+     "zh": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years"
+    },
+    {
+     "title": "Mojo v1.3.0 Release",
+     "link": "https://mojolang.org/releases/v1.3.0/",
+     "pubDate": "Thu, 17 Dec 2026 19:02:31 +0000",
+     "summary": "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 16 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Mojo v1.3.0 Release"
     },
     {
      "title": "Google Finance lands on iPhone with a dedicated iOS app",
@@ -1788,7 +1836,7 @@
      "title": "Mistral 5 Nano and Flash",
      "link": "https://mistral.ai/news/mistral-5/",
      "pubDate": "Thu, 17 Dec 2026 18:33:57 +0000",
-     "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 124 # Comments: 106",
+     "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 229 # Comments: 124",
      "source": "Hacker News",
      "zh": "Mistral 5 Nano and Flash"
     },
@@ -1796,7 +1844,7 @@
      "title": "Finished 32GB DDR5 RDIMM spot prices fall roughly 38%",
      "link": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
      "pubDate": "Thu, 17 Dec 2026 18:30:56 +0000",
-     "summary": "Article URL: https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high Comments URL: https://news.ycombinator.com/item?id=50940265 Points: 27 # Comments: 0",
+     "summary": "Article URL: https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high Comments URL: https://news.ycombinator.com/item?id=50940265 Points: 57 # Comments: 6",
      "source": "Hacker News",
      "zh": "Finished 32GB DDR5 RDIMM spot prices fall roughly 38%"
     },
@@ -1809,14 +1857,6 @@
      "zh": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI"
     },
     {
-     "title": "Pocket says it sold 600K+ AI note-taking devices, almost 5x the number it shared in June, and its annualized run-rate hit $200M, up from $100M earlier in 2026 (Ivan Mehta/TechCrunch)",
-     "link": "https://www.techmeme.com/261217/p48#a261217p48",
-     "pubDate": "Thu, 17 Dec 2026 13:10:03 -0500",
-     "summary": "Ivan Mehta / TechCrunch : Pocket says it sold 600K+ AI note-taking devices, almost 5x the number it shared in June, and its annualized run-rate hit $200M, up from $100M earlier in 2026 &nbsp; &mdash;&nbsp; The market for note-taking devices is getting competitive, with large companies like Nothing a",
-     "source": "Techmeme",
-     "zh": "Pocket says it sold 600K+ AI note-taking devices, almost 5x the number it shared in June, and its annualized run-rate hit $200M, up from $100M earlier in 2026 (Ivan Mehta/TechCrunch)"
-    },
-    {
      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
      "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
      "pubDate": "Thu, 17 Dec 2026 17:57:09 +0000",
@@ -1825,44 +1865,20 @@
      "zh": "Gazelle's Ultimate C380+: A eurobike meets Class 3"
     },
     {
-     "title": "Sources: Microsoft ended September with ~38M Microsoft 365 Copilot paid seats, but withheld the number in its October report as growth slowed sharply to 15% QoQ (Aaron Holmes/The Information)",
-     "link": "https://www.techmeme.com/261217/p47#a261217p47",
-     "pubDate": "Thu, 17 Dec 2026 12:55:00 -0500",
-     "summary": "Aaron Holmes / The Information : Sources: Microsoft ended September with ~38M Microsoft 365 Copilot paid seats, but withheld the number in its October report as growth slowed sharply to 15% QoQ &nbsp; &mdash;&nbsp; Microsoft ended September with about 38 million paid seats for Microsoft 365 Copilot,",
-     "source": "Techmeme",
-     "zh": "Sources: Microsoft ended September with ~38M Microsoft 365 Copilot paid seats, but withheld the number in its October report as growth slowed sharply to 15% QoQ (Aaron Holmes/The Information)"
-    },
-    {
-     "title": "AG Todd Blanche distances himself from Howard Lutnick&apos;s comments that Alice Huang would be indicted \"very soon\", saying \"that&apos;s not knowledge I have\" (Avery Lotz/Axios)",
-     "link": "https://www.techmeme.com/261217/p46#a261217p46",
-     "pubDate": "Thu, 17 Dec 2026 12:50:00 -0500",
-     "summary": "Avery Lotz / Axios : AG Todd Blanche distances himself from Howard Lutnick's comments that Alice Huang would be indicted &ldquo;very soon&rdquo;, saying &ldquo;that's not knowledge I have&rdquo; &nbsp; &mdash;&nbsp; Attorney General Todd Blanche distanced himself Thursday from Commerce Secretary How",
-     "source": "Techmeme",
-     "zh": "AG Todd Blanche distances himself from Howard Lutnick&apos;s comments that Alice Huang would be indicted \"very soon\", saying \"that&apos;s not knowledge I have\" (Avery Lotz/Axios)"
-    },
-    {
      "title": "A newly discovered material superconducts at a record-breaking 0°C",
      "link": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
      "pubDate": "Thu, 17 Dec 2026 17:45:38 +0000",
-     "summary": "Article URL: https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c Comments URL: https://news.ycombinator.com/item?id=50939470 Points: 36 # Comments: 13",
+     "summary": "https://www.nature.com/articles/s41586-026-11367-w Comments URL: https://news.ycombinator.com/item?id=50939470 Points: 60 # Comments: 29",
      "source": "Hacker News",
      "zh": "A newly discovered material superconducts at a record-breaking 0°C"
     },
     {
-     "title": "1Password Autofill Leaked Name, Email and Card Digits",
+     "title": "1Password autofill leaked name, email and partial card numbers",
      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
      "pubDate": "Thu, 17 Dec 2026 17:43:42 +0000",
-     "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 55 # Comments: 33",
+     "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 85 # Comments: 51",
      "source": "Hacker News",
-     "zh": "1Password Autofill Leaked Name, Email and Card Digits"
-    },
-    {
-     "title": "Technical analysis of the November 2026 security incident",
-     "link": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
-     "pubDate": "Thu, 17 Dec 2026 17:40:40 +0000",
-     "summary": "Article URL: https://1password.com/blog/security-incident-technical-analysis-nov-2026 Comments URL: https://news.ycombinator.com/item?id=50939388 Points: 112 # Comments: 81",
-     "source": "Hacker News",
-     "zh": "Technical analysis of the November 2026 security incident"
+     "zh": "1Password autofill leaked name, email and partial card numbers"
     },
     {
      "title": "我国光学信息处理和二元光学领域的主要奠基人之一金国藩院士逝世，享年 97 岁",
@@ -1879,14 +1895,6 @@
      "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 12月15日，《中国电子报》梳理了今年手机行业的一件反常事：OPPO Reno17标准版回到8GB+256GB，REDMI Note 17 Pro焕新版新增6GB+256GB，华为畅享100起步从8GB降到6GB，红魔11S Pro干脆取消了24GB版本。[1] 三年前，一加喊的是“8GB淘汰、12GB起步、16GB普及、24GB引领”；三年后，8GB、6GB重新回到中端机。[1]12月7日，小米集团总裁卢伟冰在微博上写：“这一轮内存涨价远未结束，手机价格接下来还会继续上涨。”12月10日的小米新品发布会上，他又说：“今年手机价格的",
      "source": "虎嗅",
      "zh": "内存比处理器还贵，手机厂商开始退回8GB"
-    },
-    {
-     "title": "Go 1.28 Release Candidate is released",
-     "link": "https://go.dev/doc/go1.28",
-     "pubDate": "Thu, 17 Dec 2026 17:08:18 +0000",
-     "summary": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 63 # Comments: 34",
-     "source": "Hacker News",
-     "zh": "Go 1.28 Release Candidate is released"
     },
     {
      "title": "Caution: That typeface could be hazardous to your driving",
@@ -1951,14 +1959,6 @@
      "summary": "IT之家 12 月 17 日消息，据《日经亚洲》今日报道，鸿海集团旗下 AI 服务器制造商工业富联子公司鸿佰科技解雇了数名涉嫌参与英伟达 B200 芯片盗窃事件的员工，涉案芯片数量达到近百颗。 鸿海表示，鸿佰科技在发现货运数据存在异常、并观察到包括生产线员工在内的多名员工行为可疑后，启动内部调查并报警处理。 鸿海发言人表示，公司发现异常后主动向警方报案，并全力配合调查，同时加强内部管理及安全管控机制。由于案件已经进入司法程序，公司暂不便透露更多细节，但强调目前整体营运正常，未受事件影响。 中国台湾《中央社》报道称，鸿佰科技新竹湖口厂疑有近百片英伟达芯片失窃，涉案人员可能至少有 10 名主管及员",
      "source": "IT之家",
      "zh": "曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押"
-    },
-    {
-     "title": "可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线",
-     "link": "https://www.ithome.com/1/043/783.htm",
-     "pubDate": "Thu, 17 Dec 2026 15:53:39 GMT",
-     "summary": "IT之家 12 月 17 日消息，DeepSeek 近日迎来功能上新，带来了“语音助手”功能，支持陪聊、回答问题、查信息、帮写、帮分析等能力。 IT之家实测，DeepSeek“语音助手”功能支持音色更换，提供贝壳（百变活泼）、白浪（明朗坚定）、海星（俏皮甜美）和暗潮（低沉浑厚）四种音色， 并提供“智能搜索”功能开关 。 值得一提的是，DeepSeek“语音助手”功能还接入了苹果 iOS 端的灵动岛 / 实时活动功能，可在锁屏等界面挂断和关闭麦克风。安卓阵营这边，DeepSeek 也接入了荣耀灵动胶囊、小米超级岛等。",
-     "source": "IT之家",
-     "zh": "可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线"
     }
    ]
   },
@@ -1968,6 +1968,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "You can now speed up or slow down Gemini Live’s voice on Android, iOS",
+     "link": "https://9to5google.com/2026/12/17/gemini-live-voice-speed/",
+     "pubDate": "Thu, 17 Dec 2026 19:41:43 +0000",
+     "summary": "The Gemini app updates continue this week with Google adding the ability to speed up the Gemini Live voice on Android and iOS. more…",
+     "source": "9to5Google",
+     "zh": "You can now speed up or slow down Gemini Live’s voice on Android, iOS"
+    },
+    {
+     "title": "iOS 27.3 gives iCloud+ subscribers two new benefits",
+     "link": "https://9to5mac.com/2026/12/17/ios-27-3-gives-icloud-subscribers-two-new-benefits/",
+     "pubDate": "Thu, 17 Dec 2026 19:38:52 +0000",
+     "summary": "iCloud+ keeps adding new perks for subscribers, including two that are available with the recently released iOS 27.3. more…",
+     "source": "9to5Mac",
+     "zh": "iOS 27.3 gives iCloud+ subscribers two new benefits"
+    },
     {
      "title": "iOS 27.4: New features, release date, more",
      "link": "https://9to5mac.com/2026/12/17/ios-27-4-features-iphone-release-date/",
@@ -2039,14 +2055,6 @@
      "summary": "Warmly is an app designed to overheat your phone on purpose.",
      "source": "Android Authority",
      "zh": "Please don’t use this viral hand warming web app"
-    },
-    {
-     "title": "Meta opens up the voice behind Muse to other apps",
-     "link": "https://9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers/",
-     "pubDate": "Thu, 17 Dec 2026 18:24:51 +0000",
-     "summary": "Meta announced today that developers can now use the same speech-to-speech model in their own apps. more…",
-     "source": "9to5Mac",
-     "zh": "Meta opens up the voice behind Muse to other apps"
     },
     {
      "title": "Samsung revealed some techy kitchen appliances ahead of CES",
@@ -2199,14 +2207,6 @@
      "summary": "The US Google Store has introduced last-minute deals on the Fitbit Edge and Fitbit Air that serve as their first-ever discounts. more…",
      "source": "9to5Google",
      "zh": "Fitbit Air and Fitbit Edge get first discounts on Google Store, Amazon"
-    },
-    {
-     "title": "Honor X90 Pro Max goes on pre-order",
-     "link": "https://www.gsmarena.com/honor_x90_pro_max_goes_on_preorder-news-75949.php",
-     "pubDate": "Thu, 17 Dec 2026 14:23:03 +0100",
-     "summary": "After officially confirming the Power3, Honor quickly turned its attention to another upcoming device – the X90 Pro Max. The device was teased on Weibo and is now on pre-order across several online channels in China, including Honor’s official online store. Honor also took to Weibo to confirm that i",
-     "source": "GSMArena",
-     "zh": "Honor X90 Pro Max goes on pre-order"
     }
    ]
   },
@@ -2217,20 +2217,132 @@
    "total": 13,
    "items": [
     {
+     "title": "Tech rally sends Quantum Corp. higher by 15%",
+     "link": "https://seekingalpha.com/news/4684055-tech-rally-sends-quantum-corp-higher-by-15?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 14:43:42 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Tech rally sends Quantum Corp. higher by 15%"
+    },
+    {
+     "title": "Q32 Bio gains 14% alongside broader market advance",
+     "link": "https://seekingalpha.com/news/4684056-q32-bio-gains-14-percent-alongside-broader-market-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 14:42:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Q32 Bio gains 14% alongside broader market advance"
+    },
+    {
+     "title": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
+     "link": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories",
+     "pubDate": "Thu, 17 Dec 2026 19:42:00 GMT",
+     "summary": "The next batch of software earnings come with the ”real risk of disappointment” — but Microsoft could be a standout in the gloomy sector, according to analysts.",
+     "source": "MarketWatch",
+     "zh": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says"
+    },
+    {
+     "title": "Wave Life Sciences advances 13% as biotech peers rally",
+     "link": "https://seekingalpha.com/news/4684057-wave-life-sciences-advances-13-percent-as-biotech-peers-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 14:41:31 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Wave Life Sciences advances 13% as biotech peers rally"
+    },
+    {
+     "title": "Chicago Fed&apos;s Goolsbee warns AI is posing &apos;dangerous&apos; inflation threat",
+     "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+     "pubDate": "Thu, 17 Dec 2026 19:40:59 GMT",
+     "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+     "source": "CNBC",
+     "zh": "Chicago Fed&apos;s Goolsbee warns AI is posing &apos;dangerous&apos; inflation threat"
+    },
+    {
+     "title": "美股三大指数集体上涨 纳指涨近4% 费城半导体指数涨超7% 英伟达涨超11%",
+     "link": "https://finance.eastmoney.com/news/1345,202612173958243956.html",
+     "pubDate": "Fri, 18 Dec 2026 03:40:14 +0800",
+     "summary": "美东时间周四，美股三大指数集体上涨，截至发稿，道琼斯指数涨1.91%， 纳斯达克 综合 指数 涨3.84%， 标普500指数 涨2.85%。 芯片股走强，费城 半导体 指数涨超7%， 英伟达 、ARM涨超11%，AMD涨超10%， 希捷科技 涨超9%， 西部数据 涨超8%， 拉姆研究 涨超7%， 应用材料 、 台积电 、 闪迪 涨超6%， 阿斯麦 涨超5%。 美股AI 云计算 公司走强，IREN、Nebius涨超9%，CoreWeave涨超8%， 甲骨文 涨超7%。 其他个股方面，Wolfspeed涨超34%，公司与美光宣布一项总额6亿美元的战略合作。Moderna涨超21%，其与默克合作公布",
+     "source": "东方财富股票",
+     "zh": "美股三大指数集体上涨 纳指涨近4% 费城半导体指数涨超7% 英伟达涨超11%"
+    },
+    {
+     "title": "Array Technologies raised ahead of Shoals merger, Solar Edge cut at Morgan Stanley",
+     "link": "https://seekingalpha.com/news/4684049-array-technologies-raised-ahead-of-shoals-merger-solar-edge-cut-at-morgan-stanley?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 14:39:46 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Array Technologies raised ahead of Shoals merger, Solar Edge cut at Morgan Stanley"
+    },
+    {
+     "title": "Skydance Corporation advances 10% amid theatrical strategy spotlight",
+     "link": "https://seekingalpha.com/news/4684060-skydance-corporation-advances-10-percent-amid-theatrical-strategy-spotlight?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 14:36:43 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Skydance Corporation advances 10% amid theatrical strategy spotlight"
+    },
+    {
+     "title": "据报道 Meta计划推出其Muse助手的企业版",
+     "link": "https://finance.eastmoney.com/news/1416,202612183958321768.html",
+     "pubDate": "Fri, 18 Dec 2026 03:33:06 +0800",
+     "summary": "据报道，Meta计划推出其Muse助手的企业版。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "据报道 Meta计划推出其Muse助手的企业版"
+    },
+    {
+     "title": "CarMax targets instant offer eligibility above 95% while piloting reconditioning SaaS in fiscal 2028",
+     "link": "https://seekingalpha.com/news/4684061-carmax-targets-instant-offer-eligibility-above-95-percent-while-piloting-reconditioning-saas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 14:31:41 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "CarMax targets instant offer eligibility above 95% while piloting reconditioning SaaS in fiscal 2028"
+    },
+    {
+     "title": "Congress overrides Trump’s Epstein bill veto",
+     "link": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1",
+     "pubDate": "Thu, 17 Dec 2026 19:30:26 GMT",
+     "summary": "Republican-controlled House and Senate overwhelmingly back legislation to force the release of more files",
+     "source": "Financial Times",
+     "zh": "Congress overrides Trump’s Epstein bill veto"
+    },
+    {
+     "title": "创新为何“甬”跃——宁波跑出新型工业化加速度一线观察",
+     "link": "https://finance.eastmoney.com/news/11065,202612183958321355.html",
+     "pubDate": "Fri, 18 Dec 2026 03:30:09 +0800",
+     "summary": "千骑奔腾急，万马战犹酣。在 新型工业化 的赛道上，宁波跑出了加速度。今年前10个月，宁波规上工业增加值同比增加 7.9% ， 数字经济 核心产业投资同比增加 39.7% 。 宁波别称“甬城”，拥有 119家国家级制造业单项冠军企业 ，连续8年领跑全国，向来以制造业厚实、企业家务实闻名。如今，这座单项冠军之城在 新型工业化 的推动下正骐骥一跃，产业向新向智向绿。 《经济参考报》记者调查发现，宁波 新型工业化 起步快、势头猛、效果好，除了基本面扎实，一个重要原因是善用资本激发创新，使得当地创新迸发强劲动能。 攻克核心技术瓶颈硬科技企业加速成长 当前，中 国新能源 汽车 产业发展轰轰烈烈，而 汽车芯",
+     "source": "东方财富股票",
+     "zh": "创新为何“甬”跃——宁波跑出新型工业化加速度一线观察"
+    },
+    {
+     "title": "扩容提质育新机 新消费赛道蓄势启航",
+     "link": "https://finance.eastmoney.com/news/11383,202612183958321971.html",
+     "pubDate": "Fri, 18 Dec 2026 03:30:02 +0800",
+     "summary": "消费是经济增长的主要引擎 。中央经济工作会议将“培育和激发内需潜力”置于做好明年经济工作要把握好的重大问题首位，明确提出“要整体优化扩大内需政策， 推动消费扩容提质 ”。中央财办有关负责同志详解会议精神时表示，扩大内需的关键在于把潜力变为势能。受访专家认为，促消费的政策重心将进一步向服务消费倾斜，以旧换新政策将更强调精准和效率， 新消费 赛道有望在扩容提质中迎来更大机遇。 国家统计局数据显示，前11个月，社会消费商品和服务零售总额同比增长2.5%，与1至10月份持平。尽管总量增速趋缓，但当前消费市场呈现很多新特点。 同期，服务消费活跃，我国 服务零售额同比增长4.9% ，增速快于商品零售额4.",
+     "source": "东方财富股票",
+     "zh": "扩容提质育新机 新消费赛道蓄势启航"
+    },
+    {
+     "title": "受益人工智能技术 万亿级生物制造产业迎新机",
+     "link": "https://finance.eastmoney.com/news/11219,202612183958321233.html",
+     "pubDate": "Fri, 18 Dec 2026 03:30:02 +0800",
+     "summary": "食品中常用的柠檬酸、胡萝卜素，面膜里的玻尿酸，衣服中的生物基尼龙……当前生物制造产品已渗透进日常生活的方方面面。记者从12月16日至17日举行的2026生物制造大会上获悉，目前我国生物制造产业 总规模突破1.25万亿元 ， 人工智能 加速融入全产业链各环节，今年前10个月我国在AI4S（ 人工智能 驱动的科学研究）生命科学方向的投融资金额 超过30亿美元 。 与会人士表示，随着 人工智能 技术大幅降低研发成本、 合成生物 学技术带来效能提升，生物制造迎来从技术可行到经济可行的“ 成本拐点 ”。 十大细分领域成新增长点 工业和信息化部消费品工业司副司长李强表示，生物制造与传统物理、化学等生产方式",
+     "source": "东方财富股票",
+     "zh": "受益人工智能技术 万亿级生物制造产业迎新机"
+    },
+    {
+     "title": "AI对数学研究的影响被《科学》杂志评为年度头号突破",
+     "link": "https://finance.eastmoney.com/news/1360,202612183958321491.html",
+     "pubDate": "Fri, 18 Dec 2026 03:25:02 +0800",
+     "summary": "美国《科学》杂志17日公布其评选的2026年度十大科学突破， 人工智能 （AI）对数学研究的变革性影响获评年度头号突破。《科学》杂志认为，今年以来，AI在数学研究领域取得一系列重要进展，已进入数学研究前沿，并在短时间内接连推动长期研究难题取得重要成果。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "AI对数学研究的影响被《科学》杂志评为年度头号突破"
+    },
+    {
      "title": "Nvidia options did something interesting during Lutnick&apos;s testimony",
      "link": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
      "pubDate": "Thu, 17 Dec 2026 19:19:18 GMT",
      "summary": "Traders' response to Commerce Secretary Howard Lutnick's testimony to congress could not be more different than during Nvidia CEO Jensen Huang's two weeks ago, judging by options flows around Nvidia",
      "source": "CNBC",
      "zh": "Nvidia options did something interesting during Lutnick&apos;s testimony"
-    },
-    {
-     "title": "Why a late winter could boost Ross Stores",
-     "link": "https://seekingalpha.com/news/4684044-why-a-late-winter-could-boost-ross-stores?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 14:18:24 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Why a late winter could boost Ross Stores"
     },
     {
      "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
@@ -2249,76 +2361,12 @@
      "zh": "Cybersecurity stocks could see another huge year in 2027 — and these three are favored picks"
     },
     {
-     "title": "Comfort Systems USA adds 5%, joining peer gains and broader market rally",
-     "link": "https://seekingalpha.com/news/4684048-comfort-systems-usa-adds-5-percent-joining-peer-gains-and-broader-market-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 14:10:33 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Comfort Systems USA adds 5%, joining peer gains and broader market rally"
-    },
-    {
-     "title": "Nvidia considers revenue sharing with cloud firms under its new GPU leasing plan: report",
-     "link": "https://seekingalpha.com/news/4684035-nvidia-considers-revenue-sharing-with-cloud-firms-under-its-new-gpu-leasing-plan-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 14:09:14 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Nvidia considers revenue sharing with cloud firms under its new GPU leasing plan: report"
-    },
-    {
-     "title": "Vanguard Long-Term Tax-Exempt Bond ETF declares $0.353 dividend",
-     "link": "https://seekingalpha.com/news/4684047-vanguard-long-term-tax-exempt-bond-etf-declares-0_353-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 14:07:04 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Vanguard Long-Term Tax-Exempt Bond ETF declares $0.353 dividend"
-    },
-    {
-     "title": "Vanguard Intermediate-Term Tax-Exempt Bond ETF declares $0.2774 dividend",
-     "link": "https://seekingalpha.com/news/4684046-vanguard-intermediate-term-tax-exempt-bond-etf-declares-0_2774-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 14:06:41 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Vanguard Intermediate-Term Tax-Exempt Bond ETF declares $0.2774 dividend"
-    },
-    {
-     "title": "Vanguard Short Duration Tax-Exempt Bond ETF declares $0.2177 dividend",
-     "link": "https://seekingalpha.com/news/4684045-vanguard-short-duration-tax-exempt-bond-etf-declares-0_2177-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 14:06:22 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Vanguard Short Duration Tax-Exempt Bond ETF declares $0.2177 dividend"
-    },
-    {
-     "title": "Congress overrides Trump veto for first time in president’s second term over Epstein bill",
-     "link": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1",
-     "pubDate": "Thu, 17 Dec 2026 19:04:06 GMT",
-     "summary": "Republican-controlled House and Senate overwhelmingly back legislation to force the release of more files",
-     "source": "Financial Times",
-     "zh": "Congress overrides Trump veto for first time in president’s second term over Epstein bill"
-    },
-    {
-     "title": "美股强势逼空！纳指盘中暴涨近4%，英伟达领衔芯片股反攻，AI交易重新升温",
+     "title": "美股强势逼空！纳指盘中暴涨4%，英伟达领衔芯片股反攻，AI交易重新升温",
      "link": "https://wallstreetcn.com/articles/3788375",
      "pubDate": "Fri, 18 Dec 2026 03:03:58 +0800",
-     "summary": "美股科技股强势反攻，正在演变为一轮逼空行情。 继前一日芯片股带动市场反弹后，12月17日周四，美股涨势进一步扩大，盘中纳指涨近4%、标普500一度涨约3%、道指曾涨超1000点、涨逾2%。英伟达盘中涨幅超过10%，半导体板块成为领涨核心，科技巨头普遍走强。 这轮上涨并非单纯的超跌反弹。一方面，前期AI交易遭遇集中抛售，科技股仓位和市场情绪已经明显降温，芯片股重新走强触发空头回补；另一方面，市场重新押注AI基础设施需求的韧性，甲骨文、博通等公司近期释放的业绩信号，以及即将公布的美光财报，为芯片产业链反攻提供了催化剂。 更值得关注的是，市场广度也在改善：标普500指数11个板块盘中全线上涨，恐慌指",
+     "summary": "美股科技股强势反攻，正在演变为一轮逼空行情。 继前一日芯片股带动市场反弹后，12月17日周四，美股涨势进一步扩大，盘中纳指涨幅曾达到4%，标普500一度涨约3%，道指曾涨超1000点、涨逾2%。英伟达盘中涨幅超过10%，半导体板块成为领涨核心，科技巨头普遍走强。 这轮上涨并非单纯的超跌反弹。一方面，前期AI交易遭遇集中抛售，科技股仓位和市场情绪已经明显降温，芯片股重新走强触发空头回补；另一方面，市场重新押注AI基础设施需求的韧性，甲骨文、博通等公司近期释放的业绩信号，以及即将公布的美光财报，为芯片产业链反攻提供了催化剂。 更值得关注的是，市场广度也在改善：标普500指数11个板块盘中全线上涨，",
      "source": "华尔街见闻",
-     "zh": "美股强势逼空！纳指盘中暴涨近4%，英伟达领衔芯片股反攻，AI交易重新升温"
-    },
-    {
-     "title": "美国参议院以压倒性多数投票推翻美国总统特朗普对爱泼斯坦文件法案的否决；该法案现已生效成为法律",
-     "link": "https://finance.eastmoney.com/news/1959,202612183958321063.html",
-     "pubDate": "Fri, 18 Dec 2026 03:03:16 +0800",
-     "summary": "美国参议院以压倒性多数投票推翻美国总统特朗普对爱泼斯坦文件法案的否决；该法案现已生效成为法律。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国参议院以压倒性多数投票推翻美国总统特朗普对爱泼斯坦文件法案的否决；该法案现已生效成为法律"
-    },
-    {
-     "title": "普京表示将回应北约遏制 在受威胁方向部署兵力",
-     "link": "https://finance.eastmoney.com/news/11798,202612183958320714.html",
-     "pubDate": "Fri, 18 Dec 2026 03:01:41 +0800",
-     "summary": "中新社莫斯科12月17日电 俄罗斯总统普京17日在俄国防部部务委员会扩大会议上表示，北约持续扩张军事设施、在俄边境附近部署进攻性武器，并以“虚构威胁”为借口对俄实施“全面遏制”，俄方将作出回应， 在受到威胁的方向部署相应兵力 。 普京说，北约在俄边境附近部署进攻性武器已成为系统性行动，其官方文件将俄直接列为“长期威胁”，并提出所谓对俄“战争胜利论”。今年7月北约峰会进一步确定了推动成员国军事化和进一步扩军的路线。一些欧洲国家领导人声称俄罗斯可能自2029年起入侵北约国家，借以转移本国民众对其自身造成的问题的注意力。普京称， 所谓“遏制”实际上就是针对俄罗斯的侵略性行动 。 在谈到俄军近期及长期",
-     "source": "东方财富股票",
-     "zh": "普京表示将回应北约遏制 在受威胁方向部署兵力"
+     "zh": "美股强势逼空！纳指盘中暴涨4%，英伟达领衔芯片股反攻，AI交易重新升温"
     },
     {
      "title": "马斯克获SpaceX股票锁定期豁免，向美国儿童“送股票”计划迈出关键一步，规模或超200亿美元",
@@ -2329,44 +2377,12 @@
      "zh": "马斯克获SpaceX股票锁定期豁免，向美国儿童“送股票”计划迈出关键一步，规模或超200亿美元"
     },
     {
-     "title": "墨西哥央行维持隔夜利率在6.25%不变",
-     "link": "https://finance.eastmoney.com/news/1352,202612183958320620.html",
-     "pubDate": "Fri, 18 Dec 2026 03:00:51 +0800",
-     "summary": "墨西哥央行维持隔夜利率在6.25%不变。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "墨西哥央行维持隔夜利率在6.25%不变"
-    },
-    {
-     "title": "英伟达提议与云计算公司就新芯片的收入进行分成",
-     "link": "https://finance.eastmoney.com/news/11228,202612183958318764.html",
-     "pubDate": "Fri, 18 Dec 2026 02:47:44 +0800",
-     "summary": "英伟达 提议与 云计算 公司就新芯片的收入进行分成。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "英伟达提议与云计算公司就新芯片的收入进行分成"
-    },
-    {
      "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
      "link": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
      "pubDate": "Thu, 17 Dec 2026 18:46:09 GMT",
      "summary": "Nvidia leads way higher after weeks of volatile trading on Wall Street",
      "source": "Financial Times",
      "zh": "Nasdaq soars as traders pivot back into AI stocks in late-year rally"
-    },
-    {
-     "title": "新里程2.5亿元关联收购疑点待解，标的即将装入的核心资产仍处质押却未披露，律师：存在信披违规风险",
-     "link": "https://finance.eastmoney.com/news/11215,202612183958318324.html",
-     "pubDate": "Fri, 18 Dec 2026 02:35:10 +0800",
-     "summary": "12月2日， 新里程 （SZ002219，股价1.80元）公告称，拟以 2.5亿元收购控股股东及关联方持有的重庆祉瑞康养产业有限公司 （以下简称重庆祉瑞康养）100%股权。 《每日经济新闻》记者（以下简称每经记者）调查发现，标的公司2026年3月设立，8月决定装入太原中化二建 医院 （以下简称化二建 医院 ）65%股权，12月拟卖给上市公司。 而国家企业信用信息公示系统显示， 这笔 医院 股权处于质押状态 ，但公司于12月2日发布的收购公告未进行相关披露。多名受访律师表示，在 新里程 的这起关联交易中， 存在被认定为信息披露不完整、构成重大遗漏或误导性陈述的风险 。 针对相关问题，每经记者向 ",
-     "source": "东方财富股票",
-     "zh": "新里程2.5亿元关联收购疑点待解，标的即将装入的核心资产仍处质押却未披露，律师：存在信披违规风险"
-    },
-    {
-     "title": "Mistral AI与英伟达联合推出Mistral 5 Nano和Flash",
-     "link": "https://finance.eastmoney.com/news/1416,202612183958318591.html",
-     "pubDate": "Fri, 18 Dec 2026 02:33:43 +0800",
-     "summary": "Mistral AI与 英伟达 联合推出Mistral 5 Nano和Flash。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "Mistral AI与英伟达联合推出Mistral 5 Nano和Flash"
     },
     {
      "title": "We used AI to plan a trip to Italy on our Social Security budget — and saved hundreds of dollars",
@@ -2383,14 +2399,6 @@
      "summary": "US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted",
      "source": "Financial Times",
      "zh": "Lutnick blames Bessent and other Trump officials over Nvidia scandal"
-    },
-    {
-     "title": "美股三大指数集体上涨 纳指涨近4% 费城半导体指数涨超7% 英伟达涨超11%",
-     "link": "https://finance.eastmoney.com/news/1345,202612173958243956.html",
-     "pubDate": "Fri, 18 Dec 2026 02:16:14 +0800",
-     "summary": "美东时间周四，美股三大指数集体上涨，截至发稿，道琼斯指数涨2.04%， 纳斯达克 综合 指数 涨3.87%， 标普500指数 涨2.96%。 芯片股走强，费城 半导体 指数涨超7%， 英伟达 、ARM涨超11%，AMD涨超10%， 希捷科技 涨超9%， 西部数据 涨超8%， 拉姆研究 涨超7%， 应用材料 、 台积电 、 闪迪 涨超6%， 阿斯麦 涨超5%。 美股AI 云计算 公司走强，IREN、Nebius涨超9%，CoreWeave涨超8%， 甲骨文 涨超7%。 其他个股方面，Wolfspeed涨超34%，公司与美光宣布一项总额6亿美元的战略合作。Moderna涨超21%，其与默克合作公布",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数集体上涨 纳指涨近4% 费城半导体指数涨超7% 英伟达涨超11%"
     },
     {
      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
@@ -2447,14 +2455,6 @@
      "summary": "It’s an early signal that the personalized vaccine may work in other types of cancer besides melanoma.",
      "source": "MarketWatch",
      "zh": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer"
-    },
-    {
-     "title": "多只细分行业ETF相继成立 进一步丰富投资者资产配置选择",
-     "link": "http://www.eeo.com.cn/2026/1218/1130055.shtml",
-     "pubDate": "Fri, 18 Dec 2026 01:52:26 +0800",
-     "summary": "公募基金指数产品布局向细分产业延伸。12月17日，永赢基金、富国基金、华宝基金分别发布基金合同生效公告，旗下聚焦工程机械、电网设备、新能源金属的ETF（交易型开放式指数基金）均于12月16日成立。 万得数据显示，截至12月17日，月内全市场共有100只新基金成立，合计发行份额达640.12亿份。其中，ETF共16只，且多为行业或主题类产品，涉及14家公募基金管理人，合计发行份额达35.27亿份。 从募集情况来看，工程机...",
-     "source": "经济观察网",
-     "zh": "多只细分行业ETF相继成立 进一步丰富投资者资产配置选择"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/17 08:55:54",
+ "generated_at": "2026/12/17 09:01:11",
  "recent_days": 7,
  "industries": [
   {
@@ -1770,14 +1770,6 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "微软开发反向跨设备接续功能：Win11 电脑任务可流转至手机继续处理",
-     "link": "https://www.ithome.com/1/043/214.htm",
-     "pubDate": "Thu, 17 Dec 2026 00:50:13 GMT",
-     "summary": "IT之家 12 月 17 日消息，据 Android Authority 报道，微软似乎正在为“连接至 Windows”（Link to Windows）开发一种新模式，让“跨设备恢复”（Cross-Device Resume）功能支持在手机上接续电脑上的任务。 目前，微软的“跨设备恢复”功能主要支持用户在手机上开始使用某个应用，然后在电脑上打开同一应用并无缝接续。但是，如果反向扩展这项功能，让用户在电脑上发起操作，然后再无缝转移到手机上会怎样呢？在“连接至 Windows”应用的 1.26121.127.0-beta 测试版中，出现了这一进展的最新线索。 通过这一更新版本，现在能够触发上文提",
-     "source": "IT之家",
-     "zh": "微软开发反向跨设备接续功能：Win11 电脑任务可流转至手机继续处理"
-    },
-    {
      "title": "我们为这样的世界努力了很久，却几乎没想过抵达之后怎么办",
      "link": "https://www.huxiu.com/article/4914155.html?f=rss",
      "pubDate": "Thu, 17 Dec 2026 08:46:34 +0800",
@@ -1858,12 +1850,12 @@ window.INDUSTRY_DATA = {
      "zh": "瑞士奢侈腕表品牌欧米茄遭数据泄露，最早 9 年前的客户信息面临风险"
     },
     {
-     "title": "三星 CES 2027 将展出新款 AI 厨电：帮你更新食材清单的冰箱、自动调小火力的电磁炉等",
-     "link": "https://www.ithome.com/1/043/208.htm",
-     "pubDate": "Thu, 17 Dec 2026 00:21:27 GMT",
-     "summary": "IT之家 12 月 17 日消息，三星电子今天宣布，在当地时间 2027 年 1 月 5 日开幕的 CES 2027 展览会中，新款系列厨电即将正式亮相。三星希望减少用户在清点食材、照看火候上花费的精力，让日常备餐更轻松。 其中，新款 Bespoke AI 法式多门冰箱 可通过内置摄像头自动更新食材清单 ，用户无需手动记录就能知道冰箱里还有哪些食材。新款电磁灶则能 在水烧开前自动调小火力 ，减少溢锅的情况。 新冰箱搭载了三星最新的 AI 视觉识别等技术，用户存取食材时，冰箱可自动识别支持的食材种类，并同步更新食材清单。自 2024 年首次推出以来，AI 视觉识别功能经过云端 AI 升级，能识别",
+     "title": "OpenAI：更多网站放行 ChatGPT 智能体，头部站点屏蔽率降幅超一半",
+     "link": "https://www.ithome.com/1/043/207.htm",
+     "pubDate": "Thu, 17 Dec 2026 00:16:52 GMT",
+     "summary": "IT之家 12 月 17 日消息，据彭博社报道，OpenAI 透露，该公司已说服更多网站站长解除对其人工智能助手的封锁。这是其推动所谓“AI 智能体（AI agents）”走向主流的一项关键进展。 OpenAI 应用平台负责人格伦 · 科茨（Glen Coates）在接受采访时表示，在 11 月的几周时间里，互联网排名前 1000 的网站中，针对其机器人的拦截率“下降了一半以上”。 如今，越来越多的人开始授权 ChatGPT 以及 Meta 的 Muse 等 AI 工具，让它们代替自己完成购物、预订和填写表单等操作。但一些网站出于防止机器人抓取受版权保护内容、避免客户数据流向其他公司的考虑，对",
      "source": "IT之家",
-     "zh": "三星 CES 2027 将展出新款 AI 厨电：帮你更新食材清单的冰箱、自动调小火力的电磁炉等"
+     "zh": "OpenAI：更多网站放行 ChatGPT 智能体，头部站点屏蔽率降幅超一半"
     },
     {
      "title": "A US judge approves Character.AI&apos;s $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M (Dietrich Knauth/Reuters)",
@@ -1874,18 +1866,26 @@ window.INDUSTRY_DATA = {
      "zh": "A US judge approves Character.AI&apos;s $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M (Dietrich Knauth/Reuters)"
     },
     {
-     "title": "Canada's Bill C-22 has received royal assent",
-     "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
-     "pubDate": "Wed, 16 Dec 2026 23:47:06 +0000",
-     "summary": "Article URL: https://www.parl.ca/legisinfo/en/bill/45-1/c-22 Comments URL: https://news.ycombinator.com/item?id=50928004 Points: 8 # Comments: 2",
+     "title": "英特尔酷睿 Ultra 5 4650KF 处理器跑分曝光：多核较 245KF 快约 23%",
+     "link": "https://www.ithome.com/1/043/206.htm",
+     "pubDate": "Thu, 17 Dec 2026 00:13:59 GMT",
+     "summary": "IT之家 12 月 17 日消息，科技媒体 Wccftech 昨日（12 月 16 日）发布博文， 报道称英特尔酷睿 Ultra 5 4650KF 处理器现身 GeekBench 7 跑分库，目前共有 3 条记录。 规格方面，酷睿 Ultra 5 4650KF 采用 6 个性能核、12 个能效核和 4 个低功耗能效核的组合，共 22 核 22 线程。 该处理器基础频率为 3.6GHz，最高加速频率为 5.1GHz，三级缓存为 30MB，热设计功耗为 125W。它不带核显，也不支持超频以外的集显输出。 跑分方面，3 次测试的单核成绩分别为 1,827、1,852 和 1,868 分，多核成绩分别",
+     "source": "IT之家",
+     "zh": "英特尔酷睿 Ultra 5 4650KF 处理器跑分曝光：多核较 245KF 快约 23%"
+    },
+    {
+     "title": "Linux privilege escalation on every kernel from v4.20",
+     "link": "https://seclists.org/oss-sec/2026/q4/1214",
+     "pubDate": "Thu, 17 Dec 2026 00:04:32 +0000",
+     "summary": "Article URL: https://seclists.org/oss-sec/2026/q4/1214 Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 9 # Comments: 0",
      "source": "Hacker News",
-     "zh": "Canada's Bill C-22 has received royal assent"
+     "zh": "Linux privilege escalation on every kernel from v4.20"
     },
     {
      "title": "CU scientists discover first new land mammal from the US in 8 decades",
      "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
      "pubDate": "Wed, 16 Dec 2026 23:45:36 +0000",
-     "summary": "Article URL: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades Comments URL: https://news.ycombinator.com/item?id=50927987 Points: 14 # Comments: 1",
+     "summary": "Article URL: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades Comments URL: https://news.ycombinator.com/item?id=50927987 Points: 18 # Comments: 1",
      "source": "Hacker News",
      "zh": "CU scientists discover first new land mammal from the US in 8 decades"
     },
@@ -1917,7 +1917,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
      "link": "https://wisdomtable.ai/",
      "pubDate": "Wed, 16 Dec 2026 23:02:25 +0000",
-     "summary": "Article URL: https://wisdomtable.ai/ Comments URL: https://news.ycombinator.com/item?id=50927560 Points: 52 # Comments: 8",
+     "summary": "Article URL: https://wisdomtable.ai/ Comments URL: https://news.ycombinator.com/item?id=50927560 Points: 64 # Comments: 10",
      "source": "Hacker News",
      "zh": "Show HN: I'm 80 and built a wisdom playground with AI"
     },
@@ -1981,7 +1981,7 @@ window.INDUSTRY_DATA = {
      "title": "Muse Ember 1.1",
      "link": "https://dev.meta.ai/models/muse-ember",
      "pubDate": "Wed, 16 Dec 2026 20:31:53 +0000",
-     "summary": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 110 # Comments: 41",
+     "summary": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 112 # Comments: 45",
      "source": "Hacker News",
      "zh": "Muse Ember 1.1"
     },
@@ -2274,6 +2274,54 @@ window.INDUSTRY_DATA = {
      "zh": "Senate passes bill banning Chinese automakers in U.S. through at least 2042"
     },
     {
+     "title": "【今日投资机会】创业板补涨如期而至，沪指走出7连阳",
+     "link": "https://stock.eastmoney.com/news/11817,202612173957495257.html",
+     "pubDate": "Thu, 17 Dec 2026 08:48:12 +0800",
+     "summary": "大家好，今天是2026年12月17日星期四，欢迎来到今日投资机会！ 01 全球市场观察 投顾观点：纳指、标普500均涨超1% 费城 半导体 指数涨近6% ，A股相关概念或将受益 美股市场 ：美股三大指数12月16日收盘全线上涨。消息面上，周三（12月16日），达拉斯联储公布的第四季度能源调查显示，随着民主党在中期选举中大获全胜，部分美国页岩油气企业高管担忧能源政策生变，明年的经营计划也因此面临更多不确定性。此次调查于12月2日至10日进行，共有118家能源企业参与。调查显示，油气勘探与生产企业的前景指数从第三季度的50大幅降至12.9，乐观情绪明显降温。 欧股市场： 欧洲三大股指12月16日全",
+     "source": "东方财富股票",
+     "zh": "【今日投资机会】创业板补涨如期而至，沪指走出7连阳"
+    },
+    {
+     "title": "两市融资余额减少6.48亿元",
+     "link": "https://stock.eastmoney.com/news/11215,202612173957495325.html",
+     "pubDate": "Thu, 17 Dec 2026 08:47:58 +0800",
+     "summary": "截至12月16日，上交所融资余额报11538.67亿元，较前一交易日减少6.4亿元；深交所融资余额报10393.25亿元，较前一交易日减少0.08亿元；两市合计21931.92亿元，较前一交易日减少6.48亿元。",
+     "source": "东方财富股票",
+     "zh": "两市融资余额减少6.48亿元"
+    },
+    {
+     "title": "芯原股份宣布推出ZSPAgent",
+     "link": "https://finance.eastmoney.com/news/11134,202612173957495013.html",
+     "pubDate": "Thu, 17 Dec 2026 08:46:00 +0800",
+     "summary": "12月17日， 芯原股份 今日宣布推出ZSPAgent，一款面向其第五代ZSP数字信号处理 (DSP) IP、用于代码生成与优化的 AI智能体 。ZSPAgent能够基于自然语言指令或参考C函数，自动生成经过优化的ZSP DSP代码，帮助开发者提升代码运行性能、减少开发工作量，并加速DSP 软件开发 。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "芯原股份宣布推出ZSPAgent"
+    },
+    {
+     "title": "婚外情事件曝光后，黄仁勋身家蒸发超1000亿美元，英伟达市值不到10月时的一半",
+     "link": "https://stock.eastmoney.com/news/11228,202612173957494656.html",
+     "pubDate": "Thu, 17 Dec 2026 08:43:04 +0800",
+     "summary": "据美国媒体报道，自 英伟达 首席执行官黄仁勋婚外情事件曝光后， 英伟达 股价大幅下跌，市值不到10月时的一半，而黄仁勋的身家如今已蒸发逾1000亿美元。 福布斯估算，黄仁勋身家目前为1047亿美元（约人民币7029亿元），其财富在12月15日交易期间缩水10%。 英伟达 股价15日下跌3.6%，福布斯估计，黄仁勋持有辉达3.5%的股份。 英伟达15日股价收在120美元以下，是自2025年5月以来首见，与今年10月6日创下的高点（238.86美元收盘价）相比，股价目前已下跌逾50%。 在《 纽约时报 》10月29日刊出报道披露黄仁勋婚外情后，英伟达股价便开始大幅下挫。此前，黄仁勋一直是全球前10",
+     "source": "东方财富股票",
+     "zh": "婚外情事件曝光后，黄仁勋身家蒸发超1000亿美元，英伟达市值不到10月时的一半"
+    },
+    {
+     "title": "永茂泰：融资净买入300.37万元，融资余额1.08亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612173957494179.html",
+     "pubDate": "Thu, 17 Dec 2026 08:42:54 +0800",
+     "summary": "交易所最新数据显示， 永茂泰 于2026年12月16日获融资买入2208.54万元，融资偿还1908.17万元， 当日融资净买入300.37万元。 目前，该股融资余额1.08亿，占流通市值比例为2.63%。 该股当日融券卖出0股，融券偿还400股， 融券净偿还400股。 目前，该股融券余量2.26万股，融券余额28.16万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致",
+     "source": "东方财富股票",
+     "zh": "永茂泰：融资净买入300.37万元，融资余额1.08亿元"
+    },
+    {
+     "title": "宣泰医药：融资净偿还46.72万元，融资余额8182.77万元",
+     "link": "https://stock.eastmoney.com/news/1697,202612173957494031.html",
+     "pubDate": "Thu, 17 Dec 2026 08:42:52 +0800",
+     "summary": "交易所最新数据显示， 宣泰医药 于2026年12月16日获融资买入95.79万元，融资偿还142.51万元， 当日融资净偿还46.72万元。 目前，该股融资余额8182.77万，占流通市值比例为2.54%。 该股当日融券卖出0股，融券偿还200股， 融券净偿还200股。 目前，该股融券余量2.91万股，融券余额20.69万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致",
+     "source": "东方财富股票",
+     "zh": "宣泰医药：融资净偿还46.72万元，融资余额8182.77万元"
+    },
+    {
      "title": "今日看点｜商务部将召开新闻发布会，介绍近期商务领域重点工作有关情况",
      "link": "http://www.eeo.com.cn/2026/1217/1128603.shtml",
      "pubDate": "Thu, 17 Dec 2026 08:39:09 +0800",
@@ -2456,54 +2504,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Gold slips to two-week low as dollar rallies, yields tick higher"
-    },
-    {
-     "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-     "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
-     "pubDate": "Wed, 16 Dec 2026 22:48:00 GMT",
-     "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
-     "source": "MarketWatch",
-     "zh": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns"
-    },
-    {
-     "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
-     "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-     "pubDate": "Wed, 16 Dec 2026 22:46:00 GMT",
-     "summary": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.",
-     "source": "MarketWatch",
-     "zh": "Nvidia’s stock edges higher, but the company’s challenges are mounting"
-    },
-    {
-     "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
-     "link": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
-     "pubDate": "Wed, 16 Dec 2026 22:45:46 GMT",
-     "summary": "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
-     "source": "CNBC",
-     "zh": "Uber snaps record losing streak as robotaxi pressure drags on the stock"
-    },
-    {
-     "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-     "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-     "pubDate": "Wed, 16 Dec 2026 22:44:02 GMT",
-     "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
-     "source": "CNBC",
-     "zh": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry"
-    },
-    {
-     "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
-     "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
-     "pubDate": "Wed, 16 Dec 2026 21:54:00 GMT",
-     "summary": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
-     "source": "MarketWatch",
-     "zh": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery"
-    },
-    {
-     "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-     "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
-     "pubDate": "Wed, 16 Dec 2026 21:41:00 GMT",
-     "summary": "The S&P 500 is down around 5% so far this month",
-     "source": "MarketWatch",
-     "zh": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year"
     }
    ]
   },

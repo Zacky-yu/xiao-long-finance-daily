@@ -639,7 +639,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 13:52:24 +0000",
      "summary": "Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions. Nina Mahmoudian is a Professor of Mechanical Engineering at Purdue University. Her research integrates machine learning, adaptive control, mission planning, and multi-r",
      "source": "Robohub",
-     "zh": "机器人谈话第 174 集 – 有弹性的水生机器人，与 Nina Mahmoudian 合作"
+     "zh": "机器人谈话第 174 集 – 有弹性的水生机器人，与 Nina Mahmoudian"
     }
    ]
   },
@@ -783,7 +783,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 16 Dec 2026 18:00:00 +0000",
      "summary": "The top five EVs we drove this year, plus the ones that didn't quite earn a spot on the list.",
      "source": "InsideEVs",
-     "zh": "这些是我们在 2026 年驾驶过的最好的电动汽车（以及那些没有晋级的）"
+     "zh": "这些是我们在 2026 年驾驶过的最好的电动汽车（以及那些没有晋级的电动汽车）"
     },
     {
      "title": "Why Now Is A Great Time To Get A Used EV Deal",
@@ -975,7 +975,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 16 Dec 2026 19:00:00 -0600",
      "summary": "Canada’s growing crude oil production and exports, the expanding foothold on Asian markets, and the new federally backed 1-million-barrels-per-day pipeline to the West Coast have prompted economists at the Fraser Institute to run models of what doubling oil exports by 2030 would mean for the Canadia",
      "source": "OilPrice",
-     "zh": "石油出口翻一番可增加 837,000 个就业岗位，并使加拿大 GDP 增长 7.3%"
+     "zh": "石油出口翻一番可增加 837,000 个就业岗位并使加拿大 GDP 增长 7.3%"
     },
     {
      "title": "Six Weeks That Will Decide Namibia's Oil Future",
@@ -1007,7 +1007,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 16 Dec 2026 15:00:00 -0500",
      "summary": "A developer’s 18-year quest to build a wood-burning power plant in a Massachusetts city known for its high asthma rates has come to an end. In November letters posted to the city of Springfield’s website last week, Palmer Renewable Energy and site owner Palmer Paving informed local leadership that t",
      "source": "Canary Media",
-     "zh": "一项长期奋斗的燃烧木材发电的计划最终在马萨诸塞州宣告失败"
+     "zh": "一项长期奋斗的燃烧木材发电的计划最终在马萨诸塞州夭折"
     },
     {
      "title": "Fervo gets $4.8B boost from Trump’s DOE to expand next-gen geothermal",
@@ -1015,7 +1015,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 16 Dec 2026 14:51:00 -0500",
      "summary": "Fervo Energy has secured a $4.8 billion loan commitment from the U.S. Department of Energy to expand its flagship geothermal power project in southwestern Utah. On Wednesday, Fervo said that the DOE’s Office of Energy Dominance Financing had issued a conditional commitment for a loan to help Fervo b",
      "source": "Canary Media",
-     "zh": "Fervo 获得特朗普能源部 4.8B 美元的资助，以扩大下一代地热能"
+     "zh": "Fervo 获得特朗普能源部 4.8B 美元的资助，以扩大下一代地热发电"
     },
     {
      "title": "Highland Electric Fleets adding edge compute to school bus yards",
@@ -1175,7 +1175,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 16 Dec 2026 18:20:49 +0000",
      "summary": "The CDC plan includes a heavy focus on vaccination to curb the U.S. measles outbreak.",
      "source": "STAT News",
-     "zh": "STAT+：CDC 分发计划草案以阻止麻疹疫情并恢复消除状态"
+     "zh": "STAT+：疾病预防控制中心分发计划草案以阻止麻疹疫情并恢复消除状态"
     },
     {
      "title": "Alkermes pops on new data for sleep drug",
@@ -1359,7 +1359,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 16 Dec 2026 21:00:00 +0000",
      "summary": "The 'how we stole the Death Star plans' movie may just be the boldest movie in the franchise's history.",
      "source": "Space.com",
-     "zh": "《侠盗一号》上映 10 周年：为什么卢卡斯影业没有从打破常规的《星球大战》电影中吸取更多教训？"
+     "zh": "《侠盗一号》上映 10 周年：卢卡斯影业为何没有从打破常规的《星球大战》电影中吸取更多教训？"
     },
     {
      "title": "On this day in space! Dec. 16, 1962: NASA launches Explorer 16 spacecraft to hunt micrometeoroids near Earth",
@@ -1503,7 +1503,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
      "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
      "source": "Spaceflight Now",
-     "zh": "SpaceX 为太空军发射卫星以帮助追踪空中目标"
+     "zh": "SpaceX 为太空部队发射卫星以帮助跟踪空中目标"
     },
     {
      "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
@@ -1639,7 +1639,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 00:56:51 +0530",
      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, t",
      "source": "The Hacker News",
-     "zh": "新的 Linux“脏包装”漏洞可让非特权用户在主要发行版中获得 root 权限"
+     "zh": "新的 Linux“Dirty Wrap”漏洞可让非特权用户在主要发行版中获得 root 权限"
     },
     {
      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
@@ -1647,7 +1647,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 16 Dec 2026 14:04:36 -0500",
      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
      "source": "BleepingComputer",
-     "zh": "思科警告称 ASA、FTD 防火墙存在严重漏洞，可用于攻击"
+     "zh": "思科警告称 ASA、FTD 防火墙漏洞在攻击中被利用"
     },
     {
      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
@@ -2298,6 +2298,22 @@ window.INDUSTRY_DATA = {
      "zh": "Barnwell GAAP 每股收益 - 0.01 美元，收入 301 万美元"
     },
     {
+     "title": "商务部：对3家欧盟企业在华实体开展外国补贴影响初步调查",
+     "link": "https://finance.eastmoney.com/news/1345,202612173957900317.html",
+     "pubDate": "Thu, 17 Dec 2026 15:24:12 +0800",
+     "summary": "12月17日，商务部新闻发言人黄玲在例行新闻发布会上表示，商务部近期对3家欧盟企业在华实体开展了外国补贴影响初步调查，并发放了调查问题单。下一步，将根据初步调查情况，决定是否发布公告正式启动调查。 （文章来源：人民财讯）",
+     "source": "东方财富资讯",
+     "zh": "商务部：对3家欧盟企业在华实体开展外国补贴影响初步调查"
+    },
+    {
+     "title": "7连阳后 上证指数“终于”收阴！午后多只宽基ETF再度爆量",
+     "link": "https://stock.eastmoney.com/news/11622,202612173957904276.html",
+     "pubDate": "Thu, 17 Dec 2026 15:23:50 +0800",
+     "summary": "12月17日，市场冲高回落，科创50指数、沪指收跌，创业板指、深成指涨幅明显收窄，此前一度涨超1%。截至收盘， 沪指跌0.17% ，深成指涨0.07%，创业板指涨0.31%。 盘面上， 机器人 概念走强， 网络安全 概念震荡反弹， 消费电子 板块延续强势， 可控核聚变 概念异动拉升。下跌方面， 光伏概念 走弱， 煤炭 板块震荡调整。 全市场超2700只个股上涨。沪深两市成交额 1.35万亿元 ，较上一个交易日缩量503亿。 今天，A股再度冲高回落，大致以上午10:30为界，主要股指涨幅与全市场量能预测值同步回落。 显然， 缩量继续限制着向上的动能， 但当下市场仍有些“该跌不跌”的感觉。 比如沪",
+     "source": "东方财富资讯",
+     "zh": "7连阳后 上证指数“终于”收阴！午后多只宽基ETF再度爆量"
+    },
+    {
      "title": "Value Line GAAP EPS of $0.41",
      "link": "https://seekingalpha.com/news/4683659-value-line-gaap-eps-of-041?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 17 Dec 2026 02:23:23 -0500",
@@ -2320,6 +2336,22 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "途牛 GAAP 每股收益 0.15 美元，营收 3153 万美元；给出第四季度展望"
+    },
+    {
+     "title": "【风口研报】谷歌发布最强网安AI模型!海外监管同步收紧 网安行业或迎新一轮建设周期",
+     "link": "https://stock.eastmoney.com/news/1405,202612173957901039.html",
+     "pubDate": "Thu, 17 Dec 2026 15:20:00 +0800",
+     "summary": "A股三大指数今日涨跌不一，截止收盘，沪指跌0.17%，收报3616.04点；深证成指涨0.07%，收报10813.23点；创业板指涨0.31%，收报2366.47点。沪深京三市成交额仅有1.36万亿，较昨日小幅缩量503亿。行业板块涨跌互现， 消费电子 、 通信设备 、 贵金属 、 软件开发 、 计算机设备 板块涨幅居前， 核力发电 、房屋建设、 基础建设 、 光伏设备 板块跌幅居前。个股方面，上涨股票数量超过2700只，50只股票涨停。 北京时间12月17日，谷歌推出旗下迄今最先进的 网络安全 AI模型Gemini Titanium，在Chromium测试中发现的经验证漏洞数量达到同级别竞争",
+     "source": "东方财富资讯",
+     "zh": "【风口研报】谷歌发布最强网安AI模型!海外监管同步收紧 网安行业或迎新一轮建设周期"
+    },
+    {
+     "title": "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期",
+     "link": "https://finance.eastmoney.com/news/1345,202612173957894481.html",
+     "pubDate": "Thu, 17 Dec 2026 15:16:01 +0800",
+     "summary": "商务部新闻发言人黄玲在17日举行的例行新闻发布会上回答关于中美关税休战协议是否已获延长的提问时说，中美双方经贸团队将以两国元首重要共识为引领，继续加强沟通，尊重彼此核心利益和重大关切，落实吉隆坡经贸磋商联合安排进一步延期，为中美双方企业提供稳定预期和良好环境。同时，加强分歧管控、扩大互利合作，找到妥善解决双方关切的办法，不断丰富基于尊重、公平、对等的建设性战略稳定关系的内涵。 （文章来源：新华社）",
+     "source": "东方财富资讯",
+     "zh": "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期"
     },
     {
      "title": "Nidec GAAP EPS of ¥83.91, revenue of ¥1.53B",
@@ -2567,7 +2599,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 16 Dec 2026 15:30:00 +0000",
      "summary": "Researchers have uncovered genetic variations and unusual DNA patterns that may be linked to the extraordinary longevity of the world's oldest living land animal.",
      "source": "Live Science",
-     "zh": "世界上最古老的陆生动物乔纳森陆龟是如何活到194岁的？"
+     "zh": "世界上最古老的陆地动物乔纳森陆龟是如何活到194岁的？"
     },
     {
      "title": "'The Rottweiler in the raptor world': Newly identified fossils reveal dinosaur species that was more powerful than Velociraptor",
@@ -2599,7 +2631,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 16 Dec 2026 12:00:00 +0000",
      "summary": "Archaeologists have discovered the tomb of an ancient Egyptian governor who lived about 3,600 years ago in Luxor.",
      "source": "Live Science",
-     "zh": "卢克索发现了拥有 3600 年历史的古埃及总督坟墓，同时发现了 4 个“器官”罐和一个罕见的洗涤凳"
+     "zh": "卢克索发现了拥有 3600 年历史的古埃及总督坟墓，同时发现了 4 个“风琴”罐和一个罕见的洗涤凳"
     },
     {
      "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",

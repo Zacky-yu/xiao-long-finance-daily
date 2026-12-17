@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/18 03:19:29",
+ "generated_at": "2026/12/18 03:27:52",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+     "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+     "pubDate": "Thu, 17 Dec 2026 19:24:18 GMT",
+     "summary": "",
+     "source": "Hugging Face",
+     "zh": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+    },
     {
      "title": "Mistral takes aim at China’s open AI dominance with two new models",
      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
@@ -239,14 +247,6 @@
      "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical",
      "source": "arXiv cs.AI",
      "zh": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction"
-    },
-    {
-     "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-     "link": "https://arxiv.org/abs/2612.25217",
-     "pubDate": "Thu, 17 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical perform",
-     "source": "arXiv cs.AI",
-     "zh": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics"
     }
    ]
   },
@@ -833,14 +833,6 @@
      "zh": "States file FERC complaint over PJM governance, citing permitting reform law"
     },
     {
-     "title": "Post-ITC rooftop solar: Nevada’s 75% locked credit offers lessons for other states",
-     "link": "https://www.utilitydive.com/news/post-itc-rooftop-solar-nevadas-75-locked-credit-still-workssort-of/876302/",
-     "pubDate": "Thu, 17 Dec 2026 13:00:00 -0500",
-     "summary": "A long-duration export credit lock paired with rate design that rewards on-site power consumption can keep residential solar viable without large federal tax credits, writes&nbsp;Zachary Smith, the founder of Nevada Solar Guide.",
-     "source": "Utility Dive",
-     "zh": "Post-ITC rooftop solar: Nevada’s 75% locked credit offers lessons for other states"
-    },
-    {
      "title": "America’s AI Ambitions Depend on Winning the Nuclear Energy Race",
      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Americas-AI-Ambitions-Depend-on-Winning-the-Nuclear-Energy-Race.html",
      "pubDate": "Thu, 17 Dec 2026 12:00:00 -0600",
@@ -903,14 +895,6 @@
      "summary": "BESS offtake deals have been announced between Flower and Uniper in Germany, ZE Energy and GazelEnergie in France, and R.Power and Statkraft in Poland, all-in-all covering over 400MW of capacity.",
      "source": "Energy Storage News",
      "zh": "Flower, R.Power and ZE Energy secure offtake for 400MW+ of BESS in Germany, Poland and France"
-    },
-    {
-     "title": "Louisiana regulators greenlight 7 new Entergy gas plants for Meta",
-     "link": "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/",
-     "pubDate": "Thu, 17 Dec 2026 10:35:00 -0500",
-     "summary": "During a public hearing preceding the vote, some criticized the commission&rsquo;s expedited process, which bypassed an independent recommendation from an administrative law judge about whether the project was in the public interest.",
-     "source": "Utility Dive",
-     "zh": "Louisiana regulators greenlight 7 new Entergy gas plants for Meta"
     },
     {
      "title": "Canada funds AI charging, grid codes and community solar projects",
@@ -1047,6 +1031,22 @@
      "summary": "Carrie Xiao reports on new developments at Dyness and Hithium as the Chinese energy storage companies target their technologies at an increasingly segmented market.",
      "source": "Energy Storage News",
      "zh": "Chinese energy storage players Dyness, Hithium target market segments with C&I, LDES and PV-storage products"
+    },
+    {
+     "title": "Could wind and solar reinvigorate this rural Indiana county?",
+     "link": "https://www.canarymedia.com/articles/clean-energy/wind-solar-revitalize-rural-county",
+     "pubDate": "Thu, 17 Dec 2026 03:30:00 -0500",
+     "summary": "NEWTON COUNTY, Ind. — Mike Blanding could easily have left Newton County behind. His family’s roots in this part of northwest Indiana trace back to the 1860s. He still farms the land, but has also built a lucrative career as a private equity investor and entrepreneur. He loves professional sports, l",
+     "source": "Canary Media",
+     "zh": "Could wind and solar reinvigorate this rural Indiana county?"
+    },
+    {
+     "title": "Waymo Partners with San Francisco 49ers",
+     "link": "https://cleantechnica.com/2026/12/16/waymo-partners-with-san-francisco-49ers/",
+     "pubDate": "Thu, 17 Dec 2026 03:45:49 +0000",
+     "summary": "Whether it’s toward a touchdown or a dropoff, both the 49ers and Waymo have one thing in common: drive. Now, the Faithful have a brand-new way to travel to kickoff as Waymo launches a multiyear partnership as the team’s Official Ride-Hailing Partner. Waymo provides a seamless, door-to-door ride so t",
+     "source": "CleanTechnica",
+     "zh": "Waymo Partners with San Francisco 49ers"
     }
    ]
   },
@@ -1505,6 +1505,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Redis suffers security breach exposing customer database backups",
+     "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+     "pubDate": "Thu, 17 Dec 2026 14:24:00 -0500",
+     "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+     "source": "BleepingComputer",
+     "zh": "Redis suffers security breach exposing customer database backups"
+    },
+    {
      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
      "pubDate": "Fri, 18 Dec 2026 00:25:47 +0530",
@@ -1599,14 +1607,6 @@
      "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, ",
      "source": "The Hacker News",
      "zh": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests"
-    },
-    {
-     "title": "TikTok fined $2 bilion in Europe over addictive design",
-     "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-     "pubDate": "Thu, 17 Dec 2026 08:24:48 -0500",
-     "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
-     "source": "BleepingComputer",
-     "zh": "TikTok fined $2 bilion in Europe over addictive design"
     },
     {
      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
@@ -1720,6 +1720,14 @@
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+     "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+     "pubDate": "Thu, 17 Dec 2026 19:18:22 +0000",
+     "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+     "source": "Ars Technica",
+     "zh": "LG announces \"AI sidekick\" software for its 2027 monitors"
+    },
     {
      "title": "Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed \"NemoChonks\" and developed with Nvidia, claiming Flash beats US open models (Mistral Blog)",
      "link": "https://www.techmeme.com/261217/p51#a261217p51",
@@ -1857,12 +1865,12 @@
      "zh": "Technical analysis of the November 2026 security incident"
     },
     {
-     "title": "我国光学信息处理和二元光学领域的主要奠基人之一金国藩院士去世，享年 97 岁",
+     "title": "我国光学信息处理和二元光学领域的主要奠基人之一金国藩院士逝世，享年 97 岁",
      "link": "https://www.ithome.com/1/043/787.htm",
      "pubDate": "Thu, 17 Dec 2026 17:37:44 GMT",
      "summary": "IT之家 12 月 18 日消息，清华大学昨晚对外发布讣告，中国工程院院士、我国著名的光学工程专家、教育家，我国光学仪器、光学信息处理和二元光学领域的主要奠基人之一，清华大学精密仪器系教授金国藩同志，因病医治无效，于 2026 年 12 月 17 日 19 时 10 分在北京逝世， 享年 97 岁 。 讣告提到，金国藩院士于 1929 年 1 月 7 日出生于辽宁沈阳，籍贯浙江绍兴。1946 年至 1950 年就读于北京大学工学院机械系，获学士学位，毕业后留校任教。1952 年进入清华大学工作，历任机械制造系助教、讲师、副教授，1983 年晋升教授，1994 年当选中国工程院院士。1965 年",
      "source": "IT之家",
-     "zh": "我国光学信息处理和二元光学领域的主要奠基人之一金国藩院士去世，享年 97 岁"
+     "zh": "我国光学信息处理和二元光学领域的主要奠基人之一金国藩院士逝世，享年 97 岁"
     },
     {
      "title": "内存比处理器还贵，手机厂商开始退回8GB",
@@ -1951,14 +1959,6 @@
      "summary": "IT之家 12 月 17 日消息，DeepSeek 近日迎来功能上新，带来了“语音助手”功能，支持陪聊、回答问题、查信息、帮写、帮分析等能力。 IT之家实测，DeepSeek“语音助手”功能支持音色更换，提供贝壳（百变活泼）、白浪（明朗坚定）、海星（俏皮甜美）和暗潮（低沉浑厚）四种音色， 并提供“智能搜索”功能开关 。 值得一提的是，DeepSeek“语音助手”功能还接入了苹果 iOS 端的灵动岛 / 实时活动功能，可在锁屏等界面挂断和关闭麦克风。安卓阵营这边，DeepSeek 也接入了荣耀灵动胶囊、小米超级岛等。",
      "source": "IT之家",
      "zh": "可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线"
-    },
-    {
-     "title": "澎湃 OS 4.0.100.1 Beta 测试版推送，小米 18 Fold「传奇一瞬」、「调色盘」上线",
-     "link": "https://www.ithome.com/1/043/782.htm",
-     "pubDate": "Thu, 17 Dec 2026 15:37:23 GMT",
-     "summary": "IT之家 12 月 17 日消息， 小米澎湃 OS 4.0.100.1 Beta 测试版已推送 ，新增录屏上岛、信号堆叠、应用多音量改版、三方密码管理器、相册切换浏览顺序等，更新机型包括 Xiaomi 18 Fold 、 Xiaomi 18 Pro Max 、 REDMI K100 Pro Max 等。 ▲ IT之家实拍：小米 18 Fold 折叠屏手机体验 IT之家注意到，在更新该版本后， 小米 18 Fold 中折叠手机的「传奇一瞬」和「调色盘」功能上线 。 新增“传奇一瞬”模式，直出相机级质感与景深虚化，还可以在相册后期处理获得更极致的表现，让每张照片拥有独特的氛围与质感。 新增调色盘，",
-     "source": "IT之家",
-     "zh": "澎湃 OS 4.0.100.1 Beta 测试版推送，小米 18 Fold「传奇一瞬」、「调色盘」上线"
     }
    ]
   },
@@ -2217,12 +2217,36 @@
    "total": 13,
    "items": [
     {
+     "title": "Nvidia options did something interesting during Lutnick&apos;s testimony",
+     "link": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
+     "pubDate": "Thu, 17 Dec 2026 19:19:18 GMT",
+     "summary": "Traders' response to Commerce Secretary Howard Lutnick's testimony to congress could not be more different than during Nvidia CEO Jensen Huang's two weeks ago, judging by options flows around Nvidia",
+     "source": "CNBC",
+     "zh": "Nvidia options did something interesting during Lutnick&apos;s testimony"
+    },
+    {
+     "title": "Why a late winter could boost Ross Stores",
+     "link": "https://seekingalpha.com/news/4684044-why-a-late-winter-could-boost-ross-stores?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 14:18:24 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Why a late winter could boost Ross Stores"
+    },
+    {
      "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
      "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
      "pubDate": "Thu, 17 Dec 2026 19:15:04 GMT",
      "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
      "source": "CNBC",
      "zh": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge"
+    },
+    {
+     "title": "Cybersecurity stocks could see another huge year in 2027 — and these three are favored picks",
+     "link": "https://www.marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories",
+     "pubDate": "Thu, 17 Dec 2026 19:15:00 GMT",
+     "summary": "Companies will have to beef up their defenses against cybersecurity attacks, favoring big names in the space.",
+     "source": "MarketWatch",
+     "zh": "Cybersecurity stocks could see another huge year in 2027 — and these three are favored picks"
     },
     {
      "title": "Comfort Systems USA adds 5%, joining peer gains and broader market rally",
@@ -2265,14 +2289,6 @@
      "zh": "Vanguard Short Duration Tax-Exempt Bond ETF declares $0.2177 dividend"
     },
     {
-     "title": "Vanguard Short Duration Bond ETF declares $0.3146 dividend",
-     "link": "https://seekingalpha.com/news/4684043-vanguard-short-duration-bond-etf-declares-0_3146-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 14:06:05 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Vanguard Short Duration Bond ETF declares $0.3146 dividend"
-    },
-    {
      "title": "Congress overrides Trump veto for first time in president’s second term over Epstein bill",
      "link": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1",
      "pubDate": "Thu, 17 Dec 2026 19:04:06 GMT",
@@ -2289,12 +2305,36 @@
      "zh": "美股强势逼空！纳指盘中暴涨近4%，英伟达领衔芯片股反攻，AI交易重新升温"
     },
     {
+     "title": "美国参议院以压倒性多数投票推翻美国总统特朗普对爱泼斯坦文件法案的否决；该法案现已生效成为法律",
+     "link": "https://finance.eastmoney.com/news/1959,202612183958321063.html",
+     "pubDate": "Fri, 18 Dec 2026 03:03:16 +0800",
+     "summary": "美国参议院以压倒性多数投票推翻美国总统特朗普对爱泼斯坦文件法案的否决；该法案现已生效成为法律。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国参议院以压倒性多数投票推翻美国总统特朗普对爱泼斯坦文件法案的否决；该法案现已生效成为法律"
+    },
+    {
+     "title": "普京表示将回应北约遏制 在受威胁方向部署兵力",
+     "link": "https://finance.eastmoney.com/news/11798,202612183958320714.html",
+     "pubDate": "Fri, 18 Dec 2026 03:01:41 +0800",
+     "summary": "中新社莫斯科12月17日电 俄罗斯总统普京17日在俄国防部部务委员会扩大会议上表示，北约持续扩张军事设施、在俄边境附近部署进攻性武器，并以“虚构威胁”为借口对俄实施“全面遏制”，俄方将作出回应， 在受到威胁的方向部署相应兵力 。 普京说，北约在俄边境附近部署进攻性武器已成为系统性行动，其官方文件将俄直接列为“长期威胁”，并提出所谓对俄“战争胜利论”。今年7月北约峰会进一步确定了推动成员国军事化和进一步扩军的路线。一些欧洲国家领导人声称俄罗斯可能自2029年起入侵北约国家，借以转移本国民众对其自身造成的问题的注意力。普京称， 所谓“遏制”实际上就是针对俄罗斯的侵略性行动 。 在谈到俄军近期及长期",
+     "source": "东方财富股票",
+     "zh": "普京表示将回应北约遏制 在受威胁方向部署兵力"
+    },
+    {
      "title": "马斯克获SpaceX股票锁定期豁免，向美国儿童“送股票”计划迈出关键一步，规模或超200亿美元",
      "link": "https://wallstreetcn.com/articles/3788358",
      "pubDate": "Fri, 18 Dec 2026 03:01:09 +0800",
      "summary": "马斯克向美国儿童赠送SpaceX股票的计划取得关键进展。高盛已同意豁免马斯克的部分股票锁定期限制，允许其向符合条件的美国儿童赠送SpaceX股票。按当前股价计算，马斯克与SpaceX的首批股票捐赠总价值或超过200亿美元。 当地时间12月16日，SpaceX发布公告称，作为承销商的高盛已同意授予马斯克股票锁定期豁免，专门用于其向已申领“特朗普账户”（Trump Account）、且在2026年12月31日或之前出生的符合条件的儿童，每人赠送一股SpaceX A类股票。该豁免将于12月18日正式生效。 马斯克随后在社交平台X上表示，美国财政部很可能于下周二（12月22日）分发这些股票。此前，马斯",
      "source": "华尔街见闻",
      "zh": "马斯克获SpaceX股票锁定期豁免，向美国儿童“送股票”计划迈出关键一步，规模或超200亿美元"
+    },
+    {
+     "title": "墨西哥央行维持隔夜利率在6.25%不变",
+     "link": "https://finance.eastmoney.com/news/1352,202612183958320620.html",
+     "pubDate": "Fri, 18 Dec 2026 03:00:51 +0800",
+     "summary": "墨西哥央行维持隔夜利率在6.25%不变。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "墨西哥央行维持隔夜利率在6.25%不变"
     },
     {
      "title": "英伟达提议与云计算公司就新芯片的收入进行分成",
@@ -2329,14 +2369,6 @@
      "zh": "Mistral AI与英伟达联合推出Mistral 5 Nano和Flash"
     },
     {
-     "title": "Anthropic在Claude桌面端面向免费、Pro、Max和Ultra用户推出Quick Write测试版",
-     "link": "https://finance.eastmoney.com/news/1416,202612183958318429.html",
-     "pubDate": "Fri, 18 Dec 2026 02:31:58 +0800",
-     "summary": "Anthropic 在Claude桌面端面向免费、Pro、Max和Ultra用户推出Quick Write测试版，同时实时翻译功能在iPhone和Android上面向Pro、Max和Ultra订阅用户推出测试版。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "Anthropic在Claude桌面端面向免费、Pro、Max和Ultra用户推出Quick Write测试版"
-    },
-    {
      "title": "We used AI to plan a trip to Italy on our Social Security budget — and saved hundreds of dollars",
      "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
      "pubDate": "Thu, 17 Dec 2026 18:26:00 GMT",
@@ -2345,28 +2377,12 @@
      "zh": "We used AI to plan a trip to Italy on our Social Security budget — and saved hundreds of dollars"
     },
     {
-     "title": "道琼斯指数涨2.05% 标普500指数涨3.00% 纳斯达克综合指数涨3.93%",
-     "link": "https://stock.eastmoney.com/news/11228,202612183958318076.html",
-     "pubDate": "Fri, 18 Dec 2026 02:24:39 +0800",
-     "summary": "道琼斯指数涨2.05%，标普500指数涨3.00%， 纳斯达克 综合 指数涨3.93%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "道琼斯指数涨2.05% 标普500指数涨3.00% 纳斯达克综合指数涨3.93%"
-    },
-    {
      "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
      "link": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
      "pubDate": "Thu, 17 Dec 2026 18:19:59 GMT",
      "summary": "US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted",
      "source": "Financial Times",
      "zh": "Lutnick blames Bessent and other Trump officials over Nvidia scandal"
-    },
-    {
-     "title": "周四美联储隔夜逆回购协议（RRP）使用规模为195.02亿美元",
-     "link": "https://stock.eastmoney.com/news/11722,202612183958317978.html",
-     "pubDate": "Fri, 18 Dec 2026 02:16:26 +0800",
-     "summary": "周四（12月17日），美联储隔夜逆回购协议（RRP）使用规模为195.02亿美元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "周四美联储隔夜逆回购协议（RRP）使用规模为195.02亿美元"
     },
     {
      "title": "美股三大指数集体上涨 纳指涨近4% 费城半导体指数涨超7% 英伟达涨超11%",
@@ -2439,22 +2455,6 @@
      "summary": "公募基金指数产品布局向细分产业延伸。12月17日，永赢基金、富国基金、华宝基金分别发布基金合同生效公告，旗下聚焦工程机械、电网设备、新能源金属的ETF（交易型开放式指数基金）均于12月16日成立。 万得数据显示，截至12月17日，月内全市场共有100只新基金成立，合计发行份额达640.12亿份。其中，ETF共16只，且多为行业或主题类产品，涉及14家公募基金管理人，合计发行份额达35.27亿份。 从募集情况来看，工程机...",
      "source": "经济观察网",
      "zh": "多只细分行业ETF相继成立 进一步丰富投资者资产配置选择"
-    },
-    {
-     "title": "政策性银行传达学习中央经济工作会议精神 用好新型政策性金融工具 助力经济转型发展",
-     "link": "http://www.eeo.com.cn/2026/1218/1130054.shtml",
-     "pubDate": "Fri, 18 Dec 2026 01:52:21 +0800",
-     "summary": "近日，国家开发银行、中国农业发展银行、中国进出口银行等三家政策性银行分别召开会议，传达学习中央经济工作会议精神，研究部署贯彻落实举措。 政策性银行是落实国家发展战略的重要平台，三家银行立足自身职能定位，聚焦主责主业发力，扎实做好新型政策性金融工具有关工作。 国家开发银行会议要求，全力配合积极有为的宏观政策，大力服务实体经济高质量发展。积极配合更加积极有效的财政政策，认真落实适度宽松的...",
-     "source": "经济观察网",
-     "zh": "政策性银行传达学习中央经济工作会议精神 用好新型政策性金融工具 助力经济转型发展"
-    },
-    {
-     "title": "月内煤炭主题基金净值整体走高",
-     "link": "http://www.eeo.com.cn/2026/1218/1130053.shtml",
-     "pubDate": "Fri, 18 Dec 2026 01:52:19 +0800",
-     "summary": "12月份以来，中证申万煤炭指数呈现出较强走势，与此同时，煤炭主题基金净值整体有所走高，其中有7只产品份额净值增长率超过6%。 具体来看，万得数据显示，月内国泰中证煤炭ETF（交易型开放式指数基金）以6.57%的净值增长居首，其联接基金同样表现亮眼，国泰中证煤炭ETF联接T、A份额均上涨6.2%，C、E份额均上涨6.21%。其他煤炭主题产品中，国联中证煤炭C、A份额分别上涨6.12%和6.1%，国联中证煤炭T上涨5.03%；招商中证煤炭...",
-     "source": "经济观察网",
-     "zh": "月内煤炭主题基金净值整体走高"
     }
    ]
   },
@@ -2527,6 +2527,14 @@
      "summary": "Stellar engines could take super-advanced aliens on cross-galaxy road trips.",
      "source": "Science News",
      "zh": "For a galactic getaway, build a stellar engine"
+    },
+    {
+     "title": "Science Corp. is making a \"living\" brain implant",
+     "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+     "pubDate": "Thu, 17 Dec 2026 13:00:01 +0000",
+     "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
+     "source": "Ars Technica Science",
+     "zh": "Science Corp. is making a \"living\" brain implant"
     },
     {
      "title": "Your pet may not be the stress reliever you think it is",

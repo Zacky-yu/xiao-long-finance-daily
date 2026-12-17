@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/17 08:32:35",
+ "generated_at": "2026/12/17 08:52:19",
  "recent_days": 7,
  "industries": [
   {
@@ -657,6 +657,14 @@
    "total": 5,
    "items": [
     {
+     "title": "US Senate passes bill to ban Chinese cars for at least 15 years",
+     "link": "https://cnevpost.com/2026/12/17/us-senate-passes-chinese-car-ban/",
+     "pubDate": "Thu, 17 Dec 2026 00:46:22 +0000",
+     "summary": "The ban would cover the import, production and sale of Chinese cars in the US, with the Commerce Department able to extend it on national security grounds. Read the full article on CnEVPost .",
+     "source": "CnEVPost",
+     "zh": "US Senate passes bill to ban Chinese cars for at least 15 years"
+    },
+    {
      "title": "Wawa Now Has More Than 300 Charging Stations",
      "link": "https://insideevs.com/news/819136/ionna-ev-wawa-new-station/",
      "pubDate": "Wed, 16 Dec 2026 23:47:36 +0000",
@@ -815,14 +823,6 @@
      "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.",
      "source": "TechCrunch Transport",
      "zh": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics"
-    },
-    {
-     "title": "GM takes China-developed Buick Electra E7 overseas, starting with South Korea",
-     "link": "https://cnevpost.com/2026/12/15/gm-takes-china-developed-buick-electra-e7-overseas/",
-     "pubDate": "Tue, 15 Dec 2026 13:24:16 +0000",
-     "summary": "South Korea is the Buick Electra E7's first overseas market, marking the first expansion beyond China for Buick's premium NEV sub-brand Electra. Read the full article on CnEVPost .",
-     "source": "CnEVPost",
-     "zh": "GM takes China-developed Buick Electra E7 overseas, starting with South Korea"
     },
     {
      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
@@ -1305,6 +1305,14 @@
    "total": 6,
    "items": [
     {
+     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
+     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
+    },
+    {
      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
      "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
      "pubDate": "Wed, 16 Dec 2026 23:03:19 +0000",
@@ -1481,6 +1489,14 @@
      "zh": "Rocket Lab Wins $591M Viasat Order for 160 Flatellites"
     },
     {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "pubDate": "Mon, 14 Dec 2026 22:58:33 +0000",
+     "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week"
+    },
+    {
      "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
      "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
      "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
@@ -1495,6 +1511,14 @@
      "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
+    },
+    {
+     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+     "link": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+     "pubDate": "Sun, 13 Dec 2026 13:23:52 +0000",
+     "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC"
     },
     {
      "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
@@ -1513,36 +1537,12 @@
      "zh": "What comes next for the Space Development Agency"
     },
     {
-     "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
-     "link": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
-     "pubDate": "Fri, 11 Dec 2026 02:11:23 +0000",
-     "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
-     "source": "Spaceflight Now",
-     "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
-    },
-    {
-     "title": "Space Force targets budget and procurement rules in next phase of reforms",
-     "link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
-     "pubDate": "Thu, 10 Dec 2026 15:36:06 +0000",
-     "summary": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress. The post Space Force targets budget and procurement rules in next phase of reforms appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "Space Force targets budget and procurement rules in next phase of reforms"
-    },
-    {
-     "title": "A new test for Space Force acquisition",
-     "link": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
-     "pubDate": "Thu, 10 Dec 2026 15:03:03 +0000",
-     "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A new test for Space Force acquisition appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "A new test for Space Force acquisition"
-    },
-    {
-     "title": "SpaceX launches classified payload for the National Reconnaissance Office",
-     "link": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
-     "pubDate": "Thu, 10 Dec 2026 02:03:43 +0000",
-     "summary": "The NROL-53 mission saw a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base occurred at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches classified payload for the National Reconnaissance Office"
+     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
+     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
+     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
+     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
     }
    ]
   },
@@ -1769,12 +1769,68 @@
    "total": 18,
    "items": [
     {
+     "title": "欧洲在全球科技研发中的份额却从23%跌到8%？中国呢？",
+     "link": "https://www.huxiu.com/article/4914154.html?f=rss",
+     "pubDate": "Thu, 17 Dec 2026 08:40:04 +0800",
+     "summary": "本文来自微信公众号： TOP创新区研究院 ，作者：趋势研究组 2005年12月，欧盟委员会发布年度《欧盟工业研发投资记分牌》。 那一年，全球企业研发投入排名第一的是德国车企戴姆勒-克莱斯勒（DaimlerChrysler AG），就是做奔驰的那家公司。 二十年后，榜首换成亚马逊，亚马逊的一年研发约650亿欧元。 榜首从造车的，变成卖云做电商的。 同时欧洲在全球科技研发中的份额却从23%跌到8%；美国从47%涨到62%，中国从几乎为零涨到15%。 一时间，欧洲人都在反思，说什么都都有，比如监管加码、税负太重、再分配太多，再加上“重结果平等、轻活力”的左翼心态，再不改，欧洲就要变成美国和亚洲富人的",
+     "source": "虎嗅",
+     "zh": "欧洲在全球科技研发中的份额却从23%跌到8%？中国呢？"
+    },
+    {
+     "title": "澳科学家算了笔账：申请基金，回报率不如玩老虎机",
+     "link": "https://www.huxiu.com/article/4914153.html?f=rss",
+     "pubDate": "Thu, 17 Dec 2026 08:30:30 +0800",
+     "summary": "本文来自微信公众号： 返朴 ，作者：陈小美 2026年12月初，悉尼大学两位学者的一篇评论刺痛了学术界：按2025年澳大利亚主要医学基金的资助率估算，科学家写申请书的预期回报甚至低于玩合法的老虎机。人们常以为，只要把冗长繁琐的申报材料砍短、手续简化，就能把时间还给实验台。可过去十余年间，澳大利亚资助机构真的动了刀：把上百页的申请书腰斩一半，结果如何？把流程改成两阶段初筛，又带来了什么？那些看似省下来的时间，究竟去了哪里？ 2026年12月1日，悉尼大学医学院的Duan Ni和拉尔夫·纳南（Ralph Nanan）在高教媒体Times Higher Education上打了一个刺耳的比方：澳大利",
+     "source": "虎嗅",
+     "zh": "澳科学家算了笔账：申请基金，回报率不如玩老虎机"
+    },
+    {
+     "title": "叛逆期是个过时且被歪曲的概念，父母无能才会给孩子扣帽子",
+     "link": "https://www.huxiu.com/article/4914152.html?f=rss",
+     "pubDate": "Thu, 17 Dec 2026 08:26:40 +0800",
+     "summary": "本文来自微信公众号： 那些原本是废话的常识 ，作者：叶克飞 如今在中国家庭教育中，“叛逆期”就是个筐，什么都能往里装。只要孩子逆父母长辈的意，甚至哪怕只是意见不一致，一顶“叛逆”的帽子就会压下来。 中国社会对“叛逆期”的理解，既过时又歪曲。过时是因为知识更新太慢，至于歪曲，无数概念拿到这里都会“变异”，最典型的就是情商，原本是自我意识、自我管理和自我激励，结果到了中国就被等同于左右逢源八面玲珑有眼力见。 “叛逆期”这个心理学概念诞生于20世纪初，现在看来已相当粗陋。它源于美国心理学家斯坦利·霍尔的“风暴与压力”，在这个理论中，青春期被描绘为一段由生物本能驱动的、必然充满情绪动荡和亲子冲突的时期",
+     "source": "虎嗅",
+     "zh": "叛逆期是个过时且被歪曲的概念，父母无能才会给孩子扣帽子"
+    },
+    {
+     "title": "信仰、泡沫与赌局：关于AI制药的一切",
+     "link": "https://www.huxiu.com/article/4914148.html?f=rss",
+     "pubDate": "Thu, 17 Dec 2026 08:25:20 +0800",
+     "summary": "本文来自微信公众号： 健闻咨询 ，作者：健闻咨询，编辑：李琳 起初，人们以为这只是企业上市前的一次惯常造势。 2026年11月，Anthropic上市路演，生物医药出乎意料地被提到了重要的地位。CEO Dario Amodei在路演的结尾预判说，“不到十年，癌症、阿尔茨海默病、心脏病、精神疾病将会成为历史”。 这段宣言并未掀起多大风浪。即便AI无所不能，但十年解决所有疾病，也几乎是天方夜谭。产业界确信，做一款药向来有十年十亿美元的投入预期，一个新分子从实验室到完成临床验证通常需要10年，这种情况很难改变。 更何况，Dario列举的疾病还是人类未攻克的领域，而现在“AI能否在生物医药领域超越科学",
+     "source": "虎嗅",
+     "zh": "信仰、泡沫与赌局：关于AI制药的一切"
+    },
+    {
+     "title": "技术狂想VS商业闯关：脑机接口如何跨越落地鸿沟？",
+     "link": "https://www.huxiu.com/article/4914151.html?f=rss",
+     "pubDate": "Thu, 17 Dec 2026 08:23:32 +0800",
+     "summary": "本文来自微信公众号： 科创板日报 ，作者：徐红 脑科学未来究竟能发展到何种高度？清华大学教授、博士生导师高小榕用生动的案例给出了他的畅想。 “自1924年德国医生汉斯·伯格首次记录到脑电活动以来，脑电图发展的第一个百年，技术成果陆续落地于癫痫诊疗、睡眠监测、脑机接口等领域；而下一个百年，我们有望实现泛在脑状态识别、逆图灵测试、梦境解读三大突破。” 何为泛在脑状态？高小榕解释道：“过去人类只能区分清醒、睡眠两种基础状态；有了脑电图之后，又可以细分出深度睡眠、浅睡眠、做梦、情绪好坏、疲劳程度等十多种状态，相当于2的3次方。而未来百年，识别维度将持续拓展，从2的3次方迈向2的4次方、5次方乃至6次方",
+     "source": "虎嗅",
+     "zh": "技术狂想VS商业闯关：脑机接口如何跨越落地鸿沟？"
+    },
+    {
+     "title": "OpenAI：更多网站放行 ChatGPT 智能体，头部站点屏蔽率降幅超一半",
+     "link": "https://www.ithome.com/1/043/207.htm",
+     "pubDate": "Thu, 17 Dec 2026 00:16:52 GMT",
+     "summary": "IT之家 12 月 17 日消息，据彭博社报道，OpenAI 透露，该公司已说服更多网站站长解除对其人工智能助手的封锁。这是其推动所谓“AI 智能体（AI agents）”走向主流的一项关键进展。 OpenAI 应用平台负责人格伦 · 科茨（Glen Coates）在接受采访时表示，在 11 月的几周时间里，互联网排名前 1000 的网站中，针对其机器人的拦截率“下降了一半以上”。 如今，越来越多的人开始授权 ChatGPT 以及 Meta 的 Muse 等 AI 工具，让它们代替自己完成购物、预订和填写表单等操作。但一些网站出于防止机器人抓取受版权保护内容、避免客户数据流向其他公司的考虑，对",
+     "source": "IT之家",
+     "zh": "OpenAI：更多网站放行 ChatGPT 智能体，头部站点屏蔽率降幅超一半"
+    },
+    {
      "title": "A US judge approves Character.AI&apos;s $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M (Dietrich Knauth/Reuters)",
      "link": "https://www.techmeme.com/261216/p69#a261216p69",
      "pubDate": "Wed, 16 Dec 2026 19:15:00 -0500",
      "summary": "Dietrich Knauth / Reuters : A US judge approves Character.AI's $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M &nbsp; &mdash;&nbsp; A US bankruptcy judge on Wednesday allowed Character.AI to sell its app and chatbot busines",
      "source": "Techmeme",
      "zh": "A US judge approves Character.AI&apos;s $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M (Dietrich Knauth/Reuters)"
+    },
+    {
+     "title": "英特尔酷睿 Ultra 5 4650KF 处理器跑分曝光：多核较 245KF 快约 23%",
+     "link": "https://www.ithome.com/1/043/206.htm",
+     "pubDate": "Thu, 17 Dec 2026 00:13:59 GMT",
+     "summary": "IT之家 12 月 17 日消息，科技媒体 Wccftech 昨日（12 月 16 日）发布博文， 报道称英特尔酷睿 Ultra 5 4650KF 处理器现身 GeekBench 7 跑分库，目前共有 3 条记录。 规格方面，酷睿 Ultra 5 4650KF 采用 6 个性能核、12 个能效核和 4 个低功耗能效核的组合，共 22 核 22 线程。 该处理器基础频率为 3.6GHz，最高加速频率为 5.1GHz，三级缓存为 30MB，热设计功耗为 125W。它不带核显，也不支持超频以外的集显输出。 跑分方面，3 次测试的单核成绩分别为 1,827、1,852 和 1,868 分，多核成绩分别",
+     "source": "IT之家",
+     "zh": "英特尔酷睿 Ultra 5 4650KF 处理器跑分曝光：多核较 245KF 快约 23%"
     },
     {
      "title": "火锅，正越做越小",
@@ -1785,44 +1841,12 @@
      "zh": "火锅，正越做越小"
     },
     {
-     "title": "飞书连降2级背后，是字节看透了中国ToB的真相",
-     "link": "https://www.huxiu.com/article/4914149.html?f=rss",
-     "pubDate": "Thu, 17 Dec 2026 08:08:26 +0800",
-     "summary": "本文来自微信公众号： ToB老人家 ，作者：王戴明，原文标题：《飞书连降 2 级背后，是字节看透了中国ToB的真相》 几个月前，飞书正式被拆分，产品团队被整合进豆包。 飞书负责人谢欣也不再汇报给CEO，而是转而向自己曾经的-2下属汇报。 这也意味着：飞书直接被降了2级，地位从战略组织降为了附属组织。 有人说，飞书被整合到豆包，是因为软件不再重要，AI才是未来。 飞书不过是字节AI战略的牺牲品。 但我不这么看。 飞书本身也在做AI，它优秀的用户体验、忠实的客户群体，对于飞书AI都是非常宝贵的资源，也是大多数AI产品所不具备的优势。 所以我认为，飞书的AI大概率也能做起来，和字节“All in A",
-     "source": "虎嗅",
-     "zh": "飞书连降2级背后，是字节看透了中国ToB的真相"
-    },
-    {
      "title": "《光环》系列迎重大人事变动：Halo Studios 负责人 Pierre Hintze 离职，Bungie 老将加盟新作开发",
      "link": "https://www.ithome.com/1/043/205.htm",
      "pubDate": "Thu, 17 Dec 2026 00:08:04 GMT",
      "summary": "IT之家 12 月 17 日消息，在《光环》系列迎来重大变革之际，Halo Studios 负责人皮埃尔 · 欣策（Pierre Hintze）已正式离职。 IT之家注意到，今年早些时候，微软宣布对《光环》系列进行重大调整。首先，动视（Activision）旗下的新工作室 Methodical Games 接管了该 IP。尽管微软表示将继续更新该系列的现有作品，但 Halo Studios 的未来走向仍让粉丝们感到迷茫。据 Variety 报道，Halo Studios 负责人皮埃尔 · 欣策将不再参与后续工作。他将由达蒙 · 康恩（Damon Conn）和安吉拉 · 赫申（Angela He",
      "source": "IT之家",
      "zh": "《光环》系列迎重大人事变动：Halo Studios 负责人 Pierre Hintze 离职，Bungie 老将加盟新作开发"
-    },
-    {
-     "title": "信仰、泡沫与赌局：关于AI制药的一切",
-     "link": "https://www.huxiu.com/article/4914148.html?f=rss",
-     "pubDate": "Thu, 17 Dec 2026 08:07:14 +0800",
-     "summary": "本文来自微信公众号： 健闻咨询 ，作者：健闻咨询，编辑：李琳 起初，人们以为这只是企业上市前的一次惯常造势。 2026年11月，Anthropic上市路演，生物医药出乎意料地被提到了重要的地位。CEO Dario Amodei在路演的结尾预判说，“不到十年，癌症、阿尔茨海默病、心脏病、精神疾病将会成为历史”。 这段宣言并未掀起多大风浪。即便AI无所不能，但十年解决所有疾病，也几乎是天方夜谭。产业界确信，做一款药向来有十年十亿美元的投入预期，一个新分子从实验室到完成临床验证通常需要10年，这种情况很难改变。 更何况，Dario列举的疾病还是人类未攻克的领域，而现在“AI能否在生物医药领域超越科学",
-     "source": "虎嗅",
-     "zh": "信仰、泡沫与赌局：关于AI制药的一切"
-    },
-    {
-     "title": "宗馥莉三步“掏空”娃哈哈",
-     "link": "https://www.huxiu.com/article/4914142.html?f=rss",
-     "pubDate": "Thu, 17 Dec 2026 08:06:29 +0800",
-     "summary": "本文来自微信公众号： 时代周报 ，作者：高梦阳、刘婷，原文标题：《宗馥莉三步&ldquo;掏空&rdquo;娃哈哈：参保人数仅60人，上城文旅投&ldquo;仅剩&rdquo;商标筹码，宏胜却定下300亿目标》，题图来自：视觉中国 在娃哈哈接连经历人事地震、下沙基地等多个工厂产线停工风波后，宗馥莉终于公开露面了。 12月11日晚间，宏胜集团微信公众号发文称，宏胜集团召开2026年度总结表彰大会。从微信公众号披露的图片来看，宏胜集团董事长宗馥莉一头长发，身着紫色上衣，在现场为员工与供应商颁奖。 记者也获悉，这场总结兼表彰大会自12月10日起持续多日，参会人员既包括各中心总监、各部门部长、各区域经",
-     "source": "虎嗅",
-     "zh": "宗馥莉三步“掏空”娃哈哈"
-    },
-    {
-     "title": "定额报销扩围：阶梯式降价成新趋势",
-     "link": "https://www.huxiu.com/article/4914147.html?f=rss",
-     "pubDate": "Thu, 17 Dec 2026 08:06:21 +0800",
-     "summary": "本文来自微信公众号： 村夫日记LatitudeHealth ，作者：Latitude Health 近日，上海市医保局发布了《关于本市做好第十二批国家组织药品集中带量采购有关工作的通知》（以下简称《通知》），其中最主要的内容是对《关于优化第十一批国家组织集采药品医保支付协同的通知》进行了补充，进一步完善了定额报销模式，尤其值得关注的是这份文件对不带量复活而中选的原研产品的医保支付标准给出了阶梯式降价的路径，对不带量复活的药品的长期价格趋势产生了明显的压力。 《通知》在三个方面对第十二批集采落地后在上海的医保支付标准做出了定义：不带量复活的中选产品、按适应症报量非中选产品和原有报销模式的强化。 ",
-     "source": "虎嗅",
-     "zh": "定额报销扩围：阶梯式降价成新趋势"
     },
     {
      "title": "英特尔酷睿 Ultra 7 4850K 处理器跑分曝光：多核较 270K Plus 快 10%",
@@ -1849,26 +1873,10 @@
      "zh": "Cybercab 撞上高速公路护栏，特斯拉暂停得州一地区的 Robotaxi 服务"
     },
     {
-     "title": "消息称苹果大幅收缩 Vision Pro 业务：门店库存紧张，开发团队裁员，重心转向智能眼镜",
-     "link": "https://www.ithome.com/1/043/201.htm",
-     "pubDate": "Wed, 16 Dec 2026 23:49:19 GMT",
-     "summary": "IT之家 12 月 17 日消息，据彭博社马克 · 古尔曼报道，苹果正在缩减其售价 31,999 元起的 Vision Pro 头显的销售规模。这款产品上市还不到三年，苹果的举动意味着其正从这一产品上撤退 —— 公司一度希望 Vision Pro 能拥有与 iPhone 同等重要的地位。 据彭博社核查， 这款头显已无法通过苹果官网下单、再到美国 99% 的零售门店自提，而这曾是购买该产品的主要方式。 在苹果位于美国的 269 家门店中，只有 3 家（分别位于加利福尼亚州、伊利诺伊州和新泽西州）还支持线上下单后到店自提 Vision Pro。而且即便是这几家门店，自提时间也要等到 2 月，这表明",
-     "source": "IT之家",
-     "zh": "消息称苹果大幅收缩 Vision Pro 业务：门店库存紧张，开发团队裁员，重心转向智能眼镜"
-    },
-    {
-     "title": "AMD 预热 CES 2027：更多设备、更多游戏，还有惊喜",
-     "link": "https://www.ithome.com/1/043/200.htm",
-     "pubDate": "Wed, 16 Dec 2026 23:47:55 GMT",
-     "summary": "IT之家 12 月 17 日消息，AMD 计算与图形事业部高级副总裁兼总经理杰克 · 胡因（Jack Huynh）昨日（12 月 16 日）在 X 平台发布推文， 分享了一段 14 秒的宣传视频，预热 CES 2027 展会。 胡因在推文中喊出“更多设备、更多游戏、更多可能性”，并暗示还将带来“一些惊喜”。预告片展示了玩家在 Radeon 台式机、笔记本电脑和电视上畅玩游戏的画面，最后镜头定格在胡因手持两台笔记本电脑上。IT之家附上相关截图如下： 业内预计，AMD 有望在 CES 上带来 Zen 6 架构的 Medusa 移动芯片，而桌面版 Zen 6 已传闻推迟至 Computex 2027",
-     "source": "IT之家",
-     "zh": "AMD 预热 CES 2027：更多设备、更多游戏，还有惊喜"
-    },
-    {
      "title": "Canada's Bill C-22 has received royal assent",
      "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
      "pubDate": "Wed, 16 Dec 2026 23:47:06 +0000",
-     "summary": "Article URL: https://www.parl.ca/legisinfo/en/bill/45-1/c-22 Comments URL: https://news.ycombinator.com/item?id=50928004 Points: 5 # Comments: 1",
+     "summary": "Article URL: https://www.parl.ca/legisinfo/en/bill/45-1/c-22 Comments URL: https://news.ycombinator.com/item?id=50928004 Points: 8 # Comments: 2",
      "source": "Hacker News",
      "zh": "Canada's Bill C-22 has received royal assent"
     },
@@ -1876,17 +1884,17 @@
      "title": "CU scientists discover first new land mammal from the US in 8 decades",
      "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
      "pubDate": "Wed, 16 Dec 2026 23:45:36 +0000",
-     "summary": "Article URL: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades Comments URL: https://news.ycombinator.com/item?id=50927987 Points: 12 # Comments: 1",
+     "summary": "Article URL: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades Comments URL: https://news.ycombinator.com/item?id=50927987 Points: 14 # Comments: 1",
      "source": "Hacker News",
      "zh": "CU scientists discover first new land mammal from the US in 8 decades"
     },
     {
-     "title": "笑死，创投圈嘉豪创飞全世界",
-     "link": "https://www.huxiu.com/article/4914141.html?f=rss",
-     "pubDate": "Thu, 17 Dec 2026 07:43:16 +0800",
-     "summary": "本文来自微信公众号： 佩妮Penny的世界 ，作者：佩妮小阿姨，题图来自：视觉中国 大家好，我是 penny。 今天看到个乐子，笑死我了。哈哈哈哈哈！ 死气沉沉的行业，好久没看到这么癫的事儿了，这么快乐的事情，必须要分享给大家一起开心一下。 这应该不能算我挂人吧&hellip;&hellip;毕竟这位朋友好像也没有在意这个世界的看法的样子。 有朋友分享了我一些聊天记录，看完之后，我的内心非常震撼，就我的小脑瓜，根本想象不出来世界上怎么会有这样的人。我的第一反应是，聊天记录是不是 AI 生成的。 （槽点太多了，哈哈哈哈哈哈，已经不知道该从何说起） 要注意，他不是自己一个人在发癫，他确实是拉了好多",
-     "source": "虎嗅",
-     "zh": "笑死，创投圈嘉豪创飞全世界"
+     "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
+     "link": "https://news.ycombinator.com/item?id=50927980",
+     "pubDate": "Wed, 16 Dec 2026 23:44:46 +0000",
+     "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track ever",
+     "source": "Hacker News",
+     "zh": "Canada just passed privacy destroying Bill C-22, and companies are leaving"
     },
     {
      "title": "I don't want your goddamn Claude output",
@@ -1908,7 +1916,7 @@
      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
      "link": "https://wisdomtable.ai/",
      "pubDate": "Wed, 16 Dec 2026 23:02:25 +0000",
-     "summary": "Article URL: https://wisdomtable.ai/ Comments URL: https://news.ycombinator.com/item?id=50927560 Points: 43 # Comments: 6",
+     "summary": "Article URL: https://wisdomtable.ai/ Comments URL: https://news.ycombinator.com/item?id=50927560 Points: 52 # Comments: 8",
      "source": "Hacker News",
      "zh": "Show HN: I'm 80 and built a wisdom playground with AI"
     },
@@ -1972,17 +1980,9 @@
      "title": "Muse Ember 1.1",
      "link": "https://dev.meta.ai/models/muse-ember",
      "pubDate": "Wed, 16 Dec 2026 20:31:53 +0000",
-     "summary": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 108 # Comments: 38",
+     "summary": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 110 # Comments: 41",
      "source": "Hacker News",
      "zh": "Muse Ember 1.1"
-    },
-    {
-     "title": "Evaluating AI agents on open-ended computer architecture design",
-     "link": "https://arxiv.org/abs/2612.21142",
-     "pubDate": "Wed, 16 Dec 2026 20:19:19 +0000",
-     "summary": "Article URL: https://arxiv.org/abs/2612.21142 Comments URL: https://news.ycombinator.com/item?id=50925475 Points: 11 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Evaluating AI agents on open-ended computer architecture design"
     },
     {
      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
@@ -2265,6 +2265,30 @@
    "total": 13,
    "items": [
     {
+     "title": "今日看点｜商务部将召开新闻发布会，介绍近期商务领域重点工作有关情况",
+     "link": "http://www.eeo.com.cn/2026/1217/1128603.shtml",
+     "pubDate": "Thu, 17 Dec 2026 08:39:09 +0800",
+     "summary": "12月17日下午3时，商务部将举行新闻发布会，新闻发言人介绍近期商务领域重点工作有关情况，并答记者问。",
+     "source": "经济观察网",
+     "zh": "今日看点｜商务部将召开新闻发布会，介绍近期商务领域重点工作有关情况"
+    },
+    {
+     "title": "从\"下一个iPhone\"到\"感觉像死产品\"：苹果Vision Pro黯然退场",
+     "link": "https://wallstreetcn.com/articles/3788299",
+     "pubDate": "Thu, 17 Dec 2026 08:34:06 +0800",
+     "summary": "苹果公司正悄然为其最雄心勃勃的硬件赌注画上句号。这款曾被寄予厚望、被视为足以媲美iPhone的Vision Pro头显，在上市不足三年后，已走向实质性的退场。 据彭博周四报道，Vision Pro目前在苹果美国99%的零售门店均无法通过线上下单完成门店自取，而这曾是购买该产品的主要渠道。在苹果全美269家门店中，仅加利福尼亚州、伊利诺伊州和新泽西州各一家门店仍支持线上下单自取，且最早提货时间已推迟至明年2月。与此同时，苹果已大幅削减Vision Pro的硬件研发投入，取消多个软件项目，并将相关工程师调配至智能眼镜和Siri人工智能助手等优先级更高的产品线。 多名苹果零售员工表示，库存持续萎缩且",
+     "source": "华尔街见闻",
+     "zh": "从\"下一个iPhone\"到\"感觉像死产品\"：苹果Vision Pro黯然退场"
+    },
+    {
+     "title": "A股热点前瞻丨高层调研部署“三农”工作；机构称光芯片或成AI时代核心元件",
+     "link": "https://finance.eastmoney.com/news/11874,202612173957436115.html",
+     "pubDate": "Thu, 17 Dec 2026 08:30:53 +0800",
+     "summary": "①高层调研部署“三农”工作，粮食安全再加固； ②光芯片2031年需求或达49.5亿颗，AI驱动高速扩容； ③Optimus被曝明年上岗“洗车”， 机器人 应用场景拓展； ④“十五五”大型医用设备规划出炉，手术 机器人 需求放量； ⑤字节大模型业务ARR超500亿元，商业化加速兑现； ⑥力箭一号15天两次海上发射， 商业航天 交付提速。 盘面回顾 12月16日，沪指跌0.15%报3622.14点，深成指涨0.32%，创业板指涨1.29%，沪深京三市成交约1.41万亿元。 机器人 、CPO等板块走强， 旅游酒店 、零售等板块调整。 高层在皖豫调研部署粮食安全与 乡村振兴 据新华社消息，国务院总理李",
+     "source": "东方财富资讯",
+     "zh": "A股热点前瞻丨高层调研部署“三农”工作；机构称光芯片或成AI时代核心元件"
+    },
+    {
      "title": "Anthropic携手Arm推进物理AI标准，AWS、甲骨文等参与",
      "link": "https://wallstreetcn.com/articles/3788298",
      "pubDate": "Thu, 17 Dec 2026 08:18:29 +0800",
@@ -2297,52 +2321,36 @@
      "zh": "民主党提出十点“AI权利法案”：任何AI系统可被关闭、先进模型发布前须独立安全测试"
     },
     {
-     "title": "前沿生物：融资净买入14.1万元，融资余额1.56亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612173957339746.html",
-     "pubDate": "Thu, 17 Dec 2026 07:57:36 +0800",
-     "summary": "交易所最新数据显示，前沿生物于2026年12月16日获融资买入412.99万元，融资偿还398.89万元， 当日融资净买入14.1万元。 目前，该股融资余额1.56亿，占流通市值比例为3.64%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "前沿生物：融资净买入14.1万元，融资余额1.56亿元"
+     "title": "小汽车等消费税征收环节后移：激励地方政府促消费 对企业、消费者影响几何",
+     "link": "https://finance.eastmoney.com/news/1344,202612173957344845.html",
+     "pubDate": "Thu, 17 Dec 2026 08:09:41 +0800",
+     "summary": "备受关注的消费税改革迈出关键一步。 近日，财政部、海关总署、税务总局发布《关于调整消费税征收环节等有关事项的公告》（以下简称《公告》），对小 汽车 、 摩托车 、游艇、其他贵重首饰和珠宝玉石、烟花爆竹5个品目的征收环节和税率进行了调整。自2027年1月1日起，小 汽车 、 摩托车 、游艇、其他贵重首饰和珠宝玉石的征收环节，由生产（进口）环节后移至零售环节；烟花爆竹的征收环节，由生产环节调整为生产和批发 双环 节。此外，《公告》还对部分税目、税率进行了调整优化。 征税环节后移为何选择上述5个品目？这一调整将会对企业、消费者以及地方政府带来哪些变化？ 消费税改革的关键一步 “十五五”规划纲要提出，",
+     "source": "东方财富资讯",
+     "zh": "小汽车等消费税征收环节后移：激励地方政府促消费 对企业、消费者影响几何"
     },
     {
-     "title": "振江股份：融资净买入145.4万元，融资余额4.81亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612173957339621.html",
-     "pubDate": "Thu, 17 Dec 2026 07:57:36 +0800",
-     "summary": "交易所最新数据显示， 振江股份 于2026年12月16日获融资买入583.22万元，融资偿还437.82万元， 当日融资净买入145.4万元。 目前，该股融资余额4.81亿，占流通市值比例为11.00%。 该股当日融券卖出0股，融券偿还200股， 融券净偿还200股。 目前，该股融券余量1.51万股，融券余额27.93万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的",
-     "source": "东方财富股票",
-     "zh": "振江股份：融资净买入145.4万元，融资余额4.81亿元"
+     "title": "12月17日投资日历 | 赛力斯AIROB首款消费级四足机器人发布",
+     "link": "https://finance.eastmoney.com/news/11848,202612173957341967.html",
+     "pubDate": "Thu, 17 Dec 2026 08:04:06 +0800",
+     "summary": "（1）12月16日央行开展535亿元隔夜逆回购操作。 （2）国家中医药管理局于12月17日下午15时召开“冬季保健与食养药膳”专题发布会，有关部门负责同志和中医药专家出席，介绍中医养生保健方法的基本知识和练习注意事项。 （3）商务部于12月17日下午3时举行新闻发布会，新闻发言人介绍近期商务领域重点工作有关情况并答记者问。 （4）2026 兆易创新 GD32MCU生态开发者大会于12月17日在深圳举办，主题为“让创‘芯’相逢”。 （5）2026智能感知·智启未来产业峰会暨北京国际 传感器 与应用技术展览会于12月17日至18日在北京举办，主题为“智能感知智启未来”。 （6） 网络安全 技术论坛",
+     "source": "东方财富资讯",
+     "zh": "12月17日投资日历 | 赛力斯AIROB首款消费级四足机器人发布"
     },
     {
-     "title": "振德医疗：融资净买入469.86万元，融资余额17.19亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612173957339550.html",
-     "pubDate": "Thu, 17 Dec 2026 07:57:36 +0800",
-     "summary": "交易所最新数据显示， 振德医疗 于2026年12月16日获融资买入830.87万元，融资偿还361.01万元， 当日融资净买入469.86万元。 目前，该股融资余额17.19亿，占流通市值比例为7.92%。 该股当日融券卖出2700股，融券偿还2000股， 融券净卖出700股。 目前，该股融券余量4.66万股，融券余额383.1万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内",
-     "source": "东方财富股票",
-     "zh": "振德医疗：融资净买入469.86万元，融资余额17.19亿元"
+     "title": "Coinflow raises $42m",
+     "link": "https://www.finextra.com/newsarticle/48909/coinflow-raises-42m?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Thu, 17 Dec 2026 00:01:00 GMT",
+     "summary": "Global payments infrastructure company Coinflow has raised $42 million in a funding round led by HSG, with participation from Cohen Private Ventures and Lightspeed Faction.",
+     "source": "Finextra",
+     "zh": "Coinflow raises $42m"
     },
     {
-     "title": "中望软件：融资净偿还434.52万元，融资余额2.22亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612173957339466.html",
-     "pubDate": "Thu, 17 Dec 2026 07:57:28 +0800",
-     "summary": "交易所最新数据显示， 中望软件 于2026年12月16日获融资买入1129.68万元，融资偿还1564.19万元， 当日融资净偿还434.52万元。 目前，该股融资余额2.22亿，占流通市值比例为2.67%。 该股当日融券卖出1200股，融券偿还1201股， 融券净偿还1股。 目前，该股融券余量5.8万股，融券余额284.99万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容",
-     "source": "东方财富股票",
-     "zh": "中望软件：融资净偿还434.52万元，融资余额2.22亿元"
-    },
-    {
-     "title": "皓元医药：融资净偿还1473.86万元，融资余额6.48亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612173957339362.html",
-     "pubDate": "Thu, 17 Dec 2026 07:57:28 +0800",
-     "summary": "交易所最新数据显示， 皓元医药 于2026年12月16日获融资买入3280.33万元，融资偿还4754.18万元， 当日融资净偿还1473.86万元。 目前，该股融资余额6.48亿，占流通市值比例为3.40%。 该股当日融券卖出500股，融券偿还200股， 融券净卖出300股。 目前，该股融券余量6.26万股，融券余额560.34万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分",
-     "source": "东方财富股票",
-     "zh": "皓元医药：融资净偿还1473.86万元，融资余额6.48亿元"
-    },
-    {
-     "title": "科美诊断：融资净偿还56.7万元，融资余额1.4亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612173957339254.html",
-     "pubDate": "Thu, 17 Dec 2026 07:57:21 +0800",
-     "summary": "交易所最新数据显示，科美诊断于2026年12月16日获融资买入126.70万元，融资偿还183.40万元， 当日融资净偿还56.7万元。 目前，该股融资余额1.40亿，占流通市值比例为6.83%。 该股当日融券卖出0股，融券偿还1700股， 融券净偿还1700股。 目前，该股融券余量3.95万股，融券余额20.2万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。",
-     "source": "东方财富股票",
-     "zh": "科美诊断：融资净偿还56.7万元，融资余额1.4亿元"
+     "title": "177亿净流入股票ETF！昨日ETF资金都买了什么？",
+     "link": "https://stock.eastmoney.com/news/11868,202612173957340517.html",
+     "pubDate": "Thu, 17 Dec 2026 08:00:06 +0800",
+     "summary": "东方财富 Choice数据显示，12月16日，ETF资金整体净流入161.84亿元，其中，股票型净流入176.84亿元。 股票型ETF中，当日净申购前3依次为：中证1000ETF广发，净申购39.50亿元；科创50ETF易方达，净申购34.67亿元； 中证500 ETF嘉实，净申购23.82亿元。 股票型ETF当日净赎回前3为：价值ETF易方达，净赎回5.21亿元；消费ETF汇添富，净赎回5.02亿元；创业板ETF易方达，净赎回3.08亿元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但",
+     "source": "东方财富资讯",
+     "zh": "177亿净流入股票ETF！昨日ETF资金都买了什么？"
     },
     {
      "title": "Wheat futures fall on dollar strength; U.S. ethanol production hits record high",
@@ -2393,14 +2401,6 @@
      "zh": "芯片利好点燃美股，纳指涨1.5%，美元创21个月新高，原油反弹，黄金比特币双挫"
     },
     {
-     "title": "利好突袭！清晨全线拉升！芯片巨头重大宣布",
-     "link": "https://finance.eastmoney.com/news/1344,202612173957298930.html",
-     "pubDate": "Thu, 17 Dec 2026 07:21:10 +0800",
-     "summary": "AI交易回暖！ 北京时间17日清晨，美股三大指数全线走高。截至收盘，纳指涨1.48%，标普500指数涨1.17%，道指涨0.43%。芯片股集体走强，费城 半导体 指数大涨近6%，创三周来最大涨幅。 个股方面， 存储芯片 、光 通信 等AI硬件股领涨。 闪迪 、 希捷科技 、 西部数据 涨超11%， SK海力士 涨超9%， 美光科技 涨7.87%； AXT Inc 涨超11%，Credo Technology涨近10%，Lumentum涨近8%， 康宁 、 迈威尔科技 涨超6%。AI新云服务商延续升势，CoreWeave涨超14%，NEBIUS涨超9%，IREN涨近4%。其他芯片股方面， 超威半",
-     "source": "东方财富资讯",
-     "zh": "利好突袭！清晨全线拉升！芯片巨头重大宣布"
-    },
-    {
      "title": "华尔街见闻早餐FM-Radio | 2026年12月17日",
      "link": "https://wallstreetcn.com/articles/3788289",
      "pubDate": "Thu, 17 Dec 2026 07:19:46 +0800",
@@ -2423,14 +2423,6 @@
      "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
      "source": "CNBC",
      "zh": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement"
-    },
-    {
-     "title": "鸽派来了！美联储副主席：紧盯能源跌势与AI基建放缓，明年利率路径或生变",
-     "link": "https://wallstreetcn.com/articles/3788292",
-     "pubDate": "Thu, 17 Dec 2026 07:09:55 +0800",
-     "summary": "美联储理事、金融监管副主席鲍曼表示，控制由能源冲击与AI热潮引发的持续性通胀仍是她的首要任务。 12月16日周三，美国纽约举行的耶鲁CEO峰会上，美联储理事鲍曼（Michelle Bowman）指出， 若近期能源价格的跌势得以延续，且AI基础设施建设的狂热势头出现放缓，将可能改变她对明年利率路径的评估。 不过鲍曼警告称， AI数据中心复杂的循环融资模式及潜在的信用紧缩，不仅可能抑制经济增长与通胀，更对整体金融稳定构成实质性风险。 鲍曼指出当前通胀比预期更具黏性，她预计11月核心PCE将上涨3.4%，整体PCE通胀率将达到3.7%。与此同时， 美联储正对AI行业潜在的泡沫破裂进行压力测试，并将防",
-     "source": "华尔街见闻",
-     "zh": "鸽派来了！美联储副主席：紧盯能源跌势与AI基建放缓，明年利率路径或生变"
     },
     {
      "title": "SideChannel outlines plan for positive operating cash flow in fiscal 2027 amid going concern disclosure",
@@ -2497,12 +2489,20 @@
      "zh": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry"
     },
     {
-     "title": "数字安全跃居2027年头号风险！网安再迎催化 多股获融资客抢筹(名单)",
-     "link": "https://finance.eastmoney.com/news/1349,202612173957285584.html",
-     "pubDate": "Thu, 17 Dec 2026 06:34:08 +0800",
-     "summary": "德银调查显示，数字安全威胁已被投资者列为2027年最担忧的市场风险。 法国通过法案扩容网安义务主体，全球 网络安全 投入有望加码。 德银调查：数字安全成头号风险 据财联社12月16日报道， 德意志银行 最新调查显示，数字安全威胁被视为2027年的头号市场风险。这项于12月9日至15日进行、收到410份回复的调查显示， 55.2% 的受访者将网络攻击等数字安全威胁列为2027年最大市场风险之一，科技公司估值暴跌或AI热情消退以55%紧随其后，两者仅相差0.2个百分点。与之对比，2025年12月的同类调查中，数字安全威胁的占比尚仅为 7% ，一年间跃升幅度明显。 政策端的回应正在同步落地。法国总理",
-     "source": "东方财富资讯",
-     "zh": "数字安全跃居2027年头号风险！网安再迎催化 多股获融资客抢筹(名单)"
+     "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+     "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+     "pubDate": "Wed, 16 Dec 2026 21:54:00 GMT",
+     "summary": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
+     "source": "MarketWatch",
+     "zh": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery"
+    },
+    {
+     "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+     "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+     "pubDate": "Wed, 16 Dec 2026 21:41:00 GMT",
+     "summary": "The S&P 500 is down around 5% so far this month",
+     "source": "MarketWatch",
+     "zh": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year"
     }
    ]
   },

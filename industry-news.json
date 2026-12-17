@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/17 08:52:19",
+ "generated_at": "2026/12/17 08:55:54",
  "recent_days": 7,
  "industries": [
   {
@@ -1769,12 +1769,60 @@
    "total": 18,
    "items": [
     {
+     "title": "微软开发反向跨设备接续功能：Win11 电脑任务可流转至手机继续处理",
+     "link": "https://www.ithome.com/1/043/214.htm",
+     "pubDate": "Thu, 17 Dec 2026 00:50:13 GMT",
+     "summary": "IT之家 12 月 17 日消息，据 Android Authority 报道，微软似乎正在为“连接至 Windows”（Link to Windows）开发一种新模式，让“跨设备恢复”（Cross-Device Resume）功能支持在手机上接续电脑上的任务。 目前，微软的“跨设备恢复”功能主要支持用户在手机上开始使用某个应用，然后在电脑上打开同一应用并无缝接续。但是，如果反向扩展这项功能，让用户在电脑上发起操作，然后再无缝转移到手机上会怎样呢？在“连接至 Windows”应用的 1.26121.127.0-beta 测试版中，出现了这一进展的最新线索。 通过这一更新版本，现在能够触发上文提",
+     "source": "IT之家",
+     "zh": "微软开发反向跨设备接续功能：Win11 电脑任务可流转至手机继续处理"
+    },
+    {
+     "title": "我们为这样的世界努力了很久，却几乎没想过抵达之后怎么办",
+     "link": "https://www.huxiu.com/article/4914155.html?f=rss",
+     "pubDate": "Thu, 17 Dec 2026 08:46:34 +0800",
+     "summary": "本文来自微信公众号： 不懂经 ，作者：不懂经也叔的Rust 尼克·博斯特罗姆（Nick Bostrom）不再担心世界末日了。 现在他担心的是乌托邦。 这是《纽约时报》不久前给他下的最新判断，概括了一位先知二十来年的转向。2014年，这个瑞典人出版《超级智能》，第一次把“AI毁灭人类”从科幻笑话变成一道严肃的计算题。马斯克、奥特曼、盖茨都公开支持过他的警告。 他创办的牛津人类未来研究所，后来成了全世界研究AI存在风险的核心机构。可以说，今天我们听到的每一句末日警告，都能在他那里找到源头。整个AI末日叙事产业，他是鼻祖之一。 现在他说，那枚硬币有两面。而他只给人看了反面。 设想有一天，工作交给机器",
+     "source": "虎嗅",
+     "zh": "我们为这样的世界努力了很久，却几乎没想过抵达之后怎么办"
+    },
+    {
+     "title": "逆向Skydive 背后的技术实现",
+     "link": "https://www.huxiu.com/article/4914156.html?f=rss",
+     "pubDate": "Thu, 17 Dec 2026 08:43:22 +0800",
+     "summary": "本文来自微信公众号： 深思圈 ，作者：深思圈，原文标题：《深度解析 ｜ 逆向 Skydive 背后的技术实现》 今天我们来深度解析一个挺反常的发布：OpenAI在macOS上推出了实时桌面操作工具Skydive，号称能用思考的速度操作电脑，底层模型却根本没换，跑的还是两个月前发过的GPT-6.1 Terra。 2026年12月14日，Skydive直接集成进了macOS版ChatGPT和Codex桌面端，没有独立安装包。带队的是Ari Weinstein，早年做过被苹果收购的Workflow，也就是后来iPhone上的快捷指令。Sam Altman把它比作多点触控之后的下一次交互变化，Open",
+     "source": "虎嗅",
+     "zh": "逆向Skydive 背后的技术实现"
+    },
+    {
      "title": "欧洲在全球科技研发中的份额却从23%跌到8%？中国呢？",
      "link": "https://www.huxiu.com/article/4914154.html?f=rss",
      "pubDate": "Thu, 17 Dec 2026 08:40:04 +0800",
      "summary": "本文来自微信公众号： TOP创新区研究院 ，作者：趋势研究组 2005年12月，欧盟委员会发布年度《欧盟工业研发投资记分牌》。 那一年，全球企业研发投入排名第一的是德国车企戴姆勒-克莱斯勒（DaimlerChrysler AG），就是做奔驰的那家公司。 二十年后，榜首换成亚马逊，亚马逊的一年研发约650亿欧元。 榜首从造车的，变成卖云做电商的。 同时欧洲在全球科技研发中的份额却从23%跌到8%；美国从47%涨到62%，中国从几乎为零涨到15%。 一时间，欧洲人都在反思，说什么都都有，比如监管加码、税负太重、再分配太多，再加上“重结果平等、轻活力”的左翼心态，再不改，欧洲就要变成美国和亚洲富人的",
      "source": "虎嗅",
      "zh": "欧洲在全球科技研发中的份额却从23%跌到8%？中国呢？"
+    },
+    {
+     "title": "无需买 100+ 美元订阅会员：OpenAI 高价控电脑 AI Skydive 刚出，至少 6 款开源平替项目涌现",
+     "link": "https://www.ithome.com/1/043/212.htm",
+     "pubDate": "Thu, 17 Dec 2026 00:38:11 GMT",
+     "summary": "IT之家 12 月 17 日消息，科技媒体 NeoWin 昨日（12 月 16 日）发布博文，在 OpenAI 发布 Skydive 不到 48 小时 ， 开发者 @WalidBou07 成功借助 Skydive 逆向自身，并在 30 分钟内做出了免费开源的 macOS 替代方案 Freefall。 Skydive 是 OpenAI 推出的电脑操控型 AI 智能体，可按指令接管电脑执行操作，官方称其默认模式速度最高提升 17 倍，最快模式提升 26 倍，每分钟点击超过 300 次。 不过它会大量消耗 ChatGPT Work 与 Codex 的每周共享额度：默认模式每周约 5 至 25 小时，",
+     "source": "IT之家",
+     "zh": "无需买 100+ 美元订阅会员：OpenAI 高价控电脑 AI Skydive 刚出，至少 6 款开源平替项目涌现"
+    },
+    {
+     "title": "消息称 Anthropic 洽谈筹资约 170 亿美元，用于采购英伟达芯片",
+     "link": "https://www.ithome.com/1/043/211.htm",
+     "pubDate": "Thu, 17 Dec 2026 00:35:19 GMT",
+     "summary": "IT之家 12 月 17 日消息，据路透社报道，一位知情人士当地时间周三透露，Anthropic 正在洽谈筹集约 170 亿美元 （IT之家注：现汇率约合 1,141.02 亿元人民币） 的资金，用于从英伟达（Nvidia）购买芯片。这笔交易是英伟达 5,000 亿美元 （现汇率约合 3.36 万亿元人民币） 融资平台计划的一部分。 该知情人士称，参与放贷的机构包括黑石集团（Blackstone）、阿波罗全球管理公司（Apollo Global Management）和高盛（Goldman Sachs），Anthropic 目前正在与它们进行谈判。该人士补充说，这笔交易有望在明年年初最终敲定。",
+     "source": "IT之家",
+     "zh": "消息称 Anthropic 洽谈筹资约 170 亿美元，用于采购英伟达芯片"
+    },
+    {
+     "title": "观测到 270K 及以上温度超导转变，我国科研团队实现氢基超导新突破",
+     "link": "https://www.ithome.com/1/043/210.htm",
+     "pubDate": "Thu, 17 Dec 2026 00:33:59 GMT",
+     "summary": "IT之家 12 月 17 日消息，今天（17 日）上午，据新华社报道，吉林大学物理学院刘广韬和黄晓丽两个科研团队在氢基超导研究领域取得进展，分别独立观测到 270K（IT之家注：约-3℃）及以上的超导转变 ，突破此前的超导转变温度纪录。两项成果分别以独立论文形式于北京时间 12 月 17 日同期发表于国际学术期刊《自然》。 报道提到，多年来，科学家不断为超导材料寻找更优的“配方”，推动超导转变温度向室温靠近。 一种途径是先设计，再验证。基于中国科学院院士马琰铭提出的“以笼型氢化物构筑高温超导体”设计思路，吉林大学刘寒雨教授于 2024 年通过理论计算， 预测一种由镧、钪和氢组成的笼型富氢化合物",
+     "source": "IT之家",
+     "zh": "观测到 270K 及以上温度超导转变，我国科研团队实现氢基超导新突破"
     },
     {
      "title": "澳科学家算了笔账：申请基金，回报率不如玩老虎机",
@@ -1801,20 +1849,20 @@
      "zh": "信仰、泡沫与赌局：关于AI制药的一切"
     },
     {
-     "title": "技术狂想VS商业闯关：脑机接口如何跨越落地鸿沟？",
-     "link": "https://www.huxiu.com/article/4914151.html?f=rss",
-     "pubDate": "Thu, 17 Dec 2026 08:23:32 +0800",
-     "summary": "本文来自微信公众号： 科创板日报 ，作者：徐红 脑科学未来究竟能发展到何种高度？清华大学教授、博士生导师高小榕用生动的案例给出了他的畅想。 “自1924年德国医生汉斯·伯格首次记录到脑电活动以来，脑电图发展的第一个百年，技术成果陆续落地于癫痫诊疗、睡眠监测、脑机接口等领域；而下一个百年，我们有望实现泛在脑状态识别、逆图灵测试、梦境解读三大突破。” 何为泛在脑状态？高小榕解释道：“过去人类只能区分清醒、睡眠两种基础状态；有了脑电图之后，又可以细分出深度睡眠、浅睡眠、做梦、情绪好坏、疲劳程度等十多种状态，相当于2的3次方。而未来百年，识别维度将持续拓展，从2的3次方迈向2的4次方、5次方乃至6次方",
-     "source": "虎嗅",
-     "zh": "技术狂想VS商业闯关：脑机接口如何跨越落地鸿沟？"
+     "title": "瑞士奢侈腕表品牌欧米茄遭数据泄露，最早 9 年前的客户信息面临风险",
+     "link": "https://www.ithome.com/1/043/209.htm",
+     "pubDate": "Thu, 17 Dec 2026 00:22:54 GMT",
+     "summary": "IT之家 12 月 17 日消息，当地时间 14 日，瑞士奢侈腕表品牌欧米茄披露，网络犯罪分子利用第三方软件组件的漏洞访问了客户数据，导致最早可追溯至 9 年前的客户信息泄露。 创立于 1848 年的欧米茄以潜水腕表闻名，也因参与太空探索和为奥运会提供计时服务而广为人知。 欧米茄向美国加州总检察长提交的正式通知显示，当地时间 11 月 27 日至 29 日，欧米茄网上商城遭到入侵。攻击者利用商城与支付服务商之间的对接模块存在的漏洞，获取了客户的敏感数据。 可能泄露的信息包括 客户姓名、电子邮箱地址和电话号码 ，客户在 2017 年至 2021 年间通过网上商城下单的购物记录也遭到泄露。所幸， ",
+     "source": "IT之家",
+     "zh": "瑞士奢侈腕表品牌欧米茄遭数据泄露，最早 9 年前的客户信息面临风险"
     },
     {
-     "title": "OpenAI：更多网站放行 ChatGPT 智能体，头部站点屏蔽率降幅超一半",
-     "link": "https://www.ithome.com/1/043/207.htm",
-     "pubDate": "Thu, 17 Dec 2026 00:16:52 GMT",
-     "summary": "IT之家 12 月 17 日消息，据彭博社报道，OpenAI 透露，该公司已说服更多网站站长解除对其人工智能助手的封锁。这是其推动所谓“AI 智能体（AI agents）”走向主流的一项关键进展。 OpenAI 应用平台负责人格伦 · 科茨（Glen Coates）在接受采访时表示，在 11 月的几周时间里，互联网排名前 1000 的网站中，针对其机器人的拦截率“下降了一半以上”。 如今，越来越多的人开始授权 ChatGPT 以及 Meta 的 Muse 等 AI 工具，让它们代替自己完成购物、预订和填写表单等操作。但一些网站出于防止机器人抓取受版权保护内容、避免客户数据流向其他公司的考虑，对",
+     "title": "三星 CES 2027 将展出新款 AI 厨电：帮你更新食材清单的冰箱、自动调小火力的电磁炉等",
+     "link": "https://www.ithome.com/1/043/208.htm",
+     "pubDate": "Thu, 17 Dec 2026 00:21:27 GMT",
+     "summary": "IT之家 12 月 17 日消息，三星电子今天宣布，在当地时间 2027 年 1 月 5 日开幕的 CES 2027 展览会中，新款系列厨电即将正式亮相。三星希望减少用户在清点食材、照看火候上花费的精力，让日常备餐更轻松。 其中，新款 Bespoke AI 法式多门冰箱 可通过内置摄像头自动更新食材清单 ，用户无需手动记录就能知道冰箱里还有哪些食材。新款电磁灶则能 在水烧开前自动调小火力 ，减少溢锅的情况。 新冰箱搭载了三星最新的 AI 视觉识别等技术，用户存取食材时，冰箱可自动识别支持的食材种类，并同步更新食材清单。自 2024 年首次推出以来，AI 视觉识别功能经过云端 AI 升级，能识别",
      "source": "IT之家",
-     "zh": "OpenAI：更多网站放行 ChatGPT 智能体，头部站点屏蔽率降幅超一半"
+     "zh": "三星 CES 2027 将展出新款 AI 厨电：帮你更新食材清单的冰箱、自动调小火力的电磁炉等"
     },
     {
      "title": "A US judge approves Character.AI&apos;s $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M (Dietrich Knauth/Reuters)",
@@ -1823,54 +1871,6 @@
      "summary": "Dietrich Knauth / Reuters : A US judge approves Character.AI's $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M &nbsp; &mdash;&nbsp; A US bankruptcy judge on Wednesday allowed Character.AI to sell its app and chatbot busines",
      "source": "Techmeme",
      "zh": "A US judge approves Character.AI&apos;s $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M (Dietrich Knauth/Reuters)"
-    },
-    {
-     "title": "英特尔酷睿 Ultra 5 4650KF 处理器跑分曝光：多核较 245KF 快约 23%",
-     "link": "https://www.ithome.com/1/043/206.htm",
-     "pubDate": "Thu, 17 Dec 2026 00:13:59 GMT",
-     "summary": "IT之家 12 月 17 日消息，科技媒体 Wccftech 昨日（12 月 16 日）发布博文， 报道称英特尔酷睿 Ultra 5 4650KF 处理器现身 GeekBench 7 跑分库，目前共有 3 条记录。 规格方面，酷睿 Ultra 5 4650KF 采用 6 个性能核、12 个能效核和 4 个低功耗能效核的组合，共 22 核 22 线程。 该处理器基础频率为 3.6GHz，最高加速频率为 5.1GHz，三级缓存为 30MB，热设计功耗为 125W。它不带核显，也不支持超频以外的集显输出。 跑分方面，3 次测试的单核成绩分别为 1,827、1,852 和 1,868 分，多核成绩分别",
-     "source": "IT之家",
-     "zh": "英特尔酷睿 Ultra 5 4650KF 处理器跑分曝光：多核较 245KF 快约 23%"
-    },
-    {
-     "title": "火锅，正越做越小",
-     "link": "https://www.huxiu.com/article/4914150.html?f=rss",
-     "pubDate": "Thu, 17 Dec 2026 08:10:04 +0800",
-     "summary": "本文来自微信公众号： 斑马消费 ，作者：任建新 冬天，火锅正式迎来消费旺季，但今年以来，有9万家火锅店没能熬到收获季。 数据很残酷。2021年四季度，全国火锅门店曾高达61.5万家，此后一路下滑，到今年上半年末已仅剩45.6万家。 面对激烈的市场竞争和消费者普遍追求性价比的趋势，火锅行业不得不普遍下调客单价，以求将消费者吸引到店里来。 传统火锅店的降价，已无法满足市场需求，并不新奇的小火锅终于等来了属于自己的春天，成为了火锅行业为数不多的亮色。 9万家店未能熬到冬天 近期，全国各地陆续入冬，火锅行业也迎来了一年一度的传统旺季。 据媒体报道，12月6日，北京下了今年入冬以来最大的一场雪，当天一全",
-     "source": "虎嗅",
-     "zh": "火锅，正越做越小"
-    },
-    {
-     "title": "《光环》系列迎重大人事变动：Halo Studios 负责人 Pierre Hintze 离职，Bungie 老将加盟新作开发",
-     "link": "https://www.ithome.com/1/043/205.htm",
-     "pubDate": "Thu, 17 Dec 2026 00:08:04 GMT",
-     "summary": "IT之家 12 月 17 日消息，在《光环》系列迎来重大变革之际，Halo Studios 负责人皮埃尔 · 欣策（Pierre Hintze）已正式离职。 IT之家注意到，今年早些时候，微软宣布对《光环》系列进行重大调整。首先，动视（Activision）旗下的新工作室 Methodical Games 接管了该 IP。尽管微软表示将继续更新该系列的现有作品，但 Halo Studios 的未来走向仍让粉丝们感到迷茫。据 Variety 报道，Halo Studios 负责人皮埃尔 · 欣策将不再参与后续工作。他将由达蒙 · 康恩（Damon Conn）和安吉拉 · 赫申（Angela He",
-     "source": "IT之家",
-     "zh": "《光环》系列迎重大人事变动：Halo Studios 负责人 Pierre Hintze 离职，Bungie 老将加盟新作开发"
-    },
-    {
-     "title": "英特尔酷睿 Ultra 7 4850K 处理器跑分曝光：多核较 270K Plus 快 10%",
-     "link": "https://www.ithome.com/1/043/204.htm",
-     "pubDate": "Thu, 17 Dec 2026 00:06:14 GMT",
-     "summary": "IT之家 12 月 17 日消息，科技媒体 Tom's Hardware 昨日（12 月 16 日）发布博文，报道称英特尔 Nova Lake 桌面处理器（上市后预估名为酷睿 Ultra 4000 系列）跑分再次曝光。 IT之家查询 Geekbench 7 数据，目前尚未发布的酷睿 Ultra 7 4850K 处理器共有 3 条记录，单核最高 3,031 分，多核最高 30,234 分。 与上一代旗舰酷睿 Ultra 7 270K Plus 相比，单核高约 3%，多核高约 10%。Wccftech 则称，它与 Core Ultra 7 265KF 相比，单核快约 8%，多核快约 30%。 IT",
-     "source": "IT之家",
-     "zh": "英特尔酷睿 Ultra 7 4850K 处理器跑分曝光：多核较 270K Plus 快 10%"
-    },
-    {
-     "title": "美国司法部遭黑客入侵，“正逐步淘汰”的旧系统中招",
-     "link": "https://www.ithome.com/1/043/203.htm",
-     "pubDate": "Wed, 16 Dec 2026 23:58:30 GMT",
-     "summary": "IT之家 12 月 17 日消息，据路透社报道，美国司法部发言人及知情人士透露，该部门一套紧急警报系统 遭一名或多名黑客入侵 。 过去一周内，黑客入侵了联邦政府的一套危机通信系统，该系统专门用于向工作人员发送紧急警报。 当地时间 16 日，美国司法部发言人通过电子邮件中回应称：“此次受影响的是一套 原本就在逐步淘汰的旧系统 ，且已下线。调查仍在进行，迄今没有重大服务中断情况需要通报。” 以色列网络安全公司 Gambit Security 披露，黑客从美国一家政府机构的联邦警报系统中 窃取了电话号码和短信内容 ，系统名称则未透露。上述知情人士证实，遭入侵的系统隶属于美国司法部。 当地时间 9 日",
-     "source": "IT之家",
-     "zh": "美国司法部遭黑客入侵，“正逐步淘汰”的旧系统中招"
-    },
-    {
-     "title": "Cybercab 撞上高速公路护栏，特斯拉暂停得州一地区的 Robotaxi 服务",
-     "link": "https://www.ithome.com/1/043/202.htm",
-     "pubDate": "Wed, 16 Dec 2026 23:56:56 GMT",
-     "summary": "IT之家 12 月 17 日消息，特斯拉刚刚在奥斯汀以北的得克萨斯州朗德洛克（Round Rock）地区暂停了 Robotaxi（自动驾驶出租车）服务，而就在两周前，该公司才刚刚将业务扩展至该区域。此次暂停服务是因为一辆 Cybercab 撞上了高速公路护栏，万幸的是，这次事故没有造成人员死亡。 特斯拉的 Robotaxi 服务去年首次在得克萨斯州奥斯汀推出，此后一直在逐步扩大服务范围，不仅覆盖奥斯汀周边地区，还向其他区域延伸。 此外，特斯拉最终也申请了加州的测试许可证，这表明其可能会在未来几个月内尝试在加州运营自动驾驶车辆。 特斯拉在奥斯汀地区的最新一次扩张就在两周前，其服务范围扩大至位于奥",
-     "source": "IT之家",
-     "zh": "Cybercab 撞上高速公路护栏，特斯拉暂停得州一地区的 Robotaxi 服务"
     },
     {
      "title": "Canada's Bill C-22 has received royal assent",
@@ -2265,12 +2265,28 @@
    "total": 13,
    "items": [
     {
+     "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+     "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+     "pubDate": "Thu, 17 Dec 2026 00:52:38 GMT",
+     "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+     "source": "CNBC",
+     "zh": "Senate passes bill banning Chinese automakers in U.S. through at least 2042"
+    },
+    {
      "title": "今日看点｜商务部将召开新闻发布会，介绍近期商务领域重点工作有关情况",
      "link": "http://www.eeo.com.cn/2026/1217/1128603.shtml",
      "pubDate": "Thu, 17 Dec 2026 08:39:09 +0800",
      "summary": "12月17日下午3时，商务部将举行新闻发布会，新闻发言人介绍近期商务领域重点工作有关情况，并答记者问。",
      "source": "经济观察网",
      "zh": "今日看点｜商务部将召开新闻发布会，介绍近期商务领域重点工作有关情况"
+    },
+    {
+     "title": "AI风向明年大变？民主党发布“监管蓝图” 安全、数据中心、税改多管齐下！",
+     "link": "https://finance.eastmoney.com/news/1959,202612173957439386.html",
+     "pubDate": "Thu, 17 Dec 2026 08:36:00 +0800",
+     "summary": "美东时间周三（16日），即将上任的美国众议院议长、纽约州民主党人哈基姆·杰弗里斯（Hakeem Jeffries）阐述了迄今为止 最全面的设想 ，即民主党多数派将在下届国会中优先考虑哪些事项，以试图控制 人工智能 （AI）的发展。 所谓的《 人工智能 权利法案》（AI Bill of Rights）由众议院民主党 人工智能 与创新经济委员会（杰弗里斯于 2025 年创建的一个民主党团体）制定，列出了一系列广泛的优先事项，并 为明年指定AI政策提供指导，确保这一快速发展的技术始终处于人类控制之下。 尽管文件并未直接背书某项具体法案，但 明确确立了涵盖十大支柱的监管框架， 旨在人工智能得到广泛应用",
+     "source": "东方财富资讯",
+     "zh": "AI风向明年大变？民主党发布“监管蓝图” 安全、数据中心、税改多管齐下！"
     },
     {
      "title": "从\"下一个iPhone\"到\"感觉像死产品\"：苹果Vision Pro黯然退场",
@@ -2297,12 +2313,12 @@
      "zh": "Anthropic携手Arm推进物理AI标准，AWS、甲骨文等参与"
     },
     {
-     "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-     "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-     "pubDate": "Thu, 17 Dec 2026 00:16:38 GMT",
-     "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
-     "source": "CNBC",
-     "zh": "Senate passes bill banning Chinese automakers in U.S. through at least 2042"
+     "title": "我国科研团队刷新超导转变温度纪录",
+     "link": "https://finance.eastmoney.com/news/11158,202612173957381894.html",
+     "pubDate": "Thu, 17 Dec 2026 08:17:22 +0800",
+     "summary": "实现室温超导，是科学界长期追求的目标。近日，吉林大学物理学院刘广韬和黄晓丽两个科研团队在氢基超导研究领域取得进展，分别独立观测到270K及以上的超导转变，突破此前的超导转变温度纪录。两项成果分别以独立论文形式于北京时间12月17日同期发表于国际学术期刊《自然》。 多年来，科学家不断为超导材料寻找更优的“配方”，推动超导转变温度向室温靠近。 一种途径是先设计，再验证。基于中国科学院院士马琰铭提出的“以笼型氢化物构筑高温超导体”设计思路，吉林大学刘寒雨教授于2024年通过理论计算，预测一种由镧、钪和氢组成的笼型富氢化合物LaSc2H24具有潜在的高温超导特性。 随后，刘广韬团队在高压条件下成功制备",
+     "source": "东方财富资讯",
+     "zh": "我国科研团队刷新超导转变温度纪录"
     },
     {
      "title": "近20年谈判落地，印度与欧盟签署自贸协定，仍待欧洲议会批准",
@@ -2359,22 +2375,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Wheat futures fall on dollar strength; U.S. ethanol production hits record high"
-    },
-    {
-     "title": "谷歌与美国监管机构达成10亿美元和解 同意学校关闭AI搜索功能",
-     "link": "https://finance.eastmoney.com/news/1344,202612173957303180.html",
-     "pubDate": "Thu, 17 Dec 2026 07:46:28 +0800",
-     "summary": "据英国《金融时报》、路透社报道，谷歌已与美国联邦贸易委员会（FTC）达成一项价值10亿美元的和解协议，同意允许学校关闭其搜索引擎中的 人工智能 功能。白宫转发相关新闻并表示：“这是史上最大的儿童隐私和解协议。” 此前，谷歌因涉嫌在未经家长同意的情况下允许未满13岁的儿童使用Gemini AI聊天 机器人 ，以及不当收集未成年人数据而遭到调查。 谷歌周三表示，将推出一个不包含AI模式（AI Mode）和AI概览（AI Overviews）功能的搜索版本。此前，谷歌曾表示，如果学校希望限制AI在课堂中的使用，公司可能完全停止向这些学校提供搜索服务。 谷歌母公司Alphabet此前声称，由于AI技术",
-     "source": "东方财富资讯",
-     "zh": "谷歌与美国监管机构达成10亿美元和解 同意学校关闭AI搜索功能"
-    },
-    {
-     "title": "豆包世界模型“接棒”Astra！物理AI站上风口(附股)",
-     "link": "https://finance.eastmoney.com/news/11822,202612173957301896.html",
-     "pubDate": "Thu, 17 Dec 2026 07:44:09 +0800",
-     "summary": "AI越来越“懂物理”了。 12月16日，火山引擎预览发布豆包世界模型Seed-World 1.0与3D生成模型Seed3D 3.0；就在不到一周前，OpenAI新旗舰GPT-6.3 Astra刚凭“盲猜笔迹”火遍全网， Anthropic 也有最新动作。 让AI理解并推演物理世界，正成为全球大模型竞速的 新焦点 。 豆包世界模型“走进一张图” 12月16日，火山引擎在FORCE原动力大会上预览发布豆包世界模型Seed-World 1.0。 据悉，基于单张图片，该模型可深度理解空间关系、构建可交互世界，用户可用键鼠移动、对话指令或拖拽方式改变场景。 (来源：火山引擎官微) 模型还能真实还原重力、",
-     "source": "东方财富资讯",
-     "zh": "豆包世界模型“接棒”Astra！物理AI站上风口(附股)"
     },
     {
      "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",

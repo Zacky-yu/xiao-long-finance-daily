@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/17 10:10:49",
+ "generated_at": "2026/12/17 10:29:56",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
+     "link": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
+     "pubDate": "Thu, 17 Dec 2026 02:26:09 +0000",
+     "summary": "We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights. The post Best AI Decision Models in 2026: 10 Models Ranked and Compared appeared first on Mark",
+     "source": "MarkTechPost",
+     "zh": "2026 年最佳人工智能决策模型：10 个模型排名和比较"
+    },
     {
      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
@@ -239,14 +247,6 @@
      "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engine",
      "source": "arXiv cs.AI",
      "zh": "由法学硕士驱动的证据约束多代理框架，用于具有闭环设计分析验证的可审计机械设计"
-    },
-    {
-     "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-     "link": "https://arxiv.org/abs/2612.22969",
-     "pubDate": "Wed, 16 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not repla",
-     "source": "arXiv cs.AI",
-     "zh": "SkillRefiner：根据历史特工痕迹进行离线技能精炼"
     }
    ]
   },
@@ -1305,12 +1305,12 @@
    "total": 6,
    "items": [
     {
-     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
-     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
-     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
-     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "欧空局将开发载人运输以寻求增强的太空自主性，并寻求网关硬件的新用途"
+     "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+     "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+     "pubDate": "Wed, 16 Dec 2026 23:03:19 +0000",
+     "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investig",
+     "source": "NASA",
+     "zh": "毅力更新：三十名科学家，两张地图，一个陨石坑边缘"
     },
     {
      "title": "'Star Trek' head Alex Kurtzman to depart, as Skydance eyes HBO to develop new prestige Trek series",
@@ -1319,6 +1319,14 @@
      "summary": "\"His impact extends well beyond the vibrant worlds he’s helped build, to the countless writers, producers and directors he has championed and mentored along the way\"",
      "source": "Space.com",
      "zh": "《星际迷航》负责人亚历克斯·库兹曼将离职，Skydance 则希望 HBO 开发新的著名星际迷航系列"
+    },
+    {
+     "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+     "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+     "pubDate": "Wed, 16 Dec 2026 21:08:26 +0000",
+     "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power t",
+     "source": "NASA",
+     "zh": "美国国家航空航天局 (NASA) 的罗马太空望远镜下周将发布第一张图像——您可以领取像素！"
     },
     {
      "title": "'Rogue One' at 10: Why didn't Lucasfilm learn more lessons from the 'Star Wars' film that broke the mold?",
@@ -1361,12 +1369,36 @@
      "zh": "遥远的外星世界可能会“伪造”宜居迹象，欺骗寻找生命的科学家"
     },
     {
+     "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+     "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+     "pubDate": "Wed, 16 Dec 2026 18:53:01 +0000",
+     "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the pote",
+     "source": "NASA",
+     "zh": "EIC：BioSCape – 使用 NASA 卫星追踪生物多样性"
+    },
+    {
      "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
      "link": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
      "pubDate": "Wed, 16 Dec 2026 18:25:37 +0000",
      "summary": "The startup Lore Space plans to establish a pipeline of scientific space exploration, beginning in 2028 with the launch of the Mars-1 orbiter.",
      "source": "Space.com",
      "zh": "火星科学的新时代？公司将于 2028 年发射第一个完全商业化的红色星球轨道飞行器"
+    },
+    {
+     "title": "OSIRIS-APEX Sees Earth from a Distance",
+     "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+     "pubDate": "Wed, 16 Dec 2026 16:45:01 +0000",
+     "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-",
+     "source": "NASA",
+     "zh": "OSIRIS-APEX 从远处观察地球"
+    },
+    {
+     "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+     "link": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+     "pubDate": "Wed, 16 Dec 2026 16:00:54 +0000",
+     "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Reso",
+     "source": "NASA",
+     "zh": "遥远的地球闪亮海洋有助于美国宇航局寻找宜居世界"
     },
     {
      "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
@@ -1383,6 +1415,14 @@
      "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "航天工业的下一个巨大飞跃始于普渡大学"
+    },
+    {
+     "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+     "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+     "pubDate": "Wed, 16 Dec 2026 13:16:11 +0000",
+     "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex sys",
+     "source": "NASA",
+     "zh": "公务员承包商：美国宇航局欢迎米卡·琼斯"
     },
     {
      "title": "Skynopy and Airbus Partner to Expand Ground Network",
@@ -1441,14 +1481,6 @@
      "zh": "Rocket Lab 赢得 160 台 Flatellites 价值 5.91 亿美元的 Viasat 订单"
     },
     {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "pubDate": "Mon, 14 Dec 2026 22:58:33 +0000",
-     "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "发射预览：SatNet、Starlink 和 Amazon Leo 计划在繁忙的发射周期间执行任务"
-    },
-    {
      "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
      "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
      "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
@@ -1463,14 +1495,6 @@
      "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX 为太空军发射卫星以帮助追踪空中目标"
-    },
-    {
-     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
-     "link": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
-     "pubDate": "Sun, 13 Dec 2026 13:23:52 +0000",
-     "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "星舰 16 号航班完成飞行前测试，助推器 24 抵达肯尼迪航天中心"
     },
     {
      "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
@@ -1489,28 +1513,12 @@
      "zh": "太空发展局的下一步是什么"
     },
     {
-     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
-     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
-     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
-     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "BepiColombo的MPO和MMO在水星轨道成功分离，为调试活动做准备"
-    },
-    {
      "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
      "link": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
      "pubDate": "Fri, 11 Dec 2026 02:11:23 +0000",
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "亚马逊确保 Relativity 未飞行的 Terran R 火箭至少进行 70 次发射"
-    },
-    {
-     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
-     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
-     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
-     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Relativity 计划为 Terran R 提供第二个 Cape pad，同时扩大亚马逊 Leo 交易"
     },
     {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -1753,6 +1761,102 @@
    "total": 18,
    "items": [
     {
+     "title": "Sources: Howard Lutnick did little in response to a March warning from staff that billions of dollars of Nvidia chips were being illegally diverted to China (Wall Street Journal)",
+     "link": "https://www.techmeme.com/261216/p72#a261216p72",
+     "pubDate": "Wed, 16 Dec 2026 21:20:00 -0500",
+     "summary": "Wall Street Journal : Sources: Howard Lutnick did little in response to a March warning from staff that billions of dollars of Nvidia chips were being illegally diverted to China &nbsp; &mdash;&nbsp; Commerce secretary is set to testify Thursday before Congress, where he will face questions about hi",
+     "source": "Techmeme",
+     "zh": "资料来源：霍华德·卢特尼克 (Howard Lutnick) 没有采取任何措施来回应员工 3 月份发出的关于价值数十亿美元的 Nvidia 芯片被非法转移到中国的警告（《华尔街日报》）"
+    },
+    {
+     "title": "智识神工楚庆：当AI成为“新劳动者”，人类该当领导了",
+     "link": "https://www.tmtpost.com/8237098.html",
+     "pubDate": "Thu, 17 Dec 2026 10:19:31 +0800",
+     "summary": "AI革命本质是“新劳动者”与“现劳动者”的冲突。",
+     "source": "钛媒体",
+     "zh": "智识神工楚庆：当AI成为“新劳动者”，人类该当领导了"
+    },
+    {
+     "title": "硅谷押注的“AI同事”正在撤退：不是模型不够强，是判断层的账压根算不过来",
+     "link": "https://www.huxiu.com/article/4914186.html?f=rss",
+     "pubDate": "Thu, 17 Dec 2026 10:19:31 +0800",
+     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 文｜作者：发宏商业（郎发宏）2026年12月17日消费者第一视角一致性营销 这篇文章在AI行业是通用的，它主要告诉你AI和专家的核心区别在哪里。 Gartner在2025年6月扔出的那个预测，到2026年底回头看，不像预言，更像一份尸检报告的提前泄露：超过40%的Agentic AI项目将在2027年底前被取消。更刺眼的是另一组数字——86%到89%的企业Agent试点，从来没有走到过有意义的规模化生产。MIT那篇《GenAI Divide》里的说法更干脆：企业级生成式AI系统只有5%真正进了生产环境，剩下95%死在评估或早期部署阶段。 这里最",
+     "source": "虎嗅",
+     "zh": "硅谷押注的“AI同事”正在撤退：不是模型不够强，是判断层的账压根算不过来"
+    },
+    {
+     "title": "懂王陷入“唠叨均衡”，市场进入“麻木均衡”：市场心理学开始变得魔幻",
+     "link": "https://www.huxiu.com/article/4914187.html?f=rss",
+     "pubDate": "Thu, 17 Dec 2026 10:16:42 +0800",
+     "summary": "本文来自微信公众号： 肖小跑 ，作者：肖小跑 01 前两天翻到一篇论文，给我看乐了。博弈论和信息科学交叉领域里，有一个很神奇的概念，叫做“唠叨均衡”（Babbling Equilibrium）。 这篇论文是1982年发表的。两位经济学家文森特·克劳福德（Vincent Crawford）和乔尔·索贝尔（Joel Sobel）研究了一种叫做“廉价磋商”（Cheap Talk）的沟通博弈。意思就是“反正动动嘴皮子也没有成本”，发声的一方可以随便喊话，没有成本，也不受契约约束；而听话的一方则要根据听到的消息去拿主意、下注真金白银。 高端的食材往往只需要最朴素的烹饪方式。但两位教授反其道而行之，用最严",
+     "source": "虎嗅",
+     "zh": "懂王陷入“唠叨均衡”，市场进入“麻木均衡”：市场心理学开始变得魔幻"
+    },
+    {
+     "title": "三大技术判断理解AI的能力、成本与安全 | 2026 T-EDGE",
+     "link": "https://www.tmtpost.com/8235977.html",
+     "pubDate": "Thu, 17 Dec 2026 10:16:39 +0800",
+     "summary": "当世界走向物理AI，评判标准也开始转向场景实证。",
+     "source": "钛媒体",
+     "zh": "三大技术判断理解AI的能力、成本与安全 | 2026 T-EDGE"
+    },
+    {
+     "title": "狂奔的折叠屏，改不了手机厂商下跌的命",
+     "link": "https://www.tmtpost.com/8233616.html",
+     "pubDate": "Thu, 17 Dec 2026 10:14:44 +0800",
+     "summary": "折叠屏可以打开高端市场的一扇门，却无法替下跌的手机行业找到新的出口。",
+     "source": "钛媒体",
+     "zh": "狂奔的折叠屏，改不了手机厂商下跌的命"
+    },
+    {
+     "title": "百度将于年底关停文心智能体平台，并入“百度一镜”",
+     "link": "https://www.tmtpost.com/8243750.html",
+     "pubDate": "Thu, 17 Dec 2026 10:12:07 +0800",
+     "summary": "原平台将于2026年12月31日0时起停止提供相关服务和功能。",
+     "source": "钛媒体",
+     "zh": "百度将于年底关停文心智能体平台，并入“百度一镜”"
+    },
+    {
+     "title": "Mercado Libre 墨西哥站入驻三个月，备货和退货该怎么算账？",
+     "link": "https://www.baijing.cn/question/639475",
+     "pubDate": "Thu, 17 Dec 2026 02:10:18 +0000",
+     "summary": "刚拿到墨西哥站入驻审核通过，团队5个人，主做3C配件，第一批备了2000件走海外仓，结果上架两周只出了80多单，退货率却到了12%，比我们在其他平台高出一截。现在卡在要不要补第二批货：补，怕压库存；不补，链接权重刚起来又断货。已经试过调低售价和加开广告，ACOS冲到35%还是没起量。想请教从选品和供应链角度看，墨西哥站这种退货率和动销节奏，备货深度和退货处理应该按什么标准来定？",
+     "source": "白鲸出海",
+     "zh": "Mercado Libre 墨西哥站入驻三个月，备货和退货该怎么算账？"
+    },
+    {
+     "title": "股神巴菲特生前为何没投英伟达？伯克希尔前投资经理揭秘“未达投资门槛”",
+     "link": "https://www.ithome.com/1/043/236.htm",
+     "pubDate": "Thu, 17 Dec 2026 02:09:23 GMT",
+     "summary": "IT之家 12 月 17 日消息，当地时间 15 日，曾在伯克希尔 · 哈撒韦任职投资经理 15 年、后转投摩根大通并执掌该行战略投资部门的托德 · 康布斯在播客节目《Invest Like the Best》中回忆，在巴菲特生前，有时一年要评估数百笔交易，用的方法却很简单，主要看三点， 业务好不好、管理层水平如何、估值高低 。 “95% 以上都是定性分析，所以很少看数字。要我用一句话来概括，那就是‘ 五年后，这家企业会是什么样子？ ’几乎所有企业的护城河都在一点点被侵蚀。真正能随着时间推移变得越来越强的企业少之又少，尤其是那些进入成熟期的企业。” 据康布斯介绍，巴菲特会在标普 500 指数成",
+     "source": "IT之家",
+     "zh": "股神巴菲特生前为何没投英伟达？伯克希尔前投资经理揭秘“未达投资门槛”"
+    },
+    {
+     "title": "总台羊年春晚官宣，《2027 年春节联欢晚会》发布主题和主标识",
+     "link": "https://www.ithome.com/1/043/235.htm",
+     "pubDate": "Thu, 17 Dec 2026 02:09:06 GMT",
+     "summary": "IT之家 12 月 17 日消息，中央广播电视总台 《2027 年春节联欢晚会》今日发布主题和主标识 。 总台羊年春晚以“ 绵绵吉祥 喜气洋洋 ”为主题，在绵绵岁月中传承中华文脉，在洋洋喜气中礼赞锦绣山河。 “绵绵”二字，意韵悠长。《诗经 · 大雅 · 绵》中的“绵绵瓜瓞（IT之家注读音：dié），民之初生”，以瓜瓞起兴，寄托生命相续、家国兴盛的愿景。今天，“绵绵用力、久久为功”为“绵绵”注入新的时代内涵。从经典传承到当代实践，持之以恒、笃行不怠，中华文脉在守正创新中薪火相传、辉光日新。 “绵绵吉祥”承载着人们在辞旧迎新之际，对顺遂如意、吉祥安泰的美好期盼； “喜气洋洋”则描绘出万众同乐、欢歌",
+     "source": "IT之家",
+     "zh": "总台羊年春晚官宣，《2027 年春节联欢晚会》发布主题和主标识"
+    },
+    {
+     "title": "疑似遭遇执法行动，全球最大的开放数字图书馆搜索引擎安娜档案馆或永久关闭",
+     "link": "https://www.ithome.com/1/043/234.htm",
+     "pubDate": "Thu, 17 Dec 2026 02:05:09 GMT",
+     "summary": "IT之家 12 月 17 日消息，目前全球最大的、非营利性的开放数字图书馆搜索引擎安娜档案馆（Anna's Archive）当地时间 12 月 16 日宣布，该网站很可能将永久关闭。这家知名“影子图书馆”的运营者表示，他们似乎遭遇了一次执法行动，导致目前已被锁定在服务器之外，且无法动用大部分捐款资金。截至目前，尚无任何版权所有者团体或执法机构宣布对此事负责。 安娜档案馆通常被视为影子图书馆的元搜索引擎，帮助用户寻找盗版书籍及其他相关资源。该网站于 2022 年秋季上线，恰在 Z-Library 遭到美国刑事打击的数天之后，让公众能够继续获取“免费”的书籍和文章。 在过去的一年里，安娜档案馆失去",
+     "source": "IT之家",
+     "zh": "疑似遭遇执法行动，全球最大的开放数字图书馆搜索引擎安娜档案馆或永久关闭"
+    },
+    {
+     "title": "支付宝里也能看短剧：上线“乐布丁”短剧入口，看剧可兑换优惠券",
+     "link": "https://www.ithome.com/1/043/232.htm",
+     "pubDate": "Thu, 17 Dec 2026 02:02:32 GMT",
+     "summary": "IT之家 12 月 17 日消息，据《读佳》今日报道， 支付宝 App 上线乐布丁短剧入口 ，主打免费看短剧。 此前支付宝也曾上线短剧相关功能，本次以全新名称“乐布丁”重新推出，配套更新看剧任务体系。 IT之家测试，“乐布丁”的入口放在支付宝首页常用栏，在“更多服务”的“购物娱乐”栏目下可以找到，点开直达主页。 “乐布丁”短剧的底部设置 首页、兑优惠、我的 三栏，用户完成签到、看剧任务积攒布丁币，可兑换生活、出行、影音等各类权益。",
+     "source": "IT之家",
+     "zh": "支付宝里也能看短剧：上线“乐布丁”短剧入口，看剧可兑换优惠券"
+    },
+    {
      "title": "柳鑫股份将上会迎考：依赖沪电股份，IPO前夕亏损子公司被剥离报表",
      "link": "https://www.tmtpost.com/8243935.html",
      "pubDate": "Thu, 17 Dec 2026 10:02:15 +0800",
@@ -1769,6 +1873,22 @@
      "zh": "美国国务院 6 月份的一份备忘录警告称，价值 1.2B 以上的“工业规模”人工智能芯片将转移到中国；资料来源：商务部对 12 家被标记的公司“没有采取任何行动”（Josh Boswell/CBS News）"
     },
     {
+     "title": "键盘 / 鼠标恐终结：OpenAI 发布 Skydive AI 后，罗技周二股价跌 3.75% 创 9 个月以来新低",
+     "link": "https://www.ithome.com/1/043/230.htm",
+     "pubDate": "Thu, 17 Dec 2026 01:54:40 GMT",
+     "summary": "IT之家 12 月 17 日消息，科技媒体 TechCrunch 昨日（12 月 16 日）发布博文，指出 OpenAI 发布全新电脑交互功能 Skydive 之后， 已冲击键盘、鼠标等传统外设产品，导致罗技公司股价于 12 月 15 日创下 9 个月（自 3 月 20 日）以来的收盘新低。 Skydive 是 OpenAI 推出的电脑操控型 AI 智能体，可按指令接管电脑执行操作，官方称其默认模式速度最高提升 17 倍，最快模式提升 26 倍，每分钟点击超过 300 次。 在官方定位中，Skydive 的负责人 Ari Weinstein 表示，团队把它看作键盘和鼠标的替代方案。在接受路透社",
+     "source": "IT之家",
+     "zh": "键盘 / 鼠标恐终结：OpenAI 发布 Skydive AI 后，罗技周二股价跌 3.75% 创 9 个月以来新低"
+    },
+    {
+     "title": "极摩客推出 EVO-X3 Plus 迷你主机：升级 495 处理器，要价近 7000 美元",
+     "link": "https://www.ithome.com/1/043/229.htm",
+     "pubDate": "Thu, 17 Dec 2026 01:54:36 GMT",
+     "summary": "IT之家 12 月 17 日消息，极摩客 (GMKtec) 现已在海外电商平台上架 EVO-X3 Plus 迷你主机。这一产品延续了前代 EVO-X3 的立式设计， 处理器升级至 AMD 锐龙 AI Max+ 495 ，计算引擎的频率有所提升。 值得注意的是，商品页面显示 EVO-X3 Plus 依旧配备了 128GB LPDDR5X 内存（传输速率有 8000MT/s 和 8533MT/s 两种说法）， 但其定价高达 6,999.99 美元 （IT之家注：现汇率约合 46,983 元人民币） ，与配备 192GB 内存的同类产品类似。 EVO-X3 的 外围配置并未发生变化 ：提供 2 个 ",
+     "source": "IT之家",
+     "zh": "极摩客推出 EVO-X3 Plus 迷你主机：升级 495 处理器，要价近 7000 美元"
+    },
+    {
      "title": "谁在重新定义中国小车？",
      "link": "https://www.tmtpost.com/8244057.html",
      "pubDate": "Thu, 17 Dec 2026 09:52:09 +0800",
@@ -1783,22 +1903,6 @@
      "summary": "美国站品牌备案上周批下来，第二天后台就弹二审通知，要求提供营业执照和法人地址账单。团队一共两个人，一个盯广告一个管供应链，现在全被卡在资料准备上。已经提交过一次水电账单被打回，说抬头和注册地址不一致，重新去开新账单又要等五个工作日。旺季备货的Listing还压着没上，广告预算每天空烧。想问的是：二审期间品牌备案权益会不会被冻结，值不值得先暂停广告等审核结果，还是硬扛着继续推？",
      "source": "白鲸出海",
      "zh": "品牌备案刚过就触发二审，两个人手怎么排期才不耽误旺季上架？"
-    },
-    {
-     "title": "微软：Edge 浏览器标签页现在闲置 15 分钟便“休眠”，一年为用户节省 17.5 万亿 MB 内存",
-     "link": "https://www.ithome.com/1/043/227.htm",
-     "pubDate": "Thu, 17 Dec 2026 01:48:31 GMT",
-     "summary": "IT之家 12 月 17 日消息，当地时间 12 月 16 日，微软在其官网上发布博文称，自 2020 年推出以来，睡眠标签页（Sleeping tabs）功能一直在 Microsoft Edge 中默默为用户节省内存。借助全新的优化，现在该功能默认能释放更多内存，从而为其他任务腾出系统资源。 据IT之家了解，睡眠标签页能够释放用户长时间未查看的标签页所占用的内存。当 Microsoft Edge 检测到非活动的后台标签页时，它会暂停该标签页内所有正在运行的程序，让用户的设备可以将这部分内存用于更需要的地方。当用户返回该标签页时，它会从用户离开时的状态无缝接续，无需重新加载整个页面。 微软称，",
-     "source": "IT之家",
-     "zh": "微软：Edge 浏览器标签页现在闲置 15 分钟便“休眠”，一年为用户节省 17.5 万亿 MB 内存"
-    },
-    {
-     "title": "台积电 226 亿美元得州晶圆厂锁定 2nm 先进制程，AMD、苹果、博通、高通齐祝贺",
-     "link": "https://www.ithome.com/1/043/226.htm",
-     "pubDate": "Thu, 17 Dec 2026 01:41:50 GMT",
-     "summary": "IT之家 12 月 17 日消息，台积电（ 台积公司）今日正式宣布计划于美国得克萨斯州布拉索斯郡 (Brazos County) 兴建和营运一座先进半导体晶圆厂。这也将是台积电继华盛顿州卡马斯市、亚利桑那州凤凰城后的 第 3 个在美生产基地 。 该晶圆厂将采用台积电的 2nm 制程技术 ，可直接创造超 2,000 个高科技专业工作机会，以及数以万计的建设和间接工作机会。 台积电已开始在布拉索斯郡购置土地，并已启动场外实体作业，向多家供应链伙伴订购定制设备和长交期厂务设施料件。台积电预计在此计划投入的 资本支出总额约为 226 亿美元 （IT之家注：现汇率约合 1,516.89 亿元人民币） 。",
-     "source": "IT之家",
-     "zh": "台积电 226 亿美元得州晶圆厂锁定 2nm 先进制程，AMD、苹果、博通、高通齐祝贺"
     },
     {
      "title": "清官难断家务事",
@@ -1825,14 +1929,6 @@
      "zh": "墨西哥近岸外包备货，跨境卖家该怎么压库存和退货？"
     },
     {
-     "title": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”",
-     "link": "https://www.ithome.com/1/043/225.htm",
-     "pubDate": "Thu, 17 Dec 2026 01:28:39 GMT",
-     "summary": "Skydive：计算机操控被我解决了！ 一个新时代 —— 能实时听你说话、看你屏幕、替你操作电脑的 AI 智能体 —— 钢铁侠里贾维斯正在到来。 社区：我将开源！ 就在昨儿， OpenAI 发布全新电脑操作 Agent Skydive 刚爆火不到 24 小之际，复制忍者们就火速到达现场了： 有老哥直接用 Skydive 自己逆向了 Skydive， 花了 30 分钟就搓出一个完全开源的平替 —— Freefall ！ 你说话还没说完，它看着屏幕就已经开始动手了。 背后用 Astra 6.3 和 Fable 5.2 驱动，不仅全开源，还支持随便换任意模型。 而且还不光这一款，更多的开源版 Sky",
-     "source": "IT之家",
-     "zh": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”"
-    },
-    {
      "title": "Suno“站中间串两边”：AI音乐也要披露“含人量”",
      "link": "https://www.huxiu.com/article/4914133.html?f=rss",
      "pubDate": "Thu, 17 Dec 2026 09:27:07 +0800",
@@ -1849,52 +1945,12 @@
      "zh": "苹果的 Vision Pro 对于自己的零售人员来说“感觉就像是一个死产品”"
     },
     {
-     "title": "全球首款达成 40 万辆销量新能源 MPV，第 40 万辆比亚迪腾势 D9 下线",
-     "link": "https://www.ithome.com/1/043/224.htm",
-     "pubDate": "Thu, 17 Dec 2026 01:23:50 GMT",
-     "summary": "IT之家 12 月 17 日消息，今天（17 日）上午，比亚迪腾势汽车宣布，腾势 D9 第 40 万辆正式下线，新车同时也成为 全球首款达成 40 万辆销量的新能源 MPV 。 第二代腾势 D9 此前已于 4 月 27 日上市，当时推出了 6 款车型，售价区间 35.98 万-45.98 万元 。随后，该车型在今年 7 月新增了一款 32.98 万元的闪充豪华版车型 。 IT之家汇总该车型主要信息如下： 新车前脸采用重新设计的 π-Motion 钻石切割造型，全新格栅层次更为丰富立体。车身侧面延续修长比例，车尾采用贯穿式箭羽 LED 尾灯设计，多层立体光源结构点亮后极具视觉冲击力，同时有效强化",
-     "source": "IT之家",
-     "zh": "全球首款达成 40 万辆销量新能源 MPV，第 40 万辆比亚迪腾势 D9 下线"
-    },
-    {
-     "title": "新增 3 座先进制程逻辑晶圆厂：三星电子追加 960 亿美元得州半导体投资",
-     "link": "https://www.ithome.com/1/043/223.htm",
-     "pubDate": "Thu, 17 Dec 2026 01:23:09 GMT",
-     "summary": "IT之家 12 月 17 日消息，三星电子当地时间 15 日宣布将向其美国得克萨斯州先进半导体制造项目 追加投资 960 亿美元 （IT之家注：现汇率约合 6,443.42 亿元人民币） ，使投资总额达到 1,330 亿美元 （现汇率约合 8,926.83 亿元人民币） 。 三星电子表示，此举是该公司持续致力于加强美国半导体生态系统、强化供应链，并将下一代制造工艺更贴近美国客户的承诺的一部分。 三星此次计划将 750 亿美元用于 在泰勒市额外建设 3 座先进制程逻辑晶圆厂 ，使其在当地的晶圆厂总数达到 5 座。这些新晶圆厂将导入 2nm 乃至更尖端的工艺，制造 HBM 基础裸片等关键器件。 剩",
-     "source": "IT之家",
-     "zh": "新增 3 座先进制程逻辑晶圆厂：三星电子追加 960 亿美元得州半导体投资"
-    },
-    {
      "title": "逐际动力的150亿估值，压在241台机器人上",
      "link": "https://www.huxiu.com/article/4914165.html?f=rss",
      "pubDate": "Thu, 17 Dec 2026 09:22:30 +0800",
      "summary": "本文来自微信公众号： 陆玖商业评论 ，作者：明明 把这些问题放在一起，逐际动力的风险不在技术，在于它讲不清楚的几笔账：收了多少钱，订单有多少是真的，钱是谁的、能等多久。 今年7月，逐际动力创始人张巍在接受采访时说过一段很漂亮的话：“今年喊10个亿营收，明年加高到20个亿，然后估值拉得特别高——这种不符合商业价值逻辑的东西，是毒药。” 话说得对。问题是，说这话的公司，到今天也没有告诉外界它一年到底收了多少钱。 说这段话的同一周，逐际动力刚宣布完成近2亿美元Pre-IPO轮融资，投后估值150亿元。加上年初的2亿美元B轮，这家2022年才在深圳南山注册的公司，半年拿了约4亿美元。一个月后，彭博等媒",
      "source": "虎嗅",
      "zh": "逐际动力的150亿估值，压在241台机器人上"
-    },
-    {
-     "title": "双榜登顶之后，我们把Kling 4.5 Preview扔进了六个压力测试",
-     "link": "https://www.tmtpost.com/8243617.html",
-     "pubDate": "Thu, 17 Dec 2026 09:22:06 +0800",
-     "summary": "Kling 4.5 Preview含金量几何？",
-     "source": "钛媒体",
-     "zh": "双榜登顶之后，我们把Kling 4.5 Preview扔进了六个压力测试"
-    },
-    {
-     "title": "“性商教母”周媛被罚后：改名再授课，线下仍继续",
-     "link": "https://www.huxiu.com/article/4914164.html?f=rss",
-     "pubDate": "Thu, 17 Dec 2026 09:18:42 +0800",
-     "summary": "本文来自微信公众号： 界面新闻 ，作者：蔡星卓 2026年年初，自称“性商教母”的周媛和她背后的“黑白颠性商学苑”曾引发广泛关注与公众争议。 近日，界面新闻发现，尽管经历立案调查、从重处罚和工商层面的切割，但周媛与原“黑白颠”的相关业务并未停止，而是转向私域直播、线下课程和关联小程序继续运转，并于11月新增“AI情感咨询”功能。同时，原“黑白颠”这一对外品牌已更名为“向上她学”。 界面新闻此前报道，2026年1月，湖南长沙雨花区市场监督管理局已联合公安、文化等多个部门，成立工作专班，对“黑白颠周媛”进行立案调查，并责令其停止线上线下社会行为。此前，周媛刚在网上引发舆情时，当地有关部门就已关注到",
-     "source": "虎嗅",
-     "zh": "“性商教母”周媛被罚后：改名再授课，线下仍继续"
-    },
-    {
-     "title": "AI 接管电脑遇“硬茬”：多名网友实测 OpenAI Skydive，微信 Mac 版会强制登出",
-     "link": "https://www.ithome.com/1/043/221.htm",
-     "pubDate": "Thu, 17 Dec 2026 01:17:39 GMT",
-     "summary": "IT之家 12 月 17 日消息，根据微博多名网友反馈，在体验使用 OpenAI 的电脑交互功能 Skydive 过程中，发现和微信存在兼容性问题， 会导致微信强制退出账号。 Skydive 是 OpenAI 于 2026 年 12 月 14 日发布的 Mac 版 ChatGPT 新交互界面，通过语音或文字指令让 AI 直接操作电脑桌面，支持点击、打字、跨应用切换，响应速度最高达旧版的 26 倍。 根据微博网友反馈，Skydive 无法看到微信页面，操作微信后还曾触发风控导致微信自动退出。用户反馈如果微信窗口并没有在屏幕上出现，那电脑操作功能可以继续使用。但只要微信窗口出现在屏幕中 (侧边的不",
-     "source": "IT之家",
-     "zh": "AI 接管电脑遇“硬茬”：多名网友实测 OpenAI Skydive，微信 Mac 版会强制登出"
     },
     {
      "title": "Trump says Amazon and Microsoft will be allowed to sign the White House&apos;s voluntary AI safety accord, signed by Nvidia, OpenAI, Meta, and others in September (Reuters)",
@@ -1905,18 +1961,10 @@
      "zh": "特朗普表示，亚马逊和微软将被允许签署白宫自愿人工智能安全协议，该协议由 Nvidia、OpenAI、Meta 等公司于 9 月签署（路透社）"
     },
     {
-     "title": "不是美妆市场不行了，是你从来就没有正在进入过美妆市场",
-     "link": "https://www.huxiu.com/article/4914163.html?f=rss",
-     "pubDate": "Thu, 17 Dec 2026 09:15:02 +0800",
-     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 文｜作者：发宏商业（郎发宏）2026年12月17日消费者第一视角一致性营销 这篇文章文章是从网络及现状得出的洞察。看看美妆行业负责人都在关注什么？在美妆这个行业里企业的现状是你看我怎么做，我看你怎么做。乙方服务公司也一样。但作为企业我们不应该把精力花在研究市场和消费者上吗？ 一个被反复引用的判断是：美妆市场不行了。消费者理性了，流量贵了，价格战打穿了，所以大家难受。 这个判断经不起拆。 2026年上半年，国内美妆零售规模5189.1亿元，国货份额站上57%。同一年，2025年全年淘汰品牌26941个，占活跃品牌总数的41.08%。规模在涨，牌桌",
-     "source": "虎嗅",
-     "zh": "不是美妆市场不行了，是你从来就没有正在进入过美妆市场"
-    },
-    {
      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
      "pubDate": "Thu, 17 Dec 2026 01:12:08 +0000",
-     "summary": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?id=50928992 Points: 9 # Comments: 0",
+     "summary": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?id=50928992 Points: 25 # Comments: 1",
      "source": "Hacker News",
      "zh": "PgBouncer 1.26.2 修复了 10 个 CVE，包括使用密码“MD5”登录"
     },
@@ -1937,60 +1985,20 @@
      "zh": "尽管孙宇晨支持的出价 4000 万美元的竞购者提出反对，但美国法官还是批准了 Character.AI 以 2470 万美元的价格将其应用程序和业务出售给一家新公司（Dietrich Knauth/路透社）"
     },
     {
-     "title": "Edge AI Daily 早报（12月17日）",
-     "link": "https://www.tmtpost.com/8243938.html",
-     "pubDate": "Thu, 17 Dec 2026 08:12:35 +0800",
-     "summary": "谷歌发布Gemini Titanium网络安全模型，收紧Workspace代理接入并允许K-12关闭AI；四州检察长起诉OpenAI等，要求高风险AI训练发布前独立验证。英伟达遭出口管制传票与全链追踪，Anthropic约170亿美元购芯融资待验，股价49个交易日回撤50%。Meta Muse登陆眼镜与Windows，Anthropic与Arm推进物理AI接口，谷歌开放Android助手权限。",
-     "source": "钛媒体",
-     "zh": "Edge AI Daily 早报（12月17日）"
-    },
-    {
      "title": "Linux privilege escalation on every kernel from v4.20",
      "link": "https://seclists.org/oss-sec/2026/q4/1214",
      "pubDate": "Thu, 17 Dec 2026 00:04:32 +0000",
-     "summary": "Article URL: https://seclists.org/oss-sec/2026/q4/1214 Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 77 # Comments: 16",
+     "summary": "Article URL: https://seclists.org/oss-sec/2026/q4/1214 Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 107 # Comments: 25",
      "source": "Hacker News",
      "zh": "从 v4.20 开始，每个内核上的 Linux 权限提升"
-    },
-    {
-     "title": "Canada's Bill C-22 has received royal assent",
-     "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
-     "pubDate": "Wed, 16 Dec 2026 23:47:06 +0000",
-     "summary": "Article URL: https://www.parl.ca/legisinfo/en/bill/45-1/c-22 Comments URL: https://news.ycombinator.com/item?id=50928004 Points: 44 # Comments: 7",
-     "source": "Hacker News",
-     "zh": "加拿大的 C-22 法案已获得皇室批准"
     },
     {
      "title": "CU scientists discover first new land mammal from the US in 8 decades",
      "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
      "pubDate": "Wed, 16 Dec 2026 23:45:36 +0000",
-     "summary": "Article URL: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades Comments URL: https://news.ycombinator.com/item?id=50927987 Points: 34 # Comments: 3",
+     "summary": "Article URL: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades Comments URL: https://news.ycombinator.com/item?id=50927987 Points: 37 # Comments: 3",
      "source": "Hacker News",
      "zh": "科罗拉多大学科学家发现8年来第一个来自美国的新陆地哺乳动物"
-    },
-    {
-     "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
-     "link": "https://news.ycombinator.com/item?id=50927980",
-     "pubDate": "Wed, 16 Dec 2026 23:44:46 +0000",
-     "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track ever",
-     "source": "Hacker News",
-     "zh": "加拿大刚刚通过了破坏隐私的 C-22 法案，公司纷纷撤离"
-    },
-    {
-     "title": "I don't want your goddamn Claude output",
-     "link": "https://news.ycombinator.com/item?id=50927814",
-     "pubDate": "Wed, 16 Dec 2026 23:28:40 +0000",
-     "summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude ",
-     "source": "Hacker News",
-     "zh": "我不想要你该死的克劳德输出"
-    },
-    {
-     "title": "【钛晨报】事关稳市、服务、严监管，三大交易所集体发声；股价首次跌破1元，华谊兄弟拉响退市警报；寒武纪回应“小作文”：公司经营、研发工作有序推进",
-     "link": "https://www.tmtpost.com/8243787.html",
-     "pubDate": "Thu, 17 Dec 2026 07:20:00 +0800",
-     "summary": "百度回应文心智能体平台将停运；爱奇艺拟实施1拆20 ADS反向拆分；中兴通讯拟向长鑫香港发行1.48亿股新H股用于算力研发；苹果国行iPhone支持地震预警；Optimus被曝明年上岗清洁Cybercab；存储芯片价格2028年或迎拐点，DRAM价格预计涨超300%；充电宝乘机新规征求意见，旧的还能上飞机吗？专家解读。",
-     "source": "钛媒体",
-     "zh": "【钛晨报】事关稳市、服务、严监管，三大交易所集体发声；股价首次跌破1元，华谊兄弟拉响退市警报；寒武纪回应“小作文”：公司经营、研发工作有序推进"
     }
    ]
   },
@@ -2000,6 +2008,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Check out the iQOO 16s' camera samples",
+     "link": "https://www.gsmarena.com/iqoo_16s_camera_samples-news-75933.php",
+     "pubDate": "Thu, 17 Dec 2026 03:09:02 +0100",
+     "summary": "The iQOO 16s, unveiled last week, will debut in India on January 7 alongside the iQOO 16. The iQOO 16s is powered by the Snapdragon 8s Gen 4 SoC and features four cameras - a 32MP selfie camera on the front and a triple-camera setup on the rear, comprising a 50MP primary (OIS), a 50MP 3x periscope t",
+     "source": "GSMArena",
+     "zh": "查看 iQOO 16s 的相机样张"
+    },
     {
      "title": "Samsung’s tiny P7 Wander SSD solves some problems for creators, but not the biggest one: price",
      "link": "https://www.dpreview.com/news/samsungs-tiny-p7-wander-ssd-solves-some-problems-for-creators-but-not-the-biggest-one-price/",
@@ -2231,14 +2247,6 @@
      "summary": "GAS (Gear Acquisition Syndrome) is real. What excited you this year to consider getting?",
      "source": "DPReview",
      "zh": "2026 年哪些摄影装备最让您兴奋？"
-    },
-    {
-     "title": "Spotify offers 15 more hours of Audiobooks+ per month with new add-on",
-     "link": "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
-     "pubDate": "Wed, 16 Dec 2026 19:33:04 +0000",
-     "summary": "That's 30 hours of listening for subscribers, in addition to access to the platform's Unlimited Listening Catalog.",
-     "source": "Engadget",
-     "zh": "Spotify 每月提供 15 个小时的有声读物+ 以及新的附加内容"
     }
    ]
   },
@@ -2248,6 +2256,54 @@
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "华安鑫创：融资净买入571.29万元，融资余额1.18亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612173957724592.html",
+     "pubDate": "Thu, 17 Dec 2026 09:57:42 +0800",
+     "summary": "交易所最新数据显示，华安鑫创于2026年12月16日获融资买入895.76万元，融资偿还324.47万元， 当日融资净买入571.29万元。 目前，该股融资余额1.18亿，占流通市值比例为9.61%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "华安鑫创：融资净买入571.29万元，融资余额1.18亿元"
+    },
+    {
+     "title": "志高机械：融资净偿还1573元，融资余额1122.04万元",
+     "link": "https://stock.eastmoney.com/news/1697,202612173957724487.html",
+     "pubDate": "Thu, 17 Dec 2026 09:57:41 +0800",
+     "summary": "交易所最新数据显示，志高机械于2026年12月16日获融资买入29.23万元，融资偿还29.38万元， 当日融资净偿还1573元。 目前，该股融资余额1122.04万，占流通市值比例为0.75%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "志高机械：融资净偿还1573元，融资余额1122.04万元"
+    },
+    {
+     "title": "丹娜生物：融资净买入21.26万元，融资余额528.76万元",
+     "link": "https://stock.eastmoney.com/news/1697,202612173957724185.html",
+     "pubDate": "Thu, 17 Dec 2026 09:57:40 +0800",
+     "summary": "交易所最新数据显示，丹娜生物于2026年12月16日获融资买入32.03万元，融资偿还10.77万元， 当日融资净买入21.26万元。 目前，该股融资余额528.76万，占流通市值比例为0.46%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "丹娜生物：融资净买入21.26万元，融资余额528.76万元"
+    },
+    {
+     "title": "华密新材：融资净买入6.28万元，融资余额2017.94万元",
+     "link": "https://stock.eastmoney.com/news/1697,202612173957724091.html",
+     "pubDate": "Thu, 17 Dec 2026 09:57:39 +0800",
+     "summary": "交易所最新数据显示，华密新材于2026年12月16日获融资买入117.15万元，融资偿还110.87万元， 当日融资净买入6.28万元。 目前，该股融资余额2017.94万，占流通市值比例为1.06%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "华密新材：融资净买入6.28万元，融资余额2017.94万元"
+    },
+    {
+     "title": "彩客科技：融资净偿还31.78万元，融资余额1018.7万元",
+     "link": "https://stock.eastmoney.com/news/1697,202612173957723983.html",
+     "pubDate": "Thu, 17 Dec 2026 09:57:39 +0800",
+     "summary": "交易所最新数据显示，彩客科技于2026年12月16日获融资买入6.56万元，融资偿还38.34万元， 当日融资净偿还31.78万元。 目前，该股融资余额1018.70万，占流通市值比例为1.40%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "彩客科技：融资净偿还31.78万元，融资余额1018.7万元"
+    },
+    {
+     "title": "贝特瑞：融资净偿还21.38万元，融资余额2.16亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612173957723885.html",
+     "pubDate": "Thu, 17 Dec 2026 09:57:39 +0800",
+     "summary": "交易所最新数据显示，贝特瑞于2026年12月16日获融资买入341.25万元，融资偿还362.64万元， 当日融资净偿还21.38万元。 目前，该股融资余额2.16亿，占流通市值比例为1.16%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "贝特瑞：融资净偿还21.38万元，融资余额2.16亿元"
+    },
     {
      "title": "2027见闻历，财经人的桌面必备“神历”",
      "link": "https://wallstreetcn.com/articles/3782813",
@@ -2409,14 +2465,6 @@
      "zh": "参议院通过法案至少到2042年禁止中国汽车制造商进入美国"
     },
     {
-     "title": "今日看点｜商务部将召开新闻发布会，介绍近期商务领域重点工作有关情况",
-     "link": "http://www.eeo.com.cn/2026/1217/1128603.shtml",
-     "pubDate": "Thu, 17 Dec 2026 08:39:09 +0800",
-     "summary": "12月17日下午3时，商务部将举行新闻发布会，新闻发言人介绍近期商务领域重点工作有关情况，并答记者问。",
-     "source": "经济观察网",
-     "zh": "今日看点｜商务部将召开新闻发布会，介绍近期商务领域重点工作有关情况"
-    },
-    {
      "title": "AI风向明年大变？民主党发布“监管蓝图” 安全、数据中心、税改多管齐下！",
      "link": "https://finance.eastmoney.com/news/1959,202612173957439386.html",
      "pubDate": "Thu, 17 Dec 2026 08:36:00 +0800",
@@ -2447,46 +2495,6 @@
      "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
      "source": "CNBC",
      "zh": "欧洲主要央行准备效仿美联储年底加息"
-    },
-    {
-     "title": "Coinflow raises $42m",
-     "link": "https://www.finextra.com/newsarticle/48909/coinflow-raises-42m?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Thu, 17 Dec 2026 00:01:00 GMT",
-     "summary": "Global payments infrastructure company Coinflow has raised $42 million in a funding round led by HSG, with participation from Cohen Private Ventures and Lightspeed Faction.",
-     "source": "Finextra",
-     "zh": "Coinflow 融资 4200 万美元"
-    },
-    {
-     "title": "Wheat futures fall on dollar strength; U.S. ethanol production hits record high",
-     "link": "https://seekingalpha.com/news/4683629-wheat-futures-fall-on-dollar-strength-us-ethanol-production-hits-record-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 16 Dec 2026 18:50:25 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "小麦期货因美元走强而下跌；美国乙醇产量创历史新高"
-    },
-    {
-     "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
-     "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
-     "pubDate": "Wed, 16 Dec 2026 23:27:00 GMT",
-     "summary": "Options traders who favor the platform said the outage made it difficult to manage their positions",
-     "source": "MarketWatch",
-     "zh": "“我们基本上是盲目飞行”——施瓦布客户对流行的 Thinkorswim 桌面平台遭遇中断感到愤怒"
-    },
-    {
-     "title": "Energy Services of America to buy Pritchard Electric in $7.5M all-stock deal",
-     "link": "https://seekingalpha.com/news/4683630-energy-services-of-america-to-buy-pritchard-electric-in-75m-all-stock-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 16 Dec 2026 18:26:44 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "美国能源服务公司将以 750 万美元的全股票交易收购 Pritchard Electric"
-    },
-    {
-     "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-     "link": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
-     "pubDate": "Wed, 16 Dec 2026 23:18:14 GMT",
-     "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
-     "source": "CNBC",
-     "zh": "州长阿博特希望通过台积电 220 亿美元的德克萨斯州建设计划巩固他的遗产"
     }
    ]
   },

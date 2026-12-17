@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/17 18:09:50",
+ "generated_at": "2026/12/17 18:29:44",
  "recent_days": 7,
  "industries": [
   {
@@ -218,6 +218,14 @@ window.INDUSTRY_DATA = {
      "zh": "Anthropic CEO达里奥：黄仁勋和扎克伯格不懂AI本质"
     },
     {
+     "title": "Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models",
+     "link": "https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models",
+     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+     "summary": "Synthetic panels speed up behavioral research but produce overconfident, sterile data. Learn why human-in-the-loop review still matters and how to build a workflow that routes uncertain outputs to people.",
+     "source": "KDnuggets",
+     "zh": "为什么人机交互对于训练稳健的行为模型仍然至关重要"
+    },
+    {
      "title": "Anthropic自曝猛料：让4.3万个Agent玩命打工，人与人的沟通不到1%",
      "link": "https://zhidx.com/p/620963.html",
      "pubDate": "Wed, 16 Dec 2026 22:27:19 +0800",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "直接取出递归骨干里现成的 CLS token 隐状态，在中间检查点做 PCA 和二均值聚类（K-means），把隐空间划成「成功富集区」和「失败富集区」。",
      "source": "机器之心",
      "zh": "用隐状态给自己「看病」：EvoReasoner靠PCA几何孵化专家级联，推理步数减半、错误率降近七成"
-    },
-    {
-     "title": "Anthropic内部曝光：5300名员工，4.3万个Agent，AI工作时长暴增500倍",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081103&idx=2&sn=1b67ebd1fc90ac938ca1f70d485afd06",
-     "pubDate": "Wed, 16 Dec 2026 21:43:00 +0800",
-     "summary": "AI 时代，一个人就是一支队伍。",
-     "source": "机器之心",
-     "zh": "Anthropic内部曝光：5300名员工，4.3万个Agent，AI工作时长暴增500倍"
     }
    ]
   },
@@ -257,6 +257,14 @@ window.INDUSTRY_DATA = {
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications",
+     "link": "https://www.eetimes.com/simplifying-sensor-selection-accelerating-design-and-enabling-smarter-applications/",
+     "pubDate": "Thu, 17 Dec 2026 10:23:34 +0000",
+     "summary": "Discover how Honeywell is making pressure sensing easier for engineers designing next-generation medical, industrial, and connected devices. The post Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "简化传感器选择、加速设计并实现更智能的应用"
+    },
     {
      "title": "Building Smarter, More Secure Automation Networks with Single Pair Ethernet (10BASE-T1S)",
      "link": "https://www.eetimes.com/building-smarter-more-secure-automation-networks-with-single-pair-ethernet-10base-t1s/",
@@ -381,7 +389,7 @@ window.INDUSTRY_DATA = {
      "title": "Samsung to invest another $100bn in Texas",
      "link": "https://www.electronicsweekly.com/news/business/samsung-to-invest-another-100bn-in-texas-2026-12/",
      "pubDate": "Thu, 17 Dec 2026 06:16:57 +0000",
-     "summary": "Samsung plans to expand its semiconductor investment in Texas to strengthen its leading-edge chip manufacturing capabilities and add advanced packaging infrastructure in the United States. Building on its decision to […] The post Samsung to invest another $100bn in Texas appeared first on Electronic",
+     "summary": "Samsung plans to expand its semiconductor investment in Texas to strengthen its leading-edge chip manufacturing capabilities and add advanced packaging infrastructure in the US. Building on its decision to invest […] The post Samsung to invest another $100bn in Texas appeared first on Electronics We",
      "source": "Electronics Weekly",
      "zh": "三星将在德克萨斯州再投资1000亿美元"
     },
@@ -472,14 +480,6 @@ window.INDUSTRY_DATA = {
      "summary": "When a differential pair loses its balance, the symptoms show up late and expensively: closed eyes, failed EMC scans, and a board respin. This practical field guide gives high-speed PCB designers a clear framework for preventing those failures by keeping the two conductors of a pair electrically ide",
      "source": "EE Times",
      "zh": "用于信号完整性和 EMI 的差分对布线：高速 PCB 布局的实用现场指南"
-    },
-    {
-     "title": "From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters",
-     "link": "https://www.eetimes.com/from-phase-noise-to-jitter-choosing-a-clock-source-for-high-speed-data-converters/",
-     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
-     "summary": "The clock that drives a high-speed data converter can set its performance limit, ahead of the converter itself. Timing error at the sampling instant becomes voltage error, and the effect grows with input frequency and resolution. Clock datasheets publish phase noise as a table of offsets, while conv",
-     "source": "EE Times",
-     "zh": "从相位噪声到抖动：为高速数据转换器选择时钟源"
     },
     {
      "title": "Synopsys Sentaurus II Links Transistor Physics With Package Simulation",
@@ -858,6 +858,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "EU warns member states over transposing building energy rules",
+     "link": "https://www.pv-magazine.com/2026/12/17/eu-warns-member-states-over-transposing-building-energy-rules/",
+     "pubDate": "Thu, 17 Dec 2026 10:11:07 +0000",
+     "summary": "The European Commission has issued reasoned opinions to ten EU member states for failing to fully transpose the revised Energy Performance of Buildings Directive, which includes requirements for solar installations on buildings. The post EU warns member states over transposing building energy rules ",
+     "source": "pv magazine",
+     "zh": "欧盟警告成员国不要改变建筑能源规则"
+    },
+    {
      "title": "‘A shock absorber’: XL Batteries makes the case for its long-duration organic flow batteries in data centre applications",
      "link": "https://www.energy-storage.news/a-shock-absorber-xl-batteries-makes-the-case-for-its-long-duration-organic-flow-batteries-in-data-centre-applications/",
      "pubDate": "Thu, 17 Dec 2026 10:05:39 +0000",
@@ -936,14 +944,6 @@ window.INDUSTRY_DATA = {
      "summary": "Kyushu Electric Power says it will help solar plant owners on feed-in tariffs (FIT) to switch to Japan's feed-in premium (FIP) scheme and add batteries. It is entering a market that independent developers have been building as regional curtailment rises. The post Japanese utility enters battery retr",
      "source": "pv magazine",
      "zh": "日本公用事业公司进入太阳能发电弃用电池改造市场"
-    },
-    {
-     "title": "German energy transition monitor downgrades renewable power, grid outlook",
-     "link": "https://www.pv-magazine.com/2026/12/17/german-energy-transition-monitor-downgrades-renewable-power-grid-outlook/",
-     "pubDate": "Thu, 17 Dec 2026 07:30:00 +0000",
-     "summary": "Germany's monitoring commission warns that shortages of grid connections, uncertainty over future dispatchable power capacity and stalled hydrogen development threaten the country's energy transition goals. The post German energy transition monitor downgrades renewable power, grid outlook appeared f",
-     "source": "pv magazine",
-     "zh": "德国能源转型监测机构下调可再生能源和电网前景评级"
     },
     {
      "title": "India’s Reliance Joins $7.5 Billion Oil Project in Venezuela",
@@ -1770,6 +1770,46 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "月入过万的深圳外卖单王，有多拼？",
+     "link": "https://www.huxiu.com/article/4914346.html?f=rss",
+     "pubDate": "Thu, 17 Dec 2026 18:18:45 +0800",
+     "summary": "本文来自微信公众号： 深圳微时光 ，作者：白粥 晚上11点，深圳的夜宵时段刚刚过半，小姚刚下班回到家，随口扒拉着晚饭。 电话接通后，被问起当天的收成，这个23岁的年轻人答得颇为随意：“没多少单，今天就跑了400块钱。” 另一个深夜，顺哥接起电话时，时钟已经指向凌晨0点。他通常晚上11点到12点收工，脱下头盔、洗漱完毕，一天里真正属于自己的时间才刚刚开始。 顺哥27岁，小姚23岁。一个跑了近10年外卖，一个入行刚满一年。上个月，他们都跑出了1700单以上的成绩，扣税后分别拿到约1.4万元和1.29万元。 如果只看收入，他们很容易成为“深圳骑手月入过万”的例证。 但把工资条往前翻，数字的另一面，是",
+     "source": "虎嗅",
+     "zh": "月入过万的深圳外卖单王，有多拼？"
+    },
+    {
+     "title": "一笔1.5万亿元的沉淀资金，一个亟待寻找增量的保险市场",
+     "link": "https://www.huxiu.com/article/4914345.html?f=rss",
+     "pubDate": "Thu, 17 Dec 2026 18:15:18 +0800",
+     "summary": "本文来自微信公众号： 和讯 ，作者：和讯财经研究 超过1.5万亿元，相当于中国商业健康险市场一年保费收入的1.5倍。这笔钱，积存在全国职工医保个人账户里。 过去五年，医保个账累计结存增加近5000亿元，商业健康险保费却连续多年增速放缓。如今，两笔账之间的资金通道有望进一步拓宽。 近日，2026年全国医疗保障工作会议释放出新的政策信号：持续探索拓展职工医保个人账户资金使用范围，支持职工用个账资金购买符合条件的商业健康保险，并逐步扩大医保商保同步结算范围。 从浙江率先探索到多地支持个账购买惠民保，这项改革已有十年。此次政策再度加码，正在为增长放缓的商业健康险市场打开新的空间。据受访专家测算，若进一",
+     "source": "虎嗅",
+     "zh": "一笔1.5万亿元的沉淀资金，一个亟待寻找增量的保险市场"
+    },
+    {
+     "title": "AI泡沫为何体感犹在，这场圆桌对话给出最新产业判断",
+     "link": "https://www.huxiu.com/article/4914343.html?f=rss",
+     "pubDate": "Thu, 17 Dec 2026 18:14:41 +0800",
+     "summary": "本文来自微信公众号： 和讯 ，作者：康嘉林 站在2026年的末尾，AI行业正处在一个信号密集的节点上。英伟达股价较历史高点累跌超42%，算力租赁价格首次环比下跌，市场对“泡沫”的追问已经从估值争论进入了财务可信度的层面。而在算力博弈的另一面，DeepSeek开源昇腾推理代码、国产芯片适配从“个案”走向“行业趋势”。 一边是资本退潮的寒意，一边是产业纵深处的真实推进，从业者也愈发关心四个问题，即巨额投资与真实回报中间的泡沫温差、就业冲击带来的结构性焦虑、隐私泄露叠加物理失控的安全问题，以及大国之间的科技博弈。 在财经中国2026年会暨第24届财经风云榜的AI“泡沫论”之辩及行业发展方向对话论坛上",
+     "source": "虎嗅",
+     "zh": "AI泡沫为何体感犹在，这场圆桌对话给出最新产业判断"
+    },
+    {
+     "title": "侯晓楠不想阅文只赚IP掐尖的钱",
+     "link": "https://www.huxiu.com/article/4914340.html?f=rss",
+     "pubDate": "Thu, 17 Dec 2026 18:11:05 +0800",
+     "summary": "本文来自微信公众号： 市象 ，作者：吴坤谚 过去，阅文的IP生意像一座金字塔：少数超级头部作品占据塔尖，数量庞大的中腰部故事沉在底部。先在文字端杀出重围，才有机会继续排队进入长剧、动画、游戏和衍生品开发。 如今，AI正在从这座IP金字塔的墙脚挖开一道口子。 随着AI漫剧等新内容形态兴起，IP视觉化的成本和周期大幅下降。过去被挡在改编窄门外的中腰部故事，有机会绕过塔尖直接走向市场。 近期CEO侯晓楠发出全员信，阅文大幅压平内部汇报线、推行项目负责人制，强调管事大于管人。从架构重塑的力度到落地节奏的急促，这家体量远小于大厂的内容公司，动作显得格外风风火火。 外界大多将此举看作阅文在第一时间响应大股",
+     "source": "虎嗅",
+     "zh": "侯晓楠不想阅文只赚IP掐尖的钱"
+    },
+    {
+     "title": "果粉等了两年的苹果AI，还是少了千问的拿手本事",
+     "link": "https://www.huxiu.com/article/4914339.html?f=rss",
+     "pubDate": "Thu, 17 Dec 2026 18:05:31 +0800",
+     "summary": "本文来自微信公众号： 蓝字计划 ，作者：Chester 等了两年多，国内的iPhone用户终于用上苹果AI了。 12月15日，苹果正式向中国大陆用户推出Apple Intelligence（苹果智能），千问也同步进入苹果生态。iPhone 15 Pro、15 Pro Max及iPhone 16系列和后续机型的用户，只需将手机升级至iOS 27.3即可体验。 过去这两年，其他手机早就把系统级AI玩出了花，唯独国行iPhone自带的Siri一直停留在设置闹钟、查询天气的阶段。平时想让AI帮点忙，总得在各个App之间来回切换、复制粘贴。 对一些关注AI的苹果用户来说，苹果手机这次也终于可以实现相册涂",
+     "source": "虎嗅",
+     "zh": "果粉等了两年的苹果AI，还是少了千问的拿手本事"
+    },
+    {
      "title": "哪座城市的上市公司最热衷出海？不是深圳",
      "link": "https://www.huxiu.com/article/4914337.html?f=rss",
      "pubDate": "Thu, 17 Dec 2026 18:00:59 +0800",
@@ -1778,36 +1818,12 @@ window.INDUSTRY_DATA = {
      "zh": "哪座城市的上市公司最热衷出海？不是深圳"
     },
     {
-     "title": "越南制造业的套利窗口正在关闭",
-     "link": "https://www.huxiu.com/article/4914333.html?f=rss",
-     "pubDate": "Thu, 17 Dec 2026 18:00:15 +0800",
-     "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 2026年前11个月，越南出口增长31%，却录得近年罕见的贸易逆差。 越南国家统计局数据显示，前11个月商品出口总额达5646.8亿美元，同比增长31%；商品进口总额达5724.9亿美元，同比增长39.5%。 进口增速高出出口8.5个百分点，商品贸易余额从去年同期顺差206.3亿美元转为逆差78.1亿美元，一年内减少284.4亿美元。 拆解主要贸易伙伴数据，结构性错位更加清晰。前11个月，越南对美贸易顺差达1576.7亿美元，同比增长29.5%；对华贸易逆差达1495.3亿美元，同比增长43%。 对韩贸易逆差达543.8亿美元，同",
-     "source": "虎嗅",
-     "zh": "越南制造业的套利窗口正在关闭"
-    },
-    {
      "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
      "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
      "pubDate": "Thu, 17 Dec 2026 10:00:00 +0000",
      "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
      "source": "WIRED",
      "zh": "这些夫妻治疗师正在拥抱人工智能来帮助解决关系冲突"
-    },
-    {
-     "title": "中产大玩具，钢琴为何被抛弃？",
-     "link": "https://www.huxiu.com/article/4913379.html?f=rss",
-     "pubDate": "Thu, 17 Dec 2026 18:00:00 +0800",
-     "summary": "过去二十年，附加在钢琴身上的东西实在太多了。它曾经是一套新房装修时的门面，是一张通往重点学校的门票，也是一代父母盼着阶层跃升的寄托。",
-     "source": "虎嗅",
-     "zh": "中产大玩具，钢琴为何被抛弃？"
-    },
-    {
-     "title": "独家｜美的逼宫，小米生态入口保卫战打响",
-     "link": "https://www.huxiu.com/article/4914332.html?f=rss",
-     "pubDate": "Thu, 17 Dec 2026 17:57:21 +0800",
-     "summary": "本文来自微信公众号： 资本不熬夜 ，作者：不熬夜研究院，原文标题：《独家｜美的逼宫，小米生态入口保卫战打响》 美的已经不止一次向小米施压放开生态。 从此前推动行业互联互通标准，到今年两会再次提出制定强制性国家标准，全国人大代表、美的集团副总裁兼首席财务官钟铮一直在推动打破智能家居的品牌壁垒。过去，各家都想守住自己的生态入口，小米也不愿轻易向美的开放。 但形势正在变化，《资本不熬夜》独家获悉，小米并不愿意接入美的生态，如今在国标推进的压力下，不得不配合美的方进行调整。 对小米而言，开放设备连接，意味着必须重新面对一个问题，生态入口还能不能继续由自己说了算？ 一位了解项目进展的人士向《资本不熬夜》",
-     "source": "虎嗅",
-     "zh": "独家｜美的逼宫，小米生态入口保卫战打响"
     },
     {
      "title": "高盛：明年三星 HBM 均价料大涨 163%，2028 年或转跌",
@@ -1826,28 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "2026 贺岁档电影平均票价涨到 43.3 元：总票房破 10 亿元，《复仇者联盟 5》领衔"
     },
     {
-     "title": "用商业回应社会需求，如何走得更远？",
-     "link": "https://www.huxiu.com/article/4914330.html?f=rss",
-     "pubDate": "Thu, 17 Dec 2026 17:52:59 +0800",
-     "summary": "本文来自微信公众号： 斯坦福社会创新评论 ，作者：SSIR中文版，编译：|施桂娟 借助商业力量解决社会问题，是市场化解决方案的重要出发点。然而，具有社会价值的产品和服务未必能获得客户认可，创新的商业模式也不一定能够实现可持续经营和规模化发展。本文作者长期关注面向金字塔底层（BoP）人群的市场化解决方案，基于在印度12年的研究与实践，以及对800多家企业的考察，从商业模式、试点验证、生态系统和领导者经验四个方面，分析市场化解决方案失败的常见原因，并为投资者和实践者提出五个关键问题，帮助其在投入资源、扩大规模之前，更充分地审视商业模式的可行性及其回应社会需求的能力。 印度苏拉特的部分低收入住房，由",
-     "source": "虎嗅",
-     "zh": "用商业回应社会需求，如何走得更远？"
-    },
-    {
      "title": "韩国开发本土 L4 技术，明年将在 5 至 6 座城市投入 3000 辆汽车开展自动驾驶测试",
      "link": "https://www.ithome.com/1/043/628.htm",
      "pubDate": "Thu, 17 Dec 2026 09:52:55 GMT",
      "summary": "IT之家 12 月 17 日消息，据韩联社报道，韩国国土交通部 12 月 17 日在光州发布《自动驾驶 AI 实证及商业化路线图》，计划 2027 年将自动驾驶实证车辆扩充至 3000 辆，分布于全国 5~6 座城市，收集多种道路环境与气候条件下的行驶数据。 据路线图， 3000 辆测试车分为两部分 ：光州现有 5 个区集中投入 1000 辆，含 800 辆现代汽车 Ioniq 5 软件中心化汽车（SDV）；其余 2000 辆布置于新增的 4~5 座城市。新增城市将于 12 月 29 日召开征集说明会，2027 年 1 月公告、2 月受理并评估，3 月完成选定，测试车辆自 2027 年下半年起",
      "source": "IT之家",
      "zh": "韩国开发本土 L4 技术，明年将在 5 至 6 座城市投入 3000 辆汽车开展自动驾驶测试"
-    },
-    {
-     "title": "给AI买保险，开发者担责：布鲁金斯学会的脑洞靠谱吗？",
-     "link": "https://www.huxiu.com/article/4914328.html?f=rss",
-     "pubDate": "Thu, 17 Dec 2026 17:50:20 +0800",
-     "summary": "本文来自微信公众号： 数字经济发展评论 ，作者：数字经济发展评论 导语 随着AI开发者被曝开展危险实验、模型造成的潜在损害引发关注，如何追究开发者责任，正成为AI安全治理的重要议题。相比刑事追责，严格责任与强制责任保险被视为更具制度化潜力的路径：即使难以证明开发者存在过失，也应让其为AI系统造成的损害承担责任，并通过保险覆盖赔偿成本。 布鲁金斯学会刊文分析了这一方案的制度价值与现实阻力，包括开发者与使用者的责任划分、严格责任对创新的影响、保险风险定价和灾难性损害的保障难题，并探讨如何将行业共识安全标准纳入责任认定。文章强调，责任制度、强制保险与审慎监管应协同推进，为AI安全建立更明确的制度约束",
-     "source": "虎嗅",
-     "zh": "给AI买保险，开发者担责：布鲁金斯学会的脑洞靠谱吗？"
     },
     {
      "title": "荣耀 Magic 8 Pro Air 手机 5599 → 3048 元：京东超级 18 今晚 20:00 点开启",
@@ -1973,7 +1973,7 @@ window.INDUSTRY_DATA = {
      "title": "Our buildings have grown uglier",
      "link": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
      "pubDate": "Thu, 17 Dec 2026 08:09:41 +0000",
-     "summary": "Article URL: https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture Comments URL: https://news.ycombinator.com/item?id=50932572 Points: 47 # Comments: 33",
+     "summary": "Article URL: https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture Comments URL: https://news.ycombinator.com/item?id=50932572 Points: 51 # Comments: 36",
      "source": "Hacker News",
      "zh": "我们的建筑变得越来越丑陋"
     },
@@ -2018,8 +2018,24 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Nothing Ear (3a) are insanely good earbuds at just $69.99 right now",
+     "link": "https://9to5google.com/2026/12/17/nothing-ear-3a-are-insanely-good-earbuds-at-just-69-99-right-now/",
+     "pubDate": "Thu, 17 Dec 2026 10:27:43 +0000",
+     "summary": "While prices elsewhere are sky-high and rising, the good news is that you can get an incredible pair of earbuds in a striking color for under $70 with this Nothing Ear (3a) deal. more…",
+     "source": "9to5Google",
+     "zh": "Nothing Ear (3a) 是非常好的耳塞，目前仅售 69.99 美元"
+    },
+    {
+     "title": "Realme 17 Ultra teased with \"185 AceFPS\" and shorter frame intervals",
+     "link": "https://www.gsmarena.com/realme_17_ultra_teased_with_185_acefps_and_shorter_frame_intervals-news-75947.php",
+     "pubDate": "Thu, 17 Dec 2026 11:19:02 +0100",
+     "summary": "Realme is teasing the arrival of the first Ultra phone in the number series and has chosen to focus on gaming as the key selling point. It even changed its slogan to “Own Your Game”. And now the company has revealed that the Realme 17 Ultra will have a 185fps display. The Realme 17 Ultra promises a ",
+     "source": "GSMArena",
+     "zh": "Realme 17 Ultra 预告“185 AceFPS”和更短的帧间隔"
+    },
+    {
      "title": "YouTube Music finally lets you save a song to multiple playlists at once",
-     "link": "https://www.androidauthority.com/youtube-musc-save-to-multiple-playlists-3747596/",
+     "link": "https://www.androidauthority.com/youtube-music-save-to-multiple-playlists-3747596/",
      "pubDate": "Thu, 17 Dec 2026 10:07:33 +0000",
      "summary": "You no longer have to be absolutely sure about which playlists deserve your favorite tracks.",
      "source": "Android Authority",
@@ -2056,6 +2072,14 @@ window.INDUSTRY_DATA = {
      "summary": "ARMSX3's latest update brings a major tweak that specifically targets EA Sports games.",
      "source": "Android Authority",
      "zh": "ARMSX3 为 EA Sports 游戏带来了巨大的性能和电池寿命提升"
+    },
+    {
+     "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
+     "link": "https://sspai.com/post/99910",
+     "pubDate": "Thu, 17 Dec 2026 17:18:05 +0800",
+     "summary": "这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。 查看全文",
+     "source": "少数派",
+     "zh": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧"
     },
     {
      "title": "OnePlus 11 gets stable ColorOS 17 update with Android 17 ahead of schedule",
@@ -2146,14 +2170,6 @@ window.INDUSTRY_DATA = {
      "zh": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账"
     },
     {
-     "title": "Check out the iQOO 16s' camera samples",
-     "link": "https://www.gsmarena.com/iqoo_16s_camera_samples-news-75933.php",
-     "pubDate": "Thu, 17 Dec 2026 03:09:02 +0100",
-     "summary": "The iQOO 16s, unveiled last week, will debut in India on January 7 alongside the iQOO 16. The iQOO 16s is powered by the Snapdragon 8s Gen 4 SoC and features four cameras - a 32MP selfie camera on the front and a triple-camera setup on the rear, comprising a 50MP primary (OIS), a 50MP 3x periscope t",
-     "source": "GSMArena",
-     "zh": "查看 iQOO 16s 的相机样张"
-    },
-    {
      "title": "Samsung’s tiny P7 Wander SSD solves some problems for creators, but not the biggest one: price",
      "link": "https://www.dpreview.com/news/samsungs-tiny-p7-wander-ssd-solves-some-problems-for-creators-but-not-the-biggest-one-price/",
      "pubDate": "Thu, 17 Dec 2026 01:55:58 +0000",
@@ -2240,22 +2256,6 @@ window.INDUSTRY_DATA = {
      "summary": "Following last week’s patch , Google is rolling out Android 17 QPR3 Beta 6 to Pixel devices today. more…",
      "source": "9to5Google",
      "zh": "Android 17 QPR3 Beta 6 面向 Pixel 推出"
-    },
-    {
-     "title": "The risks of giving ChatGPT access to your computer",
-     "link": "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/",
-     "pubDate": "Wed, 16 Dec 2026 21:00:00 +0000",
-     "summary": "Thinking about letting ChatGPT run your computer? OpenAI's Skydive is fast and impressive but it comes with security and privacy concerns worth knowing first.",
-     "source": "Engadget",
-     "zh": "授予 ChatGPT 访问您计算机的风险"
-    },
-    {
-     "title": "iOS 27.3 has three new features I’ve used almost every day",
-     "link": "https://9to5mac.com/2026/12/16/ios-27-3-adds-three-new-features-ive-used-almost-every-day/",
-     "pubDate": "Wed, 16 Dec 2026 20:47:30 +0000",
-     "summary": "iOS 27.3 launched this week, and it includes three new features I’ve used almost every day since installing the beta. more…",
-     "source": "9to5Mac",
-     "zh": "iOS 27.3 具有我几乎每天都使用的三个新功能"
     }
    ]
   },
@@ -2266,12 +2266,76 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-     "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-     "pubDate": "Thu, 17 Dec 2026 10:07:29 GMT",
-     "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
+     "title": "Yuanbao GAAP EPADS of $1.39, revenue of $214.2M",
+     "link": "https://seekingalpha.com/news/4683737-yuanbao-gaap-epads-of-139-revenue-of-2142m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 05:25:04 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "元宝 GAAP EPADS 为 1.39 美元，收入为 2.142 亿美元"
+    },
+    {
+     "title": "Tactical Resources Corp. GAAP EPS of $0.19",
+     "link": "https://seekingalpha.com/news/4683736-tactical-resources-corp-gaap-eps-of-019?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 05:22:40 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "战术资源公司 GAAP 每股收益为 0.19 美元"
+    },
+    {
+     "title": "Klarna's long-time investor Heartland buys 9.2M shares for ~$128M",
+     "link": "https://seekingalpha.com/news/4683732-klarnas-long-time-investor-heartland-buys-92m-shares-for-128m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 05:22:02 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Klarna 的长期投资者 Heartland 以约 1.28 亿美元的价格购买了 920 万股股票"
+    },
+    {
+     "title": "Helix BioPharma Corp. GAAP EPS of -C$0.04",
+     "link": "https://seekingalpha.com/news/4683735-helix-biopharma-corp-gaap-eps-of-c004?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 05:19:18 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Helix BioPharma Corp. GAAP EPS 为 -C$0.04"
+    },
+    {
+     "title": "Apex Critical Metals Corp. GAAP EPS of -C$0.04",
+     "link": "https://seekingalpha.com/news/4683733-apex-critical-metals-corp-gaap-eps-of-c004?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 05:17:08 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Apex Critical Metals Corp. GAAP EPS 为 -C$0.04"
+    },
+    {
+     "title": "‘I can afford it’: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?",
+     "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+     "pubDate": "Thu, 17 Dec 2026 10:15:00 GMT",
+     "summary": "“My wife thinks I would be foolish to give him the money.”",
+     "source": "MarketWatch",
+     "zh": "“我买得起”：我哥哥向我要 2,000 美元给他的孩子们买圣诞礼物。我说是吗？"
+    },
+    {
+     "title": "TotalEnergies, partners commit to Papua LNG project",
+     "link": "https://seekingalpha.com/news/4683730-totalenergies-partners-commit-to-papua-lng-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 05:14:24 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "TotalEnergies、合作伙伴致力于巴布亚液化天然气项目"
+    },
+    {
+     "title": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
+     "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+     "pubDate": "Thu, 17 Dec 2026 10:12:39 GMT",
+     "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
      "source": "CNBC",
-     "zh": "华尔街对人工智能债务越来越警惕。这是它仍将资助的项目"
+     "zh": "随着中国竞争的加剧，吉普车制造商 Stellantis 的市值落后于雷诺"
+    },
+    {
+     "title": "任友群会见佛得角教育部长阿纳尔多·布里托",
+     "link": "http://www.eeo.com.cn/2026/1217/1129798.shtml",
+     "pubDate": "Thu, 17 Dec 2026 18:12:04 +0800",
+     "summary": "经济观察网 12月17日，据教育部网站消息，12月15日，教育部副部长任友群在京会见佛得角教育部长阿纳尔多·布里托。 任友群表示，2026年是中佛建交50周年，中方愿同佛方一道，落实两国元首重要共识，发挥教育合作对两国战略伙伴关系发展的积极作用，欢迎佛方高校参与中国与葡语国家大学联盟，期待双方在职业教育、基础教育、数智教育等方面培育新增长点，巩固两国友好互信。 布里托高度评价中国发展改革成就，感谢...",
+     "source": "经济观察网",
+     "zh": "任友群会见佛得角教育部长阿纳尔多·布里托"
     },
     {
      "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
@@ -2280,14 +2344,6 @@ window.INDUSTRY_DATA = {
      "summary": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
      "source": "CNBC",
      "zh": "参议院银行业主席蒂姆·斯科特询问卢特尼克，美国在阻止先进的英伟达芯片进入中国方面是否太慢"
-    },
-    {
-     "title": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
-     "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
-     "pubDate": "Thu, 17 Dec 2026 09:54:49 GMT",
-     "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
-     "source": "CNBC",
-     "zh": "随着中国竞争的加剧，吉普车制造商 Stellantis 的市值落后于雷诺"
     },
     {
      "title": "英伟达夜盘大涨4%，“大劫案”有最新消息，超13亿元芯片被追回",
@@ -2314,20 +2370,12 @@ window.INDUSTRY_DATA = {
      "zh": "股市消化的衰退风险几乎是华尔街经济学家认为的两倍"
     },
     {
-     "title": "Biggest stock movers Thursday: TSM, LEN, and more",
-     "link": "https://seekingalpha.com/news/4683723-biggest-stock-movers-thursday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 04:46:37 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "周四涨幅最大的股票：TSM、LEN 等"
-    },
-    {
-     "title": "Cognizant partners with VodafoneThree’s Vodafone Business on AI-enabled UK enterprise services",
-     "link": "https://seekingalpha.com/news/4683727-cognizant-partners-with-vodafonethrees-vodafone-business-on-ai-enabled-uk-enterprise-services?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 04:45:17 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Cognizant 与 VodafoneThree 的 Vodafone Business 合作开发基于人工智能的英国企业服务"
+     "title": "Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case",
+     "link": "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
+     "pubDate": "Thu, 17 Dec 2026 09:45:06 GMT",
+     "summary": "Jamie Raskin, who is set to lead the House judiciary committee, demands interviews with FBI and justice department officials",
+     "source": "Financial Times",
+     "zh": "民主党人调查特朗普司法部“未能”调查黄仁勋案"
     },
     {
      "title": "美光财报前夕，纳指期货涨2%，英伟达盘前涨幅扩大至5%，油价上涨令美债承压",
@@ -2346,30 +2394,6 @@ window.INDUSTRY_DATA = {
      "zh": "香港创业板即将谢幕 港股仍面临流动性考题"
     },
     {
-     "title": "SS&C Technologies to join S&P MidCap 400; KBR, Miami International to join S&P SmallCap 600",
-     "link": "https://seekingalpha.com/news/4683728-ssc-technologies-to-join-sp-midcap-400-kbr-miami-international-to-join-sp-smallcap-600?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 04:42:40 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SS&C Technologies 加入 S&P MidCap 400； KBR 和迈阿密国际将加入 S&P SmallCap 600"
-    },
-    {
-     "title": "HappyWan上线爆火 阿里视频模型收入一周猛增250%",
-     "link": "https://finance.eastmoney.com/news/1345,202612173957995770.html",
-     "pubDate": "Thu, 17 Dec 2026 17:35:45 +0800",
-     "summary": "记者12月17日获悉，目前 阿里巴巴 MaaS ARR（AI模型与应用服务年化经常性收入）已突破300亿元，提前3个月完成本财年目标。 今年5月，阿里首次披露其MaaS ARR为80亿元，并提出财年底（2027年3月底）300亿元的目标。8月，这一数字达到160亿元。12月，这一数字又快速增长到300亿元。 据悉，阿里最新推出的视频模型HappyWan上线后迅速爆火，在其推动下，阿里视频模型单日收入一周时间暴增250%。 HappyWan正在改变视频模型市场格局。凭借行业SOTA水平的视频生成能力和具有竞争力的定价，HappyWan迅速吸引了大批企业客户。部分企业已开始削减对其他头部视频模型的",
-     "source": "东方财富资讯",
-     "zh": "HappyWan上线爆火 阿里视频模型收入一周猛增250%"
-    },
-    {
-     "title": "Nickel 28 Capital GAAP EPS of $0.01",
-     "link": "https://seekingalpha.com/news/4683726-nickel-28-capital-gaap-eps-of-001?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 04:33:03 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Nickel 28 Capital GAAP 每股收益为 0.01 美元"
-    },
-    {
      "title": "A股又一实控人因行贿获刑 今天国际邵健伟被判四年五个月",
      "link": "http://www.eeo.com.cn/2026/1217/1129723.shtml",
      "pubDate": "Thu, 17 Dec 2026 17:30:00 +0800",
@@ -2384,30 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来源：时代财经 当地时间12月16日，根据欧莱雅集团、Essilor Luxottica官网公告，乔治·阿玛尼基金会宣布将乔治·阿玛尼集团15%的股份出售给欧莱雅集团、Essilor Luxottica及阿玛尼家族。 其中，欧莱雅将收购阿玛尼集团10%的股份，并获得一个董事会席位；阿玛尼继承人将获得3%的股份；拥有Oakley和Supreme等标志性品牌的Essilor Luxottica将获得剩余2%的股份。公告并未公布具体交易金额。 根据公告，本...",
      "source": "经济观察网",
      "zh": "欧莱雅拟收购阿玛尼集团10%股份，预计明年一季度初完成"
-    },
-    {
-     "title": "Stock futures gain as Wall Street looks to sustain rebound",
-     "link": "https://seekingalpha.com/news/4683725-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 04:22:46 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "华尔街寻求维持反弹，股指期货上涨"
-    },
-    {
-     "title": "美股科技股盘前普涨 芯片股延续反弹 英伟达涨超4%",
-     "link": "https://finance.eastmoney.com/news/1345,202612173957978219.html",
-     "pubDate": "Thu, 17 Dec 2026 17:17:57 +0800",
-     "summary": "美股科技股盘前普遍走高，截至发稿， 纳斯达克 100指数 期货 涨1.60%，标普500指数 期货 涨1.00%，道指 期货 涨0.45%。 大型科技股方面， 英伟达 涨4.46%， 台积电 涨2.65%，谷歌涨1.97%， 微软 涨1.66%，Meta涨1.49%， 亚马逊 涨1.29%， 苹果 涨0.55%。 半导体 及AI产业链个股同步走强，Arm涨4.22%， 闪迪 涨3.97%，Lumentum和Coherent均涨3.90%， 西部数据 涨3.61%， 希捷科技 涨3.60%，AMD涨3.32%， 美光科技 涨2.93%， 英特尔 涨2.80%。 此外， Anthropic 盘前涨",
-     "source": "东方财富资讯",
-     "zh": "美股科技股盘前普涨 芯片股延续反弹 英伟达涨超4%"
-    },
-    {
-     "title": "Europe indexes edge higher ahead of central bank policy decisions",
-     "link": "https://seekingalpha.com/news/4683722-europe-indexes-edge-higher-ahead-of-central-bank-policy-decisions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 04:05:26 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "在央行政策决定之前欧洲股指小幅走高"
     },
     {
      "title": "HappyWan带飞阿里MaaS：ARR突破300亿元，视频模型单日收入飙升250%",
@@ -2426,14 +2426,6 @@ window.INDUSTRY_DATA = {
      "zh": "莫迪的大型贸易协议可能使印度成为 2 万亿美元的出口强国"
     },
     {
-     "title": "以史为鉴：英伟达腰斩后终将再创新高 “大空头”已出手买入看涨期权",
-     "link": "https://stock.eastmoney.com/news/11228,202612173957968717.html",
-     "pubDate": "Thu, 17 Dec 2026 16:53:00 +0800",
-     "summary": "英伟达 股价已自历史高位几近腰斩，但对于这家芯片巨头的长期投资者而言，这一程度的跌幅并不陌生。 历史经验表明，此前每一轮幅度达50%的暴跌后， 英伟达 股价最终都创下新的高位 。 截至周二收盘， 英伟达 股价较10月6日创下的收盘高点下跌50%，仅仅历时49个交易日，在此期间，公司 市值累计蒸发2.9万亿美元 （约合人民币19.43万亿元）。 尽管英伟达股价周三有所反弹，但仍较历史收盘高位低48.4%。该公司的治理风波仍在持续发酵，与此同时，围绕AI热潮可持续性的担忧也愈演愈烈。 不过，如果投资者打算继续做多英伟达，或是趁大跌抄底，眼下确实存在一个颇具说服力的理由。 Carson Group策",
-     "source": "东方财富资讯",
-     "zh": "以史为鉴：英伟达腰斩后终将再创新高 “大空头”已出手买入看涨期权"
-    },
-    {
      "title": "大空头Burry转向？清仓英伟达看跌期权，买入长期看涨期权",
      "link": "https://wallstreetcn.com/articles/3788331",
      "pubDate": "Thu, 17 Dec 2026 16:33:48 +0800",
@@ -2450,36 +2442,12 @@ window.INDUSTRY_DATA = {
      "zh": "创业板冲高回落，消费电子、网络安全走强，恒指、恒科指齐跌，AI大模型反弹、MINIMAX涨超5%"
     },
     {
-     "title": "知名酒企宣布：因为AI 员工每周只上4.5天班 且涨薪",
-     "link": "https://finance.eastmoney.com/news/1355,202612173957949412.html",
-     "pubDate": "Thu, 17 Dec 2026 16:30:02 +0800",
-     "summary": "AI提高了工作效率，省下来的时间归谁？ 知名酒企劲牌有限公司（简称“劲牌公司”）给出了自己的答案：让员工少上班、多拿钱，还不减员。 据 湖北日报 ，12月17日，湖北劲牌公司内部公布了一项总体安排——自2027年1月1日起，全公司同步、标准统一地推行“减时不减员、缩时且涨薪”： 每周工作制缩短为4.5天，全员年涨薪6000元，且人员总量只增不减 。 上海证券报记者就此联系了劲牌公司品牌部负责人，证实了上述内容。 与每周工作5天、每天8小时相比，劲牌公司员工 每周工作时间将减少10%，平均每月还将增收500元 。 据悉，这一消息公布后，多位劲牌公司员工在朋友圈发文庆贺。有员工直呼“今天真的被AI",
-     "source": "东方财富资讯",
-     "zh": "知名酒企宣布：因为AI 员工每周只上4.5天班 且涨薪"
-    },
-    {
      "title": "英伟达还能当多久的“AI央行”？",
      "link": "https://wallstreetcn.com/articles/3788328",
      "pubDate": "Thu, 17 Dec 2026 16:15:22 +0800",
      "summary": "英伟达正在成为AI繁荣背后的另一种关键角色：不仅供应芯片，还通过股权投资、融资担保和资本支持，为整个AI生态系统提供资金。 但这套依靠资本持续输血的增长模式，正面临考验。随着市场情绪转向谨慎，新兴云计算公司（neoclouds）的融资压力不断加大，数据中心建设延期、融资渠道收紧等问题开始浮现。对于这家市值3万亿美元的芯片巨头而言，一个越来越现实的问题是：它还能在多大程度上充当AI产业的“最后贷款人”？ 英伟达首席财务官Colette Kress本月初在瑞银（UBS）举办的会议上已经释放谨慎信号。 她表示，公司必须对能够为新兴云计算公司提供的支持保持选择性。英 伟达上周在季报文件中也警告，neo",
      "source": "华尔街见闻",
      "zh": "英伟达还能当多久的“AI央行”？"
-    },
-    {
-     "title": "12月17日港股收盘：恒指跌0.38% 恒生科技指数跌0.08%",
-     "link": "https://stock.eastmoney.com/news/11770,202612173957932024.html",
-     "pubDate": "Thu, 17 Dec 2026 16:10:14 +0800",
-     "summary": "12月17日，恒生指数收报21872.67点，跌84.14点，跌幅0.38%；恒生科技指数收报3553.97点，跌2.96点，跌幅0.08%。恒生指数成分股中 联想集团 、 宁德时代 、 洛阳钼业 涨幅居前， 京东 物流 、 新东方 -S、 电能实业 跌幅靠前。恒生科技指数成分股中 智谱 、 优必选 、 万国数据 -SW涨幅居前， 海致科技集团 、 蔚来 -SW、 腾讯音乐 -SW跌幅靠前。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市",
-     "source": "东方财富资讯",
-     "zh": "12月17日港股收盘：恒指跌0.38% 恒生科技指数跌0.08%"
-    },
-    {
-     "title": "AI推理引爆KVCache容量！三星预警存储新瓶颈 机构：SSD或成明年技术主线",
-     "link": "https://finance.eastmoney.com/news/1355,202612173957933851.html",
-     "pubDate": "Thu, 17 Dec 2026 16:09:41 +0800",
-     "summary": "AI推理场景正持续拉升存储需求 。12月16日，在韩国科学技术信息 通信 部主办的“第七届 人工智能 半导体 未来技术大会（AISFC 2026）”上，三星 电子 存储事业部商品企划团队负责人崔长锡（Jang- Seok Choi）表示， 随着AI处理长文档和长对话的能力不断增强，用于存储历史计算结果的空间需求正呈现指数级增长，AI推理所必需的键值缓存（KV Cache）的容量需求将以每年2.5倍的速度激增 。 崔长锡负责统筹三星 电子 DRAM、NAND、HBM、SSD等全系存储产品的规划与生态建设，推动了该公司DDR3至DDR5、LPDDR3至LPDDR5X、CXL、HBM等多代存储产品的",
-     "source": "东方财富资讯",
-     "zh": "AI推理引爆KVCache容量！三星预警存储新瓶颈 机构：SSD或成明年技术主线"
     },
     {
      "title": "数字测算AI交易的“三种未来”：基准、下行和崩盘",
@@ -2504,6 +2472,38 @@ window.INDUSTRY_DATA = {
      "summary": "US president says legislation would not ‘result in additional public transparency’",
      "source": "Financial Times",
      "zh": "特朗普否决公布更多爱泼斯坦文件的法案"
+    },
+    {
+     "title": "Think the unthinkable and nationalise AI",
+     "link": "https://www.ft.com/content/caba8381-995f-4172-9af9-b5953913eb25",
+     "pubDate": "Thu, 17 Dec 2026 05:00:17 GMT",
+     "summary": "Market forces can’t resolve the financial, ethical and existential risks",
+     "source": "Financial Times",
+     "zh": "思考不可思议的事情并将人工智能国有化"
+    },
+    {
+     "title": "The ghosts of corrections past",
+     "link": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
+     "pubDate": "Thu, 17 Dec 2026 05:00:16 GMT",
+     "summary": "If things get worse for stocks, the Fed won’t be able to save us",
+     "source": "Financial Times",
+     "zh": "过去矫正的幽灵"
+    },
+    {
+     "title": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
+     "link": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
+     "pubDate": "Thu, 17 Dec 2026 05:00:16 GMT",
+     "summary": "Deregulation drive under Donald Trump follows years of lobbying against financial crisis reforms",
+     "source": "Financial Times",
+     "zh": "美国和英国银行因资本规则被淡化而获得 2.2 兆美元的提振"
+    },
+    {
+     "title": "Sergey Brin’s remaking of Google",
+     "link": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1",
+     "pubDate": "Thu, 17 Dec 2026 05:00:09 GMT",
+     "summary": "The co-founder’s emergence as a key figure in the tech giant’s AI strategy has marked a shift away from the pursuit of knowledge and towards commercial goals",
+     "source": "Financial Times",
+     "zh": "谢尔盖·布林重塑谷歌"
     }
    ]
   },
@@ -2513,6 +2513,14 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Ancient cave bear graveyard uncovered in the Alps could reveal lost ice-age ecosystem",
+     "link": "https://www.livescience.com/animals/ancient-cave-bear-graveyard-uncovered-in-the-alps-could-reveal-lost-ice-age-ecosystem",
+     "pubDate": "Thu, 17 Dec 2026 10:17:27 +0000",
+     "summary": "Hundreds of bones belonging to extinct ice-age bears have been discovered in a cave high in the Alps.",
+     "source": "Live Science",
+     "zh": "阿尔卑斯山发现的古代洞熊墓地可能揭示冰河时代消失的生态系统"
+    },
     {
      "title": "From waste to walls: Growing buildings out of seaweed",
      "link": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217",
@@ -2600,14 +2608,6 @@ window.INDUSTRY_DATA = {
      "summary": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficu",
      "source": "ScienceDaily",
      "zh": "146,000年前的发现揭示了古代人类隐藏的天才"
-    },
-    {
-     "title": "3,600-year-old tomb of ancient Egyptian governor discovered in Luxor, along with 4 'organ' jars and a rare washing stool",
-     "link": "https://www.livescience.com/archaeology/ancient-egyptians/3-600-year-old-tomb-of-ancient-egyptian-governor-discovered-in-luxor-along-with-4-organ-jars-and-a-rare-washing-stool",
-     "pubDate": "Wed, 16 Dec 2026 12:00:00 +0000",
-     "summary": "Archaeologists have discovered the tomb of an ancient Egyptian governor who lived about 3,600 years ago in Luxor.",
-     "source": "Live Science",
-     "zh": "卢克索发现了拥有 3600 年历史的古埃及总督坟墓，同时发现了 4 个“器官”罐和一个罕见的洗涤凳"
     },
     {
      "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",

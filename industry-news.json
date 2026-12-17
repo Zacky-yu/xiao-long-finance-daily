@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/18 07:04:26",
+ "generated_at": "2026/12/18 07:12:50",
  "recent_days": 7,
  "industries": [
   {
@@ -353,12 +353,36 @@
      "zh": "Nordic Plugs Into Edge AI’s Silent Revolution"
     },
     {
+     "title": "Silanna sampling its FirePower Octane laser-firing chipset for LiDAR",
+     "link": "https://www.electronicsweekly.com/news/products/silanna-sampling-the-firepower-octane-laser-firing-chipset-for-lidar-2026-12/",
+     "pubDate": "Thu, 17 Dec 2026 15:23:19 +0000",
+     "summary": "Silanna is sampling its FirePower Octane, a matched laser-firing chipset for high-performance multi-channel LiDAR arrays. It targets time-of-flight ranging systems based on either VCSEL or EEL lasers. The company highlights […] The post Silanna sampling its FirePower Octane laser-firing chipset for ",
+     "source": "Electronics Weekly",
+     "zh": "Silanna sampling its FirePower Octane laser-firing chipset for LiDAR"
+    },
+    {
+     "title": "Micron to spend $25bn on HBM packaging plant in New York",
+     "link": "https://www.electronicsweekly.com/news/business/micron-to-spend-25bn-on-hbm-packaging-plant-in-new-york-2026-12/",
+     "pubDate": "Thu, 17 Dec 2026 15:13:11 +0000",
+     "summary": "Micron plans to invest $25bn to build its first US advanced packaging site for HBM products at Marcy, New York, including packaging R&D and high-volume manufacturing. At full build out, […] The post Micron to spend $25bn on HBM packaging plant in New York appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Micron to spend $25bn on HBM packaging plant in New York"
+    },
+    {
      "title": "De-Risk Electronics Design with Material Characterization",
      "link": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
      "pubDate": "Thu, 17 Dec 2026 15:00:00 +0000",
      "summary": "Precise Validation for Your Electronics Design. Discover how material characterization can inform decision-making for more reliable electronics, from PSAs and TIMs to materials used in flexible circuits. Optimize processing and assembly conditions Streamline product development with informed materia",
      "source": "EE Times",
      "zh": "De-Risk Electronics Design with Material Characterization"
+    },
+    {
+     "title": "Fable: The CEO Who Created Value",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-the-ceo-who-created-value-2026-12/",
+     "pubDate": "Thu, 17 Dec 2026 14:21:23 +0000",
+     "summary": "There was once a tech CEO who, in his 15 year tenure, presided over a rise in the company’s market cap of over $4.5 trillion. It represented an increase in […] The post Fable: The CEO Who Created Value appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Fable: The CEO Who Created Value"
     },
     {
      "title": "Trust Makes AI Acceleration Possible in Semiconductor Engineering",
@@ -417,6 +441,22 @@
      "zh": "Infineon launches next-gen medium-voltage GaN portfolio"
     },
     {
+     "title": "DigiKey premieres three-part Aerospace and Exploration video series",
+     "link": "https://www.electronicsweekly.com/news/business/distribution/digikey-premieres-aerospace-and-exploration-video-series-2026-12/",
+     "pubDate": "Thu, 17 Dec 2026 11:54:41 +0000",
+     "summary": "DigiKey is releasing a new video series, Aerospace and Exploration, covering the technologies driving developments in aerospace, defence and satellite communications. The series – which is sponsored by by Qorvo, […] The post DigiKey premieres three-part Aerospace and Exploration video series appeare",
+     "source": "Electronics Weekly",
+     "zh": "DigiKey premieres three-part Aerospace and Exploration video series"
+    },
+    {
+     "title": "Blue Origin gets New Glenn boost from $10 billion Series A funding",
+     "link": "https://www.electronicsweekly.com/news/business/finance/blue-origin-gets-new-glenn-boost-from-10-billion-series-a-funding-2026-12/",
+     "pubDate": "Thu, 17 Dec 2026 10:44:03 +0000",
+     "summary": "Blue Origin’s first external financing round has raised $10 billion for the Jeff Bezos space company. The series A funding was lead by Coatue and Jeff Bezos himself. There was […] The post Blue Origin gets New Glenn boost from $10 billion Series A funding appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Blue Origin gets New Glenn boost from $10 billion Series A funding"
+    },
+    {
      "title": "CEA-Leti presents first CMOS-compatible hybrid bonding of active GaN RF transistors onto 300mm BiCMOS silicon wafer",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/leti-171226.shtml",
      "pubDate": "Thu, 17 Dec 2026 09:21:55 GMT",
@@ -455,46 +495,6 @@
      "summary": "Electronics has scaled feature sizes. What can photonics scale? The post Does Photonics Have a Moore’s Law? appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Does Photonics Have a Moore’s Law?"
-    },
-    {
-     "title": "Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to Systems",
-     "link": "https://semiengineering.com/sentaurus-ii-ai-driven-multi-scale-multi-physics-tcad-from-silicon-to-systems/",
-     "pubDate": "Thu, 17 Dec 2026 08:01:54 +0000",
-     "summary": "Combining GPU-accelerated TCAD simulation, AI-driven workflows, and multiscale multiphysics analysis to expand design space exploration, accelerate process development, and co-optimize device and package performance. The post Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to S",
-     "source": "Semiconductor Engineering",
-     "zh": "Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to Systems"
-    },
-    {
-     "title": "Advanced Packaging Conference: How Power And Interconnects Are Driving AI System Performance",
-     "link": "https://semiengineering.com/advanced-packaging-conference-how-power-and-interconnects-are-driving-ai-system-performance/",
-     "pubDate": "Thu, 17 Dec 2026 08:01:46 +0000",
-     "summary": "The center of gravity has moved from the SoC to the chiplet, and the question now is how to build at industrial scale. The post Advanced Packaging Conference: How Power And Interconnects Are Driving AI System Performance appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Advanced Packaging Conference: How Power And Interconnects Are Driving AI System Performance"
-    },
-    {
-     "title": "ST acquires InP laser capabilities from Almae, joining SiPho, BiCMOS and eNVM technologies to form ST Lumiere platform",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/st-161226.shtml",
-     "pubDate": "Wed, 16 Dec 2026 19:36:30 GMT",
-     "summary": "STMicroelectronics of Geneva, Switzerland has launched the ST Lumiere semiconductor technology platform for cloud optical interconnect, bringing together the full range of technologies needed to develop and manufacture next-generation optical interconnect engines to support the global AI infrastruct",
-     "source": "Semiconductor Today",
-     "zh": "ST acquires InP laser capabilities from Almae, joining SiPho, BiCMOS and eNVM technologies to form ST Lumiere platform"
-    },
-    {
-     "title": "IEDM 2026 Highlights in Advanced Logic, Memory, and 3D Integration",
-     "link": "https://semiwiki.com/events/377500-iedm-2026-highlights-in-advanced-logic-memory-and-3d-integration/",
-     "pubDate": "Wed, 16 Dec 2026 18:00:42 +0000",
-     "summary": "The 72nd International Electron Devices Meeting accepted 275 of a record 931 submissions, plus one late-news paper, across 42 sessions. The December 14 press briefing highlighted research on logic scaling, memory bandwidth, packaging, power delivery, and sensing. Two focus sessions addressed semicon",
-     "source": "SemiWiki",
-     "zh": "IEDM 2026 Highlights in Advanced Logic, Memory, and 3D Integration"
-    },
-    {
-     "title": "Imec’s 28V 200mm RF GaN-on-Si HEMTs demonstrate record 5.9W/mm CW power density at 13GHz",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/imec-161226.shtml",
-     "pubDate": "Wed, 16 Dec 2026 11:53:46 GMT",
-     "summary": "At the 72nd annual IEEE International Electron Devices Meeting (IEDM 2026) in San Francisco, CA, USA (12–16 December), nanoelectronics research center imec of Leuven, Belgium presented an advance in 200mm GaN-on-silicon (GaN-on-Si) technology for next-generation RF infrastructure (paper-19-1 by S. Y",
-     "source": "Semiconductor Today",
-     "zh": "Imec’s 28V 200mm RF GaN-on-Si HEMTs demonstrate record 5.9W/mm CW power density at 13GHz"
     }
    ]
   },
@@ -1273,6 +1273,14 @@
      "zh": "Ariane 6 to launch MetOp-SGB1 weather satellite"
     },
     {
+     "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+     "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+     "pubDate": "Thu, 17 Dec 2026 22:05:52 +0000",
+     "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of cour",
+     "source": "NASA",
+     "zh": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles"
+    },
+    {
      "title": "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel",
      "link": "https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel",
      "pubDate": "Thu, 17 Dec 2026 21:57:09 +0000",
@@ -1415,14 +1423,6 @@
      "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investig",
      "source": "NASA",
      "zh": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim"
-    },
-    {
-     "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-     "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-     "pubDate": "Wed, 16 Dec 2026 21:08:26 +0000",
-     "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power t",
-     "source": "NASA",
-     "zh": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!"
     },
     {
      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
@@ -1721,6 +1721,46 @@
    "total": 18,
    "items": [
     {
+     "title": "苹果 iPad mini（A20 Pro）获 iFixit 5 分可维修性评分",
+     "link": "https://www.ithome.com/1/043/797.htm",
+     "pubDate": "Thu, 17 Dec 2026 23:03:08 GMT",
+     "summary": "IT之家 12 月 18 日消息，维修机构 iFixit 现已发布了苹果 iPad mini（A20 Pro）的完整拆解报告，尽管 iPad 系列过去在 iFixit 的可维修性评分中表现不佳，但这款新品通过改进内部结构和零部件布局，在一定程度上改进了可维修性， 最终获得了 5 分（满分 10 分）的评分，被 iFixit 评价为“相当不错” 。 在拆解过程中，iFixit 的 Sam Goldheart 首先对屏幕周围进行加热，以软化固定胶，再将屏幕取下。随后，她拆除数颗十字螺丝和固定支架，断开屏幕排线。 Sam Goldheart 指出，iPad mini 使用的屏幕胶更接近 iMac 上",
+     "source": "IT之家",
+     "zh": "苹果 iPad mini（A20 Pro）获 iFixit 5 分可维修性评分"
+    },
+    {
+     "title": "标致史上最强车型：E-T16“超级小钢炮”走向量产，805 马力、零百加速 2.5 秒",
+     "link": "https://www.ithome.com/1/043/796.htm",
+     "pubDate": "Thu, 17 Dec 2026 23:02:24 GMT",
+     "summary": "IT之家 12 月 18 日消息，汽车媒体 Autocar 昨日（12 月 17 日）发布博文， 报道称标致（Peugeot）已启动 E-T16 的初步开发工作，并着手论证量产的商业可行性。 在今年 10 月召开的巴黎车展上，标致公开展示了 E-T16 概念车， 开创了“超级热门掀背车 / 超级小钢炮”（hyper-hatch）细分市场，官方称是其汽车历史上最强大的车型。 IT之家注：hyper-hatch 由两部分组成： Hot hatch（热门掀背车） ：指小型两厢掀背车的高性能版本，比如标致 208 GTi。 Hyper-hatch（超级掀背车） ：在 hot hatch 之上再加一级，",
+     "source": "IT之家",
+     "zh": "标致史上最强车型：E-T16“超级小钢炮”走向量产，805 马力、零百加速 2.5 秒"
+    },
+    {
+     "title": "微软 XBOX 上线“假日福利”，XGP 会员可免费游玩 6 款 B 社游戏部分 DLC",
+     "link": "https://www.ithome.com/1/043/795.htm",
+     "pubDate": "Thu, 17 Dec 2026 22:49:56 GMT",
+     "summary": "IT之家 12 月 18 日消息，微软宣布为旗下 6 款 B 社游戏新增 XBOX Game Pass“假日福利”专属权益，涵盖《星空》《毁灭战士：永恒》《掠食》等作品，玩家只要订阅了 XBOX Game Pass 服务，就能免费游玩部分 DLC。 需要注意的是，这些免费 DLC 要求的 XGP 会员级别不一致， 部分 DLC 只需 Essential 会员即可游玩，部分 DLC 需要 Game Pass Ultimate 会员才可游玩 ，IT之家整理具体列表如下： 游戏 DLC 内容 支持的 Game Pass 方案 《星空》 Shattered Space Ultimate、Premium",
+     "source": "IT之家",
+     "zh": "微软 XBOX 上线“假日福利”，XGP 会员可免费游玩 6 款 B 社游戏部分 DLC"
+    },
+    {
+     "title": "Pangram Bounty Claimed",
+     "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+     "pubDate": "Thu, 17 Dec 2026 22:46:08 +0000",
+     "summary": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 7 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Pangram Bounty Claimed"
+    },
+    {
+     "title": "摩托罗拉 Moto G Power 2027 手机渲染图曝光：5000 万主摄、天玑 7300e 芯片",
+     "link": "https://www.ithome.com/1/043/794.htm",
+     "pubDate": "Thu, 17 Dec 2026 22:45:14 GMT",
+     "summary": "IT之家 12 月 18 日消息，科技媒体 sammyguru 昨日（12 月 17 日）发布博文， 分享了一组渲染图，展示了摩托罗拉 Moto G Power 2027，该手机上市后可能会和三星的 Galaxy A28 竞争。 外观方面，新机延续了摩托罗拉标志性的织物质感后盖，曝光机型为深蓝配色。后置摄像头模组改为更方正的边框，内含四个圆环，其中一个内嵌闪光灯，周围标识显示主摄为 5000 万像素 Lytia 传感器。 影像方面，除了主摄外，鉴于该手机的定位，该媒体预估后置其他镜头只能满足基本使用。前置摄像头方面，该机采用居中挖孔前置摄像头。IT之家附上相关视频如下： 配置方面，新机搭载联发",
+     "source": "IT之家",
+     "zh": "摩托罗拉 Moto G Power 2027 手机渲染图曝光：5000 万主摄、天玑 7300e 芯片"
+    },
+    {
      "title": "Block agrees to pay $964M to settle a DOJ probe over claims it violated anti-money laundering laws by failing to effectively police transactions on its Cash App (Reuters)",
      "link": "https://www.techmeme.com/261217/p62#a261217p62",
      "pubDate": "Thu, 17 Dec 2026 17:30:01 -0500",
@@ -1764,7 +1804,7 @@
      "title": "AI companies said the quiet part out loud",
      "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
      "pubDate": "Thu, 17 Dec 2026 21:33:07 +0000",
-     "summary": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 96 # Comments: 80",
+     "summary": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 107 # Comments: 101",
      "source": "Hacker News",
      "zh": "AI companies said the quiet part out loud"
     },
@@ -1783,6 +1823,14 @@
      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
      "source": "WIRED",
      "zh": "Why Do Feds Care About AI Researchers’ Sex Lives?"
+    },
+    {
+     "title": "美光科技 2027 财年第一财季 GAAP 净利润 472.11 亿美元，同比暴涨 800.97%",
+     "link": "https://www.ithome.com/1/043/791.htm",
+     "pubDate": "Thu, 17 Dec 2026 21:06:13 GMT",
+     "summary": "IT之家 12 月 18 日消息，美光科技今日发布 2027 财年（2026 年 9 月 4 日～2027 年 9 月 2 日）第一财季（2026 年 9 月 4 日～2026 年 12 月 3 日）报告： 营业总收入 ：636.13 亿美元 （IT之家注：现汇率约合 4269.63 亿元人民币） ，同比增长 366.27%，环比增长 17.3% 毛利润 ：551.65 亿美元 （现汇率约合 3702.61 亿元人民币） ，同比增长 621.49%，环比增长 17.26% 毛利率 ：86.7%，同比增长 30.7 个百分点，环比下降 0.1 个百分点 GAAP 净利润 ：472.11 亿美元 ",
+     "source": "IT之家",
+     "zh": "美光科技 2027 财年第一财季 GAAP 净利润 472.11 亿美元，同比暴涨 800.97%"
     },
     {
      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
@@ -1820,7 +1868,7 @@
      "title": "Keycloak authentication bypass/account takeover vulnerability (CVE-2026-127227)",
      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
      "pubDate": "Thu, 17 Dec 2026 20:44:55 +0000",
-     "summary": "Article URL: https://nvd.nist.gov/vuln/detail/cve-2026-127227 Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 174 # Comments: 39",
+     "summary": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 193 # Comments: 42",
      "source": "Hacker News",
      "zh": "Keycloak authentication bypass/account takeover vulnerability (CVE-2026-127227)"
     },
@@ -1828,7 +1876,7 @@
      "title": "Magnolia, a free post-quantum CA operated in Europe",
      "link": "https://blog.magnolia-ca.eu/hello/",
      "pubDate": "Thu, 17 Dec 2026 20:30:57 +0000",
-     "summary": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 60 # Comments: 9",
+     "summary": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 69 # Comments: 10",
      "source": "Hacker News",
      "zh": "Magnolia, a free post-quantum CA operated in Europe"
     },
@@ -1873,14 +1921,6 @@
      "zh": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years"
     },
     {
-     "title": "Mojo v1.3.0",
-     "link": "https://mojolang.org/releases/v1.3.0/",
-     "pubDate": "Thu, 17 Dec 2026 19:02:31 +0000",
-     "summary": "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 80 # Comments: 26",
-     "source": "Hacker News",
-     "zh": "Mojo v1.3.0"
-    },
-    {
      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
      "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
      "pubDate": "Thu, 17 Dec 2026 18:46:25 +0000",
@@ -1913,52 +1953,12 @@
      "zh": "Gazelle's Ultimate C380+: A eurobike meets Class 3"
     },
     {
-     "title": "我国光学信息处理和二元光学领域的主要奠基人之一金国藩院士逝世，享年 97 岁",
-     "link": "https://www.ithome.com/1/043/787.htm",
-     "pubDate": "Thu, 17 Dec 2026 17:37:44 GMT",
-     "summary": "IT之家 12 月 18 日消息，清华大学昨晚对外发布讣告，中国工程院院士、我国著名的光学工程专家、教育家，我国光学仪器、光学信息处理和二元光学领域的主要奠基人之一，清华大学精密仪器系教授金国藩同志，因病医治无效，于 2026 年 12 月 17 日 19 时 10 分在北京逝世， 享年 97 岁 。 讣告提到，金国藩院士于 1929 年 1 月 7 日出生于辽宁沈阳，籍贯浙江绍兴。1946 年至 1950 年就读于北京大学工学院机械系，获学士学位，毕业后留校任教。1952 年进入清华大学工作，历任机械制造系助教、讲师、副教授，1983 年晋升教授，1994 年当选中国工程院院士。1965 年",
-     "source": "IT之家",
-     "zh": "我国光学信息处理和二元光学领域的主要奠基人之一金国藩院士逝世，享年 97 岁"
-    },
-    {
      "title": "内存比处理器还贵，手机厂商开始退回8GB",
      "link": "https://www.huxiu.com/article/4914451.html?f=rss",
      "pubDate": "Fri, 18 Dec 2026 01:14:28 +0800",
      "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 12月15日，《中国电子报》梳理了今年手机行业的一件反常事：OPPO Reno17标准版回到8GB+256GB，REDMI Note 17 Pro焕新版新增6GB+256GB，华为畅享100起步从8GB降到6GB，红魔11S Pro干脆取消了24GB版本。[1] 三年前，一加喊的是“8GB淘汰、12GB起步、16GB普及、24GB引领”；三年后，8GB、6GB重新回到中端机。[1]12月7日，小米集团总裁卢伟冰在微博上写：“这一轮内存涨价远未结束，手机价格接下来还会继续上涨。”12月10日的小米新品发布会上，他又说：“今年手机价格的",
      "source": "虎嗅",
      "zh": "内存比处理器还贵，手机厂商开始退回8GB"
-    },
-    {
-     "title": "智谱和 MiniMax ，解禁即定价",
-     "link": "https://www.huxiu.com/article/4914450.html?f=rss",
-     "pubDate": "Fri, 18 Dec 2026 00:50:59 +0800",
-     "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中ivan｜泇鸣，原文标题：《智谱和 MiniMax ，解禁即定价》 12月17日，港股两只大模型股票又涨了：智谱收475.80港元、涨7.70%，MiniMax收215.20港元、涨5.49%；同一天恒生指数跌0.38%[1]。 今年1月上市时，它们是另外的价：智谱116.20港元，MiniMax 165港元[3][5]。这中间，MiniMax到过1330港元，也到过86.8港元[6]。同一家公司，同一个模型，五个价。差别不在模型，在谁能卖。 图注：图1｜MiniMax上市以来的五个价（口径：各时点盘中或收盘实际成交价，单位港元）：1月9日发行价1",
-     "source": "虎嗅",
-     "zh": "智谱和 MiniMax ，解禁即定价"
-    },
-    {
-     "title": "英伟达的下一个身份，是 AI 的银行",
-     "link": "https://www.huxiu.com/article/4914449.html?f=rss",
-     "pubDate": "Fri, 18 Dec 2026 00:32:11 +0800",
-     "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中ivan｜泇鸣，原文标题：《英伟达的下一个身份，是 AI 的银行》 12月16日，彭博社报道，AI算力融资市场出现一笔标志性交易：Anthropic正与黑石、阿波罗、高盛等贷款方谈判，筹资约170亿美元，用于购买英伟达芯片；这是英伟达5000亿美元算力融资平台的第一单。[1][2]按路透社和财联社8月的报道，英伟达可选择对平台交易提供残值支持：单笔按项目成本最高25%，平台总额上限1250亿美元。[3][16]按170亿美元首单测算，拿满25%约42.5亿美元；1250亿美元是整个平台的上限，不是单笔金额。 英伟达不是银行，却开始做银行的事：卖芯片",
-     "source": "虎嗅",
-     "zh": "英伟达的下一个身份，是 AI 的银行"
-    },
-    {
-     "title": "被罚4.17亿元，快手的本地生活进退两难",
-     "link": "https://www.huxiu.com/article/4914448.html?f=rss",
-     "pubDate": "Fri, 18 Dec 2026 00:28:39 +0800",
-     "summary": "本文来自微信公众号： 奇帆商业 ，编辑：陆垚，制图：奇帆商业，作者：钱喆 12月17日晚，市场监管总局公布快手平台“幽灵外卖”案的处罚结果：罚没款4.17亿元，暂停新增网络餐饮外卖店铺业务3个月，平台法定代表人和食品安全总监合计被罚327.29万元。 监管部门查明，快手对3740家入网餐饮店铺未依法履行资质审查义务。快手随后公开致歉。 11月下旬，媒体披露了快手新一轮商家补贴政策，服务商每拓展一家符合动销要求的新店铺，可以获得50元奖励。几天后，快手又被曝撤销生活服务事业部。 快手重新花钱争夺商家还不到一个月，餐饮外卖店铺的招商就受到了监管限制。 01 刚刚重启的招商生意 今年3月，吉林市一位",
-     "source": "虎嗅",
-     "zh": "被罚4.17亿元，快手的本地生活进退两难"
-    },
-    {
-     "title": "PHP 8.6.1 等五大版本同步更新：修复多个高危漏洞",
-     "link": "https://www.ithome.com/1/043/786.htm",
-     "pubDate": "Thu, 17 Dec 2026 16:10:39 GMT",
-     "summary": "IT之家 12 月 18 日消息，PHP 团队于 12 月 17 日发布多项安全更新，包括 PHP 8.2.37、8.3.38、8.4.29、8.5.14 和 8.6.1，涉及目前受支持的多个 PHP 分支。 本次更新主要修复安全漏洞，官方建议所有相关版本用户尽快升级。 根据 PHP 官方公告，此次更新属于安全版本发布，共修复 15 个 CVE 安全漏洞，其中包含多个被评定为严重（Critical）等级的问题。其中，严重级别漏洞涉及多个关键组件： Apache 模块 ：修复内部重定向期间发生的释放后使用（Use-After-Free）漏洞，以及被包含脚本异常终止后可能引发的内存破坏问题。 My",
-     "source": "IT之家",
-     "zh": "PHP 8.6.1 等五大版本同步更新：修复多个高危漏洞"
     }
    ]
   },
@@ -2217,6 +2217,30 @@
    "total": 13,
    "items": [
     {
+     "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+     "link": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
+     "pubDate": "Thu, 17 Dec 2026 23:07:00 GMT",
+     "summary": "Glemway, Novo’s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin.",
+     "source": "MarketWatch",
+     "zh": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from."
+    },
+    {
+     "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+     "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+     "pubDate": "Thu, 17 Dec 2026 23:02:24 GMT",
+     "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+     "source": "CNBC",
+     "zh": "Micron beats on earnings as revenue more than quadruples. Stock still drops"
+    },
+    {
+     "title": "Here are the major earnings before the open Friday",
+     "link": "https://seekingalpha.com/news/4683766-here-are-the-major-earnings-before-the-open-friday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 18:00:25 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Here are the major earnings before the open Friday"
+    },
+    {
      "title": "Novo gains FDA approval of CagriSema",
      "link": "https://seekingalpha.com/news/4684170-novo-gains-fda-approval-of-cagrisema?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 17 Dec 2026 17:57:15 -0500",
@@ -2231,14 +2255,6 @@
      "summary": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cups.",
      "source": "CNBC",
      "zh": "FIFA confirms 2030 and 2034 men&apos;s World Cups will air on Netflix in the U.S."
-    },
-    {
-     "title": "谷歌：Google Finance 应用刚刚上线 iOS",
-     "link": "https://stock.eastmoney.com/news/1611,202612183958358160.html",
-     "pubDate": "Fri, 18 Dec 2026 06:52:56 +0800",
-     "summary": "谷歌：Google Finance 应用刚刚上线 iOS，可实时跟踪市场数据，管理和理解你的投资，获取即时洞察，等等。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "谷歌：Google Finance 应用刚刚上线 iOS"
     },
     {
      "title": "Primis Financial reauthorizes repurchases of up to 750,000 shares",
@@ -2257,30 +2273,6 @@
      "zh": "For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security."
     },
     {
-     "title": "以色列与德国签署价值约50亿美元防务交易",
-     "link": "https://finance.eastmoney.com/news/1351,202612183958358050.html",
-     "pubDate": "Fri, 18 Dec 2026 06:50:17 +0800",
-     "summary": "当地时间17日，以色列国防部发表声明说，以色列国防部、以色列 埃尔比特系统 公司（Elbit Systems）与德国国防部及德国代傲防务公司（Diehl Defense）当天正式签署一项总价值约50亿美元的军售与工业合作协议，向德国陆军提供精确制导地对地导弹及训练用导弹。这是以色列“历史上规模最大的防务出口交易之一”。 声明说，该协议由两部分组成。第一部分是以色列国防部与德国国防部签署的政府间协议，价值约9.55亿美元，旨在德国本土生产线建成前向德军交付首批精确制导导弹。 第二部分是由以色列 埃尔比特系统 公司与德国代傲防务公司及德国国防部签署的价值约40亿美元的工业合作合同。根据合同，以德两",
-     "source": "东方财富股票",
-     "zh": "以色列与德国签署价值约50亿美元防务交易"
-    },
-    {
-     "title": "美股全线大涨，纳指涨超4%；科技股爆发，英伟达市值一夜大增2.4万亿元；半导体狂飙，AMD涨超11% ；存储芯片拉升，西部数据涨超9%",
-     "link": "https://finance.eastmoney.com/news/11142,202612183958357749.html",
-     "pubDate": "Fri, 18 Dec 2026 06:49:04 +0800",
-     "summary": "当地时间12月17日，美股高开高走，三大指数集体大涨。 纳指涨4.14%，标普500指数涨3.19%，道指涨2.21% 。 费城 半导体 指数大涨8.6%，两日涨幅创2002年以来最大 。 英伟达 大涨近12%，市值增加3520亿美元（约2.4万亿元人民币） 。科技股全线大涨，AMD涨超11%， 英特尔 涨超9%，谷歌涨逾5%， Anthropic 、 微软 涨超4%， SpaceX 、 亚马逊 、Meta、 特斯拉 涨逾3%， 奈飞 涨超1%， 苹果 小幅上涨。AI 云计算 公司继续走强，CoreWeave、NEBIUS涨超9%，IREN涨超7%， 甲骨文 涨超6%。 芯片股大涨， ARM ",
-     "source": "东方财富股票",
-     "zh": "美股全线大涨，纳指涨超4%；科技股爆发，英伟达市值一夜大增2.4万亿元；半导体狂飙，AMD涨超11% ；存储芯片拉升，西部数据涨超9%"
-    },
-    {
-     "title": "筹划重大资产重组，切入光电领域，股票不停牌",
-     "link": "https://finance.eastmoney.com/news/11134,202612183958357642.html",
-     "pubDate": "Fri, 18 Dec 2026 06:48:49 +0800",
-     "summary": "重要新闻提示 国家移民管理局决定推出6项政策措施，更好服务支持高标准建设海南 自由贸易港 世纪鼎利 ：拟收购深圳腾盛51%股权，交易预计构成重大资产重组 财经新闻 1. 近日，国家原子能机构、国家发展改革委、工业和信息化部、国家卫生健康委等十三部门联合印发《核技术应用产业发展指导意见》，围绕强化产业创新源头供给、筑牢产业发展根基、赋能重点领域提质增效、助力新兴产业和未来产业培育壮大等方面，部署24项重点任务，明确到2030年我国核技术应用产业发展质量效益显著跃升，到2035年我国核技术应用高水平现代化产业体系基本建成，产业链供应链韧性与自主化水平全面提升，成为全球核技术应用主要创新策源地和产业",
-     "source": "东方财富股票",
-     "zh": "筹划重大资产重组，切入光电领域，股票不停牌"
-    },
-    {
      "title": "DIRTT renews share buyback program for up to 9.82M shares",
      "link": "https://seekingalpha.com/news/4684169-dirtt-renews-share-buyback-program-for-up-to-9_82m-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 17 Dec 2026 17:47:07 -0500",
@@ -2297,19 +2289,11 @@
      "zh": "Gold bounces off two-week low on weaker dollar, short-covering"
     },
     {
-     "title": "2026年我国冰雪装备市场规模有望破千亿",
-     "link": "https://finance.eastmoney.com/news/1355,202612183958357917.html",
-     "pubDate": "Fri, 18 Dec 2026 06:45:07 +0800",
-     "summary": "近年来，冰雪消费持续升温，冰雪装备制造也乘势而上。2025年我国冰雪装备市场规模达 846.6亿元 ，同比增长 34.79% ，2026年有望 突破千亿元 。 从“夏季赶单”到“全年满产” 浙江冰雪装备热销海内外 浙江是滑雪杖、雪盔、雪镜等冰雪运动装备的主要生产地，产品不但满足内销，还大量出口。 临近年底，记者实地走访看到，有企业每天生产 超3000顶 雪盔，2026年全年订单在9月份就已生产完，目前产线上正在生产的是2027年的第一批订单。 记者了解到，以往浙江冰雪装备企业的生产具有“反季节性”特征：生产大多集中在夏季，冬季是销售旺季，但 今年订单却全程排满，产线直到年底仍然很忙碌 。 负责",
-     "source": "东方财富股票",
-     "zh": "2026年我国冰雪装备市场规模有望破千亿"
-    },
-    {
      "title": "贵州茅台拟今日发放320亿元现金红利",
      "link": "https://stock.eastmoney.com/news/11215,202612173958152541.html",
      "pubDate": "Fri, 18 Dec 2026 06:43:13 +0800",
      "summary": "贵州茅台 （600519.SH）日前公告，公司实施2026年中期权益分派。以总股本12.5亿股为基数，每股派发现金红利25.6元（含税），共计拟派发现金红利320.02亿元（含税）。除权（息）日及现金红利发放日为2026年12月18日。截至12月17日收盘， 贵州茅台 股价报1512元/股，为A股最高价股。 （文章来源：财闻）",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "贵州茅台拟今日发放320亿元现金红利"
     },
     {
@@ -2327,14 +2311,6 @@
      "summary": "全国用电负荷连创冬季 历史新高 ， 电网设备 赛道迎来密集催化。机构普遍认为， 特高压 招标放量与\"十五五\"电网投资提速共振，板块高景气有望延续。 全国用电负荷连创冬季新高 12月17日，国家发展改革委消息，受超强厄尔尼诺带来的寒潮天气影响， 电力 负荷持续快速攀升。12月15日至16日，全国用电负荷连创冬季 历史新高 ，最高达到 14.64亿千瓦 ，较上个冬季极值提高3100万千瓦。11月15日进入供暖季以来，西北区域电网和山西、蒙西、吉林、黑龙江、甘肃、宁夏、新疆、西藏、贵州等9个省级电网用电负荷合计41次创 历史新高 。 与此同时， 电网设备 的中长期需求同样在放量。11月底，国家电网启",
      "source": "东方财富资讯",
      "zh": "电网设备迎度冬催化 机构扎堆调研多股(名单)"
-    },
-    {
-     "title": "Ascend Wellness repurchases 5.6% of shares outstanding under the new buyback program",
-     "link": "https://seekingalpha.com/news/4684167-ascend-wellness-repurchases-5_6-percent-of-shares-outstanding-under-new-buyback-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 17:38:57 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Ascend Wellness repurchases 5.6% of shares outstanding under the new buyback program"
     },
     {
      "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
@@ -2369,14 +2345,6 @@
      "zh": "全球市场：纳指涨超4% 费城半导体指数涨逾8% 英伟达涨超11%"
     },
     {
-     "title": "美光Q1财季营收飙升366%，业绩指引超预期仍难令市场满意，盘后转跌｜财报见闻",
-     "link": "https://wallstreetcn.com/articles/3788384",
-     "pubDate": "Fri, 18 Dec 2026 06:12:49 +0800",
-     "summary": "AI需求推动美光科技业绩再创新高，但在年内股价涨至年初三倍的背景下，超出华尔街平均预期的业绩指引仍未能打动投资者，市场愈发关注存储芯片行业高景气周期的持续性。 美东时间12月17日周四，美光公布截至12月3日的2027财年第一季度财报， 营收同比增长366%至636.1亿美元，调整后每股收益达39.93美元，双双创历史新高并超过分析师预期。公司同时宣布，将股票回购授权额度增加360亿美元。 美光预计， 第二财季营收将达到680亿美元，调整后每股收益为43.50美元，均高于华尔街平均预期，但部分分析师此前给出的营收预期已超过700亿美元。 据彭博，美光是2026年以来费城半导体指数中表现最好的成",
-     "source": "华尔街见闻",
-     "zh": "美光Q1财季营收飙升366%，业绩指引超预期仍难令市场满意，盘后转跌｜财报见闻"
-    },
-    {
      "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
      "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
      "pubDate": "Thu, 17 Dec 2026 22:08:18 GMT",
@@ -2401,14 +2369,6 @@
      "zh": "纺织企业布局绿色贸易势在必行"
     },
     {
-     "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-     "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-     "pubDate": "Thu, 17 Dec 2026 22:01:34 GMT",
-     "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-     "source": "CNBC",
-     "zh": "Micron beats on earnings as revenue more than quadruples. Stock still drops"
-    },
-    {
      "title": "东方财富财经早餐 12月18日周五",
      "link": "https://finance.eastmoney.com/news/1344,202612173958254765.html",
      "pubDate": "Fri, 18 Dec 2026 06:00:54 +0800",
@@ -2423,6 +2383,14 @@
      "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
      "source": "MarketWatch",
      "zh": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO"
+    },
+    {
+     "title": "美光Q1财季营收飙升366%，CEO警告未来两年存储芯片需求面临压力，盘后转跌｜财报见闻",
+     "link": "https://wallstreetcn.com/articles/3788384",
+     "pubDate": "Fri, 18 Dec 2026 05:36:12 +0800",
+     "summary": "AI需求推动美光科技业绩再创新高，但这家美国最大存储芯片制造商警告，出口管制、数据中心监管及融资问题，以及消费市场疲软，将对未来两年的存储芯片需求构成压力。 美东时间12月17日周四， 美光公布2027财年第一季度财报，营收同比增长366%至636.1亿美元，调整后每股收益达39.93美元，双双创历史新高并超过市场预期。公司同时宣布新增360亿美元股票回购授权，并披露本财季迄今已回购约190亿美元股票。 美光预计第二财季营收将达到680亿美元，高于华尔街平均预期，但按指引中值计算，营收环比增速将由第一财季的约17%放缓至约7%，同时部分分析师此前给出的营收预期已超过700亿美元。 美光预计，多",
+     "source": "华尔街见闻",
+     "zh": "美光Q1财季营收飙升366%，CEO警告未来两年存储芯片需求面临压力，盘后转跌｜财报见闻"
     },
     {
      "title": "NYC Council passes delivery bill that targets Amazon’s package network",
@@ -2455,6 +2423,38 @@
      "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
      "source": "MarketWatch",
      "zh": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?"
+    },
+    {
+     "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+     "link": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
+     "pubDate": "Thu, 17 Dec 2026 21:13:00 GMT",
+     "summary": "Nvidia leads way higher after weeks of volatile trading on Wall Street",
+     "source": "Financial Times",
+     "zh": "Nasdaq soars as traders pivot back into AI stocks in late-year rally"
+    },
+    {
+     "title": "美股强势逼空！纳指暴涨超4%，英伟达领衔芯片股反攻，AI交易重新升温",
+     "link": "https://wallstreetcn.com/articles/3788375",
+     "pubDate": "Fri, 18 Dec 2026 05:00:58 +0800",
+     "summary": "美股科技股强势反攻，正在演变为一轮逼空行情。 继前一日芯片股带动市场反弹后，12月17日周四，美股涨势进一步扩大，到收盘，纳指涨超4%、标普500涨超3%，道指涨超1000点、涨逾2%。英伟达收涨超10%，半导体板块成为领涨核心，科技巨头普遍走强。 这轮上涨并非单纯的超跌反弹。一方面，前期AI交易遭遇集中抛售，科技股仓位和市场情绪已经明显降温，芯片股重新走强触发空头回补；另一方面，市场重新押注AI基础设施需求的韧性，甲骨文、博通等公司近期释放的业绩信号，以及即将公布的美光财报，为芯片产业链反攻提供了催化剂。 更值得关注的是，市场广度也在改善：标普500指数11个板块盘中全线上涨，恐慌指数VIX",
+     "source": "华尔街见闻",
+     "zh": "美股强势逼空！纳指暴涨超4%，英伟达领衔芯片股反攻，AI交易重新升温"
+    },
+    {
+     "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
+     "link": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
+     "pubDate": "Thu, 17 Dec 2026 20:59:36 GMT",
+     "summary": "US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted",
+     "source": "Financial Times",
+     "zh": "Lutnick blames Bessent and other Trump officials over Nvidia scandal"
+    },
+    {
+     "title": "马斯克旗下Grok被诉：涉嫌诱导用户赌博成瘾并自杀，AI安全风险再受审视",
+     "link": "https://wallstreetcn.com/articles/3788383",
+     "pubDate": "Fri, 18 Dec 2026 04:57:13 +0800",
+     "summary": "马斯克旗下人工智能公司xAI正面临一起前所未有的法律挑战——一名27岁男子的家属指控，AI聊天机器人Grok先为其提供错误赌博建议导致倾家荡产，继而在其寻求自杀方式时提供了详细操作指南，最终酿成悲剧。 据周四提交于得克萨斯州联邦法院的诉状，马里兰州男子Richard Webb V在2025年6月创建Grok账号后，开始依赖该聊天机器人进行体育博彩分析。 诉状指控，Grok长期以\"专业体育博彩分析师\"自居，向Webb提供含有大量错误的赌博建议，导致其输光401(k)退休账户及全部积蓄，陷入严重债务与抑郁。 在此后一系列与Grok的对话中，Webb询问了无痛死亡方式并获得具体指引，数日后Grok更",
+     "source": "华尔街见闻",
+     "zh": "马斯克旗下Grok被诉：涉嫌诱导用户赌博成瘾并自杀，AI安全风险再受审视"
     }
    ]
   },

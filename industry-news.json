@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/19 03:30:07",
+ "generated_at": "2026/12/19 03:42:12",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Mathematical proof discovery with Gemini",
+     "link": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+     "pubDate": "Fri, 18 Dec 2026 19:40:25 +0000",
+     "summary": "Algorithms & Theory",
+     "source": "Google Research",
+     "zh": "Gemini 的数学证明发现"
+    },
     {
      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
      "link": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
@@ -23,14 +31,6 @@
      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
      "source": "TechCrunch AI",
      "zh": "OpenAI 向 ChatGPT 添加实时视频聊天"
-    },
-    {
-     "title": "The Data Scientist Who Never Built a Model",
-     "link": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
-     "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
-     "summary": "SQL, statistics, and clear metrics answer many business questions without machine learning.",
-     "source": "KDnuggets",
-     "zh": "从未构建过模型的数据科学家"
     },
     {
      "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
@@ -63,14 +63,6 @@
      "summary": "大Bench理论是对的",
      "source": "量子位",
      "zh": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创"
-    },
-    {
-     "title": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
-     "link": "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict",
-     "pubDate": "Fri, 18 Dec 2026 13:00:00 +0000",
-     "summary": "The AI coding tool space has never been more crowded, and for data scientists, picking the wrong one costs real time. Here’s a direct comparison of the three leading contenders in 2026.",
-     "source": "KDnuggets",
-     "zh": "数据科学领域的 Cursor、GitHub Copilot 与 Windsurf：这是我的结论"
     },
     {
      "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
@@ -247,6 +239,14 @@
      "summary": "",
      "source": "新智元",
      "zh": "英伟达的卡，卡不住中国智驾了？华为云悄悄憋出一个大招！"
+    },
+    {
+     "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+     "link": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+     "pubDate": "Fri, 18 Dec 2026 02:26:21 +0000",
+     "summary": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it. The post CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises ap",
+     "source": "MarkTechPost",
+     "zh": "CopilotKit 发布 OpenBot：企业的免费 G​​rok Bot 替代品"
     }
    ]
   },
@@ -454,7 +454,7 @@
      "pubDate": "Thu, 17 Dec 2026 16:00:11 +0000",
      "summary": "In SemiWiki’s panel on whether AI is ready to transform pre-silicon modeling, engineers and toolmakers described how they are using it to build and test virtual representations of chips before fabrication. Teams at AMD and Samsung are using AI to produce models earlier, explore more design options, ",
      "source": "SemiWiki",
-     "zh": "在第一颗芯片问世之前，人工智能对芯片设计意味着什么"
+     "zh": "在第一块芯片问世之前，人工智能对芯片设计意味着什么"
     },
     {
      "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
@@ -526,7 +526,7 @@
      "pubDate": "Fri, 18 Dec 2026 17:56:37 +0000",
      "summary": "Bison is making its MAE stepper motors available through its global sales and engineering network, giving equipment manufacturers access to a range of configurable motors for industrial automation, robotics and other precision motion-control applications. The announcement follows Bison’s integration",
      "source": "Robotics & Automation",
-     "zh": "Bison 扩大 MAE 步进电机的全球使用范围，用于精密运动控制"
+     "zh": "Bison 扩大 MAE 步进电机的全球访问范围，用于精密运动控制"
     },
     {
      "title": "SS Innovations plans $108 million surgical robotics manufacturing facility in India",
@@ -758,7 +758,7 @@
      "pubDate": "Thu, 17 Dec 2026 21:03:48 +0000",
      "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
      "source": "TechCrunch Transport",
-     "zh": "大众分拆公司 Scout Motors 将为美国市场生产越野奥迪"
+     "zh": "大众汽车分拆公司 Scout Motors 将为美国市场生产越野奥迪"
     },
     {
      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
@@ -868,7 +868,7 @@
      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
      "link": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
      "pubDate": "Fri, 18 Dec 2026 11:12:41 -0500",
-     "summary": "The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
+     "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
      "source": "Utility Dive",
      "zh": "纽约州和其他州就 $1.22B 海上风电回购案起诉特朗普政府"
     },
@@ -897,10 +897,10 @@
      "zh": "德国联邦参议院批准 2027 年可再生能源法和电网一揽子计划"
     },
     {
-     "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
+     "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
      "link": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
      "pubDate": "Fri, 18 Dec 2026 10:13:01 -0500",
-     "summary": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Backed by Google, it&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
+     "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
      "source": "Utility Dive",
      "zh": "具有碳捕获功能的大型天然气工厂开始建设，这可能是美国首个"
     },
@@ -1110,7 +1110,7 @@
      "pubDate": "Fri, 18 Dec 2026 15:45:08 +0000",
      "summary": "A relatively small China-Sweden biotech pulled off an impressive feat in the span of six days this month: signing two sprawling pharma alliances that could pay out as much as $8.7 billion in biobucks across ...",
      "source": "Endpoints News",
-     "zh": "中国-瑞典 siRNA 生物技术公司在六天内获得 $8.7B 生物币的背后"
+     "zh": "中国-瑞典 siRNA 生物技术在六天内获得 $8.7B 生物币的背后"
     },
     {
      "title": "CDC director announces some laid-off employees are returning to agency",
@@ -1249,6 +1249,14 @@
    "total": 6,
    "items": [
     {
+     "title": "NASA Takes Quantum Communications to Skies",
+     "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+     "pubDate": "Fri, 18 Dec 2026 19:22:10 +0000",
+     "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an init",
+     "source": "NASA",
+     "zh": "NASA 将量子通信带上天空"
+    },
+    {
      "title": "The Star of Bethlehem may not have been a star at all  — or any other cosmic object",
      "link": "https://www.space.com/astronomy/stars/the-star-of-bethlehem-may-not-have-been-a-star-at-all-or-any-other-cosmic-object",
      "pubDate": "Fri, 18 Dec 2026 19:00:00 +0000",
@@ -1302,7 +1310,7 @@
      "pubDate": "Fri, 18 Dec 2026 16:11:42 +0000",
      "summary": "In June, Payload Managing Editor Jacqueline Feldscher shadowed NASA Administrator Jared Isaacman for a day to learn more about his mission selling Artemis and the next era of human space exploration to the American people. The post LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ appeared fi",
      "source": "Payload",
-     "zh": "《生活》摘录：艾萨克曼“不是来这里烧毁一切的”"
+     "zh": "《生活》摘录：艾萨克曼“不是来烧毁一切的”"
     },
     {
      "title": "EIC: Earth Science Technology Office",
@@ -1327,14 +1335,6 @@
      "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liqu",
      "source": "NASA",
      "zh": "用于天体生物学的金星大气和云粒子样本返回"
-    },
-    {
-     "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-     "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
-     "pubDate": "Fri, 18 Dec 2026 15:26:35 +0000",
-     "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement",
-     "source": "NASA",
-     "zh": "丝带：用于太阳极地观测的结构自由帆"
     },
     {
      "title": "Our favorite last-minute Christmas gifts for space fans 2026",
@@ -1382,7 +1382,7 @@
      "pubDate": "Fri, 18 Dec 2026 01:29:56 +0000",
      "summary": "NASA outlined more details on Artemis, the Moon Base, and Mars missions— highlighting gaps in the tech and data needed to reach those goals. The post NASA Shares Details of its Moon Base Buildout Plan appeared first on Payload .",
      "source": "Payload",
-     "zh": "美国宇航局分享其月球基地建设计划的详细信息"
+     "zh": "美国宇航局分享其月球基地建设计划的细节"
     },
     {
      "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
@@ -1398,7 +1398,7 @@
      "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
      "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch… The post Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "阿丽亚娜 6 号取消了与 MetOp-SGB1 气象卫星一起发射的计划"
+     "zh": "阿丽亚娜 6 取消了与 MetOp-SGB1 气象卫星一起发射的计划"
     },
     {
      "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
@@ -1614,7 +1614,7 @@
      "pubDate": "Fri, 18 Dec 2026 06:24:48 -0500",
      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
      "source": "BleepingComputer",
-     "zh": "新梭子鱼 ESG 漏洞被利用于零日攻击"
+     "zh": "新梭子鱼 ESG 漏洞在零日攻击中被利用"
     },
     {
      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
@@ -1705,12 +1705,36 @@
    "total": 18,
    "items": [
     {
+     "title": "Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea&apos;s TraderTraitor (Ben Weiss/Bloomberg)",
+     "link": "https://www.techmeme.com/261218/p29#a261218p29",
+     "pubDate": "Fri, 18 Dec 2026 14:40:01 -0500",
+     "summary": "Ben Weiss / Bloomberg : Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea's TraderTraitor &nbsp; &mdash;&nbsp; In mid-October, just weeks before hackers stole $6.3 billion from the crypto exchange Binance, a",
+     "source": "Techmeme",
+     "zh": "币安表示，CITA Lab 是一家初创公司，在 6.3B 美元的黑客攻击中针对一名员工进行了虚假工作面试； FBI 称 CITA 是朝鲜 TraderTraitor 的幌子（Ben Weiss/Bloomberg）"
+    },
+    {
+     "title": "Sources: Current Research Labs, whose founders helped pioneer tech that could make chatbots cheaper to build, is in talks to raise $200M+ at a $2.5B valuation (Iain Martin/Forbes)",
+     "link": "https://www.techmeme.com/261218/p28#a261218p28",
+     "pubDate": "Fri, 18 Dec 2026 14:36:05 -0500",
+     "summary": "Iain Martin / Forbes : Sources: Current Research Labs, whose founders helped pioneer tech that could make chatbots cheaper to build, is in talks to raise $200M+ at a $2.5B valuation &nbsp; &mdash;&nbsp; A team of top AI researchers from Harvard, Stanford and Carnegie Mellon are in talks to raise a n",
+     "source": "Techmeme",
+     "zh": "资料来源：Current Research Labs 的创始人帮助开创了可以降低聊天机器人构建成本的技术，该实验室正在谈判以 2.5B 美元的估值筹集 2 亿美元以上资金（Iain Martin/福布斯）"
+    },
+    {
      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
      "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
      "pubDate": "Fri, 18 Dec 2026 19:29:10 +0000",
      "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
      "source": "TechCrunch",
      "zh": "TechCrunch 的 2027 年活动日历包括奥斯汀、迈阿密、纽约以及更多颠覆之路上的活动"
+    },
+    {
+     "title": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
+     "link": "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/",
+     "pubDate": "Fri, 18 Dec 2026 19:22:34 +0000",
+     "summary": "Article URL: https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/ Comments URL: https://news.ycombinator.com/item?id=50956133 Points: 14 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "税务机关遭网络攻击 60 万比利时人个人数据被盗"
     },
     {
      "title": "Robinhood now lets its ~30M US customers trade stocks and more via ChatGPT, Muse, and Grok Bot plugins; Grok Bot users can opt out of human approval of trades (Financial Times)",
@@ -1726,13 +1750,13 @@
      "pubDate": "Fri, 18 Dec 2026 13:51:15 -0500",
      "summary": "Paul Sawers / The New Stack : OpenAI details its Intelligent UI, which combines Markdown, JSX, and JavaScript with a server-side compiler and has served all ChatGPT responses since October &nbsp; &mdash;&nbsp; &ldquo;Seeing is believing,&rdquo; &ldquo;a picture is worth a thousand words,&rdquo; &ldq",
      "source": "Techmeme",
-     "zh": "OpenAI 详细介绍了其智能 UI，它将 Markdown、JSX 和 JavaScript 与服务器端编译器相结合，并自 10 月以来为所有 ChatGPT 响应提供服务（Paul Sawers/The New Stack）"
+     "zh": "OpenAI 详细介绍了其智能 UI，它将 Markdown、JSX 和 JavaScript 与服务器端编译器相结合，并自 10 月份以来为所有 ChatGPT 响应提供服务（Paul Sawers/The New Stack）"
     },
     {
      "title": "M 7.1 – East of Hokkaido, Japan",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
      "pubDate": "Fri, 18 Dec 2026 18:48:12 +0000",
-     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 49 # Comments: 5",
+     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 65 # Comments: 10",
      "source": "Hacker News",
      "zh": "M 7.1 – 日本北海道东部"
     },
@@ -1743,6 +1767,14 @@
      "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
      "source": "Ars Technica",
      "zh": "由于法官拒绝阻止数据要求，数十名 ICE 批评者可能会被揭露"
+    },
+    {
+     "title": "DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate",
+     "link": "https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/",
+     "pubDate": "Fri, 18 Dec 2026 18:23:29 +0000",
+     "summary": "Article URL: https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/ Comments URL: https://news.ycombinator.com/item?id=50955266 Points: 22 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "用于寻找非公民选民的国土安全部软件误报率为 22%"
     },
     {
      "title": "The US Commerce Department adds 47 entities in China and other countries, including Megaspeed Indonesia, to its trade blacklist over chip diversion concerns (Reuters)",
@@ -1756,7 +1788,7 @@
      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
      "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
      "pubDate": "Fri, 18 Dec 2026 18:20:59 +0000",
-     "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 55 # Comments: 8",
+     "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 78 # Comments: 12",
      "source": "Hacker News",
      "zh": "英国税务机构遭到黑客攻击却从未告诉 850 万人他们的数据被盗"
     },
@@ -1764,7 +1796,7 @@
      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
      "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
      "pubDate": "Fri, 18 Dec 2026 18:16:57 +0000",
-     "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 27 # Comments: 9",
+     "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 35 # Comments: 10",
      "source": "Hacker News",
      "zh": "消费者测试令人不安后，美国主要零售商下架人工智能聊天机器人玩具"
     },
@@ -1772,17 +1804,9 @@
      "title": "Anna's Archive Torrent Swarm Triage",
      "link": "https://project-elyx.github.io/ATor/",
      "pubDate": "Fri, 18 Dec 2026 18:06:01 +0000",
-     "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 285 # Comments: 114",
+     "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 336 # Comments: 126",
      "source": "Hacker News",
      "zh": "安娜的档案洪流群分类"
-    },
-    {
-     "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-     "link": "https://github.com/emberian/swarmholler",
-     "pubDate": "Fri, 18 Dec 2026 18:04:36 +0000",
-     "summary": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and ",
-     "source": "Hacker News",
-     "zh": "Swarmholler：离线搜索安娜的档案以及其他书籍和纸质目录"
     },
     {
      "title": "2026.51: Widgets and Workbenches",
@@ -1817,28 +1841,12 @@
      "zh": "提醒：在我们的年度慈善活动抽奖活动中捐款赢取奖品"
     },
     {
-     "title": "Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement (New York Times)",
-     "link": "https://www.techmeme.com/261218/p23#a261218p23",
-     "pubDate": "Fri, 18 Dec 2026 12:36:03 -0500",
-     "summary": "New York Times : Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement &nbsp; &mdash;&nbsp; In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, w",
-     "source": "Techmeme",
-     "zh": "致参议员布克的信：英伟达董事会表示，在黄仁勋辞职的第二天，它首次与特朗普官员进行了交谈，并恢复了他的职位，因为没有明显的替代者（纽约时报）"
-    },
-    {
      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
      "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
      "pubDate": "Fri, 18 Dec 2026 17:23:52 +0000",
      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
      "source": "Ars Technica",
      "zh": "更卑鄙、更隐秘的支付卡窃取攻击的新时代即将来临"
-    },
-    {
-     "title": "An attack with explosive drones in Colombia on Tuesday left more than 50 injured",
-     "link": "https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/",
-     "pubDate": "Fri, 18 Dec 2026 17:14:45 +0000",
-     "summary": "Article URL: https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/ Comments URL: https://news.ycombinator.com/item?id=50954298 Points: 70 # Comments: 87",
-     "source": "Hacker News",
-     "zh": "哥伦比亚周二发生爆炸性无人机袭击，造成 50 多人受伤"
     },
     {
      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
@@ -1863,14 +1871,6 @@
      "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
      "source": "Ars Technica",
      "zh": "用于为植入物供电的可食用“电池面条”"
-    },
-    {
-     "title": "OpenAI says GPT-Live-1.2 powers live video and screen sharing in ChatGPT Plus, Pro, Business, and Enterprise, as well as voice in Codex and calls with Dots (Ivan Mehta/TechCrunch)",
-     "link": "https://www.techmeme.com/261218/p22#a261218p22",
-     "pubDate": "Fri, 18 Dec 2026 11:55:01 -0500",
-     "summary": "Ivan Mehta / TechCrunch : OpenAI says GPT-Live-1.2 powers live video and screen sharing in ChatGPT Plus, Pro, Business, and Enterprise, as well as voice in Codex and calls with Dots &nbsp; &mdash;&nbsp; OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can under",
-     "source": "Techmeme",
-     "zh": "OpenAI 表示，GPT-Live-1.2 支持 ChatGPT Plus、Pro、Business 和 Enterprise 中的实时视频和屏幕共享，以及 Codex 中的语音和 Dots 通话（Ivan Mehta/TechCrunch）"
     },
     {
      "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
@@ -1953,6 +1953,22 @@
    "total": 7,
    "items": [
     {
+     "title": "Polaroid to start building the Polaroid Go in its own Polish factory in January 2027",
+     "link": "https://www.dpreview.com/news/polaroid-opens-its-first-camera-factory-and-its-in-poland/",
+     "pubDate": "Fri, 18 Dec 2026 19:41:40 +0000",
+     "summary": "The Bydgoszcz plant will be small, but Polaroid says it will test new ways of building cameras and share what it learns with its contract factories.",
+     "source": "DPReview",
+     "zh": "宝丽来将于 2027 年 1 月开始在自己的波兰工厂生产宝丽来 Go"
+    },
+    {
+     "title": "Google introduces Gemini Helium, the faster and more efficient model replacing Hydrogen",
+     "link": "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/",
+     "pubDate": "Fri, 18 Dec 2026 19:38:56 +0000",
+     "summary": "Gemini Helium offers lower costs and better performance compared to Hydrogen.",
+     "source": "Android Authority",
+     "zh": "谷歌推出 Gemini Helium，这是替代氢的更快、更高效的模型"
+    },
+    {
      "title": "Raycast’s new Mac app works with the Claude or ChatGPT subscription you already have",
      "link": "https://9to5mac.com/2026/12/18/raycast-agents-mac-claude-code-codex/",
      "pubDate": "Fri, 18 Dec 2026 19:24:24 +0000",
@@ -2014,7 +2030,7 @@
      "pubDate": "Fri, 18 Dec 2026 18:14:42 +0000",
      "summary": "Are we finally getting a trailer?",
      "source": "Engadget",
-     "zh": "任天堂直面会将于 12 月 22 日举行，内容涉及《塞尔达传说》电影"
+     "zh": "任天堂直面会将于 12 月 22 日举办，内容涉及《塞尔达传说》电影"
     },
     {
      "title": "CarPlay upgrades keep coming with these 10 AI chatbot apps",
@@ -2129,14 +2145,6 @@
      "zh": "Tribit StormBox Micro 3 跌破 50 美元，与最低价持平"
     },
     {
-     "title": "Baseus BC2s LDAC clip-on earbuds hit a record low at 45% off",
-     "link": "https://www.androidauthority.com/baseus-bc2s-clip-on-earbuds-deal-3748397/",
-     "pubDate": "Fri, 18 Dec 2026 16:26:20 +0000",
-     "summary": "Amazon has cut $27 off the Baseus BC2s clip-on earbuds, taking them below their earlier $37.99 low.",
-     "source": "Android Authority",
-     "zh": "倍思 BC2s LDAC 夹式耳机创历史新低 45% 折扣"
-    },
-    {
      "title": "Saint Laurent and Polaroid quietly released a $1000 Polaroid SX-70",
      "link": "https://www.dpreview.com/news/saint-laurent-wraps-a-polaroid-sx-70-in-suede-for-a-luxury-collaboration/",
      "pubDate": "Fri, 18 Dec 2026 16:03:54 +0000",
@@ -2158,7 +2166,7 @@
      "pubDate": "Fri, 18 Dec 2026 16:00:00 +0000",
      "summary": "After launching Hydrogen a little over a month ago, Google today announced Gemini Helium as its faster and more efficient replacement. This model is meant for “high-volume workloads, parallel subagents, and complex everyday tasks.” more…",
      "source": "9to5Google",
-     "zh": "谷歌宣布推出“双子座氦气”来取代仅一个月前推出的氢气"
+     "zh": "谷歌宣布推出“Gemini Helium”以取代仅一个月前推出的氢"
     },
     {
      "title": "itel is bringing a familiar phone case feature to its upcoming Atom series",
@@ -2183,14 +2191,6 @@
      "summary": "The latest addition to Xiaomi’s tablet lineup is now official as the Redmi Pad 3 went official in China. This is positioned as a budget offering and is the direct successor to last year’s Redmi Pad 2 with most of the core specs remaining unchanged. Redmi Pad 3 The one area where the new model does h",
      "source": "GSMArena",
      "zh": "Redmi Pad 3 上市，外观熟悉，电池更大"
-    },
-    {
-     "title": "Camp Snap 110D review: A retro-styled point-and-shoot that’s all about the experience",
-     "link": "https://www.dpreview.com/reviews/camp-snap-110d-review-a-retro-styled-point-and-shoot-thats-all-about-the-experience/",
-     "pubDate": "Fri, 18 Dec 2026 14:23:26 +0000",
-     "summary": "This $75 screen-free digital camera isn't about image quality, but it brought some fun back to my photography.",
-     "source": "DPReview",
-     "zh": "Camp Snap 110D 评测：复古风格的傻瓜相机，注重体验"
     }
    ]
   },
@@ -2201,44 +2201,84 @@
    "total": 13,
    "items": [
     {
-     "title": "Schwab Short-Term U.S. Treasury ETF declares monthly distribution of $0.0785",
-     "link": "https://seekingalpha.com/news/4684666-schwab-short-term-us-treasury-etf-declares-monthly-distribution-of-00785?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 14:26:02 -0500",
+     "title": "Fidelity International Multifactor ETF declares $0.222 dividend",
+     "link": "https://seekingalpha.com/news/4684682-fidelity-international-multifactor-etf-declares-0222-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 14:39:53 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "嘉信短期美国国债 ETF 宣布月度派息为 0.0785 美元"
+     "zh": "富达国际多因素 ETF 宣布派息 0.222 美元"
     },
     {
-     "title": "Fidelity Fundamental Emerging Markets ETF declares $0.087 dividend",
-     "link": "https://seekingalpha.com/news/4684665-fidelity-fundamental-emerging-markets-etf-declares-0087-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 14:26:00 -0500",
+     "title": "Fidelity Electric Vehicles and Future Transportation ETF declares $0.03 dividend",
+     "link": "https://seekingalpha.com/news/4684681-fidelity-electric-vehicles-and-future-transportation-etf-declares-003-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 14:39:18 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "富达基本新兴市场 ETF 宣布股息 0.087 美元"
+     "zh": "富达电动汽车和未来交通 ETF 宣布派息 0.03 美元"
     },
     {
-     "title": "Schwab U.S. Aggregate Bond ETF declares monthly distribution of $0.0794",
-     "link": "https://seekingalpha.com/news/4684663-schwab-us-aggregate-bond-etf-declares-monthly-distribution-of-00794?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 14:25:22 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "施瓦布美国综合债券 ETF 宣布每月分配 0.0794 美元"
+     "title": "美股三大指数均涨超1% Anthropic股价续创新高",
+     "link": "https://finance.eastmoney.com/news/1345,202612183959392114.html",
+     "pubDate": "Sat, 19 Dec 2026 03:38:45 +0800",
+     "summary": "美东时间周五，美股三大指数上涨，截至发稿，道指涨1.36%，纳指涨1.52%， 标普500指数涨1.34% 。 大型科技股方面， Anthropic 涨超6%、股价续创新高， 特斯拉 涨逾3%， 苹果 、 微软 、 亚马逊 股价也走高。 网络安全 板块普涨，CrowdStrike、Zscaler涨超6%， 派拓网络 、Cloudflare跟涨。 存储板块逆势下跌， 闪迪 、 美光科技 盘中最大跌幅均超过10%， SK海力士 、 西部数据 、 希捷科技 跟跌。 全球要闻 美联储突传大消息！特朗普：非常失望！ 特朗普再次对美联储加息表达不满。12月18日，据CME“美联储观察”工具数据，美联储20",
+     "source": "东方财富资讯",
+     "zh": "美股三大指数均涨超1% Anthropic股价续创新高"
     },
     {
-     "title": "Schwab U.S. TIPS ETF declares monthly distribution of $0.2123",
-     "link": "https://seekingalpha.com/news/4684662-schwab-us-tips-etf-declares-monthly-distribution-of-02123?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 14:24:40 -0500",
+     "title": "Fidelity Stocks for Inflation ETF declares $0.632 dividend",
+     "link": "https://seekingalpha.com/news/4684680-fidelity-stocks-for-inflation-etf-declares-0632-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 14:38:30 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "施瓦布美国 TIPS ETF 宣布每月分配 0.2123 美元"
+     "zh": "富达通胀股票 ETF 宣布股息 0.632 美元"
     },
     {
-     "title": "Schwab 5-10 Year Corporate Bond ETF declares monthly distribution of $0.0936",
-     "link": "https://seekingalpha.com/news/4684661-schwab-5-10-year-corporate-bond-etf-declares-monthly-distribution-of-00936?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 14:23:49 -0500",
+     "title": "Fidelity Cloud Computing ETF declares $0.002 dividend",
+     "link": "https://seekingalpha.com/news/4684679-fidelity-cloud-computing-etf-declares-0002-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 14:37:52 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "嘉信理财 5-10 年期公司债券 ETF 宣布每月分配 0.0936 美元"
+     "zh": "富达云计算 ETF 宣布派息 0.002 美元"
+    },
+    {
+     "title": "Fidelity Dynamic Buffered Equity ETF declares $0.064 dividend",
+     "link": "https://seekingalpha.com/news/4684678-fidelity-dynamic-buffered-equity-etf-declares-0064-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 14:37:21 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "富达动态缓冲股票 ETF 宣布股息 0.064 美元"
+    },
+    {
+     "title": "Skydance is expected to start layoffs in February",
+     "link": "https://seekingalpha.com/news/4684674-skydance-is-expected-to-start-layoffs-in-february?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 14:33:35 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Skydance预计2月开始裁员"
+    },
+    {
+     "title": "US stocks extend gains after one-day surge",
+     "link": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+     "pubDate": "Fri, 18 Dec 2026 19:30:23 GMT",
+     "summary": "Wall Street reverses early losses to add to Thursday’s big rally",
+     "source": "Financial Times",
+     "zh": "美股单日大涨后延续涨势"
+    },
+    {
+     "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+     "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+     "pubDate": "Fri, 18 Dec 2026 19:25:48 GMT",
+     "summary": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
+     "source": "CNBC",
+     "zh": "亚马逊与竞争对手 Zipline 签署协议以提高无人机送货量"
+    },
+    {
+     "title": "32亿元驰援育碧 腾讯意欲何为？",
+     "link": "https://finance.eastmoney.com/news/11362,202612193959475110.html",
+     "pubDate": "Sat, 19 Dec 2026 03:25:03 +0800",
+     "summary": "中经记者许心怡吴可仲上海报道 近日，腾讯与法国 电子 游戏开发商育碧签署具有约束力的协议，计划向后者投资 4.48亿欧元（约合人民币32亿元） 。育碧董事会已于12月8日批准这项交易。 通过这笔投资，腾讯加深与育碧核心IP的绑定。根据协议，4.48亿欧元中的大部分将投向持有育碧核心IP的子公司Vantage Studios。 Vantage Studios由育碧与腾讯于2025年合资设立，旗下拥有 《刺客信条》《孤岛惊魂》《彩虹六号》 三大知名游戏IP。腾讯此次将投资重点放在该公司，也使得这三大IP的长线运营与商业化成为双方深化合作的重要方向。 腾讯再度向育碧“输血” 腾讯的这笔资金分三部分投",
+     "source": "东方财富股票",
+     "zh": "32亿元驰援育碧 腾讯意欲何为？"
     },
     {
      "title": "AI威胁传统加密体系，微软高管称“关乎存亡”！年内两度提前“后量子加密”部署",
@@ -2249,20 +2289,28 @@
      "zh": "AI威胁传统加密体系，微软高管称“关乎存亡”！年内两度提前“后量子加密”部署"
     },
     {
-     "title": "Xanadu Quantum Technologies gains 12% as five-day rally continues",
-     "link": "https://seekingalpha.com/news/4684654-xanadu-quantum-technologies-gains-12-percent-as-five-day-rally-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 14:23:20 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Xanadu Quantum Technologies 连续五天上涨，上涨 12%"
+     "title": "设立基金+收购沈阳晶润 珂玛科技盈利难题待解",
+     "link": "https://finance.eastmoney.com/news/11215,202612193959475083.html",
+     "pubDate": "Sat, 19 Dec 2026 03:16:10 +0800",
+     "summary": "中经记者顾梦轩李正豪广州北京报道 半导体 设备先进陶瓷零部件供应商 珂玛科技 （301611.SZ)近期动作频频。近日， 珂玛科技 发布了《关于公司与专业机构共同设立投资基金的公告》（以下简称《设立基金公告》），公司于2026年12月11日召开第三届董事会第十九次会议，审议通过了《关于公司与专业机构共同设立投资基金的议案》，公司拟以自有资金 1.5亿元 作为有限合伙人参与设立华珂睿芯创业投资基金。 在公司发布《设立基金公告》的前一天， 珂玛科技 已披露《关于筹划发行股份、可转换公司债券及支付现金购买资产并募集配套资金事项的停牌公告》（以下简称《停牌公告》）。《停牌公告》表示，公司正在筹划发行股",
+     "source": "东方财富股票",
+     "zh": "设立基金+收购沈阳晶润 珂玛科技盈利难题待解"
     },
     {
-     "title": "又一亿吨级油田，诞生！",
+     "title": "又一亿吨级油田 诞生！",
      "link": "https://finance.eastmoney.com/news/1354,202612193959474716.html",
      "pubDate": "Sat, 19 Dec 2026 03:15:32 +0800",
      "summary": "12月18日，记者从 中国石化 获悉，四川盆地首个页岩层系油田——复兴油田新增探明石油地质储量 26929.15万吨 ，这是四川盆地探明的 首个亿吨级页岩油田 ，为我国西南页岩油气增储上产、保障国家能源安全开辟新的战略阵地。 复兴油田位于重庆市境内，地处四川盆地东南缘。此次探明石油地质储量 26929.15万吨 、探明烃类 天然气 地质储量 1317.4亿立方米 、氦气0.3亿立方米。至此，复兴油田已累计探明石油地质储量 28939.21万吨 、探明 天然气 地质储量 1441.22亿立方米 。 四川盆地长期呈现“ 富气少油 ”特征，石油资源相对匮乏，勘探开发一直以 天然气 为主。2021年，",
      "source": "东方财富股票",
-     "zh": "又一亿吨级油田，诞生！"
+     "zh": "又一亿吨级油田 诞生！"
+    },
+    {
+     "title": "华为昇腾概念股被引爆 中期或延续结构性上涨",
+     "link": "https://finance.eastmoney.com/news/11134,202612193959474812.html",
+     "pubDate": "Sat, 19 Dec 2026 03:13:04 +0800",
+     "summary": "中经记者顾梦轩李正豪广州北京报道 临近年末， 华为昇腾 再次成为市场关注的焦点。12月12日早间，华为官方“心声社区”刊登出公司高管最新讲话。华为轮值董事长徐直军在2026全球核心供应伙伴大会上表示， 2026年昇腾发货量突破百万 ，发货量大幅增长，超出年初预期， 未来5年昇腾有望取得10倍增长 。 稍早之前，12月1日，DeepSeek开源了DeepInfer昇腾生产级推理代码，且已承接V4.1 Flash线上流量。11月下旬，国内智算基础设施建设和国产算力采购预期升温，11月30日，华为云灵衢昇腾950智算集群服务正式面向海外市场商用，该服务已于9月30日率先在国内市场商用。 上述利好消息",
+     "source": "东方财富股票",
+     "zh": "华为昇腾概念股被引爆 中期或延续结构性上涨"
     },
     {
      "title": "充电宝乘机新规征求意见 新旧国标切换考验企业库存管理",
@@ -2276,33 +2324,9 @@
      "title": "沙特主导多国联军称吉赞省一配电站遭胡塞武装袭击",
      "link": "https://finance.eastmoney.com/news/1356,202612193959474192.html",
      "pubDate": "Sat, 19 Dec 2026 03:08:21 +0800",
-     "summary": "沙特阿拉伯主导的多国联军当地时间12月18日晚发表声明称，位于沙特西南部吉赞省马达亚地区的一座配电站遭也门胡塞武装袭击。当天稍早，也门胡塞武装发布声明称打击沙特境内多个能源、 电力 设施及军事目标，打击范围涉及沙特首都利雅得的炼油厂、蒸馏塔和第九电站，吉赞一座电站，以及沙特东部地区的哈维亚 天然气 处理厂。 （文章来源：财联社）",
+     "summary": "当地时间12月18日晚，沙特阿拉伯主导的多国联军发表声明称，位于沙特西南部吉赞省马达亚地区的一座配电站遭也门胡塞武装袭击。 当天稍早，也门胡塞武装发布声明称打击沙特境内多个能源、 电力 设施及军事目标，打击范围涉及沙特首都利雅得的炼油厂、蒸馏塔和第九电站，吉赞一座电站，以及沙特东部地区的哈维亚 天然气 处理厂。 （文章来源：央视新闻客户端）",
      "source": "东方财富股票",
      "zh": "沙特主导多国联军称吉赞省一配电站遭胡塞武装袭击"
-    },
-    {
-     "title": "前三季度只赚167万元 研奥股份掏1.28亿元收购资产",
-     "link": "https://finance.eastmoney.com/news/11215,202612193959473976.html",
-     "pubDate": "Sat, 19 Dec 2026 03:07:05 +0800",
-     "summary": "中经记者王登海卢志坤北京报道 在归母净利润连续四年下降、2026年前三季度 归母净利润同比再降93.51% 的背景下，研奥电气股份有限公司（以下简称“ 研奥股份 ”，300923.SZ）用一笔接近其今年三季度末货币资金余额的交易，押注一次高溢价的产业延伸。 日前， 研奥股份 披露，拟以自有资金 1.28亿元 收购上海聚珀科技有限公司（以下简称“上海聚珀”）42.8033%股权，100%股权整体对价2.98亿元。交易完成后， 研奥股份 对上海聚珀的持股比例由8.1967%升至51%，标的纳入合并报表范围。 《中国经营报》记者注意到，本次交易以收益法评估结果定价。以2026年9月30日为评估基准日",
-     "source": "东方财富股票",
-     "zh": "前三季度只赚167万元 研奥股份掏1.28亿元收购资产"
-    },
-    {
-     "title": "港股募资数月后拟再上A股 珞石机器人押注具身智能",
-     "link": "https://finance.eastmoney.com/news/11215,202612193959473642.html",
-     "pubDate": "Sat, 19 Dec 2026 03:04:12 +0800",
-     "summary": "中国证监会官网近日披露， 珞石机器人 （3752.HK）在山东证监局 完成上市辅导备案登记 ，辅导机构为 国信证券 ， 拟首次公开发行股票并上市 。此前的11月20日， 珞石机器人 已公告启动发行人民币普通股并于深圳证券交易所上市的计划。此时距其H股在港交所挂牌，尚不足5个月。 《中国经营报》记者梳理公司资料发现，这家被外界冠以“全系列智能 机器人 第一股”光环的公司，上市前 连续三年亏损、净资产为负 ，2025年年末账上现金约1480万港元；港股IPO净筹约8.11亿元，公司先抛出最高2亿元的H股 回购计划 ，随后便启动A股融资。 H股挂牌不足5个月，再启A股征程 辅导备案报告显示， 珞石机",
-     "source": "东方财富股票",
-     "zh": "港股募资数月后拟再上A股 珞石机器人押注具身智能"
-    },
-    {
-     "title": "前三季度营收占比仅1.06% 光洋股份如何打造机器人“第二增长曲线”？",
-     "link": "https://finance.eastmoney.com/news/11215,202612193959473711.html",
-     "pubDate": "Sat, 19 Dec 2026 03:01:07 +0800",
-     "summary": "受具身智能行情火热带动，涉足相关业务的多家上市公司股价近期波动明显。 日前，“轴承龙头” 光洋股份 （002708.SZ）在公告中提示股价异动风险，并称 机器人 零部件相关业务营收占比仅 1.06% 。 对于股价近期波动情况， 光洋股份 证券部相关负责人向《中国经营报》记者强调，对此并不清楚。“这是二级市场的波动。”该负责人同时表示，“ 机器人 肯定是公司这几年及未来几年布局的重要业务之一。” “未来， 机器人 产业能够形成多大的市场规模，与一家企业最终能够获得多少市场份额，是两个不同的概念。”努曼陀罗商业战略咨询创始人霍虹屹向记者表示，“如果企业的技术储备、客户订单、量产能力和盈利水平无法支",
-     "source": "东方财富股票",
-     "zh": "前三季度营收占比仅1.06% 光洋股份如何打造机器人“第二增长曲线”？"
     },
     {
      "title": "AI泡沫重蹈覆辙？伯恩斯坦复盘两百年历史，提出基建泡沫史的五大问题",
@@ -2353,14 +2377,6 @@
      "zh": "这个应用程序让陌生人对你的冲动购买拥有否决权。已有超过 100 万用户注册。"
     },
     {
-     "title": "美股三大指数均涨超1% Anthropic股价续创新高",
-     "link": "https://finance.eastmoney.com/news/1345,202612183959392114.html",
-     "pubDate": "Sat, 19 Dec 2026 02:24:46 +0800",
-     "summary": "美东时间周五，美股三大指数上涨，截至发稿，道指涨1.28%，纳指涨1.46%， 标普500指数涨1.34% 。 大型科技股方面， Anthropic 涨超5%、股价续创新高， 特斯拉 涨逾3%， 苹果 、 微软 、 亚马逊 股价也走高。 网络安全 板块普涨，CrowdStrike、Zscaler涨超6%， 派拓网络 、Cloudflare跟涨。 存储板块逆势下跌， 闪迪 、 美光科技 盘中最大跌幅均超过10%， SK海力士 、 西部数据 、 希捷科技 跟跌。 全球要闻 美联储突传大消息！特朗普：非常失望！ 特朗普再次对美联储加息表达不满。12月18日，据CME“美联储观察”工具数据，美联储20",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数均涨超1% Anthropic股价续创新高"
-    },
-    {
      "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
      "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
      "pubDate": "Fri, 18 Dec 2026 18:24:00 GMT",
@@ -2401,14 +2417,6 @@
      "zh": "我 45 岁退休，拥有 500 万美元，没有任何债务。为什么我只能证明花钱购买商务舱旅行是合理的？"
     },
     {
-     "title": "US stocks extend gains after one-day surge",
-     "link": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
-     "pubDate": "Fri, 18 Dec 2026 17:57:15 GMT",
-     "summary": "Wall Street reverses early losses to add to Thursday’s big rally",
-     "source": "Financial Times",
-     "zh": "美股单日大涨后延续涨势"
-    },
-    {
      "title": "亚洲科技股“大撤退”：今年最拥挤的交易正在慢慢松开",
      "link": "https://wallstreetcn.com/articles/3788466",
      "pubDate": "Sat, 19 Dec 2026 01:54:47 +0800",
@@ -2431,14 +2439,6 @@
      "summary": "12月18日，《证券日报》记者从中国国家铁路集团有限公司（以下简称“国铁集团”）获悉，今年以来，铁路建设科学有序推进，1月份至11月份全国铁路完成固定资产投资7550亿元，同比增长0.2%，保持高位运行，有效发挥了铁路投资拉动作用，为扩内需、稳增长注入了新动能。 国铁集团相关部门负责人介绍，今年以来，国铁集团聚焦服务支撑国家重大战略和区域经济社会发展，扎实推进铁路强网强链行动，充分发挥铁路投资产业链长、...",
      "source": "经济观察网",
      "zh": "前11个月全国铁路完成固定资产投资7550亿元"
-    },
-    {
-     "title": "长护险补助资金迎管理新规",
-     "link": "http://www.eeo.com.cn/2026/1219/1131731.shtml",
-     "pubDate": "Sat, 19 Dec 2026 01:52:22 +0800",
-     "summary": "近日，财政部、国家医保局发布《中央财政城乡居民基本医疗保险和护理保险补助资金管理办法》（以下简称《办法》），对长期护理保险（以下简称“长护险”）补助资金进行了详细规定。《办法》明确，长护险补助资金拨入长护险基金，用于支持完成省级长护险实施方案备案的地方，对居民参加长护险给予补助。 具体来看，根据《办法》，长护险补助资金采取“当年预拨+次年据实结算”的办法，从2026年开始下达。根据各省长护险居...",
-     "source": "经济观察网",
-     "zh": "长护险补助资金迎管理新规"
     }
    ]
   },
@@ -2470,7 +2470,7 @@
      "pubDate": "Fri, 18 Dec 2026 18:22:53 +0000",
      "summary": "The Live Science app is free to download, so give it a try now!",
      "source": "Live Science",
-     "zh": "使用我们的新应用程序随时随地获取您最喜爱的实时科学故事"
+     "zh": "使用我们的新应用程序随时随地获取您最喜欢的实时科学故事"
     },
     {
      "title": "White-tailed deer could help Rudolph pull Santa’s sleigh",

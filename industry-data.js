@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/19 04:57:30",
+ "generated_at": "2026/12/19 05:12:17",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,22 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Spain Creates One Semiconductor Company Every Month",
+     "link": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/",
+     "pubDate": "Fri, 18 Dec 2026 21:00:00 +0000",
+     "summary": "More than 1,000 attendees joined CHIPNATION 2026 highlighting four years of rapid growth and scaling challenges across the semiconductor ecosystem in Spain. The post Spain Creates One Semiconductor Company Every Month appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Spain Creates One Semiconductor Company Every Month"
+    },
+    {
+     "title": "Mitsubishi Chemical and Japan Steel Works develop 6-inch GaN substrates for power semiconductors",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/mitsubishichemical-japansteel-181226.shtml",
+     "pubDate": "Fri, 18 Dec 2026 17:54:49 GMT",
+     "summary": "Tokyo-based Mitsubishi Chemical Corp (MCC) and The Japan Steel Works Ltd (JSW) have developed low-dislocation-density 6-inch gallium nitride (GaN) single-crystal substrates for power semiconductors using low-pressure acidic ammonothermal technology...",
+     "source": "Semiconductor Today",
+     "zh": "Mitsubishi Chemical and Japan Steel Works develop 6-inch GaN substrates for power semiconductors"
+    },
+    {
      "title": "DIGITIMES Insight: Smart cockpits evolve into personal AI agents as ecosystem integration becomes key",
      "link": "https://www.digitimes.com/news/a20261216PD219/smart-cockpit-ai-agent-automotive-2030.html",
      "pubDate": "Fri, 18 Dec 2026 17:28:00 GMT",
@@ -312,6 +328,22 @@ window.INDUSTRY_DATA = {
      "summary": "TSMC’s late-news paper at IEDM 2026 detailed A14, its 1.4 nm-class CMOS platform for high-performance computing, AI accelerators, and mobile systems-on-chip. In paper 3.2, Shien-Yang Wu and Chih-Hao Chang described how second-generation nanosheet transistors, the NanoFlex Pro standard-cell architect",
      "source": "SemiWiki",
      "zh": "TSMC’s A14 at IEDM 2026: Smaller SRAM and Finer-Pitch 3D Integration"
+    },
+    {
+     "title": "IVWorks’ selective regrowth technology enables GaN RF transistor with minimum NF below 0.2dB in Ka-band",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/ivworks-181226.shtml",
+     "pubDate": "Fri, 18 Dec 2026 10:35:46 GMT",
+     "summary": "IVWorks Co Ltd of Daejeon, South Korea – which manufactures 100–200mm gallium nitride (GaN) epitaxial wafers for RF & power electronics applications – says that its reGaN selective regrowth technology has been applied to a GaN radio-frequency transistor that achieved a minimum noise figure (NFmin) o",
+     "source": "Semiconductor Today",
+     "zh": "IVWorks’ selective regrowth technology enables GaN RF transistor with minimum NF below 0.2dB in Ka-band"
+    },
+    {
+     "title": "EML and CW-DFB laser diode chips become strategic assets in AI era",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/trendforce-181226.shtml",
+     "pubDate": "Fri, 18 Dec 2026 09:38:22 GMT",
+     "summary": "TrendForce’s report ‘2027 Infrared Sensing and Optical Communication Market Trends’ finds that the intensifying race for AI computing power has prompted global technology giants such as NVIDIA, Google and Meta to secure upstream laser chip production capacity. This, in turn, has driven suppliers of ",
+     "source": "Semiconductor Today",
+     "zh": "EML and CW-DFB laser diode chips become strategic assets in AI era"
     },
     {
      "title": "IBM, IonQ Make the Case for Enterprise Quantum Computing",
@@ -410,6 +442,14 @@ window.INDUSTRY_DATA = {
      "zh": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI"
     },
     {
+     "title": "Micron and Wolfspeed announce $600m strategic collaboration",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/wolfspeed-micron-171226.shtml",
+     "pubDate": "Thu, 17 Dec 2026 18:22:30 GMT",
+     "summary": "Wolfspeed Inc of Durham, NC, USA — which makes silicon carbide (SiC) materials and power semiconductor devices — and Micron Technology Inc of Boise, ID, USA have announced a $600m strategic collaboration – including a $200m equity investment – to advance next-generation semiconductor technologies, a",
+     "source": "Semiconductor Today",
+     "zh": "Micron and Wolfspeed announce $600m strategic collaboration"
+    },
+    {
      "title": "Scaling Optical Interconnects: The Production Test Challenge",
      "link": "https://semiwiki.com/semiconductor-manufacturers/teradyne/375899-optical-testing-becomes-critical-to-scaling-ai-infrastructure/",
      "pubDate": "Thu, 17 Dec 2026 18:00:49 +0000",
@@ -450,52 +490,12 @@ window.INDUSTRY_DATA = {
      "zh": "De-Risk Electronics Design with Material Characterization"
     },
     {
-     "title": "Trust Makes AI Acceleration Possible in Semiconductor Engineering",
-     "link": "https://www.eetimes.com/trust-makes-ai-acceleration-possible-in-semiconductor-engineering/",
-     "pubDate": "Thu, 17 Dec 2026 14:15:00 +0000",
-     "summary": "Read how Calibre uses AI to accelerate semiconductor verification and manufacturing while maintaining the accuracy and reliability engineers trust. The post Trust Makes AI Acceleration Possible in Semiconductor Engineering appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Trust Makes AI Acceleration Possible in Semiconductor Engineering"
-    },
-    {
      "title": "Could Hardwired Hardware Pause Frontier AI Development?",
      "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
      "pubDate": "Thu, 17 Dec 2026 14:00:01 +0000",
      "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry lead",
      "source": "IEEE Spectrum 半导体",
      "zh": "Could Hardwired Hardware Pause Frontier AI Development?"
-    },
-    {
-     "title": "High-NA EUV: Up In Stitches",
-     "link": "https://semiengineering.com/high-na-euv-up-in-stitches/",
-     "pubDate": "Thu, 17 Dec 2026 08:07:26 +0000",
-     "summary": "New mask sizes, design rules, and ILT aim to address high-NA EUV's half-field stitching challenge. The post High-NA EUV: Up In Stitches appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "High-NA EUV: Up In Stitches"
-    },
-    {
-     "title": "The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y",
-     "link": "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy/",
-     "pubDate": "Thu, 17 Dec 2026 08:06:08 +0000",
-     "summary": "Using a unique 2D ID to connect a finished device's test results to its complete manufacturing history. The post The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y"
-    },
-    {
-     "title": "Breaking The Memory Wall: How HBM Powers AI Data Centers",
-     "link": "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers/",
-     "pubDate": "Thu, 17 Dec 2026 08:03:18 +0000",
-     "summary": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck. The post Breaking The Memory Wall: How HBM Powers AI Data Centers appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Breaking The Memory Wall: How HBM Powers AI Data Centers"
-    },
-    {
-     "title": "Does Photonics Have a Moore’s Law?",
-     "link": "https://semiengineering.com/does-photonics-have-a-moores-law/",
-     "pubDate": "Thu, 17 Dec 2026 08:02:12 +0000",
-     "summary": "Electronics has scaled feature sizes. What can photonics scale? The post Does Photonics Have a Moore’s Law? appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Does Photonics Have a Moore’s Law?"
     }
    ]
   },
@@ -925,7 +925,7 @@ window.INDUSTRY_DATA = {
      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
      "link": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
      "pubDate": "Fri, 18 Dec 2026 11:12:41 -0500",
-     "summary": "The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
+     "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
      "source": "Utility Dive",
      "zh": "New York, other states sue Trump administration over $1.22B offshore wind buyback"
     },
@@ -946,12 +946,12 @@ window.INDUSTRY_DATA = {
      "zh": "German Bundesrat approves 2027 renewables law and grid package"
     },
     {
-     "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
+     "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
      "link": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
      "pubDate": "Fri, 18 Dec 2026 10:13:01 -0500",
-     "summary": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Backed by Google, it&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
+     "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
      "source": "Utility Dive",
-     "zh": "Construction begins on large gas plant with carbon capture, possibly a US first"
+     "zh": "Construction begins on large gas plant with carbon capture, possibly a first in the US"
     },
     {
      "title": "Manufacturing round-up: Midsummer equipment order, SolarMax manufacturing plant and Mission Solar, Tongwei new modules",
@@ -1298,28 +1298,28 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
+     "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
+     "pubDate": "Fri, 18 Dec 2026 21:02:34 +0000",
+     "summary": "On Dec. 18, 1999, NASA launched its flagship Terra satellite into Earth's orbit to collect data about Earth's changing climate. Here's why it mattered.",
+     "source": "Space.com",
+     "zh": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space"
+    },
+    {
+     "title": "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)",
+     "link": "https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video",
+     "pubDate": "Fri, 18 Dec 2026 21:00:00 +0000",
+     "summary": "SkyFall aims to take the Ingenuity helicopter's design to soar further on Mars, with three helicopters soaring in Red Planet skies.",
+     "source": "Space.com",
+     "zh": "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)"
+    },
+    {
      "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
      "pubDate": "Fri, 18 Dec 2026 20:51:42 +0000",
      "summary": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
      "source": "Space.com",
      "zh": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)"
-    },
-    {
-     "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-     "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-     "pubDate": "Fri, 18 Dec 2026 20:21:49 +0000",
-     "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies ",
-     "source": "NASA",
-     "zh": "NASA-Supported Mission to Test Cryogenic Propellant Technologies"
-    },
-    {
-     "title": "NASA Takes Quantum Communications to Skies",
-     "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-     "pubDate": "Fri, 18 Dec 2026 19:22:10 +0000",
-     "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an init",
-     "source": "NASA",
-     "zh": "NASA Takes Quantum Communications to Skies"
     },
     {
      "title": "The Star of Bethlehem may not have been a star at all  — or any other cosmic object",
@@ -1346,60 +1346,12 @@ window.INDUSTRY_DATA = {
      "zh": "A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan"
     },
     {
-     "title": "Space Station Festivities",
-     "link": "https://www.nasa.gov/image-article/space-station-festivities/",
-     "pubDate": "Fri, 18 Dec 2026 17:10:13 +0000",
-     "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
-     "source": "NASA",
-     "zh": "Space Station Festivities"
-    },
-    {
-     "title": "Want to see more of the night sky? Try this counterintuitive stargazing trick",
-     "link": "https://www.space.com/stargazing/want-to-see-more-of-the-night-sky-try-this-counterintuitive-stargazing-trick",
-     "pubDate": "Fri, 18 Dec 2026 17:00:00 +0000",
-     "summary": "Sometimes the best way to see something in the night sky is to look away. Discover how averted vision can reveal celestial wonders hiding in plain sight.",
-     "source": "Space.com",
-     "zh": "Want to see more of the night sky? Try this counterintuitive stargazing trick"
-    },
-    {
-     "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-     "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-     "pubDate": "Fri, 18 Dec 2026 16:56:28 +0000",
-     "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrat",
-     "source": "NASA",
-     "zh": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element"
-    },
-    {
      "title": "LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’",
      "link": "https://payloadspace.com/life-excerpt-isaacman-is-not-here-to-burn-it-all-down/",
      "pubDate": "Fri, 18 Dec 2026 16:11:42 +0000",
      "summary": "In June, Payload Managing Editor Jacqueline Feldscher shadowed NASA Administrator Jared Isaacman for a day to learn more about his mission selling Artemis and the next era of human space exploration to the American people. The post LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ appeared fi",
      "source": "Payload",
      "zh": "LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’"
-    },
-    {
-     "title": "EIC: Earth Science Technology Office",
-     "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
-     "pubDate": "Fri, 18 Dec 2026 16:00:00 +0000",
-     "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other ins",
-     "source": "NASA",
-     "zh": "EIC: Earth Science Technology Office"
-    },
-    {
-     "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-     "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-     "pubDate": "Fri, 18 Dec 2026 15:42:24 +0000",
-     "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moon",
-     "source": "NASA",
-     "zh": "NASA Announces New Awards for 11 Innovative Aerospace Concepts"
-    },
-    {
-     "title": "Our favorite last-minute Christmas gifts for space fans 2026",
-     "link": "https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026",
-     "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
-     "summary": "With so many new telescopes, star projectors, Lego sets, streaming deals and other space merch released this year, here's our favorite picks from 2026 that you can still get as gifts in time for Christmas",
-     "source": "Space.com",
-     "zh": "Our favorite last-minute Christmas gifts for space fans 2026"
     },
     {
      "title": "Democrats Question SpaceX Favoritism in Rural Broadband Program",
@@ -1536,6 +1488,46 @@ window.INDUSTRY_DATA = {
      "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
+    },
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "pubDate": "Mon, 14 Dec 2026 22:58:33 +0000",
+     "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week"
+    },
+    {
+     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
+     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
+    },
+    {
+     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
+     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
+     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
+    },
+    {
+     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+     "link": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+     "pubDate": "Sun, 13 Dec 2026 13:23:52 +0000",
+     "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC"
+    },
+    {
+     "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+     "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
+     "pubDate": "Sun, 13 Dec 2026 12:59:40 +0000",
+     "summary": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
+     "source": "Spaceflight Now",
+     "zh": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy"
     }
    ]
   },
@@ -1754,6 +1746,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+     "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+     "pubDate": "Fri, 18 Dec 2026 21:06:44 +0000",
+     "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+     "source": "Ars Technica",
+     "zh": "Here's the roadmap for Starship's first flight from Florida's Space Coast"
+    },
+    {
+     "title": "A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 \"Flawed\", and a new audit found issues in all five benchmarks it examined (Hamel&apos;s Blog)",
+     "link": "https://www.techmeme.com/261218/p34#a261218p34",
+     "pubDate": "Fri, 18 Dec 2026 16:00:53 -0500",
+     "summary": "Hamel's Blog : A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 &ldquo;Flawed&rdquo;, and a new audit found issues in all five benchmarks it examined &nbsp; &mdash;&nbsp; Don't use somebody else's score to choose a model.&nbsp; &mdash;&nbsp; AUTHORS&nbsp; &mdash;&nbs",
+     "source": "Techmeme",
+     "zh": "A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 \"Flawed\", and a new audit found issues in all five benchmarks it examined (Hamel&apos;s Blog)"
+    },
+    {
      "title": "State Department takes systems offline amid cybersecurity investigation",
      "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
      "pubDate": "Fri, 18 Dec 2026 20:48:59 +0000",
@@ -1773,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
      "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
      "pubDate": "Fri, 18 Dec 2026 20:30:37 +0000",
-     "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 15 # Comments: 2",
+     "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 53 # Comments: 28",
      "source": "Hacker News",
      "zh": "I resigned from Google today. I ran the AI interpretability team for 3 years"
     },
@@ -1797,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
      "link": "https://github.com/V3sr/chonk.cpp",
      "pubDate": "Fri, 18 Dec 2026 19:57:18 +0000",
-     "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 16 # Comments: 2",
+     "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 30 # Comments: 7",
      "source": "Hacker News",
      "zh": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)"
     },
@@ -1826,14 +1834,6 @@ window.INDUSTRY_DATA = {
      "zh": "Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea&apos;s TraderTraitor (Ben Weiss/Bloomberg)"
     },
     {
-     "title": "Sources: Current Research Labs, whose founders helped pioneer tech that could make chatbots cheaper to build, is in talks to raise $200M+ at a $2.5B valuation (Iain Martin/Forbes)",
-     "link": "https://www.techmeme.com/261218/p28#a261218p28",
-     "pubDate": "Fri, 18 Dec 2026 14:36:05 -0500",
-     "summary": "Iain Martin / Forbes : Sources: Current Research Labs, whose founders helped pioneer tech that could make chatbots cheaper to build, is in talks to raise $200M+ at a $2.5B valuation &nbsp; &mdash;&nbsp; A team of top AI researchers from Harvard, Stanford and Carnegie Mellon are in talks to raise a n",
-     "source": "Techmeme",
-     "zh": "Sources: Current Research Labs, whose founders helped pioneer tech that could make chatbots cheaper to build, is in talks to raise $200M+ at a $2.5B valuation (Iain Martin/Forbes)"
-    },
-    {
      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
      "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
      "pubDate": "Fri, 18 Dec 2026 19:29:10 +0000",
@@ -1845,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "M 7.1 – East of Hokkaido, Japan",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
      "pubDate": "Fri, 18 Dec 2026 18:48:12 +0000",
-     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 106 # Comments: 20",
+     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 111 # Comments: 20",
      "source": "Hacker News",
      "zh": "M 7.1 – East of Hokkaido, Japan"
     },
@@ -1861,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
      "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
      "pubDate": "Fri, 18 Dec 2026 18:20:59 +0000",
-     "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 158 # Comments: 34",
+     "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 180 # Comments: 37",
      "source": "Hacker News",
      "zh": "British tax agency was hacked and never told 8.5M people their data was stolen"
     },
@@ -1869,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
      "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
      "pubDate": "Fri, 18 Dec 2026 18:16:57 +0000",
-     "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 65 # Comments: 35",
+     "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 71 # Comments: 38",
      "source": "Hacker News",
      "zh": "Major US retailers pull AI chatbot toys after troubling consumer tests"
     },
@@ -1877,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Anna's Archive Torrent Swarm Triage",
      "link": "https://project-elyx.github.io/ATor/",
      "pubDate": "Fri, 18 Dec 2026 18:06:01 +0000",
-     "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 494 # Comments: 176",
+     "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 533 # Comments: 182",
      "source": "Hacker News",
      "zh": "Anna's Archive Torrent Swarm Triage"
     },
@@ -1904,14 +1904,6 @@ window.INDUSTRY_DATA = {
      "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
      "source": "Ars Technica",
      "zh": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes"
-    },
-    {
-     "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-     "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-     "pubDate": "Fri, 18 Dec 2026 17:23:52 +0000",
-     "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-     "source": "Ars Technica",
-     "zh": "A new era of meaner, stealthier payment card skimming attacks is dawning"
     },
     {
      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
@@ -2001,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Why you shouldn't trust every CAPTCHA you see",
+     "link": "https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha/",
+     "pubDate": "Fri, 18 Dec 2026 21:00:00 +0000",
+     "summary": "It can be easy to fall into some CAPTCHA scams. Here's how to spot them.",
+     "source": "Engadget",
+     "zh": "Why you shouldn't trust every CAPTCHA you see"
+    },
     {
      "title": "JBL Live Pro 2 noise canceling earbuds are $90 off in Blue",
      "link": "https://www.androidauthority.com/jbl-live-pro-2-deal-3748479/",
@@ -2186,14 +2186,6 @@ window.INDUSTRY_DATA = {
      "zh": "There's a Nintendo Direct about the Zelda movie scheduled for December 22"
     },
     {
-     "title": "5 cool 3D-printed gift ideas for DIYers",
-     "link": "https://www.engadget.com/2350719/cool-3d-printed-gift-ideas-diyers/",
-     "pubDate": "Fri, 18 Dec 2026 18:06:40 +0000",
-     "summary": "Your 3D printer opens up a whole world of possibilities for unique and custom holiday gifts for friends and loved ones. Here are some ideas.",
-     "source": "Engadget",
-     "zh": "5 cool 3D-printed gift ideas for DIYers"
-    },
-    {
      "title": "The Sideload 054: The open-source future of reading",
      "link": "https://9to5google.com/2026/12/18/the-sideload-054-the-open-source-future-of-reading/",
      "pubDate": "Fri, 18 Dec 2026 17:32:32 +0000",
@@ -2250,6 +2242,70 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Kandal M Venture receives Nasdaq noncompliance notice",
+     "link": "https://seekingalpha.com/news/4684765-kandal-m-venture-receives-nasdaq-noncompliance-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 16:04:04 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Kandal M Venture receives Nasdaq noncompliance notice"
+    },
+    {
+     "title": "美国国务卿鲁比奥：对古巴金融服务、制造业和能源行业的5名个人和11个实体实施制裁",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959484229.html",
+     "pubDate": "Sat, 19 Dec 2026 05:00:59 +0800",
+     "summary": "美国国务卿鲁比奥：对古巴金融服务、制造业和能源行业的5名个人和11个实体实施制裁。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国国务卿鲁比奥：对古巴金融服务、制造业和能源行业的5名个人和11个实体实施制裁"
+    },
+    {
+     "title": "芯片两日暴涨15%BTIG警告：别急着抄底，酷似互联网泡沫熊市反弹",
+     "link": "https://wallstreetcn.com/articles/3788472",
+     "pubDate": "Sat, 19 Dec 2026 05:00:45 +0800",
+     "summary": "费城半导体指数周三周四两个交易日内累计飙升15%，创下2002年以来最大两日涨幅。然而，BTIG首席技术策略师Jonathan Krinsky警告称， 这种剧烈的脉冲式上涨更符合熊市反弹的特征。 周四，费城半导体指数单日暴涨8.65%，带动标普500指数上涨3.19%，收于7196.60点，创下2026年第二大单日涨幅；纳斯达克综合指数大涨4.14%。英伟达成为主要推手，单日股价跃升近12%，市值一夜激增3520亿美元。 尽管如此，Jonathan Krinsky在题为“别称之为回归”的最新报告中指出， 历史上半导体指数此前仅出现过13次两日涨幅达到或超过15%的情况，且全部发生在2000年至",
+     "source": "华尔街见闻",
+     "zh": "芯片两日暴涨15%BTIG警告：别急着抄底，酷似互联网泡沫熊市反弹"
+    },
+    {
+     "title": "美股三大指数集体收涨 Anthropic总市值突破2万亿美元",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959484035.html",
+     "pubDate": "Sat, 19 Dec 2026 05:00:44 +0800",
+     "summary": "美股三大指数集体收涨，纳指涨1.92%，标普500指数涨1.46%，道指涨1.23%。 Anthropic 大涨超12%，续创新高，总市值突破2万亿美元。",
+     "source": "东方财富股票",
+     "zh": "美股三大指数集体收涨 Anthropic总市值突破2万亿美元"
+    },
+    {
+     "title": "穆迪评级在哥伦比亚主权评级行动后对八家哥伦比亚金融机构采取评级行动",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959484343.html",
+     "pubDate": "Sat, 19 Dec 2026 04:54:21 +0800",
+     "summary": "穆迪 评级在哥伦比亚主权评级行动后对八家哥伦比亚金融机构采取评级行动。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "穆迪评级在哥伦比亚主权评级行动后对八家哥伦比亚金融机构采取评级行动"
+    },
+    {
+     "title": "伊朗称又一艘油轮在霍尔木兹海峡以东海域触雷",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959482985.html",
+     "pubDate": "Sat, 19 Dec 2026 04:51:55 +0800",
+     "summary": "当地时间18日晚，伊朗海军表示，不久前，又一艘油轮在霍尔木兹海峡以东的限制区域内航行时触雷，随后被迫停航。这是当晚在霍尔木兹海峡以东海域，第二艘因触雷起火的油轮。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "伊朗称又一艘油轮在霍尔木兹海峡以东海域触雷"
+    },
+    {
+     "title": "纽约千人送别梁杰财，儿子捧灵位送葬，纽约市长马姆达尼拄拐出席，州长霍楚尔亦到场致哀",
+     "link": "https://finance.eastmoney.com/news/11790,202612193959482394.html",
+     "pubDate": "Sat, 19 Dec 2026 04:51:20 +0800",
+     "summary": "42岁的中国籍厨师梁杰财在纽约遇袭身亡 两周后，家属于12月18日在 布鲁克 林举行告别式，开放大众吊唁，并出殡至斯塔滕岛里士满路的海滨墓园下葬。 梁杰财 11 岁的儿子、表弟吴继明、姐姐、前妻等亲友到场送别， 纽约市长马姆达尼（Zohran Mamdani）和纽约州长霍楚尔（Kathy Hochul）也到场致哀 。他儿子经过中美双方紧急协调后办理签证赴美，当天手捧父亲牌位，并依家乡规矩给父亲送葬。 梁杰财11岁的儿子（中）出席父亲的葬礼，手捧牌位，准备登上灵车。 告别式流程依次为公开吊唁、私人告别仪式，随后前往斯塔滕岛安葬。上午8时，家人为梁杰财举行相关传统仪式，而同一时间起，民众至13大道",
+     "source": "东方财富股票",
+     "zh": "纽约千人送别梁杰财，儿子捧灵位送葬，纽约市长马姆达尼拄拐出席，州长霍楚尔亦到场致哀"
+    },
+    {
+     "title": "约翰逊卸任美众议院议长后去向未定不排除提前离开国会",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959482464.html",
+     "pubDate": "Sat, 19 Dec 2026 04:50:59 +0800",
+     "summary": "据CBS报道，美国众议院议长约翰逊表示，尚未决定是否完成2027年1月开始的新一届两年任期，不排除提前离开国会。他将于明年1月3日卸任议长，并称目前首要任务是帮助共和党顺利转入众议院少数党地位。对于是否考虑参加2028年总统选举，约翰逊未作明确回应，仅表示不排除任何可能。他还表示，正与妻子及其他人士商议未来安排，权衡留在国会还是转向其他领域更能发挥自身作用。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "约翰逊卸任美众议院议长后去向未定不排除提前离开国会"
+    },
+    {
      "title": "美联储“三把手”威廉姆斯放话：AI烧钱推高通胀，还得继续加息！",
      "link": "https://wallstreetcn.com/articles/3788473",
      "pubDate": "Sat, 19 Dec 2026 04:50:17 +0800",
@@ -2282,60 +2338,20 @@ window.INDUSTRY_DATA = {
      "zh": "Tesla awarded $40M semiconductor grant for Gigafactory, Texas Gov. Abbott says"
     },
     {
+     "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
+     "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
+     "pubDate": "Fri, 18 Dec 2026 20:44:52 GMT",
+     "summary": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
+     "source": "Financial Times",
+     "zh": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street"
+    },
+    {
      "title": "Marston's holder, Bradley L. Radoff, pushes for the sale of the company",
      "link": "https://seekingalpha.com/news/4684707-marstons-holder-bradley-l-radoff-pushes-for-sale-of-company?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 18 Dec 2026 15:42:54 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Marston's holder, Bradley L. Radoff, pushes for the sale of the company"
-    },
-    {
-     "title": "据沙特官方媒体：能源部消息人士称，吉赞一处配电站发生火灾，未报告人员伤亡",
-     "link": "https://finance.eastmoney.com/news/1351,202612193959478652.html",
-     "pubDate": "Sat, 19 Dec 2026 04:33:36 +0800",
-     "summary": "据沙特官方媒体：能源部消息人士称，吉赞一处配电站发生火灾，未报告人员伤亡。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "据沙特官方媒体：能源部消息人士称，吉赞一处配电站发生火灾，未报告人员伤亡"
-    },
-    {
-     "title": "惠誉评级：国家级网络攻击扰乱运营；信贷影响有限",
-     "link": "https://finance.eastmoney.com/news/1351,202612193959478887.html",
-     "pubDate": "Sat, 19 Dec 2026 04:32:24 +0800",
-     "summary": "惠誉评级：国家级网络攻击扰乱运营；信贷影响有限。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "惠誉评级：国家级网络攻击扰乱运营；信贷影响有限"
-    },
-    {
-     "title": "CFTC：截至12月16日当周 COMEX白银投机者将净空头头寸减少1199份合约",
-     "link": "https://finance.eastmoney.com/news/11233,202612193959479822.html",
-     "pubDate": "Sat, 19 Dec 2026 04:31:06 +0800",
-     "summary": "据美国商品 期货 交易委员会（CFTC）：截至12月16日当周，COMEX 白银 投机者将净空头头寸减少1199份合约，至4468份。COMEX 黄金 投机者净多头头寸减少993份合约，至108,566份。COMEX 铜 投机者净多头头寸减少1,241份合约，至22,703份。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "CFTC：截至12月16日当周 COMEX白银投机者将净空头头寸减少1199份合约"
-    },
-    {
-     "title": "CFTC：截至12月16日当周 原油投机者将WTI净多头头寸削减1,318份合约",
-     "link": "https://finance.eastmoney.com/news/11233,202612193959479721.html",
-     "pubDate": "Sat, 19 Dec 2026 04:30:18 +0800",
-     "summary": "据美国商品 期货 交易委员会（CFTC）：截至12月16日当周，原油投机者将WTI净多头头寸削减1,318份合约至39,173份。NYMEX和ICE四大主要市场的 天然气 投机者净空头头寸增加493份合约，至272,244份。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "CFTC：截至12月16日当周 原油投机者将WTI净多头头寸削减1,318份合约"
-    },
-    {
-     "title": "绿电筑基 算力充沛 新疆昌吉锻造人工智能新引擎",
-     "link": "https://finance.eastmoney.com/news/1350,202612193959481730.html",
-     "pubDate": "Sat, 19 Dec 2026 04:26:52 +0800",
-     "summary": "本报乌鲁木齐12月18日讯（记者孟飞） 在新疆准东经济技术开发区的五彩湾一号露天煤矿，一台台白色 新能源 无人矿卡亮起自检灯，沿规划路线自动驶入装车区。矿区内275台无人矿卡常态化运行，无人驾驶设备覆盖率达88%。 无人矿卡跑起来，离不开强大的算力支持。几百公里外，新疆（昌吉）信息产业园内， 中国联通 （新疆）云 数据中心 智算机房机柜高速运转，把实时运算的 海量数据 传输给外地客户。“中心已形成2300P成熟商业化算力，相当于数百万台家用电脑同时工作。”中心算力支撑主管杜俊义说。 发展算力需要充足的 电力 资源。昌吉州气候干冷，免费自然冷却时长远高于其他地区；风光资源富集，绿电充沛、电价有优",
-     "source": "东方财富股票",
-     "zh": "绿电筑基 算力充沛 新疆昌吉锻造人工智能新引擎"
-    },
-    {
-     "title": "中国创新生态带来广阔机遇 ——访新加坡国立大学高级副校长陈善威",
-     "link": "https://finance.eastmoney.com/news/1355,202612193959480870.html",
-     "pubDate": "Sat, 19 Dec 2026 04:26:51 +0800",
-     "summary": "新加坡国立大学高级副校长（创新与企业）陈善威近日接受新华社记者专访时表示，中国拥有庞大的市场、完善的产业链和充满活力的创新生态，为初创企业提供了广阔的发展空间。他看好新中两国在科技和产业领域的合作潜力，期待双方发挥各自优势，共同开拓区域市场。 陈善威领导的新加坡国立大学创新与企业平台“国大创源”致力于推动科研成果商业化，促进创新与创业。近期，“国大创源”与深圳科创学院合作，在深圳设立首个中国分部。“新加坡创业者有一些很有意思的构想，可以进一步转化为产品，但这需要专业的支持。”陈善威说，在中国设立分部，正是为了帮助创业团队获得这方面的资源。 他认为，中国完善的供应链体系是一大优势。“在深圳，硬件",
-     "source": "东方财富股票",
-     "zh": "中国创新生态带来广阔机遇 ——访新加坡国立大学高级副校长陈善威"
     },
     {
      "title": "Fiera Capital stock rises on dual-class share structure termination, executive chair transition",
@@ -2352,14 +2368,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "iShares Broad USD Floating Rate Loan ETF declares $0.3268 dividend"
-    },
-    {
-     "title": "iShares Broad USD High Yield Corporate Bond ETF declares $0.2309 dividend",
-     "link": "https://seekingalpha.com/news/4684731-ishares-broad-usd-high-yield-corporate-bond-etf-declares-0_2309-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 15:20:36 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares Broad USD High Yield Corporate Bond ETF declares $0.2309 dividend"
     },
     {
      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
@@ -2472,22 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
      "source": "MarketWatch",
      "zh": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group."
-    },
-    {
-     "title": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-     "link": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
-     "pubDate": "Fri, 18 Dec 2026 18:15:23 GMT",
-     "summary": "Financials have gone nowhere for a year. Pollyanna would see that glass as half full.",
-     "source": "CNBC",
-     "zh": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade"
-    },
-    {
-     "title": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
-     "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-     "pubDate": "Fri, 18 Dec 2026 18:14:00 GMT",
-     "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
-     "source": "MarketWatch",
-     "zh": "We traveled to Italy on a Social Security budget — and saved hundreds using AI"
     }
    ]
   },

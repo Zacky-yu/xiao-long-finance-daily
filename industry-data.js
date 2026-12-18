@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/19 02:19:04",
+ "generated_at": "2026/12/19 02:32:59",
  "recent_days": 7,
  "industries": [
   {
@@ -474,6 +474,14 @@ window.INDUSTRY_DATA = {
      "zh": "Nordic Plugs Into Edge AI’s Silent Revolution"
     },
     {
+     "title": "Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy",
+     "link": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
+     "pubDate": "Thu, 17 Dec 2026 15:05:16 GMT",
+     "summary": "How ChipBook data led us to Tesla's Fort Bend and SpaceX's Bastrop solar fabs, why the tools arrived years early, the HJT and TOPCon split, and what 2,102 crystal pullers mean in gigawatts and land",
+     "source": "SemiAnalysis",
+     "zh": "Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy"
+    },
+    {
      "title": "De-Risk Electronics Design with Material Characterization",
      "link": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
      "pubDate": "Thu, 17 Dec 2026 15:00:00 +0000",
@@ -488,14 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Read how Calibre uses AI to accelerate semiconductor verification and manufacturing while maintaining the accuracy and reliability engineers trust. The post Trust Makes AI Acceleration Possible in Semiconductor Engineering appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Trust Makes AI Acceleration Possible in Semiconductor Engineering"
-    },
-    {
-     "title": "Could Hardwired Hardware Pause Frontier AI Development?",
-     "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
-     "pubDate": "Thu, 17 Dec 2026 14:00:01 +0000",
-     "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry lead",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "Could Hardwired Hardware Pause Frontier AI Development?"
     }
    ]
   },
@@ -1050,6 +1050,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Germany takes a step to make its drug market more appealing to pharma companies",
+     "link": "https://endpoints.news/germany-takes-a-step-to-make-its-drug-market-more-appealing-to-pharma-companies/",
+     "pubDate": "Fri, 18 Dec 2026 18:17:08 +0000",
+     "summary": "The German government is looking to reimburse drugmakers, in a potential win for pharma companies that have been lobbying for the country to improve its drug pricing system. Germany revealed changes to how it pays ...",
+     "source": "Endpoints News",
+     "zh": "Germany takes a step to make its drug market more appealing to pharma companies"
+    },
+    {
      "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
      "link": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
      "pubDate": "Fri, 18 Dec 2026 17:21:39 +0000",
@@ -1176,14 +1184,6 @@ window.INDUSTRY_DATA = {
      "summary": "A new open dataset from ONJCRI and WEHI benchmarks long-read RNA sequencing platforms across eight lung cancer cell lines, showing strong gene-level agreement but less consistent transcript- and isoform-level results. The post Long-Read RNA Sequencing Platforms Compared in New Benchmark appeared fir",
      "source": "GEN",
      "zh": "Long-Read RNA Sequencing Platforms Compared in New Benchmark"
-    },
-    {
-     "title": "Updated: Novo wins approval for CagriSema, gets aggressive on pricing",
-     "link": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
-     "pubDate": "Thu, 17 Dec 2026 22:48:45 +0000",
-     "summary": "Novo’s new obesity drug CagriSema secured FDA approval on Thursday, and the drugmaker is banking on competitive pricing and telehealth providers to kick off the launch. But puzzlingly it will allow other providers to sell ...",
-     "source": "Endpoints News",
-     "zh": "Updated: Novo wins approval for CagriSema, gets aggressive on pricing"
     },
     {
      "title": "Q&A: As M&A Activity Grows, How Can Biopharmas Make Sure They’re Making the Right Deal?",
@@ -1322,20 +1322,20 @@ window.INDUSTRY_DATA = {
      "zh": "The Ribbon: Structure Free Sail for Solar Polar Observation"
     },
     {
-     "title": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026",
-     "link": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026",
-     "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
-     "summary": "SpaceX is gearing up for its first-ever Starship liftoff from Florida, and the megarocket's Super Heavy booster has made its way to the launch site.",
-     "source": "Space.com",
-     "zh": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026"
-    },
-    {
      "title": "Our favorite last-minute Christmas gifts for space fans 2026",
      "link": "https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026",
      "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
      "summary": "With so many new telescopes, star projectors, Lego sets, streaming deals and other space merch released this year, here's our favorite picks from 2026 that you can still get as gifts in time for Christmas",
      "source": "Space.com",
      "zh": "Our favorite last-minute Christmas gifts for space fans 2026"
+    },
+    {
+     "title": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026",
+     "link": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026",
+     "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
+     "summary": "SpaceX is gearing up for its first-ever Starship liftoff from Florida, and the megarocket's Super Heavy booster has made its way to the launch site.",
+     "source": "Space.com",
+     "zh": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026"
     },
     {
      "title": "Incoming coronal mass ejection could spark northern lights across parts of the US this weekend — here's when to look",
@@ -1394,22 +1394,6 @@ window.INDUSTRY_DATA = {
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     },
     {
-     "title": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite",
-     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
-     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
-     "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch… The post Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite"
-    },
-    {
-     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
-     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
-     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
-     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
-    },
-    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1450,14 +1434,6 @@ window.INDUSTRY_DATA = {
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
     },
     {
-     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
-     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
-     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
-     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
-    },
-    {
      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
      "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
@@ -1488,6 +1464,30 @@ window.INDUSTRY_DATA = {
      "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
+    },
+    {
+     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
+     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
+    },
+    {
+     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
+     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
+     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
+    },
+    {
+     "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+     "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
+     "pubDate": "Sun, 13 Dec 2026 12:59:40 +0000",
+     "summary": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
+     "source": "Spaceflight Now",
+     "zh": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy"
     }
    ]
   },
@@ -1706,10 +1706,18 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "The US Commerce Department adds 47 entities in China and other countries, including Megaspeed Indonesia, to its trade blacklist over chip diversion concerns (Reuters)",
+     "link": "https://www.techmeme.com/261218/p25#a261218p25",
+     "pubDate": "Fri, 18 Dec 2026 13:21:11 -0500",
+     "summary": "Reuters : The US Commerce Department adds 47 entities in China and other countries, including Megaspeed Indonesia, to its trade blacklist over chip diversion concerns &nbsp; &mdash;&nbsp; WASHINGTON - The US Commerce Department has added 47 entities in China and other countries, including Megaspeed ",
+     "source": "Techmeme",
+     "zh": "The US Commerce Department adds 47 entities in China and other countries, including Megaspeed Indonesia, to its trade blacklist over chip diversion concerns (Reuters)"
+    },
+    {
      "title": "Anna's Archive Torrent Swarm Triage",
      "link": "https://project-elyx.github.io/ATor/",
      "pubDate": "Fri, 18 Dec 2026 18:06:01 +0000",
-     "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 8 # Comments: 0",
+     "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 70 # Comments: 4",
      "source": "Hacker News",
      "zh": "Anna's Archive Torrent Swarm Triage"
     },
@@ -1765,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "An attack with explosive drones in Colombia on Tuesday left more than 50 injured",
      "link": "https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/",
      "pubDate": "Fri, 18 Dec 2026 17:14:45 +0000",
-     "summary": "Article URL: https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/ Comments URL: https://news.ycombinator.com/item?id=50954298 Points: 32 # Comments: 20",
+     "summary": "Article URL: https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/ Comments URL: https://news.ycombinator.com/item?id=50954298 Points: 47 # Comments: 34",
      "source": "Hacker News",
      "zh": "An attack with explosive drones in Colombia on Tuesday left more than 50 injured"
     },
@@ -1837,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "Gemini Helium",
      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
      "pubDate": "Fri, 18 Dec 2026 16:33:12 +0000",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 254 # Comments: 210",
+     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 273 # Comments: 235",
      "source": "Hacker News",
      "zh": "Gemini Helium"
     },
@@ -1848,14 +1856,6 @@ window.INDUSTRY_DATA = {
      "summary": "Sabrina Ortiz / The Deep View : Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more &nbsp; &mdash;&nbsp; If you thought Google was done with the periodic table for model naming, think again.&",
      "source": "Techmeme",
      "zh": "Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more (Sabrina Ortiz/The Deep View)"
-    },
-    {
-     "title": "OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API (OpenAI)",
-     "link": "https://www.techmeme.com/261218/p19#a261218p19",
-     "pubDate": "Fri, 18 Dec 2026 11:22:30 -0500",
-     "summary": "OpenAI : OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API &nbsp; &mdash;&nbsp; A new voice model that can listen, speak, and see&mdash;all at the same time&nbsp; &mdash;&nbsp; We're introducing GPT-L",
-     "source": "Techmeme",
-     "zh": "OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API (OpenAI)"
     },
     {
      "title": "后工作时代的奇点已经到来，我们该如何穿越这最关键的十年",
@@ -1869,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Anthropic's Rattle Language",
      "link": "https://github.com/anthropics/rattle",
      "pubDate": "Fri, 18 Dec 2026 16:15:01 +0000",
-     "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 232 # Comments: 160",
+     "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 250 # Comments: 186",
      "source": "Hacker News",
      "zh": "Anthropic's Rattle Language"
     },
@@ -1954,12 +1954,44 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "iOS 27.4 reveals new features coming to iPhone Duo, Siri AI, more",
+     "link": "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/",
+     "pubDate": "Fri, 18 Dec 2026 18:23:30 +0000",
+     "summary": "iOS 27.4 debuted this week in beta with a handful of new features , but leaker pdfu has uncovered several other changes in the works as revealed by the code. Here’s what’s coming. more…",
+     "source": "9to5Mac",
+     "zh": "iOS 27.4 reveals new features coming to iPhone Duo, Siri AI, more"
+    },
+    {
+     "title": "iQOO is joining the wide screen craze, new rumor claims",
+     "link": "https://www.gsmarena.com/iqoo_is_joining_the_wide_screen_craze_new_rumor_claims-news-75988.php",
+     "pubDate": "Fri, 18 Dec 2026 19:19:02 +0100",
+     "summary": "Apple's iPhone Duo started a wide(r) screen trend even months before it was released, thanks to copious amounts of supply chain leaks. And while we've seen a few companies rush to come out with their own wide screen folding phones, things haven't stopped there. The latest trend in China is the wide ",
+     "source": "GSMArena",
+     "zh": "iQOO is joining the wide screen craze, new rumor claims"
+    },
+    {
+     "title": "There's a Nintendo Direct about the Zelda movie scheduled for December 22",
+     "link": "https://www.engadget.com/2350738/theres-a-nintendo-direct-about-the-zelda-movie-scheduled-for-december-22-at-9am-et/",
+     "pubDate": "Fri, 18 Dec 2026 18:14:42 +0000",
+     "summary": "Are we finally getting a trailer?",
+     "source": "Engadget",
+     "zh": "There's a Nintendo Direct about the Zelda movie scheduled for December 22"
+    },
+    {
      "title": "CarPlay upgrades keep coming with these 10 AI chatbot apps",
      "link": "https://9to5mac.com/2026/12/18/ai-chatbot-apps-for-carplay/",
      "pubDate": "Fri, 18 Dec 2026 18:07:32 +0000",
      "summary": "Apple added support for voice-based conversational apps in CarPlay with iOS 26.4. Now there are 10 AI apps for iPhone that work with CarPlay, including three that added support this month alone. more…",
      "source": "9to5Mac",
      "zh": "CarPlay upgrades keep coming with these 10 AI chatbot apps"
+    },
+    {
+     "title": "5 cool 3D-printed gift ideas for DIYers",
+     "link": "https://www.engadget.com/2350719/cool-3d-printed-gift-ideas-diyers/",
+     "pubDate": "Fri, 18 Dec 2026 18:06:40 +0000",
+     "summary": "Your 3D printer opens up a whole world of possibilities for unique and custom holiday gifts for friends and loved ones. Here are some ideas.",
+     "source": "Engadget",
+     "zh": "5 cool 3D-printed gift ideas for DIYers"
     },
     {
      "title": "Google Wallet could soon let Gemini help you add new loyalty cards, gift cards, and passes",
@@ -2066,14 +2098,6 @@ window.INDUSTRY_DATA = {
      "zh": "HomeView is a fantastic HomePod replacement, except for one thing"
     },
     {
-     "title": "Deals: PROLED XDR MacBook lowest price ever, AirPods Max 2 $150 off, AirPods Pro 3, Doorbusters, more",
-     "link": "https://9to5mac.com/2026/12/18/deals-proled-xdr-macbook-airpods-doorbusters/",
-     "pubDate": "Fri, 18 Dec 2026 16:31:54 +0000",
-     "summary": "Some folks are still seeing the AirPods Pro 3 listing at $100 off shipping in time for Christmas, alongside AirPods 5 at the $89 all-time low and the now even lower price on AirPods Max 2 at a massive $150 off . Amazon appears to still be shipping the most affordable M5 MacBook Air is back at the $9",
-     "source": "9to5Mac",
-     "zh": "Deals: PROLED XDR MacBook lowest price ever, AirPods Max 2 $150 off, AirPods Pro 3, Doorbusters, more"
-    },
-    {
      "title": "Baseus BC2s LDAC clip-on earbuds hit a record low at 45% off",
      "link": "https://www.androidauthority.com/baseus-bc2s-clip-on-earbuds-deal-3748397/",
      "pubDate": "Fri, 18 Dec 2026 16:26:20 +0000",
@@ -2168,30 +2192,6 @@ window.INDUSTRY_DATA = {
      "summary": "They didn't see everything, your honor.",
      "source": "Engadget",
      "zh": "Elizabeth Holmes seeks to overturn her conviction, claiming prosecutors suppressed evidence"
-    },
-    {
-     "title": "Honor details key features of the Magic9 Pro Max",
-     "link": "https://www.gsmarena.com/honor_magic9_pro_max_key_features-news-75971.php",
-     "pubDate": "Fri, 18 Dec 2026 14:31:02 +0100",
-     "summary": "The Honor Magic9 Pro Max made its international debut last month after its September unveiling. Ahead of its launch in more markets, Honor has detailed nine breakthroughs of the device, which it positions as a handheld cinema system. 1) Partnership with ARRI for a professional imaging experience: Ho",
-     "source": "GSMArena",
-     "zh": "Honor details key features of the Magic9 Pro Max"
-    },
-    {
-     "title": "How to adjust the onscreen keyboard on your iPad",
-     "link": "https://www.engadget.com/2344628/how-to-adjust-onscreen-keyboard-ipad/",
-     "pubDate": "Fri, 18 Dec 2026 13:15:00 +0000",
-     "summary": "The iPad's on-screen keyboard should work fine out of the box for most users, but Apple offers a few ways to tweak it to suit different users' needs.",
-     "source": "Engadget",
-     "zh": "How to adjust the onscreen keyboard on your iPad"
-    },
-    {
-     "title": "Foldable phones finally went mainstream in 2026",
-     "link": "https://www.engadget.com/2345821/foldable-phones-finally-went-mainstream-in-2026/",
-     "pubDate": "Fri, 18 Dec 2026 13:00:00 +0000",
-     "summary": "2026 has been a banner year for big, book-style foldable phones.",
-     "source": "Engadget",
-     "zh": "Foldable phones finally went mainstream in 2026"
     }
    ]
   },
@@ -2201,6 +2201,62 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Ametek started with Buy rating at Jefferies on exposure to semis, aerospace and power",
+     "link": "https://seekingalpha.com/news/4684621-ametek-started-with-buy-rating-at-jefferies-on-exposure-to-semis-aerospace-and-power?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 13:25:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Ametek started with Buy rating at Jefferies on exposure to semis, aerospace and power"
+    },
+    {
+     "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+     "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+     "pubDate": "Fri, 18 Dec 2026 18:25:00 GMT",
+     "summary": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.",
+     "source": "MarketWatch",
+     "zh": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up."
+    },
+    {
+     "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
+     "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
+     "pubDate": "Fri, 18 Dec 2026 18:24:00 GMT",
+     "summary": "We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been",
+     "source": "MarketWatch",
+     "zh": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do."
+    },
+    {
+     "title": "Micron's 10-Q offers interesting insight into buyback, margins, more: Wells Fargo",
+     "link": "https://seekingalpha.com/news/4684622-microns-10-q-offers-interesting-insight-into-buyback-margins-more-wells-fargo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 13:22:19 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Micron's 10-Q offers interesting insight into buyback, margins, more: Wells Fargo"
+    },
+    {
+     "title": "Commerce Department adds 47 new names to Entity List, including Megaspeed Indonesia",
+     "link": "https://seekingalpha.com/news/4684620-commerce-department-adds-47-new-names-to-entity-list-including-megaspeed-indonesia?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 13:21:33 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Commerce Department adds 47 new names to Entity List, including Megaspeed Indonesia"
+    },
+    {
+     "title": "Akamai Technologies climbs 5% despite KeyBank's downgrade",
+     "link": "https://seekingalpha.com/news/4684623-akamai-technologies-climbs-5-despite-keybanc-downgrade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 13:20:08 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Akamai Technologies climbs 5% despite KeyBank's downgrade"
+    },
+    {
+     "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+     "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+     "pubDate": "Fri, 18 Dec 2026 18:18:00 GMT",
+     "summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
+     "source": "MarketWatch",
+     "zh": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group."
+    },
     {
      "title": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
      "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
@@ -2258,44 +2314,60 @@ window.INDUSTRY_DATA = {
      "zh": "亚洲科技股“大撤退”：今年最拥挤的交易正在慢慢松开"
     },
     {
-     "title": "Nvidia tells Congress it had to reinstate CEO Huang amid interactions with Trump administration - report",
-     "link": "https://seekingalpha.com/news/4684615-nvidia-tells-congress-it-had-to-reinstate-ceo-huang-amid-interactions-with-trump-administration---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 12:54:34 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Nvidia tells Congress it had to reinstate CEO Huang amid interactions with Trump administration - report"
+     "title": "供给收缩预期升温 电池级碳酸锂价格迎阶段性修复",
+     "link": "http://www.eeo.com.cn/2026/1219/1131733.shtml",
+     "pubDate": "Sat, 19 Dec 2026 01:52:30 +0800",
+     "summary": "临近年末，电池级碳酸锂价格迎来一轮阶段性修复行情。据生意社数据，进入12月份，电池级碳酸锂价格先在低位震荡磨底，12月11日后逐步回升。截至12月18日，电池级碳酸锂基准价为9.15万元/吨，较12月初的8.55万元/吨上涨0.6万元/吨，涨幅约为7.02%。 回顾今年以来的价格走势，电池级碳酸锂价格呈现“前高后低”特征。上半年，在海外锂矿政策扰动、储能与动力电池需求共振之下，价格持续抬升，于5月中旬触及年内高点。自6月...",
+     "source": "经济观察网",
+     "zh": "供给收缩预期升温 电池级碳酸锂价格迎阶段性修复"
     },
     {
-     "title": "Dutch Supreme Court advisor recommends no emissions target in Shell climate case",
-     "link": "https://seekingalpha.com/news/4684610-dutch-supreme-court-advisor-recommends-no-emissions-target-in-shell-climate-case?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 12:54:22 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Dutch Supreme Court advisor recommends no emissions target in Shell climate case"
+     "title": "前11个月全国铁路完成固定资产投资7550亿元",
+     "link": "http://www.eeo.com.cn/2026/1219/1131732.shtml",
+     "pubDate": "Sat, 19 Dec 2026 01:52:26 +0800",
+     "summary": "12月18日，《证券日报》记者从中国国家铁路集团有限公司（以下简称“国铁集团”）获悉，今年以来，铁路建设科学有序推进，1月份至11月份全国铁路完成固定资产投资7550亿元，同比增长0.2%，保持高位运行，有效发挥了铁路投资拉动作用，为扩内需、稳增长注入了新动能。 国铁集团相关部门负责人介绍，今年以来，国铁集团聚焦服务支撑国家重大战略和区域经济社会发展，扎实推进铁路强网强链行动，充分发挥铁路投资产业链长、...",
+     "source": "经济观察网",
+     "zh": "前11个月全国铁路完成固定资产投资7550亿元"
     },
     {
-     "title": "Nvidia joins an unwelcome club of fallen S&P 500 leaders",
-     "link": "https://seekingalpha.com/news/4684613-nvidia-joins-an-unwelcome-club-of-fallen-s-and-p-500-leaders?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 12:53:47 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Nvidia joins an unwelcome club of fallen S&P 500 leaders"
+     "title": "长护险补助资金迎管理新规",
+     "link": "http://www.eeo.com.cn/2026/1219/1131731.shtml",
+     "pubDate": "Sat, 19 Dec 2026 01:52:22 +0800",
+     "summary": "近日，财政部、国家医保局发布《中央财政城乡居民基本医疗保险和护理保险补助资金管理办法》（以下简称《办法》），对长期护理保险（以下简称“长护险”）补助资金进行了详细规定。《办法》明确，长护险补助资金拨入长护险基金，用于支持完成省级长护险实施方案备案的地方，对居民参加长护险给予补助。 具体来看，根据《办法》，长护险补助资金采取“当年预拨+次年据实结算”的办法，从2026年开始下达。根据各省长护险居...",
+     "source": "经济观察网",
+     "zh": "长护险补助资金迎管理新规"
+    },
+    {
+     "title": "李强主持召开国务院常务会议 听取公立医院改革工作进展情况汇报 研究预算管理制度改革有关工作 部署防灾减灾救灾和安全生产工作",
+     "link": "http://www.eeo.com.cn/2026/1219/1131730.shtml",
+     "pubDate": "Sat, 19 Dec 2026 01:52:19 +0800",
+     "summary": "新华社北京12月18日电 国务院总理李强12月18日主持召开国务院常务会议，听取公立医院改革工作进展情况汇报，研究预算管理制度改革有关工作，部署防灾减灾救灾和安全生产工作。 会议指出，近年来公立医院改革取得积极成效，医疗服务质量和效率稳步提升。要认真贯彻落实全国卫生与健康大会精神，进一步深化公立医院改革，提高卫生与健康服务稳定性、普惠性、可及性，更好满足人民群众健康需求。要坚持医疗、医保、医药协同...",
+     "source": "经济观察网",
+     "zh": "李强主持召开国务院常务会议 听取公立医院改革工作进展情况汇报 研究预算管理制度改革有关工作 部署防灾减灾救灾和安全生产工作"
+    },
+    {
+     "title": "因地制宜、创新实践 住房“以旧换新”通道日益畅通",
+     "link": "http://www.eeo.com.cn/2026/1219/1131729.shtml",
+     "pubDate": "Sat, 19 Dec 2026 01:52:17 +0800",
+     "summary": "住房“以旧换新”是畅通置换链条、释放住房消费需求的抓手之一。早在2022年下半年，青岛等地便开始探索通过中介优先售房等方式，为居民兜底换房风险、提升换房效率。 2023年以来，随着房地产市场供求关系发生变化，南京、郑州、深圳、上海、广州等上百个城市陆续推出相关政策，住房“以旧换新”逐步发展为多地参与的政策实践。各地不断升级住房“以旧换新”模式，进一步调动企业及居民参与积极性。 近日，中央财办...",
+     "source": "经济观察网",
+     "zh": "因地制宜、创新实践 住房“以旧换新”通道日益畅通"
+    },
+    {
+     "title": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示 李强出席会议并讲话",
+     "link": "http://www.eeo.com.cn/2026/1219/1131728.shtml",
+     "pubDate": "Sat, 19 Dec 2026 01:52:15 +0800",
+     "summary": "新华社北京12月18日电 中央农村工作会议17日至18日在北京召开。会议以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神，分析当前“三农”工作面临的形势，部署2027年“三农”工作。 党中央高度重视这次会议。会前，中央政治局常委会会议就开好这次会议、做好“三农”工作提出明确要求。 <...",
+     "source": "经济观察网",
+     "zh": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示 李强出席会议并讲话"
     },
     {
      "title": "美股三大指数均涨超1% Anthropic股价续创新高",
      "link": "https://finance.eastmoney.com/news/1345,202612183959392114.html",
      "pubDate": "Sat, 19 Dec 2026 01:52:03 +0800",
-     "summary": "美东时间周五，美股三大指数上涨，截至发稿，道指涨1.36%，纳指涨1.28%， 标普500指数涨1.25% 。 大型科技股方面， Anthropic 涨超4%、股价续创新高， 特斯拉 涨逾3%， 苹果 、 微软 、 亚马逊 股价也走高。 网络安全 板块普涨，CrowdStrike、Zscaler涨超7%， 派拓网络 、Cloudflare跟涨。 存储板块逆势下跌， 闪迪 、 美光科技 盘中最大跌幅均超过10%， SK海力士 、 西部数据 、 希捷科技 跟跌。 全球要闻 美联储突传大消息！特朗普：非常失望！ 特朗普再次对美联储加息表达不满。12月18日，据CME“美联储观察”工具数据，美联储20",
+     "summary": "美东时间周五，美股三大指数上涨，截至发稿，道指涨1.28%，纳指涨1.46%， 标普500指数涨1.34% 。 大型科技股方面， Anthropic 涨超5%、股价续创新高， 特斯拉 涨逾3%， 苹果 、 微软 、 亚马逊 股价也走高。 网络安全 板块普涨，CrowdStrike、Zscaler涨超6%， 派拓网络 、Cloudflare跟涨。 存储板块逆势下跌， 闪迪 、 美光科技 盘中最大跌幅均超过10%， SK海力士 、 西部数据 、 希捷科技 跟跌。 全球要闻 美联储突传大消息！特朗普：非常失望！ 特朗普再次对美联储加息表达不满。12月18日，据CME“美联储观察”工具数据，美联储20",
      "source": "东方财富资讯",
      "zh": "美股三大指数均涨超1% Anthropic股价续创新高"
-    },
-    {
-     "title": "Amazon plans to work with Zipline on ultra-fast drone deliveries",
-     "link": "https://seekingalpha.com/news/4684611-amazon-plans-to-work-with-zipline-on-ultra-fast-drone-deliveries?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 12:51:40 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Amazon plans to work with Zipline on ultra-fast drone deliveries"
     },
     {
      "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
@@ -2320,14 +2392,6 @@ window.INDUSTRY_DATA = {
      "summary": "12月19日1时12分，我国在太原卫星发射中心使用长征六号改运载火箭，成功将遥感五十号05星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。 遥感五十号05星主要用于国土普查、农作物估产和防灾减灾等领域。 这次任务是长征系列运载火箭的第687次飞行。 （文章来源：新华社）",
      "source": "东方财富股票",
      "zh": "我国成功发射遥感五十号05星"
-    },
-    {
-     "title": "Here’s the setup for tech stocks to rally through the end of the year",
-     "link": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
-     "pubDate": "Fri, 18 Dec 2026 17:44:00 GMT",
-     "summary": "Also in Weekend Reads: IRA rules, tumbling bitcoin and gold, and advice from the Moneyist.",
-     "source": "MarketWatch",
-     "zh": "Here’s the setup for tech stocks to rally through the end of the year"
     },
     {
      "title": "俄称扎波罗热地区供电中断",
@@ -2376,70 +2440,6 @@ window.INDUSTRY_DATA = {
      "summary": "惠誉评级：预计2027年海湾合作委员会非石油经济增长将回升，但在政府支持下仍将低于战前水平。 （文章来源：金十数据快讯）",
      "source": "东方财富股票",
      "zh": "惠誉评级：预计2027年海湾合作委员会非石油经济增长将回升"
-    },
-    {
-     "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-     "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-     "pubDate": "Fri, 18 Dec 2026 17:15:00 GMT",
-     "summary": "“He’s promised to pay me back in full by the end of March.”",
-     "source": "MarketWatch",
-     "zh": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
-    },
-    {
-     "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-     "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-     "pubDate": "Fri, 18 Dec 2026 17:11:02 GMT",
-     "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
-     "source": "CNBC",
-     "zh": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?"
-    },
-    {
-     "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-     "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-     "pubDate": "Fri, 18 Dec 2026 17:02:45 GMT",
-     "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-     "source": "CNBC",
-     "zh": "Micron offers year-end reassurance on AI buildout. But skepticism remains"
-    },
-    {
-     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-     "pubDate": "Fri, 18 Dec 2026 16:56:00 GMT",
-     "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
-     "source": "MarketWatch",
-     "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
-    },
-    {
-     "title": "Perella Weinberg shares plunge as rainmakers set to depart for rival",
-     "link": "https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1",
-     "pubDate": "Fri, 18 Dec 2026 16:21:46 GMT",
-     "summary": "Wall Street boutique struggles to retain talent after collapse of merger talks with Piper Sandler this year",
-     "source": "Financial Times",
-     "zh": "Perella Weinberg shares plunge as rainmakers set to depart for rival"
-    },
-    {
-     "title": "比特币跌破4.4万美元，加密概念股集体重挫，花旗警告量子计算和休眠钱包风险",
-     "link": "https://wallstreetcn.com/articles/3788465",
-     "pubDate": "Fri, 18 Dec 2026 23:40:11 +0800",
-     "summary": "比特币反弹昙花一现，在市场风险偏好低迷之际，AI与量子计算带来的安全隐忧持续笼罩加密货币市场。 周五，比特币盘中一度下跌4.6%，至43808美元，回吐此前部分反弹涨幅。美股加密货币概念股集体下挫，Strategy跌超6%，Circle跌超5%，Coinbase跌超4%。 花旗分析师Alex Saunders在给客户的报告中表示： 随着投资顾问和经纪商逐步接受加密货币，我们预计资金流入只会缓慢恢复，而量子计算和休眠钱包相关风险令我们对前景持更为谨慎的态度。 比特币今年累计跌幅已近50%，势将创下2022年以来最差年度表现。随着美联储持续加息、AI交易剧烈波动以及量子计算威胁升温，多家华尔街机构",
-     "source": "华尔街见闻",
-     "zh": "比特币跌破4.4万美元，加密概念股集体重挫，花旗警告量子计算和休眠钱包风险"
-    },
-    {
-     "title": "FCA fines Equifax for failing to protect consumer credit data",
-     "link": "https://www.finextra.com/newsarticle/48918/fca-fines-equifax-for-failing-to-protect-consumer-credit-data?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Fri, 18 Dec 2026 15:32:00 GMT",
-     "summary": "The UK's Financial Conduct Authority has fined Equifax £781,000 after it gave an unregulated overseas firm access to UK consumers’ data.",
-     "source": "Finextra",
-     "zh": "FCA fines Equifax for failing to protect consumer credit data"
-    },
-    {
-     "title": "Block agrees $964m settlement over Cash App AML failures",
-     "link": "https://www.finextra.com/newsarticle/48917/block-agrees-964m-settlement-over-cash-app-aml-failures?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Fri, 18 Dec 2026 15:18:00 GMT",
-     "summary": "Block has agreed a $964 million settlement with the US Department of Justice over allegations that its Cash App payments service violated the Bank Secrecy Act by willfully failing to maintain an effective anti-money laundering programme.",
-     "source": "Finextra",
-     "zh": "Block agrees $964m settlement over Cash App AML failures"
     }
    ]
   },
@@ -2449,6 +2449,14 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Get your favorite Live Science stories on the go with our new app",
+     "link": "https://www.livescience.com/technology/get-your-favorite-live-science-stories-on-the-go-with-our-new-app",
+     "pubDate": "Fri, 18 Dec 2026 18:22:53 +0000",
+     "summary": "The Live Science app is free to download, so give it a try now!",
+     "source": "Live Science",
+     "zh": "Get your favorite Live Science stories on the go with our new app"
+    },
     {
      "title": "White-tailed deer could help Rudolph pull Santa’s sleigh",
      "link": "https://www.sciencenews.org/article/white-tailed-deer-rudolph-santa-uv",
@@ -2560,14 +2568,6 @@ window.INDUSTRY_DATA = {
      "summary": "Early human migrations out of Africa failed because the climate dramatically worsened, turning the Arabian Peninsula into an arid landscape, a new study finds.",
      "source": "Live Science",
      "zh": "Humans settled in Arabia more than 100,000 years ago, stone tools suggest — but a climatic shift doomed them to fail"
-    },
-    {
-     "title": "Physicists are planning a new, giant telescope beneath Antarctica to search for mysterious 'ghost' particles — and it's 8 times bigger than the last one",
-     "link": "https://www.livescience.com/physics-mathematics/particle-physics/physicists-are-planning-a-new-giant-telescope-beneath-antarctica-to-search-for-mysterious-ghost-particles-and-its-8-times-bigger-than-the-last-one",
-     "pubDate": "Thu, 17 Dec 2026 18:54:19 +0000",
-     "summary": "Researchers have received NSF funding to plan IceCube-Gen2, a giant upgrade to the IceCube observatory that discovered high-energy astrophysical neutrinos at the South Pole.",
-     "source": "Live Science",
-     "zh": "Physicists are planning a new, giant telescope beneath Antarctica to search for mysterious 'ghost' particles — and it's 8 times bigger than the last one"
     },
     {
      "title": "Excitement and career anxiety were mixed at a major AI conference",

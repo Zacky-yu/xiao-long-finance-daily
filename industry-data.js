@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/19 07:49:58",
+ "generated_at": "2026/12/19 07:56:38",
  "recent_days": 7,
  "industries": [
   {
@@ -271,7 +271,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 23:20:02 +0000",
      "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace",
      "source": "Semiconductor Engineering",
-     "zh": "用于半导体制造中根本原因分析的代理人工智能（Google、Micron）"
+     "zh": "用于半导体制造中根本原因分析的代理 AI（Google、Micron）"
     },
     {
      "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
@@ -367,7 +367,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 16:00:03 +0000",
      "summary": "For decades, semiconductor innovation followed a relatively predictable trajectory: shrink transistors, increase transistor density, and improve performance while reducing power consumption. Artificial intelligence is fundamentally changing this equation. Although advanced transistor architectures r",
      "source": "SemiWiki",
-     "zh": "超越摩尔定律：IEDM 2026 上的人工智能计算新兴架构"
+     "zh": "超越摩尔定律：IEDM 2026 上的新兴人工智能计算架构"
     },
     {
      "title": "Worries About UMTS",
@@ -919,7 +919,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 16:40:36 +0000",
      "summary": "The European Union has extended its grant action period supporting the Celtic Interconnector electricity cable until September 2029, French and Irish grid operators confirmed. The post France-Ireland electricity interconnector retains late 2028 delivery target, after EU grant action appeared first o",
      "source": "pv magazine",
-     "zh": "欧盟拨款行动后，法国-爱尔兰电力互连保留 2028 年末交付目标"
+     "zh": "在欧盟拨款行动后，法国-爱尔兰电力互连保留 2028 年末交付目标"
     },
     {
      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
@@ -1263,7 +1263,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 17:48:09 +0000",
      "summary": "A type of cell-based cancer therapy using CAR-engineered type 1 conventional dendritic cells triggered a broad immune response against solid tumors in preclinical models, without evidence of side effects or treatment resistance. The post CAR-DC1 Therapy Triggers Broad Immune Response Against Solid T",
      "source": "GEN",
-     "zh": "CAR-DC1 疗法引发针对小鼠实体瘤的广泛免疫反应"
+     "zh": "CAR-DC1 疗法触发小鼠针对实体瘤的广泛免疫反应"
     },
     {
      "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
@@ -1297,6 +1297,14 @@ window.INDUSTRY_DATA = {
    "accent": "#8b5cf6",
    "total": 6,
    "items": [
+    {
+     "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+     "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+     "pubDate": "Fri, 18 Dec 2026 23:22:21 +0000",
+     "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space",
+     "source": "NASA",
+     "zh": "空间技术早期创新小卫星技术合作伙伴关系发布"
+    },
     {
      "title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
      "link": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
@@ -1335,7 +1343,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 20:51:42 +0000",
      "summary": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
      "source": "Space.com",
-     "zh": "SpaceX 将于 12 月 20 日几点发射 Starship Flight 16 进行双着陆测试？ （完整任务时间表）"
+     "zh": "SpaceX将于12月20日什么时候发射Starship Flight 16进行双着陆测试？ （完整任务时间表）"
     },
     {
      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
@@ -1391,7 +1399,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 16:11:42 +0000",
      "summary": "In June, Payload Managing Editor Jacqueline Feldscher shadowed NASA Administrator Jared Isaacman for a day to learn more about his mission selling Artemis and the next era of human space exploration to the American people. The post LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ appeared fi",
      "source": "Payload",
-     "zh": "《生活》摘录：艾萨克曼“不是来这里烧毁一切的”"
+     "zh": "《生活》摘录：艾萨克曼“不是来烧毁一切的”"
     },
     {
      "title": "EIC: Earth Science Technology Office",
@@ -1400,14 +1408,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other ins",
      "source": "NASA",
      "zh": "EIC：地球科学技术办公室"
-    },
-    {
-     "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-     "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-     "pubDate": "Fri, 18 Dec 2026 15:42:24 +0000",
-     "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moon",
-     "source": "NASA",
-     "zh": "NASA 宣布颁发 11 项创新航空航天概念新奖项"
     },
     {
      "title": "Democrats Question SpaceX Favoritism in Rural Broadband Program",
@@ -1431,7 +1431,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 02:17:01 +0000",
      "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
      "source": "Spaceflight Now",
-     "zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达州发射台上"
+     "zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达发射台上"
     },
     {
      "title": "NASA Shares Details of its Moon Base Buildout Plan",
@@ -1439,7 +1439,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 01:29:56 +0000",
      "summary": "NASA outlined more details on Artemis, the Moon Base, and Mars missions— highlighting gaps in the tech and data needed to reach those goals. The post NASA Shares Details of its Moon Base Buildout Plan appeared first on Payload .",
      "source": "Payload",
-     "zh": "美国宇航局分享其月球基地建设计划的详细信息"
+     "zh": "美国宇航局分享其月球基地建设计划的细节"
     },
     {
      "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
@@ -1450,12 +1450,28 @@ window.INDUSTRY_DATA = {
      "zh": "地面系统问题阻碍了欧洲阿丽亚娜 6 号火箭极轨气象卫星的发射"
     },
     {
+     "title": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite",
+     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
+     "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch… The post Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "阿丽亚娜 6 取消了与 MetOp-SGB1 气象卫星一起发射的计划"
+    },
+    {
+     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
+     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Terran R 在 2027 年首次亮相之前实现了主要测试和佛罗里达垫里程碑"
+    },
+    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
      "summary": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared ",
      "source": "SpaceNews",
-     "zh": "与 Rei Goffer 一起利用空间来修正天气预报"
+     "zh": "与 Rei Goffer 一起使用空间来修正天气预报"
     },
     {
      "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
@@ -1490,6 +1506,14 @@ window.INDUSTRY_DATA = {
      "zh": "FCC 监管机构敦促国会对 ODC 审批进行监督"
     },
     {
+     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
+     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "欧空局将开发载人运输以寻求增强的太空自主性，并寻求网关硬件的新用途"
+    },
+    {
      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
      "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
@@ -1512,30 +1536,6 @@ window.INDUSTRY_DATA = {
      "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "航天工业的下一个巨大飞跃始于普渡大学"
-    },
-    {
-     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
-     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
-     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX 猎鹰为美国太空部队发射数据卫星"
-    },
-    {
-     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
-     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX 的 Starship Super Heavy 助推器抵达佛罗里达州进行发射前测试"
-    },
-    {
-     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
-     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
-     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX 为太空部队发射卫星以帮助跟踪空中目标"
     }
    ]
   },
@@ -1703,7 +1703,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 06:24:48 -0500",
      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
      "source": "BleepingComputer",
-     "zh": "新梭子鱼 ESG 漏洞被利用于零日攻击"
+     "zh": "新梭子鱼 ESG 漏洞在零日攻击中被利用"
     },
     {
      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
@@ -1754,6 +1754,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 (Jay Peters/The Verge)",
+     "link": "https://www.techmeme.com/261218/p41#a261218p41",
+     "pubDate": "Fri, 18 Dec 2026 18:51:10 -0500",
+     "summary": "Jay Peters / The Verge : OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 &nbsp; &mdash;&nbsp; OpenAI's speedy computer use tool is coming to a new platform and will briefly be available on more ChatGP",
+     "source": "Techmeme",
+     "zh": "OpenAI 将 Skydive 扩展到 Windows，并表示 Plus 和 Business Standard 计划的用户可以在 1 月 2 日之前每周免费尝试 Skydive 一小时（Jay Peters/The Verge）"
+    },
+    {
      "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
      "link": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
      "pubDate": "Fri, 18 Dec 2026 23:41:56 +0000",
@@ -1768,6 +1776,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 科创板日报 ，作者：史士云 近日，美国生物技术公司Cabaletta Bio宣布，其靶向CD19的自体CAR-T疗法rese-cel在肌炎Ⅰ/Ⅱ期RESET-Myositis临床试验中发生一例受试者死亡事件，公司自愿宣布暂停该产品RESET临床开发项目的全部研究。 按照原开发计划，Cabaletta Bio拟于2028年第一季度向美国FDA提交上市申请，此次临床死亡事件令其原有研发与申报节奏被打乱。消息披露后，该公司盘前股价一度较前收盘价跌超70%。截至发稿，股价虽有所回调，但较消息披露前的收盘价仍下跌了约61%。 无独有偶，自今年以来，基因与细胞治疗领域（GCT），全球",
      "source": "虎嗅",
      "zh": "临床安全事件频现，GCT赛道资本定价逻辑生变？"
+    },
+    {
+     "title": "曝三星 Galaxy S27 Pro 手机采用 S27 Ultra 同款 M16 OLED 面板和窄边框",
+     "link": "https://www.ithome.com/1/044/359.htm",
+     "pubDate": "Fri, 18 Dec 2026 23:29:13 GMT",
+     "summary": "IT之家 12 月 19 日消息，消息源 Lanzuk（yeux1122）昨日（12 月 18 日）在 Naver 博客爆料，援引韩国供应链消息称， 三星 Galaxy S27 Pro 有望采用与 Galaxy S27 Ultra 相同的 M16 OLED 面板，并配备超窄边框设计。 IT之家查询公开资料，M16 是三星显示（Samsung Display）为 Galaxy S 系列旗舰手机准备的新一代 OLED 发光材料，1% 窗口局部峰值亮度可达 10,000 nits，全屏亮度约 2,800 尼特。 M16 是三星第二代无偏光片（polarizer-free）OLED，官方称功耗比上一代",
+     "source": "IT之家",
+     "zh": "曝三星 Galaxy S27 Pro 手机采用 S27 Ultra 同款 M16 OLED 面板和窄边框"
     },
     {
      "title": "原岚图汽车董事长卢放履新，出任东风本田董事长",
@@ -1840,14 +1856,6 @@ window.INDUSTRY_DATA = {
      "summary": "Emily Birnbaum / Bloomberg : Letter: Nvidia's board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang's return &nbsp; &mdash;&nbsp; Treasury Secretary Scott Bessent spoke to Nvidia Corp.'s board while the firm weighed reinst",
      "source": "Techmeme",
      "zh": "信件：Nvidia 董事会告诉参议员布克，斯科特·贝森特 (Scott Bessent) 和国家情报总监杰伊·克莱顿 (Jay Clayton) 向其谈论了国家安全问题，而英伟达则在权衡黄仁勋的回归 (Emily Birnbaum/Bloomberg)"
-    },
-    {
-     "title": "三星加快步伐：旗舰 S27 系列手机尚未发布，“青春”版 S27 FE 已在路上",
-     "link": "https://www.ithome.com/1/044/353.htm",
-     "pubDate": "Fri, 18 Dec 2026 23:09:07 GMT",
-     "summary": "IT之家 12 月 19 日消息，科技媒体 SammyGuru 昨日（12 月 18 日）发布博文，通过挖掘海关记录， 发现了三星 Galaxy S27 FE 手机的踪迹，暗示三星正在推动该手机研发工作。 根据海关记录信息，三星 Galaxy S27 FE 手机最早可以追溯到今年 10 月，手机型号为 SM-S751U，从后缀“U”来看，对应美版 Galaxy S27 FE 手机。FE 后缀代表“Fan Edition”（粉丝版），国内也常称其为“青春版”。 外媒称在 Galaxy S27 系列尚未发布的情况下，三星已火速启动 Galaxy S27 FE 手机研发，表明三星正在加快手机更迭节奏",
-     "source": "IT之家",
-     "zh": "三星加快步伐：旗舰 S27 系列手机尚未发布，“青春”版 S27 FE 已在路上"
     },
     {
      "title": "不要温良地走入“模范亚裔”的陷阱",
@@ -1944,14 +1952,6 @@ window.INDUSTRY_DATA = {
      "summary": "Wall Street Journal : OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made earlier in the summer &nbsp; &mdash;&nbsp; The company's previous executive overseeing safety teams clashed with some researchers over model ",
      "source": "Techmeme",
      "zh": "OpenAI 表示，其首席研究官 Mark Chen 将重新承担对公司安全团队的直接监督，推翻了今年夏天早些时候做出的决定（华尔街日报）"
-    },
-    {
-     "title": "Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine (Frederic Lardinois/The New Stack)",
-     "link": "https://www.techmeme.com/261218/p35#a261218p35",
-     "pubDate": "Fri, 18 Dec 2026 16:36:07 -0500",
-     "summary": "Frederic Lardinois / The New Stack : Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine &nbsp; &mdash;&nbsp; On Friday, Meta launched Muse Glimmer 1.5, a new dense 30B open-weight model that e",
-     "source": "Techmeme",
-     "zh": "Meta 推出了 Muse Glimmer 1.5，这是一种密集的 30B 开放权重模型，据说可以与 Haiku 5.5 竞争，并发布了 muse-inference，一种本地推理引擎（Frederic Lardinois/The New Stack）"
     },
     {
      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
@@ -2183,7 +2183,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 19:59:57 +0000",
      "summary": "Get a new Samsung Galaxy Watch for as low as $229 while there’s still time for shipping before Christmas. more…",
      "source": "9to5Google",
-     "zh": "Galaxy Watch 最后一刻优惠高达 42% 折扣"
+     "zh": "Galaxy Watch 最后一刻优惠高达 42%"
     },
     {
      "title": "Apple TV has five hit shows named TV’s best of the year",
@@ -2249,6 +2249,54 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "国盛智科：融资净买入42.74万元，融资余额1.12亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612193959631969.html",
+     "pubDate": "Sat, 19 Dec 2026 07:50:48 +0800",
+     "summary": "交易所最新数据显示，国盛智科于2026年12月18日获融资买入502.79万元，融资偿还460.05万元， 当日融资净买入42.74万元。 目前，该股融资余额1.12亿，占流通市值比例为3.03%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "国盛智科：融资净买入42.74万元，融资余额1.12亿元"
+    },
+    {
+     "title": "云涌科技：融资净偿还112.56万元，融资余额3892.97万元",
+     "link": "https://stock.eastmoney.com/news/1697,202612193959631097.html",
+     "pubDate": "Sat, 19 Dec 2026 07:50:45 +0800",
+     "summary": "交易所最新数据显示，云涌科技于2026年12月18日获融资买入292.69万元，融资偿还405.25万元， 当日融资净偿还112.56万元。 目前，该股融资余额3892.97万，占流通市值比例为1.93%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "云涌科技：融资净偿还112.56万元，融资余额3892.97万元"
+    },
+    {
+     "title": "天和磁材：融资净偿还242.46万元，融资余额1.63亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612193959630667.html",
+     "pubDate": "Sat, 19 Dec 2026 07:50:45 +0800",
+     "summary": "交易所最新数据显示，天和磁材于2026年12月18日获融资买入340.09万元，融资偿还582.55万元， 当日融资净偿还242.46万元。 目前，该股融资余额1.63亿，占流通市值比例为4.81%。 该股当日融券卖出4300股，融券偿还7900股， 融券净偿还3600股。 目前，该股融券余量3.37万股，融券余额90.35万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承",
+     "source": "东方财富股票",
+     "zh": "天和磁材：融资净偿还242.46万元，融资余额1.63亿元"
+    },
+    {
+     "title": "中铁工业：融资净买入15.69万元，融资余额5.33亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612193959630441.html",
+     "pubDate": "Sat, 19 Dec 2026 07:50:45 +0800",
+     "summary": "交易所最新数据显示，中铁工业于2026年12月18日获融资买入472.24万元，融资偿还456.55万元， 当日融资净买入15.69万元。 目前，该股融资余额5.33亿，占流通市值比例为3.54%。 该股当日融券卖出1.18万股，融券偿还1.09万股， 融券净卖出900股。 目前，该股融券余量46.01万股，融券余额312.41万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈",
+     "source": "东方财富股票",
+     "zh": "中铁工业：融资净买入15.69万元，融资余额5.33亿元"
+    },
+    {
+     "title": "科捷智能：融资净偿还43.33万元，融资余额6253.76万元",
+     "link": "https://stock.eastmoney.com/news/1697,202612193959629929.html",
+     "pubDate": "Sat, 19 Dec 2026 07:50:35 +0800",
+     "summary": "交易所最新数据显示， 科捷智能 于2026年12月18日获融资买入452.15万元，融资偿还495.48万元， 当日融资净偿还43.33万元。 目前，该股融资余额6253.76万，占流通市值比例为2.39%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "科捷智能：融资净偿还43.33万元，融资余额6253.76万元"
+    },
+    {
+     "title": "萤石网络：融资净偿还547.11万元，融资余额1.66亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612193959629641.html",
+     "pubDate": "Sat, 19 Dec 2026 07:50:28 +0800",
+     "summary": "交易所最新数据显示， 萤石网络 于2026年12月18日获融资买入1040.47万元，融资偿还1587.58万元， 当日融资净偿还547.11万元。 目前，该股融资余额1.66亿，占流通市值比例为0.67%。 该股当日融券卖出3900股，融券偿还2600股， 融券净卖出1300股。 目前，该股融券余量17.56万股，融券余额549.86万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部",
+     "source": "东方财富股票",
+     "zh": "萤石网络：融资净偿还547.11万元，融资余额1.66亿元"
+    },
     {
      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
@@ -2394,14 +2442,6 @@ window.INDUSTRY_DATA = {
      "zh": "Opportunity Bancorp 任命 Darryl Rensmon 为首席执行官"
     },
     {
-     "title": "全球市场：美股三大指数集体收涨 纳指涨近2% Anthropic大涨逾12%",
-     "link": "https://stock.eastmoney.com/news/11784,202612193959486346.html",
-     "pubDate": "Sat, 19 Dec 2026 06:15:59 +0800",
-     "summary": "美股市场： 美股三大指数12月18日收盘全线上涨。截至收盘，道琼斯工业平均指数比前一交易日上涨600.84点，收于49574.63点，涨幅为1.23%； 标准普尔 500种股票指数上涨104.73点，收于7301.33点，涨幅为1.46%； 纳斯达克 综合 指数上涨468.0点，收于24888.18点，涨幅为1.92%。 本周，道指累涨1.19%，纳指累涨5.51%，标普500指数累涨3.33%。 大型科技股普涨， Anthropic 大涨超12%、股价续创 历史新高 ，总市值突破2万亿美元、位居全球第七， 公司将于下周 被 正式纳入 纳斯达克 100指数，跟踪该指数的基金预计将被动买入约19",
-     "source": "东方财富资讯",
-     "zh": "全球市场：美股三大指数集体收涨 纳指涨近2% Anthropic大涨逾12%"
-    },
-    {
      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
      "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
      "pubDate": "Fri, 18 Dec 2026 22:13:40 GMT",
@@ -2448,46 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
      "source": "MarketWatch",
      "zh": "法官建议不要重新安排娱乐性大麻的上市时间后，大麻库存下跌"
-    },
-    {
-     "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-     "link": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-     "pubDate": "Fri, 18 Dec 2026 16:12:39 -0500",
-     "summary": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
-     "source": "SEC",
-     "zh": "SEC 废除 NMS 规则 611 和 610(e)"
-    },
-    {
-     "title": "美国众议院民主党领袖公布新一届国会议程",
-     "link": "https://finance.eastmoney.com/news/1351,202612193959485287.html",
-     "pubDate": "Sat, 19 Dec 2026 05:06:24 +0800",
-     "summary": "央视记者 当地时间12月18日获悉，美国国会众议院民主党领袖杰弗里斯公布了新一届国会开始运作后首个100小时的议程，包括撤销共和党对医疗补助计划的削减措施、结束对伊朗战事以及废除美政府实施的关税措施等。 杰弗里斯预计将于2027年1月3日新一届国会开启后出任众议院议长。他表示，民主党掌控众议院后首月的工作重点还包括恢复《平价医疗法案》下的医保税收抵免、推进 人工智能 “权利法案”等。 此外，民主党计划在新一届国会首个100天内推动提高联邦最低工资、扩大儿童税收抵免，以及撤销共和党对食品援助项目的削减措施。 （文章来源：央视新闻客户端）",
-     "source": "东方财富资讯",
-     "zh": "美国众议院民主党领袖公布新一届国会议程"
-    },
-    {
-     "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
-     "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
-     "pubDate": "Fri, 18 Dec 2026 20:44:52 GMT",
-     "summary": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
-     "source": "Financial Times",
-     "zh": "凯文·沃什 (Kevin Warsh) 对抗通胀的斗争对华尔街来说意味着“严厉的爱”"
-    },
-    {
-     "title": "Bunq wins regulatory green light in Canada",
-     "link": "https://www.finextra.com/newsarticle/48919/bunq-wins-regulatory-green-light-in-canada?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Fri, 18 Dec 2026 18:49:00 GMT",
-     "summary": "Dutch neobank bunq is preparing to enter the Canadian market having cleared its first regulatory hurdles in the country.",
-     "source": "Finextra",
-     "zh": "Bunq 获得加拿大监管许可"
-    },
-    {
-     "title": "供给收缩预期升温 电池级碳酸锂价格迎阶段性修复",
-     "link": "http://www.eeo.com.cn/2026/1219/1131733.shtml",
-     "pubDate": "Sat, 19 Dec 2026 01:52:30 +0800",
-     "summary": "临近年末，电池级碳酸锂价格迎来一轮阶段性修复行情。据生意社数据，进入12月份，电池级碳酸锂价格先在低位震荡磨底，12月11日后逐步回升。截至12月18日，电池级碳酸锂基准价为9.15万元/吨，较12月初的8.55万元/吨上涨0.6万元/吨，涨幅约为7.02%。 回顾今年以来的价格走势，电池级碳酸锂价格呈现“前高后低”特征。上半年，在海外锂矿政策扰动、储能与动力电池需求共振之下，价格持续抬升，于5月中旬触及年内高点。自6月...",
-     "source": "经济观察网",
-     "zh": "供给收缩预期升温 电池级碳酸锂价格迎阶段性修复"
     }
    ]
   },
@@ -2519,7 +2519,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 18:22:53 +0000",
      "summary": "The Live Science app is free to download, so give it a try now!",
      "source": "Live Science",
-     "zh": "使用我们的新应用程序随时随地获取您最喜爱的实时科学故事"
+     "zh": "使用我们的新应用程序随时随地获取您最喜欢的实时科学故事"
     },
     {
      "title": "White-tailed deer could help Rudolph pull Santa’s sleigh",
@@ -2711,7 +2711,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 16 Dec 2026 16:00:00 +0000",
      "summary": "A material made of lanthanum, scandium and hydrogen is superconducting at record-high temperatures, three teams report.",
      "source": "Science News",
-     "zh": "一种新的超导体在接近零摄氏度的温度下工作"
+     "zh": "一种新型超导体在接近零摄氏度的温度下工作"
     },
     {
      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",

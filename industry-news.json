@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/19 05:32:19",
+ "generated_at": "2026/12/19 05:52:17",
  "recent_days": 7,
  "industries": [
   {
@@ -257,6 +257,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)",
+     "link": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec/",
+     "pubDate": "Fri, 18 Dec 2026 21:49:00 +0000",
+     "summary": "Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bo",
+     "source": "Semiconductor Engineering",
+     "zh": "Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)"
+    },
+    {
      "title": "Spain Creates One Semiconductor Company Every Month",
      "link": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/",
      "pubDate": "Fri, 18 Dec 2026 21:00:00 +0000",
@@ -487,14 +495,6 @@
      "summary": "Precise Validation for Your Electronics Design. Discover how material characterization can inform decision-making for more reliable electronics, from PSAs and TIMs to materials used in flexible circuits. Optimize processing and assembly conditions Streamline product development with informed materia",
      "source": "EE Times",
      "zh": "De-Risk Electronics Design with Material Characterization"
-    },
-    {
-     "title": "Could Hardwired Hardware Pause Frontier AI Development?",
-     "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
-     "pubDate": "Thu, 17 Dec 2026 14:00:01 +0000",
-     "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry lead",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "Could Hardwired Hardware Pause Frontier AI Development?"
     }
    ]
   },
@@ -504,6 +504,30 @@
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "Yorkshire steelwork manufacturer Tadweld invests in technology as orders approach £3 million",
+     "link": "https://roboticsandautomationnews.com/2026/12/18/yorkshire-steelwork-manufacturer-tadweld-invests-in-technology-as-orders-approach-3-million/108967/",
+     "pubDate": "Fri, 18 Dec 2026 21:34:16 +0000",
+     "summary": "Yorkshire steelwork manufacturer Tadweld is investing in manufacturing technology and exploring the use of artificial intelligence as the company prepares to fulfill almost £3 million in contracts secured for 2027. The Tadcaster-based fabrication specialist has begun an AI project through Made Smart",
+     "source": "Robotics & Automation",
+     "zh": "Yorkshire steelwork manufacturer Tadweld invests in technology as orders approach £3 million"
+    },
+    {
+     "title": "Hai Robotics marks 10 years in warehouse automation",
+     "link": "https://roboticsandautomationnews.com/2026/12/18/hai-robotics-marks-10-years-in-warehouse-automation/108966/",
+     "pubDate": "Fri, 18 Dec 2026 21:32:52 +0000",
+     "summary": "When the three founders of Hai Robotics began working together a decade ago, they were investigating robots for rehabilitation and elderly care rather than designing warehouse automation systems. A visit to a friend’s warehouse, followed by visits to 30 warehouses in Beijing, persuaded them that log",
+     "source": "Robotics & Automation",
+     "zh": "Hai Robotics marks 10 years in warehouse automation"
+    },
+    {
+     "title": "Grip Robotics raises $3 million to develop robotic waste sorting systems",
+     "link": "https://roboticsandautomationnews.com/2026/12/18/grip-robotics-raises-3-million-to-develop-robotic-waste-sorting-systems/108965/",
+     "pubDate": "Fri, 18 Dec 2026 21:31:53 +0000",
+     "summary": "Swiss start-up Grip Robotics has raised $3 million in pre-seed funding to develop robotic systems that remove plastic contamination from organic waste. The round was co-led by VitaminºC and Movens Capital, with participation from Y Combinator, vastpoint, REALR and angel investors. Grip is working wi",
+     "source": "Robotics & Automation",
+     "zh": "Grip Robotics raises $3 million to develop robotic waste sorting systems"
+    },
     {
      "title": "GUMA Robots introduces software for autonomous industrial robot fleets",
      "link": "https://roboticsandautomationnews.com/2026/12/18/guma-robots-introduces-software-for-autonomous-industrial-robot-fleets/108954/",
@@ -535,30 +559,6 @@
      "summary": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help. The post Boston Dynamics targets 2x speed improvement after Atlas pilot appeared first on The Robot Report .",
      "source": "The Robot Report",
      "zh": "Boston Dynamics targets 2x speed improvement after Atlas pilot"
-    },
-    {
-     "title": "HYPRLABS introduces Roobot! for roads, sidewalks and restaurants",
-     "link": "https://roboticsandautomationnews.com/2026/12/18/hyprlabs-introduces-roobot-for-roads-sidewalks-and-restaurants/108951/",
-     "pubDate": "Fri, 18 Dec 2026 20:42:21 +0000",
-     "summary": "HYPRLABS, a robotics startup co-founded by Tim Kentley Klay, who previously co-founded Zoox, has unveiled Roobot!, a two-wheeled delivery robot designed to operate on streets and sidewalks as well as inside buildings. Introduced at SHACK15 in San Francisco on December 10, the robot combines a road-g",
-     "source": "Robotics & Automation",
-     "zh": "HYPRLABS introduces Roobot! for roads, sidewalks and restaurants"
-    },
-    {
-     "title": "The Paycheck Math Behind Texas Affordability: A Factory-Shift Guide to Low-Cost Cities",
-     "link": "https://roboticsandautomationnews.com/2026/12/18/the-paycheck-math-behind-texas-affordability-a-factory-shift-guide-to-low-cost-cities/108947/",
-     "pubDate": "Fri, 18 Dec 2026 20:11:38 +0000",
-     "summary": "Most people hunting for a cheap place to live in Texas make the same mistake: they compare rent prices like they’re comparing gas stations. Cheap is cheap, right? Wrong. A $900 rent in one town can cost you more every month than a $1,150 rent two hours away, once utilities, drive time, and the jobs ",
-     "source": "Robotics & Automation",
-     "zh": "The Paycheck Math Behind Texas Affordability: A Factory-Shift Guide to Low-Cost Cities"
-    },
-    {
-     "title": "Why Rapid Product Testing Matters in Competitive Manufacturing Industries",
-     "link": "https://roboticsandautomationnews.com/2026/12/18/why-rapid-product-testing-matters-in-competitive-manufacturing-industries/108944/",
-     "pubDate": "Fri, 18 Dec 2026 19:46:14 +0000",
-     "summary": "A design flaw found on the production line can wipe out a quarter’s margin and push a launch past the window that mattered. Late changes mean new tooling, scrapped parts, and another round of approvals. The real challenge is building a process that finds those flaws while a fix still costs hours, no",
-     "source": "Robotics & Automation",
-     "zh": "Why Rapid Product Testing Matters in Competitive Manufacturing Industries"
     },
     {
      "title": "Congratulations to the IEEE RAS Humanoids 2026 award winners",
@@ -649,6 +649,22 @@
    "total": 5,
    "items": [
     {
+     "title": "BMW drops another gas car as its Neue Klasse EVs roll out",
+     "link": "https://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/",
+     "pubDate": "Fri, 18 Dec 2026 21:41:20 +0000",
+     "summary": "BMW is making more changes to its lineup as it prepares for a new generation of vehicles, with another gas-powered model now being phased out. more…",
+     "source": "Electrek",
+     "zh": "BMW drops another gas car as its Neue Klasse EVs roll out"
+    },
+    {
+     "title": "Connecticut just turned its lampposts into EV chargers",
+     "link": "https://electrek.co/2026/12/18/connecticut-just-turned-its-lampposts-into-ev-chargers/",
+     "pubDate": "Fri, 18 Dec 2026 21:34:49 +0000",
+     "summary": "Lampposts in nine Connecticut communities are now doing double duty as EV chargers. more…",
+     "source": "Electrek",
+     "zh": "Connecticut just turned its lampposts into EV chargers"
+    },
+    {
      "title": "Podcast: Tesla’s strange week, Rivian expands R2, EV tax credit making comeback, and more",
      "link": "https://electrek.co/2026/12/18/podcast-teslas-strange-week-rivian-expands-r2-ev-tax-credit-making-comeback-and-more/",
      "pubDate": "Fri, 18 Dec 2026 20:45:07 +0000",
@@ -687,22 +703,6 @@
      "summary": "Subaru is preparing to unveil a new electric SUV, and it looks like the brand isn’t leaving its outdoorsy roots behind. more…",
      "source": "Electrek",
      "zh": "Subaru’s next electric SUV looks ready to get dirty"
-    },
-    {
-     "title": "Hyundai’s new Santa Fe Hybrid paves the way for something even more electric",
-     "link": "https://electrek.co/2026/12/18/hyundais-new-santa-fe-hybrid-more-electric/",
-     "pubDate": "Fri, 18 Dec 2026 17:10:56 +0000",
-     "summary": "Hyundai is making the Santa Fe more efficient with its latest hybrid system, but that’s just the beginning. A new extended-range EV Santa Fe is on the way with a targeted combined range of more than 600 miles. more…",
-     "source": "Electrek",
-     "zh": "Hyundai’s new Santa Fe Hybrid paves the way for something even more electric"
-    },
-    {
-     "title": "Push for $3,500 EV incentives in up to 10 more states is the wrong fix",
-     "link": "https://electrek.co/2026/12/18/state-ev-incentives-3500-mike-murphy-wrong-approach/",
-     "pubDate": "Fri, 18 Dec 2026 16:19:51 +0000",
-     "summary": "The lobbying group that helped California launch its $3,500 EV rebate now wants the same incentive in eight to 10 more states next year, starting with Michigan and Texas. It’s an attempt to replace the $7,500 federal tax credit, which sent US EV sales down 46% in a single quarter when it disappeared",
-     "source": "Electrek",
-     "zh": "Push for $3,500 EV incentives in up to 10 more states is the wrong fix"
     },
     {
      "title": "Colorado Boosts EV Purchase Incentives To Up To $7,500—If You're Lucky",
@@ -849,6 +849,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+     "pubDate": "Fri, 18 Dec 2026 15:30:00 -0600",
+     "summary": "Yemen's Houthis claimed attacks on two Saudi oil refineries, two power stations, and a natural gas plant on Friday. Saudi Arabia has confirmed an attack on an electricity distribution station in Jazan, but has not reported damage to either refinery or the gas plant. The group targeted a refinery and",
+     "source": "OilPrice",
+     "zh": "Houthis Claim Attacks on Two Saudi Oil Refineries"
+    },
+    {
      "title": "The Question Man’s Uncomfortable Truths About the Future of Energy",
      "link": "https://oilprice.com/Energy/Energy-General/The-Question-Mans-Uncomfortable-Truths-About-the-Future-of-Energy.html",
      "pubDate": "Fri, 18 Dec 2026 14:00:00 -0600",
@@ -913,18 +921,10 @@
      "zh": "France-Ireland electricity interconnector retains late 2028 delivery target, after EU grant action"
     },
     {
-     "title": "Russia’s Subsidies for Fuel Producers Double to Record High",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Subsidies-for-Fuel-Producers-Double-to-Record-High.html",
-     "pubDate": "Fri, 18 Dec 2026 10:30:00 -0600",
-     "summary": "Russia is set to pay record-high annual subsidies to its fuel producers, more than double the 2025 expense, while its fuel production has been hit by incessant Ukrainian drone strikes. Russia has a so-called damper mechanism as a form of fuel subsidy. Under this mechanism in place since 2019, oil re",
-     "source": "OilPrice",
-     "zh": "Russia’s Subsidies for Fuel Producers Double to Record High"
-    },
-    {
      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
      "link": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
      "pubDate": "Fri, 18 Dec 2026 11:12:41 -0500",
-     "summary": "The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
+     "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
      "source": "Utility Dive",
      "zh": "New York, other states sue Trump administration over $1.22B offshore wind buyback"
     },
@@ -945,12 +945,12 @@
      "zh": "German Bundesrat approves 2027 renewables law and grid package"
     },
     {
-     "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
+     "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
      "link": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
      "pubDate": "Fri, 18 Dec 2026 10:13:01 -0500",
-     "summary": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Backed by Google, it&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
+     "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
      "source": "Utility Dive",
-     "zh": "Construction begins on large gas plant with carbon capture, possibly a US first"
+     "zh": "Construction begins on large gas plant with carbon capture, possibly a first in the US"
     },
     {
      "title": "Manufacturing round-up: Midsummer equipment order, SolarMax manufacturing plant and Mission Solar, Tongwei new modules",
@@ -1753,6 +1753,22 @@
    "total": 18,
    "items": [
     {
+     "title": "OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company&apos;s safety teams, reversing a decision made earlier in the summer (Wall Street Journal)",
+     "link": "https://www.techmeme.com/261218/p36#a261218p36",
+     "pubDate": "Fri, 18 Dec 2026 16:45:02 -0500",
+     "summary": "Wall Street Journal : OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made earlier in the summer &nbsp; &mdash;&nbsp; The company's previous executive overseeing safety teams clashed with some researchers over model ",
+     "source": "Techmeme",
+     "zh": "OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company&apos;s safety teams, reversing a decision made earlier in the summer (Wall Street Journal)"
+    },
+    {
+     "title": "Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine (Frederic Lardinois/The New Stack)",
+     "link": "https://www.techmeme.com/261218/p35#a261218p35",
+     "pubDate": "Fri, 18 Dec 2026 16:36:07 -0500",
+     "summary": "Frederic Lardinois / The New Stack : Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine &nbsp; &mdash;&nbsp; On Friday, Meta launched Muse Glimmer 1.5, a new dense 30B open-weight model that e",
+     "source": "Techmeme",
+     "zh": "Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine (Frederic Lardinois/The New Stack)"
+    },
+    {
      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
      "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
      "pubDate": "Fri, 18 Dec 2026 21:06:44 +0000",
@@ -1772,7 +1788,7 @@
      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
      "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
      "pubDate": "Fri, 18 Dec 2026 20:56:56 +0000",
-     "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 16 # Comments: 3",
+     "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 38 # Comments: 3",
      "source": "Hacker News",
      "zh": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key"
     },
@@ -1780,7 +1796,7 @@
      "title": "New versions of CockroachDB are going to be closed source",
      "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
      "pubDate": "Fri, 18 Dec 2026 20:50:26 +0000",
-     "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 19 # Comments: 7",
+     "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 43 # Comments: 33",
      "source": "Hacker News",
      "zh": "New versions of CockroachDB are going to be closed source"
     },
@@ -1820,17 +1836,9 @@
      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
      "link": "https://github.com/V3sr/chonk.cpp",
      "pubDate": "Fri, 18 Dec 2026 19:57:18 +0000",
-     "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 70 # Comments: 17",
+     "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 84 # Comments: 27",
      "source": "Hacker News",
      "zh": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)"
-    },
-    {
-     "title": "A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain&apos;s TOT Power Control was based on \"speculation\" (Blake Brittain/Reuters)",
-     "link": "https://www.techmeme.com/261218/p30#a261218p30",
-     "pubDate": "Fri, 18 Dec 2026 14:51:03 -0500",
-     "summary": "Blake Brittain / Reuters : A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain's TOT Power Control was based on &ldquo;speculation&rdquo; &nbsp; &mdash;&nbsp; Apple (AAPL.O) has convinced a Delaware federal judge to reduce a $110.7 million ver",
-     "source": "Techmeme",
-     "zh": "A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain&apos;s TOT Power Control was based on \"speculation\" (Blake Brittain/Reuters)"
     },
     {
      "title": "Foxfire is the key to this wooden necklace's green glow",
@@ -1839,14 +1847,6 @@
      "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
      "source": "Ars Technica",
      "zh": "Foxfire is the key to this wooden necklace's green glow"
-    },
-    {
-     "title": "Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea&apos;s TraderTraitor (Ben Weiss/Bloomberg)",
-     "link": "https://www.techmeme.com/261218/p29#a261218p29",
-     "pubDate": "Fri, 18 Dec 2026 14:40:01 -0500",
-     "summary": "Ben Weiss / Bloomberg : Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea's TraderTraitor &nbsp; &mdash;&nbsp; In mid-October, just weeks before hackers stole $6.3 billion from the crypto exchange Binance, a",
-     "source": "Techmeme",
-     "zh": "Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea&apos;s TraderTraitor (Ben Weiss/Bloomberg)"
     },
     {
      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
@@ -1860,7 +1860,7 @@
      "title": "M 7.1 – East of Hokkaido, Japan",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
      "pubDate": "Fri, 18 Dec 2026 18:48:12 +0000",
-     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 123 # Comments: 22",
+     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 127 # Comments: 22",
      "source": "Hacker News",
      "zh": "M 7.1 – East of Hokkaido, Japan"
     },
@@ -1876,7 +1876,7 @@
      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
      "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
      "pubDate": "Fri, 18 Dec 2026 18:20:59 +0000",
-     "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 225 # Comments: 43",
+     "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 234 # Comments: 50",
      "source": "Hacker News",
      "zh": "British tax agency was hacked and never told 8.5M people their data was stolen"
     },
@@ -1884,7 +1884,7 @@
      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
      "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
      "pubDate": "Fri, 18 Dec 2026 18:16:57 +0000",
-     "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 77 # Comments: 42",
+     "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 83 # Comments: 46",
      "source": "Hacker News",
      "zh": "Major US retailers pull AI chatbot toys after troubling consumer tests"
     },
@@ -2000,6 +2000,30 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Pixelated 129: Gemini, now for your face",
+     "link": "https://9to5google.com/2026/12/18/pixelated-129-gemini-now-for-your-face/",
+     "pubDate": "Fri, 18 Dec 2026 21:45:31 +0000",
+     "summary": "Welcome to Pixelated episode 128. This week, Abner discusses his time with Google’s new Intelligent Eyewear platform after two weeks with a pair of audio-only glasses. Enjoy the show? You can listen to our weekly members-only Pixelated Pro bonus episode by signing up for 9to5Google Pro for just $5 p",
+     "source": "9to5Google",
+     "zh": "Pixelated 129: Gemini, now for your face"
+    },
+    {
+     "title": "WhatsApp is testing a welcome redesign of its chat bar on iOS",
+     "link": "https://9to5mac.com/2026/12/18/whatsapp-is-testing-a-welcome-redesign-of-its-chat-bar-on-ios/",
+     "pubDate": "Fri, 18 Dec 2026 21:34:12 +0000",
+     "summary": "Following WhatsApp’s gradual adoption of Liquid Glass across several elements of its interface, the app is now working on a revamped message composer. Here are the details. more…",
+     "source": "9to5Mac",
+     "zh": "WhatsApp is testing a welcome redesign of its chat bar on iOS"
+    },
+    {
+     "title": "Possible Samsung Galaxy S27 FE evidence surfaces, but details are still a mystery",
+     "link": "https://www.androidauthority.com/galaxy-s27-fe-trade-records-3748470/",
+     "pubDate": "Fri, 18 Dec 2026 21:28:54 +0000",
+     "summary": "Could this be the Galaxy S27 FE?",
+     "source": "Android Authority",
+     "zh": "Possible Samsung Galaxy S27 FE evidence surfaces, but details are still a mystery"
+    },
     {
      "title": "Anthropic is pulling further ahead in LLM revenue",
      "link": "https://www.gsmarena.com/anthropic_is_pulling_further_ahead_in_llm_revenue-news-75983.php",
@@ -2153,14 +2177,6 @@
      "zh": "HomeKit Weekly: Kick off your smart home in 2027 with the Onvis Matter smart plug"
     },
     {
-     "title": "Raycast’s new Mac app works with the Claude or ChatGPT subscription you already have",
-     "link": "https://9to5mac.com/2026/12/18/raycast-agents-mac-claude-code-codex/",
-     "pubDate": "Fri, 18 Dec 2026 19:24:24 +0000",
-     "summary": "Raycast Agents is a new Mac app that lets you switch between Claude Code and Codex without starting a new conversation. The makers of the popular Spotlight alternative have released a separate Mac app for longer tasks. Meanwhile, Raycast for iOS added Clipboard History in the latest update. more…",
-     "source": "9to5Mac",
-     "zh": "Raycast’s new Mac app works with the Claude or ChatGPT subscription you already have"
-    },
-    {
      "title": "Last-minute tech gifts that will still arrive in time for Christmas",
      "link": "https://www.engadget.com/2350836/last-minute-tech-gifts-for-christmas-delivery/",
      "pubDate": "Fri, 18 Dec 2026 19:09:19 +0000",
@@ -2175,14 +2191,6 @@
      "summary": "Joining the ongoing all-time lows on Fitbit Air and Fitbit Edge and the up to $450 price drops on Google Pixel 11 Pro XL , we have now collected Friday’s best Android game and app deals. Starting off with a rare discount on Rockstar’s Red Dead Redemption, there are also some notable discounts live o",
      "source": "9to5Google",
      "zh": "Friday’s Android app deals and freebies:  Red Dead Redemption, Thronefall, Project Neon, more"
-    },
-    {
-     "title": "Motorola’s Razr Flex 27 stars in its best real-life images yet",
-     "link": "https://www.androidauthority.com/motorola-razr-flex-27-real-life-images-leak-3748405/",
-     "pubDate": "Fri, 18 Dec 2026 18:31:37 +0000",
-     "summary": "Motorola might even throw in a matching protective case.",
-     "source": "Android Authority",
-     "zh": "Motorola’s Razr Flex 27 stars in its best real-life images yet"
     },
     {
      "title": "iQOO is joining the wide screen craze, new rumor claims",
@@ -2225,14 +2233,6 @@
      "zh": "Google Pixel Tablet 2’s stylus and keyboard were clearly almost finished when they were killed [Gallery]"
     },
     {
-     "title": "Galaxy S26 Ultra long-term look: The year Samsung settled [Video]",
-     "link": "https://9to5google.com/2026/12/18/galaxy-s26-ultra-long-term-look-the-year-samsung-settled-video/",
-     "pubDate": "Fri, 18 Dec 2026 17:00:00 +0000",
-     "summary": "The de facto flag bearer for Android is, and likely always will be, Samsung, but after almost a year, just how good has the Galaxy S26 Ultra really been? more…",
-     "source": "9to5Google",
-     "zh": "Galaxy S26 Ultra long-term look: The year Samsung settled [Video]"
-    },
-    {
      "title": "Saint Laurent and Polaroid quietly released a $1000 Polaroid SX-70",
      "link": "https://www.dpreview.com/news/saint-laurent-wraps-a-polaroid-sx-70-in-suede-for-a-luxury-collaboration/",
      "pubDate": "Fri, 18 Dec 2026 16:03:54 +0000",
@@ -2249,108 +2249,140 @@
    "total": 13,
    "items": [
     {
-     "title": "Virtus Equity & Convertible Income Fund declares $1.011 dividend",
-     "link": "https://seekingalpha.com/news/4684784-virtus-equity-and-convertible-income-fund-declares-1_011-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 16:27:47 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Virtus Equity & Convertible Income Fund declares $1.011 dividend"
+     "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+     "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+     "pubDate": "Fri, 18 Dec 2026 21:47:00 GMT",
+     "summary": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
+     "source": "MarketWatch",
+     "zh": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards"
     },
     {
-     "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-     "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-     "pubDate": "Fri, 18 Dec 2026 21:27:34 GMT",
-     "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+     "title": "NuScale Power climbs 16% alongside broader market gains",
+     "link": "https://seekingalpha.com/news/4684748-nuscale-power-climbs-16-percent-alongside-broader-market-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 16:46:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "NuScale Power climbs 16% alongside broader market gains"
+    },
+    {
+     "title": "Totec Resources prices C$100,200 non-brokered private placement",
+     "link": "https://seekingalpha.com/news/4684788-totec-resources-prices-c100200-non-brokered-private-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 16:44:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Totec Resources prices C$100,200 non-brokered private placement"
+    },
+    {
+     "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+     "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+     "pubDate": "Fri, 18 Dec 2026 21:44:21 GMT",
+     "summary": "",
      "source": "CNBC",
-     "zh": "Micron offers year-end reassurance on AI buildout. But skepticism remains"
+     "zh": "Anthropic soars 12% to close above $2 trillion market cap for the first time"
     },
     {
-     "title": "Grandstand gets Nasdaq noncompliance notice",
-     "link": "https://seekingalpha.com/news/4684777-grandstand-gets-nasdaq-noncompliance-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 16:26:36 -0500",
+     "title": "美债期权市场现创纪录看涨交易：押注10年期美债收益率一个多月内跌破4%！",
+     "link": "https://wallstreetcn.com/articles/3788477",
+     "pubDate": "Sat, 19 Dec 2026 05:43:15 +0800",
+     "summary": "就在10年期美债收益率再度逼近5%关口之际，一笔押注其在明年1月美联储议息会议前跌破4%的看涨交易，一跃成为本周美债期权市场最热门的押注之一。 芝商所（CME）数据显示，本周， 投资者对三份将于2027年1月22日到期的10年期美债期货看涨期权需求激增，距离美联储公布明年首次利率决议仅有五天。 截至周四，这三份期权的未平仓合约数量位居同类合约前三，其行权价所对应的10年期美债收益率较当前接近5%的水平低约110个基点。 这笔交易推动10年期美债期货期权未平仓合约数量创下至少自2007年有数据记录以来的最大单日增幅，几乎是此前纪录的两倍。 近期，押注美债大幅反弹的交易日益受到追捧。投资者一方面担",
+     "source": "华尔街见闻",
+     "zh": "美债期权市场现创纪录看涨交易：押注10年期美债收益率一个多月内跌破4%！"
+    },
+    {
+     "title": "美国总统特朗普：必须理顺与韩国的贸易逆差如果无法谈成，我们将不得不离开韩国",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959495550.html",
+     "pubDate": "Sat, 19 Dec 2026 05:41:29 +0800",
+     "summary": "美国总统特朗普：必须理顺与韩国的贸易逆差。如果无法谈成，我们将不得不离开韩国。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国总统特朗普：必须理顺与韩国的贸易逆差如果无法谈成，我们将不得不离开韩国"
+    },
+    {
+     "title": "Nasdaq jumps ~6% for the week as tech stocks lead rally",
+     "link": "https://seekingalpha.com/news/4684790-nasdaq-jumps-6-for-the-week-as-tech-stocks-lead-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 16:41:25 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Grandstand gets Nasdaq noncompliance notice"
+     "zh": "Nasdaq jumps ~6% for the week as tech stocks lead rally"
     },
     {
-     "title": "Centrus Energy climbs 8% amid broader market upswing",
-     "link": "https://seekingalpha.com/news/4684762-centrus-energy-climbs-8-percent-amid-broader-market-upswing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 16:26:33 -0500",
+     "title": "美国总统特朗普表示 通过代表与英伟达CEO黄仁勋交谈",
+     "link": "https://finance.eastmoney.com/news/1416,202612193959495853.html",
+     "pubDate": "Sat, 19 Dec 2026 05:40:59 +0800",
+     "summary": "美国总统特朗普表示，通过代表与 英伟达 CEO黄仁勋交谈。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国总统特朗普表示 通过代表与英伟达CEO黄仁勋交谈"
+    },
+    {
+     "title": "Totec Resources announces $0.10M non-brokered flow-through private placement offering",
+     "link": "https://seekingalpha.com/news/4684789-totec-resources-announces-010m-non-brokered-flow-through-private-placement-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 16:40:26 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Centrus Energy climbs 8% amid broader market upswing"
+     "zh": "Totec Resources announces $0.10M non-brokered flow-through private placement offering"
     },
     {
-     "title": "American Healthcare REIT declares $0.25 dividend",
-     "link": "https://seekingalpha.com/news/4684782-american-healthcare-reit-declares-0_25-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 16:26:24 -0500",
+     "title": "特朗普提及美国在韩国的军事存在",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959496563.html",
+     "pubDate": "Sat, 19 Dec 2026 05:39:52 +0800",
+     "summary": "特朗普提及美国在韩国的军事存在。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "特朗普提及美国在韩国的军事存在"
+    },
+    {
+     "title": "美国总统特朗普表示，如果无法谈成，我们将不得不离开韩国",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959496698.html",
+     "pubDate": "Sat, 19 Dec 2026 05:39:46 +0800",
+     "summary": "美国总统特朗普表示，如果无法谈成，我们将不得不离开韩国。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国总统特朗普表示，如果无法谈成，我们将不得不离开韩国"
+    },
+    {
+     "title": "美国总统特朗普：我们花在愚蠢利息上的所有钱，应该用来还债，那样我们的债务就能还清",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959495645.html",
+     "pubDate": "Sat, 19 Dec 2026 05:39:29 +0800",
+     "summary": "美国总统特朗普：我们花在愚蠢利息上的所有钱，应该用来还债，那样我们的债务就能还清。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国总统特朗普：我们花在愚蠢利息上的所有钱，应该用来还债，那样我们的债务就能还清"
+    },
+    {
+     "title": "美国总统特朗普：美联储理事库克不适合继续担任现职",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959495724.html",
+     "pubDate": "Sat, 19 Dec 2026 05:39:28 +0800",
+     "summary": "美国总统特朗普：美联储理事库克不适合继续担任现职。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国总统特朗普：美联储理事库克不适合继续担任现职"
+    },
+    {
+     "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+     "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+     "pubDate": "Fri, 18 Dec 2026 21:38:05 GMT",
+     "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
+     "source": "CNBC",
+     "zh": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing"
+    },
+    {
+     "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+     "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+     "pubDate": "Fri, 18 Dec 2026 21:37:00 GMT",
+     "summary": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
+     "source": "MarketWatch",
+     "zh": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed"
+    },
+    {
+     "title": "The European Equity Fund Inc declares $1.3718 dividend",
+     "link": "https://seekingalpha.com/news/4684787-the-european-equity-fund-inc-declares-1_3718-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 16:32:18 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "American Healthcare REIT declares $0.25 dividend"
+     "zh": "The European Equity Fund Inc declares $1.3718 dividend"
     },
     {
-     "title": "Starwood Property Trust declares $0.33 dividend",
-     "link": "https://seekingalpha.com/news/4684781-starwood-property-trust-declares-0_33-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 16:25:53 -0500",
+     "title": "Joby Aviation gains 13% as peers rally",
+     "link": "https://seekingalpha.com/news/4684760-joby-aviation-gains-13-as-peers-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 16:31:36 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Starwood Property Trust declares $0.33 dividend"
-    },
-    {
-     "title": "Lumen Technologies advances 10% alongside sector rally",
-     "link": "https://seekingalpha.com/news/4684752-lumen-technologies-advances-10-alongside-sector-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 16:24:57 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Lumen Technologies advances 10% alongside sector rally"
-    },
-    {
-     "title": "富时A50期指连续夜盘收涨0.21%",
-     "link": "https://finance.eastmoney.com/news/11233,202612193959487987.html",
-     "pubDate": "Sat, 19 Dec 2026 05:16:20 +0800",
-     "summary": "富时A50期指连续夜盘收涨0.21%，报12803点。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "富时A50期指连续夜盘收涨0.21%"
-    },
-    {
-     "title": "美国参议员斯科特要求各机构保存英伟达(NVDA.O)的记录",
-     "link": "https://stock.eastmoney.com/news/1611,202612193959487357.html",
-     "pubDate": "Sat, 19 Dec 2026 05:16:02 +0800",
-     "summary": "美国参议员斯科特要求各机构保存 英伟达 (NVDA.O)的记录。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国参议员斯科特要求各机构保存英伟达(NVDA.O)的记录"
-    },
-    {
-     "title": "美国总统特朗普：和韩国总统李在明保持良好关系",
-     "link": "https://finance.eastmoney.com/news/1351,202612193959487415.html",
-     "pubDate": "Sat, 19 Dec 2026 05:14:02 +0800",
-     "summary": "美国总统特朗普：和韩国总统李在明保持良好关系。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国总统特朗普：和韩国总统李在明保持良好关系"
-    },
-    {
-     "title": "美国总统特朗普表示 美国与加拿大的谈判仍有一段路要走",
-     "link": "https://finance.eastmoney.com/news/1959,202612193959488126.html",
-     "pubDate": "Sat, 19 Dec 2026 05:13:46 +0800",
-     "summary": "美国总统特朗普表示，美国与加拿大的谈判仍有一段路要走。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国总统特朗普表示 美国与加拿大的谈判仍有一段路要走"
-    },
-    {
-     "title": "美国总统特朗普：与加拿大的谈判仍有一段路要走",
-     "link": "https://finance.eastmoney.com/news/1351,202612193959487583.html",
-     "pubDate": "Sat, 19 Dec 2026 05:12:03 +0800",
-     "summary": "美国总统特朗普：与加拿大的谈判仍有一段路要走。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国总统特朗普：与加拿大的谈判仍有一段路要走"
-    },
-    {
-     "title": "美国总统特朗普：想解雇美联储理事库克",
-     "link": "https://finance.eastmoney.com/news/1351,202612193959487691.html",
-     "pubDate": "Sat, 19 Dec 2026 05:12:02 +0800",
-     "summary": "美国总统特朗普：想解雇美联储理事库克。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国总统特朗普：想解雇美联储理事库克"
+     "zh": "Joby Aviation gains 13% as peers rally"
     },
     {
      "title": "US stocks extend gains after one-day surge",
@@ -2409,14 +2441,6 @@
      "zh": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning"
     },
     {
-     "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
-     "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-     "pubDate": "Fri, 18 Dec 2026 19:25:48 GMT",
-     "summary": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
-     "source": "CNBC",
-     "zh": "Amazon signs deal with rival Zipline to boost drone deliveries"
-    },
-    {
      "title": "AI威胁传统加密体系，微软高管称“关乎存亡”！年内两度提前“后量子加密”部署",
      "link": "https://wallstreetcn.com/articles/3788468",
      "pubDate": "Sat, 19 Dec 2026 03:23:33 +0800",
@@ -2449,14 +2473,6 @@
      "zh": "Bunq wins regulatory green light in Canada"
     },
     {
-     "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-     "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-     "pubDate": "Fri, 18 Dec 2026 18:38:32 GMT",
-     "summary": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
-     "source": "CNBC",
-     "zh": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing"
-    },
-    {
      "title": "Warren Buffett’s will is full of information — but is it too much information?",
      "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
      "pubDate": "Fri, 18 Dec 2026 18:37:00 GMT",
@@ -2471,22 +2487,6 @@
      "summary": "Retail-focused brokerages are competing to make AI available to traders",
      "source": "Financial Times",
      "zh": "Robinhood users trading with Grok AI can opt out of human controls"
-    },
-    {
-     "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
-     "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
-     "pubDate": "Fri, 18 Dec 2026 18:25:00 GMT",
-     "summary": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.",
-     "source": "MarketWatch",
-     "zh": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up."
-    },
-    {
-     "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
-     "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
-     "pubDate": "Fri, 18 Dec 2026 18:24:00 GMT",
-     "summary": "We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been",
-     "source": "MarketWatch",
-     "zh": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do."
     }
    ]
   },

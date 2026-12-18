@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/18 10:30:54",
+ "generated_at": "2026/12/18 10:51:56",
  "recent_days": 7,
  "industries": [
   {
@@ -90,12 +90,28 @@ window.INDUSTRY_DATA = {
      "zh": "Global post-election report"
     },
     {
+     "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
+     "link": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
+     "pubDate": "Thu, 17 Dec 2026 15:00:00 +0000",
+     "summary": "Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five projects to know and what you can do for your agent stack today.",
+     "source": "KDnuggets",
+     "zh": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents"
+    },
+    {
      "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
      "link": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
      "pubDate": "Thu, 17 Dec 2026 14:14:33 +0000",
      "summary": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR Size: 321B total parameters, 8 of 288 experts active per",
      "source": "MarkTechPost",
      "zh": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model"
+    },
+    {
+     "title": "This 27B AI Coding Model Is Smaller Than 6GB",
+     "link": "https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb",
+     "pubDate": "Thu, 17 Dec 2026 13:00:00 +0000",
+     "summary": "Learn how to run Ternary Bonsai 2.5 27B locally using llama.cpp, a powerful AI coding model compressed to under 6GB with ternary quantization.",
+     "source": "KDnuggets",
+     "zh": "This 27B AI Coding Model Is Smaller Than 6GB"
     },
     {
      "title": "Seedance 2.6加入战局，视频模型卷疯，剪映却让对手成了队友",
@@ -232,22 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationshi",
      "source": "arXiv cs.AI",
      "zh": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?"
-    },
-    {
-     "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
-     "link": "https://arxiv.org/abs/2612.25198",
-     "pubDate": "Thu, 17 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical",
-     "source": "arXiv cs.AI",
-     "zh": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction"
-    },
-    {
-     "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-     "link": "https://arxiv.org/abs/2612.25217",
-     "pubDate": "Thu, 17 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical perform",
-     "source": "arXiv cs.AI",
-     "zh": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics"
     }
    ]
   },
@@ -1287,7 +1287,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 23:11:51 +0000",
      "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first perm",
      "source": "NASA",
-     "zh": "美国宇航局领导人吉恩·克兰兹将讨论月球基地任务控制"
+     "zh": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control"
     },
     {
      "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
@@ -1722,12 +1722,92 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "别急着相减，它们不是同一种机器人",
+     "link": "https://www.huxiu.com/article/4914518.html?f=rss",
+     "pubDate": "Fri, 18 Dec 2026 10:38:17 +0800",
+     "summary": "本文来自微信公众号： 具身价值链 ，作者：具身价值链 8500台vs 223套： 别急着相减，它们不是同一种机器人 证据截止2026-12-14｜主判断F4/I1/T1｜反证C3/I2 今年具身智能圈流传最广的一道算术题，大概是这样的： 国网年内规划采购8500台，而记者在ECP查到的公开采购只有223套。有人顺手做了道减法，得出“落差97%”，再配上一句“订单泡沫实锤”。 我们把这串数字的原始出处翻了一遍，发现这道题从第一步就错了。而且错得比“两个数字不是一回事”更深——很多人其实连这8500台到底装的是什么都没搞清楚。 01先看三个事实 事实一：8500台不是一个数，是三种完全不同的东西 ",
+     "source": "虎嗅",
+     "zh": "别急着相减，它们不是同一种机器人"
+    },
+    {
+     "title": "2027，重估中国芯片30年：不停奔跑，才能留在原地",
+     "link": "https://www.huxiu.com/article/4913831.html?f=rss",
+     "pubDate": "Fri, 18 Dec 2026 10:37:26 +0800",
+     "summary": "本文来自微信公众号： 腾讯科技 ，作者：冯锦锋 （《芯路》《半导体演义》系列丛书作者），编辑：苏扬，题图来自：AI生成 近期，业界都在热议代工调整的传闻，消息之所以受关注，还是源自一个老问题：过去三十年，中国芯片制造和世界最前沿的差距，到底有没有缩小？接下来还会不会继续缩小？ 其实，有一个很反直觉的答案。 先看一个数字：从2016年到2025年，中芯国际的营收占台积电的比例，十年间依次是9.9%、9.7%、9.8%、9.0%、8.6%、9.6%、9.6%、9.1%、8.9%、7.6%。 十年里，中芯的规模翻了近4倍，台积电从不到300亿美元膨胀到1200亿美元，两家都在飞奔，但那根&ldquo",
+     "source": "虎嗅",
+     "zh": "2027，重估中国芯片30年：不停奔跑，才能留在原地"
+    },
+    {
+     "title": "工信部：我国生物制造产业总规模突破 1.25 万亿元，生物发酵总产能占全球 70% 以上",
+     "link": "https://www.ithome.com/1/043/887.htm",
+     "pubDate": "Fri, 18 Dec 2026 02:36:19 GMT",
+     "summary": "IT之家 12 月 18 日消息，据央视新闻报道，2026 生物制造大会 12 月 16 日在广西南宁开幕。工业和信息化部消费品工业司在会上表示， 目前我国生物制造产业总规模已突破 1.25 万亿元，生物发酵总产能占全球 70% 以上 ，年营业收入超 50 亿元的骨干企业数量持续增多，生物制造领域上市企业超 100 家。 生物制造是利用微生物、细胞、酶等生命体或生物活性成分制造目标物质的生产方式。目前生物产品覆盖食品、药物原料、护肤品原料、化学品、新材料、能源等多个领域，已经渗透进每个人日常生活的方方面面。 目前，我国生物制造发展环境不断优化，创新能力稳步增强。 我国维生素、赖氨酸、透明质酸、",
+     "source": "IT之家",
+     "zh": "工信部：我国生物制造产业总规模突破 1.25 万亿元，生物发酵总产能占全球 70% 以上"
+    },
+    {
+     "title": "东南亚独立站红人联盟佣金给到15%，选品和备货怎么扛退货？",
+     "link": "https://www.baijing.cn/question/639498",
+     "pubDate": "Fri, 18 Dec 2026 02:34:56 +0000",
+     "summary": "菲律宾独立站做美妆工具，起量中，团队5人，月预算约1.2万美元。红人联盟佣金给15%，红人带来的订单转化率比自投广告高，但退货率也到18%，主要是刷具和化妆棉这类低价品。现在备货靠国内小批量空运，周期7天，退货回来基本报废。试过把佣金降到10%，红人发帖量直接掉一半；也试过换本地仓，但压货成本太高。卡在选品：是继续做低价高退货的引流款，还是换客单价更高、退货率低的品类？备货节奏和退货损耗怎么平衡？",
+     "source": "白鲸出海",
+     "zh": "东南亚独立站红人联盟佣金给到15%，选品和备货怎么扛退货？"
+    },
+    {
+     "title": "嘉轩智能：同期股权交易价差最高超四成，账面盈利难掩造血困境",
+     "link": "https://www.tmtpost.com/8242881.html",
+     "pubDate": "Fri, 18 Dec 2026 10:34:41 +0800",
+     "summary": "嘉轩智能多次出现同一交易日股权转让与增资价格显著分化的情形，如2024年、2025年多笔交易中价差接近25%，江铜基金同期交易价差更是达到42.2%，交易定价公允性、股权变动过程有待充分说明。",
+     "source": "钛媒体",
+     "zh": "嘉轩智能：同期股权交易价差最高超四成，账面盈利难掩造血困境"
+    },
+    {
+     "title": "小米蓝牙音箱 Pro 新增摩卡红配色：红色机身 + 香槟金镶边，到手 599 元",
+     "link": "https://www.ithome.com/1/043/878.htm",
+     "pubDate": "Fri, 18 Dec 2026 02:31:50 GMT",
+     "summary": "IT之家 12 月 18 日消息，@小米智能生态 官微宣布，小米蓝牙音箱新增“摩卡红”配色。其采用精致红色机身，香槟金镶边，强调复古高级质感。此外，其拥有 50W 功率、3D 幻彩灯光、哈曼调音加持，到手价 599 元。 京东 小米蓝牙音箱 Pro 摩卡红 599 元 直达链接 IT之家汇总该音箱主要配置信息如下： 该音箱提供 50W 功率，内置 15W 高音单元和 35W 低音单元，同时拥有哈曼卡顿专业调音。音箱内置 5200mAh 电池，可提供至高 26 小时的续航。 该音箱还支持 IP67 防水评级，经过哈曼 AudioEFX 音频软件专业调音，具备低音增强模式，还支持 2 台立体声组合",
+     "source": "IT之家",
+     "zh": "小米蓝牙音箱 Pro 新增摩卡红配色：红色机身 + 香槟金镶边，到手 599 元"
+    },
+    {
+     "title": "地平线余凯：智驾行业过度营销算力现象正在透支用户信任，呼吁算力回归真实",
+     "link": "https://www.ithome.com/1/043/877.htm",
+     "pubDate": "Fri, 18 Dec 2026 02:30:32 GMT",
+     "summary": "IT之家 12 月 18 日消息，2026 地平线技术生态大会于今日（12 月 18 日）举行，地平线创始人兼 CEO 余凯在大会上提出， 智驾行业过度营销算力现象，正在透支用户信任，呼吁算力回归真实 。 IT之家从大会获悉，余凯宣布，地平线与中国汽车芯片标准检测认证联盟，联合倡导行业采用科学严谨的算力宣传口径，地平线郑重承诺“ 未来采用 8bit 稠密算力作为统一算力口径 ”。 余凯还介绍称，地平线发布 HSD Next Version 模型参数提升至 3-5B，系统时延 100 ms。模型更大反应更快，地平线坚持以同源 HSD 基座模型驱动 L2 与 L4 技术演进。",
+     "source": "IT之家",
+     "zh": "地平线余凯：智驾行业过度营销算力现象正在透支用户信任，呼吁算力回归真实"
+    },
+    {
+     "title": "村民都没见过实物：研究人员在巴布亚新几内亚利用热成像无人机成功抓拍珍稀树袋鼠，10 天内记录 54 只",
+     "link": "https://www.ithome.com/1/043/873.htm",
+     "pubDate": "Fri, 18 Dec 2026 02:26:47 GMT",
+     "summary": "IT之家 12 月 18 日消息，据外媒 phys.org 报道，巴布亚新几内亚西北部的托里切利山脉（Torricelli Mountains）是全球唯一同时生活着三种珍惜树袋鼠（斯科特树袋鼠、金披肩树袋鼠、芬氏树袋鼠）的地区。然而这些树袋鼠基本都生活在茂密的热带雨林树冠层中，行动隐蔽且善于伪装，即使是长期居住在当地的居民，也很难亲眼见到它们。 近日，Emmeline Norris 研究团队与非营利组织 Tenkile Conservation Alliance 合作，利用搭载热成像摄像头的无人机调查当地树袋鼠种群，相应论文目前已发表于《生物多样性与保护》（Biodiversity and C",
+     "source": "IT之家",
+     "zh": "村民都没见过实物：研究人员在巴布亚新几内亚利用热成像无人机成功抓拍珍稀树袋鼠，10 天内记录 54 只"
+    },
+    {
+     "title": "广州游戏人的性价比还是太高了",
+     "link": "https://www.tmtpost.com/8244762.html",
+     "pubDate": "Fri, 18 Dec 2026 10:25:37 +0800",
+     "summary": "省钱更省心。",
+     "source": "钛媒体",
+     "zh": "广州游戏人的性价比还是太高了"
+    },
+    {
      "title": "长护险真正要买的，不是床位，而是照护时间",
      "link": "https://www.huxiu.com/article/4914514.html?f=rss",
      "pubDate": "Fri, 18 Dec 2026 10:22:46 +0800",
      "summary": "本文来自微信公众号： 交叉验证 ，作者：参验 2026年，长期护理保险迈出关键一步：中办、国办印发《关于加快建立长期护理保险制度的意见》，计划用三年左右时间基本建立制度，到2028年底基本实现全国覆盖。此前十年，试点地区从15个扩展到92个，覆盖3.08亿人，累计为超过330万失能人员提供护理服务支持。 从3.08亿参保人到全国覆盖，很容易被理解为制度接近完成。但对失能家庭而言，真正重要的问题并不是“有没有长护险”，而是“能不能获得连续、专业、负担得起的照护”。 医疗保险主要支付诊断、药品和治疗，长期护理保险面对的却是另一类需求：一个人可能已经无法独立吃饭、洗澡、如厕，却没有一种手术能让他迅速",
      "source": "虎嗅",
      "zh": "长护险真正要买的，不是床位，而是照护时间"
+    },
+    {
+     "title": "调查显示：AI 用得越顺手，打工人越怕被觉得“没本事”",
+     "link": "https://www.ithome.com/1/043/867.htm",
+     "pubDate": "Fri, 18 Dec 2026 02:21:52 GMT",
+     "summary": "IT之家 12 月 18 日消息，美国人力资源行业媒体 hrdive 昨日（12 月 17 日）发布博文，报道称最新研究显示， AI 用得越顺手，员工越担心功劳被算到 AI 头上。 该研究源于 Perceptyx 于 12 月 8 日发布的调查结果，调查时间为 2026 年 10 月 10 日至 19 日，针对北美、北欧和西欧以及澳大利亚市场，包括全职员工（1,872 人）和兼职员工（554 人）。 在价值认同方面，约六成（59%）AI 使用者认为 AI 帮助自己更好地完成工作，提升了工作表现。不过在 AI 使用体验最积极的员工中， 68% 担心使用 AI 会让他人觉得自己的工作价值降低。 另",
+     "source": "IT之家",
+     "zh": "调查显示：AI 用得越顺手，打工人越怕被觉得“没本事”"
     },
     {
      "title": "AI时代，日本又成了美国后花园？",
@@ -1744,6 +1824,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 十字路口Crossing ，作者：GaKi 「视频早就该在聊天里剪出来。」 「视频早就该在聊天里剪出来。」 今年1月，ChatCut创始人李凯文做客「十字路口Crossing」播客时说了这句话。 他做过10年广告和纪录片导演，发现一条视频最终怎么剪，取决于各个IM聊天窗口里来回的修改意见，剪辑软件在这条工作流里只负责执行。 所以他判断，AI没必要再开发一个剪辑软件，应该把聊天里的协作直接做成系统能力。 这周，ChatCut正式推出「内容工厂」，把剪辑接入了微信。 团队在微信里可以添加ChatCut机器人，在对话里发送素材、提出要求，剪好的视频直接回到对话里，确认之后还能直",
      "source": "虎嗅",
      "zh": "ChatCut 住进微信里"
+    },
+    {
+     "title": "“星际之门”迎关键进展，甲骨文给 OpenAI 建的千亿美元级数据中心配套天然气管道获批",
+     "link": "https://www.ithome.com/1/043/853.htm",
+     "pubDate": "Fri, 18 Dec 2026 02:16:03 GMT",
+     "summary": "IT之家 12 月 18 日消息，据彭博社报道，当地时间 17 日，美国政府批准建设一条天然气管道，为甲骨文计划在新墨西哥州 给 OpenAI 建设的超大型数据中心 供应发电用天然气。 美国联邦能源监管委员会批准建设全长 28.7km 的天然气管道，标志着数据中心园区建设项目“木星计划”取得关键进展。管道开发商 Energy Transfer 本月早些时候透露，Green Chile 管道项目已拿到州和地方政府要求的全部许可。 “木星计划”数据中心园区的占地面积 将超过纽约中央公园 。硅谷有没有能力建造可运行 AI 的超大型数据中心，“木星计划”成为一项重要考验。 ▲ 图源甲骨文 甲骨文此前披",
+     "source": "IT之家",
+     "zh": "“星际之门”迎关键进展，甲骨文给 OpenAI 建的千亿美元级数据中心配套天然气管道获批"
     },
     {
      "title": "The FTC and DOJ say \"reverse acquihire transactions\" are subject to mandatory antitrust review and companies must notify the federal government about them (Leah Nylen/Bloomberg)",
@@ -1770,36 +1858,12 @@ window.INDUSTRY_DATA = {
      "zh": "日本本地支付方式接入后拒付率反而涨了，备货节奏该怎么调？"
     },
     {
-     "title": "老乡鸡、大米先生、超意兴，中式快餐为什么越开越像？",
-     "link": "https://www.huxiu.com/article/4914505.html?f=rss",
-     "pubDate": "Fri, 18 Dec 2026 10:07:56 +0800",
-     "summary": "本文来自微信公众号： 快刀财经 ，作者：快刀财经编辑部 曾经卖不同东西的中式快餐，越来越像。 工作日中午，随机进入附近的一家快餐店，眼前往往是这样的景象：一排热菜摆放得齐齐整整，顾客们端着托盘，从中挑出不同的荤素搭配，再配一份主食，最后结账，一顿饭大约花二、三十元。 这些店的招牌可能是老乡鸡、大米先生、超意兴。 它们分别发源于安徽、重庆、山东，招牌菜各有千秋，但对一个午餐不知道吃什么的打工人而言，这顿饭吃得省心且放心，是最重要的。 于是每家店都致力于研究如何让顾客满意。小份自选、明档现炒，热腾腾的饭菜背后，是越来越相似的就餐体验。 01 曾经卖不同东西的中式快餐， 越来越像 在北京新中关购物中",
-     "source": "虎嗅",
-     "zh": "老乡鸡、大米先生、超意兴，中式快餐为什么越开越像？"
-    },
-    {
-     "title": "从贾跃亭到恒大汽车，那些跨界造车的玩家都怎么样了？",
-     "link": "https://www.huxiu.com/article/4914299.html?f=rss",
-     "pubDate": "Fri, 18 Dec 2026 09:59:50 +0800",
-     "summary": "几年前跨界造车热潮时，地产、互联网、家电、机器人等各路巨头一拥而上，结果各自命运迥异。有的勉强维持，有的半途而废，有的高调入场后悄然退场。事实证明，造车不是手机、家电那样的轻资产生意，也不是跨界生意的捷径，资金、能力、耐心缺一不可，热潮褪去后，跨界玩家们的路只剩下生死考验。",
-     "source": "虎嗅",
-     "zh": "从贾跃亭到恒大汽车，那些跨界造车的玩家都怎么样了？"
-    },
-    {
      "title": "巴西总统一句抱怨，戳中美国软肋",
      "link": "https://www.tmtpost.com/8245192.html",
      "pubDate": "Fri, 18 Dec 2026 09:59:14 +0800",
      "summary": "迈阿密G20像一次提前到来的预演。它提醒所有人，这一轮技术浪潮，可能不会给后来者留下太多弯道超车的机会。",
      "source": "钛媒体",
      "zh": "巴西总统一句抱怨，戳中美国软肋"
-    },
-    {
-     "title": "Micro-ATX 板型 Z990 主板首曝，铭瑄预览 eSport 系列新品",
-     "link": "https://www.ithome.com/1/043/841.htm",
-     "pubDate": "Fri, 18 Dec 2026 01:53:41 GMT",
-     "summary": "IT之家 12 月 18 日消息，铭瑄 (Maxsun) 昨日发布视频，预览介绍了旗下 eSport“电竞”系列英特尔 Z990 主板新品。 从上图可以看出，该主板采用 Micro-ATX 板型，设有至少 2 条 PCIe 插槽。这也是 目前首款正式公布的 M-ATX Z990 主板 。 铭瑄的这款 MS-eSport Z990M 主板采用传统的单杠杆 ILM 扣具体系，同时 配备 3 组 EPS 8-Pin CPU 供电接口 。 除主 PCIe 插槽上方的独立散热 M.2 外，预热视频中还出现了 2 个 M.2，其一位于 UDIMM 内存插槽右侧、其二则应该位于 PCB 背面。由于 Micr",
-     "source": "IT之家",
-     "zh": "Micro-ATX 板型 Z990 主板首曝，铭瑄预览 eSport 系列新品"
     },
     {
      "title": "泡泡玛特押注的“下一个Labubu”，是一只社恐",
@@ -1810,52 +1874,12 @@ window.INDUSTRY_DATA = {
      "zh": "泡泡玛特押注的“下一个Labubu”，是一只社恐"
     },
     {
-     "title": "“性价比最高语音对语音模型”：Meta 发布 Muse Realtime Voice，支持中文、每小时 1.41 美元",
-     "link": "https://www.ithome.com/1/043/840.htm",
-     "pubDate": "Fri, 18 Dec 2026 01:52:14 GMT",
-     "summary": "IT之家 12 月 18 日消息，Meta 昨日（12 月 17 日）发布公告，宣布推出语音对语音模型 Muse Realtime Voice， 主要服务用户与 AI 智能体进行流畅、富有表现力的实时对话，每小时成本约 1.41 美元 （IT之家注：现汇率约合 9.5 元人民币） 。 IT之家援引博文介绍，语音对语音模型（speech-to-speech，简称 S2S）是指跳过中间转录步骤，可以直接接收语音输入，并直接生成语音输出。 传统语音助手一般分三步：语音识别（ASR）把声音转成文字，大语言模型生成文字回复，语音合成（TTS）再把文字念出来。这条链路环节多，延迟高，且在转成文字后也容易丢",
-     "source": "IT之家",
-     "zh": "“性价比最高语音对语音模型”：Meta 发布 Muse Realtime Voice，支持中文、每小时 1.41 美元"
-    },
-    {
-     "title": "Spotify 新功能：用户导入的本地音频能跨设备在线播放了",
-     "link": "https://www.ithome.com/1/043/839.htm",
-     "pubDate": "Fri, 18 Dec 2026 01:49:06 GMT",
-     "summary": "IT之家 12 月 18 日消息，当地时间 17 日，Spotify 宣布推出新功能，用户可以导入个人音频并跨设备在线播放。用户可以上传自己与朋友一起创作的歌曲、想要保存的语音备忘录，以及日后可能需要重听的课堂录音笔记等。 此前，Spotify 虽然支持导入本地文件，但只限于设备本地，无法跨端播放。Spotify 介绍，新功能简化了音频导入流程，用户只需将音频添加到“你的音乐库”，就能在手机、笔记本电脑、电视等设备上在线播放，还能分享给好友。 凭借此次更新，Spotify 开始追赶 YouTube Music 和 Apple Music。两大竞争对手 早就支持用户上传个人音乐库，并在不同设备上",
-     "source": "IT之家",
-     "zh": "Spotify 新功能：用户导入的本地音频能跨设备在线播放了"
-    },
-    {
      "title": "日本亚马逊本土店开店，两个人手怎么排得过来？",
      "link": "https://www.baijing.cn/question/639496",
      "pubDate": "Fri, 18 Dec 2026 01:40:12 +0000",
      "summary": "我们做日本站家居收纳类目，团队就3个人，其中1个还是兼职做客服。上个月刚把日本亚马逊本土店的资料递进去，法人是日本的朋友，现在卡在JCT税号和商品页日语文案这两步。我算了下排期，光是把现有80个SKU的Listing按日本站搜索习惯重写一遍，两个人起码要一个月，还不算后面FBA入仓和客服时差。现在纠结的是先集中上20个主推款跑通流程，还是等全部翻译完再一起上。想问问有日本本土店经验的朋友，你们当时是按什么节奏排的，先上少量款会不会影响店铺权重？",
      "source": "白鲸出海",
      "zh": "日本亚马逊本土店开店，两个人手怎么排得过来？"
-    },
-    {
-     "title": "工信部：加强电话卡入网风控和渠道管理，强化终端反诈防护能力，加快推进 AI 赋能反诈治理",
-     "link": "https://www.ithome.com/1/043/837.htm",
-     "pubDate": "Fri, 18 Dec 2026 01:35:04 GMT",
-     "summary": "IT之家 12 月 18 日消息，工业和信息化部 12 月 17 日宣布召开信息通信行业电信网络诈骗前端治理工作会议， 动员部署全行业扎实推进电信网络诈骗源头治理和综合治理工作 。工业和信息化部党组成员、副部长余晓晖出席会议并讲话。 会议强调，加强电信网络诈骗前端治理、切断诈骗通联途径是反诈工作的关键举措。 全行业要牢牢守好通信前端关口， 加强电话卡入网风控和渠道管理 ，扎实推进电信业务、产品涉诈风险防范，夯实安全责任。 要全面加强互联网领域治理，清理涉诈高风险网络账号， 扎实推进 App、云服务监管，强化终端反诈防护能力 。 要全力提升技术防范能力， 加快推进 AI 赋能反诈治理 ，精准监测",
-     "source": "IT之家",
-     "zh": "工信部：加强电话卡入网风控和渠道管理，强化终端反诈防护能力，加快推进 AI 赋能反诈治理"
-    },
-    {
-     "title": "苹果 iPhone Air 2 机模曝光：机身更厚、后置双摄",
-     "link": "https://www.ithome.com/1/043/836.htm",
-     "pubDate": "Fri, 18 Dec 2026 01:34:40 GMT",
-     "summary": "IT之家 12 月 18 日消息，消息源 @VadimYuryev 今天（12 月 18 日）在 X 平台发布推文，分享了一组图片，展示了苹果 iPhone Air 2 机模，确认配有 2 个后置摄像头。 厚度方面，消息源称基于机模信息，iPhone Air 2 的摄像头凸起部分明显更厚， 机身本身也比前代更厚。 在外观细节方面，消息称 iPhone Air 2 不会缩小灵动岛，会维持现有尺寸。此外新机将采用全新的麦克风与闪光灯，相关设计直接沿用自 iPhone Duo。IT之家附上相关图片如下：",
-     "source": "IT之家",
-     "zh": "苹果 iPhone Air 2 机模曝光：机身更厚、后置双摄"
-    },
-    {
-     "title": "明天考研首日：教育部呼吁广大考生诚信考试，强调严防利用 AI 大模型实施作弊",
-     "link": "https://www.ithome.com/1/043/835.htm",
-     "pubDate": "Fri, 18 Dec 2026 01:33:55 GMT",
-     "summary": "IT之家 12 月 18 日消息，2027 年全国硕士研究生招生考试将于 2026 年 12 月 19 日至 20 日举行。教育部会同国家教育统一考试工作部际联席会议各成员单位，召开研考安全工作视频会议、印发专项工作文件，全面动员部署考试安全工作，指导各地全面落实安全责任、落细工作举措，建强考试安防体系， 加强对智能作弊设备检测，严防利用 AI 大模型实施作弊 ，加强宣传报道、政策解读、信息公开，做好考生服务，强化突发事件应急处置，提前防范化解安全风险，坚决守好考试安全、公平底线。目前，全国研考各项工作准备就绪。 IT之家从教育部公告获悉，教育部提醒，全国硕士研究生招生考试是法律规定的国家考试",
-     "source": "IT之家",
-     "zh": "明天考研首日：教育部呼吁广大考生诚信考试，强调严防利用 AI 大模型实施作弊"
     },
     {
      "title": "Lazada 泰国跨境店履约时效压到 3 天后，素材本地化跟不上怎么办？",
@@ -1901,7 +1925,7 @@ window.INDUSTRY_DATA = {
      "title": "Mathocalypse Tracker",
      "link": "https://defensesindepth.bio/mathocalypse-tracker/",
      "pubDate": "Fri, 18 Dec 2026 00:33:39 +0000",
-     "summary": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 59 # Comments: 35",
+     "summary": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 63 # Comments: 38",
      "source": "Hacker News",
      "zh": "Mathocalypse Tracker"
     },
@@ -1909,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "Π1: Expanding the Horizon of Physical Autonomy",
      "link": "https://www.pi.website/blog/pi1",
      "pubDate": "Fri, 18 Dec 2026 00:32:18 +0000",
-     "summary": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 36 # Comments: 6",
+     "summary": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 42 # Comments: 7",
      "source": "Hacker News",
      "zh": "Π1: Expanding the Horizon of Physical Autonomy"
     },
@@ -1920,14 +1944,6 @@ window.INDUSTRY_DATA = {
      "summary": "Thinking Machines Lab : Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents &nbsp; &mdash;&nbsp; In May, we shared a research preview of interaction models, built on a simple idea: interactivity",
      "source": "Techmeme",
      "zh": "Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents (Thinking Machines Lab)"
-    },
-    {
-     "title": "创新药这一年：千亿美元BD换轨，地缘“噪声”倒逼能力型出海",
-     "link": "https://www.tmtpost.com/8244613.html",
-     "pubDate": "Fri, 18 Dec 2026 08:15:00 +0800",
-     "summary": "多家机构研判，审评制度优化带动创新药上市节奏提速，一批Biotech迈入盈利兑现周期，ADC、IO 2.0等赛道涌现具备全球竞争力的临床数据，BD合作也从单一分子授权，升级为平台层面的深度绑定。",
-     "source": "钛媒体",
-     "zh": "创新药这一年：千亿美元BD换轨，地缘“噪声”倒逼能力型出海"
     },
     {
      "title": "A family sues SpaceX, alleging Grok fueled a man&apos;s betting addiction and then gave him suicide instructions; it&apos;s the first known wrongful death suit over Grok (Julie Jargon/Wall Street Journal)",
@@ -1944,22 +1960,6 @@ window.INDUSTRY_DATA = {
      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The Git",
      "source": "GitHub Blog",
      "zh": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day"
-    },
-    {
-     "title": "【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南",
-     "link": "https://www.tmtpost.com/8245032.html",
-     "pubDate": "Fri, 18 Dec 2026 07:20:00 +0800",
-     "summary": "幸运咖中国大区CEO潘国飞被免职；腾讯混元发布新一代图像模型Hy Image3.5；大韩航空与韩亚航空完成整合，韩国诞生超大型航空公司；亚马逊云服务：加快后量子密码技术迁移，90%服务已提供支持；Anthropic据报因网络攻击暂停与AI数据公司Mercor合作；两部门：《通知》制定支撑外向型企业产品绿色声明，应对国际碳关税等贸易壁垒；市场监管总局公开征集2027年国家计量技术规范制修订项目；国家太空领域“两个中心”挂牌运行；机器人将有数字身份，《机器人产品标识码》国标正式发布；香港证监会：过去三年在香港注册成立的零售基金数目上升25%至1147只；SpaceX：豁免向特朗普账户提供股票的锁定",
-     "source": "钛媒体",
-     "zh": "【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南"
-    },
-    {
-     "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
-     "link": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
-     "pubDate": "Thu, 17 Dec 2026 23:18:08 +0000",
-     "summary": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
-     "source": "WIRED",
-     "zh": "The Gear That’s Helping Me Become a Minimalist Traveler"
     }
    ]
   },
@@ -1969,6 +1969,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "nubia Z90 leak reveals colors and specs, global launch date tipped",
+     "link": "https://www.gsmarena.com/nubia_z90_leak_reveals_colors_and_specs_global_launch_date_tipped-news-75957.php",
+     "pubDate": "Fri, 18 Dec 2026 03:34:02 +0100",
+     "summary": "The nubia Z80 Ultra was announced in October 2025 and then went on sale in global markets a month later. Now, its successor may be close, as a couple of tipsters on X have leaked marketing material for the Nubia Z90, saying it will launch globally on January 14. The Z90 is tipped to come in Black, B",
+     "source": "GSMArena",
+     "zh": "nubia Z90 leak reveals colors and specs, global launch date tipped"
+    },
     {
      "title": "Entire Samsung Galaxy S27 series receives one more certification",
      "link": "https://www.gsmarena.com/entire_samsung_galaxy_s27_series_receives_one_more_certification-news-75962.php",
@@ -2200,14 +2208,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Gemini app updates continue this week with Google adding the ability to speed up the Gemini Live voice on Android and iOS. more…",
      "source": "9to5Google",
      "zh": "You can now speed up or slow down Gemini Live’s voice on Android, iOS"
-    },
-    {
-     "title": "Apple's Self Service Repair program expands to India",
-     "link": "https://www.gsmarena.com/apple_self_service_repair_india-news-75955.php",
-     "pubDate": "Thu, 17 Dec 2026 20:02:02 +0100",
-     "summary": "Apple announced the Self Service Repair program in 2021, launching it first in the US in 2022 and later expanding it to other countries. It’s now available in India as well. The Self Service Repair program lets individuals repair Apple products themselves using the same genuine Apple spare parts and",
-     "source": "GSMArena",
-     "zh": "Apple's Self Service Repair program expands to India"
     }
    ]
   },
@@ -2218,12 +2218,28 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+     "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+     "pubDate": "Fri, 18 Dec 2026 02:46:00 GMT",
+     "summary": "Revenue drops again, with particular weakness in Greater China.",
+     "source": "MarketWatch",
+     "zh": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest"
+    },
+    {
      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
      "pubDate": "Fri, 18 Dec 2026 02:27:51 GMT",
      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
      "source": "CNBC",
      "zh": "Japan core inflation surges to highest in a year as markets brace for BOJ decision"
+    },
+    {
+     "title": "《“十五五”噪声污染防治行动计划》印发",
+     "link": "http://www.eeo.com.cn/2026/1218/1130333.shtml",
+     "pubDate": "Fri, 18 Dec 2026 10:26:12 +0800",
+     "summary": "上证报中国证券网讯 据生态环境部微信公众号12月18日消息，近日，生态环境部等部门和单位联合印发了《“十五五”噪声污染防治行动计划》（以下简称《行动计划》）。《行动计划》共10个章节31条，通过统筹目标引领、治理攻坚、保障支撑，构建起系统完整的噪声污染防治工作布局。 根据《行动计划》，全国声环境功能区夜间达标率2028年年底前达到89.2%，2030年年底前达到90%；噪声综合治理清单完成率2028年年底前达到85%，20...",
+     "source": "经济观察网",
+     "zh": "《“十五五”噪声污染防治行动计划》印发"
     },
     {
      "title": "德银：黄金定价逻辑已变！无惧高利率的背后，是四大资金在对冲“货币贬值”",
@@ -2282,60 +2298,12 @@ window.INDUSTRY_DATA = {
      "zh": "2027年硕士研究生考试准备就绪，教育部提醒广大考生诚信考试"
     },
     {
-     "title": "中信证券邹迎光：高质量金融基础设施至少应具备安全可控等四方面特征",
-     "link": "https://finance.eastmoney.com/news/11219,202612183958836812.html",
-     "pubDate": "Fri, 18 Dec 2026 09:58:19 +0800",
-     "summary": "北京商报讯（记者刘宇阳）12月18日，在 中信证券 “以高质量金融基础设施建设服务价值创造”为主题的2026年投资者开放日活动上， 中信证券 党委书记、董事长邹迎光表示，金融基础设施建设是金融强国建设的重要组成部分。“十五五”规划明确提出要“建设安全高效的金融基础设施”。《金融强国建设“十五五”规划》进一步强调要加强顶层设计，形成布局合理、治理有效、先进可靠、富有弹性的基础设施体系，加强跨境互联互通。 近期，中国证监会正加力推进证券公司高质量发展，推动 人工智能 在证券 期货 业安全合规地应用。这些部署都指向同一个政策内涵：金融基础设施是金融体系的底座。底座稳不稳、韧不韧，直接决定资本市场功能",
-     "source": "东方财富股票",
-     "zh": "中信证券邹迎光：高质量金融基础设施至少应具备安全可控等四方面特征"
-    },
-    {
      "title": "创业板指高开逾1%，半导体拉升，大消费活跃，恒指、恒科指均涨超1%，科网股多反弹",
      "link": "https://wallstreetcn.com/articles/3788395",
      "pubDate": "Fri, 18 Dec 2026 09:57:56 +0800",
      "summary": "12月18日，A股集体高开，三大股指盘初全线上涨，科创50、科创综指均涨超1%，半导体板块拉升，光刻工厂、半导体设备等概念股大涨，碳化硅、核聚变、光伏玻璃等概念股活跃，餐饮旅游、零售等大消费板块、基本金属、化工等走强。AI硬件局部活跃，光模块分化，天孚通信、新易盛早盘转跌。长飞光纤、东山精密亦走低。 港股早盘高开高走，恒指、恒科指双双涨超1%，权重科网股多数反弹，光模块、芯片半导体等科技股拉升，华虹宏力涨超4%。AI大模型再度上涨，智谱和MINIMAX均涨5%。债市方面，国债期货集体下跌。商品方面，国内商品期货普遍上涨。核心市场走势： A股 ：截至发稿，沪指涨0.46%，深成指涨0.56%，创",
      "source": "华尔街见闻",
      "zh": "创业板指高开逾1%，半导体拉升，大消费活跃，恒指、恒科指均涨超1%，科网股多反弹"
-    },
-    {
-     "title": "美国ITC正式对具有焦点补偿技术的乳腺X光摄影系统及其组件启动337调查",
-     "link": "https://finance.eastmoney.com/news/1416,202612183958837296.html",
-     "pubDate": "Fri, 18 Dec 2026 09:56:37 +0800",
-     "summary": "据中国贸易救济信息网，12月17日，美国国际贸易委员会（ITC）投票决定对特定具有焦点补偿技术的乳腺X光摄影系统及其组件启动337调查（调查编码：337-TA-1533）。 2026年11月16日，美国Hologic, Inc. of Marlborough, Massachusetts向美国ITC提出337立案调查申请，主张对美出口、在美进口和在美销售的该产品违反了美国337条款（侵权美国注册专利号8,457,282、8,515,005、8,767,911、9,502,148、9,895,115），请求美国ITC发布有限排除令、禁止令。 德国Siemens Healthineers AG, ",
-     "source": "东方财富股票",
-     "zh": "美国ITC正式对具有焦点补偿技术的乳腺X光摄影系统及其组件启动337调查"
-    },
-    {
-     "title": "北大医学-康希诺生物细菌性疾病防控能力建设联合实验室签约揭牌",
-     "link": "https://finance.eastmoney.com/news/11134,202612183958837162.html",
-     "pubDate": "Fri, 18 Dec 2026 09:56:37 +0800",
-     "summary": "据 康希诺生物 消息，12月16日，北大医学- 康希诺生物 细菌性疾病防控能力建设联合实验室（下称“联合实验室”）签约揭牌仪式在北京大学医学部举行。联合实验室主任郝元涛表示，联合实验室将聚焦百日咳、流脑和肺炎球菌性疾病，围绕真实世界知信行数据研究、专业人士创新赋能、专业医师专题研修与能力提升、政策调研与指导建议四大方向，系统推进九项合作任务。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "北大医学-康希诺生物细菌性疾病防控能力建设联合实验室签约揭牌"
-    },
-    {
-     "title": "机床工具板块走高，华东数控涨停",
-     "link": "https://finance.eastmoney.com/news/11215,202612183958837019.html",
-     "pubDate": "Fri, 18 Dec 2026 09:56:30 +0800",
-     "summary": "每经AI快讯，12月18日， 机床工具 板块走高， 华东数控 涨停， 沈阳机床 、 秦川机床 、 华中数控 、 恒进感应 、 科德数控 等纷纷走高。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "机床工具板块走高，华东数控涨停"
-    },
-    {
-     "title": "半导体板块短线拉升，晶升股份涨超10%",
-     "link": "https://finance.eastmoney.com/news/11134,202612183958836923.html",
-     "pubDate": "Fri, 18 Dec 2026 09:56:29 +0800",
-     "summary": "每经AI快讯，12月18日， 半导体 板块短线拉升， 晶升股份 涨超10%， 盛合晶微 、 先锋精科 、 芯源微 、 泰凌微 、 中科蓝讯 等跟涨。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "半导体板块短线拉升，晶升股份涨超10%"
-    },
-    {
-     "title": "半导体设备震荡震荡走高 百傲化学等多股涨停",
-     "link": "https://finance.eastmoney.com/news/11440,202612183958836222.html",
-     "pubDate": "Fri, 18 Dec 2026 09:56:23 +0800",
-     "summary": "早盘 半导体 设备震荡走高， 百傲化学 、 圣晖集成 、 华东数控 涨停， 高凯技术 涨超10%， 京仪装备 、 宇环数控 、 捷众科技 、 高测股份 等跟涨。 消息面上，国际 半导体 产业协会SEMI发布《年终全球 半导体 设备预测报告》，预计2026年全球 半导体设备 销售额达 1820亿美元 ， 同比增长35.1% ，连续五年创纪录。报告同时预计，半导体制造设备销售额将持续增长至2028年，2027年和2028年分别达到2400亿美元和2790亿美元。",
-     "source": "东方财富股票",
-     "zh": "半导体设备震荡震荡走高 百傲化学等多股涨停"
     },
     {
      "title": "摩根士丹利：AI借贷潮或在2027年接近峰值",
@@ -2410,22 +2378,6 @@ window.INDUSTRY_DATA = {
      "zh": "Trump’s allies turn on each other as president’s grip on Washington slips"
     },
     {
-     "title": "亚马逊放出新招：中国商品“开售即全球”，广告也能一键出海",
-     "link": "http://www.eeo.com.cn/2026/1218/1130192.shtml",
-     "pubDate": "Fri, 18 Dec 2026 09:21:35 +0800",
-     "summary": "作者 戴莉娟 一枚重量约2.5克、最长续航14天的智能戒指，一台能够将冻干粮现磨、现泡为鲜食的智能猫咪喂食器，一台可以根据图片生成专属染发配方的智能染发调色机…… 12月15日，在厦门举行的2026亚马逊全球开店跨境峰会上，首次设立独立快闪空间“艾拉小屋”，来自90余家中国出海卖家的近300款创新产品集中亮相，让人看到了中国跨境电商不同于以往的一面。 <p clas...",
-     "source": "经济观察网",
-     "zh": "亚马逊放出新招：中国商品“开售即全球”，广告也能一键出海"
-    },
-    {
-     "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
-     "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-     "pubDate": "Fri, 18 Dec 2026 01:08:00 GMT",
-     "summary": "Revenue drops again, with particular weakness in Greater China.",
-     "source": "MarketWatch",
-     "zh": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest"
-    },
-    {
      "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
      "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
      "pubDate": "Fri, 18 Dec 2026 01:07:00 GMT",
@@ -2456,6 +2408,54 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Forward Industries outlines fiscal 2027 plan to keep costs at or below run-rate target while hardening Solana-linked balance sheet"
+    },
+    {
+     "title": "Lloyds tackles data poverty with refurbished phones to help people access online services",
+     "link": "https://www.finextra.com/newsarticle/48916/lloyds-tackles-data-poverty-with-refurbished-phones-to-help-people-access-online-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Fri, 18 Dec 2026 00:01:00 GMT",
+     "summary": "Lloyds Banking Group is working with Vodafone, Crisis and Madlug to help people facing digital exclusion get online and stay connected, providing around 500 refurbished smartphones alongside six months of mobile connectivity.",
+     "source": "Finextra",
+     "zh": "Lloyds tackles data poverty with refurbished phones to help people access online services"
+    },
+    {
+     "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+     "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+     "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+     "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+     "source": "MarketWatch",
+     "zh": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?"
+    },
+    {
+     "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+     "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+     "pubDate": "Thu, 17 Dec 2026 23:21:06 GMT",
+     "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+     "source": "CNBC",
+     "zh": "Micron beats on earnings as revenue more than quadruples. Stock still drops"
+    },
+    {
+     "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+     "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+     "pubDate": "Thu, 17 Dec 2026 23:18:00 GMT",
+     "summary": "“He’s promised to pay me back in full by the end of March.”",
+     "source": "MarketWatch",
+     "zh": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
+    },
+    {
+     "title": "FDA approves Novo&apos;s next-generation obesity injection, Glemway",
+     "link": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+     "pubDate": "Thu, 17 Dec 2026 23:15:12 GMT",
+     "summary": "It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.",
+     "source": "CNBC",
+     "zh": "FDA approves Novo&apos;s next-generation obesity injection, Glemway"
+    },
+    {
+     "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
+     "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+     "pubDate": "Thu, 17 Dec 2026 23:11:00 GMT",
+     "summary": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.",
+     "source": "MarketWatch",
+     "zh": "Chip stocks just entered a new bull market. Here’s what history says could happen next."
     }
    ]
   },

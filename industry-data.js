@@ -434,6 +434,14 @@ window.INDUSTRY_DATA = {
      "zh": "Nordic 融入边缘人工智能的无声革命"
     },
     {
+     "title": "Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy",
+     "link": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
+     "pubDate": "Thu, 17 Dec 2026 15:05:16 GMT",
+     "summary": "How ChipBook data led us to Tesla's Fort Bend and SpaceX's Bastrop solar fabs, why the tools arrived years early, the HJT and TOPCon split, and what 2,102 crystal pullers mean in gigawatts and land",
+     "source": "SemiAnalysis",
+     "zh": "我们信任的锭：马斯克迈向美国太阳能霸主地位"
+    },
+    {
      "title": "De-Risk Electronics Design with Material Characterization",
      "link": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
      "pubDate": "Thu, 17 Dec 2026 15:00:00 +0000",
@@ -1442,14 +1450,6 @@ window.INDUSTRY_DATA = {
      "zh": "FCC 监管机构敦促国会对 ODC 审批进行监督"
     },
     {
-     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
-     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
-     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
-     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "欧空局将开发载人运输以寻求增强的太空自主性，并寻求网关硬件的新用途"
-    },
-    {
      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
      "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
@@ -1488,6 +1488,30 @@ window.INDUSTRY_DATA = {
      "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX 猎鹰为美国太空部队发射数据卫星"
+    },
+    {
+     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
+     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX 的 Starship Super Heavy 助推器抵达佛罗里达州进行发射前测试"
+    },
+    {
+     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
+     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
+     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX 为太空部队发射卫星以帮助跟踪空中目标"
+    },
+    {
+     "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+     "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
+     "pubDate": "Sun, 13 Dec 2026 12:59:40 +0000",
+     "summary": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
+     "source": "Spaceflight Now",
+     "zh": "观看直播：首艘前往佛罗里达州发射的星舰助推器在肯尼迪发射"
     }
    ]
   },
@@ -1733,7 +1757,7 @@ window.INDUSTRY_DATA = {
      "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
      "link": "https://www.ithome.com/1/044/341.htm",
      "pubDate": "Fri, 18 Dec 2026 15:16:18 GMT",
-     "summary": "IT之家 12 月 18 日消息，哔哩哔哩今日介绍了多语言情感语音模型 IndexTTS 2.5。该模型在 IndexTTS 2 的基础上，通过语义 codec 压缩、S2M 骨干升级、多语言建模和 GRPO 后训练，进一步兼顾多语言覆盖、情感表达与生成效率。 围绕这一模型，B站设计了 面向昇腾 Atlas 800T A2 的原生训练技术方案 ，其自回归基座模型的训练链路覆盖前期数据预处理与后续大规模训练， 各环节均基于昇腾 AI 基础软硬件平台完成 。 在性能优化方面，据介绍，团队按 M1 至 M5 的顺序逐项开展优化治理，最终 step 时间从 4.5316 s 降至 2.7531 s，吞",
+     "summary": "IT之家 12 月 18 日消息，哔哩哔哩今日介绍了此前已发布的多语言情感语音模型 IndexTTS 2.5，该模型的训练基于华为昇腾 NPU 实现。 该模型在 IndexTTS 2 的基础上，通过语义 codec 压缩、S2M 骨干升级、多语言建模和 GRPO 后训练，进一步兼顾多语言覆盖、情感表达与生成效率。 围绕这一模型，B站设计了 面向昇腾 Atlas 800T A2 的原生训练技术方案 ，其自回归基座模型的训练链路覆盖前期数据预处理与后续大规模训练， 各环节均基于昇腾 AI 基础软硬件平台完成 。 在性能优化方面，据介绍，团队按 M1 至 M5 的顺序逐项开展优化治理，最终 step",
      "source": "IT之家",
      "zh": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练"
     },

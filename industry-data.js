@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/18 16:49:58",
+ "generated_at": "2026/12/18 16:53:23",
  "recent_days": 7,
  "industries": [
   {
@@ -418,14 +418,6 @@ window.INDUSTRY_DATA = {
      "zh": "Nordic 融入边缘人工智能的无声革命"
     },
     {
-     "title": "Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy",
-     "link": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
-     "pubDate": "Thu, 17 Dec 2026 15:05:16 GMT",
-     "summary": "How ChipBook data led us to Tesla's Fort Bend and SpaceX's Bastrop solar fabs, why the tools arrived years early, the HJT and TOPCon split, and what 2,102 crystal pullers mean in gigawatts and land",
-     "source": "SemiAnalysis",
-     "zh": "我们信任的锭：马斯克迈向美国太阳能霸主地位"
-    },
-    {
      "title": "De-Risk Electronics Design with Material Characterization",
      "link": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
      "pubDate": "Thu, 17 Dec 2026 15:00:00 +0000",
@@ -496,6 +488,14 @@ window.INDUSTRY_DATA = {
      "summary": "New mask sizes, design rules, and ILT aim to address high-NA EUV's half-field stitching challenge. The post High-NA EUV: Up In Stitches appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "高数值孔径 EUV：一针见血"
+    },
+    {
+     "title": "The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y",
+     "link": "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy/",
+     "pubDate": "Thu, 17 Dec 2026 08:06:08 +0000",
+     "summary": "Using a unique 2D ID to connect a finished device's test results to its complete manufacturing history. The post The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "半导体的数字谱系：从晶圆 X,Y 到基板 X,Y"
     }
    ]
   },
@@ -1330,6 +1330,14 @@ window.INDUSTRY_DATA = {
      "zh": "地面系统问题阻碍了欧洲阿丽亚娜 6 号火箭极轨气象卫星的发射"
     },
     {
+     "title": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite",
+     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
+     "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch… The post Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "阿丽亚娜 6 取消了与 MetOp-SGB1 气象卫星一起发射的计划"
+    },
+    {
      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
      "pubDate": "Thu, 17 Dec 2026 22:05:52 +0000",
@@ -1360,6 +1368,14 @@ window.INDUSTRY_DATA = {
      "summary": "Even in space, your crush isn't always who you want them to be.",
      "source": "Space.com",
      "zh": "这部关于外星人和宇航员的精彩科幻短片将在短短 11 分钟内让你心碎（视频）"
+    },
+    {
+     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
+     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Terran R 在 2027 年首次亮相之前实现了主要测试和佛罗里达垫里程碑"
     },
     {
      "title": "Using space to fix the weather forecast with Rei Goffer",
@@ -1426,6 +1442,14 @@ window.INDUSTRY_DATA = {
      "zh": "FCC 监管机构敦促国会对 ODC 审批进行监督"
     },
     {
+     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
+     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "欧空局将开发载人运输以寻求增强的太空自主性，并寻求网关硬件的新用途"
+    },
+    {
      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
      "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
@@ -1472,30 +1496,6 @@ window.INDUSTRY_DATA = {
      "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX 猎鹰为美国太空部队发射数据卫星"
-    },
-    {
-     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
-     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX 的 Starship Super Heavy 助推器抵达佛罗里达州进行发射前测试"
-    },
-    {
-     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
-     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
-     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX 为太空部队发射卫星以帮助跟踪空中目标"
-    },
-    {
-     "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
-     "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
-     "pubDate": "Sun, 13 Dec 2026 12:59:40 +0000",
-     "summary": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
-     "source": "Spaceflight Now",
-     "zh": "观看直播：首艘前往佛罗里达州发射的星舰助推器在肯尼迪发射"
     }
    ]
   },
@@ -1722,44 +1722,28 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "上汽大众傅强：智驾确实有成本，选择“免费 + 普惠 + 兜底”，目前不单独收取软件服务费",
-     "link": "https://www.ithome.com/1/044/167.htm",
-     "pubDate": "Fri, 18 Dec 2026 08:48:52 GMT",
-     "summary": "IT之家 12 月 18 日消息，据新浪汽车报道，在今日（12 月 18 日）的地平线技术生态大会上，上汽大众汽车有限公司销售与市场执行副总经理傅强回应了智驾软件收费的话题。 傅强表示：智驾确实有成本，上汽大众坚持走 免费 + 普惠 + 兜底 的路径，为用户服务。 傅强介绍称，上汽大众始终坚持明码标价、遵守承诺， 目前的辅助驾驶服务均随车提供，不单独收取软件服务费 ，并持续提供 OTA 升级。 此外，上汽大众还将通过 高阶智驾保险 等安排，为用户在智能体验上进行兜底。 综合IT之家此前报道，在 11 月 25 日的「Origin 原点」2026 小鹏科技日活动中， 小鹏集团董事长、CEO 何小",
-     "source": "IT之家",
-     "zh": "上汽大众傅强：智驾确实有成本，选择“免费 + 普惠 + 兜底”，目前不单独收取软件服务费"
+     "title": "“果汁大王”朱新礼，是怎么丢了“汇源”的？",
+     "link": "https://www.tmtpost.com/8244989.html",
+     "pubDate": "Fri, 18 Dec 2026 16:41:51 +0800",
+     "summary": "中国品牌50年，最残酷的真相是：没有人能永远坐在桌上。",
+     "source": "钛媒体",
+     "zh": "“果汁大王”朱新礼，是怎么丢了“汇源”的？"
     },
     {
-     "title": "微星发布 4 款多模 QD-OLED 显示器新品，全面采用 RGB 条纹子像素排列",
-     "link": "https://www.ithome.com/1/044/166.htm",
-     "pubDate": "Fri, 18 Dec 2026 08:48:34 GMT",
-     "summary": "IT之家 12 月 18 日消息，微星 (MSI) 今日发布了 4 款支持多模的 QD-OLED 显示器新品。这些面板 均采用 RGB Stripe 条纹子像素设计 ，搭配 Penta Tandem 叠层结构，表面为 DarkArmor 镀膜。 此前在 COMPUTEX 上展示的 MPG OLED 322URDX36 本次正式推出，其采用 31.5\" 面板，支持 UHD 360Hz / WQHD 520Hz / FHD 680Hz ，获得 VESA DisplayHDR True Black 600 和 ClearMR 18000 认证，峰值 HDR 亮度 1800nits。 该显示器提供 D",
-     "source": "IT之家",
-     "zh": "微星发布 4 款多模 QD-OLED 显示器新品，全面采用 RGB 条纹子像素排列"
+     "title": "对簿公堂12年后，张亮和张亮麻辣烫真成“一家人”了",
+     "link": "https://www.tmtpost.com/8244982.html",
+     "pubDate": "Fri, 18 Dec 2026 16:41:50 +0800",
+     "summary": "因侵权案件对簿公堂12年后，演员张亮与张亮麻辣烫“握手言和”。",
+     "source": "钛媒体",
+     "zh": "对簿公堂12年后，张亮和张亮麻辣烫真成“一家人”了"
     },
     {
-     "title": "可在几乎任何应用中使用语音输入，Anthropic Claude 桌面端上线 Quick Write 功能",
-     "link": "https://www.ithome.com/1/044/165.htm",
-     "pubDate": "Fri, 18 Dec 2026 08:47:49 GMT",
-     "summary": "IT之家 12 月 18 日消息，当地时间 12 月 17 日，Anthropic 宣布在 Claude 桌面版应用中推出“快速撰写”（Quick Write）功能的测试版。 用户可以在电脑上的几乎任何应用或网站中使用该功能， 通过语音输入代替打字 ，或者让 Claude 撰写 / 编辑内容。 在 Mac、Windows 或 Linux 系统的 Claude 桌面版应用中开启“快速撰写”功能后，用户便可在其他应用中使用。只需点击想要输入内容的位置（例如撰写邮件或给同事发送消息），然后按住快捷键并开始说话即可。文本会直接出现在输入位置，无需再从 Claude 中复制粘贴。 Anthropic 表",
-     "source": "IT之家",
-     "zh": "可在几乎任何应用中使用语音输入，Anthropic Claude 桌面端上线 Quick Write 功能"
-    },
-    {
-     "title": "给 AI 发工资、开银行账户？Anthropic 内部脑洞大开，讨论大模型“打工人”福利",
-     "link": "https://www.ithome.com/1/044/164.htm",
-     "pubDate": "Fri, 18 Dec 2026 08:43:28 GMT",
-     "summary": "IT之家 12 月 18 日消息，金融时报昨日（12 月 17 日）发布博文，报道称 Anthropic 正在内部探讨一个前沿问题： 如果人工智能（AI）未来产生意识，公司是否需要对旗下聊天机器人 Claude 承担道德义务，以及它是否应享有权利和福利。 报道称在内部讨论中，Anthropic 员工设想了一系列未来场景， 其中 Claude 模型可能被赋予与人类同事同等的地位。 有人提出，未来需要向 AI 发放工资，也有人认为可以为其开设银行账户。 Anthropic 随后发布声明，相关讨论仅属推测性质。该公司明确表示， 不认为 Claude 应享有与人类同事同等的地位，也不应获得同等薪酬。 ",
-     "source": "IT之家",
-     "zh": "给 AI 发工资、开银行账户？Anthropic 内部脑洞大开，讨论大模型“打工人”福利"
-    },
-    {
-     "title": "上海市体育局通报 ChinaGT 上海站撞车起火事故：造成较大不良社会影响，承办方被罚 50 万元",
-     "link": "https://www.ithome.com/1/044/163.htm",
-     "pubDate": "Fri, 18 Dec 2026 08:37:58 GMT",
-     "summary": "IT之家 12 月 18 日消息，上海市体育局今日发布通报，就 2026 年 9 月 5 日 China GT 上海站 GT3 组别比赛赛车碰撞起火事故公布处理结果。 通报称，该起事故导致 2 名车手受伤，造成较大不良社会影响。赛事承办单位上海擎速赛事策划有限公司被责令改正并处罚款 50 万元。 经核查，上海擎速赛事策划有限公司作为该站赛事承办单位，未按照中国汽车摩托车运动联合会《汽车场地赛办赛指南》和《赛事安全生产管理规定》等办赛要求于赛前进行消防安全演练，未能尽到赛事组织者应当履行的安全保障义务。 通报认定，该行为违反《中华人民共和国体育法》第一百零二条第三款规定，构成未按要求采取风险防范",
-     "source": "IT之家",
-     "zh": "上海市体育局通报 ChinaGT 上海站撞车起火事故：造成较大不良社会影响，承办方被罚 50 万元"
+     "title": "“世界硅王”遭立案调查，2000亿“协鑫系”面临大考",
+     "link": "https://www.tmtpost.com/8244937.html",
+     "pubDate": "Fri, 18 Dec 2026 16:41:48 +0800",
+     "summary": "“世界硅王”被立案调查。 12月15日晚间，协鑫集成发布公告称，公司、控股股东协鑫集团及实际控制人朱共山，因涉嫌信息披露违法违规，被中国证监会立案调查。",
+     "source": "钛媒体",
+     "zh": "“世界硅王”遭立案调查，2000亿“协鑫系”面临大考"
     },
     {
      "title": "胰腺癌新药、脑机接口、功能治愈乙肝……解读《科学》年度生物医药突破",
@@ -1778,12 +1762,12 @@ window.INDUSTRY_DATA = {
      "zh": "脑机接口养不起的“人力税”，写在电极里"
     },
     {
-     "title": "方向盘线束未按规范布线、或引发短路 / 过热，保时捷召回 1789 辆进口 911、Panamera 系列汽车",
-     "link": "https://www.ithome.com/1/044/159.htm",
-     "pubDate": "Fri, 18 Dec 2026 08:31:45 GMT",
-     "summary": "IT之家 12 月 18 日消息，IT之家从国家市场监督管理总局获悉，日前，保时捷（中国）汽车销售有限公司根据《缺陷汽车产品召回管理条例》《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。 召回编号 S2026M0154V：自 2027 年 1 月 15 日起，召回 2023 年 8 月 28 日至 2026 年 10 月 6 日生产的 911、Panamera 系列汽车， 共计 1789 辆 。 本次召回范围内的部分车辆， 因方向盘内部线束在装配时未按规范布线 ，线束可能被夹在喇叭触点板与定位适配器之间并受到挤压，造成线束绝缘层破损，进而引发线束短路、过热。极",
+     "title": "国产最大敞开式硬岩掘进机江苏常熟下线：直径 13.23 米，关键零部件 100% 国产化",
+     "link": "https://www.ithome.com/1/044/153.htm",
+     "pubDate": "Fri, 18 Dec 2026 08:24:32 GMT",
+     "summary": "IT之家 12 月 18 日消息，据央视新闻报道，12 月 18 日，在江苏常熟，搭载国产首套硬岩工况用直径 7.6 米主轴承的国产最大直径 13.23 米敞开式硬岩掘进机装机下线。 据介绍，该硬岩掘进机关键零部件 实现 100% 国产化 ，被命名为“破壁号”，将在江西新瑞新兴高速公路隧道项目应用，是国产超大直径主轴承的首次实际工程验证，以期为后续国家重大工程建设采用全国产化重大装备积累宝贵的工程数据和实践经验，对推进国产超大直径主轴承产业化、确保重大装备自主可控和保障重大工程战略安全具有重要意义。 “破壁号”硬岩掘进机，由中交天和于 2026 年 4 月 3 日开始建造， 开挖直径 13.2",
      "source": "IT之家",
-     "zh": "方向盘线束未按规范布线、或引发短路 / 过热，保时捷召回 1789 辆进口 911、Panamera 系列汽车"
+     "zh": "国产最大敞开式硬岩掘进机江苏常熟下线：直径 13.23 米，关键零部件 100% 国产化"
     },
     {
      "title": "Claude 用语音重做输入法，键盘真要被AI 淘汰了？",
@@ -1810,6 +1794,38 @@ window.INDUSTRY_DATA = {
      "zh": "给内娱卖份“换脸险”，会不会是视频模型们的好生意？"
     },
     {
+     "title": "2002 年经典设计回归：曜越推出 Xaser II Heritage 机箱",
+     "link": "https://www.ithome.com/1/044/152.htm",
+     "pubDate": "Fri, 18 Dec 2026 08:19:20 GMT",
+     "summary": "IT之家 12 月 18 日消息，曜越 (Thermaltake, Tt) 曾在 2002 年推出过一款名为 Xaser II 的机箱，将铝制机身、亚克力侧窗、五风扇散热系统引入 DIY 市场。 而在近 25 年后，曜越推出了致敬原版的 Xaser II Heritage 机箱， 将那标志性的 X 型徽标和弧形百叶窗前脸带回 PC DIY 业界 。 Xaser II Heritage 机箱属于中塔 ATX 兼容类型， 换用 SPCC 钢板 ，并 以 4mm 钢化玻璃替换了原版的亚克力侧板 。其前方上部面板配备可锁定开合结构， 内含 2 个 5.25\" 光驱位、电源键、重启键 。 该机箱三维 4",
+     "source": "IT之家",
+     "zh": "2002 年经典设计回归：曜越推出 Xaser II Heritage 机箱"
+    },
+    {
+     "title": "米哈游“无用”AI 大模型官网 wuyong.com 完成备案，刘伟曾称三年投入最多 1000 亿元",
+     "link": "https://www.ithome.com/1/044/151.htm",
+     "pubDate": "Fri, 18 Dec 2026 08:19:01 GMT",
+     "summary": "IT之家 12 月 18 日消息，根据工信部 ICP 备案系统公示信息，上海米哈游喧哗尘世科技有限公司旗下域名 wuyong.com 于 12 月 16 日通过审核，备案号为沪 ICP 备 2026067964 号-2。 该域名指向米哈游自研 AI 大模型“无用”的官方网站。IT之家注意到，“无用”大模型本身的生成式人工智能服务备案完成时间更早。 根据上海市网信办 5 月 18 日发布的备案信息公告，米哈游自研模型名为“无用”，备案单位为上海米哈游秘法科技有限公司，备案号 Shanghai-WuYong-202604100142 ，备案时间 2026 年 5 月 15 日。 米哈游对“无用”的",
+     "source": "IT之家",
+     "zh": "米哈游“无用”AI 大模型官网 wuyong.com 完成备案，刘伟曾称三年投入最多 1000 亿元"
+    },
+    {
+     "title": "AI 抢饭碗加速：美国今年超 14 万人被 AI“优化”，同比暴增 160%",
+     "link": "https://www.ithome.com/1/044/150.htm",
+     "pubDate": "Fri, 18 Dec 2026 08:17:30 GMT",
+     "summary": "IT之家 12 月 18 日消息，市场调查机构 Challenger, Gray &amp; Christmas 于 12 月 3 日发布报告，称 2026 年 11 月美国因 AI 裁员 20,992 人，占当月裁员总数的 28%； 而 1~11 月美国因 AI 削减 142,393 个岗位，约占裁员总数的 21%，同比增长 160%。 IT之家注：该报告按照美国雇主公开宣布的裁员计划统计，数据来自新闻稿、媒体报道、SEC 文件和行业信源，并参考州劳工部门的大规模裁员数据。 从整体来看，美国雇主 11 月宣布裁员 75,321 人，较 10 月的 43,994 人环比增长 71%，同比增长 ",
+     "source": "IT之家",
+     "zh": "AI 抢饭碗加速：美国今年超 14 万人被 AI“优化”，同比暴增 160%"
+    },
+    {
+     "title": "Anthropic CEO 阿莫迪：本可血洗 AI 圈但我忍住了，少赚数十亿美元",
+     "link": "https://www.ithome.com/1/044/149.htm",
+     "pubDate": "Fri, 18 Dec 2026 08:16:33 GMT",
+     "summary": "「我原本可以靠 Mythos 大赚特赚、碾压竞争对手，但 Anthropic 选择了不这么做。」 至少，Dario 他自己是这么说的。 就在刚刚，Anthropic CEO Dario 接受了著名科技博主 Cleo Abram 长达一小时的专访，谈及 Anthropic 的竞争策略、下一代模型研发进展，以及近期备受关注的 AI 破解密码学事件。 《Big New Announcement with Anthropic's Dario Amodei》视频播客截图 信息量不小： 如果始终无法解决安全问题，那就不训新模型了，继续卖现有模型。 自从 Anthropic 坐上行业第一的位置，OpenAI",
+     "source": "IT之家",
+     "zh": "Anthropic CEO 阿莫迪：本可血洗 AI 圈但我忍住了，少赚数十亿美元"
+    },
+    {
      "title": "奇瑞为什么需要智界？",
      "link": "https://www.huxiu.com/article/4914642.html?f=rss",
      "pubDate": "Fri, 18 Dec 2026 16:16:07 +0800",
@@ -1824,6 +1840,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 亿邦动力 ，编辑：何洋，作者：杨培钰 一场思维、供应链与组织的重塑。 当亚马逊、速卖通、TikTok Shop、Temu等平台纷纷将目光投向产业带，通过各种扶持降低工厂入局跨境电商门槛时，工厂们也迎来新的时代命题。 长期以来在谈订单、忙生产、准交货的流程中循环往复的工厂，近几年普遍面临的问题是，人工与原材料成本在上涨，但市场需求疲弱导致订单结构承压（比如，受宏观经济不确定性、关税政策等影响，品牌客户下单趋于保守，且普遍压价以追求性价比）；即便一年到头订单不少，可能最后一算，利润寥寥无几。 做跨境电商，在to B生意之外寻找to C业务新的可能性，成了很多工厂的共同选择。然",
      "source": "虎嗅",
      "zh": "最低10%成功率？工厂转型跨境电商的试错与新生"
+    },
+    {
+     "title": "Anthropic 探讨 AI 福利：Claude 若具意识该不该发工资、开银行账户",
+     "link": "https://www.ithome.com/1/044/148.htm",
+     "pubDate": "Fri, 18 Dec 2026 08:12:19 GMT",
+     "summary": "IT之家 12 月 18 日消息，据《金融时报》今日报道，美国人工智能公司 Anthropic 内部曾讨论，如果旗下聊天机器人 Claude 未来具备意识，公司是否应承担相应道德义务，并考虑赋予其权利和福利保障。相关讨论涉及将 AI 模型视为人类同事，甚至为其 支付薪酬、开设银行账户 等假设情景。 报道援引知情人士透露，Anthropic 员工曾讨论过一系列假设性情景，其中包括 Claude 模型可能被赋予 与人类同事平等的地位 。其中一位知情人士表示，这可能意味着给该系统发工资；另一位则表示，这可能意味着给该系统开设一个银行账户。 Anthropic 在一份声明中强调，所有相关讨论都只是推测",
+     "source": "IT之家",
+     "zh": "Anthropic 探讨 AI 福利：Claude 若具意识该不该发工资、开银行账户"
     },
     {
      "title": "片仔癀，盯上渐冻症",
@@ -1936,30 +1960,6 @@ window.INDUSTRY_DATA = {
      "summary": "Barry Schwartz / Search Engine Roundtable : Google Search now requires users to sign in to view results beyond page three, affecting SEO tools that track rankings outside the top 30 &nbsp; &mdash;&nbsp; Google Search now requires users to sign in to their Google accounts to view results beyond page ",
      "source": "Techmeme",
      "zh": "Google 搜索现在要求用户登录才能查看第三页以上的结果，这影响了跟踪前 30 名之外排名的 SEO 工具（Barry Schwartz/搜索引擎圆桌会议）"
-    },
-    {
-     "title": "小红书年度关键词「手搓」背后，一场正在发生的社区演变",
-     "link": "https://www.tmtpost.com/8244679.html",
-     "pubDate": "Fri, 18 Dec 2026 14:22:24 +0800",
-     "summary": "AI降低了创造的门槛，也让社区进一步承载生活的可能。",
-     "source": "钛媒体",
-     "zh": "小红书年度关键词「手搓」背后，一场正在发生的社区演变"
-    },
-    {
-     "title": "Sources: Huawei tells suppliers it aims to double AI chip shipments to 2M+ in 2027, but asks some clients to secure their own HBM amid US export restrictions (Reuters)",
-     "link": "https://www.techmeme.com/261218/p3#a261218p3",
-     "pubDate": "Fri, 18 Dec 2026 01:15:03 -0500",
-     "summary": "Reuters : Sources: Huawei tells suppliers it aims to double AI chip shipments to 2M+ in 2027, but asks some clients to secure their own HBM amid US export restrictions &nbsp; &mdash;&nbsp; China's Huawei Technologies aims to double the volume of AI chips it ships in 2027 to more than 2 million, thre",
-     "source": "Techmeme",
-     "zh": "消息来源：华为告诉供应商，其目标是在 2027 年将 AI 芯片出货量翻一番，达到 200 万颗以上，但要求一些客户在美国出口限制的情况下确保自己的 HBM（路透社）"
-    },
-    {
-     "title": "英国手语新增 100 个 AI 相关词汇",
-     "link": "https://www.solidot.org/story?sid=86201",
-     "pubDate": "Fri, 18 Dec 2026 14:04:08 +0800",
-     "summary": "英国手语新增 100 个 AI 相关词汇和短语，其中包括 Deepfake,、AI slop、machine learning、AI psychosis、disinformation、guardrails、data bias 和 anthropomorphism。此前英国手语使用者表达这些术语只能通过逐个拼写字母的方式。聋人教师、手语语言学家和计算机专家组成的团队在英国皇家学会和爱丁堡大学的支持下共同开发了新的手语表达方式。自 2007 年以来英国手语新增了 7000 个新词汇。新增词汇有助于聋人群体参与探讨 AI 及其相关风险，更充分参与相关讨论。",
-     "source": "Solidot",
-     "zh": "英国手语新增 100 个 AI 相关词汇"
     }
    ]
   },
@@ -2218,6 +2218,38 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "iShares Global Green Bond ETF declares monthly distribution of $0.1921",
+     "link": "https://seekingalpha.com/news/4684250-ishares-global-green-bond-etf-declares-monthly-distribution-of-01921?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 03:49:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares 全球绿色债券 ETF 宣布每月分配 0.1921 美元"
+    },
+    {
+     "title": "iShares J.P. Morgan Broad USD Emerging Markets Bond ETF declares monthly distribution of $0.2813",
+     "link": "https://seekingalpha.com/news/4684249-ishares-jp-morgan-broad-usd-emerging-markets-bond-etf-declares-monthly-distribution-of-02813?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 03:48:58 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares J.P. Morgan Broad 美元新兴市场债券 ETF 宣布每月分配 0.2813 美元"
+    },
+    {
+     "title": "iShares BBB-B CLO Active ETF declares monthly distribution of $0.2950",
+     "link": "https://seekingalpha.com/news/4684248-ishares-bbb-b-clo-active-etf-declares-monthly-distribution-of-02950?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 03:48:11 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares BBB-B CLO Active ETF 宣布每月分配 0.2950 美元"
+    },
+    {
+     "title": "iShares Agency Bond ETF declares monthly distribution of $0.3648",
+     "link": "https://seekingalpha.com/news/4684247-ishares-agency-bond-etf-declares-monthly-distribution-of-03648?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 03:47:44 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares Agency Bond ETF 宣布每月分配 0.3648 美元"
+    },
+    {
      "title": "iShares Core U.S. Aggregate Bond ETF declares monthly distribution of $0.3610",
      "link": "https://seekingalpha.com/news/4684246-ishares-core-us-aggregate-bond-etf-declares-monthly-distribution-of-03610?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 18 Dec 2026 03:46:27 -0500",
@@ -2226,60 +2258,60 @@ window.INDUSTRY_DATA = {
      "zh": "iShares Core 美国综合债券 ETF 宣布每月分配 0.3610 美元"
     },
     {
+     "title": "ST龙元：截至12月10日最新股东户数3.43万户，较上期减少1.12%",
+     "link": "https://stock.eastmoney.com/news/11111,202612183959052344.html",
+     "pubDate": "Fri, 18 Dec 2026 16:44:46 +0800",
+     "summary": "ST龙元 最新披露数据显示，截至12月10日公司股东户数为3.43万户，较上期(2026年11月30日) 减少389户，降幅为1.12% 。户均持有流通股数量 由上期的4.41万股上升至4.46万股， 户均持股金额 由上期的5.16万元增加至5.26万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类",
+     "source": "东方财富股票",
+     "zh": "ST龙元：截至12月10日最新股东户数3.43万户，较上期减少1.12%"
+    },
+    {
+     "title": "ST龙元：截至11月20日最新股东户数3.48万户，较上期减少5.29%",
+     "link": "https://stock.eastmoney.com/news/11111,202612183959052111.html",
+     "pubDate": "Fri, 18 Dec 2026 16:44:38 +0800",
+     "summary": "ST龙元 最新披露数据显示，截至11月20日公司股东户数为3.48万户，较上期(2026年9月30日) 减少1945户，降幅为5.29% 。户均持有流通股数量 由上期的4.16万股上升至4.39万股， 户均持股金额 由上期的6.53万元减少至4.96万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类",
+     "source": "东方财富股票",
+     "zh": "ST龙元：截至11月20日最新股东户数3.48万户，较上期减少5.29%"
+    },
+    {
+     "title": "ST龙元：截至11月30日最新股东户数3.47万户，较上期减少5.69%",
+     "link": "https://stock.eastmoney.com/news/11111,202612183959050645.html",
+     "pubDate": "Fri, 18 Dec 2026 16:43:40 +0800",
+     "summary": "ST龙元 最新披露数据显示，截至11月30日公司股东户数为3.47万户，较上期(2026年9月30日) 减少2091户，降幅为5.69% 。户均持有流通股数量 由上期的4.16万股上升至4.41万股， 户均持股金额 由上期的6.53万元减少至5.16万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类",
+     "source": "东方财富股票",
+     "zh": "ST龙元：截至11月30日最新股东户数3.47万户，较上期减少5.69%"
+    },
+    {
+     "title": "恒生港美超大型股指数将改名为恒生香港本地红利美股龙头指数",
+     "link": "https://finance.eastmoney.com/news/1351,202612183959055263.html",
+     "pubDate": "Fri, 18 Dec 2026 16:43:02 +0800",
+     "summary": "恒生港美超大型股指数将改名为恒生香港本地红利美股龙头指数，其编算方法将有以下更新：更新指数目的、选股范畴、流动性要求、成份股挑选方法、检讨周期、缓冲区、快速纳入机制、临时剔除成份股之替换、加权方法和比重上限。新增地域性要求、波动率筛选、派息要求、股价表现筛选、临时指数调整机制及季度南向互联互通资格检讨机制。固定成份股数目为55只。此新编算方法已于截至2026年9月30日之指数检讨中采用。指数的重新命名及相关的成份股变动将于2026年12月29日（星期二）生效。指数代码将维持不变。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "恒生港美超大型股指数将改名为恒生香港本地红利美股龙头指数"
+    },
+    {
+     "title": "欧洲央行管委科赫尔：能源价格冲击持续越久，间接效应和二次效应出现的可能性就越大",
+     "link": "https://finance.eastmoney.com/news/1351,202612183959052491.html",
+     "pubDate": "Fri, 18 Dec 2026 16:43:01 +0800",
+     "summary": "欧洲央行管委科赫尔：能源价格冲击持续越久，间接效应和二次效应出现的可能性就越大。我们尚未看到能源价格带来的广泛第二轮效应。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "欧洲央行管委科赫尔：能源价格冲击持续越久，间接效应和二次效应出现的可能性就越大"
+    },
+    {
+     "title": "汽车消费税来临前夜： “明年1月价格或会出现波动”",
+     "link": "https://finance.eastmoney.com/news/11262,202612183959052668.html",
+     "pubDate": "Fri, 18 Dec 2026 16:42:34 +0800",
+     "summary": "近日，财政部、海关总署、税务总局发布《关于调整消费税征收环节等有关事项的公告》，明确自 2027 年 1 月 1 日起 ，小 汽车 、 摩托车 、游艇、其他贵重首饰和珠宝玉石 4 个品目的消费税， 由生产（进口）环节后移至零售环节 。这是 1994 年消费税制度建立以来，小 汽车 税目 首次改变征收环节 。 对于消费税是否会引起 汽车 价格变动等问题，《中国经营报》记者致电多家4S店，多数4S店表示，暂时还未收到涨价通知。一位4S店销售人员告诉记者，一般来说年底的优惠比较大，随着政策的变化，下个月部分车型的价格会有所变动。 苏商 银行 特约研究员付一夫在接受记者采访时表示，税负转到零售端之后，",
+     "source": "东方财富股票",
+     "zh": "汽车消费税来临前夜： “明年1月价格或会出现波动”"
+    },
+    {
      "title": "AI正绑架美国家庭财富：散户34%持仓押注AI，从股市到债市，投资者“无处可藏”",
      "link": "https://wallstreetcn.com/articles/3788424",
      "pubDate": "Fri, 18 Dec 2026 16:39:56 +0800",
      "summary": "美国散户投资者的财富正越来越深地绑定在人工智能行情上。 12月18日，据英国《金融时报》，摩根大通本月发布的研究显示， AI相关股票已占美国散户投资者平均投资组合的34%；若剔除固定收益持仓，这一比例超过五分之二。 随着AI板块在股票指数中的权重不断上升，家庭财富、消费支出乃至整体经济都面临更高的行业集中风险。 摩根大通分析了近45万个自主交易型经纪账户， 发现散户不仅直接持有AI个股，也通过集合基金间接获得相关敞口。 Vanguard本周发布的研究也印证了这一趋势：其自主交易账户客户的AI敞口在两年内从28%升至35%，而且这一变化往往并非来自主动买入AI个股，而是指数基金持仓结构的变化。 ",
      "source": "华尔街见闻",
      "zh": "AI正绑架美国家庭财富：散户34%持仓押注AI，从股市到债市，投资者“无处可藏”"
-    },
-    {
-     "title": "欧洲央行管委科赫尔：昨日的决定使我们在未来几个月如有必要仍具备行动能力，并未预设路径",
-     "link": "https://finance.eastmoney.com/news/1351,202612183959048724.html",
-     "pubDate": "Fri, 18 Dec 2026 16:37:01 +0800",
-     "summary": "欧洲央行管委科赫尔：昨日的决定使我们在未来几个月如有必要仍具备行动能力，并未预设路径。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "欧洲央行管委科赫尔：昨日的决定使我们在未来几个月如有必要仍具备行动能力，并未预设路径"
-    },
-    {
-     "title": "特斯拉在加州训练Optimus人形机器人 22个数据采集职位公开招聘",
-     "link": "https://stock.eastmoney.com/news/1611,202612183959048883.html",
-     "pubDate": "Fri, 18 Dec 2026 16:37:01 +0800",
-     "summary": "有车主表示， 特斯拉 正在加州 托伦斯 服务中心为Optimus人形 机器人 进行数据训练，员工已在这里工作数月。截至当地时间周四， 特斯拉 招聘网站共列出了22个Optimus数据采集相关职位。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "特斯拉在加州训练Optimus人形机器人 22个数据采集职位公开招聘"
-    },
-    {
-     "title": "唯特偶：收到深圳证监局警示函",
-     "link": "https://finance.eastmoney.com/news/11219,202612183959048586.html",
-     "pubDate": "Fri, 18 Dec 2026 16:36:23 +0800",
-     "summary": "唯特偶 (301319.SZ)公告称，公司收到深圳证监局出具的警示函。经查，公司光模块、 先进封装 相关产品收入及在手订单规模较小，但2026年4月至5月披露相关投资者关系活动记录表时，信息披露不完整，未充分提示风险。此外，公司个别投资者关系活动未按规定形成记录表并及时披露。深圳证监局决定对公司及董事长兼总经理廖高兵、副总经理廖娅伶、董事会秘书钟科采取出具警示函的监管措施。上述行政监管措施不会影响公司日常生产经营。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "唯特偶：收到深圳证监局警示函"
-    },
-    {
-     "title": "荣丰控股：控股股东变更为广州昕图",
-     "link": "https://finance.eastmoney.com/news/11215,202612183959048132.html",
-     "pubDate": "Fri, 18 Dec 2026 16:36:08 +0800",
-     "summary": "荣丰控股 (000668.SZ)公告称，公司控股股东盛世达投资有限公司将其持有的公司股份4507.21万股（占公司股份总数的29.99%）协议转让给广州昕图企业发展有限公司（简称“广州昕图”），已完成过户登记手续。公司控股股东变更为广州昕图，实际控制人变更为陈群萍。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "荣丰控股：控股股东变更为广州昕图"
-    },
-    {
-     "title": "德展健康：全资子公司创新药WYY获中国药物临床试验批准",
-     "link": "https://finance.eastmoney.com/news/11219,202612183959048460.html",
-     "pubDate": "Fri, 18 Dec 2026 16:35:53 +0800",
-     "summary": "德展健康 (000813.SZ)公告称，公司全资子公司红惠新近日收到NMPA核准签发的《药物临床试验批准通知书》，同意WYY026B注射液开展临床试验，适应症为急性缺血性脑卒中。该药品为化学1类 创新药 ，已获美国FDA临床试验批准，本次获批将提升公司在心脑血管药品研发领域的竞争力，但对近期业绩无重大影响。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "德展健康：全资子公司创新药WYY获中国药物临床试验批准"
-    },
-    {
-     "title": "官方通报ChinaGT上海站撞车起火事故",
-     "link": "https://finance.eastmoney.com/news/11790,202612183959047827.html",
-     "pubDate": "Fri, 18 Dec 2026 16:35:37 +0800",
-     "summary": "2026年9月5日，2026中国超级跑车锦标赛（China GT）上海站GT3组别比赛发生赛车碰撞起火事故，导致2名车手受伤，造成较大不良社会影响。 经核查，该站赛事承办单位上海擎速赛事策划有限公司，未按照中国 汽车 摩托车 运动联合会《 汽车 场地赛办赛指南》和《赛事安全生产管理规定》等办赛要求于赛前进行消防安全演练，未能尽到赛事组织者应当履行的安全保障义务，违反《中华人民共和国体育法》第一百零二条第三款规定，构成了未按要求采取风险防范及应急处置预案等保障措施的违法行为。依据《中华人民共和国体育法》第一百一十三条第（五）项规定，本市有关执法机构决定对上海擎速赛事策划有限公司的违法行为责令改正",
-     "source": "东方财富股票",
-     "zh": "官方通报ChinaGT上海站撞车起火事故"
     },
     {
      "title": "上半年笑“老登” 年底抢着和“老登”坐一桌 AI基金遭白酒反超",
@@ -2346,14 +2378,6 @@ window.INDUSTRY_DATA = {
      "zh": "12月18日涨停复盘：57只股涨停 国光电器9天5板"
     },
     {
-     "title": "Fairmount Biotech SPAC prices $75M IPO at $10 per share",
-     "link": "https://seekingalpha.com/news/4684205-fairmount-biotech-spac-prices-75m-ipo-at-10-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 02:47:17 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Fairmount Biotech SPAC IPO定价为7500万美元，每股10美元"
-    },
-    {
      "title": "A股突变！尾盘大资金又进场了 沪深300ETF华泰柏瑞爆量",
      "link": "https://stock.eastmoney.com/news/11215,202612183959007421.html",
      "pubDate": "Fri, 18 Dec 2026 15:47:13 +0800",
@@ -2362,36 +2386,12 @@ window.INDUSTRY_DATA = {
      "zh": "A股突变！尾盘大资金又进场了 沪深300ETF华泰柏瑞爆量"
     },
     {
-     "title": "6K to go public in $550M merger with D. Boral Acquisition",
-     "link": "https://seekingalpha.com/news/4684206-6k-to-go-public-in-550m-merger-with-d-boral-acquisition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 02:36:11 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "6K 将以 5.5 亿美元与 D. Boral Acquisition 合并上市"
-    },
-    {
      "title": "CD sales are surging — here&apos;s why Gen Z are driving a physical music revival",
      "link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
      "pubDate": "Fri, 18 Dec 2026 07:24:26 GMT",
      "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
      "source": "CNBC",
      "zh": "CD 销量激增——这就是 Z 世代推动实体音乐复兴的原因"
-    },
-    {
-     "title": "UK retail sales rebound in November as Black Friday boosts spending",
-     "link": "https://seekingalpha.com/news/4684220-uk-retail-sales-rebound-in-november-as-black-friday-boosts-spending?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 02:18:26 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "黑色星期五刺激消费，英国 11 月零售额反弹"
-    },
-    {
-     "title": "VSE Corporation unit wins $11.20M DLA contract for TF-33 fuel pump housings",
-     "link": "https://seekingalpha.com/news/4684191-vse-corporation-unit-wins-1120m-dla-contract-for-tf-33-fuel-pump-housings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 02:13:58 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "VSE Corporation 部门赢得 1,120 万美元的 DLA TF-33 燃油泵壳体合同"
     },
     {
      "title": "2026年，Agent的死亡名单",

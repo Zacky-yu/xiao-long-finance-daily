@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/19 06:20:44",
+ "generated_at": "2026/12/19 06:32:29",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+     "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+     "pubDate": "Fri, 18 Dec 2026 22:19:44 +0000",
+     "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+     "source": "TechCrunch AI",
+     "zh": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
+    },
     {
      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
      "link": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, an",
      "source": "arXiv cs.AI",
      "zh": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents"
-    },
-    {
-     "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
-     "link": "https://arxiv.org/abs/2612.27429",
-     "pubDate": "Fri, 18 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.27429v1 Announce Type: new Abstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive targeting simulation motivated by systems such as Palan",
-     "source": "arXiv cs.AI",
-     "zh": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework"
     }
    ]
   },
@@ -1099,9 +1099,9 @@ window.INDUSTRY_DATA = {
    "items": [
     {
      "title": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
-     "link": "https://www.statnews.com/2026/12/18/luigi-mangione-gets-more-than-35-years-in-prison-in-the-killing-of-unitedhealthcares-brian-thompson/?utm_campaign=rss",
+     "link": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
      "pubDate": "Fri, 18 Dec 2026 22:16:48 +0000",
-     "summary": "NEW YORK — Luigi Mangione was sentenced to more than 35 years in prison on Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose family tearfully told the court…",
+     "summary": "Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson.",
      "source": "STAT News",
      "zh": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson"
     },
@@ -1778,12 +1778,28 @@ window.INDUSTRY_DATA = {
      "zh": "Anthropic stock closes up 12.78%, lifting the company&apos;s market cap above $2T for the first time, as investors&apos; confidence in the AI trade appears to rebound (Ashley Capoot/CNBC)"
     },
     {
+     "title": "GTA VI Now Playable at 30 FPS on Linux",
+     "link": "https://portwatch-vi.xyz/",
+     "pubDate": "Fri, 18 Dec 2026 21:47:17 +0000",
+     "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 11 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "GTA VI Now Playable at 30 FPS on Linux"
+    },
+    {
      "title": "OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company&apos;s safety teams, reversing a decision made earlier in the summer (Wall Street Journal)",
      "link": "https://www.techmeme.com/261218/p36#a261218p36",
      "pubDate": "Fri, 18 Dec 2026 16:45:02 -0500",
      "summary": "Wall Street Journal : OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made earlier in the summer &nbsp; &mdash;&nbsp; The company's previous executive overseeing safety teams clashed with some researchers over model ",
      "source": "Techmeme",
      "zh": "OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company&apos;s safety teams, reversing a decision made earlier in the summer (Wall Street Journal)"
+    },
+    {
+     "title": "The Issue with Nvidia No One Is Talking About",
+     "link": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
+     "pubDate": "Fri, 18 Dec 2026 21:36:10 +0000",
+     "summary": "Article URL: https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking Comments URL: https://news.ycombinator.com/item?id=50957659 Points: 24 # Comments: 11",
+     "source": "Hacker News",
+     "zh": "The Issue with Nvidia No One Is Talking About"
     },
     {
      "title": "Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine (Frederic Lardinois/The New Stack)",
@@ -1797,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
      "link": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
      "pubDate": "Fri, 18 Dec 2026 21:27:37 +0000",
-     "summary": "Article URL: https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/ Comments URL: https://news.ycombinator.com/item?id=50957554 Points: 85 # Comments: 13",
+     "summary": "Article URL: https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/ Comments URL: https://news.ycombinator.com/item?id=50957554 Points: 110 # Comments: 71",
      "source": "Hacker News",
      "zh": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO"
     },
@@ -1805,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "Muse Glimmer 30B",
      "link": "https://dev.meta.ai/models/muse-glimmer",
      "pubDate": "Fri, 18 Dec 2026 21:24:54 +0000",
-     "summary": "Article URL: https://dev.meta.ai/models/muse-glimmer Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 48 # Comments: 12",
+     "summary": "Article URL: https://dev.meta.ai/models/muse-glimmer Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 71 # Comments: 18",
      "source": "Hacker News",
      "zh": "Muse Glimmer 30B"
     },
@@ -1813,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "Muse Glimmer 1.5",
      "link": "https://research.meta.ai/blog/muse-glimmer-1-5",
      "pubDate": "Fri, 18 Dec 2026 21:21:31 +0000",
-     "summary": "Article URL: https://research.meta.ai/blog/muse-glimmer-1-5 Comments URL: https://news.ycombinator.com/item?id=50957468 Points: 13 # Comments: 1",
+     "summary": "Article URL: https://research.meta.ai/blog/muse-glimmer-1-5 Comments URL: https://news.ycombinator.com/item?id=50957468 Points: 16 # Comments: 1",
      "source": "Hacker News",
      "zh": "Muse Glimmer 1.5"
     },
@@ -1837,25 +1853,9 @@ window.INDUSTRY_DATA = {
      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
      "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
      "pubDate": "Fri, 18 Dec 2026 20:56:56 +0000",
-     "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 74 # Comments: 14",
+     "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 87 # Comments: 18",
      "source": "Hacker News",
      "zh": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key"
-    },
-    {
-     "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
-     "link": "https://subjective.work/blog/piskuit/en.html",
-     "pubDate": "Fri, 18 Dec 2026 20:51:03 +0000",
-     "summary": "Article URL: https://subjective.work/blog/piskuit/en.html Comments URL: https://news.ycombinator.com/item?id=50957129 Points: 7 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver"
-    },
-    {
-     "title": "New versions of CockroachDB are going to be closed source",
-     "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
-     "pubDate": "Fri, 18 Dec 2026 20:50:26 +0000",
-     "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 79 # Comments: 66",
-     "source": "Hacker News",
-     "zh": "New versions of CockroachDB are going to be closed source"
     },
     {
      "title": "State Department takes systems offline amid cybersecurity investigation",
@@ -2002,6 +2002,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "OnePlus 16R may be how the rest of the world meets China’s OnePlus Turbo 7 Pro",
+     "link": "https://www.androidauthority.com/oneplus-16r-specs-firmware-leak-3748480/",
+     "pubDate": "Fri, 18 Dec 2026 22:17:42 +0000",
+     "summary": "The rest of the world, minus North America and Europe, of course.",
+     "source": "Android Authority",
+     "zh": "OnePlus 16R may be how the rest of the world meets China’s OnePlus Turbo 7 Pro"
+    },
+    {
      "title": "Samsung prepares fresh Galaxy Store warnings for apps from unverified developers",
      "link": "https://www.androidauthority.com/samsung-galaxy-store-unverified-developer-messages-3748487/",
      "pubDate": "Fri, 18 Dec 2026 22:07:17 +0000",
@@ -2112,14 +2120,6 @@ window.INDUSTRY_DATA = {
      "summary": "The company is hoping to finally snag Starship and its Super Heavy booster in one go.",
      "source": "Engadget",
      "zh": "SpaceX will attempt a Starship double catch again this weekend"
-    },
-    {
-     "title": "ChatGPT’s new voice model can see, listen, and talk to you at the same time",
-     "link": "https://www.androidauthority.com/chatgpt-gpt-live-1-2-full-duplex-video-3748446/",
-     "pubDate": "Fri, 18 Dec 2026 20:16:35 +0000",
-     "summary": "ChatGPT is also getting 15 new voices across several languages.",
-     "source": "Android Authority",
-     "zh": "ChatGPT’s new voice model can see, listen, and talk to you at the same time"
     },
     {
      "title": "Nomad is back on Android, and its Galaxy S26 Ultra leather cases were worth the wait",
@@ -2250,6 +2250,38 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+     "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+     "pubDate": "Fri, 18 Dec 2026 22:22:48 GMT",
+     "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+     "source": "CNBC",
+     "zh": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing"
+    },
+    {
+     "title": "Lumine Group appoints new COO",
+     "link": "https://seekingalpha.com/news/4684801-lumine-group-appoints-new-coo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 17:22:44 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Lumine Group appoints new COO"
+    },
+    {
+     "title": "Opportunity Bancorp names Darryl Rensmon as CEO",
+     "link": "https://seekingalpha.com/news/4684800-opportunity-bancorp-names-darryl-rensmon-as-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 17:20:44 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Opportunity Bancorp names Darryl Rensmon as CEO"
+    },
+    {
+     "title": "Bragg Gaming Group receives Nasdaq notice of noncompliance",
+     "link": "https://seekingalpha.com/news/4684799-bragg-gaming-group-receives-nasdaq-notice-of-noncompliance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 17:17:27 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Bragg Gaming Group receives Nasdaq notice of noncompliance"
+    },
+    {
      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
      "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
      "pubDate": "Fri, 18 Dec 2026 22:13:40 GMT",
@@ -2280,30 +2312,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "ChargePoint extends recent rally with another 14% advance"
-    },
-    {
-     "title": "Pimco Monthly Enhanced Income Fund declares CAD 0.0717 dividend",
-     "link": "https://seekingalpha.com/news/4684797-pimco-monthly-enhanced-income-fund-declares-cad-0_0717-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 17:07:41 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Pimco Monthly Enhanced Income Fund declares CAD 0.0717 dividend"
-    },
-    {
-     "title": "PIMCO Global Income Opportunities Fund - Unit - Class A declares CAD 0.0569 dividend",
-     "link": "https://seekingalpha.com/news/4684796-pimco-global-income-opportunities-fund-unit-class-a-declares-cad-0_0569-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 17:06:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "PIMCO Global Income Opportunities Fund - Unit - Class A declares CAD 0.0569 dividend"
-    },
-    {
-     "title": "Builders Capital Mortgage declares CAD 0.20 dividend",
-     "link": "https://seekingalpha.com/news/4684794-builders-capital-mortgage-declares-cad-0_20-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 17:05:51 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Builders Capital Mortgage declares CAD 0.20 dividend"
     },
     {
      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
@@ -2480,14 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "从19世纪的铁路狂热到世纪之交的互联网泡沫，历次基建投资热潮都留下了同一个教训：即便准确预见了未来，投资者依然可能损失惨重。如今，AI基建投资正面临类似的考验。 12月18日，伯恩斯坦（Bernstein）分析师Madison Rezaei等人在最新研报中复盘了近两个世纪的基建泡沫史，提出一个值得警惕的问题：如今AI行业热衷于宣传的“已宣布的吉瓦数（GW）”，是否正在成为互联网泡沫时期的“眼球数”？ 伯恩斯坦追踪的586GW数据中心规划产能中，仅有34%被认为具备可信的落地前景。即便如此，这部分产能仍超过当前运营规模的三倍。 该机构预计，2027年数据中心供应依然紧张，但2028年可能出现供应",
      "source": "华尔街见闻",
      "zh": "AI泡沫重蹈覆辙？伯恩斯坦复盘两百年历史，提出基建泡沫史的五大问题"
-    },
-    {
-     "title": "六年五次跑输短债，美国中长期国债创逾40年来最差相对表现，转机来了？",
-     "link": "https://wallstreetcn.com/articles/3788469",
-     "pubDate": "Sat, 19 Dec 2026 02:49:22 +0800",
-     "summary": "过去六年，投资者购买美国中长期国债，大多数时候都不如滚动持有短期国库券。如今，随着10年期美债收益率逼近5%，华尔街开始重新审视这一投资选择。 据彭博和美国银行汇编的数据，2026年以来，期限超过一年的美国国债总回报率接近零，而作为现金类资产代表的3个月期美国国库券回报率超过3%。 美国中长期国债或将录得六年来第五次跑输短期国库券，这在1981年有数据记录以来尚属首次。 从疫情引发的通胀飙升，到美国政府大举发债，再到AI热潮催生科技巨头创纪录的融资需求，多重压力接连冲击美债市场。与此同时，美联储反复加息，使得短期国库券在利率风险较低的情况下，仍能为投资者提供可观的收益。 不过，部分华尔街机构认",
-     "source": "华尔街见闻",
-     "zh": "六年五次跑输短债，美国中长期国债创逾40年来最差相对表现，转机来了？"
     }
    ]
   },

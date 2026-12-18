@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/18 14:17:32",
+ "generated_at": "2026/12/18 14:29:48",
  "recent_days": 7,
  "industries": [
   {
@@ -23,6 +23,30 @@
      "summary": "智东西 作者 | 李水青 编辑 | 云鹏 当AI智能体杀入家庭，智能家居的牌局会怎么变？ 智东西12月18日报道，12月17日，萤石智能生活体验中心在杭州总部园区正式开幕。园区集中展示了萤石将AI能力融入家庭的产品布局。智能家居的竞争，正在从设备联网、单品智能，向场景理解与主动服务推进。 智东西第一时间来到现场，发现从智能入户、居家安防，到母婴看护、适老照护，再到儿童守护和宠物陪伴，AI开始向家庭生活的更多角落渗透。门锁、摄像机、雷达、机器人各显身手，背后比拼的点，也成为视觉感知、模型能力、设备协同与云端服务等综合实力。 智能家居的下一轮竞争，谁能率先摸到AI的「GPT时刻」？模型迭代越来越快",
      "source": "智东西",
      "zh": "AI智能体杀入家庭，全屋智能牌局怎么变？对话萤石团队"
+    },
+    {
+     "title": "两年了，AI打宝可梦，终拿天梯第一！初代Claude没出新手村",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749737&idx=3&sn=a235da295ac438742dd0f86a3e5d28a7",
+     "pubDate": "Fri, 18 Dec 2026 11:57:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "两年了，AI打宝可梦，终拿天梯第一！初代Claude没出新手村"
+    },
+    {
+     "title": "2027，超级智能之年：新智元ALL in ASI英雄帖",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749737&idx=2&sn=2349a0a51543299197008d372d01c29b",
+     "pubDate": "Fri, 18 Dec 2026 11:57:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "2027，超级智能之年：新智元ALL in ASI英雄帖"
+    },
+    {
+     "title": "英伟达的卡，卡不住中国智驾了？华为云悄悄憋出一个大招！",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749737&idx=1&sn=7aa64ef9c9268d0fb70521427bac222a",
+     "pubDate": "Fri, 18 Dec 2026 11:57:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "英伟达的卡，卡不住中国智驾了？华为云悄悄憋出一个大招！"
     },
     {
      "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
@@ -153,6 +177,30 @@
      "zh": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理"
     },
     {
+     "title": "准确率仅56%！视频理解基准VIKON用「知识冲突」考倒13款大模型",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749560&idx=3&sn=e49373c1a85ec493e6f268b3272911da",
+     "pubDate": "Thu, 17 Dec 2026 19:30:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "准确率仅56%！视频理解基准VIKON用「知识冲突」考倒13款大模型"
+    },
+    {
+     "title": "美国CS专业爆冷，在读生暴跌近20%！年轻人转头学修空调",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749560&idx=2&sn=a6825f3131760cb4085a9c9963e8f4de",
+     "pubDate": "Thu, 17 Dec 2026 19:30:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "美国CS专业爆冷，在读生暴跌近20%！年轻人转头学修空调"
+    },
+    {
+     "title": "豆包工作日活冲破1200万！进厂一年省下3000万电费，双11追单抢爆款",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749560&idx=1&sn=0ffec8a9752afd82195c0f2fe5798c10",
+     "pubDate": "Thu, 17 Dec 2026 19:30:00 +0800",
+     "summary": "有了豆包工作后，AI 终于在千行百业长出触手了",
+     "source": "新智元",
+     "zh": "豆包工作日活冲破1200万！进厂一年省下3000万电费，双11追单抢爆款"
+    },
+    {
      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
      "link": "https://www.qbitai.com/2026/12/517805.html",
      "pubDate": "Thu, 17 Dec 2026 10:54:26 +0000",
@@ -199,54 +247,6 @@
      "summary": "",
      "source": "量子位",
      "zh": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人"
-    },
-    {
-     "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
-     "link": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
-     "pubDate": "Thu, 17 Dec 2026 09:25:17 +0000",
-     "summary": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31. The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support appeared first on ",
-     "source": "MarkTechPost",
-     "zh": "TypeSafe AI 发布 Jev 1.16 决策模型并提供 24 个月支持"
-    },
-    {
-     "title": "实测WorkBuddy“老大哥”焕新版，这才是AI时代程序员想要的工具？",
-     "link": "https://zhidx.com/p/621049.html",
-     "pubDate": "Thu, 17 Dec 2026 16:15:15 +0800",
-     "summary": "智东西 作者 | 江宇 编辑 | 漠影 Agent Harness大火，我手头也攒了不少尚不完善的小游戏原型。先来看看这款3D赛车效果如何？ 乍一看，是不是挺像那么回事儿？不过，这款游戏还有个相当离谱的Bug：倒车比往前开还快！ 只要在起跑线附近倒车、折返，每冲过一次起跑线，游戏就算我跑完一圈。照这么个跑法，三次冲线就能完赛。 为了修好这个Bug，我前前后后折腾了不少时间，最终还是把这个项目暂时搁置了。 程序出现Bug再正常不过，但Vibe Coding玩久了，大概都会有一种颇为矛盾的感受。明明开发任务已经交给AI了，自己却还是得一直守在电脑前。 AI写完代码，你得打开网页看看效果。发现Bug",
-     "source": "智东西",
-     "zh": "实测WorkBuddy“老大哥”焕新版，这才是AI时代程序员想要的工具？"
-    },
-    {
-     "title": "价格击穿地板！混元新图像模型来了，设计师的天又要塌了",
-     "link": "https://zhidx.com/p/621361.html",
-     "pubDate": "Thu, 17 Dec 2026 15:15:40 +0800",
-     "summary": "智东西 作者 | 王涵 编辑 | 心缘 智东西12月17日报道，今天，腾讯混元发布新一代 图像模型Hy Image3.5 ，可实现精准编辑，在可控性、一致性和交付质量上进一步提升。 该模型面向 专业级视觉设计场景 ，新增透明生成、组图生成、视觉指代三项新能力。 除商业海报、剧集分镜、影视物料、UI设计、创意插画、品牌视觉、电商素材等平面创作场景外，Hy Image3.5新增能力还进一步覆盖Live2D、3D游戏特效等动态及三维视觉内容制作需求。 智东西第一时间上手体验。 我们让模型参考埃隆·马斯克、达里奥·阿莫代、萨姆·奥尔特曼以及马克·扎克伯格的肖像，生成一张“AI复仇者联盟”的海报。 ▲“",
-     "source": "智东西",
-     "zh": "价格击穿地板！混元新图像模型来了，设计师的天又要塌了"
-    },
-    {
-     "title": "59999元！又一国产AI智能体主机登场，本地跑3000亿参数模型，搭AMD旗舰芯",
-     "link": "https://zhidx.com/p/621355.html",
-     "pubDate": "Thu, 17 Dec 2026 14:02:14 +0800",
-     "summary": "智东西 作者 | 云鹏 编辑 | 漠影 智东西12月17日北京现场报道，刚刚，国内PC硬件厂商 七彩虹 旗下品牌COLORFIRE，联合AMD、京东正式发布了 灵创Mini Pro AI智能体主机。 这款产品体积约3.79L，搭载 AMD锐龙AI Max+ PRO 495处理器， 支持 192GB LPDDR5X统一内存， 最高可划拨160GB显存，根据官方信息，单机最高可运行 3000亿参数级本地大模型。 现场公布的实测数据显示，在16K输入、开启思考与MTP条件下，该机运行Qwen3.8-Flash-Next 125B模型时， 预填充速度达到1987 tokens/s， JSON解码速度为",
-     "source": "智东西",
-     "zh": "59999元！又一国产AI智能体主机登场，本地跑3000亿参数模型，搭AMD旗舰芯"
-    },
-    {
-     "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
-     "link": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
-     "pubDate": "Thu, 17 Dec 2026 05:25:14 +0000",
-     "summary": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens. The post Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security D",
-     "source": "MarkTechPost",
-     "zh": "Perplexity AI发布Guardian 1 Decider，安全检测决策模型"
-    },
-    {
-     "title": "6台相机如何搞定空间/体积视频重建？清华等斩获SIGGRAPH Asia 2026顶级挑战赛冠军",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081201&idx=3&sn=2cca0ef0a732a635b178ab59dafea7b7",
-     "pubDate": "Thu, 17 Dec 2026 12:09:00 +0800",
-     "summary": "单张消费级显卡实现动态三维重建。",
-     "source": "机器之心",
-     "zh": "6台相机如何搞定空间/体积视频重建？清华等斩获SIGGRAPH Asia 2026顶级挑战赛冠军"
     }
    ]
   },
@@ -256,6 +256,46 @@
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "DRAM spot price continues to fall",
+     "link": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:15:55 +0000",
+     "summary": "Overall demand has shown no improvement, leaving the market without buying support, said TrendForce yesterday. ‘Most suppliers have stopped quoting proactively to wait and see how conditions develop, resulting in […] The post DRAM spot price continues to fall appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "DRAM现货价格持续下跌"
+    },
+    {
+     "title": "Datacentre building boom to last through 2027",
+     "link": "https://www.electronicsweekly.com/news/business/data-centre-building-boom-to-last-through-2027-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:12:09 +0000",
+     "summary": "Q3 Datacentre Physical Infrastructure (DCPI) manufacturer revenues grew 39% YoY to $17.5 billion, says Dell’Oro, as demand for AI datacentre capacity shows no sign of softening. “Financial markets may be […] The post Datacentre building boom to last through 2027 appeared first on Electronics Weekly ",
+     "source": "Electronics Weekly",
+     "zh": "数据中心建设热潮将持续到 2027 年"
+    },
+    {
+     "title": "Navitas and  X-Fab to invest $100m in SiC by 2030",
+     "link": "https://www.electronicsweekly.com/news/business/navigate-and-x-fab-to-invest-100m-in-sic-by-2030-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:05:46 +0000",
+     "summary": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
+     "source": "Electronics Weekly",
+     "zh": "Navitas 和 X-Fab 计划到 2030 年在 SiC 领域投资 1 亿美元"
+    },
+    {
+     "title": "Eicedriver 650V half-bridge gate driver ICs",
+     "link": "https://www.electronicsweekly.com/news/products/eicedriver-650v-half-bridge-gate-driver-ics-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:03:22 +0000",
+     "summary": "Infineon has introduced two EiceDRIVER 650V half-bridge gate driver ICs for IGBTs, silicon MOSFETs and CoolSiC MOSFETs. The devices are the industry’s first 650V half-bridge gate driver ICs to integrate […] The post Eicedriver 650V half-bridge gate driver ICs appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Eicedriver 650V 半桥栅极驱动器 IC"
+    },
+    {
+     "title": "Innexis ANA now on Google Cloud",
+     "link": "https://www.electronicsweekly.com/news/business/innexis-ana-now-on-google-cloud-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:02:13 +0000",
+     "summary": "Siemens has announced that Innexis Architecture Native Acceleration (ANA) software now supports deployment on Google Cloud, enabling earlier software development and validation for physical AI systems including SDVs, robotics and […] The post Innexis ANA now on Google Cloud appeared first on Electro",
+     "source": "Electronics Weekly",
+     "zh": "Innexis ANA 现已在 Google Cloud 上运行"
+    },
     {
      "title": "Samsung says KV cache demand could rise 150% a year",
      "link": "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html",
@@ -321,6 +361,14 @@
      "zh": "意法半导体希望其制造专业知识能够解锁人工智能的光学连接"
     },
     {
+     "title": "Micron and Wolfspeed announce $600m strategic collaboration",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/wolfspeed-micron-171226.shtml",
+     "pubDate": "Thu, 17 Dec 2026 18:22:30 GMT",
+     "summary": "Wolfspeed Inc of Durham, NC, USA — which makes silicon carbide (SiC) materials and power semiconductor devices — and Micron Technology Inc of Boise, ID, USA have announced a $600m strategic collaboration – including a $200m equity investment – to advance next-generation semiconductor technologies, a",
+     "source": "Semiconductor Today",
+     "zh": "美光与 Wolfspeed 宣布 6 亿美元的战略合作"
+    },
+    {
      "title": "Scaling Optical Interconnects: The Production Test Challenge",
      "link": "https://semiwiki.com/semiconductor-manufacturers/teradyne/375899-optical-testing-becomes-critical-to-scaling-ai-infrastructure/",
      "pubDate": "Thu, 17 Dec 2026 18:00:49 +0000",
@@ -353,36 +401,12 @@
      "zh": "Nordic 融入边缘人工智能的无声革命"
     },
     {
-     "title": "Silanna sampling its FirePower Octane laser-firing chipset for LiDAR",
-     "link": "https://www.electronicsweekly.com/news/products/silanna-sampling-the-firepower-octane-laser-firing-chipset-for-lidar-2026-12/",
-     "pubDate": "Thu, 17 Dec 2026 15:23:19 +0000",
-     "summary": "Silanna is sampling its FirePower Octane, a matched laser-firing chipset for high-performance multi-channel LiDAR arrays. It targets time-of-flight ranging systems based on either VCSEL or EEL lasers. The company highlights […] The post Silanna sampling its FirePower Octane laser-firing chipset for ",
-     "source": "Electronics Weekly",
-     "zh": "Silanna 为其 LiDAR 的 FirePower Octane 激光发射芯片组提供样品"
-    },
-    {
-     "title": "Micron to spend $25bn on HBM packaging plant in New York",
-     "link": "https://www.electronicsweekly.com/news/business/micron-to-spend-25bn-on-hbm-packaging-plant-in-new-york-2026-12/",
-     "pubDate": "Thu, 17 Dec 2026 15:13:11 +0000",
-     "summary": "Micron plans to invest $25bn to build its first US advanced packaging site for HBM products at Marcy, New York, including packaging R&D and high-volume manufacturing. At full build out, […] The post Micron to spend $25bn on HBM packaging plant in New York appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "美光科技将斥资 250 亿美元在纽约建设 HBM 封装厂"
-    },
-    {
      "title": "De-Risk Electronics Design with Material Characterization",
      "link": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
      "pubDate": "Thu, 17 Dec 2026 15:00:00 +0000",
      "summary": "Precise Validation for Your Electronics Design. Discover how material characterization can inform decision-making for more reliable electronics, from PSAs and TIMs to materials used in flexible circuits. Optimize processing and assembly conditions Streamline product development with informed materia",
      "source": "EE Times",
      "zh": "通过材料表征降低电子设计风险"
-    },
-    {
-     "title": "Fable: The CEO Who Created Value",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-the-ceo-who-created-value-2026-12/",
-     "pubDate": "Thu, 17 Dec 2026 14:21:23 +0000",
-     "summary": "There was once a tech CEO who, in his 15 year tenure, presided over a rise in the company’s market cap of over $4.5 trillion. It represented an increase in […] The post Fable: The CEO Who Created Value appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "寓言：创造价值的首席执行官"
     },
     {
      "title": "Trust Makes AI Acceleration Possible in Semiconductor Engineering",
@@ -425,20 +449,28 @@
      "zh": "ASI 使用超低功耗 ASIC 为植入式医疗设备供电"
     },
     {
-     "title": "DigiKey premieres three-part Aerospace and Exploration video series",
-     "link": "https://www.electronicsweekly.com/news/business/distribution/digikey-premieres-aerospace-and-exploration-video-series-2026-12/",
-     "pubDate": "Thu, 17 Dec 2026 11:54:41 +0000",
-     "summary": "DigiKey is releasing a new video series, Aerospace and Exploration, covering the technologies driving developments in aerospace, defence and satellite communications. The series – which is sponsored by by Qorvo, […] The post DigiKey premieres three-part Aerospace and Exploration video series appeare",
-     "source": "Electronics Weekly",
-     "zh": "DigiKey 首次推出由三部分组成的航空航天和探索视频系列"
+     "title": "Smartphone production falls 19.9% year-on-year in Q3 to 263 million units",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/trendforce-171226.shtml",
+     "pubDate": "Thu, 17 Dec 2026 13:37:31 GMT",
+     "summary": "TrendForce’s latest smartphone industry research indicates that low-cost memory inventories were largely depleted in third-quarter 2026, while memory contract prices continued to climb. Against this backdrop, global smartphone production fell to 263 million units, down about 4.5% quarter-on-quarter ",
+     "source": "Semiconductor Today",
+     "zh": "第三季度智能手机产量同比下降19.9%至2.63亿部"
     },
     {
-     "title": "Blue Origin gets New Glenn boost from $10 billion Series A funding",
-     "link": "https://www.electronicsweekly.com/news/business/finance/blue-origin-gets-new-glenn-boost-from-10-billion-series-a-funding-2026-12/",
-     "pubDate": "Thu, 17 Dec 2026 10:44:03 +0000",
-     "summary": "Blue Origin’s first external financing round has raised $10 billion for the Jeff Bezos space company. The series A funding was lead by Coatue and Jeff Bezos himself. There was […] The post Blue Origin gets New Glenn boost from $10 billion Series A funding appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Blue Origin 获得 New Glenn 100 亿美元 A 轮融资的支持"
+     "title": "Infineon launches next-gen medium-voltage GaN portfolio",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-171226.shtml",
+     "pubDate": "Thu, 17 Dec 2026 12:08:23 GMT",
+     "summary": "Infineon Technologies AG of Munich, Germany has introduced its next-generation medium-voltage gallium nitride GaN technology with the launch of the CoolGaN Transistor 100V G5 (IGC016K10S2, is available now). Production of the devices is planned to transition to 300mm wafers by the end of 2027, reinf",
+     "source": "Semiconductor Today",
+     "zh": "英飞凌推出下一代中压 GaN 产品组合"
+    },
+    {
+     "title": "CEA-Leti presents first CMOS-compatible hybrid bonding of active GaN RF transistors onto 300mm BiCMOS silicon wafer",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/leti-171226.shtml",
+     "pubDate": "Thu, 17 Dec 2026 09:21:55 GMT",
+     "summary": "Micro/nanotechnology R&D center CEA-Leti of Grenoble, France has demonstrated the first known CMOS-compatible hybrid bonding of active gallium nitride (GaN) radio frequency (RF) transistors onto a 300mm silicon wafer...",
+     "source": "Semiconductor Today",
+     "zh": "CEA-Leti 推出首个 CMOS 兼容混合键合技术，将有源 GaN RF 晶体管集成到 300mm BiCMOS 硅晶圆上"
     },
     {
      "title": "High-NA EUV: Up In Stitches",
@@ -463,38 +495,6 @@
      "summary": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck. The post Breaking The Memory Wall: How HBM Powers AI Data Centers appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "打破内存墙：HBM 如何为 AI 数据中心提供动力"
-    },
-    {
-     "title": "Does Photonics Have a Moore’s Law?",
-     "link": "https://semiengineering.com/does-photonics-have-a-moores-law/",
-     "pubDate": "Thu, 17 Dec 2026 08:02:12 +0000",
-     "summary": "Electronics has scaled feature sizes. What can photonics scale? The post Does Photonics Have a Moore’s Law? appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "光子学有摩尔定律吗？"
-    },
-    {
-     "title": "Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to Systems",
-     "link": "https://semiengineering.com/sentaurus-ii-ai-driven-multi-scale-multi-physics-tcad-from-silicon-to-systems/",
-     "pubDate": "Thu, 17 Dec 2026 08:01:54 +0000",
-     "summary": "Combining GPU-accelerated TCAD simulation, AI-driven workflows, and multiscale multiphysics analysis to expand design space exploration, accelerate process development, and co-optimize device and package performance. The post Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to S",
-     "source": "Semiconductor Engineering",
-     "zh": "Sentaurus II：人工智能驱动、多尺度、多物理场 TCAD（从芯片到系统）"
-    },
-    {
-     "title": "Advanced Packaging Conference: How Power And Interconnects Are Driving AI System Performance",
-     "link": "https://semiengineering.com/advanced-packaging-conference-how-power-and-interconnects-are-driving-ai-system-performance/",
-     "pubDate": "Thu, 17 Dec 2026 08:01:46 +0000",
-     "summary": "The center of gravity has moved from the SoC to the chiplet, and the question now is how to build at industrial scale. The post Advanced Packaging Conference: How Power And Interconnects Are Driving AI System Performance appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "先进封装会议：电源和互连如何推动人工智能系统性能"
-    },
-    {
-     "title": "IEDM 2026 Highlights in Advanced Logic, Memory, and 3D Integration",
-     "link": "https://semiwiki.com/events/377500-iedm-2026-highlights-in-advanced-logic-memory-and-3d-integration/",
-     "pubDate": "Wed, 16 Dec 2026 18:00:42 +0000",
-     "summary": "The 72nd International Electron Devices Meeting accepted 275 of a record 931 submissions, plus one late-news paper, across 42 sessions. The December 14 press briefing highlighted research on logic scaling, memory bandwidth, packaging, power delivery, and sensing. Two focus sessions addressed semicon",
-     "source": "SemiWiki",
-     "zh": "IEDM 2026 高级逻辑、内存和 3D 集成亮点"
     }
    ]
   },
@@ -1721,6 +1721,30 @@
    "total": 18,
    "items": [
     {
+     "title": "小红书年度关键词「手搓」背后，一场正在发生的社区演变",
+     "link": "https://www.tmtpost.com/8244679.html",
+     "pubDate": "Fri, 18 Dec 2026 14:22:24 +0800",
+     "summary": "AI降低了创造的门槛，也让社区进一步承载生活的可能。",
+     "source": "钛媒体",
+     "zh": "小红书年度关键词「手搓」背后，一场正在发生的社区演变"
+    },
+    {
+     "title": "南京医药被全军禁采，400亿营收挤出4亿利润",
+     "link": "https://www.huxiu.com/article/4914596.html?f=rss",
+     "pubDate": "Fri, 18 Dec 2026 14:18:50 +0800",
+     "summary": "本文来自微信公众号： 大橘财经 ，作者：王力 一家拥有75年历史、年营收超过500亿元的医药流通巨头，因围标串标被暂停全军集中采购资格。 据军队采购网处理信息，自12月14日起，南京医药集团股份有限公司（以下简称“南京医药”，600713.SH）因涉及围标串标被暂停参与全军范围内的集中采购。 就在半年前，南京医药还曾在一项军队医疗设备采购中，以335万元的报价位列评审第一。 作为国内头部医药流通企业，南京医药业务覆盖江苏、安徽、福建、湖北等地近70个城市。然而，庞大的销售规模背后，这家企业的生意却没有想象中赚钱。 今年前三季度，南京医药实现营业收入416.87亿元，归母净利润4.15亿元。平均",
+     "source": "虎嗅",
+     "zh": "南京医药被全军禁采，400亿营收挤出4亿利润"
+    },
+    {
+     "title": "漫威要么疯了，要么全世界被漫威骗了。《复联5》拍得多疯狂？",
+     "link": "https://www.huxiu.com/article/4914406.html?f=rss",
+     "pubDate": "Fri, 18 Dec 2026 14:18:09 +0800",
+     "summary": "多元宇宙一收束就急着大清洗，究竟是真疯还是漫威憋大招，等着全世界来喷一年换个反转？ 这次的故事发展是足够疯狂的，是疯狂到违背商业逻辑的，而从该基础出发，我是非常理解为何网上会大面积喷烂的。",
+     "source": "虎嗅",
+     "zh": "漫威要么疯了，要么全世界被漫威骗了。《复联5》拍得多疯狂？"
+    },
+    {
      "title": "Sources: Huawei tells suppliers it aims to double AI chip shipments to 2M+ in 2027, but asks some clients to secure their own HBM amid US export restrictions (Reuters)",
      "link": "https://www.techmeme.com/261218/p3#a261218p3",
      "pubDate": "Fri, 18 Dec 2026 01:15:03 -0500",
@@ -1849,22 +1873,6 @@
      "zh": "特斯拉高管朱晓彤减持 32970 股，套现超 1200 万美元"
     },
     {
-     "title": "中国汽车靠什么赢得下一轮竞争？四位汽车业大佬给出答案",
-     "link": "https://www.huxiu.com/article/4914586.html?f=rss",
-     "pubDate": "Fri, 18 Dec 2026 13:34:52 +0800",
-     "summary": "本文来自微信公众号： 中国企业家杂志 ，编辑：马吉英，作者：任娅斐 整顿行业秩序，应该从哪里入手？ 12月11日～13日，由《中国企业家》杂志社主办的2026（第二十四届）影响力企业家年会（原中国企业领袖年会），在北京召开。在13日举办的“汽车产业变革的深水区与新命题”高峰对话环节，世界汽车工程师学会联合会终身名誉主席，清华大学教授、汽车产业与技术战略研究院院长赵福全，中国汽车工程学会名誉理事长、中国汽车人才研究会名誉理事长、华汽汽车文化基金会理事长付于武，零跑科技创始人、董事长兼CEO朱江明，保隆科技董事长兼总裁张祖秋，就汽车产业转型、供应链降本、车企出海等话题进行了深入探讨。 以下为核心要",
-     "source": "虎嗅",
-     "zh": "中国汽车靠什么赢得下一轮竞争？四位汽车业大佬给出答案"
-    },
-    {
-     "title": "2026年，Agent的死亡名单",
-     "link": "https://www.huxiu.com/article/4914585.html?f=rss",
-     "pubDate": "Fri, 18 Dec 2026 13:31:33 +0800",
-     "summary": "本文来自微信公众号： 全天候科技 ，作者：全天候科技 今年春天争相“养虾”的互联网大厂，到了冬天又不约而同地放弃了其中一些“龙虾”。 近日，阿里云启动旗下智能体（Agent）产品JVS Claw的下线工作。根据相关产品变更通知，JVS Claw将于明年1月8日停止新购，2月8日停止续订，3月8日全面停止服务，现有用户可迁移至阿里旗下的另一款Agent产品QoderWake。 这款于今年3月25日正式上线的产品，甚至等不到自己的第一个生日。 无独有偶，同样在今年3月乘着OpenClaw东风推出的腾讯QClaw，也将于12月24日正式停止服务，相关用户被引导至腾讯旗下的另一款产品WorkBuddy",
-     "source": "虎嗅",
-     "zh": "2026年，Agent的死亡名单"
-    },
-    {
      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
      "link": "https://github.com/web-casa/divemakeup",
      "pubDate": "Fri, 18 Dec 2026 05:30:04 +0000",
@@ -1951,14 +1959,6 @@
      "summary": "Kyle Baird / The Block : Binance plans to complete its post-quantum infrastructure upgrades by the end of January, and move all cold-wallet operations to single-use addresses by March &nbsp; &mdash;&nbsp; Binance wants to reduce its quantum risks by retiring reused cold-wallet addresses, with 57 pro",
      "source": "Techmeme",
      "zh": "币安计划在一月底之前完成后量子基础设施升级，并在三月份之前将所有冷钱包操作转移到一次性地址（Kyle Baird/The Block）"
-    },
-    {
-     "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-     "link": "https://arxiv.org/abs/2612.26424",
-     "pubDate": "Fri, 18 Dec 2026 02:53:49 +0000",
-     "summary": "Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 42 # Comments: 9",
-     "source": "Hacker News",
-     "zh": "在机器代码级别正式验证信号的安全性"
     }
    ]
   },
@@ -1968,6 +1968,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Motorola Razr Flex 27 tipped to feature an unannounced Snapdragon 8 Gen 5 ‘Advanced’ chip",
+     "link": "https://www.androidauthority.com/motorola-razr-flex-2027-snapdragon-8-gen-5-advanced-leak-3747988/",
+     "pubDate": "Fri, 18 Dec 2026 06:15:29 +0000",
+     "summary": "The wide foldable could have a little extra power under the hood.",
+     "source": "Android Authority",
+     "zh": "摩托罗拉 Razr Flex 27 有望采用未发布的 Snapdragon 8 Gen 5“高级”芯片"
+    },
     {
      "title": "Retroid Pocket Flip 3 is officially coming ‘soon,’ and here’s a first look",
      "link": "https://www.androidauthority.com/retroid-pocket-flip-3-confirmed-3747981/",
@@ -2169,14 +2177,6 @@
      "zh": "iFixit 拆解新款 iPad mini，发现可修复性改进值得欢迎"
     },
     {
-     "title": "Google releases Android 18 Beta 2 for Pixel phones",
-     "link": "https://www.androidauthority.com/android-18-beta-2-3747909/",
-     "pubDate": "Thu, 17 Dec 2026 21:26:07 +0000",
-     "summary": "Just as promised, new Betas are arriving on a biweekly schedule.",
-     "source": "Android Authority",
-     "zh": "谷歌发布适用于 Pixel 手机的 Android 18 Beta 2"
-    },
-    {
      "title": "Android 18 Beta 2 for Pixel rolling out",
      "link": "https://9to5google.com/2026/12/17/android-18-beta-2-pixel/",
      "pubDate": "Thu, 17 Dec 2026 21:19:33 +0000",
@@ -2216,6 +2216,30 @@
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "General Dynamics unit wins $11.36M Navy launcher system contract",
+     "link": "https://seekingalpha.com/news/4684189-general-dynamics-unit-wins-1136m-navy-launcher-system-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 01:23:12 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "通用动力公司赢得价值 1136 万美元的海军发射系统合同"
+    },
+    {
+     "title": "Foxconn, Rakuten Medical said to develop AI software for cancer therapy",
+     "link": "https://seekingalpha.com/news/4684204-foxconn-rakuten-medical-said-to-develop-ai-software-for-cancer-therapy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 01:20:55 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "富士康和乐天医疗据称将开发用于癌症治疗的人工智能软件"
+    },
+    {
+     "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
+     "link": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
+     "pubDate": "Fri, 18 Dec 2026 06:19:28 GMT",
+     "summary": "The threat of a first-ever strike looms over South Korea’s central bank amid opposition to its potential relocation outside Seoul.",
+     "source": "CNBC",
+     "zh": "为什么韩国央行 76 年来首次担心潜在的罢工"
+    },
     {
      "title": "Spartacus Metals names Holgren Lai CFO, succeeding Harry Nijjar",
      "link": "https://seekingalpha.com/news/4684183-spartacus-metals-names-holgren-lai-cfo-succeeding-harry-nijjar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -2311,22 +2335,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Prelude Therapeutics 公开发行股票定价约为 3500 万美元"
-    },
-    {
-     "title": "Byline Bancorp to buy F.N.B.C. of La Grange in $66.5M all-stock deal",
-     "link": "https://seekingalpha.com/news/4684200-byline-bancorp-to-buy-fnbc-of-la-grange-in-665m-all-stock-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 00:46:06 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Byline Bancorp 收购 F.N.B.C. La Grange 完成 6650 万美元的全股票交易"
-    },
-    {
-     "title": "Japan’s November inflation climbs to 2.5%, core CPI matches 2.6% forecast",
-     "link": "https://seekingalpha.com/news/4684198-japans-november-inflation-climbs-to-25-core-cpi-matches-26-forecast?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 00:40:41 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "日本11月通胀攀升至2.5%，核心CPI符合2.6%预测"
     },
     {
      "title": "加速商业化变现！Meta计划2027年上半年推出企业版AI助手Muse",
@@ -2447,14 +2455,6 @@
      "summary": "黄金回调尚未改变摩根大通对贵金属上行周期的判断。该行认为， 能源、通胀与美联储今年压制了黄金牛市节奏，明年利率路径仍将主导金价能否重启升势。 据追风交易台，摩根大通在12月17日发布的《Metals Weekly》报告中表示，金价11月跌破3800美元/盎司，并一度考验3500美元关口后，12月以来在宽幅区间震荡。即便美元本月继续走强，全球黄金ETF在12月前两周仍流入约24吨，显示需求端出现恢复迹象。 该行给出的关键“发令枪”信号， 是1Y1Y OIS与联邦基金有效利率之间的利差走向直接倒挂。摩根大通称，这可能成为明年黄金“解除警报”的首个重大信号，并为投资者重新增配黄金提供战术窗口。 在基",
      "source": "华尔街见闻",
      "zh": "黄金牛市并未终结！摩根大通：盯紧这一“发令枪”信号，明年剑指4500美元"
-    },
-    {
-     "title": "存储超级周期拐点将至？华尔街投行接连大砍美光目标价",
-     "link": "https://stock.eastmoney.com/news/11228,202612183958897197.html",
-     "pubDate": "Fri, 18 Dec 2026 11:53:40 +0800",
-     "summary": "随着华尔街对存储超级周期见顶的担忧日益升温，又一家投行大幅下调了美国 存储芯片 巨头 美光科技 的目标价。 富国银行 周四将 美光科技 的评级从“增持”下调至“中性”，理由是这家 存储芯片 制造商的风险回报状况已不再具有吸引力，且缺乏推动股价进一步上涨的重大催化剂。 该行还将美光目标价从1400美元大幅下调至860美元，下调幅度高达近39% 。这一目标价与该股最新收盘价几乎持平。 富国银行 的分析师表示：“我们将美光（目标价860美元）降级，因为我们认为其风险与回报已趋于平衡，且缺乏明确的催化剂路径，对周期见顶的担忧可能会使该股陷入区间震荡。” 目前市场正在激烈讨论由 人工智能 驱动的 存储芯",
-     "source": "东方财富资讯",
-     "zh": "存储超级周期拐点将至？华尔街投行接连大砍美光目标价"
     }
    ]
   },

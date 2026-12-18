@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/19 05:12:17",
+ "generated_at": "2026/12/19 05:32:19",
  "recent_days": 7,
  "industries": [
   {
@@ -530,6 +530,14 @@ window.INDUSTRY_DATA = {
      "zh": "World Mechanics raises $30 million to investigate how physical AI models work"
     },
     {
+     "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+     "link": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+     "pubDate": "Fri, 18 Dec 2026 20:44:04 +0000",
+     "summary": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help. The post Boston Dynamics targets 2x speed improvement after Atlas pilot appeared first on The Robot Report .",
+     "source": "The Robot Report",
+     "zh": "Boston Dynamics targets 2x speed improvement after Atlas pilot"
+    },
+    {
      "title": "HYPRLABS introduces Roobot! for roads, sidewalks and restaurants",
      "link": "https://roboticsandautomationnews.com/2026/12/18/hyprlabs-introduces-roobot-for-roads-sidewalks-and-restaurants/108951/",
      "pubDate": "Fri, 18 Dec 2026 20:42:21 +0000",
@@ -616,14 +624,6 @@ window.INDUSTRY_DATA = {
      "summary": "By Emmet Cole In our monthly series, we showcase a selection of robotics stories from society, business, research and culture, as we track the field’s ongoing journey from specialized industrial machines to an increasingly visible social phenomenon. Balance in all things What happens when you put wh",
      "source": "Robohub",
      "zh": "Robots in society, business and culture: November 2026"
-    },
-    {
-     "title": "Human delivery drivers are showing Spot the way",
-     "link": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
-     "pubDate": "Tue, 15 Dec 2026 21:08:36 +0000",
-     "summary": "Nearly a decade after its first delivery experiments, Boston Dynamics is working with Veho to tackle the technical and economic challenges of last-mile delivery. The post Human delivery drivers are showing Spot the way appeared first on The Robot Report .",
-     "source": "The Robot Report",
-     "zh": "Human delivery drivers are showing Spot the way"
     },
     {
      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
@@ -925,7 +925,7 @@ window.INDUSTRY_DATA = {
      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
      "link": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
      "pubDate": "Fri, 18 Dec 2026 11:12:41 -0500",
-     "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
+     "summary": "The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
      "source": "Utility Dive",
      "zh": "New York, other states sue Trump administration over $1.22B offshore wind buyback"
     },
@@ -946,12 +946,12 @@ window.INDUSTRY_DATA = {
      "zh": "German Bundesrat approves 2027 renewables law and grid package"
     },
     {
-     "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
+     "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
      "link": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
      "pubDate": "Fri, 18 Dec 2026 10:13:01 -0500",
-     "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
+     "summary": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Backed by Google, it&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
      "source": "Utility Dive",
-     "zh": "Construction begins on large gas plant with carbon capture, possibly a first in the US"
+     "zh": "Construction begins on large gas plant with carbon capture, possibly a US first"
     },
     {
      "title": "Manufacturing round-up: Midsummer equipment order, SolarMax manufacturing plant and Mission Solar, Tongwei new modules",
@@ -1322,6 +1322,22 @@ window.INDUSTRY_DATA = {
      "zh": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)"
     },
     {
+     "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+     "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+     "pubDate": "Fri, 18 Dec 2026 20:21:49 +0000",
+     "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies ",
+     "source": "NASA",
+     "zh": "NASA-Supported Mission to Test Cryogenic Propellant Technologies"
+    },
+    {
+     "title": "NASA Takes Quantum Communications to Skies",
+     "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+     "pubDate": "Fri, 18 Dec 2026 19:22:10 +0000",
+     "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an init",
+     "source": "NASA",
+     "zh": "NASA Takes Quantum Communications to Skies"
+    },
+    {
      "title": "The Star of Bethlehem may not have been a star at all  — or any other cosmic object",
      "link": "https://www.space.com/astronomy/stars/the-star-of-bethlehem-may-not-have-been-a-star-at-all-or-any-other-cosmic-object",
      "pubDate": "Fri, 18 Dec 2026 19:00:00 +0000",
@@ -1346,12 +1362,44 @@ window.INDUSTRY_DATA = {
      "zh": "A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan"
     },
     {
+     "title": "Space Station Festivities",
+     "link": "https://www.nasa.gov/image-article/space-station-festivities/",
+     "pubDate": "Fri, 18 Dec 2026 17:10:13 +0000",
+     "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
+     "source": "NASA",
+     "zh": "Space Station Festivities"
+    },
+    {
+     "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+     "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+     "pubDate": "Fri, 18 Dec 2026 16:56:28 +0000",
+     "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrat",
+     "source": "NASA",
+     "zh": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element"
+    },
+    {
      "title": "LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’",
      "link": "https://payloadspace.com/life-excerpt-isaacman-is-not-here-to-burn-it-all-down/",
      "pubDate": "Fri, 18 Dec 2026 16:11:42 +0000",
      "summary": "In June, Payload Managing Editor Jacqueline Feldscher shadowed NASA Administrator Jared Isaacman for a day to learn more about his mission selling Artemis and the next era of human space exploration to the American people. The post LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ appeared fi",
      "source": "Payload",
      "zh": "LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’"
+    },
+    {
+     "title": "EIC: Earth Science Technology Office",
+     "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+     "pubDate": "Fri, 18 Dec 2026 16:00:00 +0000",
+     "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other ins",
+     "source": "NASA",
+     "zh": "EIC: Earth Science Technology Office"
+    },
+    {
+     "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+     "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+     "pubDate": "Fri, 18 Dec 2026 15:42:24 +0000",
+     "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moon",
+     "source": "NASA",
+     "zh": "NASA Announces New Awards for 11 Innovative Aerospace Concepts"
     },
     {
      "title": "Democrats Question SpaceX Favoritism in Rural Broadband Program",
@@ -1488,46 +1536,6 @@ window.INDUSTRY_DATA = {
      "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
-    },
-    {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "pubDate": "Mon, 14 Dec 2026 22:58:33 +0000",
-     "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week"
-    },
-    {
-     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
-     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
-    },
-    {
-     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
-     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
-     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
-    },
-    {
-     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
-     "link": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
-     "pubDate": "Sun, 13 Dec 2026 13:23:52 +0000",
-     "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC"
-    },
-    {
-     "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
-     "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
-     "pubDate": "Sun, 13 Dec 2026 12:59:40 +0000",
-     "summary": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
-     "source": "Spaceflight Now",
-     "zh": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy"
     }
    ]
   },
@@ -1537,6 +1545,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "FreshBooks takes accounting platform offline after security threat",
+     "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+     "pubDate": "Fri, 18 Dec 2026 16:11:31 -0500",
+     "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+     "source": "BleepingComputer",
+     "zh": "FreshBooks takes accounting platform offline after security threat"
+    },
     {
      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
      "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
@@ -1698,14 +1714,6 @@ window.INDUSTRY_DATA = {
      "zh": "Deloitte data breach exposed info of nearly 390,000 employees"
     },
     {
-     "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-     "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-     "pubDate": "Fri, 18 Dec 2026 04:16:32 -0500",
-     "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-     "source": "BleepingComputer",
-     "zh": "SonicWall warns of critical SMA1000 flaw targeted in attacks"
-    },
-    {
      "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
      "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
      "pubDate": "Thu, 17 Dec 2026 22:55:02 GMT",
@@ -1762,6 +1770,22 @@ window.INDUSTRY_DATA = {
      "zh": "A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 \"Flawed\", and a new audit found issues in all five benchmarks it examined (Hamel&apos;s Blog)"
     },
     {
+     "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+     "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+     "pubDate": "Fri, 18 Dec 2026 20:56:56 +0000",
+     "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 16 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key"
+    },
+    {
+     "title": "New versions of CockroachDB are going to be closed source",
+     "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
+     "pubDate": "Fri, 18 Dec 2026 20:50:26 +0000",
+     "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 19 # Comments: 7",
+     "source": "Hacker News",
+     "zh": "New versions of CockroachDB are going to be closed source"
+    },
+    {
      "title": "State Department takes systems offline amid cybersecurity investigation",
      "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
      "pubDate": "Fri, 18 Dec 2026 20:48:59 +0000",
@@ -1776,14 +1800,6 @@ window.INDUSTRY_DATA = {
      "summary": "Greg Otto / CyberScoop : Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 &nbsp; &mdash;&nbsp; Citing an AI-accelerated threat landscape, Microsoft moves up its migration deadline to the end",
      "source": "Techmeme",
      "zh": "Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 (Greg Otto/CyberScoop)"
-    },
-    {
-     "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-     "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-     "pubDate": "Fri, 18 Dec 2026 20:30:37 +0000",
-     "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 53 # Comments: 28",
-     "source": "Hacker News",
-     "zh": "I resigned from Google today. I ran the AI interpretability team for 3 years"
     },
     {
      "title": "Amazon signs a deal with Zipline for some drone deliveries beginning next year, after previously relying solely on its own Prime Air program (Annie Palmer/CNBC)",
@@ -1805,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
      "link": "https://github.com/V3sr/chonk.cpp",
      "pubDate": "Fri, 18 Dec 2026 19:57:18 +0000",
-     "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 30 # Comments: 7",
+     "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 70 # Comments: 17",
      "source": "Hacker News",
      "zh": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)"
     },
@@ -1845,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "M 7.1 – East of Hokkaido, Japan",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
      "pubDate": "Fri, 18 Dec 2026 18:48:12 +0000",
-     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 111 # Comments: 20",
+     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 123 # Comments: 22",
      "source": "Hacker News",
      "zh": "M 7.1 – East of Hokkaido, Japan"
     },
@@ -1861,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
      "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
      "pubDate": "Fri, 18 Dec 2026 18:20:59 +0000",
-     "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 180 # Comments: 37",
+     "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 225 # Comments: 43",
      "source": "Hacker News",
      "zh": "British tax agency was hacked and never told 8.5M people their data was stolen"
     },
@@ -1869,17 +1885,9 @@ window.INDUSTRY_DATA = {
      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
      "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
      "pubDate": "Fri, 18 Dec 2026 18:16:57 +0000",
-     "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 71 # Comments: 38",
+     "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 77 # Comments: 42",
      "source": "Hacker News",
      "zh": "Major US retailers pull AI chatbot toys after troubling consumer tests"
-    },
-    {
-     "title": "Anna's Archive Torrent Swarm Triage",
-     "link": "https://project-elyx.github.io/ATor/",
-     "pubDate": "Fri, 18 Dec 2026 18:06:01 +0000",
-     "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 533 # Comments: 182",
-     "source": "Hacker News",
-     "zh": "Anna's Archive Torrent Swarm Triage"
     },
     {
      "title": "2026.51: Widgets and Workbenches",
@@ -1993,6 +2001,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Anthropic is pulling further ahead in LLM revenue",
+     "link": "https://www.gsmarena.com/anthropic_is_pulling_further_ahead_in_llm_revenue-news-75983.php",
+     "pubDate": "Fri, 18 Dec 2026 22:21:02 +0100",
+     "summary": "The AI race is often measured by how many people use a chatbot, but revenue tells a different story. New Q3 2026 (July to September) figures from Counterpoint Research put Anthropic well ahead of OpenAI when it comes to the latter, even though it has a much smaller user base. Anthropic took 45.6% of",
+     "source": "GSMArena",
+     "zh": "Anthropic is pulling further ahead in LLM revenue"
+    },
+    {
+     "title": "Gemini is sometimes telling kids the truth about Santa",
+     "link": "https://www.androidauthority.com/gemini-for-home-santa-3748456/",
+     "pubDate": "Fri, 18 Dec 2026 21:16:09 +0000",
+     "summary": "No, Virginia, there is no Santa Claus.",
+     "source": "Android Authority",
+     "zh": "Gemini is sometimes telling kids the truth about Santa"
+    },
     {
      "title": "Why you shouldn't trust every CAPTCHA you see",
      "link": "https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha/",
@@ -2162,14 +2186,6 @@ window.INDUSTRY_DATA = {
      "zh": "Motorola’s Razr Flex 27 stars in its best real-life images yet"
     },
     {
-     "title": "Samsung skipped Flex Mode on the Galaxy Z Fold 8, but this unofficial app brings it back",
-     "link": "https://www.androidauthority.com/galaxy-z-fold-8-flex-mode-unofficial-app-3748266/",
-     "pubDate": "Fri, 18 Dec 2026 18:30:04 +0000",
-     "summary": "With some extra features, including better multi-window support, separate screenshots, and more.",
-     "source": "Android Authority",
-     "zh": "Samsung skipped Flex Mode on the Galaxy Z Fold 8, but this unofficial app brings it back"
-    },
-    {
      "title": "iQOO is joining the wide screen craze, new rumor claims",
      "link": "https://www.gsmarena.com/iqoo_is_joining_the_wide_screen_craze_new_rumor_claims-news-75988.php",
      "pubDate": "Fri, 18 Dec 2026 19:19:02 +0100",
@@ -2224,14 +2240,6 @@ window.INDUSTRY_DATA = {
      "summary": "The French fashion house has released two suede versions of the iconic folding instant camera, in beige and khaki.",
      "source": "DPReview",
      "zh": "Saint Laurent and Polaroid quietly released a $1000 Polaroid SX-70"
-    },
-    {
-     "title": "itel is bringing a familiar phone case feature to its upcoming Atom series",
-     "link": "https://www.gsmarena.com/itel_is_bringing_a_familiar_phone_case_feature_to_its_upcoming_atom_series-news-75977.php",
-     "pubDate": "Fri, 18 Dec 2026 16:49:02 +0100",
-     "summary": "A lot of protective phone cases come with air cushion corners that absorb the impact when you drop your phone. Now, itel is bringing that concept to the phone itself with its upcoming Atom series, which is currently listed as coming soon on the company's Indian website. The first model teased is the",
-     "source": "GSMArena",
-     "zh": "itel is bringing a familiar phone case feature to its upcoming Atom series"
     }
    ]
   },
@@ -2242,20 +2250,116 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Kandal M Venture receives Nasdaq noncompliance notice",
-     "link": "https://seekingalpha.com/news/4684765-kandal-m-venture-receives-nasdaq-noncompliance-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 16:04:04 -0500",
+     "title": "Virtus Equity & Convertible Income Fund declares $1.011 dividend",
+     "link": "https://seekingalpha.com/news/4684784-virtus-equity-and-convertible-income-fund-declares-1_011-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 16:27:47 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Kandal M Venture receives Nasdaq noncompliance notice"
+     "zh": "Virtus Equity & Convertible Income Fund declares $1.011 dividend"
     },
     {
-     "title": "美国国务卿鲁比奥：对古巴金融服务、制造业和能源行业的5名个人和11个实体实施制裁",
-     "link": "https://finance.eastmoney.com/news/1351,202612193959484229.html",
-     "pubDate": "Sat, 19 Dec 2026 05:00:59 +0800",
-     "summary": "美国国务卿鲁比奥：对古巴金融服务、制造业和能源行业的5名个人和11个实体实施制裁。 （文章来源：金十数据快讯）",
+     "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+     "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+     "pubDate": "Fri, 18 Dec 2026 21:27:34 GMT",
+     "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+     "source": "CNBC",
+     "zh": "Micron offers year-end reassurance on AI buildout. But skepticism remains"
+    },
+    {
+     "title": "Grandstand gets Nasdaq noncompliance notice",
+     "link": "https://seekingalpha.com/news/4684777-grandstand-gets-nasdaq-noncompliance-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 16:26:36 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Grandstand gets Nasdaq noncompliance notice"
+    },
+    {
+     "title": "Centrus Energy climbs 8% amid broader market upswing",
+     "link": "https://seekingalpha.com/news/4684762-centrus-energy-climbs-8-percent-amid-broader-market-upswing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 16:26:33 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Centrus Energy climbs 8% amid broader market upswing"
+    },
+    {
+     "title": "American Healthcare REIT declares $0.25 dividend",
+     "link": "https://seekingalpha.com/news/4684782-american-healthcare-reit-declares-0_25-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 16:26:24 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "American Healthcare REIT declares $0.25 dividend"
+    },
+    {
+     "title": "Starwood Property Trust declares $0.33 dividend",
+     "link": "https://seekingalpha.com/news/4684781-starwood-property-trust-declares-0_33-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 16:25:53 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Starwood Property Trust declares $0.33 dividend"
+    },
+    {
+     "title": "Lumen Technologies advances 10% alongside sector rally",
+     "link": "https://seekingalpha.com/news/4684752-lumen-technologies-advances-10-alongside-sector-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 16:24:57 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Lumen Technologies advances 10% alongside sector rally"
+    },
+    {
+     "title": "富时A50期指连续夜盘收涨0.21%",
+     "link": "https://finance.eastmoney.com/news/11233,202612193959487987.html",
+     "pubDate": "Sat, 19 Dec 2026 05:16:20 +0800",
+     "summary": "富时A50期指连续夜盘收涨0.21%，报12803点。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "美国国务卿鲁比奥：对古巴金融服务、制造业和能源行业的5名个人和11个实体实施制裁"
+     "zh": "富时A50期指连续夜盘收涨0.21%"
+    },
+    {
+     "title": "美国参议员斯科特要求各机构保存英伟达(NVDA.O)的记录",
+     "link": "https://stock.eastmoney.com/news/1611,202612193959487357.html",
+     "pubDate": "Sat, 19 Dec 2026 05:16:02 +0800",
+     "summary": "美国参议员斯科特要求各机构保存 英伟达 (NVDA.O)的记录。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国参议员斯科特要求各机构保存英伟达(NVDA.O)的记录"
+    },
+    {
+     "title": "美国总统特朗普：和韩国总统李在明保持良好关系",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959487415.html",
+     "pubDate": "Sat, 19 Dec 2026 05:14:02 +0800",
+     "summary": "美国总统特朗普：和韩国总统李在明保持良好关系。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国总统特朗普：和韩国总统李在明保持良好关系"
+    },
+    {
+     "title": "美国总统特朗普表示 美国与加拿大的谈判仍有一段路要走",
+     "link": "https://finance.eastmoney.com/news/1959,202612193959488126.html",
+     "pubDate": "Sat, 19 Dec 2026 05:13:46 +0800",
+     "summary": "美国总统特朗普表示，美国与加拿大的谈判仍有一段路要走。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国总统特朗普表示 美国与加拿大的谈判仍有一段路要走"
+    },
+    {
+     "title": "美国总统特朗普：与加拿大的谈判仍有一段路要走",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959487583.html",
+     "pubDate": "Sat, 19 Dec 2026 05:12:03 +0800",
+     "summary": "美国总统特朗普：与加拿大的谈判仍有一段路要走。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国总统特朗普：与加拿大的谈判仍有一段路要走"
+    },
+    {
+     "title": "美国总统特朗普：想解雇美联储理事库克",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959487691.html",
+     "pubDate": "Sat, 19 Dec 2026 05:12:02 +0800",
+     "summary": "美国总统特朗普：想解雇美联储理事库克。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国总统特朗普：想解雇美联储理事库克"
+    },
+    {
+     "title": "US stocks extend gains after one-day surge",
+     "link": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+     "pubDate": "Fri, 18 Dec 2026 21:06:15 GMT",
+     "summary": "Wall Street reverses early losses to add to Thursday’s big rally",
+     "source": "Financial Times",
+     "zh": "US stocks extend gains after one-day surge"
     },
     {
      "title": "芯片两日暴涨15%BTIG警告：别急着抄底，酷似互联网泡沫熊市反弹",
@@ -2266,44 +2370,12 @@ window.INDUSTRY_DATA = {
      "zh": "芯片两日暴涨15%BTIG警告：别急着抄底，酷似互联网泡沫熊市反弹"
     },
     {
-     "title": "美股三大指数集体收涨 Anthropic总市值突破2万亿美元",
-     "link": "https://finance.eastmoney.com/news/1351,202612193959484035.html",
-     "pubDate": "Sat, 19 Dec 2026 05:00:44 +0800",
-     "summary": "美股三大指数集体收涨，纳指涨1.92%，标普500指数涨1.46%，道指涨1.23%。 Anthropic 大涨超12%，续创新高，总市值突破2万亿美元。",
-     "source": "东方财富股票",
-     "zh": "美股三大指数集体收涨 Anthropic总市值突破2万亿美元"
-    },
-    {
-     "title": "穆迪评级在哥伦比亚主权评级行动后对八家哥伦比亚金融机构采取评级行动",
-     "link": "https://finance.eastmoney.com/news/1351,202612193959484343.html",
-     "pubDate": "Sat, 19 Dec 2026 04:54:21 +0800",
-     "summary": "穆迪 评级在哥伦比亚主权评级行动后对八家哥伦比亚金融机构采取评级行动。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "穆迪评级在哥伦比亚主权评级行动后对八家哥伦比亚金融机构采取评级行动"
-    },
-    {
-     "title": "伊朗称又一艘油轮在霍尔木兹海峡以东海域触雷",
-     "link": "https://finance.eastmoney.com/news/1351,202612193959482985.html",
-     "pubDate": "Sat, 19 Dec 2026 04:51:55 +0800",
-     "summary": "当地时间18日晚，伊朗海军表示，不久前，又一艘油轮在霍尔木兹海峡以东的限制区域内航行时触雷，随后被迫停航。这是当晚在霍尔木兹海峡以东海域，第二艘因触雷起火的油轮。 （文章来源：央视新闻客户端）",
-     "source": "东方财富股票",
-     "zh": "伊朗称又一艘油轮在霍尔木兹海峡以东海域触雷"
-    },
-    {
-     "title": "纽约千人送别梁杰财，儿子捧灵位送葬，纽约市长马姆达尼拄拐出席，州长霍楚尔亦到场致哀",
-     "link": "https://finance.eastmoney.com/news/11790,202612193959482394.html",
-     "pubDate": "Sat, 19 Dec 2026 04:51:20 +0800",
-     "summary": "42岁的中国籍厨师梁杰财在纽约遇袭身亡 两周后，家属于12月18日在 布鲁克 林举行告别式，开放大众吊唁，并出殡至斯塔滕岛里士满路的海滨墓园下葬。 梁杰财 11 岁的儿子、表弟吴继明、姐姐、前妻等亲友到场送别， 纽约市长马姆达尼（Zohran Mamdani）和纽约州长霍楚尔（Kathy Hochul）也到场致哀 。他儿子经过中美双方紧急协调后办理签证赴美，当天手捧父亲牌位，并依家乡规矩给父亲送葬。 梁杰财11岁的儿子（中）出席父亲的葬礼，手捧牌位，准备登上灵车。 告别式流程依次为公开吊唁、私人告别仪式，随后前往斯塔滕岛安葬。上午8时，家人为梁杰财举行相关传统仪式，而同一时间起，民众至13大道",
-     "source": "东方财富股票",
-     "zh": "纽约千人送别梁杰财，儿子捧灵位送葬，纽约市长马姆达尼拄拐出席，州长霍楚尔亦到场致哀"
-    },
-    {
-     "title": "约翰逊卸任美众议院议长后去向未定不排除提前离开国会",
-     "link": "https://finance.eastmoney.com/news/1351,202612193959482464.html",
-     "pubDate": "Sat, 19 Dec 2026 04:50:59 +0800",
-     "summary": "据CBS报道，美国众议院议长约翰逊表示，尚未决定是否完成2027年1月开始的新一届两年任期，不排除提前离开国会。他将于明年1月3日卸任议长，并称目前首要任务是帮助共和党顺利转入众议院少数党地位。对于是否考虑参加2028年总统选举，约翰逊未作明确回应，仅表示不排除任何可能。他还表示，正与妻子及其他人士商议未来安排，权衡留在国会还是转向其他领域更能发挥自身作用。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "约翰逊卸任美众议院议长后去向未定不排除提前离开国会"
+     "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
+     "link": "https://finance.eastmoney.com/news/1345,202612183959392114.html",
+     "pubDate": "Sat, 19 Dec 2026 05:00:00 +0800",
+     "summary": "美东时间周五，美股三大指数集体收涨，截至收盘，纳指涨1.92%，本周累涨5.51%；标普500指数涨1.46%，本周累涨3.33%；道指涨1.23%，本周累涨1.19%。 个股方面， Anthropic 大涨超12%，续创新高，总市值突破2万亿美元，位居全球第七。 大型科技股普涨， 特斯拉 涨超4%， 微软 、 苹果 、 英伟达 涨超2%， 亚马逊 、 SpaceX 、 奈飞 、AMD涨超1%，谷歌涨近1%。 网络安全 概念股走高， 网络安全 ETF-Globa X涨超5%，CrowdStrike、飞塔信息、Okta涨超5%，PANW涨超4%，Cloudflare涨超2%。 存储股领跌， 美光",
+     "source": "东方财富资讯",
+     "zh": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元"
     },
     {
      "title": "美联储“三把手”威廉姆斯放话：AI烧钱推高通胀，还得继续加息！",
@@ -2314,28 +2386,12 @@ window.INDUSTRY_DATA = {
      "zh": "美联储“三把手”威廉姆斯放话：AI烧钱推高通胀，还得继续加息！"
     },
     {
-     "title": "SA Asks: Alphabet hit a 52-week low this week. Is now the time to buy?",
-     "link": "https://seekingalpha.com/news/4684735-sa-asks-alphabet-hit-a-52-week-low-this-week-is-now-the-time-to-buy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 15:49:00 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SA Asks: Alphabet hit a 52-week low this week. Is now the time to buy?"
-    },
-    {
      "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
      "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
      "pubDate": "Fri, 18 Dec 2026 20:47:00 GMT",
      "summary": "You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
      "source": "MarketWatch",
      "zh": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk"
-    },
-    {
-     "title": "Tesla awarded $40M semiconductor grant for Gigafactory, Texas Gov. Abbott says",
-     "link": "https://seekingalpha.com/news/4684736-tesla-awarded-40m-semiconductor-grant-for-gigafactory-texas-gov-abbott-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 15:45:10 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Tesla awarded $40M semiconductor grant for Gigafactory, Texas Gov. Abbott says"
     },
     {
      "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
@@ -2346,52 +2402,12 @@ window.INDUSTRY_DATA = {
      "zh": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street"
     },
     {
-     "title": "Marston's holder, Bradley L. Radoff, pushes for the sale of the company",
-     "link": "https://seekingalpha.com/news/4684707-marstons-holder-bradley-l-radoff-pushes-for-sale-of-company?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 15:42:54 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Marston's holder, Bradley L. Radoff, pushes for the sale of the company"
-    },
-    {
-     "title": "Fiera Capital stock rises on dual-class share structure termination, executive chair transition",
-     "link": "https://seekingalpha.com/news/4684701-fiera-capital-stock-rises-on-dual-class-share-structure-termination-executive-chair-transition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 15:26:30 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Fiera Capital stock rises on dual-class share structure termination, executive chair transition"
-    },
-    {
-     "title": "iShares Broad USD Floating Rate Loan ETF declares $0.3268 dividend",
-     "link": "https://seekingalpha.com/news/4684732-ishares-broad-usd-floating-rate-loan-etf-declares-0_3268-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 15:21:34 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares Broad USD Floating Rate Loan ETF declares $0.3268 dividend"
-    },
-    {
      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
      "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
      "pubDate": "Fri, 18 Dec 2026 19:58:58 GMT",
      "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
      "source": "CNBC",
      "zh": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning"
-    },
-    {
-     "title": "美股三大指数均涨超1% Anthropic股价续创新高",
-     "link": "https://finance.eastmoney.com/news/1345,202612183959392114.html",
-     "pubDate": "Sat, 19 Dec 2026 03:58:44 +0800",
-     "summary": "美东时间周五，美股三大指数上涨，截至发稿，道指涨1.45%，纳指涨1.65%， 标普500指数涨1.49% 。 大型科技股方面， Anthropic 涨超6%、股价续创新高， 特斯拉 涨逾3%， 苹果 、 微软 、 亚马逊 股价也走高。 网络安全 板块普涨，CrowdStrike、Zscaler涨超6%， 派拓网络 、Cloudflare跟涨。 存储板块逆势下跌， 闪迪 、 美光科技 盘中最大跌幅均超过10%， SK海力士 、 西部数据 、 希捷科技 跟跌。 全球要闻 美联储突传大消息！特朗普：非常失望！ 特朗普再次对美联储加息表达不满。12月18日，据CME“美联储观察”工具数据，美联储20",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数均涨超1% Anthropic股价续创新高"
-    },
-    {
-     "title": "US stocks extend gains after one-day surge",
-     "link": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
-     "pubDate": "Fri, 18 Dec 2026 19:30:23 GMT",
-     "summary": "Wall Street reverses early losses to add to Thursday’s big rally",
-     "source": "Financial Times",
-     "zh": "US stocks extend gains after one-day surge"
     },
     {
      "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
@@ -2472,14 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been",
      "source": "MarketWatch",
      "zh": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do."
-    },
-    {
-     "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-     "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-     "pubDate": "Fri, 18 Dec 2026 18:18:00 GMT",
-     "summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
-     "source": "MarketWatch",
-     "zh": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group."
     }
    ]
   },

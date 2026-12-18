@@ -901,9 +901,17 @@ window.INDUSTRY_DATA = {
      "title": "States file FERC complaint over PJM governance, citing permitting reform law",
      "link": "https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137/",
      "pubDate": "Thu, 17 Dec 2026 13:00:00 -0500",
-     "summary": "Mary Yang, an energy lawyer who previously worked as external counsel for PJM, told Utility Dive that regulators would likely be receptive to the states&rsquo; arguments, but the filing could also be part of a negotiation strategy.",
+     "summary": "Regulators would likely be receptive to the states&rsquo; arguments, but the filing could also be part of a negotiation strategy, said Mary Yang, an energy lawyer who previously worked as external counsel for PJM.",
      "source": "Utility Dive",
      "zh": "States file FERC complaint over PJM governance, citing permitting reform law"
+    },
+    {
+     "title": "Post-ITC rooftop solar: Nevada’s 75% locked credit offers lessons for other states",
+     "link": "https://www.utilitydive.com/news/post-itc-rooftop-solar-nevadas-75-locked-credit-still-workssort-of/876302/",
+     "pubDate": "Thu, 17 Dec 2026 13:00:00 -0500",
+     "summary": "A long-duration export credit lock paired with rate design that rewards on-site power consumption can keep residential solar viable without large federal tax credits, writes&nbsp;Zachary Smith, the founder of Nevada Solar Guide.",
+     "source": "Utility Dive",
+     "zh": "Post-ITC rooftop solar: Nevada’s 75% locked credit offers lessons for other states"
     },
     {
      "title": "Dutch Renewable Diesel Prices Show Why Barges Need More Than Biofuels",
@@ -944,6 +952,14 @@ window.INDUSTRY_DATA = {
      "summary": "BESS offtake deals have been announced between Flower and Uniper in Germany, ZE Energy and GazelEnergie in France, and R.Power and Statkraft in Poland, all-in-all covering over 400MW of capacity.",
      "source": "Energy Storage News",
      "zh": "Flower, R.Power and ZE Energy secure offtake for 400MW+ of BESS in Germany, Poland and France"
+    },
+    {
+     "title": "Louisiana regulators greenlight 7 new Entergy gas plants for Meta",
+     "link": "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/",
+     "pubDate": "Thu, 17 Dec 2026 10:35:00 -0500",
+     "summary": "During a public hearing preceding the vote, some criticized the commission&rsquo;s expedited process, which bypassed an independent recommendation from an administrative law judge about whether the project was in the public interest.",
+     "source": "Utility Dive",
+     "zh": "Louisiana regulators greenlight 7 new Entergy gas plants for Meta"
     },
     {
      "title": "Canada funds AI charging, grid codes and community solar projects",
@@ -1032,22 +1048,6 @@ window.INDUSTRY_DATA = {
      "summary": "Renewables, energy storage and hybrid project developer Arevon has closed financing worth US$566 million for a 1GWh California battery storage project.",
      "source": "Energy Storage News",
      "zh": "Developer Arevon raises US$566 million for in-construction California BESS project"
-    },
-    {
-     "title": "How China’s PV industry is hoping to bounce back in 2027",
-     "link": "https://www.pv-tech.org/how-chinas-pv-industry-is-hoping-to-bounce-back-in-2027/",
-     "pubDate": "Thu, 17 Dec 2026 12:30:51 +0000",
-     "summary": "With installations halving and its leading manufacturers resorting to self-help measures to spur future growth, 2026 was a challenging year for Chinese solar. But as Carrie Xiao reports, the industry has a plan to pick itself up in 2027.",
-     "source": "PV Tech",
-     "zh": "How China’s PV industry is hoping to bounce back in 2027"
-    },
-    {
-     "title": "Irish solar capture rates plummet to record low of 81% in 2026",
-     "link": "https://www.pv-magazine.com/2026/12/17/irish-solar-capture-rates-plummet-to-record-low-of-81-in-2026/",
-     "pubDate": "Thu, 17 Dec 2026 12:01:19 +0000",
-     "summary": "New data shared with pv magazine by Kilowatt.ie shows Irish solar capture rates have trended downwards since 2024 which suggests that the solar cannibalization other more mature European markets are experiencing will become a problem. But is the Irish market sufficiently equipped? More storage and e",
-     "source": "pv magazine",
-     "zh": "Irish solar capture rates plummet to record low of 81% in 2026"
     }
    ]
   },

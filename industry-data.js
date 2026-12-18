@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/18 16:08:23",
+ "generated_at": "2026/12/18 16:10:16",
  "recent_days": 7,
  "industries": [
   {
@@ -95,7 +95,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 20:58:38 +0000",
      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
      "source": "TechCrunch AI",
-     "zh": "Mercor 承认客户在安全事件后暂停了项目"
+     "zh": "美科承认客户在安全事件后暂停了项目"
     },
     {
      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
@@ -306,54 +306,6 @@ window.INDUSTRY_DATA = {
      "zh": "美国加强汽车保护主义，国会批准15年禁令，禁止中国汽车进入2042年"
     },
     {
-     "title": "DRAM spot price continues to fall",
-     "link": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:15:55 +0000",
-     "summary": "Overall demand has shown no improvement, leaving the market without buying support, said TrendForce yesterday. ‘Most suppliers have stopped quoting proactively to wait and see how conditions develop, resulting in […] The post DRAM spot price continues to fall appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "DRAM现货价格持续下跌"
-    },
-    {
-     "title": "Datacentre building boom to last through 2027",
-     "link": "https://www.electronicsweekly.com/news/business/data-centre-building-boom-to-last-through-2027-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:12:09 +0000",
-     "summary": "Q3 Datacentre Physical Infrastructure (DCPI) manufacturer revenues grew 39% YoY to $17.5 billion, says Dell’Oro, as demand for AI datacentre capacity shows no sign of softening. “Financial markets may be […] The post Datacentre building boom to last through 2027 appeared first on Electronics Weekly ",
-     "source": "Electronics Weekly",
-     "zh": "数据中心建设热潮将持续到 2027 年"
-    },
-    {
-     "title": "Navitas and  X-Fab to invest $100m in SiC by 2030",
-     "link": "https://www.electronicsweekly.com/news/business/navigate-and-x-fab-to-invest-100m-in-sic-by-2030-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:05:46 +0000",
-     "summary": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
-     "source": "Electronics Weekly",
-     "zh": "Navitas 和 X-Fab 计划到 2030 年在 SiC 领域投资 1 亿美元"
-    },
-    {
-     "title": "Eicedriver 650V half-bridge gate driver ICs",
-     "link": "https://www.electronicsweekly.com/news/products/eicedriver-650v-half-bridge-gate-driver-ics-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:03:22 +0000",
-     "summary": "Infineon has introduced two EiceDRIVER 650V half-bridge gate driver ICs for IGBTs, silicon MOSFETs and CoolSiC MOSFETs. The devices are the industry’s first 650V half-bridge gate driver ICs to integrate […] The post Eicedriver 650V half-bridge gate driver ICs appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Eicedriver 650V 半桥栅极驱动器 IC"
-    },
-    {
-     "title": "Innexis ANA now on Google Cloud",
-     "link": "https://www.electronicsweekly.com/news/business/innexis-ana-now-on-google-cloud-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:02:13 +0000",
-     "summary": "Siemens has announced that Innexis Architecture Native Acceleration (ANA) software now supports deployment on Google Cloud, enabling earlier software development and validation for physical AI systems including SDVs, robotics and […] The post Innexis ANA now on Google Cloud appeared first on Electro",
-     "source": "Electronics Weekly",
-     "zh": "Innexis ANA 现已在 Google Cloud 上运行"
-    },
-    {
-     "title": "Who The F. is Alice?",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/who-the-f-is-alice-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 01:01:38 +0000",
-     "summary": "The US Congress is apparently very keen to find out the answer to this question. US Commerce Secretary Howard Lutnick says he expects Jensen’s inamorata Alice Huang to be indicted […] The post Who The F. is Alice? appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "F. 爱丽丝是谁？"
-    },
-    {
      "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
      "link": "https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai/",
      "pubDate": "Thu, 17 Dec 2026 19:10:12 +0000",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck. The post Breaking The Memory Wall: How HBM Powers AI Data Centers appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "打破内存墙：HBM 如何为 AI 数据中心提供动力"
+    },
+    {
+     "title": "Does Photonics Have a Moore’s Law?",
+     "link": "https://semiengineering.com/does-photonics-have-a-moores-law/",
+     "pubDate": "Thu, 17 Dec 2026 08:02:12 +0000",
+     "summary": "Electronics has scaled feature sizes. What can photonics scale? The post Does Photonics Have a Moore’s Law? appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "光子学有摩尔定律吗？"
+    },
+    {
+     "title": "Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to Systems",
+     "link": "https://semiengineering.com/sentaurus-ii-ai-driven-multi-scale-multi-physics-tcad-from-silicon-to-systems/",
+     "pubDate": "Thu, 17 Dec 2026 08:01:54 +0000",
+     "summary": "Combining GPU-accelerated TCAD simulation, AI-driven workflows, and multiscale multiphysics analysis to expand design space exploration, accelerate process development, and co-optimize device and package performance. The post Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to S",
+     "source": "Semiconductor Engineering",
+     "zh": "Sentaurus II：人工智能驱动、多尺度、多物理场 TCAD（从芯片到系统）"
+    },
+    {
+     "title": "Advanced Packaging Conference: How Power And Interconnects Are Driving AI System Performance",
+     "link": "https://semiengineering.com/advanced-packaging-conference-how-power-and-interconnects-are-driving-ai-system-performance/",
+     "pubDate": "Thu, 17 Dec 2026 08:01:46 +0000",
+     "summary": "The center of gravity has moved from the SoC to the chiplet, and the question now is how to build at industrial scale. The post Advanced Packaging Conference: How Power And Interconnects Are Driving AI System Performance appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "先进封装会议：电源和互连如何推动人工智能系统性能"
+    },
+    {
+     "title": "ST acquires InP laser capabilities from Almae, joining SiPho, BiCMOS and eNVM technologies to form ST Lumiere platform",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/st-161226.shtml",
+     "pubDate": "Wed, 16 Dec 2026 19:36:30 GMT",
+     "summary": "STMicroelectronics of Geneva, Switzerland has launched the ST Lumiere semiconductor technology platform for cloud optical interconnect, bringing together the full range of technologies needed to develop and manufacture next-generation optical interconnect engines to support the global AI infrastruct",
+     "source": "Semiconductor Today",
+     "zh": "ST从Almae收购InP激光能力，将SiPho、BiCMOS和eNVM技术结合起来形成ST Lumiere平台"
+    },
+    {
+     "title": "IEDM 2026 Highlights in Advanced Logic, Memory, and 3D Integration",
+     "link": "https://semiwiki.com/events/377500-iedm-2026-highlights-in-advanced-logic-memory-and-3d-integration/",
+     "pubDate": "Wed, 16 Dec 2026 18:00:42 +0000",
+     "summary": "The 72nd International Electron Devices Meeting accepted 275 of a record 931 submissions, plus one late-news paper, across 42 sessions. The December 14 press briefing highlighted research on logic scaling, memory bandwidth, packaging, power delivery, and sensing. Two focus sessions addressed semicon",
+     "source": "SemiWiki",
+     "zh": "IEDM 2026 高级逻辑、内存和 3D 集成亮点"
+    },
+    {
+     "title": "Imec’s 28V 200mm RF GaN-on-Si HEMTs demonstrate record 5.9W/mm CW power density at 13GHz",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/imec-161226.shtml",
+     "pubDate": "Wed, 16 Dec 2026 11:53:46 GMT",
+     "summary": "At the 72nd annual IEEE International Electron Devices Meeting (IEDM 2026) in San Francisco, CA, USA (12–16 December), nanoelectronics research center imec of Leuven, Belgium presented an advance in 200mm GaN-on-silicon (GaN-on-Si) technology for next-generation RF infrastructure (paper-19-1 by S. Y",
+     "source": "Semiconductor Today",
+     "zh": "Imec 的 28V 200mm RF GaN-on-Si HEMT 在 13GHz 下展现出创纪录的 5.9W/mm CW 功率密度"
     }
    ]
   },
@@ -599,7 +599,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 13:52:24 +0000",
      "summary": "Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions. Nina Mahmoudian is a Professor of Mechanical Engineering at Purdue University. Her research integrates machine learning, adaptive control, mission planning, and multi-r",
      "source": "Robohub",
-     "zh": "机器人谈话第 174 集 – 有弹性的水生机器人，与 Nina Mahmoudian"
+     "zh": "机器人谈话第 174 集 – 有弹性的水生机器人，与 Nina Mahmoudian 合作"
     }
    ]
   },
@@ -711,7 +711,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 21:03:48 +0000",
      "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
      "source": "TechCrunch Transport",
-     "zh": "大众汽车分拆公司 Scout Motors 将为美国市场生产越野奥迪"
+     "zh": "大众分拆公司 Scout Motors 将为美国市场生产越野奥迪"
     },
     {
      "title": "Scout's Factory Will Also Build A Rugged Audi SUV",
@@ -1015,7 +1015,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 13:12:04 +0000",
      "summary": "Statkraft and Verano Energy announced advancements for two solar-plus-storage projects in Chile yesterday (16 December).",
      "source": "Energy Storage News",
-     "zh": "Statkraft 和 Verano 推进智利太阳能加储能项目，拥有 1GWh BESS 容量"
+     "zh": "Statkraft 和 Verano 推进智利太阳能+储能项目，拥有 1GWh BESS 容量"
     },
     {
      "title": "US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031",
@@ -1071,7 +1071,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 22:48:45 +0000",
      "summary": "The FDA approved Novo's new weight loss drug CagriSema, which adds a new mechanism of action to its existing blockbuster semaglutide. The drug will be sold as Glemway, Novo said in a press release Thursday ...",
      "source": "Endpoints News",
-     "zh": "Novo 获得批准 CagriSema，这是首个新型减肥药"
+     "zh": "Novo 获得 CagriSema 批准，这是首个新型减肥药"
     },
     {
      "title": "Q&A: As M&A Activity Grows, How Can Biopharmas Make Sure They’re Making the Right Deal?",
@@ -1135,7 +1135,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 17:48:09 +0000",
      "summary": "A type of cell-based cancer therapy using CAR-engineered type 1 conventional dendritic cells triggered a broad immune response against solid tumors in preclinical models, without evidence of side effects or treatment resistance. The post CAR-DC1 Therapy Triggers Broad Immune Response Against Solid T",
      "source": "GEN",
-     "zh": "CAR-DC1 疗法引发针对小鼠实体瘤的广泛免疫反应"
+     "zh": "CAR-DC1 疗法触发小鼠针对实体瘤的广泛免疫反应"
     },
     {
      "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
@@ -1295,7 +1295,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 02:17:01 +0000",
      "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
      "source": "Spaceflight Now",
-     "zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达州发射台上"
+     "zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达发射台上"
     },
     {
      "title": "NASA Shares Details of its Moon Base Buildout Plan",
@@ -1335,7 +1335,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
      "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch… The post Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "阿丽亚娜 6 取消了与 MetOp-SGB1 气象卫星一起发射的计划"
+     "zh": "阿丽亚娜 6 号取消了与 MetOp-SGB1 气象卫星一起发射的计划"
     },
     {
      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
@@ -1383,7 +1383,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
      "summary": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared ",
      "source": "SpaceNews",
-     "zh": "与 Rei Goffer 一起利用空间来修正天气预报"
+     "zh": "与 Rei Goffer 一起使用空间来修正天气预报"
     },
     {
      "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit today: Watch it live",
@@ -1479,7 +1479,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 16 Dec 2026 13:00:00 +0000",
      "summary": "The number of satellites in orbit is expected to balloon in the coming years, and the ground networks managing the connections to these fleets are growing to keep pace. The post Skynopy and Airbus Partner to Expand Ground Network appeared first on Payload .",
      "source": "Payload",
-     "zh": "Skynopy 与空中客车公司合作扩大地面网络"
+     "zh": "Skynopy 与空客合作拓展地面网络"
     },
     {
      "title": "iSEE Raises €11M Seed to Build Radar-Led Bodyguard Satellites",
@@ -1527,7 +1527,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 10:51:43 +0530",
      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an",
      "source": "The Hacker News",
-     "zh": "攻击中利用的关键 ServiceNow AI 平台漏洞允许执行未经身份验证的代码"
+     "zh": "攻击中利用的 ServiceNow AI 平台关键漏洞允许执行未经身份验证的代码"
     },
     {
      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
@@ -1623,7 +1623,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 10:01:11 -0500",
      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
      "source": "BleepingComputer",
-     "zh": "NemesIIS 利用：从侦察到勒索软件"
+     "zh": "NemesIIS 漏洞利用：从侦察到勒索软件"
     },
     {
      "title": "Redis Development Systems Hacked, Customer Data Exposed",
@@ -1711,7 +1711,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 13:07:34 +0000",
      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a",
      "source": "Krebs on Security",
-     "zh": "受制裁的交易所 Cryptomus 重塑品牌，拥抱僵尸网络模式"
+     "zh": "受制裁的交易所 Cryptomus 重塑品牌，采用僵尸网络模式"
     }
    ]
   },
@@ -1762,36 +1762,12 @@ window.INDUSTRY_DATA = {
      "zh": "对话姚颂、陈勇超：AI的年度意外与科学智能的未来"
     },
     {
-     "title": "Counterpoint 调查：当购机预算增加时，60% 中国受访消费者仍会全款支付，高于其他受访市场",
-     "link": "https://www.ithome.com/1/044/128.htm",
-     "pubDate": "Fri, 18 Dec 2026 07:54:42 GMT",
-     "summary": "IT之家 12 月 18 日消息，Counterpoint Research 于 12 月 11 日发布的 智能手机消费者调查 结果显示，面对心仪机型涨价，中国受访消费者考虑购买二手手机的比例低于其他受访市场；若下一部手机的购机预算增加，中国受访消费者表现出更强的全款支付偏好。 中国受访者购买二手手机意向相对较低 调查显示，如果心仪的智能手机价格上涨，全部受访者中 40% 会考虑购买二手手机。其中，美国为 49%，德国为 48%，英国为 46%，印度为 38%，中国为 19%。此外， 46% 的中国受访消费者仍表示会购买原本心仪的新机 。 从整体结果来看，当心仪的智能手机价格上涨时，13% 的",
-     "source": "IT之家",
-     "zh": "Counterpoint 调查：当购机预算增加时，60% 中国受访消费者仍会全款支付，高于其他受访市场"
-    },
-    {
-     "title": "索尼便携式高解析度 USB 解码耳放 UAB-C200 上市，199 元",
-     "link": "https://www.ithome.com/1/044/127.htm",
-     "pubDate": "Fri, 18 Dec 2026 07:54:11 GMT",
-     "summary": "IT之家 12 月 18 日消息，Sony（索尼）今日启动了便携式 USB 解码耳机放大器 UAB-C200 的国行销售。这款“小尾巴”解析度达 PCM 32bit / 384kHz， 定价 199 元人民币 。 索尼表示，UAB-C200 由 Walkman 第三代“金砖”工程师参与调音与监制 ，将 Walkman 的声音风格融入小巧机身。 其采用简洁小巧的设计，通过镀金 USB-C 插头将移动设备与有线耳机相连接；内部 USB 端口到解码电路的连接线经三层屏蔽，电源与信号分离布线，改善声学信号的纯净度。 京东 索尼 UAB-C200 小尾巴 199 元 直达链接",
-     "source": "IT之家",
-     "zh": "索尼便携式高解析度 USB 解码耳放 UAB-C200 上市，199 元"
-    },
-    {
      "title": "只招龙头不养“混子”的园区，长不出下一个硅谷",
      "link": "https://www.huxiu.com/article/4914471.html?f=rss",
      "pubDate": "Fri, 18 Dec 2026 15:53:23 +0800",
      "summary": "本文来自微信公众号： TOP创新区研究院 ，作者：TOP创新区研究院，FTA Group，题图来自：AI生成 最近我们跟不少科技从业者沟通后，有了一个感性的结论： 硅谷的&ldquo;信噪比&rdquo;其实非常低，但这种&ldquo;低&rdquo;，是故意设计出来的。 我们之前就有一篇&ldquo; 硅谷混子FOUNDER &rdquo;的文章，说到硅谷很多人都在假装创业。 很多人觉得我们在黑硅谷，不，这不是讽刺，这是敬佩。 先看一组被引用了一万遍的数据。 Correlation Ventures 统计过 2004 到 2013 年间两万多笔风险投资交易，结论是： 大约三分之二的项目连本金",
      "source": "虎嗅",
      "zh": "只招龙头不养“混子”的园区，长不出下一个硅谷"
-    },
-    {
-     "title": "美国 425 亿美元宽带计划陷争议：民主党议员质疑政府偏袒马斯克 SpaceX、要求商务部 1 月 4 日前答复",
-     "link": "https://www.ithome.com/1/044/121.htm",
-     "pubDate": "Fri, 18 Dec 2026 07:53:05 GMT",
-     "summary": "IT之家 12 月 18 日消息，据路透社，美国 13 名民主党参议员当地时间 12 月 17 日致信美国商务部长霍华德・卢特尼克及国家电信和信息管理局（NTIA）局长阿丽埃尔・罗斯，质疑美国政府一项总额 425 亿美元 （IT之家注：现汇率约合 2,853.03 亿元人民币） 的宽带建设计划多次修改规则，涉嫌偏袒马斯克旗下 SpaceX。 这封联名信由参议员玛丽亚・坎特韦尔和民主党参议院领袖查克・舒默牵头，另外 11 名民主党参议员参与联署。议员们要求卢特尼克和罗斯在 2027 年 1 月 4 日前提交书面答复，解释政府对宽带公平、接入和部署计划（BEAD）的规则调整，以及 SpaceX 获",
-     "source": "IT之家",
-     "zh": "美国 425 亿美元宽带计划陷争议：民主党议员质疑政府偏袒马斯克 SpaceX、要求商务部 1 月 4 日前答复"
     },
     {
      "title": "“波司登平替”上市了，资本市场正在重估羽绒服生意",
@@ -1826,20 +1802,20 @@ window.INDUSTRY_DATA = {
      "zh": "尼日利亚本地素材里放本地演员和尼式英语，转化差异真有那么大吗？"
     },
     {
-     "title": "英国每周遭受超百次网络攻击，今年或成当地有记录以来黑客最猖獗一年",
-     "link": "https://www.ithome.com/1/044/100.htm",
-     "pubDate": "Fri, 18 Dec 2026 07:46:08 GMT",
-     "summary": "IT之家 12 月 18 日消息，据英国《卫报》今天（18 日）下午报道，英国信息专员办公室（ICO）披露，英国每周遭受 超过 100 起涉及个人信息的网络攻击 ，2026 年很可能成为英国有记录以来黑客攻击最猖獗的一年。 ICO 数据显示，今年前 9 个月，英国上报的涉及个人信息的黑客攻击事件 达 3270 起 ，最后一个季度的数据还没算进去， 就几乎赶上了 2025 年全年的总和 。 该机构提醒公众，圣诞节期间拆封启用新手机、平板电脑等联网设备时，要格外注意安全防护。建议不要在不同账户间重复使用密码，可以借助密码管理器为每个账户设置独立的高强度密码，同时开启两步验证。 该机构还向负责处理个",
+     "title": "消息称某 7 英寸新机搭载 2K+185Hz 同档最强屏，预计为小米 REDMI Turbo 6 Pro Max",
+     "link": "https://www.ithome.com/1/044/088.htm",
+     "pubDate": "Fri, 18 Dec 2026 07:41:40 GMT",
+     "summary": "IT之家 12 月 18 日消息，博主 @数码闲聊站 今日爆料某子系 7 英寸新机部分规格，评论区网友推测为小米 REDMI Turbo 6 Pro Max。 据其爆料，该机搭载 7 英寸 2K 超高刷大屏 ，搭载“天玑 9 次次旗舰芯增强版”处理器，内置百瓦万级大电池，支持 3D 超声波指纹、金属中框、满级防水，工程机提供 8GB/12GB/16GB 版本，顶配为 16+512GB 版本。外观方面，新机提供黑 / 白 / 蓝 / 红配色，采用简约风设计。 此外，他还在评论区提到，新机搭载 2K+185Hz 同档最强屏 。 该博主此前曾爆料，某厂子系测试了 4 台 7 英寸大屏 + 万级大电池",
      "source": "IT之家",
-     "zh": "英国每周遭受超百次网络攻击，今年或成当地有记录以来黑客最猖獗一年"
+     "zh": "消息称某 7 英寸新机搭载 2K+185Hz 同档最强屏，预计为小米 REDMI Turbo 6 Pro Max"
     },
     {
-     "title": "索尼发布轻量化开放式监听耳机 MDR-MV700：基于 MDR-MV1 重新开发，1399 元",
-     "link": "https://www.ithome.com/1/044/093.htm",
-     "pubDate": "Fri, 18 Dec 2026 07:43:42 GMT",
-     "summary": "IT之家 12 月 18 日消息，Sony（索尼）今日发布轻量化开放式监听耳机 MDR-MV700，售价 1399 元。这一型号 基于 MDR-MV1 重新开发 ，延续经典的宽频驱动单元设计，频率响应范围 5~80,000Hz。 MDR-MV1 优秀的高频能力 使得在音乐细节中的微动态以及瞬态效果上拥有更好表现，提供充沛的声音解析力。针对通常成为开放式耳机短板的低频，该型号通过精细调整腔体气孔数量、扩大声学阻尼材料覆盖面积、配备后置导音孔等方式，合理调节单元前后的气流， 改善了低频瞬态响应 。 此外，新品也 针对空间音频混音进行了优化 ，支持索尼 360VME 虚拟空间音频技术，轻松实现移动场",
+     "title": "AMD 22 核 Zen 6 处理器现身 Geekbench：频率 3954MHz，集成 Radeon 960M",
+     "link": "https://www.ithome.com/1/044/077.htm",
+     "pubDate": "Fri, 18 Dec 2026 07:36:06 GMT",
+     "summary": "IT之家 12 月 18 日消息，当地时间 12 月 17 日，AMD 代号为“Medusa Point”的 Zen 6 处理器出现在 Geekbench 数据库中。 根据 Geekbench 6 的测试记录，该 ES 处理器拥有 22 核心 44 线程，基础频率为 2.4 GHz，最高频率达到 3954 MHz，单核成绩 3105 分，多核成绩 21277 分。 Geekbench 将其 CPU 核心划分为两个集群，分别包含 16 核心和 6 核心。据 VideoCardz 报道，这款处理器可能采用一颗 10 核心的 Medusa Point APU 芯片，搭配一颗 12 核心的 Zen 6",
      "source": "IT之家",
-     "zh": "索尼发布轻量化开放式监听耳机 MDR-MV700：基于 MDR-MV1 重新开发，1399 元"
+     "zh": "AMD 22 核 Zen 6 处理器现身 Geekbench：频率 3954MHz，集成 Radeon 960M"
     },
     {
      "title": "Analysis: Singapore&apos;s top banks shed $44B in value since US chip restrictions tightened in mid-November, fueling fears over Southeast Asian data center loans (Srinidhi Ragavendran/Bloomberg)",
@@ -1850,12 +1826,28 @@ window.INDUSTRY_DATA = {
      "zh": "分析：自 11 月中旬美国芯片限制收紧以来，新加坡顶级银行的市值缩水 44B 美元，加剧了对东南亚数据中心贷款的担忧（Srinidhi Ragavendran/彭博社）"
     },
     {
-     "title": "CounterPoint：2026Q3 Anthropic 以 45.6% 份额领跑全球大模型营收，单用户月收入约为 OpenAI 的 7 倍",
-     "link": "https://www.ithome.com/1/044/058.htm",
-     "pubDate": "Fri, 18 Dec 2026 07:26:54 GMT",
-     "summary": "IT之家 12 月 18 日消息，CounterPoint 发布 2026 年第三季度全球大模型应用与收入概览，梳理了全球主流大模型厂商的收入份额与月活用户规模表现。 各服务提供商的营收份额 (%) 2026 年第一季度 2026 年第二季度 2026 年第三季度 OpenAI 35.5% 25.6% 26.8% Anthropic 29.3% 44.4% 45.8%* Gemini 19.1% 14.5% 12.3% Microsoft 9.0% 7.5% 6.8% Meta 0.0% 0.0% 0.1% ByteDance 1.4% 2.3% 2.0% Alibaba 0.8% 1.3% ",
+     "title": "特朗普调侃 Anthropic：五年做到两万亿美元，自己盖了一辈子楼不如鼓捣出一块破芯片来钱快",
+     "link": "https://www.ithome.com/1/044/070.htm",
+     "pubDate": "Fri, 18 Dec 2026 07:33:15 GMT",
+     "summary": "IT之家 12 月 18 日消息，据南华早报报道，美国总统唐纳德 · 特朗普（Donald Trump）于 12 月 14 日在美国佛罗里达州海湖庄园举行的 G20 晚宴上调侃了硅谷的亿万富翁们，特别提到 Anthropic CEO 达里奥 · 阿莫迪（Dario Amodei）以及 AI 热潮带来的巨额财富。 特朗普将自己的房地产职业生涯与 AI 所带来的巨额财富进行了对比，表示 Anthropic 这家五年前创立的小公司，如今它值两万亿美元 ，“我从没见过这么疯狂的事”。 特朗普还调侃道，自己辛辛苦苦干了一辈子，不停地盖楼、盖楼、盖楼，还得和工会打交道，还得应付黑帮，还要和政客周旋拿到规划",
      "source": "IT之家",
-     "zh": "CounterPoint：2026Q3 Anthropic 以 45.6% 份额领跑全球大模型营收，单用户月收入约为 OpenAI 的 7 倍"
+     "zh": "特朗普调侃 Anthropic：五年做到两万亿美元，自己盖了一辈子楼不如鼓捣出一块破芯片来钱快"
+    },
+    {
+     "title": "46mm 教育优惠 2398 元：苹果 Apple Watch Series 12 国补京东直降",
+     "link": "https://www.ithome.com/1/044/069.htm",
+     "pubDate": "Fri, 18 Dec 2026 07:33:12 GMT",
+     "summary": "苹果 Apple Watch Series 12 开售于 2026 年 9 月，铝金属 GPS 款定价如下： 42mm 定价 2999 元，教育优惠 2699 元。 46mm 定价 3399 元，教育优惠 3099 元。 京东年末教育优惠版 46mm 直降至 2398 元（0 点抢券），需使用搭载 iOS 27 系统的 iPhone 激活签收哦： 京东 Apple Watch Series 12 46 毫米 0 点抢券 教育优惠 2398 元 领 200 元券 42mm 版直接下单即可，券后 2209 元： 京东 Apple Watch Series 12 42mm 教育优惠 2209 元 领",
+     "source": "IT之家",
+     "zh": "46mm 教育优惠 2398 元：苹果 Apple Watch Series 12 国补京东直降"
+    },
+    {
+     "title": "今年我国人均快递使用量将超过 145 件，总量将突破 2000 亿件再创新高",
+     "link": "https://www.ithome.com/1/044/065.htm",
+     "pubDate": "Fri, 18 Dec 2026 07:31:00 GMT",
+     "summary": "IT之家 12 月 18 日消息，今天，国家邮政局举行新闻发布会，发布前 11 个月邮政行业主要指标数据。今年以来我国邮政行业继续保持稳定增长。 IT之家从官方公告获悉，1—11 月，邮政行业业务收入和快递业务收入分别完成 1.72 万亿元和 1.44 万亿元，同比分别增长 5.1% 和 6.3%。每天约有 5.6 亿快件进入快递网络， 年人均快递使用量将超过 145 件 。 1—11 月，行业发展运行更稳。行业总体规模继续保持稳定增长， 年快递业务量将突破 2000 亿件 ，快递平均单价呈现理性回归，月度件量在 170 亿件左右，分布更加均衡，72 小时妥投率稳定在 85% 以上，服务的稳定",
+     "source": "IT之家",
+     "zh": "今年我国人均快递使用量将超过 145 件，总量将突破 2000 亿件再创新高"
     },
     {
      "title": "德国独立站红人营销，两个人怎么排期才不崩？",
@@ -1864,6 +1856,14 @@ window.INDUSTRY_DATA = {
      "summary": "我们做德国独立站，家居收纳品类，刚起量阶段，团队一共两个人，一个负责投放一个负责内容。上个月试了德国本地Instagram和TikTok的微型红人，寄样加佣金花了约4000欧，出了12条内容，但带回来的转化率只有0.6%，比Meta广告还低。现在卡在排期上：红人回复慢、德语沟通要来回确认脚本、样品清关又要两周，两个人根本盯不过来。已经试过用模板邮件批量触达和建Excel排期表，还是压不住节奏。想问问同样小团队做德国红人的，你们是按什么标准筛红人、怎么排期才能不拖垮日常运营？",
      "source": "白鲸出海",
      "zh": "德国独立站红人营销，两个人怎么排期才不崩？"
+    },
+    {
+     "title": "我国已建成世界上规模最大的寄递物流网络：前 11 个月业务量突破 2000 亿件，同比增长 3.0%",
+     "link": "https://www.ithome.com/1/044/050.htm",
+     "pubDate": "Fri, 18 Dec 2026 07:22:00 GMT",
+     "summary": "IT之家 12 月 18 日消息，国家邮政局今日公布 2026 年 1-11 月邮政行业运行情况，IT之家整理如下： 1—11 月，邮政行业业务收入（不包括邮政储蓄银行直接营业收入）累计完成 17155.3 亿元，同比增长 5.1%。其中，快递业务收入累计完成 14406.4 亿元，同比增长 6.3%。 1—11 月，邮政行业寄递业务量累计完成 2026.3 亿件， 同比增长 3.0% 。其中, 快递业务量累计完成 1869.9 亿件，同比增长 3.5%。 11 月份，邮政行业业务收入完成 1669.6 亿元，同比增长 2.6%。其中，快递业务收入完成 1424.9 亿元，同比增长 3.5%。",
+     "source": "IT之家",
+     "zh": "我国已建成世界上规模最大的寄递物流网络：前 11 个月业务量突破 2000 亿件，同比增长 3.0%"
     },
     {
      "title": "德国红人给的素材转化只有英国一半，是内容不对味还是佣金结构问题？",
@@ -2218,11 +2218,19 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "【调研快报】中煤能源接待面向广大机构调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612183959013848.html",
+     "pubDate": "Fri, 18 Dec 2026 15:57:38 +0800",
+     "summary": "中煤能源 12月18日公告称， 12月15日 接待面向广大机构 调研。 接待人员包括证券事务部负责人,ESG管理,投关经理。 公司就以下问题进行了回复： 公司就 2026 年 11 月生产经营情况和近期市场情况进行说明,并回答提问,主要问题及答复情况如下: 问题 1. 近期 动力煤 市场分析及价格走势? 答复:11 月份,受电厂日耗季节性回升、北方地区集中供暖陆续启动、冬储补库需求释放、安全监管持续从紧、部分煤矿生产保守、铁路检修结束 港口 库存... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平",
+     "source": "东方财富股票",
+     "zh": "【调研快报】中煤能源接待面向广大机构调研"
+    },
+    {
      "title": "财政部：1-11月证券交易印花税2675亿元 同比增长44.2%",
      "link": "https://finance.eastmoney.com/news/1345,202612183959013731.html",
      "pubDate": "Fri, 18 Dec 2026 15:56:58 +0800",
      "summary": "一、全国一般公共预算收支情况 （一）一般公共预算收入情况。 1-11月，全国一般公共预算收入209592亿元，同比增长4.5%。其中，全国税收收入174121亿元，同比增长5.6%；非税收入35471亿元，同比下降0.6%。分中央和地方看，中央一般公共预算收入94548亿元，同比增长6.9%；地方一般公共预算本级收入115044亿元，同比增长2.7%。 主要税收收入项目情况如下： 1.国内增值税66998亿元，同比增长5.3%。 2.国内消费税15083亿元，同比下降3.6%。 3.企业所得税42428亿元，同比增长5.5%。 4.个人所得税17968亿元，同比增长22.3%。 5.进口货物增",
-     "source": "东方财富资讯",
+     "source": "东方财富股票",
      "zh": "财政部：1-11月证券交易印花税2675亿元 同比增长44.2%"
     },
     {
@@ -2232,6 +2240,38 @@ window.INDUSTRY_DATA = {
      "summary": "日本央行在退出超宽松货币政策的道路上继续前进，但后续加息节奏仍存在不确定性，汇率、海外经济和通胀走势将成为影响政策决策的重要因素。 12月18日，日本央行行长植田和男表示， 央行将根据经济和物价情况，在每次货币政策会议上评估是否调整利率，“下次会议也包括在内”。 他强调，目前没有预设的加息步伐，政策调整将取决于每次会议时的经济和物价形势。 汇率也是制定货币政策的重要考量因素， 日本尚未实现稳定、可持续的通胀，尽管潜在通胀已基本达到2%的目标。 植田和男此次特别提及下次会议也将评估政策调整，值得关注。 此前，日本央行在一些会议上决定维持利率不变后，他曾明确表示将在下一次会议考虑调整政策，而央行随",
      "source": "华尔街见闻",
      "zh": "连续加息信号？日央行行长：“包括下次”的每次会议都将评估是否调整利率，汇率是重要考量"
+    },
+    {
+     "title": "常德：将低温雨雪冰冻灾害应急响应提升至二级",
+     "link": "https://finance.eastmoney.com/news/11790,202612183959014040.html",
+     "pubDate": "Fri, 18 Dec 2026 15:56:11 +0800",
+     "summary": "常德市应急和安全生产委员会发布通知，根据气象预报和当前天气形势，依据《常德市低温雨雪冰冻灾害应急预案（试行）》有关规定，市应急和安全生产委员会决定：自12月18日10时起，将低温雨雪冰冻灾害三级应急响应提升至二级。 请各级各有关部门务必要认清新一轮低温雨雪冰冻天气防御形势复杂严峻，要聚焦“保安全、保畅通、保供电、保民生、保稳定”工作目标和“五个不发生”底线，抓好值班值守、监测预警、关停管控、巡查巡护、避险转移、应急处突、生活保障、特群关爱等关键环节；要突出重点抓好道路桥梁保通、 电力 通信 保畅、能源保供、地灾防范、农业防灾及大跨度框架结构建筑物、集贸市场、体育场馆、农业大棚、城乡危房、加油站",
+     "source": "东方财富股票",
+     "zh": "常德：将低温雨雪冰冻灾害应急响应提升至二级"
+    },
+    {
+     "title": "辽宁：前11个月铁路、船舶、航空航天和其他运输设备制造业增加值增长49.4%",
+     "link": "https://finance.eastmoney.com/news/1355,202612183959013664.html",
+     "pubDate": "Fri, 18 Dec 2026 15:54:00 +0800",
+     "summary": "据辽宁省统计局消息，1—11月份，全省规模以上工业增加值同比下降1.0%，降幅比前三季度收窄0.9个百分点，连续三个月降幅收窄，其中高技术制造业增加值增长3.8%。11月份，规模以上工业增加值增长3.1%。 分行业看，在全省40个工业大类行业中，有23个行业增加值同比增长，增长面为57.5%。其中，铁路、船舶、航空航天和 其他运输设备 制造业增加值增长49.4%， 橡胶 和 塑料 制品业增加值增长21.1%，农副 食品加工 业增加值增长10.8%， 计算机 、 通信 和其他 电子 设备制造业增加值增长8.1%， 通用设备 制造业增加值增长6.1%， 化学原料 和 化学制品 制造业增加值增长3.",
+     "source": "东方财富股票",
+     "zh": "辽宁：前11个月铁路、船舶、航空航天和其他运输设备制造业增加值增长49.4%"
+    },
+    {
+     "title": "印尼能源部长：政府正在进行全面测算，以应对巨额能源补贴账单",
+     "link": "https://finance.eastmoney.com/news/1351,202612183959012425.html",
+     "pubDate": "Fri, 18 Dec 2026 15:53:33 +0800",
+     "summary": "印尼能源部长：政府正在进行全面测算，以应对巨额能源补贴账单。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "印尼能源部长：政府正在进行全面测算，以应对巨额能源补贴账单"
+    },
+    {
+     "title": "12月18日涨停复盘：57股涨停 国光电器9天5板",
+     "link": "https://stock.eastmoney.com/news/11055,202612183959010779.html",
+     "pubDate": "Fri, 18 Dec 2026 15:52:50 +0800",
+     "summary": "今天沪指涨0.1%，深成指跌0.84%，创业板指跌1.19%，今日大盘成交额1.35万亿，较上个交易日缩量47.74亿。 涨停个股数量方面，今日共计57股涨停，另有21只个股盘中一度触及涨停，封板率73.08%。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "12月18日涨停复盘：57股涨停 国光电器9天5板"
     },
     {
      "title": "Fairmount Biotech SPAC prices $75M IPO at $10 per share",
@@ -2351,7 +2391,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 02:05:06 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Oshkosh Defense 和其他四家公司分割了价值 9680 万美元的 DLA JLTV 零部件合同"
+     "zh": "Oshkosh Defense 和其他四家公司分割了价值 9,680 万美元的 DLA JLTV 零部件合同"
     },
     {
      "title": "2026年，Agent的死亡名单",
@@ -2416,46 +2456,6 @@ window.INDUSTRY_DATA = {
      "summary": "There is an ideological contest over the technology that threatens to hobble international co-operation",
      "source": "Financial Times",
      "zh": "为什么世界应该期待“金发姑娘”人工智能恐慌"
-    },
-    {
-     "title": "Young people’s mental health is improving — why?",
-     "link": "https://www.ft.com/content/ad7dc5fd-38ea-4d88-b4f8-d14a4e3a38ac?syn-25a6b1a6=1",
-     "pubDate": "Fri, 18 Dec 2026 05:00:22 GMT",
-     "summary": "There are many theories but few are a neat fit for the evidence",
-     "source": "Financial Times",
-     "zh": "年轻人的心理健康状况正在改善——为什么？"
-    },
-    {
-     "title": "FTAV’s big Xmas charts quiz",
-     "link": "https://www.ft.com/content/40a3feb8-f254-4c40-8e00-074feba654d1",
-     "pubDate": "Fri, 18 Dec 2026 05:00:13 GMT",
-     "summary": "Get plotto",
-     "source": "Financial Times",
-     "zh": "FTAV 圣诞排行榜大测验"
-    },
-    {
-     "title": "Anthropic debates whether AI chatbot might deserve rights",
-     "link": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd?syn-25a6b1a6=1",
-     "pubDate": "Fri, 18 Dec 2026 05:00:04 GMT",
-     "summary": "Staff have discussed whether sentient AI might one day be entitled to moral rights and welfare considerations",
-     "source": "Financial Times",
-     "zh": "人择争论人工智能聊天机器人是否应该享有权利"
-    },
-    {
-     "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-     "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-     "pubDate": "Fri, 18 Dec 2026 03:58:03 GMT",
-     "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-     "source": "CNBC",
-     "zh": "日本加息至31年来新高，核心通胀飙升至一年来最高水平"
-    },
-    {
-     "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-     "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-     "pubDate": "Fri, 18 Dec 2026 02:46:00 GMT",
-     "summary": "Revenue drops again, with particular weakness in Greater China.",
-     "source": "MarketWatch",
-     "zh": "耐克需要数年时间才能扭转局面，考验华尔街的耐心"
     }
    ]
   },

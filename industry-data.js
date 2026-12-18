@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/19 04:32:29",
+ "generated_at": "2026/12/19 04:39:22",
  "recent_days": 7,
  "industries": [
   {
@@ -1338,20 +1338,20 @@ window.INDUSTRY_DATA = {
      "zh": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology"
     },
     {
-     "title": "Our favorite last-minute Christmas gifts for space fans 2026",
-     "link": "https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026",
-     "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
-     "summary": "With so many new telescopes, star projectors, Lego sets, streaming deals and other space merch released this year, here's our favorite picks from 2026 that you can still get as gifts in time for Christmas",
-     "source": "Space.com",
-     "zh": "Our favorite last-minute Christmas gifts for space fans 2026"
-    },
-    {
      "title": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026",
      "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
      "summary": "SpaceX is gearing up for its first-ever Starship liftoff from Florida, and the megarocket's Super Heavy booster has made its way to the launch site.",
      "source": "Space.com",
      "zh": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026"
+    },
+    {
+     "title": "Our favorite last-minute Christmas gifts for space fans 2026",
+     "link": "https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026",
+     "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
+     "summary": "With so many new telescopes, star projectors, Lego sets, streaming deals and other space merch released this year, here's our favorite picks from 2026 that you can still get as gifts in time for Christmas",
+     "source": "Space.com",
+     "zh": "Our favorite last-minute Christmas gifts for space fans 2026"
     },
     {
      "title": "Democrats Question SpaceX Favoritism in Rural Broadband Program",
@@ -1954,6 +1954,30 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Android 18 could make it easier to see which system apps work together",
+     "link": "https://www.androidauthority.com/android-18-related-system-apps-apk-teardown-3748451/",
+     "pubDate": "Fri, 18 Dec 2026 20:33:47 +0000",
+     "summary": "Google could group system apps according to the services they provide.",
+     "source": "Android Authority",
+     "zh": "Android 18 could make it easier to see which system apps work together"
+    },
+    {
+     "title": "Apple now owes just $2 rather than $110.7 million in patent dispute",
+     "link": "https://9to5mac.com/2026/12/18/apple-now-owes-just-2-rather-than-110-7-million-in-patent-dispute/",
+     "pubDate": "Fri, 18 Dec 2026 20:30:50 +0000",
+     "summary": "More than a year after a jury found that Apple owed a Spanish company $110.7 million in patent infringement damages, a federal judge has effectively wiped out the damages award, while upholding the infringement finding. Here are the details. more…",
+     "source": "9to5Mac",
+     "zh": "Apple now owes just $2 rather than $110.7 million in patent dispute"
+    },
+    {
+     "title": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking",
+     "link": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
+     "pubDate": "Fri, 18 Dec 2026 20:30:00 +0000",
+     "summary": "The Soundcore Liberty 5 Pro and Pro Max both offer compelling alternatives to the pricier competition.",
+     "source": "Engadget",
+     "zh": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking"
+    },
+    {
      "title": "SpaceX will attempt a Starship double catch again this weekend",
      "link": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/",
      "pubDate": "Fri, 18 Dec 2026 20:16:46 +0000",
@@ -2098,14 +2122,6 @@ window.INDUSTRY_DATA = {
      "zh": "There's a Nintendo Direct about the Zelda movie scheduled for December 22"
     },
     {
-     "title": "CarPlay upgrades keep coming with these 10 AI chatbot apps",
-     "link": "https://9to5mac.com/2026/12/18/ai-chatbot-apps-for-carplay/",
-     "pubDate": "Fri, 18 Dec 2026 18:07:32 +0000",
-     "summary": "Apple added support for voice-based conversational apps in CarPlay with iOS 26.4. Now there are 10 AI apps for iPhone that work with CarPlay, including three that added support this month alone. more…",
-     "source": "9to5Mac",
-     "zh": "CarPlay upgrades keep coming with these 10 AI chatbot apps"
-    },
-    {
      "title": "5 cool 3D-printed gift ideas for DIYers",
      "link": "https://www.engadget.com/2350719/cool-3d-printed-gift-ideas-diyers/",
      "pubDate": "Fri, 18 Dec 2026 18:06:40 +0000",
@@ -2162,28 +2178,12 @@ window.INDUSTRY_DATA = {
      "zh": "Galaxy S26 Ultra long-term look: The year Samsung settled [Video]"
     },
     {
-     "title": "Android 18 could give gamers control over thumbstick sensitivity and deadzones",
-     "link": "https://www.androidauthority.com/android-18-thumbstick-sensitivity-deadzone-controls-3748334/",
-     "pubDate": "Fri, 18 Dec 2026 16:56:25 +0000",
-     "summary": "Google may finally let you fine-tune analog stick deadzones and sensitivity in Android 18.",
-     "source": "Android Authority",
-     "zh": "Android 18 could give gamers control over thumbstick sensitivity and deadzones"
-    },
-    {
      "title": "Saint Laurent and Polaroid quietly released a $1000 Polaroid SX-70",
      "link": "https://www.dpreview.com/news/saint-laurent-wraps-a-polaroid-sx-70-in-suede-for-a-luxury-collaboration/",
      "pubDate": "Fri, 18 Dec 2026 16:03:54 +0000",
      "summary": "The French fashion house has released two suede versions of the iconic folding instant camera, in beige and khaki.",
      "source": "DPReview",
      "zh": "Saint Laurent and Polaroid quietly released a $1000 Polaroid SX-70"
-    },
-    {
-     "title": "ChatGPT's voice mode can see now too",
-     "link": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/",
-     "pubDate": "Fri, 18 Dec 2026 16:03:45 +0000",
-     "summary": "The feature won't automatically turn on your camera.",
-     "source": "Engadget",
-     "zh": "ChatGPT's voice mode can see now too"
     },
     {
      "title": "itel is bringing a familiar phone case feature to its upcoming Atom series",
@@ -2201,6 +2201,14 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Fiera Capital stock rises on dual-class share structure termination, executive chair transition",
+     "link": "https://seekingalpha.com/news/4684701-fiera-capital-stock-rises-on-dual-class-share-structure-termination-executive-chair-transition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 15:26:30 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Fiera Capital stock rises on dual-class share structure termination, executive chair transition"
+    },
     {
      "title": "iShares Broad USD Floating Rate Loan ETF declares $0.3268 dividend",
      "link": "https://seekingalpha.com/news/4684732-ishares-broad-usd-floating-rate-loan-etf-declares-0_3268-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -2242,12 +2250,52 @@ window.INDUSTRY_DATA = {
      "zh": "iShares Securitized Income Active ETF declares $0.2447 dividend"
     },
     {
-     "title": "iShares Short Duration Bond Active ETF declares $0.2142 dividend",
-     "link": "https://seekingalpha.com/news/4684727-ishares-short-duration-bond-active-etf-declares-0_2142-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 15:17:56 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares Short Duration Bond Active ETF declares $0.2142 dividend"
+     "title": "巴西政府与BRB银行的协议包括Caixa银行提供的30亿雷亚尔贷款",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959478591.html",
+     "pubDate": "Sat, 19 Dec 2026 04:13:47 +0800",
+     "summary": "巴西政府与BRB 银行 的协议包括Caixa 银行 提供的30亿雷亚尔贷款。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "巴西政府与BRB银行的协议包括Caixa银行提供的30亿雷亚尔贷款"
+    },
+    {
+     "title": "据航空动态：阿联酋航空将777-9机型从2027年规划中移除",
+     "link": "https://stock.eastmoney.com/news/1611,202612193959478316.html",
+     "pubDate": "Sat, 19 Dec 2026 04:09:35 +0800",
+     "summary": "据航空动态：阿联酋航空将777-9机型从2027年规划中移除，因 波音 (BA.N)该机型首飞前景尚不明朗。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "据航空动态：阿联酋航空将777-9机型从2027年规划中移除"
+    },
+    {
+     "title": "芝加哥小麦期货本周跌超1.5%，大豆油涨超3.1%",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959478482.html",
+     "pubDate": "Sat, 19 Dec 2026 04:09:26 +0800",
+     "summary": "周五（12月18日）纽约尾盘，彭博谷物分类指数涨0.3%，报29.0123点，本周累计下跌0.45%。CBOT玉米 期货 累跌0.45%，报4.42美元/蒲式耳。CBOT小麦 期货 累跌1.52%，报5.5175美元/蒲式耳。CBOT大豆 期货 累涨0.67%，报12.6975美元/蒲式耳，豆粕期货累跌0.38%，豆油期货累涨3.16%。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "芝加哥小麦期货本周跌超1.5%，大豆油涨超3.1%"
+    },
+    {
+     "title": "巴西最高法院批准BRB资产拆分协议",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959478056.html",
+     "pubDate": "Sat, 19 Dec 2026 04:04:07 +0800",
+     "summary": "巴西最高法院批准BRB资产拆分协议。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "巴西最高法院批准BRB资产拆分协议"
+    },
+    {
+     "title": "美国地质调查局：中大西洋海岭发生5.5级地震",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959478133.html",
+     "pubDate": "Sat, 19 Dec 2026 04:03:58 +0800",
+     "summary": "美国地质调查局：中 大西洋 海岭发生5.5级地震。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国地质调查局：中大西洋海岭发生5.5级地震"
+    },
+    {
+     "title": "惠誉评级：2027年拉美纸浆和造纸行业展望保持中性",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959477944.html",
+     "pubDate": "Sat, 19 Dec 2026 04:03:53 +0800",
+     "summary": "惠誉评级：2027年拉美纸浆和 造纸 行业展望保持中性。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "惠誉评级：2027年拉美纸浆和造纸行业展望保持中性"
     },
     {
      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
@@ -2262,48 +2310,8 @@ window.INDUSTRY_DATA = {
      "link": "https://finance.eastmoney.com/news/1345,202612183959392114.html",
      "pubDate": "Sat, 19 Dec 2026 03:58:44 +0800",
      "summary": "美东时间周五，美股三大指数上涨，截至发稿，道指涨1.45%，纳指涨1.65%， 标普500指数涨1.49% 。 大型科技股方面， Anthropic 涨超6%、股价续创新高， 特斯拉 涨逾3%， 苹果 、 微软 、 亚马逊 股价也走高。 网络安全 板块普涨，CrowdStrike、Zscaler涨超6%， 派拓网络 、Cloudflare跟涨。 存储板块逆势下跌， 闪迪 、 美光科技 盘中最大跌幅均超过10%， SK海力士 、 西部数据 、 希捷科技 跟跌。 全球要闻 美联储突传大消息！特朗普：非常失望！ 特朗普再次对美联储加息表达不满。12月18日，据CME“美联储观察”工具数据，美联储20",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "美股三大指数均涨超1% Anthropic股价续创新高"
-    },
-    {
-     "title": "伊朗称霍尔木兹海峡以东一艘油轮起火",
-     "link": "https://finance.eastmoney.com/news/1356,202612193959475651.html",
-     "pubDate": "Sat, 19 Dec 2026 03:48:57 +0800",
-     "summary": "伊朗军队海军当地时间18日晚表示，一艘油轮在霍尔木兹海峡以东海域，关闭了识别设备并无视相关警告，发生触雷起火事故并导致停航。伊朗军队强调，船只经由这一战略水道的航行，必须遵守伊朗制定的相关规定，并与伊朗武装部队进行协调。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "伊朗称霍尔木兹海峡以东一艘油轮起火"
-    },
-    {
-     "title": "一汽解放李胜：用“全要素出海”重构商用车盈利逻辑",
-     "link": "https://finance.eastmoney.com/news/11219,202612193959476141.html",
-     "pubDate": "Sat, 19 Dec 2026 03:46:22 +0800",
-     "summary": "中经实习生李沐芸记者张硕重庆报道 “我们推进的是全球化运营，不等于简单派人出海卖车，不能狭义理解。全球化，是把研发、制造、销售、服务、采购等能力分布式布局在全球各地，而不是把全部职能都集中在国内。基于全球化战略完成的组织焕新，是我们面向未来再出发的重要底气。” 一汽解放 董事长、党委书记李胜在接受包括《中国经营报》等媒体在内的记者采访时表示。 12月16日，以“七秩领航路 7代焕新程”为主题的 一汽解放 2027全球合作伙伴大会在重庆正式启幕，来自海外73个国家和地区的近260家渠道伙伴及国内1200余家产业链代表齐聚山城。站在出车70周年的历史节点，这家“国车长子”宣布对中长期战略目标作出重",
-     "source": "东方财富股票",
-     "zh": "一汽解放李胜：用“全要素出海”重构商用车盈利逻辑"
-    },
-    {
-     "title": "专访中汽协刘亚龙：汽车改装市场或将迎制度性“松绑” 车企授权机制牵动行业格局",
-     "link": "https://finance.eastmoney.com/news/11262,202612193959476321.html",
-     "pubDate": "Sat, 19 Dec 2026 03:43:02 +0800",
-     "summary": "中经记者尹丽梅张硕北京报道 “ 汽车 企业的经营重心正从整车销售向用户全生命周期服务延伸，原厂选装和预留改装接口也逐渐成为 汽车 产品的竞争卖点。”近日，中国 汽车 工业协会（以下简称“中汽协”）汽车改装分会秘书长刘亚龙在接受《中国经营报》记者专访时谈道，随着新车市场增量放缓，汽车改装正成为汽车消费新的增长点。特别是在 新能源 汽车时代，原厂预留接口和软件升级使部分个性化需求前移至研发和生产环节，后装市场则将更多地承担标准化加装和持续服务的功能。 工业和信息化部发布的《汽车改装管理办法（征求意见稿）》（以下简称《征求意见稿》）于近日结束公开征求意见，我国汽车改装行业有望迎来重要的制度性突破。 ",
-     "source": "东方财富股票",
-     "zh": "专访中汽协刘亚龙：汽车改装市场或将迎制度性“松绑” 车企授权机制牵动行业格局"
-    },
-    {
-     "title": "从卖车到建生态 中国车企出海迈入全产业链竞争",
-     "link": "https://finance.eastmoney.com/news/11219,202612193959475965.html",
-     "pubDate": "Sat, 19 Dec 2026 03:37:00 +0800",
-     "summary": "中经记者陈靖斌广州报道 英国曼彻斯特市中心，由一座废弃加油站改造而成的充电枢纽，将成为 比亚迪 闪充技术进入英国市场的首发站点。 当地时间12月14日， 比亚迪 与英国公共 充电桩 运营商Be.EV签署合作协议，计划在英国部署单枪最高输出功率达 1500kW 的闪充设备。根据规划，到2027年4月， 比亚迪 将在英国初步建成12个闪充站点，在满足最终审批及电网接入条件后，双方目标是在英国全国部署约300个闪充站点。到2027年年底，比亚迪计划在欧洲部署3000座闪充站。 与补能网络同步推进的，是中国车企在海外制造端的投入。 长安汽车 计划未来三年将泰国生产基地产能由5万辆级提升至10万辆级； ",
-     "source": "东方财富股票",
-     "zh": "从卖车到建生态 中国车企出海迈入全产业链竞争"
-    },
-    {
-     "title": "利润倒逼的商业换挡：智驾从免费标配走向服务变现",
-     "link": "https://finance.eastmoney.com/news/11231,202612193959476084.html",
-     "pubDate": "Sat, 19 Dec 2026 03:34:07 +0800",
-     "summary": "69%的消费者把城市NOA视为购车标配，超40%的人不愿为 智能驾驶 （以下简称“智驾”）额外付费 ——麦肯锡《2026中国 汽车 消费者洞察》与《中国经营报》此前联合新浪开展的调查，共同指向这组反差。它正成为智驾收费争议的注脚。 近期，智驾收费话题冲上热搜。这一轮舆论并非单一事件触发，而是多家车企不同阶段商业化选择叠加共振的结果。 蔚来 的高阶智驾按月订阅模式已运行多年；小鹏在11月25日科技日预告，图灵AI智驾计划自2027年第二季度起面向新购车用户开放订阅；12月4日， 特斯拉 FSD可订阅地区加入中国，官网仅保留6.4万元一次性买断方案。与之形成对照的是，理想明确在L2阶段不对高阶辅助",
-     "source": "东方财富股票",
-     "zh": "利润倒逼的商业换挡：智驾从免费标配走向服务变现"
     },
     {
      "title": "US stocks extend gains after one-day surge",
@@ -2426,20 +2434,12 @@ window.INDUSTRY_DATA = {
      "zh": "亚洲科技股“大撤退”：今年最拥挤的交易正在慢慢松开"
     },
     {
-     "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-     "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-     "pubDate": "Fri, 18 Dec 2026 17:11:02 GMT",
-     "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
-     "source": "CNBC",
-     "zh": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?"
-    },
-    {
-     "title": "Perella Weinberg shares plunge as rainmakers set to depart for rival",
-     "link": "https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1",
-     "pubDate": "Fri, 18 Dec 2026 16:21:46 GMT",
-     "summary": "Wall Street boutique struggles to retain talent after collapse of merger talks with Piper Sandler this year",
-     "source": "Financial Times",
-     "zh": "Perella Weinberg shares plunge as rainmakers set to depart for rival"
+     "title": "供给收缩预期升温 电池级碳酸锂价格迎阶段性修复",
+     "link": "http://www.eeo.com.cn/2026/1219/1131733.shtml",
+     "pubDate": "Sat, 19 Dec 2026 01:52:30 +0800",
+     "summary": "临近年末，电池级碳酸锂价格迎来一轮阶段性修复行情。据生意社数据，进入12月份，电池级碳酸锂价格先在低位震荡磨底，12月11日后逐步回升。截至12月18日，电池级碳酸锂基准价为9.15万元/吨，较12月初的8.55万元/吨上涨0.6万元/吨，涨幅约为7.02%。 回顾今年以来的价格走势，电池级碳酸锂价格呈现“前高后低”特征。上半年，在海外锂矿政策扰动、储能与动力电池需求共振之下，价格持续抬升，于5月中旬触及年内高点。自6月...",
+     "source": "经济观察网",
+     "zh": "供给收缩预期升温 电池级碳酸锂价格迎阶段性修复"
     }
    ]
   },

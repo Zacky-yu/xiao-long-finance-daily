@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/19 06:57:04",
+ "generated_at": "2026/12/19 07:12:20",
  "recent_days": 7,
  "industries": [
   {
@@ -258,12 +258,12 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
-     "title": "Automating Formal Verification Of Out-Of-Order Processor Cores Using LLMs (MIT)",
+     "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
      "link": "https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit/",
      "pubDate": "Fri, 18 Dec 2026 22:53:25 +0000",
      "summary": "Researchers at MIT published a technical paper titled “Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores.” Abstract Excerpt: “Model checking can provide formal guarantees about a design’s correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address",
      "source": "Semiconductor Engineering",
-     "zh": "Automating Formal Verification Of Out-Of-Order Processor Cores Using LLMs (MIT)"
+     "zh": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)"
     },
     {
      "title": "Munich District Court confirms infringement judgement against Innoscience in Infineon GaN patent case",
@@ -506,6 +506,22 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Beta Infinity to demonstrate embodied AI systems at CES",
+     "link": "https://roboticsandautomationnews.com/2026/12/18/beta-infinity-to-demonstrate-embodied-ai-systems-at-ces/108980/",
+     "pubDate": "Fri, 18 Dec 2026 23:01:31 +0000",
+     "summary": "Beijing-based Beta Infinity Intelligence Technology plans to demonstrate an embodied artificial intelligence system at CES 2027, combining a mobile companion robot with tools for collecting data on physical manipulation. The company’s Doomi Home Companion Robot stands 1.2 meters tall, has 44 degrees",
+     "source": "Robotics & Automation",
+     "zh": "Beta Infinity to demonstrate embodied AI systems at CES"
+    },
+    {
+     "title": "Ascentiz opens its exoskeleton platform to third-party developers",
+     "link": "https://roboticsandautomationnews.com/2026/12/18/ascentiz-opens-its-exoskeleton-platform-to-third-party-developers/108982/",
+     "pubDate": "Fri, 18 Dec 2026 22:58:19 +0000",
+     "summary": "Wearable robotics company Ascentiz is opening its exoskeleton platform to third-party development with B-core Pi 1, an onboard computer that allows developers to run their own applications and connect external sensors to a working exoskeleton. Through the company’s BodyOS platform, developers can wr",
+     "source": "Robotics & Automation",
+     "zh": "Ascentiz opens its exoskeleton platform to third-party developers"
+    },
+    {
      "title": "Defense dealmaking reaches record $74.4 billion as demand for specialist technology grows",
      "link": "https://roboticsandautomationnews.com/2026/12/18/defense-dealmaking-reaches-record-74-4-billion-as-demand-for-specialist-technology-grows/108974/",
      "pubDate": "Fri, 18 Dec 2026 22:02:34 +0000",
@@ -536,22 +552,6 @@ window.INDUSTRY_DATA = {
      "summary": "Swiss start-up Grip Robotics has raised $3 million in pre-seed funding to develop robotic systems that remove plastic contamination from organic waste. The round was co-led by VitaminºC and Movens Capital, with participation from Y Combinator, vastpoint, REALR and angel investors. Grip is working wi",
      "source": "Robotics & Automation",
      "zh": "Grip Robotics raises $3 million to develop robotic waste sorting systems"
-    },
-    {
-     "title": "GUMA Robots introduces software for autonomous industrial robot fleets",
-     "link": "https://roboticsandautomationnews.com/2026/12/18/guma-robots-introduces-software-for-autonomous-industrial-robot-fleets/108954/",
-     "pubDate": "Fri, 18 Dec 2026 20:52:27 +0000",
-     "summary": "GUMA Robots, a Shanghai-based supplier of robotic systems, has introduced software designed to enable quadruped and humanoid robots to carry out industrial inspection tasks using existing factory drawings and spatial maps. The company’s GUMA Robots Studio platform combines information from computer-",
-     "source": "Robotics & Automation",
-     "zh": "GUMA Robots introduces software for autonomous industrial robot fleets"
-    },
-    {
-     "title": "From digital fabrics to robot training: Style3D explores the physics of deformable objects",
-     "link": "https://roboticsandautomationnews.com/2026/12/18/from-digital-fabrics-to-robot-training-style3d-explores-the-physics-of-deformable-objects/108953/",
-     "pubDate": "Fri, 18 Dec 2026 20:50:38 +0000",
-     "summary": "Learning to pick up a rigid box is one thing. Handling a crumpled bag, a piece of clothing or a flexible package is another. The shape of a soft object can change every time a robotic gripper touches it, creating a challenge for engineers teaching machines to interact with the physical world. That i",
-     "source": "Robotics & Automation",
-     "zh": "From digital fabrics to robot training: Style3D explores the physics of deformable objects"
     },
     {
      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -650,6 +650,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "EVs could cost $2,900 less than gas cars – without tax credits",
+     "link": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/",
+     "pubDate": "Fri, 18 Dec 2026 22:56:40 +0000",
+     "summary": "EVs could cost up to $2,900 less to buy than comparable gas-powered cars in a decade – and that’s without tax credits or rebates, according to a new study. That’s even before you factor in what you’d save on gas and maintenance. more…",
+     "source": "Electrek",
+     "zh": "EVs could cost $2,900 less than gas cars – without tax credits"
+    },
+    {
      "title": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane",
      "link": "https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-with-greenlane/",
      "pubDate": "Fri, 18 Dec 2026 22:37:35 +0000",
@@ -696,14 +704,6 @@ window.INDUSTRY_DATA = {
      "summary": "Rivian has put a rough date on the R2’s Canadian launch: mid-2027. Chief Software Officer Wassym Bensaid shared the timing on X today. What he didn’t share is a price. And with Canada charging a 25% tariff on US-built cars, that’s the number that matters most. more…",
      "source": "Electrek",
      "zh": "Rivian says R2 is coming to Canada in mid-2027, still without a price"
-    },
-    {
-     "title": "Velotric Summit 2 smart e-bike at $1,999 low, EGO 2026 21-inch cordless snow blower kit new $650 low, Mammotion robot, more",
-     "link": "https://electrek.co/2026/12/18/velotric-summit-2-smart-e-bike/",
-     "pubDate": "Fri, 18 Dec 2026 19:00:00 +0000",
-     "summary": "We’ve got Velotric e-bikes and EGO Power+ tools leading our Friday Green Deals this week, starting with the all-time lowest price on Velotric’s Summit 2 Mixed-Terrain Smart e-bike at $1,999 , as well as the Discover 3 Comfort Commuter Smart e-bike at $1,949 . Behind those are EGO’s 2026 21-inch Cord",
-     "source": "Electrek",
-     "zh": "Velotric Summit 2 smart e-bike at $1,999 low, EGO 2026 21-inch cordless snow blower kit new $650 low, Mammotion robot, more"
     },
     {
      "title": "Colorado Boosts EV Purchase Incentives To Up To $7,500—If You're Lucky",
@@ -850,6 +850,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Can Elon Musk Really Launch Millions of Data Centers into Space?",
+     "link": "https://oilprice.com/Energy/Energy-General/Can-Elon-Musk-Really-Launch-Millions-of-Data-Centers-into-Space.html",
+     "pubDate": "Fri, 18 Dec 2026 17:00:00 -0600",
+     "summary": "Elon Musk wants to build a million data centers in space by 2040, and the United States has already approved the launch of one million data rockets to help make that dream become a reality. Just how much energy and money will it take to power such a lofty goal? And where will it all come from? Data ",
+     "source": "OilPrice",
+     "zh": "Can Elon Musk Really Launch Millions of Data Centers into Space?"
+    },
+    {
      "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
      "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
      "pubDate": "Fri, 18 Dec 2026 15:30:00 -0600",
@@ -888,14 +896,6 @@ window.INDUSTRY_DATA = {
      "summary": "Iran is keeping universities closed and cutting electricity to industrial parks for as many as three days a week as natural gas shortages worsen, with some of the production capacity lost during the war not expected to recover until 2028. Iran's National Iranian Gas Company warned Friday that househ",
      "source": "OilPrice",
      "zh": "Iran's Factories Lose Power as Gas Shortages Worsen"
-    },
-    {
-     "title": "The Kremlin’s €7 Billion Disinformation Empire Is Growing",
-     "link": "https://oilprice.com/Energy/Energy-General/The-Kremlins-7-Billion-Disinformation-Empire-Is-Growing.html",
-     "pubDate": "Fri, 18 Dec 2026 11:00:00 -0600",
-     "summary": "Russia is spending more on disinformation and propaganda each year, with an estimated outlay of a record 7 billion euros ($7.5 billion) in 2026, according to a new report issued by the European Centre of Excellence for Countering Hybrid Threats (Hybrid CoE), an expert group set up by NATO and the Eu",
-     "source": "OilPrice",
-     "zh": "The Kremlin’s €7 Billion Disinformation Empire Is Growing"
     },
     {
      "title": "In major reversal, Farm Bill restores funding for farmers to go solar",
@@ -1450,22 +1450,6 @@ window.INDUSTRY_DATA = {
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     },
     {
-     "title": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite",
-     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
-     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
-     "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch… The post Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite"
-    },
-    {
-     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
-     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
-     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
-     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
-    },
-    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1506,14 +1490,6 @@ window.INDUSTRY_DATA = {
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
     },
     {
-     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
-     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
-     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
-     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
-    },
-    {
      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
      "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
@@ -1536,6 +1512,30 @@ window.INDUSTRY_DATA = {
      "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
+    },
+    {
+     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
+     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
+     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
+    },
+    {
+     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
+     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
+    },
+    {
+     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
+     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
+     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
     }
    ]
   },
@@ -1754,12 +1754,60 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "不要温良地走入“模范亚裔”的陷阱",
+     "link": "https://www.huxiu.com/article/4914290.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 07:00:03 +0800",
+     "summary": "出品 | 虎嗅青年文化组 作者 | 黄瓜汽水 编辑 | 渣渣郡 本文首发于虎嗅年轻内容公众号&ldquo;那個NG&rdquo;（ID：huxiu4youth）。在这里，我们呈现当下年轻人的面貌、故事和态度。 在最新公布的监控视频里，人们终于看到了梁杰财遇袭的那几分钟。 疲惫的他先是拉着地铁扶手拉伸了一会儿，随后三个青少年走向他，打掉了他的帽子，用肢体动作不断挑衅。他握住拳头挡在身体前面，试图保护自己，然后冲出了车厢。只有这个片段，能让我们看清楚几秒那张遗照上的脸。 就在梁杰财彻底倒在地铁站台的时候，追下车施暴的两个男孩又返回了原来的车厢。三位青少年继续他们的夜晚，直到清晨6点半才回家。 那是",
+     "source": "虎嗅",
+     "zh": "不要温良地走入“模范亚裔”的陷阱"
+    },
+    {
+     "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+     "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+     "pubDate": "Fri, 18 Dec 2026 22:55:08 +0000",
+     "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+     "source": "Ars Technica",
+     "zh": "PBS station learned “important lessons” after losing access to 50TB of data"
+    },
+    {
+     "title": "OpenAI 内部自曝：AI 搞科研开始“自作主张”，一半关键操作根本不告诉人类",
+     "link": "https://www.ithome.com/1/044/347.htm",
+     "pubDate": "Fri, 18 Dec 2026 22:54:36 GMT",
+     "summary": "IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文，报告称 公司内部的 AI 智能体正越来越多地替研究人员“拿主意”，而且不少关键决策并未告知人类。 IT之家附上相关截图如下： 研究分析了 4 月 1 日至 11 月 30 日期间的 15 万个内部上下文窗口。结果显示，剔除批量工作流后，Codex 做出的研究设计决策在 4 月至 11 月增长 16 倍，同期流量只增长 8 倍。研究人员的对话中，有 20% 至少包含一项由智能体主导的设计决策。 部分决策影响不小。在一个案例中，智能体擅自删除了预训练数据集中的全部多模态数据。在另一个案例中，它改动了强化学习训练的奖",
+     "source": "IT之家",
+     "zh": "OpenAI 内部自曝：AI 搞科研开始“自作主张”，一半关键操作根本不告诉人类"
+    },
+    {
+     "title": "因审核工作积压，Valve 叫停 Steam 平台第三方游戏试玩活动申请",
+     "link": "https://www.ithome.com/1/044/350.htm",
+     "pubDate": "Fri, 18 Dec 2026 22:54:11 GMT",
+     "summary": "IT之家 12 月 19 日消息，Valve 上月底宣布取消原定于 2027 年 2 月举办的 Steam 新品节（Steam Next Fest）。 然而，历史上新品节一直是中小型开发商展示作品、吸引玩家关注的重要渠道，Valve 此举导致许多团队不得不紧急调整游戏宣传和营销计划，也有部分团队选择另辟蹊径，自行向 Steam 平台申报举行第三方活动。 对此，Valve 今天（12 月 19 日）更新平台政策，称第三方组织者提交的“试玩主题”活动申请同样不会获得批准。 Valve 在 Steamworks 官方公告中解释称，取消 2027 年 2 月新品节后，公司收到了大量第三方活动申请，希望",
+     "source": "IT之家",
+     "zh": "因审核工作积压，Valve 叫停 Steam 平台第三方游戏试玩活动申请"
+    },
+    {
      "title": "Neel Nanda, a lead on Google DeepMind&apos;s interpretability team, resigns to join METR, calls for pacing AI development and warns of an \"AI Chernobyl\" (Nick Robins-Early/The Guardian)",
      "link": "https://www.techmeme.com/261218/p39#a261218p39",
      "pubDate": "Fri, 18 Dec 2026 17:51:21 -0500",
      "summary": "Nick Robins-Early / The Guardian : Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an &ldquo;AI Chernobyl&rdquo; &nbsp; &mdash;&nbsp; Exclusive: Neel Nanda believes industry is advancing too fast and risks losing abili",
      "source": "Techmeme",
      "zh": "Neel Nanda, a lead on Google DeepMind&apos;s interpretability team, resigns to join METR, calls for pacing AI development and warns of an \"AI Chernobyl\" (Nick Robins-Early/The Guardian)"
+    },
+    {
+     "title": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司",
+     "link": "https://www.ithome.com/1/044/349.htm",
+     "pubDate": "Fri, 18 Dec 2026 22:43:42 GMT",
+     "summary": "IT之家 12 月 19 日消息，AI 公司 Anthropic 股价本周五股价收盘上涨 12%，市值首次突破 2 万亿美元 （IT之家注：现汇率约合 13.43 万亿元人民币） 大关。这也是其股价连续六天上涨后的结果。 在美国东部时间 12 月 18 日周五 16 点（北京时间 12 月 19 日凌晨 5 点）美股收盘后， Anthropic 股价报收 155.07 美元 （现汇率约合 1,041 元人民币） 创新高，涨幅 12.78%。 这是该公司上市以来第二大单日涨幅，上市以来最大单日涨幅是 11 月 30 日的 15.86%。 市值达到 2.03 万亿美元 （现汇率约合 13.63 万",
+     "source": "IT之家",
+     "zh": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司"
+    },
+    {
+     "title": "新兴勒索团伙 n0n 声称窃取亚马逊超 1.02 亿条数据，要求公司一周内支付赎金",
+     "link": "https://www.ithome.com/1/044/348.htm",
+     "pubDate": "Fri, 18 Dec 2026 22:42:41 GMT",
+     "summary": "IT之家 12 月 19 日消息，据外媒 Cybernews 报道，新兴勒索软件团伙 n0n 近日将亚马逊列入其暗网数据泄露网站，声称窃取了超过 1.02 亿条与亚马逊购物、第三方卖家及音乐服务相关的数据记录。 具体来看，n0n 声称从亚马逊窃取了超过 9,600 万条 2021 年 3 月的“流媒体购物受众”记录、超过 86.8 万条 2019 至 2020 年的“第三方市场卖家受众”记录、1 条“卖家受众背景信息”记录，以及超过 520 万条 2022 年 10 月的“Amazon Music 受众”记录。上述数据合计超过 1.02 亿条。 按照 n0n 一贯的做法，该团伙并未公开披露被盗",
+     "source": "IT之家",
+     "zh": "新兴勒索团伙 n0n 声称窃取亚马逊超 1.02 亿条数据，要求公司一周内支付赎金"
     },
     {
      "title": "Gemini 又上新了，人人可用的新模型再次刷新AI 斩杀线",
@@ -1802,12 +1850,12 @@ window.INDUSTRY_DATA = {
      "zh": "Mom sues Google, says Gemini urged teen daughter to run away"
     },
     {
-     "title": "Immich v4.0 Release",
+     "title": "Immich v4.0",
      "link": "https://immich.app/blog/v4.0.0-release",
      "pubDate": "Fri, 18 Dec 2026 21:51:46 +0000",
-     "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 23 # Comments: 3",
+     "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 46 # Comments: 5",
      "source": "Hacker News",
-     "zh": "Immich v4.0 Release"
+     "zh": "Immich v4.0"
     },
     {
      "title": "Anthropic stock closes up 12.78%, lifting the company&apos;s market cap above $2T for the first time, as investors&apos; confidence in the AI trade appears to rebound (Ashley Capoot/CNBC)",
@@ -1821,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "GTA VI Now Playable at 30 FPS on Linux",
      "link": "https://portwatch-vi.xyz/",
      "pubDate": "Fri, 18 Dec 2026 21:47:17 +0000",
-     "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 34 # Comments: 14",
+     "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 52 # Comments: 22",
      "source": "Hacker News",
      "zh": "GTA VI Now Playable at 30 FPS on Linux"
     },
@@ -1845,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "Muse Glimmer 30B",
      "link": "https://dev.meta.ai/models/muse-glimmer",
      "pubDate": "Fri, 18 Dec 2026 21:24:54 +0000",
-     "summary": "Article URL: https://dev.meta.ai/models/muse-glimmer Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 110 # Comments: 29",
+     "summary": "Article URL: https://dev.meta.ai/models/muse-glimmer Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 138 # Comments: 40",
      "source": "Hacker News",
      "zh": "Muse Glimmer 30B"
     },
@@ -1853,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "Muse Glimmer 1.5",
      "link": "https://research.meta.ai/blog/muse-glimmer-1-5",
      "pubDate": "Fri, 18 Dec 2026 21:21:31 +0000",
-     "summary": "Article URL: https://research.meta.ai/blog/muse-glimmer-1-5 Comments URL: https://news.ycombinator.com/item?id=50957468 Points: 18 # Comments: 2",
+     "summary": "Article URL: https://research.meta.ai/blog/muse-glimmer-1-5 Comments URL: https://news.ycombinator.com/item?id=50957468 Points: 29 # Comments: 3",
      "source": "Hacker News",
      "zh": "Muse Glimmer 1.5"
     },
@@ -1874,18 +1922,18 @@ window.INDUSTRY_DATA = {
      "zh": "A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 \"Flawed\", and a new audit found issues in all five benchmarks it examined (Hamel&apos;s Blog)"
     },
     {
-     "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+     "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
      "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
      "pubDate": "Fri, 18 Dec 2026 20:56:56 +0000",
-     "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 98 # Comments: 21",
+     "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 104 # Comments: 25",
      "source": "Hacker News",
-     "zh": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key"
+     "zh": "Redis confirms GitHub breach: Hijacked accounts hit signing key"
     },
     {
      "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
      "link": "https://subjective.work/blog/piskuit/en.html",
      "pubDate": "Fri, 18 Dec 2026 20:51:03 +0000",
-     "summary": "Article URL: https://subjective.work/blog/piskuit/en.html Comments URL: https://news.ycombinator.com/item?id=50957129 Points: 11 # Comments: 0",
+     "summary": "Article URL: https://subjective.work/blog/piskuit/en.html Comments URL: https://news.ycombinator.com/item?id=50957129 Points: 13 # Comments: 1",
      "source": "Hacker News",
      "zh": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver"
     },
@@ -1930,14 +1978,6 @@ window.INDUSTRY_DATA = {
      "zh": "2026.51: Widgets and Workbenches"
     },
     {
-     "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-     "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-     "pubDate": "Fri, 18 Dec 2026 17:59:32 +0000",
-     "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-     "source": "Ars Technica",
-     "zh": "Drone swarm talks like dolphins to hide military comms while hunting subs"
-    },
-    {
      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
      "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
      "pubDate": "Fri, 18 Dec 2026 17:04:15 +0000",
@@ -1952,46 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。 该模型定价与上下文配置如下： 输入：每百万 Tokens 1.5 美元 （IT之家注：现汇率约合 10.1 元人民币） 输出：每百万 Tokens 7.5 美元 （现汇率约合 50.3 元人民币） Gemini Helium 拥有 100 万 Tokens 的上下文窗口。与上一代 Gemini Hydrogen 相比，Helium 性能更强、延迟更低、成本更优 ：在默认思考档位下，Helium 达到了 Hydrogen 的最高智能评分",
      "source": "IT之家",
      "zh": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍"
-    },
-    {
-     "title": "后工作时代的奇点已经到来，我们该如何穿越这最关键的十年",
-     "link": "https://www.huxiu.com/article/4914791.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 00:21:07 +0800",
-     "summary": "本文来自微信公众号： 不懂经 ，作者：不懂经也叔的Rust 周一，密歇根州伊普西兰蒂的校园休息室里，49岁的社会学教授特里西娅·麦克塔格（Tricia McTague）对着记者讲起了自己最近的打算。她在东密歇根大学度过了大半学术生涯，研究对象一直是失业的制造业工人。 2018年，她拿到终身教职，在普通人眼里，那是学术界最稳妥的铁饭碗，够养家，够体面，够干到退休。但今年秋天，学校递来一道选择题：要么拿一笔遣散费自愿离职，要么留下，以后一旦被裁，一分钱兜底补偿也没有。 她认真盘算过离开校园后能做什么，甚至想过开一家遛狗生意，或者去当工会组织者。10月截止期限前几天，她还是决定留下，因为她不敢放弃学",
-     "source": "虎嗅",
-     "zh": "后工作时代的奇点已经到来，我们该如何穿越这最关键的十年"
-    },
-    {
-     "title": "三十六载",
-     "link": "https://www.huxiu.com/article/4914790.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 00:11:53 +0800",
-     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：郑培敏 六六大顺！虽然36周年不是逢五逢十的整数年，但如此吉利的数字，依然值得好好纪念一下！ 12月19日，很多人不知道是什么特殊日子，甚至连从事金融证券工作，以及在上市公司内部负责董事会办公室、信息披露、投资者关系的专业人士，都未必知道他们今天能拥有这份岗位和职业，要得益于36年前黄浦江畔的那声铜锣！ 36年前的12月19日——1990年12月19日，不是上午9:30，而是临近中午的11:00，在上海虹口区北外滩百年建筑浦江饭店的孔雀厅里，35岁的年轻人尉文渊敲响了后来被称为“老八股”的第一声开市铜锣，中国A股资本市场就这么毫无征兆、踉踉跄跄地开始蹒",
-     "source": "虎嗅",
-     "zh": "三十六载"
-    },
-    {
-     "title": "复联5、沙丘3，正面交锋",
-     "link": "https://www.huxiu.com/article/4914788.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 00:08:34 +0800",
-     "summary": "本文来自微信公众号： 财联社 ，作者：史正丞 对于关注美股影视传媒板块的投资者而言，本周五可是一个“大日子”：迪士尼旗下漫威影业的《复仇者联盟5：毁灭之日》与华纳兄弟发行的《沙丘3》正式登陆北美院线，一场前所未有的影院消费狂欢正式开始。 综合多家当地媒体报道，在两部超级大片的共同推动下，好莱坞极有可能迎来有史以来票房收入最高的一个周末，并推动北美电影市场时隔七年重新迈过年度百亿美元大关。 据悉，当地市场也为此做出特殊的安排，部分影院将进入“24小时不间断放映”节奏，就连爆米花的备货量也达到了平时的数倍。 两部电影联手冲击5亿美元大关 根据电影行业研究机构Boxoffice Pro周三发布的最新",
-     "source": "虎嗅",
-     "zh": "复联5、沙丘3，正面交锋"
-    },
-    {
-     "title": "Epic 喜加一：《速速上菜！》游戏免费领取",
-     "link": "https://www.ithome.com/1/044/344.htm",
-     "pubDate": "Fri, 18 Dec 2026 16:05:11 GMT",
-     "summary": "IT之家 12 月 19 日消息，Epic 今日送出的游戏是《速速上菜！》，限免截至 12 月 20 日 0:00。 领取链接： 《速速上菜！》 IT之家附《速速上菜！》游戏简介： 快拉上你的“最佳损友”来《速速上菜》开餐厅啦！ 速速上菜！将混乱厨房和餐厅管理的元素与战略规划和发展相结合，使玩家得以烹饪出一道独一无二又有趣的 Roguelite 菜肴。最多可供四名玩家白手起家打造并经营餐厅，体验包括选择餐盘、购买并放置电器等设备 —— 其中的一些还可被连接起来，帮助您打造超棒的自动化厨房 —— 让它能更好地为客人们服务。玩家还可随意设计他们的餐厅，并能在各个班次间为餐厅拓展和开发 —— 在此过",
-     "source": "IT之家",
-     "zh": "Epic 喜加一：《速速上菜！》游戏免费领取"
-    },
-    {
-     "title": "华为鸿蒙 HarmonyOS 7.0.0（API 26.0.0/1）设备量占比突破 90%",
-     "link": "https://www.ithome.com/1/044/343.htm",
-     "pubDate": "Fri, 18 Dec 2026 16:01:03 GMT",
-     "summary": "IT之家 12 月 19 日消息，华为开发者官网昨日更新了存量设备 API 版本使用数量参考（数据约 15 天进行一次更新，开发者可根据占比来为应用合理定义需要兼容的 API 版本）。 截至 2026 年 12 月 16 日，HarmonyOS 设备各 API 版本使用量占比如下： HarmonyOS 版本 API 版本 设备量占比 7.0.0 包含 26.0.0 及 26.0.1 90.19% 6.1.0 6.1.1(24) 5.61% 6.1.0 6.1.0(23) 2.88% 6.0.0 6.0.2(22) 0.90% 6.0.0 6.0.1(21) 0.24% 6.0.0 6.0.0(",
-     "source": "IT之家",
-     "zh": "华为鸿蒙 HarmonyOS 7.0.0（API 26.0.0/1）设备量占比突破 90%"
     }
    ]
   },
@@ -2001,6 +2001,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "iPhone Air 2, 18 and 18e dummy units detail their design changes",
+     "link": "https://www.gsmarena.com/iphone_air_2_18_and_18e_dummy_units_detail_their_design_changes-news-75984.php",
+     "pubDate": "Fri, 18 Dec 2026 23:51:02 +0100",
+     "summary": "Apple is expected to kick off 2027 with three new iPhone models. We’re expecting the iPhone Air 2 alongside the iPhone 18 and 18e. And while we already have a pretty good stack of rumors, YouTuber Max Tech (Vadim Yuryev) shared a series of dummy units for all three devices, giving us an up-close loo",
+     "source": "GSMArena",
+     "zh": "iPhone Air 2, 18 and 18e dummy units detail their design changes"
+    },
+    {
+     "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
+     "link": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
+     "pubDate": "Fri, 18 Dec 2026 22:49:55 +0000",
+     "summary": "There's no evidence any shopping assistant was fooled by the instructions, which told agents to avoid buying from dealer or marketplace listings.",
+     "source": "Engadget",
+     "zh": "Fender changes its online store's instructions for AI agents after accusations of prompt injection"
+    },
     {
      "title": "Apple News+ puzzles are now available in more countries",
      "link": "https://9to5mac.com/2026/12/18/apple-news-puzzles-are-now-available-in-more-countries/",
@@ -2202,14 +2218,6 @@ window.INDUSTRY_DATA = {
      "zh": "iQOO is joining the wide screen craze, new rumor claims"
     },
     {
-     "title": "There's a Nintendo Direct about the Zelda movie scheduled for December 22",
-     "link": "https://www.engadget.com/2350738/theres-a-nintendo-direct-about-the-zelda-movie-scheduled-for-december-22-at-9am-et/",
-     "pubDate": "Fri, 18 Dec 2026 18:14:42 +0000",
-     "summary": "Are we finally getting a trailer?",
-     "source": "Engadget",
-     "zh": "There's a Nintendo Direct about the Zelda movie scheduled for December 22"
-    },
-    {
      "title": "The Sideload 054: The open-source future of reading",
      "link": "https://9to5google.com/2026/12/18/the-sideload-054-the-open-source-future-of-reading/",
      "pubDate": "Fri, 18 Dec 2026 17:32:32 +0000",
@@ -2232,14 +2240,6 @@ window.INDUSTRY_DATA = {
      "summary": "Google scrapped plans to release a Pixel Tablet 2, but it’s abundantly clear that at least its keyboard and stylus accessories were nearly ready for release based on new software elements obtained by 9to5Google . more…",
      "source": "9to5Google",
      "zh": "Google Pixel Tablet 2’s stylus and keyboard were clearly almost finished when they were killed [Gallery]"
-    },
-    {
-     "title": "Saint Laurent and Polaroid quietly released a $1000 Polaroid SX-70",
-     "link": "https://www.dpreview.com/news/saint-laurent-wraps-a-polaroid-sx-70-in-suede-for-a-luxury-collaboration/",
-     "pubDate": "Fri, 18 Dec 2026 16:03:54 +0000",
-     "summary": "The French fashion house has released two suede versions of the iconic folding instant camera, in beige and khaki.",
-     "source": "DPReview",
-     "zh": "Saint Laurent and Polaroid quietly released a $1000 Polaroid SX-70"
     }
    ]
   },
@@ -2249,6 +2249,70 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
+     "link": "https://wallstreetcn.com/articles/3788471",
+     "pubDate": "Sat, 19 Dec 2026 07:03:06 +0800",
+     "summary": "AI投资热潮支撑美国经济增长，挥之不去的通胀压力则意味着，美联储的紧缩周期可能远未结束。 美东时间12月18日周五，美国国会预算办公室（CBO）发布最新经济预测，全面上调未来几年的经济增长、通胀及利率预期，同时下调失业率预期。按第四季度同比口径计算，CBO预计2026年美国实际GDP增长2.6%，高于今年2月预测的2.2%。 CBO预计，美联储将继续加息，有效联邦基金利率将从今年四季度的3.9%升至明年二季度的4.5%，较此前对2027年的预测高出约1个百分点。即便到2029年底，利率仍将维持在4.1%。 与此同时，美联储最青睐的通胀指标—— 个人消费支出（PCE）价格指数今年四季度同比涨幅预",
+     "source": "华尔街见闻",
+     "zh": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%"
+    },
+    {
+     "title": "7.6万亿美元期权到期，标普强势突破7300点！高盛警告：下周一才是真正的考验",
+     "link": "https://wallstreetcn.com/articles/3788476",
+     "pubDate": "Sat, 19 Dec 2026 07:03:01 +0800",
+     "summary": "美股年末逼空行情愈演愈烈，但随着创纪录规模的期权集中到期，支撑这轮反弹的技术性买盘正逐渐减弱。 美东时间12月18日周五，标普500指数开盘仅约一小时便突破7250点这一关键期权行权价，最终收涨1.46%突破7300点。与此同时，美光重挫6%，英伟达涨势放缓。 据高盛衍生品专家Brian Garrett的最新报告， 周五约有7.6万亿美元名义价值的期权到期，规模可能创历史纪录。做市商负Gamma敞口、波动率下降以及下行保护性期权到期，共同形成了一个规模惊人的正反馈循环，推动美股上演暴力反弹。 然而，随着期权到期，部分技术性支撑即将消退，而另一大潜在买家——美国养老金的月末股票买入需求，短短几天",
+     "source": "华尔街见闻",
+     "zh": "7.6万亿美元期权到期，标普强势突破7300点！高盛警告：下周一才是真正的考验"
+    },
+    {
+     "title": "以色列新总理埃森科特计划1个月内开始敦促哈马斯解除武装，4个月内解除哈马斯全部武装，否则以军将发起大规模军事行动，可能重新占领加沙",
+     "link": "https://finance.eastmoney.com/news/11798,202612193959511952.html",
+     "pubDate": "Sat, 19 Dec 2026 07:00:18 +0800",
+     "summary": "以色列第12频道电视台18日报道，以总理埃森科特当天表示，以方计划给巴勒斯坦伊斯兰抵抗运动（哈马斯）四个月的时间解除武装，否则，以色列国防军将发起一场大规模军事行动，其中可能包括重新占领加沙城。 该媒体当天披露了一段据信是埃森科特与以地方政府官员谈话的录音，埃森科特在录音中说，以军拥有针对任何安全威胁采取行动的自由，“定点清除”和空袭将会继续。埃森科特还表示，他计划在一个月内开始敦促哈马斯解除武装，如果哈马斯不愿交出武器，以军将“强行收缴”，他将很快审查以军针对此类行动的计划。 据以总理办公室18日公布的讲话记录，埃森科特当天在会见以南部地方政府官员时表示，以国防军将在“可预见的未来”继续在加",
+     "source": "东方财富股票",
+     "zh": "以色列新总理埃森科特计划1个月内开始敦促哈马斯解除武装，4个月内解除哈马斯全部武装，否则以军将发起大规模军事行动，可能重新占领加沙"
+    },
+    {
+     "title": "以方消息称埃森科特将给哈马斯四个月时间解除武装",
+     "link": "https://finance.eastmoney.com/news/1356,202612193959512547.html",
+     "pubDate": "Sat, 19 Dec 2026 06:57:33 +0800",
+     "summary": "据以色列方面12月18日消息，以总理埃森科特当天表示，以方计划给巴勒斯坦伊斯兰抵抗运动（哈马斯）四个月的时间解除武装，否则，以色列国防军将发起一场大规模军事行动，其中可能包括重新占领加沙城。 消息披露了一段据信是埃森科特与以地方政府官员谈话的录音，埃森科特在录音中说，以军拥有针对任何安全威胁采取行动的自由，“定点清除”和空袭将会继续。埃森科特还表示，他计划在一个月内开始敦促哈马斯解除武装，如果哈马斯不愿交出武器，以军将“强行收缴”，他将很快审查以军针对此类行动的计划。 据以总理办公室18日公布的讲话记录，埃森科特当天在会见以南部地方政府官员时表示，以国防军将在“可预见的未来”继续在加沙地带保持",
+     "source": "东方财富股票",
+     "zh": "以方消息称埃森科特将给哈马斯四个月时间解除武装"
+    },
+    {
+     "title": "美国士兵押注马杜罗被捕获利40万美元 被裁定犯电信欺诈罪",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959512419.html",
+     "pubDate": "Sat, 19 Dec 2026 06:54:54 +0800",
+     "summary": "美国特种部队士兵Gannon Van Dyke因被控利用有关抓捕尼古拉斯·马杜罗行动的情报在Polymarket赢得40万美元，于周五被裁定犯有电信欺诈罪，陪审团作出部分有罪、部分无罪的裁决。不过，陪审团裁定Van Dyke利用机密信息谋取私利以及另外三项指控不成立。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国士兵押注马杜罗被捕获利40万美元 被裁定犯电信欺诈罪"
+    },
+    {
+     "title": "哔哩哔哩：董事长兼首席执行官陈睿减持250万股，套现约3095.00万美元",
+     "link": "https://finance.eastmoney.com/news/11228,202612193959512231.html",
+     "pubDate": "Sat, 19 Dec 2026 06:54:32 +0800",
+     "summary": "哔哩哔哩 （BilibiliInc.， 纳斯达克 ：BILI）董事长兼首席执行官、持股10%以上股东陈睿提交Form4持股变动声明。12月17日，陈睿通过1笔交易合计减持250万股Z类普通股，以美国存托股份ADS形式出售，每份ADS代表1股Z类普通股，成交价格12.38美元，套现约3095.00万美元。减持后，陈睿通过VanshipLimited间接持有公司普通股62193股。 （文章来源：南方财经网）",
+     "source": "东方财富股票",
+     "zh": "哔哩哔哩：董事长兼首席执行官陈睿减持250万股，套现约3095.00万美元"
+    },
+    {
+     "title": "美国地质调查局：阿根廷埃尔阿吉拉尔以西100公里处发生5.1级地震",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959512133.html",
+     "pubDate": "Sat, 19 Dec 2026 06:52:54 +0800",
+     "summary": "美国地质调查局：阿根廷埃尔阿吉拉尔以西100公里处发生5.1级地震。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国地质调查局：阿根廷埃尔阿吉拉尔以西100公里处发生5.1级地震"
+    },
+    {
+     "title": "秘鲁Poderosa矿报告十天内遭遇第二次袭击",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959512351.html",
+     "pubDate": "Sat, 19 Dec 2026 06:51:11 +0800",
+     "summary": "秘鲁Poderosa矿报告十天内遭遇第二次袭击。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "秘鲁Poderosa矿报告十天内遭遇第二次袭击"
+    },
     {
      "title": "Quest Diagnostics data breach impacts 2.45M customers",
      "link": "https://seekingalpha.com/news/4684803-quest-diagnostics-data-breach-impacts-2_45m-customers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -2288,54 +2352,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Gold resumes sharp slide on Fed rate-hike outlook"
-    },
-    {
-     "title": "Waymo游说纽约重启自动驾驶出租车落地计划",
-     "link": "https://stock.eastmoney.com/news/1611,202612193959509777.html",
-     "pubDate": "Sat, 19 Dec 2026 06:36:47 +0800",
-     "summary": "据两名知情人士透露，在纽约州州长凯西·霍楚尔撤回允许自动驾驶出租车上路运营的提案近一年后，Waymo一直在与州长办公室及州议员会面，敦促他们重启该计划。Waymo是谷歌母公司Alphabet的子公司，已在洛杉矶、凤凰城、旧金山和迈阿密等15个城市运营所谓的自动驾驶出租车，并迫切希望将其引入纽约。霍楚尔最初的提案遭到代表出租车和 网约车 司机的团体的强烈反对。州长发言人肖恩·巴特勒并未否认相关讨论正在进行，但表示尚未达成协议。他在一份声明中表示，霍楚尔州长将于1月公布让纽约更经济实惠、更安全的计划，任何暗示她已承诺某些政策的说法都是不正确的。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "Waymo游说纽约重启自动驾驶出租车落地计划"
-    },
-    {
-     "title": "马斯克：配备内置电池的Starlink Mini V2非常适合在世界各地旅行或徒步时使用",
-     "link": "https://stock.eastmoney.com/news/1611,202612193959509682.html",
-     "pubDate": "Sat, 19 Dec 2026 06:36:36 +0800",
-     "summary": "马斯克：配备内置 电池 的Starlink Mini V2非常适合在世界各地旅行或徒步时使用。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "马斯克：配备内置电池的Starlink Mini V2非常适合在世界各地旅行或徒步时使用"
-    },
-    {
-     "title": "波音公司获得2.55亿美元合同修订，用于再制造阿帕奇攻击直升机",
-     "link": "https://stock.eastmoney.com/news/1611,202612193959509344.html",
-     "pubDate": "Sat, 19 Dec 2026 06:34:56 +0800",
-     "summary": "波音 公司获得2.55亿美元合同修订，用于再制造阿帕奇攻击直升机。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "波音公司获得2.55亿美元合同修订，用于再制造阿帕奇攻击直升机"
-    },
-    {
-     "title": "Luigi Mangione枪杀联合健康保险CEO获刑35年",
-     "link": "https://stock.eastmoney.com/news/1611,202612193959509538.html",
-     "pubDate": "Sat, 19 Dec 2026 06:34:41 +0800",
-     "summary": "Luigi Mangione因枪杀 联合健康 保险首席执行官Brian Thompson被判处35年监禁。 Mangione承认自己在2024年跟踪并杀害了Thompson。 周五，联邦法庭对Mangione宣判。两年前，他在曼哈顿中城的街道上枪击杀害了 联合健康 集团首席执行官Brian Thompson。 这场宣判是Mangione团队两年法律博弈的结果，他同时面临联邦与纽约州两级起诉。 Mangione的律师曾试图依靠认罪，促使州检方撤销指控，但纽约法官上周驳回了其一罪不二审的主张。 Mangione定于明年2月9日接受州级谋杀庭审。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "Luigi Mangione枪杀联合健康保险CEO获刑35年"
-    },
-    {
-     "title": "谷歌获得3.959亿美元合同修订，为美国陆军提供云计算服务",
-     "link": "https://stock.eastmoney.com/news/1611,202612193959509419.html",
-     "pubDate": "Sat, 19 Dec 2026 06:33:20 +0800",
-     "summary": "谷歌获得3.959亿美元合同修订，为美国陆军提供 云计算 服务。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "谷歌获得3.959亿美元合同修订，为美国陆军提供云计算服务"
-    },
-    {
-     "title": "美国众议院民主党领袖公布新一届国会开始运作后首个100小时的议程：包括结束对伊朗战事以及废除美政府实施的关税措施等",
-     "link": "https://finance.eastmoney.com/news/1351,202612193959508540.html",
-     "pubDate": "Sat, 19 Dec 2026 06:33:00 +0800",
-     "summary": "央视记者当地时间12月18日获悉，美国国会众议院民主党领袖杰弗里斯公布了新一届国会开始运作后首个100小时的议程，包括撤销共和党对医疗补助计划的削减措施、结束对伊朗战事以及废除美政府实施的关税措施等。 杰弗里斯预计将于2027年1月3日新一届国会开启后出任众议院议长。他表示，民主党掌控众议院后首月的工作重点还包括恢复《平价医疗法案》下的医保税收抵免、推进 人工智能 “权利法案”等。 此外，民主党计划在新一届国会首个100天内推动提高联邦最低工资、扩大儿童税收抵免，以及撤销共和党对食品援助项目的削减措施。 来源：央视新闻 （文章来源：东西问）",
-     "source": "东方财富股票",
-     "zh": "美国众议院民主党领袖公布新一届国会开始运作后首个100小时的议程：包括结束对伊朗战事以及废除美政府实施的关税措施等"
     },
     {
      "title": "Carnival forecasts 2027 net income of $3.4B on 3.2% normalized yield growth and 1.8% unit cost growth",
@@ -2434,6 +2450,14 @@ window.INDUSTRY_DATA = {
      "zh": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief"
     },
     {
+     "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+     "link": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+     "pubDate": "Fri, 18 Dec 2026 16:12:39 -0500",
+     "summary": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
+     "source": "SEC",
+     "zh": "SEC Rescinds Regulation NMS Rules 611 and 610(e)"
+    },
+    {
      "title": "美国众议院民主党领袖公布新一届国会议程",
      "link": "https://finance.eastmoney.com/news/1351,202612193959485287.html",
      "pubDate": "Sat, 19 Dec 2026 05:06:24 +0800",
@@ -2464,30 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
      "source": "MarketWatch",
      "zh": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk"
-    },
-    {
-     "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
-     "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
-     "pubDate": "Fri, 18 Dec 2026 20:44:52 GMT",
-     "summary": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
-     "source": "Financial Times",
-     "zh": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street"
-    },
-    {
-     "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-     "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-     "pubDate": "Fri, 18 Dec 2026 19:58:58 GMT",
-     "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-     "source": "CNBC",
-     "zh": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning"
-    },
-    {
-     "title": "AI威胁传统加密体系，微软高管称“关乎存亡”！年内两度提前“后量子加密”部署",
-     "link": "https://wallstreetcn.com/articles/3788468",
-     "pubDate": "Sat, 19 Dec 2026 03:23:33 +0800",
-     "summary": "AI在数学推理领域的快速突破，正迫使科技巨头重新评估传统加密技术的安全期限，原本为量子计算时代准备的防御措施被大幅提前。 当地时间12月18日周五， 微软宣布，计划到2027年底前为旗下关键产品和服务部署后量子密码技术（PQC），较此前设定的2029年目标提前两年。这已是微软今年第二次提前部署时间表，其最初的目标是2033年。 微软Azure云业务首席技术官兼副首席信息安全官Mark Russinovich表示： 我们掌握着大量敏感数据，这正是我们如此严肃对待此事，并尽可能抢先布局的原因。 我们认为，这是不得不做的、关乎存亡的事情。 亚马逊也在加紧行动。本周早些时候，亚马逊云计算部门AWS表示",
-     "source": "华尔街见闻",
-     "zh": "AI威胁传统加密体系，微软高管称“关乎存亡”！年内两度提前“后量子加密”部署"
     }
    ]
   },

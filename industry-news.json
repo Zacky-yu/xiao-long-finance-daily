@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/19 04:12:25",
+ "generated_at": "2026/12/19 04:32:29",
  "recent_days": 7,
  "industries": [
   {
@@ -473,14 +473,6 @@
      "zh": "Nordic Plugs Into Edge AI’s Silent Revolution"
     },
     {
-     "title": "Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy",
-     "link": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
-     "pubDate": "Thu, 17 Dec 2026 15:05:16 GMT",
-     "summary": "How ChipBook data led us to Tesla's Fort Bend and SpaceX's Bastrop solar fabs, why the tools arrived years early, the HJT and TOPCon split, and what 2,102 crystal pullers mean in gigawatts and land",
-     "source": "SemiAnalysis",
-     "zh": "Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy"
-    },
-    {
      "title": "De-Risk Electronics Design with Material Characterization",
      "link": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
      "pubDate": "Thu, 17 Dec 2026 15:00:00 +0000",
@@ -495,6 +487,14 @@
      "summary": "Read how Calibre uses AI to accelerate semiconductor verification and manufacturing while maintaining the accuracy and reliability engineers trust. The post Trust Makes AI Acceleration Possible in Semiconductor Engineering appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Trust Makes AI Acceleration Possible in Semiconductor Engineering"
+    },
+    {
+     "title": "Could Hardwired Hardware Pause Frontier AI Development?",
+     "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+     "pubDate": "Thu, 17 Dec 2026 14:00:01 +0000",
+     "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry lead",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "Could Hardwired Hardware Pause Frontier AI Development?"
     }
    ]
   },
@@ -504,6 +504,14 @@
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "The Paycheck Math Behind Texas Affordability: A Factory-Shift Guide to Low-Cost Cities",
+     "link": "https://roboticsandautomationnews.com/2026/12/18/the-paycheck-math-behind-texas-affordability-a-factory-shift-guide-to-low-cost-cities/108947/",
+     "pubDate": "Fri, 18 Dec 2026 20:11:38 +0000",
+     "summary": "Most people hunting for a cheap place to live in Texas make the same mistake: they compare rent prices like they’re comparing gas stations. Cheap is cheap, right? Wrong. A $900 rent in one town can cost you more every month than a $1,150 rent two hours away, once utilities, drive time, and the jobs ",
+     "source": "Robotics & Automation",
+     "zh": "The Paycheck Math Behind Texas Affordability: A Factory-Shift Guide to Low-Cost Cities"
+    },
     {
      "title": "Why Rapid Product Testing Matters in Competitive Manufacturing Industries",
      "link": "https://roboticsandautomationnews.com/2026/12/18/why-rapid-product-testing-matters-in-competitive-manufacturing-industries/108944/",
@@ -543,14 +551,6 @@
      "summary": "SS Innovations has announced plans to invest approximately $108 million over five years in a surgical robotics manufacturing and research facility in Uttar Pradesh, India, with the aim of substantially expanding its production capacity. The Nasdaq-listed company has entered into a memorandum of unde",
      "source": "Robotics & Automation",
      "zh": "SS Innovations plans $108 million surgical robotics manufacturing facility in India"
-    },
-    {
-     "title": "NūMove automates storage and palletizing for beverage distributor shipping 375,000 cases a week",
-     "link": "https://roboticsandautomationnews.com/2026/12/18/numove-automates-storage-and-palletizing-for-beverage-distributor-shipping-375000-cases-a-week/108908/",
-     "pubDate": "Fri, 18 Dec 2026 17:52:30 +0000",
-     "summary": "NūMove Robotics & Vision has detailed a warehouse automation project that uses an automated case storage system and three mixed-case palletizing cells to support a beverage distributor shipping more than 375,000 cases a week. The customer, an unnamed regional bottler and distributor with multiple fa",
-     "source": "Robotics & Automation",
-     "zh": "NūMove automates storage and palletizing for beverage distributor shipping 375,000 cases a week"
     },
     {
      "title": "Congratulations to the IEEE RAS Humanoids 2026 award winners",
@@ -801,6 +801,14 @@
    "total": 9,
    "items": [
     {
+     "title": "The Question Man’s Uncomfortable Truths About the Future of Energy",
+     "link": "https://oilprice.com/Energy/Energy-General/The-Question-Mans-Uncomfortable-Truths-About-the-Future-of-Energy.html",
+     "pubDate": "Fri, 18 Dec 2026 14:00:00 -0600",
+     "summary": "Not long ago, a financial prognosticator admitted that, statistically speaking, annual forecasts made by overpaid Wall Streeters were consistently way off the mark. So why do they do it? Because all their competitors do it? Well, despite that intro, it is year-end, and our in-house pundit. The Quest",
+     "source": "OilPrice",
+     "zh": "The Question Man’s Uncomfortable Truths About the Future of Energy"
+    },
+    {
      "title": "U.S. Oil Drilling Continues to Increase",
      "link": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Drilling-Continues-to-Increase.html",
      "pubDate": "Fri, 18 Dec 2026 13:00:00 -0600",
@@ -871,14 +879,6 @@
      "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
      "source": "Utility Dive",
      "zh": "New York, other states sue Trump administration over $1.22B offshore wind buyback"
-    },
-    {
-     "title": "Iran’s Escalation Threatens to Send Oil Prices Even Higher",
-     "link": "https://oilprice.com/Energy/Crude-Oil/Irans-Escalation-Threatens-to-Send-Oil-Prices-Even-Higher.html",
-     "pubDate": "Fri, 18 Dec 2026 10:00:00 -0600",
-     "summary": "Brent rebounds to $90 as escalating Middle East supply risks threaten to outweigh weak Asian oil demand. ICE Brent is back at $90 per barrel, same level as it was last week, however recouping a $7-per-barrel mid-week drop. Iranian attacks on navigation in the Hormuz Strait have been relentless; howe",
-     "source": "OilPrice",
-     "zh": "Iran’s Escalation Threatens to Send Oil Prices Even Higher"
     },
     {
      "title": "Google’s Data Centres Have 1 GW of Demand Response Deals. The Computing Still Comes First.",
@@ -1393,6 +1393,22 @@
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     },
     {
+     "title": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite",
+     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
+     "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch… The post Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite"
+    },
+    {
+     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
+     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
+    },
+    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1433,6 +1449,14 @@
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
     },
     {
+     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
+     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
+    },
+    {
      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
      "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
@@ -1463,30 +1487,6 @@
      "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
-    },
-    {
-     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
-     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
-    },
-    {
-     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
-     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
-     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
-    },
-    {
-     "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
-     "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
-     "pubDate": "Sun, 13 Dec 2026 12:59:40 +0000",
-     "summary": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
-     "source": "Spaceflight Now",
-     "zh": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy"
     }
    ]
   },
@@ -1496,6 +1496,14 @@
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+     "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+     "pubDate": "Fri, 18 Dec 2026 15:12:09 -0500",
+     "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+     "source": "BleepingComputer",
+     "zh": "Polish energy giants hit by cyberattacks disrupting gas station sales"
+    },
     {
      "title": "Side-channel attack could leak 1Password vault data to any site",
      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
@@ -1657,14 +1665,6 @@
      "zh": "SonicWall warns of critical SMA1000 flaw targeted in attacks"
     },
     {
-     "title": "1Password links November security breach to fake job interview",
-     "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-     "pubDate": "Fri, 18 Dec 2026 03:13:51 -0500",
-     "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-     "source": "BleepingComputer",
-     "zh": "1Password links November security breach to fake job interview"
-    },
-    {
      "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
      "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
      "pubDate": "Thu, 17 Dec 2026 22:55:02 GMT",
@@ -1704,6 +1704,14 @@
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "Amazon signs a deal with Zipline for some drone deliveries beginning next year, after previously relying solely on its own Prime Air program (Annie Palmer/CNBC)",
+     "link": "https://www.techmeme.com/261218/p32#a261218p32",
+     "pubDate": "Fri, 18 Dec 2026 15:15:02 -0500",
+     "summary": "Annie Palmer / CNBC : Amazon signs a deal with Zipline for some drone deliveries beginning next year, after previously relying solely on its own Prime Air program &nbsp; &mdash;&nbsp; Amazon is enlisting Zipline to handle some of its drone deliveries, an unlikely pairing between two rivals, as the e",
+     "source": "Techmeme",
+     "zh": "Amazon signs a deal with Zipline for some drone deliveries beginning next year, after previously relying solely on its own Prime Air program (Annie Palmer/CNBC)"
+    },
     {
      "title": "An air traffic controller turned whistleblower tells Congress that the FAA&apos;s rollout of an AI tool is confusing controllers and putting flight safety at risk (Allyson Versprille/Bloomberg)",
      "link": "https://www.techmeme.com/261218/p31#a261218p31",
@@ -1753,14 +1761,6 @@
      "zh": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt"
     },
     {
-     "title": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
-     "link": "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/",
-     "pubDate": "Fri, 18 Dec 2026 19:22:34 +0000",
-     "summary": "Article URL: https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/ Comments URL: https://news.ycombinator.com/item?id=50956133 Points: 34 # Comments: 5",
-     "source": "Hacker News",
-     "zh": "Personal data of 600k Belgians stolen in cyberattack on tax authority"
-    },
-    {
      "title": "Robinhood now lets its ~30M US customers trade stocks and more via ChatGPT, Muse, and Grok Bot plugins; Grok Bot users can opt out of human approval of trades (Financial Times)",
      "link": "https://www.techmeme.com/261218/p27#a261218p27",
      "pubDate": "Fri, 18 Dec 2026 14:15:00 -0500",
@@ -1769,18 +1769,10 @@
      "zh": "Robinhood now lets its ~30M US customers trade stocks and more via ChatGPT, Muse, and Grok Bot plugins; Grok Bot users can opt out of human approval of trades (Financial Times)"
     },
     {
-     "title": "OpenAI details its Intelligent UI, which combines Markdown, JSX, and JavaScript with a server-side compiler and has served all ChatGPT responses since October (Paul Sawers/The New Stack)",
-     "link": "https://www.techmeme.com/261218/p26#a261218p26",
-     "pubDate": "Fri, 18 Dec 2026 13:51:15 -0500",
-     "summary": "Paul Sawers / The New Stack : OpenAI details its Intelligent UI, which combines Markdown, JSX, and JavaScript with a server-side compiler and has served all ChatGPT responses since October &nbsp; &mdash;&nbsp; &ldquo;Seeing is believing,&rdquo; &ldquo;a picture is worth a thousand words,&rdquo; &ldq",
-     "source": "Techmeme",
-     "zh": "OpenAI details its Intelligent UI, which combines Markdown, JSX, and JavaScript with a server-side compiler and has served all ChatGPT responses since October (Paul Sawers/The New Stack)"
-    },
-    {
      "title": "M 7.1 – East of Hokkaido, Japan",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
      "pubDate": "Fri, 18 Dec 2026 18:48:12 +0000",
-     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 76 # Comments: 16",
+     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 102 # Comments: 20",
      "source": "Hacker News",
      "zh": "M 7.1 – East of Hokkaido, Japan"
     },
@@ -1793,18 +1785,10 @@
      "zh": "Dozens of ICE critics may be unmasked as judge declines to block data demands"
     },
     {
-     "title": "DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate",
-     "link": "https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/",
-     "pubDate": "Fri, 18 Dec 2026 18:23:29 +0000",
-     "summary": "Article URL: https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/ Comments URL: https://news.ycombinator.com/item?id=50955266 Points: 31 # Comments: 8",
-     "source": "Hacker News",
-     "zh": "DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate"
-    },
-    {
      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
      "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
      "pubDate": "Fri, 18 Dec 2026 18:20:59 +0000",
-     "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 97 # Comments: 14",
+     "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 143 # Comments: 29",
      "source": "Hacker News",
      "zh": "British tax agency was hacked and never told 8.5M people their data was stolen"
     },
@@ -1812,7 +1796,7 @@
      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
      "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
      "pubDate": "Fri, 18 Dec 2026 18:16:57 +0000",
-     "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 45 # Comments: 13",
+     "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 59 # Comments: 28",
      "source": "Hacker News",
      "zh": "Major US retailers pull AI chatbot toys after troubling consumer tests"
     },
@@ -1820,9 +1804,17 @@
      "title": "Anna's Archive Torrent Swarm Triage",
      "link": "https://project-elyx.github.io/ATor/",
      "pubDate": "Fri, 18 Dec 2026 18:06:01 +0000",
-     "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 378 # Comments: 139",
+     "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 468 # Comments: 166",
      "source": "Hacker News",
      "zh": "Anna's Archive Torrent Swarm Triage"
+    },
+    {
+     "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+     "link": "https://github.com/emberian/swarmholler",
+     "pubDate": "Fri, 18 Dec 2026 18:04:36 +0000",
+     "summary": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and ",
+     "source": "Hacker News",
+     "zh": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline"
     },
     {
      "title": "2026.51: Widgets and Workbenches",
@@ -1871,6 +1863,14 @@
      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
      "source": "Ars Technica",
      "zh": "Anthropic wants to solve biology. It needs scientists’ help."
+    },
+    {
+     "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+     "link": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+     "pubDate": "Fri, 18 Dec 2026 16:48:29 +0000",
+     "summary": "Article URL: https://rohan.padhye.org/posts/peer-review-is-broken.html Comments URL: https://news.ycombinator.com/item?id=50953837 Points: 25 # Comments: 19",
+     "source": "Hacker News",
+     "zh": "Academic Conferences Are Overloaded. Peer Review Is Broken"
     },
     {
      "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
@@ -1952,6 +1952,30 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "SpaceX will attempt a Starship double catch again this weekend",
+     "link": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/",
+     "pubDate": "Fri, 18 Dec 2026 20:16:46 +0000",
+     "summary": "The company is hoping to finally snag Starship and its Super Heavy booster in one go.",
+     "source": "Engadget",
+     "zh": "SpaceX will attempt a Starship double catch again this weekend"
+    },
+    {
+     "title": "ChatGPT’s new voice model can see, listen, and talk to you at the same time",
+     "link": "https://www.androidauthority.com/chatgpt-gpt-live-1-2-full-duplex-video-3748446/",
+     "pubDate": "Fri, 18 Dec 2026 20:16:35 +0000",
+     "summary": "ChatGPT is also getting 15 new voices across several languages.",
+     "source": "Android Authority",
+     "zh": "ChatGPT’s new voice model can see, listen, and talk to you at the same time"
+    },
+    {
+     "title": "Nomad is back on Android, and its Galaxy S26 Ultra leather cases were worth the wait",
+     "link": "https://9to5google.com/2026/12/18/nomad-is-back-on-android-and-its-galaxy-s26-ultra-leather-cases-were-worth-the-wait/",
+     "pubDate": "Fri, 18 Dec 2026 20:12:40 +0000",
+     "summary": "If you’ve spent any time around iPhone accessories, you know Nomad. It has made some of the best leather cases around for years, but Android owners mostly had to admire them from a distance. The last Nomad cases for an Android phone were for the Pixel 4 in 2019. That changes with the Galaxy S26 Ultr",
+     "source": "9to5Google",
+     "zh": "Nomad is back on Android, and its Galaxy S26 Ultra leather cases were worth the wait"
+    },
     {
      "title": "These last-minute Galaxy Watch deals are up to 42% off",
      "link": "https://9to5google.com/2026/12/18/these-last-minute-galaxy-watch-deals-are-up-to-42-off/",
@@ -2145,22 +2169,6 @@
      "zh": "Android 18 could give gamers control over thumbstick sensitivity and deadzones"
     },
     {
-     "title": "Deals: Pixel Watch 5 up to $200 off, Android tabs from $130, Best Buy Last-Minute Doorbuster sale, more",
-     "link": "https://9to5google.com/2026/12/18/deals-pixel-watch-5-best-buy-last-minute-doorbuster-sale/",
-     "pubDate": "Fri, 18 Dec 2026 16:52:35 +0000",
-     "summary": "Joining the ongoing all-time lows and super rare price drops on Fitbit Air and Fitbit Edge , as well as up to $450 price drops on Google Pixel 11 Pro XL , we spotted a chance to land this 41mm Pixel Watch 5 LTE with the Polished Silver Case at $200 off the list price (new condition models are still ",
-     "source": "9to5Google",
-     "zh": "Deals: Pixel Watch 5 up to $200 off, Android tabs from $130, Best Buy Last-Minute Doorbuster sale, more"
-    },
-    {
-     "title": "Tribit StormBox Micro 3 drops under $50, matching its lowest price",
-     "link": "https://www.androidauthority.com/deal-tribit-stormbox-micro-3-3748400/",
-     "pubDate": "Fri, 18 Dec 2026 16:37:29 +0000",
-     "summary": "Save $15 on the Tribit StormBox Micro 3 on Amazon, a rugged IP68 speaker with 24-hour battery life.",
-     "source": "Android Authority",
-     "zh": "Tribit StormBox Micro 3 drops under $50, matching its lowest price"
-    },
-    {
      "title": "Saint Laurent and Polaroid quietly released a $1000 Polaroid SX-70",
      "link": "https://www.dpreview.com/news/saint-laurent-wraps-a-polaroid-sx-70-in-suede-for-a-luxury-collaboration/",
      "pubDate": "Fri, 18 Dec 2026 16:03:54 +0000",
@@ -2183,14 +2191,6 @@
      "summary": "A lot of protective phone cases come with air cushion corners that absorb the impact when you drop your phone. Now, itel is bringing that concept to the phone itself with its upcoming Atom series, which is currently listed as coming soon on the company's Indian website. The first model teased is the",
      "source": "GSMArena",
      "zh": "itel is bringing a familiar phone case feature to its upcoming Atom series"
-    },
-    {
-     "title": "When is having two built-in drives better than one for your PC?",
-     "link": "https://www.engadget.com/2344699/when-two-drives-better-than-one-pc/",
-     "pubDate": "Fri, 18 Dec 2026 15:45:00 +0000",
-     "summary": "You don't always need multiple drives in a PC, but there are situations where having more drives is more beneficial than a single large hard drive.",
-     "source": "Engadget",
-     "zh": "When is having two built-in drives better than one for your PC?"
     }
    ]
   },
@@ -2201,52 +2201,52 @@
    "total": 13,
    "items": [
     {
-     "title": "iShares iBonds 2032 Term High Yield and Income ETF declares $0.1387 dividend",
-     "link": "https://seekingalpha.com/news/4684709-ishares-ibonds-2032-term-high-yield-and-income-etf-declares-0_1387-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 15:05:14 -0500",
+     "title": "iShares Broad USD Floating Rate Loan ETF declares $0.3268 dividend",
+     "link": "https://seekingalpha.com/news/4684732-ishares-broad-usd-floating-rate-loan-etf-declares-0_3268-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 15:21:34 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "iShares iBonds 2032 Term High Yield and Income ETF declares $0.1387 dividend"
+     "zh": "iShares Broad USD Floating Rate Loan ETF declares $0.3268 dividend"
     },
     {
-     "title": "iShares iBonds 2031 Term High Yield and Income ETF declares $0.1554 dividend",
-     "link": "https://seekingalpha.com/news/4684708-ishares-ibonds-2031-term-high-yield-and-income-etf-declares-0_1554-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 15:04:34 -0500",
+     "title": "iShares Broad USD High Yield Corporate Bond ETF declares $0.2309 dividend",
+     "link": "https://seekingalpha.com/news/4684731-ishares-broad-usd-high-yield-corporate-bond-etf-declares-0_2309-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 15:20:36 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "iShares iBonds 2031 Term High Yield and Income ETF declares $0.1554 dividend"
+     "zh": "iShares Broad USD High Yield Corporate Bond ETF declares $0.2309 dividend"
     },
     {
-     "title": "iShares iBonds 2030 Term High Yield and Income ETF declares $0.1346 dividend",
-     "link": "https://seekingalpha.com/news/4684706-ishares-ibonds-2030-term-high-yield-and-income-etf-declares-0_1346-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 15:03:37 -0500",
+     "title": "iShares U.S. Fixed Income Balanced Risk Systematic ETF declares $0.3971 dividend",
+     "link": "https://seekingalpha.com/news/4684730-ishares-u-s-fixed-income-balanced-risk-systematic-etf-declares-0_3971-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 15:19:56 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "iShares iBonds 2030 Term High Yield and Income ETF declares $0.1346 dividend"
+     "zh": "iShares U.S. Fixed Income Balanced Risk Systematic ETF declares $0.3971 dividend"
     },
     {
-     "title": "iShares iBonds 2029 Term High Yield and Income ETF declares $0.1114 dividend",
-     "link": "https://seekingalpha.com/news/4684705-ishares-ibonds-2029-term-high-yield-and-income-etf-declares-0_1114-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 15:02:48 -0500",
+     "title": "iShares Short Duration High Yield Muni Active ETF declares $0.1021 dividend",
+     "link": "https://seekingalpha.com/news/4684729-ishares-short-duration-high-yield-muni-active-etf-declares-0_1021-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 15:19:15 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "iShares iBonds 2029 Term High Yield and Income ETF declares $0.1114 dividend"
+     "zh": "iShares Short Duration High Yield Muni Active ETF declares $0.1021 dividend"
     },
     {
-     "title": "iShares iBonds 2028 Term High Yield and Income ETF declares $0.0908 dividend",
-     "link": "https://seekingalpha.com/news/4684704-ishares-ibonds-2028-term-high-yield-and-income-etf-declares-0_0908-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 15:01:58 -0500",
+     "title": "iShares Securitized Income Active ETF declares $0.2447 dividend",
+     "link": "https://seekingalpha.com/news/4684728-ishares-securitized-income-active-etf-declares-0_2447-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 15:18:35 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "iShares iBonds 2028 Term High Yield and Income ETF declares $0.0908 dividend"
+     "zh": "iShares Securitized Income Active ETF declares $0.2447 dividend"
     },
     {
-     "title": "iShares iBonds 2027 Term High Yield and Income ETF declares $0.1027 dividend",
-     "link": "https://seekingalpha.com/news/4684703-ishares-ibonds-2027-term-high-yield-and-income-etf-declares-0_1027-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 15:01:13 -0500",
+     "title": "iShares Short Duration Bond Active ETF declares $0.2142 dividend",
+     "link": "https://seekingalpha.com/news/4684727-ishares-short-duration-bond-active-etf-declares-0_2142-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 15:17:56 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "iShares iBonds 2027 Term High Yield and Income ETF declares $0.1027 dividend"
+     "zh": "iShares Short Duration Bond Active ETF declares $0.2142 dividend"
     },
     {
      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
@@ -2425,20 +2425,20 @@
      "zh": "亚洲科技股“大撤退”：今年最拥挤的交易正在慢慢松开"
     },
     {
-     "title": "供给收缩预期升温 电池级碳酸锂价格迎阶段性修复",
-     "link": "http://www.eeo.com.cn/2026/1219/1131733.shtml",
-     "pubDate": "Sat, 19 Dec 2026 01:52:30 +0800",
-     "summary": "临近年末，电池级碳酸锂价格迎来一轮阶段性修复行情。据生意社数据，进入12月份，电池级碳酸锂价格先在低位震荡磨底，12月11日后逐步回升。截至12月18日，电池级碳酸锂基准价为9.15万元/吨，较12月初的8.55万元/吨上涨0.6万元/吨，涨幅约为7.02%。 回顾今年以来的价格走势，电池级碳酸锂价格呈现“前高后低”特征。上半年，在海外锂矿政策扰动、储能与动力电池需求共振之下，价格持续抬升，于5月中旬触及年内高点。自6月...",
-     "source": "经济观察网",
-     "zh": "供给收缩预期升温 电池级碳酸锂价格迎阶段性修复"
+     "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+     "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+     "pubDate": "Fri, 18 Dec 2026 17:11:02 GMT",
+     "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
+     "source": "CNBC",
+     "zh": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?"
     },
     {
-     "title": "前11个月全国铁路完成固定资产投资7550亿元",
-     "link": "http://www.eeo.com.cn/2026/1219/1131732.shtml",
-     "pubDate": "Sat, 19 Dec 2026 01:52:26 +0800",
-     "summary": "12月18日，《证券日报》记者从中国国家铁路集团有限公司（以下简称“国铁集团”）获悉，今年以来，铁路建设科学有序推进，1月份至11月份全国铁路完成固定资产投资7550亿元，同比增长0.2%，保持高位运行，有效发挥了铁路投资拉动作用，为扩内需、稳增长注入了新动能。 国铁集团相关部门负责人介绍，今年以来，国铁集团聚焦服务支撑国家重大战略和区域经济社会发展，扎实推进铁路强网强链行动，充分发挥铁路投资产业链长、...",
-     "source": "经济观察网",
-     "zh": "前11个月全国铁路完成固定资产投资7550亿元"
+     "title": "Perella Weinberg shares plunge as rainmakers set to depart for rival",
+     "link": "https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1",
+     "pubDate": "Fri, 18 Dec 2026 16:21:46 GMT",
+     "summary": "Wall Street boutique struggles to retain talent after collapse of merger talks with Piper Sandler this year",
+     "source": "Financial Times",
+     "zh": "Perella Weinberg shares plunge as rainmakers set to depart for rival"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/18 09:54:58",
+ "generated_at": "2026/12/18 10:10:46",
  "recent_days": 7,
  "industries": [
   {
@@ -257,6 +257,46 @@
    "total": 9,
    "items": [
     {
+     "title": "US chip curbs test China's semiconductor self-sufficiency as lithography localization remains below 2%",
+     "link": "https://www.digitimes.com/news/a20261218PD211/equipment-localization-self-sufficiency-semiconductors-capacity.html",
+     "pubDate": "Fri, 18 Dec 2026 01:47:20 GMT",
+     "summary": "As the US expands restrictions on semiconductors and AI computing capacity, China is accelerating efforts to strengthen its domestic chip supply chain.",
+     "source": "DIGITIMES",
+     "zh": "US chip curbs test China's semiconductor self-sufficiency as lithography localization remains below 2%"
+    },
+    {
+     "title": "Sovereign AI reshapes Taiwan's technology opportunities and risks for 2027",
+     "link": "https://www.digitimes.com/news/a20261217PD236/taiwan-technology-2027-infrastructure-mic.html",
+     "pubDate": "Fri, 18 Dec 2026 01:42:16 GMT",
+     "summary": "Taiwan's technology industry is entering a new phase of global artificial intelligence competition as development shifts beyond computing power toward sovereign ecosystems, infrastructure restructuring, and autonomous agents. The Market Intelligence & Consulting Institute (MIC) outlined the changes ",
+     "source": "DIGITIMES",
+     "zh": "Sovereign AI reshapes Taiwan's technology opportunities and risks for 2027"
+    },
+    {
+     "title": "Semiconductors drove 44.4% of Taiwan's economic growth, Korean study found",
+     "link": "https://www.digitimes.com/news/a20261218PD207/taiwan-manufacturing-economic-growth-gdp-demand.html",
+     "pubDate": "Fri, 18 Dec 2026 01:41:15 GMT",
+     "summary": "Semiconductor-related manufacturing accounts for about 20% of Taiwan's GDP and contributed 44.4% of its average annual economic growth from 2000 to 2024, compared with less than 10% of GDP and 17.8% of growth in South Korea, a South Korean study has found.",
+     "source": "DIGITIMES",
+     "zh": "Semiconductors drove 44.4% of Taiwan's economic growth, Korean study found"
+    },
+    {
+     "title": "Cheaper air defenses begin to shift the economics of countering drones",
+     "link": "https://www.digitimes.com/news/a20261217VL221/cost-laser-production-ukraine.html",
+     "pubDate": "Fri, 18 Dec 2026 01:27:55 GMT",
+     "summary": "A core problem for militaries in the modern era is that expensive weapons are being used and quickly depleted to counter much cheaper swarms of drones. However, a class of startups and defense tech firms are setting out to change that equation.",
+     "source": "DIGITIMES",
+     "zh": "Cheaper air defenses begin to shift the economics of countering drones"
+    },
+    {
+     "title": "Taiwan launches major proteomics database to advance early disease detection",
+     "link": "https://www.digitimes.com/news/a20261217PD235/taiwan-data-academia-sinica-healthcare-ntu.html",
+     "pubDate": "Fri, 18 Dec 2026 01:14:03 GMT",
+     "summary": "Taiwan launched a national proteomics and multi-omics initiative on December 17 to identify disease risks before diagnosis and strengthen precision health research. Supported by the Ministry of Education, Academia Sinica and National Taiwan University signed a memorandum of understanding to establis",
+     "source": "DIGITIMES",
+     "zh": "Taiwan launches major proteomics database to advance early disease detection"
+    },
+    {
      "title": "Who The F. is Alice?",
      "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/who-the-f-is-alice-2026-12/",
      "pubDate": "Fri, 18 Dec 2026 01:01:38 +0000",
@@ -271,46 +311,6 @@
      "summary": "Micron Technology used its latest results to list the factors now weighing on demand for its memory chips, while arguing that supply constraints will keep the market tight through 2028. The message came alongside another record quarter, but the company's figures show sequential growth slowing sharpl",
      "source": "DIGITIMES",
      "zh": "Micron names demand headwinds as sequential growth slows from early-2026 pace"
-    },
-    {
-     "title": "Micron's record quarter rides on memory prices as consumer demand softens",
-     "link": "https://www.digitimes.com/news/a20261218VL200/micron-demand-nand-dram-shipments.html",
-     "pubDate": "Fri, 18 Dec 2026 00:34:44 GMT",
-     "summary": "Micron Technology's fiscal first quarter showed the AI-driven memory shortage is still lifting prices faster than costs, even as the company conceded that consumer demand and near-term NAND orders have weakened. Revenue for the three months ended December 3, 2026 reached a record US$63.61 billion, u",
-     "source": "DIGITIMES",
-     "zh": "Micron's record quarter rides on memory prices as consumer demand softens"
-    },
-    {
-     "title": "AI data centers draw HDD capacity as prices rise for 7th straight quarter",
-     "link": "https://www.digitimes.com/news/a20261217PD200/hdd-data-capacity-demand-market.html",
-     "pubDate": "Fri, 18 Dec 2026 00:33:53 GMT",
-     "summary": "Hard disk drive (HDD) prices continue to rise as expanding demand from AI data centers keeps supplies tight. Prices for general-purpose HDDs used in PCs and other applications rose about 10% quarter-over-quarter in the fourth quarter of 2026, reaching a new record high.",
-     "source": "DIGITIMES",
-     "zh": "AI data centers draw HDD capacity as prices rise for 7th straight quarter"
-    },
-    {
-     "title": "Nam Liong enters AI, semiconductor markets as EPS for first three quarters of 2026 tops prior year",
-     "link": "https://www.digitimes.com/news/a20261217PD202/materials-eps-2025-electronics-development.html",
-     "pubDate": "Fri, 18 Dec 2026 00:33:42 GMT",
-     "summary": "Nam Liong Global is expanding into AI servers, semiconductors, electronics, and defense protection by applying its long-established material technologies to new markets. Supported by an optimized product mix, improved production efficiency, and tighter cost controls, the company's earnings per share",
-     "source": "DIGITIMES",
-     "zh": "Nam Liong enters AI, semiconductor markets as EPS for first three quarters of 2026 tops prior year"
-    },
-    {
-     "title": "Weblink International eyes five 2027 growth engines in AI, cloud, cybersecurity",
-     "link": "https://www.digitimes.com/news/a20261217PD203/weblink-growth-cybersecurity-2027-subsidiary.html",
-     "pubDate": "Fri, 18 Dec 2026 00:33:32 GMT",
-     "summary": "Weblink International, a subsidiary of Acer, expects five growth drivers centered on AI, cloud, and cybersecurity in 2027, with profit likely to exceed 2026 levels, chairman Chia-chang Lin said. The outlook is supported by a commercial PC replacement cycle, strong enterprise demand for on-premises A",
-     "source": "DIGITIMES",
-     "zh": "Weblink International eyes five 2027 growth engines in AI, cloud, cybersecurity"
-    },
-    {
-     "title": "U.D. Electronic eyes over 80% optical communications growth in 2027",
-     "link": "https://www.digitimes.com/news/a20261217PD204/communications-2027-growth-revenue-market.html",
-     "pubDate": "Fri, 18 Dec 2026 00:33:22 GMT",
-     "summary": "Connector and cable maker U.D. Electronic held an investor conference on December 16 and gave a positive outlook for 2027. The company expects networking demand to remain its main growth driver, while optical communications products are likely to maintain high growth.",
-     "source": "DIGITIMES",
-     "zh": "U.D. Electronic eyes over 80% optical communications growth in 2027"
     },
     {
      "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
@@ -900,9 +900,17 @@
      "title": "States file FERC complaint over PJM governance, citing permitting reform law",
      "link": "https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137/",
      "pubDate": "Thu, 17 Dec 2026 13:00:00 -0500",
-     "summary": "Mary Yang, an energy lawyer who previously worked as external counsel for PJM, told Utility Dive that regulators would likely be receptive to the states&rsquo; arguments, but the filing could also be part of a negotiation strategy.",
+     "summary": "Regulators would likely be receptive to the states&rsquo; arguments, but the filing could also be part of a negotiation strategy, said Mary Yang, an energy lawyer who previously worked as external counsel for PJM.",
      "source": "Utility Dive",
      "zh": "States file FERC complaint over PJM governance, citing permitting reform law"
+    },
+    {
+     "title": "Post-ITC rooftop solar: Nevada’s 75% locked credit offers lessons for other states",
+     "link": "https://www.utilitydive.com/news/post-itc-rooftop-solar-nevadas-75-locked-credit-still-workssort-of/876302/",
+     "pubDate": "Thu, 17 Dec 2026 13:00:00 -0500",
+     "summary": "A long-duration export credit lock paired with rate design that rewards on-site power consumption can keep residential solar viable without large federal tax credits, writes&nbsp;Zachary Smith, the founder of Nevada Solar Guide.",
+     "source": "Utility Dive",
+     "zh": "Post-ITC rooftop solar: Nevada’s 75% locked credit offers lessons for other states"
     },
     {
      "title": "Dutch Renewable Diesel Prices Show Why Barges Need More Than Biofuels",
@@ -943,6 +951,14 @@
      "summary": "BESS offtake deals have been announced between Flower and Uniper in Germany, ZE Energy and GazelEnergie in France, and R.Power and Statkraft in Poland, all-in-all covering over 400MW of capacity.",
      "source": "Energy Storage News",
      "zh": "Flower, R.Power and ZE Energy secure offtake for 400MW+ of BESS in Germany, Poland and France"
+    },
+    {
+     "title": "Louisiana regulators greenlight 7 new Entergy gas plants for Meta",
+     "link": "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/",
+     "pubDate": "Thu, 17 Dec 2026 10:35:00 -0500",
+     "summary": "During a public hearing preceding the vote, some criticized the commission&rsquo;s expedited process, which bypassed an independent recommendation from an administrative law judge about whether the project was in the public interest.",
+     "source": "Utility Dive",
+     "zh": "Louisiana regulators greenlight 7 new Entergy gas plants for Meta"
     },
     {
      "title": "Canada funds AI charging, grid codes and community solar projects",
@@ -1031,22 +1047,6 @@
      "summary": "Renewables, energy storage and hybrid project developer Arevon has closed financing worth US$566 million for a 1GWh California battery storage project.",
      "source": "Energy Storage News",
      "zh": "Developer Arevon raises US$566 million for in-construction California BESS project"
-    },
-    {
-     "title": "How China’s PV industry is hoping to bounce back in 2027",
-     "link": "https://www.pv-tech.org/how-chinas-pv-industry-is-hoping-to-bounce-back-in-2027/",
-     "pubDate": "Thu, 17 Dec 2026 12:30:51 +0000",
-     "summary": "With installations halving and its leading manufacturers resorting to self-help measures to spur future growth, 2026 was a challenging year for Chinese solar. But as Carrie Xiao reports, the industry has a plan to pick itself up in 2027.",
-     "source": "PV Tech",
-     "zh": "How China’s PV industry is hoping to bounce back in 2027"
-    },
-    {
-     "title": "Irish solar capture rates plummet to record low of 81% in 2026",
-     "link": "https://www.pv-magazine.com/2026/12/17/irish-solar-capture-rates-plummet-to-record-low-of-81-in-2026/",
-     "pubDate": "Thu, 17 Dec 2026 12:01:19 +0000",
-     "summary": "New data shared with pv magazine by Kilowatt.ie shows Irish solar capture rates have trended downwards since 2024 which suggests that the solar cannibalization other more mature European markets are experiencing will become a problem. But is the Irish market sufficiently equipped? More storage and e",
-     "source": "pv magazine",
-     "zh": "Irish solar capture rates plummet to record low of 81% in 2026"
     }
    ]
   },
@@ -1721,6 +1721,54 @@
    "total": 18,
    "items": [
     {
+     "title": "从贾跃亭到恒大汽车，那些跨界造车的玩家都怎么样了？",
+     "link": "https://www.huxiu.com/article/4914299.html?f=rss",
+     "pubDate": "Fri, 18 Dec 2026 09:59:50 +0800",
+     "summary": "几年前跨界造车热潮时，地产、互联网、家电、机器人等各路巨头一拥而上，结果各自命运迥异。有的勉强维持，有的半途而废，有的高调入场后悄然退场。事实证明，造车不是手机、家电那样的轻资产生意，也不是跨界生意的捷径，资金、能力、耐心缺一不可，热潮褪去后，跨界玩家们的路只剩下生死考验。",
+     "source": "虎嗅",
+     "zh": "从贾跃亭到恒大汽车，那些跨界造车的玩家都怎么样了？"
+    },
+    {
+     "title": "为什么声誉一旦崩塌，就很难修复？",
+     "link": "https://www.huxiu.com/article/4914502.html?f=rss",
+     "pubDate": "Fri, 18 Dec 2026 09:56:42 +0800",
+     "summary": "本文来自微信公众号： PsyCulture&Science ，作者：Wei 等，原文标题：《PNAS | 为什么声誉一旦崩塌，就很难修复？》 在漫长的演化史中，人类之所以能建立起庞大而复杂的社会，靠的正是大规模的合作。然而，合作从来不是一件理所当然的事。只要个体需要付出个人成本来成就集体利益，就永远存在“搭便车者”的诱惑——他们享受成果，却不愿分担代价。 为了驯服这种自私的冲动，人类社会演化出了一套精密的道德指南针：间接互惠（Indirect Reciprocity）。简单来说，就是“好有好报，恶有恶报”。在日常闲聊、信用评分乃至网络评价中，每个人都会被贴上“好”或“坏”的声誉标签。那些拥有好",
+     "source": "虎嗅",
+     "zh": "为什么声誉一旦崩塌，就很难修复？"
+    },
+    {
+     "title": "Micro-ATX 板型 Z990 主板首曝，铭瑄预览 eSport 系列新品",
+     "link": "https://www.ithome.com/1/043/841.htm",
+     "pubDate": "Fri, 18 Dec 2026 01:53:41 GMT",
+     "summary": "IT之家 12 月 18 日消息，铭瑄 (Maxsun) 昨日发布视频，预览介绍了旗下 eSport“电竞”系列英特尔 Z990 主板新品。 从上图可以看出，该主板采用 Micro-ATX 板型，设有至少 2 条 PCIe 插槽。这也是 目前首款正式公布的 M-ATX Z990 主板 。 铭瑄的这款 MS-eSport Z990M 主板采用传统的单杠杆 ILM 扣具体系，同时 配备 3 组 EPS 8-Pin CPU 供电接口 。 除主 PCIe 插槽上方的独立散热 M.2 外，预热视频中还出现了 2 个 M.2，其一位于 UDIMM 内存插槽右侧、其二则应该位于 PCB 背面。由于 Micr",
+     "source": "IT之家",
+     "zh": "Micro-ATX 板型 Z990 主板首曝，铭瑄预览 eSport 系列新品"
+    },
+    {
+     "title": "泡泡玛特押注的“下一个Labubu”，是一只社恐",
+     "link": "https://www.tmtpost.com/8245041.html",
+     "pubDate": "Fri, 18 Dec 2026 09:53:14 +0800",
+     "summary": "“我不解释，但我在。”",
+     "source": "钛媒体",
+     "zh": "泡泡玛特押注的“下一个Labubu”，是一只社恐"
+    },
+    {
+     "title": "“性价比最高语音对语音模型”：Meta 发布 Muse Realtime Voice，支持中文、每小时 1.41 美元",
+     "link": "https://www.ithome.com/1/043/840.htm",
+     "pubDate": "Fri, 18 Dec 2026 01:52:14 GMT",
+     "summary": "IT之家 12 月 18 日消息，Meta 昨日（12 月 17 日）发布公告，宣布推出语音对语音模型 Muse Realtime Voice， 主要服务用户与 AI 智能体进行流畅、富有表现力的实时对话，每小时成本约 1.41 美元 （IT之家注：现汇率约合 9.5 元人民币） 。 IT之家援引博文介绍，语音对语音模型（speech-to-speech，简称 S2S）是指跳过中间转录步骤，可以直接接收语音输入，并直接生成语音输出。 传统语音助手一般分三步：语音识别（ASR）把声音转成文字，大语言模型生成文字回复，语音合成（TTS）再把文字念出来。这条链路环节多，延迟高，且在转成文字后也容易丢",
+     "source": "IT之家",
+     "zh": "“性价比最高语音对语音模型”：Meta 发布 Muse Realtime Voice，支持中文、每小时 1.41 美元"
+    },
+    {
+     "title": "Spotify 新功能：用户导入的本地音频能跨设备在线播放了",
+     "link": "https://www.ithome.com/1/043/839.htm",
+     "pubDate": "Fri, 18 Dec 2026 01:49:06 GMT",
+     "summary": "IT之家 12 月 18 日消息，当地时间 17 日，Spotify 宣布推出新功能，用户可以导入个人音频并跨设备在线播放。用户可以上传自己与朋友一起创作的歌曲、想要保存的语音备忘录，以及日后可能需要重听的课堂录音笔记等。 此前，Spotify 虽然支持导入本地文件，但只限于设备本地，无法跨端播放。Spotify 介绍，新功能简化了音频导入流程，用户只需将音频添加到“你的音乐库”，就能在手机、笔记本电脑、电视等设备上在线播放，还能分享给好友。 凭借此次更新，Spotify 开始追赶 YouTube Music 和 Apple Music。两大竞争对手 早就支持用户上传个人音乐库，并在不同设备上",
+     "source": "IT之家",
+     "zh": "Spotify 新功能：用户导入的本地音频能跨设备在线播放了"
+    },
+    {
      "title": "从16.6万到26.9万元：四类名单里的安徽“亩均”之变",
      "link": "https://www.huxiu.com/article/4914498.html?f=rss",
      "pubDate": "Fri, 18 Dec 2026 09:42:59 +0800",
@@ -1777,52 +1825,12 @@
      "zh": "猎头今年赚翻了"
     },
     {
-     "title": "微星推 MAG CORELIQUID A21 液冷：240 / 360 双规格，冷头配可拆卸编织网罩",
-     "link": "https://www.ithome.com/1/043/834.htm",
-     "pubDate": "Fri, 18 Dec 2026 01:33:12 GMT",
-     "summary": "IT之家 12 月 18 日消息，微星 (MSI) 近期推出了处理器一体式液冷散热器 MAG CORELIQUID A21。该系列包含 240 / 360 两种规格的产品，且均可选择黑 / 白 2 种颜色。 MAG CORELIQUID A21 搭载全新 M6 水泵， 流量、水压、微水道面积均提升超 30% ，转速区间 1200~3000 RPM；采用尼龙编织 EPDM + IIR 水冷管；搭配 27mm 铝制冷排， 提供 12 条水道 ， 鳍片密度达 20 FPI 。 其预装 支持菊花链串接 的 120×120×25.4 (mm) 来福轴承吹排风扇。该风扇单体转速区间 500~2100 RP",
-     "source": "IT之家",
-     "zh": "微星推 MAG CORELIQUID A21 液冷：240 / 360 双规格，冷头配可拆卸编织网罩"
-    },
-    {
      "title": "安娜档案馆之死，与Anthropic的满载而归",
      "link": "https://www.huxiu.com/article/4914494.html?f=rss",
      "pubDate": "Fri, 18 Dec 2026 09:30:26 +0800",
      "summary": "本文来自微信公众号： 动察Beating ，作者：Sleepy 12月16日，安娜档案馆（Anna’s Archive）宣布停止运营。世界上最大的影子图书馆之一，或将永久闭馆。 过去二十年里，互联网上陆续诞生了Z-Library、Sci-Hub等一批绕过版权限制，向全世界免费开放藏书和学术论文的「影子图书馆」。 四年前，一群匿名的互联网志愿者决定，给这些随时可能消失的图书馆，再建一座图书馆。他们搜集各家馆藏，统一编目，又将藏书连同网站的源代码悉数公开，邀请全世界有闲置硬盘的人，替人类文明多保管一份副本。 这就是安娜档案馆。 短短四年，安娜便收录了超过6300万本书和9500万篇学术论文。 作为",
      "source": "虎嗅",
      "zh": "安娜档案馆之死，与Anthropic的满载而归"
-    },
-    {
-     "title": "意大利股市，4年翻倍",
-     "link": "https://www.huxiu.com/article/4914493.html?f=rss",
-     "pubDate": "Fri, 18 Dec 2026 09:28:14 +0800",
-     "summary": "本文来自微信公众号： 财联社 ，作者：赵昊 过去四年，意大利股市累计涨幅超过一倍，将欧洲多数市场甩在身后。 然而，随着银行股涨势趋缓、国际油价大幅回落，这轮行情能否延续至2027年，正面临越来越多的疑问。 数据显示，自2023年初以来，意大利富时MIB指数累计上涨近108%，同期欧洲斯托克600指数的涨幅约为50%。 截至周四收盘，富时MIB指数年内累计上涨9.57%，跑赢欧洲斯托克600指数的7.49%。 不过，美银本周公布的基金经理调查显示，仅约5%的受访者愿意在明年超配意大利股票，投资者更青睐瑞士、德国、西班牙和英国股市。 银行股还能撑起意大利股市吗？ 过去几年，银行业复苏、并购浪潮以及",
-     "source": "虎嗅",
-     "zh": "意大利股市，4年翻倍"
-    },
-    {
-     "title": "终结刘海设计：苹果 iPhone 18e 机模曝光，配灵动岛、相机控制按钮",
-     "link": "https://www.ithome.com/1/043/833.htm",
-     "pubDate": "Fri, 18 Dec 2026 01:27:54 GMT",
-     "summary": "IT之家 12 月 18 日消息，消息源 @VadimYuryev 今天（12 月 18 日）在 X 平台发布推文，分享了一组渲染图， 展示了苹果 iPhone 18e 和 iPhone 18 两款手机机模。 消息源透露相比较前代 iPhone 17e（6.1 英寸），苹果 iPhone 18e 屏幕尺寸扩大到 6.3 英寸，并以灵动岛取代刘海设计，以及配有相机控制按钮。IT之家附上相关图片如下： 这意味着苹果将会终结刘海设计，全系 iPhone 迈入灵动岛设计，这是苹果围绕前置摄像头区域推出的交互设计，可显示音乐播放、计时器、充电状态、来电提醒等信息，并支持多种实时活动。 消息源还透露 iP",
-     "source": "IT之家",
-     "zh": "终结刘海设计：苹果 iPhone 18e 机模曝光，配灵动岛、相机控制按钮"
-    },
-    {
-     "title": "vivo S70 系列手机开售：天玑 8450 满血版 / 第四代骁龙 8s 处理器，国补价 2899 元起",
-     "link": "https://www.ithome.com/1/043/832.htm",
-     "pubDate": "Fri, 18 Dec 2026 01:27:29 GMT",
-     "summary": "IT之家 12 月 18 日消息， vivo S70 系列手机将于今天（18 日）正式开售，新机分为标准版和旗舰版两款机型，国补价 2899 元起。 京东 vivo S70 2634.15 元起 直达链接 IT之家附价格如下： 标准版 8GB+256GB 版官方零售价 3399 元，国补到手价 2899 元（京东 2634.15 元） 12GB+256GB 版官方零售价 3599 元，国补到手价 3099 元 12GB+512GB 版官方零售价 3999 元，国补到手价 3499 元 旗舰版 12GB+256GB 版官方零售价 3999 元，国补到手价 3499 元 12GB+512GB 版官",
-     "source": "IT之家",
-     "zh": "vivo S70 系列手机开售：天玑 8450 满血版 / 第四代骁龙 8s 处理器，国补价 2899 元起"
-    },
-    {
-     "title": "美光净利暴涨801%!明年HBM已售罄,长协签至2030年后",
-     "link": "https://www.huxiu.com/article/4914492.html?f=rss",
-     "pubDate": "Fri, 18 Dec 2026 09:24:35 +0800",
-     "summary": "本文来自微信公众号： 芯智讯 ，编辑：芯智讯-浪客剑，作者：芯智讯-浪客剑 当地时间12月17日，存储芯片大厂美光科技（Micron）公布了截至2026年12月3日的2027财年第一季度财报。受益于AI数据中心对于存储芯片的强劲需求，以及DRAM及NAND Flash价格的持续上涨，美光当季营收同比暴涨366.3%至636.13亿美元，GAAP净利润更是同比暴涨801%至472.11亿美元，营收及每股收益均创下历史新高。但是美光股价在12月17日常规交易时段上涨7.2%、收报859.81美元之后，盘后一度下跌超过8%。 在随后的财报电话会议上，美光董事长兼CEO桑杰·梅赫罗特拉（Sanjay ",
-     "source": "虎嗅",
-     "zh": "美光净利暴涨801%!明年HBM已售罄,长协签至2030年后"
     },
     {
      "title": "Lazada 泰国跨境店履约时效压到 3 天后，素材本地化跟不上怎么办？",
@@ -1868,7 +1876,7 @@
      "title": "Mathocalypse Tracker",
      "link": "https://defensesindepth.bio/mathocalypse-tracker/",
      "pubDate": "Fri, 18 Dec 2026 00:33:39 +0000",
-     "summary": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 38 # Comments: 16",
+     "summary": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 48 # Comments: 20",
      "source": "Hacker News",
      "zh": "Mathocalypse Tracker"
     },
@@ -1876,7 +1884,7 @@
      "title": "Π1: Expanding the Horizon of Physical Autonomy",
      "link": "https://www.pi.website/blog/pi1",
      "pubDate": "Fri, 18 Dec 2026 00:32:18 +0000",
-     "summary": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 15 # Comments: 0",
+     "summary": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 20 # Comments: 4",
      "source": "Hacker News",
      "zh": "Π1: Expanding the Horizon of Physical Autonomy"
     },
@@ -1932,23 +1940,15 @@
      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
      "link": "https://github.com/FedNazar/KittenRed",
      "pubDate": "Thu, 17 Dec 2026 22:46:15 +0000",
-     "summary": "Article URL: https://github.com/FedNazar/KittenRed Comments URL: https://news.ycombinator.com/item?id=50944081 Points: 40 # Comments: 9",
+     "summary": "Article URL: https://github.com/FedNazar/KittenRed Comments URL: https://news.ycombinator.com/item?id=50944081 Points: 44 # Comments: 9",
      "source": "Hacker News",
      "zh": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed"
-    },
-    {
-     "title": "Pangram Bounty Claimed",
-     "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-     "pubDate": "Thu, 17 Dec 2026 22:46:08 +0000",
-     "summary": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 161 # Comments: 113",
-     "source": "Hacker News",
-     "zh": "Pangram Bounty Claimed"
     },
     {
      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
      "link": "https://lukstei.com/dsh-plugins/",
      "pubDate": "Thu, 17 Dec 2026 22:30:17 +0000",
-     "summary": "Article URL: https://lukstei.com/dsh-plugins/ Comments URL: https://news.ycombinator.com/item?id=50943885 Points: 32 # Comments: 3",
+     "summary": "Article URL: https://lukstei.com/dsh-plugins/ Comments URL: https://news.ycombinator.com/item?id=50943885 Points: 34 # Comments: 4",
      "source": "Hacker News",
      "zh": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows"
     },
@@ -2217,6 +2217,86 @@
    "total": 13,
    "items": [
     {
+     "title": "中信证券邹迎光：高质量金融基础设施至少应具备安全可控等四方面特征",
+     "link": "https://finance.eastmoney.com/news/11219,202612183958836812.html",
+     "pubDate": "Fri, 18 Dec 2026 09:58:19 +0800",
+     "summary": "北京商报讯（记者刘宇阳）12月18日，在 中信证券 “以高质量金融基础设施建设服务价值创造”为主题的2026年投资者开放日活动上， 中信证券 党委书记、董事长邹迎光表示，金融基础设施建设是金融强国建设的重要组成部分。“十五五”规划明确提出要“建设安全高效的金融基础设施”。《金融强国建设“十五五”规划》进一步强调要加强顶层设计，形成布局合理、治理有效、先进可靠、富有弹性的基础设施体系，加强跨境互联互通。 近期，中国证监会正加力推进证券公司高质量发展，推动 人工智能 在证券 期货 业安全合规地应用。这些部署都指向同一个政策内涵：金融基础设施是金融体系的底座。底座稳不稳、韧不韧，直接决定资本市场功能",
+     "source": "东方财富股票",
+     "zh": "中信证券邹迎光：高质量金融基础设施至少应具备安全可控等四方面特征"
+    },
+    {
+     "title": "创业板指高开逾1%，半导体拉升，大消费活跃，恒指、恒科指均涨超1%，科网股多反弹",
+     "link": "https://wallstreetcn.com/articles/3788395",
+     "pubDate": "Fri, 18 Dec 2026 09:57:56 +0800",
+     "summary": "12月18日，A股集体高开，三大股指盘初全线上涨，科创50、科创综指均涨超1%，半导体板块拉升，光刻工厂、半导体设备等概念股大涨，碳化硅、核聚变、光伏玻璃等概念股活跃，餐饮旅游、零售等大消费板块、基本金属、化工等走强。AI硬件局部活跃，光模块分化，天孚通信、新易盛早盘转跌。长飞光纤、东山精密亦走低。 港股早盘高开高走，恒指、恒科指双双涨超1%，权重科网股多数反弹，光模块、芯片半导体等科技股拉升，华虹宏力涨超4%。AI大模型再度上涨，智谱和MINIMAX均涨5%。债市方面，国债期货集体下跌。商品方面，国内商品期货普遍上涨。核心市场走势： A股 ：截至发稿，沪指涨0.46%，深成指涨0.56%，创",
+     "source": "华尔街见闻",
+     "zh": "创业板指高开逾1%，半导体拉升，大消费活跃，恒指、恒科指均涨超1%，科网股多反弹"
+    },
+    {
+     "title": "美国ITC正式对具有焦点补偿技术的乳腺X光摄影系统及其组件启动337调查",
+     "link": "https://finance.eastmoney.com/news/1416,202612183958837296.html",
+     "pubDate": "Fri, 18 Dec 2026 09:56:37 +0800",
+     "summary": "据中国贸易救济信息网，12月17日，美国国际贸易委员会（ITC）投票决定对特定具有焦点补偿技术的乳腺X光摄影系统及其组件启动337调查（调查编码：337-TA-1533）。 2026年11月16日，美国Hologic, Inc. of Marlborough, Massachusetts向美国ITC提出337立案调查申请，主张对美出口、在美进口和在美销售的该产品违反了美国337条款（侵权美国注册专利号8,457,282、8,515,005、8,767,911、9,502,148、9,895,115），请求美国ITC发布有限排除令、禁止令。 德国Siemens Healthineers AG, ",
+     "source": "东方财富股票",
+     "zh": "美国ITC正式对具有焦点补偿技术的乳腺X光摄影系统及其组件启动337调查"
+    },
+    {
+     "title": "北大医学-康希诺生物细菌性疾病防控能力建设联合实验室签约揭牌",
+     "link": "https://finance.eastmoney.com/news/11134,202612183958837162.html",
+     "pubDate": "Fri, 18 Dec 2026 09:56:37 +0800",
+     "summary": "据 康希诺生物 消息，12月16日，北大医学- 康希诺生物 细菌性疾病防控能力建设联合实验室（下称“联合实验室”）签约揭牌仪式在北京大学医学部举行。联合实验室主任郝元涛表示，联合实验室将聚焦百日咳、流脑和肺炎球菌性疾病，围绕真实世界知信行数据研究、专业人士创新赋能、专业医师专题研修与能力提升、政策调研与指导建议四大方向，系统推进九项合作任务。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "北大医学-康希诺生物细菌性疾病防控能力建设联合实验室签约揭牌"
+    },
+    {
+     "title": "机床工具板块走高，华东数控涨停",
+     "link": "https://finance.eastmoney.com/news/11215,202612183958837019.html",
+     "pubDate": "Fri, 18 Dec 2026 09:56:30 +0800",
+     "summary": "每经AI快讯，12月18日， 机床工具 板块走高， 华东数控 涨停， 沈阳机床 、 秦川机床 、 华中数控 、 恒进感应 、 科德数控 等纷纷走高。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "机床工具板块走高，华东数控涨停"
+    },
+    {
+     "title": "半导体板块短线拉升，晶升股份涨超10%",
+     "link": "https://finance.eastmoney.com/news/11134,202612183958836923.html",
+     "pubDate": "Fri, 18 Dec 2026 09:56:29 +0800",
+     "summary": "每经AI快讯，12月18日， 半导体 板块短线拉升， 晶升股份 涨超10%， 盛合晶微 、 先锋精科 、 芯源微 、 泰凌微 、 中科蓝讯 等跟涨。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "半导体板块短线拉升，晶升股份涨超10%"
+    },
+    {
+     "title": "半导体设备震荡震荡走高 百傲化学等多股涨停",
+     "link": "https://finance.eastmoney.com/news/11440,202612183958836222.html",
+     "pubDate": "Fri, 18 Dec 2026 09:56:23 +0800",
+     "summary": "早盘 半导体 设备震荡走高， 百傲化学 、 圣晖集成 、 华东数控 涨停， 高凯技术 涨超10%， 京仪装备 、 宇环数控 、 捷众科技 、 高测股份 等跟涨。 消息面上，国际 半导体 产业协会SEMI发布《年终全球 半导体 设备预测报告》，预计2026年全球 半导体设备 销售额达 1820亿美元 ， 同比增长35.1% ，连续五年创纪录。报告同时预计，半导体制造设备销售额将持续增长至2028年，2027年和2028年分别达到2400亿美元和2790亿美元。",
+     "source": "东方财富股票",
+     "zh": "半导体设备震荡震荡走高 百傲化学等多股涨停"
+    },
+    {
+     "title": "摩根士丹利：AI借贷潮或在2027年接近峰值",
+     "link": "https://wallstreetcn.com/articles/3788397",
+     "pubDate": "Fri, 18 Dec 2026 09:55:16 +0800",
+     "summary": "人工智能热潮催生的债务融资狂潮正驶向顶峰。摩根士丹利预计，2027年将是本轮AI投资周期的借贷高峰，此后增速将明显放缓，市场格局也将随之转变。 摩根士丹利全球债务资本市场主管Anish Shah在彭博智库最新一期Credit Edge播客中表示， \"我确实认为2027年可能非常接近本轮投资周期的峰值。\"他补充称，后续借贷规模仍将可观，但\"进入2028年及以后，市场增速将不再维持同等节奏\"。 对于投资者而言，这一信号意味着AI债券供给压力或将在2027年达到顶点后逐步缓解。与此同时，科技债券利差已扩大至逾三年来最高水平，市场正在为持续攀升的发行量付出代价。 2027年或为本轮周期高点 Anish",
+     "source": "华尔街见闻",
+     "zh": "摩根士丹利：AI借贷潮或在2027年接近峰值"
+    },
+    {
+     "title": "“到目前为止”失望，特朗普再批美联储应降息，并点名自己挑选的主席沃什",
+     "link": "https://wallstreetcn.com/articles/3788393",
+     "pubDate": "Fri, 18 Dec 2026 09:54:07 +0800",
+     "summary": "特朗普对美联储的不满正蔓延至他亲手挑选的继任者。 在佛罗里达州举行的美国商业论坛上，特朗普周四通过电话接受采访时再度要求美联储降息，并首次公开表达对现任主席沃什的失望情绪。当主持人Maria Bartiromo追问他，在自己钦点的沃什执掌美联储之后是否仍有此感受时，特朗普回应称： \"好吧， 到目前为止我感到失望 ，但让我们看看接下来会发生什么。\" 他还称， 美国“应该拥有最低的利率” 。消息公布后，市场对美联储明年货币政策路径的押注随之受到关注—— 据CME\"美联储观察\"工具，市场目前预计美联储明年1月再度加息25个基点的概率高达87.3%，远高于维持利率不变的12.7%。 态度升级：从\"好人",
+     "source": "华尔街见闻",
+     "zh": "“到目前为止”失望，特朗普再批美联储应降息，并点名自己挑选的主席沃什"
+    },
+    {
+     "title": "Activist Elliott increasing pressure on PepsiCo - WSJ",
+     "link": "https://seekingalpha.com/news/4684179-activist-elliott-increasing-pressure-on-pepsico-wsj?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 20:51:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Activist Elliott increasing pressure on PepsiCo - WSJ"
+    },
+    {
      "title": "Micron&apos;s beat-and-raise wasn&apos;t enough. What&apos;s hitting the stock and how we feel about it",
      "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
      "pubDate": "Fri, 18 Dec 2026 01:48:52 GMT",
@@ -2265,12 +2345,12 @@
      "zh": "Trump’s allies turn on each other as president’s grip on Washington slips"
     },
     {
-     "title": "创业板指高开逾1%，AI硬件大涨，恒科指涨近1%",
-     "link": "https://wallstreetcn.com/articles/3788395",
-     "pubDate": "Fri, 18 Dec 2026 09:28:55 +0800",
-     "summary": "09:26 上证指数高开0.27%，创业板指涨1.32%。AI硬件侧继续升温，光通信走强，中际旭创、新易盛涨超2%。隔夜美股英伟达大涨11.75%。 09:21 香港恒生指数开盘涨0.78%，报22043.61点；恒生科技指数涨0.92%。禾赛涨超7%，万国数据涨超5%。 本文来自华尔街见闻，欢迎下载APP查看更多",
-     "source": "华尔街见闻",
-     "zh": "创业板指高开逾1%，AI硬件大涨，恒科指涨近1%"
+     "title": "12月18日集合竞价：国光电器3连板 海能达2连板",
+     "link": "https://stock.eastmoney.com/news/11752,202612183958812683.html",
+     "pubDate": "Fri, 18 Dec 2026 09:26:10 +0800",
+     "summary": "12月18日，三大指数集体高开，上证指数高开0.27%，深证成指高开0.89%，创业板指高开1.32%。板块方面， 诊断服务 领涨， 贝瑞基因 涨8.07%， 通信 线缆及配套、 疫苗 等开盘涨幅居前。 个股方面，3股竞价涨停，其中 国光电器 3连板、 海能达 2连板、 天龙股份 2连板。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使",
+     "source": "东方财富资讯",
+     "zh": "12月18日集合竞价：国光电器3连板 海能达2连板"
     },
     {
      "title": "亚马逊放出新招：中国商品“开售即全球”，广告也能一键出海",
@@ -2279,6 +2359,22 @@
      "summary": "作者 戴莉娟 一枚重量约2.5克、最长续航14天的智能戒指，一台能够将冻干粮现磨、现泡为鲜食的智能猫咪喂食器，一台可以根据图片生成专属染发配方的智能染发调色机…… 12月15日，在厦门举行的2026亚马逊全球开店跨境峰会上，首次设立独立快闪空间“艾拉小屋”，来自90余家中国出海卖家的近300款创新产品集中亮相，让人看到了中国跨境电商不同于以往的一面。 <p clas...",
      "source": "经济观察网",
      "zh": "亚马逊放出新招：中国商品“开售即全球”，广告也能一键出海"
+    },
+    {
+     "title": "美光财报会实录：多重因素扰动需求 但未来两年存储仍将供不应求",
+     "link": "https://stock.eastmoney.com/news/11228,202612183958768732.html",
+     "pubDate": "Fri, 18 Dec 2026 09:15:02 +0800",
+     "summary": "美东时间周四盘后，美光公布的2027财年第一财季 营收利润刷新 历史新高 ，业绩跑赢预期，盘后股价跌超 5%。 财报电话会上，美光高管反复强调市场供需将持续紧张： 2027年美光HBM产能已售罄，未来两年存储供需持续偏紧 。 美光CEO指出，尽管出口管制、消费疲软等因素对行业带来个位数百分比的需求冲击，但 数据中心 建设需求火热，足以对冲这些负面影响。 美光CEO桑杰梅赫罗特拉直言： “即便东南亚、部分新兴云厂商需求受到冲击，其他大型 数据中心 客户带来的增量需求已经完全对冲该负面影响，尤其是 HBM 与 DRAM。” 财报电话会重点梳理 一、核心财务与业绩指引 1. Q1 实际业绩（非 GA",
+     "source": "东方财富资讯",
+     "zh": "美光财报会实录：多重因素扰动需求 但未来两年存储仍将供不应求"
+    },
+    {
+     "title": "Moderna再度引爆mRNA赛道 融资客已提前布局多股(名单)",
+     "link": "https://finance.eastmoney.com/news/11822,202612183958737550.html",
+     "pubDate": "Fri, 18 Dec 2026 09:10:29 +0800",
+     "summary": "“一人一药”癌症 疫苗 再获积极进展， Moderna股价一度飙涨27%、收盘仍涨近10% 。 Moderna癌症 疫苗 跨癌种再下一城 美东时间12月17日，Moderna与 默沙东 宣布，双方联合开发的个性化mRNA癌症 疫苗 intismeran联合帕博利珠单抗（Keytruda），在肌层浸润性膀胱癌II期试验的中期分析中取得积极结果， 达到临床项目扩展标准 。 intismeran是一款“一人一药”的治疗性mRNA新抗原疗法，此次膀胱癌研究达到扩展标准，是intismeran继黑色素瘤之后取得的又一积极数据。 今年8月，该疫苗联合Keytruda在高危黑色素瘤术后辅助治疗III期试验中",
+     "source": "东方财富资讯",
+     "zh": "Moderna再度引爆mRNA赛道 融资客已提前布局多股(名单)"
     },
     {
      "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
@@ -2321,6 +2417,14 @@
      "zh": "Nike reaffirms FY27 adjusted EPS $1.15-$1.35 while targeting $2.5B Pace savings by FY31"
     },
     {
+     "title": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
+     "link": "https://finance.eastmoney.com/news/1345,202612183958626431.html",
+     "pubDate": "Fri, 18 Dec 2026 08:55:18 +0800",
+     "summary": "12月18日消息，工业和信息化部等九部门印发《国家人形 机器人 产业标准体系建设指南（2026版）》。指南提出，到2028年，建成系统科学、协调配套的人形 机器人 产业标准体系，完成至少100项关键标准制定，开展标准宣贯和实施推广的企事业单位超过200家，为人形 机器人 产业高质量发展提供坚实支撑。 全文如下： 东财图解·加点干货 （文章来源：界面新闻）",
+     "source": "东方财富资讯",
+     "zh": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》"
+    },
+    {
      "title": "大摩测算：2028年，Anthropic 80%算力将用于训练，谷歌是最大助力",
      "link": "https://wallstreetcn.com/articles/3788391",
      "pubDate": "Fri, 18 Dec 2026 08:51:40 +0800",
@@ -2345,116 +2449,12 @@
      "zh": "Scholastic reaffirms FY2027 outlook for 2%-4% revenue growth and $135M-$145M adjusted EBITDA as CEO transition set for year-end"
     },
     {
-     "title": "Crude oil caps biggest two-day gain in three months as Iran ramps up attacks on shipping",
-     "link": "https://seekingalpha.com/news/4684174-crude-oil-caps-biggest-two-day-gain-in-three-months-as-iran-ramps-up-attacks-on-shipping?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 19:40:05 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Crude oil caps biggest two-day gain in three months as Iran ramps up attacks on shipping"
-    },
-    {
-     "title": "Agent不需要椅子！美国知名办公椅品牌MillerKnoll业绩暴雷，股价创历史最大跌幅",
-     "link": "https://wallstreetcn.com/articles/3788389",
-     "pubDate": "Fri, 18 Dec 2026 08:39:25 +0800",
-     "summary": "美国高端办公家具巨头MillerKnoll遭遇业绩重创，股价单日盘中一度暴跌近25%，创下这家公司36年历史上最大单日跌幅。 周四，MillerKnoll公布第二季度财报，营收和盈利均低于华尔街预期，并同步下调全年业绩展望。消息一出，股价盘中一度跌至2009年以来最低水平。公司CEO Jeff Stutz在财报声明中表示，\"宏观经济的不确定性拖累了我们多个市场的需求，第二季度销售额低于预期。\" 此次暴跌背后， 是企业办公空间持续收缩、AI驱动的白领裁员潮加速——AI Agent不需要椅子，以及楼市低迷对家居消费的拖累 ——多重压力同时压向这家以Herman Miller Aeron人体工学椅和",
-     "source": "华尔街见闻",
-     "zh": "Agent不需要椅子！美国知名办公椅品牌MillerKnoll业绩暴雷，股价创历史最大跌幅"
-    },
-    {
-     "title": "今日看点｜海南自由贸易港发展圆桌对话会将举行",
-     "link": "http://www.eeo.com.cn/2026/1218/1130133.shtml",
-     "pubDate": "Fri, 18 Dec 2026 08:38:59 +0800",
-     "summary": "12月18日，海南自由贸易港发展圆桌对话会将举行，本次对话会以“重要开放门户：海南自由贸易港链接全球的新使命、新机遇”为主题。",
-     "source": "经济观察网",
-     "zh": "今日看点｜海南自由贸易港发展圆桌对话会将举行"
-    },
-    {
-     "title": "美光电话会：部分客户需求退潮，数据中心巨头接力“扫货”，2027财年八成产能已锁定",
-     "link": "https://wallstreetcn.com/articles/3788386",
-     "pubDate": "Fri, 18 Dec 2026 08:37:10 +0800",
-     "summary": "美光给出了高于市场预期的第二财季营收指引，但AI数据中心需求并非全面增长，出口管制、融资环境和消费电子疲软正在影响部分客户订单。 华尔街见闻提及 ，美东时间12月17日周四，美光公布2027财年第一季度财报，营收同比增长366%至636.1亿美元，调整后每股收益达39.93美元，双双创历史新高并超过市场预期。公司同时宣布新增360亿美元股票回购授权，并披露本财季迄今已回购约190亿美元股票。 随后电话会上，美光CEO Sanjay Mehrotra表示， 美光2027年HBM产品已全部售罄，价格和供货量均已确定 。Sanjay Mehrotra强调： 当我们展望未来时，我们看不到供应何时能赶上",
-     "source": "华尔街见闻",
-     "zh": "美光电话会：部分客户需求退潮，数据中心巨头接力“扫货”，2027财年八成产能已锁定"
-    },
-    {
-     "title": "Lloyds tackles data poverty with refurbished phones to help people access online services",
-     "link": "https://www.finextra.com/newsarticle/48916/lloyds-tackles-data-poverty-with-refurbished-phones-to-help-people-access-online-services?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Fri, 18 Dec 2026 00:01:00 GMT",
-     "summary": "Lloyds Banking Group is working with Vodafone, Crisis and Madlug to help people facing digital exclusion get online and stay connected, providing around 500 refurbished smartphones alongside six months of mobile connectivity.",
-     "source": "Finextra",
-     "zh": "Lloyds tackles data poverty with refurbished phones to help people access online services"
-    },
-    {
-     "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-     "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-     "pubDate": "Fri, 18 Dec 2026 00:00:10 GMT",
-     "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-     "source": "CNBC",
-     "zh": "Japan core inflation surges to highest in a year as markets brace for BOJ decision"
-    },
-    {
-     "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-     "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-     "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
-     "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
-     "source": "MarketWatch",
-     "zh": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?"
-    },
-    {
-     "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-     "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-     "pubDate": "Thu, 17 Dec 2026 23:21:06 GMT",
-     "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-     "source": "CNBC",
-     "zh": "Micron beats on earnings as revenue more than quadruples. Stock still drops"
-    },
-    {
-     "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-     "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-     "pubDate": "Thu, 17 Dec 2026 23:18:00 GMT",
-     "summary": "“He’s promised to pay me back in full by the end of March.”",
-     "source": "MarketWatch",
-     "zh": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
-    },
-    {
-     "title": "FDA approves Novo&apos;s next-generation obesity injection, Glemway",
-     "link": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
-     "pubDate": "Thu, 17 Dec 2026 23:15:12 GMT",
-     "summary": "It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.",
-     "source": "CNBC",
-     "zh": "FDA approves Novo&apos;s next-generation obesity injection, Glemway"
-    },
-    {
-     "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
-     "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
-     "pubDate": "Thu, 17 Dec 2026 23:11:00 GMT",
-     "summary": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.",
-     "source": "MarketWatch",
-     "zh": "Chip stocks just entered a new bull market. Here’s what history says could happen next."
-    },
-    {
-     "title": "&apos;That&apos;s not nice&apos;: Six takeaways from Howard Lutnick going on defense before Senate panel",
-     "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
-     "pubDate": "Thu, 17 Dec 2026 21:15:30 GMT",
-     "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
-     "source": "CNBC",
-     "zh": "&apos;That&apos;s not nice&apos;: Six takeaways from Howard Lutnick going on defense before Senate panel"
-    },
-    {
-     "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
-     "link": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
-     "pubDate": "Thu, 17 Dec 2026 20:59:36 GMT",
-     "summary": "US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted",
-     "source": "Financial Times",
-     "zh": "Lutnick blames Bessent and other Trump officials over Nvidia scandal"
-    },
-    {
-     "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-     "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-     "pubDate": "Thu, 17 Dec 2026 20:30:00 GMT",
-     "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-     "source": "Federal Reserve",
-     "zh": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy"
+     "title": "标普推演2070全球账本：逾75%国家主权债券将沦为“垃圾级”！",
+     "link": "https://finance.eastmoney.com/news/1344,202612183958598875.html",
+     "pubDate": "Fri, 18 Dec 2026 08:31:36 +0800",
+     "summary": "标普全球 评级周四警告称，除非各国政府设法应对人口老龄化带来的成本激增，否则到2070年，全球超过四分之三的主权借款国可能面临信用评级降至“垃圾级”的风险。 在针对全球92个经济体(覆盖约四分之三世界人口)展开的一项全面研究中，该评级机构指出，不断上涨的 养老金 和医疗保健成本，加之借贷成本上升、国防开支增加以及气候相关压力，可能导致政府债务规模飙升。 按照各国政府在2029年之后不再进一步调整政策的基准情景推演，到2070年，全球政府净债务中位数将从目前的占GDP约44%大幅跃升至186%。 其中，新兴市场面临的财政压力尤为严峻，其债务中位数预计将攀升至GDP的211%；相比之下，发达经济体",
+     "source": "东方财富资讯",
+     "zh": "标普推演2070全球账本：逾75%国家主权债券将沦为“垃圾级”！"
     }
    ]
   },

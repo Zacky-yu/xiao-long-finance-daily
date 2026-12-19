@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/19 23:32:13",
+ "generated_at": "2026/12/19 23:52:09",
  "recent_days": 7,
  "industries": [
   {
@@ -8,14 +8,6 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
-    {
-     "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
-     "link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
-     "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
-     "summary": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websites, analyzing data, managing notes, building apps, and generating videos.",
-     "source": "KDnuggets",
-     "zh": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing"
-    },
     {
      "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
      "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
@@ -105,14 +97,6 @@
      "zh": "OpenAI adds live video chat to ChatGPT"
     },
     {
-     "title": "The Data Scientist Who Never Built a Model",
-     "link": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
-     "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
-     "summary": "SQL, statistics, and clear metrics answer many business questions without machine learning.",
-     "source": "KDnuggets",
-     "zh": "The Data Scientist Who Never Built a Model"
-    },
-    {
      "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
      "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
      "pubDate": "Fri, 18 Dec 2026 14:43:28 +0000",
@@ -177,14 +161,6 @@
      "zh": "2027，超级智能之年：新智元英雄帖"
     },
     {
-     "title": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
-     "link": "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict",
-     "pubDate": "Fri, 18 Dec 2026 13:00:00 +0000",
-     "summary": "The AI coding tool space has never been more crowded, and for data scientists, picking the wrong one costs real time. Here’s a direct comparison of the three leading contenders in 2026.",
-     "source": "KDnuggets",
-     "zh": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict"
-    },
-    {
      "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
      "link": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
      "pubDate": "Fri, 18 Dec 2026 11:58:44 +0000",
@@ -247,6 +223,30 @@
      "summary": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA. The post Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models appeared first on MarkTechPost .",
      "source": "MarkTechPost",
      "zh": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models"
+    },
+    {
+     "title": "当AI读懂业务对话：企业工作流智能体如何走进业务现场",
+     "link": "https://zhidx.com/p/621467.html",
+     "pubDate": "Fri, 18 Dec 2026 16:18:52 +0800",
+     "summary": "智东西 作者 | 李水青 编辑 | 漠影 数万场对话背后，藏着多少服务漏洞和经营机会？ 每天早上，某大型快递企业的客服主管都要从一堆通话记录里寻找答案。哪些快递员服务不到位？哪些站点频繁出现揽收异常？他需要从海量通话记录中抽取样本，逐条核对、记录和归类，才能大致还原业务现场。即使如此，也难免遗漏问题。 这也是企业AI落地面临的一道现实难题。全球知名客户体验智能服务商CallMiner发布的《2025 客户体验（CX）行业全景报告》显示，96%的客户体验管理者认为AI至关重要，但仍有 42%的企业依靠人工分析客户数据。 麦肯锡2026年研究也指出，只有 7%的企业实现了AI全面规模化应用，数据准",
+     "source": "智东西",
+     "zh": "当AI读懂业务对话：企业工作流智能体如何走进业务现场"
+    },
+    {
+     "title": "How we built Intelligent UI in ChatGPT",
+     "link": "https://openai.com/index/how-we-built-intelligent-ui",
+     "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
+     "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+     "source": "OpenAI",
+     "zh": "How we built Intelligent UI in ChatGPT"
+    },
+    {
+     "title": "Introducing GPT-Live-1.2 with full-duplex video",
+     "link": "https://openai.com/index/introducing-gpt-live-1-2",
+     "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
+     "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+     "source": "OpenAI",
+     "zh": "Introducing GPT-Live-1.2 with full-duplex video"
     }
    ]
   },
@@ -1297,6 +1297,14 @@
    "total": 6,
    "items": [
     {
+     "title": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
+     "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
+     "pubDate": "Sat, 19 Dec 2026 15:41:30 +0000",
+     "summary": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
+     "source": "Space.com",
+     "zh": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try"
+    },
+    {
      "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
      "pubDate": "Sat, 19 Dec 2026 15:07:51 +0000",
@@ -1375,14 +1383,6 @@
      "summary": "Denis Villeneuve's trilogy capper is mostly convincing and keeps things agile, but it’s the loosest adaptation of the source material so far.",
      "source": "Space.com",
      "zh": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book"
-    },
-    {
-     "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
-     "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
-     "pubDate": "Fri, 18 Dec 2026 21:02:34 +0000",
-     "summary": "On Dec. 18, 1999, NASA launched its flagship Terra satellite into Earth's orbit to collect data about Earth's changing climate. Here's why it mattered.",
-     "source": "Space.com",
-     "zh": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space"
     },
     {
      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
@@ -1753,12 +1753,52 @@
    "total": 18,
    "items": [
     {
+     "title": "Q&A with Axa CEO Thomas Buberl on AI&apos;s impact on his insurance company and the insurance industry, why using Chinese models may become \"unavoidable\", and more (Lee Harris/Financial Times)",
+     "link": "https://www.techmeme.com/261219/p11#a261219p11",
+     "pubDate": "Sat, 19 Dec 2026 10:40:02 -0500",
+     "summary": "Lee Harris / Financial Times : Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become &ldquo;unavoidable&rdquo;, and more &nbsp; &mdash;&nbsp; Thomas Buberl signals openness to Chinese models and argues the technology co",
+     "source": "Techmeme",
+     "zh": "Q&A with Axa CEO Thomas Buberl on AI&apos;s impact on his insurance company and the insurance industry, why using Chinese models may become \"unavoidable\", and more (Lee Harris/Financial Times)"
+    },
+    {
+     "title": "AI 无法帮助人类完成权力的最优解",
+     "link": "https://www.huxiu.com/article/4914969.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 23:23:26 +0800",
+     "summary": "本文来自微信公众号： 载堉视界 ，作者：载堉视界 最近在医院照顾老人，反倒空出了一整段能安静想事情的时间。刚好赶上G20：先看完多国之间那几轮博弈，又翻了会后各家的政策宣发和对外会议纪要，越看越眼熟，就想起了中国的《大明王朝1566》、英国的《是，大臣》和美国的《纸牌屋》。把这三部剧并排摆着，几乎可以镜像地照见当下全球的权力与政治博弈。 也因为我自己现在在做AI相关的工作，这个镜像很自然地把问题推到我面前：如果AI进到这套系统里，能不能帮我们找到权力的最优解？ 和全球顶尖的几个大模型推演了几天后，我的结论是不能——在权力这个层面，AI进来了，也无法帮我们完成那个最优解。不过我需要说明的是：这不",
+     "source": "虎嗅",
+     "zh": "AI 无法帮助人类完成权力的最优解"
+    },
+    {
      "title": "覆铜板涨价，钱被谁拿走了",
      "link": "https://www.huxiu.com/article/4914974.html?f=rss",
      "pubDate": "Sat, 19 Dec 2026 23:20:38 +0800",
      "summary": "本文来自微信公众号： 产业潮汐局 ，作者：战国财经 产业潮汐局·AI材料链｜2026年12月12日 台光电2026年三季度营收608.8亿台币，同比+142.1%；毛利229.5亿，同比+203%。 南亚塑胶同期毛利从53.2亿涨到234.0亿，多了180.8亿。按毛利增量算，南亚比台光电多赚27亿。 一家是这轮AI覆铜板行情里最亮的公司，另一家是做铜箔和玻纤布的老牌综合厂。涨价的钱，到底被谁拿走了？ 先给判断：这不是零和分账——九家公司的毛利率全在涨；但增量也没有平均分，它沿着\"扩产最慢、认证最难\"的环节沉淀。看弹性，最薄的那层修复最猛；看份额，上游和高端拿走得最多。 一、先看九家：全链毛利",
      "source": "虎嗅",
      "zh": "覆铜板涨价，钱被谁拿走了"
+    },
+    {
+     "title": "马斯克：二手特斯拉价格正上涨，已停产的 Model S/X 未来或比新车还贵",
+     "link": "https://www.ithome.com/1/044/629.htm",
+     "pubDate": "Sat, 19 Dec 2026 15:19:39 GMT",
+     "summary": "IT之家 12 月 19 日消息，特斯拉 CEO 马斯克今日发文称，二手特斯拉的价格正在快速上涨。其猜测，搭载 AI4 系统的 Model S 或 X 最终会超过其新车时的原价，因为它们已不再生产。一辆状况良好的原版特斯拉 Roadster 价格高于其新车价格。 今年 5 月，特斯拉确认将在 2026 年第二季度结束 Model S 与 Model X 生产，这 2 款自 2012 年以来的旗舰车型正式退场。 上市十余载后，这两款初代旗舰轿车与 SUV 平台正式走到了生命周期的终点。全新 Model S 与 Model X 已停止生产，定制订单也在 4 月初悄然关停。 Model S 于 20",
+     "source": "IT之家",
+     "zh": "马斯克：二手特斯拉价格正上涨，已停产的 Model S/X 未来或比新车还贵"
+    },
+    {
+     "title": "神舟战神 T10 游戏本新增 i7-13650HX + RTX 5070Ti 配置：16GB 内存 +1TB SSD，首发 10999 元",
+     "link": "https://www.ithome.com/1/044/628.htm",
+     "pubDate": "Sat, 19 Dec 2026 15:19:12 GMT",
+     "summary": "IT之家 12 月 19 日消息，神舟电脑京东自营店新上架了一款搭载英特尔酷睿 i7-13650HX 处理器 + RTX 5070Ti 显卡的战神 T10 游戏本，定价为 10999 元。 京东 神舟（HASEE）战神 T10 16 英寸游戏本笔记本电脑 (i7-13650HX &nbsp;RTX 5070Ti 16G 1TB 180HZ) 10999 元 直达链接 英特尔酷睿 i7-13650HX 处理器采用 intel 7 制程，为 14 核心 20 线程设计（6 个性能核 + 8 个能效核），最大睿频频率 4.9GHz，配备 24MB L3 高速缓存，性能释放约 120W。 该机配备 N",
+     "source": "IT之家",
+     "zh": "神舟战神 T10 游戏本新增 i7-13650HX + RTX 5070Ti 配置：16GB 内存 +1TB SSD，首发 10999 元"
+    },
+    {
+     "title": "NEXON《洛奇英雄传：反抗命运》预告片发布：2027 年 1 月 7 日开启公测",
+     "link": "https://www.ithome.com/1/044/627.htm",
+     "pubDate": "Sat, 19 Dec 2026 15:10:11 GMT",
+     "summary": "IT之家 12 月 19 日消息，NEXON 于 12 月 18 日发布了《洛奇英雄传：反抗命运》公测预告片，宣布游戏将于 2027 年 1 月 7 日 11:00 开启公测，持续至 1 月 14 日 16:59，面向 PC 和 PS5 玩家开放，并支持跨平台联机。 此次公开的预告片以游戏战斗场面为主，再次展示了即将开启的测试安排。此前，NEXON 已在 12 月 11 日举行的 The Game Awards 2026 颁奖典礼上公开该作预告片，并在片尾宣布后续将举行测试。 IT之家注：《洛奇英雄传：反抗命运》是 NEXON 基于《洛奇英雄传》开发的全新动作角色扮演游戏，背景设定在一个受凯尔",
+     "source": "IT之家",
+     "zh": "NEXON《洛奇英雄传：反抗命运》预告片发布：2027 年 1 月 7 日开启公测"
     },
     {
      "title": "我国建成世界最大规模强流质子超导直线加速器，CiADS 超导直线加速器全线真空贯通",
@@ -1817,42 +1857,10 @@
      "zh": "郑州短剧，一年散场"
     },
     {
-     "title": "BLG 连斩 4 支韩国队夺冠，《英雄联盟》S16 中国 LPL 纪录片《风起今朝》今日播出",
-     "link": "https://www.ithome.com/1/044/615.htm",
-     "pubDate": "Sat, 19 Dec 2026 14:39:27 GMT",
-     "summary": "IT之家 12 月 19 日消息，2026 全球总决赛 LPL 纪录片《风起今朝》今日 19:00 在B站上线播出， 该片记录了 LPL 赛区队伍在 2026 英雄联盟全球总决赛 中的征程，展现四支队伍一路的辗转起伏与团结突围。 IT之家注意到，《英雄联盟》2026 全球总决赛（S16）冠亚军决赛于 11 月 15 日落幕，来自中国 LPL 赛区的 BLG 战队以 3:1 的比分力克韩国 LCK 赛区的 GEN 战队， 连斩 4 支韩国队 ，勇夺《英雄联盟》S16 冠军。 BLG 战队今年再进 S 赛气势如虹，连斩 HLE、DK、T1、GEN 四支 LCK 赛区战队。先是在半决赛战胜 Fake",
-     "source": "IT之家",
-     "zh": "BLG 连斩 4 支韩国队夺冠，《英雄联盟》S16 中国 LPL 纪录片《风起今朝》今日播出"
-    },
-    {
-     "title": "先马推出平头哥 M2 MAX 海景房机箱：270° 无立柱设计，189 元",
-     "link": "https://www.ithome.com/1/044/614.htm",
-     "pubDate": "Sat, 19 Dec 2026 14:37:05 GMT",
-     "summary": "IT之家 12 月 19 日消息，先马平头哥 M2 MAX 海景版白色机箱已于京东开售，定价为 189 元。 这款机箱采用紧凑横向收窄设计，机身尺寸为 436×210×480mm，兼容立式 ATX、MATX、ITX 多种规格主板。机箱采用无立柱全景设计，实现 270° 超宽幅视野，正面与侧面玻璃形成零遮挡海景效果，能够完整展示内部 ARGB 灯效与装机作品。 散热配置方面，机箱共设置 9 个风扇位：顶板支持 3×120mm 或 2×140mm 风扇，可兼容 240/280/360mm 水冷；后板支持 1×120mm 风扇与 120mm 水冷；主机板配备 3×120mm 风扇位，电源仓区域设置 ",
-     "source": "IT之家",
-     "zh": "先马推出平头哥 M2 MAX 海景房机箱：270° 无立柱设计，189 元"
-    },
-    {
-     "title": "华为鸿蒙 HarmonyOS 再度颁奖，IT之家大魔导上台",
-     "link": "https://www.ithome.com/1/044/613.htm",
-     "pubDate": "Sat, 19 Dec 2026 14:35:44 GMT",
-     "summary": "IT之家 12 月 19 日消息，华为鸿蒙 Meet WITH HarmonyOS 圈层开发者年度论坛于今日（12 月 19 日）在湖北武汉举行， IT之家荣获 2026 年度「最佳体验打磨奖」 ！ IT之家 App 开发者 王志（大魔导） 登上领奖台，看看这帅气的面庞，用心做好产品的都是大帅哥。[可爱滑稽] 本次获奖，是华为鸿蒙对IT之家在鸿蒙应用体验优化、细节打磨及产品品质提升等方面付出的充分肯定。 早在 2021 年的华为鸿蒙 2.0 时代，IT之家就率先踏入了鸿蒙开发者行列。 大魔导于 2021 年 6 月 1 日创建了 ithome_hos 文件夹 。历经 20 多天开发、16 天审",
-     "source": "IT之家",
-     "zh": "华为鸿蒙 HarmonyOS 再度颁奖，IT之家大魔导上台"
-    },
-    {
-     "title": "日本车重税：两吨线针对的不是比亚迪，是“把车做大”",
-     "link": "https://www.huxiu.com/article/4914971.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 22:35:41 +0800",
-     "summary": "本文来自微信公众号： 产业潮汐局 ，作者：战国财经 12月17日，日本自民党税制调查会就2027年度税制改正作出方向性决定：从2028年10月1日起，对首次登记或首次受检的自用纯电、插混、混动和燃料电池乘用车，按车重征收汽车税。方案拟纳入12月18日汇总的执政党税制改正大纲，之后还要经过国会审议。 新税设9个重量档，年税额从2.7万日元到8.78万日元。 1000公斤及以下2.7万日元。 1000公斤至2吨每250公斤一档，每档加3200日元。 2吨档3.98万日元；一过2吨，年税额跳到4.7万日元，每年多交7200日元。 超过2750公斤封顶8.78万日元。 同一套税档里，比亚迪海豹比特斯拉",
-     "source": "虎嗅",
-     "zh": "日本车重税：两吨线针对的不是比亚迪，是“把车做大”"
-    },
-    {
      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
      "link": "https://twitter.com/mark_k/status/2134189805395120497",
      "pubDate": "Sat, 19 Dec 2026 14:06:24 +0000",
-     "summary": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 115 # Comments: 37",
+     "summary": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 182 # Comments: 60",
      "source": "Hacker News",
      "zh": "Anthropic is becoming one of the greatest threats to scientific freedom"
     },
@@ -1860,7 +1868,7 @@
      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
      "pubDate": "Sat, 19 Dec 2026 13:39:22 +0000",
-     "summary": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 67 # Comments: 53",
+     "summary": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 78 # Comments: 61",
      "source": "Hacker News",
      "zh": "Former employees say OpenAI and Anthropic prioritized winning over safety"
     },
@@ -1884,7 +1892,7 @@
      "title": "The Wastefulness of Tech",
      "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
      "pubDate": "Sat, 19 Dec 2026 13:30:02 +0000",
-     "summary": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 169 # Comments: 96",
+     "summary": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 195 # Comments: 104",
      "source": "Hacker News",
      "zh": "The Wastefulness of Tech"
     },
@@ -1983,14 +1991,6 @@
      "summary": "工厂建起来之后，让这个体系创造的财富更充分地走进普通人的生活，既是发展的目的，也是下一阶段发展的基础",
      "source": "钛媒体",
      "zh": "消费税改革背后，一套延续数十年的发展逻辑正在改变"
-    },
-    {
-     "title": "在欧洲，亚马逊开始学习拼多多",
-     "link": "https://www.tmtpost.com/8246313.html",
-     "pubDate": "Sat, 19 Dec 2026 17:45:55 +0800",
-     "summary": "显性佣金砍半，亚马逊打算靠什么把钱赚回来？",
-     "source": "钛媒体",
-     "zh": "在欧洲，亚马逊开始学习拼多多"
     }
    ]
   },
@@ -2000,6 +2000,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Why new electric toothbrushes now include Bluetooth",
+     "link": "https://www.engadget.com/2345221/why-new-electric-toothbrush-include-bluetooth/",
+     "pubDate": "Sat, 19 Dec 2026 15:30:00 +0000",
+     "summary": "Bluetooth electric toothbrushes promise better brushing through a companion app. Here's what the feature adds and who might want to pay for it.",
+     "source": "Engadget",
+     "zh": "Why new electric toothbrushes now include Bluetooth"
+    },
     {
      "title": "Tesla may restrict Supercharger access for drivers who skip the virtual queue",
      "link": "https://www.engadget.com/2351392/tesla-restricts-supercharger-access-drivers-who-skip-virual-queue/",
@@ -2047,14 +2055,6 @@
      "summary": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect Apple devices at work. Over 45,000 organ",
      "source": "9to5Mac",
      "zh": "Apple @ Work: Exhibitly turns iPhone text messages into court-ready PDFs on your Mac"
-    },
-    {
-     "title": "Why does iOS 27 take up so much storage? (And how to clear space)",
-     "link": "https://www.engadget.com/2345205/why-ios-27-take-up-so-much-storage-how-clear-space/",
-     "pubDate": "Sat, 19 Dec 2026 14:15:00 +0000",
-     "summary": "iOS 27 introduced a bunch of welcome improvements and great new features, but takes up a chunk of extra storage in return. This is what's going on.",
-     "source": "Engadget",
-     "zh": "Why does iOS 27 take up so much storage? (And how to clear space)"
     },
     {
      "title": "Abby’s 2026 Photo of the Year: The shot that showed me what I want to make",
@@ -2249,12 +2249,36 @@
    "total": 13,
    "items": [
     {
+     "title": "中国建成世界最大规模强流质子超导直线加速器",
+     "link": "https://finance.eastmoney.com/news/1353,202612193959790092.html",
+     "pubDate": "Sat, 19 Dec 2026 23:30:43 +0800",
+     "summary": "记者19日从中国科学院近代物理研究所获悉，由该所承担建设的国家重大科技基础设施——加速器驱动嬗变研究装置(CiADS)近日迎来里程碑节点，其超导直线加速器顺利实现4K液氦低温下真空全线贯通，标志着世界上最大规模的强流质子超导直线加速器建成。 CiADS超导直线加速器本次全线真空贯通，加速器所有超导加速单元、束流管道、配套泵组与测量设备完成精准对接，整体达到超高真空低温运行指标，是中国在大型超导加速器研制领域自主创新的又一标志性成果。 图为CiADS超导直线加速器隧道。(中国科学院近代物理研究所供图) 中国科学院近代物理研究所介绍，该所直线加速器团队持续推进超导加速器行业标准化技术体系建设，攻克",
+     "source": "东方财富股票",
+     "zh": "中国建成世界最大规模强流质子超导直线加速器"
+    },
+    {
+     "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+     "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 15:30:00 GMT",
+     "summary": "“He’s promised to pay me back in full by the end of March.”",
+     "source": "MarketWatch",
+     "zh": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
+    },
+    {
      "title": "FAA looking at greater AI role for air traffic control: report",
      "link": "https://seekingalpha.com/news/4684844-faa-looking-greater-ai-role-air-traffic-control?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 19 Dec 2026 10:26:23 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "FAA looking at greater AI role for air traffic control: report"
+    },
+    {
+     "title": "宇通客车拟6.82亿元购买宇通商用车100%股权，拓展新能源重轻卡市场",
+     "link": "https://finance.eastmoney.com/news/11219,202612193959790180.html",
+     "pubDate": "Sat, 19 Dec 2026 23:20:16 +0800",
+     "summary": "12月19日， 宇通客车 公告（600066.SH）称，拟以自有资金 6.82 亿元 购买控股股东宇通集团所持 宇通 商用车 100% 股权 。本次交易构成关联交易，不构成重大资产重组，无须提交股东会审议。完成交割后，宇通 商用车 将成为 宇通客车 全资子公司并纳入合并报表。 据悉，宇通 商用车 主营 新能源 重卡、 新能源 轻卡产品的研发、制造与销售，在该领域已形成一定的技术积累和市场基础；其子公司业务涵盖 电池 、电机、电控、 充电桩 等 新能源 关键零部件，与公司在新能源商用车产业链上高度互补。 近年来，宇通商用车整体经营稳健。 2025年实现营收64.78亿元，净利润1.89亿元 。2",
+     "source": "东方财富股票",
+     "zh": "宇通客车拟6.82亿元购买宇通商用车100%股权，拓展新能源重轻卡市场"
     },
     {
      "title": "最高检严打骗保与欠薪：前三季度3200余人涉医保骗保被诉，帮助超1.2万人追回欠薪1.5亿余元",
@@ -2337,22 +2361,6 @@
      "zh": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI"
     },
     {
-     "title": "特朗普：美中关系有史以来最好",
-     "link": "https://finance.eastmoney.com/news/1959,202612193959789872.html",
-     "pubDate": "Sat, 19 Dec 2026 22:51:49 +0800",
-     "summary": "当地时间12月18日，美国总统特朗普在海湖庄园表示，美中两国的关系“是有史以来最好的”。特朗普还表示，和中国关系好“是好事而不是坏事”。（央视新闻） （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "特朗普：美中关系有史以来最好"
-    },
-    {
-     "title": "美学者：厄尔尼诺不仅仅是气候问题",
-     "link": "https://finance.eastmoney.com/news/1351,202612193959789132.html",
-     "pubDate": "Sat, 19 Dec 2026 22:50:52 +0800",
-     "summary": "世界气象组织近日发布的报告显示，当前世界正在经历的厄尔尼诺是自1950年有现代观测记录以来最强的一次，其强度已经超出了世界气象组织等级划分的“上限”，被称为“ 最强厄尔尼诺” 。目前，本轮厄尔尼诺已对世界多地的天气和气候产生重大影响。 当全球目光聚焦于极端天气的破坏力时，气候问题背后的政治经济学逻辑往往被忽视。 美国哥伦比亚大学教授石天傑（ Satyajit Bose ） 在接受总台环球资讯记者视频专访时表示，气候问题始终存在，我们必须加强应对。但厄尔尼诺带来的灾难性后果，尤其是对发展中国家产生的气候冲击，并非是单纯的气候问题，也有着很深的历史与政治背景，与世界经济和金融体系的结构也密切相关。",
-     "source": "东方财富股票",
-     "zh": "美学者：厄尔尼诺不仅仅是气候问题"
-    },
-    {
      "title": "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here’s what may be on the table",
      "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
      "pubDate": "Sat, 19 Dec 2026 14:30:01 GMT",
@@ -2377,12 +2385,12 @@
      "zh": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up"
     },
     {
-     "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
-     "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 14:00:00 GMT",
-     "summary": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
-     "source": "MarketWatch",
-     "zh": "The economy is beset by high inflation and an AI backlash. Will the new year be better?"
+     "title": "从一吨纸板到一条鱼 银行也关心企业的碳排放",
+     "link": "http://www.eeo.com.cn/2026/1219/1132829.shtml",
+     "pubDate": "Sat, 19 Dec 2026 21:23:51 +0800",
+     "summary": "从一条鱼到一个纸箱，再到新能源材料工厂……各行各业都在推进绿色转型。作为资金提供方的银行，也开始关心企业的碳排放了。",
+     "source": "经济观察网",
+     "zh": "从一吨纸板到一条鱼 银行也关心企业的碳排放"
     },
     {
      "title": "Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM",
@@ -2409,6 +2417,14 @@
      "zh": "12月19日晚间央视新闻联播要闻集锦"
     },
     {
+     "title": "XT-6之外，萨洛蒙下一阶段增长靠什么？",
+     "link": "http://www.eeo.com.cn/2026/1219/1132810.shtml",
+     "pubDate": "Sat, 19 Dec 2026 20:10:00 +0800",
+     "summary": "在跑鞋业务上，萨洛蒙下一步的发力方向是构建覆盖多场景的跑鞋产品矩阵，形成越野跑、路跑、砾石跑等全地形跑步并线推进的布局。此外，萨洛蒙将服饰定为第二增长曲线。",
+     "source": "经济观察网",
+     "zh": "XT-6之外，萨洛蒙下一阶段增长靠什么？"
+    },
+    {
      "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog",
      "link": "https://seekingalpha.com/news/4684505-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 19 Dec 2026 07:05:23 -0500",
@@ -2431,6 +2447,14 @@
      "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
      "source": "CNBC",
      "zh": "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus"
+    },
+    {
+     "title": "谷歌DeepMind团队负责人突然辞职，“AI模型越来越善于欺骗”，迫切需要放慢开发并加快安全研究",
+     "link": "http://www.eeo.com.cn/2026/1219/1132808.shtml",
+     "pubDate": "Sat, 19 Dec 2026 19:52:22 +0800",
+     "summary": "中新经纬12月19日电 又一名谷歌工程师因担忧人工智能安全而辞职。 X平台截图 当地时间12月18日，谷歌DeepMind机制可解释性团队负责人Neel Nanda在X平台发文称，已从谷歌辞职，将加入METR_Evals，从事嵌入式对齐评估工作。 Neel Nanda表示：“我领导可解释性团队三年。我认为这个...",
+     "source": "经济观察网",
+     "zh": "谷歌DeepMind团队负责人突然辞职，“AI模型越来越善于欺骗”，迫切需要放慢开发并加快安全研究"
     },
     {
      "title": "谁能决定美国AI基建的成败？高盛点名数据中心建设关键州",
@@ -2463,30 +2487,6 @@
      "summary": "据新华社，美国国会参议院民主党领袖查克·舒默18日表示， 为人工智能（AI）设置监管护栏将是民主党在美新一届国会的“最高优先事项”，民主党计划在新一届国会履职初期推动相关立法。 舒默当天在介绍民主党新一届国会工作计划时说，民主党的参议院委员会负责人已开始研究相关立法方案， 拟在新一届国会履职后的前6个月内推动为AI设置有力的监管护栏 ，并推动限制数据中心扩张和降低电力成本等方面的立法。 舒默称，美国民众要求国会采取行动，相关立法有望获得两党支持；即使得不到共和党支持，民主党也将继续推动。这一表态意味着，AI监管在华盛顿的政策优先级明显上升，但新规能否执行仍取决于总统特朗普的态度，而他此前多次拒",
      "source": "华尔街见闻",
      "zh": "美民主党，拟在新一届国会优先推动AI监管立法"
-    },
-    {
-     "title": "泡泡玛特美国首家旗舰店来了！段永平现身 此前曾多次加仓其股票",
-     "link": "https://finance.eastmoney.com/news/1345,202612193959767468.html",
-     "pubDate": "Sat, 19 Dec 2026 19:13:44 +0800",
-     "summary": "当地时间12月18日， 泡泡玛特 第五大道旗舰店在美国纽约正式开业，这也是在美首家旗舰店。知名投资人段永平现身开业现场，与 泡泡玛特 创始人王宁共同参与剪彩仪式。截至目前， 泡泡玛特 已在美国开设超过100家门店，并将在明年继续加强品牌在美洲市场的影响力。 泡泡玛特供图 作为持续看好泡泡玛特的投资人，段永平年内多次加仓，并数度发表相关看多观点。 据港交所披露，今年5月25日，段永平 举牌 泡泡玛特，通过旗下H&H以约150港元/股买入982.32万股，持股比例升至5%以上；此后继续增持，9月1日增持100万股后比例由7.94%升至8.01%，持股约1.067亿股，为仅次于创始人王宁的第二大权益",
-     "source": "东方财富资讯",
-     "zh": "泡泡玛特美国首家旗舰店来了！段永平现身 此前曾多次加仓其股票"
-    },
-    {
-     "title": "美国住房短缺是个伪命题？两年盖出了够745万人住的房子，人口只增162万",
-     "link": "https://wallstreetcn.com/articles/3788511",
-     "pubDate": "Sat, 19 Dec 2026 19:09:22 +0800",
-     "summary": "美国房地产行业多年来一直宣称“住房短缺”，但这一说法正面临一组数字的反驳：2025至2026两年间，美国住房存量净增近300万套，按平均每套2.5人计算，足以容纳约745万人；而同期美国人口只增加了162万。 美国人口普查局12月17日公布的估计显示，截至2026年7月1日的12个月里，美国人口仅增长0.15%，即50.79万人，至3.4229亿人；净国际移民（迁入人数减迁出人数）数十年来首次转负，为-2.8万人。 人口增长接近停滞的同时，供应仍在快速累积：2027年美国住房存量预计再增约140万套，而人口预计只增18.2万人。 Wolf Street创始人Wolf Richter在最新文章中",
-     "source": "华尔街见闻",
-     "zh": "美国住房短缺是个伪命题？两年盖出了够745万人住的房子，人口只增162万"
-    },
-    {
-     "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
-     "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
-     "pubDate": "Sat, 19 Dec 2026 11:00:00 GMT",
-     "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
-     "source": "Financial Times",
-     "zh": "Iran stand-off threatens to derail US defence bill for first time in 65 years"
     }
    ]
   },

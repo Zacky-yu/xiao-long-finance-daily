@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/20 03:32:10",
+ "generated_at": "2026/12/20 03:52:18",
  "recent_days": 7,
  "industries": [
   {
@@ -511,7 +511,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 19 Dec 2026 18:52:00 +0000",
      "summary": "Venture capital firm Bessemer Venture Partners sees 2027 as a pivotal year for physical artificial intelligence and robotics, as companies seek to move beyond demonstrating new capabilities and put them to productive use in commercial environments. Talia Goldberg, a partner at Bessemer, has identifi",
      "source": "Robotics & Automation",
-     "zh": "Bessemer Venture Partners 确定了 2027 年三个物理人工智能和机器人趋势"
+     "zh": "Bessemer Venture Partners identifies three physical AI and robotics trends for 2027"
     },
     {
      "title": "China’s engineering advantage: How millions of engineers are transforming global manufacturing",
@@ -911,7 +911,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 19 Dec 2026 09:28:00 +0000",
      "summary": "Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV tubes performed best under the new metric, despite recording the ",
      "source": "pv magazine",
-     "zh": "新指标根据占地面积评估杆式太阳能性能"
+     "zh": "New metric assesses pole-mounted solar performance based on footprint"
     },
     {
      "title": "‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’",
@@ -1143,7 +1143,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 18:17:08 +0000",
      "summary": "The German government is looking to reimburse drugmakers, in a potential win for pharma companies that have been lobbying for the country to improve its drug pricing system. Germany revealed changes to how it pays ...",
      "source": "Endpoints News",
-     "zh": "德国采取措施提高药品市场对制药公司的吸引力"
+     "zh": "Germany takes a step to make its drug market more appealing to pharma companies"
     },
     {
      "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
@@ -1175,7 +1175,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 10:48:00 -0500",
      "summary": "BioPharma Dive has been tracking investment activity involving 26 prolific firms over the past six years. New visualizations show which investors have most frequently joined forces during that time.",
      "source": "BioPharma Dive",
-     "zh": "本周图表：哪些生物技术风险投资公司合作最多？"
+     "zh": "This week in charts: Which biotech VCs team up the most?"
     },
     {
      "title": "Behind the China-Sweden siRNA biotech that landed $8.7B in biobucks in six days",
@@ -1207,7 +1207,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 10:13:00 -0500",
      "summary": "Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. Elsewhere, Merck boosted the case for its cholesterol pill and Pfizer again tapped a vaccine technology from Novavax.",
      "source": "BioPharma Dive",
-     "zh": "Tenaya 卸下基因治疗工作； EyePoint 裁员更多"
+     "zh": "Tenaya to offload gene therapy work; EyePoint cuts more staff"
     },
     {
      "title": "Endpoints at JPM: How we're defining the biopharma agenda for 2027",
@@ -1311,7 +1311,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 19 Dec 2026 15:41:30 +0000",
      "summary": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
      "source": "Space.com",
-     "zh": "SpaceX 星舰 16 号航班实时更新：星舰准备周日发射、双着陆尝试"
+     "zh": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try"
     },
     {
      "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
@@ -1391,7 +1391,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 19:22:10 +0000",
      "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an init",
      "source": "NASA",
-     "zh": "NASA 将量子通信带上天空"
+     "zh": "NASA Takes Quantum Communications to Skies"
     },
     {
      "title": "Space Station Festivities",
@@ -1639,7 +1639,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 14:54:51 -0500",
      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
      "source": "BleepingComputer",
-     "zh": "侧通道攻击可能会将 1Password 保险库数据泄露到任何站点"
+     "zh": "Side-channel attack could leak 1Password vault data to any site"
     },
     {
      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
@@ -1695,7 +1695,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 14:00:00 GMT",
      "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
      "source": "Dark Reading",
-     "zh": "在攻击不断增加的情况下，小型企业需要更多政府支持"
+     "zh": "Amid Increasing Attacks, Small Businesses Need More Government Support"
     },
     {
      "title": "Microsoft Security Scan Triggered Major Azure Outage",
@@ -1762,6 +1762,14 @@ window.INDUSTRY_DATA = {
      "zh": "Seedance 2.6更强了，但HappyWan更香？"
     },
     {
+     "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+     "link": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+     "pubDate": "Sat, 19 Dec 2026 18:52:36 +0000",
+     "summary": "Article URL: https://www.youtube.com/watch?v=WBFmvjLVSio Comments URL: https://news.ycombinator.com/item?id=50968618 Points: 10 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]"
+    },
+    {
      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
      "link": "https://news.ycombinator.com/item?id=50968353",
      "pubDate": "Sat, 19 Dec 2026 18:29:30 +0000",
@@ -1773,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
      "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
      "pubDate": "Sat, 19 Dec 2026 18:23:30 +0000",
-     "summary": "Article URL: https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege Comments URL: https://news.ycombinator.com/item?id=50968279 Points: 33 # Comments: 6",
+     "summary": "Article URL: https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege Comments URL: https://news.ycombinator.com/item?id=50968279 Points: 40 # Comments: 11",
      "source": "Hacker News",
      "zh": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say"
     },
@@ -1781,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "Capitalism and Inefficient Consumption",
      "link": "https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html",
      "pubDate": "Sat, 19 Dec 2026 18:19:24 +0000",
-     "summary": "Article URL: https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html Comments URL: https://news.ycombinator.com/item?id=50968231 Points: 37 # Comments: 11",
+     "summary": "Article URL: https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html Comments URL: https://news.ycombinator.com/item?id=50968231 Points: 45 # Comments: 18",
      "source": "Hacker News",
      "zh": "Capitalism and Inefficient Consumption"
     },
@@ -1791,13 +1799,13 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 19 Dec 2026 18:00:00 +0000",
      "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
      "source": "TechCrunch",
-     "zh": "Xteink X4 Classic 是一款很棒的迷你阅读器，但它并不是真正没有干扰"
+     "zh": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free"
     },
     {
      "title": "Brilliant Computer Chip Diné Weaving",
      "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
      "pubDate": "Sat, 19 Dec 2026 17:58:06 +0000",
-     "summary": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 40 # Comments: 8",
+     "summary": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 42 # Comments: 10",
      "source": "Hacker News",
      "zh": "Brilliant Computer Chip Diné Weaving"
     },
@@ -1813,17 +1821,9 @@ window.INDUSTRY_DATA = {
      "title": "Are we over Electron yet?",
      "link": "https://areweoverelectronyet.com/",
      "pubDate": "Sat, 19 Dec 2026 17:52:01 +0000",
-     "summary": "Article URL: https://areweoverelectronyet.com/ Comments URL: https://news.ycombinator.com/item?id=50967898 Points: 43 # Comments: 18",
+     "summary": "Article URL: https://areweoverelectronyet.com/ Comments URL: https://news.ycombinator.com/item?id=50967898 Points: 52 # Comments: 23",
      "source": "Hacker News",
-     "zh": "我们已经结束 Electron 了吗？"
-    },
-    {
-     "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
-     "link": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
-     "pubDate": "Sat, 19 Dec 2026 17:41:49 +0000",
-     "summary": "Article URL: https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50967791 Points: 70 # Comments: 8",
-     "source": "Hacker News",
-     "zh": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis"
+     "zh": "Are we over Electron yet?"
     },
     {
      "title": "为什么汽车上的塑料件越来越多？",
@@ -2002,6 +2002,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "You can build a working 3D printer almost entirely from Lego bricks",
+     "link": "https://www.engadget.com/2345277/lego-brick-3d-printer-diy-github-project/",
+     "pubDate": "Sat, 19 Dec 2026 19:30:00 +0000",
+     "summary": "University student Adam Turaj built a working 3D printer for under $200, using just $30 of Lego bricks for the frame. See how to build your own.",
+     "source": "Engadget",
+     "zh": "You can build a working 3D printer almost entirely from Lego bricks"
+    },
+    {
      "title": "6 Windows security settings you should check immediately",
      "link": "https://www.engadget.com/2345276/windows-security-settings-you-should-check/",
      "pubDate": "Sat, 19 Dec 2026 19:15:00 +0000",
@@ -2048,14 +2056,6 @@ window.INDUSTRY_DATA = {
      "summary": "Your coordinates are embedded into your photos, but you can wipe them clean.",
      "source": "Engadget",
      "zh": "How your phone's photos reveal your location through metadata"
-    },
-    {
-     "title": "6 Subaru Trailseeker features we wish every car had",
-     "link": "https://www.engadget.com/2343104/subaru-trailseeker-features-wish-every-car-had/",
-     "pubDate": "Sat, 19 Dec 2026 18:00:00 +0000",
-     "summary": "Subaru's 2026 Trailseeker has a lot of technical features we demand to see in other cars.",
-     "source": "Engadget",
-     "zh": "6 Subaru Trailseeker features we wish every car had"
     },
     {
      "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
@@ -2250,6 +2250,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+     "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 19:31:00 GMT",
+     "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+     "source": "MarketWatch",
+     "zh": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA"
+    },
+    {
+     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+     "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 19:31:00 GMT",
+     "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+     "source": "MarketWatch",
+     "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
+    },
+    {
      "title": "儿童手表该做加法还是减法 《儿童手表安全技术要求》明年落地 AI功能受监管",
      "link": "https://hk.eastmoney.com/news/11362,202612203959791848.html",
      "pubDate": "Sun, 20 Dec 2026 02:50:07 +0800",
@@ -2378,28 +2394,12 @@ window.INDUSTRY_DATA = {
      "zh": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
     },
     {
-     "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
-     "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 15:00:00 GMT",
-     "summary": "How to prepare your kids for those pervasive consumer installment loans.",
-     "source": "MarketWatch",
-     "zh": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money"
-    },
-    {
      "title": "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here’s what may be on the table",
      "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
      "pubDate": "Sat, 19 Dec 2026 14:30:01 GMT",
      "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
      "source": "CNBC",
      "zh": "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here’s what may be on the table"
-    },
-    {
-     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 14:30:00 GMT",
-     "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
-     "source": "MarketWatch",
-     "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
     },
     {
      "title": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/19 10:29:50",
+ "generated_at": "2026/12/19 10:38:13",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "US adds Taiwanese firms and Megaspeed's Indonesian arm to Entity List after Senate hearing",
+     "link": "https://www.digitimes.com/news/a20261219VL200/entity-list-taiwan-nvidia-cloud-ubitus.html",
+     "pubDate": "Sat, 19 Dec 2026 02:31:39 GMT",
+     "summary": "The US Commerce Department's Bureau of Industry and Security (BIS) has added 47 entities across 12 destinations to its Entity List, including three Japan-based companies and Megaspeed International's Indonesian unit, under a rule that took effect on December 18, 2026.",
+     "source": "DIGITIMES",
+     "zh": "参议院听证会后，美国将台湾公司和 Megaspeed 印度尼西亚子公司列入实体名单"
+    },
+    {
      "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
      "link": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
      "pubDate": "Sat, 19 Dec 2026 01:00:00 +0000",
@@ -303,15 +311,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 19 Dec 2026 00:17:48 GMT",
      "summary": "China's longstanding dominance over the critical raw materials underpinning the world's manufacturing ecosystems has exposed structural vulnerabilities across increasingly sophisticated industrial supply chains, compelling the European Union to explore alternative pathways toward material autonomy.",
      "source": "DIGITIMES",
-     "zh": "欧洲利用电子垃圾来挑战中国的关键矿产主导地位，但处理仍然是瓶颈"
-    },
-    {
-     "title": "Samsung reportedly plans faster V8, V9 NAND amid V10 investment delays",
-     "link": "https://www.digitimes.com/news/a20261216VL219/samsung-nand-investment-equipment-technology.html",
-     "pubDate": "Sat, 19 Dec 2026 00:17:30 GMT",
-     "summary": "Samsung Electronics is reportedly developing faster versions of its eighth- and ninth-generation NAND flash chips to meet demand for high-performance storage as large-scale investment in its next-generation V10 NAND faces delays.",
-     "source": "DIGITIMES",
-     "zh": "据报道，三星计划在 V10 投资延迟的情况下推出更快的 V8、V9 NAND"
+     "zh": "欧洲利用电子废物来挑战中国的关键矿产主导地位，但加工仍然是瓶颈"
     },
     {
      "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
@@ -327,7 +327,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 23:20:02 +0000",
      "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace",
      "source": "Semiconductor Engineering",
-     "zh": "用于半导体制造中根本原因分析的代理人工智能（Google、Micron）"
+     "zh": "用于半导体制造中根本原因分析的代理 AI（Google、Micron）"
     },
     {
      "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
@@ -807,7 +807,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 21:03:48 +0000",
      "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
      "source": "TechCrunch Transport",
-     "zh": "大众分拆公司 Scout Motors 将为美国市场生产越野奥迪"
+     "zh": "大众汽车分拆公司 Scout Motors 将为美国市场生产越野奥迪"
     },
     {
      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
@@ -863,7 +863,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 19 Dec 2026 02:05:10 +0000",
      "summary": "When most people hear the phrase “5-star safety rating,” they picture a showroom window sticker or a crash-test dummy colliding with a barrier. Physical crashworthiness is certainly a critical foundation of safety—and 100% of Waymo’s commercial fleet is built on vehicle platforms awarded top ratings",
      "source": "CleanTechnica",
-     "zh": "超越碰撞测试：“五星级安全组织”的实际含义"
+     "zh": "超越碰撞测试：成为“五星级安全组织”的实际意义"
     },
     {
      "title": "Sierra Club Condemns Trump Administration’s Weakened Pollution Standards for Heavy-Duty Trucks",
@@ -965,7 +965,7 @@ window.INDUSTRY_DATA = {
      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
      "link": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
      "pubDate": "Fri, 18 Dec 2026 11:12:41 -0500",
-     "summary": "The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
+     "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
      "source": "Utility Dive",
      "zh": "纽约州和其他州就 $1.22B 海上风电回购案起诉特朗普政府"
     },
@@ -986,10 +986,10 @@ window.INDUSTRY_DATA = {
      "zh": "德国联邦参议院批准 2027 年可再生能源法和电网一揽子计划"
     },
     {
-     "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
+     "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
      "link": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
      "pubDate": "Fri, 18 Dec 2026 10:13:01 -0500",
-     "summary": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Backed by Google, it&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
+     "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
      "source": "Utility Dive",
      "zh": "具有碳捕获功能的大型天然气工厂开始建设，这可能是美国首个"
     },
@@ -1167,7 +1167,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 15:45:08 +0000",
      "summary": "A relatively small China-Sweden biotech pulled off an impressive feat in the span of six days this month: signing two sprawling pharma alliances that could pay out as much as $8.7 billion in biobucks across ...",
      "source": "Endpoints News",
-     "zh": "中国-瑞典 siRNA 生物技术公司在六天内获得 $8.7B 生物币的背后"
+     "zh": "中国-瑞典 siRNA 生物技术在六天内获得 $8.7B 生物币的背后"
     },
     {
      "title": "CDC director announces some laid-off employees are returning to agency",
@@ -1343,7 +1343,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 20:51:42 +0000",
      "summary": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
      "source": "Space.com",
-     "zh": "SpaceX 将于 12 月 20 日几点发射 Starship Flight 16 进行双着陆测试？ （完整任务时间表）"
+     "zh": "SpaceX将于12月20日什么时候发射Starship Flight 16进行双着陆测试？ （完整任务时间表）"
     },
     {
      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
@@ -1399,7 +1399,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 16:11:42 +0000",
      "summary": "In June, Payload Managing Editor Jacqueline Feldscher shadowed NASA Administrator Jared Isaacman for a day to learn more about his mission selling Artemis and the next era of human space exploration to the American people. The post LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ appeared fi",
      "source": "Payload",
-     "zh": "《生活》摘录：艾萨克曼“不是来这里烧毁一切的”"
+     "zh": "《生活》摘录：艾萨克曼“不是来烧毁一切的”"
     },
     {
      "title": "EIC: Earth Science Technology Office",
@@ -1439,7 +1439,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 01:29:56 +0000",
      "summary": "NASA outlined more details on Artemis, the Moon Base, and Mars missions— highlighting gaps in the tech and data needed to reach those goals. The post NASA Shares Details of its Moon Base Buildout Plan appeared first on Payload .",
      "source": "Payload",
-     "zh": "美国宇航局分享其月球基地建设计划的详细信息"
+     "zh": "美国宇航局分享其月球基地建设计划的细节"
     },
     {
      "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
@@ -1455,7 +1455,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
      "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch… The post Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "阿丽亚娜 6 号取消了与 MetOp-SGB1 气象卫星一起发射的计划"
+     "zh": "阿丽亚娜 6 取消了与 MetOp-SGB1 气象卫星一起发射的计划"
     },
     {
      "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
@@ -1703,7 +1703,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 06:24:48 -0500",
      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
      "source": "BleepingComputer",
-     "zh": "新梭子鱼 ESG 漏洞被利用于零日攻击"
+     "zh": "新梭子鱼 ESG 漏洞在零日攻击中被利用"
     },
     {
      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
@@ -1754,6 +1754,70 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Epic 游戏商店突然下架游戏《幻兽帕鲁》，联动《堡垒之夜》活动也被叫停",
+     "link": "https://www.ithome.com/1/044/401.htm",
+     "pubDate": "Sat, 19 Dec 2026 02:36:51 GMT",
+     "summary": "IT之家 12 月 19 日消息，据 IGN 报道，Epic 游戏商店近日突然下架了游戏《幻兽帕鲁（Palworld）》，同时取消了该作与《堡垒之夜（Fortnite）》的联动活动。 按照原定安排，玩家只要在《幻兽帕鲁》12 月 15 日登陆 Epic 游戏商城后至 12 月 17 日期间购买游戏，即可免费在《堡垒之夜》获得 Depresso 皮肤及对应表情动作。 不过，Epic Games 目前已叫停该活动，并将《幻兽帕鲁》从商店下架，暂时无法购买 。 对此，Epic Games 表示，由于“‘自身操作失误’，平台无法兑现此前向玩家作出的联动奖励承诺，对于此前在《幻兽帕鲁》可购买期间完成购买",
+     "source": "IT之家",
+     "zh": "Epic 游戏商店突然下架游戏《幻兽帕鲁》，联动《堡垒之夜》活动也被叫停"
+    },
+    {
+     "title": "谷歌新模型，快到让人怀疑它没动脑子",
+     "link": "https://www.tmtpost.com/8246340.html",
+     "pubDate": "Sat, 19 Dec 2026 10:35:32 +0800",
+     "summary": "仅隔36天，谷歌又把自家模型淘汰了。",
+     "source": "钛媒体",
+     "zh": "谷歌新模型，快到让人怀疑它没动脑子"
+    },
+    {
+     "title": "尼日利亚物流时效波动下，备货与退货怎么平衡？",
+     "link": "https://www.baijing.cn/question/639520",
+     "pubDate": "Sat, 19 Dec 2026 02:35:30 +0000",
+     "summary": "我们做手机配件，主攻尼日利亚，团队12人，月出货约3000单，用Jumia和本地仓。最近拉各斯港清关平均拖到12天，本地派送妥投率从92%掉到78%，退货率升到9%，滞销库存压了40万。试过改空运补货、把退货集中到拉各斯仓二次质检再上架，但空运成本吃掉毛利，二次质检又慢。现在纠结：是按周小批量空运保时效，还是继续海运压成本、接受退货率？判断标准该看周转天数还是单件履约成本？",
+     "source": "白鲸出海",
+     "zh": "尼日利亚物流时效波动下，备货与退货怎么平衡？"
+    },
+    {
+     "title": "11 个程序员撑起微软 AI 王牌？前顾问拆台微软 CEO 纳德拉，他们只是做了面子工程",
+     "link": "https://www.ithome.com/1/044/400.htm",
+     "pubDate": "Sat, 19 Dec 2026 02:35:12 GMT",
+     "summary": "IT之家 12 月 19 日消息，科技媒体 Windows Latest 今天（12 月 19 日）发布博文， 报道称针对微软 CEO 萨蒂亚 · 纳德拉（Satya Nadella）所宣传的“11 人团队打造热门 Copilot Cowork”，遭到多名前微软员工反驳和吐槽。 在 12 月 8 日召开的股东大会上，微软 CEO 纳德拉再次把 Copilot Cowork 的 11 人团队当作公司所有团队的样板，称这支团队“效率极高、自主性极强”。 IT之家注：Copilot Cowork 是微软 Microsoft 365 Copilot 里的 AI 智能体，能替用户完成多步骤工作。用户只需",
+     "source": "IT之家",
+     "zh": "11 个程序员撑起微软 AI 王牌？前顾问拆台微软 CEO 纳德拉，他们只是做了面子工程"
+    },
+    {
+     "title": "研究显示《圣经》中的“伯利恒之星”实际可能并非真实天文现象，而是“叙事演绎元素”",
+     "link": "https://www.ithome.com/1/044/399.htm",
+     "pubDate": "Sat, 19 Dec 2026 02:28:20 GMT",
+     "summary": "IT之家 12 月 19 日消息，据 space.com 报道，美国麻省理工学院（MIT）最新研究指出，《圣经》马太福音中记载的“伯利恒之星（Star of Bethlehem）”运动轨迹可能与自然天体的运行规律不符。这意味着，耶稣诞生故事中指引东方三博士前往伯利恒的这颗“圣诞之星”， 可能并非真实存在的恒星或其他天文现象，更可能只是“故事中的叙事演绎元素” 。 公开信息显示，伯利恒之星是基督教圣诞故事中的重要意象。根据《圣经》马太福音记载， 来自东方的三位博士（Magi）在观测到这颗星星后，从耶路撒冷前往伯利恒，并依靠它的指引找到刚刚诞生的耶稣 。 由于这一故事具有重要的教义意义，长期以来，",
+     "source": "IT之家",
+     "zh": "研究显示《圣经》中的“伯利恒之星”实际可能并非真实天文现象，而是“叙事演绎元素”"
+    },
+    {
+     "title": "尊界汽车召回计划公布：支持免费上门取送车、制动系统终身质保等",
+     "link": "https://www.ithome.com/1/044/398.htm",
+     "pubDate": "Sat, 19 Dec 2026 02:24:49 GMT",
+     "summary": "IT之家 12 月 19 日消息，工业和信息化部、中央网信办、市场监管总局联合调查组 19 日通报 关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况 。江淮汽车已对相关制动踏板总成支架进行了设计改进和试验验证，制定了尊界 V800 等车型召回方案，将履行召回法定义务。 博主 @我鸿 刚刚分享了尊界汽车召回的计划方案，IT之家附如下： 尊敬的尊界车主： 您好！尊界将按照备案的召回计划，为您更换优化后的制动踏板总成。尊界授权用户中心将于近期主动和您联系预约， 并为您提供免费上门取送车服务，赠送 20,000 App 积分作为代步补偿 。 您的爱车还将享有制动系统终身质保、2 年整车零部件包",
+     "source": "IT之家",
+     "zh": "尊界汽车召回计划公布：支持免费上门取送车、制动系统终身质保等"
+    },
+    {
+     "title": "文远知行启动右舵版 Robotaxi 自动驾驶出租车量产，首批车辆将面向新加坡及中国香港市场",
+     "link": "https://www.ithome.com/1/044/397.htm",
+     "pubDate": "Sat, 19 Dec 2026 02:22:27 GMT",
+     "summary": "IT之家 12 月 19 日消息，文远知行（WeRide）宣布，已启动右舵版 Robotaxi 自动驾驶出租车的量产工作。该车型基于与吉利远程合作打造的 GXR 车型开发，首批车辆将面向新加坡和中国香港市场。 据介绍，右舵版 GXR 针对靠左行驶地区的交通环境进行了专门调整，将驾驶座移至车辆右侧，同时把侧滑门调整至左侧，方便乘客从靠近路边的一侧上下车。新车还保留了无 B 柱设计，能够提供更宽敞的上下车开口，方便乘客进出。 尽管左右舵版本在车辆布局上有所区别，但两者共用硬件、软件以及文远知行端到端 AI 自动驾驶模型 。这种设计有助于减少针对不同市场重新开发车型所需的工程投入，加快产品在海外市场",
+     "source": "IT之家",
+     "zh": "文远知行启动右舵版 Robotaxi 自动驾驶出租车量产，首批车辆将面向新加坡及中国香港市场"
+    },
+    {
+     "title": "非营利组织呼吁谷歌开放关闭 AI 搜索功能权限，并推出插件帮你屏蔽 AI 概览",
+     "link": "https://www.ithome.com/1/044/396.htm",
+     "pubDate": "Sat, 19 Dec 2026 02:21:19 GMT",
+     "summary": "IT之家 12 月 19 日消息，谷歌本周与美国联邦贸易委员会（FTC）达成一项金额为 10 亿美元 （现汇率约合 67.1 亿元人民币） 的和解协议，承诺允许学校关闭 AI 功能，同时保留谷歌搜索的使用权限。 据外媒 TechCrunch 报道，数字权益保护非营利组织电子前沿基金会（EFF）呼吁谷歌 把同样的选择权交给所有用户 。在谷歌开放这一选项之前，EFF 先推出了一款能 屏蔽谷歌搜索 AI 概览 的浏览器扩展程序。 当地时间 17 日，EFF 批评谷歌大力推动 AI 与搜索服务融合，称此举是 典型的“垄断企业自我优待”行为 。在 EFF 看来，谷歌试图借助旗下庞大的搜索引擎，把用户留在",
+     "source": "IT之家",
+     "zh": "非营利组织呼吁谷歌开放关闭 AI 搜索功能权限，并推出插件帮你屏蔽 AI 概览"
+    },
+    {
      "title": "A US jury convicts a soldier of wire fraud for using classified info on Polymarket bets on Maduro&apos;s ouster, but clears him of commodities fraud (Kate Knibbs/Wired)",
      "link": "https://www.techmeme.com/261218/p45#a261218p45",
      "pubDate": "Fri, 18 Dec 2026 21:15:01 -0500",
@@ -1786,44 +1850,12 @@ window.INDUSTRY_DATA = {
      "zh": "ChatGPT“打电话”功能大升级，还“剧透”了OpenAI 的首款硬件"
     },
     {
-     "title": "影响约 19 分钟：Claude Mythos 5.2 AI 模型昨日报告错误率上升问题",
-     "link": "https://www.ithome.com/1/044/394.htm",
-     "pubDate": "Sat, 19 Dec 2026 02:01:53 GMT",
-     "summary": "IT之家 12 月 19 日消息，根据 Anthropic 状态页面显示， Claude Mythos 5.2 和 Claude Fable 5.2 两款模型昨日出现错误率上升问题，持续约 51 分钟，目前已经修复。 IT之家附上本次问题事件时间情况如下： 事件 协调世界时 (12 月 18 日) 北京时间 影响开始 15:08 12 月 18 日 23:08 已确认（Identified） 15:27 12 月 18 日 23:27 影响结束 15:27 12 月 18 日 23:27 监控（Monitoring） 15:32 12 月 18 日 23:32 已解决（Resolved） 15",
-     "source": "IT之家",
-     "zh": "影响约 19 分钟：Claude Mythos 5.2 AI 模型昨日报告错误率上升问题"
-    },
-    {
      "title": "Anthropic，英国员工平均薪酬120万英镑",
      "link": "https://www.huxiu.com/article/4914807.html?f=rss",
      "pubDate": "Sat, 19 Dec 2026 10:01:40 +0800",
      "summary": "本文来自微信公众号： 财联社 ，作者：李莹 Anthropic披露10月内部在岗AI智能体数量达员工8倍 Anthropic联合创始人称奇点已于2026年夏天到来。该公司近日发布报告指出，其内部AI智能体数量已远超员工，承担的任务也越来越难。不过该报告也坦言，智能体并非越多越好，激增的AI工作量未必能带来相应的成果。 奇点通常指技术超越人类智能的假想时刻，其定义往往还包括“递归自我改进”，即AI无需人类参与就能不断改进自身，且能力越强，改进速度越快。 Anthropic于当地时间12月15日发布一份研究报告，披露AI智能体参与公司研发的情况。报告显示，10月，其最常用的内部平台上在岗AI智能体",
      "source": "虎嗅",
      "zh": "Anthropic，英国员工平均薪酬120万英镑"
-    },
-    {
-     "title": "吉利、雷诺合资的浩思动力推出新型动力总成 F20，有望实现“油改混”“电改混”",
-     "link": "https://www.ithome.com/1/044/393.htm",
-     "pubDate": "Sat, 19 Dec 2026 01:57:15 GMT",
-     "summary": "IT之家 12 月 19 日消息，18 日，吉利与雷诺的合资企业浩思动力推出了新型紧凑型一体化动力总成 F20，有望让车企轻松把纯电车型 改成油电混动、插混或增程车型 。 其专为 替换原生纯电车型的前驱动单元 而设计，底部还留有充足的高压电池安装空间。F20 采用 P1+P3 架构，将 一台 2.0L 四缸汽油发动机、两台电机和一台混动变速箱 集成在一起。 其中，P1 电机与发动机曲轴直连，既负责给高压电池充电，也兼作汽油发动机的启动电机。负责驱动车辆的 P3 电机则连接变速箱输出端，输出端配有驻车锁止机构，以及通过离合器断开动力传递的机构。 混动专用变速箱有 单挡和四挡两个版本 ，负责整合发",
-     "source": "IT之家",
-     "zh": "吉利、雷诺合资的浩思动力推出新型动力总成 F20，有望实现“油改混”“电改混”"
-    },
-    {
-     "title": "“尊界 V800 事件”调查结果发布，央视详解如何明确断裂原因是在结构强度设计上",
-     "link": "https://www.ithome.com/1/044/392.htm",
-     "pubDate": "Sat, 19 Dec 2026 01:52:59 GMT",
-     "summary": "IT之家 12 月 19 日消息，据央视新闻报道，日前，国内某平台发布视频，三台尊界 V800 在每小时 100 公里到 0 紧急制动测试中，出现制动踏板支架断裂，迅速引发广泛关注。今天，工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了此次事件的调查结果。 调查结果显示， 制动踏板“结构强度设计”存在问题，是导致此次断裂的原因 ；同时，制造工艺没有问题，包括环境与老化也不是事件的成因。 央视新闻报道也详细揭秘了如何明确断裂原因是在结构强度设计上。针对本次事件通报中“未发现制造工艺、环境与老化等导致支架断裂的潜在因素”这一结论，结合汽车非金属构件失效鉴定的通用技术规范，中机车辆司法",
-     "source": "IT之家",
-     "zh": "“尊界 V800 事件”调查结果发布，央视详解如何明确断裂原因是在结构强度设计上"
-    },
-    {
-     "title": "Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11",
-     "link": "https://www.ithome.com/1/044/391.htm",
-     "pubDate": "Sat, 19 Dec 2026 01:49:05 GMT",
-     "summary": "IT之家 12 月 19 日消息，@ChatGPT 今天（12 月 19 日）在 X 平台发布推文，宣布扩展 Skydive 语音控制模式， 在 macOS 系统之外，现已支持微软 Windows 10/Windows 11 系统。 OpenAI 于 12 月 14 日推出 Skydive 电脑交互体验，上线初期仅限于苹果 macOS 系统，用户用语音或文字下指令后，它就能在桌面上点击、输入和浏览，速度比 ChatGPT 原有的电脑操作功能快 10 倍以上。 在开放范围上，Skydive 最初仅面向 Pro 套餐（每月 100 美元 （IT之家注：现汇率约合 671 元人民币） 起）和 Bus",
-     "source": "IT之家",
-     "zh": "Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11"
     },
     {
      "title": "斋月投放拉新后，阿联酋COD回款要拖多少天？",
@@ -1840,22 +1872,6 @@ window.INDUSTRY_DATA = {
      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 20 # Comments: 7",
      "source": "Hacker News",
      "zh": "扩大对人工智能研究的保障"
-    },
-    {
-     "title": "HMD Solo 2 工程机外观谍照曝光：紫光展锐 T7250 + 8GB RAM",
-     "link": "https://www.ithome.com/1/044/390.htm",
-     "pubDate": "Sat, 19 Dec 2026 01:45:15 GMT",
-     "summary": "IT之家 12 月 19 日消息，消息源 Evan Blass 现已曝光了 HMD Solo 2（HMD G55/TA-1771）手机工程机外观谍照，并展示了该机部分规格信息。 这款手机采用略带圆润的塑料边框，机身正面采用居中的挖孔屏设计，匹配 13Mp 自拍摄像头，屏幕下方的下巴相当宽，以 2026 年的标准来看十分明显。 该机背面采用类似 iPhone Air 的药丸状相机凸起设计，使用 48Mp 主摄 + 2Mp 辅助摄像头，模组内还集成了一个圆形通知指示氛围灯。 规格方面，该机搭载紫光展锐 T7250 芯片，匹配 8GB RAM 和 128GB 存储空间，内置 7000mAh 电池，搭",
-     "source": "IT之家",
-     "zh": "HMD Solo 2 工程机外观谍照曝光：紫光展锐 T7250 + 8GB RAM"
-    },
-    {
-     "title": "Retroid 官宣 Pocket Flip 3 游戏掌机，转轴结构迎来重新设计",
-     "link": "https://www.ithome.com/1/044/389.htm",
-     "pubDate": "Sat, 19 Dec 2026 01:41:07 GMT",
-     "summary": "IT之家 12 月 19 日消息，掌机厂商 Retroid 现已官宣旗下 Pocket Flip 3 游戏掌机，新机主要在转轴结构等细节上进行了重新设计，目前官方尚未公布相应产品具体硬件配置、售价及上市时间。 此次外观设计中比较明显的变化是转轴结构。 Pocket Flip 3 采用了全新的小型化转轴组件 。除此之外，新机的按键及摇杆布局整体上与上一代 Pocket Flip 2 比较接近。 具体来看，该机采用白色机身，配备彩色 ABXY 按键、使用左右对称布局双摇杆，摇杆区同时带有 LED 氛围灯，USB-C 接口和 3.5mm 耳机接口均位于底部边缘。 作为参考，Retroid Pocke",
-     "source": "IT之家",
-     "zh": "Retroid 官宣 Pocket Flip 3 游戏掌机，转轴结构迎来重新设计"
     },
     {
      "title": "美妆成分党是个伪命题：行业正在经历的，不是理性升级，是信任的又一轮报废",
@@ -1879,7 +1895,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 19 Dec 2026 01:31:44 +0000",
      "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 33 # Comments: 13",
      "source": "Hacker News",
-     "zh": "《赛博朋克 2077》可在 M5 Max MacBook 上的 Linux 上以 70 fps 运行"
+     "zh": "《赛博朋克 2077》可在 M5 Max MacBook 上的 Linux 上以 70 fps 的速度运行"
     },
     {
      "title": "北美短剧投流素材转化率掉到1.2%，该继续追加还是先改支付链路？",
@@ -1976,22 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
      "source": "WIRED",
      "zh": "士兵在具有里程碑意义的 Polymarket 案件中被判无罪释放内幕交易指控"
-    },
-    {
-     "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-     "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-     "pubDate": "Fri, 18 Dec 2026 23:23:02 +0000",
-     "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
-     "source": "Ars Technica",
-     "zh": "化学家将空气中的二氧化碳转化为可回收塑料"
-    },
-    {
-     "title": "Three bugs in Anthropic's verified Rattle parser",
-     "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-     "pubDate": "Fri, 18 Dec 2026 23:17:24 +0000",
-     "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 267 # Comments: 65",
-     "source": "Hacker News",
-     "zh": "Anthropic 验证的 Rattle 解析器中的三个错误"
     }
    ]
   },
@@ -2001,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
+     "link": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
+     "pubDate": "Sat, 19 Dec 2026 02:24:49 +0000",
+     "summary": "Meta has launched a new optional connector for Muse, which will allow it to use your conversations to serve more personalized content on its other apps.",
+     "source": "Engadget",
+     "zh": "Meta 可以使用您的 Muse 对话来个性化 Facebook 和 Instagram 上的广告"
+    },
     {
      "title": "Honor confirms key details about the upcoming Tablet X10 Note",
      "link": "https://www.gsmarena.com/honor_confirms_key_details_about_the_upcoming_tablet_x10_note-news-75981.php",
@@ -2095,7 +2103,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 22:17:42 +0000",
      "summary": "The rest of the world, minus North America and Europe, of course.",
      "source": "Android Authority",
-     "zh": "OnePlus 16R 可能是世界其他地区与中国的 OnePlus Turbo 7 Pro 相遇的方式"
+     "zh": "OnePlus 16R 可能是世界其他地区与中国 OnePlus Turbo 7 Pro 的相遇"
     },
     {
      "title": "Samsung prepares fresh Galaxy Store warnings for apps from unverified developers",
@@ -2202,14 +2210,6 @@ window.INDUSTRY_DATA = {
      "zh": "Anker Soundcore Liberty 5 Pro 和 Pro Max 评测：清晰的通话和有用的 AI 笔记"
     },
     {
-     "title": "SpaceX will attempt a Starship double catch again this weekend",
-     "link": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/",
-     "pubDate": "Fri, 18 Dec 2026 20:16:46 +0000",
-     "summary": "The company is hoping to finally snag Starship and its Super Heavy booster in one go.",
-     "source": "Engadget",
-     "zh": "SpaceX 将在本周末再次尝试星际飞船双重捕获"
-    },
-    {
      "title": "Nomad is back on Android, and its Galaxy S26 Ultra leather cases were worth the wait",
      "link": "https://9to5google.com/2026/12/18/nomad-is-back-on-android-and-its-galaxy-s26-ultra-leather-cases-were-worth-the-wait/",
      "pubDate": "Fri, 18 Dec 2026 20:12:40 +0000",
@@ -2250,20 +2250,44 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "美国联邦航空管理局：加州洛杉矶国际机场实施地面停飞",
+     "link": "https://finance.eastmoney.com/news/1959,202612193959707598.html",
+     "pubDate": "Sat, 19 Dec 2026 10:28:35 +0800",
+     "summary": "美国联邦航空管理局表示，由于“SCT部分雷达故障”，加州洛杉矶国际 机场 实施地面停飞。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国联邦航空管理局：加州洛杉矶国际机场实施地面停飞"
+    },
+    {
+     "title": "摩根资产管理：AI是当前经济增长的重要变量 部分AI产业链公司估值已具备吸引力",
+     "link": "https://fund.eastmoney.com/news/11246,202612193959707274.html",
+     "pubDate": "Sat, 19 Dec 2026 10:27:51 +0800",
+     "summary": "12月17日，在摩根 资产管理 2027年度权益投资策略会上，“ AI是当前推动社会进步和经济增长的重要变量 ，部分AI产业链公司估值已具备吸引力”，成为一个共识性观点。 全球投资者如何看待中国科技产业投资机会？ 摩根 太平洋 科技基金经理Oliver Cox表示，全球AI仍处在强劲的资本投入周期，但正 从“拼规模”进入“拼兑现”阶段 ，市场更加关注资本开支能否转化为收入、利润和现金流。 数据中心 建设延误、融资成本、应用场景和地缘政治则是主要风险点。海外投资者正以更重视基本面兑现的框架重新定价中国科技资产，对于真正具备技术壁垒、商业化能力和现金流质量的企业，这种变化反而可能带来长期机会。 摩",
+     "source": "东方财富股票",
+     "zh": "摩根资产管理：AI是当前经济增长的重要变量 部分AI产业链公司估值已具备吸引力"
+    },
+    {
+     "title": "谷歌Gemini重磅上新：评分追平Claude Opus 5，任务成本降七成！",
+     "link": "https://wallstreetcn.com/articles/3788483",
+     "pubDate": "Sat, 19 Dec 2026 10:27:12 +0800",
+     "summary": "随着模型竞争焦点从智能上限移向单位任务成本，谷歌在智能体（Agent）时代的调用经济性上重新发力。谷歌DeepMind发布新一代模型Gemini Helium， 在综合智能评分追平Claude Opus 5.5的同时，把单次任务的平均成本压到后者的约三分之一。 当地时间12月18日，谷歌发布Gemini Helium，接替一个月前推出的Gemini 4 Hydrogen。据第三方评测机构Artificial Analysis的Intelligence Index v5.1，Helium在最高思考档位下得55分，高于上一代的50分，超过GPT-6.2 Sol的54分，与Claude Opus 5",
+     "source": "华尔街见闻",
+     "zh": "谷歌Gemini重磅上新：评分追平Claude Opus 5，任务成本降七成！"
+    },
+    {
+     "title": "港股One Week | 做空封神的人，成了港股最响的多头",
+     "link": "https://finance.eastmoney.com/news/11219,202612193959707185.html",
+     "pubDate": "Sat, 19 Dec 2026 10:24:45 +0800",
+     "summary": "做空封神的人，成了港股最响的多头 这周最有意思的，不是跌了多少，是谁在喊买。 一个靠做空封神的人，第三次发长文开始喊多港股—— 血流成河时买入 。空头变多头，画面本身就够魔幻。 别急着惊讶。他是一页页翻财报算出来的：某电商巨头核心利润比六年前翻了倍，股价却跌掉三分之二。他的原话是， 市场把“暂时性损伤”当成了“永久性损伤” 。好公司被当烂公司定价了。 但要看清：他喊的是估值极端便宜、值得逆向布局，不是“明天就涨”。抄底和赚钱之间，隔着一个叫催化剂的东西。 市场这周没给面子。恒指周中失守两万二，成交缩到地量。估值趴在地板上，买盘集体失踪——所有人都承认便宜，没人愿为便宜掏钱。 更妙的是：新股募资",
+     "source": "东方财富股票",
+     "zh": "港股One Week | 做空封神的人，成了港股最响的多头"
+    },
+    {
      "title": "国际问题专家杨希雨：AI投资和美债危机正在形成恶性循环，还有一个“黑天鹅”被华尔街普遍忽视｜Alpha峰会",
      "link": "https://wallstreetcn.com/articles/3788443",
      "pubDate": "Sat, 19 Dec 2026 10:23:56 +0800",
      "summary": "12月18日，华尔街见闻和中欧国际工商学院联合主办的「Alpha峰会」如期举行。国际问题评论员、国务院特殊津贴专家杨希雨接受了华尔街见闻的访谈。 他就中美AI博弈、黄仁勋事件背后的美国内斗、美债与AI泡沫风险等热点话题，分享了深度洞察。 精彩观点： 美债是明年更明确的风险点： “在这个有限的范围内，按概率高低排序，美债恐怕是可能性更高的一个。”杨希雨特别提示，2027年下半年美国债务上限问题值得高度关注。届时如果再度出现政府关门，市场考验的就不只是美国政府的运转能力，而是其信用基础。 政府关门本身不可怕，信用危机才可怕： “关门不可怕，可怕的是怎么解决。”在杨希雨看来，如果两党长期无法就债务和",
      "source": "华尔街见闻",
      "zh": "国际问题专家杨希雨：AI投资和美债危机正在形成恶性循环，还有一个“黑天鹅”被华尔街普遍忽视｜Alpha峰会"
-    },
-    {
-     "title": "国际问题专家杨希雨：2026年是中美关系大年，黄仁勋成美国两派之争“风暴眼”，美对外贸将K型分化｜Alpha峰会",
-     "link": "https://wallstreetcn.com/articles/3788441",
-     "pubDate": "Sat, 19 Dec 2026 10:22:59 +0800",
-     "summary": "12月18日，在华尔街见闻与中欧国际工商学院联合主办的「Alpha峰会」上，国际问题评论员、国务院特殊津贴专家杨希雨就“大国关系新模式与当前国际政治经济热点趋势前瞻”发表演讲。 他认为，2026年是中美关系大年，中美元首一年内四次会晤，双方首次共同确立“建设性战略稳定关系”。 而黄仁勋身处美国两党恶斗与对外科技围堵路线之争的“风暴眼”——“啥都围堵”VS“围堵最先进的”，特朗普和黄仁勋为后者代表。 落到经贸层面，他预计美国对外贸易将呈现K型分化：敏感类产品继续下行，非敏感类产品回升。此外，他还拆解了美伊战争四阶段、俄乌冲突的本质，并警示美国联邦债务与AI投资融资需求正在“合流共振”，可能酿成新",
-     "source": "华尔街见闻",
-     "zh": "国际问题专家杨希雨：2026年是中美关系大年，黄仁勋成美国两派之争“风暴眼”，美对外贸将K型分化｜Alpha峰会"
     },
     {
      "title": "江淮汽车道歉！召回25321辆尊界汽车，车主补偿方案公布",
@@ -2274,60 +2298,44 @@ window.INDUSTRY_DATA = {
      "zh": "江淮汽车道歉！召回25321辆尊界汽车，车主补偿方案公布"
     },
     {
-     "title": "Anthropic官宣：封锁大模型预训练研究！",
+     "title": "不让Claude帮忙造更强AI！Anthropic宣布：封锁大模型预训练研究 ，从下一代Opus开始",
      "link": "https://wallstreetcn.com/articles/3788487",
      "pubDate": "Sat, 19 Dec 2026 10:19:15 +0800",
      "summary": "Anthropic将对Claude的AI研究用途扩大限制： 从下一代Opus模型开始，封锁大模型预训练相关研究；同时在训练环节作出调整，压低公开发布的模型在AI研发上的进步速度。 这两项措施的共同目标，是让公开模型的这项能力不明显超出Claude Opus 5.5的水平。公司也承认，部分被客户看重的研究类用例将被主动放弃。 根据Anthropic最新官方文章， 封锁将覆盖LLM预训练数据、分词器、模型架构、优化器和扩展（scaling），且不论模型规模大小一律适用。 封锁对用户可见：被拦截的任务在应用中会自动回退到更早的Claude模型，API开发者也可自行选择是否启用回退。限制默认对所有用户",
      "source": "华尔街见闻",
-     "zh": "Anthropic官宣：封锁大模型预训练研究！"
+     "zh": "不让Claude帮忙造更强AI！Anthropic宣布：封锁大模型预训练研究 ，从下一代Opus开始"
     },
     {
-     "title": "一图读懂：华尔街十大投行如何看明年美股",
-     "link": "https://finance.eastmoney.com/news/11158,202612193959703161.html",
-     "pubDate": "Sat, 19 Dec 2026 09:56:32 +0800",
-     "summary": "临近年末，华尔街各大投行对于美股2027年展望报告也纷纷出炉。财联社整理了华尔街十大投行对标普500指数2027年的目标点位预期。总体而言，华尔街投行预计美股明年仍有望上涨，但波动也不会轻易结束。 （文章来源：财联社）",
+     "title": "前11月证券交易印花税攀高，距离全年历史峰值仅差84亿",
+     "link": "https://finance.eastmoney.com/news/11215,202612193959707349.html",
+     "pubDate": "Sat, 19 Dec 2026 10:17:00 +0800",
+     "summary": "今年证券交易印花税收入能否刷新历史纪录？前11个月的数据出炉，距离此前最高年份的全年收入，只差84亿元。 财政部12月18日公布的财政收支情况显示，今年1至11月，证券交易印花税收入 2675亿元 ， 同比增长44.2% 。扣除前10个月的2511亿元，11月证券交易印花税收入为164亿元。这一数字放在三个不同的时间段里看，颇有意思。 环比来看，11月比10月多收44亿元，增幅达36.67%。自7月以来，证券交易印花税单月收入首次环比回升。 同比来看，去年11月证券交易印花税收入226亿元，今年同期少收62亿元，降幅达27.43%。9月以来，单月收入已连续三个月同比下降。 全年来看。此前证券交",
      "source": "东方财富股票",
-     "zh": "一图读懂：华尔街十大投行如何看明年美股"
+     "zh": "前11月证券交易印花税攀高，距离全年历史峰值仅差84亿"
     },
     {
-     "title": "国泰海通：从采购数据看医保局对于新药放量支持",
-     "link": "https://finance.eastmoney.com/news/11158,202612193959703554.html",
-     "pubDate": "Sat, 19 Dec 2026 09:52:23 +0800",
-     "summary": "新药进入医保目录后能够快速入院。自国家医保局成立以来，2018-2024年共计530款药品通过国家医保谈判进入基本医保目录，其中164款药品覆盖医疗机构超过1000家，市场覆盖度广。此外，相比未能进入医保目录的药品，目录药品进院速度更快：以2024年获批的1类新药为例，当年进入医保目录的19个产品，2025年平均覆盖医疗机构854家，未纳入目录的1类新药，平均覆盖医疗机构122家，两者相差约7倍。 新药进入医保目录后能够快速放量。根据医保官方数据，2018-2024年进入医保目录的530款药品在2024年采购金额达1168亿元，2025年采购金额达1725亿元，增长48%，显著高于医保平台所有",
+     "title": "人民日报：尊界的“个案”中 有中国汽车高质量发展的共识",
+     "link": "https://finance.eastmoney.com/news/1354,202612193959706798.html",
+     "pubDate": "Sat, 19 Dec 2026 10:15:59 +0800",
+     "summary": "制动踏板总成基于同平台其他车型方案进行修改， 江淮汽车 未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题 ……今天，工业和信息化部、中央网信办、市场监管总局（以下统称三部门）公布了尊界V800刹车踏板断裂事件调查结果。 通报指出，下一步，有关部门将继续加强 汽车 产品质量安全监管，督促指导 汽车 生产企业落实产品质量安全主体责任，切实守牢安全底线，坚决维护消费者合法权益。同时进一步规范 汽车 行业网络测评活动。 随后，国家市场监管总局网站发布消息， 江淮汽车 根据《缺陷汽车产品召回管理条例》《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回",
      "source": "东方财富股票",
-     "zh": "国泰海通：从采购数据看医保局对于新药放量支持"
+     "zh": "人民日报：尊界的“个案”中 有中国汽车高质量发展的共识"
     },
     {
-     "title": "汽车早报【12月19日】",
-     "link": "https://finance.eastmoney.com/news/11231,202612193959703619.html",
-     "pubDate": "Sat, 19 Dec 2026 09:49:57 +0800",
-     "summary": "12月狭义 乘用车 零售预计182.0万辆 12月18日，乘联分会12月厂商调研结果显示，本月市场预测182万辆，环比增长6.0%，同比下降约19.5%，市场仍维持在相对较低平台区间。其中， 新能源 预计可达124万辆，渗透率小幅回落至68.1%，渗透率的回落主要是因为年末燃油车冲量与渠道压库，而并非 新能源 需求的走弱。 乘联分会：多数头部厂商年末冲刺意愿仍较为强烈，大多仍维持较高目标，但 综合 月中整体完成进度与历史情况下的年末、季度末厂商目标完成率， 综合 估算本月较11月仅小幅回暖，同比承压仍较为明显。 吉利控股、 吉利汽车 、沃尔沃 汽车 三方成立合资公司 12月18日，吉利控股集团",
+     "title": "移动式超级站、黑灯实验室即将上岗 上海环境监测添新科技",
+     "link": "https://finance.eastmoney.com/news/1350,202612193959705810.html",
+     "pubDate": "Sat, 19 Dec 2026 10:13:14 +0800",
+     "summary": "“有了这个移动式大气复合污染研究超级站后，如果某个街镇的污染物浓度出现快速抬升，监测人员就能第一时间将它调配到现场开展溯源分析。” 上海市环境监测中心大气环境监测室副主任霍俊涛介绍。 这个超级站是上海数智化赋能生态 环境治理 的一个支点。在生态环境保护领域，上海还有哪些新的“黑科技”？12月18日，澎湃新闻记者在采访中了解到，上海已建成了覆盖企业、入河海排污口、监测站点、道路扬尘路段等非企业类监管对象的 “生态大脑” 。 移动式大气复合污染研究超级站可灵活开展观测 记者在上海市环境监测中心内看到， 一个的白色 “集装箱”停放着，它看似普通，内部却大有“玄机”。 一台可检测上千种含氧有机分子的新",
      "source": "东方财富股票",
-     "zh": "汽车早报【12月19日】"
+     "zh": "移动式超级站、黑灯实验室即将上岗 上海环境监测添新科技"
     },
     {
-     "title": "活跃游资“安贞门”快速崛起：现身一大批热门股 操盘快进快出",
-     "link": "https://finance.eastmoney.com/news/1354,202612193959703384.html",
-     "pubDate": "Sat, 19 Dec 2026 09:48:12 +0800",
-     "summary": "近期， 国泰海通 证券北京安贞门证券营业部 现身一批热门个股，引发关注。12月18日，该营业部就现身 二六三 、 东信和平 、 海洋王 等热门个股。单单12月份，除了上述个股，其还现身 格尔软件 、 国光电器 、 东方海洋 、 华胜天成 等一批市场热门个股的龙虎榜。11月份，其还现身 九阳股份 、 冰山冷热 等当时的市场强势股龙虎榜。 据证券时报记者梳理， 国泰海通 证券北京安贞门证券营业部是从今年11月中旬开始，较为频繁地登上龙虎榜的，截至目前， 一个多月时间里，其上榜金额已有数十亿元 ，按同一时间段看，已超过了很多此前非常活跃的游资所在营业部。 梳理该营业部的操盘特点，典型手法是 隔日兑现",
-     "source": "东方财富股票",
-     "zh": "活跃游资“安贞门”快速崛起：现身一大批热门股 操盘快进快出"
-    },
-    {
-     "title": "尊界V800制动踏板断裂调查结果：江淮汽车强度设计存在问题",
-     "link": "https://finance.eastmoney.com/news/11219,202612193959703926.html",
-     "pubDate": "Sat, 19 Dec 2026 09:47:45 +0800",
-     "summary": "北京商报讯（记者蔺雨葳）12月19日，工业和信息化部、中央网信办、市场监管总局联合调查组通报关于尊界V800 汽车 制动踏板总成支架断裂问题调查结果。 结果显示，断裂发生于销轴孔处，断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改， 江淮汽车 未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。调查未发现制造工艺、装配质量、系统适配、环境与老化等其他导致支架断裂的潜在因素。 江淮汽车 已对相关制动踏板总成支架进行了设计改进和试验验证，制定了尊界V800等车型召回方案，将履行召回法定义务。 下一步，有关部门将继续加强 汽车 产品质量安全监管，督促",
-     "source": "东方财富股票",
-     "zh": "尊界V800制动踏板断裂调查结果：江淮汽车强度设计存在问题"
-    },
-    {
-     "title": "Anthropic扩大Claude AI研究安全防护 将限制下一代Opus模型参与大模型预训练研究",
-     "link": "https://finance.eastmoney.com/news/1416,202612193959703486.html",
-     "pubDate": "Sat, 19 Dec 2026 09:47:40 +0800",
-     "summary": "Anthropic 当地时间12月18日宣布扩大Claude在AI研究领域的安全防护措施。从下一代Opus模型开始，公司将 限制其参与大型语言模型（LLM）的预训练研究 。此外， Anthropic 自推出Claude Fable 5.2以来，已调整公开发布模型的训练方式，以放缓其在LLM研究与开发方面的能力提升速度。 Anthropic 表示，相关措施旨在 避免模型在该领域的能力显著超过Claude Opus 5.5 。此次限制不涉及针对非LLM模型的编程及机器学习工作。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "Anthropic扩大Claude AI研究安全防护 将限制下一代Opus模型参与大模型预训练研究"
+     "title": "国际问题专家杨希雨：2026年是中美关系大年，黄仁勋成美国两派之争“风暴眼”，美对外贸将K型分化｜Alpha峰会",
+     "link": "https://wallstreetcn.com/articles/3788441",
+     "pubDate": "Sat, 19 Dec 2026 10:00:59 +0800",
+     "summary": "12月18日，在华尔街见闻与中欧国际工商学院联合主办的「Alpha峰会」上，国际问题评论员、国务院特殊津贴专家杨希雨就“大国关系新模式与当前国际政治经济热点趋势前瞻”发表演讲。 他认为，2026年是中美关系大年，中美元首一年内四次会晤，双方首次共同确立“建设性战略稳定关系”。 而黄仁勋身处美国两党恶斗与对外科技围堵路线之争的“风暴眼”——“啥都围堵”VS“围堵最先进的”，特朗普和黄仁勋为后者代表。 落到经贸层面，他预计美国对外贸易将呈现K型分化：敏感类产品继续下行，非敏感类产品回升。此外，他还拆解了美伊战争四阶段、俄乌冲突的本质，并警示美国联邦债务与AI投资融资需求正在“合流共振”，可能酿成新",
+     "source": "华尔街见闻",
+     "zh": "国际问题专家杨希雨：2026年是中美关系大年，黄仁勋成美国两派之争“风暴眼”，美对外贸将K型分化｜Alpha峰会"
     },
     {
      "title": "又见“循环融资”？做空机构爆料：英伟达为亚马逊800亿美元GPU采购提供融资",
@@ -2339,10 +2347,10 @@ window.INDUSTRY_DATA = {
     },
     {
      "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
-     "link": "https://finance.eastmoney.com/news/1345,202612193959699772.html",
-     "pubDate": "Sat, 19 Dec 2026 09:17:25 +0800",
-     "summary": "日前，安徽 江淮汽车 集团股份有限公司根据《缺陷 汽车 产品召回管理条例》、《缺陷 汽车 产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。 召回编号S2026M0153I：自即日起，召回2025年4月21日至2026年9月27日生产的尊界S800 汽车 ，共计21161辆；2026年7月3日至2026年10月7日生产的尊界V800汽车，共计3667辆；2026年7月22日至2026年10月5日生产的尊界V680汽车，共计493辆。 本次召回范围内的车辆，由于制动踏板总成设计原因，极端情况下可能造成制动踏板功能失效，存在安全隐患。 本次召回活动是在国家市场监督管理总局启动",
-     "source": "东方财富资讯",
+     "link": "http://www.eeo.com.cn/2026/1219/1131828.shtml",
+     "pubDate": "Sat, 19 Dec 2026 09:18:05 +0800",
+     "summary": "经济观察网 据市场监管总局网站消息，日前，安徽江淮汽车集团股份有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。 召回编号S2026M0153I：自即日起，召回2025年4月21日至2026年9月27日生产的尊界S800汽车，共计21161辆；2026年7月3日至2026年10月7日生产的尊界V800汽车，共计3667辆；2026年7月22日至2026年10月5日生产的尊界V680汽车，共...",
+     "source": "经济观察网",
      "zh": "安徽江淮汽车集团股份有限公司召回部分尊界汽车"
     },
     {
@@ -2362,14 +2370,6 @@ window.INDUSTRY_DATA = {
      "zh": "心理学上有个词叫：亲职化（那个最懂事的孩子，一辈子都可能没有走出来）"
     },
     {
-     "title": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
-     "link": "https://finance.eastmoney.com/news/1345,202612193959696216.html",
-     "pubDate": "Sat, 19 Dec 2026 08:59:27 +0800",
-     "summary": "工业和信息化部、中央网信办、市场监管总局联合调查组19日通报关于尊界V800 汽车 制动踏板总成支架断裂问题调查情况。 结果显示，断裂发生于销轴孔处，断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改， 江淮汽车 未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。 所谓制动踏板总成，指的是驾驶员脚踩的刹车踏板连同它背后整套机械结构，支架则是其中一个关键结构件。如果支架与总成其他部件的设计或安装匹配不当，或者支架自身的结构设计和性能存在不足，都可能影响制动可靠性，严重时或将导致支架断裂等风险。 溯源此次事件，10月8日，相关网络测评发布视频称，3",
-     "source": "东方财富资讯",
-     "zh": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况"
-    },
-    {
      "title": "Oil prices mixed Friday after ending week higher on Middle East attacks",
      "link": "https://seekingalpha.com/news/4684806-oil-prices-mixed-friday-after-ending-week-higher-on-middle-east-attacks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 18 Dec 2026 19:40:09 -0500",
@@ -2384,22 +2384,6 @@ window.INDUSTRY_DATA = {
      "summary": "“I cannot get my head around spending.”",
      "source": "MarketWatch",
      "zh": "我 45 岁退休，拥有 500 万美元，没有任何债务。为什么我只能证明花钱购买商务舱旅行是合理的？"
-    },
-    {
-     "title": "ST华谊股价跌破1元后 华人文化拟不低于1亿元增持 价格不超1.8元/股",
-     "link": "https://finance.eastmoney.com/news/1344,202612193959687047.html",
-     "pubDate": "Sat, 19 Dec 2026 07:58:46 +0800",
-     "summary": "收盘价连续3个交易日低于1元后，华人文化拟增持 ST华谊 。 12月18日晚间，华谊兄弟 传媒 股份有限公司（ ST华谊 ，300027.SZ）公告称，华人文化有限责任公司（以下简称“华人文化”）计划自本公告披露之日起六个月内，以集中竞价、大宗交易或法律法规允许的其他方式增持公司股份，增持金额不低于1亿元，增持价格不超过1.8元/股。资金来源为自有资金或自筹资金。 关于拟增持股份的目的，公告提到，华人文化基于对公司重整价值及未来发展的信心和公司股票长期投资价值的认同，为支持公司维持上市地位、更好地促进公司持续、稳定、健康发展，维护资本市场稳定和投资者利益，拟实施本次 增持计划 。 此外，公告明",
-     "source": "东方财富资讯",
-     "zh": "ST华谊股价跌破1元后 华人文化拟不低于1亿元增持 价格不超1.8元/股"
-    },
-    {
-     "title": "9天5板 龙头股暴涨！10万亿板块迎多重利好",
-     "link": "https://stock.eastmoney.com/news/11215,202612193959687978.html",
-     "pubDate": "Sat, 19 Dec 2026 07:57:14 +0800",
-     "summary": "12月18日，国内电声行业领先企业 国光电器 （002045）再度迎来涨停板，自12月8日至18日，公司 9天5板 ，最新收盘价创今年3月3日以来新高。 消费电子 迎多重利好 根据公告， 国光电器 AI智能硬件业务的主要产品是搭载AI智能大模型的智能耳机、智能眼镜等。12月16日、17日，公司股价连续两个交易日收盘价涨幅偏离值累计达20%，触发股票交易异常波动。公司在公告中提示， AI智能硬件业务仍处发展初期 ，2026年前三季度相关收入占营收比例较小，预计短期内不会对经营业绩产生重大影响。 近期， 消费电子 赛道产业、政策利好密集出炉。 OpenAI首款消费级AI硬件的量产时间，已由此前预期",
-     "source": "东方财富资讯",
-     "zh": "9天5板 龙头股暴涨！10万亿板块迎多重利好"
     },
     {
      "title": "Energy Transfer pipeline for Oracle-OpenAI New Mexico data center delayed by three months",
@@ -2442,30 +2426,6 @@ window.INDUSTRY_DATA = {
      "zh": "“这让我彻夜难眠”：流氓人工智能代理会掏空我的银行账户和毕生积蓄吗？"
     },
     {
-     "title": "利好突袭！清晨全线拉升！美伊局势传来大消息",
-     "link": "https://stock.eastmoney.com/news/11228,202612193959517313.html",
-     "pubDate": "Sat, 19 Dec 2026 07:22:44 +0800",
-     "summary": "美股持续反弹！ 昨夜今晨，美股三大指数集体拉升。截至收盘， 道指上涨600点，涨幅1.23% ；纳指涨1.92%；标普500指数涨1.46%。大型科技股全线走高， 特斯拉 涨4.60%， 微软 涨2.95%， 苹果 涨2.75%， 英伟达 涨2.50%， 亚马逊 涨近2%， SpaceX 、Meta涨超1%，谷歌A涨0.92%。 AI巨头 Anthropic 尾盘直线拉升，最终 收涨12.78% ，股价报155美元，再创 历史新高 ， 总市值突破2万亿美元 ，并实现连续第六个交易日上涨。消息面上， Anthropic 将于下周一开盘前正式纳入 纳斯达克 100指数，跟踪该指数的基金预计将被动买",
-     "source": "东方财富资讯",
-     "zh": "利好突袭！清晨全线拉升！美伊局势传来大消息"
-    },
-    {
-     "title": "华尔街见闻早餐FM-Radio | 2026年12月19日",
-     "link": "https://wallstreetcn.com/articles/3788478",
-     "pubDate": "Sat, 19 Dec 2026 07:20:54 +0800",
-     "summary": "华见早安之声 要闻精选 中国 部署 明年“三农”工作 ， 中共中央总书记 作出重要指示 ，要求抓好粮食等重要农产品稳产保供，强调持续筑牢基础，扎实推进乡村全面振兴。 国常会 ：深化公立医院改革，健全预算管理制度，部署防灾减灾救灾和安全生产工作。 人形机器人国家标准体系建设指南 发布，到2028年至少完成100项关键标准。 外交部 回应美国贸易部长称将出台新措施追踪芯片去向 ：中方在美国输华芯片问题上的立场是一贯的。 中国证监会 查处中昊芯英、天普股份及相关主体重大违法案 件，拟对罚没3.9亿元，并责令改正违法收购行为。 市场监管总局 附加限制性条件批准美团收购麦芽田 ，要求双方保持独立运营、隔",
-     "source": "华尔街见闻",
-     "zh": "华尔街见闻早餐FM-Radio | 2026年12月19日"
-    },
-    {
-     "title": "涉嫌信披违法违规！这家公司遭证监会立案",
-     "link": "https://stock.eastmoney.com/news/11215,202612193959517526.html",
-     "pubDate": "Sat, 19 Dec 2026 07:19:00 +0800",
-     "summary": "12月18日， 艾布鲁 公告，公司收到中国证监会《立案告知书》，因公司涉嫌信息披露违法违规，中国证监会决定对公司立案。公告表示，立案调查期间，公司将积极配合中国证监会的调查工作，并严格按照规定履行信息披露义务。截至本公告披露日，公司董事和高级管理人员均正常履职，上述事项不会对公司生产经营产生重大影响。 截至12月18日， 艾布鲁 报12.46元/股，总市值约为28亿元。 （文章来源：券商中国）",
-     "source": "东方财富资讯",
-     "zh": "涉嫌信披违法违规！这家公司遭证监会立案"
-    },
-    {
      "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
      "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
      "pubDate": "Fri, 18 Dec 2026 23:12:00 GMT",
@@ -2488,6 +2448,46 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Quest Diagnostics 数据泄露影响 245 万客户"
+    },
+    {
+     "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+     "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+     "pubDate": "Fri, 18 Dec 2026 22:43:03 GMT",
+     "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+     "source": "CNBC",
+     "zh": "参议院听证会后市场预测卢特尼克离开商务部的可能性下降"
+    },
+    {
+     "title": "Sparta Capital CEO resigns",
+     "link": "https://seekingalpha.com/news/4684804-sparta-capital-ceo-resigns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 17:42:19 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "斯巴达资本首席执行官辞职"
+    },
+    {
+     "title": "Gold resumes sharp slide on Fed rate-hike outlook",
+     "link": "https://seekingalpha.com/news/4684791-gold-resumes-sharp-slide-on-fed-rate-hike-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 17:40:19 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "美联储加息前景令金价恢复大幅下滑"
+    },
+    {
+     "title": "Carnival forecasts 2027 net income of $3.4B on 3.2% normalized yield growth and 1.8% unit cost growth",
+     "link": "https://seekingalpha.com/news/4684802-carnival-forecasts-2027-net-income-of-3_4b-on-3_2-percent-normalized-yield-growth-and-1_8?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 17:32:10 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "嘉年华预计 2027 年净利润为 $3.4B，标准化收益率增长 3.2%，单位成本增长 1.8%"
+    },
+    {
+     "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+     "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+     "pubDate": "Fri, 18 Dec 2026 22:13:40 GMT",
+     "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+     "source": "CNBC",
+     "zh": "Anthropic 飙升 12%，市值首次突破 2 万亿美元"
     }
    ]
   },
@@ -2519,7 +2519,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 18:22:53 +0000",
      "summary": "The Live Science app is free to download, so give it a try now!",
      "source": "Live Science",
-     "zh": "使用我们的新应用程序随时随地获取您最喜爱的实时科学故事"
+     "zh": "使用我们的新应用程序随时随地获取您最喜欢的实时科学故事"
     },
     {
      "title": "White-tailed deer could help Rudolph pull Santa’s sleigh",

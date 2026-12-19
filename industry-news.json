@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/19 09:35:09",
+ "generated_at": "2026/12/19 09:48:00",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
+     "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+     "pubDate": "Sat, 19 Dec 2026 01:33:27 +0000",
+     "summary": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index. The post Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute ",
+     "source": "MarkTechPost",
+     "zh": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute"
+    },
     {
      "title": "30B！Meta开源新模型：一张显卡就能跑，智能体编程打赢Kimi K3 Pro",
      "link": "https://zhidx.com/p/622039.html",
@@ -239,14 +247,6 @@
      "summary": "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evalua",
      "source": "arXiv cs.AI",
      "zh": "Reliable Activation Steering under Sampling"
-    },
-    {
-     "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-     "link": "https://arxiv.org/abs/2612.27320",
-     "pubDate": "Fri, 18 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or",
-     "source": "arXiv cs.AI",
-     "zh": "From Assistants to Coworkers: AI Agents in the Enterprise"
     }
    ]
   },
@@ -1449,22 +1449,6 @@
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     },
     {
-     "title": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite",
-     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
-     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
-     "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch… The post Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite"
-    },
-    {
-     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
-     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
-     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
-     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
-    },
-    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1505,14 +1489,6 @@
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
     },
     {
-     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
-     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
-     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
-     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
-    },
-    {
      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
      "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
@@ -1535,6 +1511,30 @@
      "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
+    },
+    {
+     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
+     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
+     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
+    },
+    {
+     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
+     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
+    },
+    {
+     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
+     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
+     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
     }
    ]
   },
@@ -1753,12 +1753,44 @@
    "total": 18,
    "items": [
     {
+     "title": "美妆成分党是个伪命题：行业正在经历的，不是理性升级，是信任的又一轮报废",
+     "link": "https://www.huxiu.com/article/4914804.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 09:37:26 +0800",
+     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 文｜作者：发宏商业（郎发宏）2026年12月19日消费者第一视角一致性营销 一个被反复引用的判断是：中国美妆消费者经历了“功能→品牌→成分→理性悦己”的线性进化。这个判断听起来完整、体面，甚至自带启蒙叙事的光环。但它经不起一个很朴素的追问：消费者真的因为“懂成分”而变理性了吗？ 更可能的情况是，成分党从来不是理性觉醒的产物。它是品牌为了证明“我和大牌差不多”而放出的一句比较话术，意外被消费者捡起来，当成圈层身份的道具用了一阵。道具用旧了，预期被使用体验打穿了，于是换下一个。换的是道具，不是动机。 一、成分表是符号，不是真相 先拆最硬的那一层。 ",
+     "source": "虎嗅",
+     "zh": "美妆成分党是个伪命题：行业正在经历的，不是理性升级，是信任的又一轮报废"
+    },
+    {
+     "title": "OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling (OpenAI)",
+     "link": "https://www.techmeme.com/261218/p44#a261218p44",
+     "pubDate": "Fri, 18 Dec 2026 20:35:01 -0500",
+     "summary": "OpenAI : OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling &nbsp; &mdash;&nbsp; Developing and optimizing kernels for new silicon has traditionally required a deep understanding of the target",
+     "source": "Techmeme",
+     "zh": "OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling (OpenAI)"
+    },
+    {
      "title": "北美短剧投流素材转化率掉到1.2%，该继续追加还是先改支付链路？",
      "link": "https://www.baijing.cn/question/639517",
      "pubDate": "Sat, 19 Dec 2026 01:26:50 +0000",
      "summary": "北美短剧团队，8人，iOS端已起量，月投流预算约6万美元，主要跑Meta和TikTok。近三周素材CTR还在1.1%左右，但试用转付费从2.8%掉到1.2%，用户从点击到首次扣款平均耗时超过90秒，同期App Store退款率升到7%。已试过换3套素材钩子、调整付费墙文案和首集免费时长，均无改善。我判断是支付链路和订阅确认环节拖累，但不确定该先补支付还是继续换素材。按现在的回款周期，素材迭代和支付优化该先投哪边？",
      "source": "白鲸出海",
      "zh": "北美短剧投流素材转化率掉到1.2%，该继续追加还是先改支付链路？"
+    },
+    {
+     "title": "Muse Video 2",
+     "link": "https://dev.meta.ai/models/muse-video",
+     "pubDate": "Sat, 19 Dec 2026 01:23:13 +0000",
+     "summary": "Article URL: https://dev.meta.ai/models/muse-video Comments URL: https://news.ycombinator.com/item?id=50960160 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Muse Video 2"
+    },
+    {
+     "title": "全美首个末端配送新规落地：纽约通过《配送保护法案》保障工人权益，亚马逊警告市民运费将涨最高 5 美元",
+     "link": "https://www.ithome.com/1/044/384.htm",
+     "pubDate": "Sat, 19 Dec 2026 01:22:13 GMT",
+     "summary": "IT之家 12 月 19 日消息，美国纽约市议会在当地时间周四以 41 票赞成、8 票反对的结果通过《配送保护法案（Delivery Protection Act）》，令纽约成为了美国首个针对末端配送（Last-mile Delivery）业务实施专项监管的城市。 据报道，相应《法案》要求亚马逊等大型企业加强对末端配送业务的管理，包括为当地配送站点申请政府颁发的许可证，并为配送人员提供安全培训，同时直接承担配送过程中的道路安全责任。 此外，新规还对亚马逊与第三方配送承包商之间的关系作出限制。在不直接雇佣配送司机的情况下， 亚马逊不得继续干预第三方承包商的配送路线安排，也不能决定相关人员的招聘和",
+     "source": "IT之家",
+     "zh": "全美首个末端配送新规落地：纽约通过《配送保护法案》保障工人权益，亚马逊警告市民运费将涨最高 5 美元"
     },
     {
      "title": "机器人数据的下一道关：标准与流动",
@@ -1769,12 +1801,52 @@
      "zh": "机器人数据的下一道关：标准与流动"
     },
     {
+     "title": "中汽协会回应尊界 V800 刹车踏板总成支架断裂调查结果：吸取经验教训，做好消费者权益保障",
+     "link": "https://www.ithome.com/1/044/383.htm",
+     "pubDate": "Sat, 19 Dec 2026 01:19:55 GMT",
+     "summary": "IT之家 12 月 19 日消息，工业和信息化部、中央网信办、市场监管总局联合调查组 19 日通报关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况。 据央视新闻报道，对此，中国汽车工业协会相关负责人表示，汽车制动系统是行驶安全的重要保证，尊界事件社会反响巨大，说明今天的消费者 对汽车的安全性能高度关注 ，建议企业积极解决问题、吸取经验教训、做好消费者权益保障。 中国汽车工业协会方面称，作为一个技术问题，汽车安全设计是 有严谨的系统程序保障的 ，也有 严格的仿真和试验测试手段 。当然，任何汽车在使用中都有可能出现部件失效的情况。行业有缺陷产品召回的制度，一旦出现设计缺陷，企业会 及时启动",
+     "source": "IT之家",
+     "zh": "中汽协会回应尊界 V800 刹车踏板总成支架断裂调查结果：吸取经验教训，做好消费者权益保障"
+    },
+    {
+     "title": "GPT-6.3 Astra 救回全盘数据：从 497 个签名里匹配 10 个文件，成功解开电脑 BitLocker 死局",
+     "link": "https://www.ithome.com/1/044/382.htm",
+     "pubDate": "Sat, 19 Dec 2026 01:17:56 GMT",
+     "summary": "IT之家 12 月 19 日消息，开发者 Anjula Hettige 昨日（12 月 18 日）在 X 平台发布推文， 称其调用 OpenAI 的 GPT-6.3 Astra 模型，帮朋友的华硕笔记本找回了系统访问权限。 这台问题笔记本在重置 BIOS 之后触发了 BitLocker 锁定，但由于没有恢复密钥，导致该笔记本处于无法使用状态。 BitLocker 会绑定解锁密钥与 TPM 安全芯片，开机时会校验系统安全设置的数字指纹。在 BIOS 恢复出厂设置后，微软安全更新记录被清除，指纹随之不再匹配。 Hettige 在 Mac 设备上调用 GPT-6.3 Astra 模型分析，并向它提供",
+     "source": "IT之家",
+     "zh": "GPT-6.3 Astra 救回全盘数据：从 497 个签名里匹配 10 个文件，成功解开电脑 BitLocker 死局"
+    },
+    {
+     "title": "极端情况可能造成制动踏板功能失效：江淮召回部分尊界汽车，涉 S800、V800、V680",
+     "link": "https://www.ithome.com/1/044/381.htm",
+     "pubDate": "Sat, 19 Dec 2026 01:16:20 GMT",
+     "summary": "IT之家 12 月 19 日消息，IT之家从国家市场监督管理总局获悉，日前，安徽江淮汽车集团股份有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。 召回编号 S2026M0153I：自即日起，召回 2025 年 4 月 21 日至 2026 年 9 月 27 日生产的尊界 S800 汽车， 共计 21161 辆 ；2026 年 7 月 3 日至 2026 年 10 月 7 日生产的尊界 V800 汽车， 共计 3667 辆 ；2026 年 7 月 22 日至 2026 年 10 月 5 日生产的尊界 V680 汽车， 共",
+     "source": "IT之家",
+     "zh": "极端情况可能造成制动踏板功能失效：江淮召回部分尊界汽车，涉 S800、V800、V680"
+    },
+    {
+     "title": "近 40 个州政府网站瘫痪：美国多地失业系统陆续遭黑客攻击，临近圣诞假期恐影响民众领救济金",
+     "link": "https://www.ithome.com/1/044/380.htm",
+     "pubDate": "Sat, 19 Dec 2026 01:14:40 GMT",
+     "summary": "IT之家 12 月 19 日消息，据华尔街日报报道，美国近 40 个州的失业救济系统近期陆续遭遇黑客网络攻击，导致相关政府网站瘫痪。 相关事件最早于本月初曝光，截至目前， 部分州的失业救济系统仍未恢复 ，相关福利发放也因此陷入不确定状态。由于正值圣诞假期临近之际，系统中断可能进一步影响失业人员领取救济金及提交申请。 事实上，美国 FBI 早在今年 11 月就曾发出警告，指出黑客正在利用人工智能加速网络攻击。随着 Artex 等新型恶意软件出现，即使技术水平相对有限的攻击者，也能够借助 AI 工具实施以往难以完成的复杂入侵行动。 对于遭到攻击的政府机构而言，在恢复网站和业务系统的同时，还必须尽可",
+     "source": "IT之家",
+     "zh": "近 40 个州政府网站瘫痪：美国多地失业系统陆续遭黑客攻击，临近圣诞假期恐影响民众领救济金"
+    },
+    {
      "title": "阿里/字节/腾讯施压，存储大厂长协遭砍？",
      "link": "https://www.huxiu.com/article/4914803.html?f=rss",
      "pubDate": "Sat, 19 Dec 2026 09:13:34 +0800",
      "summary": "本文来自微信公众号： 芯智讯 ，编辑：芯智讯-浪客剑，作者：芯智讯-浪客剑 12月18日消息，据美国科技媒体《The Information》援引四名参与相关谈判的知情人士透露，阿里巴巴、字节跳动和腾讯正在分别与三星电子、SK海力士进行协商，试图削减此前签署的多年期存储芯片供应协议中约定的采购量，部分客户还提出了降价要求。 目前，相关谈判仍在进行当中，尚不清楚两家韩国存储芯片大厂是否会接受上述要求，具体涉及的采购金额及削减幅度也尚未披露。 知情人士还透露，除了三星电子和SK海力士之外，阿里巴巴、字节跳动及腾讯也在寻求调整与长鑫存储、长江存储签署的现有供应协议条款，相关谈判涉及DRAM及NAND",
      "source": "虎嗅",
      "zh": "阿里/字节/腾讯施压，存储大厂长协遭砍？"
+    },
+    {
+     "title": "尊界 V800 调查结果公布，江淮汽车将履行召回法定义务",
+     "link": "https://www.ithome.com/1/044/379.htm",
+     "pubDate": "Sat, 19 Dec 2026 01:10:27 GMT",
+     "summary": "IT之家 12 月 19 日消息，工业和信息化部、中央网信办、市场监管总局联合调查组 19 日通报 关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况 。 据央视新闻今日报道，江淮汽车已对相关制动踏板总成支架进行了设计改进和试验验证，制定了尊界 V800 等车型召回方案， 将履行召回法定义务 。 结果显示，制动踏板“结构强度设计”存在问题，是导致此次断裂的原因；同时， 制造工艺没有问题 ，包括环境与老化也不是事件的成因。 IT之家从报道获悉，尊界 V800 制动踏板的材料选型是工程塑料，提到工程塑料是不是比金属材料不安全。材料结构专家明确表示，材料不是这次制动踏板总成断裂的直接原因。目前",
+     "source": "IT之家",
+     "zh": "尊界 V800 调查结果公布，江淮汽车将履行召回法定义务"
     },
     {
      "title": "What Colossal didn’t say about its dire wolves",
@@ -1801,14 +1873,6 @@
      "zh": "美国禁止零份额的中国汽车进入，却被日韩再次偷了家"
     },
     {
-     "title": "1Password 浏览器扩展曝“偷窥”漏洞：黑客最快 15 秒套走你的隐私",
-     "link": "https://www.ithome.com/1/044/378.htm",
-     "pubDate": "Sat, 19 Dec 2026 01:03:33 GMT",
-     "summary": "IT之家 12 月 19 日消息，科技媒体 BleepingComputer 昨日（12 月 18 日）发布博文， 报道称密码管理工具 1Password 浏览器扩展程序存在侧信道漏洞。 在默认配置下，只要用户的密码库处于解锁状态，访问的任何网站都有可能推断出其邮箱地址等信息。 IT之家注：侧信道攻击是指攻击者不直接读取受保护的数据，主要通过观察系统运行时的外在表现，间接推断出机密信息。就像不能打开保险箱，却能凭借声音和手感猜出密码。 安全公司 Terra 研究员 Oren Yomtov 今年 10 月通过 HackerOne 向 1Password 报告了该问题，受影响的是基于 Chromi",
-     "source": "IT之家",
-     "zh": "1Password 浏览器扩展曝“偷窥”漏洞：黑客最快 15 秒套走你的隐私"
-    },
-    {
      "title": "年轻女孩，疯抢“女装界泡泡玛特”",
      "link": "https://www.huxiu.com/article/4914800.html?f=rss",
      "pubDate": "Sat, 19 Dec 2026 09:03:25 +0800",
@@ -1817,44 +1881,12 @@
      "zh": "年轻女孩，疯抢“女装界泡泡玛特”"
     },
     {
-     "title": "灰尘舱内运行 10 分钟模拟多年积灰：索尼晒 PS5 游戏机极端环境运行测试",
-     "link": "https://www.ithome.com/1/044/377.htm",
-     "pubDate": "Sat, 19 Dec 2026 01:01:21 GMT",
-     "summary": "IT之家 12 月 19 日消息，索尼于 12 月 17 日在 PlayStation 官方博客公布了 PS5 游戏主机的质量与可靠性测试流程，展示了设备在极端环境下的运行测试情况。 外媒 Kotaku 指出，其中一项测试颇为特别：索尼会将 PS5 放入充满细微灰尘颗粒的密封舱内，模拟主机长期未清洁、积累大量灰尘的使用环境，并让主机在其中运行一段时间，以模拟设备经过多年使用后可能出现的积灰情况。 索尼表示，这项测试旨在验证 PS5 在长期积灰的情况下能否维持正常运行。不过，这并不意味着用户可以完全忽略主机清洁工作。索尼特别强调， 虽然 PS5 在积累大量灰尘后仍有可能正常工作，但仍强烈建议用户",
-     "source": "IT之家",
-     "zh": "灰尘舱内运行 10 分钟模拟多年积灰：索尼晒 PS5 游戏机极端环境运行测试"
-    },
-    {
-     "title": "尊界 V800 汽车制动踏板总成支架断裂问题调查情况公布",
-     "link": "https://www.ithome.com/1/044/376.htm",
-     "pubDate": "Sat, 19 Dec 2026 01:01:21 GMT",
-     "summary": "IT之家 12 月 19 日消息，据新华社报道，工业和信息化部、中央网信办、市场监管总局联合调查组 19 日通报关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况。 结果显示，断裂发生于销轴孔处，断裂的主要原因是，尊界 V800 制动踏板总成 基于同平台其他车型方案进行修改 ，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。",
-     "source": "IT之家",
-     "zh": "尊界 V800 汽车制动踏板总成支架断裂问题调查情况公布"
-    },
-    {
      "title": "沙特短剧题材和投放素材的本地接受度差在哪？",
      "link": "https://www.baijing.cn/question/639516",
      "pubDate": "Sat, 19 Dec 2026 00:57:36 +0000",
      "summary": "短剧在沙特刚上线两个月，团队6人，月投放预算约8万美元，主投TikTok和Snapchat。同一部都市情感剧，用男女主亲密对视的封面CTR只有0.4%，换成家族冲突和长辈对峙的画面后CTR升到1.1%，但完播率反而从18%掉到9%。已经试过把字幕改成阿拉伯语本地口音、去掉女性角色特写，效果仍不稳定，卡在不知道该按“冲突强”还是“家庭伦理”来定题材和素材主线。你们判断沙特短剧题材和素材是否可用的标准是什么？",
      "source": "白鲸出海",
      "zh": "沙特短剧题材和投放素材的本地接受度差在哪？"
-    },
-    {
-     "title": "民间 PC 移植版《GTA 6》游戏 Mod 彻底放飞：买房、全城热舞...",
-     "link": "https://www.ithome.com/1/044/375.htm",
-     "pubDate": "Sat, 19 Dec 2026 00:47:25 GMT",
-     "summary": "IT之家 12 月 19 日消息，游戏媒体 Kotaku 昨日（12 月 18 日）发布博文，报道称尽管《侠盗猎车手 VI》（GTA 6）游戏尚未官方登陆 PC 平台， 但在民间社区已涌现大量非官方 PC 移植版，并衍生出大量 Mod。 该媒体指出，自 Cyberleek 上月在网络上公开 XBOX 版《GTA 6》游戏及其可执行文件后，民间 PC 版移植进展神速，且 Mod 内容也越来越丰富。 有人把《堡垒之夜》的舞蹈动作加入游戏，触发后附近所有 NPC 会一起跳舞，形成大规模快闪。也有视频把《我的世界》敌人和《星球大战》飞船放进同一场景。 另一款 Mod 新增房屋购买与装饰、领养宠物狗等玩",
-     "source": "IT之家",
-     "zh": "民间 PC 移植版《GTA 6》游戏 Mod 彻底放飞：买房、全城热舞..."
-    },
-    {
-     "title": "Anthropic CEO 阿莫迪向同行“开炮”：有的 CEO“凌驾于法律之上”",
-     "link": "https://www.ithome.com/1/044/374.htm",
-     "pubDate": "Sat, 19 Dec 2026 00:47:17 GMT",
-     "summary": "IT之家 12 月 19 日消息，谈起科技圈的其他掌门人，Anthropic CEO 达里奥 · 阿莫迪毫不留情。 据《商业内幕》18 日报道，阿莫迪这次将矛头指向那些“不可或缺”的 CEO，指责他们“凌驾于法律之上”。 在播客节目的采访中，主持人问阿莫迪，希望将来人们因为什么记住他。阿莫迪回答说，他希望 Anthropic 尽可能淡化自己的个人色彩。公司有七名联合创始人，员工的贡献也功不可没。 对于一家科技公司逐渐变得以某个人为中心的现象，他向来不喜欢。“过去一个月里，我们就见过这样的例子。不管你做错了多少事，你就是不可或缺。 这些人对公司太重要了，公司非得把他们请回来不可。他们凌驾于法律之",
-     "source": "IT之家",
-     "zh": "Anthropic CEO 阿莫迪向同行“开炮”：有的 CEO“凌驾于法律之上”"
     },
     {
      "title": "Edge AI Daily 早报（12月19日）",
@@ -1871,22 +1903,6 @@
      "summary": "本文来自微信公众号： 旅界 ，作者：theodore熙少 国资撤退半年后，君亭再寻买家。 01 卖身湖北国资告吹不到半年，君亭酒店再度按下停牌键。 12月18日晚间，A股中高端酒店上市公司君亭酒店发布公告，控股股东吴启元正在筹划控制权变更事宜，可能导致控股股东及实际控制人发生变动。 公告同时明确，目前各方尚未签署相关协议，经向深交所申请，公司股票自12月21日开市起停牌，预计停牌时间不超过2个交易日。 颇为巧合的是，公告发布当天，A股旅游酒店板块整体走强，君亭酒店盘中涨幅居前，收盘上涨3%，股价定格在17.09元，总市值约33亿元。 停牌消息传出后，酒店圈与二级市场迅速泛起波澜，毕竟距上次君亭",
      "source": "虎嗅",
      "zh": "82岁老炮卖君亭，为何又停牌？"
-    },
-    {
-     "title": "加油站刷卡瘫痪、客户数据面临泄露：波兰两大能源巨头先后遭遇网络攻击，政府启动危机应对机制",
-     "link": "https://www.ithome.com/1/044/373.htm",
-     "pubDate": "Sat, 19 Dec 2026 00:28:56 GMT",
-     "summary": "IT之家 12 月 19 日消息，据外媒 BleepingComputer 报道，波兰两家大型能源企业 Orlen 和 Tauron 近日先后遭遇网络攻击，导致部分业务运营受到影响，客户数据也可能遭到泄露。 公开信息显示， Orlen 是中东欧地区最大的综合能源集团 ，业务涵盖油气开采、炼油、石化、电力生产及燃油零售，在 7 个国家运营着 7 座炼油厂和约 3,500 座加油站，年营收约 712 亿美元 （IT之家注：现汇率约合 4,777.73 亿元人民币） 。 Orlen 于当地时间昨日发布公告称，公司基础设施遭遇严重网络攻击。尽管旗下炼油厂和能源设施仍正常运行，但部分 Orlen 加油站",
-     "source": "IT之家",
-     "zh": "加油站刷卡瘫痪、客户数据面临泄露：波兰两大能源巨头先后遭遇网络攻击，政府启动危机应对机制"
-    },
-    {
-     "title": "谷歌新模型，快到让人怀疑它没动脑子",
-     "link": "https://www.huxiu.com/article/4914798.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 08:23:08 +0800",
-     "summary": "本文来自微信公众号： 字母AI ，作者：袁心玥 谷歌又发新模型，这次快得有点离谱。 北京时间12月19日凌晨，谷歌发布了新一代轻量级模型Gemini Helium（氦），距离上一代Gemini Hydrogen（氢）的发布仅过去了36天。 早在谷歌官宣之前，就有部分用户在网页端用上了Helium。一位Reddit网友发帖称，Helium在深度思考模式下的回答速度实在太快了，以至于他很难相信这个模型比上一代更聪明。 他没找到相关的评测数据，便跑去问了问Gemini。结果Gemini告诉他，Helium还没发布，目前也没有任何可靠的性能数据——可他明明正在和Helium聊天。 这下，轮到这位网友不",
-     "source": "虎嗅",
-     "zh": "谷歌新模型，快到让人怀疑它没动脑子"
     },
     {
      "title": "Meta adds a feature called Interests letting Muse share users&apos; interests and shopping preferences with Facebook and Instagram; it is on by default for new users (Ina Fried/Axios)",
@@ -1932,7 +1948,7 @@
      "title": "Three bugs in Anthropic's verified Rattle parser",
      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
      "pubDate": "Fri, 18 Dec 2026 23:17:24 +0000",
-     "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 204 # Comments: 49",
+     "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 215 # Comments: 50",
      "source": "Hacker News",
      "zh": "Three bugs in Anthropic's verified Rattle parser"
     },
@@ -1972,25 +1988,9 @@
      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
      "link": "https://arxiv.org/abs/2612.28930",
      "pubDate": "Fri, 18 Dec 2026 22:32:29 +0000",
-     "summary": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 27 # Comments: 0",
+     "summary": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 32 # Comments: 1",
      "source": "Hacker News",
      "zh": "Next-token prediction in 0.76 milliseconds on a single CPU core"
-    },
-    {
-     "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-     "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
-     "pubDate": "Fri, 18 Dec 2026 22:30:13 +0000",
-     "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
-     "source": "TechCrunch",
-     "zh": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates"
-    },
-    {
-     "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
-     "link": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
-     "pubDate": "Fri, 18 Dec 2026 22:30:00 +0000",
-     "summary": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
-     "source": "WIRED",
-     "zh": "Verizon Is Offering Bundles on Our Favorite Android Phones"
     }
    ]
   },
@@ -2249,52 +2249,60 @@
    "total": 13,
    "items": [
     {
-     "title": "工业和信息化部、中央网信办、市场监管总局联合调查组关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报",
-     "link": "https://finance.eastmoney.com/news/1344,202612193959700931.html",
-     "pubDate": "Sat, 19 Dec 2026 09:21:46 +0800",
-     "summary": "针对网络反映的尊界V800 汽车 制动踏板总成支架断裂问题，2026年10月15日，工业和信息化部、中央网信办、市场监管总局（以下统称三部门）在前期调查工作基础上，成立联合调查组，认真细致开展核查和技术分析论证，形成了调查结论。现通报如下： 调查组赴涉事企业开展现场核查，封存抽取有关样车和制动踏板总成样件，问询相关人员，调取并审查有关文档、视频、数据和模型等资料；委托具备资质的专业机构、高校和科研院所开展物证鉴定、理化检测、仿真分析和试验验证；组织相关领域专家开展制动踏板总成支架结构、设计及材料特性等分析论证，全面排查失效原因。 经调查，尊界V800制动踏板总成支架断裂发生于销轴（用于连接踏板",
+     "title": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
+     "link": "https://finance.eastmoney.com/news/11219,202612193959701871.html",
+     "pubDate": "Sat, 19 Dec 2026 09:37:51 +0800",
+     "summary": "中新网12月19日电 据“工信微报”微信公众号消息，针对网络反映的尊界V800 汽车 制动踏板总成支架断裂问题，2026年10月15日，工业和信息化部、中央网信办、市场监管总局(以下统称三部门)在前期调查工作基础上，成立联合调查组，认真细致开展核查和技术分析论证，形成了调查结论。现通报如下： 调查组赴涉事企业开展现场核查，封存抽取有关样车和制动踏板总成样件，问询相关人员，调取并审查有关文档、视频、数据和模型等资料；委托具备资质的专业机构、高校和科研院所开展物证鉴定、理化检测、仿真分析和试验验证；组织相关领域专家开展制动踏板总成支架结构、设计及材料特性等分析论证，全面排查失效原因。 经调查，尊界",
      "source": "东方财富股票",
-     "zh": "工业和信息化部、中央网信办、市场监管总局联合调查组关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报"
+     "zh": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况"
     },
     {
-     "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
-     "link": "https://finance.eastmoney.com/news/1344,202612193959700876.html",
-     "pubDate": "Sat, 19 Dec 2026 09:20:20 +0800",
-     "summary": "工业和信息化部、中央网信办、市场监管总局联合调查组19日通报关于尊界V800 汽车 制动踏板总成支架断裂问题调查情况。 结果显示，断裂发生于销轴孔处，断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改， 江淮汽车 未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。 （文章来源：新华社）",
+     "title": "恒润股份董事长、总经理，遭上交所通报批评！",
+     "link": "https://stock.eastmoney.com/news/11215,202612193959700557.html",
+     "pubDate": "Sat, 19 Dec 2026 09:34:20 +0800",
+     "summary": "12月18日盘后， 恒润股份 （SH603985，股价13.26元）披露公告，上海证券交易所对公司及时任董事长任君雷、时任总经理周洪亮、时任财务总监顾学俭予以 通报批评 。此前， 恒润股份 于2026年10月31日披露《关于前期会计差错更正的公告》，对2025年一季度至2026年半年度的六期财务报表进行追溯调整。 二级市场方面， 恒润股份 5月7日盘中最高价（前复权）29.53元为年内高点，当前股价已较该高点 回撤55.09% ，年初至今（前复权）累计下跌12.78%。 前期会计差错更正 财报追溯调减 据纪律处分决定书，经上交所查明，恒润股份控股子公司上海润六尺科技有限公司将其开展的部分贸易业",
      "source": "东方财富股票",
-     "zh": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布"
+     "zh": "恒润股份董事长、总经理，遭上交所通报批评！"
     },
     {
-     "title": "【财经分析】德国经济增速有望创四年来新高 持续复苏仍面临多重挑战",
-     "link": "https://finance.eastmoney.com/news/1352,202612193959700664.html",
-     "pubDate": "Sat, 19 Dec 2026 09:18:08 +0800",
-     "summary": "新华财经法兰克福12月18日电（记者尹亮） 经历数年低迷后，德国经济今年回暖迹象更加明显。近期，德国央行及多家经济研究机构发布预测，预计2026年德国经济增速将超过1%，有望创四年来新高。 回顾2026年，在政府扩大财政支出、海外需求回升等因素带动下，德国经济增长逐步提速，但公共支出扩大与企业投资疲软并存，部分工业行业仍面临较大经营压力，就业市场持续承压。展望2027年，随着能源价格可能再度上涨、融资环境收紧以及人口老龄化影响进一步显现，德国经济能否实现更为坚实的复苏仍面临考验。 经济增长有所提速复苏步伐年内放缓 受能源危机、国际贸易环境变化以及自身产业结构调整等因素影响，德国经济近年来长期徘",
+     "title": "尊界V800制动踏板总成支架断裂问题调查情况公布，江淮召回部分尊界汽车",
+     "link": "https://finance.eastmoney.com/news/11219,202612193959702056.html",
+     "pubDate": "Sat, 19 Dec 2026 09:32:50 +0800",
+     "summary": "12月19日，工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了“尊界V800事件”的调查结果。 调查组赴涉事企业开展现场核查，封存抽取有关样车和制动踏板总成样件，问询相关人员，调取并审查有关文档、视频、数据和模型等资料；委托具备资质的专业机构、高校和科研院所开展物证鉴定、理化检测、仿真分析和试验验证；组织相关领域专家开展制动踏板总成支架结构、设计及材料特性等分析论证，全面排查失效原因。 经调查，尊界V800制动踏板总成支架断裂发生于销轴（用于连接踏板臂与支架的轴）孔处，断口形貌符合常温下的瞬时过载断裂特征。支架断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修",
      "source": "东方财富股票",
-     "zh": "【财经分析】德国经济增速有望创四年来新高 持续复苏仍面临多重挑战"
+     "zh": "尊界V800制动踏板总成支架断裂问题调查情况公布，江淮召回部分尊界汽车"
+    },
+    {
+     "title": "ARISTA网络：董事Charles Giancarlo减持5000股，套现约100.05万美元",
+     "link": "https://finance.eastmoney.com/news/11228,202612193959701418.html",
+     "pubDate": "Sat, 19 Dec 2026 09:31:14 +0800",
+     "summary": "21财经12月19日电，ARISTA网络（AristaNetworks,Inc.，纽约证券交易所：ANET）董事CharlesGiancarlo提交Form4持股变动声明。12月16日，CharlesGiancarlo通过11笔交易合计减持5000股普通股，成交价格区间195.6174至205.5099美元，加权均价约200.09美元，套现约100.05万美元。减持后，CharlesGiancarlo通过家族 信托 间接持有公司普通股174333股，另直接持有2048股。本次减持依据2026年8月21日制定的Rule10b5-1交易计划执行。 （文章来源：21财经）",
+     "source": "东方财富股票",
+     "zh": "ARISTA网络：董事Charles Giancarlo减持5000股，套现约100.05万美元"
+    },
+    {
+     "title": "江淮汽车：诚恳接受调查结论，立即启动召回工作",
+     "link": "https://finance.eastmoney.com/news/11215,202612193959701347.html",
+     "pubDate": "Sat, 19 Dec 2026 09:29:51 +0800",
+     "summary": "12月19日， 江淮汽车 发布声明：联合调查组关于尊界V800 汽车 制动踏板总成支架断裂问题调查情况的通报已发布，我们诚恳接受调查结论，认真抓好整改落实，立即启动召回工作。 我们将以更严格的要求，持续为用户提供更加安全优质的产品和服务。我们对由此给广大用户和社会各界带来的困扰深表歉意，同时对大家的关注和监督表示衷心感谢！ （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "江淮汽车：诚恳接受调查结论，立即启动召回工作"
+    },
+    {
+     "title": "近40个州政府网站瘫痪：美国多地失业系统陆续遭黑客攻击",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959701232.html",
+     "pubDate": "Sat, 19 Dec 2026 09:29:32 +0800",
+     "summary": "12 月 19 日消息，据华尔街日报报道，美国近 40 个州的失业救济系统近期陆续遭遇黑客网络攻击，导致相关政府网站瘫痪。 相关事件最早于本月初曝光，截至目前， 部分州的失业救济系统仍未恢复 ，相关福利发放也因此陷入不确定状态。由于正值圣诞假期临近之际，系统中断可能进一步影响失业人员领取救济金及提交申请。 事实上，美国 FBI 早在今年 11 月就曾发出警告，指出黑客正在利用 人工智能 加速网络攻击。随着 Artex 等新型恶意软件出现，即使技术水平相对有限的攻击者，也能够借助 AI 工具实施以往难以完成的复杂入侵行动。 对于遭到攻击的政府机构而言，在恢复网站和业务系统的同时，还必须尽可能降低",
+     "source": "东方财富股票",
+     "zh": "近40个州政府网站瘫痪：美国多地失业系统陆续遭黑客攻击"
     },
     {
      "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
      "link": "https://finance.eastmoney.com/news/1345,202612193959699772.html",
      "pubDate": "Sat, 19 Dec 2026 09:17:25 +0800",
      "summary": "日前，安徽 江淮汽车 集团股份有限公司根据《缺陷 汽车 产品召回管理条例》、《缺陷 汽车 产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。 召回编号S2026M0153I：自即日起，召回2025年4月21日至2026年9月27日生产的尊界S800 汽车 ，共计21161辆；2026年7月3日至2026年10月7日生产的尊界V800汽车，共计3667辆；2026年7月22日至2026年10月5日生产的尊界V680汽车，共计493辆。 本次召回范围内的车辆，由于制动踏板总成设计原因，极端情况下可能造成制动踏板功能失效，存在安全隐患。 本次召回活动是在国家市场监督管理总局启动",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "安徽江淮汽车集团股份有限公司召回部分尊界汽车"
-    },
-    {
-     "title": "特朗普政府计划向以色列提供近70亿美元的武器",
-     "link": "https://finance.eastmoney.com/news/1959,202612193959700018.html",
-     "pubDate": "Sat, 19 Dec 2026 09:16:06 +0800",
-     "summary": "特朗普政府计划向以色列提供近70亿美元的武器。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "特朗普政府计划向以色列提供近70亿美元的武器"
-    },
-    {
-     "title": "中国汽车工业协会：吸取经验教训 做好消费者权益保障",
-     "link": "https://finance.eastmoney.com/news/11262,202612193959699645.html",
-     "pubDate": "Sat, 19 Dec 2026 09:14:35 +0800",
-     "summary": "中国 汽车 工业协会相关负责人表示， 汽车 制动系统是行驶安全的重要保证，尊界事件社会反响巨大，说明今天的消费者对 汽车 的安全性能高度关注，建议企业积极解决问题、吸取经验教训、做好消费者权益保障。作为一个技术问题，汽车安全设计是有严谨的系统程序保障的，也有严格的仿真和试验测试手段。当然，任何汽车在使用中都有可能出现部件失效的情况。行业有缺陷产品召回的制度，一旦出现设计缺陷，企业会及时启动召回程序，避免出现类似问题。 中国汽车工业协会常务副会长付炳锋表示，请消费者放心，并信任我们的企业。我们建议企业积极解决问题、吸取经验教训、做好消费者权益保障，为品牌健康发展打好基础，也呼吁行业企业坚持长期主",
-     "source": "东方财富股票",
-     "zh": "中国汽车工业协会：吸取经验教训 做好消费者权益保障"
     },
     {
      "title": "爱打扮和不打扮的妈妈，养出来的孩子差距有多大？看完你就知道了",
@@ -2311,14 +2319,6 @@
      "summary": "父母之间的矛盾自己解决不了，就会下意识地把孩子拉进来，让他\"评评理\"，或者当传话筒。孩子为了让这个家别散，会主动站到那个位置上去。",
      "source": "经济观察网",
      "zh": "心理学上有个词叫：亲职化（那个最懂事的孩子，一辈子都可能没有走出来）"
-    },
-    {
-     "title": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
-     "link": "https://finance.eastmoney.com/news/1345,202612193959696216.html",
-     "pubDate": "Sat, 19 Dec 2026 08:59:27 +0800",
-     "summary": "工业和信息化部、中央网信办、市场监管总局联合调查组19日通报关于尊界V800 汽车 制动踏板总成支架断裂问题调查情况。 结果显示，断裂发生于销轴孔处，断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改， 江淮汽车 未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。 所谓制动踏板总成，指的是驾驶员脚踩的刹车踏板连同它背后整套机械结构，支架则是其中一个关键结构件。如果支架与总成其他部件的设计或安装匹配不当，或者支架自身的结构设计和性能存在不足，都可能影响制动可靠性，严重时或将导致支架断裂等风险。 溯源此次事件，10月8日，相关网络测评发布视频称，3",
-     "source": "东方财富资讯",
-     "zh": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况"
     },
     {
      "title": "Oil prices mixed Friday after ending week higher on Middle East attacks",

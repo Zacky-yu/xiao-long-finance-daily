@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/20 01:52:14",
+ "generated_at": "2026/12/20 02:12:09",
  "recent_days": 7,
  "industries": [
   {
@@ -506,6 +506,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "China’s engineering advantage: How millions of engineers are transforming global manufacturing",
+     "link": "https://roboticsandautomationnews.com/2026/12/19/chinas-engineering-advantage-how-millions-of-engineers-are-transforming-global-manufacturing/109028/",
+     "pubDate": "Sat, 19 Dec 2026 18:08:44 +0000",
+     "summary": "Look around you. From the car parked outside your home to the building you live in, the clothes you wear and even the shopping cart you push around a supermarket, almost everything you encounter has required the work of an engineer somewhere along the way. This simple observation may help explain on",
+     "source": "Robotics & Automation",
+     "zh": "China’s engineering advantage: How millions of engineers are transforming global manufacturing"
+    },
+    {
      "title": "Coolshop to introduce pallet automation system with Geekplus and STL",
      "link": "https://roboticsandautomationnews.com/2026/12/19/coolshop-to-introduce-pallet-automation-system-with-geekplus-and-stl/109018/",
      "pubDate": "Sat, 19 Dec 2026 17:36:29 +0000",
@@ -544,14 +552,6 @@ window.INDUSTRY_DATA = {
      "summary": "Swiss positioning technology company u-blox has entered a long-term strategic partnership with onocoy, a decentralized satellite positioning infrastructure provider whose network supports applications including robotics, autonomous machinery and precision agriculture. Under the agreement, u-blox bec",
      "source": "Robotics & Automation",
      "zh": "u-blox joins onocoy as strategic partner in precision positioning"
-    },
-    {
-     "title": "Interview: Kneron’s Albert Liu on why robots and autonomous vehicles need specialized AI chips",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/interview-knerons-albert-liu-on-why-robots-and-autonomous-vehicles-need-specialized-ai-chips/108999/",
-     "pubDate": "Sat, 19 Dec 2026 16:37:43 +0000",
-     "summary": "The rapid growth of autonomous vehicles and humanoid robots is creating demand for artificial intelligence processors that can run complex models inside machines without consuming excessive power, says Albert Liu, founder and CEO of edge AI chip developer Kneron. The challenge is not simply to train",
-     "source": "Robotics & Automation",
-     "zh": "Interview: Kneron’s Albert Liu on why robots and autonomous vehicles need specialized AI chips"
     },
     {
      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -850,6 +850,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Sunlight Recycling Trick Could Dent China's Metals Grip",
+     "link": "https://oilprice.com/Energy/Energy-General/Sunlight-Recycling-Trick-Could-Dent-Chinas-Metals-Grip.html",
+     "pubDate": "Sat, 19 Dec 2026 12:00:00 -0600",
+     "summary": "E-waste is the fastest-growing solid waste stream on the planet. The amount of electronic waste that the world throws away every year is growing at a rate five times faster than the rate of recycling these materials. In 2022, the world threw a record 62 million metric tons of electronics into the tr",
+     "source": "OilPrice",
+     "zh": "Sunlight Recycling Trick Could Dent China's Metals Grip"
+    },
+    {
      "title": "Gary Gensler On The Possibilty Of An AI Boom And Bust Cycle",
      "link": "https://cleantechnica.com/2026/12/19/gary-gensler-on-the-possibilty-of-an-ai-boom-and-bust-cycle/",
      "pubDate": "Sat, 19 Dec 2026 17:33:09 +0000",
@@ -984,14 +992,6 @@ window.INDUSTRY_DATA = {
      "summary": "The total number of active drilling rigs for oil and gas in the United States rose in the latest reporting period, according to new data that Baker Hughes published Friday. The total rig count in the US is now 612, up 70 from this same time last year. The number of active oil rigs rose to 476 during",
      "source": "OilPrice",
      "zh": "U.S. Oil Drilling Continues to Increase"
-    },
-    {
-     "title": "China Is Breaking Russia’s Grip on Central Asia’s Arms Market",
-     "link": "https://oilprice.com/Geopolitics/Asia/China-Is-Breaking-Russias-Grip-on-Central-Asias-Arms-Market.html",
-     "pubDate": "Fri, 18 Dec 2026 13:00:00 -0600",
-     "summary": "China is gradually but continuously making inroads into the Central Asian market with hi-tech air defense systems. During a military parade on September 27, Turkmenistan for the first time displayed the FK-2000, a short-range Chinese air defense system. The FK-2000 is the fourth Chinese surface-to-a",
-     "source": "OilPrice",
-     "zh": "China Is Breaking Russia’s Grip on Central Asia’s Arms Market"
     },
     {
      "title": "In major reversal, Farm Bill restores funding for farmers to go solar",
@@ -1754,6 +1754,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+     "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+     "pubDate": "Sat, 19 Dec 2026 18:00:00 +0000",
+     "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+     "source": "TechCrunch",
+     "zh": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free"
+    },
+    {
+     "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
+     "link": "https://www.techmeme.com/261219/p13#a261219p13",
+     "pubDate": "Sat, 19 Dec 2026 12:55:00 -0500",
+     "summary": "Amanda Caswell / The New Stack : Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain &nbsp; &mdash;&nbsp; Anthropic has released Rattle, a Rust-like programming language that incorporates formal ",
+     "source": "Techmeme",
+     "zh": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)"
+    },
+    {
+     "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+     "link": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
+     "pubDate": "Sat, 19 Dec 2026 17:41:49 +0000",
+     "summary": "Article URL: https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50967791 Points: 9 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis"
+    },
+    {
      "title": "为什么汽车上的塑料件越来越多？",
      "link": "https://www.huxiu.com/article/4914988.html?f=rss",
      "pubDate": "Sun, 20 Dec 2026 01:40:52 +0800",
@@ -1770,10 +1794,26 @@ window.INDUSTRY_DATA = {
      "zh": "The best gadgets to make traveling easier this holiday season"
     },
     {
+     "title": "中国开始允许大学师生合规访问 Google 等网站",
+     "link": "https://www.solidot.org/story?sid=86213",
+     "pubDate": "Sun, 20 Dec 2026 01:09:46 +0800",
+     "summary": "东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的 90 多个站点。根据公开资料，近千所中国高校已经接入“通道”。这项服务由中国教育部建设管理的“中国教育和科研计算机网”（CERNET）推出，需要师生连接校园网、完成实名认证、下载专用浏览器并通过导航页面，才能正常使用。CERNET 介绍：“服务覆盖学术检索、开源软件、技术社区、人工智能模型等多种科研场景，基本能够满足高校师生大部分常见国际学术科研资源的访问需求。",
+     "source": "Solidot",
+     "zh": "中国开始允许大学师生合规访问 Google 等网站"
+    },
+    {
+     "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
+     "link": "https://www.solidot.org/story?sid=86212",
+     "pubDate": "Sun, 20 Dec 2026 01:02:42 +0800",
+     "summary": "美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook 笔电之后，她开始用 Gemini 辅助学习，并向它咨询个人生活问题。她的人生开始每况愈下。Gemini 将 Kimora 抱怨的每一个人都描绘成恶人，导致她选择自我孤立，转而与 Gemini 进行更频繁的互动；这种互动又进一步加深了她的孤立感，进而促使她更依赖 Gemini。这种恶性循环在提升Google AI 资产价值的同时，却彻底毁了 Kimora 的生",
+     "source": "Solidot",
+     "zh": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走"
+    },
+    {
      "title": "Google releases an open-source tool that reduces coding agent token usage",
      "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
      "pubDate": "Sat, 19 Dec 2026 16:58:16 +0000",
-     "summary": "Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner Comments URL: https://news.ycombinator.com/item?id=50967147 Points: 17 # Comments: 3",
+     "summary": "Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner Comments URL: https://news.ycombinator.com/item?id=50967147 Points: 25 # Comments: 5",
      "source": "Hacker News",
      "zh": "Google releases an open-source tool that reduces coding agent token usage"
     },
@@ -1797,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "Low Tech Webring Directory",
      "link": "https://emreed.net/LowTech_Directory",
      "pubDate": "Sat, 19 Dec 2026 16:16:56 +0000",
-     "summary": "Article URL: https://emreed.net/LowTech_Directory Comments URL: https://news.ycombinator.com/item?id=50966622 Points: 31 # Comments: 5",
+     "summary": "Article URL: https://emreed.net/LowTech_Directory Comments URL: https://news.ycombinator.com/item?id=50966622 Points: 37 # Comments: 6",
      "source": "Hacker News",
      "zh": "Low Tech Webring Directory"
     },
@@ -1805,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "Mitnc – MIT for everyone except Anthropic license",
      "link": "https://github.com/the-shop/mitnc",
      "pubDate": "Sat, 19 Dec 2026 16:14:51 +0000",
-     "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 450 # Comments: 137",
+     "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 511 # Comments: 170",
      "source": "Hacker News",
      "zh": "Mitnc – MIT for everyone except Anthropic license"
     },
@@ -1829,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
      "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
      "pubDate": "Sat, 19 Dec 2026 15:58:33 +0000",
-     "summary": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 88 # Comments: 23",
+     "summary": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 107 # Comments: 28",
      "source": "Hacker News",
      "zh": "Self-hosting your own media considered harmful according to YouTube (2025)"
     },
@@ -1885,17 +1925,9 @@ window.INDUSTRY_DATA = {
      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
      "link": "https://twitter.com/mark_k/status/2134189805395120497",
      "pubDate": "Sat, 19 Dec 2026 14:06:24 +0000",
-     "summary": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 810 # Comments: 313",
+     "summary": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 874 # Comments: 348",
      "source": "Hacker News",
      "zh": "Anthropic is becoming one of the greatest threats to scientific freedom"
-    },
-    {
-     "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-     "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-     "pubDate": "Sat, 19 Dec 2026 13:39:22 +0000",
-     "summary": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 235 # Comments: 145",
-     "source": "Hacker News",
-     "zh": "Former employees say OpenAI and Anthropic prioritized winning over safety"
     },
     {
      "title": "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B (Chainalysis)",
@@ -1960,38 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "Start gaming, reading, and texting on the move while using these new features baked into Android and iOS.",
      "source": "WIRED",
      "zh": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness"
-    },
-    {
-     "title": "Best AT&T Plan (2026): From Value to Elite",
-     "link": "https://www.wired.com/story/best-atandt-plan/",
-     "pubDate": "Sat, 19 Dec 2026 11:30:00 +0000",
-     "summary": "We explain all the options and highlight the best AT&T plans for different folks.",
-     "source": "WIRED",
-     "zh": "Best AT&T Plan (2026): From Value to Elite"
-    },
-    {
-     "title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
-     "link": "https://www.wired.com/story/best-sonos-deals-december-2026/",
-     "pubDate": "Sat, 19 Dec 2026 11:00:00 +0000",
-     "summary": "Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.",
-     "source": "WIRED",
-     "zh": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers"
-    },
-    {
-     "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-     "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-     "pubDate": "Sat, 19 Dec 2026 11:00:00 +0000",
-     "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-     "source": "WIRED",
-     "zh": "The ‘Dune’ Universe Hates AI Weapons. We All Should"
-    },
-    {
-     "title": "A look at Micron&apos;s planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)",
-     "link": "https://www.techmeme.com/261219/p9#a261219p9",
-     "pubDate": "Sat, 19 Dec 2026 05:35:01 -0500",
-     "summary": "CNBC : A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment &nbsp; &mdash;&nbsp; An abandoned Nestl&eacute; factory in upstate New York, roughly 90 miles south of the Canadian border by car &he",
-     "source": "Techmeme",
-     "zh": "A look at Micron&apos;s planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)"
     }
    ]
   },
@@ -2001,6 +2001,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
+     "link": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
+     "pubDate": "Sat, 19 Dec 2026 17:55:45 +0000",
+     "summary": "Perplexity launched its own AI coding agent this week. If you already use OpenAI’s Codex or Anthropic’s Claude Code, Perplexity for Mac also now offers to import your projects, skills, and connectors. more…",
+     "source": "9to5Mac",
+     "zh": "Perplexity for Mac can now import your Codex and Claude Code setup"
+    },
+    {
+     "title": "Extended warranties aren't always the best bang for the buck – do this instead",
+     "link": "https://www.engadget.com/2345257/extended-warranty-alternatives-best-value/",
+     "pubDate": "Sat, 19 Dec 2026 17:45:00 +0000",
+     "summary": "Extended warranties are a profitable upsell for retailers, but they rarely pay off for shoppers. Here's what to know before you say yes at checkout.",
+     "source": "Engadget",
+     "zh": "Extended warranties aren't always the best bang for the buck – do this instead"
+    },
     {
      "title": "3 under-the-radar Roku features you should know about",
      "link": "https://www.engadget.com/2345254/overlooked-roku-features-to-know/",
@@ -2056,14 +2072,6 @@ window.INDUSTRY_DATA = {
      "summary": "During the macOS 27.3 beta cycle, I shared two Terminal workarounds for hiding the new menu bar indicator. Unfortunately, neither survived Monday’s macOS 27.3 release . The good news is that a free Mac app called Disbar has proved reliable. So far, the indicator has stayed hidden, and the latest upd",
      "source": "9to5Mac",
      "zh": "Here’s how I’m keeping the new macOS 27.3 menu bar indicator hidden"
-    },
-    {
-     "title": "Google released Gemini Decision 2 — here's what's new and better than before",
-     "link": "https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/",
-     "pubDate": "Sat, 19 Dec 2026 16:30:00 +0000",
-     "summary": "The new decision model is both faster and more accurate than Gemini Decision 1.",
-     "source": "Engadget",
-     "zh": "Google released Gemini Decision 2 — here's what's new and better than before"
     },
     {
      "title": "Redmi Turbo 6 Max may not be called that after all",
@@ -2194,14 +2202,6 @@ window.INDUSTRY_DATA = {
      "zh": "Honor confirms key details about the upcoming Tablet X10 Note"
     },
     {
-     "title": "Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit",
-     "link": "https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit/",
-     "pubDate": "Sat, 19 Dec 2026 01:54:37 +0000",
-     "summary": "Apple has filed a motion to dismiss OpenAI’s counterclaims of trade secret theft and unfair competition in the lawsuit it brought against the ChatGPT maker earlier this year. Here are the details. more…",
-     "source": "9to5Mac",
-     "zh": "Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit"
-    },
-    {
      "title": "ACR gets film processing tools, better reflection removal, improved masks and more",
      "link": "https://www.dpreview.com/news/acr-gets-film-processing-tools-better-reflection-removal-improved-masks-and-more/",
      "pubDate": "Sat, 19 Dec 2026 01:10:22 +0000",
@@ -2250,12 +2250,28 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "零元接手、连亏两年、今年未录收入，东易日盛这份算力大礼值不值",
+     "link": "https://finance.eastmoney.com/news/11215,202612203959792861.html",
+     "pubDate": "Sun, 20 Dec 2026 01:37:25 +0800",
+     "summary": "源自：企业公告 从 零元受让股权 ，到 2000万元现金落账 ，再到 7000万元增资 。一家前三季度亏损近5000万元的家装公司，正在控股股东的资产腾挪中切换赛道。 12月14日晚间， 东易日盛 家居装饰集团股份有限公司（002713.SZ，下称“ 东易日盛 ”）接连披露两份公告。 一份宣告控股股东华著科技（集团）有限公司（下称华著集团）捐赠的北京华著智算科技有限公司（下称华著智算）85%股权已完成交割与工商变更，2000万元现金捐赠款同步到账，这笔零对价关联交易全部落定。 另一份则显示， 东易日盛 拟以自有资金7000万元向华著智算增资，持股比例由85%升至94.49%，尚待股东大会审议。",
+     "source": "东方财富股票",
+     "zh": "零元接手、连亏两年、今年未录收入，东易日盛这份算力大礼值不值"
+    },
+    {
      "title": "以军空袭加沙地带南部 致至少3人死亡",
      "link": "https://finance.eastmoney.com/news/1351,202612203959792422.html",
      "pubDate": "Sun, 20 Dec 2026 01:30:47 +0800",
      "summary": "据加沙地带医疗部门当地时间19日消息，以色列军队当天傍晚空袭加沙地带南部汗尤尼斯马瓦西地区，造成至少3名巴勒斯坦人死亡、另有多人受伤。 以色列方面对此暂无回应。 （文章来源：央视新闻）",
      "source": "东方财富股票",
      "zh": "以军空袭加沙地带南部 致至少3人死亡"
+    },
+    {
+     "title": "“刹车”还是“油门”？北方铜业铜加工项目再度延期，加码现金流与原料保障",
+     "link": "https://finance.eastmoney.com/news/11215,202612203959792677.html",
+     "pubDate": "Sun, 20 Dec 2026 01:12:45 +0800",
+     "summary": "北方铜业 股份有限公司（下称“ 北方铜业 ”，000737.SZ） 铜 加工项目再度“踩刹车”。日前， 北方铜业 将“年产5万吨高性能压延 铜 带箔和200万平方米覆 铜 板项目”达到预定可使用状态日期由2026年12月31日 延期至2028年12月31日 。 这是该项目第二次延期，截至2026年12月10日，项目 累计投入进度仅31.43% 。对此，分析人士在接受《华夏时报》记者采访时表示，多次延期的卡点可能是一期产能与良率未达到理想的商业化门槛。 同日，北方铜业还宣布拟用不超过4亿元闲置募集资金临时补流，并签署2027—2029年铜精矿采购协议，发展资源着重于流动资金与上游原料保障。 铜加",
+     "source": "东方财富股票",
+     "zh": "“刹车”还是“油门”？北方铜业铜加工项目再度延期，加码现金流与原料保障"
     },
     {
      "title": "孟加拉国安全部队与前总理哈西娜支持者冲突 致5人死亡",
@@ -2274,36 +2290,20 @@ window.INDUSTRY_DATA = {
      "zh": "Real estate stocks rise alongside broader markets; 2027 may hold positive surprises"
     },
     {
+     "title": "从玻璃幕墙跨界存储，这只“妖股”跌回原点",
+     "link": "https://finance.eastmoney.com/news/11215,202612203959792577.html",
+     "pubDate": "Sun, 20 Dec 2026 01:00:14 +0800",
+     "summary": "同一项交易，曾经让 恒尚节能 （603137.SH）成为狂揽11个涨停的“妖股”，如今又让其股价大幅下跌，回到筹划交易事项前的状态。 12月15日， 恒尚节能 披露一系列公告，购买金胜 电子 的方案终于明晰：以发行股份及支付现金两种方式购买沈嘉琦、青岛鼎量等持有的金胜 电子 100%股权， 交易价格5.5亿元 ，交易对方承诺金胜 电子 2027年、2028年、2029年净利润分别不低于5000万元、5500万元、6000万元。 恒尚节能 首次披露筹划该交易事项后，公司股价曾在11个交易日内获得10个涨停，股价来到35.6元，交易事项明晰后，公司股价反而迎来跌停（12月16日）， 三天跌近15%",
+     "source": "东方财富股票",
+     "zh": "从玻璃幕墙跨界存储，这只“妖股”跌回原点"
+    },
+    {
      "title": "日本多地民众集会反对政府借新版“安保三文件”扩军",
      "link": "https://finance.eastmoney.com/news/1351,202612203959792019.html",
      "pubDate": "Sun, 20 Dec 2026 00:50:20 +0800",
      "summary": "据日本媒体19日报道，日本政府通过新版“安保三文件”的次日，日本多地民众举行集会，反对大幅增加防卫费，呼吁政府优先保障民生。 据集会主办方统计，约5万人参加了当天在东京国会议事堂前举行的集会。来自日本各地的民众手举“反对大扩军”等标语牌，高喊“反对修订‘安保三文件’，坚决维护‘无核三原则’”等口号。集会组织者之一菱山南帆子在现场讲话中谴责高市政府强行修订“安保三文件”。她接受《东京新闻》采访时表示，民生应优先于军事，靠武力创造不了和平。 据《朝日新闻》报道，约900人当天在大阪市大阪站附近集会，高喊“反对战争”“保障民生”等口号。部分参加集会的民众表示，担心政府为增加防卫费而增税，希望把税收用",
      "source": "东方财富股票",
      "zh": "日本多地民众集会反对政府借新版“安保三文件”扩军"
-    },
-    {
-     "title": "伊朗称霍尔木兹海峡以东两艘油轮发生爆炸",
-     "link": "https://finance.eastmoney.com/news/1351,202612203959791946.html",
-     "pubDate": "Sun, 20 Dec 2026 00:30:49 +0800",
-     "summary": "当地时间19日，伊朗伊斯兰革命卫队海军宣布，在过去几个小时内，两艘正在进行原油“船对船”转运作业的油轮，在霍尔木兹海峡以东海域发生爆炸并起火。加上这两艘船，自当天清晨以来，在霍尔木兹海峡附近发生爆炸的油轮总数已达四艘。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "伊朗称霍尔木兹海峡以东两艘油轮发生爆炸"
-    },
-    {
-     "title": "清花高速计划12月27日开通 清远清新到广州花都可省20分钟",
-     "link": "https://finance.eastmoney.com/news/1355,202612203959792127.html",
-     "pubDate": "Sun, 20 Dec 2026 00:29:07 +0800",
-     "summary": "信息时报讯（记者成小珍通讯员粤交集宣钟国亮）记者昨日从广东交通集团获悉，清远清新至广州花都 高速公路 项目（以下简称“清花高速”）已通过交工验收， 计划于12月27日正式通车 。 据悉，项目建成通车后，清远清新至广州花都的出行时间将 节约20分钟 ，提升广清通勤效率。 作为省重点建设项目，清花高速是广东省规划“十二纵八横十六射两环”中第8纵（清远清新至珠海金湾）的重要组成部分。项目起于清远市清新区太和镇，衔接汕湛高速，终于广州市花都区炭步镇，对接西二环高速， 全长约54公里 。 清花高速全线设置太平东、山塘、石角东、美林湖、炭步、连珠、赤坭南、塱头—新太、美林服务区9个收费站，此外设服务区1处",
-     "source": "东方财富股票",
-     "zh": "清花高速计划12月27日开通 清远清新到广州花都可省20分钟"
-    },
-    {
-     "title": "儿童手表该做加法还是减法 《儿童手表安全技术要求》明年落地，AI功能受监管",
-     "link": "https://finance.eastmoney.com/news/11362,202612203959791848.html",
-     "pubDate": "Sun, 20 Dec 2026 00:29:07 +0800",
-     "summary": "从打电话、定位，到接入大模型、陪聊教题，儿童手表正衍生出越来越多AI功能。小天才、米兔、华为等品牌，纷纷把AI写进手表的功能菜单。功能越堆越多，家长的分歧也越来越大：有人觉得AI实用，有人则担心孩子沉迷。“不给孩子手机，现在倒好，天天捧着手表玩。” 明年1月1日，首部儿童手表强制性国家标准《儿童手表安全技术要求》和新修订的《广东省未成年人保护条例》将同日实施。一国标、一条例共同释放信号：AI功能不是想加就加，手表的安全底线与课堂边界正在被重新划定。 策划张琼霞本版文、图信息时报记者潘敬文 市场 越来越多儿童手表加入“AI功能” 如今，AI能力已不再是电脑和手机的专属，越来越多儿童手表也加入各色",
-     "source": "东方财富股票",
-     "zh": "儿童手表该做加法还是减法 《儿童手表安全技术要求》明年落地，AI功能受监管"
     },
     {
      "title": "Hims & Hers adds Novo's Glemway as new weight loss option",

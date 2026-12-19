@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/19 14:32:03",
+ "generated_at": "2026/12/19 14:52:06",
  "recent_days": 7,
  "industries": [
   {
@@ -97,14 +97,6 @@
      "zh": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model"
     },
     {
-     "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
-     "link": "https://www.qbitai.com/2026/12/517984.html",
-     "pubDate": "Fri, 18 Dec 2026 14:40:25 +0000",
-     "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
-     "source": "量子位",
-     "zh": "创造奇迹！腾势Z量产电车纽北圈速第一"
-    },
-    {
      "title": "GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分",
      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=3&sn=f3bc12234828fe9d9d7331f8c51af7f0",
      "pubDate": "Fri, 18 Dec 2026 22:29:00 +0800",
@@ -135,14 +127,6 @@
      "summary": "智东西 作者 | 毕伟豪 编辑｜漠影 最近， 视频生成模型战场简直可以用惨烈来形容 。从画质、运镜到动作表现等等，各家可谓八仙过海，各显神通。 今天，LibTV正式上线字节跳动最新一代视频生成模型Seedance 2.6。这一次，字节选择了两个有些刁钻、却直接决定影视作品质量的突破方向—— 演技和导演能力 。 话不多说，先来看一段视频。我们 没有给出详细的分镜和表演指令 ，仅仅提供了剧情，剩下的都交给模型自由发挥。 除夕夜，一名留在消防站值班的年轻消防员，意外吃到了妈妈亲手包的饺子。 类似的内容，或许我们在短视频平台上已经刷到过无数次了，但几乎每一次都会被不同的人和相同的情节所感动， 因为足够",
      "source": "智东西",
      "zh": "我LibTV里拷打Seedance 2.6：机器人在新模型加持下也学会演戏了"
-    },
-    {
-     "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-     "link": "https://www.qbitai.com/2026/12/517972.html",
-     "pubDate": "Fri, 18 Dec 2026 13:33:17 +0000",
-     "summary": "大Bench理论是对的",
-     "source": "量子位",
-     "zh": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创"
     },
     {
      "title": "2027，超级智能之年：新智元英雄帖",
@@ -185,30 +169,6 @@
      "zh": "1万个Agent上岗！AI三年创收25亿，年Token调用量超14万亿，TCL晒出AI成绩单"
     },
     {
-     "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-     "link": "https://www.qbitai.com/2026/12/517873.html",
-     "pubDate": "Fri, 18 Dec 2026 09:38:37 +0000",
-     "summary": "",
-     "source": "量子位",
-     "zh": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞"
-    },
-    {
-     "title": "对话陈安妮：搞破产了都要做仿生Agent",
-     "link": "https://www.qbitai.com/2026/12/517876.html",
-     "pubDate": "Fri, 18 Dec 2026 09:38:27 +0000",
-     "summary": "Livo要做仿生大脑。",
-     "source": "量子位",
-     "zh": "对话陈安妮：搞破产了都要做仿生Agent"
-    },
-    {
-     "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
-     "link": "https://www.qbitai.com/2026/12/517864.html",
-     "pubDate": "Fri, 18 Dec 2026 09:32:41 +0000",
-     "summary": "还是算力的问题",
-     "source": "量子位",
-     "zh": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权"
-    },
-    {
      "title": "穆拉蒂发新模型：能听出空气里的“尴尬”，边聊边生成网页",
      "link": "https://zhidx.com/p/621714.html",
      "pubDate": "Fri, 18 Dec 2026 17:10:47 +0800",
@@ -247,6 +207,46 @@
      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
      "source": "OpenAI",
      "zh": "Introducing GPT-Live-1.2 with full-duplex video"
+    },
+    {
+     "title": "小鹏、宇树、徐工都在用，火山引擎大模型开始深入实体业了",
+     "link": "https://zhidx.com/p/621789.html",
+     "pubDate": "Fri, 18 Dec 2026 15:26:09 +0800",
+     "summary": "智东西 作者 | ZeR0 编辑 | 漠影 智东西12月18日报道，今日，在2026火山引擎FORCE原动力大会GenMedia主论坛上，火山引擎智能算法负责人吴迪介绍了GenMedia多模态模型矩阵在声音、图像、三维、视频与可交互世界等形态上的能力进展。 Seedance将过去依赖实拍、特效团队和长周期制作的影像内容，变成创作者可以用指令直接生成、反复迭代的生产工具。 同时，Seedance持续迭代视频模型水准，并与顶级的导演、工作室、创作团队合作。 在音频、图像、三维与可交互世界等形态上，模型矩阵能力也在对齐专业生产标准： Seed Audio 1.5让声音从“朗读文字”走向“理解画面”，",
+     "source": "智东西",
+     "zh": "小鹏、宇树、徐工都在用，火山引擎大模型开始深入实体业了"
+    },
+    {
+     "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+     "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+     "pubDate": "Fri, 18 Dec 2026 05:00:13 GMT",
+     "summary": "",
+     "source": "Hugging Face",
+     "zh": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+    },
+    {
+     "title": "两年了，AI打宝可梦，终拿天梯第一！初代Claude没出新手村",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749737&idx=3&sn=a235da295ac438742dd0f86a3e5d28a7",
+     "pubDate": "Fri, 18 Dec 2026 11:57:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "两年了，AI打宝可梦，终拿天梯第一！初代Claude没出新手村"
+    },
+    {
+     "title": "2027，超级智能之年：新智元ALL in ASI英雄帖",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749737&idx=2&sn=2349a0a51543299197008d372d01c29b",
+     "pubDate": "Fri, 18 Dec 2026 11:57:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "2027，超级智能之年：新智元ALL in ASI英雄帖"
+    },
+    {
+     "title": "英伟达的卡，卡不住中国智驾了？华为云悄悄憋出一个大招！",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749737&idx=1&sn=7aa64ef9c9268d0fb70521427bac222a",
+     "pubDate": "Fri, 18 Dec 2026 11:57:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "英伟达的卡，卡不住中国智驾了？华为云悄悄憋出一个大招！"
     }
    ]
   },
@@ -849,6 +849,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Celloraa Energy plans $325 million solar manufacturing investment in India",
+     "link": "https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat/",
+     "pubDate": "Sat, 19 Dec 2026 06:30:00 +0000",
+     "summary": "Celloraa Energy plans to invest more than $325 million in solar cell, ingot and wafer manufacturing in Gujarat. Its 1.2 GW TOPCon solar cell facility in Surat is expected to be commissioned by the end of 2027. The post Celloraa Energy plans $325 million solar manufacturing investment in India appear",
+     "source": "pv magazine",
+     "zh": "Celloraa Energy plans $325 million solar manufacturing investment in India"
+    },
+    {
      "title": "Storage takes center stage in Italy",
      "link": "https://www.pv-magazine.com/2026/12/19/storage-takes-center-stage-in-italy/",
      "pubDate": "Sat, 19 Dec 2026 05:00:00 +0000",
@@ -980,7 +988,7 @@
      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
      "link": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
      "pubDate": "Fri, 18 Dec 2026 11:12:41 -0500",
-     "summary": "The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
+     "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
      "source": "Utility Dive",
      "zh": "New York, other states sue Trump administration over $1.22B offshore wind buyback"
     },
@@ -993,12 +1001,12 @@
      "zh": "German Bundesrat approves 2027 renewables law and grid package"
     },
     {
-     "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
+     "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
      "link": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
      "pubDate": "Fri, 18 Dec 2026 10:13:01 -0500",
-     "summary": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Backed by Google, it&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
+     "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
      "source": "Utility Dive",
-     "zh": "Construction begins on large gas plant with carbon capture, possibly a US first"
+     "zh": "Construction begins on large gas plant with carbon capture, possibly a first in the US"
     },
     {
      "title": "Manufacturing round-up: Midsummer equipment order, SolarMax manufacturing plant and Mission Solar, Tongwei new modules",
@@ -1023,14 +1031,6 @@
      "summary": "Benan Energy has deployed a 4.5 MW/9.44 MWh system combining electricity cost management with grid demand response. The post Sodium-ion battery storage enters China’s data center market appeared first on pv magazine Global .",
      "source": "pv magazine",
      "zh": "Sodium-ion battery storage enters China’s data center market"
-    },
-    {
-     "title": "The Hydrogen Stream: Hydro X ships first commercial hydrogen storage units to Japan",
-     "link": "https://www.pv-magazine.com/2026/12/18/the-hydrogen-stream-hydro-x-ships-first-commercial-hydrogen-storage-units-to-japan/",
-     "pubDate": "Fri, 18 Dec 2026 12:51:18 +0000",
-     "summary": "In other news, researchers at Texas Tech University have highlighted uncertainties surrounding underground hydrogen storage well integrity, while the UK government has outlined a more targeted hydrogen support strategy and Thyssenkrupp Nucera has reported a sharp decline in annual revenue. The post ",
-     "source": "pv magazine",
-     "zh": "The Hydrogen Stream: Hydro X ships first commercial hydrogen storage units to Japan"
     },
     {
      "title": "Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation",
@@ -1753,6 +1753,46 @@
    "total": 18,
    "items": [
     {
+     "title": "OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户",
+     "link": "https://www.huxiu.com/article/4914877.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 14:38:51 +0800",
+     "summary": "本文来自微信公众号： 机器之心 ，编辑：陈陈，作者：机器之心 人类必须始终掌握未来的主导权，包括AI发展的未来。 12月18日，OpenAI在最新发布的一篇研究文章中发出警告，如果模型能力持续提升，而人类的理解能力未能同步增强，那么，决定AI未来发展方向的关键决策权，可能逐渐被交给AI自己。 尤其在安全与对齐领域，基于充分证据做出决策，对于降低AI失控风险至关重要。 近期，OpenAI接连发布了多份报告，介绍AI Agent在内部科研工作中的快速普及情况，还专门撰文探讨了超级智能时代保持人类理解能力的重要性。 在最新研究中，OpenAI进一步调查了三个问题。 AI Agent在科研过程中做出了",
+     "source": "虎嗅",
+     "zh": "OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户"
+    },
+    {
+     "title": "Report: Alibaba&apos;s AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (Ann Cao/South China Morning Post)",
+     "link": "https://www.techmeme.com/261219/p4#a261219p4",
+     "pubDate": "Sat, 19 Dec 2026 01:35:02 -0500",
+     "summary": "Ann Cao / South China Morning Post : Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model &nbsp; &mdash;&nbsp; Alibaba Group Holding's annualised recurring revenue (ARR) from artificial intellig",
+     "source": "Techmeme",
+     "zh": "Report: Alibaba&apos;s AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (Ann Cao/South China Morning Post)"
+    },
+    {
+     "title": "沙特海外仓备货新规后，我们的滞销库存该怎么处理？",
+     "link": "https://www.baijing.cn/question/639530",
+     "pubDate": "Sat, 19 Dec 2026 06:34:14 +0000",
+     "summary": "刚收到沙特海外仓服务商通知，自本月起SABER证书信息需与仓内SKU逐一匹配，否则无法安排出库。我们做小家电，团队12人，月备货预算约80万，在利雅得和迪拜各租了一个仓。新规后清关时效从5天拖到11天，滞销库存占比升到23%，仓储费环比涨了18%。已试过把滞销SKU转到阿联酋仓，但跨仓调拨成本又吃掉利润。现在卡在是继续按新规补证还是直接弃货清仓，想判断这两种方案的成本临界点该按什么标准算。",
+     "source": "白鲸出海",
+     "zh": "沙特海外仓备货新规后，我们的滞销库存该怎么处理？"
+    },
+    {
+     "title": "核电首获国家级“零碳身份证”",
+     "link": "https://www.huxiu.com/article/4914875.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 14:31:03 +0800",
+     "summary": "本文来自微信公众号： 界面新闻 ，作者：席菁华 国家层面首次为核电确立“专属”的环境属性凭证。 12月17日，国家发改委、国家能源局联合印发《关于核发核电零碳电力证书的通知》（下称《通知》），明确自2027年1月1日起，核电零碳电力证书将在全国范围核发。 核电是零碳排放、低碳足迹的清洁电力，但长期缺少与之相匹配的环境价值实现机制，是唯一被排除在绿电绿证体系之外的非化石能源。 绿证是可再生能源绿色电力证书，自2017年试行即面向可再生能源发电，首批覆盖风电、光伏；2023年绿证核发全覆盖后，常规水电、生物质、地热、海洋能、海上风电、光热等可再生能源相继纳入。规则设计对标国际可再生能源证书体系，中",
+     "source": "虎嗅",
+     "zh": "核电首获国家级“零碳身份证”"
+    },
+    {
+     "title": "做了三年企业AI，我越来越在意分寸",
+     "link": "https://www.huxiu.com/article/4914873.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 14:30:29 +0800",
+     "summary": "本文来自微信公众号： 奇说一二三 ，作者：奇文天翔 一条AI建议，写在屏幕上，员工可以参考。 给它加一个必须点击的按钮，它就成了一道工序。 再把完成率放进主管的考核表里，它就成了一项制度。 过去三年，我在一家互联网保险公司，负责推动AI在健康险业务中的应用。以前做产品，我很关心第一步，AI能不能给出一条好建议。现在，最让我费心的往往是后面两步。 比如，同样是AI提醒销售联系客户，有一通电话，我希望主管追问一句“昨天为什么没打？”还有一通，我希望销售有权先不打。 一、下午三点，谁决定打这通电话？ 我们做过一个产品，叫“客户雷达”。我最初的设想颇有些雄心，想让AI指挥销售。 一个销售手里几百个客户",
+     "source": "虎嗅",
+     "zh": "做了三年企业AI，我越来越在意分寸"
+    },
+    {
      "title": "Nothing 旗下神秘新机 A036 现身 Devcheck 平台：6.67 英寸 120Hz 面板、天玑 6300 Apex 处理器",
      "link": "https://www.ithome.com/1/044/496.htm",
      "pubDate": "Sat, 19 Dec 2026 06:19:35 GMT",
@@ -1881,30 +1921,6 @@
      "zh": "泰国手游素材本地化后CPI反而涨了，问题出在哪？"
     },
     {
-     "title": "中国大模型“算力大迁徙”，国产芯片能否顺利“接棒”？",
-     "link": "https://www.huxiu.com/article/4914870.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 13:49:04 +0800",
-     "summary": "本文来自微信公众号： 经济观察报 ，作者：郑晨烨 与推理相比，大模型训练对算力规模和算力集群稳定性的要求高得多。把训练迁移到国产算力上，要靠芯片、制造和软件的长期投入，对国产大模型来说，这或许是又一次长征。 国产大模型训练向国产算力的迁移正在提速。 12月15日，海光信息（688041.SH）在光合组织2026人工智能创新大会上，发布了面向大模型训练和推理的新一代加速芯片深算四号（DCU-4G）；此前的12月6日，摩尔线程（688795.SH）亦公告称，2万张MTT S5000算力卡已在单体智算集群交付并全部上架点亮，主要用于大模型训练。 相关数据也在印证这一趋势。根据市场研究机构IDC的数据",
-     "source": "虎嗅",
-     "zh": "中国大模型“算力大迁徙”，国产芯片能否顺利“接棒”？"
-    },
-    {
-     "title": "钠电商业化“冷起步”：订单超100GWh、出货5GWh级",
-     "link": "https://www.huxiu.com/article/4914869.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 13:48:14 +0800",
-     "summary": "本文来自微信公众号： 经济观察报 ，作者：王帅国 翻开出货数据，2026年全行业钠电出货量大约只有5GWh到6GWh，多数企业停留在数百MWh的量级，钠电电芯价格仍比磷酸铁锂高出三到四成。订单和交付在往上走，出货量却没有跟上。这到底是一个新阶段的起点，还是被订单数字放大的假象？ 进入12月，钠电产业接连出现几个大动作。12月10日，宁德时代钠电储能系统批量下线并发运，首批产品进入整站交付阶段，计划2027年推进规模化应用。12月11日，比亚迪钠电池首次装载于青岛港全自动化码头的AGV（自动导引车）上投入实际作业，实现了该领域的首次装车应用。 更早之前，海辰储能发布了搭载785Ah大电芯的4MW",
-     "source": "虎嗅",
-     "zh": "钠电商业化“冷起步”：订单超100GWh、出货5GWh级"
-    },
-    {
-     "title": "借力中国开源模型，法国AI独苗叫板DeepSeek",
-     "link": "https://www.huxiu.com/article/4914868.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 13:42:37 +0800",
-     "summary": "本文来自微信公众号： 科工力量 ，作者：沈见微 半个月前，法国AI企业Mistral刚刚把中国智谱最新的大模型搬上自己的云服务平台；半个月后，这家公司的高管却对媒体表示，现在已经没有充分的理由再使用中国大模型了。 12月2日，智谱发布旗舰大模型GLM-5.4。就在当天，Mistral便宣布将这款模型引入自己的云服务平台，向客户提供推理服务。 半个月后的12月17日，Mistral联手英伟达发布了两款新一代大模型——Mistral 5 Nano和Mistral 5 Flash。按照Mistral的说法，新模型不仅能够以更小的参数规模实现与DeepSeek、智谱、通义千问等中国大模型相当的性能，还",
-     "source": "虎嗅",
-     "zh": "借力中国开源模型，法国AI独苗叫板DeepSeek"
-    },
-    {
      "title": "北美短剧投流素材日更压力下，5人小团队怎么排期？",
      "link": "https://www.baijing.cn/question/639527",
      "pubDate": "Sat, 19 Dec 2026 05:29:41 +0000",
@@ -1916,7 +1932,7 @@
      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
      "link": "https://opendingo.com/research/2026-11-popular-websites",
      "pubDate": "Sat, 19 Dec 2026 05:17:10 +0000",
-     "summary": "Article URL: https://opendingo.com/research/2026-11-popular-websites Comments URL: https://news.ycombinator.com/item?id=50961743 Points: 3 # Comments: 1",
+     "summary": "Article URL: https://opendingo.com/research/2026-11-popular-websites Comments URL: https://news.ycombinator.com/item?id=50961743 Points: 20 # Comments: 3",
      "source": "Hacker News",
      "zh": "42% of websites that accepted \"Reject all\" still loaded trackers"
     },
@@ -1937,14 +1953,6 @@
      "zh": "TikTok Shop 沙特直播佣金拉高后，备货和退货还能撑住吗？"
     },
     {
-     "title": "印尼TikTok Shop直播佣金刚调，投流CPA涨到多少还能保本？",
-     "link": "https://www.baijing.cn/question/639524",
-     "pubDate": "Sat, 19 Dec 2026 04:10:37 +0000",
-     "summary": "做印尼TikTok Shop美妆个护，团队12人，月投流预算约1.5万美元，直播起量阶段。上周平台佣金结构调整后，我们把单场直播投流从每天120美元提到180美元，CPA从2.1美元抬到2.9美元，转化率还掉了约1.5个百分点，ROI从3.2压到2.4。已经试过换素材、缩窄定向人群、把直播时长拉到6小时，卡在不知道CPA到多少该停投。按现在的佣金和退货率，CPA的保本上限该怎么算？",
-     "source": "白鲸出海",
-     "zh": "印尼TikTok Shop直播佣金刚调，投流CPA涨到多少还能保本？"
-    },
-    {
      "title": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
      "link": "https://www.techmeme.com/261218/p48#a261218p48",
      "pubDate": "Fri, 18 Dec 2026 23:05:06 -0500",
@@ -1956,7 +1964,7 @@
      "title": "Gitlab.com now supports post-quantum SSH keys",
      "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
      "pubDate": "Sat, 19 Dec 2026 03:32:27 +0000",
-     "summary": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 10 # Comments: 0",
+     "summary": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 14 # Comments: 1",
      "source": "Hacker News",
      "zh": "Gitlab.com now supports post-quantum SSH keys"
     },
@@ -1972,7 +1980,7 @@
      "title": "Ask HN: How can one help improve open models?",
      "link": "https://news.ycombinator.com/item?id=50960937",
      "pubDate": "Sat, 19 Dec 2026 03:07:18 +0000",
-     "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 138 # Comments: 38",
+     "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 147 # Comments: 41",
      "source": "Hacker News",
      "zh": "Ask HN: How can one help improve open models?"
     },
@@ -1983,14 +1991,6 @@
      "summary": "OpenAI : OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time &nbsp; &mdash;&nbsp; the key decisions shaping AI to AI itself.&nbsp; Making evidence-based decisions, especially regarding safety an",
      "source": "Techmeme",
      "zh": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)"
-    },
-    {
-     "title": "Cybersecurity leaders are not alright",
-     "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-     "pubDate": "Sat, 19 Dec 2026 02:45:00 +0000",
-     "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-     "source": "TechCrunch",
-     "zh": "Cybersecurity leaders are not alright"
     }
    ]
   },
@@ -2249,6 +2249,54 @@
    "total": 13,
    "items": [
     {
+     "title": "A股拐点在哪？外资巨头摩根资管展望2027：低估板块有望重新定价 紧盯三大观察窗口",
+     "link": "https://stock.eastmoney.com/news/11215,202612193959739882.html",
+     "pubDate": "Sat, 19 Dec 2026 14:39:25 +0800",
+     "summary": "2026年岁末，A股市场改革持续推进，监管层密集出台稳市政策，引导和激励上市公司提升投资价值，推动资本市场生态持续改善。在一系列稳市政策护航下，上证指数站稳3600点，市场情绪持续修复。 站在岁末年初之际，2027年权益市场将如何演绎成了投资者关注的焦点。在日前召开的策略会上，摩根 资产管理 中国三大权益投资策略团队——成长组、均衡成长组、均衡与价值组的成员代表，结合全球视野与本土投研洞察，分享对新一年权益市场的研判。 “低估板块有望迎来重新定价” 摩根 资产管理 中国CEO王琼慧在会议开场致辞中表示：“从全球视角看，公司对中国权益市场的信心来自积极的政策信号、优质企业成长性，以及主动管理在低",
+     "source": "东方财富资讯",
+     "zh": "A股拐点在哪？外资巨头摩根资管展望2027：低估板块有望重新定价 紧盯三大观察窗口"
+    },
+    {
+     "title": "价格周报｜本周气温继续下降、终端猪肉需求增加 猪价反弹",
+     "link": "https://finance.eastmoney.com/news/1344,202612193959739763.html",
+     "pubDate": "Sat, 19 Dec 2026 14:32:32 +0800",
+     "summary": "据农业农村部监测，12月18日，全国 农产品 批发市场猪肉平均价格为15.24元/公斤，与上周五（12月11日）的15.02元/公斤相比，上涨1.5%。本周的平均价格为15.38元/公斤，与上周的15.25元/公斤相比，上涨0.8%。 本周国内生猪价格先涨后降再涨，周均价环比上涨。据中国养猪网的数据，12月18日，生猪（外三元）价格为9.82元/公斤，与上周五（12月11日）的9.38元/公斤相比，上涨4.7%。从一周均价来看，本周生猪均价为9.81元/公斤，与上周9.5元/公斤的均价相比，上涨3.3%。 近期的猪肉和生猪价格。制表澎湃新闻 本周全国生猪交易均重微降。 卓创资讯 监测全国生猪平",
+     "source": "东方财富资讯",
+     "zh": "价格周报｜本周气温继续下降、终端猪肉需求增加 猪价反弹"
+    },
+    {
+     "title": "香港强积金年内收益率几近归零 12月上半月骤亏约500亿港元",
+     "link": "https://finance.eastmoney.com/news/1344,202612193959739551.html",
+     "pubDate": "Sat, 19 Dec 2026 14:30:44 +0800",
+     "summary": "受全球市场波动影响，有着“港版社保”之称的香港强积金年末遭遇明显调整。 MPF Ratings最新数据显示，截至2026年12月15日，香港强积金12月上半月投资回报下跌3.12%，估计投资亏损约503亿港元，相当于每名成员平均亏损约10096港元。 该机构还指出，若跌势延续至月底，强积金2026年全年回报将由盈转亏，预计出现1.86%的负回报。 事实上，仅在四个月前，强积金资产规模还一度创下 历史新高 。但随着全球股市四季度行情反复动荡，此前积累的收益迅速被侵蚀。最新测算预计基金总资产将由8月底约1.71万亿港元回落至12月底约1.57万亿港元，合计蒸发约1400亿港元。 不过，整体上，强积",
+     "source": "东方财富资讯",
+     "zh": "香港强积金年内收益率几近归零 12月上半月骤亏约500亿港元"
+    },
+    {
+     "title": "美股“圣诞行情”越猛，美联储越可能在1月加息？高盛警告：1月初四大上涨支撑将同时退场",
+     "link": "https://wallstreetcn.com/articles/3788486",
+     "pubDate": "Sat, 19 Dec 2026 14:18:16 +0800",
+     "summary": "年末这波美股反弹究竟是趋势反转，还是仓位修补，答案更接近后者。 高盛在最新报告中认为， 支撑这轮上涨的养老金再平衡、创纪录期权到期、税收亏损卖盘结束与季节性顺风，都将在1月初同时耗尽，而这恰好落在市场押注的美联储下一次加息窗口上。 标普每上涨一点，金融条件就放松一分，反而让1月加息更容易落地。 12月18日，创纪录期权到期日，标普500开盘后不久就冲过被其称为“最重要数字”的7,250点，盘中站上7,300点。而此前三个交易日，标普与道指刚跌入回调，纳斯达克100触发“死亡交叉”，英伟达自纪录高位腰斩、市值蒸发2.9万亿美元，区域银行创纪录地连续12个交易日下跌，从投资级到超大规模云厂商与数据",
+     "source": "华尔街见闻",
+     "zh": "美股“圣诞行情”越猛，美联储越可能在1月加息？高盛警告：1月初四大上涨支撑将同时退场"
+    },
+    {
+     "title": "券业大事件！重要评价指标最新修订！",
+     "link": "https://finance.eastmoney.com/news/1344,202612193959737438.html",
+     "pubDate": "Sat, 19 Dec 2026 14:12:33 +0800",
+     "summary": "12月18日，北交所、全国股转公司修订发布了《北京证券交易所全国中小企业股份转让系统证券公司专业质量评价指标及计算方法》及《北京证券交易所全国中小企业股份转让系统证券公司执业质量负面行为清单》，此举是为完善证券公司执业质量评价制度，提高北交所会员和全国股转公司主办券商执业质量。 据悉，本次修订将北交所“发行承销与并购业务”指标（20分值）中，债券类指标权重从20%升至50%，删除了“新股申购倍数”细化指标。将程序化交易管理纳入了负面行为清单。 债券业务评价权重提升 根据新版的《北京证券交易所全国中小企业股份转让系统证券公司专业质量评价指标及计算方法》，大的评价指标一共有三项：分别是北交所业务4",
+     "source": "东方财富资讯",
+     "zh": "券业大事件！重要评价指标最新修订！"
+    },
+    {
+     "title": "突然集体拉升！9万人爆仓！发生了什么？",
+     "link": "https://finance.eastmoney.com/news/1344,202612193959737131.html",
+     "pubDate": "Sat, 19 Dec 2026 14:09:45 +0800",
+     "summary": "风险偏好有所回升！ 刚刚过去的24小时内，被视为市场风险偏好指标的加密货币价格大幅拉升。截至发稿，比特币涨超5%，价格突破4.7万美元；以太坊涨超9%，Solana涨超7%，HYPE涨超5%，BNB涨超4%，XRP涨3.81%。 CoinGlass数据显示，最近24小时加密货币全网爆仓人数达到9万人，爆仓总金额超过5亿美元。其中空单爆仓4.2亿美元，占比超八成；最大单笔爆仓发生在Binance-ETHUSDT，价值1190万美元。 12月19日，暗盘市场上AI硬件股也集体拉升。截至发稿， 英伟达 、 英特尔 、 美光科技 暗盘涨超3%， 闪迪 涨超5%， SK海力士 、 希捷科技 涨超2%， ",
+     "source": "东方财富资讯",
+     "zh": "突然集体拉升！9万人爆仓！发生了什么？"
+    },
+    {
      "title": "岚图梦想家9在港发售 抢占全球右舵高端市场",
      "link": "http://www.eeo.com.cn/2026/1219/1132338.shtml",
      "pubDate": "Sat, 19 Dec 2026 14:06:39 +0800",
@@ -2265,52 +2313,20 @@
      "zh": "吉利推进产能全球协同：将借沃尔沃比利时工厂和成都工厂生产车型"
     },
     {
-     "title": "国产首款20%浓度皮下注射人免疫球蛋白上市",
-     "link": "https://finance.eastmoney.com/news/1355,202612193959736992.html",
-     "pubDate": "Sat, 19 Dec 2026 13:51:04 +0800",
-     "summary": "12月19日，皮下注射人免疫球蛋白（天坛维安）上市会在北京举行。该产品由国药天坛旗下成都蓉生药业有限责任公司研制生产，于今年6月获得国家药品监督管理局上市许可批准，适用于2岁及以上原发性免疫缺陷病（PID）患者治疗。该产品是国内首款获批上市的20%浓度皮下注射人免疫球蛋白，此前国内临床仅有静脉输注剂型可供选择。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "国产首款20%浓度皮下注射人免疫球蛋白上市"
+     "title": "华尔街集体看空欧洲奢侈品 爱马仕遭遇历史性“降级”！三大巨头市值一年蒸发近2600亿欧元 涨价“神话”终结",
+     "link": "https://finance.eastmoney.com/news/1355,202612193959737080.html",
+     "pubDate": "Sat, 19 Dec 2026 14:03:42 +0800",
+     "summary": "欧洲奢侈品行业正遭遇新一轮压力。 当地时间12月16日，追踪欧洲奢侈品行业10家主要上市公司的奢侈品指数STOXX Europe Luxury 10指数当日 下跌2.6% ，跌至2022年11月以来的最低水平。 巴克莱 、伯恩斯坦、 摩根士丹利 等多家华尔街机构密集下调龙头企业评级与目标价，并对2027年行业前景给出谨慎预判。 被称为奢侈品行业最具韧性的品牌之一的爱马仕也罕见遭到机构下调至“低配”评级。据媒体追踪的分析师评级记录，这是爱马仕 历史上第三次获得“卖出或同等评级” 。 曾经依靠涨价一路高歌的奢侈品行业，正站在增长逻辑切换的关口。 德勤中国消费行业主管合伙人敖方在接受《每日经济新闻》",
+     "source": "东方财富资讯",
+     "zh": "华尔街集体看空欧洲奢侈品 爱马仕遭遇历史性“降级”！三大巨头市值一年蒸发近2600亿欧元 涨价“神话”终结"
     },
     {
-     "title": "LightCounting：预计2027年以太网光模块市场温和增长47%",
-     "link": "https://finance.eastmoney.com/news/11158,202612193959736866.html",
-     "pubDate": "Sat, 19 Dec 2026 13:51:00 +0800",
-     "summary": "近日，光 通信 市场研究机构LightCounting在最新的报告中表示，最新数据显示，全球前15大云厂商在2026年第三季度的资本开支创下了同比增长101%的历史纪录。 具体而言，CoreWeave增长684%、腾讯增长566%、美团增长190%。 亚马逊 、谷歌、Meta和 微软 前四大云公司2026年第三季度资本开支增长84%，这也是自2018年第一季度以来的创纪录水平，如下图所示。该图还展示了以太网光模块销售增长率的数据和预测，其增速在2026年第二和第三季度均超过了120%的峰值。 根据部分公司(尽管数量较少)提供的指引，LightCounting预计2026年第四季度资本开支的增速",
-     "source": "东方财富股票",
-     "zh": "LightCounting：预计2027年以太网光模块市场温和增长47%"
-    },
-    {
-     "title": "微软：将加快采用后量子密码技术，目标提前到2027年底",
-     "link": "https://finance.eastmoney.com/news/1416,202612193959736759.html",
-     "pubDate": "Sat, 19 Dec 2026 13:42:43 +0800",
-     "summary": "当地时间12月18日， 微软 公司宣布，将加快采用后量子密码技术，目标提前到2027年底。此前，该公司把关键产品与服务完成过渡到混合加密的目标定在2029年。 微软 表示，将在2027年1月下旬公布计划与路线图的更新。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "微软：将加快采用后量子密码技术，目标提前到2027年底"
-    },
-    {
-     "title": "“甲醛焦虑”催生高价上门除甲醛服务 真的有用吗？",
-     "link": "https://finance.eastmoney.com/news/1350,202612193959736511.html",
-     "pubDate": "Sat, 19 Dec 2026 13:38:53 +0800",
-     "summary": "近年来，室内空气质量安全受到越来越多消费者的关注，特别是新家装修时，部分材料的使用易导致甲醛等有害物质释放。甲醛已被国际癌症研究机构列为明确致癌物，长期接触可能引发慢性呼吸道疾病、免疫力下降等。 部分商家借机大肆宣传“甲醛致白血病案例”“家具装饰叠加超标”“无醛不成胶”等，刻意放大恐慌情绪，制造“ 甲醛焦虑 ”，诱导消费者购买高价甲醛检测治理服务。这样的服务，靠谱吗？ 商家上门除醛后 消费者第三方检测却超标 打开电商直播平台，不少上门除醛商家的带货主播正在推销产品，“家具装饰叠加浓度超标”“分解净化技术深层渗透”“除醛率超99%”“支持第三方检测机构验收”等宣传语是带货主播的高频表述；社交平台",
-     "source": "东方财富股票",
-     "zh": "“甲醛焦虑”催生高价上门除甲醛服务 真的有用吗？"
-    },
-    {
-     "title": "聚青春创未来 2026“五粮液”杯中国大学生酒类创新创意大赛（决赛）圆满收官",
-     "link": "https://finance.eastmoney.com/news/1355,202612193959735112.html",
-     "pubDate": "Sat, 19 Dec 2026 13:36:53 +0800",
-     "summary": "12月17日，2026“ 五粮液 ”杯中国大学生酒类创新创意大赛（决赛）在四川宜宾圆满收官。 五粮液 连续六年支持该赛事成功举办，依托这一平台，以更广阔的国际视野搭建交流桥梁、以更深度的产教融合培育产业人才、以更鲜活的青春创意激活消费市场，为中国 白酒 产业高质量发展注入新动能。 青春竞绽赛场创意汇流成潮 当前，中国酒业正处在转型升级的关键阶段。消费群体代际更迭、市场格局深刻调整，如何推动这一历史经典产业持续焕发时代生机，是行业共同面对的时代命题。青年，正是产业创新最富活力的源头。 本届大赛以“酒都聚青春和美创未来”为主题，由四川省 教育 厅主办，四川轻化工大学承办， 五粮液 股份公司冠名，中",
-     "source": "东方财富股票",
-     "zh": "聚青春创未来 2026“五粮液”杯中国大学生酒类创新创意大赛（决赛）圆满收官"
-    },
-    {
-     "title": "美股重要调整，下周一（12月21日）生效",
-     "link": "https://finance.eastmoney.com/news/1354,202612193959736693.html",
-     "pubDate": "Sat, 19 Dec 2026 13:33:36 +0800",
-     "summary": "纳斯达克 日前公布 纳斯达克 100指数年度重组结果，该结果将于2026年12月21日（周一）开盘前生效。 Anthropic 、 通用汽车 、希尔顿、 金佰利 、Medline获纳入 纳斯达克 100指数，Alnylam、CoreWeave、Dexcom、Microchip、Old Dominion被移出。 （文章来源：中新经纬）",
-     "source": "东方财富股票",
-     "zh": "美股重要调整，下周一（12月21日）生效"
+     "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+     "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+     "pubDate": "Sat, 19 Dec 2026 06:00:01 GMT",
+     "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+     "source": "CNBC",
+     "zh": "Countries are racing to build small nuclear reactors. They disagree on who should pay"
     },
     {
      "title": "热钱退去，具身智能回归商业现实",
@@ -2361,6 +2377,14 @@
      "zh": "The big cultural quiz of 2026"
     },
     {
+     "title": "中国大模型“算力大迁徙”，国产芯片能否顺利“接棒”？",
+     "link": "http://www.eeo.com.cn/2026/1219/1132188.shtml",
+     "pubDate": "Sat, 19 Dec 2026 12:29:05 +0800",
+     "summary": "把训练迁移到国产算力上，要靠芯片、制造和软件的长期投入，对国产大模型来说，这或许是又一次长征。",
+     "source": "经济观察网",
+     "zh": "中国大模型“算力大迁徙”，国产芯片能否顺利“接棒”？"
+    },
+    {
      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
      "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
      "pubDate": "Sat, 19 Dec 2026 04:28:46 GMT",
@@ -2375,14 +2399,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Sunrise New Energy GAAP EPS of -$5.86, revenue of $31.31M"
-    },
-    {
-     "title": "晶方科技拟赴港上市 前三季度净利润同比下滑25.67%至2.03亿元",
-     "link": "https://stock.eastmoney.com/news/11215,202612193959722033.html",
-     "pubDate": "Sat, 19 Dec 2026 12:15:13 +0800",
-     "summary": "12月18日， 晶方科技 (603005.SH）公告称，为深入推进全球化战略布局，优化资本结构，提升国际化经营能力和资本市场影响力，公司拟发行境外上市外资股（H股）股票并申请在香港联合交易所有限公司主板挂牌上市。 晶方科技 称，公司将在股东会决议有效期内或股东会同意延长的其他期限内，并在境内外监管机构相关批复的有效期内，根据公司经营情况、境内外资本市场状况及相关监管程序进展，选择适当的时机和发行窗口完成本次发行并上市。 在同日的另一则公告中， 晶方科技 披露了关于聘请H股审计机构的公告，董事会会议分别审议通过了《关于聘请H股审计机构的议案》，同意公司聘任容诚（香港）会计师事务所为本次上市的审计",
-     "source": "东方财富资讯",
-     "zh": "晶方科技拟赴港上市 前三季度净利润同比下滑25.67%至2.03亿元"
     },
     {
      "title": "Lion Group GAAP EPS of $0.00, revenue of $306.7M",
@@ -2417,14 +2433,6 @@
      "zh": "Davis Commodities Limited GAAP EPS of $0.03, revenue of $95.03M"
     },
     {
-     "title": "昔日3000亿龙头拉响风险警报！低价股扎堆七大行业",
-     "link": "https://stock.eastmoney.com/news/11134,202612193959724039.html",
-     "pubDate": "Sat, 19 Dec 2026 12:09:00 +0800",
-     "summary": "临近年底，多只个股拉响退市警报。 绿地控股 收盘价首次跌破1元 12月18日， 绿地控股 （600606）股价跌停，收盘报价0.98元/股， 首次低于1元/股 ，创近18年来新低。 当天晚间，公司发布 风险提示 公告称，2026年12月18日收盘价为 0.98元/股，公司股票收盘价首次低于1元/股。公司当前经营正常，不存在应披未披的重大信息。根据上交所相关规定，如公司股票连续20个交易日的每日收盘价均低于1元/股，将触及“ 交易类强制退市 ”情形，公司股票存在可能被终止上市的风险。 除了交易类风险， 绿地控股 的债务压力同样不容忽视。公司公告显示，公司及控股子公司在2026年11月12日至12",
-     "source": "东方财富资讯",
-     "zh": "昔日3000亿龙头拉响风险警报！低价股扎堆七大行业"
-    },
-    {
      "title": "Ottawa Savings Bancorp declares $0.15 dividend",
      "link": "https://seekingalpha.com/news/4684827-ottawa-savings-bancorp-declares-0_15-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 18 Dec 2026 23:08:28 -0500",
@@ -2449,14 +2457,6 @@
      "zh": "结束对伊朗战事、废除特朗普关税...美国民主党公布新国会“100小时议程”"
     },
     {
-     "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
-     "link": "https://finance.eastmoney.com/news/1350,202612193959719231.html",
-     "pubDate": "Sat, 19 Dec 2026 11:37:33 +0800",
-     "summary": "12月19日，针对哈尔滨市濒死病猪非法屠宰销售事件，国务院食安办、公安部、农业农村部、市场监管总局约谈哈尔滨市人民政府主要负责人。 约谈要求，哈尔滨市人民政府要严格落实“四个最严”要求，切实扛起属地责任，深挖彻查事件来龙去脉，及时回应社会关切，严惩重处违法犯罪行为，依法依规依纪对所有涉及人员严肃追责问责。并举一反三，深挖问题根源，堵塞监管漏洞，切实保障肉品质量安全。 国务院食安办将会同相关部门对哈尔滨市整改落实情况全程跟踪督办。 （文章来源：新华社）",
-     "source": "东方财富资讯",
-     "zh": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人"
-    },
-    {
      "title": "抄底时机到了？美银：全球股市广度触发逆向买入信号，牛熊指标降至中性水平",
      "link": "https://wallstreetcn.com/articles/3788489",
      "pubDate": "Sat, 19 Dec 2026 11:33:05 +0800",
@@ -2465,28 +2465,28 @@
      "zh": "抄底时机到了？美银：全球股市广度触发逆向买入信号，牛熊指标降至中性水平"
     },
     {
-     "title": "彻底终止官方维修！iPhone 6s Plus、XS Max列入苹果停产产品名单",
-     "link": "https://finance.eastmoney.com/news/1354,202612193959718920.html",
-     "pubDate": "Sat, 19 Dec 2026 11:19:16 +0800",
-     "summary": "据环球网12月18日援引外媒MacRumors报道， 苹果 更新过时与停产产品清单，iPhone 6s Plus与iPhone XS Max正式划入停产（Obsolete）产品， 苹果 及授权服务商不再提供官方硬件维修服务，也不再供应原装维修零部件。 苹果 规则规定：产品停止销售5-7年属于“过时产品”，备件充足情况下官方仍可以维修；停止发售满7年标记为停产产品，官方维修通道全面关闭。 iPhone 6s Plus于2015年发布，美国市场随XS系列上市下架，部分国家一直销售到2019年；iPhone XS Max于2018年9月推出，次年停产，经销商渠道后续仍有流通。 值得留意，小尺寸版本i",
-     "source": "东方财富资讯",
-     "zh": "彻底终止官方维修！iPhone 6s Plus、XS Max列入苹果停产产品名单"
+     "title": "谷歌Gemini重磅上新：评分追平Claude Opus 5，任务成本少七成！",
+     "link": "https://wallstreetcn.com/articles/3788483",
+     "pubDate": "Sat, 19 Dec 2026 10:27:12 +0800",
+     "summary": "随着模型竞争焦点从智能上限移向单位任务成本，谷歌在智能体（Agent）时代的调用经济性上重新发力。谷歌DeepMind发布新一代模型Gemini Helium， 在综合智能评分追平Claude Opus 5.5的同时，把单次任务的平均成本压到后者的约三分之一。 当地时间12月18日，谷歌发布Gemini Helium，接替一个月前推出的Gemini 4 Hydrogen。据第三方评测机构Artificial Analysis的Intelligence Index v5.1，Helium在最高思考档位下得55分，高于上一代的50分，超过GPT-6.2 Sol的54分，与Claude Opus 5",
+     "source": "华尔街见闻",
+     "zh": "谷歌Gemini重磅上新：评分追平Claude Opus 5，任务成本少七成！"
     },
     {
-     "title": "一周7家券商及从业人员领13张罚单 东兴证券被罚157.2万元",
-     "link": "https://stock.eastmoney.com/news/11215,202612193959718074.html",
-     "pubDate": "Sat, 19 Dec 2026 11:18:07 +0800",
-     "summary": "12月18日，央行、上交所及深圳、浙江两地证监局披露5份券商相关监管文书， 东兴证券因反洗钱违规被罚157.2万元 ， 浙商证券 因再融资项目保荐履职不到位被监管警示。 澎湃新闻记者梳理公开信息发现，本周（12月14日至18日）监管部门及交易所 至少披露13份券商相关监管文书，涉及7家券商及从业人员 。其中，2份为行政处罚，7份为出具警示函的决定，3份为监管谈话决定，另有1份为交易所自律监管措施决定。 央行12月18日公示的行政处罚信息显示，东兴证券股份有限公司（下称“东兴证券”）未按规定开展客户尽职调查，也未按规定报告可疑交易，被给予警告，并 被罚款157.2万元 。 同日，上交所披露对 浙",
-     "source": "东方财富资讯",
-     "zh": "一周7家券商及从业人员领13张罚单 东兴证券被罚157.2万元"
+     "title": "国际问题专家杨希雨：AI投资和美债危机正在形成恶性循环，还有一个“黑天鹅”被华尔街普遍忽视｜Alpha峰会",
+     "link": "https://wallstreetcn.com/articles/3788443",
+     "pubDate": "Sat, 19 Dec 2026 10:23:56 +0800",
+     "summary": "12月18日，华尔街见闻和中欧国际工商学院联合主办的「Alpha峰会」如期举行。国际问题评论员、国务院特殊津贴专家杨希雨接受了华尔街见闻的访谈。 他就中美AI博弈、黄仁勋事件背后的美国内斗、美债与AI泡沫风险等热点话题，分享了深度洞察。 精彩观点： 美债是明年更明确的风险点： “在这个有限的范围内，按概率高低排序，美债恐怕是可能性更高的一个。”杨希雨特别提示，2027年下半年美国债务上限问题值得高度关注。届时如果再度出现政府关门，市场考验的就不只是美国政府的运转能力，而是其信用基础。 政府关门本身不可怕，信用危机才可怕： “关门不可怕，可怕的是怎么解决。”在杨希雨看来，如果两党长期无法就债务和",
+     "source": "华尔街见闻",
+     "zh": "国际问题专家杨希雨：AI投资和美债危机正在形成恶性循环，还有一个“黑天鹅”被华尔街普遍忽视｜Alpha峰会"
     },
     {
-     "title": "特朗普：我们不生产芯片 芯片是中国制造的 确切来说是中国台湾",
-     "link": "https://finance.eastmoney.com/news/1354,202612193959713716.html",
-     "pubDate": "Sat, 19 Dec 2026 11:11:57 +0800",
-     "summary": "当地时间12月18日，美国总统特朗普在被问及美国先进 半导体 出口管制问题时，多次强调芯片是在“中国制造”。 特朗普表示：“我们不生产芯片，芯片是中国产的，确切来说，是在台湾地区制造的，是在中国台湾制造的。” （文章来源：中国新闻社）",
-     "source": "东方财富资讯",
-     "zh": "特朗普：我们不生产芯片 芯片是中国制造的 确切来说是中国台湾"
+     "title": "江淮汽车道歉！召回25321辆尊界汽车，车主补偿方案公布",
+     "link": "https://wallstreetcn.com/articles/3788488",
+     "pubDate": "Sat, 19 Dec 2026 10:20:40 +0800",
+     "summary": "“尊界V800事件”迎来重大进展。 12月19日，据 央视新闻 ，尊界V800制动踏板支架断裂事件调查结果正式公布，调查组认定，事故主要原因是制动踏板总成结构强度设计存在问题。 同日，江淮汽车发布声明：联合调查组关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报已发布， 我们诚恳接受调查结论，认真抓好整改落实，立即启动召回工作。 江淮汽车宣布召回25321辆尊界汽车，涉及S800、V800、V680三款车型 ；尊界汽车也正式公布车主补偿方案， 包括免费更换优化后的制动踏板总成、赠送20000 App积分，并提供制动系统终身质保等权益。 尊界汽车发布召回补偿方案 据界面新闻，12月19日",
+     "source": "华尔街见闻",
+     "zh": "江淮汽车道歉！召回25321辆尊界汽车，车主补偿方案公布"
     }
    ]
   },

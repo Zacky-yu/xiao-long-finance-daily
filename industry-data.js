@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/19 10:52:12",
+ "generated_at": "2026/12/19 11:11:58",
  "recent_days": 7,
  "industries": [
   {
@@ -234,20 +234,20 @@ window.INDUSTRY_DATA = {
      "zh": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
     },
     {
-     "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-     "link": "https://arxiv.org/abs/2612.27260",
-     "pubDate": "Fri, 18 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Object",
-     "source": "arXiv cs.AI",
-     "zh": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation"
+     "title": "两年了，AI打宝可梦，终拿天梯第一！初代Claude没出新手村",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749737&idx=3&sn=a235da295ac438742dd0f86a3e5d28a7",
+     "pubDate": "Fri, 18 Dec 2026 11:57:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "两年了，AI打宝可梦，终拿天梯第一！初代Claude没出新手村"
     },
     {
-     "title": "Reliable Activation Steering under Sampling",
-     "link": "https://arxiv.org/abs/2612.27282",
-     "pubDate": "Fri, 18 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evalua",
-     "source": "arXiv cs.AI",
-     "zh": "Reliable Activation Steering under Sampling"
+     "title": "2027，超级智能之年：新智元ALL in ASI英雄帖",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749737&idx=2&sn=2349a0a51543299197008d372d01c29b",
+     "pubDate": "Fri, 18 Dec 2026 11:57:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "2027，超级智能之年：新智元ALL in ASI英雄帖"
     }
    ]
   },
@@ -850,6 +850,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Hyundai Motor Group Signs Investment Agreements for Saemangeum AI Data Center & Solar Power Projects",
+     "link": "https://cleantechnica.com/2026/12/18/hyundai-motor-group-signs-investment-agreements-for-saemangeum-ai-data-center-solar-power-projects/",
+     "pubDate": "Sat, 19 Dec 2026 02:53:48 +0000",
+     "summary": "SEOUL, South Korea — Hyundai Motor Group (the Group) has signed investment agreements with the Saemangeum Development and Investment Agency (SDIA), Jeonbuk State, Gunsan City and other relevant organizations for the development of an artificial intelligence (AI) data center and solar power facilitie",
+     "source": "CleanTechnica",
+     "zh": "Hyundai Motor Group Signs Investment Agreements for Saemangeum AI Data Center & Solar Power Projects"
+    },
+    {
      "title": "Yes to Wind: Sierra Club, Elected Officials, & Partners Celebrate 10 Years of American Offshore Wind Power",
      "link": "https://cleantechnica.com/2026/12/18/yes-to-wind-sierra-club-elected-officials-partners-celebrate-10-years-of-american-offshore-wind-power/",
      "pubDate": "Sat, 19 Dec 2026 02:15:09 +0000",
@@ -968,14 +976,6 @@ window.INDUSTRY_DATA = {
      "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
      "source": "Utility Dive",
      "zh": "New York, other states sue Trump administration over $1.22B offshore wind buyback"
-    },
-    {
-     "title": "Google’s Data Centres Have 1 GW of Demand Response Deals. The Computing Still Comes First.",
-     "link": "https://cleantechnica.com/2026/12/18/googles-data-centres-have-1-gw-of-demand-response-deals-the-computing-still-comes-first/",
-     "pubDate": "Fri, 18 Dec 2026 15:30:39 +0000",
-     "summary": "Google announced in March that it had signed 1 GW of data-centre demand-response capacity into electricity contracts with five US utilities. Selected machine-learning workloads can be delayed or moved when the grid is under strain, giving utilities a way to connect large new customers while power in",
-     "source": "CleanTechnica",
-     "zh": "Google’s Data Centres Have 1 GW of Demand Response Deals. The Computing Still Comes First."
     },
     {
      "title": "German Bundesrat approves 2027 renewables law and grid package",
@@ -1754,12 +1754,84 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)",
+     "link": "https://www.techmeme.com/261218/p47#a261218p47",
+     "pubDate": "Fri, 18 Dec 2026 22:05:01 -0500",
+     "summary": "OpenAI : OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time &nbsp; &mdash;&nbsp; the key decisions shaping AI to AI itself.&nbsp; Making evidence-based decisions, especially regarding safety an",
+     "source": "Techmeme",
+     "zh": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)"
+    },
+    {
+     "title": "拉美手游买量渠道从Meta切到Google后回款周期变长，怎么判断该保哪边？",
+     "link": "https://www.baijing.cn/question/639521",
+     "pubDate": "Sat, 19 Dec 2026 03:01:43 +0000",
+     "summary": "巴西+墨西哥双市场，休闲模拟类手游起量中，团队12人，月买量预算约8万美元。之前主投Meta系渠道，现在把30%预算切到Google UAC，CPI从0.42美元降到0.35美元，但巴西站内购回款从T+15拉到T+30，墨西哥T+21。已试过接入本地支付通道、把结算币种改成美元，回款周期仍没缩短，卡在渠道结算和支付通道对账这一步。想直接问结论：这种CPI降、回款慢的组合，该按回款周期还是CPI决定渠道预算配比？",
+     "source": "白鲸出海",
+     "zh": "拉美手游买量渠道从Meta切到Google后回款周期变长，怎么判断该保哪边？"
+    },
+    {
+     "title": "北美市场给彪马大中华区添压力",
+     "link": "https://www.huxiu.com/article/4914829.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 10:52:38 +0800",
+     "summary": "本文来自微信公众号： 界面新闻 ，作者：武冰聪 12月对于德国运动品牌彪马来说喜忧参半。 12月17日，据精练家GSPRO消息，彪马即将成为国际健身团课IP莱美新的官方运动品牌合作伙伴。由于阿迪达斯和莱美的四年合约将在本月底到期，彪马和莱美的合作预计从2027年1月开始。在续约HYROX之后，彪马继续在综合训练领域发力。 尽管在获取顶级运动资源方面不手软，但彪马的业绩修复计划，又遇到了新的麻烦。 12月11日，彪马发布业绩预警，预计2026财年息税前利润（EBIT）将超过此前公布的亏损8000万至1.3亿欧元区间。 问题出在北美市场的一家授权合作伙伴身上。由于对方目前无法履行付款义务，彪马预计",
+     "source": "虎嗅",
+     "zh": "北美市场给彪马大中华区添压力"
+    },
+    {
+     "title": "消息称“虚假招聘面试”成黑客新型攻击手段，近期已致多家企业出现重大网络安全事故",
+     "link": "https://www.ithome.com/1/044/404.htm",
+     "pubDate": "Sat, 19 Dec 2026 02:51:28 GMT",
+     "summary": "IT之家 12 月 19 日消息，据外媒 Businessinsider 报道，近期虚假招聘面试成为黑客攻击企业的新手段。大量攻击者通过伪装成 HR，诱骗计划跳槽的员工参与所谓的技术面试或编程测试，再借机让其下载包含恶意代码的项目文件，从而渗透员工设备，窃取其公司凭据信息。 例如，密码管理服务商 1Password 近期就遭遇了类似攻击。该公司此前披露，攻击者于 11 月 17 日利用窃取的 GitHub 令牌，访问并下载了其平台源代码及相关数据。两天后，攻击者又利用同一令牌向内部环境推送恶意代码，并将其部署到一项后端服务中。 1Password 周四发布的技术分析报告披露， 此次攻击始于一名",
+     "source": "IT之家",
+     "zh": "消息称“虚假招聘面试”成黑客新型攻击手段，近期已致多家企业出现重大网络安全事故"
+    },
+    {
+     "title": "“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI",
+     "link": "https://www.ithome.com/1/044/403.htm",
+     "pubDate": "Sat, 19 Dec 2026 02:51:04 GMT",
+     "summary": "IT之家 12 月 19 日消息，Anthropic 内部数学研究员莱文特 · 阿尔珀格（Levent Alpöge）于周五在 X 平台发布长文，就近一个月来令人困惑的发帖和难以理解的证明向数学界道歉。 他坦言自己的行为“有些反常”， 并称此事一半是自己的错，一半是 Claude 的错。 IT之家附上相关截图如下： 阿尔珀格 11 月宣布破解黎曼猜想。他表示，自己使用的是内部模型，但 Claude 反复设置“捏造的规则”，阻止其整理证明，所以他只能发布杂乱的版本。他后来还调侃证明“全是垃圾”，激怒了希望从中学习的数学家。 他还透露，Anthropic 担心最新成果可能加速密码学研究，而密码学是",
+     "source": "IT之家",
+     "zh": "“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI"
+    },
+    {
+     "title": "2027 考研今日开考，教育部将加强检测智能作弊设备、严防“AI 作弊”",
+     "link": "https://www.ithome.com/1/044/402.htm",
+     "pubDate": "Sat, 19 Dec 2026 02:48:12 GMT",
+     "summary": "IT之家 12 月 19 日消息，据央视新闻报道，2027 年全国硕士研究生招生考试今天开考。考试报名人数为 347 万，共设考点 2400 多个，考场 12 万个。初试分两天进行， 成绩预计明年 1 月底前公布 ，考生可以提前了解相关安排，留出充足时间备战复试。 2027 年全国硕士研究生招生考试分为初试和复试两个阶段。初试为期两天，均为笔试，其中，12 月 19 日考两门，上午是思想政治理论或管理类综合能力，下午是外国语；12 月 20 日考两门，上午是业务课（一）或专业基础综合，下午是业务课（二）。 报道提到，教育部已指导各地做好今年硕士研究生招生考试的各项保障工作，不光会 盯紧智能设备",
+     "source": "IT之家",
+     "zh": "2027 考研今日开考，教育部将加强检测智能作弊设备、严防“AI 作弊”"
+    },
+    {
+     "title": "百亿市值药企董事长配合调查，妻子暂代职务",
+     "link": "https://www.huxiu.com/article/4914826.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 10:45:56 +0800",
+     "summary": "本文来自微信公众号： 大橘财经 ，作者：王力 12月18日晚间，先声药业（02096.HK）公告称，董事长兼首席执行官任晋生目前正配合有关机关的调查。任晋生不能正常履职期间，由王熙代为履行上述职责，自当日起生效。 任晋生（左）与王熙（右）资料照 公告称，根据董事会目前掌握的资料，调查涉及任晋生的事宜，与集团事务无直接关系，公司业务运营正常。公告未披露具体调查事由。 现年64岁的任晋生，从药品经销商起家，带领企业两度登陆资本市场。过去三十余年间，任氏家族的商业版图逐渐从制药延伸至医学检测、疫苗及医药零售等领域。 如今，随着家族旗下部分企业易主、子公司谋求独立上市，这家267亿港元市值的药企又迎来",
+     "source": "虎嗅",
+     "zh": "百亿市值药企董事长配合调查，妻子暂代职务"
+    },
+    {
      "title": "Cybersecurity leaders are not alright",
      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
      "pubDate": "Sat, 19 Dec 2026 02:45:00 +0000",
      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
      "source": "TechCrunch",
      "zh": "Cybersecurity leaders are not alright"
+    },
+    {
+     "title": "其实最该感谢三部门通报的，是尊界和“花粉”们",
+     "link": "https://www.huxiu.com/article/4914825.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 10:44:30 +0800",
+     "summary": "本文来自微信公众号： 评论员毕舸 ，作者：毕舸 工业和信息化部、中央网信办、市场监管总局三部门联合调查组的通报，为持续两个多月的尊界V800制动踏板支架断裂风波画上了句号。 透过这份通过，可以得到以下结论。 当初懂车界披露的三台测试车在紧急制动中支架悉数断裂，属实； 大家担忧的“小零件”果真撬动了“大安全”的根基，属实； 江淮汽车在制动踏板总成修改中未充分评估结构变化对承载能力的影响、支架强度设计存在缺陷，属实。 一份通报，三重“属实”，一家车企在舆论场上长久以来“无所不能”的幻觉，最终被打破了。 现如今，一边忙着宣布召回部分相关车辆的车企，另一边最该做的事情是内部复盘，认真、全面汲取从这起事",
+     "source": "虎嗅",
+     "zh": "其实最该感谢三部门通报的，是尊界和“花粉”们"
+    },
+    {
+     "title": "终结“写给人看的代码”：Anthropic 开源新语言Rattle，目标是比Rust 快10倍",
+     "link": "https://www.huxiu.com/article/4914823.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 10:43:14 +0800",
+     "summary": "本文来自微信公众号： InfoQ ，作者：葛妙妙、Tina，原文标题：《终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍》 12月17日，Anthropic在GitHub上悄然开源了一门名为Rattle的编程语言（Apache 2.0协议）。消息传出，社交媒体上迅速冒出“Rust危矣”的惊呼，仿佛大模型巨头亲自下场重造底层语言，就要把过去十年的系统编程生态掀翻。 仓库地址：https://github.com/anthropics/rattle 但只要拆开代码仓库就会发现，这并不是一场“新语言取代旧语言”的常规竞争——Rattle自己恰恰是",
+     "source": "虎嗅",
+     "zh": "终结“写给人看的代码”：Anthropic 开源新语言Rattle，目标是比Rust 快10倍"
     },
     {
      "title": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be \"unpopular\" but \"the right thing to do for safety\" (Sam McCandlish/Anthropic)",
@@ -1818,30 +1890,6 @@ window.INDUSTRY_DATA = {
      "zh": "研究显示《圣经》中的“伯利恒之星”实际可能并非真实天文现象，而是“叙事演绎元素”"
     },
     {
-     "title": "尊界汽车召回计划公布：支持免费上门取送车、制动系统终身质保等",
-     "link": "https://www.ithome.com/1/044/398.htm",
-     "pubDate": "Sat, 19 Dec 2026 02:24:49 GMT",
-     "summary": "IT之家 12 月 19 日消息，工业和信息化部、中央网信办、市场监管总局联合调查组 19 日通报 关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况 。江淮汽车已对相关制动踏板总成支架进行了设计改进和试验验证，制定了尊界 V800 等车型召回方案，将履行召回法定义务。 博主 @我鸿 刚刚分享了尊界汽车召回的计划方案，IT之家附如下： 尊敬的尊界车主： 您好！尊界将按照备案的召回计划，为您更换优化后的制动踏板总成。尊界授权用户中心将于近期主动和您联系预约， 并为您提供免费上门取送车服务，赠送 20,000 App 积分作为代步补偿 。 您的爱车还将享有制动系统终身质保、2 年整车零部件包",
-     "source": "IT之家",
-     "zh": "尊界汽车召回计划公布：支持免费上门取送车、制动系统终身质保等"
-    },
-    {
-     "title": "文远知行启动右舵版 Robotaxi 自动驾驶出租车量产，首批车辆将面向新加坡及中国香港市场",
-     "link": "https://www.ithome.com/1/044/397.htm",
-     "pubDate": "Sat, 19 Dec 2026 02:22:27 GMT",
-     "summary": "IT之家 12 月 19 日消息，文远知行（WeRide）宣布，已启动右舵版 Robotaxi 自动驾驶出租车的量产工作。该车型基于与吉利远程合作打造的 GXR 车型开发，首批车辆将面向新加坡和中国香港市场。 据介绍，右舵版 GXR 针对靠左行驶地区的交通环境进行了专门调整，将驾驶座移至车辆右侧，同时把侧滑门调整至左侧，方便乘客从靠近路边的一侧上下车。新车还保留了无 B 柱设计，能够提供更宽敞的上下车开口，方便乘客进出。 尽管左右舵版本在车辆布局上有所区别，但两者共用硬件、软件以及文远知行端到端 AI 自动驾驶模型 。这种设计有助于减少针对不同市场重新开发车型所需的工程投入，加快产品在海外市场",
-     "source": "IT之家",
-     "zh": "文远知行启动右舵版 Robotaxi 自动驾驶出租车量产，首批车辆将面向新加坡及中国香港市场"
-    },
-    {
-     "title": "非营利组织呼吁谷歌开放关闭 AI 搜索功能权限，并推出插件帮你屏蔽 AI 概览",
-     "link": "https://www.ithome.com/1/044/396.htm",
-     "pubDate": "Sat, 19 Dec 2026 02:21:19 GMT",
-     "summary": "IT之家 12 月 19 日消息，谷歌本周与美国联邦贸易委员会（FTC）达成一项金额为 10 亿美元 （现汇率约合 67.1 亿元人民币） 的和解协议，承诺允许学校关闭 AI 功能，同时保留谷歌搜索的使用权限。 据外媒 TechCrunch 报道，数字权益保护非营利组织电子前沿基金会（EFF）呼吁谷歌 把同样的选择权交给所有用户 。在谷歌开放这一选项之前，EFF 先推出了一款能 屏蔽谷歌搜索 AI 概览 的浏览器扩展程序。 当地时间 17 日，EFF 批评谷歌大力推动 AI 与搜索服务融合，称此举是 典型的“垄断企业自我优待”行为 。在 EFF 看来，谷歌试图借助旗下庞大的搜索引擎，把用户留在",
-     "source": "IT之家",
-     "zh": "非营利组织呼吁谷歌开放关闭 AI 搜索功能权限，并推出插件帮你屏蔽 AI 概览"
-    },
-    {
      "title": "A US jury convicts a soldier of wire fraud for using classified info on Polymarket bets on Maduro&apos;s ouster, but clears him of commodities fraud (Kate Knibbs/Wired)",
      "link": "https://www.techmeme.com/261218/p45#a261218p45",
      "pubDate": "Fri, 18 Dec 2026 21:15:01 -0500",
@@ -1866,44 +1914,12 @@ window.INDUSTRY_DATA = {
      "zh": "消费税改革背后，一套延续数十年的发展逻辑正在改变"
     },
     {
-     "title": "ChatGPT“打电话”功能大升级，还“剧透”了OpenAI 的首款硬件",
-     "link": "https://www.huxiu.com/article/4914808.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 10:01:59 +0800",
-     "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件》 戴着面具的「钢铁侠」靠着贩卖情怀回到了漫威宇宙，而现实世界里的AI，也越来越接近当年电影中贾维斯的模样。 就在刚刚，OpenAI正式发布GPT-Live-1.2，这是其迄今最智能、声音最自然的语音模型，原生支持全双工视频。 通俗点理解就是，现在的ChatGPT可以一边听你说话，一边观察你眼前的世界，同时与你交流，甚至在合适的时机主动开口。 OpenAI的首款AI硬件还没正式亮相，但它的交互方式，或许已经提前浮出了水面。 边听、边说、边看 此前",
-     "source": "虎嗅",
-     "zh": "ChatGPT“打电话”功能大升级，还“剧透”了OpenAI 的首款硬件"
-    },
-    {
-     "title": "Anthropic，英国员工平均薪酬120万英镑",
-     "link": "https://www.huxiu.com/article/4914807.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 10:01:40 +0800",
-     "summary": "本文来自微信公众号： 财联社 ，作者：李莹 Anthropic披露10月内部在岗AI智能体数量达员工8倍 Anthropic联合创始人称奇点已于2026年夏天到来。该公司近日发布报告指出，其内部AI智能体数量已远超员工，承担的任务也越来越难。不过该报告也坦言，智能体并非越多越好，激增的AI工作量未必能带来相应的成果。 奇点通常指技术超越人类智能的假想时刻，其定义往往还包括“递归自我改进”，即AI无需人类参与就能不断改进自身，且能力越强，改进速度越快。 Anthropic于当地时间12月15日发布一份研究报告，披露AI智能体参与公司研发的情况。报告显示，10月，其最常用的内部平台上在岗AI智能体",
-     "source": "虎嗅",
-     "zh": "Anthropic，英国员工平均薪酬120万英镑"
-    },
-    {
      "title": "斋月投放拉新后，阿联酋COD回款要拖多少天？",
      "link": "https://www.baijing.cn/question/639518",
      "pubDate": "Sat, 19 Dec 2026 01:47:00 +0000",
      "summary": "我们在阿联酋做家电清洁小工具，团队9人，斋月前在Meta和TikTok做品牌投放，COD订单占比约65%。斋月期间转化率从1.8%涨到3.1%，但迪拜和阿布扎比的尾程从次日达变成3-5天，COD回款周期从7天拉到14天，现金流压了约40万迪拉姆。已经试过提前备货到杰贝阿里仓、把COD改成部分预付，但预付转化掉了近三成。现在卡在斋月后要不要继续推COD：回款慢和转化高的取舍，判断标准该看回款天数还是订单净利？",
      "source": "白鲸出海",
      "zh": "斋月投放拉新后，阿联酋COD回款要拖多少天？"
-    },
-    {
-     "title": "Expanding our safeguards on AI research",
-     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-     "pubDate": "Sat, 19 Dec 2026 01:45:19 +0000",
-     "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 39 # Comments: 21",
-     "source": "Hacker News",
-     "zh": "Expanding our safeguards on AI research"
-    },
-    {
-     "title": "美妆成分党是个伪命题：行业正在经历的，不是理性升级，是信任的又一轮报废",
-     "link": "https://www.huxiu.com/article/4914804.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 09:37:26 +0800",
-     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 文｜作者：发宏商业（郎发宏）2026年12月19日消费者第一视角一致性营销 一个被反复引用的判断是：中国美妆消费者经历了“功能→品牌→成分→理性悦己”的线性进化。这个判断听起来完整、体面，甚至自带启蒙叙事的光环。但它经不起一个很朴素的追问：消费者真的因为“懂成分”而变理性了吗？ 更可能的情况是，成分党从来不是理性觉醒的产物。它是品牌为了证明“我和大牌差不多”而放出的一句比较话术，意外被消费者捡起来，当成圈层身份的道具用了一阵。道具用旧了，预期被使用体验打穿了，于是换下一个。换的是道具，不是动机。 一、成分表是符号，不是真相 先拆最硬的那一层。 ",
-     "source": "虎嗅",
-     "zh": "美妆成分党是个伪命题：行业正在经历的，不是理性升级，是信任的又一轮报废"
     },
     {
      "title": "OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling (OpenAI)",
@@ -1917,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
      "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
      "pubDate": "Sat, 19 Dec 2026 01:31:44 +0000",
-     "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 40 # Comments: 15",
+     "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 54 # Comments: 27",
      "source": "Hacker News",
      "zh": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook"
     },
@@ -1933,7 +1949,7 @@ window.INDUSTRY_DATA = {
      "title": "Muse Video 2",
      "link": "https://dev.meta.ai/models/muse-video",
      "pubDate": "Sat, 19 Dec 2026 01:23:13 +0000",
-     "summary": "Article URL: https://dev.meta.ai/models/muse-video Comments URL: https://news.ycombinator.com/item?id=50960160 Points: 42 # Comments: 24",
+     "summary": "Article URL: https://dev.meta.ai/models/muse-video Comments URL: https://news.ycombinator.com/item?id=50960160 Points: 48 # Comments: 31",
      "source": "Hacker News",
      "zh": "Muse Video 2"
     },
@@ -1944,14 +1960,6 @@ window.INDUSTRY_DATA = {
      "summary": "把训练数据砍掉四分之三，机器人为什么学得反而更好了？",
      "source": "钛媒体",
      "zh": "机器人数据的下一道关：标准与流动"
-    },
-    {
-     "title": "阿里/字节/腾讯施压，存储大厂长协遭砍？",
-     "link": "https://www.huxiu.com/article/4914803.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 09:13:34 +0800",
-     "summary": "本文来自微信公众号： 芯智讯 ，编辑：芯智讯-浪客剑，作者：芯智讯-浪客剑 12月18日消息，据美国科技媒体《The Information》援引四名参与相关谈判的知情人士透露，阿里巴巴、字节跳动和腾讯正在分别与三星电子、SK海力士进行协商，试图削减此前签署的多年期存储芯片供应协议中约定的采购量，部分客户还提出了降价要求。 目前，相关谈判仍在进行当中，尚不清楚两家韩国存储芯片大厂是否会接受上述要求，具体涉及的采购金额及削减幅度也尚未披露。 知情人士还透露，除了三星电子和SK海力士之外，阿里巴巴、字节跳动及腾讯也在寻求调整与长鑫存储、长江存储签署的现有供应协议条款，相关谈判涉及DRAM及NAND",
-     "source": "虎嗅",
-     "zh": "阿里/字节/腾讯施压，存储大厂长协遭砍？"
     },
     {
      "title": "What Colossal didn’t say about its dire wolves",
@@ -1984,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "Ina Fried / Axios : Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users &nbsp; &mdash;&nbsp; Meta is taking a step toward turning people's conversations with its Muse AI agent into fuel for i",
      "source": "Techmeme",
      "zh": "Meta adds a feature called Interests letting Muse share users&apos; interests and shopping preferences with Facebook and Instagram; it is on by default for new users (Ina Fried/Axios)"
-    },
-    {
-     "title": "Sources: Jensen Huang aggressively pushed back against the Biden administration&apos;s AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times)",
-     "link": "https://www.techmeme.com/261218/p42#a261218p42",
-     "pubDate": "Fri, 18 Dec 2026 19:06:08 -0500",
-     "summary": "New York Times : Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice &nbsp; &mdash;&nbsp; New accounts of the Nvidia chief's campaign against export controls during the Biden administration sho",
-     "source": "Techmeme",
-     "zh": "Sources: Jensen Huang aggressively pushed back against the Biden administration&apos;s AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times)"
     }
    ]
   },
@@ -2250,6 +2250,70 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "让尊界事件成为中国汽车向上的一个“支点”",
+     "link": "https://finance.eastmoney.com/news/11219,202612193959712260.html",
+     "pubDate": "Sat, 19 Dec 2026 10:59:33 +0800",
+     "summary": "针对网络反映的尊界V800 汽车 制动踏板总成支架断裂问题，12月19日，工业和信息化部、中央网信办、市场监管总局联合调查组通报调查结论。 经调查，支架断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改， 江淮汽车 未充分评估制动踏板总成结构变化对支架承载能力的影响， 支架结构强度设计存在问题 。 江淮汽车 已对相关制动踏板总成支架进行了设计改进和试验验证，制定了尊界V800等车型召回方案，履行召回法定义务。 通报指出，下一步，有关部门将继续加强 汽车 产品质量安全监管，督促指导 汽车 生产企业落实产品质量安全主体责任，切实守牢安全底线，坚决维护消费者合法权益。同时进一步",
+     "source": "东方财富股票",
+     "zh": "让尊界事件成为中国汽车向上的一个“支点”"
+    },
+    {
+     "title": "江淮汽车：经初步评估 召回车辆对公司当期经营业绩不产生重大影响",
+     "link": "https://finance.eastmoney.com/news/1354,202612193959712177.html",
+     "pubDate": "Sat, 19 Dec 2026 10:59:12 +0800",
+     "summary": "江淮汽车 12月19日公告，12月19日，工业和信息化部、中央网信办、市场监管总局发布了《关于尊界V800 汽车 制动踏板总成支架断裂问题调查情况的通报》，主要内容是：经调查，尊界V800制动踏板总成支架断裂发生于销轴（用于连接踏板臂与支架的轴）孔处，断口形貌符合常温下的瞬时过载断裂特征。支架断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改， 江淮汽车 未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。调查未发现制造工艺、装配质量、系统适配、环境与老化等其他导致支架断裂的潜在因素。 江淮汽车 已对相关制动踏板总成支架进行了设计改进和试验验证，",
+     "source": "东方财富股票",
+     "zh": "江淮汽车：经初步评估 召回车辆对公司当期经营业绩不产生重大影响"
+    },
+    {
+     "title": "进入大学生考试周拍照搜题手表需求快速上涨 二手平台商家： 要提前10天才能订到",
+     "link": "https://finance.eastmoney.com/news/1350,202612193959712087.html",
+     "pubDate": "Sat, 19 Dec 2026 10:55:53 +0800",
+     "summary": "自带摄像头、能够联网搜题的智能手表，正被学生用于考场作弊。多所高校从12月下旬陆续进入期末阶段，“拍照搜题”设备需求也快速上涨。 “一到期末，要提前10天左右预定。”一名二手电商平台商家告诉界面新闻，期末周大学生需求上涨，如果下单时间晚了，有时候还不一定订得到。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "进入大学生考试周拍照搜题手表需求快速上涨 二手平台商家： 要提前10天才能订到"
+    },
+    {
+     "title": "地方政府债ETF年内分红金额同比增长逾4倍",
+     "link": "http://www.eeo.com.cn/2026/1219/1131994.shtml",
+     "pubDate": "Sat, 19 Dec 2026 10:52:20 +0800",
+     "summary": "12月17日，0—4年地方债ETF鹏华、海富通上证5年期地方政府债ETF迎来除息日（基金份额净值相应扣减分红金额）。临近年末，多只地方政府债ETF（交易型开放式指数基金）陆续公布收益分配方案。 根据相关公告，上述2只产品每10份基金份额分别分红4.432元、18.298元，现金红利将分别于12月21日、12月22日发放。其中，0—4年地方债ETF鹏华此次分红为今年第四次分红。 万得数据显示，截至12月18日，今年以来共有4只地方政...",
+     "source": "经济观察网",
+     "zh": "地方政府债ETF年内分红金额同比增长逾4倍"
+    },
+    {
+     "title": "厘清支付信贷展示边界 首期专项整改17款应用达标8款仍有短板",
+     "link": "http://www.eeo.com.cn/2026/1219/1131993.shtml",
+     "pubDate": "Sat, 19 Dec 2026 10:52:18 +0800",
+     "summary": "日前，中国互联网金融协会（以下简称“协会”）发布《金融产品网络营销订单和收银页面专项整改情况通报（第一期）》。通报聚焦此前集中约谈的第三方互联网平台，已有17款应用落实支付工具与信贷产品区隔展示、明示产品性质及服务主体等整改要求；另有8款应用整改尚未到位。 15个工作日内报送整改报告 从通报名单看，完成整改的17款应用包括淘宝、天猫、飞猪、淘宝闪购、闲鱼、京东、微信、小红书、唯品会、小米商城...",
+     "source": "经济观察网",
+     "zh": "厘清支付信贷展示边界 首期专项整改17款应用达标8款仍有短板"
+    },
+    {
+     "title": "机构：美国AI付费增长正在加速 但未来仍有很大空间",
+     "link": "https://finance.eastmoney.com/news/1360,202612193959711972.html",
+     "pubDate": "Sat, 19 Dec 2026 10:48:19 +0800",
+     "summary": "据机构a16z，数据显示，美国AI付费增长正在加速，但未来仍有很大空间。截至11月底，在 PNC金融服务集团 的抽样样本里，美国有6.1%的家庭为AI付费。从整体大盘来看这个比例不算高，但已经是年初水平的两倍以上。付费家庭的月均支出（暂时）稳定在约30美元。也就是说，付费家庭数量在上涨，但单用户付费金额没有同步抬升。 一个适合衡量整体付费渗透的 综合 指标是“每百户平均支出”，近似“人均AI消费”，同时兼顾付费家庭占比和客单价。按该口径，每百户家庭月均支出不到180美元，大约是年初的2.5倍。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "机构：美国AI付费增长正在加速 但未来仍有很大空间"
+    },
+    {
+     "title": "中央气象台发布暴雪黄色预警：局地新增积雪深度可达12厘米以上",
+     "link": "https://finance.eastmoney.com/news/11790,202612193959709356.html",
+     "pubDate": "Sat, 19 Dec 2026 10:47:25 +0800",
+     "summary": "中央气象台12月19日10时发布暴雪黄色预警：预计12月19日14时至20日14时，安徽南部、湖南中南部、江西中北部、浙江中西部等地部分地区有大雪，其中，安徽南部、湖南南部、江西中部、浙江西部等地部分地区有暴雪(10～18毫米)。上述部分地区新增积雪深度4～8厘米，局地可达12厘米以上。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "中央气象台发布暴雪黄色预警：局地新增积雪深度可达12厘米以上"
+    },
+    {
+     "title": "大涨13%、成交额登顶，Anthropic总市值突破2万亿美元，下周一将入纳斯达克100指数",
+     "link": "https://finance.eastmoney.com/news/11228,202612193959711871.html",
+     "pubDate": "Sat, 19 Dec 2026 10:46:00 +0800",
+     "summary": "财闻海外资讯消息，美东时间12月18日，标普500延续反弹，AI资本开支与 网络安全 两条主线主导盘面。核心催化来自 Anthropic （ ANT.US ） 拟融资约170亿美元购买 英伟达 （NVDA.US） 芯片， 股价暴涨12.78%，成交额登顶全场 ；华尔街投行本周亦密集覆盖其AI加速叙事。后量子加密主题同步爆发， 微软 （MSFT.US） 、 亚马逊 （AMZN.US） 、 苹果 （AAPL.US） 、谷歌、 Meta（META.US） 、 甲骨文 （ORCL.US） 、OpenAI、 Anthropic 等联合声援加速PQC采用， 网络安全 股集体飙升， 思科 （CSCO.US）",
+     "source": "东方财富股票",
+     "zh": "大涨13%、成交额登顶，Anthropic总市值突破2万亿美元，下周一将入纳斯达克100指数"
+    },
+    {
      "title": "谷歌Gemini重磅上新：评分追平Claude Opus 5，任务成本少七成！",
      "link": "https://wallstreetcn.com/articles/3788483",
      "pubDate": "Sat, 19 Dec 2026 10:27:12 +0800",
@@ -2274,12 +2338,12 @@ window.INDUSTRY_DATA = {
      "zh": "江淮汽车道歉！召回25321辆尊界汽车，车主补偿方案公布"
     },
     {
-     "title": "不让Claude帮忙造更强AI！Anthropic宣布：封锁大模型预训练研究 ，从下一代Opus开始",
+     "title": "严控RSI！Anthropic宣布：封锁大模型预训练研究 ，从下一代Opus开始",
      "link": "https://wallstreetcn.com/articles/3788487",
      "pubDate": "Sat, 19 Dec 2026 10:19:15 +0800",
      "summary": "Anthropic将对Claude的AI研究用途扩大限制： 从下一代Opus模型开始，封锁大模型预训练相关研究；同时在训练环节作出调整，压低公开发布的模型在AI研发上的进步速度。 这两项措施的共同目标，是让公开模型的这项能力不明显超出Claude Opus 5.5的水平。公司也承认，部分被客户看重的研究类用例将被主动放弃。 根据Anthropic最新官方文章， 封锁将覆盖LLM预训练数据、分词器、模型架构、优化器和扩展（scaling），且不论模型规模大小一律适用。 封锁对用户可见：被拦截的任务在应用中会自动回退到更早的Claude模型，API开发者也可自行选择是否启用回退。限制默认对所有用户",
      "source": "华尔街见闻",
-     "zh": "不让Claude帮忙造更强AI！Anthropic宣布：封锁大模型预训练研究 ，从下一代Opus开始"
+     "zh": "严控RSI！Anthropic宣布：封锁大模型预训练研究 ，从下一代Opus开始"
     },
     {
      "title": "国际问题专家杨希雨：2026年是中美关系大年，黄仁勋成美国两派之争“风暴眼”，美对外贸将K型分化｜Alpha峰会",
@@ -2290,12 +2354,12 @@ window.INDUSTRY_DATA = {
      "zh": "国际问题专家杨希雨：2026年是中美关系大年，黄仁勋成美国两派之争“风暴眼”，美对外贸将K型分化｜Alpha峰会"
     },
     {
-     "title": "又见“循环融资”？做空机构爆料：英伟达为亚马逊800亿美元GPU采购提供融资",
+     "title": "做空机构指控：英伟达给800亿美元芯片的“超长帐期”等于给亚马逊融资",
      "link": "https://wallstreetcn.com/articles/3788481",
      "pubDate": "Sat, 19 Dec 2026 09:36:16 +0800",
      "summary": "做空机构Culper Research称英伟达可能正在为亚马逊采购GPU提供融资，这一潜在安排可能使股东面临远超市场预期的信用风险。 12月18日，做空机构Culper Research在社交媒体X上重申对英伟达的做空立场，称 英伟达可能正在为亚马逊价值高达800亿美元的GPU采购提供融资，变相为自己卖出的芯片买单。 这一指控紧随英国《金融时报》本周早些时候的报道而来，该报道称英伟达已同意给予亚马逊最长364天的账期，用于支付其最先进GPU的交付款项。 Culper Research认为， 近一年的超长账期只揭示了问题的一半，其怀疑英伟达在确认芯片出货收入后，可能还要再出借资金帮亚马逊结清账单",
      "source": "华尔街见闻",
-     "zh": "又见“循环融资”？做空机构爆料：英伟达为亚马逊800亿美元GPU采购提供融资"
+     "zh": "做空机构指控：英伟达给800亿美元芯片的“超长帐期”等于给亚马逊融资"
     },
     {
      "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
@@ -2424,70 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Gold resumes sharp slide on Fed rate-hike outlook"
-    },
-    {
-     "title": "Carnival forecasts 2027 net income of $3.4B on 3.2% normalized yield growth and 1.8% unit cost growth",
-     "link": "https://seekingalpha.com/news/4684802-carnival-forecasts-2027-net-income-of-3_4b-on-3_2-percent-normalized-yield-growth-and-1_8?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 17:32:10 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Carnival forecasts 2027 net income of $3.4B on 3.2% normalized yield growth and 1.8% unit cost growth"
-    },
-    {
-     "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-     "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-     "pubDate": "Fri, 18 Dec 2026 22:13:40 GMT",
-     "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-     "source": "CNBC",
-     "zh": "Anthropic soars 12% to close above $2 trillion market cap for the first time"
-    },
-    {
-     "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-     "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-     "pubDate": "Fri, 18 Dec 2026 22:01:00 GMT",
-     "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
-     "source": "MarketWatch",
-     "zh": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA"
-    },
-    {
-     "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-     "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-     "pubDate": "Fri, 18 Dec 2026 21:47:00 GMT",
-     "summary": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
-     "source": "MarketWatch",
-     "zh": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards"
-    },
-    {
-     "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-     "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-     "pubDate": "Fri, 18 Dec 2026 21:38:05 GMT",
-     "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
-     "source": "CNBC",
-     "zh": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing"
-    },
-    {
-     "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-     "link": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-     "pubDate": "Fri, 18 Dec 2026 16:12:39 -0500",
-     "summary": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
-     "source": "SEC",
-     "zh": "SEC Rescinds Regulation NMS Rules 611 and 610(e)"
-    },
-    {
-     "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
-     "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
-     "pubDate": "Fri, 18 Dec 2026 20:44:52 GMT",
-     "summary": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
-     "source": "Financial Times",
-     "zh": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street"
-    },
-    {
-     "title": "Bunq wins regulatory green light in Canada",
-     "link": "https://www.finextra.com/newsarticle/48919/bunq-wins-regulatory-green-light-in-canada?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Fri, 18 Dec 2026 18:49:00 GMT",
-     "summary": "Dutch neobank bunq is preparing to enter the Canadian market having cleared its first regulatory hurdles in the country.",
-     "source": "Finextra",
-     "zh": "Bunq wins regulatory green light in Canada"
     }
    ]
   },

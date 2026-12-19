@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/19 16:29:57",
+ "generated_at": "2026/12/19 16:34:04",
  "recent_days": 7,
  "industries": [
   {
@@ -82,14 +82,6 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI 向 ChatGPT 添加实时视频聊天"
     },
     {
-     "title": "The Data Scientist Who Never Built a Model",
-     "link": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
-     "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
-     "summary": "SQL, statistics, and clear metrics answer many business questions without machine learning.",
-     "source": "KDnuggets",
-     "zh": "从未构建过模型的数据科学家"
-    },
-    {
      "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
      "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
      "pubDate": "Fri, 18 Dec 2026 14:43:28 +0000",
@@ -152,14 +144,6 @@ window.INDUSTRY_DATA = {
      "summary": "2027，超级智能之年。 全球AI竞赛进入决赛圈，AI正以指数级的速度重塑世界。 新智元All in ASI，现招募两个核心战位——ASI架构师（年薪70-100万）与ASI主笔（年薪50-70万），坐标北京上地，虚位以待。 简历投递邮箱：wangliyang@aiera.com.cn HR微信号：Dr-wly 工作地点：北京·海淀区·上地·中关村软件园 注意，投递时请在邮件标题注明应聘岗位（ASI架构师/ASI主笔），岗位可附上代表作品链接。",
      "source": "新智元",
      "zh": "2027，超级智能之年：新智元英雄帖"
-    },
-    {
-     "title": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
-     "link": "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict",
-     "pubDate": "Fri, 18 Dec 2026 13:00:00 +0000",
-     "summary": "The AI coding tool space has never been more crowded, and for data scientists, picking the wrong one costs real time. Here’s a direct comparison of the three leading contenders in 2026.",
-     "source": "KDnuggets",
-     "zh": "数据科学领域的 Cursor、GitHub Copilot 与 Windsurf：这是我的结论"
     },
     {
      "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
@@ -248,6 +232,22 @@ window.INDUSTRY_DATA = {
      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
      "source": "OpenAI",
      "zh": "推出具有全双工视频的 GPT-Live-1.2"
+    },
+    {
+     "title": "小鹏、宇树、徐工都在用，火山引擎大模型开始深入实体业了",
+     "link": "https://zhidx.com/p/621789.html",
+     "pubDate": "Fri, 18 Dec 2026 15:26:09 +0800",
+     "summary": "智东西 作者 | ZeR0 编辑 | 漠影 智东西12月18日报道，今日，在2026火山引擎FORCE原动力大会GenMedia主论坛上，火山引擎智能算法负责人吴迪介绍了GenMedia多模态模型矩阵在声音、图像、三维、视频与可交互世界等形态上的能力进展。 Seedance将过去依赖实拍、特效团队和长周期制作的影像内容，变成创作者可以用指令直接生成、反复迭代的生产工具。 同时，Seedance持续迭代视频模型水准，并与顶级的导演、工作室、创作团队合作。 在音频、图像、三维与可交互世界等形态上，模型矩阵能力也在对齐专业生产标准： Seed Audio 1.5让声音从“朗读文字”走向“理解画面”，",
+     "source": "智东西",
+     "zh": "小鹏、宇树、徐工都在用，火山引擎大模型开始深入实体业了"
+    },
+    {
+     "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+     "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+     "pubDate": "Fri, 18 Dec 2026 05:00:13 GMT",
+     "summary": "",
+     "source": "Hugging Face",
+     "zh": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要"
     }
    ]
   },
@@ -327,7 +327,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 23:20:02 +0000",
      "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace",
      "source": "Semiconductor Engineering",
-     "zh": "用于半导体制造中根本原因分析的代理人工智能（Google、Micron）"
+     "zh": "用于半导体制造中根本原因分析的代理 AI（Google、Micron）"
     },
     {
      "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
@@ -399,7 +399,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 16:00:03 +0000",
      "summary": "For decades, semiconductor innovation followed a relatively predictable trajectory: shrink transistors, increase transistor density, and improve performance while reducing power consumption. Artificial intelligence is fundamentally changing this equation. Although advanced transistor architectures r",
      "source": "SemiWiki",
-     "zh": "超越摩尔定律：IEDM 2026 上的人工智能计算新兴架构"
+     "zh": "超越摩尔定律：IEDM 2026 上的新兴人工智能计算架构"
     },
     {
      "title": "Worries About UMTS",
@@ -999,7 +999,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 16:40:36 +0000",
      "summary": "The European Union has extended its grant action period supporting the Celtic Interconnector electricity cable until September 2029, French and Irish grid operators confirmed. The post France-Ireland electricity interconnector retains late 2028 delivery target, after EU grant action appeared first o",
      "source": "pv magazine",
-     "zh": "欧盟拨款行动后，法国-爱尔兰电力互连保留 2028 年末交付目标"
+     "zh": "在欧盟拨款行动后，法国-爱尔兰电力互连保留 2028 年末交付目标"
     },
     {
      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
@@ -1263,7 +1263,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 17:48:09 +0000",
      "summary": "A type of cell-based cancer therapy using CAR-engineered type 1 conventional dendritic cells triggered a broad immune response against solid tumors in preclinical models, without evidence of side effects or treatment resistance. The post CAR-DC1 Therapy Triggers Broad Immune Response Against Solid T",
      "source": "GEN",
-     "zh": "CAR-DC1 疗法引发针对小鼠实体瘤的广泛免疫反应"
+     "zh": "CAR-DC1 疗法触发小鼠针对实体瘤的广泛免疫反应"
     },
     {
      "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
@@ -1359,7 +1359,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 20:51:42 +0000",
      "summary": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
      "source": "Space.com",
-     "zh": "SpaceX 将于 12 月 20 日几点发射 Starship Flight 16 进行双着陆测试？ （完整任务时间表）"
+     "zh": "SpaceX将于12月20日什么时候发射Starship Flight 16进行双着陆测试？ （完整任务时间表）"
     },
     {
      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
@@ -1407,7 +1407,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 16:11:42 +0000",
      "summary": "In June, Payload Managing Editor Jacqueline Feldscher shadowed NASA Administrator Jared Isaacman for a day to learn more about his mission selling Artemis and the next era of human space exploration to the American people. The post LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ appeared fi",
      "source": "Payload",
-     "zh": "《生活》摘录：艾萨克曼“不是来这里烧毁一切的”"
+     "zh": "《生活》摘录：艾萨克曼“不是来烧毁一切的”"
     },
     {
      "title": "Democrats Question SpaceX Favoritism in Rural Broadband Program",
@@ -1431,7 +1431,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 02:17:01 +0000",
      "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
      "source": "Spaceflight Now",
-     "zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达州发射台上"
+     "zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达发射台上"
     },
     {
      "title": "NASA Shares Details of its Moon Base Buildout Plan",
@@ -1439,7 +1439,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 01:29:56 +0000",
      "summary": "NASA outlined more details on Artemis, the Moon Base, and Mars missions— highlighting gaps in the tech and data needed to reach those goals. The post NASA Shares Details of its Moon Base Buildout Plan appeared first on Payload .",
      "source": "Payload",
-     "zh": "美国宇航局分享其月球基地建设计划的详细信息"
+     "zh": "美国宇航局分享其月球基地建设计划的细节"
     },
     {
      "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
@@ -1455,7 +1455,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
      "summary": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared ",
      "source": "SpaceNews",
-     "zh": "与 Rei Goffer 一起利用空间来修正天气预报"
+     "zh": "与 Rei Goffer 一起使用空间来修正天气预报"
     },
     {
      "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
@@ -1711,7 +1711,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 06:24:48 -0500",
      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
      "source": "BleepingComputer",
-     "zh": "新梭子鱼 ESG 漏洞被利用于零日攻击"
+     "zh": "新梭子鱼 ESG 漏洞在零日攻击中被利用"
     },
     {
      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
@@ -1754,38 +1754,6 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "全系立减 1200+ 元：iPhone 18 Pro / Pro Max / Duo 京东 8758 元起",
-     "link": "https://www.ithome.com/1/044/527.htm",
-     "pubDate": "Sat, 19 Dec 2026 08:28:23 GMT",
-     "summary": "京东自营 iPhone 新品国补再降价，各款折后如下： iPhone 18 Pro Max 京东 iPhone 18 Pro Max 256GB 立减 1200+ 元 10999 → 9748 元 直达链接 京东 iPhone 18 Pro Max 512GB 立减 1200+ 元 12999 → 11738 元 直达链接 iPhone 18 Pro 京东 iPhone 18 Pro 256G 立减 1200+ 元 9999 → 8758 元 直达链接 京东 iPhone 18 Pro 512GB 立减 1200+ 元 11999 → 10748 元 直达链接 iPhone Duo 京东 iP",
-     "source": "IT之家",
-     "zh": "全系立减 1200+ 元：iPhone 18 Pro / Pro Max / Duo 京东 8758 元起"
-    },
-    {
-     "title": "内存价格太高，日本一 PC 厂商推出搭载“认证再生内存”的电脑主机",
-     "link": "https://www.ithome.com/1/044/526.htm",
-     "pubDate": "Sat, 19 Dec 2026 08:24:14 GMT",
-     "summary": "IT之家 12 月 19 日消息，当地时间 12 月 18 日，日本游戏 PC 品牌“LEVEL∞”宣布推出 ZETA DIVISION 联名款电脑主机，采用“认证再生内存”。 据介绍，在半导体价格持续高涨的背景下，为了让更多客户能更轻松地选购高性能 PC，该产品特别选用了经过严格筛选的“认证再生内存”。 官方表示，所采用的内存均经过该公司标准的检测与筛选流程，确保运行稳定可靠。除此之外的 CPU、显卡、存储设备等核心组件均使用全新配件。 该系列支持 BTO（按需定制）模式，客户可根据自身的使用需求和目的选择具体配置。除了标准的 1 年产品保修外，用户还可选择延长至 3 年或 4 年的保修服务",
-     "source": "IT之家",
-     "zh": "内存价格太高，日本一 PC 厂商推出搭载“认证再生内存”的电脑主机"
-    },
-    {
-     "title": "全球首例！众擎量产版人形机器人 T800 完成三周空翻特技",
-     "link": "https://www.ithome.com/1/044/525.htm",
-     "pubDate": "Sat, 19 Dec 2026 08:23:02 GMT",
-     "summary": "IT之家 12 月 19 日消息，众擎机器人今日宣布，量产版人形机器人 T800 成功完成全球首例三周空翻特技。 众擎机器人创始人兼 CEO 赵同阳也在朋友圈转发了这段视频，并配文称：“又一个记录哈，众擎 T800 1.73 米，75-80 公斤，原地空翻三圈！1080 度，全球无第二家。比液压强悍多了，人类是不可能做到滴，颤抖吧人类！” IT之家注意到，众擎 T800 人形机器人于 2025 年 12 月发布，定价 18 万元起。 众擎 T800 基于人体工程学原理与多场景作业需求， 采用 1.73m 成人身高 、75kg 优化自重。众擎 T800 的流线型机身采用航空级高强度镁铝合金一体压",
-     "source": "IT之家",
-     "zh": "全球首例！众擎量产版人形机器人 T800 完成三周空翻特技"
-    },
-    {
-     "title": "七工匠繁花 23mm T2.9 电影镜头发售：兼容 PL-Z/E/L/R，首发 2190 元",
-     "link": "https://www.ithome.com/1/044/524.htm",
-     "pubDate": "Sat, 19 Dec 2026 08:19:14 GMT",
-     "summary": "IT之家 12 月 19 日消息，七工匠繁花系列 23mm T2.9 炸焦电影镜头于今日正式发售，首发价 2190 元。 七工匠繁花系列（FloralBloom）是一组主打 炸焦、旋焦特效 的全画幅定焦电影镜头组，涵盖 23mm、37mm、57mm 三个焦段，统一 T2.9 最大光圈，外壳采用辨识度极高的紫色阳极氧化铝合金材质，齿距统一为 0.8mod，可配套跟焦器使用，机身带有 m / ft 双刻度对焦环与 T 光圈刻度环。 该镜头类属于 特效镜头 的一种，通过操控视觉焦点来扭曲现实、增强画面视觉冲击力；旋焦与炸焦效果的明显程度取决于拍摄主体和背景的距离，近距离拍摄时旋焦表现尤为突出。 在具",
-     "source": "IT之家",
-     "zh": "七工匠繁花 23mm T2.9 电影镜头发售：兼容 PL-Z/E/L/R，首发 2190 元"
-    },
-    {
      "title": "一笔收购，创始人套现114亿",
      "link": "https://www.huxiu.com/article/4914890.html?f=rss",
      "pubDate": "Sat, 19 Dec 2026 16:15:03 +0800",
@@ -1810,14 +1778,6 @@ window.INDUSTRY_DATA = {
      "zh": "一座“藏在背面”的县城，撑起国内1/3的零食产能"
     },
     {
-     "title": "欧加系 2027 年新机屏幕尺寸曝光：6.32 英寸小屏、6.35 英寸阔屏等",
-     "link": "https://www.ithome.com/1/044/523.htm",
-     "pubDate": "Sat, 19 Dec 2026 08:08:58 GMT",
-     "summary": "IT之家 12 月 19 日消息，博主 @数码闲聊站 今日曝光欧加系（OPPO、一加）2027 新机部分屏幕规格，包括小屏、阔屏等多种选择。 R 线测试 6.32 英寸 19.5:9 小屏 6.35 英寸 16:9 阔屏 旗舰线测试 6.35 英寸 16:9 阔屏 6.59 英寸中屏 6.89 英寸大屏 新尺寸阔屏 在此之前，该博主曾爆料欧加系明年新机尺寸丰富，尺寸跨度从 6.32 英寸小屏一直到 7 英寸超大屏，不仅有阔直板， 还有 2K 超高刷新屏 。 IT之家注意到，该博主此前透露京东方 / 华星 / 天马 / 维信诺等面板厂商都在积极送测阔直板，安卓阵营的阔直板会在明年迎来集中爆发。 ",
-     "source": "IT之家",
-     "zh": "欧加系 2027 年新机屏幕尺寸曝光：6.32 英寸小屏、6.35 英寸阔屏等"
-    },
-    {
      "title": "北美独立站风控审核积压，5人小团队该不该加人？",
      "link": "https://www.baijing.cn/question/639537",
      "pubDate": "Sat, 19 Dec 2026 08:06:27 +0000",
@@ -1834,12 +1794,28 @@ window.INDUSTRY_DATA = {
      "zh": "合作两年后告吹，曝现代、通用取消联合汽车开发计划"
     },
     {
+     "title": "迈从 Ace 68 V2 电竞磁轴键盘“疾影黄”开售：RT 按键、8K 回报率，首发 234.25 元起",
+     "link": "https://www.ithome.com/1/044/521.htm",
+     "pubDate": "Sat, 19 Dec 2026 07:56:59 GMT",
+     "summary": "IT之家 12 月 19 日消息，迈从 Ace 68 V2（超竞版）电竞磁轴键盘推出“疾影黄”配色，提供环诺 / 星环磁轴与 TTC / 宝马磁轴两个版本，首发到手价 234.25 元起。 IT之家注意到，该机采用 68 配列，配备雾透拼色键帽与 磨砂金属装饰条 ；连接方式为有线连接。内部填充由铝合金定位板 + 硅胶夹心 + 纤维轴下垫 + PET 底垫 + 底棉 + 硅胶底垫组成。 性能方面，该机定位精度 0.001mm， 回报率 8K ，延迟 0.08ms 赛事级超低延迟；触发行程 0.1-3.4mm，RT 调节范围 0.001-3.4mm，扫描率 256K。驱动为全自研驱动 M HUB ",
+     "source": "IT之家",
+     "zh": "迈从 Ace 68 V2 电竞磁轴键盘“疾影黄”开售：RT 按键、8K 回报率，首发 234.25 元起"
+    },
+    {
      "title": "尼日利亚本地仓备货的滞销和退货成本，怎么算才算得过来？",
      "link": "https://www.baijing.cn/question/639536",
      "pubDate": "Sat, 19 Dec 2026 07:51:15 +0000",
      "summary": "我们做小家电，SKU 60多个，在尼日利亚拉各斯用第三方海外仓备货，月出库约3000单。最近发现滞销库存占仓容近40%，每月仓租加操作费折合人民币约8万元，退货率15%左右，退回的货二次销售前还要重新检测包装，单件成本多出约25元。试过调低备货深度、把长尾SKU改成国内直发，但直发时效拉到20天以上，转化掉了两成。现在卡在备货节奏和退货处理上，想知道同行判断一个SKU该不该进本地仓、退货损耗怎么摊进定价，具体看哪些指标。",
      "source": "白鲸出海",
      "zh": "尼日利亚本地仓备货的滞销和退货成本，怎么算才算得过来？"
+    },
+    {
+     "title": "奕境回应“注册资本由 1 亿元增至约 55 亿元”：系东风集团对品牌中长期发展规划的部署安排",
+     "link": "https://www.ithome.com/1/044/520.htm",
+     "pubDate": "Sat, 19 Dec 2026 07:45:06 GMT",
+     "summary": "IT之家 12 月 19 日消息，国家企业信用信息公示系统显示，东风乘用车科技（成都）有限公司近日发生工商变更， 注册资本由 1 亿元增至约 55 亿元 。该公司是奕境品牌的运营主体。 据财联社报道，奕境方面今日回应表示，当前奕境品牌正处于快速起步阶段，本次注册资本调整， 是东风集团对奕境品牌在西南的产业布局、中长期发展规划的部署安排 。 据介绍，奕境汽车是首个汽车央企与华为乾崑深度合作孕育的全新汽车品牌，自 10 月 18 日批量交付起，首款车型 奕境 X9 累计交付破 10,000 台 。 据IT之家此前报道，奕境汽车本月宣布， 首款换电车型将于 2027 年推出 ，与华为乾崑、宁德时代共",
+     "source": "IT之家",
+     "zh": "奕境回应“注册资本由 1 亿元增至约 55 亿元”：系东风集团对品牌中长期发展规划的部署安排"
     },
     {
      "title": "霍家是懂传播学的",
@@ -1856,6 +1832,14 @@ window.INDUSTRY_DATA = {
      "summary": "验证才是让Ai飞起来的那道关",
      "source": "钛媒体",
      "zh": "没有验证，AI 的猜想永远只是猜想"
+    },
+    {
+     "title": "北京人形熊友军：马拉松是机器人极限测试场景，明年全程不允许跟随",
+     "link": "https://www.ithome.com/1/044/519.htm",
+     "pubDate": "Sat, 19 Dec 2026 07:39:51 GMT",
+     "summary": "IT之家 12 月 19 日消息，据新浪科技今日报道，12 月 19 日，北京人形全球生态大会在北京举办，北京人形机器人创新中心总经理熊友军在与媒体交流时表示，马拉松是极限测试场景，能一次性检验关节、导航、运动控制、环境感知和大小脑，“ 是对整个人形机器人全产业链能力的检验 ”。 他提到，机器人马拉松的规则每年都在收紧：第一届基本靠遥操，2026 年赛事部分遥操、部分自主；2027 年赛事会有更多自主， 甚至全程不允许跟随 ，还要考核电池续航和关节的稳定可靠。 谈及赛场全自主距离工厂场景的全自主还有多远，熊友军表示，赛场考核路面感知、动态环境和导航，工厂是结构可控的环境，但容错率低得多，“犯错",
+     "source": "IT之家",
+     "zh": "北京人形熊友军：马拉松是机器人极限测试场景，明年全程不允许跟随"
     },
     {
      "title": "沙特阿联酋备货压仓，投放CPA却涨到42美元，该继续补货还是先停投？",
@@ -1882,12 +1866,28 @@ window.INDUSTRY_DATA = {
      "zh": "CoreWeave 的概况，该公司支付约 8.5 亿美元的季度利息，第三季度亏损 7.09 亿美元，并计划本财年支出高达 39B 美元，是其预期收入的 3 倍（Rob Copeland/纽约时报）"
     },
     {
+     "title": "国家能源局：11 月全社会用电量 8720 亿千瓦时，同比增长 4.3%",
+     "link": "https://www.ithome.com/1/044/517.htm",
+     "pubDate": "Sat, 19 Dec 2026 07:33:27 GMT",
+     "summary": "IT之家 12 月 19 日消息，据国家能源局官方公众号今天（19 日）下午披露，11 月份，全社会用电量达到 8720 亿千瓦时，同比增长 4.3%，较 9、10 月份明显回升，分别提高 3.1 和 2.8 个百分点，为 下半年来最高增速 。 第一产业用电量 115 亿千瓦时，同比增长 2.5%。 第二产业用电量 5767 亿千瓦时，同比增长 2.0%；其中，工业用电量 5716 亿千瓦时，同比增长 2.1%，高技术及装备制造业用电量 1099 亿千瓦时，同比增长 7.3%。 第三产业用电量 1714 亿千瓦时，同比增长 11.7%；其中，充换电服务业、互联网数据服务用电量分别为 196 亿",
+     "source": "IT之家",
+     "zh": "国家能源局：11 月全社会用电量 8720 亿千瓦时，同比增长 4.3%"
+    },
+    {
      "title": "沙特本地钱包接入后，回款周期从T+3拉到T+12，卡在哪一步？",
      "link": "https://www.baijing.cn/question/639534",
      "pubDate": "Sat, 19 Dec 2026 07:32:59 +0000",
      "summary": "沙特上线本地钱包支付后，结算周期从T+3变成T+12，物流签收率只有七成多，钱压在渠道里。我们做的是中东社交电商，团队12人，月交易额约80万美元，已接入Mada和STC Pay，也试过把部分订单切到COD，但回款反而更慢。现在卡在钱包渠道的清算节点和签收确认时效对不上，不知道是该换清算通道，还是调整履约方式。想直接问结论：这种回款滞后到底该从支付侧还是物流侧先动？",
      "source": "白鲸出海",
      "zh": "沙特本地钱包接入后，回款周期从T+3拉到T+12，卡在哪一步？"
+    },
+    {
+     "title": "最高 97.6%：DeepSeek 披露 V4 系列 AI 大模型 KV 缓存平均命中率",
+     "link": "https://www.ithome.com/1/044/511.htm",
+     "pubDate": "Sat, 19 Dec 2026 07:31:34 GMT",
+     "summary": "IT之家 12 月 19 日消息，在最新开源存储系统 3FS 技术论文中， 深度求索（DeepSeek）公开了 V4 系列大模型生产环境下的 KV 缓存实测数据。 根据论文表述， 整套 3FS 多集群总存储规模达到 1EiB，折合约 115 万 TB ，为了摆脱完全依赖昂贵内存做缓存的局限，其中专门划出 100PiB 存储空间用于存放大模型推理 KV 缓存。 用于 KV Cache 的 3FS 实例有 300 个存储节点，每个存储节点的硬件配置如下： 组件 规格 数量 单项参数 节点合计 CPU AMD EPYC 9A85 1 颗 96 核 96 核 DRAM DDR5 6400 MHz 12",
+     "source": "IT之家",
+     "zh": "最高 97.6%：DeepSeek 披露 V4 系列 AI 大模型 KV 缓存平均命中率"
     },
     {
      "title": "【数智周报】  中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；",
@@ -1975,7 +1975,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 19 Dec 2026 01:50:01 -0500",
      "summary": "Cristina Criddle / Financial Times : Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature &nbsp; &mdash;&nbsp; Staff have discussed whether sentient AI might one day be entitled to moral right",
      "source": "Techmeme",
-     "zh": "资料来源：人类工作人员讨论了有感知力的人工智能是否有朝一日有权享有道德权利； Anthropic 表示这些讨论本质上是推测性的（Cristina Criddle/金融时报）"
+     "zh": "资料来源：人类工作人员讨论了有感知力的人工智能是否有朝一日有权享有道德权利； Anthropic 表示，这些讨论本质上是推测性的（克里斯蒂娜·克里德尔 / 金融时报）"
     },
     {
      "title": "Report: Alibaba&apos;s AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (Ann Cao/South China Morning Post)",
@@ -2239,7 +2239,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 19:59:57 +0000",
      "summary": "Get a new Samsung Galaxy Watch for as low as $229 while there’s still time for shipping before Christmas. more…",
      "source": "9to5Google",
-     "zh": "Galaxy Watch 最后一刻优惠高达 42% 折扣"
+     "zh": "Galaxy Watch 最后一刻优惠高达 42%"
     }
    ]
   },
@@ -2249,6 +2249,54 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "茅台集团：2027年代售模式将实施“赛马” 配套“超额累进激励”佣金",
+     "link": "https://finance.eastmoney.com/news/11215,202612193959751896.html",
+     "pubDate": "Sat, 19 Dec 2026 15:53:50 +0800",
+     "summary": "12月16日至18日，茅台集团党委副书记、总经理王莉在广州、郑州分别主持召开茅台酒渠道商座谈会。会上介绍，2026年1月以来，公司从产品体系、价格机制、渠道布局和商业模式进行了改革。同时，在自售、经销模式的基础上，探索运用“代售”模式。目前，渠道生态良性，总体运行平稳，市场表现稳健。 会议要求，2027年的市场工作重点聚焦 “精细化运营” 。渠道转型层面，在保持现行渠道体系、商业模式基本稳定的基础上，构建优化完善渠道授权合作机制，推动渠道商由“传统购销商”向授权“品牌运营商”转型。同时，进一步强化代售模式所取得的成效，持续优化完善激励机制，2027年，将实施 “赛马”机制 ，配套实行 “超额累",
+     "source": "东方财富股票",
+     "zh": "茅台集团：2027年代售模式将实施“赛马” 配套“超额累进激励”佣金"
+    },
+    {
+     "title": "光模块反弹，主力资金集中抢筹“易中天”",
+     "link": "https://finance.eastmoney.com/news/11134,202612193959752077.html",
+     "pubDate": "Sat, 19 Dec 2026 15:51:24 +0800",
+     "summary": "本周，A股市场震荡分化，三大指数周线涨跌不一。前期经历调整的光模块板块迎来反弹，多只龙头股获主力资金集中买入。 Wind数据显示，本周（12月14日—12月18日），沪深两市主力资金合计净流出超257亿元。分行业来看， 通信 行业获主力资金净流入超78亿元 ， 汽车 、 美容护理 等行业主力资金净流入金额居前， 计算机 、 传媒 、 食品饮料 等行业主力资金净流出金额较多。 个股方面，“易中天” 新易盛 、 中际旭创 、 天孚通信 包揽本周主力资金净流入榜前三位 ， 合计获主力资金净流入近64亿元 。 通信 行业“吸金”超78亿元 本周，上证指数累计下跌0.26%，深证成指、创业板指分别累计上",
+     "source": "东方财富股票",
+     "zh": "光模块反弹，主力资金集中抢筹“易中天”"
+    },
+    {
+     "title": "鲁比奥来到人生十字路口：是竞选总统，还是推翻古巴；他儿时就向外祖父吹嘘，自己会带领一支流亡者大军推翻卡斯特罗，成为古巴的总统",
+     "link": "https://finance.eastmoney.com/news/11058,202612193959751467.html",
+     "pubDate": "Sat, 19 Dec 2026 15:50:00 +0800",
+     "summary": "据美媒VOX报道，在2026年11月的中期选举之后，美国副总统万斯面临政治困境，国务卿鲁比奥似乎正在 认真考虑参选 。如果鲁比奥参选，他必须辞去国务卿职务，甚至可能放弃他毕生的使命之一： 颠覆古巴政权 。 鲁比奥是南佛罗里达人，拥有古巴血统，他的家庭在古巴革命胜利之前就离开了古巴。据了解，鲁比奥的母亲在革命胜利之后至少四次回过古巴，包括1961年一次为期一个月的度假旅行。鲁比奥的外祖父还曾在1959年回到古巴找工作。 不过，鲁比奥在2012年 出版 的自传中称，他小时候曾向外祖父吹嘘，自己“有朝一日会 带领一支流亡者大军推翻菲德尔·卡斯特罗，成为古巴的总统 ”。 菲德尔·卡斯特罗去世已有十年，",
+     "source": "东方财富股票",
+     "zh": "鲁比奥来到人生十字路口：是竞选总统，还是推翻古巴；他儿时就向外祖父吹嘘，自己会带领一支流亡者大军推翻卡斯特罗，成为古巴的总统"
+    },
+    {
+     "title": "在卫星互联网嵌入抗量子算法——专访盛邦安全董事长权晓文",
+     "link": "https://finance.eastmoney.com/news/1355,202612193959744621.html",
+     "pubDate": "Sat, 19 Dec 2026 15:49:36 +0800",
+     "summary": "12月以来，后量子密码（PQC）从技术议题变成资本市场热点。在此背景下，多家A股上市公司股价出现明显波动。半个月内， 盛邦安全 因连续3个交易日收盘价涨幅偏离值累计超过30%先后两次发布股票交易异常波动公告。公司表示，日常经营情况正常，未发生重大变化， 网络安全 、AI大模型安全、抗量子密码等相关业务仍处于推广阶段，尚未形成规模化收入，短期内对公司营业收入和利润贡献有限。 盛邦安全 2023年7月在科创板上市，专注AI安全、 卫星互联网 安全、网络空间地图、漏洞及漏洞工程化、应用防御领域的产品及服务。近期， 盛邦安全 董事长权晓文接受记者专访分享了对后量子密码的研判和公司业务布局。 “AI+量",
+     "source": "东方财富股票",
+     "zh": "在卫星互联网嵌入抗量子算法——专访盛邦安全董事长权晓文"
+    },
+    {
+     "title": "《沙丘3》宣布：中国首映礼及相关活动，全部取消",
+     "link": "https://finance.eastmoney.com/news/1355,202612193959751093.html",
+     "pubDate": "Sat, 19 Dec 2026 15:49:25 +0800",
+     "summary": "12月19日，电影《沙丘3》发布消息，定于2026年12月21日（周一）及22日（周二）举办的电影《沙丘3》中国首映礼及相关观影活动，因活动安排调整，现决定 全部取消 。 据 中国电影 博物馆 微博 发布消息称，接 院线 紧急通知，原定于12月19日、20日在我馆 IMAX GT 巨幕激光厅举办的《沙丘 3》超前点映场次 因故取消 ，相关周边派发活动同步停止。我馆将为已购票观众办理退票，票款将由购票平台原路退回购票账户。由此带来的不便，我们深表歉意。 （文章来源：财闻）",
+     "source": "东方财富股票",
+     "zh": "《沙丘3》宣布：中国首映礼及相关活动，全部取消"
+    },
+    {
+     "title": "5亿元自有资金加仓主动ETF 摩根资管解读2027权益投资方向",
+     "link": "https://stock.eastmoney.com/news/11215,202612193959751218.html",
+     "pubDate": "Sat, 19 Dec 2026 15:48:32 +0800",
+     "summary": "摩根 资产管理 2027年度权益投资策略会12月17日在北京举行。本次策略会围绕宏观经济与资本市场展望、主动ETF配置价值、AI浪潮下的投资机会等方向展开。 摩根 资产管理 中国CEO王琼慧表示，从全球视角看，公司对中国权益市场的信心来自积极的政策信号、优质企业成长性以及主动管理在低估值市场中发掘价值的能力等长期因素。近期，公司股东通过其关联方以 5亿元自有资金投资公司旗下主动ETF ，以实际行动表达对中国市场的长期信心。王琼慧表示，公司在权益投资领域，公司在成长、均衡成长、均衡与价值、主动量化等方向持续布局，截至2026年三季度末，公司旗下共8只近十年年化收益率超过10%的“双十”基金（数据",
+     "source": "东方财富股票",
+     "zh": "5亿元自有资金加仓主动ETF 摩根资管解读2027权益投资方向"
+    },
     {
      "title": "美债市场惊现巨额押注：10年期收益率1月跌破4%？",
      "link": "https://wallstreetcn.com/articles/3788500",
@@ -2407,7 +2455,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 23:15:45 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "日出新能源 GAAP 每股收益 - 5.86 美元，收入 3,131 万美元"
+     "zh": "日出新能源 GAAP 每股收益 - 5.86 美元，收入 3131 万美元"
     },
     {
      "title": "Lion Group GAAP EPS of $0.00, revenue of $306.7M",
@@ -2440,54 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Davis Commodities Limited GAAP 每股收益为 0.03 美元，收入为 9503 万美元"
-    },
-    {
-     "title": "Ottawa Savings Bancorp declares $0.15 dividend",
-     "link": "https://seekingalpha.com/news/4684827-ottawa-savings-bancorp-declares-0_15-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 23:08:28 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "渥太华储蓄银行宣布派息 0.15 美元"
-    },
-    {
-     "title": "结束对伊朗战事、废除特朗普关税...美国民主党公布新国会“100小时议程”",
-     "link": "https://wallstreetcn.com/articles/3788491",
-     "pubDate": "Sat, 19 Dec 2026 11:45:10 +0800",
-     "summary": "美国众议院民主党领袖Hakeem Jeffries公布新一届国会运作后的首个“100小时议程”，将撤销共和党对医疗补助计划的削减、结束对伊朗战事、废除特朗普政府的关税措施列为开局立法优先事项。这是民主党在中期选举后拿下众议院260席多数以来，首次系统勾勒从“100小时”到“100天”再到更长周期的执政路线图，也直接指向进口成本、医保支付与药价三条市场敏感的链条。 据央视新闻，央视记者当地时间12月18日获悉， Jeffries公布的议程包括撤销共和党对医疗补助计划的削减措施、结束对伊朗战事以及废除美政府实施的关税措施。Jeffries预计将于2027年1月3日新一届国会开启后出任众议院议长。 ",
-     "source": "华尔街见闻",
-     "zh": "结束对伊朗战事、废除特朗普关税...美国民主党公布新国会“100小时议程”"
-    },
-    {
-     "title": "抄底时机到了？美银：全球股市广度触发逆向买入信号，牛熊指标降至中性水平",
-     "link": "https://wallstreetcn.com/articles/3788489",
-     "pubDate": "Sat, 19 Dec 2026 11:33:05 +0800",
-     "summary": "美银的全球广度规则本周发出针对风险资产的逆向买入信号，牛熊指标同步回落至中性区间。不过，发出该信号的美银策略师Michael Hartnett团队同时提醒，仓位、盈利与政策这三项条件仍不支持一轮持久反弹； 抄底更像是时长有限、带有战术性的交易，而非趋势反转。 据追风交易台，美银在12月17日发布的《The Flow Show》周报中表示，截至12月15日，全球91%的股票市场指数同时跌破50日和200日均线，净占比为-90.9%。 这一极端读数触发了美银全球广度规则的“买入”信号， 该规则的门槛是MSCI全球指数中净88%的市场同时处于两条均线之下。 美银的统计显示，2001年以来该规则共发出",
-     "source": "华尔街见闻",
-     "zh": "抄底时机到了？美银：全球股市广度触发逆向买入信号，牛熊指标降至中性水平"
-    },
-    {
-     "title": "国际问题专家杨希雨：AI投资和美债危机正在形成恶性循环，还有一个“黑天鹅”被华尔街普遍忽视｜Alpha峰会",
-     "link": "https://wallstreetcn.com/articles/3788443",
-     "pubDate": "Sat, 19 Dec 2026 11:23:56 +0800",
-     "summary": "12月18日，华尔街见闻和中欧国际工商学院联合主办的「Alpha峰会」如期举行。国际问题评论员、国务院特殊津贴专家杨希雨接受了华尔街见闻的访谈。 他就中美AI博弈、黄仁勋事件背后的美国内斗、美债与AI泡沫风险等热点话题，分享了深度洞察。 精彩观点： 美债是明年更明确的风险点： “在这个有限的范围内，按概率高低排序，美债恐怕是可能性更高的一个。”杨希雨特别提示，2027年下半年美国债务上限问题值得高度关注。届时如果再度出现政府关门，市场考验的就不只是美国政府的运转能力，而是其信用基础。 政府关门本身不可怕，信用危机才可怕： “关门不可怕，可怕的是怎么解决。”在杨希雨看来，如果两党长期无法就债务和",
-     "source": "华尔街见闻",
-     "zh": "国际问题专家杨希雨：AI投资和美债危机正在形成恶性循环，还有一个“黑天鹅”被华尔街普遍忽视｜Alpha峰会"
-    },
-    {
-     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-     "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 00:15:00 GMT",
-     "summary": "“I cannot get my head around spending.”",
-     "source": "MarketWatch",
-     "zh": "我 45 岁退休，拥有 500 万美元，没有任何债务。为什么我只能证明花钱购买商务舱旅行是合理的？"
-    },
-    {
-     "title": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
-     "link": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
-     "pubDate": "Fri, 18 Dec 2026 23:46:30 GMT",
-     "summary": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal",
-     "source": "Financial Times",
-     "zh": "特朗普与不和的内阁成员卢特尼克和贝森特举行会面"
     }
    ]
   },
@@ -2527,7 +2527,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 18:22:53 +0000",
      "summary": "The Live Science app is free to download, so give it a try now!",
      "source": "Live Science",
-     "zh": "使用我们的新应用程序随时随地获取您最喜爱的实时科学故事"
+     "zh": "使用我们的新应用程序随时随地获取您最喜欢的实时科学故事"
     },
     {
      "title": "White-tailed deer could help Rudolph pull Santa’s sleigh",
@@ -2711,7 +2711,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 16 Dec 2026 16:00:00 +0000",
      "summary": "A material made of lanthanum, scandium and hydrogen is superconducting at record-high temperatures, three teams report.",
      "source": "Science News",
-     "zh": "一种新的超导体在接近零摄氏度的温度下工作"
+     "zh": "一种新型超导体在接近零摄氏度的温度下工作"
     },
     {
      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",

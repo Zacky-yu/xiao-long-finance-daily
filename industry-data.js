@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/19 20:50:10",
+ "generated_at": "2026/12/19 20:58:24",
  "recent_days": 7,
  "industries": [
   {
@@ -1306,6 +1306,14 @@ window.INDUSTRY_DATA = {
      "zh": "末日来了！ 5部世界末日真的科幻电影"
     },
     {
+     "title": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
+     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, as Booster… The post Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "随着 Booster 24 完成 39A 的首次油箱测试，Starship Flight 16 移至 2 号基地"
+    },
+    {
      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
      "pubDate": "Sat, 19 Dec 2026 05:05:00 +0000",
@@ -1450,6 +1458,22 @@ window.INDUSTRY_DATA = {
      "zh": "地面系统问题阻碍了欧洲阿丽亚娜 6 号火箭极轨气象卫星的发射"
     },
     {
+     "title": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite",
+     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
+     "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch… The post Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "阿丽亚娜 6 取消了与 MetOp-SGB1 气象卫星一起发射的计划"
+    },
+    {
+     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
+     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Terran R 在 2027 年首次亮相之前实现了主要测试和佛罗里达垫里程碑"
+    },
+    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1490,6 +1514,14 @@ window.INDUSTRY_DATA = {
      "zh": "FCC 监管机构敦促国会对 ODC 审批进行监督"
     },
     {
+     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
+     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "欧空局将开发载人运输以寻求增强的太空自主性，并寻求网关硬件的新用途"
+    },
+    {
      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
      "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
@@ -1504,38 +1536,6 @@ window.INDUSTRY_DATA = {
      "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
      "source": "SpaceNews",
      "zh": "Seagate Space 与 LEAP 合作拓展海上发射能力"
-    },
-    {
-     "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
-     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
-     "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "航天工业的下一个巨大飞跃始于普渡大学"
-    },
-    {
-     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
-     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
-     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX 猎鹰为美国太空部队发射数据卫星"
-    },
-    {
-     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
-     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX 的 Starship Super Heavy 助推器抵达佛罗里达州进行发射前测试"
-    },
-    {
-     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
-     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
-     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX 为太空部队发射卫星以帮助跟踪空中目标"
     }
    ]
   },
@@ -1754,6 +1754,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "梁汝波把芯片说得这么便宜，Seedance得有多赚钱？",
+     "link": "https://www.huxiu.com/article/4914952.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 20:50:32 +0800",
+     "summary": "本文来自微信公众号： AI超维度 ，作者：北京汉·索罗 12月16日，在火山引擎FORCE原动力大会上，字节跳动CEO梁汝波主动回应了最近的一个质疑。 “最近我看到一个说法，说视频生成的服务占用了大量算力，影响了大模型训练。实际情况不是这样。” AKA，字节拿那么多算力给人拍AI短剧，耽不耽误训练seed大模型？ 梁汝波说了两个令人意想不到的数字。 一个是Seedance用到的芯片是5年前淘汰下来的，一颗才30美元。 “经过技术优化，现在我们是把五年前为搜索和推荐业务设计的芯片，淘汰下来，集成互联之后用于视频生成。单芯片成本只有30美元，而且不占用训练大模型所需要的高规格芯片，非常划算。” 一",
+     "source": "虎嗅",
+     "zh": "梁汝波把芯片说得这么便宜，Seedance得有多赚钱？"
+    },
+    {
+     "title": "套利窗口关上之后，国产大模型落后了吗？",
+     "link": "https://www.huxiu.com/article/4914951.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 20:47:44 +0800",
+     "summary": "本文来自微信公众号： Z Finance ，作者：ZF编辑部，原文标题：《深度丨套利窗口关上之后，国产大模型落后了吗？》 过去三个月，国产大模型行业出现了一种罕见的静音。 发版频率依然密集，但一线开发者和算法研究员心里都有一本明账：模型能力爬坡的速度，明显慢下来了。那种年初时每隔几周就刷新一次榜单、动辄跃升十几个点的狂飙突进，正在悄然退场。 这种突然的失速，与2026年开年时的盛况形成了剧烈反差。时间拨回2025年下半年，国内算力市场还弥漫着冷清的退租潮，多模态与长文本的军备竞赛暂告一段落，闲置的GPU集群在二级市场上无人问津。但进入2026年开年，风向毫无征兆地骤变，算力中介的电话重新被打爆",
+     "source": "虎嗅",
+     "zh": "套利窗口关上之后，国产大模型落后了吗？"
+    },
+    {
      "title": "人均10元，吃米其林，高端餐饮的“滤镜”，碎了……",
      "link": "https://www.huxiu.com/article/4914945.html?f=rss",
      "pubDate": "Sat, 19 Dec 2026 20:30:03 +0800",
@@ -1850,14 +1866,6 @@ window.INDUSTRY_DATA = {
      "zh": "最佳 AT&T 计划 (2026)：从超值到精英"
     },
     {
-     "title": "连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？",
-     "link": "https://www.huxiu.com/article/4914915.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 19:28:30 +0800",
-     "summary": "本文来自微信公众号： 字母AI ，作者：袁心玥，编辑：王靖，题图来自：AI生成 GPT越来越聪明、也越来越有&ldquo;眼力见&rdquo;了。 丹妮尔 （Danielle） 是一位盲人，每次化妆之前，她都要先把自己想尝试的妆容研究个透。不过，有一样东西，她一直不太敢碰&mdash;&mdash;眼影盘。 最近，在AI的实时指导下，她尝试了一组此前从未尝试过的眼影配色，给自己画了一个淡淡的烟熏妆。在她化妆的过程中，AI会告诉她应该在哪些地方轻轻扫上一点眼影，甚至还帮她确认了两边的眼妆是否对称。 &ldquo;以前还没有哪个模型的反应速度快到能做到这一点。&rdquo;丹妮尔在反馈中写道。 丹",
-     "source": "虎嗅",
-     "zh": "连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？"
-    },
-    {
      "title": "总部设中国上海，世界人工智能合作组织进入实体化运行新阶段",
      "link": "https://www.ithome.com/1/044/591.htm",
      "pubDate": "Sat, 19 Dec 2026 11:22:28 GMT",
@@ -1872,14 +1880,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 19 日消息，微软于当地时间 12 月 18 日在官方博客发文，宣布将调整 Windows 驱动程序的签名与认证要求。 从 2027 年下半年开始，所有面向零售版 Windows 设备发布的正式驱动程序，都必须通过硬件实验室工具包（HLK）测试，并获得 Windows 硬件兼容性计划（WHCP）认证，以提高驱动程序的安全性、兼容性和可靠性。 按照新规，开发者仍然可以使用 Attestation Signing（证明签名）进行驱动开发、测试和预发布验证，但不能再将未经 WHCP 认证的此类驱动用于零售用户的正式产品环境。 Attestation Signing 最初是微软为驱",
      "source": "IT之家",
      "zh": "微软收紧 Win11 驱动签名：2027 年下半年起须获 WHCP 认证"
-    },
-    {
-     "title": "关于爱情，我们可能高估了对自己的了解",
-     "link": "https://www.huxiu.com/article/4914930.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 19:13:46 +0800",
-     "summary": "本文来自微信公众号： 神经现实 ，作者：Fleerackers 去年，我曾短暂从事过类似于安排约会的服务。我也不知道是什么启发了我——可能是稳定的伴侣关系让我怀念起单身生活的刺激——但我非常喜欢这个“服务”的简单之处。我的服务没有调查问卷和算法，也没有深思熟虑的匹配。我只是收集在酒吧、球赛和晚宴遇到的单身人士的手机号，然后随机配对。尽管大多数“配对”都没戏，但让我惊讶的是，有不少配对成功地进行了第二、三次约会。更令人惊讶的是，招募单身人士竟是如此简单。无论我去哪儿，似乎总有人对自己的爱情生活非常不满，以至于会去尝试由陌生人安排的一次约会。 这个策略可能没有它听上去那样疯狂。当预测要和谁约会的时",
-     "source": "虎嗅",
-     "zh": "关于爱情，我们可能高估了对自己的了解"
     },
     {
      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
@@ -1970,6 +1970,14 @@ window.INDUSTRY_DATA = {
      "zh": "北美独立站风控审核积压，5人小团队该不该加人？"
     },
     {
+     "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+     "link": "https://news.ycombinator.com/item?id=50962809",
+     "pubDate": "Sat, 19 Dec 2026 08:04:59 +0000",
+     "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and r",
+     "source": "Hacker News",
+     "zh": "Wix 退还了我的 com 域名转让费用，锁定了我的帐户，现在声明了所有权"
+    },
+    {
      "title": "尼日利亚本地仓备货的滞销和退货成本，怎么算才算得过来？",
      "link": "https://www.baijing.cn/question/639536",
      "pubDate": "Sat, 19 Dec 2026 07:51:15 +0000",
@@ -1984,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "中东（沙特/阿联酋）投放+海外仓备货现在卡在成本账上算不清：我们做小家电，团队18人，刚起量阶段，用Meta和Google投，月广告预算约8万美元。最近沙特CPA从28美元涨到42美元，阿联酋转化率掉了15%，但迪拜仓已经压了约3个月销量的备货，仓储费按体积算每月多出近1.2万美元。试过把投放预算向阿联酋倾斜、也调过落地页和本地化素材，CPA只回落到39美元左右。现在卡在要不要为沙特旺季继续补货，还是先把投放压下来等库存消化——判断标准该怎么定？",
      "source": "白鲸出海",
      "zh": "沙特阿联酋备货压仓，投放CPA却涨到42美元，该继续补货还是先停投？"
-    },
-    {
-     "title": "A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue (Rob Copeland/New York Times)",
-     "link": "https://www.techmeme.com/261219/p8#a261219p8",
-     "pubDate": "Sat, 19 Dec 2026 02:35:02 -0500",
-     "summary": "Rob Copeland / New York Times : A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue &nbsp; &mdash;&nbsp; A few hours after he officially became a billionaire, Brian Venturo, visibly perspiring, ros",
-     "source": "Techmeme",
-     "zh": "CoreWeave 的概况，该公司支付约 8.5 亿美元的季度利息，第三季度亏损 7.09 亿美元，并计划本财年支出高达 39B 美元，是其预期收入的 3 倍（Rob Copeland/纽约时报）"
     }
    ]
   },
@@ -2250,6 +2250,30 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "人工智能产业科协在杭州成立",
+     "link": "https://finance.eastmoney.com/news/1355,202612193959776781.html",
+     "pubDate": "Sat, 19 Dec 2026 20:46:09 +0800",
+     "summary": "12月19日，全国首个产业科协—— 人工智能 产业科协在杭州成立。 据悉， 人工智能 产业科协首批成员单位有47家，覆盖算力与芯片、基础大模型与平台、 机器视觉 与语音、行业应用、具身智能与自动驾驶等领域。第一届理事会由17家单位组成，覆盖“算力—模型—应用—研究—资本”全产业链条，聘请潘云鹤、陈纯、陈十一三位院士担任顾问。 成立大会现场。浙江省科协供图 浙江省政协副主席、省科协主席蔡秀军在致辞中表示，中国科协支持浙江率先筹建 人工智能 产业科协，是对浙江的信任和重托，也为浙江进一步汇聚创新资源、深化开放合作、推动人工智能产业高质量发展提供了重要契机。 阿里云智能集团资深副总裁李津当选人工智能",
+     "source": "东方财富股票",
+     "zh": "人工智能产业科协在杭州成立"
+    },
+    {
+     "title": "2026中国国际名酒博览会宜宾开幕 白酒产业向C端出发",
+     "link": "https://finance.eastmoney.com/news/1355,202612193959777788.html",
+     "pubDate": "Sat, 19 Dec 2026 20:45:17 +0800",
+     "summary": "中新网宜宾12月19日电 以“酒都宜宾·和美世界”为主题的 2026中国国际名酒博览会 19日在宜宾开幕。本届博览会开幕式集中释放一批行业新成果，传递出中国 白酒 面向C端(消费者)、推动高质量发展的鲜明信号。 当下中国酒业正处在穿越周期、重塑格局的关键节点。在消费者主权时代， “全面向C”正成为行业共识 。目前 白酒 的消费群体代际更迭，场景转向家宴、独酌、微醺，购买从计划转向即时消费。 “消费者的选择，从喝什么走向怎么喝，从以酒会友转向因趣而饮。”中国酒业协会理事长宋书玉在致辞中表示， 白酒 小瓶装不是减少分量，是让分享更方便；所谓“潮饮”也不是迁就口味，而是让酒更容易入口。过去技术部门关",
+     "source": "东方财富股票",
+     "zh": "2026中国国际名酒博览会宜宾开幕 白酒产业向C端出发"
+    },
+    {
+     "title": "12月19日晚间央视新闻联播要闻集锦",
+     "link": "https://finance.eastmoney.com/news/1345,202612193959776573.html",
+     "pubDate": "Sat, 19 Dec 2026 20:41:26 +0800",
+     "summary": "今日摘要 习近平总书记对做好“三农”工作作出的重要指示引发热烈反响，广大干部群众表示，总书记的重要指示为做好“三农”工作提供了重要遵循，要认真学习领会、坚决贯彻落实，以实际行动为农业农村现代化建设贡献力量。 李强主持召开国务院常务会议。 赵乐际对印度尼西亚进行正式友好访问。 我国7400多万亩高标准农田建设任务加快推进。 今年以来，一系列支持政策加速落地，持续激活住房消费潜力。 【党旗在基层一线高高飘扬】今天来看，供电部门组成党员突击队，深入大别山区抗雪保电。 大批日本民众在东京集会，抗议日本政府修订“安保三文件”，加速“再军事化”。 内容速览 不断推动农业农村现代化迈出坚实步伐——习近平总书",
+     "source": "东方财富股票",
+     "zh": "12月19日晚间央视新闻联播要闻集锦"
+    },
+    {
      "title": "中国联通：2027年将强“算力” 推进重资产轻量化新运营",
      "link": "https://finance.eastmoney.com/news/11219,202612193959776077.html",
      "pubDate": "Sat, 19 Dec 2026 20:39:00 +0800",
@@ -2266,12 +2290,12 @@ window.INDUSTRY_DATA = {
      "zh": "电科芯片三连板 半导体板块筑底走强"
     },
     {
-     "title": "澳门开通首条国产大飞机C919定期商业航线",
-     "link": "https://finance.eastmoney.com/news/1350,202612193959775917.html",
-     "pubDate": "Sat, 19 Dec 2026 20:35:02 +0800",
-     "summary": "在澳门回归祖国27周年前夕，由国产 大飞机 C919执飞的中国东方航空MU2007航班19日从上海飞抵澳门，标志着澳门首条C919定期商业航线正式开通。 当日下午，C919客机平稳降落在澳门国际 机场 ，缓缓滑行通过象征民航界最高礼遇的“水门”。 “今天能够驾驶咱们的国产 大飞机 C919抵达澳门，我感到非常荣幸，也十分激动。”首航航班机长李富新说，此次首航也是为澳门回归祖国27周年献上的一份“蓝天礼物”。 此次执飞首航航班的是全球首架具备空地互联功能的C919客机，搭载国产机载卫星 通信 系统，旅客可以在空中使用“Wi-Fi”上网。 从上海来澳门出差的周先生说，借助机上免费无线网络，可以微信",
+     "title": "姚洋：宏观政策应注重支持创新与实体经济，进一步提高财政资金使用效率",
+     "link": "https://finance.eastmoney.com/news/11383,202612193959777094.html",
+     "pubDate": "Sat, 19 Dec 2026 20:37:50 +0800",
+     "summary": "中经记者郝亚娟杨井鑫上海北京报道 12月18日，2026滴水湖金融湾大会“全球贸易新格局下的离岸金融发展”分论坛在临港中心举行。本次分论坛由上海财经大学滴水湖高级金融学院、上海财经大学滴水湖研究院、 上海临港 经济金融研究院共同主办。 上海财经大学滴水湖高级金融学院院长、国家卓越金融学院院长、滴水湖研究院院长姚洋教授指出，最近召开的中央经济工作会议突出国际形势对国内发展的深刻影响，强调强化就业优先政策、加强对 人工智能 就业影响的监测评估和有效应对，充分发挥中小微企业和服务业吸纳就业的作用。他认为，当前我国经济总体向好的趋势没有改变，科技创新和制造业仍具备较强的发展动能，推动经济转型、提升发展",
      "source": "东方财富股票",
-     "zh": "澳门开通首条国产大飞机C919定期商业航线"
+     "zh": "姚洋：宏观政策应注重支持创新与实体经济，进一步提高财政资金使用效率"
     },
     {
      "title": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
@@ -2280,30 +2304,6 @@ window.INDUSTRY_DATA = {
      "summary": "These overlooked companies may emerge as winners from Washington’s political shakeup",
      "source": "MarketWatch",
      "zh": "民主党很快将控制国会。以下是 3 只可能受益的股票。"
-    },
-    {
-     "title": "期货周评：贝森特批评美联储“粗暴加息”，金价出现磨底",
-     "link": "https://finance.eastmoney.com/news/11142,202612193959775143.html",
-     "pubDate": "Sat, 19 Dec 2026 20:23:34 +0800",
-     "summary": "本周美元指数表现强劲， 升破106 ，最高达到106.65，10年期美债收益率回升至4.906%，市场预期明年1月美联储加息25个基点概率达 80.4% 。不过，本周，美国财政部长贝森特批评称，美联储加息“简单粗暴”， 贵金属 随后出现反弹。 集运欧线：本周最强主线 本周，集运欧线 期货 主力合约 上涨5.61% 。消息面上，马士基12月10日发布宣涨函，拟从明年1月4日起将鹿特丹大柜FAK上调至5500美元，较今年12月下旬的4500美元再升1000美元。 上海中期 期货 指出，马士基开舱价与宣涨目标持平在过往船司涨价中较为罕见，显示即期市场需求旺盛，近月运价获得支撑。不过该机构同时提示，远",
-     "source": "东方财富股票",
-     "zh": "期货周评：贝森特批评美联储“粗暴加息”，金价出现磨底"
-    },
-    {
-     "title": "单抗国采正式规则发布：价格竞争边界收紧，适应症与产能影响采购量",
-     "link": "https://finance.eastmoney.com/news/11134,202612193959775238.html",
-     "pubDate": "Sat, 19 Dec 2026 20:20:34 +0800",
-     "summary": "财联社12月19日讯（记者卢阿峰） 12月18日深夜，全国药品联盟集中带量采购（单克隆抗体类）正式采购文件（以下简称“2号文”）发布。在此前1号公告明确采购范围、申报条件等事项后，2号文进一步细化报价、中选规则、采购量分配及后续执行安排。按照采购进程，企业将于12月29日在安徽合肥进行现场报价。 从正式规则看，本轮采购延续了近年来药品集采价格机制的调整方向，同时针对单抗产品适应症差异、既往临床使用情况和供应能力作出专门安排。双锚点机制进一步收紧直接中选的价格边界，适应症数量、医保结算数据和企业产能则共同影响约定采购量分配。中选不再只是报价竞争，企业如何在价格、临床使用基础与供应能力之间取得平衡",
-     "source": "东方财富股票",
-     "zh": "单抗国采正式规则发布：价格竞争边界收紧，适应症与产能影响采购量"
-    },
-    {
-     "title": "莫斯科市中心餐厅火灾已致1死多伤",
-     "link": "https://finance.eastmoney.com/news/1351,202612193959774189.html",
-     "pubDate": "Sat, 19 Dec 2026 20:20:34 +0800",
-     "summary": "据俄罗斯媒体19日报道，莫斯科市中心一餐厅当天发生火灾，目前已致1人死亡，多人受伤。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "莫斯科市中心餐厅火灾已致1死多伤"
     },
     {
      "title": "XT-6之外，萨洛蒙下一阶段增长靠什么？",

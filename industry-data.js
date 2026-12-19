@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/19 11:32:04",
+ "generated_at": "2026/12/19 11:52:10",
  "recent_days": 7,
  "industries": [
   {
@@ -1298,6 +1298,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+     "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+     "pubDate": "Sat, 19 Dec 2026 03:21:02 +0000",
+     "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and lan",
+     "source": "NASA",
+     "zh": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data"
+    },
+    {
      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
      "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
      "pubDate": "Fri, 18 Dec 2026 23:22:21 +0000",
@@ -1402,14 +1410,6 @@ window.INDUSTRY_DATA = {
      "zh": "LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’"
     },
     {
-     "title": "EIC: Earth Science Technology Office",
-     "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
-     "pubDate": "Fri, 18 Dec 2026 16:00:00 +0000",
-     "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other ins",
-     "source": "NASA",
-     "zh": "EIC: Earth Science Technology Office"
-    },
-    {
      "title": "Democrats Question SpaceX Favoritism in Rural Broadband Program",
      "link": "https://payloadspace.com/democrats-question-spacex-favoritism-in-rural-broadband-program/",
      "pubDate": "Fri, 18 Dec 2026 13:03:30 +0000",
@@ -1448,6 +1448,22 @@ window.INDUSTRY_DATA = {
      "summary": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is delayed to an undetermined date and time.",
      "source": "Spaceflight Now",
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
+    },
+    {
+     "title": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite",
+     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
+     "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch… The post Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite"
+    },
+    {
+     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
+     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
     },
     {
      "title": "Using space to fix the weather forecast with Rei Goffer",
@@ -1490,6 +1506,14 @@ window.INDUSTRY_DATA = {
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
     },
     {
+     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
+     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
+    },
+    {
      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
      "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
@@ -1512,30 +1536,6 @@ window.INDUSTRY_DATA = {
      "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
-    },
-    {
-     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
-     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
-     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
-    },
-    {
-     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
-     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
-    },
-    {
-     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
-     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
-     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
     }
    ]
   },
@@ -1754,6 +1754,70 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "北美站账号被关联，是支付回款路径还是物流履约环节触发的？",
+     "link": "https://www.baijing.cn/question/639523",
+     "pubDate": "Sat, 19 Dec 2026 03:46:23 +0000",
+     "summary": "北美站（美国/加拿大）做智能家居配件，团队12人，起量阶段月销售额约18万美元。上周收到亚马逊关联通知，账号被暂停，可售库存约9万美元压在FBA仓，回款周期从14天拉长到无法预估，物流端还有一批在途货物卡在清关。自查发现：两个账号的收款账户主体不同，但都绑了同一张信用卡和同一个海外仓地址；物流面单的退货地址也填了同一处。现在不敢贸然申诉，想确认关联判定里支付信息和物流地址哪个权重更高、申诉时先补哪一项证据？",
+     "source": "白鲸出海",
+     "zh": "北美站账号被关联，是支付回款路径还是物流履约环节触发的？"
+    },
+    {
+     "title": "星巴克让出控股权，Costa一年关店超四成，外资咖啡为何集体甩卖中国门店？",
+     "link": "https://www.huxiu.com/article/4914837.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 11:38:29 +0800",
+     "summary": "本文来自微信公众号： 食品内参 ，作者：不浪费读者时间的 12月17日，运营满12年的Costa咖啡济南领秀城店停业。三天前，Tims天好中国宣布启动全面战略评估；更早的今年4月，星巴克中国完成控股权交割，雀巢也在同期确认出售蓝瓶咖啡全球线下门店。 中国人均咖啡消费仍在增长，为何跨国公司却在2026年纷纷放弃亲自在中国开店？ 老牌门店难出售 济南领秀城店开业于2014年12月，停业后，Costa在济南仅剩书苑广场一家门店。 数据显示，2025年11月Costa在全国还有约341家门店，到2026年12月仅剩198家，一年净减约143家。区域收缩更为集中：青岛全线退出，北京、天津、兰州相继关店；",
+     "source": "虎嗅",
+     "zh": "星巴克让出控股权，Costa一年关店超四成，外资咖啡为何集体甩卖中国门店？"
+    },
+    {
+     "title": "107 万篇新闻洞察：AI 让出稿提速 7.6%、信源减少 6%、评论区冷清 23%",
+     "link": "https://www.ithome.com/1/044/412.htm",
+     "pubDate": "Sat, 19 Dec 2026 03:35:26 GMT",
+     "summary": "IT之家 12 月 19 日消息，卑诗大学尚德商学院最新研究显示，记者使用 ChatGPT、Claude 等大语言模型辅助写稿，虽然能提高发稿速度，却会减少文章的信息来源，并降低读者的互动热度。 IT之家注：卑诗大学全称不列颠哥伦比亚大学，创立于 1908 年，是加拿大卑诗省的公立研究型大学。而尚德商学院是加拿大领先的学术型商学院，在 2026 年全球 QS 商科本科排名中排第 36 位。 研究团队采访了韩国 16 家主流媒体的 43 名记者，并分析了 111 家媒体的 107 万多篇文章，涉及 34,566 起新闻事件。 结果显示，借助 AI 的文章发布速度快 7.6%，但可见信源减少 6%",
+     "source": "IT之家",
+     "zh": "107 万篇新闻洞察：AI 让出稿提速 7.6%、信源减少 6%、评论区冷清 23%"
+    },
+    {
+     "title": "拜拜了各位，我回20年前网购去了",
+     "link": "https://www.huxiu.com/article/4914835.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 11:33:33 +0800",
+     "summary": "本文来自微信公众号： 山农下山 ，作者：袁文 PART01 从小红书穿越回20年前 这届中产，一边举着“纯过日子”的旗子，一边在亚马逊偷偷过“黑五”。 今年，亚马逊海外购的“黑五”从11月19日持续到12月7日，来自美、日、德三大站点的4万个品牌、超过300万件商品参与。亚马逊暂时没有公布战绩，从社交媒体的晒单来看，很多人都冲过去激情下单了，订单金额动辄上千甚至数千元。 不过，在购物体验层面，中产们多少有些“没苦硬吃”。 物流动不动就是一两周，甚至某天突然发现被取消；如果订单里有易碎的瓷器和玻璃制品，很可能会收到“战损版”。 有人不服气，连续下单了两次同款瓷盘，果然，没有失望，两次收到的都是碎",
+     "source": "虎嗅",
+     "zh": "拜拜了各位，我回20年前网购去了"
+    },
+    {
+     "title": "Steam 喜加一：《吸血鬼幸存者》开发商复古风格派对新作《Vampire Party》首发限免 48 小时",
+     "link": "https://www.ithome.com/1/044/411.htm",
+     "pubDate": "Sat, 19 Dec 2026 03:30:46 GMT",
+     "summary": "IT之家 12 月 19 日消息，《吸血鬼幸存者》开发商 poncle 于 12 月 18 日在 Steam 平台推出了最多支持 4 人同场游玩的 3D 派对游戏《Vampire Party》。 该作国区原价 6 元，首发限免 48 小时 ，玩家可在北京时间 12 月 21 日零点前 免费领取并永久保留。 在《Vampire Party》中，玩家可以从《吸血鬼幸存者》和《吸血鬼爬行者》中挑选熟悉的角色，选好武器后进入一座小型竞技场。除了捡起地上的石头、导弹扔向对手，玩家还可以直接 把对手举起来，当作武器扔向另一名玩家 。场上也会随机出现宝箱，打开后可以获得宝石等奖励。 开发商 poncle 在",
+     "source": "IT之家",
+     "zh": "Steam 喜加一：《吸血鬼幸存者》开发商复古风格派对新作《Vampire Party》首发限免 48 小时"
+    },
+    {
+     "title": "特斯拉美国官网小幅改版，重构 Model 3 与 Model Y 两款车型产品页面",
+     "link": "https://www.ithome.com/1/044/410.htm",
+     "pubDate": "Sat, 19 Dec 2026 03:30:35 GMT",
+     "summary": "IT之家 12 月 19 日消息，特斯拉现已在美国官网对旗下 Model 3、Model Y 官网产品页面进行重新设计（IT之家注：特斯拉中国官网界面暂未变更）。 ▲ 特斯拉美国官网 ▲ 特斯拉中国官网 据外媒 Teslarati 介绍，新版官网采用主车型展示页与各配置独立介绍页相结合的结构，分别展示不同版本车型的售价、续航里程、性能参数及配置特点，方便消费者了解和比较。 以特斯拉 Model 3 为例，其官网主页顶部新增由 3 张幻灯片组成的轮播区域，分别对应三个车型版本，并突出显示车辆定价、续航、座位信息。 特斯拉还在页面下方新增“探索车型阵容”区域，以卡片形式并排展示三个版本的 Mode",
+     "source": "IT之家",
+     "zh": "特斯拉美国官网小幅改版，重构 Model 3 与 Model Y 两款车型产品页面"
+    },
+    {
+     "title": "40岁初婚的女性，姐弟恋是最小的事情",
+     "link": "https://www.huxiu.com/article/4914821.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 11:29:34 +0800",
+     "summary": "本文来自微信公众号： 十点人物志 ，作者：南风，编辑：野格，题图来自：AI生成 &ldquo;剩女&rdquo;这个词正在成为过去式。 在很长一段时间里，中国是一个早婚、普婚的社会，2010年中国人平均初婚年龄为24.89岁，其中女性24岁。到了2025年，女性平均初婚年龄28.6岁，比2010年推后约5岁。 所谓&ldquo;晚婚&rdquo;的年龄门槛也在被进一步延后，《2025年民政事业发展统计公报》的年龄分布显示，2025年结婚登记人口中30岁及以上合计680.6万人，占全部登记人口的50.3%。 数字背后是一个已经被反复确认的趋势：中国人进入婚姻的时间正在系统性推迟，社会时钟不再对所",
+     "source": "虎嗅",
+     "zh": "40岁初婚的女性，姐弟恋是最小的事情"
+    },
+    {
+     "title": "启境汽车第 10000 台新车交付，短道速滑世界冠军韩天宇成为 GX7 车主",
+     "link": "https://www.ithome.com/1/044/409.htm",
+     "pubDate": "Sat, 19 Dec 2026 03:27:29 GMT",
+     "summary": "IT之家 12 月 19 日消息，启境汽车今天（19 日）上午宣布，短道速滑世界冠军韩天宇正式成为启境第 10000 位车主，喜提一辆启境 GX7。 据IT之家了解，启境汽车首款车型 —— 猎装轿跑 GT7 于 今年 7 月 9 日开启全国交付 ，该车于 6 月 26 日正式上市，共推出 5 款车型，售价区间 20.99-32.99 万元。 此次交付的 GX7，则是在 11 月 8 日开启集中交付。该车于 9 月 23 日上市，共 3 款车型，官方指导价 23.99 万至 30.19 万元，限时权益价 22.99 万至 29.19 万元。作为启境品牌第二款量产车，该车定位“阔五座智能百变 SU",
+     "source": "IT之家",
+     "zh": "启境汽车第 10000 台新车交付，短道速滑世界冠军韩天宇成为 GX7 车主"
+    },
+    {
      "title": "沙特TikTok Shop直播佣金回款要压多久？",
      "link": "https://www.baijing.cn/question/639522",
      "pubDate": "Sat, 19 Dec 2026 03:24:52 +0000",
@@ -1768,6 +1832,14 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 19 日消息，Anthropic 昨日（12 月 18 日）发布博文，宣布在 AI 研究领域扩大对 Claude 的安全限制： 从下一代 Opus 模型起，将屏蔽大语言模型预训练相关研究。 Anthropic 联合创始人萨姆 · 麦坎德利什（Sam McCandlish）宣布从下一代 Opus 模型起，Claude 将屏蔽 LLM 预训练数据、分词器、模型架构、优化器及扩展规律等方向的工作，覆盖所有模型规模。 同时，自 Claude Fable 5.2 发布以来，Anthropic 已对公开发布的模型做了针对性训练调整，以放缓新模型在 LLM 研发能力上的提升速度。两项措施",
      "source": "IT之家",
      "zh": "拒绝让 AI 造出“脱缰野马”：Claude 下一代 Opus 不再帮你研究大模型预训练"
+    },
+    {
+     "title": "我读了几十篇融资稿：这一轮AI硬件，一大半是烂公司",
+     "link": "https://www.huxiu.com/article/4914814.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 11:20:07 +0800",
+     "summary": "本文来自微信公众号： 密涅瓦的猫头鹰在黄昏起飞 ，题图来自：AI生成 圈里有个笑话：出门在外，身份都是自己给的。 最近读了几十篇 AI 硬件公司的融资稿，实话说，有点恶心到了，每天微信上尽是这。就又让 AI 顺着稿子去查了这些公司和创始人的底细。读完我觉得这不是笑话，这是这一轮 AI 硬件的商业模式。 行业报道里有投资人把价码说得很直白：没产品估五千万美元，有样机一个亿，众筹成功三到五个亿。有的公司成立才半年，还没有产品，已经拿了两轮。还有公司把发货从今年上半年推到明年一季度，下一轮照样融到，融得还更多。 说句难听的，这批拿了钱的 AI 硬件公司，一大半是烂公司。吹牛倒是其次，谁都吹。问题是吹",
+     "source": "虎嗅",
+     "zh": "我读了几十篇融资稿：这一轮AI硬件，一大半是烂公司"
     },
     {
      "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
@@ -1802,28 +1874,12 @@ window.INDUSTRY_DATA = {
      "zh": "夫妻俩，千万不要在一个公司上班"
     },
     {
-     "title": "预制菜争议的核心，不是预制，而是信息差",
-     "link": "https://www.huxiu.com/article/4914832.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 11:10:45 +0800",
-     "summary": "本文来自微信公众号： 交叉验证 ，作者：参验 消费者问：“这道菜是不是预制的？” 餐厅回答：“不是，我们使用的是中央厨房。” 这段对话看似回应了问题，实际上可能什么也没说清楚。按照现行监管口径，中央厨房配送给本企业连锁门店的菜肴不属于预制菜；但在许多消费者的日常理解中，只要不是门店后厨从原料开始制作，就已经带有明显的“预制”属性。 双方只是使用了不同语言：监管定义关心产品属于哪一类、由哪套标准管理，消费者关心自己付钱购买的究竟是现场烹饪、还是集中加工，复热出品。 2026年2月，国家卫健委就《食品安全国家标准预制菜》公开征求意见。截至2026年12月19日，国家卫健委公开页面可查的仍是征求意见",
-     "source": "虎嗅",
-     "zh": "预制菜争议的核心，不是预制，而是信息差"
-    },
-    {
-     "title": "江淮汽车：经初步评估，召回尊界车辆对公司当期经营业绩不产生重大影响",
-     "link": "https://www.ithome.com/1/044/406.htm",
-     "pubDate": "Sat, 19 Dec 2026 03:07:43 GMT",
-     "summary": "IT之家 12 月 19 日消息，江淮汽车公告称，12 月 19 日，工业和信息化部、中央网信办、市场监管总局发布了《关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况的通报》，主要内容是：经调查，尊界 V800 制动踏板总成支架断裂发生于销轴（用于连接踏板臂与支架的轴）孔处，断口形貌符合常温下的瞬时过载断裂特征。支架断裂的主要原因是，尊界 V800 制动踏板总成基于同平台其他车型方案进行修改，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。 公告提到，调查 未发现制造工艺、装配质量、系统适配、环境与老化等其他导致支架断裂的潜在因素 。江淮汽车已对相",
-     "source": "IT之家",
-     "zh": "江淮汽车：经初步评估，召回尊界车辆对公司当期经营业绩不产生重大影响"
-    },
-    {
-     "title": "内存占用仅约 30MB：开源版 Skydive 项目 Dive Makeup 登场，能当桌面 AI 导师",
-     "link": "https://www.ithome.com/1/044/405.htm",
-     "pubDate": "Sat, 19 Dec 2026 03:07:34 GMT",
-     "summary": "IT之家 12 月 19 日消息，Notebookcheck 昨日（12 月 18 日）发布博文，介绍了名为 Dive Makeup 的开源项目，成为 OpenAI 全新电脑交互功能 Skydive 的开源平替。 Skydive 是 OpenAI 推出的电脑操控型 AI 智能体，可按指令接管电脑执行操作，官方称其默认模式速度最高提升 17 倍，最快模式提升 26 倍，每分钟点击超过 300 次。 IT之家发稿前访问 GitHub 页面，Dive Makeup 项目由开发者 web-casa 推出，采用 Apache-2.0 协议，使用纯 Go 语言构建， 运行时内存占用约 30 MB。 目前最",
-     "source": "IT之家",
-     "zh": "内存占用仅约 30MB：开源版 Skydive 项目 Dive Makeup 登场，能当桌面 AI 导师"
+     "title": "Ask HN: How can one help improve open models?",
+     "link": "https://news.ycombinator.com/item?id=50960937",
+     "pubDate": "Sat, 19 Dec 2026 03:07:18 +0000",
+     "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 11 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Ask HN: How can one help improve open models?"
     },
     {
      "title": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)",
@@ -1834,52 +1890,12 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)"
     },
     {
-     "title": "霍家是懂传播学的",
-     "link": "https://www.huxiu.com/article/4914830.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 11:04:51 +0800",
-     "summary": "本文来自微信公众号： 版面之外 ，作者：画画 一周之内，霍家上了两次头条。 12月12日，霍启山和娜然办婚礼，引发广泛讨论。五天之后，霍震霆卸任港协暨奥委会会长，霍启刚接任，再次占据媒体版面。 有意思的是，前者是一场没有媒体参与的私人婚礼，后者只是一次按程序走的组织换届。香港的名门望族很多，活跃在一线的也不少。 为什么霍家的一举一动，总能引发热议？ 一、霍家没有唯一代言人 不少家族的公众形象，高度绑定某一个核心人物。 大众提起这个家族，第一反应是创始人，或是最出圈的继承者。比如在香港的家族中，提起邵家，大家想到的是邵逸夫，提起船王家族，想到的是包玉刚。一旦核心人物淡出视线，或者资产由不同分支拆",
-     "source": "虎嗅",
-     "zh": "霍家是懂传播学的"
-    },
-    {
      "title": "拉美手游买量渠道从Meta切到Google后回款周期变长，怎么判断该保哪边？",
      "link": "https://www.baijing.cn/question/639521",
      "pubDate": "Sat, 19 Dec 2026 03:01:43 +0000",
      "summary": "巴西+墨西哥双市场，休闲模拟类手游起量中，团队12人，月买量预算约8万美元。之前主投Meta系渠道，现在把30%预算切到Google UAC，CPI从0.42美元降到0.35美元，但巴西站内购回款从T+15拉到T+30，墨西哥T+21。已试过接入本地支付通道、把结算币种改成美元，回款周期仍没缩短，卡在渠道结算和支付通道对账这一步。想直接问结论：这种CPI降、回款慢的组合，该按回款周期还是CPI决定渠道预算配比？",
      "source": "白鲸出海",
      "zh": "拉美手游买量渠道从Meta切到Google后回款周期变长，怎么判断该保哪边？"
-    },
-    {
-     "title": "方便面指数到底靠不靠谱？",
-     "link": "https://www.huxiu.com/article/4913820.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 11:00:00 +0800",
-     "summary": "财经圈里有个说法：国家越穷，方便面卖得越好，但一查数据发现，这逻辑其实经不起推敲。方便面本来是消费升级的产物，后来才成了廉价口粮，如今还被茶餐厅炒成高价特色菜。吃方便面，有时是因为忙没时间，有时纯粹是嘴馋，跟穷富未必挂钩。 复杂经济现象，别指望一个&ldquo;方便面指数&rdquo;就能说清楚，多动脑子去求证才有意思。",
-     "source": "虎嗅",
-     "zh": "方便面指数到底靠不靠谱？"
-    },
-    {
-     "title": "北美市场给彪马大中华区添压力",
-     "link": "https://www.huxiu.com/article/4914829.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 10:52:38 +0800",
-     "summary": "本文来自微信公众号： 界面新闻 ，作者：武冰聪 12月对于德国运动品牌彪马来说喜忧参半。 12月17日，据精练家GSPRO消息，彪马即将成为国际健身团课IP莱美新的官方运动品牌合作伙伴。由于阿迪达斯和莱美的四年合约将在本月底到期，彪马和莱美的合作预计从2027年1月开始。在续约HYROX之后，彪马继续在综合训练领域发力。 尽管在获取顶级运动资源方面不手软，但彪马的业绩修复计划，又遇到了新的麻烦。 12月11日，彪马发布业绩预警，预计2026财年息税前利润（EBIT）将超过此前公布的亏损8000万至1.3亿欧元区间。 问题出在北美市场的一家授权合作伙伴身上。由于对方目前无法履行付款义务，彪马预计",
-     "source": "虎嗅",
-     "zh": "北美市场给彪马大中华区添压力"
-    },
-    {
-     "title": "消息称“虚假招聘面试”成黑客新型攻击手段，近期已致多家企业出现重大网络安全事故",
-     "link": "https://www.ithome.com/1/044/404.htm",
-     "pubDate": "Sat, 19 Dec 2026 02:51:28 GMT",
-     "summary": "IT之家 12 月 19 日消息，据外媒 Businessinsider 报道，近期虚假招聘面试成为黑客攻击企业的新手段。大量攻击者通过伪装成 HR，诱骗计划跳槽的员工参与所谓的技术面试或编程测试，再借机让其下载包含恶意代码的项目文件，从而渗透员工设备，窃取其公司凭据信息。 例如，密码管理服务商 1Password 近期就遭遇了类似攻击。该公司此前披露，攻击者于 11 月 17 日利用窃取的 GitHub 令牌，访问并下载了其平台源代码及相关数据。两天后，攻击者又利用同一令牌向内部环境推送恶意代码，并将其部署到一项后端服务中。 1Password 周四发布的技术分析报告披露， 此次攻击始于一名",
-     "source": "IT之家",
-     "zh": "消息称“虚假招聘面试”成黑客新型攻击手段，近期已致多家企业出现重大网络安全事故"
-    },
-    {
-     "title": "“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI",
-     "link": "https://www.ithome.com/1/044/403.htm",
-     "pubDate": "Sat, 19 Dec 2026 02:51:04 GMT",
-     "summary": "IT之家 12 月 19 日消息，Anthropic 内部数学研究员莱文特 · 阿尔珀格（Levent Alpöge）于周五在 X 平台发布长文，就近一个月来令人困惑的发帖和难以理解的证明向数学界道歉。 他坦言自己的行为“有些反常”， 并称此事一半是自己的错，一半是 Claude 的错。 IT之家附上相关截图如下： 阿尔珀格 11 月宣布破解黎曼猜想。他表示，自己使用的是内部模型，但 Claude 反复设置“捏造的规则”，阻止其整理证明，所以他只能发布杂乱的版本。他后来还调侃证明“全是垃圾”，激怒了希望从中学习的数学家。 他还透露，Anthropic 担心最新成果可能加速密码学研究，而密码学是",
-     "source": "IT之家",
-     "zh": "“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI"
     },
     {
      "title": "Cybersecurity leaders are not alright",
@@ -1949,23 +1965,15 @@ window.INDUSTRY_DATA = {
      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
      "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
      "pubDate": "Sat, 19 Dec 2026 01:31:44 +0000",
-     "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 61 # Comments: 35",
+     "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 68 # Comments: 39",
      "source": "Hacker News",
      "zh": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook"
-    },
-    {
-     "title": "北美短剧投流素材转化率掉到1.2%，该继续追加还是先改支付链路？",
-     "link": "https://www.baijing.cn/question/639517",
-     "pubDate": "Sat, 19 Dec 2026 01:26:50 +0000",
-     "summary": "北美短剧团队，8人，iOS端已起量，月投流预算约6万美元，主要跑Meta和TikTok。近三周素材CTR还在1.1%左右，但试用转付费从2.8%掉到1.2%，用户从点击到首次扣款平均耗时超过90秒，同期App Store退款率升到7%。已试过换3套素材钩子、调整付费墙文案和首集免费时长，均无改善。我判断是支付链路和订阅确认环节拖累，但不确定该先补支付还是继续换素材。按现在的回款周期，素材迭代和支付优化该先投哪边？",
-     "source": "白鲸出海",
-     "zh": "北美短剧投流素材转化率掉到1.2%，该继续追加还是先改支付链路？"
     },
     {
      "title": "Muse Video 2",
      "link": "https://dev.meta.ai/models/muse-video",
      "pubDate": "Sat, 19 Dec 2026 01:23:13 +0000",
-     "summary": "Article URL: https://dev.meta.ai/models/muse-video Comments URL: https://news.ycombinator.com/item?id=50960160 Points: 52 # Comments: 32",
+     "summary": "Article URL: https://dev.meta.ai/models/muse-video Comments URL: https://news.ycombinator.com/item?id=50960160 Points: 56 # Comments: 33",
      "source": "Hacker News",
      "zh": "Muse Video 2"
     },
@@ -1984,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "The dire wolf story is coming apart.",
      "source": "TechCrunch",
      "zh": "What Colossal didn’t say about its dire wolves"
-    },
-    {
-     "title": "Edge AI Daily 早报（12月19日）",
-     "link": "https://www.tmtpost.com/8246327.html",
-     "pubDate": "Sat, 19 Dec 2026 08:46:11 +0800",
-     "summary": "谷歌Gemini Helium全球推送百万Token上下文与并行子代理，主打可预测的单位任务成本；OpenAI推出GPT-Live-1.2全双工实时视频与API；Meta以Muse Realtime Voice开放语音到语音模型，支持任务后台异步委派；xAI以Loop Transformer将Grok竞赛转向有效计算深度；Anthropic Quick Write把Claude嵌入操作系统级输入层，并以1亿美元资助AI生成生物学假说的实验验证。",
-     "source": "钛媒体",
-     "zh": "Edge AI Daily 早报（12月19日）"
     }
    ]
   },
@@ -2250,6 +2250,86 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "结束对伊朗战事、废除特朗普关税...美国民主党公布新国会“百小时议程”",
+     "link": "https://wallstreetcn.com/articles/3788491",
+     "pubDate": "Sat, 19 Dec 2026 11:45:10 +0800",
+     "summary": "美国众议院民主党领袖Hakeem Jeffries公布新一届国会运作后的首个“100小时议程”，将撤销共和党对医疗补助计划的削减、结束对伊朗战事、废除特朗普政府的关税措施列为开局立法优先事项。这是民主党在中期选举后拿下众议院260席多数以来，首次系统勾勒从“100小时”到“100天”再到更长周期的执政路线图，也直接指向进口成本、医保支付与药价三条市场敏感的链条。 据央视新闻，央视记者当地时间12月18日获悉， Jeffries公布的议程包括撤销共和党对医疗补助计划的削减措施、结束对伊朗战事以及废除美政府实施的关税措施。Jeffries预计将于2027年1月3日新一届国会开启后出任众议院议长。 ",
+     "source": "华尔街见闻",
+     "zh": "结束对伊朗战事、废除特朗普关税...美国民主党公布新国会“百小时议程”"
+    },
+    {
+     "title": "中环布局AI算力硅片 310mm方形硅片已批量供货",
+     "link": "https://finance.eastmoney.com/news/1354,202612193959720369.html",
+     "pubDate": "Sat, 19 Dec 2026 11:39:05 +0800",
+     "summary": "记者从TCL获悉，旗下中环领先正加速布局AI算力所需逻辑、存储及 先进封装 硅片，为AI算力升级提供关键基础材料。据悉，旗下中环310mm×310mm方形硅片已实现批量供货。 （文章来源：蓝鲸新闻）",
+     "source": "东方财富股票",
+     "zh": "中环布局AI算力硅片 310mm方形硅片已批量供货"
+    },
+    {
+     "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
+     "link": "https://finance.eastmoney.com/news/1350,202612193959719231.html",
+     "pubDate": "Sat, 19 Dec 2026 11:37:33 +0800",
+     "summary": "12月19日，针对哈尔滨市濒死病猪非法屠宰销售事件，国务院食安办、公安部、农业农村部、市场监管总局约谈哈尔滨市人民政府主要负责人。 约谈要求，哈尔滨市人民政府要严格落实“四个最严”要求，切实扛起属地责任，深挖彻查事件来龙去脉，及时回应社会关切，严惩重处违法犯罪行为，依法依规依纪对所有涉及人员严肃追责问责。并举一反三，深挖问题根源，堵塞监管漏洞，切实保障肉品质量安全。 国务院食安办将会同相关部门对哈尔滨市整改落实情况全程跟踪督办。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人"
+    },
+    {
+     "title": "思源电气：储能业务增长很快，但整体毛利率较低",
+     "link": "https://finance.eastmoney.com/news/11215,202612193959720213.html",
+     "pubDate": "Sat, 19 Dec 2026 11:36:00 +0800",
+     "summary": "思源电气 12月18日在机构交流会表示，今年公司储能业务增长很快，但整体毛利率较低，市场竞争激烈。公司一方面会不断加快落实各项降本措施，不断优化设计，希望能提升产品竞争力，另一方面也会积极拓展海外市场。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "思源电气：储能业务增长很快，但整体毛利率较低"
+    },
+    {
+     "title": "美国联邦航空局官员私下推动AI接管部分空中交通管制工作",
+     "link": "https://finance.eastmoney.com/news/1959,202612193959719313.html",
+     "pubDate": "Sat, 19 Dec 2026 11:34:37 +0800",
+     "summary": "据报道，美国联邦航空管理局（FAA）官员私下推动利用 人工智能 承担部分空中交通管理职责。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国联邦航空局官员私下推动AI接管部分空中交通管制工作"
+    },
+    {
+     "title": "北京人形机器人创新中心熊友军：具身行业共识已成，整体仍处起步期",
+     "link": "https://finance.eastmoney.com/news/1355,202612193959720080.html",
+     "pubDate": "Sat, 19 Dec 2026 11:34:03 +0800",
+     "summary": "12月19日，“2026北京人形全球生态伙伴暨品牌焕新发布会”在京举办，《每日经济新闻》记者现场参会。会上，北京人形 机器人 创新中心总经理熊友军提出，当前具身行业已迈入生态化发展新阶段，共识已形成，整体仍处起步期。 具体来看，头部厂商普遍将生态建设上升为核心战略；开放维度也持续拓展，从早期单一数据集开放，逐步延伸至模型接口、仿真环境、开发套件、赛事平台等多元开放形态；开发者群体快速扩容；场景探索得到初步验证。 不过，熊友军也提到，目前仍有 四大共性卡点 制约生态走向成熟。第一点是技术体系碎片化，各家技术栈相对独立、自成闭环，跨本体、跨平台迁移成本高，大量资源消耗在重复“造轮子”上，产业效率偏",
+     "source": "东方财富股票",
+     "zh": "北京人形机器人创新中心熊友军：具身行业共识已成，整体仍处起步期"
+    },
+    {
+     "title": "北京人形“共生计划”：未来五年投入30亿生态资源",
+     "link": "https://finance.eastmoney.com/news/1355,202612193959720183.html",
+     "pubDate": "Sat, 19 Dec 2026 11:34:01 +0800",
+     "summary": "北京商报讯（记者王天逸）12月19日，2026北京人形全球生态伙伴大会暨品牌焕新发布活动现场，北京人形宣布推出“共生计划”，未来五年将投入30亿生态资源，赋能全行业发展。计划覆盖产业、学术、开发者、标准四大圈层，包含千台本体学术共创、十万GPU（图形处理器）小时算力扶持、千万元级场景悬赏与课题奖励、亿元标杆项目扶持、系统化开发者课程等多层级举措，实现全链路资源托举。 团队表示，该计划将有效降低行业创新门槛，构建产学研用协同的正向循环，加速具身智能产业规模化落地进程。 （文章来源：北京商报）",
+     "source": "东方财富股票",
+     "zh": "北京人形“共生计划”：未来五年投入30亿生态资源"
+    },
+    {
+     "title": "抄底时机到了？美银：全球股市广度触发逆向买入信号，牛熊指标降至中性水平",
+     "link": "https://wallstreetcn.com/articles/3788489",
+     "pubDate": "Sat, 19 Dec 2026 11:33:05 +0800",
+     "summary": "美银的全球广度规则本周发出针对风险资产的逆向买入信号，牛熊指标同步回落至中性区间。不过，发出该信号的美银策略师Michael Hartnett团队同时提醒，仓位、盈利与政策这三项条件仍不支持一轮持久反弹； 抄底更像是时长有限、带有战术性的交易，而非趋势反转。 据追风交易台，美银在12月17日发布的《The Flow Show》周报中表示，截至12月15日，全球91%的股票市场指数同时跌破50日和200日均线，净占比为-90.9%。 这一极端读数触发了美银全球广度规则的“买入”信号， 该规则的门槛是MSCI全球指数中净88%的市场同时处于两条均线之下。 美银的统计显示，2001年以来该规则共发出",
+     "source": "华尔街见闻",
+     "zh": "抄底时机到了？美银：全球股市广度触发逆向买入信号，牛熊指标降至中性水平"
+    },
+    {
+     "title": "主体性成长指南｜13你在等好事降临，还是主动修路",
+     "link": "http://www.eeo.com.cn/2026/1219/1132070.shtml",
+     "pubDate": "Sat, 19 Dec 2026 11:32:30 +0800",
+     "summary": "等待最大的问题，不是来得缓慢，而是它会诱导我们把主动权交出去。",
+     "source": "经济观察网",
+     "zh": "主体性成长指南｜13你在等好事降临，还是主动修路"
+    },
+    {
+     "title": "陈春花：2027年的经营关键词",
+     "link": "http://www.eeo.com.cn/2026/1219/1132065.shtml",
+     "pubDate": "Sat, 19 Dec 2026 11:30:03 +0800",
+     "summary": "站在2026年岁末看2027年，有几个平常的问题，我想再问一遍：顾客买了我们的产品，原来为难的事，是不是容易了一些？技术让交付快了，有没有让原来得不到服务的人也用得上？中国企业把产品卖到了海外，当地的伙伴有没有因此多一种发展的可能？",
+     "source": "经济观察网",
+     "zh": "陈春花：2027年的经营关键词"
+    },
+    {
      "title": "售电新规出台，竞争不能只比电价",
      "link": "http://www.eeo.com.cn/2026/1219/1132048.shtml",
      "pubDate": "Sat, 19 Dec 2026 11:24:21 +0800",
@@ -2261,7 +2341,7 @@ window.INDUSTRY_DATA = {
      "title": "贾跃亭弃车造“人”",
      "link": "http://www.eeo.com.cn/2026/1219/1132033.shtml",
      "pubDate": "Sat, 19 Dec 2026 11:17:13 +0800",
-     "summary": "2026年12月14日，法拉第未来批准整体出售整车业务及资产，退出整车制造，转向机器人产业。贾跃亭承认，公司造车12年、累计投入近40亿美元，交付不足20辆。FFR今年前三季度收入仅约230万美元，净亏损2740万美元；整车业务出售后，公司失去内部现金流。真正的考验是机器人业务能否独立盈利、自行获得现金流，而不在于再讲一个新故事。",
+     "summary": "真正的考验是机器人业务能否独立盈利、自行获得现金流，而不在于再讲一个新故事。",
      "source": "经济观察网",
      "zh": "贾跃亭弃车造“人”"
     },
@@ -2322,14 +2402,6 @@ window.INDUSTRY_DATA = {
      "zh": "江淮汽车致歉 尊界发布召回补偿方案"
     },
     {
-     "title": "券商一周13张罚单！佣金输送牵出“窝案” 一员工借多个账户炒股亏损8万多",
-     "link": "https://stock.eastmoney.com/news/11215,202612193959709011.html",
-     "pubDate": "Sat, 19 Dec 2026 10:32:48 +0800",
-     "summary": "监管本周（12月14日至18日）密集披露 13张罚单 ，重拳直指券商内控与从业人员执业合规。 受罚个人多达13人，涵盖经纪人、普通从业者及各级管理人员，具体包括2名营业部负责人、1名分公司负责人以及1名分公司直属业务部总监；共有3家券商或分支机构被直接处罚，整体波及 浙商证券 、 国海证券 、 兴业证券 、甬兴证券合计4家券商。 具体处罚情况如下： 12月18日，谢秉君、唐明祥被深圳证监局采取出具警示函措施，王杭被浙江证监局采取出具警示函措施， 浙商证券 被上交所予以监管警示，保荐人高小红、万峻予以通报批评。 12月17日， 国海证券 南宁合作路证券营业部被广西证监局采取出具警示函措施，时任该",
-     "source": "东方财富资讯",
-     "zh": "券商一周13张罚单！佣金输送牵出“窝案” 一员工借多个账户炒股亏损8万多"
-    },
-    {
      "title": "谷歌Gemini重磅上新：评分追平Claude Opus 5，任务成本少七成！",
      "link": "https://wallstreetcn.com/articles/3788483",
      "pubDate": "Sat, 19 Dec 2026 10:27:12 +0800",
@@ -2360,38 +2432,6 @@ window.INDUSTRY_DATA = {
      "summary": "Anthropic将对Claude的AI研究用途扩大限制： 从下一代Opus模型开始，封锁大模型预训练相关研究；同时在训练环节作出调整，压低公开发布的模型在AI研发上的进步速度。 这两项措施的共同目标，是让公开模型的这项能力不明显超出Claude Opus 5.5的水平。公司也承认，部分被客户看重的研究类用例将被主动放弃。 根据Anthropic最新官方文章， 封锁将覆盖LLM预训练数据、分词器、模型架构、优化器和扩展（scaling），且不论模型规模大小一律适用。 封锁对用户可见：被拦截的任务在应用中会自动回退到更早的Claude模型，API开发者也可自行选择是否启用回退。限制默认对所有用户",
      "source": "华尔街见闻",
      "zh": "严控RSI！Anthropic宣布：封锁大模型预训练研究 ，从下一代Opus开始"
-    },
-    {
-     "title": "国际问题专家杨希雨：2026年是中美关系大年，黄仁勋成美国两派之争“风暴眼”，美对外贸将K型分化｜Alpha峰会",
-     "link": "https://wallstreetcn.com/articles/3788441",
-     "pubDate": "Sat, 19 Dec 2026 10:00:59 +0800",
-     "summary": "12月18日，在华尔街见闻与中欧国际工商学院联合主办的「Alpha峰会」上，国际问题评论员、国务院特殊津贴专家杨希雨就“大国关系新模式与当前国际政治经济热点趋势前瞻”发表演讲。 他认为，2026年是中美关系大年，中美元首一年内四次会晤，双方首次共同确立“建设性战略稳定关系”。 而黄仁勋身处美国两党恶斗与对外科技围堵路线之争的“风暴眼”——“啥都围堵”VS“围堵最先进的”，特朗普和黄仁勋为后者代表。 落到经贸层面，他预计美国对外贸易将呈现K型分化：敏感类产品继续下行，非敏感类产品回升。此外，他还拆解了美伊战争四阶段、俄乌冲突的本质，并警示美国联邦债务与AI投资融资需求正在“合流共振”，可能酿成新",
-     "source": "华尔街见闻",
-     "zh": "国际问题专家杨希雨：2026年是中美关系大年，黄仁勋成美国两派之争“风暴眼”，美对外贸将K型分化｜Alpha峰会"
-    },
-    {
-     "title": "做空机构指控：英伟达给800亿美元芯片的“超长帐期”等于给亚马逊融资",
-     "link": "https://wallstreetcn.com/articles/3788481",
-     "pubDate": "Sat, 19 Dec 2026 09:36:16 +0800",
-     "summary": "做空机构Culper Research称英伟达可能正在为亚马逊采购GPU提供融资，这一潜在安排可能使股东面临远超市场预期的信用风险。 12月18日，做空机构Culper Research在社交媒体X上重申对英伟达的做空立场，称 英伟达可能正在为亚马逊价值高达800亿美元的GPU采购提供融资，变相为自己卖出的芯片买单。 这一指控紧随英国《金融时报》本周早些时候的报道而来，该报道称英伟达已同意给予亚马逊最长364天的账期，用于支付其最先进GPU的交付款项。 Culper Research认为， 近一年的超长账期只揭示了问题的一半，其怀疑英伟达在确认芯片出货收入后，可能还要再出借资金帮亚马逊结清账单",
-     "source": "华尔街见闻",
-     "zh": "做空机构指控：英伟达给800亿美元芯片的“超长帐期”等于给亚马逊融资"
-    },
-    {
-     "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
-     "link": "http://www.eeo.com.cn/2026/1219/1131828.shtml",
-     "pubDate": "Sat, 19 Dec 2026 09:18:05 +0800",
-     "summary": "经济观察网 据市场监管总局网站消息，日前，安徽江淮汽车集团股份有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。 召回编号S2026M0153I：自即日起，召回2025年4月21日至2026年9月27日生产的尊界S800汽车，共计21161辆；2026年7月3日至2026年10月7日生产的尊界V800汽车，共计3667辆；2026年7月22日至2026年10月5日生产的尊界V680汽车，共...",
-     "source": "经济观察网",
-     "zh": "安徽江淮汽车集团股份有限公司召回部分尊界汽车"
-    },
-    {
-     "title": "爱打扮和不打扮的妈妈，养出来的孩子差距有多大？看完你就知道了",
-     "link": "http://www.eeo.com.cn/2026/1219/1126626.shtml",
-     "pubDate": "Sat, 19 Dec 2026 09:03:01 +0800",
-     "summary": "一个穿着大方得体的母亲，不仅让自己由内而外散发气质，也能给孩子传递积极的生活态度，传达美好和自信。",
-     "source": "经济观察网",
-     "zh": "爱打扮和不打扮的妈妈，养出来的孩子差距有多大？看完你就知道了"
     },
     {
      "title": "Oil prices mixed Friday after ending week higher on Middle East attacks",
@@ -2448,46 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
      "source": "MarketWatch",
      "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
-    },
-    {
-     "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-     "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
-     "pubDate": "Fri, 18 Dec 2026 23:12:00 GMT",
-     "summary": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
-     "source": "MarketWatch",
-     "zh": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion"
-    },
-    {
-     "title": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
-     "link": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1",
-     "pubDate": "Fri, 18 Dec 2026 22:58:07 GMT",
-     "summary": "Murder of Brian Thompson has become a flashpoint for public anger over the US healthcare system",
-     "source": "Financial Times",
-     "zh": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief"
-    },
-    {
-     "title": "Quest Diagnostics data breach impacts 2.45M customers",
-     "link": "https://seekingalpha.com/news/4684803-quest-diagnostics-data-breach-impacts-2_45m-customers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 17:49:40 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Quest Diagnostics data breach impacts 2.45M customers"
-    },
-    {
-     "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-     "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-     "pubDate": "Fri, 18 Dec 2026 22:43:03 GMT",
-     "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-     "source": "CNBC",
-     "zh": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing"
-    },
-    {
-     "title": "Sparta Capital CEO resigns",
-     "link": "https://seekingalpha.com/news/4684804-sparta-capital-ceo-resigns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 17:42:19 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Sparta Capital CEO resigns"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/20 01:46:35",
+ "generated_at": "2026/12/20 01:52:14",
  "recent_days": 7,
  "industries": [
   {
@@ -1297,6 +1297,14 @@
    "total": 6,
    "items": [
     {
+     "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
+     "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
+     "pubDate": "Sat, 19 Dec 2026 17:45:09 +0000",
+     "summary": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
+     "source": "Space.com",
+     "zh": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)"
+    },
+    {
      "title": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
      "pubDate": "Sat, 19 Dec 2026 15:41:30 +0000",
@@ -1375,14 +1383,6 @@
      "summary": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station occurred at 6:18 a.m. EST (1118 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches Amazon Leo satellites from Florida"
-    },
-    {
-     "title": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book",
-     "link": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book",
-     "pubDate": "Fri, 18 Dec 2026 22:00:00 +0000",
-     "summary": "Denis Villeneuve's trilogy capper is mostly convincing and keeps things agile, but it’s the loosest adaptation of the source material so far.",
-     "source": "Space.com",
-     "zh": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book"
     },
     {
      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
@@ -1772,7 +1772,7 @@
      "title": "Google releases an open-source tool that reduces coding agent token usage",
      "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
      "pubDate": "Sat, 19 Dec 2026 16:58:16 +0000",
-     "summary": "Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner Comments URL: https://news.ycombinator.com/item?id=50967147 Points: 8 # Comments: 1",
+     "summary": "Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner Comments URL: https://news.ycombinator.com/item?id=50967147 Points: 17 # Comments: 3",
      "source": "Hacker News",
      "zh": "Google releases an open-source tool that reduces coding agent token usage"
     },
@@ -1796,7 +1796,7 @@
      "title": "Low Tech Webring Directory",
      "link": "https://emreed.net/LowTech_Directory",
      "pubDate": "Sat, 19 Dec 2026 16:16:56 +0000",
-     "summary": "Article URL: https://emreed.net/LowTech_Directory Comments URL: https://news.ycombinator.com/item?id=50966622 Points: 26 # Comments: 3",
+     "summary": "Article URL: https://emreed.net/LowTech_Directory Comments URL: https://news.ycombinator.com/item?id=50966622 Points: 31 # Comments: 5",
      "source": "Hacker News",
      "zh": "Low Tech Webring Directory"
     },
@@ -1804,7 +1804,7 @@
      "title": "Mitnc – MIT for everyone except Anthropic license",
      "link": "https://github.com/the-shop/mitnc",
      "pubDate": "Sat, 19 Dec 2026 16:14:51 +0000",
-     "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 369 # Comments: 117",
+     "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 450 # Comments: 137",
      "source": "Hacker News",
      "zh": "Mitnc – MIT for everyone except Anthropic license"
     },
@@ -1828,7 +1828,7 @@
      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
      "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
      "pubDate": "Sat, 19 Dec 2026 15:58:33 +0000",
-     "summary": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 72 # Comments: 18",
+     "summary": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 88 # Comments: 23",
      "source": "Hacker News",
      "zh": "Self-hosting your own media considered harmful according to YouTube (2025)"
     },
@@ -1881,20 +1881,20 @@
      "zh": "神舟战神 T10 游戏本新增 i7-13650HX + RTX 5070Ti 配置：16GB 内存 +1TB SSD，首发 10999 元"
     },
     {
-     "title": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
-     "link": "https://m.slashdot.org/story/459730",
-     "pubDate": "Sat, 19 Dec 2026 15:15:45 +0000",
-     "summary": "Article URL: https://m.slashdot.org/story/459730 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 55 # Comments: 35",
-     "source": "Hacker News",
-     "zh": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach"
-    },
-    {
      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
      "link": "https://twitter.com/mark_k/status/2134189805395120497",
      "pubDate": "Sat, 19 Dec 2026 14:06:24 +0000",
-     "summary": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 730 # Comments: 282",
+     "summary": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 810 # Comments: 313",
      "source": "Hacker News",
      "zh": "Anthropic is becoming one of the greatest threats to scientific freedom"
+    },
+    {
+     "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+     "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+     "pubDate": "Sat, 19 Dec 2026 13:39:22 +0000",
+     "summary": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 235 # Comments: 145",
+     "source": "Hacker News",
+     "zh": "Former employees say OpenAI and Anthropic prioritized winning over safety"
     },
     {
      "title": "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B (Chainalysis)",

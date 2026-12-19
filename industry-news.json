@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/19 09:12:14",
+ "generated_at": "2026/12/19 09:32:06",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "30B！Meta开源新模型：一张显卡就能跑，智能体编程打赢Kimi K3 Pro",
+     "link": "https://zhidx.com/p/622039.html",
+     "pubDate": "Sat, 19 Dec 2026 09:20:51 +0800",
+     "summary": "智东西 编译 | 毕伟豪 编辑｜云鹏 智东西12月19日消息，刚刚，Meta正式发布Muse Glimmer 1.5，这是一款 拥有300亿参数的多模态稠密模型 ，重点强化了编程、Agent任务执行及多模态理解能力，支持超过100万Token的上下文窗口， 单张消费级显卡即可运行 。 ▲Muse Glimmer 1.5模型卡（图源：Huggingface） Meta首席AI官、超级智能实验室负责人Alexandr Wang下场为新模型宣传，直言Muse Glimmer 1.5在保持300亿参数架构不变的情况下实现了性能的大幅跃升，能够承担更复杂的编程任务，同时依然可以在消费级硬件上本地运行。 ",
+     "source": "智东西",
+     "zh": "30B！Meta开源新模型：一张显卡就能跑，智能体编程打赢Kimi K3 Pro"
+    },
     {
      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -239,14 +247,6 @@
      "summary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or",
      "source": "arXiv cs.AI",
      "zh": "From Assistants to Coworkers: AI Agents in the Enterprise"
-    },
-    {
-     "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-     "link": "https://arxiv.org/abs/2612.27331",
-     "pubDate": "Fri, 18 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving",
-     "source": "arXiv cs.AI",
-     "zh": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation"
     }
    ]
   },
@@ -1449,6 +1449,22 @@
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     },
     {
+     "title": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite",
+     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
+     "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch… The post Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite"
+    },
+    {
+     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
+     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
+    },
+    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1489,6 +1505,14 @@
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
     },
     {
+     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
+     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
+    },
+    {
      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
      "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
@@ -1511,30 +1535,6 @@
      "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
-    },
-    {
-     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
-     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
-     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
-    },
-    {
-     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
-     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
-    },
-    {
-     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
-     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
-     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
     }
    ]
   },
@@ -1753,6 +1753,38 @@
    "total": 18,
    "items": [
     {
+     "title": "北美短剧投流素材转化率掉到1.2%，该继续追加还是先改支付链路？",
+     "link": "https://www.baijing.cn/question/639517",
+     "pubDate": "Sat, 19 Dec 2026 01:26:50 +0000",
+     "summary": "北美短剧团队，8人，iOS端已起量，月投流预算约6万美元，主要跑Meta和TikTok。近三周素材CTR还在1.1%左右，但试用转付费从2.8%掉到1.2%，用户从点击到首次扣款平均耗时超过90秒，同期App Store退款率升到7%。已试过换3套素材钩子、调整付费墙文案和首集免费时长，均无改善。我判断是支付链路和订阅确认环节拖累，但不确定该先补支付还是继续换素材。按现在的回款周期，素材迭代和支付优化该先投哪边？",
+     "source": "白鲸出海",
+     "zh": "北美短剧投流素材转化率掉到1.2%，该继续追加还是先改支付链路？"
+    },
+    {
+     "title": "机器人数据的下一道关：标准与流动",
+     "link": "https://www.tmtpost.com/8238446.html",
+     "pubDate": "Sat, 19 Dec 2026 09:20:00 +0800",
+     "summary": "把训练数据砍掉四分之三，机器人为什么学得反而更好了？",
+     "source": "钛媒体",
+     "zh": "机器人数据的下一道关：标准与流动"
+    },
+    {
+     "title": "阿里/字节/腾讯施压，存储大厂长协遭砍？",
+     "link": "https://www.huxiu.com/article/4914803.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 09:13:34 +0800",
+     "summary": "本文来自微信公众号： 芯智讯 ，编辑：芯智讯-浪客剑，作者：芯智讯-浪客剑 12月18日消息，据美国科技媒体《The Information》援引四名参与相关谈判的知情人士透露，阿里巴巴、字节跳动和腾讯正在分别与三星电子、SK海力士进行协商，试图削减此前签署的多年期存储芯片供应协议中约定的采购量，部分客户还提出了降价要求。 目前，相关谈判仍在进行当中，尚不清楚两家韩国存储芯片大厂是否会接受上述要求，具体涉及的采购金额及削减幅度也尚未披露。 知情人士还透露，除了三星电子和SK海力士之外，阿里巴巴、字节跳动及腾讯也在寻求调整与长鑫存储、长江存储签署的现有供应协议条款，相关谈判涉及DRAM及NAND",
+     "source": "虎嗅",
+     "zh": "阿里/字节/腾讯施压，存储大厂长协遭砍？"
+    },
+    {
+     "title": "What Colossal didn’t say about its dire wolves",
+     "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+     "pubDate": "Sat, 19 Dec 2026 01:10:18 +0000",
+     "summary": "The dire wolf story is coming apart.",
+     "source": "TechCrunch",
+     "zh": "What Colossal didn’t say about its dire wolves"
+    },
+    {
      "title": "时装秀场照见的，是少数人的繁华？",
      "link": "https://www.huxiu.com/article/4914802.html?f=rss",
      "pubDate": "Sat, 19 Dec 2026 09:09:08 +0800",
@@ -1769,12 +1801,36 @@
      "zh": "美国禁止零份额的中国汽车进入，却被日韩再次偷了家"
     },
     {
+     "title": "1Password 浏览器扩展曝“偷窥”漏洞：黑客最快 15 秒套走你的隐私",
+     "link": "https://www.ithome.com/1/044/378.htm",
+     "pubDate": "Sat, 19 Dec 2026 01:03:33 GMT",
+     "summary": "IT之家 12 月 19 日消息，科技媒体 BleepingComputer 昨日（12 月 18 日）发布博文， 报道称密码管理工具 1Password 浏览器扩展程序存在侧信道漏洞。 在默认配置下，只要用户的密码库处于解锁状态，访问的任何网站都有可能推断出其邮箱地址等信息。 IT之家注：侧信道攻击是指攻击者不直接读取受保护的数据，主要通过观察系统运行时的外在表现，间接推断出机密信息。就像不能打开保险箱，却能凭借声音和手感猜出密码。 安全公司 Terra 研究员 Oren Yomtov 今年 10 月通过 HackerOne 向 1Password 报告了该问题，受影响的是基于 Chromi",
+     "source": "IT之家",
+     "zh": "1Password 浏览器扩展曝“偷窥”漏洞：黑客最快 15 秒套走你的隐私"
+    },
+    {
      "title": "年轻女孩，疯抢“女装界泡泡玛特”",
      "link": "https://www.huxiu.com/article/4914800.html?f=rss",
      "pubDate": "Sat, 19 Dec 2026 09:03:25 +0800",
      "summary": "本文来自微信公众号： 大橘财经 ，作者：周琦 0.01元能买到什么？ 在TWOI杭州双主题快闪店，0.01元原本可以换来一次进店预约资格，但在二手平台出现了几十元乃至数百元的转卖标价。 溢价的不只“入门券”。 观察者网注意到，在二手平台上，原价几十元的发夹被炒至200元，而在成都门店外，也有不少黄牛拎着购物袋，向路过的消费者兜售店内的热门商品。 其线上销售同样火热。数据显示，2026年双11期间，TWOI单场直播的GMV超过6亿元，并登上抖音服饰内衣品牌榜第一。 从抢购、售罄，再到二手溢价，消费者追逐的不只是一件衣服或一对发夹，还有稀缺感、即时拥有的满足，以及晒单分享带来的认同。 因此，TWO",
      "source": "虎嗅",
      "zh": "年轻女孩，疯抢“女装界泡泡玛特”"
+    },
+    {
+     "title": "灰尘舱内运行 10 分钟模拟多年积灰：索尼晒 PS5 游戏机极端环境运行测试",
+     "link": "https://www.ithome.com/1/044/377.htm",
+     "pubDate": "Sat, 19 Dec 2026 01:01:21 GMT",
+     "summary": "IT之家 12 月 19 日消息，索尼于 12 月 17 日在 PlayStation 官方博客公布了 PS5 游戏主机的质量与可靠性测试流程，展示了设备在极端环境下的运行测试情况。 外媒 Kotaku 指出，其中一项测试颇为特别：索尼会将 PS5 放入充满细微灰尘颗粒的密封舱内，模拟主机长期未清洁、积累大量灰尘的使用环境，并让主机在其中运行一段时间，以模拟设备经过多年使用后可能出现的积灰情况。 索尼表示，这项测试旨在验证 PS5 在长期积灰的情况下能否维持正常运行。不过，这并不意味着用户可以完全忽略主机清洁工作。索尼特别强调， 虽然 PS5 在积累大量灰尘后仍有可能正常工作，但仍强烈建议用户",
+     "source": "IT之家",
+     "zh": "灰尘舱内运行 10 分钟模拟多年积灰：索尼晒 PS5 游戏机极端环境运行测试"
+    },
+    {
+     "title": "尊界 V800 汽车制动踏板总成支架断裂问题调查情况公布",
+     "link": "https://www.ithome.com/1/044/376.htm",
+     "pubDate": "Sat, 19 Dec 2026 01:01:21 GMT",
+     "summary": "IT之家 12 月 19 日消息，据新华社报道，工业和信息化部、中央网信办、市场监管总局联合调查组 19 日通报关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况。 结果显示，断裂发生于销轴孔处，断裂的主要原因是，尊界 V800 制动踏板总成 基于同平台其他车型方案进行修改 ，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。",
+     "source": "IT之家",
+     "zh": "尊界 V800 汽车制动踏板总成支架断裂问题调查情况公布"
     },
     {
      "title": "沙特短剧题材和投放素材的本地接受度差在哪？",
@@ -1825,30 +1881,6 @@
      "zh": "加油站刷卡瘫痪、客户数据面临泄露：波兰两大能源巨头先后遭遇网络攻击，政府启动危机应对机制"
     },
     {
-     "title": "美国国家安全局警告 AI 威胁后，微软宣布将加速部署后量子加密技术",
-     "link": "https://www.ithome.com/1/044/372.htm",
-     "pubDate": "Sat, 19 Dec 2026 00:24:38 GMT",
-     "summary": "IT之家 12 月 19 日消息，当地时间 18 日，微软宣布，加快为旗下关键产品和服务 部署安全性更高的后量子加密技术 。此前，美国国家安全局警告称，AI 技术突破对密码技术构成重大威胁。 业界越来越担心，AI 可能削弱现有主流加密技术的安全性，促使科技公司加速转向后量子密码技术，以抵御高性能量子计算机发起的攻击。 微软将旗下关键产品和服务全面转向混合密码技术的目标时间 从 2029 年提前至 2027 年底 。据IT之家了解，混合密码技术结合了传统加密技术和后量子算法。 本月早些时候，谷歌和 Mozilla 宣布，旗下浏览器将 逐步弃用广泛应用的 P-256 密码标准 。 当天，微软还加入",
-     "source": "IT之家",
-     "zh": "美国国家安全局警告 AI 威胁后，微软宣布将加速部署后量子加密技术"
-    },
-    {
-     "title": "填密码不用再戳屏幕确认，iOS 27.4 拟为苹果 iPhone Duo 带来“无感”自动填充",
-     "link": "https://www.ithome.com/1/044/371.htm",
-     "pubDate": "Sat, 19 Dec 2026 00:23:48 GMT",
-     "summary": "IT之家 12 月 19 日消息，开发者 @itspdfu 今天（12 月 19 日）在 X 平台发布推文，爆料称在 iOS 27.4 首个 Beta 开发者预览版中， 苹果公司正在优化 iPhone Duo 的密码自动填充体验。 当前 iPhone Duo 在使用密码自动填充时，需要分两步操作。自动填充建议出现后，用户要先点击“填充密码”按钮，再用 Touch ID 验证，验证通过后才会填入账号密码。 而根据最新曝光的演示动画，苹果在 iOS 27.4 中简化该流程，自动填充建议出现后，系统会立即调起 Touch ID 验证，用户不用再点“填充密码”，把手指放在传感器上即可完成填充。IT之家",
-     "source": "IT之家",
-     "zh": "填密码不用再戳屏幕确认，iOS 27.4 拟为苹果 iPhone Duo 带来“无感”自动填充"
-    },
-    {
-     "title": "苹果在美国特拉华州 1.107 亿美元专利罚单被撤，法官改判仅需象征性支付 2 美元",
-     "link": "https://www.ithome.com/1/044/370.htm",
-     "pubDate": "Sat, 19 Dec 2026 00:23:39 GMT",
-     "summary": "IT之家 12 月 19 日消息，美国特拉华州联邦法院近日推翻了一项针对苹果公司的 1.107 亿美元 （IT之家注：现汇率约合 7.43 亿元人民币） 专利侵权赔偿判决，但维持了苹果侵犯西班牙企业 TOT Power Control 专利的认定。这意味着，尽管苹果仍被认定存在专利侵权行为，但最终需要支付的赔偿金额几乎被全部取消。 综合路透社报道，TOT Power Control 于 2021 年起诉苹果，指控该公司未经授权，在 iPhone、iPad 和 Apple Watch 等产品使用的无线通信芯片中采用了自家专利技术。 特拉华州联邦法院陪审团在 2025 年 6 月底一致认定苹果侵犯",
-     "source": "IT之家",
-     "zh": "苹果在美国特拉华州 1.107 亿美元专利罚单被撤，法官改判仅需象征性支付 2 美元"
-    },
-    {
      "title": "谷歌新模型，快到让人怀疑它没动脑子",
      "link": "https://www.huxiu.com/article/4914798.html?f=rss",
      "pubDate": "Sat, 19 Dec 2026 08:23:08 +0800",
@@ -1889,14 +1921,6 @@
      "zh": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case"
     },
     {
-     "title": "临床安全事件频现，GCT赛道资本定价逻辑生变？",
-     "link": "https://www.huxiu.com/article/4914797.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 07:36:41 +0800",
-     "summary": "本文来自微信公众号： 科创板日报 ，作者：史士云 近日，美国生物技术公司Cabaletta Bio宣布，其靶向CD19的自体CAR-T疗法rese-cel在肌炎Ⅰ/Ⅱ期RESET-Myositis临床试验中发生一例受试者死亡事件，公司自愿宣布暂停该产品RESET临床开发项目的全部研究。 按照原开发计划，Cabaletta Bio拟于2028年第一季度向美国FDA提交上市申请，此次临床死亡事件令其原有研发与申报节奏被打乱。消息披露后，该公司盘前股价一度较前收盘价跌超70%。截至发稿，股价虽有所回调，但较消息披露前的收盘价仍下跌了约61%。 无独有偶，自今年以来，基因与细胞治疗领域（GCT），全球",
-     "source": "虎嗅",
-     "zh": "临床安全事件频现，GCT赛道资本定价逻辑生变？"
-    },
-    {
      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
      "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
      "pubDate": "Fri, 18 Dec 2026 23:23:02 +0000",
@@ -1908,7 +1932,7 @@
      "title": "Three bugs in Anthropic's verified Rattle parser",
      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
      "pubDate": "Fri, 18 Dec 2026 23:17:24 +0000",
-     "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 179 # Comments: 42",
+     "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 204 # Comments: 49",
      "source": "Hacker News",
      "zh": "Three bugs in Anthropic's verified Rattle parser"
     },
@@ -1916,7 +1940,7 @@
      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
      "link": "https://arxiv.org/abs/2612.14168",
      "pubDate": "Fri, 18 Dec 2026 23:14:46 +0000",
-     "summary": "Article URL: https://arxiv.org/abs/2612.14168 Comments URL: https://news.ycombinator.com/item?id=50958793 Points: 15 # Comments: 2",
+     "summary": "Article URL: https://arxiv.org/abs/2612.14168 Comments URL: https://news.ycombinator.com/item?id=50958793 Points: 17 # Comments: 2",
      "source": "Hacker News",
      "zh": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels"
     },
@@ -1948,7 +1972,7 @@
      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
      "link": "https://arxiv.org/abs/2612.28930",
      "pubDate": "Fri, 18 Dec 2026 22:32:29 +0000",
-     "summary": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 24 # Comments: 0",
+     "summary": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 27 # Comments: 0",
      "source": "Hacker News",
      "zh": "Next-token prediction in 0.76 milliseconds on a single CPU core"
     },
@@ -1967,30 +1991,6 @@
      "summary": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
      "source": "WIRED",
      "zh": "Verizon Is Offering Bundles on Our Favorite Android Phones"
-    },
-    {
-     "title": "AI capabilities will keep growing exponentially in 2027 as adoption stays linear; agent swarms become default and open models will still lag by 2-3 quarters (Elad Gil/Elad Blog)",
-     "link": "https://www.techmeme.com/261218/p38#a261218p38",
-     "pubDate": "Fri, 18 Dec 2026 17:15:03 -0500",
-     "summary": "Elad Gil / Elad Blog : AI capabilities will keep growing exponentially in 2027 as adoption stays linear; agent swarms become default and open models will still lag by 2-3 quarters &nbsp; &mdash;&nbsp; Everything continues to accelerate in AI.&nbsp; We are in a period of deep turbulence in tech where",
-     "source": "Techmeme",
-     "zh": "AI capabilities will keep growing exponentially in 2027 as adoption stays linear; agent swarms become default and open models will still lag by 2-3 quarters (Elad Gil/Elad Blog)"
-    },
-    {
-     "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-     "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-     "pubDate": "Fri, 18 Dec 2026 21:59:31 +0000",
-     "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-     "source": "Ars Technica",
-     "zh": "Mom sues Google, says Gemini urged teen daughter to run away"
-    },
-    {
-     "title": "Immich v4.0",
-     "link": "https://immich.app/blog/v4.0.0-release",
-     "pubDate": "Fri, 18 Dec 2026 21:51:46 +0000",
-     "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 138 # Comments: 43",
-     "source": "Hacker News",
-     "zh": "Immich v4.0"
     }
    ]
   },
@@ -2000,6 +2000,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "ACR gets film processing tools, better reflection removal, improved masks and more",
+     "link": "https://www.dpreview.com/news/acr-gets-film-processing-tools-better-reflection-removal-improved-masks-and-more/",
+     "pubDate": "Sat, 19 Dec 2026 01:10:22 +0000",
+     "summary": "Adobe has quietly put out what looks like a big update to Camera Raw",
+     "source": "DPReview",
+     "zh": "ACR gets film processing tools, better reflection removal, improved masks and more"
+    },
     {
      "title": "Samsung Galaxy S27 to skip the latest storage and memory chip standards",
      "link": "https://www.gsmarena.com/samsung_galaxy_s27_to_skip_the_latest_storage_and_memory_chip_standards-news-75982.php",
@@ -2231,14 +2239,6 @@
      "summary": "Joining the ongoing all-time lows on Fitbit Air and Fitbit Edge and the up to $450 price drops on Google Pixel 11 Pro XL , we have now collected Friday’s best Android game and app deals. Starting off with a rare discount on Rockstar’s Red Dead Redemption, there are also some notable discounts live o",
      "source": "9to5Google",
      "zh": "Friday’s Android app deals and freebies:  Red Dead Redemption, Thronefall, Project Neon, more"
-    },
-    {
-     "title": "iQOO is joining the wide screen craze, new rumor claims",
-     "link": "https://www.gsmarena.com/iqoo_is_joining_the_wide_screen_craze_new_rumor_claims-news-75988.php",
-     "pubDate": "Fri, 18 Dec 2026 19:19:02 +0100",
-     "summary": "Apple's iPhone Duo started a wide(r) screen trend even months before it was released, thanks to copious amounts of supply chain leaks. And while we've seen a few companies rush to come out with their own wide screen folding phones, things haven't stopped there. The latest trend in China is the wide ",
-     "source": "GSMArena",
-     "zh": "iQOO is joining the wide screen craze, new rumor claims"
     }
    ]
   },
@@ -2248,6 +2248,54 @@
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "工业和信息化部、中央网信办、市场监管总局联合调查组关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报",
+     "link": "https://finance.eastmoney.com/news/1344,202612193959700931.html",
+     "pubDate": "Sat, 19 Dec 2026 09:21:46 +0800",
+     "summary": "针对网络反映的尊界V800 汽车 制动踏板总成支架断裂问题，2026年10月15日，工业和信息化部、中央网信办、市场监管总局（以下统称三部门）在前期调查工作基础上，成立联合调查组，认真细致开展核查和技术分析论证，形成了调查结论。现通报如下： 调查组赴涉事企业开展现场核查，封存抽取有关样车和制动踏板总成样件，问询相关人员，调取并审查有关文档、视频、数据和模型等资料；委托具备资质的专业机构、高校和科研院所开展物证鉴定、理化检测、仿真分析和试验验证；组织相关领域专家开展制动踏板总成支架结构、设计及材料特性等分析论证，全面排查失效原因。 经调查，尊界V800制动踏板总成支架断裂发生于销轴（用于连接踏板",
+     "source": "东方财富股票",
+     "zh": "工业和信息化部、中央网信办、市场监管总局联合调查组关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报"
+    },
+    {
+     "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
+     "link": "https://finance.eastmoney.com/news/1344,202612193959700876.html",
+     "pubDate": "Sat, 19 Dec 2026 09:20:20 +0800",
+     "summary": "工业和信息化部、中央网信办、市场监管总局联合调查组19日通报关于尊界V800 汽车 制动踏板总成支架断裂问题调查情况。 结果显示，断裂发生于销轴孔处，断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改， 江淮汽车 未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布"
+    },
+    {
+     "title": "【财经分析】德国经济增速有望创四年来新高 持续复苏仍面临多重挑战",
+     "link": "https://finance.eastmoney.com/news/1352,202612193959700664.html",
+     "pubDate": "Sat, 19 Dec 2026 09:18:08 +0800",
+     "summary": "新华财经法兰克福12月18日电（记者尹亮） 经历数年低迷后，德国经济今年回暖迹象更加明显。近期，德国央行及多家经济研究机构发布预测，预计2026年德国经济增速将超过1%，有望创四年来新高。 回顾2026年，在政府扩大财政支出、海外需求回升等因素带动下，德国经济增长逐步提速，但公共支出扩大与企业投资疲软并存，部分工业行业仍面临较大经营压力，就业市场持续承压。展望2027年，随着能源价格可能再度上涨、融资环境收紧以及人口老龄化影响进一步显现，德国经济能否实现更为坚实的复苏仍面临考验。 经济增长有所提速复苏步伐年内放缓 受能源危机、国际贸易环境变化以及自身产业结构调整等因素影响，德国经济近年来长期徘",
+     "source": "东方财富股票",
+     "zh": "【财经分析】德国经济增速有望创四年来新高 持续复苏仍面临多重挑战"
+    },
+    {
+     "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
+     "link": "https://finance.eastmoney.com/news/1345,202612193959699772.html",
+     "pubDate": "Sat, 19 Dec 2026 09:17:25 +0800",
+     "summary": "记者今天了解到，安徽 江淮汽车 集团股份有限公司根据《缺陷 汽车 产品召回管理条例》、《缺陷 汽车 产品召回管理条例实施办法》的要求，向市场监管总局备案了召回计划。自即日起，召回2025年4月21日至2026年9月27日生产的尊界S800 汽车 ，共计21161辆；2026年7月3日至2026年10月7日生产的尊界V800汽车，共计3667辆；2026年7月22日至2026年10月5日生产的尊界V680汽车，共计493辆。 本次召回范围内的车辆，由于制动踏板总成设计原因，极端情况下可能造成制动踏板功能失效，存在安全隐患。 本次召回活动是在国家市场监督管理总局启动缺陷调查情况下开展的。安徽 江淮",
+     "source": "东方财富股票",
+     "zh": "安徽江淮汽车集团股份有限公司召回部分尊界汽车"
+    },
+    {
+     "title": "特朗普政府计划向以色列提供近70亿美元的武器",
+     "link": "https://finance.eastmoney.com/news/1959,202612193959700018.html",
+     "pubDate": "Sat, 19 Dec 2026 09:16:06 +0800",
+     "summary": "特朗普政府计划向以色列提供近70亿美元的武器。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "特朗普政府计划向以色列提供近70亿美元的武器"
+    },
+    {
+     "title": "中国汽车工业协会：吸取经验教训 做好消费者权益保障",
+     "link": "https://finance.eastmoney.com/news/11262,202612193959699645.html",
+     "pubDate": "Sat, 19 Dec 2026 09:14:35 +0800",
+     "summary": "中国 汽车 工业协会相关负责人表示， 汽车 制动系统是行驶安全的重要保证，尊界事件社会反响巨大，说明今天的消费者对 汽车 的安全性能高度关注，建议企业积极解决问题、吸取经验教训、做好消费者权益保障。作为一个技术问题，汽车安全设计是有严谨的系统程序保障的，也有严格的仿真和试验测试手段。当然，任何汽车在使用中都有可能出现部件失效的情况。行业有缺陷产品召回的制度，一旦出现设计缺陷，企业会及时启动召回程序，避免出现类似问题。 中国汽车工业协会常务副会长付炳锋表示，请消费者放心，并信任我们的企业。我们建议企业积极解决问题、吸取经验教训、做好消费者权益保障，为品牌健康发展打好基础，也呼吁行业企业坚持长期主",
+     "source": "东方财富股票",
+     "zh": "中国汽车工业协会：吸取经验教训 做好消费者权益保障"
+    },
     {
      "title": "爱打扮和不打扮的妈妈，养出来的孩子差距有多大？看完你就知道了",
      "link": "http://www.eeo.com.cn/2026/1219/1126626.shtml",
@@ -2265,52 +2313,12 @@
      "zh": "心理学上有个词叫：亲职化（那个最懂事的孩子，一辈子都可能没有走出来）"
     },
     {
-     "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
+     "title": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
      "link": "https://finance.eastmoney.com/news/1345,202612193959696216.html",
      "pubDate": "Sat, 19 Dec 2026 08:59:27 +0800",
-     "summary": "工业和信息化部、中央网信办、市场监管总局联合调查组19日通报关于尊界V800 汽车 制动踏板总成支架断裂问题调查情况。 结果显示，断裂发生于销轴孔处，断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改， 江淮汽车 未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布"
-    },
-    {
-     "title": "上海航交所：本周运输需求表现稳定，远洋航线运价上涨",
-     "link": "https://finance.eastmoney.com/news/1350,202612193959696369.html",
-     "pubDate": "Sat, 19 Dec 2026 08:57:43 +0800",
-     "summary": "据上海航交所，本周，中国出口集装箱运输市场稳中向好，运输需求表现稳定，远洋航线市场运价上涨，带动 综合 指数上涨。据国家统计局最新发布的数据显示，中国11月规模以上工业增加值同比 4.6%，其中装备制造业以两位数的增幅成为主要 驱动力 ，整体工业生产保持稳中向好态势。12月18日，上海 航运 交易研究所（筹）发布的上海出口集装箱 综合 运价指数为3812.91点，较上期上涨2.6%。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "上海航交所：本周运输需求表现稳定，远洋航线运价上涨"
-    },
-    {
-     "title": "【环球财经】乐观市场情绪推动 纽约股市三大股指18日均显著上涨",
-     "link": "https://finance.eastmoney.com/news/11228,202612193959697298.html",
-     "pubDate": "Sat, 19 Dec 2026 08:57:11 +0800",
-     "summary": "新华财经纽约12月18电（记者刘亚南）由于市场乐观人气推动，美国纽约股市三大股指18日开盘时涨跌不一，早盘显著走高，午后整体窄幅盘整，收盘时纽约股市三大股指均显著上涨。 截至当天收盘，道琼斯工业平均指数比前一交易日上涨600.84点，收于49574.63点，涨幅为1.23%； 标准普尔 500种股票指数上涨104.73点，收于7301.33点，涨幅为1.46%； 纳斯达克 综合 指数上涨468.004点，收于24888.179点，涨幅为1.92%。 板块方面，标普500指数十一大板块全线上涨。能源板块和非必需消费品板块分别以2.37%和2.10%涨幅领涨， 房地产 板块涨幅最小，为0.13%。",
-     "source": "东方财富股票",
-     "zh": "【环球财经】乐观市场情绪推动 纽约股市三大股指18日均显著上涨"
-    },
-    {
-     "title": "【环球财经】2027年2月黄金期价18日收于每盎司3672.32美元 跌幅为1.67%",
-     "link": "https://finance.eastmoney.com/news/11233,202612193959697187.html",
-     "pubDate": "Sat, 19 Dec 2026 08:56:12 +0800",
-     "summary": "新华财经纽约12月18日电（记者徐静） 纽约商品交易所 黄金 期货 市场交投最活跃的2027年2月 黄金 期价18日收于每盎司3672.32美元，跌幅为1.67%。 美元走强、原油价格回落以及市场对美联储进一步加息预期持续打压 贵金属 价格。当日 黄金 、 白银 期价大幅下跌，回吐了前一交易日大部分涨幅。 如市场预期，日本 银行 18日将基准利率上调25个基点至1.50%，这是该行今年第三次加息。日本 银行 政策委员会以7票赞成、2票反对的结果通过了此次加息决定，并表示如果经济活动和通胀走势符合预期，进一步收紧货币政策将是适宜的。 在经历连续两个交易日的强劲上涨后，原油价格18日出现回落。据路",
-     "source": "东方财富股票",
-     "zh": "【环球财经】2027年2月黄金期价18日收于每盎司3672.32美元 跌幅为1.67%"
-    },
-    {
-     "title": "赛诺菲支持的Diagonal提交美国IPO申请",
-     "link": "https://finance.eastmoney.com/news/11228,202612193959696189.html",
-     "pubDate": "Sat, 19 Dec 2026 08:55:43 +0800",
-     "summary": "当地时间12月18日，总部位于美国马萨诸塞州沃特敦的Diagonal Therapeutics Inc.已提交美国首次公开发行（IPO）申请，预计其股票将在 纳斯达克 全球市场挂牌交易，股票代码为“DIAG”。自2022年成立以来，Diagonal已累计融资约2.6亿美元，投资方包括 赛诺菲 旗下风险投资部门，以及Atlas Venture、BVF Partners、Janus Henderson Investors、RA Capital Management等。该公司正在开发其核心在研药物，用于治疗肺动脉高压等罕见血管疾病。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "赛诺菲支持的Diagonal提交美国IPO申请"
-    },
-    {
-     "title": "消费电子板块16只超跌股业绩有望持续高增长",
-     "link": "https://finance.eastmoney.com/news/11215,202612193959697055.html",
-     "pubDate": "Sat, 19 Dec 2026 08:54:00 +0800",
-     "summary": "人民财讯12月19日电，12月以来 消费电子 板块在表现活跃的同时，交易型资金先行回流。以万得 消费电子 板块166只概念股为分析对象，从融资资金来看，最新（12月17日）融资余额合计超过2598亿元，较11月末小幅增加约20亿元，终结了此前连续5个月下滑的局面。从机构关注度来看，12月以来（12月1日至18日），10余只概念股获得机构调研， 全志科技 、 漫步者 等多只个股获得多家机构调研。 从市场表现来看，截至12月18日，万得 消费电子 指数今年以来下跌7.11%。从个股来看，逆势上涨的有56只，涨幅超过30%的个股有15只， 胜蓝股份 、 共达电声 、 风华高科 、 东尼电子 今年以来",
-     "source": "东方财富股票",
-     "zh": "消费电子板块16只超跌股业绩有望持续高增长"
+     "summary": "工业和信息化部、中央网信办、市场监管总局联合调查组19日通报关于尊界V800 汽车 制动踏板总成支架断裂问题调查情况。 结果显示，断裂发生于销轴孔处，断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改， 江淮汽车 未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。 所谓制动踏板总成，指的是驾驶员脚踩的刹车踏板连同它背后整套机械结构，支架则是其中一个关键结构件。如果支架与总成其他部件的设计或安装匹配不当，或者支架自身的结构设计和性能存在不足，都可能影响制动可靠性，严重时或将导致支架断裂等风险。 溯源此次事件，10月8日，相关网络测评发布视频称，3",
+     "source": "东方财富资讯",
+     "zh": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况"
     },
     {
      "title": "Oil prices mixed Friday after ending week higher on Middle East attacks",
@@ -2479,14 +2487,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Sparta Capital CEO resigns"
-    },
-    {
-     "title": "Gold resumes sharp slide on Fed rate-hike outlook",
-     "link": "https://seekingalpha.com/news/4684791-gold-resumes-sharp-slide-on-fed-rate-hike-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 17:40:19 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Gold resumes sharp slide on Fed rate-hike outlook"
     }
    ]
   },

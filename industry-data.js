@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/20 07:47:11",
+ "generated_at": "2026/12/20 07:52:02",
  "recent_days": 7,
  "industries": [
   {
@@ -402,6 +402,14 @@ window.INDUSTRY_DATA = {
      "zh": "Beyond Moore’s Law: The Emerging Architecture of AI Computing at IEDM 2026"
     },
     {
+     "title": "Worries About UMTS",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/worries-about-umts-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 14:22:24 +0000",
+     "summary": "30 years ago senior mobile phone executives were worrying about the problems ahead in creating a global standard out of the third generation digital mobile phone proposal UMTS. “To have […] The post Worries About UMTS appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Worries About UMTS"
+    },
+    {
      "title": "TSMC’s A14 at IEDM 2026: Smaller SRAM and Finer-Pitch 3D Integration",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377503-tsmcs-a14-at-iedm-2026-smaller-sram-and-finer-pitch-3d-integration/",
      "pubDate": "Fri, 18 Dec 2026 14:00:32 +0000",
@@ -434,6 +442,46 @@ window.INDUSTRY_DATA = {
      "zh": "IBM, IonQ Make the Case for Enterprise Quantum Computing"
     },
     {
+     "title": "DRAM spot price continues to fall",
+     "link": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:15:55 +0000",
+     "summary": "Overall demand has shown no improvement, leaving the market without buying support, said TrendForce yesterday. ‘Most suppliers have stopped quoting proactively to wait and see how conditions develop, resulting in […] The post DRAM spot price continues to fall appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "DRAM spot price continues to fall"
+    },
+    {
+     "title": "Datacentre building boom to last through 2027",
+     "link": "https://www.electronicsweekly.com/news/business/data-centre-building-boom-to-last-through-2027-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:12:09 +0000",
+     "summary": "Q3 Datacentre Physical Infrastructure (DCPI) manufacturer revenues grew 39% YoY to $17.5 billion, says Dell’Oro, as demand for AI datacentre capacity shows no sign of softening. “Financial markets may be […] The post Datacentre building boom to last through 2027 appeared first on Electronics Weekly ",
+     "source": "Electronics Weekly",
+     "zh": "Datacentre building boom to last through 2027"
+    },
+    {
+     "title": "Navitas and  X-Fab to invest $100m in SiC by 2030",
+     "link": "https://www.electronicsweekly.com/news/business/navigate-and-x-fab-to-invest-100m-in-sic-by-2030-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:05:46 +0000",
+     "summary": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
+     "source": "Electronics Weekly",
+     "zh": "Navitas and  X-Fab to invest $100m in SiC by 2030"
+    },
+    {
+     "title": "Eicedriver 650V half-bridge gate driver ICs",
+     "link": "https://www.electronicsweekly.com/news/products/eicedriver-650v-half-bridge-gate-driver-ics-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:03:22 +0000",
+     "summary": "Infineon has introduced two EiceDRIVER 650V half-bridge gate driver ICs for IGBTs, silicon MOSFETs and CoolSiC MOSFETs. The devices are the industry’s first 650V half-bridge gate driver ICs to integrate […] The post Eicedriver 650V half-bridge gate driver ICs appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Eicedriver 650V half-bridge gate driver ICs"
+    },
+    {
+     "title": "Innexis ANA now on Google Cloud",
+     "link": "https://www.electronicsweekly.com/news/business/innexis-ana-now-on-google-cloud-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:02:13 +0000",
+     "summary": "Siemens has announced that Innexis Architecture Native Acceleration (ANA) software now supports deployment on Google Cloud, enabling earlier software development and validation for physical AI systems including SDVs, robotics and […] The post Innexis ANA now on Google Cloud appeared first on Electro",
+     "source": "Electronics Weekly",
+     "zh": "Innexis ANA now on Google Cloud"
+    },
+    {
      "title": "The Backside of Future Chips Will Do More Than Deliver Power",
      "link": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
      "pubDate": "Thu, 17 Dec 2026 19:26:05 +0000",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS. The post STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI appeared first on EE Times .",
      "source": "EE Times",
      "zh": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI"
-    },
-    {
-     "title": "Micron and Wolfspeed announce $600m strategic collaboration",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/wolfspeed-micron-171226.shtml",
-     "pubDate": "Thu, 17 Dec 2026 18:22:30 GMT",
-     "summary": "Wolfspeed Inc of Durham, NC, USA — which makes silicon carbide (SiC) materials and power semiconductor devices — and Micron Technology Inc of Boise, ID, USA have announced a $600m strategic collaboration – including a $200m equity investment – to advance next-generation semiconductor technologies, a",
-     "source": "Semiconductor Today",
-     "zh": "Micron and Wolfspeed announce $600m strategic collaboration"
-    },
-    {
-     "title": "Scaling Optical Interconnects: The Production Test Challenge",
-     "link": "https://semiwiki.com/semiconductor-manufacturers/teradyne/375899-optical-testing-becomes-critical-to-scaling-ai-infrastructure/",
-     "pubDate": "Thu, 17 Dec 2026 18:00:49 +0000",
-     "summary": "AI infrastructure depends on moving data between accelerators, memory and switches. As those connections demand more bandwidth, their power consumption becomes an increasingly important constraint. Optical technologies offer ways to improve communication efficiency, encouraging designers to bring op",
-     "source": "SemiWiki",
-     "zh": "Scaling Optical Interconnects: The Production Test Challenge"
-    },
-    {
-     "title": "CTO Interview with Wuxi Li of Agentrys",
-     "link": "https://semiwiki.com/eda/377577-cto-interview-with-wuxi-li-of-agentrys/",
-     "pubDate": "Thu, 17 Dec 2026 18:00:11 +0000",
-     "summary": "Dr. Wuxi Li is a founding member of Agentrys. His career has focused on EDA, designing optimization algorithms and building large-scale systems for chip implementation. He got his PhD in ECE at UT Austin, where he worked on FPGA physical design. He then spent about seven years on the Vivado team at ",
-     "source": "SemiWiki",
-     "zh": "CTO Interview with Wuxi Li of Agentrys"
-    },
-    {
-     "title": "What AI Means for Chip Design Before the First Silicon",
-     "link": "https://semiwiki.com/eda/undo/377429-what-ai-means-for-chip-design-before-the-first-silicon/",
-     "pubDate": "Thu, 17 Dec 2026 16:00:11 +0000",
-     "summary": "In SemiWiki’s panel on whether AI is ready to transform pre-silicon modeling, engineers and toolmakers described how they are using it to build and test virtual representations of chips before fabrication. Teams at AMD and Samsung are using AI to produce models earlier, explore more design options, ",
-     "source": "SemiWiki",
-     "zh": "What AI Means for Chip Design Before the First Silicon"
-    },
-    {
-     "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
-     "link": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
-     "pubDate": "Thu, 17 Dec 2026 15:30:09 +0000",
-     "summary": "Nordic CEO said that edge AI will come to every device. The wireless MCU company is adding NPU capabilities to all its product lines. The post Nordic Plugs Into Edge AI’s Silent Revolution appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Nordic Plugs Into Edge AI’s Silent Revolution"
-    },
-    {
-     "title": "Could Hardwired Hardware Pause Frontier AI Development?",
-     "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
-     "pubDate": "Thu, 17 Dec 2026 14:00:01 +0000",
-     "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry lead",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "Could Hardwired Hardware Pause Frontier AI Development?"
     }
    ]
   },
@@ -2262,7 +2262,7 @@ window.INDUSTRY_DATA = {
      "link": "https://fund.eastmoney.com/news/11383,202612203959800176.html",
      "pubDate": "Sun, 20 Dec 2026 07:34:30 +0800",
      "summary": "失业与低物价，在相当长一段时期内，是宏观经济与资本市场备受关注的两大问题。 低物价本身并不可怕，它是良性供给体系扩张带来的伴生现象。但失业带来的影响更为直接。伴随着 数字经济 发展、无人工厂持续推广，叠加AI时代到来，大量劳动者难以参与到资本增值环节， 失业率抬升已经成为全球范围内普遍面临的现实问题 。 “在一个机器越来越多执行过去只有人类才能胜任任务的时代，我们作为人类的身份又如何被体现？ 人工智能 可能危及许多人的身份认同感、成就感和财务安全。”正如基辛格博士在2021年与其他两位作者合写的《 人工智能 时代与人类未来》一书中所说。 无论你喜不喜欢，AI时代都在滚滚向前，人类如何安顿自己的",
-     "source": "东方财富资讯",
+     "source": "东方财富股票",
      "zh": "硅基浪潮来袭！AI重构经济逻辑 增长与信心的答案在哪？读懂这三个例子"
     },
     {
@@ -2296,14 +2296,6 @@ window.INDUSTRY_DATA = {
      "summary": "万亿AI巨头 Anthropic 有新消息。 当地时间周五（12月18日）， Anthropic 股价直线拉升，最终 收涨12.78% ，单日市值增长超2300亿美元， 总市值突破2万亿美元 ，创上市以来新高。 消息面上， 纳斯达克 交易所近日公布的年度重组结果显示， Anthropic 、 通用汽车 、希尔顿全球、 金佰利 和Medline等五家公司 将被纳入 纳斯达克 100指数 ，调整将于12月21日（下周一）美股开盘前正式生效。有投行预测，跟踪 纳斯达克 100指数的基金预计将被动买入近200亿美元Anthropic股票。 除指数纳入利好外，市场对Anthropic下一代 人工智能 模",
      "source": "东方财富股票",
      "zh": "AI巨头传来大消息！Anthropic等将纳入纳斯达克100指数"
-    },
-    {
-     "title": "美股重要调整，明起生效",
-     "link": "https://finance.eastmoney.com/news/11228,202612203959799042.html",
-     "pubDate": "Sun, 20 Dec 2026 07:25:02 +0800",
-     "summary": "据美国 纳斯达克 交易所近日公布的 纳斯达克 100指数年度重组结果， Anthropic 、 通用汽车 、希尔顿全球、 金佰利 和Medline 五家公司将被纳入，调整将于 12月21日美股开盘前正式生效 。 纳斯达克 表示，此次纳入 Anthropic 依据 “快速纳入”条款 实施。该条款为符合资格的新上市公司开辟加速通道，最快上市15个交易日后即可跻身指数。 Anthropic 于11月19日在纳斯达克挂牌。此前， SpaceX 在今年6月挂牌，随后借助同一规则于7月加入纳斯达克100指数。 纳斯达克100指数追踪在纳斯达克上市的100家最大非金融公司，全球有超过200只投资产品跟踪，挂",
-     "source": "东方财富股票",
-     "zh": "美股重要调整，明起生效"
     },
     {
      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
@@ -2466,14 +2458,6 @@ window.INDUSTRY_DATA = {
      "zh": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds"
     },
     {
-     "title": "XT-6之外，萨洛蒙下一阶段增长靠什么？",
-     "link": "http://www.eeo.com.cn/2026/1219/1132810.shtml",
-     "pubDate": "Sat, 19 Dec 2026 20:10:00 +0800",
-     "summary": "在跑鞋业务上，萨洛蒙下一步的发力方向是构建覆盖多场景的跑鞋产品矩阵，形成越野跑、路跑、砾石跑等全地形跑步并线推进的布局。此外，萨洛蒙将服饰定为第二增长曲线。",
-     "source": "经济观察网",
-     "zh": "XT-6之外，萨洛蒙下一阶段增长靠什么？"
-    },
-    {
      "title": "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus",
      "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
      "pubDate": "Sat, 19 Dec 2026 12:00:01 GMT",
@@ -2482,12 +2466,28 @@ window.INDUSTRY_DATA = {
      "zh": "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus"
     },
     {
-     "title": "谷歌DeepMind团队负责人突然辞职，“AI模型越来越善于欺骗”，迫切需要放慢开发并加快安全研究",
-     "link": "http://www.eeo.com.cn/2026/1219/1132808.shtml",
-     "pubDate": "Sat, 19 Dec 2026 19:52:22 +0800",
-     "summary": "中新经纬12月19日电 又一名谷歌工程师因担忧人工智能安全而辞职。 X平台截图 当地时间12月18日，谷歌DeepMind机制可解释性团队负责人Neel Nanda在X平台发文称，已从谷歌辞职，将加入METR_Evals，从事嵌入式对齐评估工作。 Neel Nanda表示：“我领导可解释性团队三年。我认为这个...",
-     "source": "经济观察网",
-     "zh": "谷歌DeepMind团队负责人突然辞职，“AI模型越来越善于欺骗”，迫切需要放慢开发并加快安全研究"
+     "title": "谁能决定美国AI基建的成败？高盛点名数据中心建设关键州",
+     "link": "https://wallstreetcn.com/articles/3788496",
+     "pubDate": "Sat, 19 Dec 2026 19:48:35 +0800",
+     "summary": "美国数据中心扩张的真正瓶颈，正从电网和设备转向州议会的会期日程。 高盛Carly Davenport团队在最新研报中，按2027年各州会期排出时间表： 全球最大数据中心市场弗吉尼亚会期仅45天，2月27日休会；第二大市场得州两年才开一次会，5月31日前谈不拢，就要等到2029年。 高盛同时给出一个比市场更平静的判断。得州、佐治亚、俄亥俄虽在11月选出民主党州长，但议会分裂，永久暂停数据中心开发更难通过，更可能落地的是一组针对性细则： 谁为新基础设施付费、用户账单、用水、选址与社区影响，以及大概率终结州级税收优惠。 市场影响集中在2028和2029年。弗吉尼亚与得州分别占未来两年美国数据中心需求",
+     "source": "华尔街见闻",
+     "zh": "谁能决定美国AI基建的成败？高盛点名数据中心建设关键州"
+    },
+    {
+     "title": "储气创季节新低，欧盟两周后却要禁掉第二大LNG供应来源，欧洲这个冬天靠什么撑过去",
+     "link": "https://wallstreetcn.com/articles/3788513",
+     "pubDate": "Sat, 19 Dec 2026 19:46:12 +0800",
+     "summary": "距禁令生效仅两周，欧盟将在2027年1月1日禁止进口全部俄罗斯液化天然气，长期合同也不例外；此时欧盟储气率仅56.75%，五年均值约76%。禁令与低库存正面相撞，欧洲这个冬天的真正考题是：替代气源能否及时补位，以什么价格补位。 据彭博最新报道， 俄罗斯LNG仍约每两天一船抵达欧洲，覆盖欧盟约7%的用气需求，是其第二大LNG供应来源。禁令连长期合同也不豁免，布鲁塞尔还比原计划提前一年执行。 市场尚未恐慌。欧洲基准TTF气价在每兆瓦时70欧元附近，较10月底100欧元峰值回落近三分之一，天气转暖与美国LNG创纪录到港构成缓冲。高盛Samantha Dart对一季度给出65欧元预测，但其中21欧元是",
+     "source": "华尔街见闻",
+     "zh": "储气创季节新低，欧盟两周后却要禁掉第二大LNG供应来源，欧洲这个冬天靠什么撑过去"
+    },
+    {
+     "title": "美民主党，拟在新一届国会优先推动AI监管立法",
+     "link": "https://wallstreetcn.com/articles/3788515",
+     "pubDate": "Sat, 19 Dec 2026 19:34:13 +0800",
+     "summary": "据新华社，美国国会参议院民主党领袖查克·舒默18日表示， 为人工智能（AI）设置监管护栏将是民主党在美新一届国会的“最高优先事项”，民主党计划在新一届国会履职初期推动相关立法。 舒默当天在介绍民主党新一届国会工作计划时说，民主党的参议院委员会负责人已开始研究相关立法方案， 拟在新一届国会履职后的前6个月内推动为AI设置有力的监管护栏 ，并推动限制数据中心扩张和降低电力成本等方面的立法。 舒默称，美国民众要求国会采取行动，相关立法有望获得两党支持；即使得不到共和党支持，民主党也将继续推动。这一表态意味着，AI监管在华盛顿的政策优先级明显上升，但新规能否执行仍取决于总统特朗普的态度，而他此前多次拒",
+     "source": "华尔街见闻",
+     "zh": "美民主党，拟在新一届国会优先推动AI监管立法"
     }
    ]
   },

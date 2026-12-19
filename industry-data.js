@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/20 06:12:23",
+ "generated_at": "2026/12/20 06:32:29",
  "recent_days": 7,
  "industries": [
   {
@@ -506,6 +506,22 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Treble Technologies partners with NXP to improve robotic hearing",
+     "link": "https://roboticsandautomationnews.com/2026/12/19/treble-technologies-partners-with-nxp-to-improve-robotic-hearing/109064/",
+     "pubDate": "Sat, 19 Dec 2026 22:20:43 +0000",
+     "summary": "Treble Technologies and NXP Semiconductors have announced a collaboration to help developers build robots that can recognize speech and other sounds more reliably in complex real-world environments. The initiative combines Treble’s acoustic simulation and synthetic audio data technologies with NXP’s",
+     "source": "Robotics & Automation",
+     "zh": "Treble Technologies partners with NXP to improve robotic hearing"
+    },
+    {
+     "title": "How extended-range inductive sensors can improve industrial machine reliability",
+     "link": "https://roboticsandautomationnews.com/2026/12/19/how-extended-range-inductive-sensors-can-improve-industrial-machine-reliability/109063/",
+     "pubDate": "Sat, 19 Dec 2026 22:17:45 +0000",
+     "summary": "Increasing the distance at which an inductive sensor can detect a component can give machine designers greater flexibility in sensor placement, particularly where space is limited or moving parts could strike a sensor mounted too close to them. Inductive proximity sensors are widely used in industri",
+     "source": "Robotics & Automation",
+     "zh": "How extended-range inductive sensors can improve industrial machine reliability"
+    },
+    {
      "title": "Allgon to acquire industrial wireless remote control specialist Hetronic",
      "link": "https://roboticsandautomationnews.com/2026/12/19/allgon-to-acquire-industrial-wireless-remote-control-specialist-hetronic/109058/",
      "pubDate": "Sat, 19 Dec 2026 21:47:53 +0000",
@@ -536,22 +552,6 @@ window.INDUSTRY_DATA = {
      "summary": "Industrial equipment maker Dürr and German battery cell manufacturer UniverCell have begun a six-month development partnership to test whether solvent-free electrode coating can be used to manufacture finished battery cells at an industrial scale. The program will evaluate Dürr’s X.Cellify DC dry co",
      "source": "Robotics & Automation",
      "zh": "Dürr and UniverCell test dry coating technology for battery manufacturing"
-    },
-    {
-     "title": "LEAP 3D prints rocket engine as a single component using Nikon SLM technology",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/leap-3d-prints-rocket-engine-as-a-single-component-using-nikon-slm-technology/109039/",
-     "pubDate": "Sat, 19 Dec 2026 20:59:26 +0000",
-     "summary": "Colorado-based aerospace logistics company LEAP has partnered with Nikon SLM Solutions to manufacture its Serrano rocket engine as a single metal 3D-printed component, illustrating the potential for additive manufacturing to reduce the number of parts and assembly operations involved in aerospace pr",
-     "source": "Robotics & Automation",
-     "zh": "LEAP 3D prints rocket engine as a single component using Nikon SLM technology"
-    },
-    {
-     "title": "Interview: Ador Welding’s Lajpat Yadav on the future of robotic welding in India",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/interview-ador-weldings-lajpat-yadav-on-the-future-of-robotic-welding-in-india/109038/",
-     "pubDate": "Sat, 19 Dec 2026 20:57:39 +0000",
-     "summary": "India’s ambition to become a more competitive global manufacturing center is bringing greater attention to the processes that underpin industrial production – and to the role that welding automation can play in improving productivity, quality and consistency. The country’s Make in India initiative a",
-     "source": "Robotics & Automation",
-     "zh": "Interview: Ador Welding’s Lajpat Yadav on the future of robotic welding in India"
     },
     {
      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -1346,14 +1346,6 @@ window.INDUSTRY_DATA = {
      "zh": "Doomsday is here! 5 sci-fi movies where the world actually does end"
     },
     {
-     "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
-     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A"
-    },
-    {
      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
      "pubDate": "Sat, 19 Dec 2026 05:05:00 +0000",
@@ -1458,22 +1450,6 @@ window.INDUSTRY_DATA = {
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     },
     {
-     "title": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite",
-     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
-     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
-     "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch… The post Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite"
-    },
-    {
-     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
-     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
-     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
-     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
-    },
-    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1514,14 +1490,6 @@ window.INDUSTRY_DATA = {
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
     },
     {
-     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
-     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
-     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
-     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
-    },
-    {
      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
      "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
@@ -1536,6 +1504,38 @@ window.INDUSTRY_DATA = {
      "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
      "source": "SpaceNews",
      "zh": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities"
+    },
+    {
+     "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
+     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+     "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
+    },
+    {
+     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
+     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
+     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
+    },
+    {
+     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
+     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
+    },
+    {
+     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
+     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
+     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
     }
    ]
   },
@@ -2002,6 +2002,22 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Google Pixel 11a makes a surprising appearance in an electronics store in Australia",
+     "link": "https://www.gsmarena.com/google_pixel_11a_makes_a_surprising_appearance_in_an_electronics_store_in_australia-news-75993.php",
+     "pubDate": "Sat, 19 Dec 2026 23:21:02 +0100",
+     "summary": "A Redditor walked into one of Australia's big electronics retailers, JB Hi-Fi and spotted the upcoming Google Pixel 11a on the interactive phone comparison screens scattered across the store. The picture seems to match what we've already seen from previous leaks with the slightly raised camera ring,",
+     "source": "GSMArena",
+     "zh": "Google Pixel 11a makes a surprising appearance in an electronics store in Australia"
+    },
+    {
+     "title": "Apple says its Siri team is building the ‘next generation of agents’",
+     "link": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
+     "pubDate": "Sat, 19 Dec 2026 22:11:01 +0000",
+     "summary": "Apple’s Siri team is apparently building AI agents designed to run on devices like the iPhone. In a new job listing, Apple says it is “building the next generation of agents and deploying them at the largest customer scale in the world.” more…",
+     "source": "9to5Mac",
+     "zh": "Apple says its Siri team is building the ‘next generation of agents’"
+    },
+    {
      "title": "What's the difference between a power strip and a surge protector?",
      "link": "https://www.engadget.com/2345303/surge-protector-vs-power-strip-differences/",
      "pubDate": "Sat, 19 Dec 2026 22:00:00 +0000",
@@ -2106,14 +2122,6 @@ window.INDUSTRY_DATA = {
      "zh": "Redmi Turbo 6 Max may not be called that after all"
     },
     {
-     "title": "Apple @ Work: Exhibitly turns iPhone text messages into court-ready PDFs on your Mac",
-     "link": "https://9to5mac.com/2026/12/19/exhibitly-turns-iphone-text-messages-into-court-ready-pdfs-on-your-mac/",
-     "pubDate": "Sat, 19 Dec 2026 14:25:00 +0000",
-     "summary": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect Apple devices at work. Over 45,000 organ",
-     "source": "9to5Mac",
-     "zh": "Apple @ Work: Exhibitly turns iPhone text messages into court-ready PDFs on your Mac"
-    },
-    {
      "title": "Abby’s 2026 Photo of the Year: The shot that showed me what I want to make",
      "link": "https://www.dpreview.com/opinion/abbys-photo-of-the-year-the-shot-that-showed-me-what-i-want-to-make/",
      "pubDate": "Sat, 19 Dec 2026 14:00:00 +0000",
@@ -2194,14 +2202,6 @@ window.INDUSTRY_DATA = {
      "zh": "Deal: you can get the Galaxy S26 with a £310 discount and £150 cashback"
     },
     {
-     "title": "Redmi Note 18 Pro Max has its battery capacity officially confirmed",
-     "link": "https://www.gsmarena.com/redmi_note_18_pro_max_has_its_battery_capacity_officially_confirmed-news-75987.php",
-     "pubDate": "Sat, 19 Dec 2026 05:21:01 +0100",
-     "summary": "The Redmi Note 18 series is going to be announced in China on December 22, and ahead of that the brand has already revealed that there will be a Pro Max model in the lineup. Now, Redmi has also confirmed that in total we'll be getting three new phones, the Redmi Note 18 Pro Max included. Speaking of",
-     "source": "GSMArena",
-     "zh": "Redmi Note 18 Pro Max has its battery capacity officially confirmed"
-    },
-    {
      "title": "ACR gets film processing tools, better reflection removal, improved masks and more",
      "link": "https://www.dpreview.com/news/acr-gets-film-processing-tools-better-reflection-removal-improved-masks-and-more/",
      "pubDate": "Sat, 19 Dec 2026 01:10:22 +0000",
@@ -2249,6 +2249,22 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Trump's decision to start Iran war to be probed by Senate Democrats",
+     "link": "https://seekingalpha.com/news/4684848-trumps-decision-start-iran-war-probed-by-senate-democrats?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 19 Dec 2026 17:14:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Trump's decision to start Iran war to be probed by Senate Democrats"
+    },
+    {
+     "title": "Vance booed by Republican activists as 2028 shadow campaign heats up",
+     "link": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+     "pubDate": "Sat, 19 Dec 2026 22:08:57 GMT",
+     "summary": "Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs",
+     "source": "Financial Times",
+     "zh": "Vance booed by Republican activists as 2028 shadow campaign heats up"
+    },
     {
      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
@@ -2386,28 +2402,12 @@ window.INDUSTRY_DATA = {
      "zh": "Battle of the bots: SpaceX's Grok Bot wins early AI agent ranking over Meta's Muse"
     },
     {
-     "title": "FAA looking at greater AI role for air traffic control: report",
-     "link": "https://seekingalpha.com/news/4684844-faa-looking-greater-ai-role-air-traffic-control?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 19 Dec 2026 10:26:23 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "FAA looking at greater AI role for air traffic control: report"
-    },
-    {
      "title": "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here’s what may be on the table",
      "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
      "pubDate": "Sat, 19 Dec 2026 14:30:01 GMT",
      "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
      "source": "CNBC",
      "zh": "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here’s what may be on the table"
-    },
-    {
-     "title": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
-     "link": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
-     "pubDate": "Sat, 19 Dec 2026 14:00:00 GMT",
-     "summary": "Vice-president and secretary of state lay groundwork for a potential run while holding key positions in the unpopular administration",
-     "source": "Financial Times",
-     "zh": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up"
     },
     {
      "title": "从一吨纸板到一条鱼 银行也关心企业的碳排放",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/20 07:31:58",
+ "generated_at": "2026/12/20 07:39:12",
  "recent_days": 7,
  "industries": [
   {
@@ -1754,12 +1754,52 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾",
-     "link": "https://www.ithome.com/1/044/639.htm",
-     "pubDate": "Sat, 19 Dec 2026 23:11:04 GMT",
-     "summary": "IT之家 12 月 20 日消息，据外媒 NPR 报道，美国联邦航空管理局（FAA）一名空中交通管制员 Michael Rejent 近期通过举报人渠道，向美国国会公开批评航空管理局强推的 SMART 人工智能系统效能不佳。 根据披露文件，Michael Rejent 称 SMART 系统给出的建议经常与当地资深专业人员的判断相矛盾，导致一线空管人员难以判断应该采纳哪种方案，并增加了工作中的困惑。 Rejent 的律师在披露文件中表示，Rejent 并不否认 SMART 系统可能具有一定价值，但他认为， FAA 以仓促的方式部署该系统，导致一线空管人员面临更多困惑和额外工作，反而增加了航空出行",
+     "title": "美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元",
+     "link": "https://www.ithome.com/1/044/646.htm",
+     "pubDate": "Sat, 19 Dec 2026 23:30:11 GMT",
+     "summary": "IT之家 12 月 20 日消息，据路透社报道，美国《新闻周刊》（Newsweek）当地时间周四在曼哈顿联邦法院对 OpenAI 提起拟议集体诉讼，指控该公司未经授权使用其新闻作品训练大语言模型。 围绕 AI 模型训练使用受版权保护的内容这一问题，版权所有者已发起数十起诉讼，而本案是首起由新闻机构针对 AI 训练提起的集体诉讼。如果法院批准其集体诉讼资格， 多家媒体的索赔请求有望合并审理，赔偿金额也可能随之大幅增加。 去年，Anthropic 斥资 15 亿美元 （IT之家注：现汇率约合 100.65 亿元人民币） ，与一批因 AI 训练问题对其提起集体诉讼的作家达成和解，创下美国版权法史上已",
      "source": "IT之家",
-     "zh": "AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾"
+     "zh": "美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元"
+    },
+    {
+     "title": "Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”",
+     "link": "https://www.ithome.com/1/044/645.htm",
+     "pubDate": "Sat, 19 Dec 2026 23:28:25 GMT",
+     "summary": "IT之家 12 月 20 日消息，据外媒 The Information 报道，Anthropic 在当地时间周五进一步限制了旗下 AI 助手 Claude 帮助用户研究如何训练自有大语言模型（LLM）的能力，随即引发依赖 Anthropic 技术的 AI 初创公司、投资者和研究人员不满。 批评者认为，Anthropic 此举可能损害市场竞争，并质疑相关限制能否真正提升 AI 安全性。投资人 Sarah Guo 将这一做法形容为“过河拆桥”（ladder-pulling），认为 Anthropic 在自身发展后收紧技术支持。 Anthropic 联合创始人兼负责任扩展事务负责人 Sam McC",
+     "source": "IT之家",
+     "zh": "Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”"
+    },
+    {
+     "title": "IT早报 1220：尊界刹车踏板调查结果出炉三大车型全部召回；顺丰同城回应王自如订单遭掉包；微软确认推进 Win11 优化；27.88 万元起新蔚来 ET5T 发布...",
+     "link": "https://www.ithome.com/1/044/644.htm",
+     "pubDate": "Sat, 19 Dec 2026 23:28:03 GMT",
+     "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 20 日星期日，今天的重要科技资讯有： 1. 尊界 V800 汽车制动踏板总成支架断裂问题调查情况公布：结构强度设计存在问题 ，断裂的主要原因是，尊界 V800 制动踏板总成基于同平台其他车型方案进行修改，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。>> 查看详情 2. 顺丰同城回应“王自如团队同城急送订单遭掉包”：同一地点两单同时取件导致错送、物品已找回 王自如称团队通过同城急送寄出的相机、手机等物品，收件人收到的却是台式机电源线。顺丰同城回应系同地点两单同时取件导致错送，物品已找回将送往正确",
+     "source": "IT之家",
+     "zh": "IT早报 1220：尊界刹车踏板调查结果出炉三大车型全部召回；顺丰同城回应王自如订单遭掉包；微软确认推进 Win11 优化；27.88 万元起新蔚来 ET5T 发布..."
+    },
+    {
+     "title": "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”",
+     "link": "https://www.ithome.com/1/044/643.htm",
+     "pubDate": "Sat, 19 Dec 2026 23:24:06 GMT",
+     "summary": "IT之家 12 月 20 日消息，在 AI 技术突飞猛进、展现出巨大潜力的同时，越来越多的人发出警告，称这些系统可能在不久的将来迅速脱离人类的控制。如今，谷歌旗下 AI 实验室 DeepMind 的一名核心成员也加入了呼吁放缓 AI 研发步伐的行列。 尼尔 · 南达（Neel Nanda）此前是 DeepMind 可解释性研究团队的成员，该团队主要研究 AI 模型的“思维”机制，目标之一是在 AI 的异常行为酿成严重后果之前及时发现问题。如今，南达已辞去职务，希望借此唤起外界对 AI 技术日益加剧的风险的关注。 南达当地时间 12 月 18 日在《卫报》撰文称：“AI 发展得太快了。我认为，可",
+     "source": "IT之家",
+     "zh": "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”"
+    },
+    {
+     "title": "智能家居厂商 Shelly 云端服务遭黑客攻击，平台用户账号数据库遭泄露",
+     "link": "https://www.ithome.com/1/044/642.htm",
+     "pubDate": "Sat, 19 Dec 2026 23:22:21 GMT",
+     "summary": "IT之家 12 月 20 日消息，智能家居厂商 Shelly 发布公告，称其云端服务 Shelly Cloud 遭遇网络攻击，攻击者可能获取了用户电子邮箱地址以及 Shelly 设备的 IP 地址。 ▲ Shelly 的摄像头产品 综合 Shelly 安全通报，一名身份不明的攻击者于 2026 年 12 月 17 日侵入了公司部分 IT 基础设施，相关设施用于运行 Shelly Cloud 云服务。公司在发现攻击后，于当天及时阻断了未经授权的访问。不过，在此之前， 攻击者已经获得了 Shelly Cloud 账户数据库备份的访问权限 。 此次事件导致 Shelly Cloud 云服务、Shel",
+     "source": "IT之家",
+     "zh": "智能家居厂商 Shelly 云端服务遭黑客攻击，平台用户账号数据库遭泄露"
+    },
+    {
+     "title": "魅族 5G 新设备入网：万志强确认为魅族小方块，Powered by FlymeAIOS",
+     "link": "https://www.ithome.com/1/044/641.htm",
+     "pubDate": "Sat, 19 Dec 2026 23:21:46 GMT",
+     "summary": "IT之家 12 月 20 日消息，魅族新设备近日完成入网， 相关页面显示其支持 5G 。前星纪魅族中国区 CMO 万志强回应称， 新机为魅族小方块，5G Powered by FlymeAIOS，快量产了 。 参考IT之家此前报道， 在 9 月 2 日的腾讯 WorkBuddy 生态发布会上，魅族 AI 小方块概念机亮相 。据介绍，魅族 AI 小方块概念机搭载基于原生 AI 的 Flyme AIOS，通过深度融合智能交互与 WorkBuddy 云端 AI 工作台核心能力，带来全新 AI 协同办公体验。 另外， 魅族在今年 1 月的 2026 魅友新春会中 公布了魅族 22 Next“AI 小方",
+     "source": "IT之家",
+     "zh": "魅族 5G 新设备入网：万志强确认为魅族小方块，Powered by FlymeAIOS"
     },
     {
      "title": "照镜子，回看40年前日本厢式车的场景化造车",
@@ -1770,44 +1810,12 @@ window.INDUSTRY_DATA = {
      "zh": "照镜子，回看40年前日本厢式车的场景化造车"
     },
     {
-     "title": "对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相",
-     "link": "https://www.ithome.com/1/044/638.htm",
-     "pubDate": "Sat, 19 Dec 2026 23:07:05 GMT",
-     "summary": "IT之家 12 月 20 日消息，当地时间 2026 年 12 月 17 日，General Reasoning 公司发布了一款复古风格的 AI 聊天演示应用 ChatY2K。该应用采用一个拥有 200 亿参数的模型，据该公司介绍，其知识截止日期为 1999 年 12 月 31 日。按设计，它对 21 世纪发生的事情应该一无所知。 据IT之家了解，ChatY2K 的底层模型名为 Relic-Y2K-20B-Chat，隶属于该公司全新推出的 Relic 系列。General Reasoning 表示，将通过 GR API 提供这款系列中规模最小的模型，同时在 Hugging Face 上开放模型",
-     "source": "IT之家",
-     "zh": "对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相"
-    },
-    {
-     "title": "大神用 Rust 从零编写 Linux 平台第三方战网客户端 OpenBattlenet：支持《魔兽世界》自动登录、还能语音聊天",
-     "link": "https://www.ithome.com/1/044/637.htm",
-     "pubDate": "Sat, 19 Dec 2026 23:00:44 GMT",
-     "summary": "IT之家 12 月 20 日消息，GE-Proton 和 Nobara Linux 开发者 Thomas Crider 现已推出开源项目 OpenBattlenet（openbnet），这是一款专为 Linux 系统打造的原生暴雪战网第三方客户端，旨在替换暴雪官方 Battle.net 桌面启动器，让 Linux 用户无需运行 Windows 版客户端即可下载、安装和更新暴雪游戏。 据介绍，OpenBattlenet 完全使用 Rust 语言从零编写，能够直接与暴雪的内容分发基础设施通信，支持下载、安装及更新游戏。不过，游戏本身仍然需要通过 umu-launcher 和 Proton 运行，以",
-     "source": "IT之家",
-     "zh": "大神用 Rust 从零编写 Linux 平台第三方战网客户端 OpenBattlenet：支持《魔兽世界》自动登录、还能语音聊天"
-    },
-    {
      "title": "具身公司的下一轮融资悬了",
      "link": "https://www.huxiu.com/article/4912800.html?f=rss",
      "pubDate": "Sun, 20 Dec 2026 07:00:03 +0800",
      "summary": "出品 | 虎嗅科技组 作者 | 易玉琴 编辑 | 苗正卿 头图 | 视觉中国 上半年最热的时候，一位刚从大厂出来创业的机器人CEO，一周内拒绝了三家头部VC的约见：&ldquo;额度已经超募了，下一轮再聊。&rdquo; 那段时间，他最常做的事情，是在几份TS （投资意向书） 之间反复比价，盘算如何用更少的股权稀释，换来更高的账面估值。 几个月后，当他启动新一轮融资，再次拨通那些熟悉的电话时，得到的回复却几乎一样：&ldquo;赛道我们还在看，不过今年出手节奏放慢了。&rdquo; 这样的落差并非孤例。上半年的融资狂潮，迅速推高了头部公司的估值。据虎嗅统计，剔除宇树、优必选等已上市企业后，国内",
      "source": "虎嗅",
      "zh": "具身公司的下一轮融资悬了"
-    },
-    {
-     "title": "为躲避《GTA 6》更新断网一个月，PS5 玩家突然收到“游戏将在 15 分钟后到期”提示",
-     "link": "https://www.ithome.com/1/044/636.htm",
-     "pubDate": "Sat, 19 Dec 2026 22:54:01 GMT",
-     "summary": "IT之家 12 月 20 日消息，支持实体版游戏的玩家一直认为，消费者对数字版游戏的所有权是有条件的。如今，距离《GTA 6》PS5 版发售已过去一个月，围绕 PlayStation 商店数字版游戏授权机制的争议再度浮现。一名 Reddit 用户为了避免游戏自动更新，一直让主机处于离线状态，却突然收到警告，提示自己可能很快就无法继续游玩这款游戏。 Reddit 用户 Pizzapplepine 当地时间 12 月 19 日发帖称，在安装《GTA 6》首日补丁后，便断开了 PS5 的网络连接。近日，他突然收到一条系统提示，称“此游戏或应用将在 15 分钟后到期”。 这名玩家随后将主机重新联网，完",
-     "source": "IT之家",
-     "zh": "为躲避《GTA 6》更新断网一个月，PS5 玩家突然收到“游戏将在 15 分钟后到期”提示"
-    },
-    {
-     "title": "苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局",
-     "link": "https://www.ithome.com/1/044/635.htm",
-     "pubDate": "Sat, 19 Dec 2026 22:49:10 GMT",
-     "summary": "IT之家 12 月 20 日消息，苹果位于美国加利福尼亚州库比蒂诺的 Siri 团队本周发布一则招聘信息截图，显示苹果公司正在寻求“机器学习研究工程师：Siri 智能体建模”（Machine Learning Research Engineer, Siri Agent Modeling）。 苹果在招聘介绍中表示， 入职人员将参与定义 AI 模型如何理解用户请求、进行推理并完成任务，为全球数十亿用户提供服务 。相关工作不仅涉及训练能够执行任务的大语言模型，还需要进一步优化模型的运行速度和效率，使其能够直接在设备本地运行。 从招聘描述来看，这似乎是一项面向未来的技术研发项目，并非苹果目前已经公开推",
-     "source": "IT之家",
-     "zh": "苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局"
     },
     {
      "title": "Don't Pay Claude API Rates",
@@ -1960,14 +1968,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：水姐 去年冬天，我基本都在家里养伤；今年秋冬，却去了很多地方，印象最深的就是巴黎的深秋，前脚刚去，后脚就发生了暴乱。非常紧迫混乱的行程中，在巴黎圣母院和雨果故居门口，我也是驻足了很久的。因为上一次去，巴黎圣母院还包着伤口，这次虽然好了，但巴黎又受伤了…… 联系现在此刻，法国导演弗雷德·卡瓦耶执导的新版《悲惨世界》上映两周多了。这部洗去了所有音乐剧咏叹调、全长178分钟的冷峻写实电影，虽然拿下了8.3的豆瓣高分，首日排片却仅有5.5%，首日票房不过寥寥155万元。 后来几天，随着大片上映，雨果笔下那群衣衫褴褛的19世纪苦命人，更是被挤到了清晨与午夜的零星",
      "source": "虎嗅",
      "zh": "悲惨世界"
-    },
-    {
-     "title": "Epic 喜加一：《1000xRESIST》游戏免费领取",
-     "link": "https://www.ithome.com/1/044/633.htm",
-     "pubDate": "Sat, 19 Dec 2026 16:05:13 GMT",
-     "summary": "IT之家 12 月 20 日消息，Epic 今日送出的游戏是《1000xRESIST》， 限免截至 12 月 21 日 0:00 。 领取链接： 《1000xRESIST》 IT之家附《1000xRESIST》游戏简介： 《1000xRESIST》是一款扣人心弦的科幻冒险游戏。故事发生的年代不详；一场由外星入侵引发的疫病，将人类困在了地下。你名为“观察者”（Watcher），始终尽职尽责地侍奉着“全母”（ALLMOTHER）—— 直到某一天，你发现了一个足以颠覆一切的惊人秘密。",
-     "source": "IT之家",
-     "zh": "Epic 喜加一：《1000xRESIST》游戏免费领取"
     },
     {
      "title": "Q&A with Axa CEO Thomas Buberl on AI&apos;s impact on his insurance company and the insurance industry, why using Chinese models may become \"unavoidable\", and more (Lee Harris/Financial Times)",
@@ -2250,12 +2250,28 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火",
+     "link": "https://finance.eastmoney.com/news/11233,202612203959799132.html",
+     "pubDate": "Sun, 20 Dec 2026 07:29:06 +0800",
+     "summary": "伊朗伊斯兰革命卫队海军19日发表声明说，当天霍尔木兹海峡又有两艘“违规”油轮发生爆炸并起火，当天涉事油轮已达4艘。 声明说，这两艘油轮在霍尔木兹海峡东部进行船对船原油转运作业时发生爆炸。 声明还说，伊方对海上违规行为采取的应对行动“将不限于违规行为发生地点”，不受地理范围限制。（新华社） （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火"
+    },
+    {
      "title": "AI巨头传来大消息！Anthropic等将纳入纳斯达克100指数",
      "link": "https://stock.eastmoney.com/news/11228,202612193959771451.html",
      "pubDate": "Sun, 20 Dec 2026 07:25:49 +0800",
      "summary": "万亿AI巨头 Anthropic 有新消息。 当地时间周五（12月18日）， Anthropic 股价直线拉升，最终 收涨12.78% ，单日市值增长超2300亿美元， 总市值突破2万亿美元 ，创上市以来新高。 消息面上， 纳斯达克 交易所近日公布的年度重组结果显示， Anthropic 、 通用汽车 、希尔顿全球、 金佰利 和Medline等五家公司 将被纳入 纳斯达克 100指数 ，调整将于12月21日（下周一）美股开盘前正式生效。有投行预测，跟踪 纳斯达克 100指数的基金预计将被动买入近200亿美元Anthropic股票。 除指数纳入利好外，市场对Anthropic下一代 人工智能 模",
      "source": "东方财富股票",
      "zh": "AI巨头传来大消息！Anthropic等将纳入纳斯达克100指数"
+    },
+    {
+     "title": "美股重要调整，明起生效",
+     "link": "https://finance.eastmoney.com/news/11228,202612203959799042.html",
+     "pubDate": "Sun, 20 Dec 2026 07:25:02 +0800",
+     "summary": "据美国 纳斯达克 交易所近日公布的 纳斯达克 100指数年度重组结果， Anthropic 、 通用汽车 、希尔顿全球、 金佰利 和Medline 五家公司将被纳入，调整将于 12月21日美股开盘前正式生效 。 纳斯达克 表示，此次纳入 Anthropic 依据 “快速纳入”条款 实施。该条款为符合资格的新上市公司开辟加速通道，最快上市15个交易日后即可跻身指数。 Anthropic 于11月19日在纳斯达克挂牌。此前， SpaceX 在今年6月挂牌，随后借助同一规则于7月加入纳斯达克100指数。 纳斯达克100指数追踪在纳斯达克上市的100家最大非金融公司，全球有超过200只投资产品跟踪，挂",
+     "source": "东方财富股票",
+     "zh": "美股重要调整，明起生效"
     },
     {
      "title": "中东，突发！多国联军，发动袭击！",
@@ -2280,22 +2296,6 @@ window.INDUSTRY_DATA = {
      "summary": "1 非洲有个小国家叫马拉维。 马拉维有约1700万人使用一种叫齐切瓦的语言。一位当地小企业主莫约希望用自己的母语查询化肥补贴和 医疗服务 信息，但几乎没有AI能够回应她的话。 像莫约这样的人有多少？据世界 银行 估计，全球约有 40亿人 所说的语言，至今还缺乏训练高质量 人工智能 模型所需的语料。 当一些国家已经在讨论超级智能是否可能超越人类时，另一些国家的民众还在等待 人工智能 听懂自己的母语。 2 “发达国家和发展中国家的关注焦点高度分化。”12月19日下午，外交部长王毅在上海举行的世界 人工智能 合作组织理事会首次全体会议上说。 怎样分化？一部分国家担心人工智能发展得太快，人类来不及驾驭",
      "source": "东方财富股票",
      "zh": "上观时评 | AI时代，谁能在发达国家和发展中国家间架起一座桥？"
-    },
-    {
-     "title": "霍尔木兹海峡，传来新消息",
-     "link": "https://finance.eastmoney.com/news/11798,202612203959798668.html",
-     "pubDate": "Sun, 20 Dec 2026 07:12:59 +0800",
-     "summary": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火 新华社德黑兰12月19日电（记者刁慧琳沙达提） 伊朗伊斯兰革命卫队海军19日发表声明说，当天霍尔木兹海峡又有两艘“违规”油轮发生爆炸并起火，当天涉事油轮已达4艘。 声明说，这两艘油轮在霍尔木兹海峡东部进行船对船原油转运作业时发生爆炸。 声明还说，伊方对海上违规行为采取的应对行动“将不限于违规行为发生地点”，不受地理范围限制。 革命卫队海军当天早些时候发表声明说，两艘油轮在经霍尔木兹海峡未经许可的航线通行时触雷爆炸并起火，事发地点分别位于阿曼盖奈姆岛以北和霍尔木兹海峡东部水域。 沙特主导联军称打击也门胡塞武装控制的 港口 新华社利雅得12月19日电",
-     "source": "东方财富股票",
-     "zh": "霍尔木兹海峡，传来新消息"
-    },
-    {
-     "title": "Claude iOS应用部分用户无法通过苹果账号登录",
-     "link": "https://finance.eastmoney.com/news/1354,202612203959798232.html",
-     "pubDate": "Sun, 20 Dec 2026 07:07:07 +0800",
-     "summary": "当地时间12月19日，Claude状态页面显示，其iOS应用的“通过Apple登录”功能出现故障，导致部分用户登录失败。目前 Anthropic 仍在调查此问题，并表示多次尝试通常可以成功。通过浏览器访问claude.ai并使用Apple账号登录不受影响。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "Claude iOS应用部分用户无法通过苹果账号登录"
     },
     {
      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
@@ -2418,6 +2418,14 @@ window.INDUSTRY_DATA = {
      "zh": "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here’s what may be on the table"
     },
     {
+     "title": "从一吨纸板到一条鱼 银行也关心企业的碳排放",
+     "link": "http://www.eeo.com.cn/2026/1219/1132829.shtml",
+     "pubDate": "Sat, 19 Dec 2026 21:23:51 +0800",
+     "summary": "从一条鱼到一个纸箱，再到新能源材料工厂……各行各业都在推进绿色转型。作为资金提供方的银行，也开始关心企业的碳排放了。",
+     "source": "经济观察网",
+     "zh": "从一吨纸板到一条鱼 银行也关心企业的碳排放"
+    },
+    {
      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
      "link": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
      "pubDate": "Sat, 19 Dec 2026 13:00:01 GMT",
@@ -2434,12 +2442,28 @@ window.INDUSTRY_DATA = {
      "zh": "12月19日晚间央视新闻联播要闻集锦"
     },
     {
+     "title": "XT-6之外，萨洛蒙下一阶段增长靠什么？",
+     "link": "http://www.eeo.com.cn/2026/1219/1132810.shtml",
+     "pubDate": "Sat, 19 Dec 2026 20:10:00 +0800",
+     "summary": "在跑鞋业务上，萨洛蒙下一步的发力方向是构建覆盖多场景的跑鞋产品矩阵，形成越野跑、路跑、砾石跑等全地形跑步并线推进的布局。此外，萨洛蒙将服饰定为第二增长曲线。",
+     "source": "经济观察网",
+     "zh": "XT-6之外，萨洛蒙下一阶段增长靠什么？"
+    },
+    {
      "title": "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus",
      "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
      "pubDate": "Sat, 19 Dec 2026 12:00:01 GMT",
      "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
      "source": "CNBC",
      "zh": "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus"
+    },
+    {
+     "title": "谷歌DeepMind团队负责人突然辞职，“AI模型越来越善于欺骗”，迫切需要放慢开发并加快安全研究",
+     "link": "http://www.eeo.com.cn/2026/1219/1132808.shtml",
+     "pubDate": "Sat, 19 Dec 2026 19:52:22 +0800",
+     "summary": "中新经纬12月19日电 又一名谷歌工程师因担忧人工智能安全而辞职。 X平台截图 当地时间12月18日，谷歌DeepMind机制可解释性团队负责人Neel Nanda在X平台发文称，已从谷歌辞职，将加入METR_Evals，从事嵌入式对齐评估工作。 Neel Nanda表示：“我领导可解释性团队三年。我认为这个...",
+     "source": "经济观察网",
+     "zh": "谷歌DeepMind团队负责人突然辞职，“AI模型越来越善于欺骗”，迫切需要放慢开发并加快安全研究"
     },
     {
      "title": "谁能决定美国AI基建的成败？高盛点名数据中心建设关键州",
@@ -2464,30 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "据新华社，美国国会参议院民主党领袖查克·舒默18日表示， 为人工智能（AI）设置监管护栏将是民主党在美新一届国会的“最高优先事项”，民主党计划在新一届国会履职初期推动相关立法。 舒默当天在介绍民主党新一届国会工作计划时说，民主党的参议院委员会负责人已开始研究相关立法方案， 拟在新一届国会履职后的前6个月内推动为AI设置有力的监管护栏 ，并推动限制数据中心扩张和降低电力成本等方面的立法。 舒默称，美国民众要求国会采取行动，相关立法有望获得两党支持；即使得不到共和党支持，民主党也将继续推动。这一表态意味着，AI监管在华盛顿的政策优先级明显上升，但新规能否执行仍取决于总统特朗普的态度，而他此前多次拒",
      "source": "华尔街见闻",
      "zh": "美民主党，拟在新一届国会优先推动AI监管立法"
-    },
-    {
-     "title": "泡泡玛特美国首家旗舰店来了！段永平现身 此前曾多次加仓其股票",
-     "link": "https://finance.eastmoney.com/news/1345,202612193959767468.html",
-     "pubDate": "Sat, 19 Dec 2026 19:13:44 +0800",
-     "summary": "当地时间12月18日， 泡泡玛特 第五大道旗舰店在美国纽约正式开业，这也是在美首家旗舰店。知名投资人段永平现身开业现场，与 泡泡玛特 创始人王宁共同参与剪彩仪式。截至目前， 泡泡玛特 已在美国开设超过100家门店，并将在明年继续加强品牌在美洲市场的影响力。 泡泡玛特供图 作为持续看好泡泡玛特的投资人，段永平年内多次加仓，并数度发表相关看多观点。 据港交所披露，今年5月25日，段永平 举牌 泡泡玛特，通过旗下H&H以约150港元/股买入982.32万股，持股比例升至5%以上；此后继续增持，9月1日增持100万股后比例由7.94%升至8.01%，持股约1.067亿股，为仅次于创始人王宁的第二大权益",
-     "source": "东方财富资讯",
-     "zh": "泡泡玛特美国首家旗舰店来了！段永平现身 此前曾多次加仓其股票"
-    },
-    {
-     "title": "美国住房短缺是个伪命题？两年盖出了够745万人住的房子，人口只增162万",
-     "link": "https://wallstreetcn.com/articles/3788511",
-     "pubDate": "Sat, 19 Dec 2026 19:09:22 +0800",
-     "summary": "美国房地产行业多年来一直宣称“住房短缺”，但这一说法正面临一组数字的反驳：2025至2026两年间，美国住房存量净增近300万套，按平均每套2.5人计算，足以容纳约745万人；而同期美国人口只增加了162万。 美国人口普查局12月17日公布的估计显示，截至2026年7月1日的12个月里，美国人口仅增长0.15%，即50.79万人，至3.4229亿人；净国际移民（迁入人数减迁出人数）数十年来首次转负，为-2.8万人。 人口增长接近停滞的同时，供应仍在快速累积：2027年美国住房存量预计再增约140万套，而人口预计只增18.2万人。 Wolf Street创始人Wolf Richter在最新文章中",
-     "source": "华尔街见闻",
-     "zh": "美国住房短缺是个伪命题？两年盖出了够745万人住的房子，人口只增162万"
-    },
-    {
-     "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
-     "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
-     "pubDate": "Sat, 19 Dec 2026 11:00:00 GMT",
-     "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
-     "source": "Financial Times",
-     "zh": "Iran stand-off threatens to derail US defence bill for first time in 65 years"
     }
    ]
   },

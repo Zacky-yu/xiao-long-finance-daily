@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/19 18:29:56",
+ "generated_at": "2026/12/19 18:49:46",
  "recent_days": 7,
  "industries": [
   {
@@ -399,7 +399,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 16:00:03 +0000",
      "summary": "For decades, semiconductor innovation followed a relatively predictable trajectory: shrink transistors, increase transistor density, and improve performance while reducing power consumption. Artificial intelligence is fundamentally changing this equation. Although advanced transistor architectures r",
      "source": "SemiWiki",
-     "zh": "超越摩尔定律：IEDM 2026 上的新兴人工智能计算架构"
+     "zh": "超越摩尔定律：IEDM 2026 上的人工智能计算新兴架构"
     },
     {
      "title": "Worries About UMTS",
@@ -807,7 +807,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 21:03:48 +0000",
      "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
      "source": "TechCrunch Transport",
-     "zh": "大众分拆公司 Scout Motors 将为美国市场生产越野奥迪"
+     "zh": "大众汽车分拆公司 Scout Motors 将为美国市场生产越野奥迪"
     },
     {
      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
@@ -935,7 +935,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 19 Dec 2026 02:05:10 +0000",
      "summary": "When most people hear the phrase “5-star safety rating,” they picture a showroom window sticker or a crash-test dummy colliding with a barrier. Physical crashworthiness is certainly a critical foundation of safety—and 100% of Waymo’s commercial fleet is built on vehicle platforms awarded top ratings",
      "source": "CleanTechnica",
-     "zh": "超越碰撞测试：“五星级安全组织”的实际含义"
+     "zh": "超越碰撞测试：成为“五星级安全组织”的实际意义"
     },
     {
      "title": "Sierra Club Condemns Trump Administration’s Weakened Pollution Standards for Heavy-Duty Trucks",
@@ -1167,7 +1167,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 15:45:08 +0000",
      "summary": "A relatively small China-Sweden biotech pulled off an impressive feat in the span of six days this month: signing two sprawling pharma alliances that could pay out as much as $8.7 billion in biobucks across ...",
      "source": "Endpoints News",
-     "zh": "中国-瑞典 siRNA 生物技术公司在六天内获得 $8.7B 生物币的背后"
+     "zh": "中国-瑞典 siRNA 生物技术在六天内获得 $8.7B 生物币的背后"
     },
     {
      "title": "CDC director announces some laid-off employees are returning to agency",
@@ -1263,7 +1263,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 17:48:09 +0000",
      "summary": "A type of cell-based cancer therapy using CAR-engineered type 1 conventional dendritic cells triggered a broad immune response against solid tumors in preclinical models, without evidence of side effects or treatment resistance. The post CAR-DC1 Therapy Triggers Broad Immune Response Against Solid T",
      "source": "GEN",
-     "zh": "CAR-DC1 疗法触发小鼠针对实体瘤的广泛免疫反应"
+     "zh": "CAR-DC1 疗法引发针对小鼠实体瘤的广泛免疫反应"
     },
     {
      "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
@@ -1439,7 +1439,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 02:17:01 +0000",
      "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
      "source": "Spaceflight Now",
-     "zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达发射台上"
+     "zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达州发射台上"
     },
     {
      "title": "NASA Shares Details of its Moon Base Buildout Plan",
@@ -1463,7 +1463,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
      "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch… The post Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "阿丽亚娜 6 号取消了与 MetOp-SGB1 气象卫星一起发射的计划"
+     "zh": "阿丽亚娜 6 取消了与 MetOp-SGB1 气象卫星一起发射的计划"
     },
     {
      "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
@@ -1479,7 +1479,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
      "summary": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared ",
      "source": "SpaceNews",
-     "zh": "与 Rei Goffer 一起使用空间来修正天气预报"
+     "zh": "与 Rei Goffer 一起利用空间来修正天气预报"
     },
     {
      "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
@@ -1754,6 +1754,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "A look at Micron&apos;s planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)",
+     "link": "https://www.techmeme.com/261219/p9#a261219p9",
+     "pubDate": "Sat, 19 Dec 2026 05:35:01 -0500",
+     "summary": "CNBC : A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment &nbsp; &mdash;&nbsp; An abandoned Nestl&eacute; factory in upstate New York, roughly 90 miles south of the Canadian border by car &he",
+     "source": "Techmeme",
+     "zh": "美光科技计划在纽约州锡拉丘兹附近建造价值 100B 美元的巨型工厂，旨在雇用 9,000 名员工，尽管全国范围内存在反人工智能情绪，但该工厂在当地广受欢迎 (CNBC)"
+    },
+    {
      "title": "为什么百万级豪车，会在一个成熟零部件上出问题？",
      "link": "https://www.huxiu.com/article/4914920.html?f=rss",
      "pubDate": "Sat, 19 Dec 2026 18:14:47 +0800",
@@ -1984,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "做户外园艺类目，美国站半托管起量中，月备货预算约35万人民币，旺季前用Temu站内广告加Google Shopping投放，CPA从9美元涨到14美元，库存周转从28天拉到52天，广告费月烧约2.8万美元。已经试过砍低效词、把出价降20%、把主推SKU从12个收到5个，CPA只回到12美元左右，但备货已经压在海外仓。现在卡在继续补货冲量还是先停投清库存，判断标准该怎么定？",
      "source": "白鲸出海",
      "zh": "Temu美国半托管备货压货，广告CPA涨到14美元还该继续备吗？"
-    },
-    {
-     "title": "PE firm Haveli Investments agrees to acquire and take private Montreal-based Tecsys, which sells healthcare and distribution supply chain software, for ~$621M (Josh Scott/BetaKit)",
-     "link": "https://www.techmeme.com/261219/p6#a261219p6",
-     "pubDate": "Sat, 19 Dec 2026 02:05:00 -0500",
-     "summary": "Josh Scott / BetaKit : PE firm Haveli Investments agrees to acquire and take private Montreal-based Tecsys, which sells healthcare and distribution supply chain software, for ~$621M &nbsp; &mdash;&nbsp; After nearly 30 years as a public company, Montr&eacute;al technology business Tecsys has struck ",
-     "source": "Techmeme",
-     "zh": "私募股权公司 Haveli Investments 同意以约 6.21 亿美元的价格收购并收购总部位于蒙特利尔的 Tecsys，该公司销售医疗保健和分销供应链软件（Josh Scott/BetaKit）"
     }
    ]
   },
@@ -2167,7 +2167,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 22:17:42 +0000",
      "summary": "The rest of the world, minus North America and Europe, of course.",
      "source": "Android Authority",
-     "zh": "OnePlus 16R 可能是世界其他地区与中国的 OnePlus Turbo 7 Pro 相遇的方式"
+     "zh": "OnePlus 16R 可能是世界其他地区与中国 OnePlus Turbo 7 Pro 的相遇"
     },
     {
      "title": "Samsung prepares fresh Galaxy Store warnings for apps from unverified developers",
@@ -2266,28 +2266,28 @@ window.INDUSTRY_DATA = {
      "zh": "历史8轮复盘：A股市场底还有多远？"
     },
     {
+     "title": "昔日百亿私募“停兑”？知情人士：涉嫌违法线索已移交公安机关",
+     "link": "https://simujigou.eastmoney.com/news/11065,202612193959764549.html",
+     "pubDate": "Sat, 19 Dec 2026 18:16:34 +0800",
+     "summary": "昔日百亿级私募友山私募基金管理有限公司（简称“友山私募”）旗下产品兑付问题，近日备受关注。 百胜智能 近日发布公告称，公司一笔 5240万元 自有资金现金管理投资出现兑付风险，公司已成立专项小组，后续将根据进展情况履行信息披露义务，这笔投资的管理人为友山私募。 多位投资者近期也向记者透露，友山私募旗下多只本应在上半年兑付的产品至今仍未兑付。 对此，友山私募在兑付方案中解释称，公司在产品运作中增加了信用债发行主体的选择，并提高了杠杆比率和质押式债券逆回购的交易占比。底层资产的久期与投资者流动性需求出现错配，导致近期基金赎回款项无法按期支付的情形。投资者提供的资料也显示，截至三季度末，友山私募旗下",
+     "source": "东方财富资讯",
+     "zh": "昔日百亿私募“停兑”？知情人士：涉嫌违法线索已移交公安机关"
+    },
+    {
+     "title": "光模块领域“小巨人”下周申购！这些股即将解禁",
+     "link": "https://stock.eastmoney.com/news/11134,202612193959764267.html",
+     "pubDate": "Sat, 19 Dec 2026 18:11:00 +0800",
+     "summary": "下一周解禁市值 392亿元 。 下周2只新股申购 根据发行安排，下周暂有2只新股申购。 下周二可申购 宇隆科技 ，下周三可申购 鑫巨宏 ，下周即将发行新股合计募资金额为 18.49亿元 。 宇隆科技 专注于新型 半导体 显示 面板 领域的智能控制卡及精密功能器件相关产品的研发、生产及销售，致力于成为智能控制领域最有价值的企业。 该股发行日期为12月22日，申购代码为301698，拟公开发行A股1.29亿股，其中网上初始发行1549.20万股，预计募资 10.87亿元 ，募资主要投向合肥宇隆生产基地项目、补充流动资金、重庆宇隆二期项目等。 宇隆科技 2023—2025年净利润分别为7572.08",
+     "source": "东方财富资讯",
+     "zh": "光模块领域“小巨人”下周申购！这些股即将解禁"
+    },
+    {
      "title": "华尔街旧交易法则集体失灵！逢低买入股票、追科技不赚钱，黄金、美债避险也失灵了",
      "link": "https://wallstreetcn.com/articles/3788509",
      "pubDate": "Sat, 19 Dec 2026 18:03:12 +0800",
      "summary": "华尔街正以一波强劲反弹为动荡的一周收尾，但这并没有消除笼罩2027年前景的疑问：在一个旧规则接连失效的市场里，收益该从哪里来。 本周美股先连续两个交易日下跌，随后三个交易日反弹，创2025年4月以来最佳三日表现。甲骨文与美光的财报给AI交易发出相互矛盾的信号；黏性通胀数据强化了美联储进一步加息的理由，消费者信心跳升则指向对经济前景的乐观。 全年来看，标普500指数上涨近7%，为四年来最弱的年度涨幅，仅为前三年增速的三分之一，而且全靠本周尾段的反弹。据彭博报道，创纪录的2万亿美元资金涌入美国交易所交易基金，但投资者在多数市场承担风险所获得的回报却在萎缩：债券录得亏损，黄金下跌16%，创下十多年来",
      "source": "华尔街见闻",
      "zh": "华尔街旧交易法则集体失灵！逢低买入股票、追科技不赚钱，黄金、美债避险也失灵了"
-    },
-    {
-     "title": "2026中国国际名酒博览会开幕 中国酒业协会理事长宋书玉：酒业从“渠道驱动”走向“消费驱动”",
-     "link": "https://finance.eastmoney.com/news/1355,202612193959761986.html",
-     "pubDate": "Sat, 19 Dec 2026 17:54:00 +0800",
-     "summary": "12月19日，2026中国国际名酒博览会在四川宜宾开幕，展期持续至2027年1月3日。中国酒业协会理事长宋书玉致辞表示，当前中国酒业正处在穿越周期、重塑格局的关键节点。行业在产区生态、标准体系、非遗保护、绿色酿造、国际交流等方面取得长足进步，从“规模增长”走向“价值成长”，从“渠道驱动”走向“消费驱动”，从“单一品类”走向“多元共生”；下一程，将是品质跃升、品牌向上、文化出圈和边界开放，要“以匠心守正、以创新破局、以绿色筑基、以开放致远”。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "2026中国国际名酒博览会开幕 中国酒业协会理事长宋书玉：酒业从“渠道驱动”走向“消费驱动”"
-    },
-    {
-     "title": "便宜得离谱！“华尔街之狼”，公开喊话！",
-     "link": "https://fund.eastmoney.com/news/11383,202612193959761823.html",
-     "pubDate": "Sat, 19 Dec 2026 17:53:00 +0800",
-     "summary": "“所有我熟悉的股票都非常便宜，便宜得离谱！” 近日，潘兴广场创始人比尔·阿克曼在社交媒体平台X上发出这样的感慨。在他看来，当前市场对部分优质企业过于悲观，一些最优秀公司的交易价格已经远低于其内在价值，或许正迎来难得的投资机会。 便宜得离谱 在最新播出的一档访谈中，被誉为“华尔街之狼”的比尔·阿克曼进一步表达了这一观点。他认为，当前市场对一些优质企业的定价便宜得离谱，短线投资者过度相信市场上的悲观叙事，反而忽视了企业长期创造价值的能力。 阿克曼创立的潘兴广场目前管理规模约330亿美元。访谈当天， 纳斯达克 指数较10月高点回撤约15%，市场对于AI基础设施投资前景的担忧逐渐升温，部分投资者开始质",
-     "source": "东方财富股票",
-     "zh": "便宜得离谱！“华尔街之狼”，公开喊话！"
     },
     {
      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
@@ -2298,44 +2298,12 @@ window.INDUSTRY_DATA = {
      "zh": "盗版的 GTA VI 控制台版本如何在 PC 上运行，部分归功于 AI"
     },
     {
-     "title": "蓝海新材料高端聚烯烃新材料工程全面建成投产",
-     "link": "https://finance.eastmoney.com/news/1355,202612193959761745.html",
-     "pubDate": "Sat, 19 Dec 2026 17:43:43 +0800",
-     "summary": "据“南通发布”消息，12月18日，蓝海 新材料 公司高端聚烯烃 新材料 工程开车成功暨产品首发仪式举行。目前，该公司20万吨/年聚乙烯（FDPE）、5万吨/年乙丙 橡胶 、10万吨/年1-己烯/1-辛烯、10万吨/年聚烯烃弹性体（POE）等四套主体装置全部投产，标志着总产能45万吨/年的高端聚烯烃 新材料 工程在通州湾全面建成投产。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "蓝海新材料高端聚烯烃新材料工程全面建成投产"
-    },
-    {
      "title": "AI助攻黑客全球围猎企业！CEO们慌了：囤物资、雇谈判专家、打印关键文件",
      "link": "https://wallstreetcn.com/articles/3788504",
      "pubDate": "Sat, 19 Dec 2026 17:43:13 +0800",
      "summary": "过去数周席卷全球的一轮网络攻击，正在把网络安全从技术部门的议题推上CEO的办公桌。 据《华尔街日报》周六报道，从科技到专业服务业的众多企业掌门人正忙于交换应对经验： 留聘勒索谈判专家、审查网络保险条款、囤积罐头和瓶装水，甚至把关键记录打印成纸质文件。攻击的频率与烈度已超出多数企业的防御准备。 据网络安全公司CrowdStrike近期报告，由人工智能辅助的入侵事件在11月较7月出现91倍的增长，攻击自10月起明显加速。多位高管表示，这轮攻击的共同特征是密集、无差别，且难以完全阻挡。 市场层面的连锁反应已经显现：客户无法登录网上银行，超市货架被清空，数千名客户的数据遭泄露，部分州被迫暂停发放失业金",
      "source": "华尔街见闻",
      "zh": "AI助攻黑客全球围猎企业！CEO们慌了：囤物资、雇谈判专家、打印关键文件"
-    },
-    {
-     "title": "两台大直径盾构机长沙下线 助力广新五六线隧道群建设",
-     "link": "https://finance.eastmoney.com/news/1355,202612193959761012.html",
-     "pubDate": "Sat, 19 Dec 2026 17:43:00 +0800",
-     "summary": "两台大直径泥水平衡盾构机19日在湖南长沙下线，将应用于广州铁路枢纽广州东站至新塘站五六线工程(以下简称“广新五六线工程”)隧道群建设。 广新五六线工程西起广州东站，东至新塘站，全长约30公里，设计时速200公里，是广州东站升级为 高铁 客站的前置、关键配套工程。全线重难点控制工程为“四隧一区间”，采用单洞双线设计，需投入7台盾构机完成4座隧道7个区段的掘进施工任务。 此次下线的两台盾构机由中铁十四局集团和 中国铁建 重工集团联合打造，是该工程首批下线盾构机，开挖直径13.53米。其中“渊亭号”盾构机总长135米，总重3500吨；“安澜号”盾构机总长143米，总重3300吨。两台盾构机将分别担负",
-     "source": "东方财富股票",
-     "zh": "两台大直径盾构机长沙下线 助力广新五六线隧道群建设"
-    },
-    {
-     "title": "东航新开C919“上海浦东—澳门”定期航线",
-     "link": "https://finance.eastmoney.com/news/11219,202612193959761122.html",
-     "pubDate": "Sat, 19 Dec 2026 17:39:02 +0800",
-     "summary": "北京商报讯（记者吴其芸）12月19日，记者从东航获悉，东航新开国产 大飞机 C919“上海浦东—澳门”定期航线。首航航班MU2007由东航全球首架空地互联版C919客机执飞，这也标志着C919飞向澳门的第一条定期客运航线正式宣告开通，东航完成了C919航线网络在港澳地区航点的全覆盖。 根据计划，未来每天都将有1架C919客机执飞沪澳航线，去程航班计划于12:50从上海浦东国际 机场 起飞，15:30抵达澳门；回程航班16:30从澳门起飞，18:55抵达上海（具体时刻以实际情况为准）。该架编号为B-65CS的飞机于12月11日正式入列东航。其搭载的国产“相控阵机载卫星 通信 系统”，由 中国东航",
-     "source": "东方财富股票",
-     "zh": "东航新开C919“上海浦东—澳门”定期航线"
-    },
-    {
-     "title": "新华财经晚报：三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
-     "link": "https://finance.eastmoney.com/news/11219,202612193959761317.html",
-     "pubDate": "Sat, 19 Dec 2026 17:38:31 +0800",
-     "summary": "三部门通报尊界V800 汽车 制动踏板总成支架断裂问题调查情况结构强度设计存在问题江淮将启动召回 商务部：对原产于美国、韩国和欧盟的进口三元乙丙 橡胶 继续征收反倾销税实施期限为5年 国家能源局：2026年11月份全社会用电量同比增长4.3% 工业和信息化部、中央网信办、市场监管总局联合调查组19日通报关于尊界V800 汽车 制动踏板总成支架断裂问题调查情况。结果显示，断裂发生于销轴孔处，断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改， 江淮汽车 未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。 19日国家市场监督管理总局对外通报，日前，",
-     "source": "东方财富股票",
-     "zh": "新华财经晚报：三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况"
     },
     {
      "title": "1.5万亿元医保个账待盘活，国家定调可买商保，专家：统一标准将于明年落地",
@@ -2402,22 +2370,6 @@ window.INDUSTRY_DATA = {
      "zh": "宁德时代起诉美五角大楼 要求撤销涉军企业认定"
     },
     {
-     "title": "A股拐点在哪？外资巨头摩根资管展望2027：低估板块有望重新定价 紧盯三大观察窗口",
-     "link": "https://stock.eastmoney.com/news/11215,202612193959739882.html",
-     "pubDate": "Sat, 19 Dec 2026 14:39:25 +0800",
-     "summary": "2026年岁末，A股市场改革持续推进，监管层密集出台稳市政策，引导和激励上市公司提升投资价值，推动资本市场生态持续改善。在一系列稳市政策护航下，上证指数站稳3600点，市场情绪持续修复。 站在岁末年初之际，2027年权益市场将如何演绎成了投资者关注的焦点。在日前召开的策略会上，摩根 资产管理 中国三大权益投资策略团队——成长组、均衡成长组、均衡与价值组的成员代表，结合全球视野与本土投研洞察，分享对新一年权益市场的研判。 “低估板块有望迎来重新定价” 摩根 资产管理 中国CEO王琼慧在会议开场致辞中表示：“从全球视角看，公司对中国权益市场的信心来自积极的政策信号、优质企业成长性，以及主动管理在低",
-     "source": "东方财富资讯",
-     "zh": "A股拐点在哪？外资巨头摩根资管展望2027：低估板块有望重新定价 紧盯三大观察窗口"
-    },
-    {
-     "title": "价格周报｜本周气温继续下降、终端猪肉需求增加 猪价反弹",
-     "link": "https://finance.eastmoney.com/news/1344,202612193959739763.html",
-     "pubDate": "Sat, 19 Dec 2026 14:32:32 +0800",
-     "summary": "据农业农村部监测，12月18日，全国 农产品 批发市场猪肉平均价格为15.24元/公斤，与上周五（12月11日）的15.02元/公斤相比，上涨1.5%。本周的平均价格为15.38元/公斤，与上周的15.25元/公斤相比，上涨0.8%。 本周国内生猪价格先涨后降再涨，周均价环比上涨。据中国养猪网的数据，12月18日，生猪（外三元）价格为9.82元/公斤，与上周五（12月11日）的9.38元/公斤相比，上涨4.7%。从一周均价来看，本周生猪均价为9.81元/公斤，与上周9.5元/公斤的均价相比，上涨3.3%。 近期的猪肉和生猪价格。制表澎湃新闻 本周全国生猪交易均重微降。 卓创资讯 监测全国生猪平",
-     "source": "东方财富资讯",
-     "zh": "价格周报｜本周气温继续下降、终端猪肉需求增加 猪价反弹"
-    },
-    {
      "title": "岚图梦想家9在港发售 抢占全球右舵高端市场",
      "link": "http://www.eeo.com.cn/2026/1219/1132338.shtml",
      "pubDate": "Sat, 19 Dec 2026 14:06:39 +0800",
@@ -2439,7 +2391,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 19 Dec 2026 06:00:01 GMT",
      "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
      "source": "CNBC",
-     "zh": "各国都在竞相建造小型核反应堆。他们对于谁应该付钱存在分歧"
+     "zh": "各国竞相建造小型核反应堆。他们对于谁应该付钱存在分歧"
     },
     {
      "title": "Santa Claude is coming to town. No more checking it twice",
@@ -2488,6 +2440,54 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "日出新能源 GAAP 每股收益 - 5.86 美元，收入 3,131 万美元"
+    },
+    {
+     "title": "Lion Group GAAP EPS of $0.00, revenue of $306.7M",
+     "link": "https://seekingalpha.com/news/4684831-lion-group-gaap-eps-of-0_00-revenue-of-306_7m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 23:14:41 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Lion Group GAAP 每股收益为 0.00 美元，收入为 3.067 亿美元"
+    },
+    {
+     "title": "InnSuites Hospitality Trust GAAP EPS of $0.01, revenue of $2.10M",
+     "link": "https://seekingalpha.com/news/4684830-innsuites-hospitality-trust-gaap-eps-of-0_01-revenue-of-2_10m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 23:13:36 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "InnSuites Hospitality Trust GAAP 每股收益为 0.01 美元，收入为 210 万美元"
+    },
+    {
+     "title": "Flanigan's GAAP EPS of $4.32, revenue of $22.69M",
+     "link": "https://seekingalpha.com/news/4684829-flanigans-gaap-eps-of-4_32-revenue-of-22_69m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 23:11:39 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Flanigan 的 GAAP 每股收益为 4.32 美元，收入为 2269 万美元"
+    },
+    {
+     "title": "Davis Commodities Limited GAAP EPS of $0.03, revenue of $95.03M",
+     "link": "https://seekingalpha.com/news/4684828-davis-commodities-limited-gaap-eps-of-0_03-revenue-of-95_03m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 23:10:41 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Davis Commodities Limited GAAP 每股收益为 0.03 美元，收入为 9503 万美元"
+    },
+    {
+     "title": "Ottawa Savings Bancorp declares $0.15 dividend",
+     "link": "https://seekingalpha.com/news/4684827-ottawa-savings-bancorp-declares-0_15-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 23:08:28 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "渥太华储蓄银行宣布派息 0.15 美元"
+    },
+    {
+     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+     "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 00:15:00 GMT",
+     "summary": "“I cannot get my head around spending.”",
+     "source": "MarketWatch",
+     "zh": "我 45 岁退休，拥有 500 万美元，没有任何债务。为什么我只能证明花钱购买商务舱旅行是合理的？"
     }
    ]
   },
@@ -2711,7 +2711,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 16 Dec 2026 16:00:00 +0000",
      "summary": "A material made of lanthanum, scandium and hydrogen is superconducting at record-high temperatures, three teams report.",
      "source": "Science News",
-     "zh": "一种新型超导体在接近零摄氏度的温度下工作"
+     "zh": "一种新的超导体在接近零摄氏度的温度下工作"
     },
     {
      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",

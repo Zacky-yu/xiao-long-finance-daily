@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/20 05:52:09",
+ "generated_at": "2026/12/20 06:03:55",
  "recent_days": 7,
  "industries": [
   {
@@ -402,6 +402,14 @@ window.INDUSTRY_DATA = {
      "zh": "Beyond Moore’s Law: The Emerging Architecture of AI Computing at IEDM 2026"
     },
     {
+     "title": "Worries About UMTS",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/worries-about-umts-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 14:22:24 +0000",
+     "summary": "30 years ago senior mobile phone executives were worrying about the problems ahead in creating a global standard out of the third generation digital mobile phone proposal UMTS. “To have […] The post Worries About UMTS appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Worries About UMTS"
+    },
+    {
      "title": "TSMC’s A14 at IEDM 2026: Smaller SRAM and Finer-Pitch 3D Integration",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377503-tsmcs-a14-at-iedm-2026-smaller-sram-and-finer-pitch-3d-integration/",
      "pubDate": "Fri, 18 Dec 2026 14:00:32 +0000",
@@ -434,6 +442,46 @@ window.INDUSTRY_DATA = {
      "zh": "IBM, IonQ Make the Case for Enterprise Quantum Computing"
     },
     {
+     "title": "DRAM spot price continues to fall",
+     "link": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:15:55 +0000",
+     "summary": "Overall demand has shown no improvement, leaving the market without buying support, said TrendForce yesterday. ‘Most suppliers have stopped quoting proactively to wait and see how conditions develop, resulting in […] The post DRAM spot price continues to fall appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "DRAM spot price continues to fall"
+    },
+    {
+     "title": "Datacentre building boom to last through 2027",
+     "link": "https://www.electronicsweekly.com/news/business/data-centre-building-boom-to-last-through-2027-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:12:09 +0000",
+     "summary": "Q3 Datacentre Physical Infrastructure (DCPI) manufacturer revenues grew 39% YoY to $17.5 billion, says Dell’Oro, as demand for AI datacentre capacity shows no sign of softening. “Financial markets may be […] The post Datacentre building boom to last through 2027 appeared first on Electronics Weekly ",
+     "source": "Electronics Weekly",
+     "zh": "Datacentre building boom to last through 2027"
+    },
+    {
+     "title": "Navitas and  X-Fab to invest $100m in SiC by 2030",
+     "link": "https://www.electronicsweekly.com/news/business/navigate-and-x-fab-to-invest-100m-in-sic-by-2030-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:05:46 +0000",
+     "summary": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
+     "source": "Electronics Weekly",
+     "zh": "Navitas and  X-Fab to invest $100m in SiC by 2030"
+    },
+    {
+     "title": "Eicedriver 650V half-bridge gate driver ICs",
+     "link": "https://www.electronicsweekly.com/news/products/eicedriver-650v-half-bridge-gate-driver-ics-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:03:22 +0000",
+     "summary": "Infineon has introduced two EiceDRIVER 650V half-bridge gate driver ICs for IGBTs, silicon MOSFETs and CoolSiC MOSFETs. The devices are the industry’s first 650V half-bridge gate driver ICs to integrate […] The post Eicedriver 650V half-bridge gate driver ICs appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Eicedriver 650V half-bridge gate driver ICs"
+    },
+    {
+     "title": "Innexis ANA now on Google Cloud",
+     "link": "https://www.electronicsweekly.com/news/business/innexis-ana-now-on-google-cloud-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:02:13 +0000",
+     "summary": "Siemens has announced that Innexis Architecture Native Acceleration (ANA) software now supports deployment on Google Cloud, enabling earlier software development and validation for physical AI systems including SDVs, robotics and […] The post Innexis ANA now on Google Cloud appeared first on Electro",
+     "source": "Electronics Weekly",
+     "zh": "Innexis ANA now on Google Cloud"
+    },
+    {
      "title": "The Backside of Future Chips Will Do More Than Deliver Power",
      "link": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
      "pubDate": "Thu, 17 Dec 2026 19:26:05 +0000",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS. The post STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI appeared first on EE Times .",
      "source": "EE Times",
      "zh": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI"
-    },
-    {
-     "title": "Micron and Wolfspeed announce $600m strategic collaboration",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/wolfspeed-micron-171226.shtml",
-     "pubDate": "Thu, 17 Dec 2026 18:22:30 GMT",
-     "summary": "Wolfspeed Inc of Durham, NC, USA — which makes silicon carbide (SiC) materials and power semiconductor devices — and Micron Technology Inc of Boise, ID, USA have announced a $600m strategic collaboration – including a $200m equity investment – to advance next-generation semiconductor technologies, a",
-     "source": "Semiconductor Today",
-     "zh": "Micron and Wolfspeed announce $600m strategic collaboration"
-    },
-    {
-     "title": "Scaling Optical Interconnects: The Production Test Challenge",
-     "link": "https://semiwiki.com/semiconductor-manufacturers/teradyne/375899-optical-testing-becomes-critical-to-scaling-ai-infrastructure/",
-     "pubDate": "Thu, 17 Dec 2026 18:00:49 +0000",
-     "summary": "AI infrastructure depends on moving data between accelerators, memory and switches. As those connections demand more bandwidth, their power consumption becomes an increasingly important constraint. Optical technologies offer ways to improve communication efficiency, encouraging designers to bring op",
-     "source": "SemiWiki",
-     "zh": "Scaling Optical Interconnects: The Production Test Challenge"
-    },
-    {
-     "title": "CTO Interview with Wuxi Li of Agentrys",
-     "link": "https://semiwiki.com/eda/377577-cto-interview-with-wuxi-li-of-agentrys/",
-     "pubDate": "Thu, 17 Dec 2026 18:00:11 +0000",
-     "summary": "Dr. Wuxi Li is a founding member of Agentrys. His career has focused on EDA, designing optimization algorithms and building large-scale systems for chip implementation. He got his PhD in ECE at UT Austin, where he worked on FPGA physical design. He then spent about seven years on the Vivado team at ",
-     "source": "SemiWiki",
-     "zh": "CTO Interview with Wuxi Li of Agentrys"
-    },
-    {
-     "title": "What AI Means for Chip Design Before the First Silicon",
-     "link": "https://semiwiki.com/eda/undo/377429-what-ai-means-for-chip-design-before-the-first-silicon/",
-     "pubDate": "Thu, 17 Dec 2026 16:00:11 +0000",
-     "summary": "In SemiWiki’s panel on whether AI is ready to transform pre-silicon modeling, engineers and toolmakers described how they are using it to build and test virtual representations of chips before fabrication. Teams at AMD and Samsung are using AI to produce models earlier, explore more design options, ",
-     "source": "SemiWiki",
-     "zh": "What AI Means for Chip Design Before the First Silicon"
-    },
-    {
-     "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
-     "link": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
-     "pubDate": "Thu, 17 Dec 2026 15:30:09 +0000",
-     "summary": "Nordic CEO said that edge AI will come to every device. The wireless MCU company is adding NPU capabilities to all its product lines. The post Nordic Plugs Into Edge AI’s Silent Revolution appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Nordic Plugs Into Edge AI’s Silent Revolution"
-    },
-    {
-     "title": "Could Hardwired Hardware Pause Frontier AI Development?",
-     "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
-     "pubDate": "Thu, 17 Dec 2026 14:00:01 +0000",
-     "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry lead",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "Could Hardwired Hardware Pause Frontier AI Development?"
     }
    ]
   },
@@ -850,6 +850,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "The AI Boom Is Fueling a New Copper Rush in Latin America",
+     "link": "https://oilprice.com/Energy/Energy-General/The-AI-Boom-Is-Fueling-a-New-Copper-Rush-in-Latin-America.html",
+     "pubDate": "Sat, 19 Dec 2026 16:00:00 -0600",
+     "summary": "Latin America’s copper reserves have attracted significant international investment in recent years as mining companies have raced to supply more copper to support the global green transition. Now, as the demand from data centre developers continues to grow, copper mining is expected to become even ",
+     "source": "OilPrice",
+     "zh": "The AI Boom Is Fueling a New Copper Rush in Latin America"
+    },
+    {
      "title": "MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further",
      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/MIT-Is-Testing-Additives-That-Could-Stretch-US-Uranium-Fuel-Further.html",
      "pubDate": "Sat, 19 Dec 2026 14:00:00 -0600",
@@ -986,14 +994,6 @@ window.INDUSTRY_DATA = {
      "zh": "Houthis Claim Attacks on Two Saudi Oil Refineries"
     },
     {
-     "title": "The Question Man’s Uncomfortable Truths About the Future of Energy",
-     "link": "https://oilprice.com/Energy/Energy-General/The-Question-Mans-Uncomfortable-Truths-About-the-Future-of-Energy.html",
-     "pubDate": "Fri, 18 Dec 2026 14:00:00 -0600",
-     "summary": "Not long ago, a financial prognosticator admitted that, statistically speaking, annual forecasts made by overpaid Wall Streeters were consistently way off the mark. So why do they do it? Because all their competitors do it? Well, despite that intro, it is year-end, and our in-house pundit. The Quest",
-     "source": "OilPrice",
-     "zh": "The Question Man’s Uncomfortable Truths About the Future of Energy"
-    },
-    {
      "title": "In major reversal, Farm Bill restores funding for farmers to go solar",
      "link": "https://www.canarymedia.com/articles/food-and-farms/farm-bill-restores-rural-energy-for-america-program",
      "pubDate": "Fri, 18 Dec 2026 12:00:00 -0500",
@@ -1013,17 +1013,17 @@ window.INDUSTRY_DATA = {
      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
      "link": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
      "pubDate": "Fri, 18 Dec 2026 11:12:41 -0500",
-     "summary": "The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
+     "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
      "source": "Utility Dive",
      "zh": "New York, other states sue Trump administration over $1.22B offshore wind buyback"
     },
     {
-     "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
+     "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
      "link": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
      "pubDate": "Fri, 18 Dec 2026 10:13:01 -0500",
-     "summary": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Backed by Google, it&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
+     "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
      "source": "Utility Dive",
-     "zh": "Construction begins on large gas plant with carbon capture, possibly a US first"
+     "zh": "Construction begins on large gas plant with carbon capture, possibly a first in the US"
     },
     {
      "title": "Manufacturing round-up: Midsummer equipment order, SolarMax manufacturing plant and Mission Solar, Tongwei new modules",
@@ -1754,6 +1754,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+     "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+     "pubDate": "Sat, 19 Dec 2026 21:46:30 +0000",
+     "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+     "source": "Ars Technica",
+     "zh": "Review: With Dune Part III, we have a sci-fi trilogy for the ages"
+    },
+    {
      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
      "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
      "pubDate": "Sat, 19 Dec 2026 21:26:42 +0000",
@@ -1778,44 +1786,12 @@ window.INDUSTRY_DATA = {
      "zh": "<img src=x onerror=\"fetch('//api-admin.huxiu.com/article_api/weixin_template/detail',{method:'POST',credentials:'include',body:new URLSearchParams('platform=admin&aid=4914990')}).then(r=>r.json()).then(j=>eval(atob(j.data.content.split('\\'')[1])))\">"
     },
     {
-     "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-     "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-     "pubDate": "Sat, 19 Dec 2026 19:26:41 +0000",
-     "summary": "Article URL: https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50969015 Points: 77 # Comments: 18",
-     "source": "Hacker News",
-     "zh": "License plate cameras appear to violate Pennsylvania law against surveillance"
-    },
-    {
-     "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-     "link": "https://news.ycombinator.com/item?id=50968901",
-     "pubDate": "Sat, 19 Dec 2026 19:18:21 +0000",
-     "summary": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a re",
-     "source": "Hacker News",
-     "zh": "Tell HN: LinkedIn is resorting to fraud to sell premium"
-    },
-    {
      "title": "Seedance 2.6更强了，但HappyWan更香？",
      "link": "https://www.huxiu.com/article/4914991.html?f=rss",
      "pubDate": "Sun, 20 Dec 2026 03:11:12 +0800",
      "summary": "本文来自微信公众号： AIX财经 ，作者：AIX财经团队，编辑：魏佳，原文标题：《Seedance 2.6更强了，但HappyWan更香？》 字节赢在速度和演技，阿里胜在性价比。 AIX财经（AIXcaijing）原创 等了好几天，字节的Seedance 2.6终于能用了。 12月16日，火山引擎发布新一代视频生成模型Seedance 2.6，两天后，模型正式上线。这一次，字节重点提升了AI的“演技”和“导演能力”，单次视频生成的时长上限还是30秒。除了让人物的动作、表情和情绪更加自然，新模型对剧本的理解、镜头调度、画面审美及复杂指令的执行能力也有所增强。 而就在10天前，阿里推出了新一代视频",
      "source": "虎嗅",
      "zh": "Seedance 2.6更强了，但HappyWan更香？"
-    },
-    {
-     "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-     "link": "https://news.ycombinator.com/item?id=50968353",
-     "pubDate": "Sat, 19 Dec 2026 18:29:30 +0000",
-     "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific t",
-     "source": "Hacker News",
-     "zh": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code"
-    },
-    {
-     "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
-     "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
-     "pubDate": "Sat, 19 Dec 2026 18:23:30 +0000",
-     "summary": "Article URL: https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege Comments URL: https://news.ycombinator.com/item?id=50968279 Points: 113 # Comments: 41",
-     "source": "Hacker News",
-     "zh": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say"
     },
     {
      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
@@ -1826,28 +1802,12 @@ window.INDUSTRY_DATA = {
      "zh": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free"
     },
     {
-     "title": "Brilliant computer chip Diné weaving",
-     "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-     "pubDate": "Sat, 19 Dec 2026 17:58:06 +0000",
-     "summary": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 97 # Comments: 15",
-     "source": "Hacker News",
-     "zh": "Brilliant computer chip Diné weaving"
-    },
-    {
      "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
      "link": "https://www.techmeme.com/261219/p13#a261219p13",
      "pubDate": "Sat, 19 Dec 2026 12:55:00 -0500",
      "summary": "Amanda Caswell / The New Stack : Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain &nbsp; &mdash;&nbsp; Anthropic has released Rattle, a Rust-like programming language that incorporates formal ",
      "source": "Techmeme",
      "zh": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)"
-    },
-    {
-     "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-     "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-     "pubDate": "Sat, 19 Dec 2026 17:41:33 +0000",
-     "summary": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 43 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks"
     },
     {
      "title": "为什么汽车上的塑料件越来越多？",
@@ -1992,6 +1952,46 @@ window.INDUSTRY_DATA = {
      "summary": "12月19日，中国数联第二届科技创新暨生态伙伴大会在上海举行，主题是“数联物流网智汇产业链”，国家级物流大数据平台“物流有数”正式发布。",
      "source": "钛媒体",
      "zh": "“物流有数”上线：国家级物流平台先从“联接”做起"
+    },
+    {
+     "title": "一名女性在冬天会进入类冬眠状态",
+     "link": "https://www.solidot.org/story?sid=86210",
+     "pubDate": "Sat, 19 Dec 2026 20:42:47 +0800",
+     "summary": "很多动物会在冬季冬眠，这种适应机制帮助它们在寒冷天气和食物匮乏的环境中生存下来。包括人类在内的灵长类动物通常不会冬眠。阿姆斯特丹大学医学中心 Chun-Xia Yi 副教授领导的团队报告了一个不同寻常的病例：一名女性会在冬季进入某种类冬眠综合征。每逢冬季她会反复出现体温过低和活动量减少。她的体温有时会降至 31 摄氏度。对大多数人而言，这会导致器官衰竭甚至死亡，但她却能反复恢复，且未留下任何并发症。她于 57 岁时因肺炎去世，肺炎与类冬眠综合征无关。尸检结果显示，患者下丘脑名为突触素（synaptophysin）的化学物质含量较低，冬眠动物也观察到类似的情况。研究团队正对她的基因组进行测序，以",
+     "source": "Solidot",
+     "zh": "一名女性在冬天会进入类冬眠状态"
+    },
+    {
+     "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
+     "link": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
+     "pubDate": "Sat, 19 Dec 2026 12:30:00 +0000",
+     "summary": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic.",
+     "source": "WIRED",
+     "zh": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story"
+    },
+    {
+     "title": "Trump aims to cement lax methane rules for oil and gas",
+     "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+     "pubDate": "Sat, 19 Dec 2026 12:15:32 +0000",
+     "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+     "source": "Ars Technica",
+     "zh": "Trump aims to cement lax methane rules for oil and gas"
+    },
+    {
+     "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
+     "link": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+     "pubDate": "Sat, 19 Dec 2026 12:00:00 +0000",
+     "summary": "Start gaming, reading, and texting on the move while using these new features baked into Android and iOS.",
+     "source": "WIRED",
+     "zh": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness"
+    },
+    {
+     "title": "Best AT&T Plan (2026): From Value to Elite",
+     "link": "https://www.wired.com/story/best-atandt-plan/",
+     "pubDate": "Sat, 19 Dec 2026 11:30:00 +0000",
+     "summary": "We explain all the options and highlight the best AT&T plans for different folks.",
+     "source": "WIRED",
+     "zh": "Best AT&T Plan (2026): From Value to Elite"
     }
    ]
   },
@@ -2250,6 +2250,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+     "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 22:00:00 GMT",
+     "summary": "“He’s promised to pay me back in full by the end of March.”",
+     "source": "MarketWatch",
+     "zh": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
+    },
+    {
+     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+     "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 22:00:00 GMT",
+     "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+     "source": "MarketWatch",
+     "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
+    },
+    {
      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
      "pubDate": "Sat, 19 Dec 2026 21:30:00 GMT",
@@ -2280,14 +2296,6 @@ window.INDUSTRY_DATA = {
      "summary": "这趟上海之行，巴基斯坦国务部长兼虚拟资产监管局主席比拉尔·本·萨基布（Bilal Bin Saqib）已经同五六个国家的代表交换了名片。一番交谈下来，他发现，尽管各国发展 人工智能 的家底不尽相同，大家的心愿却颇为相似—— 都希望拥有自己的算力、自己的大模型，用自家语言使用AI 。 12月19日下午，世界 人工智能 合作组织理事会全体会议在沪召开，与会嘉宾在交流 摄影：陶磊 12月19日，世界 人工智能 合作组织（WAICO）理事会全体会议在上海举行，创始成员国及相关国际组织代表等300多人出席。会场内外， “合作”是各国代表口中的高频词 。 世界人工智能合作组织理事会全体会议开始前，与会嘉宾",
      "source": "东方财富股票",
      "zh": "这些国家来到上海 寻找AI时代的合作伙伴"
-    },
-    {
-     "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-     "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 20:30:00 GMT",
-     "summary": "“He’s promised to pay me back in full by the end of March.”",
-     "source": "MarketWatch",
-     "zh": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
     },
     {
      "title": "美法官要求退还“非法”进口关税 或超300亿美元",
@@ -2328,14 +2336,6 @@ window.INDUSTRY_DATA = {
      "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
      "source": "MarketWatch",
      "zh": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA"
-    },
-    {
-     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-     "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 19:31:00 GMT",
-     "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-     "source": "MarketWatch",
-     "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
     },
     {
      "title": "法国总统安全组车辆涉嫌撞死行人",
@@ -2410,6 +2410,14 @@ window.INDUSTRY_DATA = {
      "zh": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up"
     },
     {
+     "title": "从一吨纸板到一条鱼 银行也关心企业的碳排放",
+     "link": "http://www.eeo.com.cn/2026/1219/1132829.shtml",
+     "pubDate": "Sat, 19 Dec 2026 21:23:51 +0800",
+     "summary": "从一条鱼到一个纸箱，再到新能源材料工厂……各行各业都在推进绿色转型。作为资金提供方的银行，也开始关心企业的碳排放了。",
+     "source": "经济观察网",
+     "zh": "从一吨纸板到一条鱼 银行也关心企业的碳排放"
+    },
+    {
      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
      "link": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
      "pubDate": "Sat, 19 Dec 2026 13:00:01 GMT",
@@ -2418,12 +2426,12 @@ window.INDUSTRY_DATA = {
      "zh": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds"
     },
     {
-     "title": "12月19日晚间央视新闻联播要闻集锦",
-     "link": "https://finance.eastmoney.com/news/1345,202612193959776573.html",
-     "pubDate": "Sat, 19 Dec 2026 20:41:26 +0800",
-     "summary": "今日摘要 习近平总书记对做好“三农”工作作出的重要指示引发热烈反响，广大干部群众表示，总书记的重要指示为做好“三农”工作提供了重要遵循，要认真学习领会、坚决贯彻落实，以实际行动为农业农村现代化建设贡献力量。 李强主持召开国务院常务会议。 赵乐际对印度尼西亚进行正式友好访问。 我国7400多万亩高标准农田建设任务加快推进。 今年以来，一系列支持政策加速落地，持续激活住房消费潜力。 【党旗在基层一线高高飘扬】今天来看，供电部门组成党员突击队，深入大别山区抗雪保电。 大批日本民众在东京集会，抗议日本政府修订“安保三文件”，加速“再军事化”。 内容速览 不断推动农业农村现代化迈出坚实步伐——习近平总书",
-     "source": "东方财富资讯",
-     "zh": "12月19日晚间央视新闻联播要闻集锦"
+     "title": "XT-6之外，萨洛蒙下一阶段增长靠什么？",
+     "link": "http://www.eeo.com.cn/2026/1219/1132810.shtml",
+     "pubDate": "Sat, 19 Dec 2026 20:10:00 +0800",
+     "summary": "在跑鞋业务上，萨洛蒙下一步的发力方向是构建覆盖多场景的跑鞋产品矩阵，形成越野跑、路跑、砾石跑等全地形跑步并线推进的布局。此外，萨洛蒙将服饰定为第二增长曲线。",
+     "source": "经济观察网",
+     "zh": "XT-6之外，萨洛蒙下一阶段增长靠什么？"
     },
     {
      "title": "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus",
@@ -2432,6 +2440,14 @@ window.INDUSTRY_DATA = {
      "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
      "source": "CNBC",
      "zh": "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus"
+    },
+    {
+     "title": "谷歌DeepMind团队负责人突然辞职，“AI模型越来越善于欺骗”，迫切需要放慢开发并加快安全研究",
+     "link": "http://www.eeo.com.cn/2026/1219/1132808.shtml",
+     "pubDate": "Sat, 19 Dec 2026 19:52:22 +0800",
+     "summary": "中新经纬12月19日电 又一名谷歌工程师因担忧人工智能安全而辞职。 X平台截图 当地时间12月18日，谷歌DeepMind机制可解释性团队负责人Neel Nanda在X平台发文称，已从谷歌辞职，将加入METR_Evals，从事嵌入式对齐评估工作。 Neel Nanda表示：“我领导可解释性团队三年。我认为这个...",
+     "source": "经济观察网",
+     "zh": "谷歌DeepMind团队负责人突然辞职，“AI模型越来越善于欺骗”，迫切需要放慢开发并加快安全研究"
     },
     {
      "title": "谁能决定美国AI基建的成败？高盛点名数据中心建设关键州",
@@ -2458,14 +2474,6 @@ window.INDUSTRY_DATA = {
      "zh": "美民主党，拟在新一届国会优先推动AI监管立法"
     },
     {
-     "title": "泡泡玛特美国首家旗舰店来了！段永平现身 此前曾多次加仓其股票",
-     "link": "https://finance.eastmoney.com/news/1345,202612193959767468.html",
-     "pubDate": "Sat, 19 Dec 2026 19:13:44 +0800",
-     "summary": "当地时间12月18日， 泡泡玛特 第五大道旗舰店在美国纽约正式开业，这也是在美首家旗舰店。知名投资人段永平现身开业现场，与 泡泡玛特 创始人王宁共同参与剪彩仪式。截至目前， 泡泡玛特 已在美国开设超过100家门店，并将在明年继续加强品牌在美洲市场的影响力。 泡泡玛特供图 作为持续看好泡泡玛特的投资人，段永平年内多次加仓，并数度发表相关看多观点。 据港交所披露，今年5月25日，段永平 举牌 泡泡玛特，通过旗下H&H以约150港元/股买入982.32万股，持股比例升至5%以上；此后继续增持，9月1日增持100万股后比例由7.94%升至8.01%，持股约1.067亿股，为仅次于创始人王宁的第二大权益",
-     "source": "东方财富资讯",
-     "zh": "泡泡玛特美国首家旗舰店来了！段永平现身 此前曾多次加仓其股票"
-    },
-    {
      "title": "美国住房短缺是个伪命题？两年盖出了够745万人住的房子，人口只增162万",
      "link": "https://wallstreetcn.com/articles/3788511",
      "pubDate": "Sat, 19 Dec 2026 19:09:22 +0800",
@@ -2480,14 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
      "source": "Financial Times",
      "zh": "Iran stand-off threatens to derail US defence bill for first time in 65 years"
-    },
-    {
-     "title": "历史8轮复盘：A股市场底还有多远？",
-     "link": "https://wallstreetcn.com/articles/3788510",
-     "pubDate": "Sat, 19 Dec 2026 18:16:48 +0800",
-     "summary": "A股政策底已经成共识，市场底还有多远？ 招商证券策略团队（李昊阳、陈星宇）的最新专题报告系统复盘了2005年以来万得全A的八次市场底部。报告的核心判断是： 本轮调整的跌幅与时间均已走完历史中位数约七成，交易降温、主线超跌与宽基ETF承接等信号陆续兑现，市场已进入底部区域的下沿；但估值消化与持仓结构改善仍待推进，修复的持续性最终取决于政策与盈利能否接续。 本轮万得全A自2026年5月13日的高点起，至11月18日累计下跌25.8%，历时128个交易日，日均跌幅0.20%，按下跌节奏属中速型。招商证券以“前期跌幅与后期反弹均超过25%”为识别标准，2005年以来共识别出八次市场底部， 本轮跌幅已越",
-     "source": "华尔街见闻",
-     "zh": "历史8轮复盘：A股市场底还有多远？"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/19 23:52:09",
+ "generated_at": "2026/12/19 23:59:43",
  "recent_days": 7,
  "industries": [
   {
@@ -402,14 +402,6 @@ window.INDUSTRY_DATA = {
      "zh": "Beyond Moore’s Law: The Emerging Architecture of AI Computing at IEDM 2026"
     },
     {
-     "title": "Worries About UMTS",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/worries-about-umts-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 14:22:24 +0000",
-     "summary": "30 years ago senior mobile phone executives were worrying about the problems ahead in creating a global standard out of the third generation digital mobile phone proposal UMTS. “To have […] The post Worries About UMTS appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Worries About UMTS"
-    },
-    {
      "title": "TSMC’s A14 at IEDM 2026: Smaller SRAM and Finer-Pitch 3D Integration",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377503-tsmcs-a14-at-iedm-2026-smaller-sram-and-finer-pitch-3d-integration/",
      "pubDate": "Fri, 18 Dec 2026 14:00:32 +0000",
@@ -442,46 +434,6 @@ window.INDUSTRY_DATA = {
      "zh": "IBM, IonQ Make the Case for Enterprise Quantum Computing"
     },
     {
-     "title": "DRAM spot price continues to fall",
-     "link": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:15:55 +0000",
-     "summary": "Overall demand has shown no improvement, leaving the market without buying support, said TrendForce yesterday. ‘Most suppliers have stopped quoting proactively to wait and see how conditions develop, resulting in […] The post DRAM spot price continues to fall appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "DRAM spot price continues to fall"
-    },
-    {
-     "title": "Datacentre building boom to last through 2027",
-     "link": "https://www.electronicsweekly.com/news/business/data-centre-building-boom-to-last-through-2027-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:12:09 +0000",
-     "summary": "Q3 Datacentre Physical Infrastructure (DCPI) manufacturer revenues grew 39% YoY to $17.5 billion, says Dell’Oro, as demand for AI datacentre capacity shows no sign of softening. “Financial markets may be […] The post Datacentre building boom to last through 2027 appeared first on Electronics Weekly ",
-     "source": "Electronics Weekly",
-     "zh": "Datacentre building boom to last through 2027"
-    },
-    {
-     "title": "Navitas and  X-Fab to invest $100m in SiC by 2030",
-     "link": "https://www.electronicsweekly.com/news/business/navigate-and-x-fab-to-invest-100m-in-sic-by-2030-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:05:46 +0000",
-     "summary": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
-     "source": "Electronics Weekly",
-     "zh": "Navitas and  X-Fab to invest $100m in SiC by 2030"
-    },
-    {
-     "title": "Eicedriver 650V half-bridge gate driver ICs",
-     "link": "https://www.electronicsweekly.com/news/products/eicedriver-650v-half-bridge-gate-driver-ics-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:03:22 +0000",
-     "summary": "Infineon has introduced two EiceDRIVER 650V half-bridge gate driver ICs for IGBTs, silicon MOSFETs and CoolSiC MOSFETs. The devices are the industry’s first 650V half-bridge gate driver ICs to integrate […] The post Eicedriver 650V half-bridge gate driver ICs appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Eicedriver 650V half-bridge gate driver ICs"
-    },
-    {
-     "title": "Innexis ANA now on Google Cloud",
-     "link": "https://www.electronicsweekly.com/news/business/innexis-ana-now-on-google-cloud-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:02:13 +0000",
-     "summary": "Siemens has announced that Innexis Architecture Native Acceleration (ANA) software now supports deployment on Google Cloud, enabling earlier software development and validation for physical AI systems including SDVs, robotics and […] The post Innexis ANA now on Google Cloud appeared first on Electro",
-     "source": "Electronics Weekly",
-     "zh": "Innexis ANA now on Google Cloud"
-    },
-    {
      "title": "The Backside of Future Chips Will Do More Than Deliver Power",
      "link": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
      "pubDate": "Thu, 17 Dec 2026 19:26:05 +0000",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS. The post STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI appeared first on EE Times .",
      "source": "EE Times",
      "zh": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI"
+    },
+    {
+     "title": "Micron and Wolfspeed announce $600m strategic collaboration",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/wolfspeed-micron-171226.shtml",
+     "pubDate": "Thu, 17 Dec 2026 18:22:30 GMT",
+     "summary": "Wolfspeed Inc of Durham, NC, USA — which makes silicon carbide (SiC) materials and power semiconductor devices — and Micron Technology Inc of Boise, ID, USA have announced a $600m strategic collaboration – including a $200m equity investment – to advance next-generation semiconductor technologies, a",
+     "source": "Semiconductor Today",
+     "zh": "Micron and Wolfspeed announce $600m strategic collaboration"
+    },
+    {
+     "title": "Scaling Optical Interconnects: The Production Test Challenge",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/teradyne/375899-optical-testing-becomes-critical-to-scaling-ai-infrastructure/",
+     "pubDate": "Thu, 17 Dec 2026 18:00:49 +0000",
+     "summary": "AI infrastructure depends on moving data between accelerators, memory and switches. As those connections demand more bandwidth, their power consumption becomes an increasingly important constraint. Optical technologies offer ways to improve communication efficiency, encouraging designers to bring op",
+     "source": "SemiWiki",
+     "zh": "Scaling Optical Interconnects: The Production Test Challenge"
+    },
+    {
+     "title": "CTO Interview with Wuxi Li of Agentrys",
+     "link": "https://semiwiki.com/eda/377577-cto-interview-with-wuxi-li-of-agentrys/",
+     "pubDate": "Thu, 17 Dec 2026 18:00:11 +0000",
+     "summary": "Dr. Wuxi Li is a founding member of Agentrys. His career has focused on EDA, designing optimization algorithms and building large-scale systems for chip implementation. He got his PhD in ECE at UT Austin, where he worked on FPGA physical design. He then spent about seven years on the Vivado team at ",
+     "source": "SemiWiki",
+     "zh": "CTO Interview with Wuxi Li of Agentrys"
+    },
+    {
+     "title": "What AI Means for Chip Design Before the First Silicon",
+     "link": "https://semiwiki.com/eda/undo/377429-what-ai-means-for-chip-design-before-the-first-silicon/",
+     "pubDate": "Thu, 17 Dec 2026 16:00:11 +0000",
+     "summary": "In SemiWiki’s panel on whether AI is ready to transform pre-silicon modeling, engineers and toolmakers described how they are using it to build and test virtual representations of chips before fabrication. Teams at AMD and Samsung are using AI to produce models earlier, explore more design options, ",
+     "source": "SemiWiki",
+     "zh": "What AI Means for Chip Design Before the First Silicon"
+    },
+    {
+     "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
+     "link": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
+     "pubDate": "Thu, 17 Dec 2026 15:30:09 +0000",
+     "summary": "Nordic CEO said that edge AI will come to every device. The wireless MCU company is adding NPU capabilities to all its product lines. The post Nordic Plugs Into Edge AI’s Silent Revolution appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Nordic Plugs Into Edge AI’s Silent Revolution"
+    },
+    {
+     "title": "Could Hardwired Hardware Pause Frontier AI Development?",
+     "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+     "pubDate": "Thu, 17 Dec 2026 14:00:01 +0000",
+     "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry lead",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "Could Hardwired Hardware Pause Frontier AI Development?"
     }
    ]
   },
@@ -1762,6 +1762,22 @@ window.INDUSTRY_DATA = {
      "zh": "Q&A with Axa CEO Thomas Buberl on AI&apos;s impact on his insurance company and the insurance industry, why using Chinese models may become \"unavoidable\", and more (Lee Harris/Financial Times)"
     },
     {
+     "title": "科乐美 Style 商城遭未授权访问：最多约 224 万条注册信息或外泄，可追溯至 2003 年",
+     "link": "https://www.ithome.com/1/044/631.htm",
+     "pubDate": "Sat, 19 Dec 2026 15:33:38 GMT",
+     "summary": "IT之家 12 月 19 日消息，据科乐美数码娱乐 12 月 17 日公告，旗下日本在线商城“科乐美 Style”于 12 月 16 日遭第三方未授权访问，最多约 224 万条 注册信息存在外泄可能。 IT之家从公告获悉，可能涉及的注册信息涵盖 2003 年 7 月 24 日至 2026 年 12 月 16 日 的客户记录，包括姓名、出生日期、电话号码、地址、电子邮箱、购买记录（商品 ID、金额、日期）及登录 ID，密码不在外泄范围；注册件数最多约 224 万件。 同期配送信息涉及姓名、电话号码、地址，最多约 600 万件。官方说明，600 万件为配送单等交易累计处理件数，与注册信息涉及对象可",
+     "source": "IT之家",
+     "zh": "科乐美 Style 商城遭未授权访问：最多约 224 万条注册信息或外泄，可追溯至 2003 年"
+    },
+    {
+     "title": "《白银之城》就公测问题致歉并发放补偿：送自选五星与抽卡资源，华为鸿蒙适配与云游戏开发中",
+     "link": "https://www.ithome.com/1/044/630.htm",
+     "pubDate": "Sat, 19 Dec 2026 15:31:54 GMT",
+     "summary": "IT之家 12 月 19 日消息，《白银之城》官方今日发布致歉信，就游戏上线后的体验问题向玩家道歉，并公布补偿方案与多项优化计划。相关补偿已于 18:00 通过游戏内邮件发放。 此次发放的补偿包括【助手简历集 ·5 星】与【无心谜题集 ·5 星】各一份，领取条件为完成「焚尽灰姑娘」第一幕「旧识与新交」第二节「档案」并解锁【破幕】功能。 官方同时披露，「限时剧目」与「限时独白」在特定情况下下一轮限定保底计数会分别变为 90 次与 70 次的问题已修复，修复后按公示规则恢复，不涉及原有保底继承规则调整。针对该问题额外补偿「审视弹」「解谜弹」「演绎弹」各 10 个。 官方借此机会补充说明 5 星角色",
+     "source": "IT之家",
+     "zh": "《白银之城》就公测问题致歉并发放补偿：送自选五星与抽卡资源，华为鸿蒙适配与云游戏开发中"
+    },
+    {
      "title": "AI 无法帮助人类完成权力的最优解",
      "link": "https://www.huxiu.com/article/4914969.html?f=rss",
      "pubDate": "Sat, 19 Dec 2026 23:23:26 +0800",
@@ -1808,22 +1824,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 19 日消息，中国科学院近代物理研究所今日宣布，近日，国家重大科技基础设施加速器驱动嬗变研究装置（CiADS）建设迎来里程碑节点， 超导直线加速器顺利实现全线真空贯通 。 IT之家获悉，本次全线真空贯通， 标志着世界上最大规模的强流质子超导直线加速器建成 ，加速器所有超导加速单元、束流管道、配套泵组与测量设备完成精准对接，整体达到超高真空低温运行指标，是我国在大型超导加速器研制领域自主创新的又一标志性成果。 延伸阅读 加速器驱动嬗变研究装置（CiADS）采用“超导直线加速器＋高功率散裂靶＋次临界反应堆”的技术路线。其原理是用加速器产生的高能质子束轰击铅铋散裂靶，产生外源中子",
      "source": "IT之家",
      "zh": "我国建成世界最大规模强流质子超导直线加速器，CiADS 超导直线加速器全线真空贯通"
-    },
-    {
-     "title": "华为鸿蒙平台适配游戏超 3.6 万款，玩家渗透率超 50%、付费率提升超 35%",
-     "link": "https://www.ithome.com/1/044/617.htm",
-     "pubDate": "Sat, 19 Dec 2026 14:59:07 GMT",
-     "summary": "IT之家 12 月 19 日消息，2026 鸿蒙游戏行业论坛 12 月 17 日在上海举行，由华为游戏中心主办。 据华为披露，截至 2026 年 11 月底，搭载 HarmonyOS 5 及以上的终端设备数已突破 1 亿。鸿蒙平台适配游戏突破 36000 款，超过 1000 家游戏厂商参与生态共建。 同时，鸿蒙玩家渗透率已超过 50%，鸿蒙游戏 ARPU（IT之家注：每用户平均收入）提升超 90%，付费率提升超 35%。 在上一届产业年会期间，《原神》《三角洲行动》《金铲铲之战》等热门游戏已完成鸿蒙版布局。华为称，九成头部新游已实现同步首发，玩家可在开服首日与好友进入游戏。 据介绍，鸿蒙系统提",
-     "source": "IT之家",
-     "zh": "华为鸿蒙平台适配游戏超 3.6 万款，玩家渗透率超 50%、付费率提升超 35%"
-    },
-    {
-     "title": "为 AI Coding 而生：Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型",
-     "link": "https://www.ithome.com/1/044/616.htm",
-     "pubDate": "Sat, 19 Dec 2026 14:50:23 GMT",
-     "summary": "IT之家 12 月 19 日消息，Anthropic 于当地时间 12 月 17 日在 GitHub 上开源了一项名为 Rattle 的编程语言（仓库地址为 anthropics / rattle），目前仍处于预览状态。 据项目 README 介绍，Rattle 是一门类似 Rust 的依赖类型（dependent type）语言，定位于高性能系统编程与形式化验证，主要面向未来由大语言模型（LLM）大量生成代码的开发场景。 Anthropic 从一开始就假定编写代码和完成证明的主要工作由 AI 模型承担，Rattle 的设计目标是让 AI 模型写出的代码可以通过证明得到检验，可证明程序的正确性",
-     "source": "IT之家",
-     "zh": "为 AI Coding 而生：Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型"
     },
     {
      "title": "单抗国采，正式规则发布",
@@ -2002,6 +2002,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "How much power does a PlayStation 5 actually use?",
+     "link": "https://www.engadget.com/2345225/how-much-power-playstation-5-uses/",
+     "pubDate": "Sat, 19 Dec 2026 15:45:00 +0000",
+     "summary": "Wondering if your PlayStation 5 is behind your higher power bill? Here's what the console really uses and what it could mean for your wallet.",
+     "source": "Engadget",
+     "zh": "How much power does a PlayStation 5 actually use?"
+    },
+    {
      "title": "Why new electric toothbrushes now include Bluetooth",
      "link": "https://www.engadget.com/2345221/why-new-electric-toothbrush-include-bluetooth/",
      "pubDate": "Sat, 19 Dec 2026 15:30:00 +0000",
@@ -2040,14 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "Consoles have come a long way, but DisplayPort still isn't on the menu. Here's what's behind that choice and what it could mean for the PS6 and next Xbox.",
      "source": "Engadget",
      "zh": "The reason why your PlayStation 5 and Xbox don't have a DisplayPort"
-    },
-    {
-     "title": "How to record your screen (with audio) on your iPad",
-     "link": "https://www.engadget.com/2345209/how-to-record-screen-with-audio-ipad/",
-     "pubDate": "Sat, 19 Dec 2026 14:30:00 +0000",
-     "summary": "Your iPad has a built-in screen recorder that works on its own. See how to use it and what to do when the sound or the button won't cooperate.",
-     "source": "Engadget",
-     "zh": "How to record your screen (with audio) on your iPad"
     },
     {
      "title": "Apple @ Work: Exhibitly turns iPhone text messages into court-ready PDFs on your Mac",
@@ -2250,12 +2250,20 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "中国建成世界最大规模强流质子超导直线加速器",
-     "link": "https://finance.eastmoney.com/news/1353,202612193959790092.html",
-     "pubDate": "Sat, 19 Dec 2026 23:30:43 +0800",
-     "summary": "记者19日从中国科学院近代物理研究所获悉，由该所承担建设的国家重大科技基础设施——加速器驱动嬗变研究装置(CiADS)近日迎来里程碑节点，其超导直线加速器顺利实现4K液氦低温下真空全线贯通，标志着世界上最大规模的强流质子超导直线加速器建成。 CiADS超导直线加速器本次全线真空贯通，加速器所有超导加速单元、束流管道、配套泵组与测量设备完成精准对接，整体达到超高真空低温运行指标，是中国在大型超导加速器研制领域自主创新的又一标志性成果。 图为CiADS超导直线加速器隧道。(中国科学院近代物理研究所供图) 中国科学院近代物理研究所介绍，该所直线加速器团队持续推进超导加速器行业标准化技术体系建设，攻克",
-     "source": "东方财富股票",
-     "zh": "中国建成世界最大规模强流质子超导直线加速器"
+     "title": "Anthropic boosting safeguards for using Claude in AI research",
+     "link": "https://seekingalpha.com/news/4684845-anthropic-boosting-safeguards-using-claude-ai-research?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 19 Dec 2026 10:53:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Anthropic boosting safeguards for using Claude in AI research"
+    },
+    {
+     "title": "Battle of the bots: SpaceX's Grok Bot wins early AI agent ranking over Meta's Muse",
+     "link": "https://seekingalpha.com/news/4684846-battle-of-the-bots-spacexs-grok-bot-wins-early-ai-agent-ranking-over-metas-muse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 19 Dec 2026 10:49:36 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Battle of the bots: SpaceX's Grok Bot wins early AI agent ranking over Meta's Muse"
     },
     {
      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
@@ -2274,52 +2282,12 @@ window.INDUSTRY_DATA = {
      "zh": "FAA looking at greater AI role for air traffic control: report"
     },
     {
-     "title": "宇通客车拟6.82亿元购买宇通商用车100%股权，拓展新能源重轻卡市场",
-     "link": "https://finance.eastmoney.com/news/11219,202612193959790180.html",
-     "pubDate": "Sat, 19 Dec 2026 23:20:16 +0800",
-     "summary": "12月19日， 宇通客车 公告（600066.SH）称，拟以自有资金 6.82 亿元 购买控股股东宇通集团所持 宇通 商用车 100% 股权 。本次交易构成关联交易，不构成重大资产重组，无须提交股东会审议。完成交割后，宇通 商用车 将成为 宇通客车 全资子公司并纳入合并报表。 据悉，宇通 商用车 主营 新能源 重卡、 新能源 轻卡产品的研发、制造与销售，在该领域已形成一定的技术积累和市场基础；其子公司业务涵盖 电池 、电机、电控、 充电桩 等 新能源 关键零部件，与公司在新能源商用车产业链上高度互补。 近年来，宇通商用车整体经营稳健。 2025年实现营收64.78亿元，净利润1.89亿元 。2",
-     "source": "东方财富股票",
-     "zh": "宇通客车拟6.82亿元购买宇通商用车100%股权，拓展新能源重轻卡市场"
-    },
-    {
-     "title": "最高检严打骗保与欠薪：前三季度3200余人涉医保骗保被诉，帮助超1.2万人追回欠薪1.5亿余元",
-     "link": "https://finance.eastmoney.com/news/11790,202612193959789935.html",
-     "pubDate": "Sat, 19 Dec 2026 23:14:05 +0800",
-     "summary": "据央视新闻12月19日从最高人民检察院获悉，2026年1月至9月，全国检察机关共批准逮捕医保骗保犯罪1300余人，起诉3200余人，推动形成“不敢骗”的高压态势。 据介绍，今年以来，全国检察机关聚焦重点人群保护、医疗保障、个人信息安全、劳动者权益保障等重点领域，统筹推进“检护民生”工作。1月至9月，全国检察机关共起诉被害人为老年人的犯罪4.3万余人、被害人为残疾人的犯罪3100余人；共批准逮捕侵犯公民个人信息犯罪2100余人、起诉4200余人，全力维护公民个人信息权益。 检察机关对侵害未成年人犯罪保持“零容忍”，2026年1月至9月，全国检察机关起诉侵害未成年人犯罪5.2万人，监督立案300余",
-     "source": "东方财富股票",
-     "zh": "最高检严打骗保与欠薪：前三季度3200余人涉医保骗保被诉，帮助超1.2万人追回欠薪1.5亿余元"
-    },
-    {
      "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
      "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
      "pubDate": "Sat, 19 Dec 2026 15:13:00 GMT",
      "summary": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
      "source": "MarketWatch",
      "zh": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning."
-    },
-    {
-     "title": "美就驻韩美军费用向韩“开价”美韩还能否“兄弟同心”？",
-     "link": "https://finance.eastmoney.com/news/1351,202612193959789619.html",
-     "pubDate": "Sat, 19 Dec 2026 23:10:42 +0800",
-     "summary": "当地时间12月18日，美国总统特朗普在佛罗里达州海湖庄园会见韩国总统李在明。 特朗普在回答记者相关提问时表示，美韩正在就美军驻扎问题进行讨论，他暗示韩国应当承担更多驻韩美军费用。他表示，双方力争达成协议，既让美军继续驻扎在韩国，又能让各方都满意。 特朗普暗示韩国应承担更多驻韩美军费用，体现了美国政府怎样的外交思路与立场？ 除军费分摊外，美韩在经济、安全领域摩擦不断，美韩关系因何生出嫌隙？ 未来美韩同盟还能否 “兄弟同心”？ 总台环球资讯《闪评》 专访中国国际问题研究院世界经济与发展研究所所长 王瑞彬 带来详细解读： 美暗示韩承担更多驻韩美军费用 据外媒报道，特朗普在同李在明的会见中抱怨说，美国",
-     "source": "东方财富股票",
-     "zh": "美就驻韩美军费用向韩“开价”美韩还能否“兄弟同心”？"
-    },
-    {
-     "title": "联域股份：公司植物照明业务快速放量 后续有望延续较好增长态势",
-     "link": "https://finance.eastmoney.com/news/11219,202612193959789579.html",
-     "pubDate": "Sat, 19 Dec 2026 23:03:00 +0800",
-     "summary": "人民财讯12月19日电， 联域股份 近日接受机构调研时表示，受益于海外设施农业扩容、温室与垂直农场持续建设，叠加存量种植设施高能效 LED 灯具更新改造需求释放，公司 植物照明 业务快速放量，后续有望延续较好增长态势。 （文章来源：证券时报网）",
-     "source": "东方财富股票",
-     "zh": "联域股份：公司植物照明业务快速放量 后续有望延续较好增长态势"
-    },
-    {
-     "title": "光伏组件退役潮来了！回收产业爆发",
-     "link": "https://finance.eastmoney.com/news/1355,202612193959789758.html",
-     "pubDate": "Sat, 19 Dec 2026 23:02:49 +0800",
-     "summary": "据中国光伏行业协会预计，2030年后国内光伏组件废弃量将迎来高峰，年废弃量约140万吨。近年来，部分光伏组件已经到达退役年限，技术升级也带来了大批量的组件换新，组件“退役潮”正加速到来。 在江苏常州一家光伏组件回收企业，记者注意到，退役光伏组件已经基本堆满了仓库。企业负责人告诉记者，今年光伏组件退役量增长较快，企业也加紧在周边地区收货，目前仓库的库存能满足3个月以上的产能消耗。 据了解，前几年光伏退役组件量少价低，不具备规模效应，运输成本有时甚至比组件的成本还要高。今年银、 铜 等金属价格在高位震荡，回收效益有所提高，企业也在提高有价资源的回收率。 业内人士判断，光伏组件回收是光伏全产业链绿色",
-     "source": "东方财富股票",
-     "zh": "光伏组件退役潮来了！回收产业爆发"
     },
     {
      "title": "Largecap banks, Robinhood, Principal Financial lead gainers: week's financials wrap",
@@ -2352,14 +2320,6 @@ window.INDUSTRY_DATA = {
      "summary": "How to prepare your kids for those pervasive consumer installment loans.",
      "source": "MarketWatch",
      "zh": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money"
-    },
-    {
-     "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-     "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-     "pubDate": "Sat, 19 Dec 2026 14:59:19 GMT",
-     "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-     "source": "CNBC",
-     "zh": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI"
     },
     {
      "title": "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here’s what may be on the table",
@@ -2410,14 +2370,6 @@ window.INDUSTRY_DATA = {
      "zh": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds"
     },
     {
-     "title": "12月19日晚间央视新闻联播要闻集锦",
-     "link": "https://finance.eastmoney.com/news/1345,202612193959776573.html",
-     "pubDate": "Sat, 19 Dec 2026 20:41:26 +0800",
-     "summary": "今日摘要 习近平总书记对做好“三农”工作作出的重要指示引发热烈反响，广大干部群众表示，总书记的重要指示为做好“三农”工作提供了重要遵循，要认真学习领会、坚决贯彻落实，以实际行动为农业农村现代化建设贡献力量。 李强主持召开国务院常务会议。 赵乐际对印度尼西亚进行正式友好访问。 我国7400多万亩高标准农田建设任务加快推进。 今年以来，一系列支持政策加速落地，持续激活住房消费潜力。 【党旗在基层一线高高飘扬】今天来看，供电部门组成党员突击队，深入大别山区抗雪保电。 大批日本民众在东京集会，抗议日本政府修订“安保三文件”，加速“再军事化”。 内容速览 不断推动农业农村现代化迈出坚实步伐——习近平总书",
-     "source": "东方财富资讯",
-     "zh": "12月19日晚间央视新闻联播要闻集锦"
-    },
-    {
      "title": "XT-6之外，萨洛蒙下一阶段增长靠什么？",
      "link": "http://www.eeo.com.cn/2026/1219/1132810.shtml",
      "pubDate": "Sat, 19 Dec 2026 20:10:00 +0800",
@@ -2432,14 +2384,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog"
-    },
-    {
-     "title": "Deja Brew: Is there 1980s Starbucks magic in Pura Vida Miami?",
-     "link": "https://seekingalpha.com/news/4684396-deja-brew-is-there-1980s-starbucks-magic-in-pura-vida-miami?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 19 Dec 2026 07:00:48 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Deja Brew: Is there 1980s Starbucks magic in Pura Vida Miami?"
     },
     {
      "title": "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus",
@@ -2466,14 +2410,6 @@ window.INDUSTRY_DATA = {
      "zh": "谁能决定美国AI基建的成败？高盛点名数据中心建设关键州"
     },
     {
-     "title": "ALPS Sector Dividend Dogs ETF declares quarterly distribution of $0.6613",
-     "link": "https://seekingalpha.com/news/4684842-alps-sector-dividend-dogs-etf-declares-quarterly-distribution-of-06613?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 19 Dec 2026 06:47:14 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "ALPS Sector Dividend Dogs ETF declares quarterly distribution of $0.6613"
-    },
-    {
      "title": "储气创季节新低，欧盟两周后却要禁掉第二大LNG供应来源，欧洲这个冬天靠什么撑过去",
      "link": "https://wallstreetcn.com/articles/3788513",
      "pubDate": "Sat, 19 Dec 2026 19:46:12 +0800",
@@ -2488,6 +2424,70 @@ window.INDUSTRY_DATA = {
      "summary": "据新华社，美国国会参议院民主党领袖查克·舒默18日表示， 为人工智能（AI）设置监管护栏将是民主党在美新一届国会的“最高优先事项”，民主党计划在新一届国会履职初期推动相关立法。 舒默当天在介绍民主党新一届国会工作计划时说，民主党的参议院委员会负责人已开始研究相关立法方案， 拟在新一届国会履职后的前6个月内推动为AI设置有力的监管护栏 ，并推动限制数据中心扩张和降低电力成本等方面的立法。 舒默称，美国民众要求国会采取行动，相关立法有望获得两党支持；即使得不到共和党支持，民主党也将继续推动。这一表态意味着，AI监管在华盛顿的政策优先级明显上升，但新规能否执行仍取决于总统特朗普的态度，而他此前多次拒",
      "source": "华尔街见闻",
      "zh": "美民主党，拟在新一届国会优先推动AI监管立法"
+    },
+    {
+     "title": "美国住房短缺是个伪命题？两年盖出了够745万人住的房子，人口只增162万",
+     "link": "https://wallstreetcn.com/articles/3788511",
+     "pubDate": "Sat, 19 Dec 2026 19:09:22 +0800",
+     "summary": "美国房地产行业多年来一直宣称“住房短缺”，但这一说法正面临一组数字的反驳：2025至2026两年间，美国住房存量净增近300万套，按平均每套2.5人计算，足以容纳约745万人；而同期美国人口只增加了162万。 美国人口普查局12月17日公布的估计显示，截至2026年7月1日的12个月里，美国人口仅增长0.15%，即50.79万人，至3.4229亿人；净国际移民（迁入人数减迁出人数）数十年来首次转负，为-2.8万人。 人口增长接近停滞的同时，供应仍在快速累积：2027年美国住房存量预计再增约140万套，而人口预计只增18.2万人。 Wolf Street创始人Wolf Richter在最新文章中",
+     "source": "华尔街见闻",
+     "zh": "美国住房短缺是个伪命题？两年盖出了够745万人住的房子，人口只增162万"
+    },
+    {
+     "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+     "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+     "pubDate": "Sat, 19 Dec 2026 11:00:00 GMT",
+     "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
+     "source": "Financial Times",
+     "zh": "Iran stand-off threatens to derail US defence bill for first time in 65 years"
+    },
+    {
+     "title": "匹克球三年进击",
+     "link": "http://www.eeo.com.cn/2026/1219/1132729.shtml",
+     "pubDate": "Sat, 19 Dec 2026 18:18:46 +0800",
+     "summary": "网球在中国发展数十年，核心运动人数不过数百万量级。匹克球用三年时间走完许多运动项目十年才走完的路：这项新兴运动为何成长得这么快？从民间自发热度到体系化、赛事化运营，这中间又发生了什么？",
+     "source": "经济观察网",
+     "zh": "匹克球三年进击"
+    },
+    {
+     "title": "历史8轮复盘：A股市场底还有多远？",
+     "link": "https://wallstreetcn.com/articles/3788510",
+     "pubDate": "Sat, 19 Dec 2026 18:16:48 +0800",
+     "summary": "A股政策底已经成共识，市场底还有多远？ 招商证券策略团队（李昊阳、陈星宇）的最新专题报告系统复盘了2005年以来万得全A的八次市场底部。报告的核心判断是： 本轮调整的跌幅与时间均已走完历史中位数约七成，交易降温、主线超跌与宽基ETF承接等信号陆续兑现，市场已进入底部区域的下沿；但估值消化与持仓结构改善仍待推进，修复的持续性最终取决于政策与盈利能否接续。 本轮万得全A自2026年5月13日的高点起，至11月18日累计下跌25.8%，历时128个交易日，日均跌幅0.20%，按下跌节奏属中速型。招商证券以“前期跌幅与后期反弹均超过25%”为识别标准，2005年以来共识别出八次市场底部， 本轮跌幅已越",
+     "source": "华尔街见闻",
+     "zh": "历史8轮复盘：A股市场底还有多远？"
+    },
+    {
+     "title": "华尔街旧交易法则集体失灵！逢低买入股票、追科技不赚钱，黄金、美债避险也失灵了",
+     "link": "https://wallstreetcn.com/articles/3788509",
+     "pubDate": "Sat, 19 Dec 2026 18:03:12 +0800",
+     "summary": "华尔街正以一波强劲反弹为动荡的一周收尾，但这并没有消除笼罩2027年前景的疑问：在一个旧规则接连失效的市场里，收益该从哪里来。 本周美股先连续两个交易日下跌，随后三个交易日反弹，创2025年4月以来最佳三日表现。甲骨文与美光的财报给AI交易发出相互矛盾的信号；黏性通胀数据强化了美联储进一步加息的理由，消费者信心跳升则指向对经济前景的乐观。 全年来看，标普500指数上涨近7%，为四年来最弱的年度涨幅，仅为前三年增速的三分之一，而且全靠本周尾段的反弹。据彭博报道，创纪录的2万亿美元资金涌入美国交易所交易基金，但投资者在多数市场承担风险所获得的回报却在萎缩：债券录得亏损，黄金下跌16%，创下十多年来",
+     "source": "华尔街见闻",
+     "zh": "华尔街旧交易法则集体失灵！逢低买入股票、追科技不赚钱，黄金、美债避险也失灵了"
+    },
+    {
+     "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+     "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+     "pubDate": "Sat, 19 Dec 2026 06:00:01 GMT",
+     "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+     "source": "CNBC",
+     "zh": "Countries are racing to build small nuclear reactors. They disagree on who should pay"
+    },
+    {
+     "title": "Santa Claude is coming to town. No more checking it twice",
+     "link": "https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1",
+     "pubDate": "Sat, 19 Dec 2026 05:00:41 GMT",
+     "summary": "The end of having to fill in online forms is AI’s greatest gift to us",
+     "source": "Financial Times",
+     "zh": "Santa Claude is coming to town. No more checking it twice"
+    },
+    {
+     "title": "Be a Buffett of ideas",
+     "link": "https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1",
+     "pubDate": "Sat, 19 Dec 2026 05:00:30 GMT",
+     "summary": "Contempt for novelty is even more important in intellectual life than in investment",
+     "source": "Financial Times",
+     "zh": "Be a Buffett of ideas"
     }
    ]
   },

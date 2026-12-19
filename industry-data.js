@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/19 18:49:46",
+ "generated_at": "2026/12/19 19:04:17",
  "recent_days": 7,
  "industries": [
   {
@@ -98,14 +98,6 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI 向 ChatGPT 添加实时视频聊天"
     },
     {
-     "title": "The Data Scientist Who Never Built a Model",
-     "link": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
-     "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
-     "summary": "SQL, statistics, and clear metrics answer many business questions without machine learning.",
-     "source": "KDnuggets",
-     "zh": "从未构建过模型的数据科学家"
-    },
-    {
      "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
      "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
      "pubDate": "Fri, 18 Dec 2026 14:43:28 +0000",
@@ -168,14 +160,6 @@ window.INDUSTRY_DATA = {
      "summary": "2027，超级智能之年。 全球AI竞赛进入决赛圈，AI正以指数级的速度重塑世界。 新智元All in ASI，现招募两个核心战位——ASI架构师（年薪70-100万）与ASI主笔（年薪50-70万），坐标北京上地，虚位以待。 简历投递邮箱：wangliyang@aiera.com.cn HR微信号：Dr-wly 工作地点：北京·海淀区·上地·中关村软件园 注意，投递时请在邮件标题注明应聘岗位（ASI架构师/ASI主笔），岗位可附上代表作品链接。",
      "source": "新智元",
      "zh": "2027，超级智能之年：新智元英雄帖"
-    },
-    {
-     "title": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
-     "link": "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict",
-     "pubDate": "Fri, 18 Dec 2026 13:00:00 +0000",
-     "summary": "The AI coding tool space has never been more crowded, and for data scientists, picking the wrong one costs real time. Here’s a direct comparison of the three leading contenders in 2026.",
-     "source": "KDnuggets",
-     "zh": "数据科学领域的 Cursor、GitHub Copilot 与 Windsurf：这是我的结论"
     },
     {
      "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
@@ -248,6 +232,22 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | 李水青 编辑 | 漠影 数万场对话背后，藏着多少服务漏洞和经营机会？ 每天早上，某大型快递企业的客服主管都要从一堆通话记录里寻找答案。哪些快递员服务不到位？哪些站点频繁出现揽收异常？他需要从海量通话记录中抽取样本，逐条核对、记录和归类，才能大致还原业务现场。即使如此，也难免遗漏问题。 这也是企业AI落地面临的一道现实难题。全球知名客户体验智能服务商CallMiner发布的《2025 客户体验（CX）行业全景报告》显示，96%的客户体验管理者认为AI至关重要，但仍有 42%的企业依靠人工分析客户数据。 麦肯锡2026年研究也指出，只有 7%的企业实现了AI全面规模化应用，数据准",
      "source": "智东西",
      "zh": "当AI读懂业务对话：企业工作流智能体如何走进业务现场"
+    },
+    {
+     "title": "How we built Intelligent UI in ChatGPT",
+     "link": "https://openai.com/index/how-we-built-intelligent-ui",
+     "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
+     "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+     "source": "OpenAI",
+     "zh": "我们如何在 ChatGPT 中构建智能 UI"
+    },
+    {
+     "title": "Introducing GPT-Live-1.2 with full-duplex video",
+     "link": "https://openai.com/index/introducing-gpt-live-1-2",
+     "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
+     "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+     "source": "OpenAI",
+     "zh": "推出具有全双工视频的 GPT-Live-1.2"
     }
    ]
   },
@@ -1098,6 +1098,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more",
+     "link": "https://endpoints.news/anthropic-launches-claude-conjectures-biopharmas-winners-and-losers-and-more/",
+     "pubDate": "Sat, 19 Dec 2026 11:00:38 +0000",
+     "summary": "Welcome to the new Weekly You may notice our newsletter has a new look, but we’ll still deliver the biggest headlines of the week straight to your inbox every Saturday morning. I’m writing this newsletter ...",
+     "source": "Endpoints News",
+     "zh": "Anthropic推出克劳德猜想；生物制药的赢家和输家；还有更多"
+    },
+    {
      "title": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
      "link": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
      "pubDate": "Fri, 18 Dec 2026 22:16:48 +0000",
@@ -1208,14 +1216,6 @@ window.INDUSTRY_DATA = {
      "summary": "This year’s theme for the Endpoints News JPMorgan event is biopharma’s changing balance of power. We’re at a moment when some of the industry’s traditional centers — including large legacy companies as well ...",
      "source": "Endpoints News",
      "zh": "JPM 的端点：我们如何定义 2027 年生物制药议程"
-    },
-    {
-     "title": "The Endpoints winners and losers list: Best and worst of biotech in 2026",
-     "link": "https://endpoints.news/the-endpoints-winners-and-losers-list-best-and-worst-of-biotech-in-2026/",
-     "pubDate": "Fri, 18 Dec 2026 13:30:55 +0000",
-     "summary": "Well, well, well. It’s that time of the year, when we drop the mask and tell you what we really think. It’s been a great year for biotech by many measures. Markets are mostly thriving ...",
-     "source": "Endpoints News",
-     "zh": "Endpoints 赢家和输家名单：2026 年最好和最差的生物技术"
     },
     {
      "title": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
@@ -1754,12 +1754,52 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "摩根士丹利：Anthropic 约 76% 算力用于训练、研发等，为其提供算力的谷歌仅 40%",
+     "link": "https://www.ithome.com/1/044/588.htm",
+     "pubDate": "Sat, 19 Dec 2026 10:59:27 GMT",
+     "summary": "IT之家 12 月 19 日消息，摩根士丹利分析师布莱恩 · 诺瓦克（Brian Nowak）及其团队在研报中表示，按 2026 年底预测口径， Anthropic 将其 76% 的算力投入到模型训练、研发及内部使用中 ；相比之下，Meta 的这一比例约为 64%，谷歌则为 40%。 根据预测，到 2028 年底，Anthropic 用于训练、研发及内部使用的算力占比将达到约 80%，谷歌预计升至 45%；Meta 的这一比例预计在 2027 年达到 78%，并在 2028 年回落至 76% 左右。 据估计，2027 年底 Anthropic 的总算力将达到 10.9 吉瓦，其中 8.5 吉瓦",
+     "source": "IT之家",
+     "zh": "摩根士丹利：Anthropic 约 76% 算力用于训练、研发等，为其提供算力的谷歌仅 40%"
+    },
+    {
+     "title": "麦当劳中国想卖了",
+     "link": "https://www.huxiu.com/article/4914924.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 18:47:30 +0800",
+     "summary": "本文来自微信公众号： 投资界 ，作者：周佳丽 退出时机。 报道/投资界PEdaily 临近年末，并购江湖并不平静。 市场消息传来，中信资本正考虑出售麦当劳中国的部分股权。对此，中信资本对投资界表示：目前不对市场传闻发表评论。 这是一笔足以写入中国并购教科书的交易。回想2017年初，中信系组团以20.8亿美元拿下麦当劳中国20年特许经营权，“金拱门”随之诞生。九年间，中信系加速推动这家美国快餐巨头的本土化进程：门店从两千多家一路扩张至约8400家，中国跃升为麦当劳全球第二大市场，回报故事堪称精彩。 适逢消费并购氛围回暖，麦当劳中国若真放出部分股权，怕是不缺买家。 麦当劳中国最大股东 想卖了 即便",
+     "source": "虎嗅",
+     "zh": "麦当劳中国想卖了"
+    },
+    {
+     "title": "我妈含辛茹苦一个人养大了我，却从高一开始就不停抱怨自己的男人，还PUA我女儿",
+     "link": "https://www.huxiu.com/article/4914923.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 18:46:08 +0800",
+     "summary": "本文来自微信公众号： 叶檀财经 ，作者：叶檀，原文标题：《我妈含辛茹苦一个人养大了我，却从高一开始就不停抱怨自己的男人，还PUA我女儿丨叶檀回信》 长期征集 日子很难，生活不容易，每个人都有自己的苦，有苦说不出的感觉，受苦的人最懂。 和吃苦相比，有苦难言，无人问津，可能比苦本身还难受。 重生之后，叶檀老师变了很多，变得能吃苦，吃自己的苦，吃别人的苦。 她说，有苦我们一起分担。 每周六，叶檀老师都会亲自回复，并在公众号上发出，有苦难言的朋友，如果你也想和叶檀老师倾诉，把你的故事，发送到邮箱yetanbusiness@163.com，叶檀老师看到，一定会回复。 记住，这世界还有人，关心你，在乎你，",
+     "source": "虎嗅",
+     "zh": "我妈含辛茹苦一个人养大了我，却从高一开始就不停抱怨自己的男人，还PUA我女儿"
+    },
+    {
      "title": "A look at Micron&apos;s planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)",
      "link": "https://www.techmeme.com/261219/p9#a261219p9",
      "pubDate": "Sat, 19 Dec 2026 05:35:01 -0500",
      "summary": "CNBC : A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment &nbsp; &mdash;&nbsp; An abandoned Nestl&eacute; factory in upstate New York, roughly 90 miles south of the Canadian border by car &he",
      "source": "Techmeme",
      "zh": "美光科技计划在纽约州锡拉丘兹附近建造价值 100B 美元的巨型工厂，旨在雇用 9,000 名员工，尽管全国范围内存在反人工智能情绪，但该工厂在当地广受欢迎 (CNBC)"
+    },
+    {
+     "title": "拒绝 Cookie 只是走过场？OpenDingo 实测 42% 的网站仍追踪、近半在确认前就已启动",
+     "link": "https://www.ithome.com/1/044/567.htm",
+     "pubDate": "Sat, 19 Dec 2026 10:29:12 GMT",
+     "summary": "IT之家 12 月 19 日消息，网站检测机构 OpenDingo 于 2026 年 11 月至 12 月从欧盟访问视角对 40,215 个网站进行了检测，并在其研究报告中指出，在显示 Cookie 横幅且确认“全部拒绝”点击生效的 9,260 个网站中， 41.9%（3,877 个）在用户拒绝后仍继续加载知名第三方追踪服务 。 IT之家注：这次测试的 40,215 个网站，由 24,203 个公开榜单上的热门站点和 16,012 个科技圈常讨论的小众站点组成（剔除了政府、军方、央行、公立医院以及纯登录页）。 其中，32.9%（13,235 个）的网站会弹出 Cookie 提示框，确认“全部拒",
+     "source": "IT之家",
+     "zh": "拒绝 Cookie 只是走过场？OpenDingo 实测 42% 的网站仍追踪、近半在确认前就已启动"
+    },
+    {
+     "title": "虚拟偶像粉丝圈网暴背后：央视揭秘“网络开盒”黑产链条，涉案信息达 6 亿余组",
+     "link": "https://www.ithome.com/1/044/564.htm",
+     "pubDate": "Sat, 19 Dec 2026 10:28:30 GMT",
+     "summary": "IT之家 12 月 19 日消息，央视《今日说法》披露了一起粉丝圈网暴背后的“网络开盒”黑产链条。 在这一案例中，演员小雨（化名）因粉丝站队纷争被“开盒”，个人信息遭公开传播，涉案人员最终被全链条打击。 据央视介绍，小雨是某虚拟偶像团体成员，该团体全平台粉丝超过 100 万。2023 年起，粉丝间的攻击和谩骂让小雨成为被“开盒”对象，其身份证、电话、家庭住址、常用 App 注册账号等信息被公开。 后来，小雨去医院的就诊信息、所开药物也被披露。她选择报警。办案人员查明，开盒者为赵某、成某某二人，其中赵某是某高校计算机专业在读博士生，两人均为该偶像团体的狂热粉丝。 因团体分工调整，赵某对小雨产生敌",
+     "source": "IT之家",
+     "zh": "虚拟偶像粉丝圈网暴背后：央视揭秘“网络开盒”黑产链条，涉案信息达 6 亿余组"
     },
     {
      "title": "为什么百万级豪车，会在一个成熟零部件上出问题？",
@@ -1818,14 +1858,6 @@ window.INDUSTRY_DATA = {
      "zh": "米哈游高明静谈 AI 创作：始终是辅助工具，无法取代人的灵感与判断"
     },
     {
-     "title": "毛利率还在八成，锦波生物怎么就丢了六成利润？",
-     "link": "https://www.huxiu.com/article/4914910.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 18:00:38 +0800",
-     "summary": "本文来自微信公众号： 陆玖商业评论 ，作者：明明 去年第三季度，锦波经营活动净流入1.72亿元，今年同期只剩1340万元。单季现金流受结算节奏影响大，把时间拉长到九个月，净流入仍同比减少44.71%，降至3.06亿元。这些数字并不能证明经销商在压货。它们倒是让一个问题变得很具体。厂家已经在价格上作了让步，什么时候能在回款上尝到甜头？ 锦波生物最近换了一张营业执照。 放在过去，翻这家山西公司的公告，最费劲的是弄清楚几个生僻的医学名词。这回倒好，新添的几项生意，逛一趟超市大致就能看明白。日用品、食品、食品添加剂，还有保健食品。 12月11日，锦波生物公告，前一天已经领到了新执照。一个多月前，董事会",
-     "source": "虎嗅",
-     "zh": "毛利率还在八成，锦波生物怎么就丢了六成利润？"
-    },
-    {
      "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
      "link": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
      "pubDate": "Sat, 19 Dec 2026 10:00:00 +0000",
@@ -1850,14 +1882,6 @@ window.INDUSTRY_DATA = {
      "zh": "创历史同期新高！今年 1 至 11 月全国铁路发送旅客 45 亿人次，同比增长 5.1%"
     },
     {
-     "title": "赵露思入局、幸运咖换帅：茶饮巨头为什么还在死磕多品牌？",
-     "link": "https://www.huxiu.com/article/4914913.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 17:55:44 +0800",
-     "summary": "本文来自微信公众号： 剁椒Spicy ，作者：剁椒团队 赵露思的RDD宇宙终于扩张到了奶茶。 近日，艺人赵露思主理的个人IP品牌ROSYDOEDIAN旗下茶饮线“多一点-ROSYDOEDIAN DRINKS”在苏州连起两店围挡，长沙首店也开始预热。品牌背后的苏州多一点餐饮管理有限公司由七分甜集团创始人谢焕城担任法人，七分甜集团持股49%。 这不是赵露思和七分甜集团的第一次接触。 今年9月24日，七分甜集团旗下的泰式茶饮品牌“泰柯茶园”官宣赵露思出任全球品牌代言人，代言合作随即升级为合资共创。 曾经靠一杯杨枝甘露火遍商场负一层的七分甜，已经悄然转型成了一家“品牌投资与运营平台”，在过去一年内孵化",
-     "source": "虎嗅",
-     "zh": "赵露思入局、幸运咖换帅：茶饮巨头为什么还在死磕多品牌？"
-    },
-    {
      "title": "消费税改革背后，一套延续数十年的发展逻辑正在改变",
      "link": "https://www.tmtpost.com/8246462.html",
      "pubDate": "Sat, 19 Dec 2026 17:51:52 +0800",
@@ -1866,36 +1890,12 @@ window.INDUSTRY_DATA = {
      "zh": "消费税改革背后，一套延续数十年的发展逻辑正在改变"
     },
     {
-     "title": "消息称 1.8 亿像素富士中画幅相机“GFX180”将于明年上半年发布",
-     "link": "https://www.ithome.com/1/044/546.htm",
-     "pubDate": "Sat, 19 Dec 2026 09:48:37 GMT",
-     "summary": "IT之家 12 月 19 日消息，Fuji Rumors 于当地时间 12 月 17 日爆料，据可靠消息来源透露， 富士“GFX180”中画幅相机计划于 2027 年上半年发布 。 今年年初，Fuji Rumors 就曾爆料，富士将发布中画幅 GFX 系列相机（暂称为富士 GFX180），采用 1.8 亿像素传感器。 IT之家注意到，在 12 月 2 日举行的富士胶片 X Summit 巴黎 2026 发布会结尾，富士胶片展示了一块标有“正在开发中”的 1.8 亿像素传感器以及一款未来 GFX 机身的轮廓。 延伸阅读 富士 GFX 系列定位中画幅专业产品线，传感器尺寸为 43.8×32.9 毫",
-     "source": "IT之家",
-     "zh": "消息称 1.8 亿像素富士中画幅相机“GFX180”将于明年上半年发布"
-    },
-    {
      "title": "在欧洲，亚马逊开始学习拼多多",
      "link": "https://www.tmtpost.com/8246313.html",
      "pubDate": "Sat, 19 Dec 2026 17:45:55 +0800",
      "summary": "显性佣金砍半，亚马逊打算靠什么把钱赚回来？",
      "source": "钛媒体",
      "zh": "在欧洲，亚马逊开始学习拼多多"
-    },
-    {
-     "title": "马斯克再谈中国市场：最大且最具挑战性，对中国怀有极大的敬意",
-     "link": "https://www.ithome.com/1/044/544.htm",
-     "pubDate": "Sat, 19 Dec 2026 09:44:34 GMT",
-     "summary": "IT之家 12 月 19 日消息，特斯拉 CEO 埃隆・马斯克今日在 X 上谈及中国市场时表示，中国是世界上最大、最具挑战性的市场，并称自己对中国怀有极大的敬意。 IT之家注意到，此次互动源于一位网友发布的帖子。该网友称，特斯拉 Model Y 是中国销量第一的新车车型，无论按照营收还是毛利率计算均位居榜首，Model 3 则排名第二。马斯克回应称：“中国是世界上最大、最具挑战性的市场。” 随后，另一位网友在评论区发布了一段包含马斯克古风形象的 AI 视频，并配文称“埃隆非常热爱中国”。对此，马斯克回应称：“确实。我对中国怀有极大的敬意。”",
-     "source": "IT之家",
-     "zh": "马斯克再谈中国市场：最大且最具挑战性，对中国怀有极大的敬意"
-    },
-    {
-     "title": "月之暗面首款 Flash 级模型：Kimi K3.2 Flash 曝光，保留百万上下文",
-     "link": "https://www.ithome.com/1/044/543.htm",
-     "pubDate": "Sat, 19 Dec 2026 09:37:54 GMT",
-     "summary": "IT之家 12 月 19 日消息，X 平台博主 @lyraxana 爆料称，Kimi K3.2 Flash 已经部署，目前正由早期测试者进行测试。 据悉，这是月之暗面推出的首款 Flash 级模型，在保留 1M 完整上下文窗口的同时，具备了视觉、视频处理及推理能力。 博主此前还表示，Kimi K3.2 在内部完成了最后一个关键节点，预计于本月发布。 IT之家注意到，晚点 LatePost 此前爆料， 月之暗面近期将发布首款 Flash 模型 ， 这款 Flash 模型将能用国产芯片推理 。 相关阅读： 《 月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配 》",
-     "source": "IT之家",
-     "zh": "月之暗面首款 Flash 级模型：Kimi K3.2 Flash 曝光，保留百万上下文"
     },
     {
      "title": "AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价",
@@ -2001,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Your new phone might not be as new as you think. Here’s how to check",
+     "link": "https://www.androidauthority.com/new-phone-hardware-checklist-3747401/",
+     "pubDate": "Sat, 19 Dec 2026 11:00:01 +0000",
+     "summary": "How to spot the warning signs of a pre-owned phone.",
+     "source": "Android Authority",
+     "zh": "您的新手机可能不像您想象的那么新。检查方法如下"
+    },
     {
      "title": "US soldier who won $400,000 on Polymarket from Maduro bet convicted of wire fraud",
      "link": "https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/",
@@ -2218,14 +2226,6 @@ window.INDUSTRY_DATA = {
      "zh": "为什么你不应该相信你看到的每一个验证码"
     },
     {
-     "title": "JBL Live Pro 2 noise canceling earbuds are $90 off in Blue",
-     "link": "https://www.androidauthority.com/jbl-live-pro-2-deal-3748479/",
-     "pubDate": "Fri, 18 Dec 2026 20:50:06 +0000",
-     "summary": "The JBL Live Pro 2 earbuds are 53% off on Amazon in Blue, their lowest price in at least six months.",
-     "source": "Android Authority",
-     "zh": "JBL Live Pro 2 降噪耳塞（蓝色）立减 90 美元"
-    },
-    {
      "title": "7 tech gifts for mom that are anything but boring",
      "link": "https://www.engadget.com/2347334/tech-gifts-for-mom-anything-but-boring/",
      "pubDate": "Fri, 18 Dec 2026 20:45:02 +0000",
@@ -2249,6 +2249,54 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "中国航发召开2026年航空发动机现代化产业体系建设大会",
+     "link": "https://finance.eastmoney.com/news/1355,202612193959767189.html",
+     "pubDate": "Sat, 19 Dec 2026 18:54:00 +0800",
+     "summary": "据中国航发消息，12月18日，中国航发召开2026年航空发动机现代化产业体系建设大会。会议强调，要牢牢把握“1+5+N”现代化产业体系的重点任务，以新目标新任务牵引突围破局。商用动力产业要坚持以客户为中心，构建一体化产业链体系；民用燃机产业要站在服务国家战略的高度统筹谋划，找准未来开发场景；通航动力产业要提升市场营销和客户服务能力，打造爆款产品、打响品牌；系统机载产业要主动融入 大飞机 产业链，拓展新市场、新用户；先进材料与制造服务业要大胆改革，拓展检验检测、运维保障、技术服务等业务在高端工业领域的应用。在未来产业发展中，要推动工业软件加快实现自主研发和推广应用，促进 人工智能 与型号研制、经",
+     "source": "东方财富股票",
+     "zh": "中国航发召开2026年航空发动机现代化产业体系建设大会"
+    },
+    {
+     "title": "传化华南基地正式投产",
+     "link": "https://finance.eastmoney.com/news/1355,202612193959766924.html",
+     "pubDate": "Sat, 19 Dec 2026 18:47:13 +0800",
+     "summary": "12月18日，佛山（三水） 新材料 产业园投运暨传化华南基地投产仪式举行。当地省市区相关部门负责人、行业协会与科研院所代表，以及巴斯夫等全球战略合作伙伴与客户代表到达现场。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "传化华南基地正式投产"
+    },
+    {
+     "title": "下周将有37只个股解禁 合计解禁市值392亿元",
+     "link": "https://finance.eastmoney.com/news/11215,202612193959765767.html",
+     "pubDate": "Sat, 19 Dec 2026 18:36:00 +0800",
+     "summary": "据证券时报·数据宝统计，下周将有37只个股解禁，按照最新收盘价计算，合计解禁市值392亿元。 优迅股份 的解禁规模最大，下周将有0.47亿股上市流通，解禁市值达70.14亿元。 海看股份 的解禁规模次之，下周将有2.95亿股上市流通，解禁股主要为首发原股东限售股份，解禁市值达56.21亿元。 从解禁比例来看，下周面临解禁的个股中5只个股的解禁比例超50%， 江天科技 的解禁比例最高，达81.95%。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "下周将有37只个股解禁 合计解禁市值392亿元"
+    },
+    {
+     "title": "中央气象台12月19日18时继续发布低温黄色预警",
+     "link": "https://finance.eastmoney.com/news/11790,202612193959766625.html",
+     "pubDate": "Sat, 19 Dec 2026 18:35:13 +0800",
+     "summary": "中央气象台12月19日18时继续发布低温黄色预警： 受冷空气和雨雪天气共同影响，预计12月19日20时至22日08时，新疆北部、西北地区、东北地区北部和东部、西南地区东部、江汉、江淮、江南、华南等地部分地区的日最低气温较历史同期偏低5℃以上，其中，新疆北部、青海北部、甘肃南部、川西高原北部、湖北西部、安徽中南部、云南西北部、贵州东部、湖南大部、江西南部、广西东部、广东北部和西部、福建南部等地部分地区偏低7℃以上；最低气温0℃线将位于云南北部、贵州南部、广西北部至广东北部、福建南部一带。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "中央气象台12月19日18时继续发布低温黄色预警"
+    },
+    {
+     "title": "打通信息共享堵点！国家级物流大数据平台发布",
+     "link": "https://finance.eastmoney.com/news/1355,202612193959766059.html",
+     "pubDate": "Sat, 19 Dec 2026 18:34:08 +0800",
+     "summary": "12月19日，在中国数联第二届科技创新暨生态伙伴大会上， 国家级 物流 大数据 平台——“ 物流 有数”正式发布 。 中国证券报·中证金牛座记者从现场获悉，作为 物流 供应链行业国家数据公共基础设施，“物流有数”平台承担国家物流网的数据联接中枢和标准规范接口职能，推动公共数据资源开发利用，支持各类经营主体数据互联对接， 打通区域、行业和物流枢纽之间的信息共享堵点 ，向全行业提供普惠、中立的数据联接与数智化服务。 据介绍，该平台首发基础公益、市场普惠、商业增值等3类30余款产品和服务，覆盖物流八大领域。作为全行业安全可信的数据联接交互中枢，平台向各类主体提供统一接入与按场景调用能力。 同时，“物",
+     "source": "东方财富股票",
+     "zh": "打通信息共享堵点！国家级物流大数据平台发布"
+    },
+    {
+     "title": "日本发生7.4级地震后发布“超级地震”预警，8.0级地震概率上升",
+     "link": "https://finance.eastmoney.com/news/11058,202612193959766598.html",
+     "pubDate": "Sat, 19 Dec 2026 18:33:59 +0800",
+     "summary": "12月18日，日本北部主岛北海道附近海域发生里氏7.4级强烈地震，但日本气象厅表示，没有引发海啸的危险。 日本气象厅随后对北海道和日本东北沿海其他六个县发布了“特大地震”预警，敦促居民在接下来的一周内格外小心。 该机构称，地震于周五晚间袭击了北海道东海岸附近海域，初步震级为 7.2 级，震源深度为 25 英里，震中位于千岛海沟（或称库页海沟）北端。 2026年12月18日，日本沿海发生7.4级地震后，日本国家灾害管理部门宣布对该国北部岛屿发布重大地震预警。 美联社共同社新闻 日本气象厅在周六早些时候发布的地震预警声明中，将此次地震震级上调至7.4级。 该咨询报告涵盖东北沿海的182个市镇。 官",
+     "source": "东方财富股票",
+     "zh": "日本发生7.4级地震后发布“超级地震”预警，8.0级地震概率上升"
+    },
     {
      "title": "匹克球三年进击",
      "link": "http://www.eeo.com.cn/2026/1219/1132729.shtml",
@@ -2440,54 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "日出新能源 GAAP 每股收益 - 5.86 美元，收入 3,131 万美元"
-    },
-    {
-     "title": "Lion Group GAAP EPS of $0.00, revenue of $306.7M",
-     "link": "https://seekingalpha.com/news/4684831-lion-group-gaap-eps-of-0_00-revenue-of-306_7m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 23:14:41 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Lion Group GAAP 每股收益为 0.00 美元，收入为 3.067 亿美元"
-    },
-    {
-     "title": "InnSuites Hospitality Trust GAAP EPS of $0.01, revenue of $2.10M",
-     "link": "https://seekingalpha.com/news/4684830-innsuites-hospitality-trust-gaap-eps-of-0_01-revenue-of-2_10m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 23:13:36 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "InnSuites Hospitality Trust GAAP 每股收益为 0.01 美元，收入为 210 万美元"
-    },
-    {
-     "title": "Flanigan's GAAP EPS of $4.32, revenue of $22.69M",
-     "link": "https://seekingalpha.com/news/4684829-flanigans-gaap-eps-of-4_32-revenue-of-22_69m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 23:11:39 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Flanigan 的 GAAP 每股收益为 4.32 美元，收入为 2269 万美元"
-    },
-    {
-     "title": "Davis Commodities Limited GAAP EPS of $0.03, revenue of $95.03M",
-     "link": "https://seekingalpha.com/news/4684828-davis-commodities-limited-gaap-eps-of-0_03-revenue-of-95_03m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 23:10:41 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Davis Commodities Limited GAAP 每股收益为 0.03 美元，收入为 9503 万美元"
-    },
-    {
-     "title": "Ottawa Savings Bancorp declares $0.15 dividend",
-     "link": "https://seekingalpha.com/news/4684827-ottawa-savings-bancorp-declares-0_15-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 23:08:28 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "渥太华储蓄银行宣布派息 0.15 美元"
-    },
-    {
-     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-     "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 00:15:00 GMT",
-     "summary": "“I cannot get my head around spending.”",
-     "source": "MarketWatch",
-     "zh": "我 45 岁退休，拥有 500 万美元，没有任何债务。为什么我只能证明花钱购买商务舱旅行是合理的？"
     }
    ]
   },

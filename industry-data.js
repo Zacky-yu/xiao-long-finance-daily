@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/20 07:15:02",
+ "generated_at": "2026/12/20 07:31:58",
  "recent_days": 7,
  "industries": [
   {
@@ -56,6 +56,14 @@ window.INDUSTRY_DATA = {
      "summary": "没拍到的东西，也能被AI猜出来了！",
      "source": "量子位",
      "zh": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。"
+    },
+    {
+     "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
+     "link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
+     "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
+     "summary": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websites, analyzing data, managing notes, building apps, and generating videos.",
+     "source": "KDnuggets",
+     "zh": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing"
     },
     {
      "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
@@ -178,6 +186,14 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI adds live video chat to ChatGPT"
     },
     {
+     "title": "The Data Scientist Who Never Built a Model",
+     "link": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
+     "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
+     "summary": "SQL, statistics, and clear metrics answer many business questions without machine learning.",
+     "source": "KDnuggets",
+     "zh": "The Data Scientist Who Never Built a Model"
+    },
+    {
      "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
      "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
      "pubDate": "Fri, 18 Dec 2026 14:43:28 +0000",
@@ -226,28 +242,12 @@ window.INDUSTRY_DATA = {
      "zh": "2027，超级智能之年：新智元英雄帖"
     },
     {
-     "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
-     "link": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
-     "pubDate": "Fri, 18 Dec 2026 11:58:44 +0000",
-     "summary": "Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs. The post Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To appeared first on MarkTechPost .",
-     "source": "MarkTechPost",
-     "zh": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To"
-    },
-    {
-     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-     "link": "https://openai.com/index/human-oversight-of-ai-research",
-     "pubDate": "Fri, 18 Dec 2026 11:30:00 GMT",
-     "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-     "source": "OpenAI",
-     "zh": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
-    },
-    {
-     "title": "1万个Agent上岗！AI三年创收25亿，年Token调用量超14万亿，TCL晒出AI成绩单",
-     "link": "https://zhidx.com/p/621562.html",
-     "pubDate": "Fri, 18 Dec 2026 19:00:37 +0800",
-     "summary": "智东西 作者 | 云鹏 编辑 | 心缘 智东西12月18日广州现场报道，今日，TCL召开全球技术创新大会（TIC 2026）。TCL科技CEO王成先报了一组数据：过去三年， AI在企业应用里累计给TCL带来约25亿元收益。 目前全集团跑着超 1万个智能体， 年Token调用量突破 14万亿， 超500名员工进入AI业务流程认证，认证 AI人才约2000人。 ▲TCL科技CEO王成 同期披露的研发投入是近五年累计 750亿元， 全球设有 50家研发中心、 超 2万名研发 人员，累计 专利申请超13万件， 其中PCT专利2万件、量子点专利3482件。 相比11月已亮相的星智大模型4.0、显示研发“",
-     "source": "智东西",
-     "zh": "1万个Agent上岗！AI三年创收25亿，年Token调用量超14万亿，TCL晒出AI成绩单"
+     "title": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
+     "link": "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict",
+     "pubDate": "Fri, 18 Dec 2026 13:00:00 +0000",
+     "summary": "The AI coding tool space has never been more crowded, and for data scientists, picking the wrong one costs real time. Here’s a direct comparison of the three leading contenders in 2026.",
+     "source": "KDnuggets",
+     "zh": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict"
     }
    ]
   },
@@ -506,6 +506,38 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Rethinking the economics of last-mile delivery in 2027",
+     "link": "https://roboticsandautomationnews.com/2026/12/19/rethinking-the-economics-of-last-mile-delivery-in-2027/109084/",
+     "pubDate": "Sat, 19 Dec 2026 23:27:52 +0000",
+     "summary": "By Kushal Nahata, co-founder and CEO of FarEye In 2026, European logistics businesses faced mounting pressure to balance rising delivery costs with customer expectations. While fuel, labor and carrier rates remain major cost drivers, businesses also bear the hidden costs of disconnected systems, ine",
+     "source": "Robotics & Automation",
+     "zh": "Rethinking the economics of last-mile delivery in 2027"
+    },
+    {
+     "title": "GXO installs 38 Locus Robotics robots to support Reebok’s European operations",
+     "link": "https://roboticsandautomationnews.com/2026/12/19/gxo-installs-38-locus-robotics-robots-to-support-reeboks-european-operations/109083/",
+     "pubDate": "Sat, 19 Dec 2026 23:26:13 +0000",
+     "summary": "GXO Logistics has installed a fleet of 38 autonomous mobile robots from Locus Robotics at its Roermond logistics site in the Netherlands to support the European operations of sportswear and footwear brand Reebok. The automated system is being used by GXO on behalf of GB Brands, Reebok’s core Europea",
+     "source": "Robotics & Automation",
+     "zh": "GXO installs 38 Locus Robotics robots to support Reebok’s European operations"
+    },
+    {
+     "title": "Skera to unveil desktop CNC machine with modular five-axis machining at CES",
+     "link": "https://roboticsandautomationnews.com/2026/12/19/skera-to-unveil-desktop-cnc-machine-with-modular-five-axis-machining-at-ces/109082/",
+     "pubDate": "Sat, 19 Dec 2026 23:24:58 +0000",
+     "summary": "Skera plans to publicly demonstrate its M1 desktop computer numerical control (CNC) machine for the first time at CES 2027, offering robotics developers, hardware engineers and small workshops a modular approach to multi-angle machining. The M1 is designed around a standard three-axis platform with ",
+     "source": "Robotics & Automation",
+     "zh": "Skera to unveil desktop CNC machine with modular five-axis machining at CES"
+    },
+    {
+     "title": "Keeping aircraft flying through the engine parts shortage",
+     "link": "https://roboticsandautomationnews.com/2026/12/19/keeping-aircraft-flying-through-the-engine-parts-shortage/109081/",
+     "pubDate": "Sat, 19 Dec 2026 23:23:30 +0000",
+     "summary": "By Tim Martin, regional CEO, Europe and Americas at Aramex In June 2026, Reuters reported that United Airlines CEO Scott Kirby estimated between 800 and 900 aircraft worldwide were grounded because of engine-related issues, as engines and components had become a major constraint. High-profile engine",
+     "source": "Robotics & Automation",
+     "zh": "Keeping aircraft flying through the engine parts shortage"
+    },
+    {
      "title": "Tasq CEO identifies five trends in robot training and physical AI for 2027",
      "link": "https://roboticsandautomationnews.com/2026/12/19/tasq-ceo-identifies-five-trends-in-robot-training-and-physical-ai-for-2027/109072/",
      "pubDate": "Sat, 19 Dec 2026 22:52:31 +0000",
@@ -520,38 +552,6 @@ window.INDUSTRY_DATA = {
      "summary": "Festo has expanded its end-of-arm tooling (EOAT) capabilities to help machine builders and system integrators develop customized robotic gripping solutions, including complete tools assembled and tested for serial production. The initiative combines application engineering, pneumatic and electric gr",
      "source": "Robotics & Automation",
      "zh": "Festo expands robot gripping services to include complete end-of-arm tooling"
-    },
-    {
-     "title": "Astribot to demonstrate cable-driven humanoid robots at CES 2027",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/astribot-to-demonstrate-cable-driven-humanoid-robots-at-ces-2027/109070/",
-     "pubDate": "Sat, 19 Dec 2026 22:48:36 +0000",
-     "summary": "Chinese robotics company Astribot plans to demonstrate two autonomous manipulation applications at CES 2027, with its T1 humanoid robot playing air hockey against visitors and its S1 robot preparing drinks. The demonstrations form part of Astribot’s Personal Robot concept, which brings together cabl",
-     "source": "Robotics & Automation",
-     "zh": "Astribot to demonstrate cable-driven humanoid robots at CES 2027"
-    },
-    {
-     "title": "Treble Technologies partners with NXP to improve robotic hearing",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/treble-technologies-partners-with-nxp-to-improve-robotic-hearing/109064/",
-     "pubDate": "Sat, 19 Dec 2026 22:20:43 +0000",
-     "summary": "Treble Technologies and NXP Semiconductors have announced a collaboration to help developers build robots that can recognize speech and other sounds more reliably in complex real-world environments. The initiative combines Treble’s acoustic simulation and synthetic audio data technologies with NXP’s",
-     "source": "Robotics & Automation",
-     "zh": "Treble Technologies partners with NXP to improve robotic hearing"
-    },
-    {
-     "title": "How extended-range inductive sensors can improve industrial machine reliability",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/how-extended-range-inductive-sensors-can-improve-industrial-machine-reliability/109063/",
-     "pubDate": "Sat, 19 Dec 2026 22:17:45 +0000",
-     "summary": "Increasing the distance at which an inductive sensor can detect a component can give machine designers greater flexibility in sensor placement, particularly where space is limited or moving parts could strike a sensor mounted too close to them. Inductive proximity sensors are widely used in industri",
-     "source": "Robotics & Automation",
-     "zh": "How extended-range inductive sensors can improve industrial machine reliability"
-    },
-    {
-     "title": "Allgon to acquire industrial wireless remote control specialist Hetronic",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/allgon-to-acquire-industrial-wireless-remote-control-specialist-hetronic/109058/",
-     "pubDate": "Sat, 19 Dec 2026 21:47:53 +0000",
-     "summary": "Swedish industrial wireless technology group Allgon has signed an agreement to acquire Hetronic, a supplier of radio remote control systems for industrial machinery, from Methode Electronics. The companies expect the transaction to close in spring 2027, subject to customary closing conditions, inclu",
-     "source": "Robotics & Automation",
-     "zh": "Allgon to acquire industrial wireless remote control specialist Hetronic"
     },
     {
      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -1762,6 +1762,14 @@ window.INDUSTRY_DATA = {
      "zh": "AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾"
     },
     {
+     "title": "照镜子，回看40年前日本厢式车的场景化造车",
+     "link": "https://www.huxiu.com/article/4914994.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 07:10:21 +0800",
+     "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：黄大路，作者：推动新汽车向前进 当下，中国新能源汽车市场正在经历一场前所未有的配置竞赛。“冰箱、彩电、大沙发”成了中高端车型的标配，露营模式、床车空间也成了发布会上的高频词。许多人以为，把家搬进车里，是电动化与智能化时代的独创。 但回看四十多年前的日本，在没有大电池、没有智能座舱的燃油车时代，日本车企就已经在厢式车里把这套玩法走通了。 在研发资源、车身尺寸和工程条件都极为有限的情况下，他们围绕空间、座椅和出行场景展开了一系列大胆探索。四十多年过去，这些设计有的被时代淘汰，有的却穿越周期延续至今。 这段历史，恰好为今天陷入配置内卷的汽车产品开发，提供了",
+     "source": "虎嗅",
+     "zh": "照镜子，回看40年前日本厢式车的场景化造车"
+    },
+    {
      "title": "对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相",
      "link": "https://www.ithome.com/1/044/638.htm",
      "pubDate": "Sat, 19 Dec 2026 23:07:05 GMT",
@@ -1805,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "Don't Pay Claude API Rates",
      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
      "pubDate": "Sat, 19 Dec 2026 22:47:07 +0000",
-     "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 76 # Comments: 8",
+     "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 126 # Comments: 42",
      "source": "Hacker News",
      "zh": "Don't Pay Claude API Rates"
     },
@@ -1813,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "SSHush – a policy-aware SSH agent",
      "link": "https://sshu.sh/",
      "pubDate": "Sat, 19 Dec 2026 22:27:57 +0000",
-     "summary": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 9 # Comments: 0",
      "source": "Hacker News",
      "zh": "SSHush – a policy-aware SSH agent"
     },
@@ -1845,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
      "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
      "pubDate": "Sat, 19 Dec 2026 20:49:45 +0000",
-     "summary": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 14 # Comments: 1",
+     "summary": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 16 # Comments: 1",
      "source": "Hacker News",
      "zh": "Signal Desktop Retains Contact Info After You Delete a Chat"
     },
@@ -1853,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
      "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
      "pubDate": "Sat, 19 Dec 2026 20:02:01 +0000",
-     "summary": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 44 # Comments: 0",
+     "summary": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 49 # Comments: 0",
      "source": "Hacker News",
      "zh": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel"
     },
@@ -1861,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
      "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
      "pubDate": "Sat, 19 Dec 2026 19:26:41 +0000",
-     "summary": "Article URL: https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50969015 Points: 101 # Comments: 23",
+     "summary": "Article URL: https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50969015 Points: 109 # Comments: 24",
      "source": "Hacker News",
      "zh": "License plate cameras appear to violate Pennsylvania law against surveillance"
     },
@@ -1984,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "本次和百度百科的权威信源合作，是主流媒体赋能互联网知识平台、推进城市文化数字化传播的一次实践。未来北京日报将继续发挥自身内容与地理信息技术能力，挖掘北京老城街巷文化资源，以权威内容夯实网络知识底座，助力城市文脉线上传承。",
      "source": "钛媒体",
      "zh": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟"
-    },
-    {
-     "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-     "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-     "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
-     "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
-     "source": "WIRED",
-     "zh": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures"
     }
    ]
   },
@@ -2001,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "The keyboard settings you should be using on your Apple TV 4K for faster typing",
+     "link": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/",
+     "pubDate": "Sat, 19 Dec 2026 23:00:00 +0000",
+     "summary": "Finding your show doesn't have to be a struggle. There's an easier, alternate on-screen keyboard for the Apple TV 4K that you may not know about.",
+     "source": "Engadget",
+     "zh": "The keyboard settings you should be using on your Apple TV 4K for faster typing"
+    },
     {
      "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
      "link": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
@@ -2072,14 +2080,6 @@ window.INDUSTRY_DATA = {
      "summary": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . At the end of the year, Spotify Wrapped-style data recap features are all the rave. Health Stats gives y",
      "source": "9to5Mac",
      "zh": "Indie App Spotlight: ‘Health Stats’ gives you a years-end recap for Apple Health data"
-    },
-    {
-     "title": "You can measure your yard with Google Maps - here's how",
-     "link": "https://www.engadget.com/2345287/how-to-measure-yard-with-google-maps/",
-     "pubDate": "Sat, 19 Dec 2026 20:00:00 +0000",
-     "summary": "If you need to get an idea of the dimensions of a plot of land, Google Maps and Google Earth can get you reasonable estimates.",
-     "source": "Engadget",
-     "zh": "You can measure your yard with Google Maps - here's how"
     },
     {
      "title": "Deal: the Samsung Galaxy S26 Ultra is under $1,000 again",
@@ -2250,28 +2250,52 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "AI巨头传来大消息！Anthropic等将纳入纳斯达克100指数",
+     "link": "https://stock.eastmoney.com/news/11228,202612193959771451.html",
+     "pubDate": "Sun, 20 Dec 2026 07:25:49 +0800",
+     "summary": "万亿AI巨头 Anthropic 有新消息。 当地时间周五（12月18日）， Anthropic 股价直线拉升，最终 收涨12.78% ，单日市值增长超2300亿美元， 总市值突破2万亿美元 ，创上市以来新高。 消息面上， 纳斯达克 交易所近日公布的年度重组结果显示， Anthropic 、 通用汽车 、希尔顿全球、 金佰利 和Medline等五家公司 将被纳入 纳斯达克 100指数 ，调整将于12月21日（下周一）美股开盘前正式生效。有投行预测，跟踪 纳斯达克 100指数的基金预计将被动买入近200亿美元Anthropic股票。 除指数纳入利好外，市场对Anthropic下一代 人工智能 模",
+     "source": "东方财富股票",
+     "zh": "AI巨头传来大消息！Anthropic等将纳入纳斯达克100指数"
+    },
+    {
+     "title": "中东，突发！多国联军，发动袭击！",
+     "link": "https://finance.eastmoney.com/news/1356,202612203959798964.html",
+     "pubDate": "Sun, 20 Dec 2026 07:22:55 +0800",
+     "summary": "沙特阿拉伯主导的多国联军发言人图尔基·马利基19日晚说，联军打击了也门胡塞武装控制的也门拉斯伊萨港，并对三艘“向该 港口 走私关键资源”的船只采取了行动。 马利基在社交媒体上说，胡塞武装走私物资以支持其军事行动。上述三艘船只违反了“联合国核查和检查机制”，未经许可进入并停留在也门领海内。 马利基表示，联军将对任何企图违反“联合国核查和检查机制”、未经许可进入也门 港口 的船只采取行动。 此外，也门胡塞武装19日称，该组织袭击了沙特阿拉伯西南部贾赞地区的三座发电站，造成大面积破坏和停电。 胡塞武装军事发言人叶海亚·萨雷亚当日在该组织控制的马西拉电视台发表声明说，袭击目标为沙特塞卜亚、迈达亚和乌塞",
+     "source": "东方财富股票",
+     "zh": "中东，突发！多国联军，发动袭击！"
+    },
+    {
+     "title": "《柳叶刀》发表最新研究：奥司他韦对这类流感患者无效 或增死亡风险！",
+     "link": "https://finance.eastmoney.com/news/1360,202612193959798066.html",
+     "pubDate": "Sun, 20 Dec 2026 07:18:11 +0800",
+     "summary": "近日，发表于《柳叶刀》的一项国际大型临床试验显示，常用抗 流感 药物 奥司他韦（达菲）对危重症 流感 住院患者几乎没有治疗效果，甚至有可能增加患者死亡风险 。该研究由英国伦敦帝国理工学院、澳大利亚莫纳什大学等机构牵头。 本次研究共纳入来自18个国家139家 医院 的442名经实验室确诊的危重症 流感 患者，受试者中位年龄60岁。研究将受试者分为三组，分别接受5天奥司他韦治疗、10天奥司他韦治疗，以及不使用抗病毒药物治疗。随访90天的数据显示，未接受抗病毒治疗的患者死亡率约14%；5天用药组死亡率约20%，10天用药组死亡率约19%。这相当于， 每100名接受奥司他韦治疗的危重症患者，会多出3—",
+     "source": "东方财富股票",
+     "zh": "《柳叶刀》发表最新研究：奥司他韦对这类流感患者无效 或增死亡风险！"
+    },
+    {
+     "title": "上观时评 | AI时代，谁能在发达国家和发展中国家间架起一座桥？",
+     "link": "https://finance.eastmoney.com/news/1352,202612203959798892.html",
+     "pubDate": "Sun, 20 Dec 2026 07:15:03 +0800",
+     "summary": "1 非洲有个小国家叫马拉维。 马拉维有约1700万人使用一种叫齐切瓦的语言。一位当地小企业主莫约希望用自己的母语查询化肥补贴和 医疗服务 信息，但几乎没有AI能够回应她的话。 像莫约这样的人有多少？据世界 银行 估计，全球约有 40亿人 所说的语言，至今还缺乏训练高质量 人工智能 模型所需的语料。 当一些国家已经在讨论超级智能是否可能超越人类时，另一些国家的民众还在等待 人工智能 听懂自己的母语。 2 “发达国家和发展中国家的关注焦点高度分化。”12月19日下午，外交部长王毅在上海举行的世界 人工智能 合作组织理事会首次全体会议上说。 怎样分化？一部分国家担心人工智能发展得太快，人类来不及驾驭",
+     "source": "东方财富股票",
+     "zh": "上观时评 | AI时代，谁能在发达国家和发展中国家间架起一座桥？"
+    },
+    {
+     "title": "霍尔木兹海峡，传来新消息",
+     "link": "https://finance.eastmoney.com/news/11798,202612203959798668.html",
+     "pubDate": "Sun, 20 Dec 2026 07:12:59 +0800",
+     "summary": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火 新华社德黑兰12月19日电（记者刁慧琳沙达提） 伊朗伊斯兰革命卫队海军19日发表声明说，当天霍尔木兹海峡又有两艘“违规”油轮发生爆炸并起火，当天涉事油轮已达4艘。 声明说，这两艘油轮在霍尔木兹海峡东部进行船对船原油转运作业时发生爆炸。 声明还说，伊方对海上违规行为采取的应对行动“将不限于违规行为发生地点”，不受地理范围限制。 革命卫队海军当天早些时候发表声明说，两艘油轮在经霍尔木兹海峡未经许可的航线通行时触雷爆炸并起火，事发地点分别位于阿曼盖奈姆岛以北和霍尔木兹海峡东部水域。 沙特主导联军称打击也门胡塞武装控制的 港口 新华社利雅得12月19日电",
+     "source": "东方财富股票",
+     "zh": "霍尔木兹海峡，传来新消息"
+    },
+    {
      "title": "Claude iOS应用部分用户无法通过苹果账号登录",
      "link": "https://finance.eastmoney.com/news/1354,202612203959798232.html",
      "pubDate": "Sun, 20 Dec 2026 07:07:07 +0800",
      "summary": "当地时间12月19日，Claude状态页面显示，其iOS应用的“通过Apple登录”功能出现故障，导致部分用户登录失败。目前 Anthropic 仍在调查此问题，并表示多次尝试通常可以成功。通过浏览器访问claude.ai并使用Apple账号登录不受影响。 （文章来源：界面新闻）",
      "source": "东方财富股票",
      "zh": "Claude iOS应用部分用户无法通过苹果账号登录"
-    },
-    {
-     "title": "乌克兰崛起为欧洲最大电诈之都 幕后“保护伞”更直通权力高层",
-     "link": "https://finance.eastmoney.com/news/11798,202612203959796456.html",
-     "pubDate": "Sun, 20 Dec 2026 07:06:46 +0800",
-     "summary": "乌克兰过去10年崛起为 欧洲最大的电信诈骗之都 。 这条已令全球受害者损失至少 数千亿美元 的黑色产业链，不仅借助 人工智能 （AI）与深伪技术不断升级，幕后“保护伞”更直通权力高层。基辅扫荡不力，不仅令其与欧洲盟友的关系复杂化，也让基辅加入欧盟的雄心蒙上阴影。 美国有线电视新闻网（CNN）报道，尽管乌克兰国会今年9月将参与诈骗中心工作的最高刑罚提高至监禁10年，执法部门过去一年也捣毁340多个诈骗中心，但在战时经济低迷时期，高薪诱惑仍吸引大批年轻人入行。 全球反诈骗联盟调查显示，去年四分之三欧洲人曾遭遇诈骗，全球损失估计高达 4420亿美元 。俄联邦储蓄 银行 去年也估计，乌克兰诈骗中心单是",
-     "source": "东方财富股票",
-     "zh": "乌克兰崛起为欧洲最大电诈之都 幕后“保护伞”更直通权力高层"
-    },
-    {
-     "title": "大范围风暴天气将给全美多地带来恶劣天气",
-     "link": "https://finance.eastmoney.com/news/1351,202612203959798184.html",
-     "pubDate": "Sun, 20 Dec 2026 07:00:25 +0800",
-     "summary": "当地时间19日，据美国国家气象局天气预报中心预测，受大范围风暴天气影响，未来一周美国北部大平原、中西部北部及五大湖部分地区可能出现降雪，东南部、中 大西洋 沿岸及东北部地区可能遭遇强降雨和大风。 23日左右，美国东部交通或因恶劣天气受到严重影响，部分航班或将出现延误或取消，届时数百万民众的假期出行可能将受到影响。气象专家警告称，此次降雨和降雪的具体时间及强度目前仍存在不确定性，提醒民众密切关注天气变化。 （文章来源：央视新闻客户端）",
-     "source": "东方财富股票",
-     "zh": "大范围风暴天气将给全美多地带来恶劣天气"
     },
     {
      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
@@ -2282,36 +2306,12 @@ window.INDUSTRY_DATA = {
      "zh": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?"
     },
     {
-     "title": "法国多地爆发新一轮示威活动 数百人被捕",
-     "link": "https://finance.eastmoney.com/news/1351,202612203959796946.html",
-     "pubDate": "Sun, 20 Dec 2026 06:49:45 +0800",
-     "summary": "当地时间12月19日，法国多地爆发新一轮示威活动，部分示威者与警方发生冲突。 当晚，法国内政部长努内兹表示，当天该国共有662人在示威活动中被警方逮捕。努内兹表示，当天多个大城市发生暴力事件，部分人员试图闯入市中心，与执法人员发生激烈冲突。尽管安保形势复杂，但并未发生重大安全事件。 据法国内政部统计，当天全国共有约7.3万人参加示威活动，抗议生活成本高企，其中巴黎约5500人。法国一工会组织则称，全国参加示威的人数超过10万人。 （文章来源：央视新闻客户端）",
-     "source": "东方财富股票",
-     "zh": "法国多地爆发新一轮示威活动 数百人被捕"
-    },
-    {
      "title": "China cancels Dune premieres over costume inspired by Dalai Lama",
      "link": "https://seekingalpha.com/news/4684849-china-cancels-dune-premieres-costume-inspired-dalai-lama?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 19 Dec 2026 17:49:33 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "China cancels Dune premieres over costume inspired by Dalai Lama"
-    },
-    {
-     "title": "中央气象台12月20日06时继续发布大风蓝色预警",
-     "link": "https://finance.eastmoney.com/news/11790,202612203959797069.html",
-     "pubDate": "Sun, 20 Dec 2026 06:37:23 +0800",
-     "summary": "中央气象台12月20日06时继续发布大风蓝色预警：预计，12月20日08时至21日08时，新疆南部山区、西藏中西部、青海南部、川西高原西部、内蒙古中东部、浙江沿海、广东沿海、广西沿海等地部分地区将有4~6级风、阵风7~9级。东海大部海域、杭州湾、台湾海峡、台湾以东洋面、巴士海峡、南海大部海域、北部湾将有7~8级、阵风9级的大风，其中东海西南部、台湾海峡、台湾以东洋面、北部湾北部的部分海域风力可达9级、阵风10级。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "中央气象台12月20日06时继续发布大风蓝色预警"
-    },
-    {
-     "title": "中央气象台12月20日06时继续发布低温黄色预警",
-     "link": "https://finance.eastmoney.com/news/11790,202612203959797129.html",
-     "pubDate": "Sun, 20 Dec 2026 06:34:56 +0800",
-     "summary": "中央气象台12月20日06时继续发布低温黄色预警：受冷空气影响，预计12月20日08时至22日08时，新疆北部、西北地区中东部、东北地区北部和东部、西南地区北部和东部、江汉、江淮、江南、华南等地部分地区的日最低气温较历史同期偏低5℃以上，其中，新疆北部、甘肃南部、川西高原北部、湖北西部、安徽中南部、浙江东部和西北部、云南西北部、贵州南部、湖南东部、江西南部、广西中东部、广东北部、福建西南部等地部分地区偏低7℃以上；最低气温0℃线将位于云南北部、贵州南部、广西北部至广东北部、福建南部一带。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "中央气象台12月20日06时继续发布低温黄色预警"
     },
     {
      "title": "Trump's decision to start Iran war to be probed by Senate Democrats",
@@ -2394,6 +2394,14 @@ window.INDUSTRY_DATA = {
      "zh": "Insider trades: Walt Disney, Adobe, Costco among notable names"
     },
     {
+     "title": "美股交易市场迎重大变化！美国证券交易委员会废除实施逾20年旧规",
+     "link": "https://finance.eastmoney.com/news/1959,202612193959773422.html",
+     "pubDate": "Sun, 20 Dec 2026 00:01:00 +0800",
+     "summary": "【导读】美国证券交易委员会（SEC）废除实施逾20年的股票最优报价保护规则 当地时间12月18日，美国证券交易委员会（SEC）投票通过最终修正案， 全面废除《全国市场系统条例》（Regulation NMS）第611条规则 （Order Protection Rule，订单保护规则，俗称“交易穿透规则”，trade-through rule），并同步废除配套的第610（e）条锁定与跨价市场限制条款。 该规则自2005年通过以来 实施逾20年 ，是美股跨市场价格保护体系的核心制度。SEC在声明中表示，修正案将在《联邦公报》（Federal Register）刊登180天后正式生效，过渡期内原有规",
+     "source": "东方财富资讯",
+     "zh": "美股交易市场迎重大变化！美国证券交易委员会废除实施逾20年旧规"
+    },
+    {
      "title": "Anthropic boosting safeguards for using Claude in AI research",
      "link": "https://seekingalpha.com/news/4684845-anthropic-boosting-safeguards-using-claude-ai-research?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 19 Dec 2026 10:53:29 -0500",
@@ -2408,14 +2416,6 @@ window.INDUSTRY_DATA = {
      "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
      "source": "CNBC",
      "zh": "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here’s what may be on the table"
-    },
-    {
-     "title": "从一吨纸板到一条鱼 银行也关心企业的碳排放",
-     "link": "http://www.eeo.com.cn/2026/1219/1132829.shtml",
-     "pubDate": "Sat, 19 Dec 2026 21:23:51 +0800",
-     "summary": "从一条鱼到一个纸箱，再到新能源材料工厂……各行各业都在推进绿色转型。作为资金提供方的银行，也开始关心企业的碳排放了。",
-     "source": "经济观察网",
-     "zh": "从一吨纸板到一条鱼 银行也关心企业的碳排放"
     },
     {
      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
@@ -2434,28 +2434,12 @@ window.INDUSTRY_DATA = {
      "zh": "12月19日晚间央视新闻联播要闻集锦"
     },
     {
-     "title": "XT-6之外，萨洛蒙下一阶段增长靠什么？",
-     "link": "http://www.eeo.com.cn/2026/1219/1132810.shtml",
-     "pubDate": "Sat, 19 Dec 2026 20:10:00 +0800",
-     "summary": "在跑鞋业务上，萨洛蒙下一步的发力方向是构建覆盖多场景的跑鞋产品矩阵，形成越野跑、路跑、砾石跑等全地形跑步并线推进的布局。此外，萨洛蒙将服饰定为第二增长曲线。",
-     "source": "经济观察网",
-     "zh": "XT-6之外，萨洛蒙下一阶段增长靠什么？"
-    },
-    {
      "title": "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus",
      "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
      "pubDate": "Sat, 19 Dec 2026 12:00:01 GMT",
      "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
      "source": "CNBC",
      "zh": "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus"
-    },
-    {
-     "title": "谷歌DeepMind团队负责人突然辞职，“AI模型越来越善于欺骗”，迫切需要放慢开发并加快安全研究",
-     "link": "http://www.eeo.com.cn/2026/1219/1132808.shtml",
-     "pubDate": "Sat, 19 Dec 2026 19:52:22 +0800",
-     "summary": "中新经纬12月19日电 又一名谷歌工程师因担忧人工智能安全而辞职。 X平台截图 当地时间12月18日，谷歌DeepMind机制可解释性团队负责人Neel Nanda在X平台发文称，已从谷歌辞职，将加入METR_Evals，从事嵌入式对齐评估工作。 Neel Nanda表示：“我领导可解释性团队三年。我认为这个...",
-     "source": "经济观察网",
-     "zh": "谷歌DeepMind团队负责人突然辞职，“AI模型越来越善于欺骗”，迫切需要放慢开发并加快安全研究"
     },
     {
      "title": "谁能决定美国AI基建的成败？高盛点名数据中心建设关键州",
@@ -2488,6 +2472,22 @@ window.INDUSTRY_DATA = {
      "summary": "当地时间12月18日， 泡泡玛特 第五大道旗舰店在美国纽约正式开业，这也是在美首家旗舰店。知名投资人段永平现身开业现场，与 泡泡玛特 创始人王宁共同参与剪彩仪式。截至目前， 泡泡玛特 已在美国开设超过100家门店，并将在明年继续加强品牌在美洲市场的影响力。 泡泡玛特供图 作为持续看好泡泡玛特的投资人，段永平年内多次加仓，并数度发表相关看多观点。 据港交所披露，今年5月25日，段永平 举牌 泡泡玛特，通过旗下H&H以约150港元/股买入982.32万股，持股比例升至5%以上；此后继续增持，9月1日增持100万股后比例由7.94%升至8.01%，持股约1.067亿股，为仅次于创始人王宁的第二大权益",
      "source": "东方财富资讯",
      "zh": "泡泡玛特美国首家旗舰店来了！段永平现身 此前曾多次加仓其股票"
+    },
+    {
+     "title": "美国住房短缺是个伪命题？两年盖出了够745万人住的房子，人口只增162万",
+     "link": "https://wallstreetcn.com/articles/3788511",
+     "pubDate": "Sat, 19 Dec 2026 19:09:22 +0800",
+     "summary": "美国房地产行业多年来一直宣称“住房短缺”，但这一说法正面临一组数字的反驳：2025至2026两年间，美国住房存量净增近300万套，按平均每套2.5人计算，足以容纳约745万人；而同期美国人口只增加了162万。 美国人口普查局12月17日公布的估计显示，截至2026年7月1日的12个月里，美国人口仅增长0.15%，即50.79万人，至3.4229亿人；净国际移民（迁入人数减迁出人数）数十年来首次转负，为-2.8万人。 人口增长接近停滞的同时，供应仍在快速累积：2027年美国住房存量预计再增约140万套，而人口预计只增18.2万人。 Wolf Street创始人Wolf Richter在最新文章中",
+     "source": "华尔街见闻",
+     "zh": "美国住房短缺是个伪命题？两年盖出了够745万人住的房子，人口只增162万"
+    },
+    {
+     "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+     "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+     "pubDate": "Sat, 19 Dec 2026 11:00:00 GMT",
+     "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
+     "source": "Financial Times",
+     "zh": "Iran stand-off threatens to derail US defence bill for first time in 65 years"
     }
    ]
   },

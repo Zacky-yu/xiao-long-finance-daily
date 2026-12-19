@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/19 16:49:50",
+ "generated_at": "2026/12/19 17:09:48",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "即梦首发“六边形战士”Seedance 2.6！死磕动作、画面和镜头控制",
+     "link": "https://zhidx.com/p/622080.html",
+     "pubDate": "Sat, 19 Dec 2026 16:32:35 +0800",
+     "summary": "智东西 作者 | 江宇 编辑 | 漠影 为了拍一支电视机广告，索尼曾经往美国旧金山的街头倾倒了25万颗彩色弹力球。 2005年，在舒缓的吉他声中，成千上万颗五颜六色的小球沿着旧金山陡峭的街道奔涌而下。 这支名为《Balls》的广告，是为了向消费者展示索尼BRAVIA液晶电视的色彩表现力。片中这场声势浩大的彩球雨，也是实打实拍出来的。 ▲索尼BRAVIA《Balls》广告片段 两年后，索尼又将片场搬到了纽约。为了让200只五颜六色的黏土兔子在纽约街头蹦蹦跳跳，40名动画师花了三周时间，制作了10万张静态图像，最终呈现出一支仅有60秒的定格动画广告。 ▲索尼BRAVIA《Play-Doh》广告片段",
+     "source": "智东西",
+     "zh": "即梦首发“六边形战士”Seedance 2.6！死磕动作、画面和镜头控制"
+    },
     {
      "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
      "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
@@ -234,14 +242,6 @@ window.INDUSTRY_DATA = {
      "zh": "推出具有全双工视频的 GPT-Live-1.2"
     },
     {
-     "title": "小鹏、宇树、徐工都在用，火山引擎大模型开始深入实体业了",
-     "link": "https://zhidx.com/p/621789.html",
-     "pubDate": "Fri, 18 Dec 2026 15:26:09 +0800",
-     "summary": "智东西 作者 | ZeR0 编辑 | 漠影 智东西12月18日报道，今日，在2026火山引擎FORCE原动力大会GenMedia主论坛上，火山引擎智能算法负责人吴迪介绍了GenMedia多模态模型矩阵在声音、图像、三维、视频与可交互世界等形态上的能力进展。 Seedance将过去依赖实拍、特效团队和长周期制作的影像内容，变成创作者可以用指令直接生成、反复迭代的生产工具。 同时，Seedance持续迭代视频模型水准，并与顶级的导演、工作室、创作团队合作。 在音频、图像、三维与可交互世界等形态上，模型矩阵能力也在对齐专业生产标准： Seed Audio 1.5让声音从“朗读文字”走向“理解画面”，",
-     "source": "智东西",
-     "zh": "小鹏、宇树、徐工都在用，火山引擎大模型开始深入实体业了"
-    },
-    {
      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
      "pubDate": "Fri, 18 Dec 2026 05:00:13 GMT",
@@ -327,7 +327,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 23:20:02 +0000",
      "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace",
      "source": "Semiconductor Engineering",
-     "zh": "用于半导体制造中根本原因分析的代理人工智能（Google、Micron）"
+     "zh": "用于半导体制造中根本原因分析的代理 AI（Google、Micron）"
     },
     {
      "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
@@ -399,7 +399,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 16:00:03 +0000",
      "summary": "For decades, semiconductor innovation followed a relatively predictable trajectory: shrink transistors, increase transistor density, and improve performance while reducing power consumption. Artificial intelligence is fundamentally changing this equation. Although advanced transistor architectures r",
      "source": "SemiWiki",
-     "zh": "超越摩尔定律：IEDM 2026 上的人工智能计算新兴架构"
+     "zh": "超越摩尔定律：IEDM 2026 上的新兴人工智能计算架构"
     },
     {
      "title": "Worries About UMTS",
@@ -999,7 +999,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 16:40:36 +0000",
      "summary": "The European Union has extended its grant action period supporting the Celtic Interconnector electricity cable until September 2029, French and Irish grid operators confirmed. The post France-Ireland electricity interconnector retains late 2028 delivery target, after EU grant action appeared first o",
      "source": "pv magazine",
-     "zh": "欧盟拨款行动后，法国-爱尔兰电力互连保留 2028 年末交付目标"
+     "zh": "在欧盟拨款行动后，法国-爱尔兰电力互连保留 2028 年末交付目标"
     },
     {
      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
@@ -1263,7 +1263,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 17:48:09 +0000",
      "summary": "A type of cell-based cancer therapy using CAR-engineered type 1 conventional dendritic cells triggered a broad immune response against solid tumors in preclinical models, without evidence of side effects or treatment resistance. The post CAR-DC1 Therapy Triggers Broad Immune Response Against Solid T",
      "source": "GEN",
-     "zh": "CAR-DC1 疗法引发针对小鼠实体瘤的广泛免疫反应"
+     "zh": "CAR-DC1 疗法触发小鼠针对实体瘤的广泛免疫反应"
     },
     {
      "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
@@ -1367,7 +1367,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 20:51:42 +0000",
      "summary": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
      "source": "Space.com",
-     "zh": "SpaceX 将于 12 月 20 日几点发射 Starship Flight 16 进行双着陆测试？ （完整任务时间表）"
+     "zh": "SpaceX将于12月20日什么时候发射Starship Flight 16进行双着陆测试？ （完整任务时间表）"
     },
     {
      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
@@ -1415,7 +1415,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 16:11:42 +0000",
      "summary": "In June, Payload Managing Editor Jacqueline Feldscher shadowed NASA Administrator Jared Isaacman for a day to learn more about his mission selling Artemis and the next era of human space exploration to the American people. The post LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ appeared fi",
      "source": "Payload",
-     "zh": "《生活》摘录：艾萨克曼“不是来这里烧毁一切的”"
+     "zh": "《生活》摘录：艾萨克曼“不是来烧毁一切的”"
     },
     {
      "title": "Democrats Question SpaceX Favoritism in Rural Broadband Program",
@@ -1439,7 +1439,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 02:17:01 +0000",
      "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
      "source": "Spaceflight Now",
-     "zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达州发射台上"
+     "zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达发射台上"
     },
     {
      "title": "NASA Shares Details of its Moon Base Buildout Plan",
@@ -1447,7 +1447,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 01:29:56 +0000",
      "summary": "NASA outlined more details on Artemis, the Moon Base, and Mars missions— highlighting gaps in the tech and data needed to reach those goals. The post NASA Shares Details of its Moon Base Buildout Plan appeared first on Payload .",
      "source": "Payload",
-     "zh": "美国宇航局分享其月球基地建设计划的详细信息"
+     "zh": "美国宇航局分享其月球基地建设计划的细节"
     },
     {
      "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
@@ -1479,7 +1479,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
      "summary": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared ",
      "source": "SpaceNews",
-     "zh": "与 Rei Goffer 一起利用空间来修正天气预报"
+     "zh": "与 Rei Goffer 一起使用空间来修正天气预报"
     },
     {
      "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
@@ -1711,7 +1711,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 06:24:48 -0500",
      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
      "source": "BleepingComputer",
-     "zh": "新梭子鱼 ESG 漏洞被利用于零日攻击"
+     "zh": "新梭子鱼 ESG 漏洞在零日攻击中被利用"
     },
     {
      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
@@ -1754,6 +1754,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "高通宣布完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合",
+     "link": "https://www.ithome.com/1/044/529.htm",
+     "pubDate": "Sat, 19 Dec 2026 08:40:13 GMT",
+     "summary": "IT之家 12 月 19 日消息，高通于 12 月 15 日宣布，已完成对自动驾驶技术公司 aiMotive 的收购。此次交易将进一步扩充高通 Snapdragon Ride 高级驾驶辅助系统（ADAS）及自动驾驶技术组合，整合自动驾驶软件、仿真、数据处理和人工智能等技术能力。 IT之家注：aiMotive 此前由 Stellantis 集团持有，专注于人工智能驱动的自动驾驶、自动泊车、仿真及嵌入式解决方案。其技术产品包括自动驾驶仿真工具 aiSim、数据处理工具 aiData，以及面向芯片的 AI 技术和知识产权 aiWare。 高通表示，此次收购将为 Snapdragon Ride 平台引",
+     "source": "IT之家",
+     "zh": "高通宣布完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合"
+    },
+    {
+     "title": "布局先进封装：TCL 展出玻璃基封装载板、310mm×310mm 方形硅片",
+     "link": "https://www.ithome.com/1/044/528.htm",
+     "pubDate": "Sat, 19 Dec 2026 08:39:28 GMT",
+     "summary": "IT之家 12 月 19 日消息，2026 TCL 全球技术创新大会昨日（18 日）在广州举办。 TCL 华星展出了高密度巨量玻璃通孔（TGV）样品，单片通孔数量超过 500 万个；510 毫米 × 515 毫米面板级玻璃芯基板实现 12 层再布线层（RDL）堆叠，为高性能计算芯片的高密度集成与互联提供技术支撑。 目前， 上述两项技术均处于样品阶段 ，尚未实现量产。 IT之家获悉，面向 AI 智能体多任务并行的交互需求， TCL 华星正在规划 44 英寸 24:9 AI 超宽屏 ，通过“一屏三用”，让 AI 对话、内容编辑和结果预览在同一屏幕上并行呈现。 TCL 中环则展出 310mm×310",
+     "source": "IT之家",
+     "zh": "布局先进封装：TCL 展出玻璃基封装载板、310mm×310mm 方形硅片"
+    },
+    {
      "title": "机器人要办身份证了，可谁替它签这个字？",
      "link": "https://www.huxiu.com/article/4914895.html?f=rss",
      "pubDate": "Sat, 19 Dec 2026 16:34:35 +0800",
@@ -1765,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "全系立减 1200+ 元：iPhone 18 Pro / Pro Max / Duo 京东 8758 元起",
      "link": "https://www.ithome.com/1/044/527.htm",
      "pubDate": "Sat, 19 Dec 2026 08:28:23 GMT",
-     "summary": "京东自营 iPhone 新品国补再降价，各款折后如下： iPhone 18 Pro Max 京东 iPhone 18 Pro Max 256GB 立减 1200+ 元 10999 → 9748 元 直达链接 京东 iPhone 18 Pro Max 512GB 立减 1200+ 元 12999 → 11738 元 直达链接 iPhone 18 Pro 京东 iPhone 18 Pro 256G 立减 1200+ 元 9999 → 8758 元 直达链接 京东 iPhone 18 Pro 512GB 立减 1200+ 元 11999 → 10748 元 直达链接 iPhone Duo 京东 iP",
+     "summary": "京东自营 iPhone 新品国补再降价，各款国补后均立减 1200+ 元，折后价格如下： iPhone 18 Pro Max 京东 iPhone 18 Pro Max 256GB 立减 1200+ 元 10999 → 9748 元 直达链接 京东 iPhone 18 Pro Max 512GB 立减 1200+ 元 12999 → 11738 元 直达链接 iPhone 18 Pro 京东 iPhone 18 Pro 256G 立减 1200+ 元 9999 → 8758 元 直达链接 京东 iPhone 18 Pro 512GB 立减 1200+ 元 11999 → 10748 元 直达链接",
      "source": "IT之家",
      "zh": "全系立减 1200+ 元：iPhone 18 Pro / Pro Max / Duo 京东 8758 元起"
     },
@@ -1818,28 +1834,12 @@ window.INDUSTRY_DATA = {
      "zh": "一座“藏在背面”的县城，撑起国内1/3的零食产能"
     },
     {
-     "title": "欧加系 2027 年新机屏幕尺寸曝光：6.32 英寸小屏、6.35 英寸阔屏等",
-     "link": "https://www.ithome.com/1/044/523.htm",
-     "pubDate": "Sat, 19 Dec 2026 08:08:58 GMT",
-     "summary": "IT之家 12 月 19 日消息，博主 @数码闲聊站 今日曝光欧加系（OPPO、一加）2027 新机部分屏幕规格，包括小屏、阔屏等多种选择。 R 线测试 6.32 英寸 19.5:9 小屏 6.35 英寸 16:9 阔屏 旗舰线测试 6.35 英寸 16:9 阔屏 6.59 英寸中屏 6.89 英寸大屏 新尺寸阔屏 在此之前，该博主曾爆料欧加系明年新机尺寸丰富，尺寸跨度从 6.32 英寸小屏一直到 7 英寸超大屏，不仅有阔直板， 还有 2K 超高刷新屏 。 IT之家注意到，该博主此前透露京东方 / 华星 / 天马 / 维信诺等面板厂商都在积极送测阔直板，安卓阵营的阔直板会在明年迎来集中爆发。 ",
-     "source": "IT之家",
-     "zh": "欧加系 2027 年新机屏幕尺寸曝光：6.32 英寸小屏、6.35 英寸阔屏等"
-    },
-    {
      "title": "北美独立站风控审核积压，5人小团队该不该加人？",
      "link": "https://www.baijing.cn/question/639537",
      "pubDate": "Sat, 19 Dec 2026 08:06:27 +0000",
      "summary": "北美独立站做户外装备，月GMV约40万美元，5人小团队里只有1个运营兼管风控。最近Stripe风控把订单审核周期从24小时拉到72小时，拒付率0.9%，每周约15笔订单卡在人工审核，运营每天要花2小时翻邮件和后台。已经接入了Stripe Radar规则、加了地址和IP校验，但没人能持续盯规则迭代。现在纠结：是招一个专职风控，还是把审核流程改成自动化加抽检？",
      "source": "白鲸出海",
      "zh": "北美独立站风控审核积压，5人小团队该不该加人？"
-    },
-    {
-     "title": "合作两年后告吹，曝现代、通用取消联合汽车开发计划",
-     "link": "https://www.ithome.com/1/044/522.htm",
-     "pubDate": "Sat, 19 Dec 2026 07:59:29 GMT",
-     "summary": "IT之家 12 月 19 日消息，据韩媒每日经济新闻消息，原定 2028 年起年产 80 万辆的现代汽车与通用汽车联合新车平台开发计划告吹。 据汽车行业 15 日消息，现代汽车已终止了与通用汽车合作开发面向北美市场的电动商用货车项目，并终止了负责开发团队的相关工作。 据IT之家此前报道，2024 年 9 月，现代汽车集团会长郑义宣与通用汽车董事长玛丽 · 博拉（Mary Barra）签署谅解备忘录， 双方合作正式启动 。但由于迟迟未能敲定美国工厂选址，供应商遴选及量产筹备工作一再推迟。 报道还提到，此前计划针对拉丁美洲市场联合开发混合动力 SUV 及乘用车的方案也已被放弃。现代汽车曾为此次合作",
-     "source": "IT之家",
-     "zh": "合作两年后告吹，曝现代、通用取消联合汽车开发计划"
     },
     {
      "title": "尼日利亚本地仓备货的滞销和退货成本，怎么算才算得过来？",
@@ -1896,6 +1896,14 @@ window.INDUSTRY_DATA = {
      "summary": "沙特上线本地钱包支付后，结算周期从T+3变成T+12，物流签收率只有七成多，钱压在渠道里。我们做的是中东社交电商，团队12人，月交易额约80万美元，已接入Mada和STC Pay，也试过把部分订单切到COD，但回款反而更慢。现在卡在钱包渠道的清算节点和签收确认时效对不上，不知道是该换清算通道，还是调整履约方式。想直接问结论：这种回款滞后到底该从支付侧还是物流侧先动？",
      "source": "白鲸出海",
      "zh": "沙特本地钱包接入后，回款周期从T+3拉到T+12，卡在哪一步？"
+    },
+    {
+     "title": "Show HN: ML News – Hacker News for machine learning related content",
+     "link": "https://mlnews.fyi/",
+     "pubDate": "Sat, 19 Dec 2026 07:25:36 +0000",
+     "summary": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi ). ML News ( https://mlnews.fyi/ ) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos an",
+     "source": "Hacker News",
+     "zh": "Show HN：ML News – 机器学习相关内容的黑客新闻"
     },
     {
      "title": "【数智周报】  中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；",
@@ -1975,7 +1983,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 19 Dec 2026 01:50:01 -0500",
      "summary": "Cristina Criddle / Financial Times : Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature &nbsp; &mdash;&nbsp; Staff have discussed whether sentient AI might one day be entitled to moral right",
      "source": "Techmeme",
-     "zh": "资料来源：人类工作人员讨论了有感知力的人工智能是否有朝一日有权享有道德权利； Anthropic 表示这些讨论本质上是推测性的（Cristina Criddle/金融时报）"
+     "zh": "资料来源：人类工作人员讨论了有感知力的人工智能是否有朝一日有权享有道德权利； Anthropic 表示，这些讨论本质上是推测性的（克里斯蒂娜·克里德尔 / 金融时报）"
     },
     {
      "title": "Report: Alibaba&apos;s AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (Ann Cao/South China Morning Post)",
@@ -1984,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "Ann Cao / South China Morning Post : Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model &nbsp; &mdash;&nbsp; Alibaba Group Holding's annualised recurring revenue (ARR) from artificial intellig",
      "source": "Techmeme",
      "zh": "报告：在 HappyWan 视频模型收入的推动下，阿里巴巴的人工智能年化经常性收入超过约 $4.47B，提前三个月达到了其财年目标（Ann Cao/南华早报）"
-    },
-    {
-     "title": "Discord: Enabling Project Phoenix",
-     "link": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
-     "pubDate": "Sat, 19 Dec 2026 06:16:28 +0000",
-     "summary": "Article URL: http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/ Comments URL: https://news.ycombinator.com/item?id=50962124 Points: 12 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "Discord：启用凤凰计划"
     }
    ]
   },
@@ -2001,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "装了啥：少数派编辑部的年度应用",
+     "link": "https://sspai.com/prime/story/zhuanglesha-261219",
+     "pubDate": "Sat, 19 Dec 2026 15:59:23 +0800",
+     "summary": "按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+     "source": "少数派",
+     "zh": "装了啥：少数派编辑部的年度应用"
+    },
     {
      "title": "中国古代寺庙认神指南",
      "link": "https://sspai.com/post/119975",
@@ -2232,14 +2240,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Soundcore Liberty 5 Pro and Pro Max both offer compelling alternatives to the pricier competition.",
      "source": "Engadget",
      "zh": "Anker Soundcore Liberty 5 Pro 和 Pro Max 评测：清晰的通话和有用的 AI 笔记"
-    },
-    {
-     "title": "Nomad is back on Android, and its Galaxy S26 Ultra leather cases were worth the wait",
-     "link": "https://9to5google.com/2026/12/18/nomad-is-back-on-android-and-its-galaxy-s26-ultra-leather-cases-were-worth-the-wait/",
-     "pubDate": "Fri, 18 Dec 2026 20:12:40 +0000",
-     "summary": "If you’ve spent any time around iPhone accessories, you know Nomad. It has made some of the best leather cases around for years, but Android owners mostly had to admire them from a distance. The last Nomad cases for an Android phone were for the Pixel 4 in 2019. That changes with the Galaxy S26 Ultr",
-     "source": "9to5Google",
-     "zh": "Nomad 回归 Android，其 Galaxy S26 Ultra 皮套值得期待"
     }
    ]
   },
@@ -2249,6 +2249,46 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "国家级物流大数据平台“物流有数”发布",
+     "link": "https://finance.eastmoney.com/news/1355,202612193959756162.html",
+     "pubDate": "Sat, 19 Dec 2026 16:57:42 +0800",
+     "summary": "12月19日，在以“数联 物流 网、智汇产业链”为主题的中国数联第二届科技创新暨生态伙伴大会上，国家级 物流 大数据 平台“ 物流 有数”正式发布。 作为物流供应链行业国家数据公共基础设施，平台承担国家物流一张网的数据联接中枢和标准规范接口职能，推动公共数据资源开发利用。平台打通区域、行业和物流枢纽间的信息共享堵点，支持各类经营主体数据互联对接，提供灵活便捷的入口、交互和联接方式，提供基础、通用和垂类公共服务。 据了解，平台首发基础公益、市场普惠、商业增值等3类30余款产品和服务，覆盖 港口 航运 、公路物流、航空物流、铁路物流、口岸贸易、多式联运、物流枢纽、特种物流八大领域。在公路物流领域，",
+     "source": "东方财富股票",
+     "zh": "国家级物流大数据平台“物流有数”发布"
+    },
+    {
+     "title": "南非1型口蹄疫纳入今年秋防强制免疫 多家动保上市公司受益",
+     "link": "https://stock.eastmoney.com/news/11134,202612193959756071.html",
+     "pubDate": "Sat, 19 Dec 2026 16:56:08 +0800",
+     "summary": "近期甘肃、湖北、吉林等多地市县陆续发布通报，在辖区内开展SAT1（南非1型）口蹄疫免疫核验工作。财联社记者从多家上市公司及业内人士处获悉，自2026年秋防起 南非1型口蹄疫已纳入国家强制免疫范畴 ，多家动保 疫苗 上市公司有望受益业绩增长。 目前多地下辖部分市县已陆续发布通告，确定自12月1日起，在辖区申报产地检疫、计划出栏调运的猪牛羊，必须按规定完成南非1型口蹄疫强制免疫，并处于免疫有效保护期内，方可受理检疫申报、核发动物检疫证明。 （来源：神农架农业农村局告知书） 今年3月， 南非1型口蹄疫首次传入我国 ，与此前常见与O型、A型无交叉保护。4月农业农村部应急批准中农威特生产SAT1亚单位苗",
+     "source": "东方财富股票",
+     "zh": "南非1型口蹄疫纳入今年秋防强制免疫 多家动保上市公司受益"
+    },
+    {
+     "title": "1.5万亿元医保个账待盘活，国家定调可买商保，专家：统一标准将于明年落地",
+     "link": "http://www.eeo.com.cn/2026/1219/1132575.shtml",
+     "pubDate": "Sat, 19 Dec 2026 16:52:19 +0800",
+     "summary": "本文来源：时代周报 作者：宋珂欣 职工医保的缴费端仍在扩容。 国家税务总局12月16日公布的数据显示，今年1—11月，全国职工基本医疗保险缴费收入2.22万亿元，同比增长6.9%；职工缴费人数达2.75亿人，同比增长1.6%。 制度覆盖面和筹资规模持续扩大，但并不意味着资金的使用效率同步提高。截至2025年末，全国职工医保个人账户累计结存已高达约1.5万亿元。受使用范围限制，大量资金沉淀在个人账户中，保障功能...",
+     "source": "经济观察网",
+     "zh": "1.5万亿元医保个账待盘活，国家定调可买商保，专家：统一标准将于明年落地"
+    },
+    {
+     "title": "以军袭击加沙地带多地 致多人伤亡",
+     "link": "https://finance.eastmoney.com/news/11233,202612193959755850.html",
+     "pubDate": "Sat, 19 Dec 2026 16:45:17 +0800",
+     "summary": "当地时间12月19日，据加沙地带医疗部门消息，自当天凌晨起，以军对加沙地带中部和南部多地发动袭击。 据悉，以军战机19日轰炸加沙地带中部迈加齐难民营一处房屋并引发火灾，造成2名巴勒斯坦人死亡、多人受伤。以军炮兵当天还炮击了加沙地带中部布赖杰难民营北部地区，以军坦克也在汗尤尼斯西北部开火。 此外，一名巴勒斯坦人18日晚在以军对加沙地带南部汗尤尼斯的空袭中受伤，于19日伤重不治身亡。（央视新闻） （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "以军袭击加沙地带多地 致多人伤亡"
+    },
+    {
+     "title": "影片《魔法秘境》票房突破5000万元",
+     "link": "https://finance.eastmoney.com/news/1373,202612193959755944.html",
+     "pubDate": "Sat, 19 Dec 2026 16:44:00 +0800",
+     "summary": "据灯塔专业版实时数据，截至12月19日16时17分，影片《魔法秘境》票房突破5000万元。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "影片《魔法秘境》票房突破5000万元"
+    },
     {
      "title": "乌驻英大使递交辞呈被曝未提前告知乌总统 二人关系再度引猜测",
      "link": "https://finance.eastmoney.com/news/11790,202612193959755758.html",
@@ -2264,38 +2304,6 @@ window.INDUSTRY_DATA = {
      "summary": "北京时间12月19日美股收盘数据显示， 三大指数全线收涨 。道琼斯工业平均指数涨600.84点，涨幅1.23%，收报49574.63点； 纳斯达克 指数涨468.00点，涨幅1.92%，收报24888.18点；标普500指数涨104.73点，涨幅1.46%，收报7301.33点。 费城 半导体 指数涨0.14%。 德州仪器 涨3.10%， 阿斯麦 涨2.74%， 英伟达 涨2.50%，COHERENT涨2.18%， 莱迪思半导体 涨2.06%， 微芯科技 涨1.43%， 安森美半导体 涨1.41%，ARM涨1.38%，ASTERA LABS涨1.20%， 亚德诺 涨1.18%， 超威半导体 涨",
      "source": "东方财富股票",
      "zh": "美股收涨、七巨头齐升！Anthropic飙涨12.78%市值破2万亿美元，存储逆势回落，美光科技重挫超6%"
-    },
-    {
-     "title": "两天3家启动申请！券商竞逐结售汇业务资格",
-     "link": "https://finance.eastmoney.com/news/11142,202612193959755540.html",
-     "pubDate": "Sat, 19 Dec 2026 16:37:12 +0800",
-     "summary": "12月17日至18日， 广发证券 、 兴业证券 、 国信证券 先后公告，董事会审议通过拟申请结售汇业务试点资格， 一周内三家券商密集启动申请 。 结售汇业务包括即期结售汇及人民币与外汇衍生产品业务。目前证券业仅7家中大型券商持有该试点资格，分别为 国泰海通 、中信、华泰、招商、东方、中金和 中信建投 ，格局已延续近六年。若三家申请获批， 持牌券商将扩至10家 。 业内人士认为，试点扩容有助于推动外汇市场参与主体多元化，提升券商跨境金融服务和中小企业汇率避险能力，但受资本金规模、业务基础设施和风控能力限制，短期营收贡献可能有限。 广发、兴业、国信启动试点申请 12月17日至12月18日，短短两天",
-     "source": "东方财富股票",
-     "zh": "两天3家启动申请！券商竞逐结售汇业务资格"
-    },
-    {
-     "title": "一边守、一边拆 华东医药两场专利攻防战在争夺什么？",
-     "link": "https://finance.eastmoney.com/news/11216,202612193959755323.html",
-     "pubDate": "Sat, 19 Dec 2026 16:34:25 +0800",
-     "summary": "财联社12月19日讯（记者卢阿峰） 一边是自家成熟品种的专利被反复挑战，一边是主动出击、把原研药企的核心专利“打”成无效。近期， 华东医药 （000963.SZ）在吲哚布芬与多替诺雷两款药物上，陷入方向相反的两场专利攻防。 12月以来，围绕吲哚布芬晶型D专利，最高人民法院 知识产权 法庭公布两份终审行政判决，撤销此前维持专利权有效的行政审查决定及一审判决，要求国家 知识产权 局重新审查；与此同时，国家 知识产权 局此前已在另一起无效宣告请求程序中作出 第589633号决定 ，宣告该专利全部无效。另一侧，由 华东医药 全资子公司中美华东参与提出无效请求的日本富士药品多替诺雷化合物专利，也于12月",
-     "source": "东方财富股票",
-     "zh": "一边守、一边拆 华东医药两场专利攻防战在争夺什么？"
-    },
-    {
-     "title": "美国今年麻疹确诊病例已超9200例 过去一周新增超过1300例",
-     "link": "https://finance.eastmoney.com/news/11790,202612193959754911.html",
-     "pubDate": "Sat, 19 Dec 2026 16:32:20 +0800",
-     "summary": "美国疾病控制和预防中心18日公布的最新数据显示，截至17日，美国今年累计报告麻疹确诊病例9210例，过去一周新增病例超过1300例，今年病例数已超过去年全年病例数的4倍。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国今年麻疹确诊病例已超9200例 过去一周新增超过1300例"
-    },
-    {
-     "title": "美股将迎重要调整 Anthropic等五家公司纳入纳指100",
-     "link": "https://finance.eastmoney.com/news/11228,202612193959754678.html",
-     "pubDate": "Sat, 19 Dec 2026 16:27:17 +0800",
-     "summary": "据美国 纳斯达克 交易所近日公布的 纳斯达克 100指数年度重组结果， Anthropic 、 通用汽车 、希尔顿全球、 金佰利 和Medline 五家公司将被纳入，调整将于12月21日（ 下周一 ）美股开盘前正式生效。 纳斯达克 表示，此次纳入 Anthropic 是依据“快速纳入”条款实施的。该条款为符合资格的新上市公司开辟加速通道，最快上市15个交易日后即可跻身指数。 Anthropic 于11月19日在纳斯达克挂牌。此前， SpaceX 在今年6月挂牌，随后借助同一规则于7月加入纳斯达克100指数。 纳斯达克100指数追踪在纳斯达克上市的100家最大非金融公司，全球有超过200只投资产",
-     "source": "东方财富股票",
-     "zh": "美股将迎重要调整 Anthropic等五家公司纳入纳指100"
     },
     {
      "title": "去年仅1%预判霍尔木兹海峡危机，今年，哪个风险又被市场低估了？",
@@ -2450,14 +2458,6 @@ window.INDUSTRY_DATA = {
      "zh": "2026年文化大问答"
     },
     {
-     "title": "中国大模型“算力大迁徙”，国产芯片能否顺利“接棒”？",
-     "link": "http://www.eeo.com.cn/2026/1219/1132188.shtml",
-     "pubDate": "Sat, 19 Dec 2026 12:29:05 +0800",
-     "summary": "把训练迁移到国产算力上，要靠芯片、制造和软件的长期投入，对国产大模型来说，这或许是又一次长征。",
-     "source": "经济观察网",
-     "zh": "中国大模型“算力大迁徙”，国产芯片能否顺利“接棒”？"
-    },
-    {
      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
      "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
      "pubDate": "Sat, 19 Dec 2026 04:28:46 GMT",
@@ -2471,7 +2471,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 23:15:45 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "日出新能源 GAAP 每股收益 - 5.86 美元，收入 3,131 万美元"
+     "zh": "日出新能源 GAAP 每股收益 - 5.86 美元，收入 3131 万美元"
     },
     {
      "title": "Lion Group GAAP EPS of $0.00, revenue of $306.7M",
@@ -2527,7 +2527,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 18:22:53 +0000",
      "summary": "The Live Science app is free to download, so give it a try now!",
      "source": "Live Science",
-     "zh": "使用我们的新应用程序随时随地获取您最喜爱的实时科学故事"
+     "zh": "使用我们的新应用程序随时随地获取您最喜欢的实时科学故事"
     },
     {
      "title": "White-tailed deer could help Rudolph pull Santa’s sleigh",
@@ -2711,7 +2711,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 16 Dec 2026 16:00:00 +0000",
      "summary": "A material made of lanthanum, scandium and hydrogen is superconducting at record-high temperatures, three teams report.",
      "source": "Science News",
-     "zh": "一种新的超导体在接近零摄氏度的温度下工作"
+     "zh": "一种新型超导体在接近零摄氏度的温度下工作"
     },
     {
      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",

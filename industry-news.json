@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/19 14:52:06",
+ "generated_at": "2026/12/19 14:55:46",
  "recent_days": 7,
  "industries": [
   {
@@ -97,6 +97,14 @@
      "zh": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model"
     },
     {
+     "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+     "link": "https://www.qbitai.com/2026/12/517984.html",
+     "pubDate": "Fri, 18 Dec 2026 14:40:25 +0000",
+     "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
+     "source": "量子位",
+     "zh": "创造奇迹！腾势Z量产电车纽北圈速第一"
+    },
+    {
      "title": "GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分",
      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=3&sn=f3bc12234828fe9d9d7331f8c51af7f0",
      "pubDate": "Fri, 18 Dec 2026 22:29:00 +0800",
@@ -127,6 +135,14 @@
      "summary": "智东西 作者 | 毕伟豪 编辑｜漠影 最近， 视频生成模型战场简直可以用惨烈来形容 。从画质、运镜到动作表现等等，各家可谓八仙过海，各显神通。 今天，LibTV正式上线字节跳动最新一代视频生成模型Seedance 2.6。这一次，字节选择了两个有些刁钻、却直接决定影视作品质量的突破方向—— 演技和导演能力 。 话不多说，先来看一段视频。我们 没有给出详细的分镜和表演指令 ，仅仅提供了剧情，剩下的都交给模型自由发挥。 除夕夜，一名留在消防站值班的年轻消防员，意外吃到了妈妈亲手包的饺子。 类似的内容，或许我们在短视频平台上已经刷到过无数次了，但几乎每一次都会被不同的人和相同的情节所感动， 因为足够",
      "source": "智东西",
      "zh": "我LibTV里拷打Seedance 2.6：机器人在新模型加持下也学会演戏了"
+    },
+    {
+     "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+     "link": "https://www.qbitai.com/2026/12/517972.html",
+     "pubDate": "Fri, 18 Dec 2026 13:33:17 +0000",
+     "summary": "大Bench理论是对的",
+     "source": "量子位",
+     "zh": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创"
     },
     {
      "title": "2027，超级智能之年：新智元英雄帖",
@@ -169,6 +185,30 @@
      "zh": "1万个Agent上岗！AI三年创收25亿，年Token调用量超14万亿，TCL晒出AI成绩单"
     },
     {
+     "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+     "link": "https://www.qbitai.com/2026/12/517873.html",
+     "pubDate": "Fri, 18 Dec 2026 09:38:37 +0000",
+     "summary": "",
+     "source": "量子位",
+     "zh": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞"
+    },
+    {
+     "title": "对话陈安妮：搞破产了都要做仿生Agent",
+     "link": "https://www.qbitai.com/2026/12/517876.html",
+     "pubDate": "Fri, 18 Dec 2026 09:38:27 +0000",
+     "summary": "Livo要做仿生大脑。",
+     "source": "量子位",
+     "zh": "对话陈安妮：搞破产了都要做仿生Agent"
+    },
+    {
+     "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+     "link": "https://www.qbitai.com/2026/12/517864.html",
+     "pubDate": "Fri, 18 Dec 2026 09:32:41 +0000",
+     "summary": "还是算力的问题",
+     "source": "量子位",
+     "zh": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权"
+    },
+    {
      "title": "穆拉蒂发新模型：能听出空气里的“尴尬”，边聊边生成网页",
      "link": "https://zhidx.com/p/621714.html",
      "pubDate": "Fri, 18 Dec 2026 17:10:47 +0800",
@@ -207,46 +247,6 @@
      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
      "source": "OpenAI",
      "zh": "Introducing GPT-Live-1.2 with full-duplex video"
-    },
-    {
-     "title": "小鹏、宇树、徐工都在用，火山引擎大模型开始深入实体业了",
-     "link": "https://zhidx.com/p/621789.html",
-     "pubDate": "Fri, 18 Dec 2026 15:26:09 +0800",
-     "summary": "智东西 作者 | ZeR0 编辑 | 漠影 智东西12月18日报道，今日，在2026火山引擎FORCE原动力大会GenMedia主论坛上，火山引擎智能算法负责人吴迪介绍了GenMedia多模态模型矩阵在声音、图像、三维、视频与可交互世界等形态上的能力进展。 Seedance将过去依赖实拍、特效团队和长周期制作的影像内容，变成创作者可以用指令直接生成、反复迭代的生产工具。 同时，Seedance持续迭代视频模型水准，并与顶级的导演、工作室、创作团队合作。 在音频、图像、三维与可交互世界等形态上，模型矩阵能力也在对齐专业生产标准： Seed Audio 1.5让声音从“朗读文字”走向“理解画面”，",
-     "source": "智东西",
-     "zh": "小鹏、宇树、徐工都在用，火山引擎大模型开始深入实体业了"
-    },
-    {
-     "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-     "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-     "pubDate": "Fri, 18 Dec 2026 05:00:13 GMT",
-     "summary": "",
-     "source": "Hugging Face",
-     "zh": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
-    },
-    {
-     "title": "两年了，AI打宝可梦，终拿天梯第一！初代Claude没出新手村",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749737&idx=3&sn=a235da295ac438742dd0f86a3e5d28a7",
-     "pubDate": "Fri, 18 Dec 2026 11:57:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "两年了，AI打宝可梦，终拿天梯第一！初代Claude没出新手村"
-    },
-    {
-     "title": "2027，超级智能之年：新智元ALL in ASI英雄帖",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749737&idx=2&sn=2349a0a51543299197008d372d01c29b",
-     "pubDate": "Fri, 18 Dec 2026 11:57:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "2027，超级智能之年：新智元ALL in ASI英雄帖"
-    },
-    {
-     "title": "英伟达的卡，卡不住中国智驾了？华为云悄悄憋出一个大招！",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749737&idx=1&sn=7aa64ef9c9268d0fb70521427bac222a",
-     "pubDate": "Fri, 18 Dec 2026 11:57:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "英伟达的卡，卡不住中国智驾了？华为云悄悄憋出一个大招！"
     }
    ]
   },
@@ -1753,6 +1753,22 @@
    "total": 18,
    "items": [
     {
+     "title": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (Cristina Criddle/Financial Times)",
+     "link": "https://www.techmeme.com/261219/p5#a261219p5",
+     "pubDate": "Sat, 19 Dec 2026 01:50:01 -0500",
+     "summary": "Cristina Criddle / Financial Times : Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature &nbsp; &mdash;&nbsp; Staff have discussed whether sentient AI might one day be entitled to moral right",
+     "source": "Techmeme",
+     "zh": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (Cristina Criddle/Financial Times)"
+    },
+    {
+     "title": "日本手游预约期买量，回款周期拖到T+60怎么扛？",
+     "link": "https://www.baijing.cn/question/639531",
+     "pubDate": "Sat, 19 Dec 2026 06:49:23 +0000",
+     "summary": "刚上线一款二次元卡牌手游，日本预约期投Google UAC和Meta，单CPI从180日元涨到420日元，预约转化率只有3%。更麻烦的是支付侧：日本便利店渠道结算回款周期T+60，信用卡T+30，预约期充值预扣款要等上线后45天才到账。我们月预算800万日元，已试过找本地支付聚合商谈缩短账期，但对方要求保证金。现在卡在预约期买量要垫资、回款又慢，这个账期结构下，预约期该压买量还是换支付通道？",
+     "source": "白鲸出海",
+     "zh": "日本手游预约期买量，回款周期拖到T+60怎么扛？"
+    },
+    {
      "title": "OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户",
      "link": "https://www.huxiu.com/article/4914877.html?f=rss",
      "pubDate": "Sat, 19 Dec 2026 14:38:51 +0800",
@@ -1945,14 +1961,6 @@
      "zh": "Daraz巴基斯坦站回款从7天拖到21天，是物流签收还是COD结算卡住了？"
     },
     {
-     "title": "TikTok Shop 沙特直播佣金拉高后，备货和退货还能撑住吗？",
-     "link": "https://www.baijing.cn/question/639525",
-     "pubDate": "Sat, 19 Dec 2026 04:35:58 +0000",
-     "summary": "美妆个护刚在沙特站起量，团队8人，主推一款洁面仪，上月直播GMV约18万里亚尔，但平台佣金从5%调到8%后，净利被压到只剩4%。备货走的是国内工厂直发+利雅得海外仓补货，退货率12%，退回品有近三成包装破损只能折价清。试过把直播改到本地晚8点档、加投短视频引流，转化率从1.1%升到1.6%，但仓里压了2万件库存。现在卡在要不要为佣金结构重新选品、把SKU砍到3个以内，判断标准该怎么定？",
-     "source": "白鲸出海",
-     "zh": "TikTok Shop 沙特直播佣金拉高后，备货和退货还能撑住吗？"
-    },
-    {
      "title": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
      "link": "https://www.techmeme.com/261218/p48#a261218p48",
      "pubDate": "Fri, 18 Dec 2026 23:05:06 -0500",
@@ -1983,14 +1991,6 @@
      "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 147 # Comments: 41",
      "source": "Hacker News",
      "zh": "Ask HN: How can one help improve open models?"
-    },
-    {
-     "title": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)",
-     "link": "https://www.techmeme.com/261218/p47#a261218p47",
-     "pubDate": "Fri, 18 Dec 2026 22:05:01 -0500",
-     "summary": "OpenAI : OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time &nbsp; &mdash;&nbsp; the key decisions shaping AI to AI itself.&nbsp; Making evidence-based decisions, especially regarding safety an",
-     "source": "Techmeme",
-     "zh": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)"
     }
    ]
   },
@@ -2249,52 +2249,12 @@
    "total": 13,
    "items": [
     {
-     "title": "A股拐点在哪？外资巨头摩根资管展望2027：低估板块有望重新定价 紧盯三大观察窗口",
-     "link": "https://stock.eastmoney.com/news/11215,202612193959739882.html",
-     "pubDate": "Sat, 19 Dec 2026 14:39:25 +0800",
-     "summary": "2026年岁末，A股市场改革持续推进，监管层密集出台稳市政策，引导和激励上市公司提升投资价值，推动资本市场生态持续改善。在一系列稳市政策护航下，上证指数站稳3600点，市场情绪持续修复。 站在岁末年初之际，2027年权益市场将如何演绎成了投资者关注的焦点。在日前召开的策略会上，摩根 资产管理 中国三大权益投资策略团队——成长组、均衡成长组、均衡与价值组的成员代表，结合全球视野与本土投研洞察，分享对新一年权益市场的研判。 “低估板块有望迎来重新定价” 摩根 资产管理 中国CEO王琼慧在会议开场致辞中表示：“从全球视角看，公司对中国权益市场的信心来自积极的政策信号、优质企业成长性，以及主动管理在低",
-     "source": "东方财富资讯",
-     "zh": "A股拐点在哪？外资巨头摩根资管展望2027：低估板块有望重新定价 紧盯三大观察窗口"
-    },
-    {
-     "title": "价格周报｜本周气温继续下降、终端猪肉需求增加 猪价反弹",
-     "link": "https://finance.eastmoney.com/news/1344,202612193959739763.html",
-     "pubDate": "Sat, 19 Dec 2026 14:32:32 +0800",
-     "summary": "据农业农村部监测，12月18日，全国 农产品 批发市场猪肉平均价格为15.24元/公斤，与上周五（12月11日）的15.02元/公斤相比，上涨1.5%。本周的平均价格为15.38元/公斤，与上周的15.25元/公斤相比，上涨0.8%。 本周国内生猪价格先涨后降再涨，周均价环比上涨。据中国养猪网的数据，12月18日，生猪（外三元）价格为9.82元/公斤，与上周五（12月11日）的9.38元/公斤相比，上涨4.7%。从一周均价来看，本周生猪均价为9.81元/公斤，与上周9.5元/公斤的均价相比，上涨3.3%。 近期的猪肉和生猪价格。制表澎湃新闻 本周全国生猪交易均重微降。 卓创资讯 监测全国生猪平",
-     "source": "东方财富资讯",
-     "zh": "价格周报｜本周气温继续下降、终端猪肉需求增加 猪价反弹"
-    },
-    {
-     "title": "香港强积金年内收益率几近归零 12月上半月骤亏约500亿港元",
-     "link": "https://finance.eastmoney.com/news/1344,202612193959739551.html",
-     "pubDate": "Sat, 19 Dec 2026 14:30:44 +0800",
-     "summary": "受全球市场波动影响，有着“港版社保”之称的香港强积金年末遭遇明显调整。 MPF Ratings最新数据显示，截至2026年12月15日，香港强积金12月上半月投资回报下跌3.12%，估计投资亏损约503亿港元，相当于每名成员平均亏损约10096港元。 该机构还指出，若跌势延续至月底，强积金2026年全年回报将由盈转亏，预计出现1.86%的负回报。 事实上，仅在四个月前，强积金资产规模还一度创下 历史新高 。但随着全球股市四季度行情反复动荡，此前积累的收益迅速被侵蚀。最新测算预计基金总资产将由8月底约1.71万亿港元回落至12月底约1.57万亿港元，合计蒸发约1400亿港元。 不过，整体上，强积",
-     "source": "东方财富资讯",
-     "zh": "香港强积金年内收益率几近归零 12月上半月骤亏约500亿港元"
-    },
-    {
      "title": "美股“圣诞行情”越猛，美联储越可能在1月加息？高盛警告：1月初四大上涨支撑将同时退场",
      "link": "https://wallstreetcn.com/articles/3788486",
      "pubDate": "Sat, 19 Dec 2026 14:18:16 +0800",
      "summary": "年末这波美股反弹究竟是趋势反转，还是仓位修补，答案更接近后者。 高盛在最新报告中认为， 支撑这轮上涨的养老金再平衡、创纪录期权到期、税收亏损卖盘结束与季节性顺风，都将在1月初同时耗尽，而这恰好落在市场押注的美联储下一次加息窗口上。 标普每上涨一点，金融条件就放松一分，反而让1月加息更容易落地。 12月18日，创纪录期权到期日，标普500开盘后不久就冲过被其称为“最重要数字”的7,250点，盘中站上7,300点。而此前三个交易日，标普与道指刚跌入回调，纳斯达克100触发“死亡交叉”，英伟达自纪录高位腰斩、市值蒸发2.9万亿美元，区域银行创纪录地连续12个交易日下跌，从投资级到超大规模云厂商与数据",
      "source": "华尔街见闻",
      "zh": "美股“圣诞行情”越猛，美联储越可能在1月加息？高盛警告：1月初四大上涨支撑将同时退场"
-    },
-    {
-     "title": "券业大事件！重要评价指标最新修订！",
-     "link": "https://finance.eastmoney.com/news/1344,202612193959737438.html",
-     "pubDate": "Sat, 19 Dec 2026 14:12:33 +0800",
-     "summary": "12月18日，北交所、全国股转公司修订发布了《北京证券交易所全国中小企业股份转让系统证券公司专业质量评价指标及计算方法》及《北京证券交易所全国中小企业股份转让系统证券公司执业质量负面行为清单》，此举是为完善证券公司执业质量评价制度，提高北交所会员和全国股转公司主办券商执业质量。 据悉，本次修订将北交所“发行承销与并购业务”指标（20分值）中，债券类指标权重从20%升至50%，删除了“新股申购倍数”细化指标。将程序化交易管理纳入了负面行为清单。 债券业务评价权重提升 根据新版的《北京证券交易所全国中小企业股份转让系统证券公司专业质量评价指标及计算方法》，大的评价指标一共有三项：分别是北交所业务4",
-     "source": "东方财富资讯",
-     "zh": "券业大事件！重要评价指标最新修订！"
-    },
-    {
-     "title": "突然集体拉升！9万人爆仓！发生了什么？",
-     "link": "https://finance.eastmoney.com/news/1344,202612193959737131.html",
-     "pubDate": "Sat, 19 Dec 2026 14:09:45 +0800",
-     "summary": "风险偏好有所回升！ 刚刚过去的24小时内，被视为市场风险偏好指标的加密货币价格大幅拉升。截至发稿，比特币涨超5%，价格突破4.7万美元；以太坊涨超9%，Solana涨超7%，HYPE涨超5%，BNB涨超4%，XRP涨3.81%。 CoinGlass数据显示，最近24小时加密货币全网爆仓人数达到9万人，爆仓总金额超过5亿美元。其中空单爆仓4.2亿美元，占比超八成；最大单笔爆仓发生在Binance-ETHUSDT，价值1190万美元。 12月19日，暗盘市场上AI硬件股也集体拉升。截至发稿， 英伟达 、 英特尔 、 美光科技 暗盘涨超3%， 闪迪 涨超5%， SK海力士 、 希捷科技 涨超2%， ",
-     "source": "东方财富资讯",
-     "zh": "突然集体拉升！9万人爆仓！发生了什么？"
     },
     {
      "title": "岚图梦想家9在港发售 抢占全球右舵高端市场",
@@ -2311,14 +2271,6 @@
      "summary": "从今年开始，吉利汽车开始统筹与沃尔沃汽车的协同，并先后在品牌营销、售后与产能端达成合作。这背后既与吉利推进全球资源整合的诉求有关，也与沃尔沃汽车自身当前面临的市场压力有关。",
      "source": "经济观察网",
      "zh": "吉利推进产能全球协同：将借沃尔沃比利时工厂和成都工厂生产车型"
-    },
-    {
-     "title": "华尔街集体看空欧洲奢侈品 爱马仕遭遇历史性“降级”！三大巨头市值一年蒸发近2600亿欧元 涨价“神话”终结",
-     "link": "https://finance.eastmoney.com/news/1355,202612193959737080.html",
-     "pubDate": "Sat, 19 Dec 2026 14:03:42 +0800",
-     "summary": "欧洲奢侈品行业正遭遇新一轮压力。 当地时间12月16日，追踪欧洲奢侈品行业10家主要上市公司的奢侈品指数STOXX Europe Luxury 10指数当日 下跌2.6% ，跌至2022年11月以来的最低水平。 巴克莱 、伯恩斯坦、 摩根士丹利 等多家华尔街机构密集下调龙头企业评级与目标价，并对2027年行业前景给出谨慎预判。 被称为奢侈品行业最具韧性的品牌之一的爱马仕也罕见遭到机构下调至“低配”评级。据媒体追踪的分析师评级记录，这是爱马仕 历史上第三次获得“卖出或同等评级” 。 曾经依靠涨价一路高歌的奢侈品行业，正站在增长逻辑切换的关口。 德勤中国消费行业主管合伙人敖方在接受《每日经济新闻》",
-     "source": "东方财富资讯",
-     "zh": "华尔街集体看空欧洲奢侈品 爱马仕遭遇历史性“降级”！三大巨头市值一年蒸发近2600亿欧元 涨价“神话”终结"
     },
     {
      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
@@ -2487,6 +2439,54 @@
      "summary": "“尊界V800事件”迎来重大进展。 12月19日，据 央视新闻 ，尊界V800制动踏板支架断裂事件调查结果正式公布，调查组认定，事故主要原因是制动踏板总成结构强度设计存在问题。 同日，江淮汽车发布声明：联合调查组关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报已发布， 我们诚恳接受调查结论，认真抓好整改落实，立即启动召回工作。 江淮汽车宣布召回25321辆尊界汽车，涉及S800、V800、V680三款车型 ；尊界汽车也正式公布车主补偿方案， 包括免费更换优化后的制动踏板总成、赠送20000 App积分，并提供制动系统终身质保等权益。 尊界汽车发布召回补偿方案 据界面新闻，12月19日",
      "source": "华尔街见闻",
      "zh": "江淮汽车道歉！召回25321辆尊界汽车，车主补偿方案公布"
+    },
+    {
+     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+     "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 00:15:00 GMT",
+     "summary": "“I cannot get my head around spending.”",
+     "source": "MarketWatch",
+     "zh": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
+    },
+    {
+     "title": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
+     "link": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
+     "pubDate": "Fri, 18 Dec 2026 23:46:30 GMT",
+     "summary": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal",
+     "source": "Financial Times",
+     "zh": "Trump holds meeting with feuding cabinet members Lutnick and Bessent"
+    },
+    {
+     "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+     "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+     "pubDate": "Fri, 18 Dec 2026 23:45:00 GMT",
+     "summary": "“He’s promised to pay me back in full by the end of March.”",
+     "source": "MarketWatch",
+     "zh": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
+    },
+    {
+     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+     "pubDate": "Fri, 18 Dec 2026 23:32:00 GMT",
+     "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+     "source": "MarketWatch",
+     "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
+    },
+    {
+     "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+     "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+     "pubDate": "Fri, 18 Dec 2026 23:12:00 GMT",
+     "summary": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
+     "source": "MarketWatch",
+     "zh": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion"
+    },
+    {
+     "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+     "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+     "pubDate": "Fri, 18 Dec 2026 22:43:03 GMT",
+     "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+     "source": "CNBC",
+     "zh": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing"
     }
    ]
   },

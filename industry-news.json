@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/19 07:56:38",
+ "generated_at": "2026/12/19 08:09:48",
  "recent_days": 7,
  "industries": [
   {
@@ -1753,6 +1753,14 @@
    "total": 18,
    "items": [
     {
+     "title": "Sources: Jensen Huang aggressively pushed back against the Biden administration&apos;s AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times)",
+     "link": "https://www.techmeme.com/261218/p42#a261218p42",
+     "pubDate": "Fri, 18 Dec 2026 19:06:08 -0500",
+     "summary": "New York Times : Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice &nbsp; &mdash;&nbsp; New accounts of the Nvidia chief's campaign against export controls during the Biden administration sho",
+     "source": "Techmeme",
+     "zh": "资料来源：黄仁勋在 2025 年 1 月的电话会议中积极反对拜登政府的人工智能扩散规则；蒂姆·泰特称该计划是弊端（《纽约时报》）"
+    },
+    {
      "title": "OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 (Jay Peters/The Verge)",
      "link": "https://www.techmeme.com/261218/p41#a261218p41",
      "pubDate": "Fri, 18 Dec 2026 18:51:10 -0500",
@@ -1761,12 +1769,44 @@
      "zh": "OpenAI 将 Skydive 扩展到 Windows，并表示 Plus 和 Business Standard 计划的用户可以在 1 月 2 日之前每周免费尝试 Skydive 一小时（Jay Peters/The Verge）"
     },
     {
+     "title": "沿用 S26 方案：曝三星 Galaxy S27 全系手机无缘 LPDDR6 内存和 UFS 5.0 存储",
+     "link": "https://www.ithome.com/1/044/363.htm",
+     "pubDate": "Fri, 18 Dec 2026 23:48:11 GMT",
+     "summary": "IT之家 12 月 19 日消息，消息源 @i冰宇宙 昨日（12 月 18 日）发布微博，称包括 Galaxy S27 Ultra 旗舰手机在内， 三星 Galaxy S27 系列所有机型都将不会搭载 LPDDR6 内存和 UFS 5.0 存储。 根据微博配图，三星 Galaxy S27 系列将会沿用 Galaxy S26 系列方案，采用 LPDDR5X 内存和 UFS 4.0 闪存。 IT之家附上 LPDDR5X 内存和 LPDDR6 内存主要差别如下： 维度 LPDDR5X LPDDR6 标准 JESD209-5 家族 JESD209-6 通道结构 单通道 x16 每通道 24 位, 由两",
+     "source": "IT之家",
+     "zh": "沿用 S26 方案：曝三星 Galaxy S27 全系手机无缘 LPDDR6 内存和 UFS 5.0 存储"
+    },
+    {
      "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
      "link": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
      "pubDate": "Fri, 18 Dec 2026 23:41:56 +0000",
      "summary": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
      "source": "WIRED",
      "zh": "士兵在具有里程碑意义的 Polymarket 案件中被判无罪释放内幕交易指控"
+    },
+    {
+     "title": "AI 做了哪些关键决策？OpenAI 出题问内部研究人员，正确率仅刚过半",
+     "link": "https://www.ithome.com/1/044/362.htm",
+     "pubDate": "Fri, 18 Dec 2026 23:40:22 GMT",
+     "summary": "IT之家 12 月 19 日消息，据路透社报道，当地时间 18 日，OpenAI 披露，研究人员让自家 AI 工具代为开展实验时， 往往连 AI 做了哪些决定都说不清 ，其中甚至包括他们自己认为最重要的决定。 调查结果揭示了 AI 行业一个可能日益突出的问题。随着自主智能体承担越来越多的 AI 研发工作，AI 技术研发中的更多关键决策最终可能由机器做出。 OpenAI 在一项内部调查中邀请 94 名研究人员回答了共计 540 道选择题，考察他们是否清楚旗下 AI 编程工具 Codex 在近期某次工作中做了什么。 涉及研究人员眼中最重要的决策时，即便只统计他们尝试作答的题目， 正确率也只有 51",
+     "source": "IT之家",
+     "zh": "AI 做了哪些关键决策？OpenAI 出题问内部研究人员，正确率仅刚过半"
+    },
+    {
+     "title": "IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元...",
+     "link": "https://www.ithome.com/1/044/361.htm",
+     "pubDate": "Fri, 18 Dec 2026 23:39:50 GMT",
+     "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 19 日星期六，今天的重要科技资讯有： 1. 123 云盘联合创始人致信用户：免费用户基础服务继续保留，在变化中寻找长久运营的平衡点 123 云盘联合创始人称，最近围绕套餐权益、免费流量和文件取回等问题，收到了大量用户意见。由于宣传引导不足，部分用户产生误解，担心无法取回私人文件，甚至认为 123 云盘背离了初心。>> 查看详情 2. 中汽摩联发布“关于 China GT 上海站 9·5 事故的情况说明”：救援时间线公布，“保安每天 60 元工资”不实 中汽摩联发布事故情况说明，还原碰撞起火事故的救援时间线，回应救援不及时、救护车 15",
+     "source": "IT之家",
+     "zh": "IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元..."
+    },
+    {
+     "title": "电池容量有望高于 Galaxy S27 Ultra：三星 Galaxy A38 手机曝光，续航将成最大杀手锏",
+     "link": "https://www.ithome.com/1/044/360.htm",
+     "pubDate": "Fri, 18 Dec 2026 23:38:45 GMT",
+     "summary": "IT之家 12 月 19 日消息，消息源 @Mohammed_K_2010 于 12 月 17 日在 X 平台发布推文，分享了一组渲染图，展示了适用于三星 Galaxy A38 的手机壳，从正面、背面和侧面展示了机身。 图片显示，A38 的屏幕边框、前置打孔摄像头以及背部椭圆形摄像头凸起，均与前代 Galaxy A37 几乎相同。背部仍为三个镜头圈加一枚 LED 闪光灯，按键位置也没有变化。相关手机壳来自配件厂商 DuxDucis，共有黑、灰、蓝、紫、粉五种颜色。IT之家附上相关图片如下： 配置方面，此前传闻称 A38 将搭载联发科天玑 7500 芯片。该芯片为 4nm 制程的中高端 5G 芯",
+     "source": "IT之家",
+     "zh": "电池容量有望高于 Galaxy S27 Ultra：三星 Galaxy A38 手机曝光，续航将成最大杀手锏"
     },
     {
      "title": "临床安全事件频现，GCT赛道资本定价逻辑生变？",
@@ -1801,34 +1841,10 @@
      "zh": "化学家将空气中的二氧化碳转化为可回收塑料"
     },
     {
-     "title": "Valve 开发者再为 AMD GCN 1.0 架构带来驱动更新，改善 HD 7000 / RX 200 系列显卡 Vulkan 支持能力",
-     "link": "https://www.ithome.com/1/044/357.htm",
-     "pubDate": "Fri, 18 Dec 2026 23:21:34 GMT",
-     "summary": "IT之家 12 月 19 日消息，据外媒 Tom’s Hardware 报道，Valve 开发者 Timur Kristóf 近日再次为已有 15 年历史的 AMD GCN 1.0 架构显卡带来驱动更新，进一步改善了部分 Radeon HD 7000 系列和 Radeon RX 200 系列显卡的 Vulkan 支持能力。 据介绍，此次更新主要针对开源 Mesa 图形驱动中的 RADV 驱动进行改进， 默认启用了受支持显卡的 Sparse Resources（稀疏资源）功能，同时修复了一项长期存在的缓存同步问题 。此前该问题可能导致部分 GCN 1.0 架构显卡在运行游戏时出现卡死情况。 公开",
-     "source": "IT之家",
-     "zh": "Valve 开发者再为 AMD GCN 1.0 架构带来驱动更新，改善 HD 7000 / RX 200 系列显卡 Vulkan 支持能力"
-    },
-    {
-     "title": "Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人",
-     "link": "https://www.ithome.com/1/044/356.htm",
-     "pubDate": "Fri, 18 Dec 2026 23:20:46 GMT",
-     "summary": "IT之家 12 月 19 日消息，Anthropic 前安全研究员姆里南克 · 夏尔马透露，他一度担心，Anthropic CEO 达里奥 · 阿莫迪对 OpenAI CEO 奥尔特曼的不信任，成了公司为加快开发进度、降低安全标准辩护的理由之一。 据《商业内幕》今天（19 日）凌晨报道，曾任 Anthropic 安全防护研究团队负责人的夏尔马在提交给美国联邦法院的宣誓声明中写道，阿莫迪曾在 Slack 上发消息， 称奥尔特曼“不是个好人” 。 这条消息以及与管理层的其他交流让他清楚地意识到，在 Anthropic 高管眼中，OpenAI 和奥尔特曼都不值得信任。“据我理解，正因如此，Anthr",
-     "source": "IT之家",
-     "zh": "Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人"
-    },
-    {
-     "title": "谷歌 Pixel 11a 手机曝光：Tensor G6 芯片、满电续航 36 小时、6.3 英寸屏幕",
-     "link": "https://www.ithome.com/1/044/355.htm",
-     "pubDate": "Fri, 18 Dec 2026 23:17:39 GMT",
-     "summary": "IT之家 12 月 19 日消息，网友 u/Alphabet_pasta 昨日（12 月 18 日）在 Reddit 社区发帖， 分享了一张在澳大利亚线下门店拍摄的互动展示屏照片，意外显示了谷歌 Pixel 11a 手机的规格信息。 IT之家附上相关截图如下： 根据页面信息显示，Pixel 11a 将搭载谷歌 Tensor G6 芯片，配备 8GB 内存和 6.3 英寸 Actua 显示屏。展示页还提到“36 小时以上”的续航，以及升级后的前置摄像头。 外观方面，这款手机延续了 Pixel 10a 的设计，摄像头条带与机身齐平，闪光灯紧邻一侧。配色包括开心果绿、粉色、黑色和银白色。 与 Pix",
-     "source": "IT之家",
-     "zh": "谷歌 Pixel 11a 手机曝光：Tensor G6 芯片、满电续航 36 小时、6.3 英寸屏幕"
-    },
-    {
      "title": "Three bugs in Anthropic's verified Rattle parser",
      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
      "pubDate": "Fri, 18 Dec 2026 23:17:24 +0000",
-     "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 23 # Comments: 0",
+     "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 62 # Comments: 2",
      "source": "Hacker News",
      "zh": "Anthropic 验证的 Rattle 解析器中的三个错误"
     },
@@ -1839,14 +1855,6 @@
      "summary": "Article URL: https://arxiv.org/abs/2612.14168 Comments URL: https://news.ycombinator.com/item?id=50958793 Points: 3 # Comments: 0",
      "source": "Hacker News",
      "zh": "LePallas：TPU Pallas 内核的精益辅助形式验证"
-    },
-    {
-     "title": "微软确认正持续推进 Win11 系统优化：新一批改进明年 1 月向预览成员推送，重点降低 Windows Shell 内存占用",
-     "link": "https://www.ithome.com/1/044/354.htm",
-     "pubDate": "Fri, 18 Dec 2026 23:13:04 GMT",
-     "summary": "IT之家 12 月 19 日消息，微软 Windows Insider 项目执行赞助人 Marcus Ash 在 X 平台发文，透露微软仍在持续推进 Windows 11 内存占用优化工作 ，新一轮系统性能改进的首批更新预计将于 2027 年 1 月面向 Windows Insider 预览体验成员推出，重点降低 Windows Shell 的内存占用 。 值得注意的是，微软并未专门发布一篇独立公告，而是将这项消息放在一篇介绍 Windows 11 新版运行对话框（Win + R）的文章末尾。 事实上，据外媒 Windows Latest 实测，微软此前推出的内存优化已经取得一定成效，尤其是在",
-     "source": "IT之家",
-     "zh": "微软确认正持续推进 Win11 系统优化：新一批改进明年 1 月向预览成员推送，重点降低 Windows Shell 内存占用"
     },
     {
      "title": "Letter: Nvidia&apos;s board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang&apos;s return (Emily Birnbaum/Bloomberg)",
@@ -1879,6 +1887,14 @@
      "summary": "Nick Robins-Early / The Guardian : Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an &ldquo;AI Chernobyl&rdquo; &nbsp; &mdash;&nbsp; Exclusive: Neel Nanda believes industry is advancing too fast and risks losing abili",
      "source": "Techmeme",
      "zh": "谷歌 DeepMind 可解释性团队的负责人 Neel Nanda 辞职加入 METR，呼吁加快人工智能开发步伐，并警告“人工智能切尔诺贝利”（Nick Robins-Early/卫报）"
+    },
+    {
+     "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+     "link": "https://arxiv.org/abs/2612.28930",
+     "pubDate": "Fri, 18 Dec 2026 22:32:29 +0000",
+     "summary": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "单 CPU 核心上 0.76 毫秒内预测下一个令牌"
     },
     {
      "title": "Gemini 又上新了，人人可用的新模型再次刷新AI 斩杀线",
@@ -1924,7 +1940,7 @@
      "title": "Immich v4.0",
      "link": "https://immich.app/blog/v4.0.0-release",
      "pubDate": "Fri, 18 Dec 2026 21:51:46 +0000",
-     "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 85 # Comments: 26",
+     "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 94 # Comments: 28",
      "source": "Hacker News",
      "zh": "伊米奇 v4.0"
     },
@@ -1940,33 +1956,17 @@
      "title": "GTA VI Now Playable at 30 FPS on Linux",
      "link": "https://portwatch-vi.xyz/",
      "pubDate": "Fri, 18 Dec 2026 21:47:17 +0000",
-     "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 115 # Comments: 65",
+     "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 134 # Comments: 80",
      "source": "Hacker News",
      "zh": "GTA VI 现在可以在 Linux 上以 30 FPS 运行"
     },
     {
-     "title": "OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company&apos;s safety teams, reversing a decision made earlier in the summer (Wall Street Journal)",
-     "link": "https://www.techmeme.com/261218/p36#a261218p36",
-     "pubDate": "Fri, 18 Dec 2026 16:45:02 -0500",
-     "summary": "Wall Street Journal : OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made earlier in the summer &nbsp; &mdash;&nbsp; The company's previous executive overseeing safety teams clashed with some researchers over model ",
-     "source": "Techmeme",
-     "zh": "OpenAI 表示，其首席研究官 Mark Chen 将重新承担对公司安全团队的直接监督，推翻了今年夏天早些时候做出的决定（华尔街日报）"
-    },
-    {
-     "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-     "link": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
-     "pubDate": "Fri, 18 Dec 2026 21:27:37 +0000",
-     "summary": "Article URL: https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/ Comments URL: https://news.ycombinator.com/item?id=50957554 Points: 164 # Comments: 228",
+     "title": "The Issue with Nvidia No One Is Talking About",
+     "link": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
+     "pubDate": "Fri, 18 Dec 2026 21:36:10 +0000",
+     "summary": "Article URL: https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking Comments URL: https://news.ycombinator.com/item?id=50957659 Points: 41 # Comments: 33",
      "source": "Hacker News",
-     "zh": "Luigi Mangione 因杀害健康保险首席执行官而被判处 35 年监禁"
-    },
-    {
-     "title": "Muse Glimmer 1.5",
-     "link": "https://dev.meta.ai/models/muse-glimmer",
-     "pubDate": "Fri, 18 Dec 2026 21:24:54 +0000",
-     "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 203 # Comments: 65",
-     "source": "Hacker News",
-     "zh": "缪斯微光1.5"
+     "zh": "没人谈论 Nvidia 的问题"
     },
     {
      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
@@ -2000,6 +2000,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Peak Design wants your opinions on dual camera straps",
+     "link": "https://www.dpreview.com/news/peak-design-wants-your-opinions-on-dual-camera-straps/",
+     "pubDate": "Sat, 19 Dec 2026 00:07:28 +0000",
+     "summary": "The company is gathering \"hot takes\" from people who use two cameras at once.",
+     "source": "DPReview",
+     "zh": "Peak Design 征求您对双相机背带的意见"
+    },
     {
      "title": "9to5Mac Daily: December 18, 2026 – iPhone 18 details, Apple Sports update",
      "link": "https://9to5mac.com/2026/12/18/daily-december-18-2026/",
@@ -2231,14 +2239,6 @@
      "summary": "Welcome to episode 54 of The Sideload, a 9to5Google podcast. This week, Daniel is joined by Justin Mitchell, core maintainer of CrossPoint, an open-source operating system for a growing number of pocket-sized e-readers. The two discuss what it takes to break free from Amazon’s Kindle ecosystem, the ",
      "source": "9to5Google",
      "zh": "Sideload 054：阅读的开源未来"
-    },
-    {
-     "title": "Samsung and Nvidia team up to bring HDR10+ Gaming to the cloud",
-     "link": "https://www.gsmarena.com/samsung_and_nvidia_team_up_to_bring_hdr10_gaming_to_the_cloud-news-75975.php",
-     "pubDate": "Fri, 18 Dec 2026 18:08:03 +0100",
-     "summary": "HDR10+ Gaming has so far been limited to PC setups, but Samsung and Nvidia are now working together to bring it, along with HDR10+ Adaptive, to GeForce Now. The integration is planned to launch in the first half of 2027. GeForce Now is Nvidia's cloud gaming service, which runs games on remote server",
-     "source": "GSMArena",
-     "zh": "三星和 Nvidia 联手将 HDR10+ 游戏引入云端"
     }
    ]
   },
@@ -2249,52 +2249,68 @@
    "total": 13,
    "items": [
     {
-     "title": "国盛智科：融资净买入42.74万元，融资余额1.12亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612193959631969.html",
-     "pubDate": "Sat, 19 Dec 2026 07:50:48 +0800",
-     "summary": "交易所最新数据显示，国盛智科于2026年12月18日获融资买入502.79万元，融资偿还460.05万元， 当日融资净买入42.74万元。 目前，该股融资余额1.12亿，占流通市值比例为3.03%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "title": "三友医疗：融资净偿还92.35万元，融资余额1.01亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612193959675268.html",
+     "pubDate": "Sat, 19 Dec 2026 07:58:07 +0800",
+     "summary": "交易所最新数据显示， 三友医疗 于2026年12月18日获融资买入112.36万元，融资偿还204.71万元， 当日融资净偿还92.35万元。 目前，该股融资余额1.01亿，占流通市值比例为2.26%。 该股当日融券卖出2500股，融券偿还600股， 融券净卖出1900股。 目前，该股融券余量2.08万股，融券余额26.23万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而",
      "source": "东方财富股票",
-     "zh": "国盛智科：融资净买入42.74万元，融资余额1.12亿元"
+     "zh": "三友医疗：融资净偿还92.35万元，融资余额1.01亿元"
     },
     {
-     "title": "云涌科技：融资净偿还112.56万元，融资余额3892.97万元",
-     "link": "https://stock.eastmoney.com/news/1697,202612193959631097.html",
-     "pubDate": "Sat, 19 Dec 2026 07:50:45 +0800",
-     "summary": "交易所最新数据显示，云涌科技于2026年12月18日获融资买入292.69万元，融资偿还405.25万元， 当日融资净偿还112.56万元。 目前，该股融资余额3892.97万，占流通市值比例为1.93%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "title": "华峰测控：融资净偿还688.88万元，融资余额4.92亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612193959675168.html",
+     "pubDate": "Sat, 19 Dec 2026 07:58:06 +0800",
+     "summary": "交易所最新数据显示， 华峰测控 于2026年12月18日获融资买入5667.84万元，融资偿还6356.72万元， 当日融资净偿还688.88万元。 目前，该股融资余额4.92亿，占流通市值比例为0.97%。 该股当日融券卖出4100股，融券偿还2600股， 融券净卖出1500股。 目前，该股融券余量9.9万股，融券余额2492.42万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或",
      "source": "东方财富股票",
-     "zh": "云涌科技：融资净偿还112.56万元，融资余额3892.97万元"
+     "zh": "华峰测控：融资净偿还688.88万元，融资余额4.92亿元"
     },
     {
-     "title": "天和磁材：融资净偿还242.46万元，融资余额1.63亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612193959630667.html",
-     "pubDate": "Sat, 19 Dec 2026 07:50:45 +0800",
-     "summary": "交易所最新数据显示，天和磁材于2026年12月18日获融资买入340.09万元，融资偿还582.55万元， 当日融资净偿还242.46万元。 目前，该股融资余额1.63亿，占流通市值比例为4.81%。 该股当日融券卖出4300股，融券偿还7900股， 融券净偿还3600股。 目前，该股融券余量3.37万股，融券余额90.35万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承",
+     "title": "苏美达：融资净偿还8.94万元，融资余额1.18亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612193959675070.html",
+     "pubDate": "Sat, 19 Dec 2026 07:58:06 +0800",
+     "summary": "交易所最新数据显示， 苏美达 于2026年12月18日获融资买入430.02万元，融资偿还438.96万元， 当日融资净偿还8.94万元。 目前，该股融资余额1.18亿，占流通市值比例为0.74%。 该股当日融券卖出5200股，融券偿还1.22万股， 融券净偿还7000股。 目前，该股融券余量22.67万股，融券余额274.98万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内",
      "source": "东方财富股票",
-     "zh": "天和磁材：融资净偿还242.46万元，融资余额1.63亿元"
+     "zh": "苏美达：融资净偿还8.94万元，融资余额1.18亿元"
     },
     {
-     "title": "中铁工业：融资净买入15.69万元，融资余额5.33亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612193959630441.html",
-     "pubDate": "Sat, 19 Dec 2026 07:50:45 +0800",
-     "summary": "交易所最新数据显示，中铁工业于2026年12月18日获融资买入472.24万元，融资偿还456.55万元， 当日融资净买入15.69万元。 目前，该股融资余额5.33亿，占流通市值比例为3.54%。 该股当日融券卖出1.18万股，融券偿还1.09万股， 融券净卖出900股。 目前，该股融券余量46.01万股，融券余额312.41万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈",
+     "title": "万丰股份：融资净偿还33.15万元，融资余额3599万元",
+     "link": "https://stock.eastmoney.com/news/1697,202612193959674944.html",
+     "pubDate": "Sat, 19 Dec 2026 07:58:06 +0800",
+     "summary": "交易所最新数据显示， 万丰股份 于2026年12月18日获融资买入95.64万元，融资偿还128.79万元， 当日融资净偿还33.15万元。 目前，该股融资余额3599.00万，占流通市值比例为1.71%。 该股当日无融券交易。目前，该股融券余量500股，融券余额7905元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东",
      "source": "东方财富股票",
-     "zh": "中铁工业：融资净买入15.69万元，融资余额5.33亿元"
+     "zh": "万丰股份：融资净偿还33.15万元，融资余额3599万元"
     },
     {
-     "title": "科捷智能：融资净偿还43.33万元，融资余额6253.76万元",
-     "link": "https://stock.eastmoney.com/news/1697,202612193959629929.html",
-     "pubDate": "Sat, 19 Dec 2026 07:50:35 +0800",
-     "summary": "交易所最新数据显示， 科捷智能 于2026年12月18日获融资买入452.15万元，融资偿还495.48万元， 当日融资净偿还43.33万元。 目前，该股融资余额6253.76万，占流通市值比例为2.39%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "title": "中巨芯：融资净偿还706.06万元，融资余额5.14亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612193959674854.html",
+     "pubDate": "Sat, 19 Dec 2026 07:58:04 +0800",
+     "summary": "交易所最新数据显示，中巨芯于2026年12月18日获融资买入2327.88万元，融资偿还3033.94万元， 当日融资净偿还706.06万元。 目前，该股融资余额5.14亿，占流通市值比例为2.12%。 该股当日融券卖出5600股，融券偿还1.06万股， 融券净偿还5000股。 目前，该股融券余量24.9万股，融券余额409.36万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分",
      "source": "东方财富股票",
-     "zh": "科捷智能：融资净偿还43.33万元，融资余额6253.76万元"
+     "zh": "中巨芯：融资净偿还706.06万元，融资余额5.14亿元"
     },
     {
-     "title": "萤石网络：融资净偿还547.11万元，融资余额1.66亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612193959629641.html",
-     "pubDate": "Sat, 19 Dec 2026 07:50:28 +0800",
-     "summary": "交易所最新数据显示， 萤石网络 于2026年12月18日获融资买入1040.47万元，融资偿还1587.58万元， 当日融资净偿还547.11万元。 目前，该股融资余额1.66亿，占流通市值比例为0.67%。 该股当日融券卖出3900股，融券偿还2600股， 融券净卖出1300股。 目前，该股融券余量17.56万股，融券余额549.86万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部",
+     "title": "众源新材：融资净买入44.26万元，融资余额1.54亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612193959674777.html",
+     "pubDate": "Sat, 19 Dec 2026 07:58:03 +0800",
+     "summary": "交易所最新数据显示， 众源新材 于2026年12月18日获融资买入337.24万元，融资偿还292.98万元， 当日融资净买入44.26万元。 目前，该股融资余额1.54亿，占流通市值比例为6.24%。 该股当日融券卖出0股，融券偿还3300股， 融券净偿还3300股。 目前，该股融券余量2.34万股，融券余额18.25万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致",
      "source": "东方财富股票",
-     "zh": "萤石网络：融资净偿还547.11万元，融资余额1.66亿元"
+     "zh": "众源新材：融资净买入44.26万元，融资余额1.54亿元"
+    },
+    {
+     "title": "Energy Transfer pipeline for Oracle-OpenAI New Mexico data center delayed by three months",
+     "link": "https://seekingalpha.com/news/4684805-energy-transfer-pipeline-for-oracle-openai-new-mexico-data-center-delayed-by-three-months?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 18:57:10 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Oracle-OpenAI 新墨西哥州数据中心的能源传输管道推迟三个月"
+    },
+    {
+     "title": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
+     "link": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
+     "pubDate": "Fri, 18 Dec 2026 23:46:30 GMT",
+     "summary": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal",
+     "source": "Financial Times",
+     "zh": "特朗普与不和的内阁成员卢特尼克和贝森特举行会面"
     },
     {
      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
@@ -2319,6 +2335,14 @@
      "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
      "source": "MarketWatch",
      "zh": "“这让我彻夜难眠”：流氓人工智能代理会掏空我的银行账户和毕生积蓄吗？"
+    },
+    {
+     "title": "利好突袭！清晨全线拉升！美伊局势传来大消息",
+     "link": "https://stock.eastmoney.com/news/11228,202612193959517313.html",
+     "pubDate": "Sat, 19 Dec 2026 07:22:44 +0800",
+     "summary": "美股持续反弹！ 昨夜今晨，美股三大指数集体拉升。截至收盘， 道指上涨600点，涨幅1.23% ；纳指涨1.92%；标普500指数涨1.46%。大型科技股全线走高， 特斯拉 涨4.60%， 微软 涨2.95%， 苹果 涨2.75%， 英伟达 涨2.50%， 亚马逊 涨近2%， SpaceX 、Meta涨超1%，谷歌A涨0.92%。 AI巨头 Anthropic 尾盘直线拉升，最终 收涨12.78% ，股价报155美元，再创 历史新高 ， 总市值突破2万亿美元 ，并实现连续第六个交易日上涨。消息面上， Anthropic 将于下周一开盘前正式纳入 纳斯达克 100指数，跟踪该指数的基金预计将被动买",
+     "source": "东方财富资讯",
+     "zh": "利好突袭！清晨全线拉升！美伊局势传来大消息"
     },
     {
      "title": "华尔街见闻早餐FM-Radio | 2026年12月19日",
@@ -2417,14 +2441,6 @@
      "zh": "嘉年华预计 2027 年净利润为 $3.4B，标准化收益率增长 3.2%，单位成本增长 1.8%"
     },
     {
-     "title": "Cambridge university chancellor investigated over sexual misconduct allegations",
-     "link": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8?syn-25a6b1a6=1",
-     "pubDate": "Fri, 18 Dec 2026 22:25:29 GMT",
-     "summary": "Lord Chris Smith has been under investigation about an incident at Pembroke College in 2018",
-     "source": "Financial Times",
-     "zh": "剑桥大学校长因性行为不端指控接受调查"
-    },
-    {
      "title": "Lumine Group appoints new COO",
      "link": "https://seekingalpha.com/news/4684801-lumine-group-appoints-new-coo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 18 Dec 2026 17:22:44 -0500",
@@ -2433,12 +2449,12 @@
      "zh": "Lumine集团任命新首席运营官"
     },
     {
-     "title": "Opportunity Bancorp names Darryl Rensmon as CEO",
-     "link": "https://seekingalpha.com/news/4684800-opportunity-bancorp-names-darryl-rensmon-as-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 17:20:44 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Opportunity Bancorp 任命 Darryl Rensmon 为首席执行官"
+     "title": "全球市场：美股三大指数集体收涨 纳指涨近2% Anthropic大涨逾12%",
+     "link": "https://stock.eastmoney.com/news/11784,202612193959486346.html",
+     "pubDate": "Sat, 19 Dec 2026 06:15:59 +0800",
+     "summary": "美股市场： 美股三大指数12月18日收盘全线上涨。截至收盘，道琼斯工业平均指数比前一交易日上涨600.84点，收于49574.63点，涨幅为1.23%； 标准普尔 500种股票指数上涨104.73点，收于7301.33点，涨幅为1.46%； 纳斯达克 综合 指数上涨468.0点，收于24888.18点，涨幅为1.92%。 本周，道指累涨1.19%，纳指累涨5.51%，标普500指数累涨3.33%。 大型科技股普涨， Anthropic 大涨超12%、股价续创 历史新高 ，总市值突破2万亿美元、位居全球第七， 公司将于下周 被 正式纳入 纳斯达克 100指数，跟踪该指数的基金预计将被动买入约19",
+     "source": "东方财富资讯",
+     "zh": "全球市场：美股三大指数集体收涨 纳指涨近2% Anthropic大涨逾12%"
     },
     {
      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
@@ -2471,22 +2487,6 @@
      "summary": "就在10年期美债收益率再度逼近5%关口之际，一笔押注其在明年1月美联储议息会议前跌破4%的看涨交易，一跃成为本周美债期权市场最热门的押注之一。 芝商所（CME）数据显示，本周， 投资者对三份将于2027年1月22日到期的10年期美债期货看涨期权需求激增，距离美联储公布明年首次利率决议仅有五天。 截至周四，这三份期权的未平仓合约数量位居同类合约前三，其行权价所对应的10年期美债收益率较当前接近5%的水平低约110个基点。 这笔交易推动10年期美债期货期权未平仓合约数量创下至少自2007年有数据记录以来的最大单日增幅，几乎是此前纪录的两倍。 近期，押注美债大幅反弹的交易日益受到追捧。投资者一方面担",
      "source": "华尔街见闻",
      "zh": "美债期权市场现创纪录看涨交易：押注10年期美债收益率一个多月内跌破4%！"
-    },
-    {
-     "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-     "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-     "pubDate": "Fri, 18 Dec 2026 21:38:05 GMT",
-     "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
-     "source": "CNBC",
-     "zh": "Lutnick 参议院听证会后，商务部将 Megaspeed Indonesia 等数十家实体列入黑名单"
-    },
-    {
-     "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
-     "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
-     "pubDate": "Fri, 18 Dec 2026 21:37:00 GMT",
-     "summary": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
-     "source": "MarketWatch",
-     "zh": "法官建议不要重新安排娱乐性大麻的上市时间后，大麻库存下跌"
     }
    ]
   },

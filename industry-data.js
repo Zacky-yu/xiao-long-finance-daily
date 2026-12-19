@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/20 04:55:59",
+ "generated_at": "2026/12/20 05:10:00",
  "recent_days": 7,
  "industries": [
   {
@@ -327,7 +327,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 23:20:02 +0000",
      "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace",
      "source": "Semiconductor Engineering",
-     "zh": "用于半导体制造中根本原因分析的代理人工智能（Google、Micron）"
+     "zh": "用于半导体制造中根本原因分析的代理 AI（Google、Micron）"
     },
     {
      "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
@@ -399,7 +399,15 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 16:00:03 +0000",
      "summary": "For decades, semiconductor innovation followed a relatively predictable trajectory: shrink transistors, increase transistor density, and improve performance while reducing power consumption. Artificial intelligence is fundamentally changing this equation. Although advanced transistor architectures r",
      "source": "SemiWiki",
-     "zh": "超越摩尔定律：IEDM 2026 上的人工智能计算新兴架构"
+     "zh": "超越摩尔定律：IEDM 2026 上的新兴人工智能计算架构"
+    },
+    {
+     "title": "Worries About UMTS",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/worries-about-umts-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 14:22:24 +0000",
+     "summary": "30 years ago senior mobile phone executives were worrying about the problems ahead in creating a global standard out of the third generation digital mobile phone proposal UMTS. “To have […] The post Worries About UMTS appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "对 UMTS 的担忧"
     },
     {
      "title": "TSMC’s A14 at IEDM 2026: Smaller SRAM and Finer-Pitch 3D Integration",
@@ -434,6 +442,46 @@ window.INDUSTRY_DATA = {
      "zh": "IBM、IonQ 为企业量子计算提供案例"
     },
     {
+     "title": "DRAM spot price continues to fall",
+     "link": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:15:55 +0000",
+     "summary": "Overall demand has shown no improvement, leaving the market without buying support, said TrendForce yesterday. ‘Most suppliers have stopped quoting proactively to wait and see how conditions develop, resulting in […] The post DRAM spot price continues to fall appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "DRAM现货价格持续下跌"
+    },
+    {
+     "title": "Datacentre building boom to last through 2027",
+     "link": "https://www.electronicsweekly.com/news/business/data-centre-building-boom-to-last-through-2027-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:12:09 +0000",
+     "summary": "Q3 Datacentre Physical Infrastructure (DCPI) manufacturer revenues grew 39% YoY to $17.5 billion, says Dell’Oro, as demand for AI datacentre capacity shows no sign of softening. “Financial markets may be […] The post Datacentre building boom to last through 2027 appeared first on Electronics Weekly ",
+     "source": "Electronics Weekly",
+     "zh": "数据中心建设热潮将持续到 2027 年"
+    },
+    {
+     "title": "Navitas and  X-Fab to invest $100m in SiC by 2030",
+     "link": "https://www.electronicsweekly.com/news/business/navigate-and-x-fab-to-invest-100m-in-sic-by-2030-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:05:46 +0000",
+     "summary": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
+     "source": "Electronics Weekly",
+     "zh": "Navitas 和 X-Fab 计划到 2030 年在 SiC 领域投资 1 亿美元"
+    },
+    {
+     "title": "Eicedriver 650V half-bridge gate driver ICs",
+     "link": "https://www.electronicsweekly.com/news/products/eicedriver-650v-half-bridge-gate-driver-ics-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:03:22 +0000",
+     "summary": "Infineon has introduced two EiceDRIVER 650V half-bridge gate driver ICs for IGBTs, silicon MOSFETs and CoolSiC MOSFETs. The devices are the industry’s first 650V half-bridge gate driver ICs to integrate […] The post Eicedriver 650V half-bridge gate driver ICs appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Eicedriver 650V 半桥栅极驱动器 IC"
+    },
+    {
+     "title": "Innexis ANA now on Google Cloud",
+     "link": "https://www.electronicsweekly.com/news/business/innexis-ana-now-on-google-cloud-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:02:13 +0000",
+     "summary": "Siemens has announced that Innexis Architecture Native Acceleration (ANA) software now supports deployment on Google Cloud, enabling earlier software development and validation for physical AI systems including SDVs, robotics and […] The post Innexis ANA now on Google Cloud appeared first on Electro",
+     "source": "Electronics Weekly",
+     "zh": "Innexis ANA 现已在 Google Cloud 上运行"
+    },
+    {
      "title": "The Backside of Future Chips Will Do More Than Deliver Power",
      "link": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
      "pubDate": "Thu, 17 Dec 2026 19:26:05 +0000",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS. The post STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI appeared first on EE Times .",
      "source": "EE Times",
      "zh": "意法半导体希望其制造专业知识能够解锁人工智能的光学连接"
-    },
-    {
-     "title": "Micron and Wolfspeed announce $600m strategic collaboration",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/wolfspeed-micron-171226.shtml",
-     "pubDate": "Thu, 17 Dec 2026 18:22:30 GMT",
-     "summary": "Wolfspeed Inc of Durham, NC, USA — which makes silicon carbide (SiC) materials and power semiconductor devices — and Micron Technology Inc of Boise, ID, USA have announced a $600m strategic collaboration – including a $200m equity investment – to advance next-generation semiconductor technologies, a",
-     "source": "Semiconductor Today",
-     "zh": "美光与 Wolfspeed 宣布 6 亿美元的战略合作"
-    },
-    {
-     "title": "Scaling Optical Interconnects: The Production Test Challenge",
-     "link": "https://semiwiki.com/semiconductor-manufacturers/teradyne/375899-optical-testing-becomes-critical-to-scaling-ai-infrastructure/",
-     "pubDate": "Thu, 17 Dec 2026 18:00:49 +0000",
-     "summary": "AI infrastructure depends on moving data between accelerators, memory and switches. As those connections demand more bandwidth, their power consumption becomes an increasingly important constraint. Optical technologies offer ways to improve communication efficiency, encouraging designers to bring op",
-     "source": "SemiWiki",
-     "zh": "扩展光互连：生产测试挑战"
-    },
-    {
-     "title": "CTO Interview with Wuxi Li of Agentrys",
-     "link": "https://semiwiki.com/eda/377577-cto-interview-with-wuxi-li-of-agentrys/",
-     "pubDate": "Thu, 17 Dec 2026 18:00:11 +0000",
-     "summary": "Dr. Wuxi Li is a founding member of Agentrys. His career has focused on EDA, designing optimization algorithms and building large-scale systems for chip implementation. He got his PhD in ECE at UT Austin, where he worked on FPGA physical design. He then spent about seven years on the Vivado team at ",
-     "source": "SemiWiki",
-     "zh": "Agentrys CTO李无锡专访"
-    },
-    {
-     "title": "What AI Means for Chip Design Before the First Silicon",
-     "link": "https://semiwiki.com/eda/undo/377429-what-ai-means-for-chip-design-before-the-first-silicon/",
-     "pubDate": "Thu, 17 Dec 2026 16:00:11 +0000",
-     "summary": "In SemiWiki’s panel on whether AI is ready to transform pre-silicon modeling, engineers and toolmakers described how they are using it to build and test virtual representations of chips before fabrication. Teams at AMD and Samsung are using AI to produce models earlier, explore more design options, ",
-     "source": "SemiWiki",
-     "zh": "在第一颗芯片问世之前，人工智能对芯片设计意味着什么"
-    },
-    {
-     "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
-     "link": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
-     "pubDate": "Thu, 17 Dec 2026 15:30:09 +0000",
-     "summary": "Nordic CEO said that edge AI will come to every device. The wireless MCU company is adding NPU capabilities to all its product lines. The post Nordic Plugs Into Edge AI’s Silent Revolution appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Nordic 融入边缘人工智能的无声革命"
-    },
-    {
-     "title": "Could Hardwired Hardware Pause Frontier AI Development?",
-     "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
-     "pubDate": "Thu, 17 Dec 2026 14:00:01 +0000",
-     "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry lead",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "硬连线硬件能否暂停前沿人工智能的开发？"
     }
    ]
   },
@@ -506,52 +506,52 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Skyports partners with Korea Airports Corporation to develop vertiport infrastructure",
+     "link": "https://roboticsandautomationnews.com/2026/12/19/skyports-partners-with-korea-airports-corporation-to-develop-vertiport-infrastructure/109042/",
+     "pubDate": "Sat, 19 Dec 2026 21:04:43 +0000",
+     "summary": "Skyports Infrastructure has signed a memorandum of understanding with Korea Airports Corporation (KAC) to support the development of vertiport technology and infrastructure for future urban air mobility services in South Korea. The agreement, signed on December 16 at KAC’s headquarters at Gimpo Airp",
+     "source": "Robotics & Automation",
+     "zh": "Skyports 与韩国机场公司合作开发垂直机场基础设施"
+    },
+    {
+     "title": "BCMPA identifies onshoring, automation and resilience as manufacturing priorities for 2027",
+     "link": "https://roboticsandautomationnews.com/2026/12/19/bcmpa-identifies-onshoring-automation-and-resilience-as-manufacturing-priorities-for-2027/109041/",
+     "pubDate": "Sat, 19 Dec 2026 21:03:05 +0000",
+     "summary": "UK brands and retailers are likely to place greater emphasis on domestic manufacturing partnerships, automation and digital systems in 2027, according to the BCMPA, the Association for Contract Manufacturing, Packing, Fulfilment & Logistics. The trade association expects companies facing rising cost",
+     "source": "Robotics & Automation",
+     "zh": "BCMPA 将外包、自动化和弹性确定为 2027 年制造业的优先事项"
+    },
+    {
+     "title": "Dürr and UniverCell test dry coating technology for battery manufacturing",
+     "link": "https://roboticsandautomationnews.com/2026/12/19/durr-and-univercell-test-dry-coating-technology-for-battery-manufacturing/109040/",
+     "pubDate": "Sat, 19 Dec 2026 21:01:56 +0000",
+     "summary": "Industrial equipment maker Dürr and German battery cell manufacturer UniverCell have begun a six-month development partnership to test whether solvent-free electrode coating can be used to manufacture finished battery cells at an industrial scale. The program will evaluate Dürr’s X.Cellify DC dry co",
+     "source": "Robotics & Automation",
+     "zh": "Dürr 和 UniverCell 测试用于电池制造的干式涂层技术"
+    },
+    {
+     "title": "LEAP 3D prints rocket engine as a single component using Nikon SLM technology",
+     "link": "https://roboticsandautomationnews.com/2026/12/19/leap-3d-prints-rocket-engine-as-a-single-component-using-nikon-slm-technology/109039/",
+     "pubDate": "Sat, 19 Dec 2026 20:59:26 +0000",
+     "summary": "Colorado-based aerospace logistics company LEAP has partnered with Nikon SLM Solutions to manufacture its Serrano rocket engine as a single metal 3D-printed component, illustrating the potential for additive manufacturing to reduce the number of parts and assembly operations involved in aerospace pr",
+     "source": "Robotics & Automation",
+     "zh": "LEAP 使用尼康 SLM 技术将火箭发动机作为单个组件进行 3D 打印"
+    },
+    {
+     "title": "Interview: Ador Welding’s Lajpat Yadav on the future of robotic welding in India",
+     "link": "https://roboticsandautomationnews.com/2026/12/19/interview-ador-weldings-lajpat-yadav-on-the-future-of-robotic-welding-in-india/109038/",
+     "pubDate": "Sat, 19 Dec 2026 20:57:39 +0000",
+     "summary": "India’s ambition to become a more competitive global manufacturing center is bringing greater attention to the processes that underpin industrial production – and to the role that welding automation can play in improving productivity, quality and consistency. The country’s Make in India initiative a",
+     "source": "Robotics & Automation",
+     "zh": "采访：Ador Welding 的 Lajpat Yadav 谈印度机器人焊接的未来"
+    },
+    {
      "title": "Bessemer Venture Partners identifies three physical AI and robotics trends for 2027",
      "link": "https://roboticsandautomationnews.com/2026/12/19/bessemer-venture-partners-identifies-three-physical-ai-and-robotics-trends-for-2027/109032/",
      "pubDate": "Sat, 19 Dec 2026 18:52:00 +0000",
      "summary": "Venture capital firm Bessemer Venture Partners sees 2027 as a pivotal year for physical artificial intelligence and robotics, as companies seek to move beyond demonstrating new capabilities and put them to productive use in commercial environments. Talia Goldberg, a partner at Bessemer, has identifi",
      "source": "Robotics & Automation",
      "zh": "Bessemer Venture Partners 确定了 2027 年三个物理人工智能和机器人趋势"
-    },
-    {
-     "title": "China’s engineering advantage: How millions of engineers are transforming global manufacturing",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/chinas-engineering-advantage-how-millions-of-engineers-are-transforming-global-manufacturing/109028/",
-     "pubDate": "Sat, 19 Dec 2026 18:08:44 +0000",
-     "summary": "Look around you. From the car parked outside your home to the building you live in, the clothes you wear and even the shopping cart you push around a supermarket, almost everything you encounter has required the work of an engineer somewhere along the way. This simple observation may help explain on",
-     "source": "Robotics & Automation",
-     "zh": "中国的工程优势：数百万工程师如何改变全球制造业"
-    },
-    {
-     "title": "Coolshop to introduce pallet automation system with Geekplus and STL",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/coolshop-to-introduce-pallet-automation-system-with-geekplus-and-stl/109018/",
-     "pubDate": "Sat, 19 Dec 2026 17:36:29 +0000",
-     "summary": "Danish online retailer Coolshop is expanding its warehouse automation program with a pallet-handling system developed by Geekplus and Nordic intralogistics integrator STL that combines high-density pallet storage with order picking. The planned installation will use Geekplus’ SkyCube technology and ",
-     "source": "Robotics & Automation",
-     "zh": "Coolshop 推出采用 Geekplus 和 STL 的托盘自动化系统"
-    },
-    {
-     "title": "Japanese startup MoveEz develops autonomous driving technology for snow-covered roads",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/japanese-startup-moveez-develops-autonomous-driving-technology-for-snow-covered-roads/109020/",
-     "pubDate": "Sat, 19 Dec 2026 17:34:44 +0000",
-     "summary": "Japanese autonomous driving startup MoveEz is developing technology for driverless vehicles that can navigate snow-covered roads, including in conditions where conventional lane markings are hidden. Based on research carried out at Kanazawa University, the company is developing perception and decisi",
-     "source": "Robotics & Automation",
-     "zh": "日本初创公司MoveEz开发雪地自动驾驶技术"
-    },
-    {
-     "title": "A&C Systems automates inbound logistics with XYZ Robotics in Belgium",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/ac-systems-automates-inbound-logistics-with-xyz-robotics-in-belgium/109019/",
-     "pubDate": "Sat, 19 Dec 2026 17:32:29 +0000",
-     "summary": "Belgian logistics and electronics distribution company A&C Systems has installed an integrated robotic system from XYZ Robotics at its warehouse in Aarschot, Belgium, to automate the movement of incoming goods from shipping containers to pallets ready for storage. The installation combines the robot",
-     "source": "Robotics & Automation",
-     "zh": "A&C Systems 与比利时的 XYZ Robotics 实现入库物流自动化"
-    },
-    {
-     "title": "WeRide introduces mass-produced right-hand-drive robotaxi",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/weride-introduces-mass-produced-right-hand-drive-robotaxi/109001/",
-     "pubDate": "Sat, 19 Dec 2026 16:48:02 +0000",
-     "summary": "Chinese autonomous driving technology company WeRide says its first factory-integrated right-hand-drive GXR robotaxi has rolled off the production line, expanding the company’s range of vehicles designed for mass production. The company developed the right-hand-drive version with the Geely Farizon R",
-     "source": "Robotics & Automation",
-     "zh": "文远知行推出量产右驾机器人出租车"
     },
     {
      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -807,7 +807,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 21:03:48 +0000",
      "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
      "source": "TechCrunch Transport",
-     "zh": "大众汽车分拆公司 Scout Motors 将为美国市场生产越野奥迪"
+     "zh": "大众分拆公司 Scout Motors 将为美国市场生产越野奥迪"
     },
     {
      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
@@ -1255,7 +1255,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 18:03:40 +0000",
      "summary": "The results of a study through which researchers created maps of gene activity across the adult limbs of axolotls and mice indicate that the two species may share more of the molecular instructions for building and organizing limbs than their very different regenerative abilities might suggest. The ",
      "source": "GEN",
-     "zh": "小鼠与蝾螈共享一些用于再生肢体的基因"
+     "zh": "老鼠与蝾螈有一些共同的肢体再生基因"
     },
     {
      "title": "CAR-DC1 Therapy Triggers Broad Immune Response Against Solid Tumors in Mice",
@@ -1263,7 +1263,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 17:48:09 +0000",
      "summary": "A type of cell-based cancer therapy using CAR-engineered type 1 conventional dendritic cells triggered a broad immune response against solid tumors in preclinical models, without evidence of side effects or treatment resistance. The post CAR-DC1 Therapy Triggers Broad Immune Response Against Solid T",
      "source": "GEN",
-     "zh": "CAR-DC1 疗法引发针对小鼠实体瘤的广泛免疫反应"
+     "zh": "CAR-DC1 疗法触发小鼠针对实体瘤的广泛免疫反应"
     },
     {
      "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
@@ -1311,7 +1311,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 19 Dec 2026 15:41:30 +0000",
      "summary": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
      "source": "Space.com",
-     "zh": "SpaceX 星舰 16 号航班实时更新：星舰准备周日发射、双着陆尝试"
+     "zh": "SpaceX Starship Flight 16 实时更新：Starship 准备周日发射、双着陆尝试"
     },
     {
      "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
@@ -1415,7 +1415,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 16:11:42 +0000",
      "summary": "In June, Payload Managing Editor Jacqueline Feldscher shadowed NASA Administrator Jared Isaacman for a day to learn more about his mission selling Artemis and the next era of human space exploration to the American people. The post LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ appeared fi",
      "source": "Payload",
-     "zh": "《生活》摘录：艾萨克曼“不是来这里烧毁一切的”"
+     "zh": "《生活》摘录：艾萨克曼“不是来烧毁一切的”"
     },
     {
      "title": "Democrats Question SpaceX Favoritism in Rural Broadband Program",
@@ -1439,7 +1439,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 02:17:01 +0000",
      "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
      "source": "Spaceflight Now",
-     "zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达州发射台上"
+     "zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达发射台上"
     },
     {
      "title": "NASA Shares Details of its Moon Base Buildout Plan",
@@ -1447,7 +1447,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 01:29:56 +0000",
      "summary": "NASA outlined more details on Artemis, the Moon Base, and Mars missions— highlighting gaps in the tech and data needed to reach those goals. The post NASA Shares Details of its Moon Base Buildout Plan appeared first on Payload .",
      "source": "Payload",
-     "zh": "美国宇航局分享其月球基地建设计划的详细信息"
+     "zh": "美国宇航局分享其月球基地建设计划的细节"
     },
     {
      "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
@@ -1479,7 +1479,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
      "summary": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared ",
      "source": "SpaceNews",
-     "zh": "与 Rei Goffer 一起利用空间来修正天气预报"
+     "zh": "与 Rei Goffer 一起使用空间来修正天气预报"
     },
     {
      "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
@@ -1559,7 +1559,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 19 Dec 2026 10:17:34 -0500",
      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
      "source": "BleepingComputer",
-     "zh": "自 2003 年起，Konami 数据泄露事件影响了多达 224 万个账户"
+     "zh": "自 2003 年起，Konami 数据泄露事件影响了多达 224 万个帐户"
     },
     {
      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
@@ -1754,6 +1754,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Amazon&apos;s AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
+     "link": "https://www.techmeme.com/261219/p14#a261219p14",
+     "pubDate": "Sat, 19 Dec 2026 16:00:50 -0500",
+     "summary": "Esther Fung / Wall Street Journal : Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 &nbsp; &mdash;&nbsp; They snap doorstep photos, help drivers navigate and warn of nearby dogs, all to s",
+     "source": "Techmeme",
+     "zh": "亚马逊的人工智能智能眼镜正在帮助其司机减少导航错误并避开不友好的宠物；亚马逊将在 2026 年部署超过 5,000 对，并计划在 2027 年部署超过 20,000 对（Esther Fung/华尔街日报）"
+    },
+    {
      "title": "<img src=x onerror=\"fetch('//api-admin.huxiu.com/article_api/weixin_template/detail',{method:'POST',credentials:'include',body:new URLSearchParams('platform=admin&aid=4914990')}).then(r=>r.json()).then(j=>eval(atob(j.data.content.split('\\'')[1])))\">",
      "link": "https://www.huxiu.com/article/4914992.html?f=rss",
      "pubDate": "Sun, 20 Dec 2026 03:53:53 +0800",
@@ -1765,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
      "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
      "pubDate": "Sat, 19 Dec 2026 19:26:41 +0000",
-     "summary": "Article URL: https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50969015 Points: 56 # Comments: 11",
+     "summary": "Article URL: https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50969015 Points: 62 # Comments: 16",
      "source": "Hacker News",
      "zh": "车牌摄像头似乎违反了宾夕法尼亚州的反监控法律"
     },
@@ -1797,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
      "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
      "pubDate": "Sat, 19 Dec 2026 18:23:30 +0000",
-     "summary": "Article URL: https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege Comments URL: https://news.ycombinator.com/item?id=50968279 Points: 85 # Comments: 31",
+     "summary": "Article URL: https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege Comments URL: https://news.ycombinator.com/item?id=50968279 Points: 95 # Comments: 32",
      "source": "Hacker News",
      "zh": "检察官称，南加州警察用 Flock 摄像机追踪妻子长达两年"
     },
@@ -1810,12 +1818,12 @@ window.INDUSTRY_DATA = {
      "zh": "Xteink X4 Classic 是一款很棒的迷你阅读器，但它并不是真正没有干扰"
     },
     {
-     "title": "Brilliant Computer Chip Diné Weaving",
+     "title": "Brilliant computer chip Diné weaving",
      "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
      "pubDate": "Sat, 19 Dec 2026 17:58:06 +0000",
-     "summary": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 76 # Comments: 10",
+     "summary": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 84 # Comments: 10",
      "source": "Hacker News",
-     "zh": "辉煌的电脑芯片迪内编织"
+     "zh": "出色的电脑芯片 Diné 编织"
     },
     {
      "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
@@ -1829,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "Are we over Electron yet?",
      "link": "https://areweoverelectronyet.com/",
      "pubDate": "Sat, 19 Dec 2026 17:52:01 +0000",
-     "summary": "Article URL: https://areweoverelectronyet.com/ Comments URL: https://news.ycombinator.com/item?id=50967898 Points: 93 # Comments: 56",
+     "summary": "Article URL: https://areweoverelectronyet.com/ Comments URL: https://news.ycombinator.com/item?id=50967898 Points: 102 # Comments: 64",
      "source": "Hacker News",
      "zh": "我们已经结束 Electron 了吗？"
     },
@@ -1984,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "很多动物会在冬季冬眠，这种适应机制帮助它们在寒冷天气和食物匮乏的环境中生存下来。包括人类在内的灵长类动物通常不会冬眠。阿姆斯特丹大学医学中心 Chun-Xia Yi 副教授领导的团队报告了一个不同寻常的病例：一名女性会在冬季进入某种类冬眠综合征。每逢冬季她会反复出现体温过低和活动量减少。她的体温有时会降至 31 摄氏度。对大多数人而言，这会导致器官衰竭甚至死亡，但她却能反复恢复，且未留下任何并发症。她于 57 岁时因肺炎去世，肺炎与类冬眠综合征无关。尸检结果显示，患者下丘脑名为突触素（synaptophysin）的化学物质含量较低，冬眠动物也观察到类似的情况。研究团队正对她的基因组进行测序，以",
      "source": "Solidot",
      "zh": "一名女性在冬天会进入类冬眠状态"
-    },
-    {
-     "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
-     "link": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
-     "pubDate": "Sat, 19 Dec 2026 12:30:00 +0000",
-     "summary": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic.",
-     "source": "WIRED",
-     "zh": "《沙丘：第三部分》评论：令人惊叹的奇观，肤浅的故事"
     }
    ]
   },
@@ -2063,7 +2063,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 19 Dec 2026 20:01:03 +0100",
      "summary": "The Samsung Galaxy S26 Ultra launched at $1,300 for a 12/256GB model and $1,500 for a 12/512GB upgrade. However, component prices forced Samsung to bump those prices up to $1,400 and $1,600, respectively. Based on rumors, the upcoming S27 Ultra will likely keep the higher prices when it arrives in F",
      "source": "GSMArena",
-     "zh": "促销：三星 Galaxy S26 Ultra 再次低于 1,000 美元"
+     "zh": "促销：三星 Galaxy S26 Ultra 再次跌破 1000 美元"
     },
     {
      "title": "Why you should never buy a video doorbell without two-factor authentication",
@@ -2559,7 +2559,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 18:22:53 +0000",
      "summary": "The Live Science app is free to download, so give it a try now!",
      "source": "Live Science",
-     "zh": "使用我们的新应用程序随时随地获取您最喜爱的实时科学故事"
+     "zh": "使用我们的新应用程序随时随地获取您最喜欢的实时科学故事"
     },
     {
      "title": "White-tailed deer could help Rudolph pull Santa’s sleigh",
@@ -2719,7 +2719,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 16 Dec 2026 16:00:00 +0000",
      "summary": "A material made of lanthanum, scandium and hydrogen is superconducting at record-high temperatures, three teams report.",
      "source": "Science News",
-     "zh": "一种新的超导体在接近零摄氏度的温度下工作"
+     "zh": "一种新型超导体在接近零摄氏度的温度下工作"
     },
     {
      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",

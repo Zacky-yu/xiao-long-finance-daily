@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-19T13:49:38.516Z",
+  "generatedAt": "2026-12-19T14:09:20.603Z",
   "count": 40,
   "items": [
+    {
+      "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+      "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+      "pubDate": "Sat, 19 Dec 2026 14:00:00 GMT",
+      "content": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
+      "source": "FED",
+      "category": "美联储"
+    },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
@@ -73,14 +81,6 @@
       "content": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
       "source": "US",
       "category": "美股市场"
-    },
-    {
-      "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-      "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-      "pubDate": "Fri, 18 Dec 2026 21:47:00 GMT",
-      "content": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
-      "source": "US",
-      "category": "半导体"
     },
     {
       "title": "Jobless claims fall to lowest level since mid-May",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/19 21:52:18",
+ "generated_at": "2026/12/19 22:12:03",
  "recent_days": 7,
  "industries": [
   {
@@ -401,14 +401,6 @@
      "zh": "Beyond Moore’s Law: The Emerging Architecture of AI Computing at IEDM 2026"
     },
     {
-     "title": "Worries About UMTS",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/worries-about-umts-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 14:22:24 +0000",
-     "summary": "30 years ago senior mobile phone executives were worrying about the problems ahead in creating a global standard out of the third generation digital mobile phone proposal UMTS. “To have […] The post Worries About UMTS appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Worries About UMTS"
-    },
-    {
      "title": "TSMC’s A14 at IEDM 2026: Smaller SRAM and Finer-Pitch 3D Integration",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377503-tsmcs-a14-at-iedm-2026-smaller-sram-and-finer-pitch-3d-integration/",
      "pubDate": "Fri, 18 Dec 2026 14:00:32 +0000",
@@ -441,46 +433,6 @@
      "zh": "IBM, IonQ Make the Case for Enterprise Quantum Computing"
     },
     {
-     "title": "DRAM spot price continues to fall",
-     "link": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:15:55 +0000",
-     "summary": "Overall demand has shown no improvement, leaving the market without buying support, said TrendForce yesterday. ‘Most suppliers have stopped quoting proactively to wait and see how conditions develop, resulting in […] The post DRAM spot price continues to fall appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "DRAM spot price continues to fall"
-    },
-    {
-     "title": "Datacentre building boom to last through 2027",
-     "link": "https://www.electronicsweekly.com/news/business/data-centre-building-boom-to-last-through-2027-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:12:09 +0000",
-     "summary": "Q3 Datacentre Physical Infrastructure (DCPI) manufacturer revenues grew 39% YoY to $17.5 billion, says Dell’Oro, as demand for AI datacentre capacity shows no sign of softening. “Financial markets may be […] The post Datacentre building boom to last through 2027 appeared first on Electronics Weekly ",
-     "source": "Electronics Weekly",
-     "zh": "Datacentre building boom to last through 2027"
-    },
-    {
-     "title": "Navitas and  X-Fab to invest $100m in SiC by 2030",
-     "link": "https://www.electronicsweekly.com/news/business/navigate-and-x-fab-to-invest-100m-in-sic-by-2030-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:05:46 +0000",
-     "summary": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
-     "source": "Electronics Weekly",
-     "zh": "Navitas and  X-Fab to invest $100m in SiC by 2030"
-    },
-    {
-     "title": "Eicedriver 650V half-bridge gate driver ICs",
-     "link": "https://www.electronicsweekly.com/news/products/eicedriver-650v-half-bridge-gate-driver-ics-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:03:22 +0000",
-     "summary": "Infineon has introduced two EiceDRIVER 650V half-bridge gate driver ICs for IGBTs, silicon MOSFETs and CoolSiC MOSFETs. The devices are the industry’s first 650V half-bridge gate driver ICs to integrate […] The post Eicedriver 650V half-bridge gate driver ICs appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Eicedriver 650V half-bridge gate driver ICs"
-    },
-    {
-     "title": "Innexis ANA now on Google Cloud",
-     "link": "https://www.electronicsweekly.com/news/business/innexis-ana-now-on-google-cloud-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:02:13 +0000",
-     "summary": "Siemens has announced that Innexis Architecture Native Acceleration (ANA) software now supports deployment on Google Cloud, enabling earlier software development and validation for physical AI systems including SDVs, robotics and […] The post Innexis ANA now on Google Cloud appeared first on Electro",
-     "source": "Electronics Weekly",
-     "zh": "Innexis ANA now on Google Cloud"
-    },
-    {
      "title": "The Backside of Future Chips Will Do More Than Deliver Power",
      "link": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
      "pubDate": "Thu, 17 Dec 2026 19:26:05 +0000",
@@ -495,6 +447,54 @@
      "summary": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS. The post STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI appeared first on EE Times .",
      "source": "EE Times",
      "zh": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI"
+    },
+    {
+     "title": "Micron and Wolfspeed announce $600m strategic collaboration",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/wolfspeed-micron-171226.shtml",
+     "pubDate": "Thu, 17 Dec 2026 18:22:30 GMT",
+     "summary": "Wolfspeed Inc of Durham, NC, USA — which makes silicon carbide (SiC) materials and power semiconductor devices — and Micron Technology Inc of Boise, ID, USA have announced a $600m strategic collaboration – including a $200m equity investment – to advance next-generation semiconductor technologies, a",
+     "source": "Semiconductor Today",
+     "zh": "Micron and Wolfspeed announce $600m strategic collaboration"
+    },
+    {
+     "title": "Scaling Optical Interconnects: The Production Test Challenge",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/teradyne/375899-optical-testing-becomes-critical-to-scaling-ai-infrastructure/",
+     "pubDate": "Thu, 17 Dec 2026 18:00:49 +0000",
+     "summary": "AI infrastructure depends on moving data between accelerators, memory and switches. As those connections demand more bandwidth, their power consumption becomes an increasingly important constraint. Optical technologies offer ways to improve communication efficiency, encouraging designers to bring op",
+     "source": "SemiWiki",
+     "zh": "Scaling Optical Interconnects: The Production Test Challenge"
+    },
+    {
+     "title": "CTO Interview with Wuxi Li of Agentrys",
+     "link": "https://semiwiki.com/eda/377577-cto-interview-with-wuxi-li-of-agentrys/",
+     "pubDate": "Thu, 17 Dec 2026 18:00:11 +0000",
+     "summary": "Dr. Wuxi Li is a founding member of Agentrys. His career has focused on EDA, designing optimization algorithms and building large-scale systems for chip implementation. He got his PhD in ECE at UT Austin, where he worked on FPGA physical design. He then spent about seven years on the Vivado team at ",
+     "source": "SemiWiki",
+     "zh": "CTO Interview with Wuxi Li of Agentrys"
+    },
+    {
+     "title": "What AI Means for Chip Design Before the First Silicon",
+     "link": "https://semiwiki.com/eda/undo/377429-what-ai-means-for-chip-design-before-the-first-silicon/",
+     "pubDate": "Thu, 17 Dec 2026 16:00:11 +0000",
+     "summary": "In SemiWiki’s panel on whether AI is ready to transform pre-silicon modeling, engineers and toolmakers described how they are using it to build and test virtual representations of chips before fabrication. Teams at AMD and Samsung are using AI to produce models earlier, explore more design options, ",
+     "source": "SemiWiki",
+     "zh": "What AI Means for Chip Design Before the First Silicon"
+    },
+    {
+     "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
+     "link": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
+     "pubDate": "Thu, 17 Dec 2026 15:30:09 +0000",
+     "summary": "Nordic CEO said that edge AI will come to every device. The wireless MCU company is adding NPU capabilities to all its product lines. The post Nordic Plugs Into Edge AI’s Silent Revolution appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Nordic Plugs Into Edge AI’s Silent Revolution"
+    },
+    {
+     "title": "Could Hardwired Hardware Pause Frontier AI Development?",
+     "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+     "pubDate": "Thu, 17 Dec 2026 14:00:01 +0000",
+     "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry lead",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "Could Hardwired Hardware Pause Frontier AI Development?"
     }
    ]
   },
@@ -649,6 +649,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Why Rivian's R2-Based Robotaxi Keeps The Steering Wheel",
+     "link": "https://insideevs.com/news/819453/why-rivian-r2-d2-robotaxi-keeps-steering-wheel/",
+     "pubDate": "Sat, 19 Dec 2026 14:00:00 +0000",
+     "summary": "I talked with Rivian's head of autonomy about the D2 and what makes it different from the R2 with lidar.",
+     "source": "InsideEVs",
+     "zh": "Why Rivian's R2-Based Robotaxi Keeps The Steering Wheel"
+    },
+    {
      "title": "Telo Says Its Tiny Electric Pickup Has Less Than Half The Wiring Of An Average Car",
      "link": "https://insideevs.com/news/819201/telo-trucks-m1-wiring-semi-zonal-architecture/",
      "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
@@ -783,14 +791,6 @@
      "summary": "The recall covers vehicles produced between April 17 and November 20, 2026, and will be fixed primarily through free OTA updates. Read the full article on CnEVPost .",
      "source": "CnEVPost",
      "zh": "GAC Toyota recalls 50,191 bZ3X EVs over parking assist software flaw"
-    },
-    {
-     "title": "Porsche Couldn’t Hold Off China At The Nurburgring For Long",
-     "link": "https://insideevs.com/news/819329/denza-byd-nurburgring-lap-record/",
-     "pubDate": "Fri, 18 Dec 2026 09:32:22 +0000",
-     "summary": "BYD’s latest electric supercar beat the most extreme Porsche Taycan ever built, the Turbo GT, by 4.6 seconds.",
-     "source": "InsideEVs",
-     "zh": "Porsche Couldn’t Hold Off China At The Nurburgring For Long"
     },
     {
      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
@@ -1313,6 +1313,14 @@
      "zh": "Doomsday is here! 5 sci-fi movies where the world actually does end"
     },
     {
+     "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
+     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A"
+    },
+    {
      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
      "pubDate": "Sat, 19 Dec 2026 05:05:00 +0000",
@@ -1449,6 +1457,22 @@
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     },
     {
+     "title": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite",
+     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
+     "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch… The post Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite"
+    },
+    {
+     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
+     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
+    },
+    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1489,6 +1513,14 @@
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
     },
     {
+     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
+     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
+    },
+    {
      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
      "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
@@ -1503,38 +1535,6 @@
      "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
      "source": "SpaceNews",
      "zh": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities"
-    },
-    {
-     "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
-     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
-     "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
-    },
-    {
-     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
-     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
-     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
-    },
-    {
-     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
-     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
-    },
-    {
-     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
-     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
-     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
     }
    ]
   },
@@ -1753,12 +1753,52 @@
    "total": 18,
    "items": [
     {
+     "title": "179 元利民 M16 BLACK 机箱发售：270° 海景房无立柱设计",
+     "link": "https://www.ithome.com/1/044/608.htm",
+     "pubDate": "Sat, 19 Dec 2026 13:59:26 GMT",
+     "summary": "IT之家 12 月 19 日消息，利民 M16 BLACK 高透无立柱中塔海景房机箱已于京东开售，定价为 199 元，首发 179 元。 这款中塔机箱支持 M-ATX 与 Mini-ITX 规格主板，内部空间兼容 180mm 高度 CPU 风冷散热器、380mm 长度显卡以及 160mm 长度 ATX 规格电源。 它采用高透无立柱设计，搭配双面钢化玻璃实现 270° 视野，从多角度均可完整呈现内部 RGB 灯效与硬件装机效果。机箱底部前脸带有线条化 M16 造型装饰，两侧配备三角几何形散热网孔，全黑机身风格简约硬朗。 散热方面，M16 BLACK 采用立体风道设计，整机预留多达 9 把风扇安装",
+     "source": "IT之家",
+     "zh": "179 元利民 M16 BLACK 机箱发售：270° 海景房无立柱设计"
+    },
+    {
+     "title": "小米 REDMI Note18 Pro 规格曝光：6.83 英寸 OLED 直屏，12 月 22 日发布",
+     "link": "https://www.ithome.com/1/044/607.htm",
+     "pubDate": "Sat, 19 Dec 2026 13:50:44 GMT",
+     "summary": "IT之家 12 月 19 日消息，博主 @熊猫很禿然 今日曝光 REDMI Note18 Pro 手机的部分规格，将于 12 月 22 日发布。 6.83 英寸 1.5K+120Hz OLED 直屏 天玑 7300e Ultra 处理器 9350mAh 电池 +45W 快充 IT之家注意到，REDMI Note 18 系列手机包含 Note 18、Note 18 Pro 和 Note 18 Pro Max 三款机型，官方号称将以“超国标品质”打造新一代国民手机，更抗摔、更防水、更长续航、更流畅体验。 据此前官方预热，REDMI Note 18 Pro Max 搭载 10080mAh 迄今最大小",
+     "source": "IT之家",
+     "zh": "小米 REDMI Note18 Pro 规格曝光：6.83 英寸 OLED 直屏，12 月 22 日发布"
+    },
+    {
+     "title": "科大讯飞推出 AI 鼠标 AM60：磁吸录音 + 数字激光演示器，到手 657 元",
+     "link": "https://www.ithome.com/1/044/606.htm",
+     "pubDate": "Sat, 19 Dec 2026 13:44:11 GMT",
+     "summary": "IT之家 12 月 19 日消息，科大讯飞推出录音鼠标 AM60，定价为 697 元，现已开始预售， 预售到手价 657 元 。 这款鼠标厚 12.5mm，重约 59g，采用环形镂空设计；该产品定位“一机三用”，将 AI 鼠标、数字激光演示器与 AI 录音笔整合为一体，面向移动办公、会议记录与汇报演示场景。 这款产品支持磁吸贴附手机背面进行近场拾音，也可放置在会议桌面完成常规现场录音；机身底部有小型显示屏，可直接查看录音时长、状态与剩余电量；录音完成后，支持有线与 Wi-Fi 两种方式同步。 作为演示器，AM60 支持空中鼠标操作，可在没有桌面平面时直接控制大屏光标；同时内置红色物理激光，适用",
+     "source": "IT之家",
+     "zh": "科大讯飞推出 AI 鼠标 AM60：磁吸录音 + 数字激光演示器，到手 657 元"
+    },
+    {
+     "title": "《双人成行 2》确认支持中文配音，2028 年登陆多平台",
+     "link": "https://www.ithome.com/1/044/605.htm",
+     "pubDate": "Sat, 19 Dec 2026 13:40:51 GMT",
+     "summary": "IT之家 12 月 19 日消息，游戏开发商 Hazelight Studios 于 12 月 18 日公布了新作《双人成行 2》的语言支持详情，确认本作支持中文配音。 官方表格共列出 18 种语言。全配音 + 字幕共 10 种：英语、法语、意大利语、德语、西班牙语（西班牙）、西班牙语（拉丁美洲）、巴西葡萄牙语、日语、 简体中文 、韩语；仅字幕共 8 种：波兰语、捷克语、乌克兰语、阿拉伯语、土耳其语、印尼语、泰语、繁体中文。 IT之家注意到，Hazelight 同时就此前 Steam 商店页面提前公布的 错误语言列表致歉 ，称部分遗漏语言早就在计划之内。该作在 2026 TGA 颁奖典礼上正式",
+     "source": "IT之家",
+     "zh": "《双人成行 2》确认支持中文配音，2028 年登陆多平台"
+    },
+    {
      "title": "为什么我们一边讨厌mean人，一边又“向往”成为mean人？",
      "link": "https://www.huxiu.com/article/4914960.html?f=rss",
      "pubDate": "Sat, 19 Dec 2026 21:39:41 +0800",
      "summary": "本文来自微信公众号： 知著网 ，作者：刷子 「当机敏、幽默、坦率、傲慢、轻蔑、恶毒等都被归为mean的范畴时，我们就容易将其中值得欣赏的品质与值得警惕的缺点一并接受、一概而论，造成概念的混淆。」 >>> 12月4日深夜，VOGUE前编辑“辣堡”把一名大三学生的求助邮件和自己的回复发至社交平台，并配文“扶贫中”。 （学生求助邮件内容与VOGUE前编辑“辣堡”的两次回复） 舆论很快给这位前时尚编辑开出一张罚单，她道歉、离职，但这并不足以平息众怒，许多人借机分享自己在职场遇到的类似经历，一场关于mean的新讨论就此开始。 （小红书上部分关于mean的讨论帖） 从评价一种言辞，到概括一种人格，语言的锋",
      "source": "虎嗅",
      "zh": "为什么我们一边讨厌mean人，一边又“向往”成为mean人？"
+    },
+    {
+     "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+     "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+     "pubDate": "Sat, 19 Dec 2026 13:39:22 +0000",
+     "summary": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 5 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Former employees say OpenAI and Anthropic prioritized winning over safety"
     },
     {
      "title": "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B (Chainalysis)",
@@ -1775,6 +1815,14 @@
      "summary": "本次和百度百科的权威信源合作，是主流媒体赋能互联网知识平台、推进城市文化数字化传播的一次实践。未来北京日报将继续发挥自身内容与地理信息技术能力，挖掘北京老城街巷文化资源，以权威内容夯实网络知识底座，助力城市文脉线上传承。",
      "source": "钛媒体",
      "zh": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟"
+    },
+    {
+     "title": "The Wastefulness of Tech",
+     "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+     "pubDate": "Sat, 19 Dec 2026 13:30:02 +0000",
+     "summary": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 15 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "The Wastefulness of Tech"
     },
     {
      "title": "美好的时代，糟糕的时代，有趣的时代。",
@@ -1833,14 +1881,6 @@
      "zh": "梁汝波把芯片说得这么便宜，Seedance得有多赚钱？"
     },
     {
-     "title": "网易《逆水寒》手游官宣双人动作支持打字定制，和搭子一起自创舞蹈",
-     "link": "https://www.ithome.com/1/044/601.htm",
-     "pubDate": "Sat, 19 Dec 2026 12:47:50 GMT",
-     "summary": "IT之家 12 月 19 日消息，网易《逆水寒》手游今日官宣， 4.2.3 版本将上线双人动作的文字定制功能 。打下几个字，玩家就能为自己和搭子量身定制动作。 打开【动作】→【自定义】→【双人动作】，输入动作描述，智能生成后预览、保存，就能邀请身边的玩家一起演绎。 比如单膝跪地求婚、两人碰头、跳舞，都可以由玩家的创意实现。 此外，完成双人互动和学习任务， 还能解锁【道具】【声音】能力 ，搜到自带道具、音效的趣味双人动作。 还有些双人动作，玩家需要打开声音，才能听出其中的妙处。比如勾选【 搜索包含声音 】，搜一搜“打雷”。雷声响起的瞬间，两人十分默契地同时一跃而起，落地时双双伸出手，紧紧抱住各自",
-     "source": "IT之家",
-     "zh": "网易《逆水寒》手游官宣双人动作支持打字定制，和搭子一起自创舞蹈"
-    },
-    {
      "title": "套利窗口关上之后，国产大模型落后了吗？",
      "link": "https://www.huxiu.com/article/4914951.html?f=rss",
      "pubDate": "Sat, 19 Dec 2026 20:47:44 +0800",
@@ -1849,12 +1889,12 @@
      "zh": "套利窗口关上之后，国产大模型落后了吗？"
     },
     {
-     "title": "岸本齐史亲自执笔《火影忍者》新作公开：聚焦鸣人在《博人传》前的故事，预计 2027 年连载",
-     "link": "https://www.ithome.com/1/044/600.htm",
-     "pubDate": "Sat, 19 Dec 2026 12:44:13 GMT",
-     "summary": "IT之家 12 月 19 日消息，集英社今日在千叶幕张展览馆举行的 Jump Festa 2027 活动上公布了《火影忍者》新作《NARUTO-ナルト- SHADOW RISING》最新预告片。 据介绍，该作品由原作者岸本齐史亲自执笔，预计 2027 年在《周刊少年 Jump》开启短期周更连载，预计连载时间约半年。 据《火影忍者》官方介绍，新作故事发生在原作正篇与《博人传》之间的空白时期，主要讲述漩涡鸣人成为第七代火影之前的经历。 此时，鸣人已经与日向雏田结婚，博人出生，卡卡西仍担任第六代火影，木叶村也开始建造第七座火影岩。 在预告片中，卡卡西对鸣人说：“你成为火影的时候，要么是打倒这个敌人的",
-     "source": "IT之家",
-     "zh": "岸本齐史亲自执笔《火影忍者》新作公开：聚焦鸣人在《博人传》前的故事，预计 2027 年连载"
+     "title": "Pwning the Wii: Contentbomb",
+     "link": "https://layle.me/posts/contentbomb/",
+     "pubDate": "Sat, 19 Dec 2026 12:47:13 +0000",
+     "summary": "Article URL: https://layle.me/posts/contentbomb/ Comments URL: https://news.ycombinator.com/item?id=50964485 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Pwning the Wii: Contentbomb"
     },
     {
      "title": "一名女性在冬天会进入类冬眠状态",
@@ -1863,22 +1903,6 @@
      "summary": "很多动物会在冬季冬眠，这种适应机制帮助它们在寒冷天气和食物匮乏的环境中生存下来。包括人类在内的灵长类动物通常不会冬眠。阿姆斯特丹大学医学中心 Chun-Xia Yi 副教授领导的团队报告了一个不同寻常的病例：一名女性会在冬季进入某种类冬眠综合征。每逢冬季她会反复出现体温过低和活动量减少。她的体温有时会降至 31 摄氏度。对大多数人而言，这会导致器官衰竭甚至死亡，但她却能反复恢复，且未留下任何并发症。她于 57 岁时因肺炎去世，肺炎与类冬眠综合征无关。尸检结果显示，患者下丘脑名为突触素（synaptophysin）的化学物质含量较低，冬眠动物也观察到类似的情况。研究团队正对她的基因组进行测序，以",
      "source": "Solidot",
      "zh": "一名女性在冬天会进入类冬眠状态"
-    },
-    {
-     "title": "荣耀平板 X10 Note 规格曝光：7.5 英寸 LCD 屏、骁龙 4 Gen4，12 月 25 日开售",
-     "link": "https://www.ithome.com/1/044/599.htm",
-     "pubDate": "Sat, 19 Dec 2026 12:41:32 GMT",
-     "summary": "IT之家 12 月 19 日消息，据博主 @体验more 今日曝光荣耀平板 X10 Note 规格，新品预计 12 月 25 日开售。 7.5 英寸 1080p 120Hz LCD 屏，16:9 比例 骁龙 4 Gen4， 45W 快充 +9000mAh 电池 前 5MP，后 50MP，177*101*7.9mm，278g， 侧边指纹，双扬，5G 双卡，NFC，满级防尘防水， 支持一键关弹窗 荣耀 X10 Note“阔直板”此前已经上架京东，新机配备 7.5 英寸屏幕、9000mAh 超大电池、反诈守护远程协助、抗跌耐摔防水，提供曜石黑、月影白和鸿福红三款配色。 关于这款新品的具体上市时间、价",
-     "source": "IT之家",
-     "zh": "荣耀平板 X10 Note 规格曝光：7.5 英寸 LCD 屏、骁龙 4 Gen4，12 月 25 日开售"
-    },
-    {
-     "title": "全新 ET5T 亮相蔚来 NIO Day 2026：升格中大型旅行轿车，采用 900V 架构、三激光雷达智驾",
-     "link": "https://www.ithome.com/1/044/598.htm",
-     "pubDate": "Sat, 19 Dec 2026 12:34:47 GMT",
-     "summary": "IT之家 12 月 19 日现场消息，全新 ET5T 今日在武汉举办的 NIO Day 2026 上正式亮相。相比现款车型，新车从车身尺寸到平台架构均发生了级别上的变化，定位由中型旅行车跃升为中大型旅行车。 全新 ET5T 将提供长续航豪华版、高性能签名版、等高线特别版三个版型，今晚 21:00 开启预订。 尺寸是此次换代最直观的变动。全新 ET5T 从中型旅行车升格为中大型旅行轿车，长宽高为 5060/1996/1505mm，轴距 3050mm，车长增加 270mm，轴距增加 162mm。 设计层面，全新 ET5T 延续了蔚来旅行车的设计语言，前脸采用更简洁的 X-Bar 造型，配备升级后的",
-     "source": "IT之家",
-     "zh": "全新 ET5T 亮相蔚来 NIO Day 2026：升格中大型旅行轿车，采用 900V 架构、三激光雷达智驾"
     },
     {
      "title": "人均10元，吃米其林，高端餐饮的“滤镜”，碎了……",
@@ -1967,30 +1991,6 @@
      "summary": "显性佣金砍半，亚马逊打算靠什么把钱赚回来？",
      "source": "钛媒体",
      "zh": "在欧洲，亚马逊开始学习拼多多"
-    },
-    {
-     "title": "AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价",
-     "link": "https://www.tmtpost.com/8245322.html",
-     "pubDate": "Sat, 19 Dec 2026 17:23:08 +0800",
-     "summary": "三家公司正与三星、SK海力士重新谈判，寻求缩减此前已签多年期合同中的采购数量",
-     "source": "钛媒体",
-     "zh": "AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价"
-    },
-    {
-     "title": "北美独立站风控审核积压，5人小团队该不该加人？",
-     "link": "https://www.baijing.cn/question/639537",
-     "pubDate": "Sat, 19 Dec 2026 08:06:27 +0000",
-     "summary": "北美独立站做户外装备，月GMV约40万美元，5人小团队里只有1个运营兼管风控。最近Stripe风控把订单审核周期从24小时拉到72小时，拒付率0.9%，每周约15笔订单卡在人工审核，运营每天要花2小时翻邮件和后台。已经接入了Stripe Radar规则、加了地址和IP校验，但没人能持续盯规则迭代。现在纠结：是招一个专职风控，还是把审核流程改成自动化加抽检？",
-     "source": "白鲸出海",
-     "zh": "北美独立站风控审核积压，5人小团队该不该加人？"
-    },
-    {
-     "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-     "link": "https://news.ycombinator.com/item?id=50962809",
-     "pubDate": "Sat, 19 Dec 2026 08:04:59 +0000",
-     "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and r",
-     "source": "Hacker News",
-     "zh": "Wix refunded my com domain transfer, locked my account, and now claims ownership"
     }
    ]
   },
@@ -2000,6 +2000,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Abby’s 2026 Photo of the Year: The shot that showed me what I want to make",
+     "link": "https://www.dpreview.com/opinion/abbys-photo-of-the-year-the-shot-that-showed-me-what-i-want-to-make/",
+     "pubDate": "Sat, 19 Dec 2026 14:00:00 +0000",
+     "summary": "A quiet, unremarkable scene in my neighborhood captured what I've been trying to say about my work all year.",
+     "source": "DPReview",
+     "zh": "Abby’s 2026 Photo of the Year: The shot that showed me what I want to make"
+    },
+    {
+     "title": "4 things to try when your Windows 11 search bar isn't working",
+     "link": "https://www.engadget.com/2345680/windows-11-search-bar-not-working-fixes/",
+     "pubDate": "Sat, 19 Dec 2026 13:45:00 +0000",
+     "summary": "It's frustrating when the Windows search bar is broken and won't let you find your files and apps. A few tricks will get the search bar back functioning again.",
+     "source": "Engadget",
+     "zh": "4 things to try when your Windows 11 search bar isn't working"
+    },
     {
      "title": "Disney's Infinity Vision is the only good thing to come out of Avengers: Doomsday",
      "link": "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/",
@@ -2039,6 +2055,14 @@
      "summary": "The Motorola Razr Flex 27 will be unveiled on January 6, and leaked images and renders have already revealed its design. Today, we look at a new set of live images shared by a Weibo user, giving us our best look at the smartphone yet. These images corroborate previous design leaks and color options,",
      "source": "GSMArena",
      "zh": "Motorola Razr Flex 27's new live images give us our best look at it yet, US price surfaces"
+    },
+    {
+     "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+     "link": "https://sspai.com/post/121048",
+     "pubDate": "Sat, 19 Dec 2026 21:00:00 +0800",
+     "summary": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ... 查看全文",
+     "source": "少数派",
+     "zh": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点"
     },
     {
      "title": "Revisiting the Ricoh GR IIIx made me even more excited for the GR IVx",
@@ -2129,14 +2153,6 @@
      "zh": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad"
     },
     {
-     "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
-     "link": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
-     "pubDate": "Sat, 19 Dec 2026 02:24:49 +0000",
-     "summary": "Meta has launched a new optional connector for Muse, which will allow it to use your conversations to serve more personalized content on its other apps.",
-     "source": "Engadget",
-     "zh": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram"
-    },
-    {
      "title": "Honor confirms key details about the upcoming Tablet X10 Note",
      "link": "https://www.gsmarena.com/honor_confirms_key_details_about_the_upcoming_tablet_x10_note-news-75981.php",
      "pubDate": "Sat, 19 Dec 2026 03:03:02 +0100",
@@ -2223,22 +2239,6 @@
      "summary": "Welcome to Pixelated episode 128. This week, Abner discusses his time with Google’s new Intelligent Eyewear platform after two weeks with a pair of audio-only glasses. Enjoy the show? You can listen to our weekly members-only Pixelated Pro bonus episode by signing up for 9to5Google Pro for just $5 p",
      "source": "9to5Google",
      "zh": "Pixelated 129: Gemini, now for your face"
-    },
-    {
-     "title": "WhatsApp is testing a welcome redesign of its chat bar on iOS",
-     "link": "https://9to5mac.com/2026/12/18/whatsapp-is-testing-a-welcome-redesign-of-its-chat-bar-on-ios/",
-     "pubDate": "Fri, 18 Dec 2026 21:34:12 +0000",
-     "summary": "Following WhatsApp’s gradual adoption of Liquid Glass across several elements of its interface, the app is now working on a revamped message composer. Here are the details. more…",
-     "source": "9to5Mac",
-     "zh": "WhatsApp is testing a welcome redesign of its chat bar on iOS"
-    },
-    {
-     "title": "Possible Samsung Galaxy S27 FE evidence surfaces, but details are still a mystery",
-     "link": "https://www.androidauthority.com/galaxy-s27-fe-trade-records-3748470/",
-     "pubDate": "Fri, 18 Dec 2026 21:28:54 +0000",
-     "summary": "Could this be the Galaxy S27 FE?",
-     "source": "Android Authority",
-     "zh": "Possible Samsung Galaxy S27 FE evidence surfaces, but details are still a mystery"
     }
    ]
   },
@@ -2248,6 +2248,14 @@
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+     "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 14:00:00 GMT",
+     "summary": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
+     "source": "MarketWatch",
+     "zh": "The economy is beset by high inflation and an AI backlash. Will the new year be better?"
+    },
     {
      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
@@ -2479,14 +2487,6 @@
      "summary": "华尔街正以一波强劲反弹为动荡的一周收尾，但这并没有消除笼罩2027年前景的疑问：在一个旧规则接连失效的市场里，收益该从哪里来。 本周美股先连续两个交易日下跌，随后三个交易日反弹，创2025年4月以来最佳三日表现。甲骨文与美光的财报给AI交易发出相互矛盾的信号；黏性通胀数据强化了美联储进一步加息的理由，消费者信心跳升则指向对经济前景的乐观。 全年来看，标普500指数上涨近7%，为四年来最弱的年度涨幅，仅为前三年增速的三分之一，而且全靠本周尾段的反弹。据彭博报道，创纪录的2万亿美元资金涌入美国交易所交易基金，但投资者在多数市场承担风险所获得的回报却在萎缩：债券录得亏损，黄金下跌16%，创下十多年来",
      "source": "华尔街见闻",
      "zh": "华尔街旧交易法则集体失灵！逢低买入股票、追科技不赚钱，黄金、美债避险也失灵了"
-    },
-    {
-     "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-     "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-     "pubDate": "Sat, 19 Dec 2026 09:46:52 GMT",
-     "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-     "source": "CNBC",
-     "zh": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI"
     }
    ]
   },

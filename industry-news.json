@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/19 15:49:55",
+ "generated_at": "2026/12/19 16:10:02",
  "recent_days": 7,
  "industries": [
   {
@@ -849,6 +849,14 @@
    "total": 9,
    "items": [
     {
+     "title": "6 MW rooftop PV goes live in Ireland thanks to funded PPA model",
+     "link": "https://www.pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-model/",
+     "pubDate": "Sat, 19 Dec 2026 08:00:00 +0000",
+     "summary": "Activ8 Solar Energies CEO and founder Ciaran Marron told pv magazine how the company's funded PPA model works and the projects it has funded since it was introduced in May 2026. The post 6 MW rooftop PV goes live in Ireland thanks to funded PPA model appeared first on pv magazine Global .",
+     "source": "pv magazine",
+     "zh": "得益于购电协议资助模式，6 兆瓦屋顶光伏发电项目在爱尔兰投入使用"
+    },
+    {
      "title": "Active Surfaces raises $8 million to bring ultralight solar to weight-restricted roofs",
      "link": "https://www.pv-magazine.com/2026/12/19/active-surfaces-raises-8-million-to-bring-ultralight-solar-to-weight-restricted-roofs/",
      "pubDate": "Sat, 19 Dec 2026 07:00:00 +0000",
@@ -1023,14 +1031,6 @@
      "summary": "Solar manufacturing round-up: Midsummer secures CIGS equipment order, SolarMax builds US plant, Tongwei and Mission Solar ship new modules.",
      "source": "PV Tech",
      "zh": "制造综述：仲夏设备订单、SolarMax制造工厂和Mission Solar、通威新组件"
-    },
-    {
-     "title": "UK government pauses grid connection offers beyond 2030",
-     "link": "https://www.pv-magazine.com/2026/12/18/uk-government-pauses-grid-connection-offers-beyond-2030/",
-     "pubDate": "Fri, 18 Dec 2026 14:08:53 +0000",
-     "summary": "The UK government has intervened in Great Britain’s grid connections reform process, putting offers for projects scheduled to connect after 2030 on hold. Ministers said the volume of projects in the queue remains significantly above deployment targets, raising concerns about unnecessary network inve",
-     "source": "pv magazine",
-     "zh": "英国政府暂停 2030 年之后的并网计划"
     },
     {
      "title": "Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation",
@@ -1297,14 +1297,6 @@
    "total": 6,
    "items": [
     {
-     "title": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
-     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, as Booster… The post Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "随着 Booster 24 完成 39A 的首次油箱测试，Starship Flight 16 移至 2 号基地"
-    },
-    {
      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
      "pubDate": "Sat, 19 Dec 2026 05:05:00 +0000",
@@ -1332,7 +1324,7 @@
      "title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
      "link": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
      "pubDate": "Fri, 18 Dec 2026 22:46:37 +0000",
-     "summary": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled during a window that opens at 3:53 a.m. EST (0853 UTC).",
+     "summary": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled during a window that opens at 3:54 a.m. EST (0854 UTC).",
      "source": "Spaceflight Now",
      "zh": "现场报道：SpaceX 将从佛罗里达州发射亚马逊 Leo 卫星"
     },
@@ -1457,22 +1449,6 @@
      "zh": "地面系统问题阻碍了欧洲阿丽亚娜 6 号火箭极轨气象卫星的发射"
     },
     {
-     "title": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite",
-     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
-     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
-     "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch… The post Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "阿丽亚娜 6 取消了与 MetOp-SGB1 气象卫星一起发射的计划"
-    },
-    {
-     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
-     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
-     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
-     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Terran R 在 2027 年首次亮相之前实现了主要测试和佛罗里达垫里程碑"
-    },
-    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1513,14 +1489,6 @@
      "zh": "FCC 监管机构敦促国会对 ODC 审批进行监督"
     },
     {
-     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
-     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
-     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
-     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "欧空局将开发载人运输以寻求增强的太空自主性，并寻求网关硬件的新用途"
-    },
-    {
      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
      "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
@@ -1535,6 +1503,38 @@
      "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
      "source": "SpaceNews",
      "zh": "Seagate Space 与 LEAP 合作拓展海上发射能力"
+    },
+    {
+     "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
+     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+     "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "航天工业的下一个巨大飞跃始于普渡大学"
+    },
+    {
+     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
+     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
+     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX 猎鹰为美国太空部队发射数据卫星"
+    },
+    {
+     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
+     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX 的 Starship Super Heavy 助推器抵达佛罗里达州进行发射前测试"
+    },
+    {
+     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
+     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
+     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX 为太空部队发射卫星以帮助跟踪空中目标"
     }
    ]
   },
@@ -1544,6 +1544,14 @@
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+     "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+     "pubDate": "Sat, 19 Dec 2026 12:53:54 +0530",
+     "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel",
+     "source": "The Hacker News",
+     "zh": "谷歌找到了无需多路径 TCP 即可触发关键 Linux 内核缺陷的新方法"
+    },
     {
      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
      "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
@@ -1697,14 +1705,6 @@
      "zh": "攻击中利用的关键 Ping 身份漏洞"
     },
     {
-     "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-     "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-     "pubDate": "Fri, 18 Dec 2026 17:07:38 +0530",
-     "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs",
-     "source": "The Hacker News",
-     "zh": "疑似伊朗黑客利用假大西洋理事会和哥伦比亚广播公司新闻网站提供后门"
-    },
-    {
      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
      "pubDate": "Fri, 18 Dec 2026 06:24:48 -0500",
@@ -1753,12 +1753,52 @@
    "total": 18,
    "items": [
     {
+     "title": "北美独立站风控审核积压，5人小团队该不该加人？",
+     "link": "https://www.baijing.cn/question/639537",
+     "pubDate": "Sat, 19 Dec 2026 08:06:27 +0000",
+     "summary": "北美独立站做户外装备，月GMV约40万美元，5人小团队里只有1个运营兼管风控。最近Stripe风控把订单审核周期从24小时拉到72小时，拒付率0.9%，每周约15笔订单卡在人工审核，运营每天要花2小时翻邮件和后台。已经接入了Stripe Radar规则、加了地址和IP校验，但没人能持续盯规则迭代。现在纠结：是招一个专职风控，还是把审核流程改成自动化加抽检？",
+     "source": "白鲸出海",
+     "zh": "北美独立站风控审核积压，5人小团队该不该加人？"
+    },
+    {
+     "title": "迈从 Ace 68 V2 电竞磁轴键盘“疾影黄”开售：RT 按键、8K 回报率，首发 234.25 元起",
+     "link": "https://www.ithome.com/1/044/521.htm",
+     "pubDate": "Sat, 19 Dec 2026 07:56:59 GMT",
+     "summary": "IT之家 12 月 19 日消息，迈从 Ace 68 V2（超竞版）电竞磁轴键盘推出“疾影黄”配色，提供环诺 / 星环磁轴与 TTC / 宝马磁轴两个版本，首发到手价 234.25 元起。 IT之家注意到，该机采用 68 配列，配备雾透拼色键帽与 磨砂金属装饰条 ；连接方式为有线连接。内部填充由铝合金定位板 + 硅胶夹心 + 纤维轴下垫 + PET 底垫 + 底棉 + 硅胶底垫组成。 性能方面，该机定位精度 0.001mm， 回报率 8K ，延迟 0.08ms 赛事级超低延迟；触发行程 0.1-3.4mm，RT 调节范围 0.001-3.4mm，扫描率 256K。驱动为全自研驱动 M HUB ",
+     "source": "IT之家",
+     "zh": "迈从 Ace 68 V2 电竞磁轴键盘“疾影黄”开售：RT 按键、8K 回报率，首发 234.25 元起"
+    },
+    {
+     "title": "尼日利亚本地仓备货的滞销和退货成本，怎么算才算得过来？",
+     "link": "https://www.baijing.cn/question/639536",
+     "pubDate": "Sat, 19 Dec 2026 07:51:15 +0000",
+     "summary": "我们做小家电，SKU 60多个，在尼日利亚拉各斯用第三方海外仓备货，月出库约3000单。最近发现滞销库存占仓容近40%，每月仓租加操作费折合人民币约8万元，退货率15%左右，退回的货二次销售前还要重新检测包装，单件成本多出约25元。试过调低备货深度、把长尾SKU改成国内直发，但直发时效拉到20天以上，转化掉了两成。现在卡在备货节奏和退货处理上，想知道同行判断一个SKU该不该进本地仓、退货损耗怎么摊进定价，具体看哪些指标。",
+     "source": "白鲸出海",
+     "zh": "尼日利亚本地仓备货的滞销和退货成本，怎么算才算得过来？"
+    },
+    {
      "title": "奕境回应“注册资本由 1 亿元增至约 55 亿元”：系东风集团对品牌中长期发展规划的部署安排",
      "link": "https://www.ithome.com/1/044/520.htm",
      "pubDate": "Sat, 19 Dec 2026 07:45:06 GMT",
      "summary": "IT之家 12 月 19 日消息，国家企业信用信息公示系统显示，东风乘用车科技（成都）有限公司近日发生工商变更， 注册资本由 1 亿元增至约 55 亿元 。该公司是奕境品牌的运营主体。 据财联社报道，奕境方面今日回应表示，当前奕境品牌正处于快速起步阶段，本次注册资本调整， 是东风集团对奕境品牌在西南的产业布局、中长期发展规划的部署安排 。 据介绍，奕境汽车是首个汽车央企与华为乾崑深度合作孕育的全新汽车品牌，自 10 月 18 日批量交付起，首款车型 奕境 X9 累计交付破 10,000 台 。 据IT之家此前报道，奕境汽车本月宣布， 首款换电车型将于 2027 年推出 ，与华为乾崑、宁德时代共",
      "source": "IT之家",
      "zh": "奕境回应“注册资本由 1 亿元增至约 55 亿元”：系东风集团对品牌中长期发展规划的部署安排"
+    },
+    {
+     "title": "霍家是懂传播学的",
+     "link": "https://www.tmtpost.com/8246423.html",
+     "pubDate": "Sat, 19 Dec 2026 15:44:50 +0800",
+     "summary": "钱能让一个名字被看见，却未必能让公众永远记住。",
+     "source": "钛媒体",
+     "zh": "霍家是懂传播学的"
+    },
+    {
+     "title": "没有验证，AI 的猜想永远只是猜想",
+     "link": "https://www.tmtpost.com/8246464.html",
+     "pubDate": "Sat, 19 Dec 2026 15:44:48 +0800",
+     "summary": "验证才是让Ai飞起来的那道关",
+     "source": "钛媒体",
+     "zh": "没有验证，AI 的猜想永远只是猜想"
     },
     {
      "title": "北京人形熊友军：马拉松是机器人极限测试场景，明年全程不允许跟随",
@@ -1849,14 +1889,6 @@
      "zh": "一人倒查百万篇论文，学术界进入AI工业化打假时代"
     },
     {
-     "title": "北汽星钽 5X 燃油版将于 12 月 25 日上市，搭载 2.0T 发动机",
-     "link": "https://www.ithome.com/1/044/508.htm",
-     "pubDate": "Sat, 19 Dec 2026 07:20:11 GMT",
-     "summary": "IT之家 12 月 19 日消息，据汽车之家消息，北京越野旗下全新中大型 SUV 星钽 5X 燃油版将于 12 月 25 日正式上市， 燃油版车型搭载 2.0T 发动机，最大功率 187kW 。 据IT之家此前报道，11 月 12 日， 北汽星钽 5X 插混、纯电版车型已经上市 ，共推出 7 款车型，售价区间为 12.99 万-17.49 万元，权益后 12.69 万-17.19 万元。 纯电版： 625km 标准版：上市指导价 12.99 万元，限时焕新价 12.69 万元 625km 乾崑智驾版：上市指导价 14.99 万元，限时焕新价 14.69 万元 625km 乾崑智驾舒享版：上市指",
-     "source": "IT之家",
-     "zh": "北汽星钽 5X 燃油版将于 12 月 25 日上市，搭载 2.0T 发动机"
-    },
-    {
      "title": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries (Clara Murray/Financial Times)",
      "link": "https://www.techmeme.com/261219/p7#a261219p7",
      "pubDate": "Sat, 19 Dec 2026 02:20:00 -0500",
@@ -1929,14 +1961,6 @@
      "zh": "资料来源：人类工作人员讨论了有感知力的人工智能是否有朝一日有权享有道德权利； Anthropic 表示这些讨论本质上是推测性的（Cristina Criddle/金融时报）"
     },
     {
-     "title": "日本手游预约期买量，回款周期拖到T+60怎么扛？",
-     "link": "https://www.baijing.cn/question/639531",
-     "pubDate": "Sat, 19 Dec 2026 06:49:23 +0000",
-     "summary": "刚上线一款二次元卡牌手游，日本预约期投Google UAC和Meta，单CPI从180日元涨到420日元，预约转化率只有3%。更麻烦的是支付侧：日本便利店渠道结算回款周期T+60，信用卡T+30，预约期充值预扣款要等上线后45天才到账。我们月预算800万日元，已试过找本地支付聚合商谈缩短账期，但对方要求保证金。现在卡在预约期买量要垫资、回款又慢，这个账期结构下，预约期该压买量还是换支付通道？",
-     "source": "白鲸出海",
-     "zh": "日本手游预约期买量，回款周期拖到T+60怎么扛？"
-    },
-    {
      "title": "Report: Alibaba&apos;s AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (Ann Cao/South China Morning Post)",
      "link": "https://www.techmeme.com/261219/p4#a261219p4",
      "pubDate": "Sat, 19 Dec 2026 01:35:02 -0500",
@@ -1945,12 +1969,12 @@
      "zh": "报告：在 HappyWan 视频模型收入的推动下，阿里巴巴的人工智能年化经常性收入超过约 $4.47B，提前三个月达到了其财年目标（Ann Cao/南华早报）"
     },
     {
-     "title": "沙特海外仓备货新规后，我们的滞销库存该怎么处理？",
-     "link": "https://www.baijing.cn/question/639530",
-     "pubDate": "Sat, 19 Dec 2026 06:34:14 +0000",
-     "summary": "刚收到沙特海外仓服务商通知，自本月起SABER证书信息需与仓内SKU逐一匹配，否则无法安排出库。我们做小家电，团队12人，月备货预算约80万，在利雅得和迪拜各租了一个仓。新规后清关时效从5天拖到11天，滞销库存占比升到23%，仓储费环比涨了18%。已试过把滞销SKU转到阿联酋仓，但跨仓调拨成本又吃掉利润。现在卡在是继续按新规补证还是直接弃货清仓，想判断这两种方案的成本临界点该按什么标准算。",
-     "source": "白鲸出海",
-     "zh": "沙特海外仓备货新规后，我们的滞销库存该怎么处理？"
+     "title": "Discord: Enabling Project Phoenix",
+     "link": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
+     "pubDate": "Sat, 19 Dec 2026 06:16:28 +0000",
+     "summary": "Article URL: http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/ Comments URL: https://news.ycombinator.com/item?id=50962124 Points: 9 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Discord：启用凤凰计划"
     },
     {
      "title": "Research: AI-related stocks make up 34% of the average US retail investor&apos;s portfolio, raising fears an AI slowdown could hurt consumers and the wider economy (Harriet Clarfelt/Financial Times)",
@@ -1967,30 +1991,6 @@
      "summary": "Learn how to maximize your savings on machinery, home tools, and heavy-duty equipment using verified Vevor promo codes and checkout strategies.",
      "source": "WIRED",
      "zh": "2027 年 1 月 Vevor 优惠券代码和折扣"
-    },
-    {
-     "title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
-     "link": "https://www.wired.com/story/dazn-promo-code/",
-     "pubDate": "Sat, 19 Dec 2026 06:00:00 +0000",
-     "summary": "Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.",
-     "source": "WIRED",
-     "zh": "DAZN 促销代码和优惠：获得 8 天免费试用 2027 年 1 月"
-    },
-    {
-     "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
-     "link": "https://www.tmtpost.com/8246158.html",
-     "pubDate": "Sat, 19 Dec 2026 11:18:48 +0800",
-     "summary": "何谓AI汽车，有了新的答案",
-     "source": "钛媒体",
-     "zh": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活"
-    },
-    {
-     "title": "Cybersecurity leaders are not alright",
-     "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-     "pubDate": "Sat, 19 Dec 2026 02:45:00 +0000",
-     "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-     "source": "TechCrunch",
-     "zh": "网络安全领导者不好"
     }
    ]
   },
@@ -2249,52 +2249,108 @@
    "total": 13,
    "items": [
     {
+     "title": "茅台集团：2027年代售模式将实施“赛马” 配套“超额累进激励”佣金",
+     "link": "https://finance.eastmoney.com/news/11215,202612193959751896.html",
+     "pubDate": "Sat, 19 Dec 2026 15:53:50 +0800",
+     "summary": "12月16日至18日，茅台集团党委副书记、总经理王莉在广州、郑州分别主持召开茅台酒渠道商座谈会。会上介绍，2026年1月以来，公司从产品体系、价格机制、渠道布局和商业模式进行了改革。同时，在自售、经销模式的基础上，探索运用“代售”模式。目前，渠道生态良性，总体运行平稳，市场表现稳健。 会议要求，2027年的市场工作重点聚焦 “精细化运营” 。渠道转型层面，在保持现行渠道体系、商业模式基本稳定的基础上，构建优化完善渠道授权合作机制，推动渠道商由“传统购销商”向授权“品牌运营商”转型。同时，进一步强化代售模式所取得的成效，持续优化完善激励机制，2027年，将实施 “赛马”机制 ，配套实行 “超额累",
+     "source": "东方财富股票",
+     "zh": "茅台集团：2027年代售模式将实施“赛马” 配套“超额累进激励”佣金"
+    },
+    {
+     "title": "光模块反弹，主力资金集中抢筹“易中天”",
+     "link": "https://finance.eastmoney.com/news/11134,202612193959752077.html",
+     "pubDate": "Sat, 19 Dec 2026 15:51:24 +0800",
+     "summary": "本周，A股市场震荡分化，三大指数周线涨跌不一。前期经历调整的光模块板块迎来反弹，多只龙头股获主力资金集中买入。 Wind数据显示，本周（12月14日—12月18日），沪深两市主力资金合计净流出超257亿元。分行业来看， 通信 行业获主力资金净流入超78亿元 ， 汽车 、 美容护理 等行业主力资金净流入金额居前， 计算机 、 传媒 、 食品饮料 等行业主力资金净流出金额较多。 个股方面，“易中天” 新易盛 、 中际旭创 、 天孚通信 包揽本周主力资金净流入榜前三位 ， 合计获主力资金净流入近64亿元 。 通信 行业“吸金”超78亿元 本周，上证指数累计下跌0.26%，深证成指、创业板指分别累计上",
+     "source": "东方财富股票",
+     "zh": "光模块反弹，主力资金集中抢筹“易中天”"
+    },
+    {
+     "title": "鲁比奥来到人生十字路口：是竞选总统，还是推翻古巴；他儿时就向外祖父吹嘘，自己会带领一支流亡者大军推翻卡斯特罗，成为古巴的总统",
+     "link": "https://finance.eastmoney.com/news/11058,202612193959751467.html",
+     "pubDate": "Sat, 19 Dec 2026 15:50:00 +0800",
+     "summary": "据美媒VOX报道，在2026年11月的中期选举之后，美国副总统万斯面临政治困境，国务卿鲁比奥似乎正在 认真考虑参选 。如果鲁比奥参选，他必须辞去国务卿职务，甚至可能放弃他毕生的使命之一： 颠覆古巴政权 。 鲁比奥是南佛罗里达人，拥有古巴血统，他的家庭在古巴革命胜利之前就离开了古巴。据了解，鲁比奥的母亲在革命胜利之后至少四次回过古巴，包括1961年一次为期一个月的度假旅行。鲁比奥的外祖父还曾在1959年回到古巴找工作。 不过，鲁比奥在2012年 出版 的自传中称，他小时候曾向外祖父吹嘘，自己“有朝一日会 带领一支流亡者大军推翻菲德尔·卡斯特罗，成为古巴的总统 ”。 菲德尔·卡斯特罗去世已有十年，",
+     "source": "东方财富股票",
+     "zh": "鲁比奥来到人生十字路口：是竞选总统，还是推翻古巴；他儿时就向外祖父吹嘘，自己会带领一支流亡者大军推翻卡斯特罗，成为古巴的总统"
+    },
+    {
+     "title": "在卫星互联网嵌入抗量子算法——专访盛邦安全董事长权晓文",
+     "link": "https://finance.eastmoney.com/news/1355,202612193959744621.html",
+     "pubDate": "Sat, 19 Dec 2026 15:49:36 +0800",
+     "summary": "12月以来，后量子密码（PQC）从技术议题变成资本市场热点。在此背景下，多家A股上市公司股价出现明显波动。半个月内， 盛邦安全 因连续3个交易日收盘价涨幅偏离值累计超过30%先后两次发布股票交易异常波动公告。公司表示，日常经营情况正常，未发生重大变化， 网络安全 、AI大模型安全、抗量子密码等相关业务仍处于推广阶段，尚未形成规模化收入，短期内对公司营业收入和利润贡献有限。 盛邦安全 2023年7月在科创板上市，专注AI安全、 卫星互联网 安全、网络空间地图、漏洞及漏洞工程化、应用防御领域的产品及服务。近期， 盛邦安全 董事长权晓文接受记者专访分享了对后量子密码的研判和公司业务布局。 “AI+量",
+     "source": "东方财富股票",
+     "zh": "在卫星互联网嵌入抗量子算法——专访盛邦安全董事长权晓文"
+    },
+    {
+     "title": "《沙丘3》宣布：中国首映礼及相关活动，全部取消",
+     "link": "https://finance.eastmoney.com/news/1355,202612193959751093.html",
+     "pubDate": "Sat, 19 Dec 2026 15:49:25 +0800",
+     "summary": "12月19日，电影《沙丘3》发布消息，定于2026年12月21日（周一）及22日（周二）举办的电影《沙丘3》中国首映礼及相关观影活动，因活动安排调整，现决定 全部取消 。 据 中国电影 博物馆 微博 发布消息称，接 院线 紧急通知，原定于12月19日、20日在我馆 IMAX GT 巨幕激光厅举办的《沙丘 3》超前点映场次 因故取消 ，相关周边派发活动同步停止。我馆将为已购票观众办理退票，票款将由购票平台原路退回购票账户。由此带来的不便，我们深表歉意。 （文章来源：财闻）",
+     "source": "东方财富股票",
+     "zh": "《沙丘3》宣布：中国首映礼及相关活动，全部取消"
+    },
+    {
+     "title": "5亿元自有资金加仓主动ETF 摩根资管解读2027权益投资方向",
+     "link": "https://stock.eastmoney.com/news/11215,202612193959751218.html",
+     "pubDate": "Sat, 19 Dec 2026 15:48:32 +0800",
+     "summary": "摩根 资产管理 2027年度权益投资策略会12月17日在北京举行。本次策略会围绕宏观经济与资本市场展望、主动ETF配置价值、AI浪潮下的投资机会等方向展开。 摩根 资产管理 中国CEO王琼慧表示，从全球视角看，公司对中国权益市场的信心来自积极的政策信号、优质企业成长性以及主动管理在低估值市场中发掘价值的能力等长期因素。近期，公司股东通过其关联方以 5亿元自有资金投资公司旗下主动ETF ，以实际行动表达对中国市场的长期信心。王琼慧表示，公司在权益投资领域，公司在成长、均衡成长、均衡与价值、主动量化等方向持续布局，截至2026年三季度末，公司旗下共8只近十年年化收益率超过10%的“双十”基金（数据",
+     "source": "东方财富股票",
+     "zh": "5亿元自有资金加仓主动ETF 摩根资管解读2027权益投资方向"
+    },
+    {
+     "title": "美债市场惊现巨额押注：10年期收益率1月跌破4%？",
+     "link": "https://wallstreetcn.com/articles/3788500",
+     "pubDate": "Sat, 19 Dec 2026 15:45:22 +0800",
+     "summary": "一笔押注10年期美国国债收益率在1月美联储议息会议前跌破4%的看涨交易，本周迅速成为美债市场最热门的押注之一。 由此带动的10年期美债期权未平仓量单日增幅创下芝商所自2007年有记录以来的最高水平，其规模远超常规，引发市场对这笔头寸性质的各种解读。 据彭博报道，芝商所数据显示，市场对2月2027年到期的10年期美债期货三档看涨期权的需求激增。这三档合约的到期日在1月27日美联储利率决议前一周，其行权价大致对应10年期收益率较当前近5%的水平低约110个基点。截至周四，三档合约的未平仓量分别升至448690手、226377手和223560手，而周三时各自均不超过3600手。 交易员称， 这三档行",
+     "source": "华尔街见闻",
+     "zh": "美债市场惊现巨额押注：10年期收益率1月跌破4%？"
+    },
+    {
      "title": "商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税",
      "link": "https://finance.eastmoney.com/news/1345,202612193959748581.html",
      "pubDate": "Sat, 19 Dec 2026 15:40:44 +0800",
      "summary": "2020年12月18日，商务部发布2020年第60号公告，决定自2020年12月20日起，对原产于美国、韩国和欧盟的进口三元乙丙 橡胶 征收反倾销税，税率为美国公司214.9%—222.0%，韩国公司12.5%—24.5%，欧盟公司14.7%—31.7%，实施期限为5年。 2021年1月29日，商务部发布2021年第3号公告，根据该公告，2020年12月31日英国脱欧过渡期结束后，之前已对欧盟实施的贸易救济措施继续适用于欧盟和英国，实施期限不变；该日期后对欧盟新发起的贸易救济调查及复审案件，不再将英国作为欧盟成员国处理。 2025年12月19日，应国内三元乙丙 橡胶 产业申请，商务部发布202",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税"
     },
     {
-     "title": "从气囊、踏板到辅助驾驶 中国汽车这十年究竟召回了什么？",
-     "link": "https://stock.eastmoney.com/news/11219,202612193959746991.html",
-     "pubDate": "Sat, 19 Dec 2026 15:34:47 +0800",
-     "summary": "制动踏板总成藏在驾驶员脚下，这个本该最大限度保证安全的配件，却出现了人力踩断的情况，直接把尊界推至了舆论的风口浪尖。 2026年12月19日早间，市场监管总局发布尊界 汽车 召回公告，让这场横贯了两个月之久的中国 汽车 安全议题讨论有了结果。 根据调查结果，问题发生的具体位置主要是支架销轴孔。调查认为， 江淮汽车 基于同平台其他车型方案修改制动踏板总成时，未充分评估结构变化对支架承载能力的影响，支架结构强度设计存在问题；此外，调查并未发现制造工艺、装配质量、系统适配、环境与老化等其他潜在因素。 江淮汽车 当日宣布召回部分尊界S800、V800和V680 汽车 ， 共计25321辆 ，免费更换优",
-     "source": "东方财富股票",
-     "zh": "从气囊、踏板到辅助驾驶 中国汽车这十年究竟召回了什么？"
+     "title": "追觅退出2027年CES 称将有限资源优先投入产品研发与供应链稳定",
+     "link": "https://finance.eastmoney.com/news/1373,202612193959747453.html",
+     "pubDate": "Sat, 19 Dec 2026 15:25:24 +0800",
+     "summary": "追觅科技将退出2027年国际 消费电子 展（CES）。 12月19日，追觅方面向澎湃新闻记者确认称，原计划做主营业务参展，但由于临时协调困难，因此决定退出本届展会，2027年的其他全球展会仍在积极规划中。 知情人士表示，CES这类大型国际展会投入较大，头部 消费电子 企业的 综合 投入往往达到千万元级别。今年追觅希望将有限的经营资源优先投入产品研发、消费者售后服务、供应链稳定及生产交付等环节。海外市场仍是公司的重要战略市场，调整的是市场投入方式，而非国际化发展方向。 近期，追觅科技受到市场多方关注，包括被曝拖欠飞书合作款、面临账号停用，多家供应商货款延期并追讨货款，部分股权遭冻结。此次退出CE",
+     "source": "东方财富资讯",
+     "zh": "追觅退出2027年CES 称将有限资源优先投入产品研发与供应链稳定"
     },
     {
-     "title": "国产大豆，有新突破！",
-     "link": "https://finance.eastmoney.com/news/1350,202612193959747915.html",
-     "pubDate": "Sat, 19 Dec 2026 15:33:43 +0800",
-     "summary": "中央农村工作会议提出，要着力保障粮食等重要 农产品 稳定供给，统筹保数量、保多样、保质量。强化科技赋能，抓好种业振兴。 超50万份种质资源添底气 国内种质技术突破实现增产 国家农作物种质资源库，存放了 超过50万份 的种质资源，这也是开发新品种的基础。中玉303的玉米品种，目前的增产效果达到了 8%左右 ，年推广面积达到了近800万亩。 中玉303最大的特点就是高产优质、高抗茎基腐病，推广面积持续提升，已经达到了全国第五。在河南、山东等地，示范田今年测产 亩产超1000公斤 。 中国农业科学院作物科学研究所研究员李春辉介绍，国家农作物种质资源库里的资源类似于一个图书馆，每一个“工具书”解决的是",
-     "source": "东方财富股票",
-     "zh": "国产大豆，有新突破！"
+     "title": "胖东来再回应“卡蓓诺洗发水”：产品质量没有问题 下架系评估价格存在问题",
+     "link": "https://finance.eastmoney.com/news/1373,202612193959745951.html",
+     "pubDate": "Sat, 19 Dec 2026 15:25:13 +0800",
+     "summary": "12月19日，胖东来官方旗舰店账号再次发布“卡蓓诺洗发水”相关说明。其重申，卡蓓诺是日本专业企业研发、生产，中国企业运营、销售。前期调查结果是产品品牌和产品质量没有问题。目前该商品为什么下架，主要是我们评估价格存在问题，最重要的是品牌方经营及营销模式的问题。所以仍在调查价格是否存在问题的合理性。 对于“没有形成最终的处理标准”，胖东来解释称：主要是我们要进行严谨的关于价格方面的行业调查、法律咨询，避免因盲目处理而给品牌方和行业造成伤害和避免给胖东来造成法律风险。 待胖东来把问题严谨地了解清楚后，将根据真实情况再作出处理方案。 12月17日，胖东来曾发布一份68页的《胖东来关于“卡蓓诺洗发水”的",
+     "source": "东方财富资讯",
+     "zh": "胖东来再回应“卡蓓诺洗发水”：产品质量没有问题 下架系评估价格存在问题"
     },
     {
-     "title": "连续一个多月上班打卡位置不变 GPS经纬度小数点后14位完全一致 员工被公司辞退！其申请仲裁 法院判了",
-     "link": "https://finance.eastmoney.com/news/1350,202612193959746886.html",
-     "pubDate": "Sat, 19 Dec 2026 15:31:15 +0800",
-     "summary": "不少公司推出打卡考核制度以考察员工到岗情况。然而，有的员工人未到岗，定位却先“到”，企图通过打卡作弊来蒙混过关。这不，一名员工在连续一个多月的移动打卡记录中，GPS经纬度数据小数点后14位完全一致，未发生任何变化，这种情形不可能出现在正常移动打卡情况下。公司发现后认定该员工存在打卡作弊情况，将其辞退。该员工不服，要求公司赔偿违法解除劳动合同损失。法院会支持吗？12月18日，深圳中院公布了这起劳动合同纠纷最终判决结果。 员工打卡作弊被辞退 2014年7月，程某入职A公司，担任造价师，双方签订了无固定期限劳动合同。A公司发布的考勤管理细则中规定：“通过技术手段打卡作弊”属于严重违反劳动纪律，直接予",
-     "source": "东方财富股票",
-     "zh": "连续一个多月上班打卡位置不变 GPS经纬度小数点后14位完全一致 员工被公司辞退！其申请仲裁 法院判了"
+     "title": "宁德时代起诉美五角大楼 要求撤销涉军企业认定",
+     "link": "https://stock.eastmoney.com/news/11134,202612193959743960.html",
+     "pubDate": "Sat, 19 Dec 2026 15:17:33 +0800",
+     "summary": "据联合早报援引路透社报道， 宁德时代 星期四（12月17日）晚间向美国华盛顿特区联邦地区法院提交的诉状中称，公司从事民用 电池 研发，“并非由中国政府或中国军方直接或间接拥有或控制”。 多家被五角大楼列入涉军名单的中国企业已就相关认定提起诉讼。中国生物科技企业 诺禾致源 （Novogene）上月也就此起诉五角大楼。 五角大楼去年1月将 宁德时代 、中国互联网巨头 腾讯控股 等数十家中企，列入中国涉军企业名单，今年6月再将 诺禾致源 、中国电商巨头 阿里巴巴 、互联网搜索服务商 百度 ，以及 汽车 制造商 比亚迪 、 蔚来 等企业列入名单。五角大楼将不得与名单上的企业直接签订合同。 宁德时代 在",
+     "source": "东方财富资讯",
+     "zh": "宁德时代起诉美五角大楼 要求撤销涉军企业认定"
     },
     {
-     "title": "商务部公布对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用反倾销措施的期终复审裁定",
-     "link": "https://finance.eastmoney.com/news/1355,202612193959746382.html",
-     "pubDate": "Sat, 19 Dec 2026 15:29:00 +0800",
-     "summary": "2020年12月18日，商务部发布2020年第60号公告，决定自2020年12月20日起，对原产于美国、韩国和欧盟的进口三元乙丙 橡胶 征收反倾销税，税率为美国公司 214.9%—222.0% ，韩国公司 12.5%—24.5% ，欧盟公司 14.7%—31.7% ，实施期限为5年。 2021年1月29日，商务部发布2021年第3号公告，根据该公告，2020年12月31日英国脱欧过渡期结束后，之前已对欧盟实施的贸易救济措施继续适用于欧盟和英国，实施期限不变；该日期后对欧盟新发起的贸易救济调查及复审案件，不再将英国作为欧盟成员国处理。 2025年12月19日 ，应国内三元乙丙 橡胶 产业申请，商",
-     "source": "东方财富股票",
-     "zh": "商务部公布对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用反倾销措施的期终复审裁定"
+     "title": "A股拐点在哪？外资巨头摩根资管展望2027：低估板块有望重新定价 紧盯三大观察窗口",
+     "link": "https://stock.eastmoney.com/news/11215,202612193959739882.html",
+     "pubDate": "Sat, 19 Dec 2026 14:39:25 +0800",
+     "summary": "2026年岁末，A股市场改革持续推进，监管层密集出台稳市政策，引导和激励上市公司提升投资价值，推动资本市场生态持续改善。在一系列稳市政策护航下，上证指数站稳3600点，市场情绪持续修复。 站在岁末年初之际，2027年权益市场将如何演绎成了投资者关注的焦点。在日前召开的策略会上，摩根 资产管理 中国三大权益投资策略团队——成长组、均衡成长组、均衡与价值组的成员代表，结合全球视野与本土投研洞察，分享对新一年权益市场的研判。 “低估板块有望迎来重新定价” 摩根 资产管理 中国CEO王琼慧在会议开场致辞中表示：“从全球视角看，公司对中国权益市场的信心来自积极的政策信号、优质企业成长性，以及主动管理在低",
+     "source": "东方财富资讯",
+     "zh": "A股拐点在哪？外资巨头摩根资管展望2027：低估板块有望重新定价 紧盯三大观察窗口"
     },
     {
-     "title": "外媒：泽连斯基对特朗普失望透顶，称再花时间改善与美关系纯属浪费时间，鲁比奥已不接泽连斯基电话",
-     "link": "https://finance.eastmoney.com/news/1351,202612193959746669.html",
-     "pubDate": "Sat, 19 Dec 2026 15:27:07 +0800",
-     "summary": "据外媒援引七名知情人士的消息报道，泽连斯基因对改善与美国总统特朗普关系的努力感到失望，在二十国集团（G20）峰会后改变了与特朗普的沟通策略。 报道称：“泽连斯基数月来一直试图赢得特朗普的青睐。但如今……他得出结论， 再花力气改善与白宫的关系、博取对方好感，纯属浪费时间 。”据美国《政治报》（Politico）消息人士透露，泽连斯基是在12月14日至15日迈阿密G20峰会后得出“需调整对美沟通方式”这一结论的。 该报指出，泽连斯基调整与美国领导人的沟通策略，反映出基辅方面对特朗普在和平谈判中要求乌克兰作出让步日益感到失望。 在泽连斯基近日接连发表抨击言论后，美国总统特朗普12月16日表示，泽连斯",
-     "source": "东方财富股票",
-     "zh": "外媒：泽连斯基对特朗普失望透顶，称再花时间改善与美关系纯属浪费时间，鲁比奥已不接泽连斯基电话"
+     "title": "价格周报｜本周气温继续下降、终端猪肉需求增加 猪价反弹",
+     "link": "https://finance.eastmoney.com/news/1344,202612193959739763.html",
+     "pubDate": "Sat, 19 Dec 2026 14:32:32 +0800",
+     "summary": "据农业农村部监测，12月18日，全国 农产品 批发市场猪肉平均价格为15.24元/公斤，与上周五（12月11日）的15.02元/公斤相比，上涨1.5%。本周的平均价格为15.38元/公斤，与上周的15.25元/公斤相比，上涨0.8%。 本周国内生猪价格先涨后降再涨，周均价环比上涨。据中国养猪网的数据，12月18日，生猪（外三元）价格为9.82元/公斤，与上周五（12月11日）的9.38元/公斤相比，上涨4.7%。从一周均价来看，本周生猪均价为9.81元/公斤，与上周9.5元/公斤的均价相比，上涨3.3%。 近期的猪肉和生猪价格。制表澎湃新闻 本周全国生猪交易均重微降。 卓创资讯 监测全国生猪平",
+     "source": "东方财富资讯",
+     "zh": "价格周报｜本周气温继续下降、终端猪肉需求增加 猪价反弹"
     },
     {
      "title": "美股“圣诞行情”越猛，美联储越可能在1月加息？高盛警告：1月初四大上涨支撑将同时退场",
@@ -2369,14 +2425,6 @@
      "zh": "成为创意巴菲特"
     },
     {
-     "title": "Gabriel Attal takes aim at French pensioners in bid for presidency",
-     "link": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1",
-     "pubDate": "Sat, 19 Dec 2026 05:00:30 GMT",
-     "summary": "Former premier says nation risks being a ‘gerontocracy’ unless it limits spending on pensions",
-     "source": "Financial Times",
-     "zh": "加布里埃尔·阿塔尔瞄准法国养老金领取者竞选总统"
-    },
-    {
      "title": "The big cultural quiz of 2026",
      "link": "https://www.ft.com/content/2f6caf55-1b77-4907-af05-e55d350cd152?syn-25a6b1a6=1",
      "pubDate": "Sat, 19 Dec 2026 05:00:20 GMT",
@@ -2439,54 +2487,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Davis Commodities Limited GAAP 每股收益为 0.03 美元，收入为 9503 万美元"
-    },
-    {
-     "title": "Ottawa Savings Bancorp declares $0.15 dividend",
-     "link": "https://seekingalpha.com/news/4684827-ottawa-savings-bancorp-declares-0_15-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 23:08:28 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "渥太华储蓄银行宣布派息 0.15 美元"
-    },
-    {
-     "title": "锚定先进制造业赛道 中豫产投将构建“投验育整”产业投资闭环",
-     "link": "http://www.eeo.com.cn/2026/1219/1132113.shtml",
-     "pubDate": "Sat, 19 Dec 2026 11:52:16 +0800",
-     "summary": "本报讯 （记者肖艳青） 12月19日，记者从河南中豫产业投资集团有限公司（以下简称“中豫产投”）官微获悉，公司将先进制造业作为主要投资方向，构建完整的产业投资闭环，助力河南先进制造业高质量发展。 据悉，12月17日，中豫产投控股股东中原豫资投资控股集团有限公司（以下简称“豫资控股集团”）召开推动先进制造业高质量发展工作部署会。会议指出，未来将先进制造业投资作为主攻方向；统筹推进传统产业焕新、新...",
-     "source": "经济观察网",
-     "zh": "锚定先进制造业赛道 中豫产投将构建“投验育整”产业投资闭环"
-    },
-    {
-     "title": "结束对伊朗战事、废除特朗普关税...美国民主党公布新国会“100小时议程”",
-     "link": "https://wallstreetcn.com/articles/3788491",
-     "pubDate": "Sat, 19 Dec 2026 11:45:10 +0800",
-     "summary": "美国众议院民主党领袖Hakeem Jeffries公布新一届国会运作后的首个“100小时议程”，将撤销共和党对医疗补助计划的削减、结束对伊朗战事、废除特朗普政府的关税措施列为开局立法优先事项。这是民主党在中期选举后拿下众议院260席多数以来，首次系统勾勒从“100小时”到“100天”再到更长周期的执政路线图，也直接指向进口成本、医保支付与药价三条市场敏感的链条。 据央视新闻，央视记者当地时间12月18日获悉， Jeffries公布的议程包括撤销共和党对医疗补助计划的削减措施、结束对伊朗战事以及废除美政府实施的关税措施。Jeffries预计将于2027年1月3日新一届国会开启后出任众议院议长。 ",
-     "source": "华尔街见闻",
-     "zh": "结束对伊朗战事、废除特朗普关税...美国民主党公布新国会“100小时议程”"
-    },
-    {
-     "title": "抄底时机到了？美银：全球股市广度触发逆向买入信号，牛熊指标降至中性水平",
-     "link": "https://wallstreetcn.com/articles/3788489",
-     "pubDate": "Sat, 19 Dec 2026 11:33:05 +0800",
-     "summary": "美银的全球广度规则本周发出针对风险资产的逆向买入信号，牛熊指标同步回落至中性区间。不过，发出该信号的美银策略师Michael Hartnett团队同时提醒，仓位、盈利与政策这三项条件仍不支持一轮持久反弹； 抄底更像是时长有限、带有战术性的交易，而非趋势反转。 据追风交易台，美银在12月17日发布的《The Flow Show》周报中表示，截至12月15日，全球91%的股票市场指数同时跌破50日和200日均线，净占比为-90.9%。 这一极端读数触发了美银全球广度规则的“买入”信号， 该规则的门槛是MSCI全球指数中净88%的市场同时处于两条均线之下。 美银的统计显示，2001年以来该规则共发出",
-     "source": "华尔街见闻",
-     "zh": "抄底时机到了？美银：全球股市广度触发逆向买入信号，牛熊指标降至中性水平"
-    },
-    {
-     "title": "国际问题专家杨希雨：AI投资和美债危机正在形成恶性循环，还有一个“黑天鹅”被华尔街普遍忽视｜Alpha峰会",
-     "link": "https://wallstreetcn.com/articles/3788443",
-     "pubDate": "Sat, 19 Dec 2026 11:23:56 +0800",
-     "summary": "12月18日，华尔街见闻和中欧国际工商学院联合主办的「Alpha峰会」如期举行。国际问题评论员、国务院特殊津贴专家杨希雨接受了华尔街见闻的访谈。 他就中美AI博弈、黄仁勋事件背后的美国内斗、美债与AI泡沫风险等热点话题，分享了深度洞察。 精彩观点： 美债是明年更明确的风险点： “在这个有限的范围内，按概率高低排序，美债恐怕是可能性更高的一个。”杨希雨特别提示，2027年下半年美国债务上限问题值得高度关注。届时如果再度出现政府关门，市场考验的就不只是美国政府的运转能力，而是其信用基础。 政府关门本身不可怕，信用危机才可怕： “关门不可怕，可怕的是怎么解决。”在杨希雨看来，如果两党长期无法就债务和",
-     "source": "华尔街见闻",
-     "zh": "国际问题专家杨希雨：AI投资和美债危机正在形成恶性循环，还有一个“黑天鹅”被华尔街普遍忽视｜Alpha峰会"
-    },
-    {
-     "title": "谷歌Gemini重磅上新：评分追平Claude Opus 5，任务成本少七成！",
-     "link": "https://wallstreetcn.com/articles/3788483",
-     "pubDate": "Sat, 19 Dec 2026 10:27:12 +0800",
-     "summary": "随着模型竞争焦点从智能上限移向单位任务成本，谷歌在智能体（Agent）时代的调用经济性上重新发力。谷歌DeepMind发布新一代模型Gemini Helium， 在综合智能评分追平Claude Opus 5.5的同时，把单次任务的平均成本压到后者的约三分之一。 当地时间12月18日，谷歌发布Gemini Helium，接替一个月前推出的Gemini 4 Hydrogen。据第三方评测机构Artificial Analysis的Intelligence Index v5.1，Helium在最高思考档位下得55分，高于上一代的50分，超过GPT-6.2 Sol的54分，与Claude Opus 5",
-     "source": "华尔街见闻",
-     "zh": "谷歌Gemini重磅上新：评分追平Claude Opus 5，任务成本少七成！"
     }
    ]
   },

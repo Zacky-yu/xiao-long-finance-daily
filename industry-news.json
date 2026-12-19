@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/19 20:10:04",
+ "generated_at": "2026/12/19 20:29:46",
  "recent_days": 7,
  "industries": [
   {
@@ -326,7 +326,7 @@
      "pubDate": "Fri, 18 Dec 2026 23:20:02 +0000",
      "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace",
      "source": "Semiconductor Engineering",
-     "zh": "用于半导体制造中根本原因分析的代理 AI（Google、Micron）"
+     "zh": "用于半导体制造中根本原因分析的代理人工智能（Google、Micron）"
     },
     {
      "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
@@ -335,6 +335,14 @@
      "summary": "Researchers at MIT published a technical paper titled “Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores.” Abstract Excerpt: “Model checking can provide formal guarantees about a design’s correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address",
      "source": "Semiconductor Engineering",
      "zh": "使用法学硕士对无序处理器核心进行自动化形式验证 (MIT)"
+    },
+    {
+     "title": "Munich District Court confirms infringement judgement against Innoscience in Infineon GaN patent case",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-innoscience-181226.shtml",
+     "pubDate": "Fri, 18 Dec 2026 22:39:55 GMT",
+     "summary": "The District Court Munich, Germany (Landgericht München I) has issued another judgement in a patent infringement case concerning gallium nitride (GaN) technology between Infineon Technologies AG of Munich, Germany and China-based Innoscience (Suzhou) Technology Holding Co Ltd (which manufactures GaN",
+     "source": "Semiconductor Today",
+     "zh": "慕尼黑地方法院确认英飞凌 GaN 专利案中对 Innoscience 的侵权判决"
     },
     {
      "title": "Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)",
@@ -369,6 +377,14 @@
      "zh": "西班牙每月创建一家半导体公司"
     },
     {
+     "title": "Mitsubishi Chemical and Japan Steel Works develop 6-inch GaN substrates for power semiconductors",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/mitsubishichemical-japansteel-181226.shtml",
+     "pubDate": "Fri, 18 Dec 2026 17:54:49 GMT",
+     "summary": "Tokyo-based Mitsubishi Chemical Corp (MCC) and The Japan Steel Works Ltd (JSW) have developed low-dislocation-density 6-inch gallium nitride (GaN) single-crystal substrates for power semiconductors using low-pressure acidic ammonothermal technology...",
+     "source": "Semiconductor Today",
+     "zh": "三菱化学和日本制钢所开发用于功率半导体的6英寸GaN衬底"
+    },
+    {
      "title": "The Hidden Cost of Idle Qubits",
      "link": "https://www.eetimes.com/the-hidden-cost-of-idle-qubits/",
      "pubDate": "Fri, 18 Dec 2026 16:44:45 +0000",
@@ -382,7 +398,7 @@
      "pubDate": "Fri, 18 Dec 2026 16:00:03 +0000",
      "summary": "For decades, semiconductor innovation followed a relatively predictable trajectory: shrink transistors, increase transistor density, and improve performance while reducing power consumption. Artificial intelligence is fundamentally changing this equation. Although advanced transistor architectures r",
      "source": "SemiWiki",
-     "zh": "超越摩尔定律：IEDM 2026 上的新兴人工智能计算架构"
+     "zh": "超越摩尔定律：IEDM 2026 上的人工智能计算新兴架构"
     },
     {
      "title": "TSMC’s A14 at IEDM 2026: Smaller SRAM and Finer-Pitch 3D Integration",
@@ -391,6 +407,22 @@
      "summary": "TSMC’s late-news paper at IEDM 2026 detailed A14, its 1.4 nm-class CMOS platform for high-performance computing, AI accelerators, and mobile systems-on-chip. In paper 3.2, Shien-Yang Wu and Chih-Hao Chang described how second-generation nanosheet transistors, the NanoFlex Pro standard-cell architect",
      "source": "SemiWiki",
      "zh": "IEDM 2026 上的台积电 A14：更小的 SRAM 和更细间距的 3D 集成"
+    },
+    {
+     "title": "IVWorks’ selective regrowth technology enables GaN RF transistor with minimum NF below 0.2dB in Ka-band",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/ivworks-181226.shtml",
+     "pubDate": "Fri, 18 Dec 2026 10:35:46 GMT",
+     "summary": "IVWorks Co Ltd of Daejeon, South Korea – which manufactures 100–200mm gallium nitride (GaN) epitaxial wafers for RF & power electronics applications – says that its reGaN selective regrowth technology has been applied to a GaN radio-frequency transistor that achieved a minimum noise figure (NFmin) o",
+     "source": "Semiconductor Today",
+     "zh": "IVWorks 的选择性再生长技术使 GaN RF 晶体管在 Ka 频段的最小 NF 低于 0.2dB"
+    },
+    {
+     "title": "EML and CW-DFB laser diode chips become strategic assets in AI era",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/trendforce-181226.shtml",
+     "pubDate": "Fri, 18 Dec 2026 09:38:22 GMT",
+     "summary": "TrendForce’s report ‘2027 Infrared Sensing and Optical Communication Market Trends’ finds that the intensifying race for AI computing power has prompted global technology giants such as NVIDIA, Google and Meta to secure upstream laser chip production capacity. This, in turn, has driven suppliers of ",
+     "source": "Semiconductor Today",
+     "zh": "EML和CW-DFB激光二极管芯片成为AI时代的战略资产"
     },
     {
      "title": "IBM, IonQ Make the Case for Enterprise Quantum Computing",
@@ -417,6 +449,14 @@
      "zh": "意法半导体希望其制造专业知识能够解锁人工智能的光学连接"
     },
     {
+     "title": "Micron and Wolfspeed announce $600m strategic collaboration",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/wolfspeed-micron-171226.shtml",
+     "pubDate": "Thu, 17 Dec 2026 18:22:30 GMT",
+     "summary": "Wolfspeed Inc of Durham, NC, USA — which makes silicon carbide (SiC) materials and power semiconductor devices — and Micron Technology Inc of Boise, ID, USA have announced a $600m strategic collaboration – including a $200m equity investment – to advance next-generation semiconductor technologies, a",
+     "source": "Semiconductor Today",
+     "zh": "美光与 Wolfspeed 宣布 6 亿美元的战略合作"
+    },
+    {
      "title": "Scaling Optical Interconnects: The Production Test Challenge",
      "link": "https://semiwiki.com/semiconductor-manufacturers/teradyne/375899-optical-testing-becomes-critical-to-scaling-ai-infrastructure/",
      "pubDate": "Thu, 17 Dec 2026 18:00:49 +0000",
@@ -438,7 +478,7 @@
      "pubDate": "Thu, 17 Dec 2026 16:00:11 +0000",
      "summary": "In SemiWiki’s panel on whether AI is ready to transform pre-silicon modeling, engineers and toolmakers described how they are using it to build and test virtual representations of chips before fabrication. Teams at AMD and Samsung are using AI to produce models earlier, explore more design options, ",
      "source": "SemiWiki",
-     "zh": "在第一块芯片问世之前，人工智能对芯片设计意味着什么"
+     "zh": "在第一颗芯片问世之前，人工智能对芯片设计意味着什么"
     },
     {
      "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
@@ -1222,7 +1262,7 @@
      "pubDate": "Thu, 17 Dec 2026 17:48:09 +0000",
      "summary": "A type of cell-based cancer therapy using CAR-engineered type 1 conventional dendritic cells triggered a broad immune response against solid tumors in preclinical models, without evidence of side effects or treatment resistance. The post CAR-DC1 Therapy Triggers Broad Immune Response Against Solid T",
      "source": "GEN",
-     "zh": "CAR-DC1 疗法触发小鼠针对实体瘤的广泛免疫反应"
+     "zh": "CAR-DC1 疗法引发针对小鼠实体瘤的广泛免疫反应"
     },
     {
      "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
@@ -1334,7 +1374,7 @@
      "pubDate": "Fri, 18 Dec 2026 20:51:42 +0000",
      "summary": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
      "source": "Space.com",
-     "zh": "SpaceX将于12月20日什么时候发射Starship Flight 16进行双着陆测试？ （完整任务时间表）"
+     "zh": "SpaceX 将于 12 月 20 日几点发射 Starship Flight 16 进行双着陆测试？ （完整任务时间表）"
     },
     {
      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
@@ -1374,7 +1414,7 @@
      "pubDate": "Fri, 18 Dec 2026 16:11:42 +0000",
      "summary": "In June, Payload Managing Editor Jacqueline Feldscher shadowed NASA Administrator Jared Isaacman for a day to learn more about his mission selling Artemis and the next era of human space exploration to the American people. The post LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ appeared fi",
      "source": "Payload",
-     "zh": "《生活》摘录：艾萨克曼“不是来烧毁一切的”"
+     "zh": "《生活》摘录：艾萨克曼“不是来这里烧毁一切的”"
     },
     {
      "title": "Democrats Question SpaceX Favoritism in Rural Broadband Program",
@@ -1398,7 +1438,7 @@
      "pubDate": "Fri, 18 Dec 2026 02:17:01 +0000",
      "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
      "source": "Spaceflight Now",
-     "zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达发射台上"
+     "zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达州发射台上"
     },
     {
      "title": "NASA Shares Details of its Moon Base Buildout Plan",
@@ -1406,7 +1446,7 @@
      "pubDate": "Fri, 18 Dec 2026 01:29:56 +0000",
      "summary": "NASA outlined more details on Artemis, the Moon Base, and Mars missions— highlighting gaps in the tech and data needed to reach those goals. The post NASA Shares Details of its Moon Base Buildout Plan appeared first on Payload .",
      "source": "Payload",
-     "zh": "美国宇航局分享其月球基地建设计划的细节"
+     "zh": "美国宇航局分享其月球基地建设计划的详细信息"
     },
     {
      "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
@@ -1438,7 +1478,7 @@
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
      "summary": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared ",
      "source": "SpaceNews",
-     "zh": "与 Rei Goffer 一起使用空间来修正天气预报"
+     "zh": "与 Rei Goffer 一起利用空间来修正天气预报"
     },
     {
      "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
@@ -1504,6 +1544,14 @@
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+     "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+     "pubDate": "Sat, 19 Dec 2026 12:24:27 +0000",
+     "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "俄罗斯人因参与 ICS 黑客攻击而在美国被判入狱"
+    },
     {
      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
      "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
@@ -1670,15 +1718,7 @@
      "pubDate": "Fri, 18 Dec 2026 06:24:48 -0500",
      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
      "source": "BleepingComputer",
-     "zh": "新梭子鱼 ESG 漏洞在零日攻击中被利用"
-    },
-    {
-     "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-     "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-     "pubDate": "Fri, 18 Dec 2026 11:04:15 +0000",
-     "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
-     "source": "SecurityWeek",
-     "zh": "第二个人类发现的 Drupal 缺陷受到攻击"
+     "zh": "新梭子鱼 ESG 漏洞被利用于零日攻击"
     },
     {
      "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
@@ -1712,6 +1752,30 @@
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "赵露思的漂亮杂货被买爆，内娱“电子闺蜜”赚钱比谁都狠",
+     "link": "https://www.huxiu.com/article/4914943.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 20:16:24 +0800",
+     "summary": "本文来自微信公众号： 新周刊 ，作者：洛卡来，编辑：贾小凡 从卖爆的有线耳机盲盒，到排大队的实体旗舰店，赵露思当老板的声量快要不输演戏了。 有人拿她类比“中国的海莉”，女明星把自己活成了一个带货能力超强、象征着某种生活方式的超强消费IP。 今年的赵露思，一部新作都没有播出，反而当老板当得风生水起。 12月15日，在一场创作者演讲的活动上，她谈到自己创建了20多个品牌，但是能让消费者记住的，也就一两个。 至于消费者究竟记住了哪一个，第二天一早的上海巨鹿路就交出了答案。 12月16日，赵露思主理的生活方式品牌ROSYDOEDIAN（下文简称“RDD”）首家旗舰店在上海巨鹿路758号开启试营业（注：",
+     "source": "虎嗅",
+     "zh": "赵露思的漂亮杂货被买爆，内娱“电子闺蜜”赚钱比谁都狠"
+    },
+    {
+     "title": "大雪天点外卖不是消费者的错，错在平台抽成没降",
+     "link": "https://www.huxiu.com/article/4914940.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 20:12:24 +0800",
+     "summary": "本文来自微信公众号： 新潮沉思录 ，作者：潮思 这一周，寒潮影响我国大部分地区，武汉等城市又迎来了少见的大雪天气，互联网上出现了一波关于“下雪天该不该点外卖”的讨论。 这是近期网络上消费者和劳动者共情舆情升温的一个案例。还有网友呼吁有表演项目的景区，在下雪天取消天女散花、古装跳水等表演。某些奶茶甜品品牌推出苹果糖，因为制作不易、烫伤风险高，遭到了舆论批评甚至抵制。 普通人对自己“消费者+劳动者”二元身份有了越来越清醒的认知，并积极发声表达共同情绪、争取共同权益，这是件大好事。但劳动者的生计改善，确实不能通过道德共情来实现，需要找到真正影响劳动者收入和工作环境的核心矛盾，推动法律和监管从根源上解",
+     "source": "虎嗅",
+     "zh": "大雪天点外卖不是消费者的错，错在平台抽成没降"
+    },
+    {
+     "title": "消费电子的漫长冬天",
+     "link": "https://www.huxiu.com/article/4914939.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 20:04:56 +0800",
+     "summary": "本文来自微信公众号： 财联社 ，作者：王碧微 张校毓 “不囤存储了。”临近年底，对于消费电子产业链从业者而言，积压的库存正和抢不到存储一样令他们头疼。 持续了一年多的存储芯片涨价潮，已经深刻改变了以手机、PC为代表的传统消费电子产业链企业的生存环境。 “原本预计3至4个月即可消化的库存，因高价抑制终端需求，消耗周期大幅拉长，目前产业链各环节均处于消耗现有库存的阶段。”一家头部存储模组厂高管李飞（化名）告诉财联社记者。 这种需求的抑制在占据消费电子绝对大盘的手机行业格外明显。中国信通院12月13日发布的数据显示，2026年11月国内市场手机出货量2090.3万部，同比下降30.7%；当月国内手机",
+     "source": "虎嗅",
+     "zh": "消费电子的漫长冬天"
+    },
     {
      "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
      "link": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
@@ -1793,20 +1857,20 @@
      "zh": "旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fable 5.2"
     },
     {
-     "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-     "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-     "pubDate": "Sat, 19 Dec 2026 11:00:00 +0000",
-     "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-     "source": "WIRED",
-     "zh": "“沙丘”宇宙讨厌人工智能武器。我们都应该"
-    },
-    {
      "title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
      "link": "https://www.wired.com/story/best-sonos-deals-december-2026/",
      "pubDate": "Sat, 19 Dec 2026 11:00:00 +0000",
      "summary": "Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.",
      "source": "WIRED",
      "zh": "Sonos 最佳优惠 (2026)：条形音箱和扬声器 30% 折扣"
+    },
+    {
+     "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+     "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+     "pubDate": "Sat, 19 Dec 2026 11:00:00 +0000",
+     "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+     "source": "WIRED",
+     "zh": "“沙丘”宇宙讨厌人工智能武器。我们都应该"
     },
     {
      "title": "摩根士丹利：Anthropic 约 76% 算力用于训练、研发等，为其提供算力的谷歌仅 40%",
@@ -1817,14 +1881,6 @@
      "zh": "摩根士丹利：Anthropic 约 76% 算力用于训练、研发等，为其提供算力的谷歌仅 40%"
     },
     {
-     "title": "麦当劳中国想卖了",
-     "link": "https://www.huxiu.com/article/4914924.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 18:47:30 +0800",
-     "summary": "本文来自微信公众号： 投资界 ，作者：周佳丽 退出时机。 报道/投资界PEdaily 临近年末，并购江湖并不平静。 市场消息传来，中信资本正考虑出售麦当劳中国的部分股权。对此，中信资本对投资界表示：目前不对市场传闻发表评论。 这是一笔足以写入中国并购教科书的交易。回想2017年初，中信系组团以20.8亿美元拿下麦当劳中国20年特许经营权，“金拱门”随之诞生。九年间，中信系加速推动这家美国快餐巨头的本土化进程：门店从两千多家一路扩张至约8400家，中国跃升为麦当劳全球第二大市场，回报故事堪称精彩。 适逢消费并购氛围回暖，麦当劳中国若真放出部分股权，怕是不缺买家。 麦当劳中国最大股东 想卖了 即便",
-     "source": "虎嗅",
-     "zh": "麦当劳中国想卖了"
-    },
-    {
      "title": "A look at Micron&apos;s planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)",
      "link": "https://www.techmeme.com/261219/p9#a261219p9",
      "pubDate": "Sat, 19 Dec 2026 05:35:01 -0500",
@@ -1833,28 +1889,12 @@
      "zh": "美光科技计划在纽约州锡拉丘兹附近建造价值 100B 美元的巨型工厂，旨在雇用 9,000 名员工，尽管全国范围内存在反人工智能情绪，但该工厂在当地广受欢迎 (CNBC)"
     },
     {
-     "title": "为什么百万级豪车，会在一个成熟零部件上出问题？",
-     "link": "https://www.huxiu.com/article/4914920.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 18:14:47 +0800",
-     "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 12月19日，尊界V800汽车制动踏板支架断裂事件有了调查结论。 两个多月前，网络测评披露，三辆尊界V800在紧急制动测试中出现了制动踏板支架断裂的问题。随后，工信部、中央网信办和市场监管总局成立联合调查组，对断裂部件进行检测、仿真分析和试验验证。 调查发现，断裂发生在支架的销轴孔位置，具有常温瞬时过载断裂的特征。尊界V800的制动踏板总成沿用了同平台其他车型的设计方案并进行了修改，江淮汽车对结构变化带来的承载能力影响评估不足，导致支架强度存在设计缺陷。调查未发现制造工艺、装配质量、系统适配、环境和老化等其他潜在致因。 同一天，江淮汽车宣",
-     "source": "虎嗅",
-     "zh": "为什么百万级豪车，会在一个成熟零部件上出问题？"
-    },
-    {
      "title": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
      "link": "https://www.tmtpost.com/8246373.html",
      "pubDate": "Sat, 19 Dec 2026 18:09:39 +0800",
      "summary": "这条路没有捷径，却走得扎实、走得长远。",
      "source": "钛媒体",
      "zh": "1年14万亿Token，TCL把AI落地的焦虑搞没了"
-    },
-    {
-     "title": "M Stand VS Manner：精品咖啡的直营信仰，值几个钱？",
-     "link": "https://www.huxiu.com/article/4914916.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 18:08:29 +0800",
-     "summary": "本文来自微信公众号： 白熊消费 ，作者：小Jun丨 2025年7月14日，商务部商业特许经营信息管理系统里，多了一行不起眼的备案记录：0311200212500145。 备案主体，上海艾恰餐饮管理有限公司；特许品牌，M Stand。 此后一年多，挂着M Stand门头的加盟店陆续落地。这个系统页面显示，截至发稿，其名下共15家境内加盟店，散落在10座城市：乌鲁木齐3家，南京、成都、镇江各2家，西安、无锡、盐城、芜湖、广州、大理各1家。 十座城市里，只有一座是一线城市。 而此时的上海南阳路，从那扇2平米窗口小店长出来的Manner，已经把3000余家直营门店铺进了100多个城市。 没有加盟，没有",
-     "source": "虎嗅",
-     "zh": "M Stand VS Manner：精品咖啡的直营信仰，值几个钱？"
     },
     {
      "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
@@ -2209,6 +2249,14 @@
    "total": 13,
    "items": [
     {
+     "title": "XT-6之外，萨洛蒙下一阶段增长靠什么？",
+     "link": "http://www.eeo.com.cn/2026/1219/1132810.shtml",
+     "pubDate": "Sat, 19 Dec 2026 20:10:00 +0800",
+     "summary": "在跑鞋业务上，萨洛蒙下一步的发力方向是构建覆盖多场景的跑鞋产品矩阵，形成越野跑、路跑、砾石跑等全地形跑步并线推进的布局。此外，萨洛蒙将服饰定为第二增长曲线。",
+     "source": "经济观察网",
+     "zh": "XT-6之外，萨洛蒙下一阶段增长靠什么？"
+    },
+    {
      "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog",
      "link": "https://seekingalpha.com/news/4684505-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 19 Dec 2026 07:05:23 -0500",
@@ -2289,12 +2337,28 @@
      "zh": "ALPS Emerging Sector Dividend Dogs ETF 宣布季度分配为 0.5232 美元"
     },
     {
+     "title": "China pulls first screenings of ‘Dune: Part Three’",
+     "link": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
+     "pubDate": "Sat, 19 Dec 2026 11:39:02 GMT",
+     "summary": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes",
+     "source": "Financial Times",
+     "zh": "《沙丘：第三部分》在中国首映"
+    },
+    {
      "title": "美民主党，拟在新一届国会优先推动AI监管立法",
      "link": "https://wallstreetcn.com/articles/3788515",
      "pubDate": "Sat, 19 Dec 2026 19:34:13 +0800",
      "summary": "据新华社，美国国会参议院民主党领袖查克·舒默18日表示， 为人工智能（AI）设置监管护栏将是民主党在美新一届国会的“最高优先事项”，民主党计划在新一届国会履职初期推动相关立法。 舒默当天在介绍民主党新一届国会工作计划时说，民主党的参议院委员会负责人已开始研究相关立法方案， 拟在新一届国会履职后的前6个月内推动为AI设置有力的监管护栏 ，并推动限制数据中心扩张和降低电力成本等方面的立法。 舒默称，美国民众要求国会采取行动，相关立法有望获得两党支持；即使得不到共和党支持，民主党也将继续推动。这一表态意味着，AI监管在华盛顿的政策优先级明显上升，但新规能否执行仍取决于总统特朗普的态度，而他此前多次拒",
      "source": "华尔街见闻",
      "zh": "美民主党，拟在新一届国会优先推动AI监管立法"
+    },
+    {
+     "title": "泡泡玛特美国首家旗舰店来了！段永平现身 此前曾多次加仓其股票",
+     "link": "https://finance.eastmoney.com/news/1345,202612193959767468.html",
+     "pubDate": "Sat, 19 Dec 2026 19:13:44 +0800",
+     "summary": "当地时间12月18日， 泡泡玛特 第五大道旗舰店在美国纽约正式开业，这也是在美首家旗舰店。知名投资人段永平现身开业现场，与 泡泡玛特 创始人王宁共同参与剪彩仪式。截至目前， 泡泡玛特 已在美国开设超过100家门店，并将在明年继续加强品牌在美洲市场的影响力。 泡泡玛特供图 作为持续看好泡泡玛特的投资人，段永平年内多次加仓，并数度发表相关看多观点。 据港交所披露，今年5月25日，段永平 举牌 泡泡玛特，通过旗下H&H以约150港元/股买入982.32万股，持股比例升至5%以上；此后继续增持，9月1日增持100万股后比例由7.94%升至8.01%，持股约1.067亿股，为仅次于创始人王宁的第二大权益",
+     "source": "东方财富资讯",
+     "zh": "泡泡玛特美国首家旗舰店来了！段永平现身 此前曾多次加仓其股票"
     },
     {
      "title": "美国住房短缺是个伪命题？两年盖出了够745万人住的房子，人口只增162万",
@@ -2329,6 +2393,22 @@
      "zh": "历史8轮复盘：A股市场底还有多远？"
     },
     {
+     "title": "昔日百亿私募“停兑”？知情人士：涉嫌违法线索已移交公安机关",
+     "link": "https://simujigou.eastmoney.com/news/11065,202612193959764549.html",
+     "pubDate": "Sat, 19 Dec 2026 18:16:34 +0800",
+     "summary": "昔日百亿级私募友山私募基金管理有限公司（简称“友山私募”）旗下产品兑付问题，近日备受关注。 百胜智能 近日发布公告称，公司一笔 5240万元 自有资金现金管理投资出现兑付风险，公司已成立专项小组，后续将根据进展情况履行信息披露义务，这笔投资的管理人为友山私募。 多位投资者近期也向记者透露，友山私募旗下多只本应在上半年兑付的产品至今仍未兑付。 对此，友山私募在兑付方案中解释称，公司在产品运作中增加了信用债发行主体的选择，并提高了杠杆比率和质押式债券逆回购的交易占比。底层资产的久期与投资者流动性需求出现错配，导致近期基金赎回款项无法按期支付的情形。投资者提供的资料也显示，截至三季度末，友山私募旗下",
+     "source": "东方财富资讯",
+     "zh": "昔日百亿私募“停兑”？知情人士：涉嫌违法线索已移交公安机关"
+    },
+    {
+     "title": "光模块领域“小巨人”下周申购！这些股即将解禁",
+     "link": "https://stock.eastmoney.com/news/11134,202612193959764267.html",
+     "pubDate": "Sat, 19 Dec 2026 18:11:00 +0800",
+     "summary": "下一周解禁市值 392亿元 。 下周2只新股申购 根据发行安排，下周暂有2只新股申购。 下周二可申购 宇隆科技 ，下周三可申购 鑫巨宏 ，下周即将发行新股合计募资金额为 18.49亿元 。 宇隆科技 专注于新型 半导体 显示 面板 领域的智能控制卡及精密功能器件相关产品的研发、生产及销售，致力于成为智能控制领域最有价值的企业。 该股发行日期为12月22日，申购代码为301698，拟公开发行A股1.29亿股，其中网上初始发行1549.20万股，预计募资 10.87亿元 ，募资主要投向合肥宇隆生产基地项目、补充流动资金、重庆宇隆二期项目等。 宇隆科技 2023—2025年净利润分别为7572.08",
+     "source": "东方财富资讯",
+     "zh": "光模块领域“小巨人”下周申购！这些股即将解禁"
+    },
+    {
      "title": "华尔街旧交易法则集体失灵！逢低买入股票、追科技不赚钱，黄金、美债避险也失灵了",
      "link": "https://wallstreetcn.com/articles/3788509",
      "pubDate": "Sat, 19 Dec 2026 18:03:12 +0800",
@@ -2351,6 +2431,30 @@
      "summary": "本文来源：时代周报 作者：宋珂欣 职工医保的缴费端仍在扩容。 国家税务总局12月16日公布的数据显示，今年1—11月，全国职工基本医疗保险缴费收入2.22万亿元，同比增长6.9%；职工缴费人数达2.75亿人，同比增长1.6%。 制度覆盖面和筹资规模持续扩大，但并不意味着资金的使用效率同步提高。截至2025年末，全国职工医保个人账户累计结存已高达约1.5万亿元。受使用范围限制，大量资金沉淀在个人账户中，保障功能...",
      "source": "经济观察网",
      "zh": "1.5万亿元医保个账待盘活，国家定调可买商保，专家：统一标准将于明年落地"
+    },
+    {
+     "title": "商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税",
+     "link": "https://finance.eastmoney.com/news/1345,202612193959748581.html",
+     "pubDate": "Sat, 19 Dec 2026 15:40:44 +0800",
+     "summary": "2020年12月18日，商务部发布2020年第60号公告，决定自2020年12月20日起，对原产于美国、韩国和欧盟的进口三元乙丙 橡胶 征收反倾销税，税率为美国公司214.9%—222.0%，韩国公司12.5%—24.5%，欧盟公司14.7%—31.7%，实施期限为5年。 2021年1月29日，商务部发布2021年第3号公告，根据该公告，2020年12月31日英国脱欧过渡期结束后，之前已对欧盟实施的贸易救济措施继续适用于欧盟和英国，实施期限不变；该日期后对欧盟新发起的贸易救济调查及复审案件，不再将英国作为欧盟成员国处理。 2025年12月19日，应国内三元乙丙 橡胶 产业申请，商务部发布202",
+     "source": "东方财富资讯",
+     "zh": "商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税"
+    },
+    {
+     "title": "追觅退出2027年CES 称将有限资源优先投入产品研发与供应链稳定",
+     "link": "https://finance.eastmoney.com/news/1373,202612193959747453.html",
+     "pubDate": "Sat, 19 Dec 2026 15:25:24 +0800",
+     "summary": "追觅科技将退出2027年国际 消费电子 展（CES）。 12月19日，追觅方面向澎湃新闻记者确认称，原计划做主营业务参展，但由于临时协调困难，因此决定退出本届展会，2027年的其他全球展会仍在积极规划中。 知情人士表示，CES这类大型国际展会投入较大，头部 消费电子 企业的 综合 投入往往达到千万元级别。今年追觅希望将有限的经营资源优先投入产品研发、消费者售后服务、供应链稳定及生产交付等环节。海外市场仍是公司的重要战略市场，调整的是市场投入方式，而非国际化发展方向。 近期，追觅科技受到市场多方关注，包括被曝拖欠飞书合作款、面临账号停用，多家供应商货款延期并追讨货款，部分股权遭冻结。此次退出CE",
+     "source": "东方财富资讯",
+     "zh": "追觅退出2027年CES 称将有限资源优先投入产品研发与供应链稳定"
+    },
+    {
+     "title": "胖东来再回应“卡蓓诺洗发水”：产品质量没有问题 下架系评估价格存在问题",
+     "link": "https://finance.eastmoney.com/news/1373,202612193959745951.html",
+     "pubDate": "Sat, 19 Dec 2026 15:25:13 +0800",
+     "summary": "12月19日，胖东来官方旗舰店账号再次发布“卡蓓诺洗发水”相关说明。其重申，卡蓓诺是日本专业企业研发、生产，中国企业运营、销售。前期调查结果是产品品牌和产品质量没有问题。目前该商品为什么下架，主要是我们评估价格存在问题，最重要的是品牌方经营及营销模式的问题。所以仍在调查价格是否存在问题的合理性。 对于“没有形成最终的处理标准”，胖东来解释称：主要是我们要进行严谨的关于价格方面的行业调查、法律咨询，避免因盲目处理而给品牌方和行业造成伤害和避免给胖东来造成法律风险。 待胖东来把问题严谨地了解清楚后，将根据真实情况再作出处理方案。 12月17日，胖东来曾发布一份68页的《胖东来关于“卡蓓诺洗发水”的",
+     "source": "东方财富资讯",
+     "zh": "胖东来再回应“卡蓓诺洗发水”：产品质量没有问题 下架系评估价格存在问题"
     },
     {
      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
@@ -2383,70 +2487,6 @@
      "summary": "Contempt for novelty is even more important in intellectual life than in investment",
      "source": "Financial Times",
      "zh": "成为创意巴菲特"
-    },
-    {
-     "title": "The big cultural quiz of 2026",
-     "link": "https://www.ft.com/content/2f6caf55-1b77-4907-af05-e55d350cd152?syn-25a6b1a6=1",
-     "pubDate": "Sat, 19 Dec 2026 05:00:20 GMT",
-     "summary": "From AI to ET, Dylan to ‘Devil Woman’, SZA to Spider-Man: how well do you remember this year’s art, books, movies and music?",
-     "source": "Financial Times",
-     "zh": "2026年文化大问答"
-    },
-    {
-     "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-     "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-     "pubDate": "Sat, 19 Dec 2026 04:28:46 GMT",
-     "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-     "source": "CNBC",
-     "zh": "美国士兵因马杜罗袭击案在Polymarket投注案中犯有电汇欺诈罪"
-    },
-    {
-     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-     "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 00:15:00 GMT",
-     "summary": "“I cannot get my head around spending.”",
-     "source": "MarketWatch",
-     "zh": "我 45 岁退休，拥有 500 万美元，没有任何债务。为什么我只能证明花钱购买商务舱旅行是合理的？"
-    },
-    {
-     "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-     "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-     "pubDate": "Fri, 18 Dec 2026 23:45:00 GMT",
-     "summary": "“He’s promised to pay me back in full by the end of March.”",
-     "source": "MarketWatch",
-     "zh": "“我妻子认为我给他钱是愚蠢的”：我哥哥需要 2,000 美元给孩子们买圣诞礼物。我说是吗？"
-    },
-    {
-     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-     "pubDate": "Fri, 18 Dec 2026 23:32:00 GMT",
-     "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
-     "source": "MarketWatch",
-     "zh": "“这让我彻夜难眠”：流氓人工智能代理会掏空我的银行账户和毕生积蓄吗？"
-    },
-    {
-     "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
-     "link": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
-     "pubDate": "Fri, 18 Dec 2026 23:30:31 GMT",
-     "summary": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
-     "source": "Financial Times",
-     "zh": "押注马杜罗被捕的美国士兵在Polymarket交易案中被判有罪"
-    },
-    {
-     "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-     "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
-     "pubDate": "Fri, 18 Dec 2026 23:12:00 GMT",
-     "summary": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
-     "source": "MarketWatch",
-     "zh": "随着股票飙升将估值推至 2 万亿美元以上，Anthropic 现在处于稀有状态"
-    },
-    {
-     "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-     "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-     "pubDate": "Fri, 18 Dec 2026 22:13:40 GMT",
-     "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-     "source": "CNBC",
-     "zh": "Anthropic 飙升 12%，市值首次突破 2 万亿美元"
     }
    ]
   },
@@ -2502,7 +2542,7 @@
      "pubDate": "Fri, 18 Dec 2026 18:22:53 +0000",
      "summary": "The Live Science app is free to download, so give it a try now!",
      "source": "Live Science",
-     "zh": "使用我们的新应用程序随时随地获取您最喜欢的实时科学故事"
+     "zh": "使用我们的新应用程序随时随地获取您最喜爱的实时科学故事"
     },
     {
      "title": "White-tailed deer could help Rudolph pull Santa’s sleigh",
@@ -2670,7 +2710,7 @@
      "pubDate": "Wed, 16 Dec 2026 16:00:00 +0000",
      "summary": "A material made of lanthanum, scandium and hydrogen is superconducting at record-high temperatures, three teams report.",
      "source": "Science News",
-     "zh": "一种新型超导体在接近零摄氏度的温度下工作"
+     "zh": "一种新的超导体在接近零摄氏度的温度下工作"
     },
     {
      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",

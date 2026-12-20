@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/21 05:12:09",
+ "generated_at": "2026/12/21 05:31:15",
  "recent_days": 7,
  "industries": [
   {
@@ -434,6 +434,14 @@ window.INDUSTRY_DATA = {
      "zh": "Beyond Moore’s Law: The Emerging Architecture of AI Computing at IEDM 2026"
     },
     {
+     "title": "Worries About UMTS",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/worries-about-umts-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 14:22:24 +0000",
+     "summary": "30 years ago senior mobile phone executives were worrying about the problems ahead in creating a global standard out of the third generation digital mobile phone proposal UMTS. “To have […] The post Worries About UMTS appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Worries About UMTS"
+    },
+    {
      "title": "IVWorks’ selective regrowth technology enables GaN RF transistor with minimum NF below 0.2dB in Ka-band",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/ivworks-181226.shtml",
      "pubDate": "Fri, 18 Dec 2026 10:35:46 GMT",
@@ -458,44 +466,36 @@ window.INDUSTRY_DATA = {
      "zh": "IBM, IonQ Make the Case for Enterprise Quantum Computing"
     },
     {
-     "title": "The Backside of Future Chips Will Do More Than Deliver Power",
-     "link": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
-     "pubDate": "Thu, 17 Dec 2026 19:26:05 +0000",
-     "summary": "Today’s chips are getting congested. So why not flip the wafer over, and double the available area? This week at the IEEE International Electron Devices Meeting in San Francisco, researchers discussed early research that shows the potential of this promising idea. For the past year, Intel Foundry ha",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "The Backside of Future Chips Will Do More Than Deliver Power"
+     "title": "DRAM spot price continues to fall",
+     "link": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:15:55 +0000",
+     "summary": "Overall demand has shown no improvement, leaving the market without buying support, said TrendForce yesterday. ‘Most suppliers have stopped quoting proactively to wait and see how conditions develop, resulting in […] The post DRAM spot price continues to fall appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "DRAM spot price continues to fall"
     },
     {
-     "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
-     "link": "https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai/",
-     "pubDate": "Thu, 17 Dec 2026 19:10:12 +0000",
-     "summary": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS. The post STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI"
+     "title": "Datacentre building boom to last through 2027",
+     "link": "https://www.electronicsweekly.com/news/business/data-centre-building-boom-to-last-through-2027-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:12:09 +0000",
+     "summary": "Q3 Datacentre Physical Infrastructure (DCPI) manufacturer revenues grew 39% YoY to $17.5 billion, says Dell’Oro, as demand for AI datacentre capacity shows no sign of softening. “Financial markets may be […] The post Datacentre building boom to last through 2027 appeared first on Electronics Weekly ",
+     "source": "Electronics Weekly",
+     "zh": "Datacentre building boom to last through 2027"
     },
     {
-     "title": "Micron and Wolfspeed announce $600m strategic collaboration",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/wolfspeed-micron-171226.shtml",
-     "pubDate": "Thu, 17 Dec 2026 18:22:30 GMT",
-     "summary": "Wolfspeed Inc of Durham, NC, USA — which makes silicon carbide (SiC) materials and power semiconductor devices — and Micron Technology Inc of Boise, ID, USA have announced a $600m strategic collaboration – including a $200m equity investment – to advance next-generation semiconductor technologies, a",
-     "source": "Semiconductor Today",
-     "zh": "Micron and Wolfspeed announce $600m strategic collaboration"
+     "title": "Navitas and  X-Fab to invest $100m in SiC by 2030",
+     "link": "https://www.electronicsweekly.com/news/business/navigate-and-x-fab-to-invest-100m-in-sic-by-2030-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:05:46 +0000",
+     "summary": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
+     "source": "Electronics Weekly",
+     "zh": "Navitas and  X-Fab to invest $100m in SiC by 2030"
     },
     {
-     "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
-     "link": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
-     "pubDate": "Thu, 17 Dec 2026 15:30:09 +0000",
-     "summary": "Nordic CEO said that edge AI will come to every device. The wireless MCU company is adding NPU capabilities to all its product lines. The post Nordic Plugs Into Edge AI’s Silent Revolution appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Nordic Plugs Into Edge AI’s Silent Revolution"
-    },
-    {
-     "title": "Could Hardwired Hardware Pause Frontier AI Development?",
-     "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
-     "pubDate": "Thu, 17 Dec 2026 14:00:01 +0000",
-     "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry lead",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "Could Hardwired Hardware Pause Frontier AI Development?"
+     "title": "Eicedriver 650V half-bridge gate driver ICs",
+     "link": "https://www.electronicsweekly.com/news/products/eicedriver-650v-half-bridge-gate-driver-ics-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:03:22 +0000",
+     "summary": "Infineon has introduced two EiceDRIVER 650V half-bridge gate driver ICs for IGBTs, silicon MOSFETs and CoolSiC MOSFETs. The devices are the industry’s first 650V half-bridge gate driver ICs to integrate […] The post Eicedriver 650V half-bridge gate driver ICs appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Eicedriver 650V half-bridge gate driver ICs"
     }
    ]
   },
@@ -1013,17 +1013,17 @@ window.INDUSTRY_DATA = {
      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
      "link": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
      "pubDate": "Fri, 18 Dec 2026 11:12:41 -0500",
-     "summary": "The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
+     "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
      "source": "Utility Dive",
      "zh": "New York, other states sue Trump administration over $1.22B offshore wind buyback"
     },
     {
-     "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
+     "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
      "link": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
      "pubDate": "Fri, 18 Dec 2026 10:13:01 -0500",
-     "summary": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Backed by Google, it&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
+     "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
      "source": "Utility Dive",
-     "zh": "Construction begins on large gas plant with carbon capture, possibly a US first"
+     "zh": "Construction begins on large gas plant with carbon capture, possibly a first in the US"
     },
     {
      "title": "Manufacturing round-up: Midsummer equipment order, SolarMax manufacturing plant and Mission Solar, Tongwei new modules",
@@ -1346,12 +1346,12 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)"
     },
     {
-     "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
+     "title": "Starship Flight 16 Scrubs First Attempt due to Ground Side Issue",
      "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
      "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
-     "summary": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch… The post Starship Flight 16 set for launch with double catch attempt at Starbase appeared first on NASASpaceFlight.com .",
+     "summary": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch… The post Starship Flight 16 Scrubs First Attempt due to Ground Side Issue appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 set for launch with double catch attempt at Starbase"
+     "zh": "Starship Flight 16 Scrubs First Attempt due to Ground Side Issue"
     },
     {
      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
@@ -1754,12 +1754,12 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "Backlash to Anthropic&apos;s LLM pretraining research block, which exempts its own models: critics say it stifles competition and open science, harms AI safety, more (Tejas Kumar/Tejas&apos;s Blog)",
+     "title": "Backlash to Anthropic&apos;s LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas&apos;s Blog)",
      "link": "https://www.techmeme.com/261220/p18#a261220p18",
      "pubDate": "Sun, 20 Dec 2026 16:05:01 -0500",
-     "summary": "Tejas Kumar / Tejas's Blog : Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition and open science, harms AI safety, more &nbsp; &mdash;&nbsp; On 18 December 2026, Anthropic announced that its next Claude Opus model will block work ",
+     "summary": "Tejas Kumar / Tejas's Blog : Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more &nbsp; &mdash;&nbsp; On 18 December 2026, Anthropic announced that its next Claude Opus model will block work on ",
      "source": "Techmeme",
-     "zh": "Backlash to Anthropic&apos;s LLM pretraining research block, which exempts its own models: critics say it stifles competition and open science, harms AI safety, more (Tejas Kumar/Tejas&apos;s Blog)"
+     "zh": "Backlash to Anthropic&apos;s LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas&apos;s Blog)"
     },
     {
      "title": "Analysis: China&apos;s Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts (SemiAnalysis)",
@@ -1773,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
      "pubDate": "Sun, 20 Dec 2026 19:52:05 +0000",
-     "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 57 # Comments: 13",
+     "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 65 # Comments: 16",
      "source": "Hacker News",
      "zh": "I Got a Live Feed of Everyone's Gemini Chat Titles"
     },
@@ -1805,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "3FS: High Performance Distributed Filesystem",
      "link": "https://github.com/deepseek-ai/3fs",
      "pubDate": "Sun, 20 Dec 2026 18:22:56 +0000",
-     "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 168 # Comments: 36",
+     "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 176 # Comments: 40",
      "source": "Hacker News",
      "zh": "3FS: High Performance Distributed Filesystem"
     },
@@ -1813,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "A 17 year old macOS bug",
      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
      "pubDate": "Sun, 20 Dec 2026 18:11:16 +0000",
-     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 82 # Comments: 9",
+     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 87 # Comments: 12",
      "source": "Hacker News",
      "zh": "A 17 year old macOS bug"
     },
@@ -1821,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
      "link": "https://luxir.org/",
      "pubDate": "Sun, 20 Dec 2026 17:54:24 +0000",
-     "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 53 # Comments: 7",
+     "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 60 # Comments: 10",
      "source": "Hacker News",
      "zh": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine"
     },
@@ -1837,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "Lode Runner 2099 (now with online vs/coop play)",
      "link": "https://loderunner2099.techpique.com",
      "pubDate": "Sun, 20 Dec 2026 17:41:43 +0000",
-     "summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 33 # Comments: 11",
+     "summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 35 # Comments: 11",
      "source": "Hacker News",
      "zh": "Lode Runner 2099 (now with online vs/coop play)"
     },
@@ -1861,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
      "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
      "pubDate": "Sun, 20 Dec 2026 16:57:50 +0000",
-     "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 130 # Comments: 54",
+     "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 138 # Comments: 54",
      "source": "Hacker News",
      "zh": "Eating blueberries increases blood flow to brain regions linked to cognition"
     },
@@ -2001,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Google Antigravity now lets you create custom UI themes as free tier gets Remote Agents",
+     "link": "https://9to5google.com/2026/12/20/google-antigravity-custom-themes-remote-agents/",
+     "pubDate": "Sun, 20 Dec 2026 21:28:48 +0000",
+     "summary": "The latest release of Google Antigravity introduces custom UI themes, while free users now have access to Remote Agents. more…",
+     "source": "9to5Google",
+     "zh": "Google Antigravity now lets you create custom UI themes as free tier gets Remote Agents"
+    },
     {
      "title": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
      "link": "https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo/",
@@ -2232,14 +2240,6 @@ window.INDUSTRY_DATA = {
      "summary": "How to spot the warning signs of a pre-owned phone.",
      "source": "Android Authority",
      "zh": "Your new phone might not be as new as you think. Here’s how to check"
-    },
-    {
-     "title": "The best Android calendar app isn’t on the Play Store. Here’s how to install it",
-     "link": "https://www.androidauthority.com/best-android-calendar-app-not-on-play-store-3745874/",
-     "pubDate": "Sat, 19 Dec 2026 10:00:06 +0000",
-     "summary": "I tried over a dozen calendar apps before settling on MA Calendar. Here’s why I think it’s worth installing.",
-     "source": "Android Authority",
-     "zh": "The best Android calendar app isn’t on the Play Store. Here’s how to install it"
     }
    ]
   },
@@ -2250,60 +2250,60 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "特朗普：当年投票弹劾我的共和党议员已全部离开公职",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959941276.html",
+     "pubDate": "Mon, 21 Dec 2026 05:21:58 +0800",
+     "summary": "特朗普：当年投票弹劾我的共和党议员已全部离开公职。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "特朗普：当年投票弹劾我的共和党议员已全部离开公职"
+    },
+    {
+     "title": "伊朗称一艘油轮在霍尔木兹海峡以东触雷起火",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959941184.html",
+     "pubDate": "Mon, 21 Dec 2026 05:20:48 +0800",
+     "summary": "当地时间21日凌晨，伊朗军队海军表示，一艘油轮在关闭雷达系统的情况下，无视先前的警告，擅自进入了霍尔木兹海峡以东的限制区域，随后该油轮触雷起火。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "伊朗称一艘油轮在霍尔木兹海峡以东触雷起火"
+    },
+    {
+     "title": "沙特领导的联军表示，已拦截并摧毁胡塞武装向利雅得地区发射的一架无人机",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959941065.html",
+     "pubDate": "Mon, 21 Dec 2026 05:16:59 +0800",
+     "summary": "沙特领导的联军表示，已拦截并摧毁胡塞武装向利雅得地区发射的一架 无人机 。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "沙特领导的联军表示，已拦截并摧毁胡塞武装向利雅得地区发射的一架无人机"
+    },
+    {
+     "title": "贝森特抨击伊朗：把核野心置于民众取暖之上，天然气短缺已致学校停课、家庭断电",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959940966.html",
+     "pubDate": "Mon, 21 Dec 2026 05:16:59 +0800",
+     "summary": "美国财长贝森特周日在社交媒体平台发帖称，伊朗领导层将核野心和代理人战争置于民众需求之上，与此同时，日益恶化的 天然气 短缺正迫使全国多地学校停课、 电力 中断。贝森特分享了《华尔街日报》周四发表的一篇报道，该报道称，以色列3月对伊朗南帕尔斯气田的打击造成的破坏以及维修延误，导致冬季用气高峰期间 天然气 供应短缺11%。伊朗现任和前任能源官员表示，财政限制和官僚拖延阻碍了维修工作，而可用资金正被用于食品和能源补贴以及重新武装军队。据伊朗议会第90条委员会主席纳斯拉拉·佩吉曼法尔称，能源短缺在六个月内已导致伊朗损失约60万个就业岗位。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "贝森特抨击伊朗：把核野心置于民众取暖之上，天然气短缺已致学校停课、家庭断电"
+    },
+    {
+     "title": "马斯克：将星舰发射推迟到明天",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959940812.html",
+     "pubDate": "Mon, 21 Dec 2026 05:09:18 +0800",
+     "summary": "马斯克：将星舰发射推迟到明天。今天出现若干问题，包括天气存疑、部分船只过于靠近飞行路径以及发射台故障，因此推后日期是审慎之举。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "马斯克：将星舰发射推迟到明天"
+    },
+    {
+     "title": "马斯克：将星舰发射推迟至明天",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959940655.html",
+     "pubDate": "Mon, 21 Dec 2026 05:07:25 +0800",
+     "summary": "马斯克：将星舰发射推迟至明天。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "马斯克：将星舰发射推迟至明天"
+    },
+    {
      "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
      "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
      "pubDate": "Sun, 20 Dec 2026 21:03:41 GMT",
      "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
      "source": "CNBC",
      "zh": "SpaceX aborts test flight of Starship, largest rocket ever flown"
-    },
-    {
-     "title": "伊朗副外长：伊朗不会允许军舰和军事装备通过霍尔木兹海峡",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959940530.html",
-     "pubDate": "Mon, 21 Dec 2026 05:03:19 +0800",
-     "summary": "伊朗副外长：伊朗不会允许军舰和军事装备通过霍尔木兹海峡，德黑兰正在霍尔木兹海峡采取预防性措施，以维护国家安全。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "伊朗副外长：伊朗不会允许军舰和军事装备通过霍尔木兹海峡"
-    },
-    {
-     "title": "巴林国防军：美国中央司令部司令布拉德·库珀会见了巴林国王",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959940471.html",
-     "pubDate": "Mon, 21 Dec 2026 05:02:00 +0800",
-     "summary": "巴林国防军：美国中央司令部司令布拉德·库珀会见了巴林国王。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "巴林国防军：美国中央司令部司令布拉德·库珀会见了巴林国王"
-    },
-    {
-     "title": "哥伦比亚中西部发生武装袭击致8死5伤",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959940251.html",
-     "pubDate": "Mon, 21 Dec 2026 04:57:18 +0800",
-     "summary": "哥伦比亚中西部里萨拉尔达省省长胡安·迭戈·帕蒂尼奥20日在社交媒体证实，该省金恰市当天发生一起武装袭击事件，造成8人死亡，其中包括两名未成年人。据当地媒体报道，袭击还造成5人受伤。 帕蒂尼奥表示，当局将悬赏最高5000万哥伦比亚比索（约合1.4万美元），征集有关此次袭击事件的线索。此外，当局将向事发地区增派军警人员，部署两支快速反应部队，里萨拉尔达省和卡尔达斯省将联合成立专门调查组。 据当地媒体20日报道，袭击发生于当天凌晨。事发时，数十人聚集在金恰市一条公路旁，多名武装人员乘车抵达后向人群开枪。伤者已被送往 医院 接受治疗。 目前，袭击者身份及作案动机尚不清楚。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "哥伦比亚中西部发生武装袭击致8死5伤"
-    },
-    {
-     "title": "SpaceX最早可能于（当地时间）周一再次尝试",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959940174.html",
-     "pubDate": "Mon, 21 Dec 2026 04:57:17 +0800",
-     "summary": "SpaceX 最早可能于（当地时间）周一再次尝试。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "SpaceX最早可能于（当地时间）周一再次尝试"
-    },
-    {
-     "title": "SpaceX：因恶劣天气推迟从德克萨斯州进行的第16次星舰发射",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959940029.html",
-     "pubDate": "Mon, 21 Dec 2026 04:57:17 +0800",
-     "summary": "SpaceX ：因恶劣天气推迟从德克萨斯州进行的第16次星舰发射。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "SpaceX：因恶劣天气推迟从德克萨斯州进行的第16次星舰发射"
-    },
-    {
-     "title": "SpaceX推迟星舰火箭发射尝试",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959939925.html",
-     "pubDate": "Mon, 21 Dec 2026 04:56:38 +0800",
-     "summary": "SpaceX 推迟星舰火箭发射尝试。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "SpaceX推迟星舰火箭发射尝试"
     },
     {
      "title": "SpaceX scrubs Starship Flight 16 after ground system propellant leak",
@@ -2482,12 +2482,12 @@ window.INDUSTRY_DATA = {
      "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
     },
     {
-     "title": "江淮汽车将立即启动尊界V800等车型召回 部分车型销售已受影响",
-     "link": "https://stock.eastmoney.com/news/11215,202612203959866533.html",
-     "pubDate": "Mon, 21 Dec 2026 00:26:00 +0800",
-     "summary": "12月19日， 江淮汽车 （600418）发布公告，公司已对相关制动踏板总成支架进行设计改进和试验验证，制定了尊界V800等车型的召回方案，将立即启动召回工作。公司就此次事件对相关方造成的影响致歉。 据工业和信息化部、中央网信办、市场监管总局2026年12月19日发布的调查通报，尊界V800制动踏板总成支架断裂的主要原因是，公司在同平台其他车型方案基础上修改制动踏板总成时，未充分评估结构变化对支架承载能力的影响，支架结构强度设计存在问题。 江淮汽车 初步评估，此次召回不会对公司当期经营业绩产生重大影响。相关事项已对公司部分车型销售产生一定影响，对经营业绩的具体影响以公司后续披露的定期报告为准。",
+     "title": "A股突发！广大特材董事长兼总经理徐卫明被取保候审",
+     "link": "https://stock.eastmoney.com/news/11134,202612203959874560.html",
+     "pubDate": "Mon, 21 Dec 2026 00:39:00 +0800",
+     "summary": "【导读】 广大特材 董事长兼总经理徐卫明因涉嫌内幕交易被取保候审 中国基金报记者夏天 12月20日晚间， 广大特材 （证券代码：688186）发布公告称，公司于12月19日收到公司实际控制人之一、董事长兼总经理徐卫明的通知， 徐卫明因涉嫌内幕交易案 ，常州市公安局对其出具了 《取保候审决定书》 ，期限自2026年12月18日起算。 对于上述事项， 广大特材 表示，截至公告披露日，徐卫明能够正常履职，公司日常经营运作正常，各项工作有序开展，公司及子公司各项生产经营情况正常， 公司控制权未发生变化 。 公司同时称，截至公告披露日，尚未收到相关机关对公司的任何调查或者配合调查文件，亦未知悉上述事项调",
      "source": "东方财富资讯",
-     "zh": "江淮汽车将立即启动尊界V800等车型召回 部分车型销售已受影响"
+     "zh": "A股突发！广大特材董事长兼总经理徐卫明被取保候审"
     }
    ]
   },

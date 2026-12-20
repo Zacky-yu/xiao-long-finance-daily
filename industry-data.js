@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/20 11:31:57",
+ "generated_at": "2026/12/20 11:52:00",
  "recent_days": 7,
  "industries": [
   {
@@ -650,6 +650,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
+     "link": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/",
+     "pubDate": "Sun, 20 Dec 2026 03:47:11 +0000",
+     "summary": "Facing down a “critical” existential crisis, Volvo Cars is buying time by transferring control of two major manufacturing facilities to its Chinese partner, Geely, in a pair of restructuring deals valued at a combined $580 million. more…",
+     "source": "Electrek",
+     "zh": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival"
+    },
+    {
      "title": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
      "link": "https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/",
      "pubDate": "Sat, 19 Dec 2026 18:28:08 +0000",
@@ -728,14 +736,6 @@ window.INDUSTRY_DATA = {
      "summary": "On today’s snow-capped episode of Quick Charge , we check out Santa’s new, 800 hp Mercedes-Benz, ZET Scale’s plans to put 2,500 new Tesla electric semi trucks on the road, and talk about how to charge them with Greenlane CEO Patrick MacDonald-King. more…",
      "source": "Electrek",
      "zh": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane"
-    },
-    {
-     "title": "BMW drops another gas car as its Neue Klasse EVs roll out",
-     "link": "https://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/",
-     "pubDate": "Fri, 18 Dec 2026 21:41:20 +0000",
-     "summary": "BMW is making more changes to its lineup as it prepares for a new generation of vehicles, with another gas-powered model now being phased out. more…",
-     "source": "Electrek",
-     "zh": "BMW drops another gas car as its Neue Klasse EVs roll out"
     },
     {
      "title": "Stellantis Is In Trouble. What Happens Next?",
@@ -850,6 +850,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "XPENG P7: An Almost Perfect EV That US Politicians Won’t Let You Buy",
+     "link": "https://cleantechnica.com/2026/12/19/xpeng-p7-an-almost-perfect-ev-that-us-politicians-wont-let-you-buy/",
+     "pubDate": "Sun, 20 Dec 2026 03:41:16 +0000",
+     "summary": "At Auto Guangzhou, XPENG announced that the next P7 is coming to Europe. A few days prior, I had a chance to drive it. I had previously driven the P7 in Beijing, but the most recent drive reinforced my initial impressions and made me want it even more. Starting ... [continued] The post XPENG P7: An ",
+     "source": "CleanTechnica",
+     "zh": "XPENG P7: An Almost Perfect EV That US Politicians Won’t Let You Buy"
+    },
+    {
      "title": "Hyundai Motor Group to Donate Battery Research Equipment to Support Joint Research at IIT Bombay and IIT Madras",
      "link": "https://cleantechnica.com/2026/12/19/hyundai-motor-group-to-donate-battery-research-equipment-to-support-joint-research-at-iit-bombay-and-iit-madras/",
      "pubDate": "Sun, 20 Dec 2026 02:41:20 +0000",
@@ -928,14 +936,6 @@ window.INDUSTRY_DATA = {
      "summary": "Next-generation sailing technology leverages wind power to cut carbon emissions from cargo ships. The post Diptyque Is Just The Tip Of The Wind Power Iceberg appeared first on CleanTechnica .",
      "source": "CleanTechnica",
      "zh": "Diptyque Is Just The Tip Of The Wind Power Iceberg"
-    },
-    {
-     "title": "Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth.",
-     "link": "https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth/",
-     "pubDate": "Sat, 19 Dec 2026 14:45:32 +0000",
-     "summary": "Japan is preparing a satellite experiment that may recover milliwatts of solar electricity on the ground. In the first eleven months of 2026, the country also curtailed 2.5 TWh of solar generation available from panels already installed on Earth. Reuters reported the curtailment on December 17, just",
-     "source": "CleanTechnica",
-     "zh": "Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth."
     },
     {
      "title": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
@@ -1346,12 +1346,28 @@ window.INDUSTRY_DATA = {
      "zh": "Doomsday is here! 5 sci-fi movies where the world actually does end"
     },
     {
-     "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
-     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A"
+     "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+     "pubDate": "Sat, 19 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 19 – Pinhole Panorama Solargraph"
+    },
+    {
+     "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+     "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+     "pubDate": "Sat, 19 Dec 2026 03:21:02 +0000",
+     "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and lan",
+     "source": "NASA",
+     "zh": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data"
+    },
+    {
+     "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+     "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+     "pubDate": "Fri, 18 Dec 2026 23:22:21 +0000",
+     "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space",
+     "source": "NASA",
+     "zh": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released"
     },
     {
      "title": "SpaceX launches Amazon Leo satellites from Florida",
@@ -1360,6 +1376,30 @@ window.INDUSTRY_DATA = {
      "summary": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station occurred at 6:18 a.m. EST (1118 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches Amazon Leo satellites from Florida"
+    },
+    {
+     "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+     "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+     "pubDate": "Fri, 18 Dec 2026 20:21:49 +0000",
+     "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies ",
+     "source": "NASA",
+     "zh": "NASA-Supported Mission to Test Cryogenic Propellant Technologies"
+    },
+    {
+     "title": "NASA Takes Quantum Communications to Skies",
+     "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+     "pubDate": "Fri, 18 Dec 2026 19:22:10 +0000",
+     "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an init",
+     "source": "NASA",
+     "zh": "NASA Takes Quantum Communications to Skies"
+    },
+    {
+     "title": "Space Station Festivities",
+     "link": "https://www.nasa.gov/image-article/space-station-festivities/",
+     "pubDate": "Fri, 18 Dec 2026 17:10:13 +0000",
+     "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
+     "source": "NASA",
+     "zh": "Space Station Festivities"
     },
     {
      "title": "LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’",
@@ -1410,22 +1450,6 @@ window.INDUSTRY_DATA = {
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     },
     {
-     "title": "Weather further delays Ariane 6 launch with MetOp-SGB1",
-     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
-     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
-     "summary": "Arianespace’s Ariane 6 launch with EUMETSAT’s MetOp-SGB1 weather satellite has been delayed until at least… The post Weather further delays Ariane 6 launch with MetOp-SGB1 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Weather further delays Ariane 6 launch with MetOp-SGB1"
-    },
-    {
-     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
-     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
-     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
-     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
-    },
-    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1466,14 +1490,6 @@ window.INDUSTRY_DATA = {
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
     },
     {
-     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
-     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
-     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
-     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
-    },
-    {
      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
      "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
@@ -1506,14 +1522,6 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
     },
     {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "pubDate": "Mon, 14 Dec 2026 22:58:33 +0000",
-     "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week"
-    },
-    {
      "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
      "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
      "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
@@ -1528,14 +1536,6 @@ window.INDUSTRY_DATA = {
      "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
-    },
-    {
-     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
-     "link": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
-     "pubDate": "Sun, 13 Dec 2026 13:23:52 +0000",
-     "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC"
     }
    ]
   },
@@ -1754,6 +1754,54 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？",
+     "link": "https://www.tmtpost.com/8246629.html",
+     "pubDate": "Sun, 20 Dec 2026 11:39:18 +0800",
+     "summary": "一心三用，边听边看边说",
+     "source": "钛媒体",
+     "zh": "连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？"
+    },
+    {
+     "title": "沙特阿联酋本地钱包接入后结算周期拉长到21天，问题出在哪？",
+     "link": "https://www.baijing.cn/question/639544",
+     "pubDate": "Sun, 20 Dec 2026 03:30:49 +0000",
+     "summary": "我们做中东（沙特/阿联酋）游戏充值，月流水约80万美元，刚起量阶段。接入STC Pay和Careem Pay后，本地钱包支付成功率比信用卡高约12%，但结算周期从7天拉长到21天，部分订单还因风控被挂起。已试过拆小额分批结算、换用当地收单服务商，卡在钱包方对退款和拒付的核销规则不透明，回款时效始终压不下来。想判断：继续用本地钱包吃转化，还是切回信用卡通道保现金流？",
+     "source": "白鲸出海",
+     "zh": "沙特阿联酋本地钱包接入后结算周期拉长到21天，问题出在哪？"
+    },
+    {
+     "title": "网易《逆水寒》手游官宣携手成家班，把伞作为武器带进游戏",
+     "link": "https://www.ithome.com/1/044/689.htm",
+     "pubDate": "Sun, 20 Dec 2026 03:29:21 GMT",
+     "summary": "IT之家 12 月 20 日消息，网易《逆水寒》手游跨年版本将于 12 月 25 日正式开启，官方日前预热， 香港电影金像奖最佳动作设计得主苏杭，携传奇成家班 ，出任《逆水寒》年度特邀动作指导。 由成龙创立的传奇成家班，曾多次斩获香港电影金像奖。第七代传人苏杭曾凭借电影《捕风追影》摘得金像奖最佳动作设计，后又亲自操刀动画电影《八仙！》的“神仙打架”。 这一次，他们将把大银幕上的功夫带入《逆水寒》手游。12 月 25 日，双方合作第一弹 —— 承影伞 ，率先登场。 苏杭携成家班亲自操刀动作设计与动态捕捉，带来专属的无念门伞法。“身法如行云舒卷，出招似骤雨连珠。既有举重若轻的潇洒，亦有一气呵成的凌",
+     "source": "IT之家",
+     "zh": "网易《逆水寒》手游官宣携手成家班，把伞作为武器带进游戏"
+    },
+    {
+     "title": "“理解公司难处，我们也要生活”，美特斯邦威员工爆料欠薪数月、补偿打折",
+     "link": "https://www.huxiu.com/article/4915034.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 11:26:57 +0800",
+     "summary": "本文来自微信公众号： 大橘财经 ，作者：周琦 “从5月份开始，公司就按2400多元的最低工资标准发放工资，公积金也没有正常缴纳。” 12月18日，美特斯邦威总部离职员工陈浩（化名）向观察者网反映，由于工资无法满足生活所需，他选择在10月16日离职。 离职约一个月后，公司结清了此前的工资，但10月份的工资至今仍未结算。 “HR说流程在老板那边，还没有批。”陈浩还称，部分在职员工目前也按照上述标准领取工资。 他的经历并非个例。 近日，多名美邦员工向观察者网反映，公司部分后台员工经历了工资延迟发放、未足额发放等情况。与此同时，一些员工被约谈“优化”，但对补偿金额和支付时间存在异议。 此外，还有供应商",
+     "source": "虎嗅",
+     "zh": "“理解公司难处，我们也要生活”，美特斯邦威员工爆料欠薪数月、补偿打折"
+    },
+    {
+     "title": "2027年，为什么会成为企业严审AI预算的元年？",
+     "link": "https://www.huxiu.com/article/4915026.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 11:25:00 +0800",
+     "summary": "本文来自微信公众号： AGI 2050 ，编译：AGI 2050，原文标题：《估值 2000 亿美金 Stripe 创始人兄弟深度访谈：为什么 2027 年会成为企业严审 AI 预算的元年？》，头图来自：AI生成 过去两年，全球企业对待AI的心态几乎高度一致：生怕投入太少而掉队，甚至在内部比拼Token消耗量。但进入2027年，这场粗放式撒钱周期可能即将迎来转折点。 做出这一判断的，是全球支付基础设施巨头Stripe的两位创始人&mdash;&mdash;首席执行官帕特里克&middot;科里森 （Patrick Collison） 与总裁约翰&middot;科里森 （John Colliso",
+     "source": "虎嗅",
+     "zh": "2027年，为什么会成为企业严审AI预算的元年？"
+    },
+    {
+     "title": "再传尚界将退出鸿蒙智行，微博 CEO 王高飞在线吃瓜",
+     "link": "https://www.ithome.com/1/044/688.htm",
+     "pubDate": "Sun, 20 Dec 2026 03:22:57 GMT",
+     "summary": "IT之家 12 月 20 日消息，据博主 @影总聊智驾 透露， 尚界将退出鸿蒙智行 。博主 @DONG察万象 发文，称上汽加入鸿蒙智行搞尚界，是为了向华为学习如何把 IPD 流程植入造车全过程，并不完全为销量。他认为：“ 上汽跟华为也磨合了一两年，该学的也学到位了，差不多也可以考虑退出了。 ” 随后，微博 CEO 王高飞转发并参与了该讨论： 倒也不是～～这个模式跟“东方甄选”或者“交个朋友”是类似的，大家对 xx 甄选的信任度高于厂家， 一个是相信甄选选品，一个是相信甄选的服务 —— 鸿蒙智行定位产品定义和渠道也是类似 —— 但如果 xx 甄选的货出了质量问题（低概率不代表永远为 0），xx ",
+     "source": "IT之家",
+     "zh": "再传尚界将退出鸿蒙智行，微博 CEO 王高飞在线吃瓜"
+    },
+    {
      "title": "从董明珠到库里之歌、大黑哥，创始人IP为何重要？",
      "link": "https://www.huxiu.com/article/4915033.html?f=rss",
      "pubDate": "Sun, 20 Dec 2026 11:21:43 +0800",
@@ -1818,30 +1866,6 @@ window.INDUSTRY_DATA = {
      "zh": "尚未完成的世界"
     },
     {
-     "title": "把活青蛙丢进牛奶桶：没有冰箱的年代，人类都有哪些保鲜邪修？",
-     "link": "https://www.huxiu.com/article/4915027.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 10:58:29 +0800",
-     "summary": "本文来自微信公众号： 果壳 ，作者：九九，编辑：十字星 牛奶应该怎么保存？ 在今天，这个问题几乎不需要思考：放进冰箱就行。但在冰箱发明之前，人类为了让食物多保存几天，可谓是用尽手段，有些甚至足以称得上邪修了。 奶桶里的活体抗生素 对于牛奶的保存方法，俄罗斯及北欧一带的古人们给出的答案是——放只青蛙。这可不是在制作奶蛙，他们放入俄罗斯棕蛙（普通林蛙，Rana temporaria）是真的为了延缓变质。 2012年底发表的一项研究为这个古老习俗提供了一种可能的科学解释，研究者从这种棕蛙的皮肤分泌物中鉴定出了76种肽，通过进一步测试发现，皮肤分泌物样品能够抑制金黄色葡萄球菌和沙门氏菌，达到一定浓度时",
-     "source": "虎嗅",
-     "zh": "把活青蛙丢进牛奶桶：没有冰箱的年代，人类都有哪些保鲜邪修？"
-    },
-    {
-     "title": "估值2000亿美金Stripe 创始人兄弟深度访谈：为什么2027年会成为企业严审AI 预算的元年？",
-     "link": "https://www.huxiu.com/article/4915026.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 10:58:28 +0800",
-     "summary": "本文来自微信公众号： AGI 2050 ，作者：AGI 2050，原文标题：《估值 2000 亿美金 Stripe 创始人兄弟深度访谈：为什么 2027 年会成为企业严审 AI 预算的元年？》 过去两年，全球企业对待AI的心态几乎高度一致：生怕投入太少而掉队，甚至在内部比拼Token消耗量。但进入2027年，这场粗放式撒钱周期可能即将迎来转折点。 做出这一判断的，是全球支付基础设施巨头Stripe的两位创始人——首席执行官帕特里克·科里森（Patrick Collison）与总裁约翰·科里森（John Collison）。这家据报道估值约2000亿美元的未上市企业，承接了全球约2%的GDP交易",
-     "source": "虎嗅",
-     "zh": "估值2000亿美金Stripe 创始人兄弟深度访谈：为什么2027年会成为企业严审AI 预算的元年？"
-    },
-    {
-     "title": "激怒整个行业的那句“只会跳舞”，恰恰暴露了Figure自己的软肋",
-     "link": "https://www.huxiu.com/article/4915023.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 10:54:47 +0800",
-     "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 一句狂言，半条真理，和一个尴尬的56%。 2026年11月16日，人形机器人公司Figure的创始人Brett Adcock在一档播客里，把整个中国机器人产业说成\"只会跳舞\"。他说，那些翻跟头、跳舞的演示机器人，和能干活的通用机器人\"能力完全背道而驰\"，实现这类演示的AI\"一个大四学生就能做\"；他顺手还踩了宇树——硬件\"像用胶带拼起来的\"。 海外研究中国供应链的专家Jeffrey Towson直接回怼：这是\"关于中国人形机器人最蠢的看法之一\"。 但如果你只看到\"傲慢\"这一层，就把这条新闻读浅了。真正值得看的不是这句话对不对，而是——他为了证",
-     "source": "虎嗅",
-     "zh": "激怒整个行业的那句“只会跳舞”，恰恰暴露了Figure自己的软肋"
-    },
-    {
      "title": "失效逾 5 年无人发现，Linux 内核拟移除过时的 BIOS 内存损坏检测功能",
      "link": "https://www.ithome.com/1/044/685.htm",
      "pubDate": "Sun, 20 Dec 2026 02:51:05 GMT",
@@ -1866,28 +1890,12 @@ window.INDUSTRY_DATA = {
      "zh": "曾退出 TGA 提名的《Megabonk》神秘开发者自曝真实身份，竟是四年未更新的知名游戏博主 Dani"
     },
     {
-     "title": "近期“好评如潮”：游戏《空战奇兵（皇牌空战）8：希孚之翼》上线免费试玩版",
-     "link": "https://www.ithome.com/1/044/683.htm",
-     "pubDate": "Sun, 20 Dec 2026 02:44:23 GMT",
-     "summary": "IT之家 12 月 20 日消息，万代南梦宫本周为今年 10 月初发布的飞行射击游戏《空战奇兵 8：希孚之翼》推出了试玩版 DEMO。 玩家可在多平台 免费体验该 作战役模式直到 \"CAMPAIGN\" MISSION 04 的初始部分内容 以及 \"CAMPAIGN TRAINING\" 的部分项目，无法体验在线游玩相关模式。试玩版中战役模式进度能够继承到商品版上。 《空战奇兵 8：希孚之翼》目前在 Steam 平台享受 7 折优惠，到手价 208.6 元人民币。 其在 Steam 平台当前的所有语言评测整体为“特别好评” ，近期所有语言评测整体为“好评如潮”。",
-     "source": "IT之家",
-     "zh": "近期“好评如潮”：游戏《空战奇兵（皇牌空战）8：希孚之翼》上线免费试玩版"
-    },
-    {
      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
      "pubDate": "Sun, 20 Dec 2026 02:44:21 +0000",
-     "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 11 # Comments: 3",
+     "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 21 # Comments: 7",
      "source": "Hacker News",
      "zh": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s"
-    },
-    {
-     "title": "国家安全部披露正牌官网也会藏“毒”，汇丰银行、宜家等 178 个机构官网被攻击者注入恶意代码",
-     "link": "https://www.ithome.com/1/044/682.htm",
-     "pubDate": "Sun, 20 Dec 2026 02:33:33 GMT",
-     "summary": "IT之家 12 月 20 日消息，据国家安全部披露，近日，有攻击者利用网站优化平台 Optimizely 的漏洞， 向 BBC、CNN、汇丰银行、Zoom、宜家等 178 个机构的官网注入了恶意代码 。 图源：Pexels 这些网站的服务器并未被攻破，但恶意脚本却随着网站正常调用的第三方服务，进入了用户的浏览器。链上交易记录显示， 攻击者的钱包已收到多笔加密货币 ，而有多少银行卡号和登录凭据流向攻击者的服务器，目前仍不得而知。 此次被波及的 178 个机构覆盖金融、科技、零售、传媒、航空、医疗等行业，相关网站的访问者遍布全球。用户只是像往常一样打开网页、复制地址、填写表单，财产和信息就可能在不",
-     "source": "IT之家",
-     "zh": "国家安全部披露正牌官网也会藏“毒”，汇丰银行、宜家等 178 个机构官网被攻击者注入恶意代码"
     },
     {
      "title": "南亚COD拒收率涨到38%，投流成本还能压得住吗？",
@@ -1901,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "Claudnt: A chatbot that refuses every request",
      "link": "https://www.daniellitt.com/research-preview/",
      "pubDate": "Sun, 20 Dec 2026 02:16:33 +0000",
-     "summary": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 104 # Comments: 17",
+     "summary": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 124 # Comments: 22",
      "source": "Hacker News",
      "zh": "Claudnt: A chatbot that refuses every request"
     },
@@ -1925,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
      "link": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
      "pubDate": "Sun, 20 Dec 2026 01:22:26 +0000",
-     "summary": "Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026 Comments URL: https://news.ycombinator.com/item?id=50972351 Points: 74 # Comments: 21",
+     "summary": "Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026 Comments URL: https://news.ycombinator.com/item?id=50972351 Points: 76 # Comments: 22",
      "source": "Hacker News",
      "zh": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ"
     },
@@ -1941,17 +1949,9 @@ window.INDUSTRY_DATA = {
      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
      "pubDate": "Sun, 20 Dec 2026 00:59:15 +0000",
-     "summary": "Article URL: https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 85 # Comments: 43",
+     "summary": "Article URL: https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 93 # Comments: 51",
      "source": "Hacker News",
      "zh": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q"
-    },
-    {
-     "title": "肯尼亚M-Pesa接入卡了3周，8人团队该怎么排期？",
-     "link": "https://www.baijing.cn/question/639538",
-     "pubDate": "Sun, 20 Dec 2026 00:57:37 +0000",
-     "summary": "我们8人团队做肯尼亚市场一款工具类App，刚上线3周，日活1.2万。接入M-Pesa时，用Daraja API做STK Push，测试环境跑通，但生产环境回调超时率约15%，财务对账每天要花2小时人工核对。已试过调超时阈值、加轮询补查，仍卡在回调稳定性和对账自动化。团队只有1个后端兼支付，排期已排到月底。按这个人力，是先补回调幂等和重试，还是先上对账自动化？",
-     "source": "白鲸出海",
-     "zh": "肯尼亚M-Pesa接入卡了3周，8人团队该怎么排期？"
     },
     {
      "title": "为什么汽车上的塑料件越来越多？",
@@ -1981,7 +1981,7 @@ window.INDUSTRY_DATA = {
      "title": "Finding a zero-day RCE in Zoom's custom video codec",
      "link": "https://mrbruh.com/zoom/#exploitation",
      "pubDate": "Sat, 19 Dec 2026 23:40:53 +0000",
-     "summary": "Article URL: https://mrbruh.com/zoom/#exploitation Comments URL: https://news.ycombinator.com/item?id=50971585 Points: 18 # Comments: 2",
+     "summary": "Article URL: https://mrbruh.com/zoom/#exploitation Comments URL: https://news.ycombinator.com/item?id=50971585 Points: 21 # Comments: 2",
      "source": "Hacker News",
      "zh": "Finding a zero-day RCE in Zoom's custom video codec"
     },
@@ -1989,7 +1989,7 @@ window.INDUSTRY_DATA = {
      "title": "Don't pay Claude API rates",
      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
      "pubDate": "Sat, 19 Dec 2026 22:47:07 +0000",
-     "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 503 # Comments: 236",
+     "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 520 # Comments: 244",
      "source": "Hacker News",
      "zh": "Don't pay Claude API rates"
     }
@@ -2250,6 +2250,46 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "价差最高10倍：揭开外卖“偷换主料”的三道障眼法",
+     "link": "https://finance.eastmoney.com/news/1350,202612203959818450.html",
+     "pubDate": "Sun, 20 Dec 2026 11:37:04 +0800",
+     "summary": "鸭肝冒充鹅肝，巴沙鱼顶替龙利鱼，鸭肉串冒充牛肉串 。上海市市场监督管理局(以下简称上海市市监局)近日公布第六批网络 餐饮 食品安全 专项治理典型案例，三起外卖“偷换主料”案件被集中曝光。记者深入采访办案人员和业内人士发现，原料之间的价差之大，足以让商家铤而走险；而这些商家下手时，挑的几乎都是经切配、调味、高温烹制后，原本特征足以被掩盖的食材。 “这类造假最迷惑人的地方在于，消费者点餐时，在外卖平台上可以看见菜品图片，却看不见原料。商家经一系列手段操作之后，普通消费者看品相、尝口感，很难分辨食材真伪。”参与案件查办的上海市市监局执法人员介绍说。 外卖乱象曝光：鸭肝冒充鹅肝，巴沙鱼顶替龙利鱼 上海",
+     "source": "东方财富股票",
+     "zh": "价差最高10倍：揭开外卖“偷换主料”的三道障眼法"
+    },
+    {
+     "title": "蔚来李斌回应智驾收费话题：本质是一种商业决策和商业取舍",
+     "link": "https://finance.eastmoney.com/news/11231,202612203959818545.html",
+     "pubDate": "Sun, 20 Dec 2026 11:36:00 +0800",
+     "summary": "在NIO DAY 2026媒体沟通会上， 蔚来 李斌回应“智驾收费”话题。他认为，这个问题本身是一种商业决策；智驾收费是否包含在车价内，是不同的商业取舍。“就像去 电信运营商 开户手机卡，按需使用可能是更好的方式。这种模式可以让车企的研发团队和后续维护更有保障。” （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "蔚来李斌回应智驾收费话题：本质是一种商业决策和商业取舍"
+    },
+    {
+     "title": "Anthropic CEO阿莫迪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+     "link": "https://hk.eastmoney.com/news/11617,202612203959818194.html",
+     "pubDate": "Sun, 20 Dec 2026 11:31:20 +0800",
+     "summary": "「我原本可以靠Mythos大赚特赚、碾压竞争对手，但 Anthropic 选择了不这么做。」 至少，Dario他自己是这么说的。 就在刚刚， $ Anthropic (ANT.US)$ CEO Dario接受了著名科技博主Cleo Abram长达一小时的专访，谈及 Anthropic 的竞争策略、下一代模型研发进展，以及近期备受关注的AI破解密码学事件。 △《Big New Announcement with Anthropic's Dario Amodei》视频播客截图 信息量不小： 如果始终无法解决安全问题，那就不训新模型了，继续卖现有模型。 自从Anthropic坐上行业第一的位置，Op",
+     "source": "东方财富股票",
+     "zh": "Anthropic CEO阿莫迪：本可血洗AI圈但我忍住了，少赚数十亿美元"
+    },
+    {
+     "title": "受供气、污水处理等公共工程交付延后影响，柳药集团中成药生产项目延期一年：进度完成57.14%，部分生产线完成调试，预计明年实现部分投产",
+     "link": "https://finance.eastmoney.com/news/11215,202612203959818371.html",
+     "pubDate": "Sun, 20 Dec 2026 11:30:35 +0800",
+     "summary": "12月18日晚间，广西 柳药集团 股份有限公司（以下简称“ 柳药集团 ”或“公司”）发布关于部分募集资金投资项目延期的公告。公告显示，公司于当日召开第六届董事会第五次会议，审议通过部分募集资金投资项目延期议案，将“玉林中药产业园项目二期之中成药生产项目”达到预定可使用状态日期 由2026年12月延期至2027年12月 。截至2026年11月30日，该项目调整后拟投入募集资金6925.72万元，累计投入3957.52万元， 投入进度57.14% 。公司表示，项目受厂区供气、污水处理等公共工程交付延后影响，目前部分生产线已完成安装调试，正在开展GMP符合性认证，预计明年可实现部分投产。 公告披露，",
+     "source": "东方财富股票",
+     "zh": "受供气、污水处理等公共工程交付延后影响，柳药集团中成药生产项目延期一年：进度完成57.14%，部分生产线完成调试，预计明年实现部分投产"
+    },
+    {
+     "title": "苹果招聘Siri智能体建模工程师，正构建下一代智能体",
+     "link": "https://finance.eastmoney.com/news/11228,202612203959818271.html",
+     "pubDate": "Sun, 20 Dec 2026 11:30:12 +0800",
+     "summary": "新京报 贝壳 财经讯 苹果 位于美国加利福尼亚州库比蒂诺的Siri团队12月19日发布一则招聘信息，其正在寻求“机器学习研究工程师：Siri智能体建模”(Machine Learning Research Engineer, Siri Agent Modeling)。 苹果 发布的招聘信息显示， 苹果 的Siri团队正在构建下一代智能体（Agents）。其正在寻找喜欢跨越整个机器学习生命周期的通才工程师。工作内容包括：一是训练与微调，专门针对智能体行为设计并训练逻辑学习模型；二是性能与优化，掌握模型优化的艺术，设计并实现新颖的上下文和适配器策略，在设备端部署的严格限制下，使模型更快、更智能；三",
+     "source": "东方财富股票",
+     "zh": "苹果招聘Siri智能体建模工程师，正构建下一代智能体"
+    },
+    {
      "title": "“是时候抛弃Claude了！”Anthropic“对外封禁预训练，只供内部”引众怒",
      "link": "https://wallstreetcn.com/articles/3788522",
      "pubDate": "Sun, 20 Dec 2026 11:27:01 +0800",
@@ -2260,49 +2300,17 @@ window.INDUSTRY_DATA = {
     {
      "title": "长安汽车32亿出售阿维塔股权再按暂停键 知情人士：延期到2027年",
      "link": "https://finance.eastmoney.com/news/1354,202612203959817672.html",
-     "pubDate": "Sun, 20 Dec 2026 11:20:42 +0800",
+     "pubDate": "Sun, 20 Dec 2026 11:26:42 +0800",
      "summary": "在阿维塔冲击港股上市的关键时间， 长安汽车 计划转让阿维塔10%股权，如今再生变故。 18日，知情人向中新经纬透露， 长安汽车 或将主动暂缓阿维塔10%股权项目，原因可能是战略考量，也有可能是年底时间节点紧张，与战略投资人协商后拟延到2027年交易。 股权转让 延期至2027年 这笔转让从今年11月12日启动。彼时， 长安汽车 通过上海联合产权交易所公开挂牌，拟转让所持阿维塔30651.4667万股股份，占阿维塔总股本的10%，挂牌底价为 31.828亿元 ，原定披露日期截至12月10日。 按照这一价格计算，阿维塔整体估值约 318.28亿元 。据阿维塔招股书，长安 汽车 持有其股权约40.9",
      "source": "东方财富股票",
      "zh": "长安汽车32亿出售阿维塔股权再按暂停键 知情人士：延期到2027年"
-    },
-    {
-     "title": "中药行业：行情退潮，资质上场",
-     "link": "https://finance.eastmoney.com/news/11215,202612203959816646.html",
-     "pubDate": "Sun, 20 Dec 2026 11:19:16 +0800",
-     "summary": "在 DRG/DIP 支付改革约束临床用药和医药反腐压缩“带金销售”空间的倒逼之下，跟随政策指引，从“量增”走向“质升”，成了企业未来五年穿越周期的关键。 2026年的中药行业，政策出台节奏明显快于往年，而且覆盖了从顶层设计到支付落地的多个环节。 顶层设计层面，1月30日八部门联合印发 《中药工业高质量发展实施方案（2026—2030年）》 ，把优质优价、GAP基地（中药材种植养殖基地）、守正创新中心写进五年框架，这是全年政策的总纲；法规标准层面，《中医药传统知识保护条例》11月发布、2027年起施行；中药审评审批优化、中药注射剂上市后评价等文件也在年底集中落地；支付与地方配套层面，云南取消配方",
-     "source": "东方财富股票",
-     "zh": "中药行业：行情退潮，资质上场"
-    },
-    {
-     "title": "一组数据感受中国经济稳健前行的底气",
-     "link": "https://finance.eastmoney.com/news/1352,202612203959817174.html",
-     "pubDate": "Sun, 20 Dec 2026 11:16:01 +0800",
-     "summary": "本周 多领域发布最新数据 快递 业务规模持续走高、能源保供底气足 “增长”“新高”成关键词 一组数据 感受中国经济稳健前行的底气与信心 （文章来源：央视新闻客户端）",
-     "source": "东方财富股票",
-     "zh": "一组数据感受中国经济稳健前行的底气"
-    },
-    {
-     "title": "7400多万亩高标准农田建设任务加快推进",
-     "link": "https://finance.eastmoney.com/news/1355,202612203959816875.html",
-     "pubDate": "Sun, 20 Dec 2026 11:16:01 +0800",
-     "summary": "建设高标准农田是巩固和提高粮食生产能力、保障国家粮食安全的关键举措。眼下正值冬季施工窗口期，我国高标准农田建设正加快推进。 今年，我国 7400多万亩 高标准农田建设任务中， 超过七成安排在粮食主产区 ，建设布局进一步优化。 水稻主产区湖南今年计划投入中央和省级财政资金 99.3亿元 ，开展高标准农田建设和改造。在汉寿县的项目区，激光自动找平推土机正在施工，通过旋转激光实时反馈，自动调节推土铲升降，田面平整精度小于2厘米。 湖南省汉寿县农业农村局副局长刘光新：通过实施高标准农田建设之后，我们的小田变成了大田，农业机械化覆盖率是百分之百，耕地地力明显提升。 面对多发频发的极端天气，主产区把重心放",
-     "source": "东方财富股票",
-     "zh": "7400多万亩高标准农田建设任务加快推进"
-    },
-    {
-     "title": "韩文秀：关注就业结构性矛盾 加强对人工智能就业影响监测应对",
-     "link": "https://finance.eastmoney.com/news/1352,202612203959816458.html",
-     "pubDate": "Sun, 20 Dec 2026 11:15:42 +0800",
-     "summary": "第18届中国经济年会（2026—2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，这次中央经济工作会议将财政、货币、就业三大政策并列，充分体现了党中央高度重视解决群众就业问题，我国将充分发挥中小微企业和服务业吸纳就业的重要作用，同时，加强对 人工智能 就业影响的监测评估和有效应对。韩文秀介绍，明年高校毕业生等劳动力供给刚性增长，而市场招聘需求不足，特别是高质量就业岗位不多，就业结构性矛盾突出，要构建就业友好型发展方式，扩大就业容量，优化就业结构，促进高质量充分就业。要着力稳定高校毕业生、农民工等重点群体就业，加强对 人工智能 就业影响的监测评估和有效应对。",
-     "source": "东方财富股票",
-     "zh": "韩文秀：关注就业结构性矛盾 加强对人工智能就业影响监测应对"
     },
     {
      "title": "超300亿元项目踩下刹车 锂电投资逻辑彻底变了",
      "link": "https://stock.eastmoney.com/news/11134,202612203959816268.html",
      "pubDate": "Sun, 20 Dec 2026 11:13:44 +0800",
      "summary": "一笔笔动辄数十亿元的 锂 电投资，正踩下刹车，企业开始重新审视投资回报率。 道生天合 12月16日宣布重新论证 新能源 及动力 电池 用胶粘剂等项目，并将项目达到预定可使用状态的日期延长一年。12月15日， 璞泰来 公告再次延期年产10万吨负极项目。今年以来， 亿纬锂能 调减项目投资， 德方纳米 和 中科电气 终止大规模产能建设，项目调整已经涉及多个材料环节。 一批项目停下，另一批项目仍在加速。据新京报 贝壳 财经记者不完全统计，今年截至目前 锂 电行业终止或延期的扩产项目涉及的原规划投资合计 超过300亿元 。部分正极、负极项目收缩的同时，隔膜成为新增投资较集中的环节之一， 锂 电投资开始更",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "超300亿元项目踩下刹车 锂电投资逻辑彻底变了"
     },
     {
@@ -2312,6 +2320,14 @@ window.INDUSTRY_DATA = {
      "summary": "12月21日 - 12月27日当周重磅财经事件一览，以下均为北京时间： 美联储12月议息落地后，市场在年末流动性中加速定价。日本央行12月18日加息至1.5%、创1995年以来最高，全球紧缩节奏再进一步。美股在期权到期与逼空行情中震荡，英伟达全周涨约12%、标普半导体指数涨10.92%；高盛衍生品团队称本轮逼空“像熊市反弹”。下周，随着圣诞周交易日缩短、流动性趋薄，通胀读数与政策变量将被放大，定价进入新一轮验证周。 见闻财经日历提醒下周重点关注： 首先，圣诞周流动性收紧，“美联储最爱通胀指标”是核心变量，圣诞行情能开启吗？ 美国11月PCE物价指数12月23日公布，是美联储12月加息后首份通胀",
      "source": "华尔街见闻",
      "zh": "下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？"
+    },
+    {
+     "title": "近两百万人考试，想“躺平”在这个岗位上",
+     "link": "http://www.eeo.com.cn/2026/1220/1133199.shtml",
+     "pubDate": "Sun, 20 Dec 2026 11:11:00 +0800",
+     "summary": "看似能“躺平”的特性依然吸引了不同年龄层人的青睐：干不动流水线和工地活的农民工、家庭主妇以及年轻人。在小红书、抖音等平台，从曾经的白领、寻求再就业的中年人，到刚毕业的大学生、试图躺平的年轻人，很多人分享着自己转型成为消控员后的“养老式”职场生活。",
+     "source": "经济观察网",
+     "zh": "近两百万人考试，想“躺平”在这个岗位上"
     },
     {
      "title": "iShares iBonds Oct 2028 Term TIPS ETF declares quarterly distribution of $0.4079",
@@ -2418,14 +2434,6 @@ window.INDUSTRY_DATA = {
      "zh": "99%的人还活在过去！硅谷大佬长文刷屏“2027 AI10倍加速！”马斯克赞同"
     },
     {
-     "title": "下周别忘了打新！预期“高中签率”新股来了",
-     "link": "https://stock.eastmoney.com/news/11219,202612203959807139.html",
-     "pubDate": "Sun, 20 Dec 2026 09:37:19 +0800",
-     "summary": "【导读】下周2只新股可申购， 宇隆科技 发行股份总数排名年内第13位 A股打新投资者注意啦！ 根据目前发行安排，下周有2只新股可申购。 12月22日可申购深交所创业板新股 宇隆科技 ，12月23日可申购北交所新股 鑫巨宏 。 宇隆科技 此次发行的股份总数，排名2026年以来沪深两市新股第13位，即投资者申购宇隆科技， 中签概率较高 。 宇隆科技 ：国内显示用智能控制卡头部企业 宇隆科技的申购代码是 301698 ，发行价与发行市盈率均尚未披露，参考行业市盈率为52.19倍。 宇隆科技此次发行股份总数为1.29亿股，网上发行股份数量为1549万股。投资者参与网上申购宇隆科技，申购股份数量上限为1",
-     "source": "东方财富资讯",
-     "zh": "下周别忘了打新！预期“高中签率”新股来了"
-    },
-    {
      "title": "Senate passes farm bill allowing year-round E15 gasoline; Trump says he will sign",
      "link": "https://seekingalpha.com/news/4684807-senate-passes-farm-bill-allowing-year-round-e15-gasoline-trump-says-he-will-sign?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 19 Dec 2026 20:25:49 -0500",
@@ -2480,14 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
      "source": "MarketWatch",
      "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
-    },
-    {
-     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 21:30:00 GMT",
-     "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
-     "source": "MarketWatch",
-     "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
     }
    ]
   },

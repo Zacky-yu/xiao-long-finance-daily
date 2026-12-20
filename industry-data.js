@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/21 02:52:16",
+ "generated_at": "2026/12/21 02:59:59",
  "recent_days": 7,
  "industries": [
   {
@@ -32,6 +32,54 @@ window.INDUSTRY_DATA = {
      "summary": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into",
      "source": "MarkTechPost",
      "zh": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra"
+    },
+    {
+     "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+     "link": "https://www.qbitai.com/2026/12/518200.html",
+     "pubDate": "Sun, 20 Dec 2026 13:21:15 +0000",
+     "summary": "模型与硬件的协同边界，正在被重新定义",
+     "source": "量子位",
+     "zh": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027"
+    },
+    {
+     "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+     "link": "https://www.qbitai.com/2026/12/518186.html",
+     "pubDate": "Sun, 20 Dec 2026 13:10:09 +0000",
+     "summary": "从算得更少转向硬件代价最小",
+     "source": "量子位",
+     "zh": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！"
+    },
+    {
+     "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+     "link": "https://www.qbitai.com/2026/12/518072.html",
+     "pubDate": "Sun, 20 Dec 2026 12:53:41 +0000",
+     "summary": "俄罗斯方块专治顶级AI",
+     "source": "量子位",
+     "zh": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车"
+    },
+    {
+     "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+     "link": "https://www.qbitai.com/2026/12/518024.html",
+     "pubDate": "Sun, 20 Dec 2026 12:47:42 +0000",
+     "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+     "source": "量子位",
+     "zh": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速"
+    },
+    {
+     "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+     "link": "https://www.qbitai.com/2026/12/518027.html",
+     "pubDate": "Sun, 20 Dec 2026 09:23:58 +0000",
+     "summary": "科学大模型正在突破人类感知极限",
+     "source": "量子位",
+     "zh": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027"
+    },
+    {
+     "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+     "link": "https://www.qbitai.com/2026/12/518025.html",
+     "pubDate": "Sun, 20 Dec 2026 09:19:59 +0000",
+     "summary": "一方客厅养一方机器人，专治买完吃灰",
+     "source": "量子位",
+     "zh": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手"
     },
     {
      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
@@ -98,22 +146,6 @@ window.INDUSTRY_DATA = {
      "zh": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour"
     },
     {
-     "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-     "link": "https://www.qbitai.com/2026/12/518011.html",
-     "pubDate": "Sat, 19 Dec 2026 15:59:08 +0000",
-     "summary": "想成为死前发财的游戏界梵高。",
-     "source": "量子位",
-     "zh": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈"
-    },
-    {
-     "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-     "link": "https://www.qbitai.com/2026/12/518009.html",
-     "pubDate": "Sat, 19 Dec 2026 15:56:44 +0000",
-     "summary": "没拍到的东西，也能被AI猜出来了！",
-     "source": "量子位",
-     "zh": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。"
-    },
-    {
      "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
      "link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
      "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
@@ -154,14 +186,6 @@ window.INDUSTRY_DATA = {
      "zh": "即梦首发“六边形战士”Seedance 2.6！死磕动作、画面和镜头控制"
     },
     {
-     "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
-     "link": "https://www.qbitai.com/2026/12/517999.html",
-     "pubDate": "Sat, 19 Dec 2026 07:39:59 +0000",
-     "summary": "",
-     "source": "量子位",
-     "zh": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元"
-    },
-    {
      "title": "告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，提速5.9倍、跨数据集全面领跑",
      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081636&idx=3&sn=1c1add7e9f9d85e1ac79d2edf52d4889",
      "pubDate": "Sat, 19 Dec 2026 14:30:00 +0800",
@@ -200,30 +224,6 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 编译 | 毕伟豪 编辑｜云鹏 智东西12月19日消息，刚刚，Meta正式发布Muse Glimmer 1.5，这是一款 拥有300亿参数的多模态稠密模型 ，重点强化了编程、Agent任务执行及多模态理解能力，支持超过100万Token的上下文窗口， 单张消费级显卡即可运行 。 ▲Muse Glimmer 1.5模型卡（图源：Huggingface） Meta首席AI官、超级智能实验室负责人Alexandr Wang下场为新模型宣传，直言Muse Glimmer 1.5在保持300亿参数架构不变的情况下实现了性能的大幅跃升，能够承担更复杂的编程任务，同时依然可以在消费级硬件上本地运行。 ",
      "source": "智东西",
      "zh": "30B！Meta开源新模型：一张显卡就能跑，智能体编程打赢Kimi K3.1 Pro"
-    },
-    {
-     "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
-     "link": "https://www.qbitai.com/2026/12/517993.html",
-     "pubDate": "Sat, 19 Dec 2026 00:48:24 +0000",
-     "summary": "从预测结构到设计功能，生命科学迎来关键跃迁",
-     "source": "量子位",
-     "zh": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027"
-    },
-    {
-     "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
-     "link": "https://www.qbitai.com/2026/12/517995.html",
-     "pubDate": "Sat, 19 Dec 2026 00:44:48 +0000",
-     "summary": "未来数学论文的价值更多体现在叙事上",
-     "source": "量子位",
-     "zh": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明"
-    },
-    {
-     "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-     "link": "https://www.qbitai.com/2026/12/517989.html",
-     "pubDate": "Sat, 19 Dec 2026 00:38:55 +0000",
-     "summary": "编程成本暴降30%",
-     "source": "量子位",
-     "zh": "刚刚，谷歌发布新一代Gemini：为并行开发而生"
     },
     {
      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -1754,6 +1754,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code&apos;s memory and CPU use by 40% each (Paul Sawers/The New Stack)",
+     "link": "https://www.techmeme.com/261220/p16#a261220p16",
+     "pubDate": "Sun, 20 Dec 2026 13:55:01 -0500",
+     "summary": "Paul Sawers / The New Stack : Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each &nbsp; &mdash;&nbsp; We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year,",
+     "source": "Techmeme",
+     "zh": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code&apos;s memory and CPU use by 40% each (Paul Sawers/The New Stack)"
+    },
+    {
      "title": "The underrated pleasures of an internet radio",
      "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
      "pubDate": "Sun, 20 Dec 2026 18:34:00 +0000",
@@ -1984,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "中国 39 所 985 顶尖高校中，绝大多数高校的研究生新生都超过本科新生。复旦大学 2026 级研究生新生 1 万 3664 人，约为本科新生 5100 人的 2.68 倍。浙江大学研究生新生 1 万 4236 人，本科新生 6748 人，研本比约 2.11 比 1；南京大学和北京航空航天大学的研究生新生人数，也分别是本科新生的约 2.16 倍和 2.32 倍。本研倒挂并非 2026 年特有的现象，但今年的不同之处在于：倒挂走出了研究型大学的小圈子，蔓延到了本科招生万人规模的综合大学。山东大学、吉林大学、四川大学、武汉大学等一向以本科规模见长的综合性大学，今年研究生新生集体超过本科生。高等教",
      "source": "Solidot",
      "zh": "大部分 985 高校研究生新生人数超过本科"
-    },
-    {
-     "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-     "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-     "pubDate": "Sun, 20 Dec 2026 12:05:36 +0000",
-     "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
-     "source": "Ars Technica",
-     "zh": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer."
     }
    ]
   },
@@ -2001,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "This common mistake could be eating gigabytes of your MacBook's storage",
+     "link": "https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/",
+     "pubDate": "Sun, 20 Dec 2026 18:45:00 +0000",
+     "summary": "Clear up some space by checking a storage category you might've overlooked.",
+     "source": "Engadget",
+     "zh": "This common mistake could be eating gigabytes of your MacBook's storage"
+    },
     {
      "title": "3 ways to reduce cord clutter in your car",
      "link": "https://www.engadget.com/2337875/car-cord-clutter-management-tips/",
@@ -2056,14 +2064,6 @@ window.INDUSTRY_DATA = {
      "summary": "iPhone Duo has been a wonderful phone to use , but that doesn’t mean it’s perfect. Hardware wise, I’m actually quite happy with it – except for a lack of face unlock on the inner display. On the software side of things, though, there’s a handful of things I’d like to see Apple improve on. more…",
      "source": "9to5Mac",
      "zh": "iPhone Duo: Three iPad-inspired improvements I’d like to see with iOS 28"
-    },
-    {
-     "title": "11 Gmail alternatives with better privacy protections",
-     "link": "https://www.engadget.com/2345102/gmail-alternatives-better-privacy-protections/",
-     "pubDate": "Sun, 20 Dec 2026 17:15:00 +0000",
-     "summary": "If you don't want your email to come at the expense of your privacy, give these alternative email services a look.",
-     "source": "Engadget",
-     "zh": "11 Gmail alternatives with better privacy protections"
     },
     {
      "title": "Google appears to finally be updating its 5-year-old Nest Cam with 2K, more",
@@ -2522,20 +2522,20 @@ window.INDUSTRY_DATA = {
      "zh": "NASA's Europa Clipper spacecraft snaps mesmerizing infrared views of Earth"
     },
     {
-     "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
-     "link": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
-     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
-     "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
-     "source": "Live Science",
-     "zh": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region."
-    },
-    {
      "title": "What do animals do before going to 'war'?",
      "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
      "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
      "summary": "Much like humans, animals' battle preparations are just as complex as the fighting itself.",
      "source": "Live Science",
      "zh": "What do animals do before going to 'war'?"
+    },
+    {
+     "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
+     "link": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
+     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
+     "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
+     "source": "Live Science",
+     "zh": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region."
     },
     {
      "title": "'Farting' comet does something never seen before",

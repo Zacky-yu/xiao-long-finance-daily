@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/21 05:52:09",
+ "generated_at": "2026/12/21 06:06:37",
  "recent_days": 7,
  "industries": [
   {
@@ -10,12 +10,12 @@ window.INDUSTRY_DATA = {
    "total": 16,
    "items": [
     {
-     "title": "‘Dune’ director says there’s ‘no AI in the film’",
+     "title": "‘Dune’ director says ‘there’s no AI in the film’",
      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
      "pubDate": "Sun, 20 Dec 2026 21:48:42 +0000",
      "summary": "\"If it replaces human creativity, then there's a problem.\"",
      "source": "TechCrunch AI",
-     "zh": "‘Dune’ director says there’s ‘no AI in the film’"
+     "zh": "‘Dune’ director says ‘there’s no AI in the film’"
     },
     {
      "title": "US Senate passes new chip export controls",
@@ -170,14 +170,6 @@ window.INDUSTRY_DATA = {
      "zh": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour"
     },
     {
-     "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
-     "link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
-     "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
-     "summary": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websites, analyzing data, managing notes, building apps, and generating videos.",
-     "source": "KDnuggets",
-     "zh": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing"
-    },
-    {
      "title": "NeurIPS'26 | 0标注数据，表格预测性能超越32 shot！",
      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750158&idx=3&sn=088cc9d0f8545a415d59668d27138902",
      "pubDate": "Sat, 19 Dec 2026 20:33:00 +0800",
@@ -248,6 +240,14 @@ window.INDUSTRY_DATA = {
      "summary": "Machine Intelligence",
      "source": "Google Research",
      "zh": "Why Europe’s search data sharing mandate puts users’ privacy at risk"
+    },
+    {
+     "title": "Mathematical proof discovery with Gemini",
+     "link": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+     "pubDate": "Fri, 18 Dec 2026 19:40:00 +0000",
+     "summary": "Algorithms & Theory",
+     "source": "Google Research",
+     "zh": "Mathematical proof discovery with Gemini"
     }
    ]
   },
@@ -850,6 +850,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "How the Hormuz Crisis Is Redrawing India’s Energy Map",
+     "link": "https://oilprice.com/Energy/Energy-General/How-the-Hormuz-Crisis-Is-Redrawing-Indias-Energy-Map.html",
+     "pubDate": "Sun, 20 Dec 2026 16:00:00 -0600",
+     "summary": "India, known for its strong refining industry, has long depended on imports from the Middle East for most of its liquefied natural gas (LNG). However, the war in Iran and the broader Middle East conflict have led India to rapidly diversify its energy imports over the last year. At the beginning, thi",
+     "source": "OilPrice",
+     "zh": "How the Hormuz Crisis Is Redrawing India’s Energy Map"
+    },
+    {
      "title": "Geothermal Can't Match Wind or Solar on Cost, So Why Is Everyone Piling In?",
      "link": "https://oilprice.com/Energy/Energy-General/Geothermal-Cant-Match-Wind-or-Solar-on-Cost-So-Why-Is-Everyone-Piling-In.html",
      "pubDate": "Sun, 20 Dec 2026 12:00:00 -0600",
@@ -928,14 +936,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Trump administration’s goal to “produce lasting American dominance in the global nuclear energy market” faces a major catch-22. As the nuclear power sector grows, so too does its demand for enriched nuclear fuel – nearly all of which comes from overseas. Finding ways to reduce reliance on intern",
      "source": "OilPrice",
      "zh": "MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further"
-    },
-    {
-     "title": "Sunlight Recycling Trick Could Dent China's Metals Grip",
-     "link": "https://oilprice.com/Energy/Energy-General/Sunlight-Recycling-Trick-Could-Dent-Chinas-Metals-Grip.html",
-     "pubDate": "Sat, 19 Dec 2026 12:00:00 -0600",
-     "summary": "E-waste is the fastest-growing solid waste stream on the planet. The amount of electronic waste that the world throws away every year is growing at a rate five times faster than the rate of recycling these materials. In 2022, the world threw a record 62 million metric tons of electronics into the tr",
-     "source": "OilPrice",
-     "zh": "Sunlight Recycling Trick Could Dent China's Metals Grip"
     },
     {
      "title": "Gary Gensler On The Possibilty Of An AI Boom & Bust Cycle",
@@ -1765,7 +1765,7 @@ window.INDUSTRY_DATA = {
      "title": "An Unneccessary Number of Alphas",
      "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
      "pubDate": "Sun, 20 Dec 2026 21:04:16 +0000",
-     "summary": "Article URL: https://thejpster.org.uk/blog/blog-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50981693 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://thejpster.org.uk/blog/blog-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50981693 Points: 4 # Comments: 0",
      "source": "Hacker News",
      "zh": "An Unneccessary Number of Alphas"
     },
@@ -1773,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "Iskierka – programming language for synthetic data generation",
      "link": "https://github.com/wojfil/iskierka",
      "pubDate": "Sun, 20 Dec 2026 20:53:11 +0000",
-     "summary": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 9 # Comments: 0",
+     "summary": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 15 # Comments: 0",
      "source": "Hacker News",
      "zh": "Iskierka – programming language for synthetic data generation"
     },
@@ -1789,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
      "pubDate": "Sun, 20 Dec 2026 19:52:05 +0000",
-     "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 81 # Comments: 20",
+     "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 101 # Comments: 25",
      "source": "Hacker News",
      "zh": "I Got a Live Feed of Everyone's Gemini Chat Titles"
     },
@@ -1821,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "3FS: High Performance Distributed Filesystem",
      "link": "https://github.com/deepseek-ai/3fs",
      "pubDate": "Sun, 20 Dec 2026 18:22:56 +0000",
-     "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 187 # Comments: 42",
+     "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 196 # Comments: 42",
      "source": "Hacker News",
      "zh": "3FS: High Performance Distributed Filesystem"
     },
@@ -1829,17 +1829,17 @@ window.INDUSTRY_DATA = {
      "title": "A 17 year old macOS bug",
      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
      "pubDate": "Sun, 20 Dec 2026 18:11:16 +0000",
-     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 92 # Comments: 12",
+     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 95 # Comments: 12",
      "source": "Hacker News",
      "zh": "A 17 year old macOS bug"
     },
     {
-     "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-     "link": "https://luxir.org/",
-     "pubDate": "Sun, 20 Dec 2026 17:54:24 +0000",
-     "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 64 # Comments: 10",
+     "title": "What models do when humanity disappears",
+     "link": "https://octopus-os.si/experiments/silent-earth/",
+     "pubDate": "Sun, 20 Dec 2026 18:09:31 +0000",
+     "summary": "Article URL: https://octopus-os.si/experiments/silent-earth/ Comments URL: https://news.ycombinator.com/item?id=50979732 Points: 19 # Comments: 1",
      "source": "Hacker News",
-     "zh": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine"
+     "zh": "What models do when humanity disappears"
     },
     {
      "title": "在韩国，“先就业，再择业”越来越难了",
@@ -2250,6 +2250,30 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Musk plans to remove engagement metrics from X’s main feed in design overhaul",
+     "link": "https://seekingalpha.com/news/4684879-musk-plans-to-remove-engagement-metrics-from-x-s-main-feed-in-design-overhaul?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 20 Dec 2026 16:54:51 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Musk plans to remove engagement metrics from X’s main feed in design overhaul"
+    },
+    {
+     "title": "碳配额成刚性约束 钢企应调结构挖掘增量市场",
+     "link": "https://stock.eastmoney.com/news/11215,202612213959937090.html",
+     "pubDate": "Mon, 21 Dec 2026 05:54:33 +0800",
+     "summary": "在近日于无锡举行的2027 钢铁 市场展望暨“我的 钢铁 ”年会上，与会嘉宾认为，当前行业仍呈现供强需弱格局，需求面临下行风险。展望2027年， 碳市场将成为行业绕不开的硬性约束 ，其成本压力或成为产能出清的催化剂。不过，行业也存在结构性机会：“六张网”建设将拉动其中核心钢材需求上升；精益化管理、极致降本能力和数智化水平，将成为钢企穿越周期所仰赖的“内功”。 行业内部分化态势凸显 当前，国内 钢铁 市场整体维持供强需弱的格局。产业政策层面，全联冶金商会秘书长石洪卫认为，“十五五”时期，钢铁产业重点政策方向,包括：加强产能治理与产能压减，继续产量调控适配供需，巩固深化绿色发展，实施“反内卷”价格",
+     "source": "东方财富股票",
+     "zh": "碳配额成刚性约束 钢企应调结构挖掘增量市场"
+    },
+    {
+     "title": "日经民调显示，日本首相内阁支持率下降2个百分点至58%",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959941944.html",
+     "pubDate": "Mon, 21 Dec 2026 05:51:44 +0800",
+     "summary": "日经民调显示，日本首相内阁支持率下降2个百分点至58%。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "日经民调显示，日本首相内阁支持率下降2个百分点至58%"
+    },
+    {
      "title": "特朗普：关税正把世界各地的公司带回美国",
      "link": "https://finance.eastmoney.com/news/1351,202612213959941875.html",
      "pubDate": "Mon, 21 Dec 2026 05:41:08 +0800",
@@ -2288,22 +2312,6 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
      "source": "CNBC",
      "zh": "SpaceX aborts test flight of Starship, largest rocket ever flown"
-    },
-    {
-     "title": "SpaceX因天气和发射台故障推迟星舰试飞",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959941382.html",
-     "pubDate": "Mon, 21 Dec 2026 05:25:31 +0800",
-     "summary": "SpaceX 推迟了周日星舰火箭的发射尝试，将这款飞行器的第16次试飞至少推迟到周一。公司直播的一位主持人表示， SpaceX 用于向火箭加注推进剂的地面系统出现泄漏。马斯克在X平台发帖，将此次变动归因于多种因素叠加，包括天气、发射台故障，以及船只过于靠近火箭飞行路径。此次任务的目标是首次在同一任务中同时回收星舰飞船与助推器，这是迈向马斯克让该飞行器完全可重复使用目标的关键一步。公司上个月首次回收了星舰飞船。在那次测试中， SpaceX 原计划尝试\"双回收\"，但因助推器返回发射场途中燃料不足而中止。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "SpaceX因天气和发射台故障推迟星舰试飞"
-    },
-    {
-     "title": "哥伦比亚西部发生武装袭击事件 已致8死5伤",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959941438.html",
-     "pubDate": "Mon, 21 Dec 2026 05:23:20 +0800",
-     "summary": "当地时间12月20日凌晨，哥伦比亚西部里萨拉尔达省金恰市一农村地区发生武装袭击事件，已造成8人死亡，5人受伤。 据悉，事发时，数十人正聚集在一处公路旁，多名武装人员乘车抵达现场后向人群开枪。 里萨拉尔达省省长胡安·迭戈·帕蒂尼奥当天在社交媒体上发文证实，袭击事件造成8人死亡，其中包括2名未成年人。据披露，另有5人受伤。 帕蒂尼奥对遇难者表示深切哀悼，他还表示，将尽早查明事件真相，保障当地民众安全。目前，袭击者身份及作案动机尚不清楚。 （文章来源：央视新闻客户端）",
-     "source": "东方财富股票",
-     "zh": "哥伦比亚西部发生武装袭击事件 已致8死5伤"
     },
     {
      "title": "SpaceX scrubs Starship Flight 16 after ground system propellant leak",
@@ -2408,14 +2416,6 @@ window.INDUSTRY_DATA = {
      "summary": "12月20日，中央财经委员会办公室分管日常工作的副主任、中央农村工作领导小组办公室主任韩文秀在第18届中国经济年会（2026—2027）上表示， 2026年是“十五五”开局之年 ，我国经济稳健前行，动能向新、结构向优态势更趋明显，彰显强大韧性和活力。主要经济指标保持在合理区间。经济增长速度位居主要经济体前列，国内生产总值的规模和人均水平将迈上新台阶、实现新突破。 韩文秀指出，中央经济工作会议提出的明年经济工作总体要求，坚持目标导向和问题导向相结合，明确了经济工作的重点和方向。总体要求提出了新的重大举措，包括“ 把实施扩大内需战略和就业优先战略摆在突出位置 ”“加力稳就业、稳企业、稳市场、稳预期",
      "source": "东方财富资讯",
      "zh": "中财办：加强宏观政策与改革举措协同配合"
-    },
-    {
-     "title": "Hochul vetoes N.Y. surveillance pricing ban in victory for retailers, tech companies",
-     "link": "https://seekingalpha.com/news/4684872-hochul-vetoes-n-y-surveillance-pricing-ban-in-victory-for-retailers-tech-companies?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 20 Dec 2026 13:04:56 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Hochul vetoes N.Y. surveillance pricing ban in victory for retailers, tech companies"
     },
     {
      "title": "做实项目推介“后半篇文章”",

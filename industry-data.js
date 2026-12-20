@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/20 22:59:39",
+ "generated_at": "2026/12/20 23:12:16",
  "recent_days": 7,
  "industries": [
   {
@@ -74,22 +74,6 @@ window.INDUSTRY_DATA = {
      "zh": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour"
     },
     {
-     "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-     "link": "https://www.qbitai.com/2026/12/518011.html",
-     "pubDate": "Sat, 19 Dec 2026 15:59:08 +0000",
-     "summary": "想成为死前发财的游戏界梵高。",
-     "source": "量子位",
-     "zh": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈"
-    },
-    {
-     "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-     "link": "https://www.qbitai.com/2026/12/518009.html",
-     "pubDate": "Sat, 19 Dec 2026 15:56:44 +0000",
-     "summary": "没拍到的东西，也能被AI猜出来了！",
-     "source": "量子位",
-     "zh": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。"
-    },
-    {
      "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
      "link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
      "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
@@ -130,14 +114,6 @@ window.INDUSTRY_DATA = {
      "zh": "即梦首发“六边形战士”Seedance 2.6！死磕动作、画面和镜头控制"
     },
     {
-     "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
-     "link": "https://www.qbitai.com/2026/12/517999.html",
-     "pubDate": "Sat, 19 Dec 2026 07:39:59 +0000",
-     "summary": "",
-     "source": "量子位",
-     "zh": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元"
-    },
-    {
      "title": "告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，提速5.9倍、跨数据集全面领跑",
      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081636&idx=3&sn=1c1add7e9f9d85e1ac79d2edf52d4889",
      "pubDate": "Sat, 19 Dec 2026 14:30:00 +0800",
@@ -176,30 +152,6 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 编译 | 毕伟豪 编辑｜云鹏 智东西12月19日消息，刚刚，Meta正式发布Muse Glimmer 1.5，这是一款 拥有300亿参数的多模态稠密模型 ，重点强化了编程、Agent任务执行及多模态理解能力，支持超过100万Token的上下文窗口， 单张消费级显卡即可运行 。 ▲Muse Glimmer 1.5模型卡（图源：Huggingface） Meta首席AI官、超级智能实验室负责人Alexandr Wang下场为新模型宣传，直言Muse Glimmer 1.5在保持300亿参数架构不变的情况下实现了性能的大幅跃升，能够承担更复杂的编程任务，同时依然可以在消费级硬件上本地运行。 ",
      "source": "智东西",
      "zh": "30B！Meta开源新模型：一张显卡就能跑，智能体编程打赢Kimi K3.1 Pro"
-    },
-    {
-     "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
-     "link": "https://www.qbitai.com/2026/12/517993.html",
-     "pubDate": "Sat, 19 Dec 2026 00:48:24 +0000",
-     "summary": "从预测结构到设计功能，生命科学迎来关键跃迁",
-     "source": "量子位",
-     "zh": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027"
-    },
-    {
-     "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
-     "link": "https://www.qbitai.com/2026/12/517995.html",
-     "pubDate": "Sat, 19 Dec 2026 00:44:48 +0000",
-     "summary": "未来数学论文的价值更多体现在叙事上",
-     "source": "量子位",
-     "zh": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明"
-    },
-    {
-     "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-     "link": "https://www.qbitai.com/2026/12/517989.html",
-     "pubDate": "Sat, 19 Dec 2026 00:38:55 +0000",
-     "summary": "编程成本暴降30%",
-     "source": "量子位",
-     "zh": "刚刚，谷歌发布新一代Gemini：为并行开发而生"
     },
     {
      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -248,6 +200,54 @@ window.INDUSTRY_DATA = {
      "summary": "Health & Bioscience",
      "source": "Google Research",
      "zh": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer"
+    },
+    {
+     "title": "OpenAI adds live video chat to ChatGPT",
+     "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+     "pubDate": "Fri, 18 Dec 2026 16:00:00 +0000",
+     "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+     "source": "TechCrunch AI",
+     "zh": "OpenAI adds live video chat to ChatGPT"
+    },
+    {
+     "title": "The Data Scientist Who Never Built a Model",
+     "link": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
+     "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
+     "summary": "SQL, statistics, and clear metrics answer many business questions without machine learning.",
+     "source": "KDnuggets",
+     "zh": "The Data Scientist Who Never Built a Model"
+    },
+    {
+     "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+     "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+     "pubDate": "Fri, 18 Dec 2026 14:43:28 +0000",
+     "summary": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks. The post Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Mod",
+     "source": "MarkTechPost",
+     "zh": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model"
+    },
+    {
+     "title": "GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=3&sn=f3bc12234828fe9d9d7331f8c51af7f0",
+     "pubDate": "Fri, 18 Dec 2026 22:29:00 +0800",
+     "summary": "机器人也要在工作中自我进化。",
+     "source": "机器之心",
+     "zh": "GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分"
+    },
+    {
+     "title": "「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=2&sn=407f21c2f10daeccc84124d43530f99c",
+     "pubDate": "Fri, 18 Dec 2026 22:29:00 +0800",
+     "summary": "谁掌握算力，谁就掌握谷歌。",
+     "source": "机器之心",
+     "zh": "「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光"
+    },
+    {
+     "title": "GPT-6.3 Astra封神视频，被打假了？",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=1&sn=27cf0b9c4717258299d2b946edf38336",
+     "pubDate": "Fri, 18 Dec 2026 22:29:00 +0800",
+     "summary": "演示视频真真假假。",
+     "source": "机器之心",
+     "zh": "GPT-6.3 Astra封神视频，被打假了？"
     }
    ]
   },
@@ -506,6 +506,22 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Boston Dynamics reports 98 percent parts-sequencing completion rate in Atlas factory trial",
+     "link": "https://roboticsandautomationnews.com/2026/12/20/boston-dynamics-reports-98-percent-parts-sequencing-completion-rate-in-atlas-factory-trial/109098/",
+     "pubDate": "Sun, 20 Dec 2026 15:09:17 +0000",
+     "summary": "Boston Dynamics says its Atlas humanoid robot achieved a 98 percent completion rate in a parts-sequencing proof of concept at Hyundai Motor Group Metaplant America, while still requiring human intervention in some situations. The week-long trial took place in a test environment at the automotive man",
+     "source": "Robotics & Automation",
+     "zh": "Boston Dynamics reports 98 percent parts-sequencing completion rate in Atlas factory trial"
+    },
+    {
+     "title": "LG and Seoul National University to establish physical AI research laboratories",
+     "link": "https://roboticsandautomationnews.com/2026/12/20/lg-and-seoul-national-university-to-establish-physical-ai-research-laboratories/109097/",
+     "pubDate": "Sun, 20 Dec 2026 15:03:17 +0000",
+     "summary": "LG Electronics and Seoul National University are planning two research facilities to develop and test the technologies that will enable robots to operate in homes and other everyday environments. The organizations announced on December 18 that they had signed a memorandum of understanding on Decembe",
+     "source": "Robotics & Automation",
+     "zh": "LG and Seoul National University to establish physical AI research laboratories"
+    },
+    {
      "title": "Rethinking the economics of last-mile delivery in 2027",
      "link": "https://roboticsandautomationnews.com/2026/12/19/rethinking-the-economics-of-last-mile-delivery-in-2027/109084/",
      "pubDate": "Sat, 19 Dec 2026 23:27:52 +0000",
@@ -536,22 +552,6 @@ window.INDUSTRY_DATA = {
      "summary": "By Tim Martin, regional CEO, Europe and Americas at Aramex In June 2026, Reuters reported that United Airlines CEO Scott Kirby estimated between 800 and 900 aircraft worldwide were grounded because of engine-related issues, as engines and components had become a major constraint. High-profile engine",
      "source": "Robotics & Automation",
      "zh": "Keeping aircraft flying through the engine parts shortage"
-    },
-    {
-     "title": "Tasq CEO identifies five trends in robot training and physical AI for 2027",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/tasq-ceo-identifies-five-trends-in-robot-training-and-physical-ai-for-2027/109072/",
-     "pubDate": "Sat, 19 Dec 2026 22:52:31 +0000",
-     "summary": "Robot developers are likely to place greater emphasis on the quality of training data in 2027 as physical AI systems move from laboratory experiments into working environments, according to Yoav Ziv, CEO of AI data company Tasq. Ziv identifies five trends that could shape robot training and enterpri",
-     "source": "Robotics & Automation",
-     "zh": "Tasq CEO identifies five trends in robot training and physical AI for 2027"
-    },
-    {
-     "title": "Festo expands robot gripping services to include complete end-of-arm tooling",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/festo-expands-robot-gripping-services-to-include-complete-end-of-arm-tooling/109071/",
-     "pubDate": "Sat, 19 Dec 2026 22:49:51 +0000",
-     "summary": "Festo has expanded its end-of-arm tooling (EOAT) capabilities to help machine builders and system integrators develop customized robotic gripping solutions, including complete tools assembled and tested for serial production. The initiative combines application engineering, pneumatic and electric gr",
-     "source": "Robotics & Automation",
-     "zh": "Festo expands robot gripping services to include complete end-of-arm tooling"
     },
     {
      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -850,6 +850,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Zombie Clean Hydrogen Project Survives The Trump Chopper…Now Comes The Hard Part",
+     "link": "https://cleantechnica.com/2026/12/20/zombie-clean-hydrogen-arches-california-trump-energy-policy/",
+     "pubDate": "Sun, 20 Dec 2026 14:56:05 +0000",
+     "summary": "The $7 billion on-again, off-again Regional Clean Hydrogen Hubs program is on again, with California among the awardees to benefit from the restoration of funding. The post Zombie Clean Hydrogen Project Survives The Trump Chopper…Now Comes The Hard Part appeared first on CleanTechnica .",
+     "source": "CleanTechnica",
+     "zh": "Zombie Clean Hydrogen Project Survives The Trump Chopper…Now Comes The Hard Part"
+    },
+    {
      "title": "Fervo’s Geothermal Pilot Recovered 70% of Its Water. Cape Targets More Than 99%.",
      "link": "https://cleantechnica.com/2026/12/20/fervos-geothermal-pilot-recovered-70-of-its-water-cape-targets-more-than-99/",
      "pubDate": "Sun, 20 Dec 2026 14:31:51 +0000",
@@ -920,14 +928,6 @@ window.INDUSTRY_DATA = {
      "summary": "“Things go up and things go down,” my old Irish grandmother liked to say. The most famous example may be the great tulip bulb mania that took place in Amsterdam in the winter of 1636, when prices skyrocketed, then crashed as the bottom fell out of the market. Many readers ... [continued] The post Ga",
      "source": "CleanTechnica",
      "zh": "Gary Gensler On The Possibilty Of An AI Boom & Bust Cycle"
-    },
-    {
-     "title": "ARENA Funds Janus’ Battery Swapping Freight Corridor",
-     "link": "https://cleantechnica.com/2026/12/19/arena-funds-janus-battery-swapping-freight-corridor/",
-     "pubDate": "Sat, 19 Dec 2026 17:02:36 +0000",
-     "summary": "The Australian Renewable Energy Agency has approved AU$26 million to establish an electric freight corridor from Melbourne (Victoria) to Newcastle (New South Wales), a distance of over 1000 km, and one of Australia’s busiest trucking routes. Janus plans to use the money to establish 10 battery swapp",
-     "source": "CleanTechnica",
-     "zh": "ARENA Funds Janus’ Battery Swapping Freight Corridor"
     },
     {
      "title": "Australia’s Largest Untapped Gas Resource Faces a Funding Crunch",
@@ -1754,6 +1754,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated (Financial Times)",
+     "link": "https://www.techmeme.com/261220/p11#a261220p11",
+     "pubDate": "Sun, 20 Dec 2026 10:01:06 -0500",
+     "summary": "Financial Times : Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated &nbsp; &mdash;&nbsp; Governments must &lsquo;urgently&rsquo; game-plan how they would replace income from labour if more ",
+     "source": "Techmeme",
+     "zh": "Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated (Financial Times)"
+    },
+    {
+     "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+     "link": "https://github.com/hitxueliang/cancel-without-pain",
+     "pubDate": "Sun, 20 Dec 2026 14:40:15 +0000",
+     "summary": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts"
+    },
+    {
      "title": "7 项核心工艺：北京人形中试验证平台实现“机器人造机器人”",
      "link": "https://www.ithome.com/1/044/835.htm",
      "pubDate": "Sun, 20 Dec 2026 14:24:29 GMT",
@@ -1845,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "What RLHF and human in the loop mean",
      "link": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
      "pubDate": "Sun, 20 Dec 2026 13:27:42 +0000",
-     "summary": "Article URL: https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean Comments URL: https://news.ycombinator.com/item?id=50976694 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean Comments URL: https://news.ycombinator.com/item?id=50976694 Points: 6 # Comments: 0",
      "source": "Hacker News",
      "zh": "What RLHF and human in the loop mean"
     },
@@ -1866,10 +1882,18 @@ window.INDUSTRY_DATA = {
      "zh": "公募少分红了590亿，谁左右了分红格局？"
     },
     {
+     "title": "湖北文旅折戟不足半年，君亭酒店又要换主人了 | 并购一线",
+     "link": "https://www.tmtpost.com/8247172.html",
+     "pubDate": "Sun, 20 Dec 2026 20:50:56 +0800",
+     "summary": "82岁创始人再寻新东家",
+     "source": "钛媒体",
+     "zh": "湖北文旅折戟不足半年，君亭酒店又要换主人了 | 并购一线"
+    },
+    {
      "title": "Block Anthropic traffic from your websites",
      "link": "https://github.com/LEXUGE/robotic",
      "pubDate": "Sun, 20 Dec 2026 12:37:23 +0000",
-     "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 430 # Comments: 218",
+     "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 487 # Comments: 238",
      "source": "Hacker News",
      "zh": "Block Anthropic traffic from your websites"
     },
@@ -1933,7 +1957,7 @@ window.INDUSTRY_DATA = {
      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
      "pubDate": "Sun, 20 Dec 2026 11:13:15 +0000",
-     "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 222 # Comments: 127",
+     "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 242 # Comments: 134",
      "source": "Hacker News",
      "zh": "Cloudflare blocks users who try to avoid being fingerprinted"
     },
@@ -1957,7 +1981,7 @@ window.INDUSTRY_DATA = {
      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
      "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
      "pubDate": "Sun, 20 Dec 2026 10:44:11 +0000",
-     "summary": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 138 # Comments: 69",
+     "summary": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 150 # Comments: 74",
      "source": "Hacker News",
      "zh": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk"
     },
@@ -1968,30 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
      "source": "WIRED",
      "zh": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up"
-    },
-    {
-     "title": "40C3 – Schedule Calendar",
-     "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-     "pubDate": "Sun, 20 Dec 2026 10:20:00 +0000",
-     "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 68 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "40C3 – Schedule Calendar"
-    },
-    {
-     "title": "泰国手游买量CPA从35泰铢涨到68泰铢，是素材问题还是竞价环境变了？",
-     "link": "https://www.baijing.cn/question/639559",
-     "pubDate": "Sun, 20 Dec 2026 07:43:21 +0000",
-     "summary": "一款休闲合成类手游，去年底在泰国上线，团队8人，月买量预算约30万美元，主投Meta和Google UAC。今年4月起泰国CPA从35泰铢涨到68泰铢，D1留存维持在32%左右没掉，但回本周期从45天拉长到80天。已试过重做3套本地化素材、把出价策略从最低成本改成目标CPA、也开了TikTok渠道，CPA只降到58泰铢。现在卡在判断这波涨价是泰国休闲赛道竞价整体抬升，还是我们素材疲劳导致的，该继续加预算还是先收缩观察？",
-     "source": "白鲸出海",
-     "zh": "泰国手游买量CPA从35泰铢涨到68泰铢，是素材问题还是竞价环境变了？"
-    },
-    {
-     "title": "TikTok Shop印尼直播佣金叠加后，单场投放成本还划算吗？",
-     "link": "https://www.baijing.cn/question/639558",
-     "pubDate": "Sun, 20 Dec 2026 07:28:13 +0000",
-     "summary": "印尼站直播带货跑了一个月，单场GMV约1.2亿印尼盾，投流花了约1800万印尼盾，CPA大概6.5万印尼盾，本来算得过来。但最近把平台佣金和达人带货佣金一起算进成本，单场净毛利只剩4%左右，等于白忙。试过把投流预算砍三成，CPA反而涨到8.2万，自然流也没接住。现在卡在要不要继续加投冲量、还是先谈低佣金的达人合作。按你们印尼站的经验，佣金加投放的总成本占比超过多少就该停投？",
-     "source": "白鲸出海",
-     "zh": "TikTok Shop印尼直播佣金叠加后，单场投放成本还划算吗？"
     }
    ]
   },
@@ -2001,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Here's what the Parallel Port on older PCs was used for",
+     "link": "https://www.engadget.com/2345409/parallel-port-on-older-pcs-uses/",
+     "pubDate": "Sun, 20 Dec 2026 15:00:00 +0000",
+     "summary": "They were used for more than just printers.",
+     "source": "Engadget",
+     "zh": "Here's what the Parallel Port on older PCs was used for"
+    },
     {
      "title": "Are Uber drivers allowed to have cameras in their cars, and can they legally record you?",
      "link": "https://www.engadget.com/2343086/uber-drivers-cameras-in-cars-recording-laws/",
@@ -2048,14 +2056,6 @@ window.INDUSTRY_DATA = {
      "summary": "Apple's streaming box gets a new version of tvOS every year with some smaller patches in between. Here's how to get these automatically when they come out.",
      "source": "Engadget",
      "zh": "You can easily set your Apple TV to automatically update"
-    },
-    {
-     "title": "9 cool Googlebook tricks new owners should know",
-     "link": "https://www.engadget.com/2345374/googlebook-tricks-new-owners-should-know/",
-     "pubDate": "Sun, 20 Dec 2026 13:30:00 +0000",
-     "summary": "Here are the basics to get the most out of your new Googlebook.",
-     "source": "Engadget",
-     "zh": "9 cool Googlebook tricks new owners should know"
     },
     {
      "title": "Hasselblad’s 65mm F1.7 medium format lens is beautiful… with a quirk",
@@ -2250,6 +2250,46 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+     "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+     "pubDate": "Sun, 20 Dec 2026 15:01:00 GMT",
+     "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+     "source": "MarketWatch",
+     "zh": "How Micron morphed into one of America’s biggest moneymakers — in three charts"
+    },
+    {
+     "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+     "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+     "pubDate": "Sun, 20 Dec 2026 14:59:00 GMT",
+     "summary": "All investors want for Christmas is to break even in December.",
+     "source": "MarketWatch",
+     "zh": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?"
+    },
+    {
+     "title": "iShares iBonds Oct 2035 Term TIPS ETF declares quarterly distribution of $0.397957",
+     "link": "https://seekingalpha.com/news/4684866-ishares-ibonds-oct-2035-term-tips-etf-declares-quarterly-distribution-of-0397957?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 20 Dec 2026 09:58:51 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares iBonds Oct 2035 Term TIPS ETF declares quarterly distribution of $0.397957"
+    },
+    {
+     "title": "iShares iBonds Oct 2034 Term TIPS ETF declares quarterly distribution of $0.3848",
+     "link": "https://seekingalpha.com/news/4684865-ishares-ibonds-oct-2034-term-tips-etf-declares-quarterly-distribution-of-03848?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 20 Dec 2026 09:56:04 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares iBonds Oct 2034 Term TIPS ETF declares quarterly distribution of $0.3848"
+    },
+    {
+     "title": "iShares iBonds Oct 2033 Term TIPS ETF declares quarterly distribution of $0.4088",
+     "link": "https://seekingalpha.com/news/4684864-ishares-ibonds-oct-2033-term-tips-etf-declares-quarterly-distribution-of-04088?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 20 Dec 2026 09:54:46 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares iBonds Oct 2033 Term TIPS ETF declares quarterly distribution of $0.4088"
+    },
+    {
      "title": "iShares iBonds Oct 2032 Term TIPS ETF declares quarterly distribution of $0.3918",
      "link": "https://seekingalpha.com/news/4684863-ishares-ibonds-oct-2032-term-tips-etf-declares-quarterly-distribution-of-03918?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 20 Dec 2026 09:53:14 -0500",
@@ -2274,30 +2314,6 @@ window.INDUSTRY_DATA = {
      "zh": "Canadian propane export terminal ends 3-mth strike, easing Asian supply concerns"
     },
     {
-     "title": "iShares iBonds Oct 2030 Term TIPS ETF declares quarterly distribution of $0.395059",
-     "link": "https://seekingalpha.com/news/4684861-ishares-ibonds-oct-2030-term-tips-etf-declares-quarterly-distribution-of-0395059?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 20 Dec 2026 09:48:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares iBonds Oct 2030 Term TIPS ETF declares quarterly distribution of $0.395059"
-    },
-    {
-     "title": "Israel’s Finance Ministry warns military draft exemptions could cost economy billions",
-     "link": "https://seekingalpha.com/news/4684858-israel-s-finance-ministry-warns-military-draft-exemptions-could-cost-economy-billions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 20 Dec 2026 09:45:18 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Israel’s Finance Ministry warns military draft exemptions could cost economy billions"
-    },
-    {
-     "title": "iShares iBonds Oct 2029 Term TIPS ETF declares quarterly distribution of $0.391343",
-     "link": "https://seekingalpha.com/news/4684859-ishares-ibonds-oct-2029-term-tips-etf-declares-quarterly-distribution-of-00000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 20 Dec 2026 09:45:00 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares iBonds Oct 2029 Term TIPS ETF declares quarterly distribution of $0.391343"
-    },
-    {
      "title": "华境获独立造车资质，后续将冲击25万元价位",
      "link": "http://www.eeo.com.cn/2026/1220/1133894.shtml",
      "pubDate": "Sun, 20 Dec 2026 22:04:01 +0800",
@@ -2312,14 +2328,6 @@ window.INDUSTRY_DATA = {
      "summary": "“I cannot get my head around spending.”",
      "source": "MarketWatch",
      "zh": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
-    },
-    {
-     "title": "Can stocks pull off a Christmas miracle like we haven’t seen in 18 years?",
-     "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-     "pubDate": "Sun, 20 Dec 2026 14:00:00 GMT",
-     "summary": "All investors want for Christmas is to break even in December.",
-     "source": "MarketWatch",
-     "zh": "Can stocks pull off a Christmas miracle like we haven’t seen in 18 years?"
     },
     {
      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -2344,14 +2352,6 @@ window.INDUSTRY_DATA = {
      "summary": "部分披着校园外衣的网络擦边文学，依靠暧昧封面、低俗暗示话术引流，通过暗号跨平台导流变现，未成年人极易接触。律师指出，可从创作目的与内容尺度区分合法创作与不良擦边内容，内容发布者、相关平台都需要承担相应法律责任。",
      "source": "经济观察网",
      "zh": "南财法治通 | 校园题材包装软色情 警惕不良网文侵害未成年人"
-    },
-    {
-     "title": "12月20日晚间央视新闻联播要闻集锦",
-     "link": "https://finance.eastmoney.com/news/1345,202612203959896851.html",
-     "pubDate": "Sun, 20 Dec 2026 21:00:27 +0800",
-     "summary": "今日摘要 习近平总书记指出，要把海南 自由贸易港 打造成为引领我国新时代对外开放的重要门户。锚定这个目标，海南 自由贸易港 科学有序推进全岛封关运作，让政策红利持续释放，高水平对外开放迈出坚实步伐。 群众身边不正之风和腐败问题集中整治开展以来，各级纪检监察机关惩贪腐、治顽疾、办实事，回应群众期盼，厚植党的执政根基。 今年前11个月，新质生产力等重点领域投资较快增长，现代化产业体系加快建设。 针对招投标规则不一、监管交叉难题，【一线调研】今天走进浙江，看当地如何破除地方壁垒，护航公平竞争。 朝鲜媒体批评日本企图重走侵略老路。 伊朗称，又有四艘“违规”油轮在霍尔木兹海峡爆炸。 内容速览 【新思想引",
-     "source": "东方财富资讯",
-     "zh": "12月20日晚间央视新闻联播要闻集锦"
     },
     {
      "title": "Running shoes are booming. Wall Street isn&apos;t sold",
@@ -2418,14 +2418,6 @@ window.INDUSTRY_DATA = {
      "zh": "New Berkshire buys push its Delta stake above 10%"
     },
     {
-     "title": "12月沪深IPO终止数量创年内新高 发行端同步降温",
-     "link": "https://stock.eastmoney.com/news/11215,202612203959895653.html",
-     "pubDate": "Sun, 20 Dec 2026 20:27:00 +0800",
-     "summary": "IPO审核市场新动态。 随着时间步入12月，沪深IPO市场的终止现象明显增加。根据券商中国记者统计，截至18日，单月沪深IPO 市场终止家数已创下年内新高。 与此同时，发行端同步降温，四季度发行规模持续走低，尤其自11月以来IPO募资金额大幅下滑。 近期，监管层频频发声，提出进一步健全用好稳市机制，加强IPO、再融资、 融资融券 等逆周期调节。 终止数量创单月新高 12月18日，思哲睿科创板IPO项目在最终注册环节“梦断上市路”。公开信息显示，该IPO项目计划募集资金20.29亿元，早在2023年“提交注册”，随后进程长期停滞，注册环节耗时超3年，如今发行人和主承销商撤回上市申请文件。 同日，",
-     "source": "东方财富资讯",
-     "zh": "12月沪深IPO终止数量创年内新高 发行端同步降温"
-    },
-    {
      "title": "“2026中国房地产产品力TOP100”发布会在沪举行",
      "link": "http://www.eeo.com.cn/2026/1220/1133882.shtml",
      "pubDate": "Sun, 20 Dec 2026 20:26:21 +0800",
@@ -2466,28 +2458,36 @@ window.INDUSTRY_DATA = {
      "zh": "下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？"
     },
     {
-     "title": "持续抄底！540亿“扫货”A股",
-     "link": "https://stock.eastmoney.com/news/11215,202612203959891671.html",
-     "pubDate": "Sun, 20 Dec 2026 20:08:56 +0800",
-     "summary": "大家好，这里是ETF洞察。来一起复盘这一周ETF的市场变化。 从资金的净流入来看，大资金“买买买”步伐不停歇。股票型ETF在前一周净流入583亿元的基础上，本周（12月14日—18日）再次有 540亿元 资金入场。 自12月3日起，股票ETF、宽基ETF连续12个交易日净买入，此轮合计 1360亿元 净流入A股市场。拉长周期看，截至12月18日，今年7月以来，宽基ETF获得约 1.2万亿 资金净买入。 另一方面，债券ETF本周转向净流出，合计净流出65.6亿元。债市内部分化明显，比如招商科创债ETF单只净流入51.83亿元，而多只基准做市公司债ETF、可转债ETF、30年国债ETF则大幅流出。",
-     "source": "东方财富资讯",
-     "zh": "持续抄底！540亿“扫货”A股"
-    },
-    {
-     "title": "上海出租汽车新规实施首日：司机算新账 管理部门回应运力",
-     "link": "https://finance.eastmoney.com/news/1345,202612203959889953.html",
-     "pubDate": "Sun, 20 Dec 2026 20:00:36 +0800",
-     "summary": "2026年12月20日，新版《上海市出租 汽车 条例》（以下简称新《条例》）正式施行。新《条例》最大的变化，就是把巡游出租车与 网约车 第一次被装进同一部法规，合称“出租 汽车 ”，纳入一体化管理。 当天，澎湃新闻记者跟随上海市交通委执法总队前往现场执法，并采访多位政府部门、企业相关负责人，对近期乘客关心的运力、价格等问题进行回应。 针对部分市民反映的“打车难”、等待时间变长、打车体感变差等情况，上海市交通委相关负责人表示已关注到。 “这几天的动态监测数据显示，上海日均单量维持在200万单以上，运力供应基本上是充足的。”上海市交通委客运处处长王建军在接受澎湃新闻记者采访时表示，清退不合规车辆，",
-     "source": "东方财富资讯",
-     "zh": "上海出租汽车新规实施首日：司机算新账 管理部门回应运力"
-    },
-    {
      "title": "The economics of Manchester United’s decline",
      "link": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1",
      "pubDate": "Sun, 20 Dec 2026 12:00:01 GMT",
      "summary": "The fall of a footballing giant reveals the costs of a broken production function",
      "source": "Financial Times",
      "zh": "The economics of Manchester United’s decline"
+    },
+    {
+     "title": "AI模型Token迎“量价齐升”：闭源均价不到一月大涨35%，复杂AI任务拉升付费意愿",
+     "link": "https://wallstreetcn.com/articles/3788541",
+     "pubDate": "Sun, 20 Dec 2026 19:54:59 +0800",
+     "summary": "AI模型调用的单价和用量同时回升。中信建投的跟踪数据显示，模型调用正更多流向价格更高的模型；实时视频交互与多智能体协作把单次任务拉长、变复杂，Token消耗量随之放大。该机构认为，模型厂商的收入增长有望重新提速。与这轮调用扩张同时出现的，还有网安支出的预期扩容。 12月18日，OpenAI发布支持实时视频和手机屏幕共享的GPT-Live-1.2。两天前，Google发布Gemini Live 1与Live Duplex 1，后者可在回答时持续处理语音与视频。中信建投在12月20日发布的计算机行业动态报告《海外模型迈向实时交互，全球网安需求扩容》中维持行业强于大市评级。 据Silicon Dat",
+     "source": "华尔街见闻",
+     "zh": "AI模型Token迎“量价齐升”：闭源均价不到一月大涨35%，复杂AI任务拉升付费意愿"
+    },
+    {
+     "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+     "link": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+     "pubDate": "Sun, 20 Dec 2026 11:00:01 GMT",
+     "summary": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
+     "source": "Financial Times",
+     "zh": "OpenAI faces harsher demands from lenders as doubts about its future grow"
+    },
+    {
+     "title": "“聚光成谷”核聚变能产业专场活动在安徽省合肥市举行",
+     "link": "http://www.eeo.com.cn/2026/1220/1133841.shtml",
+     "pubDate": "Sun, 20 Dec 2026 18:52:13 +0800",
+     "summary": "本报讯 （记者 徐一鸣）近日，科大硅谷“科漂训练营”第九期——“聚光成谷”核聚变能产业专场活动在安徽省合肥市顺利举行。该活动由“科大硅谷”建设领导小组办公室、安徽省科技与产业融合创新协会指导，科大硅谷服务平台（安徽）有限公司主办，合肥太阿聚变科技有限公司、科大硅谷科创服务（合肥）有限公司、聚变金融机构联盟、合肥市场景应用创新促进中心有限公司承办。 科大硅谷服务平台（安徽）有限公司董事长吴海龙...",
+     "source": "经济观察网",
+     "zh": "“聚光成谷”核聚变能产业专场活动在安徽省合肥市举行"
     }
    ]
   },
@@ -2497,6 +2497,14 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Watch world's smallest crocodile hunt bats in never-before-seen cave footage",
+     "link": "https://www.livescience.com/animals/alligators-crocodiles/watch-worlds-smallest-crocodile-hunt-bats-in-never-before-seen-cave-footage",
+     "pubDate": "Sun, 20 Dec 2026 15:00:00 +0000",
+     "summary": "Exclusive footage captures these mysterious, cave-dwelling reptiles in action, revealing a hunting behavior that has never been filmed before.",
+     "source": "Live Science",
+     "zh": "Watch world's smallest crocodile hunt bats in never-before-seen cave footage"
+    },
     {
      "title": "Ursids 2026: How to see Christmas 'shooting stars' on the longest night of the year",
      "link": "https://www.livescience.com/space/meteoroids/ursid-meteor-shower-2026-when-to-see-christmas-shooting-stars-as-the-moon-meets-the-seven-sisters",
@@ -2514,14 +2522,6 @@ window.INDUSTRY_DATA = {
      "zh": "NASA's Europa Clipper spacecraft snaps mesmerizing infrared views of Earth"
     },
     {
-     "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
-     "link": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
-     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
-     "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
-     "source": "Live Science",
-     "zh": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region."
-    },
-    {
      "title": "What do animals do before going to 'war'?",
      "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
      "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
@@ -2530,20 +2530,20 @@ window.INDUSTRY_DATA = {
      "zh": "What do animals do before going to 'war'?"
     },
     {
+     "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
+     "link": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
+     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
+     "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
+     "source": "Live Science",
+     "zh": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region."
+    },
+    {
      "title": "'Farting' comet does something never seen before",
      "link": "https://www.livescience.com/space/comets/farting-comet-does-something-never-seen-before",
      "pubDate": "Sat, 19 Dec 2026 15:00:00 +0000",
      "summary": "In 2017, the Hubble Space Telescope saw something strange happening to Comet 41P Tuttle-Giacobini-Kresák.",
      "source": "Live Science",
      "zh": "'Farting' comet does something never seen before"
-    },
-    {
-     "title": "'We'll be able to expand that horizon': New study aims to analyze the ways people are using psychedelics 'in the wild'",
-     "link": "https://www.livescience.com/health/neuroscience/well-be-able-to-expand-that-horizon-new-study-aims-to-analyze-the-ways-people-are-using-psychedelics-in-the-wild",
-     "pubDate": "Sat, 19 Dec 2026 12:00:00 +0000",
-     "summary": "Live Science spoke with Hannes Kettner and Will Lucas of UCSF about a new study of recreational psychedelic use.",
-     "source": "Live Science",
-     "zh": "'We'll be able to expand that horizon': New study aims to analyze the ways people are using psychedelics 'in the wild'"
     },
     {
      "title": "Honeybee semen contains a secret weapon against a deadly parasite",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/20 12:12:00",
+ "generated_at": "2026/12/20 12:31:51",
  "recent_days": 7,
  "industries": [
   {
@@ -1298,6 +1298,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+     "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
+     "summary": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch… The post Starship Flight 16 set for launch with double catch attempt at Starbase appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 set for launch with double catch attempt at Starbase"
+    },
+    {
      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
      "pubDate": "Sat, 19 Dec 2026 17:45:09 +0000",
@@ -1344,6 +1352,14 @@ window.INDUSTRY_DATA = {
      "summary": "Avengers: Doomsday is bringing annihilation, but there are other sci-fi movies about the end of the world that you need to watch.",
      "source": "Space.com",
      "zh": "Doomsday is here! 5 sci-fi movies where the world actually does end"
+    },
+    {
+     "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
+     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A"
     },
     {
      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
@@ -1450,6 +1466,22 @@ window.INDUSTRY_DATA = {
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     },
     {
+     "title": "Weather further delays Ariane 6 launch with MetOp-SGB1",
+     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
+     "summary": "Arianespace’s Ariane 6 launch with EUMETSAT’s MetOp-SGB1 weather satellite has been delayed until at least… The post Weather further delays Ariane 6 launch with MetOp-SGB1 appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Weather further delays Ariane 6 launch with MetOp-SGB1"
+    },
+    {
+     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
+     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
+    },
+    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1490,52 +1522,20 @@ window.INDUSTRY_DATA = {
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
     },
     {
+     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
+     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
+    },
+    {
      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
      "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
      "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […] The post MVPCU: The Game-Changing Centra",
      "source": "SpaceNews",
      "zh": "MVPCU: The Game-Changing Centralized Power Conditioning Unit"
-    },
-    {
-     "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
-     "link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
-     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
-     "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
-     "source": "SpaceNews",
-     "zh": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities"
-    },
-    {
-     "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
-     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
-     "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
-    },
-    {
-     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
-     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
-     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
-    },
-    {
-     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
-     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
-    },
-    {
-     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
-     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
-     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
     }
    ]
   },
@@ -1754,6 +1754,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Temu美国半托管备货后，投放成本为什么越备越亏？",
+     "link": "https://www.baijing.cn/question/639546",
+     "pubDate": "Sun, 20 Dec 2026 04:21:19 +0000",
+     "summary": "我们做家居收纳，团队12人，去年Q4起在Temu美国站半托管备货，首批备了3个SKU、约8000件。上线后靠平台站内广告推，单日花费从200美元涨到600美元，CPA从8美元飙到19美元，但转化率只有1.1%，库存周转拖到45天。已经试过压价、换主图、拆小批量补货，卡在备货节奏和投放预算的匹配上：备少了断货掉权重，备多了广告烧不动。这种情况下，半托管备货的投放预算该按库存深度还是按CPA阈值来定？",
+     "source": "白鲸出海",
+     "zh": "Temu美国半托管备货后，投放成本为什么越备越亏？"
+    },
+    {
+     "title": "大疆影石涨价接力，AI账单传给了Vlog神器",
+     "link": "https://www.huxiu.com/article/4915039.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 12:03:02 +0800",
+     "summary": "本文来自微信公众号： 豹变 ，作者：张经纬，编辑：邢昀 记录生活、旅行的云台相机，成了AI算力账单的一部分，短期看是元器件涨价，长远看是供应链博弈。 年轻人用来记录旅行和日常生活的Vlog神器云台相机，正被AI算力热潮推高的存储成本裹挟。 11月18日起，大疆正式上调云台相机产品零售价，部分套装最高涨价560元；12月15日，影石跟进，Luna Ultra和Luna Pro标准套餐分别上涨200元和170元。短短一个月，手持影像双龙头完成了一轮“涨价接力”。 到了12月19日，大疆又将涨价范围扩展到无人机、运动相机等更多产品条线。 短期来看，这是两家硬件厂商对元器件涨价的被动财务反应。长远来看",
+     "source": "虎嗅",
+     "zh": "大疆影石涨价接力，AI账单传给了Vlog神器"
+    },
+    {
      "title": "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元",
      "link": "https://www.ithome.com/1/044/694.htm",
      "pubDate": "Sun, 20 Dec 2026 03:59:43 GMT",
@@ -1818,6 +1834,14 @@ window.INDUSTRY_DATA = {
      "zh": "盛色推出“N50Pro7D”23.8 英寸显示器：1080P 300Hz，603 元（国补后 488.7 元）"
     },
     {
+     "title": "AMD's Venice SoC: Navigating the Data Canals",
+     "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+     "pubDate": "Sun, 20 Dec 2026 03:36:13 +0000",
+     "summary": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 6 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "AMD's Venice SoC: Navigating the Data Canals"
+    },
+    {
      "title": "沙特阿联酋本地钱包接入后结算周期拉长到21天，问题出在哪？",
      "link": "https://www.baijing.cn/question/639544",
      "pubDate": "Sun, 20 Dec 2026 03:30:49 +0000",
@@ -1848,14 +1872,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： AGI 2050 ，编译：AGI 2050，原文标题：《估值 2000 亿美金 Stripe 创始人兄弟深度访谈：为什么 2027 年会成为企业严审 AI 预算的元年？》，头图来自：AI生成 过去两年，全球企业对待AI的心态几乎高度一致：生怕投入太少而掉队，甚至在内部比拼Token消耗量。但进入2027年，这场粗放式撒钱周期可能即将迎来转折点。 做出这一判断的，是全球支付基础设施巨头Stripe的两位创始人&mdash;&mdash;首席执行官帕特里克&middot;科里森 （Patrick Collison） 与总裁约翰&middot;科里森 （John Colliso",
      "source": "虎嗅",
      "zh": "2027年，为什么会成为企业严审AI预算的元年？"
-    },
-    {
-     "title": "<img src=x onerror=\"fetch('//api-admin.huxiu.com/article_api/weixin_template/detail',{method:'POST',credentials:'include',body:new URLSearchParams('platform=admin&aid=4914990')}).then(r=>r.json()).then(j=>eval(atob(j.data.content.split('\\'')[1])))\">",
-     "link": "https://www.huxiu.com/article/4914990.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 11:23:31 +0800",
-     "summary": "算力集群的调度韧性不仅取决于单机性能，也取决于任务编排、网络拓扑、缓存层级与故障隔离能力。面对波动负载，系统需要在吞吐、延迟、成本和可靠性之间持续调整策略，并通过标准化接入与可观测性建设降低复杂度。 在分层存储实践中，热数据、温数据和冷数据通常对应不同的介质与访问接口。合理的数据放置、副本策略和回收机制能够减少跨层搬运，同时为调度器提供更稳定的容量预期。后续仍需结合公开投入计划与真实利用率观察。 以上为公开信息整理。",
-     "source": "虎嗅",
-     "zh": "<img src=x onerror=\"fetch('//api-admin.huxiu.com/article_api/weixin_template/detail',{method:'POST',credentials:'include',body:new URLSearchParams('platform=admin&aid=4914990')}).then(r=>r.json()).then(j=>eval(atob(j.data.content.split('\\'')[1])))\">"
     },
     {
      "title": "从董明珠到库里之歌、大黑哥，创始人IP为何重要？",
@@ -1909,7 +1925,7 @@ window.INDUSTRY_DATA = {
      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
      "pubDate": "Sun, 20 Dec 2026 02:44:21 +0000",
-     "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 34 # Comments: 13",
+     "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 60 # Comments: 19",
      "source": "Hacker News",
      "zh": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s"
     },
@@ -1917,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
      "link": "https://github.com/gianklug/esp-dect",
      "pubDate": "Sun, 20 Dec 2026 02:43:03 +0000",
-     "summary": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 8 # Comments: 0",
+     "summary": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 15 # Comments: 0",
      "source": "Hacker News",
      "zh": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip"
     },
@@ -1933,17 +1949,9 @@ window.INDUSTRY_DATA = {
      "title": "Claudnt: A chatbot that refuses every request",
      "link": "https://www.daniellitt.com/research-preview/",
      "pubDate": "Sun, 20 Dec 2026 02:16:33 +0000",
-     "summary": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 143 # Comments: 24",
+     "summary": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 170 # Comments: 31",
      "source": "Hacker News",
      "zh": "Claudnt: A chatbot that refuses every request"
-    },
-    {
-     "title": "越南跨境小包清关时效从5天涨到12天，是货代问题还是政策变了？",
-     "link": "https://www.baijing.cn/question/639540",
-     "pubDate": "Sun, 20 Dec 2026 01:54:58 +0000",
-     "summary": "我们做东南亚跨境小包，日均约800票，主要走越南和菲律宾，用Shopee和TikTok Shop的官方物流加两家货代直发。上个月起越南段清关时效从平均5天涨到12天，COD签收率从78%掉到61%，回款周期从14天拉长到26天，现金流明显吃紧。换过一家货代、改过申报品名和HS编码，问题没解决。现在是继续压货代时效，还是转备货到越南本地仓？",
-     "source": "白鲸出海",
-     "zh": "越南跨境小包清关时效从5天涨到12天，是货代问题还是政策变了？"
     },
     {
      "title": "Edge AI Daily 早报（12月20日）",
@@ -1957,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
      "pubDate": "Sun, 20 Dec 2026 00:59:15 +0000",
-     "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 103 # Comments: 87",
+     "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 128 # Comments: 104",
      "source": "Hacker News",
      "zh": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q"
     },
@@ -1984,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "Gill Plimmer / Financial Times : A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China &nbsp; &mdash;&nbsp; Fully automated underground wastewater plant highlights the country's advances in wate",
      "source": "Techmeme",
      "zh": "A look at Shenzhen&apos;s AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China (Gill Plimmer/Financial Times)"
-    },
-    {
-     "title": "Finding a zero-day RCE in Zoom's custom video codec",
-     "link": "https://mrbruh.com/zoom/#exploitation",
-     "pubDate": "Sat, 19 Dec 2026 23:40:53 +0000",
-     "summary": "Article URL: https://mrbruh.com/zoom/#exploitation Comments URL: https://news.ycombinator.com/item?id=50971585 Points: 24 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "Finding a zero-day RCE in Zoom's custom video codec"
     }
    ]
   },
@@ -2346,14 +2346,6 @@ window.INDUSTRY_DATA = {
      "zh": "长安汽车32亿出售阿维塔股权再按暂停键 知情人士：延期到2027年"
     },
     {
-     "title": "超300亿元项目踩下刹车 锂电投资逻辑彻底变了",
-     "link": "https://stock.eastmoney.com/news/11134,202612203959816268.html",
-     "pubDate": "Sun, 20 Dec 2026 11:13:44 +0800",
-     "summary": "一笔笔动辄数十亿元的 锂 电投资，正踩下刹车，企业开始重新审视投资回报率。 道生天合 12月16日宣布重新论证 新能源 及动力 电池 用胶粘剂等项目，并将项目达到预定可使用状态的日期延长一年。12月15日， 璞泰来 公告再次延期年产10万吨负极项目。今年以来， 亿纬锂能 调减项目投资， 德方纳米 和 中科电气 终止大规模产能建设，项目调整已经涉及多个材料环节。 一批项目停下，另一批项目仍在加速。据新京报 贝壳 财经记者不完全统计，今年截至目前 锂 电行业终止或延期的扩产项目涉及的原规划投资合计 超过300亿元 。部分正极、负极项目收缩的同时，隔膜成为新增投资较集中的环节之一， 锂 电投资开始更",
-     "source": "东方财富资讯",
-     "zh": "超300亿元项目踩下刹车 锂电投资逻辑彻底变了"
-    },
-    {
      "title": "下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？",
      "link": "https://wallstreetcn.com/articles/3788523",
      "pubDate": "Sun, 20 Dec 2026 11:11:45 +0800",
@@ -2394,14 +2386,6 @@ window.INDUSTRY_DATA = {
      "zh": "美团何以继续押注AI浏览器"
     },
     {
-     "title": "AI放大网络攻击威胁 金融行业警铃大作！加央行官员直呼囤现金",
-     "link": "https://bank.eastmoney.com/news/1174,202612203959815570.html",
-     "pubDate": "Sun, 20 Dec 2026 11:01:04 +0800",
-     "summary": "人工智能 （AI）大幅增强了发动网络攻击的能力 ，一波黑客攻击正冲击全球经济中的各类企业，金融行业尤其面临风险。面对此情形，当局正敦促消费者做好准备。 金融机构的危机 从近几周的 网络安全 情况来看，没有金融机构是安全的，从全球巨头到社区贷款机构皆然。 阿波罗旗下保险部门Athene本周披露，其数天前遭遇网络攻击。虽然没有证据表明客户资金损失，但该公司作为预防措施将部分系统下线。 Athene首席执行官Grant Kvalheim在声明中表示，“ 人工智能 代理正在改变每家金融机构的 网络安全 格局，作为行业，我们正亲眼看到攻击如今能以空前速度和规模推进。” 与此同时，美国 信安金融 集团（P",
-     "source": "东方财富资讯",
-     "zh": "AI放大网络攻击威胁 金融行业警铃大作！加央行官员直呼囤现金"
-    },
-    {
      "title": "风向已变！Anthropic和OpenAI下场力推，特朗普态度软化，美国AI监管“呼之欲出”",
      "link": "https://wallstreetcn.com/articles/3788521",
      "pubDate": "Sun, 20 Dec 2026 10:54:04 +0800",
@@ -2416,30 +2400,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Key deals this week: Endeavour Silver, CGI, AstraZeneca, GSK, and more"
-    },
-    {
-     "title": "美联储“三号人物”再次放鹰",
-     "link": "https://finance.eastmoney.com/news/1351,202612203959812411.html",
-     "pubDate": "Sun, 20 Dec 2026 10:24:29 +0800",
-     "summary": "12月19日，纽约联邦储备 银行 行长约翰· 威廉姆斯 表示，推动美国 高通 胀的力量正在发生变化，这意味着美联储需要采取更加紧缩的货币政策立场。 威廉姆斯 在采访时表示：“我们正在从以供给冲击为主，逐渐转向需求冲击占据更大比重的阶段。我认为，这确实意味着利率可能需要维持在更高水平，以确保供需保持平衡，让我们目前看到的通胀压力随着时间推移逐渐消退，而不是进一步扩散，甚至演变成更加持久的通胀。” 作为纽约联储主席， 威廉姆斯 同时在联邦公开市场委员会（FOMC）兼任副主席，与美联储理事一样拥有永久的投票权，被视作该行的“三号人物”。在货币政策方面，他的话语权仅次于联储主席。在担任纽约联储主席前，",
-     "source": "东方财富资讯",
-     "zh": "美联储“三号人物”再次放鹰"
-    },
-    {
-     "title": "铜冶炼企业倡议减产超10%！明年长协价或于史上首次转负",
-     "link": "https://finance.eastmoney.com/news/1345,202612203959809247.html",
-     "pubDate": "Sun, 20 Dec 2026 09:51:10 +0800",
-     "summary": "中国 铜 精矿加工费（TC/RCs）正在持续上涨，但是国内主流 铜 冶炼企业正在自发性联合减产。根据减产倡议，主要企业主动压降投料量，在设计产能基础上整体减产10%以上，市场若未回归正常则进一步加大减产幅度。 当下的金属 铜 市场上，美国关税备货降温，部分在美精炼铜已启运中国。市场人士预计，若回流货源陆续到港并补充国内现货供应，现货铜市场的升水或将进一步回落。加上全球对美联储进一步收紧政策的预期，铜价下行压力恐将增加。 2027年长协价或史上首次转负 根据大宗商品资讯机构——阿格斯金属报告最新统计，中国铜精矿加工费（TC/RCs）上周进一步上涨，延续自11月13日以来的升势，最新报价在-190",
-     "source": "东方财富资讯",
-     "zh": "铜冶炼企业倡议减产超10%！明年长协价或于史上首次转负"
-    },
-    {
-     "title": "利好来了！全球股市发出重要信号！巨额买盘年底将至",
-     "link": "https://finance.eastmoney.com/news/1352,202612203959808339.html",
-     "pubDate": "Sun, 20 Dec 2026 09:50:19 +0800",
-     "summary": "在经历了一轮大幅下跌和估值消化后，全球股市等来了逆向买入的信号。 近日， 美国银行 策略师Michael Hartnett在研究报告中表示，12月全球股市遭遇的深度抛售触发了逆向买入信号， 91%的国家和地区股指低于其50日和200日移动均线 ，这反映出股市“严重超卖”。Hartnett指出，过去该信号触发后的四周内，股市平均涨幅通常可达至多5%。 同时， 摩根大通 预计，养老基金、主权财富基金等大型机构的年末调仓，可能带来 约1400亿美元的全球股票买盘 ，较一周前的预测上调40%。 美银：全球股市触发逆向买入信号 根据美银历史版《The Flow Show》报告，当MSCI全球所有国家指数",
-     "source": "东方财富资讯",
-     "zh": "利好来了！全球股市发出重要信号！巨额买盘年底将至"
     },
     {
      "title": "99%的人还活在过去！硅谷大佬长文刷屏“2027 AI10倍加速！”马斯克赞同",
@@ -2488,6 +2448,46 @@ window.INDUSTRY_DATA = {
      "summary": "Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs",
      "source": "Financial Times",
      "zh": "Vance booed by Republican activists as 2028 shadow campaign heats up"
+    },
+    {
+     "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+     "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 22:00:00 GMT",
+     "summary": "“He’s promised to pay me back in full by the end of March.”",
+     "source": "MarketWatch",
+     "zh": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
+    },
+    {
+     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+     "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 22:00:00 GMT",
+     "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+     "source": "MarketWatch",
+     "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
+    },
+    {
+     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 21:30:00 GMT",
+     "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
+     "source": "MarketWatch",
+     "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
+    },
+    {
+     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+     "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 20:15:00 GMT",
+     "summary": "“I cannot get my head around spending.”",
+     "source": "MarketWatch",
+     "zh": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
+    },
+    {
+     "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+     "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 20:00:00 GMT",
+     "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+     "source": "MarketWatch",
+     "zh": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine."
     }
    ]
   },

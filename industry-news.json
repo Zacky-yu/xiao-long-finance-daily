@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/21 01:32:11",
+ "generated_at": "2026/12/21 01:44:36",
  "recent_days": 7,
  "industries": [
   {
@@ -417,14 +417,6 @@
      "zh": "Beyond Moore’s Law: The Emerging Architecture of AI Computing at IEDM 2026"
     },
     {
-     "title": "Worries About UMTS",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/worries-about-umts-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 14:22:24 +0000",
-     "summary": "30 years ago senior mobile phone executives were worrying about the problems ahead in creating a global standard out of the third generation digital mobile phone proposal UMTS. “To have […] The post Worries About UMTS appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Worries About UMTS"
-    },
-    {
      "title": "TSMC’s A14 at IEDM 2026: Smaller SRAM and Finer-Pitch 3D Integration",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377503-tsmcs-a14-at-iedm-2026-smaller-sram-and-finer-pitch-3d-integration/",
      "pubDate": "Fri, 18 Dec 2026 14:00:32 +0000",
@@ -457,44 +449,52 @@
      "zh": "IBM, IonQ Make the Case for Enterprise Quantum Computing"
     },
     {
-     "title": "DRAM spot price continues to fall",
-     "link": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:15:55 +0000",
-     "summary": "Overall demand has shown no improvement, leaving the market without buying support, said TrendForce yesterday. ‘Most suppliers have stopped quoting proactively to wait and see how conditions develop, resulting in […] The post DRAM spot price continues to fall appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "DRAM spot price continues to fall"
+     "title": "The Backside of Future Chips Will Do More Than Deliver Power",
+     "link": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
+     "pubDate": "Thu, 17 Dec 2026 19:26:05 +0000",
+     "summary": "Today’s chips are getting congested. So why not flip the wafer over, and double the available area? This week at the IEEE International Electron Devices Meeting in San Francisco, researchers discussed early research that shows the potential of this promising idea. For the past year, Intel Foundry ha",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "The Backside of Future Chips Will Do More Than Deliver Power"
     },
     {
-     "title": "Datacentre building boom to last through 2027",
-     "link": "https://www.electronicsweekly.com/news/business/data-centre-building-boom-to-last-through-2027-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:12:09 +0000",
-     "summary": "Q3 Datacentre Physical Infrastructure (DCPI) manufacturer revenues grew 39% YoY to $17.5 billion, says Dell’Oro, as demand for AI datacentre capacity shows no sign of softening. “Financial markets may be […] The post Datacentre building boom to last through 2027 appeared first on Electronics Weekly ",
-     "source": "Electronics Weekly",
-     "zh": "Datacentre building boom to last through 2027"
+     "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
+     "link": "https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai/",
+     "pubDate": "Thu, 17 Dec 2026 19:10:12 +0000",
+     "summary": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS. The post STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI"
     },
     {
-     "title": "Navitas and  X-Fab to invest $100m in SiC by 2030",
-     "link": "https://www.electronicsweekly.com/news/business/navigate-and-x-fab-to-invest-100m-in-sic-by-2030-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:05:46 +0000",
-     "summary": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
-     "source": "Electronics Weekly",
-     "zh": "Navitas and  X-Fab to invest $100m in SiC by 2030"
+     "title": "Micron and Wolfspeed announce $600m strategic collaboration",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/wolfspeed-micron-171226.shtml",
+     "pubDate": "Thu, 17 Dec 2026 18:22:30 GMT",
+     "summary": "Wolfspeed Inc of Durham, NC, USA — which makes silicon carbide (SiC) materials and power semiconductor devices — and Micron Technology Inc of Boise, ID, USA have announced a $600m strategic collaboration – including a $200m equity investment – to advance next-generation semiconductor technologies, a",
+     "source": "Semiconductor Today",
+     "zh": "Micron and Wolfspeed announce $600m strategic collaboration"
     },
     {
-     "title": "Eicedriver 650V half-bridge gate driver ICs",
-     "link": "https://www.electronicsweekly.com/news/products/eicedriver-650v-half-bridge-gate-driver-ics-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:03:22 +0000",
-     "summary": "Infineon has introduced two EiceDRIVER 650V half-bridge gate driver ICs for IGBTs, silicon MOSFETs and CoolSiC MOSFETs. The devices are the industry’s first 650V half-bridge gate driver ICs to integrate […] The post Eicedriver 650V half-bridge gate driver ICs appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Eicedriver 650V half-bridge gate driver ICs"
+     "title": "Scaling Optical Interconnects: The Production Test Challenge",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/teradyne/375899-optical-testing-becomes-critical-to-scaling-ai-infrastructure/",
+     "pubDate": "Thu, 17 Dec 2026 18:00:49 +0000",
+     "summary": "AI infrastructure depends on moving data between accelerators, memory and switches. As those connections demand more bandwidth, their power consumption becomes an increasingly important constraint. Optical technologies offer ways to improve communication efficiency, encouraging designers to bring op",
+     "source": "SemiWiki",
+     "zh": "Scaling Optical Interconnects: The Production Test Challenge"
     },
     {
-     "title": "Innexis ANA now on Google Cloud",
-     "link": "https://www.electronicsweekly.com/news/business/innexis-ana-now-on-google-cloud-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:02:13 +0000",
-     "summary": "Siemens has announced that Innexis Architecture Native Acceleration (ANA) software now supports deployment on Google Cloud, enabling earlier software development and validation for physical AI systems including SDVs, robotics and […] The post Innexis ANA now on Google Cloud appeared first on Electro",
-     "source": "Electronics Weekly",
-     "zh": "Innexis ANA now on Google Cloud"
+     "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
+     "link": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
+     "pubDate": "Thu, 17 Dec 2026 15:30:09 +0000",
+     "summary": "Nordic CEO said that edge AI will come to every device. The wireless MCU company is adding NPU capabilities to all its product lines. The post Nordic Plugs Into Edge AI’s Silent Revolution appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Nordic Plugs Into Edge AI’s Silent Revolution"
+    },
+    {
+     "title": "Could Hardwired Hardware Pause Frontier AI Development?",
+     "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+     "pubDate": "Thu, 17 Dec 2026 14:00:01 +0000",
+     "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry lead",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "Could Hardwired Hardware Pause Frontier AI Development?"
     }
    ]
   },
@@ -1012,17 +1012,17 @@
      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
      "link": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
      "pubDate": "Fri, 18 Dec 2026 11:12:41 -0500",
-     "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
+     "summary": "The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
      "source": "Utility Dive",
      "zh": "New York, other states sue Trump administration over $1.22B offshore wind buyback"
     },
     {
-     "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
+     "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
      "link": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
      "pubDate": "Fri, 18 Dec 2026 10:13:01 -0500",
-     "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
+     "summary": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Backed by Google, it&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
      "source": "Utility Dive",
-     "zh": "Construction begins on large gas plant with carbon capture, possibly a first in the US"
+     "zh": "Construction begins on large gas plant with carbon capture, possibly a US first"
     },
     {
      "title": "Manufacturing round-up: Midsummer equipment order, SolarMax manufacturing plant and Mission Solar, Tongwei new modules",
@@ -1308,7 +1308,7 @@
      "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
      "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
      "pubDate": "Sun, 20 Dec 2026 14:24:25 +0000",
-     "summary": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 during a window opening at 3 p.m. CST (4 p.m. EST / 2100 UTC).",
+     "summary": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 at 3:01 p.m. CST (4:01 p.m. EST / 2101 UTC)",
      "source": "Spaceflight Now",
      "zh": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16"
     },
@@ -1777,12 +1777,12 @@
      "zh": "机构媒体沦为GEO的铺量垃圾场"
     },
     {
-     "title": "It's (Already) Too Late",
+     "title": "It's already too late",
      "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
      "pubDate": "Sun, 20 Dec 2026 16:41:00 +0000",
-     "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 105 # Comments: 40",
+     "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 187 # Comments: 129",
      "source": "Hacker News",
-     "zh": "It's (Already) Too Late"
+     "zh": "It's already too late"
     },
     {
      "title": "Quest Diagnostics says a breach found in October exposed ~2.45M people&apos;s data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs (Lawrence Abrams/BleepingComputer)",
@@ -1844,7 +1844,7 @@
      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
      "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
      "pubDate": "Sun, 20 Dec 2026 15:23:44 +0000",
-     "summary": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 18 # Comments: 1",
+     "summary": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 23 # Comments: 2",
      "source": "Hacker News",
      "zh": "The free-energy principle: a unified brain theory? (2010) [pdf]"
     },
@@ -1900,7 +1900,7 @@
      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
      "link": "https://github.com/hitxueliang/cancel-without-pain",
      "pubDate": "Sun, 20 Dec 2026 14:40:15 +0000",
-     "summary": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 54 # Comments: 3",
+     "summary": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 58 # Comments: 4",
      "source": "Hacker News",
      "zh": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts"
     },
@@ -1916,7 +1916,7 @@
      "title": "What RLHF and human in the loop mean",
      "link": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
      "pubDate": "Sun, 20 Dec 2026 13:27:42 +0000",
-     "summary": "Article URL: https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean Comments URL: https://news.ycombinator.com/item?id=50976694 Points: 28 # Comments: 5",
+     "summary": "Article URL: https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean Comments URL: https://news.ycombinator.com/item?id=50976694 Points: 30 # Comments: 5",
      "source": "Hacker News",
      "zh": "What RLHF and human in the loop mean"
     },
@@ -1932,7 +1932,7 @@
      "title": "Block Anthropic traffic from your websites",
      "link": "https://github.com/LEXUGE/robotic",
      "pubDate": "Sun, 20 Dec 2026 12:37:23 +0000",
-     "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 975 # Comments: 411",
+     "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1005 # Comments: 416",
      "source": "Hacker News",
      "zh": "Block Anthropic traffic from your websites"
     },
@@ -1988,7 +1988,7 @@
      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
      "pubDate": "Sun, 20 Dec 2026 11:13:15 +0000",
-     "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 398 # Comments: 226",
+     "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 413 # Comments: 230",
      "source": "Hacker News",
      "zh": "Cloudflare blocks users who try to avoid being fingerprinted"
     }
@@ -2000,6 +2000,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "How to turn off the MacBook Pro glowing LED logo",
+     "link": "https://www.engadget.com/2345429/how-to-turn-off-macbook-pro-proled-xdr-display-led-logo/",
+     "pubDate": "Sun, 20 Dec 2026 17:30:00 +0000",
+     "summary": "After a decade of non-glowing Apple logos, the back of the new MacBook Pro lights up again. But if you find that a bit flashy, there's a solution.",
+     "source": "Engadget",
+     "zh": "How to turn off the MacBook Pro glowing LED logo"
+    },
     {
      "title": "iPhone Duo: Three iPad-inspired improvements I’d like to see with iOS 28",
      "link": "https://9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad/",
@@ -2063,14 +2071,6 @@
      "summary": "Your phone doesn't keep a record of past location shares, but old message threads and map history tools still store data. Here's how to manage both.",
      "source": "Engadget",
      "zh": "Does your phone keep a history of who you've shared your location with?"
-    },
-    {
-     "title": "A Samsung One UI 9 issue that broke Android Auto has been fixed",
-     "link": "https://www.engadget.com/2343091/samsung-one-ui-9-android-auto-issue-fixed/",
-     "pubDate": "Sun, 20 Dec 2026 16:15:00 +0000",
-     "summary": "Some Samsung Galaxy phone owners are having issues with Android Auto. A fix is on its way.",
-     "source": "Engadget",
-     "zh": "A Samsung One UI 9 issue that broke Android Auto has been fixed"
     },
     {
      "title": "Weekly poll: what do you think about the Honor Magic9 Pro Max?",
@@ -2249,6 +2249,30 @@
    "total": 13,
    "items": [
     {
+     "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+     "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+     "pubDate": "Sun, 20 Dec 2026 17:39:54 GMT",
+     "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+     "source": "CNBC",
+     "zh": "Senate approves chip export control bills amid Nvidia scandal, sends to House"
+    },
+    {
+     "title": "伊拉克正与道达尔能源、康菲石油公司商讨油田开发计划",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959930983.html",
+     "pubDate": "Mon, 21 Dec 2026 01:32:53 +0800",
+     "summary": "伊拉克正与 道达尔 能源、 康菲石油 公司商讨油田开发计划。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "伊拉克正与道达尔能源、康菲石油公司商讨油田开发计划"
+    },
+    {
+     "title": "巴基斯坦外交部：4名巴公民在伊朗遇袭身亡",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959930837.html",
+     "pubDate": "Mon, 21 Dec 2026 01:27:23 +0800",
+     "summary": "巴基斯坦外交部20日发表声明说，伊朗锡斯坦-俾路支斯坦省19日发生一起袭击事件，造成4名巴公民死亡，另有2人重伤。 声明说，巴方强烈谴责此次袭击事件，巴驻伊朗外交使团已与伊朗政府取得联系，寻求对伤者进行领事探视，协调伤者治疗事宜以及将遇难者遗体运回巴基斯坦。 声明表示，巴方希望伊朗政府给予全力配合，呼吁彻查该事件并将凶手绳之以法。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "巴基斯坦外交部：4名巴公民在伊朗遇袭身亡"
+    },
+    {
      "title": "美国参议院通过了一项旨在重塑大学体育的全面立法",
      "link": "https://finance.eastmoney.com/news/1351,202612213959930660.html",
      "pubDate": "Mon, 21 Dec 2026 01:20:38 +0800",
@@ -2260,7 +2284,7 @@
      "title": "伊朗称霍尔木兹海峡附近海域发生两起油轮爆炸事件",
      "link": "https://finance.eastmoney.com/news/1351,202612213959930536.html",
      "pubDate": "Mon, 21 Dec 2026 01:19:34 +0800",
-     "summary": "伊朗伊斯兰革命卫队海军当地时间20日宣布，当晚有两艘油轮在触雷后发生爆炸并起火。其中一艘油轮在霍尔木兹海峡盖奈姆岛以北海域发生爆炸，另一艘则在霍尔木兹海峡以西海域发生爆炸。 （文章来源：财联社）",
+     "summary": "伊朗伊斯兰革命卫队海军当地时间20日宣布，当晚有两艘油轮在触雷后发生爆炸并起火。其中一艘油轮在霍尔木兹海峡盖奈姆岛以北海域发生爆炸，另一艘则在霍尔木兹海峡以西海域发生爆炸。 （文章来源：央视新闻）",
      "source": "东方财富股票",
      "zh": "伊朗称霍尔木兹海峡附近海域发生两起油轮爆炸事件"
     },
@@ -2273,34 +2297,10 @@
      "zh": "宇隆科技确定发行价格为7.23元/股 对应市盈率28.88倍"
     },
     {
-     "title": "鲁比奥对共和党能否赢得2028年大选持怀疑态度",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959930469.html",
-     "pubDate": "Mon, 21 Dec 2026 01:12:39 +0800",
-     "summary": "美国国务卿鲁比奥曾讨论2028年总统大选，其曾对友人表示，他对任何共和党候选人能赢得2028年总统大选都持怀疑态度。早在共和党中期选举失利之前，鲁比奥就已表达过怀疑。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "鲁比奥对共和党能否赢得2028年大选持怀疑态度"
-    },
-    {
-     "title": "卢特尼克因英伟达芯片问题再遭共和党批评",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959930293.html",
-     "pubDate": "Mon, 21 Dec 2026 01:10:36 +0800",
-     "summary": "美国共和党参议员批评商务部长卢特尼克对其部门芯片出口管制的处理，质疑他关于先进 英伟达 芯片去向的解释。参议员吉姆·班克斯拒绝卢特尼克把责任推给特朗普政府其他官员的做法，称卢特尼克在将一家公司列入美国实体清单一事上“行动太少、太晚”。参议院 银行 委员会主席蒂姆·斯科特呼吁增加听证和调取文件以确定责任方，并对政府官员是否以美国最佳利益行事表示怀疑。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "卢特尼克因英伟达芯片问题再遭共和党批评"
-    },
-    {
-     "title": "美国参议院通过先进AI芯片出口管制法案 众议院料于周一表决",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959930121.html",
-     "pubDate": "Mon, 21 Dec 2026 01:05:24 +0800",
-     "summary": "在围绕 英伟达 首席执行官黄仁勋的争议发生后，美国参议院通过了针对先进 人工智能 (AI)芯片及设备的新出口管制法案。一名参议院助手表示，参议院通过的法案条款包括《 人工智能 监管法案》（AI Overwatch Act）、《芯片安全法案》和《硬件技术管制多边协调法案》（Match Act）的相关版本。这些立法文本经连夜磋商达成并获得通过，目前尚未公布。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国参议院通过先进AI芯片出口管制法案 众议院料于周一表决"
-    },
-    {
      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
      "pubDate": "Sun, 20 Dec 2026 17:05:00 GMT",
-     "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
+     "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
      "source": "MarketWatch",
      "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
     },
@@ -2409,6 +2409,14 @@
      "zh": "南财法治通 | 校园题材包装软色情 警惕不良网文侵害未成年人"
     },
     {
+     "title": "12月20日晚间央视新闻联播要闻集锦",
+     "link": "https://finance.eastmoney.com/news/1345,202612203959896851.html",
+     "pubDate": "Sun, 20 Dec 2026 21:00:27 +0800",
+     "summary": "今日摘要 习近平总书记指出，要把海南 自由贸易港 打造成为引领我国新时代对外开放的重要门户。锚定这个目标，海南 自由贸易港 科学有序推进全岛封关运作，让政策红利持续释放，高水平对外开放迈出坚实步伐。 群众身边不正之风和腐败问题集中整治开展以来，各级纪检监察机关惩贪腐、治顽疾、办实事，回应群众期盼，厚植党的执政根基。 今年前11个月，新质生产力等重点领域投资较快增长，现代化产业体系加快建设。 针对招投标规则不一、监管交叉难题，【一线调研】今天走进浙江，看当地如何破除地方壁垒，护航公平竞争。 朝鲜媒体批评日本企图重走侵略老路。 伊朗称，又有四艘“违规”油轮在霍尔木兹海峡爆炸。 内容速览 【新思想引",
+     "source": "东方财富资讯",
+     "zh": "12月20日晚间央视新闻联播要闻集锦"
+    },
+    {
      "title": "Running shoes are booming. Wall Street isn&apos;t sold",
      "link": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
      "pubDate": "Sun, 20 Dec 2026 13:00:01 GMT",
@@ -2465,28 +2473,20 @@
      "zh": "New Berkshire buys push its Delta stake above 10%"
     },
     {
+     "title": "12月沪深IPO终止数量创年内新高 发行端同步降温",
+     "link": "https://stock.eastmoney.com/news/11215,202612203959895653.html",
+     "pubDate": "Sun, 20 Dec 2026 20:27:00 +0800",
+     "summary": "IPO审核市场新动态。 随着时间步入12月，沪深IPO市场的终止现象明显增加。根据券商中国记者统计，截至18日，单月沪深IPO 市场终止家数已创下年内新高。 与此同时，发行端同步降温，四季度发行规模持续走低，尤其自11月以来IPO募资金额大幅下滑。 近期，监管层频频发声，提出进一步健全用好稳市机制，加强IPO、再融资、 融资融券 等逆周期调节。 终止数量创单月新高 12月18日，思哲睿科创板IPO项目在最终注册环节“梦断上市路”。公开信息显示，该IPO项目计划募集资金20.29亿元，早在2023年“提交注册”，随后进程长期停滞，注册环节耗时超3年，如今发行人和主承销商撤回上市申请文件。 同日，",
+     "source": "东方财富资讯",
+     "zh": "12月沪深IPO终止数量创年内新高 发行端同步降温"
+    },
+    {
      "title": "“2026中国房地产产品力TOP100”发布会在沪举行",
      "link": "http://www.eeo.com.cn/2026/1220/1133882.shtml",
      "pubDate": "Sun, 20 Dec 2026 20:26:21 +0800",
      "summary": "本报讯 （记者 张文湘 见习记者 占健宇）日前，“现房时代产品价值重构——2026中国房地产产品力TOP100”发布会在上海举行。 发布会现场，《2026中国房地产企业产品力TOP100》《2026全国十大产品系》《2026全国十大作品》《中国好房子企业TOP10》《中国好房子作品TOP20》等年度榜单依次揭晓，同时发布好房子五大维度单项奖、全国潜力城市产品力特别奖等评选成果及相关白皮书。据悉，本次评选历经近两个月的数据筛选与调研...",
      "source": "经济观察网",
      "zh": "“2026中国房地产产品力TOP100”发布会在沪举行"
-    },
-    {
-     "title": "蔚来全新ET5T售价27.88万元起 瞄准30万元级家庭用车市场",
-     "link": "http://www.eeo.com.cn/2026/1220/1133881.shtml",
-     "pubDate": "Sun, 20 Dec 2026 20:26:17 +0800",
-     "summary": "本报讯 （记者刘钊） 12月19日晚，在武汉举行的2026蔚来日上，蔚来发布全新智能电动旅行车ET5T，整车售价27.88万元起，采用电池租用方式购车，售价17.08万元起。新车于当晚开启预订。 <img id=\"http://www.zqrb.cn/apipost/2026-12-20/02822daa-a55e-406a-b1c0-4226a34185eb.png\" src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/png/6174F224A41644306C78C33DB6676324.png\" alt=",
-     "source": "经济观察网",
-     "zh": "蔚来全新ET5T售价27.88万元起 瞄准30万元级家庭用车市场"
-    },
-    {
-     "title": "在湖光山色间畅享运动乐趣 “悦动山城”2026重庆龙水湖欢乐跑运动嘉年华举行",
-     "link": "http://www.eeo.com.cn/2026/1220/1133880.shtml",
-     "pubDate": "Sun, 20 Dec 2026 20:26:15 +0800",
-     "summary": "<img src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/BFB9E07A6C791F7E0E0487215A7E2AF1.jpg\" data-target=\"2134606034105933825\" data-origin=\"https://res.cqhlw.cn/contentcloud/1/ORIGINAL/MEDIA/PICTURE/2026/12/20/e45c830956354dccaf409c245ed31f0f_wh1024x683.jpg\" alt=\"“悦动山城”2026重庆龙水湖",
-     "source": "经济观察网",
-     "zh": "在湖光山色间畅享运动乐趣 “悦动山城”2026重庆龙水湖欢乐跑运动嘉年华举行"
     }
    ]
   },
@@ -2521,20 +2521,20 @@
      "zh": "NASA's Europa Clipper spacecraft snaps mesmerizing infrared views of Earth"
     },
     {
-     "title": "What do animals do before going to 'war'?",
-     "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
-     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
-     "summary": "Much like humans, animals' battle preparations are just as complex as the fighting itself.",
-     "source": "Live Science",
-     "zh": "What do animals do before going to 'war'?"
-    },
-    {
      "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
      "link": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
      "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
      "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
      "source": "Live Science",
      "zh": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region."
+    },
+    {
+     "title": "What do animals do before going to 'war'?",
+     "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
+     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
+     "summary": "Much like humans, animals' battle preparations are just as complex as the fighting itself.",
+     "source": "Live Science",
+     "zh": "What do animals do before going to 'war'?"
     },
     {
      "title": "'Farting' comet does something never seen before",

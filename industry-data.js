@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/20 12:51:52",
+ "generated_at": "2026/12/20 13:12:01",
  "recent_days": 7,
  "industries": [
   {
@@ -66,30 +66,6 @@ window.INDUSTRY_DATA = {
      "zh": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour"
     },
     {
-     "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-     "link": "https://www.qbitai.com/2026/12/518011.html",
-     "pubDate": "Sat, 19 Dec 2026 15:59:08 +0000",
-     "summary": "想成为死前发财的游戏界梵高。",
-     "source": "量子位",
-     "zh": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈"
-    },
-    {
-     "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-     "link": "https://www.qbitai.com/2026/12/518009.html",
-     "pubDate": "Sat, 19 Dec 2026 15:56:44 +0000",
-     "summary": "没拍到的东西，也能被AI猜出来了！",
-     "source": "量子位",
-     "zh": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。"
-    },
-    {
-     "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
-     "link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
-     "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
-     "summary": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websites, analyzing data, managing notes, building apps, and generating videos.",
-     "source": "KDnuggets",
-     "zh": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing"
-    },
-    {
      "title": "NeurIPS'26 | 0标注数据，表格预测性能超越32 shot！",
      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750158&idx=3&sn=088cc9d0f8545a415d59668d27138902",
      "pubDate": "Sat, 19 Dec 2026 20:33:00 +0800",
@@ -120,14 +96,6 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | 江宇 编辑 | 漠影 为了拍一支电视机广告，索尼曾经往美国旧金山的街头倾倒了25万颗彩色弹力球。 2005年，在舒缓的吉他声中，成千上万颗五颜六色的小球沿着旧金山陡峭的街道奔涌而下。 这支名为《Balls》的广告，是为了向消费者展示索尼BRAVIA液晶电视的色彩表现力。片中这场声势浩大的彩球雨，也是实打实拍出来的。 ▲索尼BRAVIA《Balls》广告片段 两年后，索尼又将片场搬到了纽约。为了让200只五颜六色的黏土兔子在纽约街头蹦蹦跳跳，40名动画师花了三周时间，制作了10万张静态图像，最终呈现出一支仅有60秒的定格动画广告。 ▲索尼BRAVIA《Play-Doh》广告片段",
      "source": "智东西",
      "zh": "即梦首发“六边形战士”Seedance 2.6！死磕动作、画面和镜头控制"
-    },
-    {
-     "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
-     "link": "https://www.qbitai.com/2026/12/517999.html",
-     "pubDate": "Sat, 19 Dec 2026 07:39:59 +0000",
-     "summary": "",
-     "source": "量子位",
-     "zh": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元"
     },
     {
      "title": "告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，提速5.9倍、跨数据集全面领跑",
@@ -168,30 +136,6 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 编译 | 毕伟豪 编辑｜云鹏 智东西12月19日消息，刚刚，Meta正式发布Muse Glimmer 1.5，这是一款 拥有300亿参数的多模态稠密模型 ，重点强化了编程、Agent任务执行及多模态理解能力，支持超过100万Token的上下文窗口， 单张消费级显卡即可运行 。 ▲Muse Glimmer 1.5模型卡（图源：Huggingface） Meta首席AI官、超级智能实验室负责人Alexandr Wang下场为新模型宣传，直言Muse Glimmer 1.5在保持300亿参数架构不变的情况下实现了性能的大幅跃升，能够承担更复杂的编程任务，同时依然可以在消费级硬件上本地运行。 ",
      "source": "智东西",
      "zh": "30B！Meta开源新模型：一张显卡就能跑，智能体编程打赢Kimi K3.1 Pro"
-    },
-    {
-     "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
-     "link": "https://www.qbitai.com/2026/12/517993.html",
-     "pubDate": "Sat, 19 Dec 2026 00:48:24 +0000",
-     "summary": "从预测结构到设计功能，生命科学迎来关键跃迁",
-     "source": "量子位",
-     "zh": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027"
-    },
-    {
-     "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
-     "link": "https://www.qbitai.com/2026/12/517995.html",
-     "pubDate": "Sat, 19 Dec 2026 00:44:48 +0000",
-     "summary": "未来数学论文的价值更多体现在叙事上",
-     "source": "量子位",
-     "zh": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明"
-    },
-    {
-     "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-     "link": "https://www.qbitai.com/2026/12/517989.html",
-     "pubDate": "Sat, 19 Dec 2026 00:38:55 +0000",
-     "summary": "编程成本暴降30%",
-     "source": "量子位",
-     "zh": "刚刚，谷歌发布新一代Gemini：为并行开发而生"
     },
     {
      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -248,6 +192,62 @@ window.INDUSTRY_DATA = {
      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
      "source": "TechCrunch AI",
      "zh": "OpenAI adds live video chat to ChatGPT"
+    },
+    {
+     "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+     "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+     "pubDate": "Fri, 18 Dec 2026 14:43:28 +0000",
+     "summary": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks. The post Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Mod",
+     "source": "MarkTechPost",
+     "zh": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model"
+    },
+    {
+     "title": "GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=3&sn=f3bc12234828fe9d9d7331f8c51af7f0",
+     "pubDate": "Fri, 18 Dec 2026 22:29:00 +0800",
+     "summary": "机器人也要在工作中自我进化。",
+     "source": "机器之心",
+     "zh": "GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分"
+    },
+    {
+     "title": "「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=2&sn=407f21c2f10daeccc84124d43530f99c",
+     "pubDate": "Fri, 18 Dec 2026 22:29:00 +0800",
+     "summary": "谁掌握算力，谁就掌握谷歌。",
+     "source": "机器之心",
+     "zh": "「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光"
+    },
+    {
+     "title": "GPT-6.3 Astra封神视频，被打假了？",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=1&sn=27cf0b9c4717258299d2b946edf38336",
+     "pubDate": "Fri, 18 Dec 2026 22:29:00 +0800",
+     "summary": "演示视频真真假假。",
+     "source": "机器之心",
+     "zh": "GPT-6.3 Astra封神视频，被打假了？"
+    },
+    {
+     "title": "我LibTV里拷打Seedance 2.6：机器人在新模型加持下也学会演戏了",
+     "link": "https://zhidx.com/p/621895.html",
+     "pubDate": "Fri, 18 Dec 2026 22:00:34 +0800",
+     "summary": "智东西 作者 | 毕伟豪 编辑｜漠影 最近， 视频生成模型战场简直可以用惨烈来形容 。从画质、运镜到动作表现等等，各家可谓八仙过海，各显神通。 今天，LibTV正式上线字节跳动最新一代视频生成模型Seedance 2.6。这一次，字节选择了两个有些刁钻、却直接决定影视作品质量的突破方向—— 演技和导演能力 。 话不多说，先来看一段视频。我们 没有给出详细的分镜和表演指令 ，仅仅提供了剧情，剩下的都交给模型自由发挥。 除夕夜，一名留在消防站值班的年轻消防员，意外吃到了妈妈亲手包的饺子。 类似的内容，或许我们在短视频平台上已经刷到过无数次了，但几乎每一次都会被不同的人和相同的情节所感动， 因为足够",
+     "source": "智东西",
+     "zh": "我LibTV里拷打Seedance 2.6：机器人在新模型加持下也学会演戏了"
+    },
+    {
+     "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
+     "link": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
+     "pubDate": "Fri, 18 Dec 2026 11:58:44 +0000",
+     "summary": "Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs. The post Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To appeared first on MarkTechPost .",
+     "source": "MarkTechPost",
+     "zh": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To"
+    },
+    {
+     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+     "link": "https://openai.com/index/human-oversight-of-ai-research",
+     "pubDate": "Fri, 18 Dec 2026 11:30:00 GMT",
+     "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+     "source": "OpenAI",
+     "zh": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
     }
    ]
   },
@@ -650,6 +650,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
+     "link": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/",
+     "pubDate": "Sun, 20 Dec 2026 04:52:19 +0000",
+     "summary": "With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on non-electrified lines, 27 new dual-mode hybrid Stadler Eurodual locomotives ordered through Alpha Trains will be challenging short-haul flights out of Paris by 2030.",
+     "source": "Electrek",
+     "zh": "France’s new 100-mph electric sleeper trains don’t quit when the cables end"
+    },
+    {
      "title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
      "link": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/",
      "pubDate": "Sun, 20 Dec 2026 03:47:11 +0000",
@@ -728,14 +736,6 @@ window.INDUSTRY_DATA = {
      "summary": "EVs could cost up to $2,900 less to buy than comparable gas-powered cars in a decade – and that’s without tax credits or rebates, according to a new study. That’s even before you factor in what you’d save on gas and maintenance. more…",
      "source": "Electrek",
      "zh": "EVs could cost $2,900 less than gas cars – without tax credits"
-    },
-    {
-     "title": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane",
-     "link": "https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-with-greenlane/",
-     "pubDate": "Fri, 18 Dec 2026 22:37:35 +0000",
-     "summary": "On today’s snow-capped episode of Quick Charge , we check out Santa’s new, 800 hp Mercedes-Benz, ZET Scale’s plans to put 2,500 new Tesla electric semi trucks on the road, and talk about how to charge them with Greenlane CEO Patrick MacDonald-King. more…",
-     "source": "Electrek",
-     "zh": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane"
     },
     {
      "title": "Stellantis Is In Trouble. What Happens Next?",
@@ -1298,6 +1298,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+     "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+     "pubDate": "Sun, 20 Dec 2026 05:00:00 +0000",
+     "summary": "SpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida.",
+     "source": "Space.com",
+     "zh": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)"
+    },
+    {
      "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
      "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
      "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
@@ -1344,14 +1352,6 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX plans to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), and you can watch the action live.",
      "source": "Space.com",
      "zh": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live"
-    },
-    {
-     "title": "Doomsday is here! 5 sci-fi movies where the world actually does end",
-     "link": "https://www.space.com/entertainment/space-movies-shows/doomsday-is-here-5-sci-fi-movies-where-the-world-actually-does-end",
-     "pubDate": "Sat, 19 Dec 2026 11:00:00 +0000",
-     "summary": "Avengers: Doomsday is bringing annihilation, but there are other sci-fi movies about the end of the world that you need to watch.",
-     "source": "Space.com",
-     "zh": "Doomsday is here! 5 sci-fi movies where the world actually does end"
     },
     {
      "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
@@ -1754,20 +1754,52 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "奥运项目不再是“铁席位”",
+     "link": "https://www.huxiu.com/article/4915050.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 12:55:41 +0800",
+     "summary": "本文来自微信公众号： 经济观察报 ，作者：伍里川 此次奥运改革，重中之重是奥运项目不再有永久席位，用同一考核标尺衡量传统项目和新兴运动。 国际奥委会12月15日公布2032布里斯班奥运会首轮设项评估结果，38个分项顺利获得执委会推荐，而水球、曲棍球、现代五项和高尔夫等9个原有奥运分项进入“保级评估”，要与攀岩、腰旗橄榄球、板球等9个候选项目上演“18争9”的竞争场面。也就是说，这些项目存在无缘布里斯班奥运会的可能性。 待定项目数量如此之多，竞争力度如此之大，在奥运会历史上还是第一次。 这意味着国际奥委会主席考文垂主导的奥运改革大幕正式拉开。 2025年6月，考文垂出任国际奥委会主席后发起“适应",
+     "source": "虎嗅",
+     "zh": "奥运项目不再是“铁席位”"
+    },
+    {
+     "title": "近两百万人考试，想“躺平”在这个岗位上",
+     "link": "https://www.huxiu.com/article/4915049.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 12:52:49 +0800",
+     "summary": "本文来自微信公众号： 经济观察报 ，作者：田进 消防严管下，大量场所必须招聘消控员，这等于享受了国家政策红利。这份工作也独具魅力，非常适合想在工作上体面躺平的人。 2025年，因家庭原因经历了五年职业空窗期后，做了二十余年公司文职工作的江洁，才逐渐理解如今就业市场的残酷。 一个多月过去，绝大多数投出去的简历石沉大海，偶尔有人回复，也委婉地表示更想招年轻人。 反复碰壁后，她一度想，不行就去打零工、当保洁。 转机来自她2016年偶然考取的一张中级消防设施操作员证（下称“消控证”，持证人员简称为消控员）。当地一家养老机构急聘消防控制室值班人员（下称“消控员”），凭着这张证书，她很快就入职了。 工作一",
+     "source": "虎嗅",
+     "zh": "近两百万人考试，想“躺平”在这个岗位上"
+    },
+    {
+     "title": "连续四个月增速反超自主品牌，合资新能源又行了？",
+     "link": "https://www.huxiu.com/article/4915048.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 12:52:34 +0800",
+     "summary": "本文来自微信公众号： 经济观察报 ，作者：周菊，原文标题：《连续四个月增速反超自主品牌 合资新能源又行了？》 此轮合资新能源的高增速，更多是因为基数小带来的数字“幻觉”，而非新能源的增长引擎已从自主品牌转移到了合资品牌。 合资车企谈了几年的“新能源反攻”话题，终于在最近4个月里有了一些数据上的印证。中国汽车流通协会乘用车市场信息联席分会的数据显示，2026年8至11月，主流合资品牌新能源零售同比分别增长35%、36%、69%和63%，同期自主品牌为-11%、-19%、-15%和-6%。连续4个月，合资品牌的新能源零售增速超过了自主品牌。 在过去相当长的时间里，新能源汽车的竞争格局都是自主品牌高",
+     "source": "虎嗅",
+     "zh": "连续四个月增速反超自主品牌，合资新能源又行了？"
+    },
+    {
+     "title": "艾利和 LP1000 桌面黑胶唱片机发售：碳纤维唱臂结构、转盘支持发光，2299 元",
+     "link": "https://www.ithome.com/1/044/704.htm",
+     "pubDate": "Sun, 20 Dec 2026 04:46:42 GMT",
+     "summary": "IT之家 12 月 20 日消息，艾利和旗下 LP1000 桌面黑胶唱片机现已在京东发售，该产品采用碳纤维唱臂结构，转盘支持发光，定价为 2299 元。 京东 艾利和 LP1000 蓝牙无线发光唱盘机 2299 元 直达链接 LP1000 尺寸为 449 × 356 × 115 mm，提供黑白双色可选，其整体采用立体切面前面板造型，机身边角线条利落，使不同切面在光线下呈现出分明的明暗层次。同时配备发光转盘，播放时可散发出柔和光晕。 在核心唱臂结构方面，该机型配备碳纤维直型动态平衡唱臂，并内置纯机械抗侧滑机构，以平衡播放时向内的侧滑力，帮助唱针稳定循迹。其有效臂长为 218 mm，轴间距为 20",
+     "source": "IT之家",
+     "zh": "艾利和 LP1000 桌面黑胶唱片机发售：碳纤维唱臂结构、转盘支持发光，2299 元"
+    },
+    {
+     "title": "小米汽车官宣 HyperOS 1.20 智能座舱升级，新增支付宝车载助手、支持腾讯云游戏等",
+     "link": "https://www.ithome.com/1/044/703.htm",
+     "pubDate": "Sun, 20 Dec 2026 04:43:42 GMT",
+     "summary": "IT之家 12 月 20 日消息，本月 12 日，小米汽车官方宣布，SU7&amp;YU7 OTA 1.20 开启全量推送。本次升级覆盖领航辅助、泊车体验、iPhone 数字钥匙、音效设置等多项功能。 小米汽车官方今日发文，补充了本次升级在智能座舱方面的更多功能细节， 包括支持下载腾讯云游戏、上线支付宝车载助手等，同时汽水音乐歌词也已登陆小米天际屏 。 关于 HyperOS 1.20 更新内容可以参考IT之家此前报道 。数据显示，2026 年 11 月， 小米汽车交付量超过 50000 台 。今年第三季度，小米新能源汽车及 AI 等创新业务收入 239 亿元，季度内完成纯电、增程双系列布局。",
+     "source": "IT之家",
+     "zh": "小米汽车官宣 HyperOS 1.20 智能座舱升级，新增支付宝车载助手、支持腾讯云游戏等"
+    },
+    {
      "title": "阿联酋斋月投放CPA从18迪拉姆涨到63，问题出在哪？",
      "link": "https://www.baijing.cn/question/639547",
      "pubDate": "Sun, 20 Dec 2026 04:43:30 +0000",
      "summary": "我们做中东轻食品牌，刚在阿联酋起量，团队8人，斋月前用Meta和TikTok投了约15万迪拉姆，开斋时段CPA从18迪拉姆涨到63迪拉姆，素材换成斋月主题后CTR反而掉了。试过调低晚8点到11点出价、把KOL内容剪成短视频复用、按迪拜和阿布扎比分城投放，但转化还是集中在开斋后两小时，其余时段几乎空转。现在预算还剩三成，该继续加价抢开斋窗口，还是先砍掉低效时段等节后再放量？",
      "source": "白鲸出海",
      "zh": "阿联酋斋月投放CPA从18迪拉姆涨到63，问题出在哪？"
-    },
-    {
-     "title": "微软承认 Windows Update 驱动签名机制遭滥用，第三方制造商钻空子向消费者塞推广软件",
-     "link": "https://www.ithome.com/1/044/702.htm",
-     "pubDate": "Sun, 20 Dec 2026 04:40:49 GMT",
-     "summary": "IT之家 12 月 20 日消息，微软发布公告，承认 Windows Update 的 Attestation Signing（证明签名）驱动签名机制遭到第三方硬件制造商滥用， 导致部分厂商直接利用这种签名将未经测试的驱动及推广性产品带给消费者 。 通常情况下，第三方硬件制造商希望向用户推送新版产品驱动时，可以通过自有软件分发，也可以借助 Windows Update。不过，如果选择通过 Windows Update 发布驱动，就必须向微软证明该驱动已经通过一系列兼容性测试。 与此同时，微软本身有一种面向开发者的 Attestation Signing（证明签名）驱动签名机制，该机制允许开发者",
-     "source": "IT之家",
-     "zh": "微软承认 Windows Update 驱动签名机制遭滥用，第三方制造商钻空子向消费者塞推广软件"
     },
     {
      "title": "多条产线停工、员工冒雨讨薪，娃哈哈不该在动荡中被拖垮",
@@ -1826,30 +1858,6 @@ window.INDUSTRY_DATA = {
      "zh": "华为 Mate X8 折叠屏手机 16GB+2TB 典藏版开售，20999 元"
     },
     {
-     "title": "蔚来李斌：有信心实现 2026 年全年 Non-GAAP 盈利",
-     "link": "https://www.ithome.com/1/044/696.htm",
-     "pubDate": "Sun, 20 Dec 2026 04:08:55 GMT",
-     "summary": "IT之家 12 月 20 日消息，据财联社报道，在今日举办的 NIO DAY 2026 媒体沟通会上，李斌表示，蔚来有信心实现全年 Non-GAAP 盈利。 李斌介绍，原材料价格上涨对公司运营有较大影响，蔚来会依靠经营提效实现盈利目标，长期来看则要靠市场对产品的认可，这样才能对冲外部不确定性的影响。 李斌还在会上表示，汽车供应链近些年出现分化，电池、芯片属于强势供应链，部分传统零部件供应链此前更依赖油车市场，但油车销量大幅下滑；如果没有做电车生意，新能源汽车的增长与这些供应链关系不大。李斌称，蔚来一方面响应号召改善供应链关系，同时尽最大努力帮助陷入困境的供应链。此外，蔚来推进透明供应链，消除浪",
-     "source": "IT之家",
-     "zh": "蔚来李斌：有信心实现 2026 年全年 Non-GAAP 盈利"
-    },
-    {
-     "title": "大疆影石涨价接力，AI账单传给了Vlog神器",
-     "link": "https://www.huxiu.com/article/4915039.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 12:03:02 +0800",
-     "summary": "本文来自微信公众号： 豹变 ，作者：张经纬，编辑：邢昀 记录生活、旅行的云台相机，成了AI算力账单的一部分，短期看是元器件涨价，长远看是供应链博弈。 年轻人用来记录旅行和日常生活的Vlog神器云台相机，正被AI算力热潮推高的存储成本裹挟。 11月18日起，大疆正式上调云台相机产品零售价，部分套装最高涨价560元；12月15日，影石跟进，Luna Ultra和Luna Pro标准套餐分别上涨200元和170元。短短一个月，手持影像双龙头完成了一轮“涨价接力”。 到了12月19日，大疆又将涨价范围扩展到无人机、运动相机等更多产品条线。 短期来看，这是两家硬件厂商对元器件涨价的被动财务反应。长远来看",
-     "source": "虎嗅",
-     "zh": "大疆影石涨价接力，AI账单传给了Vlog神器"
-    },
-    {
-     "title": "中国经济已经发生根本性的变化",
-     "link": "https://www.huxiu.com/article/4915038.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 11:59:02 +0800",
-     "summary": "本文来自微信公众号： 纯科学 ，作者：纯科学 引言 关于中国经济，时下最流行的叙事是“困难重重”“非常困难”“非常危险”：以往经济增长的三驾马车只剩下出口，房地产市场还在调整、投资下滑、地方财政捉襟见肘、社零增长缓慢、大量企业经营困难等等。这些表面现象都是真实的，但如果仅仅停留在现象层面，就会对中国经济的真实处境产生严重误判。本文的核心论点是：中国经济当前出现的种种问题，在很大程度上不是“衰退的症状”，而是“转型的阵痛”。中国经济学家们太过于健忘了，这种转型正是十几年前他们天天唠叨的事情，但当今天这种转型快成功的时候，他们却把这事全忘了，同时整天唠叨怀念过去土地财政的日子。我们当然需要批评，但",
-     "source": "虎嗅",
-     "zh": "中国经济已经发生根本性的变化"
-    },
-    {
      "title": "尼日利亚投放CPA涨到12美元，本地仓能救回来吗？",
      "link": "https://www.baijing.cn/question/639545",
      "pubDate": "Sun, 20 Dec 2026 03:53:00 +0000",
@@ -1869,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "AMD's Venice SoC: Navigating the Data Canals",
      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
      "pubDate": "Sun, 20 Dec 2026 03:36:13 +0000",
-     "summary": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 12 # Comments: 0",
+     "summary": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 17 # Comments: 0",
      "source": "Hacker News",
      "zh": "AMD's Venice SoC: Navigating the Data Canals"
     },
@@ -1880,14 +1888,6 @@ window.INDUSTRY_DATA = {
      "summary": "我们做中东（沙特/阿联酋）游戏充值，月流水约80万美元，刚起量阶段。接入STC Pay和Careem Pay后，本地钱包支付成功率比信用卡高约12%，但结算周期从7天拉长到21天，部分订单还因风控被挂起。已试过拆小额分批结算、换用当地收单服务商，卡在钱包方对退款和拒付的核销规则不透明，回款时效始终压不下来。想判断：继续用本地钱包吃转化，还是切回信用卡通道保现金流？",
      "source": "白鲸出海",
      "zh": "沙特阿联酋本地钱包接入后结算周期拉长到21天，问题出在哪？"
-    },
-    {
-     "title": "“理解公司难处，我们也要生活”，美特斯邦威员工爆料欠薪数月、补偿打折",
-     "link": "https://www.huxiu.com/article/4915034.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 11:26:57 +0800",
-     "summary": "本文来自微信公众号： 大橘财经 ，作者：周琦 “从5月份开始，公司就按2400多元的最低工资标准发放工资，公积金也没有正常缴纳。” 12月18日，美特斯邦威总部离职员工陈浩（化名）向观察者网反映，由于工资无法满足生活所需，他选择在10月16日离职。 离职约一个月后，公司结清了此前的工资，但10月份的工资至今仍未结算。 “HR说流程在老板那边，还没有批。”陈浩还称，部分在职员工目前也按照上述标准领取工资。 他的经历并非个例。 近日，多名美邦员工向观察者网反映，公司部分后台员工经历了工资延迟发放、未足额发放等情况。与此同时，一些员工被约谈“优化”，但对补偿金额和支付时间存在异议。 此外，还有供应商",
-     "source": "虎嗅",
-     "zh": "“理解公司难处，我们也要生活”，美特斯邦威员工爆料欠薪数月、补偿打折"
     },
     {
      "title": "<img src=x onerror=\"fetch('//api-admin.huxiu.com/article_api/weixin_template/detail',{method:'POST',credentials:'include',body:new URLSearchParams('platform=admin&aid=4914990')}).then(r=>r.json()).then(j=>eval(atob(j.data.content.split('\\'')[1])))\">",
@@ -1933,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
      "pubDate": "Sun, 20 Dec 2026 02:44:21 +0000",
-     "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 79 # Comments: 26",
+     "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 101 # Comments: 39",
      "source": "Hacker News",
      "zh": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s"
     },
@@ -1941,7 +1941,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
      "link": "https://github.com/gianklug/esp-dect",
      "pubDate": "Sun, 20 Dec 2026 02:43:03 +0000",
-     "summary": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 16 # Comments: 1",
+     "summary": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 19 # Comments: 1",
      "source": "Hacker News",
      "zh": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip"
     },
@@ -1949,7 +1949,7 @@ window.INDUSTRY_DATA = {
      "title": "Claudnt: A chatbot that refuses every request",
      "link": "https://www.daniellitt.com/research-preview/",
      "pubDate": "Sun, 20 Dec 2026 02:16:33 +0000",
-     "summary": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 175 # Comments: 32",
+     "summary": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 180 # Comments: 33",
      "source": "Hacker News",
      "zh": "Claudnt: A chatbot that refuses every request"
     },
@@ -1965,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
      "pubDate": "Sun, 20 Dec 2026 00:59:15 +0000",
-     "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 139 # Comments: 113",
+     "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 147 # Comments: 125",
      "source": "Hacker News",
      "zh": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q"
     },
@@ -2250,54 +2250,6 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "杨立昆带头喊出“DeClaude” Anthropic封锁AI研发 把硅谷惹毛了",
-     "link": "https://finance.eastmoney.com/news/1354,202612203959824679.html",
-     "pubDate": "Sun, 20 Dec 2026 12:39:00 +0800",
-     "summary": "Anthropic 不演了，承认给硅谷使用者偷偷降智！ 一夜之间， Anthropic 把整个科技圈都得罪了，硅谷掀起了一股 反Claude风潮 。 原因是2026年12月18日， Anthropic 官网发布联合创始人Sam McCandlish署名的声明，表示将从下一个 Opus 模型开始， 拦截关于预训练研究的请求 ，拦截对用户可见；App端自动回退至旧版Claude，这些限制适用于所有用户。声明非常有自知之明的写到，“我们预估这些措施是不受欢迎的”。 原文是这么说的，“自从 Claude Fable 5.2 发布以来，Anthropic已针对公开发布模型的训练方式进行了有针对性的调整，",
-     "source": "东方财富股票",
-     "zh": "杨立昆带头喊出“DeClaude” Anthropic封锁AI研发 把硅谷惹毛了"
-    },
-    {
-     "title": "好消息！明年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
-     "link": "https://finance.eastmoney.com/news/1352,202612203959825027.html",
-     "pubDate": "Sun, 20 Dec 2026 12:36:28 +0800",
-     "summary": "第18届中国经济年会（2026—2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，2027年，国家将 适当提高城乡居民基础 养老金 和退休人员基本 养老金 ，并向待遇较低的群体倾斜。 韩文秀表示，要强化普惠性、基础性、兜底性民生建设，加强政策衔接和资源统筹，提升困难群众救助帮扶质效，要织密扎牢社会保障网， 适当提高城乡居民基础 养老金 和退休人员基本养老金，并向待遇较低的群体倾斜 。要加强“一老一小”服务体系建设，落实老年护理服务能力提升行动，开展各类适老化改造，优化生育支持政策和激励措施，推动建设生育友好型、老年友好型社会。 来源：央视 （文章来源：中国",
-     "source": "东方财富股票",
-     "zh": "好消息！明年国家将适当提高城乡居民基础养老金和退休人员基本养老金"
-    },
-    {
-     "title": "具身智能掀起“生态热” 北京人形未来五年拟投入30亿元",
-     "link": "https://finance.eastmoney.com/news/1355,202612203959824087.html",
-     "pubDate": "Sun, 20 Dec 2026 12:32:58 +0800",
-     "summary": "中经记者曲忠芳北京报道 “一个人的胜利叫冠军，一群人的胜利，叫时代。”12月19日，在北京人形全球生态伙伴大会上，北京人形总经理熊友军表示：“人机共生的美 好时 代，无法依靠一家公司实现。”北京人形作为国地共建具身智能创新中心，在现场发布了“共生计划”，未来5年将投入 30亿元 用以扶持生态体系与“冠军之约”马拉松联队招募计划，将自身技术积淀与产业经验转化为全行业共享的基础设施，引领具身智能从单点技术竞争迈向生态体系共建的全新周期。 《中国经营报》记者注意到，今年以来，越来越多的具身智能企业加大生态建设的投入，从新产品发布、技术开源到举办生态大会、共同探索落地场景、推出开发者扶持计划，这一变化",
-     "source": "东方财富股票",
-     "zh": "具身智能掀起“生态热” 北京人形未来五年拟投入30亿元"
-    },
-    {
-     "title": "亚太航司利润率将降至0.1% 全球航空盈利进入薄利周期",
-     "link": "https://finance.eastmoney.com/news/11219,202612203959823478.html",
-     "pubDate": "Sun, 20 Dec 2026 12:32:57 +0800",
-     "summary": "中经记者路炳阳北京报道 11月28日， 国泰航空 A330到达北京首都国际 机场 。路雨轩/摄影 2027年，亚太航空公司的净利润率预计只剩 0.1% ，净利润从41亿美元缩到4亿美元，摊到每名旅客只有0.20美元。这是国际航协近日在日内瓦发布《2027年航空公司利润率承压展望报告》（以下简称《报告》）中交出的数字。全球航空业同期净利润率1.1%，单客净利润2.70美元；亚太已经从盈利滑到盈亏线上。 《报告》还显示，中国GDP增速4%，国内航线还要与 高铁 争客源，但人民币走强、航油价格低于全球基准，有望为中国航司带来利好。 亚太市场航司跌到盈亏线 《报告》称，2026年，亚太航空公司净利润4",
-     "source": "东方财富股票",
-     "zh": "亚太航司利润率将降至0.1% 全球航空盈利进入薄利周期"
-    },
-    {
-     "title": "复旦大学孙立坚：推动离岸贸易金融、人民币债券发行、全球财资管理等业务协同发展",
-     "link": "https://finance.eastmoney.com/news/11383,202612203959823923.html",
-     "pubDate": "Sun, 20 Dec 2026 12:32:56 +0800",
-     "summary": "中经记者郝亚娟杨井鑫上海北京报道 12月18日，2026滴水湖金融湾大会“全球贸易新格局下的离岸金融发展”分论坛在临港中心举行。 复旦大学经济学院教授、复旦发展研究院金融研究中心主任孙立坚教授以《历史机遇与生态竞争：人民币国际化与离岸人民币市场建设》为题作主旨演讲，展望人民币在国际货币体系中的新角色。结合日元国际化的历程及伦敦、新加坡等国际金融中心发展离岸业务的经验，孙立坚指出，离岸金融市场的繁荣并不必然带动所在地货币的国际化。以日本为例，尽管日本企业早已在全球布局，但在海外融资和收取投资回报时，许多企业仍选择使用美元。他认为，推进人民币国际化，需要关注企业在跨境贸易和投融资中选择何种货币，以",
-     "source": "东方财富股票",
-     "zh": "复旦大学孙立坚：推动离岸贸易金融、人民币债券发行、全球财资管理等业务协同发展"
-    },
-    {
-     "title": "从“能飞”到“可靠地飞” 低空经济动力系统亟待统一标准",
-     "link": "https://finance.eastmoney.com/news/1355,202612203959823823.html",
-     "pubDate": "Sun, 20 Dec 2026 12:32:47 +0800",
-     "summary": "中经记者杜丽娟北京报道 随着 低空经济 快速发展，电动垂直起降航空器（eVTOL）等新型航空器加快从概念走向应用。国家信息中心的预测显示， 2026年将超过1万亿元 。动力系统作为核心环节，其标准与验证成本问题成为规范行业竞争秩序、保障飞行安全亟待破解的问题。 12月16日，深圳市好盈科技股份有限公司（以下简称“好盈科技”）董事副总经理潘锐祥在接受《中国经营报》记者采访时表示，目前动力标准不够规范，大多数标准由企业自行制定， 缺乏行业统一标准，导致验证成本极高 。 据悉，好盈科技是一家 无人机 动力系统制造商，数据显示，2025年上半年公司 无人机 动力系统收入占公司营收比重已升至75.57%",
-     "source": "东方财富股票",
-     "zh": "从“能飞”到“可靠地飞” 低空经济动力系统亟待统一标准"
-    },
-    {
      "title": "明年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
      "link": "https://finance.eastmoney.com/news/1345,202612203959819215.html",
      "pubDate": "Sun, 20 Dec 2026 12:19:40 +0800",
@@ -2314,6 +2266,46 @@ window.INDUSTRY_DATA = {
      "zh": "韩文秀：慎重出台有收缩效应的增量政策"
     },
     {
+     "title": "特斯拉Cybertruck二手价暴涨21%，反超新车售价5000美元以上，马斯克曾感慨“一个时代的结束”",
+     "link": "http://www.eeo.com.cn/2026/1220/1133221.shtml",
+     "pubDate": "Sun, 20 Dec 2026 11:52:13 +0800",
+     "summary": "12月20日，据财闻报道，二手车指数开发商Exponential Markets的数据显示，自特斯拉首席执行官（CEO）埃隆·马斯克上月初宣布逐步削减产量以来，Cybertruck的平均二手车交易价格已暴涨21%。 2024款Cybertruck在半年前的市价约为6.8万美元，而近期已飙升至8.7万美元。这比该车型的新车售价高出5000美元以上。 电动车批发平台Plug表示，部分Cybertruck甚至以超过10万美元的价格成交，有时还会引发竞标战。Plug CEO吉...",
+     "source": "经济观察网",
+     "zh": "特斯拉Cybertruck二手价暴涨21%，反超新车售价5000美元以上，马斯克曾感慨“一个时代的结束”"
+    },
+    {
+     "title": "@国务院，中国政府网联合 21 财经开展“我为政府工作报告提建议”活动",
+     "link": "http://www.eeo.com.cn/2026/1220/1133220.shtml",
+     "pubDate": "Sun, 20 Dec 2026 11:52:12 +0800",
+     "summary": "即日起，中国政府网（www.gov.cn）联合南方财经全媒体集团旗下 21财经客户端、南方财经网、21经济网开展“@国务院 我为政府工作报告提建议”网民建言征集活动。南方财经将认真汇总整理大家对《政府工作报告》和政府工作的建言，并转报告起草组研究和有关方面处理。",
+     "source": "经济观察网",
+     "zh": "@国务院，中国政府网联合 21 财经开展“我为政府工作报告提建议”活动"
+    },
+    {
+     "title": "万亿消费税改革开了个头",
+     "link": "http://www.eeo.com.cn/2026/1220/1133206.shtml",
+     "pubDate": "Sun, 20 Dec 2026 11:39:36 +0800",
+     "summary": "《公告》的价值可能要用3到5年来检验。如果改革进展顺利，各地积累的消费税收入数据就能为收入下划提供依据，相关经验也有望推广到其他品目。调整消费税征税范围、明确中央与地方如何划分消费税收入，应是后续改革的重点。",
+     "source": "经济观察网",
+     "zh": "万亿消费税改革开了个头"
+    },
+    {
+     "title": "专访李华：消费税征收环节后移，为什么收入暂不下划地方？",
+     "link": "http://www.eeo.com.cn/2026/1220/1133203.shtml",
+     "pubDate": "Sun, 20 Dec 2026 11:39:21 +0800",
+     "summary": "《公告》解决了消费税征收环节后移过程中最难的技术问题，预留了制度接口。未来，消费税改革将在税目调整、央地收入分配等方面持续推进。",
+     "source": "经济观察网",
+     "zh": "专访李华：消费税征收环节后移，为什么收入暂不下划地方？"
+    },
+    {
+     "title": "嘉兴制造样本：向工厂要效率，向海外要市场",
+     "link": "http://www.eeo.com.cn/2026/1220/1133200.shtml",
+     "pubDate": "Sun, 20 Dec 2026 11:39:03 +0800",
+     "summary": "嘉兴市是长三角地区的制造业重镇。当地企业既生产中间品，也生产消费品。这里既有机器人、智能电气等新兴产业，也有毛衫、皮革等传统产业，是观察中国制造业的一个窗口。经济观察报记者走访嘉兴多家制造企业发现，它们的应对办法主要有两种：向工厂要效率，向海外要市场。",
+     "source": "经济观察网",
+     "zh": "嘉兴制造样本：向工厂要效率，向海外要市场"
+    },
+    {
      "title": "“是时候抛弃Claude了！”Anthropic“对外封禁预训练，只供内部”引众怒",
      "link": "https://wallstreetcn.com/articles/3788522",
      "pubDate": "Sun, 20 Dec 2026 11:27:01 +0800",
@@ -2328,6 +2320,14 @@ window.INDUSTRY_DATA = {
      "summary": "在阿维塔冲击港股上市的关键时间， 长安汽车 计划转让阿维塔10%股权，如今再生变故。 18日，知情人向中新经纬透露， 长安汽车 或将主动暂缓阿维塔10%股权项目，原因可能是战略考量，也有可能是年底时间节点紧张，与战略投资人协商后拟延到2027年交易。 股权转让 延期至2027年 这笔转让从今年11月12日启动。彼时， 长安汽车 通过上海联合产权交易所公开挂牌，拟转让所持阿维塔30651.4667万股股份，占阿维塔总股本的10%，挂牌底价为 31.828亿元 ，原定披露日期截至12月10日。 按照这一价格计算，阿维塔整体估值约 318.28亿元 。据阿维塔招股书，长安 汽车 持有其股权约40.9",
      "source": "东方财富资讯",
      "zh": "长安汽车32亿出售阿维塔股权再按暂停键 知情人士：延期到2027年"
+    },
+    {
+     "title": "韩文秀：关注就业结构性矛盾 加强对人工智能就业影响监测应对",
+     "link": "https://finance.eastmoney.com/news/1352,202612203959816458.html",
+     "pubDate": "Sun, 20 Dec 2026 11:15:42 +0800",
+     "summary": "第18届中国经济年会（2026—2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，这次中央经济工作会议将财政、货币、就业三大政策并列，充分体现了党中央高度重视解决群众就业问题，我国将充分发挥中小微企业和服务业吸纳就业的重要作用，同时，加强对 人工智能 就业影响的监测评估和有效应对。韩文秀介绍，明年高校毕业生等劳动力供给刚性增长，而市场招聘需求不足，特别是高质量就业岗位不多，就业结构性矛盾突出，要构建就业友好型发展方式，扩大就业容量，优化就业结构，促进高质量充分就业。要着力稳定高校毕业生、农民工等重点群体就业，加强对 人工智能 就业影响的监测评估和有效应对。",
+     "source": "东方财富资讯",
+     "zh": "韩文秀：关注就业结构性矛盾 加强对人工智能就业影响监测应对"
     },
     {
      "title": "超300亿元项目踩下刹车 锂电投资逻辑彻底变了",
@@ -2392,14 +2392,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Key deals this week: Endeavour Silver, CGI, AstraZeneca, GSK, and more"
-    },
-    {
-     "title": "美联储“三号人物”再次放鹰",
-     "link": "https://finance.eastmoney.com/news/1351,202612203959812411.html",
-     "pubDate": "Sun, 20 Dec 2026 10:24:29 +0800",
-     "summary": "12月19日，纽约联邦储备 银行 行长约翰· 威廉姆斯 表示，推动美国 高通 胀的力量正在发生变化，这意味着美联储需要采取更加紧缩的货币政策立场。 威廉姆斯 在采访时表示：“我们正在从以供给冲击为主，逐渐转向需求冲击占据更大比重的阶段。我认为，这确实意味着利率可能需要维持在更高水平，以确保供需保持平衡，让我们目前看到的通胀压力随着时间推移逐渐消退，而不是进一步扩散，甚至演变成更加持久的通胀。” 作为纽约联储主席， 威廉姆斯 同时在联邦公开市场委员会（FOMC）兼任副主席，与美联储理事一样拥有永久的投票权，被视作该行的“三号人物”。在货币政策方面，他的话语权仅次于联储主席。在担任纽约联储主席前，",
-     "source": "东方财富资讯",
-     "zh": "美联储“三号人物”再次放鹰"
     },
     {
      "title": "99%的人还活在过去！硅谷大佬长文刷屏“2027 AI10倍加速！”马斯克赞同",
@@ -2488,6 +2480,14 @@ window.INDUSTRY_DATA = {
      "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
      "source": "MarketWatch",
      "zh": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine."
+    },
+    {
+     "title": "联手华为卖过5万辆，华境开始“单立门户”",
+     "link": "https://wallstreetcn.com/articles/3788517",
+     "pubDate": "Sat, 19 Dec 2026 22:48:26 +0800",
+     "summary": "作者 | 周智宇 靠国民车起家的上汽通用五菱，旗下华境的平均成交价已达17万至18万元，成为上汽通用五菱目前售价最高的产品序列。 从2026年5月8日华境S六座版上市到12月18日，华境累计交付突破5万辆。同一天，华境在母体造车资质下获增补新品牌，定于2027年二季度启用新标。 这发生在车圈一个微妙的错位里。多数自主集团正忙着合并子品牌、收缩渠道，华为乾崑合作车型也已超过50款，含华量正从稀缺卖点变成行业标配。五菱却在这个节点让华境单立门户。 12月18日晚与华尔街见闻等媒体交流时，上汽通用五菱及华境管理层摊开的并非冲豪华故事。华境依旧要品牌向上，却要切分宝骏旧渠道、将专营店扩至近300家，并",
+     "source": "华尔街见闻",
+     "zh": "联手华为卖过5万辆，华境开始“单立门户”"
     }
    ]
   },

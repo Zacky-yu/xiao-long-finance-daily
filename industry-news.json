@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/20 08:52:02",
+ "generated_at": "2026/12/20 09:12:02",
  "recent_days": 7,
  "industries": [
   {
@@ -257,6 +257,30 @@
    "total": 9,
    "items": [
     {
+     "title": "Kingwaytek eyes 2027 autonomous driving commercialization as new profit driver",
+     "link": "https://www.digitimes.com/news/a20261218PD222/autonomous-driving-online-kingwaytek-2027-profit.html",
+     "pubDate": "Sun, 20 Dec 2026 00:43:44 GMT",
+     "summary": "Taiwan-based Kingwaytek Technology held an online investor conference on December 17, during which general manager San Huang said the company has spent a decade developing autonomous driving technologies, progressing from validating whether autonomous vehicles could operate to providing commercial s",
+     "source": "DIGITIMES",
+     "zh": "Kingwaytek eyes 2027 autonomous driving commercialization as new profit driver"
+    },
+    {
+     "title": "Zhen Ding chair says AI demand remains firm, US curbs have limited PCB impact",
+     "link": "https://www.digitimes.com/news/a20261218PD237/zhen-ding-pcb-demand-market-development.html",
+     "pubDate": "Sun, 20 Dec 2026 00:43:28 GMT",
+     "summary": "Zhen Ding Technology Chairman Charles Shen received the 20th Pan Wen Yuan Prize on December 17 in recognition of his long-term contributions to the printed circuit board (PCB) industry, including in corporate management, industrial upgrading, technological innovation, sustainable development, and ta",
+     "source": "DIGITIMES",
+     "zh": "Zhen Ding chair says AI demand remains firm, US curbs have limited PCB impact"
+    },
+    {
+     "title": "Rebellions taps Taiwan supply chain for global sovereign AI push",
+     "link": "https://www.digitimes.com/news/a20261218PD214/government-ai-chip-startup-expansion-manufacturing.html",
+     "pubDate": "Sun, 20 Dec 2026 00:40:25 GMT",
+     "summary": "South Korean AI chip startup Rebellions is accelerating its expansion into the public sector, seeking to improve the commercial competitiveness of its internally developed neural processing units (NPUs) through deployments in government services, power infrastructure and public safety, while pursuin",
+     "source": "DIGITIMES",
+     "zh": "Rebellions taps Taiwan supply chain for global sovereign AI push"
+    },
+    {
      "title": "Foxconn interview, part 3: can Taiwan become quantum's TSMC?",
      "link": "https://www.digitimes.com/news/a20261214PD210/taiwan-investment-materials-hardware.html",
      "pubDate": "Sat, 19 Dec 2026 16:47:00 GMT",
@@ -279,30 +303,6 @@
      "summary": "Micron Technology and Apple are expanding their strategic partnership. Apple will make a direct financial commitment of about US$8.5 billion to buy low-power memory made at Micron's plant in Manassas, Virginia, for use with Apple's in-house 5G cellular modem chips. The deal supports Apple's policy o",
      "source": "DIGITIMES",
      "zh": "Apple teams up with Micron on US-made memory in a supply chain move with double significance"
-    },
-    {
-     "title": "Nvidia-backed Ubitus added to US Entity List, clouding Japan-funded Blackwell project",
-     "link": "https://www.digitimes.com/news/a20261219VL202.html",
-     "pubDate": "Sat, 19 Dec 2026 16:05:00 GMT",
-     "summary": "The US has added Ubitus, a GPU cloud operator backed by Nvidia, Tencent and Sony's venture fund, to its Entity List, a year after Japan's government selected it for a JPY17 billion Blackwell data center plan.",
-     "source": "DIGITIMES",
-     "zh": "Nvidia-backed Ubitus added to US Entity List, clouding Japan-funded Blackwell project"
-    },
-    {
-     "title": "Foxconn interview, part 2: Ion traps offer lower cooling barriers as global quantum firms accelerate commercialization",
-     "link": "https://www.digitimes.com/news/a20261214PD235/foxconn-ion-cooling-quantum-computing-technology.html",
-     "pubDate": "Sat, 19 Dec 2026 05:47:00 GMT",
-     "summary": "Foxconn has staked out a distinctive position in the quantum computing industry by choosing trapped-ion technology as its primary architectural path. According to Chun-Ta Lin, director of the Ion Trap Quantum Computing Laboratory (IonLab) at the Hon Hai Research Institute (HHRI), while superconducti",
-     "source": "DIGITIMES",
-     "zh": "Foxconn interview, part 2: Ion traps offer lower cooling barriers as global quantum firms accelerate commercialization"
-    },
-    {
-     "title": "US targets Taiwan's AI server trade in sweeping export crackdown",
-     "link": "https://www.digitimes.com/news/a20261219VL201/taiwan-supermicro-2026-nvidia.html",
-     "pubDate": "Sat, 19 Dec 2026 03:25:09 GMT",
-     "summary": "Washington's latest export blocklist reaches into Taiwan's AI server trade. It names two companies whose executives were indicted in Taiwan this year in a case over Nvidia-based servers illegally shipped to China: an OTC-listed network equipment maker and the local arm of an Nvidia-backed cloud oper",
-     "source": "DIGITIMES",
-     "zh": "US targets Taiwan's AI server trade in sweeping export crackdown"
     },
     {
      "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
@@ -1753,6 +1753,30 @@
    "total": 18,
    "items": [
     {
+     "title": "肯尼亚M-Pesa接入卡了3周，8人团队该怎么排期？",
+     "link": "https://www.baijing.cn/question/639538",
+     "pubDate": "Sun, 20 Dec 2026 00:57:37 +0000",
+     "summary": "我们8人团队做肯尼亚市场一款工具类App，刚上线3周，日活1.2万。接入M-Pesa时，用Daraja API做STK Push，测试环境跑通，但生产环境回调超时率约15%，财务对账每天要花2小时人工核对。已试过调超时阈值、加轮询补查，仍卡在回调稳定性和对账自动化。团队只有1个后端兼支付，排期已排到月底。按这个人力，是先补回调幂等和重试，还是先上对账自动化？",
+     "source": "白鲸出海",
+     "zh": "肯尼亚M-Pesa接入卡了3周，8人团队该怎么排期？"
+    },
+    {
+     "title": "为什么汽车上的塑料件越来越多？",
+     "link": "https://www.tmtpost.com/8246815.html",
+     "pubDate": "Sun, 20 Dec 2026 08:54:35 +0800",
+     "summary": "但这项替代能否守住安全边界，取决于这批零件在经历十年载荷、蠕变与环境老化后，是否依然保留足够的碰撞承载余量。",
+     "source": "钛媒体",
+     "zh": "为什么汽车上的塑料件越来越多？"
+    },
+    {
+     "title": "梁杰财葬礼36小时，千千万万的Jacky不想沉默",
+     "link": "https://www.huxiu.com/article/4915000.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 08:49:37 +0800",
+     "summary": "本文来自微信公众号： 新周刊 ，作者：张文曦，编辑：桃子酱 42岁的中国籍厨师梁杰财(Jacky Liang)在纽约遇袭身亡两周后，当地时间12月18日，其亲友在位于布鲁克林湾脊区65街1275号的万寿殡仪馆为他举行了告别仪式。 “那个本应该和我一起面对未来、和我生活几年的人，他已经不能再开口说话了。”梁杰财表弟吴继明表示。 “今天，我站在这里并不是我比任何人勇敢，而是那个本应该和我一起面对未来、和我生活几年的人，他已经不能再开口说话了。我多么希望我还是原来那个和表哥一起摆摊卖肠粉的小伙，我多么希望我从来没有出现在你们面前。” 42岁的中国籍厨师梁杰财（Jacky Liang）在纽约遇袭身亡两",
+     "source": "虎嗅",
+     "zh": "梁杰财葬礼36小时，千千万万的Jacky不想沉默"
+    },
+    {
      "title": "OpenAI 发现更多开发者利用 Codex 接管科研设计决策，多数场合 AI 却未主动告知人类重要调整",
      "link": "https://www.ithome.com/1/044/660.htm",
      "pubDate": "Sun, 20 Dec 2026 00:33:24 GMT",
@@ -1828,7 +1852,7 @@
      "title": "Finding a zero-day RCE in Zoom's custom video codec",
      "link": "https://mrbruh.com/zoom/#exploitation",
      "pubDate": "Sat, 19 Dec 2026 23:40:53 +0000",
-     "summary": "Article URL: https://mrbruh.com/zoom/#exploitation Comments URL: https://news.ycombinator.com/item?id=50971585 Points: 4 # Comments: 1",
+     "summary": "Article URL: https://mrbruh.com/zoom/#exploitation Comments URL: https://news.ycombinator.com/item?id=50971585 Points: 6 # Comments: 1",
      "source": "Hacker News",
      "zh": "Finding a zero-day RCE in Zoom's custom video codec"
     },
@@ -1852,7 +1876,7 @@
      "title": "Don't pay Claude API rates",
      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
      "pubDate": "Sat, 19 Dec 2026 22:47:07 +0000",
-     "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 287 # Comments: 148",
+     "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 308 # Comments: 156",
      "source": "Hacker News",
      "zh": "Don't pay Claude API rates"
     },
@@ -1860,7 +1884,7 @@
      "title": "SSHush – a policy-aware SSH agent",
      "link": "https://sshu.sh/",
      "pubDate": "Sat, 19 Dec 2026 22:27:57 +0000",
-     "summary": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 20 # Comments: 7",
+     "summary": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 20 # Comments: 8",
      "source": "Hacker News",
      "zh": "SSHush – a policy-aware SSH agent"
     },
@@ -1892,7 +1916,7 @@
      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
      "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
      "pubDate": "Sat, 19 Dec 2026 20:49:45 +0000",
-     "summary": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 31 # Comments: 7",
+     "summary": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 34 # Comments: 7",
      "source": "Hacker News",
      "zh": "Signal Desktop Retains Contact Info After You Delete a Chat"
     },
@@ -1900,7 +1924,7 @@
      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
      "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
      "pubDate": "Sat, 19 Dec 2026 20:02:01 +0000",
-     "summary": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 60 # Comments: 3",
+     "summary": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 61 # Comments: 3",
      "source": "Hacker News",
      "zh": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel"
     },
@@ -1937,14 +1961,6 @@
      "zh": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)"
     },
     {
-     "title": "为什么汽车上的塑料件越来越多？",
-     "link": "https://www.huxiu.com/article/4914988.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 01:40:52 +0800",
-     "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 12月19日，持续两个多月的尊界V800制动踏板支架断裂事件有了调查结果。 在此前的舆论讨论中，一个受到广泛关注的问题是，一辆售价超过百万元的豪华汽车，为什么会在制动踏板支架这样重要的零部件上使用塑料？ 当然，最终真相大白，调查结论将原因指向结构强度设计，并未归咎于材料本身。 尽管如此，公众的追问并非毫无缘由：塑料在整车中的占比仍在持续上升。 2026年8月12日，美国化学理事会（ACC）发布了一份关于汽车材料的研究报告。数据显示，2016年至2025年，北美生产的汽车平均单车塑料及聚合物复合材料用量从164.7公斤增加至194.1公斤，",
-     "source": "虎嗅",
-     "zh": "为什么汽车上的塑料件越来越多？"
-    },
-    {
      "title": "The best gadgets to make traveling easier this holiday season",
      "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
      "pubDate": "Sat, 19 Dec 2026 17:23:18 +0000",
@@ -1975,22 +1991,6 @@
      "summary": "YouTube 将电视端视频队列功能设为 Premium 订阅会员专用，虽然该功能在 PC 桌面端已免费提供了 7 年之久。用户在主页浏览视频时，只需长按遥控器上的选择键，即可将视频加入播放队列。在观看过程中，用户可选择让下一段视频立即播放，或是将其添加到播放队列的末尾。这意味着用户可提前规划观看体验，无需在每段视频结束后重新搜索下一部内容，也不必完全依赖 YouTube 算法决定接下来播放什么。",
      "source": "Solidot",
      "zh": "YouTube 将电视端视频队列功能设为付费会员专用"
-    },
-    {
-     "title": "Anthropic&apos;s plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI)",
-     "link": "https://www.techmeme.com/261219/p12#a261219p12",
-     "pubDate": "Sat, 19 Dec 2026 11:20:01 -0500",
-     "summary": "Nathan Lambert / Interconnects AI : Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is &nbsp; &mdash;&nbsp; Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an up",
-     "source": "Techmeme",
-     "zh": "Anthropic&apos;s plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI)"
-    },
-    {
-     "title": "悲惨世界",
-     "link": "https://www.huxiu.com/article/4914984.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 00:10:46 +0800",
-     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：水姐 去年冬天，我基本都在家里养伤；今年秋冬，却去了很多地方，印象最深的就是巴黎的深秋，前脚刚去，后脚就发生了暴乱。非常紧迫混乱的行程中，在巴黎圣母院和雨果故居门口，我也是驻足了很久的。因为上一次去，巴黎圣母院还包着伤口，这次虽然好了，但巴黎又受伤了…… 联系现在此刻，法国导演弗雷德·卡瓦耶执导的新版《悲惨世界》上映两周多了。这部洗去了所有音乐剧咏叹调、全长178分钟的冷峻写实电影，虽然拿下了8.3的豆瓣高分，首日排片却仅有5.5%，首日票房不过寥寥155万元。 后来几天，随着大片上映，雨果笔下那群衣衫褴褛的19世纪苦命人，更是被挤到了清晨与午夜的零星",
-     "source": "虎嗅",
-     "zh": "悲惨世界"
     }
    ]
   },
@@ -2249,52 +2249,12 @@
    "total": 13,
    "items": [
     {
-     "title": "新华财经早报：12月20日",
-     "link": "https://finance.eastmoney.com/news/11219,202612203959802980.html",
-     "pubDate": "Sun, 20 Dec 2026 08:38:01 +0800",
-     "summary": "王毅发布中方支持世界 人工智能 合作组织发展务实举措 国家能源局：11月份全社会用电量同比增长4.3% 美民主党拟在新一届国会优先推动AI监管立法 12月19日，中共中央政治局委员、外交部长王毅在上海出席世界 人工智能 合作组织理事会全体会议时表示，作为东道国，中国政府将为合作组织开展工作提供全力支持。一是协助成员国就 人工智能 发展战略、政策法规等开展经验交流。二是支持成员国部署、训练主权大模型，建设高质量语料库，共建人工智能开源生态。三是为成员国人工智能发展提供融资和援助。四是优先向成员国提供人工智能专题研修培训名额。五是推动气象智能预警方案“妈祖”优先在成员国落地应用。六是帮助成员国应对",
-     "source": "东方财富股票",
-     "zh": "新华财经早报：12月20日"
-    },
-    {
-     "title": "湖北省终止低温雨雪冰冻灾害四级应急响应",
-     "link": "https://finance.eastmoney.com/news/1350,202612203959802544.html",
-     "pubDate": "Sun, 20 Dec 2026 08:28:56 +0800",
-     "summary": "当前，湖北省低温雨雪冰冻灾害天气基本结束，根据《湖北省低温雨雪冰冻灾害应急预案》，湖北省防办和省防减救灾办决定于12月20日8时终止低温雨雪冰冻灾害四级应急响应。 响应终止后，各地各部门要严格落实省委、省政府工作要求，有序平稳转段进入正常工作状态。 抢抓有利时机除积雪、防垮塌； 加强供水、供气、供暖和 通信 管网排查，护管线、防冻害； 对山区、临崖临坡和地质灾害隐患点勤巡查、防地灾； 继续紧盯群众诉求和网络舆情，主动回应群众关切； 严格落实常态化应急值班值守制度，遇有重要突发情况，快速处置、及时报告。（央视新闻） （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "湖北省终止低温雨雪冰冻灾害四级应急响应"
-    },
-    {
-     "title": "海南自由贸易港出入境新政落地",
-     "link": "https://finance.eastmoney.com/news/1352,202612203959802791.html",
-     "pubDate": "Sun, 20 Dec 2026 08:27:00 +0800",
-     "summary": "本报海口12月19日电（记者王晓樱通讯员朱晨鹏） 12月18日零时许，来自老挝万象的HU462航班缓缓降落海口美兰国际 机场 ，146名旅客在美兰出入境边防检查站执勤民警验放下顺畅通关。 其中，11名老挝籍旅客适用新政免签入境，这是新增20国公民免签入境海南政策实施后， 首批享受新政策红利的外国旅客 。“这标志着国家移民管理局支持高标准建设 海南自贸 港新一轮出入境政策措施已正式落地实施。”海口出入境边防检查总站副总站长罗正宇介绍。 国家移民管理局12月17日发布公告，推出6项出入境政策措施，更好服务支持高标准建设海南 自由贸易港 。其中免签政策的扩容升级备受关注，本次 新增老挝、约旦、突尼斯",
-     "source": "东方财富股票",
-     "zh": "海南自由贸易港出入境新政落地"
-    },
-    {
-     "title": "人形机器人产业标准体系建设指南发布",
-     "link": "https://finance.eastmoney.com/news/1355,202612203959802638.html",
-     "pubDate": "Sun, 20 Dec 2026 08:27:00 +0800",
-     "summary": "本报北京12月19日电（记者刘坤） 工业和信息化部、中央网信办、国家发展改革委等九部门18日发布《国家人形 机器人 产业标准体系建设指南（2026版）》。指南提出，到2028年，建成系统科学、协调配套的人形 机器人 产业标准体系，完成至少100项关键标准制定，开展标准宣贯和实施推广的企事业单位超过200家，为人形 机器人 产业高质量发展提供坚实支撑。 人形机器人 是由 人工智能 驱动，具有类人形态与能力，可自主执行复杂任务的新一代智能终端，涵盖“大脑”与“小脑”、关节与灵巧手、 传感器 、智算系统、数据等细分领域。指南要求，建立健全 人形机器人 产业标准体系，重点突破基础共性、类脑与智算、肢体",
-     "source": "东方财富股票",
-     "zh": "人形机器人产业标准体系建设指南发布"
-    },
-    {
      "title": "年内94家企业终止IPO：北交所占比近六成 有企业主动撤回后仍被监管追责",
      "link": "https://finance.eastmoney.com/news/11158,202612203959802117.html",
      "pubDate": "Sun, 20 Dec 2026 08:22:19 +0800",
      "summary": "12月17日，中国盐业股份有限公司(下称中盐股份)撤回沪市主板IPO申请，从受理到撤回历时352天。这是年内又一家停在“入口关”前的企业。 中新经纬根据交易所IPO终止审核信息统计，截至12月17日，年内沪深北交易所共有94家拟IPO(首次公开募股)企业终止审核(撤材料+终止注册)。业内人士认为，企业主动撤回上市申请，是基本面、监管压力与估值环境三重因素共振的结果。 北交所成撤单“高发区” 分板块看，终止IPO的企业高度集中于北交所，94家终止企业中，北交所53家，科创板19家、创业板9家、沪市主板8家、深市主板5家。 据“上交所企业上市服务”微信公众号，截至12月13日，各板块在审企业共36",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "年内94家企业终止IPO：北交所占比近六成 有企业主动撤回后仍被监管追责"
-    },
-    {
-     "title": "新能源重卡渗透率逼近40%！宇通客车拟6.82亿元收购宇通商用车，能否挤进重卡头部阵营？",
-     "link": "https://finance.eastmoney.com/news/11215,202612203959802234.html",
-     "pubDate": "Sun, 20 Dec 2026 08:20:38 +0800",
-     "summary": "面对 新能源 重卡的放量窗口， 宇通客车 以收购资产入场。 12月18日， 宇通客车 （600066.SH）公告拟以自有资金 6.82亿元收购控股股东宇通集团持有的宇通 商用车 100%股权 。交易完成后，宇通 商用车 纳入上市公司合并报表。 宇通客车 披露，截至评估基准日2026年9月30日，宇通 商用车 100%股权评估值6.82亿元，较合并口径归属于母公司净资产账面值6.24亿元评估增值0.58亿元，增值率9.23%。此次交易更贴近集团内部资产重组而非市场化并购。 宇通商用车主营 新能源 重卡与轻卡产品的研发、制造与销售等业务；其子公司深澜动力、智驱科技、闪象 新能源 、海威新能源等则覆",
-     "source": "东方财富股票",
-     "zh": "新能源重卡渗透率逼近40%！宇通客车拟6.82亿元收购宇通商用车，能否挤进重卡头部阵营？"
     },
     {
      "title": "应对AI挑战 微软年内第二次提前“后量子加密”部署",
@@ -2487,6 +2447,46 @@
      "summary": "美国数据中心扩张的真正瓶颈，正从电网和设备转向州议会的会期日程。 高盛Carly Davenport团队在最新研报中，按2027年各州会期排出时间表： 全球最大数据中心市场弗吉尼亚会期仅45天，2月27日休会；第二大市场得州两年才开一次会，5月31日前谈不拢，就要等到2029年。 高盛同时给出一个比市场更平静的判断。得州、佐治亚、俄亥俄虽在11月选出民主党州长，但议会分裂，永久暂停数据中心开发更难通过，更可能落地的是一组针对性细则： 谁为新基础设施付费、用户账单、用水、选址与社区影响，以及大概率终结州级税收优惠。 市场影响集中在2028和2029年。弗吉尼亚与得州分别占未来两年美国数据中心需求",
      "source": "华尔街见闻",
      "zh": "谁能决定美国AI基建的成败？高盛点名数据中心建设关键州"
+    },
+    {
+     "title": "储气创季节新低，欧盟两周后却要禁掉第二大LNG供应来源，欧洲这个冬天靠什么撑过去",
+     "link": "https://wallstreetcn.com/articles/3788513",
+     "pubDate": "Sat, 19 Dec 2026 19:46:12 +0800",
+     "summary": "距禁令生效仅两周，欧盟将在2027年1月1日禁止进口全部俄罗斯液化天然气，长期合同也不例外；此时欧盟储气率仅56.75%，五年均值约76%。禁令与低库存正面相撞，欧洲这个冬天的真正考题是：替代气源能否及时补位，以什么价格补位。 据彭博最新报道， 俄罗斯LNG仍约每两天一船抵达欧洲，覆盖欧盟约7%的用气需求，是其第二大LNG供应来源。禁令连长期合同也不豁免，布鲁塞尔还比原计划提前一年执行。 市场尚未恐慌。欧洲基准TTF气价在每兆瓦时70欧元附近，较10月底100欧元峰值回落近三分之一，天气转暖与美国LNG创纪录到港构成缓冲。高盛Samantha Dart对一季度给出65欧元预测，但其中21欧元是",
+     "source": "华尔街见闻",
+     "zh": "储气创季节新低，欧盟两周后却要禁掉第二大LNG供应来源，欧洲这个冬天靠什么撑过去"
+    },
+    {
+     "title": "”最高优先事项“！美民主党拟在新一届国会优先推动AI监管立法",
+     "link": "https://wallstreetcn.com/articles/3788515",
+     "pubDate": "Sat, 19 Dec 2026 19:34:13 +0800",
+     "summary": "据新华社，美国国会参议院民主党领袖查克·舒默18日表示， 为人工智能（AI）设置监管护栏将是民主党在美新一届国会的“最高优先事项”，民主党计划在新一届国会履职初期推动相关立法。 舒默当天在介绍民主党新一届国会工作计划时说，民主党的参议院委员会负责人已开始研究相关立法方案， 拟在新一届国会履职后的前6个月内推动为AI设置有力的监管护栏 ，并推动限制数据中心扩张和降低电力成本等方面的立法。 舒默称，美国民众要求国会采取行动，相关立法有望获得两党支持；即使得不到共和党支持，民主党也将继续推动。这一表态意味着，AI监管在华盛顿的政策优先级明显上升，但新规能否执行仍取决于总统特朗普的态度，而他此前多次拒",
+     "source": "华尔街见闻",
+     "zh": "”最高优先事项“！美民主党拟在新一届国会优先推动AI监管立法"
+    },
+    {
+     "title": "美国住房短缺是个伪命题？两年盖出了够745万人住的房子，人口只增162万",
+     "link": "https://wallstreetcn.com/articles/3788511",
+     "pubDate": "Sat, 19 Dec 2026 19:09:22 +0800",
+     "summary": "美国房地产行业多年来一直宣称“住房短缺”，但这一说法正面临一组数字的反驳：2025至2026两年间，美国住房存量净增近300万套，按平均每套2.5人计算，足以容纳约745万人；而同期美国人口只增加了162万。 美国人口普查局12月17日公布的估计显示，截至2026年7月1日的12个月里，美国人口仅增长0.15%，即50.79万人，至3.4229亿人；净国际移民（迁入人数减迁出人数）数十年来首次转负，为-2.8万人。 人口增长接近停滞的同时，供应仍在快速累积：2027年美国住房存量预计再增约140万套，而人口预计只增18.2万人。 Wolf Street创始人Wolf Richter在最新文章中",
+     "source": "华尔街见闻",
+     "zh": "美国住房短缺是个伪命题？两年盖出了够745万人住的房子，人口只增162万"
+    },
+    {
+     "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+     "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+     "pubDate": "Sat, 19 Dec 2026 11:00:00 GMT",
+     "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
+     "source": "Financial Times",
+     "zh": "Iran stand-off threatens to derail US defence bill for first time in 65 years"
+    },
+    {
+     "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+     "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+     "pubDate": "Sat, 19 Dec 2026 06:00:01 GMT",
+     "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+     "source": "CNBC",
+     "zh": "Countries are racing to build small nuclear reactors. They disagree on who should pay"
     }
    ]
   },

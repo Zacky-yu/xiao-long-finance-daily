@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/20 17:59:11",
+ "generated_at": "2026/12/20 18:11:55",
  "recent_days": 7,
  "industries": [
   {
@@ -1013,17 +1013,17 @@ window.INDUSTRY_DATA = {
      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
      "link": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
      "pubDate": "Fri, 18 Dec 2026 11:12:41 -0500",
-     "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
+     "summary": "The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
      "source": "Utility Dive",
      "zh": "New York, other states sue Trump administration over $1.22B offshore wind buyback"
     },
     {
-     "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
+     "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
      "link": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
      "pubDate": "Fri, 18 Dec 2026 10:13:01 -0500",
-     "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
+     "summary": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Backed by Google, it&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
      "source": "Utility Dive",
-     "zh": "Construction begins on large gas plant with carbon capture, possibly a first in the US"
+     "zh": "Construction begins on large gas plant with carbon capture, possibly a US first"
     },
     {
      "title": "Manufacturing round-up: Midsummer equipment order, SolarMax manufacturing plant and Mission Solar, Tongwei new modules",
@@ -1762,6 +1762,30 @@ window.INDUSTRY_DATA = {
      "zh": "一人公司兴起，酒店靠「拼桌年会」拿下大结果？"
     },
     {
+     "title": "Gemini Helium 等模型命名被网友吐槽，谷歌工程师承诺改进",
+     "link": "https://www.ithome.com/1/044/786.htm",
+     "pubDate": "Sun, 20 Dec 2026 09:49:19 GMT",
+     "summary": "IT之家 12 月 20 日消息，谷歌 DeepMind 工程师 Philipp Schmid 昨日在 X 平台发文，谈及多款 Gemini 模型的定位，并透露团队正改进模型命名方式。 据IT之家此前报道 ，谷歌本周发布 Gemini Helium 模型，该产品主打高并发工作流、低成本，接替此前推出的 Gemini 4 Hydrogen。由于谷歌接连使用化学元素命名 AI 模型，且没有任何排列关系， 部分开发者开始吐槽称 ， 这些名称很难让人判断出哪个模型更强 / 成本更低 。 Philipp Schmid 表示，目前 Gemini 系列模型的定位是这样的： Gemini Helium（氦）：",
+     "source": "IT之家",
+     "zh": "Gemini Helium 等模型命名被网友吐槽，谷歌工程师承诺改进"
+    },
+    {
+     "title": "Omdia 预测 2027 年 7 英寸以上机型增 37%，至 2610 万部",
+     "link": "https://www.ithome.com/1/044/785.htm",
+     "pubDate": "Sun, 20 Dec 2026 09:45:37 GMT",
+     "summary": "IT之家 12 月 20 日消息，据 Omdia 今日发布最新研究报告，2027 年 7 英寸及以上智能手机（多数为折叠屏）出货量预计增长 37%，至 2610 万部。 7 英寸及以上机型是少数仍实现增长的细分市场 ：2027 年出货量 2610 万部，ASP 约 2,000 美元 （IT之家注：现汇率约合 13,427 元人民币） ，细分市场规模约 523 亿美元 （现汇率约合 3,511.16 亿元人民币） ；按出货量计算仅占全球 2.7%，按金额计算占比达 8.4%。另据 Counterpoint Research 预测，全球折叠屏手机出货量将从去年的 1960 万部增至 2029 年的",
+     "source": "IT之家",
+     "zh": "Omdia 预测 2027 年 7 英寸以上机型增 37%，至 2610 万部"
+    },
+    {
+     "title": "水月雨 PILL 2 系列耳夹式耳机发布：升级自动佩戴检测，299 元起",
+     "link": "https://www.ithome.com/1/044/784.htm",
+     "pubDate": "Sun, 20 Dec 2026 09:44:23 GMT",
+     "summary": "IT之家 12 月 20 日消息，水月雨今日发布了 PILL 2 系列耳夹式耳机，包含 PILL 2 与 PILL 2 Pro 两款产品，将于明日 10:00 上架， PILL 2 售价 299 元，PILL 2 Pro 售价 399 元 。 两款产品均采用偶极指向传声技术，缓解开放式耳机漏音问题；支持蓝牙 6.0、抢断式双设备连接、开盖即连、一键配对，以及 55ms 低延迟游戏模式；采用升级 C 桥佩戴设计（形状记忆钛合金弹性支撑 + 圆滑耳廓触面）、全向优化 FPC 天线、自清洁弹片结构充电触点、自动佩戴检测（摘下自动暂停）以及 IPX4 级防水防泼溅。 IT之家附两款产品主要区别如下： ",
+     "source": "IT之家",
+     "zh": "水月雨 PILL 2 系列耳夹式耳机发布：升级自动佩戴检测，299 元起"
+    },
+    {
      "title": "大什么时代",
      "link": "https://www.huxiu.com/article/4915088.html?f=rss",
      "pubDate": "Sun, 20 Dec 2026 17:44:02 +0800",
@@ -1826,36 +1850,12 @@ window.INDUSTRY_DATA = {
      "zh": "比亚迪仰望 U8L 推送 OTA 升级：AI 智能体「迪迪虾」上线，新增哨兵风险分析等功能"
     },
     {
-     "title": "DRAM、NAND 现货价下跌，SK 海力士 CEO 郭鲁正称合约价基本未变",
-     "link": "https://www.ithome.com/1/044/779.htm",
-     "pubDate": "Sun, 20 Dec 2026 09:06:51 GMT",
-     "summary": "IT之家 12 月 20 日消息，据韩国经济新闻报道，当地时间 12 月 17 日，SK 海力士首席执行官郭鲁正在一场面向员工的内部在线活动表示：“尽管近期 DRAM 和 NAND 闪存的现货价格有所下滑，但我们的合约价格并未受到影响。” 他解释称，虽然现货价格出现小幅回落， 但公司包含长期供货协议（LTA）在内的固定交易价格（合约价格）基本保持不变 。 在半导体市场上，通用型 DRAM 的现货价格一直在稳步下跌。市场研究机构 DRAMeXchange 数据显示，17 日，标准 DRAM 产品（DDR4 8Gb 1Gx8）的平均现货价格为 39.36 美元 （IT之家注：现汇率约合 264.2",
-     "source": "IT之家",
-     "zh": "DRAM、NAND 现货价下跌，SK 海力士 CEO 郭鲁正称合约价基本未变"
-    },
-    {
      "title": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？",
      "link": "https://www.tmtpost.com/8246734.html",
      "pubDate": "Sun, 20 Dec 2026 17:00:32 +0800",
      "summary": "五位重度用户的产品观察。",
      "source": "钛媒体",
      "zh": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？"
-    },
-    {
-     "title": "《生化危机》之父三上真司自曝非常喜欢《GTA3》，曾恳求卡普空将其引进日本",
-     "link": "https://www.ithome.com/1/044/778.htm",
-     "pubDate": "Sun, 20 Dec 2026 09:00:32 GMT",
-     "summary": "IT之家 12 月 20 日消息，据游戏媒体 GamesRadar 今天报道，《GTA3》（侠盗猎车手 III）虽然不是 GTA 系列的第一部作品，也不是世界上第一款开放世界游戏，但该作于 2001 年问世后取得巨大成功，引起游戏业界广泛关注。 据报道，被誉为《生化危机》之父的三上真司也是《GTA3》的粉丝，他对这款游戏爱不释手，甚至恳求过卡普空高管将其引进日本。 三上真司曾表示：“当年我还在卡普空工作室，曾经从海外买来《GTA3》游玩。它实在是太好玩了，我甚至用 VHS 录下了游戏画面，直接去找社长， 恳求他们将这款游戏引进日本 ， 并进行本地化 。” 三上真司没有详细透露那次会面的经过，但",
-     "source": "IT之家",
-     "zh": "《生化危机》之父三上真司自曝非常喜欢《GTA3》，曾恳求卡普空将其引进日本"
-    },
-    {
-     "title": "路虎揽胜运动 20 周年版上市：全国限量 300 台，官方指导价 101.6 万元",
-     "link": "https://www.ithome.com/1/044/777.htm",
-     "pubDate": "Sun, 20 Dec 2026 09:00:23 GMT",
-     "summary": "IT之家 12 月 20 日消息，据路虎揽胜官方微信公众号消息，揽胜运动二十周年版（TWENTY Edition）今日正式上市，限量发售 300 台，稀有的暴风橙车色只有 10 台，官方指导价 101.6 万元。 新车带有 TWENTY 纪念标识，前翼子板侧鳃黑色饰条上刻有 TWENTY 字样；配备 23 寸超大铝合金轮毂；座舱内采用 SV 同款运动性能座椅，搭配暴风雪锻碳工艺饰板，饰板上带有橙色 TWENTY EDITION 标识，海报可见全景天窗。海报展示橙红色金属车漆。 IT之家注意到，此前该车已经在海外上市，除了这些特别的装饰，这款车还配备了多项高级配置，包括前排座椅的加热、通风和按摩",
-     "source": "IT之家",
-     "zh": "路虎揽胜运动 20 周年版上市：全国限量 300 台，官方指导价 101.6 万元"
     },
     {
      "title": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
@@ -1869,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "TypeScript's new Content Mapper API is a big deal",
      "link": "https://colinhacks.com/essays/typescript-content-mappers",
      "pubDate": "Sun, 20 Dec 2026 07:48:49 +0000",
-     "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 89 # Comments: 11",
+     "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 108 # Comments: 14",
      "source": "Hacker News",
      "zh": "TypeScript's new Content Mapper API is a big deal"
     },
@@ -2250,6 +2250,70 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "3万亿量化的“敦刻尔克”",
+     "link": "https://wallstreetcn.com/articles/3788538",
+     "pubDate": "Sun, 20 Dec 2026 18:06:34 +0800",
+     "summary": "量化机构在过去半年内，经历了多年未见的“净值撤退”。 来自渠道的信息显示，场内量化私募产品在今年3~4季度普遍遭遇罕见回撤。大量产品的回撤幅度达到20%~30%以上的幅度： 从最头部的幻方、世纪前沿到准一线的鸣石、平方和、龙旗，再到百亿以上的稳博、蒙玺、念觉，大部分量化机构都有产品落入收益漩涡中。 曾经被寄予“稳赚”厚望的量化策略，开始露出业绩 “软肋”。这是偶然的\"跌倒\"，还是行业的”阿喀琉斯之踵”？是算法探索仍有空间，还是不可回避的羊群效应？“跌倒”过的量化产品又将往何处去？ 一切都引人省思...... 两波下跌造就“超预期”回落 2026年的量化产品“滑铁卢”，可以分为两波，第一波在7月",
+     "source": "华尔街见闻",
+     "zh": "3万亿量化的“敦刻尔克”"
+    },
+    {
+     "title": "刚刚，市场大消息！证监会，最新发声！工商银行、农业银行重磅出手！影响一周市场的十大消息",
+     "link": "https://finance.eastmoney.com/news/11134,202612203959869897.html",
+     "pubDate": "Sun, 20 Dec 2026 17:54:58 +0800",
+     "summary": "韩文秀：慎重出台有收缩效应的增量政策 中央财办分管日常工作的副主任、中央农办主任韩文秀20日在第18届中国经济年会（2026-2027）上表示，要强化宏观政策取向一致性评估的约束力，全面评估经济政策和非经济政策的影响， 慎重出台有收缩效应的增量政策 ，及时评估和优化有明显收缩效应的存量政策。涉企重大政策调整要充分听取地方和企业的意见，留出合理过渡期，防止出现政策“打架”“急转弯”“翻烧饼”等情况。 韩文秀表示，2027年，我国将 实施更加积极有效的财政政策 ，要从量和质两方面更好发力。财政政策既要更加积极，又要更加有效，意味着财政政策要从量和质两方面更好发力：一方面要保持必要的财政支出强度，合",
+     "source": "东方财富股票",
+     "zh": "刚刚，市场大消息！证监会，最新发声！工商银行、农业银行重磅出手！影响一周市场的十大消息"
+    },
+    {
+     "title": "思哲睿撤回科创板上市申请",
+     "link": "https://finance.eastmoney.com/news/11134,202612203959869916.html",
+     "pubDate": "Sun, 20 Dec 2026 17:54:49 +0800",
+     "summary": "12月20日， 博实股份 (002698.SZ)公告称，公司参股公司思哲睿向上海证券交易所申请撤回首次公开发行股票并在科创板上市申请文件，目前项目审核状态已显示为“终止注册”。 截至公告披露日， 博实股份 持有思哲睿13.43%股权。本次撤回申请不会对公司生产经营等造成重大不利影响。 据了解，思哲睿成立于2013年9月，主营手术 机器人 研发、生产和销售。 （文章来源：券商中国）",
+     "source": "东方财富股票",
+     "zh": "思哲睿撤回科创板上市申请"
+    },
+    {
+     "title": "科林电气部分董事、高管承诺未来六个月内不减持公司股份",
+     "link": "https://finance.eastmoney.com/news/11215,202612203959869075.html",
+     "pubDate": "Sun, 20 Dec 2026 17:53:21 +0800",
+     "summary": "北京商报讯 （记者马换换李佳雪）12月19日， 科林电气 （603050）披露公告称，公司12月18日收到公司副董事长、总经理史文伯，职工董事张俊强，副总经理陈贺、邱士勇，财务负责人吴象松，董事会秘书张建军发来的《关于未来六个月内不减持公司股份的承诺函》。 公告显示，基于对公司未来发展的信心及长期价值的认可，史文伯、张俊强、陈贺、邱士勇、吴象松、张建军承诺：自承诺函签署之日起六个月内（即2026年12月18日至2027年6月17日）不以任何方式减持其持有的公司股份，包括但不限于通过集中竞价交易、大宗交易、协议转让等方式减持，承诺期间因公司实施资本公积转增股本、派送股票红利、配股等事项新增取得的",
+     "source": "东方财富股票",
+     "zh": "科林电气部分董事、高管承诺未来六个月内不减持公司股份"
+    },
+    {
+     "title": "消息称扎卢日内有意竞选乌克兰总统",
+     "link": "https://finance.eastmoney.com/news/1351,202612203959868361.html",
+     "pubDate": "Sun, 20 Dec 2026 17:52:44 +0800",
+     "summary": "据美国方面19日消息，有知情人士称，乌克兰驻英国大使扎卢日内在递交辞呈后，正准备在未来选举中角逐乌克兰总统一职。 据悉，扎卢日内今年夏天曾将自己的参选意向告知现任总统泽连斯基，但泽连斯基劝说他不要参选。消息称，在美国施压乌克兰结束战争和举行选举的背景下，扎卢日内与负责斡旋俄乌谈判的美国总统特使威特科夫保持经常性联系。 扎卢日内于2021年7月至2024年2月担任乌克兰武装部队总司令，2024年5月开始担任乌克兰驻英国大使。本月18日，扎卢日内的顾问表示，扎卢日内已递交辞呈，将辞去大使职务。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "消息称扎卢日内有意竞选乌克兰总统"
+    },
+    {
+     "title": "美媒：美国国防授权法案未在参议院通过",
+     "link": "https://finance.eastmoney.com/news/1351,202612203959868244.html",
+     "pubDate": "Sun, 20 Dec 2026 17:52:13 +0800",
+     "summary": "据美国媒体20日报道，美国国会参议院就规模达1.15万亿美元的国防授权法案进行程序性投票，法案未在参议院获得通过。 据美国《国会山》日报报道，该法案需在参议院获得60票支持方可通过。20日产生的投票结果为56票赞成、42票反对。 本月上旬，美国会参众两院公布拨款规模达1.15万亿美元的2027财年国防授权法案妥协版本。据美国媒体此前报道，法案涵盖了从军人薪水到购买武器等开支。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "美媒：美国国防授权法案未在参议院通过"
+    },
+    {
+     "title": "俄方拘捕两名涉克里米亚破坏活动人员",
+     "link": "https://finance.eastmoney.com/news/1351,202612203959868176.html",
+     "pubDate": "Sun, 20 Dec 2026 17:51:48 +0800",
+     "summary": "俄新社20日援引俄联邦安全局相关机构的消息报道，俄方拘捕两名涉嫌参与筹备在克里米亚地区实施破坏活动的人员。 消息称，两人分别出生于1972年和1993年。经查，两人被乌克兰安全局招募并被指派在克里米亚执行秘密行动。他们根据乌克兰安全局提供的信息，前往一处地点获取藏匿的自制爆炸装置，随后被俄方逮捕。此案已被刑事立案，相关人员最高可面临终身监禁。 自今年11月中旬以来，克里米亚大桥多次遭到乌武装部队袭击。12月20日，俄罗斯媒体报道，乌克兰军队发射超过200架 无人机 和导弹袭击克里米亚大桥，导致该桥交通中断。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "俄方拘捕两名涉克里米亚破坏活动人员"
+    },
+    {
+     "title": "从“不走寻常路”到退市风险，“A股休闲服饰第一股”美特斯邦威何以至此",
+     "link": "http://www.eeo.com.cn/2026/1220/1133747.shtml",
+     "pubDate": "Sun, 20 Dec 2026 17:50:06 +0800",
+     "summary": "曾经的“美特斯邦威，不走寻常路”响彻街头，这家企业年营收近百亿、门店数千家，是很多80后、90后的青春记忆。从国民休闲服饰标杆到退市边缘，美特斯邦威何以至此？",
+     "source": "经济观察网",
+     "zh": "从“不走寻常路”到退市风险，“A股休闲服饰第一股”美特斯邦威何以至此"
+    },
+    {
      "title": "今年几无可能通过了！刚刚，美国参议院未通过国防授权法（NDAA）投票，打破65年传统",
      "link": "https://wallstreetcn.com/articles/3788536",
      "pubDate": "Sun, 20 Dec 2026 17:16:31 +0800",
@@ -2354,14 +2418,6 @@ window.INDUSTRY_DATA = {
      "zh": "韩文秀：地方政府隐性债务于2028年底前清零"
     },
     {
-     "title": "油价为何大跌？高盛：市场定价已从“地缘风险升级”转向“大规模预期过剩”",
-     "link": "https://wallstreetcn.com/articles/3788528",
-     "pubDate": "Sun, 20 Dec 2026 14:50:39 +0800",
-     "summary": "油价自11月初以来震荡走低，高盛认为，定价主线已经从地缘冲突升级的风险，切换到对2027年大规模供应过剩的预期。 据追风交易台消息，高盛在12月18日发布的研报中测算，全球油市10月可能处于约130万桶/日的大幅过剩，11月重新收紧至大致平衡，12月初步数据指向约80万桶/日的 温和过剩 。基准情形下，高盛预计 布伦特原油到2027年底将跌至每桶70多美元的上端区间 ，明显低于现货价格，但2027年上半年的市场定价仍存在净上行风险。 高盛认为，库存数据本身还存在修订问题。海上原油量的初步数据大多显示去库，两周后的修订却常转为累库，最近28天的全球可见库存变动就从-170万桶/日上修至+20万桶",
-     "source": "华尔街见闻",
-     "zh": "油价为何大跌？高盛：市场定价已从“地缘风险升级”转向“大规模预期过剩”"
-    },
-    {
      "title": "2026年，村镇银行降至千家以下",
      "link": "http://www.eeo.com.cn/2026/1220/1133455.shtml",
      "pubDate": "Sun, 20 Dec 2026 14:24:58 +0800",
@@ -2432,62 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "\"iShares iBonds Oct 2027 Term TIPS ETF declares quarterly distribution of $0.364054\t\""
-    },
-    {
-     "title": "Key deals this week: Endeavour Silver, CGI, AstraZeneca, GSK, and more",
-     "link": "https://seekingalpha.com/news/4684850-key-deals-this-week-endeavour-silver-cgi-astrazeneca-gsk-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 19 Dec 2026 21:45:32 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Key deals this week: Endeavour Silver, CGI, AstraZeneca, GSK, and more"
-    },
-    {
-     "title": "Senate passes farm bill allowing year-round E15 gasoline; Trump says he will sign",
-     "link": "https://seekingalpha.com/news/4684807-senate-passes-farm-bill-allowing-year-round-e15-gasoline-trump-says-he-will-sign?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 19 Dec 2026 20:25:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Senate passes farm bill allowing year-round E15 gasoline; Trump says he will sign"
-    },
-    {
-     "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-     "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 23:00:00 GMT",
-     "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
-     "source": "MarketWatch",
-     "zh": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?"
-    },
-    {
-     "title": "China cancels Dune premieres over costume inspired by Dalai Lama",
-     "link": "https://seekingalpha.com/news/4684849-china-cancels-dune-premieres-costume-inspired-dalai-lama?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 19 Dec 2026 17:49:33 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "China cancels Dune premieres over costume inspired by Dalai Lama"
-    },
-    {
-     "title": "Trump's decision to start Iran war to be probed by Senate Democrats",
-     "link": "https://seekingalpha.com/news/4684848-trumps-decision-start-iran-war-probed-by-senate-democrats?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 19 Dec 2026 17:14:48 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Trump's decision to start Iran war to be probed by Senate Democrats"
-    },
-    {
-     "title": "Vance booed by Republican activists as 2028 shadow campaign heats up",
-     "link": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
-     "pubDate": "Sat, 19 Dec 2026 22:08:57 GMT",
-     "summary": "Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs",
-     "source": "Financial Times",
-     "zh": "Vance booed by Republican activists as 2028 shadow campaign heats up"
-    },
-    {
-     "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-     "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 22:00:00 GMT",
-     "summary": "“He’s promised to pay me back in full by the end of March.”",
-     "source": "MarketWatch",
-     "zh": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
     }
    ]
   },
@@ -2497,6 +2497,22 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "What do animals do before going to 'war'?",
+     "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
+     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
+     "summary": "Much like humans, animals' battle preparations are just as complex as the fighting itself.",
+     "source": "Live Science",
+     "zh": "What do animals do before going to 'war'?"
+    },
+    {
+     "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
+     "link": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
+     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
+     "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
+     "source": "Live Science",
+     "zh": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region."
+    },
     {
      "title": "'Farting' comet does something never seen before",
      "link": "https://www.livescience.com/space/comets/farting-comet-does-something-never-seen-before",
@@ -2554,28 +2570,12 @@ window.INDUSTRY_DATA = {
      "zh": "Quantum magnetic sensor enables navigation in GPS-denied environments"
     },
     {
-     "title": "Get your favorite Live Science stories on the go with our new app",
-     "link": "https://www.livescience.com/technology/get-your-favorite-live-science-stories-on-the-go-with-our-new-app",
-     "pubDate": "Fri, 18 Dec 2026 18:22:53 +0000",
-     "summary": "The Live Science app is free to download, so give it a try now!",
-     "source": "Live Science",
-     "zh": "Get your favorite Live Science stories on the go with our new app"
-    },
-    {
      "title": "White-tailed deer could help Rudolph pull Santa’s sleigh",
      "link": "https://www.sciencenews.org/article/white-tailed-deer-rudolph-santa-uv",
      "pubDate": "Fri, 18 Dec 2026 17:15:03 +0000",
      "summary": "Like Rudolph’s red nose, the tails and some glands of white-tailed deer glow. But only under ultraviolet light.",
      "source": "Science News",
      "zh": "White-tailed deer could help Rudolph pull Santa’s sleigh"
-    },
-    {
-     "title": "Harvard professor claims mysterious spheres on ocean floor are of interstellar origin — but others aren't convinced",
-     "link": "https://www.livescience.com/space/harvard-professor-claims-mysterious-spheres-on-ocean-floor-are-of-interstellar-origin-others-arent-convinced",
-     "pubDate": "Fri, 18 Dec 2026 17:07:14 +0000",
-     "summary": "In 2023, a research team dredged tiny metallic spherules from the bottom of the Pacific Ocean. Harvard professor Avi Loeb claims they came from outside our solar system, but others have a different explanation.",
-     "source": "Live Science",
-     "zh": "Harvard professor claims mysterious spheres on ocean floor are of interstellar origin — but others aren't convinced"
     },
     {
      "title": "Anthropic wants to solve biology. It needs scientists’ help.",

@@ -2232,14 +2232,6 @@ window.INDUSTRY_DATA = {
      "summary": "How to spot the warning signs of a pre-owned phone.",
      "source": "Android Authority",
      "zh": "Your new phone might not be as new as you think. Here’s how to check"
-    },
-    {
-     "title": "The best Android calendar app isn’t on the Play Store. Here’s how to install it",
-     "link": "https://www.androidauthority.com/best-android-calendar-app-not-on-play-store-3745874/",
-     "pubDate": "Sat, 19 Dec 2026 10:00:06 +0000",
-     "summary": "I tried over a dozen calendar apps before settling on MA Calendar. Here’s why I think it’s worth installing.",
-     "source": "Android Authority",
-     "zh": "The best Android calendar app isn’t on the Play Store. Here’s how to install it"
     }
    ]
   },
@@ -2249,6 +2241,54 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "特朗普：当年投票弹劾我的共和党议员已全部离开公职",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959941276.html",
+     "pubDate": "Mon, 21 Dec 2026 05:21:58 +0800",
+     "summary": "特朗普：当年投票弹劾我的共和党议员已全部离开公职。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "特朗普：当年投票弹劾我的共和党议员已全部离开公职"
+    },
+    {
+     "title": "伊朗称一艘油轮在霍尔木兹海峡以东触雷起火",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959941184.html",
+     "pubDate": "Mon, 21 Dec 2026 05:20:48 +0800",
+     "summary": "当地时间21日凌晨，伊朗军队海军表示，一艘油轮在关闭雷达系统的情况下，无视先前的警告，擅自进入了霍尔木兹海峡以东的限制区域，随后该油轮触雷起火。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "伊朗称一艘油轮在霍尔木兹海峡以东触雷起火"
+    },
+    {
+     "title": "沙特领导的联军表示，已拦截并摧毁胡塞武装向利雅得地区发射的一架无人机",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959941065.html",
+     "pubDate": "Mon, 21 Dec 2026 05:16:59 +0800",
+     "summary": "沙特领导的联军表示，已拦截并摧毁胡塞武装向利雅得地区发射的一架 无人机 。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "沙特领导的联军表示，已拦截并摧毁胡塞武装向利雅得地区发射的一架无人机"
+    },
+    {
+     "title": "贝森特抨击伊朗：把核野心置于民众取暖之上，天然气短缺已致学校停课、家庭断电",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959940966.html",
+     "pubDate": "Mon, 21 Dec 2026 05:16:59 +0800",
+     "summary": "美国财长贝森特周日在社交媒体平台发帖称，伊朗领导层将核野心和代理人战争置于民众需求之上，与此同时，日益恶化的 天然气 短缺正迫使全国多地学校停课、 电力 中断。贝森特分享了《华尔街日报》周四发表的一篇报道，该报道称，以色列3月对伊朗南帕尔斯气田的打击造成的破坏以及维修延误，导致冬季用气高峰期间 天然气 供应短缺11%。伊朗现任和前任能源官员表示，财政限制和官僚拖延阻碍了维修工作，而可用资金正被用于食品和能源补贴以及重新武装军队。据伊朗议会第90条委员会主席纳斯拉拉·佩吉曼法尔称，能源短缺在六个月内已导致伊朗损失约60万个就业岗位。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "贝森特抨击伊朗：把核野心置于民众取暖之上，天然气短缺已致学校停课、家庭断电"
+    },
+    {
+     "title": "马斯克：将星舰发射推迟到明天",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959940812.html",
+     "pubDate": "Mon, 21 Dec 2026 05:09:18 +0800",
+     "summary": "马斯克：将星舰发射推迟到明天。今天出现若干问题，包括天气存疑、部分船只过于靠近飞行路径以及发射台故障，因此推后日期是审慎之举。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "马斯克：将星舰发射推迟到明天"
+    },
+    {
+     "title": "马斯克：将星舰发射推迟至明天",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959940655.html",
+     "pubDate": "Mon, 21 Dec 2026 05:07:25 +0800",
+     "summary": "马斯克：将星舰发射推迟至明天。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "马斯克：将星舰发射推迟至明天"
+    },
     {
      "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
      "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",

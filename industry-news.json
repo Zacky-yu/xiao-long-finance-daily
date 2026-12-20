@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/20 09:12:02",
+ "generated_at": "2026/12/20 09:32:03",
  "recent_days": 7,
  "industries": [
   {
@@ -849,6 +849,14 @@
    "total": 9,
    "items": [
     {
+     "title": "AI Über Alles (Conquers All)",
+     "link": "https://cleantechnica.com/2026/12/19/ai-uber-alles-conquers-all/",
+     "pubDate": "Sun, 20 Dec 2026 01:22:56 +0000",
+     "summary": "We hear so much about AI these days. Are there significant breakthroughs or is it just so much hype? I personally interact with AI primarily in three different ways: 1) Automatic driving, specifically Tesla’s “Full Self-Driving,” on my car; 2) Automatic colorization of historical photos; 3) Talking ",
+     "source": "CleanTechnica",
+     "zh": "AI Über Alles (Conquers All)"
+    },
+    {
      "title": "Germany May Need 50 New Power Plants to Keep the Lights On",
      "link": "https://oilprice.com/Energy/Energy-General/Germany-May-Need-50-New-Power-Plants-to-Keep-the-Lights-On.html",
      "pubDate": "Sat, 19 Dec 2026 18:00:00 -0600",
@@ -881,12 +889,12 @@
      "zh": "Sunlight Recycling Trick Could Dent China's Metals Grip"
     },
     {
-     "title": "Gary Gensler On The Possibilty Of An AI Boom And Bust Cycle",
+     "title": "Gary Gensler On The Possibilty Of An AI Boom & Bust Cycle",
      "link": "https://cleantechnica.com/2026/12/19/gary-gensler-on-the-possibilty-of-an-ai-boom-and-bust-cycle/",
      "pubDate": "Sat, 19 Dec 2026 17:33:09 +0000",
      "summary": "“Things go up and things go down,” my old Irish grandmother liked to say. The most famous example may be the great tulip bulb mania that took place in Amsterdam in the winter of 1636, when prices skyrocketed, then crashed as the bottom fell out of the market. Many readers ... [continued] The post Ga",
      "source": "CleanTechnica",
-     "zh": "Gary Gensler On The Possibilty Of An AI Boom And Bust Cycle"
+     "zh": "Gary Gensler On The Possibilty Of An AI Boom & Bust Cycle"
     },
     {
      "title": "ARENA Funds Janus’ Battery Swapping Freight Corridor",
@@ -975,14 +983,6 @@
      "summary": "Injuries from electric bicycles and scooters among children are rising at an alarming rate. That’s the main finding from our newly published research in the Journal of American Medical Association. Using electronic health records from six major U.S. pediatric health systems participating in PEDSnet,",
      "source": "CleanTechnica",
      "zh": "E‑bike & E‑scooter Injuries in Children Rising Sharply Across the US — New Research"
-    },
-    {
-     "title": "Solar & Storage Industry Statement on Senate Passage of Farm Bill",
-     "link": "https://cleantechnica.com/2026/12/18/solar-storage-industry-statement-on-senate-passage-of-farm-bill/",
-     "pubDate": "Sat, 19 Dec 2026 03:15:56 +0000",
-     "summary": "Farm, Food, and National Security Act of 2026 Now Heads to President’s Desk WASHINGTON D.C. — Following is a statement from Tim Pawlenty, CEO of the Solar Energy Industries Association (SEIA) on Senate passage of the Farm, Food, and National Security Act of 2026: “This long-awaited Farm Bill will cu",
-     "source": "CleanTechnica",
-     "zh": "Solar & Storage Industry Statement on Senate Passage of Farm Bill"
     },
     {
      "title": "Can Elon Musk Really Launch Millions of Data Centers into Space?",
@@ -1753,6 +1753,54 @@
    "total": 18,
    "items": [
     {
+     "title": "肯尼亚 M-Pesa 收款到账 T+3，回款周期还能压缩吗？",
+     "link": "https://www.baijing.cn/question/639539",
+     "pubDate": "Sun, 20 Dec 2026 01:26:38 +0000",
+     "summary": "在肯尼亚做小额订阅类工具，起量期月流水约 15 万美元，用 Daraja API 接 M-Pesa STK Push 收单。现在用户支付成功率 78%，但资金从 M-Pesa 结算到本地银行、再回国内账户要 T+3 到 T+5，账期一长，每月备付金被压住近 4 万美元。已对比过 Safaricom 直连和第三方聚合通道，直连费率低但结算慢，聚合快但要额外抽成。卡在时效和成本没法同时兼顾，想确认做东非市场的同行一般接受多长的回款周期，判断要不要为了 T+1 多付那 1.5% 的通道费。",
+     "source": "白鲸出海",
+     "zh": "肯尼亚 M-Pesa 收款到账 T+3，回款周期还能压缩吗？"
+    },
+    {
+     "title": "芯片战争：信息革命基石",
+     "link": "https://www.huxiu.com/article/4915003.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 09:21:02 +0800",
+     "summary": "本文来自微信公众号： XYY的读书笔记 ，作者：肖俨衍，原文标题：《【读书】芯片战争：信息革命基石》 前言&书籍：《芯片战争》这本书从1940年代半导体革命开始，从美苏争霸，到美日竞争，再到中美竞争，芯片已经成为关键。本书优点是叙事性强，缺点则是有点摊煎饼，都讲得不深（更详细可参考文中链接，可能是本文更有价值地方）。 半导体缘起 晶体管发明。二战被誉为钢铁之战，美国生产坦克数量是所有轴心国之和。此外，战争推动科技发展，则成为后来半导体革命的契机，其中计算是战争核心需求之一，而当时用于计算是真空管，其类似灯泡，用开关来表示0or1，其甚至会吸引飞虫。1945年大型计算机ENIAC由1.8万个真空",
+     "source": "虎嗅",
+     "zh": "芯片战争：信息革命基石"
+    },
+    {
+     "title": "加速，超级加速，一直到精神分裂",
+     "link": "https://www.huxiu.com/article/4915002.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 09:16:46 +0800",
+     "summary": "本文来自微信公众号： 肖小跑 ，作者：肖小跑 昨天Elad Gil（投资人）的雄文”AI 10X acceleration in 2027“（2027 AI 10倍加速）引起了很多人注意。 我估计大部分（普通）人看完之后，别的可能记不太住，但应该会被这几个数字搞得很不舒服： 99%的人把AI当聊天框，1%的人变成AI原生群体，0.0001%的人可触达最前沿模型，在实验室里看到大部分人类看不到的世界（意思是整个人类加速分层） 最前沿实验室比湾区领先半年，湾区比其他科技行业领先半年，整个科技行业比世界领先一年（意思是整个世界还得努力加速） 3到5年再回头看，今天这些头部大模型公司赚的钱，微不足道（",
+     "source": "虎嗅",
+     "zh": "加速，超级加速，一直到精神分裂"
+    },
+    {
+     "title": "AI 让世界“眩晕瘫坐”，他们却不得不回到功能机时代",
+     "link": "https://www.huxiu.com/article/4915001.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 09:14:42 +0800",
+     "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《AI 让世界「眩晕瘫坐」，他们却不得不回到功能机时代》 今年8月，巴基斯坦卡拉奇的一位父亲来到当地的手机市场，想给刚上大学的女儿买一部智能手机。 他看中的手机原本售价2.2万至2.3万卢比，已经涨到了3万卢比。一下子多拿出七八千卢比，对他而言有些吃力，于是决定再攒一个月的钱。 等他再次来到手机市场，攒钱的速度，终究没能赶上手机涨价的速度。 10月，在接受巴基斯坦《Dawn》采访时，这位父亲说自己只剩下两个选择，买一部二手智能手机，或者买一部按键手机。 卡拉奇这位父亲的遭遇并非个例。从南亚到非洲，智能手机涨价正在迫使越来越多预",
+     "source": "虎嗅",
+     "zh": "AI 让世界“眩晕瘫坐”，他们却不得不回到功能机时代"
+    },
+    {
+     "title": "Edge AI Daily 早报（12月20日）",
+     "link": "https://www.tmtpost.com/8246828.html",
+     "pubDate": "Sun, 20 Dec 2026 09:11:10 +0800",
+     "summary": "美国芯片管制延伸至远程算力核验，合规决定GPU商用。英伟达对华H20/H200许可未转化为收入，45亿美元费用与6000万美元营收反差显著。Anthropic自用约80%算力并以股权锁定人才。PJM警告数据中心接入限制，亚马逊推960兆瓦SMR核电。OpenAI安全汇报线回调，Codex研究决策增16倍、监督识别率不足，GPT-Live-1.2进入实时视频协作。谷歌AI摘要关闭权争议与Alphabet自由现金流转负。",
+     "source": "钛媒体",
+     "zh": "Edge AI Daily 早报（12月20日）"
+    },
+    {
+     "title": "澳大利亚遭遇空前网络攻击潮，内政部也未能幸免",
+     "link": "https://www.ithome.com/1/044/662.htm",
+     "pubDate": "Sun, 20 Dec 2026 00:59:00 GMT",
+     "summary": "IT之家 12 月 20 日消息，据彭博社报道，澳大利亚内政部证实遭到网络攻击，成为这场席卷该国、规模空前的黑客攻击潮中迄今受波及最引人注目的政府机构。 澳大利亚内政部当地时间周日在其官网发布声明称，此次攻击影响了“少量非核心在线服务”。“在调查持续进行期间，内政部已暂时关闭部分在线表单和门户网站。” IT之家注意到，声明并未具体说明哪些服务受到影响。 本月以来，澳大利亚接连遭遇网络攻击，多家大型企业以及联邦和州政府机构相继受到波及。 澳大利亚零售巨头沃尔沃斯集团（Woolworths Group）的线上业务已瘫痪数周，该公司预计其在线购物服务要到 2027 年才能恢复。 连锁超市奥乐齐（Al",
+     "source": "IT之家",
+     "zh": "澳大利亚遭遇空前网络攻击潮，内政部也未能幸免"
+    },
+    {
      "title": "肯尼亚M-Pesa接入卡了3周，8人团队该怎么排期？",
      "link": "https://www.baijing.cn/question/639538",
      "pubDate": "Sun, 20 Dec 2026 00:57:37 +0000",
@@ -1775,6 +1823,14 @@
      "summary": "本文来自微信公众号： 新周刊 ，作者：张文曦，编辑：桃子酱 42岁的中国籍厨师梁杰财(Jacky Liang)在纽约遇袭身亡两周后，当地时间12月18日，其亲友在位于布鲁克林湾脊区65街1275号的万寿殡仪馆为他举行了告别仪式。 “那个本应该和我一起面对未来、和我生活几年的人，他已经不能再开口说话了。”梁杰财表弟吴继明表示。 “今天，我站在这里并不是我比任何人勇敢，而是那个本应该和我一起面对未来、和我生活几年的人，他已经不能再开口说话了。我多么希望我还是原来那个和表哥一起摆摊卖肠粉的小伙，我多么希望我从来没有出现在你们面前。” 42岁的中国籍厨师梁杰财（Jacky Liang）在纽约遇袭身亡两",
      "source": "虎嗅",
      "zh": "梁杰财葬礼36小时，千千万万的Jacky不想沉默"
+    },
+    {
+     "title": "华为鸿蒙 HarmonyOS 系统扫码能力升级，支持微信小程序“一步直达”",
+     "link": "https://www.ithome.com/1/044/661.htm",
+     "pubDate": "Sun, 20 Dec 2026 00:44:53 GMT",
+     "summary": "IT之家 12 月 20 日消息，华为官方宣布，近日，微信小程序系统扫码直达能力在 HarmonyOS 端全新上线：用户通过负一屏、锁屏、控制中心、华为浏览器、桌面下划搜索等 HarmonyOS 系统级的扫一扫入口， 都能识别微信二维码并“一步直达”小程序页面 ，点餐、购物等场景均能“一扫即达”。 作为参考，在 2024 年的 HDC 华为开发者大会上，时任华为终端 BG 扫码服务产品经理 Spark 就分享过华为鸿蒙 HarmonyOS NEXT 聚合扫码 功能。该功能可常驻在控制中心，点击即可扫码，支持扫码付款 / 点餐 / 骑行 / 租借充电宝 / 存取快递等功能。 据IT之家此前报道，",
+     "source": "IT之家",
+     "zh": "华为鸿蒙 HarmonyOS 系统扫码能力升级，支持微信小程序“一步直达”"
     },
     {
      "title": "OpenAI 发现更多开发者利用 Codex 接管科研设计决策，多数场合 AI 却未主动告知人类重要调整",
@@ -1809,28 +1865,12 @@
      "zh": "Linux Mint 27 开始摆脱 GNOME 核心应用依赖：已替换终端 / 日历等五款 App，改用自主维护替代项目"
     },
     {
-     "title": "特斯拉美国警告超充站插队车主，多次违规或被限制使用繁忙站点",
-     "link": "https://www.ithome.com/1/044/656.htm",
-     "pubDate": "Sun, 20 Dec 2026 00:21:00 GMT",
-     "summary": "IT之家 12 月 20 日消息，特斯拉开始对在繁忙超级充电站插队的车主发出警告，如果屡次违规，他们可能会被限制使用这些充电站。 一名特斯拉车主晒出了自己在尚未轮到充电时就插枪充电后收到的警告。警告内容显示：“您在未加入等候队列的情况下进行了充电，当时您前面还有［具体车辆数］辆车在排队。多次违规可能导致您被限制使用繁忙的超级充电站。” IT之家注意到，特斯拉于今年 5 月在美国推出了排队等候功能，为抵达充电站却没有空闲充电桩可用的车主提供虚拟排队服务。 该功能最初在五座使用率较高的超级充电站上线，其中四座位于加利福尼亚州，一座位于纽约州。今年感恩节假期前夕，特斯拉将该功能的覆盖范围扩大至全美 ",
-     "source": "IT之家",
-     "zh": "特斯拉美国警告超充站插队车主，多次违规或被限制使用繁忙站点"
-    },
-    {
      "title": "A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe (Ionut Arghire/SecurityWeek)",
      "link": "https://www.techmeme.com/261219/p16#a261219p16",
      "pubDate": "Sat, 19 Dec 2026 19:20:00 -0500",
      "summary": "Ionut Arghire / SecurityWeek : A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe &nbsp; &mdash;&nbsp; Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting IC",
      "source": "Techmeme",
      "zh": "A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe (Ionut Arghire/SecurityWeek)"
-    },
-    {
-     "title": "酒旅巨头踩雷：Booking.com 平台第三方服务商发生数据泄露，部分旅客身份证件外泄",
-     "link": "https://www.ithome.com/1/044/655.htm",
-     "pubDate": "Sun, 20 Dec 2026 00:17:34 GMT",
-     "summary": "IT之家 12 月 20 日消息，酒旅巨头 Booking.com 发布安全警告，称一家负责为其核验用户身份的第三方服务商发生数据泄露事件，未经授权的人员可能获取了平台用户身份证件信息、身份验证过程中提交的图片以及相关审核结果。 据 BleepingComputer 获取的通知邮件， Booking.com 正在向可能受到影响的用户发送安全提醒。此次数据泄露发生在一家外部服务商的系统中， 涉及用户此前为完成身份验证而提交的个人信息，包括身份证件中的相关资料、用于身份核验的图片以及身份验证结果 。 Booking.com 尚未说明具体涉及哪些类型的身份证件，也没有披露攻击者可能获取了证件中的哪些",
-     "source": "IT之家",
-     "zh": "酒旅巨头踩雷：Booking.com 平台第三方服务商发生数据泄露，部分旅客身份证件外泄"
     },
     {
      "title": "年收入38亿的基层医疗明星企业，被6.3亿元对赌债务困住",
@@ -1852,7 +1892,7 @@
      "title": "Finding a zero-day RCE in Zoom's custom video codec",
      "link": "https://mrbruh.com/zoom/#exploitation",
      "pubDate": "Sat, 19 Dec 2026 23:40:53 +0000",
-     "summary": "Article URL: https://mrbruh.com/zoom/#exploitation Comments URL: https://news.ycombinator.com/item?id=50971585 Points: 6 # Comments: 1",
+     "summary": "Article URL: https://mrbruh.com/zoom/#exploitation Comments URL: https://news.ycombinator.com/item?id=50971585 Points: 9 # Comments: 1",
      "source": "Hacker News",
      "zh": "Finding a zero-day RCE in Zoom's custom video codec"
     },
@@ -1865,18 +1905,10 @@
      "zh": "照镜子，回看40年前日本厢式车的场景化造车"
     },
     {
-     "title": "具身公司的下一轮融资悬了",
-     "link": "https://www.huxiu.com/article/4912800.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 07:00:03 +0800",
-     "summary": "出品 | 虎嗅科技组 作者 | 易玉琴 编辑 | 苗正卿 头图 | 视觉中国 上半年最热的时候，一位刚从大厂出来创业的机器人CEO，一周内拒绝了三家头部VC的约见：&ldquo;额度已经超募了，下一轮再聊。&rdquo; 那段时间，他最常做的事情，是在几份TS （投资意向书） 之间反复比价，盘算如何用更少的股权稀释，换来更高的账面估值。 几个月后，当他启动新一轮融资，再次拨通那些熟悉的电话时，得到的回复却几乎一样：&ldquo;赛道我们还在看，不过今年出手节奏放慢了。&rdquo; 这样的落差并非孤例。上半年的融资狂潮，迅速推高了头部公司的估值。据虎嗅统计，剔除宇树、优必选等已上市企业后，国内",
-     "source": "虎嗅",
-     "zh": "具身公司的下一轮融资悬了"
-    },
-    {
      "title": "Don't pay Claude API rates",
      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
      "pubDate": "Sat, 19 Dec 2026 22:47:07 +0000",
-     "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 308 # Comments: 156",
+     "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 336 # Comments: 172",
      "source": "Hacker News",
      "zh": "Don't pay Claude API rates"
     },
@@ -1884,7 +1916,7 @@
      "title": "SSHush – a policy-aware SSH agent",
      "link": "https://sshu.sh/",
      "pubDate": "Sat, 19 Dec 2026 22:27:57 +0000",
-     "summary": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 20 # Comments: 8",
+     "summary": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 21 # Comments: 8",
      "source": "Hacker News",
      "zh": "SSHush – a policy-aware SSH agent"
     },
@@ -1916,7 +1948,7 @@
      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
      "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
      "pubDate": "Sat, 19 Dec 2026 20:49:45 +0000",
-     "summary": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 34 # Comments: 7",
+     "summary": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 35 # Comments: 9",
      "source": "Hacker News",
      "zh": "Signal Desktop Retains Contact Info After You Delete a Chat"
     },
@@ -1935,14 +1967,6 @@
      "summary": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a re",
      "source": "Hacker News",
      "zh": "Tell HN: LinkedIn is resorting to fraud to sell premium"
-    },
-    {
-     "title": "Seedance 2.6更强了，但HappyWan更香？",
-     "link": "https://www.huxiu.com/article/4914991.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 03:11:12 +0800",
-     "summary": "本文来自微信公众号： AIX财经 ，作者：AIX财经团队，编辑：魏佳，原文标题：《Seedance 2.6更强了，但HappyWan更香？》 字节赢在速度和演技，阿里胜在性价比。 AIX财经（AIXcaijing）原创 等了好几天，字节的Seedance 2.6终于能用了。 12月16日，火山引擎发布新一代视频生成模型Seedance 2.6，两天后，模型正式上线。这一次，字节重点提升了AI的“演技”和“导演能力”，单次视频生成的时长上限还是30秒。除了让人物的动作、表情和情绪更加自然，新模型对剧本的理解、镜头调度、画面审美及复杂指令的执行能力也有所增强。 而就在10天前，阿里推出了新一代视频",
-     "source": "虎嗅",
-     "zh": "Seedance 2.6更强了，但HappyWan更香？"
     },
     {
      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
@@ -1967,30 +1991,6 @@
      "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
      "source": "TechCrunch",
      "zh": "The best gadgets to make traveling easier this holiday season"
-    },
-    {
-     "title": "中国开始允许大学师生合规访问 Google 等网站",
-     "link": "https://www.solidot.org/story?sid=86213",
-     "pubDate": "Sun, 20 Dec 2026 01:09:46 +0800",
-     "summary": "东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的 90 多个站点。根据公开资料，近千所中国高校已经接入“通道”。这项服务由中国教育部建设管理的“中国教育和科研计算机网”（CERNET）推出，需要师生连接校园网、完成实名认证、下载专用浏览器并通过导航页面，才能正常使用。CERNET 介绍：“服务覆盖学术检索、开源软件、技术社区、人工智能模型等多种科研场景，基本能够满足高校师生大部分常见国际学术科研资源的访问需求。",
-     "source": "Solidot",
-     "zh": "中国开始允许大学师生合规访问 Google 等网站"
-    },
-    {
-     "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
-     "link": "https://www.solidot.org/story?sid=86212",
-     "pubDate": "Sun, 20 Dec 2026 01:02:42 +0800",
-     "summary": "美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook 笔电之后，她开始用 Gemini 辅助学习，并向它咨询个人生活问题。她的人生开始每况愈下。Gemini 将 Kimora 抱怨的每一个人都描绘成恶人，导致她选择自我孤立，转而与 Gemini 进行更频繁的互动；这种互动又进一步加深了她的孤立感，进而促使她更依赖 Gemini。这种恶性循环在提升Google AI 资产价值的同时，却彻底毁了 Kimora 的生",
-     "source": "Solidot",
-     "zh": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走"
-    },
-    {
-     "title": "YouTube 将电视端视频队列功能设为付费会员专用",
-     "link": "https://www.solidot.org/story?sid=86211",
-     "pubDate": "Sun, 20 Dec 2026 00:48:10 +0800",
-     "summary": "YouTube 将电视端视频队列功能设为 Premium 订阅会员专用，虽然该功能在 PC 桌面端已免费提供了 7 年之久。用户在主页浏览视频时，只需长按遥控器上的选择键，即可将视频加入播放队列。在观看过程中，用户可选择让下一段视频立即播放，或是将其添加到播放队列的末尾。这意味着用户可提前规划观看体验，无需在每段视频结束后重新搜索下一部内容，也不必完全依赖 YouTube 算法决定接下来播放什么。",
-     "source": "Solidot",
-     "zh": "YouTube 将电视端视频队列功能设为付费会员专用"
     }
    ]
   },
@@ -2000,6 +2000,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "What does it mean when your Roku player has a red light?",
+     "link": "https://www.engadget.com/2345343/red-light-on-roku-player-meaning/",
+     "pubDate": "Sun, 20 Dec 2026 01:00:00 +0000",
+     "summary": "Figure out how to get your streamer running like new.",
+     "source": "Engadget",
+     "zh": "What does it mean when your Roku player has a red light?"
+    },
     {
      "title": "These Chromebooks will stop getting updates in 2027",
      "link": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/",
@@ -2039,14 +2047,6 @@
      "summary": "Finding your show doesn't have to be a struggle. There's an easier, alternate on-screen keyboard for the Apple TV 4K that you may not know about.",
      "source": "Engadget",
      "zh": "The keyboard settings you should be using on your Apple TV 4K for faster typing"
-    },
-    {
-     "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
-     "link": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
-     "pubDate": "Sat, 19 Dec 2026 22:30:00 +0000",
-     "summary": "OpenAI's GPT-6.2 Astra named the likely artist of an unsigned 1808 sketchbook in 22 minutes.",
-     "source": "Engadget",
-     "zh": "How AI solved a 200-year-old art mystery in less than 30 minutes"
     },
     {
      "title": "Google Pixel 11a makes a surprising appearance in an electronics store in Australia",
@@ -2249,6 +2249,62 @@
    "total": 13,
    "items": [
     {
+     "title": "奕境注册资本增至55亿元 战略加码落地",
+     "link": "https://finance.eastmoney.com/news/11262,202612203959806647.html",
+     "pubDate": "Sun, 20 Dec 2026 09:22:25 +0800",
+     "summary": "天眼查显示，近日，东风 乘用车 科技(成都)有限公司发生工商变更， 注册资本由1亿元增至约55亿元 。该公司是奕境品牌的运营主体，此次注册资本调整，是东风集团围绕奕境品牌西南产业布局和中长期发展规划作出的部署。 两个月交付破万，跑出发展加速度 资本加码的背后，是奕境在市场端交出的成绩单。首款车型奕境X9自10月18日集中交付以来， 两个月交付量过万 。据企业披露，该车连续两个月位列30万—40万元区间增程大型SUV销量第一、30万元以上增程全品类车型销量前三；订单结构上，中高配车型订单占比达95%， 单车成交均价突破34万元 。在 新能源 渗透率突破70%的历史节点，奕境跑赢市场，逆势实现较强",
+     "source": "东方财富股票",
+     "zh": "奕境注册资本增至55亿元 战略加码落地"
+    },
+    {
+     "title": "TrendForce集邦咨询：2026年中国AR眼镜品牌出货量有望突破百万台",
+     "link": "https://finance.eastmoney.com/news/1355,202612203959806252.html",
+     "pubDate": "Sun, 20 Dec 2026 09:14:07 +0800",
+     "summary": "上证报中国证券网讯（记者李兴彩）12月18日，TrendForce集邦咨询发布最新《2026近眼显示市场趋势与技术分析》，称受益于AI技术融合、轻量化设计及应用场景的拓展， 2026年中国AR眼镜品牌出货动能大幅提升 ，推升全球AR眼镜出货达131万台。其中， 中国品牌出货量将达102万台 ，不仅年增幅高达85%，且取得全球78%出货市占率。 报告显示，在Meta等国际大厂带动下，全球AR市场竞争日益加剧，而中国品牌凭借本土供应链优势，以及AI穿戴式设备技术的快速迭代，持续提升光学规格、升级外观，并整合AI助理功能提升产品价值，巩固领先地位， Rokid（乐奇）有望领跑中国品牌出货 ，RayN",
+     "source": "东方财富股票",
+     "zh": "TrendForce集邦咨询：2026年中国AR眼镜品牌出货量有望突破百万台"
+    },
+    {
+     "title": "蔚来：截至今日全国建成10113座充换电站",
+     "link": "https://finance.eastmoney.com/news/11231,202612203959806025.html",
+     "pubDate": "Sun, 20 Dec 2026 09:14:00 +0800",
+     "summary": "蔚来 微博 消息，截至今日， 蔚来 全国建成10113座充换电站，其中换电站4413座，充电站5700座、 充电桩 33308根，累计提供超1.3亿次换电。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "蔚来：截至今日全国建成10113座充换电站"
+    },
+    {
+     "title": "中国国际半导体博览会将永久落户无锡",
+     "link": "https://finance.eastmoney.com/news/1355,202612203959806355.html",
+     "pubDate": "Sun, 20 Dec 2026 09:12:09 +0800",
+     "summary": "上证报中国证券网讯（记者李兴彩）记者从无锡发布获悉，12月19日，中国国际 半导体 博览会（IC China）落户无锡合作签约与推介活动举行，现场正式官宣，中国国际 半导体 博览会（IC China），将于2027年6月24日至26日登陆无锡太湖国际博览中心。 中国国际 半导体 博览会（IC China）由赛迪研究院、中国半导体行业协会创办，已连续举办23届，未来该博览会品牌将永久落户无锡，计划于每年6月下旬亮相。 2027年6月，IC China 2027与无锡自主培育的集成电路产品与装备（无锡）展览会将同期、同馆举办，形成“国家级品牌+地方自有品牌”双品牌办展格局。展会启用太湖国际博览中心",
+     "source": "东方财富股票",
+     "zh": "中国国际半导体博览会将永久落户无锡"
+    },
+    {
+     "title": "德迈仕拟增持参股公司上海数明10%股权，提示后者未来业绩波动等风险",
+     "link": "https://finance.eastmoney.com/news/11215,202612203959805981.html",
+     "pubDate": "Sun, 20 Dec 2026 09:12:09 +0800",
+     "summary": "12月18日， 德迈仕 （301007）发布公告称，公司拟以现金 9086.49万元 购买杭州德盈智投股权投资合伙企业（有限合伙）（简称“德盈智投”）所持上海数明 半导体 有限公司（简称“上海数明”）10%股权。本次 股权转让 完成后，公司将持有标的公司 35%股权 。 据悉， 德迈仕 于2026年8月7日召开第四届董事会第十四次会议，审议通过了《关于对外投资暨关联交易的议案》。同日，公司披露了《关于对外投资暨关联交易的公告》，公司以自有资金人民币20,651.11万元购买德盈智投所持有的上海数明的25%股权；公司于2026年10月21日披露了《关于对外投资暨关联交易进展的公告》，完成了上述股",
+     "source": "东方财富股票",
+     "zh": "德迈仕拟增持参股公司上海数明10%股权，提示后者未来业绩波动等风险"
+    },
+    {
+     "title": "蔡进：物流企业要从承运商向供应链组织者转型",
+     "link": "https://finance.eastmoney.com/news/1355,202612203959805763.html",
+     "pubDate": "Sun, 20 Dec 2026 09:11:55 +0800",
+     "summary": "中经记者孙丽朝北京报道 中国 物流 与采购联合会党委书记、会长蔡进在近日召开的2026（第二十四届） 物流 企业家年会上表示，经济转型的一个重要方面是生产组织方式转型， 物流 本身就是一种生产组织方式。降低全社会物流成本，不仅是降低物流成本本身，更是在降成本过程中形成具有新质生产力内涵的先进物流组织方式。物流企业如果还停留在传统物流业务层面，很难适应时代发展，必须加快向供应链方向转型，要 从提供基础物流服务的承运商，升级为物流和供应链一体化解决方案的组织者 。 蔡进表示，中央经济工作会议明确提出要“推动经济持续向新向优向好发展”。这既是对当前我国经济发展的客观把握，更是针对我国经济处在转型发展",
+     "source": "东方财富股票",
+     "zh": "蔡进：物流企业要从承运商向供应链组织者转型"
+    },
+    {
+     "title": "王兴兴演讲提及马斯克与SpaceX：算力是未来竞争关键",
+     "link": "https://stock.eastmoney.com/news/11134,202612203959804270.html",
+     "pubDate": "Sun, 20 Dec 2026 09:06:16 +0800",
+     "summary": "近日，在北京举办的一场企业论坛上，宇树科技创始人兼CEO王兴兴在介绍宇树科技的 机器人 成果后指出：“大家可以关注 SpaceX 这家公司。它原本是一家火箭公司，但现在已经快要成为全球最大的算力公司了。” 王兴兴进一步表示， SpaceX 在美国大规模建设算力设施，马斯克本人也在推进相关算力工厂。这不是王兴兴第一次提及马斯克主导的算力布局。 算力成为关键 “马斯克希望建造非常大规模的算力工厂，也希望未来的 AI芯片 由他自己来制造。”王兴兴在演讲中说道。 他认为马斯克的选择方向清晰：“某种意义上，马斯克想得非常明白： 未来算力才是最重要的，模型反而是其次 。谁的算力多谁就赢了，这是最关键的。”",
+     "source": "东方财富资讯",
+     "zh": "王兴兴演讲提及马斯克与SpaceX：算力是未来竞争关键"
+    },
+    {
      "title": "年内94家企业终止IPO：北交所占比近六成 有企业主动撤回后仍被监管追责",
      "link": "https://finance.eastmoney.com/news/11158,202612203959802117.html",
      "pubDate": "Sun, 20 Dec 2026 08:22:19 +0800",
@@ -2287,14 +2343,6 @@
      "summary": "失业与低物价，在相当长一段时期内，是宏观经济与资本市场备受关注的两大问题。 低物价本身并不可怕，它是良性供给体系扩张带来的伴生现象。但失业带来的影响更为直接。伴随着 数字经济 发展、无人工厂持续推广，叠加AI时代到来，大量劳动者难以参与到资本增值环节， 失业率抬升已经成为全球范围内普遍面临的现实问题 。 “在一个机器越来越多执行过去只有人类才能胜任任务的时代，我们作为人类的身份又如何被体现？ 人工智能 可能危及许多人的身份认同感、成就感和财务安全。”正如基辛格博士在2021年与其他两位作者合写的《 人工智能 时代与人类未来》一书中所说。 无论你喜不喜欢，AI时代都在滚滚向前，人类如何安顿自己的",
      "source": "东方财富资讯",
      "zh": "硅基浪潮来袭！AI重构经济逻辑 增长与信心的答案在哪？读懂这三个例子"
-    },
-    {
-     "title": "AI巨头传来大消息！Anthropic等将纳入纳斯达克100指数",
-     "link": "https://stock.eastmoney.com/news/11228,202612193959771451.html",
-     "pubDate": "Sun, 20 Dec 2026 07:25:49 +0800",
-     "summary": "万亿AI巨头 Anthropic 有新消息。 当地时间周五（12月18日）， Anthropic 股价直线拉升，最终 收涨12.78% ，单日市值增长超2300亿美元， 总市值突破2万亿美元 ，创上市以来新高。 消息面上， 纳斯达克 交易所近日公布的年度重组结果显示， Anthropic 、 通用汽车 、希尔顿全球、 金佰利 和Medline等五家公司 将被纳入 纳斯达克 100指数 ，调整将于12月21日（下周一）美股开盘前正式生效。有投行预测，跟踪 纳斯达克 100指数的基金预计将被动买入近200亿美元Anthropic股票。 除指数纳入利好外，市场对Anthropic下一代 人工智能 模",
-     "source": "东方财富资讯",
-     "zh": "AI巨头传来大消息！Anthropic等将纳入纳斯达克100指数"
     },
     {
      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
@@ -2439,54 +2487,6 @@
      "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
      "source": "CNBC",
      "zh": "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus"
-    },
-    {
-     "title": "谁能决定美国AI基建的成败？高盛点名数据中心建设关键州",
-     "link": "https://wallstreetcn.com/articles/3788496",
-     "pubDate": "Sat, 19 Dec 2026 19:48:35 +0800",
-     "summary": "美国数据中心扩张的真正瓶颈，正从电网和设备转向州议会的会期日程。 高盛Carly Davenport团队在最新研报中，按2027年各州会期排出时间表： 全球最大数据中心市场弗吉尼亚会期仅45天，2月27日休会；第二大市场得州两年才开一次会，5月31日前谈不拢，就要等到2029年。 高盛同时给出一个比市场更平静的判断。得州、佐治亚、俄亥俄虽在11月选出民主党州长，但议会分裂，永久暂停数据中心开发更难通过，更可能落地的是一组针对性细则： 谁为新基础设施付费、用户账单、用水、选址与社区影响，以及大概率终结州级税收优惠。 市场影响集中在2028和2029年。弗吉尼亚与得州分别占未来两年美国数据中心需求",
-     "source": "华尔街见闻",
-     "zh": "谁能决定美国AI基建的成败？高盛点名数据中心建设关键州"
-    },
-    {
-     "title": "储气创季节新低，欧盟两周后却要禁掉第二大LNG供应来源，欧洲这个冬天靠什么撑过去",
-     "link": "https://wallstreetcn.com/articles/3788513",
-     "pubDate": "Sat, 19 Dec 2026 19:46:12 +0800",
-     "summary": "距禁令生效仅两周，欧盟将在2027年1月1日禁止进口全部俄罗斯液化天然气，长期合同也不例外；此时欧盟储气率仅56.75%，五年均值约76%。禁令与低库存正面相撞，欧洲这个冬天的真正考题是：替代气源能否及时补位，以什么价格补位。 据彭博最新报道， 俄罗斯LNG仍约每两天一船抵达欧洲，覆盖欧盟约7%的用气需求，是其第二大LNG供应来源。禁令连长期合同也不豁免，布鲁塞尔还比原计划提前一年执行。 市场尚未恐慌。欧洲基准TTF气价在每兆瓦时70欧元附近，较10月底100欧元峰值回落近三分之一，天气转暖与美国LNG创纪录到港构成缓冲。高盛Samantha Dart对一季度给出65欧元预测，但其中21欧元是",
-     "source": "华尔街见闻",
-     "zh": "储气创季节新低，欧盟两周后却要禁掉第二大LNG供应来源，欧洲这个冬天靠什么撑过去"
-    },
-    {
-     "title": "”最高优先事项“！美民主党拟在新一届国会优先推动AI监管立法",
-     "link": "https://wallstreetcn.com/articles/3788515",
-     "pubDate": "Sat, 19 Dec 2026 19:34:13 +0800",
-     "summary": "据新华社，美国国会参议院民主党领袖查克·舒默18日表示， 为人工智能（AI）设置监管护栏将是民主党在美新一届国会的“最高优先事项”，民主党计划在新一届国会履职初期推动相关立法。 舒默当天在介绍民主党新一届国会工作计划时说，民主党的参议院委员会负责人已开始研究相关立法方案， 拟在新一届国会履职后的前6个月内推动为AI设置有力的监管护栏 ，并推动限制数据中心扩张和降低电力成本等方面的立法。 舒默称，美国民众要求国会采取行动，相关立法有望获得两党支持；即使得不到共和党支持，民主党也将继续推动。这一表态意味着，AI监管在华盛顿的政策优先级明显上升，但新规能否执行仍取决于总统特朗普的态度，而他此前多次拒",
-     "source": "华尔街见闻",
-     "zh": "”最高优先事项“！美民主党拟在新一届国会优先推动AI监管立法"
-    },
-    {
-     "title": "美国住房短缺是个伪命题？两年盖出了够745万人住的房子，人口只增162万",
-     "link": "https://wallstreetcn.com/articles/3788511",
-     "pubDate": "Sat, 19 Dec 2026 19:09:22 +0800",
-     "summary": "美国房地产行业多年来一直宣称“住房短缺”，但这一说法正面临一组数字的反驳：2025至2026两年间，美国住房存量净增近300万套，按平均每套2.5人计算，足以容纳约745万人；而同期美国人口只增加了162万。 美国人口普查局12月17日公布的估计显示，截至2026年7月1日的12个月里，美国人口仅增长0.15%，即50.79万人，至3.4229亿人；净国际移民（迁入人数减迁出人数）数十年来首次转负，为-2.8万人。 人口增长接近停滞的同时，供应仍在快速累积：2027年美国住房存量预计再增约140万套，而人口预计只增18.2万人。 Wolf Street创始人Wolf Richter在最新文章中",
-     "source": "华尔街见闻",
-     "zh": "美国住房短缺是个伪命题？两年盖出了够745万人住的房子，人口只增162万"
-    },
-    {
-     "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
-     "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
-     "pubDate": "Sat, 19 Dec 2026 11:00:00 GMT",
-     "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
-     "source": "Financial Times",
-     "zh": "Iran stand-off threatens to derail US defence bill for first time in 65 years"
-    },
-    {
-     "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-     "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-     "pubDate": "Sat, 19 Dec 2026 06:00:01 GMT",
-     "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
-     "source": "CNBC",
-     "zh": "Countries are racing to build small nuclear reactors. They disagree on who should pay"
     }
    ]
   },

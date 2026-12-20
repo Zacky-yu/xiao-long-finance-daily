@@ -402,14 +402,6 @@ window.INDUSTRY_DATA = {
      "zh": "Beyond Moore’s Law: The Emerging Architecture of AI Computing at IEDM 2026"
     },
     {
-     "title": "Worries About UMTS",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/worries-about-umts-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 14:22:24 +0000",
-     "summary": "30 years ago senior mobile phone executives were worrying about the problems ahead in creating a global standard out of the third generation digital mobile phone proposal UMTS. “To have […] The post Worries About UMTS appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Worries About UMTS"
-    },
-    {
      "title": "TSMC’s A14 at IEDM 2026: Smaller SRAM and Finer-Pitch 3D Integration",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377503-tsmcs-a14-at-iedm-2026-smaller-sram-and-finer-pitch-3d-integration/",
      "pubDate": "Fri, 18 Dec 2026 14:00:32 +0000",
@@ -442,46 +434,6 @@ window.INDUSTRY_DATA = {
      "zh": "IBM, IonQ Make the Case for Enterprise Quantum Computing"
     },
     {
-     "title": "DRAM spot price continues to fall",
-     "link": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:15:55 +0000",
-     "summary": "Overall demand has shown no improvement, leaving the market without buying support, said TrendForce yesterday. ‘Most suppliers have stopped quoting proactively to wait and see how conditions develop, resulting in […] The post DRAM spot price continues to fall appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "DRAM spot price continues to fall"
-    },
-    {
-     "title": "Datacentre building boom to last through 2027",
-     "link": "https://www.electronicsweekly.com/news/business/data-centre-building-boom-to-last-through-2027-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:12:09 +0000",
-     "summary": "Q3 Datacentre Physical Infrastructure (DCPI) manufacturer revenues grew 39% YoY to $17.5 billion, says Dell’Oro, as demand for AI datacentre capacity shows no sign of softening. “Financial markets may be […] The post Datacentre building boom to last through 2027 appeared first on Electronics Weekly ",
-     "source": "Electronics Weekly",
-     "zh": "Datacentre building boom to last through 2027"
-    },
-    {
-     "title": "Navitas and  X-Fab to invest $100m in SiC by 2030",
-     "link": "https://www.electronicsweekly.com/news/business/navigate-and-x-fab-to-invest-100m-in-sic-by-2030-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:05:46 +0000",
-     "summary": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
-     "source": "Electronics Weekly",
-     "zh": "Navitas and  X-Fab to invest $100m in SiC by 2030"
-    },
-    {
-     "title": "Eicedriver 650V half-bridge gate driver ICs",
-     "link": "https://www.electronicsweekly.com/news/products/eicedriver-650v-half-bridge-gate-driver-ics-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:03:22 +0000",
-     "summary": "Infineon has introduced two EiceDRIVER 650V half-bridge gate driver ICs for IGBTs, silicon MOSFETs and CoolSiC MOSFETs. The devices are the industry’s first 650V half-bridge gate driver ICs to integrate […] The post Eicedriver 650V half-bridge gate driver ICs appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Eicedriver 650V half-bridge gate driver ICs"
-    },
-    {
-     "title": "Innexis ANA now on Google Cloud",
-     "link": "https://www.electronicsweekly.com/news/business/innexis-ana-now-on-google-cloud-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:02:13 +0000",
-     "summary": "Siemens has announced that Innexis Architecture Native Acceleration (ANA) software now supports deployment on Google Cloud, enabling earlier software development and validation for physical AI systems including SDVs, robotics and […] The post Innexis ANA now on Google Cloud appeared first on Electro",
-     "source": "Electronics Weekly",
-     "zh": "Innexis ANA now on Google Cloud"
-    },
-    {
      "title": "The Backside of Future Chips Will Do More Than Deliver Power",
      "link": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
      "pubDate": "Thu, 17 Dec 2026 19:26:05 +0000",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS. The post STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI appeared first on EE Times .",
      "source": "EE Times",
      "zh": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI"
+    },
+    {
+     "title": "Micron and Wolfspeed announce $600m strategic collaboration",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/wolfspeed-micron-171226.shtml",
+     "pubDate": "Thu, 17 Dec 2026 18:22:30 GMT",
+     "summary": "Wolfspeed Inc of Durham, NC, USA — which makes silicon carbide (SiC) materials and power semiconductor devices — and Micron Technology Inc of Boise, ID, USA have announced a $600m strategic collaboration – including a $200m equity investment – to advance next-generation semiconductor technologies, a",
+     "source": "Semiconductor Today",
+     "zh": "Micron and Wolfspeed announce $600m strategic collaboration"
+    },
+    {
+     "title": "Scaling Optical Interconnects: The Production Test Challenge",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/teradyne/375899-optical-testing-becomes-critical-to-scaling-ai-infrastructure/",
+     "pubDate": "Thu, 17 Dec 2026 18:00:49 +0000",
+     "summary": "AI infrastructure depends on moving data between accelerators, memory and switches. As those connections demand more bandwidth, their power consumption becomes an increasingly important constraint. Optical technologies offer ways to improve communication efficiency, encouraging designers to bring op",
+     "source": "SemiWiki",
+     "zh": "Scaling Optical Interconnects: The Production Test Challenge"
+    },
+    {
+     "title": "CTO Interview with Wuxi Li of Agentrys",
+     "link": "https://semiwiki.com/eda/377577-cto-interview-with-wuxi-li-of-agentrys/",
+     "pubDate": "Thu, 17 Dec 2026 18:00:11 +0000",
+     "summary": "Dr. Wuxi Li is a founding member of Agentrys. His career has focused on EDA, designing optimization algorithms and building large-scale systems for chip implementation. He got his PhD in ECE at UT Austin, where he worked on FPGA physical design. He then spent about seven years on the Vivado team at ",
+     "source": "SemiWiki",
+     "zh": "CTO Interview with Wuxi Li of Agentrys"
+    },
+    {
+     "title": "What AI Means for Chip Design Before the First Silicon",
+     "link": "https://semiwiki.com/eda/undo/377429-what-ai-means-for-chip-design-before-the-first-silicon/",
+     "pubDate": "Thu, 17 Dec 2026 16:00:11 +0000",
+     "summary": "In SemiWiki’s panel on whether AI is ready to transform pre-silicon modeling, engineers and toolmakers described how they are using it to build and test virtual representations of chips before fabrication. Teams at AMD and Samsung are using AI to produce models earlier, explore more design options, ",
+     "source": "SemiWiki",
+     "zh": "What AI Means for Chip Design Before the First Silicon"
+    },
+    {
+     "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
+     "link": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
+     "pubDate": "Thu, 17 Dec 2026 15:30:09 +0000",
+     "summary": "Nordic CEO said that edge AI will come to every device. The wireless MCU company is adding NPU capabilities to all its product lines. The post Nordic Plugs Into Edge AI’s Silent Revolution appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Nordic Plugs Into Edge AI’s Silent Revolution"
+    },
+    {
+     "title": "Could Hardwired Hardware Pause Frontier AI Development?",
+     "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+     "pubDate": "Thu, 17 Dec 2026 14:00:01 +0000",
+     "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry lead",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "Could Hardwired Hardware Pause Frontier AI Development?"
     }
    ]
   },
@@ -1013,17 +1013,17 @@ window.INDUSTRY_DATA = {
      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
      "link": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
      "pubDate": "Fri, 18 Dec 2026 11:12:41 -0500",
-     "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
+     "summary": "The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
      "source": "Utility Dive",
      "zh": "New York, other states sue Trump administration over $1.22B offshore wind buyback"
     },
     {
-     "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
+     "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
      "link": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
      "pubDate": "Fri, 18 Dec 2026 10:13:01 -0500",
-     "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
+     "summary": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Backed by Google, it&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
      "source": "Utility Dive",
-     "zh": "Construction begins on large gas plant with carbon capture, possibly a first in the US"
+     "zh": "Construction begins on large gas plant with carbon capture, possibly a US first"
     },
     {
      "title": "Manufacturing round-up: Midsummer equipment order, SolarMax manufacturing plant and Mission Solar, Tongwei new modules",
@@ -1906,14 +1906,6 @@ window.INDUSTRY_DATA = {
      "zh": "肯尼亚M-Pesa接入卡了3周，8人团队该怎么排期？"
     },
     {
-     "title": "为什么汽车上的塑料件越来越多？",
-     "link": "https://www.tmtpost.com/8246815.html",
-     "pubDate": "Sun, 20 Dec 2026 08:54:35 +0800",
-     "summary": "但这项替代能否守住安全边界，取决于这批零件在经历十年载荷、蠕变与环境老化后，是否依然保留足够的碰撞承载余量。",
-     "source": "钛媒体",
-     "zh": "为什么汽车上的塑料件越来越多？"
-    },
-    {
      "title": "A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe (Ionut Arghire/SecurityWeek)",
      "link": "https://www.techmeme.com/261219/p16#a261219p16",
      "pubDate": "Sat, 19 Dec 2026 19:20:00 -0500",
@@ -2264,14 +2256,6 @@ window.INDUSTRY_DATA = {
      "summary": "界面新闻记者 | 周姝祺王臻武凯 尊界V800制动踏板断裂的原因已经查明。 江淮汽车 基于同平台方案修改制动踏板总成时， 没有充分评估结构变化后的支架承载能力 。 12月19日，工业和信息化部、中央网信办、市场监管总局联合调查组公布调查结论。尊界V800制动踏板总成支架断裂发生在用于连接踏板臂与支架的销轴孔处， 断口符合常温下瞬时过载断裂特征 。 联合调查将主要原因指向支架结构强度设计，未将驾驶者施力列为致因，也未发现制造工艺、装配质量、系统适配、环境与老化等其他潜在原因。 央视采访披露，此次调查由天津、襄阳两家国家级检验机构对相关样件和整车开展专项验证，测试覆盖规定载荷、破坏强度、冲击和耐久",
      "source": "东方财富股票",
      "zh": "一块制动踏板从设计到量产要过多少关？"
-    },
-    {
-     "title": "一家运营12年理财平台突然停兑，警方已介入调查",
-     "link": "http://www.eeo.com.cn/2026/1220/1133022.shtml",
-     "pubDate": "Sun, 20 Dec 2026 09:52:10 +0800",
-     "summary": "近日，多名投资者在社交平台反映，大象国际平台出现提现问题。 12月15日，大象国际发布《大象国际合伙平台转型暨业务调整通知》称，平台已平稳运行十二年，但因不可抗力因素，不得不对平台进行转型调整。 大象国际称，自12月15日起停发产品、关闭充值、取款等功能，但App及网站可正常访问，客服及线下服务人员一直在线。 对于资金如何返还，大象国际表示，目前正在对平台存量资金进行加紧清算，并提出“本息...",
-     "source": "经济观察网",
-     "zh": "一家运营12年理财平台突然停兑，警方已介入调查"
     },
     {
      "title": "铜冶炼企业倡议减产超10%！明年长协价或于史上首次转负",

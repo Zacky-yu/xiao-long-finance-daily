@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/21 03:26:27",
+ "generated_at": "2026/12/21 03:32:19",
  "recent_days": 7,
  "industries": [
   {
@@ -289,6 +289,14 @@
      "zh": "What does Trump's 'made in China' remark expose about US chip export policy?"
     },
     {
+     "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
+     "link": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+     "pubDate": "Sun, 20 Dec 2026 05:34:35 GMT",
+     "summary": "Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land",
+     "source": "SemiAnalysis",
+     "zh": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market"
+    },
+    {
      "title": "Kingwaytek eyes 2027 autonomous driving commercialization as new profit driver",
      "link": "https://www.digitimes.com/news/a20261218PD222/autonomous-driving-online-kingwaytek-2027-profit.html",
      "pubDate": "Sun, 20 Dec 2026 00:43:44 GMT",
@@ -425,6 +433,14 @@
      "zh": "Beyond Moore’s Law: The Emerging Architecture of AI Computing at IEDM 2026"
     },
     {
+     "title": "Worries About UMTS",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/worries-about-umts-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 14:22:24 +0000",
+     "summary": "30 years ago senior mobile phone executives were worrying about the problems ahead in creating a global standard out of the third generation digital mobile phone proposal UMTS. “To have […] The post Worries About UMTS appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Worries About UMTS"
+    },
+    {
      "title": "TSMC’s A14 at IEDM 2026: Smaller SRAM and Finer-Pitch 3D Integration",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377503-tsmcs-a14-at-iedm-2026-smaller-sram-and-finer-pitch-3d-integration/",
      "pubDate": "Fri, 18 Dec 2026 14:00:32 +0000",
@@ -457,44 +473,28 @@
      "zh": "IBM, IonQ Make the Case for Enterprise Quantum Computing"
     },
     {
-     "title": "The Backside of Future Chips Will Do More Than Deliver Power",
-     "link": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
-     "pubDate": "Thu, 17 Dec 2026 19:26:05 +0000",
-     "summary": "Today’s chips are getting congested. So why not flip the wafer over, and double the available area? This week at the IEEE International Electron Devices Meeting in San Francisco, researchers discussed early research that shows the potential of this promising idea. For the past year, Intel Foundry ha",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "The Backside of Future Chips Will Do More Than Deliver Power"
+     "title": "DRAM spot price continues to fall",
+     "link": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:15:55 +0000",
+     "summary": "Overall demand has shown no improvement, leaving the market without buying support, said TrendForce yesterday. ‘Most suppliers have stopped quoting proactively to wait and see how conditions develop, resulting in […] The post DRAM spot price continues to fall appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "DRAM spot price continues to fall"
     },
     {
-     "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
-     "link": "https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai/",
-     "pubDate": "Thu, 17 Dec 2026 19:10:12 +0000",
-     "summary": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS. The post STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI"
+     "title": "Datacentre building boom to last through 2027",
+     "link": "https://www.electronicsweekly.com/news/business/data-centre-building-boom-to-last-through-2027-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:12:09 +0000",
+     "summary": "Q3 Datacentre Physical Infrastructure (DCPI) manufacturer revenues grew 39% YoY to $17.5 billion, says Dell’Oro, as demand for AI datacentre capacity shows no sign of softening. “Financial markets may be […] The post Datacentre building boom to last through 2027 appeared first on Electronics Weekly ",
+     "source": "Electronics Weekly",
+     "zh": "Datacentre building boom to last through 2027"
     },
     {
-     "title": "Micron and Wolfspeed announce $600m strategic collaboration",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/wolfspeed-micron-171226.shtml",
-     "pubDate": "Thu, 17 Dec 2026 18:22:30 GMT",
-     "summary": "Wolfspeed Inc of Durham, NC, USA — which makes silicon carbide (SiC) materials and power semiconductor devices — and Micron Technology Inc of Boise, ID, USA have announced a $600m strategic collaboration – including a $200m equity investment – to advance next-generation semiconductor technologies, a",
-     "source": "Semiconductor Today",
-     "zh": "Micron and Wolfspeed announce $600m strategic collaboration"
-    },
-    {
-     "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
-     "link": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
-     "pubDate": "Thu, 17 Dec 2026 15:30:09 +0000",
-     "summary": "Nordic CEO said that edge AI will come to every device. The wireless MCU company is adding NPU capabilities to all its product lines. The post Nordic Plugs Into Edge AI’s Silent Revolution appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Nordic Plugs Into Edge AI’s Silent Revolution"
-    },
-    {
-     "title": "Could Hardwired Hardware Pause Frontier AI Development?",
-     "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
-     "pubDate": "Thu, 17 Dec 2026 14:00:01 +0000",
-     "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry lead",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "Could Hardwired Hardware Pause Frontier AI Development?"
+     "title": "Navitas and  X-Fab to invest $100m in SiC by 2030",
+     "link": "https://www.electronicsweekly.com/news/business/navigate-and-x-fab-to-invest-100m-in-sic-by-2030-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:05:46 +0000",
+     "summary": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
+     "source": "Electronics Weekly",
+     "zh": "Navitas and  X-Fab to invest $100m in SiC by 2030"
     }
    ]
   },
@@ -504,6 +504,14 @@
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "How Automation is Changing Billing Work Inside Epic",
+     "link": "https://roboticsandautomationnews.com/2026/12/20/how-automation-is-changing-billing-work-inside-epic/109154/",
+     "pubDate": "Sun, 20 Dec 2026 19:24:41 +0000",
+     "summary": "Billing inside Epic has always run on queues. Charges drop, claims get checked, denials land in a list, and someone works that list one account at a time. That model works when a team has enough trained people, but claim volume keeps rising while staffing stays unstable. An MGMA poll in May 2026 fou",
+     "source": "Robotics & Automation",
+     "zh": "How Automation is Changing Billing Work Inside Epic"
+    },
     {
      "title": "ABB to acquire Canadian industrial induction heating company Comaintel",
      "link": "https://roboticsandautomationnews.com/2026/12/20/abb-to-acquire-canadian-industrial-induction-heating-company-comaintel/109149/",
@@ -543,14 +551,6 @@
      "summary": "Punky Tiger Labs, an artificial intelligence software developer based in Burbank, California, has demonstrated a humanoid robot running its ELIOT software with the ability to retain information from earlier interactions. The demonstration took place on December 5 at the NEX-T AI Summit at the Stanfo",
      "source": "Robotics & Automation",
      "zh": "Punky Tiger Labs demonstrates humanoid robot with persistent memory"
-    },
-    {
-     "title": "Agility Robotics to demonstrate next-generation Digit humanoid at CES",
-     "link": "https://roboticsandautomationnews.com/2026/12/20/agility-robotics-to-demonstrate-next-generation-digit-humanoid-at-ces/109122/",
-     "pubDate": "Sun, 20 Dec 2026 16:06:12 +0000",
-     "summary": "Agility Robotics plans to give the public its first in-person look at the next generation of its Digit humanoid robot at CES 2027 in Las Vegas. Digit 5 was first announced in September 2026. The company plans to demonstrate a prototype performing live item manipulation at its booth in the North Hall",
-     "source": "Robotics & Automation",
-     "zh": "Agility Robotics to demonstrate next-generation Digit humanoid at CES"
     },
     {
      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -1012,17 +1012,17 @@
      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
      "link": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
      "pubDate": "Fri, 18 Dec 2026 11:12:41 -0500",
-     "summary": "The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
+     "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
      "source": "Utility Dive",
      "zh": "New York, other states sue Trump administration over $1.22B offshore wind buyback"
     },
     {
-     "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
+     "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
      "link": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
      "pubDate": "Fri, 18 Dec 2026 10:13:01 -0500",
-     "summary": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Backed by Google, it&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
+     "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
      "source": "Utility Dive",
-     "zh": "Construction begins on large gas plant with carbon capture, possibly a US first"
+     "zh": "Construction begins on large gas plant with carbon capture, possibly a first in the US"
     },
     {
      "title": "Manufacturing round-up: Midsummer equipment order, SolarMax manufacturing plant and Mission Solar, Tongwei new modules",
@@ -1345,14 +1345,6 @@
      "zh": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)"
     },
     {
-     "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-     "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
-     "summary": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch… The post Starship Flight 16 set for launch with double catch attempt at Starbase appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 set for launch with double catch attempt at Starbase"
-    },
-    {
      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
      "pubDate": "Sat, 19 Dec 2026 17:45:09 +0000",
@@ -1367,14 +1359,6 @@
      "summary": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
      "source": "Space.com",
      "zh": "SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today"
-    },
-    {
-     "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
-     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A"
     },
     {
      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
@@ -1473,22 +1457,6 @@
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     },
     {
-     "title": "Weather further delays Ariane 6 launch with MetOp-SGB1",
-     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
-     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
-     "summary": "Arianespace’s Ariane 6 launch with EUMETSAT’s MetOp-SGB1 weather satellite has been delayed until at least… The post Weather further delays Ariane 6 launch with MetOp-SGB1 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Weather further delays Ariane 6 launch with MetOp-SGB1"
-    },
-    {
-     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
-     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
-     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
-     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
-    },
-    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1529,12 +1497,44 @@
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
     },
     {
-     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
-     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
-     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
-     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
+     "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+     "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
+     "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
+     "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […] The post MVPCU: The Game-Changing Centra",
+     "source": "SpaceNews",
+     "zh": "MVPCU: The Game-Changing Centralized Power Conditioning Unit"
+    },
+    {
+     "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+     "link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+     "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
+     "source": "SpaceNews",
+     "zh": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities"
+    },
+    {
+     "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
+     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+     "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
+    },
+    {
+     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
+     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
+     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
+    },
+    {
+     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
+     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
     }
    ]
   },
@@ -2001,6 +2001,14 @@
    "total": 7,
    "items": [
     {
+     "title": "Samsung Galaxy Studio and Galaxy Buds Active get a step closer to launch as they get Bluetooth certified",
+     "link": "https://www.gsmarena.com/samsung_galaxy_studio_galaxy_buds_active_bluetooth_sig_certified-news-75994.php",
+     "pubDate": "Sun, 20 Dec 2026 20:21:02 +0100",
+     "summary": "Samsung is preparing to launch the Galaxy Studio and Galaxy Buds Active. The South Korean brand hasn't divulged anything about them yet, but both have received Bluetooth SIG certification, moving them a step closer to launch. The Samsung Galaxy Studio has model code SM-U700 and the Galaxy Buds Activ",
+     "source": "GSMArena",
+     "zh": "Samsung Galaxy Studio and Galaxy Buds Active get a step closer to launch as they get Bluetooth certified"
+    },
+    {
      "title": "Before you replace your Wi-Fi router, do this first",
      "link": "https://www.engadget.com/2345356/before-replace-wifi-router-do-this-first/",
      "pubDate": "Sun, 20 Dec 2026 19:15:00 +0000",
@@ -2151,14 +2159,6 @@
      "summary": "The Apple AirPods Max 2 are some of the most expensive headphones on the market – and for many people, they are worth every penny. If you are on the fence, this $150 discount from Amazon might help. The build quality is exceptional, but it comes at a price – we mean that both literally and figurativ",
      "source": "GSMArena",
      "zh": "Deal: the Apple AirPods Max 2 are 27% off"
-    },
-    {
-     "title": "Google Pixel 11a makes a surprising appearance in an electronics store in Australia",
-     "link": "https://www.gsmarena.com/google_pixel_11a_makes_a_surprising_appearance_in_an_electronics_store_in_australia-news-75993.php",
-     "pubDate": "Sat, 19 Dec 2026 23:21:02 +0100",
-     "summary": "A Redditor walked into one of Australia's big electronics retailers, JB Hi-Fi and spotted the upcoming Google Pixel 11a on the interactive phone comparison screens scattered across the store. The picture seems to match what we've already seen from previous leaks with the slightly raised camera ring,",
-     "source": "GSMArena",
-     "zh": "Google Pixel 11a makes a surprising appearance in an electronics store in Australia"
     },
     {
      "title": "Apple says its Siri team is building the ‘next generation of agents’",
@@ -2337,6 +2337,54 @@
      "zh": "Hochul vetoes N.Y. surveillance pricing ban in victory for retailers, tech companies"
     },
     {
+     "title": "做实项目推介“后半篇文章”",
+     "link": "http://www.eeo.com.cn/2026/1221/1133924.shtml",
+     "pubDate": "Mon, 21 Dec 2026 01:52:34 +0800",
+     "summary": "■刘琪 民间投资是扩大有效投资、激发市场活力的重要力量。9月份以来，国家发展改革委民营局分四批面向民营企业公开推介184个优质项目，计划引入民间资本645亿元。项目覆盖面广、业态丰富，涵盖交通、物流、水利、能源、先进制造业等重点领域，为民间资本打开了新的投资空间。 项目推介的价值，在于以清单化、公开化的方式，缓解项目和资本之间的信息不对称，把分散的项目资源与民间资本对接起来。长期以来，不少民...",
+     "source": "经济观察网",
+     "zh": "做实项目推介“后半篇文章”"
+    },
+    {
+     "title": "把安全标尺立在汽车创新的起点",
+     "link": "http://www.eeo.com.cn/2026/1221/1133923.shtml",
+     "pubDate": "Mon, 21 Dec 2026 01:52:32 +0800",
+     "summary": "■刘钊 明年1月1日起，由工业和信息化部公布的《汽车车门把手安全技术要求》《智能网联汽车 组合驾驶辅助系统安全要求》《道路机动车辆生产企业及产品应用新技术、新工艺、新材料准入管理办法（试行）》均将开始施行。前两项强制性国家标准明确了相关产品必须满足的安全要求，后一项准入办法为符合条件的创新产品提供了进入市场的路径。标准与办法相互配合，把安全标尺立在汽车创新的起点。 从一只车门把手的机械结...",
+     "source": "经济观察网",
+     "zh": "把安全标尺立在汽车创新的起点"
+    },
+    {
+     "title": "人身保险销售人员销售能力资质分级工作明年起实施",
+     "link": "http://www.eeo.com.cn/2026/1221/1133922.shtml",
+     "pubDate": "Mon, 21 Dec 2026 01:52:29 +0800",
+     "summary": "12月18日，中国保险行业协会（以下简称“中保协”）发布消息称，在监管部门指导下，中保协近日印发通知和三项自律规范，对开展人身保险销售人员销售能力资质分级工作作出部署。 人身保险销售人员销售能力资质分级工作将于2027年1月1日起实施，采用“行业统一标准、保险机构自主实施、中保协提供公共服务”的模式。 搭建评价框架 能力资质分级工作以建立健全行业统一的能力分级与培训标准、考核评价规范和保险...",
+     "source": "经济观察网",
+     "zh": "人身保险销售人员销售能力资质分级工作明年起实施"
+    },
+    {
+     "title": "财政资金从“补商品”转向“补服务”服务消费发展更添底气",
+     "link": "http://www.eeo.com.cn/2026/1221/1133921.shtml",
+     "pubDate": "Mon, 21 Dec 2026 01:52:22 +0800",
+     "summary": "据天津市人民政府网站消息，12月19日，“津遇和平·家政惠民”和平区家政服务消费券活动启动，这是天津市首次在家政服务领域发放政府消费券。此次活动投入财政资金100万元，面向京津冀全域实名消费者，预计可惠及家庭2万户次以上。活动补贴投向家政服务领域，是财政资金从“补商品”转向“补服务”的一次探索。 “财政资金补贴方向调整的带动作用，首先体现在把分散的、观望的、被价格门槛挡在外面的潜在需求，转化为真实...",
+     "source": "经济观察网",
+     "zh": "财政资金从“补商品”转向“补服务”服务消费发展更添底气"
+    },
+    {
+     "title": "以真实需求牵引“人工智能+消费”",
+     "link": "http://www.eeo.com.cn/2026/1221/1133920.shtml",
+     "pubDate": "Mon, 21 Dec 2026 01:52:17 +0800",
+     "summary": "■谢若琳 从2025年2月份召开的国务院常务会议提出“促进‘人工智能+消费’”，到今年6月份商务部等八部门联合发布关于加快“人工智能+消费”发展的实施意见，再到地方跟进落实，例如上海市近日推出《加快上海市“人工智能+消费”发展行动方案（2026—2028年）》，政策导向一以贯之：推动人工智能与消费深度融合，既要发挥技术创新对消费供给的赋能作用，也要以真实消费需求牵引技术迭代和产业升级。 消费是经济增长...",
+     "source": "经济观察网",
+     "zh": "以真实需求牵引“人工智能+消费”"
+    },
+    {
+     "title": "商务部：推动消费扩容提质 优化消费品以旧换新",
+     "link": "http://www.eeo.com.cn/2026/1221/1133918.shtml",
+     "pubDate": "Mon, 21 Dec 2026 01:52:16 +0800",
+     "summary": "12月20日，商务部党组扩大会议在京召开。会议主要任务是：以习近平新时代中国特色社会主义思想为指导，深入学习贯彻党的二十大和二十届历次全会精神，落实中央经济工作会议部署，持之以恒推进全面从严治党，坚持稳中求进工作总基调，更好统筹国内国际两个大局、统筹发展和安全，总结2026年工作，研究部署2027年工作。 会议指出，2026年是“十五五”开局之年。在以习近平同志为核心的党中央坚强领导下，商务部党组坚决贯彻...",
+     "source": "经济观察网",
+     "zh": "商务部：推动消费扩容提质 优化消费品以旧换新"
+    },
+    {
      "title": "Watch these crucial upcoming dates to gauge the market - BofA",
      "link": "https://seekingalpha.com/news/4684871-watch-these-crucial-upcoming-dates-to-gauge-the-market-bofa?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 20 Dec 2026 12:48:41 -0500",
@@ -2439,54 +2487,6 @@
      "summary": "Contrarian analysts continue to believe the market’s trend is down",
      "source": "MarketWatch",
      "zh": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls"
-    },
-    {
-     "title": "Dividend investing trounced the S&P 500 this year. Here&apos;s your income shopping list for 2027",
-     "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-     "pubDate": "Sun, 20 Dec 2026 12:45:45 GMT",
-     "summary": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
-     "source": "CNBC",
-     "zh": "Dividend investing trounced the S&P 500 this year. Here&apos;s your income shopping list for 2027"
-    },
-    {
-     "title": "上单电机、接 CarPlay，蔚来这回“违背祖训”了",
-     "link": "https://wallstreetcn.com/articles/3788543",
-     "pubDate": "Sun, 20 Dec 2026 20:45:15 +0800",
-     "summary": "作者 | 周智宇 12月20日，蔚来创始人、董事长、CEO李斌在媒体沟通会上反复提到一个数字——18%。 这个数字说的是2026年10月整个30万元级以上轿车市场纯电车型的渗透率。李斌认为，这对蔚来而言是个极大的市场。“全新ET5T就是我们希望改变这一现状的一个宣言。”李斌说。 要从奔驰、宝马、奥迪手里争取到这批买家，蔚来先改了自己坚持多年的两条规矩。 12月19日晚，蔚来发布全新ET5T，主品牌首次推出单电机后驱车型。新车计划明年4月上旬开始交付，蔚来这次省去了公布预售价的环节，直接给出最终售价并开启预订。新车整车购买价27.88万元起，选择BaaS电池租用方案，车价17.08万元起，102",
-     "source": "华尔街见闻",
-     "zh": "上单电机、接 CarPlay，蔚来这回“违背祖训”了"
-    },
-    {
-     "title": "黄金牛市建立在“货币价值怀疑论”之上，只有“AI大幅提升生产力”和“美国整顿财政”才会击溃黄金",
-     "link": "https://wallstreetcn.com/articles/3788542",
-     "pubDate": "Sun, 20 Dec 2026 20:43:03 +0800",
-     "summary": "据追风交易台消息，德意志银行金属研究主管Daniel Ghali在12月18日发布的研报中认为，当前黄金牛市的底层逻辑是 货币价值正系统性遭受侵蚀 ，驱动力来自四个相互强化的结构性力量。 第一 ，疫情后美国国债熊市持续，机构投资者对黄金的配置需求因此上升。 第二 ，地缘政治分裂加剧，推动各国央行持续买入黄金作为储备资产。 第三 ，财富效应过度积累，零售投资者和家族办公室——尤其是亚洲地区——将黄金作为财富储藏手段。 第四 ，全球流动性扩张推高了金融资产的分母端估值。 报告认为，美联储即便面对通胀预期下行，仍维持紧缩政策，这已引发美元流动性收紧，实际收益率攀升至类似2007年的水平。大规模去杠杆",
-     "source": "华尔街见闻",
-     "zh": "黄金牛市建立在“货币价值怀疑论”之上，只有“AI大幅提升生产力”和“美国整顿财政”才会击溃黄金"
-    },
-    {
-     "title": "New Berkshire buys push its Delta stake above 10%",
-     "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
-     "pubDate": "Sun, 20 Dec 2026 12:30:21 GMT",
-     "summary": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
-     "source": "CNBC",
-     "zh": "New Berkshire buys push its Delta stake above 10%"
-    },
-    {
-     "title": "12月沪深IPO终止数量创年内新高 发行端同步降温",
-     "link": "https://stock.eastmoney.com/news/11215,202612203959895653.html",
-     "pubDate": "Sun, 20 Dec 2026 20:27:00 +0800",
-     "summary": "IPO审核市场新动态。 随着时间步入12月，沪深IPO市场的终止现象明显增加。根据券商中国记者统计，截至18日，单月沪深IPO 市场终止家数已创下年内新高。 与此同时，发行端同步降温，四季度发行规模持续走低，尤其自11月以来IPO募资金额大幅下滑。 近期，监管层频频发声，提出进一步健全用好稳市机制，加强IPO、再融资、 融资融券 等逆周期调节。 终止数量创单月新高 12月18日，思哲睿科创板IPO项目在最终注册环节“梦断上市路”。公开信息显示，该IPO项目计划募集资金20.29亿元，早在2023年“提交注册”，随后进程长期停滞，注册环节耗时超3年，如今发行人和主承销商撤回上市申请文件。 同日，",
-     "source": "东方财富资讯",
-     "zh": "12月沪深IPO终止数量创年内新高 发行端同步降温"
-    },
-    {
-     "title": "报道：OpenAI遭贷款方收紧融资条件，芯片抵押贷期限最短缩至三年",
-     "link": "https://wallstreetcn.com/articles/3788540",
-     "pubDate": "Sun, 20 Dec 2026 20:17:55 +0800",
-     "summary": "随着市场对OpenAI偿债能力的担忧日益加剧，贷款机构正在提高融资门槛，这使得该公司在为算力投资进行融资时变得更加困难。 12月20日，据英国《金融时报》报道，知情人士透露，OpenAI在寻求以芯片作为抵押获得融资时，面临贷款机构提出的更高要求，包括缩短贷款融资合同期限。 在近期的融资谈判中，贷款机构要求将合同期限从通常的5年缩短至最短3年。 这凸显出一个趋势，投资者正更加审慎地评估与之开展业务的各家公司的财务状况，这可能导致头部AI实验室之间的增长速度出现分化。 高估值募资与IPO预期难消现金流隐忧 在银行收紧融资条款之前，OpenAI刚刚完成一笔大规模股权融资。据报道，该公司近期以1.25",
-     "source": "华尔街见闻",
-     "zh": "报道：OpenAI遭贷款方收紧融资条件，芯片抵押贷期限最短缩至三年"
     }
    ]
   },
@@ -2521,20 +2521,20 @@
      "zh": "NASA's Europa Clipper spacecraft snaps mesmerizing infrared views of Earth"
     },
     {
-     "title": "What do animals do before going to 'war'?",
-     "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
-     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
-     "summary": "Much like humans, animals' battle preparations are just as complex as the fighting itself.",
-     "source": "Live Science",
-     "zh": "What do animals do before going to 'war'?"
-    },
-    {
      "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
      "link": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
      "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
      "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
      "source": "Live Science",
      "zh": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region."
+    },
+    {
+     "title": "What do animals do before going to 'war'?",
+     "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
+     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
+     "summary": "Much like humans, animals' battle preparations are just as complex as the fighting itself.",
+     "source": "Live Science",
+     "zh": "What do animals do before going to 'war'?"
     },
     {
      "title": "'Farting' comet does something never seen before",

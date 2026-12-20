@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/20 17:52:03",
+ "generated_at": "2026/12/20 17:59:11",
  "recent_days": 7,
  "industries": [
   {
@@ -87,6 +87,14 @@
      "summary": "没拍到的东西，也能被AI猜出来了！",
      "source": "量子位",
      "zh": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。"
+    },
+    {
+     "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
+     "link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
+     "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
+     "summary": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websites, analyzing data, managing notes, building apps, and generating videos.",
+     "source": "KDnuggets",
+     "zh": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing"
     },
     {
      "title": "NeurIPS'26 | 0标注数据，表格预测性能超越32 shot！",
@@ -239,14 +247,6 @@
      "summary": "Health & Bioscience",
      "source": "Google Research",
      "zh": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer"
-    },
-    {
-     "title": "OpenAI adds live video chat to ChatGPT",
-     "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-     "pubDate": "Fri, 18 Dec 2026 16:00:00 +0000",
-     "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-     "source": "TechCrunch AI",
-     "zh": "OpenAI adds live video chat to ChatGPT"
     }
    ]
   },
@@ -1753,6 +1753,22 @@
    "total": 18,
    "items": [
     {
+     "title": "一人公司兴起，酒店靠「拼桌年会」拿下大结果？",
+     "link": "https://www.huxiu.com/article/4915089.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 17:50:42 +0800",
+     "summary": "本文来自微信公众号： 旅经BOT ，作者：丹宁，编辑：Choii，原文标题：《一人公司兴起，酒店靠「拼桌年会」拿下大结果？》 一个人的公司办年会，能摆多少桌？北京有人打算摆50桌。 临近年底，酒店销售们又开始为年会预订发愁，往年那些动辄百人规模的大厂，有的削减了预算，有的干脆取消了年会。 面对冷清的档期，北京倒是有人琢磨出了一种新玩法——既然大公司啃不下，那就让小公司来「拼桌」。 该活动专门面向一人公司（OPC，One Person Company）创业者，主办方计划招募500人、席开50桌，办一场有吃有喝的宴会。 OPC生态年会 报名的参与者横跨AI、法律与自媒体等多个领域，一桌十个人可能谁",
+     "source": "虎嗅",
+     "zh": "一人公司兴起，酒店靠「拼桌年会」拿下大结果？"
+    },
+    {
+     "title": "大什么时代",
+     "link": "https://www.huxiu.com/article/4915088.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 17:44:02 +0800",
+     "summary": "本文来自微信公众号： caoz的梦呓 ，作者：caoz 最近看到几个有意思的名词，大完蛋时代，大许愿时代，有些想法分享一下。 这次AI可以说是彻底改写人类文明史的一次革命，比以往任何一次技术革命更彻底，更疯狂，甚至我会觉得，有生之年我们可以见证人类文明的巅峰，之后则是硅基文明，大概率就不是我们能理解和参悟的。就如同宠物去理解人类，只是我们成了宠物。 1，大跃进时代 那么从科技和社会发展，可以说是大跃进时代，拐点已来。 先说数学，去年AI还只是顶尖数学家的助手，今年已经能批量独自证明世纪猜想，并且超出了顶尖数学家的理解力。明年呢，后年呢，未来五年呢？数学领域已经彻底变天，人类还在坚持去理解AI证",
+     "source": "虎嗅",
+     "zh": "大什么时代"
+    },
+    {
      "title": "“教室里全是中国人”：英国大学的“中国班”，揭开英政府最尴尬的一笔账",
      "link": "https://www.huxiu.com/article/4915086.html?f=rss",
      "pubDate": "Sun, 20 Dec 2026 17:41:46 +0800",
@@ -1807,22 +1823,6 @@
      "summary": "IT之家 12 月 20 日消息，12 月 18 日，比亚迪仰望汽车官方微博宣布，仰望 U8L 鼎藏版、鼎世版 2026 款、鼎世版 2025 款推送全域 OTA 升级，AI 超级智能体「迪迪虾」随本次升级上线。 IT之家从官方公布信息获悉，「迪迪虾」覆盖导航、音视频、车控、车设、车书等智能体，可识别模糊语义与复杂意图。官方海报列出的功能如下： 人设：三重性格、三款音色、两类回复风格可选；目前音色仅适用于百科查询、闲聊对话场景，导航、车控等场景暂不支持； 技能：推荐技能、场景模式、智慧物联多维度协同，支持自定义创建“我的技能”，其中推荐技能为原快捷指令 App； 记忆：声纹注册识别专属身份，记",
      "source": "IT之家",
      "zh": "比亚迪仰望 U8L 推送 OTA 升级：AI 智能体「迪迪虾」上线，新增哨兵风险分析等功能"
-    },
-    {
-     "title": "尚未完成的世界",
-     "link": "https://www.huxiu.com/article/4915028.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 17:15:19 +0800",
-     "summary": "本文来自微信公众号： AIGC从0到1 ，作者：王零壹，头图来自：AI生成 序、两个看起来无关的发现 2026年12月15日，《PNAS Nexus》发表了一项来自中国保险服务行业的研究。 研究人员发现，一个单次销售表现弱于人类的AI系统，却能够在特定条件下，为整个经营系统创造增量价值。 当人工服务人员充足时，使用表现较弱的AI可能损害经营收益；但当客户需要等待才能获得人工服务时，AI所提供的即时响应与补充产能便可能产生新的价值。 [1] 同一个智能系统，置于不同的生产结构之中，可以产生方向相反的经济结果。 一天之后，《Nature Machine Intelligence》发表了另一项研究。",
-     "source": "虎嗅",
-     "zh": "尚未完成的世界"
-    },
-    {
-     "title": "传PUMA即将赞助莱美，全球14万教练是它最大的资产",
-     "link": "https://www.huxiu.com/article/4915082.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 17:12:02 +0800",
-     "summary": "本文来自微信公众号： 剁椒Spicy ，作者：剁椒团队 在业绩复苏尚不明朗之际，彪马又将目光投向了健身房里的团课。 近日，有消息称，彪马有望于2027年接替阿迪达斯，成为莱美新的运动鞋服合作伙伴。上海的莱美教练小A向剁椒Spicy证实了这一消息，并透露彪马计划针对不同团课项目开发专属鞋服。 “有更多针对具体项目的衣服，我还蛮期待的”，小A表示，“而且之前阿迪达斯赞助的时候教练折扣只有6.5折，彪马一下子给到了5折，感觉非常用心。” 莱美（Les Mills）起源于1968年在新西兰创立的一家健身房，如今已成为全球领先的团体健身课程供应商，通过标准化课程研发、教练认证及俱乐部授权开展业务，旗下包",
-     "source": "虎嗅",
-     "zh": "传PUMA即将赞助莱美，全球14万教练是它最大的资产"
     },
     {
      "title": "DRAM、NAND 现货价下跌，SK 海力士 CEO 郭鲁正称合约价基本未变",
@@ -2249,12 +2249,36 @@
    "total": 13,
    "items": [
     {
+     "title": "今年几无可能通过了！刚刚，美国参议院未通过国防授权法（NDAA）投票，打破65年传统",
+     "link": "https://wallstreetcn.com/articles/3788536",
+     "pubDate": "Sun, 20 Dec 2026 17:16:31 +0800",
+     "summary": "当地时间12月20日凌晨，美国参议院否决了推进年度国防授权法案（NDAA）的程序性动议，表决结果为56比42，未达到60票门槛。由于参议院今年已没有剩余会期，这份规模1.15万亿美元的法案在今年内已几无通过可能，国会连续65年通过年度国防授权法案的纪录预计将就此中断。 12月20日，据彭博政府版报道，参议院在的表决中未能让这份法案跨过程序性门槛。参议院多数党领袖 John Thune 在当天凌晨把这份法案与其他一批议案一并提交，希望在年底前清完参议院的优先事项清单，但并没有通过。 此次立法僵局主要源于两党在1.15万亿美元预算总额以及是否限制美国对伊朗进攻性军事行动上的分歧。 随着众议院此前已",
+     "source": "华尔街见闻",
+     "zh": "今年几无可能通过了！刚刚，美国参议院未通过国防授权法（NDAA）投票，打破65年传统"
+    },
+    {
+     "title": "调查：订单转了四手 谁在分走网约车司机的钱？",
+     "link": "https://stock.eastmoney.com/news/11231,202612203959863261.html",
+     "pubDate": "Sun, 20 Dec 2026 16:41:00 +0800",
+     "summary": "【编者按】流量入口撮合运力，乘客更快叫到车，平台运营更轻， 网约车 聚合模式曾被视为效率样本。如今，它的另一面正显露出来：订单在多个平台间层层转派，抽成沿链条逐层叠加，低价排序把运价压向成本线。司机感受到的不再是“多劳多得”，而是越跑越久、越赚越少。 《科创板日报》近日在上海、北京、杭州等多地采访，十多位 网约车 从业者还原聚合模式下的行业真实生态。出行效率的提升，不应以从业者的合理收入为代价。 《科创板日报》12月20日讯（记者田野、王耐、李佳怡、李明明、黄心怡） 凌晨五点半，上海西郊“驿路有我”停车场还浸在夜色里。 网约车 司机王师傅拉开车门，把三部手机依次架上挡风玻璃前的支架。高德、滴滴",
+     "source": "东方财富资讯",
+     "zh": "调查：订单转了四手 谁在分走网约车司机的钱？"
+    },
+    {
      "title": "经济观察报《我们的四分之一世纪》入选“2026经济媒体融合报道典型案例”",
      "link": "http://www.eeo.com.cn/2026/1220/1133632.shtml",
      "pubDate": "Sun, 20 Dec 2026 16:24:59 +0800",
      "summary": "该系列报道通过数十位时代亲历者的故事，绘就出一幅属于这段岁月的集体记忆图谱，让读者在具体人物的命运与选择中感知“四分之一世纪”的真实温度，也折射了中国二十五年经济发展的巨大成就。",
      "source": "经济观察网",
      "zh": "经济观察报《我们的四分之一世纪》入选“2026经济媒体融合报道典型案例”"
+    },
+    {
+     "title": "黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查 60人已被采取刑事强制措施",
+     "link": "https://finance.eastmoney.com/news/1345,202612203959862774.html",
+     "pubDate": "Sun, 20 Dec 2026 16:20:01 +0800",
+     "summary": "记者获悉，黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查，目前公安机关已对涉案人员采取刑事强制措施60人，检察机关已批准逮捕15人，省纪委监委对该事件立案审查调查，其中已对5人采取留置措施。黑龙江省将以“零容忍”态度深挖彻查，严惩犯罪，严肃追责，无论涉及什么单位、什么人都将一查到底，让危害 食品安全 的犯罪分子和相关责任人受到应有惩罚，绝不姑息。 （文章来源：东北网）",
+     "source": "东方财富资讯",
+     "zh": "黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查 60人已被采取刑事强制措施"
     },
     {
      "title": "美联储暂停加息暂缓危机？野村：2027是“风暴前的平静”，2028是“科技、货币和政治三重周期夹击的完美风暴”",
@@ -2265,6 +2289,14 @@
      "zh": "美联储暂停加息暂缓危机？野村：2027是“风暴前的平静”，2028是“科技、货币和政治三重周期夹击的完美风暴”"
     },
     {
+     "title": "16倍大牛股天普股份处罚落地 财务造假、抽屉协议、内幕获利违法手法全曝光",
+     "link": "https://stock.eastmoney.com/news/11215,202612203959854939.html",
+     "pubDate": "Sun, 20 Dec 2026 16:01:49 +0800",
+     "summary": "一家所谓的 AI芯片 “准 独角兽 ”企业，一桩超20亿元收购案，催生了并购标的 天普股份 （605255.SH）超16倍的股价上涨。但故事曾讲得越宏大，罚单暴露的真相可能就越刺眼。 12月18日晚，证监会通报，拟对中昊芯英（杭州）科技股份有限公司（下称“中昊芯英”）、 天普股份 及相关主体 罚没合计3.9亿元 ，责令改正违法收购行为；改正前，限制收购人中昊芯英及其一致行动人行使表决权。 同日， 天普股份 披露两份《行政处罚事先告知书》（甬证监告字〔2026〕11号、12号）。一份指向收购人中昊芯英：2023年、2024年涉嫌 虚增营业收入占比分别达96.14%、64.30% 。 另一份指向天",
+     "source": "东方财富资讯",
+     "zh": "16倍大牛股天普股份处罚落地 财务造假、抽屉协议、内幕获利违法手法全曝光"
+    },
+    {
      "title": "付鹏：明年年中将是AI盈利生死线，一旦三季度美国经济放缓，全球将进入“比烂”游戏｜Alpha峰会",
      "link": "https://wallstreetcn.com/articles/3788532",
      "pubDate": "Sun, 20 Dec 2026 15:56:11 +0800",
@@ -2273,12 +2305,36 @@
      "zh": "付鹏：明年年中将是AI盈利生死线，一旦三季度美国经济放缓，全球将进入“比烂”游戏｜Alpha峰会"
     },
     {
+     "title": "中国社科院：基准情形下明年我国GDP增速约为4.5%-4.6%",
+     "link": "https://finance.eastmoney.com/news/1350,202612203959841791.html",
+     "pubDate": "Sun, 20 Dec 2026 15:49:53 +0800",
+     "summary": "中国社会科学院副院长、中国国际经济交流中心副理事长李雪松20日在第18届中国经济年会（2026—2027）上表示。基准情形下，若出口保持一定韧性、增量政策尤其是基建投资对冲内外部压力、 房地产 在底部缓慢筑底、居民消费和企业投资延续弱修复，那么2027年我国GDP增速约为4.5%—4.6%。乐观情形下，如果外需韧性、政策落地效果和 房地产 修复均好于预期，GDP增速有望达到4.7%—4.8%。2027年物价将温和修复，低通胀格局延续。 （文章来源：新华财经）",
+     "source": "东方财富资讯",
+     "zh": "中国社科院：基准情形下明年我国GDP增速约为4.5%-4.6%"
+    },
+    {
+     "title": "以“嫁妆”之名泄露上市公司内幕消息 准翁婿双双入狱",
+     "link": "https://finance.eastmoney.com/news/11158,202612203959840634.html",
+     "pubDate": "Sun, 20 Dec 2026 15:45:38 +0800",
+     "summary": "因上市公司合并的巨大利好消息，两只股票停牌、复牌，小王卖出所持股票获利。不为人知的是，此前他掌握“内幕消息”后突击买入该股票，成交金额共计470万余元，而这消息，正是身为副局级高管的准岳父以“嫁妆”之名泄露给他的。北京日报客户端记者从北京市人民检察院第三分院获悉，因犯内幕交易罪，准翁婿二人均获刑入狱。 想送内幕信息给女儿当“嫁妆” 事情回溯至2022年。小王的准岳父姜某时任该单位规划发展部部长，参与了公司市值会，并负责两家上市子公司合并方案的制定。强强联手，这对两家上市公司都是巨大的利好消息。此后四个多月，姜某一遍遍修改方案，把握每一个推进节点。上市公司公告停牌前，姜某已掌握了足以撬动两只股票",
+     "source": "东方财富资讯",
+     "zh": "以“嫁妆”之名泄露上市公司内幕消息 准翁婿双双入狱"
+    },
+    {
      "title": "继黎曼猜想后，OpenAI宣称攻克BSD秩猜想，千禧年7大难题AI或已拿下5个！",
      "link": "https://wallstreetcn.com/articles/3788531",
      "pubDate": "Sun, 20 Dec 2026 15:43:07 +0800",
      "summary": "OpenAI 12月20日宣告， 已经证明了有理数域上所有椭圆曲线的BSD秩猜想。这一猜想是克雷数学研究所2000年公布的七大千禧年大奖难题之一， 困扰数学界超过60年 。论文长达896页，署名为OpenAI，未列出作者名单，尚未经过同行评审。 CEO Sam Altman当天在社交平台公布了这一结果。与主论文同时发布的还有另外三篇数论论文，四篇合计2569页，并同步公开了配套的Lean形式化证明代码。 自年初以来，AI已在七大千禧年难题中的五个上取得进展，覆盖纳维-斯托克斯方程、霍奇猜想、杨-米尔斯理论、黎曼猜想与BSD猜想。 按照OpenAI的说法，此次宣称解决的是BSD猜想中的秩相等部分",
      "source": "华尔街见闻",
      "zh": "继黎曼猜想后，OpenAI宣称攻克BSD秩猜想，千禧年7大难题AI或已拿下5个！"
+    },
+    {
+     "title": "反内卷叠加旺季调价 快递网点告别“越忙越亏”？",
+     "link": "https://stock.eastmoney.com/news/11215,202612203959836328.html",
+     "pubDate": "Sun, 20 Dec 2026 15:17:54 +0800",
+     "summary": "在 反内卷政策 推动下， 快递 价格竞争有所缓和，叠加 旺季前的季节性调价 ，部分网点经营压力得到缓解。 申通快递 （002468.SZ）、 圆通速递 （600233.SH）、 韵达股份 （002120.SZ）在12月18日晚披露的11月经营数据显示，三家公司当月业务量均实现同比增长，但 单票收入表现有所分化 。 来源：“二通一达”公告、财联社记者梳理 从业务量来看，三家公司11月均保持同比增长，其中圆通增幅相对领先，申通次之，韵达增幅相对较低。不过，业务量增长并未完全转化为收入端的同步增长，三家公司中，申通和圆通的 快递 服务业务收入同比增幅均低于业务量增幅，只有韵达反之；而 单票收入 上，",
+     "source": "东方财富资讯",
+     "zh": "反内卷叠加旺季调价 快递网点告别“越忙越亏”？"
     },
     {
      "title": "以色列新总理艾森科特即将赴美会见特朗普、重点讨论伊朗，内塔尼亚胡继续号召“推翻新政府”！",
@@ -2319,14 +2375,6 @@
      "summary": "自2019年大幅上涨后，中证银行指数迎来了4年连续下跌，直至2024年重归上涨周期，至今有望持续3年板块牛市。2024年至今，中证银行指数累计上涨50.15%。",
      "source": "经济观察网",
      "zh": "2026年银行指数又涨了，你买对个股了吗？"
-    },
-    {
-     "title": "全球91%股指触发“超卖”信号，历史反弹率达75%！但美银Hartnett仍不买账，聚焦1月初4大观察日",
-     "link": "https://wallstreetcn.com/articles/3788527",
-     "pubDate": "Sun, 20 Dec 2026 13:33:23 +0800",
-     "summary": "全球股市大面积跌破关键均线触发罕见技术性买入信号，推动基准股指快速反弹。然而，美银策略师Michael Hartnett对本轮上涨的持续性 持怀疑态度 ，指出市场缺乏真正的投资者投降特征， 后续走势将取决于1月初的四个关键数据与事件节点。 美银的全球广度规则于本周二触发逆向买入信号， 全球91%的股指跌破50日和200日移动均线，突破了该指标88%的触发阈值 。信号发出后，标普500指数在随后的三个交易日内上涨5.9%，于周五收于7301点。创纪录的期权到期与养老金调仓放大了这一波段的涨幅。 历史数据显示该信号触发后一个月内股市上涨的概率达75%，Hartnett依然维持 防御性立场 。他评估",
-     "source": "华尔街见闻",
-     "zh": "全球91%股指触发“超卖”信号，历史反弹率达75%！但美银Hartnett仍不买账，聚焦1月初4大观察日"
     },
     {
      "title": "韩文秀：关注就业结构性矛盾 加强对人工智能就业影响监测应对",
@@ -2439,54 +2487,6 @@
      "summary": "“He’s promised to pay me back in full by the end of March.”",
      "source": "MarketWatch",
      "zh": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
-    },
-    {
-     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-     "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 22:00:00 GMT",
-     "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-     "source": "MarketWatch",
-     "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
-    },
-    {
-     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 21:30:00 GMT",
-     "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
-     "source": "MarketWatch",
-     "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
-    },
-    {
-     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-     "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 20:15:00 GMT",
-     "summary": "“I cannot get my head around spending.”",
-     "source": "MarketWatch",
-     "zh": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
-    },
-    {
-     "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
-     "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 20:00:00 GMT",
-     "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
-     "source": "MarketWatch",
-     "zh": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine."
-    },
-    {
-     "title": "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here’s what may be on the table",
-     "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-     "pubDate": "Sat, 19 Dec 2026 14:30:01 GMT",
-     "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
-     "source": "CNBC",
-     "zh": "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here’s what may be on the table"
-    },
-    {
-     "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
-     "link": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
-     "pubDate": "Sat, 19 Dec 2026 13:00:01 GMT",
-     "summary": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
-     "source": "CNBC",
-     "zh": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds"
     }
    ]
   },

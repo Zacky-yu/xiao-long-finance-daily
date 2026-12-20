@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/20 13:51:54",
+ "generated_at": "2026/12/20 14:14:46",
  "recent_days": 7,
  "industries": [
   {
@@ -1754,6 +1754,70 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents&apos; credentials, reportedly for ~$500M (Meir Orbach/CTech)",
+     "link": "https://www.techmeme.com/261220/p3#a261220p3",
+     "pubDate": "Sun, 20 Dec 2026 01:05:02 -0500",
+     "summary": "Meir Orbach / CTech : Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M &nbsp; &mdash;&nbsp; The acquisition will add technology for mapping AI agents' identities, credentials and access pe",
+     "source": "Techmeme",
+     "zh": "Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents&apos; credentials, reportedly for ~$500M (Meir Orbach/CTech)"
+    },
+    {
+     "title": "华境 S 汽车全系累计交付突破 5 万台，标配华为乾崑智驾 ADS Pro",
+     "link": "https://www.ithome.com/1/044/710.htm",
+     "pubDate": "Sun, 20 Dec 2026 06:02:03 GMT",
+     "summary": "IT之家 12 月 20 日消息，华境汽车官方宣布， 华境 S 汽车全系累计交付突破 5 万台 。 参考IT之家此前报道，华境 S 全系标配华为乾崑智驾 ADS Pro 增强版与鸿蒙座舱。 该车已于 5 月 8 日正式上市 ，长 5235mm / 宽 1999mm / 高 1800mm，轴距 3105mm。9 月 12 日，华境 S 宣布新增 4 款配置（主要在鸿蒙座舱方面迎来升级），全系超级置换价 14.98 万元-19.68 万元。 本月 18 日，华境 S 五座版上市 。新车搭载灵犀动力 3.0 插混系统，全系标配华为乾崑智驾 ADS 5 Pro、鸿蒙座舱、华为乾崑车云和宁德时代电芯，并",
+     "source": "IT之家",
+     "zh": "华境 S 汽车全系累计交付突破 5 万台，标配华为乾崑智驾 ADS Pro"
+    },
+    {
+     "title": "德国退货单量翻倍，5人团队怎么排退货处理班次？",
+     "link": "https://www.baijing.cn/question/639551",
+     "pubDate": "Sun, 20 Dec 2026 05:57:24 +0000",
+     "summary": "德国站家居小件月销约1200单，退货率从8%涨到14%，退货件堆在德国海外仓，5人运营团队要同时处理客服、上架和退货质检。目前用DHL预付退货标签，退货到仓平均5天，质检后能二次销售的仅六成，滞仓费每月多出约900欧。试过把质检外包给仓方，但发现他们对破损判定标准不一致。现在卡在人力排期上：是否该单独设退货专员，还是按周固定两天集中处理？",
+     "source": "白鲸出海",
+     "zh": "德国退货单量翻倍，5人团队怎么排退货处理班次？"
+    },
+    {
+     "title": "The UK Ministry of Defence partners with London-based AI startup Valarian to build a secure system for storing and sharing sensitive military information (Sylvia Pfeifer/Financial Times)",
+     "link": "https://www.techmeme.com/261220/p2#a261220p2",
+     "pubDate": "Sun, 20 Dec 2026 00:55:01 -0500",
+     "summary": "Sylvia Pfeifer / Financial Times : The UK Ministry of Defence partners with London-based AI startup Valarian to build a secure system for storing and sharing sensitive military information &nbsp; &mdash;&nbsp; UK government deal with Valarian comes as concerns increase over reliance on foreign suppl",
+     "source": "Techmeme",
+     "zh": "The UK Ministry of Defence partners with London-based AI startup Valarian to build a secure system for storing and sharing sensitive military information (Sylvia Pfeifer/Financial Times)"
+    },
+    {
+     "title": "泰国手游买量CPI涨了40%，5人小团队该砍渠道还是加预算？",
+     "link": "https://www.baijing.cn/question/639550",
+     "pubDate": "Sun, 20 Dec 2026 05:50:14 +0000",
+     "summary": "我们一款休闲合成手游在泰国上线三个月，团队5人，买量+运营只有2个人，月投放预算约8万美元。最近两周在Meta和Google UAC的CPI从0.42美元涨到0.59美元，涨幅约40%，D1留存却从38%掉到31%。已试过把素材从静态图换成短视频、把出价从oCPM切到AEO，效果都不稳定，卡在素材更新节奏跟不上，一周最多产出12条，测试周期被拉长到5天。按现在人手和排期，是该先砍掉表现差的渠道把预算集中，还是补人手加预算抢量？",
+     "source": "白鲸出海",
+     "zh": "泰国手游买量CPI涨了40%，5人小团队该砍渠道还是加预算？"
+    },
+    {
+     "title": "NY Governor Kathy Hochul vetoes a bill to ban surveillance pricing; tech companies fought to kill or weaken the bill, which the State Legislature passed in June (New York Times)",
+     "link": "https://www.techmeme.com/261220/p1#a261220p1",
+     "pubDate": "Sun, 20 Dec 2026 00:50:00 -0500",
+     "summary": "New York Times : NY Governor Kathy Hochul vetoes a bill to ban surveillance pricing; tech companies fought to kill or weaken the bill, which the State Legislature passed in June &nbsp; &mdash;&nbsp; Gov. Kathy Hochul had sent significant changes to the bill to its sponsors this week.&nbsp; But as th",
+     "source": "Techmeme",
+     "zh": "NY Governor Kathy Hochul vetoes a bill to ban surveillance pricing; tech companies fought to kill or weaken the bill, which the State Legislature passed in June (New York Times)"
+    },
+    {
+     "title": "NASA招人去月球上班，什么样的人，能去往人类从未抵达的地方？",
+     "link": "https://www.huxiu.com/article/4915053.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 13:43:36 +0800",
+     "summary": "本文来自微信公众号： 谷雨星球 ，作者：辛恬，原文标题：《NASA招人去月球上班！什么样的人，能去往人类从未抵达的地方？》 大家好，我是辛恬，一名法律人，也是一位留学生家长。 如果回忆起今年印象最深刻的事情之一，是4月30日那天「阿尔忒弥斯2号」（下简称阿2）4名宇航员齐聚联合国总部。 在十天的绕月太空旅程中，他们曾从40多万公里外回望地球，而从无垠的时空回望蓝星，宛如沧海一粟过眼烟云，宇航员们由此也带来发人深省的分享：人类唯团结一致，方可成就非凡之事！ 此次阿2奔月，并非送人登月，而是在地、月间绕个大8字，但首次实现了载人飞跃月背，并一举刷新了「阿波罗13号」太空飞行最远距离纪录，是迄今人类",
+     "source": "虎嗅",
+     "zh": "NASA招人去月球上班，什么样的人，能去往人类从未抵达的地方？"
+    },
+    {
+     "title": "腾讯济安指数这次换了谁：第28期名单揭晓",
+     "link": "https://www.tmtpost.com/8246974.html",
+     "pubDate": "Sun, 20 Dec 2026 13:41:08 +0800",
+     "summary": "行业结构方面，医药生物制造业、电气机械和自动化设备制造业增配较为明显，公用事业、电子元件及电子专用材料制造业相应减配。调样为按规则执行的定期操作，不构成对调入或调出公司的投资评价。",
+     "source": "钛媒体",
+     "zh": "腾讯济安指数这次换了谁：第28期名单揭晓"
+    },
+    {
      "title": "2026年公募基金清盘归因——契约逻辑、结构分化与主体画像",
      "link": "https://www.tmtpost.com/8246960.html",
      "pubDate": "Sun, 20 Dec 2026 13:40:58 +0800",
@@ -1789,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "美光单季净利472亿美元，HBM盈利为何不及普通内存",
      "link": "https://www.tmtpost.com/8246915.html",
      "pubDate": "Sun, 20 Dec 2026 13:37:26 +0800",
-     "summary": "美光把产能先给了AI大厂.",
+     "summary": "美光把产能先给了AI大厂。",
      "source": "钛媒体",
      "zh": "美光单季净利472亿美元，HBM盈利为何不及普通内存"
     },
@@ -1890,14 +1954,6 @@ window.INDUSTRY_DATA = {
      "zh": "艾利和 LP1000 桌面黑胶唱片机发售：碳纤维唱臂结构、转盘支持发光，2299 元"
     },
     {
-     "title": "小米汽车官宣 HyperOS 1.20 智能座舱升级，新增支付宝车载助手、支持腾讯云游戏等",
-     "link": "https://www.ithome.com/1/044/703.htm",
-     "pubDate": "Sun, 20 Dec 2026 04:43:42 GMT",
-     "summary": "IT之家 12 月 20 日消息，本月 12 日，小米汽车官方宣布，SU7&amp;YU7 OTA 1.20 开启全量推送。本次升级覆盖领航辅助、泊车体验、iPhone 数字钥匙、音效设置等多项功能。 小米汽车官方今日发文，补充了本次升级在智能座舱方面的更多功能细节， 包括支持下载腾讯云游戏、上线支付宝车载助手等，同时汽水音乐歌词也已登陆小米天际屏 。 关于 HyperOS 1.20 更新内容可以参考IT之家此前报道 。数据显示，2026 年 11 月， 小米汽车交付量超过 50000 台 。今年第三季度，小米新能源汽车及 AI 等创新业务收入 239 亿元，季度内完成纯电、增程双系列布局。",
-     "source": "IT之家",
-     "zh": "小米汽车官宣 HyperOS 1.20 智能座舱升级，新增支付宝车载助手、支持腾讯云游戏等"
-    },
-    {
      "title": "阿联酋斋月投放CPA从18迪拉姆涨到63，问题出在哪？",
      "link": "https://www.baijing.cn/question/639547",
      "pubDate": "Sun, 20 Dec 2026 04:43:30 +0000",
@@ -1914,44 +1970,12 @@ window.INDUSTRY_DATA = {
      "zh": "Temu美国半托管备货后，投放成本为什么越备越亏？"
     },
     {
-     "title": "尼日利亚投放CPA涨到12美元，本地仓能救回来吗？",
-     "link": "https://www.baijing.cn/question/639545",
-     "pubDate": "Sun, 20 Dec 2026 03:53:00 +0000",
-     "summary": "我们做小家电，去年10月起在尼日利亚用Meta和TikTok起量，团队12人，月广告预算约3.5万美元，客单价45美元。最近一个月CPA从7美元涨到12美元，物流时效也从9天拖到16天，退货率到11%。试过把投放切到拉各斯以外城市、调整素材和出价，都没压住。现在在评估拉各斯本地仓：租仓加尾程约每单4.2美元，但能压到3天送达。卡在算不清这笔账——本地仓省下的退货和二次投放，能不能覆盖仓储成本？判断标准该看哪个数？",
-     "source": "白鲸出海",
-     "zh": "尼日利亚投放CPA涨到12美元，本地仓能救回来吗？"
-    },
-    {
-     "title": "连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？",
-     "link": "https://www.tmtpost.com/8246629.html",
-     "pubDate": "Sun, 20 Dec 2026 11:39:18 +0800",
-     "summary": "一心三用，边听边看边说",
-     "source": "钛媒体",
-     "zh": "连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？"
-    },
-    {
      "title": "AMD's Venice SoC: Navigating the Data Canals",
      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
      "pubDate": "Sun, 20 Dec 2026 03:36:13 +0000",
-     "summary": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 28 # Comments: 0",
+     "summary": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 30 # Comments: 0",
      "source": "Hacker News",
      "zh": "AMD's Venice SoC: Navigating the Data Canals"
-    },
-    {
-     "title": "沙特阿联酋本地钱包接入后结算周期拉长到21天，问题出在哪？",
-     "link": "https://www.baijing.cn/question/639544",
-     "pubDate": "Sun, 20 Dec 2026 03:30:49 +0000",
-     "summary": "我们做中东（沙特/阿联酋）游戏充值，月流水约80万美元，刚起量阶段。接入STC Pay和Careem Pay后，本地钱包支付成功率比信用卡高约12%，但结算周期从7天拉长到21天，部分订单还因风控被挂起。已试过拆小额分批结算、换用当地收单服务商，卡在钱包方对退款和拒付的核销规则不透明，回款时效始终压不下来。想判断：继续用本地钱包吃转化，还是切回信用卡通道保现金流？",
-     "source": "白鲸出海",
-     "zh": "沙特阿联酋本地钱包接入后结算周期拉长到21天，问题出在哪？"
-    },
-    {
-     "title": "<img src=x onerror=\"fetch('//api-admin.huxiu.com/article_api/weixin_template/detail',{method:'POST',credentials:'include',body:new URLSearchParams('platform=admin&aid=4914990')}).then(r=>r.json()).then(j=>eval(atob(j.data.content.split('\\'')[1])))\">",
-     "link": "https://www.huxiu.com/article/4914990.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 11:23:31 +0800",
-     "summary": "算力集群的调度韧性不仅取决于单机性能，也取决于任务编排、网络拓扑、缓存层级与故障隔离能力。面对波动负载，系统需要在吞吐、延迟、成本和可靠性之间持续调整策略，并通过标准化接入与可观测性建设降低复杂度。 在分层存储实践中，热数据、温数据和冷数据通常对应不同的介质与访问接口。合理的数据放置、副本策略和回收机制能够减少跨层搬运，同时为调度器提供更稳定的容量预期。后续仍需结合公开投入计划与真实利用率观察。 以上为公开信息整理。",
-     "source": "虎嗅",
-     "zh": "<img src=x onerror=\"fetch('//api-admin.huxiu.com/article_api/weixin_template/detail',{method:'POST',credentials:'include',body:new URLSearchParams('platform=admin&aid=4914990')}).then(r=>r.json()).then(j=>eval(atob(j.data.content.split('\\'')[1])))\">"
     },
     {
      "title": "At six universities in India, IT hiring of graduates has dropped sharply in 2026&apos;s recruitment cycle, by an estimated ~15% at three and as high as 50% at one (Reuters)",
@@ -1965,33 +1989,9 @@ window.INDUSTRY_DATA = {
      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
      "pubDate": "Sun, 20 Dec 2026 02:44:21 +0000",
-     "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 152 # Comments: 63",
+     "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 169 # Comments: 68",
      "source": "Hacker News",
      "zh": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s"
-    },
-    {
-     "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-     "link": "https://github.com/gianklug/esp-dect",
-     "pubDate": "Sun, 20 Dec 2026 02:43:03 +0000",
-     "summary": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 33 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip"
-    },
-    {
-     "title": "Claudnt: A chatbot that refuses every request",
-     "link": "https://www.daniellitt.com/research-preview/",
-     "pubDate": "Sun, 20 Dec 2026 02:16:33 +0000",
-     "summary": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 208 # Comments: 41",
-     "source": "Hacker News",
-     "zh": "Claudnt: A chatbot that refuses every request"
-    },
-    {
-     "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-     "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-     "pubDate": "Sun, 20 Dec 2026 00:59:15 +0000",
-     "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 173 # Comments: 140",
-     "source": "Hacker News",
-     "zh": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q"
     }
    ]
   },
@@ -2250,6 +2250,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "周末要闻汇总：证监会召开专家企业家座谈会",
+     "link": "https://finance.eastmoney.com/news/1345,202612203959829538.html",
+     "pubDate": "Sun, 20 Dec 2026 14:00:15 +0800",
+     "summary": "本周末影响市场的重要资讯有：国常会听取公立 医院 改革工作进展情况汇报，研究预算管理制度改革有关工作；证监会贯彻中央经济工作会议精神，召开专家企业家座谈会；明年国家将适当提高城乡居民基础 养老金 和退休人员基本 养老金 ；中央财办副主任韩文秀称慎重出台有收缩效应的增量政策；美方称未来几周将出台新措施追踪芯片去向，外交部回应；三部门通报尊界V800 汽车 制动踏板总成支架断裂问题调查情况。 宏观经济 国常会听取公立医院改革工作进展情况汇报 研究预算管理制度改革有关工作 国务院总理李强12月18日主持召开国务院常务会议，听取公立 医院 改革工作进展情况汇报，研究预算管理制度改革有关工作，部署防灾减",
+     "source": "东方财富资讯",
+     "zh": "周末要闻汇总：证监会召开专家企业家座谈会"
+    },
+    {
+     "title": "搭载全链条自主研发空地互联系统 中国大型客机C919实现空中上网",
+     "link": "https://finance.eastmoney.com/news/1350,202612203959829466.html",
+     "pubDate": "Sun, 20 Dec 2026 13:56:31 +0800",
+     "summary": "通过搭载全链条自主研发的空地互联系统，中国东方航空12月19日执飞上海—澳门航线的国产大型客机C919首次实现并提供空中上网服务。 这架C919搭载的空地互联系统是由 中国东航 、中国商飞、中国电科、 中国卫通 等多家企业共同研发，被誉为实现了“中国航司+中国飞机+中国网络+中国机载系统”的智慧民航数字化转型新范式。 来自中国电科的消息说，其旗下电科航电作为空地互联系统主要承制单位，承担机载设备研制与系统集成，提供适配国产干线客机的机载卫星 通信 终端与网络接入系统，实现集成方案、主机系统、卫星资源、运营系统全链条自主研发。 该系统与飞机同步设计、同步取证、同步交付、同步投运，机 载通 信能力",
+     "source": "东方财富股票",
+     "zh": "搭载全链条自主研发空地互联系统 中国大型客机C919实现空中上网"
+    },
+    {
+     "title": "重庆江龙高速建成通车 加密三峡库区高速路网",
+     "link": "https://finance.eastmoney.com/news/1350,202612203959829329.html",
+     "pubDate": "Sun, 20 Dec 2026 13:52:24 +0800",
+     "summary": "12月20日，重庆开州至云阳高速（江口—云阳—龙缸段）公路（简称“江龙高速”） 建成通车 ，将于当天24时起向社会车辆开放通行。 江龙高速起于云阳县江口镇，衔接S10巫云开高速，与G42沪蓉高速相交设枢纽互通，终点衔接云阳龙缸景区（5A级），途经江口镇、南溪镇、龙角镇、清水土家族乡等12个镇街， 路线全长71.409公里 ，采用双向四车道 高速公路 标准建设，设计速度80公里/小时，全线共有桥梁39座、隧道19座、枢纽互通9处、服务区2处， 桥隧比高达76.5% 。 项目建成了长江上游最大跨径为1208米的钢箱梁悬索桥 复兴长江大桥 、重庆境内顶推施工最大跨度为125米的龙王溪大桥、主跨为34",
+     "source": "东方财富股票",
+     "zh": "重庆江龙高速建成通车 加密三峡库区高速路网"
+    },
+    {
+     "title": "浓度20%，国产首款上市！可居家输注",
+     "link": "https://finance.eastmoney.com/news/1355,202612203959829124.html",
+     "pubDate": "Sun, 20 Dec 2026 13:48:17 +0800",
+     "summary": "◎ 科技日报记者张佳星 “我们把免疫球蛋白浓度从5%提升到20%，实现了皮下给药的突破。”12月19日， 国产首款20%浓度皮下注射人免疫球蛋白上市 ，国药集团市场管理部主任张国发表示，生产工艺并不是把原有产品“浓缩一下”那么简单，由于高浓度会导致蛋白分子间的相互作用增强、黏度上升，易造成不稳定，国药天坛蓉生研发团队自研纯化、稳定等工艺，突破蛋白浓缩难题，掌握了过往少数国际头部企业具备的产业化技术。 据介绍，该产品今年6月获得国家药品监督管理局上市许可批准，适用于2岁及以上原发性免疫缺陷病（PID）患者治疗。该产品是 国内首款获批上市的20%浓度皮下注射人免疫球蛋白 ，此前国内临床仅有静脉输注",
+     "source": "东方财富股票",
+     "zh": "浓度20%，国产首款上市！可居家输注"
+    },
+    {
+     "title": "美国副总统万斯演讲遭嘘声，他邀请起哄者上台辩论，并呼吁共和党人：我们不与美国企业站在一起，应与美国人民站在一起",
+     "link": "https://finance.eastmoney.com/news/1959,202612203959829277.html",
+     "pubDate": "Sun, 20 Dec 2026 13:43:35 +0800",
+     "summary": "美国副总统万斯12月9日出席保守派“美国转折点”主办的“美国节”。演讲中，他遭到有组织的嘘声，随后他邀请起哄者上台辩论。 “与其打断这数千人前来聆听的演讲，你为什么不滚上来自己发言呢？”演讲被人打断后，万斯说道。 “哦，我看到那个勇敢的人了……当副总统邀请他畅所欲言时，他突然就没了胆量。”万斯说道。 那位起哄者没有接受万斯提议。 演讲中，万斯敦促共和党人“不要再做美国企业的廉价情人”。“我们不与美国企业站在一起。我们应与美国人民站在一起。”万斯说道。 万斯在演讲中承认共和党中期选举失利，他同时敦促支持者保持信心。 他说：“我会与你们并肩作战，你们也会与我并肩作战，让我们一起拯救这个国家。” （",
+     "source": "东方财富股票",
+     "zh": "美国副总统万斯演讲遭嘘声，他邀请起哄者上台辩论，并呼吁共和党人：我们不与美国企业站在一起，应与美国人民站在一起"
+    },
+    {
+     "title": "慎重出台有收缩效应的增量政策，韩文秀发声",
+     "link": "https://finance.eastmoney.com/news/11261,202612203959828788.html",
+     "pubDate": "Sun, 20 Dec 2026 13:40:33 +0800",
+     "summary": "韩文秀：2026年我国国内生产总值规模和人均水平将迈上新台阶 中央财办分管日常工作的副主任、中央农办主任韩文秀20日在第18届中国经济年会（2026-2027）上表示，“十五五”开局之年，我国发展面临的外部冲击挑战接踵而至，国内改革发展稳定任务艰巨繁重，我国经济稳健前行，动能向新、结构向优态势更趋明显，彰显出强大韧性和活力。经济运行总体平稳、稳中有进。主要经济指标保持在合理区间，经济增长速度位居主要经济体前列，国内生产总值的规模和人均水平将迈上新台阶、实现新突破，我国经济的国际地位持续上升。 韩文秀：慎重出台有收缩效应的增量政策 韩文秀表示，要强化宏观政策取向一致性评估的约束力，全面评估经济政",
+     "source": "东方财富股票",
+     "zh": "慎重出台有收缩效应的增量政策，韩文秀发声"
+    },
+    {
+     "title": "每经热评 | 网络安全“攻防战”已打响，重塑网络信任已迫在眉睫",
+     "link": "https://finance.eastmoney.com/news/11383,202612203959828685.html",
+     "pubDate": "Sun, 20 Dec 2026 13:39:57 +0800",
+     "summary": "每经评论员杜恒峰 12月20日，国家安全部披露了一起 网络安全 事件：攻击者利用网站优化平台Optimizely的注册机制漏洞，向BBC、CNN、汇丰 银行 、Zoom、宜家等 178家机构官网 注入恶意代码。攻击者只需在平台项目自定义代码字段做一次手脚，脚本便经官方CDN分发，域名、证书皆可信。用户在“官网”上复制地址、填写表单、支付时，加密货币收款地址、 银行 卡信息和登录凭据就可能悄然改道或外泄。公开监测显示，事发当日 载荷被改写26次 ，并预置备用链路；链上记录显示，攻击者钱包已收到多笔加密货币。 类似案例已不新鲜。2026年以来，“打穿一个上游平台，危害下游成百上千组织”的攻击明显增",
+     "source": "东方财富股票",
+     "zh": "每经热评 | 网络安全“攻防战”已打响，重塑网络信任已迫在眉睫"
+    },
+    {
      "title": "全球91%股指触发“超卖”信号，历史反弹率达75%！但美银Hartnett仍不买账，聚焦1月初4大观察日",
      "link": "https://wallstreetcn.com/articles/3788527",
      "pubDate": "Sun, 20 Dec 2026 13:33:23 +0800",
@@ -2258,12 +2314,36 @@ window.INDUSTRY_DATA = {
      "zh": "全球91%股指触发“超卖”信号，历史反弹率达75%！但美银Hartnett仍不买账，聚焦1月初4大观察日"
     },
     {
+     "title": "亚太航司利润率将降至0.1% 全球航空盈利进入薄利周期",
+     "link": "https://stock.eastmoney.com/news/11219,202612203959823478.html",
+     "pubDate": "Sun, 20 Dec 2026 13:31:07 +0800",
+     "summary": "11月28日， 国泰航空 A330到达北京首都国际 机场 。路雨轩/摄影 2027年，亚太航空公司的净利润率预计只剩 0.1% ，净利润从41亿美元缩到4亿美元，摊到每名旅客只有0.20美元。这是国际航协近日在日内瓦发布《2027年航空公司利润率承压展望报告》（以下简称《报告》）中交出的数字。全球航空业同期净利润率1.1%，单客净利润2.70美元；亚太已经从盈利滑到盈亏线上。 《报告》还显示，中国GDP增速4%，国内航线还要与 高铁 争客源，但人民币走强、航油价格低于全球基准，有望为中国航司带来利好。 亚太市场航司跌到盈亏线 《报告》称，2026年，亚太航空公司净利润41亿美元，净利润率1.3",
+     "source": "东方财富资讯",
+     "zh": "亚太航司利润率将降至0.1% 全球航空盈利进入薄利周期"
+    },
+    {
      "title": "韩文秀：关注就业结构性矛盾 加强对人工智能就业影响监测应对",
      "link": "http://www.eeo.com.cn/2026/1220/1133363.shtml",
      "pubDate": "Sun, 20 Dec 2026 13:26:10 +0800",
      "summary": "第18届中国经济年会（2026—2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，这次中央经济工作会议将财政、货币、就业三大政策并列，充分体现了党中央高度重视解决群众就业问题，我国将充分发挥中小微企业和服务业吸纳就业的重要作用，同时，加强对人工智能就业影响的监测评估和有效应对。 韩文秀介绍，明年高校毕业生等劳动力供给刚性增长，而市场招聘需求不足，特别是高质量就业...",
      "source": "经济观察网",
      "zh": "韩文秀：关注就业结构性矛盾 加强对人工智能就业影响监测应对"
+    },
+    {
+     "title": "英伟达董事会：恢复黄仁勋职务是因为“别无选择”",
+     "link": "https://stock.eastmoney.com/news/11228,202612203959826935.html",
+     "pubDate": "Sun, 20 Dec 2026 13:14:03 +0800",
+     "summary": "英伟达 董事会称，恢复黄仁勋职务是因为“别无选择”，符合公司和股东最大利益 英伟达 近日致信美国新泽西州民主党参议员布克，说明恢复黄仁勋首席执行官职务是基于现实考量，公司没有明确接替人选，董事会担忧缺少黄仁勋将损害企业发展前景。 据外媒报道，布克此前致函 英伟达 ，要求该公司说明黄仁勋复职，以及英伟达与特朗普政府之间的互动详情。 董事会在回信中表示，黄仁勋11月11日提交辞呈次日，董事会便启动和美国政府的对话。11月12日至16日，董事会先后与国家情报总监克莱顿、财政部长贝森特会谈，内容围绕英伟达在国家安全与经济安全层面的角色。这是董事会首次证实曾与美财政部长接触，且克莱顿与贝森特是主动联系董",
+     "source": "东方财富资讯",
+     "zh": "英伟达董事会：恢复黄仁勋职务是因为“别无选择”"
+    },
+    {
+     "title": "“境外直邮”实为青岛发货？中通快递全面自查自纠 暂停涉事网点国际业务",
+     "link": "https://stock.eastmoney.com/news/11231,202612203959827191.html",
+     "pubDate": "Sun, 20 Dec 2026 13:11:13 +0800",
+     "summary": "12月20日消息，针对央视新闻报道的部分线上女装店“境外直邮”实为青岛发货的问题，中通当天成立专项组，全面自查自纠，并全力配合相关部门调查，坚决维护消费者合法权益。具体举措如下： 停止与涉事商家的全部合作，暂停涉事网点国际业务。 相关国际业务责任人停职接受调查。 对全部跨境寄递业务开展全量排查，确保业务合法合规。 （文章来源：财闻）",
+     "source": "东方财富资讯",
+     "zh": "“境外直邮”实为青岛发货？中通快递全面自查自纠 暂停涉事网点国际业务"
     },
     {
      "title": "Gratitude doesn’t have to be a platitude",
@@ -2296,6 +2376,22 @@ window.INDUSTRY_DATA = {
      "summary": "Quasi-statistical attempt to rate humanity’s chances of surviving an AI apocalypse",
      "source": "Financial Times",
      "zh": "Year in a word: P(doom)"
+    },
+    {
+     "title": "茅台集团：2027年代售模式实施“赛马”机制 配套“超额累进激励”佣金制度",
+     "link": "https://stock.eastmoney.com/news/11215,202612203959826039.html",
+     "pubDate": "Sun, 20 Dec 2026 12:57:25 +0800",
+     "summary": "茅台六省区渠道商座谈会释放重要信号，强化代售模式成效，2027年将实施“赛马”机制。 12月19日，据贵州茅台微信公号，12月16日至18日，茅台集团党委副书记、总经理王莉在广州、郑州分别主持召开茅台酒渠道商座谈会，与来自粤豫鲁京鄂陕六地近300名渠道商代表面对面交流。会议系统解读了贵州茅台酒2027年市场政策，对渠道商关切的市场支持、考核机制、产品投放等问题作出清晰回应。 值得关注的是，对于2027年，会议透露，推动渠道商由“传统购销商”向授权“品牌运营商”转型；进一步强化代售模式成效，将实施 “赛马”机制 ，配套实行 “超额累进激励”佣金制度 。 2027年将实施“赛马”机制 会议认为， ",
+     "source": "东方财富资讯",
+     "zh": "茅台集团：2027年代售模式实施“赛马”机制 配套“超额累进激励”佣金制度"
+    },
+    {
+     "title": "这只长牛股本周南向资金买入居首 10股持股量环比增长超20%",
+     "link": "https://stock.eastmoney.com/news/11134,202612203959823241.html",
+     "pubDate": "Sun, 20 Dec 2026 12:28:22 +0800",
+     "summary": "本周（12月14日至18日），港股市场主要股指涨跌不一，恒生指数累计跌0.99%，恒生科技指数涨0.21%， 恒生中国企业 指数跌0.25%。据证券时报·数据宝统计，本周 南向资金合计净买入114.4亿港元 。 建设银行 获净买入超28亿港元 从本周上榜成交活跃股来看，本周共有18只个股上榜， MINIMAX-W 本周港股通合计买卖总额最高，达到309.35亿港元； 智谱 紧随其后，为276.16亿港元； 腾讯控股 、 中芯国际 、 阿里巴巴 -W、 长飞光纤光缆 本周港股通买卖总额均超过100亿港元。 从成交净买入金额来看，本周上榜的成交活跃股获南向资金买卖不一， 建设银行 获南向资金净买入",
+     "source": "东方财富资讯",
+     "zh": "这只长牛股本周南向资金买入居首 10股持股量环比增长超20%"
     },
     {
      "title": "特斯拉Cybertruck二手价暴涨21%，反超新车售价5000美元以上，马斯克曾感慨“一个时代的结束”",
@@ -2349,7 +2445,7 @@ window.INDUSTRY_DATA = {
      "title": "下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？",
      "link": "https://wallstreetcn.com/articles/3788523",
      "pubDate": "Sun, 20 Dec 2026 11:11:45 +0800",
-     "summary": "12月21日 - 12月27日当周重磅财经事件一览，以下均为北京时间： 美联储12月议息落地后，市场在年末流动性中加速定价。日本央行12月18日加息至1.5%、创1995年以来最高，全球紧缩节奏再进一步。美股在期权到期与逼空行情中震荡，英伟达全周涨约12%、标普半导体指数涨10.92%；高盛衍生品团队称本轮逼空“像熊市反弹”。下周，随着圣诞周交易日缩短、流动性趋薄，通胀读数与政策变量将被放大，定价进入新一轮验证周。 见闻财经日历提醒下周重点关注： 首先，圣诞周流动性收紧，“美联储最爱通胀指标”是核心变量，圣诞行情能开启吗？ 美国11月PCE物价指数12月23日公布，是美联储12月加息后首份通胀",
+     "summary": "12月21日 - 12月27日当周重磅财经事件一览，以下均为北京时间： 美联储12月议息落地后，市场在年末流动性中加速定价。日本央行12月18日加息至1.5%、创1995年以来最高，全球紧缩节奏再进一步。美股在期权到期与逼空行情中震荡，英伟达全周涨约12%、标普半导体指数涨10.92%；高盛衍生品团队称本轮逼空“像熊市反弹”。下周，随着圣诞周交易日缩短、流动性趋薄，通胀读数与政策变量将被放大。 见闻财经日历提醒下周重点关注： 首先，圣诞周流动性收紧，“美联储最爱通胀指标”是核心变量，圣诞行情能开启吗？ 美国11月PCE物价指数12月23日公布，是美联储12月加息后首份通胀读数。三季度实际GDP",
      "source": "华尔街见闻",
      "zh": "下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？"
     },
@@ -2392,102 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Key deals this week: Endeavour Silver, CGI, AstraZeneca, GSK, and more"
-    },
-    {
-     "title": "99%的人还活在过去！硅谷大佬长文刷屏“2027 AI10倍加速！”马斯克赞同",
-     "link": "https://wallstreetcn.com/articles/3788519",
-     "pubDate": "Sun, 20 Dec 2026 09:47:30 +0800",
-     "summary": "一篇预测2027年AI能力将再次跃升十倍的长文，正在硅谷科技圈快速扩散。 近日，硅谷知名投资人、连续创业者Elad Gil近日发布博文《AI 10X in 2027》。他判断，AI能力在指数增长，但人类对AI的认知和应用还停留在线性速度，这道落差到2027年只会更宽。按他的估计，前沿AI实验室领先旧金山湾区其他AI公司约半年，旧金山湾区AI公司又领先其他科技公司约半年，而科技行业整体比普通大众早至少一年。 金钱正在直接转化为智能 ，买Token就能驱动智能体完成人类团队才能完成的工作，大规模资本将在更多行业加速聚合与扩张。 Elad Gil提出，同样生活在2027年的人类，实际上可能处于三个完",
-     "source": "华尔街见闻",
-     "zh": "99%的人还活在过去！硅谷大佬长文刷屏“2027 AI10倍加速！”马斯克赞同"
-    },
-    {
-     "title": "Senate passes farm bill allowing year-round E15 gasoline; Trump says he will sign",
-     "link": "https://seekingalpha.com/news/4684807-senate-passes-farm-bill-allowing-year-round-e15-gasoline-trump-says-he-will-sign?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 19 Dec 2026 20:25:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Senate passes farm bill allowing year-round E15 gasoline; Trump says he will sign"
-    },
-    {
-     "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-     "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 23:00:00 GMT",
-     "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
-     "source": "MarketWatch",
-     "zh": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?"
-    },
-    {
-     "title": "China cancels Dune premieres over costume inspired by Dalai Lama",
-     "link": "https://seekingalpha.com/news/4684849-china-cancels-dune-premieres-costume-inspired-dalai-lama?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 19 Dec 2026 17:49:33 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "China cancels Dune premieres over costume inspired by Dalai Lama"
-    },
-    {
-     "title": "Trump's decision to start Iran war to be probed by Senate Democrats",
-     "link": "https://seekingalpha.com/news/4684848-trumps-decision-start-iran-war-probed-by-senate-democrats?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 19 Dec 2026 17:14:48 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Trump's decision to start Iran war to be probed by Senate Democrats"
-    },
-    {
-     "title": "Vance booed by Republican activists as 2028 shadow campaign heats up",
-     "link": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
-     "pubDate": "Sat, 19 Dec 2026 22:08:57 GMT",
-     "summary": "Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs",
-     "source": "Financial Times",
-     "zh": "Vance booed by Republican activists as 2028 shadow campaign heats up"
-    },
-    {
-     "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-     "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 22:00:00 GMT",
-     "summary": "“He’s promised to pay me back in full by the end of March.”",
-     "source": "MarketWatch",
-     "zh": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
-    },
-    {
-     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-     "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 22:00:00 GMT",
-     "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-     "source": "MarketWatch",
-     "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
-    },
-    {
-     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 21:30:00 GMT",
-     "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
-     "source": "MarketWatch",
-     "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
-    },
-    {
-     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-     "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 20:15:00 GMT",
-     "summary": "“I cannot get my head around spending.”",
-     "source": "MarketWatch",
-     "zh": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
-    },
-    {
-     "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
-     "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 20:00:00 GMT",
-     "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
-     "source": "MarketWatch",
-     "zh": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine."
-    },
-    {
-     "title": "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here’s what may be on the table",
-     "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-     "pubDate": "Sat, 19 Dec 2026 14:30:01 GMT",
-     "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
-     "source": "CNBC",
-     "zh": "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here’s what may be on the table"
     }
    ]
   },

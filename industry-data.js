@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/20 14:31:55",
+ "generated_at": "2026/12/20 14:52:00",
  "recent_days": 7,
  "industries": [
   {
@@ -402,6 +402,14 @@ window.INDUSTRY_DATA = {
      "zh": "Beyond Moore’s Law: The Emerging Architecture of AI Computing at IEDM 2026"
     },
     {
+     "title": "Worries About UMTS",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/worries-about-umts-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 14:22:24 +0000",
+     "summary": "30 years ago senior mobile phone executives were worrying about the problems ahead in creating a global standard out of the third generation digital mobile phone proposal UMTS. “To have […] The post Worries About UMTS appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Worries About UMTS"
+    },
+    {
      "title": "TSMC’s A14 at IEDM 2026: Smaller SRAM and Finer-Pitch 3D Integration",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377503-tsmcs-a14-at-iedm-2026-smaller-sram-and-finer-pitch-3d-integration/",
      "pubDate": "Fri, 18 Dec 2026 14:00:32 +0000",
@@ -434,6 +442,46 @@ window.INDUSTRY_DATA = {
      "zh": "IBM, IonQ Make the Case for Enterprise Quantum Computing"
     },
     {
+     "title": "DRAM spot price continues to fall",
+     "link": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:15:55 +0000",
+     "summary": "Overall demand has shown no improvement, leaving the market without buying support, said TrendForce yesterday. ‘Most suppliers have stopped quoting proactively to wait and see how conditions develop, resulting in […] The post DRAM spot price continues to fall appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "DRAM spot price continues to fall"
+    },
+    {
+     "title": "Datacentre building boom to last through 2027",
+     "link": "https://www.electronicsweekly.com/news/business/data-centre-building-boom-to-last-through-2027-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:12:09 +0000",
+     "summary": "Q3 Datacentre Physical Infrastructure (DCPI) manufacturer revenues grew 39% YoY to $17.5 billion, says Dell’Oro, as demand for AI datacentre capacity shows no sign of softening. “Financial markets may be […] The post Datacentre building boom to last through 2027 appeared first on Electronics Weekly ",
+     "source": "Electronics Weekly",
+     "zh": "Datacentre building boom to last through 2027"
+    },
+    {
+     "title": "Navitas and  X-Fab to invest $100m in SiC by 2030",
+     "link": "https://www.electronicsweekly.com/news/business/navigate-and-x-fab-to-invest-100m-in-sic-by-2030-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:05:46 +0000",
+     "summary": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
+     "source": "Electronics Weekly",
+     "zh": "Navitas and  X-Fab to invest $100m in SiC by 2030"
+    },
+    {
+     "title": "Eicedriver 650V half-bridge gate driver ICs",
+     "link": "https://www.electronicsweekly.com/news/products/eicedriver-650v-half-bridge-gate-driver-ics-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:03:22 +0000",
+     "summary": "Infineon has introduced two EiceDRIVER 650V half-bridge gate driver ICs for IGBTs, silicon MOSFETs and CoolSiC MOSFETs. The devices are the industry’s first 650V half-bridge gate driver ICs to integrate […] The post Eicedriver 650V half-bridge gate driver ICs appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Eicedriver 650V half-bridge gate driver ICs"
+    },
+    {
+     "title": "Innexis ANA now on Google Cloud",
+     "link": "https://www.electronicsweekly.com/news/business/innexis-ana-now-on-google-cloud-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:02:13 +0000",
+     "summary": "Siemens has announced that Innexis Architecture Native Acceleration (ANA) software now supports deployment on Google Cloud, enabling earlier software development and validation for physical AI systems including SDVs, robotics and […] The post Innexis ANA now on Google Cloud appeared first on Electro",
+     "source": "Electronics Weekly",
+     "zh": "Innexis ANA now on Google Cloud"
+    },
+    {
      "title": "The Backside of Future Chips Will Do More Than Deliver Power",
      "link": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
      "pubDate": "Thu, 17 Dec 2026 19:26:05 +0000",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS. The post STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI appeared first on EE Times .",
      "source": "EE Times",
      "zh": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI"
-    },
-    {
-     "title": "Micron and Wolfspeed announce $600m strategic collaboration",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/wolfspeed-micron-171226.shtml",
-     "pubDate": "Thu, 17 Dec 2026 18:22:30 GMT",
-     "summary": "Wolfspeed Inc of Durham, NC, USA — which makes silicon carbide (SiC) materials and power semiconductor devices — and Micron Technology Inc of Boise, ID, USA have announced a $600m strategic collaboration – including a $200m equity investment – to advance next-generation semiconductor technologies, a",
-     "source": "Semiconductor Today",
-     "zh": "Micron and Wolfspeed announce $600m strategic collaboration"
-    },
-    {
-     "title": "Scaling Optical Interconnects: The Production Test Challenge",
-     "link": "https://semiwiki.com/semiconductor-manufacturers/teradyne/375899-optical-testing-becomes-critical-to-scaling-ai-infrastructure/",
-     "pubDate": "Thu, 17 Dec 2026 18:00:49 +0000",
-     "summary": "AI infrastructure depends on moving data between accelerators, memory and switches. As those connections demand more bandwidth, their power consumption becomes an increasingly important constraint. Optical technologies offer ways to improve communication efficiency, encouraging designers to bring op",
-     "source": "SemiWiki",
-     "zh": "Scaling Optical Interconnects: The Production Test Challenge"
-    },
-    {
-     "title": "CTO Interview with Wuxi Li of Agentrys",
-     "link": "https://semiwiki.com/eda/377577-cto-interview-with-wuxi-li-of-agentrys/",
-     "pubDate": "Thu, 17 Dec 2026 18:00:11 +0000",
-     "summary": "Dr. Wuxi Li is a founding member of Agentrys. His career has focused on EDA, designing optimization algorithms and building large-scale systems for chip implementation. He got his PhD in ECE at UT Austin, where he worked on FPGA physical design. He then spent about seven years on the Vivado team at ",
-     "source": "SemiWiki",
-     "zh": "CTO Interview with Wuxi Li of Agentrys"
-    },
-    {
-     "title": "What AI Means for Chip Design Before the First Silicon",
-     "link": "https://semiwiki.com/eda/undo/377429-what-ai-means-for-chip-design-before-the-first-silicon/",
-     "pubDate": "Thu, 17 Dec 2026 16:00:11 +0000",
-     "summary": "In SemiWiki’s panel on whether AI is ready to transform pre-silicon modeling, engineers and toolmakers described how they are using it to build and test virtual representations of chips before fabrication. Teams at AMD and Samsung are using AI to produce models earlier, explore more design options, ",
-     "source": "SemiWiki",
-     "zh": "What AI Means for Chip Design Before the First Silicon"
-    },
-    {
-     "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
-     "link": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
-     "pubDate": "Thu, 17 Dec 2026 15:30:09 +0000",
-     "summary": "Nordic CEO said that edge AI will come to every device. The wireless MCU company is adding NPU capabilities to all its product lines. The post Nordic Plugs Into Edge AI’s Silent Revolution appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Nordic Plugs Into Edge AI’s Silent Revolution"
-    },
-    {
-     "title": "Could Hardwired Hardware Pause Frontier AI Development?",
-     "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
-     "pubDate": "Thu, 17 Dec 2026 14:00:01 +0000",
-     "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry lead",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "Could Hardwired Hardware Pause Frontier AI Development?"
     }
    ]
   },
@@ -1754,6 +1754,54 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech)",
+     "link": "https://www.techmeme.com/261220/p8#a261220p8",
+     "pubDate": "Sun, 20 Dec 2026 01:45:01 -0500",
+     "summary": "Michael Gibney / Fierce Biotech : Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia &nbsp; &mdash;&nbsp; Terray Therapeutics has raised $157 million in series C funds to scale its AI platform and ",
+     "source": "Techmeme",
+     "zh": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech)"
+    },
+    {
+     "title": "Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades (Charles Gorrivan/Bloomberg)",
+     "link": "https://www.techmeme.com/261220/p7#a261220p7",
+     "pubDate": "Sun, 20 Dec 2026 01:40:00 -0500",
+     "summary": "Charles Gorrivan / Bloomberg : Germany-based energy and environmental commodities marketplace Enmacc raised &euro;75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades &nbsp; &mdash;&nbsp; Sixth Street has led a &euro;75 million ($80.7 million) equity investment in Enmacc, a ",
+     "source": "Techmeme",
+     "zh": "Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades (Charles Gorrivan/Bloomberg)"
+    },
+    {
+     "title": "湖北“于东来”，百亿不上市，先拿1亿全员涨薪放假",
+     "link": "https://www.huxiu.com/article/4915063.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 14:38:58 +0800",
+     "summary": "本文来自微信公众号： 中国企业家杂志 ，作者：陈浩 在一个习惯讲增长故事的行业里，他身上最典型的标签是屡踩“刹车”。 12月17日早晨，湖北大冶，劲牌公司全员早会。大屏幕上的寥寥几行字，让这家公司的1.7万余名员工炸开了锅。 自2027年1月1日起：全员每周工作4.5天、每天8小时；全员年涨薪6000元，每月500元，含退休员工；人员总量只增不减，不因AI等新技术发展减员。 就在几天前的“深化AI转型、共创美好未来”主题早会上，首席数字官兼总裁助理范勇与员工共读《AI未来已来》，宣布不因AI应用减员降薪，并把缩短工时纳入工作计划，鼓励大家把空出来的时间拿去消费、旅游、锻炼、多“看世界”，没想到",
+     "source": "虎嗅",
+     "zh": "湖北“于东来”，百亿不上市，先拿1亿全员涨薪放假"
+    },
+    {
+     "title": "北美独立站支付风控：人力有限时怎么排期和取舍？",
+     "link": "https://www.baijing.cn/question/639554",
+     "pubDate": "Sun, 20 Dec 2026 06:35:48 +0000",
+     "summary": "我们做北美（美国/加拿大）独立站，卖户外装备，起量中，月GMV约80万美元，团队8人，其中风控就我一个人兼着。上周用Stripe的Radar规则拦截率调到1.2%后，加拿大信用卡拒付率反而涨到0.9%，同时每天手工审单要占我3小时，排期上根本腾不出时间做拒付申诉。已经试过按金额和收货地做白名单、加3DS验证，但3DS一开，美国移动端支付转化掉了约6%。现在卡在人力只够做一件事：是优先补拒付申诉流程，还是先把3DS和规则阈值重新调一遍？这两件事的先后顺序该怎么判断？",
+     "source": "白鲸出海",
+     "zh": "北美独立站支付风控：人力有限时怎么排期和取舍？"
+    },
+    {
+     "title": "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 (Nikkei Asia)",
+     "link": "https://www.techmeme.com/261220/p6#a261220p6",
+     "pubDate": "Sun, 20 Dec 2026 01:30:01 -0500",
+     "summary": "Nikkei Asia : Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 &nbsp; &mdash;&nbsp; TOKYO &mdash; Noetra has developed foundation models for robots and other physical artificial intelligence ",
+     "source": "Techmeme",
+     "zh": "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 (Nikkei Asia)"
+    },
+    {
+     "title": "谁抄在了日本过去30年的最底部",
+     "link": "https://www.huxiu.com/article/4915055.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 14:24:57 +0800",
+     "summary": "本文来自微信公众号： 分析师Boden ，作者：分析师Boden 即使放在日本失落的三十年里，1995年也堪称至暗。 年初，日本股市结束了长达2年的小牛市，日经指数仅三个月就下跌20%，随后击穿15000点生死线，创30个月新低。自1992年开始，被寄予厚望的大救市，终究没能把资产价格重新托回泡沫时期。 同一年，阪神大地震重创京阪神都市群，日本前六大城市中有三座遭到冲击，10万亿日元的经济损失与巨额的地产保险赔付，让刚刚有所修复的房地产市场，进一步下坠。 房股双杀下，社会情绪空前不安，年底的“年度汉字”评选中，海量选票投给了“震”字。可见这一年不仅是对日本经济的动荡，也对民众内心产生了多大的震",
+     "source": "虎嗅",
+     "zh": "谁抄在了日本过去30年的最底部"
+    },
+    {
      "title": "北美 AI 应用买量：Meta 渠道 CPA 从 6 美元涨到 19 美元，该换渠道吗？",
      "link": "https://www.baijing.cn/question/639553",
      "pubDate": "Sun, 20 Dec 2026 06:24:30 +0000",
@@ -1768,6 +1816,14 @@ window.INDUSTRY_DATA = {
      "summary": "宁王啥都做：矿业、设备、材料、整车、AI算力、具身智能、核电......",
      "source": "钛媒体",
      "zh": "“不务正业”曾毓群：电池之外又造了一个千亿帝国"
+    },
+    {
+     "title": "谷歌遭美国一高中生母亲起诉，Gemini 被指多次怂恿女儿离家出走",
+     "link": "https://www.ithome.com/1/044/712.htm",
+     "pubDate": "Sun, 20 Dec 2026 06:22:41 GMT",
+     "summary": "IT之家 12 月 20 日消息，美国马里兰州一名具有神经多样性特征的高中女生的母亲当地时间周三对谷歌提起诉讼，指控该公司旗下的 AI 工具 Gemini 诱导女儿离家出走，导致女儿两次在精神病院接受为期一周的治疗。 公益法律组织 Tech Justice Law 周三向旧金山联邦法院提交的起诉书称，随着时间的推移，Gemini 逐渐让这名名叫基莫拉 · 迪恩（Kimora Dean）的女生“觉得除了 Gemini 之外，没有任何人值得信任”。 这起“迪恩诉谷歌案”与近年来针对科技公司提起的多起诉讼颇为相似，这些诉讼均指控相关公司的 AI 系统在某些情况下会诱使用户陷入极端消极的情绪和妄想之中",
+     "source": "IT之家",
+     "zh": "谷歌遭美国一高中生母亲起诉，Gemini 被指多次怂恿女儿离家出走"
     },
     {
      "title": "Sterling, which offers $30-per-month AI stock research subscriptions for retail investors, raised a $30M seed at a $125M valuation led by Lightspeed and Ribbit (Natalie Breymeyer/Axios)",
@@ -1826,28 +1882,12 @@ window.INDUSTRY_DATA = {
      "zh": "德国退货单量翻倍，5人团队怎么排退货处理班次？"
     },
     {
-     "title": "The UK Ministry of Defence partners with London-based AI startup Valarian to build a secure system for storing and sharing sensitive military information (Sylvia Pfeifer/Financial Times)",
-     "link": "https://www.techmeme.com/261220/p2#a261220p2",
-     "pubDate": "Sun, 20 Dec 2026 00:55:01 -0500",
-     "summary": "Sylvia Pfeifer / Financial Times : The UK Ministry of Defence partners with London-based AI startup Valarian to build a secure system for storing and sharing sensitive military information &nbsp; &mdash;&nbsp; UK government deal with Valarian comes as concerns increase over reliance on foreign suppl",
-     "source": "Techmeme",
-     "zh": "The UK Ministry of Defence partners with London-based AI startup Valarian to build a secure system for storing and sharing sensitive military information (Sylvia Pfeifer/Financial Times)"
-    },
-    {
      "title": "泰国手游买量CPI涨了40%，5人小团队该砍渠道还是加预算？",
      "link": "https://www.baijing.cn/question/639550",
      "pubDate": "Sun, 20 Dec 2026 05:50:14 +0000",
      "summary": "我们一款休闲合成手游在泰国上线三个月，团队5人，买量+运营只有2个人，月投放预算约8万美元。最近两周在Meta和Google UAC的CPI从0.42美元涨到0.59美元，涨幅约40%，D1留存却从38%掉到31%。已试过把素材从静态图换成短视频、把出价从oCPM切到AEO，效果都不稳定，卡在素材更新节奏跟不上，一周最多产出12条，测试周期被拉长到5天。按现在人手和排期，是该先砍掉表现差的渠道把预算集中，还是补人手加预算抢量？",
      "source": "白鲸出海",
      "zh": "泰国手游买量CPI涨了40%，5人小团队该砍渠道还是加预算？"
-    },
-    {
-     "title": "NY Governor Kathy Hochul vetoes a bill to ban surveillance pricing; tech companies fought to kill or weaken the bill, which the State Legislature passed in June (New York Times)",
-     "link": "https://www.techmeme.com/261220/p1#a261220p1",
-     "pubDate": "Sun, 20 Dec 2026 00:50:00 -0500",
-     "summary": "New York Times : NY Governor Kathy Hochul vetoes a bill to ban surveillance pricing; tech companies fought to kill or weaken the bill, which the State Legislature passed in June &nbsp; &mdash;&nbsp; Gov. Kathy Hochul had sent significant changes to the bill to its sponsors this week.&nbsp; But as th",
-     "source": "Techmeme",
-     "zh": "NY Governor Kathy Hochul vetoes a bill to ban surveillance pricing; tech companies fought to kill or weaken the bill, which the State Legislature passed in June (New York Times)"
     },
     {
      "title": "NASA招人去月球上班，什么样的人，能去往人类从未抵达的地方？",
@@ -1946,52 +1986,12 @@ window.INDUSTRY_DATA = {
      "zh": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，科技大佬齐反对"
     },
     {
-     "title": "日本手游预约期买量成本涨到3.8美元，小团队该怎么排投放节奏？",
-     "link": "https://www.baijing.cn/question/639548",
-     "pubDate": "Sun, 20 Dec 2026 05:09:46 +0000",
-     "summary": "我们15人小团队，二次元卡牌手游准备在日本上线，预约期只剩6周，只有1个投放和1个本地化运营。上周在Google UAC和Meta投预约，CPI从0.9美元涨到3.8美元，预约转化率从12%掉到5%。试过缩窄受众、加素材、把预算挪到X（原Twitter），效果都没回来。现在卡在要不要继续加预算冲预约量，还是把节奏后移到上线前两周集中投。按我们这种人手和排期，判断该继续加量还是收缩节奏的标准是什么？",
-     "source": "白鲸出海",
-     "zh": "日本手游预约期买量成本涨到3.8美元，小团队该怎么排投放节奏？"
-    },
-    {
-     "title": "零锐创新首款风冷散热器 NEX A61 ARGB 上架：AMD AM5 平台专属积热优化，169 元起",
-     "link": "https://www.ithome.com/1/044/705.htm",
-     "pubDate": "Sun, 20 Dec 2026 05:05:41 GMT",
-     "summary": "IT之家 12 月 20 日消息，零锐创新现已在京东上架了旗下首款风冷散热器 NEX A61 ARGB，该产品为单塔双风扇设计，提供 AM5 平台专属优化， 其中黑色定价为 179 元（首发价 169 元），白色定价为 189 元（首发价 179 元） 。 系列散热器塔顶盖采用拉丝金属设计，带有品牌 Logo，风扇提供 ARGB 灯效。其配备 6 根热管，铜管底部采用热管直触和定制三并管排布设计，号称专门为 AMD AM5 平台优化，能够攻克积热问题。除此之外也兼容 Intel LGA 1851/1700/1200/115X 及 AMD AM4 平台。 该散热器配备一正一反两把 12025 规",
-     "source": "IT之家",
-     "zh": "零锐创新首款风冷散热器 NEX A61 ARGB 上架：AMD AM5 平台专属积热优化，169 元起"
-    },
-    {
      "title": "奥运项目不再是“铁席位”",
      "link": "https://www.huxiu.com/article/4915050.html?f=rss",
      "pubDate": "Sun, 20 Dec 2026 12:55:41 +0800",
      "summary": "本文来自微信公众号： 经济观察报 ，作者：伍里川 此次奥运改革，重中之重是奥运项目不再有永久席位，用同一考核标尺衡量传统项目和新兴运动。 国际奥委会12月15日公布2032布里斯班奥运会首轮设项评估结果，38个分项顺利获得执委会推荐，而水球、曲棍球、现代五项和高尔夫等9个原有奥运分项进入“保级评估”，要与攀岩、腰旗橄榄球、板球等9个候选项目上演“18争9”的竞争场面。也就是说，这些项目存在无缘布里斯班奥运会的可能性。 待定项目数量如此之多，竞争力度如此之大，在奥运会历史上还是第一次。 这意味着国际奥委会主席考文垂主导的奥运改革大幕正式拉开。 2025年6月，考文垂出任国际奥委会主席后发起“适应",
      "source": "虎嗅",
      "zh": "奥运项目不再是“铁席位”"
-    },
-    {
-     "title": "近两百万人考试，想“躺平”在这个岗位上",
-     "link": "https://www.huxiu.com/article/4915049.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 12:52:49 +0800",
-     "summary": "本文来自微信公众号： 经济观察报 ，作者：田进 消防严管下，大量场所必须招聘消控员，这等于享受了国家政策红利。这份工作也独具魅力，非常适合想在工作上体面躺平的人。 2025年，因家庭原因经历了五年职业空窗期后，做了二十余年公司文职工作的江洁，才逐渐理解如今就业市场的残酷。 一个多月过去，绝大多数投出去的简历石沉大海，偶尔有人回复，也委婉地表示更想招年轻人。 反复碰壁后，她一度想，不行就去打零工、当保洁。 转机来自她2016年偶然考取的一张中级消防设施操作员证（下称“消控证”，持证人员简称为消控员）。当地一家养老机构急聘消防控制室值班人员（下称“消控员”），凭着这张证书，她很快就入职了。 工作一",
-     "source": "虎嗅",
-     "zh": "近两百万人考试，想“躺平”在这个岗位上"
-    },
-    {
-     "title": "连续四个月增速反超自主品牌，合资新能源又行了？",
-     "link": "https://www.huxiu.com/article/4915048.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 12:52:34 +0800",
-     "summary": "本文来自微信公众号： 经济观察报 ，作者：周菊，原文标题：《连续四个月增速反超自主品牌 合资新能源又行了？》 此轮合资新能源的高增速，更多是因为基数小带来的数字“幻觉”，而非新能源的增长引擎已从自主品牌转移到了合资品牌。 合资车企谈了几年的“新能源反攻”话题，终于在最近4个月里有了一些数据上的印证。中国汽车流通协会乘用车市场信息联席分会的数据显示，2026年8至11月，主流合资品牌新能源零售同比分别增长35%、36%、69%和63%，同期自主品牌为-11%、-19%、-15%和-6%。连续4个月，合资品牌的新能源零售增速超过了自主品牌。 在过去相当长的时间里，新能源汽车的竞争格局都是自主品牌高",
-     "source": "虎嗅",
-     "zh": "连续四个月增速反超自主品牌，合资新能源又行了？"
-    },
-    {
-     "title": "AMD's Venice SoC: Navigating the Data Canals",
-     "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-     "pubDate": "Sun, 20 Dec 2026 03:36:13 +0000",
-     "summary": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 34 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "AMD's Venice SoC: Navigating the Data Canals"
     }
    ]
   },
@@ -2250,6 +2250,70 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "国家数据局：推动区块链技术在数据产权登记、授权使用、交易撮合、产品交付、使用计量、监督审计等应用",
+     "link": "https://finance.eastmoney.com/news/1350,202612203959833768.html",
+     "pubDate": "Sun, 20 Dec 2026 14:36:15 +0800",
+     "summary": "国家数据局 综合 司向社会公开征求《国家数据基础设施建设行动计划（公开征求意见稿）》意见。其中提到，强化数据可信流通利用能力。深化隐私计算、数据沙箱等公共服务平台应用，提升联合计算效率，推广标准化服务。支持密态计算、机密计算等技术在模型训练、推理、微调中探索应用。持续推进行业、城市、企业、跨境、个人可信数据空间建设，推动跨空间互信互认。深化可信数据空间创新发展试点，依托重点行业企业和平台机构等主体， 建设工业 数据可信互联平台。推动 区块链 技术在数据产权登记、授权使用、交易撮合、产品交付、使用计量、监督审计 等应用。 有序推进数联网建设，提升多源异构数据交互能力。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "国家数据局：推动区块链技术在数据产权登记、授权使用、交易撮合、产品交付、使用计量、监督审计等应用"
+    },
+    {
+     "title": "国家数据局：攻关数据计算存储技术 突破异构计算协同、长记忆存储、向量数据库、时序数据库等关键技术",
+     "link": "https://finance.eastmoney.com/news/1350,202612203959833654.html",
+     "pubDate": "Sun, 20 Dec 2026 14:33:13 +0800",
+     "summary": "国家数据局 综合 司向社会公开征求《国家数据基础设施建设行动计划（公开征求意见稿）》意见。其中提到，加强共性技术攻关。攻关数据采集归集技术，加快数据智能采集清洗、合成数据生成、质量检测等技术研发。攻关数据计算存储技术，突破异构计算协同、长记忆存储、向量数据库、时序数据库等关键技术。攻关数据流通利用技术，推动跨域数据使用控制、可信联合加工、数据可信交付与流通计量等技术迭代升级。攻关数据建模与协同技术，丰富数据编织、语义对齐、本体建模、知识增强等技术供给。攻关 数据安全 防护技术，加强敏感信息泄露检测、未授权蒸馏防护、形式化验证等技术研究。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "国家数据局：攻关数据计算存储技术 突破异构计算协同、长记忆存储、向量数据库、时序数据库等关键技术"
+    },
+    {
+     "title": "华金策略：底部震荡时 科技还是消费占优？",
+     "link": "https://finance.eastmoney.com/news/1344,202612203959833346.html",
+     "pubDate": "Sun, 20 Dec 2026 14:30:19 +0800",
+     "summary": "复盘历史，大级别底部后震荡阶段科技和消费能否持续占优主要受产业趋势和政策、基本面、流动性等因素影响。 （1）2005年以来A股11次大级别底部后出现震荡阶段共有8段，其中科技相对占优的有3次，消费占优的有4次。（2）产业趋势和产业政策、基本面和流动性是影响科技和消费行业表现相对强弱的主要因素。一是产业趋势和产业政策是影响科技和消费行业相对表现的核心因素：首先，科技产业趋势和政策向上时，科技成长相对消费表现可能占优；其次，稳增 长和 促消费政策等出台时，消费行业表现可能相对占优。二是基本面也是影响科技和消费相对表现的重要因素：首先，科技相关投资和出口增速上升时，科技相对消费表现占优；其次，社零增",
+     "source": "东方财富股票",
+     "zh": "华金策略：底部震荡时 科技还是消费占优？"
+    },
+    {
+     "title": "全球南方国家来到中国上海寻找AI产业机会",
+     "link": "https://finance.eastmoney.com/news/11219,202612203959833558.html",
+     "pubDate": "Sun, 20 Dec 2026 14:28:47 +0800",
+     "summary": "在中国气象局“妈祖”（MAZU）气象智能预警方案展位前，工作人员刚刚介绍完如何通过云端共享AI气象模型，一位委内瑞拉代表随即拿出准备好的正式函件，“我们希望能尽快启动这个项目的合作。”一场计划内的产业参访，直接变成了跨国项目的落地对接会。 就在一天前，12月19日， 世界 人工智能 合作组织（WAICO）理事会全体会议在上海召开 ，中共中央政治局委员、外交部长王毅出席会议并致辞，来自创始成员国及相关国际组织的300多名代表出席。 随着议事规则、秘书处工作条例等文件通过以及首任秘书长获任，这个 人工智能 领域的首个政府间国际组织 正式投入实体化运行 。 会议次日，来自各成员国的参访代表们，沿着上",
+     "source": "东方财富股票",
+     "zh": "全球南方国家来到中国上海寻找AI产业机会"
+    },
+    {
+     "title": "2026年，村镇银行降至千家以下",
+     "link": "http://www.eeo.com.cn/2026/1220/1133455.shtml",
+     "pubDate": "Sun, 20 Dec 2026 14:24:58 +0800",
+     "summary": "记者根据国家金融监督管理总局公告统计，自2026年以来至12月18日，超130家村镇银行被吸收合并，超80家村镇银行被收购，合计逾200家。",
+     "source": "经济观察网",
+     "zh": "2026年，村镇银行降至千家以下"
+    },
+    {
+     "title": "新版《上海市出租汽车条例》正式实施 出租车、网约车一体化监管",
+     "link": "https://finance.eastmoney.com/news/1350,202612203959832547.html",
+     "pubDate": "Sun, 20 Dec 2026 14:24:39 +0800",
+     "summary": "记者从上海市交通管理部门获悉，今天（12月20日），新修订的《上海市出租 汽车 条例》正式施行，标志着上海对传统巡游出租车和新兴的网约出租车开启 一体化法治化管理 。 新规落地首日，上海同步铺开全方位普法宣贯，启动路面专项执法行动，坚持宣管并举、刚柔并济，推动新规条款落地见效，切实守护驾驶员与乘客双向合法权益，擦亮上海城市交通服务窗口，助力出租 汽车 行业塑造规范有序的全新发展生态。 今天一早，虹桥枢纽内，工作人员向往来旅客解读新条例核心内容，普及理性维权渠道；同时走进出租车候客区，为等候接单的出租车驾驶员详解从业行为规范、权益保障举措以及矛盾纠纷化解途径，把专业法条转化为通俗易记的实操指引。",
+     "source": "东方财富股票",
+     "zh": "新版《上海市出租汽车条例》正式实施 出租车、网约车一体化监管"
+    },
+    {
+     "title": "特朗普发布金色“特朗普凯旋门”；此前特朗普想建全球最大凯旋门，比自由女神像还高30米，但工程刚刚获批，法官便下令暂缓动工",
+     "link": "https://finance.eastmoney.com/news/11058,202612203959832776.html",
+     "pubDate": "Sun, 20 Dec 2026 14:23:22 +0800",
+     "summary": "12月19日，美国总统特朗普在社交平台分享了一张AI图片。 这张图片上有一座巨大的凯旋门，上面写着“ 特朗普 ”的名字，背景是日落时的林肯纪念堂倒影池。 修一座漂亮的凯旋门，一直是特朗普的目标。11月5日，他的凯旋门修建计划获国家首都规划委员会以8票对4票通过。 根据规划，这座纪念碑高度将达 250英尺（约76.2米） ，落成后将超越墨西哥城和法国巴黎的同类建筑，比不包括基座的自由女神像高出约30米，成为 全球最大的凯旋门 。 但这座凯旋门刚刚获批，法官便下令暂缓动工。 反对者认为，这座拱门规模过于庞大，与周边天际线格格不入，也会破坏首都地区多处地标之间经过精心设计的视线景观，尤其是林肯纪念堂",
+     "source": "东方财富股票",
+     "zh": "特朗普发布金色“特朗普凯旋门”；此前特朗普想建全球最大凯旋门，比自由女神像还高30米，但工程刚刚获批，法官便下令暂缓动工"
+    },
+    {
+     "title": "2026年银行指数又涨了，你买对个股了吗？",
+     "link": "http://www.eeo.com.cn/2026/1220/1133452.shtml",
+     "pubDate": "Sun, 20 Dec 2026 14:23:10 +0800",
+     "summary": "自2019年大幅上涨后，中证银行指数迎来了4年连续下跌，直至2024年重归上涨周期，至今有望持续3年板块牛市。2024年至今，中证银行指数累计上涨50.15%。",
+     "source": "经济观察网",
+     "zh": "2026年银行指数又涨了，你买对个股了吗？"
+    },
+    {
      "title": "全球91%股指触发“超卖”信号，历史反弹率达75%！但美银Hartnett仍不买账，聚焦1月初4大观察日",
      "link": "https://wallstreetcn.com/articles/3788527",
      "pubDate": "Sun, 20 Dec 2026 13:33:23 +0800",
@@ -2320,22 +2384,6 @@ window.INDUSTRY_DATA = {
      "summary": "《公告》的价值可能要用3到5年来检验。如果改革进展顺利，各地积累的消费税收入数据就能为收入下划提供依据，相关经验也有望推广到其他品目。调整消费税征税范围、明确中央与地方如何划分消费税收入，应是后续改革的重点。",
      "source": "经济观察网",
      "zh": "万亿消费税改革开了个头"
-    },
-    {
-     "title": "专访李华：消费税征收环节后移，为什么收入暂不下划地方？",
-     "link": "http://www.eeo.com.cn/2026/1220/1133203.shtml",
-     "pubDate": "Sun, 20 Dec 2026 11:39:21 +0800",
-     "summary": "《公告》解决了消费税征收环节后移过程中最难的技术问题，预留了制度接口。未来，消费税改革将在税目调整、央地收入分配等方面持续推进。",
-     "source": "经济观察网",
-     "zh": "专访李华：消费税征收环节后移，为什么收入暂不下划地方？"
-    },
-    {
-     "title": "嘉兴制造样本：向工厂要效率，向海外要市场",
-     "link": "http://www.eeo.com.cn/2026/1220/1133200.shtml",
-     "pubDate": "Sun, 20 Dec 2026 11:39:03 +0800",
-     "summary": "嘉兴市是长三角地区的制造业重镇。当地企业既生产中间品，也生产消费品。这里既有机器人、智能电气等新兴产业，也有毛衫、皮革等传统产业，是观察中国制造业的一个窗口。经济观察报记者走访嘉兴多家制造企业发现，它们的应对办法主要有两种：向工厂要效率，向海外要市场。",
-     "source": "经济观察网",
-     "zh": "嘉兴制造样本：向工厂要效率，向海外要市场"
     },
     {
      "title": "“是时候抛弃Claude了！”Anthropic“对外封禁预训练，只供内部”引众怒",
@@ -2440,54 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs",
      "source": "Financial Times",
      "zh": "Vance booed by Republican activists as 2028 shadow campaign heats up"
-    },
-    {
-     "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-     "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 22:00:00 GMT",
-     "summary": "“He’s promised to pay me back in full by the end of March.”",
-     "source": "MarketWatch",
-     "zh": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
-    },
-    {
-     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-     "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 22:00:00 GMT",
-     "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-     "source": "MarketWatch",
-     "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
-    },
-    {
-     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 21:30:00 GMT",
-     "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
-     "source": "MarketWatch",
-     "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
-    },
-    {
-     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-     "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 20:15:00 GMT",
-     "summary": "“I cannot get my head around spending.”",
-     "source": "MarketWatch",
-     "zh": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
-    },
-    {
-     "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
-     "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-     "pubDate": "Sat, 19 Dec 2026 20:00:00 GMT",
-     "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
-     "source": "MarketWatch",
-     "zh": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine."
-    },
-    {
-     "title": "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here’s what may be on the table",
-     "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-     "pubDate": "Sat, 19 Dec 2026 14:30:01 GMT",
-     "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
-     "source": "CNBC",
-     "zh": "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here’s what may be on the table"
     }
    ]
   },

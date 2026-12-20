@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/21 00:32:18",
+ "generated_at": "2026/12/21 00:52:00",
  "recent_days": 7,
  "industries": [
   {
@@ -877,7 +877,7 @@ window.INDUSTRY_DATA = {
      "title": "XPENG P7: An Almost Perfect EV That US Politicians Won’t Let You Buy",
      "link": "https://cleantechnica.com/2026/12/19/xpeng-p7-an-almost-perfect-ev-that-us-politicians-wont-let-you-buy/",
      "pubDate": "Sun, 20 Dec 2026 03:41:16 +0000",
-     "summary": "At Auto Guangzhou, XPENG announced that the next P7 is coming to Europe. A few days prior, I had a chance to drive it. I had previously driven the P7 in Beijing, but the most recent drive reinforced my initial impressions and made me want it even more. Starting ... [continued] The post XPENG P7: An ",
+     "summary": "At Auto Guangzhou, XPENG announced that the next P7 is coming to Europe. A few days prior, I had a chance to drive it. I had previously driven the P7 in Beijing, but the most recent drive reinforced my initial impressions and made me want it even more. Starting with ... [continued] The post XPENG P7",
      "source": "CleanTechnica",
      "zh": "XPENG P7: An Almost Perfect EV That US Politicians Won’t Let You Buy"
     },
@@ -1650,6 +1650,14 @@ window.INDUSTRY_DATA = {
      "zh": "Polish energy giants hit by cyberattacks disrupting gas station sales"
     },
     {
+     "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+     "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+     "pubDate": "Fri, 18 Dec 2026 20:11:56 GMT",
+     "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating the post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+     "source": "Dark Reading",
+     "zh": "How CISOs Are Compressing Post-Quantum Migration Plans"
+    },
+    {
      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
      "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
      "pubDate": "Fri, 18 Dec 2026 18:38:26 GMT",
@@ -1730,14 +1738,6 @@ window.INDUSTRY_DATA = {
      "zh": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다"
     },
     {
-     "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-     "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-     "pubDate": "Thu, 17 Dec 2026 22:35:32 GMT",
-     "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
-     "source": "Dark Reading",
-     "zh": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall"
-    },
-    {
      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
      "pubDate": "Wed, 16 Dec 2026 03:00:29 +0000",
@@ -1753,6 +1753,22 @@ window.INDUSTRY_DATA = {
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "机构媒体沦为GEO的铺量垃圾场",
+     "link": "https://www.huxiu.com/article/4915133.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 00:42:16 +0800",
+     "summary": "本文来自微信公众号： Mulan看世界 ，作者：Mulan往里走 当越来越多的人开始向豆包、DeepSeek、ChatGPT提问，品牌自然希望自己的名字能出现在AI的答案和推荐里。 不久前，一家企业进行GEO（生成式引擎优化）项目招标，竟然吸引了100多家企业参与竞标。今年的媒体和广告行业会议上，GEO更是一个绕不开的热词。 新技术催生新需求，越来越多的企业和品牌扎堆采购GEO，这并不奇怪。问题在于，这场由AI坐庄的新营销战役，很快就把媒体卷了进去。 01 GEO正以十年前SEO的方式疯长 2026年，GEO赛道从抢滩期迅速进入“贴身肉搏”。搞技术的、玩流量的，甚至连机构媒体都蜂拥入场。 从最",
+     "source": "虎嗅",
+     "zh": "机构媒体沦为GEO的铺量垃圾场"
+    },
+    {
+     "title": "Quest Diagnostics says a breach found in October exposed ~2.45M people&apos;s data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs (Lawrence Abrams/BleepingComputer)",
+     "link": "https://www.techmeme.com/261220/p12#a261220p12",
+     "pubDate": "Sun, 20 Dec 2026 11:40:01 -0500",
+     "summary": "Lawrence Abrams / BleepingComputer : Quest Diagnostics says a breach found in October exposed ~2.45M people's data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs &nbsp; &mdash;&nbsp; Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed",
+     "source": "Techmeme",
+     "zh": "Quest Diagnostics says a breach found in October exposed ~2.45M people&apos;s data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs (Lawrence Abrams/BleepingComputer)"
+    },
     {
      "title": "李斌这一次，可能高估了旅行车",
      "link": "https://www.huxiu.com/article/4915132.html?f=rss",
@@ -1805,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
      "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
      "pubDate": "Sun, 20 Dec 2026 15:23:44 +0000",
-     "summary": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 9 # Comments: 0",
      "source": "Hacker News",
      "zh": "The free-energy principle: a unified brain theory? (2010) [pdf]"
     },
@@ -1824,6 +1840,14 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 20 日消息，台电（Teclast）现已在海外市场推出 N35 迷你主机，该产品定位入门级，搭载 AMD 四核处理器，提供两个 M.2 插槽。 IT之家注意到，这款迷你主机采用锐龙 5 3501U 处理器，采用较为老旧的 Zen+ 架构，带有 Radeon RX Vega 8 集成显卡，满足网页浏览、轻度办公等需求。并具备两个 DDR4 SO-DIMM 插槽，最多可安装 32GB 内存。 同时，该迷你主机配备两个 M.2 插槽，不过第二个的规格是 M.2 2242 SATA。机器提供 USB Type-A 3.2 Gen 2、USB Type-A 2.0、HDMI、RJ45",
      "source": "IT之家",
      "zh": "台电推出 N35 迷你主机，锐龙 5 3501U 处理器"
+    },
+    {
+     "title": "Ask HN: What are your predictions for 2027?",
+     "link": "https://news.ycombinator.com/item?id=50977627",
+     "pubDate": "Sun, 20 Dec 2026 15:06:01 +0000",
+     "summary": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022: ht",
+     "source": "Hacker News",
+     "zh": "Ask HN: What are your predictions for 2027?"
     },
     {
      "title": "新款小米 SU7 Ultra 动力信息曝光：最大续航 630km，综合功率 1138kW",
@@ -1861,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
      "link": "https://github.com/hitxueliang/cancel-without-pain",
      "pubDate": "Sun, 20 Dec 2026 14:40:15 +0000",
-     "summary": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 34 # Comments: 2",
+     "summary": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 41 # Comments: 3",
      "source": "Hacker News",
      "zh": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts"
     },
@@ -1877,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "What RLHF and human in the loop mean",
      "link": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
      "pubDate": "Sun, 20 Dec 2026 13:27:42 +0000",
-     "summary": "Article URL: https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean Comments URL: https://news.ycombinator.com/item?id=50976694 Points: 24 # Comments: 2",
+     "summary": "Article URL: https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean Comments URL: https://news.ycombinator.com/item?id=50976694 Points: 24 # Comments: 3",
      "source": "Hacker News",
      "zh": "What RLHF and human in the loop mean"
     },
@@ -1893,7 +1917,7 @@ window.INDUSTRY_DATA = {
      "title": "Block Anthropic traffic from your websites",
      "link": "https://github.com/LEXUGE/robotic",
      "pubDate": "Sun, 20 Dec 2026 12:37:23 +0000",
-     "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 817 # Comments: 363",
+     "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 874 # Comments: 384",
      "source": "Hacker News",
      "zh": "Block Anthropic traffic from your websites"
     },
@@ -1949,7 +1973,7 @@ window.INDUSTRY_DATA = {
      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
      "pubDate": "Sun, 20 Dec 2026 11:13:15 +0000",
-     "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 364 # Comments: 197",
+     "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 378 # Comments: 205",
      "source": "Hacker News",
      "zh": "Cloudflare blocks users who try to avoid being fingerprinted"
     },
@@ -1968,30 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "Harry McCracken / Fast Company : A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source &ldquo;world model of protein biology&rdquo; in May to advance AI-driven medical research &nbsp; &mdash;&nbsp; &ldquo;You've got to be joking!&rdquo;&nbsp; &mdash;&nbsp; Priscilla Chan i",
      "source": "Techmeme",
      "zh": "A look at the Chan Zuckerberg Initiative&apos;s Biohub, which released an open-source \"world model of protein biology\" in May to advance AI-driven medical research (Harry McCracken/Fast Company)"
-    },
-    {
-     "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-     "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-     "pubDate": "Sun, 20 Dec 2026 10:44:11 +0000",
-     "summary": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 219 # Comments: 130",
-     "source": "Hacker News",
-     "zh": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk"
-    },
-    {
-     "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-     "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-     "pubDate": "Sun, 20 Dec 2026 10:30:00 +0000",
-     "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-     "source": "WIRED",
-     "zh": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up"
-    },
-    {
-     "title": "当AI不再稀缺，什么才是最值钱的资源？",
-     "link": "https://www.tmtpost.com/8247069.html",
-     "pubDate": "Sun, 20 Dec 2026 18:13:04 +0800",
-     "summary": "当生产能力逐渐普及，发现新需求、创造新价值以及将这些价值传递给用户的能力，仍然决定着一家企业能够走多远。",
-     "source": "钛媒体",
-     "zh": "当AI不再稀缺，什么才是最值钱的资源？"
     }
    ]
   },
@@ -2001,6 +2001,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "20 unexpected gadgets you're allowed to take through TSA",
+     "link": "https://www.engadget.com/2345444/unexpected-gadgets-allowed-take-through-tsa/",
+     "pubDate": "Sun, 20 Dec 2026 16:45:00 +0000",
+     "summary": "If you're hoping to fly with your favorite gadgets in your carry-on bag anytime soon, make sure the TSA isn't going to stop you.",
+     "source": "Engadget",
+     "zh": "20 unexpected gadgets you're allowed to take through TSA"
+    },
+    {
+     "title": "Does your phone keep a history of who you've shared your location with?",
+     "link": "https://www.engadget.com/2345446/does-phone-keep-sharing-location-history/",
+     "pubDate": "Sun, 20 Dec 2026 16:30:00 +0000",
+     "summary": "Your phone doesn't keep a record of past location shares, but old message threads and map history tools still store data. Here's how to manage both.",
+     "source": "Engadget",
+     "zh": "Does your phone keep a history of who you've shared your location with?"
+    },
     {
      "title": "A Samsung One UI 9 issue that broke Android Auto has been fixed",
      "link": "https://www.engadget.com/2343091/samsung-one-ui-9-android-auto-issue-fixed/",
@@ -2040,22 +2056,6 @@ window.INDUSTRY_DATA = {
      "summary": "Cache helps speed up browsing by saving webpage data on your device, but hanging onto too much of it can slow things down. Here's how to clear it on Chrome.",
      "source": "Engadget",
      "zh": "How to clear your browser cache on Google Chrome and what happens when you do?"
-    },
-    {
-     "title": "These Ring devices will stop getting security updates after 2027",
-     "link": "https://www.engadget.com/2346884/ring-devices-stop-getting-security-updates-2027/",
-     "pubDate": "Sun, 20 Dec 2026 15:15:00 +0000",
-     "summary": "Ring cameras and accessories don't last forever. Find out when yours will lose support, as it might be sooner than you'd expect.",
-     "source": "Engadget",
-     "zh": "These Ring devices will stop getting security updates after 2027"
-    },
-    {
-     "title": "What the little satellite icon means on your iPhone",
-     "link": "https://www.engadget.com/2345412/what-little-satellite-icon-means-iphone/",
-     "pubDate": "Sun, 20 Dec 2026 15:15:00 +0000",
-     "summary": "Apple's off-grid tech works best outdoors, yet comes with catches. See who qualifies, how long access stays free and where limits begin.",
-     "source": "Engadget",
-     "zh": "What the little satellite icon means on your iPhone"
     },
     {
      "title": "My photo of the year: Richard Butler",
@@ -2250,6 +2250,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+     "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+     "pubDate": "Sun, 20 Dec 2026 16:45:00 GMT",
+     "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+     "source": "MarketWatch",
+     "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
+    },
+    {
+     "title": "美国参议院确认特朗普提名的公共卫生局局长人选",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959929659.html",
+     "pubDate": "Mon, 21 Dec 2026 00:42:56 +0800",
+     "summary": "美国参议院确认特朗普提名的公共卫生局局长人选。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国参议院确认特朗普提名的公共卫生局局长人选"
+    },
+    {
+     "title": "伊朗媒体：阿联酋一架战斗机在格什姆岛以南被击落",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959929522.html",
+     "pubDate": "Mon, 21 Dec 2026 00:37:11 +0800",
+     "summary": "伊朗媒体：阿联酋一架战斗机在格什姆岛以南被击落。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "伊朗媒体：阿联酋一架战斗机在格什姆岛以南被击落"
+    },
+    {
+     "title": "黎巴嫩国防部：呼吁公民配合军队和安全部队采取的措施，以确保国家安全并保护人民",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959929475.html",
+     "pubDate": "Mon, 21 Dec 2026 00:37:10 +0800",
+     "summary": "黎巴嫩国防部：呼吁公民配合军队和安全部队采取的措施，以确保国家安全并保护人民。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "黎巴嫩国防部：呼吁公民配合军队和安全部队采取的措施，以确保国家安全并保护人民"
+    },
+    {
+     "title": "黎巴嫩军方在贝鲁特真主党集会事件后拘留了一名疑似枪手",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959929352.html",
+     "pubDate": "Mon, 21 Dec 2026 00:33:50 +0800",
+     "summary": "黎巴嫩军方在贝鲁特真主党集会事件后拘留了一名疑似枪手。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "黎巴嫩军方在贝鲁特真主党集会事件后拘留了一名疑似枪手"
+    },
+    {
+     "title": "纳德拉建议AI网络防御按算力成本定价",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959929237.html",
+     "pubDate": "Mon, 21 Dec 2026 00:33:49 +0800",
+     "summary": "微软 CEO纳德拉表示：“设想一下，如果我们有一套网络模型系统，能够编排并使用所有领先的前沿模型，并对所有防御方按算力成本定价（而非按高毛利的分词计费）。”纳德拉称，他理解杰米·戴蒙的不满，并援引一篇报道说，这位 摩根大通 首席执行官把向前沿AI实验室付费购买网络防御比作“从纵火犯手里买灭火器”。“我们需要让防御方占得先机，”纳德拉说。“这包括制定政策，让防御方能够可信地优先获得最先进的AI能力，同时限制恶意行为者使用这些能力，”他说。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "纳德拉建议AI网络防御按算力成本定价"
+    },
+    {
+     "title": "黎巴嫩国防部表示，军队不会容忍任何个人或团体试图破坏国内和平",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959929148.html",
+     "pubDate": "Mon, 21 Dec 2026 00:33:49 +0800",
+     "summary": "黎巴嫩国防部表示，军队不会容忍任何个人或团体试图破坏国内和平。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "黎巴嫩国防部表示，军队不会容忍任何个人或团体试图破坏国内和平"
+    },
+    {
      "title": "Senate stalls $1.15T defense policy bill, clouding outlook for Pentagon spending",
      "link": "https://seekingalpha.com/news/4684868-senate-stalls-1_15t-defense-policy-bill-clouding-outlook-for-pentagon-spending?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 20 Dec 2026 11:20:31 -0500",
@@ -2258,60 +2314,12 @@ window.INDUSTRY_DATA = {
      "zh": "Senate stalls $1.15T defense policy bill, clouding outlook for Pentagon spending"
     },
     {
-     "title": "厦门市发布大风黄色预警信号",
-     "link": "https://finance.eastmoney.com/news/11790,202612203959927131.html",
-     "pubDate": "Sun, 20 Dec 2026 23:50:26 +0800",
-     "summary": "厦门市气象台2026年12月20日22时20分继续发布大风黄色预警信号：预计未来12小时我市及沿海东北风持续较大，厦门内海、各大桥最大可达5～6级、阵风7～8级，厦门外海、高海拔山区最大可达6～7级、阵风8～9级，崇武到东山沿海最大可达7～8级、阵风9级。请注意防范大风对海上 航运 、轮渡航线、滨海活动、工地施工、高空作业等的影响。当前大风预警信号状态：黄色（全市）。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "厦门市发布大风黄色预警信号"
-    },
-    {
-     "title": "伊朗汽车爆炸致2人死亡 疑为暗杀事件",
-     "link": "https://finance.eastmoney.com/news/1351,202612203959927078.html",
-     "pubDate": "Sun, 20 Dec 2026 23:47:20 +0800",
-     "summary": "据伊朗法尔斯通讯社20日报道，伊朗首都德黑兰以西的马拉德县当天发生两辆 汽车 爆炸事件，造成2人死亡。初步调查显示，这是一起疑似“定点暗杀”事件。 报道说，死者为事发地附近一私营科技企业的负责人及其司机。事件仍在进一步调查中。 另据伊朗塔斯尼姆通讯社报道，该事件涉及安全问题，并非普通事故。报道援引德黑兰省司法部门负责人纳 赛尔 ·阿塔巴蒂的话说，司法部门已要求对该事件展开调查，相关专家和技术人员已抵达现场，正在司法部门监督下开展调查。 目前，尚无官方机构就爆炸原因及事件性质作出说明。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "伊朗汽车爆炸致2人死亡 疑为暗杀事件"
-    },
-    {
-     "title": "华东医药子公司与荃信生物终止协议 相关新药上市申请刚获受理",
-     "link": "https://stock.eastmoney.com/news/11219,202612203959925768.html",
-     "pubDate": "Sun, 20 Dec 2026 23:43:22 +0800",
-     "summary": "12月18日， 华东医药 (000963) 发布公告称， 公司全资子公司中美华东与荃信生物于12月18日签署终止协议，终止2024年7月签署的QX005N产品合作开发及市场推广服务协议。 回溯此次合作，2024年7月19日， 华东医药 全资子公司杭州中美华东制药有限公司（简称“中美华东”）与公司参股的香港上市公司江苏荃信生物医药股份有限公司（2509.HK）（简称“荃信生物”）签署 QX005N产品（奥托奇拜单抗） 的合作开发及市场推广服务协议。中美华东获得荃信生物QX005N产品在中国大陆、香港、澳门和台湾地区（简称“授权区域”）的排他共同合作开发权，独家市场推广的选择权及上市许可持有人转让",
-     "source": "东方财富股票",
-     "zh": "华东医药子公司与荃信生物终止协议 相关新药上市申请刚获受理"
-    },
-    {
-     "title": "法国官宣：征税，还贷！",
-     "link": "https://finance.eastmoney.com/news/1351,202612203959926562.html",
-     "pubDate": "Sun, 20 Dec 2026 23:39:08 +0800",
-     "summary": "法国官方公报网站当地时间20日公布一项行政令，宣布将对巴黎戴高乐 机场 的非中转航空旅客征收一项1.07欧元的额外税款。 这一税款将用于为戴高乐 机场 快线偿还一部分贷款。 这项行政令由法国交通部以及行动和公共账目部共同签署，定于2027年4月1日生效。该行政令规定，对巴黎戴高乐 机场 出发和抵达的航空旅客征收运输税附加税，税额为1.07欧元。 据悉，这项税款将用于偿还建设戴高乐机场快线所涉及的22亿欧元贷款。 戴高乐机场快线是一条连接巴黎东站和戴高乐机场的直达列车线路，计划于2027年3月28日开始运行。 （文章来源：央视财经）",
-     "source": "东方财富股票",
-     "zh": "法国官宣：征税，还贷！"
-    },
-    {
      "title": "Record household stock exposure raises questions about buying power in 2027: Citadel Securities",
      "link": "https://seekingalpha.com/news/4684867-record-household-stock-exposure-raises-questions-about-buying-power-in-2027-citadel?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 20 Dec 2026 10:38:45 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Record household stock exposure raises questions about buying power in 2027: Citadel Securities"
-    },
-    {
-     "title": "美媒：美参议院通过一项强有力的出口管制方案",
-     "link": "https://finance.eastmoney.com/news/1351,202612203959926485.html",
-     "pubDate": "Sun, 20 Dec 2026 23:34:44 +0800",
-     "summary": "据CNN等媒体报道，当地时间12月20日凌晨，美国参议院一致通过了迄今为止最强有力的出口管制法案，其中包括《 人工智能 监管法案》和《芯片安全法案》。该法案由共和党参议员汤姆·科顿（Tom Cotton）主导，由30名参议员共同发起，并获得两党支持。《芯片安全法案》要求受出口限制的芯片配备安全机制，并对未来可能采取的安全保障措施开展研究。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美媒：美参议院通过一项强有力的出口管制方案"
-    },
-    {
-     "title": "巴基斯坦外交部：巴基斯坦驻伊朗外交使团正与伊朗当局保持联系",
-     "link": "https://finance.eastmoney.com/news/1351,202612203959924989.html",
-     "pubDate": "Sun, 20 Dec 2026 23:31:33 +0800",
-     "summary": "巴基斯坦外交部：巴基斯坦驻伊朗外交使团正与伊朗当局保持联系。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "巴基斯坦外交部：巴基斯坦驻伊朗外交使团正与伊朗当局保持联系"
     },
     {
      "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
@@ -2362,14 +2370,6 @@ window.INDUSTRY_DATA = {
      "zh": "iShares iBonds Oct 2032 Term TIPS ETF declares quarterly distribution of $0.3918"
     },
     {
-     "title": "华境获独立造车资质，后续将冲击25万元价位",
-     "link": "http://www.eeo.com.cn/2026/1220/1133894.shtml",
-     "pubDate": "Sun, 20 Dec 2026 22:04:01 +0800",
-     "summary": "上汽通用五菱长期在5万至10万元市场称雄，华境是上汽通用五菱冲击更高端市场的一张牌。根据官方规划，华境未来两三年将重点布局家用智能SUV，价格覆盖15万至25万元区间。‌",
-     "source": "经济观察网",
-     "zh": "华境获独立造车资质，后续将冲击25万元价位"
-    },
-    {
      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
      "pubDate": "Sun, 20 Dec 2026 14:00:00 GMT",
@@ -2394,14 +2394,6 @@ window.INDUSTRY_DATA = {
      "zh": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says"
     },
     {
-     "title": "南财法治通 | 校园题材包装软色情 警惕不良网文侵害未成年人",
-     "link": "http://www.eeo.com.cn/2026/1220/1133888.shtml",
-     "pubDate": "Sun, 20 Dec 2026 21:26:12 +0800",
-     "summary": "部分披着校园外衣的网络擦边文学，依靠暧昧封面、低俗暗示话术引流，通过暗号跨平台导流变现，未成年人极易接触。律师指出，可从创作目的与内容尺度区分合法创作与不良擦边内容，内容发布者、相关平台都需要承担相应法律责任。",
-     "source": "经济观察网",
-     "zh": "南财法治通 | 校园题材包装软色情 警惕不良网文侵害未成年人"
-    },
-    {
      "title": "12月20日晚间央视新闻联播要闻集锦",
      "link": "https://finance.eastmoney.com/news/1345,202612203959896851.html",
      "pubDate": "Sun, 20 Dec 2026 21:00:27 +0800",
@@ -2424,14 +2416,6 @@ window.INDUSTRY_DATA = {
      "summary": "Contrarian analysts continue to believe the market’s trend is down",
      "source": "MarketWatch",
      "zh": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls"
-    },
-    {
-     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-     "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-     "pubDate": "Sun, 20 Dec 2026 13:00:00 GMT",
-     "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-     "source": "MarketWatch",
-     "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
     },
     {
      "title": "Dividend investing trounced the S&P 500 this year. Here&apos;s your income shopping list for 2027",
@@ -2482,12 +2466,28 @@ window.INDUSTRY_DATA = {
      "zh": "12月沪深IPO终止数量创年内新高 发行端同步降温"
     },
     {
-     "title": "“2026中国房地产产品力TOP100”发布会在沪举行",
-     "link": "http://www.eeo.com.cn/2026/1220/1133882.shtml",
-     "pubDate": "Sun, 20 Dec 2026 20:26:21 +0800",
-     "summary": "本报讯 （记者 张文湘 见习记者 占健宇）日前，“现房时代产品价值重构——2026中国房地产产品力TOP100”发布会在上海举行。 发布会现场，《2026中国房地产企业产品力TOP100》《2026全国十大产品系》《2026全国十大作品》《中国好房子企业TOP10》《中国好房子作品TOP20》等年度榜单依次揭晓，同时发布好房子五大维度单项奖、全国潜力城市产品力特别奖等评选成果及相关白皮书。据悉，本次评选历经近两个月的数据筛选与调研...",
-     "source": "经济观察网",
-     "zh": "“2026中国房地产产品力TOP100”发布会在沪举行"
+     "title": "报道：OpenAI遭贷款方收紧融资条件，芯片抵押贷期限最短缩至三年",
+     "link": "https://wallstreetcn.com/articles/3788540",
+     "pubDate": "Sun, 20 Dec 2026 20:17:55 +0800",
+     "summary": "随着市场对OpenAI偿债能力的担忧日益加剧，贷款机构正在提高融资门槛，这使得该公司在为算力投资进行融资时变得更加困难。 12月20日，据英国《金融时报》报道，知情人士透露，OpenAI在寻求以芯片作为抵押获得融资时，面临贷款机构提出的更高要求，包括缩短贷款融资合同期限。 在近期的融资谈判中，贷款机构要求将合同期限从通常的5年缩短至最短3年。 这凸显出一个趋势，投资者正更加审慎地评估与之开展业务的各家公司的财务状况，这可能导致头部AI实验室之间的增长速度出现分化。 高估值募资与IPO预期难消现金流隐忧 在银行收紧融资条款之前，OpenAI刚刚完成一笔大规模股权融资。据报道，该公司近期以1.25",
+     "source": "华尔街见闻",
+     "zh": "报道：OpenAI遭贷款方收紧融资条件，芯片抵押贷期限最短缩至三年"
+    },
+    {
+     "title": "下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？",
+     "link": "https://wallstreetcn.com/articles/3788523",
+     "pubDate": "Sun, 20 Dec 2026 20:11:45 +0800",
+     "summary": "12月21日 - 12月27日当周重磅财经事件一览，以下均为北京时间： 美联储12月议息落地后，市场在年末流动性中加速定价。日本央行12月18日加息至1.5%、创1995年以来最高，全球紧缩节奏再进一步。美股在期权到期与逼空行情中震荡，英伟达全周涨约12%、标普半导体指数涨10.92%；高盛衍生品团队称本轮逼空“像熊市反弹”。下周，随着圣诞周交易日缩短、流动性趋薄，通胀读数与政策变量将被放大。 见闻财经日历提醒下周重点关注： 首先，圣诞周流动性收紧，“美联储最爱通胀指标”是核心变量，圣诞行情能开启吗？ 美国11月PCE物价指数12月23日公布，是美联储12月加息后首份通胀读数。三季度实际GDP",
+     "source": "华尔街见闻",
+     "zh": "下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？"
+    },
+    {
+     "title": "持续抄底！540亿“扫货”A股",
+     "link": "https://stock.eastmoney.com/news/11215,202612203959891671.html",
+     "pubDate": "Sun, 20 Dec 2026 20:08:56 +0800",
+     "summary": "大家好，这里是ETF洞察。来一起复盘这一周ETF的市场变化。 从资金的净流入来看，大资金“买买买”步伐不停歇。股票型ETF在前一周净流入583亿元的基础上，本周（12月14日—18日）再次有 540亿元 资金入场。 自12月3日起，股票ETF、宽基ETF连续12个交易日净买入，此轮合计 1360亿元 净流入A股市场。拉长周期看，截至12月18日，今年7月以来，宽基ETF获得约 1.2万亿 资金净买入。 另一方面，债券ETF本周转向净流出，合计净流出65.6亿元。债市内部分化明显，比如招商科创债ETF单只净流入51.83亿元，而多只基准做市公司债ETF、可转债ETF、30年国债ETF则大幅流出。",
+     "source": "东方财富资讯",
+     "zh": "持续抄底！540亿“扫货”A股"
     }
    ]
   },
@@ -2522,20 +2522,20 @@ window.INDUSTRY_DATA = {
      "zh": "NASA's Europa Clipper spacecraft snaps mesmerizing infrared views of Earth"
     },
     {
-     "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
-     "link": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
-     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
-     "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
-     "source": "Live Science",
-     "zh": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region."
-    },
-    {
      "title": "What do animals do before going to 'war'?",
      "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
      "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
      "summary": "Much like humans, animals' battle preparations are just as complex as the fighting itself.",
      "source": "Live Science",
      "zh": "What do animals do before going to 'war'?"
+    },
+    {
+     "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
+     "link": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
+     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
+     "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
+     "source": "Live Science",
+     "zh": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region."
     },
     {
      "title": "'Farting' comet does something never seen before",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/21 06:32:17",
+ "generated_at": "2026/12/21 06:52:00",
  "recent_days": 7,
  "industries": [
   {
@@ -297,14 +297,6 @@
      "zh": "What does Trump's 'made in China' remark expose about US chip export policy?"
     },
     {
-     "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
-     "link": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
-     "pubDate": "Sun, 20 Dec 2026 05:34:35 GMT",
-     "summary": "Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land",
-     "source": "SemiAnalysis",
-     "zh": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market"
-    },
-    {
      "title": "Kingwaytek eyes 2027 autonomous driving commercialization as new profit driver",
      "link": "https://www.digitimes.com/news/a20261218PD222/autonomous-driving-online-kingwaytek-2027-profit.html",
      "pubDate": "Sun, 20 Dec 2026 00:43:44 GMT",
@@ -495,6 +487,14 @@
      "summary": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
      "source": "Electronics Weekly",
      "zh": "Navitas and  X-Fab to invest $100m in SiC by 2030"
+    },
+    {
+     "title": "Eicedriver 650V half-bridge gate driver ICs",
+     "link": "https://www.electronicsweekly.com/news/products/eicedriver-650v-half-bridge-gate-driver-ics-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:03:22 +0000",
+     "summary": "Infineon has introduced two EiceDRIVER 650V half-bridge gate driver ICs for IGBTs, silicon MOSFETs and CoolSiC MOSFETs. The devices are the industry’s first 650V half-bridge gate driver ICs to integrate […] The post Eicedriver 650V half-bridge gate driver ICs appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Eicedriver 650V half-bridge gate driver ICs"
     }
    ]
   },
@@ -1353,12 +1353,28 @@
      "zh": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)"
     },
     {
+     "title": "Starship Flight 16 Scrubs First Attempt due to Ground Side Issue",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+     "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
+     "summary": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch… The post Starship Flight 16 Scrubs First Attempt due to Ground Side Issue appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 Scrubs First Attempt due to Ground Side Issue"
+    },
+    {
      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
      "pubDate": "Sat, 19 Dec 2026 17:45:09 +0000",
      "summary": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
      "source": "Space.com",
      "zh": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)"
+    },
+    {
+     "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
+     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A"
     },
     {
      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
@@ -1457,6 +1473,22 @@
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     },
     {
+     "title": "Weather further delays Ariane 6 launch with MetOp-SGB1",
+     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
+     "summary": "Arianespace’s Ariane 6 launch with EUMETSAT’s MetOp-SGB1 weather satellite has been delayed until at least… The post Weather further delays Ariane 6 launch with MetOp-SGB1 appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Weather further delays Ariane 6 launch with MetOp-SGB1"
+    },
+    {
+     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
+     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
+    },
+    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1497,44 +1529,12 @@
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
     },
     {
-     "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-     "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-     "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
-     "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […] The post MVPCU: The Game-Changing Centra",
-     "source": "SpaceNews",
-     "zh": "MVPCU: The Game-Changing Centralized Power Conditioning Unit"
-    },
-    {
-     "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
-     "link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
-     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
-     "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
-     "source": "SpaceNews",
-     "zh": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities"
-    },
-    {
-     "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
-     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
-     "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
-    },
-    {
-     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
-     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
-     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
-    },
-    {
-     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
-     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
+     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
+     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
     }
    ]
   },
@@ -1772,7 +1772,7 @@
      "title": "An Unneccessary Number of Alphas",
      "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
      "pubDate": "Sun, 20 Dec 2026 21:04:16 +0000",
-     "summary": "Article URL: https://thejpster.org.uk/blog/blog-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50981693 Points: 9 # Comments: 0",
+     "summary": "Article URL: https://thejpster.org.uk/blog/blog-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50981693 Points: 11 # Comments: 0",
      "source": "Hacker News",
      "zh": "An Unneccessary Number of Alphas"
     },
@@ -1780,17 +1780,9 @@
      "title": "Iskierka – programming language for synthetic data generation",
      "link": "https://github.com/wojfil/iskierka",
      "pubDate": "Sun, 20 Dec 2026 20:53:11 +0000",
-     "summary": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 22 # Comments: 0",
+     "summary": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 25 # Comments: 0",
      "source": "Hacker News",
      "zh": "Iskierka – programming language for synthetic data generation"
-    },
-    {
-     "title": "My Thoughts on the Rust Rewrite of Postgres",
-     "link": "https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres",
-     "pubDate": "Sun, 20 Dec 2026 20:12:35 +0000",
-     "summary": "Article URL: https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres Comments URL: https://news.ycombinator.com/item?id=50981108 Points: 7 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "My Thoughts on the Rust Rewrite of Postgres"
     },
     {
      "title": "Analysis: China&apos;s Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts (SemiAnalysis)",
@@ -1804,7 +1796,7 @@
      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
      "pubDate": "Sun, 20 Dec 2026 19:52:05 +0000",
-     "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 160 # Comments: 44",
+     "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 185 # Comments: 51",
      "source": "Hacker News",
      "zh": "I Got a Live Feed of Everyone's Gemini Chat Titles"
     },
@@ -1836,7 +1828,7 @@
      "title": "3FS: High Performance Distributed Filesystem",
      "link": "https://github.com/deepseek-ai/3fs",
      "pubDate": "Sun, 20 Dec 2026 18:22:56 +0000",
-     "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 210 # Comments: 44",
+     "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 215 # Comments: 45",
      "source": "Hacker News",
      "zh": "3FS: High Performance Distributed Filesystem"
     },
@@ -1844,9 +1836,17 @@
      "title": "A 17 year old macOS bug",
      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
      "pubDate": "Sun, 20 Dec 2026 18:11:16 +0000",
-     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 104 # Comments: 12",
+     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 107 # Comments: 13",
      "source": "Hacker News",
      "zh": "A 17 year old macOS bug"
+    },
+    {
+     "title": "What models do when humanity disappears",
+     "link": "https://octopus-os.si/experiments/silent-earth/",
+     "pubDate": "Sun, 20 Dec 2026 18:09:31 +0000",
+     "summary": "Article URL: https://octopus-os.si/experiments/silent-earth/ Comments URL: https://news.ycombinator.com/item?id=50979732 Points: 41 # Comments: 15",
+     "source": "Hacker News",
+     "zh": "What models do when humanity disappears"
     },
     {
      "title": "在韩国，“先就业，再择业”越来越难了",
@@ -2001,6 +2001,22 @@
    "total": 7,
    "items": [
     {
+     "title": "Deals: Samsung Galaxy S26 Ultra and Z Flip8 are on sale, Apple AirPods Max 2 are 27% off",
+     "link": "https://www.gsmarena.com/deals_samsung_galaxy_s26_ultra_and_z_flip8_are_on_sale_apple_airpods_max_2_are_27_off-news-75970.php",
+     "pubDate": "Sun, 20 Dec 2026 23:31:02 +0100",
+     "summary": "Last week, we featured a Galaxy S26 offer at $705 for a 12/256GB unit. It was a good deal, but a short-lived one – Walmart is already out of stock, Amazon has units but is asking $850 for them, while Samsung.com’s price is $900. This week, we’re leaving the small Galaxy behind and we will be focusin",
+     "source": "GSMArena",
+     "zh": "Deals: Samsung Galaxy S26 Ultra and Z Flip8 are on sale, Apple AirPods Max 2 are 27% off"
+    },
+    {
+     "title": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
+     "link": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
+     "pubDate": "Sun, 20 Dec 2026 22:30:00 +0000",
+     "summary": "The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market.",
+     "source": "Engadget",
+     "zh": "Tesla's Cybertruck is winding down in production but gearing up in the used market"
+    },
+    {
      "title": "These are the best MacBook deals right now: December 2026 Buyer’s Guide",
      "link": "https://9to5mac.com/2026/12/20/best-macbook-deals-for-holidays-december-2026/",
      "pubDate": "Sun, 20 Dec 2026 22:21:43 +0000",
@@ -2079,14 +2095,6 @@
      "summary": "The ability to play GTA6 may be your Xbox Series X's most important feature, but Microsoft's console has a few smaller tricks up its sleeve.",
      "source": "Engadget",
      "zh": "5 underrated Xbox Series X features you'll want to use"
-    },
-    {
-     "title": "3 cool AI features you can try on your Apple Watch",
-     "link": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
-     "pubDate": "Sun, 20 Dec 2026 19:30:00 +0000",
-     "summary": "Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.",
-     "source": "Engadget",
-     "zh": "3 cool AI features you can try on your Apple Watch"
     },
     {
      "title": "Samsung Galaxy Studio and Galaxy Buds Active get a step closer to launch as they get Bluetooth certified",
@@ -2193,14 +2201,6 @@
      "zh": "Xiaomi Redmi Note 18 series leaks in full"
     },
     {
-     "title": "Deal: the Apple AirPods Max 2 are 27% off",
-     "link": "https://www.gsmarena.com/deal_the_apple_airpods_max_2_are_27_off-news-75980.php",
-     "pubDate": "Sun, 20 Dec 2026 02:31:02 +0100",
-     "summary": "The Apple AirPods Max 2 are some of the most expensive headphones on the market – and for many people, they are worth every penny. If you are on the fence, this $150 discount from Amazon might help. The build quality is exceptional, but it comes at a price – we mean that both literally and figurativ",
-     "source": "GSMArena",
-     "zh": "Deal: the Apple AirPods Max 2 are 27% off"
-    },
-    {
      "title": "Apple says its Siri team is building the ‘next generation of agents’",
      "link": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
      "pubDate": "Sat, 19 Dec 2026 22:11:01 +0000",
@@ -2249,6 +2249,70 @@
    "total": 13,
    "items": [
     {
+     "title": "SpaceX aborts Starship test flight due to fuel leak",
+     "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+     "pubDate": "Sun, 20 Dec 2026 22:39:30 GMT",
+     "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+     "source": "CNBC",
+     "zh": "SpaceX aborts Starship test flight due to fuel leak"
+    },
+    {
+     "title": "比特币跌破46000美元，日内跌2.31%",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959950542.html",
+     "pubDate": "Mon, 21 Dec 2026 06:36:44 +0800",
+     "summary": "比特币跌破46000美元，日内跌2.31%。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "比特币跌破46000美元，日内跌2.31%"
+    },
+    {
+     "title": "RF Industries Q4 2026 Earnings Preview",
+     "link": "https://seekingalpha.com/news/4684359-rf-industries-q4-2026-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 20 Dec 2026 17:35:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "RF Industries Q4 2026 Earnings Preview"
+    },
+    {
+     "title": "四季度逾200家A股公司变更审计机构 风险公司频繁“换所”需警惕",
+     "link": "https://stock.eastmoney.com/news/11134,202612213959936387.html",
+     "pubDate": "Mon, 21 Dec 2026 06:33:56 +0800",
+     "summary": "临近年末，随着A股上市公司2026年年报陆续进入预审期，一批公司掀起“换所潮”。据上海证券报记者不完全统计，10月至今，披露更换审计机构事宜的上市公司家数已 超过200家 。 对于“换所”的缘由，既有主动因素，也有被动因素。大多数公司表示，原审计机构已经提供服务多年，为保障审计工作的独立性与客观性，因而选择变更会计师事务所。同时，亦有部分上市公司因原审计机构被罚暂停业务资格，选择寻求新的合作对象。值得注意的是，这波“换所”潮中，不乏曾被出具非标意见或是被采取行政监管措施的风险公司。 上海新古律师事务所律师王怀涛在接受记者采访时表示，引入新的审计团队，有助于以独立视角重新审视重大判断、财务舞弊风",
+     "source": "东方财富股票",
+     "zh": "四季度逾200家A股公司变更审计机构 风险公司频繁“换所”需警惕"
+    },
+    {
+     "title": "现代重工将参与加拿大海军驱逐舰项目",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959950298.html",
+     "pubDate": "Mon, 21 Dec 2026 06:30:04 +0800",
+     "summary": "现代重工将参与加拿大海军驱逐舰项目。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "现代重工将参与加拿大海军驱逐舰项目"
+    },
+    {
+     "title": "一艘油轮在伊拉克领海遭不明无人机袭击",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959950127.html",
+     "pubDate": "Mon, 21 Dec 2026 06:27:43 +0800",
+     "summary": "伊拉克武装部队总司令办公室20日发表声明说，当天13时55分，一艘油轮在伊拉克领海遭到不明来源的 无人机 袭击。 声明说， 无人机 撞击油轮烟囱，其碎片落到邻近船只上。袭击未造成人员伤亡。 16日，两艘外国油轮在伊拉克南部巴士拉港附近海域遭到 无人机 袭击。15日，一艘外国油轮在巴士拉港遭到无人机袭击。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "一艘油轮在伊拉克领海遭不明无人机袭击"
+    },
+    {
+     "title": "阿吉亚资源公司同意以总计1000万澳元出售圣巴巴拉金矿项目",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959950448.html",
+     "pubDate": "Mon, 21 Dec 2026 06:24:16 +0800",
+     "summary": "阿吉亚资源公司同意以总计1000万澳元出售圣巴巴拉金矿项目。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "阿吉亚资源公司同意以总计1000万澳元出售圣巴巴拉金矿项目"
+    },
+    {
+     "title": "汇市盘初，美元指数DXY微跌0.04%，现报106.39",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959950360.html",
+     "pubDate": "Mon, 21 Dec 2026 06:23:56 +0800",
+     "summary": "汇市盘初，美元指数DXY微跌0.04%，现报106.39。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "汇市盘初，美元指数DXY微跌0.04%，现报106.39"
+    },
+    {
      "title": "Trump claims 3-point interest rate cut could generate $20T over a decade",
      "link": "https://seekingalpha.com/news/4684880-trump-claims-3-point-interest-rate-cut-could-generate-20t-over-a-decade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 20 Dec 2026 17:15:51 -0500",
@@ -2265,68 +2329,28 @@
      "zh": "SA Asks: Who would be most impacted by Nvidia's new revenue-sharing model?"
     },
     {
+     "title": "12月21日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
+     "link": "https://finance.eastmoney.com/news/1345,202612213959939175.html",
+     "pubDate": "Mon, 21 Dec 2026 06:03:17 +0800",
+     "summary": "12月21日(星期一)，今日报刊头条主要内容精华如下： 中国证券报 国家数据局最新发布 国家数据局 综合 司关于向社会公开征求《国家数据基础设施建设行动计划（公开征求意见稿）》意见的公告为深入贯彻党的二十大和二十届历次全会精神，完整准确全面贯彻新发展理念，落实“十五五”规划《纲要》有关工作部署，积极稳妥推进国家数据基础设施建设，我们研究形成了《国家数据基础设施建设行动计划（公开征求意见稿）》，现向社会公开征求意见。 AI短剧的风 吹到了基金圈 霸总、重生、雪山救狐、武林秘籍……这些属于AI短剧平台的流行元素，如今被基金公司用在了投资者陪伴上。近期，公募基金圈刮起了一阵AI短剧的风，华夏基金、易",
+     "source": "东方财富资讯",
+     "zh": "12月21日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
+    },
+    {
+     "title": "东方财富财经早餐 12月21日周一",
+     "link": "https://finance.eastmoney.com/news/1345,202612203959905436.html",
+     "pubDate": "Mon, 21 Dec 2026 06:00:52 +0800",
+     "summary": "每日精选 吴清召开座谈会 ： 中国证监会党委书记、主席吴清12月17日在北京召开座谈会，与部分上市公司负责人、证券基金机构专家深入交流。吴清表示，证监会将会同资本市场各相关方深入贯彻落实中央经济工作会议、国务院常务会议和全国金融系统工作会议各项部署，落实好“两个更好统筹”要求， 坚持稳中求进、以进促稳，一体推进防风险、强监管 、促高质量发展工作，积极助力稳就业、稳企业、稳市场、稳预期。 尊界V800 汽车 制动踏板断裂问题 ： 工业和信息化部、中央网信办、市场监管总局联合调查组19日通报关于尊界V800 汽车 制动踏板总成支架断裂问题调查情况。结果显示，断裂发生于销轴孔处，断裂的主要原因是，尊",
+     "source": "东方财富资讯",
+     "zh": "东方财富财经早餐 12月21日周一"
+    },
+    {
      "title": "Musk plans to remove engagement metrics from X’s main feed in design overhaul",
      "link": "https://seekingalpha.com/news/4684879-musk-plans-to-remove-engagement-metrics-from-x-s-main-feed-in-design-overhaul?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 20 Dec 2026 16:54:51 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Musk plans to remove engagement metrics from X’s main feed in design overhaul"
-    },
-    {
-     "title": "碳配额成刚性约束 钢企应调结构挖掘增量市场",
-     "link": "https://stock.eastmoney.com/news/11215,202612213959937090.html",
-     "pubDate": "Mon, 21 Dec 2026 05:54:33 +0800",
-     "summary": "在近日于无锡举行的2027 钢铁 市场展望暨“我的 钢铁 ”年会上，与会嘉宾认为，当前行业仍呈现供强需弱格局，需求面临下行风险。展望2027年， 碳市场将成为行业绕不开的硬性约束 ，其成本压力或成为产能出清的催化剂。不过，行业也存在结构性机会：“六张网”建设将拉动其中核心钢材需求上升；精益化管理、极致降本能力和数智化水平，将成为钢企穿越周期所仰赖的“内功”。 行业内部分化态势凸显 当前，国内 钢铁 市场整体维持供强需弱的格局。产业政策层面，全联冶金商会秘书长石洪卫认为，“十五五”时期，钢铁产业重点政策方向,包括：加强产能治理与产能压减，继续产量调控适配供需，巩固深化绿色发展，实施“反内卷”价格",
-     "source": "东方财富股票",
-     "zh": "碳配额成刚性约束 钢企应调结构挖掘增量市场"
-    },
-    {
-     "title": "日经民调显示，日本首相内阁支持率下降2个百分点至58%",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959941944.html",
-     "pubDate": "Mon, 21 Dec 2026 05:51:44 +0800",
-     "summary": "日经民调显示，日本首相内阁支持率下降2个百分点至58%。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "日经民调显示，日本首相内阁支持率下降2个百分点至58%"
-    },
-    {
-     "title": "特朗普：关税正把世界各地的公司带回美国",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959941875.html",
-     "pubDate": "Mon, 21 Dec 2026 05:41:08 +0800",
-     "summary": "特朗普：关税正把世界各地的公司带回美国。一家安大略公司一直在每周缴纳50万美元的美国关税，现在它正把两条生产线迁往得克萨斯。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "特朗普：关税正把世界各地的公司带回美国"
-    },
-    {
-     "title": "周一（12月21日）重点关注财经事件和经济数据",
-     "link": "https://finance.eastmoney.com/news/1352,202612213959941727.html",
-     "pubDate": "Mon, 21 Dec 2026 05:34:14 +0800",
-     "summary": "① 09:00 中国至12月21日一年期贷款市场报价利率； ② 19:00 英国12月CBI零售销售差值； ③ 23:00 欧元区12月消费者信心指数初值。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "周一（12月21日）重点关注财经事件和经济数据"
-    },
-    {
-     "title": "SpaceX：在16号飞行器推进剂加注过程中，地面侧推进剂系统出现严重泄漏",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959941530.html",
-     "pubDate": "Mon, 21 Dec 2026 05:31:42 +0800",
-     "summary": "SpaceX ：在16号飞行器推进剂加注过程中，地面侧推进剂系统出现严重泄漏，飞行控制人员因此中止了操作。预计将很快完成修复，并计划于明天再次尝试发射。12月21日周一发射尝试的天气条件明显改善，发射窗口仍为75分钟，将于美国中部时间下午3点开启。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "SpaceX：在16号飞行器推进剂加注过程中，地面侧推进剂系统出现严重泄漏"
-    },
-    {
-     "title": "SpaceX称 在第16次飞行推进剂加注过程中 地面侧推进剂系统出现严重泄漏",
-     "link": "https://finance.eastmoney.com/news/1416,202612213959941645.html",
-     "pubDate": "Mon, 21 Dec 2026 05:31:31 +0800",
-     "summary": "SpaceX 称，在第16次飞行推进剂加注过程中，地面侧推进剂系统出现严重泄漏。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "SpaceX称 在第16次飞行推进剂加注过程中 地面侧推进剂系统出现严重泄漏"
-    },
-    {
-     "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
-     "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-     "pubDate": "Sun, 20 Dec 2026 21:30:01 GMT",
-     "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
-     "source": "CNBC",
-     "zh": "SpaceX aborts test flight of Starship, largest rocket ever flown"
     },
     {
      "title": "SpaceX scrubs Starship Flight 16 after ground system propellant leak",
@@ -2353,14 +2377,6 @@
      "zh": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?"
     },
     {
-     "title": "SA Asks: Which biotechs are most likely to be acquired near term?",
-     "link": "https://seekingalpha.com/news/4684875-sa-asks-which-biotechs-are-most-likely-to-be-acquired-near-term?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 20 Dec 2026 15:06:36 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SA Asks: Which biotechs are most likely to be acquired near term?"
-    },
-    {
      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
      "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
      "pubDate": "Sun, 20 Dec 2026 20:06:14 GMT",
@@ -2375,14 +2391,6 @@
      "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
      "source": "CNBC",
      "zh": "Anthropic to block Claude from being used to pretrain new AI models"
-    },
-    {
-     "title": "US intelligence points to Russia in deadly Serbian blast",
-     "link": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
-     "pubDate": "Sun, 20 Dec 2026 18:28:16 GMT",
-     "summary": "Belgrade is reluctant to blame its traditional ally Moscow for the explosion ahead of presidential elections on December 27",
-     "source": "Financial Times",
-     "zh": "US intelligence points to Russia in deadly Serbian blast"
     },
     {
      "title": "&apos;Dunesday&apos; shattered domestic box office records but didn&apos;t live up to analysts&apos; lofty expectations",
@@ -2415,6 +2423,14 @@
      "summary": "12月20日，中央财经委员会办公室分管日常工作的副主任、中央农村工作领导小组办公室主任韩文秀在第18届中国经济年会（2026—2027）上表示， 2026年是“十五五”开局之年 ，我国经济稳健前行，动能向新、结构向优态势更趋明显，彰显强大韧性和活力。主要经济指标保持在合理区间。经济增长速度位居主要经济体前列，国内生产总值的规模和人均水平将迈上新台阶、实现新突破。 韩文秀指出，中央经济工作会议提出的明年经济工作总体要求，坚持目标导向和问题导向相结合，明确了经济工作的重点和方向。总体要求提出了新的重大举措，包括“ 把实施扩大内需战略和就业优先战略摆在突出位置 ”“加力稳就业、稳企业、稳市场、稳预期",
      "source": "东方财富资讯",
      "zh": "中财办：加强宏观政策与改革举措协同配合"
+    },
+    {
+     "title": "China’s AI industry is in a dark mood",
+     "link": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
+     "pubDate": "Sun, 20 Dec 2026 18:00:01 GMT",
+     "summary": "Setbacks severely dented the ability to keep pace with increasingly powerful American models",
+     "source": "Financial Times",
+     "zh": "China’s AI industry is in a dark mood"
     },
     {
      "title": "做实项目推介“后半篇文章”",
@@ -2471,22 +2487,6 @@
      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
      "source": "MarketWatch",
      "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
-    },
-    {
-     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-     "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-     "pubDate": "Sun, 20 Dec 2026 16:45:00 GMT",
-     "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-     "source": "MarketWatch",
-     "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
-    },
-    {
-     "title": "A股突发！广大特材董事长兼总经理徐卫明被取保候审",
-     "link": "https://stock.eastmoney.com/news/11134,202612203959874560.html",
-     "pubDate": "Mon, 21 Dec 2026 00:39:00 +0800",
-     "summary": "【导读】 广大特材 董事长兼总经理徐卫明因涉嫌内幕交易被取保候审 中国基金报记者夏天 12月20日晚间， 广大特材 （证券代码：688186）发布公告称，公司于12月19日收到公司实际控制人之一、董事长兼总经理徐卫明的通知， 徐卫明因涉嫌内幕交易案 ，常州市公安局对其出具了 《取保候审决定书》 ，期限自2026年12月18日起算。 对于上述事项， 广大特材 表示，截至公告披露日，徐卫明能够正常履职，公司日常经营运作正常，各项工作有序开展，公司及子公司各项生产经营情况正常， 公司控制权未发生变化 。 公司同时称，截至公告披露日，尚未收到相关机关对公司的任何调查或者配合调查文件，亦未知悉上述事项调",
-     "source": "东方财富资讯",
-     "zh": "A股突发！广大特材董事长兼总经理徐卫明被取保候审"
     }
    ]
   },

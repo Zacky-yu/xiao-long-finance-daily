@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/20 09:52:02",
+ "generated_at": "2026/12/20 10:01:49",
  "recent_days": 7,
  "industries": [
   {
@@ -1754,6 +1754,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "越南跨境小包清关时效从5天涨到12天，是货代问题还是政策变了？",
+     "link": "https://www.baijing.cn/question/639540",
+     "pubDate": "Sun, 20 Dec 2026 01:54:58 +0000",
+     "summary": "我们做东南亚跨境小包，日均约800票，主要走越南和菲律宾，用Shopee和TikTok Shop的官方物流加两家货代直发。上个月起越南段清关时效从平均5天涨到12天，COD签收率从78%掉到61%，回款周期从14天拉长到26天，现金流明显吃紧。换过一家货代、改过申报品名和HS编码，问题没解决。现在是继续压货代时效，还是转备货到越南本地仓？",
+     "source": "白鲸出海",
+     "zh": "越南跨境小包清关时效从5天涨到12天，是货代问题还是政策变了？"
+    },
+    {
+     "title": "我们厌恶的形式主义，有时恰恰在保护我们",
+     "link": "https://www.huxiu.com/article/4915006.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 09:51:38 +0800",
+     "summary": "本文来自微信公众号： 防冷书斋 ，作者：防冷涂的蜡 工业革命以来，人类一直在想办法减少完成一项工作所需的劳动。 今天，一家企业可以为了缩短几秒钟的生产时间反复改造生产线，却也能让几十名员工花一个下午，把早已发到群里的材料再念一遍。 技术在不断提高效率，形式主义却始终伴随着现代组织。 形式主义最荒唐的地方，是许多原本为工作服务的程序，最后反倒成了工作的目的。一个员工认真干了一年活，到了年底，还得搭上几个周末排练节目，以证明自己对公司的态度。企业花钱雇人做事，员工还得另外花时间来证明自己在做事。 市场竞争已经淘汰了无数落后的生产方式，为什么偏偏没能淘汰形式主义？那些最讲究成本和效率的企业，照样有开",
+     "source": "虎嗅",
+     "zh": "我们厌恶的形式主义，有时恰恰在保护我们"
+    },
+    {
+     "title": "万字盘点AI 安全赛道：为什么说2027年最大的机会，藏在权限和认证里",
+     "link": "https://www.huxiu.com/article/4915005.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 09:49:00 +0800",
+     "summary": "本文来自微信公众号： 深思圈 ，作者：深思圈，原文标题：《万字盘点 AI 安全赛道：为什么说 2027 年最大的机会，藏在权限和认证里》 2026年的AI安全赛道，出现了一个很明显的剪刀差。钱在加速往里涌，上半年65笔AI安全风投拿走约30亿美元，占全网络安全风投的40%；前三季度并购飙升到40起，是2025年全年的四倍。F5收购Zenity开出7亿美元加留任股权，对应2027财年约2000万美元的收入指引，前瞻收入倍数超过35倍。 但另一边，企业真正花在AI安全上的钱只占平均安全预算的3%，Gartner预计整个保护AI的软件市场到2027年才接近48亿美元。 资本跑在客户真实预算前面，背后",
+     "source": "虎嗅",
+     "zh": "万字盘点AI 安全赛道：为什么说2027年最大的机会，藏在权限和认证里"
+    },
+    {
      "title": "外媒吐槽微软 Microsoft 365 Personal 订阅计划“涨价又缩水”，所谓“独家优惠价”实为两年前标准价",
      "link": "https://www.ithome.com/1/044/669.htm",
      "pubDate": "Sun, 20 Dec 2026 01:30:24 GMT",
@@ -1882,28 +1906,12 @@ window.INDUSTRY_DATA = {
      "zh": "为什么汽车上的塑料件越来越多？"
     },
     {
-     "title": "梁杰财葬礼36小时，千千万万的Jacky不想沉默",
-     "link": "https://www.huxiu.com/article/4915000.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 08:49:37 +0800",
-     "summary": "本文来自微信公众号： 新周刊 ，作者：张文曦，编辑：桃子酱 42岁的中国籍厨师梁杰财(Jacky Liang)在纽约遇袭身亡两周后，当地时间12月18日，其亲友在位于布鲁克林湾脊区65街1275号的万寿殡仪馆为他举行了告别仪式。 “那个本应该和我一起面对未来、和我生活几年的人，他已经不能再开口说话了。”梁杰财表弟吴继明表示。 “今天，我站在这里并不是我比任何人勇敢，而是那个本应该和我一起面对未来、和我生活几年的人，他已经不能再开口说话了。我多么希望我还是原来那个和表哥一起摆摊卖肠粉的小伙，我多么希望我从来没有出现在你们面前。” 42岁的中国籍厨师梁杰财（Jacky Liang）在纽约遇袭身亡两",
-     "source": "虎嗅",
-     "zh": "梁杰财葬礼36小时，千千万万的Jacky不想沉默"
-    },
-    {
      "title": "A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe (Ionut Arghire/SecurityWeek)",
      "link": "https://www.techmeme.com/261219/p16#a261219p16",
      "pubDate": "Sat, 19 Dec 2026 19:20:00 -0500",
      "summary": "Ionut Arghire / SecurityWeek : A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe &nbsp; &mdash;&nbsp; Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting IC",
      "source": "Techmeme",
      "zh": "A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe (Ionut Arghire/SecurityWeek)"
-    },
-    {
-     "title": "年收入38亿的基层医疗明星企业，被6.3亿元对赌债务困住",
-     "link": "https://www.huxiu.com/article/4914996.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 08:08:37 +0800",
-     "summary": "本文来自微信公众号： 动脉网 ，作者：张晓旭 年底将至，又一家拟上市公司的对赌条款即将触发股权赎回。 据基层医疗终端服务提供商“好医生云医疗”的招股书披露，按公司与上市前投资方的约定，若公司未能在2026年底前完成上市或被并购，投资方有权要求赎回股份（当然，投资方也可不要求赎回），账面权益股份赎回负债达6.33亿元。 更关键的是，好医生云医疗最近一次招股书的数据显示，公司账面现金及现金等价物仅有4872.9万元，这是公司二次递表后的现状。当前，上市流程仍在中国证监会境外上市备案的补充材料环节。 事实上，从业务层面看，好医生云医疗是一家已实现规模化收入的公司，被业界称为医疗界的“拼多多”。截至2",
-     "source": "虎嗅",
-     "zh": "年收入38亿的基层医疗明星企业，被6.3亿元对赌债务困住"
     },
     {
      "title": "A look at Shenzhen&apos;s AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China (Gill Plimmer/Financial Times)",
@@ -1984,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "Amanda Caswell / The New Stack : Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain &nbsp; &mdash;&nbsp; Anthropic has released Rattle, a Rust-like programming language that incorporates formal ",
      "source": "Techmeme",
      "zh": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)"
-    },
-    {
-     "title": "The best gadgets to make traveling easier this holiday season",
-     "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-     "pubDate": "Sat, 19 Dec 2026 17:23:18 +0000",
-     "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
-     "source": "TechCrunch",
-     "zh": "The best gadgets to make traveling easier this holiday season"
     }
    ]
   },
@@ -2250,6 +2250,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "一家运营12年理财平台突然停兑，警方已介入调查",
+     "link": "http://www.eeo.com.cn/2026/1220/1133022.shtml",
+     "pubDate": "Sun, 20 Dec 2026 09:52:10 +0800",
+     "summary": "近日，多名投资者在社交平台反映，大象国际平台出现提现问题。 12月15日，大象国际发布《大象国际合伙平台转型暨业务调整通知》称，平台已平稳运行十二年，但因不可抗力因素，不得不对平台进行转型调整。 大象国际称，自12月15日起停发产品、关闭充值、取款等功能，但App及网站可正常访问，客服及线下服务人员一直在线。 对于资金如何返还，大象国际表示，目前正在对平台存量资金进行加紧清算，并提出“本息...",
+     "source": "经济观察网",
+     "zh": "一家运营12年理财平台突然停兑，警方已介入调查"
+    },
+    {
+     "title": "利好来了！全球股市发出重要信号！巨额买盘年底将至",
+     "link": "https://finance.eastmoney.com/news/1352,202612203959808339.html",
+     "pubDate": "Sun, 20 Dec 2026 09:50:19 +0800",
+     "summary": "在经历了一轮大幅下跌和估值消化后，全球股市等来了逆向买入的信号。 近日， 美国银行 策略师Michael Hartnett在研究报告中表示，12月全球股市遭遇的深度抛售触发了逆向买入信号， 91%的国家和地区股指低于其50日和200日移动均线 ，这反映出股市“严重超卖”。Hartnett指出，过去该信号触发后的四周内，股市平均涨幅通常可达至多5%。 同时， 摩根大通 预计，养老基金、主权财富基金等大型机构的年末调仓，可能带来 约1400亿美元的全球股票买盘 ，较一周前的预测上调40%。 美银：全球股市触发逆向买入信号 根据美银历史版《The Flow Show》报告，当MSCI全球所有国家指数",
+     "source": "东方财富股票",
+     "zh": "利好来了！全球股市发出重要信号！巨额买盘年底将至"
+    },
+    {
      "title": "99%的人还活在过去！硅谷大佬长文刷屏“2027 AI10倍加速！”马斯克赞同",
      "link": "https://wallstreetcn.com/articles/3788519",
      "pubDate": "Sun, 20 Dec 2026 09:47:30 +0800",
@@ -2258,12 +2274,44 @@ window.INDUSTRY_DATA = {
      "zh": "99%的人还活在过去！硅谷大佬长文刷屏“2027 AI10倍加速！”马斯克赞同"
     },
     {
-     "title": "下周别忘了打新！预期“高中签率”新股来了",
-     "link": "https://stock.eastmoney.com/news/11219,202612203959807139.html",
-     "pubDate": "Sun, 20 Dec 2026 09:37:19 +0800",
-     "summary": "【导读】下周2只新股可申购， 宇隆科技 发行股份总数排名年内第13位 A股打新投资者注意啦！ 根据目前发行安排，下周有2只新股可申购。 12月22日可申购深交所创业板新股 宇隆科技 ，12月23日可申购北交所新股 鑫巨宏 。 宇隆科技 此次发行的股份总数，排名2026年以来沪深两市新股第13位，即投资者申购宇隆科技， 中签概率较高 。 宇隆科技 ：国内显示用智能控制卡头部企业 宇隆科技的申购代码是 301698 ，发行价与发行市盈率均尚未披露，参考行业市盈率为52.19倍。 宇隆科技此次发行股份总数为1.29亿股，网上发行股份数量为1549万股。投资者参与网上申购宇隆科技，申购股份数量上限为1",
-     "source": "东方财富资讯",
-     "zh": "下周别忘了打新！预期“高中签率”新股来了"
+     "title": "俄罗斯炼油厂遭袭",
+     "link": "https://finance.eastmoney.com/news/1356,202612203959808946.html",
+     "pubDate": "Sun, 20 Dec 2026 09:46:58 +0800",
+     "summary": "乌方称袭击俄罗斯南部一处炼油厂。 乌克兰武装部队总参谋部19日在社交媒体发文说，18日晚至19日凌晨，乌军袭击了位于俄罗斯克拉斯诺达尔边疆区的伊利斯基炼油厂。 乌军总参谋部称，过去一夜，伊利斯基炼油厂所在的谢韦尔斯基区发生多起爆炸和火灾。该炼油厂是俄南部最大的炼油厂之一，每年加工石油约660万吨，为俄罗斯军队供应燃料。 此外，过去一夜，乌军还袭击了克拉斯诺达尔边疆区滨海阿赫塔尔斯克市一处 无人机 港。 来源：新华社 （文章来源：中国能源报）",
+     "source": "东方财富股票",
+     "zh": "俄罗斯炼油厂遭袭"
+    },
+    {
+     "title": "爆炸起火，霍尔木兹海峡突发",
+     "link": "https://finance.eastmoney.com/news/11233,202612203959808868.html",
+     "pubDate": "Sun, 20 Dec 2026 09:46:57 +0800",
+     "summary": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火。 伊朗伊斯兰革命卫队海军19日发表声明说，当天霍尔木兹海峡又有两艘“违规”油轮发生爆炸并起火，当天涉事油轮已达4艘。 声明说，这两艘油轮在霍尔木兹海峡东部进行船对船原油转运作业时发生爆炸。 声明还说，伊方对海上违规行为采取的应对行动“将不限于违规行为发生地点”，不受地理范围限制。 革命卫队海军当天早些时候发表声明说，两艘油轮在经霍尔木兹海峡未经许可的航线通行时触雷爆炸并起火，事发地点分别位于阿曼盖奈姆岛以北和霍尔木兹海峡东部水域。 来源：新华社 （文章来源：中国能源报）",
+     "source": "东方财富股票",
+     "zh": "爆炸起火，霍尔木兹海峡突发"
+    },
+    {
+     "title": "美邦服饰出手自救！股价首次跌破1元",
+     "link": "https://finance.eastmoney.com/news/11215,202612203959808486.html",
+     "pubDate": "Sun, 20 Dec 2026 09:43:00 +0800",
+     "summary": "“美特斯邦威——不走寻常路”的广告词，曾经风靡一时，该品牌也一度成为年轻群体的热门选择。如今，这家公司却滑向了退市边缘。 12月18日晚， 美邦服饰 (002269)公告称，公司股票当日收盘价为0.93元/股， 首次低于1元 ，存在可能因股价低于面值被终止上市的风险。 就在公司收盘价跌破1元的当日， 美邦服饰 还专门发布了一份关于2027战略调整及市场关切的补充说明。 美邦服饰 称，会坦然面对短期阵痛；公司明确会正视资金压力，全力改善经营基本面。公司说，组织调整的本质是缩短链路，用效率换价值。公司本次调整收缩的是滞后的体制与总部中转层，绝不是放弃经营与履约。 再往前回溯一天，12月17日，美邦",
+     "source": "东方财富股票",
+     "zh": "美邦服饰出手自救！股价首次跌破1元"
+    },
+    {
+     "title": "特朗普：芯片是在中国台湾生产的 就是在中国生产的",
+     "link": "https://finance.eastmoney.com/news/1360,202612203959808660.html",
+     "pubDate": "Sun, 20 Dec 2026 09:42:00 +0800",
+     "summary": "21财经12月20日电，当地时间18日，美国总统特朗普在被问及美国先进 半导体 出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国几乎不生产芯片，准确地说，芯片是在中国台湾生产的。特朗普说：“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。”特朗普公开表态后，在岛内引起高度关注。多家台湾主流媒体以“特朗普将台湾制造称为中国制造”为题进行报道。台湾资深媒体人谢寒冰在岛内政论节目上表示，特朗普受访时一直不断强调“芯片是在中国制造”，他在内心认为“台湾就是中国一部分”。台湾时事评论员杨永明认为，特朗普并非口误，他已经接受了中国大陆对于 台湾问题 的立场。(经济日报) （文章来源",
+     "source": "东方财富股票",
+     "zh": "特朗普：芯片是在中国台湾生产的 就是在中国生产的"
+    },
+    {
+     "title": "四川：力争到2030年磷化工产值达2500亿元",
+     "link": "https://finance.eastmoney.com/news/1355,202612203959808232.html",
+     "pubDate": "Sun, 20 Dec 2026 09:41:50 +0800",
+     "summary": "新华财经成都12月20日电（记者袁波） 记者19日从四川省经济和信息化厅获悉，《四川省 磷化工 产业发展和磷石膏 综合 利用行动方案》已正式印发，方案提出到2030年，四川省 磷化工 创新能力、产业结构、绿色发展、产业生态全面提质， 力争产值达2500亿元 ，带动全产业链产值突破万亿元。 磷矿，是磷肥的主要原料，也被称为粮食的“粮食”。如今，它不仅用在田间地头，还在 新能源 新材料 和集成电路产业中扮演关键角色。 四川省经济和信息化厅化工产业处相关负责人说：“四川 磷化工 产业有亮眼的一面，也有需要补课的一面。” 亮眼首先在上游。四川省自然资源厅披露的数据显示，“十四五”以来，依托新一轮找矿突",
+     "source": "东方财富股票",
+     "zh": "四川：力争到2030年磷化工产值达2500亿元"
     },
     {
      "title": "Senate passes farm bill allowing year-round E15 gasoline; Trump says he will sign",
@@ -2272,46 +2320,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Senate passes farm bill allowing year-round E15 gasoline; Trump says he will sign"
-    },
-    {
-     "title": "王兴兴演讲提及马斯克与SpaceX：算力是未来竞争关键",
-     "link": "https://stock.eastmoney.com/news/11134,202612203959804270.html",
-     "pubDate": "Sun, 20 Dec 2026 09:06:16 +0800",
-     "summary": "近日，在北京举办的一场企业论坛上，宇树科技创始人兼CEO王兴兴在介绍宇树科技的 机器人 成果后指出：“大家可以关注 SpaceX 这家公司。它原本是一家火箭公司，但现在已经快要成为全球最大的算力公司了。” 王兴兴进一步表示， SpaceX 在美国大规模建设算力设施，马斯克本人也在推进相关算力工厂。这不是王兴兴第一次提及马斯克主导的算力布局。 算力成为关键 “马斯克希望建造非常大规模的算力工厂，也希望未来的 AI芯片 由他自己来制造。”王兴兴在演讲中说道。 他认为马斯克的选择方向清晰：“某种意义上，马斯克想得非常明白： 未来算力才是最重要的，模型反而是其次 。谁的算力多谁就赢了，这是最关键的。”",
-     "source": "东方财富资讯",
-     "zh": "王兴兴演讲提及马斯克与SpaceX：算力是未来竞争关键"
-    },
-    {
-     "title": "汇丰银行、宜家等178个机构官网被注入恶意代码 国安部：警惕正牌官网藏“毒”",
-     "link": "https://finance.eastmoney.com/news/1360,202612203959804371.html",
-     "pubDate": "Sun, 20 Dec 2026 08:50:00 +0800",
-     "summary": "近日，有攻击者利用网站优化平台Optimizely的漏洞，向BBC、CNN、汇丰 银行 、Zoom、宜家等 178个机构的官网注入了恶意代码 。这些网站的服务器并未被攻破，但恶意脚本却随着网站正常调用的第三方服务，进入了用户的浏览器。链上交易记录显示，攻击者的钱包已收到多笔加密货币，而有多少 银行 卡号和登录凭据流向攻击者的服务器，目前仍不得而知。这起事件再次为我们敲响了警钟：数字时代的 软件供应链安全不容忽视 。 一处改写，多站同步 这次事件中，受害网站自身服务器和业务代码并未被攻破，攻击者把黑手伸向了它们共同依赖的上游平台。相关平台配置被篡改后，恶意脚本随正常网页资源一同下发，进而在用户浏",
-     "source": "东方财富资讯",
-     "zh": "汇丰银行、宜家等178个机构官网被注入恶意代码 国安部：警惕正牌官网藏“毒”"
-    },
-    {
-     "title": "年内94家企业终止IPO：北交所占比近六成 有企业主动撤回后仍被监管追责",
-     "link": "https://finance.eastmoney.com/news/11158,202612203959802117.html",
-     "pubDate": "Sun, 20 Dec 2026 08:22:19 +0800",
-     "summary": "12月17日，中国盐业股份有限公司(下称中盐股份)撤回沪市主板IPO申请，从受理到撤回历时352天。这是年内又一家停在“入口关”前的企业。 中新经纬根据交易所IPO终止审核信息统计，截至12月17日，年内沪深北交易所共有94家拟IPO(首次公开募股)企业终止审核(撤材料+终止注册)。业内人士认为，企业主动撤回上市申请，是基本面、监管压力与估值环境三重因素共振的结果。 北交所成撤单“高发区” 分板块看，终止IPO的企业高度集中于北交所，94家终止企业中，北交所53家，科创板19家、创业板9家、沪市主板8家、深市主板5家。 据“上交所企业上市服务”微信公众号，截至12月13日，各板块在审企业共36",
-     "source": "东方财富资讯",
-     "zh": "年内94家企业终止IPO：北交所占比近六成 有企业主动撤回后仍被监管追责"
-    },
-    {
-     "title": "应对AI挑战 微软年内第二次提前“后量子加密”部署",
-     "link": "https://finance.eastmoney.com/news/11158,202612203959801583.html",
-     "pubDate": "Sun, 20 Dec 2026 08:07:22 +0800",
-     "summary": "当地时间12月18日，全球软件巨头 微软 宣布，将进一步加快旗下关键产品和服务的加密技术升级。当前，AI在数学推理领域的快速突破，正迫使科技巨头重新评估传统加密技术的安全期限，原本为量子计算时代准备的防御措施被大幅提前。 微软 年内第二次提前“后量子加密”部署 微软 公司表示，将加快加密体系升级计划，将旗下关键产品和服务、向结合后量子密码技术的混合加密体系过渡的目标时间，从2029年提前到2027年。这已经是微软今年第二次提前这一时间表。 微软给出的理由很直接：近期的研究发现， 人工智能 可以找到新的攻击办法，尝试破解密码学背后的数学原理，这会增加现有加密算法被发现关键弱点的风险。不过微软同时",
-     "source": "东方财富资讯",
-     "zh": "应对AI挑战 微软年内第二次提前“后量子加密”部署"
-    },
-    {
-     "title": "350亿市场或生变！全国生物药集采文件发布 允许原研药以较高价格“视同中选”",
-     "link": "https://stock.eastmoney.com/news/11134,202612203959801382.html",
-     "pubDate": "Sun, 20 Dec 2026 08:04:47 +0800",
-     "summary": "随着采购文件正式发布，全国单抗类生物药集采的重头戏即将拉开帷幕。 12月18日晚，全国单抗类制剂联盟采购办公室发布《全国药品联盟集中带量采购（单克隆抗体类）采购文件》（以下简称《采购文件》）。 《采购文件》介绍，本次单抗集中带量采购品种包括阿达木单抗、贝伐珠单抗、地舒单抗（120mg）、地舒单抗（60mg）、利妥昔单抗、曲妥珠单抗、托珠单抗及英夫利西单抗注射剂，共计8个品种15个品规（儿童专用规格、皮下注射制剂除外）。采购周期自中选结果实际执行日起至2030年6月30日。 在现场递交报价材料环节，据《采购文件》，2026年12月29日上午8:00开始接收报价材料，递交截止时间为当日上午9:30",
-     "source": "东方财富资讯",
-     "zh": "350亿市场或生变！全国生物药集采文件发布 允许原研药以较高价格“视同中选”"
     },
     {
      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
@@ -2480,14 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
      "source": "Financial Times",
      "zh": "Iran stand-off threatens to derail US defence bill for first time in 65 years"
-    },
-    {
-     "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-     "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-     "pubDate": "Sat, 19 Dec 2026 06:00:01 GMT",
-     "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
-     "source": "CNBC",
-     "zh": "Countries are racing to build small nuclear reactors. They disagree on who should pay"
     }
    ]
   },

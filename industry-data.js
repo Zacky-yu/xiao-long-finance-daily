@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/21 03:32:19",
+ "generated_at": "2026/12/21 03:51:48",
  "recent_days": 7,
  "industries": [
   {
@@ -290,14 +290,6 @@ window.INDUSTRY_DATA = {
      "zh": "What does Trump's 'made in China' remark expose about US chip export policy?"
     },
     {
-     "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
-     "link": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
-     "pubDate": "Sun, 20 Dec 2026 05:34:35 GMT",
-     "summary": "Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land",
-     "source": "SemiAnalysis",
-     "zh": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market"
-    },
-    {
      "title": "Kingwaytek eyes 2027 autonomous driving commercialization as new profit driver",
      "link": "https://www.digitimes.com/news/a20261218PD222/autonomous-driving-online-kingwaytek-2027-profit.html",
      "pubDate": "Sun, 20 Dec 2026 00:43:44 GMT",
@@ -496,6 +488,14 @@ window.INDUSTRY_DATA = {
      "summary": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
      "source": "Electronics Weekly",
      "zh": "Navitas and  X-Fab to invest $100m in SiC by 2030"
+    },
+    {
+     "title": "Eicedriver 650V half-bridge gate driver ICs",
+     "link": "https://www.electronicsweekly.com/news/products/eicedriver-650v-half-bridge-gate-driver-ics-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:03:22 +0000",
+     "summary": "Infineon has introduced two EiceDRIVER 650V half-bridge gate driver ICs for IGBTs, silicon MOSFETs and CoolSiC MOSFETs. The devices are the industry’s first 650V half-bridge gate driver ICs to integrate […] The post Eicedriver 650V half-bridge gate driver ICs appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Eicedriver 650V half-bridge gate driver ICs"
     }
    ]
   },
@@ -505,6 +505,14 @@ window.INDUSTRY_DATA = {
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "Solar Generator for Home Backup: How US Households Are Building Their Own Resilience",
+     "link": "https://roboticsandautomationnews.com/2026/12/20/solar-generator-for-home-backup/109157/",
+     "pubDate": "Sun, 20 Dec 2026 19:37:48 +0000",
+     "summary": "A solar generator for home backup allows a home to power essential appliances during a power outage. It doesn’t use any fuel and can be recharged using either sunlight or wall outlets. For most families, this is one of the easiest and most cost-effective ways to gain some energy independence from th",
+     "source": "Robotics & Automation",
+     "zh": "Solar Generator for Home Backup: How US Households Are Building Their Own Resilience"
+    },
     {
      "title": "How Automation is Changing Billing Work Inside Epic",
      "link": "https://roboticsandautomationnews.com/2026/12/20/how-automation-is-changing-billing-work-inside-epic/109154/",
@@ -544,14 +552,6 @@ window.INDUSTRY_DATA = {
      "summary": "Greater transparency about training data, smaller robot models and new ways of measuring the performance of autonomous vehicles could characterize the development of physical AI in 2027, according to Zach Greenberger, CEO of Empiric Earth. Greenberger, whose company develops infrastructure for physi",
      "source": "Robotics & Automation",
      "zh": "Five predictions for physical AI and autonomous driving in 2027"
-    },
-    {
-     "title": "Punky Tiger Labs demonstrates humanoid robot with persistent memory",
-     "link": "https://roboticsandautomationnews.com/2026/12/20/punky-tiger-labs-demonstrates-humanoid-robot-with-persistent-memory/109123/",
-     "pubDate": "Sun, 20 Dec 2026 16:07:58 +0000",
-     "summary": "Punky Tiger Labs, an artificial intelligence software developer based in Burbank, California, has demonstrated a humanoid robot running its ELIOT software with the ability to retain information from earlier interactions. The demonstration took place on December 5 at the NEX-T AI Summit at the Stanfo",
-     "source": "Robotics & Automation",
-     "zh": "Punky Tiger Labs demonstrates humanoid robot with persistent memory"
     },
     {
      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -1346,6 +1346,14 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)"
     },
     {
+     "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+     "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
+     "summary": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch… The post Starship Flight 16 set for launch with double catch attempt at Starbase appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 set for launch with double catch attempt at Starbase"
+    },
+    {
      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
      "pubDate": "Sat, 19 Dec 2026 17:45:09 +0000",
@@ -1360,6 +1368,14 @@ window.INDUSTRY_DATA = {
      "summary": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
      "source": "Space.com",
      "zh": "SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today"
+    },
+    {
+     "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
+     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A"
     },
     {
      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
@@ -1458,6 +1474,22 @@ window.INDUSTRY_DATA = {
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     },
     {
+     "title": "Weather further delays Ariane 6 launch with MetOp-SGB1",
+     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
+     "summary": "Arianespace’s Ariane 6 launch with EUMETSAT’s MetOp-SGB1 weather satellite has been delayed until at least… The post Weather further delays Ariane 6 launch with MetOp-SGB1 appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Weather further delays Ariane 6 launch with MetOp-SGB1"
+    },
+    {
+     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
+     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
+    },
+    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1498,44 +1530,12 @@ window.INDUSTRY_DATA = {
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
     },
     {
-     "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-     "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-     "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
-     "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […] The post MVPCU: The Game-Changing Centra",
-     "source": "SpaceNews",
-     "zh": "MVPCU: The Game-Changing Centralized Power Conditioning Unit"
-    },
-    {
-     "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
-     "link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
-     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
-     "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
-     "source": "SpaceNews",
-     "zh": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities"
-    },
-    {
-     "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
-     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
-     "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
-    },
-    {
-     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
-     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
-     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
-    },
-    {
-     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
-     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
+     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
+     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
     }
    ]
   },
@@ -1781,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "3FS: High Performance Distributed Filesystem",
      "link": "https://github.com/deepseek-ai/3fs",
      "pubDate": "Sun, 20 Dec 2026 18:22:56 +0000",
-     "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 78 # Comments: 19",
+     "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 95 # Comments: 27",
      "source": "Hacker News",
      "zh": "3FS: High Performance Distributed Filesystem"
     },
@@ -1789,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "A 17 year old macOS bug",
      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
      "pubDate": "Sun, 20 Dec 2026 18:11:16 +0000",
-     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 30 # Comments: 1",
+     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 36 # Comments: 2",
      "source": "Hacker News",
      "zh": "A 17 year old macOS bug"
     },
@@ -1797,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
      "link": "https://luxir.org/",
      "pubDate": "Sun, 20 Dec 2026 17:54:24 +0000",
-     "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 16 # Comments: 0",
+     "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 21 # Comments: 1",
      "source": "Hacker News",
      "zh": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine"
     },
@@ -1813,17 +1813,9 @@ window.INDUSTRY_DATA = {
      "title": "Lode Runner 2099 (now with online vs/coop play)",
      "link": "https://loderunner2099.techpique.com",
      "pubDate": "Sun, 20 Dec 2026 17:41:43 +0000",
-     "summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 9 # Comments: 1",
+     "summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 11 # Comments: 2",
      "source": "Hacker News",
      "zh": "Lode Runner 2099 (now with online vs/coop play)"
-    },
-    {
-     "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-     "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
-     "pubDate": "Sun, 20 Dec 2026 17:35:58 +0000",
-     "summary": "Article URL: https://twitter.com/IndieGameJoe/status/2134655237818294442 Comments URL: https://news.ycombinator.com/item?id=50979301 Points: 66 # Comments: 41",
-     "source": "Hacker News",
-     "zh": "Rozz Games quits the game industry after someone used ChatGPT to clone his game"
     },
     {
      "title": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
@@ -1845,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
      "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
      "pubDate": "Sun, 20 Dec 2026 16:57:50 +0000",
-     "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 79 # Comments: 36",
+     "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 87 # Comments: 41",
      "source": "Hacker News",
      "zh": "Eating blueberries increases blood flow to brain regions linked to cognition"
     },
@@ -1856,6 +1848,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： Mulan看世界 ，作者：Mulan往里走 当越来越多的人开始向豆包、DeepSeek、ChatGPT提问，品牌自然希望自己的名字能出现在AI的答案和推荐里。 不久前，一家企业进行GEO（生成式引擎优化）项目招标，竟然吸引了100多家企业参与竞标。今年的媒体和广告行业会议上，GEO更是一个绕不开的热词。 新技术催生新需求，越来越多的企业和品牌扎堆采购GEO，这并不奇怪。问题在于，这场由AI坐庄的新营销战役，很快就把媒体卷了进去。 01 GEO正以十年前SEO的方式疯长 2026年，GEO赛道从抢滩期迅速进入“贴身肉搏”。搞技术的、玩流量的，甚至连机构媒体都蜂拥入场。 从最",
      "source": "虎嗅",
      "zh": "机构媒体沦为GEO的铺量垃圾场"
+    },
+    {
+     "title": "It's already too late",
+     "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+     "pubDate": "Sun, 20 Dec 2026 16:41:00 +0000",
+     "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 544 # Comments: 505",
+     "source": "Hacker News",
+     "zh": "It's already too late"
     },
     {
      "title": "Quest Diagnostics says a breach found in October exposed ~2.45M people&apos;s data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs (Lawrence Abrams/BleepingComputer)",
@@ -2002,6 +2002,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "3 cool AI features you can try on your Apple Watch",
+     "link": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+     "pubDate": "Sun, 20 Dec 2026 19:30:00 +0000",
+     "summary": "Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.",
+     "source": "Engadget",
+     "zh": "3 cool AI features you can try on your Apple Watch"
+    },
+    {
      "title": "Samsung Galaxy Studio and Galaxy Buds Active get a step closer to launch as they get Bluetooth certified",
      "link": "https://www.gsmarena.com/samsung_galaxy_studio_galaxy_buds_active_bluetooth_sig_certified-news-75994.php",
      "pubDate": "Sun, 20 Dec 2026 20:21:02 +0100",
@@ -2048,14 +2056,6 @@ window.INDUSTRY_DATA = {
      "summary": "You might assume the mysterious white squares on top of traffic lights are watching us. And in a way, they are, but not for the reasons you think.",
      "source": "Engadget",
      "zh": "What are those white squares on top of traffic lights actually for?"
-    },
-    {
-     "title": "Those black boxes mounted near traffic lights serve a little-known purpose",
-     "link": "https://www.engadget.com/2345416/black-boxes-mounted-near-traffic-lights-little-known-purpose/",
-     "pubDate": "Sun, 20 Dec 2026 18:00:00 +0000",
-     "summary": "Not every black box near a traffic signal is the same. Get the explanation of how they work, what they detect, where they struggle and how to tell them apart.",
-     "source": "Engadget",
-     "zh": "Those black boxes mounted near traffic lights serve a little-known purpose"
     },
     {
      "title": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",
@@ -2250,6 +2250,38 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Brazil’s Raizen taps Moelis, Citi for potential $9B fuel business sale: Reuters",
+     "link": "https://seekingalpha.com/news/4684873-brazil-s-raizen-taps-moelis-citi-for-potential-9b-fuel-business-sale-reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 20 Dec 2026 14:34:05 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Brazil’s Raizen taps Moelis, Citi for potential $9B fuel business sale: Reuters"
+    },
+    {
+     "title": "Anthropic to block Claude from being used to pretrain new AI models",
+     "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+     "pubDate": "Sun, 20 Dec 2026 19:30:58 GMT",
+     "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+     "source": "CNBC",
+     "zh": "Anthropic to block Claude from being used to pretrain new AI models"
+    },
+    {
+     "title": "中国地震台网正式测定：12月21日03时00分在新疆和田地区和田县（北纬36.60度，东经80.00度）发生3.2级地震",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959938139.html",
+     "pubDate": "Mon, 21 Dec 2026 03:12:34 +0800",
+     "summary": "中国地震台网正式测定：12月21日03时00分在新疆和田地区和田县（北纬36.60度，东经80.00度）发生3.2级地震，震源深度30千米。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "中国地震台网正式测定：12月21日03时00分在新疆和田地区和田县（北纬36.60度，东经80.00度）发生3.2级地震"
+    },
+    {
+     "title": "伊朗政府机构将暂停办公一天以节约能源",
+     "link": "https://finance.eastmoney.com/news/1356,202612213959937745.html",
+     "pubDate": "Mon, 21 Dec 2026 03:08:15 +0800",
+     "summary": "据伊朗伊斯兰共和国通讯社20日报道，伊朗政府发言人穆哈杰拉尼当天表示，为节约能源，伊朗全国政府机构将于22日暂停办公一天。穆哈杰拉尼说，这一决定已获伊朗内阁批准。届时， 银行 值班网点、公共服务机构和警务机构将维持运转，教学活动将转为线上并推迟两小时开始。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "伊朗政府机构将暂停办公一天以节约能源"
+    },
+    {
      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
      "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
      "pubDate": "Sun, 20 Dec 2026 19:06:43 GMT",
@@ -2258,12 +2290,36 @@ window.INDUSTRY_DATA = {
      "zh": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House"
     },
     {
-     "title": "英伟达据称将与以色列舍巴医疗中心合作开发研究中心",
-     "link": "https://finance.eastmoney.com/news/1354,202612213959937590.html",
-     "pubDate": "Mon, 21 Dec 2026 02:34:00 +0800",
-     "summary": "英伟达 据称将与以色列舍巴医疗中心合作开发研究中心。 （文章来源：财联社）",
+     "title": "2027年能源领域重点任务“圈定” 适度超前扩大有效投资 一大批能源项目蓄势待发",
+     "link": "https://finance.eastmoney.com/news/1352,202612213959936793.html",
+     "pubDate": "Mon, 21 Dec 2026 03:00:16 +0800",
+     "summary": "适度超前扩大有效投资 ，2027年一大批能源项目建设将“提速”。上海证券报记者从国家能源局获悉，近日召开的2027年全国能源工作会议已经“圈定”明年能源领域重点任务，包括把 新型电网打造为“六张网”建设排头兵 。这意味着新型电网建设将更快一步。 国家能源局相关负责人表示，能源项目投资规模大、带动效应强，在全社会固定资产投资中占据重要位置。随着中国式现代化深入推进，特别是“六张网”融合、“ 人工智能 +”等飞速发展，能源消费还将刚性增长， 2030年全国能源 综合 生产能力要达到58亿吨标准煤 ，新型电网、电源、 煤炭 、油气仍有很大投资空间，新型储能、深远海海上风电、绿色燃料等领域更是增长潜力",
      "source": "东方财富股票",
-     "zh": "英伟达据称将与以色列舍巴医疗中心合作开发研究中心"
+     "zh": "2027年能源领域重点任务“圈定” 适度超前扩大有效投资 一大批能源项目蓄势待发"
+    },
+    {
+     "title": "黎首都大规模集会抗议政府措施并要求驱逐美驻黎大使",
+     "link": "https://finance.eastmoney.com/news/11790,202612213959937627.html",
+     "pubDate": "Mon, 21 Dec 2026 02:40:37 +0800",
+     "summary": "数万名黎巴嫩真主党支持者在黎首都贝鲁特市中心举行大规模集会，抗议黎政府近期针对该组织采取的一系列措施，包括将一起涉及真主党的爆炸物运输案移交司法委员会审理。集会期间，真主党领导人还呼吁驱逐美国驻黎大使。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "黎首都大规模集会抗议政府措施并要求驱逐美驻黎大使"
+    },
+    {
+     "title": "卢拉公布新政府部分内阁人选 法莱罗将任外长",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959938066.html",
+     "pubDate": "Mon, 21 Dec 2026 02:39:27 +0800",
+     "summary": "当地时间12月20日，巴西总统卢拉宣布，职业外交官奥多·法莱罗将出任明年1月组建的新一届政府外交部长，接替现任外长毛罗·维埃拉。 现年61岁的法莱罗于1996年进入巴西外交系统工作，现任巴西总统府特别顾问办公室副主任，参与巴西外交政策制定等工作。 卢拉当天还宣布，现任劳动和就业部长、文化部长以及管理和公共服务创新部长将在新一届政府中留任，其余内阁成员人选将于近日陆续公布。 据悉，卢拉将于2027年1月5日宣誓就职，开启其第四个总统任期。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "卢拉公布新政府部分内阁人选 法莱罗将任外长"
+    },
+    {
+     "title": "也门胡塞武装称袭击沙特天然气公司、港口及输油泵站",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959937971.html",
+     "pubDate": "Mon, 21 Dec 2026 02:37:59 +0800",
+     "summary": "当地时间20日晚间，也门胡塞武装发表声明称，胡塞武装实施了三次军事行动，分别打击了沙特阿拉伯的多个目标。 声明称，第一次行动以沙特 天然气 公司、民用工业设施和吉达港为目标，打击直接命中目标地点，造成设施受损并引发火灾。第二次行动针对吉赞港，打击精准命中目标，对 港口 造成破坏。第三次行动以沙特首都利雅得的东西输油管线5号泵站为目标，并成功实现打击目标。 声明还表示，上述行动是对沙特方面袭击也门拉斯伊萨港，以及对也门军事行动的回应。 当天稍早前，沙特阿拉伯主导的多国联军发言人图尔基·马利基说，沙特西部 港口 城市吉达的一家 天然气 公司当天遭也门胡塞武装 无人机 袭击。马利基在社交媒体上发文说",
+     "source": "东方财富股票",
+     "zh": "也门胡塞武装称袭击沙特天然气公司、港口及输油泵站"
     },
     {
      "title": "US intelligence points to Russia in deadly Serbian blast",
@@ -2272,54 +2328,6 @@ window.INDUSTRY_DATA = {
      "summary": "Belgrade is reluctant to blame its traditional ally Moscow for the explosion ahead of presidential elections on December 27",
      "source": "Financial Times",
      "zh": "US intelligence points to Russia in deadly Serbian blast"
-    },
-    {
-     "title": "十年年化超11%、最大回撤40% 拆解易方达平稳增长为何“涨多跌少”",
-     "link": "https://fund.eastmoney.com/news/11246,202612213959934166.html",
-     "pubDate": "Mon, 21 Dec 2026 02:24:01 +0800",
-     "summary": "临近年末，公募基金年度业绩盘点成为市场热议话题。经历下半年市场剧烈调整之后，多数投资者认识到，主动权益投资中“守住收益”远比“博取收益”更难。 据证券时报记者统计，拉长时间维度来看，在现任基金经理任职超十年的主动权益基金中，易方达平稳增长、交银优势行业、平安睿享文娱A等3只产品表现出较强的稳定性：一是在上半年、年内、近2年、3年、5年、10年六个短中长全周期考核中， 业绩始终稳居同类前30% ；二是任期以来年化波动率均低于30%且最大回撤低于45%；三是2016年以来有7个以上年份均跑赢业绩比较基准，取得超额收益。 跨周期的稳定出彩，是基金管理人具备扎实主动管理能力的重要标志。三只基金中，陈皓",
-     "source": "东方财富股票",
-     "zh": "十年年化超11%、最大回撤40% 拆解易方达平稳增长为何“涨多跌少”"
-    },
-    {
-     "title": "智能驾驶2026：从“智驾平权”驶向“敢用好用”",
-     "link": "https://finance.eastmoney.com/news/11219,202612213959936662.html",
-     "pubDate": "Mon, 21 Dec 2026 02:19:35 +0800",
-     "summary": "◎记者邱思雨俞立严 2026年，国产智驾硬件总成本被压进 5000元以内 ，借着“智驾平权”，技术红利从高端车型下放到普通家用车；无人 商用车 在矿山、 物流 等封闭场景率先跑通商业闭环，部分无人 物流 车裸车价进入 2万元区间 ；L2级辅助驾驶新车渗透率首次 突破七成 ，无人矿卡迎来“万台元年”。 渗透率与量产规模再上台阶，只是 智能驾驶 这张考卷的开篇，接下来要答的，是体验是否过硬、付费是否情愿、成本账能否算平。 乘用车 ： 新车渗透率破七成，“智驾平权”变成现实 “以前开的是油车，路上天天堵车，踩得腿累。今年换了电车，堵车时确实省力，不急的时候就能让它慢慢开。”车主小沛的这番话，说出了不",
-     "source": "东方财富股票",
-     "zh": "智能驾驶2026：从“智驾平权”驶向“敢用好用”"
-    },
-    {
-     "title": "创新、扩能、强基 现代化产业体系建设“纲举目张”",
-     "link": "https://finance.eastmoney.com/news/11383,202612213959936893.html",
-     "pubDate": "Mon, 21 Dec 2026 02:19:23 +0800",
-     "summary": "◎记者李雁争 中央经济工作会议把“因地制宜发展新质生产力，加快建设现代化产业体系”作为推动经济转型发展的重要任务加以部署。近日，工业和信息化部、科技部、中国人民 银行 等多部门分别召开会议，围绕 创新育新、扩能提质、强基增效 推出配套举措。 受访专家表示，产业政策重心正 从“补短板、防断链”，转向推动传统产业、新兴产业梯次接续，比拼产业 综合 竞争力 。 创新育新推进产业结构优化升级 科技创新是现代化产业体系的核心动力，新旧产业梯次迭代、协同升级，是培育长期增长动能的关键抓手。 在部署明年工作时，工业和信息化部明确，要推进产业结构优化升级，实施传统产业焕新行动，实施发展壮大工业新兴产业打造新动",
-     "source": "东方财富股票",
-     "zh": "创新、扩能、强基 现代化产业体系建设“纲举目张”"
-    },
-    {
-     "title": "中央农村工作会议定调强农主线 农业上市公司迎发展新机遇",
-     "link": "https://finance.eastmoney.com/news/11219,202612213959936449.html",
-     "pubDate": "Mon, 21 Dec 2026 02:19:23 +0800",
-     "summary": "◎记者刘立王乔琪 12月17日至18日，中央农村工作会议在北京召开。会议对2027年“三农”工作作出部署，提出要 着力保障粮食等重要 农产品 稳定供给 ，统筹保数量、保多样、保质量，做好农资保供稳价，切实抓好农业防灾减灾。会议还提出， 强化科技赋能，抓好种业振兴 ，加快先进适用 农机 研发应用。 多位受访专家表示，这次中央农村工作会议释放明确政策导向，对 种业、 农机 、规模化种植 等领域的农业企业形成积极引导。会议凸显对农业科技型主体的扶持导向，有利于畅通“产业创新—资本支持”的良性循环，引导各类资源向切实服务粮食安全的优质涉农主体集聚。 农产品 保供再加码 粮食生产是“三农”工作的重中之重",
-     "source": "东方财富股票",
-     "zh": "中央农村工作会议定调强农主线 农业上市公司迎发展新机遇"
-    },
-    {
-     "title": "2027年能源领域重点任务“圈定” 适度超前扩大有效投资 一大批能源项目蓄势待发",
-     "link": "https://finance.eastmoney.com/news/1352,202612213959936793.html",
-     "pubDate": "Mon, 21 Dec 2026 02:19:16 +0800",
-     "summary": "◎记者于祥明 适度超前扩大有效投资 ，2027年一大批能源项目建设将“提速”。上海证券报记者从国家能源局获悉，近日召开的2027年全国能源工作会议已经“圈定”明年能源领域重点任务，包括把 新型电网打造为“六张网”建设排头兵 。这意味着新型电网建设将更快一步。 国家能源局相关负责人表示，能源项目投资规模大、带动效应强，在全社会固定资产投资中占据重要位置。随着中国式现代化深入推进，特别是“六张网”融合、“ 人工智能 +”等飞速发展，能源消费还将刚性增长， 2030年全国能源 综合 生产能力要达到58亿吨标准煤 ，新型电网、电源、 煤炭 、油气仍有很大投资空间，新型储能、深远海海上风电、绿色燃料等领",
-     "source": "东方财富股票",
-     "zh": "2027年能源领域重点任务“圈定” 适度超前扩大有效投资 一大批能源项目蓄势待发"
-    },
-    {
-     "title": "Anthropic to block Claude from being used to pretrain new AI models",
-     "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-     "pubDate": "Sun, 20 Dec 2026 18:19:02 GMT",
-     "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
-     "source": "CNBC",
-     "zh": "Anthropic to block Claude from being used to pretrain new AI models"
     },
     {
      "title": "&apos;Dunesday&apos; shattered domestic box office records but didn&apos;t live up to analysts&apos; lofty expectations",
@@ -2434,14 +2442,6 @@ window.INDUSTRY_DATA = {
      "zh": "Senate stalls $1.15T defense policy bill, clouding outlook for Pentagon spending"
     },
     {
-     "title": "Record household stock exposure raises questions about buying power in 2027: Citadel Securities",
-     "link": "https://seekingalpha.com/news/4684867-record-household-stock-exposure-raises-questions-about-buying-power-in-2027-citadel?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 20 Dec 2026 10:38:45 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Record household stock exposure raises questions about buying power in 2027: Citadel Securities"
-    },
-    {
      "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
      "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
      "pubDate": "Sun, 20 Dec 2026 15:01:00 GMT",
@@ -2522,20 +2522,20 @@ window.INDUSTRY_DATA = {
      "zh": "NASA's Europa Clipper spacecraft snaps mesmerizing infrared views of Earth"
     },
     {
-     "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
-     "link": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
-     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
-     "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
-     "source": "Live Science",
-     "zh": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region."
-    },
-    {
      "title": "What do animals do before going to 'war'?",
      "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
      "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
      "summary": "Much like humans, animals' battle preparations are just as complex as the fighting itself.",
      "source": "Live Science",
      "zh": "What do animals do before going to 'war'?"
+    },
+    {
+     "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
+     "link": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
+     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
+     "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
+     "source": "Live Science",
+     "zh": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region."
     },
     {
      "title": "'Farting' comet does something never seen before",

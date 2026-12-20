@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/21 03:12:26",
+ "generated_at": "2026/12/21 03:26:27",
  "recent_days": 7,
  "industries": [
   {
@@ -290,14 +290,6 @@ window.INDUSTRY_DATA = {
      "zh": "What does Trump's 'made in China' remark expose about US chip export policy?"
     },
     {
-     "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
-     "link": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
-     "pubDate": "Sun, 20 Dec 2026 05:34:35 GMT",
-     "summary": "Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land",
-     "source": "SemiAnalysis",
-     "zh": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market"
-    },
-    {
      "title": "Kingwaytek eyes 2027 autonomous driving commercialization as new profit driver",
      "link": "https://www.digitimes.com/news/a20261218PD222/autonomous-driving-online-kingwaytek-2027-profit.html",
      "pubDate": "Sun, 20 Dec 2026 00:43:44 GMT",
@@ -434,14 +426,6 @@ window.INDUSTRY_DATA = {
      "zh": "Beyond Moore’s Law: The Emerging Architecture of AI Computing at IEDM 2026"
     },
     {
-     "title": "Worries About UMTS",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/worries-about-umts-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 14:22:24 +0000",
-     "summary": "30 years ago senior mobile phone executives were worrying about the problems ahead in creating a global standard out of the third generation digital mobile phone proposal UMTS. “To have […] The post Worries About UMTS appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Worries About UMTS"
-    },
-    {
      "title": "TSMC’s A14 at IEDM 2026: Smaller SRAM and Finer-Pitch 3D Integration",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377503-tsmcs-a14-at-iedm-2026-smaller-sram-and-finer-pitch-3d-integration/",
      "pubDate": "Fri, 18 Dec 2026 14:00:32 +0000",
@@ -474,28 +458,44 @@ window.INDUSTRY_DATA = {
      "zh": "IBM, IonQ Make the Case for Enterprise Quantum Computing"
     },
     {
-     "title": "DRAM spot price continues to fall",
-     "link": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:15:55 +0000",
-     "summary": "Overall demand has shown no improvement, leaving the market without buying support, said TrendForce yesterday. ‘Most suppliers have stopped quoting proactively to wait and see how conditions develop, resulting in […] The post DRAM spot price continues to fall appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "DRAM spot price continues to fall"
+     "title": "The Backside of Future Chips Will Do More Than Deliver Power",
+     "link": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
+     "pubDate": "Thu, 17 Dec 2026 19:26:05 +0000",
+     "summary": "Today’s chips are getting congested. So why not flip the wafer over, and double the available area? This week at the IEEE International Electron Devices Meeting in San Francisco, researchers discussed early research that shows the potential of this promising idea. For the past year, Intel Foundry ha",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "The Backside of Future Chips Will Do More Than Deliver Power"
     },
     {
-     "title": "Datacentre building boom to last through 2027",
-     "link": "https://www.electronicsweekly.com/news/business/data-centre-building-boom-to-last-through-2027-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:12:09 +0000",
-     "summary": "Q3 Datacentre Physical Infrastructure (DCPI) manufacturer revenues grew 39% YoY to $17.5 billion, says Dell’Oro, as demand for AI datacentre capacity shows no sign of softening. “Financial markets may be […] The post Datacentre building boom to last through 2027 appeared first on Electronics Weekly ",
-     "source": "Electronics Weekly",
-     "zh": "Datacentre building boom to last through 2027"
+     "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
+     "link": "https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai/",
+     "pubDate": "Thu, 17 Dec 2026 19:10:12 +0000",
+     "summary": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS. The post STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI"
     },
     {
-     "title": "Navitas and  X-Fab to invest $100m in SiC by 2030",
-     "link": "https://www.electronicsweekly.com/news/business/navigate-and-x-fab-to-invest-100m-in-sic-by-2030-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:05:46 +0000",
-     "summary": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
-     "source": "Electronics Weekly",
-     "zh": "Navitas and  X-Fab to invest $100m in SiC by 2030"
+     "title": "Micron and Wolfspeed announce $600m strategic collaboration",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/wolfspeed-micron-171226.shtml",
+     "pubDate": "Thu, 17 Dec 2026 18:22:30 GMT",
+     "summary": "Wolfspeed Inc of Durham, NC, USA — which makes silicon carbide (SiC) materials and power semiconductor devices — and Micron Technology Inc of Boise, ID, USA have announced a $600m strategic collaboration – including a $200m equity investment – to advance next-generation semiconductor technologies, a",
+     "source": "Semiconductor Today",
+     "zh": "Micron and Wolfspeed announce $600m strategic collaboration"
+    },
+    {
+     "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
+     "link": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
+     "pubDate": "Thu, 17 Dec 2026 15:30:09 +0000",
+     "summary": "Nordic CEO said that edge AI will come to every device. The wireless MCU company is adding NPU capabilities to all its product lines. The post Nordic Plugs Into Edge AI’s Silent Revolution appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Nordic Plugs Into Edge AI’s Silent Revolution"
+    },
+    {
+     "title": "Could Hardwired Hardware Pause Frontier AI Development?",
+     "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+     "pubDate": "Thu, 17 Dec 2026 14:00:01 +0000",
+     "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry lead",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "Could Hardwired Hardware Pause Frontier AI Development?"
     }
    ]
   },
@@ -1013,17 +1013,17 @@ window.INDUSTRY_DATA = {
      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
      "link": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
      "pubDate": "Fri, 18 Dec 2026 11:12:41 -0500",
-     "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
+     "summary": "The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
      "source": "Utility Dive",
      "zh": "New York, other states sue Trump administration over $1.22B offshore wind buyback"
     },
     {
-     "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
+     "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
      "link": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
      "pubDate": "Fri, 18 Dec 2026 10:13:01 -0500",
-     "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
+     "summary": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Backed by Google, it&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
      "source": "Utility Dive",
-     "zh": "Construction begins on large gas plant with carbon capture, possibly a first in the US"
+     "zh": "Construction begins on large gas plant with carbon capture, possibly a US first"
     },
     {
      "title": "Manufacturing round-up: Midsummer equipment order, SolarMax manufacturing plant and Mission Solar, Tongwei new modules",
@@ -1346,6 +1346,14 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)"
     },
     {
+     "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+     "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
+     "summary": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch… The post Starship Flight 16 set for launch with double catch attempt at Starbase appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 set for launch with double catch attempt at Starbase"
+    },
+    {
      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
      "pubDate": "Sat, 19 Dec 2026 17:45:09 +0000",
@@ -1360,6 +1368,14 @@ window.INDUSTRY_DATA = {
      "summary": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
      "source": "Space.com",
      "zh": "SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today"
+    },
+    {
+     "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
+     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A"
     },
     {
      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
@@ -1458,6 +1474,22 @@ window.INDUSTRY_DATA = {
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     },
     {
+     "title": "Weather further delays Ariane 6 launch with MetOp-SGB1",
+     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
+     "summary": "Arianespace’s Ariane 6 launch with EUMETSAT’s MetOp-SGB1 weather satellite has been delayed until at least… The post Weather further delays Ariane 6 launch with MetOp-SGB1 appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Weather further delays Ariane 6 launch with MetOp-SGB1"
+    },
+    {
+     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
+     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
+    },
+    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1498,44 +1530,12 @@ window.INDUSTRY_DATA = {
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
     },
     {
-     "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-     "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-     "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
-     "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […] The post MVPCU: The Game-Changing Centra",
-     "source": "SpaceNews",
-     "zh": "MVPCU: The Game-Changing Centralized Power Conditioning Unit"
-    },
-    {
-     "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
-     "link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
-     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
-     "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
-     "source": "SpaceNews",
-     "zh": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities"
-    },
-    {
-     "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
-     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
-     "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
-    },
-    {
-     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
-     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
-     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
-    },
-    {
-     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
-     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
+     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
+     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
     }
    ]
   },
@@ -1781,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "3FS: High Performance Distributed Filesystem",
      "link": "https://github.com/deepseek-ai/3fs",
      "pubDate": "Sun, 20 Dec 2026 18:22:56 +0000",
-     "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 52 # Comments: 15",
+     "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 78 # Comments: 19",
      "source": "Hacker News",
      "zh": "3FS: High Performance Distributed Filesystem"
     },
@@ -1789,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "A 17 year old macOS bug",
      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
      "pubDate": "Sun, 20 Dec 2026 18:11:16 +0000",
-     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 13 # Comments: 0",
+     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 30 # Comments: 1",
      "source": "Hacker News",
      "zh": "A 17 year old macOS bug"
     },
@@ -1797,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
      "link": "https://luxir.org/",
      "pubDate": "Sun, 20 Dec 2026 17:54:24 +0000",
-     "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 13 # Comments: 0",
+     "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 16 # Comments: 0",
      "source": "Hacker News",
      "zh": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine"
     },
@@ -1813,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "Lode Runner 2099 (now with online vs/coop play)",
      "link": "https://loderunner2099.techpique.com",
      "pubDate": "Sun, 20 Dec 2026 17:41:43 +0000",
-     "summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 9 # Comments: 1",
      "source": "Hacker News",
      "zh": "Lode Runner 2099 (now with online vs/coop play)"
     },
@@ -1821,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
      "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
      "pubDate": "Sun, 20 Dec 2026 17:35:58 +0000",
-     "summary": "Article URL: https://twitter.com/IndieGameJoe/status/2134655237818294442 Comments URL: https://news.ycombinator.com/item?id=50979301 Points: 57 # Comments: 29",
+     "summary": "Article URL: https://twitter.com/IndieGameJoe/status/2134655237818294442 Comments URL: https://news.ycombinator.com/item?id=50979301 Points: 66 # Comments: 41",
      "source": "Hacker News",
      "zh": "Rozz Games quits the game industry after someone used ChatGPT to clone his game"
     },
@@ -1845,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
      "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
      "pubDate": "Sun, 20 Dec 2026 16:57:50 +0000",
-     "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 69 # Comments: 33",
+     "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 79 # Comments: 36",
      "source": "Hacker News",
      "zh": "Eating blueberries increases blood flow to brain regions linked to cognition"
     },
@@ -2002,6 +2002,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Before you replace your Wi-Fi router, do this first",
+     "link": "https://www.engadget.com/2345356/before-replace-wifi-router-do-this-first/",
+     "pubDate": "Sun, 20 Dec 2026 19:15:00 +0000",
+     "summary": "Don't replace your Wi-Fi router yet. Learn how placement, frequency bands, channel congestion and traffic settings can fix dead zones and slow speeds.",
+     "source": "Engadget",
+     "zh": "Before you replace your Wi-Fi router, do this first"
+    },
+    {
      "title": "How to hide your notification previews on Mac",
      "link": "https://www.engadget.com/2345364/hide-notification-previews-on-mac/",
      "pubDate": "Sun, 20 Dec 2026 19:00:00 +0000",
@@ -2040,14 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "Not every black box near a traffic signal is the same. Get the explanation of how they work, what they detect, where they struggle and how to tell them apart.",
      "source": "Engadget",
      "zh": "Those black boxes mounted near traffic lights serve a little-known purpose"
-    },
-    {
-     "title": "Change these settings on your Blink security cameras right away",
-     "link": "https://www.engadget.com/2345423/change-these-settings-blink-security-cameras-right-away/",
-     "pubDate": "Sun, 20 Dec 2026 17:45:00 +0000",
-     "summary": "Ensure your footage is secure, and stop your camera from draining its battery.",
-     "source": "Engadget",
-     "zh": "Change these settings on your Blink security cameras right away"
     },
     {
      "title": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",

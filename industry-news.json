@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/20 10:51:59",
+ "generated_at": "2026/12/20 11:11:53",
  "recent_days": 7,
  "industries": [
   {
@@ -1753,12 +1753,84 @@
    "total": 18,
    "items": [
     {
-     "title": "别让家庭的存款单，替社会的风险兜底",
-     "link": "https://www.huxiu.com/article/4915019.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 10:41:34 +0800",
-     "summary": "本文来自微信公众号： 安可有话说 ，作者：Anchor&nbsp;hyj ——从“人口潮汐”到“风险分担”，一次被错位的两难 这两天，两段文字同时在流传。 一段是对未来二十年的推演：村庄沉寂，县城空心，2040年起每年约有2000万人离世、新生儿不足500万，“每年消失一个特大城市”；最苦的是独一代，在单位、医院、老人院之间“三班倒”，甚至“猝死将是未来最美好的愿望”。 另一段只有几句话，问“一个家庭有多少存款才算正常”，然后自己回答：这个问题本身就是误导，它把系统性风险伪装成个体能力问题，把本该由社会保障网络分担的医疗、养老、失业，转移到了每一个独立的家庭身上。 一段谈人口，一段谈存款，看似",
+     "title": "尚未完成的世界",
+     "link": "https://www.huxiu.com/article/4915028.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 10:58:29 +0800",
+     "summary": "本文来自微信公众号： AIGC从0到1 ，作者：王零壹 序｜两个看起来无关的发现 2026年12月15日，《PNAS Nexus》发表了一项来自中国保险服务行业的研究。 研究人员发现，一个单次销售表现弱于人类的AI系统，却能够在特定条件下，为整个经营系统创造增量价值。 当人工服务人员充足时，使用表现较弱的AI可能损害经营收益；但当客户需要等待才能获得人工服务时，AI所提供的即时响应与补充产能便可能产生新的价值。[1] 同一个智能系统，置于不同的生产结构之中，可以产生方向相反的经济结果。 一天之后，《Nature Machine Intelligence》发表了另一项研究。 研究人员构造了一个名",
      "source": "虎嗅",
-     "zh": "别让家庭的存款单，替社会的风险兜底"
+     "zh": "尚未完成的世界"
+    },
+    {
+     "title": "把活青蛙丢进牛奶桶：没有冰箱的年代，人类都有哪些保鲜邪修？",
+     "link": "https://www.huxiu.com/article/4915027.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 10:58:29 +0800",
+     "summary": "本文来自微信公众号： 果壳 ，作者：九九，编辑：十字星 牛奶应该怎么保存？ 在今天，这个问题几乎不需要思考：放进冰箱就行。但在冰箱发明之前，人类为了让食物多保存几天，可谓是用尽手段，有些甚至足以称得上邪修了。 奶桶里的活体抗生素 对于牛奶的保存方法，俄罗斯及北欧一带的古人们给出的答案是——放只青蛙。这可不是在制作奶蛙，他们放入俄罗斯棕蛙（普通林蛙，Rana temporaria）是真的为了延缓变质。 2012年底发表的一项研究为这个古老习俗提供了一种可能的科学解释，研究者从这种棕蛙的皮肤分泌物中鉴定出了76种肽，通过进一步测试发现，皮肤分泌物样品能够抑制金黄色葡萄球菌和沙门氏菌，达到一定浓度时",
+     "source": "虎嗅",
+     "zh": "把活青蛙丢进牛奶桶：没有冰箱的年代，人类都有哪些保鲜邪修？"
+    },
+    {
+     "title": "估值2000亿美金Stripe 创始人兄弟深度访谈：为什么2027年会成为企业严审AI 预算的元年？",
+     "link": "https://www.huxiu.com/article/4915026.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 10:58:28 +0800",
+     "summary": "本文来自微信公众号： AGI 2050 ，作者：AGI 2050，原文标题：《估值 2000 亿美金 Stripe 创始人兄弟深度访谈：为什么 2027 年会成为企业严审 AI 预算的元年？》 过去两年，全球企业对待AI的心态几乎高度一致：生怕投入太少而掉队，甚至在内部比拼Token消耗量。但进入2027年，这场粗放式撒钱周期可能即将迎来转折点。 做出这一判断的，是全球支付基础设施巨头Stripe的两位创始人——首席执行官帕特里克·科里森（Patrick Collison）与总裁约翰·科里森（John Collison）。这家据报道估值约2000亿美元的未上市企业，承接了全球约2%的GDP交易",
+     "source": "虎嗅",
+     "zh": "估值2000亿美金Stripe 创始人兄弟深度访谈：为什么2027年会成为企业严审AI 预算的元年？"
+    },
+    {
+     "title": "激怒整个行业的那句“只会跳舞”，恰恰暴露了Figure自己的软肋",
+     "link": "https://www.huxiu.com/article/4915023.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 10:54:47 +0800",
+     "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 一句狂言，半条真理，和一个尴尬的56%。 2026年11月16日，人形机器人公司Figure的创始人Brett Adcock在一档播客里，把整个中国机器人产业说成\"只会跳舞\"。他说，那些翻跟头、跳舞的演示机器人，和能干活的通用机器人\"能力完全背道而驰\"，实现这类演示的AI\"一个大四学生就能做\"；他顺手还踩了宇树——硬件\"像用胶带拼起来的\"。 海外研究中国供应链的专家Jeffrey Towson直接回怼：这是\"关于中国人形机器人最蠢的看法之一\"。 但如果你只看到\"傲慢\"这一层，就把这条新闻读浅了。真正值得看的不是这句话对不对，而是——他为了证",
+     "source": "虎嗅",
+     "zh": "激怒整个行业的那句“只会跳舞”，恰恰暴露了Figure自己的软肋"
+    },
+    {
+     "title": "畅想2027（下）",
+     "link": "https://www.huxiu.com/article/4915025.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 10:52:17 +0800",
+     "summary": "本文来自微信公众号： AI时代仍不辍思考 ，作者：创业思考碎片，原文标题：《来自A16Z I 畅想2027（下）》 来源：a16z《Big Ideas 2027》Part 2，2026年12月16日发布。 a16z的合伙人们在上一篇分享了Big Ideas 2027的上半部分。现在进入下半部分：合伙人对安全、新一代创始人，以及2027年我们将买什么、看什么、玩什么的预测。 四、信任受到攻击（Trust Under Fire） Stephenie Zhang（Growth）：网络技术栈（终于）为有效性而重建 2027年，网络安全技术栈会开始变得完全不同。围绕人类分析师、告警队列和周期性评估搭建的",
+     "source": "虎嗅",
+     "zh": "畅想2027（下）"
+    },
+    {
+     "title": "第一性原理，是人生最大的捷径",
+     "link": "https://www.huxiu.com/article/4915024.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 10:52:16 +0800",
+     "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston 每次开始一件新事情，或者遇到一个棘手的问题，我们下意识的第一个动作，几乎都是打开手机，去搜“别人是怎么做的”。 想把自媒体做起来，就去扒爆款账号的运营套路。准备一次重要汇报，就先去找几套，看起来最精致的PPT模板，然后把自己的内容硬塞进去。 甚至连人生规划、职业选择，我们也会忍不住四处打听，身边同龄人都在做什么？现在哪种工作最稳妥？ 我们的收藏夹越来越满，学到的“干货”越来越多。但很奇怪，真到自己上手去做，依然是一团乱麻。 别人的模板套在自己身上，总是水土不服的。于是我们又陷入焦虑，继续去搜更多、更全的攻略。就很像一",
+     "source": "虎嗅",
+     "zh": "第一性原理，是人生最大的捷径"
+    },
+    {
+     "title": "失效逾 5 年无人发现，Linux 内核拟移除过时的 BIOS 内存损坏检测功能",
+     "link": "https://www.ithome.com/1/044/685.htm",
+     "pubDate": "Sun, 20 Dec 2026 02:51:05 GMT",
+     "summary": "IT之家 12 月 20 日消息，据外媒 Phoronix 今日报道， Linux 7.5 内核预计将移除 x86 平台上一项用于检测 BIOS 是否改写内存数据的功能 。 据提交补丁的红帽工程师路易斯・卡皮图利诺（Luiz Capitulino）介绍，在默认配置下， 这项功能早在 2021 年年中发布的 Linux 5.13 中就已失效 ，几年来一直没人报告这一问题。 IT之家注意到，开发者在这段代码的注释中列举了几种可能出问题的场景。在部分采用 x86 架构的电脑上，系统挂起或恢复运行，甚至用户拔下 HDMI 线时， BIOS 都有可能改写物理内存最前面 64 KiB 区域中的数据 ，而这",
+     "source": "IT之家",
+     "zh": "失效逾 5 年无人发现，Linux 内核拟移除过时的 BIOS 内存损坏检测功能"
+    },
+    {
+     "title": "德国站上线AI多语言客服后，支付咨询转人工率为何反而上升？",
+     "link": "https://www.baijing.cn/question/639542",
+     "pubDate": "Sun, 20 Dec 2026 02:47:38 +0000",
+     "summary": "在德国站做家居品类，刚起量，月GMV约12万欧元，用Zendesk接了一套AI客服做德语/英语/法语多语言应答。上线两周，支付失败和退货咨询的AI首轮解决率只有41%，转人工后平均响应从2分钟拖到9分钟，回款周期还从T+7拉长到T+12。已试过调知识库和加FAQ，但物流时效和支付失败原因这类问题AI答不准。卡在要不要按支付、物流分场景拆路由。判断标准该怎么定？",
+     "source": "白鲸出海",
+     "zh": "德国站上线AI多语言客服后，支付咨询转人工率为何反而上升？"
+    },
+    {
+     "title": "曾退出 TGA 提名的《Megabonk》神秘开发者自曝真实身份，竟是四年未更新的知名游戏博主 Dani",
+     "link": "https://www.ithome.com/1/044/684.htm",
+     "pubDate": "Sun, 20 Dec 2026 02:47:03 GMT",
+     "summary": "IT之家 12 月 20 日消息，停更 4 年多后，游戏开发者、坐拥 375 万粉丝的 Youtube 博主 Dani 于 12 月 18 日在自己的 YouTube 频道发布了一段长约 41 分钟的视频， 承认自己就是去年主动申请撤销 TGA 最佳独立游戏处女作提名的《Megabonk》开发者 Vedinad 。 在过往视频的评论区中，曾有人质疑他的游戏：“Dani 的游戏能火，全靠他自己有名。有本事别靠自己的粉丝，再做一款爆款游戏试试？” 为了回应粉丝的质疑，也为了试试自己能不能做到，Dani 给自己起了个新名字，甚至还专门做了一个变声器。不过他的伪装也没有那么严丝合缝 —— 只要把他的网",
+     "source": "IT之家",
+     "zh": "曾退出 TGA 提名的《Megabonk》神秘开发者自曝真实身份，竟是四年未更新的知名游戏博主 Dani"
+    },
+    {
+     "title": "近期“好评如潮”：游戏《空战奇兵（皇牌空战）8：希孚之翼》上线免费试玩版",
+     "link": "https://www.ithome.com/1/044/683.htm",
+     "pubDate": "Sun, 20 Dec 2026 02:44:23 GMT",
+     "summary": "IT之家 12 月 20 日消息，万代南梦宫本周为今年 10 月初发布的飞行射击游戏《空战奇兵 8：希孚之翼》推出了试玩版 DEMO。 玩家可在多平台 免费体验该 作战役模式直到 \"CAMPAIGN\" MISSION 04 的初始部分内容 以及 \"CAMPAIGN TRAINING\" 的部分项目，无法体验在线游玩相关模式。试玩版中战役模式进度能够继承到商品版上。 《空战奇兵 8：希孚之翼》目前在 Steam 平台享受 7 折优惠，到手价 208.6 元人民币。 其在 Steam 平台当前的所有语言评测整体为“特别好评” ，近期所有语言评测整体为“好评如潮”。",
+     "source": "IT之家",
+     "zh": "近期“好评如潮”：游戏《空战奇兵（皇牌空战）8：希孚之翼》上线免费试玩版"
     },
     {
      "title": "国家安全部披露正牌官网也会藏“毒”，汇丰银行、宜家等 178 个机构官网被攻击者注入恶意代码",
@@ -1785,14 +1857,6 @@
      "zh": "特朗普说芯片不卖中国很荒唐"
     },
     {
-     "title": "微星推出 MAG 274QPD27 显示器：27\" QHD 275Hz 三模，999 元",
-     "link": "https://www.ithome.com/1/044/679.htm",
-     "pubDate": "Sun, 20 Dec 2026 02:23:43 GMT",
-     "summary": "IT之家 12 月 20 日消息，微星 (MSI) 昨日宣布推出 MAG 274QPD27 显示器。这一型号采用 27\" Rapid IPS LCD 面板， 支持 QHD 275Hz / FHD 260Hz / HD 500Hz 三模 。 其 SDR 亮度 350nits、HDR 峰值亮度 400nits， 获得 VESA DisplayHDR 400 认证 ；灰阶 (GtG) 响应时间低至 0.5ms；色深 8bit + FRC， 色域 90% DCI-P3 ；支持 SLMB Sync 技术。 该型号提供 2 个 HDMI 2.1 (FRL, 12Gbps)、1 个 DisplayPort ",
-     "source": "IT之家",
-     "zh": "微星推出 MAG 274QPD27 显示器：27\" QHD 275Hz 三模，999 元"
-    },
-    {
      "title": "南亚COD拒收率涨到38%，投流成本还能压得住吗？",
      "link": "https://www.baijing.cn/question/639541",
      "pubDate": "Sun, 20 Dec 2026 02:19:23 +0000",
@@ -1804,41 +1868,9 @@
      "title": "Claudnt: A chatbot that refuses every request",
      "link": "https://www.daniellitt.com/research-preview/",
      "pubDate": "Sun, 20 Dec 2026 02:16:33 +0000",
-     "summary": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 26 # Comments: 3",
+     "summary": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 84 # Comments: 14",
      "source": "Hacker News",
      "zh": "Claudnt: A chatbot that refuses every request"
-    },
-    {
-     "title": "连续一个月 GPS 小数点后 14 位丝毫不差：员工虚拟定位打卡被辞退，法院判公司不构成违法解除劳动合同",
-     "link": "https://www.ithome.com/1/044/678.htm",
-     "pubDate": "Sun, 20 Dec 2026 02:14:53 GMT",
-     "summary": "IT之家 12 月 20 日消息，不少公司推出打卡考核制度以考察员工到岗情况。然而，有的员工人未到岗，定位却先“到”，企图通过打卡作弊来蒙混过关。 12 月 18 日，深圳中院便公布了一起因打卡作弊行为产生的劳动合同纠纷最终判决结果。某员工在连续一个多月的移动打卡记录中， GPS 经纬度数据小数点后 14 位完全一致 ，未发生任何变化，公司发现后认定该员工存在打卡作弊情况，将其辞退。 法院认定公司不构成违法解除劳动合同 。 参考案例详情，2014 年 7 月，程某入职 A 公司，担任造价师，双方签订了无固定期限劳动合同。同时，A 公司发布的考勤管理细则中规定： “ 通过技术手段打卡作弊 ” 属",
-     "source": "IT之家",
-     "zh": "连续一个月 GPS 小数点后 14 位丝毫不差：员工虚拟定位打卡被辞退，法院判公司不构成违法解除劳动合同"
-    },
-    {
-     "title": "惠普首款 34\" QD-OLED 商用显示器 734wx 上线，集成多功能扩展坞",
-     "link": "https://www.ithome.com/1/044/677.htm",
-     "pubDate": "Sun, 20 Dec 2026 02:12:13 GMT",
-     "summary": "IT之家 12 月 20 日消息，HP（惠普）本月早些时候公布了其首款 34\" QD-OLED 商用显示器。这一型号为 734wx 的产品现已正式上线。 其基于 34\" 1800R QD-OLED Penta Tandem RGB V-Stripe 面板，分辨率 UWQHD (3440×1440)，刷新率 120Hz，SDR 亮度 250nits，获得 VESA DisplayHDR True Black 400 认证。其色域 99% Display P3 / 96% Adobe RGB，色偏 ΔE＜1。 该显示器配备可俯仰、上下、倾斜调节支架；提供 HDMI 2.1 (TMDS)、Displ",
-     "source": "IT之家",
-     "zh": "惠普首款 34\" QD-OLED 商用显示器 734wx 上线，集成多功能扩展坞"
-    },
-    {
-     "title": "美好的时代，糟糕的时代，有趣的时代",
-     "link": "https://www.huxiu.com/article/4914956.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0800",
-     "summary": "本文来自微信公众号： 范阳 ，编译：范阳，原文标题：《美好的时代，糟糕的时代，有趣的时代。｜Good Times. Bad Times. Interesting Times.》，头图来自：AI生成 昨天在杭州，一位朋友在吃饭的时候分享给我一段感想 （先前我们说到人工智能最近开始帮助揭露和整治学术界造假的系统性问题） ：&ldquo;我反而觉得现在有种混乱之下的安详，因为过去那些没有实质、也缺乏创造的事物和人，正在慢慢崩塌。他们过去占据了太多的权力和生存空间。&rdquo; 我说我现在开始真正理解我大学时期就最喜欢的电影《Into The Wild》的主人公Alex Supertramp为什么&",
-     "source": "虎嗅",
-     "zh": "美好的时代，糟糕的时代，有趣的时代"
-    },
-    {
-     "title": "博物馆免费之后，为什么门票反而更难抢",
-     "link": "https://www.huxiu.com/article/4915010.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 09:58:49 +0800",
-     "summary": "本文来自微信公众号： 交叉验证 ，作者：参验 截至2025年底，全国备案博物馆达到7188家，免费开放率超过91%；全年接待观众15.6亿人次。 免费开放扩大了公共文化服务的覆盖，也带来一个看似矛盾的结果：一些热门博物馆不再出售门票，公众却要付出更多时间研究放票规则、刷新页面，甚至求助于“代抢”。 于是，取消预约的呼声越来越高。人们怀念过去直接到门口排队、依次入馆的方式，认为既然门票免费，就不该再设置一道数字门槛。 但预约与排队，本质上都是在分配有限的入馆机会。前者把成本放在预约时间和数字能力上，后者把成本放在现场等待和提前到达上。免费消除了货币价格，却不会自动消除容量稀缺。 真正需要讨论的，",
-     "source": "虎嗅",
-     "zh": "博物馆免费之后，为什么门票反而更难抢"
     },
     {
      "title": "越南跨境小包清关时效从5天涨到12天，是货代问题还是政策变了？",
@@ -1847,30 +1879,6 @@
      "summary": "我们做东南亚跨境小包，日均约800票，主要走越南和菲律宾，用Shopee和TikTok Shop的官方物流加两家货代直发。上个月起越南段清关时效从平均5天涨到12天，COD签收率从78%掉到61%，回款周期从14天拉长到26天，现金流明显吃紧。换过一家货代、改过申报品名和HS编码，问题没解决。现在是继续压货代时效，还是转备货到越南本地仓？",
      "source": "白鲸出海",
      "zh": "越南跨境小包清关时效从5天涨到12天，是货代问题还是政策变了？"
-    },
-    {
-     "title": "我们厌恶的形式主义，有时恰恰在保护我们",
-     "link": "https://www.huxiu.com/article/4915006.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 09:51:38 +0800",
-     "summary": "本文来自微信公众号： 防冷书斋 ，作者：防冷涂的蜡 工业革命以来，人类一直在想办法减少完成一项工作所需的劳动。 今天，一家企业可以为了缩短几秒钟的生产时间反复改造生产线，却也能让几十名员工花一个下午，把早已发到群里的材料再念一遍。 技术在不断提高效率，形式主义却始终伴随着现代组织。 形式主义最荒唐的地方，是许多原本为工作服务的程序，最后反倒成了工作的目的。一个员工认真干了一年活，到了年底，还得搭上几个周末排练节目，以证明自己对公司的态度。企业花钱雇人做事，员工还得另外花时间来证明自己在做事。 市场竞争已经淘汰了无数落后的生产方式，为什么偏偏没能淘汰形式主义？那些最讲究成本和效率的企业，照样有开",
-     "source": "虎嗅",
-     "zh": "我们厌恶的形式主义，有时恰恰在保护我们"
-    },
-    {
-     "title": "万字盘点AI 安全赛道：为什么说2027年最大的机会，藏在权限和认证里",
-     "link": "https://www.huxiu.com/article/4915005.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 09:49:00 +0800",
-     "summary": "本文来自微信公众号： 深思圈 ，作者：深思圈，原文标题：《万字盘点 AI 安全赛道：为什么说 2027 年最大的机会，藏在权限和认证里》 2026年的AI安全赛道，出现了一个很明显的剪刀差。钱在加速往里涌，上半年65笔AI安全风投拿走约30亿美元，占全网络安全风投的40%；前三季度并购飙升到40起，是2025年全年的四倍。F5收购Zenity开出7亿美元加留任股权，对应2027财年约2000万美元的收入指引，前瞻收入倍数超过35倍。 但另一边，企业真正花在AI安全上的钱只占平均安全预算的3%，Gartner预计整个保护AI的软件市场到2027年才接近48亿美元。 资本跑在客户真实预算前面，背后",
-     "source": "虎嗅",
-     "zh": "万字盘点AI 安全赛道：为什么说2027年最大的机会，藏在权限和认证里"
-    },
-    {
-     "title": "FDA批准百癌早筛，近七成癌症：不要回答！",
-     "link": "https://www.huxiu.com/article/4915004.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 09:30:03 +0800",
-     "summary": "本文来自微信公众号： 西直门洞健 ，作者：老孙去也，原文标题：《FDA批准百癌早筛，近七成癌症：不要回答！》 “不要回答！不要回答！不要回答！” 在刘慈欣的《三体》中，三体世界一名监听员收到来自地球的信号后，向人类发出了这句著名的警告。 如今，人类正在自己的身体里，搜寻另一种危险的信号。 12月15日，美国食品药品监督管理局（FDA）正式批准美国生物科技公司GRAIL开发的多癌种早筛产品Galleri。 这是FDA历史上首次批准多癌种血液检测产品。 按照GRAIL的说法，只需一次采血，就能同时寻找约100种癌症及其亚型的踪迹，其中包括胰腺癌、卵巢癌等令人闻之色变的“沉默杀手”。 全球癌症早筛行",
-     "source": "虎嗅",
-     "zh": "FDA批准百癌早筛，近七成癌症：不要回答！"
     },
     {
      "title": "肯尼亚 M-Pesa 收款到账 T+3，回款周期还能压缩吗？",
@@ -1884,7 +1892,7 @@
      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
      "link": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
      "pubDate": "Sun, 20 Dec 2026 01:22:26 +0000",
-     "summary": "Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026 Comments URL: https://news.ycombinator.com/item?id=50972351 Points: 65 # Comments: 16",
+     "summary": "Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026 Comments URL: https://news.ycombinator.com/item?id=50972351 Points: 73 # Comments: 20",
      "source": "Hacker News",
      "zh": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ"
     },
@@ -1900,7 +1908,7 @@
      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
      "pubDate": "Sun, 20 Dec 2026 00:59:15 +0000",
-     "summary": "Article URL: https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 59 # Comments: 22",
+     "summary": "Article URL: https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 81 # Comments: 37",
      "source": "Hacker News",
      "zh": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q"
     },
@@ -1940,7 +1948,7 @@
      "title": "Finding a zero-day RCE in Zoom's custom video codec",
      "link": "https://mrbruh.com/zoom/#exploitation",
      "pubDate": "Sat, 19 Dec 2026 23:40:53 +0000",
-     "summary": "Article URL: https://mrbruh.com/zoom/#exploitation Comments URL: https://news.ycombinator.com/item?id=50971585 Points: 11 # Comments: 2",
+     "summary": "Article URL: https://mrbruh.com/zoom/#exploitation Comments URL: https://news.ycombinator.com/item?id=50971585 Points: 17 # Comments: 2",
      "source": "Hacker News",
      "zh": "Finding a zero-day RCE in Zoom's custom video codec"
     },
@@ -1948,7 +1956,7 @@
      "title": "Don't pay Claude API rates",
      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
      "pubDate": "Sat, 19 Dec 2026 22:47:07 +0000",
-     "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 455 # Comments: 219",
+     "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 489 # Comments: 226",
      "source": "Hacker News",
      "zh": "Don't pay Claude API rates"
     },
@@ -1956,7 +1964,7 @@
      "title": "SSHush – a policy-aware SSH agent",
      "link": "https://sshu.sh/",
      "pubDate": "Sat, 19 Dec 2026 22:27:57 +0000",
-     "summary": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 38 # Comments: 9",
+     "summary": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 40 # Comments: 9",
      "source": "Hacker News",
      "zh": "SSHush – a policy-aware SSH agent"
     },
@@ -1983,14 +1991,6 @@
      "summary": "Esther Fung / Wall Street Journal : Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 &nbsp; &mdash;&nbsp; They snap doorstep photos, help drivers navigate and warn of nearby dogs, all to s",
      "source": "Techmeme",
      "zh": "Amazon&apos;s AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)"
-    },
-    {
-     "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-     "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-     "pubDate": "Sat, 19 Dec 2026 18:00:00 +0000",
-     "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
-     "source": "TechCrunch",
-     "zh": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free"
     }
    ]
   },
@@ -2249,6 +2249,86 @@
    "total": 13,
    "items": [
     {
+     "title": "iShares iBonds Oct 2028 Term TIPS ETF declares quarterly distribution of $0.4079",
+     "link": "https://seekingalpha.com/news/4684852-ishares-ibonds-oct-2028-term-tips-etf-declares-quarterly-distribution-of-04079?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 19 Dec 2026 22:07:35 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares iBonds Oct 2028 Term TIPS ETF declares quarterly distribution of $0.4079"
+    },
+    {
+     "title": "\"iShares iBonds Oct 2027 Term TIPS ETF declares quarterly distribution of $0.364054\t\"",
+     "link": "https://seekingalpha.com/news/4684851-ishares-ibonds-oct-2027-term-tips-etf-declares-quarterly-distribution-of-0364054?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 19 Dec 2026 22:05:42 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "\"iShares iBonds Oct 2027 Term TIPS ETF declares quarterly distribution of $0.364054\t\""
+    },
+    {
+     "title": "AI放大网络攻击威胁 金融行业警铃大作！加央行官员直呼囤现金",
+     "link": "https://bank.eastmoney.com/news/1174,202612203959815570.html",
+     "pubDate": "Sun, 20 Dec 2026 11:01:04 +0800",
+     "summary": "人工智能 （AI）大幅增强了发动网络攻击的能力 ，一波黑客攻击正冲击全球经济中的各类企业，金融行业尤其面临风险。面对此情形，当局正敦促消费者做好准备。 金融机构的危机 从近几周的 网络安全 情况来看，没有金融机构是安全的，从全球巨头到社区贷款机构皆然。 阿波罗旗下保险部门Athene本周披露，其数天前遭遇网络攻击。虽然没有证据表明客户资金损失，但该公司作为预防措施将部分系统下线。 Athene首席执行官Grant Kvalheim在声明中表示，“ 人工智能 代理正在改变每家金融机构的 网络安全 格局，作为行业，我们正亲眼看到攻击如今能以空前速度和规模推进。” 与此同时，美国 信安金融 集团（P",
+     "source": "东方财富资讯",
+     "zh": "AI放大网络攻击威胁 金融行业警铃大作！加央行官员直呼囤现金"
+    },
+    {
+     "title": "无场景不消费|一份鲜食，明档现制抢回年轻人",
+     "link": "https://finance.eastmoney.com/news/11231,202612203959816048.html",
+     "pubDate": "Sun, 20 Dec 2026 10:58:04 +0800",
+     "summary": "健康消费正在经历一场从“功能补课”到“日常经营”的深层转向。2026年，无论是生鲜电商、线下 超市 ，还是异军突起的新鲜 零食 品牌，均掀起了一股“健康养生”热潮。健康意识提升、科技进步与政策利好共同撑起产业扩容。即时零售、半小时送达等基础设施的成熟，让健康消费突破固定时空限制，嵌入通勤、办公、健身、露营等多元场景。消费者不再为笼统的“健康”标签买单，而是研究配料表、核对营养成分。青年志与 叮咚买菜 共创的调研显示， 83.2%的用户会主动研究配料表 。 低盐、低糖、低GI、高蛋白从卖点变成入场券，需求端从“治病、补营养、减脂”的目的性消费，转向预防性、日常化的“轻养生”；供给端从单一品类、固",
+     "source": "东方财富股票",
+     "zh": "无场景不消费|一份鲜食，明档现制抢回年轻人"
+    },
+    {
+     "title": "商业，“买单逻辑”变了",
+     "link": "https://finance.eastmoney.com/news/11219,202612203959815968.html",
+     "pubDate": "Sun, 20 Dec 2026 10:55:00 +0800",
+     "summary": "12月18日，在第十三届商业创新大会《守正创新·提质增效——内需驱动下本土商业的模式变革》圆桌论坛上，来自购物中心、家装、美业、中式烹饪技术和专业 餐饮 供应链的五位经营者，串起一条从购物中心到家庭餐桌的消费链，分享了各自的“生意经”。中国商报记者梳理发现，本土商业正在重排“买单逻辑”： 消费者从为商品买单转向为到店理由和省心交付买单 ， 供给端从“抢流量”转向“拼后端” ， 国货从“流量突围”转向“专业立身” ， 产业关系从“单点作战”转向“链上共创” 。 01 消费者为“体验+省心”买单 参与论坛的嘉宾认为，消费者不再只为商品本身买单，而是为到店理由和省心交付买单。购物中心和家装看似分属不",
+     "source": "东方财富股票",
+     "zh": "商业，“买单逻辑”变了"
+    },
+    {
+     "title": "苹果CEO特努斯称不会大幅调整公司现有战略",
+     "link": "https://finance.eastmoney.com/news/11228,202612203959815871.html",
+     "pubDate": "Sun, 20 Dec 2026 10:54:45 +0800",
+     "summary": "当地时间12月15日， 苹果 CEO约翰·特努斯（John Ternus）在接受采访时表示，接任蒂姆·库克后， 苹果 不会立即进行大规模战略调整，而将延续公司长期以来以产品为核心的发展方向。他称， 苹果 将继续推动现有产品迭代，同时探索新的产品机会，并通过设计、硬件与软件的深度整合打造差异化体验。特努斯是苹果首位具有产品工程背景的CEO，拥有约25年产品设计团队工作经验。他表示， 人工智能 将成为赋能用户创造力的重要工具，苹果仍将坚持以人为中心的技术理念。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "苹果CEO特努斯称不会大幅调整公司现有战略"
+    },
+    {
+     "title": "风向已变！Anthropic和OpenAI下场力推，特朗普态度软化，美国AI监管“呼之欲出”",
+     "link": "https://wallstreetcn.com/articles/3788521",
+     "pubDate": "Sun, 20 Dec 2026 10:54:04 +0800",
+     "summary": "美国人工智能监管的政治风向正在转向。 据《华尔街日报》12月19日报道，在民主党掌控众议院和参议院的局面下，OpenAI与Anthropic两家公司负责人多年来要求 国会正视AI风险、尽快立法的呼吁，正接近得到回应 。特朗普在佛罗里达举行的二十国集团峰会期间表示， AI可能需要一些监管 ，这与一年前他支持基本不干预的立场相比变化明显。 本周的密集表态给出了具体日程。 即将出任众议院议长的Hakeem Jeffries发布本党监管AI的路线图；将执掌众议院能源和商业委员会的Frank Pallone宣布将举行先进AI公司CEO的听证会， 称“大型科技公司自我监管的日子已经结束” ；参议院方面，即",
+     "source": "华尔街见闻",
+     "zh": "风向已变！Anthropic和OpenAI下场力推，特朗普态度软化，美国AI监管“呼之欲出”"
+    },
+    {
+     "title": "蔚来回应与宁德时代的换电竞争：乐于看到换电越来越成为行业共识",
+     "link": "https://finance.eastmoney.com/news/11219,202612203959815778.html",
+     "pubDate": "Sun, 20 Dec 2026 10:52:00 +0800",
+     "summary": "人民财讯12月20日电，继与吉利合作后， 蔚来 方面昨日明确， 明年还要再建1000座换电站 ，比目前的保有量增加20%多。 在12月20日举办的NIO DAY 2026媒体沟通会上， 蔚来 汽车 联合创始人、总裁秦力洪表示， 蔚来 充换电体验和车辆销售是“鸡和蛋”问题。中国最近十年车市最大的变化是动力形式的切换，蔚来需要让产品体验先好起来。他说，“这1000座要顺利落成，还是有挑战的；但从油转电大趋势来看， 1000座比‘够用’提前了一年多时间 ，背后原因就是蔚来希望能提供超越用户的体验。 秦力洪说，“ 换电站的定位一直是利润中心 ，只不过有些站利润是负的。从客户体验来说，换电站都是‘盈利’",
+     "source": "东方财富股票",
+     "zh": "蔚来回应与宁德时代的换电竞争：乐于看到换电越来越成为行业共识"
+    },
+    {
+     "title": "英伟达董事会称，恢复黄仁勋职务是因为“别无选择”，符合公司和股东最大利益",
+     "link": "https://finance.eastmoney.com/news/11228,202612203959815640.html",
+     "pubDate": "Sun, 20 Dec 2026 10:52:00 +0800",
+     "summary": "英伟达 近日致信美国新泽西州民主党参议员布克，说明恢复黄仁勋首席执行官职务是基于现实考量，公司 没有明确接替人选 ，董事会担忧缺少黄仁勋将损害企业发展前景。 据外媒报道，布克此前致函 英伟达 ，要求该公司说明黄仁勋复职，以及 英伟达 与特朗普政府之间的互动详情。 董事会在回信中表示，黄仁勋11月11日提交辞呈次日，董事会便启动和美国政府的对话。11月12日至16日，董事会先后与国家情报总监克莱顿、财政部长贝森特会谈，内容围绕英伟达在国家安全与经济安全层面的角色。这是董事会 首次证实曾与美财政部长接触 ，且克莱顿与贝森特是主动联系董事会。贝森特发言人对此不予置评。 董事会代表也曾与副总统万斯的国",
+     "source": "东方财富股票",
+     "zh": "英伟达董事会称，恢复黄仁勋职务是因为“别无选择”，符合公司和股东最大利益"
+    },
+    {
+     "title": "韩文秀：2027年财政政策要从量和质两方面更好发力",
+     "link": "https://finance.eastmoney.com/news/1352,202612203959815168.html",
+     "pubDate": "Sun, 20 Dec 2026 10:49:40 +0800",
+     "summary": "第18届中国经济年会（2026—2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，2027年，我国将实施更加积极有效的财政政策，要从量和质两方面更好发力。 韩文秀表示，财政政策既要更加积极，又要更加有效，意味着财政政策要从量和质两方面更好发力：一方面要保持必要的财政支出强度，合理安排财政赤字率和债务规模，合理增加财政支出规模，加强对重点领域的支持。另一方面要提高财政政策效果，把钱花在刀刃上，提高资金使用效率和效益，增强财政政策对经济增长的撬动、风险化解的支撑和基本民生的保障。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "韩文秀：2027年财政政策要从量和质两方面更好发力"
+    },
+    {
      "title": "Key deals this week: Endeavour Silver, CGI, AstraZeneca, GSK, and more",
      "link": "https://seekingalpha.com/news/4684850-key-deals-this-week-endeavour-silver-cgi-astrazeneca-gsk-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 19 Dec 2026 21:45:32 -0500",
@@ -2257,60 +2337,20 @@
      "zh": "Key deals this week: Endeavour Silver, CGI, AstraZeneca, GSK, and more"
     },
     {
-     "title": "动力源拟向控股股东定增募资不超5.8亿元，将全用于还债及补流",
-     "link": "https://finance.eastmoney.com/news/11215,202612203959813332.html",
-     "pubDate": "Sun, 20 Dec 2026 10:34:50 +0800",
-     "summary": "12月18日， 动力源 （600405）公告称，公司拟向控股股东红棉科创发行股票，认购金额 不超过5.8亿元 ，扣除发行费用后 全部用于偿还借款及补充流动资金 。 动力源 表示，近年来受 SDN制裁 影响，公司金融机构贷款渠道受限，营运资金较为紧张。若流动资金未能及时补充，将引发采购交付节奏受阻、供应链稳定性下降、订单转化效率降低等连锁反应，进而影响公司持续经营能力。本次募集资金扣除相关发行费用后将全部用于偿还借款及补充流动资金，能够满足公司业务发展的整体资金需求；同时，长期权益资金的注入将直接增强公司的流动性，有效解决公司目前面临的 流动性风险 并有利于公司恢复持续盈利能力。同时，本次募资可",
-     "source": "东方财富股票",
-     "zh": "动力源拟向控股股东定增募资不超5.8亿元，将全用于还债及补流"
-    },
-    {
-     "title": "韩文秀：我国GDP规模和人均水平将迈上新台阶，实现新突破",
-     "link": "https://finance.eastmoney.com/news/1352,202612203959813975.html",
-     "pubDate": "Sun, 20 Dec 2026 10:34:40 +0800",
-     "summary": "由中国社会科学院主办、中国国际经济交流中心承办的第18届中国经济年会（2026-2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，“十五五”开局之年，我国发展面临的外部冲击挑战接踵而至，国内改革发展稳定任务艰巨而繁重，我国经济稳健前行，动能向新，结构向优，态势更趋明显，彰显出强大的韧性和活力。韩文秀表示，经济运行总体平稳，稳中有进。主要经济指标保持在合理区间，经济增长速度位居主要经济体前列，国内生产总值的规模和人均水平将迈上新台阶，实现新突破。这也得益于物价出现温和回升，包括CPI、PPI和国内生产总值平均指数均有所上涨，这有利于改善企业效益，有利于居民和",
-     "source": "东方财富股票",
-     "zh": "韩文秀：我国GDP规模和人均水平将迈上新台阶，实现新突破"
-    },
-    {
-     "title": "下周，A股“跨年行情”最后观察窗口！机构建议：保持信心与耐心，关注三方面变化",
-     "link": "https://finance.eastmoney.com/news/11215,202612203959812717.html",
-     "pubDate": "Sun, 20 Dec 2026 10:34:03 +0800",
-     "summary": "本文分为两大部分： 行情复盘与展望，周末及下周消息面梳理。 刚过去的交易周（12月14日至18日），A股市场持续震荡，周内多次冲高回落。 参考万得全A，自11月27日当周触底反弹以来，近3周市场量能持续萎缩，但基本维持在同一价位，构成了一个急涨后的高位缩量收敛平台（近似三角收敛），上沿约为5582点（11月30日收盘价），下沿约在5375点（12月7日收盘价）。 下周（12月21日至25日）是2026年最后一个完整交易周，可视为 “跨年行情”最后的观察窗口 ——毕竟，下下周只有4个交易日（周五元旦节休市），但往往是博弈最白热化的时候。 相信绝大多数股民都期待市场能向上突破。从理性出发，不预设方",
-     "source": "东方财富股票",
-     "zh": "下周，A股“跨年行情”最后观察窗口！机构建议：保持信心与耐心，关注三方面变化"
-    },
-    {
-     "title": "破浪前行！我国经济每一个“新”都是闯出来的底气",
-     "link": "https://finance.eastmoney.com/news/1352,202612203959813543.html",
-     "pubDate": "Sun, 20 Dec 2026 10:33:44 +0800",
-     "summary": "近日 一系列最新经济数据陆续公布 新赛道加快成长、 新消费 持续升温 对外开放稳步推进 多方协同发力 不断催生新岗位、孕育新机遇 一组数据 读懂经济脉动里的新活力 11月份 国民经济运行总体平稳 动能向新、结构向优态势明显 看向“新”而行的中国经济 不同领域，各有各的“新”法—— 工业的“新” ，是高技术制造业等体现新动能的成长力量，长期保持着比平均数更快的增速。这个“新”，不是昙花一现，特别有股子韧性。 外贸的“新” ，体现的是新变化。出口目的地更加多元，出口商品结构有“新”，AI技术投资热潮驱动明显，进口的种类也更多样。 服务业的“新” ，反映着新的生活方式。大家过去花钱，主要是“买商品”",
-     "source": "东方财富股票",
-     "zh": "破浪前行！我国经济每一个“新”都是闯出来的底气"
-    },
-    {
-     "title": "继黎曼猜想之后 OpenAI宣布又攻克一道“千禧年大奖难题”",
-     "link": "https://finance.eastmoney.com/news/1354,202612203959812614.html",
-     "pubDate": "Sun, 20 Dec 2026 10:33:34 +0800",
-     "summary": "12 月 20 日消息，OpenAI 于当地时间 12 月 19 日发布了一篇预印本论文，声称证明了伯奇和斯温纳顿-戴尔猜想（Birch and Swinnerton-Dyer Conjecture，简称 BSD 猜想）中关于秩的猜想，且该证明适用于有理数域上的所有椭圆曲线。 该猜想是克雷数学研究所设立的七大“千禧年大奖难题”之一，每道难题的悬赏金额均为 100 万美元（IT之家注：现汇率约合 671.4 万元人民币）。目前，克雷数学研究所仍将该问题列为未解决状态。 这篇论文也已发布在 alphaXiv 上，署名作者为 OpenAI。该公司在其数学研究代码仓库中表示，这些论文均出自一个尚未公布",
-     "source": "东方财富股票",
-     "zh": "继黎曼猜想之后 OpenAI宣布又攻克一道“千禧年大奖难题”"
-    },
-    {
-     "title": "主动ETF总规模降至210亿元，这只产品逆势吸金1.36亿元 | 主动ETF周报",
-     "link": "https://stock.eastmoney.com/news/11215,202612203959813240.html",
-     "pubDate": "Sun, 20 Dec 2026 10:33:24 +0800",
-     "summary": "本周（12月14日~12月20日），A股窄幅震荡，沪指微跌0.26%，深成指周涨0.36%，创业板指涨0.92%，科创50指数周跌0.3%。在此背景下，18只主动ETF单位净值普遍窄幅波动，11只产品（上周10只）净值保持在1元面值上方，5只产品回撤在1%以内，另两只产品回撤也低于1.4%。 资金流向方面，本周18只产品中有2只获资金净流入， 汇添富均衡策略智选主动管理ETF净流入达1.36亿元 ，吸金效果显著。此外，16只遭资金净流出的产品净流出额度也相对趋缓，仅1只产品净流出超1亿元。由此，主动ETF总规模进一步缩水至 210.54亿元 ，不过本周缩水额降至7.19亿元，呈现边际递减趋势。",
-     "source": "东方财富股票",
-     "zh": "主动ETF总规模降至210亿元，这只产品逆势吸金1.36亿元 | 主动ETF周报"
-    },
-    {
      "title": "苹果为Siri智能体招人，负责数据整理等，薪资超百万元",
      "link": "http://www.eeo.com.cn/2026/1220/1133083.shtml",
      "pubDate": "Sun, 20 Dec 2026 10:26:14 +0800",
      "summary": "中新经纬12月20日电 苹果为Siri智能体“招兵买马”，基本工资范围在15.04万美元(约合人民币100.83万元)至22.53万美元(约合人民币151.04万元)。 苹果位于美国加利福尼亚州库比蒂诺的Siri团队12月19日发布一则招聘信息，其正在寻求“机器学习研究工程师：Siri智能体建模”(Machine Learning Research Engineer, Siri Agent Modeling)。 苹果发布的招聘信息显示，公司正在构建下一代智能体，并将其部署到全球规模最大...",
      "source": "经济观察网",
      "zh": "苹果为Siri智能体招人，负责数据整理等，薪资超百万元"
+    },
+    {
+     "title": "为冲业绩“付费上班” 券商营业部一线的考核困局",
+     "link": "http://www.eeo.com.cn/2026/1220/1133120.shtml",
+     "pubDate": "Sun, 20 Dec 2026 10:25:00 +0800",
+     "summary": "KPI完成率直接与岗位去留、薪酬系数绑定。高压考核之下，部分券商员工踩着合规红线完成销售金融产品的任务：有人绕过正规获客流程，违规与第三方中介合作；有人自己出资认购产品冲量，考核期过后再赎回；有人通过信用贷、消费贷套取资金完成指标。在付出更高资金成本的同时，还可能承担金融产品的亏损。 在业绩数字之外，如何守住职业发展的长期底线，如何在高强度竞争中保留基本的生活与健康空间，仍是所有证券从业者必须面对的现实命题。",
+     "source": "经济观察网",
+     "zh": "为冲业绩“付费上班” 券商营业部一线的考核困局"
     },
     {
      "title": "美联储“三号人物”再次放鹰",
@@ -2375,14 +2415,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Senate passes farm bill allowing year-round E15 gasoline; Trump says he will sign"
-    },
-    {
-     "title": "王兴兴演讲提及马斯克与SpaceX：算力是未来竞争关键",
-     "link": "https://stock.eastmoney.com/news/11134,202612203959804270.html",
-     "pubDate": "Sun, 20 Dec 2026 09:06:16 +0800",
-     "summary": "近日，在北京举办的一场企业论坛上，宇树科技创始人兼CEO王兴兴在介绍宇树科技的 机器人 成果后指出：“大家可以关注 SpaceX 这家公司。它原本是一家火箭公司，但现在已经快要成为全球最大的算力公司了。” 王兴兴进一步表示， SpaceX 在美国大规模建设算力设施，马斯克本人也在推进相关算力工厂。这不是王兴兴第一次提及马斯克主导的算力布局。 算力成为关键 “马斯克希望建造非常大规模的算力工厂，也希望未来的 AI芯片 由他自己来制造。”王兴兴在演讲中说道。 他认为马斯克的选择方向清晰：“某种意义上，马斯克想得非常明白： 未来算力才是最重要的，模型反而是其次 。谁的算力多谁就赢了，这是最关键的。”",
-     "source": "东方财富资讯",
-     "zh": "王兴兴演讲提及马斯克与SpaceX：算力是未来竞争关键"
     },
     {
      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
@@ -2455,38 +2487,6 @@
      "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
      "source": "MarketWatch",
      "zh": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine."
-    },
-    {
-     "title": "Real estate stocks rise alongside broader markets; 2027 may hold positive surprises",
-     "link": "https://seekingalpha.com/news/4684761-real-estate-stocks-rise-alongside-broader-markets-2027-may-hold-positive-surprises?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 19 Dec 2026 12:00:32 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Real estate stocks rise alongside broader markets; 2027 may hold positive surprises"
-    },
-    {
-     "title": "Hims & Hers adds Novo's Glemway as new weight loss option",
-     "link": "https://seekingalpha.com/news/4684847-hims-and-hers-adds-novo-glemway-new-weight-loss-option?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 19 Dec 2026 11:07:54 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Hims & Hers adds Novo's Glemway as new weight loss option"
-    },
-    {
-     "title": "联手华为卖过5万辆，华境开始“单立门户”",
-     "link": "https://wallstreetcn.com/articles/3788517",
-     "pubDate": "Sat, 19 Dec 2026 22:48:26 +0800",
-     "summary": "作者 | 周智宇 靠国民车起家的上汽通用五菱，旗下华境的平均成交价已达17万至18万元，成为上汽通用五菱目前售价最高的产品序列。 从2026年5月8日华境S六座版上市到12月18日，华境累计交付突破5万辆。同一天，华境在母体造车资质下获增补新品牌，定于2027年二季度启用新标。 这发生在车圈一个微妙的错位里。多数自主集团正忙着合并子品牌、收缩渠道，华为乾崑合作车型也已超过50款，含华量正从稀缺卖点变成行业标配。五菱却在这个节点让华境单立门户。 12月18日晚与华尔街见闻等媒体交流时，上汽通用五菱及华境管理层摊开的并非冲豪华故事。华境依旧要品牌向上，却要切分宝骏旧渠道、将专营店扩至近300家，并",
-     "source": "华尔街见闻",
-     "zh": "联手华为卖过5万辆，华境开始“单立门户”"
-    },
-    {
-     "title": "台积电给中国车芯吃定心丸：持续保障车规产能，明年启动 3nm 合作",
-     "link": "https://wallstreetcn.com/articles/3788516",
-     "pubDate": "Sat, 19 Dec 2026 22:46:58 +0800",
-     "summary": "作者 | 周智宇 12月19日，在2026地平线技术生态大会上，台积电（中国）有限公司总经理罗镇球明确表态，台积电一直与中国汽车产业保持紧密协作，我们持续优化资源配置，全力为中国车企以及地平线这样的核心芯片设计业伙伴，提供稳定、可靠的车规级先进工艺以及产能支持，助力客户产品能够顺利地量产交付。 这一公开露面恰逢中国车规芯片供应链神经最为紧绷的窗口期。11月中旬美国收紧先进制程出口审查后，12月初市场传出部分中国客户先进制程车规芯片项目被暂停的消息，一度引发行业对车规芯片库存与交付节奏的焦虑。 在不确定性成为行业高频词的当下，台积电中国区负责人给出产能表态，本身就向车企与芯片设计公司释放了稳定预",
-     "source": "华尔街见闻",
-     "zh": "台积电给中国车芯吃定心丸：持续保障车规产能，明年启动 3nm 合作"
     }
    ]
   },

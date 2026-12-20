@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/20 17:16:09",
+ "generated_at": "2026/12/20 17:31:56",
  "recent_days": 7,
  "industries": [
   {
@@ -1298,14 +1298,6 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
-     "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-     "pubDate": "Sun, 20 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets"
-    },
-    {
      "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
      "pubDate": "Sun, 20 Dec 2026 05:00:00 +0000",
@@ -1370,52 +1362,12 @@ window.INDUSTRY_DATA = {
      "zh": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A"
     },
     {
-     "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-     "pubDate": "Sat, 19 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 19 – Pinhole Panorama Solargraph"
-    },
-    {
-     "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-     "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-     "pubDate": "Sat, 19 Dec 2026 03:21:02 +0000",
-     "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and lan",
-     "source": "NASA",
-     "zh": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data"
-    },
-    {
-     "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-     "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-     "pubDate": "Fri, 18 Dec 2026 23:22:21 +0000",
-     "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space",
-     "source": "NASA",
-     "zh": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released"
-    },
-    {
      "title": "SpaceX launches Amazon Leo satellites from Florida",
      "link": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
      "pubDate": "Fri, 18 Dec 2026 22:46:37 +0000",
      "summary": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station occurred at 6:18 a.m. EST (1118 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches Amazon Leo satellites from Florida"
-    },
-    {
-     "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-     "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-     "pubDate": "Fri, 18 Dec 2026 20:21:49 +0000",
-     "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies ",
-     "source": "NASA",
-     "zh": "NASA-Supported Mission to Test Cryogenic Propellant Technologies"
-    },
-    {
-     "title": "NASA Takes Quantum Communications to Skies",
-     "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-     "pubDate": "Fri, 18 Dec 2026 19:22:10 +0000",
-     "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an init",
-     "source": "NASA",
-     "zh": "NASA Takes Quantum Communications to Skies"
     },
     {
      "title": "LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’",
@@ -1536,6 +1488,54 @@ window.INDUSTRY_DATA = {
      "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […] The post MVPCU: The Game-Changing Centra",
      "source": "SpaceNews",
      "zh": "MVPCU: The Game-Changing Centralized Power Conditioning Unit"
+    },
+    {
+     "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+     "link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+     "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
+     "source": "SpaceNews",
+     "zh": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities"
+    },
+    {
+     "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
+     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+     "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
+    },
+    {
+     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
+     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
+     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
+    },
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "pubDate": "Mon, 14 Dec 2026 22:58:33 +0000",
+     "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week"
+    },
+    {
+     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
+     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
+    },
+    {
+     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
+     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
+     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
     }
    ]
   },
@@ -1754,12 +1754,28 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "尚未完成的世界",
+     "link": "https://www.huxiu.com/article/4915028.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 17:15:19 +0800",
+     "summary": "本文来自微信公众号： AIGC从0到1 ，作者：王零壹，头图来自：AI生成 序、两个看起来无关的发现 2026年12月15日，《PNAS Nexus》发表了一项来自中国保险服务行业的研究。 研究人员发现，一个单次销售表现弱于人类的AI系统，却能够在特定条件下，为整个经营系统创造增量价值。 当人工服务人员充足时，使用表现较弱的AI可能损害经营收益；但当客户需要等待才能获得人工服务时，AI所提供的即时响应与补充产能便可能产生新的价值。 [1] 同一个智能系统，置于不同的生产结构之中，可以产生方向相反的经济结果。 一天之后，《Nature Machine Intelligence》发表了另一项研究。",
+     "source": "虎嗅",
+     "zh": "尚未完成的世界"
+    },
+    {
      "title": "传PUMA即将赞助莱美，全球14万教练是它最大的资产",
      "link": "https://www.huxiu.com/article/4915082.html?f=rss",
      "pubDate": "Sun, 20 Dec 2026 17:12:02 +0800",
      "summary": "本文来自微信公众号： 剁椒Spicy ，作者：剁椒团队 在业绩复苏尚不明朗之际，彪马又将目光投向了健身房里的团课。 近日，有消息称，彪马有望于2027年接替阿迪达斯，成为莱美新的运动鞋服合作伙伴。上海的莱美教练小A向剁椒Spicy证实了这一消息，并透露彪马计划针对不同团课项目开发专属鞋服。 “有更多针对具体项目的衣服，我还蛮期待的”，小A表示，“而且之前阿迪达斯赞助的时候教练折扣只有6.5折，彪马一下子给到了5折，感觉非常用心。” 莱美（Les Mills）起源于1968年在新西兰创立的一家健身房，如今已成为全球领先的团体健身课程供应商，通过标准化课程研发、教练认证及俱乐部授权开展业务，旗下包",
      "source": "虎嗅",
      "zh": "传PUMA即将赞助莱美，全球14万教练是它最大的资产"
+    },
+    {
+     "title": "DRAM、NAND 现货价下跌，SK 海力士 CEO 郭鲁正称合约价基本未变",
+     "link": "https://www.ithome.com/1/044/779.htm",
+     "pubDate": "Sun, 20 Dec 2026 09:06:51 GMT",
+     "summary": "IT之家 12 月 20 日消息，据韩国经济新闻报道，当地时间 12 月 17 日，SK 海力士首席执行官郭鲁正在一场面向员工的内部在线活动表示：“尽管近期 DRAM 和 NAND 闪存的现货价格有所下滑，但我们的合约价格并未受到影响。” 他解释称，虽然现货价格出现小幅回落， 但公司包含长期供货协议（LTA）在内的固定交易价格（合约价格）基本保持不变 。 在半导体市场上，通用型 DRAM 的现货价格一直在稳步下跌。市场研究机构 DRAMeXchange 数据显示，17 日，标准 DRAM 产品（DDR4 8Gb 1Gx8）的平均现货价格为 39.36 美元 （IT之家注：现汇率约合 264.2",
+     "source": "IT之家",
+     "zh": "DRAM、NAND 现货价下跌，SK 海力士 CEO 郭鲁正称合约价基本未变"
     },
     {
      "title": "宇树供应商要IPO了",
@@ -1786,12 +1802,36 @@ window.INDUSTRY_DATA = {
      "zh": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？"
     },
     {
+     "title": "《生化危机》之父三上真司自曝非常喜欢《GTA3》，曾恳求卡普空将其引进日本",
+     "link": "https://www.ithome.com/1/044/778.htm",
+     "pubDate": "Sun, 20 Dec 2026 09:00:32 GMT",
+     "summary": "IT之家 12 月 20 日消息，据游戏媒体 GamesRadar 今天报道，《GTA3》（侠盗猎车手 III）虽然不是 GTA 系列的第一部作品，也不是世界上第一款开放世界游戏，但该作于 2001 年问世后取得巨大成功，引起游戏业界广泛关注。 据报道，被誉为《生化危机》之父的三上真司也是《GTA3》的粉丝，他对这款游戏爱不释手，甚至恳求过卡普空高管将其引进日本。 三上真司曾表示：“当年我还在卡普空工作室，曾经从海外买来《GTA3》游玩。它实在是太好玩了，我甚至用 VHS 录下了游戏画面，直接去找社长， 恳求他们将这款游戏引进日本 ， 并进行本地化 。” 三上真司没有详细透露那次会面的经过，但",
+     "source": "IT之家",
+     "zh": "《生化危机》之父三上真司自曝非常喜欢《GTA3》，曾恳求卡普空将其引进日本"
+    },
+    {
+     "title": "路虎揽胜运动 20 周年版上市：全国限量 300 台，官方指导价 101.6 万元",
+     "link": "https://www.ithome.com/1/044/777.htm",
+     "pubDate": "Sun, 20 Dec 2026 09:00:23 GMT",
+     "summary": "IT之家 12 月 20 日消息，据路虎揽胜官方微信公众号消息，揽胜运动二十周年版（TWENTY Edition）今日正式上市，限量发售 300 台，稀有的暴风橙车色只有 10 台，官方指导价 101.6 万元。 新车带有 TWENTY 纪念标识，前翼子板侧鳃黑色饰条上刻有 TWENTY 字样；配备 23 寸超大铝合金轮毂；座舱内采用 SV 同款运动性能座椅，搭配暴风雪锻碳工艺饰板，饰板上带有橙色 TWENTY EDITION 标识，海报可见全景天窗。海报展示橙红色金属车漆。 IT之家注意到，此前该车已经在海外上市，除了这些特别的装饰，这款车还配备了多项高级配置，包括前排座椅的加热、通风和按摩",
+     "source": "IT之家",
+     "zh": "路虎揽胜运动 20 周年版上市：全国限量 300 台，官方指导价 101.6 万元"
+    },
+    {
      "title": "谁抄在了日本过去30年的最底部",
      "link": "https://www.huxiu.com/article/4915055.html?f=rss",
      "pubDate": "Sun, 20 Dec 2026 17:00:00 +0800",
-     "summary": "本文来自微信公众号： 分析师Boden ，作者：分析师Boden 即使放在日本失落的三十年里，1995年也堪称至暗。 年初，日本股市结束了长达2年的小牛市，日经指数仅三个月就下跌20%，随后击穿15000点生死线，创30个月新低。自1992年开始，被寄予厚望的大救市，终究没能把资产价格重新托回泡沫时期。 同一年，阪神大地震重创京阪神都市群，日本前六大城市中有三座遭到冲击，10万亿日元的经济损失与巨额的地产保险赔付，让刚刚有所修复的房地产市场，进一步下坠。 房股双杀下，社会情绪空前不安，年底的“年度汉字”评选中，海量选票投给了“震”字。可见这一年不仅是对日本经济的动荡，也对民众内心产生了多大的震",
+     "summary": "本文来自微信公众号： 分析师Boden ，作者：分析师Boden，头图来自：AI生成 即使放在日本失落的三十年里，1995年也堪称至暗。 年初，日本股市结束了长达2年的小牛市，日经指数仅三个月就下跌20%，随后击穿15000点生死线，创30个月新低。自1992年开始，被寄予厚望的大救市，终究没能把资产价格重新托回泡沫时期。 同一年，阪神大地震重创京阪神都市群，日本前六大城市中有三座遭到冲击，10万亿日元的经济损失与巨额的地产保险赔付，让刚刚有所修复的房地产市场，进一步下坠。 房股双杀下，社会情绪空前不安，年底的&ldquo;年度汉字&rdquo;评选中，海量选票投给了&ldquo;震&rdqu",
      "source": "虎嗅",
      "zh": "谁抄在了日本过去30年的最底部"
+    },
+    {
+     "title": "全国首列锂电池通用集装箱专列从宁德驶出，经厦门海运发往德国",
+     "link": "https://www.ithome.com/1/044/776.htm",
+     "pubDate": "Sun, 20 Dec 2026 08:52:23 GMT",
+     "summary": "IT之家 12 月 20 日消息，中国铁路南昌局集团有限公司今日宣布，12 月 20 日，一列装载 20 个锂电池通用集装箱的专列从福建宁德陆港铁路专用线驶出，前往厦门远海码头铁路专用线经海运发往德国。 官方表示，这是 全国首列锂电池通用集装箱专列 ，标志着全国锂电池通用集装箱铁路运输实现 历史性突破 。 通用集装箱作为国内多式联运的主流箱型，保有量大、调配灵活，适配全国大多数铁路货场与港口码头的作业标准，便于公、铁、海多种运输方式的衔接。 据IT之家此前报道，11 月 30 日，国家铁路局、工业和信息化部、国家能源局、中国国家铁路集团有限公司 联合印发《关于加快提升锂电池铁路运输服务保障能力",
+     "source": "IT之家",
+     "zh": "全国首列锂电池通用集装箱专列从宁德驶出，经厦门海运发往德国"
     },
     {
      "title": "深度｜医疗AI与HIS，谁将成为谁的赠品？",
@@ -1800,14 +1840,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 西直门洞健 ，作者：老孙去也，原文标题：《深度｜医疗AI与HIS，谁将成为谁的赠品？》 12月11日，在卫宁健康的一场投资者交流会上，有人问了一个颇为朴素的问题。 WiNGPT贡献了多少收入？ 三天后，卫宁健康披露了这场交流活动的记录。对于这个问题，公司没有给出具体数字，只用一句话作了解释。 “WiNGPT大模型不单独销售，而是集成在AI解决方案与产品中对外提供。” WiNGPT是卫宁健康自主研发的医疗大模型。 五个多月前，另一家医疗信息化上市公司创业慧康，也遇到了一位刨根问底的投资者。 这位投资者一口气问了三个问题。AI辅助诊断模块有没有建立独立的订阅或按使用量收费模式",
      "source": "虎嗅",
      "zh": "深度｜医疗AI与HIS，谁将成为谁的赠品？"
-    },
-    {
-     "title": "合计罚没3.9亿元，16倍大牛股天普股份处罚落地",
-     "link": "https://www.huxiu.com/article/4915078.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 16:48:29 +0800",
-     "summary": "本文来自微信公众号： 界面新闻 ，作者：| 陈慧东，原文标题：《合计罚没3.9亿元！16倍大牛股天普股份处罚落地》 一家所谓的AI芯片“准独角兽”企业，一桩超20亿元收购案，催生了并购标的天普股份（605255.SH）超16倍的股价上涨。但故事曾讲得越宏大，罚单暴露的真相可能就越刺眼。 12月18日晚，证监会通报，拟对中昊芯英（杭州）科技股份有限公司（下称“中昊芯英”）、天普股份及相关主体罚没合计3.9亿元，责令改正违法收购行为；改正前，限制收购人中昊芯英及其一致行动人行使表决权。 同日，天普股份披露两份《行政处罚事先告知书》（甬证监告字〔2026〕11号、12号）。一份指向收购人中昊芯英：2",
-     "source": "虎嗅",
-     "zh": "合计罚没3.9亿元，16倍大牛股天普股份处罚落地"
     },
     {
      "title": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
@@ -1834,42 +1866,10 @@ window.INDUSTRY_DATA = {
      "zh": "2025 年全行业新能源车险保费规模约 1900 亿元，占车险保费收入比重首次突破 20%"
     },
     {
-     "title": "任天堂发布游戏《不义联盟 3》NS2 宣传片，2027 年 4 月 27 日登陆 Nintendo",
-     "link": "https://www.ithome.com/1/044/773.htm",
-     "pubDate": "Sun, 20 Dec 2026 08:23:45 GMT",
-     "summary": "IT之家 12 月 20 日消息，任天堂发布游戏《不义联盟 3》NS2 宣传片， 本作将于 2027 年 4 月 27 日登陆 Nintendo （本作还将上线 PC、PS5、XBOX Series X｜S）。 据IT之家此前报道，消息称这款作品被定位为 NetherRealm Studios 旗下 DC 格斗系列“ 电影化的最终章 ”。 超人仍深陷失去露易丝 · 莱恩、大都会被毁的阴影，他试图以“绝对统治”消除一切威胁和平的因素。 蝙蝠侠是超人昔日的盟友和朋友。他如今重整分崩离析的抵抗力量，要让生活在“政权”阴影下的世界重获自由。 从简介看，故事延续了系列的“无政府”设定，主线是超人与蝙蝠侠",
-     "source": "IT之家",
-     "zh": "任天堂发布游戏《不义联盟 3》NS2 宣传片，2027 年 4 月 27 日登陆 Nintendo"
-    },
-    {
-     "title": "微信整治账号名称信息乱象：今年处置账号近 10 万个，涉及仿冒官方机构等",
-     "link": "https://www.ithome.com/1/044/771.htm",
-     "pubDate": "Sun, 20 Dec 2026 08:20:30 GMT",
-     "summary": "IT之家 12 月 20 日消息，据“微信珊瑚安全”公众号 12 月 18 日发文，为进一步整治账号名称信息乱象，倡导创作者主动规范账号注册和认证行为，对于 名称冒充、身份伪装、夹带违规信息、名称信息黑灰产 等问题，平台在前期假冒仿冒账号治理工作基础上，将进一步从严处置相关违规账号和内容。 近期针对相关问题平台持续开展专项治理， 今年以来，处置账号 98052 个，关闭账号 2950 个 。其中账号“****** 大赛线上报名”等，涉及仿冒官方机构，使公众产生错误认知；账号“** 资讯中心”等，涉及使用具有新闻媒体属性表述，营造权威信息假象；账号“法律 **”等，涉及未经认证加注头衔，仿造权威",
-     "source": "IT之家",
-     "zh": "微信整治账号名称信息乱象：今年处置账号近 10 万个，涉及仿冒官方机构等"
-    },
-    {
-     "title": "3299 元：华硕 ROG XG27AQWMG 显示器开售，27 英寸 2K 280Hz WOLED 面板",
-     "link": "https://www.ithome.com/1/044/770.htm",
-     "pubDate": "Sun, 20 Dec 2026 08:11:15 GMT",
-     "summary": "IT之家 12 月 20 日消息，华硕 ROG XG27AQWMG 显示器现已在京东开售， 定价 3299 元 。新品采用 27 英寸第四代 WOLED 面板，最高刷新率可达 280Hz。 IT之家注意到，这款显示器采用 TANDEM OLED 串联技术，大幅提升光的发射效率，亮度提升 15%，显色体积提升 25%，面板带有零雾度光学层，可在各种光线下呈现深邃的黑色，降低镜面屏的光线反射现象。 同时，该显示器的对比度可达 1.5M:1，分辨率为 2560*1440，刷新率最高可达 280Hz，响应时间 0.03ms，覆盖 99.5% DCI-P3 色域，ΔE＜2。 此外，该显示器内置多种防烧屏",
-     "source": "IT之家",
-     "zh": "3299 元：华硕 ROG XG27AQWMG 显示器开售，27 英寸 2K 280Hz WOLED 面板"
-    },
-    {
-     "title": "蔚来李斌：换电是解决车电不同寿的终极解决方案，非常乐于看到更多汽车厂商加入",
-     "link": "https://www.ithome.com/1/044/757.htm",
-     "pubDate": "Sun, 20 Dec 2026 08:05:49 GMT",
-     "summary": "IT之家 12 月 20 日消息，据新浪科技 12 月 20 日报道，蔚来 NIO Day 2026 期间，蔚来创始人、董事长、CEO 李斌，蔚来联合创始人、总裁秦力洪与媒体对话。 谈及换电行业的竞争，李斌表示，蔚来非常乐于看到行业里 更多汽车厂商加入到换电技术路线 ，非常开心看到换电越来越成为一个行业共识。早期大家对于换电的理解就是觉得比充电更快，更多还是从加电的体验出发。但现在确实行业里面越来越了解到，换电对整个行业的价值。 他认为， 换电是解决车电不同寿的终极解决方案 ，对于电池的安全健康也是一个终极解决方案；从行业效率的角度，如果电池包是标准化的，从整个行业的效率角度来讲，不管是研发效",
-     "source": "IT之家",
-     "zh": "蔚来李斌：换电是解决车电不同寿的终极解决方案，非常乐于看到更多汽车厂商加入"
-    },
-    {
      "title": "TypeScript's new Content Mapper API is a big deal",
      "link": "https://colinhacks.com/essays/typescript-content-mappers",
      "pubDate": "Sun, 20 Dec 2026 07:48:49 +0000",
-     "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 36 # Comments: 1",
+     "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 55 # Comments: 4",
      "source": "Hacker News",
      "zh": "TypeScript's new Content Mapper API is a big deal"
     },
@@ -2250,52 +2250,52 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "交建股份包袱难卸：打包出让资不抵债子公司遇冷，八折再寻买家",
+     "link": "https://finance.eastmoney.com/news/11215,202612203959865991.html",
+     "pubDate": "Sun, 20 Dec 2026 17:19:15 +0800",
+     "summary": "公开挂牌转让子公司100%股权及债权未征集到意向受让方， 交建股份 降价继续寻找买家。 12月20日， 交建股份 (603815) 发布公告，12月14日至12月18日，公司及子公司在上海联交所公开挂牌转让标的资产， 挂牌价格为9036.02万元。12月19日，公司收到上海联交所出具的通知，本次转让公告期届满，未征集到意向受让方。 综合 考虑市场环境及行业实际情况，经公司经营管理层会议审议，决定调整挂牌价格后重新挂牌， 调整后标的资产挂牌价格为7228.82万元， 其中股权挂牌价不做调整，仍为100元，债权挂牌价调整为7228.81万元，挂牌公告期为12月21日起至12月25日止。 据计算，调",
+     "source": "东方财富股票",
+     "zh": "交建股份包袱难卸：打包出让资不抵债子公司遇冷，八折再寻买家"
+    },
+    {
+     "title": "剑桥科技拟以15.2亿元受让苏州鼎芯20%股权，或有对价占比由14.47%升至30%",
+     "link": "https://finance.eastmoney.com/news/11219,202612203959865833.html",
+     "pubDate": "Sun, 20 Dec 2026 17:15:00 +0800",
+     "summary": "剑桥科技 （603083）发布公告，公司于2026年12月20日与江苏 永鼎股份 有限公司签署补充协议，拟受让苏州鼎芯光电科技有限公司（以下简称“苏州鼎芯”）20%股权的总价仍为 15.2亿元 。其中，固定对价由13亿元降至10.64亿元，或有对价由2.2亿元增至4.56亿元，占总价的比例 由14.47%升至30% 。 业绩考核期 由2027年延长至2028年 。若苏州鼎芯2027年、2028年经审计合并营业收入分别超过12亿元、15亿元，且按保供协议优先满足公司供货需求，公司将分别支付3.04亿元、1.52亿元。若某一年度未达成相应条件，公司无需支付该年度对应款项。 公司近日还与苏州鼎芯签署",
+     "source": "东方财富股票",
+     "zh": "剑桥科技拟以15.2亿元受让苏州鼎芯20%股权，或有对价占比由14.47%升至30%"
+    },
+    {
+     "title": "大动作！抢夺“AI汽车”机遇，华为、字节密集出手",
+     "link": "https://finance.eastmoney.com/news/11219,202612203959865732.html",
+     "pubDate": "Sun, 20 Dec 2026 17:13:26 +0800",
+     "summary": "来源：英华价值研究院 “AI 汽车 ”正在霸榜 汽车 行业！ 12月16日，字节跳动旗下火山引擎发布 豆包座舱助手双擎版 ，将豆包大模型首次部署在车载端侧，首搭车型是AI 汽车 品牌AIVA的首款车型 AIVA ME7 。 同一天，东风奕派官宣与火山引擎一同探寻“AI+新造车模式”；搭载新一代豆包智能座舱的东风奕派首款AI轿车，将于2027年上半年亮相。 2026年以来，AI席卷汽车行业，众多车企意图抢占“ AI汽车 ”的话语权。启境汽车CEO刘嘉铭向表示，现在很难定义“ AI汽车 ”的画像，但汽车行业打开了新的发展窗口。 面对新一轮汽车行业发展机遇，“大厂”跨界入局成为趋势。12月14日，华",
+     "source": "东方财富股票",
+     "zh": "大动作！抢夺“AI汽车”机遇，华为、字节密集出手"
+    },
+    {
+     "title": "民企显身手 关注中小微｜不再追求全品类，新片场的AI转型路",
+     "link": "https://finance.eastmoney.com/news/11376,202612203959865694.html",
+     "pubDate": "Sun, 20 Dec 2026 17:11:22 +0800",
+     "summary": "从网络电影、网络剧出品发行，到AI创作工具、影视数据和版权服务，北京新片场 传媒 股份有限公司（以下简称“新片场”）正在调整自己的业务坐标。 12月14日，北京商报记者走访位于北京市东城区的新片场，这家2012年成立、2015年12月挂牌新三板的公司，近年来，业务重心进一步聚焦于 平台订阅与增值、企业定制影像内容与服务、新媒体版权发行三大板块 ，对新片场而言， 转型已从方向选择进入结构调整阶段 。 在新片场影业副总裁杨宁看来，公司近几年最重要的变化，是对自身能力的一次重新拆解。新片场最初以视频创作人社区起家，此后业务延伸至网络电影、网络剧、短视频营销和版权素材。2025年，公司明确战略转型， ",
+     "source": "东方财富股票",
+     "zh": "民企显身手 关注中小微｜不再追求全品类，新片场的AI转型路"
+    },
+    {
+     "title": "上海发布中心城区低温蓝色预警",
+     "link": "https://finance.eastmoney.com/news/1352,202612203959865188.html",
+     "pubDate": "Sun, 20 Dec 2026 17:10:56 +0800",
+     "summary": "上海市气象台2026年12月20日17时00分发布中心城区低温蓝色预警信号：预计明天早晨中心城区最低气温将降至0℃以下，请敏感人群做好防寒保暖措施。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "上海发布中心城区低温蓝色预警"
+    },
+    {
      "title": "北京人形未来五年将投入30亿元支持生态建设",
      "link": "https://finance.eastmoney.com/news/1355,202612203959864215.html",
      "pubDate": "Sun, 20 Dec 2026 17:03:25 +0800",
      "summary": "12月19日，北京人形 机器人 创新中心（下称“北京人形”）发布“共生计划” 5年30亿元生态扶持体系 与“冠军之约”马拉松联队招募两大全新的生态计划，宣布将自身技术积淀与产业经验全面转化为全行业共享的基础设施，移动具身智能从单点技术竞争迈入生态体系共建的全 新产业 周期。 当前具身智能已迈入生态化发展阶段，开源开放已成行业共识，但技术栈割裂、产学研传导断层、深层能力开放不足、统一标准缺失，仍是制约产业走向成熟的共性卡点。 据介绍，“共生计划”是北京人形面向全行业推出的生态扶持体系，计划 5年投入30亿元 ，赋能产业、学术、开发者、标准四大圈层伙伴发展。其中计划在第一年，围绕本体层面，北京人形",
      "source": "东方财富股票",
      "zh": "北京人形未来五年将投入30亿元支持生态建设"
-    },
-    {
-     "title": "财通策略：海面重回平静后 春季躁动的浪将如何酝酿?",
-     "link": "https://finance.eastmoney.com/news/1344,202612203959863837.html",
-     "pubDate": "Sun, 20 Dec 2026 17:00:15 +0800",
-     "summary": "整体研判：成交量能趋弱，市场降波到位，深度价值顺风期延续。 长期行情动能：“四维牛熊框架”跟踪看，当前国内景气趋弱，海外加息趋势难确认结束，是当前新增变化，后续跟踪增量政策能否推动国内景气能否修复、美国通胀粘性如何指引加息预期。 当前行情节奏：量能视角下，当前成交额收缩，融资动能也在下降，资金动力看，年末休整观望情绪浓重，深度价值的潮汐逐步归来。 当前行情结构：绝对热度视角，整体趋于下降， 计算机 /消费/ 电力 /地产有逆势抬升（政策受益的价值方向）。相对拥挤度视角，科技/消费/稳定上升最快，周期和外围成长有所回落。 春季躁动：提前备战岁末年初，中期行情的三条路径推演 春季躁动的历史经验：春",
-     "source": "东方财富股票",
-     "zh": "财通策略：海面重回平静后 春季躁动的浪将如何酝酿?"
-    },
-    {
-     "title": "11月全社会用电量增速创下半年新高 居民用电重回增长区间",
-     "link": "https://finance.eastmoney.com/news/1352,202612203959864332.html",
-     "pubDate": "Sun, 20 Dec 2026 16:59:19 +0800",
-     "summary": "记者19日从国家能源局获悉，11月份，全社会用电量达到 8720亿千瓦时 ，同比增长 4.3% ，较9、10月份明显回升，分别提高3.1和2.8个百分点，为下半年来最高增速。 从分产业用电看，第一产业用电量115亿千瓦时，同比增长2.5%。第二产业用电量5767亿千瓦时，同比增长2.0%。第三产业用电量1714亿千瓦时，同比增长 11.7% 。城乡居民生活用电量1124亿千瓦时，同比增长6.3%。 “第三产业与居民用电成为当月增速的主要拉动力，第二产业用电仍是全社会用电量的基本盘。” 中国电力 企业联合会统计与数智部主任助理吴立强分析称。 记者注意到，今年6—10月，我国城乡居民用电分别同比下",
-     "source": "东方财富股票",
-     "zh": "11月全社会用电量增速创下半年新高 居民用电重回增长区间"
-    },
-    {
-     "title": "中国首列锂电池通用集装箱专列开行",
-     "link": "https://finance.eastmoney.com/news/11219,202612203959863982.html",
-     "pubDate": "Sun, 20 Dec 2026 16:59:11 +0800",
-     "summary": "中新社福建宁德12月20日电 (付森周敏)一列装载20个 锂 电池 通用集装箱的专列20日从福建宁德陆港铁路专用线驶出，前往厦门远海码头铁路专用线，经海运发往德国。这是中国首列 锂 电池 通用集装箱专列。 宁德是中国 锂 电 新能源 产业重要集聚区，2025年锂电 新能源 产业产值超3000亿元人民币，宁德动力 电池 产业集群入选国家先进制造业集群名单。 12月20日，一列装载20个 锂电池 通用集装箱的专列从福建宁德陆港铁路专用线驶出，前往厦门远海码头铁路专用线，经海运发往德国。郑霄 摄 宁德时代 新能源 科技股份有限公司 物流 部总经理龙静表示，使用通用集装箱运输 锂电池 ，能够更好适配海",
-     "source": "东方财富股票",
-     "zh": "中国首列锂电池通用集装箱专列开行"
-    },
-    {
-     "title": "剑桥科技：调整收购苏州鼎芯20%股权方案 业绩考核期延长至2028年",
-     "link": "https://finance.eastmoney.com/news/1354,202612203959863415.html",
-     "pubDate": "Sun, 20 Dec 2026 16:57:58 +0800",
-     "summary": "剑桥科技 (603083.SH)公告称，公司与 永鼎股份 签署 股权转让 补充协议，调整收购苏州鼎芯20%股权方案。交易总价款15.2亿元不变，固定对价由13亿元调整为10.64亿元，或有对价由2.2亿元增至4.56亿元。业绩考核期延长至2028年，分两期触发或有对价支付，目标公司2027年、2028年营收分别超12亿元、15亿元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "剑桥科技：调整收购苏州鼎芯20%股权方案 业绩考核期延长至2028年"
-    },
-    {
-     "title": "宁德时代首列锂电池通用箱专列开行",
-     "link": "https://finance.eastmoney.com/news/11219,202612203959863373.html",
-     "pubDate": "Sun, 20 Dec 2026 16:55:13 +0800",
-     "summary": "据 宁德时代 消息，12月20日，装载 宁德时代 锂 电池 的专列从宁德陆港首发。20个集装箱经 铁路运输 到厦门后，再转海运班轮抵达德国。这是 锂 电池 首次以普通集装箱整列运输，并开展“铁路＋海运”铁水联运。这条运输通道开通及运力条件成熟后， 宁德时代 可以根据客户需求，更灵活地组合公路、铁路和海运资源。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "宁德时代首列锂电池通用箱专列开行"
     },
     {
      "title": "经济观察报《我们的四分之一世纪》入选“2026经济媒体融合报道典型案例”",

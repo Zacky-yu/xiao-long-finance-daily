@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/20 16:23:29",
+ "generated_at": "2026/12/20 16:31:57",
  "recent_days": 7,
  "industries": [
   {
@@ -73,6 +73,22 @@
      "zh": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour"
     },
     {
+     "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+     "link": "https://www.qbitai.com/2026/12/518011.html",
+     "pubDate": "Sat, 19 Dec 2026 15:59:08 +0000",
+     "summary": "想成为死前发财的游戏界梵高。",
+     "source": "量子位",
+     "zh": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈"
+    },
+    {
+     "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+     "link": "https://www.qbitai.com/2026/12/518009.html",
+     "pubDate": "Sat, 19 Dec 2026 15:56:44 +0000",
+     "summary": "没拍到的东西，也能被AI猜出来了！",
+     "source": "量子位",
+     "zh": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。"
+    },
+    {
      "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
      "link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
      "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
@@ -113,6 +129,14 @@
      "zh": "即梦首发“六边形战士”Seedance 2.6！死磕动作、画面和镜头控制"
     },
     {
+     "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+     "link": "https://www.qbitai.com/2026/12/517999.html",
+     "pubDate": "Sat, 19 Dec 2026 07:39:59 +0000",
+     "summary": "",
+     "source": "量子位",
+     "zh": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元"
+    },
+    {
      "title": "告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，提速5.9倍、跨数据集全面领跑",
      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081636&idx=3&sn=1c1add7e9f9d85e1ac79d2edf52d4889",
      "pubDate": "Sat, 19 Dec 2026 14:30:00 +0800",
@@ -151,6 +175,30 @@
      "summary": "智东西 编译 | 毕伟豪 编辑｜云鹏 智东西12月19日消息，刚刚，Meta正式发布Muse Glimmer 1.5，这是一款 拥有300亿参数的多模态稠密模型 ，重点强化了编程、Agent任务执行及多模态理解能力，支持超过100万Token的上下文窗口， 单张消费级显卡即可运行 。 ▲Muse Glimmer 1.5模型卡（图源：Huggingface） Meta首席AI官、超级智能实验室负责人Alexandr Wang下场为新模型宣传，直言Muse Glimmer 1.5在保持300亿参数架构不变的情况下实现了性能的大幅跃升，能够承担更复杂的编程任务，同时依然可以在消费级硬件上本地运行。 ",
      "source": "智东西",
      "zh": "30B！Meta开源新模型：一张显卡就能跑，智能体编程打赢Kimi K3.1 Pro"
+    },
+    {
+     "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+     "link": "https://www.qbitai.com/2026/12/517993.html",
+     "pubDate": "Sat, 19 Dec 2026 00:48:24 +0000",
+     "summary": "从预测结构到设计功能，生命科学迎来关键跃迁",
+     "source": "量子位",
+     "zh": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027"
+    },
+    {
+     "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+     "link": "https://www.qbitai.com/2026/12/517995.html",
+     "pubDate": "Sat, 19 Dec 2026 00:44:48 +0000",
+     "summary": "未来数学论文的价值更多体现在叙事上",
+     "source": "量子位",
+     "zh": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明"
+    },
+    {
+     "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+     "link": "https://www.qbitai.com/2026/12/517989.html",
+     "pubDate": "Sat, 19 Dec 2026 00:38:55 +0000",
+     "summary": "编程成本暴降30%",
+     "source": "量子位",
+     "zh": "刚刚，谷歌发布新一代Gemini：为并行开发而生"
     },
     {
      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -199,54 +247,6 @@
      "summary": "Health & Bioscience",
      "source": "Google Research",
      "zh": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer"
-    },
-    {
-     "title": "OpenAI adds live video chat to ChatGPT",
-     "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-     "pubDate": "Fri, 18 Dec 2026 16:00:00 +0000",
-     "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-     "source": "TechCrunch AI",
-     "zh": "OpenAI adds live video chat to ChatGPT"
-    },
-    {
-     "title": "The Data Scientist Who Never Built a Model",
-     "link": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
-     "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
-     "summary": "SQL, statistics, and clear metrics answer many business questions without machine learning.",
-     "source": "KDnuggets",
-     "zh": "The Data Scientist Who Never Built a Model"
-    },
-    {
-     "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
-     "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
-     "pubDate": "Fri, 18 Dec 2026 14:43:28 +0000",
-     "summary": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks. The post Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Mod",
-     "source": "MarkTechPost",
-     "zh": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model"
-    },
-    {
-     "title": "GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=3&sn=f3bc12234828fe9d9d7331f8c51af7f0",
-     "pubDate": "Fri, 18 Dec 2026 22:29:00 +0800",
-     "summary": "机器人也要在工作中自我进化。",
-     "source": "机器之心",
-     "zh": "GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分"
-    },
-    {
-     "title": "「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=2&sn=407f21c2f10daeccc84124d43530f99c",
-     "pubDate": "Fri, 18 Dec 2026 22:29:00 +0800",
-     "summary": "谁掌握算力，谁就掌握谷歌。",
-     "source": "机器之心",
-     "zh": "「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光"
-    },
-    {
-     "title": "GPT-6.3 Astra封神视频，被打假了？",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=1&sn=27cf0b9c4717258299d2b946edf38336",
-     "pubDate": "Fri, 18 Dec 2026 22:29:00 +0800",
-     "summary": "演示视频真真假假。",
-     "source": "机器之心",
-     "zh": "GPT-6.3 Astra封神视频，被打假了？"
     }
    ]
   },
@@ -1012,17 +1012,17 @@
      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
      "link": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
      "pubDate": "Fri, 18 Dec 2026 11:12:41 -0500",
-     "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
+     "summary": "The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration&rsquo;s deals with energy companies to cancel such projects.",
      "source": "Utility Dive",
      "zh": "New York, other states sue Trump administration over $1.22B offshore wind buyback"
     },
     {
-     "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
+     "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
      "link": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
      "pubDate": "Fri, 18 Dec 2026 10:13:01 -0500",
-     "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
+     "summary": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Backed by Google, it&nbsp;has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
      "source": "Utility Dive",
-     "zh": "Construction begins on large gas plant with carbon capture, possibly a first in the US"
+     "zh": "Construction begins on large gas plant with carbon capture, possibly a US first"
     },
     {
      "title": "Manufacturing round-up: Midsummer equipment order, SolarMax manufacturing plant and Mission Solar, Tongwei new modules",
@@ -1753,30 +1753,6 @@
    "total": 18,
    "items": [
     {
-     "title": "3299 元：华硕 ROG XG27AQWMG 显示器开售，27 英寸 2K 280Hz WOLED 面板",
-     "link": "https://www.ithome.com/1/044/770.htm",
-     "pubDate": "Sun, 20 Dec 2026 08:11:15 GMT",
-     "summary": "IT之家 12 月 20 日消息，华硕 ROG XG27AQWMG 显示器现已在京东开售， 定价 3299 元 。新品采用 27 英寸第四代 WOLED 面板，最高刷新率可达 280Hz。 IT之家注意到，这款显示器采用 TANDEM OLED 串联技术，大幅提升光的发射效率，亮度提升 15%，显色体积提升 25%，面板带有零雾度光学层，可在各种光线下呈现深邃的黑色，降低镜面屏的光线反射现象。 同时，该显示器的对比度可达 1.5M:1，分辨率为 2560*1440，刷新率最高可达 280Hz，响应时间 0.03ms，覆盖 99.5% DCI-P3 色域，ΔE＜2。 此外，该显示器内置多种防烧屏",
-     "source": "IT之家",
-     "zh": "3299 元：华硕 ROG XG27AQWMG 显示器开售，27 英寸 2K 280Hz WOLED 面板"
-    },
-    {
-     "title": "蔚来李斌：换电是解决车电不同寿的终极解决方案，非常乐于看到更多汽车厂商加入",
-     "link": "https://www.ithome.com/1/044/757.htm",
-     "pubDate": "Sun, 20 Dec 2026 08:05:49 GMT",
-     "summary": "IT之家 12 月 20 日消息，据新浪科技 12 月 20 日报道，蔚来 NIO Day 2026 期间，蔚来创始人、董事长、CEO 李斌，蔚来联合创始人、总裁秦力洪与媒体对话。 谈及换电行业的竞争，李斌表示，蔚来非常乐于看到行业里 更多汽车厂商加入到换电技术路线 ，非常开心看到换电越来越成为一个行业共识。早期大家对于换电的理解就是觉得比充电更快，更多还是从加电的体验出发。但现在确实行业里面越来越了解到，换电对整个行业的价值。 他认为， 换电是解决车电不同寿的终极解决方案 ，对于电池的安全健康也是一个终极解决方案；从行业效率的角度，如果电池包是标准化的，从整个行业的效率角度来讲，不管是研发效",
-     "source": "IT之家",
-     "zh": "蔚来李斌：换电是解决车电不同寿的终极解决方案，非常乐于看到更多汽车厂商加入"
-    },
-    {
-     "title": "安克推出 MagStand 风冷无线充电器：25W 磁吸、1.2 米伸缩线、USB-C 接口三合一设计，599 元",
-     "link": "https://www.ithome.com/1/044/754.htm",
-     "pubDate": "Sun, 20 Dec 2026 08:04:51 GMT",
-     "summary": "IT之家 12 月 20 日消息，安克推出 MagStand 风冷无线充电器，有黑色和米色两个颜色可选， 售价 599 元 。 该充电器采用三合一设计，将磁吸无线快充、USB-C 伸缩线与额外 USB-C 充电口集于一身； 磁吸无线端最高支持 25W 输出 ，内置离心风扇实现主动风冷散热； 内置 1.2m USB-C 伸缩线 ，单口使用时最高支持 60W 输出； 额外自带一个 USB-C 接口 ，单口使用时最高支持 30W 输出。 机身配备显示屏，搭配对应 App 实现双端交互，接入设备后可智能识别对应机型，定制专属充电曲线，屏幕可实时显示各接口功率、剩余充电时长与设备温度。 IT之家附这款新",
-     "source": "IT之家",
-     "zh": "安克推出 MagStand 风冷无线充电器：25W 磁吸、1.2 米伸缩线、USB-C 接口三合一设计，599 元"
-    },
-    {
      "title": "中国车企唯一：比亚迪入选彭博 2027 年重点关注企业名单，李云飞回应称是对长期出海路线的印证",
      "link": "https://www.ithome.com/1/044/746.htm",
      "pubDate": "Sun, 20 Dec 2026 08:02:52 GMT",
@@ -1833,12 +1809,36 @@
      "zh": "泰国手游买量CPA从35泰铢涨到68泰铢，是素材问题还是竞价环境变了？"
     },
     {
+     "title": "央视曝光多电商平台销售“藏手机神器”，号称可屏蔽安检",
+     "link": "https://www.ithome.com/1/044/731.htm",
+     "pubDate": "Sun, 20 Dec 2026 07:42:05 GMT",
+     "summary": "IT之家 12 月 20 日消息，据央视新闻 12 月 20 日报道，在 2027 年全国硕士研究生招生考试期间，记者调查发现，多家电商平台存在宣称可屏蔽手机信号、逃避安检设备的商品，以“学生藏手机”等广告词销售。 据报道，此类商品价格从几十元到上百元不等，初步统计多个平台有 超过 100 家店铺销售 。商品介绍中写有“防金属探测”“安检仪绝对不响”等醒目字样，主打“学生藏手机”卖点，商家还宣称“500% 屏蔽率”“800% 屏蔽，能查到分文不取”。 报道举例，一家名为“云端铺子小店”的店铺在视频中演示，手机装入屏蔽袋后，安检设备警报声随即消失； 部分店铺销售记录超过 800 单 ，平台还标注",
+     "source": "IT之家",
+     "zh": "央视曝光多电商平台销售“藏手机神器”，号称可屏蔽安检"
+    },
+    {
      "title": "Seedance2.6的演技，全世界仅GPT-6.3可见？",
      "link": "https://www.huxiu.com/article/4915070.html?f=rss",
      "pubDate": "Sun, 20 Dec 2026 15:36:47 +0800",
      "summary": "本文来自微信公众号： 潜水鱼X ，作者：何润萱，原文标题：《Seedance 2.6的演技，全世界仅GPT-6.3可见？》 GPT-6.3 Astra上线之后，人类对人工智能的需求呈现出了相当“迷人”的多样性。 科技博主们忙着用代码复原圆明园、重建伦敦水晶宫，内娱网友们则纷纷上传自家CP的视频，请GPT解读唇语。 他俩刚才说什么了？他叫她什么？你再仔细看看，真的是叫老师吗🥺？ 恰逢字节跳动的新一代视频生成模型Seedance 2.6在LibTV上线。围观了一圈同行的测评，有让AI挑战奥斯卡影帝演技的，有让AI演绎中年夫妻情感危机的，感觉都太严肃了😗。 我倒是想到了一道颇具中国特色、且非常考",
      "source": "虎嗅",
      "zh": "Seedance2.6的演技，全世界仅GPT-6.3可见？"
+    },
+    {
+     "title": "FIST 车队回应 9 月 5 日 China GT 上海站事故处理结果：尊重并认可相关行政处理结论",
+     "link": "https://www.ithome.com/1/044/729.htm",
+     "pubDate": "Sun, 20 Dec 2026 07:30:43 GMT",
+     "summary": "IT之家 12 月 20 日消息，上海市体育局 12 月 18 日发布通报， 就 2026 年 9 月 5 日 China GT 上海站 GT3 组别比赛赛车碰撞起火事故公布处理结果 。通报称，该起事故导致 2 名车手受伤，造成较大不良社会影响。赛事承办单位上海擎速赛事策划有限公司被责令改正并处罚款 50 万元。 IT之家注意到，FIST_Auto 车队官方微博今日发布了《关于 2026 年 9 月 5 日 China GT 上海站事故处理结果的声明》。 关于 2026 年 9 月 5 日 China GT 上海站事故处理结果的声明 我方已获悉上海市体育局关于 2026 年 9 月 5 日 C",
+     "source": "IT之家",
+     "zh": "FIST 车队回应 9 月 5 日 China GT 上海站事故处理结果：尊重并认可相关行政处理结论"
+    },
+    {
+     "title": "949 元起：ANBERNIC 安伯尼克 RG 47G1 竖版掌机开售，高通骁龙芯片、120Hz 屏幕",
+     "link": "https://www.ithome.com/1/044/728.htm",
+     "pubDate": "Sun, 20 Dec 2026 07:30:29 GMT",
+     "summary": "IT之家 12 月 20 日消息，ANBERNIC 安伯尼克 RG 47G1 竖版掌机现已开售，新品采用高通第二代骁龙 G1 处理器，提供多种配置， 售价 949 元起 。 据介绍，这款掌机搭载 4.7 英寸屏幕，分辨率为 1280*960，支持 120Hz 高刷。搭载骁龙 G1 Gen 2 处理器（SG4250P），采用八核（P2+E6 ）架构、4nm 制程。 同时，该掌机配备双霍尔摇杆、导电胶 ABXY 按键，具备主动散热系统，拥有 5500mAh 大容量电池，内置立体声双扬声器，提供皮卡黄、复古紫、黑三种配色。 此外，该掌机拥有全新安卓游戏生态，支持游戏前端、按键映射等功能。 IT之家附",
+     "source": "IT之家",
+     "zh": "949 元起：ANBERNIC 安伯尼克 RG 47G1 竖版掌机开售，高通骁龙芯片、120Hz 屏幕"
     },
     {
      "title": "TikTok Shop印尼直播佣金叠加后，单场投放成本还划算吗？",
@@ -2257,54 +2257,6 @@
      "zh": "美联储暂停加息暂缓危机？野村：2027是“风暴前的平静”，2028是“科技、货币和政治三重周期夹击的完美风暴”"
     },
     {
-     "title": "伊朗库姆市一处机油仓库发生火灾",
-     "link": "https://finance.eastmoney.com/news/1351,202612203959841898.html",
-     "pubDate": "Sun, 20 Dec 2026 15:54:36 +0800",
-     "summary": "当地时间20日上午，伊朗库姆市消防部门接到报告，称当地一处机油仓库发生火灾。 目前，消防人员已抵达现场，正全力开展灭火工作。截至目前，暂无人员伤亡报告。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "伊朗库姆市一处机油仓库发生火灾"
-    },
-    {
-     "title": "复星医药：控股子公司药品获美国FDA突破性疗法认定",
-     "link": "https://finance.eastmoney.com/news/11219,202612203959844112.html",
-     "pubDate": "Sun, 20 Dec 2026 15:53:39 +0800",
-     "summary": "复星医药 (600196.SH)公告称，公司控股子公司 复宏汉霖 在研药品注射用HLX43用于治疗晚期或转移性胸腺癌成年患者获美国FDA突破性疗法认定。HLX43系自主研发的靶向PD-L1抗体偶联药物，截至公告日全球尚无同类药物获批上市。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "复星医药：控股子公司药品获美国FDA突破性疗法认定"
-    },
-    {
-     "title": "璞泰来：拟合计投资105.80亿元建设四个锂电材料项目",
-     "link": "https://finance.eastmoney.com/news/11215,202612203959843657.html",
-     "pubDate": "Sun, 20 Dec 2026 15:52:45 +0800",
-     "summary": "12月20日， 璞泰来 公告称，公司2026年第四次临时股东会将审议多项议案，其中投资建设新项目议案涉及四个项目： 子公司四川卓勤拟投50亿元建年产60亿平方米 锂 离子 电池 隔膜项目，江苏卓高、江苏卓立拟投30亿元建功能涂层隔膜五期项目，乳源氟树脂拟投10.80亿元建年产3万吨PVDF扩建项目，广东卓高拟投15亿元建 锂 电材料生产制造二期项目，上述项目均预计2028年底前建成投产。 此外还将审议2027年度182亿元授信申请、129亿元对子公司担保额度等议案。 （文章来源：财闻）",
-     "source": "东方财富股票",
-     "zh": "璞泰来：拟合计投资105.80亿元建设四个锂电材料项目"
-    },
-    {
-     "title": "*ST华西：股票交易严重异常波动，连续10个交易日收盘价跌幅偏离值累计超过50%",
-     "link": "https://finance.eastmoney.com/news/11215,202612203959843989.html",
-     "pubDate": "Sun, 20 Dec 2026 15:52:42 +0800",
-     "summary": "12月20日， *ST华西 公告，公司股票连续10个交易日内（2026年12月7日至12月18日）日收盘价格跌幅偏离值累计超过50%，属于股票交易严重异常波动情形。经公司自查并向控股股东、实际控制人核实，公司生产经营正常，近期经营情况及内外部经营环境没有发生重大变化，不存在处于筹划阶段的重大事项，未发现可能或已经对公司股票交易价格产生影响的媒体报道或市场传闻，不涉及热点概念事项。公司股票于2026年12月16日收盘价为0.99元/股，自2026年12月16日起首次低于人民币1元。公司2025年度实现营业收入16.77亿元，比上年同期减少35.35%，归属于母公司股东的净利润亏损2.87亿元；2",
-     "source": "东方财富股票",
-     "zh": "*ST华西：股票交易严重异常波动，连续10个交易日收盘价跌幅偏离值累计超过50%"
-    },
-    {
-     "title": "中国社科院：基准情形下明年我国GDP增速约为4.5%-4.6%",
-     "link": "https://finance.eastmoney.com/news/1350,202612203959841791.html",
-     "pubDate": "Sun, 20 Dec 2026 15:49:53 +0800",
-     "summary": "中国社会科学院副院长、中国国际经济交流中心副理事长李雪松20日在第18届中国经济年会（2026—2027）上表示。基准情形下，若出口保持一定韧性、增量政策尤其是基建投资对冲内外部压力、 房地产 在底部缓慢筑底、居民消费和企业投资延续弱修复，那么2027年我国GDP增速约为4.5%—4.6%。乐观情形下，如果外需韧性、政策落地效果和 房地产 修复均好于预期，GDP增速有望达到4.7%—4.8%。2027年物价将温和修复，低通胀格局延续。 （文章来源：新华财经）",
-     "source": "东方财富股票",
-     "zh": "中国社科院：基准情形下明年我国GDP增速约为4.5%-4.6%"
-    },
-    {
-     "title": "真金白银稳预期！上市公司纷纷推出回购增持计划",
-     "link": "https://finance.eastmoney.com/news/11134,202612203959842216.html",
-     "pubDate": "Sun, 20 Dec 2026 15:49:19 +0800",
-     "summary": "近日，多家上市公司披露回购 增持计划 ，用真金 白银 稳预期。 深科达 公告，公司拟使用自有资金或自筹资金以集中竞价交易方式回购公司股份，回购金额不低于0.5亿元（含），不超过1亿元（含），本次回购股份价格不超过72.23元/股（含），回购期限为3个月内。 辉煌科技 公告，公司使用自有资金及/或自筹资金以集中竞价交易方式回购公司已发行的股份，拟回购股份的用途为维护公司价值及股东权益；本次回购股份资金不低于1亿元且不超过2亿元，本次回购股份价格不超过12.44元/股，实施期限为3个月内。 Wind数据显示，截至12月20日记者发稿，今年以来已有1512家上市公司实施回购，期间累计回购金额1844",
-     "source": "东方财富股票",
-     "zh": "真金白银稳预期！上市公司纷纷推出回购增持计划"
-    },
-    {
      "title": "以“嫁妆”之名泄露上市公司内幕消息 准翁婿双双入狱",
      "link": "https://finance.eastmoney.com/news/11158,202612203959840634.html",
      "pubDate": "Sun, 20 Dec 2026 15:45:38 +0800",
@@ -2487,6 +2439,54 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "\"iShares iBonds Oct 2027 Term TIPS ETF declares quarterly distribution of $0.364054\t\""
+    },
+    {
+     "title": "Key deals this week: Endeavour Silver, CGI, AstraZeneca, GSK, and more",
+     "link": "https://seekingalpha.com/news/4684850-key-deals-this-week-endeavour-silver-cgi-astrazeneca-gsk-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 19 Dec 2026 21:45:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Key deals this week: Endeavour Silver, CGI, AstraZeneca, GSK, and more"
+    },
+    {
+     "title": "Senate passes farm bill allowing year-round E15 gasoline; Trump says he will sign",
+     "link": "https://seekingalpha.com/news/4684807-senate-passes-farm-bill-allowing-year-round-e15-gasoline-trump-says-he-will-sign?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 19 Dec 2026 20:25:49 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Senate passes farm bill allowing year-round E15 gasoline; Trump says he will sign"
+    },
+    {
+     "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+     "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 23:00:00 GMT",
+     "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+     "source": "MarketWatch",
+     "zh": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?"
+    },
+    {
+     "title": "China cancels Dune premieres over costume inspired by Dalai Lama",
+     "link": "https://seekingalpha.com/news/4684849-china-cancels-dune-premieres-costume-inspired-dalai-lama?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 19 Dec 2026 17:49:33 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "China cancels Dune premieres over costume inspired by Dalai Lama"
+    },
+    {
+     "title": "Trump's decision to start Iran war to be probed by Senate Democrats",
+     "link": "https://seekingalpha.com/news/4684848-trumps-decision-start-iran-war-probed-by-senate-democrats?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 19 Dec 2026 17:14:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Trump's decision to start Iran war to be probed by Senate Democrats"
+    },
+    {
+     "title": "Vance booed by Republican activists as 2028 shadow campaign heats up",
+     "link": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+     "pubDate": "Sat, 19 Dec 2026 22:08:57 GMT",
+     "summary": "Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs",
+     "source": "Financial Times",
+     "zh": "Vance booed by Republican activists as 2028 shadow campaign heats up"
     }
    ]
   },

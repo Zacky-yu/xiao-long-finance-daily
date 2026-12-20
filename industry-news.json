@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/21 06:06:37",
+ "generated_at": "2026/12/21 06:12:21",
  "recent_days": 7,
  "industries": [
   {
@@ -169,6 +169,14 @@
      "zh": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour"
     },
     {
+     "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
+     "link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
+     "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
+     "summary": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websites, analyzing data, managing notes, building apps, and generating videos.",
+     "source": "KDnuggets",
+     "zh": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing"
+    },
+    {
      "title": "NeurIPS'26 | 0标注数据，表格预测性能超越32 shot！",
      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750158&idx=3&sn=088cc9d0f8545a415d59668d27138902",
      "pubDate": "Sat, 19 Dec 2026 20:33:00 +0800",
@@ -239,14 +247,6 @@
      "summary": "Machine Intelligence",
      "source": "Google Research",
      "zh": "Why Europe’s search data sharing mandate puts users’ privacy at risk"
-    },
-    {
-     "title": "Mathematical proof discovery with Gemini",
-     "link": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-     "pubDate": "Fri, 18 Dec 2026 19:40:00 +0000",
-     "summary": "Algorithms & Theory",
-     "source": "Google Research",
-     "zh": "Mathematical proof discovery with Gemini"
     }
    ]
   },
@@ -1753,6 +1753,14 @@
    "total": 18,
    "items": [
     {
+     "title": "AI&apos;s \"new physics of cyber\" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (sn scratchpad)",
+     "link": "https://www.techmeme.com/261220/p19#a261220p19",
+     "pubDate": "Sun, 20 Dec 2026 17:05:00 -0500",
+     "summary": "sn scratchpad : AI's &ldquo;new physics of cyber&rdquo; favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access &nbsp; &mdash;&nbsp; Jamie Dimon recently compared paying frontier AI labs for cyber defense to &ldquo;buying a f",
+     "source": "Techmeme",
+     "zh": "AI&apos;s \"new physics of cyber\" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (sn scratchpad)"
+    },
+    {
      "title": "Backlash to Anthropic&apos;s LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas&apos;s Blog)",
      "link": "https://www.techmeme.com/261220/p18#a261220p18",
      "pubDate": "Sun, 20 Dec 2026 16:05:01 -0500",
@@ -1764,7 +1772,7 @@
      "title": "An Unneccessary Number of Alphas",
      "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
      "pubDate": "Sun, 20 Dec 2026 21:04:16 +0000",
-     "summary": "Article URL: https://thejpster.org.uk/blog/blog-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50981693 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://thejpster.org.uk/blog/blog-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50981693 Points: 6 # Comments: 0",
      "source": "Hacker News",
      "zh": "An Unneccessary Number of Alphas"
     },
@@ -1772,7 +1780,7 @@
      "title": "Iskierka – programming language for synthetic data generation",
      "link": "https://github.com/wojfil/iskierka",
      "pubDate": "Sun, 20 Dec 2026 20:53:11 +0000",
-     "summary": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 15 # Comments: 0",
+     "summary": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 18 # Comments: 0",
      "source": "Hacker News",
      "zh": "Iskierka – programming language for synthetic data generation"
     },
@@ -1788,7 +1796,7 @@
      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
      "pubDate": "Sun, 20 Dec 2026 19:52:05 +0000",
-     "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 101 # Comments: 25",
+     "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 122 # Comments: 33",
      "source": "Hacker News",
      "zh": "I Got a Live Feed of Everyone's Gemini Chat Titles"
     },
@@ -1820,7 +1828,7 @@
      "title": "3FS: High Performance Distributed Filesystem",
      "link": "https://github.com/deepseek-ai/3fs",
      "pubDate": "Sun, 20 Dec 2026 18:22:56 +0000",
-     "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 196 # Comments: 42",
+     "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 203 # Comments: 43",
      "source": "Hacker News",
      "zh": "3FS: High Performance Distributed Filesystem"
     },
@@ -1828,7 +1836,7 @@
      "title": "A 17 year old macOS bug",
      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
      "pubDate": "Sun, 20 Dec 2026 18:11:16 +0000",
-     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 95 # Comments: 12",
+     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 99 # Comments: 12",
      "source": "Hacker News",
      "zh": "A 17 year old macOS bug"
     },
@@ -1836,7 +1844,7 @@
      "title": "What models do when humanity disappears",
      "link": "https://octopus-os.si/experiments/silent-earth/",
      "pubDate": "Sun, 20 Dec 2026 18:09:31 +0000",
-     "summary": "Article URL: https://octopus-os.si/experiments/silent-earth/ Comments URL: https://news.ycombinator.com/item?id=50979732 Points: 19 # Comments: 1",
+     "summary": "Article URL: https://octopus-os.si/experiments/silent-earth/ Comments URL: https://news.ycombinator.com/item?id=50979732 Points: 25 # Comments: 4",
      "source": "Hacker News",
      "zh": "What models do when humanity disappears"
     },
@@ -1855,14 +1863,6 @@
      "summary": "Jake Conley / Yahoo Finance : The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday &nbsp; &mdash;&nbsp; The US Senate early Sunday voted through a package of export control bills in a fast-track",
      "source": "Techmeme",
      "zh": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)"
-    },
-    {
-     "title": "Sources: lenders now demand three vs. five years on OpenAI&apos;s chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times)",
-     "link": "https://www.techmeme.com/261220/p13#a261220p13",
-     "pubDate": "Sun, 20 Dec 2026 12:01:19 -0500",
-     "summary": "Financial Times : Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalape&ntilde;o and neoclouds may need Nvidia to back OpenAI deals &nbsp; &mdash;&nbsp; ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
-     "source": "Techmeme",
-     "zh": "Sources: lenders now demand three vs. five years on OpenAI&apos;s chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times)"
     },
     {
      "title": "机构媒体沦为GEO的铺量垃圾场",
@@ -2001,6 +2001,14 @@
    "total": 7,
    "items": [
     {
+     "title": "Why iOS is hiding an invisible watermark in your AI-edited photos",
+     "link": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
+     "pubDate": "Sun, 20 Dec 2026 22:00:00 +0000",
+     "summary": "Apple's AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here's what it means and how you can find it.",
+     "source": "Engadget",
+     "zh": "Why iOS is hiding an invisible watermark in your AI-edited photos"
+    },
+    {
      "title": "Bought one of these iPhones? You have until Monday to claim a share of Apple’s $250 million settlement",
      "link": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/",
      "pubDate": "Sun, 20 Dec 2026 21:40:12 +0000",
@@ -2071,14 +2079,6 @@
      "summary": "Samsung is preparing to launch the Galaxy Studio and Galaxy Buds Active. The South Korean brand hasn't divulged anything about them yet, but both have received Bluetooth SIG certification, moving them a step closer to launch. The Samsung Galaxy Studio has model code SM-U700 and the Galaxy Buds Activ",
      "source": "GSMArena",
      "zh": "Samsung Galaxy Studio and Galaxy Buds Active get a step closer to launch as they get Bluetooth certified"
-    },
-    {
-     "title": "Before you replace your Wi-Fi router, do this first",
-     "link": "https://www.engadget.com/2345356/before-replace-wifi-router-do-this-first/",
-     "pubDate": "Sun, 20 Dec 2026 19:15:00 +0000",
-     "summary": "Don't replace your Wi-Fi router yet. Learn how placement, frequency bands, channel congestion and traffic settings can fix dead zones and slow speeds.",
-     "source": "Engadget",
-     "zh": "Before you replace your Wi-Fi router, do this first"
     },
     {
      "title": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",
@@ -2249,6 +2249,14 @@
    "total": 13,
    "items": [
     {
+     "title": "SA Asks: Who would be most impacted by Nvidia's new revenue-sharing model?",
+     "link": "https://seekingalpha.com/news/4684878-sa-asks-who-would-be-most-impacted-by-nvidias-new-revenue-sharing-model?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 20 Dec 2026 17:05:01 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "SA Asks: Who would be most impacted by Nvidia's new revenue-sharing model?"
+    },
+    {
      "title": "Musk plans to remove engagement metrics from X’s main feed in design overhaul",
      "link": "https://seekingalpha.com/news/4684879-musk-plans-to-remove-engagement-metrics-from-x-s-main-feed-in-design-overhaul?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 20 Dec 2026 16:54:51 -0500",
@@ -2359,14 +2367,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "'Doomsday' powers record $462M box office weekend as 'Dune' dominates IMAX"
-    },
-    {
-     "title": "Brazil’s Raizen taps Moelis, Citi for potential $9B fuel business sale: Reuters",
-     "link": "https://seekingalpha.com/news/4684873-brazil-s-raizen-taps-moelis-citi-for-potential-9b-fuel-business-sale-reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 20 Dec 2026 14:34:05 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Brazil’s Raizen taps Moelis, Citi for potential $9B fuel business sale: Reuters"
     },
     {
      "title": "Anthropic to block Claude from being used to pretrain new AI models",

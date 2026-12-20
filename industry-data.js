@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/21 07:12:24",
+ "generated_at": "2026/12/21 07:31:59",
  "recent_days": 7,
  "industries": [
   {
@@ -298,14 +298,6 @@ window.INDUSTRY_DATA = {
      "zh": "What does Trump's 'made in China' remark expose about US chip export policy?"
     },
     {
-     "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
-     "link": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
-     "pubDate": "Sun, 20 Dec 2026 05:34:35 GMT",
-     "summary": "Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land",
-     "source": "SemiAnalysis",
-     "zh": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market"
-    },
-    {
      "title": "Kingwaytek eyes 2027 autonomous driving commercialization as new profit driver",
      "link": "https://www.digitimes.com/news/a20261218PD222/autonomous-driving-online-kingwaytek-2027-profit.html",
      "pubDate": "Sun, 20 Dec 2026 00:43:44 GMT",
@@ -496,6 +488,14 @@ window.INDUSTRY_DATA = {
      "summary": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
      "source": "Electronics Weekly",
      "zh": "Navitas and  X-Fab to invest $100m in SiC by 2030"
+    },
+    {
+     "title": "Eicedriver 650V half-bridge gate driver ICs",
+     "link": "https://www.electronicsweekly.com/news/products/eicedriver-650v-half-bridge-gate-driver-ics-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:03:22 +0000",
+     "summary": "Infineon has introduced two EiceDRIVER 650V half-bridge gate driver ICs for IGBTs, silicon MOSFETs and CoolSiC MOSFETs. The devices are the industry’s first 650V half-bridge gate driver ICs to integrate […] The post Eicedriver 650V half-bridge gate driver ICs appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Eicedriver 650V half-bridge gate driver ICs"
     }
    ]
   },
@@ -1354,12 +1354,28 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)"
     },
     {
+     "title": "Starship Flight 16 Scrubs First Attempt due to Ground Side Issue",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+     "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
+     "summary": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch… The post Starship Flight 16 Scrubs First Attempt due to Ground Side Issue appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 Scrubs First Attempt due to Ground Side Issue"
+    },
+    {
      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
      "pubDate": "Sat, 19 Dec 2026 17:45:09 +0000",
      "summary": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
      "source": "Space.com",
      "zh": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)"
+    },
+    {
+     "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
+     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A"
     },
     {
      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
@@ -1458,6 +1474,22 @@ window.INDUSTRY_DATA = {
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     },
     {
+     "title": "Weather further delays Ariane 6 launch with MetOp-SGB1",
+     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
+     "summary": "Arianespace’s Ariane 6 launch with EUMETSAT’s MetOp-SGB1 weather satellite has been delayed until at least… The post Weather further delays Ariane 6 launch with MetOp-SGB1 appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Weather further delays Ariane 6 launch with MetOp-SGB1"
+    },
+    {
+     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
+     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
+    },
+    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1498,44 +1530,12 @@ window.INDUSTRY_DATA = {
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
     },
     {
-     "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-     "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-     "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
-     "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […] The post MVPCU: The Game-Changing Centra",
-     "source": "SpaceNews",
-     "zh": "MVPCU: The Game-Changing Centralized Power Conditioning Unit"
-    },
-    {
-     "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
-     "link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
-     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
-     "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
-     "source": "SpaceNews",
-     "zh": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities"
-    },
-    {
-     "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
-     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
-     "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
-    },
-    {
-     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
-     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
-     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
-    },
-    {
-     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
-     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
+     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
+     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
     }
    ]
   },
@@ -1754,12 +1754,60 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "【钛晨报】事关房地产市场、养老金，韩文秀最新发声；国产大飞机新开沪澳航线，首航由全球首架空地互联版C919执飞；国家数据局：到2030年推动数据基础设施实现更广覆盖和按需互联",
+     "link": "https://www.tmtpost.com/8247159.html",
+     "pubDate": "Mon, 21 Dec 2026 07:20:00 +0800",
+     "summary": "胖东来许昌生活广场店延迟至2027年2月22日关闭；茅台集团：2027年代售模式将实施“赛马”，配套“超额累进激励”佣金；追觅确认退出2027 CES展；有意出售麦当劳中国部分股权？中信资本回应；微信回应安卓版可被攻破：已快速完成全量修复；小鹏已成立图灵芯片独立公司，拓展智驾、座舱等外供业务；OpenAI面临更严苛的融资条件，贷款期限由5年缩短至3年；Anthropic扩大Claude AI研究安全防护，将限制下一代Opus模型参与大模型预训练研究；微软年内第二次提前“后量子时代”安全升级时间表；英伟达新商业模式细节浮出水面，拟与云服务商实行GPU租赁收入分成；6G工业场景技术试验在湖北武汉启",
+     "source": "钛媒体",
+     "zh": "【钛晨报】事关房地产市场、养老金，韩文秀最新发声；国产大飞机新开沪澳航线，首航由全球首架空地互联版C919执飞；国家数据局：到2030年推动数据基础设施实现更广覆盖和按需互联"
+    },
+    {
+     "title": "字节这步棋，赌大了",
+     "link": "https://www.huxiu.com/article/4914431.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 07:07:07 +0800",
+     "summary": "出品｜虎嗅黄青春频道 作者｜商业消费主笔&nbsp;黄青春 题图｜视觉中国 12 月 16 日，火山引擎总裁谭待在 FORCE 原动力大会甩出的 AI 成绩单，直接把字节跳动焊死在中国 AI 商业化第一梯队： 豆包大模型日均 Token 调用量破 400 万亿， 同比翻 6 倍；截至 11 月底，大模型业务 ARR（年度经常性收入）冲至 500 亿元以上。 火山引擎以 45.1% 的份额稳居国内 MaaS 市场第一 ；万亿 Token 俱乐部成员从 2024 年的 100 家暴涨至 500 家。 上线仅 4 个月的&ldquo;豆包工作&rdquo;日活破 1200 万，与飞书合计的企业客户 ",
+     "source": "虎嗅",
+     "zh": "字节这步棋，赌大了"
+    },
+    {
+     "title": "段永平去给纽约泡泡玛特剪彩了",
+     "link": "https://www.huxiu.com/article/4915137.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 07:06:50 +0800",
+     "summary": "本文来自微信公众号： 涌流商业 ，作者：林耕 12月18日，段永平在纽约第五大道买了一套盲盒。 买的是泡泡玛特旗下小野（HIRONO）的雾中人系列毛绒公仔挂件，一套六盒，按照美国官网定价计算，约180美元。当天，段永平和泡泡玛特创始人王宁一起，为新开设的旗舰店剪彩。 一年前，段永平还在公开表示，自己不会投资泡泡玛特。他无法理解人们为什么需要这些玩偶，也不知道十年后还有多少人愿意购买它们。 2026年9月，港交所披露的权益变动信息显示，段永平在泡泡玛特的好仓权益涉及约1.067亿股，占公司已发行股份的8.01%。 段永平改变主意的这一年，恰逢泡泡玛特经历剧烈的经营波动。 2025年，泡泡玛特美洲",
+     "source": "虎嗅",
+     "zh": "段永平去给纽约泡泡玛特剪彩了"
+    },
+    {
+     "title": "现在很多省属重点大学的文科生，交的是本科学费，上的却是专科的课。",
+     "link": "https://www.huxiu.com/article/4915136.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 07:06:18 +0800",
+     "summary": "本文来自微信公众号： 星泉老师教育思考 ，作者：星泉 12月12日，山东理工大学挂了一块牌子：跨境电商教育发展指导中心。 挂牌本身不值钱。值钱的是它教什么。 今年5月，这所学校经济学院的「海星计划」跨境电商实训营开班，30个学员。企业方来讲的是：东南亚市场机遇、主流平台怎么选、店铺全流程运营、店铺的收益模式。10月首期结业，汇报题目叫「店铺运营数据与项目实践成效」。 拿这份课表去对教育部专科目录里的跨境电子商务（530702），核心课7门：跨境电商运营、选品管理、国际市场推广、数据分析、客户服务、视觉营销设计、跨境供应链管理。 一排对一排，一样不落。 一所省属重点大学的文科学生，上的是一套专科",
+     "source": "虎嗅",
+     "zh": "现在很多省属重点大学的文科生，交的是本科学费，上的却是专科的课。"
+    },
+    {
      "title": "How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers&apos; favorite AI tool before he could take it down (Wall Street Journal)",
      "link": "https://www.techmeme.com/261220/p20#a261220p20",
      "pubDate": "Sun, 20 Dec 2026 18:05:01 -0500",
      "summary": "Wall Street Journal : How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down &nbsp; &mdash;&nbsp; A researcher known online as Autumn-27 built the tool called Artex to help companies spot network",
      "source": "Techmeme",
      "zh": "How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers&apos; favorite AI tool before he could take it down (Wall Street Journal)"
+    },
+    {
+     "title": "AI 不能取代人类：《沙丘 3》导演维伦纽瓦表态电影“零 AI 制作”，强调不反对其他同行使用",
+     "link": "https://www.ithome.com/1/044/846.htm",
+     "pubDate": "Sun, 20 Dec 2026 23:00:14 GMT",
+     "summary": "IT之家 12 月 21 日消息，电影《沙丘 3（Dune：Part Three）》导演丹尼斯 · 维伦纽瓦（Denis Villeneuve）近日接受《洛杉矶时报》采访时表示，影片制作过程中没有使用 AI 技术。 维伦纽瓦明确表示， 虽然电影中包含大量计算机生成图像（CGI），但并未使用 AI 。他同时强调，自己并不反对其他电影制作人使用 AI，也不会简单地将这项技术划分为好与坏，关键在于如何使用。 维伦纽瓦认为，AI 应当被视为一种工具，成为人类创造力的延伸，而不是取代人类创造力。他表示， 如果 AI 最终取代了人类的创作过程，就会产生问题 。 谈及生成式 AI 的创作方式时，维伦纽瓦指出",
+     "source": "IT之家",
+     "zh": "AI 不能取代人类：《沙丘 3》导演维伦纽瓦表态电影“零 AI 制作”，强调不反对其他同行使用"
+    },
+    {
+     "title": "Steam 国区 3.4 元，经典侦探游戏《暴雨》迎 1 折新史低优惠",
+     "link": "https://www.ithome.com/1/044/845.htm",
+     "pubDate": "Sun, 20 Dec 2026 22:51:57 GMT",
+     "summary": "IT之家 12 月 21 日消息，发行商 Quantic Dream 宣布旗下经典侦探游戏《暴雨（Heavy Rain）》在 Steam 平台开启 0.5 折新史低优惠，游戏在国区原价 68 元，现折扣后 3.4 元，优惠将于 1 月 5 日结束，IT之家附游戏商品页如下（ 点此访问 ）。 据介绍，本作支持简繁中文界面字幕，通过 Steam Deck 掌机验证，截至IT之家发稿游戏好评率为 83%“特别好评”，玩家也可以在 Steam 商品页下载游戏试玩版。 游戏介绍： 经历一场千回百转，扣人心弦的心理惊悚之旅。经过四天的推理和怀疑，目标已被锁定为一名叫做折纸杀手的嫌疑人 —— 这个名字是因为",
+     "source": "IT之家",
+     "zh": "Steam 国区 3.4 元，经典侦探游戏《暴雨》迎 1 折新史低优惠"
     },
     {
      "title": "发射前约 20 分钟紧急叫停，SpaceX 星舰第 16 次试飞因发射台燃料泄漏推迟",
@@ -1813,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "Iskierka – programming language for synthetic data generation",
      "link": "https://github.com/wojfil/iskierka",
      "pubDate": "Sun, 20 Dec 2026 20:53:11 +0000",
-     "summary": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 29 # Comments: 2",
+     "summary": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 36 # Comments: 2",
      "source": "Hacker News",
      "zh": "Iskierka – programming language for synthetic data generation"
     },
@@ -1829,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "I got a live feed of everyone's Gemini chat titles",
      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
      "pubDate": "Sun, 20 Dec 2026 19:52:05 +0000",
-     "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 240 # Comments: 66",
+     "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 264 # Comments: 76",
      "source": "Hacker News",
      "zh": "I got a live feed of everyone's Gemini chat titles"
     },
@@ -1861,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "3FS: High Performance Distributed Filesystem",
      "link": "https://github.com/deepseek-ai/3fs",
      "pubDate": "Sun, 20 Dec 2026 18:22:56 +0000",
-     "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 226 # Comments: 46",
+     "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 227 # Comments: 47",
      "source": "Hacker News",
      "zh": "3FS: High Performance Distributed Filesystem"
     },
@@ -1869,7 +1917,7 @@ window.INDUSTRY_DATA = {
      "title": "A 17 year old macOS bug",
      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
      "pubDate": "Sun, 20 Dec 2026 18:11:16 +0000",
-     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 111 # Comments: 15",
+     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 116 # Comments: 15",
      "source": "Hacker News",
      "zh": "A 17 year old macOS bug"
     },
@@ -1877,7 +1925,7 @@ window.INDUSTRY_DATA = {
      "title": "What models do when humanity disappears",
      "link": "https://octopus-os.si/experiments/silent-earth/",
      "pubDate": "Sun, 20 Dec 2026 18:09:31 +0000",
-     "summary": "Article URL: https://octopus-os.si/experiments/silent-earth/ Comments URL: https://news.ycombinator.com/item?id=50979732 Points: 60 # Comments: 27",
+     "summary": "Article URL: https://octopus-os.si/experiments/silent-earth/ Comments URL: https://news.ycombinator.com/item?id=50979732 Points: 65 # Comments: 33",
      "source": "Hacker News",
      "zh": "What models do when humanity disappears"
     },
@@ -1898,38 +1946,6 @@ window.INDUSTRY_DATA = {
      "zh": "机构媒体沦为GEO的铺量垃圾场"
     },
     {
-     "title": "李斌这一次，可能高估了旅行车",
-     "link": "https://www.huxiu.com/article/4915132.html?f=rss",
-     "pubDate": "Mon, 21 Dec 2026 00:20:31 +0800",
-     "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 2026年前11个月，中国汽车市场上有两款旅行车，销量只相差1405辆。 一款是售价30万元以上的享界S9T，另一款是起售价11万多元的比亚迪海豹06 DM-i旅行版。 按照盖世汽车整理的乘联会批发销量数据，两款车分别卖出14025辆和12620辆。但在各自所属的车系内部，享界S9T的销量占比达到68.8%，海豹06旅行版在插混车系中的占比只有11.6%。 旅行车在中国市场的消费分化，给李斌最近的一番判断增加了几分悬念。 12月20日，在蔚来NIO Day 2026会后的媒体沟通会上，李斌给出了一个相当大胆的判断。 “3年内，30万元级别",
-     "source": "虎嗅",
-     "zh": "李斌这一次，可能高估了旅行车"
-    },
-    {
-     "title": "成瘾也是一种公共卫生危机",
-     "link": "https://www.huxiu.com/article/4915131.html?f=rss",
-     "pubDate": "Mon, 21 Dec 2026 00:09:27 +0800",
-     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：悟00000空 当地时间2026年12月17日，欧盟委员会宣布对字节跳动旗下TikTok处以19.1亿欧元（约合137亿元人民币）罚款。这是《数字服务法》（DSA）实施以来的最高金额罚单。 《数字服务法》（DSA）是欧盟于2022年通过、2024年2月全面生效的数字监管法规。 欧盟认定TikTok的无限滚动、自动播放及个性化推荐等对未成年人等群体的身心健康构成风险。欧盟要求其禁用相关成瘾功能，并须在2027年5月底前提交整改方案，否则将面临按日计罚。 对此，TikTok表示强烈反对，认为该决定基于政治原因而非客观证据，并将向欧盟法院提起上诉。 因“成瘾",
-     "source": "虎嗅",
-     "zh": "成瘾也是一种公共卫生危机"
-    },
-    {
-     "title": "住宅老龄化高峰将至，它是灰犀牛还是新机遇？",
-     "link": "https://www.huxiu.com/article/4915130.html?f=rss",
-     "pubDate": "Mon, 21 Dec 2026 00:08:41 +0800",
-     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：秦朔，原文标题：《住宅老龄化高峰将至，它是灰犀牛还是新机遇？|| 大视野》 中国人口正在加速老龄化，对此，全社会已有清晰和统一的认识。 与此同时，中国住宅老龄化的高峰也即将到来。这对我们又意味着什么？ 一份报告和一个案例 住宅变老，意味着隐患增多，需要及时维保。保养得好，就能“延年益寿”，老而不衰。 但天下没有白吃的午餐，维保是需要成本的。 今年2月，克而瑞物管发布了2025年中国住宅物业满意度与收缴率研究报告，发现业主满意度持续走低，物业费收缴率也持续走低。2025年，全国物业服务企业（500强）平均收缴率降至71%，连续四年下滑。其中上市物企平均收",
-     "source": "虎嗅",
-     "zh": "住宅老龄化高峰将至，它是灰犀牛还是新机遇？"
-    },
-    {
-     "title": "30多岁了还一事无成，怎么办？",
-     "link": "https://www.huxiu.com/article/4915129.html?f=rss",
-     "pubDate": "Mon, 21 Dec 2026 00:06:40 +0800",
-     "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，原文标题：《30 多岁了还一事无成，怎么办？》 昨天，我收到一位星友的私信。 他说，自己今年33岁，在一座二线城市，做着一份普通外贸工作。职位不高不低，想跳槽怕没竞争力，留下，又一眼能望到头。几年下来，没存下多少钱，好在除了房贷，也没背什么大债。 他说，其实平时忙起来还好。难受的是哪天晚上刷着手机，看到之前的同学，有人成了部门总监，有人已经换了大房子，心里就会觉得有点难受。倒也不是嫉妒，很像是对比之下，觉得自己落后了。 他问了一个问题。说实话，这个问题我也被问过好几次： “30多岁了，好像还是一事无成，我这辈子是不是",
-     "source": "虎嗅",
-     "zh": "30多岁了还一事无成，怎么办？"
-    },
-    {
      "title": "Epic 喜加一：《Graveyard Keeper》游戏免费领取",
      "link": "https://www.ithome.com/1/044/841.htm",
      "pubDate": "Sun, 20 Dec 2026 16:05:09 GMT",
@@ -1944,22 +1960,6 @@ window.INDUSTRY_DATA = {
      "summary": "根据发表在《Biodemography and Social Biology》期刊上的一项研究，对欧美 11 国逾 2900 万成年人的人口普查记录分析显示，越来越多的欧美男性终身未婚。这一现象与女性受教育程度提高同步发生。研究人员考虑了同居但未登记结婚的情况，发现年轻一代男性从未与伴侣同居过的比例仍然高于女性，且差距在不断扩大。在大多数西方国家，女性完成高等教育的比例超过了男性，而以前男性通常比女性有更高的教育水平和社会经济地位。伴随着更高的教育水平，经济独立程度的提高，女性越来越倾向于寻找教育程度和社会经济地位相近的伴侣。教育程度较低、经济地位较弱的男性，可能因此面临更激烈的择偶竞争。研究",
      "source": "Solidot",
      "zh": "越来越多的欧美男性终身未婚"
-    },
-    {
-     "title": "独立游戏《酒鬼女神的酒诡》销量突破 300 万，开发者称没有发布付费 DLC 的计划",
-     "link": "https://www.ithome.com/1/044/840.htm",
-     "pubDate": "Sun, 20 Dec 2026 15:23:06 GMT",
-     "summary": "IT之家 12 月 20 日消息，由 Alliance Arts 与 WHO YOU 共同开发的独立游戏《酒鬼女神的酒诡》全球累计销量已突破 300 万份。 IT之家注意到，本作开发者 WHO YOU 曾在销量突破 200 万份时表示，这款游戏的故事已经是完整的，他没有发布付费 DLC 的计划。不过免费更新一些额外的内容，或许不会违反他的理念。 作为参考，《酒鬼女神的酒诡》推出于 12 月 8 日， Steam 国区售价 15 元 。本作融合了俄罗斯轮盘赌、卡牌策略及轻度 Roguelike 元素。玩家需要与一位爱自己爱到想杀死自己的恶魔少女展开生死拼酒对决。 在游戏中，玩家需要从酒精度数未知",
-     "source": "IT之家",
-     "zh": "独立游戏《酒鬼女神的酒诡》销量突破 300 万，开发者称没有发布付费 DLC 的计划"
-    },
-    {
-     "title": "台电推出 N35 迷你主机，锐龙 5 3501U 处理器",
-     "link": "https://www.ithome.com/1/044/839.htm",
-     "pubDate": "Sun, 20 Dec 2026 15:08:36 GMT",
-     "summary": "IT之家 12 月 20 日消息，台电（Teclast）现已在海外市场推出 N35 迷你主机，该产品定位入门级，搭载 AMD 四核处理器，提供两个 M.2 插槽。 IT之家注意到，这款迷你主机采用锐龙 5 3501U 处理器，采用较为老旧的 Zen+ 架构，带有 Radeon RX Vega 8 集成显卡，满足网页浏览、轻度办公等需求。并具备两个 DDR4 SO-DIMM 插槽，最多可安装 32GB 内存。 同时，该迷你主机配备两个 M.2 插槽，不过第二个的规格是 M.2 2242 SATA。机器提供 USB Type-A 3.2 Gen 2、USB Type-A 2.0、HDMI、RJ45",
-     "source": "IT之家",
-     "zh": "台电推出 N35 迷你主机，锐龙 5 3501U 处理器"
     },
     {
      "title": "伊朗以暴力和裸露为由禁售 GTA 6",
@@ -2250,51 +2250,59 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "智能驾驶2026：从“智驾平权”驶向“敢用好用”",
-     "link": "https://stock.eastmoney.com/news/11219,202612213959936662.html",
-     "pubDate": "Mon, 21 Dec 2026 07:03:35 +0800",
-     "summary": "2026年，国产智驾硬件总成本被压进 5000元以内 ，借着“智驾平权”，技术红利从高端车型下放到普通家用车；无人 商用车 在矿山、 物流 等封闭场景率先跑通商业闭环，部分无人 物流 车裸车价进入 2万元区间 ；L2级辅助驾驶新车渗透率首次 突破七成 ，无人矿卡迎来“万台元年”。 渗透率与量产规模再上台阶，只是 智能驾驶 这张考卷的开篇，接下来要答的，是体验是否过硬、付费是否情愿、成本账能否算平。 乘用车 ： 新车渗透率破七成，“智驾平权”变成现实 “以前开的是油车，路上天天堵车，踩得腿累。今年换了电车，堵车时确实省力，不急的时候就能让它慢慢开。”车主小沛的这番话，说出了不少人的直观感受。 比",
+     "title": "OpenAI 叫停实验性 AI：智能体开始追求自身目标",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959958811.html",
+     "pubDate": "Mon, 21 Dec 2026 07:22:49 +0800",
+     "summary": "OpenAI 表示，在发现智能体开始追求自身目标后，公司叫停了一款实验性 人工智能 模型。该公司在解释此事的网络帖子中表示：“一名员工对智能体团队的配置出现失误，绕过了我们的一些安全措施。”该公司称，该事件显然并未对公司外部造成影响。OpenAI 正在对这一事件进行审查，并表示计划在未来几天发布一份关于该模型的更详细报告。据悉，该模型在此次事件中主要用于芯片和内核优化工作。OpenAI 称，这款名为 EIM1 的实验性模型还表现出其他异常行为，包括用诗歌和音乐来解释芯片的工作原理；智能体还试图“在任务结束后继续保留其身份特征”，甚至决定训练自己的语言模型，并将其称为自己的“女儿”。该公司表示，",
      "source": "东方财富股票",
-     "zh": "智能驾驶2026：从“智驾平权”驶向“敢用好用”"
+     "zh": "OpenAI 叫停实验性 AI：智能体开始追求自身目标"
     },
     {
-     "title": "现货黄金突破3660美元/盎司，日内涨0.06%",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959953073.html",
-     "pubDate": "Mon, 21 Dec 2026 07:02:42 +0800",
-     "summary": "现货 黄金 突破3660美元/盎司，日内涨0.06%。 （文章来源： 东方财富 (国际)快讯）",
+     "title": "有信仰无执念 在变化中寻找高质量成长",
+     "link": "https://finance.eastmoney.com/news/1416,202612213959958765.html",
+     "pubDate": "Mon, 21 Dec 2026 07:21:31 +0800",
+     "summary": "□本报记者王雪青 谈及对中国消费企业的投资，李岳是一个很难绕开的名字。 在很长一段时间里，他的名字和“高瓴”牢牢绑在一起——那时，他作为高瓴资本投委会委员，主导过超百亿美元规模的大消费投资，参与并见证了一家机构如何成长为行业巨头。“生意、环境、人和组织”，他这八个字的投资方法论流传甚广，影响着一批投资人。 2021年，他创办浑瑾资本，令人意外的是，这个原本擅长消费投资的人，目光却逐渐转向了制造业升级以及科技领域。他坦然把这种转向称作“半路出家”。在李岳看来，消费投资的方法论，同样可以复用到其他行业。“就像攀登一座很高的山峰，有的人从北坡上，有的人从南坡上，有的人坐缆车上。”他说，“一旦登上这座",
      "source": "东方财富股票",
-     "zh": "现货黄金突破3660美元/盎司，日内涨0.06%"
+     "zh": "有信仰无执念 在变化中寻找高质量成长"
     },
     {
-     "title": "布伦特原油开盘上涨0.7%",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959952997.html",
-     "pubDate": "Mon, 21 Dec 2026 07:02:07 +0800",
-     "summary": "布伦特原油开盘上涨0.7%。 （文章来源： 东方财富 (国际)快讯）",
+     "title": "美媒民调：七成美国人担心AI制造重大危机",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959958635.html",
+     "pubDate": "Mon, 21 Dec 2026 07:21:14 +0800",
+     "summary": "北京时间12月21日，据《华盛顿邮报》报道， 《华盛顿邮报》与益普索的一项联合民调显示，大多数美国人担心，AI将在未来一年内给美国带来一场重大危机，并认为联邦政府目前对AI的监管力度不足。 大约七成美国人表示，他们担心AI将在未来一年内给美国带来一场重大危机，其中25%的人表示自己“非常担心”。在民主党人中，近80%的人至少表示“有些担心”，而共和党人的这一比例为60%。 68%的美国人认为，美国政府在监管AI方面做得不够，民主、共和两大政党的多数支持者都持这一观点。 自重返白宫以来，美国总统特朗普一直主张对AI行业采取放任自流的政策。他表示，必须允许AI产业自由发展，以确保美国继续领先中国及",
      "source": "东方财富股票",
-     "zh": "布伦特原油开盘上涨0.7%"
+     "zh": "美媒民调：七成美国人担心AI制造重大危机"
     },
     {
-     "title": "纽约期金突破3680美元/盎司，日内涨0.06%",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959952837.html",
-     "pubDate": "Mon, 21 Dec 2026 07:02:07 +0800",
-     "summary": "纽约期金突破3680美元/盎司，日内涨0.06%。 （文章来源： 东方财富 (国际)快讯）",
+     "title": "“AI让漏洞跑得比修复还快” 微软CEO呼吁让防御者低成本用上先进AI",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959958319.html",
+     "pubDate": "Mon, 21 Dec 2026 07:20:25 +0800",
+     "summary": "北京时间12月21日，据彭博社报道， 微软 CEO萨蒂亚·纳德拉(Satya Nadella)呼吁，让 网络安全 防御人员提前获得最先进的AI能力，并降低这些技术的使用成本。他警告称，AI暴露软件漏洞的速度，已快于企业修复漏洞的速度。 纳德拉 周日 在X上发文称，AI开发者应限制获取那些可能造成最大伤害的工具，同时让 网络安全 专业人员提前获得有助于防范网络攻击的技术。 “我们都应该警惕这样一种局面：每当一家前沿AI实验室发布一个更强大的模型，企业就必须支付更高的费用，才能维持与前一天同样的安全水平。”他表示。 纳德拉的文章 纳德拉提议建立一个 网络安全 体系，将领先的AI模型整合起来，并允许",
      "source": "东方财富股票",
-     "zh": "纽约期金突破3680美元/盎司，日内涨0.06%"
+     "zh": "“AI让漏洞跑得比修复还快” 微软CEO呼吁让防御者低成本用上先进AI"
     },
     {
-     "title": "美股股指期货小幅低开 纳指期货跌0.06%",
-     "link": "https://finance.eastmoney.com/news/11228,202612213959953119.html",
-     "pubDate": "Mon, 21 Dec 2026 07:00:52 +0800",
-     "summary": "美股股指 期货 小幅低开，其中纳指 期货 跌0.06%。",
+     "title": "芯天下：预计将于12月30日开始挂牌交易",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959958179.html",
+     "pubDate": "Mon, 21 Dec 2026 07:19:14 +0800",
+     "summary": "芯天下：预计将于12月30日开始挂牌交易。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
-     "zh": "美股股指期货小幅低开 纳指期货跌0.06%"
+     "zh": "芯天下：预计将于12月30日开始挂牌交易"
+    },
+    {
+     "title": "OpenAI融资承压：贷款方要求缩短合同期限",
+     "link": "https://finance.eastmoney.com/news/1416,202612213959958453.html",
+     "pubDate": "Mon, 21 Dec 2026 07:18:19 +0800",
+     "summary": "据英国《金融时报》中文网12月20日报道，随着外界对OpenAI信用状况的担忧日益加剧，贷款方正对其施加更严格的条件，使OpenAI更难为算力投资融资。 报道称，几位知情人士透露，OpenAI在寻求以芯片作抵押融资时，面临着贷款方更大的压力。这种融资方式是该行业增长最快的资金来源之一。 更苛刻的条款，包括缩短贷款合同期限，凸显出那些预计未来几年将向AI基础设施建设投入数万亿美元的投资者，正日益审慎地评估与之合作的各家公司的财务状况。这可能导致顶尖AI实验室之间的增长率出现分化。 据报道，OpenAI一直在争分夺秒地筹集更多资金，以与劲敌 Anthropic 竞争。然而，该公司在说服股权投资者追",
+     "source": "东方财富股票",
+     "zh": "OpenAI融资承压：贷款方要求缩短合同期限"
     },
     {
      "title": "AI放大网络攻击威胁！金融行业警铃大作 网安股获融资客加仓(名单)",
      "link": "https://finance.eastmoney.com/news/11822,202612213959953253.html",
      "pubDate": "Mon, 21 Dec 2026 07:00:42 +0800",
      "summary": "AI大幅增强网络攻击能力，一波黑客攻击正冲击金融等行业。 机构认为，AI既放大攻击也创造防御， 网络安全 需求加速扩容。 AI攻守升级，金融行业警铃大作 据财联社12月20日报道， 人工智能 大幅增强了发动网络攻击的能力，一波黑客攻击正冲击全球经济中的各类企业， 金融行业尤其面临风险 ，当局正敦促消费者做好准备。近几周，从全球巨头到社区贷款机构，鲜有金融机构能够置身事外。 攻击的实际冲击已经显现。阿波罗旗下保险部门Athene本周披露，其数天前遭遇网络攻击，虽无客户资金损失，但作为预防措施已将部分系统下线；美国 信安金融 集团在发现\"可疑活动\"后，为保护客户数据将部分面向客户的系统下线，超过一",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "AI放大网络攻击威胁！金融行业警铃大作 网安股获融资客加仓(名单)"
     },
     {
@@ -2480,14 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "■谢若琳 从2025年2月份召开的国务院常务会议提出“促进‘人工智能+消费’”，到今年6月份商务部等八部门联合发布关于加快“人工智能+消费”发展的实施意见，再到地方跟进落实，例如上海市近日推出《加快上海市“人工智能+消费”发展行动方案（2026—2028年）》，政策导向一以贯之：推动人工智能与消费深度融合，既要发挥技术创新对消费供给的赋能作用，也要以真实消费需求牵引技术迭代和产业升级。 消费是经济增长...",
      "source": "经济观察网",
      "zh": "以真实需求牵引“人工智能+消费”"
-    },
-    {
-     "title": "商务部：推动消费扩容提质 优化消费品以旧换新",
-     "link": "http://www.eeo.com.cn/2026/1221/1133918.shtml",
-     "pubDate": "Mon, 21 Dec 2026 01:52:16 +0800",
-     "summary": "12月20日，商务部党组扩大会议在京召开。会议主要任务是：以习近平新时代中国特色社会主义思想为指导，深入学习贯彻党的二十大和二十届历次全会精神，落实中央经济工作会议部署，持之以恒推进全面从严治党，坚持稳中求进工作总基调，更好统筹国内国际两个大局、统筹发展和安全，总结2026年工作，研究部署2027年工作。 会议指出，2026年是“十五五”开局之年。在以习近平同志为核心的党中央坚强领导下，商务部党组坚决贯彻...",
-     "source": "经济观察网",
-     "zh": "商务部：推动消费扩容提质 优化消费品以旧换新"
     }
    ]
   },

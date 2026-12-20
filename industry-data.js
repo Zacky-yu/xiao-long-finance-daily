@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/21 02:32:10",
+ "generated_at": "2026/12/21 02:52:16",
  "recent_days": 7,
  "industries": [
   {
@@ -32,54 +32,6 @@ window.INDUSTRY_DATA = {
      "summary": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into",
      "source": "MarkTechPost",
      "zh": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra"
-    },
-    {
-     "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
-     "link": "https://www.qbitai.com/2026/12/518200.html",
-     "pubDate": "Sun, 20 Dec 2026 13:21:15 +0000",
-     "summary": "模型与硬件的协同边界，正在被重新定义",
-     "source": "量子位",
-     "zh": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027"
-    },
-    {
-     "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-     "link": "https://www.qbitai.com/2026/12/518186.html",
-     "pubDate": "Sun, 20 Dec 2026 13:10:09 +0000",
-     "summary": "从算得更少转向硬件代价最小",
-     "source": "量子位",
-     "zh": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！"
-    },
-    {
-     "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
-     "link": "https://www.qbitai.com/2026/12/518072.html",
-     "pubDate": "Sun, 20 Dec 2026 12:53:41 +0000",
-     "summary": "俄罗斯方块专治顶级AI",
-     "source": "量子位",
-     "zh": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车"
-    },
-    {
-     "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-     "link": "https://www.qbitai.com/2026/12/518024.html",
-     "pubDate": "Sun, 20 Dec 2026 12:47:42 +0000",
-     "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
-     "source": "量子位",
-     "zh": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速"
-    },
-    {
-     "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
-     "link": "https://www.qbitai.com/2026/12/518027.html",
-     "pubDate": "Sun, 20 Dec 2026 09:23:58 +0000",
-     "summary": "科学大模型正在突破人类感知极限",
-     "source": "量子位",
-     "zh": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027"
-    },
-    {
-     "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
-     "link": "https://www.qbitai.com/2026/12/518025.html",
-     "pubDate": "Sun, 20 Dec 2026 09:19:59 +0000",
-     "summary": "一方客厅养一方机器人，专治买完吃灰",
-     "source": "量子位",
-     "zh": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手"
     },
     {
      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
@@ -146,6 +98,22 @@ window.INDUSTRY_DATA = {
      "zh": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour"
     },
     {
+     "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+     "link": "https://www.qbitai.com/2026/12/518011.html",
+     "pubDate": "Sat, 19 Dec 2026 15:59:08 +0000",
+     "summary": "想成为死前发财的游戏界梵高。",
+     "source": "量子位",
+     "zh": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈"
+    },
+    {
+     "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+     "link": "https://www.qbitai.com/2026/12/518009.html",
+     "pubDate": "Sat, 19 Dec 2026 15:56:44 +0000",
+     "summary": "没拍到的东西，也能被AI猜出来了！",
+     "source": "量子位",
+     "zh": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。"
+    },
+    {
      "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
      "link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
      "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
@@ -186,6 +154,14 @@ window.INDUSTRY_DATA = {
      "zh": "即梦首发“六边形战士”Seedance 2.6！死磕动作、画面和镜头控制"
     },
     {
+     "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+     "link": "https://www.qbitai.com/2026/12/517999.html",
+     "pubDate": "Sat, 19 Dec 2026 07:39:59 +0000",
+     "summary": "",
+     "source": "量子位",
+     "zh": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元"
+    },
+    {
      "title": "告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，提速5.9倍、跨数据集全面领跑",
      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081636&idx=3&sn=1c1add7e9f9d85e1ac79d2edf52d4889",
      "pubDate": "Sat, 19 Dec 2026 14:30:00 +0800",
@@ -224,6 +200,30 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 编译 | 毕伟豪 编辑｜云鹏 智东西12月19日消息，刚刚，Meta正式发布Muse Glimmer 1.5，这是一款 拥有300亿参数的多模态稠密模型 ，重点强化了编程、Agent任务执行及多模态理解能力，支持超过100万Token的上下文窗口， 单张消费级显卡即可运行 。 ▲Muse Glimmer 1.5模型卡（图源：Huggingface） Meta首席AI官、超级智能实验室负责人Alexandr Wang下场为新模型宣传，直言Muse Glimmer 1.5在保持300亿参数架构不变的情况下实现了性能的大幅跃升，能够承担更复杂的编程任务，同时依然可以在消费级硬件上本地运行。 ",
      "source": "智东西",
      "zh": "30B！Meta开源新模型：一张显卡就能跑，智能体编程打赢Kimi K3.1 Pro"
+    },
+    {
+     "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+     "link": "https://www.qbitai.com/2026/12/517993.html",
+     "pubDate": "Sat, 19 Dec 2026 00:48:24 +0000",
+     "summary": "从预测结构到设计功能，生命科学迎来关键跃迁",
+     "source": "量子位",
+     "zh": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027"
+    },
+    {
+     "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+     "link": "https://www.qbitai.com/2026/12/517995.html",
+     "pubDate": "Sat, 19 Dec 2026 00:44:48 +0000",
+     "summary": "未来数学论文的价值更多体现在叙事上",
+     "source": "量子位",
+     "zh": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明"
+    },
+    {
+     "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+     "link": "https://www.qbitai.com/2026/12/517989.html",
+     "pubDate": "Sat, 19 Dec 2026 00:38:55 +0000",
+     "summary": "编程成本暴降30%",
+     "source": "量子位",
+     "zh": "刚刚，谷歌发布新一代Gemini：为并行开发而生"
     },
     {
      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -1754,12 +1754,44 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "The underrated pleasures of an internet radio",
+     "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+     "pubDate": "Sun, 20 Dec 2026 18:34:00 +0000",
+     "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+     "source": "TechCrunch",
+     "zh": "The underrated pleasures of an internet radio"
+    },
+    {
      "title": "Jellyfish: Grok&apos;s usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude (Aaron Tilley/The Information)",
      "link": "https://www.techmeme.com/261220/p15#a261220p15",
      "pubDate": "Sun, 20 Dec 2026 13:25:01 -0500",
      "summary": "Aaron Tilley / The Information : Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude &nbsp; &mdash;&nbsp; After SpaceX announced its purchase of Cursor for $60 billion in June, the startup began",
      "source": "Techmeme",
      "zh": "Jellyfish: Grok&apos;s usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude (Aaron Tilley/The Information)"
+    },
+    {
+     "title": "3FS: High Performance Distributed Filesystem",
+     "link": "https://github.com/deepseek-ai/3fs",
+     "pubDate": "Sun, 20 Dec 2026 18:22:56 +0000",
+     "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 21 # Comments: 5",
+     "source": "Hacker News",
+     "zh": "3FS: High Performance Distributed Filesystem"
+    },
+    {
+     "title": "A 17 year old macOS bug",
+     "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+     "pubDate": "Sun, 20 Dec 2026 18:11:16 +0000",
+     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "A 17 year old macOS bug"
+    },
+    {
+     "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+     "link": "https://luxir.org/",
+     "pubDate": "Sun, 20 Dec 2026 17:54:24 +0000",
+     "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 7 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine"
     },
     {
      "title": "在韩国，“先就业，再择业”越来越难了",
@@ -1770,10 +1802,18 @@ window.INDUSTRY_DATA = {
      "zh": "在韩国，“先就业，再择业”越来越难了"
     },
     {
+     "title": "Lode Runner 2099 (now with online vs/coop play)",
+     "link": "https://loderunner2099.techpique.com",
+     "pubDate": "Sun, 20 Dec 2026 17:41:43 +0000",
+     "summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Lode Runner 2099 (now with online vs/coop play)"
+    },
+    {
      "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
      "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
      "pubDate": "Sun, 20 Dec 2026 17:35:58 +0000",
-     "summary": "Article URL: https://twitter.com/IndieGameJoe/status/2134655237818294442 Comments URL: https://news.ycombinator.com/item?id=50979301 Points: 27 # Comments: 11",
+     "summary": "Article URL: https://twitter.com/IndieGameJoe/status/2134655237818294442 Comments URL: https://news.ycombinator.com/item?id=50979301 Points: 48 # Comments: 21",
      "source": "Hacker News",
      "zh": "Rozz Games quits the game industry after someone used ChatGPT to clone his game"
     },
@@ -1784,14 +1824,6 @@ window.INDUSTRY_DATA = {
      "summary": "Jake Conley / Yahoo Finance : The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday &nbsp; &mdash;&nbsp; The US Senate early Sunday voted through a package of export control bills in a fast-track",
      "source": "Techmeme",
      "zh": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)"
-    },
-    {
-     "title": "Moral Deskilling: How AI Weakens the People Who Decide",
-     "link": "https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide",
-     "pubDate": "Sun, 20 Dec 2026 17:13:32 +0000",
-     "summary": "Article URL: https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide Comments URL: https://news.ycombinator.com/item?id=50979008 Points: 11 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "Moral Deskilling: How AI Weakens the People Who Decide"
     },
     {
      "title": "Sources: lenders now demand three vs. five years on OpenAI&apos;s chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times)",
@@ -1805,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
      "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
      "pubDate": "Sun, 20 Dec 2026 16:57:50 +0000",
-     "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 26 # Comments: 10",
+     "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 57 # Comments: 28",
      "source": "Hacker News",
      "zh": "Eating blueberries increases blood flow to brain regions linked to cognition"
     },
@@ -1816,14 +1848,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： Mulan看世界 ，作者：Mulan往里走 当越来越多的人开始向豆包、DeepSeek、ChatGPT提问，品牌自然希望自己的名字能出现在AI的答案和推荐里。 不久前，一家企业进行GEO（生成式引擎优化）项目招标，竟然吸引了100多家企业参与竞标。今年的媒体和广告行业会议上，GEO更是一个绕不开的热词。 新技术催生新需求，越来越多的企业和品牌扎堆采购GEO，这并不奇怪。问题在于，这场由AI坐庄的新营销战役，很快就把媒体卷了进去。 01 GEO正以十年前SEO的方式疯长 2026年，GEO赛道从抢滩期迅速进入“贴身肉搏”。搞技术的、玩流量的，甚至连机构媒体都蜂拥入场。 从最",
      "source": "虎嗅",
      "zh": "机构媒体沦为GEO的铺量垃圾场"
-    },
-    {
-     "title": "It's already too late",
-     "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-     "pubDate": "Sun, 20 Dec 2026 16:41:00 +0000",
-     "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 403 # Comments: 355",
-     "source": "Hacker News",
-     "zh": "It's already too late"
     },
     {
      "title": "Quest Diagnostics says a breach found in October exposed ~2.45M people&apos;s data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs (Lawrence Abrams/BleepingComputer)",
@@ -1882,14 +1906,6 @@ window.INDUSTRY_DATA = {
      "zh": "越来越多的欧美男性终身未婚"
     },
     {
-     "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-     "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-     "pubDate": "Sun, 20 Dec 2026 15:23:44 +0000",
-     "summary": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 33 # Comments: 6",
-     "source": "Hacker News",
-     "zh": "The free-energy principle: a unified brain theory? (2010) [pdf]"
-    },
-    {
      "title": "独立游戏《酒鬼女神的酒诡》销量突破 300 万，开发者称没有发布付费 DLC 的计划",
      "link": "https://www.ithome.com/1/044/840.htm",
      "pubDate": "Sun, 20 Dec 2026 15:23:06 GMT",
@@ -1938,14 +1954,6 @@ window.INDUSTRY_DATA = {
      "zh": "Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”"
     },
     {
-     "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-     "link": "https://github.com/hitxueliang/cancel-without-pain",
-     "pubDate": "Sun, 20 Dec 2026 14:40:15 +0000",
-     "summary": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 73 # Comments: 4",
-     "source": "Hacker News",
-     "zh": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts"
-    },
-    {
      "title": "伊朗以暴力和裸露为由禁售 GTA 6",
      "link": "https://www.solidot.org/story?sid=86215",
      "pubDate": "Sun, 20 Dec 2026 21:55:28 +0800",
@@ -1984,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
      "source": "Ars Technica",
      "zh": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer."
-    },
-    {
-     "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
-     "link": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
-     "pubDate": "Sun, 20 Dec 2026 12:00:00 +0000",
-     "summary": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.",
-     "source": "WIRED",
-     "zh": "This Screen-Free Digital Camera Makes It Painless to Print Photos"
     }
    ]
   },
@@ -2001,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "3 ways to reduce cord clutter in your car",
+     "link": "https://www.engadget.com/2337875/car-cord-clutter-management-tips/",
+     "pubDate": "Sun, 20 Dec 2026 18:30:00 +0000",
+     "summary": "You can tell a lot about a person by how organized the inside of their car is. Here are some ways to make a more put-together first impression.",
+     "source": "Engadget",
+     "zh": "3 ways to reduce cord clutter in your car"
+    },
     {
      "title": "What are those white squares on top of traffic lights actually for?",
      "link": "https://www.engadget.com/2345408/traffic-light-white-squares-purpose/",
@@ -2056,14 +2064,6 @@ window.INDUSTRY_DATA = {
      "summary": "If you don't want your email to come at the expense of your privacy, give these alternative email services a look.",
      "source": "Engadget",
      "zh": "11 Gmail alternatives with better privacy protections"
-    },
-    {
-     "title": "4 warning signs a Play Store app could threaten your security",
-     "link": "https://www.engadget.com/2345432/signs-play-store-app-threatens-security/",
-     "pubDate": "Sun, 20 Dec 2026 17:15:00 +0000",
-     "summary": "Shady app listings often give themselves away. Four red flags reveal trouble early, helping you decide what deserves space on any Android handset.",
-     "source": "Engadget",
-     "zh": "4 warning signs a Play Store app could threaten your security"
     },
     {
      "title": "Google appears to finally be updating its 5-year-old Nest Cam with 2K, more",
@@ -2250,6 +2250,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "US intelligence points to Russia in deadly Serbian blast",
+     "link": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
+     "pubDate": "Sun, 20 Dec 2026 18:28:16 GMT",
+     "summary": "Belgrade is reluctant to blame its traditional ally Moscow for the explosion ahead of presidential elections on December 27",
+     "source": "Financial Times",
+     "zh": "US intelligence points to Russia in deadly Serbian blast"
+    },
+    {
+     "title": "十年年化超11%、最大回撤40% 拆解易方达平稳增长为何“涨多跌少”",
+     "link": "https://fund.eastmoney.com/news/11246,202612213959934166.html",
+     "pubDate": "Mon, 21 Dec 2026 02:24:01 +0800",
+     "summary": "临近年末，公募基金年度业绩盘点成为市场热议话题。经历下半年市场剧烈调整之后，多数投资者认识到，主动权益投资中“守住收益”远比“博取收益”更难。 据证券时报记者统计，拉长时间维度来看，在现任基金经理任职超十年的主动权益基金中，易方达平稳增长、交银优势行业、平安睿享文娱A等3只产品表现出较强的稳定性：一是在上半年、年内、近2年、3年、5年、10年六个短中长全周期考核中， 业绩始终稳居同类前30% ；二是任期以来年化波动率均低于30%且最大回撤低于45%；三是2016年以来有7个以上年份均跑赢业绩比较基准，取得超额收益。 跨周期的稳定出彩，是基金管理人具备扎实主动管理能力的重要标志。三只基金中，陈皓",
+     "source": "东方财富股票",
+     "zh": "十年年化超11%、最大回撤40% 拆解易方达平稳增长为何“涨多跌少”"
+    },
+    {
+     "title": "智能驾驶2026：从“智驾平权”驶向“敢用好用”",
+     "link": "https://finance.eastmoney.com/news/11219,202612213959936662.html",
+     "pubDate": "Mon, 21 Dec 2026 02:19:35 +0800",
+     "summary": "◎记者邱思雨俞立严 2026年，国产智驾硬件总成本被压进 5000元以内 ，借着“智驾平权”，技术红利从高端车型下放到普通家用车；无人 商用车 在矿山、 物流 等封闭场景率先跑通商业闭环，部分无人 物流 车裸车价进入 2万元区间 ；L2级辅助驾驶新车渗透率首次 突破七成 ，无人矿卡迎来“万台元年”。 渗透率与量产规模再上台阶，只是 智能驾驶 这张考卷的开篇，接下来要答的，是体验是否过硬、付费是否情愿、成本账能否算平。 乘用车 ： 新车渗透率破七成，“智驾平权”变成现实 “以前开的是油车，路上天天堵车，踩得腿累。今年换了电车，堵车时确实省力，不急的时候就能让它慢慢开。”车主小沛的这番话，说出了不",
+     "source": "东方财富股票",
+     "zh": "智能驾驶2026：从“智驾平权”驶向“敢用好用”"
+    },
+    {
+     "title": "创新、扩能、强基 现代化产业体系建设“纲举目张”",
+     "link": "https://finance.eastmoney.com/news/11383,202612213959936893.html",
+     "pubDate": "Mon, 21 Dec 2026 02:19:23 +0800",
+     "summary": "◎记者李雁争 中央经济工作会议把“因地制宜发展新质生产力，加快建设现代化产业体系”作为推动经济转型发展的重要任务加以部署。近日，工业和信息化部、科技部、中国人民 银行 等多部门分别召开会议，围绕 创新育新、扩能提质、强基增效 推出配套举措。 受访专家表示，产业政策重心正 从“补短板、防断链”，转向推动传统产业、新兴产业梯次接续，比拼产业 综合 竞争力 。 创新育新推进产业结构优化升级 科技创新是现代化产业体系的核心动力，新旧产业梯次迭代、协同升级，是培育长期增长动能的关键抓手。 在部署明年工作时，工业和信息化部明确，要推进产业结构优化升级，实施传统产业焕新行动，实施发展壮大工业新兴产业打造新动",
+     "source": "东方财富股票",
+     "zh": "创新、扩能、强基 现代化产业体系建设“纲举目张”"
+    },
+    {
+     "title": "中央农村工作会议定调强农主线 农业上市公司迎发展新机遇",
+     "link": "https://finance.eastmoney.com/news/11219,202612213959936449.html",
+     "pubDate": "Mon, 21 Dec 2026 02:19:23 +0800",
+     "summary": "◎记者刘立王乔琪 12月17日至18日，中央农村工作会议在北京召开。会议对2027年“三农”工作作出部署，提出要 着力保障粮食等重要 农产品 稳定供给 ，统筹保数量、保多样、保质量，做好农资保供稳价，切实抓好农业防灾减灾。会议还提出， 强化科技赋能，抓好种业振兴 ，加快先进适用 农机 研发应用。 多位受访专家表示，这次中央农村工作会议释放明确政策导向，对 种业、 农机 、规模化种植 等领域的农业企业形成积极引导。会议凸显对农业科技型主体的扶持导向，有利于畅通“产业创新—资本支持”的良性循环，引导各类资源向切实服务粮食安全的优质涉农主体集聚。 农产品 保供再加码 粮食生产是“三农”工作的重中之重",
+     "source": "东方财富股票",
+     "zh": "中央农村工作会议定调强农主线 农业上市公司迎发展新机遇"
+    },
+    {
+     "title": "2027年能源领域重点任务“圈定” 适度超前扩大有效投资 一大批能源项目蓄势待发",
+     "link": "https://finance.eastmoney.com/news/1352,202612213959936793.html",
+     "pubDate": "Mon, 21 Dec 2026 02:19:16 +0800",
+     "summary": "◎记者于祥明 适度超前扩大有效投资 ，2027年一大批能源项目建设将“提速”。上海证券报记者从国家能源局获悉，近日召开的2027年全国能源工作会议已经“圈定”明年能源领域重点任务，包括把 新型电网打造为“六张网”建设排头兵 。这意味着新型电网建设将更快一步。 国家能源局相关负责人表示，能源项目投资规模大、带动效应强，在全社会固定资产投资中占据重要位置。随着中国式现代化深入推进，特别是“六张网”融合、“ 人工智能 +”等飞速发展，能源消费还将刚性增长， 2030年全国能源 综合 生产能力要达到58亿吨标准煤 ，新型电网、电源、 煤炭 、油气仍有很大投资空间，新型储能、深远海海上风电、绿色燃料等领",
+     "source": "东方财富股票",
+     "zh": "2027年能源领域重点任务“圈定” 适度超前扩大有效投资 一大批能源项目蓄势待发"
+    },
+    {
+     "title": "岁末年初资金入市意愿有望增强 机构：关注红利资产的扩散机会",
+     "link": "https://finance.eastmoney.com/news/11215,202612213959936094.html",
+     "pubDate": "Mon, 21 Dec 2026 02:19:14 +0800",
+     "summary": "过去一周，A股整体维持缩量震荡格局，市场观望情绪有所升温。对此，部分券商策略展望报告认为，当前A股政策方向已经明确，稳市机制与中长期资金入市安排持续推进，指数下行空间相对有限。展望后市， 岁末年初资金入市意愿有望增强 ，险资和ETF资金入市确定性较高，这些增量资金有望推动跨年行情进一步演绎。配置上， 红利行情正从 银行 向 电力 、家电、 食品饮料 、中药及更广泛的低估值品种“扩圈” 。 国信证券 从资金面角度出发，分析了近期可观测的高频数据，认为散户资金和ETF资金是本轮反弹的入市主力，公募、险资、外资等其余机构资金仍有入市空间。展望后市， 国信证券 表示，从历史经验来看，岁末年初资金需求季",
+     "source": "东方财富股票",
+     "zh": "岁末年初资金入市意愿有望增强 机构：关注红利资产的扩散机会"
+    },
+    {
      "title": "Anthropic to block Claude from being used to pretrain new AI models",
      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
      "pubDate": "Sun, 20 Dec 2026 18:19:02 GMT",
@@ -2272,14 +2328,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Hochul vetoes N.Y. surveillance pricing ban in victory for retailers, tech companies"
-    },
-    {
-     "title": "安德利1.176亿元“卖子”：接盘方资不抵债 主业承压下的腾挪与人事更迭",
-     "link": "https://stock.eastmoney.com/news/11215,202612203959904352.html",
-     "pubDate": "Mon, 21 Dec 2026 01:57:42 +0800",
-     "summary": "近日， 安德利 在同一天发布两条公告：一边是拟以 1.176亿元 的价格，将全资子公司旗下的礼泉 安德利 果蔬汁有限公司（以下简称“礼泉 安德利 ”）100%股权对外转让；另一边是董事会秘书王艳辉因落实监管新规，申请辞去董秘职务。把时间线拉长，8月实际控制人家族完成股权代际交接，9月启动对宁波甬强科技有限公司（以下简称“甬强科技”）的控制权收购，11月底公司副总裁递交辞呈。一卖一买之间，叠加三季报营收、净利润双双下滑，这家以浓缩果汁为主业的上市公司正在经历一轮调整。 北京商报记者梳理公告发现，礼泉安德利在 股权转让 前曾大额分红约1.59亿元，转让价与分红后的净资产几乎持平，而受让方最近一年又",
-     "source": "东方财富股票",
-     "zh": "安德利1.176亿元“卖子”：接盘方资不抵债 主业承压下的腾挪与人事更迭"
     },
     {
      "title": "做实项目推介“后半篇文章”",
@@ -2338,44 +2386,12 @@ window.INDUSTRY_DATA = {
      "zh": "Watch these crucial upcoming dates to gauge the market - BofA"
     },
     {
-     "title": "复星医药：子公司在研药品获美国FDA突破性疗法认定",
-     "link": "https://stock.eastmoney.com/news/11219,202612203959917879.html",
-     "pubDate": "Mon, 21 Dec 2026 01:42:21 +0800",
-     "summary": "复星医药 发布公告称，近日，公司控股子公司上海 复宏汉霖 生物技术股份有限公司及其控股子公司在研药品注射用HLX43（即靶向PD-L1抗体偶联药物）用于在含铂化疗期间或之后出现疾病进展的晚期或转移性胸腺癌（TC）成年患者治疗，获美国FDA的突破性疗法认定（BreakthroughTherapyDesignation）。 （文章来源：证券日报）",
-     "source": "东方财富股票",
-     "zh": "复星医药：子公司在研药品获美国FDA突破性疗法认定"
-    },
-    {
      "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
      "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
      "pubDate": "Sun, 20 Dec 2026 17:39:54 GMT",
      "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
      "source": "CNBC",
      "zh": "Senate approves chip export control bills amid Nvidia scandal, sends to House"
-    },
-    {
-     "title": "伊拉克正与道达尔能源、康菲石油公司商讨油田开发计划",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959930983.html",
-     "pubDate": "Mon, 21 Dec 2026 01:32:53 +0800",
-     "summary": "伊拉克正与 道达尔 能源、 康菲石油 公司商讨油田开发计划。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "伊拉克正与道达尔能源、康菲石油公司商讨油田开发计划"
-    },
-    {
-     "title": "巴基斯坦外交部：4名巴公民在伊朗遇袭身亡",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959930837.html",
-     "pubDate": "Mon, 21 Dec 2026 01:27:23 +0800",
-     "summary": "巴基斯坦外交部20日发表声明说，伊朗锡斯坦-俾路支斯坦省19日发生一起袭击事件，造成4名巴公民死亡，另有2人重伤。 声明说，巴方强烈谴责此次袭击事件，巴驻伊朗外交使团已与伊朗政府取得联系，寻求对伤者进行领事探视，协调伤者治疗事宜以及将遇难者遗体运回巴基斯坦。 声明表示，巴方希望伊朗政府给予全力配合，呼吁彻查该事件并将凶手绳之以法。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "巴基斯坦外交部：4名巴公民在伊朗遇袭身亡"
-    },
-    {
-     "title": "美国参议院通过了一项旨在重塑大学体育的全面立法",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959930660.html",
-     "pubDate": "Mon, 21 Dec 2026 01:20:38 +0800",
-     "summary": "美国参议院通过了一项旨在重塑大学体育的全面立法，引入覆盖大学运动员薪酬、转学和大学支出的全国性规则。参议员以71票对27票通过了《保护大学体育法案》。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国参议院通过了一项旨在重塑大学体育的全面立法"
     },
     {
      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -2472,22 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "Contrarian analysts continue to believe the market’s trend is down",
      "source": "MarketWatch",
      "zh": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls"
-    },
-    {
-     "title": "Dividend investing trounced the S&P 500 this year. Here&apos;s your income shopping list for 2027",
-     "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-     "pubDate": "Sun, 20 Dec 2026 12:45:45 GMT",
-     "summary": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
-     "source": "CNBC",
-     "zh": "Dividend investing trounced the S&P 500 this year. Here&apos;s your income shopping list for 2027"
-    },
-    {
-     "title": "上单电机、接 CarPlay，蔚来这回“违背祖训”了",
-     "link": "https://wallstreetcn.com/articles/3788543",
-     "pubDate": "Sun, 20 Dec 2026 20:45:15 +0800",
-     "summary": "作者 | 周智宇 12月20日，蔚来创始人、董事长、CEO李斌在媒体沟通会上反复提到一个数字——18%。 这个数字说的是2026年10月整个30万元级以上轿车市场纯电车型的渗透率。李斌认为，这对蔚来而言是个极大的市场。“全新ET5T就是我们希望改变这一现状的一个宣言。”李斌说。 要从奔驰、宝马、奥迪手里争取到这批买家，蔚来先改了自己坚持多年的两条规矩。 12月19日晚，蔚来发布全新ET5T，主品牌首次推出单电机后驱车型。新车计划明年4月上旬开始交付，蔚来这次省去了公布预售价的环节，直接给出最终售价并开启预订。新车整车购买价27.88万元起，选择BaaS电池租用方案，车价17.08万元起，102",
-     "source": "华尔街见闻",
-     "zh": "上单电机、接 CarPlay，蔚来这回“违背祖训”了"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/20 20:31:56",
+ "generated_at": "2026/12/20 20:51:21",
  "recent_days": 7,
  "industries": [
   {
@@ -1753,6 +1753,14 @@
    "total": 18,
    "items": [
     {
+     "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+     "link": "https://www.wired.com/story/best-atandt-iphone-deal/",
+     "pubDate": "Sun, 20 Dec 2026 12:30:00 +0000",
+     "summary": "We looked through the best AT&T iPhone deals to help you get your dream Apple smartphone.",
+     "source": "WIRED",
+     "zh": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models"
+    },
+    {
      "title": "本自具足",
      "link": "https://www.huxiu.com/article/4915107.html?f=rss",
      "pubDate": "Sun, 20 Dec 2026 20:20:16 +0800",
@@ -1876,7 +1884,7 @@
      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
      "pubDate": "Sun, 20 Dec 2026 11:13:15 +0000",
-     "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 57 # Comments: 23",
+     "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 76 # Comments: 34",
      "source": "Hacker News",
      "zh": "Cloudflare blocks users who try to avoid being fingerprinted"
     },
@@ -1900,7 +1908,7 @@
      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
      "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
      "pubDate": "Sun, 20 Dec 2026 10:44:11 +0000",
-     "summary": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 30 # Comments: 7",
+     "summary": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 38 # Comments: 10",
      "source": "Hacker News",
      "zh": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk"
     },
@@ -1916,7 +1924,7 @@
      "title": "Google confirms sign-in requirement for extensive search results",
      "link": "https://www.androidauthority.com/google-search-account-comment-3747661/",
      "pubDate": "Sun, 20 Dec 2026 10:19:42 +0000",
-     "summary": "Article URL: https://www.androidauthority.com/google-search-account-comment-3747661/ Comments URL: https://news.ycombinator.com/item?id=50975289 Points: 35 # Comments: 6",
+     "summary": "Article URL: https://www.androidauthority.com/google-search-account-comment-3747661/ Comments URL: https://news.ycombinator.com/item?id=50975289 Points: 39 # Comments: 8",
      "source": "Hacker News",
      "zh": "Google confirms sign-in requirement for extensive search results"
     },
@@ -1956,7 +1964,7 @@
      "title": "Can Archives Remain Open in the Age of AI?",
      "link": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
      "pubDate": "Sun, 20 Dec 2026 07:51:46 +0000",
-     "summary": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 12 # Comments: 2",
+     "summary": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 12 # Comments: 3",
      "source": "Hacker News",
      "zh": "Can Archives Remain Open in the Age of AI?"
     },
@@ -1964,7 +1972,7 @@
      "title": "TypeScript's new Content Mapper API is a big deal",
      "link": "https://colinhacks.com/essays/typescript-content-mappers",
      "pubDate": "Sun, 20 Dec 2026 07:48:49 +0000",
-     "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 227 # Comments: 57",
+     "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 232 # Comments: 60",
      "source": "Hacker News",
      "zh": "TypeScript's new Content Mapper API is a big deal"
     },
@@ -1983,14 +1991,6 @@
      "summary": "印尼站直播带货跑了一个月，单场GMV约1.2亿印尼盾，投流花了约1800万印尼盾，CPA大概6.5万印尼盾，本来算得过来。但最近把平台佣金和达人带货佣金一起算进成本，单场净毛利只剩4%左右，等于白忙。试过把投流预算砍三成，CPA反而涨到8.2万，自然流也没接住。现在卡在要不要继续加投冲量、还是先谈低佣金的达人合作。按你们印尼站的经验，佣金加投放的总成本占比超过多少就该停投？",
      "source": "白鲸出海",
      "zh": "TikTok Shop印尼直播佣金叠加后，单场投放成本还划算吗？"
-    },
-    {
-     "title": "TikTok Shop英国直播佣金涨到12%，选品和备货该怎么重算？",
-     "link": "https://www.baijing.cn/question/639557",
-     "pubDate": "Sun, 20 Dec 2026 07:13:11 +0000",
-     "summary": "上周收到TikTok Shop英国站通知，直播类目佣金提到12%，我们主推的便携小家电客单£29，扣完佣金加退货率8%，毛利只剩4个点。团队9人，月GMV约£15万，刚起量。已试过把主推款换成低客单配件、把备货从英国本地仓改回国内直发，但直发时效拖到12天，直播转化掉了近三成。现在卡在选品：是继续押本地仓高客单、吃退货，还是转低客单走量摊佣金？这个取舍的盈亏平衡点该怎么算？",
-     "source": "白鲸出海",
-     "zh": "TikTok Shop英国直播佣金涨到12%，选品和备货该怎么重算？"
     }
    ]
   },
@@ -2000,6 +2000,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Deals: Xiaomi 18 Pro and Pro Max, Oppo Find X10 discounted, Galaxy phones get cashback deals",
+     "link": "https://www.gsmarena.com/deals_xiaomi_18_pro_and_pro_max_oppo_find_x10_discounted_galaxy_phones_get_cashback_deals-news-75972.php",
+     "pubDate": "Sun, 20 Dec 2026 13:31:03 +0100",
+     "summary": "This week, we picked out a selection of flagships – some from the start of the year, some only recently arrived – but we do have some cheaper models too. The Xiaomi 18 Pro Max is pricey, but it might end up being the best Xiaomi camera phone of 2026 if the rumors that the Ultra has been canceled pro",
+     "source": "GSMArena",
+     "zh": "Deals: Xiaomi 18 Pro and Pro Max, Oppo Find X10 discounted, Galaxy phones get cashback deals"
+    },
     {
      "title": "Google Search can edit your photos with AI — here’s how to use it",
      "link": "https://www.androidauthority.com/google-search-ai-photo-editing-3748154/",
@@ -2153,14 +2161,6 @@
      "zh": "Here’s how I’m keeping the new macOS 27.3 menu bar indicator hidden"
     },
     {
-     "title": "Redmi Turbo 6 Max may not be called that after all",
-     "link": "https://www.gsmarena.com/redmi_turbo_6_max_may_not_be_called_that_after_all-news-75989.php",
-     "pubDate": "Sat, 19 Dec 2026 17:09:02 +0100",
-     "summary": "The upcoming successor to the Redmi Turbo 5 Max, which launched in January, has had a bunch of details leaked so far, but now there's a possible twist. According to a new post from Digital Chat Station on Weibo, the phone may actually end up being called Redmi Turbo 6 Pro Max. That wouldn't be surpr",
-     "source": "GSMArena",
-     "zh": "Redmi Turbo 6 Max may not be called that after all"
-    },
-    {
      "title": "Abby’s 2026 Photo of the Year: The shot that showed me what I want to make",
      "link": "https://www.dpreview.com/opinion/abbys-photo-of-the-year-the-shot-that-showed-me-what-i-want-to-make/",
      "pubDate": "Sat, 19 Dec 2026 14:00:00 +0000",
@@ -2249,6 +2249,110 @@
    "total": 13,
    "items": [
     {
+     "title": "上单电机、接 CarPlay，蔚来这回“违背祖训”了",
+     "link": "https://wallstreetcn.com/articles/3788543",
+     "pubDate": "Sun, 20 Dec 2026 20:45:15 +0800",
+     "summary": "作者 | 周智宇 12月20日，蔚来创始人、董事长、CEO李斌在媒体沟通会上反复提到一个数字——18%。 这个数字说的是2026年10月整个30万元级以上轿车市场纯电车型的渗透率。李斌认为，这对蔚来而言是个极大的市场。“全新ET5T就是我们希望改变这一现状的一个宣言。”李斌说。 要从奔驰、宝马、奥迪手里争取到这批买家，蔚来先改了自己坚持多年的两条规矩。 12月19日晚，蔚来发布全新ET5T，主品牌首次推出单电机后驱车型。新车计划明年4月上旬开始交付，蔚来这次省去了公布预售价的环节，直接给出最终售价并开启预订。新车整车购买价27.88万元起，选择BaaS电池租用方案，车价17.08万元起，102",
+     "source": "华尔街见闻",
+     "zh": "上单电机、接 CarPlay，蔚来这回“违背祖训”了"
+    },
+    {
+     "title": "黄金牛市建立在“货币价值怀疑论”之上，只有“AI大幅提升生产力”和“美国整顿财政”才会击溃黄金",
+     "link": "https://wallstreetcn.com/articles/3788542",
+     "pubDate": "Sun, 20 Dec 2026 20:43:03 +0800",
+     "summary": "据追风交易台消息，德意志银行金属研究主管Daniel Ghali在12月18日发布的研报中认为，当前黄金牛市的底层逻辑是 货币价值正系统性遭受侵蚀 ，驱动力来自四个相互强化的结构性力量。 第一 ，疫情后美国国债熊市持续，机构投资者对黄金的配置需求因此上升。 第二 ，地缘政治分裂加剧，推动各国央行持续买入黄金作为储备资产。 第三 ，财富效应过度积累，零售投资者和家族办公室——尤其是亚洲地区——将黄金作为财富储藏手段。 第四 ，全球流动性扩张推高了金融资产的分母端估值。 报告认为，美联储即便面对通胀预期下行，仍维持紧缩政策，这已引发美元流动性收紧，实际收益率攀升至类似2007年的水平。大规模去杠杆",
+     "source": "华尔街见闻",
+     "zh": "黄金牛市建立在“货币价值怀疑论”之上，只有“AI大幅提升生产力”和“美国整顿财政”才会击溃黄金"
+    },
+    {
+     "title": "擎科生物科创板IPO更新披露招股书",
+     "link": "https://stock.eastmoney.com/news/11134,202612203959896177.html",
+     "pubDate": "Sun, 20 Dec 2026 20:42:04 +0800",
+     "summary": "北京商报讯 （记者董亮实习记者胡庆姝）近日，上交所官网显示，北京擎科生物科技股份有限公司（以下简称“擎科生物”）科创板IPO更新披露了招股书。 据了解，擎科生物是一家专注于 合成生物 学领域，以打造“世界伟大的基因工厂”为战略目标的国家级 专精特新 “小巨人”企业。擎科生物IPO于2026年6月30日获得受理，当年7月进入已问询阶段。 本次冲击上市，擎科生物拟募集资金为10.01亿元。 财务数据显示，今年上半年，擎科生物实现营业收入约为3.55亿元，对应实现归属净利润3901.88万元。 （文章来源：北京商报）",
+     "source": "东方财富股票",
+     "zh": "擎科生物科创板IPO更新披露招股书"
+    },
+    {
+     "title": "柳药集团副总裁唐贤荣离任",
+     "link": "https://finance.eastmoney.com/news/11219,202612203959896291.html",
+     "pubDate": "Sun, 20 Dec 2026 20:42:01 +0800",
+     "summary": "北京商报讯 （记者董亮实习记者胡庆姝）12月20日晚间， 柳药集团 （603368）披露公告称，公司董事会于2026年12月19日收到公司副总裁唐贤荣提交的书面辞任报告。唐贤荣因个人身体原因，申请辞去公司副总裁职务，其辞任报告自送达公司董事会之日起生效。 柳药集团 表示，唐贤荣的辞任不会对公司日常生产经营产生不利影响，其辞任后仍在公司担任其他职务。 （文章来源：北京商报）",
+     "source": "东方财富股票",
+     "zh": "柳药集团副总裁唐贤荣离任"
+    },
+    {
+     "title": "约9036万元挂了5天，交建股份子公司股权及债权首次“上架”遇冷：7228.82万元重新挂牌",
+     "link": "https://finance.eastmoney.com/news/11215,202612203959895539.html",
+     "pubDate": "Sun, 20 Dec 2026 20:35:29 +0800",
+     "summary": "12月20日晚间， 交建股份 （SH603815，股价3.65元）披露公告：公司及子公司在上海联合产权交易所公开挂牌转让安徽交建建筑工程有限责任公司（以下简称交建建筑）100%股权及公司对交建建筑的债权，12月14日至18日的首次挂牌价格为 9036.02万元 ；12月19日，公司收到上海联交所通知，公告期届满， 未征集到意向受让方 。 经经营管理层会议审议，公司决定调整挂牌价格后重新挂牌，调整后标的资产挂牌价为 7228.82万元 ，其中股权挂牌价仍为100元，债权挂牌价由9036.01万元降至7228.81万元，新挂牌公告期为12月21日至12月25日。 首次挂牌未征集到意向受让方 202",
+     "source": "东方财富股票",
+     "zh": "约9036万元挂了5天，交建股份子公司股权及债权首次“上架”遇冷：7228.82万元重新挂牌"
+    },
+    {
+     "title": "联检科技：入选工业和信息化部第八批产业技术基础公共服务平台",
+     "link": "https://finance.eastmoney.com/news/11215,202612203959895384.html",
+     "pubDate": "Sun, 20 Dec 2026 20:35:00 +0800",
+     "summary": "近日，工业和信息化部公布第八批产业技术基础公共服务平台名单（工信部科函〔2026〕443号），共53家单位入选，江苏2家。其中， 联检科技 （301115.SZ）入选，推荐单位为江苏省工业和信息化厅。 根据《产业技术基础公共服务平台管理办法》，这类平台面向工业和信息化重点领域，为技术研发到产业化全链条提供计量检测、标准验证与检测、质量可靠性试验检测、认证认可、产业信息、 知识产权 、技术成果转化等支撑服务，入选机构须业绩突出、公信度高、紧贴行业并具有示范带动作用，经省级主管部门推荐、专家评审和公示后公布。 联检科技 始创于1959年，已形成 新能源 与 汽车 、生命科学与消费品、工业与先进制造",
+     "source": "东方财富股票",
+     "zh": "联检科技：入选工业和信息化部第八批产业技术基础公共服务平台"
+    },
+    {
+     "title": "Congress passes sweeping overhaul of college sports",
+     "link": "https://seekingalpha.com/news/4684854-congress-passes-sweeping-overhaul-of-college-sports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 20 Dec 2026 07:32:21 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Congress passes sweeping overhaul of college sports"
+    },
+    {
+     "title": "湾财周报 | 人物 大手客抄底香港楼市；贾跃亭不造车了；顺丰同城向王自如致歉",
+     "link": "https://finance.eastmoney.com/news/11223,202612203959895766.html",
+     "pubDate": "Sun, 20 Dec 2026 20:30:41 +0800",
+     "summary": "头条 一出手就是9套房！大手客抄底香港楼市 今年以来，“企稳回暖”的香港楼市，涌入豪气冲天的买家。根据香港中原地产 大数据 统计，今年首11个月，录得 1034宗大手客 （指同一买家购入两套或以上）出手买新房，涉及2727个单位，总金额 267.98亿元 （单位：港元，下同）。买家大手笔买不停，香港楼市在上半年强势复苏。截至今年11月，一手私人住宅成交逾1.86万宗，2350亿元， 创5年新高 ；二手成交逾4.16万宗，3302.8亿元，宗数及金额亦创下5年新高。 11月成交中，有 27宗交易为买入3套以上 。最大手笔的一宗一口气买入SIERRA SEA 9套，涉资7590.9万元；另一宗买家",
+     "source": "东方财富股票",
+     "zh": "湾财周报 | 人物 大手客抄底香港楼市；贾跃亭不造车了；顺丰同城向王自如致歉"
+    },
+    {
+     "title": "飞18小时专程来上海，他们现场请AI“看病”，还想把中国AI带回家",
+     "link": "https://finance.eastmoney.com/news/11219,202612203959895893.html",
+     "pubDate": "Sun, 20 Dec 2026 20:30:33 +0800",
+     "summary": "“我想给孩子带一台AI玩具”“我想试试中国的AI健康助手”“我们也希望积极融入全球AI发展浪潮”…… 12月20日上午， 世界 人工智能 合作组织成员国参访代表来到上海徐汇滨江 ，走访 人工智能 产业一线。短短一上午，代表们近距离体验了多款中国AI产品，了解 人工智能 在医疗、 通信 、气象等领域的应用成效。 中国AI持续开源开放，也让代表们更加确信：人工智能不能成为“富国和富人的游戏”，而应该服务整个人类的文明进步。 AI创新成了日常礼物 走访第一站，代表们来到模速空间×ZPilot AI黑科技体验空间。琳琅满目的AI产品，大家一时间“走不动道”。 “操作非常简单。只要按照颜色提示按下按钮，",
+     "source": "东方财富股票",
+     "zh": "飞18小时专程来上海，他们现场请AI“看病”，还想把中国AI带回家"
+    },
+    {
+     "title": "New Berkshire buys push its Delta stake above 10%",
+     "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+     "pubDate": "Sun, 20 Dec 2026 12:30:21 GMT",
+     "summary": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
+     "source": "CNBC",
+     "zh": "New Berkshire buys push its Delta stake above 10%"
+    },
+    {
+     "title": "“2026中国房地产产品力TOP100”发布会在沪举行",
+     "link": "http://www.eeo.com.cn/2026/1220/1133882.shtml",
+     "pubDate": "Sun, 20 Dec 2026 20:26:21 +0800",
+     "summary": "本报讯 （记者 张文湘 见习记者 占健宇）日前，“现房时代产品价值重构——2026中国房地产产品力TOP100”发布会在上海举行。 发布会现场，《2026中国房地产企业产品力TOP100》《2026全国十大产品系》《2026全国十大作品》《中国好房子企业TOP10》《中国好房子作品TOP20》等年度榜单依次揭晓，同时发布好房子五大维度单项奖、全国潜力城市产品力特别奖等评选成果及相关白皮书。据悉，本次评选历经近两个月的数据筛选与调研...",
+     "source": "经济观察网",
+     "zh": "“2026中国房地产产品力TOP100”发布会在沪举行"
+    },
+    {
+     "title": "蔚来全新ET5T售价27.88万元起 瞄准30万元级家庭用车市场",
+     "link": "http://www.eeo.com.cn/2026/1220/1133881.shtml",
+     "pubDate": "Sun, 20 Dec 2026 20:26:17 +0800",
+     "summary": "本报讯 （记者刘钊） 12月19日晚，在武汉举行的2026蔚来日上，蔚来发布全新智能电动旅行车ET5T，整车售价27.88万元起，采用电池租用方式购车，售价17.08万元起。新车于当晚开启预订。 <img id=\"http://www.zqrb.cn/apipost/2026-12-20/02822daa-a55e-406a-b1c0-4226a34185eb.png\" src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/png/6174F224A41644306C78C33DB6676324.png\" alt=",
+     "source": "经济观察网",
+     "zh": "蔚来全新ET5T售价27.88万元起 瞄准30万元级家庭用车市场"
+    },
+    {
+     "title": "在湖光山色间畅享运动乐趣 “悦动山城”2026重庆龙水湖欢乐跑运动嘉年华举行",
+     "link": "http://www.eeo.com.cn/2026/1220/1133880.shtml",
+     "pubDate": "Sun, 20 Dec 2026 20:26:15 +0800",
+     "summary": "<img src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/BFB9E07A6C791F7E0E0487215A7E2AF1.jpg\" data-target=\"2134606034105933825\" data-origin=\"https://res.cqhlw.cn/contentcloud/1/ORIGINAL/MEDIA/PICTURE/2026/12/20/e45c830956354dccaf409c245ed31f0f_wh1024x683.jpg\" alt=\"“悦动山城”2026重庆龙水湖",
+     "source": "经济观察网",
+     "zh": "在湖光山色间畅享运动乐趣 “悦动山城”2026重庆龙水湖欢乐跑运动嘉年华举行"
+    },
+    {
      "title": "报道：OpenAI遭贷款方收紧融资条件，芯片抵押贷期限最短缩至三年",
      "link": "https://wallstreetcn.com/articles/3788540",
      "pubDate": "Sun, 20 Dec 2026 20:17:55 +0800",
@@ -2273,70 +2377,6 @@
      "zh": "AI模型Token迎“量价齐升”：闭源均价不到一月大涨35%，复杂AI任务拉升付费意愿"
     },
     {
-     "title": "*ST启环提示终止上市风险",
-     "link": "https://finance.eastmoney.com/news/11215,202612203959888670.html",
-     "pubDate": "Sun, 20 Dec 2026 19:54:26 +0800",
-     "summary": "北京商报讯 （记者马换换李佳雪）12月20日晚间， *ST启环 （000826）披露公告称，截至12月18日，公司股票收盘价格已连续十五个交易日均低于1元。若公司股票收盘价连续20个交易日低于1元，公司股票将被深交所终止上市交易。 *ST启环 表示，目前公司处于预重整阶段，截至公告披露日，公司仍未收到法院关于受理重整申请的相关法律文书。公司后续能否进入重整程序存在重大不确定性。 二级市场上，12月11日—18日这6个交易日， *ST启环 接连跌停，公司股价区间累计跌幅达45.83%。截至12月18日收盘，公司股价报0.39元/股，总市值5.559亿元。 （文章来源：北京商报）",
-     "source": "东方财富股票",
-     "zh": "*ST启环提示终止上市风险"
-    },
-    {
-     "title": "如何理解“两个更好统筹”",
-     "link": "https://finance.eastmoney.com/news/1352,202612203959889424.html",
-     "pubDate": "Sun, 20 Dec 2026 19:53:48 +0800",
-     "summary": "中央经济工作会议强调，“更好统筹国内国际两个大局，更好统筹发展和安全”。深刻理解和准确把握“两个更好统筹”的时代背景与战略要求，对于做好明年经济工作具有重要意义。 一年来，我国经济能稳健前行，是党中央高瞻远瞩、运筹帷幄，推动“两个更好统筹”的结果。今年我国出口保持较高增速，企业出海动力强劲，贸易和投资展现强大韧性，为实现全年经济目标任务创造了有利条件。 这得益于我国强化元首外交和战略引领，确立中美基于尊重、公平、对等的建设性战略稳定关系的新定位，加快推进高水平对外开放，以多边主义因应时代挑战。 今年全球能源市场剧烈波动，不少发达国家民众深受通货膨胀之苦，部分发展中国家原油储备告急，我国不仅保持",
-     "source": "东方财富股票",
-     "zh": "如何理解“两个更好统筹”"
-    },
-    {
-     "title": "博实股份：参股公司思哲睿撤回首次公开发行股票并在科创板上市申请文件",
-     "link": "https://finance.eastmoney.com/news/11134,202612203959888346.html",
-     "pubDate": "Sun, 20 Dec 2026 19:51:30 +0800",
-     "summary": "上证报中国证券网讯（记者潘建樑） 博实股份 晚间公告，近日，公司参股公司哈尔滨思哲睿智能 医疗设备 股份有限公司（以下简称“思哲睿”）向上海证券交易所申请撤回首次公开发行股票并在科创板上市申请文件，目前项目审核状态已显示为“终止注册”。 公司表示：截至本公告披露日，公司持有思哲睿 13.43%的股权。本次思哲睿申请撤回首次公开发行股票并在科创板上市申请文件，不会对公司生产经营等造成重大不利影响。敬请广大投资者注意投资风险。 （文章来源：上海证券报·中国证券网）",
-     "source": "东方财富股票",
-     "zh": "博实股份：参股公司思哲睿撤回首次公开发行股票并在科创板上市申请文件"
-    },
-    {
-     "title": "德展健康急性缺血性脑卒中注射液获批开展临床试验 创新药转型再落一子",
-     "link": "https://finance.eastmoney.com/news/11215,202612203959888580.html",
-     "pubDate": "Sun, 20 Dec 2026 19:50:53 +0800",
-     "summary": "12月18日晚间， 德展健康 (000813)披露公告称，全资子公司北京红惠新医药科技有限公司于近日收到国家药品监督管理局核准签发的《药物临床试验批准通知书》，同意其自主研发的 化学1类 创新药 WYY026B注射液 开展临床试验，该药品适应症为急性缺血性脑卒中。 资料显示， 德展健康 主要从事心脑血管药物的研发、生产和销售，核心产品阿托伐他汀钙片“阿乐”及氨氯地平阿托伐他汀钙片“尼乐”均为国内首仿。近年来，公司持续向“药品+医疗+健康”的业务格局转型。在研发端，公司已建成红惠新、德义制药、汉肽生物、嘉林药研所 四大研发平台 ，聚焦心脑血管、神经系统、抗肿瘤及代谢性疾病领域，拥有约190名专职",
-     "source": "东方财富股票",
-     "zh": "德展健康急性缺血性脑卒中注射液获批开展临床试验 创新药转型再落一子"
-    },
-    {
-     "title": "韩国人把20块的红薯干买成伴手礼，薛记炒货有门店一天烤200多斤红薯",
-     "link": "https://finance.eastmoney.com/news/1373,202612203959889747.html",
-     "pubDate": "Sun, 20 Dec 2026 19:50:20 +0800",
-     "summary": "蓝鲸新闻12月20日讯（记者汤诗韵） 薛记炒货再一次被流量眷顾。 近期，关于韩国游客把薛记炒货红薯干买成入境游伴手礼的讨论持续升温。不少韩国网友在社媒上晒照夸赞该款产品好吃，#薛记炒货被韩国人包围了#一度登上热搜。 发展到目前，韩国网友已经自发整理出国内多家炒货店红薯干的价格、口感、甜度等排名。而这波潮流又反响安利到国内消费者，热度最终流向了薛记们。 36.8元/斤的红薯干怎么成为了伴手礼？有门店一天烤超200斤红薯 红薯干本来就是薛记的招牌产品之一，此前就曾多店断货。韩国网红打卡风潮下，有报道称部分门店已经增加韩语标识，红薯干再度迎来热销。 社交媒体上，不乏网友称门店现货售罄，一群顾客和几个",
-     "source": "东方财富股票",
-     "zh": "韩国人把20块的红薯干买成伴手礼，薛记炒货有门店一天烤200多斤红薯"
-    },
-    {
-     "title": "广田集团：控股股东拟增持1.33亿元至2.66亿元公司股份",
-     "link": "https://finance.eastmoney.com/news/11215,202612203959888458.html",
-     "pubDate": "Sun, 20 Dec 2026 19:50:04 +0800",
-     "summary": "上证智讯 12月20日， 广田集团 发布公告称，公司控股股东深圳市特区建工集团有限公司（以下简称“特区建工集团”）基于对公司未来发展前景的信心以及长期投资价值的认可，计划自公告披露之日起6个月内，以集中竞价方式增持公司股份，本次计划增持金额不低于1.33亿元，不高于2.66亿元。本次 增持计划 不设定价格区间，将根据资本市场整体情况、二级市场交易情况及公司股票价格波动情况择机实施。 本次增持前，特区建工集团持有公司股份约8.25亿股，占公司总股本的22%。特区建工集团承诺在实施期限内完成本次 增持计划 ，承诺在增持期间及法定期限内不减持公司股份。公告显示，本次 增持计划 可能存在因窗口期、证券",
-     "source": "东方财富股票",
-     "zh": "广田集团：控股股东拟增持1.33亿元至2.66亿元公司股份"
-    },
-    {
-     "title": "12月20日晚间沪深上市公司重大事项公告最新快递",
-     "link": "https://finance.eastmoney.com/news/1345,202612203959881727.html",
-     "pubDate": "Sun, 20 Dec 2026 19:30:17 +0800",
-     "summary": "沪深两市多家上市公司12月20日晚间发布公司公告，以下为重要公告汇总。 【品大事】 广大特材 ：实控人徐卫明因涉嫌内幕交易案被取保候审 广大特材 公告，公司于12月19日收到公司实际控制人之一、董事长兼总经理徐卫明通知，徐卫明因涉嫌内幕交易案，根据相关规定，常州市公安局对徐卫明出具了《取保候审决定书》，期限自12月18日起算。截至目前，徐卫明能够正常履职，公司日常经营运作正常，各项工作有序开展，公司及子公司各项生产经营情况正常。公司控制权未发生变化。 豪悦护理 ：拟8300万元收购印尼大王资产 豪悦护理 公告，公司全资子公司海南佰俪安联合公司拟在印度尼西亚设立全资子公司佰俪安护理用品印度尼西亚",
-     "source": "东方财富资讯",
-     "zh": "12月20日晚间沪深上市公司重大事项公告最新快递"
-    },
-    {
-     "title": "未来增长受到质疑 OpenAI贷款方要求缩短贷款融资合同期限",
-     "link": "https://finance.eastmoney.com/news/1345,202612203959876681.html",
-     "pubDate": "Sun, 20 Dec 2026 19:15:04 +0800",
-     "summary": "随着市场对OpenAI偿债能力的担忧日益加剧，贷款机构正在提高融资门槛，这使得该公司在为算力投资进行融资时变得更加困难。 知情人士透露，OpenAI在寻求以芯片作为抵押获得融资时，面临贷款机构提出的更高要求，包括缩短贷款融资合同期限。 在近期的融资谈判中，贷款机构要求将合同期限从通常的5年缩短至最短3年。这凸显出一个趋势：投资者正更加审慎地评估与之开展业务的各家公司的财务状况，这可能导致头部AI实验室之间的增长速度出现分化。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "未来增长受到质疑 OpenAI贷款方要求缩短贷款融资合同期限"
-    },
-    {
      "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
      "link": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
      "pubDate": "Sun, 20 Dec 2026 11:00:01 GMT",
@@ -2353,36 +2393,12 @@
      "zh": "“聚光成谷”核聚变能产业专场活动在安徽省合肥市举行"
     },
     {
-     "title": "9000亿龙头宁德时代 资金净卖出第一",
-     "link": "https://stock.eastmoney.com/news/11134,202612203959876145.html",
-     "pubDate": "Sun, 20 Dec 2026 18:52:09 +0800",
-     "summary": "近一周（12月11日至17日），A股融资余额窄幅震荡，最新值为 22039.83亿元 。融资资金呈现小幅净偿还态势，金额合计9.18亿元。 融资净偿还方面， 电子 、 计算机 、 有色金属 净偿还额在10亿元以上，依次为15.57亿元、14.61亿元、10.86亿元；融资净买入方面， 非银金融 净买入额居首，为15.76亿元 。 融资资金加码非银板块龙头 个股方面，49股融资净买入额超过1亿元。 中国平安 、 华泰证券 、 五洲新春 、 瑞芯微 、 恒瑞医药 排名前五 ，净买入额均超过3亿元，依次为5.74亿元、4.35亿元、3.87亿元、3.49亿元、3.16亿元。 近期， 中国平安 在互动",
-     "source": "东方财富资讯",
-     "zh": "9000亿龙头宁德时代 资金净卖出第一"
-    },
-    {
-     "title": "东吴证券：“内需牛”和“AI应用牛”——2027年A股投资策略展望",
-     "link": "https://finance.eastmoney.com/news/1345,202612203959872445.html",
-     "pubDate": "Sun, 20 Dec 2026 18:30:18 +0800",
-     "summary": "2 02 7年 A 股市场的超额收益依然来自于对大类风格的把握。全年来看，成长风格表现可能均受到流动性周期和业绩增速下行的压制，而具备“三低”（估值低、预期低、仓位低）特征的内需板块将成为全年最重要的胜负手，此外，较少的成长结构性机会可能来自于 AI 应用和国产算力。 2019年以来，投资者的超额收益的最大解释变量是风格周期，特别是“成长-价值”风格的轮动周期，核心逻辑来自于宏观场景变化：内外部宏观/流动性周期的波动性和中枢差异的切换。 成长风格核心定价取决于全球流动性和产业周期，前者（全球流动性周期）具有风格择时的领先性。广义价值风格（红利、内需）更加受到国内长债利率走势斜率以及内需政策的影",
-     "source": "东方财富资讯",
-     "zh": "东吴证券：“内需牛”和“AI应用牛”——2027年A股投资策略展望"
-    },
-    {
      "title": "3万亿量化的“敦刻尔克”",
      "link": "https://wallstreetcn.com/articles/3788538",
      "pubDate": "Sun, 20 Dec 2026 18:06:34 +0800",
      "summary": "量化机构在过去半年内，经历了多年未见的“净值撤退”。 来自渠道的信息显示，场内量化私募产品在今年3~4季度普遍遭遇罕见回撤。大量产品的回撤幅度达到20%~30%以上的幅度： 从最头部的幻方、世纪前沿到准一线的鸣石、平方和、龙旗，再到百亿以上的稳博、蒙玺、念觉，大部分量化机构都有产品落入收益漩涡中。 曾经被寄予“稳赚”厚望的量化策略，开始露出业绩 “软肋”。这是偶然的\"跌倒\"，还是行业的”阿喀琉斯之踵”？是算法探索仍有空间，还是不可回避的羊群效应？“跌倒”过的量化产品又将往何处去？ 一切都引人省思...... 两波下跌造就“超预期”回落 2026年的量化产品“滑铁卢”，可以分为两波，第一波在7月",
      "source": "华尔街见闻",
      "zh": "3万亿量化的“敦刻尔克”"
-    },
-    {
-     "title": "十大机构论市：横盘之后 市场将如何选择方向？",
-     "link": "https://finance.eastmoney.com/news/1345,202612203959871785.html",
-     "pubDate": "Sun, 20 Dec 2026 18:00:41 +0800",
-     "summary": "本周沪指下跌0.26%，深证成指上涨0.36%，创业板指上涨0.93%。下周A股将如何运行？我们汇总了各大机构的最新投资策略，供投资者参考。 中泰策略：横盘之后 市场将如何选择方向？ 我们判断，岁末年初之际，A股整体及科技股仍具备阶段性反弹机会。12月14日至18日，沪深300ETF连续五个交易日获净申购，支撑大盘。 甲骨文 财报27Q2营收改善、前期现金压力有望缓解，叠加美国商务部长听证会表态及MATCH相关条款审议受阻，三项因素阶段性缓解了市场对AI监管和信用风险的短期担忧，海外科技股的反弹有望延续。岁末年初，海外风险进入阶段性“空窗期”，A股整体与科技股仍处于反弹窗口内。但需注意，明年1",
-     "source": "东方财富资讯",
-     "zh": "十大机构论市：横盘之后 市场将如何选择方向？"
     },
     {
      "title": "从“不走寻常路”到退市风险，“A股休闲服饰第一股”美特斯邦威何以至此",
@@ -2401,36 +2417,12 @@
      "zh": "今年几无可能通过了！刚刚，美国参议院未通过国防授权法（NDAA）投票，打破65年传统"
     },
     {
-     "title": "调查：订单转了四手 谁在分走网约车司机的钱？",
-     "link": "https://stock.eastmoney.com/news/11231,202612203959863261.html",
-     "pubDate": "Sun, 20 Dec 2026 16:41:00 +0800",
-     "summary": "【编者按】流量入口撮合运力，乘客更快叫到车，平台运营更轻， 网约车 聚合模式曾被视为效率样本。如今，它的另一面正显露出来：订单在多个平台间层层转派，抽成沿链条逐层叠加，低价排序把运价压向成本线。司机感受到的不再是“多劳多得”，而是越跑越久、越赚越少。 《科创板日报》近日在上海、北京、杭州等多地采访，十多位 网约车 从业者还原聚合模式下的行业真实生态。出行效率的提升，不应以从业者的合理收入为代价。 《科创板日报》12月20日讯（记者田野、王耐、李佳怡、李明明、黄心怡） 凌晨五点半，上海西郊“驿路有我”停车场还浸在夜色里。 网约车 司机王师傅拉开车门，把三部手机依次架上挡风玻璃前的支架。高德、滴滴",
-     "source": "东方财富资讯",
-     "zh": "调查：订单转了四手 谁在分走网约车司机的钱？"
-    },
-    {
      "title": "经济观察报《我们的四分之一世纪》入选“2026经济媒体融合报道典型案例”",
      "link": "http://www.eeo.com.cn/2026/1220/1133632.shtml",
      "pubDate": "Sun, 20 Dec 2026 16:24:59 +0800",
      "summary": "该系列报道通过数十位时代亲历者的故事，绘就出一幅属于这段岁月的集体记忆图谱，让读者在具体人物的命运与选择中感知“四分之一世纪”的真实温度，也折射了中国二十五年经济发展的巨大成就。",
      "source": "经济观察网",
      "zh": "经济观察报《我们的四分之一世纪》入选“2026经济媒体融合报道典型案例”"
-    },
-    {
-     "title": "美联储暂停加息暂缓危机？野村：2027是“风暴前的平静”，2028是“科技、货币和政治三重周期夹击的完美风暴”",
-     "link": "https://wallstreetcn.com/articles/3788530",
-     "pubDate": "Sun, 20 Dec 2026 16:18:32 +0800",
-     "summary": "野村证券策略师Naka Matsuzawa在12月18日发布的宏观策略周报中对2027年全球投资环境给出的概括是“大风暴前的平静”。该行认为，2027年中期前后市场会进入一段相对温和的“金发姑娘”状态，市场环境相对温和。真正的大风暴预计出现在2028年，科技周期、货币政策与信贷周期、政治周期三股力量同时转向、共同削弱经济，构成一场“完美风暴”。 “这里的风暴，指的是科技周期、货币政策与信贷周期、政治周期三者同时削弱经济的一场完美风暴。” 报告同时提出，美联储若在2027年初暂停加息，可能避免信贷危机立即发生，并令始于2020年的本轮信贷扩张再延续约一年至一年半。报告同时提示，若主要央行在202",
-     "source": "华尔街见闻",
-     "zh": "美联储暂停加息暂缓危机？野村：2027是“风暴前的平静”，2028是“科技、货币和政治三重周期夹击的完美风暴”"
-    },
-    {
-     "title": "付鹏：明年年中将是AI盈利生死线，一旦三季度美国经济放缓，全球将进入“比烂”游戏｜Alpha峰会",
-     "link": "https://wallstreetcn.com/articles/3788532",
-     "pubDate": "Sun, 20 Dec 2026 15:56:11 +0800",
-     "summary": "12月19日，在华尔街见闻与中欧国际工商学院联合主办的「Alpha峰会」上，著名经济学家付鹏发表了题为《AI时代的全球资产周期》的演讲。 他认为，2026年全球资本市场完成了从宏观流动性、中观产业到微观结构的教科书式切换： 随着互联网巨头自由现金流转负并开始债权、股权融资，AI投资已正式结束一级市场风投逻辑的上半场，转入二级市场追问投资回报率（ROI）的下半场。资本市场最多等到2027年年中，若届时AI应用层仍无法证明商业模式的可持续性，对资本开支的质疑将演变为“AI是泡沫”乃至预算削减。 对照中国2000—2015年的固定资产投资周期，他预计2027年市场最优场景并非“降息宽松+AI跑通”，",
-     "source": "华尔街见闻",
-     "zh": "付鹏：明年年中将是AI盈利生死线，一旦三季度美国经济放缓，全球将进入“比烂”游戏｜Alpha峰会"
     },
     {
      "title": "Foie gras, turkey and politics: France gears up for divisive Christmas",
@@ -2487,6 +2479,14 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Key deals this week: Endeavour Silver, CGI, AstraZeneca, GSK, and more"
+    },
+    {
+     "title": "Senate passes farm bill allowing year-round E15 gasoline; Trump says he will sign",
+     "link": "https://seekingalpha.com/news/4684807-senate-passes-farm-bill-allowing-year-round-e15-gasoline-trump-says-he-will-sign?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 19 Dec 2026 20:25:49 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Senate passes farm bill allowing year-round E15 gasoline; Trump says he will sign"
     }
    ]
   },

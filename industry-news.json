@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/20 17:31:56",
+ "generated_at": "2026/12/20 17:52:03",
  "recent_days": 7,
  "industries": [
   {
@@ -257,6 +257,14 @@
    "total": 9,
    "items": [
     {
+     "title": "What does Trump's 'made in China' remark expose about US chip export policy?",
+     "link": "https://www.digitimes.com/news/a20261220VL201/policy-chips-taiwan-donald-trump-entity-list.html",
+     "pubDate": "Sun, 20 Dec 2026 09:27:56 GMT",
+     "summary": "President Donald Trump's description of Taiwan-made chips as \"made in China\" exposes a split in US export policy: Congress is writing anti-diversion rules into law, while the White House treats chip access as a bargaining chip with Beijing. Which track prevails will shape how tightly controls are en",
+     "source": "DIGITIMES",
+     "zh": "What does Trump's 'made in China' remark expose about US chip export policy?"
+    },
+    {
      "title": "Kingwaytek eyes 2027 autonomous driving commercialization as new profit driver",
      "link": "https://www.digitimes.com/news/a20261218PD222/autonomous-driving-online-kingwaytek-2027-profit.html",
      "pubDate": "Sun, 20 Dec 2026 00:43:44 GMT",
@@ -295,14 +303,6 @@
      "summary": "Japanese semiconductor materials suppliers are expanding production of wafer-processing tapes and insulating materials as increasingly complex artificial intelligence (AI) chips drive demand for advanced packaging, with additional capacity scheduled to come online in 2027 and 2028.",
      "source": "DIGITIMES",
      "zh": "Japan's chip materials suppliers boost capacity for AI packaging"
-    },
-    {
-     "title": "Apple teams up with Micron on US-made memory in a supply chain move with double significance",
-     "link": "https://www.digitimes.com/news/a20261218PD236/apple-micron-supply-chain-partnership-5g.html",
-     "pubDate": "Sat, 19 Dec 2026 16:10:00 GMT",
-     "summary": "Micron Technology and Apple are expanding their strategic partnership. Apple will make a direct financial commitment of about US$8.5 billion to buy low-power memory made at Micron's plant in Manassas, Virginia, for use with Apple's in-house 5G cellular modem chips. The deal supports Apple's policy o",
-     "source": "DIGITIMES",
-     "zh": "Apple teams up with Micron on US-made memory in a supply chain move with double significance"
     },
     {
      "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
@@ -1297,6 +1297,14 @@
    "total": 6,
    "items": [
     {
+     "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+     "pubDate": "Sun, 20 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets"
+    },
+    {
      "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
      "pubDate": "Sun, 20 Dec 2026 05:00:00 +0000",
@@ -1361,12 +1369,52 @@
      "zh": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A"
     },
     {
+     "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+     "pubDate": "Sat, 19 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 19 – Pinhole Panorama Solargraph"
+    },
+    {
+     "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+     "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+     "pubDate": "Sat, 19 Dec 2026 03:21:02 +0000",
+     "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and lan",
+     "source": "NASA",
+     "zh": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data"
+    },
+    {
+     "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+     "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+     "pubDate": "Fri, 18 Dec 2026 23:22:21 +0000",
+     "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space",
+     "source": "NASA",
+     "zh": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released"
+    },
+    {
      "title": "SpaceX launches Amazon Leo satellites from Florida",
      "link": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
      "pubDate": "Fri, 18 Dec 2026 22:46:37 +0000",
      "summary": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station occurred at 6:18 a.m. EST (1118 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches Amazon Leo satellites from Florida"
+    },
+    {
+     "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+     "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+     "pubDate": "Fri, 18 Dec 2026 20:21:49 +0000",
+     "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies ",
+     "source": "NASA",
+     "zh": "NASA-Supported Mission to Test Cryogenic Propellant Technologies"
+    },
+    {
+     "title": "NASA Takes Quantum Communications to Skies",
+     "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+     "pubDate": "Fri, 18 Dec 2026 19:22:10 +0000",
+     "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an init",
+     "source": "NASA",
+     "zh": "NASA Takes Quantum Communications to Skies"
     },
     {
      "title": "LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’",
@@ -1487,54 +1535,6 @@
      "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […] The post MVPCU: The Game-Changing Centra",
      "source": "SpaceNews",
      "zh": "MVPCU: The Game-Changing Centralized Power Conditioning Unit"
-    },
-    {
-     "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
-     "link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
-     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
-     "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
-     "source": "SpaceNews",
-     "zh": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities"
-    },
-    {
-     "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
-     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
-     "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
-    },
-    {
-     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
-     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
-     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
-    },
-    {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "pubDate": "Mon, 14 Dec 2026 22:58:33 +0000",
-     "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week"
-    },
-    {
-     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
-     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
-    },
-    {
-     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
-     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
-     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
     }
    ]
   },
@@ -1753,6 +1753,62 @@
    "total": 18,
    "items": [
     {
+     "title": "“教室里全是中国人”：英国大学的“中国班”，揭开英政府最尴尬的一笔账",
+     "link": "https://www.huxiu.com/article/4915086.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 17:41:46 +0800",
+     "summary": "本文来自微信公众号： 文化纵横 ，编译：鲁方裕，作者：鲁方裕(译) 【导读】在英国，有些研究生项目的教室里，几乎看不到别国同学。《金融时报》发现，约20门研究生项目的中国学生占比超过九成，2024-25学年更有8个项目清一色是中国面孔。与此同时，英国智库HEPI算了另一笔账：2024/25学年入学的40.45万名国际学生，将为英国带来404亿英镑的净经济收益，平均每10人就是100万英镑，效益成本比达9.7比1。 一边是被戏称为“水硕”的一年制项目、扎堆的同胞和“很无聊”的课堂；一边是大学账本上离不开的学费收入，以及收紧的签证和可能出台的征费政策。当留学既是一门生意，也是一场选择，值得思考的是",
+     "source": "虎嗅",
+     "zh": "“教室里全是中国人”：英国大学的“中国班”，揭开英政府最尴尬的一笔账"
+    },
+    {
+     "title": "加速，超级加速，一直到精神分裂",
+     "link": "https://www.huxiu.com/article/4915002.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 17:36:00 +0800",
+     "summary": "本文来自微信公众号： 肖小跑 ，作者：肖小跑，头图来自：AI生成 昨天Elad Gil （投资人） 的雄文&ldquo;AI 10X acceleration in 2027&rdquo; （2027 AI 10倍加速） 引起了很多人注意。 我估计大部分 （普通） 人看完之后，别的可能记不太住，但应该会被这几个数字搞得很不舒服： 99%的人把AI当聊天框，1%的人变成AI原生群体，0.0001%的人可触达最前沿模型，在实验室里看到大部分人类看不到的世界 （意思是整个人类加速分层） ； 最前沿实验室比湾区领先半年，湾区比其他科技行业领先半年，整个科技行业比世界领先一年 （意思是整个世界还得努力加",
+     "source": "虎嗅",
+     "zh": "加速，超级加速，一直到精神分裂"
+    },
+    {
+     "title": "一家服装公司，创下25年投资不败神话",
+     "link": "https://www.huxiu.com/article/4915085.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 17:31:16 +0800",
+     "summary": "本文来自微信公众号： 格隆汇APP ，作者：远禾 数据支持|勾股大数据（www.gogudata.com） 在A股，有不少公司都有涉及炒股或投资做为副业之一，但真正能多年来投资收益每年为正的公司，却少之又少。 以服装品牌为核心主营的服装公司——雅戈尔，就是其中一家。 2026年，在服装消费整体承压的大环境里，这家投资收益连续25年为正的服装公司，股价却在近期创下了近十几年来的历史新高。 它是如何做到的？ 01 尽管一直被指责不务正业，但过去几年，雅戈尔一直在努力回归时尚主业。 2024年，公司以74亿元收购银泰商业99%股权，拿下64家核心商圈门店和超过4000万数字化会员，还以约2亿欧元收购",
+     "source": "虎嗅",
+     "zh": "一家服装公司，创下25年投资不败神话"
+    },
+    {
+     "title": "订单转了四手，谁在分走网约车司机的钱？",
+     "link": "https://www.huxiu.com/article/4915084.html?f=rss",
+     "pubDate": "Sun, 20 Dec 2026 17:26:50 +0800",
+     "summary": "本文来自微信公众号： 财联社 ，作者：王耐 【编者按】流量入口撮合运力，乘客更快叫到车，平台运营更轻，网约车聚合模式曾被视为效率样本。如今，它的另一面正显露出来：订单在多个平台间层层转派，抽成沿链条逐层叠加，低价排序把运价压向成本线。司机感受到的不再是“多劳多得”，而是越跑越久、越赚越少。 《科创板日报》近日在上海、北京、杭州等多地采访，十多位网约车从业者还原聚合模式下的行业真实生态。出行效率的提升，不应以从业者的合理收入为代价。 《科创板日报》12月20日讯（记者田野、王耐、李佳怡、李明明、黄心怡）凌晨五点半，上海西郊“驿路有我”停车场还浸在夜色里。网约车司机王师傅拉开车门，把三部手机依次架",
+     "source": "虎嗅",
+     "zh": "订单转了四手，谁在分走网约车司机的钱？"
+    },
+    {
+     "title": "联想拯救者 ×《鸣潮》联名 Y700 无极平板、Y7000X 笔记本外观公布，预计明年 1 月初开售",
+     "link": "https://www.ithome.com/1/044/783.htm",
+     "pubDate": "Sun, 20 Dec 2026 09:26:42 GMT",
+     "summary": "IT之家 12 月 20 日消息，联想拯救者今日宣布，鸣潮 × 联想拯救者联名产品即将上线， 预计将于 2027 年 1 月初开售 。 在官方预热视频中，联名平板（Y700 无极）、笔记本（Y7000X）外观正式公布。 IT之家注意到，联名平板电脑的背面和笔记本电脑的 A 面以“心月狐”狐狸纹样装饰，平板电脑拥有定制充电动画、壁纸、App 图标等，笔记本电脑则配备主题键帽。 相关阅读： 《 联想拯救者 ×〈鸣潮〉心月狐定制版实物亮相，包含平板电脑与笔记本电脑 》 《 首发 4999 元起：联想拯救者 Y700 无极小平板发布，8.4 寸 OLED 屏幕、第五代骁龙 8 至尊领先版 》 《 联想",
+     "source": "IT之家",
+     "zh": "联想拯救者 ×《鸣潮》联名 Y700 无极平板、Y7000X 笔记本外观公布，预计明年 1 月初开售"
+    },
+    {
+     "title": "任天堂新专利曝光：用神经网络无损压缩游戏数据，有望缓解卡带成本压力",
+     "link": "https://www.ithome.com/1/044/781.htm",
+     "pubDate": "Sun, 20 Dec 2026 09:26:05 GMT",
+     "summary": "IT之家 12 月 20 日消息，据科技媒体 TechPower Up 今天报道，美国专利商标局（USPTO）近日公布一份任天堂的专利申请。这份文件描述了一种神经网络无损压缩方法， 为游戏中的每个文件或数据块单独训练小型专用神经网络 。 据介绍，该神经网络会逐个预测未来出现的字节，再由熵编码器记录预测值与实际值之间的偏差。然后解码器根据已储存的权重重建相同模型，一字不差地还原初始数据。 任天堂的这份专利并没有详细描述真实技术流程，但其核心原理在于： 借助微型模型（1KB-40KB 之间）压缩游戏数据 ， 进而将较大的数据压缩进容量较小的卡带 。 此前曾有传闻称，发行商每采购一张 64GB 容量",
+     "source": "IT之家",
+     "zh": "任天堂新专利曝光：用神经网络无损压缩游戏数据，有望缓解卡带成本压力"
+    },
+    {
+     "title": "比亚迪仰望 U8L 推送 OTA 升级：AI 智能体「迪迪虾」上线，新增哨兵风险分析等功能",
+     "link": "https://www.ithome.com/1/044/780.htm",
+     "pubDate": "Sun, 20 Dec 2026 09:19:57 GMT",
+     "summary": "IT之家 12 月 20 日消息，12 月 18 日，比亚迪仰望汽车官方微博宣布，仰望 U8L 鼎藏版、鼎世版 2026 款、鼎世版 2025 款推送全域 OTA 升级，AI 超级智能体「迪迪虾」随本次升级上线。 IT之家从官方公布信息获悉，「迪迪虾」覆盖导航、音视频、车控、车设、车书等智能体，可识别模糊语义与复杂意图。官方海报列出的功能如下： 人设：三重性格、三款音色、两类回复风格可选；目前音色仅适用于百科查询、闲聊对话场景，导航、车控等场景暂不支持； 技能：推荐技能、场景模式、智慧物联多维度协同，支持自定义创建“我的技能”，其中推荐技能为原快捷指令 App； 记忆：声纹注册识别专属身份，记",
+     "source": "IT之家",
+     "zh": "比亚迪仰望 U8L 推送 OTA 升级：AI 智能体「迪迪虾」上线，新增哨兵风险分析等功能"
+    },
+    {
      "title": "尚未完成的世界",
      "link": "https://www.huxiu.com/article/4915028.html?f=rss",
      "pubDate": "Sun, 20 Dec 2026 17:15:19 +0800",
@@ -1775,22 +1831,6 @@
      "summary": "IT之家 12 月 20 日消息，据韩国经济新闻报道，当地时间 12 月 17 日，SK 海力士首席执行官郭鲁正在一场面向员工的内部在线活动表示：“尽管近期 DRAM 和 NAND 闪存的现货价格有所下滑，但我们的合约价格并未受到影响。” 他解释称，虽然现货价格出现小幅回落， 但公司包含长期供货协议（LTA）在内的固定交易价格（合约价格）基本保持不变 。 在半导体市场上，通用型 DRAM 的现货价格一直在稳步下跌。市场研究机构 DRAMeXchange 数据显示，17 日，标准 DRAM 产品（DDR4 8Gb 1Gx8）的平均现货价格为 39.36 美元 （IT之家注：现汇率约合 264.2",
      "source": "IT之家",
      "zh": "DRAM、NAND 现货价下跌，SK 海力士 CEO 郭鲁正称合约价基本未变"
-    },
-    {
-     "title": "宇树供应商要IPO了",
-     "link": "https://www.huxiu.com/article/4915081.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 17:05:12 +0800",
-     "summary": "本文来自微信公众号： 投资界 ，作者：吴琼 上市竞赛。 报道/投资界PEdaily 英伟达看上的灵巧手，要IPO了。 据彭博社报道，灵巧手厂商舞肌已以保密形式向港交所递交上市文件。至此，这个鲜少进入公众视野的具身团队浮出水面。 公司掌门人是95后海归潘韫哲——从美国伊利诺伊大学毕业归国后，他于2019年成立舞肌。起初，团队聚焦电机技术；直到2023年，具身智能浪潮席卷，潘韫哲决定聚焦灵巧手。 2024年底，潘韫哲带领团队搬到深圳。依托当地完善的产业链配套，舞肌产品飞速迭代。今年6月，舞肌Wuji Hand 2在ICRA 2026上一炮而红，英伟达、宇树等机器人本体搭载的，都是这款产品。 七年时",
-     "source": "虎嗅",
-     "zh": "宇树供应商要IPO了"
-    },
-    {
-     "title": "订单转了四手，谁在分走网约车司机的钱？",
-     "link": "https://www.huxiu.com/article/4915080.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 17:00:33 +0800",
-     "summary": "本文来自微信公众号： 科创板日报 ，作者：科创板日报，原文标题：《订单转了四手，谁在分走网约车司机的钱？|记者调查》 凌晨五点半，上海西郊“驿路有我”停车场还浸在夜色里。网约车司机王师傅拉开车门，把三部手机依次架上挡风玻璃前的支架。高德、滴滴、阳光、享道、花小猪、美团……七八个接单APP同时亮起。提示音此起彼伏，映着还没苏醒的城市道路。 他嘴里呵出白气，搓了搓冻得发僵的手，启动引擎，屏幕上跳动的“特惠”、“一口价”字样。 “不是我想开这么多软件，单跑一个平台，根本赚不到钱。”他深吸一口，语速很快，“以前靠力气吃饭，多劳多得；现在不行，算法说了算。” 王师傅的话语折射出一个更为现实的行业现象。交",
-     "source": "虎嗅",
-     "zh": "订单转了四手，谁在分走网约车司机的钱？"
     },
     {
      "title": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？",
@@ -1817,30 +1857,6 @@
      "zh": "路虎揽胜运动 20 周年版上市：全国限量 300 台，官方指导价 101.6 万元"
     },
     {
-     "title": "谁抄在了日本过去30年的最底部",
-     "link": "https://www.huxiu.com/article/4915055.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 17:00:00 +0800",
-     "summary": "本文来自微信公众号： 分析师Boden ，作者：分析师Boden，头图来自：AI生成 即使放在日本失落的三十年里，1995年也堪称至暗。 年初，日本股市结束了长达2年的小牛市，日经指数仅三个月就下跌20%，随后击穿15000点生死线，创30个月新低。自1992年开始，被寄予厚望的大救市，终究没能把资产价格重新托回泡沫时期。 同一年，阪神大地震重创京阪神都市群，日本前六大城市中有三座遭到冲击，10万亿日元的经济损失与巨额的地产保险赔付，让刚刚有所修复的房地产市场，进一步下坠。 房股双杀下，社会情绪空前不安，年底的&ldquo;年度汉字&rdquo;评选中，海量选票投给了&ldquo;震&rdqu",
-     "source": "虎嗅",
-     "zh": "谁抄在了日本过去30年的最底部"
-    },
-    {
-     "title": "全国首列锂电池通用集装箱专列从宁德驶出，经厦门海运发往德国",
-     "link": "https://www.ithome.com/1/044/776.htm",
-     "pubDate": "Sun, 20 Dec 2026 08:52:23 GMT",
-     "summary": "IT之家 12 月 20 日消息，中国铁路南昌局集团有限公司今日宣布，12 月 20 日，一列装载 20 个锂电池通用集装箱的专列从福建宁德陆港铁路专用线驶出，前往厦门远海码头铁路专用线经海运发往德国。 官方表示，这是 全国首列锂电池通用集装箱专列 ，标志着全国锂电池通用集装箱铁路运输实现 历史性突破 。 通用集装箱作为国内多式联运的主流箱型，保有量大、调配灵活，适配全国大多数铁路货场与港口码头的作业标准，便于公、铁、海多种运输方式的衔接。 据IT之家此前报道，11 月 30 日，国家铁路局、工业和信息化部、国家能源局、中国国家铁路集团有限公司 联合印发《关于加快提升锂电池铁路运输服务保障能力",
-     "source": "IT之家",
-     "zh": "全国首列锂电池通用集装箱专列从宁德驶出，经厦门海运发往德国"
-    },
-    {
-     "title": "深度｜医疗AI与HIS，谁将成为谁的赠品？",
-     "link": "https://www.huxiu.com/article/4915077.html?f=rss",
-     "pubDate": "Sun, 20 Dec 2026 16:49:36 +0800",
-     "summary": "本文来自微信公众号： 西直门洞健 ，作者：老孙去也，原文标题：《深度｜医疗AI与HIS，谁将成为谁的赠品？》 12月11日，在卫宁健康的一场投资者交流会上，有人问了一个颇为朴素的问题。 WiNGPT贡献了多少收入？ 三天后，卫宁健康披露了这场交流活动的记录。对于这个问题，公司没有给出具体数字，只用一句话作了解释。 “WiNGPT大模型不单独销售，而是集成在AI解决方案与产品中对外提供。” WiNGPT是卫宁健康自主研发的医疗大模型。 五个多月前，另一家医疗信息化上市公司创业慧康，也遇到了一位刨根问底的投资者。 这位投资者一口气问了三个问题。AI辅助诊断模块有没有建立独立的订阅或按使用量收费模式",
-     "source": "虎嗅",
-     "zh": "深度｜医疗AI与HIS，谁将成为谁的赠品？"
-    },
-    {
      "title": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
      "link": "https://www.tmtpost.com/8246901.html",
      "pubDate": "Sun, 20 Dec 2026 16:46:15 +0800",
@@ -1849,26 +1865,10 @@
      "zh": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末"
     },
     {
-     "title": "Grok Build 云端智能体新增 macOS 虚拟机、安卓模拟器支持",
-     "link": "https://www.ithome.com/1/044/775.htm",
-     "pubDate": "Sun, 20 Dec 2026 08:40:54 GMT",
-     "summary": "IT之家 12 月 20 日消息，Grok Build 云端智能体功能近日迎来两项升级，新增 macOS 虚拟机及 Linux 嵌套虚拟化支持，进一步拓展移动应用开发能力。 IT之家了解到，Grok Build 云端智能体新增了 Beta 版 macOS 独立虚拟机，预装 Xcode 和 iOS 模拟器，无需 Apple 账户或代码签名即可运行 iOS 应用程序。智能体能够自主完成应用构建、测试，并提供截图和录屏，方便开发者审查代码更改。该环境还支持 macOS、iPadOS 和 watchOS 应用开发。 同时，Grok Build 在 Linux 平台新增了嵌套虚拟化支持，可运行安卓模拟器",
-     "source": "IT之家",
-     "zh": "Grok Build 云端智能体新增 macOS 虚拟机、安卓模拟器支持"
-    },
-    {
-     "title": "2025 年全行业新能源车险保费规模约 1900 亿元，占车险保费收入比重首次突破 20%",
-     "link": "https://www.ithome.com/1/044/774.htm",
-     "pubDate": "Sun, 20 Dec 2026 08:34:39 GMT",
-     "summary": "IT之家 12 月 20 日消息，元保集团联合清华大学五道口金融学院中国保险与养老金融研究中心发布《中国互联网保险发展报告（2025）》。 IT之家从《报告》获悉，根据中国保险行业协会数据，2025 年，全行业新能源车险保费规模达到约 1900 亿元，同比增长 34.8%， 占车险保费收入比重首次突破 20% 。 《报告》显示，2020 年新能源车险保费规模仅约 220 亿元，随着新能源汽车保有量快速提升以及专属保险制度落地，市场进入加速扩张阶段。此后保费规模由 2021 年的 350 亿元增长至 2024 年的 1409 亿元，2025 年进一步提升至 1900 亿元， 五年复合增长率约 5",
-     "source": "IT之家",
-     "zh": "2025 年全行业新能源车险保费规模约 1900 亿元，占车险保费收入比重首次突破 20%"
-    },
-    {
      "title": "TypeScript's new Content Mapper API is a big deal",
      "link": "https://colinhacks.com/essays/typescript-content-mappers",
      "pubDate": "Sun, 20 Dec 2026 07:48:49 +0000",
-     "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 55 # Comments: 4",
+     "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 89 # Comments: 11",
      "source": "Hacker News",
      "zh": "TypeScript's new Content Mapper API is a big deal"
     },
@@ -2249,68 +2249,12 @@
    "total": 13,
    "items": [
     {
-     "title": "交建股份包袱难卸：打包出让资不抵债子公司遇冷，八折再寻买家",
-     "link": "https://finance.eastmoney.com/news/11215,202612203959865991.html",
-     "pubDate": "Sun, 20 Dec 2026 17:19:15 +0800",
-     "summary": "公开挂牌转让子公司100%股权及债权未征集到意向受让方， 交建股份 降价继续寻找买家。 12月20日， 交建股份 (603815) 发布公告，12月14日至12月18日，公司及子公司在上海联交所公开挂牌转让标的资产， 挂牌价格为9036.02万元。12月19日，公司收到上海联交所出具的通知，本次转让公告期届满，未征集到意向受让方。 综合 考虑市场环境及行业实际情况，经公司经营管理层会议审议，决定调整挂牌价格后重新挂牌， 调整后标的资产挂牌价格为7228.82万元， 其中股权挂牌价不做调整，仍为100元，债权挂牌价调整为7228.81万元，挂牌公告期为12月21日起至12月25日止。 据计算，调",
-     "source": "东方财富股票",
-     "zh": "交建股份包袱难卸：打包出让资不抵债子公司遇冷，八折再寻买家"
-    },
-    {
-     "title": "剑桥科技拟以15.2亿元受让苏州鼎芯20%股权，或有对价占比由14.47%升至30%",
-     "link": "https://finance.eastmoney.com/news/11219,202612203959865833.html",
-     "pubDate": "Sun, 20 Dec 2026 17:15:00 +0800",
-     "summary": "剑桥科技 （603083）发布公告，公司于2026年12月20日与江苏 永鼎股份 有限公司签署补充协议，拟受让苏州鼎芯光电科技有限公司（以下简称“苏州鼎芯”）20%股权的总价仍为 15.2亿元 。其中，固定对价由13亿元降至10.64亿元，或有对价由2.2亿元增至4.56亿元，占总价的比例 由14.47%升至30% 。 业绩考核期 由2027年延长至2028年 。若苏州鼎芯2027年、2028年经审计合并营业收入分别超过12亿元、15亿元，且按保供协议优先满足公司供货需求，公司将分别支付3.04亿元、1.52亿元。若某一年度未达成相应条件，公司无需支付该年度对应款项。 公司近日还与苏州鼎芯签署",
-     "source": "东方财富股票",
-     "zh": "剑桥科技拟以15.2亿元受让苏州鼎芯20%股权，或有对价占比由14.47%升至30%"
-    },
-    {
-     "title": "大动作！抢夺“AI汽车”机遇，华为、字节密集出手",
-     "link": "https://finance.eastmoney.com/news/11219,202612203959865732.html",
-     "pubDate": "Sun, 20 Dec 2026 17:13:26 +0800",
-     "summary": "来源：英华价值研究院 “AI 汽车 ”正在霸榜 汽车 行业！ 12月16日，字节跳动旗下火山引擎发布 豆包座舱助手双擎版 ，将豆包大模型首次部署在车载端侧，首搭车型是AI 汽车 品牌AIVA的首款车型 AIVA ME7 。 同一天，东风奕派官宣与火山引擎一同探寻“AI+新造车模式”；搭载新一代豆包智能座舱的东风奕派首款AI轿车，将于2027年上半年亮相。 2026年以来，AI席卷汽车行业，众多车企意图抢占“ AI汽车 ”的话语权。启境汽车CEO刘嘉铭向表示，现在很难定义“ AI汽车 ”的画像，但汽车行业打开了新的发展窗口。 面对新一轮汽车行业发展机遇，“大厂”跨界入局成为趋势。12月14日，华",
-     "source": "东方财富股票",
-     "zh": "大动作！抢夺“AI汽车”机遇，华为、字节密集出手"
-    },
-    {
-     "title": "民企显身手 关注中小微｜不再追求全品类，新片场的AI转型路",
-     "link": "https://finance.eastmoney.com/news/11376,202612203959865694.html",
-     "pubDate": "Sun, 20 Dec 2026 17:11:22 +0800",
-     "summary": "从网络电影、网络剧出品发行，到AI创作工具、影视数据和版权服务，北京新片场 传媒 股份有限公司（以下简称“新片场”）正在调整自己的业务坐标。 12月14日，北京商报记者走访位于北京市东城区的新片场，这家2012年成立、2015年12月挂牌新三板的公司，近年来，业务重心进一步聚焦于 平台订阅与增值、企业定制影像内容与服务、新媒体版权发行三大板块 ，对新片场而言， 转型已从方向选择进入结构调整阶段 。 在新片场影业副总裁杨宁看来，公司近几年最重要的变化，是对自身能力的一次重新拆解。新片场最初以视频创作人社区起家，此后业务延伸至网络电影、网络剧、短视频营销和版权素材。2025年，公司明确战略转型， ",
-     "source": "东方财富股票",
-     "zh": "民企显身手 关注中小微｜不再追求全品类，新片场的AI转型路"
-    },
-    {
-     "title": "上海发布中心城区低温蓝色预警",
-     "link": "https://finance.eastmoney.com/news/1352,202612203959865188.html",
-     "pubDate": "Sun, 20 Dec 2026 17:10:56 +0800",
-     "summary": "上海市气象台2026年12月20日17时00分发布中心城区低温蓝色预警信号：预计明天早晨中心城区最低气温将降至0℃以下，请敏感人群做好防寒保暖措施。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "上海发布中心城区低温蓝色预警"
-    },
-    {
-     "title": "北京人形未来五年将投入30亿元支持生态建设",
-     "link": "https://finance.eastmoney.com/news/1355,202612203959864215.html",
-     "pubDate": "Sun, 20 Dec 2026 17:03:25 +0800",
-     "summary": "12月19日，北京人形 机器人 创新中心（下称“北京人形”）发布“共生计划” 5年30亿元生态扶持体系 与“冠军之约”马拉松联队招募两大全新的生态计划，宣布将自身技术积淀与产业经验全面转化为全行业共享的基础设施，移动具身智能从单点技术竞争迈入生态体系共建的全 新产业 周期。 当前具身智能已迈入生态化发展阶段，开源开放已成行业共识，但技术栈割裂、产学研传导断层、深层能力开放不足、统一标准缺失，仍是制约产业走向成熟的共性卡点。 据介绍，“共生计划”是北京人形面向全行业推出的生态扶持体系，计划 5年投入30亿元 ，赋能产业、学术、开发者、标准四大圈层伙伴发展。其中计划在第一年，围绕本体层面，北京人形",
-     "source": "东方财富股票",
-     "zh": "北京人形未来五年将投入30亿元支持生态建设"
-    },
-    {
      "title": "经济观察报《我们的四分之一世纪》入选“2026经济媒体融合报道典型案例”",
      "link": "http://www.eeo.com.cn/2026/1220/1133632.shtml",
      "pubDate": "Sun, 20 Dec 2026 16:24:59 +0800",
      "summary": "该系列报道通过数十位时代亲历者的故事，绘就出一幅属于这段岁月的集体记忆图谱，让读者在具体人物的命运与选择中感知“四分之一世纪”的真实温度，也折射了中国二十五年经济发展的巨大成就。",
      "source": "经济观察网",
      "zh": "经济观察报《我们的四分之一世纪》入选“2026经济媒体融合报道典型案例”"
-    },
-    {
-     "title": "黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查 60人已被采取刑事强制措施",
-     "link": "https://finance.eastmoney.com/news/1345,202612203959862774.html",
-     "pubDate": "Sun, 20 Dec 2026 16:20:01 +0800",
-     "summary": "记者获悉，黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查，目前公安机关已对涉案人员采取刑事强制措施60人，检察机关已批准逮捕15人，省纪委监委对该事件立案审查调查，其中已对5人采取留置措施。黑龙江省将以“零容忍”态度深挖彻查，严惩犯罪，严肃追责，无论涉及什么单位、什么人都将一查到底，让危害 食品安全 的犯罪分子和相关责任人受到应有惩罚，绝不姑息。 （文章来源：东北网）",
-     "source": "东方财富资讯",
-     "zh": "黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查 60人已被采取刑事强制措施"
     },
     {
      "title": "美联储暂停加息暂缓危机？野村：2027是“风暴前的平静”，2028是“科技、货币和政治三重周期夹击的完美风暴”",
@@ -2321,28 +2265,12 @@
      "zh": "美联储暂停加息暂缓危机？野村：2027是“风暴前的平静”，2028是“科技、货币和政治三重周期夹击的完美风暴”"
     },
     {
-     "title": "16倍大牛股天普股份处罚落地 财务造假、抽屉协议、内幕获利违法手法全曝光",
-     "link": "https://stock.eastmoney.com/news/11215,202612203959854939.html",
-     "pubDate": "Sun, 20 Dec 2026 16:01:49 +0800",
-     "summary": "一家所谓的 AI芯片 “准 独角兽 ”企业，一桩超20亿元收购案，催生了并购标的 天普股份 （605255.SH）超16倍的股价上涨。但故事曾讲得越宏大，罚单暴露的真相可能就越刺眼。 12月18日晚，证监会通报，拟对中昊芯英（杭州）科技股份有限公司（下称“中昊芯英”）、 天普股份 及相关主体 罚没合计3.9亿元 ，责令改正违法收购行为；改正前，限制收购人中昊芯英及其一致行动人行使表决权。 同日， 天普股份 披露两份《行政处罚事先告知书》（甬证监告字〔2026〕11号、12号）。一份指向收购人中昊芯英：2023年、2024年涉嫌 虚增营业收入占比分别达96.14%、64.30% 。 另一份指向天",
-     "source": "东方财富资讯",
-     "zh": "16倍大牛股天普股份处罚落地 财务造假、抽屉协议、内幕获利违法手法全曝光"
-    },
-    {
-     "title": "中国社科院：基准情形下明年我国GDP增速约为4.5%-4.6%",
-     "link": "https://finance.eastmoney.com/news/1350,202612203959841791.html",
-     "pubDate": "Sun, 20 Dec 2026 15:49:53 +0800",
-     "summary": "中国社会科学院副院长、中国国际经济交流中心副理事长李雪松20日在第18届中国经济年会（2026—2027）上表示。基准情形下，若出口保持一定韧性、增量政策尤其是基建投资对冲内外部压力、 房地产 在底部缓慢筑底、居民消费和企业投资延续弱修复，那么2027年我国GDP增速约为4.5%—4.6%。乐观情形下，如果外需韧性、政策落地效果和 房地产 修复均好于预期，GDP增速有望达到4.7%—4.8%。2027年物价将温和修复，低通胀格局延续。 （文章来源：新华财经）",
-     "source": "东方财富资讯",
-     "zh": "中国社科院：基准情形下明年我国GDP增速约为4.5%-4.6%"
-    },
-    {
-     "title": "以“嫁妆”之名泄露上市公司内幕消息 准翁婿双双入狱",
-     "link": "https://finance.eastmoney.com/news/11158,202612203959840634.html",
-     "pubDate": "Sun, 20 Dec 2026 15:45:38 +0800",
-     "summary": "因上市公司合并的巨大利好消息，两只股票停牌、复牌，小王卖出所持股票获利。不为人知的是，此前他掌握“内幕消息”后突击买入该股票，成交金额共计470万余元，而这消息，正是身为副局级高管的准岳父以“嫁妆”之名泄露给他的。北京日报客户端记者从北京市人民检察院第三分院获悉，因犯内幕交易罪，准翁婿二人均获刑入狱。 想送内幕信息给女儿当“嫁妆” 事情回溯至2022年。小王的准岳父姜某时任该单位规划发展部部长，参与了公司市值会，并负责两家上市子公司合并方案的制定。强强联手，这对两家上市公司都是巨大的利好消息。此后四个多月，姜某一遍遍修改方案，把握每一个推进节点。上市公司公告停牌前，姜某已掌握了足以撬动两只股票",
-     "source": "东方财富资讯",
-     "zh": "以“嫁妆”之名泄露上市公司内幕消息 准翁婿双双入狱"
+     "title": "付鹏：明年年中将是AI盈利生死线，一旦三季度美国经济放缓，全球将进入“比烂”游戏｜Alpha峰会",
+     "link": "https://wallstreetcn.com/articles/3788532",
+     "pubDate": "Sun, 20 Dec 2026 15:56:11 +0800",
+     "summary": "12月19日，在华尔街见闻与中欧国际工商学院联合主办的「Alpha峰会」上，著名经济学家付鹏发表了题为《AI时代的全球资产周期》的演讲。 他认为，2026年全球资本市场完成了从宏观流动性、中观产业到微观结构的教科书式切换： 随着互联网巨头自由现金流转负并开始债权、股权融资，AI投资已正式结束一级市场风投逻辑的上半场，转入二级市场追问投资回报率（ROI）的下半场。资本市场最多等到2027年年中，若届时AI应用层仍无法证明商业模式的可持续性，对资本开支的质疑将演变为“AI是泡沫”乃至预算削减。 对照中国2000—2015年的固定资产投资周期，他预计2027年市场最优场景并非“降息宽松+AI跑通”，",
+     "source": "华尔街见闻",
+     "zh": "付鹏：明年年中将是AI盈利生死线，一旦三季度美国经济放缓，全球将进入“比烂”游戏｜Alpha峰会"
     },
     {
      "title": "继黎曼猜想后，OpenAI宣称攻克BSD秩猜想，千禧年7大难题AI或已拿下5个！",
@@ -2351,14 +2279,6 @@
      "summary": "OpenAI 12月20日宣告， 已经证明了有理数域上所有椭圆曲线的BSD秩猜想。这一猜想是克雷数学研究所2000年公布的七大千禧年大奖难题之一， 困扰数学界超过60年 。论文长达896页，署名为OpenAI，未列出作者名单，尚未经过同行评审。 CEO Sam Altman当天在社交平台公布了这一结果。与主论文同时发布的还有另外三篇数论论文，四篇合计2569页，并同步公开了配套的Lean形式化证明代码。 自年初以来，AI已在七大千禧年难题中的五个上取得进展，覆盖纳维-斯托克斯方程、霍奇猜想、杨-米尔斯理论、黎曼猜想与BSD猜想。 按照OpenAI的说法，此次宣称解决的是BSD猜想中的秩相等部分",
      "source": "华尔街见闻",
      "zh": "继黎曼猜想后，OpenAI宣称攻克BSD秩猜想，千禧年7大难题AI或已拿下5个！"
-    },
-    {
-     "title": "反内卷叠加旺季调价 快递网点告别“越忙越亏”？",
-     "link": "https://stock.eastmoney.com/news/11215,202612203959836328.html",
-     "pubDate": "Sun, 20 Dec 2026 15:17:54 +0800",
-     "summary": "在 反内卷政策 推动下， 快递 价格竞争有所缓和，叠加 旺季前的季节性调价 ，部分网点经营压力得到缓解。 申通快递 （002468.SZ）、 圆通速递 （600233.SH）、 韵达股份 （002120.SZ）在12月18日晚披露的11月经营数据显示，三家公司当月业务量均实现同比增长，但 单票收入表现有所分化 。 来源：“二通一达”公告、财联社记者梳理 从业务量来看，三家公司11月均保持同比增长，其中圆通增幅相对领先，申通次之，韵达增幅相对较低。不过，业务量增长并未完全转化为收入端的同步增长，三家公司中，申通和圆通的 快递 服务业务收入同比增幅均低于业务量增幅，只有韵达反之；而 单票收入 上，",
-     "source": "东方财富资讯",
-     "zh": "反内卷叠加旺季调价 快递网点告别“越忙越亏”？"
     },
     {
      "title": "以色列新总理艾森科特即将赴美会见特朗普、重点讨论伊朗，内塔尼亚胡继续号召“推翻新政府”！",
@@ -2391,14 +2311,6 @@
      "summary": "记者根据国家金融监督管理总局公告统计，自2026年以来至12月18日，超130家村镇银行被吸收合并，超80家村镇银行被收购，合计逾200家。",
      "source": "经济观察网",
      "zh": "2026年，村镇银行降至千家以下"
-    },
-    {
-     "title": "新版《上海市出租汽车条例》正式实施 出租车、网约车一体化监管",
-     "link": "https://finance.eastmoney.com/news/1350,202612203959832547.html",
-     "pubDate": "Sun, 20 Dec 2026 14:24:39 +0800",
-     "summary": "记者从上海市交通管理部门获悉，今天（12月20日），新修订的《上海市出租 汽车 条例》正式施行，标志着上海对传统巡游出租车和新兴的网约出租车开启 一体化法治化管理 。 新规落地首日，上海同步铺开全方位普法宣贯，启动路面专项执法行动，坚持宣管并举、刚柔并济，推动新规条款落地见效，切实守护驾驶员与乘客双向合法权益，擦亮上海城市交通服务窗口，助力出租 汽车 行业塑造规范有序的全新发展生态。 今天一早，虹桥枢纽内，工作人员向往来旅客解读新条例核心内容，普及理性维权渠道；同时走进出租车候客区，为等候接单的出租车驾驶员详解从业行为规范、权益保障举措以及矛盾纠纷化解途径，把专业法条转化为通俗易记的实操指引。",
-     "source": "东方财富资讯",
-     "zh": "新版《上海市出租汽车条例》正式实施 出租车、网约车一体化监管"
     },
     {
      "title": "2026年银行指数又涨了，你买对个股了吗？",
@@ -2457,14 +2369,6 @@
      "zh": "Year in a word: P(doom)"
     },
     {
-     "title": "“是时候抛弃Claude了！”Anthropic“对外封禁预训练，只供内部”引众怒",
-     "link": "https://wallstreetcn.com/articles/3788522",
-     "pubDate": "Sun, 20 Dec 2026 11:27:01 +0800",
-     "summary": "Anthropic宣布其下一代Claude Opus模型将拒绝协助外部用户的大型语言模型预训练研究，而公司内部研究模型不受任何限制。这一“对外封禁、对内豁免”的政策被批评者称为“ 拉上梯子 ”，在AI开发者、研究者和投资者群体中迅速引发大规模抵制。 抗议活动已在社交媒体上汇聚成#DeClaude标签，并迅速蔓延。 AI研究先驱Yann LeCun（杨立昆）的一句“ T ime to declaude”成为导火索 ，e/acc创始人Guillaume Verdon（@BeffJezos）随即跟进宣布“是时候#declaude了”。 Stability AI创始人Emad Mostaque的调查显",
-     "source": "华尔街见闻",
-     "zh": "“是时候抛弃Claude了！”Anthropic“对外封禁预训练，只供内部”引众怒"
-    },
-    {
      "title": "iShares iBonds Oct 2028 Term TIPS ETF declares quarterly distribution of $0.4079",
      "link": "https://seekingalpha.com/news/4684852-ishares-ibonds-oct-2028-term-tips-etf-declares-quarterly-distribution-of-04079?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 19 Dec 2026 22:07:35 -0500",
@@ -2487,6 +2391,102 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Key deals this week: Endeavour Silver, CGI, AstraZeneca, GSK, and more"
+    },
+    {
+     "title": "Senate passes farm bill allowing year-round E15 gasoline; Trump says he will sign",
+     "link": "https://seekingalpha.com/news/4684807-senate-passes-farm-bill-allowing-year-round-e15-gasoline-trump-says-he-will-sign?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 19 Dec 2026 20:25:49 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Senate passes farm bill allowing year-round E15 gasoline; Trump says he will sign"
+    },
+    {
+     "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+     "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 23:00:00 GMT",
+     "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+     "source": "MarketWatch",
+     "zh": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?"
+    },
+    {
+     "title": "China cancels Dune premieres over costume inspired by Dalai Lama",
+     "link": "https://seekingalpha.com/news/4684849-china-cancels-dune-premieres-costume-inspired-dalai-lama?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 19 Dec 2026 17:49:33 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "China cancels Dune premieres over costume inspired by Dalai Lama"
+    },
+    {
+     "title": "Trump's decision to start Iran war to be probed by Senate Democrats",
+     "link": "https://seekingalpha.com/news/4684848-trumps-decision-start-iran-war-probed-by-senate-democrats?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 19 Dec 2026 17:14:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Trump's decision to start Iran war to be probed by Senate Democrats"
+    },
+    {
+     "title": "Vance booed by Republican activists as 2028 shadow campaign heats up",
+     "link": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+     "pubDate": "Sat, 19 Dec 2026 22:08:57 GMT",
+     "summary": "Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs",
+     "source": "Financial Times",
+     "zh": "Vance booed by Republican activists as 2028 shadow campaign heats up"
+    },
+    {
+     "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+     "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 22:00:00 GMT",
+     "summary": "“He’s promised to pay me back in full by the end of March.”",
+     "source": "MarketWatch",
+     "zh": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
+    },
+    {
+     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+     "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 22:00:00 GMT",
+     "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+     "source": "MarketWatch",
+     "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
+    },
+    {
+     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 21:30:00 GMT",
+     "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
+     "source": "MarketWatch",
+     "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
+    },
+    {
+     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+     "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 20:15:00 GMT",
+     "summary": "“I cannot get my head around spending.”",
+     "source": "MarketWatch",
+     "zh": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
+    },
+    {
+     "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+     "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 20:00:00 GMT",
+     "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+     "source": "MarketWatch",
+     "zh": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine."
+    },
+    {
+     "title": "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here’s what may be on the table",
+     "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+     "pubDate": "Sat, 19 Dec 2026 14:30:01 GMT",
+     "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
+     "source": "CNBC",
+     "zh": "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here’s what may be on the table"
+    },
+    {
+     "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+     "link": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+     "pubDate": "Sat, 19 Dec 2026 13:00:01 GMT",
+     "summary": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
+     "source": "CNBC",
+     "zh": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds"
     }
    ]
   },

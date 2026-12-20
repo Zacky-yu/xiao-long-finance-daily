@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/21 00:12:32",
+ "generated_at": "2026/12/21 00:32:18",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+     "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+     "pubDate": "Sun, 20 Dec 2026 16:10:00 +0000",
+     "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+     "source": "TechCrunch AI",
+     "zh": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld"
+    },
     {
      "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
      "link": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
      "source": "TechCrunch AI",
      "zh": "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
-    },
-    {
-     "title": "Mathematical proof discovery with Gemini",
-     "link": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-     "pubDate": "Fri, 18 Dec 2026 19:40:00 +0000",
-     "summary": "Algorithms & Theory",
-     "source": "Google Research",
-     "zh": "Mathematical proof discovery with Gemini"
     }
    ]
   },
@@ -280,6 +280,14 @@ window.INDUSTRY_DATA = {
      "summary": "President Donald Trump's description of Taiwan-made chips as \"made in China\" exposes a split in US export policy: Congress is writing anti-diversion rules into law, while the White House treats chip access as a bargaining chip with Beijing. Which track prevails will shape how tightly controls are en",
      "source": "DIGITIMES",
      "zh": "What does Trump's 'made in China' remark expose about US chip export policy?"
+    },
+    {
+     "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
+     "link": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+     "pubDate": "Sun, 20 Dec 2026 05:34:35 GMT",
+     "summary": "Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land",
+     "source": "SemiAnalysis",
+     "zh": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market"
     },
     {
      "title": "Kingwaytek eyes 2027 autonomous driving commercialization as new profit driver",
@@ -488,14 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Infineon has introduced two EiceDRIVER 650V half-bridge gate driver ICs for IGBTs, silicon MOSFETs and CoolSiC MOSFETs. The devices are the industry’s first 650V half-bridge gate driver ICs to integrate […] The post Eicedriver 650V half-bridge gate driver ICs appeared first on Electronics Weekly .",
      "source": "Electronics Weekly",
      "zh": "Eicedriver 650V half-bridge gate driver ICs"
-    },
-    {
-     "title": "Innexis ANA now on Google Cloud",
-     "link": "https://www.electronicsweekly.com/news/business/innexis-ana-now-on-google-cloud-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:02:13 +0000",
-     "summary": "Siemens has announced that Innexis Architecture Native Acceleration (ANA) software now supports deployment on Google Cloud, enabling earlier software development and validation for physical AI systems including SDVs, robotics and […] The post Innexis ANA now on Google Cloud appeared first on Electro",
-     "source": "Electronics Weekly",
-     "zh": "Innexis ANA now on Google Cloud"
     }
    ]
   },
@@ -1346,14 +1346,6 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)"
     },
     {
-     "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-     "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
-     "summary": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch… The post Starship Flight 16 set for launch with double catch attempt at Starbase appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 set for launch with double catch attempt at Starbase"
-    },
-    {
      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
      "pubDate": "Sat, 19 Dec 2026 17:45:09 +0000",
@@ -1362,20 +1354,12 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)"
     },
     {
-     "title": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
-     "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
+     "title": "SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today",
+     "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
      "pubDate": "Sat, 19 Dec 2026 15:41:30 +0000",
      "summary": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
      "source": "Space.com",
-     "zh": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try"
-    },
-    {
-     "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
-     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A"
+     "zh": "SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today"
     },
     {
      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
@@ -1474,22 +1458,6 @@ window.INDUSTRY_DATA = {
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     },
     {
-     "title": "Weather further delays Ariane 6 launch with MetOp-SGB1",
-     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
-     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
-     "summary": "Arianespace’s Ariane 6 launch with EUMETSAT’s MetOp-SGB1 weather satellite has been delayed until at least… The post Weather further delays Ariane 6 launch with MetOp-SGB1 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Weather further delays Ariane 6 launch with MetOp-SGB1"
-    },
-    {
-     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
-     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
-     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
-     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
-    },
-    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1530,12 +1498,44 @@ window.INDUSTRY_DATA = {
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
     },
     {
-     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
-     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
-     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
-     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
+     "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+     "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
+     "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
+     "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […] The post MVPCU: The Game-Changing Centra",
+     "source": "SpaceNews",
+     "zh": "MVPCU: The Game-Changing Centralized Power Conditioning Unit"
+    },
+    {
+     "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+     "link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+     "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
+     "source": "SpaceNews",
+     "zh": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities"
+    },
+    {
+     "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
+     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+     "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
+    },
+    {
+     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
+     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
+     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
+    },
+    {
+     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
+     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
     }
    ]
   },
@@ -1754,12 +1754,60 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "李斌这一次，可能高估了旅行车",
+     "link": "https://www.huxiu.com/article/4915132.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 00:20:31 +0800",
+     "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 2026年前11个月，中国汽车市场上有两款旅行车，销量只相差1405辆。 一款是售价30万元以上的享界S9T，另一款是起售价11万多元的比亚迪海豹06 DM-i旅行版。 按照盖世汽车整理的乘联会批发销量数据，两款车分别卖出14025辆和12620辆。但在各自所属的车系内部，享界S9T的销量占比达到68.8%，海豹06旅行版在插混车系中的占比只有11.6%。 旅行车在中国市场的消费分化，给李斌最近的一番判断增加了几分悬念。 12月20日，在蔚来NIO Day 2026会后的媒体沟通会上，李斌给出了一个相当大胆的判断。 “3年内，30万元级别",
+     "source": "虎嗅",
+     "zh": "李斌这一次，可能高估了旅行车"
+    },
+    {
+     "title": "成瘾也是一种公共卫生危机",
+     "link": "https://www.huxiu.com/article/4915131.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 00:09:27 +0800",
+     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：悟00000空 当地时间2026年12月17日，欧盟委员会宣布对字节跳动旗下TikTok处以19.1亿欧元（约合137亿元人民币）罚款。这是《数字服务法》（DSA）实施以来的最高金额罚单。 《数字服务法》（DSA）是欧盟于2022年通过、2024年2月全面生效的数字监管法规。 欧盟认定TikTok的无限滚动、自动播放及个性化推荐等对未成年人等群体的身心健康构成风险。欧盟要求其禁用相关成瘾功能，并须在2027年5月底前提交整改方案，否则将面临按日计罚。 对此，TikTok表示强烈反对，认为该决定基于政治原因而非客观证据，并将向欧盟法院提起上诉。 因“成瘾",
+     "source": "虎嗅",
+     "zh": "成瘾也是一种公共卫生危机"
+    },
+    {
+     "title": "住宅老龄化高峰将至，它是灰犀牛还是新机遇？",
+     "link": "https://www.huxiu.com/article/4915130.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 00:08:41 +0800",
+     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：秦朔，原文标题：《住宅老龄化高峰将至，它是灰犀牛还是新机遇？|| 大视野》 中国人口正在加速老龄化，对此，全社会已有清晰和统一的认识。 与此同时，中国住宅老龄化的高峰也即将到来。这对我们又意味着什么？ 一份报告和一个案例 住宅变老，意味着隐患增多，需要及时维保。保养得好，就能“延年益寿”，老而不衰。 但天下没有白吃的午餐，维保是需要成本的。 今年2月，克而瑞物管发布了2025年中国住宅物业满意度与收缴率研究报告，发现业主满意度持续走低，物业费收缴率也持续走低。2025年，全国物业服务企业（500强）平均收缴率降至71%，连续四年下滑。其中上市物企平均收",
+     "source": "虎嗅",
+     "zh": "住宅老龄化高峰将至，它是灰犀牛还是新机遇？"
+    },
+    {
+     "title": "30多岁了还一事无成，怎么办？",
+     "link": "https://www.huxiu.com/article/4915129.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 00:06:40 +0800",
+     "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，原文标题：《30 多岁了还一事无成，怎么办？》 昨天，我收到一位星友的私信。 他说，自己今年33岁，在一座二线城市，做着一份普通外贸工作。职位不高不低，想跳槽怕没竞争力，留下，又一眼能望到头。几年下来，没存下多少钱，好在除了房贷，也没背什么大债。 他说，其实平时忙起来还好。难受的是哪天晚上刷着手机，看到之前的同学，有人成了部门总监，有人已经换了大房子，心里就会觉得有点难受。倒也不是嫉妒，很像是对比之下，觉得自己落后了。 他问了一个问题。说实话，这个问题我也被问过好几次： “30多岁了，好像还是一事无成，我这辈子是不是",
+     "source": "虎嗅",
+     "zh": "30多岁了还一事无成，怎么办？"
+    },
+    {
+     "title": "Epic 喜加一：《Graveyard Keeper》游戏免费领取",
+     "link": "https://www.ithome.com/1/044/841.htm",
+     "pubDate": "Sun, 20 Dec 2026 16:05:09 GMT",
+     "summary": "IT之家 12 月 21 日消息，Epic 今日送出的游戏是《Graveyard Keeper》， 限免截至 12 月 22 日 0:00 。 领取链接： 《Graveyard Keeper》 建造并经营一座中世纪墓园，直面道德困境，做出值得商榷的决定。 欢迎来到《Graveyard Keeper》，一款堪称年度最不尊重史实的中世纪墓园模拟游戏。 IT之家附《Graveyard Keeper》游戏简介： 《Graveyard Keeper》是有史以来最不正经的中世纪墓地经营模拟游戏。 建造和经营自己的墓地，并扩张到其他风险项目，同时寻找削减成本的捷径。使用你可以找到的所有资源。毕竟，这个游戏的",
+     "source": "IT之家",
+     "zh": "Epic 喜加一：《Graveyard Keeper》游戏免费领取"
+    },
+    {
      "title": "越来越多的欧美男性终身未婚",
      "link": "https://www.solidot.org/story?sid=86216",
      "pubDate": "Sun, 20 Dec 2026 23:47:31 +0800",
      "summary": "根据发表在《Biodemography and Social Biology》期刊上的一项研究，对欧美 11 国逾 2900 万成年人的人口普查记录分析显示，越来越多的欧美男性终身未婚。这一现象与女性受教育程度提高同步发生。研究人员考虑了同居但未登记结婚的情况，发现年轻一代男性从未与伴侣同居过的比例仍然高于女性，且差距在不断扩大。在大多数西方国家，女性完成高等教育的比例超过了男性，而以前男性通常比女性有更高的教育水平和社会经济地位。伴随着更高的教育水平，经济独立程度的提高，女性越来越倾向于寻找教育程度和社会经济地位相近的伴侣。教育程度较低、经济地位较弱的男性，可能因此面临更激烈的择偶竞争。研究",
      "source": "Solidot",
      "zh": "越来越多的欧美男性终身未婚"
+    },
+    {
+     "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+     "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+     "pubDate": "Sun, 20 Dec 2026 15:23:44 +0000",
+     "summary": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "The free-energy principle: a unified brain theory? (2010) [pdf]"
     },
     {
      "title": "独立游戏《酒鬼女神的酒诡》销量突破 300 万，开发者称没有发布付费 DLC 的计划",
@@ -1813,17 +1861,9 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
      "link": "https://github.com/hitxueliang/cancel-without-pain",
      "pubDate": "Sun, 20 Dec 2026 14:40:15 +0000",
-     "summary": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 23 # Comments: 1",
+     "summary": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 34 # Comments: 2",
      "source": "Hacker News",
      "zh": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts"
-    },
-    {
-     "title": "7 项核心工艺：北京人形中试验证平台实现“机器人造机器人”",
-     "link": "https://www.ithome.com/1/044/835.htm",
-     "pubDate": "Sun, 20 Dec 2026 14:24:29 GMT",
-     "summary": "IT之家 12 月 20 日消息，据新华社报道，12 月 19 日在 2026 北京人形全球生态伙伴大会上，北京人形机器人创新中心有限公司 CTO 唐剑介绍，北京人形中试验证平台已实现“机器人造机器人”。 据悉，该平台在国内率先落地“机器人智造机器人”产线，完成头部轴承压装、芯片安装、航插头装配等 7 项核心工艺 的自主精密作业。 唐剑介绍，不同于传统工业机器人依赖固定工装的单一工序模式，该方案具备跨任务泛化与自进化能力，可灵活适配不同装配需求，保障量产本体的精度一致性，并为高端制造领域的柔性精密装配提供可复制的范式。 IT之家查询获悉，北京人形机器人创新中心中试验证平台今年 1 月 29 日",
-     "source": "IT之家",
-     "zh": "7 项核心工艺：北京人形中试验证平台实现“机器人造机器人”"
     },
     {
      "title": "伊朗以暴力和裸露为由禁售 GTA 6",
@@ -1837,15 +1877,23 @@ window.INDUSTRY_DATA = {
      "title": "What RLHF and human in the loop mean",
      "link": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
      "pubDate": "Sun, 20 Dec 2026 13:27:42 +0000",
-     "summary": "Article URL: https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean Comments URL: https://news.ycombinator.com/item?id=50976694 Points: 16 # Comments: 2",
+     "summary": "Article URL: https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean Comments URL: https://news.ycombinator.com/item?id=50976694 Points: 24 # Comments: 2",
      "source": "Hacker News",
      "zh": "What RLHF and human in the loop mean"
+    },
+    {
+     "title": "湖北文旅折戟不足半年，君亭酒店又要换主人了 | 并购一线",
+     "link": "https://www.tmtpost.com/8247172.html",
+     "pubDate": "Sun, 20 Dec 2026 20:50:56 +0800",
+     "summary": "82岁创始人再寻新东家",
+     "source": "钛媒体",
+     "zh": "湖北文旅折戟不足半年，君亭酒店又要换主人了 | 并购一线"
     },
     {
      "title": "Block Anthropic traffic from your websites",
      "link": "https://github.com/LEXUGE/robotic",
      "pubDate": "Sun, 20 Dec 2026 12:37:23 +0000",
-     "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 696 # Comments: 322",
+     "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 817 # Comments: 363",
      "source": "Hacker News",
      "zh": "Block Anthropic traffic from your websites"
     },
@@ -1901,7 +1949,7 @@ window.INDUSTRY_DATA = {
      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
      "pubDate": "Sun, 20 Dec 2026 11:13:15 +0000",
-     "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 321 # Comments: 181",
+     "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 364 # Comments: 197",
      "source": "Hacker News",
      "zh": "Cloudflare blocks users who try to avoid being fingerprinted"
     },
@@ -1925,7 +1973,7 @@ window.INDUSTRY_DATA = {
      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
      "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
      "pubDate": "Sun, 20 Dec 2026 10:44:11 +0000",
-     "summary": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 200 # Comments: 106",
+     "summary": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 219 # Comments: 130",
      "source": "Hacker News",
      "zh": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk"
     },
@@ -1938,60 +1986,12 @@ window.INDUSTRY_DATA = {
      "zh": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up"
     },
     {
-     "title": "40C3 – Schedule Calendar",
-     "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-     "pubDate": "Sun, 20 Dec 2026 10:20:00 +0000",
-     "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 101 # Comments: 6",
-     "source": "Hacker News",
-     "zh": "40C3 – Schedule Calendar"
-    },
-    {
-     "title": "泰国手游买量CPA从35泰铢涨到68泰铢，是素材问题还是竞价环境变了？",
-     "link": "https://www.baijing.cn/question/639559",
-     "pubDate": "Sun, 20 Dec 2026 07:43:21 +0000",
-     "summary": "一款休闲合成类手游，去年底在泰国上线，团队8人，月买量预算约30万美元，主投Meta和Google UAC。今年4月起泰国CPA从35泰铢涨到68泰铢，D1留存维持在32%左右没掉，但回本周期从45天拉长到80天。已试过重做3套本地化素材、把出价策略从最低成本改成目标CPA、也开了TikTok渠道，CPA只降到58泰铢。现在卡在判断这波涨价是泰国休闲赛道竞价整体抬升，还是我们素材疲劳导致的，该继续加预算还是先收缩观察？",
-     "source": "白鲸出海",
-     "zh": "泰国手游买量CPA从35泰铢涨到68泰铢，是素材问题还是竞价环境变了？"
-    },
-    {
-     "title": "TikTok Shop印尼直播佣金叠加后，单场投放成本还划算吗？",
-     "link": "https://www.baijing.cn/question/639558",
-     "pubDate": "Sun, 20 Dec 2026 07:28:13 +0000",
-     "summary": "印尼站直播带货跑了一个月，单场GMV约1.2亿印尼盾，投流花了约1800万印尼盾，CPA大概6.5万印尼盾，本来算得过来。但最近把平台佣金和达人带货佣金一起算进成本，单场净毛利只剩4%左右，等于白忙。试过把投流预算砍三成，CPA反而涨到8.2万，自然流也没接住。现在卡在要不要继续加投冲量、还是先谈低佣金的达人合作。按你们印尼站的经验，佣金加投放的总成本占比超过多少就该停投？",
-     "source": "白鲸出海",
-     "zh": "TikTok Shop印尼直播佣金叠加后，单场投放成本还划算吗？"
-    },
-    {
-     "title": "TikTok Shop英国直播佣金涨到12%，选品和备货该怎么重算？",
-     "link": "https://www.baijing.cn/question/639557",
-     "pubDate": "Sun, 20 Dec 2026 07:13:11 +0000",
-     "summary": "上周收到TikTok Shop英国站通知，直播类目佣金提到12%，我们主推的便携小家电客单£29，扣完佣金加退货率8%，毛利只剩4个点。团队9人，月GMV约£15万，刚起量。已试过把主推款换成低客单配件、把备货从英国本地仓改回国内直发，但直发时效拖到12天，直播转化掉了近三成。现在卡在选品：是继续押本地仓高客单、吃退货，还是转低客单走量摊佣金？这个取舍的盈亏平衡点该怎么算？",
-     "source": "白鲸出海",
-     "zh": "TikTok Shop英国直播佣金涨到12%，选品和备货该怎么重算？"
-    },
-    {
-     "title": "日本预约期素材用真人实拍还是二次元立绘，CPI差多少？",
-     "link": "https://www.baijing.cn/question/639556",
-     "pubDate": "Sun, 20 Dec 2026 07:03:00 +0000",
-     "summary": "我们是一款二次元卡牌手游，刚在日本开启预约，团队8人，预约期月投放预算约300万日元，主要在X和YouTube投信息流。同一套玩法素材，用日文配音+真人实拍的版本CTR只有0.4%，换成声优二次元立绘版后CTR到1.1%，但预约转化率反而从6%掉到3.5%，两版素材的CPI差了近一倍。已经试过把立绘版改成短前3秒钩子、也换过投放时段，转化率没明显变化。想判断日本预约期素材该以声优立绘为主还是真人实拍为主，取舍标准是什么？",
-     "source": "白鲸出海",
-     "zh": "日本预约期素材用真人实拍还是二次元立绘，CPI差多少？"
-    },
-    {
-     "title": "S&P Global: 60% to 80% of data centers in India, Asia&apos;s second-largest data center market, could face high water stress this decade, as public backlash grows (Financial Times)",
-     "link": "https://www.techmeme.com/261220/p9#a261220p9",
-     "pubDate": "Sun, 20 Dec 2026 02:00:42 -0500",
-     "summary": "Financial Times : S&P Global: 60% to 80% of data centers in India, Asia's second-largest data center market, could face high water stress this decade, as public backlash grows &nbsp; &mdash;&nbsp; Shortages of water underline anxiety about the build-out of AI infrastructure&nbsp; &mdash;&nbsp; When ",
-     "source": "Techmeme",
-     "zh": "S&P Global: 60% to 80% of data centers in India, Asia&apos;s second-largest data center market, could face high water stress this decade, as public backlash grows (Financial Times)"
-    },
-    {
-     "title": "巴西 TikTok Shop 达人佣金一路抬到18%，单笔订单的获客成本还划算吗？",
-     "link": "https://www.baijing.cn/question/639555",
-     "pubDate": "Sun, 20 Dec 2026 06:52:00 +0000",
-     "summary": "上个月在巴西站跑美妆小样，达人佣金从12%一路给到18%，另外还有固定坑位费和寄样成本，算下来单笔订单的获客成本已经到R$9.5左右，比投GMV Max的CPA还高出三成。试过把佣金降到15%并改成阶梯式，视频播放量直接掉了六成，出单也塌了。现在卡在要不要继续用高佣金换量，还是把预算切回投流。同行在这个类目里，达人佣金上限一般压到多少，才不至于把毛利吃穿？",
-     "source": "白鲸出海",
-     "zh": "巴西 TikTok Shop 达人佣金一路抬到18%，单笔订单的获客成本还划算吗？"
+     "title": "当AI不再稀缺，什么才是最值钱的资源？",
+     "link": "https://www.tmtpost.com/8247069.html",
+     "pubDate": "Sun, 20 Dec 2026 18:13:04 +0800",
+     "summary": "当生产能力逐渐普及，发现新需求、创造新价值以及将这些价值传递给用户的能力，仍然决定着一家企业能够走多远。",
+     "source": "钛媒体",
+     "zh": "当AI不再稀缺，什么才是最值钱的资源？"
     }
    ]
   },
@@ -2001,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "A Samsung One UI 9 issue that broke Android Auto has been fixed",
+     "link": "https://www.engadget.com/2343091/samsung-one-ui-9-android-auto-issue-fixed/",
+     "pubDate": "Sun, 20 Dec 2026 16:15:00 +0000",
+     "summary": "Some Samsung Galaxy phone owners are having issues with Android Auto. A fix is on its way.",
+     "source": "Engadget",
+     "zh": "A Samsung One UI 9 issue that broke Android Auto has been fixed"
+    },
     {
      "title": "Weekly poll: what do you think about the Honor Magic9 Pro Max?",
      "link": "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_honor_magic9_pro_max-news-75951.php",
@@ -2048,14 +2056,6 @@ window.INDUSTRY_DATA = {
      "summary": "Apple's off-grid tech works best outdoors, yet comes with catches. See who qualifies, how long access stays free and where limits begin.",
      "source": "Engadget",
      "zh": "What the little satellite icon means on your iPhone"
-    },
-    {
-     "title": "Here's what the Parallel Port on older PCs was used for",
-     "link": "https://www.engadget.com/2345409/parallel-port-on-older-pcs-uses/",
-     "pubDate": "Sun, 20 Dec 2026 15:00:00 +0000",
-     "summary": "They were used for more than just printers.",
-     "source": "Engadget",
-     "zh": "Here's what the Parallel Port on older PCs was used for"
     },
     {
      "title": "My photo of the year: Richard Butler",
@@ -2250,6 +2250,14 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Senate stalls $1.15T defense policy bill, clouding outlook for Pentagon spending",
+     "link": "https://seekingalpha.com/news/4684868-senate-stalls-1_15t-defense-policy-bill-clouding-outlook-for-pentagon-spending?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 20 Dec 2026 11:20:31 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Senate stalls $1.15T defense policy bill, clouding outlook for Pentagon spending"
+    },
+    {
      "title": "厦门市发布大风黄色预警信号",
      "link": "https://finance.eastmoney.com/news/11790,202612203959927131.html",
      "pubDate": "Sun, 20 Dec 2026 23:50:26 +0800",
@@ -2354,14 +2362,6 @@ window.INDUSTRY_DATA = {
      "zh": "iShares iBonds Oct 2032 Term TIPS ETF declares quarterly distribution of $0.3918"
     },
     {
-     "title": "iShares iBonds Oct 2031 Term TIPS ETF declares quarterly distribution of $0.4177",
-     "link": "https://seekingalpha.com/news/4684862-ishares-ibonds-oct-2031-term-tips-etf-declares-quarterly-distribution-of-04177?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 20 Dec 2026 09:50:31 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares iBonds Oct 2031 Term TIPS ETF declares quarterly distribution of $0.4177"
-    },
-    {
      "title": "华境获独立造车资质，后续将冲击25万元价位",
      "link": "http://www.eeo.com.cn/2026/1220/1133894.shtml",
      "pubDate": "Sun, 20 Dec 2026 22:04:01 +0800",
@@ -2400,6 +2400,14 @@ window.INDUSTRY_DATA = {
      "summary": "部分披着校园外衣的网络擦边文学，依靠暧昧封面、低俗暗示话术引流，通过暗号跨平台导流变现，未成年人极易接触。律师指出，可从创作目的与内容尺度区分合法创作与不良擦边内容，内容发布者、相关平台都需要承担相应法律责任。",
      "source": "经济观察网",
      "zh": "南财法治通 | 校园题材包装软色情 警惕不良网文侵害未成年人"
+    },
+    {
+     "title": "12月20日晚间央视新闻联播要闻集锦",
+     "link": "https://finance.eastmoney.com/news/1345,202612203959896851.html",
+     "pubDate": "Sun, 20 Dec 2026 21:00:27 +0800",
+     "summary": "今日摘要 习近平总书记指出，要把海南 自由贸易港 打造成为引领我国新时代对外开放的重要门户。锚定这个目标，海南 自由贸易港 科学有序推进全岛封关运作，让政策红利持续释放，高水平对外开放迈出坚实步伐。 群众身边不正之风和腐败问题集中整治开展以来，各级纪检监察机关惩贪腐、治顽疾、办实事，回应群众期盼，厚植党的执政根基。 今年前11个月，新质生产力等重点领域投资较快增长，现代化产业体系加快建设。 针对招投标规则不一、监管交叉难题，【一线调研】今天走进浙江，看当地如何破除地方壁垒，护航公平竞争。 朝鲜媒体批评日本企图重走侵略老路。 伊朗称，又有四艘“违规”油轮在霍尔木兹海峡爆炸。 内容速览 【新思想引",
+     "source": "东方财富资讯",
+     "zh": "12月20日晚间央视新闻联播要闻集锦"
     },
     {
      "title": "Running shoes are booming. Wall Street isn&apos;t sold",
@@ -2466,28 +2474,20 @@ window.INDUSTRY_DATA = {
      "zh": "New Berkshire buys push its Delta stake above 10%"
     },
     {
+     "title": "12月沪深IPO终止数量创年内新高 发行端同步降温",
+     "link": "https://stock.eastmoney.com/news/11215,202612203959895653.html",
+     "pubDate": "Sun, 20 Dec 2026 20:27:00 +0800",
+     "summary": "IPO审核市场新动态。 随着时间步入12月，沪深IPO市场的终止现象明显增加。根据券商中国记者统计，截至18日，单月沪深IPO 市场终止家数已创下年内新高。 与此同时，发行端同步降温，四季度发行规模持续走低，尤其自11月以来IPO募资金额大幅下滑。 近期，监管层频频发声，提出进一步健全用好稳市机制，加强IPO、再融资、 融资融券 等逆周期调节。 终止数量创单月新高 12月18日，思哲睿科创板IPO项目在最终注册环节“梦断上市路”。公开信息显示，该IPO项目计划募集资金20.29亿元，早在2023年“提交注册”，随后进程长期停滞，注册环节耗时超3年，如今发行人和主承销商撤回上市申请文件。 同日，",
+     "source": "东方财富资讯",
+     "zh": "12月沪深IPO终止数量创年内新高 发行端同步降温"
+    },
+    {
      "title": "“2026中国房地产产品力TOP100”发布会在沪举行",
      "link": "http://www.eeo.com.cn/2026/1220/1133882.shtml",
      "pubDate": "Sun, 20 Dec 2026 20:26:21 +0800",
      "summary": "本报讯 （记者 张文湘 见习记者 占健宇）日前，“现房时代产品价值重构——2026中国房地产产品力TOP100”发布会在上海举行。 发布会现场，《2026中国房地产企业产品力TOP100》《2026全国十大产品系》《2026全国十大作品》《中国好房子企业TOP10》《中国好房子作品TOP20》等年度榜单依次揭晓，同时发布好房子五大维度单项奖、全国潜力城市产品力特别奖等评选成果及相关白皮书。据悉，本次评选历经近两个月的数据筛选与调研...",
      "source": "经济观察网",
      "zh": "“2026中国房地产产品力TOP100”发布会在沪举行"
-    },
-    {
-     "title": "蔚来全新ET5T售价27.88万元起 瞄准30万元级家庭用车市场",
-     "link": "http://www.eeo.com.cn/2026/1220/1133881.shtml",
-     "pubDate": "Sun, 20 Dec 2026 20:26:17 +0800",
-     "summary": "本报讯 （记者刘钊） 12月19日晚，在武汉举行的2026蔚来日上，蔚来发布全新智能电动旅行车ET5T，整车售价27.88万元起，采用电池租用方式购车，售价17.08万元起。新车于当晚开启预订。 <img id=\"http://www.zqrb.cn/apipost/2026-12-20/02822daa-a55e-406a-b1c0-4226a34185eb.png\" src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/png/6174F224A41644306C78C33DB6676324.png\" alt=",
-     "source": "经济观察网",
-     "zh": "蔚来全新ET5T售价27.88万元起 瞄准30万元级家庭用车市场"
-    },
-    {
-     "title": "在湖光山色间畅享运动乐趣 “悦动山城”2026重庆龙水湖欢乐跑运动嘉年华举行",
-     "link": "http://www.eeo.com.cn/2026/1220/1133880.shtml",
-     "pubDate": "Sun, 20 Dec 2026 20:26:15 +0800",
-     "summary": "<img src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/BFB9E07A6C791F7E0E0487215A7E2AF1.jpg\" data-target=\"2134606034105933825\" data-origin=\"https://res.cqhlw.cn/contentcloud/1/ORIGINAL/MEDIA/PICTURE/2026/12/20/e45c830956354dccaf409c245ed31f0f_wh1024x683.jpg\" alt=\"“悦动山城”2026重庆龙水湖",
-     "source": "经济观察网",
-     "zh": "在湖光山色间畅享运动乐趣 “悦动山城”2026重庆龙水湖欢乐跑运动嘉年华举行"
     }
    ]
   },
@@ -2522,20 +2522,20 @@ window.INDUSTRY_DATA = {
      "zh": "NASA's Europa Clipper spacecraft snaps mesmerizing infrared views of Earth"
     },
     {
-     "title": "What do animals do before going to 'war'?",
-     "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
-     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
-     "summary": "Much like humans, animals' battle preparations are just as complex as the fighting itself.",
-     "source": "Live Science",
-     "zh": "What do animals do before going to 'war'?"
-    },
-    {
      "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
      "link": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
      "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
      "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
      "source": "Live Science",
      "zh": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region."
+    },
+    {
+     "title": "What do animals do before going to 'war'?",
+     "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
+     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
+     "summary": "Much like humans, animals' battle preparations are just as complex as the fighting itself.",
+     "source": "Live Science",
+     "zh": "What do animals do before going to 'war'?"
     },
     {
      "title": "'Farting' comet does something never seen before",

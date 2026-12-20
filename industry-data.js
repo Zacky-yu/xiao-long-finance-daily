@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/20 16:23:29",
+ "generated_at": "2026/12/20 16:34:52",
  "recent_days": 7,
  "industries": [
   {
@@ -74,6 +74,22 @@ window.INDUSTRY_DATA = {
      "zh": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour"
     },
     {
+     "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+     "link": "https://www.qbitai.com/2026/12/518011.html",
+     "pubDate": "Sat, 19 Dec 2026 15:59:08 +0000",
+     "summary": "想成为死前发财的游戏界梵高。",
+     "source": "量子位",
+     "zh": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈"
+    },
+    {
+     "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+     "link": "https://www.qbitai.com/2026/12/518009.html",
+     "pubDate": "Sat, 19 Dec 2026 15:56:44 +0000",
+     "summary": "没拍到的东西，也能被AI猜出来了！",
+     "source": "量子位",
+     "zh": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。"
+    },
+    {
      "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
      "link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
      "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
@@ -114,6 +130,14 @@ window.INDUSTRY_DATA = {
      "zh": "即梦首发“六边形战士”Seedance 2.6！死磕动作、画面和镜头控制"
     },
     {
+     "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+     "link": "https://www.qbitai.com/2026/12/517999.html",
+     "pubDate": "Sat, 19 Dec 2026 07:39:59 +0000",
+     "summary": "",
+     "source": "量子位",
+     "zh": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元"
+    },
+    {
      "title": "告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，提速5.9倍、跨数据集全面领跑",
      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081636&idx=3&sn=1c1add7e9f9d85e1ac79d2edf52d4889",
      "pubDate": "Sat, 19 Dec 2026 14:30:00 +0800",
@@ -152,6 +176,30 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 编译 | 毕伟豪 编辑｜云鹏 智东西12月19日消息，刚刚，Meta正式发布Muse Glimmer 1.5，这是一款 拥有300亿参数的多模态稠密模型 ，重点强化了编程、Agent任务执行及多模态理解能力，支持超过100万Token的上下文窗口， 单张消费级显卡即可运行 。 ▲Muse Glimmer 1.5模型卡（图源：Huggingface） Meta首席AI官、超级智能实验室负责人Alexandr Wang下场为新模型宣传，直言Muse Glimmer 1.5在保持300亿参数架构不变的情况下实现了性能的大幅跃升，能够承担更复杂的编程任务，同时依然可以在消费级硬件上本地运行。 ",
      "source": "智东西",
      "zh": "30B！Meta开源新模型：一张显卡就能跑，智能体编程打赢Kimi K3.1 Pro"
+    },
+    {
+     "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+     "link": "https://www.qbitai.com/2026/12/517993.html",
+     "pubDate": "Sat, 19 Dec 2026 00:48:24 +0000",
+     "summary": "从预测结构到设计功能，生命科学迎来关键跃迁",
+     "source": "量子位",
+     "zh": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027"
+    },
+    {
+     "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+     "link": "https://www.qbitai.com/2026/12/517995.html",
+     "pubDate": "Sat, 19 Dec 2026 00:44:48 +0000",
+     "summary": "未来数学论文的价值更多体现在叙事上",
+     "source": "量子位",
+     "zh": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明"
+    },
+    {
+     "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+     "link": "https://www.qbitai.com/2026/12/517989.html",
+     "pubDate": "Sat, 19 Dec 2026 00:38:55 +0000",
+     "summary": "编程成本暴降30%",
+     "source": "量子位",
+     "zh": "刚刚，谷歌发布新一代Gemini：为并行开发而生"
     },
     {
      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -200,54 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "Health & Bioscience",
      "source": "Google Research",
      "zh": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer"
-    },
-    {
-     "title": "OpenAI adds live video chat to ChatGPT",
-     "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-     "pubDate": "Fri, 18 Dec 2026 16:00:00 +0000",
-     "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-     "source": "TechCrunch AI",
-     "zh": "OpenAI adds live video chat to ChatGPT"
-    },
-    {
-     "title": "The Data Scientist Who Never Built a Model",
-     "link": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
-     "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
-     "summary": "SQL, statistics, and clear metrics answer many business questions without machine learning.",
-     "source": "KDnuggets",
-     "zh": "The Data Scientist Who Never Built a Model"
-    },
-    {
-     "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
-     "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
-     "pubDate": "Fri, 18 Dec 2026 14:43:28 +0000",
-     "summary": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks. The post Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Mod",
-     "source": "MarkTechPost",
-     "zh": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model"
-    },
-    {
-     "title": "GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=3&sn=f3bc12234828fe9d9d7331f8c51af7f0",
-     "pubDate": "Fri, 18 Dec 2026 22:29:00 +0800",
-     "summary": "机器人也要在工作中自我进化。",
-     "source": "机器之心",
-     "zh": "GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分"
-    },
-    {
-     "title": "「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=2&sn=407f21c2f10daeccc84124d43530f99c",
-     "pubDate": "Fri, 18 Dec 2026 22:29:00 +0800",
-     "summary": "谁掌握算力，谁就掌握谷歌。",
-     "source": "机器之心",
-     "zh": "「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光"
-    },
-    {
-     "title": "GPT-6.3 Astra封神视频，被打假了？",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=1&sn=27cf0b9c4717258299d2b946edf38336",
-     "pubDate": "Fri, 18 Dec 2026 22:29:00 +0800",
-     "summary": "演示视频真真假假。",
-     "source": "机器之心",
-     "zh": "GPT-6.3 Astra封神视频，被打假了？"
     }
    ]
   },
@@ -2250,6 +2250,14 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "经济观察报《我们的四分之一世纪》入选“2026经济媒体融合报道典型案例”",
+     "link": "http://www.eeo.com.cn/2026/1220/1133632.shtml",
+     "pubDate": "Sun, 20 Dec 2026 16:24:59 +0800",
+     "summary": "该系列报道通过数十位时代亲历者的故事，绘就出一幅属于这段岁月的集体记忆图谱，让读者在具体人物的命运与选择中感知“四分之一世纪”的真实温度，也折射了中国二十五年经济发展的巨大成就。",
+     "source": "经济观察网",
+     "zh": "经济观察报《我们的四分之一世纪》入选“2026经济媒体融合报道典型案例”"
+    },
+    {
      "title": "美联储暂停加息暂缓危机？野村：2027是“风暴前的平静”，2028是“科技、货币和政治三重周期夹击的完美风暴”",
      "link": "https://wallstreetcn.com/articles/3788530",
      "pubDate": "Sun, 20 Dec 2026 16:18:32 +0800",
@@ -2456,14 +2464,6 @@ window.INDUSTRY_DATA = {
      "summary": "12月20日，据财闻报道，二手车指数开发商Exponential Markets的数据显示，自特斯拉首席执行官（CEO）埃隆·马斯克上月初宣布逐步削减产量以来，Cybertruck的平均二手车交易价格已暴涨21%。 2024款Cybertruck在半年前的市价约为6.8万美元，而近期已飙升至8.7万美元。这比该车型的新车售价高出5000美元以上。 电动车批发平台Plug表示，部分Cybertruck甚至以超过10万美元的价格成交，有时还会引发竞标战。Plug CEO吉...",
      "source": "经济观察网",
      "zh": "特斯拉Cybertruck二手价暴涨21%，反超新车售价5000美元以上，马斯克曾感慨“一个时代的结束”"
-    },
-    {
-     "title": "@国务院，中国政府网联合 21 财经开展“我为政府工作报告提建议”活动",
-     "link": "http://www.eeo.com.cn/2026/1220/1133220.shtml",
-     "pubDate": "Sun, 20 Dec 2026 11:52:12 +0800",
-     "summary": "即日起，中国政府网（www.gov.cn）联合南方财经全媒体集团旗下 21财经客户端、南方财经网、21经济网开展“@国务院 我为政府工作报告提建议”网民建言征集活动。南方财经将认真汇总整理大家对《政府工作报告》和政府工作的建言，并转报告起草组研究和有关方面处理。",
-     "source": "经济观察网",
-     "zh": "@国务院，中国政府网联合 21 财经开展“我为政府工作报告提建议”活动"
     },
     {
      "title": "“是时候抛弃Claude了！”Anthropic“对外封禁预训练，只供内部”引众怒",

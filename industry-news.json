@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/21 04:32:13",
+ "generated_at": "2026/12/21 04:52:10",
  "recent_days": 7,
  "industries": [
   {
@@ -505,6 +505,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Locus Robotics expects purpose-built robots to outperform humanoids in warehouses in 2027",
+     "link": "https://roboticsandautomationnews.com/2026/12/20/locus-robotics-expects-purpose-built-robots-to-outperform-humanoids-in-warehouses-in-2027/109170/",
+     "pubDate": "Sun, 20 Dec 2026 20:48:23 +0000",
+     "summary": "Locus Robotics expects specialized mobile robots and coordinated automation systems to deliver greater operational value than humanoid robots in warehouses in 2027. In its annual warehouse automation outlook, the company argues that the economics of order fulfillment will continue to favor machines ",
+     "source": "Robotics & Automation",
+     "zh": "Locus Robotics expects purpose-built robots to outperform humanoids in warehouses in 2027"
+    },
+    {
      "title": "LMREA reduces shipping volume of mobile industrial workstations by 75 percent",
      "link": "https://roboticsandautomationnews.com/2026/12/20/lmrea-reduces-shipping-volume-of-mobile-industrial-workstations-by-75-percent/109162/",
      "pubDate": "Sun, 20 Dec 2026 20:21:06 +0000",
@@ -543,14 +551,6 @@
      "summary": "Billing inside Epic has always run on queues. Charges drop, claims get checked, denials land in a list, and someone works that list one account at a time. That model works when a team has enough trained people, but claim volume keeps rising while staffing stays unstable. An MGMA poll in May 2026 fou",
      "source": "Robotics & Automation",
      "zh": "How Automation is Changing Billing Work Inside Epic"
-    },
-    {
-     "title": "ABB to acquire Canadian industrial induction heating company Comaintel",
-     "link": "https://roboticsandautomationnews.com/2026/12/20/abb-to-acquire-canadian-industrial-induction-heating-company-comaintel/109149/",
-     "pubDate": "Sun, 20 Dec 2026 18:04:19 +0000",
-     "summary": "ABB has signed an agreement to acquire Comaintel, a Canadian industrial induction heating company, as it seeks to integrate heating, measurement, automation and electrification technologies for process industries. The proposed acquisition builds on a 25-year business relationship between the two com",
-     "source": "Robotics & Automation",
-     "zh": "ABB to acquire Canadian industrial induction heating company Comaintel"
     },
     {
      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -1764,7 +1764,7 @@
      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
      "pubDate": "Sun, 20 Dec 2026 19:52:05 +0000",
-     "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 23 # Comments: 3",
+     "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 28 # Comments: 3",
      "source": "Hacker News",
      "zh": "I Got a Live Feed of Everyone's Gemini Chat Titles"
     },
@@ -1796,7 +1796,7 @@
      "title": "3FS: High Performance Distributed Filesystem",
      "link": "https://github.com/deepseek-ai/3fs",
      "pubDate": "Sun, 20 Dec 2026 18:22:56 +0000",
-     "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 135 # Comments: 32",
+     "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 146 # Comments: 32",
      "source": "Hacker News",
      "zh": "3FS: High Performance Distributed Filesystem"
     },
@@ -1804,7 +1804,7 @@
      "title": "A 17 year old macOS bug",
      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
      "pubDate": "Sun, 20 Dec 2026 18:11:16 +0000",
-     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 68 # Comments: 4",
+     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 72 # Comments: 4",
      "source": "Hacker News",
      "zh": "A 17 year old macOS bug"
     },
@@ -1812,7 +1812,7 @@
      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
      "link": "https://luxir.org/",
      "pubDate": "Sun, 20 Dec 2026 17:54:24 +0000",
-     "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 37 # Comments: 5",
+     "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 39 # Comments: 5",
      "source": "Hacker News",
      "zh": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine"
     },
@@ -1828,7 +1828,7 @@
      "title": "Lode Runner 2099 (now with online vs/coop play)",
      "link": "https://loderunner2099.techpique.com",
      "pubDate": "Sun, 20 Dec 2026 17:41:43 +0000",
-     "summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 22 # Comments: 9",
+     "summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 26 # Comments: 10",
      "source": "Hacker News",
      "zh": "Lode Runner 2099 (now with online vs/coop play)"
     },
@@ -1852,7 +1852,7 @@
      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
      "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
      "pubDate": "Sun, 20 Dec 2026 16:57:50 +0000",
-     "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 110 # Comments: 48",
+     "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 117 # Comments: 51",
      "source": "Hacker News",
      "zh": "Eating blueberries increases blood flow to brain regions linked to cognition"
     },
@@ -2001,6 +2001,14 @@
    "total": 7,
    "items": [
     {
+     "title": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
+     "link": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+     "pubDate": "Sun, 20 Dec 2026 20:30:00 +0000",
+     "summary": "A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far.",
+     "source": "Engadget",
+     "zh": "Apple's iOS won't autocorrect certain words and phrases for you — here's why"
+    },
+    {
      "title": "5 signs you need to replace your home security camera",
      "link": "https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/",
      "pubDate": "Sun, 20 Dec 2026 20:00:00 +0000",
@@ -2047,14 +2055,6 @@
      "summary": "If you're sharing your screen, giving a presentation or simply working in public, you may not want every incoming iMessage to pop up for people to read.",
      "source": "Engadget",
      "zh": "How to hide your notification previews on Mac"
-    },
-    {
-     "title": "This common mistake could be eating gigabytes of your MacBook's storage",
-     "link": "https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/",
-     "pubDate": "Sun, 20 Dec 2026 18:45:00 +0000",
-     "summary": "Clear up some space by checking a storage category you might've overlooked.",
-     "source": "Engadget",
-     "zh": "This common mistake could be eating gigabytes of your MacBook's storage"
     },
     {
      "title": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",
@@ -2251,10 +2251,66 @@
     {
      "title": "SpaceX prepares to launch new test flight of Starship, largest rocket ever flown",
      "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-     "pubDate": "Sun, 20 Dec 2026 20:24:42 GMT",
+     "pubDate": "Sun, 20 Dec 2026 20:45:23 GMT",
      "summary": "If successful, the test will mark the first time SpaceX has recovered both stages on the same flight.",
      "source": "CNBC",
      "zh": "SpaceX prepares to launch new test flight of Starship, largest rocket ever flown"
+    },
+    {
+     "title": "马斯克回应阿克曼：清理主信息流换阅读体验是值得的",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959939029.html",
+     "pubDate": "Mon, 21 Dec 2026 04:37:30 +0800",
+     "summary": "比尔·阿克曼问马斯克，为什么X不再在回复、转发和点赞旁边显示帖子的浏览量。马斯克回应称，点进帖子仍可看到浏览量；如果用户不喜欢这一点，就更不会喜欢他接下来把所有互动指标从主信息流中移除的做法。他认为减少主信息流中的像素干扰是值得的。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "马斯克回应阿克曼：清理主信息流换阅读体验是值得的"
+    },
+    {
+     "title": "SpaceX发布星舰第16次试飞直播",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959938974.html",
+     "pubDate": "Mon, 21 Dec 2026 04:33:19 +0800",
+     "summary": "SpaceX 发布星舰第16次试飞直播。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "SpaceX发布星舰第16次试飞直播"
+    },
+    {
+     "title": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
+     "link": "https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1",
+     "pubDate": "Sun, 20 Dec 2026 20:30:37 GMT",
+     "summary": "Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise",
+     "source": "Financial Times",
+     "zh": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?"
+    },
+    {
+     "title": "美国参议院通过了一项两党医疗保健法案，该法案采取措施改善医疗服务的可及性",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959938731.html",
+     "pubDate": "Mon, 21 Dec 2026 04:20:39 +0800",
+     "summary": "美国参议院通过了一项两党医疗保健法案，该法案采取措施改善 医疗服务 的可及性。法案将社区卫生中心、国家卫生服务队以及部分联邦医疗保险和医疗补助项目的资金延长至2027年。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国参议院通过了一项两党医疗保健法案，该法案采取措施改善医疗服务的可及性"
+    },
+    {
+     "title": "以防长：若90天内哈马斯未能解除武装 以方将自行采取行动",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959938822.html",
+     "pubDate": "Mon, 21 Dec 2026 04:20:21 +0800",
+     "summary": "当地时间20日，以色列国防部长利伯曼在耶路撒冷会见由美国主导的所谓“和平委员会”加沙事务高级代表姆拉德诺夫及该委员会高级官员托尼·布莱尔时表示，如果委员会在90天内未能成功解除巴勒斯坦伊斯兰抵抗运动（哈马斯）武装，以色列将动用一切可用手段自行采取行动。 据以色列国防部长办公室的声明，利伯曼在会谈中强调，以色列致力于落实美国提出的关于结束加沙冲突的“20点计划”，并将为其实施提供全面合作。利伯曼同时强调，解除哈马斯武装是推进加沙重建的前提。他表示，如果委员会解除哈马斯武装的努力在90天后仍未成功，“以色列将动用一切可用手段解除哈马斯武装”。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "以防长：若90天内哈马斯未能解除武装 以方将自行采取行动"
+    },
+    {
+     "title": "欧洲之星：（就数据安全事件）已立即采取行动以控制该事件",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959938647.html",
+     "pubDate": "Mon, 21 Dec 2026 04:19:50 +0800",
+     "summary": "欧洲之星：（就 数据安全 事件）已立即采取行动以控制该事件。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "欧洲之星：（就数据安全事件）已立即采取行动以控制该事件"
+    },
+    {
+     "title": "欧洲之星：我们注意到12月17日发生了一起涉及欧洲之星供应商应用程序的数据安全事件",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959938538.html",
+     "pubDate": "Mon, 21 Dec 2026 04:19:49 +0800",
+     "summary": "欧洲之星：我们注意到12月17日发生了一起涉及欧洲之星供应商应用程序的 数据安全 事件。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "欧洲之星：我们注意到12月17日发生了一起涉及欧洲之星供应商应用程序的数据安全事件"
     },
     {
      "title": "SA Asks: Which biotechs are most likely to be acquired near term?",
@@ -2273,22 +2329,6 @@
      "zh": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House"
     },
     {
-     "title": "科技投资逻辑演变 公募细算AI产业“经济账”",
-     "link": "https://stock.eastmoney.com/news/11215,202612213959937153.html",
-     "pubDate": "Mon, 21 Dec 2026 03:58:07 +0800",
-     "summary": "近期，全球科技资产的定价逻辑正在发生变化。随着 人工智能 产业进入新一轮发展阶段，市场对产业链资本开支的关注逐渐延伸至订单兑现、商业化进展及现金流质量。 从近期公募资金的动向来看，硬科技仍是机构资金布局的重要方向，但不同市场及细分赛道之间的资金流向已出现明显分化。部分业内人士认为，随着海外利率环境变化，科技企业将产业发展机遇转化为实际盈利的能力，并成为影响投资决策的重要因素。 资金持续布局硬科技 12月以来，股票型ETF持续获得资金净流入，科创板宽基及 半导体 相关产品成为资金布局的重点。Wind数据显示，截至12月20日，12月以来股票型ETF合计 净流入超过1200亿元 ，其中宽基ETF净",
-     "source": "东方财富股票",
-     "zh": "科技投资逻辑演变 公募细算AI产业“经济账”"
-    },
-    {
-     "title": "中央农村工作会议定调强农主线 农业上市公司迎发展新机遇",
-     "link": "https://stock.eastmoney.com/news/11219,202612213959936449.html",
-     "pubDate": "Mon, 21 Dec 2026 03:52:23 +0800",
-     "summary": "12月17日至18日，中央农村工作会议在北京召开。会议对2027年“三农”工作作出部署，提出要 着力保障粮食等重要 农产品 稳定供给 ，统筹保数量、保多样、保质量，做好农资保供稳价，切实抓好农业防灾减灾。会议还提出， 强化科技赋能，抓好种业振兴 ，加快先进适用 农机 研发应用。 多位受访专家表示，这次中央农村工作会议释放明确政策导向，对 种业、 农机 、规模化种植 等领域的农业企业形成积极引导。会议凸显对农业科技型主体的扶持导向，有利于畅通“产业创新—资本支持”的良性循环，引导各类资源向切实服务粮食安全的优质涉农主体集聚。 农产品 保供再加码 粮食生产是“三农”工作的重中之重，每年中央农村工作",
-     "source": "东方财富股票",
-     "zh": "中央农村工作会议定调强农主线 农业上市公司迎发展新机遇"
-    },
-    {
      "title": "'Doomsday' powers record $462M box office weekend as 'Dune' dominates IMAX",
      "link": "https://seekingalpha.com/news/4684874-doomsday-powers-record-462m-box-office-weekend-as-dune-dominates-imax?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 20 Dec 2026 14:48:37 -0500",
@@ -2305,44 +2345,12 @@
      "zh": "Brazil’s Raizen taps Moelis, Citi for potential $9B fuel business sale: Reuters"
     },
     {
-     "title": "创新、扩能、强基 现代化产业体系建设“纲举目张”",
-     "link": "https://fund.eastmoney.com/news/11383,202612213959936893.html",
-     "pubDate": "Mon, 21 Dec 2026 03:32:23 +0800",
-     "summary": "中央经济工作会议把“因地制宜发展新质生产力，加快建设现代化产业体系”作为推动经济转型发展的重要任务加以部署。近日，工业和信息化部、科技部、中国人民 银行 等多部门分别召开会议，围绕 创新育新、扩能提质、强基增效 推出配套举措。 受访专家表示，产业政策重心正 从“补短板、防断链”，转向推动传统产业、新兴产业梯次接续，比拼产业 综合 竞争力 。 创新育新推进产业结构优化升级 科技创新是现代化产业体系的核心动力，新旧产业梯次迭代、协同升级，是培育长期增长动能的关键抓手。 在部署明年工作时，工业和信息化部明确，要推进产业结构优化升级，实施传统产业焕新行动，实施发展壮大工业新兴产业打造新动能、国家高新区",
-     "source": "东方财富股票",
-     "zh": "创新、扩能、强基 现代化产业体系建设“纲举目张”"
-    },
-    {
      "title": "Anthropic to block Claude from being used to pretrain new AI models",
      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
      "pubDate": "Sun, 20 Dec 2026 19:30:58 GMT",
      "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
      "source": "CNBC",
      "zh": "Anthropic to block Claude from being used to pretrain new AI models"
-    },
-    {
-     "title": "中国地震台网正式测定：12月21日03时00分在新疆和田地区和田县（北纬36.60度，东经80.00度）发生3.2级地震",
-     "link": "https://finance.eastmoney.com/news/1351,202612213959938139.html",
-     "pubDate": "Mon, 21 Dec 2026 03:12:34 +0800",
-     "summary": "中国地震台网正式测定：12月21日03时00分在新疆和田地区和田县（北纬36.60度，东经80.00度）发生3.2级地震，震源深度30千米。 （文章来源：央视新闻客户端）",
-     "source": "东方财富股票",
-     "zh": "中国地震台网正式测定：12月21日03时00分在新疆和田地区和田县（北纬36.60度，东经80.00度）发生3.2级地震"
-    },
-    {
-     "title": "伊朗政府机构将暂停办公一天以节约能源",
-     "link": "https://finance.eastmoney.com/news/1356,202612213959937745.html",
-     "pubDate": "Mon, 21 Dec 2026 03:08:15 +0800",
-     "summary": "据伊朗伊斯兰共和国通讯社20日报道，伊朗政府发言人穆哈杰拉尼当天表示，为节约能源，伊朗全国政府机构将于22日暂停办公一天。穆哈杰拉尼说，这一决定已获伊朗内阁批准。届时， 银行 值班网点、公共服务机构和警务机构将维持运转，教学活动将转为线上并推迟两小时开始。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "伊朗政府机构将暂停办公一天以节约能源"
-    },
-    {
-     "title": "2027年能源领域重点任务“圈定” 适度超前扩大有效投资 一大批能源项目蓄势待发",
-     "link": "https://finance.eastmoney.com/news/1352,202612213959936793.html",
-     "pubDate": "Mon, 21 Dec 2026 03:00:16 +0800",
-     "summary": "适度超前扩大有效投资 ，2027年一大批能源项目建设将“提速”。上海证券报记者从国家能源局获悉，近日召开的2027年全国能源工作会议已经“圈定”明年能源领域重点任务，包括把 新型电网打造为“六张网”建设排头兵 。这意味着新型电网建设将更快一步。 国家能源局相关负责人表示，能源项目投资规模大、带动效应强，在全社会固定资产投资中占据重要位置。随着中国式现代化深入推进，特别是“六张网”融合、“ 人工智能 +”等飞速发展，能源消费还将刚性增长， 2030年全国能源 综合 生产能力要达到58亿吨标准煤 ，新型电网、电源、 煤炭 、油气仍有很大投资空间，新型储能、深远海海上风电、绿色燃料等领域更是增长潜力",
-     "source": "东方财富股票",
-     "zh": "2027年能源领域重点任务“圈定” 适度超前扩大有效投资 一大批能源项目蓄势待发"
     },
     {
      "title": "US intelligence points to Russia in deadly Serbian blast",
@@ -2479,14 +2487,6 @@
      "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
      "source": "CNBC",
      "zh": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says"
-    },
-    {
-     "title": "12月20日晚间央视新闻联播要闻集锦",
-     "link": "https://finance.eastmoney.com/news/1345,202612203959896851.html",
-     "pubDate": "Sun, 20 Dec 2026 21:00:27 +0800",
-     "summary": "今日摘要 习近平总书记指出，要把海南 自由贸易港 打造成为引领我国新时代对外开放的重要门户。锚定这个目标，海南 自由贸易港 科学有序推进全岛封关运作，让政策红利持续释放，高水平对外开放迈出坚实步伐。 群众身边不正之风和腐败问题集中整治开展以来，各级纪检监察机关惩贪腐、治顽疾、办实事，回应群众期盼，厚植党的执政根基。 今年前11个月，新质生产力等重点领域投资较快增长，现代化产业体系加快建设。 针对招投标规则不一、监管交叉难题，【一线调研】今天走进浙江，看当地如何破除地方壁垒，护航公平竞争。 朝鲜媒体批评日本企图重走侵略老路。 伊朗称，又有四艘“违规”油轮在霍尔木兹海峡爆炸。 内容速览 【新思想引",
-     "source": "东方财富资讯",
-     "zh": "12月20日晚间央视新闻联播要闻集锦"
     }
    ]
   },

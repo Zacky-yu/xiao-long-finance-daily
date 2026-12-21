@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-21T04:29:20.264Z",
+  "generatedAt": "2026-12-21T04:49:29.132Z",
   "count": 40,
   "items": [
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "pubDate": "Mon, 21 Dec 2026 04:30:00 GMT",
+      "content": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "source": "US",
+      "category": "全球综合"
+    },
     {
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
       "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
@@ -17,14 +25,6 @@
       "content": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
       "source": "US",
       "category": "半导体"
-    },
-    {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "pubDate": "Sun, 20 Dec 2026 17:05:00 GMT",
-      "content": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "source": "US",
-      "category": "全球综合"
     },
     {
       "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",

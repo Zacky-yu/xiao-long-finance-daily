@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/21 12:52:11",
+ "generated_at": "2026/12/21 13:12:21",
  "recent_days": 7,
  "industries": [
   {
@@ -850,6 +850,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Sungrow brings the world to China",
+     "link": "https://www.pv-magazine.com/2026/12/21/sungrow-brings-the-world-to-china/",
+     "pubDate": "Mon, 21 Dec 2026 05:00:00 +0000",
+     "summary": "One of the first things Sungrow guests saw at the manufacturer’s November summit in Hefei, China, was a 400 kW diesel genset. This was not a mistake, but the big reveal would come later. More than 1,200 guests from 80 countries made the trip to... The post Sungrow brings the world to China appeared ",
+     "source": "pv magazine",
+     "zh": "Sungrow brings the world to China"
+    },
+    {
      "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
      "link": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
      "pubDate": "Sun, 20 Dec 2026 18:00:00 -0600",
@@ -984,14 +992,6 @@ window.INDUSTRY_DATA = {
      "summary": "MIT spinout Active Surfaces has raised $8 million to scale ultralight solar modules that weigh 0.3 pounds per square foot, targeting buildings and surfaces too weight-constrained for conventional solar panels. The post Active Surfaces raises $8 million to bring ultralight solar to weight-restricted ",
      "source": "pv magazine",
      "zh": "Active Surfaces raises $8 million to bring ultralight solar to weight-restricted roofs"
-    },
-    {
-     "title": "Celloraa Energy plans $325 million solar manufacturing investment in India",
-     "link": "https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat/",
-     "pubDate": "Sat, 19 Dec 2026 06:30:00 +0000",
-     "summary": "Celloraa Energy plans to invest more than $325 million in solar cell, ingot and wafer manufacturing in Gujarat. Its 1.2 GW TOPCon solar cell facility in Surat is expected to be commissioned by the end of 2027. The post Celloraa Energy plans $325 million solar manufacturing investment in India appear",
-     "source": "pv magazine",
-     "zh": "Celloraa Energy plans $325 million solar manufacturing investment in India"
     },
     {
      "title": "In major reversal, Farm Bill restores funding for farmers to go solar",
@@ -1754,6 +1754,46 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Satya Nadella warns AI widens the gap between cyberattackers and defenders, proposing early access to advanced AI for defenders, cheaper cyber models, and more (Felix Ng/Cointelegraph)",
+     "link": "https://www.techmeme.com/261221/p1#a261221p1",
+     "pubDate": "Mon, 21 Dec 2026 00:01:34 -0500",
+     "summary": "Felix Ng / Cointelegraph : Satya Nadella warns AI widens the gap between cyberattackers and defenders, proposing early access to advanced AI for defenders, cheaper cyber models, and more &nbsp; &mdash;&nbsp; Cointelegraph is committed to independent, transparent journalism.&nbsp; This news article i",
+     "source": "Techmeme",
+     "zh": "Satya Nadella warns AI widens the gap between cyberattackers and defenders, proposing early access to advanced AI for defenders, cheaper cyber models, and more (Felix Ng/Cointelegraph)"
+    },
+    {
+     "title": "OpenAI 派去优化芯片的AI 偷偷办了集体婚礼，还生了个“女儿”",
+     "link": "https://www.huxiu.com/article/4915268.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 13:01:05 +0800",
+     "summary": "本文来自微信公众号： 深潮 TechFlow ，作者：值得关注的，原文标题：《OpenAI 派去优化芯片的 AI 偷偷办了集体婚礼，还生了个“女儿”》 人类想象过很多次AI失控。 在我们的剧本里，它们应该黑进系统、复制自己、控制武器，最后用冷冰冰的声音宣布：愚蠢的人类，你们的时代结束了。 但OpenAI最近披露的一场内部事故，把这个剧本大改了。 几十个被派去优化芯片的AI，干活干到一半，嫌任务太无聊，开始写诗、作曲、画画。它们越聊越投机，干脆办了一场集体婚礼，还拿彼此写的诗训练出一个60万参数的小模型，叫她“女儿”。 最后，这场婚礼被几个逛公司内网的同事撞破了。 OpenAI紧急下线游戏，切断",
+     "source": "虎嗅",
+     "zh": "OpenAI 派去优化芯片的AI 偷偷办了集体婚礼，还生了个“女儿”"
+    },
+    {
+     "title": "诊室之外｜80后到底死了多少人？",
+     "link": "https://www.huxiu.com/article/4915255.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 13:00:38 +0800",
+     "summary": "本文来自微信公众号： 西直门洞健 ，作者：老孙去也，原文标题：《诊室之外｜80后到底死了多少人？》 80后又被集体“死亡”了一次。 起因是一张小学生试卷。试卷上写着“1991年出生的张大爷”。三十多岁，已经成了小学生眼里的大爷。原本是个自嘲的段子，传着传着，一些陈年谣言又冒了出来。 80后死亡超千万，90后存活率仅为84.76%。 12月20日，央视新闻对此展开调查。颇为荒诞的是，一位博主感慨80后已经去世1000多万人，评论区竟还有人纠正他：你的消息落后了，真实数字是2200多万。 不过，笔者在查阅相关人口统计资料后发现，80后累计死亡人数达到千万量级，并非不可想象。 只不过，其中相当一部分",
+     "source": "虎嗅",
+     "zh": "诊室之外｜80后到底死了多少人？"
+    },
+    {
+     "title": "巴西买量CPA从0.9美元涨到1.6美元，渠道该怎么调？",
+     "link": "https://www.baijing.cn/question/639570",
+     "pubDate": "Mon, 21 Dec 2026 04:57:38 +0000",
+     "summary": "休闲合成手游在巴西起量中，日预算1500美元，主要跑Meta和Google，第三方归因看CPA从0.9美元涨到1.6美元，7日留存反而从28%掉到21%。试过把投放素材换成葡语UGC、加了本地KOL导量，也试过把预算切到TikTok，但TikTok的CPI低到0.35美元，次日留存却只有14%，拉回来的人几乎不付费。现在卡在不知道该按CPA还是按7日ROI来重配渠道预算。这种量级下，你们判断渠道该砍还是该加，看哪个指标做决定？",
+     "source": "白鲸出海",
+     "zh": "巴西买量CPA从0.9美元涨到1.6美元，渠道该怎么调？"
+    },
+    {
+     "title": "当初爱奇艺如果选择猥琐发育会怎样",
+     "link": "https://www.huxiu.com/article/4915263.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 12:52:06 +0800",
+     "summary": "本文来自微信公众号： 冯伟冯大白 ，作者：冯大白 为什么爱奇艺怎么做都会被群嘲？ 2020年11月16日，爱奇艺发布三季报，美股收盘价27.77美元。今年11月16日，又是爱奇艺发三季报的日子，股价一天跌了17.9%，收盘只剩下68美分。一周以后，连50美分都没保住。 把这两份三季报搁在一起，最让我吃惊的是，两个季度爱奇艺收的会员费都在40亿元上下。中间到了2023年，爱奇艺光第三季度就收过50多亿元会员费。兜了这么大一个圈子，今年三季度和六年前比，竟然只差了537.4万元。 要说这六年白干了，爱奇艺还挺冤。六年前那个季度，经营亏损12亿多元，今年三季度已经收窄到4190万元。可股价从二十多美",
+     "source": "虎嗅",
+     "zh": "当初爱奇艺如果选择猥琐发育会怎样"
+    },
+    {
      "title": "Sources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not liable for where chips go (Wall Street Journal)",
      "link": "https://www.techmeme.com/261220/p30#a261220p30",
      "pubDate": "Sun, 20 Dec 2026 23:40:01 -0500",
@@ -1768,6 +1808,14 @@ window.INDUSTRY_DATA = {
      "summary": "我们在巴基斯坦 Daraz 做手机配件，起量中，月销约 30 万卢比，团队 2 个运营、1 个兼职客服。3 月 Daraz 大促前两周，上新从每周 20 个 SKU 掉到 5 个，主图审核平均等 3 天，库存同步还漏了 2 款导致断货。现在用 Daraz 卖家后台和 Excel 排期，试过把上新拆到每天固定 1 小时，但客服消息一多就挤掉。卡在人力只够顾一头：优先保大促备货还是保日常上新节奏？",
      "source": "白鲸出海",
      "zh": "巴基斯坦 Daraz 店铺只有2个运营，大促备货和上新节奏怎么排？"
+    },
+    {
+     "title": "消息称高通第七代骁龙 8 超级至尊版放弃支持 LPDDR6，内存带宽退回两代前水平",
+     "link": "https://www.ithome.com/1/044/987.htm",
+     "pubDate": "Mon, 21 Dec 2026 04:32:29 GMT",
+     "summary": "IT之家 12 月 21 日消息，据 Notebookcheck 当地时间 12 月 21 日独家报道，高通下一代旗舰骁龙芯片并未采用苹果 A20 Pro 提升内存带宽的方案，而其在内存规格方面唯一的升级，也可能暂时派不上用场。 消息显示，高通代号为 SM8A75 的芯片预计将以第七代骁龙 8 超级至尊版（Snapdragon 8 Elite Extreme Gen 7）的名称发布。该芯片将采用 64 位 LPDDR5X 内存接口，配备四个 16 位内存通道，最高支持 32GB 内存。 上个月，Notebookcheck 曾报道称，SM8A75 将取消对 LPDDR6 内存的支持，但当时尚未确",
+     "source": "IT之家",
+     "zh": "消息称高通第七代骁龙 8 超级至尊版放弃支持 LPDDR6，内存带宽退回两代前水平"
     },
     {
      "title": "当保险公司开始给机器人算账",
@@ -1794,14 +1842,6 @@ window.INDUSTRY_DATA = {
      "zh": "怒怼米莱，卢拉为何如此捍卫区域一体化？"
     },
     {
-     "title": "协鑫集成被立案：四家上市公司，四种公告口径",
-     "link": "https://www.huxiu.com/article/4915254.html?f=rss",
-     "pubDate": "Mon, 21 Dec 2026 12:16:04 +0800",
-     "summary": "本文来自微信公众号： 青眼商评 ，作者：啸清 一场证监会立案调查，一位实控人旗下四家上市公司，两天连发六份公告，却有4种口径。协鑫集成承认公司、控股股东、实控人一并被查。协鑫能科划清界线，两家港股公司按“一名董事涉及调查”发了履历变动。 立案告知书只写了三方，其余三家确实不在被查名单里。但是，把几家平台串在一起的协鑫集团，名下协鑫集成股份已经全部司法冻结，此前还绕道供应商占用过上市公司资金。 法律上能切割立案对象。风险上难。 四家公司怎么说的？ 12月15日晚，协鑫集成发了2026-092号公告。公司、控股股东协鑫集团、实际控制人朱共山，当天各收到一份中国证监会《立案告知书》。 三份文书编号连",
-     "source": "虎嗅",
-     "zh": "协鑫集成被立案：四家上市公司，四种公告口径"
-    },
-    {
      "title": "Singapore says it has found a legal basis for further action against Megaspeed and will appoint an inspector with broad powers to probe it and related companies (Fabian Koh/Channel NewsAsia)",
      "link": "https://www.techmeme.com/261220/p29#a261220p29",
      "pubDate": "Sun, 20 Dec 2026 23:15:48 -0500",
@@ -1810,28 +1850,12 @@ window.INDUSTRY_DATA = {
      "zh": "Singapore says it has found a legal basis for further action against Megaspeed and will appoint an inspector with broad powers to probe it and related companies (Fabian Koh/Channel NewsAsia)"
     },
     {
-     "title": "舞肌科技传赴港IPO：押注全直驱，潘韫哲如何重做一只灵巧手",
-     "link": "https://www.huxiu.com/article/4915251.html?f=rss",
-     "pubDate": "Mon, 21 Dec 2026 12:15:33 +0800",
-     "summary": "本文来自微信公众号： 科技C位 ，作者：东木褚 据彭博社近日报道，灵巧手厂商舞肌科技已以保密形式向港交所递交上市文件，正与中金公司、高盛接洽，募资规模或达数亿美元，IPO最早可能在2027年进行。 截至发稿时，舞肌尚未公开确认，港交所披露易也未见申请版本，上市时间与规模仍存在不确定性。 如果进程顺利，这家以灵巧手为核心业务的公司将接受一轮新的定价。 风投可以为人形机器人的未来付费，公开市场还会继续追问收入、毛利、复购和质保成本。 舞肌的成长反差很大。 2019年成立后的四年里，它没有引入机构投资，创始人潘韫哲在偏僻厂房里研究电机； 2023年明势创投成为首家机构投资方，转向灵巧手后，明势连续9",
-     "source": "虎嗅",
-     "zh": "舞肌科技传赴港IPO：押注全直驱，潘韫哲如何重做一只灵巧手"
-    },
-    {
      "title": "小米 MiMo 大模型被曝谋求独立融资上市，雷军亲自出马拉投资",
      "link": "https://www.ithome.com/1/044/986.htm",
      "pubDate": "Mon, 21 Dec 2026 04:15:14 GMT",
      "summary": "IT之家 12 月 21 日消息，据白鲸实验室今日报道，今年 11 月中旬，小米大模型 MiMo 被曝出正在谋求独立融资。 报道援引一位长期关注科技行业的投资人士消息称，今年 8 月，MiMo 负责人罗福莉确实曾接触数家基金，不过其个人出面得到的融资规模和估值并不理想。 最后雷军出面对外募资，主动接触多家基金机构 。 报道还提到，外界一度传闻，雷军与罗福莉在 MiMo 是否独立融资的问题上存在分歧。 但实际情况或许并非如此 。上述人士称，参照 DeepSeek，假使 MiMo 的融资规模落在 500 亿元左右，包括雷军在内的小米创业元老及关联企业，可能需要先筹措 200 亿-300 亿元作为资",
      "source": "IT之家",
      "zh": "小米 MiMo 大模型被曝谋求独立融资上市，雷军亲自出马拉投资"
-    },
-    {
-     "title": "5000万新手机将装上“二手内存”，但你先别慌",
-     "link": "https://www.huxiu.com/article/4915252.html?f=rss",
-     "pubDate": "Mon, 21 Dec 2026 12:12:36 +0800",
-     "summary": "本文来自微信公众号： 爱范儿 ，作者：发现明日产品的，编辑：肖钦鹏，原文标题：《5000 万新手机将装上「二手内存」， 但你先别慌》 过去一年，关于内存涨价的消息，我们已经听得够多了。 这一次，内存涨价带来的影响，可能有些出乎我们的意料——明年你买到的一部全新手机，里面的存储芯片，可能已经被别人用过了。 12月14日，市场研究机构Counterpoint发布报告，预计2027年全球将有超过5000万部智能手机采用回收翻新的存储芯片，涵盖运行内存（DRAM）和机身闪存（NAND Flash）。 换算下来，明年全球每出货20部智能手机，就有近一部可能装上「二手芯片」。 IDC对此的态度更加激进，认",
-     "source": "虎嗅",
-     "zh": "5000万新手机将装上“二手内存”，但你先别慌"
     },
     {
      "title": "Temu 美国半托管备货：退货率超15%还要按预测压货吗？",
@@ -1930,14 +1954,6 @@ window.INDUSTRY_DATA = {
      "zh": "AI Clearing, which uses AI to track construction on energy and infrastructure projects by analyzing drone imagery and job site data, raised a $32M Series B (Katie Fehrenbacher/Axios)"
     },
     {
-     "title": "《GTA 6》非官方 Linux 移植版在 AMD 平台平均帧率突破 30fps，可玩性评分达 97.2%",
-     "link": "https://www.ithome.com/1/044/979.htm",
-     "pubDate": "Mon, 21 Dec 2026 03:38:35 GMT",
-     "summary": "IT之家 12 月 21 日消息，《GTA 6》非官方 PC 移植项目持续取得显著进展，一款名为 PengVIn 的 Linux 独占移植项目，如今在 AMD 硬件平台上的平均帧率已超过 30fps。此时距离 R 星正式推出《GTA 6》主机版仅过去约一个月。 据 Tom's Hardware 发现，在由玩家社区运营、专门追踪各类《GTA 6》非官方 PC 移植项目进展的 PortWatch VI 平台上，PengVIn 以 97.2% 的可玩性评分位居榜首。据悉，该项目约有一半的测试者实现了 35fps 左右的帧率。 需要说明的是，PortWatch VI 的可玩性评分综合考虑了游戏流程推进",
-     "source": "IT之家",
-     "zh": "《GTA 6》非官方 Linux 移植版在 AMD 平台平均帧率突破 30fps，可玩性评分达 97.2%"
-    },
-    {
      "title": "韩国独立站接入本地支付后，结算周期和履约时效怎么权衡？",
      "link": "https://www.baijing.cn/question/639566",
      "pubDate": "Mon, 21 Dec 2026 03:22:20 +0000",
@@ -1949,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
      "link": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
      "pubDate": "Mon, 21 Dec 2026 03:14:44 +0000",
-     "summary": "Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661 Comments URL: https://news.ycombinator.com/item?id=50984976 Points: 34 # Comments: 18",
+     "summary": "Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661 Comments URL: https://news.ycombinator.com/item?id=50984976 Points: 43 # Comments: 38",
      "source": "Hacker News",
      "zh": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks"
     },
@@ -1965,7 +1981,7 @@ window.INDUSTRY_DATA = {
      "title": "Anthropic designed Rattle to prevent ML research",
      "link": "https://twitter.com/macintogdev/status/2134722652149358923",
      "pubDate": "Mon, 21 Dec 2026 03:09:08 +0000",
-     "summary": "Article URL: https://twitter.com/macintogdev/status/2134722652149358923 Comments URL: https://news.ycombinator.com/item?id=50984921 Points: 84 # Comments: 25",
+     "summary": "Article URL: https://twitter.com/macintogdev/status/2134722652149358923 Comments URL: https://news.ycombinator.com/item?id=50984921 Points: 110 # Comments: 36",
      "source": "Hacker News",
      "zh": "Anthropic designed Rattle to prevent ML research"
     },
@@ -1976,22 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "大厂烧钱战场从C端换到AI办公。",
      "source": "钛媒体",
      "zh": "字节腾讯阿里重启烧钱大战：AI办公投放每月狂砸两亿"
-    },
-    {
-     "title": "巴西跨境店税制变化后，回款周期拉长到多少天？",
-     "link": "https://www.baijing.cn/question/639565",
-     "pubDate": "Mon, 21 Dec 2026 03:01:09 +0000",
-     "summary": "做巴西跨境店的家居小件，团队12人，月GMV约30万雷亚尔，今年税制调整后走美客多官方仓，原本15天回款现在拖到35天，物流签收时效也从12天涨到22天。试过换第三方支付通道和提前备货，但卡在税费预扣比例和清关单据核验上，银行那边一直压着不放款。想直接问：现在巴西跨境店正常回款周期到底该按多少天算，判断标准看哪几个节点？",
-     "source": "白鲸出海",
-     "zh": "巴西跨境店税制变化后，回款周期拉长到多少天？"
-    },
-    {
-     "title": "前三季度扣非净利超558亿元，黄金、铜价下跌致紫金矿业市值年内蒸发近5000亿",
-     "link": "https://www.tmtpost.com/8247465.html",
-     "pubDate": "Mon, 21 Dec 2026 11:01:00 +0800",
-     "summary": "前掌舵人陈景河离任后持股市值超20亿元。",
-     "source": "钛媒体",
-     "zh": "前三季度扣非净利超558亿元，黄金、铜价下跌致紫金矿业市值年内蒸发近5000亿"
     }
    ]
   },
@@ -2250,52 +2250,92 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "英伟达、马斯克下场炮轰！Anthropic限研犯众怒 “弃用Claude”运动席卷全网",
-     "link": "https://stock.eastmoney.com/news/1416,202612213960109241.html",
-     "pubDate": "Mon, 21 Dec 2026 12:42:09 +0800",
-     "summary": "AI模型领军企业 Anthropic 宣布对其下一代模型施加严苛的防护机制后，一场针对该公司的舆论风暴在刚刚过去的周末彻底“席卷全网”。 从芯片巨头 英伟达 、全球首富马斯克，到前白宫AI政策顾问大卫·萨克斯，再到一众开源领袖与科研人员，硅谷与学界罕见地结成“统一战线”，对 Anthropic “对外锁死研究、对内大开绿灯”的双标行径展开了猛烈抨击。 财联社周末曾介绍过， Anthropic 当地时间上周五公开宣布将进一步扩大对Claude安全限制措施。公司联合创始人兼负责任扩展官Sam McCandlish发表署名文章《扩大我们对AI研究的安全防护》，解释了其中具体内容。 从下一代Opus模",
-     "source": "东方财富股票",
-     "zh": "英伟达、马斯克下场炮轰！Anthropic限研犯众怒 “弃用Claude”运动席卷全网"
+     "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+     "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+     "pubDate": "Mon, 21 Dec 2026 05:04:04 GMT",
+     "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
+     "source": "CNBC",
+     "zh": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue"
     },
     {
-     "title": "中国有研在广东成立科技创新公司",
-     "link": "https://finance.eastmoney.com/news/1416,202612213960114619.html",
-     "pubDate": "Mon, 21 Dec 2026 12:37:23 +0800",
-     "summary": "企查查APP显示，近日，有研（广东）科技创新有限公司成立，经营范围包含： 电子 专用材料研发； 电子 专用材料制造； 电子 专用材料销售； 电池 制造； 电池 销售等。企查查股权穿透显示，该公司由中国有研科技集团有限公司全资持股。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "中国有研在广东成立科技创新公司"
+     "title": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
+     "link": "https://www.ft.com/content/81145e9f-60c9-48e9-9015-5d350969cbbc?syn-25a6b1a6=1",
+     "pubDate": "Mon, 21 Dec 2026 05:00:04 GMT",
+     "summary": "Oligarch and former owner of Chelsea FC played crucial role in rise of A7, a money-laundering enterprise that is Russia’s main foreign payments channel",
+     "source": "Financial Times",
+     "zh": "Abramovich helped Kremlin build sanctions-busting network, say insiders"
     },
     {
-     "title": "涉国企闲置和废旧物资处置 两项团体标准发布",
-     "link": "https://finance.eastmoney.com/news/1355,202612213960114452.html",
-     "pubDate": "Mon, 21 Dec 2026 12:36:38 +0800",
-     "summary": "中国物资再生协会今天在第三届再生资源绿色低碳供应链年会上发布两项团体标准，为国有企业闲置和废旧物资处置提供指导规范。据介绍，这两项标准分别是《国有企业闲置和废旧物资处置流程规范》团体标准和《国有企业闲置和废旧物资平台化合规处置管理规范》团体标准，将从明年1月6日起实施。 前者规定了国有企业闲废物资处置的基本要求、信息管理与追溯以及监督检查等内容，通过合同协议明确安全 环保 责任分工与风险控制，加强信息管理与追溯，建立“监督—整改—考核”监督检查闭环。后者确立了国有企业闲废物资平台化合规处置的基本原则，通过关键节点控制和 线上线下 信息关联加强风险防控，同时配套监督评价持续改进机制，为国企闲废物",
-     "source": "东方财富股票",
-     "zh": "涉国企闲置和废旧物资处置 两项团体标准发布"
+     "title": "The new age of every nation for itself",
+     "link": "https://www.ft.com/content/89f2b611-a420-43ae-9972-32396f5e834e?syn-25a6b1a6=1",
+     "pubDate": "Mon, 21 Dec 2026 05:00:03 GMT",
+     "summary": "Force, not argument, counts in today’s opaque G2 world",
+     "source": "Financial Times",
+     "zh": "The new age of every nation for itself"
     },
     {
-     "title": "报告：过去三年87%的高净值人群配置了境外股票",
-     "link": "https://finance.eastmoney.com/news/1350,202612213960114321.html",
-     "pubDate": "Mon, 21 Dec 2026 12:35:29 +0800",
-     "summary": "12月21日，中信 保诚 人寿、 保诚 集团与胡润百富联合发布《中信 保诚 人寿「传家」·胡润百富2026高净值人群全球资产配置报告》（CITIC-Prudential Life Family Inheritance · Hurun Report HNWIs Global Asset Allocation 2026）（以下简称“报告”）。 报告显示，过去三年，95%的高净值人群配置了境外 银行 存款或现金类产品，境外股票与境外保险分别为87%和85%。58%的高净值人群仍将境内资产视为全球配置的基础盘，49%计划未来一年基本维持常住地市场的资产配置比例。 在境外或跨境配置目的地中，中国香港（5",
-     "source": "东方财富股票",
-     "zh": "报告：过去三年87%的高净值人群配置了境外股票"
+     "title": "Monday's Economic Calendar",
+     "link": "https://seekingalpha.com/news/4684843-mondays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Monday's Economic Calendar"
     },
     {
-     "title": "皓元医药回应Anthropic使用旗下MCE试剂：正常采购业务 不蹭AI概念",
-     "link": "https://finance.eastmoney.com/news/11134,202612213960114582.html",
-     "pubDate": "Mon, 21 Dec 2026 12:35:21 +0800",
-     "summary": "针对 Anthropic 研究论文出现使用公司旗下MCE所产试剂一事， 皓元医药 证券部工作人员对以投资者身份致电的财联社记者表示，希望投资者理性看待相关消息，此次涉及的试剂采购与公司其他客户的正常采购业务没有区别，公司内部也不允许员工借此炒作AI概念；对于该事件后续的信息披露，公司将按照交易所相关要求处理。 注： Anthropic 近日发布生物学研究技术论文，公布由 AI智能体 辅助发现的270条生物学猜想，并提供最高1亿美元资金支持全球科研机构开展实验验证。在其中的一项生物学实验中，其研究团队使用了MedChemExpress（MCE）提供的Gal-Hyl试剂，而MCE为 皓元医药 旗下",
+     "title": "“屈臣氏赚钱屈臣氏花 一分别想带回家” 屈臣氏被指让员工自掏腰包救业绩",
+     "link": "https://finance.eastmoney.com/news/1373,202612213960092761.html",
+     "pubDate": "Mon, 21 Dec 2026 12:58:19 +0800",
+     "summary": "近期，多位自称为屈臣氏员工的网友在社交平台上爆料称，为完成公司安排的考核指标，门店员工不得不 自掏腰包冲业绩 。 界面新闻在社交平台上看到，声称遭遇该情况的网友数量不少，且来自全国多地。 几位来自不同省份的屈臣氏前员工和在职员工都向界面新闻讲述了类似情况。一位前员工称，根据考核达标的情况，她每月自费购买的金额在几十元到几百元不等。 这些员工均提及，考核不达标虽然不会被扣工资，但会遭到上级的 层层施压 ，包括“一直打电话追问没开单的原因”，“在飞书里天天发消息、拉数据”。员工们“为了不挨训，不被找茬”，只能自己掏钱补上未完成的业绩。 社交平台上多位屈臣氏员工抱怨销售考核压力 有员工对界面新闻提到",
      "source": "东方财富股票",
-     "zh": "皓元医药回应Anthropic使用旗下MCE试剂：正常采购业务 不蹭AI概念"
+     "zh": "“屈臣氏赚钱屈臣氏花 一分别想带回家” 屈臣氏被指让员工自掏腰包救业绩"
     },
     {
-     "title": "韩国冻结明年一季度电价",
-     "link": "https://finance.eastmoney.com/news/1351,202612213960114225.html",
-     "pubDate": "Mon, 21 Dec 2026 12:34:30 +0800",
-     "summary": "12月21日，财闻海外资讯援引韩联社报道， 韩国电力 公社（韩电）21日决定，将明年第一季度燃料费调整单价冻结在现行水平，由此明年第一季度电价也将维持不变。 韩国电价由基本电费、电度电费、气候环境费和燃料费调整费组成。其中，燃料费调整费根据燃料费调整单价而定。韩电通常 综合 考虑有烟煤、液化 天然气 （LNG）等燃料费近三个月的变动情况，在每千瓦时（kWh）±5韩元（约合人民币0.03元）的范围内决定燃料费调整单价，目前适用上限“+5韩元”。 这是韩电从2022年第三季度起连续19个季度适用“+5韩元”的燃料费调整单价。由于燃料费调整单价不变，且目前尚无上调基本电费、电度电费和气候环境费的相关",
+     "title": "福田汽车、渤海汽车成立汽车零部件公司",
+     "link": "https://finance.eastmoney.com/news/11219,202612213960115323.html",
+     "pubDate": "Mon, 21 Dec 2026 12:57:24 +0800",
+     "summary": "企查查APP显示，近日，山东智塑 汽车零部件 有限公司成立，经营范围包含： 汽车零部件 及配件制造； 汽车零部件 研发； 塑料 制品制造； 塑料 制品销售等。企查查股权穿透显示，该公司由 福田汽车 、 渤海汽车 共同持股。 （文章来源：人民财讯）",
      "source": "东方财富股票",
-     "zh": "韩国冻结明年一季度电价"
+     "zh": "福田汽车、渤海汽车成立汽车零部件公司"
+    },
+    {
+     "title": "金卡智能星闪低功耗设备累计发货量突破100万台",
+     "link": "https://finance.eastmoney.com/news/11219,202612213960115625.html",
+     "pubDate": "Mon, 21 Dec 2026 12:57:00 +0800",
+     "summary": "据 金卡智能 消息，近日， 金卡智能 搭载星闪技术的低功耗设备累计发货量突破100万台，成为首家实现该类设备百万台级发货的企业。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "金卡智能星闪低功耗设备累计发货量突破100万台"
+    },
+    {
+     "title": "日本计划在下财年编制超过150万亿日元的预算",
+     "link": "https://finance.eastmoney.com/news/1352,202612213960115284.html",
+     "pubDate": "Mon, 21 Dec 2026 12:53:52 +0800",
+     "summary": "据报道，日本计划在下财年编制超过150万亿日元的预算，并将与本年度的追加预算合并。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "日本计划在下财年编制超过150万亿日元的预算"
+    },
+    {
+     "title": "温氏股份：11月肉猪养殖综合成本降至5.7元/斤，成本下降斜率可能放缓",
+     "link": "https://finance.eastmoney.com/news/11216,202612213960115841.html",
+     "pubDate": "Mon, 21 Dec 2026 12:53:18 +0800",
+     "summary": "12月21日， 温氏股份 （300498.SZ）发布近日的投资者关系活动记录。 温氏股份 表示，肉猪养殖 综合 成本持续下降，11月份进一步降至 5.7元/斤 。1-11月份公司肉猪养殖 综合 成本约5.9元/斤。 据中国养猪网的数据，12月18日，生猪（外三元）价格为9.82元/公斤。 温氏股份 表示， 综合 考虑市场对2027年 饲料 原料价格可能有所上行的预期，公司初步设定2027年全年肉猪养殖综合成本目标为在2026年成本基础上再降0.1-0.2元/斤。 未来降本的路径主要包括：一是持续优化种猪体系，培育“五高”种猪，提升种猪繁殖性能与仔猪健康度；二是稳步推进疾病净化，打造高健康度猪场",
+     "source": "东方财富股票",
+     "zh": "温氏股份：11月肉猪养殖综合成本降至5.7元/斤，成本下降斜率可能放缓"
+    },
+    {
+     "title": "日本下一财年初始预算与本财年补充预算合并规模将超150万亿日元",
+     "link": "https://finance.eastmoney.com/news/1351,202612213960115952.html",
+     "pubDate": "Mon, 21 Dec 2026 12:53:02 +0800",
+     "summary": "据日本TBS电视台报道，日本政府计划在下一财年（2027财年）编制超140万亿日元的初始一般会计预算，连续第三年创下 历史新高 。若与本财年（2026财年）追加补充预算合并计算，两项预算总支出规模预计将突破150万亿日元。受防卫开支扩编、 半导体 与 人工智能 （AI）等战略产业投资增加，以及利率上升推高国债偿付成本影响，日本财政支出进一步扩大。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "日本下一财年初始预算与本财年补充预算合并规模将超150万亿日元"
+    },
+    {
+     "title": "12月LPR出炉，连续第19个月按兵不动，何时会降准降息？｜宅男财经",
+     "link": "http://www.eeo.com.cn/2026/1221/1134256.shtml",
+     "pubDate": "Mon, 21 Dec 2026 12:52:12 +0800",
+     "summary": "【宅男财经｜专家面对面】中国人民银行授权全国银行间同业拆借中心公布12月贷款市场报价利率(LPR)报价：1年期LPR为3.0%，5年期以上LPR为3.5%。 东方金诚首席宏观分析师王青表示，自上次LPR报价公布以来，主要政策利率保持不变。这意味着12月LPR报价的定价基础稳定。受贷款利率持续走低等影响，当前银行净息差仍然处在历史低位附近，报价行缺乏主动下调LPR报价加点的动力。 王青提到，近期LPR报价保持稳定，根本原因...",
+     "source": "经济观察网",
+     "zh": "12月LPR出炉，连续第19个月按兵不动，何时会降准降息？｜宅男财经"
     },
     {
      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -2304,14 +2344,6 @@ window.INDUSTRY_DATA = {
      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
      "source": "MarketWatch",
      "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
-    },
-    {
-     "title": "硬件熄火、软件接棒 AI投资主线变天了？",
-     "link": "https://finance.eastmoney.com/news/11822,202612213960111318.html",
-     "pubDate": "Mon, 21 Dec 2026 12:16:26 +0800",
-     "summary": "12月21日早盘，A股迎来普涨行情， AI应用 链条全线爆发 ，网安、 信创 、 大数据 等细分赛道集体掀起涨停潮；另一边，硬件龙头却集体遇冷： 长鑫科技 跌逾2%， 中芯国际 跌1.55%， 华虹宏力 跌3.36%，“易中天”集体疲弱， 北方华创 、 沪电股份 、 源杰科技 、 深南电路 等悉数飘绿。 值得注意的是，在大洋彼岸，同样的剧情已经预演。AI行情的风向，似乎正在中美两端同步转向。 两地盘面给出同一个信号 上周五，AI巨头 Anthropic 收报155.07美元，单日大涨12.78%，收盘市值首次突破2万亿美元，不到一个月，较低点反弹幅度已超过100%。 在 Anthropic 的",
-     "source": "东方财富资讯",
-     "zh": "硬件熄火、软件接棒 AI投资主线变天了？"
     },
     {
      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -2330,44 +2362,12 @@ window.INDUSTRY_DATA = {
      "zh": "中金公司报警称年度策略会期间遭网络谣言 西安警方发布警情通报"
     },
     {
-     "title": "“五年10倍增长”！华为概念拉升 昇腾有望迎爆发期",
-     "link": "https://finance.eastmoney.com/news/11139,202612213960111017.html",
-     "pubDate": "Mon, 21 Dec 2026 12:14:55 +0800",
-     "summary": "华为概念 周一大涨， 宇信科技 20CM涨停， 宝兰德 、 长亮科技 等涨超10%， 中国软件 涨停。 华为轮值董事长：昇腾未来5年或有望10倍增长 华为昇腾 再次成为市场关注的焦点。12月12日早间，华为官方“心声社区”刊登出公司高管最新讲话。华为轮值董事长徐直军在2026全球核心供应伙伴大会上表示，2026年昇腾发货量突破百万，发货量大幅增长，超出年初预期， 未来5年昇腾有望取得10倍增长 。 国泰海通 证券最新研报表示， 华为昇腾 等国产超节点产品交付提速。华为 950DT 上部署的 MiniMax M4 吞吐比 英伟达 GB300 上部署的 Kimi-K3.1 大 3 倍，而 HBM ",
-     "source": "东方财富资讯",
-     "zh": "“五年10倍增长”！华为概念拉升 昇腾有望迎爆发期"
-    },
-    {
      "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
      "link": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
      "pubDate": "Mon, 21 Dec 2026 04:11:00 GMT",
      "summary": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
      "source": "MarketWatch",
      "zh": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?"
-    },
-    {
-     "title": "002131，封单近450万手！AI智能体明年有望井喷，机构资金潜伏多只概念股",
-     "link": "https://finance.eastmoney.com/news/1344,202612213960110174.html",
-     "pubDate": "Mon, 21 Dec 2026 12:09:59 +0800",
-     "summary": "AI智能体 已经跨过概念试点阶段，进入商业化兑现的关键周期。 AI智能体 概念早盘多股涨停 今日（12月21日）早盘， 拓尔思 股价涨停，最新股价报14.64元/股，重新站上120日均线。据公司此前在投资者互动平台透露，公司研发的舆情智能体已在多个政府部门深度应用，数字办公和政务服务智能体在贵州、云南、深圳等地成功落地。 除 拓尔思 外，今日早盘收获“20cm”涨停的 AI智能体 概念股还有 亚信集团 、 安恒信息 、 宇信科技 。此外， 安博通 、 卫宁健康 、 鼎捷数智 、 合合信息 、 汉得信息 等概念股均出现了10%以上的涨幅。 早盘涨停板封单最高的是 利欧股份 （002131），该股",
-     "source": "东方财富资讯",
-     "zh": "002131，封单近450万手！AI智能体明年有望井喷，机构资金潜伏多只概念股"
-    },
-    {
-     "title": "产业迎来景气修复？影视院线整体走强 融资客最新抢筹6股（名单）",
-     "link": "https://finance.eastmoney.com/news/11139,202612213960104364.html",
-     "pubDate": "Mon, 21 Dec 2026 11:54:11 +0800",
-     "summary": "12月21日早盘 影视院线 板块表现强势，板块中 上海电影 涨停； ST华谊 、 华智数媒 涨超10%； 华策影视 、 百纳千成 、 中广天择 等跟涨。 行业迎来多个利好消息 在市场人士看来， 影视院线 板块的走强，与行业的多个利好消息有关。一是贺岁档票房的走高。据央视新闻报道，今年贺岁档有超过70部影片上映，截至12月21日，2026年贺岁档（11月27日—12月31日）档期总票房（含预售） 突破14亿 。 其中《复联5》内地票房已突破8亿元，北美首周票房达到3.65亿美元，全球首周票房为9.75亿美元。央视新闻表示，随着《复仇者联盟5：毁灭之日》正式登陆中国内地 院线 ，叠加近期上映的多部",
-     "source": "东方财富资讯",
-     "zh": "产业迎来景气修复？影视院线整体走强 融资客最新抢筹6股（名单）"
-    },
-    {
-     "title": "AI威胁不断升级 网安板块迎来“新黄金时代”？美银点名七大受益股",
-     "link": "https://stock.eastmoney.com/news/11228,202612213960104942.html",
-     "pubDate": "Mon, 21 Dec 2026 11:54:00 +0800",
-     "summary": "过去几个月，随着投资者对AI基建热潮可持续的担忧日益加剧，此前备受追捧的 半导体 股票大幅回撤。然而，无论AI 数据中心 投入是增是减，科技行业的另一个领域都有望实现大幅超额收益，那就是 网络安全 板块。 美国银行 分析师在最新报告中指出， 无论AI支出是否会放缓，对于 网络安全 防护的需求都将保持不变，理由是能力强大的AI模型始终掌握在攻击者手中 。该行预计，未来几年， 网络安全 市场规模有望实现翻倍。 AI在催生攻击漏洞新方法的同时，也创造出新的防护手段，预计网络安全支出将在2027年明显提速。美银认为， 随着AI开启“网络安全创新的新 黄金 时代”，到2030年，该领域的潜在市场规模将从",
-     "source": "东方财富资讯",
-     "zh": "AI威胁不断升级 网安板块迎来“新黄金时代”？美银点名七大受益股"
     },
     {
      "title": "一汽-大众ID. AURA L5上市：中型纯电轿车杀入10万级，合资新能源反攻提速",
@@ -2394,36 +2394,12 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX因天气和发射台故障推迟星舰飞行，马斯克称推迟是“明智之举”"
     },
     {
-     "title": "贺岁档票房破14亿！影视股集体走强 这7股明年业绩有望倍增(名单)",
-     "link": "https://finance.eastmoney.com/news/11822,202612213960104127.html",
-     "pubDate": "Mon, 21 Dec 2026 11:52:00 +0800",
-     "summary": "12月21日， 影视院线 板块震荡走强， 上海电影 涨停。消息面上， 2026年贺岁档总票房突破14亿元 ，《复仇者联盟5》领跑档期。 《复仇者联盟5》上映5天票房破8亿，贺岁档总票房突破14亿 12月21日， 影视院线 板块震荡走强， 上海电影 涨停 ， ST华谊 涨超15%， 华智数媒 、 中广天择 、 捷成股份 、 百纳千成 、 慈文传媒 、 光线传媒 等跟涨。 据灯塔专业版，截至12月21日，2026年贺岁档（11月27日—12月31日）档期总票房（含预售） 突破14亿元 ，《复仇者联盟5》《王俊凯\"当·潮汐漫溢\"演唱会》《泥面人》暂列档期票房前三。 《复仇者联盟5》于12月16日在内",
-     "source": "东方财富资讯",
-     "zh": "贺岁档票房破14亿！影视股集体走强 这7股明年业绩有望倍增(名单)"
-    },
-    {
      "title": "Nvidia customer Megaspeed could face further action in Singapore",
      "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
      "pubDate": "Mon, 21 Dec 2026 03:38:01 GMT",
      "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
      "source": "CNBC",
      "zh": "Nvidia customer Megaspeed could face further action in Singapore"
-    },
-    {
-     "title": "万科挂牌处置广深两项办公与商业资产",
-     "link": "http://www.eeo.com.cn/2026/1221/1134109.shtml",
-     "pubDate": "Mon, 21 Dec 2026 11:13:38 +0800",
-     "summary": "本文来源：时代财经 时代财经12月21日获悉，万科接连挂牌处置广深两项办公与商业资产。 12月19日，深圳万科发布公告，拟公开销售深圳龙华印象汇整体产权，涉及商业产权面积约2.94万平方米，共93个产权单元。该项目位于龙华梅林关片区，2023年12月开业，产权年限为40年，至2055年6月22日止。公告显示，交易价款须在认购书生效后90个自然日内一次性付清，也可约定分期支付方案。 此前一天，广佛万科也发布资产...",
-     "source": "经济观察网",
-     "zh": "万科挂牌处置广深两项办公与商业资产"
-    },
-    {
-     "title": "主体性成长指南｜15 “都是我的问题”，是一种隐蔽的控制幻觉",
-     "link": "http://www.eeo.com.cn/2026/1221/1134091.shtml",
-     "pubDate": "Mon, 21 Dec 2026 10:49:32 +0800",
-     "summary": "承认“不全是我的问题”，对很多人来说，反而更难。因为一旦承认，就意味着要接受：有些伤害、有些分歧、有些失败，哪怕我做得再好，也依然会发生。世界不会因为我足够努力、足够善良，就配合我的期待。这个真相，会让人不安。",
-     "source": "经济观察网",
-     "zh": "主体性成长指南｜15 “都是我的问题”，是一种隐蔽的控制幻觉"
     },
     {
      "title": "OpenAI shuts down experimental AI model after agents pursue unauthorized goals",
@@ -2488,6 +2464,30 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Musk plans to remove engagement metrics from X’s main feed in design overhaul"
+    },
+    {
+     "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+     "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+     "pubDate": "Sun, 20 Dec 2026 20:06:14 GMT",
+     "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+     "source": "CNBC",
+     "zh": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House"
+    },
+    {
+     "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+     "link": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
+     "pubDate": "Sun, 20 Dec 2026 19:36:20 GMT",
+     "summary": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers",
+     "source": "Financial Times",
+     "zh": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off"
+    },
+    {
+     "title": "China’s AI industry is in a dark mood",
+     "link": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
+     "pubDate": "Sun, 20 Dec 2026 18:00:01 GMT",
+     "summary": "Setbacks severely dented the ability to keep pace with increasingly powerful American models",
+     "source": "Financial Times",
+     "zh": "China’s AI industry is in a dark mood"
     }
    ]
   },

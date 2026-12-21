@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/22 06:12:19",
+ "generated_at": "2026/12/22 06:32:13",
  "recent_days": 7,
  "industries": [
   {
@@ -1258,12 +1258,28 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "NASA Awards Contracts to Expand Moon Base Development",
+     "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+     "pubDate": "Mon, 21 Dec 2026 22:06:50 +0000",
+     "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 m",
+     "source": "NASA",
+     "zh": "NASA Awards Contracts to Expand Moon Base Development"
+    },
+    {
      "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
      "pubDate": "Mon, 21 Dec 2026 21:48:39 +0000",
      "summary": "For the first time in nearly two years, SpaceX has recovered the first stage of its Starship megarocket —and it has a chance to complete a historic double-catch tomorrow (Dec. 22).",
      "source": "Space.com",
      "zh": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)"
+    },
+    {
+     "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+     "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+     "pubDate": "Mon, 21 Dec 2026 21:27:20 +0000",
+     "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, a",
+     "source": "NASA",
+     "zh": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers"
     },
     {
      "title": "'Aliens' and 'The Terminator' actor Lance Henriksen has died at 86",
@@ -1274,12 +1290,44 @@ window.INDUSTRY_DATA = {
      "zh": "'Aliens' and 'The Terminator' actor Lance Henriksen has died at 86"
     },
     {
+     "title": "NASA Looks Ahead to Moon Base Mission Control",
+     "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+     "pubDate": "Mon, 21 Dec 2026 21:05:16 +0000",
+     "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+     "source": "NASA",
+     "zh": "NASA Looks Ahead to Moon Base Mission Control"
+    },
+    {
+     "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+     "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+     "pubDate": "Mon, 21 Dec 2026 20:28:21 +0000",
+     "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+     "source": "NASA",
+     "zh": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel"
+    },
+    {
+     "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+     "link": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+     "pubDate": "Mon, 21 Dec 2026 20:25:40 +0000",
+     "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of",
+     "source": "NASA",
+     "zh": "2026: The Year of Extraordinary Science – Let’s Take a Look Back"
+    },
+    {
      "title": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026",
      "pubDate": "Mon, 21 Dec 2026 19:59:48 +0000",
      "summary": "On Dec. 21, 1968, NASA's Apollo 8 mission launched three astronauts to the moon and back. Here's why it mattered.",
      "source": "Space.com",
      "zh": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight"
+    },
+    {
+     "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+     "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+     "pubDate": "Mon, 21 Dec 2026 19:56:24 +0000",
+     "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. Spac",
+     "source": "NASA",
+     "zh": "SpaceX Super Heavy Booster Heads to Launch Pad"
     },
     {
      "title": "Brace yourself for two trippy new 'Neuromancer' teaser trailers (video)",
@@ -1448,54 +1496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Lore Space is challenging the notion that planetary exploration can’t be a commercial business. The post Lore Space Raises $10M Pre-Seed for 2028 Mars Mission appeared first on Payload .",
      "source": "Payload",
      "zh": "Lore Space Raises $10M Pre-Seed for 2028 Mars Mission"
-    },
-    {
-     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
-     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
-     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
-     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
-    },
-    {
-     "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-     "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-     "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
-     "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […] The post MVPCU: The Game-Changing Centra",
-     "source": "SpaceNews",
-     "zh": "MVPCU: The Game-Changing Centralized Power Conditioning Unit"
-    },
-    {
-     "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
-     "link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
-     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
-     "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
-     "source": "SpaceNews",
-     "zh": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities"
-    },
-    {
-     "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
-     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
-     "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
-    },
-    {
-     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
-     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
-     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
-    },
-    {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "pubDate": "Mon, 14 Dec 2026 22:58:33 +0000",
-     "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week"
     }
    ]
   },
@@ -1505,6 +1505,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+     "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+     "pubDate": "Mon, 21 Dec 2026 21:48:37 GMT",
+     "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+     "source": "Dark Reading",
+     "zh": "1Password Breach Illustrates the Dangers of Fake Interviews"
+    },
     {
      "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
      "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
@@ -1682,14 +1690,6 @@ window.INDUSTRY_DATA = {
      "zh": "Theresa Lanowitz on AI-driven offensive security and cyber resilience"
     },
     {
-     "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-     "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-     "pubDate": "Mon, 21 Dec 2026 11:05:15 GMT",
-     "summary": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
-     "source": "Dark Reading",
-     "zh": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks"
-    },
-    {
      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
      "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
      "pubDate": "Mon, 21 Dec 2026 10:40:10 +0000",
@@ -1714,6 +1714,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Elon Musk confirms that X removed view counts from posts in its main feed and plans to remove \"all engagement metrics\" from the feed to reduce \"pixel noise\" (Kevin Dolak/The Hollywood Reporter)",
+     "link": "https://www.techmeme.com/261221/p43#a261221p43",
+     "pubDate": "Mon, 21 Dec 2026 17:15:08 -0500",
+     "summary": "Kevin Dolak / The Hollywood Reporter : Elon Musk confirms that X removed view counts from posts in its main feed and plans to remove &ldquo;all engagement metrics&rdquo; from the feed to reduce &ldquo;pixel noise&rdquo; &nbsp; &mdash;&nbsp; The platform's owner says post quality &ldquo;is all that s",
+     "source": "Techmeme",
+     "zh": "Elon Musk confirms that X removed view counts from posts in its main feed and plans to remove \"all engagement metrics\" from the feed to reduce \"pixel noise\" (Kevin Dolak/The Hollywood Reporter)"
+    },
+    {
+     "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+     "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+     "pubDate": "Mon, 21 Dec 2026 22:11:56 +0000",
+     "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+     "source": "Ars Technica",
+     "zh": "EFF's new browser extension strips Google and Bing down to Just the Links"
+    },
+    {
      "title": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval (Justin Papp/CNBC)",
      "link": "https://www.techmeme.com/261221/p42#a261221p42",
      "pubDate": "Mon, 21 Dec 2026 17:00:01 -0500",
@@ -1728,6 +1744,14 @@ window.INDUSTRY_DATA = {
      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
      "source": "WIRED",
      "zh": "Congress Just Took the AI Chip War Against China Into Its Own Hands"
+    },
+    {
+     "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+     "link": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+     "pubDate": "Mon, 21 Dec 2026 21:46:34 +0000",
+     "summary": "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/ Comments URL: https://news.ycombinator.com/item?id=50997945 Points: 6 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open"
     },
     {
      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
@@ -1781,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "Starship Flight 16",
      "link": "https://www.spacex.com/launches/starship-flight-16",
      "pubDate": "Mon, 21 Dec 2026 21:10:34 +0000",
-     "summary": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 92 # Comments: 27",
+     "summary": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 117 # Comments: 37",
      "source": "Hacker News",
      "zh": "Starship Flight 16"
     },
@@ -1797,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "Tell HN: Google Search syndication hearing is on live now",
      "link": "https://news.ycombinator.com/item?id=50997356",
      "pubDate": "Mon, 21 Dec 2026 21:03:46 +0000",
-     "summary": "Started at 2pm (ET). Still happening. Dial: 833-990-9400 Meeting ID: 707542903 https://www.dcd.uscourts.gov/public-access-teleconference-information Comments URL: https://news.ycombinator.com/item?id=50997356 Points: 19 # Comments: 5",
+     "summary": "Started at 2pm (ET). Still happening. Dial: 833-990-9400 Meeting ID: 707542903 https://www.dcd.uscourts.gov/public-access-teleconference-information Comments URL: https://news.ycombinator.com/item?id=50997356 Points: 23 # Comments: 5",
      "source": "Hacker News",
      "zh": "Tell HN: Google Search syndication hearing is on live now"
     },
@@ -1813,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "Portugal's largest bank shuts website and app after cyberattack",
      "link": "https://www.cgd.pt/",
      "pubDate": "Mon, 21 Dec 2026 20:57:27 +0000",
-     "summary": "Article URL: https://www.cgd.pt/ Comments URL: https://news.ycombinator.com/item?id=50997270 Points: 60 # Comments: 19",
+     "summary": "Article URL: https://www.cgd.pt/ Comments URL: https://news.ycombinator.com/item?id=50997270 Points: 86 # Comments: 31",
      "source": "Hacker News",
      "zh": "Portugal's largest bank shuts website and app after cyberattack"
     },
@@ -1821,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "macOS Golden Gate 27.3.1 Released",
      "link": "https://support.apple.com/en-us/150285",
      "pubDate": "Mon, 21 Dec 2026 20:56:46 +0000",
-     "summary": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 28 # Comments: 9",
+     "summary": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 34 # Comments: 13",
      "source": "Hacker News",
      "zh": "macOS Golden Gate 27.3.1 Released"
     },
@@ -1837,17 +1861,9 @@ window.INDUSTRY_DATA = {
      "title": "Don't cancel your subscriptions, open-source your traces",
      "link": "https://www.jonat.li/writing/share-your-traces",
      "pubDate": "Mon, 21 Dec 2026 20:45:25 +0000",
-     "summary": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 220 # Comments: 61",
+     "summary": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 260 # Comments: 75",
      "source": "Hacker News",
      "zh": "Don't cancel your subscriptions, open-source your traces"
-    },
-    {
-     "title": "GNM – Google's new open-source 3D digital human head engine",
-     "link": "https://google.github.io/GNM/",
-     "pubDate": "Mon, 21 Dec 2026 20:41:55 +0000",
-     "summary": "Article URL: https://google.github.io/GNM/ Comments URL: https://news.ycombinator.com/item?id=50997015 Points: 16 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "GNM – Google's new open-source 3D digital human head engine"
     },
     {
      "title": "Robots build solar farms as US solar power growth faces labor shortage",
@@ -1874,14 +1890,6 @@ window.INDUSTRY_DATA = {
      "zh": "Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software (Russell Brandom/TechCrunch)"
     },
     {
-     "title": "Anthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset (Claude)",
-     "link": "https://www.techmeme.com/261221/p37#a261221p37",
-     "pubDate": "Mon, 21 Dec 2026 15:01:36 -0500",
-     "summary": "Claude : Anthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset &nbsp; &mdash;&nbsp; From December 21, 2026 at 11am PT to January 3, 2027 at 4pm PT, your usage goes twice as far on Pro, Max, Ultra,",
-     "source": "Techmeme",
-     "zh": "Anthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset (Claude)"
-    },
-    {
      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
      "link": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
      "pubDate": "Mon, 21 Dec 2026 19:11:18 +0000",
@@ -1904,14 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3.1 更新（内部版本号：24C101），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 27 发布历史： 2026-12-16：iOS 27.4 Beta (24D5036h) 2026-12-15：iPadOS 27.3 (24C69) 2026-12-15：iOS 27.3 (24C",
      "source": "IT之家",
      "zh": "苹果 iOS/iPadOS 27.3.1 正式版发布"
-    },
-    {
-     "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
-     "link": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
-     "pubDate": "Mon, 21 Dec 2026 19:08:04 +0000",
-     "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
-     "source": "Ars Technica",
-     "zh": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms"
     },
     {
      "title": "苹果 iPadOS 17.7.12 正式版发布",
@@ -2210,6 +2210,30 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Zealand says FDA accepts dasiglucagon NDA resubmission",
+     "link": "https://seekingalpha.com/news/4685534-zealand-says-fda-accepts-dasiglucagon-nda-resubmission?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 17:26:23 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Zealand says FDA accepts dasiglucagon NDA resubmission"
+    },
+    {
+     "title": "Nike ends relationship with Houston Rockets' Kevin Durant",
+     "link": "https://seekingalpha.com/news/4685531-nike-ends-relationship-with-houston-rockets-kevin-durant?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 17:12:21 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Nike ends relationship with Houston Rockets' Kevin Durant"
+    },
+    {
+     "title": "Nike ends lifetime deal with Kevin Durant",
+     "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+     "pubDate": "Mon, 21 Dec 2026 22:08:34 GMT",
+     "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+     "source": "CNBC",
+     "zh": "Nike ends lifetime deal with Kevin Durant"
+    },
+    {
      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
      "pubDate": "Mon, 21 Dec 2026 22:08:11 GMT",
@@ -2218,12 +2242,12 @@ window.INDUSTRY_DATA = {
      "zh": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout"
     },
     {
-     "title": "Largo Physical Vanadium names Alonso Checa Gomez Sanchez co-CEO",
+     "title": "Largo Physical Vanadium names Alonso Checa Gomez-Sanchez co-CEO",
      "link": "https://seekingalpha.com/news/4685532-largo-physical-vanadium-names-alonso-checa-gomez-sanchez-co-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 21 Dec 2026 17:07:29 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Largo Physical Vanadium names Alonso Checa Gomez Sanchez co-CEO"
+     "zh": "Largo Physical Vanadium names Alonso Checa Gomez-Sanchez co-CEO"
     },
     {
      "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
@@ -2232,6 +2256,14 @@ window.INDUSTRY_DATA = {
      "summary": "The House approved an export-controls package after the Senate gave its OK over the weekend.",
      "source": "MarketWatch",
      "zh": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce."
+    },
+    {
+     "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+     "link": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+     "pubDate": "Mon, 21 Dec 2026 22:02:24 GMT",
+     "summary": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
+     "source": "Financial Times",
+     "zh": "US lawmakers vote for sweeping controls on AI chip exports to China"
     },
     {
      "title": "Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造",
@@ -2274,28 +2306,12 @@ window.INDUSTRY_DATA = {
      "zh": "Invesco S&P 500 Momentum ETF declares quarterly distribution of $0.2749"
     },
     {
-     "title": "Unifi refinances $80M asset-based credit facility",
-     "link": "https://seekingalpha.com/news/4685516-unifi-refinances-80m-asset-based-credit-facility?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 16:56:01 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Unifi refinances $80M asset-based credit facility"
-    },
-    {
      "title": "欧盟委员会：欧盟将继续反对任何会损害欧盟及其成员国的《MATCH法案》实施",
      "link": "https://finance.eastmoney.com/news/1351,202612223960611628.html",
      "pubDate": "Tue, 22 Dec 2026 05:55:56 +0800",
      "summary": "欧盟委员会：欧盟将继续反对任何会损害欧盟及其成员国的《MATCH法案》实施。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
      "zh": "欧盟委员会：欧盟将继续反对任何会损害欧盟及其成员国的《MATCH法案》实施"
-    },
-    {
-     "title": "Invesco S&P 500 High Beta ETF declares quarterly distribution of $0.1256",
-     "link": "https://seekingalpha.com/news/4685528-invesco-sp-500-high-beta-etf-declares-quarterly-distribution-of-01256?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 16:55:26 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Invesco S&P 500 High Beta ETF declares quarterly distribution of $0.1256"
     },
     {
      "title": "国内商品期货夜盘收盘，沪银主力合约跌1.93%",
@@ -2346,14 +2362,6 @@ window.INDUSTRY_DATA = {
      "zh": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone"
     },
     {
-     "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
-     "link": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
-     "pubDate": "Mon, 21 Dec 2026 21:40:20 GMT",
-     "summary": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
-     "source": "Financial Times",
-     "zh": "US lawmakers vote for sweeping controls on AI chip exports to China"
-    },
-    {
      "title": "民主党称AI监管将成下届国会优先议题，舒默、沃伦要求严审英伟达收购Hugging Face",
      "link": "https://wallstreetcn.com/articles/3788620",
      "pubDate": "Tue, 22 Dec 2026 05:38:59 +0800",
@@ -2392,14 +2400,6 @@ window.INDUSTRY_DATA = {
      "summary": "美股市场： 美股三大指数12月21日收盘全线上涨。截至收盘，道琼斯工业平均指数比前一交易日上涨225.2点，收于49799.83点，涨幅为0.45%； 标准普尔 500种股票指数上涨47.83点，收于7349.16点，涨幅为0.66%； 纳斯达克 综合 指数上涨129.1点，收于25017.28点，涨幅为0.52%。 热门科技股多数上涨，谷歌、 博通 涨超2%， 亚马逊 、 苹果 、Meta、 微软 涨超1%； Anthropic 跌4.24%，创12月7日以来最大跌幅。 固态电池 、 锂 矿、流媒体概念涨幅居前，Lithium Americas涨超12%， 美国雅保 涨超3%， 奈飞 涨超2",
      "source": "东方财富资讯",
      "zh": "全球市场：美股三大指数集体收涨 固态电池、锂矿、流媒体概念涨幅居前"
-    },
-    {
-     "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
-     "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-     "pubDate": "Mon, 21 Dec 2026 21:13:10 GMT",
-     "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
-     "source": "CNBC",
-     "zh": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations"
     },
     {
      "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",

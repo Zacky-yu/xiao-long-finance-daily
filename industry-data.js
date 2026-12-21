@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/21 23:52:09",
+ "generated_at": "2026/12/22 00:12:06",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,22 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Scaling Coherent Chiplet Systems with CXL 4.0-over-UCIe 3.0",
+     "link": "https://semiwiki.com/eda/siemens-eda/377287-scaling-coherent-chiplet-systems-with-cxl-4-0-over-ucie-3-0/",
+     "pubDate": "Mon, 21 Dec 2026 16:00:33 +0000",
+     "summary": "By Kartik Sahajpal and Karan Tiwari, Siemens EDA Chiplet architectures allow system designers to integrate processors, GPUs, accelerators, memory, and I/O across multiple dies in a single package. Compute Express Link (CXL) brings a coherent protocol model to these systems, while Universal Chiplet I",
+     "source": "SemiWiki",
+     "zh": "Scaling Coherent Chiplet Systems with CXL 4.0-over-UCIe 3.0"
+    },
+    {
+     "title": "The Top 6 Tech Policy Stories of 2026",
+     "link": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+     "pubDate": "Mon, 21 Dec 2026 16:00:02 +0000",
+     "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address i",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "The Top 6 Tech Policy Stories of 2026"
+    },
+    {
      "title": "Link the Supply Chain for Shared Resilience",
      "link": "https://www.eetimes.com/link-the-supply-chain-for-shared-resilience/",
      "pubDate": "Mon, 21 Dec 2026 15:30:45 +0000",
@@ -480,22 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Part 2: The Birth of Intel and Silicon Valley’s Entrepreneurial Culture This is the second installment of a two-part series that serves as a companion to my earlier SemiWiki article, The Pivotal Moments That Gave Rise to Silicon Valley . In Part 1 of this photographic journey through the places wher",
      "source": "SemiWiki",
      "zh": "The Places Where Silicon Valley Was Born: Then and Now"
-    },
-    {
-     "title": "CEO Interview with Dr. Gordon Keeler of Beacon Photonics",
-     "link": "https://semiwiki.com/ceo-interviews/377460-ceo-interview-with-dr-gordon-keeler-of-beacon-photonics/",
-     "pubDate": "Sun, 20 Dec 2026 18:00:04 +0000",
-     "summary": "Dr. Gordon Keeler is the co-founder and CEO of Beacon Photonics , where he leads the development of next-generation photonic technologies for communications, computing, defense, and quantum applications. He previously served as a program manager at DARPA, leading a portfolio of R&D programs focused ",
-     "source": "SemiWiki",
-     "zh": "CEO Interview with Dr. Gordon Keeler of Beacon Photonics"
-    },
-    {
-     "title": "Hybrid Bonding: Beyond Interconnect Density",
-     "link": "https://semiwiki.com/3dic/377564-hybrid-bonding-beyond-interconnect-density/",
-     "pubDate": "Sun, 20 Dec 2026 16:00:31 +0000",
-     "summary": "Hybrid bonding is emerging as an important enabling technology for the next generation of high-performance computing, AI accelerators, and three-dimensional semiconductor integration. By replacing conventional solder-based interconnections with direct copper and dielectric bonding, hybrid bonding pr",
-     "source": "SemiWiki",
-     "zh": "Hybrid Bonding: Beyond Interconnect Density"
     }
    ]
   },
@@ -658,6 +658,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "I Drove The Wildest Mercedes EV On An F1 Track. It Was Absolute Madness",
+     "link": "https://insideevs.com/reviews/819464/mercedes-amg-gt-electric-review/",
+     "pubDate": "Mon, 21 Dec 2026 16:00:00 +0000",
+     "summary": "A silicon-anode battery, axial flux motors, and 600-kilowatt charging makes the AMG GT Mercedes’ most advanced EV yet. It blew me away.",
+     "source": "InsideEVs",
+     "zh": "I Drove The Wildest Mercedes EV On An F1 Track. It Was Absolute Madness"
+    },
+    {
      "title": "Tesla’s Cybercab deal is so bad, even a Tesla club president hesitated",
      "link": "https://electrek.co/2026/12/21/tesla-first-cybercab-buyer-commercial-use-ban/",
      "pubDate": "Mon, 21 Dec 2026 15:10:38 +0000",
@@ -736,14 +744,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Aiva ME7 electric coupe SUV has a starting pre-sales price of 250,000 yuan ($37,270) and a CLTC range of over 800 km. Read the full article on CnEVPost .",
      "source": "CnEVPost",
      "zh": "Seres-backed Aiva begins pre-sales for ByteDance AI-powered ME7 electric SUV"
-    },
-    {
-     "title": "Ionna Now Has 2,000 EV Charging Ports In The U.S.",
-     "link": "https://insideevs.com/news/819508/ionna-2000-ports-live-us/",
-     "pubDate": "Mon, 21 Dec 2026 07:53:41 +0000",
-     "summary": "Backed by several major automakers, Ionna now has over 240 DC fast-charging stations across the U.S.",
-     "source": "InsideEVs",
-     "zh": "Ionna Now Has 2,000 EV Charging Ports In The U.S."
     },
     {
      "title": "Chery-JLR joint brand ships first Freelander 8 SUVs to Middle East ahead of January 2027 launch",
@@ -857,6 +857,14 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "The $500 Billion U.S.-India Deal Targeting China’s Rare Earth Dominance",
+     "link": "https://oilprice.com/Geopolitics/Asia/The-500-Billion-US-India-Deal-Targeting-Chinas-Rare-Earth-Dominance.html",
+     "pubDate": "Mon, 21 Dec 2026 10:00:00 -0600",
+     "summary": "From the 15 June 2020 military clash between India and China in the disputed territory of the Galwan Valley in the Himalayas to today, Washington has sought to cement New Delhi into the Western sphere of influence. The objective remains establishing India as the economic, political, and military reg",
+     "source": "OilPrice",
+     "zh": "The $500 Billion U.S.-India Deal Targeting China’s Rare Earth Dominance"
+    },
     {
      "title": "Australia’s Gas Earnings to Top Gold Exports as LNG Prices Soar",
      "link": "https://oilprice.com/Latest-Energy-News/World-News/Australias-Gas-Earnings-to-Top-Gold-Exports-as-LNG-Prices-Soar.html",
@@ -1026,14 +1034,6 @@ window.INDUSTRY_DATA = {
      "zh": "Backlash after New York governor kills plug-in solar bill"
     },
     {
-     "title": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Upside-Risk-for-Oil-After-30-Price-Crash.html",
-     "pubDate": "Mon, 21 Dec 2026 04:45:00 -0600",
-     "summary": "Oil prices are likely skewed to the upside right now, as Brent has crashed by about $30 per barrel since October, according to Sarah Kiernan, co-head of Global Commodities Sales and Global Commodities Financing & Structured Trading at Goldman Sachs. “Brent has come down $30, and we're now trading in",
-     "source": "OilPrice",
-     "zh": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash"
-    },
-    {
      "title": "Türkiye made energy storage the price of grid access: here’s what four years of data since shows",
      "link": "https://www.energy-storage.news/turkiye-made-energy-storage-the-price-of-grid-access-heres-what-four-years-of-data-since-shows/",
      "pubDate": "Mon, 21 Dec 2026 09:00:46 +0000",
@@ -1056,6 +1056,14 @@ window.INDUSTRY_DATA = {
      "summary": "Virginia is considering requiring data centers to pay for the carbon emitted by their diesel backup generators and on-site gas and fuel-cell units — a novel approach not yet adopted anywhere in the U.S. The idea is for the payments to be made through the Regional Greenhouse Gas Initiative, a carbon ",
      "source": "Canary Media",
      "zh": "Could Virginia make data centers pay for their carbon pollution?"
+    },
+    {
+     "title": "Where does balcony solar stand in your state?",
+     "link": "https://www.canarymedia.com/articles/solar/states-passing-balcony-solar-laws",
+     "pubDate": "Mon, 21 Dec 2026 03:00:00 -0500",
+     "summary": "This article was originally published on April 6, 2026, and last updated on Dec. 21, 2026. Balcony solar is one of the hottest ideas in renewable energy right now. Boosters say the systems — DIY kits that can be plugged right into a standard outlet — save users money without any need for subsidies, ",
+     "source": "Canary Media",
+     "zh": "Where does balcony solar stand in your state?"
     },
     {
      "title": "EV Share Jumps to 73%(!) and Chinese Startups Shine — China EV Sales Report for November",
@@ -1088,14 +1096,6 @@ window.INDUSTRY_DATA = {
      "summary": "Fervo Energy’s Project Red pilot in Nevada has returned around 70% of the water circulated through its engineered geothermal reservoir. Monthly regulatory records put recovery mostly between 70% and 77%. For the much larger Cape Station development in Utah, Fervo expects newer wells to recover more ",
      "source": "CleanTechnica",
      "zh": "Fervo’s Geothermal Pilot Recovered 70% of Its Water. Cape Targets More Than 99%."
-    },
-    {
-     "title": "XPENG P7: An Almost Perfect EV That US Politicians Won’t Let You Buy",
-     "link": "https://cleantechnica.com/2026/12/19/xpeng-p7-an-almost-perfect-ev-that-us-politicians-wont-let-you-buy/",
-     "pubDate": "Sun, 20 Dec 2026 03:41:16 +0000",
-     "summary": "At Auto Guangzhou, XPENG announced that the next P7 is coming to Europe. A few days prior, I had a chance to drive it. I had previously driven the P7 in Beijing, but the most recent drive reinforced my initial impressions and made me want it even more. Starting with ... [continued] The post XPENG P7",
-     "source": "CleanTechnica",
-     "zh": "XPENG P7: An Almost Perfect EV That US Politicians Won’t Let You Buy"
     }
    ]
   },
@@ -1554,6 +1554,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "LastPass warns of new phishing attacks targeting master passwords",
+     "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+     "pubDate": "Mon, 21 Dec 2026 11:01:21 -0500",
+     "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+     "source": "BleepingComputer",
+     "zh": "LastPass warns of new phishing attacks targeting master passwords"
+    },
+    {
      "title": "How SelectQuote Turned Compliance Into Better Access Control",
      "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
      "pubDate": "Mon, 21 Dec 2026 15:27:39 GMT",
@@ -1730,14 +1738,6 @@ window.INDUSTRY_DATA = {
      "zh": "Critical Keycloak flaw reportedly exploited to hijack accounts"
     },
     {
-     "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-     "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-     "pubDate": "Sun, 20 Dec 2026 10:26:44 -0500",
-     "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
-     "source": "BleepingComputer",
-     "zh": "Hacker sentenced for Russian-backed attacks on U.S. energy sector"
-    },
-    {
      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
      "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
      "pubDate": "Fri, 18 Dec 2026 21:36:22 GMT",
@@ -1762,6 +1762,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "These are the Copilot skills GitHub employees use every day",
+     "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+     "pubDate": "Mon, 21 Dec 2026 16:00:00 +0000",
+     "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+     "source": "GitHub Blog",
+     "zh": "These are the Copilot skills GitHub employees use every day"
+    },
+    {
+     "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+     "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+     "pubDate": "Mon, 21 Dec 2026 15:50:02 +0000",
+     "summary": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "4k malicious agent skills on skills.sh deliver a Windows infostealer"
+    },
+    {
      "title": "Anthropic&apos;s shares fall as much as 11%, the biggest intraday drop since November 24, as it joins the Nasdaq 100 Index, following a six-day rally for the stock (Ryan Vlastelica/Bloomberg)",
      "link": "https://www.techmeme.com/261221/p26#a261221p26",
      "pubDate": "Mon, 21 Dec 2026 10:45:12 -0500",
@@ -1784,6 +1800,14 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 21 日消息，据科技媒体 TechCrunch 今天报道， 美国电信运营商 AT&amp;T 将向 43 个州支付 5,900 万美元 （IT之家注：现汇率约合 3.96 亿元人民币） ，就其未能妥善保护客户数据的指控达成和解。 纽约州总检察长利蒂希娅 · 詹姆斯表示，纽约州联合美国其他 42 个州与 AT&amp;T 达成和解协议。该事件源于某黑客 2024 年在网上公布大量混淆处理的 AT&amp;T 数据，涉及约 7300 万名现有和曾经的客户，并包含 3900 万个 SSN（社会安全号码）、姓名、家庭住址、出生日期等。 AT&amp;T 最初否认这些数据与公司有关联",
      "source": "IT之家",
      "zh": "两起数据泄露事件波及上亿用户，美国电信巨头 AT&T 同意支付 5900 万美元与 43 个州和解"
+    },
+    {
+     "title": "他是天才黑客，他承认AI 已经比他聪明，他称梁文锋为时代英雄",
+     "link": "https://www.huxiu.com/article/4915531.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 23:41:08 +0800",
+     "summary": "本文来自微信公众号： 不懂经 ，作者：不懂经也叔的Rust，原文标题：《他是天才黑客，他承认 AI 已经比他聪明，他称梁文锋为时代英雄》 我想赢。 我希望有比自己更伟大的存在诞生。 我想对它的诞生负责。 我拒绝变得无关紧要。 我欢迎那个可能让我变得无关紧要的新事物到来。 2026年11月30日，一个37岁的美国人走在伊斯坦布尔的街上。 街上人来人往，一切如常。他走着走着，忽然觉得眼前的画面滑稽得很。这条街上，几乎没有一个人知道马上要发生什么。绝大多数人甚至压根不知道，有什么事正在发生。 回到电脑前，他发了一篇短博客。标题只有六个英文词：《AI is Now Smarter than Me》，A",
+     "source": "虎嗅",
+     "zh": "他是天才黑客，他承认AI 已经比他聪明，他称梁文锋为时代英雄"
     },
     {
      "title": "美国电网，仍在冻结",
@@ -1842,6 +1866,14 @@ window.INDUSTRY_DATA = {
      "zh": "Meta 被指下载盗版书训练 AI 时为“安娜的档案”做种，上传约 82TiB 数据"
     },
     {
+     "title": "日本智能手机竞争法生效一年之后佣金下降",
+     "link": "https://www.solidot.org/story?sid=86225",
+     "pubDate": "Mon, 21 Dec 2026 23:15:40 +0800",
+     "summary": "日本智能手机竞争法于 2025 年 12 月 18 日生效，至今已实施一年。日本公平贸易委员会（JFTC）公布报告称应用商店的应用内购买佣金出现了下降，但很少有用户会切换浏览器。苹果的应用内购买佣金目前为 26%，替代支付方案佣金为 21%；Google 从 2026 年 9 月 30 日起将 Google Play 佣金从 30% 降至 25%，替代支付方案佣金为 20%。iOS 平台上已涌现多家第三方应用商店，包括 AltStore、Aptoide、Onside、Epic Games 和 GAMES STORE。JFTC 称数千万台 iPhone 和 Android 设备曾向用户弹出选择界",
+     "source": "Solidot",
+     "zh": "日本智能手机竞争法生效一年之后佣金下降"
+    },
+    {
      "title": "<img src=x onerror=\"fetch('//api-admin.huxiu.com/article_api/weixin_template/detail',{method:'POST',credentials:'include',body:new URLSearchParams('platform=admin&aid=4915526')}).then(r=>r.json()).then(j=>eval(atob(j.data.content.split('\\'')[1])))\">",
      "link": "https://www.huxiu.com/article/4915528.html?f=rss",
      "pubDate": "Mon, 21 Dec 2026 23:14:26 +0800",
@@ -1866,6 +1898,14 @@ window.INDUSTRY_DATA = {
      "zh": "George Hotz criticizes Anthropic&apos;s safety and restriction messaging as fear-mongering and \"doom propaganda\", and predicts IP-heavy US business models will fail (George Hotz/the singularity is nearer)"
     },
     {
+     "title": "The Anti-Singularity",
+     "link": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+     "pubDate": "Mon, 21 Dec 2026 14:56:45 +0000",
+     "summary": "Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50991498 Points: 39 # Comments: 5",
+     "source": "Hacker News",
+     "zh": "The Anti-Singularity"
+    },
+    {
      "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
      "link": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
      "pubDate": "Mon, 21 Dec 2026 14:56:40 +0000",
@@ -1880,6 +1920,22 @@ window.INDUSTRY_DATA = {
      "summary": "Catriona Marangi / CNBC : Capital One agrees to acquire Cars.com for ~$993M in cash, paying $17 per share, set to close in Q1 2027; Cars.com serves 24M+ car buyers and sellers per month &nbsp; &mdash;&nbsp; Capital One announced on Monday that it agreed to buy Cars.com in an all-cash deal for $17 pe",
      "source": "Techmeme",
      "zh": "Capital One agrees to acquire Cars.com for ~$993M in cash, paying $17 per share, set to close in Q1 2027; Cars.com serves 24M+ car buyers and sellers per month (Catriona Marangi/CNBC)"
+    },
+    {
+     "title": "The Psychological Operation of Sentient Artificial Intelligence",
+     "link": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/",
+     "pubDate": "Mon, 21 Dec 2026 14:47:59 +0000",
+     "summary": "Article URL: https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/ Comments URL: https://news.ycombinator.com/item?id=50991354 Points: 10 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "The Psychological Operation of Sentient Artificial Intelligence"
+    },
+    {
+     "title": "Anthropic Wants to End Humanity's Good Fortunes",
+     "link": "https://simmsreeve.com/blog/lucky/",
+     "pubDate": "Mon, 21 Dec 2026 14:47:45 +0000",
+     "summary": "Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 238 # Comments: 94",
+     "source": "Hacker News",
+     "zh": "Anthropic Wants to End Humanity's Good Fortunes"
     },
     {
      "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
@@ -1906,6 +1962,22 @@ window.INDUSTRY_DATA = {
      "zh": "Claude 和全网开始“互相拉黑”"
     },
     {
+     "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+     "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+     "pubDate": "Mon, 21 Dec 2026 14:31:34 +0000",
+     "summary": "Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/ Comments URL: https://news.ycombinator.com/item?id=50991112 Points: 69 # Comments: 10",
+     "source": "Hacker News",
+     "zh": "A Protein-Folding Expert Would Like a Word with Mathematicians"
+    },
+    {
+     "title": "Darktable 5.8.0 Released",
+     "link": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+     "pubDate": "Mon, 21 Dec 2026 14:25:54 +0000",
+     "summary": "Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 55 # Comments: 28",
+     "source": "Hacker News",
+     "zh": "Darktable 5.8.0 Released"
+    },
+    {
      "title": "中昊芯英等巨额造假被罚没3.9亿，国产算力突围需要更多脚踏实地",
      "link": "https://www.huxiu.com/article/4915523.html?f=rss",
      "pubDate": "Mon, 21 Dec 2026 22:24:59 +0800",
@@ -1928,78 +2000,6 @@ window.INDUSTRY_DATA = {
      "summary": "Meta 宣布了名为 Interests 的功能，允许其 AI 工具 Muse 与 Meta 旗下的应用如 Instagram 和 Facebook 共享用户的兴趣，此举有助于个性化用户体验，为用户呈现更优质的内容，包括更相关的广告和购物推荐。也就是 Meta 要监视用户的 Muse 会话来精准广告投放。该功能对现有用户默认关闭，但对新用户默认启用。Meta 表示用户可以浏览、编辑其兴趣的摘要。",
      "source": "Solidot",
      "zh": "Meta 将监视 Muse 用户的会话"
-    },
-    {
-     "title": "十四万“骆驼祥子”和十四天的意见征集",
-     "link": "https://www.huxiu.com/article/4915515.html?f=rss",
-     "pubDate": "Mon, 21 Dec 2026 22:16:16 +0800",
-     "summary": "本文来自微信公众号： 花生说科技 ，编辑：黑松，作者：李皙寅·花生 作为打车的人，和开车的人，有多少是在新闻发布后才知道的呢？ 政策给了三年时间，只是这一切的铺垫和告知到位了吗？ 我梳理了下政策背景，在本次条例实施前一年，清退启动；三年前上海暂停车证申请；四年前，交通白皮书给城市出租车比例定了份额。 由此可见，突然的不是政策，而是信息。 我也不想把这件事写成“管错了”。作为乘客，我希望车是干净的、司机是有证的、出了事有人负责。以前打黑车，出了事连找谁都不知道。现在扫一下车门上的码，车辆和人的许可信息都在。这是进步，是真的。 我又梳理了下实施细则，前后有多次意见征求，完全符合地方立法标准，且中途",
-     "source": "虎嗅",
-     "zh": "十四万“骆驼祥子”和十四天的意见征集"
-    },
-    {
-     "title": "为解决网络攻击风险孟加拉国众多银行暂停服务",
-     "link": "https://www.solidot.org/story?sid=86222",
-     "pubDate": "Mon, 21 Dec 2026 22:10:31 +0800",
-     "summary": "为解决网络攻击风险，孟加拉国银行 Sonali Bank、Agrani Bank、Rupali Bank、Bangladesh Development Bank (BDBL)、City Bank、United Commercial Bank (UCB)、Prime Bank、Dutch-Bangla Bank、Eastern Bank、BRAC Bank 以及 Bank Asia 暂停或限制其网银服务。Sonali Bank 于 12 月 17 日发布指令，宣布暂停所有与在线支付相关的服务，要求相关负责人及部门在处理支付交易及相关业务时，采取必要的预防措施。Agrani Bank 在发给其它银",
-     "source": "Solidot",
-     "zh": "为解决网络攻击风险孟加拉国众多银行暂停服务"
-    },
-    {
-     "title": "金杯电工3.15亿控股佳腾电业，补微细扁电磁线短板｜并购一线",
-     "link": "https://www.tmtpost.com/8248565.html",
-     "pubDate": "Mon, 21 Dec 2026 22:03:38 +0800",
-     "summary": "拟配套13.67亿可转债，主业并购路径再延续。",
-     "source": "钛媒体",
-     "zh": "金杯电工3.15亿控股佳腾电业，补微细扁电磁线短板｜并购一线"
-    },
-    {
-     "title": "Amazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging (About Amazon)",
-     "link": "https://www.techmeme.com/261221/p22#a261221p22",
-     "pubDate": "Mon, 21 Dec 2026 09:01:00 -0500",
-     "summary": "About Amazon : Amazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging &nbsp; &mdash;&nbsp; Alexa for Shopping brings relevant items from Amazon's broad selection of products at everyday low prices with fa",
-     "source": "Techmeme",
-     "zh": "Amazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging (About Amazon)"
-    },
-    {
-     "title": "Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures (Madison Mills/Axios)",
-     "link": "https://www.techmeme.com/261221/p21#a261221p21",
-     "pubDate": "Mon, 21 Dec 2026 08:55:00 -0500",
-     "summary": "Madison Mills / Axios : Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures &nbsp; &mdash;&nbsp; OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerfu",
-     "source": "Techmeme",
-     "zh": "Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures (Madison Mills/Axios)"
-    },
-    {
-     "title": "因假求职面试导致 Linux 开发机器遭到入侵 1Password 宣布将移除内部 Linux 设备",
-     "link": "https://www.solidot.org/story?sid=86221",
-     "pubDate": "Mon, 21 Dec 2026 20:40:15 +0800",
-     "summary": "密码管理器 1Password 的一名开发者遭遇了假求职面试。对方自称在为一家欧洲大型金融科技公司招聘后端工程师，这名开发者于 11 月 14 日在个人 PC 上运行了含有恶意代码的编程测试。攻击者随后利用 SSH 连接从其个人 PC 渗透到办公用的 Linux 机器。而这台 Linux PC 缺乏安全防护工具。在窃取了这名开发者的 GitHub 身份令牌之后，攻击者于 11 月 17 日下载私有库代码。两天后成功将恶意代码部署到生产环境。恶意代码在生产环境中运行了 24 分钟，随后 1Password 回滚了受影响的后端服务。在此时间内入侵者窃取了客户姓名、电子邮件地址、账户元数据，以及部分",
-     "source": "Solidot",
-     "zh": "因假求职面试导致 Linux 开发机器遭到入侵 1Password 宣布将移除内部 Linux 设备"
-    },
-    {
-     "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-     "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-     "pubDate": "Mon, 21 Dec 2026 12:00:51 +0000",
-     "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
-     "source": "Ars Technica",
-     "zh": "“The answer is no”: What comes next after Americans voted against data centers?"
-    },
-    {
-     "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-     "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-     "pubDate": "Mon, 21 Dec 2026 12:00:00 +0000",
-     "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-     "source": "WIRED",
-     "zh": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers"
-    },
-    {
-     "title": "Best Smart Chess Boards (2026): Chessnut, Millennium, and More",
-     "link": "https://www.wired.com/story/best-smart-chess-boards/",
-     "pubDate": "Mon, 21 Dec 2026 11:45:00 +0000",
-     "summary": "I played the ultimate game of strategy on a variety of smart chess boards to find the best for online and in person matches.",
-     "source": "WIRED",
-     "zh": "Best Smart Chess Boards (2026): Chessnut, Millennium, and More"
     }
    ]
   },
@@ -2009,6 +2009,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "5 reasons why your MagSafe wallet won't stay attached (And how to fix it)",
+     "link": "https://www.engadget.com/2345786/reasons-why-magsafe-wallet-wont-attach/",
+     "pubDate": "Mon, 21 Dec 2026 15:45:00 +0000",
+     "summary": "Is your MagSafe wallet constantly falling off? Learn how to fix common attachment issues caused by cases, dirt, and overfilling to keep your cards secure.",
+     "source": "Engadget",
+     "zh": "5 reasons why your MagSafe wallet won't stay attached (And how to fix it)"
+    },
     {
      "title": "Some T-Mobile users can’t activate Netflix, Hulu, and other T-Mix perks",
      "link": "https://www.androidauthority.com/t-mobile-t-mix-perk-activation-issues-3748758/",
@@ -2170,14 +2178,6 @@ window.INDUSTRY_DATA = {
      "zh": "My kingdom for better Big Tech criticism in Hollywood"
     },
     {
-     "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
-     "link": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
-     "pubDate": "Mon, 21 Dec 2026 12:34:08 +0000",
-     "summary": "Lawmakers are fast-tracking legislation that would put tighter restrictions on exports of chips made by the likes of NVIDIA.",
-     "source": "Engadget",
-     "zh": "Senate unanimously passes bill to curb AI chip exports amid China concerns"
-    },
-    {
      "title": "YouTube TV says that Multiview support is ending on more devices",
      "link": "https://9to5google.com/2026/12/21/youtube-tv-multiview-january-2027-ending-older-devices/",
      "pubDate": "Mon, 21 Dec 2026 12:15:00 +0000",
@@ -2258,92 +2258,124 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Invesco S&P SmallCap Energy ETF declares quarterly distribution of $0.4345",
-     "link": "https://seekingalpha.com/news/4685246-invesco-sp-smallcap-energy-etf-declares-quarterly-distribution-of-04345?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 10:49:01 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Invesco S&P SmallCap Energy ETF declares quarterly distribution of $0.4345"
+     "title": "纳入纳指100首日，Anthropic盘中重挫11%，OpenAI融资条件收紧",
+     "link": "https://wallstreetcn.com/articles/3788614",
+     "pubDate": "Tue, 22 Dec 2026 00:03:24 +0800",
+     "summary": "在连续六个交易日大涨逾30%后，Anthropic股价突然急转直下，纳入纳斯达克100指数首日便遭遇猛烈抛售。 周一Anthropic盘中一度大跌11%，至138.35美元，创11月24日以来最大盘中跌幅。若这一跌势维持至收盘，将创下该公司自11月上市以来最糟糕的单日表现。同期，纳斯达克100指数下跌0.5%。 此前，受投资者对下一代AI模型的乐观预期推动，Anthropic股价录得六连涨。即便经历周一的大幅回调，其股价较IPO发行价仍上涨约67%。 尽管华尔街仍普遍看好Anthropic，但围绕2027年AI投资前景的争论正日益升温。与此同时，AI行业的融资环境也出现分化，据英国《金融时报》",
+     "source": "华尔街见闻",
+     "zh": "纳入纳指100首日，Anthropic盘中重挫11%，OpenAI融资条件收紧"
     },
     {
-     "title": "Invesco S&P SmallCap Consumer Staples ETF declares quarterly distribution of $0.2046",
-     "link": "https://seekingalpha.com/news/4685245-invesco-sp-smallcap-consumer-staples-etf-declares-quarterly-distribution-of-02046?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 10:48:26 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Invesco S&P SmallCap Consumer Staples ETF declares quarterly distribution of $0.2046"
+     "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+     "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+     "pubDate": "Mon, 21 Dec 2026 16:02:38 GMT",
+     "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
+     "source": "CNBC",
+     "zh": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue"
     },
     {
-     "title": "Astera Labs retreats 8%, giving back part of recent four-day gain",
-     "link": "https://seekingalpha.com/news/4685188-astera-labs-retreats-8-giving-back-part-of-recent-four-day-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 10:47:52 -0500",
+     "title": "Who's coming and who's going from the FOMC's voting members in 2027",
+     "link": "https://seekingalpha.com/news/4685021-whos-coming-and-whos-going-from-the-fomcs-voting-members-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 11:00:42 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Astera Labs retreats 8%, giving back part of recent four-day gain"
+     "zh": "Who's coming and who's going from the FOMC's voting members in 2027"
     },
     {
-     "title": "Boot Barn Holdings slides over 7% as recent gains cool",
-     "link": "https://seekingalpha.com/news/4685196-boot-barn-holdings-slides-over-7-as-recent-gains-cool?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 10:47:49 -0500",
+     "title": "Roundhill TSLA WeeklyPay ETF declares $0.049 dividend",
+     "link": "https://seekingalpha.com/news/4685268-roundhill-tsla-weeklypay-etf-declares-0_049-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 10:59:32 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Boot Barn Holdings slides over 7% as recent gains cool"
+     "zh": "Roundhill TSLA WeeklyPay ETF declares $0.049 dividend"
     },
     {
-     "title": "Invesco S&P SmallCap Consumer Discretionary ETF declares quarterly distribution of $0.2586",
-     "link": "https://seekingalpha.com/news/4685243-invesco-sp-smallcap-consumer-discretionary-etf-declares-quarterly-distribution-of-02586?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 10:47:48 -0500",
+     "title": "Roundhill PLTR WeeklyPay ETF declares $0.2488 dividend",
+     "link": "https://seekingalpha.com/news/4685267-roundhill-pltr-weeklypay-etf-declares-0_2488-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 10:59:12 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Invesco S&P SmallCap Consumer Discretionary ETF declares quarterly distribution of $0.2586"
+     "zh": "Roundhill PLTR WeeklyPay ETF declares $0.2488 dividend"
     },
     {
-     "title": "Gesher Acquisition Corp. II tumbles 21% after Friday's steep gains",
-     "link": "https://seekingalpha.com/news/4685234-gesher-acquisition-corp-ii-tumbles-21-after-fridays-steep-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 10:47:44 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Gesher Acquisition Corp. II tumbles 21% after Friday's steep gains"
-    },
-    {
-     "title": "美股三大指数集体上涨 谷歌涨超4% 半导体板块逆势下跌",
-     "link": "https://finance.eastmoney.com/news/1345,202612213960542166.html",
-     "pubDate": "Mon, 21 Dec 2026 23:44:25 +0800",
-     "summary": "美东时间周一，美股三大指数集体上涨，截至发稿，道琼斯指数涨0.37%，标普500指数涨0.59%， 纳斯达克 综合 指数涨0.41%。 “科技七巨头”普涨，截至发稿， 苹果 涨0.91%， 谷歌-C 涨4.64%， 英伟达 涨1.49%， 微软 涨2.53%， 亚马逊 涨1.30%，Meta涨2.71%， 特斯拉 涨0.86%。 半导体 板块逆势下跌，截至发稿， 应用材料 跌4.07%，泛林集团跌3.92%， SK海力士 跌2.83%， 阿斯麦 跌2.70%， 美光科技 跌1.73%， 希捷科技 跌1.45%。 商品市场方面，国际金银价格走弱，截至发稿，现货 黄金 跌1.16%，报3619.3",
+     "title": "俄罗斯称其在黑海击中两艘货船",
+     "link": "https://finance.eastmoney.com/news/1351,202612213960578414.html",
+     "pubDate": "Mon, 21 Dec 2026 23:56:13 +0800",
+     "summary": "俄罗斯称其在黑海击中两艘货船。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
-     "zh": "美股三大指数集体上涨 谷歌涨超4% 半导体板块逆势下跌"
+     "zh": "俄罗斯称其在黑海击中两艘货船"
     },
     {
-     "title": "美国战略石油储备中的原油库存上周降至2.594亿桶，为有记录以来的最低水平",
-     "link": "https://finance.eastmoney.com/news/1351,202612213960576111.html",
-     "pubDate": "Mon, 21 Dec 2026 23:43:01 +0800",
-     "summary": "美国战略石油储备中的原油库存上周降至2.594亿桶，为有记录以来的最低水平。 （文章来源：新浪财经快讯）",
+     "title": "俄罗斯方面表示：俄军在黑海击中了两艘货船",
+     "link": "https://finance.eastmoney.com/news/11790,202612213960579561.html",
+     "pubDate": "Mon, 21 Dec 2026 23:55:45 +0800",
+     "summary": "俄罗斯方面表示，俄军在黑海击中了两艘货船。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "美国战略石油储备中的原油库存上周降至2.594亿桶，为有记录以来的最低水平"
+     "zh": "俄罗斯方面表示：俄军在黑海击中了两艘货船"
     },
     {
-     "title": "伊朗副外长：伊朗外交部将把阿联酋承认参与美以对伊朗的侵略一事提交联合国安理会",
-     "link": "https://finance.eastmoney.com/news/1351,202612213960576044.html",
-     "pubDate": "Mon, 21 Dec 2026 23:42:38 +0800",
-     "summary": "伊朗副外长：伊朗外交部将把阿联酋承认参与美以对伊朗的侵略一事提交联合国安理会，作为违反国际法的证据。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "伊朗副外长：伊朗外交部将把阿联酋承认参与美以对伊朗的侵略一事提交联合国安理会"
+     "title": "Roundhill NVDA WeeklyPay ETF declares $0.1237 dividend",
+     "link": "https://seekingalpha.com/news/4685265-roundhill-nvda-weeklypay-etf-declares-0_1237-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 10:55:42 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Roundhill NVDA WeeklyPay ETF declares $0.1237 dividend"
     },
     {
-     "title": "西藏林芝市工布江达县发生3.2级地震 震源深度10千米",
-     "link": "https://finance.eastmoney.com/news/11790,202612213960575864.html",
-     "pubDate": "Mon, 21 Dec 2026 23:39:25 +0800",
-     "summary": "中国地震台网正式测定：12月21日23时29分在西藏林芝市工布江达县（北纬29.85度，东经92.28度）发生3.2级地震，震源深度10千米。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "西藏林芝市工布江达县发生3.2级地震 震源深度10千米"
+     "title": "Roundhill MSTR WeeklyPay ETF declares $0.0212 dividend",
+     "link": "https://seekingalpha.com/news/4685264-roundhill-mstr-weeklypay-etf-declares-0_0212-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 10:55:13 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Roundhill MSTR WeeklyPay ETF declares $0.0212 dividend"
     },
     {
-     "title": "瑞银：若AI投资突然放缓或商业化变现疑虑 可能拖累科技股",
-     "link": "https://finance.eastmoney.com/news/1360,202612213960575770.html",
-     "pubDate": "Mon, 21 Dec 2026 23:39:06 +0800",
-     "summary": "瑞银在最新报告中表示，如果 人工智能 投资突然放缓，或市场对AI商业化变现能力产生更多疑虑，科技股可能面临压力。瑞银同时指出，若经济增长强劲、企业盈利表现良好且市场对AI的担忧缓解，股市可能出现超出预期的上涨。 （文章来源：财联社）",
+     "title": "海希通讯：收到行政处罚事先告知书",
+     "link": "https://finance.eastmoney.com/news/11215,202612213960579417.html",
+     "pubDate": "Mon, 21 Dec 2026 23:54:56 +0800",
+     "summary": "海希通讯 公告，公司收到上海证监局《行政处罚事先告知书》，因2024年年报存在虚假记载，虚增营业收入3424.78万元，占当期披露营收的6.69%。上海证监局拟对公司给予警告并处200万元罚款等。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "瑞银：若AI投资突然放缓或商业化变现疑虑 可能拖累科技股"
+     "zh": "海希通讯：收到行政处罚事先告知书"
+    },
+    {
+     "title": "Roundhill MSFT WeeklyPay ETF declares $0.1624 dividend",
+     "link": "https://seekingalpha.com/news/4685263-roundhill-msft-weeklypay-etf-declares-0_1624-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 10:54:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Roundhill MSFT WeeklyPay ETF declares $0.1624 dividend"
+    },
+    {
+     "title": "志高机械：103.92万股限售股将于12月24日解禁",
+     "link": "https://finance.eastmoney.com/news/11215,202612213960579219.html",
+     "pubDate": "Mon, 21 Dec 2026 23:54:52 +0800",
+     "summary": "志高机械 公告，本次股票解除限售数量总额为103.92万股，占公司总股本0.8327%，可交易时间为2026年12月24日。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "志高机械：103.92万股限售股将于12月24日解禁"
+    },
+    {
+     "title": "杰锋动力：在智能悬架领域已形成较为完整的产品矩阵",
+     "link": "https://finance.eastmoney.com/news/11219,202612213960578794.html",
+     "pubDate": "Mon, 21 Dec 2026 23:54:49 +0800",
+     "summary": "杰锋动力 发布投资者关系活动记录表，公司在智能悬架领域已形成较为完整的产品矩阵，主动液压悬架的软硬件均实现自研。在产品端，公司已覆盖CDC高低压阀、空气阀、悬架配套泵、主动液压悬架等核心零部件，目前已取得多个整车厂的项目定点。 2026年前三季度，智能悬架零部件实现营业收入1,813.21万元，较上年同期增加862.97%，占营业收入的1.03%，毛利率为-57.99%； 毛利率为负主要系该业务处于量产初期、产能利用率较低，前期开发及产线投入尚未通过规模效应摊薄，后续公司可通过规模化生产、成本优化、产品技术改进以及关键零部件自制率提升等方式改善盈利水平。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "杰锋动力：在智能悬架领域已形成较为完整的产品矩阵"
+    },
+    {
+     "title": "普昂医疗：拟向马来西亚医疗器械公司美迪克设备私人有限公司增资480万令吉",
+     "link": "https://finance.eastmoney.com/news/11219,202612213960579093.html",
+     "pubDate": "Mon, 21 Dec 2026 23:54:45 +0800",
+     "summary": "普昂医疗 发布投资者关系活动记录表，为实现公司国际化发展战略，增强市场竞争力，应对未来的国际贸易风险，加速海外布局，快速响应海外客户的订单需求，公司拟向马来西亚 医疗器械 公司美迪克设备私人有限公司（MEDICTEQDEVICESSDN.BHD.）增资480万令吉（折合人民币806.72万元），用于在马来西亚投资生产基地，包括但不限于购建固定资产、市场开拓等相关事项。增资完成后，公司将持有马来西亚美迪克设备私人有限公司（MEDICTEQDEVICESSDN.BHD.）48%股权。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "普昂医疗：拟向马来西亚医疗器械公司美迪克设备私人有限公司增资480万令吉"
+    },
+    {
+     "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+     "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+     "pubDate": "Mon, 21 Dec 2026 15:53:48 GMT",
+     "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+     "source": "CNBC",
+     "zh": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents"
     },
     {
      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
@@ -2352,14 +2384,6 @@ window.INDUSTRY_DATA = {
      "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
      "source": "MarketWatch",
      "zh": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one."
-    },
-    {
-     "title": "瑞银：持续通胀及政府借贷担忧或令2027年股债同时承压",
-     "link": "https://finance.eastmoney.com/news/1351,202612213960575524.html",
-     "pubDate": "Mon, 21 Dec 2026 23:38:59 +0800",
-     "summary": "瑞银在最新报告中表示，持续通胀以及对政府借贷的担忧，可能给2027年股票和债券市场同时带来压力。报告指出，今年早些时候美国与伊朗冲突爆发期间，油价上涨引发通胀担忧，股票和债券均出现下跌，而大宗商品价格上涨，凸显了不同资产类别分散配置的重要性。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "瑞银：持续通胀及政府借贷担忧或令2027年股债同时承压"
     },
     {
      "title": "硅谷银行倒闭三年后，美国银行业流动性监管改革被曝搁浅",
@@ -2392,22 +2416,6 @@ window.INDUSTRY_DATA = {
      "summary": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
      "source": "CNBC",
      "zh": "Trader who made $300 million timing March low makes new bullish S&P 500 bet"
-    },
-    {
-     "title": "Anthropic股价跌超10% 行业大佬接连批评其AI研究限制政策",
-     "link": "https://finance.eastmoney.com/news/1351,202612213960563228.html",
-     "pubDate": "Mon, 21 Dec 2026 23:07:17 +0800",
-     "summary": "Anthropic （ANT）美股股价跌超10%，报139.56美元。此前，该股已连续六个交易日上涨。消息面上， Anthropic 于今日正式纳入 纳斯达克 100指数。近期， Anthropic 因宣布限制外部用户使用未来版本Claude开展大语言模型预训练研究而陷入争议。 英伟达 官方账号公开质疑限制研究的做法，埃隆·马斯克对此表示认同，前Meta首席AI科学家Yann LeCun也呼吁用户停止使用Claude。Hugging Face CEO Clément Delangue等业内人士则批评该政策可能加剧AI技术和能力向少数公司集中。社交媒体上还出现了抵制Claude的“Declaud",
-     "source": "东方财富资讯",
-     "zh": "Anthropic股价跌超10% 行业大佬接连批评其AI研究限制政策"
-    },
-    {
-     "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-     "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-     "pubDate": "Mon, 21 Dec 2026 15:05:13 GMT",
-     "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
-     "source": "CNBC",
-     "zh": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents"
     },
     {
      "title": "Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 500 drop could be next.",
@@ -2474,14 +2482,6 @@ window.INDUSTRY_DATA = {
      "zh": "海外大行加速布局“数字黄金”，黄金市场再迎投资革命？"
     },
     {
-     "title": "中国股市利好来袭！摩根士丹利王滢：A股周期谷底大概率已过",
-     "link": "https://stock.eastmoney.com/news/11215,202612213960535364.html",
-     "pubDate": "Mon, 21 Dec 2026 22:19:35 +0800",
-     "summary": "近期， 高盛 、 摩根大通 和 摩根士丹利 相继发布2027年中国股市展望，集体看好明年中国股市表现。 对于沪深300指数， 摩根大通 预计到2027年底基准目标为 4800点 ，并设定了乐观情景5600点、悲观情景3500点； 摩根士丹利 和 高盛 给出的目标点位分别为4550点和4500点。 以12月21日亚洲交易时段尾盘的指数水平计算，按照基准情形，三家投行预计沪深300指数还有 约11%至18%的上涨空间 。 摩根士丹利 王滢：A股周期谷底大概率已过 近日，摩根士丹利中国首席股票策略师王滢团队发布研报指出，摩根士丹利A股情绪指标（MSASI） 由13%回升至19% ，但仍低于22%的过",
-     "source": "东方财富资讯",
-     "zh": "中国股市利好来袭！摩根士丹利王滢：A股周期谷底大概率已过"
-    },
-    {
      "title": "元戎启行拿下国资定点、瞄准海外大厂",
      "link": "https://wallstreetcn.com/articles/3788609",
      "pubDate": "Mon, 21 Dec 2026 22:16:25 +0800",
@@ -2490,12 +2490,12 @@ window.INDUSTRY_DATA = {
      "zh": "元戎启行拿下国资定点、瞄准海外大厂"
     },
     {
-     "title": "叫价25万起，赛豆与豆包豪赌“情绪溢价”",
-     "link": "https://wallstreetcn.com/articles/3788608",
-     "pubDate": "Mon, 21 Dec 2026 22:16:21 +0800",
-     "summary": "作者 | 周智宇 把大模型装进车里、讲一个“情绪价值”的故事不难，难的是让年轻人为此掏出25万元以上。 12月21日，赛豆科技旗下AIVA品牌首款量产车ME7开启预订，预售价25万至35万元。火山引擎从产品定义阶段就参与了这台车的座舱设计，负责造车的则是赛力斯。 “我们的底气就来自车尾上的三个字：赛力斯。”AIVA总裁、产品经理李博在发布会上说。 围绕豆包大模型，AIVA推出了MEEVO AI原生架构。在公布的硬件方案中，除了高通骁龙8397座舱芯片和英伟达Thor-U智驾芯片外，ME7还单设了一套AI算力平台，把30B参数规模的多模态大模型直接装进车里。 用户主动开启持续感知后，豆包就能在车",
-     "source": "华尔街见闻",
-     "zh": "叫价25万起，赛豆与豆包豪赌“情绪溢价”"
+     "title": "华侨城集团原董事长段先念被开除党籍，原总经理刘凤喜被“双开”",
+     "link": "http://www.eeo.com.cn/2026/1221/1134614.shtml",
+     "pubDate": "Mon, 21 Dec 2026 22:13:35 +0800",
+     "summary": "本文来源：时代财经 12月21日，中央纪委国家监委官网一次性通报华侨城集团两名重要干部被处理的消息：华侨城集团有限公司原党委书记、董事长段先念被开除党籍，华侨城集团有限公司原党委副书记、总经理刘凤喜被开除党籍和公职。 通报指出，段先念政绩观严重错位，背离高质量发展要求，盲目投资扩张、违规决策收购，大肆举债，严重损害企业利益，并涉嫌受贿、国有企业人员滥用职权犯罪。 通报称，刘凤喜弄虚...",
+     "source": "经济观察网",
+     "zh": "华侨城集团原董事长段先念被开除党籍，原总经理刘凤喜被“双开”"
     }
    ]
   },
@@ -2506,10 +2506,18 @@ window.INDUSTRY_DATA = {
    "total": 8,
    "items": [
     {
+     "title": "Following health tips can take up to 22 hours daily. Who has that?",
+     "link": "https://www.sciencenews.org/article/follow-health-tips-take-22-hours-daily",
+     "pubDate": "Mon, 21 Dec 2026 16:00:00 +0000",
+     "summary": "Many chronic diseases could disappear with lifestyle changes. But policy makers are ignoring people's lack of available time.",
+     "source": "Science News",
+     "zh": "Following health tips can take up to 22 hours daily. Who has that?"
+    },
+    {
      "title": "Humpback whale mom's heartbreaking behavior captured in first-of-its-kind footage",
      "link": "https://www.livescience.com/animals/whales/humpback-whale-moms-heartbreaking-behavior-captured-in-first-of-its-kind-footage",
      "pubDate": "Mon, 21 Dec 2026 15:00:00 +0000",
-     "summary": "Researchers in Australia captured footage of a female humpback whale repeatedly diving to make eye contact with her stillborn calf and lay next to its body on the seafloor.",
+     "summary": "Researchers in Australia captured footage of a female humpback whale repeatedly diving to make eye contact with her stillborn calf and lying next to its body on the seafloor.",
      "source": "Live Science",
      "zh": "Humpback whale mom's heartbreaking behavior captured in first-of-its-kind footage"
     },
@@ -2728,14 +2736,6 @@ window.INDUSTRY_DATA = {
      "summary": "At NeurIPS, researchers weighed what AI could do for science and what its growing capabilities might mean for the people who do it.",
      "source": "Science News",
      "zh": "Excitement and career anxiety were mixed at a major AI conference"
-    },
-    {
-     "title": "For a galactic getaway, build a stellar engine",
-     "link": "https://www.sciencenews.org/article/stellar-engine-galactic-getaway-space",
-     "pubDate": "Thu, 17 Dec 2026 14:00:00 +0000",
-     "summary": "Stellar engines could take super-advanced aliens on cross-galaxy road trips.",
-     "source": "Science News",
-     "zh": "For a galactic getaway, build a stellar engine"
     },
     {
      "title": "From waste to walls: Growing buildings out of seaweed",

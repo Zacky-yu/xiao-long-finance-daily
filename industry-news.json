@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/22 06:32:13",
+ "generated_at": "2026/12/22 06:52:05",
  "recent_days": 7,
  "industries": [
   {
@@ -9,12 +9,12 @@
    "total": 16,
    "items": [
     {
-     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
      "pubDate": "Mon, 21 Dec 2026 21:55:48 +0000",
      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
      "source": "TechCrunch AI",
-     "zh": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it"
+     "zh": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it"
     },
     {
      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
@@ -23,6 +23,22 @@
      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
      "source": "TechCrunch AI",
      "zh": "OpenAI is loosening restrictions on its models for cybersecurity pros"
+    },
+    {
+     "title": "Hardening Neural Networks for Space",
+     "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+     "pubDate": "Mon, 21 Dec 2026 13:30:00 -0800",
+     "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, sto",
+     "source": "BAIR Blog",
+     "zh": "Hardening Neural Networks for Space"
+    },
+    {
+     "title": "Learning Continually from Inference Compute",
+     "link": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+     "pubDate": "Mon, 21 Dec 2026 12:54:00 -0800",
+     "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturba",
+     "source": "BAIR Blog",
+     "zh": "Learning Continually from Inference Compute"
     },
     {
      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
@@ -231,22 +247,6 @@
      "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly",
      "source": "arXiv cs.AI",
      "zh": "Consilient persona induction from observed behaviour for user simulation by language models"
-    },
-    {
-     "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
-     "link": "https://arxiv.org/abs/2612.29645",
-     "pubDate": "Mon, 21 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have writte",
-     "source": "arXiv cs.AI",
-     "zh": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use"
-    },
-    {
-     "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
-     "link": "https://arxiv.org/abs/2612.29654",
-     "pubDate": "Mon, 21 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curv",
-     "source": "arXiv cs.AI",
-     "zh": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves"
     }
    ]
   },
@@ -256,6 +256,14 @@
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "TekSiC closes SEK11m follow-on investment, after SEK16m first round",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/teksic-211226.shtml",
+     "pubDate": "Mon, 21 Dec 2026 22:42:52 GMT",
+     "summary": "Adding to adds to its SEK16m first-round funding (led by Turbine Capital and closed in July), TekSiC AB of Linköping, Sweden — which develops and manufactures systems and processes for silicon carbide (SiC) crystal growth, as well as semi-insulating SiC wafers — has completed a follow-on investment ",
+     "source": "Semiconductor Today",
+     "zh": "TekSiC closes SEK11m follow-on investment, after SEK16m first round"
+    },
     {
      "title": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
      "link": "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/",
@@ -337,28 +345,12 @@
      "zh": "China’s Memory-Chip Makers Will Take on the World in 2027"
     },
     {
-     "title": "Should We Join The AI Race? Or Not?",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/should-we-join-the-ai-race-or-not-2026-12/",
-     "pubDate": "Mon, 21 Dec 2026 14:30:17 +0000",
-     "summary": "One of the main arguments against AI regulation is the fear that rules and guardrails would slow down AI development and put domestic AI labs and tech companies at a […] The post Should We Join The AI Race? Or Not? appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Should We Join The AI Race? Or Not?"
-    },
-    {
      "title": "Why Chiplet Packaging Matters for UCIe",
      "link": "https://semiwiki.com/eda/synopsys/377129-why-chiplet-packaging-matters-for-ucie/",
      "pubDate": "Mon, 21 Dec 2026 14:00:54 +0000",
      "summary": "The performance of a chiplet-based system depends on how quickly and efficiently its pieces exchange data. Splitting a large chip into smaller pieces of silicon, called dies, lets designers build each function using a suitable manufacturing process and reuse dies across products. It can also ease so",
      "source": "SemiWiki",
      "zh": "Why Chiplet Packaging Matters for UCIe"
-    },
-    {
-     "title": "GPX10 Pro makes continuous safety intelligence practical for wearable health monitor",
-     "link": "https://www.electronicsweekly.com/news/business/gpx10-pro-makes-continuous-safety-intelligence-practical-for-wearable-health-monitor-2026-12/",
-     "pubDate": "Mon, 21 Dec 2026 14:00:42 +0000",
-     "summary": "MAI is an AI-powered, screenless wrist-worn wearable that can continuously monitor health while providing a safety layer that remains available when needed most, write Saharsh Singhania and Nithin Jetty. Wearable technology […] The post GPX10 Pro makes continuous safety intelligence practical for we",
-     "source": "Electronics Weekly",
-     "zh": "GPX10 Pro makes continuous safety intelligence practical for wearable health monitor"
     },
     {
      "title": "Charging Infrastructure: The Key to the Next Phase of Industrial Electrification",
@@ -377,44 +369,12 @@
      "zh": "Agentic AI in Silicon and Systems Engineering: Multiple Paths, One Ground Truth"
     },
     {
-     "title": "Imec’s HV FinFET devices have key metrics for 3D NAND flash peripheral applications",
-     "link": "https://www.electronicsweekly.com/news/business/imec-hv-finfet-devices-with-the-key-metrics-for-3d-nand-flash-peripheral-applications-2026-12/",
-     "pubDate": "Mon, 21 Dec 2026 12:08:24 +0000",
-     "summary": "Imec and its industrial partners have presented high-voltage FinFET devices that deliver on the key metrics for 3D NAND flash peripheral applications: >30V off-state breakdown voltage, high drive current per […] The post Imec’s HV FinFET devices have key metrics for 3D NAND flash peripheral applicat",
-     "source": "Electronics Weekly",
-     "zh": "Imec’s HV FinFET devices have key metrics for 3D NAND flash peripheral applications"
-    },
-    {
-     "title": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/get-mannerisms-gadget-master-daily-weekly-newsletter-form-2026-12/",
-     "pubDate": "Mon, 21 Dec 2026 12:01:02 +0000",
-     "summary": "Let our content come straight to you! Easily digestible newsletter emails straight to your inbox. And all the newsletters are mobile optimised. The post Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form"
-    },
-    {
      "title": "Infineon and Resonac strengthen partnership for transition to 200mm silicon carbide",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-resonac-211226.shtml",
      "pubDate": "Mon, 21 Dec 2026 11:44:10 GMT",
      "summary": "Infineon Technologies AG of Munich, Germany and wafer manufacturer Resonac Corp of Tokyo, Japan have signed a new multi-year supply agreement for 200mm silicon carbide (SiC) epitaxial materials, further strengthening their long-term partnership. The agreement directly supports Infineon's transition ",
      "source": "Semiconductor Today",
      "zh": "Infineon and Resonac strengthen partnership for transition to 200mm silicon carbide"
-    },
-    {
-     "title": "SIM9650W module targets intelligent edge devices",
-     "link": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/sim9650w-module-targets-intelligent-edge-devices-2026-12/",
-     "pubDate": "Mon, 21 Dec 2026 11:18:27 +0000",
-     "summary": "SIMCom is introducing its SIM9650W, an AI smart module designed to bridge the gap between complex data processing and wireless communication. Powered by the Qualcomm QCS6490 platform, and running Android […] The post SIM9650W module targets intelligent edge devices appeared first on Electronics Week",
-     "source": "Electronics Weekly",
-     "zh": "SIM9650W module targets intelligent edge devices"
-    },
-    {
-     "title": "Collapse of part of Nscale datacentre",
-     "link": "https://www.electronicsweekly.com/news/business/collapse-of-part-of-nscale-datatacentre-2026-12/",
-     "pubDate": "Mon, 21 Dec 2026 10:53:49 +0000",
-     "summary": "Nscale, the london neocloud with Nick Clegg on the board, had part of the Monarch datacentre it was building in West Virginia collapse shortly before the company announced it was […] The post Collapse of part of Nscale datacentre appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Collapse of part of Nscale datacentre"
     },
     {
      "title": "Infineon secures 200mm SiC epitaxial supply from Resonac in multi-year deal",
@@ -495,6 +455,46 @@
      "summary": "If you just use AI to automate existing tasks, the total gains will be limited. The tasks, and who performs them, need to change. The post Limiters To An AI Flow appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Limiters To An AI Flow"
+    },
+    {
+     "title": "Foundry Technologies For AI-Driven Mobile Devices",
+     "link": "https://semiengineering.com/foundry-technologies-for-ai-driven-mobile-devices/",
+     "pubDate": "Mon, 21 Dec 2026 08:01:49 +0000",
+     "summary": "Advanced process and packaging technologies deliver power efficiency, performance, connectivity, and design flexibility for next-generation mobile devices. The post Foundry Technologies For AI-Driven Mobile Devices appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Foundry Technologies For AI-Driven Mobile Devices"
+    },
+    {
+     "title": "Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm",
+     "link": "https://www.eetimes.com/renesass-next-software-act-buying-a-plm-and-digital-thread-firm/",
+     "pubDate": "Mon, 21 Dec 2026 07:01:06 +0000",
+     "summary": "The Japanese chipmaker is taking its software game to the next level after acquiring the PCB design company Altium. The post Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm"
+    },
+    {
+     "title": "The Places Where Silicon Valley Was Born: Then and Now",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/377630-the-places-where-silicon-valley-was-born-then-and-now-2/",
+     "pubDate": "Sun, 20 Dec 2026 20:00:14 +0000",
+     "summary": "Part 2: The Birth of Intel and Silicon Valley’s Entrepreneurial Culture This is the second installment of a two-part series that serves as a companion to my earlier SemiWiki article, The Pivotal Moments That Gave Rise to Silicon Valley . In Part 1 of this photographic journey through the places wher",
+     "source": "SemiWiki",
+     "zh": "The Places Where Silicon Valley Was Born: Then and Now"
+    },
+    {
+     "title": "CEO Interview with Dr. Gordon Keeler of Beacon Photonics",
+     "link": "https://semiwiki.com/ceo-interviews/377460-ceo-interview-with-dr-gordon-keeler-of-beacon-photonics/",
+     "pubDate": "Sun, 20 Dec 2026 18:00:04 +0000",
+     "summary": "Dr. Gordon Keeler is the co-founder and CEO of Beacon Photonics , where he leads the development of next-generation photonic technologies for communications, computing, defense, and quantum applications. He previously served as a program manager at DARPA, leading a portfolio of R&D programs focused ",
+     "source": "SemiWiki",
+     "zh": "CEO Interview with Dr. Gordon Keeler of Beacon Photonics"
+    },
+    {
+     "title": "Munich District Court confirms infringement judgement against Innoscience in Infineon GaN patent case",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-innoscience-181226.shtml",
+     "pubDate": "Fri, 18 Dec 2026 22:39:55 GMT",
+     "summary": "The District Court Munich, Germany (Landgericht München I) has issued another judgement in a patent infringement case concerning gallium nitride (GaN) technology between Infineon Technologies AG of Munich, Germany and China-based Innoscience (Suzhou) Technology Holding Co Ltd (which manufactures GaN",
+     "source": "Semiconductor Today",
+     "zh": "Munich District Court confirms infringement judgement against Innoscience in Infineon GaN patent case"
     }
    ]
   },
@@ -1713,6 +1713,14 @@
    "total": 18,
    "items": [
     {
+     "title": "Elon Musk and SpaceX begin donating SpaceX shares to Trump Accounts, fulfilling a pledge that could top $20B; SpaceX says 9.2M accounts received two shares each (Theodore Schleifer/New York Times)",
+     "link": "https://www.techmeme.com/261221/p44#a261221p44",
+     "pubDate": "Mon, 21 Dec 2026 17:45:00 -0500",
+     "summary": "Theodore Schleifer / New York Times : Elon Musk and SpaceX begin donating SpaceX shares to Trump Accounts, fulfilling a pledge that could top $20B; SpaceX says 9.2M accounts received two shares each &nbsp; &mdash;&nbsp; Elon Musk, the world's richest man, is making his largest charitable donation by",
+     "source": "Techmeme",
+     "zh": "Elon Musk and SpaceX begin donating SpaceX shares to Trump Accounts, fulfilling a pledge that could top $20B; SpaceX says 9.2M accounts received two shares each (Theodore Schleifer/New York Times)"
+    },
+    {
      "title": "Elon Musk confirms that X removed view counts from posts in its main feed and plans to remove \"all engagement metrics\" from the feed to reduce \"pixel noise\" (Kevin Dolak/The Hollywood Reporter)",
      "link": "https://www.techmeme.com/261221/p43#a261221p43",
      "pubDate": "Mon, 21 Dec 2026 17:15:08 -0500",
@@ -1721,12 +1729,28 @@
      "zh": "Elon Musk confirms that X removed view counts from posts in its main feed and plans to remove \"all engagement metrics\" from the feed to reduce \"pixel noise\" (Kevin Dolak/The Hollywood Reporter)"
     },
     {
+     "title": "The unreasonable effectiveness of affine transformations",
+     "link": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
+     "pubDate": "Mon, 21 Dec 2026 22:14:26 +0000",
+     "summary": "Article URL: https://liorpachter.wordpress.com/2026/12/21/affine-transformations/ Comments URL: https://news.ycombinator.com/item?id=50998337 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "The unreasonable effectiveness of affine transformations"
+    },
+    {
      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
      "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
      "pubDate": "Mon, 21 Dec 2026 22:11:56 +0000",
      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
      "source": "Ars Technica",
      "zh": "EFF's new browser extension strips Google and Bing down to Just the Links"
+    },
+    {
+     "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+     "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+     "pubDate": "Mon, 21 Dec 2026 22:00:36 +0000",
+     "summary": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months Comments URL: https://news.ycombinator.com/item?id=50998128 Po",
+     "source": "Hacker News",
+     "zh": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known"
     },
     {
      "title": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval (Justin Papp/CNBC)",
@@ -1748,7 +1772,7 @@
      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
      "link": "https://pluto.security/blog/ai-ides-zero-click-rce/",
      "pubDate": "Mon, 21 Dec 2026 21:46:34 +0000",
-     "summary": "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/ Comments URL: https://news.ycombinator.com/item?id=50997945 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/ Comments URL: https://news.ycombinator.com/item?id=50997945 Points: 16 # Comments: 0",
      "source": "Hacker News",
      "zh": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open"
     },
@@ -1804,7 +1828,7 @@
      "title": "Starship Flight 16",
      "link": "https://www.spacex.com/launches/starship-flight-16",
      "pubDate": "Mon, 21 Dec 2026 21:10:34 +0000",
-     "summary": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 117 # Comments: 37",
+     "summary": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 134 # Comments: 42",
      "source": "Hacker News",
      "zh": "Starship Flight 16"
     },
@@ -1820,7 +1844,7 @@
      "title": "Tell HN: Google Search syndication hearing is on live now",
      "link": "https://news.ycombinator.com/item?id=50997356",
      "pubDate": "Mon, 21 Dec 2026 21:03:46 +0000",
-     "summary": "Started at 2pm (ET). Still happening. Dial: 833-990-9400 Meeting ID: 707542903 https://www.dcd.uscourts.gov/public-access-teleconference-information Comments URL: https://news.ycombinator.com/item?id=50997356 Points: 23 # Comments: 5",
+     "summary": "Started at 2pm (ET). Still happening. Dial: 833-990-9400 Meeting ID: 707542903 https://www.dcd.uscourts.gov/public-access-teleconference-information Comments URL: https://news.ycombinator.com/item?id=50997356 Points: 27 # Comments: 5",
      "source": "Hacker News",
      "zh": "Tell HN: Google Search syndication hearing is on live now"
     },
@@ -1836,17 +1860,9 @@
      "title": "Portugal's largest bank shuts website and app after cyberattack",
      "link": "https://www.cgd.pt/",
      "pubDate": "Mon, 21 Dec 2026 20:57:27 +0000",
-     "summary": "Article URL: https://www.cgd.pt/ Comments URL: https://news.ycombinator.com/item?id=50997270 Points: 86 # Comments: 31",
+     "summary": "Article URL: https://www.cgd.pt/ Comments URL: https://news.ycombinator.com/item?id=50997270 Points: 94 # Comments: 37",
      "source": "Hacker News",
      "zh": "Portugal's largest bank shuts website and app after cyberattack"
-    },
-    {
-     "title": "macOS Golden Gate 27.3.1 Released",
-     "link": "https://support.apple.com/en-us/150285",
-     "pubDate": "Mon, 21 Dec 2026 20:56:46 +0000",
-     "summary": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 34 # Comments: 13",
-     "source": "Hacker News",
-     "zh": "macOS Golden Gate 27.3.1 Released"
     },
     {
      "title": "为什么先赚到钱的，是离量子最远的那一个",
@@ -1855,14 +1871,6 @@
      "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 一枚指甲盖大小的传感器，能捕捉心脏跳动的极弱磁场，已经躺进40多家三甲医院的病房，还进了医保；一台重力仪，能不开挖看穿地下几百米的矿藏；一只原子钟，让北斗的导航不偏、让电网的同步不乱。 这些不是实验室里的设想，是2026年正在收钱的真生意。在量子这个\"技术真突破、商业答案最缺席\"的大赛道里，有一个分支已经跑通了商业模式、账上有了稳定的流水——它就是量子测量。 但在展开这条线之前，有一个悖论必须先说破：量子测量之所以先赚到钱，恰恰因为它离量子最远。它今天赚的，是\"仪器\"的钱，不是\"量子\"的钱。看懂这件事，比看懂谁又发了新传感器重要得多。这是量",
      "source": "虎嗅",
      "zh": "为什么先赚到钱的，是离量子最远的那一个"
-    },
-    {
-     "title": "Don't cancel your subscriptions, open-source your traces",
-     "link": "https://www.jonat.li/writing/share-your-traces",
-     "pubDate": "Mon, 21 Dec 2026 20:45:25 +0000",
-     "summary": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 260 # Comments: 75",
-     "source": "Hacker News",
-     "zh": "Don't cancel your subscriptions, open-source your traces"
     },
     {
      "title": "Robots build solar farms as US solar power growth faces labor shortage",
@@ -1879,14 +1887,6 @@
      "summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
      "source": "WIRED",
      "zh": "The 13 Best Gifts for the Techie in Your Life (2026)"
-    },
-    {
-     "title": "Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software (Russell Brandom/TechCrunch)",
-     "link": "https://www.techmeme.com/261221/p38#a261221p38",
-     "pubDate": "Mon, 21 Dec 2026 15:10:02 -0500",
-     "summary": "Russell Brandom / TechCrunch : Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software &nbsp; &mdash;&nbsp; On Monday, Anthropic updated its Sonnet and Opus models to version 5.6.&nbsp; The update c",
-     "source": "Techmeme",
-     "zh": "Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software (Russell Brandom/TechCrunch)"
     },
     {
      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
@@ -2209,6 +2209,110 @@
    "total": 13,
    "items": [
     {
+     "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
+     "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+     "pubDate": "Mon, 21 Dec 2026 22:47:00 GMT",
+     "summary": "Those pervasive consumer installment loans are a ‘slippery slope’ for young consumers",
+     "source": "MarketWatch",
+     "zh": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them."
+    },
+    {
+     "title": "Nike ends lifetime deal with Kevin Durant",
+     "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+     "pubDate": "Mon, 21 Dec 2026 22:39:22 GMT",
+     "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+     "source": "CNBC",
+     "zh": "Nike ends lifetime deal with Kevin Durant"
+    },
+    {
+     "title": "旭辉控股集团：汇丰银行向香港高等法院提出针对公司的清盘呈请，首次聆讯定于2027年3月17日",
+     "link": "https://finance.eastmoney.com/news/1351,202612223960623571.html",
+     "pubDate": "Tue, 22 Dec 2026 06:36:39 +0800",
+     "summary": "旭辉控股集团 公告，公司透过若干媒体报道及查阅法院纪录得悉，香港上海汇丰 银行 有限公司已向香港特别行政区高等法院提出针对公司的清盘呈请，该呈请的首次聆讯已定于2027年3月17日举行。于本公告日期，公司尚未获送达，亦未以其他方式收到该呈请的副本。公司现正进行一项专业的重组程序，认为即使获送达该呈请，亦不会对本集团业务营运造成任何重大影响。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "旭辉控股集团：汇丰银行向香港高等法院提出针对公司的清盘呈请，首次聆讯定于2027年3月17日"
+    },
+    {
+     "title": "美国国务院已批准向加拿大潜在出售UH-60M“黑鹰”直升机，估计价值13亿美元",
+     "link": "https://finance.eastmoney.com/news/1351,202612223960623369.html",
+     "pubDate": "Tue, 22 Dec 2026 06:36:39 +0800",
+     "summary": "美国国务院已批准向加拿大潜在出售UH-60M“黑鹰”直升机，估计价值13亿美元。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国国务院已批准向加拿大潜在出售UH-60M“黑鹰”直升机，估计价值13亿美元"
+    },
+    {
+     "title": "伊拉克受伊朗支持的什叶派武装“真主旅”发表声明，指责美国对伊拉克南部发生的袭击负责",
+     "link": "https://finance.eastmoney.com/news/1351,202612223960623285.html",
+     "pubDate": "Tue, 22 Dec 2026 06:36:38 +0800",
+     "summary": "伊拉克受伊朗支持的什叶派武装“真主旅”发表声明，指责美国对伊拉克南部发生的袭击负责。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "伊拉克受伊朗支持的什叶派武装“真主旅”发表声明，指责美国对伊拉克南部发生的袭击负责"
+    },
+    {
+     "title": "公开发布踩刹车，私下天价卖“特权”？OpenAI推Voyager计划开放GPT-Ada，AI进入“守门人”时代",
+     "link": "https://wallstreetcn.com/articles/3788606",
+     "pubDate": "Tue, 22 Dec 2026 06:34:32 +0800",
+     "summary": "前沿AI的商业化游戏，正在发生一次底层规则的改写。 一边，是以安全担忧为由呼吁放缓尖端模型公开发布、甚至在官宣前一天紧急关停“失控”实验模型的行业警报 ； 另一边 ，却是AI巨头将尚未面世的顶级模型放入“白名单”， 只向少数精选企业和研究机构开放，甚至探讨按收益分成、按项目里程碑收“赏金”。 当地时间12月21日，OpenAI正式推出名为Voyager的计划，向经审查批准的企业和研究机构， 提供其未公开发布模型的有限邀请制预览，其中包括新一代前沿模型 GPT-Ada。 OpenAI在其部署安全中心同步披露了长达114页的《GPT-6.3 Astra 系统卡增补文件：GPT-Ada》。 分析认为",
+     "source": "华尔街见闻",
+     "zh": "公开发布踩刹车，私下天价卖“特权”？OpenAI推Voyager计划开放GPT-Ada，AI进入“守门人”时代"
+    },
+    {
+     "title": "【环球财经】伦敦股市21日上涨",
+     "link": "https://stock.eastmoney.com/news/1438,202612223960623757.html",
+     "pubDate": "Tue, 22 Dec 2026 06:33:45 +0800",
+     "summary": "新华财经伦敦12月21日电（记者赵小娜） 英国伦敦股市《金融时报》100种股票平均价格指数21日报收于 10753.45点 ，较前一交易日上涨68.61点，涨幅为 0.64% 。欧洲三大股指当天全线上涨。 当天伦敦股市成分股中位于涨幅前五位的个股分别为：狮子金融集团股价上涨8.63%，贝宜系统公司股价上涨5.25%，企业服务外包商巴布科克国际股价上涨3.93%，罗尔斯罗伊斯控股公司股价上涨3.58%，伊萨卡能源公司股价上涨2.63%。 当天伦敦股市成分股中位于跌幅前五位的个股分别为：烟草集团帝国品牌公司股价下跌4.67%，英美资源股价下跌3.39%， 可口可乐 欧洲 太平洋 合作伙伴公司股价下",
+     "source": "东方财富股票",
+     "zh": "【环球财经】伦敦股市21日上涨"
+    },
+    {
+     "title": "能源早新闻丨我国自主设计建造，启航！",
+     "link": "https://finance.eastmoney.com/news/1355,202612223960623471.html",
+     "pubDate": "Tue, 22 Dec 2026 06:32:48 +0800",
+     "summary": "新闻聚焦 首批国家级零碳工厂、零碳算力设施建设名单公示。12月21日，工业和信息化部公示国家级零碳工厂、零碳算力设施建设名单（第一批）。经企业申报、省级工业和信息化主管部门推荐、专家评审等程序，首批建设名单已形成，公示期为12月21日至27日。 国家能源局修订印发《 电力 并网运行管理规定》。12月21日，国家能源局修订印发《 电力 并网运行管理规定》，2021年发布的《 电力 并网运行管理规定》（国能发监管规〔2021〕60号）同时废止。规定适用于省级及以上电力调度机构直接调度的火电、水电、核电、风电、 光伏发电 、光热发电、 抽水蓄能 、自备电厂等发电侧并网主体，以及能够响应电力调度指令的",
+     "source": "东方财富股票",
+     "zh": "能源早新闻丨我国自主设计建造，启航！"
+    },
+    {
+     "title": "【环球财经】国际油价21日微涨",
+     "link": "https://finance.eastmoney.com/news/11233,202612223960623910.html",
+     "pubDate": "Tue, 22 Dec 2026 06:32:46 +0800",
+     "summary": "新华财经纽约12月21日电 国际油价21日微涨。 截至当天收盘，纽约商品交易所1月交货的轻质原油 期货 价格上涨69美分，收于每桶81.94美元，涨幅为0.85%；2月交货的伦敦布伦特原油 期货 价格上涨59美分，收于每桶90.61美元，涨幅为0.66%。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "【环球财经】国际油价21日微涨"
+    },
+    {
+     "title": "大米年内涨91%！厄尔尼诺风险被低估 种业概念迎周期与政策共振(名单)",
+     "link": "https://finance.eastmoney.com/news/11822,202612223960623024.html",
+     "pubDate": "Tue, 22 Dec 2026 06:32:30 +0800",
+     "summary": "今年以来大米价格已涨91%， 摩根大通 警告厄尔尼诺风险或仍被低估。 机构认为，厄尔尼诺或催化种植新周期， 转基因 与政策共振利好种业。 大米年内涨91%，厄尔尼诺风险被低估 据财联社12月21日报道， 摩根大通 援引的数据显示，今年以来大米价格已飙升91%，棉花、大豆和食糖价格也分别上涨41%、21%和16%。该行认为，随着本轮厄尔尼诺在历史罕见的强度水平附近见顶，金融市场可能仍未充分计入其对农业生产、食品通胀及企业经营的后续影响。 厄尔尼诺的持续性超出预期。美国国家海洋和大气管理局（NOAA）气候预测中心截至12月10日的预测显示，2027年第一季度维持厄尔尼诺状态的概率为100%，其中达",
+     "source": "东方财富资讯",
+     "zh": "大米年内涨91%！厄尔尼诺风险被低估 种业概念迎周期与政策共振(名单)"
+    },
+    {
+     "title": "Zentek upsizes equity offering to C$8.1M",
+     "link": "https://seekingalpha.com/news/4685533-zentek-upsizes-equity-offering-to-c81m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 17:31:02 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Zentek upsizes equity offering to C$8.1M"
+    },
+    {
+     "title": "Gold drops again as U.S. 10-year Treasury yield rises to near two-week high",
+     "link": "https://seekingalpha.com/news/4685527-gold-drops-again-as-us-10-year-treasury-yields-rise-to-near-two-week-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 17:30:36 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Gold drops again as U.S. 10-year Treasury yield rises to near two-week high"
+    },
+    {
+     "title": "入指行情退潮叠加OpenAI融资条件收紧，Anthropic一度重挫11%",
+     "link": "https://wallstreetcn.com/articles/3788614",
+     "pubDate": "Tue, 22 Dec 2026 06:29:34 +0800",
+     "summary": "在连续六个交易日大涨逾30%后，Anthropic纳入纳斯达克100指数首日便遭遇猛烈抛售，一场围绕百亿美元被动买盘展开的交易，可能正在走向尾声。 美东时间12月21日周一，Anthropic盘中一度暴跌近12%，最低触及136.67美元，随后跌幅收窄，最终收跌4.2%。此前，该股在上周五大涨12.78%，创上市以来新高，成交量达到前一交易日的四倍多。 摩根大通此前预计，纳入纳斯达克100指数将为Anthropic带来约127亿美元的被动买盘。有华尔街资深交易人士指出，市场对下一代AI模型的乐观预期或许只能解释此前涨势的一部分，机构提前布局指数调仓带来的巨额买盘，也可能发挥了重要作用。 如今，",
+     "source": "华尔街见闻",
+     "zh": "入指行情退潮叠加OpenAI融资条件收紧，Anthropic一度重挫11%"
+    },
+    {
      "title": "Zealand says FDA accepts dasiglucagon NDA resubmission",
      "link": "https://seekingalpha.com/news/4685534-zealand-says-fda-accepts-dasiglucagon-nda-resubmission?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 21 Dec 2026 17:26:23 -0500",
@@ -2217,20 +2321,20 @@
      "zh": "Zealand says FDA accepts dasiglucagon NDA resubmission"
     },
     {
+     "title": "全球市场：美股收高 三大指数均实现四连涨 Anthropic逆势跌超4%",
+     "link": "https://stock.eastmoney.com/news/11784,202612223960607037.html",
+     "pubDate": "Tue, 22 Dec 2026 06:15:26 +0800",
+     "summary": "美股市场： 美股三大指数12月21日收盘全线上涨。截至收盘，道琼斯工业平均指数比前一交易日上涨225.2点，收于49799.83点，涨幅为0.45%； 标准普尔 500种股票指数上涨47.83点，收于7349.16点，涨幅为0.66%； 纳斯达克 综合 指数上涨129.1点，收于25017.28点，涨幅为0.52%。 热门科技股多数上涨，谷歌、 博通 涨超2%， 亚马逊 、 苹果 、Meta、 微软 涨超1%； Anthropic 跌4.24%，创12月7日以来最大跌幅。 固态电池 、 锂 矿、流媒体概念涨幅居前，Lithium Americas涨超12%， 美国雅保 涨超3%， 奈飞 涨超2",
+     "source": "东方财富资讯",
+     "zh": "全球市场：美股收高 三大指数均实现四连涨 Anthropic逆势跌超4%"
+    },
+    {
      "title": "Nike ends relationship with Houston Rockets' Kevin Durant",
      "link": "https://seekingalpha.com/news/4685531-nike-ends-relationship-with-houston-rockets-kevin-durant?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 21 Dec 2026 17:12:21 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Nike ends relationship with Houston Rockets' Kevin Durant"
-    },
-    {
-     "title": "Nike ends lifetime deal with Kevin Durant",
-     "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-     "pubDate": "Mon, 21 Dec 2026 22:08:34 GMT",
-     "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
-     "source": "CNBC",
-     "zh": "Nike ends lifetime deal with Kevin Durant"
     },
     {
      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
@@ -2257,6 +2361,14 @@
      "zh": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce."
     },
     {
+     "title": "12月22日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
+     "link": "https://finance.eastmoney.com/news/1345,202612223960604857.html",
+     "pubDate": "Tue, 22 Dec 2026 06:03:58 +0800",
+     "summary": "12月22日(星期二)，今日报刊头条主要内容精华如下： 中国证券报 香港证监会、港交所纷纷发声 事关网络安全 12月21日，香港证监会发文称，近期，经纪行及涉及虚拟资产相关业务的持牌机构， 网络安全 事故有所增加，涉及未经授权的证券交易、虚拟资产提取，以及交易系统和客户账户遭入侵等情况。香港证监会发出三份通函，旨在为业界提供监管指引，协助持牌机构加强 网络安全 管控、提升营运韧性，并保障客户资产及资料安全。 二六三澄清网络安全及抗量子密码业务：无相关在手订单 未开展量子科技业务 针对近期市场关注的 网络安全 、 量子科技 及抗量子密码等热点概念， 二六三 12月21日晚发布股票交易异常波动相关",
+     "source": "东方财富资讯",
+     "zh": "12月22日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
+    },
+    {
      "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
      "link": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
      "pubDate": "Mon, 21 Dec 2026 22:02:24 GMT",
@@ -2273,12 +2385,12 @@
      "zh": "Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造"
     },
     {
-     "title": "周一（12月21日）纽约尾盘，现货黄金跌1.06%",
-     "link": "https://finance.eastmoney.com/news/1351,202612223960612039.html",
-     "pubDate": "Tue, 22 Dec 2026 05:56:57 +0800",
-     "summary": "周一（12月21日）纽约尾盘，现货 黄金 跌1.06%，报3619.04美元/盎司，整体持续走低、北京时间09:00曾涨至3690.15美元刷新日高。现货 白银 跌1.91%，报42.0580美元/盎司。COMEX 铜 期货 涨0.84%，报5.4960美元/磅。 （文章来源： 东方财富 (国际)快讯）",
-     "source": "东方财富股票",
-     "zh": "周一（12月21日）纽约尾盘，现货黄金跌1.06%"
+     "title": "东方财富财经早餐 12月22日周二",
+     "link": "https://finance.eastmoney.com/news/1353,202612213960552625.html",
+     "pubDate": "Tue, 22 Dec 2026 06:00:41 +0800",
+     "summary": "每日精选 国家发改委召开座谈会： 国家发展改革委主任郑栅洁21日主持召开民营企业座谈会，他表示，国家发展改革委将不折不扣落实好党中央和国务院决策部署， 把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策 ，加力稳就业、稳企业、稳市场、稳预期，推动经济持续向新向优向好发展。同时，扎实开展民营经济发展环境优化行动，继续支持民营企业参与国家重大项目，不断提高与民营企业常态化沟通交流实效，因势利导纾解民营企业困难问题，全力推动民营经济高质量发展。 外交部回应： 外交部发言人郭嘉昆主持例行记者会。有记者提问： 美国参议院通过了新的有关先进 人工智能 装置出口限制措施的立法，旨在限制中方",
+     "source": "东方财富资讯",
+     "zh": "东方财富财经早餐 12月22日周二"
     },
     {
      "title": "Invesco S&P 500 Pure Growth ETF declares quarterly distribution of $0.0050",
@@ -2289,68 +2401,12 @@
      "zh": "Invesco S&P 500 Pure Growth ETF declares quarterly distribution of $0.0050"
     },
     {
-     "title": "Incoming Senate Commerce chair raises concerns over Union Pacific, Norfolk Southern merger",
-     "link": "https://seekingalpha.com/news/4685506-incoming-senate-commerce-chair-raises-concerns-over-union-pacific-norfolk-southern-merger?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 16:56:40 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Incoming Senate Commerce chair raises concerns over Union Pacific, Norfolk Southern merger"
-    },
-    {
-     "title": "Invesco S&P 500 Momentum ETF declares quarterly distribution of $0.2749",
-     "link": "https://seekingalpha.com/news/4685529-invesco-sp-500-momentum-etf-declares-quarterly-distribution-of-02749?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 16:56:12 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Invesco S&P 500 Momentum ETF declares quarterly distribution of $0.2749"
-    },
-    {
-     "title": "欧盟委员会：欧盟将继续反对任何会损害欧盟及其成员国的《MATCH法案》实施",
-     "link": "https://finance.eastmoney.com/news/1351,202612223960611628.html",
-     "pubDate": "Tue, 22 Dec 2026 05:55:56 +0800",
-     "summary": "欧盟委员会：欧盟将继续反对任何会损害欧盟及其成员国的《MATCH法案》实施。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "欧盟委员会：欧盟将继续反对任何会损害欧盟及其成员国的《MATCH法案》实施"
-    },
-    {
-     "title": "国内商品期货夜盘收盘，沪银主力合约跌1.93%",
-     "link": "https://finance.eastmoney.com/news/11233,202612223960611861.html",
-     "pubDate": "Tue, 22 Dec 2026 05:53:35 +0800",
-     "summary": "每经AI快讯，12月22日，国内商品 期货 夜盘收盘，原油主力合约下跌1.15%报577.9元/桶； 贵金属 方面，沪金主力合约下跌0.82%报783.84元/克，沪银主力合约下跌1.93%报10041元/千克。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "国内商品期货夜盘收盘，沪银主力合约跌1.93%"
-    },
-    {
-     "title": "欧盟委员会：欧盟重申，在出口管制方面开展多边合作是应对相关风险最适当、最有效的方式",
-     "link": "https://finance.eastmoney.com/news/1351,202612223960611533.html",
-     "pubDate": "Tue, 22 Dec 2026 05:52:13 +0800",
-     "summary": "欧盟委员会：欧盟重申，在出口管制方面开展多边合作是应对相关风险最适当、最有效的方式。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "欧盟委员会：欧盟重申，在出口管制方面开展多边合作是应对相关风险最适当、最有效的方式"
-    },
-    {
-     "title": "欧盟委员会：欧盟对美国国会通过《MATCH法案》表示遗憾",
-     "link": "https://finance.eastmoney.com/news/1351,202612223960611450.html",
-     "pubDate": "Tue, 22 Dec 2026 05:52:12 +0800",
-     "summary": "欧盟委员会：欧盟对美国国会通过《MATCH法案》表示遗憾。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "欧盟委员会：欧盟对美国国会通过《MATCH法案》表示遗憾"
-    },
-    {
      "title": "南财法治通 | “绿色搭子群”名不副实 付费进群暗藏多重风险",
      "link": "http://www.eeo.com.cn/2026/1222/1134684.shtml",
      "pubDate": "Tue, 22 Dec 2026 05:52:10 +0800",
      "summary": "南都调查发现，部分号称“纯绿色”的付费搭子群广告，实际充斥擦边、涉违规服务信息。平台借付费进群派单牟利，还试图以不接触现场推卸责任。律师指出，平台属中介化运营，涉嫌虚假宣传，情节严重或将触犯刑事犯罪。",
      "source": "经济观察网",
      "zh": "南财法治通 | “绿色搭子群”名不副实 付费进群暗藏多重风险"
-    },
-    {
-     "title": "美股ETF追踪 | 卫星直连概念爆发 2倍做多ASTS ETF涨超37%",
-     "link": "https://stock.eastmoney.com/news/1768,202612223960611371.html",
-     "pubDate": "Tue, 22 Dec 2026 05:47:56 +0800",
-     "summary": "周一美股三大指数集体收涨，道琼斯指数涨0.45%， 纳斯达克 综合 指数涨0.52%，标普500指数涨0.66%。大型科技股多数上涨，谷歌涨2.72%， 亚马逊 涨1.98%， 微软 涨1.46%，Meta涨1.41%， 苹果 涨1.26%， 英伟达 微涨0.16%， 特斯拉 跌0.46%。 能源方面，中东地缘风险升温、霍尔木兹海峡油轮遇袭事件增多，推升国际油价连日大涨，能源板块与油气类ETF普遍走强。 贵金属 方面，美元走强使金银承压回落，做空金银的杠杆ETF逆势上涨。 半导体 板块则相对疲弱，费城 半导体 指数下跌，拖累相关杠杆ETF走低。 美股ETF升幅榜Top5 太空概念股AST Sp",
-     "source": "东方财富股票",
-     "zh": "美股ETF追踪 | 卫星直连概念爆发 2倍做多ASTS ETF涨超37%"
     },
     {
      "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
@@ -2391,62 +2447,6 @@
      "summary": "美国劳动力市场出现了一组颇具反差的数据。劳动者对新工作的薪资要求越来越高，但对雇主愿意支付的薪资却越来越不乐观。 当地时间12月21日周一，纽约联储公布的最新劳动力市场调查显示，11月美国人愿意接受一份新工作的平均最低年薪从7月的88387美元升至90016美元，创下2014年春季有调查记录以来的最高水平。 与此同时，受访者预期雇主提供的平均年薪却从7月的74133美元降至73385美元。 一升一降之下，劳动者的最低薪资要求与预期薪资之间的差距扩大至16631美元，较四个月前增加近17%。 这一背离凸显了美国劳动者面临的双重困境。持续高企的通胀推高了生活成本，侵蚀实际购买力，而陷入“低招聘、低",
      "source": "华尔街见闻",
      "zh": "美国人跳槽平均薪资门槛突破9万美元，创历史新高！预期雇主开出的薪资却下降"
-    },
-    {
-     "title": "全球市场：美股三大指数集体收涨 固态电池、锂矿、流媒体概念涨幅居前",
-     "link": "https://stock.eastmoney.com/news/11784,202612223960607037.html",
-     "pubDate": "Tue, 22 Dec 2026 05:15:26 +0800",
-     "summary": "美股市场： 美股三大指数12月21日收盘全线上涨。截至收盘，道琼斯工业平均指数比前一交易日上涨225.2点，收于49799.83点，涨幅为0.45%； 标准普尔 500种股票指数上涨47.83点，收于7349.16点，涨幅为0.66%； 纳斯达克 综合 指数上涨129.1点，收于25017.28点，涨幅为0.52%。 热门科技股多数上涨，谷歌、 博通 涨超2%， 亚马逊 、 苹果 、Meta、 微软 涨超1%； Anthropic 跌4.24%，创12月7日以来最大跌幅。 固态电池 、 锂 矿、流媒体概念涨幅居前，Lithium Americas涨超12%， 美国雅保 涨超3%， 奈飞 涨超2",
-     "source": "东方财富资讯",
-     "zh": "全球市场：美股三大指数集体收涨 固态电池、锂矿、流媒体概念涨幅居前"
-    },
-    {
-     "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-     "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-     "pubDate": "Mon, 21 Dec 2026 21:07:17 GMT",
-     "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
-     "source": "CNBC",
-     "zh": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays"
-    },
-    {
-     "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-     "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-     "pubDate": "Mon, 21 Dec 2026 21:04:44 GMT",
-     "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
-     "source": "CNBC",
-     "zh": "SpaceX shares hit Trump Accounts on Monday, earlier than expected"
-    },
-    {
-     "title": "欧洲市场先嗨，特斯拉四季度交付要超预期?",
-     "link": "https://wallstreetcn.com/articles/3788612",
-     "pubDate": "Tue, 22 Dec 2026 05:02:56 +0800",
-     "summary": "特斯拉第四季度交付有望超出市场预期，欧洲市场的强劲反弹成为重要支撑，但美国需求偏软、不同地区表现分化，意味着交付增长仍面临不确定性。 瑞银在最新报告中预计，特斯拉2026年第四季度全球交付量约为48.5万辆，同比增长16%，环比基本持平，高于Visible Alpha统计的47.7万辆市场一致预期约2%。瑞银维持特斯拉“中性”评级和430美元目标价。 欧洲市场是本季度交付增长的一大亮点。第四季度前两个月，欧洲八大市场特斯拉注册量同比增长77%，德国和法国分别增长267%和245%。 瑞银预计，欧洲全季度交付量约为9.5万至10万辆，同比增长约50%。 不过， 瑞银提醒，欧洲交付通常集中在季度最",
-     "source": "华尔街见闻",
-     "zh": "欧洲市场先嗨，特斯拉四季度交付要超预期?"
-    },
-    {
-     "title": "刚刚由空转多，五天后又清仓！“大空头”Burry卖出英伟达看涨期权",
-     "link": "https://wallstreetcn.com/articles/3788622",
-     "pubDate": "Tue, 22 Dec 2026 05:01:48 +0800",
-     "summary": "从清空看跌期权、转而买入长期看涨期权，到彻底退出英伟达交易，“大空头”Michael Burry两次披露仓位变动仅相隔五天。 美东时间12月21日周一，因成功预测2008年美国次贷危机而声名鹊起的投资者Michael Burry表示， 他已卖出英伟达看涨期权，目前不持有任何英伟达相关头寸。 就在12月16日，这位AI泡沫论的坚定支持者披露，已于12月15日晚间清空剩余的英伟达看跌期权， 并转而买入长期看涨期权 ，甚至将这笔交易形容为越来越像一笔“逆向价值投资”。 不过，Burry此前强调，买入英伟达看涨期权主要是为了对冲AI股票大幅反弹的风险。即便一度转向押注英伟达反弹，他对AI泡沫的判断也未",
-     "source": "华尔街见闻",
-     "zh": "刚刚由空转多，五天后又清仓！“大空头”Burry卖出英伟达看涨期权"
-    },
-    {
-     "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-     "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-     "pubDate": "Mon, 21 Dec 2026 21:00:00 GMT",
-     "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-     "source": "Federal Reserve",
-     "zh": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect"
-    },
-    {
-     "title": "封堵第三方AI购物助手数月后，亚马逊终于松口：向Instinct开放，ChatGPT仍被拒",
-     "link": "https://wallstreetcn.com/articles/3788617",
-     "pubDate": "Tue, 22 Dec 2026 04:43:27 +0800",
-     "summary": "在对第三方AI购物助手严防死守数月后，亚马逊终于向外部AI公司敞开了一道门。 据彭博报道， 亚马逊将允许AI初创公司Instinct旗下的个人智能助手帮助用户在其电商平台上购物。这标志着亚马逊在对待第三方AI智能体的立场上出现重大转变。 不过，亚马逊仍牢牢掌握着交易环节。Instinct将接入亚马逊自家的AI购物助手Alexa for Shopping， 用户可以通过Instinct挑选商品，但最终仍需前往亚马逊完成购买 ，且在两个平台上都会看到广告。 此次合作也是亚马逊在AI购物浪潮下的一次有限试水。随着AI助手逐渐成为传统商品搜索引擎的替代选项，科技巨头围绕购物入口的争夺，正威胁着美国规模",
-     "source": "华尔街见闻",
-     "zh": "封堵第三方AI购物助手数月后，亚马逊终于松口：向Instinct开放，ChatGPT仍被拒"
     }
    ]
   },

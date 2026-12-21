@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/21 10:12:10",
+ "generated_at": "2026/12/21 10:21:12",
  "recent_days": 7,
  "industries": [
   {
@@ -345,6 +345,14 @@
      "zh": "CEO Interview with Kurt Busch of Syntiant"
     },
     {
+     "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
+     "link": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+     "pubDate": "Sun, 20 Dec 2026 05:34:35 GMT",
+     "summary": "Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land",
+     "source": "SemiAnalysis",
+     "zh": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market"
+    },
+    {
      "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
      "link": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
      "pubDate": "Sat, 19 Dec 2026 01:00:00 +0000",
@@ -487,14 +495,6 @@
      "summary": "Q3 Datacentre Physical Infrastructure (DCPI) manufacturer revenues grew 39% YoY to $17.5 billion, says Dell’Oro, as demand for AI datacentre capacity shows no sign of softening. “Financial markets may be […] The post Datacentre building boom to last through 2027 appeared first on Electronics Weekly ",
      "source": "Electronics Weekly",
      "zh": "Datacentre building boom to last through 2027"
-    },
-    {
-     "title": "Navitas and  X-Fab to invest $100m in SiC by 2030",
-     "link": "https://www.electronicsweekly.com/news/business/navigate-and-x-fab-to-invest-100m-in-sic-by-2030-2026-12/",
-     "pubDate": "Fri, 18 Dec 2026 06:05:46 +0000",
-     "summary": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
-     "source": "Electronics Weekly",
-     "zh": "Navitas and  X-Fab to invest $100m in SiC by 2030"
     }
    ]
   },
@@ -1108,7 +1108,7 @@
      "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
      "link": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
      "pubDate": "Sun, 20 Dec 2026 19:56:40 +0000",
-     "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning",
+     "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning.",
      "source": "STAT News",
      "zh": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees"
     },
@@ -1361,28 +1361,12 @@
      "zh": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)"
     },
     {
-     "title": "Starship Flight 16 Scrubs First Attempt due to Ground Side Issue",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-     "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
-     "summary": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch… The post Starship Flight 16 Scrubs First Attempt due to Ground Side Issue appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 Scrubs First Attempt due to Ground Side Issue"
-    },
-    {
      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
      "pubDate": "Sat, 19 Dec 2026 17:45:09 +0000",
      "summary": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
      "source": "Space.com",
      "zh": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)"
-    },
-    {
-     "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
-     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A"
     },
     {
      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
@@ -1481,22 +1465,6 @@
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     },
     {
-     "title": "Weather further delays Ariane 6 launch with MetOp-SGB1",
-     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
-     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
-     "summary": "Arianespace’s Ariane 6 launch with EUMETSAT’s MetOp-SGB1 weather satellite has been delayed until at least… The post Weather further delays Ariane 6 launch with MetOp-SGB1 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Weather further delays Ariane 6 launch with MetOp-SGB1"
-    },
-    {
-     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
-     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
-     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
-     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
-    },
-    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1535,6 +1503,38 @@
      "summary": "\"Moving a project beyond Earth’s atmosphere should not place it beyond the reach of responsible oversight.\" The post FCC Watchdog Urges Congressional Oversight of ODC Approvals appeared first on Payload .",
      "source": "Payload",
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
+    },
+    {
+     "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+     "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
+     "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
+     "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […] The post MVPCU: The Game-Changing Centra",
+     "source": "SpaceNews",
+     "zh": "MVPCU: The Game-Changing Centralized Power Conditioning Unit"
+    },
+    {
+     "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+     "link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+     "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
+     "source": "SpaceNews",
+     "zh": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities"
+    },
+    {
+     "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
+     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+     "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
+    },
+    {
+     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
+     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
+     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
     }
    ]
   },
@@ -1753,6 +1753,38 @@
    "total": 18,
    "items": [
     {
+     "title": "通用大模型吞噬一切，这次轮到世界模型了",
+     "link": "https://www.huxiu.com/article/4915202.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 10:11:09 +0800",
+     "summary": "本文来自微信公众号： 字母AI ，作者：袁心玥 世界模型还没有等来它的时代，但通用大模型已经开始向物理世界伸手了。 过去一个多月，OpenAI披露了两项与物理工程有关的合作：在与马自达的合作中，GPT调用工程软件，参与汽车零件的设计和碰撞仿真；在与AMD的合作中，模型提出的部分芯片设计修改已经被纳入送去制造的设计文件。 另一边，Anthropic让Claude设计了三款电子设备，合作厂商根据它的设计制造并组装了原型，三款设备都成功运行。12月16日，Anthropic又宣布与Arm共同推进模型硬件标准（MHS），让AI智能体能够连接并操作显微镜、机械臂等物理设备。 从汽车零件、芯片电路，到电子",
+     "source": "虎嗅",
+     "zh": "通用大模型吞噬一切，这次轮到世界模型了"
+    },
+    {
+     "title": "“不务正业”曾毓群：电池之外又造了一个千亿帝国",
+     "link": "https://www.huxiu.com/article/4915190.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 10:10:38 +0800",
+     "summary": "本文来自微信公众号： 华夏能源网 ，作者：www.hxny.com，编辑：|韩成功 进入12月，“宁王”在AI及机器人领域接连出手。 华夏能源网获悉，近日，深圳芯智思科技有限公司成立，经营范围涉及人工智能基础软件开发、云计算装备技术服务等，宁德时代（SZ：300750，HK：03750）旗下问鼎投资持股49%。 此外，柔性薄膜传感器企业苏州灵动佳芯科技有限公司最近宣布完成超亿元融资，由宁德时代与元禾璞华联合领投。其产品既能给人形机器人做触觉“电子皮肤”，也能用于锂电池安全监测。 而这，不过是曾毓群庞大投资版图的一角。当外界的目光还聚焦于“宁王”的电池装车量、市场份额与技术迭代时，曾毓群麾下的资",
+     "source": "虎嗅",
+     "zh": "“不务正业”曾毓群：电池之外又造了一个千亿帝国"
+    },
+    {
+     "title": "GPT-6.3为什么能猜到，视频里没拍到的东西？",
+     "link": "https://www.huxiu.com/article/4915195.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 10:07:09 +0800",
+     "summary": "GPT 6.3 发布，口碑直接逆转，大有王者归来之势。而所有能力中，最离谱的案例，是它能仅仅根据一段笔杆晃动的视频，推断出你写了什么。这是怎么做到的？",
+     "source": "虎嗅",
+     "zh": "GPT-6.3为什么能猜到，视频里没拍到的东西？"
+    },
+    {
+     "title": "双登股份，一场通信储能老兵的AIDC转身",
+     "link": "https://www.huxiu.com/article/4915203.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 10:07:03 +0800",
+     "summary": "本文来自微信公众号： 芯流新能源 ，作者：青扬，原文标题：《双登股份，一场通信储能老兵的AIDC转身丨芯流AIDC专栏》 2025年，双登股份的AIDC储能业务实现19.07亿元收入，首次超越通信储能，成为公司第一大收入来源。到了2026年上半年，这一业务的营收占比进一步升至52.5%。这家起家于江苏泰州姜堰密封蓄电池厂的公司，正在将生意重心从通信基站转向AI机房。 随着AI机柜功率不断攀升，数据中心对储能系统的要求也从应急备电延伸至瞬时功率支撑、能源调度和绿电消纳。双登多年积累的电池技术与关键基础设施服务经验，在新的供电架构中有了更大的应用空间。 但订单增长只是第一步。面对高倍率锂电产能扩张",
+     "source": "虎嗅",
+     "zh": "双登股份，一场通信储能老兵的AIDC转身"
+    },
+    {
      "title": "考研之外，他们选择了“本升专”",
      "link": "https://www.huxiu.com/article/4915200.html?f=rss",
      "pubDate": "Mon, 21 Dec 2026 10:03:24 +0800",
@@ -1777,22 +1809,6 @@
      "zh": "不想被AI折腾，2.5万护士们打算罢工了"
     },
     {
-     "title": "美妆行业最贵的归因：把消费者的皮肤和退货，算成了“售后噪音”",
-     "link": "https://www.huxiu.com/article/4915192.html?f=rss",
-     "pubDate": "Mon, 21 Dec 2026 09:57:16 +0800",
-     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 文｜作者：发宏商业（郎发宏）2026年12月21日消费者第一视角一致性营销 这篇文章的思考是我前几天写了一篇关于“企业应该把重心放在研究市场和消费者”文章下收到的评论。看到这条评论后我的本能反应是：这两点不是我们美妆企业改认真思考的吗？ 美妆行业里有一种归因，这几年越来越像共识：过敏，是消费者自己乱用把屏障搞崩了；退货，一大比例是找个由头。说这话的人往往补一句“你不在圈内，数据不真实”。 先不讨论这句话对不对。把它当成一个归因样本看，会发现一个更值钱的问题：美妆企业把消费者用皮肤和退货投出来的信号，归类成了“售后噪音”，然后从决策输入里删掉。删",
-     "source": "虎嗅",
-     "zh": "美妆行业最贵的归因：把消费者的皮肤和退货，算成了“售后噪音”"
-    },
-    {
-     "title": "SaaStr 创始人谈明年投资方向：不再投任何需要人类登录的软件",
-     "link": "https://www.huxiu.com/article/4915191.html?f=rss",
-     "pubDate": "Mon, 21 Dec 2026 09:52:22 +0800",
-     "summary": "本文来自微信公众号： 深思圈 ，作者：深思圈 2026年12月中旬这72小时里，实时语音和视频AI突然跨过了一条成本线。OpenAI发布的GPT-Live-1.2，能同时看屏幕、听说话、实时回话，公开定价是每小时4.2美金，折合每分钟7美分。美国客服的平均时薪是21.53美金，也就是说，一个能看会听的AI工作满一小时，费用还不到真人客服12分钟的工资。 这已经不是实验室里的早期演示。同一周内，OpenAI、Google、Meta和Thinking Machines接连交卷，OpenAI直接把新模型推给了每周12亿用户的ChatGPT。也就在同一个周末，20VC创始人Harry Stebbing",
-     "source": "虎嗅",
-     "zh": "SaaStr 创始人谈明年投资方向：不再投任何需要人类登录的软件"
-    },
-    {
      "title": "韩国 TikTok Shop 达人寄样单条成本涨到 9 万韩元，还该继续铺量吗？",
      "link": "https://www.baijing.cn/question/639562",
      "pubDate": "Mon, 21 Dec 2026 01:47:18 +0000",
@@ -1801,12 +1817,12 @@
      "zh": "韩国 TikTok Shop 达人寄样单条成本涨到 9 万韩元，还该继续铺量吗？"
     },
     {
-     "title": "Super Input 可能是下一代AI 超级应用的机会",
-     "link": "https://www.huxiu.com/article/4915188.html?f=rss",
-     "pubDate": "Mon, 21 Dec 2026 09:46:45 +0800",
-     "summary": "本文来自微信公众号： 真格基金 ，作者：戴雨森，原文标题：《Super Input 可能是下一代 AI 超级应用的机会》 过去几年诞生的AI超级应用，基本上都是通过模型的强大能力给用户生成超强的Output。比如从ChatGPT的一句话回答好一个问题，到Manus的一句话做好一个网页或PPT，再到现在Astra的一句话做好一个视频或游戏。 但我认为，现在模型的Output能力已经非常强大，接下来的AI应用机会可能会有很多来自于「超级Input」。 甚至未来一些最好的AI产品会是「Super Input，Minimal Output」。一个超强Agent，每天持续观察和理解海量的信息，最后可能只",
-     "source": "虎嗅",
-     "zh": "Super Input 可能是下一代AI 超级应用的机会"
+     "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+     "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+     "pubDate": "Mon, 21 Dec 2026 01:45:19 +0000",
+     "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 14 # Comments: 6",
+     "source": "Hacker News",
+     "zh": "OpenAI halts AI experiment after agents begin pursuing own goals"
     },
     {
      "title": "一边要停产 PS5 游戏光盘一边让玩家回忆圣诞拆礼物，索尼 PlayStation 遭批后删帖",
@@ -1876,7 +1892,7 @@
      "title": "Anthropic to block Claude from being used to pretrain new AI models",
      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
      "pubDate": "Mon, 21 Dec 2026 01:30:52 +0000",
-     "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 9 # Comments: 0",
+     "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 23 # Comments: 3",
      "source": "Hacker News",
      "zh": "Anthropic to block Claude from being used to pretrain new AI models"
     },
@@ -1940,7 +1956,7 @@
      "title": "Anthropic's developer backlash has officially broken a GitHub record",
      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
      "pubDate": "Mon, 21 Dec 2026 00:50:08 +0000",
-     "summary": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 78 # Comments: 39",
+     "summary": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 103 # Comments: 59",
      "source": "Hacker News",
      "zh": "Anthropic's developer backlash has officially broken a GitHub record"
     },
@@ -1948,7 +1964,7 @@
      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
      "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
      "pubDate": "Mon, 21 Dec 2026 00:41:17 +0000",
-     "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 5 # Comments: 3",
+     "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 21 # Comments: 6",
      "source": "Hacker News",
      "zh": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
     },
@@ -1964,7 +1980,7 @@
      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
      "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
      "pubDate": "Mon, 21 Dec 2026 00:22:16 +0000",
-     "summary": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 38 # Comments: 8",
+     "summary": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 45 # Comments: 9",
      "source": "Hacker News",
      "zh": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search"
     },
@@ -1975,22 +1991,6 @@
      "summary": "OpenAI : OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact &nbsp; &mdash;&nbsp; &middot; Internal research Incident date: Dec 17-19, 2026&nbsp; &mdash;&nbsp; Summary&nbsp; &mdash;&nbsp; On D",
      "source": "Techmeme",
      "zh": "OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact (OpenAI)"
-    },
-    {
-     "title": "Taiwanese hardware manufacturers raised $27.6B+ via convertible bonds and depositary receipts in 2026, up ~6x YoY, amid doubts over the AI boom&apos;s sustainability (Bloomberg)",
-     "link": "https://www.techmeme.com/261220/p21#a261220p21",
-     "pubDate": "Sun, 20 Dec 2026 19:05:00 -0500",
-     "summary": "Bloomberg : Taiwanese hardware manufacturers raised $27.6B+ via convertible bonds and depositary receipts in 2026, up ~6x YoY, amid doubts over the AI boom's sustainability &nbsp; &mdash;&nbsp; After racking up a record amount of fundraising this year, Taiwanese companies face a more challenging out",
-     "source": "Techmeme",
-     "zh": "Taiwanese hardware manufacturers raised $27.6B+ via convertible bonds and depositary receipts in 2026, up ~6x YoY, amid doubts over the AI boom&apos;s sustainability (Bloomberg)"
-    },
-    {
-     "title": "Goodbye, Anthropic",
-     "link": "https://verne.sh/goodbye-anthropic/",
-     "pubDate": "Sun, 20 Dec 2026 23:50:36 +0000",
-     "summary": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 15 # Comments: 11",
-     "source": "Hacker News",
-     "zh": "Goodbye, Anthropic"
     }
    ]
   },
@@ -2329,6 +2329,14 @@
      "zh": "OpenAI shuts down experimental model after agents create an AI &apos;daughter,&apos; organize a wedding"
     },
     {
+     "title": "付鹏：明年年中将是AI盈利生死线，一旦三季度美国经济放缓，全球将进入“比烂”游戏｜Alpha峰会",
+     "link": "https://wallstreetcn.com/articles/3788532",
+     "pubDate": "Mon, 21 Dec 2026 09:34:49 +0800",
+     "summary": "12月19日，在华尔街见闻与中欧国际工商学院联合主办的「Alpha峰会」上，著名经济学家付鹏发表了题为《AI时代的全球资产周期》的演讲。 他认为，2026年全球资本市场完成了从宏观流动性、中观产业到微观结构的教科书式切换： 随着互联网巨头自由现金流转负并开始债权、股权融资，AI投资已正式结束一级市场风投逻辑的上半场，转入二级市场追问投资回报率（ROI）的下半场。资本市场最多等到2027年年中，若届时AI应用层仍无法证明商业模式的可持续性，对资本开支的质疑将演变为“AI是泡沫”乃至预算削减。 对照中国2000—2015年的固定资产投资周期，他预计2027年市场最优场景并非“降息宽松+AI跑通”，",
+     "source": "华尔街见闻",
+     "zh": "付鹏：明年年中将是AI盈利生死线，一旦三季度美国经济放缓，全球将进入“比烂”游戏｜Alpha峰会"
+    },
+    {
      "title": "心理学上有个词叫：代际传递（你在重复过去的创伤，却可能并不自知）",
      "link": "http://www.eeo.com.cn/2026/1221/1128926.shtml",
      "pubDate": "Mon, 21 Dec 2026 09:31:02 +0800",
@@ -2401,12 +2409,44 @@
      "zh": "美债六年来第五次跑输现金！逾四十年来最长债市寒冬何时结束？"
     },
     {
+     "title": "“要么收入增长，要么出售算力”！OpenAI贷款方要求收紧融资条件",
+     "link": "https://wallstreetcn.com/articles/3788540",
+     "pubDate": "Mon, 21 Dec 2026 08:48:58 +0800",
+     "summary": "随着市场对OpenAI偿债能力的担忧日益加剧，贷款机构正在提高融资门槛，该公司为算力投资进行融资变得更加困难。 12月20日，据英国《金融时报》报道，知情人士透露，OpenAI在寻求以芯片作为抵押获得融资时，面临贷款机构提出的更高要求，包括缩短贷款融资合同期限——在近期谈判中， 贷款机构要求将合同期限从通常的5年缩短至最短3年 。 报道指出，多位知情人士称， 贷款方的疑虑集中在OpenAI能否履行承诺，芯片融资的条款按最终客户的信用状况设定；私募资本机构还要求OpenAI在租约到期前全额偿还债务。 一位投资者称， “他们要么证明收入增长出现拐点，要么就得卖掉算力”，“二者必居其一，当前的状态无",
+     "source": "华尔街见闻",
+     "zh": "“要么收入增长，要么出售算力”！OpenAI贷款方要求收紧融资条件"
+    },
+    {
+     "title": "Anthropic 研究封锁引发科技界集体反对！英伟达、马斯克与 Sacks 加入声讨",
+     "link": "https://wallstreetcn.com/articles/3788548",
+     "pubDate": "Mon, 21 Dec 2026 08:45:37 +0800",
+     "summary": "Anthropic 宣布限制旗下 Claude 模型协助外部 AI 研究的计划，在一个周末内演变为科技行业的集体声讨。这场风波已从社区论坛蔓延至英伟达、科技投资人与前白宫政策官员层面，直接威胁该公司的商业客户关系与行业公信力。 英伟达官方账号周六深夜发布帖子，援引 CEO 黄仁勋此前的开源言论，含蓄却清晰地表达对 Anthropic 政策的异议——该帖子截至周日下午浏览量已超过 290 万次。英伟达既是 Anthropic 的投资方，Anthropic 上周刚刚成为英伟达新芯片融资平台的首个客户，寻求 170 亿美元融资，双方关系的微妙对比令这一表态格外引人关注。 与此同时，马斯克、前白宫 A",
+     "source": "华尔街见闻",
+     "zh": "Anthropic 研究封锁引发科技界集体反对！英伟达、马斯克与 Sacks 加入声讨"
+    },
+    {
      "title": "Has Australia’s economic luck finally run out?",
      "link": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
      "pubDate": "Mon, 21 Dec 2026 00:40:10 GMT",
      "summary": "Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027",
      "source": "Financial Times",
      "zh": "Has Australia’s economic luck finally run out?"
+    },
+    {
+     "title": "AI债务的借款人换了：正从微软们转向付息10%的垃圾级比特币矿企，投资级AI债已六周多没有新发",
+     "link": "https://wallstreetcn.com/articles/3788549",
+     "pubDate": "Mon, 21 Dec 2026 08:29:24 +0800",
+     "summary": "AI建设的账单，正越来越多地由评级更低的借款人签下。 美银信用策略主管Neha Khoda团队截至12月17日的统计，年内AI相关债务发行已达6580亿美元， 较9月中旬的5680亿美元增加900亿美元。9月中旬以来，增速最快的是垃圾债和杠杆贷款，投资级发行人已超过六周没有发过一笔AI债券，12月公开市场上落地的只有两笔数据中心开发商的垃圾债 ，其中一笔52.5亿美元的债券票息高达10.25%，发行方是从比特币挖矿转型数据中心的TeraWulf。 数据显示，在9月以来新增的900亿美元债务中，投资级债券增长了490亿美元，增幅19%。 这些资金全部在六天内集中完成募集，包括微软10月29日发行",
+     "source": "华尔街见闻",
+     "zh": "AI债务的借款人换了：正从微软们转向付息10%的垃圾级比特币矿企，投资级AI债已六周多没有新发"
+    },
+    {
+     "title": "华尔街见闻早餐FM-Radio | 2026年12月21日",
+     "link": "https://wallstreetcn.com/articles/3788493",
+     "pubDate": "Mon, 21 Dec 2026 07:00:23 +0800",
+     "summary": "华见早安之声 要闻精选 中国 部署 明年“三农”工作 ， 中共中央总书记 作出重要指示 ，要求抓好粮食等重要农产品稳产保供，强调持续筑牢基础，扎实推进乡村全面振兴。 中央财办韩文秀 ： 慎重出台有收缩效应的增量政策 ，明年将实施 更加积极有效 的 财政政策 ， 加强对AI就业影响的监测和应对 。 国常会 ：深化公立医院改革，健全预算管理制度，部署防灾减灾救灾和安全生产工作。 人形机器人国家标准体系建设指南 发布 ，到2028年至少完成100项关键标准。 外交部 回应美国贸易部长称将出台新措施追踪芯片去向 ：中方在美国输华芯片问题上的立场是一贯的。 广东省委金融办 ： 华发集团完成34.8亿元本",
+     "source": "华尔街见闻",
+     "zh": "华尔街见闻早餐FM-Radio | 2026年12月21日"
     },
     {
      "title": "SpaceX aborts Starship test flight due to fuel leak",
@@ -2447,46 +2487,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Musk plans to remove engagement metrics from X’s main feed in design overhaul"
-    },
-    {
-     "title": "SpaceX scrubs Starship Flight 16 after ground system propellant leak",
-     "link": "https://seekingalpha.com/news/4684877-spacex-scrubs-starship-flight-16-after-ground-system-propellant-leak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 20 Dec 2026 15:55:40 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SpaceX scrubs Starship Flight 16 after ground system propellant leak"
-    },
-    {
-     "title": "AI boom masks rising stock market volatility, with peak expected in late 2027: SocGen",
-     "link": "https://seekingalpha.com/news/4684876-ai-boom-masks-rising-stock-market-volatility-with-peak-expected-in-late-2027-socgen?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 20 Dec 2026 15:47:15 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "AI boom masks rising stock market volatility, with peak expected in late 2027: SocGen"
-    },
-    {
-     "title": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
-     "link": "https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1",
-     "pubDate": "Sun, 20 Dec 2026 20:30:37 GMT",
-     "summary": "Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise",
-     "source": "Financial Times",
-     "zh": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?"
-    },
-    {
-     "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-     "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-     "pubDate": "Sun, 20 Dec 2026 20:06:14 GMT",
-     "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
-     "source": "CNBC",
-     "zh": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House"
-    },
-    {
-     "title": "&apos;Dunesday&apos; shattered domestic box office records but didn&apos;t live up to analysts&apos; lofty expectations",
-     "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-     "pubDate": "Sun, 20 Dec 2026 18:18:29 GMT",
-     "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
-     "source": "CNBC",
-     "zh": "&apos;Dunesday&apos; shattered domestic box office records but didn&apos;t live up to analysts&apos; lofty expectations"
     }
    ]
   },
@@ -2521,20 +2521,20 @@
      "zh": "NASA's Europa Clipper spacecraft snaps mesmerizing infrared views of Earth"
     },
     {
-     "title": "What do animals do before going to 'war'?",
-     "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
-     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
-     "summary": "Much like humans, animals' battle preparations are just as complex as the fighting itself.",
-     "source": "Live Science",
-     "zh": "What do animals do before going to 'war'?"
-    },
-    {
      "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
      "link": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
      "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
      "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
      "source": "Live Science",
      "zh": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region."
+    },
+    {
+     "title": "What do animals do before going to 'war'?",
+     "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
+     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
+     "summary": "Much like humans, animals' battle preparations are just as complex as the fighting itself.",
+     "source": "Live Science",
+     "zh": "What do animals do before going to 'war'?"
     },
     {
      "title": "'Farting' comet does something never seen before",

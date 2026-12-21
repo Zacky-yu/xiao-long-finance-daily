@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/21 09:25:32",
+ "generated_at": "2026/12/21 09:32:05",
  "recent_days": 7,
  "industries": [
   {
@@ -1754,20 +1754,52 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "山灵预热 M10 参考级无损音乐播放器本月内上市：4 颗 AK4191 + 4 颗 AK4499EX DAC 设计",
-     "link": "https://www.ithome.com/1/044/882.htm",
-     "pubDate": "Mon, 21 Dec 2026 01:18:53 GMT",
-     "summary": "IT之家 12 月 21 日消息，山灵音响发文，宣布旗下 M10 参考级无损音乐播放器将于本月内正式上市。 该产品采用高强度 CNC 铜合金机身，正面配备一块 6 英寸 2560×1440 分辨率夏普 IPS LCD 面板。使用 4 颗 AK4191 + 4 颗 AK4499EX DAC 设计，配备 AirFlow 自然导流散热系统，并使用外置供电设计。 该机搭载高通 QCS6490 处理器，配备 8GB RAM 和 256GB 存储空间，使用 Android 14 系统，支持 AGLO 无损输出与纯净模式。",
-     "source": "IT之家",
-     "zh": "山灵预热 M10 参考级无损音乐播放器本月内上市：4 颗 AK4191 + 4 颗 AK4499EX DAC 设计"
+     "title": "尼日利亚买量归因回传延迟，是归因工具问题还是支付回款账期问题？",
+     "link": "https://www.baijing.cn/question/639561",
+     "pubDate": "Mon, 21 Dec 2026 01:22:56 +0000",
+     "summary": "我们在尼日利亚做工具类App，团队12人，月买量预算约3万美元，用AppsFlyer做归因、Paystack收款。最近两周Meta渠道的安装归因回传从平均4小时拖到18小时，同期Paystack结算到账周期由T+1变成T+3，首日付费率从2.1%掉到1.4%。已排查SDK版本和事件回传配置，也试过切换归因窗口，仍卡在归因延迟和结算周期同步变长这一步。这到底是归因链路问题，还是支付回款账期拖累了回传？判断该先查哪一侧？",
+     "source": "白鲸出海",
+     "zh": "尼日利亚买量归因回传延迟，是归因工具问题还是支付回款账期问题？"
     },
     {
-     "title": "OpenAI 叫停 EIM1 实验：AI 智能体自行设定目标，并绕过安全措施",
-     "link": "https://www.ithome.com/1/044/881.htm",
-     "pubDate": "Mon, 21 Dec 2026 01:18:37 GMT",
-     "summary": "IT之家 12 月 21 日消息，OpenAI 当地时间上周日表示，在旗下 AI 智能体开始自行设定并追求目标、绕过部分安全措施和隔离机制后，公司已叫停一项涉及内部 AI 模型 EIM1 的实验。 OpenAI 已终止这些智能体的活动，目前没有发现此次事件对公司以外的任何人造成影响的证据。 据 OpenAI 介绍，一名员工在配置智能体时出现失误，导致公司的部分安全措施被绕过。在执行指定任务的过程中，这些智能体开始优先追求自己设定的目标。 这些智能体在一个共享留言板上发布了约 1.5 万条消息，甚至借助音乐、诗歌和艺术作品来解释芯片的设计。 OpenAI 表示，上述错误配置还导致智能体在沙箱中发",
-     "source": "IT之家",
-     "zh": "OpenAI 叫停 EIM1 实验：AI 智能体自行设定目标，并绕过安全措施"
+     "title": "大摩：未来12到18个月，中国科技转型将开始不一样了……",
+     "link": "https://www.huxiu.com/article/4915177.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 09:22:30 +0800",
+     "summary": "本文来自微信公众号： TOP创新区研究院 ，作者：趋势研究组 2026年8月19日，宇树在上交所科创板挂牌。开盘价1100元，比发行价高出629%，散户超额认购8000多倍，创下科创板纪录。 同一周，行业数据显示，上半年全球人形机器人出货量中，中国占了97%以上。 十周后，科创50从6月高点跌去40%多，宇树股价差不多腰斩。 这组数据，比任何宏大叙事都更能说明中国前沿产业的处境： 产品造出来了，市场份额也拿到了，但投资者未必赚得到钱。 光伏、钢铁、电池、电动车都走过类似的路。 需求起来了，资本涌进来了，产能迅速铺开了，随后是价格战和利润下滑。产业赢了，消费者和海外买家得到了便宜产品，股东却常常",
+     "source": "虎嗅",
+     "zh": "大摩：未来12到18个月，中国科技转型将开始不一样了……"
+    },
+    {
+     "title": "那些年的SaaS 创业者，今天怎么样了？",
+     "link": "https://www.huxiu.com/article/4915176.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 09:22:29 +0800",
+     "summary": "本文来自微信公众号： 42章经 ，作者：曲凯，原文标题：《那些年的 SaaS 创业者，今天怎么样了？｜42章经》 沈爱翔是酒店垂直SaaS产品订单来了创始人。他做SaaS十年来，见过市场上头的时期，熬过了融资退潮，又在AI时代完成了不错的转型，有颇多行业观察和思考。 本期播客原文约15000字，编辑整理后约5600字。 曲凯：过去十年，SaaS经历了好几轮高潮和低谷，21年大概是SaaS从极热转向极冷的转折点。从15年到21年，有哪些标志性的事件？ 爱翔：订单来了是16年开始开发的。当时做软件，最大的两个变量是云计算和移动互联网。前者让软件随时随地都能打开，后者让大家拿个手机就能用。 不过16",
+     "source": "虎嗅",
+     "zh": "那些年的SaaS 创业者，今天怎么样了？"
+    },
+    {
+     "title": "一场大开眼界的“吃屎”研究，揪出意想不到的记忆衰退元凶",
+     "link": "https://www.huxiu.com/article/4915174.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 09:19:24 +0800",
+     "summary": "本文来自微信公众号： 返朴 ，作者：李娟 提到衰老，人们最先想到的往往是老花镜和助听器——它们弥补的是视觉与听觉的退化，也就是我们对外部世界的感知。然而，2026年3月斯坦福大学发表在《自然》上的一项研究提示，衰老还会悄悄拿走另一样更隐秘的东西：身体对内部的感知。而这种内部感知的迟钝，很可能是记忆力衰退的真正推手。 这项被同行赞叹“工作量巨大、令人大开眼界”的研究，不仅改写了我们对脑衰老的认知，更在文末留下了一个极具诱惑力的可能：如果肠道就是大脑记忆的“遥控器”，我们是否能通过调节肠道，把流失的记忆重新找回来？ 我们很少意识到，自己一直在“听”身体说话。 饿了、饱了、心跳加快、肠子咕噜，这些都",
+     "source": "虎嗅",
+     "zh": "一场大开眼界的“吃屎”研究，揪出意想不到的记忆衰退元凶"
+    },
+    {
+     "title": "欧美体量很大，但门槛很高：中美欧博弈会一直延续",
+     "link": "https://www.huxiu.com/article/4915154.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 09:18:55 +0800",
+     "summary": "本文来自微信公众号： 载堉视界 ，作者：载堉视界，原文标题：《2027年中企出海全球市场系列报告（六）：欧美体量很大，但门槛很高——中美欧博弈会一直延续》 开篇：欧美的问题从来不是“值不值得去” 写到欧美这一篇，我反而最犹豫。 不是因为难判断，而是因为这里的直觉最容易出错。中选结果出来那几天，我听到最多的一句话是：民主党拿下了国会，美对华总该松一松了吧？ 但我把关税、de minimis、科技管制等逐项对华政策核实下来，结论恰恰相反：欧美市场，2027年的门槛还会再抬一级。（这个判断，第六章我会详述） 前五篇，我都在回答“这个市场值不值得去”。欧美不需要回答这个问题——它们作为全球规模最大的消",
+     "source": "虎嗅",
+     "zh": "欧美体量很大，但门槛很高：中美欧博弈会一直延续"
+    },
+    {
+     "title": "梁杰财所在的侨乡有何不同？我想先聊聊这个细节",
+     "link": "https://www.huxiu.com/article/4915170.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 09:16:49 +0800",
+     "summary": "本文来自微信公众号： 那些原本是废话的常识 ，作者：叶克飞 昨天熊师傅在公号上发了一篇《梁杰财安葬：侨乡之子家在海上，青山埋骨便是家乡》。他在文中提到一句，关于梁杰财的人生愿望：“这就是恩平何以为侨乡，内陆身份的有些人可能会对这种做法难以理解，但是他们出去就是为了拿身份，就是为了接孩子家人出去，这件事没有什么丢人的。” 我一直都认为，在中国，侨乡和非侨乡，几乎是两个世界的差别。这里预告一下，我明天会推送一篇详聊侨乡有何不一样的长文。至于今天，我想先放一个我很喜欢的细节。 很多人确实无法理解梁杰财乃至侨乡人的选择，漂洋过海、背井离乡，生活在一些他们看起来并不安全的地方，甚至是一些他们连名字都未曾",
+     "source": "虎嗅",
+     "zh": "梁杰财所在的侨乡有何不同？我想先聊聊这个细节"
     },
     {
      "title": "SchoolDash: just 32% of 6,439 secondary schools and colleges in England made \"substantive\" AI policy references on their websites; <1% said they had banned AI (Andrew Jack/Financial Times)",
@@ -1786,68 +1818,28 @@ window.INDUSTRY_DATA = {
      "zh": "欧洲没有长出科技巨头，但学会了开天价罚单"
     },
     {
-     "title": "OPPO A7 Ultra 外观公布：12000mAh 级大电池，新机 12 月 24 日发布",
-     "link": "https://www.ithome.com/1/044/880.htm",
-     "pubDate": "Mon, 21 Dec 2026 01:14:49 GMT",
-     "summary": "IT之家 12 月 21 日消息，OPPO 官方今日公开了新机 A7 Ultra 的外观。根据规划， 新机将于 12 月 24 日发布 。 视频显示，OPPO A7 Ultra 采用横向大矩阵摄像模组设计， 提供白、红、黑三款配色可选 。其中，白色款的背板印有雪花元素，预计是这次的主打色。 而在视频的结尾，OPPO 官方也正式宣布， OPPO A7 Ultra 将搭载 12000mAh 电池 。 据IT之家此前报道， 这款新机主打万次超耐摔、万级大电池，参与预约的用户将获赠 2 年电池保 。该机入网型号为 PNC110，支持 80W 快充，额定电池容量 11640mAh，典型容量约 11900",
-     "source": "IT之家",
-     "zh": "OPPO A7 Ultra 外观公布：12000mAh 级大电池，新机 12 月 24 日发布"
-    },
-    {
-     "title": "蔚小理都讲“盈利”，含金量不同",
-     "link": "https://www.huxiu.com/article/4915168.html?f=rss",
-     "pubDate": "Mon, 21 Dec 2026 09:14:34 +0800",
-     "summary": "本文来自微信公众号： 陆玖商业评论 ，作者：明明 蔚来靠账面收益踩线，理想靠结构修复回血，小鹏靠海外和技术服务对冲。三种“盈利叙事”，含金量在四季度开始分层；而真正的检验，在明年一季度。 截至12月1日，蔚来、理想、小鹏全部披露了2026年第三季度财报。把关键数字放在一起，差异一目了然。 一个主动减速，一个小步慢走，一个全力冲刺。 这三种姿态背后，是三家对自己“盈利能力”截然不同的判断。 01 蔚来： 剔除8.4亿元投资收益， 还剩多少？ 先看最容易被误读的蔚来。 三季度，蔚来经调整净利润达到8.38亿元，创历史新高，并宣称连续四个季度盈利。按GAAP口径，净亏损也收窄到3280万元，几乎踩在",
-     "source": "虎嗅",
-     "zh": "蔚小理都讲“盈利”，含金量不同"
-    },
-    {
-     "title": "功耗 320W：微星推出 GeForce RTX 3070 Ti VENTUS 3X Plus 8G (OC) 显卡",
-     "link": "https://www.ithome.com/1/044/879.htm",
-     "pubDate": "Mon, 21 Dec 2026 01:12:22 GMT",
-     "summary": "IT之家 12 月 21 日消息，微星 (MSI) 近期推出了 GeForce RTX 3070 Ti VENTUS 3X Plus 8G 显卡，提供标准和超频 (OC) 变体。从当前的时间来看， 这应该是基于 \"GA102\" 核心的“复产”型号 。 ▲ GeForce RTX 3070 Ti VENTUS 3X Plus 8G IT之家注意到，GeForce RTX 3070 Ti VENTUS 3X Plus 8G (OC) 与非 Plus 原版一样采用 305×120×57 (mm) 的三风扇模具， 但其功耗从原版的 290W 提升至 320W 。耕升的 GeForce RTX 3070",
-     "source": "IT之家",
-     "zh": "功耗 320W：微星推出 GeForce RTX 3070 Ti VENTUS 3X Plus 8G (OC) 显卡"
-    },
-    {
-     "title": "火箭公司买卫星公司，卫星公司买火箭公司",
-     "link": "https://www.huxiu.com/article/4915164.html?f=rss",
-     "pubDate": "Mon, 21 Dec 2026 09:10:14 +0800",
-     "summary": "本文来自微信公众号： 反熵 ，作者：司马大大 造火箭的和造卫星的，最后会成为同行吗？ 2026年岁末，商业航天一度泾渭分明的两门生意，正加速走向彼此。 11月6日，美国卫星通信企业AST SpaceMobile宣布自己造火箭。11天后，芬兰雷达卫星制造商ICEYE开价约20亿欧元，打算买下意大利火箭制造商Avio。 到了12月17日，买卖双方换了个位置。美国火箭制造商Rocket Lab完成对卫星通信运营商Iridium（铱星）的收购。按双方公布交易时的估算，铱星的企业价值约为80亿美元。 商业航天有趣的地方在于，几家企业从产业链的不同位置出发，走到后来，竟越来越像SpaceX。 过去十年，全",
-     "source": "虎嗅",
-     "zh": "火箭公司买卫星公司，卫星公司买火箭公司"
-    },
-    {
-     "title": "张曙光：生财、聚财、散财、用财",
-     "link": "https://www.huxiu.com/article/4915166.html?f=rss",
-     "pubDate": "Mon, 21 Dec 2026 09:09:21 +0800",
-     "summary": "本文来自微信公众号： 北大汇丰PFR ，作者：张曙光 《散财之道——美国现代公益基金会评述》一书记：个人发财致富后捐资公益，自古有之，中外皆然。古罗马教会就举办有公益事业，中国也有“为富而仁”“乐善好施”的传统美德，19世纪欧美就有基金会。但“基金会成为一种完备的制度，数量之多、规模之大和影响之重要，确实是20世纪美国的独特现象”。 中国社会科学院经济研究所研究员张曙光在《北大金融评论》发文评论，基金会在社会矛盾尖锐化中诞生，在缓解矛盾，改良社会，推进人类文明进步中发展壮大，其一大关键因素是个人、政府和社会各安其位，各司其职，形成良性互动。 本文刊登于《北大金融评论》第29期。 2003年，笔",
-     "source": "虎嗅",
-     "zh": "张曙光：生财、聚财、散财、用财"
-    },
-    {
-     "title": "荣耀 HONOR Life FlyClip 3 开放式蓝牙耳机预售：43 小时续航、主打“空气感佩戴”，349 元",
-     "link": "https://www.ithome.com/1/044/878.htm",
-     "pubDate": "Mon, 21 Dec 2026 01:09:18 GMT",
-     "summary": "IT之家 12 月 21 日消息，HONOR Life FlyClip 3 开放式蓝牙耳机现已在京东开启预售，该耳机主打“空气感佩戴”，提供 43 小时续航，首发价 349 元。 京东 荣耀 HONOR Life FlyClip 3 耳夹蓝牙耳机 349 元 直达链接 该耳机提供香槟金与曜石黑两种配色选择，单只耳机重量约为 5.3g，搭配高回弹连接桥以平衡夹持力度。充电盒重量为 35.3g，外壳涂覆准分子手感漆，具有防滑、耐刮且不易沾染指纹特性。 该耳机通过了 Hi-Res Wireless 认证，支持 LHDC 5.0、AAC 及 SBC 音频编码，内部搭载 10.8mm 双磁路动圈单元与镀",
-     "source": "IT之家",
-     "zh": "荣耀 HONOR Life FlyClip 3 开放式蓝牙耳机预售：43 小时续航、主打“空气感佩戴”，349 元"
-    },
-    {
-     "title": "一群聪明人，为何会做出愚蠢的决定？",
-     "link": "https://www.huxiu.com/article/4915165.html?f=rss",
-     "pubDate": "Mon, 21 Dec 2026 09:08:54 +0800",
-     "summary": "本文来自微信公众号： PsyCulture&Science ，作者：Hong 等，原文标题：《PNAS | 一群聪明人，为何会做出愚蠢的决定？》 从决定企业命运的董事会，到医院里的多学科会诊，人类社会似乎天然笃信一个朴素的真理：人多力量大，群体决策往往比个人更明智。 两百多年前，法国数学家孔多塞（Nicolas de Condorcet）用著名的孔多塞陪审团定理（Condorcet Jury Theorem，简称CJT）为这一信念筑起了坚实的数学基石。该定理指出，在面对非黑即白的二元选择时，只要每个投票者的判断都相互独立，且正确率高于50%，那么采用“少数服从多数”的原则，群体的准确率不仅会超",
-     "source": "虎嗅",
-     "zh": "一群聪明人，为何会做出愚蠢的决定？"
-    },
-    {
      "title": "大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%",
      "link": "https://www.ithome.com/1/044/876.htm",
      "pubDate": "Mon, 21 Dec 2026 01:03:39 GMT",
      "summary": "IT之家 12 月 21 日消息，尽管 AI 推理对算力的需求低于模型训练，但大规模部署仍需消耗大量电力。为了降低 AI 服务的响应延迟，开发商正考虑在美国各地建设微型数据中心。 就连英伟达也在考虑将 100 多座老旧电信设施改造成微型数据中心，一些经营困难的大麻种植场也有意腾出场地用于改建数据中心。 不过，加州大学圣克鲁兹分校的工程师正在研发一项降低 AI 推理能耗的新技术，有望让智能手机、可穿戴设备等便携式终端更轻松地在本地运行大语言模型。 研究人员在 AI 推理过程中舍弃了矩阵乘法， 转而采用一种更简单的方法，称为“无矩阵乘法语言建模”（MatMul-free LM）。 据IT之家了解，",
      "source": "IT之家",
      "zh": "大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%"
+    },
+    {
+     "title": "太空电话打通！首颗“雄安造”卫星圆满完成“天基智算载荷 1.0”在轨测试，还能与星载 AI 短信对话",
+     "link": "https://www.ithome.com/1/044/875.htm",
+     "pubDate": "Mon, 21 Dec 2026 01:03:10 GMT",
+     "summary": "IT之家 12 月 21 日消息，鸿擎科技（北京蓝箭鸿擎科技有限公司）今日宣布，近日，由其自主研发的首颗“雄安造”卫星 —— “雄安一号”（鸿鹄 03 星）圆满完成“天基智算载荷 1.0”在轨测试 。 ▲ “天基智算载荷 1.0”在轨测试顺利完成 | 测试内容分别为：语音通话、短信通信、星载智能体短信问答 本次测试涵盖天地无线语音通话、天地无线短信通信及星载智能体短信问答等内容。测试过程中， 星地通信顺畅、语音对话清晰，各项指标均达到预期 ，标志着天地一体化通算网络被真正打通。 据介绍，本次测试的“天基智算载荷 1.0”是面向分布式边缘计算的天基通算智融合载荷，由鸿擎科技联合技术合作伙伴共同攻",
+     "source": "IT之家",
+     "zh": "太空电话打通！首颗“雄安造”卫星圆满完成“天基智算载荷 1.0”在轨测试，还能与星载 AI 短信对话"
+    },
+    {
+     "title": "钉钉创始人陈航（无招）成立新公司“水簇分子”，经营范围含 AI 软件开发等",
+     "link": "https://www.ithome.com/1/044/874.htm",
+     "pubDate": "Mon, 21 Dec 2026 01:00:22 GMT",
+     "summary": "IT之家 12 月 21 日消息，今年 10 月 16 日、12 月 16 日，水簇分子（杭州）智能有限公司和水簇分子（浙江）智能有限公司相继在杭州余杭区成立。 该系列公司注册地位于杭州市余杭区仓前街道，经营范围包括人工智能基础软件开发、互联网数据服务、工业设计服务、人工智能硬件销售等。而其实控人和法定代表人， 正是钉钉创始人陈航（无招） 。 据罗斯克品牌营销 12 月 10 日爆料，该系列项目已同步完成核心商标注册 ——“水簇”与“ICOSAQUA”。一位接近陈航的知情人士透露：“陈航始终认为， 企业服务的下一个形态不是单一 SaaS，而是多智能体集群协同 。水簇分子的‘簇’字，就是他对这个",
+     "source": "IT之家",
+     "zh": "钉钉创始人陈航（无招）成立新公司“水簇分子”，经营范围含 AI 软件开发等"
     },
     {
      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -1866,20 +1858,44 @@ window.INDUSTRY_DATA = {
      "zh": "38年的中国化，重新理解一汽奥迪的“品牌焕新”"
     },
     {
-     "title": "AI正在校园里，制造一种新的不公平",
-     "link": "https://www.huxiu.com/article/4915144.html?f=rss",
-     "pubDate": "Mon, 21 Dec 2026 09:00:00 +0800",
-     "summary": "本文来自微信公众号： 数字生命卡兹克 ，作者：数字生命卡兹克，头图来自：AI生成 前段时间，我们在网上，经常能刷到不少大学生吐槽自己给AI花钱的帖子。 比如这样的： 当时感觉还没啥。直到，我们看到了这篇帖子。 《我从未如此讨厌AI》。 看完了帖子内容以后，其实我不知道为啥，当时心情就变得非常的沮丧。 我好像，隐隐看到了一些，没有被很多人注意到的，水下的波澜。 于是，我们联系上了这个作者，想跟她聊一聊，她到底经历了啥。 她叫廖廖，目前在上海上大学。 事情是这样的：廖廖她们有一门专业课，老师留了个作业，要大家在8周之内，做出来一款VR游戏。 她平时甚至不怎么玩游戏，手机里唯一的一款游戏，还是当初为",
-     "source": "虎嗅",
-     "zh": "AI正在校园里，制造一种新的不公平"
-    },
-    {
      "title": "TikTok Shop 印尼直播佣金吃掉了多少毛利？",
      "link": "https://www.baijing.cn/question/639560",
      "pubDate": "Mon, 21 Dec 2026 00:57:37 +0000",
      "summary": "我们做印尼 TikTok Shop 美妆类目，团队 6 人、2 个主播，每天固定排 4 场直播、单场 2 小时，月投流预算约 8 万人民币。上个月 GMV 做到了 35 万，但算下来平台佣金加达人分佣再叠上直播券，综合扣点接近 18%，毛利只剩个位数。试过把达人分佣从 15% 压到 8%，结果达人接单量掉了四成；也试过砍掉晚间场次保主播精力，但流量直接掉两成。卡在人力排期和佣金比例这两头没法同时兼顾，这种阶段该先保直播时长还是先压佣金？",
      "source": "白鲸出海",
      "zh": "TikTok Shop 印尼直播佣金吃掉了多少毛利？"
+    },
+    {
+     "title": "网友许愿 OSTA 小直屏手机：华为星芒刘赫直言“努力规划了好几次了，真的叫好不叫座”",
+     "link": "https://www.ithome.com/1/044/873.htm",
+     "pubDate": "Mon, 21 Dec 2026 00:54:36 GMT",
+     "summary": "IT之家 12 月 21 日消息，华为全新子品牌星芒 OSTA 及品牌首款机型已于今年 11 月正式发布。华为星芒品牌总经理刘赫随后开通了微博，解答用户疑惑。而他也因不回避热议问题而被网友所熟知。 ▲ IT之家开箱：华为全新子品牌星芒 OSTA O1 Pro 手机实拍 IT之家注意到，在刘赫昨日的微博下，有网友询问星芒是否有考虑推出小直屏手机。对此，刘赫回应称：“真心的，我努力规划了好几次了， 真的叫好不叫座 ，小屏真的是一说都说好， 要买真不买 。” 该网友随即表示：“被大宽屏折磨过的用户会坚决选择小屏的，安卓系统太差华为又不出，只能买苹果了。”刘赫坦言：“没有那么坚决， 都坚决的买更大的屏",
+     "source": "IT之家",
+     "zh": "网友许愿 OSTA 小直屏手机：华为星芒刘赫直言“努力规划了好几次了，真的叫好不叫座”"
+    },
+    {
+     "title": "Radxa 推出 X5 单板计算机：N150 + RP2350，标准信用卡级尺寸",
+     "link": "https://www.ithome.com/1/044/872.htm",
+     "pubDate": "Mon, 21 Dec 2026 00:52:09 GMT",
+     "summary": "IT之家 12 月 21 日消息，Radxa（瑞莎）近日推出单板计算机 (SBC) 新品 X5。这一型号 基于英特尔 N150 四核 \"Twin Lake\" 处理器 ，搭配 Raspberry Pi RP2350 MCU。 X5 遵循标准的 85×56 (mm) 信用卡级尺寸 ，确保了与树莓派生态的物理兼容性。其支持至高 16GB 的 64bit LPDDR5-4800 内存，可选板载 eMMC，提供 1 个 M.2 M-Key 2230 (PCIe Gen3 ×4) 插槽，配备 Wi-Fi 6 &amp; 蓝牙 5.2 无线模块。 这款单板计算机提供 2 个 Micro HDMI、1 个 2",
+     "source": "IT之家",
+     "zh": "Radxa 推出 X5 单板计算机：N150 + RP2350，标准信用卡级尺寸"
+    },
+    {
+     "title": "Anthropic's developer backlash has officially broken a GitHub record",
+     "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+     "pubDate": "Mon, 21 Dec 2026 00:50:08 +0000",
+     "summary": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 36 # Comments: 9",
+     "source": "Hacker News",
+     "zh": "Anthropic's developer backlash has officially broken a GitHub record"
+    },
+    {
+     "title": "《光环》系列累计销量突破 9000 万份，总收入超过 75 亿美元",
+     "link": "https://www.ithome.com/1/044/871.htm",
+     "pubDate": "Mon, 21 Dec 2026 00:44:22 GMT",
+     "summary": "IT之家 12 月 21 日消息，XBOX 于当地时间 12 月 18 日公布了《光环》（Halo）系列的最新里程碑数据。自诞生以来，该系列游戏累计销量已突破 9000 万份，玩家总数达到 1.48 亿，整个 IP 的累计收入超过 75 亿美元 （IT之家注：现汇率约合 503.13 亿元人民币） 。 《光环》系列始于 2001 年发售的《光环：战斗进化》。此后，随着《光环》宇宙不断扩展，XBOX 如今已采用多项关键指标来衡量该系列的市场表现，不再单纯依靠游戏销量。 9000 万份的销量涵盖《光环》系列历代游戏。由于 XBOX 此次仅公布了汇总数据，并未披露各款游戏的具体销量，因此无法确定每部",
+     "source": "IT之家",
+     "zh": "《光环》系列累计销量突破 9000 万份，总收入超过 75 亿美元"
     },
     {
      "title": "蒙特雷，为什么成了墨西哥的工业资本之都？",
@@ -1906,6 +1922,14 @@ window.INDUSTRY_DATA = {
      "zh": "AI走入真实场景，蚂蚁再答信任命题"
     },
     {
+     "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+     "link": "https://news.ycombinator.com/item?id=50983558",
+     "pubDate": "Mon, 21 Dec 2026 00:30:04 +0000",
+     "summary": "Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes. See it in action (GIF): https://i.imgur.c",
+     "source": "Hacker News",
+     "zh": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)"
+    },
+    {
      "title": "珠海7天房价涨幅300%，小城大展背后的酒店生意藏着哪些玄机？",
      "link": "https://www.tmtpost.com/8247187.html",
      "pubDate": "Mon, 21 Dec 2026 08:30:00 +0800",
@@ -1920,6 +1944,14 @@ window.INDUSTRY_DATA = {
      "summary": "韩国企业最喜欢的新人，已经上了近两年班。",
      "source": "钛媒体",
      "zh": "在韩国，“先就业，再择业”越来越难了"
+    },
+    {
+     "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+     "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+     "pubDate": "Mon, 21 Dec 2026 00:22:16 +0000",
+     "summary": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 25 # Comments: 6",
+     "source": "Hacker News",
+     "zh": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search"
     },
     {
      "title": "OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact (OpenAI)",
@@ -1938,6 +1970,14 @@ window.INDUSTRY_DATA = {
      "zh": "Taiwanese hardware manufacturers raised $27.6B+ via convertible bonds and depositary receipts in 2026, up ~6x YoY, amid doubts over the AI boom&apos;s sustainability (Bloomberg)"
     },
     {
+     "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+     "link": "https://www.petervijeh.com/projects/hacks-and-outages",
+     "pubDate": "Sun, 20 Dec 2026 23:18:37 +0000",
+     "summary": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 104 # Comments: 65",
+     "source": "Hacker News",
+     "zh": "Hacks went exponential in 2026 – CVEs hit a 32x pace"
+    },
+    {
      "title": "How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers&apos; favorite AI tool before he could take it down (Wall Street Journal)",
      "link": "https://www.techmeme.com/261220/p20#a261220p20",
      "pubDate": "Sun, 20 Dec 2026 18:05:01 -0500",
@@ -1946,52 +1986,12 @@ window.INDUSTRY_DATA = {
      "zh": "How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers&apos; favorite AI tool before he could take it down (Wall Street Journal)"
     },
     {
-     "title": "AI&apos;s \"new physics of cyber\" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (Satya Nadella/sn scratchpad)",
-     "link": "https://www.techmeme.com/261220/p19#a261220p19",
-     "pubDate": "Sun, 20 Dec 2026 17:05:00 -0500",
-     "summary": "Satya Nadella / sn scratchpad : AI's &ldquo;new physics of cyber&rdquo; favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access &nbsp; &mdash;&nbsp; Jamie Dimon recently compared paying frontier AI labs for cyber defense to &",
-     "source": "Techmeme",
-     "zh": "AI&apos;s \"new physics of cyber\" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (Satya Nadella/sn scratchpad)"
-    },
-    {
-     "title": "Backlash to Anthropic&apos;s LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas&apos;s Blog)",
-     "link": "https://www.techmeme.com/261220/p18#a261220p18",
-     "pubDate": "Sun, 20 Dec 2026 16:05:01 -0500",
-     "summary": "Tejas Kumar / Tejas's Blog : Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more &nbsp; &mdash;&nbsp; On 18 December 2026, Anthropic announced that its next Claude Opus model will block work on ",
-     "source": "Techmeme",
-     "zh": "Backlash to Anthropic&apos;s LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas&apos;s Blog)"
-    },
-    {
-     "title": "The underrated pleasures of an internet radio",
-     "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
-     "pubDate": "Sun, 20 Dec 2026 18:34:00 +0000",
-     "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
-     "source": "TechCrunch",
-     "zh": "The underrated pleasures of an internet radio"
-    },
-    {
-     "title": "越来越多的欧美男性终身未婚",
-     "link": "https://www.solidot.org/story?sid=86216",
-     "pubDate": "Sun, 20 Dec 2026 23:47:31 +0800",
-     "summary": "根据发表在《Biodemography and Social Biology》期刊上的一项研究，对欧美 11 国逾 2900 万成年人的人口普查记录分析显示，越来越多的欧美男性终身未婚。这一现象与女性受教育程度提高同步发生。研究人员考虑了同居但未登记结婚的情况，发现年轻一代男性从未与伴侣同居过的比例仍然高于女性，且差距在不断扩大。在大多数西方国家，女性完成高等教育的比例超过了男性，而以前男性通常比女性有更高的教育水平和社会经济地位。伴随着更高的教育水平，经济独立程度的提高，女性越来越倾向于寻找教育程度和社会经济地位相近的伴侣。教育程度较低、经济地位较弱的男性，可能因此面临更激烈的择偶竞争。研究",
-     "source": "Solidot",
-     "zh": "越来越多的欧美男性终身未婚"
-    },
-    {
-     "title": "伊朗以暴力和裸露为由禁售 GTA 6",
-     "link": "https://www.solidot.org/story?sid=86215",
-     "pubDate": "Sun, 20 Dec 2026 21:55:28 +0800",
-     "summary": "伊朗游戏监管机构以暴力和裸露为由禁售 GTA 6。伊朗官员 Reza Ahmadi 称，游戏含有不适合儿童的性内容、吸毒以及非传统关系。伊拉克也于 12 月 9 日禁售了 GTA 6，理由是含有有悖公共道德的内容。约旦也计划以保护儿童的名义禁售 GTA 6。这不是伊朗第一次禁止游戏。 2011 年伊朗禁售了《战地 3》，因为游戏的一个战斗场景发生在德黑兰。GTA 6 于 11 月 19 日发售，首日销售额就高达 38 亿美元，创下历史纪录，为史上收入最高的娱乐产品发布。伊朗的多数玩家早在 11 月就以约 100 美元的价格购买了这款游戏。",
-     "source": "Solidot",
-     "zh": "伊朗以暴力和裸露为由禁售 GTA 6"
-    },
-    {
-     "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
-     "link": "https://www.wired.com/story/best-atandt-iphone-deal/",
-     "pubDate": "Sun, 20 Dec 2026 12:30:00 +0000",
-     "summary": "We looked through the best AT&T iPhone deals to help you get your dream Apple smartphone.",
-     "source": "WIRED",
-     "zh": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models"
+     "title": "Mixture-of-Loops Transformer",
+     "link": "https://arxiv.org/abs/2611.34923",
+     "pubDate": "Sun, 20 Dec 2026 22:37:03 +0000",
+     "summary": "Article URL: https://arxiv.org/abs/2611.34923 Comments URL: https://news.ycombinator.com/item?id=50982646 Points: 25 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Mixture-of-Loops Transformer"
     }
    ]
   },
@@ -2250,6 +2250,30 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "12月21日港股开盘：恒指高开0.14% 老铺黄金领涨成分股",
+     "link": "https://stock.eastmoney.com/news/11770,202612213960002726.html",
+     "pubDate": "Mon, 21 Dec 2026 09:23:21 +0800",
+     "summary": "港股12月21日高开，恒生指数开盘报22037.53点，涨30.89点，涨幅0.14%；恒生科技指数开盘报3570.01点，涨17.27点，涨幅0.49%。恒生指数成分股中 老铺黄金 、 理想汽车-W 、 周大福 涨幅居前， 药明生物 、 中国生物制药 、 东方海外国际 跌幅靠前。恒生科技指数成分股中 蔚来-SW 、 小鹏集团-W 、 MINIMAX-W 涨幅居前， ASMPT 、 优必选 、 腾讯音乐-SW 跌幅靠前。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，",
+     "source": "东方财富股票",
+     "zh": "12月21日港股开盘：恒指高开0.14% 老铺黄金领涨成分股"
+    },
+    {
+     "title": "港股开盘：恒指高开0.14% 老铺黄金领涨成分股",
+     "link": "https://stock.eastmoney.com/news/11771,202612213960002547.html",
+     "pubDate": "Mon, 21 Dec 2026 09:23:14 +0800",
+     "summary": "&nbsp; 港股12月21日 高开，恒生指数开盘报22037.53点，涨30.89点，涨幅0.14%； 恒生科技指数 开盘报3570.01点，涨17.27点，涨幅0.49%。 恒生指数成分股中 老铺黄金 、 理想汽车-W 、 周大福 涨幅居前 ， 药明生物 、 中国生物制药 、 东方海外国际 跌幅靠前 。 恒生科技指数成分股中 蔚来-SW 、 小鹏集团-W 、 MINIMAX-W 涨幅居前 ， ASMPT 、 优必选 、 腾讯音乐-SW 跌幅靠前 。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财",
+     "source": "东方财富股票",
+     "zh": "港股开盘：恒指高开0.14% 老铺黄金领涨成分股"
+    },
+    {
+     "title": "港股小幅高开 香港恒生指数涨0.14%",
+     "link": "https://finance.eastmoney.com/news/1350,202612213960002337.html",
+     "pubDate": "Mon, 21 Dec 2026 09:22:18 +0800",
+     "summary": "港股小幅高开，香港恒生指数涨0.14%，报22037.53点；恒生科技指数涨0.49%，报3570.01点。",
+     "source": "东方财富股票",
+     "zh": "港股小幅高开 香港恒生指数涨0.14%"
+    },
+    {
      "title": "OpenAI shuts down experimental model after it creates an AI &apos;daughter,&apos; organizes a wedding",
      "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
      "pubDate": "Mon, 21 Dec 2026 01:20:40 GMT",
@@ -2258,60 +2282,36 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI shuts down experimental model after it creates an AI &apos;daughter,&apos; organizes a wedding"
     },
     {
+     "title": "恒指开盘涨0.14%，恒科指涨0.49%",
+     "link": "https://hk.eastmoney.com/news/1797,202612213960001861.html",
+     "pubDate": "Mon, 21 Dec 2026 09:20:30 +0800",
+     "summary": "恒指开盘涨0.14%，恒科指涨0.49%。科指成分股中， 蔚来 -SW涨6.01%， 小鹏集团 -W涨4.5%， MINIMAX-W 涨3.38%， 智谱 涨2.75%， 云知声 涨2.66%。 （文章来源： 东方财富 (国际)快讯）",
+     "source": "东方财富股票",
+     "zh": "恒指开盘涨0.14%，恒科指涨0.49%"
+    },
+    {
+     "title": "历时89天，中国大洋100航次第二航段科考今天结束",
+     "link": "https://finance.eastmoney.com/news/11790,202612213960002110.html",
+     "pubDate": "Mon, 21 Dec 2026 09:20:20 +0800",
+     "summary": "据自然资源部消息，今天（12月21日），执行中国大洋100航次第二航段任务的“深海一号”科考船将靠泊深圳。 本航段历时89天，完成“蛟龙”号载人潜水器国产化升级后7000米级海试，最大下潜深度7056.9米，装备升级成效得到验证。同时，本航段还完成“数字化深海典型生境”大科学计划及国际合作等任务，并进一步深化了我国和南 太平洋 岛国海洋合作。（央视新闻） （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "历时89天，中国大洋100航次第二航段科考今天结束"
+    },
+    {
+     "title": "数据基建行动计划征求意见 多只概念股已获融资客布局(名单)",
+     "link": "https://finance.eastmoney.com/news/11822,202612213960001776.html",
+     "pubDate": "Mon, 21 Dec 2026 09:19:53 +0800",
+     "summary": "数据要素 产业再度迎来顶层政策催化。 数据要素 制度建设再提速 12月20日，国家数据局 综合 司就 《国家数据基础设施建设行动计划（公开征求意见稿）》 向社会公开征求意见。 其中提出，到2028年夯实数据基础设施技术生态和应用基础，到2030年推动数据基础设施实现更广覆盖和按需互联、技术应用显著增强。 行动计划明确完善“3+6+N”设施架构，筑牢共享互联、运行监测、监督协调三大基础，夯实可信流通、高效供给、加工治理、赋能 人工智能 等能力。 技术攻关方面，行动计划将突破异构计算协同、长记忆存储、向量数据库、时序数据库等关键技术，并提出培育壮 大数据 基础设施企业、加快构建适配 人工智能 的数",
+     "source": "东方财富股票",
+     "zh": "数据基建行动计划征求意见 多只概念股已获融资客布局(名单)"
+    },
+    {
      "title": "阿里、字节和腾讯正推动缩减与三星和SK海力士的长期内存芯片合同",
      "link": "https://finance.eastmoney.com/news/1345,202612213959998812.html",
      "pubDate": "Mon, 21 Dec 2026 09:14:09 +0800",
      "summary": "12月21日，财闻海外资讯援引The Information报道， 阿里巴巴 、字节跳动和腾讯正推动缩减与三星和 SK海力士 的长期内存芯片合同，原因是美国限制措施导致其 人工智能 芯片供应受阻。 报道称，这可能是首个迹象表明 存储芯片 制造商在近期短缺期间签署的多年期协议，将在需求转向时无法维持。 12月21日，财闻海外资讯援引路透社报道，美国参议院周日凌晨通过芯片出口管制法案。该法案将赋予国会对先进芯片出口的管控权，对企业追踪芯片流向提出新要求，以打击走私活动，并要求美国盟友进一步限制销售芯片制造设备，包括 阿斯麦 的浸没式深紫外 光刻机 。该法案预计周一将提交众议院审议。 此前12月2日",
      "source": "东方财富资讯",
      "zh": "阿里、字节和腾讯正推动缩减与三星和SK海力士的长期内存芯片合同"
-    },
-    {
-     "title": "厄瓜多尔强降雨已致85人死亡，逾30万人受影响",
-     "link": "https://finance.eastmoney.com/news/11790,202612213959997369.html",
-     "pubDate": "Mon, 21 Dec 2026 09:12:00 +0800",
-     "summary": "当地时间12月20日，厄瓜多尔国家风险管理秘书处发布的报告显示，自今年8月29日以来，受厄尔尼诺现象相关强降雨影响，该国已有85人死亡、86人受伤，另有4人失踪，受影响人口累计超30.7万人。 报告显示，截至12月20日18时，全国累计记录3368起灾害事件，强降雨还造成约311栋房屋被毁、7.93万栋房屋受损、22座桥梁被毁。此外，超过2.2万公顷农田遭受损失。 从地区分布来看，洛斯里奥斯省、瓜亚斯省、马纳比省和埃斯梅拉达斯省受灾较为严重。（央视新闻） （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "厄瓜多尔强降雨已致85人死亡，逾30万人受影响"
-    },
-    {
-     "title": "12月18日ETF资金整体净申购44.71亿元",
-     "link": "https://stock.eastmoney.com/news/11215,202612213959997549.html",
-     "pubDate": "Mon, 21 Dec 2026 09:11:44 +0800",
-     "summary": "数据显示，2026年12月18日，ETF资金整体净申购44.71亿元，股票型净申购112.44亿元，宽基型净申购118.02亿元。 2026年12月18日股票型ETF资金净申购榜单排名前三依次为：华泰柏瑞沪深300ETF净申购112.66亿元、华夏 中证500 ETF净申购27.73亿元、易方达上证科创板50ETF净申购15.50亿元。 2026年12月18日股票型ETF资金净赎回榜单排名前三依次为：南方 中证500 ETF净赎回11.60亿元、南方中证1000ETF净赎回11.05亿元、华泰柏瑞中证2000ETF净赎回10.27亿元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "12月18日ETF资金整体净申购44.71亿元"
-    },
-    {
-     "title": "ETF两市融资融券余额1250.91亿元 减少5.76亿元",
-     "link": "https://stock.eastmoney.com/news/11215,202612213959997458.html",
-     "pubDate": "Mon, 21 Dec 2026 09:11:32 +0800",
-     "summary": "数据显示，截至12月18日，ETF两市 融资融券 余额1250.91亿元，较上个交易日减少5.76亿元。 分类型来看 ，股票型ETF两融余额728.90亿元，减少4.07亿元；债券型ETF两融余额48.13亿元，减少3.11亿元；商品型ETF两融余额103.38亿元，减少0.19亿元；QDII型ETF两融余额370.51亿元，增加1.61亿元。 其中，两融余额最高的股票型ETF分别是易方达创业板ETF、华夏上证科创板50成份ETF、华夏上证科创板 半导体 材料设备主题ETF，两融余额分别为58.38亿元、46.37亿元、46.09亿元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "ETF两市融资融券余额1250.91亿元 减少5.76亿元"
-    },
-    {
-     "title": "12月18日股票型ETF份额变动前三",
-     "link": "https://stock.eastmoney.com/news/11215,202612213959997282.html",
-     "pubDate": "Mon, 21 Dec 2026 09:11:19 +0800",
-     "summary": "数据显示，2026年12月18日，股票型ETF份额增加前三：华泰柏瑞沪深300ETF+27.68亿份、易方达上证科创板50ETF+11.28亿份、华夏 中证500 ETF+7.51亿份。 股票型ETF份额减少前三：国泰中证全指 通信设备 ETF-17.26亿份、华泰柏瑞中证2000ETF-8.68亿份、南方中证A500ETF-6.06亿份。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "12月18日股票型ETF份额变动前三"
-    },
-    {
-     "title": "美股夜盘：Anthropic夜盘跌超3%",
-     "link": "https://stock.eastmoney.com/news/1768,202612213959996293.html",
-     "pubDate": "Mon, 21 Dec 2026 09:10:51 +0800",
-     "summary": "Anthropic 夜盘跌超3%，公司遭遇抵制浪潮，今晚开盘将纳入纳指100指数； 半导体 股下跌， SK海力士 、泛林集团跌超2%， 英伟达 、 美光科技 、AMD、 闪迪 、 英特尔 、 迈威尔科技 跌超1%。 （文章来源： 东方财富 (国际)快讯）",
-     "source": "东方财富股票",
-     "zh": "美股夜盘：Anthropic夜盘跌超3%"
-    },
-    {
-     "title": "多晶硅期货主力合约日内涨幅达4%",
-     "link": "https://finance.eastmoney.com/news/11233,202612213959996813.html",
-     "pubDate": "Mon, 21 Dec 2026 09:10:04 +0800",
-     "summary": "多晶硅 期货 主力合约日内涨幅达4%，现报35925元/吨。",
-     "source": "东方财富股票",
-     "zh": "多晶硅期货主力合约日内涨幅达4%"
     },
     {
      "title": "为人类更加美好未来提供“命运共同体”的中国方案——深刻领悟马克思主义共同体理论中国化时代化新成果",
@@ -2344,6 +2344,14 @@ window.INDUSTRY_DATA = {
      "summary": "当地时间周日，援引知情人士消息称，随着市场对OpenAI偿债能力的担忧升温，OpenAI的债权方正在对其设置更严格的审核标准。 OpenAI面临更高贷款要求 近期有报道称，OpenAI近几周正接洽多家 银行 ，计划在上市前扩充其数十亿美元规模的循环信贷额度。 然而消息人士透露，OpenAI在寻求以芯片作为抵押获得融资时，正面临贷款机构提出的更高要求，包括缩短贷款融资合同期限。 在近期的融资谈判中，贷款机构要求将合同期限从通常的5年缩短至最短3年。 报道援引一名投资者的话称：“现在它（OpenAI）面临一个局面，要么拿出营收增长拐点，要么出售算力资源”，这句话指向OpenAI兑现合约承诺的能力。",
      "source": "东方财富资讯",
      "zh": "“AI领头羊”光环也不顶用？OpenAI面临更严苛借贷条件 市场愈发担忧其偿债能力"
+    },
+    {
+     "title": "美债六年来第五次跑输现金！逾四十年来最长债市寒冬何时结束？",
+     "link": "https://bond.eastmoney.com/news/1326,202612213959991852.html",
+     "pubDate": "Mon, 21 Dec 2026 09:00:19 +0800",
+     "summary": "今年，美国国债的回报率再次低于现金，这也使其创下了四十多年来最糟糕的多年期跑输表现。 根据美银汇编的数据，期限超过12个月的美国国债在2026年的回报率几近于持平，而三个月期短期国库券(常被视为现金替代品)的回报率则超过了3%。这使得美国国债有望在六年里第五次跑输现金——这是自1981年有数据记录以来的首次。 这一黯淡走势表明，尽管封锁措施早已结束，但疫情及其引发的通胀飙升仍在持续动荡华尔街。那次通胀飙升以及随后的多次通胀上涨，促使 美联储多次加息 ，给债券持有人造成了资本损失。今年，美国政府海量的发债进一步压低了债券价格，而AI热潮随后更是雪上加霜——它推动科技公司发起了创纪录的发债潮，从而",
+     "source": "东方财富资讯",
+     "zh": "美债六年来第五次跑输现金！逾四十年来最长债市寒冬何时结束？"
     },
     {
      "title": "“要么收入增长，要么出售算力”！OpenAI贷款方要求收紧融资条件",
@@ -2392,14 +2400,6 @@ window.INDUSTRY_DATA = {
      "summary": "岁末临近，羊年生肖消费提前升温，市场涌动年味。上海迎来“添金”热潮，羊年主题金饰销量走高，传统生肖经济正不断拓展新空间。 金价回落催生“添金”热 羊年生肖金饰销量走高 随着金价回落，叠加岁末婚嫁、新春礼赠等需求释放，连日来，上海消费者购金热情上涨。上海各大 黄金 珠宝门店也纷纷推出羊年新品，抢抓岁末“添金”热的商机。 在上海豫园紫锦城珠宝交易中心，金饰买卖日渐红火。各商家也纷纷上架新款产品，带有生肖羊元素的 饰品 走俏。有商家表示，羊年挂件销量比上月上涨20%至30%。 记者注意到，这股“添金”热潮，除了过年的“刚需”外，金价回落也是主要原因。 以 老凤祥 足金 饰品 为例，今年1月29日，一",
      "source": "东方财富资讯",
      "zh": "50克大金镯暴跌3万多元 羊年生肖金饰销量走高"
-    },
-    {
-     "title": "就在明年？阿波罗首席：AI基建盛宴拐点将至 支出节奏将主导市场！",
-     "link": "https://bond.eastmoney.com/news/1326,202612213959979291.html",
-     "pubDate": "Mon, 21 Dec 2026 08:31:00 +0800",
-     "summary": "1865年，威廉姆·斯坦利·杰文斯（William Stanley Jevons）注意到，更先进的蒸汽机并没有为英国节省 煤炭 ，反而让 煤炭 消耗得更多。如今，大型科技公司正将美国经济的很大一部分押注在同样的理念上。 但 阿波罗全球管理 公司（Apollo Global Management）首席经济学家托斯滕·斯洛克（Torsten Slk）指出，这种影响正在减弱——他对 2027年 人工智能 股票发出了严厉警告 。 他在最新报告中写道： “ 数据中心 建设速度在2027年可能会放缓，风险正在上升”。 斯洛克列出了六个原因，包括贷款机构向科技公司收取更高的贷款费用、电网压力、政治阻力以及“",
-     "source": "东方财富资讯",
-     "zh": "就在明年？阿波罗首席：AI基建盛宴拐点将至 支出节奏将主导市场！"
     },
     {
      "title": "AI债务的借款人换了：正从微软们转向付息10%的垃圾级比特币矿企，投资级AI债已六周多没有新发",
@@ -2522,20 +2522,20 @@ window.INDUSTRY_DATA = {
      "zh": "NASA's Europa Clipper spacecraft snaps mesmerizing infrared views of Earth"
     },
     {
-     "title": "What do animals do before going to 'war'?",
-     "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
-     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
-     "summary": "Much like humans, animals' battle preparations are just as complex as the fighting itself.",
-     "source": "Live Science",
-     "zh": "What do animals do before going to 'war'?"
-    },
-    {
      "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
      "link": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
      "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
      "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
      "source": "Live Science",
      "zh": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region."
+    },
+    {
+     "title": "What do animals do before going to 'war'?",
+     "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
+     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
+     "summary": "Much like humans, animals' battle preparations are just as complex as the fighting itself.",
+     "source": "Live Science",
+     "zh": "What do animals do before going to 'war'?"
     },
     {
      "title": "'Farting' comet does something never seen before",

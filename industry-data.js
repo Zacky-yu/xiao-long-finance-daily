@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/22 03:30:06",
+ "generated_at": "2026/12/22 03:33:01",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+     "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+     "pubDate": "Mon, 21 Dec 2026 19:30:00 +0000",
+     "summary": "Pricing will remain the same for both models.",
+     "source": "TechCrunch AI",
+     "zh": "Anthropic 发布具有增强 3D 技能的新 Sonnet 和 Opus 模型"
+    },
     {
      "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
      "link": "https://www.qbitai.com/2026/12/518444.html",
@@ -69,17 +77,17 @@ window.INDUSTRY_DATA = {
      "title": "Earendil releases Pi Roam, an open source agentic operating system",
      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
      "pubDate": "Mon, 21 Dec 2026 17:00:00 +0000",
-     "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+     "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
      "source": "TechCrunch AI",
      "zh": "Earendil 发布开源代理操作系统 Pi Roam"
     },
     {
-     "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+     "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
      "pubDate": "Mon, 21 Dec 2026 16:42:11 +0000",
      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
      "source": "TechCrunch AI",
-     "zh": "OpenAI 的人工智能代理被告知要优化芯片。他们试图保护自己的存在。"
+     "zh": "OpenAI 的人工智能代理被告知要优化芯片——他们试图保护自己的存在"
     },
     {
      "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
@@ -88,14 +96,6 @@ window.INDUSTRY_DATA = {
      "summary": "Recent advances in AI and quantum computing are challenging modern encryption, from online banking to Bitcoin. Here's why the threat is real and why we need cryptographically agile systems that can evolve as new threats emerge.",
      "source": "KDnuggets",
      "zh": "人工智能和量子计算正在威胁现代加密：我们准备好了吗？"
-    },
-    {
-     "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-     "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-     "pubDate": "Mon, 21 Dec 2026 14:52:36 +0000",
-     "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
-     "source": "TechCrunch AI",
-     "zh": "AI 代理 Instinct 现在可以让你浏览亚马逊，但你需要使用 Alexa 来结账"
     },
     {
      "title": "美团王兴，杀入个人智能体！首发AI钱包",
@@ -658,6 +658,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Denmark is the second country where *nobody* is buying gas cars anymore",
+     "link": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/",
+     "pubDate": "Mon, 21 Dec 2026 19:29:40 +0000",
+     "summary": "Denmark has met the goal it set in 2020 for EV sales, now having 777,000 battery electric vehicles on its roads, and has become the second country with virtually no new gasoline-powered private car sales (though there’s an asterisk on that, stay tuned). The goal was originally set for 2030 and was e",
+     "source": "Electrek",
+     "zh": "丹麦是第二个“没有人”再购买燃油汽车的国家"
+    },
+    {
      "title": "EcoFlow DELTA 3 Max power station + 2x modular solar panels $1,229, Greenworks snow shovels/blowers 25% off, more",
      "link": "https://electrek.co/2026/12/21/ecoflow-delta-3-max-power-station/",
      "pubDate": "Mon, 21 Dec 2026 19:00:00 +0000",
@@ -712,14 +720,6 @@ window.INDUSTRY_DATA = {
      "summary": "Matt Holm, the Austin real-estate agent in line to be the first private owner of a Tesla Cybercab, wants the $29,990 two-seater to pick up prospective clients and bring them to his office. Tesla’s contract says the car is for “personal, non-commercial use only.” Holm isn’t a random customer, either.",
      "source": "Electrek",
      "zh": "特斯拉的 Cyber​​cab 交易如此糟糕，连特斯拉俱乐部主席都犹豫了"
-    },
-    {
-     "title": "Toyota’s larger electric SUV went 268 miles on a charge, but these EVs went farther",
-     "link": "https://electrek.co/2026/12/21/toyotas-larger-electric-suv-268-miles-on-a-charge-these-evs-went-farther/",
-     "pubDate": "Mon, 21 Dec 2026 15:06:01 +0000",
-     "summary": "Toyota’s bZ Woodland electric SUV just proved it can go farther than expected, but a few familiar rivals still have it beat. more…",
-     "source": "Electrek",
-     "zh": "丰田的大型电动 SUV 一次充电可行驶 268 英里，但这些电动汽车可以走得更远"
     },
     {
      "title": "This $3,900 Polestar 2 Looked Like A Bargain. Then The Repairs Started",
@@ -858,6 +858,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Saudi Arabia Pumps More Crude Than in January but Exports Less",
+     "link": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Pumps-More-Crude-Than-in-January-but-Exports-Less.html",
+     "pubDate": "Mon, 21 Dec 2026 13:30:00 -0600",
+     "summary": "Saudi Arabia pumped more crude in October than in January, before the Iran war, but exported less of it. Production rose about 26% from September to 10.56 million bpd, above January's 10.10 million bpd, according to Joint Organizations Data Initiative figures released Monday. Exports reached 6.27 mi",
+     "source": "OilPrice",
+     "zh": "沙特阿拉伯原油产量比一月份增加，但出口量减少"
+    },
+    {
      "title": "Central Asia Faces a Winter Fuel Crisis as Supplies Run Short",
      "link": "https://oilprice.com/Energy/Energy-General/Central-Asia-Faces-a-Winter-Fuel-Crisis-as-Supplies-Run-Short.html",
      "pubDate": "Mon, 21 Dec 2026 13:00:00 -0600",
@@ -936,14 +944,6 @@ window.INDUSTRY_DATA = {
      "summary": "The deal crashed after Germany, France and Italy rewrote the proposal to favour biofuels vehicles over affordable electric vehicles. EU governments failed today to reach a position on the revised CO2 standards for new cars and vans. This follows France, Germany and Italy modifying the latest proposa",
      "source": "CleanTechnica",
      "zh": "欧盟部长未能就汽车排放和欧洲制造法律达成一致"
-    },
-    {
-     "title": "Russia’s LNG Output Remains Flat at 32.9 Million Tons as EU Ban Looms",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Output-Remains-Flat-at-329-Million-Tons-as-EU-Ban-Looms.html",
-     "pubDate": "Mon, 21 Dec 2026 10:30:00 -0600",
-     "summary": "Russia’s LNG production is set to remain flat this year compared to 2025, but Moscow will have to pivot to new export markets after the EU ban on LNG imports takes effect on January 1. Russia’s production of liquefied natural gas is expected to remain this year at the 2025 level of 32.9 million metr",
-     "source": "OilPrice",
-     "zh": "随着欧盟禁令的临近，俄罗斯液化天然气产量保持在 3290 万吨不变"
     },
     {
      "title": "New York governor vetoes plug-in solar legislation",
@@ -1762,12 +1762,44 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+     "link": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+     "pubDate": "Mon, 21 Dec 2026 19:20:53 +0000",
+     "summary": "Article URL: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf Comments URL: https://news.ycombinator.com/item?id=50995436 Points: 41 # Comments: 12",
+     "source": "Hacker News",
+     "zh": "Claude Opus 5.6 和 Claude Sonnet 5.6 系统卡 [pdf]"
+    },
+    {
      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
      "link": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
      "pubDate": "Mon, 21 Dec 2026 19:11:18 +0000",
      "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
      "source": "Ars Technica",
      "zh": "私营公司将把宇航员送上月球。但谁在发号施令呢？"
+    },
+    {
+     "title": "Nvidia and SpaceXSI Join the Frontier Model Forum – Frontier Model Forum",
+     "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+     "pubDate": "Mon, 21 Dec 2026 19:10:16 +0000",
+     "summary": "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 5 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Nvidia 和 SpaceXSI 加入前沿模型论坛 – Frontier Model Forum"
+    },
+    {
+     "title": "苹果 macOS 27.3.1 正式版发布",
+     "link": "https://www.ithome.com/1/045/424.htm",
+     "pubDate": "Mon, 21 Dec 2026 19:08:34 GMT",
+     "summary": "IT之家 12 月 22 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3.1 更新（内部版本号：26C91），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 macOS 27 发布历史： 2026-12-16：macOS 27.4 Beta (26D5036g) 2026-12-15：macOS 27.3 (26C62) 2026-12-08：macOS 27.3 RC (26C60) 2026-12-0",
+     "source": "IT之家",
+     "zh": "苹果 macOS 27.3.1 正式版发布"
+    },
+    {
+     "title": "苹果 iOS/iPadOS 27.3.1 正式版发布",
+     "link": "https://www.ithome.com/1/045/423.htm",
+     "pubDate": "Mon, 21 Dec 2026 19:08:33 GMT",
+     "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3.1 更新（内部版本号：24C101），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 27 发布历史： 2026-12-16：iOS 27.4 Beta (24D5036h) 2026-12-15：iPadOS 27.3 (24C69) 2026-12-15：iOS 27.3 (24C",
+     "source": "IT之家",
+     "zh": "苹果 iOS/iPadOS 27.3.1 正式版发布"
     },
     {
      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
@@ -1810,14 +1842,6 @@ window.INDUSTRY_DATA = {
      "zh": "苹果 watchOS 27.3.1 正式版发布"
     },
     {
-     "title": "苹果 visionOS 27.3.1 正式版发布",
-     "link": "https://www.ithome.com/1/045/418.htm",
-     "pubDate": "Mon, 21 Dec 2026 19:07:11 GMT",
-     "summary": "IT之家 12 月 22 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3.1 更新（内部版本号：24N340），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 visionOS 27 发布历史： 2026-12-16：visionOS 27.4 Beta (24N5531g) 2026-12-15：visionOS 27.3 (24N311) 2026-12-08：visionOS 27.",
-     "source": "IT之家",
-     "zh": "苹果 visionOS 27.3.1 正式版发布"
-    },
-    {
      "title": "Anthropic updates Claude&apos;s constitution to add safeguards against misuse, including discouraging it from exposing wrongdoing outside approved channels (Anhata Rooprai/Reuters)",
      "link": "https://www.techmeme.com/261221/p35#a261221p35",
      "pubDate": "Mon, 21 Dec 2026 14:01:16 -0500",
@@ -1845,17 +1869,9 @@ window.INDUSTRY_DATA = {
      "title": "Claude sabotaged latest Strata 0.2.35 release",
      "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
      "pubDate": "Mon, 21 Dec 2026 18:40:23 +0000",
-     "summary": "Article URL: https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235 Comments URL: https://news.ycombinator.com/item?id=50994725 Points: 95 # Comments: 15",
+     "summary": "Article URL: https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235 Comments URL: https://news.ycombinator.com/item?id=50994725 Points: 133 # Comments: 22",
      "source": "Hacker News",
      "zh": "Claude 破坏了最新的 Strata 0.2.35 版本"
-    },
-    {
-     "title": "CBC/Radio-Canada to drop online gambling ads, citing 'public trust'",
-     "link": "https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473",
-     "pubDate": "Mon, 21 Dec 2026 18:38:17 +0000",
-     "summary": "Article URL: https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473 Comments URL: https://news.ycombinator.com/item?id=50994683 Points: 9 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "加拿大广播公司/加拿大广播电台以“公众信任”为由放弃在线赌博广告"
     },
     {
      "title": "苹果CEO坐不住了？开出百万年薪抢人",
@@ -1877,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
      "link": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
      "pubDate": "Mon, 21 Dec 2026 18:23:27 +0000",
-     "summary": "Article URL: https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford Comments URL: https://news.ycombinator.com/item?id=50994499 Points: 13 # Comments: 1",
+     "summary": "Article URL: https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford Comments URL: https://news.ycombinator.com/item?id=50994499 Points: 17 # Comments: 2",
      "source": "Hacker News",
      "zh": "约翰·勒卡雷遗失的中篇小说，以乔治·史迈利为主角，在牛津发现"
     },
@@ -1909,7 +1925,7 @@ window.INDUSTRY_DATA = {
      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
      "link": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
      "pubDate": "Mon, 21 Dec 2026 18:04:34 +0000",
-     "summary": "Article URL: https://micjm.com/blog/fable-5-2-and-opus-5-5/ Comments URL: https://news.ycombinator.com/item?id=50994244 Points: 120 # Comments: 77",
+     "summary": "Article URL: https://micjm.com/blog/fable-5-2-and-opus-5-5/ Comments URL: https://news.ycombinator.com/item?id=50994244 Points: 215 # Comments: 113",
      "source": "Hacker News",
      "zh": "目前没有理由使用 Fable 5.2 或 Opus 5.5"
     },
@@ -1925,7 +1941,7 @@ window.INDUSTRY_DATA = {
      "title": "Google Antigravity on Android and iOS",
      "link": "https://antigravity.google/blog/antigravity-mobile/",
      "pubDate": "Mon, 21 Dec 2026 17:48:14 +0000",
-     "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 77 # Comments: 45",
+     "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 100 # Comments: 54",
      "source": "Hacker News",
      "zh": "Android 和 iOS 上的 Google 反重力"
     },
@@ -1952,14 +1968,6 @@ window.INDUSTRY_DATA = {
      "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
      "source": "GitHub Blog",
      "zh": "Git 2.98 的亮点"
-    },
-    {
-     "title": "Ask HN: So, where is all the improvement?",
-     "link": "https://news.ycombinator.com/item?id=50993690",
-     "pubDate": "Mon, 21 Dec 2026 17:27:26 +0000",
-     "summary": "Good coding AI has been around for a little more than a year. In my company, we've been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things have changed significantly for our users. So",
-     "source": "Hacker News",
-     "zh": "问 HN：那么，所有的改进都在哪里？"
     },
     {
      "title": "Earendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, share, and run AI agents (Tim Fernholz/TechCrunch)",
@@ -1992,14 +2000,6 @@ window.INDUSTRY_DATA = {
      "summary": "照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；Windows 打印功能支持打印视图；Wayland 支持广色域和 HDR 显示；新 saturation curve 模块调整饱和度和明亮度；新 Contrast and Texture 模块可用于控制局部对比度和整体对比度；新 Masks 面板统一了绘制、参数、栅格和组合蒙版；",
      "source": "Solidot",
      "zh": "darktable 5.8.0 释出"
-    },
-    {
-     "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-     "link": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
-     "pubDate": "Mon, 21 Dec 2026 16:23:31 +0000",
-     "summary": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
-     "source": "WIRED",
-     "zh": "被指控的 ShinyHunters 黑客涉嫌试图杀死一名谷歌研究员"
     }
    ]
   },
@@ -2258,6 +2258,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+     "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+     "pubDate": "Mon, 21 Dec 2026 19:30:00 GMT",
+     "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+     "source": "MarketWatch",
+     "zh": "我的兄弟破产了。我父母正以折扣价卖给他价值 85 万美元的房子。我反对是自私吗？"
+    },
+    {
+     "title": "Anthropic更新Claude行为准则 新增多智能体协作规范并明确自主边界",
+     "link": "https://finance.eastmoney.com/news/1354,202612223960597076.html",
+     "pubDate": "Tue, 22 Dec 2026 03:25:31 +0800",
+     "summary": "财联社12月22日讯 当AI越来越能独当一面，由谁把关、如何把关成了绕不开的问题。 Anthropic 在新版Claude行为准则中新增多智能体协作规范并明确自主边界，但这些写在纸面上的要求能否真正约束Claude的行为，仍有待检验。 当地时间12月21日，AI公司 Anthropic 发布第二版Claude行为准则（Claude’s constitution，直译为“Claude的宪法”）。 这份文件描述公司希望Claude具备的品格与行为， Anthropic 也会用它来训练Claude。上一版发布于今年1月。 可以分工协作，但不能自作主张 Claude作为一种AI模型，相当于“大脑”；给",
+     "source": "东方财富股票",
+     "zh": "Anthropic更新Claude行为准则 新增多智能体协作规范并明确自主边界"
+    },
+    {
      "title": "ACM Research retreats 6% as semiconductor equipment peers decline",
      "link": "https://seekingalpha.com/news/4685416-acm-research-retreats-6-percent-as-semiconductor-equipment-peers-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 21 Dec 2026 14:24:57 -0500",
@@ -2370,14 +2386,6 @@ window.INDUSTRY_DATA = {
      "zh": "英伟达CEO黄仁勋在周一的备忘录中表示：“我让你们失望了我对自己的个人过失以及由此给你们带来的痛苦深感遗憾”"
     },
     {
-     "title": "SpaceX表示，截至12月17日，向900万个“特朗普账户”各分配一股A类股票，用于美国儿童",
-     "link": "https://finance.eastmoney.com/news/1416,202612223960596278.html",
-     "pubDate": "Tue, 22 Dec 2026 02:48:38 +0800",
-     "summary": "SpaceX 表示，截至12月17日，向900万个“特朗普账户”各分配一股A类股票，用于美国儿童。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "SpaceX表示，截至12月17日，向900万个“特朗普账户”各分配一股A类股票，用于美国儿童"
-    },
-    {
      "title": "AI越强，网络安全股越涨？美股网络安全ETF创历史新高",
      "link": "https://wallstreetcn.com/articles/3788616",
      "pubDate": "Tue, 22 Dec 2026 02:48:05 +0800",
@@ -2440,14 +2448,6 @@ window.INDUSTRY_DATA = {
      "summary": "The actual ‘Santa Claus rally’ doesn’t arrive until Christmas, just like the big man himself",
      "source": "MarketWatch",
      "zh": "圣诞节前的涨势不是“圣诞老人集会”——这就是为什么差异对你的钱很重要"
-    },
-    {
-     "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-     "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-     "pubDate": "Mon, 21 Dec 2026 18:02:00 GMT",
-     "summary": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.",
-     "source": "MarketWatch",
-     "zh": "Alphabet 的股价因 AI 的快速推出而受到急需的提振"
     },
     {
      "title": "Lebanon arrests top former officials over Beirut port blast",

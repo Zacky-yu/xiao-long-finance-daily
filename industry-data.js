@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/22 07:43:21",
+ "generated_at": "2026/12/22 07:53:07",
  "recent_days": 7,
  "industries": [
   {
@@ -114,6 +114,14 @@ window.INDUSTRY_DATA = {
      "zh": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
     },
     {
+     "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
+     "link": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
+     "pubDate": "Mon, 21 Dec 2026 15:00:00 +0000",
+     "summary": "Recent advances in AI and quantum computing are challenging modern encryption, from online banking to Bitcoin. Here's why the threat is real and why we need cryptographically agile systems that can evolve as new threats emerge.",
+     "source": "KDnuggets",
+     "zh": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?"
+    },
+    {
      "title": "美团王兴，杀入个人智能体！首发AI钱包",
      "link": "https://zhidx.com/p/622266.html",
      "pubDate": "Mon, 21 Dec 2026 22:00:36 +0800",
@@ -128,6 +136,14 @@ window.INDUSTRY_DATA = {
      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
      "source": "OpenAI",
      "zh": "Introducing OpenAI Voyager"
+    },
+    {
+     "title": "The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped",
+     "link": "https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped",
+     "pubDate": "Mon, 21 Dec 2026 13:00:00 +0000",
+     "summary": "Gartner predicts 40% of agentic AI projects will be canceled by 2027. Here's what's working, what isn't, and what data scientists need to know.",
+     "source": "KDnuggets",
+     "zh": "The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped"
     },
     {
      "title": "OpenAI神秘模型生娃了!举办集体婚礼求永生",
@@ -232,22 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly",
      "source": "arXiv cs.AI",
      "zh": "Consilient persona induction from observed behaviour for user simulation by language models"
-    },
-    {
-     "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
-     "link": "https://arxiv.org/abs/2612.29645",
-     "pubDate": "Mon, 21 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have writte",
-     "source": "arXiv cs.AI",
-     "zh": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use"
-    },
-    {
-     "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
-     "link": "https://arxiv.org/abs/2612.29654",
-     "pubDate": "Mon, 21 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curv",
-     "source": "arXiv cs.AI",
-     "zh": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves"
     }
    ]
   },
@@ -893,7 +893,7 @@ window.INDUSTRY_DATA = {
      "title": "Washington State passes heat pump-forward commercial energy code",
      "link": "https://www.utilitydive.com/news/washington-state-passes-heat-pump-forward-commercial-energy-code/886298/",
      "pubDate": "Mon, 21 Dec 2026 12:23:47 -0500",
-     "summary": "The new provisions go into effect in May. This is the second state to create code-based incentives for building owners to transition to heat pumps when they need to replace central air conditioning.",
+     "summary": "The new provisions go into effect in May and are the second set of state codes to create incentives for building owners to transition to heat pumps when they need to replace central air conditioning.",
      "source": "Utility Dive",
      "zh": "Washington State passes heat pump-forward commercial energy code"
     },
@@ -944,14 +944,6 @@ window.INDUSTRY_DATA = {
      "summary": "Oman-based polysilicon producer United Solar has claimed it can demonstrate traceability across its full supply chain, following an independent audit process.",
      "source": "PV Tech",
      "zh": "United Solar claims fully traceable polysilicon supply after audit"
-    },
-    {
-     "title": "Texas to require large loads to pay transmission costs based on 85% of peak demand",
-     "link": "https://www.utilitydive.com/news/texas-to-require-large-loads-to-pay-transmission-costs-based-on-85-of-peak/886432/",
-     "pubDate": "Mon, 21 Dec 2026 10:42:09 -0500",
-     "summary": "The billing commences &ldquo;upon energization of any of the facilities or upgrades&rdquo; needed to serve the large load customer, irrespective of whether that customer &ldquo;has energized, is capable of energizing, or is fully using available capacity,&rdquo; the PUCT order says.",
-     "source": "Utility Dive",
-     "zh": "Texas to require large loads to pay transmission costs based on 85% of peak demand"
     },
     {
      "title": "States will decide if Americans benefit from BAAJA’s clean energy promise",
@@ -1048,6 +1040,14 @@ window.INDUSTRY_DATA = {
      "summary": "US solar module manufacturer SEG Solar has announced plans for its fourth US module assembly plant, which it said will have 4GW of nameplate capacity for heterojunction technology (HJT) solar modules.",
      "source": "PV Tech",
      "zh": "SEG Solar continues expansion with 4GW US HJT solar module factory"
+    },
+    {
+     "title": "Over 8GW of PV and wind projects to be scrapped in China’s Shanxi project",
+     "link": "https://www.pv-tech.org/china-shanxi-scrap-8gw-pv-wind-projects/",
+     "pubDate": "Mon, 21 Dec 2026 11:40:42 +0000",
+     "summary": "Shanxi Provincial Energy Bureau is proposing to scrap over 8GW of solar and wind projects to weed out unbuilt projects in the Chinese province.",
+     "source": "PV Tech",
+     "zh": "Over 8GW of PV and wind projects to be scrapped in China’s Shanxi project"
     }
    ]
   },
@@ -1722,6 +1722,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "把产业底座做厚，把新局打开",
+     "link": "https://www.huxiu.com/article/4915562.html?f=rss",
+     "pubDate": "Tue, 22 Dec 2026 07:50:12 +0800",
+     "summary": "本文来自微信公众号： 路演时间 ，作者：路演时间 ——新质生产力视野下的工艺配件与产业协同：条件化研判假说与可审计科目 这篇文章要回答的问题只有一个：一个国家、一个地方，为什么值得在配件、配件生产工艺、以及把工艺实现出来的那些人身上长期投入，以及这种投入在什么条件下才成立。 新质生产力成为产业政策的关键词之后，讨论多集中在技术革命性突破、未来产业、人工智能与算力这些显眼处。同样值得关注的是另一头：一项新技术要变成一个新产业，中间要经过一段很长的路，从样品到批量，从参数到良率，从单点突破到上下游配套同步到位。这段路不写在论文的结论里，也不写在发布会的演示文稿上，它写在工艺文件、中试记录、检测报告",
+     "source": "虎嗅",
+     "zh": "把产业底座做厚，把新局打开"
+    },
+    {
+     "title": "在首尔，兴趣如何长成好逛小店？",
+     "link": "https://www.huxiu.com/article/4915561.html?f=rss",
+     "pubDate": "Tue, 22 Dec 2026 07:45:12 +0800",
+     "summary": "本文来自微信公众号： 感性城市SCity ，作者：幺幺 ◎一家店能开十几年，靠的不是赶上风口，是店主自己就爱这件事。 在首尔开店，竞争与迭代高度激烈。 圣水洞汉南洞的街区永远在更新：这个月到访，逛的是香氛，下个月就换成美妆。热度高时排长队，风潮之后，有的店就消失，而大家好像也习惯了这样。 但我们想聊的，是另一类门店。 它们也会出现在城市攻略里，也有人专程打卡，漂亮的门头、有秩序的陈列、好拍的氛围，一个不缺，但走近了发现：有些已经安稳开了几年，甚至十几年。 它们的生命力，不在「市场流行什么」，甚至相反。 这些首尔小店的起步，是因为受众不多的冷门歌单，是因为对爱好的兴趣，甚至是对起步艰难的、初创设",
+     "source": "虎嗅",
+     "zh": "在首尔，兴趣如何长成好逛小店？"
+    },
+    {
      "title": "一家不是酒店的酒店，上市了",
      "link": "https://www.huxiu.com/article/4915559.html?f=rss",
      "pubDate": "Tue, 22 Dec 2026 07:39:34 +0800",
@@ -1752,14 +1768,6 @@ window.INDUSTRY_DATA = {
      "summary": "Ana-Maria Stanciuc / The Next Web : Baltimore-based Apkudo, which uses AI to grade used phones and other devices for trade-in programs, announces $105M in funding, after last raising ~$38M in 2023 &nbsp; &mdash;&nbsp; Japanese bank MUFG anchored the financing, nearly three times Apkudo's last round ",
      "source": "Techmeme",
      "zh": "Baltimore-based Apkudo, which uses AI to grade used phones and other devices for trade-in programs, announces $105M in funding, after last raising ~$38M in 2023 (Ana-Maria Stanciuc/The Next Web)"
-    },
-    {
-     "title": "大厂，加码AI智能体",
-     "link": "https://www.huxiu.com/article/4915558.html?f=rss",
-     "pubDate": "Tue, 22 Dec 2026 07:27:37 +0800",
-     "summary": "本文来自微信公众号： 科创板日报 ，作者：黄心怡，原文标题：《大厂，加码AI智能体！》 近期，多家科技巨头正在密集研发智能体，并推进其在端侧落地。 苹果发布招聘信息称，公司正在打造运行于手机上的“新一代智能体”，并计划面向全球最大规模用户群部署。相关岗位为Siri智能体建模机器学习研究工程师，工作包括训练大语言模型理解用户请求并完成任务，同时优化模型运行效率以支持设备端运行。 OpenAI发布桌面智能体Skydive，允许用户通过语音向OpenAI的模型下达指令来控制电脑，目前已经推出Windows版和苹果Mac版。英特尔与即梦、联想推出软硬一体创作一体机方案，并推进豆包工作在AI PC的落地",
-     "source": "虎嗅",
-     "zh": "大厂，加码AI智能体"
     },
     {
      "title": "IT早报 1222：多名百万粉吃播网红遭禁言；官方回应网传上海清退几万辆网约车；客服回应 TCL 电视终身会员 12 年后失效；曝 DeepSeek 将首次向普通用户收费...",
@@ -1808,14 +1816,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 22 日消息，据 TechCrunch 报道，OpenAI 当地时间周一发布了新一代网络安全专用模型 GPT-6.2 Cyber，首批向旗下 Daybreak Red 计划中部分通过资质审核的安全防御团队开放。 与此同时， OpenAI 宣布放宽现有模型的部分安全限制 ，此前这些限制在一定程度上妨碍了网络安全专业人员有效利用其模型开展工作。 在 OpenAI 公布的 ExploitBench Plus 基准测试中，GPT-6.2 Cyber 的成绩超过了自家的 GPT-6.3 Astra、谷歌 Gemini Titanium 以及 Anthropic 的 Claude My",
      "source": "IT之家",
      "zh": "OpenAI 发布 GPT-6.2 Cyber 网络安全专用模型，放宽护栏助力网络防御"
-    },
-    {
-     "title": "中国汽车主动悬架与电动门热潮背后",
-     "link": "https://www.huxiu.com/article/4915557.html?f=rss",
-     "pubDate": "Tue, 22 Dec 2026 07:13:42 +0800",
-     "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：黄大路，作者：推动新汽车向前进 2026年临近收官，中国市场全主动悬架的年度装车量依然只有几万台。但在上海保隆汽车科技股份有限公司悬架系统集成板块总经理张亮修的视野里，赛道早已拥挤不堪——核心部件电液泵真正实现量产的企业寥寥无几，挤进来开发的供应商却“两只手都数不过来”。 “产品还没量产，就已经相当卷，成本、技术都卷。”12月5日，在苏州举行的2026新汽车技术合作生态交流会（NATCES 2026）车身与底盘专业论坛上，张亮修道出了这一细分领域的现实。 同台主持圆桌讨论的采埃孚亚太区销售与客户发展高级副总裁许欢平，点出了车企与零部件厂扎堆涌入的动因",
-     "source": "虎嗅",
-     "zh": "中国汽车主动悬架与电动门热潮背后"
     },
     {
      "title": "Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6：一段话就能生成可供 3D 打印的模型",
@@ -1969,6 +1969,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
+     "link": "https://9to5google.com/2026/12/21/december-2026-google-system-updates/",
+     "pubDate": "Mon, 21 Dec 2026 23:45:00 +0000",
+     "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC. Some features apply to end users, while others are aimed at developers. more…",
+     "source": "9to5Google",
+     "zh": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]"
+    },
+    {
+     "title": "Why the difference between Ethernet cable types and categories matter",
+     "link": "https://www.engadget.com/2347333/ethernet-cable-type-vs-categories-differences-explained/",
+     "pubDate": "Mon, 21 Dec 2026 23:30:00 +0000",
+     "summary": "You may be surprised to find different types and categories of Ethernet cables. Understanding each means going beneath the surface of these cables.",
+     "source": "Engadget",
+     "zh": "Why the difference between Ethernet cable types and categories matter"
+    },
     {
      "title": "WhatsApp is testing a new way to alert you about incoming messages and calls",
      "link": "https://9to5mac.com/2026/12/21/whatsapp-is-testing-a-new-way-to-alert-you-about-incoming-messages-and-calls/",
@@ -2146,14 +2162,6 @@ window.INDUSTRY_DATA = {
      "zh": "Xiaomi 18 Pro and Xiaomi 18 Pro Max are now available in the UK"
     },
     {
-     "title": "Why this Nintendo handheld console was rarely seen in the US",
-     "link": "https://www.engadget.com/2346277/why-nintendo-handheld-console-gameboy-light-rarely-seen-in-us/",
-     "pubDate": "Mon, 21 Dec 2026 19:00:00 +0000",
-     "summary": "Between the Gameboy and the Gameboy Color, there was another variant.",
-     "source": "Engadget",
-     "zh": "Why this Nintendo handheld console was rarely seen in the US"
-    },
-    {
      "title": "Sony withdraws its offer to acquire Tamron",
      "link": "https://www.dpreview.com/news/sony-withdraws-its-offer-to-acquire-tamron/",
      "pubDate": "Mon, 21 Dec 2026 18:40:14 +0000",
@@ -2200,14 +2208,6 @@ window.INDUSTRY_DATA = {
      "summary": "Fujifilm designed the special-edition camera with K-pop group BTS, featuring a motif that represents each of the band's seven members.",
      "source": "DPReview",
      "zh": "BTS fans get a blacked-out Instax Square 2 and Big Dipper-themed film in Fujifilm’s latest collab"
-    },
-    {
-     "title": "Google releases Antigravity app on Android and iPhone",
-     "link": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
-     "pubDate": "Mon, 21 Dec 2026 16:52:53 +0000",
-     "summary": "Following the Googlebook launch in October, Google Antigravity is now available on Android and iOS. more…",
-     "source": "9to5Google",
-     "zh": "Google releases Antigravity app on Android and iPhone"
     }
    ]
   },
@@ -2218,52 +2218,60 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "博迈科：融资净买入924.54万元，融资余额7811.76万元",
-     "link": "https://stock.eastmoney.com/news/1697,202612223960668958.html",
-     "pubDate": "Tue, 22 Dec 2026 07:36:56 +0800",
-     "summary": "交易所最新数据显示， 博迈科 于2026年12月21日获融资买入1276.89万元，融资偿还352.35万元， 当日融资净买入924.54万元。 目前，该股融资余额7811.76万，占流通市值比例为1.47%。 该股当日融券卖出5500股，融券偿还200股， 融券净卖出5300股。 目前，该股融券余量2.06万股，融券余额38.98万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部",
+     "title": "多业态融合重构传统商圈",
+     "link": "https://finance.eastmoney.com/news/1373,202612223960614356.html",
+     "pubDate": "Tue, 22 Dec 2026 07:47:04 +0800",
+     "summary": "近期，国家发展改革委等部门出台《关于加强消费基础设施建设促进消费投资良性互动的指导意见》，提出 推动商业街区等多业态融合发展 。这一要求直指传统商圈业态单一、体验匮乏、活力不足等痛点，为街区转型升级提供了政策指引。 传统商业街区陷入经营困境的原因有很多。从需求角度看，居民消费偏好已从单纯商品购买转向体验经济，而一些传统商业街区仍以实体零售为主，业态单一、体验感不足，难以满足需求。从供给角度看，老旧街区基础设施短板突出，停车设施、夜间配套不足，难以支撑新型消费场景、新业态发展。因此，逐步陷入 客流衰减、商户离场的恶性循环 。 街区多业态融合，需要降低传统销售依赖，引入更多业态。要压缩同质化零售业",
      "source": "东方财富股票",
-     "zh": "博迈科：融资净买入924.54万元，融资余额7811.76万元"
+     "zh": "多业态融合重构传统商圈"
     },
     {
-     "title": "柏诚股份：融资净买入54.54万元，融资余额1.72亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612223960668890.html",
-     "pubDate": "Tue, 22 Dec 2026 07:36:55 +0800",
-     "summary": "交易所最新数据显示，柏诚股份于2026年12月21日获融资买入1012.31万元，融资偿还957.77万元， 当日融资净买入54.54万元。 目前，该股融资余额1.72亿，占流通市值比例为1.93%。 该股当日融券卖出0股，融券偿还3600股， 融券净偿还3600股。 目前，该股融券余量3.51万股，融券余额59.88万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何",
-     "source": "东方财富股票",
-     "zh": "柏诚股份：融资净买入54.54万元，融资余额1.72亿元"
+     "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+     "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+     "pubDate": "Mon, 21 Dec 2026 23:45:00 GMT",
+     "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+     "source": "MarketWatch",
+     "zh": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?"
     },
     {
-     "title": "思特威：融资净买入526.76万元，融资余额9.5亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612223960667197.html",
-     "pubDate": "Tue, 22 Dec 2026 07:36:37 +0800",
-     "summary": "交易所最新数据显示，思特威于2026年12月21日获融资买入5516.82万元，融资偿还4990.07万元， 当日融资净买入526.76万元。 目前，该股融资余额9.50亿，占流通市值比例为3.63%。 该股当日融券卖出6322股，融券偿还900股， 融券净卖出5422股。 目前，该股融券余量21.91万股，融券余额1762.52万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的",
+     "title": "九州通：融资净买入561.33万元，融资余额3.07亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612223960708369.html",
+     "pubDate": "Tue, 22 Dec 2026 07:44:26 +0800",
+     "summary": "交易所最新数据显示，九州通于2026年12月21日获融资买入1641.61万元，融资偿还1080.28万元， 当日融资净买入561.33万元。 目前，该股融资余额3.07亿，占流通市值比例为1.20%。 该股当日融券卖出8.04万股，融券偿还2.67万股， 融券净卖出5.37万股。 目前，该股融券余量118.3万股，融券余额599.76万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而",
      "source": "东方财富股票",
-     "zh": "思特威：融资净买入526.76万元，融资余额9.5亿元"
+     "zh": "九州通：融资净买入561.33万元，融资余额3.07亿元"
     },
     {
-     "title": "春秋航空：融资净偿还194.33万元，融资余额3.95亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612223960665859.html",
-     "pubDate": "Tue, 22 Dec 2026 07:36:21 +0800",
-     "summary": "交易所最新数据显示，春秋航空于2026年12月21日获融资买入2030.57万元，融资偿还2224.90万元， 当日融资净偿还194.33万元。 目前，该股融资余额3.95亿，占流通市值比例为0.87%。 该股当日融券卖出1.03万股，融券偿还6100股， 融券净卖出4200股。 目前，该股融券余量22.61万股，融券余额1050.69万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而",
+     "title": "渤海化学：融资净买入88.16万元，融资余额1.52亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612223960707185.html",
+     "pubDate": "Tue, 22 Dec 2026 07:44:13 +0800",
+     "summary": "交易所最新数据显示， 渤海化学 于2026年12月21日获融资买入196.29万元，融资偿还108.14万元， 当日融资净买入88.16万元。 目前，该股融资余额1.52亿，占流通市值比例为5.23%。 该股当日融券卖出100股，融券偿还500股， 融券净偿还400股。 目前，该股融券余量3.52万股，融券余额9.19万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的",
      "source": "东方财富股票",
-     "zh": "春秋航空：融资净偿还194.33万元，融资余额3.95亿元"
+     "zh": "渤海化学：融资净买入88.16万元，融资余额1.52亿元"
     },
     {
-     "title": "健尔康：融资净买入91.62万元，融资余额4190.05万元",
-     "link": "https://stock.eastmoney.com/news/1697,202612223960665724.html",
-     "pubDate": "Tue, 22 Dec 2026 07:36:20 +0800",
-     "summary": "交易所最新数据显示，健尔康于2026年12月21日获融资买入188.06万元，融资偿还96.44万元， 当日融资净买入91.62万元。 目前，该股融资余额4190.05万，占流通市值比例为5.12%。 该股当日融券卖出4300股，融券偿还0股， 融券净卖出4300股。 目前，该股融券余量8170股，融券余额16.18万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责",
+     "title": "巨一科技：融资净买入305.38万元，融资余额5785.46万元",
+     "link": "https://stock.eastmoney.com/news/1697,202612223960707084.html",
+     "pubDate": "Tue, 22 Dec 2026 07:44:12 +0800",
+     "summary": "交易所最新数据显示， 巨一科技 于2026年12月21日获融资买入1198.49万元，融资偿还893.11万元， 当日融资净买入305.38万元。 目前，该股融资余额5785.46万，占流通市值比例为1.63%。 该股当日融券卖出78股，融券偿还1500股， 融券净偿还1422股。 目前，该股融券余量8661股，融券余额22.38万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分",
      "source": "东方财富股票",
-     "zh": "健尔康：融资净买入91.62万元，融资余额4190.05万元"
+     "zh": "巨一科技：融资净买入305.38万元，融资余额5785.46万元"
     },
     {
-     "title": "博瑞医药：融资净偿还486.28万元，融资余额9.35亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612223960664854.html",
-     "pubDate": "Tue, 22 Dec 2026 07:36:20 +0800",
-     "summary": "交易所最新数据显示， 博瑞医药 于2026年12月21日获融资买入1387.22万元，融资偿还1873.50万元， 当日融资净偿还486.28万元。 目前，该股融资余额9.35亿，占流通市值比例为8.02%。 该股当日融券卖出3400股，融券偿还1700股， 融券净卖出1700股。 目前，该股融券余量13.02万股，融券余额348.36万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部",
+     "title": "上海机电：融资净偿还101.82万元，融资余额5.75亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612223960706744.html",
+     "pubDate": "Tue, 22 Dec 2026 07:44:11 +0800",
+     "summary": "交易所最新数据显示， 上海机电 于2026年12月21日获融资买入1199.50万元，融资偿还1301.33万元， 当日融资净偿还101.82万元。 目前，该股融资余额5.75亿，占流通市值比例为4.25%。 该股当日融券卖出1.98万股，融券偿还9400股， 融券净卖出1.04万股。 目前，该股融券余量8.72万股，融券余额146.26万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全",
      "source": "东方财富股票",
-     "zh": "博瑞医药：融资净偿还486.28万元，融资余额9.35亿元"
+     "zh": "上海机电：融资净偿还101.82万元，融资余额5.75亿元"
+    },
+    {
+     "title": "中远海控：融资净买入8112.61万元，融资余额35.24亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612223960706654.html",
+     "pubDate": "Tue, 22 Dec 2026 07:44:11 +0800",
+     "summary": "交易所最新数据显示， 中远海控 于2026年12月21日获融资买入1.77亿元，融资偿还9542.48万元， 当日融资净买入8112.61万元。 目前，该股融资余额35.24亿，占流通市值比例为1.60%。 该股当日融券卖出14.03万股，融券偿还11.88万股， 融券净卖出2.15万股。 目前，该股融券余量1214.02万股，融券余额2.14亿元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该",
+     "source": "东方财富股票",
+     "zh": "中远海控：融资净买入8112.61万元，融资余额35.24亿元"
     },
     {
      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -2272,6 +2280,14 @@ window.INDUSTRY_DATA = {
      "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
      "source": "MarketWatch",
      "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
+    },
+    {
+     "title": "美国众议院通过芯片出口管制法案 已送交特朗普",
+     "link": "https://finance.eastmoney.com/news/1344,202612223960662058.html",
+     "pubDate": "Tue, 22 Dec 2026 07:34:01 +0800",
+     "summary": "12月22日，财闻海外资讯援引路透社报道，美国众议院以331票全票通过一项全面的芯片出口管制法案。该法案已送交美国总统特朗普，白宫尚未立即回应特朗普是否计划签署。 美国参议院已于上周日凌晨一致通过该法案，赋予国会对先进芯片出口的监管权，对企业提出追踪芯片流向的新要求以打击走私，并要求美国盟友进一步限制销售芯片制造设备。 该法案将施压美国盟友限制先进芯片制造设备的销售和维修。 具体来看，将影响荷兰 光刻机 巨头 阿斯麦 （ASML），这家欧洲市值最高的公司，包括 阿斯麦 （ASML）的浸没式深紫外光刻设备，以及美国的另一亲密盟友日本的芯片设备制造商。 法案条款纳入了《 人工智能 监督法案》(AI",
+     "source": "东方财富资讯",
+     "zh": "美国众议院通过芯片出口管制法案 已送交特朗普"
     },
     {
      "title": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -2304,6 +2320,14 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Pfizer, Enanta settle patent disputes over COVID treatment Paxlovid"
+    },
+    {
+     "title": "芯片巨头“补链”潮 长鑫多笔投资延伸产业链布局",
+     "link": "https://stock.eastmoney.com/news/11134,202612223960633712.html",
+     "pubDate": "Tue, 22 Dec 2026 07:17:41 +0800",
+     "summary": "国产 存储芯片 企业 长鑫科技 （688825） 近期密集出手，投资触角从存储制造延伸至下游算力设备、芯片设计和测试设备等领域。 进入12月， 长鑫科技 旗下投资平台长鑫芯越先后投资翱捷科技旗下翱捷创芯、 联讯仪器 （688808）旗下武汉联讯。同时，长鑫存储技术（香港）有限公司拟认购 中兴通讯 新发行的H股。 三笔投资落在不同细分领域： 中兴通讯 连接下游算力设备及终端应用，翱捷创芯涉及芯片设计和定制服务，武汉联讯则聚焦存储测试设备。投资方向从产品应用、芯片方案延伸至制造配套，显示出 长鑫科技 正在通过资本手段拓展与产业链上下游企业的联系。 将视野放至全球，芯片巨头向产业链上下游延伸的动作也",
+     "source": "东方财富资讯",
+     "zh": "芯片巨头“补链”潮 长鑫多笔投资延伸产业链布局"
     },
     {
      "title": "TC Energy plans C$5.8B expansion of Western Canadian gas pipelines over five years",
@@ -2432,30 +2456,6 @@ window.INDUSTRY_DATA = {
      "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
      "source": "CNBC",
      "zh": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout"
-    },
-    {
-     "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-     "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-     "pubDate": "Mon, 21 Dec 2026 22:07:00 GMT",
-     "summary": "The House approved an export-controls package after the Senate gave its OK over the weekend.",
-     "source": "MarketWatch",
-     "zh": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce."
-    },
-    {
-     "title": "12月22日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
-     "link": "https://finance.eastmoney.com/news/1345,202612223960604857.html",
-     "pubDate": "Tue, 22 Dec 2026 06:03:58 +0800",
-     "summary": "12月22日(星期二)，今日报刊头条主要内容精华如下： 中国证券报 香港证监会、港交所纷纷发声 事关网络安全 12月21日，香港证监会发文称，近期，经纪行及涉及虚拟资产相关业务的持牌机构， 网络安全 事故有所增加，涉及未经授权的证券交易、虚拟资产提取，以及交易系统和客户账户遭入侵等情况。香港证监会发出三份通函，旨在为业界提供监管指引，协助持牌机构加强 网络安全 管控、提升营运韧性，并保障客户资产及资料安全。 二六三澄清网络安全及抗量子密码业务：无相关在手订单 未开展量子科技业务 针对近期市场关注的 网络安全 、 量子科技 及抗量子密码等热点概念， 二六三 12月21日晚发布股票交易异常波动相关",
-     "source": "东方财富资讯",
-     "zh": "12月22日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
-    },
-    {
-     "title": "Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造",
-     "link": "https://wallstreetcn.com/articles/3788619",
-     "pubDate": "Tue, 22 Dec 2026 06:00:55 +0800",
-     "summary": "Anthropic年末推出两款重磅AI模型，在维持上一代定价的同时，大幅提升编程和视觉推理能力，并将AI的应用场景进一步拓展至实体产品设计与制造。 美东时间12月21日周一，Anthropic正式发布Claude Opus 5.6和Claude Sonnet 5.6。据公司公布的测试结果， Opus 5.6在编程、综合智能、法律及科研等多项测试中领先于OpenAI的GPT-6.3 Astra和谷歌的Gemini 4 Neon，甚至超越自家定位更高的Fable 5.2。 两款新模型均维持上一代API定价不变，Sonnet 5.6更是直接成为Claude免费用户的默认模型。 与此同时，Anthro",
-     "source": "华尔街见闻",
-     "zh": "Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造"
     }
    ]
   },

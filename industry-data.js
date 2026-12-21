@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/22 05:52:12",
+ "generated_at": "2026/12/22 06:12:19",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+     "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+     "pubDate": "Mon, 21 Dec 2026 21:55:48 +0000",
+     "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+     "source": "TechCrunch AI",
+     "zh": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it"
+    },
     {
      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
@@ -80,14 +88,6 @@ window.INDUSTRY_DATA = {
      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
      "source": "TechCrunch AI",
      "zh": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model"
-    },
-    {
-     "title": "Proton takes on Google Translate with a privacy-focused translation service",
-     "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-     "pubDate": "Mon, 21 Dec 2026 17:42:29 +0000",
-     "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-     "source": "TechCrunch AI",
-     "zh": "Proton takes on Google Translate with a privacy-focused translation service"
     },
     {
      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
@@ -610,6 +610,22 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Kia takes its electric hatch to the dark side with the new Black Edition",
+     "link": "https://electrek.co/2026/12/21/kia-takes-electric-hatch-dark-side-new-black-edition/",
+     "pubDate": "Mon, 21 Dec 2026 21:52:36 +0000",
+     "summary": "Kia is taking its electric hatch to the dark side with two new blacked-out EV4 variants that turn up the attitude. more…",
+     "source": "Electrek",
+     "zh": "Kia takes its electric hatch to the dark side with the new Black Edition"
+    },
+    {
+     "title": "Slate Wants To Sell EVs To The U.S. Military: Report",
+     "link": "https://insideevs.com/news/819632/slate-pentagon-sell-ev-trucks/",
+     "pubDate": "Mon, 21 Dec 2026 21:52:29 +0000",
+     "summary": "The EV startup could be looking to break into federal fleet sales.",
+     "source": "InsideEVs",
+     "zh": "Slate Wants To Sell EVs To The U.S. Military: Report"
+    },
+    {
      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
      "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
      "pubDate": "Mon, 21 Dec 2026 21:31:09 +0000",
@@ -682,14 +698,6 @@ window.INDUSTRY_DATA = {
      "zh": "Son’s illegal electric motorbike landed his California father in felony charges"
     },
     {
-     "title": "Kia’s electric vans are about to get even smarter",
-     "link": "https://electrek.co/2026/12/21/kias-electric-vans-smarter/",
-     "pubDate": "Mon, 21 Dec 2026 16:49:47 +0000",
-     "summary": "Kia has a much bigger plan for its electric vans that goes beyond hauling people or packages. more…",
-     "source": "Electrek",
-     "zh": "Kia’s electric vans are about to get even smarter"
-    },
-    {
      "title": "I Drove The Wildest Mercedes EV On An F1 Track. It Was Absolute Madness",
      "link": "https://insideevs.com/reviews/819464/mercedes-amg-gt-electric-review/",
      "pubDate": "Mon, 21 Dec 2026 16:00:00 +0000",
@@ -704,14 +712,6 @@ window.INDUSTRY_DATA = {
      "summary": "Not all auction builds end up costing less than a working car that you can buy from a dealer lot.",
      "source": "InsideEVs",
      "zh": "This $3,900 Polestar 2 Looked Like A Bargain. Then The Repairs Started"
-    },
-    {
-     "title": "Volvo Is Selling Most Of Its Newly Upgraded European EV Plant To Geely",
-     "link": "https://insideevs.com/news/819552/volvo-sells-belgium-plant-geely/",
-     "pubDate": "Mon, 21 Dec 2026 12:47:11 +0000",
-     "summary": "The Swedish automaker plans to sell 75% of its Belgian factory less than two years after it started building the electric EX30.",
-     "source": "InsideEVs",
-     "zh": "Volvo Is Selling Most Of Its Newly Upgraded European EV Plant To Geely"
     },
     {
      "title": "BYD's Denza Z to launch on December 29 after setting Nürburgring EV lap record",
@@ -810,6 +810,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "BAAJA Cuts Federal Red Tape, but Solar's Real Bottleneck Is Local",
+     "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/BAAJA-Cuts-Federal-Red-Tape-but-Solars-Real-Bottleneck-Is-Local.html",
+     "pubDate": "Mon, 21 Dec 2026 16:00:00 -0600",
+     "summary": "The United States just passed the most sweeping energy policy reform in decades, with major implications for the nation’s soaring solar industry. While the Bipartisan American Affordability and Jobs Act (BAAJA) is aimed at cutting away the red tape and improving connectivity times for energy project",
+     "source": "OilPrice",
+     "zh": "BAAJA Cuts Federal Red Tape, but Solar's Real Bottleneck Is Local"
+    },
+    {
      "title": "Big Oil Resists Spending Spree Despite Record 2026 Windfall",
      "link": "https://oilprice.com/Energy/Crude-Oil/Big-Oil-Resists-Spending-Spree-Despite-Record-2026-Windfall.html",
      "pubDate": "Mon, 21 Dec 2026 15:00:00 -0600",
@@ -872,14 +880,6 @@ window.INDUSTRY_DATA = {
      "summary": "A 1-million-barrel cargo of Brazilian government crude from the Bacalhau field is scheduled to load Jan. 28–29. It is the first government cargo from the 220,000-bpd field since output was halted on Nov. 18 after an incident damaged equipment aboard its floating production vessel. Equinor has given ",
      "source": "OilPrice",
      "zh": "ExxonMobil Wins Brazil's First Bacalhau Cargo Since Shutdown"
-    },
-    {
-     "title": "Why Colombia Cannot Bomb Its Way Out of the Cocaine Crisis",
-     "link": "https://oilprice.com/Geopolitics/South-America/Why-Colombia-Cannot-Bomb-Its-Way-Out-of-the-Cocaine-Crisis.html",
-     "pubDate": "Mon, 21 Dec 2026 12:00:00 -0600",
-     "summary": "From the security of Colombia’s presidential palace, hard-right President Abelardo de la Espriella is preparing a fresh military offensive against the country’s illegal armed groups. But unless the playbook is rewritten, his strategy, which eerily resembles early U.S. intervention in Southeast Asia,",
-     "source": "OilPrice",
-     "zh": "Why Colombia Cannot Bomb Its Way Out of the Cocaine Crisis"
     },
     {
      "title": "New York plug-in solar bill blocked by last-minute veto",
@@ -1258,12 +1258,12 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
-     "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-     "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-     "pubDate": "Mon, 21 Dec 2026 21:27:20 +0000",
-     "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, a",
-     "source": "NASA",
-     "zh": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers"
+     "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
+     "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+     "pubDate": "Mon, 21 Dec 2026 21:48:39 +0000",
+     "summary": "For the first time in nearly two years, SpaceX has recovered the first stage of its Starship megarocket —and it has a chance to complete a historic double-catch tomorrow (Dec. 22).",
+     "source": "Space.com",
+     "zh": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)"
     },
     {
      "title": "'Aliens' and 'The Terminator' actor Lance Henriksen has died at 86",
@@ -1274,44 +1274,12 @@ window.INDUSTRY_DATA = {
      "zh": "'Aliens' and 'The Terminator' actor Lance Henriksen has died at 86"
     },
     {
-     "title": "NASA Looks Ahead to Moon Base Mission Control",
-     "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-     "pubDate": "Mon, 21 Dec 2026 21:05:16 +0000",
-     "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
-     "source": "NASA",
-     "zh": "NASA Looks Ahead to Moon Base Mission Control"
-    },
-    {
-     "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-     "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-     "pubDate": "Mon, 21 Dec 2026 20:28:21 +0000",
-     "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-     "source": "NASA",
-     "zh": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel"
-    },
-    {
-     "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
-     "link": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
-     "pubDate": "Mon, 21 Dec 2026 20:25:40 +0000",
-     "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of",
-     "source": "NASA",
-     "zh": "2026: The Year of Extraordinary Science – Let’s Take a Look Back"
-    },
-    {
      "title": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026",
      "pubDate": "Mon, 21 Dec 2026 19:59:48 +0000",
      "summary": "On Dec. 21, 1968, NASA's Apollo 8 mission launched three astronauts to the moon and back. Here's why it mattered.",
      "source": "Space.com",
      "zh": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight"
-    },
-    {
-     "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-     "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-     "pubDate": "Mon, 21 Dec 2026 19:56:24 +0000",
-     "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. Spac",
-     "source": "NASA",
-     "zh": "SpaceX Super Heavy Booster Heads to Launch Pad"
     },
     {
      "title": "Brace yourself for two trippy new 'Neuromancer' teaser trailers (video)",
@@ -1330,28 +1298,12 @@ window.INDUSTRY_DATA = {
      "zh": "What's the real story behind the infamous 'Face on Mars'?"
     },
     {
-     "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-     "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-     "pubDate": "Mon, 21 Dec 2026 16:36:57 +0000",
-     "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tank",
-     "source": "NASA",
-     "zh": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape"
-    },
-    {
      "title": "Hubble watches a star explode | Space photo of the day for Dec. 21, 2026",
      "link": "https://www.space.com/astronomy/hubble-space-telescope/hubble-watches-a-star-explode-space-photo-of-the-day-for-dec-21-2026",
      "pubDate": "Mon, 21 Dec 2026 15:00:00 +0000",
      "summary": "A Hubble Space Telescope image of the supernova 2023ONO inside of the galaxy ESO 480-G11.",
      "source": "Space.com",
      "zh": "Hubble watches a star explode | Space photo of the day for Dec. 21, 2026"
-    },
-    {
-     "title": "Watch the 1st epic trailer for 'Einstein's Incredible Universe' (exclusive)",
-     "link": "https://www.space.com/entertainment/space-movies-shows/watch-the-1st-epic-trailer-for-einsteins-incredible-universe-exclusive",
-     "pubDate": "Mon, 21 Dec 2026 14:00:00 +0000",
-     "summary": "Keegan-Michael Key narrates a journey across time and space to explore the incredible mind of Albert Einstein.",
-     "source": "Space.com",
-     "zh": "Watch the 1st epic trailer for 'Einstein's Incredible Universe' (exclusive)"
     },
     {
      "title": "2026 Wrapped: Orbital Data Centers",
@@ -1496,6 +1448,54 @@ window.INDUSTRY_DATA = {
      "summary": "Lore Space is challenging the notion that planetary exploration can’t be a commercial business. The post Lore Space Raises $10M Pre-Seed for 2028 Mars Mission appeared first on Payload .",
      "source": "Payload",
      "zh": "Lore Space Raises $10M Pre-Seed for 2028 Mars Mission"
+    },
+    {
+     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
+     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
+    },
+    {
+     "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+     "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
+     "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
+     "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […] The post MVPCU: The Game-Changing Centra",
+     "source": "SpaceNews",
+     "zh": "MVPCU: The Game-Changing Centralized Power Conditioning Unit"
+    },
+    {
+     "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+     "link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+     "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
+     "source": "SpaceNews",
+     "zh": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities"
+    },
+    {
+     "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
+     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+     "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
+    },
+    {
+     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
+     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
+     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
+    },
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "pubDate": "Mon, 14 Dec 2026 22:58:33 +0000",
+     "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week"
     }
    ]
   },
@@ -1714,6 +1714,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval (Justin Papp/CNBC)",
+     "link": "https://www.techmeme.com/261221/p42#a261221p42",
+     "pubDate": "Mon, 21 Dec 2026 17:00:01 -0500",
+     "summary": "Justin Papp / CNBC : House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval &nbsp; &mdash;&nbsp; The House on Monday sent a package of export control proposals aimed at limiting China's access to a",
+     "source": "Techmeme",
+     "zh": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval (Justin Papp/CNBC)"
+    },
+    {
+     "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+     "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+     "pubDate": "Mon, 21 Dec 2026 21:52:38 +0000",
+     "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+     "source": "WIRED",
+     "zh": "Congress Just Took the AI Chip War Against China Into Its Own Hands"
+    },
+    {
      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
      "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
      "pubDate": "Mon, 21 Dec 2026 21:46:02 +0000",
@@ -1765,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "Starship Flight 16",
      "link": "https://www.spacex.com/launches/starship-flight-16",
      "pubDate": "Mon, 21 Dec 2026 21:10:34 +0000",
-     "summary": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 32 # Comments: 4",
+     "summary": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 92 # Comments: 27",
      "source": "Hacker News",
      "zh": "Starship Flight 16"
     },
@@ -1781,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Tell HN: Google Search syndication hearing is on live now",
      "link": "https://news.ycombinator.com/item?id=50997356",
      "pubDate": "Mon, 21 Dec 2026 21:03:46 +0000",
-     "summary": "Started at 2pm (ET). Still happening. Dial: 833-990-9400 Meeting ID: 707542903 https://www.dcd.uscourts.gov/public-access-teleconference-information Comments URL: https://news.ycombinator.com/item?id=50997356 Points: 8 # Comments: 1",
+     "summary": "Started at 2pm (ET). Still happening. Dial: 833-990-9400 Meeting ID: 707542903 https://www.dcd.uscourts.gov/public-access-teleconference-information Comments URL: https://news.ycombinator.com/item?id=50997356 Points: 19 # Comments: 5",
      "source": "Hacker News",
      "zh": "Tell HN: Google Search syndication hearing is on live now"
     },
@@ -1797,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "Portugal's largest bank shuts website and app after cyberattack",
      "link": "https://www.cgd.pt/",
      "pubDate": "Mon, 21 Dec 2026 20:57:27 +0000",
-     "summary": "Article URL: https://www.cgd.pt/ Comments URL: https://news.ycombinator.com/item?id=50997270 Points: 19 # Comments: 1",
+     "summary": "Article URL: https://www.cgd.pt/ Comments URL: https://news.ycombinator.com/item?id=50997270 Points: 60 # Comments: 19",
      "source": "Hacker News",
      "zh": "Portugal's largest bank shuts website and app after cyberattack"
     },
@@ -1805,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "macOS Golden Gate 27.3.1 Released",
      "link": "https://support.apple.com/en-us/150285",
      "pubDate": "Mon, 21 Dec 2026 20:56:46 +0000",
-     "summary": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 11 # Comments: 1",
+     "summary": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 28 # Comments: 9",
      "source": "Hacker News",
      "zh": "macOS Golden Gate 27.3.1 Released"
     },
@@ -1821,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "Don't cancel your subscriptions, open-source your traces",
      "link": "https://www.jonat.li/writing/share-your-traces",
      "pubDate": "Mon, 21 Dec 2026 20:45:25 +0000",
-     "summary": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 121 # Comments: 27",
+     "summary": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 220 # Comments: 61",
      "source": "Hacker News",
      "zh": "Don't cancel your subscriptions, open-source your traces"
     },
@@ -1829,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "GNM – Google's new open-source 3D digital human head engine",
      "link": "https://google.github.io/GNM/",
      "pubDate": "Mon, 21 Dec 2026 20:41:55 +0000",
-     "summary": "Article URL: https://google.github.io/GNM/ Comments URL: https://news.ycombinator.com/item?id=50997015 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://google.github.io/GNM/ Comments URL: https://news.ycombinator.com/item?id=50997015 Points: 16 # Comments: 3",
      "source": "Hacker News",
      "zh": "GNM – Google's new open-source 3D digital human head engine"
     },
@@ -1864,14 +1880,6 @@ window.INDUSTRY_DATA = {
      "summary": "Claude : Anthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset &nbsp; &mdash;&nbsp; From December 21, 2026 at 11am PT to January 3, 2027 at 4pm PT, your usage goes twice as far on Pro, Max, Ultra,",
      "source": "Techmeme",
      "zh": "Anthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset (Claude)"
-    },
-    {
-     "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, calling them \"much more intelligent\" for coding, analysis, and design, priced the same as their predecessors (Anthropic)",
-     "link": "https://www.techmeme.com/261221/p36#a261221p36",
-     "pubDate": "Mon, 21 Dec 2026 14:47:26 -0500",
-     "summary": "Anthropic : Anthropic releases Claude Opus 5.6 and Sonnet 5.6, calling them &ldquo;much more intelligent&rdquo; for coding, analysis, and design, priced the same as their predecessors &nbsp; &mdash;&nbsp; We're launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis,",
-     "source": "Techmeme",
-     "zh": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, calling them \"much more intelligent\" for coding, analysis, and design, priced the same as their predecessors (Anthropic)"
     },
     {
      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
@@ -1944,14 +1952,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 智东西 ，作者：王涵，编辑：李水青，原文标题：《美团王兴，杀入个人智能体！首发AI钱包》 美团再造“美团”。 智东西12月21日报道，今天，美团升级版AI助理“小美”上线，基于全新Personal Agent（个人智能体）架构，新增持续记忆、主动感知等能力。 小美最早于2025年9月在开启邀测，可以说是大厂推出的首批生活类AI Agent应用，可以一句话点外卖、筛选门店、订酒店、安排日程，一度出现“一码难求”的情况。（我让美团的小美给我做了半天助理） 时隔一年多，小美此次更新了实时语音通话、AI钱包、计划动态调整、异地自动识别、定时任务与多线程并行等功能。 智东西第一时间",
      "source": "虎嗅",
      "zh": "美团王兴，杀入个人智能体，首发AI钱包"
-    },
-    {
-     "title": "苹果CEO坐不住了？开出百万年薪抢人",
-     "link": "https://www.huxiu.com/article/4915547.html?f=rss",
-     "pubDate": "Tue, 22 Dec 2026 02:38:05 +0800",
-     "summary": "本文来自微信公众号： 智东西 ，作者：孙小雯，编辑：云鹏 工作范围横跨大模型后训练、端侧推理优化。 智东西12月21日消息，12月19日，苹果在官网挂出新岗位，开出最高22.53万美元（约合人民币157万元）的基本年薪，为Siri智能体招募机器学习工程师，负责训练大模型自主推理、执行任务，并优化模型使其能在手机等设备上高效运行。 ▲苹果Siri智能体建模工程师招聘公告（图源：苹果） 据苹果招聘公告，该岗位要求候选人具备“顶尖软件工程能力”，工作范围横跨大模型后训练和端侧推理优化，从训练数据构建、模型训练与微调、模型评测，到整个系统的架构设计均有涉及。 不过，智东西对比发现，苹果此次为智能体研发",
-     "source": "虎嗅",
-     "zh": "苹果CEO坐不住了？开出百万年薪抢人"
     }
    ]
   },
@@ -1961,6 +1961,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "This hidden Safari setting is a must for anyone who uses profiles",
+     "link": "https://9to5mac.com/2026/12/21/this-hidden-safari-setting-is-a-must-for-anyone-who-uses-profiles/",
+     "pubDate": "Mon, 21 Dec 2026 22:08:13 +0000",
+     "summary": "If you use Safari profiles to keep your personal and work browsing history and sessions separate, there’s a little-known setting that lets you automatically open links from other apps in the Safari profile of your choice. Here’s how it works. more…",
+     "source": "9to5Mac",
+     "zh": "This hidden Safari setting is a must for anyone who uses profiles"
+    },
+    {
+     "title": "HP is nerfing battery life on some Chromebooks as it screens hardware for a dangerous flaw",
+     "link": "https://www.androidauthority.com/hp-chromebook-battery-fire-3748943/",
+     "pubDate": "Mon, 21 Dec 2026 22:06:55 +0000",
+     "summary": "Possibly impacted Chromebooks need to be physically checked for a manufacturing defect.",
+     "source": "Android Authority",
+     "zh": "HP is nerfing battery life on some Chromebooks as it screens hardware for a dangerous flaw"
+    },
     {
      "title": "Back up your Arc browser data now before tomorrow’s shutdown locks you out",
      "link": "https://www.androidauthority.com/arc-browser-shutdown-export-data-3748913/",
@@ -2072,22 +2088,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Gemini vulnerability revealed chat titles and enabled pseudonymous activity tracking.",
      "source": "Android Authority",
      "zh": "Google fixes Gemini privacy flaw that could have exposed your chat titles to anyone watching"
-    },
-    {
-     "title": "Apple asks court to pause discovery in OpenAI’s countersuit",
-     "link": "https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit/",
-     "pubDate": "Mon, 21 Dec 2026 19:58:25 +0000",
-     "summary": "In addition to asking the court to dismiss OpenAI’s counterclaims in its own trade secret theft lawsuit, Apple has filed a separate motion asking the court to pause discovery related to those counterclaims. Here are the details. more…",
-     "source": "9to5Mac",
-     "zh": "Apple asks court to pause discovery in OpenAI’s countersuit"
-    },
-    {
-     "title": "Some Samsung Galaxy phones are randomly playing music, and users can’t figure out why",
-     "link": "https://www.androidauthority.com/samsung-galaxy-random-music-playback-3748863/",
-     "pubDate": "Mon, 21 Dec 2026 19:54:17 +0000",
-     "summary": "Even restarting offers only temporary relief.",
-     "source": "Android Authority",
-     "zh": "Some Samsung Galaxy phones are randomly playing music, and users can’t figure out why"
     },
     {
      "title": "AT&T will pay out millions of dollars following two massive data breaches",
@@ -2210,76 +2210,140 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "First Internet Bancorp declares $0.06 dividend",
-     "link": "https://seekingalpha.com/news/4685517-first-internet-bancorp-declares-0_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 16:46:44 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "First Internet Bancorp declares $0.06 dividend"
+     "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+     "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+     "pubDate": "Mon, 21 Dec 2026 22:08:11 GMT",
+     "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+     "source": "CNBC",
+     "zh": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout"
     },
     {
-     "title": "Pathfinder declares $0.10 dividend",
-     "link": "https://seekingalpha.com/news/4685514-pathfinder-declares-0_10-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 16:46:05 -0500",
+     "title": "Largo Physical Vanadium names Alonso Checa Gomez Sanchez co-CEO",
+     "link": "https://seekingalpha.com/news/4685532-largo-physical-vanadium-names-alonso-checa-gomez-sanchez-co-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 17:07:29 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Pathfinder declares $0.10 dividend"
+     "zh": "Largo Physical Vanadium names Alonso Checa Gomez Sanchez co-CEO"
     },
     {
-     "title": "First Trust Intermediate Duration Preferred & Inc declares $0.1375 dividend",
-     "link": "https://seekingalpha.com/news/4685513-first-trust-intermediate-duration-preferred-and-inc-declares-0_1375-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 16:45:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "First Trust Intermediate Duration Preferred & Inc declares $0.1375 dividend"
+     "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+     "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+     "pubDate": "Mon, 21 Dec 2026 22:07:00 GMT",
+     "summary": "The House approved an export-controls package after the Senate gave its OK over the weekend.",
+     "source": "MarketWatch",
+     "zh": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce."
     },
     {
-     "title": "AIB Data Centers appoints Danion Fielding as CFO",
-     "link": "https://seekingalpha.com/news/4685511-aib-data-centers-appoints-danion-fielding-as-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 16:42:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "AIB Data Centers appoints Danion Fielding as CFO"
+     "title": "Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造",
+     "link": "https://wallstreetcn.com/articles/3788619",
+     "pubDate": "Tue, 22 Dec 2026 06:00:55 +0800",
+     "summary": "Anthropic年末推出两款重磅AI模型，在维持上一代定价的同时，大幅提升编程和视觉推理能力，并将AI的应用场景进一步拓展至实体产品设计与制造。 美东时间12月21日周一，Anthropic正式发布Claude Opus 5.6和Claude Sonnet 5.6。据公司公布的测试结果， Opus 5.6在编程、综合智能、法律及科研等多项测试中领先于OpenAI的GPT-6.3 Astra和谷歌的Gemini 4 Neon，甚至超越自家定位更高的Fable 5.2。 两款新模型均维持上一代API定价不变，Sonnet 5.6更是直接成为Claude免费用户的默认模型。 与此同时，Anthro",
+     "source": "华尔街见闻",
+     "zh": "Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造"
     },
     {
-     "title": "WTI原油期货结算价为每桶81.94美元，上涨0.85%",
-     "link": "https://finance.eastmoney.com/news/11233,202612223960610889.html",
-     "pubDate": "Tue, 22 Dec 2026 05:41:16 +0800",
-     "summary": "当地时间12月21日，WTI原油 期货 结算价为每桶81.94美元，上涨0.69美元，涨幅0.85%。布伦特原油 期货 结算价为每桶90.61美元，上涨0.59美元，涨幅0.66%。 （文章来源：每日经济新闻）",
+     "title": "周一（12月21日）纽约尾盘，现货黄金跌1.06%",
+     "link": "https://finance.eastmoney.com/news/1351,202612223960612039.html",
+     "pubDate": "Tue, 22 Dec 2026 05:56:57 +0800",
+     "summary": "周一（12月21日）纽约尾盘，现货 黄金 跌1.06%，报3619.04美元/盎司，整体持续走低、北京时间09:00曾涨至3690.15美元刷新日高。现货 白银 跌1.91%，报42.0580美元/盎司。COMEX 铜 期货 涨0.84%，报5.4960美元/磅。 （文章来源： 东方财富 (国际)快讯）",
      "source": "东方财富股票",
-     "zh": "WTI原油期货结算价为每桶81.94美元，上涨0.85%"
+     "zh": "周一（12月21日）纽约尾盘，现货黄金跌1.06%"
     },
     {
-     "title": "OpenAI将在Daybreak中推出两款模型GPT-6.2 Cyber和Cyber-Critical",
-     "link": "https://finance.eastmoney.com/news/1416,202612223960610762.html",
-     "pubDate": "Tue, 22 Dec 2026 05:41:16 +0800",
-     "summary": "当地时间12月21日消息，OpenAI将在Daybreak中推出两款模型GPT-6.2 Cyber和Cyber-Critical。OpenAI表示，GPT-6.2 Cyber是其最强模型，用于发现漏洞利用、修补相关缺陷，并对其自身补丁的稳健性进行红队测试。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "OpenAI将在Daybreak中推出两款模型GPT-6.2 Cyber和Cyber-Critical"
-    },
-    {
-     "title": "Powerfleet backs off 9% after hours as CEO announces departure",
-     "link": "https://seekingalpha.com/news/4685512-powerfleet-backs-off-9-percent-after-hours-as-ceo-announces-departure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 16:40:59 -0500",
+     "title": "Invesco S&P 500 Pure Growth ETF declares quarterly distribution of $0.0050",
+     "link": "https://seekingalpha.com/news/4685530-invesco-sp-500-pure-growth-etf-declares-quarterly-distribution-of-00050?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 16:56:55 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Powerfleet backs off 9% after hours as CEO announces departure"
+     "zh": "Invesco S&P 500 Pure Growth ETF declares quarterly distribution of $0.0050"
     },
     {
-     "title": "摩根大通：AI芯片融资将成为2027年信贷市场面临的核心挑战",
-     "link": "https://finance.eastmoney.com/news/1351,202612223960610942.html",
-     "pubDate": "Tue, 22 Dec 2026 05:40:58 +0800",
-     "summary": "摩根大通 表示，如何寻找新的融资方式，以满足 AI芯片 所需的巨额资本支出，将很可能成为明年投资级信贷市场面临的最大挑战。该行表示，AI相关投资级债券发行规模预计将从2026年的近3000亿美元升至明年的4500亿美元，其中GPU融资将贡献相当大一部分增量。 摩根大通 投资级融资业务主管塞维迪亚表示：“进入2027年，最大的问题将是市场能否消化如此庞大的融资规模。”该行指出，巨额融资需求将考验投资者购买相对短期债券的意愿，并促使华尔街继续探索新的融资结构，以满足相关融资需求。塞维迪亚表示：“许多此类融资的运作模式，都建立在 银行 资本能够迅速重新流入资本市场这一基础之上。关键在于观察2027年",
-     "source": "东方财富股票",
-     "zh": "摩根大通：AI芯片融资将成为2027年信贷市场面临的核心挑战"
+     "title": "Incoming Senate Commerce chair raises concerns over Union Pacific, Norfolk Southern merger",
+     "link": "https://seekingalpha.com/news/4685506-incoming-senate-commerce-chair-raises-concerns-over-union-pacific-norfolk-southern-merger?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 16:56:40 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Incoming Senate Commerce chair raises concerns over Union Pacific, Norfolk Southern merger"
     },
     {
-     "title": "SpaceX 总裁兼首席运营官格温妮·肖特韦尔计划于12月21日出售123970股股票",
-     "link": "https://finance.eastmoney.com/news/1351,202612223960610681.html",
-     "pubDate": "Tue, 22 Dec 2026 05:40:24 +0800",
-     "summary": "文件披露： SpaceX 总裁兼首席运营官格温妮·肖特韦尔计划于12月21日出售123970股股票，总市值1910万美元。 （文章来源：新浪财经快讯）",
+     "title": "Invesco S&P 500 Momentum ETF declares quarterly distribution of $0.2749",
+     "link": "https://seekingalpha.com/news/4685529-invesco-sp-500-momentum-etf-declares-quarterly-distribution-of-02749?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 16:56:12 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Invesco S&P 500 Momentum ETF declares quarterly distribution of $0.2749"
+    },
+    {
+     "title": "Unifi refinances $80M asset-based credit facility",
+     "link": "https://seekingalpha.com/news/4685516-unifi-refinances-80m-asset-based-credit-facility?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 16:56:01 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Unifi refinances $80M asset-based credit facility"
+    },
+    {
+     "title": "欧盟委员会：欧盟将继续反对任何会损害欧盟及其成员国的《MATCH法案》实施",
+     "link": "https://finance.eastmoney.com/news/1351,202612223960611628.html",
+     "pubDate": "Tue, 22 Dec 2026 05:55:56 +0800",
+     "summary": "欧盟委员会：欧盟将继续反对任何会损害欧盟及其成员国的《MATCH法案》实施。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
-     "zh": "SpaceX 总裁兼首席运营官格温妮·肖特韦尔计划于12月21日出售123970股股票"
+     "zh": "欧盟委员会：欧盟将继续反对任何会损害欧盟及其成员国的《MATCH法案》实施"
+    },
+    {
+     "title": "Invesco S&P 500 High Beta ETF declares quarterly distribution of $0.1256",
+     "link": "https://seekingalpha.com/news/4685528-invesco-sp-500-high-beta-etf-declares-quarterly-distribution-of-01256?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 16:55:26 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Invesco S&P 500 High Beta ETF declares quarterly distribution of $0.1256"
+    },
+    {
+     "title": "国内商品期货夜盘收盘，沪银主力合约跌1.93%",
+     "link": "https://finance.eastmoney.com/news/11233,202612223960611861.html",
+     "pubDate": "Tue, 22 Dec 2026 05:53:35 +0800",
+     "summary": "每经AI快讯，12月22日，国内商品 期货 夜盘收盘，原油主力合约下跌1.15%报577.9元/桶； 贵金属 方面，沪金主力合约下跌0.82%报783.84元/克，沪银主力合约下跌1.93%报10041元/千克。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "国内商品期货夜盘收盘，沪银主力合约跌1.93%"
+    },
+    {
+     "title": "欧盟委员会：欧盟重申，在出口管制方面开展多边合作是应对相关风险最适当、最有效的方式",
+     "link": "https://finance.eastmoney.com/news/1351,202612223960611533.html",
+     "pubDate": "Tue, 22 Dec 2026 05:52:13 +0800",
+     "summary": "欧盟委员会：欧盟重申，在出口管制方面开展多边合作是应对相关风险最适当、最有效的方式。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "欧盟委员会：欧盟重申，在出口管制方面开展多边合作是应对相关风险最适当、最有效的方式"
+    },
+    {
+     "title": "欧盟委员会：欧盟对美国国会通过《MATCH法案》表示遗憾",
+     "link": "https://finance.eastmoney.com/news/1351,202612223960611450.html",
+     "pubDate": "Tue, 22 Dec 2026 05:52:12 +0800",
+     "summary": "欧盟委员会：欧盟对美国国会通过《MATCH法案》表示遗憾。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "欧盟委员会：欧盟对美国国会通过《MATCH法案》表示遗憾"
+    },
+    {
+     "title": "南财法治通 | “绿色搭子群”名不副实 付费进群暗藏多重风险",
+     "link": "http://www.eeo.com.cn/2026/1222/1134684.shtml",
+     "pubDate": "Tue, 22 Dec 2026 05:52:10 +0800",
+     "summary": "南都调查发现，部分号称“纯绿色”的付费搭子群广告，实际充斥擦边、涉违规服务信息。平台借付费进群派单牟利，还试图以不接触现场推卸责任。律师指出，平台属中介化运营，涉嫌虚假宣传，情节严重或将触犯刑事犯罪。",
+     "source": "经济观察网",
+     "zh": "南财法治通 | “绿色搭子群”名不副实 付费进群暗藏多重风险"
+    },
+    {
+     "title": "美股ETF追踪 | 卫星直连概念爆发 2倍做多ASTS ETF涨超37%",
+     "link": "https://stock.eastmoney.com/news/1768,202612223960611371.html",
+     "pubDate": "Tue, 22 Dec 2026 05:47:56 +0800",
+     "summary": "周一美股三大指数集体收涨，道琼斯指数涨0.45%， 纳斯达克 综合 指数涨0.52%，标普500指数涨0.66%。大型科技股多数上涨，谷歌涨2.72%， 亚马逊 涨1.98%， 微软 涨1.46%，Meta涨1.41%， 苹果 涨1.26%， 英伟达 微涨0.16%， 特斯拉 跌0.46%。 能源方面，中东地缘风险升温、霍尔木兹海峡油轮遇袭事件增多，推升国际油价连日大涨，能源板块与油气类ETF普遍走强。 贵金属 方面，美元走强使金银承压回落，做空金银的杠杆ETF逆势上涨。 半导体 板块则相对疲弱，费城 半导体 指数下跌，拖累相关杠杆ETF走低。 美股ETF升幅榜Top5 太空概念股AST Sp",
+     "source": "东方财富股票",
+     "zh": "美股ETF追踪 | 卫星直连概念爆发 2倍做多ASTS ETF涨超37%"
+    },
+    {
+     "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+     "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+     "pubDate": "Mon, 21 Dec 2026 21:47:00 GMT",
+     "summary": "Anthropic’s stock pares losses but still ends lower on its first day in the Nasdaq-100.",
+     "source": "MarketWatch",
+     "zh": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone"
     },
     {
      "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
@@ -2290,36 +2354,12 @@ window.INDUSTRY_DATA = {
      "zh": "US lawmakers vote for sweeping controls on AI chip exports to China"
     },
     {
-     "title": "Tocvan upsizes private placement to $4.2M",
-     "link": "https://seekingalpha.com/news/4685510-tocvan-upsizes-private-placement-to-4_2m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 16:39:18 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Tocvan upsizes private placement to $4.2M"
-    },
-    {
-     "title": "SpaceX申报文件显示：总裁兼首席运营官格温·肖特韦尔计划于12月21日出售123,970股 总市值1,910万美元",
-     "link": "https://finance.eastmoney.com/news/1416,202612223960610429.html",
-     "pubDate": "Tue, 22 Dec 2026 05:37:40 +0800",
-     "summary": "SpaceX 申报文件显示，总裁兼首席运营官格温·肖特韦尔计划于12月21日出售123,970股，总市值1,910万美元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "SpaceX申报文件显示：总裁兼首席运营官格温·肖特韦尔计划于12月21日出售123,970股 总市值1,910万美元"
-    },
-    {
-     "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-     "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-     "pubDate": "Mon, 21 Dec 2026 21:37:21 GMT",
-     "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
-     "source": "CNBC",
-     "zh": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout"
-    },
-    {
-     "title": "美国众议院通过芯片出口管制法案，并送交特朗普",
-     "link": "https://finance.eastmoney.com/news/1351,202612223960610286.html",
-     "pubDate": "Tue, 22 Dec 2026 05:35:13 +0800",
-     "summary": "美国众议院通过芯片出口管制法案，并送交特朗普。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国众议院通过芯片出口管制法案，并送交特朗普"
+     "title": "民主党称AI监管将成下届国会优先议题，舒默、沃伦要求严审英伟达收购Hugging Face",
+     "link": "https://wallstreetcn.com/articles/3788620",
+     "pubDate": "Tue, 22 Dec 2026 05:38:59 +0800",
+     "summary": "包括查克·舒默和伊丽莎白·沃伦在内的四位美国民主党参议员联名致信美国司法部，敦促其对英伟达收购Hugging Face的交易展开严格审查，并 要求在发现违反反垄断法的情况下阻止该交易。 12月21日，据参议员办公室发布的新闻稿， 联名致信的四位议员包括伊丽莎白·沃伦、即将出任参议院多数党领袖的查克·舒默、玛丽亚·坎特韦尔和亚当·希夫。 他们在信中警告称， 英伟达若收购这一开源人工智能核心平台，将掌控竞争对手所依赖的关键基础设施，从而使其能够优待自身软硬件产品并打压对手。 随后舒默在社媒上转发相关报道时强调： 英伟达的领导层已多次证明，他们不可信任。美国政府不应批准任何违反反垄断法、让黄仁勋拥有",
+     "source": "华尔街见闻",
+     "zh": "民主党称AI监管将成下届国会优先议题，舒默、沃伦要求严审英伟达收购Hugging Face"
     },
     {
      "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
@@ -2378,20 +2418,20 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX shares hit Trump Accounts on Monday, earlier than expected"
     },
     {
-     "title": "民主党未掌权先发力！舒默、沃伦联名致信司法部：严审英伟达收购Hugging Face",
-     "link": "https://wallstreetcn.com/articles/3788620",
-     "pubDate": "Tue, 22 Dec 2026 05:04:16 +0800",
-     "summary": "包括查克·舒默和伊丽莎白·沃伦在内的四位美国民主党参议员联名致信美国司法部，敦促其对英伟达收购Hugging Face的交易展开严格审查，并 要求在发现违反反垄断法的情况下阻止该交易。 12月21日，据参议员办公室发布的新闻稿， 联名致信的四位议员包括伊丽莎白·沃伦、即将出任参议院多数党领袖的查克·舒默、玛丽亚·坎特韦尔和亚当·希夫。 他们在信中警告称， 英伟达若收购这一开源人工智能核心平台，将掌控竞争对手所依赖的关键基础设施，从而使其能够优待自身软硬件产品并打压对手。 随着民主党在中期选举后即将接管参议院，这一提前发力的政治动作让这笔科技并购案面临的监管压力进一步升级。 面对不断升温的垄断质",
-     "source": "华尔街见闻",
-     "zh": "民主党未掌权先发力！舒默、沃伦联名致信司法部：严审英伟达收购Hugging Face"
-    },
-    {
      "title": "欧洲市场先嗨，特斯拉四季度交付要超预期?",
      "link": "https://wallstreetcn.com/articles/3788612",
      "pubDate": "Tue, 22 Dec 2026 05:02:56 +0800",
      "summary": "特斯拉第四季度交付有望超出市场预期，欧洲市场的强劲反弹成为重要支撑，但美国需求偏软、不同地区表现分化，意味着交付增长仍面临不确定性。 瑞银在最新报告中预计，特斯拉2026年第四季度全球交付量约为48.5万辆，同比增长16%，环比基本持平，高于Visible Alpha统计的47.7万辆市场一致预期约2%。瑞银维持特斯拉“中性”评级和430美元目标价。 欧洲市场是本季度交付增长的一大亮点。第四季度前两个月，欧洲八大市场特斯拉注册量同比增长77%，德国和法国分别增长267%和245%。 瑞银预计，欧洲全季度交付量约为9.5万至10万辆，同比增长约50%。 不过， 瑞银提醒，欧洲交付通常集中在季度最",
      "source": "华尔街见闻",
      "zh": "欧洲市场先嗨，特斯拉四季度交付要超预期?"
+    },
+    {
+     "title": "刚刚由空转多，五天后又清仓！“大空头”Burry卖出英伟达看涨期权",
+     "link": "https://wallstreetcn.com/articles/3788622",
+     "pubDate": "Tue, 22 Dec 2026 05:01:48 +0800",
+     "summary": "从清空看跌期权、转而买入长期看涨期权，到彻底退出英伟达交易，“大空头”Michael Burry两次披露仓位变动仅相隔五天。 美东时间12月21日周一，因成功预测2008年美国次贷危机而声名鹊起的投资者Michael Burry表示， 他已卖出英伟达看涨期权，目前不持有任何英伟达相关头寸。 就在12月16日，这位AI泡沫论的坚定支持者披露，已于12月15日晚间清空剩余的英伟达看跌期权， 并转而买入长期看涨期权 ，甚至将这笔交易形容为越来越像一笔“逆向价值投资”。 不过，Burry此前强调，买入英伟达看涨期权主要是为了对冲AI股票大幅反弹的风险。即便一度转向押注英伟达反弹，他对AI泡沫的判断也未",
+     "source": "华尔街见闻",
+     "zh": "刚刚由空转多，五天后又清仓！“大空头”Burry卖出英伟达看涨期权"
     },
     {
      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
@@ -2402,52 +2442,12 @@ window.INDUSTRY_DATA = {
      "zh": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect"
     },
     {
-     "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-     "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-     "pubDate": "Mon, 21 Dec 2026 20:57:21 GMT",
-     "summary": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
-     "source": "CNBC",
-     "zh": "Anthropic and OpenAI announce new models as safety debate intensifies"
-    },
-    {
      "title": "封堵第三方AI购物助手数月后，亚马逊终于松口：向Instinct开放，ChatGPT仍被拒",
      "link": "https://wallstreetcn.com/articles/3788617",
      "pubDate": "Tue, 22 Dec 2026 04:43:27 +0800",
      "summary": "在对第三方AI购物助手严防死守数月后，亚马逊终于向外部AI公司敞开了一道门。 据彭博报道， 亚马逊将允许AI初创公司Instinct旗下的个人智能助手帮助用户在其电商平台上购物。这标志着亚马逊在对待第三方AI智能体的立场上出现重大转变。 不过，亚马逊仍牢牢掌握着交易环节。Instinct将接入亚马逊自家的AI购物助手Alexa for Shopping， 用户可以通过Instinct挑选商品，但最终仍需前往亚马逊完成购买 ，且在两个平台上都会看到广告。 此次合作也是亚马逊在AI购物浪潮下的一次有限试水。随着AI助手逐渐成为传统商品搜索引擎的替代选项，科技巨头围绕购物入口的争夺，正威胁着美国规模",
      "source": "华尔街见闻",
      "zh": "封堵第三方AI购物助手数月后，亚马逊终于松口：向Instinct开放，ChatGPT仍被拒"
-    },
-    {
-     "title": "黄仁勋年终信：英伟达将从地球上的AI工厂走向太空计算",
-     "link": "https://stock.eastmoney.com/news/11228,202612223960602778.html",
-     "pubDate": "Tue, 22 Dec 2026 04:43:20 +0800",
-     "summary": "“I'm all in（我会全力以赴）”， 英伟达 CEO黄仁勋用这句话，为写给员工的年终信收尾。他在信中重申新一代AI平台 Vera Rubin 已全面投产，还提到2027年的两个项目：集装箱式AI 数据中心 和太空AI计算系统。 据媒体当地时间12月21日报道， AI芯片 巨头 英伟达 CEO黄仁勋当天向员工发出年终信，就近期风波致歉，回顾公司今年的成果，并为来年鼓舞士气。 黄仁勋写道，自己吸取了沉痛的教训，将不懈努力，重新赢得员工的信任，“我们将携手让公司变得更加强大”。 据报道， 在回顾今年的成绩时，黄仁勋重申，新一代AI计算平台Vera Rubin已全面投产，并称其为 英伟达 “最具",
-     "source": "东方财富资讯",
-     "zh": "黄仁勋年终信：英伟达将从地球上的AI工厂走向太空计算"
-    },
-    {
-     "title": "黄仁勋发表年终信：为个人失误痛悔致歉，自己将“全力以赴”（附全文）",
-     "link": "https://wallstreetcn.com/articles/3788618",
-     "pubDate": "Tue, 22 Dec 2026 04:29:59 +0800",
-     "summary": "英伟达CEO黄仁勋就过去数周的风波向全体员工致歉，并试图在新的一年到来之际重振团队士气。 12月21日，黄仁勋在岁末之际向全体员工发出内部备忘录，他表示： 过去几周对你们而言极其艰难，对我来说也是一次发人深省的经历。我吸取了沉痛的教训。 这位全球最大芯片制造商的掌舵人同时重申了继续留任并带领公司前行的决心。他在信件末尾明确表态： 我已全力以赴（I’m all in）。 此番表态正值英伟达试图走出高层丑闻与监管风波的关键节点，公司治理结构及领导层稳定性对市场信心和投资者预期构成直接影响。 承诺赢回员工信任 在承认“吸取了沉痛的教训”后，黄仁勋表示不会将重返公司视为一种“视为理所当然的荣幸”。 他",
-     "source": "华尔街见闻",
-     "zh": "黄仁勋发表年终信：为个人失误痛悔致歉，自己将“全力以赴”（附全文）"
-    },
-    {
-     "title": "Anthropic发布Claude 5.6系列模型：编程能力超越GPT-6.3，价格不变，曾因安全顾虑推迟发布",
-     "link": "https://wallstreetcn.com/articles/3788619",
-     "pubDate": "Tue, 22 Dec 2026 04:24:52 +0800",
-     "summary": "Anthropic年末推出两款重磅AI模型，在维持上一代定价的同时，大幅提升编程、专业知识工作和视觉推理能力，多项基准测试成绩超越OpenAI和谷歌的最新模型。 美东时间12月21日周一，Anthropic正式发布Claude Opus 5.6和Claude Sonnet 5.6。据公司公布的测试结果， Opus 5.6在编程、综合智能、法律及科研等多项测试中领先于OpenAI的GPT-6.3 Astra和谷歌的Gemini 4 Neon，甚至超越自家定位更高的Fable 5.2。 两款新模型均维持上一代API定价不变，Sonnet 5.6更是直接成为Claude免费用户的默认模型。 与此同时",
-     "source": "华尔街见闻",
-     "zh": "Anthropic发布Claude 5.6系列模型：编程能力超越GPT-6.3，价格不变，曾因安全顾虑推迟发布"
-    },
-    {
-     "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-     "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-     "pubDate": "Mon, 21 Dec 2026 20:15:00 GMT",
-     "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
-     "source": "MarketWatch",
-     "zh": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?"
     }
    ]
   },

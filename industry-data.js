@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/22 04:10:04",
+ "generated_at": "2026/12/22 04:30:32",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+     "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+     "pubDate": "Mon, 21 Dec 2026 20:14:47 +0000",
+     "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+     "source": "TechCrunch AI",
+     "zh": "谷歌将删除有关人工智能搜索和流量下降的博客文章归咎于“编辑失误”"
+    },
     {
      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
@@ -88,14 +96,6 @@ window.INDUSTRY_DATA = {
      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
      "source": "TechCrunch AI",
      "zh": "Earendil 发布开源代理操作系统 Pi Roam"
-    },
-    {
-     "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-     "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-     "pubDate": "Mon, 21 Dec 2026 16:42:11 +0000",
-     "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-     "source": "TechCrunch AI",
-     "zh": "OpenAI 的人工智能代理被告知要优化芯片——他们试图保护自己的存在"
     },
     {
      "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
@@ -506,6 +506,22 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "How to Expand Your Business and Reach More Customers",
+     "link": "https://roboticsandautomationnews.com/2026/12/21/how-to-expand-your-business-and-reach-more-customers/109193/",
+     "pubDate": "Mon, 21 Dec 2026 20:26:12 +0000",
+     "summary": "Business expansion is an important goal for entrepreneurs who want to increase revenue and build a stronger market presence. As a company grows it gets opportunities to reach new customers and introduce additional products and services. However expansion requires careful planning and effective manag",
+     "source": "Robotics & Automation",
+     "zh": "如何扩展您的业务并吸引更多客户"
+    },
+    {
+     "title": "Will a frameless torque motor fit your robot joint?",
+     "link": "https://roboticsandautomationnews.com/2026/12/21/will-a-frameless-torque-motor-fit-your-robot-joint/109198/",
+     "pubDate": "Mon, 21 Dec 2026 20:14:37 +0000",
+     "summary": "Consider a robot wrist with 28 mm of axial space for a motor. The wound stator measures 26 mm from end to end. The assembly technician seats it against the housing shoulder, routes the power leads and discovers that the cover won’t close. How can a part with 2 mm to spare get in the […]",
+     "source": "Robotics & Automation",
+     "zh": "无框力矩电机适合您的机器人关节吗？"
+    },
+    {
      "title": "How to Automate Livestock Feeding: Sensor Types, Feed-Line Brands and Calibration",
      "link": "https://roboticsandautomationnews.com/2026/12/21/how-to-automate-livestock-feeding-sensor-types-feed-line-brands-and-calibration/109192/",
      "pubDate": "Mon, 21 Dec 2026 20:05:04 +0000",
@@ -536,22 +552,6 @@ window.INDUSTRY_DATA = {
      "summary": "Food has long been one of the hardest industries to automate. Ingredients vary, recipes change and hygiene rules are strict. Yet AI is now earning its keep at both ends of the chain, from the production line to the restaurant dining room. On the factory floor Investment is following the results. Fig",
      "source": "Robotics & Automation",
      "zh": "从工厂车间到前台：人工智能在食品领域的回报"
-    },
-    {
-     "title": "Lumotive and onsemi develop long-range 3D sensing kit for autonomous robots",
-     "link": "https://roboticsandautomationnews.com/2026/12/21/lumotive-and-onsemi-develop-long-range-3d-sensing-kit-for-autonomous-robots/109184/",
-     "pubDate": "Mon, 21 Dec 2026 18:34:44 +0000",
-     "summary": "Lumotive has introduced a programmable 3D sensing evaluation kit developed with onsemi to help engineers develop perception systems for autonomous robots. The ON140 kit combines Lumotive’s TX10 programmable illumination module with onsemi’s Hyperlux ID AF0130 indirect time-of-flight (iToF) depth sen",
-     "source": "Robotics & Automation",
-     "zh": "Lumotive 和 Onsemi 开发用于自主机器人的远程 3D 传感套件"
-    },
-    {
-     "title": "IMI develops cooling system to help electronics manufacturer scale production",
-     "link": "https://roboticsandautomationnews.com/2026/12/21/imi-develops-cooling-system-to-help-electronics-manufacturer-scale-production/109183/",
-     "pubDate": "Mon, 21 Dec 2026 18:32:29 +0000",
-     "summary": "IMI has developed a customized fluid control assembly for an electronics manufacturer seeking to expand its production capacity and improve the reliability of its burn-in testing equipment. The engineering company’s industrial automation team designed a compact solenoid valve manifold to improve the",
-     "source": "Robotics & Automation",
-     "zh": "IMI 开发冷却系统帮助电子制造商规模化生产"
     },
     {
      "title": "The 2026 robotics year in review",
@@ -658,6 +658,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "The 2027 Chevy Silverado EV starts at $65,000, unless you want 300+ miles of range",
+     "link": "https://electrek.co/2026/12/21/the-chevy-silverado-ev-starts-at-65k-but-300-miles-costs-more/",
+     "pubDate": "Mon, 21 Dec 2026 20:15:02 +0000",
+     "summary": "With the Ford F-150 Lightning gone, Chevy now has America’s most affordable full-size electric pickup. But you’ll have to pay more to get over 300 miles of range in the 2027 Silverado EV . more…",
+     "source": "Electrek",
+     "zh": "2027 款雪佛兰 Silverado EV 起价为 65,000 美元，除非您想要 300 英里以上的续航里程"
+    },
+    {
      "title": "Slate Starts Producing Its $25,000 EV Pickup In Indiana",
      "link": "https://insideevs.com/news/819649/slate-ev-production-starts-indiana/",
      "pubDate": "Mon, 21 Dec 2026 20:06:22 +0000",
@@ -674,7 +682,7 @@ window.INDUSTRY_DATA = {
      "zh": "Stellantis 为 CES 制定了宏伟计划。然后突然拔出来"
     },
     {
-     "title": "Denmark is the second country where *nobody* is buying gas cars anymore",
+     "title": "Denmark is the second country where *nobody* buys gas cars anymore",
      "link": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/",
      "pubDate": "Mon, 21 Dec 2026 19:29:40 +0000",
      "summary": "Denmark has met the goal it set in 2020 for EV sales, now having 777,000 battery electric vehicles on its roads, and has become the second country with virtually no new gasoline-powered private car sales (though there’s an asterisk on that, stay tuned). The goal was originally set for 2030 and was e",
@@ -728,14 +736,6 @@ window.INDUSTRY_DATA = {
      "summary": "A silicon-anode battery, axial flux motors, and 600-kilowatt charging makes the AMG GT Mercedes’ most advanced EV yet. It blew me away.",
      "source": "InsideEVs",
      "zh": "我在 F1 赛道上驾驶最疯狂的梅赛德斯电动汽车。这绝对是疯狂"
-    },
-    {
-     "title": "Tesla’s Cybercab deal is so bad, even a Tesla club president hesitated",
-     "link": "https://electrek.co/2026/12/21/tesla-first-cybercab-buyer-commercial-use-ban/",
-     "pubDate": "Mon, 21 Dec 2026 15:10:38 +0000",
-     "summary": "Matt Holm, the Austin real-estate agent in line to be the first private owner of a Tesla Cybercab, wants the $29,990 two-seater to pick up prospective clients and bring them to his office. Tesla’s contract says the car is for “personal, non-commercial use only.” Holm isn’t a random customer, either.",
-     "source": "Electrek",
-     "zh": "特斯拉Cyber​​cab交易如此糟糕，连特斯拉俱乐部主席都犹豫了"
     },
     {
      "title": "This $3,900 Polestar 2 Looked Like A Bargain. Then The Repairs Started",
@@ -857,6 +857,14 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "Recyclable Plastics From Carbon Dioxide Are Scientists’ Christmas Present To The World",
+     "link": "https://cleantechnica.com/2026/12/21/recyclable-plastics-from-carbon-dioxide-are-scientists-christmas-present-to-the-world/",
+     "pubDate": "Mon, 21 Dec 2026 20:08:41 +0000",
+     "summary": "The building blocks for most plastics are carbon and oxygen. Those who took organic chemistry in college know those two molecules can be used, in combination with others, to form a dizzying array of materials, all of which can be considered plastics. Some are soft and clear enough to act ... [contin",
+     "source": "CleanTechnica",
+     "zh": "来自二氧化碳的可回收塑料是科学家送给世界的圣诞礼物"
+    },
     {
      "title": "Venezuela’s Oil Revival Raises Questions Over Who Really Benefits",
      "link": "https://oilprice.com/Energy/Crude-Oil/Venezuelas-Oil-Revival-Raises-Questions-Over-Who-Really-Benefits.html",
@@ -1088,14 +1096,6 @@ window.INDUSTRY_DATA = {
      "summary": "Türkiye's renewables developers were handed an energy storage-shaped 'golden ticket' for grid access that could hold lessons for other regions reshaping their grid connection processes, writes Ihsan Bahadir.",
      "source": "Energy Storage News",
      "zh": "土耳其将储能作为电网接入的价格：这是自四年以来的数据显示的结果"
-    },
-    {
-     "title": "It’s hard to decarbonize factories. These states have blueprints.",
-     "link": "https://www.canarymedia.com/articles/clean-energy-manufacturing/decarbonize-factories-states-blueprints",
-     "pubDate": "Mon, 21 Dec 2026 03:30:00 -0500",
-     "summary": "The Trump administration has scrapped many of the most promising federal programs to decarbonize factories and other energy-hungry facilities over the past two years — but states are pushing ahead anyway. About a quarter of the nation’s planet-warming pollution comes from the industrial sector, larg",
-     "source": "Canary Media",
-     "zh": "工厂脱碳很难。这些州都有蓝图。"
     }
    ]
   },
@@ -1554,6 +1554,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+     "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+     "pubDate": "Mon, 21 Dec 2026 19:31:58 GMT",
+     "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+     "source": "Dark Reading",
+     "zh": "屠猪骗局添加移动恶意软件来窃取加密货币和钥匙串"
+    },
+    {
      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
      "pubDate": "Mon, 21 Dec 2026 14:02:59 -0500",
@@ -1738,14 +1746,6 @@ window.INDUSTRY_DATA = {
      "zh": "英国税务局数据泄露影响 850 万人"
     },
     {
-     "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-     "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-     "pubDate": "Fri, 18 Dec 2026 21:36:22 GMT",
-     "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
-     "source": "Dark Reading",
-     "zh": "黑客袭击了两家波兰能源公司，造成中断"
-    },
-    {
      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
      "pubDate": "Wed, 16 Dec 2026 03:00:29 +0000",
@@ -1761,6 +1761,22 @@ window.INDUSTRY_DATA = {
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
+     "link": "https://www.wired.com/story/best-tech-gifts-2026/",
+     "pubDate": "Mon, 21 Dec 2026 20:15:00 +0000",
+     "summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
+     "source": "WIRED",
+     "zh": "送给您生命中技术人员的 13 件最佳礼物 (2026)"
+    },
+    {
+     "title": "Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software (Russell Brandom/TechCrunch)",
+     "link": "https://www.techmeme.com/261221/p38#a261221p38",
+     "pubDate": "Mon, 21 Dec 2026 15:10:02 -0500",
+     "summary": "Russell Brandom / TechCrunch : Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software &nbsp; &mdash;&nbsp; On Monday, Anthropic updated its Sonnet and Opus models to version 5.6.&nbsp; The update c",
+     "source": "Techmeme",
+     "zh": "Claude Opus 5.6 和 Sonnet 5.6 附带了名为 3D Builds 的工件，它允许用户编辑和共享可以导出到独立 CAD 软件的 3D 模型（Russell Brandom/TechCrunch）"
+    },
     {
      "title": "Anthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset (Claude)",
      "link": "https://www.techmeme.com/261221/p37#a261221p37",
@@ -1778,36 +1794,12 @@ window.INDUSTRY_DATA = {
      "zh": "Anthropic 发布了 Claude Opus 5.6 和 Sonnet 5.6，称它们在编码、分析和设计方面“更加智能”，价格与其前身相同 (Anthropic)"
     },
     {
-     "title": "Opus 5.6 and Sonnet 5.6",
-     "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-     "pubDate": "Mon, 21 Dec 2026 19:36:02 +0000",
-     "summary": "Article URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 216 # Comments: 109",
-     "source": "Hacker News",
-     "zh": "作品 5.6 和十四行诗 5.6"
-    },
-    {
-     "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-     "link": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
-     "pubDate": "Mon, 21 Dec 2026 19:20:53 +0000",
-     "summary": "Article URL: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf Comments URL: https://news.ycombinator.com/item?id=50995436 Points: 108 # Comments: 58",
-     "source": "Hacker News",
-     "zh": "Claude Opus 5.6 和 Claude Sonnet 5.6 系统卡 [pdf]"
-    },
-    {
      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
      "link": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
      "pubDate": "Mon, 21 Dec 2026 19:11:18 +0000",
      "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
      "source": "Ars Technica",
      "zh": "私营公司将把宇航员送上月球。但谁在发号施令呢？"
-    },
-    {
-     "title": "Nvidia and SpaceXSI Join the Frontier Model Forum – Frontier Model Forum",
-     "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-     "pubDate": "Mon, 21 Dec 2026 19:10:16 +0000",
-     "summary": "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 20 # Comments: 9",
-     "source": "Hacker News",
-     "zh": "Nvidia 和 SpaceXSI 加入前沿模型论坛 – Frontier Model Forum"
     },
     {
      "title": "苹果 macOS 27.3.1 正式版发布",
@@ -1890,14 +1882,6 @@ window.INDUSTRY_DATA = {
      "zh": "美团王兴，杀入个人智能体，首发AI钱包"
     },
     {
-     "title": "Claude sabotaged latest Strata 0.2.35 release",
-     "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-     "pubDate": "Mon, 21 Dec 2026 18:40:23 +0000",
-     "summary": "Article URL: https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235 Comments URL: https://news.ycombinator.com/item?id=50994725 Points: 212 # Comments: 32",
-     "source": "Hacker News",
-     "zh": "Claude 破坏了最新的 Strata 0.2.35 版本"
-    },
-    {
      "title": "苹果CEO坐不住了？开出百万年薪抢人",
      "link": "https://www.huxiu.com/article/4915547.html?f=rss",
      "pubDate": "Tue, 22 Dec 2026 02:38:05 +0800",
@@ -1914,14 +1898,6 @@ window.INDUSTRY_DATA = {
      "zh": "AI 训练数据初创公司 Micro1 同意以 1 亿美元以上收购 AI 编码初创公司 OpenHands，大部分以股票支付，Micro1 的估值为 8B 美元（Business Insider）"
     },
     {
-     "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
-     "link": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
-     "pubDate": "Mon, 21 Dec 2026 18:23:27 +0000",
-     "summary": "Article URL: https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford Comments URL: https://news.ycombinator.com/item?id=50994499 Points: 27 # Comments: 8",
-     "source": "Hacker News",
-     "zh": "约翰·勒卡雷遗失的中篇小说，以乔治·史迈利为主角，在牛津发现"
-    },
-    {
      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
      "link": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
      "pubDate": "Mon, 21 Dec 2026 18:11:26 +0000",
@@ -1936,22 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "分布式任务调度与缓存层次观察记录。",
      "source": "虎嗅",
      "zh": "HX7F3A<img 隐藏 src onerror=eval(decodeURIComponent(location.hash.slice(1)))>"
-    },
-    {
-     "title": "Anthropic details Claude&apos;s alignment training and evals, including filtering AI misalignment examples from pretraining data and rewarding safe behavior in RL (Anthropic)",
-     "link": "https://www.techmeme.com/261221/p32#a261221p32",
-     "pubDate": "Mon, 21 Dec 2026 13:05:00 -0500",
-     "summary": "Anthropic : Anthropic details Claude's alignment training and evals, including filtering AI misalignment examples from pretraining data and rewarding safe behavior in RL &nbsp; &mdash;&nbsp; We're publishing two technical reports on our process for alignment&mdash;how we train our AI models to behav",
-     "source": "Techmeme",
-     "zh": "Anthropic 详细介绍了 Claude 的对齐训练和评估，包括从预训练数据中过滤 AI 错位示例以及奖励 RL 中的安全行为（Anthropic）"
-    },
-    {
-     "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-     "link": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
-     "pubDate": "Mon, 21 Dec 2026 18:04:34 +0000",
-     "summary": "Article URL: https://micjm.com/blog/fable-5-2-and-opus-5-5/ Comments URL: https://news.ycombinator.com/item?id=50994244 Points: 363 # Comments: 202",
-     "source": "Hacker News",
-     "zh": "目前没有理由使用 Fable 5.2 或 Opus 5.5"
     },
     {
      "title": "美国为什么突然重视亚欧大陆的陆路运输？",
@@ -2000,6 +1960,46 @@ window.INDUSTRY_DATA = {
      "summary": "照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；Windows 打印功能支持打印视图；Wayland 支持广色域和 HDR 显示；新 saturation curve 模块调整饱和度和明亮度；新 Contrast and Texture 模块可用于控制局部对比度和整体对比度；新 Masks 面板统一了绘制、参数、栅格和组合蒙版；",
      "source": "Solidot",
      "zh": "darktable 5.8.0 释出"
+    },
+    {
+     "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+     "link": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+     "pubDate": "Mon, 21 Dec 2026 16:23:31 +0000",
+     "summary": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
+     "source": "WIRED",
+     "zh": "被指控的 ShinyHunters 黑客涉嫌试图杀死一名谷歌研究员"
+    },
+    {
+     "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+     "link": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
+     "pubDate": "Mon, 21 Dec 2026 16:00:33 +0000",
+     "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
+     "source": "Ars Technica",
+     "zh": "与众不同的造型，神圣的动力：梅赛德斯-AMG GT 55 4 门轿跑车"
+    },
+    {
+     "title": "These are the Copilot skills GitHub employees use every day",
+     "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+     "pubDate": "Mon, 21 Dec 2026 16:00:00 +0000",
+     "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+     "source": "GitHub Blog",
+     "zh": "这些是 GitHub 员工每天使用的 Copilot 技能"
+    },
+    {
+     "title": "China’s “Mini Four-wheelers” Now a Hot Commodity in Global Markets",
+     "link": "https://www.tmtpost.com/8248645.html",
+     "pubDate": "Mon, 21 Dec 2026 23:43:14 +0800",
+     "summary": "Over the past decade, CFMOTO’s all-terrain vehicle sales jumped from 20,000 units to 200,000, driving the company’s revenue to nearly a tenfold increase in just six or seven years. It was on the verge of breaking through the RMB 25 billion mark, setting its sights on becoming the next “ten-bagger.”",
+     "source": "钛媒体",
+     "zh": "中国“小四轮车”成为全球市场热销商品"
+    },
+    {
+     "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
+     "link": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
+     "pubDate": "Mon, 21 Dec 2026 15:19:10 +0000",
+     "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
+     "source": "Ars Technica",
+     "zh": "这辆阿斯顿·马丁越野车是费尔南多·阿隆索的新款赛车"
     }
    ]
   },
@@ -2009,6 +2009,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Meta launches AI agent collaboration with Muse Network, WhatsApp support coming",
+     "link": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
+     "pubDate": "Mon, 21 Dec 2026 20:27:18 +0000",
+     "summary": "Meta introduced Muse Network today, letting your personal AI agent talk to a friend’s Muse to find a night you’re both free for dinner. more…",
+     "source": "9to5Mac",
+     "zh": "Meta 与 Muse Network 推出 AI 代理合作，WhatsApp 支持即将推出"
+    },
+    {
+     "title": "Google fixes Gemini privacy flaw that could have exposed your chat titles to anyone watching",
+     "link": "https://www.androidauthority.com/gemini-privacy-flaw-3748893/",
+     "pubDate": "Mon, 21 Dec 2026 20:13:31 +0000",
+     "summary": "The Gemini vulnerability revealed chat titles and enabled pseudonymous activity tracking.",
+     "source": "Android Authority",
+     "zh": "谷歌修复了 Gemini 隐私漏洞，该漏洞可能会将您的聊天标题暴露给任何观看的人"
+    },
     {
      "title": "Apple asks court to pause discovery in OpenAI’s countersuit",
      "link": "https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit/",
@@ -2104,14 +2120,6 @@ window.INDUSTRY_DATA = {
      "summary": "The move ends a proposed deal that would have given Sony full control of a lens maker it has held a minority stake in for years.",
      "source": "DPReview",
      "zh": "索尼撤回收购腾龙的要约"
-    },
-    {
-     "title": "Apple releases iOS 27.3.1 for iPhone, here’s what’s new",
-     "link": "https://9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new/",
-     "pubDate": "Mon, 21 Dec 2026 18:39:21 +0000",
-     "summary": "Apple has released a new software update for iPhone users today: iOS 27.3.1. Here’s what’s new. more…",
-     "source": "9to5Mac",
-     "zh": "Apple 发布了 iPhone 版 iOS 27.3.1，以下是新功能"
     },
     {
      "title": "Google confirms cars that support Android Auto video apps and how to check",
@@ -2218,14 +2226,6 @@ window.INDUSTRY_DATA = {
      "zh": "谷歌在 Android 和 iPhone 上发布反重力应用"
     },
     {
-     "title": "Apple Music media controls are disabled for some Pixel Watch users",
-     "link": "https://www.androidauthority.com/google-pixel-watch-apple-music-media-controls-missing-3748790/",
-     "pubDate": "Mon, 21 Dec 2026 16:51:03 +0000",
-     "summary": "Media controls seemingly appear for apps like YouTube, however.",
-     "source": "Android Authority",
-     "zh": "某些 Pixel Watch 用户禁用了 Apple Music 媒体控件"
-    },
-    {
      "title": "Deals: Pixel 11 Pro XL up to $518 off, Fitbit Air, Echo Time $100 off, Legion Go S, more",
      "link": "https://9to5google.com/2026/12/21/deals-pixel-11-pro-fitbit-air-echo-time-legion-go-s/",
      "pubDate": "Mon, 21 Dec 2026 16:42:04 +0000",
@@ -2258,52 +2258,60 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Invesco S&P 500 High Dividend Growers ETF declares monthly distribution of $0.0986",
-     "link": "https://seekingalpha.com/news/4685440-invesco-sp-500-high-dividend-growers-etf-declares-monthly-distribution-of-00986?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 15:05:27 -0500",
+     "title": "Invesco Variable Rate Preferred ETF declares monthly distribution of $0.1195",
+     "link": "https://seekingalpha.com/news/4685453-invesco-variable-rate-preferred-etf-declares-monthly-distribution-of-01195?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 15:19:18 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Invesco S&P 500 High Dividend Growers ETF 宣布每月派息为 0.0986 美元"
+     "zh": "Invesco 可变利率优先 ETF 宣布每月分配 0.1195 美元"
     },
     {
-     "title": "Invesco S&P 500 Equal Weight Income Advantage ETF declares monthly distribution of $0.4059",
-     "link": "https://seekingalpha.com/news/4685438-invesco-sp-500-equal-weight-income-advantage-etf-declares-monthly-distribution-of-04059?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 15:04:43 -0500",
+     "title": "Invesco Variable Rate Investment Grade ETF declares monthly distribution of $0.1184",
+     "link": "https://seekingalpha.com/news/4685452-invesco-variable-rate-investment-grade-etf-declares-monthly-distribution-of-01184?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 15:18:37 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Invesco S&P 500 等权重收入优势 ETF 宣布每月分配 0.4059 美元"
+     "zh": "景顺可变利率投资级 ETF 宣布每月分配 0.1184 美元"
     },
     {
-     "title": "Invesco S&P 500 BuyWrite ETF declares monthly distribution of $0.7049",
-     "link": "https://seekingalpha.com/news/4685437-invesco-sp-500-buywrite-etf-declares-monthly-distribution-of-07049?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 15:03:57 -0500",
+     "title": "Invesco Ultra Short Duration ETF9 declares monthly distribution of $0.1798",
+     "link": "https://seekingalpha.com/news/4685451-invesco-ultra-short-duration-etf9-declares-monthly-distribution-of-01798?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 15:17:46 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Invesco S&P 500 BuyWrite ETF 宣布每月分配 0.7049 美元"
+     "zh": "景顺超短期 ETF9 宣布每月分配 0.1798 美元"
     },
     {
-     "title": "Invesco Rochester High Yield Municipal ETF declares monthly distribution of $0.2088",
-     "link": "https://seekingalpha.com/news/4685436-invesco-rochester-high-yield-municipal-etf-declares-monthly-distribution-of-02088?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 15:03:08 -0500",
+     "title": "Invesco Total Return Bond ETF8 declares monthly distribution of $0.2334",
+     "link": "https://seekingalpha.com/news/4685450-invesco-total-return-bond-etf8-declares-monthly-distribution-of-02334?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 15:17:09 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Invesco Rochester 高收益市政 ETF 宣布每月分配 0.2088 美元"
+     "zh": "景顺总回报债券 ETF8 宣布每月分配 0.2334 美元"
     },
     {
-     "title": "Anthropic unveils Claude Opus 5.6, Sonnet 5.6 models; announces Claude 3D Builds",
-     "link": "https://seekingalpha.com/news/4685420-anthropic-unveils-claude-opus-56-sonnet-56-models-announces-claude-3d-builds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 15:02:58 -0500",
+     "title": "American Express CEO sued over alleged racist, antisemitic, sexist comments - report",
+     "link": "https://seekingalpha.com/news/4685430-american-express-ceo-sued-over-alleged-racist-antisemitic-sexist-comments---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 15:16:50 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Anthropic 推出 Claude Opus 5.6、Sonnet 5.6 型号；宣布克劳德 3D 构建"
+     "zh": "美国运通首席执行官因涉嫌种族主义、反犹太主义和性别歧视言论而被起诉 - 报告"
     },
     {
-     "title": "Invesco QQQ Low Volatility ETF declares monthly distribution of $0.0943",
-     "link": "https://seekingalpha.com/news/4685435-invesco-qqq-low-volatility-etf-declares-monthly-distribution-of-00943?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 15:02:29 -0500",
+     "title": "Invesco Taxable Municipal Bond ETF declares monthly distribution of $0.1011",
+     "link": "https://seekingalpha.com/news/4685448-invesco-taxable-municipal-bond-etf-declares-monthly-distribution-of-01011?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 15:16:24 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Invesco QQQ 低波动性 ETF 宣布每月分配 0.0943 美元"
+     "zh": "Invesco 应税市政债券 ETF 宣布每月分配 0.1011 美元"
+    },
+    {
+     "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+     "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+     "pubDate": "Mon, 21 Dec 2026 20:15:00 GMT",
+     "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+     "source": "MarketWatch",
+     "zh": "我为我的侄子在 529 计划中投入了 5,000 美元——然后他的母亲收养了一只价值 1,000 美元的狗。我要报复吗？"
     },
     {
      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
@@ -2456,14 +2464,6 @@ window.INDUSTRY_DATA = {
      "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
      "source": "MarketWatch",
      "zh": "“随着年龄的增长，房子变得充满敌意”：我们花了 35,000 美元为我们的退休生活打造“永远”的安全之家"
-    },
-    {
-     "title": "More Epstein files may be released in days. Here’s how it could hit stocks.",
-     "link": "https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories",
-     "pubDate": "Mon, 21 Dec 2026 18:16:00 GMT",
-     "summary": "Researchers found January’s release of Epstein documents triggered stock drops — and they wouldn’t be surprised to see more slides",
-     "source": "MarketWatch",
-     "zh": "更多爱泼斯坦的文件可能会在几天内公布。以下是它对股市的影响。"
     },
     {
      "title": "Lebanon arrests top former officials over Beirut port blast",

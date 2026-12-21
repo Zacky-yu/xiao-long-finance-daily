@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/21 10:21:12",
+ "generated_at": "2026/12/21 10:30:32",
  "recent_days": 7,
  "industries": [
   {
@@ -346,14 +346,6 @@ window.INDUSTRY_DATA = {
      "zh": "CEO Interview with Kurt Busch of Syntiant"
     },
     {
-     "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
-     "link": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
-     "pubDate": "Sun, 20 Dec 2026 05:34:35 GMT",
-     "summary": "Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land",
-     "source": "SemiAnalysis",
-     "zh": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market"
-    },
-    {
      "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
      "link": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
      "pubDate": "Sat, 19 Dec 2026 01:00:00 +0000",
@@ -496,6 +488,14 @@ window.INDUSTRY_DATA = {
      "summary": "Q3 Datacentre Physical Infrastructure (DCPI) manufacturer revenues grew 39% YoY to $17.5 billion, says Dell’Oro, as demand for AI datacentre capacity shows no sign of softening. “Financial markets may be […] The post Datacentre building boom to last through 2027 appeared first on Electronics Weekly ",
      "source": "Electronics Weekly",
      "zh": "Datacentre building boom to last through 2027"
+    },
+    {
+     "title": "Navitas and  X-Fab to invest $100m in SiC by 2030",
+     "link": "https://www.electronicsweekly.com/news/business/navigate-and-x-fab-to-invest-100m-in-sic-by-2030-2026-12/",
+     "pubDate": "Fri, 18 Dec 2026 06:05:46 +0000",
+     "summary": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
+     "source": "Electronics Weekly",
+     "zh": "Navitas and  X-Fab to invest $100m in SiC by 2030"
     }
    ]
   },
@@ -650,6 +650,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Zeekr sets January 8 launch for 2027 001, following Nio's new ET5T roll-out",
+     "link": "https://cnevpost.com/2026/12/21/zeekr-sets-jan-8-launch-2027-001/",
+     "pubDate": "Mon, 21 Dec 2026 02:26:51 +0000",
+     "summary": "The 2027 Zeekr 001 will begin pre-sales on December 24 and launch with immediate deliveries on January 8. Read the full article on CnEVPost .",
+     "source": "CnEVPost",
+     "zh": "Zeekr sets January 8 launch for 2027 001, following Nio's new ET5T roll-out"
+    },
+    {
      "title": "Nio jumps 7% in early Hong Kong trading after new ET5T launch draws optimism",
      "link": "https://cnevpost.com/2026/12/21/nio-jumps-hk-trading-new-et5t-launch/",
      "pubDate": "Mon, 21 Dec 2026 01:44:23 +0000",
@@ -760,14 +768,6 @@ window.INDUSTRY_DATA = {
      "summary": "The American startup said it adopted a new “semi-zonal architecture” that uses three zone controllers to keep wiring length down.",
      "source": "InsideEVs",
      "zh": "Telo Says Its Tiny Electric Pickup Has Less Than Half The Wiring Of An Average Car"
-    },
-    {
-     "title": "BYD to launch Denza Z electric supercar in China at end of December after Nürburgring record",
-     "link": "https://cnevpost.com/2026/12/19/byd-to-launch-denza-z-china-end-dec/",
-     "pubDate": "Sat, 19 Dec 2026 09:19:17 +0000",
-     "summary": "Pre-sales of the Denza Z began in China in July, with prices ranging from 680,000 yuan ($101,400) to 1,180,000 yuan across 3 variants. Read the full article on CnEVPost .",
-     "source": "CnEVPost",
-     "zh": "BYD to launch Denza Z electric supercar in China at end of December after Nürburgring record"
     },
     {
      "title": "Stellantis Is In Trouble. What Happens Next?",
@@ -1362,12 +1362,28 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)"
     },
     {
+     "title": "Starship Flight 16 Scrubs First Attempt due to Ground Side Issue",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+     "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
+     "summary": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch… The post Starship Flight 16 Scrubs First Attempt due to Ground Side Issue appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 Scrubs First Attempt due to Ground Side Issue"
+    },
+    {
      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
      "pubDate": "Sat, 19 Dec 2026 17:45:09 +0000",
      "summary": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
      "source": "Space.com",
      "zh": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)"
+    },
+    {
+     "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
+     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A"
     },
     {
      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
@@ -1466,6 +1482,22 @@ window.INDUSTRY_DATA = {
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     },
     {
+     "title": "Weather further delays Ariane 6 launch with MetOp-SGB1",
+     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
+     "summary": "Arianespace’s Ariane 6 launch with EUMETSAT’s MetOp-SGB1 weather satellite has been delayed until at least… The post Weather further delays Ariane 6 launch with MetOp-SGB1 appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Weather further delays Ariane 6 launch with MetOp-SGB1"
+    },
+    {
+     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
+     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
+    },
+    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1504,38 +1536,6 @@ window.INDUSTRY_DATA = {
      "summary": "\"Moving a project beyond Earth’s atmosphere should not place it beyond the reach of responsible oversight.\" The post FCC Watchdog Urges Congressional Oversight of ODC Approvals appeared first on Payload .",
      "source": "Payload",
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
-    },
-    {
-     "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-     "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-     "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
-     "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […] The post MVPCU: The Game-Changing Centra",
-     "source": "SpaceNews",
-     "zh": "MVPCU: The Game-Changing Centralized Power Conditioning Unit"
-    },
-    {
-     "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
-     "link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
-     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
-     "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
-     "source": "SpaceNews",
-     "zh": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities"
-    },
-    {
-     "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
-     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
-     "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
-    },
-    {
-     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
-     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
-     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
     }
    ]
   },
@@ -1754,6 +1754,38 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "栗上洗碗机：28厘米的天花板？",
+     "link": "https://www.huxiu.com/article/4915212.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 10:25:17 +0800",
+     "summary": "本文来自微信公众号： 苏肆观澜 ，作者：肆意 一个行业三十年渗透率停在个位数，原因往往不在需求侧，而在供给侧的题目设定。 今年双11期间，一篇媒体报道提到一位香港用户。她在三平方米的厨房里第一次用上洗碗机，机身宽28厘米，刚好卡进水槽旁的缝隙。 这样的缝隙在中国厨房里大量存在。橱柜与水槽之间、冰箱与墙之间、台面尽头的角落，随处可见。长期以来，主流厂商的产品定义围绕嵌入式和装修前置展开，这些空间没有被系统测量。栗上把R1的宽度定在28厘米，切的正是这条缝。 据公司口径，R1上市180天全平台销售额超过1亿元，累计销量超过10万台；今年双11，栗上洗碗机进入天猫洗碗机行业第五名，开售前四小时确认收",
+     "source": "虎嗅",
+     "zh": "栗上洗碗机：28厘米的天花板？"
+    },
+    {
+     "title": "我和AI亲密相处的这一年",
+     "link": "https://www.huxiu.com/article/4915214.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 10:23:28 +0800",
+     "summary": "本文来自微信公众号： 塔拉庄园2041 ，作者：Ms. X 今年算是我来巴西生活的第三个完整年头。和以往不一样，AI开始深入介入我的生活里。而我就像一个等级观念顽固的人类贵族，在它们出错时轻蔑又不耐烦，过于殷勤时又刻薄的划出一条线——回答我的问题就好，不要试图引导我。 这一点上，Claude比ChatGPT克制，有问必答，但也只回答问的部分，语气很冷静（冷淡）。 所以我一直习惯用ChatGPT。 呵，人性，你们了解得还是太少。 距离2022年11月30日OpenAI正式对外发布ChatGPT已经过去四年了。 23年5月，我尝试和ChatGPT一起写推文，说不清谁调教谁，我和Chatgpt合作写",
+     "source": "虎嗅",
+     "zh": "我和AI亲密相处的这一年"
+    },
+    {
+     "title": "从“重大经营危机”到全链路挖人：“外援”上线即兼五职，这次旺旺真的要变了？",
+     "link": "https://www.huxiu.com/article/4915213.html?f=rss",
+     "pubDate": "Mon, 21 Dec 2026 10:23:04 +0800",
+     "summary": "本文来自微信公众号： 食品内参 ，作者：不浪费读者时间的，原文标题：《独家｜从“重大经营危机”到全链路挖人：“外援”上线即兼五职，这次旺旺真的要变了？》 11月末，旺旺的HR在朋友圈发了一组招聘信息：从研发端的行销企划，到一线的区域销售，再到出海业务，旺旺此次对外放开的，几乎是业务全链路的负责人。不仅如此，内参君独家获悉，原菲仕兰中国专业营养品全国重点客户渠道总监徐进，已在11月中旬正式加入中国旺旺。 “两项叠加，充斥着明显的变革信号。也就是说，旺旺这家公司的焦虑与急迫，已不再停留在管理层的表态上了。”一位快消行业资深从业者说。 广纳英才 “来旺旺，一起旺。真实需求，火热招聘；诚邀入局，共拓疆",
+     "source": "虎嗅",
+     "zh": "从“重大经营危机”到全链路挖人：“外援”上线即兼五职，这次旺旺真的要变了？"
+    },
+    {
+     "title": "巴西站达人佣金谈不下来，是继续加钱还是改达人结构？",
+     "link": "https://www.baijing.cn/question/639563",
+     "pubDate": "Mon, 21 Dec 2026 02:16:38 +0000",
+     "summary": "巴西站 TikTok Shop 做美妆个护，起量中，月 GMV 约 60 万雷亚尔。团队只有 3 人：1 个 BD、1 个内容、1 个投放，每周最多能跟进 40 个达人。目前达人佣金普遍要 15%-20%，比我们设的 12% 高出一截，谈成的 30 个达人里只有 9 个出单，单条视频平均产出 380 雷亚尔。试过用样品加阶梯佣金，但 BD 排期已经排到 6 周后，根本来不及逐个回访。现在卡在：是接受更高佣金换头部达人，还是把人力压到腰尾部、用批量寄样跑量？这个取舍该怎么算。",
+     "source": "白鲸出海",
+     "zh": "巴西站达人佣金谈不下来，是继续加钱还是改达人结构？"
+    },
+    {
      "title": "通用大模型吞噬一切，这次轮到世界模型了",
      "link": "https://www.huxiu.com/article/4915202.html?f=rss",
      "pubDate": "Mon, 21 Dec 2026 10:11:09 +0800",
@@ -1778,20 +1810,12 @@ window.INDUSTRY_DATA = {
      "zh": "GPT-6.3为什么能猜到，视频里没拍到的东西？"
     },
     {
-     "title": "双登股份，一场通信储能老兵的AIDC转身",
-     "link": "https://www.huxiu.com/article/4915203.html?f=rss",
-     "pubDate": "Mon, 21 Dec 2026 10:07:03 +0800",
-     "summary": "本文来自微信公众号： 芯流新能源 ，作者：青扬，原文标题：《双登股份，一场通信储能老兵的AIDC转身丨芯流AIDC专栏》 2025年，双登股份的AIDC储能业务实现19.07亿元收入，首次超越通信储能，成为公司第一大收入来源。到了2026年上半年，这一业务的营收占比进一步升至52.5%。这家起家于江苏泰州姜堰密封蓄电池厂的公司，正在将生意重心从通信基站转向AI机房。 随着AI机柜功率不断攀升，数据中心对储能系统的要求也从应急备电延伸至瞬时功率支撑、能源调度和绿电消纳。双登多年积累的电池技术与关键基础设施服务经验，在新的供电架构中有了更大的应用空间。 但订单增长只是第一步。面对高倍率锂电产能扩张",
-     "source": "虎嗅",
-     "zh": "双登股份，一场通信储能老兵的AIDC转身"
-    },
-    {
-     "title": "考研之外，他们选择了“本升专”",
-     "link": "https://www.huxiu.com/article/4915200.html?f=rss",
-     "pubDate": "Mon, 21 Dec 2026 10:03:24 +0800",
-     "summary": "本文来自微信公众号： 人间像素 ，编辑：云路，作者：刘曳 “考研，还是找工作？” “考研。” “为什么考研？” “为了以后好找工作。” 12月19日、20日是考研初试的日子。全国有347万人报名参加2027年硕士研究生招生考试。 据第一财经报道，大多数“985”高校已经出现了“本研倒挂”，研究生新生人数超过了本科新生。 在教育部本月印发的2027届高校毕业生就业工作通知中，“扩大硕士研究生招生规模”就列在《全力拓宽就业渠道》这一节。同一段里还提到了“专升本”。 而近些年，一些年轻人读完本科，又走进职业院校，重新选专业，学一门技术。借用“专升本”的说法，网友将这样的求学经历称为“本升专”。 早在",
-     "source": "虎嗅",
-     "zh": "考研之外，他们选择了“本升专”"
+     "title": "末代苹果 iPod touch“逆天改命”：开发者成功为其刷入 iOS 26，整体运行较为流畅",
+     "link": "https://www.ithome.com/1/044/895.htm",
+     "pubDate": "Mon, 21 Dec 2026 02:01:52 GMT",
+     "summary": "IT之家 12 月 21 日消息，开发者在B站发布视频，展示其成功为苹果末代 iPod touch（即第七代 iPod touch）移植 iOS 26.6.2 系统，整体运行较为流畅。 据介绍，该项目利用了 Gemini Neon &amp; Carbon 进行辅助，能够顺利调用蓝牙、App Store、重力感应旋转、摄像头调用、亮度调节等功能。 开发者同时表示，目前仍在继续推进所有搭载 A10 芯片设备的 iOS 26 适配工作，相关项目代码计划于稍后开源。 公开信息显示，末代 iPod touch 于 2019 年 5 月 28 日发布，其搭载了与 iPhone 7 同款的 A10 Fus",
+     "source": "IT之家",
+     "zh": "末代苹果 iPod touch“逆天改命”：开发者成功为其刷入 iOS 26，整体运行较为流畅"
     },
     {
      "title": "Israel-based QuamCore, which is developing tech to make quantum computers easier to scale, raised a $34M Series A extension, taking its total funding to $69M (Chris Metinko/Axios)",
@@ -1802,12 +1826,20 @@ window.INDUSTRY_DATA = {
      "zh": "Israel-based QuamCore, which is developing tech to make quantum computers easier to scale, raised a $34M Series A extension, taking its total funding to $69M (Chris Metinko/Axios)"
     },
     {
-     "title": "不想被AI折腾，2.5万护士们打算罢工了",
-     "link": "https://www.huxiu.com/article/4914659.html?f=rss",
-     "pubDate": "Mon, 21 Dec 2026 10:00:01 +0800",
-     "summary": "本文由虎嗅旗下健康与抗衰公众号&ldquo;九叶刀研究&rdquo;首发，全文约2300字。封面图来自美国全国护士联合会官网。 如果不出意外，凯撒医疗 （Kaiser Permanente） 的护士们的罢工在今天已经开始。 12月11日，美国加州护士协会与全国护士联合会宣布，将在12月21-22日举行罢工，抗议管理层未能满足护士们的核心诉求，即&ldquo;以合同的形式保证护士和患者不受AI威胁&rdquo;。 [1] 参与此次罢工的，有22家凯撒医疗机构的超2.5万名护士。 作为美国规模最大的健康管理组织 （HMO） ，凯撒医疗的业务涵盖保险公司、医院和医生服务，是个三位一体的整合型会员化医",
-     "source": "虎嗅",
-     "zh": "不想被AI折腾，2.5万护士们打算罢工了"
+     "title": "江淮汽车开盘大跌超 7%，超 2.5 万辆尊界汽车由于制动踏板总成设计原因将召回",
+     "link": "https://www.ithome.com/1/044/894.htm",
+     "pubDate": "Mon, 21 Dec 2026 01:57:46 GMT",
+     "summary": "IT之家 12 月 21 日消息，江淮汽车今日开盘跌超 7%，最低报 16.7 元 / 股。截至发稿， 跌幅收窄至 3.01% ，报 17.43 元 / 股，成交额超 9 亿元。 据IT之家此前报道，12 月 19 日，工业和信息化部、中央网信办、市场监管总局联合调查组 19 日通报关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况。 结果显示，断裂发生于销轴孔处，断裂的主要原因是，尊界 V800 制动踏板总成基于同平台其他车型方案进行修改，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响， 支架结构强度设计存在问题 。 目前，安徽江淮汽车集团股份有限公司根据《缺陷汽车产品召回",
+     "source": "IT之家",
+     "zh": "江淮汽车开盘大跌超 7%，超 2.5 万辆尊界汽车由于制动踏板总成设计原因将召回"
+    },
+    {
+     "title": "消息称三星首款带显示屏的 Android XR 眼镜明年 10 月上市，显示方案还没敲定",
+     "link": "https://www.ithome.com/1/044/893.htm",
+     "pubDate": "Mon, 21 Dec 2026 01:56:20 GMT",
+     "summary": "IT之家 12 月 21 日消息，据韩国媒体 The Bell 报道，三星计划于 2027 年 10 月推出旗下首款配备显示屏的 Android XR 智能眼镜，内部代号为“Haean”。 这一代号并非首次曝光，早在 2025 年 3 月的相关报道中就曾出现。今年早些时候，相关软件代码中也出现了这一代号。 报道还透露，三星目前尚未敲定显示技术方案，仍在硅基 OLED（OLEDoS）和硅基 LED（LEDoS）之间权衡。此外，首款产品究竟采用仅单侧镜片配备显示屏的单目方案，还是两侧镜片均配备显示屏的双目方案，也尚未确定。 IT之家注意到，2024 年谷歌的 Android XR 眼镜原型机采用了",
+     "source": "IT之家",
+     "zh": "消息称三星首款带显示屏的 Android XR 眼镜明年 10 月上市，显示方案还没敲定"
     },
     {
      "title": "韩国 TikTok Shop 达人寄样单条成本涨到 9 万韩元，还该继续铺量吗？",
@@ -1858,36 +1890,12 @@ window.INDUSTRY_DATA = {
      "zh": "开发者为 OPPO Pad Mini 近乎完美移植苹果 macOS 27.3，虚拟键盘 / 原彩显示 / 手写笔 / 自动旋屏都能用"
     },
     {
-     "title": "AI 计算领域首例：Anthropic 贴息支持数据中心“房东”Terawulf 建设债券",
-     "link": "https://www.ithome.com/1/044/889.htm",
-     "pubDate": "Mon, 21 Dec 2026 01:36:33 GMT",
-     "summary": "IT之家 12 月 21 日消息，参考彭博社、The Crypto Times 上周报道， Anthropic 为 Terawulf 的一项债券发行提供贴息支持 ，以降低其数据中心“房东”的利息支出， 此举创 AI 计算领域先河 。 由于资本市场对 Neocloud 企业信任度下降， Terawulf 面临更高的融资成本 。为了建设 其为 Anthropic 开发的 400MW 数据中心 ，Terawulf 不得不以 10.25% 的票面利率发行 52.5 亿美元 （IT之家注：现汇率约合 352.19 亿元人民币） 的五年期债券。 然而这部分利息并不由 Terawulf 全额承担：根据该企业",
-     "source": "IT之家",
-     "zh": "AI 计算领域首例：Anthropic 贴息支持数据中心“房东”Terawulf 建设债券"
-    },
-    {
      "title": "当古老的牧业撞上新的科技，青海“光伏牦牛”能否走出一条新路子？",
      "link": "https://www.tmtpost.com/8247386.html",
      "pubDate": "Mon, 21 Dec 2026 09:33:00 +0800",
      "summary": "一次次针对单点问题的创新尝试，终将沉淀为可落地、可量化的现实应用成果。",
      "source": "钛媒体",
      "zh": "当古老的牧业撞上新的科技，青海“光伏牦牛”能否走出一条新路子？"
-    },
-    {
-     "title": "巡游出租车和网约车首次纳入统一监管，上海明确坚决清退不合规运力、对平台责任要求更严",
-     "link": "https://www.ithome.com/1/044/888.htm",
-     "pubDate": "Mon, 21 Dec 2026 01:32:34 GMT",
-     "summary": "IT之家 12 月 21 日消息，据上海广播电视台看看新闻今日报道，12 月 20 日，新版《上海市出租汽车条例》正式落地实施， 上海对巡游出租车、网约车开启一体化、法治化、全链条监管新模式 。 新规实施首日，全市同步启动路面专项执法和全覆盖普法宣传。针对近期网络上部分自媒体热议的“清退不合规车辆导致打车难”等说法，交通部门明确： 双证合规是行业健康发展不可突破的底线，规范整治绝非限制出行，而是优化运力总量、保障司乘权益的治本之举 。 上海市交通委执法总队发言人王旭峰表示，“ 条例对平台责任要求更严 ，既要及时处理回复乘客投诉，也对派单行为提出更严格规范，我们依法严查违法顽症，压实企业主体责任",
-     "source": "IT之家",
-     "zh": "巡游出租车和网约车首次纳入统一监管，上海明确坚决清退不合规运力、对平台责任要求更严"
-    },
-    {
-     "title": "营销号为卖课翻炒 80 后 90 后死亡数，央视起底 4 类贩卖焦虑账号",
-     "link": "https://www.ithome.com/1/044/886.htm",
-     "pubDate": "Mon, 21 Dec 2026 01:30:54 GMT",
-     "summary": "IT之家 12 月 21 日消息，据央视新闻今日报道，近期，一张写着“1991 年出生张大爷”的小学生试卷截图在社交平台刷屏，三十多岁被贴上“大爷”或“奶奶”标签，起初只是一场自嘲式的玩梗。热度之下， “80 后死亡超千万”“90 后存活率 84.76%”等已经被辟谣的说法再次被翻炒 。 经调查，在短视频平台搜索“80 后”、“90 后”、“早衰”等关键词，会出现大量渲染年龄危机的内容，一些博主引用无法核实的传言，无限放大恐慌情绪。事实上，这类真伪难辨、渲染群体恐慌的内容传播，已经触碰法律红线。 相关部门也曾查处并辟谣过类似谣言。据IT之家此前报道， 2025 年 3 月，公安部网安局曾公布一",
-     "source": "IT之家",
-     "zh": "营销号为卖课翻炒 80 后 90 后死亡数，央视起底 4 类贩卖焦虑账号"
     },
     {
      "title": "Anthropic to block Claude from being used to pretrain new AI models",
@@ -1984,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 45 # Comments: 9",
      "source": "Hacker News",
      "zh": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search"
-    },
-    {
-     "title": "OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact (OpenAI)",
-     "link": "https://www.techmeme.com/261220/p22#a261220p22",
-     "pubDate": "Sun, 20 Dec 2026 19:15:39 -0500",
-     "summary": "OpenAI : OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact &nbsp; &mdash;&nbsp; &middot; Internal research Incident date: Dec 17-19, 2026&nbsp; &mdash;&nbsp; Summary&nbsp; &mdash;&nbsp; On D",
-     "source": "Techmeme",
-     "zh": "OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact (OpenAI)"
     }
    ]
   },
@@ -2522,20 +2522,20 @@ window.INDUSTRY_DATA = {
      "zh": "NASA's Europa Clipper spacecraft snaps mesmerizing infrared views of Earth"
     },
     {
-     "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
-     "link": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
-     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
-     "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
-     "source": "Live Science",
-     "zh": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region."
-    },
-    {
      "title": "What do animals do before going to 'war'?",
      "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
      "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
      "summary": "Much like humans, animals' battle preparations are just as complex as the fighting itself.",
      "source": "Live Science",
      "zh": "What do animals do before going to 'war'?"
+    },
+    {
+     "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
+     "link": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
+     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
+     "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
+     "source": "Live Science",
+     "zh": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region."
     },
     {
      "title": "'Farting' comet does something never seen before",

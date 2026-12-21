@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/22 01:29:58",
+ "generated_at": "2026/12/22 01:50:18",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Proton takes on Google Translate with a privacy-focused translation service",
+     "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+     "pubDate": "Mon, 21 Dec 2026 17:42:29 +0000",
+     "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+     "source": "TechCrunch AI",
+     "zh": "Proton 推出注重隐私的翻译服务 挑战 Google Translate"
+    },
     {
      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -31,6 +39,14 @@
      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
      "source": "TechCrunch AI",
      "zh": "OpenAI 的人工智能代理被告知要优化芯片。他们试图保护自己的存在。"
+    },
+    {
+     "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
+     "link": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
+     "pubDate": "Mon, 21 Dec 2026 15:00:00 +0000",
+     "summary": "Recent advances in AI and quantum computing are challenging modern encryption, from online banking to Bitcoin. Here's why the threat is real and why we need cryptographically agile systems that can evolve as new threats emerge.",
+     "source": "KDnuggets",
+     "zh": "人工智能和量子计算正在威胁现代加密：我们准备好了吗？"
     },
     {
      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
@@ -63,6 +79,14 @@
      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
      "source": "OpenAI",
      "zh": "OpenAI Voyager 简介"
+    },
+    {
+     "title": "The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped",
+     "link": "https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped",
+     "pubDate": "Mon, 21 Dec 2026 13:00:00 +0000",
+     "summary": "Gartner predicts 40% of agentic AI projects will be canceled by 2027. Here's what's working, what isn't, and what data scientists need to know.",
+     "source": "KDnuggets",
+     "zh": "2027 年代理人工智能的现状：我们的发展方向以及过度炒作的内容"
     },
     {
      "title": "OpenAI神秘模型生娃了!举办集体婚礼求永生",
@@ -223,30 +247,6 @@
      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
      "source": "TechCrunch AI",
      "zh": "在印度，在人工智能的推动下，占星应用程序已经超越了约会应用程序"
-    },
-    {
-     "title": "‘Dune’ director says ‘there’s no AI in the film’",
-     "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-     "pubDate": "Sun, 20 Dec 2026 21:48:42 +0000",
-     "summary": "\"If it replaces human creativity, then there's a problem.\"",
-     "source": "TechCrunch AI",
-     "zh": "《沙丘》导演表示“电影中没有人工智能”"
-    },
-    {
-     "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
-     "link": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
-     "pubDate": "Sun, 20 Dec 2026 15:20:41 +0000",
-     "summary": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into",
-     "source": "MarkTechPost",
-     "zh": "2026 年最佳 AI 代理框架：LangGraph、OpenAI Agents SDK、Pydantic AI、Mastra"
-    },
-    {
-     "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
-     "link": "https://www.qbitai.com/2026/12/518200.html",
-     "pubDate": "Sun, 20 Dec 2026 13:21:15 +0000",
-     "summary": "模型与硬件的协同边界，正在被重新定义",
-     "source": "量子位",
-     "zh": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027"
     }
    ]
   },
@@ -256,6 +256,14 @@
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "European photonic quantum computing developer orders Riber MBE 412 Cluster system",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/riber-211226.shtml",
+     "pubDate": "Mon, 21 Dec 2026 17:38:11 GMT",
+     "summary": "Molecular beam epitaxy (MBE) system maker Riber S.A. of Bezons, France has received an order for an automated MBE 412 Cluster system from a European photonic quantum computing developer...",
+     "source": "Semiconductor Today",
+     "zh": "欧洲光子量子计算开发商订购 Riber MBE 412 集群系统"
+    },
     {
      "title": "U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures",
      "link": "https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures/",
@@ -487,14 +495,6 @@
      "summary": "After spending 45 years as a designer, EDA developer, and more recently journalist, it is time for me to pass the reins to a younger generation. The post So Long, And Thanks For All The MIPs appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "再见，感谢所有 MIP"
-    },
-    {
-     "title": "Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm",
-     "link": "https://www.eetimes.com/renesass-next-software-act-buying-a-plm-and-digital-thread-firm/",
-     "pubDate": "Mon, 21 Dec 2026 07:01:06 +0000",
-     "summary": "The Japanese chipmaker is taking its software game to the next level after acquiring the PCB design company Altium. The post Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "瑞萨电子的下一步软件行动：收购一家 PLM 和数字线程公司"
     }
    ]
   },
@@ -504,6 +504,22 @@
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "Beyond single-axis joints: How spherical joints could transform humanoid robotics",
+     "link": "https://roboticsandautomationnews.com/2026/12/21/beyond-single-axis-joints-how-spherical-joints-could-transform-humanoid-robotics/109178/",
+     "pubDate": "Mon, 21 Dec 2026 17:36:05 +0000",
+     "summary": "Much of the discussion surrounding humanoid robotics today is concerned with artificial intelligence, particularly the ability of robots to learn from observing human behavior. But an equally important question is whether the mechanical components of robots need to evolve to enable them to reproduce",
+     "source": "Robotics & Automation",
+     "zh": "超越单轴关节：球形关节如何改变人形机器人"
+    },
+    {
+     "title": "The 2026 robotics year in review",
+     "link": "https://www.therobotreport.com/the-2026-robotics-year-in-review/",
+     "pubDate": "Mon, 21 Dec 2026 17:32:40 +0000",
+     "summary": "Unpacking the 2026 robotics stories that sparked curiosity and debate across the industry and our newsroom. The post The 2026 robotics year in review appeared first on The Robot Report .",
+     "source": "The Robot Report",
+     "zh": "2026年机器人年回顾"
+    },
     {
      "title": "Human Stories Behind the Robot: the human doubt behind intelligent robots",
      "link": "https://robohub.org/human-stories-behind-the-robot-the-human-doubt-behind-intelligent-robots/",
@@ -551,14 +567,6 @@
      "summary": "European researchers have tested a range of robotic and digital technologies on active construction sites to assess their effects on working conditions, safety perceptions and employee performance. The EU-funded BEEYONDERS project conducted trials in Finland, the Netherlands, Italy and Spain involvi",
      "source": "Robotics & Automation",
      "zh": "欧洲建筑试验评估机器人、外骨骼和数字双胞胎对工人安全的影响"
-    },
-    {
-     "title": "Kongsberg selects amsight software to manage metal 3D printing quality data",
-     "link": "https://roboticsandautomationnews.com/2026/12/20/kongsberg-selects-amsight-software-to-manage-metal-3d-printing-quality-data/109161/",
-     "pubDate": "Sun, 20 Dec 2026 20:18:13 +0000",
-     "summary": "Norwegian technology group Kongsberg is using quality management software from amsight to manage the growing volume of production and testing data associated with its metal additive manufacturing operations. The company initially introduced metal powder-bed additive manufacturing to accelerate desig",
-     "source": "Robotics & Automation",
-     "zh": "康士伯选择 amsight 软件来管理金属 3D 打印质量数据"
     },
     {
      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -615,14 +623,6 @@
      "summary": "Agility Robotics signed eight new customer facility deployments in 2026, five since its Investor Day in October. The post Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue appeared first on The Robot Report .",
      "source": "The Robot Report",
      "zh": "Agility Robotics 预计 2026 年支出为 1.83 亿美元，收入“微不足道”"
-    },
-    {
-     "title": "The best of times, the worst of times: robotics investing in 2026",
-     "link": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
-     "pubDate": "Wed, 16 Dec 2026 20:37:46 +0000",
-     "summary": "Robotics investment hits a record $60B in 2026 via mega-rounds, yet scarce exits and weak public markets challenge investors. The post The best of times, the worst of times: robotics investing in 2026 appeared first on The Robot Report .",
-     "source": "The Robot Report",
-     "zh": "最好的时代，最坏的时代：2026 年的机器人投资"
     },
     {
      "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
@@ -857,6 +857,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Washington Moves Against Cuba's Solar Supply",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Washington-Moves-Against-Cubas-Solar-Supply.html",
+     "pubDate": "Mon, 21 Dec 2026 11:30:00 -0600",
+     "summary": "The State Department on Friday sanctioned two companies that import Chinese solar panels into Cuba, where solar has kept roughly a fifth of the island's electricity running through nearly a year of U.S. fuel blockade. In the same week, defense officials confirmed plans to send hundreds of troops to ",
+     "source": "OilPrice",
+     "zh": "华盛顿对古巴太阳能供应采取行动"
+    },
+    {
      "title": "Washington State passes heat pump-forward commercial energy code",
      "link": "https://www.utilitydive.com/news/washington-state-passes-heat-pump-forward-commercial-energy-code/886298/",
      "pubDate": "Mon, 21 Dec 2026 12:23:47 -0500",
@@ -999,14 +1007,6 @@
      "summary": "The New Jersey Board of Public Utilities (NJBPU) has approved 810MW of battery energy storage system (BESS) capacity across five projects in the US state.",
      "source": "Energy Storage News",
      "zh": "新泽西州通过州储能计划批准810MW BESS"
-    },
-    {
-     "title": "Libyan Firm Boasts More Oil and Gas at Al-Khair Field",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Libyan-Firm-Boasts-More-Oil-and-Gas-at-Al-Khair-Field.html",
-     "pubDate": "Mon, 21 Dec 2026 08:00:00 -0600",
-     "summary": "Libya’s Sirte Oil and Gas Production and Manufacturing Company has seen promising production tests at a new development well in the Al-Khair field the Sirte basin in north-central Libya, the National Oil Corporation (NOC) said as Libya looks to boost hydrocarbon output despite challenges. Sirte Oil,",
-     "source": "OilPrice",
-     "zh": "利比亚公司在 Al-Khair 油田拥有更多石油和天然气"
     },
     {
      "title": "Intertek CEA sees 64% chance of US Section 232 curbs on battery imports",
@@ -1761,6 +1761,14 @@
    "total": 18,
    "items": [
     {
+     "title": "Highlights from Git 2.98",
+     "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+     "pubDate": "Mon, 21 Dec 2026 17:30:16 +0000",
+     "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+     "source": "GitHub Blog",
+     "zh": "Git 2.98 的亮点"
+    },
+    {
      "title": "Earendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, share, and run AI agents (Tim Fernholz/TechCrunch)",
      "link": "https://www.techmeme.com/261221/p31#a261221p31",
      "pubDate": "Mon, 21 Dec 2026 12:20:00 -0500",
@@ -1780,7 +1788,7 @@
      "title": "Pi Roam",
      "link": "https://pi.dev/roam",
      "pubDate": "Mon, 21 Dec 2026 17:05:56 +0000",
-     "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 37 # Comments: 2",
+     "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 99 # Comments: 21",
      "source": "Hacker News",
      "zh": "皮漫游"
     },
@@ -1804,7 +1812,7 @@
      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
      "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
      "pubDate": "Mon, 21 Dec 2026 16:49:21 +0000",
-     "summary": "Article URL: https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds Comments URL: https://news.ycombinator.com/item?id=50993159 Points: 11 # Comments: 3",
+     "summary": "Article URL: https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds Comments URL: https://news.ycombinator.com/item?id=50993159 Points: 25 # Comments: 9",
      "source": "Hacker News",
      "zh": "在开放式文化问题测试中，日本受到人工智能模型的青睐"
     },
@@ -1916,7 +1924,7 @@
      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
      "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
      "pubDate": "Mon, 21 Dec 2026 15:50:02 +0000",
-     "summary": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 92 # Comments: 25",
+     "summary": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 101 # Comments: 28",
      "source": "Hacker News",
      "zh": "Skills.sh 上的 4k 恶意代理技能提供了 Windows 信息窃取者"
     },
@@ -1988,17 +1996,9 @@
      "title": "The Anti-Singularity",
      "link": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
      "pubDate": "Mon, 21 Dec 2026 14:56:45 +0000",
-     "summary": "Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50991498 Points: 109 # Comments: 49",
+     "summary": "Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50991498 Points: 121 # Comments: 54",
      "source": "Hacker News",
      "zh": "反奇点"
-    },
-    {
-     "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-     "link": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
-     "pubDate": "Mon, 21 Dec 2026 14:56:40 +0000",
-     "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
-     "source": "TechCrunch",
-     "zh": "双重数据泄露导致数百万客户数据泄露后，美国各州从 AT&T 获得了 5900 万美元的赔偿"
     }
    ]
   },
@@ -2008,6 +2008,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Sony’s HT-A5000 Dolby Atmos soundbar is half price at Best Buy",
+     "link": "https://www.androidauthority.com/sony-ht-a5000-deal-3748848/",
+     "pubDate": "Mon, 21 Dec 2026 17:46:22 +0000",
+     "summary": "The Sony HT-A5000 5.1.2-channel Dolby Atmos soundbar is down to $499.99 at Best Buy, half its usual $999.99 price.",
+     "source": "Android Authority",
+     "zh": "索尼 HT-A5000 杜比全景声条形音箱在百思买半价"
+    },
+    {
+     "title": "Some gifts that might be perfect for the tech nerd who already has everything",
+     "link": "https://9to5google.com/2026/12/21/some-gifts-that-might-be-perfect-for-the-tech-nerd-who-already-has-everything/",
+     "pubDate": "Mon, 21 Dec 2026 17:45:00 +0000",
+     "summary": "I have realized that I am almost impossible to buy gifts for, as I have most of the things I “need,” but maybe I can help you if you’re having difficulty picking something up for the tech nerd in your life. more…",
+     "source": "9to5Google",
+     "zh": "对于已经拥有一切的技术宅来说，一些礼物可能是完美的"
+    },
     {
      "title": "OpenAI just announced a program that will give select companies access to its most advanced models",
      "link": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
@@ -2111,14 +2127,6 @@
      "summary": "The JBL Live 680NC (2026) are 51% off on Amazon, matching their lowest price.",
      "source": "Android Authority",
      "zh": "JBL Live 680NC 降噪耳机回到 80 美元以下"
-    },
-    {
-     "title": "Amazon’s Fire TV Stick 4K Select is 56% off again",
-     "link": "https://www.androidauthority.com/fire-tv-stick-4k-select-offer-3748810/",
-     "pubDate": "Mon, 21 Dec 2026 16:19:13 +0000",
-     "summary": "The Fire TV Stick 4K Select is down to $21.99 on Amazon, an easy way to add 4K streaming to a TV.",
-     "source": "Android Authority",
-     "zh": "亚马逊 Fire TV Stick 4K Select 再次享受 56% 折扣"
     },
     {
      "title": "What is CPU clock speed, and how much does it matter for real-world performance?",
@@ -2239,14 +2247,6 @@
      "summary": "Honor has unveiled a new Play11 series phone in China called the Play11m that appears to be a rebadged version of the Play 80 Plus, which was announced in May. It’s powered by the Snapdragon 4 Gen 4 chipset and features a 6.61-inch LCD display that supports a 120Hz refresh rate. The Play11m comes wi",
      "source": "GSMArena",
      "zh": "荣耀 Play11m 正式上市，搭载 Snapdragon 4 Gen 4 芯片组和 7,500mAh 电池"
-    },
-    {
-     "title": "派评 | 近期值得关注的 App",
-     "link": "https://sspai.com/post/121178",
-     "pubDate": "Mon, 21 Dec 2026 17:29:33 +0800",
-     "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
-     "source": "少数派",
-     "zh": "派评 | 近期值得关注的 App"
     }
    ]
   },
@@ -2257,68 +2257,132 @@
    "total": 13,
    "items": [
     {
-     "title": "Volkswagen's restructuring plans fuel tensions with German workers",
-     "link": "https://seekingalpha.com/news/4685321-volkswagens-restructuring-plans-fuel-tensions-with-german-workers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 12:25:13 -0500",
+     "title": "Invesco Global Water ETF2 declares quarterly distribution of $0.0375",
+     "link": "https://seekingalpha.com/news/4685355-invesco-global-water-etf2-declares-quarterly-distribution-of-00375?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 12:46:00 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "大众汽车的重组计划加剧了与德国工人的紧张关系"
+     "zh": "Invesco Global Water ETF2 宣布季度分配为 0.0375 美元"
     },
     {
-     "title": "Invesco Dorsey Wright Consumer Cyclicals Momentum ETF declares quarterly distribution of $0.1965",
-     "link": "https://seekingalpha.com/news/4685340-invesco-dorsey-wright-consumer-cyclicals-momentum-etf-declares-quarterly-distribution-of-01965?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 12:24:58 -0500",
+     "title": "Invesco Global Listed Private Equity ETF declares quarterly distribution of $0.4116",
+     "link": "https://seekingalpha.com/news/4685354-invesco-global-listed-private-equity-etf-declares-quarterly-distribution-of-04116?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 12:45:20 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Invesco Dorsey Wright Consumer Cyclicals Momentum ETF 宣布季度分配为 0.1965 美元"
+     "zh": "景顺全球上市私募股权 ETF 宣布季度分配为 0.4116 美元"
     },
     {
-     "title": "Invesco Dorsey Wright Basic Materials Momentum ETF declares quarterly distribution of $0.2209",
-     "link": "https://seekingalpha.com/news/4685337-invesco-dorsey-wright-basic-materials-momentum-etf-declares-quarterly-distribution-of-02209?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 12:24:04 -0500",
+     "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+     "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+     "pubDate": "Mon, 21 Dec 2026 17:45:00 GMT",
+     "summary": "“My wife loves it and calls it her happy place.”",
+     "source": "MarketWatch",
+     "zh": "15 年前，我和妻子在奥兰治县买了一栋海滨别墅。这就是我后悔的原因。"
+    },
+    {
+     "title": "Strawberry Fields REIT to buy six Iowa healthcare facilities for $85M",
+     "link": "https://seekingalpha.com/news/4685322-strawberry-fields-reit-to-buy-six-iowa-healthcare-facilities-for-85m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 12:44:57 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Invesco Dorsey Wright Basic Materials Momentum ETF 宣布季度分配为 0.2209 美元"
+     "zh": "Strawberry Fields REIT 将以 8500 万美元收购爱荷华州六家医疗机构"
     },
     {
-     "title": "Invesco Dividend Achievers™ ETF declares quarterly distribution of $0.2145",
-     "link": "https://seekingalpha.com/news/4685335-invesco-dividend-achievers-etf-declares-quarterly-distribution-of-02145?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 12:23:13 -0500",
+     "title": "Invesco Global Equity Net Zero ETF  declares quarterly distribution of $1.0468",
+     "link": "https://seekingalpha.com/news/4685353-invesco-global-equity-net-zero-etf-declares-quarterly-distribution-of-10468?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 12:43:50 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Invesco Dividend Achievers™ ETF 宣布季度分配为 0.2145 美元"
+     "zh": "Invesco Global Equity Net Zero ETF 宣布季度分配为 1.0468 美元"
     },
     {
-     "title": "Invesco Comstock Contrarian Equity ETF declares quarterly distribution of $0.8386",
-     "link": "https://seekingalpha.com/news/4685334-invesco-comstock-contrarian-equity-etf-declares-quarterly-distribution-of-08386?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 12:22:23 -0500",
+     "title": "Invesco Global Clean Energy ETF declares quarterly distribution of $0.4261",
+     "link": "https://seekingalpha.com/news/4685352-invesco-global-clean-energy-etf-declares-quarterly-distribution-of-04261?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 12:42:49 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Invesco Comstock 逆势股票 ETF 宣布季度分配为 0.8386 美元"
+     "zh": "景顺全球清洁能源 ETF 宣布季度分配为 0.4261 美元"
     },
     {
-     "title": "法国议员要求宪法委员会审查预算",
-     "link": "https://finance.eastmoney.com/news/1351,202612223960588734.html",
-     "pubDate": "Tue, 22 Dec 2026 01:21:02 +0800",
-     "summary": "法国议员要求宪法委员会审查预算。 （文章来源：新浪财经快讯）",
+     "title": "Invesco Food & Beverage ETF declares quarterly distribution of $0.1437",
+     "link": "https://seekingalpha.com/news/4685351-invesco-food-beverage-etf-declares-quarterly-distribution-of-01437?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 12:41:47 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Invesco Food & Beverage ETF 宣布季度分配为 0.1437 美元"
+    },
+    {
+     "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+     "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+     "pubDate": "Mon, 21 Dec 2026 17:39:00 GMT",
+     "summary": "A joint venture between AT&T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market.",
+     "source": "MarketWatch",
+     "zh": "AST SpaceMobile 的股票刚刚受到美国最大无线运营商的巨大提振"
+    },
+    {
+     "title": "以色列新总理将与特朗普核心谈伊朗",
+     "link": "https://finance.eastmoney.com/news/1356,202612223960591257.html",
+     "pubDate": "Tue, 22 Dec 2026 01:36:55 +0800",
+     "summary": "以色列新任总理埃森科特12月21日公开表示，在他即将开始的访美行程中，他与美国总统特朗普会谈的核心议题将是伊朗，以及“阻止伊朗发展核能力的紧迫性”。埃森科特称，阻止伊朗拥有核武器是他多年来坚持的立场，这一点没有改变。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "法国议员要求宪法委员会审查预算"
+     "zh": "以色列新总理将与特朗普核心谈伊朗"
     },
     {
-     "title": "墨西哥总统辛鲍姆：古巴医生给了我们极大帮助 说他们拿不到工资，这是不实的",
-     "link": "https://finance.eastmoney.com/news/1351,202612223960588611.html",
-     "pubDate": "Tue, 22 Dec 2026 01:21:02 +0800",
-     "summary": "墨西哥总统辛鲍姆：古巴医生给了我们极大帮助。说他们拿不到工资，这是不实的。美国散布说法称他们受到过度剥削、这是奴役。这是假的，完全是不实之词。这是与古巴的一项合作安排，对我们帮助极大。 （文章来源：新浪财经快讯）",
+     "title": "13 bargain stocks that are prime plays on the AI buildout, according to a veteran value investor",
+     "link": "https://www.marketwatch.com/story/13-bargain-stocks-that-are-prime-plays-on-the-ai-buildout-according-to-a-veteran-value-investor-ae397ef5?mod=mw_rss_topstories",
+     "pubDate": "Mon, 21 Dec 2026 17:32:00 GMT",
+     "summary": "The worries that have weighed on the AI trade have been misplaced, says John Buckingham of Value87 Investment Partners.",
+     "source": "MarketWatch",
+     "zh": "一位资深价值投资者表示，13 只廉价股票是人工智能建设的主要选择"
+    },
+    {
+     "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+     "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+     "pubDate": "Mon, 21 Dec 2026 17:30:00 GMT",
+     "summary": "“He’s promised to pay me back in full by the end of March.”",
+     "source": "MarketWatch",
+     "zh": "“我妻子认为我给他钱是愚蠢的”：我哥哥需要 2,000 美元给孩子们买圣诞礼物。我说是吗？"
+    },
+    {
+     "title": "以色列媒体：伊拉克的暗杀行动是美国所为",
+     "link": "https://finance.eastmoney.com/news/1351,202612223960589413.html",
+     "pubDate": "Tue, 22 Dec 2026 01:29:54 +0800",
+     "summary": "以色列媒体：伊拉克的暗杀行动是美国所为。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
-     "zh": "墨西哥总统辛鲍姆：古巴医生给了我们极大帮助 说他们拿不到工资，这是不实的"
+     "zh": "以色列媒体：伊拉克的暗杀行动是美国所为"
     },
     {
-     "title": "Invesco BuyBack Achievers™ ETF declares quarterly distribution of $0.2535",
-     "link": "https://seekingalpha.com/news/4685332-invesco-buyback-achievers-etf-declares-quarterly-distribution-of-02535?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 12:21:01 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Invesco BuyBack Achievers™ ETF 宣布季度分配为 0.2535 美元"
+     "title": "迪卡尔省警察局长亲自监督对南部地区汽车袭击事件的调查",
+     "link": "https://finance.eastmoney.com/news/1351,202612223960589550.html",
+     "pubDate": "Tue, 22 Dec 2026 01:27:48 +0800",
+     "summary": "据天空新闻：伊拉克安全消息人士表示，迪卡尔省警察局长亲自监督对南部地区 汽车 袭击事件的调查。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "迪卡尔省警察局长亲自监督对南部地区汽车袭击事件的调查"
+    },
+    {
+     "title": "六连涨后盘中一度跌近12% Anthropic估值与解禁压力受关注",
+     "link": "https://stock.eastmoney.com/news/11228,202612223960589026.html",
+     "pubDate": "Tue, 22 Dec 2026 01:25:20 +0800",
+     "summary": "六连涨后股价刚创新高，AI大模型开发商 Anthropic 却在纳入 纳斯达克 100指数首日遭遇抛售， 盘中跌超10% 。指数买盘退潮后，高估值与2027年初的密集解禁，将考验投资者信心。 美东时间12月21日， Anthropic 盘中最低跌至136.66美元，较前一交易日收盘价155.07美元 下跌约11.9% 。截至发稿，跌幅收窄至8.08%，报142.54美元。 此前， Anthropic 上市以来的最大单日收盘跌幅为8.5%，出现在11月20日。 注： Anthropic 近两个交易日股价走势（来源：TradingView） 美股大盘和多只大型科技股当天上涨。截至发稿，标普500指",
+     "source": "东方财富股票",
+     "zh": "六连涨后盘中一度跌近12% Anthropic估值与解禁压力受关注"
+    },
+    {
+     "title": "智利国家铜业公司已限制并停止了安第纳选矿厂的运营",
+     "link": "https://finance.eastmoney.com/news/1351,202612223960588988.html",
+     "pubDate": "Tue, 22 Dec 2026 01:25:05 +0800",
+     "summary": "智利国家 铜 业公司已限制并停止了安第纳选矿厂的运营。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "智利国家铜业公司已限制并停止了安第纳选矿厂的运营"
+    },
+    {
+     "title": "波音：777-9团队已完成认证所需飞行测试的75%，并获得开展更多认证测试的许可",
+     "link": "https://finance.eastmoney.com/news/1351,202612223960588878.html",
+     "pubDate": "Tue, 22 Dec 2026 01:25:04 +0800",
+     "summary": "波音 ：777-9团队已完成认证所需飞行测试的75%，并获得开展更多认证测试的许可。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "波音：777-9团队已完成认证所需飞行测试的75%，并获得开展更多认证测试的许可"
     },
     {
      "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
@@ -2333,32 +2397,8 @@
      "link": "https://finance.eastmoney.com/news/1345,202612213960542166.html",
      "pubDate": "Tue, 22 Dec 2026 01:19:16 +0800",
      "summary": "美东时间周一，美股三大指数高开低走，截至发稿，道琼斯指数涨0.19%，标普500指数涨0.23%， 纳斯达克 综合 指数持平。 “科技七巨头”普涨，截至发稿， 苹果 涨0.42%， 谷歌-C 涨2.49%， 英伟达 持平， 微软 涨1.88%， 亚马逊 涨1.26%，Meta涨2.11%， 特斯拉 涨0.03%。 半导体 板块逆势下跌，截至发稿， 应用材料 跌5.21%，泛林集团跌5.04%， 阿斯麦 跌3.07%， SK海力士 跌2.71%， 希捷科技 跌2.29%， 美光科技 跌1.41%。 商品市场方面，国际金银价格走弱，截至发稿，现货 黄金 跌1.09%，报3621.78美元/盎司；现",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "美股三大指数高开低走 半导体板块走弱 国际金银价格同步下挫"
-    },
-    {
-     "title": "意大利竞争监管机构就数字订阅问题对谷歌(GOOG.O)和微软(MSFT.O)展开调查",
-     "link": "https://finance.eastmoney.com/news/1416,202612223960588028.html",
-     "pubDate": "Tue, 22 Dec 2026 01:15:13 +0800",
-     "summary": "意大利竞争监管机构就数字订阅问题对谷歌(GOOG.O)和 微软 (MSFT.O)展开调查。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "意大利竞争监管机构就数字订阅问题对谷歌(GOOG.O)和微软(MSFT.O)展开调查"
-    },
-    {
-     "title": "意大利竞争监管机构就数字订阅问题对谷歌和微软展开调查",
-     "link": "https://finance.eastmoney.com/news/1351,202612223960587926.html",
-     "pubDate": "Tue, 22 Dec 2026 01:14:21 +0800",
-     "summary": "意大利竞争监管机构就数字订阅问题对谷歌和 微软 展开调查。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "意大利竞争监管机构就数字订阅问题对谷歌和微软展开调查"
-    },
-    {
-     "title": "IAEA总干事格罗西：今日与俄方就扎波罗热核电站的核安全与安保问题举行重要磋商",
-     "link": "https://finance.eastmoney.com/news/1351,202612223960587866.html",
-     "pubDate": "Tue, 22 Dec 2026 01:14:20 +0800",
-     "summary": "国际原子能机构（IAEA）总干事格罗西：今日在加里宁格勒与俄罗斯国家原子能公司总经理阿列克谢·利哈乔夫以及其他俄方高级官员就扎波罗热核电站的核安全与安保问题举行重要磋商。我们的交流重点包括该电站多次失去外部供电、应急发电机柴油燃料供应的至关重要性，以及持续军事行动之下电站工作人员的工作环境。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "IAEA总干事格罗西：今日与俄方就扎波罗热核电站的核安全与安保问题举行重要磋商"
     },
     {
      "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
@@ -2385,36 +2425,12 @@
      "zh": "10年期国债回购利率为5%。这就是节假日前上涨的原因"
     },
     {
-     "title": "I put $5,000 in a 529 for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-     "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-     "pubDate": "Mon, 21 Dec 2026 17:00:00 GMT",
-     "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
-     "source": "MarketWatch",
-     "zh": "我为我的侄子投入了 5,000 美元的 529 资金——然后他的母亲收养了一只价值 1,000 美元的狗。我要报复吗？"
-    },
-    {
-     "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-     "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-     "pubDate": "Mon, 21 Dec 2026 16:35:00 GMT",
-     "summary": "A joint venture between AT&T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market.",
-     "source": "MarketWatch",
-     "zh": "AST SpaceMobile 的股票刚刚受到美国最大无线运营商的巨大提振"
-    },
-    {
      "title": "Raiffeisen Bank International pilots cross-border stablecoin payments",
      "link": "https://www.finextra.com/newsarticle/48920/raiffeisen-bank-international-pilots-cross-border-stablecoin-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
      "pubDate": "Mon, 21 Dec 2026 16:34:00 GMT",
      "summary": "Raiffeisen Bank International (RBI) has successfully completed live stablecoin transactions from Austria to Canada and Poland.",
      "source": "Finextra",
      "zh": "Raiffeisen Bank International 试点跨境稳定币支付"
-    },
-    {
-     "title": "Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-     "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-     "pubDate": "Mon, 21 Dec 2026 16:10:00 GMT",
-     "summary": "The House is voting on an export-controls package after the Senate gave its OK over the weekend.",
-     "source": "MarketWatch",
-     "zh": "华盛顿有望限制外国获取人工智能芯片。这对英伟达和中美贸易休战意味着什么。"
     },
     {
      "title": "纳入纳指100首日，Anthropic盘中重挫11%，OpenAI融资条件收紧",
@@ -2433,14 +2449,6 @@
      "zh": "卢比奥证实，霍尔木兹袭击仍在继续，美国尚未接近解决伊朗战争"
     },
     {
-     "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-     "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-     "pubDate": "Mon, 21 Dec 2026 15:39:00 GMT",
-     "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
-     "source": "MarketWatch",
-     "zh": "准备好退休了吗？回答这 5 个问题，确保您下班后的生活是幸福的。"
-    },
-    {
      "title": "硅谷银行倒闭三年后，美国银行业流动性监管改革被曝搁浅",
      "link": "https://wallstreetcn.com/articles/3788611",
      "pubDate": "Mon, 21 Dec 2026 23:38:34 +0800",
@@ -2455,6 +2463,14 @@
      "summary": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
      "source": "CNBC",
      "zh": "在 3 月份低点获利 3 亿美元的交易员做出新的看涨标普 500 指数押注"
+    },
+    {
+     "title": "Anthropic股价跌超10% 行业大佬接连批评其AI研究限制政策",
+     "link": "https://finance.eastmoney.com/news/1351,202612213960563228.html",
+     "pubDate": "Mon, 21 Dec 2026 23:07:17 +0800",
+     "summary": "Anthropic （ANT）美股股价跌超10%，报139.56美元。此前，该股已连续六个交易日上涨。消息面上， Anthropic 于今日正式纳入 纳斯达克 100指数。近期， Anthropic 因宣布限制外部用户使用未来版本Claude开展大语言模型预训练研究而陷入争议。 英伟达 官方账号公开质疑限制研究的做法，埃隆·马斯克对此表示认同，前Meta首席AI科学家Yann LeCun也呼吁用户停止使用Claude。Hugging Face CEO Clément Delangue等业内人士则批评该政策可能加剧AI技术和能力向少数公司集中。社交媒体上还出现了抵制Claude的“Declaud",
+     "source": "东方财富资讯",
+     "zh": "Anthropic股价跌超10% 行业大佬接连批评其AI研究限制政策"
     },
     {
      "title": "魏牌首闯纯电赛道 长城汽车高端化迎来关键一战",
@@ -2479,22 +2495,6 @@
      "summary": "人工智能类股的反弹势头延续至新一周，提振美股股指期货，市场对美股年末强势收官的预期随之升温。 周一美股开盘，道指涨0.31%，标普500指数涨0.59%，纳指涨0.86%。 个股方面，Anthropic跌5.3%，该股今日正式纳入纳斯达克100指数。X-Energy涨12%，公司与亚马逊和Vistra将推进美国宾州1吉瓦先进小型模块化反应堆项目。英伟达涨2.2%、甲骨文涨3%、Coreweave涨2.4%。 美国国债收益率延续升势，10年期日内涨近5个基点，现报5.025%。 韩国首尔综指涨幅扩大至3%，三星电子涨超4%；韩国市场监管机构负责人表示，韩国股市稳定基金已经启动，监管层还在讨论将个",
      "source": "华尔街见闻",
      "zh": "AI股延续反弹势头，美股走高，英伟达涨超2%，Anthropic跌超5%，美元走弱，金油齐跌"
-    },
-    {
-     "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-     "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-     "pubDate": "Mon, 21 Dec 2026 14:37:49 GMT",
-     "summary": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager.",
-     "source": "CNBC",
-     "zh": "OpenAI 推出 Voyager，为精选公司带来先进的模型和功能"
-    },
-    {
-     "title": "海外大行加速布局“数字黄金”，黄金市场再迎投资革命？",
-     "link": "https://wallstreetcn.com/articles/3788605",
-     "pubDate": "Mon, 21 Dec 2026 22:34:22 +0800",
-     "summary": "黄金市场正从传统的实物交易向数字化持有、交易和融资延伸，海外大型银行开始争夺黄金资产数字化带来的新市场。 11月，JPMorgan、HSBC与StoneX在伦敦完成了一笔以池化黄金权益（Pooled Gold Interests，PGI）结算的实盘交易，在不移动金条的情况下实现所有权转移、清算结算和抵押品使用。与此同时，HSBC面向中国香港零售客户推出黄金代币XGT，将黄金投资拆分至0.001金衡盎司。 据HSBC全球外汇研究团队12月发布的《外汇展望》， 截至11月25日，全球流通中的黄金代币总值达到43.5亿美元。 其中，Tether Gold（XAUT）约26亿美元，Paxos Gold",
-     "source": "华尔街见闻",
-     "zh": "海外大行加速布局“数字黄金”，黄金市场再迎投资革命？"
     }
    ]
   },

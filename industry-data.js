@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/23 03:29:49",
+ "generated_at": "2026/12/23 03:49:55",
  "recent_days": 7,
  "industries": [
   {
@@ -61,7 +61,7 @@ window.INDUSTRY_DATA = {
      "title": "Are we in the middle of the next crypto war?",
      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
      "pubDate": "Tue, 22 Dec 2026 15:00:00 +0000",
-     "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+     "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
      "source": "TechCrunch AI",
      "zh": "我们是否正处于下一场加密货币战争之中？"
     },
@@ -257,6 +257,14 @@ window.INDUSTRY_DATA = {
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure",
+     "link": "https://www.eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure/",
+     "pubDate": "Tue, 22 Dec 2026 19:41:22 +0000",
+     "summary": "Explore how Wolfspeed’s silicon carbide innovations aim to boost AI data centers and grid infrastructure efficiency—watch the discussion. The post Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Wolfspeed 在 Electronica 2026：为人工智能数据中心和网格基础设施的未来提供动力"
+    },
     {
      "title": "yieldWerx IQ Reengineering Semiconductor Yield Intelligence for the Multi-Die Era",
      "link": "https://semiwiki.com/eda/yieldwerx/377650-yieldwerx-iq-reengineering-semiconductor-yield-intelligence-for-the-multi-die-era/",
@@ -471,7 +479,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 23:00:00 +0000",
      "summary": "Thirteen new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border P",
      "source": "EE Times",
-     "zh": "随着跨境推动遇到关税阻力，美国-加拿大半导体走廊增加了成员"
+     "zh": "随着跨境推动遇到关税阻力，美加半导体走廊增加成员"
     },
     {
      "title": "TekSiC closes SEK11m follow-on investment, after SEK16m first round",
@@ -488,14 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Examining the Moats Protecting PDF Solutions’ Infrastructure for Semiconductor Autonomy The decision to invest in a software company has become fraught with the fear that AI is coming to eat its business. As AI makes it easier and faster to build software and competing capabilities, investors increa",
      "source": "SemiWiki",
      "zh": "PDF 解决方案的护城河有多深？"
-    },
-    {
-     "title": "European photonic quantum computing developer orders Riber MBE 412 Cluster system",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/riber-211226.shtml",
-     "pubDate": "Mon, 21 Dec 2026 17:38:11 GMT",
-     "summary": "Molecular beam epitaxy (MBE) system maker Riber S.A. of Bezons, France has received an order for an automated MBE 412 Cluster system from a European photonic quantum computing developer...",
-     "source": "Semiconductor Today",
-     "zh": "欧洲光子量子计算开发商订购 Riber MBE 412 集群系统"
     }
    ]
   },
@@ -1199,7 +1199,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 18:03:40 +0000",
      "summary": "The results of a study through which researchers created maps of gene activity across the adult limbs of axolotls and mice indicate that the two species may share more of the molecular instructions for building and organizing limbs than their very different regenerative abilities might suggest. The ",
      "source": "GEN",
-     "zh": "老鼠与蝾螈有一些共同的肢体再生基因"
+     "zh": "小鼠与蝾螈共享一些用于再生肢体的基因"
     }
    ]
   },
@@ -1383,7 +1383,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
      "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "随着 Booster 24 完成 39A 的首次油箱测试，Starship Flight 16 二人组移至 2 号基地"
+     "zh": "随着 Booster 24 完成 39A 的首次油箱测试，Starship Flight 16 二人组移至 Pad 2"
     },
     {
      "title": "SpaceX launches Amazon Leo satellites from Florida",
@@ -1423,7 +1423,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 18 Dec 2026 02:17:01 +0000",
      "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
      "source": "Spaceflight Now",
-     "zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达州发射台上"
+     "zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达发射台上"
     },
     {
      "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
@@ -1674,6 +1674,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Report: Anthropic&apos;s frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so (METR)",
+     "link": "https://www.techmeme.com/261222/p36#a261222p36",
+     "pubDate": "Tue, 22 Dec 2026 14:35:01 -0500",
+     "summary": "METR : Report: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so &nbsp; &mdash;&nbsp; Primary assessment window: Mid-October - early December &hellip; Executive summary&nbsp; &mdash;&nbsp; Overview&nbsp;",
+     "source": "Techmeme",
+     "zh": "报告：如果有动机的话，Anthropic 的前沿内部模型可能会在未被发现的情况下破坏其监督和模型开发流程 (METR)"
+    },
+    {
+     "title": "Live-action Legend of Zelda gets first trailer",
+     "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+     "pubDate": "Tue, 22 Dec 2026 19:30:18 +0000",
+     "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
+     "source": "Ars Technica",
+     "zh": "真人版《塞尔达传说》发布首支预告片"
+    },
+    {
      "title": "英国鲜切芒果致死谜案是怎么破案的？",
      "link": "https://www.huxiu.com/article/4915971.html?f=rss",
      "pubDate": "Wed, 23 Dec 2026 03:02:55 +0800",
@@ -1709,7 +1725,7 @@ window.INDUSTRY_DATA = {
      "title": "Forgejo repo on Codeberg potentially compromised",
      "link": "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047",
      "pubDate": "Tue, 22 Dec 2026 18:36:05 +0000",
-     "summary": "Article URL: https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047 Comments URL: https://news.ycombinator.com/item?id=51011081 Points: 11 # Comments: 2",
+     "summary": "Article URL: https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047 Comments URL: https://news.ycombinator.com/item?id=51011081 Points: 25 # Comments: 10",
      "source": "Hacker News",
      "zh": "Codeberg 上的 Forgejo 存储库可能受到损害"
     },
@@ -1733,7 +1749,7 @@ window.INDUSTRY_DATA = {
      "title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
      "link": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
      "pubDate": "Tue, 22 Dec 2026 18:13:00 +0000",
-     "summary": "Article URL: https://japannews.yomiuri.co.jp/business/companies/20261211-363556/ Comments URL: https://news.ycombinator.com/item?id=51010736 Points: 57 # Comments: 14",
+     "summary": "Article URL: https://japannews.yomiuri.co.jp/business/companies/20261211-363556/ Comments URL: https://news.ycombinator.com/item?id=51010736 Points: 74 # Comments: 24",
      "source": "Hacker News",
      "zh": "网络攻击迫使日本三得利停止酒精和食品运输"
     },
@@ -1757,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
      "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
      "pubDate": "Tue, 22 Dec 2026 17:56:45 +0000",
-     "summary": "Article URL: https://www.garygitton.com/notes/rattle-lineage-audit Comments URL: https://news.ycombinator.com/item?id=51010508 Points: 164 # Comments: 63",
+     "summary": "Article URL: https://www.garygitton.com/notes/rattle-lineage-audit Comments URL: https://news.ycombinator.com/item?id=51010508 Points: 188 # Comments: 67",
      "source": "Hacker News",
      "zh": "Rattle，Anthropic 的新语言：70% 来自开源，低于 6% 的净新代码？"
     },
@@ -1866,14 +1882,6 @@ window.INDUSTRY_DATA = {
      "zh": "Epic 喜加一：《抓抓地牢》游戏免费领取"
     },
     {
-     "title": "On a podcast, Jensen Huang says he worked with Nvidia&apos;s board to create a succession plan with an \"interim chief operating team\" if he is \"hit by a bus\" (Bloomberg)",
-     "link": "https://www.techmeme.com/261222/p30#a261222p30",
-     "pubDate": "Tue, 22 Dec 2026 11:05:01 -0500",
-     "summary": "Bloomberg : On a podcast, Jensen Huang says he worked with Nvidia's board to create a succession plan with an &ldquo;interim chief operating team&rdquo; if he is &ldquo;hit by a bus&rdquo; &nbsp; &mdash;&nbsp; Nvidia Corp. Chief Executive Officer Jensen Huang said he recently worked with the board t",
-     "source": "Techmeme",
-     "zh": "黄仁勋在播客中表示，如果他“被公共汽车撞倒”，他会与 Nvidia 董事会合作，制定一个由“临时首席运营团队”组成的继任计划（彭博社）"
-    },
-    {
      "title": "What if your data analytics agent can learn in between requests?",
      "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
      "pubDate": "Tue, 22 Dec 2026 16:00:00 +0000",
@@ -1904,14 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 22 日消息，12 月 21 日，无锡梁溪科技城数智经济产业园内，搭载昇腾 950DT 芯片的智能算力集群正式上线。 这是无锡首个搭载该芯片的智能算力集群，作为梁溪科技城公共算力服务平台的核心工程，面向人工智能产业提供国产高性能算力供给。 该集群部署华为 Atlas 650E 算力服务器，单机搭载 8 颗昇腾 950DT 芯片。昇腾 950DT 是华为面向 AI 新阶段推出的旗舰算力芯片，搭载自研高速内存与高带宽互联技术，相比前代产品在计算效率、显存容量和多卡协同延迟上均有提升，可承接大模型微调训练、长上下文智能体及多模态生成等任务。 IT之家注：昇腾 950DT 是华为昇",
      "source": "IT之家",
      "zh": "无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证"
-    },
-    {
-     "title": "支持侧载！华为 MateBook 鸿蒙电脑获 HarmonyOS 7.0.0.136 升级，允许安装非应用市场 App",
-     "link": "https://www.ithome.com/1/045/994.htm",
-     "pubDate": "Tue, 22 Dec 2026 15:47:22 GMT",
-     "summary": "IT之家 12 月 22 日消息，华为官方今日发布多款 MateBook 鸿蒙电脑的版本升级说明，宣布 MateBook Pro、MateBook Fold 非凡大师、MateBook 14 鸿蒙版、MateBook Pro S 等系列推送了 HarmonyOS 7.0.0.136SP7 升级。 ▲ IT之家图赏：华为 MateBook 14 鸿蒙版实拍 值得一提的是， 新版本支持了侧载能力，允许来自非应用市场的应用进行本地安装 。IT之家附鸿蒙电脑 HarmonyOS 7.0.0.136 版本升级内容如下： 【充电】 超级快充 Turbo 模式支持更多开启方式，可根据需要选择“智能开启”、“",
-     "source": "IT之家",
-     "zh": "支持侧载！华为 MateBook 鸿蒙电脑获 HarmonyOS 7.0.0.136 升级，允许安装非应用市场 App"
     }
    ]
   },
@@ -1921,6 +1921,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "X users are reporting issues with media playback (Update: Working again)",
+     "link": "https://www.androidauthority.com/x-media-playback-issues-3749430/",
+     "pubDate": "Tue, 22 Dec 2026 19:36:16 +0000",
+     "summary": "Are you having trouble with X?",
+     "source": "Android Authority",
+     "zh": "X 用户报告媒体播放问题（更新：再次工作）"
+    },
     {
      "title": "Exclusive code drops Baseus BC2s clip-on earbuds to $28.99",
      "link": "https://www.androidauthority.com/baseus-bc2s-promo-code-deal-3749435/",
@@ -2082,14 +2090,6 @@ window.INDUSTRY_DATA = {
      "zh": "谷歌承认，由于人工智能，搜索中“点击查看来源的人大大减少”"
     },
     {
-     "title": "Android 18 could notify you about daylight saving time changes back home",
-     "link": "https://www.androidauthority.com/android-18-daylight-saving-time-zone-notifications-apk-teardown-3749290/",
-     "pubDate": "Tue, 22 Dec 2026 16:48:19 +0000",
-     "summary": "Users could also see when the next clock change occurs in their home time zone.",
-     "source": "Android Authority",
-     "zh": "Android 18 可以通知您家乡夏令时的变化"
-    },
-    {
      "title": "Deals: Fitbit Air, Google Pixel phone $499, Googlebook $400 off, S26 Ultra up to $490 off, more",
      "link": "https://9to5google.com/2026/12/22/deals-fitbit-air-google-pixel-phone-googlebook-s26-ultra/",
      "pubDate": "Tue, 22 Dec 2026 16:46:47 +0000",
@@ -2170,6 +2170,70 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Cboe reproposes rule adoption to codify 'disruptive' activity",
+     "link": "https://seekingalpha.com/news/4685921-cboe-reproposes-rule-adoption-to-codify-disruptive-activity?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 14:46:15 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "芝加哥期权交易所重新提议采用规则将“破坏性”活动编入法典"
+    },
+    {
+     "title": "SharkNinja shares buckle as FDA opens inquiry into CryoGlow masks",
+     "link": "https://seekingalpha.com/news/4685919-sharkninja-shares-buckle-as-fda-opens-inquiry-into-cryoglow-masks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 14:41:57 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "随着 FDA 对 CryoGlow 口罩展开调查，SharkNinja 股价下跌"
+    },
+    {
+     "title": "Expro cut to Sell equivalent at Barclays as addition of Baker Hughes subsea raises questions",
+     "link": "https://seekingalpha.com/news/4685917-expro-cut-to-sell-equivalent-at-barclays-addition-of-baker-hughes-subsea-raises-questions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 14:34:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "由于贝克休斯海底业务的增加引发了疑问，巴克莱银行的Expro削减至卖出同等水平"
+    },
+    {
+     "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+     "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+     "pubDate": "Tue, 22 Dec 2026 19:32:00 GMT",
+     "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+     "source": "MarketWatch",
+     "zh": "“随着年龄的增长，房子变得充满敌意”：我们花了 35,000 美元为我们的退休生活打造“永远”的安全之家"
+    },
+    {
+     "title": "Broadcom, AT&T face UVA lawsuit over semiconductor patents",
+     "link": "https://seekingalpha.com/news/4685920-broadcom-att-face-uva-lawsuit-over-semiconductor-patents?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 14:31:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Broadcom、AT&T 面临 UVA 半导体专利诉讼"
+    },
+    {
+     "title": "“不能再等美国了” 内塔尼亚胡称离任前一天下令打伊朗",
+     "link": "https://finance.eastmoney.com/news/11798,202612233961633067.html",
+     "pubDate": "Wed, 23 Dec 2026 03:31:02 +0800",
+     "summary": "据新华社报道，以色列新任总理艾森科特定于22日与美国总统特朗普在美国佛罗里达州海湖庄园举行首次面对面会晤。艾森科特访美前，前任以总理、现反对派领导人内塔尼亚胡21日抛出言论称，他于本月9日、即艾森科特政府上台前一天，作为看守政府总理下令军方做好准备，在接下来的几天内对伊朗发动军事打击，不论美方是否参与。 “不能再等美国了。”内塔尼亚胡说，“我们将不得不在我们定下的日期行动，最好是和美国人一起，但如果必要，没有他们，我们也得行动。”他指责艾森科特政府一上台，就取消了他的指令。“历史将评判这一决定的代价，这严重影响以色列的安全。” 美国阿克西奥斯新闻网站21日报道，内塔尼亚胡的说法引人关注，因为事",
+     "source": "东方财富股票",
+     "zh": "“不能再等美国了” 内塔尼亚胡称离任前一天下令打伊朗"
+    },
+    {
+     "title": "OpenAI为ChatGPT新增金融服务功能",
+     "link": "https://finance.eastmoney.com/news/1416,202612233961632815.html",
+     "pubDate": "Wed, 23 Dec 2026 03:25:06 +0800",
+     "summary": "OpenAI表示，已对ChatGPT进行升级，为金融机构提供更丰富的分析工具和数据。公司表示，GPT-6.3 Astra具备更强的金融推理能力，能够筛查金融文件和财报电话会议文字记录。OpenAI新增了两个金融数据集，提供一致预期、非上市公司概况及其他信息， 银行 、 资产管理 公司和投资机构均可使用上述新功能，现有企业客户也可申请使用。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "OpenAI为ChatGPT新增金融服务功能"
+    },
+    {
+     "title": "美股三大指数震荡走低 纳指跌超1% 芯片股集体下挫 国际油价上涨",
+     "link": "https://finance.eastmoney.com/news/1345,202612223961572625.html",
+     "pubDate": "Wed, 23 Dec 2026 03:24:38 +0800",
+     "summary": "美东时间周二，美股三大指数震荡走低， 截至发稿， 道琼斯指数跌0.18%，标普500指数跌0.58%， 纳斯达克 综合 指数跌1.24%。 芯片股集体下挫，截至发稿，费城 半导体 指数跌4.82%。个股方面，Cerebras跌9.49%，AMD跌6.30%， 应用材料 跌6.22%， 闪迪 跌6.21%， 拉姆研究 跌6.08%， SK海力士 跌5.21%，ARM跌4.87%， 阿斯麦 跌4.45%， 英特尔 跌4.32%， 希捷科技 跌3.78%，恩智浦跌3.67%， 美光科技 跌3.54%， 台积电 跌3.44%， 博通 跌3.07%。 商品市场方面，国际油价走强，截至发稿，WTI原油 期",
+     "source": "东方财富股票",
+     "zh": "美股三大指数震荡走低 纳指跌超1% 芯片股集体下挫 国际油价上涨"
+    },
+    {
      "title": "伊拉克总理就境内袭击事件会见美临时代办",
      "link": "https://finance.eastmoney.com/news/11790,202612233961632743.html",
      "pubDate": "Wed, 23 Dec 2026 03:20:05 +0800",
@@ -2202,36 +2266,12 @@ window.INDUSTRY_DATA = {
      "zh": "社会保障资金可能会比预期更快耗尽。以下是您每月的支票可能会被削减多少。"
     },
     {
-     "title": "马斯克表示：Neuralink的Blindsight已准备好进行首次人类植入 目前正等待美国食品药品监督管理局（FDA）批准该设备能够恢复完全失明者的视力",
-     "link": "https://finance.eastmoney.com/news/1360,202612233961632327.html",
-     "pubDate": "Wed, 23 Dec 2026 03:12:54 +0800",
-     "summary": "马斯克表示，Neuralink的Blindsight已准备好进行首次人类植入，目前正等待美国食品药品监督管理局（FDA）批准。该设备能够恢复完全失明者的视力，已经在猴子身上研究了5年。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "马斯克表示：Neuralink的Blindsight已准备好进行首次人类植入 目前正等待美国食品药品监督管理局（FDA）批准该设备能够恢复完全失明者的视力"
-    },
-    {
      "title": "BlackBerry rallies 15% in six sessions, yet Wall Street sticks to hold",
      "link": "https://seekingalpha.com/news/4685882-blackberry-rallies-15-in-six-sessions-yet-wall-street-sticks-to-hold?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 22 Dec 2026 14:12:12 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "黑莓在六个交易日中上涨 15%，但华尔街坚持持有"
-    },
-    {
-     "title": "自变量“椰仔”切入商用生活服务，技术故事退潮，B端场景成具身智能落地突围主战场",
-     "link": "https://finance.eastmoney.com/news/1355,202612233961632217.html",
-     "pubDate": "Wed, 23 Dec 2026 03:10:03 +0800",
-     "summary": "12月22日，自变量 机器人 推出新一代通用服务 机器人 “ 椰仔 ”。《每日经济新闻》记者（以下简称每经记者）从自变量方面采访了解到， 椰仔 主打To B（面向企业）商用市场，定价暂未公开，未来或将针对 酒店 、康养、文旅等场景采用项目制的商务模式。 值得一提的是，与多数仍停留在单品发布层面的 机器人 不同，自变量自今年4月官宣WALL-B世界统一模型以来，已先后落地家庭 机器人 量子2号、 物流 分拣双臂 机器人 与椰仔服务 机器人 ，三款产品，全部共享同一套 WALL-B模型底座 。作为通用路线在商用生活服务场景的首个整机样本，椰仔的发布意味着通用具身智能已从家庭、工业两大验证场景，正式",
-     "source": "东方财富股票",
-     "zh": "自变量“椰仔”切入商用生活服务，技术故事退潮，B端场景成具身智能落地突围主战场"
-    },
-    {
-     "title": "国际货币基金组织称，执董会完成对乌克兰四年期扩展基金便利安排的审查，允许拨付约16亿美元",
-     "link": "https://finance.eastmoney.com/news/1959,202612233961632547.html",
-     "pubDate": "Wed, 23 Dec 2026 03:06:02 +0800",
-     "summary": "国际货币基金组织称，执董会完成对乌克兰四年期扩展基金便利安排的审查，允许拨付约16亿美元。鉴于冲突预计将持续至2027年，经济前景已经恶化，预计乌克兰到2026年底通胀率仍将维持在12%的高位，到2027年底将降至8.5%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "国际货币基金组织称，执董会完成对乌克兰四年期扩展基金便利安排的审查，允许拨付约16亿美元"
     },
     {
      "title": "GM's valuation may get a boost as its defense business grows",
@@ -2248,38 +2288,6 @@ window.INDUSTRY_DATA = {
      "summary": "Researchers at METR say tech company’s most advanced models are capable of sabotaging internal oversight",
      "source": "Financial Times",
      "zh": "研究发现，Anthropic 的内部控制不足以检测“流氓”人工智能代理"
-    },
-    {
-     "title": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna",
-     "link": "https://seekingalpha.com/news/4685916-stock-market-is-pricing-4-5-interest-rate-hikes-totaling-100-125-bps-smbcs-joe-lavorgna?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 14:00:08 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SMBC 的 Joe Lavorgna 表示，股市预计将加息 4-5 次，总计 100-125 个基点"
-    },
-    {
-     "title": "Anthropic's OSS Scanner finds significant amount of vulnerabilities across codebases",
-     "link": "https://seekingalpha.com/news/4685895-anthropics-oss-scanner-finds-significant-amount-of-vulnerabilities-across-codebases?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 13:58:47 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Anthropic 的 OSS 扫描程序发现代码库中存在大量漏洞"
-    },
-    {
-     "title": "Quantum retreats 9% as technology stocks trade lower",
-     "link": "https://seekingalpha.com/news/4685915-quantum-retreats-9-percent-as-technology-stocks-trade-lower?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 13:58:47 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "科技股走低，量子指数下跌 9%"
-    },
-    {
-     "title": "CDC 'Measles Elimination Plan' could take as long as seven years to finish",
-     "link": "https://seekingalpha.com/news/4685902-cdc-measles-elimination-plan-could-take-as-long-as-seven-years-to-finish?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 13:57:35 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "CDC“麻疹消除计划”可能需要长达七年才能完成"
     },
     {
      "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
@@ -2320,14 +2328,6 @@ window.INDUSTRY_DATA = {
      "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
      "source": "MarketWatch",
      "zh": "《匹配法案》通过后，英伟达和其他芯片股纷纷下滑。中国的下一步行动是个大问题。"
-    },
-    {
-     "title": "美股三大指数震荡走低 纳指跌超1% 芯片股集体下挫 国际油价持续攀升",
-     "link": "https://finance.eastmoney.com/news/1345,202612223961572625.html",
-     "pubDate": "Wed, 23 Dec 2026 02:09:38 +0800",
-     "summary": "美东时间周二，美股三大指数震荡走低， 截至发稿， 道琼斯指数跌0.26%，标普500指数跌0.76%， 纳斯达克 综合 指数跌1.55%。 芯片股集体下挫，截至发稿，费城 半导体 指数跌超5%。个股方面，Cerebras跌10.75%， 闪迪 跌7.62%， 拉姆研究 跌7.49%，AMD跌7.47%， 应用材料 跌7.27%， 英特尔 跌5.90%， SK海力士 跌5.75%，ARM跌5.13%， 阿斯麦 跌4.95%， 希捷科技 跌4.87%，恩智浦跌4.26%， 台积电 跌4.25%， 美光科技 跌4.15%， 博通 跌3.49%。 商品市场方面，国际油价走强，截至发稿，WTI原油 期货",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数震荡走低 纳指跌超1% 芯片股集体下挫 国际油价持续攀升"
     },
     {
      "title": "What ‘Trump accounts’ can teach children about investing",
@@ -2378,14 +2378,6 @@ window.INDUSTRY_DATA = {
      "zh": "亚马逊与 Instinct 合作将代理商务带入购物领域"
     },
     {
-     "title": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
-     "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
-     "pubDate": "Tue, 22 Dec 2026 17:12:00 GMT",
-     "summary": "The health insurer’s stock has soared 72% so far this year. Will 2027 be another banner year?",
-     "source": "MarketWatch",
-     "zh": "得益于 Medicare Advantage，Humana 的股价正在飙升。这是明年可以测试的内容。"
-    },
-    {
      "title": "标普将英伟达评级下调至AA- 展望负面",
      "link": "https://stock.eastmoney.com/news/11228,202612233961619425.html",
      "pubDate": "Wed, 23 Dec 2026 01:06:17 +0800",
@@ -2408,6 +2400,14 @@ window.INDUSTRY_DATA = {
      "summary": "AI助手开始替人操作电脑，但这项能力的价格并不便宜。 OpenAI上周推出新功能Skydive，用户可以通过语音指挥AI接管鼠标、操作电脑，完成整理文件、填写表格、浏览网页等任务。与早期依赖单张截图、逐步执行指令的电脑操作工具不同，Skydive通过实时视频流理解屏幕内容，试图让AI操作速度达到甚至超过人类。 彭博社记者Natalie Lung经过一周实测发现，Skydive确实能节省时间：它可以理解自然语音，在操作受阻时自行寻找替代路径，甚至能在约40秒内完成浏览网页、查找文章和保存社交媒体帖子的任务。但效率提升背后，是持续的视频分析带来的高昂算力消耗。 目前， Skydive仅向每月100",
      "source": "华尔街见闻",
      "zh": "ChatGPT新功能Skydive有多烧钱？月费500美元，每周却只能用25小时！"
+    },
+    {
+     "title": "美国最大电网拍卖在即：价格几乎注定触顶，真正的悬念是美国到底有多缺电？",
+     "link": "https://wallstreetcn.com/articles/3788699",
+     "pubDate": "Wed, 23 Dec 2026 00:25:41 +0800",
+     "summary": "美国最大电网即将公布新一轮容量拍卖结果，价格几乎已无悬念，但电力供应缺口可能再创历史新高。 美东时间周二下午4点后，覆盖美国从芝加哥到弗吉尼亚州、为6700万人提供电力服务的电网运营商PJM Interconnection，将公布2029年6月至2030年5月交付年度的容量拍卖结果。 市场普遍预计， 本轮出清价格将达到每兆瓦·日337.83美元的监管上限，连续第四次触顶。 据Zerohedge分析， 本轮拍卖的容量缺口预计将从7月的6.8吉瓦（GW）扩大至约8吉瓦，甚至可能逼近10吉瓦。与此同时，若没有价格上限，模拟出清价格可能高达每兆瓦·日594美元，较实际限价高出76%。 更值得关注的是，",
+     "source": "华尔街见闻",
+     "zh": "美国最大电网拍卖在即：价格几乎注定触顶，真正的悬念是美国到底有多缺电？"
     }
    ]
   },

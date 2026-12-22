@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/22 08:12:22",
+ "generated_at": "2026/12/22 08:32:00",
  "recent_days": 7,
  "industries": [
   {
@@ -554,14 +554,6 @@ window.INDUSTRY_DATA = {
      "zh": "AI models still fall short of professional mechanical engineering standards, study finds"
     },
     {
-     "title": "Human Stories Behind the Robot: the human doubt behind intelligent robots",
-     "link": "https://robohub.org/human-stories-behind-the-robot-the-human-doubt-behind-intelligent-robots/",
-     "pubDate": "Mon, 21 Dec 2026 13:11:10 +0000",
-     "summary": "How do you build an independent research career when uncertainty, rejection and self-doubt are part of the job? In this episode of Human Stories Behind the Robots, Professor Shan Luo, Chair of Robotics and AI at King’s College London, shares his journey through tactile sensing, computer vision and r",
-     "source": "Robohub",
-     "zh": "Human Stories Behind the Robot: the human doubt behind intelligent robots"
-    },
-    {
      "title": "Video Friday: All Terrain Quadruped Rocks Arms",
      "link": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
      "pubDate": "Fri, 18 Dec 2026 17:30:01 +0000",
@@ -570,28 +562,12 @@ window.INDUSTRY_DATA = {
      "zh": "Video Friday: All Terrain Quadruped Rocks Arms"
     },
     {
-     "title": "Congratulations to the IEEE RAS Humanoids 2026 award winners",
-     "link": "https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/",
-     "pubDate": "Fri, 18 Dec 2026 16:55:55 +0000",
-     "summary": "The main hall at IEEE RAS Humanoids 2026, held in Santa Clara from 6-9 December. Congratulations to the award winners at IEEE-RAS Humanoids 2026! It’s always inspiring to see the creativity and rigor of the robotics community, and this year’s winners are no exception. Mike Stilman Award Foundational",
-     "source": "Robohub",
-     "zh": "Congratulations to the IEEE RAS Humanoids 2026 award winners"
-    },
-    {
      "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
      "link": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
      "pubDate": "Wed, 16 Dec 2026 15:00:02 +0000",
      "summary": "The first humanoid robot that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in humanoid robot deployments. The new capability could also vastly expand the range of environments and the scope of tasks humanoids",
      "source": "IEEE Spectrum 机器人",
      "zh": "Ping-Pong Robot Is a Breakthrough for Humanoids"
-    },
-    {
-     "title": "Robots in society, business and culture: November 2026",
-     "link": "https://robohub.org/robots-in-society-business-and-culture-november-2026/",
-     "pubDate": "Wed, 16 Dec 2026 10:57:28 +0000",
-     "summary": "By Emmet Cole In our monthly series, we showcase a selection of robotics stories from society, business, research and culture, as we track the field’s ongoing journey from specialized industrial machines to an increasingly visible social phenomenon. Balance in all things What happens when you put wh",
-     "source": "Robohub",
-     "zh": "Robots in society, business and culture: November 2026"
     },
     {
      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
@@ -1722,28 +1698,44 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "卖100赚99?大A公司这么暴利?闭眼买有亏钱风险吗?",
-     "link": "https://www.huxiu.com/article/4914669.html?f=rss",
-     "pubDate": "Tue, 22 Dec 2026 08:00:00 +0800",
-     "summary": "玩抢银行模拟器，&nbsp;不如大A开公司？&nbsp; 毛利率高达99%，&nbsp;是什么神仙生意？&nbsp; 买高毛利率的股票，&nbsp;会有赚钱的风险吗？",
+     "title": "还贷、赎回和结汇：2026年前11月资金流转",
+     "link": "https://www.huxiu.com/article/4915570.html?f=rss",
+     "pubDate": "Tue, 22 Dec 2026 08:15:08 +0800",
+     "summary": "本文来自微信公众号： 王剑的角度 ，作者：王剑的角度，原文标题：《【随笔】还贷、赎回和结汇：2026年前11月资金流转》 我们延续前几篇文章的框架，观察前11个月实体部门（含居民、非金融企业）资金的来源与去向。 前11个月资金来源合计28.02万亿元，同比少增1.57万亿元；11月单月新增1.83万亿元，同比少增6992亿元，资金来源收缩较前期加深。结构上，居民贷款收缩进一步扩大，企业贷款总量仍弱，但企业中长期贷款在11月明显改善，显示企业融资并非全面走弱，而是出现了政策性项目融资改善、其他融资渠道承压的分化。 资金去向也出现边际变化，11月居民存款大幅增加，金融投资新增明显降温。受债券市场信",
      "source": "虎嗅",
-     "zh": "卖100赚99?大A公司这么暴利?闭眼买有亏钱风险吗?"
+     "zh": "还贷、赎回和结汇：2026年前11月资金流转"
     },
     {
-     "title": "AI短剧横扫海外，为什么还是不赚钱？",
-     "link": "https://www.huxiu.com/article/4915565.html?f=rss",
-     "pubDate": "Tue, 22 Dec 2026 07:57:55 +0800",
-     "summary": "本文来自微信公众号： 锦缎 ，作者：海星 亚历山大·格申克龙在《经济落后的历史透视》里提出过一个判断：落后并不只是劣势，相对落后本身会形成一种社会压力，逼着后来者寻找非对称的追赶路径。 眼下，这种压力落到了中国互联网行业身上。行至2026年岁末，中国互联网股价表现堪称一场灾难，但是从长期乐观的点来看，未来经营的新主线倒是越来越清楚：加速发展AI与提升海外业务占比。 而这两条线最早交汇的地方，不是电商，也不是游戏，而是短剧。抛开内容成瘾性、监管之类的争议不谈，这篇文章真正想讨论的是：从这个最早的切面里，能不能看到互联网企业未来破局的路径，以及这条路上挑战有哪些？ 01 出海成为必选项，也进入深水",
+     "title": "代拍转行“陪爬”调查：曾百万路透，也影视寒冬？",
+     "link": "https://www.huxiu.com/article/4915495.html?f=rss",
+     "pubDate": "Tue, 22 Dec 2026 08:10:07 +0800",
+     "summary": "本文来自微信公众号： 娱乐资本论 ，作者：娱子酱团队，题图来自：视觉中国 影视寒冬寒到代拍了？ 近日，拍过《山河令》路透、圈里叫得上号的代拍&ldquo;宁采臣&rdquo;，把微博名改成了&ldquo;拍图的宁采臣-泰山陪爬&rdquo;，定位是：情绪陪伴、节奏不赶路、体力在线。 面对网友是以后不干了，还是暂时不干了的疑问，他留下一句：&ldquo;如果陪爬能挣个温饱，以后不代拍了。&rdquo; 据悉，耽改最火的那两年，他靠路透赚到过七位数；后来的古偶大剧，也是百万级进账。一个头部代拍为什么突然转行？当横店的剧组少下来，那些靠镜头的人又在靠什么谋生？带着这些疑问，今天，河豚君与三位一线的代",
      "source": "虎嗅",
-     "zh": "AI短剧横扫海外，为什么还是不赚钱？"
+     "zh": "代拍转行“陪爬”调查：曾百万路透，也影视寒冬？"
     },
     {
-     "title": "ST西王：治理失守，主业承压",
-     "link": "https://www.huxiu.com/article/4915564.html?f=rss",
-     "pubDate": "Tue, 22 Dec 2026 07:55:04 +0800",
-     "summary": "本文来自微信公众号： 斑马消费 ，作者：沈庹 一年多时间里，ST西王的巨额资金反复腾挪划转，直到日前一则公告捅破了这层窗户纸，数万股东才得以知晓全貌。 这是一起典型的由实控人主导、高管集体配合上演的违规事件。尽管相关资金已经归还到位，但在资金占用期间，既无人干预纠偏，也未按要求及时对外披露，教训发人深省。 ST西王是国内玉米油头部企业，依托于西王集团玉米加工板块，能够稳定获取上游原料，同时也长期被关联关系牵绊。与西王集团盘根错节的历史纠葛，持续给上市公司内控治理埋下风险隐患。 8亿资金腾挪 ST西王近4万股东，头一次通过公开渠道获悉，上市公司超8亿元资金遭关联方占用，与此同时，关联方又向上市公",
+     "title": "都说AI发展要减速？哥大教授深圳演讲：减不了，有一因素被绝大多数人忽略",
+     "link": "https://www.huxiu.com/article/4915568.html?f=rss",
+     "pubDate": "Tue, 22 Dec 2026 08:06:17 +0800",
+     "summary": "本文来自微信公众号： 返朴 ，作者：Hod Lipson 2026年12月14日，首届PULSE 2026国际AI硬件科技大秀在深圳湾BASE数字艺术中心举办。美国哥伦比亚大学机械工程系主任Hod Lipson受邀发表题为《下一代人工智能：Physical AI，不必畏惧，主动驾驭！》（The Next AI:Physical AI.Don’t fear!Steer!）的演讲，探讨人工智能加速发展的内在动力、物理人工智能面临的挑战，以及机器产生自我意识的可能性。“Don’t Fear,Steer”是Lipson近年来反复强调的主张。在他看来，随着AI逐渐获得超越人类直觉的创造能力，人类仍然承担",
      "source": "虎嗅",
-     "zh": "ST西王：治理失守，主业承压"
+     "zh": "都说AI发展要减速？哥大教授深圳演讲：减不了，有一因素被绝大多数人忽略"
+    },
+    {
+     "title": "两次代言遭争议，波司登寻新出路",
+     "link": "https://www.huxiu.com/article/4915567.html?f=rss",
+     "pubDate": "Tue, 22 Dec 2026 08:03:13 +0800",
+     "summary": "本文来自微信公众号： 中国企业家杂志 ，编辑：米娜，作者：李欣 今年冬天，山姆、北大文创的羽绒服接连卖断货，也让波司登的溢价空间被持续压缩。 这个冬天，对波司登来说有点冷。 12月11日，在谷爱凌因华裔厨师遇袭身亡一事陷入舆论争议后，消费者发现，波司登天猫、抖音旗舰店悄悄撤下了谷爱凌的宣传物料，搜索“谷爱凌同款”已无商品链接。而仅仅约9天前，这位冬奥冠军、与波司登合作四年的品牌代言人才发布了最新的波司登广告。 据悉，波司登并未终止双方的正式合作，而是先撤下物料，避免争议在市场扩散，又不必承担解约的确定损失，以规避短期风险。而波司登这套“悄撤图”的低调切割，也被外界视为品牌在争议面前的暧昧与犹疑",
+     "source": "虎嗅",
+     "zh": "两次代言遭争议，波司登寻新出路"
+    },
+    {
+     "title": "Edge AI Daily 早报（12月22日）",
+     "link": "https://www.tmtpost.com/8248688.html",
+     "pubDate": "Tue, 22 Dec 2026 08:02:24 +0800",
+     "summary": "OpenAI以Voyager向筛选后的企业受控开放未发布GPT-Ada，GPT-6.3 Astra与GPT-Live-1.2把竞争推向推理交付与实时交互；Anthropic年化营收突破470亿美元，限制下一代Opus参与预训练研究，并为52.5亿美元数据中心债券承担利息。微软纳德拉警示AI防御成本失控，Meta因盗版书上传面临非法分发指控，Anthropic开源Rattle以编译期验证应对AI代码风险。",
+     "source": "钛媒体",
+     "zh": "Edge AI Daily 早报（12月22日）"
     },
     {
      "title": "Google launches Antigravity apps for Android and iOS; they&apos;re not currently available in the European Economic Area, the UK, or Switzerland (Ana Maria Constantin/The Next Web)",
@@ -1752,14 +1744,6 @@ window.INDUSTRY_DATA = {
      "summary": "Ana Maria Constantin / The Next Web : Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland &nbsp; &mdash;&nbsp; Google's app for managing AI coding agents is out on Android and iOS, but not in the EEA, the UK or S",
      "source": "Techmeme",
      "zh": "Google launches Antigravity apps for Android and iOS; they&apos;re not currently available in the European Economic Area, the UK, or Switzerland (Ana Maria Constantin/The Next Web)"
-    },
-    {
-     "title": "会稽山闪电换帅：新鲜的一哥，流水的啤酒人",
-     "link": "https://www.huxiu.com/article/4915563.html?f=rss",
-     "pubDate": "Tue, 22 Dec 2026 07:54:53 +0800",
-     "summary": "本文来自微信公众号： 斑马消费 ，作者：杨伟 将会稽山送上“黄酒一哥”的宝座后，公司总经理唐桂江却闪电辞职。 12月20日晚间，会稽山披露公告，总经理唐桂江因个人原因辞去上市公司所有职务，他在这个位置上才干了十个月。 接替唐桂江执掌会稽山经营大权的，是同样出身啤酒行业的易文新，他的前一份工作是惠泉啤酒总经理。 换帅的同时，会稽山拿出了一份“半价”员工持股计划，希望用更实在的利益与易文新等管理层及核心骨干深度绑定，刺激未来3年的增长。 “啤酒人”当道，三年三换帅 今年52岁的唐桂江是一位资深“啤酒人”，历任百威啤酒成都大区经理，华润雪花营销中心副总经理，四川、贵州营销中心总经理，销售管理部总监等",
-     "source": "虎嗅",
-     "zh": "会稽山闪电换帅：新鲜的一哥，流水的啤酒人"
     },
     {
      "title": "联想“掌上 Win11 折叠屏”概念机曝光：11.6 英寸、不到 449 克、单手可握",
@@ -1778,14 +1762,6 @@ window.INDUSTRY_DATA = {
      "zh": "马斯克和 SpaceX 开始向 920 万名美国儿童赠送股票，总价值约 28 亿美元"
     },
     {
-     "title": "把产业底座做厚，把新局打开",
-     "link": "https://www.huxiu.com/article/4915562.html?f=rss",
-     "pubDate": "Tue, 22 Dec 2026 07:50:12 +0800",
-     "summary": "本文来自微信公众号： 路演时间 ，作者：路演时间 ——新质生产力视野下的工艺配件与产业协同：条件化研判假说与可审计科目 这篇文章要回答的问题只有一个：一个国家、一个地方，为什么值得在配件、配件生产工艺、以及把工艺实现出来的那些人身上长期投入，以及这种投入在什么条件下才成立。 新质生产力成为产业政策的关键词之后，讨论多集中在技术革命性突破、未来产业、人工智能与算力这些显眼处。同样值得关注的是另一头：一项新技术要变成一个新产业，中间要经过一段很长的路，从样品到批量，从参数到良率，从单点突破到上下游配套同步到位。这段路不写在论文的结论里，也不写在发布会的演示文稿上，它写在工艺文件、中试记录、检测报告",
-     "source": "虎嗅",
-     "zh": "把产业底座做厚，把新局打开"
-    },
-    {
      "title": "OpenAI 提议以“困惑度”为 AI 发展限速标尺，GPT-4o 和 o1 却拿到了相同的分数",
      "link": "https://www.ithome.com/1/045/437.htm",
      "pubDate": "Mon, 21 Dec 2026 23:45:45 GMT",
@@ -1794,12 +1770,12 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI 提议以“困惑度”为 AI 发展限速标尺，GPT-4o 和 o1 却拿到了相同的分数"
     },
     {
-     "title": "在首尔，兴趣如何长成好逛小店？",
-     "link": "https://www.huxiu.com/article/4915561.html?f=rss",
-     "pubDate": "Tue, 22 Dec 2026 07:45:12 +0800",
-     "summary": "本文来自微信公众号： 感性城市SCity ，作者：幺幺 ◎一家店能开十几年，靠的不是赶上风口，是店主自己就爱这件事。 在首尔开店，竞争与迭代高度激烈。 圣水洞汉南洞的街区永远在更新：这个月到访，逛的是香氛，下个月就换成美妆。热度高时排长队，风潮之后，有的店就消失，而大家好像也习惯了这样。 但我们想聊的，是另一类门店。 它们也会出现在城市攻略里，也有人专程打卡，漂亮的门头、有秩序的陈列、好拍的氛围，一个不缺，但走近了发现：有些已经安稳开了几年，甚至十几年。 它们的生命力，不在「市场流行什么」，甚至相反。 这些首尔小店的起步，是因为受众不多的冷门歌单，是因为对爱好的兴趣，甚至是对起步艰难的、初创设",
-     "source": "虎嗅",
-     "zh": "在首尔，兴趣如何长成好逛小店？"
+     "title": "Apple Container",
+     "link": "https://github.com/apple/container",
+     "pubDate": "Mon, 21 Dec 2026 23:42:42 +0000",
+     "summary": "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 16 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "Apple Container"
     },
     {
      "title": "Meta 推出 Muse Network，智能体能帮你和朋友约饭",
@@ -1821,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Opus 5.6 can't write a tokenizer",
      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
      "pubDate": "Mon, 21 Dec 2026 23:34:20 +0000",
-     "summary": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 35 # Comments: 2",
+     "summary": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 254 # Comments: 62",
      "source": "Hacker News",
      "zh": "Opus 5.6 can't write a tokenizer"
     },
@@ -1845,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "An Update from the GameMaker Team",
      "link": "https://gamemaker.io/en/blog/gamemaker-team-update",
      "pubDate": "Mon, 21 Dec 2026 23:26:51 +0000",
-     "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-team-update Comments URL: https://news.ycombinator.com/item?id=50999149 Points: 12 # Comments: 1",
+     "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-team-update Comments URL: https://news.ycombinator.com/item?id=50999149 Points: 30 # Comments: 13",
      "source": "Hacker News",
      "zh": "An Update from the GameMaker Team"
     },
@@ -1869,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
      "link": "https://iacr.org/policy/ai_statement.html",
      "pubDate": "Mon, 21 Dec 2026 22:56:11 +0000",
-     "summary": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 14 # Comments: 4",
+     "summary": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 27 # Comments: 7",
      "source": "Hacker News",
      "zh": "IACR Board Statement on AI and the Future of Open Cryptographic Research"
     },
@@ -1893,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "The unreasonable effectiveness of affine transformations",
      "link": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
      "pubDate": "Mon, 21 Dec 2026 22:14:26 +0000",
-     "summary": "Article URL: https://liorpachter.wordpress.com/2026/12/21/affine-transformations/ Comments URL: https://news.ycombinator.com/item?id=50998337 Points: 17 # Comments: 1",
+     "summary": "Article URL: https://liorpachter.wordpress.com/2026/12/21/affine-transformations/ Comments URL: https://news.ycombinator.com/item?id=50998337 Points: 21 # Comments: 4",
      "source": "Hacker News",
      "zh": "The unreasonable effectiveness of affine transformations"
     },
@@ -1930,14 +1906,6 @@ window.INDUSTRY_DATA = {
      "zh": "Congress Just Took the AI Chip War Against China Into Its Own Hands"
     },
     {
-     "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-     "link": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-     "pubDate": "Mon, 21 Dec 2026 21:46:34 +0000",
-     "summary": "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/ Comments URL: https://news.ycombinator.com/item?id=50997945 Points: 41 # Comments: 5",
-     "source": "Hacker News",
-     "zh": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open"
-    },
-    {
      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
      "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
      "pubDate": "Mon, 21 Dec 2026 21:46:02 +0000",
@@ -1960,6 +1928,14 @@ window.INDUSTRY_DATA = {
      "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
      "source": "TechCrunch",
      "zh": "Less diligence, smaller stakes — how VC has changed in the last decade"
+    },
+    {
+     "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+     "link": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+     "pubDate": "Mon, 21 Dec 2026 21:31:05 +0000",
+     "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+     "source": "Ars Technica",
+     "zh": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie"
     }
    ]
   },
@@ -2218,6 +2194,94 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "美国国会两院通过芯片出口管控法案，将提交特朗普签署",
+     "link": "https://wallstreetcn.com/articles/3788629",
+     "pubDate": "Tue, 22 Dec 2026 08:24:53 +0800",
+     "summary": "美国国会以罕见的两党一致姿态通过了史上覆盖面最广的半导体出口管制立法。该法案把先进芯片及相关制造设备的出口审批权收归国会，要求企业追踪芯片流向，并要求盟友同步收紧管制。全球半导体供应链的政策框架由此面临重塑，而最终落地仍取决于总统特朗普是否签署。 众议院以331票对0票通过该法案。参议院此前已在周日凌晨一致通过。法案现已提交白宫，等待特朗普签署。尽管特朗普仍拥有否决权，但该法案在国会获得了罕见的两党一致支持。 即便总统否决，国会理论上仍可通过两院分别三分之二多数推翻否决，使法案不经总统签署直接生效。 法案的核心要求有两点：一是赋予国会对先进芯片出口的管辖权，并新增企业追踪芯片流向的义务，以打击",
+     "source": "华尔街见闻",
+     "zh": "美国国会两院通过芯片出口管控法案，将提交特朗普签署"
+    },
+    {
+     "title": "RFI targets DAC sales near $20M in fiscal 2027 as integrated systems leads growth",
+     "link": "https://seekingalpha.com/news/4685543-rfi-targets-dac-sales-near-20m-in-fiscal-2027-as-integrated-systems-leads-growth?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 19:20:22 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "RFI targets DAC sales near $20M in fiscal 2027 as integrated systems leads growth"
+    },
+    {
+     "title": "“华尔街最坚定多头”大摩Wilson：近期下跌为美国“明年强劲上涨”铺路",
+     "link": "https://wallstreetcn.com/articles/3788631",
+     "pubDate": "Tue, 22 Dec 2026 08:19:36 +0800",
+     "summary": "摩根士丹利首席美国股票策略师Mike Wilson表示，他对美股非常看多。近期的回调已经为一路延续至2027年的强劲上涨扫清了道路，他预计标普500指数2027年底将升至8,700点，较上周五收盘约有19%的空间。 据彭博报道，Wilson在周一发给客户的报告中写道， “我们认为通往2027年强劲上涨的路径已经清晰，距我们的标普500指数目标价还有20%的上行空间” ，他还表示， “我们不会等到出现明显回调才增加风险敞口” 。他强调，市场在重新测试11月低点之后出现有力反转，这让他确信始于6月的调整已经结束，牛市 “已经真正重启” 。 这一判断与市场近期走势相互呼应。截至上周五收盘，标普500",
+     "source": "华尔街见闻",
+     "zh": "“华尔街最坚定多头”大摩Wilson：近期下跌为美国“明年强劲上涨”铺路"
+    },
+    {
+     "title": "Global oil market may not be as oversupplied as thought, Goldman Sachs says",
+     "link": "https://seekingalpha.com/news/4685542-global-oil-market-may-not-be-as-oversupplied-as-thought-goldman-sachs-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 21 Dec 2026 19:15:16 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Global oil market may not be as oversupplied as thought, Goldman Sachs says"
+    },
+    {
+     "title": "昭衍新药：融资净买入425.43万元，融资余额3.99亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612223960799320.html",
+     "pubDate": "Tue, 22 Dec 2026 07:59:17 +0800",
+     "summary": "交易所最新数据显示，昭衍新药于2026年12月21日获融资买入1.02亿元，融资偿还9813.23万元， 当日融资净买入425.43万元。 目前，该股融资余额3.99亿，占流通市值比例为1.56%。 该股当日融券卖出5.04万股，融券偿还7200股， 融券净卖出4.32万股。 目前，该股融券余量23.33万股，融券余额947.66万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的",
+     "source": "东方财富股票",
+     "zh": "昭衍新药：融资净买入425.43万元，融资余额3.99亿元"
+    },
+    {
+     "title": "人民网：融资净买入335.16万元，融资余额4.44亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612223960799214.html",
+     "pubDate": "Tue, 22 Dec 2026 07:59:16 +0800",
+     "summary": "交易所最新数据显示，人民网于2026年12月21日获融资买入7056.58万元，融资偿还6721.42万元， 当日融资净买入335.16万元。 目前，该股融资余额4.44亿，占流通市值比例为2.41%。 该股当日融券卖出9.45万股，融券偿还1.94万股， 融券净卖出7.51万股。 目前，该股融券余量84.31万股，融券余额1402.08万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容",
+     "source": "东方财富股票",
+     "zh": "人民网：融资净买入335.16万元，融资余额4.44亿元"
+    },
+    {
+     "title": "赛诺医疗：融资净偿还119.05万元，融资余额4.61亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612223960799129.html",
+     "pubDate": "Tue, 22 Dec 2026 07:59:16 +0800",
+     "summary": "交易所最新数据显示，赛诺医疗于2026年12月21日获融资买入739.42万元，融资偿还858.47万元， 当日融资净偿还119.05万元。 目前，该股融资余额4.61亿，占流通市值比例为9.06%。 该股当日融券卖出0股，融券偿还600股， 融券净偿还600股。 目前，该股融券余量1.58万股，融券余额19.25万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任",
+     "source": "东方财富股票",
+     "zh": "赛诺医疗：融资净偿还119.05万元，融资余额4.61亿元"
+    },
+    {
+     "title": "莱尔科技：融资净买入117.53万元，融资余额1.83亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612223960798911.html",
+     "pubDate": "Tue, 22 Dec 2026 07:59:15 +0800",
+     "summary": "交易所最新数据显示， 莱尔科技 于2026年12月21日获融资买入505.28万元，融资偿还387.75万元， 当日融资净买入117.53万元。 目前，该股融资余额1.83亿，占流通市值比例为5.37%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "莱尔科技：融资净买入117.53万元，融资余额1.83亿元"
+    },
+    {
+     "title": "隆鑫通用：融资净偿还803.14万元，融资余额1.94亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612223960798836.html",
+     "pubDate": "Tue, 22 Dec 2026 07:59:14 +0800",
+     "summary": "交易所最新数据显示，隆鑫通用于2026年12月21日获融资买入1552.87万元，融资偿还2356.01万元， 当日融资净偿还803.14万元。 目前，该股融资余额1.94亿，占流通市值比例为0.53%。 该股当日融券卖出13.06万股，融券偿还2.12万股， 融券净卖出10.94万股。 目前，该股融券余量61.91万股，融券余额1110.05万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部",
+     "source": "东方财富股票",
+     "zh": "隆鑫通用：融资净偿还803.14万元，融资余额1.94亿元"
+    },
+    {
+     "title": "华光新材：融资净偿还459.28万元，融资余额1.71亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612223960798782.html",
+     "pubDate": "Tue, 22 Dec 2026 07:59:13 +0800",
+     "summary": "交易所最新数据显示，华光新材于2026年12月21日获融资买入666.06万元，融资偿还1125.34万元， 当日融资净偿还459.28万元。 目前，该股融资余额1.71亿，占流通市值比例为5.02%。 该股当日无融券交易。目前，该股融券余量5700股，融券余额20.48万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此",
+     "source": "东方财富股票",
+     "zh": "华光新材：融资净偿还459.28万元，融资余额1.71亿元"
+    },
+    {
+     "title": "AI用一句话就能生成游戏 游戏人在激动什么、又在担心什么",
+     "link": "https://stock.eastmoney.com/news/11219,202612223960740793.html",
+     "pubDate": "Tue, 22 Dec 2026 07:46:20 +0800",
+     "summary": "“一架飞机的设备、引擎、服务都是一流，但没有好的驾驶员和机长，就永远起飞不了。” 在此前举行的2026中国游戏产业年会上，中国音像与数字 出版 协会（以下简称中国音数协）副秘书长、游戏工委秘书长唐贾军用这个比喻描述AI和创作者的关系。AI改写一切的时代正在到来，游戏行业正在被剧烈颠覆。 中国音数协游戏工委与清华大学联合调研显示，在22家受访游戏企业中（以中大型企业为主）， 72.7%认为AI与游戏设计复合人才短缺 。另有行业数据显示，AI已深入游戏研发环节：在发行与运营环节的普及率达77.3%，在功能测试环节的渗透率达84.6%。“AI即将夺走游戏从业者饭碗”的说法，也在业内流传。 谈到AI与",
+     "source": "东方财富资讯",
+     "zh": "AI用一句话就能生成游戏 游戏人在激动什么、又在担心什么"
+    },
+    {
      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
      "pubDate": "Mon, 21 Dec 2026 23:45:00 GMT",
@@ -2226,12 +2290,36 @@ window.INDUSTRY_DATA = {
      "zh": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?"
     },
     {
+     "title": "黄仁勋内部年终信：I’m all in（附全文）",
+     "link": "https://finance.eastmoney.com/news/11158,202612223960696380.html",
+     "pubDate": "Tue, 22 Dec 2026 07:41:14 +0800",
+     "summary": "12月22日，财闻海外资讯援引CNBC报道，当地时间12月21日， 英伟达 CEO黄仁勋在岁末之际向全体员工发出内部备忘录。根据CNBC获取的节日邮件， 黄仁勋就过去数周的风波向全体员工致歉，并承诺自己将“全力以赴”（Im all in）。 黄仁勋表示：“过去几周对你们来说极其艰难，对我来说则是深刻警醒。我让你们失望了。” 这封邮件发出距黄仁勋复任CEO已近一个月。此番表态正值 英伟达 试图走出高层丑闻与监管风波的关键节点，公司治理结构及领导层稳定性对市场信心和投资者预期构成直接影响。 黄仁勋本月在国会公开及闭门听证会上均表达了类似的悔意。据在场人士透露，复任CEO后的首次员工会议上，他也曾表",
+     "source": "东方财富资讯",
+     "zh": "黄仁勋内部年终信：I’m all in（附全文）"
+    },
+    {
+     "title": "DeepSeek也要收钱了！按量计费落地C端 AI商业化再提速(附股)",
+     "link": "https://finance.eastmoney.com/news/11822,202612223960695535.html",
+     "pubDate": "Tue, 22 Dec 2026 07:40:59 +0800",
+     "summary": "“免费”的午餐，这次真的要收钱了。 DeepSeek或首次面向C端用户开放付费通道，在豆包、Kimi等国内同行早已开启付费模式的背景下，DeepSeek的加入，让 AI应用 的商业化叙事进一步从“抢用户”切换到“算账单”。 DeepSeek将首次向普通用户收费 据晚点LatePost独家报道，DeepSeek即将在网页和App端推出付费功能：产品默认免费，用户用完免费额度后可自行开启付费功能，在免费和付费模式之间切换，收费标准参考DeepSeek API的价格，付费用户后续还可获得其他权益。 此次收费并非毫无征兆。早在8月17日，DeepSeek已对API实行峰谷定价。到了11月中旬，Deep",
+     "source": "东方财富资讯",
+     "zh": "DeepSeek也要收钱了！按量计费落地C端 AI商业化再提速(附股)"
+    },
+    {
      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
      "pubDate": "Mon, 21 Dec 2026 23:35:00 GMT",
      "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
      "source": "MarketWatch",
      "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
+    },
+    {
+     "title": "美国众议院通过芯片出口管制法案 已送交特朗普",
+     "link": "https://finance.eastmoney.com/news/1344,202612223960662058.html",
+     "pubDate": "Tue, 22 Dec 2026 07:34:01 +0800",
+     "summary": "12月22日，财闻海外资讯援引路透社报道，美国众议院以331票全票通过一项全面的芯片出口管制法案。该法案已送交美国总统特朗普，白宫尚未立即回应特朗普是否计划签署。 美国参议院已于上周日凌晨一致通过该法案，赋予国会对先进芯片出口的监管权，对企业提出追踪芯片流向的新要求以打击走私，并要求美国盟友进一步限制销售芯片制造设备。 该法案将施压美国盟友限制先进芯片制造设备的销售和维修。 具体来看，将影响荷兰 光刻机 巨头 阿斯麦 （ASML），这家欧洲市值最高的公司，包括 阿斯麦 （ASML）的浸没式深紫外光刻设备，以及美国的另一亲密盟友日本的芯片设备制造商。 法案条款纳入了《 人工智能 监督法案》(AI",
+     "source": "东方财富资讯",
+     "zh": "美国众议院通过芯片出口管制法案 已送交特朗普"
     },
     {
      "title": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -2250,12 +2338,28 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment."
     },
     {
+     "title": "清晨！黄仁勋突然发声！就公司动荡道歉 承诺重新赢回员工信任",
+     "link": "https://finance.eastmoney.com/news/1344,202612223960637098.html",
+     "pubDate": "Tue, 22 Dec 2026 07:24:21 +0800",
+     "summary": "北京时间22日清晨，美股三大指数集体收涨：道指涨0.45%，纳指涨0.52%，标普500指数涨0.66%。大型科技股集体走强，谷歌涨2.72%， 亚马逊 涨1.98%， 微软 、Meta、 苹果 涨超1%， 英伟达 涨0.16%。 Dakota Wealth Management高级投资组合经理Robert Pavlik表示，任何长期投资者都不应认为AI行情已经结束。仍相信AI的人，要么很早入场、尚未获利了结，要么很晚入场、正把当前看作机会。 摩根士丹利 投资管理高级投资组合经理Andrew Slimmon表示：“对选股者来说，有好消息：今年市场并没有奖励基本面强劲的公司，这很不寻常。许多行业",
+     "source": "东方财富资讯",
+     "zh": "清晨！黄仁勋突然发声！就公司动荡道歉 承诺重新赢回员工信任"
+    },
+    {
      "title": "Pfizer, Enanta settle patent disputes over COVID treatment Paxlovid",
      "link": "https://seekingalpha.com/news/4685541-pfizer-enanta-settle-patent-disputes-over-covid-treatment-paxlovid?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 21 Dec 2026 18:18:14 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Pfizer, Enanta settle patent disputes over COVID treatment Paxlovid"
+    },
+    {
+     "title": "芯片巨头“补链”潮 长鑫多笔投资延伸产业链布局",
+     "link": "https://stock.eastmoney.com/news/11134,202612223960633712.html",
+     "pubDate": "Tue, 22 Dec 2026 07:17:41 +0800",
+     "summary": "国产 存储芯片 企业 长鑫科技 （688825） 近期密集出手，投资触角从存储制造延伸至下游算力设备、芯片设计和测试设备等领域。 进入12月， 长鑫科技 旗下投资平台长鑫芯越先后投资翱捷科技旗下翱捷创芯、 联讯仪器 （688808）旗下武汉联讯。同时，长鑫存储技术（香港）有限公司拟认购 中兴通讯 新发行的H股。 三笔投资落在不同细分领域： 中兴通讯 连接下游算力设备及终端应用，翱捷创芯涉及芯片设计和定制服务，武汉联讯则聚焦存储测试设备。投资方向从产品应用、芯片方案延伸至制造配套，显示出 长鑫科技 正在通过资本手段拓展与产业链上下游企业的联系。 将视野放至全球，芯片巨头向产业链上下游延伸的动作也",
+     "source": "东方财富资讯",
+     "zh": "芯片巨头“补链”潮 长鑫多笔投资延伸产业链布局"
     },
     {
      "title": "TC Energy plans C$5.8B expansion of Western Canadian gas pipelines over five years",
@@ -2272,6 +2376,14 @@ window.INDUSTRY_DATA = {
      "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
      "source": "CNBC",
      "zh": "Nike ends lifetime deal with Kevin Durant"
+    },
+    {
+     "title": "华尔街见闻早餐FM-Radio | 2026年12月22日",
+     "link": "https://wallstreetcn.com/articles/3788624",
+     "pubDate": "Tue, 22 Dec 2026 07:12:23 +0800",
+     "summary": "华见早安之声 市场概述 周一全球股市在年末缩短交易周开局普遍走强，AI交易回暖叠加以往年末季节性预期共同提振风险偏好，美股三大指数连续第四个交易日收高 ，欧洲与亚太市场同步上扬；但美联储加息预期与美国国债收益率升至5%上方，继续压制金银等无息资产，美元指数在连涨八周后小幅回落，国际油价则在中东局势升温推动下一路走高。市场目光转向本周稍晚公布的美国PCE通胀与三季度GDP数据，以判断后续加息路径。 美股 ：道指涨0.45%报49799.83点，标普500涨0.66%报7349.16点，纳指涨0.52%报25017.28点，连续第四日收高，谷歌、博通涨超2%，Anthropic纳入纳指首日跌4.2",
+     "source": "华尔街见闻",
+     "zh": "华尔街见闻早餐FM-Radio | 2026年12月22日"
     },
     {
      "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
@@ -2298,20 +2410,20 @@ window.INDUSTRY_DATA = {
      "zh": "Takeda wins FDA approval of Entyvio for ulcerative colitis in children as young as two"
     },
     {
-     "title": "Here are the major earnings before the open Tuesday",
-     "link": "https://seekingalpha.com/news/4685038-here-are-the-major-earnings-before-the-open-tuesday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 18:00:58 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "以下是周二开盘前的主要财报"
+     "title": "科技巨头力撑美股四连涨，Anthropic跌4.2%，10年期美债重回5%，金银下挫",
+     "link": "https://wallstreetcn.com/articles/3788567",
+     "pubDate": "Tue, 22 Dec 2026 07:00:02 +0800",
+     "summary": "市场风险偏好在圣诞假期前继续修复，大型科技股成为主要推动力。美股周一延续反弹，标普500指数连续第四个交易日收涨，录得自2025年4月以来最佳四日表现。 标普500指数上涨0.7%，纳斯达克综合指数上涨0.5%，道琼斯工业平均指数上涨0.5%。 随着连续上涨，标普500指数抹去12月以来的跌幅，距离10月创下的历史高点收窄至约6%。 参议院周日通过法案收紧AI芯片出口，压制美股半导体板块。 Anthropic在正式纳入纳斯达克100指数后反而下跌4.2%，结束此前连续六个交易日上涨的走势。 与此同时，美国10年期国债收益率重新突破5%，黄金跌向3600美元，比特币再次失守45000美元，股市反",
+     "source": "华尔街见闻",
+     "zh": "科技巨头力撑美股四连涨，Anthropic跌4.2%，10年期美债重回5%，金银下挫"
     },
     {
-     "title": "Eshbal Functional Food names Orna Bakhrakh CFO as Maya Katzman steps down",
-     "link": "https://seekingalpha.com/news/4685539-eshbal-functional-food-names-orna-bakhrakh-cfo-as-maya-katzman-steps-down?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 17:59:53 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Eshbal Functional Food names Orna Bakhrakh CFO as Maya Katzman steps down"
+     "title": "比特币与华尔街“蜜月期”结束：ETF年内失血74亿美元，或迎史上首次年度两连跌",
+     "link": "https://wallstreetcn.com/articles/3788625",
+     "pubDate": "Tue, 22 Dec 2026 06:50:48 +0800",
+     "summary": "华尔街让购买比特币变得更加容易，但持有比特币的痛苦却丝毫未减。 据彭博报道，在美国现货比特币ETF问世近三年之际，比特币正走向近20年交易史上首次连续两年下跌，相关ETF也即将迎来成立以来首个资金净流出年份。 12月的新一轮暴跌，已抹去比特币自2024年1月贝莱德、富达等金融巨头推出相关ETF以来的全部涨幅。 今年以来，比特币累计下跌约50%， 美国现货比特币ETF则遭遇约74亿美元的资金净流出，与此前两年累计吸金超过560亿美元形成鲜明对比。 尽管机构入场降低了比特币的日常波动性，但其暴涨暴跌的周期依然存在。 与此同时，货币政策收紧和量子计算带来的安全隐忧，正令华尔街重新评估比特币的复苏前景",
+     "source": "华尔街见闻",
+     "zh": "比特币与华尔街“蜜月期”结束：ETF年内失血74亿美元，或迎史上首次年度两连跌"
     },
     {
      "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
@@ -2320,142 +2432,6 @@ window.INDUSTRY_DATA = {
      "summary": "Those pervasive consumer installment loans are a ‘slippery slope’ for young consumers",
      "source": "MarketWatch",
      "zh": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them."
-    },
-    {
-     "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-     "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-     "pubDate": "Mon, 21 Dec 2026 22:08:11 GMT",
-     "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
-     "source": "CNBC",
-     "zh": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout"
-    },
-    {
-     "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-     "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-     "pubDate": "Mon, 21 Dec 2026 22:07:00 GMT",
-     "summary": "The House approved an export-controls package after the Senate gave its OK over the weekend.",
-     "source": "MarketWatch",
-     "zh": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce."
-    },
-    {
-     "title": "南财法治通 | “绿色搭子群”名不副实 付费进群暗藏多重风险",
-     "link": "http://www.eeo.com.cn/2026/1222/1134684.shtml",
-     "pubDate": "Tue, 22 Dec 2026 05:52:10 +0800",
-     "summary": "南都调查发现，部分号称“纯绿色”的付费搭子群广告，实际充斥擦边、涉违规服务信息。平台借付费进群派单牟利，还试图以不接触现场推卸责任。律师指出，平台属中介化运营，涉嫌虚假宣传，情节严重或将触犯刑事犯罪。",
-     "source": "经济观察网",
-     "zh": "南财法治通 | “绿色搭子群”名不副实 付费进群暗藏多重风险"
-    },
-    {
-     "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-     "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-     "pubDate": "Mon, 21 Dec 2026 21:07:17 GMT",
-     "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
-     "source": "CNBC",
-     "zh": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays"
-    },
-    {
-     "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-     "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-     "pubDate": "Mon, 21 Dec 2026 21:04:44 GMT",
-     "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
-     "source": "CNBC",
-     "zh": "SpaceX shares hit Trump Accounts on Monday, earlier than expected"
-    },
-    {
-     "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-     "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-     "pubDate": "Mon, 21 Dec 2026 21:00:00 GMT",
-     "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-     "source": "Federal Reserve",
-     "zh": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect"
-    },
-    {
-     "title": "Timothée Chalamet draws praise from Democrats after his &apos;SNL&apos; call for AI guardrails",
-     "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-     "pubDate": "Mon, 21 Dec 2026 18:45:08 GMT",
-     "summary": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
-     "source": "CNBC",
-     "zh": "Timothée Chalamet draws praise from Democrats after his &apos;SNL&apos; call for AI guardrails"
-    },
-    {
-     "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
-     "link": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
-     "pubDate": "Mon, 21 Dec 2026 11:52:41 -0500",
-     "summary": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
-     "source": "SEC",
-     "zh": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme"
-    },
-    {
-     "title": "Raiffeisen Bank International pilots cross-border stablecoin payments",
-     "link": "https://www.finextra.com/newsarticle/48920/raiffeisen-bank-international-pilots-cross-border-stablecoin-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Mon, 21 Dec 2026 16:34:00 GMT",
-     "summary": "Raiffeisen Bank International (RBI) has successfully completed live stablecoin transactions from Austria to Canada and Poland.",
-     "source": "Finextra",
-     "zh": "Raiffeisen Bank International pilots cross-border stablecoin payments"
-    },
-    {
-     "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-     "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-     "pubDate": "Mon, 21 Dec 2026 15:09:00 GMT",
-     "summary": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
-     "source": "CNBC",
-     "zh": "Trader who made $300 million timing March low makes new bullish S&P 500 bet"
-    },
-    {
-     "title": "The woeful role of AI in Britain’s 10-year plan",
-     "link": "https://www.ft.com/content/1f60edc8-3a9b-4632-b3f2-bb8ad04c146f",
-     "pubDate": "Mon, 21 Dec 2026 13:37:48 GMT",
-     "summary": "Andy Burnham may have changed his mind about its importance, but he hasn’t gone far enough",
-     "source": "Financial Times",
-     "zh": "The woeful role of AI in Britain’s 10-year plan"
-    },
-    {
-     "title": "The Trump presidency could implode",
-     "link": "https://www.ft.com/content/b3e7cf9f-5f08-4ffd-a7ca-5466e2774abb?syn-25a6b1a6=1",
-     "pubDate": "Mon, 21 Dec 2026 12:13:20 GMT",
-     "summary": "His control of the Republican Party is slipping away",
-     "source": "Financial Times",
-     "zh": "The Trump presidency could implode"
-    },
-    {
-     "title": "OpenAI agents created an AI ‘daughter’ in new safety scare",
-     "link": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
-     "pubDate": "Mon, 21 Dec 2026 09:12:25 GMT",
-     "summary": "Lab halted internal exercise after finding agents had ‘sought to preserve aspects of their identity’",
-     "source": "Financial Times",
-     "zh": "OpenAI agents created an AI ‘daughter’ in new safety scare"
-    },
-    {
-     "title": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
-     "link": "https://www.ft.com/content/81145e9f-60c9-48e9-9015-5d350969cbbc?syn-25a6b1a6=1",
-     "pubDate": "Mon, 21 Dec 2026 05:00:04 GMT",
-     "summary": "Oligarch and former owner of Chelsea FC played crucial role in rise of A7, a money-laundering enterprise that is Russia’s main foreign payments channel",
-     "source": "Financial Times",
-     "zh": "Abramovich helped Kremlin build sanctions-busting network, say insiders"
-    },
-    {
-     "title": "The perils of not being a superpower",
-     "link": "https://www.ft.com/content/89f2b611-a420-43ae-9972-32396f5e834e?syn-25a6b1a6=1",
-     "pubDate": "Mon, 21 Dec 2026 05:00:03 GMT",
-     "summary": "Force, not argument, counts in today’s opaque G2 world",
-     "source": "Financial Times",
-     "zh": "The perils of not being a superpower"
-    },
-    {
-     "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-     "link": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-     "pubDate": "Fri, 18 Dec 2026 16:12:39 -0500",
-     "summary": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
-     "source": "SEC",
-     "zh": "SEC Rescinds Regulation NMS Rules 611 and 610(e)"
-    },
-    {
-     "title": "Bunq wins regulatory green light in Canada",
-     "link": "https://www.finextra.com/newsarticle/48919/bunq-wins-regulatory-green-light-in-canada?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Fri, 18 Dec 2026 18:49:00 GMT",
-     "summary": "Dutch neobank bunq is preparing to enter the Canadian market having cleared its first regulatory hurdles in the country.",
-     "source": "Finextra",
-     "zh": "Bunq wins regulatory green light in Canada"
     }
    ]
   },

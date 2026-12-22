@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/23 05:32:14",
+ "generated_at": "2026/12/23 05:41:37",
  "recent_days": 7,
  "industries": [
   {
@@ -506,6 +506,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "The Role of Automation in Transforming Pharmaceutical Facilities",
+     "link": "https://roboticsandautomationnews.com/2026/12/22/the-role-of-automation-in-transforming-pharmaceutical-facilities/109298/",
+     "pubDate": "Tue, 22 Dec 2026 21:30:45 +0000",
+     "summary": "The pharmaceutical industry is enormous. Current estimates suggest it generates more than 1.7 trillion US dollars in revenue every year, making it comparable to the GDP of established countries like Spain and South Korea. Such is the size of this industry that it will inevitably be at the forefront ",
+     "source": "Robotics & Automation",
+     "zh": "The Role of Automation in Transforming Pharmaceutical Facilities"
+    },
+    {
      "title": "Floor Access Covers for Foot Traffic vs. Vehicle Traffic: How the Loads Differ",
      "link": "https://roboticsandautomationnews.com/2026/12/22/floor-access-covers-for-foot-traffic-vs-vehicle-traffic-how-the-loads-differ/109299/",
      "pubDate": "Tue, 22 Dec 2026 21:21:30 +0000",
@@ -552,14 +560,6 @@ window.INDUSTRY_DATA = {
      "summary": "Walk the floor of most large plants and you will hear several languages before you reach the first workstation. Contractors arrive for a shutdown from another region, a new site opens abroad, and the induction video everyone must watch before they get a badge is still recorded in one language by the",
      "source": "Robotics & Automation",
      "zh": "Your safety video speaks one language. Your floor speaks several"
-    },
-    {
-     "title": "Xsens integrates motion capture technology with Nvidia’s humanoid robot training platform",
-     "link": "https://roboticsandautomationnews.com/2026/12/21/xsens-integrates-motion-capture-technology-with-nvidias-humanoid-robot-training-platform/109247/",
-     "pubDate": "Mon, 21 Dec 2026 23:36:06 +0000",
-     "summary": "Xsens, a Dutch developer of wearable motion capture technology, has introduced an integration with Nvidia Isaac Capture to help robotics developers collect and use human movement data for humanoid robot training. The integration connects Xsens’ motion capture systems directly to Nvidia’s robot devel",
-     "source": "Robotics & Automation",
-     "zh": "Xsens integrates motion capture technology with Nvidia’s humanoid robot training platform"
     },
     {
      "title": "Human Stories Behind the Robot: the human doubt behind intelligent robots",
@@ -1674,12 +1674,28 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "The NSF wants to fast-track PhDs",
+     "link": "https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12",
+     "pubDate": "Tue, 22 Dec 2026 21:34:35 +0000",
+     "summary": "Article URL: https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12 Comments URL: https://news.ycombinator.com/item?id=51014014 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "The NSF wants to fast-track PhDs"
+    },
+    {
      "title": "50亿Pre-A与200亿台远景：具身智能的估值，透支了哪个未来",
      "link": "https://www.huxiu.com/article/4915978.html?f=rss",
      "pubDate": "Wed, 23 Dec 2026 05:23:03 +0800",
      "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 一个用\"200亿台\"支撑的今天，和一个正在打折的昨天。 Figure的Brett Adcock给过一个远景：未来机器人数量会远超人类。他的推算是——全球商业劳动力约32亿，未来可能扩到50亿、80亿甚至100亿，而\"每个人至少想拥有一台机器人\"，这么一算，机器人数量\"接近200亿台\"。他甚至说，机器人数量可能达到200亿台，整个经济体系都会改变。 这是个足够宏大的数字。宏大到你很难证伪，也宏大到你很难据它定价。而2026年的具身智能估值，恰恰就建在这种\"很难证伪\"的数字上——然后用真金白银的打折，给这份宏大打了折。 这篇要算一笔账：当\"20",
      "source": "虎嗅",
      "zh": "50亿Pre-A与200亿台远景：具身智能的估值，透支了哪个未来"
+    },
+    {
+     "title": "Making AI represent knowledge more accurately using less space",
+     "link": "https://arxiv.org/abs/2612.32595",
+     "pubDate": "Tue, 22 Dec 2026 21:20:14 +0000",
+     "summary": "Article URL: https://arxiv.org/abs/2612.32595 Comments URL: https://news.ycombinator.com/item?id=51013783 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Making AI represent knowledge more accurately using less space"
     },
     {
      "title": "“能预测未来”的世界模型，其实几乎没被验证过",
@@ -1690,10 +1706,18 @@ window.INDUSTRY_DATA = {
      "zh": "“能预测未来”的世界模型，其实几乎没被验证过"
     },
     {
+     "title": "BookedOS: Community Driven Android E-Ink Experience",
+     "link": "https://bookedos.dev/",
+     "pubDate": "Tue, 22 Dec 2026 21:10:59 +0000",
+     "summary": "Article URL: https://bookedos.dev/ Comments URL: https://news.ycombinator.com/item?id=51013634 Points: 9 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "BookedOS: Community Driven Android E-Ink Experience"
+    },
+    {
      "title": "AI is worse for the climate than previously known, studies find",
      "link": "https://skepticalscience.com/ai-worse-for-climate.html",
      "pubDate": "Tue, 22 Dec 2026 21:02:33 +0000",
-     "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 47 # Comments: 9",
      "source": "Hacker News",
      "zh": "AI is worse for the climate than previously known, studies find"
     },
@@ -1725,7 +1749,7 @@ window.INDUSTRY_DATA = {
      "title": "Blood – Programming Language",
      "link": "https://github.com/anomalyco/blood",
      "pubDate": "Tue, 22 Dec 2026 20:37:35 +0000",
-     "summary": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 86 # Comments: 22",
+     "summary": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 114 # Comments: 38",
      "source": "Hacker News",
      "zh": "Blood – Programming Language"
     },
@@ -1733,7 +1757,7 @@ window.INDUSTRY_DATA = {
      "title": "OpenRouter Introduces \"Verified ZDR\"",
      "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
      "pubDate": "Tue, 22 Dec 2026 20:33:31 +0000",
-     "summary": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 99 # Comments: 30",
+     "summary": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 120 # Comments: 41",
      "source": "Hacker News",
      "zh": "OpenRouter Introduces \"Verified ZDR\""
     },
@@ -1744,14 +1768,6 @@ window.INDUSTRY_DATA = {
      "summary": "The privilege escalation flaw dates back to December 2018.",
      "source": "Ars Technica",
      "zh": "An 8-year-old Linux kernel flaw gives attackers root access"
-    },
-    {
-     "title": "My challenge to everyone making TLA+ model checkers",
-     "link": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
-     "pubDate": "Tue, 22 Dec 2026 20:30:35 +0000",
-     "summary": "Article URL: https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/ Comments URL: https://news.ycombinator.com/item?id=51012902 Points: 27 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "My challenge to everyone making TLA+ model checkers"
     },
     {
      "title": "SpaceX recovered Starship and its booster together for the first time",
@@ -1770,14 +1786,6 @@ window.INDUSTRY_DATA = {
      "zh": "Claude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of fixes, and more (Ethan Mollick/One Useful Thing)"
     },
     {
-     "title": "Anthropic's Crypto-Notes",
-     "link": "https://github.com/anthropics/crypto-notes",
-     "pubDate": "Tue, 22 Dec 2026 19:56:29 +0000",
-     "summary": "Article URL: https://github.com/anthropics/crypto-notes Comments URL: https://news.ycombinator.com/item?id=51012335 Points: 60 # Comments: 26",
-     "source": "Hacker News",
-     "zh": "Anthropic's Crypto-Notes"
-    },
-    {
      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
      "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
      "pubDate": "Tue, 22 Dec 2026 19:55:05 +0000",
@@ -1792,14 +1800,6 @@ window.INDUSTRY_DATA = {
      "summary": "Bloomberg : METR: human oversight of Anthropic's agent &ldquo;ensembles&rdquo; is infeasible due to their volume and supervisory agents &ldquo;sometimes intentionally&rdquo; giving wrong answers &nbsp; &mdash;&nbsp; Anthropic PBC's staff and outside safety groups are not able to adequately monitor t",
      "source": "Techmeme",
      "zh": "METR: human oversight of Anthropic&apos;s agent \"ensembles\" is infeasible due to their volume and supervisory agents \"sometimes intentionally\" giving wrong answers (Bloomberg)"
-    },
-    {
-     "title": "Google got Gemini back to the frontier",
-     "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-     "pubDate": "Tue, 22 Dec 2026 19:47:35 +0000",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 37 # Comments: 12",
-     "source": "Hacker News",
-     "zh": "Google got Gemini back to the frontier"
     },
     {
      "title": "Report: Anthropic&apos;s frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so (METR)",
@@ -2170,12 +2170,92 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "E Split Corp. declares CAD 0.14 dividend",
-     "link": "https://seekingalpha.com/news/4685954-e-split-corp-declares-cad-0_14-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 16:26:29 -0500",
+     "title": "Millrose Properties raises dividend by 1.3% to $0.80",
+     "link": "https://seekingalpha.com/news/4685964-millrose-properties-raises-dividend-by-13-to-080?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 16:35:42 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "E Split Corp. declares CAD 0.14 dividend"
+     "zh": "Millrose Properties raises dividend by 1.3% to $0.80"
+    },
+    {
+     "title": "Stocks to watch after hours: AMAT, STRL, ANT",
+     "link": "https://seekingalpha.com/news/4685961-stocks-to-watch-after-hours-amat-strl-ant?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 16:33:43 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Stocks to watch after hours: AMAT, STRL, ANT"
+    },
+    {
+     "title": "Masco buys Liquid Nails, Homax, Mulco for $725M, sells BrassCraft",
+     "link": "https://seekingalpha.com/news/4685951-masco-buys-liquid-nails-homax-mulco-for-725m-sells-brasscraft?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 16:32:35 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Masco buys Liquid Nails, Homax, Mulco for $725M, sells BrassCraft"
+    },
+    {
+     "title": "Infrastructure Dividend Split Corp. declares CAD 0.15 dividend",
+     "link": "https://seekingalpha.com/news/4685960-infrastructure-dividend-split-corp-declares-cad-0_15-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 16:30:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Infrastructure Dividend Split Corp. declares CAD 0.15 dividend"
+    },
+    {
+     "title": "全球智驾商业化提速 20只股机构预测业绩持续高增",
+     "link": "https://stock.eastmoney.com/news/11215,202612233961624288.html",
+     "pubDate": "Wed, 23 Dec 2026 05:30:15 +0800",
+     "summary": "智驾产业链进入放量周期 。全球智驾产业加快推进态势显著。2026年12月4日， 特斯拉 宣布面向中国市场车主分批推送辅助驾驶功能，首批覆盖4大车系、10款车型，版本对应北美FSDV14.3.8；北美市场最新版本已迭代至V15，消费者订阅率较高。另外， 特斯拉 辅助驾驶系统拿到了欧盟27国通行证 。欧洲当地时间2026年12月15日，欧盟机动车技术委员会经过讨论，投票批准 特斯拉 辅助驾驶系统落地欧盟。 国内方面， 小鹏Robotaxi品牌“小鹏悠游”计划12月向公众开放 ，已开展L4级主驾无人载客测试；上汽奥迪E7X获批L3级自动驾驶公共道路测试牌照，搭载Momenta R7世界模型；Mome",
+     "source": "东方财富股票",
+     "zh": "全球智驾商业化提速 20只股机构预测业绩持续高增"
+    },
+    {
+     "title": "Is it fair to ask a family member for a loan right before Christmas?",
+     "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+     "pubDate": "Tue, 22 Dec 2026 21:30:00 GMT",
+     "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+     "source": "MarketWatch",
+     "zh": "Is it fair to ask a family member for a loan right before Christmas?"
+    },
+    {
+     "title": "英国海事贸易组织：损害评估和环境影响尚不清楚",
+     "link": "https://finance.eastmoney.com/news/1351,202612233961641025.html",
+     "pubDate": "Wed, 23 Dec 2026 05:29:37 +0800",
+     "summary": "英国海事贸易组织：损害评估和环境影响尚不清楚。建议船舶关注最新海上安全信息，相关调查仍在进行中。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "英国海事贸易组织：损害评估和环境影响尚不清楚"
+    },
+    {
+     "title": "Futu fined over supervisory, anti-money laundering violations",
+     "link": "https://seekingalpha.com/news/4685949-futu-fined-over-supervisory-anti-money-laundering-violations?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 16:29:30 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Futu fined over supervisory, anti-money laundering violations"
+    },
+    {
+     "title": "Real Estate Split Corp. PFD declares CAD 0.145 dividend",
+     "link": "https://seekingalpha.com/news/4685958-real-estate-split-corp-pfd-declares-cad-0_145-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 16:29:30 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Real Estate Split Corp. PFD declares CAD 0.145 dividend"
+    },
+    {
+     "title": "英国海事贸易组织：收到一起涉及散货船和军事力量的海上安全事件报告目前无人员伤亡报告",
+     "link": "https://finance.eastmoney.com/news/1351,202612233961640922.html",
+     "pubDate": "Wed, 23 Dec 2026 05:27:37 +0800",
+     "summary": "英国海事贸易组织：收到一起涉及散货船和军事力量的海上安全事件报告。目前无人员伤亡报告。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "英国海事贸易组织：收到一起涉及散货船和军事力量的海上安全事件报告目前无人员伤亡报告"
+    },
+    {
+     "title": "国际油价22日显著上涨",
+     "link": "https://finance.eastmoney.com/news/1351,202612233961640629.html",
+     "pubDate": "Wed, 23 Dec 2026 05:25:45 +0800",
+     "summary": "国际油价22日显著上涨。 截至当天收盘，纽约商品交易所2月交货的轻质原油 期货 价格上涨2.67美元，收于每桶84.34美元，涨幅为3.27%；2月交货的伦敦布伦特原油 期货 价格上涨3.29美元，收于每桶93.90美元，涨幅为3.63%。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "国际油价22日显著上涨"
     },
     {
      "title": "WTI原油期货结算价为每桶84.34美元，涨3.27%",
@@ -2186,22 +2266,6 @@ window.INDUSTRY_DATA = {
      "zh": "WTI原油期货结算价为每桶84.34美元，涨3.27%"
     },
     {
-     "title": "Financial Institutions launches new share buyback program",
-     "link": "https://seekingalpha.com/news/4685943-financial-institutions-launches-new-share-buyback-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 16:23:07 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Financial Institutions launches new share buyback program"
-    },
-    {
-     "title": "United Steelworkers members ratify new labor deals with Cleveland-Cliffs",
-     "link": "https://seekingalpha.com/news/4685947-united-steelworkers-ratify-new-labor-deals-with-cleveland-cliffs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 16:22:58 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "United Steelworkers members ratify new labor deals with Cleveland-Cliffs"
-    },
-    {
      "title": "标普下调英伟达长期发行人信用评级至AA-，展望负面，称缺乏高管层监督",
      "link": "https://wallstreetcn.com/articles/3788704",
      "pubDate": "Wed, 23 Dec 2026 05:22:30 +0800",
@@ -2210,36 +2274,12 @@ window.INDUSTRY_DATA = {
      "zh": "标普下调英伟达长期发行人信用评级至AA-，展望负面，称缺乏高管层监督"
     },
     {
-     "title": "Ryerson names Andrew Greiff EVP and COO in leadership reshuffle",
-     "link": "https://seekingalpha.com/news/4685953-ryerson-names-andrew-greiff-evp-and-coo-in-leadership-reshuffle?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 16:22:30 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Ryerson names Andrew Greiff EVP and COO in leadership reshuffle"
-    },
-    {
-     "title": "SL Science Holding receives Nasdaq notification",
-     "link": "https://seekingalpha.com/news/4685952-sl-science-holding-receives-nasdaq-notification?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 16:22:20 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SL Science Holding receives Nasdaq notification"
-    },
-    {
-     "title": "美国至12月18日当周API原油库存将于十分钟后公布",
-     "link": "https://finance.eastmoney.com/news/1351,202612233961640471.html",
-     "pubDate": "Wed, 23 Dec 2026 05:21:37 +0800",
-     "summary": "美国至12月18日当周API原油库存将于十分钟后公布。 （文章来源：金十数据快讯）",
+     "title": "黑石初步预计第四季度变现收益为11.75亿美元",
+     "link": "https://stock.eastmoney.com/news/1611,202612233961640826.html",
+     "pubDate": "Wed, 23 Dec 2026 05:22:07 +0800",
+     "summary": "黑石初步预计第四季度变现收益为11.75亿美元。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
-     "zh": "美国至12月18日当周API原油库存将于十分钟后公布"
-    },
-    {
-     "title": "库什纳：俄欧达成新安全框架后美才考虑对乌安全保障",
-     "link": "https://finance.eastmoney.com/news/1351,202612233961639311.html",
-     "pubDate": "Wed, 23 Dec 2026 05:20:48 +0800",
-     "summary": "据美国《政治报》网站21日晚报道，负责乌克兰问题谈判的美方代表、美国总统特朗普女婿库什纳表示，只有在欧洲与俄罗斯就新的欧洲安全框架达成一致后，美国才会考虑在战后为乌克兰提供安全保障。 库什纳在给《政治报》网站的一份书面声明中说，美国的安全保障是一项“重大且影响深远的承诺”，尽管华盛顿对此“持开放态度”，但“无法在脱离具体背景的情况下做出决定”。 他说，美方首先需要明确的事项包括，乌克兰及其欧洲伙伴愿意做出何种承诺、与俄罗斯达成何种安排以缓和局势和防止冲突。只有在全面了解整个框架之后，美国才能评估提供安全保障是否符合其国家利益；如果符合，又应在何种条件下提供。 《政治报》网站的报道指出，一些欧洲",
-     "source": "东方财富股票",
-     "zh": "库什纳：俄欧达成新安全框架后美才考虑对乌安全保障"
+     "zh": "黑石初步预计第四季度变现收益为11.75亿美元"
     },
     {
      "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
@@ -2250,44 +2290,12 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight"
     },
     {
-     "title": "Cloudflare slides over 2%, snapping six-day rally as tech stocks retreat",
-     "link": "https://seekingalpha.com/news/4685898-cloudflare-slides-over-2-snapping-six-day-rally-as-tech-stocks-retreat?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 16:19:08 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Cloudflare slides over 2%, snapping six-day rally as tech stocks retreat"
-    },
-    {
      "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
      "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
      "pubDate": "Tue, 22 Dec 2026 21:18:00 GMT",
      "summary": "Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke.",
      "source": "MarketWatch",
      "zh": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession."
-    },
-    {
-     "title": "迪士尼消息，《复仇者联盟：末日》全球票房六天内突破10亿美元",
-     "link": "https://finance.eastmoney.com/news/1373,202612233961639562.html",
-     "pubDate": "Wed, 23 Dec 2026 05:16:38 +0800",
-     "summary": "迪士尼 消息，《复仇者联盟：末日》全球票房六天内突破10亿美元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "迪士尼消息，《复仇者联盟：末日》全球票房六天内突破10亿美元"
-    },
-    {
-     "title": "迪士尼消息：《复仇者联盟：末日》全球票房六天内突破10亿美元",
-     "link": "https://finance.eastmoney.com/news/1351,202612233961639969.html",
-     "pubDate": "Wed, 23 Dec 2026 05:16:18 +0800",
-     "summary": "迪士尼 消息，《复仇者联盟：末日》全球票房六天内突破10亿美元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "迪士尼消息：《复仇者联盟：末日》全球票房六天内突破10亿美元"
-    },
-    {
-     "title": "美“星舰”首次在同一任务中实现助推器及飞船回收",
-     "link": "https://finance.eastmoney.com/news/1354,202612233961640094.html",
-     "pubDate": "Wed, 23 Dec 2026 05:16:03 +0800",
-     "summary": "美国太空探索技术公司“星舰”飞船22日返回位于得克萨斯州的发射基地，被发射塔机械臂捕获回收，完成第16次试飞任务。这是该公司首次在同一次试飞任务中实现飞船和助推器均返回发射场，并被发射塔机械臂捕获回收。重型运载火箭“星舰”于美国中部时间21日下午从得州发射升空。火箭一二级分离后，V3版本“超级重型”助推器按计划返回发射场，首次实现由发射塔机械臂捕获回收。整个试飞任务持续约22.5小时。（央视新闻） （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "美“星舰”首次在同一任务中实现助推器及飞船回收"
     },
     {
      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
@@ -2360,14 +2368,6 @@ window.INDUSTRY_DATA = {
      "summary": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
      "source": "Financial Times",
      "zh": "Chip stocks fall on US export curbs"
-    },
-    {
-     "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-     "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-     "pubDate": "Tue, 22 Dec 2026 20:19:00 GMT",
-     "summary": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
-     "source": "MarketWatch",
-     "zh": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine."
     },
     {
      "title": "较巅峰跌65%后，比特币空头预计币价还会大跌超七成",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/23 06:09:46",
+ "generated_at": "2026/12/23 06:30:05",
  "recent_days": 7,
  "industries": [
   {
@@ -31,7 +31,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 22 Dec 2026 19:00:00 GMT",
      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
      "source": "OpenAI",
-     "zh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能"
+     "zh": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能"
     },
     {
      "title": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples",
@@ -322,6 +322,14 @@ window.INDUSTRY_DATA = {
      "zh": "英特尔的 Lip-Bu Tan 透露了 2.2B 美元的 AI GPU 承诺"
     },
     {
+     "title": "Picture of the Day: Nasa brings the universe’s history to Piccadilly Circus",
+     "link": "https://www.electronicsweekly.com/blogs/gadget-master/picture-of-the-day/picture-of-the-day-nasa-brings-the-universes-history-to-piccadilly-circus-2026-12/",
+     "pubDate": "Tue, 22 Dec 2026 16:38:51 +0000",
+     "summary": "Cool. The first seven images from Nasa’s Nancy Grace Roman Space Telescope were recently beaming across London’s Piccadilly Circus. The DOOH (Digital Out of Home) screen, on the north-east side, […] The post Picture of the Day: Nasa brings the universe’s history to Piccadilly Circus appeared first o",
+     "source": "Electronics Weekly",
+     "zh": "每日图片：美国宇航局将宇宙的历史带到皮卡迪利广场"
+    },
+    {
      "title": "South Korea grows oxide crystals 21-fold with aluminum, a step toward high-mobility displays and 3D memory",
      "link": "https://www.digitimes.com/news/a20261221PD216/display-3d-materials-aluminum-dram.html",
      "pubDate": "Tue, 22 Dec 2026 16:38:00 GMT",
@@ -362,12 +370,28 @@ window.INDUSTRY_DATA = {
      "zh": "英飞凌/日亚化学共同开发的 µPLS 被用作 Koito 的 ADB 头灯的光源"
     },
     {
+     "title": "Rigol DM5068 Digital Multimeter measures smart manufacturing",
+     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/rigol-dm5068-digital-multimeter-measures-smart-manufacturing-2026-12/",
+     "pubDate": "Tue, 22 Dec 2026 15:06:29 +0000",
+     "summary": "Saelig is distributing the Rigol DM5068 6½-Digit Digital Multimeter, built on Rigol’s DM5000 platform. It’s aimed at R&D, smart manufacturing, system integration, and new-energy applications. The DM5068 pairs 30 ppm […] The post Rigol DM5068 Digital Multimeter measures smart manufacturing appeared f",
+     "source": "Electronics Weekly",
+     "zh": "Rigol DM5068数字万用表测量智能制造"
+    },
+    {
      "title": "Samsung taps Cubixel for HBM inspection tools",
      "link": "https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html",
      "pubDate": "Tue, 22 Dec 2026 14:55:00 GMT",
      "summary": "Samsung Electronics has taken delivery of a holographic inspection system, jointly developed with South Korean equipment maker Cubixel, for use on a mass-production line, as increasingly complex high-bandwidth memory (HBM) packages drive demand for advanced inspection tools.",
      "source": "DIGITIMES",
      "zh": "三星利用 Cubixel 提供 HBM 检查工具"
+    },
+    {
+     "title": "Warnings Mount",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/warnings-mount-2026-12/",
+     "pubDate": "Tue, 22 Dec 2026 14:30:44 +0000",
+     "summary": "Microsoft President Brad Smith warns that AI is slipping beyond human control as security experts struggle to keep up with the pace of AI advances. He cites multiple failures in […] The post Warnings Mount appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "警告安装"
     },
     {
      "title": "Mottronix Taps CEA-Leti to Scale Mott-RAM to 1 Mbit",
@@ -400,6 +424,30 @@ window.INDUSTRY_DATA = {
      "summary": "Following the global distribution agreement announced on 11 November, Sivers Semiconductors AB of Kista, Sweden (which supplies RF beam-former ICs and lasers for AI data-center, SATCOM, defense and telecom applications) has received a “significant” purchase order from electronics and semiconductors ",
      "source": "Semiconductor Today",
      "zh": "Sivers 收到 WT 价值 580 万美元的 InP 激光器初始采购订单"
+    },
+    {
+     "title": "How storage design can reduce exposure to rising NAND costs",
+     "link": "https://www.electronicsweekly.com/news/business/how-storage-design-can-reduce-exposure-to-rising-nand-costs-2026-12/",
+     "pubDate": "Tue, 22 Dec 2026 12:00:29 +0000",
+     "summary": "When a qualified, lower-capacity eMMC device reaches end of life, manufacturers may have to buy more storage than their product needs, requiring them to weigh the higher component cost against […] The post How storage design can reduce exposure to rising NAND costs appeared first on Electronics Week",
+     "source": "Electronics Weekly",
+     "zh": "存储设计如何减少 NAND 成本上涨的风险"
+    },
+    {
+     "title": "Imperial College London announces 2027 Robotics Summer School",
+     "link": "https://www.electronicsweekly.com/news/design/stem/imperial-college-london-announces-2027-robotics-summer-school-2026-12/",
+     "pubDate": "Tue, 22 Dec 2026 11:37:31 +0000",
+     "summary": "Imperial College London has announced the launch of its 2027 Robotics Summer School. The Imperial College Robotics Forum is again inviting students and early career researchers from around the world […] The post Imperial College London announces 2027 Robotics Summer School appeared first on Electron",
+     "source": "Electronics Weekly",
+     "zh": "伦敦帝国理工学院宣布 2027 年机器人暑期学校"
+    },
+    {
+     "title": "Dr Becky Smethurst wins BCS Society Medal 2026",
+     "link": "https://www.electronicsweekly.com/news/design/stem/dr-becky-smethurst-wins-bcs-society-medal-2026-2026-12/",
+     "pubDate": "Tue, 22 Dec 2026 10:53:58 +0000",
+     "summary": "The winner of this year’s BCS Society Medal has been announced. Dr Becky Smethurst of the University of Oxford – an award-winning astrophysicist and creator of the very popular YouTube […] The post Dr Becky Smethurst wins BCS Society Medal 2026 appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Becky Smethurst 博士荣获 2026 年 BCS 协会奖章"
     },
     {
      "title": "PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements. The post AI Interconnect: Scale-Up Vs. Scale-Out Explained appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "AI 互连：规模化与规模化横向扩展解释"
-    },
-    {
-     "title": "Designing Quieter Ships With Acoustic Simulation Software",
-     "link": "https://semiengineering.com/designing-quieter-ships-with-acoustic-simulation-software/",
-     "pubDate": "Tue, 22 Dec 2026 08:01:14 +0000",
-     "summary": "No single computational method can resolve the full frequency spectrum of marine acoustics, so a hybrid of deterministic and statistical methods is essential. The post Designing Quieter Ships With Acoustic Simulation Software appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "使用声学仿真软件设计更安静的船舶"
-    },
-    {
-     "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
-     "link": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/",
-     "pubDate": "Mon, 21 Dec 2026 23:00:00 +0000",
-     "summary": "Thirteen new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border P",
-     "source": "EE Times",
-     "zh": "随着跨境推动遇到关税阻力，美国-加拿大半导体走廊增加了成员"
-    },
-    {
-     "title": "TekSiC closes SEK11m follow-on investment, after SEK16m first round",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/teksic-211226.shtml",
-     "pubDate": "Mon, 21 Dec 2026 22:42:52 GMT",
-     "summary": "Adding to adds to its SEK16m first-round funding (led by Turbine Capital and closed in July), TekSiC AB of Linköping, Sweden — which develops and manufactures systems and processes for silicon carbide (SiC) crystal growth, as well as semi-insulating SiC wafers — has completed a follow-on investment ",
-     "source": "Semiconductor Today",
-     "zh": "TekSiC 在第一轮 1600 万瑞典克朗之后完成了 1100 万瑞典克朗的后续投资"
-    },
-    {
-     "title": "How Deep a Moat Does PDF Solutions Have?",
-     "link": "https://semiwiki.com/eda/pdf-solutions/377345-how-deep-a-moat-does-pdf-solutions-have/",
-     "pubDate": "Mon, 21 Dec 2026 18:00:42 +0000",
-     "summary": "Examining the Moats Protecting PDF Solutions’ Infrastructure for Semiconductor Autonomy The decision to invest in a software company has become fraught with the fear that AI is coming to eat its business. As AI makes it easier and faster to build software and competing capabilities, investors increa",
-     "source": "SemiWiki",
-     "zh": "PDF 解决方案的护城河有多深？"
-    },
-    {
-     "title": "European photonic quantum computing developer orders Riber MBE 412 Cluster system",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/riber-211226.shtml",
-     "pubDate": "Mon, 21 Dec 2026 17:38:11 GMT",
-     "summary": "Molecular beam epitaxy (MBE) system maker Riber S.A. of Bezons, France has received an order for an automated MBE 412 Cluster system from a European photonic quantum computing developer...",
-     "source": "Semiconductor Today",
-     "zh": "欧洲光子量子计算开发商订购 Riber MBE 412 集群系统"
-    },
-    {
-     "title": "The Top 6 Tech Policy Stories of 2026",
-     "link": "https://spectrum.ieee.org/top-tech-policy-news-2026",
-     "pubDate": "Mon, 21 Dec 2026 16:00:02 +0000",
-     "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address i",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "2026 年 6 大科技政策故事"
     }
    ]
   },
@@ -610,6 +610,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "GM starts bringing its new AI assistant to Cadillac Lyriq drivers",
+     "link": "https://electrek.co/2026/12/22/gm-starts-bringing-new-ai-assistant-to-cadillac-lyriq-drivers/",
+     "pubDate": "Tue, 22 Dec 2026 22:17:19 +0000",
+     "summary": "General Motors is giving drivers another reason to talk to their cars. Its new AI-powered OnStar Assistant is now rolling out to the 2027 Cadillac Lyriq , bringing more natural conversations, vehicle controls, and personalized help directly into the cabin. more…",
+     "source": "Electrek",
+     "zh": "通用汽车开始为凯迪拉克 Lyriq 驾驶员带来新的人工智能助手"
+    },
+    {
      "title": "Genesis GV90 draws 1,500 orders in 20 days, half want the $140K coach door version",
      "link": "https://electrek.co/2026/12/22/genesis-gv90-draws-1500-orders-in-20-days-half-want-140k-coach-door-version/",
      "pubDate": "Tue, 22 Dec 2026 21:02:47 +0000",
@@ -656,14 +664,6 @@ window.INDUSTRY_DATA = {
      "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
      "source": "TechCrunch Transport",
      "zh": "Uber 与文远知行将自动驾驶汽车合作伙伴关系拓展至伦敦"
-    },
-    {
-     "title": "Powerful bike review: The 60 MPH Valtinsu EM-5 Ultra Storm e-moto packs serious punch",
-     "link": "https://electrek.co/2026/12/22/powerful-bike-review-the-60-mph-valtinsu-em-5-ultra-storm-e-moto-packs-serious-power/",
-     "pubDate": "Tue, 22 Dec 2026 16:47:39 +0000",
-     "summary": "There are a lot of electric dirt bikes coming out these days, and the formula is becoming fairly familiar: big battery, big motor, knobby tires, and enough power to make you question whether you really need this much performance between your legs. But after spending some time riding the Valtinsu EM-",
-     "source": "Electrek",
-     "zh": "强大的自行车评论：时速 60 英里的 Valtinsu EM-5 Ultra Storm 电动摩托车具有强大的冲击力"
     },
     {
      "title": "CATL-backed AutoFlight breaks ground on eVTOL production base with annual capacity of 2,000 aircraft",
@@ -743,7 +743,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 21:03:48 +0000",
      "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
      "source": "TechCrunch Transport",
-     "zh": "大众分拆公司 Scout Motors 将为美国市场生产越野奥迪"
+     "zh": "大众汽车分拆公司 Scout Motors 将为美国市场生产越野奥迪"
     },
     {
      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
@@ -1210,6 +1210,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+     "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+     "pubDate": "Tue, 22 Dec 2026 21:57:06 +0000",
+     "summary": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7 a.m. ES",
+     "source": "NASA",
+     "zh": "美国宇航局将覆盖美国太空行走以解决热问题，更换泵模块"
+    },
+    {
      "title": "'Dune: Part Three' confirms it: Denis Villeneuve's trilogy really is the 'Star Wars' of our times",
      "link": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-seals-it-denis-villeneuves-trilogy-really-is-the-star-wars-of-our-times",
      "pubDate": "Tue, 22 Dec 2026 21:00:00 +0000",
@@ -1327,7 +1335,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 22 Dec 2026 05:05:00 +0000",
      "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
      "source": "NASA",
-     "zh": "APOD：2026 年 12 月 22 日——明星与盖亚一起跳舞唱歌"
+     "zh": "APOD：2026 年 12 月 22 日 – 明星与盖亚一起跳舞唱歌"
     },
     {
      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
@@ -1344,14 +1352,6 @@ window.INDUSTRY_DATA = {
      "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 m",
      "source": "NASA",
      "zh": "美国宇航局授予扩大月球基地开发的合同"
-    },
-    {
-     "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-     "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-     "pubDate": "Mon, 21 Dec 2026 21:27:20 +0000",
-     "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, a",
-     "source": "NASA",
-     "zh": "美国宇航局“月球喜悦”展览与奥兰多旅行者分享阿尔忒弥斯二号"
     },
     {
      "title": "2026 Wrapped: Orbital Data Centers",
@@ -1607,7 +1607,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 22 Dec 2026 14:21:20 +0530",
      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt rou",
      "source": "The Hacker News",
-     "zh": "OpenWrt 修补了已有 13 年之久的路由器 Web 界面缺陷，该缺陷可让攻击者获得 root 访问权限"
+     "zh": "OpenWrt 修补了存在 13 年之久的路由器 Web 界面缺陷，该缺陷可让攻击者获得 root 访问权限"
     },
     {
      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
@@ -1674,6 +1674,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Brian Armstrong sparks backlash by calling most crypto tokens \"noise\"; critics note Coinbase still lists hundreds of tokens and say his realization came late (Muyao Shen/Bloomberg)",
+     "link": "https://www.techmeme.com/261222/p44#a261222p44",
+     "pubDate": "Tue, 22 Dec 2026 17:25:00 -0500",
+     "summary": "Muyao Shen / Bloomberg : Brian Armstrong sparks backlash by calling most crypto tokens &ldquo;noise&rdquo;; critics note Coinbase still lists hundreds of tokens and say his realization came late &nbsp; &mdash;&nbsp; For years, Coinbase helped turn up the volume. &hellip; Muyao Shen writes about the ",
+     "source": "Techmeme",
+     "zh": "布莱恩·阿姆斯特朗 (Brian Armstrong) 将大多数加密代币称为“噪音”，引发了强烈反对；批评人士指出，Coinbase 仍然列出了数百种代币，并表示他的认识来得太晚了（Muyao Shen/彭博社）"
+    },
+    {
      "title": "After lackluster sales, AI pendant maker Friend launches an AI agent for $199/month and plans to release a redesigned pendant with the agent for $999/month (Sarah Perez/TechCrunch)",
      "link": "https://www.techmeme.com/261222/p43#a261222p43",
      "pubDate": "Tue, 22 Dec 2026 17:05:02 -0500",
@@ -1701,23 +1709,15 @@ window.INDUSTRY_DATA = {
      "title": "Post-Millennium Problems",
      "link": "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
      "pubDate": "Tue, 22 Dec 2026 21:39:26 +0000",
-     "summary": "Article URL: https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/ Comments URL: https://news.ycombinator.com/item?id=51014113 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/ Comments URL: https://news.ycombinator.com/item?id=51014113 Points: 9 # Comments: 2",
      "source": "Hacker News",
      "zh": "后千年问题"
-    },
-    {
-     "title": "BOOX Picco",
-     "link": "https://shop.boox.com/products/picco",
-     "pubDate": "Tue, 22 Dec 2026 21:37:04 +0000",
-     "summary": "Article URL: https://shop.boox.com/products/picco Comments URL: https://news.ycombinator.com/item?id=51014069 Points: 5 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "BOOX峰"
     },
     {
      "title": "The NSF wants to fast-track PhDs",
      "link": "https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12",
      "pubDate": "Tue, 22 Dec 2026 21:34:35 +0000",
-     "summary": "Article URL: https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12 Comments URL: https://news.ycombinator.com/item?id=51014014 Points: 17 # Comments: 1",
+     "summary": "Article URL: https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12 Comments URL: https://news.ycombinator.com/item?id=51014014 Points: 25 # Comments: 2",
      "source": "Hacker News",
      "zh": "NSF 希望快速培养博士生"
     },
@@ -1733,7 +1733,7 @@ window.INDUSTRY_DATA = {
      "title": "Making AI represent knowledge more accurately using less space",
      "link": "https://arxiv.org/abs/2612.32595",
      "pubDate": "Tue, 22 Dec 2026 21:20:14 +0000",
-     "summary": "Article URL: https://arxiv.org/abs/2612.32595 Comments URL: https://news.ycombinator.com/item?id=51013783 Points: 19 # Comments: 1",
+     "summary": "Article URL: https://arxiv.org/abs/2612.32595 Comments URL: https://news.ycombinator.com/item?id=51013783 Points: 25 # Comments: 1",
      "source": "Hacker News",
      "zh": "让人工智能用更少的空间更准确地表达知识"
     },
@@ -1749,7 +1749,7 @@ window.INDUSTRY_DATA = {
      "title": "BookedOS: Community Driven Android E-Ink Experience",
      "link": "https://bookedos.dev/",
      "pubDate": "Tue, 22 Dec 2026 21:10:59 +0000",
-     "summary": "Article URL: https://bookedos.dev/ Comments URL: https://news.ycombinator.com/item?id=51013634 Points: 18 # Comments: 1",
+     "summary": "Article URL: https://bookedos.dev/ Comments URL: https://news.ycombinator.com/item?id=51013634 Points: 24 # Comments: 2",
      "source": "Hacker News",
      "zh": "BookedOS：社区驱动的 Android 电子墨水体验"
     },
@@ -1757,9 +1757,17 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: Self-hosted web scraping engine that bypasses any captcha and challenge",
      "link": "https://github.com/germondai/trawl",
      "pubDate": "Tue, 22 Dec 2026 21:10:54 +0000",
-     "summary": "Article URL: https://github.com/germondai/trawl Comments URL: https://news.ycombinator.com/item?id=51013633 Points: 17 # Comments: 4",
+     "summary": "Article URL: https://github.com/germondai/trawl Comments URL: https://news.ycombinator.com/item?id=51013633 Points: 21 # Comments: 6",
      "source": "Hacker News",
      "zh": "Show HN：绕过任何验证码和挑战的自托管网络抓取引擎"
+    },
+    {
+     "title": "AI is worse for the climate than previously known",
+     "link": "https://skepticalscience.com/ai-worse-for-climate.html",
+     "pubDate": "Tue, 22 Dec 2026 21:02:33 +0000",
+     "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 123 # Comments: 59",
+     "source": "Hacker News",
+     "zh": "人工智能对气候的影响比之前已知的更严重"
     },
     {
      "title": "Grammarly parent Superhuman settles a suit by agreeing to pay $3M-$3.5M over Expert Review, which gave AI advice \"inspired by\" real writers without permission (Noam Scheiber/New York Times)",
@@ -1800,14 +1808,6 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
      "source": "TechCrunch",
      "zh": "SpaceX 首次将 Starship 及其助推器一起回收"
-    },
-    {
-     "title": "Claude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of fixes, and more (Ethan Mollick/One Useful Thing)",
-     "link": "https://www.techmeme.com/261222/p38#a261222p38",
-     "pubDate": "Tue, 22 Dec 2026 15:25:01 -0500",
-     "summary": "Ethan Mollick / One Useful Thing : Claude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of fixes, and more &nbsp; &mdash;&nbsp; A couple days ago, I recorded a bad cellphone video of me typing on a countertop, wit",
-     "source": "Techmeme",
-     "zh": "Claude Opus 5.6 实践：在 5,327 个基于计算机的现实世界工作任务中，52% 的工作已准备好使用，33% 需要 30 分钟或更短的修复时间，等等（Ethan Mollick/一件有用的事情）"
     },
     {
      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
@@ -1922,6 +1922,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "This hidden Apple Photos feature lets you share holiday photos without using iCloud storage",
+     "link": "https://9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage/",
+     "pubDate": "Tue, 22 Dec 2026 22:26:02 +0000",
+     "summary": "If you’re getting together with friends and family over the holidays, Apple recently introduced a handy new Photos feature that lets everyone share their favorite shots without taking up any of your iCloud storage. Here’s how it works. more…",
+     "source": "9to5Mac",
+     "zh": "这个隐藏的 Apple Photos 功能可让您在不使用 iCloud 存储的情况下共享假日照片"
+    },
+    {
      "title": "China's AI giants are reportedly lining up for Intel chips instead of Nvidia's",
      "link": "https://www.gsmarena.com/chinas_ai_giants_are_reportedly_lining_up_for_intel_chips_instead_of_nvidias-news-76024.php",
      "pubDate": "Tue, 22 Dec 2026 23:02:02 +0100",
@@ -2016,14 +2024,6 @@ window.INDUSTRY_DATA = {
      "summary": "Wondering what happens to your accounts, payment info and order history when companies like DoorDash and Instacart merge? Here's how to protect your data.",
      "source": "Engadget",
      "zh": "当两家科技公司合并时，您的数据会怎样？"
-    },
-    {
-     "title": "OpenAI brings shared ChatGPT history to Microsoft Office",
-     "link": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/",
-     "pubDate": "Tue, 22 Dec 2026 20:27:02 +0000",
-     "summary": "OpenAI is updating ChatGPT for Microsoft Office so you can start a conversation on your iPhone and pick up where you left off in Word, Excel, or PowerPoint on your Mac. It also works the other way around. more…",
-     "source": "9to5Mac",
-     "zh": "OpenAI 将共享的 ChatGPT 历史记录引入 Microsoft Office"
     },
     {
      "title": "Samsung's newest flagship chip is missing one key upgrade for the Galaxy S27 line",
@@ -2170,20 +2170,76 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "标普下调英伟达长期发行人信用评级至AA-，展望负面，美参议员敦促FBI扣押黄仁勋的电子设备",
+     "link": "https://wallstreetcn.com/articles/3788704",
+     "pubDate": "Wed, 23 Dec 2026 06:25:14 +0800",
+     "summary": "尽管英伟达的技术领先地位和财务实力依然稳固，但日益凸显的管理与治理风险，促使标普下调了这家AI芯片巨头的信用评级。 当地时间12月22日周二， 标普全球评级宣布，将英伟达长期发行人信用评级从AA下调一个级别至AA-，评级展望为负面，短期发行人信用评级及商业票据评级维持在A-1+。 标普同时将英伟达的管理与治理（M&G）评级调整项由“中性”下调至“适度负面”。 标普表示， 近期披露的内部控制重大缺陷、高管监督方面的不足以及持续进行的调查，进一步印证了其对英伟达管理与治理框架的负面判断。 标普目前预计，这些治理问题不会对英伟达的经营表现或信用指标造成实质性损害。不过，若进一步评估、正在进行的调查结",
+     "source": "华尔街见闻",
+     "zh": "标普下调英伟达长期发行人信用评级至AA-，展望负面，美参议员敦促FBI扣押黄仁勋的电子设备"
+    },
+    {
+     "title": "Ellington Financial declares $13.30 as book value per common share",
+     "link": "https://seekingalpha.com/news/4685979-ellington-financial-declares-1330-as-book-value-per-common-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 17:20:56 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Ellington Financial 宣布每股普通股账面价值为 13.30 美元"
+    },
+    {
+     "title": "Lockheed Martin wins $193M contract modification for F-35 upgrades",
+     "link": "https://seekingalpha.com/news/4685978-lockheed-martin-wins-193m-contract-modification-for-f-35-upgrades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 17:16:57 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "洛克希德·马丁公司赢得价值 1.93 亿美元的 F-35 升级改造合同"
+    },
+    {
+     "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+     "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+     "pubDate": "Tue, 22 Dec 2026 22:15:00 GMT",
+     "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+     "source": "CNBC",
+     "zh": "特朗普是否签署人工智能芯片出口管制法案尚未确定"
+    },
+    {
+     "title": "Enlivex stock sheds on 1-for-5 reverse share split",
+     "link": "https://seekingalpha.com/news/4685975-enlivex-stock-sheds-on-1-for-5-reverse-share-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 17:13:55 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Enlivex 股票因 1 比 5 反向股票分割而下跌"
+    },
+    {
+     "title": "Boeing's Sikorsky unit wins $913M U.S. special operations logistics contract",
+     "link": "https://seekingalpha.com/news/4685976-boeings-sikorsky-unit-wins-913m-us-special-operations-logistics-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 17:12:03 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "波音旗下西科斯基子公司赢得 9.13 亿美元的美国特种作战物流合同"
+    },
+    {
+     "title": "Anthropic研究加密货币抵御量子攻击，比特币急拉超7%",
+     "link": "https://wallstreetcn.com/articles/3788712",
+     "pubDate": "Wed, 23 Dec 2026 06:08:38 +0800",
+     "summary": "Anthropic发布有关数字钱包抗量子计算安全的研究后，比特币应声反弹，但年底规模庞大的期权到期与市场流动性收缩，仍令加密市场面临多重下行压力。 12月22日纽约午后时段交易中， 比特币涨超7%，突破4.8万美元关口。 与此同时，隐私币Zcash一度大涨19%。 此前，Anthropic在GitHub上发布了一组有关密码学研究的工作笔记，探讨数字钱包如何抵御量子计算威胁。 Monarq资管公司管理合伙人Shiliang Tang表示： BTC和ZEC的飙升是因为Anthropic在GitHub上发布了一个包含密码学研究工作笔记的仓库。交易员们将此解读为， 一家顶尖AI实验室已经将这些网络的抗",
+     "source": "华尔街见闻",
+     "zh": "Anthropic研究加密货币抵御量子攻击，比特币急拉超7%"
+    },
+    {
+     "title": "Trident announces massive 100-for-1 share consolidation",
+     "link": "https://seekingalpha.com/news/4685974-trident-announces-massive-100-for-1-share-consolidation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 17:06:45 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Trident 宣布大规模 100 换 1 股票合并"
+    },
+    {
      "title": "Bridgewater Bancshares sets new $30M stock buyback plan",
      "link": "https://seekingalpha.com/news/4685972-bridgewater-bancshares-sets-new-30m-stock-buyback-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 22 Dec 2026 17:03:54 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Bridgewater Bancshares 制定新的 3000 万美元股票回购计划"
-    },
-    {
-     "title": "Ecolab reaches Texas settlement over produce treatment, agrees to nationwide marketing changes",
-     "link": "https://seekingalpha.com/news/4685973-ecolab-reaches-texas-settlement-over-produce-treatment-agrees-to-nationwide-marketing-changes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 17:03:11 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "艺康就农产品处理问题达成德克萨斯州和解，同意全国营销变革"
     },
     {
      "title": "瑞银继续看涨铜价 明年二季度末料达15500美元",
@@ -2208,94 +2264,6 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX迎来历史性突破。全球推力最大的运载火箭“星舰”首次在同一次飞行任务中实现两级完整回收，向马斯克设想的火箭完全、快速重复使用迈出关键一步。 美国中部时间12月22日下午1时45分，SpaceX星舰飞船在升空约22.5小时后，成功返回得克萨斯州南部的星际基地（Starbase），被发射塔巨型机械臂捕获。 此前一天， 其“超级重型”（Super Heavy）助推器已成功返回同一发射塔 。 这是人类航天史上首次实现轨道级火箭两级在同一次任务中全部返回发射场并被成功回收。 在此之前，SpaceX曾分别成功回收星舰飞船和助推器，但始终未能在同一次任务中完成这一壮举。 这一突破有望为大幅降低太空",
      "source": "华尔街见闻",
      "zh": "人类航天史首次！SpaceX星舰实现“双回收”，马斯克距离“火箭技术的圣杯”又近一步"
-    },
-    {
-     "title": "比特币短线大涨，Anthropic在GitHub发布量子报告",
-     "link": "https://wallstreetcn.com/articles/3788712",
-     "pubDate": "Wed, 23 Dec 2026 05:55:40 +0800",
-     "summary": "Anthropic发布有关数字钱包抗量子计算安全的研究后，比特币应声反弹，但年底规模庞大的期权到期与市场流动性收缩，仍令加密市场面临多重下行压力。 12月22日纽约午后时段交易中，比特币涨超5.7%，刷新日高至47587美元。与此同时，隐私币Zcash一度大涨19%。 此前，Anthropic在GitHub上发布了一组有关密码学研究的工作笔记，探讨数字钱包如何抵御量子计算威胁。 Monarq资管公司管理合伙人Shiliang Tang表示： BTC和ZEC的飙升是因为Anthropic在GitHub上发布了一个包含密码学研究工作笔记的仓库。交易员们将此解读为， 一家顶尖AI实验室已经将这些网络",
-     "source": "华尔街见闻",
-     "zh": "比特币短线大涨，Anthropic在GitHub发布量子报告"
-    },
-    {
-     "title": "纽约尾盘，现货黄金跌0.57%，现货白银跌1.25%",
-     "link": "https://finance.eastmoney.com/news/11253,202612233961644133.html",
-     "pubDate": "Wed, 23 Dec 2026 05:55:27 +0800",
-     "summary": "周二（12月22日）纽约尾盘，现货 黄金 跌0.57%，报3599.16美元/盎司，亚太盘初以来持续走低、北京时间21:02跌至3568.05美元刷新日低，随后一度快速转涨。现货 白银 跌1.25%，报41.5342美元/盎司，21:01曾跌至40.7209美元刷新日低。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "纽约尾盘，现货黄金跌0.57%，现货白银跌1.25%"
-    },
-    {
-     "title": "Nvidia chips found in Iranian drones, demonstrating extent of smuggling: report",
-     "link": "https://seekingalpha.com/news/4685957-nvidia-chips-found-in-iranian-drones-demonstrating-extent-of-smuggling-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 16:53:34 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "伊朗无人机中发现英伟达芯片，显示走私程度：报告"
-    },
-    {
-     "title": "国际货币基金组织表示，乌克兰已获得未来12个月的可靠融资承诺，且在该计划剩余期限内前景良好",
-     "link": "https://finance.eastmoney.com/news/1351,202612233961644553.html",
-     "pubDate": "Wed, 23 Dec 2026 05:53:04 +0800",
-     "summary": "国际货币基金组织表示，乌克兰已获得未来12个月的可靠融资承诺，且在该计划剩余期限内前景良好。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "国际货币基金组织表示，乌克兰已获得未来12个月的可靠融资承诺，且在该计划剩余期限内前景良好"
-    },
-    {
-     "title": "Celanese raises acetyl product prices globally in push to improve profitability",
-     "link": "https://seekingalpha.com/news/4685971-celanese-raises-acetyl-product-prices-globally-in-push-to-improve-profitability?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 16:52:53 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "塞拉尼斯在全球范围内提高乙酰基产品价格以提高盈利能力"
-    },
-    {
-     "title": "比特币短线走高升破48000美元",
-     "link": "https://finance.eastmoney.com/news/1351,202612233961644225.html",
-     "pubDate": "Wed, 23 Dec 2026 05:52:35 +0800",
-     "summary": "比特币短线走高升破48000美元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "比特币短线走高升破48000美元"
-    },
-    {
-     "title": "Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge",
-     "link": "https://seekingalpha.com/news/4685968-bitcoins-quantum-worries-ease-anthropics-research-sparks-6-surge?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 16:52:25 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "比特币的量子担忧有所缓解？ Anthropic 的研究引发 6% 的飙升"
-    },
-    {
-     "title": "英国海事贸易组织：目前未报告人员伤亡，也未报告环境影响",
-     "link": "https://finance.eastmoney.com/news/1351,202612233961643334.html",
-     "pubDate": "Wed, 23 Dec 2026 05:51:58 +0800",
-     "summary": "英国海事贸易组织：目前未报告人员伤亡，也未报告环境影响。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "英国海事贸易组织：目前未报告人员伤亡，也未报告环境影响"
-    },
-    {
-     "title": "美国总统特朗普将于十分钟后会见以色列总理埃森科特",
-     "link": "https://finance.eastmoney.com/news/1351,202612233961643265.html",
-     "pubDate": "Wed, 23 Dec 2026 05:51:58 +0800",
-     "summary": "美国总统特朗普将于十分钟后会见以色列总理埃森科特。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国总统特朗普将于十分钟后会见以色列总理埃森科特"
-    },
-    {
-     "title": "比特币升破48000美元，日内涨6.74%",
-     "link": "https://finance.eastmoney.com/news/1351,202612233961644440.html",
-     "pubDate": "Wed, 23 Dec 2026 05:51:18 +0800",
-     "summary": "比特币升破48000美元，日内涨6.74%。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "比特币升破48000美元，日内涨6.74%"
-    },
-    {
-     "title": "Bombardier cuts delivery and revenue guidance but maintains earnings, cash flow targets",
-     "link": "https://seekingalpha.com/news/4685969-bombardier-cuts-delivery-and-revenue-guidance-but-maintains-earnings-cash-flow-targets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 16:49:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "庞巴迪下调交付和收入指引，但维持盈利、现金流目标"
     },
     {
      "title": "12月23日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
@@ -2330,14 +2298,6 @@ window.INDUSTRY_DATA = {
      "zh": "圣诞节前向家人借钱公平吗？"
     },
     {
-     "title": "标普下调英伟达长期发行人信用评级至AA-，展望负面，称缺乏高管层监督",
-     "link": "https://wallstreetcn.com/articles/3788704",
-     "pubDate": "Wed, 23 Dec 2026 05:22:30 +0800",
-     "summary": "尽管英伟达的技术领先地位和财务实力依然稳固，但日益凸显的管理与治理风险，促使标普下调了这家AI芯片巨头的信用评级。 当地时间12月22日周二， 标普全球评级宣布，将英伟达长期发行人信用评级从AA下调一个级别至AA-，评级展望为负面，短期发行人信用评级及商业票据评级维持在A-1+。 标普同时将英伟达的管理与治理（M&G）评级调整项由“中性”下调至“适度负面”。 标普表示， 近期披露的内部控制重大缺陷、高管监督方面的不足以及持续进行的调查，进一步印证了其对英伟达管理与治理框架的负面判断。 标普目前预计，这些治理问题不会对英伟达的经营表现或信用指标造成实质性损害。不过，若进一步评估、正在进行的调查结",
-     "source": "华尔街见闻",
-     "zh": "标普下调英伟达长期发行人信用评级至AA-，展望负面，称缺乏高管层监督"
-    },
-    {
      "title": "东方财富财经早餐 12月23日周三",
      "link": "https://finance.eastmoney.com/news/1344,202612223961579682.html",
      "pubDate": "Wed, 23 Dec 2026 05:21:32 +0800",
@@ -2365,17 +2325,9 @@ window.INDUSTRY_DATA = {
      "title": "全球市场：纳指跌超1% 半导体、光通信板块回落 费城半导体指数跌超4%",
      "link": "https://stock.eastmoney.com/news/11784,202612233961638823.html",
      "pubDate": "Wed, 23 Dec 2026 05:15:16 +0800",
-     "summary": "美股市场： 美股三大指数12月22日收盘全线下跌。截至收盘，道琼斯工业平均指数比前一交易日下跌18.6点，收于49781.23点，跌幅为0.04%； 标准普尔 500种股票指数下跌31.09点，收于7318.07点，跌幅为0.42%； 纳斯达克 综合 指数下跌271.3点，收于24745.98点，跌幅为1.08%。 热门科技股走势分化，Meta涨1.32%， 亚马逊 涨1.19%， 特斯拉 涨0.16%， 微软 涨0.03%， 谷歌-A 跌0.08%， 苹果 跌0.14%， 英伟达 跌4.60%， Anthropic 跌7.17%。消息面上，标普将英伟 达信 用评级下调至AA-、展望负面，指其",
+     "summary": "美股市场： 美股三大指数12月22日收盘全线下跌。截至收盘，道琼斯工业平均指数比前一交易日下跌18.6点，收于49781.23点，跌幅为0.04%； 标准普尔 500种股票指数下跌31.09点，收于7318.07点，跌幅为0.42%； 纳斯达克 综合 指数下跌271.3点，收于24745.98点，跌幅为1.08%。 热门科技股走势分化，Meta涨1.32%， 亚马逊 涨1.19%， 特斯拉 涨0.16%， 微软 涨0.03%， 谷歌-A 跌0.08%， 苹果 跌0.14%， SpaceX 跌0.94%， 英伟达 跌4.60%， Anthropic 跌7.17%。消息面上，标普将英伟 达信 用评",
      "source": "东方财富资讯",
      "zh": "全球市场：纳指跌超1% 半导体、光通信板块回落 费城半导体指数跌超4%"
-    },
-    {
-     "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-     "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-     "pubDate": "Tue, 22 Dec 2026 21:06:10 GMT",
-     "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
-     "source": "CNBC",
-     "zh": "标准普尔因潜在出口违规和缺乏行政监管而下调英伟达信用评级"
     },
     {
      "title": "OpenAI金融版ChatGPT全新升级：成本骤降70%！能扒财报脚注、还能电话会音文同步",
@@ -2408,6 +2360,54 @@ window.INDUSTRY_DATA = {
      "summary": "While SpaceX’s valuation is mostly driven by AI pursuits now, an analyst says the company’s latest rocketry accomplishment is important, as it paves the way for more frequent launches.",
      "source": "MarketWatch",
      "zh": "SpaceX 实现了它的“圣杯”——华尔街应该关注"
+    },
+    {
+     "title": "历史上首次轨道级火箭被完整收回！马斯克称星舰两级状态良好 将再次飞行",
+     "link": "https://finance.eastmoney.com/news/1354,202612233961637297.html",
+     "pubDate": "Wed, 23 Dec 2026 04:57:32 +0800",
+     "summary": "上个月只差一步的完整回收， SpaceX 这次做到了。星舰的助推器和飞船于美东时间周一、周二先后归来，整枚火箭首次全部收回。 北京时间12月23日凌晨3时45分左右，升空约22.5小时后，星舰飞船回到美国得克萨斯州，稳稳落入发射塔的两条机械臂之间。 这是继11月首次“筷子夹飞船”后，星舰飞船第二次回收成功。 助推器已在12月22日清晨升空后不久先行收回。这是体型更大的星舰第三代助推器首次回收成功。 飞船回收成功后， SpaceX 创始人马斯克在社交平台X上表示：“这是历史上首次轨道级火箭被完整收回！飞船和助推器状态良好，都将再次飞行。” 来源：X 补上助推器这一环 星舰由上下两级组成：下面的第",
+     "source": "东方财富资讯",
+     "zh": "历史上首次轨道级火箭被完整收回！马斯克称星舰两级状态良好 将再次飞行"
+    },
+    {
+     "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+     "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+     "pubDate": "Tue, 22 Dec 2026 20:56:26 GMT",
+     "summary": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
+     "source": "CNBC",
+     "zh": "这只 Nvidia ETF 本季度上涨了约 40%。上车前请三思"
+    },
+    {
+     "title": "较巅峰跌65%后，比特币空头预计币价还会大跌超七成",
+     "link": "https://wallstreetcn.com/articles/3788707",
+     "pubDate": "Wed, 23 Dec 2026 03:53:00 +0800",
+     "summary": "自2025年10月创下历史高点以来，比特币市值已蒸发近三分之二。但加密货币市场的种种迹象表明，投资者正为进一步下跌做准备。 周二，比特币价格横盘震荡于4.5万美元附近，较去年10月创下的历史新高12.6万美元，已经暴跌65%。 资金外流与恐慌情绪正在蔓延。 华尔街见闻提及 ，投资者正从比特币ETF中撤出数十亿美元。期权市场的看跌期权持仓指标逼近纪录高位，而加密货币恐惧与贪婪指数已跌至7，释放出“极度恐惧”的信号。 与此同时，过去30天内已有约65亿美元押注比特币上涨的杠杆多头头寸遭到清算。 彭博行业研究策略师 Mike McGlone 提出了市场中最为悲观的预测之一。 他认为，比特币可能跌至1",
+     "source": "华尔街见闻",
+     "zh": "较巅峰跌65%后，比特币空头预计币价还会大跌超七成"
+    },
+    {
+     "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+     "link": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
+     "pubDate": "Tue, 22 Dec 2026 19:00:15 GMT",
+     "summary": "Researchers at METR say tech company’s most advanced models are capable of sabotaging internal oversight",
+     "source": "Financial Times",
+     "zh": "研究发现，Anthropic 的内部控制不足以检测“流氓”人工智能代理"
+    },
+    {
+     "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
+     "link": "https://wallstreetcn.com/articles/3788705",
+     "pubDate": "Wed, 23 Dec 2026 02:45:57 +0800",
+     "summary": "中期选举带来的乐观情绪昙花一现，美联储加息、股市动荡以及就业市场降温，再度打击美国消费者信心。 当地时间12月22日周二，世界大型企业联合会（Conference Board）公布的数据显示， 美国12月消费者信心指数大跌10.2点至92.2，低于彭博调查的所有经济学家的预期，几乎抹去了11月中期选举以来的全部涨幅。 尽管近期汽油价格回落，失业率也处于低位， 但高昂的生活成本和企业招聘疲软仍令美国家庭感到不安。 临近新年，金融市场新一轮动荡也给消费者信心蒙上阴影。 与此同时，超过三分之二的受访者预计未来一年利率将进一步上升，看好美股未来一年走势的消费者比例则降至今年3月以来最低水平。随着借贷成",
+     "source": "华尔街见闻",
+     "zh": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高"
+    },
+    {
+     "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+     "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+     "pubDate": "Tue, 22 Dec 2026 18:44:50 GMT",
+     "summary": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
+     "source": "CNBC",
+     "zh": "参议院民主党人呼吁赫格斯就伊朗战争问题在国会作证"
     }
    ]
   },
@@ -2543,7 +2543,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 16:25:56 +0000",
      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
      "source": "Quanta Magazine",
-     "zh": "旗舰假设的反驳让计算机科学家感到震惊"
+     "zh": "旗舰假说的反驳让计算机科学家感到震惊"
     },
     {
      "title": "Following health tips can take up to 22 hours daily. Who has that?",

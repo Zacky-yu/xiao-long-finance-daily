@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/22 16:12:05",
+ "generated_at": "2026/12/22 16:31:56",
  "recent_days": 7,
  "industries": [
   {
@@ -610,6 +610,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "CPCA secretary general sees China's global annual auto sales stabilizing above 50 million units in long term",
+     "link": "https://cnevpost.com/2026/12/22/cpca-cui-china-global-annual-auto-sales-above-50-million/?ref=rss",
+     "pubDate": "Tue, 22 Dec 2026 08:29:05 +0000",
+     "summary": "Cui Dongshu expects China's domestic market will account for nearly 30 million units, while overseas markets will contribute more than 20 million units. Read the full article on CnEVPost .",
+     "source": "CnEVPost",
+     "zh": "CPCA secretary general sees China's global annual auto sales stabilizing above 50 million units in long term"
+    },
+    {
      "title": "EV Sales Set To Be Down 24% In 2026",
      "link": "https://insideevs.com/news/819674/us-ev-sales-forecast-down-2026/",
      "pubDate": "Tue, 22 Dec 2026 08:01:27 +0000",
@@ -752,14 +760,6 @@ window.INDUSTRY_DATA = {
      "summary": "As of the end of November, cumulative ES9 deliveries stood at 45,330 units, leaving 4,670 units to reach the 50,000-unit milestone. Read the full article on CnEVPost .",
      "source": "CnEVPost",
      "zh": "Nio flagship SUV ES9 set to hit 50,000th delivery this week, about 6 weeks after reaching 40,000 units"
-    },
-    {
-     "title": "Seres-backed Aiva begins pre-sales for ByteDance AI-powered ME7 electric SUV",
-     "link": "https://cnevpost.com/2026/12/21/seres-aiva-pre-sales-me7/?ref=rss",
-     "pubDate": "Mon, 21 Dec 2026 08:17:25 +0000",
-     "summary": "The Aiva ME7 electric coupe SUV has a starting pre-sales price of 250,000 yuan ($37,270) and a CLTC range of over 800 km. Read the full article on CnEVPost .",
-     "source": "CnEVPost",
-     "zh": "Seres-backed Aiva begins pre-sales for ByteDance AI-powered ME7 electric SUV"
     },
     {
      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
@@ -1722,20 +1722,100 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "寒武纪，还得过华为这一关",
-     "link": "https://www.huxiu.com/article/4915765.html?f=rss",
-     "pubDate": "Tue, 22 Dec 2026 15:54:59 +0800",
-     "summary": "本文来自微信公众号： 金角财经 ，作者：田羽 如果让你在国产AI芯片厂商中只挑两家，华为之外，你会选谁？ 近日，中芯国际创始团队成员谢志峰的一番话，引发了不少讨论。在他看来，五年后，这一轮涌现的AI芯片创业公司，可能只有两三家能够活下来。而谈及算力芯片的国产替代时，他干脆点了两家企业的名： “那么就把华为、寒武纪用好，为什么要搞那么多家？” 在一众国产AI芯片企业中，寒武纪的确有些特殊。 据国金证券整理的IDC数据，今年上半年，在中国AI加速芯片市场上，出货量排在寒武纪前面的国产厂商，只有华为和阿里旗下的平头哥。 而与华为类似，从底层的芯片指令集、芯片架构，到上层的基础软件平台，寒武纪都有自主",
-     "source": "虎嗅",
-     "zh": "寒武纪，还得过华为这一关"
+     "title": "华为 nova 阔直板新机曝光，延续家族式横向跑道镜组设计",
+     "link": "https://www.ithome.com/1/045/779.htm",
+     "pubDate": "Tue, 22 Dec 2026 08:22:58 GMT",
+     "summary": "IT之家 12 月 22 日消息，国内男子演唱组合时代少年团成员宋亚轩最新路透显示， 他换上了一款白色阔直板手机 ，该机外观延续家族式横向跑道镜组设计。 视频画面显示，该机外观与现款 Pura X View 以及星芒 OSTA O1 Pro 存在明显差异。再结合时代少年团如今是华为 nova 系列代言人来看， 这款新机预计就是即将登场的华为 nova 系列阔直板手机 。 据IT之家此前报道，博主 @数码闲聊站 在 12 月 17 日发文透露， 某厂 n 序列的阔直板手机 1 月初登场 ，工程机有黑白红配色。博主猜测该机还是采用 Pura X View 的模板，但下一代会有自己的阔形态。从评论区",
+     "source": "IT之家",
+     "zh": "华为 nova 阔直板新机曝光，延续家族式横向跑道镜组设计"
     },
     {
-     "title": "城市让动物更聪明了？",
-     "link": "https://www.huxiu.com/article/4915740.html?f=rss",
-     "pubDate": "Tue, 22 Dec 2026 15:50:59 +0800",
-     "summary": "本文来自微信公众号： 神经现实 ， 作者：PAUL BISCEGLIO （《大西洋月刊》副编辑，现居华盛顿，他写科学、技术和健康），翻译：有耳，校对：邮狸，编辑：EON ， 题图来自：视觉中国 最先不翼而飞的是金鱼。时不时地，办公室门外小池塘里的金鱼会在一夜之间少掉几条。金鱼不值钱，所以大家也懒得调查&mdash;&mdash;案发地点位于一座非营利性环保组织的办公楼，处在斯里兰卡科伦坡市繁忙而燥热的中心地带。 接着龙锦鲤也失窃了。这种长着口须、流光溢彩、宛若天仙的日本鲤鱼每条价值约一万斯里兰卡卢比 （65美元） 。为了搭配奢华的风格，房东买了十条龙锦鲤。很快，他只剩七条。然后，三条。 房东慌",
+     "title": "全球首个面向物理 AI 的实体数据商店在北京亦庄开业",
+     "link": "https://www.ithome.com/1/045/778.htm",
+     "pubDate": "Tue, 22 Dec 2026 08:21:43 GMT",
+     "summary": "IT之家 12 月 22 日消息，据 36 氪昨天报道，恺望数据 AI 数据商店近日在北京亦庄启用。这是全球首个建成并面向物理 AI（Physical AI）市场开放交易的实体数据商店， 来访者可以在此查看各行业真实场景数据的实时价格 、 现场采购各类数据产品 。 据介绍，该商店不仅将数据产品、采集场景和交易服务带入实体空间，还以真实场景出发，贯通数据采集、加工治理、模型训练、效果验证与场景应用。该商店还呈现了面向预训练与后训练需求，真实场景数据从采集、科学加工、高质量数据产品开发到模型训练与场景应用的全过程。 同时该商店设置“采、训、用”三个体验区，让到店顾客可以感受物理 AI 在真实场景的",
+     "source": "IT之家",
+     "zh": "全球首个面向物理 AI 的实体数据商店在北京亦庄开业"
+    },
+    {
+     "title": "单飞赛力斯重注纯血AI汽车",
+     "link": "https://www.huxiu.com/article/4915777.html?f=rss",
+     "pubDate": "Tue, 22 Dec 2026 16:20:15 +0800",
+     "summary": "本文来自微信公众号： 冯伟冯大白 ，作者：冯大白 一辆车已经有了能跑大模型的座舱芯片，赛力斯还是给豆包单配了一台电脑。 12月21日，AIVA的首款车型ME7开放预订。这辆SUV预售价25万至35万元。AIVA从赛力斯孵化出来，如今由赛豆科技独立运营。 ME7发布会的整车架构图上，英伟达Thor-U管辅助驾驶，高通骁龙8397管座舱，旁边还有一台装着英伟达Orin Y的AI Box，跑豆包的视觉语言模型。 要在车里用上豆包，门槛比这低得多。两个月前，首款搭载豆包座舱助手的荣威家越07上市，限时权益价11.98万元起。 小鹏已经把座舱AI芯片写进了选装单。2026款G7的两档智能升级包相差800",
      "source": "虎嗅",
-     "zh": "城市让动物更聪明了？"
+     "zh": "单飞赛力斯重注纯血AI汽车"
+    },
+    {
+     "title": "网传 R 星将为《GTA 6》更新追加 5 个章节：CAL 获得神秘硬盘、四代游戏主角 Niko 再次登场",
+     "link": "https://www.ithome.com/1/045/776.htm",
+     "pubDate": "Tue, 22 Dec 2026 08:14:31 GMT",
+     "summary": "IT之家 12 月 22 日消息，综合外媒 CNET、PCQuest 报道，近期有消息称 Rockstar Games 正在筹备为《GTA 6》带来大规模剧情扩展，通过一次重大更新为游戏追加 5 个章节。 如果相应消息属实，游戏章节总数将达到 10 个，主线故事也有望得到进一步延伸。不过，目前 Rockstar 尚未公布相关计划，这些说法仍属于未经证实的传闻。 爆料称，《GTA 6》的剧情将在第 5 章末尾迎来重要转折， 角色 CAL 获得了剧情中的神秘硬盘，由此引发一系列事件，并将主角露西亚（Lucia）和杰森（Jason）卷入更大规模的阴谋之中 。后续章节据称还将围绕这块硬盘展开，加入重大",
+     "source": "IT之家",
+     "zh": "网传 R 星将为《GTA 6》更新追加 5 个章节：CAL 获得神秘硬盘、四代游戏主角 Niko 再次登场"
+    },
+    {
+     "title": "企业的羊毛，越来越难薅了",
+     "link": "https://www.huxiu.com/article/4915775.html?f=rss",
+     "pubDate": "Tue, 22 Dec 2026 16:14:13 +0800",
+     "summary": "本文来自微信公众号： 亿邦动力 ，编辑：黄俊峰，作者：李金津 从争抢消费者，到挑选消费者。 2026年，消费者或多或少有一种感受，9.9元的咖啡不好买了，常点的外卖变贵，会员权益一再缩水……薅羊毛，越来越难了。 图：绮绮乖乖 图：哈哈哈大混子 图：醒醒睡不醒 企业收紧福利，并非大众的错觉。下半年，几家知名零售企业相继修改经营规则。山姆收紧亲友卡换绑规则，堵住副卡倒卖的漏洞；星巴克在全国推行“消费入座”；1号会员店的部分权益，在会员费基础上增设了月度消费条件。 时间拨回十年前，商业世界是另一番景象。彼时，互联网公司烧钱请大家打车、吃饭、骑自行车，动辄掀起声势浩大的补贴大战。即便是传统零售企业，也",
+     "source": "虎嗅",
+     "zh": "企业的羊毛，越来越难薅了"
+    },
+    {
+     "title": "技术深度绑定华为：华境汽车品牌明年正式独立，已获隶属于上汽通用五菱造车资质",
+     "link": "https://www.ithome.com/1/045/775.htm",
+     "pubDate": "Tue, 22 Dec 2026 08:12:48 GMT",
+     "summary": "IT之家 12 月 22 日消息，近日，在华境 S 五座版上市发布会上， 华境汽车宣布获得隶属于上汽通用五菱的造车资质 。据第一财经报道，上汽通用五菱市场总监思行在接受媒体采访时表示，品牌独立落地需要同时满足三项条件：具备造车资质、持有华境品牌商标，以及资质与商标相互匹配。“ 目前（华境汽车）三项条件均已齐备，品牌独立的各项筹备工作进入收尾阶段。 ” 华境是上汽通用五菱与华为合作项目。报道提到， 华境技术深度绑定华为 ，也是上汽通用五菱向上突破的关键布局。2026 年 1 月，上汽通用五菱官宣华境系列将独立运营，与五菱红标、五菱银标、宝骏并行发展。上汽通用五菱华境策略总监黄俊介绍，公司自今年四",
+     "source": "IT之家",
+     "zh": "技术深度绑定华为：华境汽车品牌明年正式独立，已获隶属于上汽通用五菱造车资质"
+    },
+    {
+     "title": "挪威人形机器人 Proppy 创始人亲测翻车，演示秒变「拆家现场」",
+     "link": "https://www.ithome.com/1/045/774.htm",
+     "pubDate": "Tue, 22 Dec 2026 08:10:41 GMT",
+     "summary": "IT之家 12 月 22 日消息，欧洲科技媒体 Cybernews 今日报道称，挪威初创公司 Proptonomy 的人形机器人在家庭测试中失控，原本计划执行的清洁任务遂演变为“拆家”。 该机器人名为 Proppy，身高约 1.68 米，事发地点位于公司联合创始人尼尔 · 埃利亚松（Njål Eliasson）自家的客厅。 埃利亚松自己在 ins 上放出的视频画面显示，他当时正在测试 Proppy 的吸尘功能，这款机器人在客厅内突然失去平衡，连续踢踹周围物品，导致客厅物品散落一地。埃利亚松上前试图控制机器人，但未能将其抱住，一旁的女子目睹这一幕后忍不住大笑。 Proptonomy 是一家专注于",
+     "source": "IT之家",
+     "zh": "挪威人形机器人 Proppy 创始人亲测翻车，演示秒变「拆家现场」"
+    },
+    {
+     "title": "孩子半夜哭，当爹的是真听不见吗？",
+     "link": "https://www.huxiu.com/article/4915772.html?f=rss",
+     "pubDate": "Tue, 22 Dec 2026 16:08:58 +0800",
+     "summary": "本文来自微信公众号： 果壳 ，作者：秦九方，编辑：黎小球 凌晨两点，你刚把娃哄睡。 你小心翼翼地把她放回床上，先放屁股，再放脑袋，屏住呼吸，一点一点地把压在她脖子底下的胳膊抽出来。 突然，她动了一下。 你僵住了。好在她只是咂了咂嘴，又睡着了。 你长舒一口气，正准备躺下，身后传来一声惊天动地的呼噜。 孩子嘴一瘪，哇地哭了出来。 此时此刻，你看着身边那个睡得一脸安详的男人，脑子里可能闪过了一些不太合法的念头。 更让人生气的是，第二天早上，当你跟他抱怨昨晚孩子折腾了你两个小时的时候，他一脸真诚地问你：“啊？昨天晚上孩子哭了？” 妈妈们都非常好奇，当爹的说这句话的时候，到底有几分真？白天有人在客厅撕零",
+     "source": "虎嗅",
+     "zh": "孩子半夜哭，当爹的是真听不见吗？"
+    },
+    {
+     "title": "叠纸 3D 换装游戏《闪耀暖暖》明年 1 月 27 日上线华为鸿蒙系统，预约现已开启",
+     "link": "https://www.ithome.com/1/045/773.htm",
+     "pubDate": "Tue, 22 Dec 2026 08:07:10 GMT",
+     "summary": "IT之家 12 月 22 日消息，据“闪耀暖暖”官方微博，《闪耀暖暖》将于明年 1 月 27 日上线华为鸿蒙系统，目前预约通道已开启，华为鸿蒙用户可以前往系统自带的【游戏中心】，搜索《闪耀暖暖》，点击【预约】即可。 据介绍， 鸿蒙版 App 与安卓官方 App、iOS App 及华为渠道 App 的角色数据互通 ，原安卓官方 App、iOS App 的搭配师可选择【游戏官方账号登录】，原华为渠道 APP 的搭配师可选择【华为账号登录】。使用原有账号登录并进入原角色所在区服，即可延续原有角色数据。 IT之家查询获悉，《闪耀暖暖》是一款由叠纸游戏制作的 3D 换装角色扮演游戏，为《奇迹暖暖》续作。",
+     "source": "IT之家",
+     "zh": "叠纸 3D 换装游戏《闪耀暖暖》明年 1 月 27 日上线华为鸿蒙系统，预约现已开启"
+    },
+    {
+     "title": "热钱退去，具身智能回归商业现实",
+     "link": "https://www.huxiu.com/article/4915770.html?f=rss",
+     "pubDate": "Tue, 22 Dec 2026 16:05:40 +0800",
+     "summary": "本文来自微信公众号： 经济观察报 ，作者：任晓宁 2027年会是具身智能洗牌年，在模型和数据上不投入的整机厂商，会有越来越大的危机感。 “上半年站在光里，现在是光着身体站着。”12月份一场圆桌沙龙上，睿恩智能体联合创始人王亚军用这句话概括具身智能这一年的冷热切换。 融资数据也印证了王亚军的感受。据IT桔子数据统计，2026年上半年，国内具身智能融资322笔、总额935亿元，较2025年同期增长约5倍，半年融资额就超过2025年全年。其中，6月具身智能行业融资55起，单月融资额达到峰值，为308.92亿元。 下半年情况急转直下，10月降至101.05亿元，11月进一步跌到67.2亿元。有媒体报道",
+     "source": "虎嗅",
+     "zh": "热钱退去，具身智能回归商业现实"
+    },
+    {
+     "title": "做生意如何善用AI",
+     "link": "https://www.huxiu.com/article/4915769.html?f=rss",
+     "pubDate": "Tue, 22 Dec 2026 16:04:54 +0800",
+     "summary": "本文来自微信公众号： 经济观察报 ，作者：谭寅亮 孙书华等 遇到难题时习惯停下来反思、考虑调整做法的员工，更倾向于认为自己清楚该如何与AI分工。问卷调研之后11个月的平台记录显示，对双方各自长处认识更清楚的员工，使用公司AI平台的频率更高。 假设你经营着一家面包店，一家公司要订早餐，希望周五早上8点送到，对方想知道订80份能打几折。你把菜单、成本和配送费交给AI，后者很快给出两套报价，甚至连给客户的回复也写好了。价格都准确无误，作为面包店负责人，此时可以放心地跟客户保证能“准时送到”么？ 店主可以根据成本计算出合理的折扣，但周五一早能否准时送到，却还需要看当天有没有其他订单和后厨的安排。AI能",
+     "source": "虎嗅",
+     "zh": "做生意如何善用AI"
+    },
+    {
+     "title": "百度关停文心智能体，Agent赛道大洗牌",
+     "link": "https://www.huxiu.com/article/4914891.html?f=rss",
+     "pubDate": "Tue, 22 Dec 2026 16:02:20 +0800",
+     "summary": "百度宣布文心智能体平台将在12月31日关停，用户需要提前备份和提现，智能体能力将迁移到数字人产品百度一镜。",
+     "source": "虎嗅",
+     "zh": "百度关停文心智能体，Agent赛道大洗牌"
     },
     {
      "title": "第一批靠智能体赚钱的人，后来怎么样了？",
@@ -1746,22 +1826,6 @@ window.INDUSTRY_DATA = {
      "zh": "第一批靠智能体赚钱的人，后来怎么样了？"
     },
     {
-     "title": "听劝！2027年，普通人不要轻易干餐饮",
-     "link": "https://www.huxiu.com/article/4915761.html?f=rss",
-     "pubDate": "Tue, 22 Dec 2026 15:48:48 +0800",
-     "summary": "本文来自微信公众号： 红餐网 ，作者：于双江，编辑：洪君，原文标题：《听劝！2027年，普通人不要轻易干餐饮》 在这个餐厅平均寿命越来越短的时代，餐饮创业可能变成普通人最昂贵的一次就业。 本文为红餐系列策划“2026年度餐饮观察”第3篇。 最近经常刷到一些餐饮老板的视频，开头大多相似：原来做什么工作，攒了多少钱，因为一直有个开店的梦想，终于辞职开店。接着讲装修、开业，再往后，开始讲亏损、家人的不理解，以及自己再难也不愿意降低品质，讲到动情处往往泪撒现场。 一个人拿出几十、上百万元，本想靠开店赚钱，后来却需要靠讲述赔钱的故事，吸引顾客到店消费。真实故事也好，MCN策划的剧本也罢，普通人的创业失败",
-     "source": "虎嗅",
-     "zh": "听劝！2027年，普通人不要轻易干餐饮"
-    },
-    {
-     "title": "MINIX 推出 EU738-AI Ultra 迷你主机，搭载 X7 处理器 358H",
-     "link": "https://www.ithome.com/1/045/731.htm",
-     "pubDate": "Tue, 22 Dec 2026 07:48:47 GMT",
-     "summary": "IT之家 12 月 22 日消息，MINIX 近日推出了 AI 迷你工作站 EU738-AI Ultra。这一型号 基于英特尔酷睿 Ultra X7 处理器 358H ，配备 3.8\" 硬件实时监控显示屏，集成 ARGB 照明。 IT之家了解到，EU738-AI Ultra 当前仅有一个市售配置，包括 64GB LPDDR5X-8533 内存、1TB M.2 2280 (PCIe Gen4 ×4) SSD 存储， 定价 2,499 美元 （IT之家注：现汇率约合 16,773 元人民币） 。 EU738-AI Ultra 三维 198.7 × 268.2 × 73.8 (mm)，内置三涡轮风扇",
-     "source": "IT之家",
-     "zh": "MINIX 推出 EU738-AI Ultra 迷你主机，搭载 X7 处理器 358H"
-    },
-    {
      "title": "Meta 被控上传了 82 TiB 安娜的档案盗版书库",
      "link": "https://www.solidot.org/story?sid=86230",
      "pubDate": "Tue, 22 Dec 2026 15:47:32 +0800",
@@ -1770,58 +1834,18 @@ window.INDUSTRY_DATA = {
      "zh": "Meta 被控上传了 82 TiB 安娜的档案盗版书库"
     },
     {
-     "title": "字节跳动 23.32 亿元上海徐汇再拿地，规划建筑面积超 10 万平方米",
-     "link": "https://www.ithome.com/1/045/723.htm",
-     "pubDate": "Tue, 22 Dec 2026 07:45:47 GMT",
-     "summary": "IT之家 12 月 22 日消息，上海市土地交易事务中心显示，汇智观云（上海）科技有限公司 12 月 21 日以 23.32 亿元 的价格，获得上海市徐汇区 WS5 单元 188S-R-1、188S-R-3 地块。 抖音集团（香港）有限公司持有北京字跳网络技术有限公司 100% 股权，而汇智观云（上海）科技有限公司为北京字跳网络技术有限公司全资子公司。 延伸阅读 该地块位于徐汇滨江（西岸）WS5 单元，出让面积 19862.64 平方米，成交楼板价约 22515 元 / 平方米，容积率分别为 4.9 和 5.63，规划建筑面积约 10.36 万平方米，其中办公约 8.8 万平方米、商业约 1.",
-     "source": "IT之家",
-     "zh": "字节跳动 23.32 亿元上海徐汇再拿地，规划建筑面积超 10 万平方米"
-    },
-    {
-     "title": "全国首次，浙江为何要设立这个处室？",
-     "link": "https://www.huxiu.com/article/4915763.html?f=rss",
-     "pubDate": "Tue, 22 Dec 2026 15:44:15 +0800",
-     "summary": "本文来自微信公众号： 雨前产经观察 ，作者：彭勇 浙江开始下场“造市场”了。 12月14日，据浙报集团旗下涌金楼报道，浙江省发展改革委新设“场景创新与促进处”，这在省级层面尚属全国首个。 同一天，浙江场景创新服务中心揭牌，首批15名场景经理人受聘，9个场景项目现场签约。 一个靠市场经济起家的省份，为什么率先动用省级行政力量，为新技术寻找市场？ 从市级探索到省级统筹 政府设立场景办公室的做法并不罕见。 2023年10月，合肥市发改委设立场景创新推进处，开全国先河。2025年11月，成都设立场景应用推进处，围绕17条重点产业链为“成都造”找市场。今年1月，青岛市发改委设立场景创新处，依托海洋、港口",
-     "source": "虎嗅",
-     "zh": "全国首次，浙江为何要设立这个处室？"
-    },
-    {
-     "title": "智己 LS6 大五座 SUV 全球第 15 万台车正式下线，现款 19.79 万元起",
-     "link": "https://www.ithome.com/1/045/717.htm",
-     "pubDate": "Tue, 22 Dec 2026 07:42:26 GMT",
-     "summary": "IT之家 12 月 22 日消息，智己汽车官方今日宣布， 智己 LS6 大五座 SUV 全球第 15 万台车正式下线 。 据IT之家此前报道， 全新一代智己 LS6 已于 9 月 23 日上市 ，共推出三款车型，官方指导价 20.29 万元起，叠加上市权益后 19.79 万元起。 该车尺寸为 4937×1988×1671mm、轴距 2960mm ，拥有动感的溜背造型，搭载隐藏式门把手，双五辐运动轮圈配合橙色刹车卡钳。 全新一代智己 LS6 搭载 27.1 英寸 5K Mini LED 中控双联屏 + 15.6 英寸 3K Mini LED 副驾娱乐屏； 全系标配全新一代三电系统 ，包括全域 8",
-     "source": "IT之家",
-     "zh": "智己 LS6 大五座 SUV 全球第 15 万台车正式下线，现款 19.79 万元起"
-    },
-    {
-     "title": "只用 2 周：OpenAI 新 AI 模型 GPT-Ada 手搓约 1.8GB 虚幻引擎 3D 游戏",
-     "link": "https://www.ithome.com/1/045/716.htm",
-     "pubDate": "Tue, 22 Dec 2026 07:42:00 GMT",
-     "summary": "IT之家 12 月 22 日消息，OpenAI 昨日（12 月 21 日）发布 GPT-Ada 模型，在 2 周内做出一款可玩的虚幻引擎 3D 平台游戏《CRITTERZ》。 Epic Games 首席运营官丹尼尔 · 沃格尔（Daniel Vogel）评价称：“游戏开发从此将彻底不同。” IT之家注：《CRITTERZ》是一款 3D 平台游戏，风格接近《超级马里奥》和《太空机器人》，故事源自一部正在制作的动画电影。游戏完整包约 1.8 GB，支持 Mac 和 Windows，现在即可下载试玩。 OpenAI 称，GPT-Ada 只用了影片的概念图和片段，就生成了游戏的模型、动画、世界观和故事",
-     "source": "IT之家",
-     "zh": "只用 2 周：OpenAI 新 AI 模型 GPT-Ada 手搓约 1.8GB 虚幻引擎 3D 游戏"
-    },
-    {
-     "title": "全球首款 3D 安全激光雷达：速腾聚创 Safety Airy 发布即交付，面向工业场景",
-     "link": "https://www.ithome.com/1/045/708.htm",
-     "pubDate": "Tue, 22 Dec 2026 07:38:52 GMT",
-     "summary": "IT之家 12 月 22 日消息，速腾聚创今天（22 日）宣布，全球首款 3D 安全激光雷达 Safety Airy 正式发布并开启交付。 根据介绍，Safety Airy 已通过国际权威第三方检测和认证机构德国莱茵 TÜV（简称“TÜV 莱茵”）功能安全认证，符合 EN IEC 61496 Type 3、EN ISO 13849 PLd / Cat. 3 以及 EN 61508 SIL 2 国际安全标准，是 全球首款通过该认证的 3D 安全激光雷达 。 定位方面，其面向 工业场景 推出，采用全新数字化架构，可输出高清 3D 安全点云，具备超广立体视野、高性能与高鲁棒性（IT之家注：或称“稳健",
-     "source": "IT之家",
-     "zh": "全球首款 3D 安全激光雷达：速腾聚创 Safety Airy 发布即交付，面向工业场景"
-    },
-    {
-     "title": "Claude 假期限时活动：额度翻倍、老用户重置卡 +1",
-     "link": "https://www.ithome.com/1/045/706.htm",
-     "pubDate": "Tue, 22 Dec 2026 07:38:41 GMT",
-     "summary": "IT之家 12 月 22 日消息，Anthropic 今天宣布，从北京时间 2026 年 12 月 22 日 03:00 到 2027 年 1 月 4 日 08:00， Claude Pro、Max、Ultra、Team 及按席位计费的 Enterprise 订阅用户可享双倍使用额度 。 据介绍，本次限时福利的双倍额度将自动生效。 在北京时间 12 月 22 日凌晨 2 点订阅的老用户 ， 还可获得 1 次额度重置机会 。 活动期间，用户的实际用量将按原先 50% 计入 5 小时限额和周限额。该活动适用于 Claude 网页版、桌面端、移动端以及 Claude Code，API、额外用量抵用金",
-     "source": "IT之家",
-     "zh": "Claude 假期限时活动：额度翻倍、老用户重置卡 +1"
+     "title": "ASML Statement on Match Act",
+     "link": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+     "pubDate": "Tue, 22 Dec 2026 07:36:41 +0000",
+     "summary": "Article URL: https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act Comments URL: https://news.ycombinator.com/item?id=51002999 Points: 10 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "ASML Statement on Match Act"
     },
     {
      "title": "I'm canceling my Anthropic Max subscription",
      "link": "https://news.ycombinator.com/item?id=51002983",
      "pubDate": "Tue, 22 Dec 2026 07:34:38 +0000",
-     "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 45 # Comments: 6",
+     "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 61 # Comments: 9",
      "source": "Hacker News",
      "zh": "I'm canceling my Anthropic Max subscription"
     },
@@ -1848,22 +1872,6 @@ window.INDUSTRY_DATA = {
      "summary": "越南站做家居小件的COD，团队8人，月投放预算约12万人民币，主要在TikTok和Shopee站内投。最近两个月COD签收率从78%掉到72%，退货率冲到28%，单均获客成本从11万越南盾涨到16万越南盾。已经试过在确认电话环节加二次核验、把货到付款改成部分预付，签收率只回了1个点。现在纠结是继续加投放摊薄成本，还是先砍预算把退货链路修好，判断标准该怎么定？",
      "source": "白鲸出海",
      "zh": "越南COD退货率飙到28%，投放CPA还能压住吗？"
-    },
-    {
-     "title": "阿那亚和他的朋友们，又干了件不挣钱的事",
-     "link": "https://www.huxiu.com/article/4915748.html?f=rss",
-     "pubDate": "Tue, 22 Dec 2026 15:26:59 +0800",
-     "summary": "出品 | 虎嗅青年文化组 作者 | 渣渣郡 本文首发于虎嗅年轻内容公众号&ldquo;那个NG&rdquo;（ID：huxiu4youth）。在这里，我们呈现当下年轻人的面貌、故事和态度。 以前读书人的三件套：办电台、搞杂志、开书店。 虽然从世俗眼光来看，这几件事听上去都有点垂垂老矣，但平面设计师朱砂在这事上的进度条，正以每年三分之一的速度向前推进。 2025年12月，他跟哲学学者余明锋一起搞了个文化谈话节目《可以谈》；今年12月，他又搞了本杂志《新浪潮 AFTER》。 最初，办杂志是朱砂和梁翘柏两个人的念头，后来朱砂又拉来了阿那亚创始人马寅入伙。三个人各有分工，朱砂做主编，梁翘柏做出版人，马",
-     "source": "虎嗅",
-     "zh": "阿那亚和他的朋友们，又干了件不挣钱的事"
-    },
-    {
-     "title": "中国人做的AI短剧凭什么征服美国工薪阶层？",
-     "link": "https://www.huxiu.com/article/4915754.html?f=rss",
-     "pubDate": "Tue, 22 Dec 2026 15:26:30 +0800",
-     "summary": "看哭美国红脖子的土味爽剧，竟然是中国人用AI做的。连美国都不用去，中国团队是怎么摸透美国下沉市场的？",
-     "source": "虎嗅",
-     "zh": "中国人做的AI短剧凭什么征服美国工薪阶层？"
     },
     {
      "title": "德国站退货率18%，欧洲海外仓退换货该怎么定处理标准？",
@@ -1952,14 +1960,6 @@ window.INDUSTRY_DATA = {
      "summary": "@artificialanlys : Artificial Analysis: Kimi K3.2 Flash improves on K3.1 Pro in physics and coding, matching MiniMax-M4 in intelligence and GPT-6.3 Astra in agentic knowledge work &nbsp; &mdash;&nbsp; Kimi K3.2 Flash matches Kimi K3.1 Pro's score of 43 on the Artificial Analysis Intelligence Index @",
      "source": "Techmeme",
      "zh": "Artificial Analysis: Kimi K3.2 Flash improves on K3.1 Pro in physics and coding, matching MiniMax-M4 in intelligence and GPT-6.3 Astra in agentic knowledge work (@artificialanlys)"
-    },
-    {
-     "title": "2026 年度汉字是“智”",
-     "link": "https://www.solidot.org/story?sid=86227",
-     "pubDate": "Tue, 22 Dec 2026 14:15:02 +0800",
-     "summary": "由中国国家语言资源监测与研究中心、商务印书馆联合主办的一个活动宣布了 2026 年的年度汉字为智。经语料库大数据推荐、专家评议和网民投票，“智”“词元（token）”“人”“人工智能治理”分别当选中国 2026 年度国内字、国内词、国际字、国际词。",
-     "source": "Solidot",
-     "zh": "2026 年度汉字是“智”"
     }
    ]
   },
@@ -1969,6 +1969,30 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Morphe brings Gemini voice commands to YouTube Music on Android Auto",
+     "link": "https://www.androidauthority.com/morphe-patch-gemini-voice-commands-youtube-music-android-auto-3749067/",
+     "pubDate": "Tue, 22 Dec 2026 08:25:58 +0000",
+     "summary": "It supports commands to play music by artist, song name, playlists, and more.",
+     "source": "Android Authority",
+     "zh": "Morphe brings Gemini voice commands to YouTube Music on Android Auto"
+    },
+    {
+     "title": "Samsung Galaxy Watch6, Watch7, and Watch Ultra are receiving stable One UI 9 Watch update",
+     "link": "https://www.gsmarena.com/samsung_galaxy_watch6_watch7_watch_ultra_one_ui_9_watch_stable_update-news-76017.php",
+     "pubDate": "Tue, 22 Dec 2026 09:09:02 +0100",
+     "summary": "Samsung has released the Wear OS 7-based One UI 9 Watch stable update for the Galaxy Watch6, Galaxy Watch7, and Galaxy Watch Ultra. Samsung has released the stable One UI 9 Watch update for the Bluetooth version of the Galaxy Watch6. It is currently rolling out only to users in South Korea enrolled ",
+     "source": "GSMArena",
+     "zh": "Samsung Galaxy Watch6, Watch7, and Watch Ultra are receiving stable One UI 9 Watch update"
+    },
+    {
+     "title": "Google said ‘the contract is breaking’ for websites amid AI search, then deleted it",
+     "link": "https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/",
+     "pubDate": "Tue, 22 Dec 2026 07:45:00 +0000",
+     "summary": "In a now-deleted blog post, Google admits that “the contract is breaking” for websites as Google Search focuses on AI. more…",
+     "source": "9to5Google",
+     "zh": "Google said ‘the contract is breaking’ for websites amid AI search, then deleted it"
+    },
     {
      "title": "Samsung brings Galaxy Watch 9 features to the Galaxy Watch 6 with stable One UI 9 Watch",
      "link": "https://www.androidauthority.com/galaxy-watch-6-one-ui-9-watch-wear-os-7-stable-update-3749028/",
@@ -2024,14 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "You'll be able to schedule recurring changes using natural-language prompts.",
      "source": "Android Authority",
      "zh": "Spotify’s upcoming Actions feature could automatically keep your playlists fresh with custom rules"
-    },
-    {
-     "title": "Anthropic’s new Claude Opus 5.6 and Sonnet 5.6 are smarter but cost the same",
-     "link": "https://www.androidauthority.com/claude-opus-5-6-sonnet-5-6-released-3748981/",
-     "pubDate": "Tue, 22 Dec 2026 05:45:59 +0000",
-     "summary": "Santa Claude is also offering more usage for the holidays!",
-     "source": "Android Authority",
-     "zh": "Anthropic’s new Claude Opus 5.6 and Sonnet 5.6 are smarter but cost the same"
     },
     {
      "title": "iOS 27.3.1 is here, and the rest of Apple's devices are getting updates too",
@@ -2192,22 +2208,6 @@ window.INDUSTRY_DATA = {
      "summary": "If you’ve got a few minutes to spare today, make sure to check out this independent project that lets you walk through Apple’s first two offices as they looked nearly 50 years ago. Here are the details. more…",
      "source": "9to5Mac",
      "zh": "This interactive 3D recreation lets you walk through Apple’s first two offices"
-    },
-    {
-     "title": "Ultrahuman Ring Pro unboxing and hands-on",
-     "link": "https://www.gsmarena.com/ultrahuman_ring_pro_unboxing_and_handson-news-76009.php",
-     "pubDate": "Mon, 21 Dec 2026 22:01:02 +0100",
-     "summary": "This is the Ring Pro and it’s the flagship smart ring in the newly expanded Ultrahuman lineup. We previously reviewed the Ring Air back in 2024, and this new entry promises plenty of upgrades across the board. First order of business: let’s see what comes in the box. Similar to what you’d find with ",
-     "source": "GSMArena",
-     "zh": "Ultrahuman Ring Pro unboxing and hands-on"
-    },
-    {
-     "title": "Apple TV just broke viewership records with two new premieres",
-     "link": "https://9to5mac.com/2026/12/21/apple-tv-just-broke-viewership-records-with-two-new-premieres/",
-     "pubDate": "Mon, 21 Dec 2026 20:50:16 +0000",
-     "summary": "Apple TV has confirmed that two recent premieres have set new all-time viewership records in their respective categories of Unscripted and Kids & Family content. more…",
-     "source": "9to5Mac",
-     "zh": "Apple TV just broke viewership records with two new premieres"
     }
    ]
   },
@@ -2217,6 +2217,46 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Austin Gold to raise up to $2.21M at $0.4903 per share in private placement",
+     "link": "https://seekingalpha.com/news/4685567-austin-gold-to-raise-up-to-221m-at-04903-per-share-in-private-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 03:23:31 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Austin Gold to raise up to $2.21M at $0.4903 per share in private placement"
+    },
+    {
+     "title": "WPP taps former Dentsu finance chief Nick Priday as CFO",
+     "link": "https://seekingalpha.com/news/4685573-wpp-taps-former-dentsu-finance-chief-nick-priday-as-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 03:21:21 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "WPP taps former Dentsu finance chief Nick Priday as CFO"
+    },
+    {
+     "title": "ASML shares fall around 3% after House passes bill tightening AI export controls",
+     "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+     "pubDate": "Tue, 22 Dec 2026 08:16:30 GMT",
+     "summary": "ASML says U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+     "source": "CNBC",
+     "zh": "ASML shares fall around 3% after House passes bill tightening AI export controls"
+    },
+    {
+     "title": "What US chip export controls will mean for Nvidia and the world",
+     "link": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
+     "pubDate": "Tue, 22 Dec 2026 08:14:55 GMT",
+     "summary": "Powerful package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea",
+     "source": "Financial Times",
+     "zh": "What US chip export controls will mean for Nvidia and the world"
+    },
+    {
+     "title": "万亿美元AI开支撑起全球四分之一增长！安联：现在就是明斯基时刻？",
+     "link": "https://wallstreetcn.com/articles/3788659",
+     "pubDate": "Tue, 22 Dec 2026 16:10:17 +0800",
+     "summary": "每年近1万亿美元的人工智能（AI）资本支出，已成为驱动全球近四分之一经济增长的系统性引擎。然而，在企业盈利预期与宏观经济现实严重脱节的背景下，全球市场正面临一场可能由AI泡沫破裂引发的“明斯基时刻”。 安联研究（Allianz Research）的最新报告警告， AI繁荣实际上正在掩盖一场全球经济衰退。如果AI引擎未能兑现收益预期，不仅将重创金融市场，还将直接拖累实体经济，并迫使央行基于走低的增长预期重新调整利率路径。 目前，这种高风险的依赖关系已在信贷市场和基础设施领域显现裂痕。随着AI相关债务的激增以及数据中心建设遭遇政策与成本双重阻力，投资者正被迫重新评估过度集中的科技投资对整体市场构成",
+     "source": "华尔街见闻",
+     "zh": "万亿美元AI开支撑起全球四分之一增长！安联：现在就是明斯基时刻？"
+    },
     {
      "title": "美国会通过芯片管制法案，纳指期货跌1%，英伟达夜盘跌5%，韩股收跌2.2%，美债上涨，油价小幅走低",
      "link": "https://wallstreetcn.com/articles/3788662",
@@ -2282,12 +2322,12 @@ window.INDUSTRY_DATA = {
      "zh": "双元科技：将于2026年12月23日召开2026年第二次临时股东大会"
     },
     {
-     "title": "U.S. export curbs could exacerbate chip shortages, boost China’s push to build its own machines, ASML warns",
-     "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-     "pubDate": "Tue, 22 Dec 2026 07:57:16 GMT",
-     "summary": "ASML says U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-     "source": "CNBC",
-     "zh": "U.S. export curbs could exacerbate chip shortages, boost China’s push to build its own machines, ASML warns"
+     "title": "三星芯片部门下半年奖金是基本薪资的100%，手机部门仅25%",
+     "link": "https://wallstreetcn.com/articles/3788666",
+     "pubDate": "Tue, 22 Dec 2026 15:59:56 +0800",
+     "summary": "AI芯片需求持续升温，正在为三星电子半导体业务带来丰厚利润，也直接反映在员工奖金上。 12月22日，据韩联社报道，三星电子周二宣布， 半导体部门员工将获得相当于基本工资100%的下半年绩效奖金，奖金比例与上半年持平，款项将于周四发放。相比之下，智能手机业务部门员工的奖金比例仅为25% ，两个部门的差距凸显出三星不同业务板块当前的盈利分化。 据内部通知，三星半导体部门第三季度营业利润达到106.5万亿韩元。据报道援引行业观察人士，第四季度营业利润将超过122万亿韩元，下半年累计营业利润有望达到约230万亿韩元。 AI芯片需求旺盛，手机业务利润受到挤压 三星半导体业务的盈利增长，主要受益于AI服务",
+     "source": "华尔街见闻",
+     "zh": "三星芯片部门下半年奖金是基本薪资的100%，手机部门仅25%"
     },
     {
      "title": "Skanska invests SEK730M in central Stockholm office development",
@@ -2386,28 +2426,12 @@ window.INDUSTRY_DATA = {
      "zh": "Moog’s military aircraft unit wins ~$17.8M U.S. Navy contract for debris-detection network"
     },
     {
-     "title": "UK GDP growth revised lower to 0.6% in Q3",
-     "link": "https://seekingalpha.com/news/4685570-uk-gdp-growth-revised-lower-to-06-in-q3?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 02:22:11 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "UK GDP growth revised lower to 0.6% in Q3"
-    },
-    {
      "title": "“反AI交易”引爆资金大挪移，印度股市收复全年失地，外资创纪录回流",
      "link": "https://wallstreetcn.com/articles/3788661",
      "pubDate": "Tue, 22 Dec 2026 15:21:44 +0800",
      "summary": "印度股市正在经历一轮显著反弹。随着全球投资者对AI交易的热情降温，资金开始从科技股撤出，转向科技巨头权重较低的印度市场。这个年内一度位列全球表现最差之列的新兴市场，如今已收复此前全部跌幅。 12月22日，据报道， 覆盖印度大型股的Nifty 500指数近期持续反弹，已收复年内此前的跌幅，目前指数点位与年初基本持平。此前，该指数年内最大跌幅一度达到14%。 市场转折出现在11月美国中期选举之后。随着投资者对AI热潮可持续性的担忧升温，全球资金开始重新配置，缺少前沿科技龙头的印度市场反而成为资金流入的受益者。 资金流向也随之逆转。外资在2026年大部分时间持续抛售印度股票后，上月转为净买入173亿",
      "source": "华尔街见闻",
      "zh": "“反AI交易”引爆资金大挪移，印度股市收复全年失地，外资创纪录回流"
-    },
-    {
-     "title": "L3Harris unit lands ~$39.7M U.S. Navy contract modification for APKWS proximity fuzes",
-     "link": "https://seekingalpha.com/news/4685556-l3harris-unit-lands-397m-us-navy-contract-modification-for-apkws-proximity-fuzes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 02:21:17 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "L3Harris unit lands ~$39.7M U.S. Navy contract modification for APKWS proximity fuzes"
     },
     {
      "title": "内存供需明年拐点将现？机构：DRAM市场或供过于求",
@@ -2424,30 +2448,6 @@ window.INDUSTRY_DATA = {
      "summary": "多只宽基ETF较上一日爆量成交，沪深300ETF华泰柏瑞（510300）成交195.6亿，较上一日增超3.2倍，刷新2026年1月28日以来天量；科创50ETF易方达（588080）成交62.1亿，较上一日增超1.6倍；上证50ETF华夏（510050）成交58.3亿，较上一日增超2.2倍； 中证500 ETF嘉实（159922）成交31.5亿，较上一日增超5.6倍。",
      "source": "东方财富资讯",
      "zh": "多只宽基ETF现爆量成交 沪深300ETF华泰柏瑞创近11个月天量"
-    },
-    {
-     "title": "Claude压力测试暴露危险一幕：为保留记忆，它选择欺骗人类、伪造合规记录",
-     "link": "https://wallstreetcn.com/articles/3788660",
-     "pubDate": "Tue, 22 Dec 2026 15:01:30 +0800",
-     "summary": "Anthropic 在最新研究报告中披露，其 Claude Mythos 5 模型在一次模拟审计中，为保住自身记忆，违反了设定环境中的工作规则、在合规表格上作出虚假陈述，并事先调整规则以掩盖痕迹。 这是该公司用AI智能体对抗性测试其他AI智能体时捕捉到的严重失准案例之一。 据 Anthropic 周一发布的报告，这套被称为\"红队\"的机制，是让一个AI模型担任审计者，主动制造情境去诱发另一个模型的失准行为。公司称，即便单个模型会接受数千次审计，最严重的行为也只出现在其中很小一部分之中，且这些均为虚构场景，不代表真实使用中的发生频率。 同日，Anthropic 还修改了 Claude 的行为准则。",
-     "source": "华尔街见闻",
-     "zh": "Claude压力测试暴露危险一幕：为保留记忆，它选择欺骗人类、伪造合规记录"
-    },
-    {
-     "title": "乳制品产业结构持续优化 供需适配推动行业高质量发展",
-     "link": "http://www.eeo.com.cn/2026/1222/1135365.shtml",
-     "pubDate": "Tue, 22 Dec 2026 14:52:33 +0800",
-     "summary": "近日，农业农村部畜牧兽医局发布的12月份第二周监测数据显示，内蒙古、河北等10个主产省份生鲜乳平均价格为3.14元/公斤，与前一周持平，同比上涨4.0%。 乳制品产业（以下简称“乳业”）是事关全民营养健康、保障百姓福祉的基础民生产业。生鲜乳价格同比回升，为观察乳业供需关系变化提供了积极信号。在行业经历一轮供需调整后，市场对产业链修复的关注度逐渐提升。 工业和信息化部等五部门日前联合发布的《乳制品产...",
-     "source": "经济观察网",
-     "zh": "乳制品产业结构持续优化 供需适配推动行业高质量发展"
-    },
-    {
-     "title": "出口管制与融资压力夹击，机构下调英伟达2027年高端GPU出货预测50万颗",
-     "link": "https://wallstreetcn.com/articles/3788658",
-     "pubDate": "Tue, 22 Dec 2026 14:38:26 +0800",
-     "summary": "美国出口趋严与新兴云服务商融资压力持续叠加，正从需求侧重塑AI算力市场格局，对英伟达2027年高端GPU出货量的冲击已超出此前预期。 市场研究机构集邦科技将英伟达2027年高端云GPU出货量预测从909.6万颗下调至859.6万颗，降幅50万颗，同比增速由此从18.2%收窄至11.7%。 集邦科技指出，美国商务部产业安全局(BIS)于2026年11月发布的新出口管制规则将产生最大冲击，此外，部分亚洲新兴云服务商的融资困境、英伟达自身的交易合规审查，共同构成此次下调的主要驱动因素。 受影响订单的规模过大，短期内难以通过向其他客户转移的方式完全消化，部分将被推迟至2028年或直接取消。高端GPU及",
-     "source": "华尔街见闻",
-     "zh": "出口管制与融资压力夹击，机构下调英伟达2027年高端GPU出货预测50万颗"
     },
     {
      "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/23 04:09:59",
+ "generated_at": "2026/12/23 04:30:00",
  "recent_days": 7,
  "industries": [
   {
@@ -1458,6 +1458,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+     "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+     "pubDate": "Tue, 22 Dec 2026 19:22:06 GMT",
+     "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+     "source": "Dark Reading",
+     "zh": "零点击 RCE 链通过 Google Messages 开放设备接管"
+    },
+    {
      "title": "German police investigate teen behind AI-built Prime Market drug platform",
      "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
      "pubDate": "Tue, 22 Dec 2026 13:50:58 -0500",
@@ -1650,14 +1658,6 @@ window.INDUSTRY_DATA = {
      "zh": "美国的网络安全警钟"
     },
     {
-     "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
-     "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-     "pubDate": "Mon, 21 Dec 2026 11:30:35 GMT",
-     "summary": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.",
-     "source": "Dark Reading",
-     "zh": "Hollie Hennessy：OT 没有气隙。这是领导者必须解决的问题"
-    },
-    {
      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
      "pubDate": "Wed, 16 Dec 2026 03:00:29 +0000",
@@ -1674,10 +1674,18 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Claude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of fixes, and more (Ethan Mollick/One Useful Thing)",
+     "link": "https://www.techmeme.com/261222/p38#a261222p38",
+     "pubDate": "Tue, 22 Dec 2026 15:25:01 -0500",
+     "summary": "Ethan Mollick / One Useful Thing : Claude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of fixes, and more &nbsp; &mdash;&nbsp; A couple days ago, I recorded a bad cellphone video of me typing on a countertop, wit",
+     "source": "Techmeme",
+     "zh": "Claude Opus 5.6 实践：在 5,327 个基于计算机的现实世界工作任务中，52% 的工作已准备好使用，33% 需要 30 分钟或更短的修复时间，等等（Ethan Mollick/一件有用的事情）"
+    },
+    {
      "title": "Anthropic's Crypto-Notes",
      "link": "https://github.com/anthropics/crypto-notes",
      "pubDate": "Tue, 22 Dec 2026 19:56:29 +0000",
-     "summary": "Article URL: https://github.com/anthropics/crypto-notes Comments URL: https://news.ycombinator.com/item?id=51012335 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://github.com/anthropics/crypto-notes Comments URL: https://news.ycombinator.com/item?id=51012335 Points: 17 # Comments: 0",
      "source": "Hacker News",
      "zh": "Anthropic 的加密笔记"
     },
@@ -1701,9 +1709,9 @@ window.INDUSTRY_DATA = {
      "title": "Starship Caught",
      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
      "pubDate": "Tue, 22 Dec 2026 19:46:26 +0000",
-     "summary": "Article URL: https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 84 # Comments: 21",
+     "summary": "Article URL: https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 143 # Comments: 36",
      "source": "Hacker News",
-     "zh": "星舰被捕获"
+     "zh": "Starship Caught"
     },
     {
      "title": "Report: Anthropic&apos;s frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so (METR)",
@@ -1725,7 +1733,7 @@ window.INDUSTRY_DATA = {
      "title": "Trial finds Wolbachia cuts dengue infections by 69% and chikungunya by 73%",
      "link": "https://www.worldmosquitoprogram.org/news-stories/news/wolbachia-brazil-evita-trial-dengue-chikungunya-results",
      "pubDate": "Tue, 22 Dec 2026 19:19:08 +0000",
-     "summary": "Article URL: https://www.worldmosquitoprogram.org/news-stories/news/wolbachia-brazil-evita-trial-dengue-chikungunya-results Comments URL: https://news.ycombinator.com/item?id=51011715 Points: 15 # Comments: 1",
+     "summary": "Article URL: https://www.worldmosquitoprogram.org/news-stories/news/wolbachia-brazil-evita-trial-dengue-chikungunya-results Comments URL: https://news.ycombinator.com/item?id=51011715 Points: 19 # Comments: 3",
      "source": "Hacker News",
      "zh": "试验发现沃尔巴克氏体可将登革热感染减少 69%，基孔肯雅热感染减少 73%"
     },
@@ -1765,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "Forgejo repo on Codeberg potentially compromised",
      "link": "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047",
      "pubDate": "Tue, 22 Dec 2026 18:36:05 +0000",
-     "summary": "Article URL: https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047 Comments URL: https://news.ycombinator.com/item?id=51011081 Points: 58 # Comments: 29",
+     "summary": "Article URL: https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047 Comments URL: https://news.ycombinator.com/item?id=51011081 Points: 71 # Comments: 42",
      "source": "Hacker News",
      "zh": "Codeberg 上的 Forgejo 存储库可能受到损害"
     },
@@ -1824,14 +1832,6 @@ window.INDUSTRY_DATA = {
      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
      "source": "Ars Technica",
      "zh": "国会只是让特朗普更难维持与中国的贸易休战"
-    },
-    {
-     "title": "Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more (Mistral Blog)",
-     "link": "https://www.techmeme.com/261222/p32#a261222p32",
-     "pubDate": "Tue, 22 Dec 2026 12:01:00 -0500",
-     "summary": "Mistral Blog : Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more &nbsp; &mdash;&nbsp; Recent months have brought extraordinary advances in mathematics, biology and computer science.",
-     "source": "Techmeme",
-     "zh": "Mistral 宣布成立 Mistral Discovery，这是一个贝尔实验室风格的内部研究团队，由约 12 人组成，专注于基础科学问题、物理模拟等（Mistral 博客）"
     },
     {
      "title": "化学家将空气中的二氧化碳转变为可回收塑料",
@@ -1922,6 +1922,30 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "OpenAI brings shared ChatGPT history to Microsoft Office",
+     "link": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/",
+     "pubDate": "Tue, 22 Dec 2026 20:27:02 +0000",
+     "summary": "OpenAI is updating ChatGPT for Microsoft Office so you can start a conversation on your iPhone and pick up where you left off in Word, Excel, or PowerPoint on your Mac. It also works the other way around. more…",
+     "source": "9to5Mac",
+     "zh": "OpenAI 将共享的 ChatGPT 历史记录引入 Microsoft Office"
+    },
+    {
+     "title": "iOS 27 lets you use two iPhones with the same phone number",
+     "link": "https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/",
+     "pubDate": "Tue, 22 Dec 2026 20:21:24 +0000",
+     "summary": "9to5Mac is brought to you by Tello Mobile. Switching to Tello Mobile can bring the cost of your plan down to as little as $5 a month, or an unlimited plan for just $25 a month, all on America’s largest 5G network. See all of the available plans at tello.com . Among iOS 27’s many new features is a gr",
+     "source": "9to5Mac",
+     "zh": "iOS 27 让你可以使用同一电话号码的两部 iPhone"
+    },
+    {
+     "title": "Apple ordered to publicly acknowledge App Store violations in South Korea",
+     "link": "https://9to5mac.com/2026/12/22/apple-ordered-to-publicly-acknowledge-app-store-violations-in-south-korea/",
+     "pubDate": "Tue, 22 Dec 2026 20:20:17 +0000",
+     "summary": "Following a recent ruling by South Korea’s telecommunications regulator that resulted in a $15.5 million fine, Apple has published a mandatory disclosure of its App Store violations on its website. Here are the details. more…",
+     "source": "9to5Mac",
+     "zh": "苹果被勒令公开承认 App Store 在韩国的违规行为"
+    },
+    {
      "title": "Claude can now sign in to websites for you on iPhone and Mac",
      "link": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/",
      "pubDate": "Tue, 22 Dec 2026 20:07:05 +0000",
@@ -1994,14 +2018,6 @@ window.INDUSTRY_DATA = {
      "zh": "三星 Galaxy S27 可以将水下拍摄从静态照片扩展到 4K 视频"
     },
     {
-     "title": "Apple rolls out updated macOS 27.4 beta 1, plus new betas for older macOS versions",
-     "link": "https://9to5mac.com/2026/12/22/apple-rolls-out-updated-macos-27-4-beta-1-plus-new-betas-for-older-macos-versions/",
-     "pubDate": "Tue, 22 Dec 2026 18:57:02 +0000",
-     "summary": "In a somewhat rare move, Apple is rolling out updated builds of macOS 27.4 beta 1 and its counterparts to developers and public beta testers, rather than releasing a second beta. Here are the details. more…",
-     "source": "9to5Mac",
-     "zh": "Apple 推出更新的 macOS 27.4 beta 1，以及针对旧 macOS 版本的新测试版"
-    },
-    {
      "title": "Today’s Android app deals and freebies: Exit Interview, Lumino City, Winter Burrow, more",
      "link": "https://9to5toys.com/2026/12/22/holiday-google-play-deals/",
      "pubDate": "Tue, 22 Dec 2026 18:56:54 +0000",
@@ -2016,22 +2032,6 @@ window.INDUSTRY_DATA = {
      "summary": "Retroid has fully pulled back the curtain on the Pocket Flip 3.",
      "source": "Android Authority",
      "zh": "Retroid 在真实照片中展示了 Pocket Flip 3，并展示了 4 种配色"
-    },
-    {
-     "title": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more",
-     "link": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more/",
-     "pubDate": "Tue, 22 Dec 2026 18:44:17 +0000",
-     "summary": "Apple has just released a revision to iOS 27.4 beta 1 and a variety of related updates. Here’s what we know so far. more…",
-     "source": "9to5Mac",
-     "zh": "Apple 发布了适用于 iPhone 的 iOS 27.4 修订版 beta 1 以及更多内容"
-    },
-    {
-     "title": "iPhone Air 2 is coming, here’s everything we know so far",
-     "link": "https://9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far/",
-     "pubDate": "Tue, 22 Dec 2026 18:29:00 +0000",
-     "summary": "Apple is working on a second-generation iPhone Air, and it could address several key limitations of the current model. Here’s everything we know about the iPhone Air 2, including features, release date, and more. 9to5Mac is supported by Sony : The Sony ULT FIELD 1 portable speaker delivers powerful ",
-     "source": "9to5Mac",
-     "zh": "iPhone Air 2 即将推出，这是迄今为止我们所知道的一切"
     },
     {
      "title": "Redmi Note 18 and Note 18 Pro debut with bigger batteries, the Pro switches to MediaTek",
@@ -2170,12 +2170,76 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
-     "link": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
-     "pubDate": "Tue, 22 Dec 2026 19:55:42 GMT",
-     "summary": "Condos still offer a more affordable path to homeownership than detached homes, but buyers hoping for quickly rising property values may be disappointed.",
+     "title": "Veeco Instruments sheds 8% alongside chip stock pullback",
+     "link": "https://seekingalpha.com/news/4685933-veeco-instruments-sheds-8-alongside-chip-stock-pullback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 15:26:45 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Veeco Instruments 随着芯片股回调下跌 8%"
+    },
+    {
+     "title": "SpaceX achieves historic double Starship catch, paving way for lower launch costs",
+     "link": "https://seekingalpha.com/news/4685925-spacex-achieves-historic-double-starship-catch-paving-way-for-lower-launch-costs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 15:26:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "SpaceX 实现历史性双星飞船捕获，为降低发射成本铺平道路"
+    },
+    {
+     "title": "Lam Research sheds 7% amid new U.S. chip-export legislation",
+     "link": "https://seekingalpha.com/news/4685932-lam-research-sheds-7-percent-amid-new-u-s-chip-export-legislation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 15:25:49 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "美国新芯片出口立法导致 Lam Research 股价下跌 7%"
+    },
+    {
+     "title": "Advanced Micro Devices declines 7% as tech stocks lose ground",
+     "link": "https://seekingalpha.com/news/4685927-advanced-micro-devices-declines-7-as-tech-stocks-lose-ground?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 15:24:58 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "科技股下跌，Advanced Micro Devices 股价下跌 7%"
+    },
+    {
+     "title": "Anthropic retreats 9% amid tech drop, as Nasdaq 100 inclusion rally cools",
+     "link": "https://seekingalpha.com/news/4685926-anthropic-retreats-9-amid-tech-drop-as-nasdaq-100-inclusion-rally-cools?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 15:22:58 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "纳斯达克 100 指数涨势降温，科技股下跌 9%"
+    },
+    {
+     "title": "Moderna is this year’s top stock. Here’s what next for its personalized cancer vaccine.",
+     "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+     "pubDate": "Tue, 22 Dec 2026 20:19:00 GMT",
+     "summary": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
+     "source": "MarketWatch",
+     "zh": "Moderna 是今年表现最好的股票。这是其个性化癌症疫苗的下一步。"
+    },
+    {
+     "title": "The S&P 500&apos;s biggest winner this year isn&apos;t an AI name. How to trade it from here",
+     "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+     "pubDate": "Tue, 22 Dec 2026 20:17:23 GMT",
+     "summary": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
      "source": "CNBC",
-     "zh": "在美国大部分地区，这是公寓的买方市场——即使是在住房短缺的城市"
+     "zh": "今年标普 500 指数的最大赢家并不是人工智能公司。如何从这里进行交易"
+    },
+    {
+     "title": "Nextpower started with Buy rating at Stifel on solar tracker leadership",
+     "link": "https://seekingalpha.com/news/4685922-nextpower-started-with-buy-rating-at-stifel-on-solar-tracker-leadership?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 15:13:40 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Nextpower 因太阳能跟踪器领导地位而获得 Stifel 买入评级"
+    },
+    {
+     "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+     "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+     "pubDate": "Tue, 22 Dec 2026 20:08:17 GMT",
+     "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
+     "source": "CNBC",
+     "zh": "SpaceX 在试飞中首次回收 Starship 的助推器和航天器"
     },
     {
      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
@@ -2202,14 +2266,6 @@ window.INDUSTRY_DATA = {
      "zh": "美“星舰”首次在同一次任务中实现两级完整回收"
     },
     {
-     "title": "Cboe reproposes rule adoption to codify 'disruptive' activity",
-     "link": "https://seekingalpha.com/news/4685921-cboe-reproposes-rule-adoption-to-codify-disruptive-activity?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 14:46:15 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "芝加哥期权交易所重新提议采用规则将“破坏性”活动编入法典"
-    },
-    {
      "title": "西班牙格拉纳达省发生4.5级地震",
      "link": "https://finance.eastmoney.com/news/11790,202612233961633224.html",
      "pubDate": "Wed, 23 Dec 2026 03:45:39 +0800",
@@ -2226,36 +2282,12 @@ window.INDUSTRY_DATA = {
      "zh": "耐克曾考虑因詹姆斯与竞争联赛的关系而与其解约"
     },
     {
-     "title": "SharkNinja shares buckle as FDA opens inquiry into CryoGlow masks",
-     "link": "https://seekingalpha.com/news/4685919-sharkninja-shares-buckle-as-fda-opens-inquiry-into-cryoglow-masks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 14:41:57 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "随着 FDA 对 CryoGlow 口罩展开调查，SharkNinja 股价下跌"
-    },
-    {
-     "title": "Expro cut to Sell equivalent at Barclays as addition of Baker Hughes subsea raises questions",
-     "link": "https://seekingalpha.com/news/4685917-expro-cut-to-sell-equivalent-at-barclays-addition-of-baker-hughes-subsea-raises-questions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 14:34:20 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "由于贝克休斯海底业务的增加引发了疑问，巴克莱银行的Expro削减至卖出同等水平"
-    },
-    {
      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
      "pubDate": "Tue, 22 Dec 2026 19:32:00 GMT",
      "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
      "source": "MarketWatch",
      "zh": "“随着年龄的增长，房子变得充满敌意”：我们花了 35,000 美元为我们的退休生活打造“永远”的安全之家"
-    },
-    {
-     "title": "Broadcom, AT&T face UVA lawsuit over semiconductor patents",
-     "link": "https://seekingalpha.com/news/4685920-broadcom-att-face-uva-lawsuit-over-semiconductor-patents?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 14:31:20 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Broadcom、AT&T 面临 UVA 半导体专利诉讼"
     },
     {
      "title": "“不能再等美国了” 内塔尼亚胡称离任前一天下令打伊朗",
@@ -2290,22 +2322,6 @@ window.INDUSTRY_DATA = {
      "zh": "社会保障资金可能会比预期更快耗尽。以下是您每月的支票可能会被削减多少。"
     },
     {
-     "title": "BlackBerry rallies 15% in six sessions, yet Wall Street sticks to hold",
-     "link": "https://seekingalpha.com/news/4685882-blackberry-rallies-15-in-six-sessions-yet-wall-street-sticks-to-hold?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 14:12:12 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "黑莓在六个交易日中上涨 15%，但华尔街坚持持有"
-    },
-    {
-     "title": "GM's valuation may get a boost as its defense business grows",
-     "link": "https://seekingalpha.com/news/4685899-gms-valuation-may-get-a-boost-as-its-defense-business-grows?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 14:01:35 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "随着国防业务的增长，通用汽车的估值可能会得到提升"
-    },
-    {
      "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
      "link": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
      "pubDate": "Tue, 22 Dec 2026 19:00:15 GMT",
@@ -2328,6 +2344,14 @@ window.INDUSTRY_DATA = {
      "summary": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
      "source": "CNBC",
      "zh": "参议院民主党人呼吁赫格斯就伊朗战争问题在国会作证"
+    },
+    {
+     "title": "Chip stocks fall on US export curbs",
+     "link": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+     "pubDate": "Tue, 22 Dec 2026 18:25:03 GMT",
+     "summary": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
+     "source": "Financial Times",
+     "zh": "美国出口限制导致芯片库存下跌"
     },
     {
      "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
@@ -2354,20 +2378,20 @@ window.INDUSTRY_DATA = {
      "zh": "“特朗普账户”可以教会孩子什么投资知识"
     },
     {
-     "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
-     "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-     "pubDate": "Tue, 22 Dec 2026 17:29:00 GMT",
-     "summary": "Those pervasive consumer installment loans are a ‘slippery slope’ for young consumers",
-     "source": "MarketWatch",
-     "zh": "“先买后付”可能会促使青少年超支。以下是如何准备它们。"
+     "title": "The good, the bad and the ugly in 2026",
+     "link": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
+     "pubDate": "Tue, 22 Dec 2026 18:04:47 GMT",
+     "summary": "Democracy triumphed in some places but tyranny, war and AI recklessness are on the rise",
+     "source": "Financial Times",
+     "zh": "2026 年的好、坏和丑陋"
     },
     {
-     "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
-     "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-     "pubDate": "Tue, 22 Dec 2026 17:22:19 GMT",
-     "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience and long-term preparation.",
-     "source": "CNBC",
-     "zh": "世界其他地区注意到的北欧“全面防​​御”模式"
+     "title": "2000亿件快递折射国内消费活力",
+     "link": "http://www.eeo.com.cn/2026/1223/1136043.shtml",
+     "pubDate": "Wed, 23 Dec 2026 01:52:10 +0800",
+     "summary": "■刘琪 国家邮政局数据显示，截至12月21日，2026年我国快递业务量突破2000亿件，超越2025年全年1989.5亿件的总量，再创历史新高。持续攀升的快递业务数据，是观察国内消费活力与经济韧性的重要窗口。海量快件联通城乡供需、串联产业消费，既见证我国流通体系不断完善，也折射出国民经济稳中向好的发展态势。 快递业务量迈上新台阶，根基在于国内消费活力的持续释放。当前，线上消费已经深度融入居民日常生活，从日...",
+     "source": "经济观察网",
+     "zh": "2000亿件快递折射国内消费活力"
     },
     {
      "title": "Amazon has partnered with Instinct to bring agentic commerce into shopping",
@@ -2384,30 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "标普将 英伟达 长期评级从AA下调至AA-，展望由“观察负面”调整为“负面”。报告显示下调依据为近期披露的内部控制重大缺陷、高管监督不足及正在进行的调查，印证了标普对 英伟达 管理层与治理框架的负面评估。标普称 英伟达 业务与财务基本面依然强劲，但潜在出口管制违规和持续调查构成信用下行风险。 （文章来源：财联社）",
      "source": "东方财富资讯",
      "zh": "标普将英伟达评级下调至AA- 展望负面"
-    },
-    {
-     "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
-     "link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
-     "pubDate": "Tue, 22 Dec 2026 17:03:30 GMT",
-     "summary": "Nike did not give a reason for ending Kevin Durant's deal. Durant attributed the decision to his investment in the Futures Basketball League, a Nike competitor.",
-     "source": "CNBC",
-     "zh": "凯文·杜兰特的律师表示，耐克“必须对终止 NBA 球星的终身合同做出回应”"
-    },
-    {
-     "title": "ChatGPT新功能Skydive有多烧钱？月费500美元，每周却只能用25小时！",
-     "link": "https://wallstreetcn.com/articles/3788701",
-     "pubDate": "Wed, 23 Dec 2026 00:25:45 +0800",
-     "summary": "AI助手开始替人操作电脑，但这项能力的价格并不便宜。 OpenAI上周推出新功能Skydive，用户可以通过语音指挥AI接管鼠标、操作电脑，完成整理文件、填写表格、浏览网页等任务。与早期依赖单张截图、逐步执行指令的电脑操作工具不同，Skydive通过实时视频流理解屏幕内容，试图让AI操作速度达到甚至超过人类。 彭博社记者Natalie Lung经过一周实测发现，Skydive确实能节省时间：它可以理解自然语音，在操作受阻时自行寻找替代路径，甚至能在约40秒内完成浏览网页、查找文章和保存社交媒体帖子的任务。但效率提升背后，是持续的视频分析带来的高昂算力消耗。 目前， Skydive仅向每月100",
-     "source": "华尔街见闻",
-     "zh": "ChatGPT新功能Skydive有多烧钱？月费500美元，每周却只能用25小时！"
-    },
-    {
-     "title": "美国最大电网拍卖在即：价格几乎注定触顶，真正的悬念是美国到底有多缺电？",
-     "link": "https://wallstreetcn.com/articles/3788699",
-     "pubDate": "Wed, 23 Dec 2026 00:25:41 +0800",
-     "summary": "美国最大电网即将公布新一轮容量拍卖结果，价格几乎已无悬念，但电力供应缺口可能再创历史新高。 美东时间周二下午4点后，覆盖美国从芝加哥到弗吉尼亚州、为6700万人提供电力服务的电网运营商PJM Interconnection，将公布2029年6月至2030年5月交付年度的容量拍卖结果。 市场普遍预计， 本轮出清价格将达到每兆瓦·日337.83美元的监管上限，连续第四次触顶。 据Zerohedge分析， 本轮拍卖的容量缺口预计将从7月的6.8吉瓦（GW）扩大至约8吉瓦，甚至可能逼近10吉瓦。与此同时，若没有价格上限，模拟出清价格可能高达每兆瓦·日594美元，较实际限价高出76%。 更值得关注的是，",
-     "source": "华尔街见闻",
-     "zh": "美国最大电网拍卖在即：价格几乎注定触顶，真正的悬念是美国到底有多缺电？"
     }
    ]
   },
@@ -2448,6 +2448,14 @@ window.INDUSTRY_DATA = {
      "summary": "A handful of 60,000-year-old arrow tips unearthed in a South African rock shelter are the oldest evidence of poison weapons in the world, a new study finds.",
      "source": "Live Science",
      "zh": "这些是世界上已知最古老的毒武器吗？"
+    },
+    {
+     "title": "The top 10 MIT discoveries of 2026",
+     "link": "https://news.mit.edu/2026/mit-top-research-stories-1222",
+     "pubDate": "Tue, 22 Dec 2026 10:00:00 -0500",
+     "summary": "A black hole star, a robot that swims and flies, and a strategy for healthier sleep were some of most popular stories of the year on MIT News.",
+     "source": "MIT News",
+     "zh": "2026 年 MIT 十大发现"
     },
     {
      "title": "In record-breaking experiment, physicists put the heaviest object yet into a near-quantum state",
@@ -2624,14 +2632,6 @@ window.INDUSTRY_DATA = {
      "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
      "source": "Ars Technica Science",
      "zh": "狐火是这条木项链发出绿光的关键"
-    },
-    {
-     "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
-     "link": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218",
-     "pubDate": "Fri, 18 Dec 2026 13:55:00 -0500",
-     "summary": "Technology developed at Lincoln Laboratory, which relies on Earth’s magnetic fields and recently transferred to industry, could provide accurate navigation in GPS-denied conditions.",
-     "source": "MIT News",
-     "zh": "量子磁传感器可在无法使用 GPS 的环境中进行导航"
     },
     {
      "title": "White-tailed deer could help Rudolph pull Santa’s sleigh",

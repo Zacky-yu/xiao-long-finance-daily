@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/22 12:25:03",
+ "generated_at": "2026/12/22 12:29:47",
  "recent_days": 7,
  "industries": [
   {
@@ -318,7 +318,7 @@
      "pubDate": "Mon, 21 Dec 2026 23:00:00 +0000",
      "summary": "Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Pus",
      "source": "EE Times",
-     "zh": "随着跨境推动遇到关税阻力，美国-加拿大半导体走廊增加了成员"
+     "zh": "随着跨境推动遇到关税阻力，美加半导体走廊增加成员"
     },
     {
      "title": "TekSiC closes SEK11m follow-on investment, after SEK16m first round",
@@ -782,7 +782,7 @@
      "pubDate": "Thu, 17 Dec 2026 21:03:48 +0000",
      "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
      "source": "TechCrunch Transport",
-     "zh": "大众汽车分拆公司 Scout Motors 将为美国市场生产越野奥迪"
+     "zh": "大众分拆公司 Scout Motors 将为美国市场生产越野奥迪"
     },
     {
      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
@@ -870,7 +870,7 @@
      "pubDate": "Mon, 21 Dec 2026 15:00:00 -0600",
      "summary": "The biggest international oil companies remain cautious about splurging the billions of dollars of extra cash they have amassed in 2026, one of the most turbulent years for global oil markets ever. ExxonMobil, Chevron, BP, Shell, and TotalEnergies have recently signaled no to little increase in 2027",
      "source": "OilPrice",
-     "zh": "尽管2026年创纪录的意外之财，石油巨头仍抵制支出狂潮"
+     "zh": "尽管 2026 年创纪录的意外之财，石油巨头仍抵制支出狂潮"
     },
     {
      "title": "12 Stories That Defined America’s Solar & Storage Surge in 2026",
@@ -1190,7 +1190,7 @@
      "pubDate": "Mon, 21 Dec 2026 09:35:00 -0500",
      "summary": "The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump&rsquo;s desk.",
      "source": "BioPharma Dive",
-     "zh": "参议院在国会最后时刻通过医疗保健计划"
+     "zh": "参议院在国会最后几个小时通过医疗保健计划"
     },
     {
      "title": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
@@ -1246,7 +1246,7 @@
      "pubDate": "Thu, 17 Dec 2026 18:03:40 +0000",
      "summary": "The results of a study through which researchers created maps of gene activity across the adult limbs of axolotls and mice indicate that the two species may share more of the molecular instructions for building and organizing limbs than their very different regenerative abilities might suggest. The ",
      "source": "GEN",
-     "zh": "老鼠与蝾螈有一些共同的肢体再生基因"
+     "zh": "小鼠与蝾螈共享一些用于再生肢体的基因"
     }
    ]
   },
@@ -1390,7 +1390,7 @@
      "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
      "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "随着 Booster 24 完成 39A 的首次油箱测试，Starship Flight 16 二人组移至 2 号基地"
+     "zh": "随着 Booster 24 完成 39A 的首次油箱测试，Starship Flight 16 二人组移至 Pad 2"
     },
     {
      "title": "SpaceX launches Amazon Leo satellites from Florida",
@@ -1510,7 +1510,7 @@
      "pubDate": "Tue, 22 Dec 2026 08:09:40 +0530",
      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciou",
      "source": "The Hacker News",
-     "zh": "Apple 修补了疑似在定向攻击中被利用的 iPhone 零日漏洞"
+     "zh": "Apple 修复了疑似在定向攻击中被利用的 iPhone 零日漏洞"
     },
     {
      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
@@ -1582,7 +1582,7 @@
      "pubDate": "Tue, 22 Dec 2026 00:23:31 +0530",
      "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer envi",
      "source": "The Hacker News",
-     "zh": "攻击者使用被盗凭据访问 Microsoft 365 后，Ivanti 使云 ITSM 离线"
+     "zh": "攻击者使用窃取的凭据访问 Microsoft 365 后，Ivanti 使云 ITSM 离线"
     },
     {
      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
@@ -1702,7 +1702,7 @@
      "pubDate": "Mon, 21 Dec 2026 10:40:10 +0000",
      "summary": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "英国税务机构数据泄露影响 850 万人"
+     "zh": "英国税务局数据泄露影响 850 万人"
     },
     {
      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -1743,6 +1743,22 @@
      "summary": "沙特TikTok直播带货刚跑满一个月，团队6人，主推美妆个护，月投流预算约12万人民币。现在用的是本地签约的阿语女主播，单场直播投流成本从最初3000元涨到6500元，CPA从28元飙到52元，直播间停留时长只有38秒。已经试过调低出价、换素材、把开播时段挪到沙特晚间，效果都不明显。卡在主播话术和投流人群包匹配不上，不知道是继续加预算养主播，还是先停投把转化链路重做？",
      "source": "白鲸出海",
      "zh": "沙特TikTok直播找阿语主播，单场投流成本翻倍还值不值得继续？"
+    },
+    {
+     "title": "三星电子推出 Exynos Modem 2700：支持 3GPP R19，增强卫星互联网能力",
+     "link": "https://www.ithome.com/1/045/549.htm",
+     "pubDate": "Tue, 22 Dec 2026 04:08:14 GMT",
+     "summary": "IT之家 12 月 22 日消息，三星电子在推出 Exynos 2700 移动处理器的同时也一并公布了与之配套的调制解调器 (Modem) 芯片 Exynos Modem 2700 。该芯片目前也已量产。 Exynos Modem 2700 的诞生意味着 三星电子调整了调制解调器的命名格式 ， 使之与主芯片相匹配 。 Exynos Modem 2700 依旧基于 4nm FinFET 工艺。其 符合 3GPP Release 19 规范 ，支持 R19 定义的 NR NTN（新无线电-非地面网络）模式，还新增对 LTE D2C（直连到小区）支持，并将 NB-IoT NTN 从 2Rx 接收升级",
+     "source": "IT之家",
+     "zh": "三星电子推出 Exynos Modem 2700：支持 3GPP R19，增强卫星互联网能力"
+    },
+    {
+     "title": "IDC：Q3 全球手持智能相机出货近 673 万台同比增长 55%，中国厂商份额超 9 成",
+     "link": "https://www.ithome.com/1/045/547.htm",
+     "pubDate": "Tue, 22 Dec 2026 04:03:41 GMT",
+     "summary": "IT之家 12 月 22 日消息，今天（22 日）上午，国际数据公司（IDC）最新发布的《2026 年第三季度全球手持智能相机市场跟踪报告》显示，2026 年三季度全球手持智能相机市场出货量接近 673 万台，同比增长 55%，销售额超过 210 亿元人民币，同比增长 71%。 IT之家从报告中获悉，IDC 认为，当前市场呈现三大特征。 市场仍旧处于高速发展阶段，但不同子市场出现分化； 国内厂商已经占据手持智能相机市场的 核心主导地位 ，优势仍在扩大； 核心零部件成本上涨最终传导至终端消费者，市场或迎来短期波动调整。 综合考量供需因素、不同子市场的渗透程度，IDC 调整未来 5 年预测，预计至",
+     "source": "IT之家",
+     "zh": "IDC：Q3 全球手持智能相机出货近 673 万台同比增长 55%，中国厂商份额超 9 成"
     },
     {
      "title": "DeepSeek即将收费，小白一个月顶多花几块钱",
@@ -1828,7 +1844,7 @@
      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
      "link": "https://github.com/day50-dev/unrefuse",
      "pubDate": "Tue, 22 Dec 2026 03:39:25 +0000",
-     "summary": "Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491 Points: 9 # Comments: 0",
      "source": "Hacker News",
      "zh": "显示 HN：Pi、Claude Code 和 OpenCode 插件，当您拒绝时会切换"
     },
@@ -1841,26 +1857,10 @@
      "zh": "英国站独立站拒付率涨到1.8%，广告CPA还压不住，该先动支付还是先停投放？"
     },
     {
-     "title": "基于 seL4 微内核与摩托罗拉硬件，99 美元 Violet phone 发布",
-     "link": "https://www.ithome.com/1/045/541.htm",
-     "pubDate": "Tue, 22 Dec 2026 03:37:24 GMT",
-     "summary": "IT之家 12 月 22 日消息，Violet 近日发布了定价 99 美元 （IT之家注：现汇率约合 664.5 元人民币） 的 Violet phone 智能手机。该设备并未选择包括 Linux 在内的任何一种相对主流的移动端操作系统，而是 搭载了基于 seL4 微内核的自有 VioletOS 。 IT之家了解到， seL4 号称世界上全球安全性最高、运行速度最快的操作系统内核 ，其行为合规性通过形式化数学证明。从内核到操作系统再到应用程序， VioletOS 全面开源 ，拥有广阔的个性化定制空间。 Violet phone 在硬件上基于摩托罗拉 Moto G Play (2024)， 搭载",
-     "source": "IT之家",
-     "zh": "基于 seL4 微内核与摩托罗拉硬件，99 美元 Violet phone 发布"
-    },
-    {
-     "title": "《GTA 6》发售一个月，仅约 11% 的玩家通关主线剧情",
-     "link": "https://www.ithome.com/1/045/539.htm",
-     "pubDate": "Tue, 22 Dec 2026 03:36:50 GMT",
-     "summary": "IT之家 12 月 22 日消息，《GTA 6》发售至今已有一个多月，但绝大多数玩家似乎并不急于推进剧情， 目前仍有近 90% 的玩家尚未完成主线故事。 从游戏成就和奖杯的解锁数据来看，无论是在 PlayStation 还是 Xbox 平台，都只有约 11% 的玩家解锁了完成主线剧情后才能获得的成就或奖杯。这意味着，大量玩家可能仍在罪恶都市四处闲逛，寻找属于自己的乐趣。 IT之家注意到，根据 PSNProfiles 的统计数据， 《GTA 6》在 PS5 平台的主线通关率为 11%，而 TrueAchievements 的数据显示，Xbox Series X/S 平台的通关率略高，为 11.7",
-     "source": "IT之家",
-     "zh": "《GTA 6》发售一个月，仅约 11% 的玩家通关主线剧情"
-    },
-    {
      "title": "Sitting Congress members have ties to Anthropic",
      "link": "https://kevinnbass.github.io/anthropic-network-money-congress/",
      "pubDate": "Tue, 22 Dec 2026 03:33:41 +0000",
-     "summary": "Article URL: https://kevinnbass.github.io/anthropic-network-money-congress/ Comments URL: https://news.ycombinator.com/item?id=51001448 Points: 24 # Comments: 2",
+     "summary": "Article URL: https://kevinnbass.github.io/anthropic-network-money-congress/ Comments URL: https://news.ycombinator.com/item?id=51001448 Points: 52 # Comments: 6",
      "source": "Hacker News",
      "zh": "现任国会议员与人类有联系"
     },
@@ -1916,7 +1916,7 @@
      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
      "link": "https://news.ycombinator.com/item?id=51000903",
      "pubDate": "Tue, 22 Dec 2026 02:25:42 +0000",
-     "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 39 # Comments: 3",
+     "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 60 # Comments: 5",
      "source": "Hacker News",
      "zh": "Anthropic 和 Opus 5.6 保障措施阻止研究您自己的家谱"
     },
@@ -1940,7 +1940,7 @@
      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
      "pubDate": "Tue, 22 Dec 2026 02:18:16 +0000",
-     "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 165 # Comments: 75",
+     "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 192 # Comments: 89",
      "source": "Hacker News",
      "zh": "DeepSeek 的价格可能会导致 Anthropic 影响政府法规"
     },
@@ -2150,7 +2150,7 @@
      "pubDate": "Mon, 21 Dec 2026 21:11:27 +0000",
      "summary": "After a lengthy limited test, X is finally rolling out its long-overdue Liquid Glass update to everyone on iPhone. more…",
      "source": "9to5Mac",
-     "zh": "iPhone X 迎来了期待已久的液态玻璃重新设计"
+     "zh": "iPhone X 得到了期待已久的液态玻璃重新设计"
     },
     {
      "title": "Ask Home now lets you talk to the Google Home app like it’s one of your smart devices",
@@ -2158,7 +2158,7 @@
      "pubDate": "Mon, 21 Dec 2026 21:06:26 +0000",
      "summary": "It's part of an update that includes voice assistant fixes.",
      "source": "Android Authority",
-     "zh": "现在，Ask Home 可让您与 Google Home 应用对话，就像它是您的智能设备之一一样"
+     "zh": "Ask Home 现在可让您与 Google Home 应用对话，就像它是您的智能设备之一一样"
     },
     {
      "title": "This interactive 3D recreation lets you walk through Apple’s first two offices",
@@ -2217,6 +2217,14 @@
    "total": 13,
    "items": [
     {
+     "title": "A股三大股指早盘齐跌，双创指数均跌超1.8%，机器人逆势活跃，算力硬件下跌，恒科指跌1%，科网股回落",
+     "link": "https://wallstreetcn.com/articles/3788637",
+     "pubDate": "Tue, 22 Dec 2026 12:28:28 +0800",
+     "summary": "12月22日，A股早盘低开低走，三大股指盘中集体下跌，深成指、创业板跌超1%，科创综指、科创50齐跌，受到AI硬件等科技股调整影响。物理AI、人形机器人等概念股你是活跃，此前OpenAI首次把机器人控制列为通用大模型的核心能力。网络安全、量子技术、文化传媒等陷入调整。算力硬件、芯片半导体等走势较弱。 港股走势分化，恒指早盘震荡上涨，恒科指低开低走，盘中跌超1%，权重科网股多数下跌，快手、阿里、京东、百度、联想等跌幅居前。光模块、光纤、半导体等科技股集体走低，剑桥科技、中际旭创、海光芯正等领跌。债市方面，国债期货多数下跌。商品方面，国内商品期货涨跌参半。核心市场走势： A股 ：截至发稿，沪指跌0",
+     "source": "华尔街见闻",
+     "zh": "A股三大股指早盘齐跌，双创指数均跌超1.8%，机器人逆势活跃，算力硬件下跌，恒科指跌1%，科网股回落"
+    },
+    {
      "title": "Trump says Democrats gave Iran a &apos;Hope Certificate&apos; after Senate defense bill vote",
      "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
      "pubDate": "Tue, 22 Dec 2026 04:04:18 GMT",
@@ -2239,6 +2247,14 @@
      "summary": "近日，成都迈科科技有限公司完成亿元级A+轮融资，投资方包括成都交子公园投资控股、成都未来产业 创投 、长江长飞激光智造 创投 、 亨通光电 、中金榕投新兴产投等。本轮融资将重点用于先进玻璃封装基板的研发及生产，聚焦玻璃基封装载板（Glass Core Substrate）和玻璃基中介层（Glass Interposer）两类产品，重点布局高算力芯片、超节点交换机等 人工智能 应用领域。 （文章来源：科创板日报）",
      "source": "东方财富股票",
      "zh": "迈科科技完成亿元级A+轮融资 加码先进玻璃封装基板研发及生产"
+    },
+    {
+     "title": "消费公司密集参投AI，汤臣倍健7000万元增资月之暗面",
+     "link": "https://wallstreetcn.com/articles/3788648",
+     "pubDate": "Tue, 22 Dec 2026 11:56:07 +0800",
+     "summary": "又一家保健品企业跨界布局AI。 12月21日晚间，汤臣倍健（ 300146.SZ ）公告，公司已正式签署增资协议，以7000万元认购北京月之暗面科技股份有限公司F轮股份。本轮投资完成后，汤臣倍健及子公司对月之暗面累计投资约1.75亿元，合计持股0.13%。 月之暗面是大模型产品Kimi的开发商。本次认购标的由境外主体Moonshot AI Ltd变更为境内公司，源于月之暗面此前的股权架构重组。汤臣倍健在公告中称，重组未改变投资金额、持股比例及计量方式，关联交易情形也未变化，无需另行履行审议程序。 这已是公司年内第三次出手月之暗面。5月8日，汤臣倍健公告以1000万美元认购其D轮认股权证，对应约",
+     "source": "华尔街见闻",
+     "zh": "消费公司密集参投AI，汤臣倍健7000万元增资月之暗面"
     },
     {
      "title": "12月22日午间涨停复盘：27股涨停 力鼎光电2天2板",
@@ -2358,23 +2374,7 @@
      "pubDate": "Tue, 22 Dec 2026 03:10:35 GMT",
      "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
      "source": "CNBC",
-     "zh": "耐克终止终身合同后，凯文杜兰特“感到震惊和悲伤”"
-    },
-    {
-     "title": "不到五分钟、花费不足25美分，评估称DeepSeek模型可攻破部分网页应用",
-     "link": "https://wallstreetcn.com/articles/3788626",
-     "pubDate": "Tue, 22 Dec 2026 11:08:22 +0800",
-     "summary": "DeepSeek模型可在不到五分钟内攻破部分网络应用。 12月21日，据网络安全初创公司Thoughtful的评估报告报道， DeepSeek V4.1 Flash等开放权重人工智能模型可在不到五分钟的时间内，以不到25美分的成本查找并利用安全漏洞，进而攻破部分网络应用。 这项名为CyberWarBench的新模型评估基准凸显出，黑客正越来越多地使用免费的人工智能模型，针对企业和政府目标发起攻击。 评估结果显示， 人工智能模型在网络攻防两端呈现明显分化，开放权重模型在漏洞利用方面得分居前，而闭源模型则在协助网络防御人员发现并修补漏洞方面表现最佳。 开放权重模型领跑漏洞利用，黑客借此绕过闭源限制",
-     "source": "华尔街见闻",
-     "zh": "不到五分钟、花费不足25美分，评估称DeepSeek模型可攻破部分网页应用"
-    },
-    {
-     "title": "美股网安指数今年涨47%，跑赢标普45个点！Wedbush：2027年收益来源转向盈利上修",
-     "link": "https://wallstreetcn.com/articles/3788640",
-     "pubDate": "Tue, 22 Dec 2026 11:04:46 +0800",
-     "summary": "网络安全股在2026年完成了一轮由AI安全需求推动的估值重估，但涨幅越大，2027年的门槛也越高。Wedbush认为，下一阶段的超额收益将更多来自业绩预期上修，而不是继续押注估值扩张。 据追风交易台，Wedbush Securities分析师Steven Wahrhaftig在12月17日发布的的报告中表示，随着AI安全风险叙事发酵，截至12月14日，纳斯达克CTA网络安全指数年内上涨47.1%，同期标普500上涨2.0%，纳斯达克上涨0.3%。该指数跑赢标普500约45个百分点。 Wedbush覆盖的14只网络安全股年内平均上涨61%，但涨幅高度集中。Palo Alto Networks，T",
-     "source": "华尔街见闻",
-     "zh": "美股网安指数今年涨47%，跑赢标普45个点！Wedbush：2027年收益来源转向盈利上修"
+     "zh": "耐克终止终身合同后，凯文·杜兰特感到“震惊和悲伤”"
     },
     {
      "title": "China&apos;s record-low bond yields are stoking worries of a Japan-style stagnation",
@@ -2494,7 +2494,7 @@
      "pubDate": "Mon, 21 Dec 2026 16:25:56 +0000",
      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
      "source": "Quanta Magazine",
-     "zh": "旗舰假说的反驳让计算机科学家感到震惊"
+     "zh": "旗舰假设的反驳让计算机科学家感到震惊"
     },
     {
      "title": "Following health tips can take up to 22 hours daily. Who has that?",

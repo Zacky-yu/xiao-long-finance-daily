@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/22 13:10:10",
+ "generated_at": "2026/12/22 13:30:00",
  "recent_days": 7,
  "industries": [
   {
@@ -821,7 +821,7 @@ window.INDUSTRY_DATA = {
      "title": "Nissan LEAF Is Still Going — 2027 Pricing & Specs",
      "link": "https://cleantechnica.com/2026/12/21/nissan-leaf-is-still-going-2027-pricing-specs/",
      "pubDate": "Tue, 22 Dec 2026 04:46:36 +0000",
-     "summary": "The Nissan LEAF was the best selling electric vehicle of all time for quite a while, until the Tesla Model 3 and Tesla Model Y came along and quickly stole its thunder. The LEAF has improved tremendously in the past decade. A new Nissan LEAF of today appears to be ... [continued] The post Nissan LEA",
+     "summary": "The Nissan LEAF was the best selling electric vehicle of all time for quite a while, until the Tesla Model 3 and Tesla Model Y came along and quickly stole its thunder. It may not be a superstar like those Tesla models, but the LEAF has improved tremendously in the ... [continued] The post Nissan LE",
      "source": "CleanTechnica",
      "zh": "日产聆风仍在继续——2027 年定价和规格"
     },
@@ -1258,6 +1258,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "International Space Station down to one coolant loop after failure",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
+     "pubDate": "Tue, 22 Dec 2026 05:26:53 +0000",
+     "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "国际空间站发生故障后只剩下一个冷却剂回路"
+    },
+    {
      "title": "NASA working to fix faulty cooling unit on the International Space Station",
      "link": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
      "pubDate": "Tue, 22 Dec 2026 02:49:33 +0000",
@@ -1488,14 +1496,6 @@ window.INDUSTRY_DATA = {
      "summary": "East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […] The post Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "穆格将为 NASA 的 SkyFall 火星任务提供巡航级推进器"
-    },
-    {
-     "title": "Lore Space Raises $10M Pre-Seed for 2028 Mars Mission",
-     "link": "https://payloadspace.com/lore-space-raises-10m-pre-seed-for-2028-mars-mission/",
-     "pubDate": "Thu, 17 Dec 2026 13:55:00 +0000",
-     "summary": "Lore Space is challenging the notion that planetary exploration can’t be a commercial business. The post Lore Space Raises $10M Pre-Seed for 2028 Mars Mission appeared first on Payload .",
-     "source": "Payload",
-     "zh": "Lore Space 为 2028 年火星任务筹集了 1000 万美元预种子资金"
     }
    ]
   },
@@ -1722,6 +1722,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "告别龟速拷贝：Linux 7.5 修复 FAT32 写入短板，廉价 U 盘传输提速 2~3 倍",
+     "link": "https://www.ithome.com/1/045/559.htm",
+     "pubDate": "Tue, 22 Dec 2026 05:08:10 GMT",
+     "summary": "IT之家 12 月 22 日消息，科技媒体 phoronix 昨日（12 月 21 日）发布博文，报道称 Linux 7.5 内核社区已合并针对 FAT32 的优化， 初步测试结果显示廉价 U 盘的写入速度可提升 2 至 3 倍。 在现有 Linux 发行版中，使用廉价 U 盘拷贝大文件时，进度条往往走得特别慢。其背后的主要原因是 FAT32 格式 U 盘常以 flush 选项挂载（UDisks 的默认设置），而该模式下，FAT 驱动不会为正在回写的文件设置 I_SYNC 标志。 IT之家援引博文介绍，I_SYNC 标志主要用于告诉内核，某个 inode（即文件在内核中的记录）正处于回写状态。",
+     "source": "IT之家",
+     "zh": "告别龟速拷贝：Linux 7.5 修复 FAT32 写入短板，廉价 U 盘传输提速 2~3 倍"
+    },
+    {
      "title": "斋月投放节奏与货到付款回款周期怎么错开？",
      "link": "https://www.baijing.cn/question/639591",
      "pubDate": "Tue, 22 Dec 2026 05:00:59 +0000",
@@ -1752,6 +1760,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 鲜枣课堂 ，作者：小枣君，题图来自：视觉中国 前几天和一个粉丝小伙伴聊天，他告诉我他从华为离职了。 我有点意外。这个粉丝去年985硕士毕业，是在我的建议和推荐下，进的华为。当时他还挺高兴的，觉得找了一个不错的归宿。 没想到，就干了一年，提主动离职了。 无独有偶，今年早些时候，我和曾经以&ldquo;天才少年&rdquo;身份进入华为的宁博宇聊天，他也告诉我，他要离开华为，去国外读博士后。 （后来他去了瑞典皇家理工学院。） 我突然意识到，最近这几年，我认识的好多小伙伴，都从通信大厂离职了。这个大厂当然不止华为，也包括中兴，还有三大运营商。 这确实是一个比较特别的现象。 通信",
      "source": "虎嗅",
      "zh": "通信大厂，留不住年轻人"
+    },
+    {
+     "title": "特斯拉私人版 Cybercab 有望在 48 小时内交付，首批买家已收到付款通知",
+     "link": "https://www.ithome.com/1/045/558.htm",
+     "pubDate": "Tue, 22 Dec 2026 04:48:58 GMT",
+     "summary": "IT之家 12 月 22 日消息，特斯拉正力争在圣诞节前向消费者交付首批 Cybercab 无人驾驶出租车。首批买家之一马特 · 霍姆（Matt Holm）透露， 他已收到特斯拉发来的购车款汇款指引，预计将在 24 至 48 小时内提车。 美国中部时间 12 月 20 日晚 8 时 56 分（北京时间 12 月 21 日上午 10 时 56 分），霍姆在 X 平台发布视频，并配文称：“圣诞老人刚刚给我发来了汇款指引！” 霍姆在视频中表示，虽然目前还不能打包票，但他预计能在本周圣诞节前拿到新车。他计划乘坐自己的 Cybercab 在奥斯汀市区兜风，并在提车后的次日下午举办一场线下聚会，让大家近距",
+     "source": "IT之家",
+     "zh": "特斯拉私人版 Cybercab 有望在 48 小时内交付，首批买家已收到付款通知"
     },
     {
      "title": "教授用Astra抢发博士生课题，伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
@@ -1826,28 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "美国最严芯片禁令来袭，黄仁勋发年终信：2027年重点发展太空算力（全文）"
     },
     {
-     "title": "韩国拟将黑客犯罪最高刑期翻倍，攻击关键信息基础设施或判 20 年",
-     "link": "https://www.ithome.com/1/045/552.htm",
-     "pubDate": "Tue, 22 Dec 2026 04:22:58 GMT",
-     "summary": "IT之家 12 月 22 日消息，据路透社 19 日报道，今年韩国接报的个人信息泄露事件数量是去年全年的 3 倍多。韩国政府计划将黑客犯罪的最高刑期翻倍，并加大对网络犯罪的查处力度。 韩国科学技术信息通信部和个人信息保护委员会官员在新闻发布会上透露，政府拟将黑客犯罪的最高刑期从 5 年提高至 10 年。对于攻击电信、金融系统等关键信息基础设施的黑客， 最高刑期则从 10 年提高至 20 年 。 为应对手段日益复杂的网络攻击，韩国政府制定了一系列对策，除加重刑罚外，还计划利用国产 AI 排查安全漏洞，提升网络防御能力。 韩国科学技术信息通信部高级官员崔祐赫指出：“ 黑客用 AI 发动攻击，我们就",
-     "source": "IT之家",
-     "zh": "韩国拟将黑客犯罪最高刑期翻倍，攻击关键信息基础设施或判 20 年"
-    },
-    {
      "title": "浙江国资，两亿追投95后北大博士",
      "link": "https://www.huxiu.com/article/4915699.html?f=rss",
      "pubDate": "Tue, 22 Dec 2026 12:22:11 +0800",
      "summary": "本文来自微信公众号： 小饭桌 ，作者：关注科技的，编辑：张丽娟 真格、欧莱雅都投过。 拿到欧莱雅投资一年半后，未名拾光又拿到了浙江国资的两个亿投资。 12月22日，生物活性创新原料企业未名拾光官宣完成C轮合计2亿元战略融资，由浙江省科技风险投资有限公司、浙江省创业投资集团有限公司和中国科技产业投资管理有限公司共同注资。 当美妆行业早已不缺原料供应商，一家成立五年的公司，为什么能让全球美妆巨头和地方国资接连出手？ 两个95后博士的“冒险选题” 未名拾光做的是生物活性原料，用合成生物加AI的方式，为美妆个护、医疗器械、功能性食品几个行业生产创新原料。 创始人赵亚冉本科毕业于华南理工大学，2017年",
      "source": "虎嗅",
      "zh": "浙江国资，两亿追投95后北大博士"
-    },
-    {
-     "title": "顶流科技博主 MKBHD 停更 CEO 专访：点名苹果库克是“打太极终极高手”",
-     "link": "https://www.ithome.com/1/045/551.htm",
-     "pubDate": "Tue, 22 Dec 2026 04:20:45 GMT",
-     "summary": "IT之家 12 月 22 日消息，数码博主马奎斯 · 布朗利（Marques Brownlee，网名 MKBHD）于 12 月 19 日上周五发布视频， 宣布停更“科技公司 CEO 专访”相关节目。 IT之家查询相关信息，布朗利是美国科技评测博主，被很多人视为全球影响力最大的科技 YouTube 主播之一， 目前主频道订阅用户数量超过 2,150 万。 在上周五发布的“都怪我开了这个头”视频中，在 12:59 分左右， 布朗利表示仅凭 CEO 头衔，已不足以认定对方有值得倾听的科技见解。 他认为，自己对科技公司 CEO 的访谈“毫无用处”，其中主要原因是这些 CEO 非常擅长回避他提出的问题，",
-     "source": "IT之家",
-     "zh": "顶流科技博主 MKBHD 停更 CEO 专访：点名苹果库克是“打太极终极高手”"
     },
     {
      "title": "沙特TikTok直播找阿语主播，单场投流成本翻倍还值不值得继续？",
@@ -1877,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
      "link": "https://github.com/day50-dev/unrefuse",
      "pubDate": "Tue, 22 Dec 2026 03:39:25 +0000",
-     "summary": "Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491 Points: 11 # Comments: 0",
+     "summary": "Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491 Points: 13 # Comments: 0",
      "source": "Hacker News",
      "zh": "显示 HN：Pi、Claude Code 和 OpenCode 插件，当您拒绝时会切换"
     },
@@ -1893,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "Sitting Congress members have ties to Anthropic",
      "link": "https://kevinnbass.github.io/anthropic-network-money-congress/",
      "pubDate": "Tue, 22 Dec 2026 03:33:41 +0000",
-     "summary": "Article URL: https://kevinnbass.github.io/anthropic-network-money-congress/ Comments URL: https://news.ycombinator.com/item?id=51001448 Points: 113 # Comments: 22",
+     "summary": "Article URL: https://kevinnbass.github.io/anthropic-network-money-congress/ Comments URL: https://news.ycombinator.com/item?id=51001448 Points: 139 # Comments: 33",
      "source": "Hacker News",
      "zh": "现任国会议员与人类有联系"
     },
@@ -1949,7 +1949,7 @@ window.INDUSTRY_DATA = {
      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
      "link": "https://news.ycombinator.com/item?id=51000903",
      "pubDate": "Tue, 22 Dec 2026 02:25:42 +0000",
-     "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 94 # Comments: 10",
+     "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 117 # Comments: 12",
      "source": "Hacker News",
      "zh": "Anthropic 和 Opus 5.6 保障措施阻止研究您自己的家谱"
     },
@@ -1984,6 +1984,14 @@ window.INDUSTRY_DATA = {
      "summary": "Apple released iOS 27.3 just a week ago, and today it's already rolling out iOS 27.3.1 and iPadOS 27.3.1. The update focuses on security, with three fixes, including one for an issue that may have been exploited in an extremely sophisticated attack against specific targeted individuals. It also fixe",
      "source": "GSMArena",
      "zh": "iOS 27.3.1 已发布，Apple 的其他设备也在获取更新"
+    },
+    {
+     "title": "House votes in favor of bill banning prediction market bets on deaths and wars",
+     "link": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/",
+     "pubDate": "Tue, 22 Dec 2026 05:00:39 +0000",
+     "summary": "The US Congress has approved the Death Bets Act, which prohibits prediction market wagers on wars, terrorism and deaths.",
+     "source": "Engadget",
+     "zh": "众议院投票赞成禁止预测市场押注死亡和战争的法案"
     },
     {
      "title": "AT&T, T-Mobile, and Verizon pick their first satellite partner to fight dead zones",
@@ -2088,14 +2096,6 @@ window.INDUSTRY_DATA = {
      "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC. Some features apply to end users, while others are aimed at developers. more…",
      "source": "9to5Google",
      "zh": "Android 2026 年 12 月 Google 系统更新中的新增功能 [U：传递配对]"
-    },
-    {
-     "title": "Why the difference between Ethernet cable types and categories matter",
-     "link": "https://www.engadget.com/2347333/ethernet-cable-type-vs-categories-differences-explained/",
-     "pubDate": "Mon, 21 Dec 2026 23:30:00 +0000",
-     "summary": "You may be surprised to find different types and categories of Ethernet cables. Understanding each means going beneath the surface of these cables.",
-     "source": "Engadget",
-     "zh": "为什么以太网电缆类型和类别之间的差异很重要"
     },
     {
      "title": "WhatsApp is testing a new way to alert you about incoming messages and calls",
@@ -2218,12 +2218,124 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "美国封锁波斯湾贸易枢纽，伊朗转向里海港口加大对俄粮食进口",
+     "link": "https://finance.eastmoney.com/news/1351,202612223961172466.html",
+     "pubDate": "Tue, 22 Dec 2026 13:23:51 +0800",
+     "summary": "伊朗正通过里海北部 港口 加大从俄罗斯进口粮食和动物 饲料 的力度，以抵消美国对其波斯湾主要贸易枢纽实施军事封锁所带来的冲击。 标普全球 能源 航运 数据显示，今年11月，停靠伊朗六个里海 港口 的船舶数量较去年同期增加一倍以上。其中，阿米拉巴德港、安扎利港和诺沙赫尔港增幅最大，停靠这三个 港口 的油轮和货船数量均翻倍。上述数据包括载货和空载船舶，但不包括关闭船舶自动识别系统（AIS）应答器以躲避追踪的船只。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国封锁波斯湾贸易枢纽，伊朗转向里海港口加大对俄粮食进口"
+    },
+    {
+     "title": "商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问",
+     "link": "https://finance.eastmoney.com/news/1345,202612223961172026.html",
+     "pubDate": "Tue, 22 Dec 2026 13:21:54 +0800",
+     "summary": "问：美东时间2026年12月21日，美国国会审议通过《2026年出口管制现代化法案》，涵盖此前《硬件技术控制多边协同法案》（MATCH法案）《 人工智能 监管法案》《芯片安全法案》《阻止美国 人工智能 被窃取法案》以及《2018年出口管制改革法》修订法案等内容。请问中方对此有何评论？ 答：美此举泛化“国家安全”，严重破坏国际经贸秩序。美法案将商业芯片、通用算力、 人工智能 正常研发等随意贴上“国家安全”标签，目的就是通过“长臂管辖”、制裁胁迫等手段，强迫其他国家与其单边管制措施对齐，强制改写多方共识，强行将美国内法凌驾于国际经贸规则之上，严重损害他国主权。美方做法无视国际规则、性质恶劣。 美法",
+     "source": "东方财富股票",
+     "zh": "商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问"
+    },
+    {
+     "title": "月之暗面增资至约1725.1万",
+     "link": "https://finance.eastmoney.com/news/1354,202612223961172275.html",
+     "pubDate": "Tue, 22 Dec 2026 13:21:02 +0800",
+     "summary": "天眼查App显示，近日，北京月之暗面科技股份有限公司发生工商变更，注册资本由约1437.2万人民币增至约1725.1万人民币，增幅约20%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "月之暗面增资至约1725.1万"
+    },
+    {
+     "title": "华为算力概念局部异动 荣联科技3天2板",
+     "link": "https://finance.eastmoney.com/news/1354,202612223961171871.html",
+     "pubDate": "Tue, 22 Dec 2026 13:20:07 +0800",
+     "summary": "午后华为 算力概念 局部异动， 荣联科技 直线涨停，走出3天2板， 常山北明 打开跌停快速翻红， 慧博云通 、 卡莱特 、 拓维信息 、 四川长虹 、 浙大网新 等跌幅显著收窄。",
+     "source": "东方财富股票",
+     "zh": "华为算力概念局部异动 荣联科技3天2板"
+    },
+    {
+     "title": "洪灏：流动性决定一切、2027年二季度后半段或迎转机，看好AI不代表看涨半导体 | Alpha峰会",
+     "link": "https://wallstreetcn.com/articles/3788427",
+     "pubDate": "Tue, 22 Dec 2026 13:19:44 +0800",
+     "summary": "12月18日，由华尔街见闻和中欧国际工商学院 EMBA 联合主办、宁波银行特约呈现的第九届「Alpha峰会」在中欧国际工商学院（上海）举行。 莲华资管CIO、中国首席经济学家论坛副理事长洪灏在会上分享了他对2027年全球市场的判断。 精彩观点： “流动性决定了一切。”全球流动性真正的转机，可能要等到2027年二季度后半段。 流动性指标通常领先资产价格3至6个月，领先实体经济6至12个月。目前，全球流动性指标及其领先指标均在下行，未来几个月，风险资产的表现大概率不会像市场预期的那么好。 全球正在从一个钱多得用不完的时代，走向一个资本严重不足的时代。 1980年至2020年，全球经历了长达40年的",
+     "source": "华尔街见闻",
+     "zh": "洪灏：流动性决定一切、2027年二季度后半段或迎转机，看好AI不代表看涨半导体 | Alpha峰会"
+    },
+    {
+     "title": "韩国百亿美元规模养老基金拟增配另类资产",
+     "link": "https://stock.eastmoney.com/news/11246,202612223961171910.html",
+     "pubDate": "Tue, 22 Dec 2026 13:18:58 +0800",
+     "summary": "韩国一家大型养老基金正寻求向另类资产投资约4亿美元，以分散风险，降低对受美国政治和 人工智能 （AI）发展主导的市场的依赖。韩国公务员年金公团（Government Employees Pension Service，截至9月管理资产规模达12.7万亿韩元，约合95亿美元）首席投资官（CIO）孙永镇（Youngzinn Sohn，音译）在接受采访时表示，该基金计划在未来几周内就一项多元另类资产组合发出投资委托。他透露，此举可能涉及选聘两家投资管理机构，将资金配置于私募股权、私募信贷、基础设施和 房地产 等资产类别。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "韩国百亿美元规模养老基金拟增配另类资产"
+    },
+    {
+     "title": "FMC shares fall as co suspends dividend to save ~$50M/year, pulls FY26 free cash flow guidance",
+     "link": "https://seekingalpha.com/news/4685559-fmc-shares-fall-as-co-suspends-dividend-to-save-50myear-pulls-fy26-free-cash-flow-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 00:16:35 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "FMC 股价下跌，因公司暂停派息以每年节省约 5000 万美元，并取消 2026 财年自由现金流指引"
+    },
+    {
+     "title": "韩国产业部长：力求阿拉斯加LNG项目具备商业合理性",
+     "link": "https://finance.eastmoney.com/news/1351,202612223961171657.html",
+     "pubDate": "Tue, 22 Dec 2026 13:16:34 +0800",
+     "summary": "韩国产业通商部长官金正官表示，针对美国要求韩国参与投资的阿拉斯加液化 天然气 （LNG）项目，韩方正与美方协商，力求确保项目符合商业合理性。韩方的基本方针是，只有燃气联合循环电站、核电站和阿拉斯加LNG三个项目具备商业合理性，才会参与投资。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "韩国产业部长：力求阿拉斯加LNG项目具备商业合理性"
+    },
+    {
+     "title": "RBA minutes flag inflation above 3% until late 2027, signal restrictive rates",
+     "link": "https://seekingalpha.com/news/4685546-rba-minutes-flag-inflation-above-3-until-late-2027-signal-restrictive-rates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 00:13:39 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "澳洲联储会议纪要显示，到 2027 年底通胀率将高于 3%，暗示利率受到限制"
+    },
+    {
+     "title": "China summons chipmakers over threat from new US export controls",
+     "link": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
+     "pubDate": "Tue, 22 Dec 2026 05:12:13 GMT",
+     "summary": "CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation",
+     "source": "Financial Times",
+     "zh": "中国因美国新出口管制威胁而传唤芯片制造商"
+    },
+    {
+     "title": "欧央行也没招？网络攻击席卷金融业 官员呼吁民众持有现金",
+     "link": "https://bank.eastmoney.com/news/1174,202612223961151331.html",
+     "pubDate": "Tue, 22 Dec 2026 13:06:00 +0800",
+     "summary": "人工智能 参与的网络攻击变得越来越频繁，这给网络服务供应商和基础设施运营商造成了极大的压力。面对一系列针对欧洲各地政府机构和金融机构的黑客攻击，欧央行最新呼吁民众持有现金，以防止系统中断。 欧洲央行监事会成员Anneli Tuominen表示，今年向欧洲央行报告的 银行 网安事件已经 从去年的45起翻倍至90起 ，攻击主要集中在下半年。人们不用担心自己的财产会丢失，但是他们需要考虑如何应对金融服务延迟和中断。 就在周一，比利时税务局的 计算机 网络遭到入侵，约60万纳税人的个人数据泄露，相当于比利时约1180万人口的5%。葡萄牙最大的国有 银行 Caixa Geral de Depósitos",
+     "source": "东方财富资讯",
+     "zh": "欧央行也没招？网络攻击席卷金融业 官员呼吁民众持有现金"
+    },
+    {
      "title": "Jefferies cuts 11 jobs across US rates and bond desks: report",
      "link": "https://seekingalpha.com/news/4685552-jefferies-cuts-11-jobs-across-us-rates-and-bond-desks-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 22 Dec 2026 00:03:06 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "杰富瑞 (Jefferies) 在美国利率和债券部门裁员 11 人：报告"
+    },
+    {
+     "title": "Carl Icahn’s empire brought low by billions in bad market bets",
+     "link": "https://www.ft.com/content/bf20a3c9-7750-4d10-bb80-55c00b4ad6a1?syn-25a6b1a6=1",
+     "pubDate": "Tue, 22 Dec 2026 05:00:23 GMT",
+     "summary": "Famous corporate raider faces a financial reckoning after a series of hedges unravelled",
+     "source": "Financial Times",
+     "zh": "卡尔·伊坎的帝国因糟糕的市场押注而损失了数十亿美元"
+    },
+    {
+     "title": "Why we need more negative space in our lives",
+     "link": "https://www.ft.com/content/e2937bb8-d420-4d01-9fd6-b000006926cc?syn-25a6b1a6=1",
+     "pubDate": "Tue, 22 Dec 2026 05:00:23 GMT",
+     "summary": "Choosing intentional emptiness over multitasking can give shape to otherwise overly busy days",
+     "source": "Financial Times",
+     "zh": "为什么我们的生活需要更多的负空间"
+    },
+    {
+     "title": "The age of the luxury super-fake",
+     "link": "https://www.ft.com/content/875f9e9e-29fd-4c92-921d-8ea18ccd655f?syn-25a6b1a6=1",
+     "pubDate": "Tue, 22 Dec 2026 05:00:05 GMT",
+     "summary": "As prices soar and counterfeits grow more convincing, more shoppers are willing to buy them — while brands are fighting a trade they cannot eradicate",
+     "source": "Financial Times",
+     "zh": "奢侈品超级假货时代"
     },
     {
      "title": "Tuesday’s Economic Calendar",
@@ -2266,6 +2378,14 @@ window.INDUSTRY_DATA = {
      "zh": "美国对中国芯片出口的控制对英伟达和世界意味着什么"
     },
     {
+     "title": "蚂蚁国际在马来西亚做了一次AI普惠测试",
+     "link": "https://wallstreetcn.com/articles/3788649",
+     "pubDate": "Tue, 22 Dec 2026 12:44:00 +0800",
+     "summary": "2026年年末，全球AI出现一组刺眼温差。高盛预计全球AI投资将由2026年的1.1万亿美元冲向2027年的1.8万亿美元，汇丰调研2176家企业却发现，看到明确成本收益的不到20%，看到收入收益的仅13%。多数企业仍把AI当聊天工具用，中小微企业离红利更远。 12月18日，蚂蚁国际旗下万里汇（WorldFirst）在马来西亚推出一站式全球账户服务World Account。这一落子补齐了东南亚又一块拼图，也显露出蚂蚁国际在海外铺开的四条主线，以Alipay+和Antom为核心的全球支付，以万里汇为载体的全球账户与财资管理，以Bettr为依托的场景金融，以及面向商户的数字化服务。 这套体系日均",
+     "source": "华尔街见闻",
+     "zh": "蚂蚁国际在马来西亚做了一次AI普惠测试"
+    },
+    {
      "title": "香港证监会连发三份通函 指向客户网络安全",
      "link": "https://hk.eastmoney.com/news/11223,202612223961161868.html",
      "pubDate": "Tue, 22 Dec 2026 12:38:00 +0800",
@@ -2274,12 +2394,28 @@ window.INDUSTRY_DATA = {
      "zh": "香港证监会连发三份通函 指向客户网络安全"
     },
     {
+     "title": "Citrini 2027年27个交易机会：告别买AI铲子、看好便宜存储与主权AI，做空HBM设备与光模块，在“甄别之年”掘金！",
+     "link": "https://wallstreetcn.com/articles/3788647",
+     "pubDate": "Tue, 22 Dec 2026 12:32:06 +0800",
+     "summary": "2023年至2026年，华尔街最赚钱的策略简单到近乎粗暴——闭着眼睛买AI基础设施的“铲子”。但站在2026年末的节点，曾靠重仓AI基建一战成名、又以一篇《2028年全球智能危机》引发全网热议的顶流研究机构 Citrini Research ，在最新发布的年度重磅报告《2027年的27笔交易》（27 Trades for 2027）中正式按下了切换键。 在这份长达130余页的报告中，Citrini 将2027年定义为 “甄别之年”（The Year of Discernment）：当资本开支（Capex）的快乐即将变成运营开支（Opex）与折旧的重负，水涨船高的“躺赢时代”结束了。他看好NAN",
+     "source": "华尔街见闻",
+     "zh": "Citrini 2027年27个交易机会：告别买AI铲子、看好便宜存储与主权AI，做空HBM设备与光模块，在“甄别之年”掘金！"
+    },
+    {
      "title": "三重爆品逻辑催化！休闲食品逆势大涨 头部企业获关注",
      "link": "https://finance.eastmoney.com/news/11139,202612223961157698.html",
      "pubDate": "Tue, 22 Dec 2026 12:30:06 +0800",
      "summary": "周二 休闲食品 概念大涨，截至午间收盘， 来伊份 、 良品铺子 涨停 ， 好想你 、 桂发祥 等跟涨。 国家统计局数据显示，2026年上半年，全国社会消费品零售总额248722亿元，同比增长1.3%。其中，乡村消费品零售额33216亿元，增长2.5%，增速快于城镇1.3个百分点。县乡消费品零售额占社零总额的比重达到39.2%，比上年同期提高0.3个百分点。 中金公司 12月22日观点指出，扩内需定调下， 食品饮料 行业需求有望触底企稳回暖，板块叠加资金面、政策面、基本面三重底部支撑，大众食品板块基本面调整接近尾声，当前处于核心配置窗口，休闲 零食 产业高景气趋势延续。 爱建证券认为，中央经济工",
      "source": "东方财富资讯",
      "zh": "三重爆品逻辑催化！休闲食品逆势大涨 头部企业获关注"
+    },
+    {
+     "title": "A股三大股指早盘齐跌，双创指数均跌超1.8%，机器人逆势活跃，算力硬件下跌，恒科指跌1%，科网股回落",
+     "link": "https://wallstreetcn.com/articles/3788637",
+     "pubDate": "Tue, 22 Dec 2026 12:28:28 +0800",
+     "summary": "12月22日，A股早盘低开低走，三大股指盘中集体下跌，深成指、创业板跌超1%，科创综指、科创50齐跌，受到AI硬件等科技股调整影响。物理AI、人形机器人等概念股你是活跃，此前OpenAI首次把机器人控制列为通用大模型的核心能力。网络安全、量子技术、文化传媒等陷入调整。算力硬件、芯片半导体等走势较弱。 港股走势分化，恒指早盘震荡上涨，恒科指低开低走，盘中跌超1%，权重科网股多数下跌，快手、阿里、京东、百度、联想等跌幅居前。光模块、光纤、半导体等科技股集体走低，剑桥科技、中际旭创、海光芯正等领跌。债市方面，国债期货多数下跌。商品方面，国内商品期货涨跌参半。核心市场走势： A股 ：截至发稿，沪指跌0",
+     "source": "华尔街见闻",
+     "zh": "A股三大股指早盘齐跌，双创指数均跌超1.8%，机器人逆势活跃，算力硬件下跌，恒科指跌1%，科网股回落"
     },
     {
      "title": "权重超过铁矿石焦煤 电价波动成钢厂成本关键变量",
@@ -2298,14 +2434,6 @@ window.INDUSTRY_DATA = {
      "zh": "假扮弱势群体、编造冲突剧情 五类短视频虚假人设乱象被整治"
     },
     {
-     "title": "920575，3天跌超60%！机构上调明年DRAM价格预期，融资客出手抢筹6只绩优股",
-     "link": "https://finance.eastmoney.com/news/1344,202612223961155416.html",
-     "pubDate": "Tue, 22 Dec 2026 12:10:14 +0800",
-     "summary": "全球 存储芯片 供给趋紧，成为中国存储产业的一个重要机会窗口期。 *ST康乐 3天跌超60% 12月22日早盘，多个热门题材走弱，抗量子密码、 网络安全 、光 通信 等指数跌幅靠前。抗量子密码概念股 格尔软件 、 证通电子 跌停， 飞天诚信 、 数字认证 、 天融信 、 电科网安 、 国芯科技 等跌超7%。 截至上午收盘， *ST康乐 （920575）遭遇“30cm”跌停，至此，该股已连续2日遭遇跌停，上周五该股下跌23.9%，短短3个交易日内该股累计跌幅超过60%，最新收盘价创 历史新低 。 12月21日晚间， *ST康乐 发布股价异常波动公告，公司在公告中提示多项风险。 1.若公司2026",
-     "source": "东方财富资讯",
-     "zh": "920575，3天跌超60%！机构上调明年DRAM价格预期，融资客出手抢筹6只绩优股"
-    },
-    {
      "title": "Trump says Democrats gave Iran a &apos;Hope Certificate&apos; after Senate defense bill vote",
      "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
      "pubDate": "Tue, 22 Dec 2026 04:04:18 GMT",
@@ -2314,148 +2442,20 @@ window.INDUSTRY_DATA = {
      "zh": "特朗普称民主党在参议院国防法案投票后向伊朗颁发了“希望证书”"
     },
     {
-     "title": "OpenAI攻破英伟达“软件护城河” GPU竞争逻辑变了？",
-     "link": "https://finance.eastmoney.com/news/1354,202612223961149023.html",
-     "pubDate": "Tue, 22 Dec 2026 11:46:39 +0800",
-     "summary": "当地时间12月21日，OpenAI宣布推出“Voyager计划”，向部分公司和研究人员提供尚未向公众开放的前沿AI模型，而首个放出的模型为 GPT-Ada 模型。根据OpenAI官网显示， GPT-Ada 能力涵盖芯片设计、内核优化、动画与游戏开发、 机器人 技术等。其中芯片设计位列首位， GPT-Ada最新成果表明，AI从零设计日益复杂的芯片的能力，已经迎来了转折点。 SemiAnalysis测评显示，GPT-Ada芯片设计能力大幅提升， 其自主编写的软件栈成功绕过了 英伟达 大部分“软件护城河” ，在这套软件栈加持下，GB300的表现已超过运行 英伟达 自有软件栈的Rubin芯片。 以下是",
-     "source": "东方财富资讯",
-     "zh": "OpenAI攻破英伟达“软件护城河” GPU竞争逻辑变了？"
+     "title": "东京核心房价降幅超过雷曼危机，日本楼市拐点来了？",
+     "link": "https://wallstreetcn.com/articles/3788645",
+     "pubDate": "Tue, 22 Dec 2026 12:00:01 +0800",
+     "summary": "东京核心城区公寓降价幅度已超越2008年雷曼危机时期，成为日本楼市进入新一轮调整周期的最明确信号。随着日本央行将利率推至31年来最高点，低利率时代的终结正在重新定价核心资产。 据房地产研究机构Tokyo Kantei 12月21日发布的数据， 11月东京都心六区二手公寓挂牌价的平均降价幅度扩大至8.5%，超过2008年12月雷曼危机时期的8.1%，创2005年有可比记录以来的历史新高。 同期，近60%的房源经历降价，两项指标均为纪录高位。 就在上周，日本央行于12月18日宣布加息25个基点，将政策利率升至1.5%，为1995年以来的最高水平。这是今年的第三次加息，进一步推高了购房成本，并强化了",
+     "source": "华尔街见闻",
+     "zh": "东京核心房价降幅超过雷曼危机，日本楼市拐点来了？"
     },
     {
-     "title": "Kevin Durant &apos;shocked and saddened&apos; after Nike terminates lifetime deal",
-     "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-     "pubDate": "Tue, 22 Dec 2026 03:10:35 GMT",
-     "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
-     "source": "CNBC",
-     "zh": "耐克终止终身合同后，凯文杜兰特“感到震惊和悲伤”"
-    },
-    {
-     "title": "China&apos;s record-low bond yields are stoking worries of a Japan-style stagnation",
-     "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-     "pubDate": "Tue, 22 Dec 2026 02:48:32 GMT",
-     "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
-     "source": "CNBC",
-     "zh": "中国创历史新低的债券收益率引发了对日本式经济停滞的担忧"
-    },
-    {
-     "title": "Is it fair to ask a family member for a loan right before Christmas?",
-     "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-     "pubDate": "Tue, 22 Dec 2026 01:35:00 GMT",
-     "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
-     "source": "MarketWatch",
-     "zh": "圣诞节前向家人借钱公平吗？"
-    },
-    {
-     "title": "Delek, PBF refineries to receive $26M in U.S. government funds to boost output",
-     "link": "https://seekingalpha.com/news/4685544-delek-pbf-refineries-to-receive-26m-in-u-s-government-funds-to-boost-output?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 20:14:40 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Delek 和 PBF 炼油厂将获得 2600 万美元美国政府资金以提高产量"
-    },
-    {
-     "title": "The price of risk: Insurers&apos; 2027 outlook amid hurricanes, war and El Niño",
-     "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-     "pubDate": "Tue, 22 Dec 2026 01:14:14 GMT",
-     "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-     "source": "CNBC",
-     "zh": "风险的代价：飓风、战争和厄尔尼诺现象下保险公司的 2027 年前景"
-    },
-    {
-     "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
-     "link": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
-     "pubDate": "Tue, 22 Dec 2026 00:55:14 GMT",
-     "summary": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
-     "source": "Financial Times",
-     "zh": "美国议员投票支持全面控制对华人工智能芯片出口"
-    },
-    {
-     "title": "RFI targets DAC sales near $20M in fiscal 2027 as integrated systems leads growth",
-     "link": "https://seekingalpha.com/news/4685543-rfi-targets-dac-sales-near-20m-in-fiscal-2027-as-integrated-systems-leads-growth?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 21 Dec 2026 19:20:22 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "RFI 目标 2027 财年 DAC 销售额接近 2000 万美元，集成系统引领增长"
-    },
-    {
-     "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-     "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-     "pubDate": "Mon, 21 Dec 2026 23:45:00 GMT",
-     "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
-     "source": "MarketWatch",
-     "zh": "我为我的侄子在 529 计划中投入了 5,000 美元——然后他的母亲收养了一只价值 1,000 美元的狗。我要报复吗？"
-    },
-    {
-     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-     "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-     "pubDate": "Mon, 21 Dec 2026 23:35:00 GMT",
-     "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-     "source": "MarketWatch",
-     "zh": "我的兄弟破产了。我父母正以折扣价卖给他价值 85 万美元的房子。我反对是自私吗？"
-    },
-    {
-     "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
-     "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-     "pubDate": "Mon, 21 Dec 2026 23:25:00 GMT",
-     "summary": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed",
-     "source": "MarketWatch",
-     "zh": "SpaceX 的股票正在登陆“特朗普账户”。这是利用该投资的最佳方式。"
-    },
-    {
-     "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
-     "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-     "pubDate": "Mon, 21 Dec 2026 22:47:00 GMT",
-     "summary": "Those pervasive consumer installment loans are a ‘slippery slope’ for young consumers",
-     "source": "MarketWatch",
-     "zh": "“先买后付”可能会促使青少年超支。以下是如何准备它们。"
-    },
-    {
-     "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-     "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-     "pubDate": "Mon, 21 Dec 2026 22:08:11 GMT",
-     "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
-     "source": "CNBC",
-     "zh": "众议院通过人工智能出口管制法案，并在英伟达丑闻影响下将其提交给特朗普"
-    },
-    {
-     "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-     "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-     "pubDate": "Mon, 21 Dec 2026 22:07:00 GMT",
-     "summary": "The House approved an export-controls package after the Senate gave its OK over the weekend.",
-     "source": "MarketWatch",
-     "zh": "华盛顿采取行动限制外国获取人工智能芯片。这对英伟达和中美贸易休战意味着什么。"
-    },
-    {
-     "title": "Musk and SpaceX donation to Trump Accounts could top $20bn",
-     "link": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1",
-     "pubDate": "Mon, 21 Dec 2026 21:59:01 GMT",
-     "summary": "Gifted shares in aerospace company stand to become second-largest philanthropic gift on record",
-     "source": "Financial Times",
-     "zh": "马斯克和 SpaceX 向特朗普账户捐款可能超过 200 亿美元"
-    },
-    {
-     "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-     "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-     "pubDate": "Mon, 21 Dec 2026 21:04:44 GMT",
-     "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
-     "source": "CNBC",
-     "zh": "SpaceX 股价周一触及特朗普账户，早于预期"
-    },
-    {
-     "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-     "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-     "pubDate": "Mon, 21 Dec 2026 21:00:00 GMT",
-     "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-     "source": "Federal Reserve",
-     "zh": "美联储宣布，在 2027 年 12 月 31 日之前，对规模最大、最复杂的银行的额外资本要求将维持在 2026 年的水平，直至修改该要求的最终规则生效"
-    },
-    {
-     "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
-     "link": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
-     "pubDate": "Mon, 21 Dec 2026 11:52:41 -0500",
-     "summary": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
-     "source": "SEC",
-     "zh": "SEC 指控 Broad Street Capital Markets 及其首席执行官、首席交易员以及 SRN Advisors 及其联合创始人参与 6800 万美元的欺诈计划"
+     "title": "消费公司密集参投AI，汤臣倍健7000万元增资月之暗面",
+     "link": "https://wallstreetcn.com/articles/3788648",
+     "pubDate": "Tue, 22 Dec 2026 11:56:07 +0800",
+     "summary": "又一家保健品企业跨界布局AI。 12月21日晚间，汤臣倍健（ 300146.SZ ）公告，公司已正式签署增资协议，以7000万元认购北京月之暗面科技股份有限公司F轮股份。本轮投资完成后，汤臣倍健及子公司对月之暗面累计投资约1.75亿元，合计持股0.13%。 月之暗面是大模型产品Kimi的开发商。本次认购标的由境外主体Moonshot AI Ltd变更为境内公司，源于月之暗面此前的股权架构重组。汤臣倍健在公告中称，重组未改变投资金额、持股比例及计量方式，关联交易情形也未变化，无需另行履行审议程序。 这已是公司年内第三次出手月之暗面。5月8日，汤臣倍健公告以1000万美元认购其D轮认股权证，对应约",
+     "source": "华尔街见闻",
+     "zh": "消费公司密集参投AI，汤臣倍健7000万元增资月之暗面"
     }
    ]
   },

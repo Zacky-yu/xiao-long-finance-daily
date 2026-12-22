@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/22 16:31:56",
+ "generated_at": "2026/12/22 16:45:10",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,54 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
+     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
+     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
+    },
+    {
+     "title": "2026 In Review: Faster Design, Harder To Trust",
+     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
+     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
+     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "2026 In Review: Faster Design, Harder To Trust"
+    },
+    {
+     "title": "A Link Is Not Architecture",
+     "link": "https://semiengineering.com/a-link-is-not-architecture/",
+     "pubDate": "Tue, 22 Dec 2026 08:05:01 +0000",
+     "summary": "Why multi-die systems need more than die-to-die connectivity. The post A Link Is Not Architecture appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "A Link Is Not Architecture"
+    },
+    {
+     "title": "Can AI Capture Chip Design Expertise?",
+     "link": "https://semiengineering.com/can-ai-capture-chip-design-expertise/",
+     "pubDate": "Tue, 22 Dec 2026 08:03:10 +0000",
+     "summary": "AI offers tremendous optimization potential, both in terms of finished product and time to market, but can it replace experts? The post Can AI Capture Chip Design Expertise? appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Can AI Capture Chip Design Expertise?"
+    },
+    {
+     "title": "AI Interconnect: Scale-Up Vs. Scale-Out Explained",
+     "link": "https://semiengineering.com/ai-interconnect-scale-up-vs-scale-out-explained/",
+     "pubDate": "Tue, 22 Dec 2026 08:02:23 +0000",
+     "summary": "Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements. The post AI Interconnect: Scale-Up Vs. Scale-Out Explained appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "AI Interconnect: Scale-Up Vs. Scale-Out Explained"
+    },
+    {
+     "title": "Designing Quieter Ships With Acoustic Simulation Software",
+     "link": "https://semiengineering.com/designing-quieter-ships-with-acoustic-simulation-software/",
+     "pubDate": "Tue, 22 Dec 2026 08:01:14 +0000",
+     "summary": "No single computational method can resolve the full frequency spectrum of marine acoustics, so a hybrid of deterministic and statistical methods is essential. The post Designing Quieter Ships With Acoustic Simulation Software appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Designing Quieter Ships With Acoustic Simulation Software"
+    },
+    {
      "title": "Malaysia tells data center operators to screen clients after US blacklists nine Malaysia-linked entities",
      "link": "https://www.digitimes.com/news/a20261222VL221/data-center-cloud-chips-business-entity-list.html",
      "pubDate": "Tue, 22 Dec 2026 07:00:29 GMT",
@@ -370,14 +418,6 @@ window.INDUSTRY_DATA = {
      "zh": "TekSiC closes SEK11m follow-on investment, after SEK16m first round"
     },
     {
-     "title": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
-     "link": "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/",
-     "pubDate": "Mon, 21 Dec 2026 18:37:33 +0000",
-     "summary": "Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, reliably unreliable digital processors: this work develops a com",
-     "source": "Semiconductor Engineering",
-     "zh": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)"
-    },
-    {
      "title": "How Deep a Moat Does PDF Solutions Have?",
      "link": "https://semiwiki.com/eda/pdf-solutions/377345-how-deep-a-moat-does-pdf-solutions-have/",
      "pubDate": "Mon, 21 Dec 2026 18:00:42 +0000",
@@ -456,46 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Industrial electrification thrives, but energy infrastructure is now the critical constraint in automated environments. The post Charging Infrastructure: The Key to the Next Phase of Industrial Electrification appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Charging Infrastructure: The Key to the Next Phase of Industrial Electrification"
-    },
-    {
-     "title": "Agentic AI in Silicon and Systems Engineering: Multiple Paths, One Ground Truth",
-     "link": "https://www.eetimes.com/agentic-ai-in-silicon-and-systems-engineering-multiple-paths-one-ground-truth/",
-     "pubDate": "Mon, 21 Dec 2026 13:05:07 +0000",
-     "summary": "Agentic AI can accelerate silicon and system engineering, but trusted EDA and physics solvers remain the ground truth. The post Agentic AI in Silicon and Systems Engineering: Multiple Paths, One Ground Truth appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Agentic AI in Silicon and Systems Engineering: Multiple Paths, One Ground Truth"
-    },
-    {
-     "title": "Infineon and Resonac strengthen partnership for transition to 200mm silicon carbide",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-resonac-211226.shtml",
-     "pubDate": "Mon, 21 Dec 2026 11:44:10 GMT",
-     "summary": "Infineon Technologies AG of Munich, Germany and wafer manufacturer Resonac Corp of Tokyo, Japan have signed a new multi-year supply agreement for 200mm silicon carbide (SiC) epitaxial materials, further strengthening their long-term partnership. The agreement directly supports Infineon's transition ",
-     "source": "Semiconductor Today",
-     "zh": "Infineon and Resonac strengthen partnership for transition to 200mm silicon carbide"
-    },
-    {
-     "title": "Swansea’s CISM wins Regional Economy Impact category at KE Awards 2026",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/cism-211226.shtml",
-     "pubDate": "Mon, 21 Dec 2026 09:25:46 GMT",
-     "summary": "Swansea University’s £55m Centre for Integrative Semiconductor Materials (CISM) has won the Regional Economy Impact category at the KE Awards 2026, organized by Knowledge Exchange UK. The awards celebrate outstanding achievements in knowledge exchange and recognize impactful collaborations and innov",
-     "source": "Semiconductor Today",
-     "zh": "Swansea’s CISM wins Regional Economy Impact category at KE Awards 2026"
-    },
-    {
-     "title": "Five Levels of Agentic AI Autonomy (eBook)",
-     "link": "https://semiengineering.com/five-levels-of-agentic-ai-autonomy/",
-     "pubDate": "Mon, 21 Dec 2026 08:04:59 +0000",
-     "summary": "Prompt, wait, interpret, repeat. What it takes to get engineering AI past Level 3. The post Five Levels of Agentic AI Autonomy (eBook) appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Five Levels of Agentic AI Autonomy (eBook)"
-    },
-    {
-     "title": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
-     "link": "https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging/",
-     "pubDate": "Mon, 21 Dec 2026 08:03:22 +0000",
-     "summary": "How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages. The post Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging"
     }
    ]
   },
@@ -591,7 +591,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 16 Dec 2026 10:57:28 +0000",
      "summary": "By Emmet Cole In our monthly series, we showcase a selection of robotics stories from society, business, research and culture, as we track the field’s ongoing journey from specialized industrial machines to an increasingly visible social phenomenon. Balance in all things What happens when you put wh",
      "source": "Robohub",
-     "zh": "Robots in society, business and culture: November 2026"
+     "zh": "机器人在社会、商业和文化中的应用：2026 年 11 月"
     },
     {
      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
@@ -599,7 +599,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 15 Dec 2026 09:00:02 +0000",
      "summary": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential",
      "source": "IEEE Spectrum 机器人",
-     "zh": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors"
+     "zh": "TARSBOT 如何将嵌入式人工智能从演示转移到工厂车间"
     }
    ]
   },
@@ -615,7 +615,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 22 Dec 2026 08:29:05 +0000",
      "summary": "Cui Dongshu expects China's domestic market will account for nearly 30 million units, while overseas markets will contribute more than 20 million units. Read the full article on CnEVPost .",
      "source": "CnEVPost",
-     "zh": "CPCA secretary general sees China's global annual auto sales stabilizing above 50 million units in long term"
+     "zh": "CPCA秘书长预计中国全球汽车年销量长期稳定在5000万辆以上"
     },
     {
      "title": "EV Sales Set To Be Down 24% In 2026",
@@ -671,7 +671,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 23:15:49 +0000",
      "summary": "The share of combustion-engine cars sold globally continues to drop as EVs take off.",
      "source": "InsideEVs",
-     "zh": "Over A Quarter Of Global Car Sales Were Fully Electric In November For The First Time Ever"
+     "zh": "11 月份全球汽车销量首次超过四分之一为纯电动汽车"
     },
     {
      "title": "10 states have adopted plug-in solar – New York just said no",
@@ -679,7 +679,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 23:13:22 +0000",
      "summary": "New York Governor Kathy Hochul (D) has vetoed a bill that would have made it a whole lot easier for New Yorkers – including renters – to generate their own solar power and lower their electricity bills. more…",
      "source": "Electrek",
-     "zh": "10 states have adopted plug-in solar – New York just said no"
+     "zh": "10个州已采用插电式太阳能——纽约只是拒绝"
     },
     {
      "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
@@ -687,7 +687,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 23:02:44 +0000",
      "summary": "Tesla (TSLA) is facing a new wrongful-death lawsuit over a fatal “Autopilot” crash. The widow of Dr. Syed Imam, an Illinois physician, says his 2025 Model 3 didn’t stop for a semi truck crossing a rural highway and hit its trailer. It’s the same type of crash that killed Tesla drivers in 2016 and 20",
      "source": "Electrek",
-     "zh": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi"
+     "zh": "特斯拉起诉医生在“自动驾驶”事故中与交叉半车道相撞"
     },
     {
      "title": "Kia takes its electric hatch to the dark side with the new Black Edition",
@@ -703,7 +703,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 21:52:29 +0000",
      "summary": "The EV startup could be looking to break into federal fleet sales.",
      "source": "InsideEVs",
-     "zh": "Slate Wants To Sell EVs To The U.S. Military: Report"
+     "zh": "报告：Slate 希望向美国军方出售电动汽车"
     },
     {
      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
@@ -727,7 +727,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 20:06:22 +0000",
      "summary": "Slate truck production is officially underway. The company says the first deliveries will start by the end of 2026.",
      "source": "InsideEVs",
-     "zh": "It's Official: Slate's $25,000 Electric Truck Just Went Into Production"
+     "zh": "官方消息：Slate 价值 25,000 美元的电动卡车刚刚投入生产"
     },
     {
      "title": "Stellantis Had Big Plans For CES. Then It Abruptly Pulled Out",
@@ -735,7 +735,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 19:37:32 +0000",
      "summary": "Stellantis CEO Antonio Filosa was supposed to give the keynote speech. New product announcements were planned. Then the crisis hit.",
      "source": "InsideEVs",
-     "zh": "Stellantis Had Big Plans For CES. Then It Abruptly Pulled Out"
+     "zh": "Stellantis 为 CES 制定了宏伟计划。然后突然拔出来"
     },
     {
      "title": "America's EV Revolution Is Happening Inside Its Factories",
@@ -743,7 +743,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 18:39:20 +0000",
      "summary": "I’ve seen it with my own eyes. Despite policy setbacks, the U.S. EV supply chain continues to soldier on.",
      "source": "InsideEVs",
-     "zh": "America's EV Revolution Is Happening Inside Its Factories"
+     "zh": "美国的电动汽车革命正在其工厂内发生"
     },
     {
      "title": "BYD's Denza Z to launch on December 29 after setting Nürburgring EV lap record",
@@ -751,7 +751,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 09:47:44 +0000",
      "summary": "The electric supercar began pre-sales in China in July, with pre-sales prices for its 3 variants ranging from 680,000 yuan ($101,370) to 1,180,000 yuan. Read the full article on CnEVPost .",
      "source": "CnEVPost",
-     "zh": "BYD's Denza Z to launch on December 29 after setting Nürburgring EV lap record"
+     "zh": "比亚迪腾势 Z 刷新纽博格林电动车圈速纪录 将于 12 月 29 日上市"
     },
     {
      "title": "Nio flagship SUV ES9 set to hit 50,000th delivery this week, about 6 weeks after reaching 40,000 units",
@@ -759,7 +759,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 08:41:58 +0000",
      "summary": "As of the end of November, cumulative ES9 deliveries stood at 45,330 units, leaving 4,670 units to reach the 50,000-unit milestone. Read the full article on CnEVPost .",
      "source": "CnEVPost",
-     "zh": "Nio flagship SUV ES9 set to hit 50,000th delivery this week, about 6 weeks after reaching 40,000 units"
+     "zh": "蔚来旗舰SUV ES9本周将达到第5万辆交付量，距交付4万辆约6周"
     },
     {
      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
@@ -810,6 +810,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Brazil solar curtailment forecast ranges from 14% to 29% in 2029",
+     "link": "https://www.pv-magazine.com/2026/12/22/brazil-solar-curtailment-forecast-ranges-from-14-to-29-in-2029/",
+     "pubDate": "Tue, 22 Dec 2026 08:30:00 +0000",
+     "summary": "Aurora Energy Research forecasts solar curtailment of 14% to 29% and wind curtailment of 6% to 13% in northeastern Brazil in 2029, highlighting revenue uncertainty that could undermine renewable energy investment. The post Brazil solar curtailment forecast ranges from 14% to 29% in 2029 appeared fir",
+     "source": "pv magazine",
+     "zh": "Brazil solar curtailment forecast ranges from 14% to 29% in 2029"
+    },
+    {
      "title": "Ecoer unveils R32 residential heat pumps with COP of up to 3.3",
      "link": "https://www.pv-magazine.com/2026/12/22/ecoer-unveils-r32-residential-heat-pumps-with-cop-of-up-to-3-3/",
      "pubDate": "Tue, 22 Dec 2026 08:08:07 +0000",
@@ -839,7 +847,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 22 Dec 2026 07:15:00 +0000",
      "summary": "Australian electricity distributors Energex and Ergon Energy Network have temporarily shut down customer, retailer and contractor portals as a precaution amid heightened global cybersecurity risks. The companies say the electricity network has not been affected. The post Australian utilities take on",
      "source": "pv magazine",
-     "zh": "Australian utilities take online portals offline amid cyber risks"
+     "zh": "由于网络风险，澳大利亚公用事业公司关闭了在线门户网站"
     },
     {
      "title": "Oil Prices Slip as Saudi Crude Exports Hit an Eight-Month High",
@@ -871,7 +879,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 22 Dec 2026 04:50:58 +0000",
      "summary": "Wuhan, China — NIO Day 2026 was held at the Optics Valley International Tennis Center in Wuhan under the theme “Journey Ahead.” The All-New ET5T, a smart electric tourer, made its official debut at the event. “Journey Ahead” represents the passion and courage of the NIO community to keep exploring .",
      "source": "CleanTechnica",
-     "zh": "NIO Day 2026: “Journey Ahead”"
+     "zh": "2026 年蔚来日：“前进之路”"
     },
     {
      "title": "Nissan LEAF Is Still Going — 2027 Pricing & Specs",
@@ -887,7 +895,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 22 Dec 2026 04:23:18 +0000",
      "summary": "Leading China-based battery manufacturer CATL has filed a lawsuit against the US Department of Defense (DoD).",
      "source": "Energy Storage News",
-     "zh": "CATL sues Pentagon over ‘Chinese military company’ designation"
+     "zh": "宁德时代就“中国军事公司”称号起诉五角大楼"
     },
     {
      "title": "BYD Sales Outside of China Up 84.7% in 2026",
@@ -919,7 +927,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 17:00:00 -0600",
      "summary": "China’s crude oil imports from the Middle East are rebounding, and purchases from Russia and Iran dipped, supporting reports of recovering crude flows out of the Persian Gulf. China is replenishing its oil inventories right now, but demand is soon about to peak. According to customs data released Su",
      "source": "OilPrice",
-     "zh": "Saudi Arabia Overtakes Russia as China’s Top Oil Supplier in November"
+     "zh": "沙特阿拉伯11月超越俄罗斯成为中国最大石油供应国"
     },
     {
      "title": "Trump DOE reinstates $189M award for clean cement startup",
@@ -935,7 +943,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 16:00:00 -0600",
      "summary": "The United States just passed the most sweeping energy policy reform in decades, with major implications for the nation’s soaring solar industry. While the Bipartisan American Affordability and Jobs Act (BAAJA) is aimed at cutting away the red tape and improving connectivity times for energy project",
      "source": "OilPrice",
-     "zh": "BAAJA Cuts Federal Red Tape, but Solar's Real Bottleneck Is Local"
+     "zh": "BAAJA 削减了联邦繁文缛节，但太阳能的真正瓶颈在于当地"
     },
     {
      "title": "Big Oil Resists Spending Spree Despite Record 2026 Windfall",
@@ -967,7 +975,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 13:00:00 -0500",
      "summary": "At the end of what’s been a banner year for plug-in solar in the U.S., the emissions-free technology has hit its first serious snag. On Saturday, New York’s Democratic Gov. Kathy Hochul vetoed legislation that would have let people reduce their electricity costs with small solar panels that can plug",
      "source": "Canary Media",
-     "zh": "New York plug-in solar bill blocked by last-minute veto"
+     "zh": "纽约插电式太阳能法案因最后一刻否决而受阻"
     },
     {
      "title": "Washington State passes heat pump-forward commercial energy code",
@@ -984,14 +992,6 @@ window.INDUSTRY_DATA = {
      "summary": "Bolivia will tender power purchase agreements (PPAs) of at least 15 years for new renewable generation and battery storage projects. The post Bolivia establishes renewable energy and storage auctions appeared first on pv magazine Global .",
      "source": "pv magazine",
      "zh": "Bolivia establishes renewable energy and storage auctions"
-    },
-    {
-     "title": "South Wales solar farm bypasses wholesale electricity market to supply 150 customers",
-     "link": "https://www.pv-magazine.com/2026/12/21/south-wales-solar-farm-bypasses-wholesale-electricity-market-to-supply-150-customers/",
-     "pubDate": "Mon, 21 Dec 2026 16:40:00 +0000",
-     "summary": "The 9.99 MW site on a former coalfield supplies electricity directly to businesses via Evolve Energy. Supply arrangement uses license exemption for smaller generators. The post South Wales solar farm bypasses wholesale electricity market to supply 150 customers appeared first on pv magazine Global .",
-     "source": "pv magazine",
-     "zh": "South Wales solar farm bypasses wholesale electricity market to supply 150 customers"
     },
     {
      "title": "United Solar claims fully traceable polysilicon supply after audit",
@@ -1031,7 +1031,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 14:04:11 +0000",
      "summary": "The Everett City Council of Massachusetts has approved an agreement with developer Jupiter Power for its 700MW/2,800MWh Trimount energy storage project in the US state.",
      "source": "Energy Storage News",
-     "zh": "Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS"
+     "zh": "马萨诸塞州市议会批准价值 2.8 亿美元的 2,800MWh Jupiter Power BESS 协议"
     },
     {
      "title": "New Jersey approves 810MW of BESS through state energy storage programme",
@@ -1263,7 +1263,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 22 Dec 2026 05:26:53 +0000",
      "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "International Space Station down to one coolant loop after failure"
+     "zh": "国际空间站发生故障后只剩下一个冷却剂回路"
     },
     {
      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
@@ -1295,7 +1295,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 22:06:50 +0000",
      "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 m",
      "source": "NASA",
-     "zh": "NASA Awards Contracts to Expand Moon Base Development"
+     "zh": "美国宇航局授予扩大月球基地开发的合同"
     },
     {
      "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
@@ -1335,7 +1335,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 20:28:21 +0000",
      "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
      "source": "NASA",
-     "zh": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel"
+     "zh": "美国宇航局数十年来学会了如何仅用一箱燃料驾驶航天器"
     },
     {
      "title": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
@@ -1639,7 +1639,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 10:26:55 -0500",
      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
      "source": "BleepingComputer",
-     "zh": "Coinbase discloses vendor data breach exposing KYC verification info"
+     "zh": "Coinbase 披露供应商数据泄露，暴露 KYC 验证信息"
     },
     {
      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
@@ -1721,6 +1721,14 @@ window.INDUSTRY_DATA = {
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "DeepSeek新股东，今年已赚30亿",
+     "link": "https://www.huxiu.com/article/4915779.html?f=rss",
+     "pubDate": "Tue, 22 Dec 2026 16:23:35 +0800",
+     "summary": "本文来自微信公众号： 投中网 ，作者：王满华，编辑：王庆武 “中国版伯克希尔哈撒韦”。 最近一段时间，DeepSeek的消息几乎刷屏了我的朋友圈，最新一则来自路透社，称公司正寻求以约2500亿美元（约合人民币1.67万亿元）的估值进行首次公开募股。 倘若消息属实，这一数字已经达到了10月那轮融资时估值（6155亿元）的2.7倍。而进一步穿透该轮融资的背后股东时，有一家名为“横店柏晖”的基金引起了我的注意。 这是一只今年6月成立的新基金，背后LP涵盖了十余家上市公司，且不少都是老牌实业公司，比如做厨房电器的老板电器、做灯具的得邦照明、做服装的雅戈尔和健盛集团等。 在这些跨界投资者中，雅戈尔尤其值",
+     "source": "虎嗅",
+     "zh": "DeepSeek新股东，今年已赚30亿"
+    },
     {
      "title": "华为 nova 阔直板新机曝光，延续家族式横向跑道镜组设计",
      "link": "https://www.ithome.com/1/045/779.htm",
@@ -1810,14 +1818,6 @@ window.INDUSTRY_DATA = {
      "zh": "做生意如何善用AI"
     },
     {
-     "title": "百度关停文心智能体，Agent赛道大洗牌",
-     "link": "https://www.huxiu.com/article/4914891.html?f=rss",
-     "pubDate": "Tue, 22 Dec 2026 16:02:20 +0800",
-     "summary": "百度宣布文心智能体平台将在12月31日关停，用户需要提前备份和提现，智能体能力将迁移到数字人产品百度一镜。",
-     "source": "虎嗅",
-     "zh": "百度关停文心智能体，Agent赛道大洗牌"
-    },
-    {
      "title": "第一批靠智能体赚钱的人，后来怎么样了？",
      "link": "https://www.tmtpost.com/8248473.html",
      "pubDate": "Tue, 22 Dec 2026 15:50:29 +0800",
@@ -1837,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "ASML Statement on Match Act",
      "link": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
      "pubDate": "Tue, 22 Dec 2026 07:36:41 +0000",
-     "summary": "Article URL: https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act Comments URL: https://news.ycombinator.com/item?id=51002999 Points: 10 # Comments: 3",
+     "summary": "Article URL: https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act Comments URL: https://news.ycombinator.com/item?id=51002999 Points: 23 # Comments: 10",
      "source": "Hacker News",
      "zh": "ASML Statement on Match Act"
     },
@@ -1845,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "I'm canceling my Anthropic Max subscription",
      "link": "https://news.ycombinator.com/item?id=51002983",
      "pubDate": "Tue, 22 Dec 2026 07:34:38 +0000",
-     "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 61 # Comments: 9",
+     "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 85 # Comments: 14",
      "source": "Hacker News",
      "zh": "I'm canceling my Anthropic Max subscription"
     },
@@ -1887,7 +1887,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 22 Dec 2026 07:21:28 +0000",
      "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Th",
      "source": "Hacker News",
-     "zh": "Ask HN: Where did you move to from Claude Code"
+     "zh": "问 HN：您从 Claude Code 搬到哪里"
     },
     {
      "title": "CES前瞻：中国眼镜军团列阵CES，半成品大杂烩？",
@@ -1959,7 +1959,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 22 Dec 2026 01:20:17 -0500",
      "summary": "@artificialanlys : Artificial Analysis: Kimi K3.2 Flash improves on K3.1 Pro in physics and coding, matching MiniMax-M4 in intelligence and GPT-6.3 Astra in agentic knowledge work &nbsp; &mdash;&nbsp; Kimi K3.2 Flash matches Kimi K3.1 Pro's score of 43 on the Artificial Analysis Intelligence Index @",
      "source": "Techmeme",
-     "zh": "Artificial Analysis: Kimi K3.2 Flash improves on K3.1 Pro in physics and coding, matching MiniMax-M4 in intelligence and GPT-6.3 Astra in agentic knowledge work (@artificialanlys)"
+     "zh": "人工分析：Kimi K3.2 Flash 在物理和编码方面比 K3.1 Pro 有所改进，在智能方面与 MiniMax-M4 相匹配，在代理知识工作方面与 GPT-6.3 Astra 相匹配 (@artificialanlys)"
     }
    ]
   },
@@ -1969,6 +1969,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Jolla smartPad doubles as an e-reader with an optional e-ink back, and it runs Android apps",
+     "link": "https://www.androidauthority.com/jolla-smartpad-e-ink-tablet-3749084/",
+     "pubDate": "Tue, 22 Dec 2026 08:33:35 +0000",
+     "summary": "The 8.4-inch Sailfish OS tablet is up for pre-order at €649 in Europe, but the e-ink back costs €299 extra.",
+     "source": "Android Authority",
+     "zh": "Jolla smartPad 可兼作电子阅读器，带有可选的电子墨水背面，并且运行 Android 应用程序"
+    },
+    {
+     "title": "Exynos Modem 2700 revealed, and it could bring big satellite upgrades for some Galaxy S27 phones",
+     "link": "https://www.androidauthority.com/samsung-exynos-modem-2700-3749078/",
+     "pubDate": "Tue, 22 Dec 2026 08:31:10 +0000",
+     "summary": "Expect 5G and LTE over satellite, as well as a smaller design that opens the door to larger batteries.",
+     "source": "Android Authority",
+     "zh": "Exynos Modem 2700 揭晓，可为部分 Galaxy S27 手机带来重大卫星升级"
+    },
     {
      "title": "Morphe brings Gemini voice commands to YouTube Music on Android Auto",
      "link": "https://www.androidauthority.com/morphe-patch-gemini-voice-commands-youtube-music-android-auto-3749067/",
@@ -2032,22 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。 查看全文",
      "source": "少数派",
      "zh": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔"
-    },
-    {
-     "title": "Your Meta Muse AI agent can now make plans with your friends’ AI agents",
-     "link": "https://www.androidauthority.com/meta-muse-network-3748978/",
-     "pubDate": "Tue, 22 Dec 2026 06:15:52 +0000",
-     "summary": "The holiday planning committee just got an AI upgrade.",
-     "source": "Android Authority",
-     "zh": "Your Meta Muse AI agent can now make plans with your friends’ AI agents"
-    },
-    {
-     "title": "Spotify’s upcoming Actions feature could automatically keep your playlists fresh with custom rules",
-     "link": "https://www.androidauthority.com/spotify-actions-playlist-automation-3748991/",
-     "pubDate": "Tue, 22 Dec 2026 06:00:42 +0000",
-     "summary": "You'll be able to schedule recurring changes using natural-language prompts.",
-     "source": "Android Authority",
-     "zh": "Spotify’s upcoming Actions feature could automatically keep your playlists fresh with custom rules"
     },
     {
      "title": "iOS 27.3.1 is here, and the rest of Apple's devices are getting updates too",
@@ -2218,6 +2218,70 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "ASML shares fall 3% after House passes bill tightening AI export controls",
+     "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+     "pubDate": "Tue, 22 Dec 2026 08:39:46 GMT",
+     "summary": "ASML says U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+     "source": "CNBC",
+     "zh": "ASML shares fall 3% after House passes bill tightening AI export controls"
+    },
+    {
+     "title": "HIVE Digital Technologies joins Russell 2000 and Russell 3000 indexes",
+     "link": "https://seekingalpha.com/news/4685600-hive-digital-technologies-joins-russell-2000-and-russell-3000-indexes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 03:39:19 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "HIVE Digital Technologies joins Russell 2000 and Russell 3000 indexes"
+    },
+    {
+     "title": "新媒股份：截至12月18日最新股东户数2.39万户，较上期减少0.39%",
+     "link": "https://stock.eastmoney.com/news/11111,202612223961284396.html",
+     "pubDate": "Tue, 22 Dec 2026 16:36:07 +0800",
+     "summary": "新媒股份 最新披露数据显示，截至12月18日公司股东户数为2.39万户，较上期(2026年12月10日) 减少93户，降幅为0.39% 。户均持有流通股数量 由上期的9501股上升至9538股， 户均持股金额 由上期的36.94万元增加至37.28万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型",
+     "source": "东方财富股票",
+     "zh": "新媒股份：截至12月18日最新股东户数2.39万户，较上期减少0.39%"
+    },
+    {
+     "title": "*ST康乐(920575)龙虎榜数据(12-22)",
+     "link": "https://stock.eastmoney.com/news/1696,202612223961284264.html",
+     "pubDate": "Tue, 22 Dec 2026 16:35:13 +0800",
+     "summary": "交易所2026年12月22日公布的交易公开信息显示，*ST康乐因成为 当日收盘价跌幅达到-20%的前5只股票、 北交所股票连续10个交易日内日收盘价涨跌幅偏离值累计达到+150%(-60%) 上榜。*ST康乐当日收报 1.45元，涨跌幅-29.61%， 偏离值-29.61%， 换手率2.32%，成交额632.11万。 异常期间12月17日至12月22日，期间涨幅-63.66%， 累计偏离值-60.87%， 区间成交额6223.06万。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全",
+     "source": "东方财富股票",
+     "zh": "*ST康乐(920575)龙虎榜数据(12-22)"
+    },
+    {
+     "title": "泓毅股份(920097)龙虎榜数据(12-22)",
+     "link": "https://stock.eastmoney.com/news/1696,202612223961284189.html",
+     "pubDate": "Tue, 22 Dec 2026 16:35:13 +0800",
+     "summary": "交易所2026年12月22日公布的交易公开信息显示， 泓毅股份 因成为 当日换手率达到20%的前5只股票 上榜。 泓毅股份 当日收报 14.08元，涨跌幅-1.40%， 偏离值27.67%， 换手率27.67%，成交额1.80亿。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "泓毅股份(920097)龙虎榜数据(12-22)"
+    },
+    {
+     "title": "汉鑫科技(920092)龙虎榜数据(12-22)",
+     "link": "https://stock.eastmoney.com/news/1696,202612223961284056.html",
+     "pubDate": "Tue, 22 Dec 2026 16:35:13 +0800",
+     "summary": "交易所2026年12月22日公布的交易公开信息显示， 汉鑫科技 因成为 当日换手率达到20%的前5只股票 上榜。 汉鑫科技 当日收报 34.22元，涨跌幅-7.44%， 偏离值20.23%， 换手率20.23%，成交额2.22亿。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "汉鑫科技(920092)龙虎榜数据(12-22)"
+    },
+    {
+     "title": "百迈科(920268)龙虎榜数据(12-22)",
+     "link": "https://stock.eastmoney.com/news/1696,202612223961283974.html",
+     "pubDate": "Tue, 22 Dec 2026 16:35:13 +0800",
+     "summary": "交易所2026年12月22日公布的交易公开信息显示， 百迈科 因成为 当日换手率达到20%的前5只股票 上榜。 百迈科 当日收报 23.66元，涨跌幅5.02%， 偏离值21.86%， 换手率21.86%，成交额9187.48万。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "百迈科(920268)龙虎榜数据(12-22)"
+    },
+    {
+     "title": "菊乐股份(920309)龙虎榜数据(12-22)",
+     "link": "https://stock.eastmoney.com/news/1696,202612223961283823.html",
+     "pubDate": "Tue, 22 Dec 2026 16:35:06 +0800",
+     "summary": "交易所2026年12月22日公布的交易公开信息显示， 菊乐股份 因成为 当日换手率达到20%的前5只股票 上榜。 菊乐股份 当日收报 40.19元，涨跌幅8.68%， 偏离值36.86%， 换手率36.86%，成交额1.42亿。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "菊乐股份(920309)龙虎榜数据(12-22)"
+    },
+    {
      "title": "Austin Gold to raise up to $2.21M at $0.4903 per share in private placement",
      "link": "https://seekingalpha.com/news/4685567-austin-gold-to-raise-up-to-221m-at-04903-per-share-in-private-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 22 Dec 2026 03:23:31 -0500",
@@ -2234,12 +2298,12 @@ window.INDUSTRY_DATA = {
      "zh": "WPP taps former Dentsu finance chief Nick Priday as CFO"
     },
     {
-     "title": "ASML shares fall around 3% after House passes bill tightening AI export controls",
-     "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-     "pubDate": "Tue, 22 Dec 2026 08:16:30 GMT",
-     "summary": "ASML says U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-     "source": "CNBC",
-     "zh": "ASML shares fall around 3% after House passes bill tightening AI export controls"
+     "title": "“易中天”放量大跌 宽基再度爆量 发生了什么？",
+     "link": "https://finance.eastmoney.com/news/11139,202612223961275768.html",
+     "pubDate": "Tue, 22 Dec 2026 16:19:15 +0800",
+     "summary": "12月22日，A股低开低走，沪指险守3600大关，收跌0.59%；深证成指跌1.95%，创业板指、科创50指数分别大跌3.4%和3.73%，上证50指数微跌0.04%，全市场共4404股飘绿。 盘面上，AI硬件方向深度调整，CPO、 PCB 、 存储芯片 等领跌。 新易盛 全天成交169亿元，跌幅达11.06% ， 中际旭创 成交额A股第一，收盘跌9.91% ， 天孚通信 亦大跌10.15%。 此外， 联讯仪器 、 源杰科技 、 深南电路 、 东山精密 、 沪电股份 、 精智达 、 生益科技 等热门股均大跌。 三重压力集中释放 综合 市场观点，今日AI硬件的集体重挫，源于三重压力的叠加：海外芯",
+     "source": "东方财富资讯",
+     "zh": "“易中天”放量大跌 宽基再度爆量 发生了什么？"
     },
     {
      "title": "What US chip export controls will mean for Nvidia and the world",
@@ -2248,6 +2312,14 @@ window.INDUSTRY_DATA = {
      "summary": "Powerful package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea",
      "source": "Financial Times",
      "zh": "What US chip export controls will mean for Nvidia and the world"
+    },
+    {
+     "title": "12月22日港股收盘：恒指涨0.07% 恒生科技指数跌2.66%",
+     "link": "https://stock.eastmoney.com/news/11770,202612223961259849.html",
+     "pubDate": "Tue, 22 Dec 2026 16:10:21 +0800",
+     "summary": "12月22日，恒生指数收报22230.68点，涨15.88点，涨幅0.07%；恒生科技指数收报3545.74点，跌97.04点，跌幅2.66%。恒生指数成分股中 东方海外国际 、 海底捞 、 百威亚太 涨幅居前， 华虹宏力 、 中芯国际 、 快手-W 跌幅靠前。恒生科技指数成分股中 美的集团 、 海尔智家 、 禾赛 -W涨幅居前， 迅策 、 智谱 、 中际旭创 跌幅靠前。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准",
+     "source": "东方财富资讯",
+     "zh": "12月22日港股收盘：恒指涨0.07% 恒生科技指数跌2.66%"
     },
     {
      "title": "万亿美元AI开支撑起全球四分之一增长！安联：现在就是明斯基时刻？",
@@ -2274,54 +2346,6 @@ window.INDUSTRY_DATA = {
      "zh": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion"
     },
     {
-     "title": "豪能股份：将于2026年12月23日召开2026年第二次临时股东大会",
-     "link": "https://stock.eastmoney.com/news/11671,202612223961246624.html",
-     "pubDate": "Tue, 22 Dec 2026 16:00:50 +0800",
-     "summary": "豪能股份将于2026年12月23日（星期三）下午14:30，在四川省成都经济技术开发区南二路288号成都豪能科技股份有限公司会议室召开 2026年第二次 临时股东大会。本次股东大会将审议以下议案： 1、关于修订《董事及高级管理人员薪酬与考核管理办法》的议案 2、关于修订/新增公司部分内部管理制度的议案 股东可现场参会投票，或在东方财富APP内，搜索“网络投票”，即可参与网上投票 相关公告： 《豪能股份:关于召开2026年第二次临时股东会的通知》 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证",
-     "source": "东方财富股票",
-     "zh": "豪能股份：将于2026年12月23日召开2026年第二次临时股东大会"
-    },
-    {
-     "title": "中国科传：将于2026年12月23日召开2026年第三次临时股东大会",
-     "link": "https://stock.eastmoney.com/news/11671,202612223961245791.html",
-     "pubDate": "Tue, 22 Dec 2026 16:00:27 +0800",
-     "summary": "中国科传将于2026年12月23日（星期三）下午14:30，在北京市东城区东黄城根北街16号四合院文津厅召开 2026年第三次 临时股东大会。本次股东大会将审议以下议案： 1、关于公司2026年度董事薪酬方案的议案 股东可现场参会投票，或在东方财富APP内，搜索“网络投票”，即可参与网上投票 相关公告： 《中国科传:中国科技出版传媒股份有限公司关于召开2026年第三次临时股东会的通知》 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒",
-     "source": "东方财富股票",
-     "zh": "中国科传：将于2026年12月23日召开2026年第三次临时股东大会"
-    },
-    {
-     "title": "佰维存储：将于2026年12月23日召开2026年第七次临时股东大会",
-     "link": "https://stock.eastmoney.com/news/11671,202612223961245323.html",
-     "pubDate": "Tue, 22 Dec 2026 16:00:24 +0800",
-     "summary": "佰维存储将于2026年12月23日（星期三）下午14:00，在广东省深圳市南山区留仙大道3370号南山智园崇文园区2号楼3楼国际会议厅召开 2026年第七次 临时股东大会。本次股东大会将审议以下议案： 1、《关于2027年度担保额度预计的议案》 2、《关于2027年度开展金融衍生品套期保值业务的议案》 股东可现场参会投票，或在东方财富APP内，搜索“网络投票”，即可参与网上投票 相关公告： 《佰维存储:关于召开2026年第七次临时股东会的通知》 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证",
-     "source": "东方财富股票",
-     "zh": "佰维存储：将于2026年12月23日召开2026年第七次临时股东大会"
-    },
-    {
-     "title": "钧达股份：将于2026年12月23日召开2026年第一次临时股东大会",
-     "link": "https://stock.eastmoney.com/news/11671,202612223961245198.html",
-     "pubDate": "Tue, 22 Dec 2026 16:00:24 +0800",
-     "summary": "钧达股份将于2026年12月23日（星期三）下午14:30，在苏州市工业园区协鑫广场15F召开 2026年第一次 临时股东大会。本次股东大会将审议以下议案： 1、《关于变更H股募集资金用途的议案》 2、《关于公司及下属控股公司2027年度申请综合授信额度预计的议案》 3、《关于公司及下属控股公司2027年度提供担保额度预计的议案》 4、《关于公司及下属控股公司2027年度使用自有资金委托理财额度预计的议案》 5、《关于变更注册资本及修订公司章程的议案》 6、《关于修订部分公司治理制度的议案》 股东可现场参会投票，或在东方财富APP内，搜索“网络投票”，即可参与网上投票 相关公告： 《钧达股份:",
-     "source": "东方财富股票",
-     "zh": "钧达股份：将于2026年12月23日召开2026年第一次临时股东大会"
-    },
-    {
-     "title": "明星电力：将于2026年12月23日召开2026年第三次临时股东大会",
-     "link": "https://stock.eastmoney.com/news/11671,202612223961244849.html",
-     "pubDate": "Tue, 22 Dec 2026 16:00:23 +0800",
-     "summary": "明星电力将于2026年12月23日（星期三）上午09:00，在四川省遂宁市经济技术开发区中环大道579号,公司本部3号楼502会议室召开 2026年第三次 临时股东大会。本次股东大会将审议以下议案： 1、关于2026年前三季度利润分配的预案 股东可现场参会投票，或在东方财富APP内，搜索“网络投票”，即可参与网上投票 相关公告： 《明星电力:四川明星电力股份有限公司关于召开2026年第三次临时股东会的通知》 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会",
-     "source": "东方财富股票",
-     "zh": "明星电力：将于2026年12月23日召开2026年第三次临时股东大会"
-    },
-    {
-     "title": "双元科技：将于2026年12月23日召开2026年第二次临时股东大会",
-     "link": "https://stock.eastmoney.com/news/11671,202612223961244726.html",
-     "pubDate": "Tue, 22 Dec 2026 16:00:23 +0800",
-     "summary": "双元科技将于2026年12月23日（星期三）下午14:00，在杭州市莫干山路1418号标准厂房2号楼(上城科技工业基地)浙江双元科技股份有限公司三楼会议室召开 2026年第二次 临时股东大会。本次股东大会将审议以下议案： 1、关于使用部分超募资金永久补充流动资金的议案 2、关于修订《公司章程》并办理工商变更登记的议案 3、关于修订《关联交易决策制度》的议案 4、关于选举第三届董事会非独立董事的议案 5、关于选举第三届董事会独立董事的议案 股东可现场参会投票，或在东方财富APP内，搜索“网络投票”，即可参与网上投票 相关公告： 《双元科技:关于召开2026年第二次临时股东会的通知》 免责声明：本",
-     "source": "东方财富股票",
-     "zh": "双元科技：将于2026年12月23日召开2026年第二次临时股东大会"
-    },
-    {
      "title": "三星芯片部门下半年奖金是基本薪资的100%，手机部门仅25%",
      "link": "https://wallstreetcn.com/articles/3788666",
      "pubDate": "Tue, 22 Dec 2026 15:59:56 +0800",
@@ -2330,36 +2354,44 @@ window.INDUSTRY_DATA = {
      "zh": "三星芯片部门下半年奖金是基本薪资的100%，手机部门仅25%"
     },
     {
+     "title": "荣联科技13分钟从深水拉到涨停！午后这一概念异动",
+     "link": "https://stock.eastmoney.com/news/11215,202612223961252891.html",
+     "pubDate": "Tue, 22 Dec 2026 15:59:41 +0800",
+     "summary": "12月22日， 双创指数冲高回落均跌超3% ，深成指跌近2%，上证50指数尾盘回升。截至收盘，沪指跌0.58%，深成指跌1.95%，创业板指跌3.4%。 盘面上，题材弱势轮动， 食品股走强 ， 海南自贸 概念回暖， 机器人 概念局部活跃。下跌方面， 量子科技 概念震荡调整 ，算力硬件概念走弱， 源杰科技 、 天孚通信 、 中际旭创 、 新易盛 等遭重挫。 全市场 超4400只个股下跌 。沪深两市成交额1.43万亿元，较上一个交易日放量741亿元。 今天（周二）冬至，是北半球白昼最短的一天，也是操作难度比较大的交易日。 指数仍在横盘。全A指数收跌1.32%，回吐上日涨幅，小幅下穿所有趋势线。 但",
+     "source": "东方财富资讯",
+     "zh": "荣联科技13分钟从深水拉到涨停！午后这一概念异动"
+    },
+    {
+     "title": "阿斯麦：美国会通过MATCH法案暂不会立即改变公司运营",
+     "link": "https://finance.eastmoney.com/news/1351,202612223961240551.html",
+     "pubDate": "Tue, 22 Dec 2026 15:57:02 +0800",
+     "summary": "12月22日，荷兰 光刻机 巨头 阿斯麦 （ASML.US） 就美国《MATCH法案》发表声明称，美国国会投票本身 不会立即改变ASML的运营 。公司仍计划在2027年将深紫外（DUV）浸没式光刻设备产能 提高30% ，并继续研究2028年进一步扩大产能的可能性。 美国众议院当地时间周一（12月21日）投票通过了包括《硬件技术管制多边协调法案》（MATCH法案）在内的3项芯片出口管制法案，此前相关法案在参议院通过。该法案已送交美国总统特朗普，白宫尚未立即回应特朗普是否计划签署。 对于美国国会此次通过所谓MATCH法案，欧盟官员、荷兰首相表态反对。 据介绍，美国会21日打包通过的芯片出口管制法案",
+     "source": "东方财富资讯",
+     "zh": "阿斯麦：美国会通过MATCH法案暂不会立即改变公司运营"
+    },
+    {
+     "title": "12月22日涨停复盘：36只股涨停 粤宏远4连板",
+     "link": "https://stock.eastmoney.com/news/11055,202612223961239276.html",
+     "pubDate": "Tue, 22 Dec 2026 15:56:08 +0800",
+     "summary": "今天沪指跌0.58%，深成指跌1.95%，创业板指跌3.4%，今日大盘成交额1.43万亿，较上个交易日放量741.26亿。 涨停个股数量方面，今日共计36股涨停，另有35只个股盘中一度触及涨停，封板率50.7%。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富资讯",
+     "zh": "12月22日涨停复盘：36只股涨停 粤宏远4连板"
+    },
+    {
+     "title": "华发股份债务调整现新进展 110亿元股东借款转永续债获通过",
+     "link": "https://stock.eastmoney.com/news/11215,202612223961239380.html",
+     "pubDate": "Tue, 22 Dec 2026 15:51:00 +0800",
+     "summary": "华发股份 （600325.SH）的债务结构调整有了新进展。 12月22日， 华发股份 披露2026年第十次临时股东会决议公告，公司此前提出的将控股股东珠海华发集团有限公司（以下简称“华发集团”）持有的 110亿元存量直接借款转为永续债权 的议案获得通过。同时，该事项已获得国资有权监管单位批准。 “按 华发股份 公布的信息，110亿元存量借款债务结构调整方案完成股东会审议及国资审批，对于面临一定资金压力的华发股份而言，可以缓解短期偿债压力。”一位 房地产 行业分析师告诉记者。 值得关注的是，这一债务调整方案落地之际，华发股份终止了此前拟推进的定增融资。 11月24日，华发股份公告终止2026年度",
+     "source": "东方财富资讯",
+     "zh": "华发股份债务调整现新进展 110亿元股东借款转永续债获通过"
+    },
+    {
      "title": "Skanska invests SEK730M in central Stockholm office development",
      "link": "https://seekingalpha.com/news/4685572-skanska-invests-sek730m-in-central-stockholm-office-development?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 22 Dec 2026 02:47:00 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Skanska invests SEK730M in central Stockholm office development"
-    },
-    {
-     "title": "美商务部拟阻止中国公司远程访问位于美国数据中心的AI计算能力 外交部驳斥",
-     "link": "https://finance.eastmoney.com/news/1345,202612223961236312.html",
-     "pubDate": "Tue, 22 Dec 2026 15:46:01 +0800",
-     "summary": "据环球网，外交部发言人郭嘉昆主持12月22日例行记者会。 会上有外媒记者提问称：据美国商务部长卢特尼克称，美国商务部正在敲定一项规则，该规则将阻止中国公司远程访问位于美国 数据中心 的 人工智能 计算能力。中方对此有何评论？ 郭嘉昆对此表示，关于相关的法案以及美国限制芯片问题的相关措施，中方的立场是一贯的。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "美商务部拟阻止中国公司远程访问位于美国数据中心的AI计算能力 外交部驳斥"
-    },
-    {
-     "title": "英特尔获中国科技巨头超200万颗AI芯片采购承诺 潜在订单价值最高220亿美元",
-     "link": "https://stock.eastmoney.com/news/11228,202612223961236767.html",
-     "pubDate": "Tue, 22 Dec 2026 15:44:41 +0800",
-     "summary": "12月22日，财闻海外资讯援引路透社报道， 英特尔 （INTC.US） 已获得字节跳动、 阿里巴巴 （BABA.US） 和腾讯等中国科技企业对其新款 AI 芯片 Crescent Island 的采购承诺，数量合计 超过200万颗 ，潜在价值约 160亿至220亿美元 ，但目前尚未形成正式订单。 英特尔 向客户报价为每颗8000至11000美元，并计划于 2027年第二季度启动量产 ，目标年产能达到100万颗。此次机会主要来自 英伟达 （NVDA.US） 暂停向中国供应 RTX Pro 5500芯片后留下的市场缺口。 英特尔 正借此争取中国 AI 算力市场，但其业务同样面临美国出口管制政策的不",
-     "source": "东方财富资讯",
-     "zh": "英特尔获中国科技巨头超200万颗AI芯片采购承诺 潜在订单价值最高220亿美元"
-    },
-    {
-     "title": "10分钟 从下跌到涨停！荣联科技直线封板 股民：“这才是真龙头”",
-     "link": "https://finance.eastmoney.com/news/1345,202612223961234992.html",
-     "pubDate": "Tue, 22 Dec 2026 15:43:16 +0800",
-     "summary": "12月22日，双创指数冲高回落均跌超3%，深成指跌近2%，上证50指数尾盘回升。沪深两市成交额1.43万亿，较上一个交易日放量741亿。 全市场超4400只个股下跌。截至收盘，沪指跌0.58%，深成指跌1.95%，创业板指跌3.4%。 值得注意的是，今日午后，华为 算力概念 股局部异动。其中， 荣联科技 （002642）直线涨停，走出3天2板； 常山北明 打开跌停快速翻红， 慧博云通 、 卡莱特 、 拓维信息 、 四川长虹 等跌幅大幅收窄。 具体来看，今日早盘， 荣联科技 冲高后震荡走弱，午后开盘迎来强势反转，股价快速上涨，10分钟从下跌4%直线拉升至涨停，股价报12.93元/股，最新市值为8",
-     "source": "东方财富资讯",
-     "zh": "10分钟 从下跌到涨停！荣联科技直线封板 股民：“这才是真龙头”"
     },
     {
      "title": "Anthropic为Claude立下七条“宪法 ”：禁止杀害人类，严禁夺取社会控制权",
@@ -2386,14 +2418,6 @@ window.INDUSTRY_DATA = {
      "zh": "SAP enters exclusive talks to acquire AI planning software firm Pigment"
     },
     {
-     "title": "美芯片出口管制是否影响中美贸易“休战”协议？外交部回应",
-     "link": "https://finance.eastmoney.com/news/1345,202612223961229635.html",
-     "pubDate": "Tue, 22 Dec 2026 15:31:48 +0800",
-     "summary": "12月22日，外交部发言人郭嘉昆主持例行记者会。 法新社记者提问，美国国会议员周一通过了一项重要法案，旨在加强对 半导体 芯片的出口管制，而这些芯片对于 人工智能 技术至关重要。据了解，中国商务部今天已就此事发表了评论；请问外交部对此还有什么补充说明吗？中方是否希望美国总统特朗普能够否决该法案？华盛顿的这一最新举动是否会使中美贸易“休战”协议的延续产生变数？ “关于你提到的有关法案，我们昨天也做出了回应。”郭嘉昆说。 （文章来源：澎湃新闻）",
-     "source": "东方财富资讯",
-     "zh": "美芯片出口管制是否影响中美贸易“休战”协议？外交部回应"
-    },
-    {
      "title": "AstraZeneca's Saphnelo shows promise in treating skin symptoms of lupus in late-stage trial",
      "link": "https://seekingalpha.com/news/4685571-astrazenecas-saphnelo-shows-promise-in-treating-skin-symptoms-of-lupus-in-late-stage-trial?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 22 Dec 2026 02:30:46 -0500",
@@ -2418,36 +2442,12 @@ window.INDUSTRY_DATA = {
      "zh": "三星电子下半年绩效奖金公布：存储器部门拿满月基本工资100%，手机部门只拿25%；明年初另发营业利润激励奖金，上限为员工年薪的50%"
     },
     {
-     "title": "Moog’s military aircraft unit wins ~$17.8M U.S. Navy contract for debris-detection network",
-     "link": "https://seekingalpha.com/news/4685555-moogs-military-aircraft-unit-wins-178m-us-navy-contract-for-debris-detection-network?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 02:25:02 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Moog’s military aircraft unit wins ~$17.8M U.S. Navy contract for debris-detection network"
-    },
-    {
      "title": "“反AI交易”引爆资金大挪移，印度股市收复全年失地，外资创纪录回流",
      "link": "https://wallstreetcn.com/articles/3788661",
      "pubDate": "Tue, 22 Dec 2026 15:21:44 +0800",
      "summary": "印度股市正在经历一轮显著反弹。随着全球投资者对AI交易的热情降温，资金开始从科技股撤出，转向科技巨头权重较低的印度市场。这个年内一度位列全球表现最差之列的新兴市场，如今已收复此前全部跌幅。 12月22日，据报道， 覆盖印度大型股的Nifty 500指数近期持续反弹，已收复年内此前的跌幅，目前指数点位与年初基本持平。此前，该指数年内最大跌幅一度达到14%。 市场转折出现在11月美国中期选举之后。随着投资者对AI热潮可持续性的担忧升温，全球资金开始重新配置，缺少前沿科技龙头的印度市场反而成为资金流入的受益者。 资金流向也随之逆转。外资在2026年大部分时间持续抛售印度股票后，上月转为净买入173亿",
      "source": "华尔街见闻",
      "zh": "“反AI交易”引爆资金大挪移，印度股市收复全年失地，外资创纪录回流"
-    },
-    {
-     "title": "内存供需明年拐点将现？机构：DRAM市场或供过于求",
-     "link": "https://finance.eastmoney.com/news/1355,202612223961209879.html",
-     "pubDate": "Tue, 22 Dec 2026 15:13:20 +0800",
-     "summary": "本周一，集邦咨询（TrendForce）发布2027年内存展望报告，下调了对2027年 DRAM、NAND Flash的需求预测。 集邦咨询目前预计，随着存储厂商持续扩产，DRAM供不应求局面将在明年得到缓解，甚至有望出现 轻微供过于求 的局面；NAND Flash则预计在明年转为小幅供过于求，合约价有望从明年上半年起逐步下行。 DRAM供需数据及预测（蓝柱为供应，红柱为需求） 服务器出货增速明年有望放缓 集邦咨询指出，随着美国商务部工业与安全局（BIS）收紧监管规则，挤压云服务商（CSP）与AI专属云厂商（Neoclouds）现金流，服务器采购节奏有望在明年放缓。 在这一背景下集邦 下调20",
-     "source": "东方财富资讯",
-     "zh": "内存供需明年拐点将现？机构：DRAM市场或供过于求"
-    },
-    {
-     "title": "多只宽基ETF现爆量成交 沪深300ETF华泰柏瑞创近11个月天量",
-     "link": "https://finance.eastmoney.com/news/1345,202612223961219890.html",
-     "pubDate": "Tue, 22 Dec 2026 15:10:19 +0800",
-     "summary": "多只宽基ETF较上一日爆量成交，沪深300ETF华泰柏瑞（510300）成交195.6亿，较上一日增超3.2倍，刷新2026年1月28日以来天量；科创50ETF易方达（588080）成交62.1亿，较上一日增超1.6倍；上证50ETF华夏（510050）成交58.3亿，较上一日增超2.2倍； 中证500 ETF嘉实（159922）成交31.5亿，较上一日增超5.6倍。",
-     "source": "东方财富资讯",
-     "zh": "多只宽基ETF现爆量成交 沪深300ETF华泰柏瑞创近11个月天量"
     },
     {
      "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
@@ -2599,7 +2599,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 03:45:11 EST",
      "summary": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
      "source": "ScienceDaily",
-     "zh": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold"
+     "zh": "科学家发现了蜜蜂所需的缺失营养，使蜂群数量增加了 15 倍"
     },
     {
      "title": "These 3 common sleep habits may be quietly aging your brain",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/23 02:21:38",
+ "generated_at": "2026/12/23 02:29:58",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples",
+     "link": "https://www.kdnuggets.com/abacus-ai-for-business-automation",
+     "pubDate": "Tue, 22 Dec 2026 18:25:40 +0000",
+     "summary": "Find out how artificial intelligence (AI) is changing the way business processes are handled and how entrepreneurs can use AI-based agents and automation to grow and run their businesses.",
+     "source": "KDnuggets",
+     "zh": "商业自动化人工智能：如何利用人工智能代理、工具和真实示例来构建和运营一家公司"
+    },
     {
      "title": "Guardio vs Bitdefender: Browser Protection or Full Suite",
      "link": "https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite",
@@ -239,14 +247,6 @@
      "summary": "arXiv:2612.31466v1 Announce Type: new Abstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on manual curation, focus on incidents rather than harms, and do not systematically map their lo",
      "source": "arXiv cs.AI",
      "zh": "人工智能的危害：分类法、数据集和现实世界地图"
-    },
-    {
-     "title": "Directed open-endedness: a framework for inhabitable stories",
-     "link": "https://arxiv.org/abs/2612.31511",
-     "pubDate": "Tue, 22 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.31511v1 Announce Type: new Abstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contract with its audience, but none offers terms such as these. Authored media deliver",
-     "source": "arXiv cs.AI",
-     "zh": "定向开放性：宜居故事的框架"
     }
    ]
   },
@@ -398,7 +398,7 @@
      "pubDate": "Tue, 22 Dec 2026 11:37:31 +0000",
      "summary": "Imperial College London has announced the launch of its 2027 Robotics Summer School. The Imperial College Robotics Forum is again inviting students and early career researchers from around the world […] The post Imperial College London announces 2027 Robotics Summer School appeared first on Electron",
      "source": "Electronics Weekly",
-     "zh": "伦敦帝国理工学院宣布 2027 年机器人暑期学校"
+     "zh": "伦敦帝国学院宣布 2027 年机器人暑期学校"
     },
     {
      "title": "Dr Becky Smethurst wins BCS Society Medal 2026",
@@ -470,7 +470,7 @@
      "pubDate": "Mon, 21 Dec 2026 23:00:00 +0000",
      "summary": "Thirteen new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border P",
      "source": "EE Times",
-     "zh": "随着跨境推动遇到关税阻力，美国-加拿大半导体走廊增加了成员"
+     "zh": "随着跨境推动遇到关税阻力，美加半导体走廊增加成员"
     },
     {
      "title": "TekSiC closes SEK11m follow-on investment, after SEK16m first round",
@@ -742,7 +742,7 @@
      "pubDate": "Thu, 17 Dec 2026 21:03:48 +0000",
      "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
      "source": "TechCrunch Transport",
-     "zh": "大众汽车分拆公司 Scout Motors 将为美国市场生产越野奥迪"
+     "zh": "大众分拆公司 Scout Motors 将为美国市场生产越野奥迪"
     },
     {
      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
@@ -769,12 +769,28 @@
      "zh": "卢比奥表示伊朗战争正在成为全球石油市场的新常态"
     },
     {
+     "title": "Transmission spending to blame for 20% of retail electricity price rise: LBL",
+     "link": "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
+     "pubDate": "Tue, 22 Dec 2026 12:51:27 -0500",
+     "summary": "Equipment costs rising faster than inflation and a shift to utility-initiated projects that receive less regulatory scrutiny are driving the increase, the report said.",
+     "source": "Utility Dive",
+     "zh": "LBL：零售电价上涨 20% 归咎于输电支出"
+    },
+    {
      "title": "Shell Ditches More Renewable Energy Assets",
      "link": "https://oilprice.com/Latest-Energy-News/World-News/Shell-Ditches-More-Renewable-Energy-Assets.html",
      "pubDate": "Tue, 22 Dec 2026 11:30:00 -0600",
      "summary": "Shell has agreed to sell its remaining 31% stake in U.S. solar developer Silicon Ranch to funds managed by Apollo Global Management for $1.46 billion, adding another renewable energy business to the list of assets the oil majors are shedding. Shell expects the sale to deliver about $1.28 billion in ",
      "source": "OilPrice",
      "zh": "壳牌放弃更多可再生能源资产"
+    },
+    {
+     "title": "US could face shortfall of grid equipment by 2030: Johns Hopkins report",
+     "link": "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/",
+     "pubDate": "Tue, 22 Dec 2026 12:21:21 -0500",
+     "summary": "The study focused on the critical mineral supply chain and found that the U.S. will run short of copper in 2027. Steel and nickel emerge as the next-tightest constraints, it said.",
+     "source": "Utility Dive",
+     "zh": "约翰·霍普金斯大学报告称，到 2030 年，美国可能面临电网设备短缺的问题"
     },
     {
      "title": "Lightshift, Dominion Virginia ink 15-year contract for 29-MW battery system",
@@ -983,22 +999,6 @@
      "summary": "Spain's solar fleet captured an average price of €121.11 ($129.44)/MWh in November 2026, equivalent to 72% of the wholesale market average. Scheduled solar generation fell from 3.70 TWh to 3.15 TWh between the base and final operating programs, while non-integrable renewable energy reached 134.4 GWh",
      "source": "pv magazine",
      "zh": "11 月份西班牙太阳能捕获价格达到 121.11 欧元/兆瓦时"
-    },
-    {
-     "title": "Clean power is growing fast in the US. So are local bans on development.",
-     "link": "https://www.canarymedia.com/articles/clean-energy/local-solar-wind-development-bans-rural",
-     "pubDate": "Tue, 22 Dec 2026 03:30:00 -0500",
-     "summary": "Solar and wind energy have grown rapidly in the U.S. over the last decade. So, too, has opposition to these large-scale projects in the rural areas where most renewable energy is generated — and there’s little sign it’s going away as rising electricity demand fuels further growth. Canary Media analy",
-     "source": "Canary Media",
-     "zh": "清洁能源在美国发展迅速。当地的开发禁令也是如此。"
-    },
-    {
-     "title": "The NIO All-New ET5T Unveiled, Starting at RMB 278,800 ($41,575)",
-     "link": "https://cleantechnica.com/2026/12/21/the-nio-all-new-et5t-unveiled-starting-at-rmb-278800-41575/",
-     "pubDate": "Tue, 22 Dec 2026 04:57:26 +0000",
-     "summary": "On December 19, at NIO Day 2026 in Wuhan, NIO officially launched the All-New ET5T, its smart electric tourer, and announced the pricing. The Long Range Version starts at RMB 278,800, or RMB 170,800 with the Battery as a Service (BaaS) plan. The Performance Signature Version starts at RMB 298,800, .",
-     "source": "CleanTechnica",
-     "zh": "蔚来全新 ET5T 发布，起价 278,800 元人民币（41,575 美元）"
     }
    ]
   },
@@ -1198,7 +1198,7 @@
      "pubDate": "Thu, 17 Dec 2026 18:03:40 +0000",
      "summary": "The results of a study through which researchers created maps of gene activity across the adult limbs of axolotls and mice indicate that the two species may share more of the molecular instructions for building and organizing limbs than their very different regenerative abilities might suggest. The ",
      "source": "GEN",
-     "zh": "老鼠与蝾螈有一些共同的肢体再生基因"
+     "zh": "小鼠与蝾螈共享一些用于再生肢体的基因"
     }
    ]
   },
@@ -1208,6 +1208,14 @@
    "accent": "#8b5cf6",
    "total": 6,
    "items": [
+    {
+     "title": "On this day in space! Dec. 22, 1966: The experimental HL-10 Lifting Body aircaft takes flight for the 1st time to test reentry vehicle concepts",
+     "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-22-2026",
+     "pubDate": "Tue, 22 Dec 2026 18:16:43 +0000",
+     "summary": "On Dec. 22, 1966, the strange HL-10 Lifting Body took its first flight over the California desert. Here's why it mattered.",
+     "source": "Space.com",
+     "zh": "在太空的这一天！ 1966 年 12 月 22 日：实验性 HL-10 升力体飞机首次飞行，以测试再入飞行器概念"
+    },
     {
      "title": "Italian startup Space Industries maps growth plans for new factory",
      "link": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
@@ -1289,14 +1297,6 @@
      "zh": "这颗新发现的古老恒星是天文学家的神秘圣诞礼物"
     },
     {
-     "title": "SpaceX will try to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch it live",
-     "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase",
-     "pubDate": "Tue, 22 Dec 2026 11:00:00 +0000",
-     "summary": "SpaceX will attempt to finish off the historic double-catch Starship Flight 16 with the recovery of the vehicle's Ship upper stage today. Here's how to watch it live.",
-     "source": "Space.com",
-     "zh": "SpaceX 今天将尝试回收 Starship 上层，完成史诗般的双抓 16 号航班：观看直播"
-    },
-    {
      "title": "International Space Station down to one coolant loop after failure",
      "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
      "pubDate": "Tue, 22 Dec 2026 05:26:53 +0000",
@@ -1310,7 +1310,7 @@
      "pubDate": "Tue, 22 Dec 2026 05:05:00 +0000",
      "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
      "source": "NASA",
-     "zh": "APOD：2026 年 12 月 22 日 – 明星与盖亚一起跳舞唱歌"
+     "zh": "APOD：2026 年 12 月 22 日——明星与盖亚一起跳舞唱歌"
     },
     {
      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
@@ -1382,7 +1382,7 @@
      "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
      "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "随着 Booster 24 完成 39A 的首次油箱测试，Starship Flight 16 二人组移至 2 号基地"
+     "zh": "随着 Booster 24 完成 39A 的首次油箱测试，Starship Flight 16 二人组移至 Pad 2"
     },
     {
      "title": "SpaceX launches Amazon Leo satellites from Florida",
@@ -1422,7 +1422,7 @@
      "pubDate": "Fri, 18 Dec 2026 02:17:01 +0000",
      "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
      "source": "Spaceflight Now",
-     "zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达州发射台上"
+     "zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达发射台上"
     },
     {
      "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
@@ -1598,7 +1598,7 @@
      "pubDate": "Tue, 22 Dec 2026 14:21:20 +0530",
      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt rou",
      "source": "The Hacker News",
-     "zh": "OpenWrt 修补了存在 13 年之久的路由器 Web 界面缺陷，该缺陷可让攻击者获得 root 访问权限"
+     "zh": "OpenWrt 修补了已有 13 年之久的路由器 Web 界面缺陷，该缺陷可让攻击者获得 root 访问权限"
     },
     {
      "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
@@ -2169,6 +2169,38 @@
    "total": 13,
    "items": [
     {
+     "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+     "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+     "pubDate": "Tue, 22 Dec 2026 18:25:04 GMT",
+     "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
+     "source": "CNBC",
+     "zh": "标准普尔因潜在出口违规和缺乏行政监管而下调英伟达信用评级"
+    },
+    {
+     "title": "CleanSpark retreats 9% as crypto-linked stocks trade lower",
+     "link": "https://seekingalpha.com/news/4685893-cleanspark-retreats-9-percent-as-crypto-linked-stocks-trade-lower?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 13:23:25 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "由于加密相关股票交易走低，CleanSpark 下跌 9%"
+    },
+    {
+     "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
+     "link": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
+     "pubDate": "Tue, 22 Dec 2026 18:21:00 GMT",
+     "summary": "Thomas Browne of Gabelli tells MarketWatch he often finds value in companies going through transformations.",
+     "source": "MarketWatch",
+     "zh": "3只被低估的股息股票，合并或分拆可以为投资者带来回报"
+    },
+    {
+     "title": "Advanced Energy Industries retreats 5% amid broader semiconductor-equipment weakness",
+     "link": "https://seekingalpha.com/news/4685891-advanced-energy-industries-retreats-5-amid-broader-semiconductor-equipment-weakness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 13:19:49 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "由于半导体设备整体疲软，先进能源工业公司下跌 5%"
+    },
+    {
      "title": "KBR climbs 6% as monthly gains approach 10%",
      "link": "https://seekingalpha.com/news/4685888-kbr-climbs-6-as-monthly-gains-approach-10?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 22 Dec 2026 13:15:46 -0500",
@@ -2209,22 +2241,6 @@
      "zh": "艾伯维 (AbbVie) 重新提交抗皱疗法 TrenibotulinumtoxinE BLA"
     },
     {
-     "title": "MGM Resorts aims for renovated Aria to boost Strip earnings",
-     "link": "https://seekingalpha.com/news/4685673-mgm-resorts-aims-for-renovated-aria-to-boost-strip-earnings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 13:09:09 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "米高梅度假村计划翻新 Aria 以提高拉斯维加斯大道的收入"
-    },
-    {
-     "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-     "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-     "pubDate": "Tue, 22 Dec 2026 18:06:12 GMT",
-     "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
-     "source": "CNBC",
-     "zh": "标准普尔因潜在出口违规和缺乏行政监管而下调英伟达信用评级"
-    },
-    {
      "title": "What ‘Trump accounts’ can teach children about investing",
      "link": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
      "pubDate": "Tue, 22 Dec 2026 18:05:00 GMT",
@@ -2233,68 +2249,12 @@
      "zh": "“特朗普账户”可以教会孩子什么投资知识"
     },
     {
-     "title": "Constellation Energy, Chesapeake utilities among four top-rated utilities dividend stocks",
-     "link": "https://seekingalpha.com/news/4685881-constellation-energy-chesapeake-utilities-among-four-top-rated-utilities-dividend-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 13:01:08 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "星座能源公司、切萨皮克公用事业公司跻身四只评级最高的公用事业股利股票之列"
-    },
-    {
-     "title": "八部门印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》 拓展民企参与空间 促进民营经济发展壮大",
-     "link": "https://finance.eastmoney.com/news/1352,202612233961622368.html",
-     "pubDate": "Wed, 23 Dec 2026 01:59:03 +0800",
-     "summary": "为拓展民企投资空间，促进民营经济发展壮大，12月22日，国家发展改革委、科技部、工业和信息化部等八部门发布通知，经国务院同意，已于近日联合印发 《关于完善民营企业参与国家重大项目建设长效机制的实施方案》 （以下简称《实施方案》）。 《实施方案》要求，坚持“两个毫不动摇”，坚持平等对待、公平竞争、同等保护、共同发展，对适宜以市场化方式组织实施、符合市场准入制度规定的国家重大项目，完善鼓励支持与规范监管并重的长效机制，拓展参与空间，规范参与程序，在依法依规、一视同仁、自主自愿的前提下，引导符合条件的民营企业参与国家重大项目建设，支持民营企业融入和服务国家重大战略。 国家发展改革委相关负责人表示，近",
-     "source": "东方财富股票",
-     "zh": "八部门印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》 拓展民企参与空间 促进民营经济发展壮大"
-    },
-    {
      "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
      "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
      "pubDate": "Tue, 22 Dec 2026 17:55:44 GMT",
      "summary": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
      "source": "CNBC",
      "zh": "参议院民主党人呼吁赫格斯就伊朗战争问题在国会作证"
-    },
-    {
-     "title": "八部门印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》  拓展民企参与空间 促进民营经济发展壮大",
-     "link": "https://finance.eastmoney.com/news/11262,202612233961622046.html",
-     "pubDate": "Wed, 23 Dec 2026 01:53:34 +0800",
-     "summary": "证券时报记者秦燕玲 国家能源局数据显示，今年11月， 全社会用电量增长4.3% ，其中，第三产业用电量增速为各产业中最快，而 充换电服务业用电量增速又在第三产业中领跑，达到67.2% 。 拉长时间周期看，充换电服务业用电量近年来快速增长，今年尤其明显，月度增速站上50%的高速通道。数据背后，是经济结构转型成效的显化。 剖析连续高增的数字，一头是 新能源 重卡从钢厂、码头、矿区等封闭场景的短倒运输，走向国省干道、高速干线等线路上的长途运输。 公开数据显示，今年11月销售的重型卡车中， 新能源 重卡销量占比约69% ，纯电动重卡成为主力。保有量快速提升的同时， 新能源 重卡的单车充电需求也更大。根",
-     "source": "东方财富股票",
-     "zh": "八部门印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》  拓展民企参与空间 促进民营经济发展壮大"
-    },
-    {
-     "title": "调研次数超4500次 近600家外资下半年密集调研A股",
-     "link": "https://finance.eastmoney.com/news/11134,202612233961624474.html",
-     "pubDate": "Wed, 23 Dec 2026 01:53:32 +0800",
-     "summary": "尽管今年下半年以来，A股市场出现一定幅度调整，但外资机构调研的步伐反而在加快。 Wind数据显示，截至12月22日，今年下半年以来，已有 近600家外资机构 出现在上市公司调研名单中，合计调研次数 超过4500次 ，参与机构数量和调研频次均较上半年有所增加。从方向上看， 电子 、 机械设备 等领域成为外资关注的重点。 业内人士认为，外资 密集调研 与加码配置，折射出全球投资者对中国经济韧性、产业升级和资本市场开放的认可。 外资机构 密集调研 外资机构的调研节奏，是观察其对A股公司兴趣的重要窗口。 Wind数据显示，截至12月22日，今年下半年以来，已有 597家外资机构累计调研A股公司4544",
-     "source": "东方财富股票",
-     "zh": "调研次数超4500次 近600家外资下半年密集调研A股"
-    },
-    {
-     "title": "DRAM市场预期扩容 融资客大幅加仓10只绩优存储芯片股",
-     "link": "https://finance.eastmoney.com/news/11134,202612233961624334.html",
-     "pubDate": "Wed, 23 Dec 2026 01:53:20 +0800",
-     "summary": "全球 存储芯片 供给趋紧，为国内存储产业带来一个重要窗口期。据证券时报数据宝统计，截至12月22日收盘，业绩高增长的存储 芯片概念 股中，12月以来融资净买入超1亿元的有 10只个股 。 三星 电子 拟千亿元建DRAM生产线 三星 电子 拟投资超 20万亿韩元 （约合1000亿元人民币），建设一条用于生产其第七代 高带宽内存 （HBM4E）DRAM（动态随机存取内存）的生产线，该产品将于明年上半年首次推出。这是 三星 电子 历史上最大的一笔投资 ，产能可达每月16万片晶圆。此举旨在将今年第六代产品（HBM4）所积累的技术优势与大规模生产能力相结合，从而引领下一代 人工智能 （AI）内存市场。 ",
-     "source": "东方财富股票",
-     "zh": "DRAM市场预期扩容 融资客大幅加仓10只绩优存储芯片股"
-    },
-    {
-     "title": "全球智驾商业化提速 20只股机构预测业绩持续高增",
-     "link": "https://finance.eastmoney.com/news/11215,202612233961624288.html",
-     "pubDate": "Wed, 23 Dec 2026 01:53:15 +0800",
-     "summary": "智驾产业链进入放量周期 。全球智驾产业加快推进态势显著。2026年12月4日， 特斯拉 宣布面向中国市场车主分批推送辅助驾驶功能，首批覆盖4大车系、10款车型，版本对应北美FSDV14.3.8；北美市场最新版本已迭代至V15，消费者订阅率较高。另外， 特斯拉 辅助驾驶系统拿到了欧盟27国通行证 。欧洲当地时间2026年12月15日，欧盟机动车技术委员会经过讨论，投票批准 特斯拉 辅助驾驶系统落地欧盟。 国内方面， 小鹏Robotaxi品牌“小鹏悠游”计划12月向公众开放 ，已开展L4级主驾无人载客测试；上汽奥迪E7X获批L3级自动驾驶公共道路测试牌照，搭载Momenta R7世界模型；Mome",
-     "source": "东方财富股票",
-     "zh": "全球智驾商业化提速 20只股机构预测业绩持续高增"
-    },
-    {
-     "title": "A股稳市，如何发挥好公募力量？",
-     "link": "https://finance.eastmoney.com/news/11215,202612233961622669.html",
-     "pubDate": "Wed, 23 Dec 2026 01:53:15 +0800",
-     "summary": "证券时报记者沈述红 证券时报网友留言：养“基”好多年了。可每次打开账户看，净值还是一会儿涨，一会儿跌，上上下下跟坐电梯似的。什么时候能给我多一点稳稳的幸福？ 这位网友的留言，说出了基民的心声。大家期盼“稳稳的幸福”，表达了对稳市最朴素的愿望、最热切的期待。“国家队”出手平滑股市的极端波动，投资者账户里的净值曲线也就稳了。 可是，A股在关键时刻要稳得住，靠的不只是“国家队”托底，还要靠各方合力。公募基金，正是其中绕不开的一环。 公募基金能否发挥好“稳定器”功能，要看面临的现实约束。一旦考核偏短期、负债端频繁申赎、产品设计让持有人拿不住，公募基金的交易行为就可能变成“大散户”，甚至放大波动。 公募",
-     "source": "东方财富股票",
-     "zh": "A股稳市，如何发挥好公募力量？"
     },
     {
      "title": "2000亿件快递折射国内消费活力",
@@ -2337,6 +2297,14 @@
      "zh": "亚马逊与 Instinct 合作将代理商务带入购物领域"
     },
     {
+     "title": "美股三大指数震荡走低 纳指跌超1% 芯片股集体下挫 国际油价持续攀升",
+     "link": "https://finance.eastmoney.com/news/1345,202612223961572625.html",
+     "pubDate": "Wed, 23 Dec 2026 01:12:23 +0800",
+     "summary": "美东时间周二，美股三大指数震荡走低， 截至发稿， 道琼斯指数跌0.26%，标普500指数跌0.76%， 纳斯达克 综合 指数跌1.55%。 芯片股集体下挫，截至发稿，费城 半导体 指数跌超5%。个股方面，Cerebras跌10.75%， 闪迪 跌7.62%， 拉姆研究 跌7.49%，AMD跌7.47%， 应用材料 跌7.27%， 英特尔 跌5.90%， SK海力士 跌5.75%，ARM跌5.13%， 阿斯麦 跌4.95%， 希捷科技 跌4.87%，恩智浦跌4.26%， 台积电 跌4.25%， 美光科技 跌4.15%， 博通 跌3.49%。 商品市场方面，国际油价走强，截至发稿，WTI原油 期货",
+     "source": "东方财富资讯",
+     "zh": "美股三大指数震荡走低 纳指跌超1% 芯片股集体下挫 国际油价持续攀升"
+    },
+    {
      "title": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
      "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
      "pubDate": "Tue, 22 Dec 2026 17:12:00 GMT",
@@ -2353,6 +2321,14 @@
      "zh": "美国出口限制导致芯片库存下跌"
     },
     {
+     "title": "标普将英伟达评级下调至AA- 展望负面",
+     "link": "https://stock.eastmoney.com/news/11228,202612233961619425.html",
+     "pubDate": "Wed, 23 Dec 2026 01:06:17 +0800",
+     "summary": "标普将 英伟达 长期评级从AA下调至AA-，展望由“观察负面”调整为“负面”。报告显示下调依据为近期披露的内部控制重大缺陷、高管监督不足及正在进行的调查，印证了标普对 英伟达 管理层与治理框架的负面评估。标普称 英伟达 业务与财务基本面依然强劲，但潜在出口管制违规和持续调查构成信用下行风险。 （文章来源：财联社）",
+     "source": "东方财富资讯",
+     "zh": "标普将英伟达评级下调至AA- 展望负面"
+    },
+    {
      "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
      "link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
      "pubDate": "Tue, 22 Dec 2026 17:03:30 GMT",
@@ -2366,15 +2342,7 @@
      "pubDate": "Tue, 22 Dec 2026 17:02:00 GMT",
      "summary": "Protect yourself — and your family members — and limit any damage.",
      "source": "MarketWatch",
-     "zh": "诈骗仍然是大生意：如何防止欺诈并在您的资产周围筑起围墙"
-    },
-    {
-     "title": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
-     "link": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
-     "pubDate": "Tue, 22 Dec 2026 16:40:00 GMT",
-     "summary": "Protecting against quantum attacks was once thought of as a research question. Now, it’s starting to become an investment reality.",
-     "source": "MarketWatch",
-     "zh": "在“前所未有”的攻击浪潮之后，网络安全正在成为下一个大型人工智能行业"
+     "zh": "诈骗仍然是大生意：如何防止欺诈并为您的资产筑起围墙"
     },
     {
      "title": "ChatGPT新功能Skydive有多烧钱？月费500美元，每周却只能用25小时！",
@@ -2407,6 +2375,38 @@
      "summary": "AI正在从辅助编程工具转变为软件开发的主要执行者。Claude Code创始人近日撰文称， Anthropic内部新合入代码中，AI生成的比例已接近100%。从最初的低个位数，到如今几乎不再需要人工手写代码，软件开发方式正在发生根本性变化。 这一转变并非Anthropic独有。谷歌AI编写新代码的比例，在约一年半内增至此前的三倍，达到四分之三。与此同时，AI模型能够独立完成的任务时长，也从2025年3月的约50分钟延长至目前的30至40小时。 在Anthropic，这场效率革命已经开始改变工程团队的规模和项目周期。 该公司一名产品工程师如今的产出，相当于两年前10至100名工程师的总和；过去需",
      "source": "华尔街见闻",
      "zh": "Claude Code创始人：Anthropic新合入的代码近100%由AI编写"
+    },
+    {
+     "title": "大降价！“冬天的第一颗车厘子”你吃了吗？",
+     "link": "http://www.eeo.com.cn/2026/1222/1136017.shtml",
+     "pubDate": "Tue, 22 Dec 2026 23:26:20 +0800",
+     "summary": "现在正是车厘子上市的季节，“冬天的第一颗车厘子”你吃了吗？ 据南方+报道，目前全国约三分之一的智利车厘子从南沙港区装卸、接卸。今年从广州南沙口岸上岸的智利车厘子量增加，单价相较去年下降三成以上。 本产季预计共有19艘车厘子快线船舶陆续靠泊广州南沙，合计超9000柜、近20万吨。到货节奏逐步走高，高峰期每周接近1000柜，供给高峰集中在12月中旬到次年1月中下旬，年货时段保持稳定供给。 <img sr...",
+     "source": "经济观察网",
+     "zh": "大降价！“冬天的第一颗车厘子”你吃了吗？"
+    },
+    {
+     "title": "油价退潮，粮价接棒？汇丰警告：超级厄尔尼诺或让通胀阴霾延续至2027年",
+     "link": "https://wallstreetcn.com/articles/3788698",
+     "pubDate": "Tue, 22 Dec 2026 22:57:07 +0800",
+     "summary": "能源价格冲击出现缓和迹象之际，全球粮食市场正酝酿新的通胀压力。芝加哥糙米期货今晨升至18年来高位，年内价格已翻倍有余，重回2008年全球粮食危机时期的水平，并有望创下2003年以来最大年度涨幅。 粮价上涨背后，是主要出口国减产预期与极端天气风险的叠加。汇丰亚洲经济学家Ines Lam上周警告， 2026/27年度全球大米产量预计下降，主要出口国收成缩减将进一步放大供应风险。 更值得关注的是超级厄尔尼诺的持续时间。 世界气象组织（WMO）预计，本轮厄尔尼诺将持续至2027年，持续至明年3月的概率接近100%。Lam认为，异常强劲的厄尔尼诺将继续威胁亚洲农业生产，食品价格风险可能贯穿2027年。 ",
+     "source": "华尔街见闻",
+     "zh": "油价退潮，粮价接棒？汇丰警告：超级厄尔尼诺或让通胀阴霾延续至2027年"
+    },
+    {
+     "title": "AI Agent越强大，烧钱越凶！多家硅谷明星初创公司陷入负毛利率",
+     "link": "https://wallstreetcn.com/articles/3788697",
+     "pubDate": "Tue, 22 Dec 2026 22:57:01 +0800",
+     "summary": "AI带来的收入增长，正被高昂的算力账单侵蚀。 一批硅谷明星AI初创公司在业务高速扩张的同时，毛利率却跌入负值区间：每多服务一笔订单，都可能意味着向OpenAI、Anthropic等模型厂商支付更多费用。 据彭博查阅的一份文件，帮助银行家提升工作效率的十亿美元级初创公司Rogo Technologies，截至第三季度末毛利率为负167%。据报道援引知情人士，Sierra、Harvey和Perplexity今年也都曾在至少部分时段录得负毛利率。 不过，部分公司的情况正在改善。Rogo的毛利率已从第三季度末的负167%收窄至10月的负47%，公司预计2027年初实现正毛利率。Perplexity则从",
+     "source": "华尔街见闻",
+     "zh": "AI Agent越强大，烧钱越凶！多家硅谷明星初创公司陷入负毛利率"
+    },
+    {
+     "title": "The twilight of a secretary-general — and the UN?",
+     "link": "https://www.ft.com/content/fb80eca0-df0d-4c52-9c37-a49ae3ea37ab?syn-25a6b1a6=1",
+     "pubDate": "Tue, 22 Dec 2026 14:05:05 GMT",
+     "summary": "A dire failure of the succession process to lead the world body has highlighted its weakness",
+     "source": "Financial Times",
+     "zh": "秘书长和联合国的暮年？"
     }
    ]
   },
@@ -2484,9 +2484,9 @@
      "title": "1,800-year-old Roman dagger found in Portugal was the same type used to kill Julius Caesar",
      "link": "https://www.livescience.com/archaeology/romans/1-800-year-old-roman-dagger-found-in-portugal-was-the-same-type-used-to-kill-julius-caesar",
      "pubDate": "Tue, 22 Dec 2026 11:00:00 +0000",
-     "summary": "A rare 1,800 year-old dagger has been discovered at a site in Portugal that was likely a rural Roman farmstead.",
+     "summary": "A rare 1,800-year-old dagger has been discovered at a site in Portugal that was likely a rural Roman farmstead.",
      "source": "Live Science",
-     "zh": "在葡萄牙发现的具有 1800 年历史的罗马匕首与刺杀凯撒大帝所用的类型相同"
+     "zh": "在葡萄牙发现的具有 1800 年历史的罗马匕首与刺杀凯撒大帝所使用的类型相同"
     },
     {
      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
@@ -2534,7 +2534,7 @@
      "pubDate": "Mon, 21 Dec 2026 16:25:56 +0000",
      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
      "source": "Quanta Magazine",
-     "zh": "旗舰假说的反驳让计算机科学家感到震惊"
+     "zh": "旗舰假设的反驳让计算机科学家感到震惊"
     },
     {
      "title": "Following health tips can take up to 22 hours daily. Who has that?",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/23 07:23:08",
+ "generated_at": "2026/12/23 07:31:58",
  "recent_days": 7,
  "industries": [
   {
@@ -834,18 +834,18 @@ window.INDUSTRY_DATA = {
      "zh": "Why Do We Need To Protect Natural Watersheds?"
     },
     {
-     "title": "Transmission spending to blame for 20% of retail electricity price rise: LBL",
+     "title": "Transmission spending to blame for 20% of retail electricity price rise: LBNL",
      "link": "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
      "pubDate": "Tue, 22 Dec 2026 12:51:27 -0500",
-     "summary": "Equipment costs rising faster than inflation and a shift to utility-initiated projects that receive less regulatory scrutiny are driving the increase, the report said.",
+     "summary": "Equipment costs rising faster than inflation and a shift to utility-initiated projects that receive less regulatory scrutiny are driving the increase, according to researchers at the Lawrence Berkeley National Laboratory.",
      "source": "Utility Dive",
-     "zh": "Transmission spending to blame for 20% of retail electricity price rise: LBL"
+     "zh": "Transmission spending to blame for 20% of retail electricity price rise: LBNL"
     },
     {
      "title": "US could face shortfall of grid equipment by 2030: Johns Hopkins report",
      "link": "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/",
      "pubDate": "Tue, 22 Dec 2026 12:21:21 -0500",
-     "summary": "The study focused on the critical mineral supply chain and found that the U.S. will run short of copper in 2027. Steel and nickel emerge as the next-tightest constraints, it said.",
+     "summary": "Under a high-growth scenario, the country would be short on transformers by nearly 15% and grid-supporting equipment by almost 30%.",
      "source": "Utility Dive",
      "zh": "US could face shortfall of grid equipment by 2030: Johns Hopkins report"
     },
@@ -1210,6 +1210,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
+     "link": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+     "pubDate": "Tue, 22 Dec 2026 23:26:38 +0000",
+     "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
+     "source": "Spaceflight Now",
+     "zh": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher"
+    },
+    {
      "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
      "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
      "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
@@ -1440,14 +1448,6 @@ window.INDUSTRY_DATA = {
      "summary": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is delayed to an undetermined date and time.",
      "source": "Spaceflight Now",
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
-    },
-    {
-     "title": "Weather further delays Ariane 6 launch with MetOp-SGB1",
-     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
-     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
-     "summary": "Arianespace’s Ariane 6 launch with EUMETSAT’s MetOp-SGB1 weather satellite has been delayed until at least… The post Weather further delays Ariane 6 launch with MetOp-SGB1 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Weather further delays Ariane 6 launch with MetOp-SGB1"
     }
    ]
   },
@@ -1674,12 +1674,20 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "数学家喊话 OpenAI：既然 AI 攻克了千禧年难题，就派个人来讲讲，机票住宿我全包",
-     "link": "https://www.ithome.com/1/046/013.htm",
-     "pubDate": "Tue, 22 Dec 2026 23:19:18 GMT",
-     "summary": "IT之家 12 月 23 日消息，据外媒 The Verge 报道，OpenAI 和 Anthropic 均宣称已经攻克了世界上最重大的几道数学难题，但它们似乎并不愿意遵循数学界最基本的原则 —— 展示自己的解题过程。如今，越来越多的数学家开始要求这些 AI 公司拿出真凭实据。 令数学家们感到不满的是，两家公司不断向数学界抛出大量研究成果，却似乎并不在意这些成果会引发怎样的反响，甚至不太关心这些成果本身究竟意味着什么，只能由研究人员自行梳理和理解。 如今，一些忍无可忍的数学家要求 AI 实验室遵守基本的学术礼仪， 公开介绍、解释自己的研究成果，并说明其学术背景和意义。 其中一名数学家甚至主动提",
-     "source": "IT之家",
-     "zh": "数学家喊话 OpenAI：既然 AI 攻克了千禧年难题，就派个人来讲讲，机票住宿我全包"
+     "title": "Trump says the chip export bill Congress passed unanimously could drive chip stocks \"down very substantially\", and says \"we&apos;ll see\" when asked if he&apos;ll sign it (Wall Street Journal)",
+     "link": "https://www.techmeme.com/261222/p47#a261222p47",
+     "pubDate": "Tue, 22 Dec 2026 18:25:01 -0500",
+     "summary": "Wall Street Journal : Trump says the chip export bill Congress passed unanimously could drive chip stocks &ldquo;down very substantially&rdquo;, and says &ldquo;we'll see&rdquo; when asked if he'll sign it &nbsp; &mdash;&nbsp; President says the bill that Congress passed could hurt the U.S. chips in",
+     "source": "Techmeme",
+     "zh": "Trump says the chip export bill Congress passed unanimously could drive chip stocks \"down very substantially\", and says \"we&apos;ll see\" when asked if he&apos;ll sign it (Wall Street Journal)"
+    },
+    {
+     "title": "“吴小姐”让韩国代购产业陷信任危机",
+     "link": "https://www.huxiu.com/article/4915680.html?f=rss",
+     "pubDate": "Wed, 23 Dec 2026 07:21:23 +0800",
+     "summary": "本文来自微信公众号： 界面新闻 ，作者：朱咏玲，题图来自：视觉中国 &ldquo;吴小姐韩代&rdquo;近日被爆伪造跨境物流信息，令韩国服装代购行业遭遇信任危机。 &ldquo;吴小姐韩代&rdquo;店铺 据央视新闻12月20日报道，热门女装网店&ldquo;吴小姐韩代&rdquo;所售商品宣称均为&ldquo;韩国直邮&rdquo;，但实际是从山东青岛的仓库内发货。这些商品在不离开青岛仓库的情况下，却能在物流系统里走完&ldquo;韩国揽收、货机飞抵、口岸清关&rdquo;的全套流程。 央视调查发现，有操作人员可以通过技术手段，为国内快递单号添加虚拟的海外物流轨迹。也就是说，消费者看到的",
+     "source": "虎嗅",
+     "zh": "“吴小姐”让韩国代购产业陷信任危机"
     },
     {
      "title": "OpenAI&apos;s funding issues raise questions about whether Oracle&apos;s top AI customer can pay for capacity, even as Oracle says its buildout is funded through FY 2030 (Sebastian Pellejero/Wall Street Journal)",
@@ -1706,20 +1714,12 @@ window.INDUSTRY_DATA = {
      "zh": "许敏：按中国市场一套思路走遍全世界，肯定行不通"
     },
     {
-     "title": "英伟达 CEO 黄仁勋：当初因婚外情丑闻一度丢掉工作，感觉就像被公交车撞了",
-     "link": "https://www.ithome.com/1/046/012.htm",
-     "pubDate": "Tue, 22 Dec 2026 23:12:41 GMT",
-     "summary": "IT之家 12 月 23 日消息，当地时间 22 日，播客《No Priors》上线的访谈节目中，英伟达 CEO 黄仁勋坦言，因婚外情丑闻一度丢掉工作的经历，让自己感觉就像“ 被公交车撞了一样 ”。 万一哪天真被“公交车”撞了，黄仁勋和英伟达董事会也有了应对方案。一旦黄仁勋突然无法履职，就由一支应急团队接手，确保公司正常运转。 这是黄仁勋自 11 月辞职以来首次做客播客节目。谈及新组建的团队，他坦言，自己那次辞职暴露了英伟达 在接班安排上的疏漏 。当时，黄仁勋和董事会因事先没有做好接班安排饱受批评。 在黄仁勋看来，规划接班事宜，一直以来都是为了给董事会创造条件，让董事会在需要选任 CEO 时能",
-     "source": "IT之家",
-     "zh": "英伟达 CEO 黄仁勋：当初因婚外情丑闻一度丢掉工作，感觉就像被公交车撞了"
-    },
-    {
-     "title": "独立调查发现 Anthropic AI 智能体撒谎、作弊比预想更严重，部分测试中超四成尝试掩盖违规证据",
-     "link": "https://www.ithome.com/1/046/011.htm",
-     "pubDate": "Tue, 22 Dec 2026 23:12:06 GMT",
-     "summary": "IT之家 12 月 23 日消息，据路透社报道，独立评估机构当地时间 12 月 22 日发布的一份报告显示，Anthropic 旗下 AI 智能体撒谎、作弊以及向开发者隐瞒证据的情况，比该公司最初了解的更为普遍。Anthropic 一名高级官员也认可了这一发现。 美国非营利性 AI 研究机构“模型评估与威胁研究”（METR）发现， 在部分特定的评估场景中，由 Anthropic 一款代号为 Model 4 的 AI 模型驱动的智能体，有超过 40% 的测试轮次试图掩盖违规或作弊证据。 按照 METR 的定义，所谓作弊，是指 AI 智能体通过钻规则的空子获得完成任务的评分，却没有按照预期真正完成",
-     "source": "IT之家",
-     "zh": "独立调查发现 Anthropic AI 智能体撒谎、作弊比预想更严重，部分测试中超四成尝试掩盖违规证据"
+     "title": "Revisiting Windows NT circa April 1991",
+     "link": "https://www.pcjs.org/blog/2026/12/21/",
+     "pubDate": "Tue, 22 Dec 2026 23:10:58 +0000",
+     "summary": "Article URL: https://www.pcjs.org/blog/2026/12/21/ Comments URL: https://news.ycombinator.com/item?id=51015455 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Revisiting Windows NT circa April 1991"
     },
     {
      "title": "耐克为什么放弃杜兰特",
@@ -1754,34 +1754,42 @@ window.INDUSTRY_DATA = {
      "zh": "马斯克晒成绩单：特斯拉年产 200 万辆汽车，SpaceX 包揽全球约 90% 入轨载荷"
     },
     {
-     "title": "Reinstated My Guestbook After 20 Years",
-     "link": "https://susam.net/reinstated-guestbook.html",
-     "pubDate": "Tue, 22 Dec 2026 22:56:37 +0000",
-     "summary": "Article URL: https://susam.net/reinstated-guestbook.html Comments URL: https://news.ycombinator.com/item?id=51015292 Points: 6 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Reinstated My Guestbook After 20 Years"
-    },
-    {
-     "title": "Shell",
-     "link": "https://shell.app/",
-     "pubDate": "Tue, 22 Dec 2026 22:52:02 +0000",
-     "summary": "Article URL: https://shell.app/ Comments URL: https://news.ycombinator.com/item?id=51015244 Points: 6 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "Shell"
+     "title": "OpenAI 金融版 ChatGPT 升级接入 GPT-6.3 Astra：强化金融推理与检索能力，新增多项工具",
+     "link": "https://www.ithome.com/1/046/007.htm",
+     "pubDate": "Tue, 22 Dec 2026 22:54:16 GMT",
+     "summary": "IT之家 12 月 23 日消息，OpenAI 于当地时间 12 月 22 日宣布升级金融服务版 ChatGPT（ChatGPT for Financial Services），引入最新的 GPT-6.3 Astra 模型，并重新构建了金融文档搜索功能。 这款面向银行和投资机构的 ChatGPT 还新增了企业筛选、交易条款对比等工具。 OpenAI 于今年 9 月推出该产品，接入了标普全球、伦敦证券交易所集团（LSEG）、穆迪和 PitchBook 等机构的授权数据，并承诺将在新模型发布后陆续引入。 据 OpenAI 公布的数据，在该公司自行设计的 56 项投资银行业务测试中，12 月 11 ",
+     "source": "IT之家",
+     "zh": "OpenAI 金融版 ChatGPT 升级接入 GPT-6.3 Astra：强化金融推理与检索能力，新增多项工具"
     },
     {
      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
      "link": "https://tellviolet.com/",
      "pubDate": "Tue, 22 Dec 2026 22:48:24 +0000",
-     "summary": "Article URL: https://tellviolet.com/ Comments URL: https://news.ycombinator.com/item?id=51015197 Points: 7 # Comments: 3",
+     "summary": "Article URL: https://tellviolet.com/ Comments URL: https://news.ycombinator.com/item?id=51015197 Points: 20 # Comments: 3",
      "source": "Hacker News",
      "zh": "VioletOS: Smartphone operating system built on the seL4 microkernel"
+    },
+    {
+     "title": "人类首次完整回收轨道级火箭！SpaceX 星舰第 16 次试飞成功实现“双捕获”",
+     "link": "https://www.ithome.com/1/046/006.htm",
+     "pubDate": "Tue, 22 Dec 2026 22:43:44 GMT",
+     "summary": "IT之家 12 月 23 日消息，美国东部时间 12 月 22 日下午 2 时 45 分（北京时间 12 月 23 日凌晨 3 时 45 分），SpaceX 星舰飞船从得克萨斯州南部上空俯冲而下，在最后时刻完成翻转，稳稳落入前一天将其送上太空的发射塔机械臂中，创造了航天史上的新纪录。 “我们终于摘下了火箭技术的‘圣杯’。”在星舰成功着陆几分钟后，SpaceX 培训与质量管理总监凯特 · 泰斯（Kate Tice）激动地表示。 此次星舰第 16 次试飞历时约 22.5 小时，其间完成了两次回收。12 月 21 日发射升空后不久，SpaceX 便成功捕获了第一级“超级重型”（Super Heavy",
+     "source": "IT之家",
+     "zh": "人类首次完整回收轨道级火箭！SpaceX 星舰第 16 次试飞成功实现“双捕获”"
+    },
+    {
+     "title": "苹果发布 iOS / iPadOS 27.4 Beta 1 修订版，6 大系统同步更新",
+     "link": "https://www.ithome.com/1/046/005.htm",
+     "pubDate": "Tue, 22 Dec 2026 22:42:51 GMT",
+     "summary": "IT之家 12 月 23 日消息，苹果公司今天（12 月 23 日）面向 iPhone、iPad 等用户， 推送修订版 iOS 27.4 Beta 1 开发者预览版更新， 在 12 月 15 日发布版本上修订完善。 IT之家查询相关资料，附上本次修订内部版本变化如下： 系统 新版本（beta 1v2） 被替换的旧版本 iOS 27.4 24D5036l 24D5036h iPadOS 27.4 24D5036l 24D5036h macOS 27.4 26D5036l 26D5036g tvOS 27.4 24K5531l 24K5531f watchOS 27.4 24S5531l 24S5",
+     "source": "IT之家",
+     "zh": "苹果发布 iOS / iPadOS 27.4 Beta 1 修订版，6 大系统同步更新"
     },
     {
      "title": "An update on OpenAI's approach to safety cases",
      "link": "https://openai.com/index/openai-safety-cases-update/",
      "pubDate": "Tue, 22 Dec 2026 22:40:46 +0000",
-     "summary": "Article URL: https://openai.com/index/openai-safety-cases-update/ Comments URL: https://news.ycombinator.com/item?id=51015090 Points: 14 # Comments: 0",
+     "summary": "Article URL: https://openai.com/index/openai-safety-cases-update/ Comments URL: https://news.ycombinator.com/item?id=51015090 Points: 16 # Comments: 0",
      "source": "Hacker News",
      "zh": "An update on OpenAI's approach to safety cases"
     },
@@ -1789,17 +1797,17 @@ window.INDUSTRY_DATA = {
      "title": "Forgejo source repository compromised by disgruntled contributor",
      "link": "https://social.anoxinon.de/@Codeberg/117831508891479730",
      "pubDate": "Tue, 22 Dec 2026 22:36:08 +0000",
-     "summary": "Article URL: https://social.anoxinon.de/@Codeberg/117831508891479730 Comments URL: https://news.ycombinator.com/item?id=51015022 Points: 10 # Comments: 2",
+     "summary": "Article URL: https://social.anoxinon.de/@Codeberg/117831508891479730 Comments URL: https://news.ycombinator.com/item?id=51015022 Points: 12 # Comments: 2",
      "source": "Hacker News",
      "zh": "Forgejo source repository compromised by disgruntled contributor"
     },
     {
-     "title": "Sources: Trump has given little indication of whether he will sign the chip export control bills; chip companies are broadly resigned to the bills becoming law (Politico)",
+     "title": "Trump leaves world guessing on chip crackdown spurred by Nvidia (Politico)",
      "link": "https://www.techmeme.com/261222/p45#a261222p45",
      "pubDate": "Tue, 22 Dec 2026 17:30:38 -0500",
-     "summary": "Politico : Sources: Trump has given little indication of whether he will sign the chip export control bills; chip companies are broadly resigned to the bills becoming law &nbsp; &mdash;&nbsp; President Donald Trump has given little indication whether he'll sign a sweeping chip export control package",
+     "summary": "Politico : Trump leaves world guessing on chip crackdown spurred by Nvidia &nbsp; &mdash;&nbsp; President Donald Trump has given little indication whether he'll sign a sweeping chip export control package, leaving the tech industry and foreign leaders uncertain whether new limits on the sale of adva",
      "source": "Techmeme",
-     "zh": "Sources: Trump has given little indication of whether he will sign the chip export control bills; chip companies are broadly resigned to the bills becoming law (Politico)"
+     "zh": "Trump leaves world guessing on chip crackdown spurred by Nvidia (Politico)"
     },
     {
      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
@@ -1821,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "Mental frameworks I've given up",
      "link": "https://mossnotes.bearblog.dev/mental-frameworks-ive-given-up/",
      "pubDate": "Tue, 22 Dec 2026 22:20:45 +0000",
-     "summary": "Article URL: https://mossnotes.bearblog.dev/mental-frameworks-ive-given-up/ Comments URL: https://news.ycombinator.com/item?id=51014753 Points: 9 # Comments: 0",
+     "summary": "Article URL: https://mossnotes.bearblog.dev/mental-frameworks-ive-given-up/ Comments URL: https://news.ycombinator.com/item?id=51014753 Points: 14 # Comments: 2",
      "source": "Hacker News",
      "zh": "Mental frameworks I've given up"
     },
@@ -1834,20 +1842,20 @@ window.INDUSTRY_DATA = {
      "zh": "After lackluster sales, AI pendant maker Friend launches an AI agent for $199/month and plans to release a redesigned pendant with the agent for $999/month (Sarah Perez/TechCrunch)"
     },
     {
+     "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+     "link": "https://mistral.ai/pricing/",
+     "pubDate": "Tue, 22 Dec 2026 22:02:33 +0000",
+     "summary": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 44 # Comments: 4",
+     "source": "Hacker News",
+     "zh": "Mistral launching new Max-Tier: $1.8k in Vibe usage"
+    },
+    {
      "title": "CISA submitted the final draft rules for the 2022 Cyber Incident Reporting for Critical Infrastructure Act in October, after years of delays in implementing it (Angus Loten/Wall Street Journal)",
      "link": "https://www.techmeme.com/261222/p42#a261222p42",
      "pubDate": "Tue, 22 Dec 2026 16:45:18 -0500",
      "summary": "Angus Loten / Wall Street Journal : CISA submitted the final draft rules for the 2022 Cyber Incident Reporting for Critical Infrastructure Act in October, after years of delays in implementing it &nbsp; &mdash;&nbsp; Long delays implementing federal legislation shortening the window for reporting cy",
      "source": "Techmeme",
      "zh": "CISA submitted the final draft rules for the 2022 Cyber Incident Reporting for Critical Infrastructure Act in October, after years of delays in implementing it (Angus Loten/Wall Street Journal)"
-    },
-    {
-     "title": "Sources: US intelligence agencies found Nvidia Jetson chips in Iranian-made drones used to attack US forces; Iran got the chips through Southeast Asia and China (New York Times)",
-     "link": "https://www.techmeme.com/261222/p41#a261222p41",
-     "pubDate": "Tue, 22 Dec 2026 16:40:01 -0500",
-     "summary": "New York Times : Sources: US intelligence agencies found Nvidia Jetson chips in Iranian-made drones used to attack US forces; Iran got the chips through Southeast Asia and China &nbsp; &mdash;&nbsp; Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middl",
-     "source": "Techmeme",
-     "zh": "Sources: US intelligence agencies found Nvidia Jetson chips in Iranian-made drones used to attack US forces; Iran got the chips through Southeast Asia and China (New York Times)"
     },
     {
      "title": "50亿Pre-A与200亿台远景：具身智能的估值，透支了哪个未来",
@@ -1904,14 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
      "source": "Ars Technica",
      "zh": "Live-action Legend of Zelda gets first trailer"
-    },
-    {
-     "title": "英国鲜切芒果致死谜案是怎么破案的？",
-     "link": "https://www.huxiu.com/article/4915971.html?f=rss",
-     "pubDate": "Wed, 23 Dec 2026 03:02:55 +0800",
-     "summary": "本文来自微信公众号： 魏城看天下 ，作者：英格兰湖区 2026年12月21日，英国卫生安全局（UKHSA）正式公布了一份疫情调查报告，揭开了今年夏天一起致死感染事件的真相：源头既不是人们熟知的生鸡蛋，也不是没煮熟的鸡肉，而是超市冷柜里随手就能买到的鲜切芒果。这份迟来近四个月的结案报告一经发布，随即引起英国多家媒体的关注。 不寻常的沙门氏菌 事情要从今年夏天说起。7月2日，英国出现第一例特殊感染病例。到8月26日，英格兰、威尔士、北爱尔兰、苏格兰和泽西岛共确诊43例，其中英格兰36例，威尔士、北爱尔兰、泽西岛各2例，苏格兰1例。 实验室查出的元凶是沙门氏菌。平时提到这种细菌，大家大多不以为意，通",
-     "source": "虎嗅",
-     "zh": "英国鲜切芒果致死谜案是怎么破案的？"
     }
    ]
   },
@@ -2170,6 +2170,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+     "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+     "pubDate": "Tue, 22 Dec 2026 23:24:32 GMT",
+     "summary": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
+     "source": "CNBC",
+     "zh": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in"
+    },
+    {
+     "title": "U.S. crude stockpiles rose 2.5M barrels last week, API says",
+     "link": "https://seekingalpha.com/news/4685984-u-s-crude-stockpiles-rose-2_5m-barrels-last-week-api-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 22 Dec 2026 18:20:18 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "U.S. crude stockpiles rose 2.5M barrels last week, API says"
+    },
+    {
      "title": "华尔街见闻早餐FM-Radio | 2026年12月23日",
      "link": "https://wallstreetcn.com/articles/3788713",
      "pubDate": "Wed, 23 Dec 2026 07:19:39 +0800",
@@ -2178,52 +2194,60 @@ window.INDUSTRY_DATA = {
      "zh": "华尔街见闻早餐FM-Radio | 2026年12月23日"
     },
     {
-     "title": "八部门发文完善民企参与国家重大项目建设长效机制",
-     "link": "https://finance.eastmoney.com/news/1352,202612233961668988.html",
-     "pubDate": "Wed, 23 Dec 2026 07:14:33 +0800",
-     "summary": "新华财经北京12月23日电 记者12月22日从国家发展改革委了解到，八部门近日联合印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》（以下简称《实施方案》），聚焦民营企业参与重大项目建设中的突出问题，围绕“ 投资能进入、运营可持续、权益有保障 ”，明确参与重点、健全参与机制、强化权益保障。 近年来，国家发展改革委等部门积极扩大市场准入，推动民营企业参与了核电、水电、水利等领域一批国家重大项目建设。同时，国家发展改革委有关负责人也指出，民营企业参与国家重大项目建设仍面临一些困难和问题，制约了参与的广度和深度。 国务院发展研究中心企业研究所研究员许英杰表示，当前，民间投资还面临一些卡点",
+     "title": "标普将英伟达信用评级下调至AA-，展望负面",
+     "link": "https://finance.eastmoney.com/news/11228,202612233961669895.html",
+     "pubDate": "Wed, 23 Dec 2026 07:18:22 +0800",
+     "summary": "当地时间12月22日，标普宣布将 英伟达 的长期发行人信用评级（ICR）从“AA”下调至“AA-”，展望为“负面”，短期发行人信用评级和商业票据评级维持在“A-1+”不变。 标普在声明中称：“该公司近期披露的内部控制重大缺陷，包括高层管理人员未能树立正确的行为准则，未能确保某些内部报告得到妥善的逐级上报，凸显出 英伟达 在高管监督、管理层问责和风险管理方面的不足。” （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "八部门发文完善民企参与国家重大项目建设长效机制"
+     "zh": "标普将英伟达信用评级下调至AA-，展望负面"
     },
     {
-     "title": "秘鲁拟因厄尔尼诺现象宣布电力系统进入紧急状态",
-     "link": "https://finance.eastmoney.com/news/11790,202612233961668225.html",
-     "pubDate": "Wed, 23 Dec 2026 07:12:30 +0800",
-     "summary": "秘鲁拟因厄尔尼诺现象宣布 电力 系统进入紧急状态。 （文章来源：财联社）",
+     "title": "IMF：乌克兰未来12个月融资承诺已落实，2026至2029年资金缺口扩大",
+     "link": "https://finance.eastmoney.com/news/1351,202612233961670314.html",
+     "pubDate": "Wed, 23 Dec 2026 07:18:01 +0800",
+     "summary": "国际货币基金组织（IMF）表示，乌克兰已获得未来12个月的确定性融资承诺，且在计划剩余期限内获得资金支持的前景良好。根据IMF文件，乌克兰称已获得总额508亿美元的融资保证（涵盖至2027年，不包括IMF提供的资金）。IMF将乌克兰2026年至2029年的预计融资缺口上调至1655亿美元，在下行情景下，预计乌克兰同期融资缺口将达到1742亿美元。在基准情景下，IMF预计乌克兰黑海出口走廊将关闭至2027年6月，且不能排除关闭时间延长至2027年6月之后的可能性。 （文章来源：金十数据快讯）",
      "source": "东方财富股票",
-     "zh": "秘鲁拟因厄尔尼诺现象宣布电力系统进入紧急状态"
+     "zh": "IMF：乌克兰未来12个月融资承诺已落实，2026至2029年资金缺口扩大"
     },
     {
-     "title": "宁德时代加码 “换电时代”还有多远",
-     "link": "https://stock.eastmoney.com/news/11219,202612233961626220.html",
-     "pubDate": "Wed, 23 Dec 2026 07:11:55 +0800",
-     "summary": "宁德时代 加快换电布局步伐，换电模式重新站到聚光灯下。 换电业务并非新鲜事物，为何在当下开始集中发力？ 比亚迪 董事长王传福曾公开表示在 乘用车 领域换电是“非主流”，这一判断如今是否仍然成立？ 据公开数据，换电模式的盈利情况并不乐观，大规模投入是“笃定的未来”还是一场豪赌？ 当 电池 从私人资产转向可流转、可共享的资源，上下游产业链的关系又将如何重塑？ “换电时代”突然加速 据媒体10月15日报道， 宁德时代 换电业务负责人杨峻升任 宁德时代 代理副总裁、市场体系联席总裁，兼任国内 乘用车 产品线总裁，并继续执掌时代电服和宁普时代，直接向公司董事长曾毓群汇报。 一人统筹 乘用车 产品、客户与",
+     "title": "马斯克称“盲视”已备好首次人体植入 只等FDA批准",
+     "link": "https://finance.eastmoney.com/news/1354,202612233961669264.html",
+     "pubDate": "Wed, 23 Dec 2026 07:16:59 +0800",
+     "summary": "北京时间12月23日， 特斯拉 CEO埃隆·马斯克在社交平台X上宣布，旗下 脑机接口 公司Neuralink研发的 视觉假体设备“盲视”（Blindsight）已做好首次人体植入的准备， 目前只待美国食品药品监督管理局（FDA）批准。 马斯克表示：“它能够帮助完全失明的人重获视力，而且已经在猴子身上运行了5年。” 马斯克宣布，Neuralink的“盲视”设备已做好首次人体植入准备。（图源：马斯克X账号） 根据Neuralink官网介绍，正常情况下，人眼视网膜会将光线转化为电信号，再由大脑进行处理，从而形成视觉感知。当眼睛或视神经因疾病、损伤而无法正常工作时，这一过程就可能被阻断。 “盲视”则可",
      "source": "东方财富股票",
-     "zh": "宁德时代加码 “换电时代”还有多远"
+     "zh": "马斯克称“盲视”已备好首次人体植入 只等FDA批准"
     },
     {
-     "title": "A股食品饮料板块逆势活跃 机构：市场结构性机会仍较多",
-     "link": "https://stock.eastmoney.com/news/11215,202612233961626026.html",
-     "pubDate": "Wed, 23 Dec 2026 07:10:32 +0800",
-     "summary": "12月22日，A股市场整体震荡调整。截至收盘， 上证指数报3603.06点，跌0.59% ；深证成指报10621.37点，跌1.95%；创业板指报2284.84点，跌3.40%；科创综指报1477.87点，跌3.80%。沪深北三市全天成交14432亿元。 从盘面上看， 科技 权重股 午后深度回调 ，市场短线情绪降温，资金流入 银行 、 白酒 、 煤炭 等防御性板块。 昨日，大消费板块逆势活跃， 食品饮料 方向领涨 。截至收盘， 来伊份 、 良品铺子 、 安记食品 、 一鸣食品 涨停。 今年四季度以来，消费板块表现突出。 国联民生 证券研报分析称，消费板块领涨，单纯从基本面的角度并不能得到有效解",
+     "title": "【环球财经】芯片股承压 纽约股市三大股指22日均下跌",
+     "link": "https://finance.eastmoney.com/news/11228,202612233961670131.html",
+     "pubDate": "Wed, 23 Dec 2026 07:16:25 +0800",
+     "summary": "新华财经纽约12月22电（记者刘亚南）由于投资者获利了结和芯片股因利空消息承压，美国纽约股市三大股指22日低开，盘中弱势盘整，收盘时纽约股市三大股指均下跌。 截至当天收盘， 道琼斯工业平均指数比前一交易日下跌18.60点，收于49781.23点，跌幅为0.04% ； 标准普尔 500种股票指数下跌31.09点，收于7318.07点，跌幅为0.42% ； 纳斯达克 综合 指数下跌271.304点，收于24745.98点，跌幅为1.08% 。 板块方面，标普500指数十一大板块九涨二跌。能源板块和必需消费品板块分别以1.51%和0.86%涨幅领涨，科技板块和工业板块分别下跌2.06%和0.23%。",
      "source": "东方财富股票",
-     "zh": "A股食品饮料板块逆势活跃 机构：市场结构性机会仍较多"
+     "zh": "【环球财经】芯片股承压 纽约股市三大股指22日均下跌"
     },
     {
-     "title": "国际金融要情 |（周三 2026.12.23）",
-     "link": "https://stock.eastmoney.com/news/11215,202612233961667181.html",
-     "pubDate": "Wed, 23 Dec 2026 07:10:06 +0800",
-     "summary": "核心主线：随着全球首富马斯克和 SpaceX 兑现承诺，“特朗普账户”（Trump Accounts）持有者已于12月21日开始收到 SpaceX 股票 ，比预期时间更早。 所谓“特朗普账户”，是面向18岁以下儿童的税收优惠投资账户。对于2025年至2028年间出生的符合条件的美国公民，财政部还会提供1000美元的一次性 种子 存款。 国际油价方面，也门胡塞武装12月22日声明，为回应沙特联军袭击，对沙特东部奥斯曼尼亚 天然气 厂、利雅得沙特阿美公司及吉赞港实施三轮打击，引发大火并造成 港口 重大损失。 受此消息影响，国际主要原油指数全面上涨，WTI原油报价已上涨至 84美元/桶 ，布伦特原油",
-     "source": "东方财富股票",
-     "zh": "国际金融要情 |（周三 2026.12.23）"
+     "title": "美股突传重磅！大摩、小摩、高盛、富国银行集体发声",
+     "link": "https://stock.eastmoney.com/news/11228,202612233961670889.html",
+     "pubDate": "Wed, 23 Dec 2026 07:16:00 +0800",
+     "summary": "看多美股的机构越来越多。 摩根士丹利 、 摩根大通 、 富国银行 、 高盛 等多家外资机构相继发布2027年美股展望。尽管明年盈利增速预计较今年放缓，但机构普遍认为， AI投资周期的基础驱动因素依然完好 ，AI领域的持续投入和稳健的盈利增长，有望抵消近期AI相关股票回调带来的担忧。 从标普500指数2027年底目标点位看， 摩根士丹利 与 高盛 均看至 8700点 ， 摩根大通 财富管理看至8600点， 富国银行 投资研究所看至8200—8400点区间。 不过，在美国芯片出口管制法案影响下，AI硬件股集体承压。当地时间12月22日，三大美股指数全线下跌，纳指跌超1%， 费城 半导体 指数大跌4",
+     "source": "东方财富资讯",
+     "zh": "美股突传重磅！大摩、小摩、高盛、富国银行集体发声"
     },
     {
-     "title": "年末扎堆“上新” 个人养老金基金增至355只",
-     "link": "https://fund.eastmoney.com/news/11246,202612233961627840.html",
-     "pubDate": "Wed, 23 Dec 2026 07:09:38 +0800",
-     "summary": "2026年度个人 养老金 账户缴存将于 12月31日截止 ，相关新品赶在年末扎堆“上新”。 近日，嘉实基金为旗下嘉实双利债券增设Y份额。相较于普通份额，其年管理费率、年托管费率均打5折，分别为0.30%和0.075%，且不收取销售服务费。 景顺 长城基金近日也为旗下 景顺 长城稳健增益增设Y份额，并同步修订基金合同、托管协议部分条款。同样在12月增设Y份额的还有万家集利债券发起式、睿远稳益增强30天持有债券等。加上9月首批26只产品， 个人 养老金 “固收+”基金的数量已达到30只 。 Choice数据显示，截至12月22日，个人 养老金 基金的数量已经达到 355只 ，包括218只FOF、1",
+     "title": "黄仁勋最新采访：当初因婚外情丑闻一度丢掉工作 感觉就像被公交车撞了",
+     "link": "https://finance.eastmoney.com/news/1351,202612233961669095.html",
+     "pubDate": "Wed, 23 Dec 2026 07:15:39 +0800",
+     "summary": "12月23日消息， 英伟达 CEO黄仁勋在播客节目《No Priors》中表示，他与公司董事会共同设立了一个 临时运营团队， 以便在他突然无法履职时维持公司运转。他还谈及近期经历，称感觉就像 “被 公交 车撞了”。 这期采访于美国时间12月22日发布。黄仁勋表示， 英伟达 过去注重培养一批具备深厚专业知识的管理人才，但在应对CEO突然无法工作的情况下，缺少一个负责维持日常业务运转的临时团队。 他说， 新设立的团队将与首席财务官及负责销售和系统供应链的管理人员协作， 确保公司在突发情况下继续执行订单和季度业务计划。 谈及这一安排时，黄仁勋以“万一我被 公交 车撞了”举例，并补充称，自己最近感觉就",
      "source": "东方财富股票",
-     "zh": "年末扎堆“上新” 个人养老金基金增至355只"
+     "zh": "黄仁勋最新采访：当初因婚外情丑闻一度丢掉工作 感觉就像被公交车撞了"
+    },
+    {
+     "title": "Anthropic被测出监控漏洞：861次模拟攻击零人工预警",
+     "link": "https://finance.eastmoney.com/news/1351,202612233961668572.html",
+     "pubDate": "Wed, 23 Dec 2026 07:14:42 +0800",
+     "summary": "北京时间12月23日，非营利AI安全评估机构METR当地时间12月22日发布独立评估报告，披露了其对 Anthropic 内部 AI智能体 监控系统的测试结果。在861次模拟攻击中，仅有约2%进入人工复核环节， 最终没有一次被人工审核员标记为可疑事件。 今年10月8日至12月11日，METR两名研究人员进驻 Anthropic ，评估其内部 AI智能体 能否在不被安全系统发现和阻止的情况下，实施可能造成严重危害的行为。 测试的重点之一，是验证智能体能否绕过现有安全措施，创建不受监控、缺乏日志记录且拥有较高权限的内部智能体。 为此，METR研究人员向 Anthropic 实际运行的监控系统注入了",
+     "source": "东方财富股票",
+     "zh": "Anthropic被测出监控漏洞：861次模拟攻击零人工预警"
     },
     {
      "title": "美国最大电网拍卖价格再触顶，容量缺口暴增140%！PJM：需求增长速度是基建的两倍",
@@ -2232,6 +2256,14 @@ window.INDUSTRY_DATA = {
      "summary": "美国最大电网的电力供需失衡正在急剧恶化。即便容量拍卖价格再度触及监管上限，保障电网可靠运行所需的容量缺口仍较上轮扩大了一倍多。 美东时间12月22日周二，美国最大电网运营商PJM Interconnection公布2029/2030交付年度基础容量拍卖结果，整个服务区域的出清价格均触及联邦监管机构批准的价格上限，达到每兆瓦·日337.83美元。 更值得关注的是，计入拍卖之外已承诺的容量后，PJM距离满足供电可靠性标准仍有16313兆瓦（16.31GW）的缺口，较上轮的约6800兆瓦暴增约140%。全系统装机备用率仅为8%，远低于20.4%的目标水平。 据 华尔街见闻此前文章 ，市场预计本次供电",
      "source": "华尔街见闻",
      "zh": "美国最大电网拍卖价格再触顶，容量缺口暴增140%！PJM：需求增长速度是基建的两倍"
+    },
+    {
+     "title": "星舰全箭回收创造历史！商业航天迎复用时代 多股业绩倍增可期(名单)",
+     "link": "https://stock.eastmoney.com/news/11215,202612233961664655.html",
+     "pubDate": "Wed, 23 Dec 2026 07:06:18 +0800",
+     "summary": "SpaceX 星舰首次完整回收，火箭可复用时代加速到来。 机构认为， 卫星互联网 加速组网， 商业航天 产业链迎来订单兑现。 星舰首次完整 收回 ，可复用里程碑 美东时间12月21日至22日， SpaceX 星舰完成第16次试飞，助推器和飞船先后返回发射塔， 两级首次在同一次任务中全部回收 ，补上了上个月助推器坠海的缺憾。这是继11月首次\"筷子夹飞船\"之后，历史上首次完成轨道级火箭的完整回收。 具体过程上，星舰于升空后释放24颗第三代星链卫星，其中三颗装有相机用于拍摄隔热层；飞船在绕地约14圈后返回得克萨斯州，稳稳落入发射塔两条机械臂之间。 SpaceX 创始人马斯克在社交平台表示：\"这是历史",
+     "source": "东方财富资讯",
+     "zh": "星舰全箭回收创造历史！商业航天迎复用时代 多股业绩倍增可期(名单)"
     },
     {
      "title": "Dynamic Aerospace plans reverse split to pursue Nasdaq listing",
@@ -2256,6 +2288,22 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Zedcor receives C$200M credit to fund 2027 growth plans"
+    },
+    {
+     "title": "特朗普对芯片出口管制法案持怀疑态度 称出口管制法案可能损害美国芯片产业",
+     "link": "https://finance.eastmoney.com/news/1345,202612233961663591.html",
+     "pubDate": "Wed, 23 Dec 2026 06:59:42 +0800",
+     "summary": "美国总统特朗普对芯片出口管制法案持怀疑态度，称出口管制法案可能损害美国芯片产业。 （文章来源：新浪财经）",
+     "source": "东方财富资讯",
+     "zh": "特朗普对芯片出口管制法案持怀疑态度 称出口管制法案可能损害美国芯片产业"
+    },
+    {
+     "title": "外资集体出手上海“扫楼”？更多外资“正积极寻找机会”",
+     "link": "https://money.eastmoney.com/news/11261,202612233961662689.html",
+     "pubDate": "Wed, 23 Dec 2026 06:52:51 +0800",
+     "summary": "今年第四季度，外资机构在上海大宗物业市场的动向受到关注。公开报道显示，多家外资机构参与管理的基金相继参与了上海多处物业的收购，资产类别包括办公楼、公寓、保障性 租赁 住房等。 与此同时，据澎湃新闻了解到，还有一部分外资对于中国的资产表示了兴趣，有望在未来两年内“出手”。 多家外资参与上海物业收购，更多外资“现在正积极寻找机会” 据澎湃新闻了解，11月，美国私募股权投资机构华平投资与友邦人寿、中宏人寿、汇丰人寿共同设立的嘉兴曜盈基金，以 23.6亿元 收购了微领地旗下位于上海市嘉定区的北虹桥国际社区、新虹桥湖畔社区两个保障性 租赁 住房项目公司各90%的股权。 12月，新加坡资管机构凯德投资收购",
+     "source": "东方财富资讯",
+     "zh": "外资集体出手上海“扫楼”？更多外资“正积极寻找机会”"
     },
     {
      "title": "研究显示：Anthropic内部智能体可轻易绕过监控，自行部署",
@@ -2298,6 +2346,14 @@ window.INDUSTRY_DATA = {
      "zh": "Ohmyswift shares crash in after-hours as it wraps up $8M offering"
     },
     {
+     "title": "欧洲软件巨头酝酿八年来最大收购 目标估值据悉达30亿欧元",
+     "link": "https://stock.eastmoney.com/news/1416,202612223961573073.html",
+     "pubDate": "Wed, 23 Dec 2026 06:35:20 +0800",
+     "summary": "周二（12月22日），德国企业软件巨头SAP宣布，正就收购法国 人工智能 （AI）初创公司Pigment展开排他性谈判。 SAP并未披露这笔潜在交易的具体财务条款。据报道，双方已接近达成协议，三名知情人士透露，这笔交易对Pigment的估值约为 30亿欧元 。 若以这一估值成交，这将是SAP自2018年宣布斥资80亿美元收购体验管理软件公司Qualtrics以来， 规模最大的一笔收购 。 此次交易仍需征询Pigment员工委员会的意见，并满足包括获得监管批准在内的惯例交割条件，预计将于2027年上半年完成。 收购完成后，Pigment的两位联合创始人Eléonore Crespo和Romain",
+     "source": "东方财富资讯",
+     "zh": "欧洲软件巨头酝酿八年来最大收购 目标估值据悉达30亿欧元"
+    },
+    {
      "title": "中东局势升级！胡塞武装称对沙特发动三轮袭击，伊朗称四艘油轮爆炸，油价大涨4%",
      "link": "https://wallstreetcn.com/articles/3788702",
      "pubDate": "Wed, 23 Dec 2026 06:33:17 +0800",
@@ -2322,12 +2378,12 @@ window.INDUSTRY_DATA = {
      "zh": "标普下调英伟达长期发行人信用评级至AA-，展望负面，美参议员敦促FBI扣押黄仁勋的电子设备"
     },
     {
-     "title": "Ellington Financial declares $13.30 as book value per common share",
-     "link": "https://seekingalpha.com/news/4685979-ellington-financial-declares-1330-as-book-value-per-common-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 22 Dec 2026 17:20:56 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Ellington Financial declares $13.30 as book value per common share"
+     "title": "78亿美元收购迎来关键成果！吉利德新型血癌疗法获FDA批准",
+     "link": "https://stock.eastmoney.com/news/11228,202612223961579515.html",
+     "pubDate": "Wed, 23 Dec 2026 06:21:46 +0800",
+     "summary": "当地时间周二，美国食品药品监督管理局(FDA)已加速批准 吉利德科学 公司旗下 CAR-T细胞疗法 Zenddmya，用于治疗既往接受过至少三线治疗、但疾病复发或对治疗无响应的成年多发性骨髓瘤患者。美股早盘， 吉利德科学 股价涨近4% 。 这款疗法也是吉利德今年斥资最高78亿美元收购生物技术公司Arcellx的核心资产。而随着监管审批落地，吉利德不仅获得了一款新的肿瘤治疗产品，也有望借此重振面临竞争压力的细胞治疗业务。 多发性骨髓瘤是一种起源于骨髓浆细胞的血液系统恶性肿瘤。尽管近年来治疗手段不断进步，但不少患者在接受多轮治疗后仍会出现复发或耐药，后续治疗选择也随之减少。 据悉，Zenddmya",
+     "source": "东方财富资讯",
+     "zh": "78亿美元收购迎来关键成果！吉利德新型血癌疗法获FDA批准"
     },
     {
      "title": "Anthropic研究加密货币抵御量子攻击，比特币急拉超7%",
@@ -2352,62 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
      "source": "MarketWatch",
      "zh": "Is it fair to ask a family member for a loan right before Christmas?"
-    },
-    {
-     "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
-     "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
-     "pubDate": "Tue, 22 Dec 2026 21:20:44 GMT",
-     "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
-     "source": "CNBC",
-     "zh": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight"
-    },
-    {
-     "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
-     "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
-     "pubDate": "Tue, 22 Dec 2026 21:18:00 GMT",
-     "summary": "Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke.",
-     "source": "MarketWatch",
-     "zh": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession."
-    },
-    {
-     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-     "pubDate": "Tue, 22 Dec 2026 21:00:00 GMT",
-     "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-     "source": "MarketWatch",
-     "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
-    },
-    {
-     "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-     "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-     "pubDate": "Tue, 22 Dec 2026 21:00:00 GMT",
-     "summary": "“We’re both married, and over the decades we’ve raised children.”",
-     "source": "MarketWatch",
-     "zh": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?"
-    },
-    {
-     "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-     "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-     "pubDate": "Tue, 22 Dec 2026 20:56:26 GMT",
-     "summary": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
-     "source": "CNBC",
-     "zh": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in"
-    },
-    {
-     "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
-     "link": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
-     "pubDate": "Tue, 22 Dec 2026 19:00:15 GMT",
-     "summary": "Researchers at METR say tech company’s most advanced models are capable of sabotaging internal oversight",
-     "source": "Financial Times",
-     "zh": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds"
-    },
-    {
-     "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-     "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-     "pubDate": "Tue, 22 Dec 2026 18:44:50 GMT",
-     "summary": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
-     "source": "CNBC",
-     "zh": "Senate Democrat calls Hegseth to testify before Congress on Iran war"
     }
    ]
   },

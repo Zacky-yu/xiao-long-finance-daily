@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/22 09:49:49",
+ "generated_at": "2026/12/22 09:54:28",
  "recent_days": 7,
  "industries": [
   {
@@ -319,7 +319,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 23:00:00 +0000",
      "summary": "Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Pus",
      "source": "EE Times",
-     "zh": "随着跨境推动遇到关税阻力，美国-加拿大半导体走廊增加了成员"
+     "zh": "随着跨境推动遇到关税阻力，美加半导体走廊增加成员"
     },
     {
      "title": "TekSiC closes SEK11m follow-on investment, after SEK16m first round",
@@ -639,7 +639,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 23:02:44 +0000",
      "summary": "Tesla (TSLA) is facing a new wrongful-death lawsuit over a fatal “Autopilot” crash. The widow of Dr. Syed Imam, an Illinois physician, says his 2025 Model 3 didn’t stop for a semi truck crossing a rural highway and hit its trailer. It’s the same type of crash that killed Tesla drivers in 2016 and 20",
      "source": "Electrek",
-     "zh": "特斯拉起诉医生在“自动驾驶”事故中与交叉半车道相撞"
+     "zh": "特斯拉起诉医生在“自动驾驶”与交叉半挂车相撞事故中死亡"
     },
     {
      "title": "Kia takes its electric hatch to the dark side with the new Black Edition",
@@ -783,7 +783,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 21:03:48 +0000",
      "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
      "source": "TechCrunch Transport",
-     "zh": "大众汽车分拆公司 Scout Motors 将为美国市场生产越野奥迪"
+     "zh": "大众分拆公司 Scout Motors 将为美国市场生产越野奥迪"
     },
     {
      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
@@ -1247,7 +1247,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 18:03:40 +0000",
      "summary": "The results of a study through which researchers created maps of gene activity across the adult limbs of axolotls and mice indicate that the two species may share more of the molecular instructions for building and organizing limbs than their very different regenerative abilities might suggest. The ",
      "source": "GEN",
-     "zh": "老鼠与蝾螈有一些共同的肢体再生基因"
+     "zh": "小鼠与蝾螈共享一些用于再生肢体的基因"
     }
    ]
   },
@@ -1391,7 +1391,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
      "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "随着 Booster 24 完成 39A 的首次油箱测试，Starship Flight 16 二人组移至 2 号基地"
+     "zh": "随着 Booster 24 完成 39A 的首次油箱测试，Starship Flight 16 二人组移至 Pad 2"
     },
     {
      "title": "SpaceX launches Amazon Leo satellites from Florida",
@@ -1471,7 +1471,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
      "summary": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared ",
      "source": "SpaceNews",
-     "zh": "与 Rei Goffer 一起利用空间来修正天气预报"
+     "zh": "与 Rei Goffer 一起使用空间来修正天气预报"
     },
     {
      "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
@@ -1671,7 +1671,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 17:59:54 +0530",
      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install coun",
      "source": "The Hacker News",
-     "zh": "近 5,000 个虚假 AI 代理技能淹没了 Skills.sh 排名，以传播 Windows 信息窃取者"
+     "zh": "近 5,000 个虚假 AI 代理技能淹没了 Skills.sh 排名以传播 Windows 信息窃取者"
     },
     {
      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
@@ -1722,12 +1722,44 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "丰台，终于还是认怂了？",
-     "link": "https://www.huxiu.com/article/4915600.html?f=rss",
-     "pubDate": "Tue, 22 Dec 2026 09:39:40 +0800",
-     "summary": "本文来自微信公众号： 买房90后 ，作者：屋顶上的十万 12月2日，建发23.3亿元底价拿下新宫北区地块， 当天就出了总平图，连规划、施工许可等四项手续也一起办了。 速度很快。更值得看的是，它准备把什么房子更快地送到市场上。 媒体据图测算，新项目可能出现约97㎡的起步户型。 正式产品面积还要等公布，但这个下探的信号，已经值得放回新宫过去几年的卖房经历里看。 做过观宸的建发，手上有一份比问卷更实在的反馈： 前面的房子，哪些签了，哪些还没签（哪些好卖，哪些流速慢）。 所以把面积做小，到底算不算认怂？ 01 2025年3月，观宸一期开盘。一期479套已网签439套，累计网签比例91.6%；二期395",
+     "title": "拆穿“个人助理”的想象，Personal Agent 真正的战场在哪？｜AI 100闭门会",
+     "link": "https://www.huxiu.com/article/4915184.html?f=rss",
+     "pubDate": "Tue, 22 Dec 2026 09:50:03 +0800",
+     "summary": "2026 年下半年，Personal Agent 成了全球科技圈最烫手的风口。 海外，Meta 推出消费级个人助理 Muse 并顺势配上了挂坠硬件，OpenAI 紧跟着端出 Dots，给每个用户在云端配了一台 24 小时不关机的专属虚拟机；国内，字节在 11 月底火速公测主打长期记忆、甚至能代打电话的&ldquo;小豆&rdquo;，阿里、腾讯也纷纷推新赶考。水面之下，开源社区的个人助理项目频频破万 Star，大批创业公司一头扎进垂类工作流、端侧盒子和随身硬件。 所有人都冲着一个极度性感的画面而来：装上一个懂你的&ldquo;个人助理&rdquo;，关掉对话框，让它替你打理生活和工作里的一切琐",
      "source": "虎嗅",
-     "zh": "丰台，终于还是认怂了？"
+     "zh": "拆穿“个人助理”的想象，Personal Agent 真正的战场在哪？｜AI 100闭门会"
+    },
+    {
+     "title": "海和药物二闯IPO：旧题未解",
+     "link": "https://www.huxiu.com/article/4915602.html?f=rss",
+     "pubDate": "Tue, 22 Dec 2026 09:42:32 +0800",
+     "summary": "本文来自微信公众号： 万点研究 ，作者：张利，编辑：程默默 导语：海和如何能把药卖成生意。 2026年7月，海和药物完成董事会换届。创始人丁健不再担任公司职务，也没有保留董事席位，但仍是实际控制人及第一大股东。 因为争议，人退一步。 十五年前，丁健创办海和药物；十五年后，这家公司第二次走到科创板门口。彼时海和8款在研化合物中7款来自授权引进或合作研发，唯一自主发现的一款还在临床前，上市委追问的是：公司对引进或合作的产品是否做过实质性改进，是否对合作方构成技术依赖。今天，海和有了上市产品、有了收入，也有一款药在日本获批。监管的追问从管线来源落到了销售收入：药能不能持续卖，卖完还能不能留下钱。 曾",
+     "source": "虎嗅",
+     "zh": "海和药物二闯IPO：旧题未解"
+    },
+    {
+     "title": "钱在北京到底认啥？",
+     "link": "https://www.huxiu.com/article/4915604.html?f=rss",
+     "pubDate": "Tue, 22 Dec 2026 09:42:15 +0800",
+     "summary": "本文来自微信公众号： 买房90后 ，作者：屋顶上的十万 这周感觉全北京的购买力都集中爆发在昌平了。 东小口观玺跟收割机似的库库签，本月网签530，妥妥销冠预定了。 其他最高也就314，观玺甩第二名一百多…… 要知道观玺比西边的龙樾海序网签均价还贵了5581/平！ 但是观玺还是卖的一骑绝尘，基本撑起了北京10月新房的半壁江山，剩下一半还是因为现在只到11月12号。 不过如果你看过之后觉得北京的购买力都在昌平，那就大错特错了。 因为同样在昌平，马池口的新盘，两万六，全昌平最便宜的那一档，网签停在个位数。 所以真正该问的，不是「北京还有没有购买力」，是「钱到底认什么」。 01 有心人可以盘点下，今年",
+     "source": "虎嗅",
+     "zh": "钱在北京到底认啥？"
+    },
+    {
+     "title": "为什么说商业最值得探索的价值，是在买卖交易之外？",
+     "link": "https://www.huxiu.com/article/4915605.html?f=rss",
+     "pubDate": "Tue, 22 Dec 2026 09:41:19 +0800",
+     "summary": "本文来自微信公众号： RET睿意德 ，作者：这里是 2024年8月，美国佐治亚州的The Forum Peachtree Corners启用了一座新的公共广场。这座2002年开业的开放式购物中心，在新一轮改造中将部分原本方便顾客购物的停车空间，变成了供人们休息、交往和消磨时间的场所。草坪、演出舞台、户外屏幕和休闲座席相继出现，2025年1月，与北广场相连的Politan Row美食大厅也正式开业。 对于一个诞生于汽车文明的商业项目而言，这一变化颇有意味。它的空间价值不再仅仅取决于消费者从停车场抵达商店需要多长时间，更取决于能否让人们放慢脚步、延长停留，甚至在没有购物计划时，也愿意主动来到这里。",
+     "source": "虎嗅",
+     "zh": "为什么说商业最值得探索的价值，是在买卖交易之外？"
+    },
+    {
+     "title": "OpenAI GPT-Ada 新模型击溃英伟达软件护城河，优化旧显卡帮 Kimi 省钱 7200 万美元",
+     "link": "https://www.ithome.com/1/045/470.htm",
+     "pubDate": "Tue, 22 Dec 2026 01:39:34 GMT",
+     "summary": "小睡一觉，AI 就把进化的进度条干爆了。 刚刚，OpenAI 全新模型 GPT-Ada 正式亮相。 写底层内核，它靠软件优化跨代抹平硬件差距，把 1 亿美元的 GPU 算力账单砍到 2800 万美元； 搞芯片设计，它从零手搓出 64 位乱序执行 RISC-V 核心，成功点亮并跑通 Linux，吞吐量干到参考核心的 5 倍； 做系统工程，1 个人类工程师只敲了 2000 多个词，指挥 70 个 Agent 在 48 小时内写出 37.5 万行纯 Rust 代码，直接造了个 V8 引擎平替。 以 19 世纪人类首位程序员、拜伦之女 Ada Lovelace 之名，OpenAI 直接跳过了常规的跑分",
+     "source": "IT之家",
+     "zh": "OpenAI GPT-Ada 新模型击溃英伟达软件护城河，优化旧显卡帮 Kimi 省钱 7200 万美元"
     },
     {
      "title": "An investigation that lured operatives to a GPS-tracked HDD in London finds hackers, likely China-backed, hijacked The Intercept&apos;s Signal tip line for months (Hewa)",
@@ -1778,14 +1810,6 @@ window.INDUSTRY_DATA = {
      "zh": "技嘉 AERO AION 游戏笔记本曝光：哑光机身，最高支持 140W 供电"
     },
     {
-     "title": "谁最可能成为AI办公的超级玩家？",
-     "link": "https://www.huxiu.com/article/4915594.html?f=rss",
-     "pubDate": "Tue, 22 Dec 2026 09:21:28 +0800",
-     "summary": "本文来自微信公众号： 新眸 ，作者：鹿尧 AI办公，到了重新排座次的时候。 新眸原创·作者|鹿尧 今年年底，中国AI办公市场出现了两个值得关注的信号：一个关乎组织，一个关乎商业化。 月初，阿里巴巴刚成立企业AI事业部，整合千问办公、钉钉、Qoder和瓴羊。 一周后，字节跳动CEO梁汝波披露，豆包工作上线不到4个月，日活跃用户突破1200万，飞书与豆包工作的企业客户合计ARR超过65亿元。 与此同时，腾讯正在加速WorkBuddy与旗下办公生态的融合，金山办公也在通过WPS Comate深入企业业务场景。 经过近三年的追赶与角逐，AI办公的产品形态正在趋同，但竞争的纵深不断扩大。当几家公司的业务",
-     "source": "虎嗅",
-     "zh": "谁最可能成为AI办公的超级玩家？"
-    },
-    {
      "title": "OpenAI 披露实验模型 EIM1 配置错误：智能体管自己训出的小模型叫“女儿”",
      "link": "https://www.ithome.com/1/045/457.htm",
      "pubDate": "Tue, 22 Dec 2026 01:20:39 GMT",
@@ -1818,30 +1842,6 @@ window.INDUSTRY_DATA = {
      "zh": "摩托罗拉首款阔折叠手机：moto razr X 真机图曝光，1 月 7 日开售"
     },
     {
-     "title": "暴跌58%之后，\"代工之王\"赚不动了？",
-     "link": "https://www.huxiu.com/article/4915593.html?f=rss",
-     "pubDate": "Tue, 22 Dec 2026 09:13:11 +0800",
-     "summary": "本文来自微信公众号： 商业评论零售现场 ，作者：贾贺辉 你可能没听过它的名字，可大概率吃过它做的东西。斯维诗、拜耳营养软糖、康恩贝、安利纽崔莱，再加上各大直播间的“澳洲同款”“药房同款”等，其中相当一部分都出自于“仙乐健康”这家代工厂。 按灼识咨询以2024年收入为口径的统计，仙乐健康在营养健康食品解决方案行业排名国内第一、全球第三，同时是全球第二大软糖及软胶囊解决方案提供商。 但2025年的年报显示，公司全年营收42.63亿元，同比微增1.23%；归母净利润1.37亿元，同比暴跌58%。2026年前三季度，营收30.65亿元，同比下滑6.87%；归母净利润2.30亿元，同比下滑11.68%。",
-     "source": "虎嗅",
-     "zh": "暴跌58%之后，\"代工之王\"赚不动了？"
-    },
-    {
-     "title": "AI能生成美妆视觉，但测不了消费者的“看见”",
-     "link": "https://www.huxiu.com/article/4915587.html?f=rss",
-     "pubDate": "Tue, 22 Dec 2026 09:11:05 +0800",
-     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 文｜作者：发宏商业（郎发宏）2026年12月22日消费者第一视角一致性营销 一个看起来成立、拆开却不自洽的命题正在美妆行业流行：AI视觉越精准，品牌就越能“读懂”消费者。测肤越准，推荐越对；试妆越真，退货越少；素材越像爆款，投放越有效。 这个命题的麻烦在于，它把“视觉元素被AI检测到”和“消费者看见了、理解了、想买了”画了等号。美妆前台恰恰是这条等号最容易断裂的地方。 AI在美妆视觉上的真实能力分布很不均匀。它能做刺激特征的批量审计，能对特定视觉子集做统计平均并在子集内达到中等靠上，能做生成变体的快速探索。但它不能独立完成消费者视角的视觉测评。",
-     "source": "虎嗅",
-     "zh": "AI能生成美妆视觉，但测不了消费者的“看见”"
-    },
-    {
-     "title": "创历史新高！我国快递年业务量首破 2000 亿件",
-     "link": "https://www.ithome.com/1/045/453.htm",
-     "pubDate": "Tue, 22 Dec 2026 01:06:57 GMT",
-     "summary": "IT之家 12 月 22 日消息，今天（22 日）上午，央视新闻援引国家邮政局数据称，截至 12 月 21 日， 今年我国快递业务量已突破 2000 亿件 ，超过 2025 年全年的业务量 1989.5 亿件， 创历史新高 。 据悉，今年的第 2000 亿件快递，是从浙江杭州发往内蒙古乌兰察布的算力服务器。 从 2021 年快递年业务量首次突破 1000 亿件 ，到 2026 年迈上 2000 亿件的新台阶，我国邮政快递市场规模持续壮大，发展质量稳步提升。 报道指出，今年以来，“两重”建设高质量推进、“两新”政策优化实施，持续扩大社会需求、拉动生产增长，邮政快递业的规模经济效应进一步释放。邮政",
-     "source": "IT之家",
-     "zh": "创历史新高！我国快递年业务量首破 2000 亿件"
-    },
-    {
      "title": "48小时引爆硅谷：Anthropic 的一条例外禁令，为何惹了众怒？",
      "link": "https://www.tmtpost.com/8248430.html",
      "pubDate": "Tue, 22 Dec 2026 09:04:16 +0800",
@@ -1863,7 +1863,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 22 Dec 2026 00:48:53 +0000",
      "summary": "Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 4 # Comments: 1",
      "source": "Hacker News",
-     "zh": "显示 HN：600-1200x 实时 TTS，0.7 MB。蒸馏KokoroTTS"
+     "zh": "显示 HN：600-1200x 实时 TTS，0.7 MB。蒸馏心TTS"
     },
     {
      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
@@ -2207,7 +2207,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 18:05:00 +0000",
      "summary": "Samsung has a new man in charge of its mobile division and, in a new letter, Won-Joon Choi outlines a vision for the future that primarily focuses on existing Galaxy owners. more…",
      "source": "9to5Google",
-     "zh": "三星新任移动业务主管希望首先关注现有 Galaxy 用户"
+     "zh": "三星新移动业务主管希望首先关注现有 Galaxy 用户"
     }
    ]
   },
@@ -2217,6 +2217,14 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "何小鹏：小鹏Robotaxi正式面向公众开放",
+     "link": "https://hk.eastmoney.com/news/1535,202612223961091177.html",
+     "pubDate": "Tue, 22 Dec 2026 09:44:04 +0800",
+     "summary": "何小鹏 微博 发文：跟大家分享一个好消息，小鹏Robotaxi正式面向公众开放！从去年11月官宣Robotaxi计划，到今年量产车下线、开启内测、获得L4级示范运营资质，再到今天正式对公众开放，刚过去一年多的时间。这也是因为整个产业，包括自动驾驶的技术进步和道路验证的速度都在加快。感谢5000多位参与内测的同学，和上万次出行背后的每一条建议，帮助我们从做好每一辆车到做好每一次出行服务。广州是我们Robotaxi商业化的第一站。我们希望先在广州把产品做好、把服务做好、把商业模式跑通，未来把整套Robotaxi解决方案带给全球的合作伙伴，成为大家日常里的出行选择，让 物理AI 创造更多价值。 （文",
+     "source": "东方财富股票",
+     "zh": "何小鹏：小鹏Robotaxi正式面向公众开放"
+    },
     {
      "title": "创新药概念震荡拉升 石药景峰涨停",
      "link": "https://finance.eastmoney.com/news/1354,202612223961086346.html",
@@ -2256,14 +2264,6 @@ window.INDUSTRY_DATA = {
      "summary": "红利国企ETF国泰（510720）跟踪上证国有企业红利指数。该指数选取在上海证券交易所上市国有企业中现金股息率高、分红比较稳定且有一定规模及流动性的30只证券作为指数样本，反映国有企业中高股息率证券的整体表现。随着市场对确定性资产配置需求的持续提升，兼具高分红与国企双重属性的标的受到广泛关注。 资金流向方面，红利国企ETF国泰（510720）近期持续获得资金青睐。最新数据显示，红利国企ETF国泰已 连续净流入5个交易日 ，连续期间资金净流入合计达 2.2亿元 。拉长时间维度来看，该基金近30日资金净流入达6.85亿元，反映出中长期资金对于高股息国企资产的配置力度逐步加大。 从行业板块价值来看，",
      "source": "东方财富股票",
      "zh": "红利国企ETF国泰（510720）连续5日吸金超2亿元，配置价值凸显"
-    },
-    {
-     "title": "受AI芯片热潮推动，韩国大幅上调明年经济增长预期，将把经济政策重点转向解决贫富差距",
-     "link": "https://finance.eastmoney.com/news/1351,202612223961085135.html",
-     "pubDate": "Tue, 22 Dec 2026 09:40:05 +0800",
-     "summary": "韩国财政部周二表示，明年韩国经济政策将重点放在解决社会不平等问题上。与此同时，受全球 AI芯片 产业繁荣带动，韩国大幅上调了经济增长预测。韩国财政部表示，将围绕三大重点领域推出政策项目，即就业、家庭及中小企业融资，以及住房，以改善民众生活水平。此前，政府已为明年编制了创纪录规模的财政支出预算，以支持低收入群体。韩国副财政部长权大荣在政策公布前的新闻发布会上表示：“2027年，韩国经济政策将迎来一次重大转型，政策重心将放在改善民众生活上。我们将缓解当前面临的困难，并推动经济结构改革。我们将缩小贫富差距，提高潜在经济增长率。”韩国政府计划推出的政策项目包括提供公共就业岗位和职业培训机会、发放低息政",
-     "source": "东方财富股票",
-     "zh": "受AI芯片热潮推动，韩国大幅上调明年经济增长预期，将把经济政策重点转向解决贫富差距"
     },
     {
      "title": "Is it fair to ask a family member for a loan right before Christmas?",

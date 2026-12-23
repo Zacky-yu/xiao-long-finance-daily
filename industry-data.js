@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/23 16:40:24",
+ "generated_at": "2026/12/23 16:51:51",
  "recent_days": 7,
  "industries": [
   {
@@ -506,6 +506,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Happy holidays robot videos",
+     "link": "https://robohub.org/happy-holidays-robot-videos/",
+     "pubDate": "Wed, 23 Dec 2026 08:36:23 +0000",
+     "summary": "Thank you to everyone who sent in, or suggested, robot videos to celebrate the holidays. From a mini gingerbread to a dancing humanoid, share in the spirit of the season. Enjoy! From ForSight Robotics with bonus behind the scenes footage From the Bristol Robotics Laboratory From Positronic Robotics ",
+     "source": "Robohub",
+     "zh": "Happy holidays robot videos"
+    },
+    {
      "title": "Interview: How Ras Al Khaimah is preparing for autonomous transport",
      "link": "https://roboticsandautomationnews.com/2026/12/23/interview-how-ras-al-khaimah-is-preparing-for-autonomous-transport/109312/",
      "pubDate": "Wed, 23 Dec 2026 02:48:27 +0000",
@@ -762,6 +770,22 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Italy awards 5 GW of solar and wind capacity in FerX auction",
+     "link": "https://www.pv-magazine.com/2026/12/23/italy-awards-5-gw-of-solar-and-wind-capacity-in-ferx-auction/",
+     "pubDate": "Wed, 23 Dec 2026 08:48:02 +0000",
+     "summary": "Italy has awarded 3.65 GW of solar capacity and 1.42 GW of wind power in the first competitive procedures under its final FerX scheme, with weighted average award prices of €61.39 ($65.54)/MWh for standard solar PV and €71.418/MWh for projects qualifying under the Net Zero Industry Act (NZIA). The p",
+     "source": "pv magazine",
+     "zh": "Italy awards 5 GW of solar and wind capacity in FerX auction"
+    },
+    {
+     "title": "IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html",
+     "pubDate": "Wed, 23 Dec 2026 02:40:00 -0600",
+     "summary": "The war between the United States and Israel with Iran has created a “new energy world” and will continue to affect the global energy system in 2027 in an even more obvious way, the head of the International Energy Agency, Fatih Birol, told the Financial Times. In fact, Birol said, the impact of the",
+     "source": "OilPrice",
+     "zh": "IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years"
+    },
+    {
      "title": "XPENG & BMW Factories Show Different Advanced Manufacturing Approaches",
      "link": "https://cleantechnica.com/2026/12/23/xpeng-bmw-factories-show-different-advanced-manufacturing-approaches/",
      "pubDate": "Wed, 23 Dec 2026 08:15:40 +0000",
@@ -874,14 +898,6 @@ window.INDUSTRY_DATA = {
      "zh": "BAAJA Puts Utilities’ Profit Machine Under Pressure"
     },
     {
-     "title": "US Petroleum Inventories See Big Gains",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Petroleum-Inventories-See-Big-Gains.html",
-     "pubDate": "Tue, 22 Dec 2026 16:00:00 -0600",
-     "summary": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States rose 2.484 million barrels in the week ending December 18. In the week prior, US crude oil inventories fell 1.432 million barrels. Commercial crude oil inventories excluding the SPR have lost almost 47 m",
-     "source": "OilPrice",
-     "zh": "US Petroleum Inventories See Big Gains"
-    },
-    {
      "title": "Transmission spending to blame for 20% of retail electricity price rise: LBL",
      "link": "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
      "pubDate": "Tue, 22 Dec 2026 12:51:27 -0500",
@@ -968,14 +984,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Public Utility Commission of Texas (PUCT) has decided to allow utility Xcel Energy to recover costs associated with six battery energy storage systems (BESS) in Texas, Oklahoma, and New Mexico.",
      "source": "Energy Storage News",
      "zh": "Texas regulator clears cost recovery for six Xcel BESS project PPAs across three states"
-    },
-    {
-     "title": "Scottish government approves solar co-location in Fife, three standalone BESS",
-     "link": "https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess/",
-     "pubDate": "Tue, 22 Dec 2026 13:09:49 +0000",
-     "summary": "Energy Consents Unit grants planning approval to Octopus-backed West Springfield Solar co-location project in Fife. Three utility-scale battery energy storage system (BESS) projects with around 1.6 GW combined power output also secure consent in December. The post Scottish government approves solar ",
-     "source": "pv magazine",
-     "zh": "Scottish government approves solar co-location in Fife, three standalone BESS"
     },
     {
      "title": "The PV Review, 2026: Booming PV manufacturing and looming grid constraints define India’s 2026",
@@ -1666,6 +1674,70 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "我国已选拔培养 49 名中国航天员、2 名巴基斯坦航天员",
+     "link": "https://www.ithome.com/1/046/368.htm",
+     "pubDate": "Wed, 23 Dec 2026 08:47:21 GMT",
+     "summary": "IT之家 12 月 23 日消息，在今日的见面会上，航天员和有关航天领域专家代表围绕“同圆飞天梦、携手叩苍穹”与中外记者见面交流。 中国航天员科研训练中心研究员、首席专家，中国载人航天工程航天员系统副总设计师吴大蔚在会上介绍，经过 30 多年发展，我国已经选拔培养了 49 名中国航天员和 2 名巴基斯坦航天员。 这 49 名中国航天员来自四批选拔。自中国载人航天工程全面启动以来，前三批航天员主要从空军现役飞行员中选拔，第三批起拓展至航天飞行工程师和载荷专家，第四批选拔范围进一步覆盖港澳地区，并于 2024 年 5 月完成，共 10 人入列。截至 2026 年 11 月，49 人当中已有 30 ",
+     "source": "IT之家",
+     "zh": "我国已选拔培养 49 名中国航天员、2 名巴基斯坦航天员"
+    },
+    {
+     "title": "保时捷回应“20 多万能开上二手 718”传闻：极端个别案例",
+     "link": "https://www.ithome.com/1/046/367.htm",
+     "pubDate": "Wed, 23 Dec 2026 08:44:47 GMT",
+     "summary": "IT之家 12 月 23 日消息，近日有媒体报道，二手车商透露（保时捷）行情剧烈波动，称 20 多万能开上保时捷 718（二手），“以前那种遥不可及的感觉，现在已经触手可得了。” IT之家从报道获悉，在另一家二手车行，2016 年的一款落地价为 160 万的保时捷，如今在二手市场仅能卖 20 万。工作人员称这台车是 269000 多收回来的，如今是在赔钱卖。 保时捷方面向蓝鲸汽车记者回应称，已注意到近期网络上有关中国市场部分保时捷二手车报价的报道。 相关报道似乎主要基于车辆状况未明确的 极端个别案例 ，且报道中提及的价格为个别经销商的报价，并非经核实的实际成交价格，也不足以代表某一车型的整体价",
+     "source": "IT之家",
+     "zh": "保时捷回应“20 多万能开上二手 718”传闻：极端个别案例"
+    },
+    {
+     "title": "伦敦博物馆开门迎客，老牌肉市街区迎来大改造",
+     "link": "https://www.huxiu.com/article/4916196.html?f=rss",
+     "pubDate": "Wed, 23 Dec 2026 16:43:45 +0800",
+     "summary": "本文来自微信公众号： CITY来不 ，作者：CITYLAB 伦敦博物馆最近正式开门迎客，新馆规模远超其前身。迁入改造后的史密斯菲尔德综合市场后，博物馆展览空间扩大了三分之一，预计每年将吸引200万游客。这里拥有全球规模最大的城市历史藏品。新馆的启用，也拉开了史密斯菲尔德大规模更新改造的序幕。这片街区占地10英亩（约4公顷），坐落于伦敦金融城的黄金地段。 2022年伊丽莎白线开通后，位于这片历史悠久的肉市街区内的法灵顿站，一跃成为伦敦公共交通网络的重要枢纽。上世纪80年代，科文特花园的旧果蔬市场经改造后，成为伦敦主要的购物和娱乐目的地之一。史密斯菲尔德同样历史悠久，却长期乏人问津，其改造若能成功",
+     "source": "虎嗅",
+     "zh": "伦敦博物馆开门迎客，老牌肉市街区迎来大改造"
+    },
+    {
+     "title": "驰为推出 Unibox AI495 Pro 迷你主机：锐龙 AI Max+ Pro 495 处理器，192GB 内存",
+     "link": "https://www.ithome.com/1/046/366.htm",
+     "pubDate": "Wed, 23 Dec 2026 08:41:52 GMT",
+     "summary": "IT之家 12 月 23 日消息，驰为现已在海外市场推出 UniBox AI495 Pro 迷你主机，定价 6,999 美元 （IT之家注：现汇率约合 46,980 元人民币） 。该产品采用 AMD Gorgon Halo 平台，配备 192GB 内存和 2TB SSD。 ▲ UniBox AI495 Pro 据介绍， 这款迷你主机搭载 AMD 锐龙 AI Max+ Pro 495 处理器 ， 搭配 192GB LPDDR5X-8533 统一内存 。至高可将 160GB 内存划分给 Radeon 8065S 集显，可运行参数量为 3000 亿-3200 亿的大语言模型。 同时，这款迷你主机配备",
+     "source": "IT之家",
+     "zh": "驰为推出 Unibox AI495 Pro 迷你主机：锐龙 AI Max+ Pro 495 处理器，192GB 内存"
+    },
+    {
+     "title": "Meta 遭印度反垄断调查：涉嫌屏蔽竞争对手 AI 智能体，WhatsApp 在当地拥有超 5 亿用户",
+     "link": "https://www.ithome.com/1/046/365.htm",
+     "pubDate": "Wed, 23 Dec 2026 08:38:28 GMT",
+     "summary": "IT之家 12 月 23 日消息，据路透社 12 月 22 日报道，印度竞争委员会（CCI）正审查 Meta 涉嫌滥用市场支配地位一事，争议焦点是该公司禁止第三方 AI 智能体通过 WhatsApp 向用户提供服务。 印度非营利组织 Together We Fight Society 于 12 月 19 日向 CCI 提交了一份机密文件，指控 Meta 利用 WhatsApp 的市场优势限制竞争，并申请监管机构在调查期间发布临时命令，解除对第三方 AI 智能体的封禁。 这场争议涉及 WhatsApp 这一重要用户入口。个人 AI 智能体与传统聊天机器人不同，能够代表用户执行任务，例如购物、预订",
+     "source": "IT之家",
+     "zh": "Meta 遭印度反垄断调查：涉嫌屏蔽竞争对手 AI 智能体，WhatsApp 在当地拥有超 5 亿用户"
+    },
+    {
+     "title": "VOIDJOY 预告 Pro Elite 手柄：模块化设计，支持加装触控板、屏幕",
+     "link": "https://www.ithome.com/1/046/364.htm",
+     "pubDate": "Wed, 23 Dec 2026 08:37:50 GMT",
+     "summary": "IT之家 12 月 23 日消息，JSAUX（几硕）22 日宣布，旗下品牌 VOIDJOY（沃界）将在 CES 2027 展出采用模块化设计的 Pro Elite 手柄控制器。该产品也将在 2027Q1 正式发布。 VOIDJOY Pro Elite 整体采用非对称布局，拥有可更换中心面盖；支持三模连接，回报率可达 8kHz。其 底部的扩展接口可接驳多设备切换模块、双触控板模块、LCD 屏显模块 。 其搭载 支持阻尼调节的 TMR 传感器摇杆 ，扳机可在全行程的霍尔效应传感器和短行程的微动开关间切换， ABXY 按键提供导电胶或微动手感 ，D-Pad 键帽提供标准十字和 45° 倾斜方形两种选",
+     "source": "IT之家",
+     "zh": "VOIDJOY 预告 Pro Elite 手柄：模块化设计，支持加装触控板、屏幕"
+    },
+    {
+     "title": "消息称三星电子预测 2027 年营业利润约 580 万亿韩元，较今年预期增长 52.6% 再创新高",
+     "link": "https://www.ithome.com/1/046/363.htm",
+     "pubDate": "Wed, 23 Dec 2026 08:36:50 GMT",
+     "summary": "IT之家 12 月 23 日消息，据韩媒 ETNews 今日援引业内人士消息报道，三星电子在内部预测 2027 年的营业利润约为 580 万亿韩元 （IT之家注：现汇率约合 2.92 万亿元人民币） ，该数据已上报至公司高层。 据悉，这一目标是在筹备近期召开的全球战略会议、制定明年业务计划的过程中得出的，并已在公司内部传达。其中，设备体验（DX）部门的全球战略会议于 12 月 16 日至 18 日举行，设备解决方案（DS）部门的会议则于 23 日举行。 若能顺利实现 580 万亿韩元的营业利润， 三星电子将创下公司历史上的最高业绩纪录 。目前，证券分析师预计三星电子今年的营业利润约为 380 ",
+     "source": "IT之家",
+     "zh": "消息称三星电子预测 2027 年营业利润约 580 万亿韩元，较今年预期增长 52.6% 再创新高"
+    },
+    {
+     "title": "Anthropic又放大招：交出222份研究成果，证明了量子计算猜想",
+     "link": "https://www.tmtpost.com/8250628.html",
+     "pubDate": "Wed, 23 Dec 2026 16:32:55 +0800",
+     "summary": "仅用4页纸就证明了量子计算猜想！",
+     "source": "钛媒体",
+     "zh": "Anthropic又放大招：交出222份研究成果，证明了量子计算猜想"
+    },
+    {
      "title": "别再抱幻想：美国新法案把半导体设备\"售后\"也写进了许可",
      "link": "https://www.huxiu.com/article/4916193.html?f=rss",
      "pubDate": "Wed, 23 Dec 2026 16:31:36 +0800",
@@ -1674,60 +1746,12 @@ window.INDUSTRY_DATA = {
      "zh": "别再抱幻想：美国新法案把半导体设备\"售后\"也写进了许可"
     },
     {
-     "title": "八部门：支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目",
-     "link": "https://www.ithome.com/1/046/362.htm",
-     "pubDate": "Wed, 23 Dec 2026 08:30:08 GMT",
-     "summary": "IT之家 12 月 23 日消息，国家发展改革委官网 12 月 22 日发布公告，经国务院同意，近日，国家发展改革委、科技部、工业和信息化部、自然资源部、住房城乡建设部、交通运输部、水利部、国家能源局联合印发《 关于完善民营企业参与国家重大项目建设长效机制的实施方案 》（以下简称《实施方案》）。 《实施方案》要求，坚持“两个毫不动摇”，坚持平等对待、公平竞争、同等保护、共同发展，对适宜以市场化方式组织实施、符合市场准入制度规定的国家重大项目，完善鼓励支持与规范监管并重的长效机制，拓展参与空间，规范参与程序，在依法依规、一视同仁、自主自愿的前提下， 引导符合条件的民营企业参与国家重大项目建设 ，",
-     "source": "IT之家",
-     "zh": "八部门：支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目"
-    },
-    {
-     "title": "面对中国车企竞争：丰田与日产洽谈发动机采购合作，双方还考虑资本联盟",
-     "link": "https://www.ithome.com/1/046/361.htm",
-     "pubDate": "Wed, 23 Dec 2026 08:28:19 GMT",
-     "summary": "IT之家 12 月 23 日消息，据日经新闻今日报道，丰田汽车与日产汽车正在就发动机采购合作展开谈判，双方还在考虑建立资本合作关系，丰田可能通过入股的方式成为日产股东。 与此同时，日产也在与本田汽车就资本合作进行磋商，相关讨论可能进一步推动双方深化合作。 随着比亚迪等中国汽车制造商加快全球市场扩张，日本汽车产业的整合趋势正在增强。2025 年，中国车企全球销量达到约 2700 万辆，超过日本车企（约 2500 万辆）首次登上全球汽车销量榜首。 在丰田与日产考虑的合作方案中，一项内容是由丰田通过其持股的公司向日产供应混合动力系统。日产此前在北美市场缺少混合动力车型，而当地市场对这类车型的需求正在",
-     "source": "IT之家",
-     "zh": "面对中国车企竞争：丰田与日产洽谈发动机采购合作，双方还考虑资本联盟"
-    },
-    {
      "title": "卖胶卷、卖复印机的，也成了网安概念股",
      "link": "https://www.huxiu.com/article/4916191.html?f=rss",
      "pubDate": "Wed, 23 Dec 2026 16:26:59 +0800",
      "summary": "本文来自微信公众号： 科创板日报 ，作者：潇湘 在AI浪潮席卷全球之际，华尔街却在2026年末上演了一出令人啼笑皆非的“文艺复兴”式投资——卖胶卷的、造复印机的、乃至生产打印纸的传统老牌企业，竟成了资金追捧的另类网络安全“复古”概念股。 本周初，伴随着“企业正重返纸质档案时代以抵御网络攻击”的市场叙事迅速发酵，美股盘面上演了一场荒诞却真实的逼空大戏： 遭重度做空的打印与复印机巨头施乐(Xerox)周一单日暴涨近43%，近五个交易日累计涨幅更是高达逾56%；造纸巨头Sylvamo单日大涨近5%，惠普亦同步走高。 而在本月稍早前，复产号称“可离线存档保存500年”微缩胶片业务的柯达，也刚因同样的防",
      "source": "虎嗅",
      "zh": "卖胶卷、卖复印机的，也成了网安概念股"
-    },
-    {
-     "title": "经典子弹头 MPV“大霸王”复活在望？广汽丰田暗示普瑞维亚“好久不见”",
-     "link": "https://www.ithome.com/1/046/359.htm",
-     "pubDate": "Wed, 23 Dec 2026 08:22:07 GMT",
-     "summary": "IT之家 12 月 23 日消息，广汽丰田造型设计昨天（22 日）公布了一张“嘿，‘子弹头’Long time no see（好久不见）!”的预热海报，图中展现了两辆车的剪影，对应丰田经典“子弹头”造型 MPV—— 普瑞维亚的新老款车型。 IT之家注：丰田普瑞维亚（Previa，或称 Estima，在国内有“大霸王”的昵称）的生命周期为 1990 年 1 月-2019 年 10 月，总体来看，其历经第一代（1990-1999）、第二代（2000-2005）、第三代（2006-2019）年。不过，这款车型仅在日本生产，国内以进口形式引入。 2019 年之后，普瑞维亚在部分市场的位置被赛那接替。当",
-     "source": "IT之家",
-     "zh": "经典子弹头 MPV“大霸王”复活在望？广汽丰田暗示普瑞维亚“好久不见”"
-    },
-    {
-     "title": "卡普空游戏《生化危机：安魂曲周年版》开启预购：Steam 国区 348 元，收录 DLC 等",
-     "link": "https://www.ithome.com/1/046/358.htm",
-     "pubDate": "Wed, 23 Dec 2026 08:20:59 GMT",
-     "summary": "IT之家 12 月 23 日消息，卡普空游戏《生化危机：安魂曲周年版》现已开启预购，其中 Steam 国区售价 349 元，PS Store 港服 518 港元 （IT之家注：现汇率约合 443.9 元人民币） ，2027 年 3 月 19 日正式发售。（Steam 商店页： https://store.steampowered.com/app/3764200/Resident_Evil_Requiem/ ） 据介绍，这款游戏收录了《生化危机：安魂曲》本篇、周年包和豪华包，包含以下内容： 【周年包收录内容】 追加故事“史班瑟的回响” 动画短片集 Resident Evil Fragments：",
-     "source": "IT之家",
-     "zh": "卡普空游戏《生化危机：安魂曲周年版》开启预购：Steam 国区 348 元，收录 DLC 等"
-    },
-    {
-     "title": "消息称比亚迪将发布闪充新技术：特别惊艳，目前大家都没见过",
-     "link": "https://www.ithome.com/1/046/357.htm",
-     "pubDate": "Wed, 23 Dec 2026 08:20:29 GMT",
-     "summary": "IT之家 12 月 23 日消息，环球极智行创始人、微博博主 @环球极智行-羊咩咩 今日发文称，比亚迪接下来将发布全新的闪充技术。 他表示，比亚迪其实去年就做好了，只是留到今年发布而已，而且比亚迪新闪充技术“特别惊艳，目前大家都没见过”。 今年 3 月 5 日，比亚迪正式推出第二代刀片电池及闪充技术。官方数据显示，搭载该技术的车型常温下从 10% 充至 70% 用时 5 分钟，从 10% 充至 97% 用时 9 分钟（IT之家注：在零下 30 摄氏度环境中，从 20% 充至 97% 的充电时间仅比常温多 3 分钟）。 比亚迪董事长兼总裁王传福在发布会上表示，这套方案攻克了“充电慢”与“低温充电",
-     "source": "IT之家",
-     "zh": "消息称比亚迪将发布闪充新技术：特别惊艳，目前大家都没见过"
-    },
-    {
-     "title": "“蓝星”入相框：LG Innotek 摄像头模组成功完成太空拍摄任务",
-     "link": "https://www.ithome.com/1/046/355.htm",
-     "pubDate": "Wed, 23 Dec 2026 08:19:46 GMT",
-     "summary": "IT之家 12 月 23 日消息，韩国企业 LG Innotek 当地时间今日宣布，其开发的空间摄像头模组成功在太空中拍摄到了地球的影像，证 明这一采用现有车规级组件的产品能够满足太空任务的严格要求 。 IT之家了解到，LG Innotek 这款相机模组作为韩国企业 Unmanned Exploration Laboratory 开发的 6U 立方体卫星 UEL-Y-Sys 的载荷于 10 月 7 日由 韩国自研火箭“世界”号的第五次发射 送入太空。 与该相机模组“同乘”的还有 LG 新能源的电池组以及 LG 电子的电源模块、姿态控制执行器、通信天线等 LG 集团产品。 该相机模组三维 37×",
-     "source": "IT之家",
-     "zh": "“蓝星”入相框：LG Innotek 摄像头模组成功完成太空拍摄任务"
     },
     {
      "title": "DeepSeek开到1000万招人",
@@ -1746,20 +1770,20 @@ window.INDUSTRY_DATA = {
      "zh": "中国人最大的问题，就是太会吃苦了"
     },
     {
+     "title": "GDPR跨境传输限制下，欧洲买量CPA涨了40%还怎么控成本？",
+     "link": "https://www.baijing.cn/question/639625",
+     "pubDate": "Wed, 23 Dec 2026 08:05:37 +0000",
+     "summary": "在德国和法国市场投放一款休闲手游，起量阶段团队12人，月投放预算约8万欧元，主要走Meta和Google Ads。上个月开始把用户行为数据回传国内做归因分析，本地法务提醒涉及GDPR跨境传输，要求先做合规评估。为规避风险，我们把部分回传链路改成了欧洲本地处理，结果德国区CPA从3.2欧涨到4.5欧，法国区转化率掉了近两成。试过用SCCs加补充措施，但法务认为风险评估周期至少两个月。现在卡在合规和投放效率的取舍上，是先停掉跨境回传保住合规，还是接受成本上涨继续跑？",
+     "source": "白鲸出海",
+     "zh": "GDPR跨境传输限制下，欧洲买量CPA涨了40%还怎么控成本？"
+    },
+    {
      "title": "Kimi降价，AI生意变了",
      "link": "https://www.huxiu.com/article/4916175.html?f=rss",
      "pubDate": "Wed, 23 Dec 2026 15:57:19 +0800",
      "summary": "本文来自微信公众号： 象限Trine ，作者：张恒 12月22日，月之暗面推出Kimi K3.2 Flash。发布当天，最醒目的不是一张跑分榜，而是一张价格表：输入每百万Token 2元，输出8元，缓存命中输入0.04元。 这组价格很容易被写成“国产大模型又打价格战”。但把DeepSeek、阿里和腾讯放在一起看，事情并不简单。Kimi没有在公开标价上击败DeepSeek；它真正做的，是把自己的产品线往低成本、高频任务市场延伸。 过去两年，大模型公司忙着证明自己能做出多聪明的模型。现在，客户开始追问另一笔账：同样一项工作，谁能做得更快、更稳、更便宜？Token单价只是账单的一部分，任务完成成本才",
      "source": "虎嗅",
      "zh": "Kimi降价，AI生意变了"
-    },
-    {
-     "title": "美团交给“小美”？",
-     "link": "https://www.huxiu.com/article/4916176.html?f=rss",
-     "pubDate": "Wed, 23 Dec 2026 15:56:39 +0800",
-     "summary": "本文来自微信公众号： 象限Trine ，作者：肖雪 2026年12月21日，美团推出全新“小美”App。 这次升级有一个值得注意的变化：小美不再只是一个回答问题的AI助手。它开始尝试记住用户的生活习惯，连接日历、邮箱、健康等工具，并利用美团的生活服务网络，帮助用户完成筛选、比价、下单和后续跟进。 美团还推出了AI钱包。用户可以为AI设置消费预算和授权规则，让它在一定范围内执行真实交易。 如果把这件事放在整个互联网行业来看，它的意义可能比推出一款新App更大。 过去二十年，互联网公司一直在争夺用户的注意力。谁能让用户打开自己的App，谁就有机会展示商品、推荐服务、促成交易。淘宝需要用户搜索商品，",
-     "source": "虎嗅",
-     "zh": "美团交给“小美”？"
     },
     {
      "title": "国际空间站冷却泵故障，将执行紧急太空行走更换",
@@ -1770,10 +1794,18 @@ window.INDUSTRY_DATA = {
      "zh": "国际空间站冷却泵故障，将执行紧急太空行走更换"
     },
     {
+     "title": "法国站法语本地化，3人团队怎样排期才不被拖垮？",
+     "link": "https://www.baijing.cn/question/639624",
+     "pubDate": "Wed, 23 Dec 2026 07:44:24 +0000",
+     "summary": "我们做家居收纳，法国站刚起量，月销约8万欧元，团队3人，其中1人兼管本地化。法国站要求全站法语，我们先用机器翻译上线，结果详情页跳出率62%，客服退货里“看不懂安装说明”占三成。现在想改成母语级人工翻译，但外包报价每千字120元，SKU有400多个，按现有人手排期要两个月。卡在是先把Top50 SKU重做还是全量机翻加人工校对，这个取舍怎么定？",
+     "source": "白鲸出海",
+     "zh": "法国站法语本地化，3人团队怎样排期才不被拖垮？"
+    },
+    {
      "title": "Microsoft's 1.4B Buildings",
      "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
      "pubDate": "Wed, 23 Dec 2026 07:44:01 +0000",
-     "summary": "Article URL: https://tech.marksblogg.com/ms-buildings-2026-11.html Comments URL: https://news.ycombinator.com/item?id=51019777 Points: 12 # Comments: 0",
+     "summary": "Article URL: https://tech.marksblogg.com/ms-buildings-2026-11.html Comments URL: https://news.ycombinator.com/item?id=51019777 Points: 16 # Comments: 4",
      "source": "Hacker News",
      "zh": "Microsoft's 1.4B Buildings"
     },
@@ -1794,28 +1826,12 @@ window.INDUSTRY_DATA = {
      "zh": "卡尔动力韦峻青：日均“真无人”里程过万公里，才是Robotruck商业化的起点"
     },
     {
-     "title": "哥伦比亚清关时效卡在10天，3人团队怎么排补货节奏？",
-     "link": "https://www.baijing.cn/question/639623",
-     "pubDate": "Wed, 23 Dec 2026 07:33:21 +0000",
-     "summary": "哥伦比亚站刚起量，月单量约1500单，客单80美元，做小家电。用DHL发波哥大，头程8天，但清关平均10天，最近一票压了14天，滞港费吃掉这批毛利近三成。团队就3个人，我负责选品、一人管投放、一人兼客服，补货排期全靠手算，上个月因断货丢了约12%的广告转化。试过改走海运拼箱，价格低但时效45天起，资金压不住；也问过本地清关代理，报价和时效都没法提前确认。现在卡在没法用固定人手盯清关节点，又不敢加大备货。想确认：这种人力下，哥伦比亚补货周期该按清关最慢值还是平均值排？",
-     "source": "白鲸出海",
-     "zh": "哥伦比亚清关时效卡在10天，3人团队怎么排补货节奏？"
-    },
-    {
      "title": "哥伦比亚COD回款周期拉长到35天，跨境物流时效和成本该怎么取舍？",
      "link": "https://www.baijing.cn/question/639622",
      "pubDate": "Wed, 23 Dec 2026 07:25:16 +0000",
      "summary": "我们做哥伦比亚站的时尚配饰，团队12人，月单量约8000单，主走DHL小包和本地仓，COD占六成。最近发现波哥大仓配签收时效从7天拉到12天，COD回款周期从21天涨到35天，头程单件成本涨了1.8美元，拒签率也升到12%。已试过换货代、加大本地仓备货，但清关和末端派送还是卡住。现在纠结是继续压时效保回款，还是降成本接受长周期，判断标准该怎么定？",
      "source": "白鲸出海",
      "zh": "哥伦比亚COD回款周期拉长到35天，跨境物流时效和成本该怎么取舍？"
-    },
-    {
-     "title": "斋月投放素材审核变慢，中东买量节奏该怎么排？",
-     "link": "https://www.baijing.cn/question/639621",
-     "pubDate": "Wed, 23 Dec 2026 07:17:07 +0000",
-     "summary": "我们一款休闲手游在沙特和阿联酋起量中，月投放预算约8万美元，主要走Google Ads和Meta。上周平台通知斋月期间娱乐类素材审核时长可能延长，我们提前投的15条素材有6条被拒或卡审超过24小时，导致原定斋月前两周的放量计划直接断档。已经试过精简素材、提前3天提交、把预算往TikTok倾斜，但转化成本还是涨了约25%。现在纠结的是：斋月期间素材提交的提前量该按几天算，审核不确定时是压预算保ROI还是继续放量占位？",
-     "source": "白鲸出海",
-     "zh": "斋月投放素材审核变慢，中东买量节奏该怎么排？"
     },
     {
      "title": "Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell",
@@ -1837,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "Baldur's Gate II",
      "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
      "pubDate": "Wed, 23 Dec 2026 07:10:24 +0000",
-     "summary": "Article URL: https://www.filfre.net/2026/12/baldurs-gate-ii/ Comments URL: https://news.ycombinator.com/item?id=51019482 Points: 19 # Comments: 4",
+     "summary": "Article URL: https://www.filfre.net/2026/12/baldurs-gate-ii/ Comments URL: https://news.ycombinator.com/item?id=51019482 Points: 28 # Comments: 8",
      "source": "Hacker News",
      "zh": "Baldur's Gate II"
     },
@@ -1861,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Using GitHub from IPv6-only hosts",
      "link": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
      "pubDate": "Wed, 23 Dec 2026 07:02:00 +0000",
-     "summary": "Article URL: https://bitblueten.de/posts/2026-01-24-github-ipv6/ Comments URL: https://news.ycombinator.com/item?id=51019417 Points: 21 # Comments: 5",
+     "summary": "Article URL: https://bitblueten.de/posts/2026-01-24-github-ipv6/ Comments URL: https://news.ycombinator.com/item?id=51019417 Points: 27 # Comments: 7",
      "source": "Hacker News",
      "zh": "Using GitHub from IPv6-only hosts"
     },
@@ -1896,14 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "做印尼TikTok Shop美妆个护，直播起量中，月GMV约15亿印尼盾，团队6人，本地仓加中国直发。平台佣金从约4%调到8%后，净利被压到3%以内。备货上，爆款备了45天销量，退货率12%，退回品二次销售只挽回一半；为凑直播场次还压了两款滞销SKU。试过把长尾SKU改预售、缩短账期，但直播节奏和备货周期冲突。现在卡在：按佣金和退货率倒推，选品该定什么毛利门槛，安全库存该压到多少天？",
      "source": "白鲸出海",
      "zh": "印尼直播佣金涨到8%后，备货和退货怎么算才不亏？"
-    },
-    {
-     "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-     "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-     "pubDate": "Wed, 23 Dec 2026 06:40:37 +0000",
-     "summary": "Article URL: https://metr.org/blog/2026-12-22-anthropic-control-assessment/ Comments URL: https://news.ycombinator.com/item?id=51019266 Points: 95 # Comments: 55",
-     "source": "Hacker News",
-     "zh": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems"
     }
    ]
   },
@@ -2162,60 +2170,68 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+     "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+     "pubDate": "Wed, 23 Dec 2026 08:46:15 GMT",
+     "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
+     "source": "CNBC",
+     "zh": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker"
+    },
+    {
+     "title": "永福股份中标国能丰城泉塘电站二期60MW农光互补EPC总承包项目",
+     "link": "https://finance.eastmoney.com/news/11219,202612233962331618.html",
+     "pubDate": "Wed, 23 Dec 2026 16:41:00 +0800",
+     "summary": "12月21日， 永福股份 中标国能丰城泉塘电站二期60MW农光互补EPC总承包项目。该项目由国能丰城发电有限公司投资建设，位于江西省丰城市，光伏区用地约844.3亩，直流侧容量60.01372MWp、交流侧容量48.3MW，同步新建110kV升压站1座。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "永福股份中标国能丰城泉塘电站二期60MW农光互补EPC总承包项目"
+    },
+    {
+     "title": "上海合晶：截至12月18日最新股东户数1.77万户，较上期减少2.41%",
+     "link": "https://stock.eastmoney.com/news/11111,202612233962328783.html",
+     "pubDate": "Wed, 23 Dec 2026 16:40:55 +0800",
+     "summary": "上海合晶 最新披露数据显示，截至12月18日公司股东户数为1.77万户，较上期(2026年12月10日) 减少437户，降幅为2.41% 。户均持有流通股数量 由上期的1.90万股上升至1.94万股， 户均持股金额 由上期的39.06万元减少至39.02万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
+     "source": "东方财富股票",
+     "zh": "上海合晶：截至12月18日最新股东户数1.77万户，较上期减少2.41%"
+    },
+    {
+     "title": "【调研快报】成飞集成接待招商证券调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612233962327628.html",
+     "pubDate": "Wed, 23 Dec 2026 16:38:56 +0800",
+     "summary": "成飞集成 12月24日公告称， 12月22日 接待 招商证券 调研。 接待人员包括董事会秘书 程雁,证券事务代表 邹江川。 公司就以下问题进行了回复： 一、投资者交流情况如下: 1.公司制造 无人机 有哪些优势? 答:公司依托成熟的 汽车 模具开发能力和 汽车零部件 批量生产能力,采用流水线生产模式,通过一次冲压成形、自动化激光焊接等 汽车 工艺,配套零部件实现全国产化,有效降低 综合 制造成本。 2. 无人机 产线建设与量产节奏如何? 答:根据市... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本",
+     "source": "东方财富股票",
+     "zh": "【调研快报】成飞集成接待招商证券调研"
+    },
+    {
+     "title": "日本拟采用3.9%的利率测算债务偿付成本",
+     "link": "https://finance.eastmoney.com/news/1351,202612233962328366.html",
+     "pubDate": "Wed, 23 Dec 2026 16:38:34 +0800",
+     "summary": "据知情人士透露，日本财务省将采用3.9%的利率，来测算下一财年政府的债务偿付成本。知情人士表示，对于将于明年4月开始的新财年，日本财务省采用的假设利率将从8月份编制预算申请时最初设定的暂定水平3.8%上调至3.9%。一年前，日本财务省在测算当前财年的相关成本时，采用的利率为3%。此次上调将推动日本政府债务偿付成本升至创纪录的34.7万亿日元。这一利率是政府预测国债利息支出的基准。日本内阁预计将于周五批准预算，届时相关数据将正式公布。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "日本拟采用3.9%的利率测算债务偿付成本"
+    },
+    {
+     "title": "深圳盐田港2026年集装箱吞吐量突破1700万标准箱",
+     "link": "https://finance.eastmoney.com/news/11219,202612233962328451.html",
+     "pubDate": "Wed, 23 Dec 2026 16:37:48 +0800",
+     "summary": "根据生产业务系统初步统计，截至12月22日， 盐田港 区2026年集装箱吞吐量突破1700万标准箱，成为深圳首个达到该箱量的单体码头。继2024年突破1500万标箱、2025年突破1600万标箱后，连续三年每年跨越一个百万标箱台阶。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "深圳盐田港2026年集装箱吞吐量突破1700万标准箱"
+    },
+    {
+     "title": "【环球财经】东京股市下跌 日经225指数跌1.34%",
+     "link": "https://stock.eastmoney.com/news/1439,202612233962327129.html",
+     "pubDate": "Wed, 23 Dec 2026 16:37:29 +0800",
+     "summary": "新华财经东京12月23日电 日本东京股市两大股指23日下跌。日经225种股票平均价格指数收盘下跌1.34%，东京证券交易所股票价格指数下跌0.56%。 由于 美国强化 半导体 出口管制的法案有望获得通过 ，前一交易日美股 半导体 股票普遍下挫。东京市场承接美股 半导体 股下跌的态势， 人工智能 、半导体板块卖盘不断增加。股价处于高位的爱德万测试、东京 电子 等相关股票走低，拖累整个市场。 中东局势不明朗导致美国原油 期货 价格维持高位、长期利率上升也成为利空因素，日经股指在午后进一步扩大跌幅。此外临近年末，个人投资者出于节税目的进行亏损卖出，也是下跌因素。 至收盘时， 日经股指下跌816.97",
+     "source": "东方财富股票",
+     "zh": "【环球财经】东京股市下跌 日经225指数跌1.34%"
+    },
+    {
      "title": "Uxin receives Nasdaq notice over minimum bid price deficiency",
      "link": "https://seekingalpha.com/news/4686020-uxin-receives-nasdaq-notice-over-minimum-bid-price-deficiency?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 23 Dec 2026 03:33:11 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Uxin receives Nasdaq notice over minimum bid price deficiency"
-    },
-    {
-     "title": "【调研快报】紫江企业接待申万宏源证券等8家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612233962324650.html",
-     "pubDate": "Wed, 23 Dec 2026 16:32:56 +0800",
-     "summary": "紫江企业 12月23日公告称， 12月22日 接待 申万宏源 证券 等8家机构 调研。 接待人员包括董事会秘书、副总经理 高军,证券事务代表 甘晶晶,投资者关系部副经理 郭琦。 公司就以下问题进行了回复： 一、公司概况 1、公司基本情况 公司于 1999 年 8 月在上海证券交易所上市,经过多年的发展,目前公司形成了以包装业务为核心,以商业、 房地产 和 创投 业务为辅的产业布局。包装业务作为公司的核心业务,主要产品为 PET 瓶及瓶坯、皇冠盖、标签、 塑料 防盗盖、OEM 饮料、喷 铝 纸及纸板、薄膜、... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此",
-     "source": "东方财富股票",
-     "zh": "【调研快报】紫江企业接待申万宏源证券等8家机构调研"
-    },
-    {
-     "title": "大宗交易：通力科技成交201.25万元，折价8.76%（12-23）",
-     "link": "https://stock.eastmoney.com/news/11264,202612233962323793.html",
-     "pubDate": "Wed, 23 Dec 2026 16:32:20 +0800",
-     "summary": "2026年12月23日， 通力科技 发生1笔大宗交易，共成交11.50万股，成交金额201.25万元 ，占其流通市值比例为0.08% 。 该笔大宗交易成交均价17.50元， 较该股当日收盘价19.18元折价8.76%。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "大宗交易：通力科技成交201.25万元，折价8.76%（12-23）"
-    },
-    {
-     "title": "大宗交易：奥联电子成交510.00万元（12-23）",
-     "link": "https://stock.eastmoney.com/news/11264,202612233962323677.html",
-     "pubDate": "Wed, 23 Dec 2026 16:32:20 +0800",
-     "summary": "2026年12月23日， 奥联电子 发生1笔大宗交易，共成交50.00万股，成交金额510.00万元 ，占其流通市值比例为0.29% 。 该笔大宗交易成交均价10.20元， 较该股当日收盘价10.20元持平。 其中，机构席位买入50.00万股，成交额510.00万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对",
-     "source": "东方财富股票",
-     "zh": "大宗交易：奥联电子成交510.00万元（12-23）"
-    },
-    {
-     "title": "大宗交易：光库科技成交1772.62万元（12-23）",
-     "link": "https://stock.eastmoney.com/news/11264,202612233962323443.html",
-     "pubDate": "Wed, 23 Dec 2026 16:32:10 +0800",
-     "summary": "2026年12月23日， 光库科技 发生5笔大宗交易，共成交10.44万股，成交金额1772.62万元 ，占其流通市值比例为0.04% 。 5笔大宗交易成交均价169.79元， 较该股当日收盘价169.79元持平。 其中，机构席位买入10.44万股，成交额1772.62万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东",
-     "source": "东方财富股票",
-     "zh": "大宗交易：光库科技成交1772.62万元（12-23）"
-    },
-    {
-     "title": "大宗交易：荣盛发展成交607.96万元（12-23）",
-     "link": "https://stock.eastmoney.com/news/11264,202612233962323265.html",
-     "pubDate": "Wed, 23 Dec 2026 16:32:10 +0800",
-     "summary": "2026年12月23日， 荣盛发展 发生13笔大宗交易，共成交1215.92万股，成交金额607.96万元 ，占其流通市值比例为0.31% 。 13笔大宗交易成交均价0.50元， 较该股当日收盘价0.50元持平。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "大宗交易：荣盛发展成交607.96万元（12-23）"
-    },
-    {
-     "title": "大宗交易：东山精密成交781.27万元（12-23）",
-     "link": "https://stock.eastmoney.com/news/11264,202612233962323365.html",
-     "pubDate": "Wed, 23 Dec 2026 16:32:10 +0800",
-     "summary": "2026年12月23日，东山精密发生2笔大宗交易，共成交11.60万股，成交金额781.27万元 。 2笔大宗交易成交均价67.35元， 较该股当日收盘价67.35元持平。 其中，机构席位买入11.60万股，成交额781.27万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "大宗交易：东山精密成交781.27万元（12-23）"
     },
     {
      "title": "Lockheed Martin secures two Navy AEGIS modifications totaling $78.5M",
@@ -2344,14 +2360,6 @@ window.INDUSTRY_DATA = {
      "summary": "港股23日迎来反弹，恒指一度涨超2%，权重科网股集体走强。重科网股集体反弹，腾讯涨近5%，小米、京东、美团、阿里涨幅居前；此前京东宣布向追觅科技注资，帮助其恢复经营连续性。 国联民生证券在2027年港股年度策略（题为“驭马回稳，引羊登峻”）中给出了一个更为冷静的判断： 估值便宜本身不足以驱动重估，港股能否反转，更多取决于自身的盈利周期和美联储货币政策周期，而这两条线索在2027年都指向“方向向上、弹性有限”。 盈利是港股中期定价的锚。国联民生证券认为，港股业绩最差的时间可能已经过去，参考彭博一致预期，恒生指数2027年EPS同比增长12.3%（2026年为6.3%），恒生科技指数2027年EP",
      "source": "华尔街见闻",
      "zh": "港股便宜归便宜，反转还要等什么？"
-    },
-    {
-     "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-     "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-     "pubDate": "Wed, 23 Dec 2026 06:00:01 GMT",
-     "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
-     "source": "CNBC",
-     "zh": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker"
     },
     {
      "title": "Japan’s megabanks are betting billions on India’s credit boom",

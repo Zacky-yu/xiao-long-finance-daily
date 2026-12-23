@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/24 05:41:02",
+ "generated_at": "2026/12/24 05:52:17",
  "recent_days": 7,
  "industries": [
   {
@@ -610,6 +610,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "The 8 cheapest EVs to lease right now, starting under $400/month",
+     "link": "https://electrek.co/2026/12/23/8-cheapest-evs-to-lease-right-now-starting-under-400-month/",
+     "pubDate": "Wed, 23 Dec 2026 21:40:25 +0000",
+     "summary": "You don’t need to spend a fortune to drive an electric car, but finding a good deal can take some digging. We rounded up some of the most affordable EVs you can lease right now, with prices starting at $389 a month. more…",
+     "source": "Electrek",
+     "zh": "The 8 cheapest EVs to lease right now, starting under $400/month"
+    },
+    {
      "title": "Podcast: Electrek car of the year, 2026 in the EV world, and more",
      "link": "https://electrek.co/2026/12/23/podcast-electrek-car-of-the-year-2026-in-the-ev-world-and-more/",
      "pubDate": "Wed, 23 Dec 2026 20:27:25 +0000",
@@ -672,14 +680,6 @@ window.INDUSTRY_DATA = {
      "summary": "A buyer in Texas took delivery of the steering wheel-free two-seater on Wednesday.",
      "source": "InsideEVs",
      "zh": "Tesla Just Delivered Its First Self-Driving Cybercab To A Customer"
-    },
-    {
-     "title": "This EV maker is throwing in a free e-bike and home charger with its $40K SUV",
-     "link": "https://electrek.co/2026/12/23/ev-maker-free-e-bike-with-40k-suv/",
-     "pubDate": "Wed, 23 Dec 2026 16:36:03 +0000",
-     "summary": "Buying an electric SUV is one thing. Bringing home an electric bike and a home charger with it is a pretty sweet deal. That’s the idea behind VinFast’s latest offer. more…",
-     "source": "Electrek",
-     "zh": "This EV maker is throwing in a free e-bike and home charger with its $40K SUV"
     },
     {
      "title": "Everyone Hates PHEVs. After Driving One For 30,000 Miles, It's The Best Car I've Owned",
@@ -922,14 +922,6 @@ window.INDUSTRY_DATA = {
      "zh": "California’s 745 MW Home Battery Dispatch Shows VPPs Growing Up"
     },
     {
-     "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
-     "link": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
-     "pubDate": "Wed, 23 Dec 2026 10:34:13 -0500",
-     "summary": "The announcement follows Texas regulators&rsquo; approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.",
-     "source": "Utility Dive",
-     "zh": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania"
-    },
-    {
      "title": "Germany finalizes grid tariff reform, keeps battery storage deadline",
      "link": "https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline/",
      "pubDate": "Wed, 23 Dec 2026 15:05:00 +0000",
@@ -986,14 +978,6 @@ window.INDUSTRY_DATA = {
      "zh": "Italy awards 12 GW of battery storage in record capacity auction"
     },
     {
-     "title": "PJM faces ‘serious’ 16-GW reliability shortfall as capacity prices hit cap again",
-     "link": "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/",
-     "pubDate": "Wed, 23 Dec 2026 07:50:43 -0500",
-     "summary": "The grid operator had signaled that it expected to miss its targets, but the size of the gap was a surprise to some. Total supply cleared was about 7 GW lower than the previous auction, it said.",
-     "source": "Utility Dive",
-     "zh": "PJM faces ‘serious’ 16-GW reliability shortfall as capacity prices hit cap again"
-    },
-    {
      "title": "Germany awards 2.23GW in latest oversubscribed utility-scale PV tender as average prices fall",
      "link": "https://www.pv-tech.org/germany-ground-mount-pv-tender-oversubscribed/",
      "pubDate": "Wed, 23 Dec 2026 12:05:56 +0000",
@@ -1048,6 +1032,22 @@ window.INDUSTRY_DATA = {
      "summary": "Hithium recently announced a BESS designed for long-duration energy storage (LDES) applications, but how does it work and how does it compare to other solutions out there?",
      "source": "Energy Storage News",
      "zh": "Hithium announces new BESS for LDES era: an analysis and comparison"
+    },
+    {
+     "title": "Hybrid dealmaking and robust economics: LevelTen looks ahead to solar finance trends in 2027",
+     "link": "https://www.pv-tech.org/hybrid-dealmaking-robust-economics-levelten-solar-finance-trends-2027/",
+     "pubDate": "Wed, 23 Dec 2026 10:00:00 +0000",
+     "summary": "PV Tech spoke to LevelTen's Plácido Ostos about the company's work in 2026 and financial trends to look out for in 2027.",
+     "source": "PV Tech",
+     "zh": "Hybrid dealmaking and robust economics: LevelTen looks ahead to solar finance trends in 2027"
+    },
+    {
+     "title": "Capturing silver from end-of-life solar cells with tin–bismuth alloys",
+     "link": "https://www.pv-magazine.com/2026/12/23/capturing-silver-from-end-of-life-solar-cells-with-tin-bismuth-alloys/",
+     "pubDate": "Wed, 23 Dec 2026 09:45:00 +0000",
+     "summary": "Researchers developed an acid-leaching-free method to extract silver from discarded crystalline silicon solar cells using molten tin–bismuth alloys. Under optimized conditions, the process removed 95.49% of the silver from the solar cell powder. The post Capturing silver from end-of-life solar cells",
+     "source": "pv magazine",
+     "zh": "Capturing silver from end-of-life solar cells with tin–bismuth alloys"
     }
    ]
   },
@@ -2210,6 +2210,94 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+     "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+     "pubDate": "Wed, 23 Dec 2026 21:47:50 GMT",
+     "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+     "source": "CNBC",
+     "zh": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill"
+    },
+    {
+     "title": "MIRA Pharmaceuticals plans 1-for-60 reverse stock split",
+     "link": "https://seekingalpha.com/news/4686498-mira-pharmaceuticals-plans-1-for-60-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 16:45:51 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "MIRA Pharmaceuticals plans 1-for-60 reverse stock split"
+    },
+    {
+     "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
+     "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+     "pubDate": "Wed, 23 Dec 2026 21:44:00 GMT",
+     "summary": "The artificial-intelligence company has returned to a $2 trillion valuation",
+     "source": "MarketWatch",
+     "zh": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027"
+    },
+    {
+     "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+     "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+     "pubDate": "Wed, 23 Dec 2026 21:43:19 GMT",
+     "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+     "source": "CNBC",
+     "zh": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation"
+    },
+    {
+     "title": "Cadiz Inc. 8.875% DEP PFD A declares $0.55 dividend",
+     "link": "https://seekingalpha.com/news/4686499-cadiz-inc-8_875-percent-dep-pfd-a-declares-0_55-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 16:41:55 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Cadiz Inc. 8.875% DEP PFD A declares $0.55 dividend"
+    },
+    {
+     "title": "Micron completes $200M equity investment in Wolfspeed; acquires 9.6% of outstanding shares",
+     "link": "https://seekingalpha.com/news/4686487-micron-completes-200m-equity-investment-in-wolfspeed-acquires-9_6-percent-of-outstanding?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 16:41:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Micron completes $200M equity investment in Wolfspeed; acquires 9.6% of outstanding shares"
+    },
+    {
+     "title": "GOWell Energy Technology GAAP EPS of -$0.92 misses by $0.99, revenue of $14.58M misses by $0.17M",
+     "link": "https://seekingalpha.com/news/4686497-gowell-energy-technology-gaap-eps-of-0_92-misses-by-0_99-revenue-of-14_58m-misses-by-0_17m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 16:40:38 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "GOWell Energy Technology GAAP EPS of -$0.92 misses by $0.99, revenue of $14.58M misses by $0.17M"
+    },
+    {
+     "title": "BankUnited declares $0.33 dividend",
+     "link": "https://seekingalpha.com/news/4686496-bankunited-declares-0_33-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 16:39:25 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "BankUnited declares $0.33 dividend"
+    },
+    {
+     "title": "Boqii Holding Limited GAAP EPS of -$0.17, revenue of $36.14M",
+     "link": "https://seekingalpha.com/news/4686495-boqii-holding-limited-gaap-eps-of-0_17-revenue-of-36_14m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 16:38:50 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Boqii Holding Limited GAAP EPS of -$0.17, revenue of $36.14M"
+    },
+    {
+     "title": "美国总统特朗普：关税正在让我们变得富有",
+     "link": "https://finance.eastmoney.com/news/1351,202612243962692616.html",
+     "pubDate": "Thu, 24 Dec 2026 05:38:20 +0800",
+     "summary": "美国总统特朗普：关税正在让我们变得富有。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国总统特朗普：关税正在让我们变得富有"
+    },
+    {
+     "title": "美国总统特朗普表示：将降低肥料成本 在美国生产肥料",
+     "link": "https://finance.eastmoney.com/news/1350,202612243962692313.html",
+     "pubDate": "Thu, 24 Dec 2026 05:37:41 +0800",
+     "summary": "美国总统特朗普表示，将降低肥料成本，在美国生产肥料。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国总统特朗普表示：将降低肥料成本 在美国生产肥料"
+    },
+    {
      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
      "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
      "pubDate": "Wed, 23 Dec 2026 21:37:12 GMT",
@@ -2218,20 +2306,36 @@ window.INDUSTRY_DATA = {
      "zh": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’"
     },
     {
-     "title": "Quantum Battery Metals announces $285K private placement",
-     "link": "https://seekingalpha.com/news/4686492-quantum-battery-metals-announces-285k-private-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 16:34:50 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Quantum Battery Metals announces $285K private placement"
+     "title": "巴西国家石油公司与EDF Power Solutions将在巴西开发2.12亿美元风电场",
+     "link": "https://finance.eastmoney.com/news/1355,202612243962692170.html",
+     "pubDate": "Thu, 24 Dec 2026 05:35:14 +0800",
+     "summary": "巴西国有石油公司巴西国家石油公司（Petrobras）表示，已与法国EDF Power Solutions签署协议，将在巴西巴伊亚州建设一座风电场，预计投资额为12亿雷亚尔（约合2.12亿美元）。 巴西国家石油公司在一份证券文件中表示，该风电场预计将于2029年投入运营，装机容量为167.4兆瓦。 巴西国家石油公司与EDF Power Solutions将各持有该项目50%的股权，并等额出资开发。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "巴西国家石油公司与EDF Power Solutions将在巴西开发2.12亿美元风电场"
     },
     {
-     "title": "美国总统特朗普：希望伊朗能乖乖的否则，我们就彻底解决他们他们已经走到尽头了",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962690754.html",
-     "pubDate": "Thu, 24 Dec 2026 05:30:19 +0800",
-     "summary": "美国总统特朗普：希望伊朗能乖乖的。否则，我们就彻底解决他们。他们已经走到尽头了。 （文章来源：金十数据快讯）",
+     "title": "SpaceX称曾对乌克兰境内“星链”服务限速",
+     "link": "https://finance.eastmoney.com/news/1351,202612243962691871.html",
+     "pubDate": "Thu, 24 Dec 2026 05:34:03 +0800",
+     "summary": "当地时间12月23日，美国太空探索技术公司（ SpaceX ）在一份声明中表示，在10月中旬获悉其网络服务可能被用于 无人机 作战后，该公司对乌克兰境内的“星链”服务实施了限速。 声明表示，为了防止滥用，该公司将乌克兰境内所有基于“星链”的 通信 速度限制在每小时80英里。 SpaceX 还表示，根据其与美国空军签订的合同，向乌克兰提供的“星盾”服务，仅限用于陆地和海上行动，不得用于航空器。 “星盾”由 SpaceX 研发，是“星链”系统的军用版本，主要为美国政府和军方服务。乌方10月起多次通报，搭载“星盾”终端的航空器时速一旦超过160公里就会遭遇“断网”，导致乌军多项任务中断。SpaceX",
      "source": "东方财富股票",
-     "zh": "美国总统特朗普：希望伊朗能乖乖的否则，我们就彻底解决他们他们已经走到尽头了"
+     "zh": "SpaceX称曾对乌克兰境内“星链”服务限速"
+    },
+    {
+     "title": "纳斯达克金龙中国指数收跌0.02%",
+     "link": "https://finance.eastmoney.com/news/11790,202612243962692965.html",
+     "pubDate": "Thu, 24 Dec 2026 05:33:24 +0800",
+     "summary": "当地的时间12月23日， 纳斯达克 金龙中国指数收跌0.02%，报5490.88点，绝大部分时间处于下跌状态，美股盘初冲高回落、尾盘再度短暂转涨。 万国数据 涨超5%， 世纪互联 涨超4%， 腾讯控股 涨超3%， 网易 、 哔哩哔哩 涨超1%， 爱奇艺 、 好未来 跌超1%， 小鹏集团 、 蔚来 跌超4%。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "纳斯达克金龙中国指数收跌0.02%"
+    },
+    {
+     "title": "早知天下事〔2026.12.24〕",
+     "link": "https://finance.eastmoney.com/news/11790,202612243962691638.html",
+     "pubDate": "Thu, 24 Dec 2026 05:32:51 +0800",
+     "summary": "习近平 对全国老干部工作作出重要指示强调，强化政治引领、管理监督、激励关怀，努力让广大老干部生活幸福、老有所为。 外交部发言人表示，欢迎更多外资企业融入中国创新链、产业链，在开放合作中实现共赢、促进发展。 截至2026年9月，我国网民规模达11.34亿人，较2025年12月增长836万人。 市场监管总局（国家标准委）批准发布《 汽车 操纵件、指示器及信号装置的标志》（GB 4094—2026）强制性国家标准。新规将自2027年7月1日起正式实施，适用于载客、载货类 汽车 。 前11个月，全国 统一大市场 建设稳步推进，全国省际贸易持续向好，跨省异地销售经营主体户数较快增长，交通 物流 省际运输",
+     "source": "东方财富股票",
+     "zh": "早知天下事〔2026.12.24〕"
     },
     {
      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -2242,14 +2346,6 @@ window.INDUSTRY_DATA = {
      "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
     },
     {
-     "title": "乌拉圭将于2027年1月1日起对中国公民免签",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962690053.html",
-     "pubDate": "Thu, 24 Dec 2026 05:29:24 +0800",
-     "summary": "蒙得维的亚消息：据乌拉圭政府23日发表声明，从2027年1月1日起，对持有带 电子 芯片普通护照、从该国5个主要口岸入境的中国公民实施免签政策。 根据声明，从乌拉圭的卡拉斯科国际 机场 、拉古纳-德尔绍斯国际 机场 、蒙得维的亚港、科洛尼亚-德尔萨克拉门托港和卡梅洛港入境、持有带 电子 芯片普通护照的中国公民，可免签入境停留最长90天，并可申请延长停留90天。 声明还说，该机制不适用于前往乌拉圭参加各类会议，或在乌拉圭居住、学习或工作的中国公民。上述人员仍需按规定办理签证。 据记者获悉，乌拉圭政府早前已通过对华免签政策的相关决议。 今年6月，乌拉圭外交部长卢贝特金在首都蒙得维的亚一场活动上宣布",
-     "source": "东方财富股票",
-     "zh": "乌拉圭将于2027年1月1日起对中国公民免签"
-    },
-    {
      "title": "US and China agree 6-month extension to trade truce",
      "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
      "pubDate": "Wed, 23 Dec 2026 21:28:25 GMT",
@@ -2258,92 +2354,12 @@ window.INDUSTRY_DATA = {
      "zh": "US and China agree 6-month extension to trade truce"
     },
     {
-     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-     "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-     "pubDate": "Wed, 23 Dec 2026 21:27:38 GMT",
-     "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-     "source": "CNBC",
-     "zh": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill"
-    },
-    {
-     "title": "Satellogic appoints Kevin McDonnell as new CFO",
-     "link": "https://seekingalpha.com/news/4686489-satellogic-appoints-kevin-mcdonnell-as-new-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 16:27:08 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Satellogic appoints Kevin McDonnell as new CFO"
-    },
-    {
-     "title": "Braemar Hotels & Resorts declares $0.01 dividend",
-     "link": "https://seekingalpha.com/news/4686491-braemar-hotels-and-resorts-declares-0_01-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 16:27:06 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Braemar Hotels & Resorts declares $0.01 dividend"
-    },
-    {
-     "title": "3 things to look out for on Thursday",
-     "link": "https://seekingalpha.com/news/4686486-3-things-to-look-out-for-on-thursday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 16:24:41 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "3 things to look out for on Thursday"
-    },
-    {
-     "title": "特朗普：伊朗已处于“穷途末路”",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962690983.html",
-     "pubDate": "Thu, 24 Dec 2026 05:23:36 +0800",
-     "summary": "特朗普：伊朗已处于“穷途末路”。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "特朗普：伊朗已处于“穷途末路”"
-    },
-    {
-     "title": "特朗普：希望伊朗能够守规矩",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962690897.html",
-     "pubDate": "Thu, 24 Dec 2026 05:23:19 +0800",
-     "summary": "特朗普：希望伊朗能够守规矩。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "特朗普：希望伊朗能够守规矩"
-    },
-    {
-     "title": "法国2027年总统选举将提前一周举行",
-     "link": "https://finance.eastmoney.com/news/1959,202612243962690466.html",
-     "pubDate": "Thu, 24 Dec 2026 05:22:55 +0800",
-     "summary": "法国总统府爱丽舍宫23日宣布，法国2027年总统选举投票将提前一周举行。 法国总统任期5年，选举采用“多数两轮投票制”。爱丽舍宫表示，经过与各方政治力量磋商，原定于2027年4月18日举行的总统选举第一轮投票最终确定于4月11日举行，原定于5月2日举行的第二轮投票定于4月25日举行。 据法国媒体报道，这一安排是因为原定第二轮投票日期紧邻“五一”国际劳动节，引发部分总统选举候选人反对。（ 新华网 ） （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "法国2027年总统选举将提前一周举行"
-    },
-    {
-     "title": "伊朗称两艘油轮在霍尔木兹海峡触雷起火",
-     "link": "https://finance.eastmoney.com/news/1356,202612243962690366.html",
-     "pubDate": "Thu, 24 Dec 2026 05:22:42 +0800",
-     "summary": "当地时间12月23日，伊朗伊斯兰革命卫队海军表示，两艘分别位于霍尔木兹海峡以东和以西的油轮，在进行原油船对船转运作业时触雷爆炸，并引发猛烈火灾。伊朗伊斯兰革命卫队海军警告，凡选择未经授权的航线通过霍尔木兹海峡，且未与海上交通管制中心进行协调的船只，都将面临果断的处置行动。（央视新闻） （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "伊朗称两艘油轮在霍尔木兹海峡触雷起火"
-    },
-    {
      "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
      "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
      "pubDate": "Wed, 23 Dec 2026 21:22:00 GMT",
      "summary": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
      "source": "MarketWatch",
      "zh": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?"
-    },
-    {
-     "title": "Linkhome issues $2.59M equity offering",
-     "link": "https://seekingalpha.com/news/4686484-linkhome-issues-259m-equity-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 16:21:58 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Linkhome issues $2.59M equity offering"
-    },
-    {
-     "title": "Sylvamo declares $0.45 dividend",
-     "link": "https://seekingalpha.com/news/4686488-sylvamo-declares-0_45-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 16:21:35 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Sylvamo declares $0.45 dividend"
     },
     {
      "title": "美通胀压力扩大、通胀保值资产抢手：五年期TIPS标售需求强劲",
@@ -2370,14 +2386,6 @@ window.INDUSTRY_DATA = {
      "zh": "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand"
     },
     {
-     "title": "美股三大指数集体收涨 纳指涨超1% Anthropic涨超10%、英伟达涨超4%",
-     "link": "https://finance.eastmoney.com/news/1345,202612233962618755.html",
-     "pubDate": "Thu, 24 Dec 2026 05:00:41 +0800",
-     "summary": "美东时间周三，美股三大指数集体收涨，截止收盘，道指涨0.65%，纳指涨1.14%，标普500指数涨0.82%， 大型科技股多数上涨，截至发稿， Anthropic 涨超10%，市值重回2万亿美元； 英伟达 涨超4%， SpaceX 涨超3%，AMD、 博通 、 奈飞 涨超2%。 纳斯达克 中国金龙指数收跌0.02%。热门中概股涨跌不一， 蔚来 、 小鹏集团 跌超4%， 腾讯控股 （ADR）涨超3%。 全球要闻 特朗普称暂无对伊朗动武计划 国际油价回落跌近2% 美国总统特朗普有关暂不对伊朗采取新军事行动的表态，暂时缓解了市场对中东石油供应进一步中断的担忧，国际油价周三承压回落。 美联储最青睐的通",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数集体收涨 纳指涨超1% Anthropic涨超10%、英伟达涨超4%"
-    },
-    {
      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
      "pubDate": "Wed, 23 Dec 2026 21:00:00 GMT",
@@ -2400,22 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
      "source": "MarketWatch",
      "zh": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack"
-    },
-    {
-     "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-     "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-     "pubDate": "Wed, 23 Dec 2026 20:36:29 GMT",
-     "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
-     "source": "CNBC",
-     "zh": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation"
-    },
-    {
-     "title": "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
-     "link": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
-     "pubDate": "Wed, 23 Dec 2026 20:21:00 GMT",
-     "summary": "Online retailers have used digital cookies to follow shoppers from click to click for years. Now, retail chains are patenting ways to do the exact same thing physically in your local produce aisle.",
-     "source": "MarketWatch",
-     "zh": "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online"
     },
     {
      "title": "特斯拉首次向私人客户交付Cybercab！售价不到3万美元，但每月不交订阅费开不了",
@@ -2448,6 +2440,14 @@ window.INDUSTRY_DATA = {
      "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
      "source": "CNBC",
      "zh": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts"
+    },
+    {
+     "title": "最新发票数据显示：全国省际贸易持续向好",
+     "link": "http://www.eeo.com.cn/2026/1224/1137574.shtml",
+     "pubDate": "Thu, 24 Dec 2026 01:26:30 +0800",
+     "summary": "12月23日，国家税务总局最新公布的发票数据显示，今年前11个月，全国统一大市场建设稳步推进，呈现三方面积极特点。 一是全国省际贸易持续向好。前11个月，全国省际贸易销售额占全部销售额的比重为41.4%，同比提高0.3个百分点。全国31个省份中，有17个省份的省际销售额同比正增长，增长面超五成。特别是重点地区的区域外销售额增长较快，前11个月，京津冀、长三角地区的区域外销售额增速分别快于这两个地区销售额总体增速...",
+     "source": "经济观察网",
+     "zh": "最新发票数据显示：全国省际贸易持续向好"
     }
    ]
   },

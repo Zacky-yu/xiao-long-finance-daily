@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/23 15:08:11",
+ "generated_at": "2026/12/23 15:10:03",
  "recent_days": 7,
  "industries": [
   {
@@ -2242,30 +2242,6 @@ window.INDUSTRY_DATA = {
      "zh": "亚洲市场出现分歧：日经指数因日本央行加息信号而下跌；恒生指数因英特尔人工智能芯片消息而上涨"
     },
     {
-     "title": "中一签浮盈约3.11万元！创业板新股首日涨超200%",
-     "link": "http://www.eeo.com.cn/2026/1223/1136825.shtml",
-     "pubDate": "Wed, 23 Dec 2026 14:28:09 +0800",
-     "summary": "周三（12月23日），万得数据显示，截至午间收盘，上证指数报3591.56点；深证成指报10546.35点；创业板指报2260.64点。沪深北三市半日成交额7428亿元。 行业板块方面，申万一级行业中，银行、煤炭、石油石化涨幅居前，分别上涨0.74%、0.60%、0.58%。 万得概念板块中，水产指数、光刻机指数、银行精选指数涨幅居前，分别上涨2.34%、2.22%、1.36%。 新股方面，创业板新股优邦科技今日上市，发行价28.08元/股，开...",
-     "source": "经济观察网",
-     "zh": "中一签浮盈约3.11万元！创业板新股首日涨超200%"
-    },
-    {
-     "title": "商务部：前11个月消费品以旧换新惠及超2.8亿人次",
-     "link": "http://www.eeo.com.cn/2026/1223/1136824.shtml",
-     "pubDate": "Wed, 23 Dec 2026 14:27:57 +0800",
-     "summary": "12月23日，商务部消费促进司负责人在解读2026年1月份至11月份我国消费市场情况时表示，1月份至11月份，我国消费市场规模稳步扩大，提质升级步伐加快，社会消费商品和服务零售总额同比（下同）增长2.5%。 一是商品消费稳中提质。1月份至11月份，社会消费品零售总额46.1万亿元，增长1.0%，其中，除汽车以外的消费品零售额增长2.8%。基本生活类商品增势良好，粮油食品、饮料、服装分别增长5.8%、4.6%、3.5%。升级类商品保持...",
-     "source": "经济观察网",
-     "zh": "商务部：前11个月消费品以旧换新惠及超2.8亿人次"
-    },
-    {
-     "title": "“冰雪户外第一股”坦博尔港交所上市",
-     "link": "http://www.eeo.com.cn/2026/1223/1136823.shtml",
-     "pubDate": "Wed, 23 Dec 2026 14:27:57 +0800",
-     "summary": "坦博尔成功上市，成为“冰雪户外第一股”，为观察中国冰雪户外品牌的发展提供了一个窗口。",
-     "source": "经济观察网",
-     "zh": "“冰雪户外第一股”坦博尔港交所上市"
-    },
-    {
      "title": "多只宽基ETF午后显著放量 沪深300ETF易方达10分钟成交超20亿",
      "link": "https://finance.eastmoney.com/news/1345,202612233962243924.html",
      "pubDate": "Wed, 23 Dec 2026 14:25:43 +0800",
@@ -2280,14 +2256,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Boxlight 批准 12 股反向分拆，以重新获得纳斯达克投标价格合规性"
-    },
-    {
-     "title": "福田汽车发布全场景NOA系统 商用车智驾进入“运营验证期”",
-     "link": "http://www.eeo.com.cn/2026/1223/1136795.shtml",
-     "pubDate": "Wed, 23 Dec 2026 14:12:16 +0800",
-     "summary": "福田汽车把NOA开进城配，瞄准的是商用车智能化最大的细分基本盘。5亿公里0事故为商用车智驾市场提供了一个有利的、已经被验证过的数据。但城配全场景NOA是否成立，取决于这套系统在载重变化、路线重排、人车混行的真实城配工况中的具体表现。",
-     "source": "经济观察网",
-     "zh": "福田汽车发布全场景NOA系统 商用车智驾进入“运营验证期”"
     },
     {
      "title": "Mitsubishi Electric invests in Starlab Space to target post-ISS commercial resupply",
@@ -2312,22 +2280,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Waymo 因未成年人预订乘车而面临加州 250 万美元的罚款"
-    },
-    {
-     "title": "台海观澜 | 台海对面三个岛链的美军在干吗\n——2027年两岸关系展望（一）",
-     "link": "http://www.eeo.com.cn/2026/1223/1136778.shtml",
-     "pubDate": "Wed, 23 Dec 2026 13:56:00 +0800",
-     "summary": "帕帕罗说：“（美军）时刻准备着（be ready every day）。”",
-     "source": "经济观察网",
-     "zh": "台海观澜 | 台海对面三个岛链的美军在干吗\n——2027年两岸关系展望（一）"
-    },
-    {
-     "title": "支持OPC创新创业，上海将发放词元补贴",
-     "link": "http://www.eeo.com.cn/2026/1223/1136758.shtml",
-     "pubDate": "Wed, 23 Dec 2026 13:52:45 +0800",
-     "summary": "本文来源：时代财经 12月23日，时代财经注意到，上海市政府办公厅于近日印发《关于加快人工智能驱动创新创业生态建设的实施意见》（下称“《实施意见》”），上海市经济信息化委同步印发“沪十条”配套措施。 据上海证券报，12月23日，上海市经济信息化委副主任蒲亚鹏在新闻通气会上表示，上海将着力培育以人工智能驱动经营活动的初创微型企业（OPC），建设全球OPC创业首选地。 据介绍，随着大模型与各类AI...",
-     "source": "经济观察网",
-     "zh": "支持OPC创新创业，上海将发放词元补贴"
     },
     {
      "title": "11月新能源销量TOP10：A0级小车引领纯电市场、小米澎程“重置”增程格局",
@@ -2400,6 +2352,54 @@ window.INDUSTRY_DATA = {
      "summary": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
      "source": "CNBC",
      "zh": "特朗普表示“没有立即计划”对伊朗采取新的军事行动"
+    },
+    {
+     "title": "Clint Eastwood, actor and director, 1930-2026",
+     "link": "https://www.ft.com/content/493faa5e-5ad7-458f-98d6-a6fcc601a1db?syn-25a6b1a6=1",
+     "pubDate": "Wed, 23 Dec 2026 02:33:55 GMT",
+     "summary": "After making his name in westerns and action flicks, he later became an Oscar-winning director — and mayor of Carmel",
+     "source": "Financial Times",
+     "zh": "克林特·伊斯特伍德，演员兼导演，1930-2026 年"
+    },
+    {
+     "title": "Is it fair to ask a family member for a loan right before Christmas?",
+     "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+     "pubDate": "Wed, 23 Dec 2026 01:00:00 GMT",
+     "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+     "source": "MarketWatch",
+     "zh": "圣诞节前向家人借钱公平吗？"
+    },
+    {
+     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+     "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+     "pubDate": "Wed, 23 Dec 2026 00:30:00 GMT",
+     "summary": "“I cannot get my head around spending.”",
+     "source": "MarketWatch",
+     "zh": "我 45 岁退休，拥有 500 万美元，没有任何债务。为什么我只能证明花钱购买商务舱旅行是合理的？"
+    },
+    {
+     "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+     "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+     "pubDate": "Wed, 23 Dec 2026 00:16:00 GMT",
+     "summary": "“We’re both married, and over the decades we’ve raised children.”",
+     "source": "MarketWatch",
+     "zh": "我 35 年的朋友非常关心别人的抵押贷款和房屋。我应该结束这段友谊吗？"
+    },
+    {
+     "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+     "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+     "pubDate": "Wed, 23 Dec 2026 00:10:00 GMT",
+     "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+     "source": "MarketWatch",
+     "zh": "我为我的侄子在 529 计划中投入了 5,000 美元——然后他的母亲收养了一只价值 1,000 美元的狗。我要报复吗？"
+    },
+    {
+     "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+     "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+     "pubDate": "Wed, 23 Dec 2026 00:01:00 GMT",
+     "summary": "“Her employer does not offer any retirement plan.”",
+     "source": "MarketWatch",
+     "zh": "我的女儿 39 岁，收入 115,000 美元，免租居住，并有 30,000 美元用于退休。追赶还来得及吗？"
     }
    ]
   },

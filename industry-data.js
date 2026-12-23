@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/23 12:31:56",
+ "generated_at": "2026/12/23 12:51:50",
  "recent_days": 7,
  "industries": [
   {
@@ -306,6 +306,14 @@ window.INDUSTRY_DATA = {
      "zh": "DIGITIMES Insight: Taiwanese IPC makers' 2026 revenue to surge 33.9% as raw material price hikes widen gross-margin gap"
     },
     {
+     "title": "Top Ten PC  Vendors In Q3",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-pc-cendors-in-q3-2026-12/",
+     "pubDate": "Wed, 23 Dec 2026 01:02:11 +0000",
+     "summary": "Thanks to AGS Devices for this one – the top ten PC vendors in Q3 2026: Lenovo Lenovo HP Dell Apple Apple Asus Saver Microsoft Samsung MSI Huawei The post Top Ten PC Vendors In Q3 appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Top Ten PC  Vendors In Q3"
+    },
+    {
      "title": "Four Giants and a Wedding",
      "link": "https://www.eetimes.com/four-giants-and-a-wedding/",
      "pubDate": "Wed, 23 Dec 2026 01:00:00 +0000",
@@ -362,6 +370,14 @@ window.INDUSTRY_DATA = {
      "zh": "yieldWerx IQ Reengineering Semiconductor Yield Intelligence for the Multi-Die Era"
     },
     {
+     "title": "Picture of the Day: Nasa brings the universe’s history to Piccadilly Circus",
+     "link": "https://www.electronicsweekly.com/blogs/gadget-master/picture-of-the-day/picture-of-the-day-nasa-brings-the-universes-history-to-piccadilly-circus-2026-12/",
+     "pubDate": "Tue, 22 Dec 2026 16:38:51 +0000",
+     "summary": "Cool. The first seven images from Nasa’s Nancy Grace Roman Space Telescope were recently beaming across London’s Piccadilly Circus. The DOOH (Digital Out of Home) screen, on the north-east side, […] The post Picture of the Day: Nasa brings the universe’s history to Piccadilly Circus appeared first o",
+     "source": "Electronics Weekly",
+     "zh": "Picture of the Day: Nasa brings the universe’s history to Piccadilly Circus"
+    },
+    {
      "title": "Chiplet Integration: From Architectural Ambition to Manufacturing Reality",
      "link": "https://semiwiki.com/chiplet/377465-chiplet-integration-from-architectural-ambition-to-manufacturing-reality/",
      "pubDate": "Tue, 22 Dec 2026 16:00:52 +0000",
@@ -376,6 +392,22 @@ window.INDUSTRY_DATA = {
      "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
      "source": "Semiconductor Today",
      "zh": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps"
+    },
+    {
+     "title": "Rigol DM5068 Digital Multimeter measures smart manufacturing",
+     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/rigol-dm5068-digital-multimeter-measures-smart-manufacturing-2026-12/",
+     "pubDate": "Tue, 22 Dec 2026 15:06:29 +0000",
+     "summary": "Saelig is distributing the Rigol DM5068 6½-Digit Digital Multimeter, built on Rigol’s DM5000 platform. It’s aimed at R&D, smart manufacturing, system integration, and new-energy applications. The DM5068 pairs 30 ppm […] The post Rigol DM5068 Digital Multimeter measures smart manufacturing appeared f",
+     "source": "Electronics Weekly",
+     "zh": "Rigol DM5068 Digital Multimeter measures smart manufacturing"
+    },
+    {
+     "title": "Warnings Mount",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/warnings-mount-2026-12/",
+     "pubDate": "Tue, 22 Dec 2026 14:30:44 +0000",
+     "summary": "Microsoft President Brad Smith warns that AI is slipping beyond human control as security experts struggle to keep up with the pace of AI advances. He cites multiple failures in […] The post Warnings Mount appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Warnings Mount"
     },
     {
      "title": "Mottronix Taps CEA-Leti to Scale Mott-RAM to 1 Mbit",
@@ -408,6 +440,22 @@ window.INDUSTRY_DATA = {
      "summary": "Following the global distribution agreement announced on 11 November, Sivers Semiconductors AB of Kista, Sweden (which supplies RF beam-former ICs and lasers for AI data-center, SATCOM, defense and telecom applications) has received a “significant” purchase order from electronics and semiconductors ",
      "source": "Semiconductor Today",
      "zh": "Sivers receives $5.8m initial InP laser purchase order from WT"
+    },
+    {
+     "title": "How storage design can reduce exposure to rising NAND costs",
+     "link": "https://www.electronicsweekly.com/news/business/how-storage-design-can-reduce-exposure-to-rising-nand-costs-2026-12/",
+     "pubDate": "Tue, 22 Dec 2026 12:00:29 +0000",
+     "summary": "When a qualified, lower-capacity eMMC device reaches end of life, manufacturers may have to buy more storage than their product needs, requiring them to weigh the higher component cost against […] The post How storage design can reduce exposure to rising NAND costs appeared first on Electronics Week",
+     "source": "Electronics Weekly",
+     "zh": "How storage design can reduce exposure to rising NAND costs"
+    },
+    {
+     "title": "Imperial College London announces 2027 Robotics Summer School",
+     "link": "https://www.electronicsweekly.com/news/design/stem/imperial-college-london-announces-2027-robotics-summer-school-2026-12/",
+     "pubDate": "Tue, 22 Dec 2026 11:37:31 +0000",
+     "summary": "Imperial College London has announced the launch of its 2027 Robotics Summer School. The Imperial College Robotics Forum is again inviting students and early career researchers from around the world […] The post Imperial College London announces 2027 Robotics Summer School appeared first on Electron",
+     "source": "Electronics Weekly",
+     "zh": "Imperial College London announces 2027 Robotics Summer School"
     },
     {
      "title": "PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "AI offers tremendous optimization potential, both in terms of finished product and time to market, but can it replace experts? The post Can AI Capture Chip Design Expertise? appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Can AI Capture Chip Design Expertise?"
-    },
-    {
-     "title": "AI Interconnect: Scale-Up Vs. Scale-Out Explained",
-     "link": "https://semiengineering.com/ai-interconnect-scale-up-vs-scale-out-explained/",
-     "pubDate": "Tue, 22 Dec 2026 08:02:23 +0000",
-     "summary": "Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements. The post AI Interconnect: Scale-Up Vs. Scale-Out Explained appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Interconnect: Scale-Up Vs. Scale-Out Explained"
-    },
-    {
-     "title": "Designing Quieter Ships With Acoustic Simulation Software",
-     "link": "https://semiengineering.com/designing-quieter-ships-with-acoustic-simulation-software/",
-     "pubDate": "Tue, 22 Dec 2026 08:01:14 +0000",
-     "summary": "No single computational method can resolve the full frequency spectrum of marine acoustics, so a hybrid of deterministic and statistical methods is essential. The post Designing Quieter Ships With Acoustic Simulation Software appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Designing Quieter Ships With Acoustic Simulation Software"
-    },
-    {
-     "title": "TekSiC closes SEK11m follow-on investment, after SEK16m first round",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/teksic-211226.shtml",
-     "pubDate": "Mon, 21 Dec 2026 22:42:52 GMT",
-     "summary": "Adding to adds to its SEK16m first-round funding (led by Turbine Capital and closed in July), TekSiC AB of Linköping, Sweden — which develops and manufactures systems and processes for silicon carbide (SiC) crystal growth, as well as semi-insulating SiC wafers — has completed a follow-on investment ",
-     "source": "Semiconductor Today",
-     "zh": "TekSiC closes SEK11m follow-on investment, after SEK16m first round"
-    },
-    {
-     "title": "How Deep a Moat Does PDF Solutions Have?",
-     "link": "https://semiwiki.com/eda/pdf-solutions/377345-how-deep-a-moat-does-pdf-solutions-have/",
-     "pubDate": "Mon, 21 Dec 2026 18:00:42 +0000",
-     "summary": "Examining the Moats Protecting PDF Solutions’ Infrastructure for Semiconductor Autonomy The decision to invest in a software company has become fraught with the fear that AI is coming to eat its business. As AI makes it easier and faster to build software and competing capabilities, investors increa",
-     "source": "SemiWiki",
-     "zh": "How Deep a Moat Does PDF Solutions Have?"
-    },
-    {
-     "title": "European photonic quantum computing developer orders Riber MBE 412 Cluster system",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/riber-211226.shtml",
-     "pubDate": "Mon, 21 Dec 2026 17:38:11 GMT",
-     "summary": "Molecular beam epitaxy (MBE) system maker Riber S.A. of Bezons, France has received an order for an automated MBE 412 Cluster system from a European photonic quantum computing developer...",
-     "source": "Semiconductor Today",
-     "zh": "European photonic quantum computing developer orders Riber MBE 412 Cluster system"
-    },
-    {
-     "title": "The Top 6 Tech Policy Stories of 2026",
-     "link": "https://spectrum.ieee.org/top-tech-policy-news-2026",
-     "pubDate": "Mon, 21 Dec 2026 16:00:02 +0000",
-     "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address i",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "The Top 6 Tech Policy Stories of 2026"
     }
    ]
   },
@@ -1666,6 +1666,70 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "2026年AI上市成绩单：58家企业扎堆上市，AI产业链进入估值分层时代",
+     "link": "https://www.tmtpost.com/8250249.html",
+     "pubDate": "Wed, 23 Dec 2026 12:40:23 +0800",
+     "summary": "2026年，AI产业链IPO“冷热分化”。",
+     "source": "钛媒体",
+     "zh": "2026年AI上市成绩单：58家企业扎堆上市，AI产业链进入估值分层时代"
+    },
+    {
+     "title": "硅谷AI 精英，正在排队找女巫算命",
+     "link": "https://www.huxiu.com/article/4916116.html?f=rss",
+     "pubDate": "Wed, 23 Dec 2026 12:33:17 +0800",
+     "summary": "本文来自微信公众号： 深潮 TechFlow ，作者：值得关注的，原文标题：《硅谷 AI 精英，正在排队找女巫算命》 如果你一直以为，硅谷是全世界最讲理性、最信科学、连喝水都要算卡路里的地方，Business Insider刚爆出来的这篇调查，大概率会让你笑出声。 今年秋天，OpenAI一个26人的创意团队坐在一起，正儿八经地开2027年规划会。 按理说，这帮站全球AI最前沿的人，聊的应该是模型路线、产品形态、增长指标。结果整场会议里，他们足足花了20分钟，极其认真地围着一份占星师报告展开激烈讨论。 因为报告显示，全组26个人里，居然没有一个水瓶座（在占星里，水瓶座代表发明和科技），倒是一口气",
+     "source": "虎嗅",
+     "zh": "硅谷AI 精英，正在排队找女巫算命"
+    },
+    {
+     "title": "荣耀，一家让人觉得陌生的公司",
+     "link": "https://www.huxiu.com/article/4916114.html?f=rss",
+     "pubDate": "Wed, 23 Dec 2026 12:31:29 +0800",
+     "summary": "本文来自微信公众号： 冯伟冯大白 ，作者：冯大白 对手机厂商来说，AI最容易卖出价钱的时候，可能是消费者买手机的那一天。 一项AI服务做得越好，消费者越有理由为它选一部贵些的手机。等到厂家打算按月收取服务费，这个人也越有理由认为，买手机时已经付过钱了。 过去几年，中国手机厂商都在争取让AI成为换机的理由。到了2026年，厂家还得重新估量那些已经卖出去、一时不会换掉的手机。多一个人经常请AI帮忙，就多了一份做生意的机会，也可能多出一笔要付上好几年的算力费。 在荣耀身上，这种变化格外明显。两年间，原来做手机的工程师带出了一支造人形机器人的队伍。留下来做手机的人，如今得跟阿里一起决定，用户交代给手机",
+     "source": "虎嗅",
+     "zh": "荣耀，一家让人觉得陌生的公司"
+    },
+    {
+     "title": "“梭哈”之后：AI消费硬件的魔幻一年",
+     "link": "https://www.huxiu.com/article/4916115.html?f=rss",
+     "pubDate": "Wed, 23 Dec 2026 12:30:32 +0800",
+     "summary": "本文来自微信公众号： 镜相工作室 ，编辑：胡苗，作者：镜相作者 2025年下半年，深圳AI消费硬件市场上演了不少“魔幻”场面。 投资人挤在深圳的咖啡馆里，追着大疆系的创业者签约。参与了这场热潮的投资人李志辰回忆，“不签不让走”。一个AI消费硬件项目，第一轮估值千万美元，几个月后，几家机构轮番加价，估值翻了十倍，产品和团队几乎没有变化。 创业者赵之赫当时只有一个关于情绪手链的构想，产品还未成型。但短短两三个月，就有二三十家投资机构找上门来。 那时，创业者担心的是自己跑得不够快，投资人担心的是错过下一个机会。一个新概念、一台原型机，甚至一个尚未验证的产品构想，都可能成为融资故事的起点。 一年后，情",
+     "source": "虎嗅",
+     "zh": "“梭哈”之后：AI消费硬件的魔幻一年"
+    },
+    {
+     "title": "Chinese AI developers are adapting to US chip curbs and distillation crackdowns by shifting to Huawei and Alibaba chips and seeking real-world training data (Bloomberg)",
+     "link": "https://www.techmeme.com/261222/p54#a261222p54",
+     "pubDate": "Tue, 22 Dec 2026 23:30:25 -0500",
+     "summary": "Bloomberg : Chinese AI developers are adapting to US chip curbs and distillation crackdowns by shifting to Huawei and Alibaba chips and seeking real-world training data &nbsp; &mdash;&nbsp; On a December Sunday afternoon, MiniMax Group Inc. packed hundreds of people into a new Thomas Heatherwick-des",
+     "source": "Techmeme",
+     "zh": "Chinese AI developers are adapting to US chip curbs and distillation crackdowns by shifting to Huawei and Alibaba chips and seeking real-world training data (Bloomberg)"
+    },
+    {
+     "title": "沙特COD拒收吃掉多少投放预算，该按什么阈值停投？",
+     "link": "https://www.baijing.cn/question/639613",
+     "pubDate": "Wed, 23 Dec 2026 04:28:04 +0000",
+     "summary": "沙特站一款客单价约180里亚尔的服饰品，独立站刚起量，月投放预算15万里亚尔，COD单量占比七成。最近两周拒收率从18%涨到31%，签收失败后每单还要承担约22里亚尔的回程运费和仓储费，等于每单CPA从原来的95里亚尔被抬到120里亚尔以上。已经试过缩短配送时效、下单后电话二次确认、把偏远地区从可配送范围里剔掉，拒收只降到26%。现在卡在不知道该按什么拒收率阈值停投某个广告组，还是先改预付定金比例，判断标准该怎么定？",
+     "source": "白鲸出海",
+     "zh": "沙特COD拒收吃掉多少投放预算，该按什么阈值停投？"
+    },
+    {
+     "title": "特朗普：已收到芯片管制法案，将谨慎审阅",
+     "link": "https://www.huxiu.com/article/4916113.html?f=rss",
+     "pubDate": "Wed, 23 Dec 2026 12:27:44 +0800",
+     "summary": "本文来自微信公众号： 芯智讯 ，编辑：芯智讯-浪客剑，作者：芯智讯-浪客剑，原文标题：《特朗普：已收到芯片管制法案，将谨慎审阅！》 当地时间12月22日，美国总统特朗普表示，他已收到美国国会通过的《2026年出口管制现代化法案》（S.6088），目前正在审阅，尚未决定是否签署。特朗普同日接受美国政治新闻网站Politico采访时表示，担心该法案影响中美贸易关系。 此前，该法案已在美国参议院以一致同意程序获得通过，并于美东时间12月21日在众议院以331票赞成、0票反对获得通过。美国政府出版局（GPO）已于12月22日公布法案最终文本。 截至北京时间12月23日上午，暂未见白宫公布特朗普签署或否",
+     "source": "虎嗅",
+     "zh": "特朗普：已收到芯片管制法案，将谨慎审阅"
+    },
+    {
+     "title": "刘强东出手了，俞浩肯收手吗？",
+     "link": "https://www.huxiu.com/article/4916112.html?f=rss",
+     "pubDate": "Wed, 23 Dec 2026 12:26:48 +0800",
+     "summary": "本文来自微信公众号： 字母榜 ，作者：张琳 俞浩确实没跑，他是去北京找钱了。 前几天，有网友拍到俞浩出现在首都机场的照片，“别让俞浩跑路”的声音一时满天飞。直到昨天京东官宣注资，网友才恍然大悟：原来俞浩这趟进京，是来密会东哥的。 京东到底要投多少钱？追觅的窟窿究竟有多大？“雪中送炭”的京东能不能把追觅从坑里拉出来？眼下犹未可知。 市场有传闻是20亿，也有说50亿的，但按网传俞浩那封求助信里写的“一周内得补50亿”来算，京东这点钱，恐怕填不上追觅的窟窿。 比起送钱，京东注资的更大价值，或许还在背书上。对于俞浩而言，当下最棘手的，是持续从银行和市场拿钱的资本信用受损。倘若追觅真能成了“京东系”的一",
+     "source": "虎嗅",
+     "zh": "刘强东出手了，俞浩肯收手吗？"
+    },
+    {
      "title": "擦亮职场健康底色，探索健康企业建设路径",
      "link": "https://www.tmtpost.com/8250234.html",
      "pubDate": "Wed, 23 Dec 2026 12:25:28 +0800",
@@ -1682,44 +1746,12 @@ window.INDUSTRY_DATA = {
      "zh": "医保改革如何兼顾群众用药保障与医药创新？"
     },
     {
-     "title": "京东注资追觅，强东哥决定帮小弟俞浩一把",
-     "link": "https://www.huxiu.com/article/4916108.html?f=rss",
-     "pubDate": "Wed, 23 Dec 2026 12:22:41 +0800",
-     "summary": "本文来自微信公众号： 出海湃 ，作者：凌铮 沉寂几个月之后，俞浩终于在朋友圈说话了。 12月22日，京东集团宣布决定向追觅科技注资。当晚，追觅创始人俞浩转发这份声明，感谢“东哥和京东在追觅最困难的时候”给予支持。 俞浩坦承了自己的失误，称对过去的经营决策和管理方式进行了反思。接下来，追觅要聚焦主业，先恢复生产、稳住团队，再逐步解决历史问题。 这番话与此前那个高调的俞浩形成了鲜明反差。 过去一年多，他带着追觅从扫地机器人、洗地机一路闯进大家电、手机、汽车等新领域，讲过宏大的“全生态”故事。如今，他最着急的，是让工厂重新顺畅地转起来。 京东的声明也没有回避追觅的处境。 它说追觅过去经营有失误，已经",
-     "source": "虎嗅",
-     "zh": "京东注资追觅，强东哥决定帮小弟俞浩一把"
-    },
-    {
-     "title": "抽一次血能查数十种癌症，FDA批准“滴血验癌”",
-     "link": "https://www.huxiu.com/article/4916107.html?f=rss",
-     "pubDate": "Wed, 23 Dec 2026 12:22:26 +0800",
-     "summary": "本文来自微信公众号： 经济观察网 ，作者：颜齐 Galleri在技术上确实是很大的突破，但在应用前景上，由于它的关键Ⅲ期临床试验结果不是特别理想，在医疗机构里的推广可能还是会有难度。 当地时间12月15日，美国食品药品监督管理局（FDA）批准GRAIL公司开发的Galleri血液检测上市，这是全球首个获得FDA批准的多癌种血液癌症筛查产品，也被市场俗称为“滴血验癌”。FDA器械与放射健康中心主任米歇尔・塔弗将其称为癌症筛查领域的“里程碑时刻”。 据每日经济新闻报道，长期从事免疫学研究的业内人士叶文（化名）表示，“Galleri在技术上确实是很大的突破，但在应用前景上，由于它的关键Ⅲ期临床试验结",
-     "source": "虎嗅",
-     "zh": "抽一次血能查数十种癌症，FDA批准“滴血验癌”"
-    },
-    {
-     "title": "头部机构“喜好”变了",
-     "link": "https://www.huxiu.com/article/4916105.html?f=rss",
-     "pubDate": "Wed, 23 Dec 2026 12:19:02 +0800",
-     "summary": "本文来自微信公众号： 小饭桌 ，作者：关注科技的，编辑：张丽娟 2026年的美元基金究竟在寻找什么？ 沉寂了几年之后，2026年，美元基金在中国创投市场又热闹了起来。 有数据显示，今年前三季度，共有31只外币基金完成新一轮募集，数量同比增加近两成；募集规模约合600亿元人民币，同比增长九成以上。 从红杉中国、五源资本、到今日资本、高榕创投……2026年陆续有机构启动或完成新一轮美元基金募集。与此同时，中东、东南亚等地区的出资人开始更多出现在美元基金的LP名单中。 过去，美元基金曾凭借全球化的募资网络和资本优势，深度参与中国互联网创业浪潮；如今，AI和硬科技提供了新的投资机会，创业者也在变化。 ",
-     "source": "虎嗅",
-     "zh": "头部机构“喜好”变了"
-    },
-    {
-     "title": "智驾收费了，车主们不打算让车企的2027年好过？",
-     "link": "https://www.huxiu.com/article/4916103.html?f=rss",
-     "pubDate": "Wed, 23 Dec 2026 12:14:57 +0800",
-     "summary": "本文来自微信公众号： 深氪新消费 ，作者：唐纳德 这是深氪新消费第2360期分享： 智驾收费，车企和车主谁最该慌？ 一辆车卖两遍？这没啥大惊小怪。 真正的麻烦是，厂家想完全靠产品定义与技术迭代换来大卖的时代，已经结束了。因为市场不一定为其买单。 其实，每一年年末岁初，总想谈谈汽车行业，没有其他原因，主要是热爱，去年探讨的更多是宏观的东西，今年想更多把视线放在与每个车主利益相关的事上：智驾收费。 看了一下市面上相关的文章，作者们大多是在谈智驾收费与其相关的博弈，实际上，我们更想把智驾车费与2027年整个车市的走向关联一起来看，否则难以回答智驾收费究竟于产业链有何影响的疑问。 与此同时，中国消费电",
-     "source": "虎嗅",
-     "zh": "智驾收费了，车主们不打算让车企的2027年好过？"
-    },
-    {
-     "title": "六成房子降价，东京中心二手房挂牌价创21年最大跌幅",
-     "link": "https://www.huxiu.com/article/4916102.html?f=rss",
-     "pubDate": "Wed, 23 Dec 2026 12:14:42 +0800",
-     "summary": "本文来自微信公众号： 经济观察网 ，作者：徐阳 2026年12月，东京核心六区二手公寓挂牌价平均降幅达8.5%，超过2008年雷曼危机时期，创2005年有记录以来最高。近六成房源降价，库存升至历史新高，价格连续七个月下跌。 12月22日，#日本东京房价大跌#冲上热搜。 据房地产研究机构东京Kantei数据，11月东京中心六区（千代田区、中央区、港区、新宿区、文京区、涩谷区）二手公寓挂牌折价平均幅度扩大至8.5%。该指标高于2008年雷曼危机时期的8.1%；近60%的房源出现降价。这两项指标均为2005年有可比记录以来的最高水平。 2020年以来，东京房源降价幅度大多在4.5%至接近6%之间，今",
-     "source": "虎嗅",
-     "zh": "六成房子降价，东京中心二手房挂牌价创21年最大跌幅"
+     "title": "中断一个多月后 NASA“旅行者 1 号”恢复向地球传回科学数据，45 年前的旧文档立功",
+     "link": "https://www.ithome.com/1/046/178.htm",
+     "pubDate": "Wed, 23 Dec 2026 04:20:42 GMT",
+     "summary": "IT之家 12 月 23 日消息，美国宇航局（NASA）喷气推进实验室（JPL）当地时间 12 月 22 日宣布，在中断一个多月后，“旅行者 1 号”探测器终于再次向地球传回科学数据。 任务团队于 12 月 17 日向“旅行者 1 号”发送指令，要求其恢复传输科学仪器采集的数据。 12 月 19 日，NASA 深空网络（DSN）成功接收到首批科学数据。 今年 11 月 14 日，“旅行者 1 号”突然停止传输科学数据和工程数据，但仍在持续发送无线电载波信号。正常情况下，探测器正是通过这一信号将数据传送至地面天线。 12 月 8 日，在任务团队将飞行数据子系统（FDS）恢复至正常设置后，“旅行者",
+     "source": "IT之家",
+     "zh": "中断一个多月后 NASA“旅行者 1 号”恢复向地球传回科学数据，45 年前的旧文档立功"
     },
     {
      "title": "How AI researcher Andrew Gritsevskiy stumbled upon public open-source files with disguised references to restricted Nvidia AI chips used by Alibaba inside China (Stu Woo/Wall Street Journal)",
@@ -1757,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "Can decoding dog DNA explain how genes influence personality?",
      "link": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
      "pubDate": "Wed, 23 Dec 2026 04:04:57 +0000",
-     "summary": "Article URL: https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality Comments URL: https://news.ycombinator.com/item?id=51018215 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality Comments URL: https://news.ycombinator.com/item?id=51018215 Points: 8 # Comments: 0",
      "source": "Hacker News",
      "zh": "Can decoding dog DNA explain how genes influence personality?"
     },
@@ -1794,20 +1826,20 @@ window.INDUSTRY_DATA = {
      "zh": "AI 科研泡沫被戳破？哈佛学者联手指出 Claude 生物学“低级硬伤”"
     },
     {
-     "title": "AI 威胁华尔街职场新人饭碗，银行考虑削减分析师招聘规模",
-     "link": "https://www.ithome.com/1/046/141.htm",
-     "pubDate": "Wed, 23 Dec 2026 03:43:50 GMT",
-     "summary": "IT之家 12 月 23 日消息，据《商业内幕》当地时间 22 日报道，AI 对华尔街职场新人饭碗的威胁越来越大。 AI 平台 Rogo 提供的调查数据显示，越来越多的银行高管预计，未来几年银行 招收的分析师会越来越少 。而这一预测的背景，是越来越多原本交给华尔街新人的工作 开始由 AI 接手 。 Rogo 的合作伙伴包括投行、私募股权投资公司等 500 多家金融机构。11 月，Rogo 对 20 家头部投行的运营和技术高管展开调查，结果显示，超过 70% 的受访者预计，今后每批新招的分析师人数将减少。5 月持这一看法的受访者仅占三分之一。 高管们看淡分析师招聘前景的同时， 使用 AI 的资深",
-     "source": "IT之家",
-     "zh": "AI 威胁华尔街职场新人饭碗，银行考虑削减分析师招聘规模"
-    },
-    {
      "title": "30人团队只有1个合规岗，CCPA的DSAR怎么排期才不崩？",
      "link": "https://www.baijing.cn/question/639611",
      "pubDate": "Wed, 23 Dec 2026 03:40:26 +0000",
      "summary": "我们做北美市场的SaaS工具，月活约40万，刚进入规模化阶段。上周收到第7封CCPA删除请求，按加州隐私法要求45天内响应，但团队30人里只有1个兼职合规岗，还要兼顾加拿大PIPEDA的咨询。试过用OneTrust的DSAR模板加手动导出CRM和日志数据，单条处理要3-4小时，现在积压了5条，最近一条已过22天。卡在数据分布在Salesforce、Snowflake和客服系统三处，没有统一身份映射。想确认：这种人手和排期下，是该先上自动化DSAR工具，还是先砍掉非必要数据源来缩短响应链路？",
      "source": "白鲸出海",
      "zh": "30人团队只有1个合规岗，CCPA的DSAR怎么排期才不崩？"
+    },
+    {
+     "title": "What one person can operate",
+     "link": "https://blog.leonbecker.de/what-one-person-can-actually-operate/",
+     "pubDate": "Wed, 23 Dec 2026 03:39:38 +0000",
+     "summary": "Article URL: https://blog.leonbecker.de/what-one-person-can-actually-operate/ Comments URL: https://news.ycombinator.com/item?id=51018034 Points: 5 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "What one person can operate"
     },
     {
      "title": "2027年AI Agent风险预警：白盒化治理成企业考题",
@@ -1853,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "The bitter lesson is still upon us",
      "link": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
      "pubDate": "Wed, 23 Dec 2026 02:59:09 +0000",
-     "summary": "Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/ Comments URL: https://news.ycombinator.com/item?id=51017768 Points: 11 # Comments: 1",
+     "summary": "Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/ Comments URL: https://news.ycombinator.com/item?id=51017768 Points: 14 # Comments: 1",
      "source": "Hacker News",
      "zh": "The bitter lesson is still upon us"
     },
@@ -1872,38 +1904,6 @@ window.INDUSTRY_DATA = {
      "summary": "Robbie Whelan / Wall Street Journal : Sources: an interagency panel suggested 20-30 names for Commerce's Entity List in summer 2025, including Megaspeed; Commerce took no action until November 2026 &nbsp; &mdash;&nbsp; Interagency panel recommended dozens of companies, but officials delayed action, ",
      "source": "Techmeme",
      "zh": "Sources: an interagency panel suggested 20-30 names for Commerce&apos;s Entity List in summer 2025, including Megaspeed; Commerce took no action until November 2026 (Robbie Whelan/Wall Street Journal)"
-    },
-    {
-     "title": "DeepSeek即将收费，小白一个月顶多花几块钱",
-     "link": "https://www.tmtpost.com/8249035.html",
-     "pubDate": "Wed, 23 Dec 2026 10:34:36 +0800",
-     "summary": "1.5亿人免费用的DeepSeek，现在要收钱了",
-     "source": "钛媒体",
-     "zh": "DeepSeek即将收费，小白一个月顶多花几块钱"
-    },
-    {
-     "title": "Ask HN: AI Labs, are there adults in the room?",
-     "link": "https://news.ycombinator.com/item?id=51017485",
-     "pubDate": "Wed, 23 Dec 2026 02:26:06 +0000",
-     "summary": "Obviously it's getting harder to know what's true and what's just hype/marketing/fud etc ... but worrying signals keep flashing. I'm not even talking about the constant barrage of massive hacks across the world, but i'm focusing on what (the hell) is going on at the labs. Ex: - \"Executives at OpenAI",
-     "source": "Hacker News",
-     "zh": "Ask HN: AI Labs, are there adults in the room?"
-    },
-    {
-     "title": "北美 AI 应用付费墙转化率卡在 2.1%，是继续加投放还是先改定价？",
-     "link": "https://www.baijing.cn/question/639608",
-     "pubDate": "Wed, 23 Dec 2026 02:25:40 +0000",
-     "summary": "一款 AI 写作助手，刚在北美（美国 / 加拿大）起量，团队 8 人，月投放预算 6 万美元，主要走 Meta 和 Google。近两周 CPI 从 1.9 美元涨到 3.4 美元，注册到订阅转化率只有 2.1%，首月订阅成本算下来超过 90 美元，而年订阅客单价才 79 美元，ROI 明显倒挂。已经试过把试用期从 7 天缩到 3 天、把年付折扣从 8 折调到 7 折，转化率只涨了 0.3 个百分点。现在纠结是先停投优化付费墙和定价，还是换渠道继续测试，想听做北美 AI 订阅的同行给个判断标准。",
-     "source": "白鲸出海",
-     "zh": "北美 AI 应用付费墙转化率卡在 2.1%，是继续加投放还是先改定价？"
-    },
-    {
-     "title": "哥伦比亚清关政策调整后，物流时效和成本该怎么重新算？",
-     "link": "https://www.baijing.cn/question/639607",
-     "pubDate": "Wed, 23 Dec 2026 02:02:22 +0000",
-     "summary": "做拉美汽配，主营哥伦比亚，团队12人，月发货约800票小包，走美客多和自建独立站。最近一次哥伦比亚进口清关规则调整后，我们发往波哥大的货在海关停留从平均3天涨到7天，空运头程报价从每公斤18元涨到26元，签收时效从12天拉到19天，差评率升到8%。已经试过换货代、改申报品名和拆小包，仍卡在清关预申报资料审核环节。现在纠结是继续空运保时效，还是改海运拼箱压成本，求判断标准。",
-     "source": "白鲸出海",
-     "zh": "哥伦比亚清关政策调整后，物流时效和成本该怎么重新算？"
     }
    ]
   },
@@ -1946,28 +1946,12 @@ window.INDUSTRY_DATA = {
      "zh": "OLED iPad Air could be just a few months away, here’s what to expect"
     },
     {
-     "title": "SpaceX recovers its entire Starship launch vehicle for the first time",
-     "link": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
-     "pubDate": "Wed, 23 Dec 2026 01:40:59 +0000",
-     "summary": "SpaceX says it's the first time an entire orbital launch system was recovered.",
-     "source": "Engadget",
-     "zh": "SpaceX recovers its entire Starship launch vehicle for the first time"
-    },
-    {
      "title": "Pixel Now Playing app rolling out ‘Tap to explore this song’",
      "link": "https://9to5google.com/2026/12/22/pixel-now-playing-explore/",
      "pubDate": "Wed, 23 Dec 2026 01:20:04 +0000",
      "summary": "After a major redesign in March , Google is giving Pixel Now Playing one last big update with “explore this song.” more…",
      "source": "9to5Google",
      "zh": "Pixel Now Playing app rolling out ‘Tap to explore this song’"
-    },
-    {
-     "title": "How to clear the cache on your Apple TV",
-     "link": "https://www.engadget.com/2347941/how-to-clear-cache-apple-tv/",
-     "pubDate": "Wed, 23 Dec 2026 01:00:00 +0000",
-     "summary": "Is your Apple TV lagging or stuttering? Here's how to clear its system and app caches in seconds, plus a few extra tricks to keep tvOS running smoothly.",
-     "source": "Engadget",
-     "zh": "How to clear the cache on your Apple TV"
     },
     {
      "title": "ChatGPT Skydive has a Christmas lights Easter egg",
@@ -1992,30 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "Alongside the Exynos 2700 chipset it announced earlier today, Samsung has unveiled the Exynos Modem 2700, its newest and most advanced 5G modem for smartphones. The part will be paired with that processor in Galaxy S27 series phones, bringing a smaller package, AI-assisted signal processing, and imp",
      "source": "GSMArena",
      "zh": "Samsung's Exynos Modem 2700 is bringing AI to Galaxy S27 connectivity"
-    },
-    {
-     "title": "One UI 9's best privacy feature is buried where almost no one will find it",
-     "link": "https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/",
-     "pubDate": "Wed, 23 Dec 2026 00:00:00 +0000",
-     "summary": "AI Network Guard cuts apps off from the internet altogether.",
-     "source": "Engadget",
-     "zh": "One UI 9's best privacy feature is buried where almost no one will find it"
-    },
-    {
-     "title": "Google Home received an update in time for Christmas: Here's what's different",
-     "link": "https://www.engadget.com/2354889/google-home-christmas-update-what-is-different/",
-     "pubDate": "Tue, 22 Dec 2026 23:29:46 +0000",
-     "summary": "Google has pushed a lot of updates to its Home ecosystem in recent weeks.",
-     "source": "Engadget",
-     "zh": "Google Home received an update in time for Christmas: Here's what's different"
-    },
-    {
-     "title": "Why it's important to regularly clean your Fitbit",
-     "link": "https://www.engadget.com/2347935/why-important-regularly-clean-fitbit/",
-     "pubDate": "Tue, 22 Dec 2026 23:00:00 +0000",
-     "summary": "Your fitness tracker can pick up a ton of bacteria.",
-     "source": "Engadget",
-     "zh": "Why it's important to regularly clean your Fitbit"
     },
     {
      "title": "Anyone can buy your home address right now – here’s how to fix that",
@@ -2098,14 +2058,6 @@ window.INDUSTRY_DATA = {
      "zh": "Chromecast with Google TV users say their devices keep forgetting volume control preferences"
     },
     {
-     "title": "What happens to your data when two tech companies merge?",
-     "link": "https://www.engadget.com/2347931/tech-companies-merge-what-happens-to-data/",
-     "pubDate": "Tue, 22 Dec 2026 21:00:00 +0000",
-     "summary": "Wondering what happens to your accounts, payment info and order history when companies like DoorDash and Instacart merge? Here's how to protect your data.",
-     "source": "Engadget",
-     "zh": "What happens to your data when two tech companies merge?"
-    },
-    {
      "title": "Samsung's newest flagship chip is missing one key upgrade for the Galaxy S27 line",
      "link": "https://www.gsmarena.com/samsungs_newest_flagship_chip_is_missing_one_key_upgrade_for_the_galaxy_s27_line-news-76026.php",
      "pubDate": "Tue, 22 Dec 2026 21:01:02 +0100",
@@ -2152,6 +2104,54 @@ window.INDUSTRY_DATA = {
      "summary": "Add a wearable AI device to Motorola’s growing list of launches at the start of the new year, according to a new leak for the Moto AI Pin. more…",
      "source": "9to5Google",
      "zh": "Leaked Motorola Moto AI Pin uses a physical cover to block the camera"
+    },
+    {
+     "title": "Deals: Fitbit Air, Google Pixel phone $499, Googlebook $400 off, S26 Ultra up to $490 off, more",
+     "link": "https://9to5google.com/2026/12/22/deals-fitbit-air-google-pixel-phone-googlebook-s26-ultra/",
+     "pubDate": "Tue, 22 Dec 2026 16:46:47 +0000",
+     "summary": "Now within less than 72 hours from the big day, we are highlighting the ongoing all-time lows on Fitbit Air and Fitbit Edge still shipping in time for Christmas Day (we also have options starting down at $82 ), as well as the best Amazon price ever on the entry model Pixel 10 unlocked in the vibrant",
+     "source": "9to5Google",
+     "zh": "Deals: Fitbit Air, Google Pixel phone $499, Googlebook $400 off, S26 Ultra up to $490 off, more"
+    },
+    {
+     "title": "Honor brings its ARRI-tuned Magic9 Pro Max to the Middle East",
+     "link": "https://www.gsmarena.com/honor_brings_its_arrituned_magic9_pro_max_to_the_middle_east-news-76023.php",
+     "pubDate": "Tue, 22 Dec 2026 17:23:02 +0100",
+     "summary": "Honor unveiled the Magic9 Pro Max in September, followed by its international debut last month. Today, the company is opening pre-orders in the UAE and other markets in the region, after holding what it calls its largest global imaging technology event at Emirates Palace Mandarin Oriental in Abu Dha",
+     "source": "GSMArena",
+     "zh": "Honor brings its ARRI-tuned Magic9 Pro Max to the Middle East"
+    },
+    {
+     "title": "Polaroid and other instant camera photos that take you back in time",
+     "link": "https://www.dpreview.com/articles/polaroid-and-other-instant-camera-photos-that-take-you-back-in-time/",
+     "pubDate": "Tue, 22 Dec 2026 16:04:49 +0000",
+     "summary": "From a huge Polaroid collection to a steam engine shot on a modified 95A, readers share their favorite instant camera photos. What are some of yours?",
+     "source": "DPReview",
+     "zh": "Polaroid and other instant camera photos that take you back in time"
+    },
+    {
+     "title": "Google’s Pixel 11 series is getting a price hike in 2027, but not for everyone",
+     "link": "https://9to5google.com/2026/12/22/googles-pixel-11-series-is-getting-a-price-hike-in-2027-but-not-for-everyone/",
+     "pubDate": "Tue, 22 Dec 2026 15:45:00 +0000",
+     "summary": "While it won’t be global, at least for now, Google’s Pixel 11 series will be getting a price hike to start the new year. more…",
+     "source": "9to5Google",
+     "zh": "Google’s Pixel 11 series is getting a price hike in 2027, but not for everyone"
+    },
+    {
+     "title": "Mitchell’s 2026 Photo of the Year: Portraits of a city on fire",
+     "link": "https://www.dpreview.com/photography/mitchell-clarks-2026-photo-of-the-year-portraits-of-a-city-on-fire/",
+     "pubDate": "Tue, 22 Dec 2026 13:00:00 +0000",
+     "summary": "Living through a historical event can often provide some good photographic opportunities, as a mild silver lining.",
+     "source": "DPReview",
+     "zh": "Mitchell’s 2026 Photo of the Year: Portraits of a city on fire"
+    },
+    {
+     "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+     "link": "https://sspai.com/post/121233",
+     "pubDate": "Tue, 22 Dec 2026 17:03:00 +0800",
+     "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
+     "source": "少数派",
+     "zh": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据"
     }
    ]
   },
@@ -2161,6 +2161,30 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+     "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+     "pubDate": "Wed, 23 Dec 2026 04:45:19 GMT",
+     "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+     "source": "CNBC",
+     "zh": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say"
+    },
+    {
+     "title": "太反常！实控人被捕股价反而涨停 股民直呼长见识",
+     "link": "https://finance.eastmoney.com/news/1345,202612233962188874.html",
+     "pubDate": "Wed, 23 Dec 2026 12:36:32 +0800",
+     "summary": "据21财经雷达，12月23日， 南卫股份 （603880.SH）以8.58元/股低开后，快速拉升走强直至涨停，截至午间收盘，报9.47元/股，换手率达5.71%。而就在前一日盘后，公司公告：实际控制人李平被检察机关批准逮捕。 实控人被批捕与股价涨停的反差，引发投资者热议。有投资者在投资社交平台留言称“这是什么情况”“活到老学到老”“长见识了”。另有投资者猜测公司存在暂未披露的重大利好。 对此，21财经记者以投资者身份致电 南卫股份 ，接线工作人员表示， 对公司今日涨停一事并不了解具体情况，公司不存在应披露而未披露的利好消息；李平虽为公司实际控制人，但未在公司担任任何职务，其被捕不会对公司生产经",
+     "source": "东方财富资讯",
+     "zh": "太反常！实控人被捕股价反而涨停 股民直呼长见识"
+    },
+    {
+     "title": "带着三个AI“搭子”，他在一块GPU上让大模型学会自我进化｜我和我的AI搭子",
+     "link": "http://www.eeo.com.cn/2026/1223/1136576.shtml",
+     "pubDate": "Wed, 23 Dec 2026 12:22:20 +0800",
+     "summary": "当前的AI时代好比刚刚开启的淘金时代，技术平权已让每个人手里都拿到了一把前所未有的锋利铲子，接下来只看你敢不敢动手去铲，看谁行动得更快一些。",
+     "source": "经济观察网",
+     "zh": "带着三个AI“搭子”，他在一块GPU上让大模型学会自我进化｜我和我的AI搭子"
+    },
     {
      "title": "和AI深聊两周，能拼出一个人的一生吗？｜我和我的AI搭子",
      "link": "http://www.eeo.com.cn/2026/1223/1136557.shtml",
@@ -2218,52 +2242,28 @@ window.INDUSTRY_DATA = {
      "zh": "牙膏比科技还贵？必需消费品估值21倍、科技股仅13倍，大摩Wilson列出2027年十条判断"
     },
     {
-     "title": "快意电梯4.68亿元并购江木智能获股东会通过",
-     "link": "https://finance.eastmoney.com/news/11219,202612233962183616.html",
-     "pubDate": "Wed, 23 Dec 2026 11:56:05 +0800",
-     "summary": "12月22日晚间， 快意电梯 (002774)披露公告，公司2026年第一次临时股东会审议通过了《关于对上海江木智能科技有限公司进行增资及股权收购的议案》。随着股东会表决通过，本次收购已完成上市公司层面的决策流程，进入交割实施阶段。 据此前公告，本次收购拟以自有及自筹资金合计4.68亿元，通过“定向增资+存量 股权转让 ”组合方式实施，最终 取得江木智能60%股权并实现绝对控股 。其中5000万元用于定向增资，补充标的营运及研发资金；4.18亿元用于受让原股东存量股权。交易全部以现金支付，不涉及发行股份，不稀释现有股东持股比例。 为保障交易质量与标的稳定经营，本次交易设置多重约束机制： 业绩承",
-     "source": "东方财富股票",
-     "zh": "快意电梯4.68亿元并购江木智能获股东会通过"
-    },
-    {
-     "title": "蔚来、宁德时代围绕大圆柱电池、换电业务及电池长寿命技术等深化合作",
-     "link": "https://finance.eastmoney.com/news/11219,202612233962183522.html",
-     "pubDate": "Wed, 23 Dec 2026 11:54:55 +0800",
-     "summary": "北京商报讯（记者王天逸）12月23日， 宁德时代 发文称， 蔚来 公司与 宁德时代 近日举行全面深化战略合作签约仪式。双方将充分发挥各自在整车研发制造、动力 电池 技术、产业链布局等领域的优势，围绕大圆柱 电池 、换电业务及 电池 长寿命技术等三个领域进一步深化合作，携手推动 新能源 汽车 技术进步与产业链高质量发展。 蔚来 创始人、董事长、CEO李斌，首席财务官、 蔚来 能源负责人曲玉与 宁德时代 董事长兼CEO曾毓群，市场体系联席总裁杨峻等共同出席并见证签约。蔚来供应链发展副总裁潘昱与 宁德时代 市场体系副总裁刘畅延代表双方签署协议。 （文章来源：北京商报）",
-     "source": "东方财富股票",
-     "zh": "蔚来、宁德时代围绕大圆柱电池、换电业务及电池长寿命技术等深化合作"
+     "title": "抽一次血能查数十种癌症，FDA批准“滴血验癌”",
+     "link": "http://www.eeo.com.cn/2026/1223/1136489.shtml",
+     "pubDate": "Wed, 23 Dec 2026 11:55:06 +0800",
+     "summary": "Galleri在技术上确实是很大的突破，但在应用前景上，由于它的关键Ⅲ期临床试验结果不是特别理想，在医疗机构里的推广可能还是会有难度。",
+     "source": "经济观察网",
+     "zh": "抽一次血能查数十种癌症，FDA批准“滴血验癌”"
     },
     {
      "title": "红利走强+寒潮推动！煤炭股相对强势 融资客最新抢筹17股（名单）",
      "link": "https://finance.eastmoney.com/news/11139,202612233962183213.html",
      "pubDate": "Wed, 23 Dec 2026 11:54:45 +0800",
      "summary": "煤炭 板块12月23日早盘相对强势，板块中 广汇能源 、 淮北矿业 、 电投能源 、 华阳股份 、 新集能源 等涨幅靠前。 煤炭 供需矛盾凸显 在不少机构看来，当下 煤炭 板块呈现需求增长，但供给在收缩的结构性矛盾。而这将对煤炭板块形成支撑。 国际能源署（IEA）近期发布的《煤炭2026》年度报告显示，2026年全球煤炭需求预计达到 89亿吨的 历史新高 ，较2025年增加约6500万吨。 可需求创纪录的同时，供应端却在收缩。IEA测算，约8000万吨新增煤炭需求可直接归因于中东冲突，略超一半通过进口贸易满足。增量虽不足全球总需求的1%，却足以将此前预期的“小幅下降”扭转为 历史新高 。 这说",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "红利走强+寒潮推动！煤炭股相对强势 融资客最新抢筹17股（名单）"
     },
     {
-     "title": "从百万亿美元梦，到等来“救命钱”：追觅经历了什么？",
-     "link": "https://finance.eastmoney.com/news/11231,202612233962183754.html",
-     "pubDate": "Wed, 23 Dec 2026 11:54:21 +0800",
-     "summary": "冬至夜长，追觅等来了“白衣骑士”。12月22日， 京东 宣布向追觅注资 。 消息传来，追觅一位内部人员感叹：“熬那么久还是有好的结果。”据报道，这笔约20亿元的投资经中间人牵线对接刘强东，半个月前已敲定。 此前一段时间，退出2027年CES、App停服、股权冻结、账款传闻接连出现，追觅的资金压力不断累积。 京东 看中的是追觅 海外营收近八成、业务覆盖120多个国家 的出海底子，希望帮它稳住经营和团队。 追觅创始人俞浩发文致谢，也反思了此前的经营决策，称眼下最要紧的是恢复生产、稳住团队、逐步解决历史问题。从年初高调扩张到年中收缩聚焦清洁主业，这个冬至，追觅能否借这簇“微火”触底回升，仍需时间给出",
-     "source": "东方财富股票",
-     "zh": "从百万亿美元梦，到等来“救命钱”：追觅经历了什么？"
-    },
-    {
-     "title": "凯瑞德成立锡业公司 含矿物洗选加工业务",
-     "link": "https://finance.eastmoney.com/news/11219,202612233962182074.html",
-     "pubDate": "Wed, 23 Dec 2026 11:51:58 +0800",
-     "summary": "企查查APP显示，近日， 凯瑞德 锡业（保山）有限公司成立，经营范围包含：选矿；矿产资源储量评估服务；矿物洗选加工；常用 有色金属 冶炼等。企查查股权穿透显示，该公司由 凯瑞德 全资持股。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "凯瑞德成立锡业公司 含矿物洗选加工业务"
-    },
-    {
-     "title": "12月23日午间涨停复盘：29股涨停 东信和平4天2板",
-     "link": "https://stock.eastmoney.com/news/11781,202612233962181742.html",
-     "pubDate": "Wed, 23 Dec 2026 11:51:56 +0800",
-     "summary": "今日午盘沪指 跌 0.32%，深成指 跌 0.71%，创业板指 跌 1.06%，今日午盘大盘成交额7382.25亿，较上个交易日缩量1297.83亿。 涨停个股数量方面，今日午盘共计29股涨停，另有16只个股盘中一度触及涨停，封板率64.44%。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "12月23日午间涨停复盘：29股涨停 东信和平4天2板"
+     "title": "高盛上调供应缺口！稀土永磁异动 主力埋伏这些票(附股)",
+     "link": "https://finance.eastmoney.com/news/11139,202612233962181380.html",
+     "pubDate": "Wed, 23 Dec 2026 11:44:35 +0800",
+     "summary": "周三 稀土永磁 概念走强，截至午间收盘， 英洛华 涨停， 大地熊 、 中科磁业 等强势跟涨。 消息面上，上海有色网（SMM）报价显示， 氧化镨钕现货价格12月21日、22日连续两日上涨 ，22日均价较前一交易日上行0.34%，持货商报价跟涨至高位，低价货源收紧。氧化镨钕是钕铁硼永磁体的关键原料，价格走向直接牵动磁材产业链盈利预期。 中国的资源地位是这轮供需叙事的基础。美国地质调查局（USGS）数据显示，2025年全球 稀土 储量超过7500万吨， 中国储量为4400万吨 。全球 稀土 矿产量约39万吨，其中中国约27万吨，占69.2%。 制度层面，国内 稀土 供给受开采、冶炼分离总量指标调控。",
+     "source": "东方财富资讯",
+     "zh": "高盛上调供应缺口！稀土永磁异动 主力埋伏这些票(附股)"
     },
     {
      "title": "Bank of Korea staff vow ‘all-out war’ as government confirms relocation plan",
@@ -2338,30 +2338,6 @@ window.INDUSTRY_DATA = {
      "zh": "Trump says &apos;no immediate plan&apos; for new military action against Iran"
     },
     {
-     "title": "特朗普称芯片在中国制造 民进党当局称是“错误言论” 国台办回应",
-     "link": "https://finance.eastmoney.com/news/1344,202612233962170581.html",
-     "pubDate": "Wed, 23 Dec 2026 11:10:41 +0800",
-     "summary": "12月23日，国务院台湾事务办公室举行例行新闻发布会，发言人张晗就近期两岸热点问题回答记者提问。 有记者提问，近日，美国总统特朗普在接受采访时多次表示“芯片是在台湾制造的，确切地说，芯片是在中国制造”，引发舆论关注。民进党当局回应称“这是错误言论”，请问对此有何评论？ 张晗表示，台湾是中国的一部分，一个中国原则是中美关系的政治基础，也是国际社会的普遍共识和国际关系的基本准则。“台独”分裂没有生存空间，民进党当局妄图挑战国际社会一中格局，只会自取其辱、必遭失败。 （文章来源：央视新闻）",
-     "source": "东方财富资讯",
-     "zh": "特朗普称芯片在中国制造 民进党当局称是“错误言论” 国台办回应"
-    },
-    {
-     "title": "连续两日走强！银行板块成资金“避风港” 多股获融资客抢筹(名单)",
-     "link": "https://finance.eastmoney.com/news/11822,202612233962169642.html",
-     "pubDate": "Wed, 23 Dec 2026 11:08:34 +0800",
-     "summary": "银行 板块连续两日上涨，周二38只成分股逆势收涨。机构认为，基本面与资金面双稳之下， 银行 \"安全资产\"配置价值凸显。 市场普跌下 银行 板块逆势走强 12月22日，A股三大指数集体收跌，全市场超4400股下跌，银行板块却逆势走强。截至收盘， 中证银行指数上涨1.5% ，42只银行股中38只收涨， 中信银行 以3.28%的涨幅领衔， 上海银行 、 沪农商行 、 齐鲁银行 、 宁波银行 涨超2%， 交通银行 、 农业银行 等18股涨逾1%，其中 沪农商行 股价突破 历史新高 。 12月23日，银行板块延续强势，连续第二个交易日上涨。 银行走强的背后，是 资金的避险与配置需求共振 。岁末年初，市场",
-     "source": "东方财富资讯",
-     "zh": "连续两日走强！银行板块成资金“避风港” 多股获融资客抢筹(名单)"
-    },
-    {
-     "title": "氧化镨钕两连涨！稀土永磁反复活跃 11股融资净买入超千万(名单)",
-     "link": "https://finance.eastmoney.com/news/11822,202612233962159913.html",
-     "pubDate": "Wed, 23 Dec 2026 10:44:14 +0800",
-     "summary": "氧化镨钕现货连续两日上行， 稀土永磁 概念反复活跃。近一周11股获融资净买入超千万元，机构看好供需缺口下板块景气度。 现货挺价叠加并购整合 稀土 产业链利好密集释放 上海有色网(SMM)报价显示， 氧化镨钕现货价格12月21日止跌回升 ，12月22日均价继续上行，较前一交易日上涨0.34%，持货商报价跟涨至高位，低价货源收紧，挺价意愿较强；镨钕金属则在原料成本支撑下跟涨，金属企业报价重心随之上移。 包头 稀土 产品交易所数据显示，12月22日氧化镨钕均价73.50万元/吨，上涨0.22万元/吨； 金属镨钕 均价89.35万元/吨，上涨0.16万元/吨。生意社数据另显示，截至12月22日，镨钕氧",
-     "source": "东方财富资讯",
-     "zh": "氧化镨钕两连涨！稀土永磁反复活跃 11股融资净买入超千万(名单)"
-    },
-    {
      "title": "Clint Eastwood, actor and director, 1930-2026",
      "link": "https://www.ft.com/content/493faa5e-5ad7-458f-98d6-a6fcc601a1db?syn-25a6b1a6=1",
      "pubDate": "Wed, 23 Dec 2026 02:33:55 GMT",
@@ -2400,6 +2376,30 @@ window.INDUSTRY_DATA = {
      "summary": "“I cannot get my head around spending.”",
      "source": "MarketWatch",
      "zh": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
+    },
+    {
+     "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+     "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+     "pubDate": "Wed, 23 Dec 2026 00:16:00 GMT",
+     "summary": "“We’re both married, and over the decades we’ve raised children.”",
+     "source": "MarketWatch",
+     "zh": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?"
+    },
+    {
+     "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+     "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+     "pubDate": "Wed, 23 Dec 2026 00:10:00 GMT",
+     "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+     "source": "MarketWatch",
+     "zh": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?"
+    },
+    {
+     "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+     "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+     "pubDate": "Wed, 23 Dec 2026 00:01:00 GMT",
+     "summary": "“Her employer does not offer any retirement plan.”",
+     "source": "MarketWatch",
+     "zh": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?"
     }
    ]
   },

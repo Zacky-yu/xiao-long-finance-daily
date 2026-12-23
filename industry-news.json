@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/23 16:31:50",
+ "generated_at": "2026/12/23 16:40:24",
  "recent_days": 7,
  "industries": [
   {
@@ -257,6 +257,22 @@
    "total": 9,
    "items": [
     {
+     "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+     "link": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:51 +0000",
+     "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
+    },
+    {
+     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
+     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
+     "source": "Semiconductor Engineering",
+     "zh": "Chip Industry Technical Paper Roundup: Dec. 23"
+    },
+    {
      "title": "Blog Review: Dec. 23",
      "link": "https://semiengineering.com/blog-review-dec-23-2/",
      "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
@@ -479,22 +495,6 @@
      "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
-    },
-    {
-     "title": "2026 In Review: Faster Design, Harder To Trust",
-     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
-     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
-     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "2026 In Review: Faster Design, Harder To Trust"
-    },
-    {
-     "title": "A Link Is Not Architecture",
-     "link": "https://semiengineering.com/a-link-is-not-architecture/",
-     "pubDate": "Tue, 22 Dec 2026 08:05:01 +0000",
-     "summary": "Why multi-die systems need more than die-to-die connectivity. The post A Link Is Not Architecture appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "A Link Is Not Architecture"
     }
    ]
   },
@@ -1457,6 +1457,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+     "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+     "pubDate": "Wed, 23 Dec 2026 03:30:49 -0500",
+     "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+     "source": "BleepingComputer",
+     "zh": "Man pleads guilty to laundering crypto stolen in $190 million heist"
+    },
+    {
      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
      "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
      "pubDate": "Wed, 23 Dec 2026 13:51:46 +0530",
@@ -1601,14 +1609,6 @@
      "zh": "1 Million Email Addresses Exposed in Nestle Data Breach"
     },
     {
-     "title": "Archetyp dark web marketplace admin gets nine years in prison",
-     "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-     "pubDate": "Tue, 22 Dec 2026 07:17:34 -0500",
-     "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-     "source": "BleepingComputer",
-     "zh": "Archetyp dark web marketplace admin gets nine years in prison"
-    },
-    {
      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
      "pubDate": "Tue, 22 Dec 2026 17:31:04 +0530",
@@ -1665,20 +1665,68 @@
    "total": 18,
    "items": [
     {
-     "title": "豆包输入法 iOS 端更新 1.6.12 版，语音输入支持免跳转",
-     "link": "https://www.ithome.com/1/046/354.htm",
-     "pubDate": "Wed, 23 Dec 2026 08:18:03 GMT",
-     "summary": "IT之家 12 月 23 日消息，豆包输入法官方昨日宣布，豆包输入法 iOS 端更新， 语音输入支持免跳转 。 开启「免跳转」模式，一次也不用跳转，不用常驻后台，在当前界面就能直接说。 IT之家附使用方法： iPhone 15 及以上机型 ，更新到最新版豆包输入法（目前为 1.6.12），即可开启 开启方式 ：设置 → 语音转文字 → 语音输入模式 → 免跳转 据介绍，豆包输入法采用豆包同款语音识别，支持方言、专业术语、中英混输等多种语音识别能力，还支持跨段直接复制粘贴，已覆盖 Windows、macOS、iOS、Android 和鸿蒙平台。",
-     "source": "IT之家",
-     "zh": "豆包输入法 iOS 端更新 1.6.12 版，语音输入支持免跳转"
+     "title": "别再抱幻想：美国新法案把半导体设备\"售后\"也写进了许可",
+     "link": "https://www.huxiu.com/article/4916193.html?f=rss",
+     "pubDate": "Wed, 23 Dec 2026 16:31:36 +0800",
+     "summary": "本文来自微信公众号： 芯师爷 ，作者：Domi 12月22日，冬至。中国半导体行业协会发声明，恳请政府在权益受损时反制、精准制裁推动单边限制的境外机构和企业、重新审定自美半导体产品进口关税，末了一句留给同行：\"不要再抱有任何幻想\"。 同一天，特朗普被问到会不会签国会刚送来的芯片法案，答：\"我们拭目以待，我正在审阅，刚刚收到它。\"当天他又对《华尔街日报》说，这东西一旦成法，\"可能把芯片股压得很低，对我们不利，因为我们自己也在造芯片\"。 需要说明的是，这次更新的芯片法案，不是2022年那个527亿美元的《芯片法案》（CHIPS Act，补贴），而是《2026年出口管制现代化法案》（S.6088），",
+     "source": "虎嗅",
+     "zh": "别再抱幻想：美国新法案把半导体设备\"售后\"也写进了许可"
     },
     {
-     "title": "消息称荣耀 Robot Phone 手机二代也在做，暂定明年 Q2 登场",
-     "link": "https://www.ithome.com/1/046/353.htm",
-     "pubDate": "Wed, 23 Dec 2026 08:16:10 GMT",
-     "summary": "IT之家 12 月 23 日消息，博主 @旺仔百事通 今日发文透露， 荣耀 Robot Phone 二代也在做 ，暂定明年 Q2 登场。他表示：“这个时间也算是个甜点时间，肯定没有一代那么迟了， 一代的很多痛点也会解决 。” 据IT之家此前报道，今年 8 月 12 日， 全球首款机器人手机 —— 荣耀 Robot Phone 正式发布 ，定价 9,999 元起。该机是荣耀与顶级电影摄影机厂商 ARRI（阿莱）合作的首款落地产品， 搭载高通骁龙 8 Elite Gen5 处理器 ，内置 7060mAh 电池，定价为 9999 元起。 今年 6 月，在荣耀 Robot Phone 的预热视频中，荣",
+     "title": "八部门：支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目",
+     "link": "https://www.ithome.com/1/046/362.htm",
+     "pubDate": "Wed, 23 Dec 2026 08:30:08 GMT",
+     "summary": "IT之家 12 月 23 日消息，国家发展改革委官网 12 月 22 日发布公告，经国务院同意，近日，国家发展改革委、科技部、工业和信息化部、自然资源部、住房城乡建设部、交通运输部、水利部、国家能源局联合印发《 关于完善民营企业参与国家重大项目建设长效机制的实施方案 》（以下简称《实施方案》）。 《实施方案》要求，坚持“两个毫不动摇”，坚持平等对待、公平竞争、同等保护、共同发展，对适宜以市场化方式组织实施、符合市场准入制度规定的国家重大项目，完善鼓励支持与规范监管并重的长效机制，拓展参与空间，规范参与程序，在依法依规、一视同仁、自主自愿的前提下， 引导符合条件的民营企业参与国家重大项目建设 ，",
      "source": "IT之家",
-     "zh": "消息称荣耀 Robot Phone 手机二代也在做，暂定明年 Q2 登场"
+     "zh": "八部门：支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目"
+    },
+    {
+     "title": "面对中国车企竞争：丰田与日产洽谈发动机采购合作，双方还考虑资本联盟",
+     "link": "https://www.ithome.com/1/046/361.htm",
+     "pubDate": "Wed, 23 Dec 2026 08:28:19 GMT",
+     "summary": "IT之家 12 月 23 日消息，据日经新闻今日报道，丰田汽车与日产汽车正在就发动机采购合作展开谈判，双方还在考虑建立资本合作关系，丰田可能通过入股的方式成为日产股东。 与此同时，日产也在与本田汽车就资本合作进行磋商，相关讨论可能进一步推动双方深化合作。 随着比亚迪等中国汽车制造商加快全球市场扩张，日本汽车产业的整合趋势正在增强。2025 年，中国车企全球销量达到约 2700 万辆，超过日本车企（约 2500 万辆）首次登上全球汽车销量榜首。 在丰田与日产考虑的合作方案中，一项内容是由丰田通过其持股的公司向日产供应混合动力系统。日产此前在北美市场缺少混合动力车型，而当地市场对这类车型的需求正在",
+     "source": "IT之家",
+     "zh": "面对中国车企竞争：丰田与日产洽谈发动机采购合作，双方还考虑资本联盟"
+    },
+    {
+     "title": "卖胶卷、卖复印机的，也成了网安概念股",
+     "link": "https://www.huxiu.com/article/4916191.html?f=rss",
+     "pubDate": "Wed, 23 Dec 2026 16:26:59 +0800",
+     "summary": "本文来自微信公众号： 科创板日报 ，作者：潇湘 在AI浪潮席卷全球之际，华尔街却在2026年末上演了一出令人啼笑皆非的“文艺复兴”式投资——卖胶卷的、造复印机的、乃至生产打印纸的传统老牌企业，竟成了资金追捧的另类网络安全“复古”概念股。 本周初，伴随着“企业正重返纸质档案时代以抵御网络攻击”的市场叙事迅速发酵，美股盘面上演了一场荒诞却真实的逼空大戏： 遭重度做空的打印与复印机巨头施乐(Xerox)周一单日暴涨近43%，近五个交易日累计涨幅更是高达逾56%；造纸巨头Sylvamo单日大涨近5%，惠普亦同步走高。 而在本月稍早前，复产号称“可离线存档保存500年”微缩胶片业务的柯达，也刚因同样的防",
+     "source": "虎嗅",
+     "zh": "卖胶卷、卖复印机的，也成了网安概念股"
+    },
+    {
+     "title": "经典子弹头 MPV“大霸王”复活在望？广汽丰田暗示普瑞维亚“好久不见”",
+     "link": "https://www.ithome.com/1/046/359.htm",
+     "pubDate": "Wed, 23 Dec 2026 08:22:07 GMT",
+     "summary": "IT之家 12 月 23 日消息，广汽丰田造型设计昨天（22 日）公布了一张“嘿，‘子弹头’Long time no see（好久不见）!”的预热海报，图中展现了两辆车的剪影，对应丰田经典“子弹头”造型 MPV—— 普瑞维亚的新老款车型。 IT之家注：丰田普瑞维亚（Previa，或称 Estima，在国内有“大霸王”的昵称）的生命周期为 1990 年 1 月-2019 年 10 月，总体来看，其历经第一代（1990-1999）、第二代（2000-2005）、第三代（2006-2019）年。不过，这款车型仅在日本生产，国内以进口形式引入。 2019 年之后，普瑞维亚在部分市场的位置被赛那接替。当",
+     "source": "IT之家",
+     "zh": "经典子弹头 MPV“大霸王”复活在望？广汽丰田暗示普瑞维亚“好久不见”"
+    },
+    {
+     "title": "卡普空游戏《生化危机：安魂曲周年版》开启预购：Steam 国区 348 元，收录 DLC 等",
+     "link": "https://www.ithome.com/1/046/358.htm",
+     "pubDate": "Wed, 23 Dec 2026 08:20:59 GMT",
+     "summary": "IT之家 12 月 23 日消息，卡普空游戏《生化危机：安魂曲周年版》现已开启预购，其中 Steam 国区售价 349 元，PS Store 港服 518 港元 （IT之家注：现汇率约合 443.9 元人民币） ，2027 年 3 月 19 日正式发售。（Steam 商店页： https://store.steampowered.com/app/3764200/Resident_Evil_Requiem/ ） 据介绍，这款游戏收录了《生化危机：安魂曲》本篇、周年包和豪华包，包含以下内容： 【周年包收录内容】 追加故事“史班瑟的回响” 动画短片集 Resident Evil Fragments：",
+     "source": "IT之家",
+     "zh": "卡普空游戏《生化危机：安魂曲周年版》开启预购：Steam 国区 348 元，收录 DLC 等"
+    },
+    {
+     "title": "消息称比亚迪将发布闪充新技术：特别惊艳，目前大家都没见过",
+     "link": "https://www.ithome.com/1/046/357.htm",
+     "pubDate": "Wed, 23 Dec 2026 08:20:29 GMT",
+     "summary": "IT之家 12 月 23 日消息，环球极智行创始人、微博博主 @环球极智行-羊咩咩 今日发文称，比亚迪接下来将发布全新的闪充技术。 他表示，比亚迪其实去年就做好了，只是留到今年发布而已，而且比亚迪新闪充技术“特别惊艳，目前大家都没见过”。 今年 3 月 5 日，比亚迪正式推出第二代刀片电池及闪充技术。官方数据显示，搭载该技术的车型常温下从 10% 充至 70% 用时 5 分钟，从 10% 充至 97% 用时 9 分钟（IT之家注：在零下 30 摄氏度环境中，从 20% 充至 97% 的充电时间仅比常温多 3 分钟）。 比亚迪董事长兼总裁王传福在发布会上表示，这套方案攻克了“充电慢”与“低温充电",
+     "source": "IT之家",
+     "zh": "消息称比亚迪将发布闪充新技术：特别惊艳，目前大家都没见过"
+    },
+    {
+     "title": "“蓝星”入相框：LG Innotek 摄像头模组成功完成太空拍摄任务",
+     "link": "https://www.ithome.com/1/046/355.htm",
+     "pubDate": "Wed, 23 Dec 2026 08:19:46 GMT",
+     "summary": "IT之家 12 月 23 日消息，韩国企业 LG Innotek 当地时间今日宣布，其开发的空间摄像头模组成功在太空中拍摄到了地球的影像，证 明这一采用现有车规级组件的产品能够满足太空任务的严格要求 。 IT之家了解到，LG Innotek 这款相机模组作为韩国企业 Unmanned Exploration Laboratory 开发的 6U 立方体卫星 UEL-Y-Sys 的载荷于 10 月 7 日由 韩国自研火箭“世界”号的第五次发射 送入太空。 与该相机模组“同乘”的还有 LG 新能源的电池组以及 LG 电子的电源模块、姿态控制执行器、通信天线等 LG 集团产品。 该相机模组三维 37×",
+     "source": "IT之家",
+     "zh": "“蓝星”入相框：LG Innotek 摄像头模组成功完成太空拍摄任务"
     },
     {
      "title": "DeepSeek开到1000万招人",
@@ -1689,44 +1737,12 @@
      "zh": "DeepSeek开到1000万招人"
     },
     {
-     "title": "合作近 30 年，本田宣布将终止与通用汽车现有的全部合作项目",
-     "link": "https://www.ithome.com/1/046/352.htm",
-     "pubDate": "Wed, 23 Dec 2026 08:08:16 GMT",
-     "summary": "IT之家 12 月 23 日消息，据法新社报道，日本汽车制造商本田当地时间周三（12 月 23 日）表示， 在维持了近 30 年的合作关系后，与美国汽车巨头通用汽车之间所有现有的合作项目都将结束 。 本田的一位发言人称，公司已决定在 12 月底前停止生产“Prologue”电动汽车。该车型采用了通用汽车的平台，在北美市场广受欢迎。 她补充说，双方在燃料电池系统方面的联合生产也将告一段落，这意味着“ 目前我们所有的合作项目都已经结束了 ”。 此外，本田正在探索在其他新领域开展合作的可能性，合作对象不仅限于通用汽车，也包括其他公司。 通用汽车在被问及此事时拒绝置评。 IT之家注：本田与通用汽车的合",
-     "source": "IT之家",
-     "zh": "合作近 30 年，本田宣布将终止与通用汽车现有的全部合作项目"
-    },
-    {
      "title": "中国人最大的问题，就是太会吃苦了",
      "link": "https://www.huxiu.com/article/4916181.html?f=rss",
      "pubDate": "Wed, 23 Dec 2026 16:06:53 +0800",
      "summary": "本文来自微信公众号： 星海情报局 ，作者：星海老局 学生思维和成年人思维之间，最大的差异是什么？ 是复杂程度的区别。 学生时代，一切都是非常单纯的。 这里的“单纯”并不只是说少男少女的小心思，而是整个学生阶段，人们都处于一种高度确定性的有限博弈之中——考试范围明确，评价标准统一，竞争结果主要由分数决定，甚至连这场竞争将在什么时候结束，所有参与者都提前知道。因此，一个人只要愿意付出足够多的努力，掌握更多的知识，成绩大概率就能够得到相应的提高。 而一旦踏入社会，事情就开始变得复杂起来。 “有限博弈”到此为止，“无限博弈”就此展开——再没有明确的范围、也不存在统一的标准，行业的兴衰、公司的经营状况、",
      "source": "虎嗅",
      "zh": "中国人最大的问题，就是太会吃苦了"
-    },
-    {
-     "title": "微软开源库系统 LiteBox 0.2 发布：用 Rust 在 Win10/Win11 上跑 Linux 应用",
-     "link": "https://www.ithome.com/1/046/351.htm",
-     "pubDate": "Wed, 23 Dec 2026 08:03:45 GMT",
-     "summary": "IT之家 12 月 23 日消息，科技媒体 Phoronix 今天（12 月 23 日）发布博文，微软更新 Rust 沙箱库操作系统 LiteBox，最新推出 0.2 版， 距离 10 月首个版本发布相隔约 2 个月 。 IT之家曾于今年 2 月报道， LiteBox 是微软今年年初推出的开源项目 ，基于 Rust 语言开发，定位为沙盒化的库操作系统（Library OS）。 库操作系统是把传统操作系统内核的功能拆成一组库，直接链接进应用程序，让它们在应用自己的地址空间里运行。应用需要哪些系统功能，就带上对应的库。库再通过一层很薄的接口，对接底层的宿主系统或虚拟化硬件。 LiteBox 利用 ",
-     "source": "IT之家",
-     "zh": "微软开源库系统 LiteBox 0.2 发布：用 Rust 在 Win10/Win11 上跑 Linux 应用"
-    },
-    {
-     "title": "长达 12 小时：日本 SolaNika 刷新无人机激光供电连续飞行记录",
-     "link": "https://www.ithome.com/1/046/349.htm",
-     "pubDate": "Wed, 23 Dec 2026 08:02:35 GMT",
-     "summary": "IT之家 12 月 23 日消息，日本企业 SolaNika 当地时间 20 日宣布，该公司在本月 4~5 日的一次测试中刷新了无人机激光供电连续飞行记录， 让无人机在距离激光源 100~150 米的位置飞行了 12 个小时 。 这款无人机内置的电池仅能满足 1.5 分钟飞行需求，但其配备的光接收面板却 实现了至高 225W 的功率接收 。SolaNika 通过其自主研发的技术让供电光源追踪无人机运动，接收面板和光成像的误差在每侧 1 厘米左右。 在整个测试过程中，光接收面板的平均接收功率为 169W，无人机平均功耗为 167W，电池输出平均为 0.5W。 在约 90% 的飞行时间中 ， 光接",
-     "source": "IT之家",
-     "zh": "长达 12 小时：日本 SolaNika 刷新无人机激光供电连续飞行记录"
-    },
-    {
-     "title": "理想高管谈追觅：现金流一断，什么故事都编不下去了，苟住才有机会",
-     "link": "https://www.ithome.com/1/046/348.htm",
-     "pubDate": "Wed, 23 Dec 2026 07:58:18 GMT",
-     "summary": "IT之家 12 月 23 日消息，理想汽车公关部社交媒体总监“硬哥”今日在微博发文，谈到追觅近期的“崩盘”事件。 这名理想高管表示：“资本寒冬，跨界也跨错了界， 今年资本追逐的是 AI 和具身 ， 结果还往重资产的汽车跨 。现金流一断，什么故事都编不下去了。没了热钱，就是考验企业自造血能力的时期，苟住，才有机会，东哥也算是抄到底了。” IT之家注意到，该话题随后以“ #理想高管谈追觅年入400亿却崩了#”登上微博热搜。 《财经》此前报道称，追觅科技创始人俞浩曾在今年 2 月的年会上表示，追觅 2025 年营收超过 400 亿元，净利润达到 30 亿元。 相关阅读： 《 京东上线追觅清仓专题页，",
-     "source": "IT之家",
-     "zh": "理想高管谈追觅：现金流一断，什么故事都编不下去了，苟住才有机会"
     },
     {
      "title": "Kimi降价，AI生意变了",
@@ -1745,22 +1761,6 @@
      "zh": "美团交给“小美”？"
     },
     {
-     "title": "小鹏不只想卖车",
-     "link": "https://www.huxiu.com/article/4916174.html?f=rss",
-     "pubDate": "Wed, 23 Dec 2026 15:54:12 +0800",
-     "summary": "本文来自微信公众号： 象限Trine ，作者：张恒 Robotaxi开门迎客之后，何小鹏要把汽车公司变成什么？ 12月22日，小鹏Robotaxi“小鹏悠游”在广州面向公众开放。用户可以通过微信小程序下单，在限定运营区域体验L4级自动驾驶出行服务。 这一步很容易被包装成一个宏大的故事：一家车企，终于把自动驾驶从发布会带到了街头。但如果把时间线拉长，会发现小鹏真正想做的，远不止多开几辆无人出租车。 过去几年，小鹏一直在给自己增加新的身份：智能电动汽车公司、自动驾驶技术公司、人形机器人公司，如今又把这些业务统一放进“物理AI”的框架里。问题是，技术可以共享，商业却不能靠一个概念自动打通。汽车卖给消",
-     "source": "虎嗅",
-     "zh": "小鹏不只想卖车"
-    },
-    {
-     "title": "美团买下麦芽田，为什么还要让它继续做竞争对手？",
-     "link": "https://www.huxiu.com/article/4916172.html?f=rss",
-     "pubDate": "Wed, 23 Dec 2026 15:53:04 +0800",
-     "summary": "本文来自微信公众号： 象限Trine ，作者：张恒 一笔已经完成的收购，通常意味着买方可以逐步整合被收购公司的团队、技术、客户和数据，把原本分散的业务纳入自己的体系。 但美团收购麦芽田之后，监管部门提出的要求恰恰相反：双方要在管理、业务、研发和数据等方面保持独立，麦芽田原有的产品能力、研发投入和接口服务水平也必须得到维持。 这就带来一个值得追问的问题：当一家公司的股权已经归属于竞争对手，它为什么还必须保留独立参与市场竞争的能力？这笔收购究竟改变了什么，又有哪些边界不能跨越？ ⌜SECTION 01 一、麦芽田的价值，不在流量，而在连接 2026年12月18日，国家市场监督管理总局公布美团收购北",
-     "source": "虎嗅",
-     "zh": "美团买下麦芽田，为什么还要让它继续做竞争对手？"
-    },
-    {
      "title": "国际空间站冷却泵故障，将执行紧急太空行走更换",
      "link": "https://www.solidot.org/story?sid=86237",
      "pubDate": "Wed, 23 Dec 2026 15:52:15 +0800",
@@ -1772,7 +1772,7 @@
      "title": "Microsoft's 1.4B Buildings",
      "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
      "pubDate": "Wed, 23 Dec 2026 07:44:01 +0000",
-     "summary": "Article URL: https://tech.marksblogg.com/ms-buildings-2026-11.html Comments URL: https://news.ycombinator.com/item?id=51019777 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://tech.marksblogg.com/ms-buildings-2026-11.html Comments URL: https://news.ycombinator.com/item?id=51019777 Points: 12 # Comments: 0",
      "source": "Hacker News",
      "zh": "Microsoft's 1.4B Buildings"
     },
@@ -1836,7 +1836,7 @@
      "title": "Baldur's Gate II",
      "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
      "pubDate": "Wed, 23 Dec 2026 07:10:24 +0000",
-     "summary": "Article URL: https://www.filfre.net/2026/12/baldurs-gate-ii/ Comments URL: https://news.ycombinator.com/item?id=51019482 Points: 8 # Comments: 2",
+     "summary": "Article URL: https://www.filfre.net/2026/12/baldurs-gate-ii/ Comments URL: https://news.ycombinator.com/item?id=51019482 Points: 19 # Comments: 4",
      "source": "Hacker News",
      "zh": "Baldur's Gate II"
     },
@@ -1860,7 +1860,7 @@
      "title": "Using GitHub from IPv6-only hosts",
      "link": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
      "pubDate": "Wed, 23 Dec 2026 07:02:00 +0000",
-     "summary": "Article URL: https://bitblueten.de/posts/2026-01-24-github-ipv6/ Comments URL: https://news.ycombinator.com/item?id=51019417 Points: 16 # Comments: 4",
+     "summary": "Article URL: https://bitblueten.de/posts/2026-01-24-github-ipv6/ Comments URL: https://news.ycombinator.com/item?id=51019417 Points: 21 # Comments: 5",
      "source": "Hacker News",
      "zh": "Using GitHub from IPv6-only hosts"
     },
@@ -1900,7 +1900,7 @@
      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
      "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
      "pubDate": "Wed, 23 Dec 2026 06:40:37 +0000",
-     "summary": "Article URL: https://metr.org/blog/2026-12-22-anthropic-control-assessment/ Comments URL: https://news.ycombinator.com/item?id=51019266 Points: 85 # Comments: 40",
+     "summary": "Article URL: https://metr.org/blog/2026-12-22-anthropic-control-assessment/ Comments URL: https://news.ycombinator.com/item?id=51019266 Points: 95 # Comments: 55",
      "source": "Hacker News",
      "zh": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems"
     }
@@ -2161,6 +2161,62 @@
    "total": 13,
    "items": [
     {
+     "title": "Uxin receives Nasdaq notice over minimum bid price deficiency",
+     "link": "https://seekingalpha.com/news/4686020-uxin-receives-nasdaq-notice-over-minimum-bid-price-deficiency?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 03:33:11 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Uxin receives Nasdaq notice over minimum bid price deficiency"
+    },
+    {
+     "title": "【调研快报】紫江企业接待申万宏源证券等8家机构调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612233962324650.html",
+     "pubDate": "Wed, 23 Dec 2026 16:32:56 +0800",
+     "summary": "紫江企业 12月23日公告称， 12月22日 接待 申万宏源 证券 等8家机构 调研。 接待人员包括董事会秘书、副总经理 高军,证券事务代表 甘晶晶,投资者关系部副经理 郭琦。 公司就以下问题进行了回复： 一、公司概况 1、公司基本情况 公司于 1999 年 8 月在上海证券交易所上市,经过多年的发展,目前公司形成了以包装业务为核心,以商业、 房地产 和 创投 业务为辅的产业布局。包装业务作为公司的核心业务,主要产品为 PET 瓶及瓶坯、皇冠盖、标签、 塑料 防盗盖、OEM 饮料、喷 铝 纸及纸板、薄膜、... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此",
+     "source": "东方财富股票",
+     "zh": "【调研快报】紫江企业接待申万宏源证券等8家机构调研"
+    },
+    {
+     "title": "大宗交易：通力科技成交201.25万元，折价8.76%（12-23）",
+     "link": "https://stock.eastmoney.com/news/11264,202612233962323793.html",
+     "pubDate": "Wed, 23 Dec 2026 16:32:20 +0800",
+     "summary": "2026年12月23日， 通力科技 发生1笔大宗交易，共成交11.50万股，成交金额201.25万元 ，占其流通市值比例为0.08% 。 该笔大宗交易成交均价17.50元， 较该股当日收盘价19.18元折价8.76%。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "大宗交易：通力科技成交201.25万元，折价8.76%（12-23）"
+    },
+    {
+     "title": "大宗交易：奥联电子成交510.00万元（12-23）",
+     "link": "https://stock.eastmoney.com/news/11264,202612233962323677.html",
+     "pubDate": "Wed, 23 Dec 2026 16:32:20 +0800",
+     "summary": "2026年12月23日， 奥联电子 发生1笔大宗交易，共成交50.00万股，成交金额510.00万元 ，占其流通市值比例为0.29% 。 该笔大宗交易成交均价10.20元， 较该股当日收盘价10.20元持平。 其中，机构席位买入50.00万股，成交额510.00万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对",
+     "source": "东方财富股票",
+     "zh": "大宗交易：奥联电子成交510.00万元（12-23）"
+    },
+    {
+     "title": "大宗交易：光库科技成交1772.62万元（12-23）",
+     "link": "https://stock.eastmoney.com/news/11264,202612233962323443.html",
+     "pubDate": "Wed, 23 Dec 2026 16:32:10 +0800",
+     "summary": "2026年12月23日， 光库科技 发生5笔大宗交易，共成交10.44万股，成交金额1772.62万元 ，占其流通市值比例为0.04% 。 5笔大宗交易成交均价169.79元， 较该股当日收盘价169.79元持平。 其中，机构席位买入10.44万股，成交额1772.62万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东",
+     "source": "东方财富股票",
+     "zh": "大宗交易：光库科技成交1772.62万元（12-23）"
+    },
+    {
+     "title": "大宗交易：荣盛发展成交607.96万元（12-23）",
+     "link": "https://stock.eastmoney.com/news/11264,202612233962323265.html",
+     "pubDate": "Wed, 23 Dec 2026 16:32:10 +0800",
+     "summary": "2026年12月23日， 荣盛发展 发生13笔大宗交易，共成交1215.92万股，成交金额607.96万元 ，占其流通市值比例为0.31% 。 13笔大宗交易成交均价0.50元， 较该股当日收盘价0.50元持平。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "大宗交易：荣盛发展成交607.96万元（12-23）"
+    },
+    {
+     "title": "大宗交易：东山精密成交781.27万元（12-23）",
+     "link": "https://stock.eastmoney.com/news/11264,202612233962323365.html",
+     "pubDate": "Wed, 23 Dec 2026 16:32:10 +0800",
+     "summary": "2026年12月23日，东山精密发生2笔大宗交易，共成交11.60万股，成交金额781.27万元 。 2笔大宗交易成交均价67.35元， 较该股当日收盘价67.35元持平。 其中，机构席位买入11.60万股，成交额781.27万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "大宗交易：东山精密成交781.27万元（12-23）"
+    },
+    {
      "title": "Lockheed Martin secures two Navy AEGIS modifications totaling $78.5M",
      "link": "https://seekingalpha.com/news/4685993-lockheed-martin-secures-two-navy-aegis-modifications-totaling-785m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 23 Dec 2026 03:25:48 -0500",
@@ -2217,60 +2273,12 @@
      "zh": "Leonardo's U.S. helicopter unit wins $73.9M Army contract for Bosnia and Herzegovina aircraft"
     },
     {
-     "title": "2026科技金融报告｜创投：帮创始人找人、找钱、找方向",
-     "link": "https://finance.eastmoney.com/news/11065,202612233962291479.html",
-     "pubDate": "Wed, 23 Dec 2026 15:57:21 +0800",
-     "summary": "编者按： 金融与资本如星火，科技与产业如沃野。星星之火可以燎原。 12月召开的中央经济工作会议，科技创新再度成为关键热词之一：引导金融机构加大对科技创新等领域的支持力度；畅通科技、产业、金融循环；完善适应科技创新规律的金融服务模式等一系列部署，预示着科技金融正在走向提质升级的新阶段。 新一轮科技革命与产业变革持续演进，金融向新成为时代命题。北京商报推出《科技金融：繁荣与求索》特别报道，记录科技金融三年来的繁花与硕果，也直面困惑与挑战，在观察与追问中，求索金融与科技创新共生共荣的可行路径。 硬科技的技术突破常令人瞩目，但从“能验证”走到“能放量”，最缺的是愿意陪它穿越成长周期的长期资金。作为市场",
-     "source": "东方财富股票",
-     "zh": "2026科技金融报告｜创投：帮创始人找人、找钱、找方向"
-    },
-    {
-     "title": "稀土永磁板块活跃 英洛华2连板 多家产业链上市公司回应",
-     "link": "https://stock.eastmoney.com/news/11215,202612233962287932.html",
-     "pubDate": "Wed, 23 Dec 2026 15:57:18 +0800",
-     "summary": "12月23日， 稀土永磁 概念反复活跃， 英洛华 2连板 ， 大地熊 、 九菱科技 、 中科磁业 、 天和磁材 跟涨。 上海有色网（SMM）报价显示， 氧化镨钕现货价格于12月21日起连续上涨 ，持货商报价跟涨至高位、低价货源收紧。此外，生意社最新报价显示，12月23日，镨钕氧化物基准价为73.5万元/吨，较昨日上涨0.34%。 记者从产业链上市公司处了解到， 涨价消息属实，但幅度不大 ，产品随行就市，目前可以参考第三方报价。氧化镨钕现货在73万元/吨到74万元/吨之间，金属加工费维持在16万元/吨至17万元/吨之间，镨钕金属价格在90万元/吨上下。当前，氧化镨钕、镨钕金属价格相比年内高点有所",
-     "source": "东方财富股票",
-     "zh": "稀土永磁板块活跃 英洛华2连板 多家产业链上市公司回应"
-    },
-    {
-     "title": "泰国央行：明年有可能调整利率，泰铢疲软符合基本面",
-     "link": "https://finance.eastmoney.com/news/1351,202612233962291516.html",
-     "pubDate": "Wed, 23 Dec 2026 15:56:36 +0800",
-     "summary": "泰国央行：明年有可能调整利率，泰铢疲软符合基本面。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "泰国央行：明年有可能调整利率，泰铢疲软符合基本面"
-    },
-    {
      "title": "超市里来了一名“学徒”｜我和我的AI搭子",
      "link": "http://www.eeo.com.cn/2026/1223/1137014.shtml",
      "pubDate": "Wed, 23 Dec 2026 15:54:54 +0800",
      "summary": "对于烘焙团队来说，可以依据AI鲜算的建议做生产安排，但更重要的是结合商品的实际销售情况、正价率和出清占比，判断系统给出的生产数量是否合理，再调整后续生产计划。",
      "source": "经济观察网",
      "zh": "超市里来了一名“学徒”｜我和我的AI搭子"
-    },
-    {
-     "title": "本田宣布终止与通用汽车所有合作项目",
-     "link": "https://finance.eastmoney.com/news/11262,202612233962290668.html",
-     "pubDate": "Wed, 23 Dec 2026 15:54:27 +0800",
-     "summary": "日本 汽车 制造商本田周三表示，在维持了近30年的合作关系后，将终止与美国 通用汽车 公司之间现有的所有合作项目。本田一位发言人透露，公司已决定在12月底前停止生产“Prologue”电动 汽车 。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "本田宣布终止与通用汽车所有合作项目"
-    },
-    {
-     "title": "宁波建工：联合体中标8.55亿元土建施工项目",
-     "link": "https://finance.eastmoney.com/news/11215,202612233962290782.html",
-     "pubDate": "Wed, 23 Dec 2026 15:53:55 +0800",
-     "summary": "宁波建工 (601789.SH)公告称，公司全资子公司宁波交通 工程建设 集团与中交路桥建设组成的联合体，中标G527石浦至长街段(岳井洋大桥及接线)宁海段土建施工项目，中标价8.55亿元。交工集团承担总工程量的49%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "宁波建工：联合体中标8.55亿元土建施工项目"
-    },
-    {
-     "title": "A股市场震荡调整 光刻机概念走势活跃",
-     "link": "https://finance.eastmoney.com/news/11215,202612233962291610.html",
-     "pubDate": "Wed, 23 Dec 2026 15:53:52 +0800",
-     "summary": "上证报中国证券网讯（记者李雨琪）12月23日，A股市场震荡调整。截至收盘，上证指数报3578.63点，跌0.68%；深证成指跌1.73%，创业板指跌2.52%，科创综指跌2.81%。沪深北三市全天成交13190亿元。 盘面上， 光刻机 概念走势活跃， 东方嘉盛 、 华亚智能 涨停； 食品饮料 板块持续活跃， 安记食品 2连板； 量子科技 概念震荡回升， 恒宝股份 3天2板。AI硬件端持续走低， 权重股 中际旭创 、 新易盛 、 东山精密 均大幅下挫。 （文章来源：上海证券报·中国证券网）",
-     "source": "东方财富股票",
-     "zh": "A股市场震荡调整 光刻机概念走势活跃"
     },
     {
      "title": "星舰第16次试飞“近乎完美”，全面可重复使用迈出关键一步",
@@ -2289,14 +2297,6 @@
      "zh": "151.7万亿日元，日本下财年初始预算创纪录！"
     },
     {
-     "title": "横盘12天后 A股选择“下蹲蓄力”！多只宽基ETF显著放量",
-     "link": "https://finance.eastmoney.com/news/1345,202612233962282422.html",
-     "pubDate": "Wed, 23 Dec 2026 15:37:51 +0800",
-     "summary": "12月23日，市场震荡走低，双创指数均跌超2%。截至收盘，沪指跌0.68%，深成指跌1.73%，创业板指跌2.52%。 盘面上， 光刻机 、 光刻胶 概念表现活跃，食品股反复活跃， 量子科技 概念震荡回升。下跌方面，算力硬件方向集体下跌，端侧AI震荡调整， 机器人 概念股震荡回落。 全市场超4800只个股下跌。沪深两市成交额1.31万亿元，较上一个交易日缩量1230亿元。 当原地起跳迟迟无法突破高度，市场似乎不得不选择“下蹲蓄力”，即所谓“向下取量”了。 截至收盘，全A成交额为13190亿元，险些刷新11月19日（13145亿元）的阶段新低。而从实时预测值走势来看，上午缩量横住的大盘，午后进一",
-     "source": "东方财富资讯",
-     "zh": "横盘12天后 A股选择“下蹲蓄力”！多只宽基ETF显著放量"
-    },
-    {
      "title": "Keysight Technologies secures $40.25M Air Force contract for diagnostic test station kits",
      "link": "https://seekingalpha.com/news/4685991-keysight-technologies-secures-4025m-air-force-contract-for-diagnostic-test-station-kits?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 23 Dec 2026 02:34:37 -0500",
@@ -2313,14 +2313,6 @@
      "zh": "GE Aerospace secures ~$20.1M Navy contract for T408 propulsion component improvements"
     },
     {
-     "title": "特朗普称仍在考虑是否否决美国芯片出口管制法案 中方回应",
-     "link": "https://finance.eastmoney.com/news/1345,202612233962272774.html",
-     "pubDate": "Wed, 23 Dec 2026 15:21:26 +0800",
-     "summary": "12月23日，外交部发言人郭嘉昆主持例行记者会。 法新社记者提问，美国总统特朗普称，他仍在考虑是否否决美国的芯片出口管制法案，请问外交部对此有何评论？ 郭嘉昆表示，关于美国国会的有关法案，中方此前已经阐明了严正立场。中方在美国输华芯片问题上的立场也是一贯的。 当地时间12月21日，美国众议院投票通过了包括《硬件技术管制多边协调法案》（MATCH法案）在内的3项芯片出口管制法案，此前相关法案已在参议院通过。 据环球时报援引法新社报道，目前，该系列法案将提交至美国总统特朗普签署生效，但特朗普一直反对此类限制，他有可能否决这些法案。 郭嘉昆21日在回答记者相关提问时表示，中方坚决反对美方泛化国家安全",
-     "source": "东方财富资讯",
-     "zh": "特朗普称仍在考虑是否否决美国芯片出口管制法案 中方回应"
-    },
-    {
      "title": "America&apos;s relationships and global order will be tested in 2027&apos;s electoral supercycle",
      "link": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
      "pubDate": "Wed, 23 Dec 2026 07:17:30 GMT",
@@ -2335,46 +2327,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "MiMedx, Sanara MedTech announce termination of FTC waiting period"
-    },
-    {
-     "title": "【风口研报】厄尔尼诺临近峰值!“三农”工作重要指示出炉  农业板块迎周期与政策共振",
-     "link": "https://stock.eastmoney.com/news/1405,202612233962268022.html",
-     "pubDate": "Wed, 23 Dec 2026 15:10:17 +0800",
-     "summary": "A股三大指数今日集体回调，截止收盘，沪指跌0.68%，收报3578.63点；深证成指跌1.73%，收报10437.29点；创业板指跌2.52%，收报2227.33点。沪深京三市成交额仅1.32万亿，较昨日缩量1242亿。行业板块呈现普跌态势， 银行 与保险板块逆市上涨， 元件 、 教育 、 通信设备 、航天装备、 机器人 、 消费电子 、 半导体 板块跌幅居前。个股方面，上涨股票数量超过700只，逾30只股票涨停。 世界气象组织12月22日发布公报说，本轮异常强烈的厄尔尼诺事件正在接近其预期峰值。最新预测显示，本轮厄尔尼诺可能在2027年1月前后达到最大强度。公报说，根据世界气象组织发布的《全",
-     "source": "东方财富资讯",
-     "zh": "【风口研报】厄尔尼诺临近峰值!“三农”工作重要指示出炉  农业板块迎周期与政策共振"
-    },
-    {
-     "title": "Brookfield Infrastructure to sell Australian rail unit Arc Infrastructure for A$3.1B",
-     "link": "https://seekingalpha.com/news/4685998-brookfield-infrastructure-to-sell-australian-rail-unit-arc-infrastructure-for-a31b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 02:08:22 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Brookfield Infrastructure to sell Australian rail unit Arc Infrastructure for A$3.1B"
-    },
-    {
-     "title": "沪深300ETF易方达全天成交162.5亿元 环比上一日增超14倍",
-     "link": "https://finance.eastmoney.com/news/1345,202612233962263759.html",
-     "pubDate": "Wed, 23 Dec 2026 15:06:17 +0800",
-     "summary": "今日两只宽基ETF现爆量成交，沪深300ETF易方达（510310）全天成交162.5亿元，环比上一日增超14倍； 中证500 ETF华夏（512500）全天成交41.2亿元创历史天量，环比上一日增超5.7倍。",
-     "source": "东方财富资讯",
-     "zh": "沪深300ETF易方达全天成交162.5亿元 环比上一日增超14倍"
-    },
-    {
-     "title": "卖胶卷、卖复印机的都起飞了？网络安全掀起另类复古风口",
-     "link": "https://stock.eastmoney.com/news/11228,202612233962265660.html",
-     "pubDate": "Wed, 23 Dec 2026 15:05:05 +0800",
-     "summary": "在AI浪潮席卷全球之际，华尔街却在2026年末上演了一出令人啼笑皆非的“文艺复兴”式投资——卖胶卷的、造复印机的、乃至生产打印纸的传统老牌企业，竟成了资金追捧的另类 网络安全 “复古”概念股。 本周初，伴随着“企业正重返纸质档案时代以抵御网络攻击”的市场叙事迅速发酵，美股盘面上演了一场荒诞却真实的逼空大戏： 遭重度做空的打印与复印机巨头 施乐 (Xerox)周一单日暴涨近43% ，近五个交易日累计涨幅更是高达逾56%； 造纸 巨头Sylvamo单日大涨近5%， 惠普 亦同步走高。 而在本月稍早前，复产号称“可离线存档保存500年”微缩胶片业务的 柯达 ，也刚因同样的防黑客物理存储逻辑迎来飙升，",
-     "source": "东方财富资讯",
-     "zh": "卖胶卷、卖复印机的都起飞了？网络安全掀起另类复古风口"
-    },
-    {
-     "title": "A股三大指数收跌 成交额仅1.32万亿 银行与保险板块逆市上涨",
-     "link": "https://finance.eastmoney.com/news/1345,202612233962261155.html",
-     "pubDate": "Wed, 23 Dec 2026 15:00:48 +0800",
-     "summary": "A股三大指数今日集体回调，截止收盘，沪指跌0.68%，收报3578.63点；深证成指跌1.73%，收报10437.29点；创业板指跌2.52%，收报2227.33点。沪深京三市成交额仅1.32万亿，较昨日缩量1242亿。 行业板块呈现普跌态势，银行与保险板块逆市上涨，元件、 教育、 通信设备、航天装备、 机器人、 消费电子、 半导体板块跌幅居前。 个股方面，上涨股票数量超过700只，逾30只股票涨停。光刻机概念表现活跃，东方嘉盛、西陇科学、华亚智能涨停；食品股反复活跃，安记食品2连板，同庆楼、好当家、东方海洋涨停；量子科技概念震荡回升，东信和平4天2板，恒宝股份3天2板。 行业资金流向：10.",
-     "source": "东方财富资讯",
-     "zh": "A股三大指数收跌 成交额仅1.32万亿 银行与保险板块逆市上涨"
     },
     {
      "title": "进门CEO程建辉：靠信息差赚钱越来越难，AI将催生更多“超级投资个体”｜Alpha峰会",
@@ -2399,6 +2351,54 @@
      "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
      "source": "CNBC",
      "zh": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker"
+    },
+    {
+     "title": "Japan’s megabanks are betting billions on India’s credit boom",
+     "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+     "pubDate": "Wed, 23 Dec 2026 05:07:39 GMT",
+     "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+     "source": "CNBC",
+     "zh": "Japan’s megabanks are betting billions on India’s credit boom"
+    },
+    {
+     "title": "The stock market winners and losers of 2026",
+     "link": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
+     "pubDate": "Wed, 23 Dec 2026 05:00:13 GMT",
+     "summary": "Memory stocks, US refiners and Moderna thrived, while European luxury and carmakers struggled",
+     "source": "Financial Times",
+     "zh": "The stock market winners and losers of 2026"
+    },
+    {
+     "title": "Rheinmetall boss loses €4mn betting on his own company",
+     "link": "https://www.ft.com/content/4e526d29-604c-48ba-9ff7-90fa8c75c975?syn-25a6b1a6=1",
+     "pubDate": "Wed, 23 Dec 2026 05:00:04 GMT",
+     "summary": "Armin Papperger bought more shares in 2026 even as the defence group suffered a series of setbacks",
+     "source": "Financial Times",
+     "zh": "Rheinmetall boss loses €4mn betting on his own company"
+    },
+    {
+     "title": "McKinsey curbs ‘mindless’ AI spending by consultants as costs soar",
+     "link": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
+     "pubDate": "Wed, 23 Dec 2026 05:00:03 GMT",
+     "summary": "Move underlines dilemma between encouraging employees to embrace the technology while grappling with rapid rise in bills",
+     "source": "Financial Times",
+     "zh": "McKinsey curbs ‘mindless’ AI spending by consultants as costs soar"
+    },
+    {
+     "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+     "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+     "pubDate": "Wed, 23 Dec 2026 04:45:19 GMT",
+     "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+     "source": "CNBC",
+     "zh": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say"
+    },
+    {
+     "title": "Trump says &apos;no immediate plan&apos; for new military action against Iran",
+     "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+     "pubDate": "Wed, 23 Dec 2026 03:11:07 GMT",
+     "summary": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
+     "source": "CNBC",
+     "zh": "Trump says &apos;no immediate plan&apos; for new military action against Iran"
     }
    ]
   },

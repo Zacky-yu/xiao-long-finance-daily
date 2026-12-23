@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/24 06:12:10",
+ "generated_at": "2026/12/24 06:21:00",
  "recent_days": 7,
  "industries": [
   {
@@ -1714,6 +1714,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "大型央企如何建立以价值创造为导向的科技创新体制机制",
+     "link": "https://www.huxiu.com/article/4916383.html?f=rss",
+     "pubDate": "Thu, 24 Dec 2026 06:09:20 +0800",
+     "summary": "本文来自微信公众号： 清华管理评论 ，责编：朱晶，作者：吕建中 破解央企创新困局，不能靠加投入、扩团队、铺平台，必须以系统性改革破局，实施分类施策、分层改革、精准赋能，重塑央企现代化科研创新体系，同步提升创新内生效率和产业驱动实效。 中央企业（以下简称央企）作为国家战略科技力量的核心载体、国民经济发展的主力军，主要集中在能源资源、高端制造、交通、通信、国防军工等关键领域，肩负支撑科技自立自强、保障产业链供应链安全、培育发展新质生产力的重大使命。近年来，央企大力实施创新驱动发展战略，持续加大科研投入、布局创新平台、攻坚核心技术，科技创新的硬件基础、资源储备、项目体量实现大幅跃升，为产业升级、国家",
+     "source": "虎嗅",
+     "zh": "大型央企如何建立以价值创造为导向的科技创新体制机制"
+    },
+    {
      "title": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash (The Information)",
      "link": "https://www.techmeme.com/261223/p32#a261223p32",
      "pubDate": "Wed, 23 Dec 2026 16:55:02 -0500",
@@ -1920,14 +1928,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：纪中展 中国的住宅正在迎来一次很大的变化。往后看，衡量一套房子好不好的标准，可能需要重新建立了。 最近几年，第四代住宅越来越受到关注。高层住宅里有了空中花园，有了两层挑高的露台，有了错落在楼层之间的庭院。有些楼盘在推介户型时，声称得房率甚至超过了100%。 看这些房子的时候，我一直在想，为什么偏偏到了房地产市场剧烈调整的今天，开始如此认真地讨论房子应该怎么建、怎么住？ 过去四十多年，中国人对房子有很深的执念。一家人为了买一套房，可以拿出两代人的积蓄，再背上二三十年的贷款。父母希望孩子有房，孩子长大了，又开始为自己的孩子准备房子。房子在中国家庭里，承载了",
      "source": "虎嗅",
      "zh": "中国人该住什么样的房子？"
-    },
-    {
-     "title": "养老服务业的“鲍莫尔病”：为什么它很难长成高利润巨头",
-     "link": "https://www.huxiu.com/article/4916367.html?f=rss",
-     "pubDate": "Thu, 24 Dec 2026 00:10:42 +0800",
-     "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 速览：“养老是不是门好生意？”这个问题被问烂了，但多数回答停在现象层——谁亏了、入住率多少、谁退市了。本文想回答更底层的一问：为什么纯做养老照护运营的这门生意，在全球范围内都很难长出高利润的规模公司？答案藏在一个1967年的经济学理论里——鲍莫尔成本病。它揭示的不是谁经营不善，而是一道结构性天花板：照护的“人的时间”难以被技术压缩，工资却被全社会推着往上涨。理解它，你才看得懂银发经济里真正在赚钱的，为什么从来不是趴在老人床边的那一层。 一、先看一个跨国的共同画像 与其从一个国家的个案说起，不如先摊开宏观数据——因为这门生意的困境，根本不是某",
-     "source": "虎嗅",
-     "zh": "养老服务业的“鲍莫尔病”：为什么它很难长成高利润巨头"
     },
     {
      "title": "我们开始像 AI 聊天机器人那样说话？",
@@ -2210,6 +2210,30 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+     "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+     "pubDate": "Wed, 23 Dec 2026 22:13:00 GMT",
+     "summary": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto states.",
+     "source": "MarketWatch",
+     "zh": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks"
+    },
+    {
+     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+     "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+     "pubDate": "Wed, 23 Dec 2026 22:12:49 GMT",
+     "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+     "source": "CNBC",
+     "zh": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill"
+    },
+    {
+     "title": "Faraday Future announces 1-for-80 reverse stock split",
+     "link": "https://seekingalpha.com/news/4686502-faraday-future-announces-1-for-80-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 17:12:21 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Faraday Future announces 1-for-80 reverse stock split"
+    },
+    {
      "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
      "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
      "pubDate": "Wed, 23 Dec 2026 22:07:54 GMT",
@@ -2274,6 +2298,14 @@ window.INDUSTRY_DATA = {
      "zh": "International Battery Company to go public in $600M SPAC deal"
     },
     {
+     "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+     "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+     "pubDate": "Wed, 23 Dec 2026 21:55:01 GMT",
+     "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+     "source": "CNBC",
+     "zh": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits"
+    },
+    {
      "title": "美国总统特朗普：今天刚和美国参议院民主党领袖舒默和美国众议院少数党领袖杰弗瑞斯通了话",
      "link": "https://finance.eastmoney.com/news/1351,202612243962696068.html",
      "pubDate": "Thu, 24 Dec 2026 05:50:39 +0800",
@@ -2314,14 +2346,6 @@ window.INDUSTRY_DATA = {
      "zh": "美国总统特朗普：我们将与民主党人合作"
     },
     {
-     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-     "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-     "pubDate": "Wed, 23 Dec 2026 21:47:50 GMT",
-     "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-     "source": "CNBC",
-     "zh": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill"
-    },
-    {
      "title": "MIRA Pharmaceuticals plans 1-for-60 reverse stock split",
      "link": "https://seekingalpha.com/news/4686498-mira-pharmaceuticals-plans-1-for-60-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 23 Dec 2026 16:45:51 -0500",
@@ -2352,14 +2376,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Micron completes $200M equity investment in Wolfspeed; acquires 9.6% of outstanding shares"
-    },
-    {
-     "title": "GOWell Energy Technology GAAP EPS of -$0.92 misses by $0.99, revenue of $14.58M misses by $0.17M",
-     "link": "https://seekingalpha.com/news/4686497-gowell-energy-technology-gaap-eps-of-0_92-misses-by-0_99-revenue-of-14_58m-misses-by-0_17m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 16:40:38 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "GOWell Energy Technology GAAP EPS of -$0.92 misses by $0.99, revenue of $14.58M misses by $0.17M"
     },
     {
      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
@@ -2413,7 +2429,7 @@ window.INDUSTRY_DATA = {
      "title": "全球市场：美股三大指数集体收涨 纳指涨超1% Anthropic涨超10%",
      "link": "https://stock.eastmoney.com/news/11784,202612243962688587.html",
      "pubDate": "Thu, 24 Dec 2026 05:15:07 +0800",
-     "summary": "美股市场： 美股三大指数12月23日收盘全线上涨。截至收盘，道琼斯工业平均指数比前一交易日上涨325.23点，收于50106.46点，涨幅为0.65%； 标准普尔 500种股票指数上涨60.37点，收于7378.44点，涨幅为0.82%； 纳斯达克 综合 指数上涨282.98点，收于25028.96点，涨幅为1.14%。 大型科技股多数上涨， Anthropic 涨超10%，总市值再次站上2万亿美元； 英伟达 涨超4%， SpaceX 涨超3%， 博通 涨超2%。 板块方面，加密矿企、 计算机 硬件、 半导体 涨幅居前， 超微电脑 涨超5%， 昆腾 、 戴尔科技 、 西部数据 、 希捷科技 涨",
+     "summary": "美股市场： 美股三大指数12月23日收盘全线上涨。截至收盘，道琼斯工业平均指数比前一交易日上涨325.23点，收于50106.46点，涨幅为0.65%； 标准普尔 500种股票指数上涨60.37点，收于7378.44点，涨幅为0.82%； 纳斯达克 综合 指数上涨282.98点，收于25028.96点，涨幅为1.14%。 大型科技股多数上涨， Anthropic 涨10.92%，总市值再次站上2万亿美元； 英伟达 涨超4%， SpaceX 涨超3%， 博通 涨超2%。 板块方面，加密矿企、 计算机 硬件、 半导体 涨幅居前， 超微电脑 涨超5%， 昆腾 、 戴尔科技 、 西部数据 、 希捷科技",
      "source": "东方财富资讯",
      "zh": "全球市场：美股三大指数集体收涨 纳指涨超1% Anthropic涨超10%"
     },
@@ -2432,22 +2448,6 @@ window.INDUSTRY_DATA = {
      "summary": "俄罗斯国防部24日凌晨通报说，自莫斯科时间24日零时至26日零时，俄军在特别军事行动的整条交火线上实施临时停火。 （文章来源：新华社）",
      "source": "东方财富资讯",
      "zh": "俄罗斯国防部宣布24日至26日特别军事行动全线临时停火"
-    },
-    {
-     "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-     "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
-     "pubDate": "Wed, 23 Dec 2026 21:04:00 GMT",
-     "summary": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
-     "source": "MarketWatch",
-     "zh": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?"
-    },
-    {
-     "title": "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-     "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-     "pubDate": "Wed, 23 Dec 2026 21:02:02 GMT",
-     "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-     "source": "CNBC",
-     "zh": "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand"
     }
    ]
   },

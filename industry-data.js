@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/23 12:11:47",
+ "generated_at": "2026/12/23 12:31:56",
  "recent_days": 7,
  "industries": [
   {
@@ -1666,6 +1666,86 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "擦亮职场健康底色，探索健康企业建设路径",
+     "link": "https://www.tmtpost.com/8250234.html",
+     "pubDate": "Wed, 23 Dec 2026 12:25:28 +0800",
+     "summary": "“心理健康是健康的重要组成部分。职工长期身处工作场景，工作强度、作息、人际关系、组织文化等，都会持续影响其身心健康。因此，提升职工幸福感、赋能企业发展，不能只关注传统职业病危害和疾病的发现、治疗，还要综合考量各类影响劳动者身心健康的因素，抓实日常健康促进和源头预防。”",
+     "source": "钛媒体",
+     "zh": "擦亮职场健康底色，探索健康企业建设路径"
+    },
+    {
+     "title": "医保改革如何兼顾群众用药保障与医药创新？",
+     "link": "https://www.huxiu.com/article/4916110.html?f=rss",
+     "pubDate": "Wed, 23 Dec 2026 12:25:28 +0800",
+     "summary": "本文来自微信公众号： 医学界智库 ，责编：汪航，作者：陈鑫 “医学界”参加国家医保局“自信中国药”成都、宜昌调研见闻。 减轻群众用药负担，既要关注高血压、糖尿病等慢性病患者常年累积的药费，也要回应重病患者对新药的迫切需求。随着国产创新药陆续上市，如何用好有限的医保基金，在保障基本用药的同时支持有临床价值的医药创新，成为医保改革的重要课题。 近年来，国家组织药品集中带量采购，汇集医疗机构的采购需求，以量换价，降低了常用药价格，也为医保基金扩大用药保障范围腾出了空间。 国家医保药品目录每年调整一次，临床急需、疗效确切的创新药有了更多进入医保的机会。2026年，医保目录调整首次引入预申报机制，符合条",
+     "source": "虎嗅",
+     "zh": "医保改革如何兼顾群众用药保障与医药创新？"
+    },
+    {
+     "title": "京东注资追觅，强东哥决定帮小弟俞浩一把",
+     "link": "https://www.huxiu.com/article/4916108.html?f=rss",
+     "pubDate": "Wed, 23 Dec 2026 12:22:41 +0800",
+     "summary": "本文来自微信公众号： 出海湃 ，作者：凌铮 沉寂几个月之后，俞浩终于在朋友圈说话了。 12月22日，京东集团宣布决定向追觅科技注资。当晚，追觅创始人俞浩转发这份声明，感谢“东哥和京东在追觅最困难的时候”给予支持。 俞浩坦承了自己的失误，称对过去的经营决策和管理方式进行了反思。接下来，追觅要聚焦主业，先恢复生产、稳住团队，再逐步解决历史问题。 这番话与此前那个高调的俞浩形成了鲜明反差。 过去一年多，他带着追觅从扫地机器人、洗地机一路闯进大家电、手机、汽车等新领域，讲过宏大的“全生态”故事。如今，他最着急的，是让工厂重新顺畅地转起来。 京东的声明也没有回避追觅的处境。 它说追觅过去经营有失误，已经",
+     "source": "虎嗅",
+     "zh": "京东注资追觅，强东哥决定帮小弟俞浩一把"
+    },
+    {
+     "title": "抽一次血能查数十种癌症，FDA批准“滴血验癌”",
+     "link": "https://www.huxiu.com/article/4916107.html?f=rss",
+     "pubDate": "Wed, 23 Dec 2026 12:22:26 +0800",
+     "summary": "本文来自微信公众号： 经济观察网 ，作者：颜齐 Galleri在技术上确实是很大的突破，但在应用前景上，由于它的关键Ⅲ期临床试验结果不是特别理想，在医疗机构里的推广可能还是会有难度。 当地时间12月15日，美国食品药品监督管理局（FDA）批准GRAIL公司开发的Galleri血液检测上市，这是全球首个获得FDA批准的多癌种血液癌症筛查产品，也被市场俗称为“滴血验癌”。FDA器械与放射健康中心主任米歇尔・塔弗将其称为癌症筛查领域的“里程碑时刻”。 据每日经济新闻报道，长期从事免疫学研究的业内人士叶文（化名）表示，“Galleri在技术上确实是很大的突破，但在应用前景上，由于它的关键Ⅲ期临床试验结",
+     "source": "虎嗅",
+     "zh": "抽一次血能查数十种癌症，FDA批准“滴血验癌”"
+    },
+    {
+     "title": "头部机构“喜好”变了",
+     "link": "https://www.huxiu.com/article/4916105.html?f=rss",
+     "pubDate": "Wed, 23 Dec 2026 12:19:02 +0800",
+     "summary": "本文来自微信公众号： 小饭桌 ，作者：关注科技的，编辑：张丽娟 2026年的美元基金究竟在寻找什么？ 沉寂了几年之后，2026年，美元基金在中国创投市场又热闹了起来。 有数据显示，今年前三季度，共有31只外币基金完成新一轮募集，数量同比增加近两成；募集规模约合600亿元人民币，同比增长九成以上。 从红杉中国、五源资本、到今日资本、高榕创投……2026年陆续有机构启动或完成新一轮美元基金募集。与此同时，中东、东南亚等地区的出资人开始更多出现在美元基金的LP名单中。 过去，美元基金曾凭借全球化的募资网络和资本优势，深度参与中国互联网创业浪潮；如今，AI和硬科技提供了新的投资机会，创业者也在变化。 ",
+     "source": "虎嗅",
+     "zh": "头部机构“喜好”变了"
+    },
+    {
+     "title": "智驾收费了，车主们不打算让车企的2027年好过？",
+     "link": "https://www.huxiu.com/article/4916103.html?f=rss",
+     "pubDate": "Wed, 23 Dec 2026 12:14:57 +0800",
+     "summary": "本文来自微信公众号： 深氪新消费 ，作者：唐纳德 这是深氪新消费第2360期分享： 智驾收费，车企和车主谁最该慌？ 一辆车卖两遍？这没啥大惊小怪。 真正的麻烦是，厂家想完全靠产品定义与技术迭代换来大卖的时代，已经结束了。因为市场不一定为其买单。 其实，每一年年末岁初，总想谈谈汽车行业，没有其他原因，主要是热爱，去年探讨的更多是宏观的东西，今年想更多把视线放在与每个车主利益相关的事上：智驾收费。 看了一下市面上相关的文章，作者们大多是在谈智驾收费与其相关的博弈，实际上，我们更想把智驾车费与2027年整个车市的走向关联一起来看，否则难以回答智驾收费究竟于产业链有何影响的疑问。 与此同时，中国消费电",
+     "source": "虎嗅",
+     "zh": "智驾收费了，车主们不打算让车企的2027年好过？"
+    },
+    {
+     "title": "六成房子降价，东京中心二手房挂牌价创21年最大跌幅",
+     "link": "https://www.huxiu.com/article/4916102.html?f=rss",
+     "pubDate": "Wed, 23 Dec 2026 12:14:42 +0800",
+     "summary": "本文来自微信公众号： 经济观察网 ，作者：徐阳 2026年12月，东京核心六区二手公寓挂牌价平均降幅达8.5%，超过2008年雷曼危机时期，创2005年有记录以来最高。近六成房源降价，库存升至历史新高，价格连续七个月下跌。 12月22日，#日本东京房价大跌#冲上热搜。 据房地产研究机构东京Kantei数据，11月东京中心六区（千代田区、中央区、港区、新宿区、文京区、涩谷区）二手公寓挂牌折价平均幅度扩大至8.5%。该指标高于2008年雷曼危机时期的8.1%；近60%的房源出现降价。这两项指标均为2005年有可比记录以来的最高水平。 2020年以来，东京房源降价幅度大多在4.5%至接近6%之间，今",
+     "source": "虎嗅",
+     "zh": "六成房子降价，东京中心二手房挂牌价创21年最大跌幅"
+    },
+    {
+     "title": "How AI researcher Andrew Gritsevskiy stumbled upon public open-source files with disguised references to restricted Nvidia AI chips used by Alibaba inside China (Stu Woo/Wall Street Journal)",
+     "link": "https://www.techmeme.com/261222/p53#a261222p53",
+     "pubDate": "Tue, 22 Dec 2026 23:10:04 -0500",
+     "summary": "Stu Woo / Wall Street Journal : How AI researcher Andrew Gritsevskiy stumbled upon public open-source files with disguised references to restricted Nvidia AI chips used by Alibaba inside China &nbsp; &mdash;&nbsp; San Francisco startup founder stumbles upon files indicating Alibaba has cutting-edge ",
+     "source": "Techmeme",
+     "zh": "How AI researcher Andrew Gritsevskiy stumbled upon public open-source files with disguised references to restricted Nvidia AI chips used by Alibaba inside China (Stu Woo/Wall Street Journal)"
+    },
+    {
+     "title": "上线 167 天：OpenAI GPT-5.6 Sol / Terra AI 北京时间明日退役",
+     "link": "https://www.ithome.com/1/046/177.htm",
+     "pubDate": "Wed, 23 Dec 2026 04:09:57 GMT",
+     "summary": "IT之家 12 月 23 日消息，根据 OpenAI 官方公告， GPT-5.6 Sol 和 GPT-5.6 Terra 两款 AI 模型将于太平洋时间 12 月 23 日上午 10 点（北京时间 12 月 24 日凌晨 2 点）退休下线。 IT之家曾于 11 月 24 日报道，OpenAI 宣布 12 月 23 日停用 GPT-5.6 Sol / Terra，但会继续保留 GPT-5.6 Luna 模型。 入口 12 月 23 日之后的状态 ChatGPT 聊天 GPT-5.6 Sol 停用 ChatGPT 工作 Sol 与 Terra 停用，Luna 保留 Codex Sol 与 Terr",
+     "source": "IT之家",
+     "zh": "上线 167 天：OpenAI GPT-5.6 Sol / Terra AI 北京时间明日退役"
+    },
+    {
+     "title": "AI 制药从虚拟细胞走向真实药物：西湖大学用阿里 AI 研发帕金森新药并获 FDA 人体试验许可",
+     "link": "https://www.ithome.com/1/046/176.htm",
+     "pubDate": "Wed, 23 Dec 2026 04:08:06 GMT",
+     "summary": "IT之家 12 月 23 日消息，阿里达摩院今天（23 日）上午通过公众号宣布，西湖大学刘晓东团队基于与阿里达摩院共同开发的虚拟干细胞 AI 模型“启元”，研制出帕金森病干细胞新药，获得美国食品药品监督管理局（FDA）的新药临床试验许可（IND）。 根据介绍，该药物 由 AI 全流程模拟并筛选方案 得到，标志着 AI 制药从虚拟细胞走向真实药物，为帕金森患者和广泛的细胞药物开发提供了新希望。 西湖大学与阿里达摩院围绕虚拟细胞 AI 模型开展广泛研究，今年 7 月推出了“归元”模型，主要针对细胞重编程环节，把普通细胞定向培育为干细胞。而“启元”主要针对干细胞分化环节，两者共同构成了 AI 干细胞",
+     "source": "IT之家",
+     "zh": "AI 制药从虚拟细胞走向真实药物：西湖大学用阿里 AI 研发帕金森新药并获 FDA 人体试验许可"
+    },
+    {
      "title": "日本 App Store 买量成本涨了四成，ASO 还要不要继续加预算？",
      "link": "https://www.baijing.cn/question/639612",
      "pubDate": "Wed, 23 Dec 2026 04:06:55 +0000",
@@ -1674,44 +1754,28 @@ window.INDUSTRY_DATA = {
      "zh": "日本 App Store 买量成本涨了四成，ASO 还要不要继续加预算？"
     },
     {
-     "title": "青苗法失控的关键，不是利息，而是考核",
-     "link": "https://www.huxiu.com/article/4916091.html?f=rss",
-     "pubDate": "Wed, 23 Dec 2026 12:02:24 +0800",
-     "summary": "本文来自微信公众号： 交叉验证 ，作者：参验 讨论王安石青苗法，最省事的解释有两种：一种说它本来惠民，只是被贪官污吏执行坏了；另一种说它从一开始就是官府放高利贷，所谓救济农民只是包装。 两种说法都抓住了部分事实，却绕过了更关键的问题：为什么朝廷一面严令不得强迫百姓借贷，一面仍有地方官把“不愿借”的民户也纳入摊派？如果问题只在个别官员品德，反复申禁令本应奏效；如果政策目的只是敛财，制度中关于自愿借贷、灾伤延期还款的设计又难以解释。 《续资治通鉴长编》卷二百十一所载欧阳修奏议，把矛盾说得极清楚： “朝廷虽指挥州县不得抑逼百姓请钱，而提举等官又却催促尽数散俵。” 结果是，提举官担心“不尽数散俵”被视",
-     "source": "虎嗅",
-     "zh": "青苗法失控的关键，不是利息，而是考核"
+     "title": "Can decoding dog DNA explain how genes influence personality?",
+     "link": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+     "pubDate": "Wed, 23 Dec 2026 04:04:57 +0000",
+     "summary": "Article URL: https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality Comments URL: https://news.ycombinator.com/item?id=51018215 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Can decoding dog DNA explain how genes influence personality?"
     },
     {
-     "title": "疗愈赛道集体被封号，踩了什么红线？",
-     "link": "https://www.huxiu.com/article/4916093.html?f=rss",
-     "pubDate": "Wed, 23 Dec 2026 12:01:24 +0800",
-     "summary": "本文来自微信公众号： 印客美学 ，作者：小印 最近，疗愈赛道频繁暴雷。 几十万粉丝的疗愈IP说封就封，有的公司直接被连窝端，连央视都连播两期疗愈调查。 曾经爆火的身心灵，怎么一夜间大规模被封？ 身心灵一夜被封 身心灵账号其实一直都在危险的边缘跳动，但是从来没有像今天这样直接被央视定性。 12月6号央视一天连播两期疗愈调查，一期讲上海一个疗愈师编造恶灵说辞，6年骗了1400万；一期讲疗愈师如何通过制造焦虑，把人引到私域赚钱的。 节目播完，各地马上进行查处。 但凡跟疗愈、身心灵、心理、塔罗沾边的，账号基本都被封禁了，直播也是立刻被掐断。 要知道身心灵从前可是一个矿区，2020年的时候，全球数字心理",
-     "source": "虎嗅",
-     "zh": "疗愈赛道集体被封号，踩了什么红线？"
+     "title": "TCL 将在 CES 2027 展示全球首款 SQD-Mini LED 显示器",
+     "link": "https://www.ithome.com/1/046/150.htm",
+     "pubDate": "Wed, 23 Dec 2026 03:50:47 GMT",
+     "summary": "IT之家 12 月 23 日消息，TCL 在其 CES 2027 展前预热中宣布将在一月的消费电子展上带来 全球首款 SQD-Mini LED 显示器 ， 将这项此前仅用于电视的技术扩展至桌面端 。 作为标准 Mini LED 的演进路线之一，SQD-Mini LED 结合了“万象分区”精准背光控制、高色点精度超级量子点材料、“晶粹”高色阻材料 3 项改进，实现画面效果的全面提升。 TCL 宣称其全局色域、控光精度、外观形态优于 RGB-Mini LED 。 IT之家注意到，海信和惠科此前都宣布了各自的 RGB-Mini LED 显示器，但目前均未在市场销售产品。在技术先进性之外，显示创新的实",
+     "source": "IT之家",
+     "zh": "TCL 将在 CES 2027 展示全球首款 SQD-Mini LED 显示器"
     },
     {
-     "title": "全球大学关停潮，来了",
-     "link": "https://www.huxiu.com/article/4916088.html?f=rss",
-     "pubDate": "Wed, 23 Dec 2026 11:53:06 +0800",
-     "summary": "本文来自微信公众号： 国民经略 ，作者：凯风 大学，也要过剩了。 01 大学倒闭潮，开始了。 近日，英国国家审计署（NAO）发布报告，73所高校面临中短期倒闭风险，较两年前翻番，其中15所高校或一年内关门。 这份报告名为《为高等教育市场机构退出做准备》，可见形势严峻，亟待未雨绸缪。 无独有偶，美国高校也在遭遇“关停潮”。 就在年初，有着60多年历史，培育众多普利策奖、奥斯卡奖、格莱美奖得主的汉普郡学院，宣布年底关停。 据咨询机构Huro预测，未来10年，美国近四分之一私立高校面临关停危机，其中不乏老牌名校。 在日韩，这一现象早已轮番上演。 近年来，日本近半私立大学招不满学生，韩国教育部门也曾多",
-     "source": "虎嗅",
-     "zh": "全球大学关停潮，来了"
-    },
-    {
-     "title": "从拍题到陪聊：作业帮出海，跑到了大厂前面",
-     "link": "https://www.huxiu.com/article/4916087.html?f=rss",
-     "pubDate": "Wed, 23 Dec 2026 11:50:36 +0800",
-     "summary": "本文来自微信公众号： Edu指南 ，作者：Edu指南 一家做了十几年拍照搜题的公司——作业帮，在海外收入最高的产品不是解题，而是它旗下让用户和虚拟角色谈恋爱的PolyBuzz。 2026年10月，AlphaMoat的估算数据把这道反差摊在了桌面上：PolyBuzz近30天下载量约161.4万次，应用内购收入约320万美元；同期作业帮自家的教育产品Question AI下载量约13.23万次，内购收入约15.1万美元。下载量相差约12倍，内购收入相差超过21倍。按SensorTower口径，PolyBuzz双端月收入约500万美元，折合人民币稳定在数千万量级。 另一个可对照的位置是它在出海AI版",
-     "source": "虎嗅",
-     "zh": "从拍题到陪聊：作业帮出海，跑到了大厂前面"
-    },
-    {
-     "title": "2026年银行业罚没超20亿元，11家银行领“千万级”罚单，24人被终身禁业",
-     "link": "https://www.huxiu.com/article/4916086.html?f=rss",
-     "pubDate": "Wed, 23 Dec 2026 11:50:20 +0800",
-     "summary": "本文来自微信公众号： 时代周报 ，编辑：卢泳志，作者：黄宇昆，原文标题：《2026年银行业罚没超20亿元！11家银行领“千万级”罚单，24人被终身禁业》 2026年，银行业严监管态势延续。 据企业预警通，今年以来，金融监管总局、央行、外汇管理局三大部门累计向银行业开出超3400张罚单，累计罚没金额超过20亿元。其中，有11家银行单次处罚金额超过1000万元，涵盖国有大行、股份行、城商行等。 与往年相比，信贷业务仍是监管处罚的“重灾区”，相关罚单占比接近一半。与此同时，在银行业“反内卷”背景下，今年监管部门继续加大对银行违规设置绩效考核指标的处置力度，有超过20家银行因此被罚。 此外，在“双罚制",
-     "source": "虎嗅",
-     "zh": "2026年银行业罚没超20亿元，11家银行领“千万级”罚单，24人被终身禁业"
+     "title": "京东上线追觅清仓专题页，宣传“历史最低”",
+     "link": "https://www.ithome.com/1/046/147.htm",
+     "pubDate": "Wed, 23 Dec 2026 03:49:26 GMT",
+     "summary": "IT之家 12 月 23 日消息， 京东集团 12 月 22 日发布关于助力追觅科技纾困发展的声明 。京东集团方面表示，公司决定向追觅科技注资，恢复经营的连续性。 据界面新闻报道， 京东 App 上线“追觅年终清仓”页面 ，宣传“历史最低”、“速来抢购”。 多位追觅员工表示，京东此次出手有两方面的考量，一是利用自身的渠道优势，通过低价促销帮助追觅消化库存，加快资金回笼，二是看中追觅在海外积累的品牌及渠道资源，与京东正在加速推进的海外零售业务形成互补。 IT之家查询发现，京东 App 的家电家居版块上线了“追觅放价”专区，追觅旗下扫地机器人、空气炸锅、吹风机、洗地机、空调、耳机、戒指等产品均在促",
+     "source": "IT之家",
+     "zh": "京东上线追觅清仓专题页，宣传“历史最低”"
     },
     {
      "title": "AI喧嚣中，张朝阳把搜狐押回“人”",
@@ -1722,12 +1786,20 @@ window.INDUSTRY_DATA = {
      "zh": "AI喧嚣中，张朝阳把搜狐押回“人”"
     },
     {
-     "title": "65米咫尺生路",
-     "link": "https://www.huxiu.com/article/4916084.html?f=rss",
-     "pubDate": "Wed, 23 Dec 2026 11:44:33 +0800",
-     "summary": "本文来自微信公众号： RUC新闻坊 ，作者：人大新闻系 12月5日零时许，福建沈海高速福鼎段吉坑隧道发生火灾，导致途经隧道内的鲁BC3986客车等58部车辆被困[1]。官方通报事故造成鲁BC3986车内的26人死亡、10人受伤，其他被困隧道内的驾乘人员均安全撤离。 据报道，货车司机发现起火后，分离车头与挂车并驾驶车头撤离，起火挂车滞留隧道内。鲁BC3986客车部分生还者表示，客车驾驶员未在起始阶段打开车门让乘客及时逃离、未组织乘客及时逃生[2]。目前，事故客车鲁BC3986及货车粤BFR903驾驶员等5人已被公安机关控制[3]。 吉坑隧道位于福建省宁德市福鼎市太姥山镇，单洞总长约2.4公里。经",
-     "source": "虎嗅",
-     "zh": "65米咫尺生路"
+     "title": "AI 科研泡沫被戳破？哈佛学者联手指出 Claude 生物学“低级硬伤”",
+     "link": "https://www.ithome.com/1/046/146.htm",
+     "pubDate": "Wed, 23 Dec 2026 03:46:53 GMT",
+     "summary": "IT之家 12 月 23 日消息，科技媒体 Wccftech 昨日（12 月 22 日）发布博文，报道称哈佛大学研究员 Haoxuan Tang（暂未查询到中文姓名）联合发布技术审计报告， 反驳 Anthropic 公司 Claude 猜想（Claude Conjectures）目录中的第 163 号假说。 IT之家查询公开资料，Anthropic 于 12 月 17 日发布 Claude Conjectures 开放目录，用于收录由 AI 生成、有证据支持但尚未经实验证实的生物学猜想，并配套最高 1 亿美元 （IT之家注：现汇率约合 6.71 亿元人民币） 的验证资助。 其中第 163 号假",
+     "source": "IT之家",
+     "zh": "AI 科研泡沫被戳破？哈佛学者联手指出 Claude 生物学“低级硬伤”"
+    },
+    {
+     "title": "AI 威胁华尔街职场新人饭碗，银行考虑削减分析师招聘规模",
+     "link": "https://www.ithome.com/1/046/141.htm",
+     "pubDate": "Wed, 23 Dec 2026 03:43:50 GMT",
+     "summary": "IT之家 12 月 23 日消息，据《商业内幕》当地时间 22 日报道，AI 对华尔街职场新人饭碗的威胁越来越大。 AI 平台 Rogo 提供的调查数据显示，越来越多的银行高管预计，未来几年银行 招收的分析师会越来越少 。而这一预测的背景，是越来越多原本交给华尔街新人的工作 开始由 AI 接手 。 Rogo 的合作伙伴包括投行、私募股权投资公司等 500 多家金融机构。11 月，Rogo 对 20 家头部投行的运营和技术高管展开调查，结果显示，超过 70% 的受访者预计，今后每批新招的分析师人数将减少。5 月持这一看法的受访者仅占三分之一。 高管们看淡分析师招聘前景的同时， 使用 AI 的资深",
+     "source": "IT之家",
+     "zh": "AI 威胁华尔街职场新人饭碗，银行考虑削减分析师招聘规模"
     },
     {
      "title": "30人团队只有1个合规岗，CCPA的DSAR怎么排期才不崩？",
@@ -1738,44 +1810,12 @@ window.INDUSTRY_DATA = {
      "zh": "30人团队只有1个合规岗，CCPA的DSAR怎么排期才不崩？"
     },
     {
-     "title": "海信预热 CES 2027：全球首发多基色 Mini LED 技术，RGBC 从背板扩展至面板",
-     "link": "https://www.ithome.com/1/046/103.htm",
-     "pubDate": "Wed, 23 Dec 2026 03:30:05 GMT",
-     "summary": "IT之家 12 月 23 日消息，海信 (Hisense) 近日宣布将在 CES 2027 上全球首发多基色 RGB-Mini LED 技术， 将 RGBC 四基色技术同时应用于发光背光与成像面板 。 海信今年在标准 RGB-Mini LED 的基础上向 RGB 背光中引入了第四种发光芯片，补充天青色 (Cyan) 色彩，提升色彩还原度。而在 SID 显示周 2026 上，海信首次展示了 RGBC 背光 + 面板的技术样品， 从硬件底层完成了多基色显示的全链路重构 。 来到 CES 2027，海信举行名为“色彩飞跃”(The Next Leap in Color) 的全球技术发布会， 实现多基",
-     "source": "IT之家",
-     "zh": "海信预热 CES 2027：全球首发多基色 Mini LED 技术，RGBC 从背板扩展至面板"
-    },
-    {
      "title": "2027年AI Agent风险预警：白盒化治理成企业考题",
      "link": "https://www.tmtpost.com/8250169.html",
      "pubDate": "Wed, 23 Dec 2026 11:29:45 +0800",
      "summary": "通过复盘2026年开源模型生态的变化与商业博弈，王铁震认为行业表层的松弛感掩盖不了底层商业规则与安全边界的剧变，2027年的潜在风险未必会等人“睡醒”才显现。",
      "source": "钛媒体",
      "zh": "2027年AI Agent风险预警：白盒化治理成企业考题"
-    },
-    {
-     "title": "明天预售、明年 1 月 8 日上市，2027 款极氪 001《蝙蝠侠》联名车型官宣",
-     "link": "https://www.ithome.com/1/046/100.htm",
-     "pubDate": "Wed, 23 Dec 2026 03:27:42 GMT",
-     "summary": "IT之家 12 月 23 日消息，今天（23 日）上午，极氪通过官微宣布，2027 款极氪 001 将提供《蝙蝠侠》联名车型，并放出新车细节部分的预告。 IT之家从预告中获悉，新车将提供蝙蝠侠主题的门板图案、仪表背景、迎宾灯及车载 Eva 助手。 而在本月早些时候，极氪宣布 2027 款极氪 001 将于 12 月 24 日开启预售，展车同步到店； 明年 1 月 8 日正式上市并即刻交付 ，全系标配 900V 兆瓦智充。 此前的工信部申报信息显示，新车长宽高分别为 4977mm/5029mm×1999mm×1545mm/1533mm，轴距为 3005mm，选装空气悬架时车高为 1533mm，对",
-     "source": "IT之家",
-     "zh": "明天预售、明年 1 月 8 日上市，2027 款极氪 001《蝙蝠侠》联名车型官宣"
-    },
-    {
-     "title": "Model 3 撞半挂车致驾驶员死亡，特斯拉再因 Autopilot 致命车祸被起诉",
-     "link": "https://www.ithome.com/1/046/099.htm",
-     "pubDate": "Wed, 23 Dec 2026 03:26:54 GMT",
-     "summary": "IT之家 12 月 23 日消息，据路透社当地时间 12 月 22 日报道，美国伊利诺伊州一名医生去年在车祸中身亡，其家属已起诉特斯拉，指控该公司的驾驶辅助系统在检测到一辆半挂卡车横穿车辆行驶路线后，既未向驾驶员发出警告，也未采取自动制动措施。 这是近年来特斯拉因涉及 Autopilot 辅助驾驶系统的交通事故而面临的又一起非正常死亡民事诉讼。Autopilot 可在驾驶员监督下，控制车辆在高速公路车道内转向、加速和制动。 根据提交至伊利诺伊州威尔县巡回法院的诉状，2025 年 5 月 15 日，来自皮奥里亚市的 44 岁肾脏科医生赛义德 · 伊玛目（Syed Imam）驾驶一辆开启了 Aut",
-     "source": "IT之家",
-     "zh": "Model 3 撞半挂车致驾驶员死亡，特斯拉再因 Autopilot 致命车祸被起诉"
-    },
-    {
-     "title": "揭秘 Anthropic“育儿经”：精筛 Claude AI 训练数据，专防它对东家产生敌意",
-     "link": "https://www.ithome.com/1/046/097.htm",
-     "pubDate": "Wed, 23 Dec 2026 03:18:19 GMT",
-     "summary": "IT之家 12 月 23 日消息，科技媒体 The Decoder 昨日（12 月 22 日）发布博文，报道称根据 Anthropic 在其系统卡片中披露的细节， 训练数据过滤类别包含“可能导致 Claude 与 Anthropic 对立的内容”。 IT之家注：系统卡片（System Card）是 AI 公司随模型发布的一份技术说明文档，用来公开模型的能力、训练方式、安全测试结果和已知局限。 根据系统卡片显示，Anthropic 在筛选训练数据时，专门设了一个类别，叫“可能导致 Claude 与 Anthropic 对立的内容”。在训练 AI 模型过程中，训练数据就像它要读的书，读什么、不读什",
-     "source": "IT之家",
-     "zh": "揭秘 Anthropic“育儿经”：精筛 Claude AI 训练数据，专防它对东家产生敌意"
     },
     {
      "title": "时隔近9年，《电力法》迎来再修订！给储能“立户”，行业改按系统贡献分钱",
@@ -1792,22 +1832,6 @@ window.INDUSTRY_DATA = {
      "summary": "Victoria Eavis / Montana Free Press : Roblox agrees to pay $11.1M and change business practices to settle a lawsuit by Montana's AG over its alleged role in creating a platform that harmed minors &nbsp; &mdash;&nbsp; The Montana Online Safety Council could control $11.1 million, but a judge is first",
      "source": "Techmeme",
      "zh": "Roblox agrees to pay $11.1M and change business practices to settle a lawsuit by Montana&apos;s AG over its alleged role in creating a platform that harmed minors (Victoria Eavis/Montana Free Press)"
-    },
-    {
-     "title": "上海将发放词元补贴，出台一揽子政策支持 OPC（初创微型企业）创新创业",
-     "link": "https://www.ithome.com/1/046/096.htm",
-     "pubDate": "Wed, 23 Dec 2026 03:15:22 GMT",
-     "summary": "IT之家 12 月 23 日消息，上海市政府办公厅今天（23 日）发布《关于加快人工智能驱动创新创业生态建设的实施意见》，上海市经济信息化委同步印发“沪十条”配套措施。 据了解，随着大模型与各类 AI 工具能力不断成熟，“超级个体”凭借对行业的深度理解和 AI 工具调用编排能力，让极小团队实现产品研发到市场运营全流程管理成为可能，OPC（初创微型企业）正不断涌现，成为创新创业新形态。 此次政策的核心导向之一，是将更多政策服务、要素资源向社区汇聚，做强社区这个主阵地。据IT之家了解，具体来看，重点从四个方面发力： 一是分类推进 OPC 社区建设。 支持社区聚焦细分赛道差异化、专业化发展，发挥优质",
-     "source": "IT之家",
-     "zh": "上海将发放词元补贴，出台一揽子政策支持 OPC（初创微型企业）创新创业"
-    },
-    {
-     "title": "加速进化 BOOSTER 1 人形机器人亮相：身高 95cm，全身 23 个自由度",
-     "link": "https://www.ithome.com/1/046/094.htm",
-     "pubDate": "Wed, 23 Dec 2026 03:12:25 GMT",
-     "summary": "IT之家 12 月 23 日消息，加速进化 BOOSTER 1 人形机器人今日官宣开启预售，预售定金 99 元可抵 4,099 元。 BOOSTER 1 是一款定位家庭陪伴与日常互动的人形机器人，采用圆润织物机身， 身高 95cm，重量 15kg，全身拥有 23 个自由度 。 BOOSTER 1 配备拟态表情屏、双目相机感知，拥有家庭成员专属记忆，支持陪伴式牵引跟随，可主动避障。 根据视频演示，BOOSTER 1 支持自主充电，所配套的充电桩采用类似座位的造型，机器人可以坐上去充电。 BOOSTER 1 人形机器人的具体定价暂未公布，IT之家将关注后续发售信息。",
-     "source": "IT之家",
-     "zh": "加速进化 BOOSTER 1 人形机器人亮相：身高 95cm，全身 23 个自由度"
     },
     {
      "title": "IOSS 申报每月都要手动核对，我们3人团队该怎么排期才不崩？",
@@ -1829,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "The bitter lesson is still upon us",
      "link": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
      "pubDate": "Wed, 23 Dec 2026 02:59:09 +0000",
-     "summary": "Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/ Comments URL: https://news.ycombinator.com/item?id=51017768 Points: 7 # Comments: 1",
+     "summary": "Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/ Comments URL: https://news.ycombinator.com/item?id=51017768 Points: 11 # Comments: 1",
      "source": "Hacker News",
      "zh": "The bitter lesson is still upon us"
     },
@@ -1858,14 +1882,6 @@ window.INDUSTRY_DATA = {
      "zh": "DeepSeek即将收费，小白一个月顶多花几块钱"
     },
     {
-     "title": "2027年，世界经济的下一笔生意在哪里？",
-     "link": "https://www.tmtpost.com/8249869.html",
-     "pubDate": "Wed, 23 Dec 2026 10:26:46 +0800",
-     "summary": "世界经济有韧性，明年有望好于今年。",
-     "source": "钛媒体",
-     "zh": "2027年，世界经济的下一笔生意在哪里？"
-    },
-    {
      "title": "Ask HN: AI Labs, are there adults in the room?",
      "link": "https://news.ycombinator.com/item?id=51017485",
      "pubDate": "Wed, 23 Dec 2026 02:26:06 +0000",
@@ -1888,22 +1904,6 @@ window.INDUSTRY_DATA = {
      "summary": "做拉美汽配，主营哥伦比亚，团队12人，月发货约800票小包，走美客多和自建独立站。最近一次哥伦比亚进口清关规则调整后，我们发往波哥大的货在海关停留从平均3天涨到7天，空运头程报价从每公斤18元涨到26元，签收时效从12天拉到19天，差评率升到8%。已经试过换货代、改申报品名和拆小包，仍卡在清关预申报资料审核环节。现在纠结是继续空运保时效，还是改海运拼箱压成本，求判断标准。",
      "source": "白鲸出海",
      "zh": "哥伦比亚清关政策调整后，物流时效和成本该怎么重新算？"
-    },
-    {
-     "title": "Clint Eastwood Dead at 96",
-     "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-     "pubDate": "Wed, 23 Dec 2026 01:42:43 +0000",
-     "summary": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 310 # Comments: 76",
-     "source": "Hacker News",
-     "zh": "Clint Eastwood Dead at 96"
-    },
-    {
-     "title": "2027 will be a pivotal year for Rust",
-     "link": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
-     "pubDate": "Wed, 23 Dec 2026 01:28:56 +0000",
-     "summary": "Article URL: https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/ Comments URL: https://news.ycombinator.com/item?id=51016989 Points: 19 # Comments: 9",
-     "source": "Hacker News",
-     "zh": "2027 will be a pivotal year for Rust"
     }
    ]
   },
@@ -2162,12 +2162,60 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "和AI深聊两周，能拼出一个人的一生吗？｜我和我的AI搭子",
+     "link": "http://www.eeo.com.cn/2026/1223/1136557.shtml",
+     "pubDate": "Wed, 23 Dec 2026 12:15:30 +0800",
+     "summary": "当一个人对着手机里的AI工具回溯自己的生命历程时，算法究竟能挖出哪些平时连至亲都未曾听过的往事？",
+     "source": "经济观察网",
+     "zh": "和AI深聊两周，能拼出一个人的一生吗？｜我和我的AI搭子"
+    },
+    {
+     "title": "华兴玻璃王平：1分钟300只瓶子的瑕疵，交给AI查｜我和我的AI搭子",
+     "link": "http://www.eeo.com.cn/2026/1223/1136536.shtml",
+     "pubDate": "Wed, 23 Dec 2026 12:09:34 +0800",
+     "summary": "两年前，AI视觉检测设备开始进入华兴玻璃产线，此后逐台替换原有检测设备。玻璃瓶的检验方式，就此由“人工目视”转为“AI先检、人工复核”。",
+     "source": "经济观察网",
+     "zh": "华兴玻璃王平：1分钟300只瓶子的瑕疵，交给AI查｜我和我的AI搭子"
+    },
+    {
+     "title": "探物智能周国华：当AI进入真实车间｜我和我的AI搭子",
+     "link": "http://www.eeo.com.cn/2026/1223/1136532.shtml",
+     "pubDate": "Wed, 23 Dec 2026 12:08:29 +0800",
+     "summary": "周国华第一次走进车间看布，就在佛山。工人长时间盯住布面寻找瑕疵，依靠的是眼力与注意力，一旦分神便可能漏检。他说，正是那10分钟让他确信，这件事应当交给机器。",
+     "source": "经济观察网",
+     "zh": "探物智能周国华：当AI进入真实车间｜我和我的AI搭子"
+    },
+    {
+     "title": "中半协就美国《出口管制现代化法案》发布声明，呼吁业界同仁“不要再抱有任何幻想”",
+     "link": "http://www.eeo.com.cn/2026/1223/1136527.shtml",
+     "pubDate": "Wed, 23 Dec 2026 12:07:05 +0800",
+     "summary": "过去国产设备大多先从清洗、去胶这类环节进入产线，现在晶圆厂更愿意让国产设备在关键环节试用。",
+     "source": "经济观察网",
+     "zh": "中半协就美国《出口管制现代化法案》发布声明，呼吁业界同仁“不要再抱有任何幻想”"
+    },
+    {
      "title": "A股三大股指集体下跌，创业板跌超1%，光刻机逆势拉升，AI硬件继续承压，恒指、恒科指均涨2%，腾讯大涨5%",
      "link": "https://wallstreetcn.com/articles/3788728",
      "pubDate": "Wed, 23 Dec 2026 12:04:22 +0800",
      "summary": "12月23日，A股早盘集体下跌，三大股指盘初走低，科创综指、科创50亦承压，沪指盘中翻红，创业板、科创50接近平盘，随后再度下跌，创业板跌超1%。光刻机、光刻工厂概念股活跃，煤炭、稀土、油气、银行等板块再度活跃。网络安全、生物科技、零售、农业等板块陷入调整。AI硬件股、芯片半导体等科技股仍然承压，PCB、光模块、光通信等概念股普遍走低。 港股高开高走，恒指、恒科指早盘均涨超2%，盘中持续拉升，恒科指一度涨3%，权重科网股集体反弹，腾讯涨近5%，小米、京东、美团、腾讯、阿里等涨幅居前，此前 京东宣布向追觅科技注资 ，帮助其恢复经营连续性。光模块、光纤科技股局部活跃，AI大模型股再度下挫，智谱一度",
      "source": "华尔街见闻",
      "zh": "A股三大股指集体下跌，创业板跌超1%，光刻机逆势拉升，AI硬件继续承压，恒指、恒科指均涨2%，腾讯大涨5%"
+    },
+    {
+     "title": "金价跌回3600美元下方后，黄金多头仍看“2027年底冲向5000”，前提是美联储先加息两次再被迫转向",
+     "link": "https://wallstreetcn.com/articles/3788738",
+     "pubDate": "Wed, 23 Dec 2026 12:01:06 +0800",
+     "summary": "金价跌破3600美元，TD Cowen却把黄金选为2027年首选大宗商品，并给出每盎司5000美元的目标。 真正让它与华尔街同行区分开的不是目标价，而是路径：美联储必须先再加息两次，然后在经济与财政压力下被迫提前转向。 周二金价再跌1%，回落至3600美元下方，10年期美债收益率重回5.00%。就在这样的交易日，TD Cowen宏观团队在《Best Ideas 2027》中把黄金列为首选大宗商品，预计金价将在2027年底前后“向每盎司5000美元迈进”，较当前水平约有38%的空间。 TD Cowen给出的路径是：美联储1月和3月各加息一次，将政策利率推至4.50%–4.75%，并称“风险偏向进",
+     "source": "华尔街见闻",
+     "zh": "金价跌回3600美元下方后，黄金多头仍看“2027年底冲向5000”，前提是美联储先加息两次再被迫转向"
+    },
+    {
+     "title": "牙膏比科技还贵？必需消费品估值21倍、科技股仅13倍，大摩Wilson列出2027年十条判断",
+     "link": "https://wallstreetcn.com/articles/3788733",
+     "pubDate": "Wed, 23 Dec 2026 12:00:02 +0800",
+     "summary": "高盛合伙人Mark Wilson在年末《Weekly Mash》中列出2027年十条判断，核心指向两件事：AI资本开支的付费方问题，以及由此形成的极端估值分化——全球必需消费品远期市盈率为20.8倍，已高于超大规模云厂商的19.5倍。 他给出的第一条判断是， 网络安全催生的“数字信任”开支不可削减，而这正是AI资本开支一年来一直缺少的付费客户。 与此同时，他强调可以“非常看好AI”，但不必“非常看好AI资本开支股”：递归式自我改进带来的效率提升，最终会压低供应商的利润率。 估值分化已经走到极端位置。 信息技术板块远期市盈率为13.2倍，新兴市场科技仅为6.3倍；标普500一年已实现相关性降至1",
+     "source": "华尔街见闻",
+     "zh": "牙膏比科技还贵？必需消费品估值21倍、科技股仅13倍，大摩Wilson列出2027年十条判断"
     },
     {
      "title": "快意电梯4.68亿元并购江木智能获股东会通过",
@@ -2298,22 +2346,6 @@ window.INDUSTRY_DATA = {
      "zh": "特朗普称芯片在中国制造 民进党当局称是“错误言论” 国台办回应"
     },
     {
-     "title": "赤兔研究刘迪凡：AI硬件牛市收尾，美股2027或在“看空声”中平稳度劫｜Alpha峰会",
-     "link": "https://wallstreetcn.com/articles/3788642",
-     "pubDate": "Wed, 23 Dec 2026 11:10:19 +0800",
-     "summary": "12月19日，华尔街见闻和中欧国际工商学院EMBA联合主办，宁波银行特约呈现的第九届「Alpha峰会」如期举行。赤兔研究创始人刘迪凡接受了华尔街见闻的专访。 他认为AI硬件牛市正走向周期收尾，主动机构在AI浪潮里的真实收获仍停留在流程提效，而美股在2027年初大概率还要经历一轮预期下修与再定价。 精彩观点： AI硬件牛市步入周期尾声，资金正转向AI应用端。 AI时代刚刚开始，但硬件周期已接近收尾。目前硬件滞涨而Anthropic等应用端仍在上涨，表明资金正流向AI应用，硬件牛市结束对行业长远发展并非坏事。 AI暂未证实能提升投研业绩，头部平台强推“Token化”团队反遭裁撤 。AI可替代部分流",
-     "source": "华尔街见闻",
-     "zh": "赤兔研究刘迪凡：AI硬件牛市收尾，美股2027或在“看空声”中平稳度劫｜Alpha峰会"
-    },
-    {
-     "title": "特朗普称以色列今后不再需要美国援助，对伊朗暂无立即行动计划",
-     "link": "https://wallstreetcn.com/articles/3788732",
-     "pubDate": "Wed, 23 Dec 2026 11:08:42 +0800",
-     "summary": "美国总统特朗普表示，以色列今后不再需要美国提供资金，美方目前也没有对伊朗采取军事行动的计划。关于哈马斯，特朗普称相关决定将由以色列总理埃森科特作出，并称若以色列因哈马斯未解除武装而采取行动，美国将支持以色列。 据CCTV国际时讯，当地时间12月22日，特朗普在海湖庄园会见埃森科特。这是两人首次面对面会晤。特朗普称，双方讨论了伊朗、哈马斯和黎巴嫩真主党等问题，会谈“富有成果”。 特朗普在会晤后表示，以色列不再需要美国提供资金，也不再期待获得这笔援助，理由是以色列是“非常成功的国家”。 他称该国不再需要美国提供资金，也不再期待获得这笔援助。埃森科特在联合记者会上称特朗普是“以色列最好的朋友”，并代",
-     "source": "华尔街见闻",
-     "zh": "特朗普称以色列今后不再需要美国援助，对伊朗暂无立即行动计划"
-    },
-    {
      "title": "连续两日走强！银行板块成资金“避风港” 多股获融资客抢筹(名单)",
      "link": "https://finance.eastmoney.com/news/11822,202612233962169642.html",
      "pubDate": "Wed, 23 Dec 2026 11:08:34 +0800",
@@ -2368,38 +2400,6 @@ window.INDUSTRY_DATA = {
      "summary": "“I cannot get my head around spending.”",
      "source": "MarketWatch",
      "zh": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
-    },
-    {
-     "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-     "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-     "pubDate": "Wed, 23 Dec 2026 00:16:00 GMT",
-     "summary": "“We’re both married, and over the decades we’ve raised children.”",
-     "source": "MarketWatch",
-     "zh": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?"
-    },
-    {
-     "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-     "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-     "pubDate": "Wed, 23 Dec 2026 00:10:00 GMT",
-     "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
-     "source": "MarketWatch",
-     "zh": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?"
-    },
-    {
-     "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-     "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-     "pubDate": "Wed, 23 Dec 2026 00:01:00 GMT",
-     "summary": "“Her employer does not offer any retirement plan.”",
-     "source": "MarketWatch",
-     "zh": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?"
-    },
-    {
-     "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-     "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-     "pubDate": "Tue, 22 Dec 2026 23:56:51 GMT",
-     "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
-     "source": "CNBC",
-     "zh": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids"
     }
    ]
   },

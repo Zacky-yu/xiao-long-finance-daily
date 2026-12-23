@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/24 04:39:01",
+ "generated_at": "2026/12/24 04:52:20",
  "recent_days": 7,
  "industries": [
   {
@@ -289,22 +289,6 @@
      "zh": "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios"
     },
     {
-     "title": "EPC mass producing EPC2375 100V GaN FET for AI data-center, industrial and motor drive power systems",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/epc-231226.shtml",
-     "pubDate": "Wed, 23 Dec 2026 14:46:13 GMT",
-     "summary": "Efficient Power Conversion Corp (EPC) of El Segundo, CA, USA — which makes enhancement-mode gallium nitride on silicon (eGaN) power field-effect transistors (FETs) and integrated circuits for power management applications — has started mass production of the EPC2375, a 100V eGaN FET that delivers wh",
-     "source": "Semiconductor Today",
-     "zh": "EPC mass producing EPC2375 100V GaN FET for AI data-center, industrial and motor drive power systems"
-    },
-    {
-     "title": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/innoscience-infineon-231226.shtml",
-     "pubDate": "Wed, 23 Dec 2026 14:34:56 GMT",
-     "summary": "China-based Innoscience (Suzhou) Technology Holding Co Ltd (which manufactures GaN-on-silicon power chips on 8” silicon wafers) has reported what it describes as two favorable developments in its German dispute over the gallium nitride (GaN) patent DE 10 2017 103 054 B4 of Infineon Technologies AG o",
-     "source": "Semiconductor Today",
-     "zh": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience"
-    },
-    {
      "title": "Coal Use Rising",
      "link": "https://www.electronicsweekly.com/blogs/mannerisms/markets/coal-use-rising-2026-12/",
      "pubDate": "Wed, 23 Dec 2026 14:22:59 +0000",
@@ -335,14 +319,6 @@
      "summary": "South Korean semiconductor equipment exports to China are rising even as proposed US export controls threaten future orders and after-sales revenue, and Chinese equipment manufacturers gain ground in their domestic market.",
      "source": "DIGITIMES",
      "zh": "Korean chip toolmakers face US curbs as Chinese rivals gain ground"
-    },
-    {
-     "title": "Wolfspeed’s patent infringement lawsuit against Navitas paused for patent office reexaminations",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/navitas-wolfspeed-231226.shtml",
-     "pubDate": "Wed, 23 Dec 2026 09:48:27 GMT",
-     "summary": "Navitas Semiconductor Corp of Torrance, CA, USA — which provides GaNFast gallium nitride (GaN), GeneSiC silicon carbide (SiC) power semiconductors and integrated voltage regulator (IVR) technologies — says that the United States District Court for the District of Delaware stayed litigation between i",
-     "source": "Semiconductor Today",
-     "zh": "Wolfspeed’s patent infringement lawsuit against Navitas paused for patent office reexaminations"
     },
     {
      "title": "Japan accelerates physical AI infrastructure as Noetra set to win support to buy Nvidia GPUs",
@@ -457,14 +433,6 @@
      "zh": "Four Giants and a Wedding"
     },
     {
-     "title": "BluGlass files with SEC for proposed US IPO and Nasdaq listing",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/bluglass-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 21:06:39 GMT",
-     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public filing of a registration statement on Form F-1 with the US Securities and Exchange Commission (SEC) for a proposed initial public offering (US ",
-     "source": "Semiconductor Today",
-     "zh": "BluGlass files with SEC for proposed US IPO and Nasdaq listing"
-    },
-    {
      "title": "Vicfuse at electronica 2026: Powering the Future of Circuit Protection",
      "link": "https://www.eetimes.com/vicfuse-at-electronica-2026-powering-the-future-of-circuit-protection/",
      "pubDate": "Tue, 22 Dec 2026 20:02:17 +0000",
@@ -495,6 +463,38 @@
      "summary": "Explore how Wolfspeed’s silicon carbide innovations aim to boost AI data centers and grid infrastructure efficiency—watch the discussion. The post Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure"
+    },
+    {
+     "title": "yieldWerx IQ Reengineering Semiconductor Yield Intelligence for the Multi-Die Era",
+     "link": "https://semiwiki.com/eda/yieldwerx/377650-yieldwerx-iq-reengineering-semiconductor-yield-intelligence-for-the-multi-die-era/",
+     "pubDate": "Tue, 22 Dec 2026 18:00:38 +0000",
+     "summary": "The semiconductor industry is undergoing one of its most significant architectural transformations in decades. As conventional transistor scaling becomes increasingly expensive and technically challenging, manufacturers are embracing chiplets, heterogeneous integration, advanced packaging, co-packag",
+     "source": "SemiWiki",
+     "zh": "yieldWerx IQ Reengineering Semiconductor Yield Intelligence for the Multi-Die Era"
+    },
+    {
+     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
+     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
+     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
+    },
+    {
+     "title": "2026 In Review: Faster Design, Harder To Trust",
+     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
+     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
+     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "2026 In Review: Faster Design, Harder To Trust"
+    },
+    {
+     "title": "The Top 6 Tech Policy Stories of 2026",
+     "link": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+     "pubDate": "Mon, 21 Dec 2026 16:00:02 +0000",
+     "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address i",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "The Top 6 Tech Policy Stories of 2026"
     }
    ]
   },
@@ -508,7 +508,7 @@
      "title": "Trains, brains and the politics of electricity: Canopy Compute and the AI revolution",
      "link": "https://roboticsandautomationnews.com/2026/12/23/trains-brains-and-the-politics-of-electricity-canopy-compute-and-the-ai-revolution/109254/",
      "pubDate": "Wed, 23 Dec 2026 20:23:16 +0000",
-     "summary": "One of the privileges of working as a journalist in London is the opportunity to visit a few of the many magnificent old buildings of the city, usually when invited to some illustrious event that I might otherwise have little reason to attend. (See video below.) Walking out of Westminster Undergroun",
+     "summary": "One of the privileges of working as a journalist in London is the opportunity to visit a few of the many magnificent old buildings in the city, usually when invited to some illustrious event that I might otherwise have little reason to attend. (See video below.) Walking out of Westminster Undergroun",
      "source": "Robotics & Automation",
      "zh": "Trains, brains and the politics of electricity: Canopy Compute and the AI revolution"
     },
@@ -1513,6 +1513,22 @@
      "zh": "Australian agencies pause online services over holidays to thwart hackers"
     },
     {
+     "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+     "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+     "pubDate": "Wed, 23 Dec 2026 20:00:16 GMT",
+     "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+     "source": "Dark Reading",
+     "zh": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks"
+    },
+    {
+     "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+     "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+     "pubDate": "Thu, 24 Dec 2026 01:06:16 +0530",
+     "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports a",
+     "source": "The Hacker News",
+     "zh": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner"
+    },
+    {
      "title": "W3C resets all account passwords after hackers breach its systems",
      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
      "pubDate": "Wed, 23 Dec 2026 13:33:14 -0500",
@@ -1601,14 +1617,6 @@
      "zh": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers"
     },
     {
-     "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-     "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-     "pubDate": "Wed, 23 Dec 2026 17:46:48 +0530",
-     "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces an",
-     "source": "The Hacker News",
-     "zh": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability"
-    },
-    {
      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
      "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
      "pubDate": "Wed, 23 Dec 2026 11:49:58 +0000",
@@ -1695,14 +1703,6 @@
      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today",
      "source": "Krebs on Security",
      "zh": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge"
-    },
-    {
-     "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-     "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-     "pubDate": "Mon, 21 Dec 2026 21:48:37 GMT",
-     "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
-     "source": "Dark Reading",
-     "zh": "1Password Breach Illustrates the Dangers of Fake Interviews"
     }
    ]
   },
@@ -1716,7 +1716,7 @@
      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
      "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
      "pubDate": "Wed, 23 Dec 2026 20:02:11 +0000",
-     "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 10 # Comments: 0",
+     "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 19 # Comments: 3",
      "source": "Hacker News",
      "zh": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes"
     },
@@ -1724,17 +1724,9 @@
      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
      "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
      "pubDate": "Wed, 23 Dec 2026 19:56:25 +0000",
-     "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 10 # Comments: 0",
+     "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 11 # Comments: 0",
      "source": "Hacker News",
      "zh": "Firecracker vs. GVisor for AI Agent Sandboxes"
-    },
-    {
-     "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-     "link": "https://gpumart.com/listings",
-     "pubDate": "Wed, 23 Dec 2026 19:34:22 +0000",
-     "summary": "Article URL: https://gpumart.com/listings Comments URL: https://news.ycombinator.com/item?id=51027798 Points: 34 # Comments: 41",
-     "source": "Hacker News",
-     "zh": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?"
     },
     {
      "title": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)",
@@ -1748,7 +1740,7 @@
      "title": "The Technobenedictine Way",
      "link": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
      "pubDate": "Wed, 23 Dec 2026 19:21:30 +0000",
-     "summary": "Article URL: https://longnow.org/ideas/digital-monasticism-benedict-john-last/ Comments URL: https://news.ycombinator.com/item?id=51027650 Points: 7 # Comments: 1",
+     "summary": "Article URL: https://longnow.org/ideas/digital-monasticism-benedict-john-last/ Comments URL: https://news.ycombinator.com/item?id=51027650 Points: 9 # Comments: 2",
      "source": "Hacker News",
      "zh": "The Technobenedictine Way"
     },
@@ -1756,7 +1748,7 @@
      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
      "link": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
      "pubDate": "Wed, 23 Dec 2026 19:02:35 +0000",
-     "summary": "Article URL: https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/ Comments URL: https://news.ycombinator.com/item?id=51027369 Points: 96 # Comments: 65",
+     "summary": "Article URL: https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/ Comments URL: https://news.ycombinator.com/item?id=51027369 Points: 111 # Comments: 95",
      "source": "Hacker News",
      "zh": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked"
     },
@@ -1785,14 +1777,6 @@
      "zh": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts"
     },
     {
-     "title": "No human or AI has collected our security bounty yet",
-     "link": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
-     "pubDate": "Wed, 23 Dec 2026 18:20:05 +0000",
-     "summary": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 55 # Comments: 33",
-     "source": "Hacker News",
-     "zh": "No human or AI has collected our security bounty yet"
-    },
-    {
      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
      "pubDate": "Wed, 23 Dec 2026 18:12:10 +0000",
@@ -1801,12 +1785,28 @@
      "zh": "Palo Alto Networks to acquire Terra Security to tackle AI security threats"
     },
     {
+     "title": "What happened to SkyMall's IP addresses?",
+     "link": "https://quin.fyi/posts/skymall.html",
+     "pubDate": "Wed, 23 Dec 2026 17:58:39 +0000",
+     "summary": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 66 # Comments: 17",
+     "source": "Hacker News",
+     "zh": "What happened to SkyMall's IP addresses?"
+    },
+    {
      "title": "Hundreds of papers include randomly generated data",
      "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
      "pubDate": "Wed, 23 Dec 2026 17:50:51 +0000",
      "summary": "Only a subset of cases present the random data as genuine, though.",
      "source": "Ars Technica",
      "zh": "Hundreds of papers include randomly generated data"
+    },
+    {
+     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+     "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+     "pubDate": "Wed, 23 Dec 2026 17:46:50 +0000",
+     "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 180 # Comments: 85",
+     "source": "Hacker News",
+     "zh": "Show HN: Tracking HN sentiment on AI labs and their models"
     },
     {
      "title": "SpaceX says it found extensive unauthorized drone use on Starlink in Ukraine, much of it via retail units rather than military terminals allowed by its contract (Akash Sriram/Reuters)",
@@ -2209,6 +2209,70 @@
    "total": 13,
    "items": [
     {
+     "title": "厄尔尼诺现象加剧，秘鲁面临严重山体滑坡与电力供应压力",
+     "link": "https://finance.eastmoney.com/news/1351,202612243962686815.html",
+     "pubDate": "Thu, 24 Dec 2026 04:44:42 +0800",
+     "summary": "秘鲁正严阵以待，准备应对异常强烈的厄尔尼诺天气事件带来的最严重冲击。过去一周，两起山体滑坡已造成70多人死亡，而民众为应对极端高温大量使用制冷设备， 电力 需求同比增加14%，电网面临超负荷风险。秘鲁政府宣布自明年1月启动 电力 系统紧急措施，允许 电力 分销商引入额外发电机并采购电力。厄尔尼诺还导致 渔业 受扰、农作物受损，并推动通胀升至2023年以来最高水平，预计2027年第一季度影响将进一步加剧。秘鲁总统藤森已宣布该国部分地区进入紧急状态，并拒绝了下周前往美国出席“美洲之盾”会议的邀请。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "厄尔尼诺现象加剧，秘鲁面临严重山体滑坡与电力供应压力"
+    },
+    {
+     "title": "Chip stocks index SOX posts most 5% days since dot-com bust",
+     "link": "https://seekingalpha.com/news/4686472-chip-stocks-index-sox-posts-most-5-days-since-dot-com-bust?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 15:43:07 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Chip stocks index SOX posts most 5% days since dot-com bust"
+    },
+    {
+     "title": "据美国商品期货交易委员会：截至12月21日当周 COMEX黄金投机客将净多头头寸削减1,867手至106,699手",
+     "link": "https://finance.eastmoney.com/news/11233,202612243962686546.html",
+     "pubDate": "Thu, 24 Dec 2026 04:40:14 +0800",
+     "summary": "据美国商品 期货 交易委员会，截至12月21日当周，COMEX 黄金 投机客将净多头头寸削减1,867手至106,699手；COMEX 白银 投机客将净空头头寸削减125手至4,343手。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "据美国商品期货交易委员会：截至12月21日当周 COMEX黄金投机客将净多头头寸削减1,867手至106,699手"
+    },
+    {
+     "title": "月薪5000元的“00后”，在给造价几十万元的机器人当老师",
+     "link": "https://finance.eastmoney.com/news/1355,202612243962686074.html",
+     "pubDate": "Thu, 24 Dec 2026 04:37:03 +0800",
+     "summary": "通过朋友介绍，陈鑫今年3月来到苏州，成为一名具身智能数据采集员。 无论是对于“具身智能”还是“数据采集”，21岁的陈鑫都没什么概念。对于工作的具体内容，朋友只说是“训练 机器人 ”，具体怎么个训练法，他想象不出来，朋友也说不明白。甚至，自己将要入职的这家企业，陈鑫报到那天才终于记住了名字——他只记得朋友向他反复强调，这家企业的 机器人 “上了今年春晚”。 来到苏州半年后，陈鑫的这份工作有了官方定义。今年9月，人力资源社会保障部等部门发布第八批新职业名单， 具身智能 机器人 应用技术员 位列其中，下设“ 具身智能 机器人 数据采集员 ”“具身智能 机器人 训练师”两个工种。 这是一个人员构成高度",
+     "source": "东方财富股票",
+     "zh": "月薪5000元的“00后”，在给造价几十万元的机器人当老师"
+    },
+    {
+     "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+     "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+     "pubDate": "Wed, 23 Dec 2026 20:36:29 GMT",
+     "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+     "source": "CNBC",
+     "zh": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation"
+    },
+    {
+     "title": "美国商品期货交易委员会（CFTC）：12月22日当周，投机者所持CBOT玉米空头头寸创两年新高",
+     "link": "https://finance.eastmoney.com/news/1351,202612243962686764.html",
+     "pubDate": "Thu, 24 Dec 2026 04:35:28 +0800",
+     "summary": "美国商品 期货 交易委员会（CFTC）：12月22日当周，投机者所持CBOT玉米空头头寸创两年新高。所持ICE棉花净多头头寸创14周新高。所持橙汁净空头头寸创一年新高。所持纽约可可净空头头寸创两个月新低。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国商品期货交易委员会（CFTC）：12月22日当周，投机者所持CBOT玉米空头头寸创两年新高"
+    },
+    {
+     "title": "现货白银日内涨1%，现报41.97美元/盎司",
+     "link": "https://finance.eastmoney.com/news/1351,202612243962686280.html",
+     "pubDate": "Thu, 24 Dec 2026 04:34:56 +0800",
+     "summary": "现货 白银 日内涨1%，现报41.97美元/盎司。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "现货白银日内涨1%，现报41.97美元/盎司"
+    },
+    {
+     "title": "伦敦金银市场协会调查其网站可疑活动 暂停历史贵金属价格数据访问",
+     "link": "https://finance.eastmoney.com/news/1351,202612243962685820.html",
+     "pubDate": "Thu, 24 Dec 2026 04:33:38 +0800",
+     "summary": "伦敦金银市场协会（LBMA）12月23日发布通知称，正在调查其网站遭遇的可疑活动。作为预防措施，协会已暂时暂停LBMA 门户网站 访问，包括历史 贵金属 价格数据服务，目前正努力在确保安全的前提下尽快恢复服务。此外，该协会还提醒会员警惕钓鱼邮件。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "伦敦金银市场协会调查其网站可疑活动 暂停历史贵金属价格数据访问"
+    },
+    {
      "title": "Duos Technologies jumps on $127M data center deal with Axe Compute",
      "link": "https://seekingalpha.com/news/4686470-duos-technologies-jumps-on-127m-data-center-deal-with-axe-compute?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 23 Dec 2026 15:24:56 -0500",
@@ -2257,12 +2321,12 @@
      "zh": "电厂转供数据中心大户，美国最大电网警告：明年6700万人面临断电风险"
     },
     {
-     "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-     "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-     "pubDate": "Wed, 23 Dec 2026 20:04:52 GMT",
-     "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
-     "source": "CNBC",
-     "zh": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation"
+     "title": "美股三大指数集体上涨 Anthropic涨超10% 稀土板块上扬、国际油价回落",
+     "link": "https://finance.eastmoney.com/news/1345,202612233962618755.html",
+     "pubDate": "Thu, 24 Dec 2026 04:00:41 +0800",
+     "summary": "美东时间周三，美股三大指数集体上涨， 截至发稿， 道琼斯指数涨0.47%，标普500指数涨0.57%， 纳斯达克 综合 指数涨0.84%。 大型科技股多数上涨，截至发稿， Anthropic 涨10.70%，市值重回2万亿美元； SpaceX 涨3.40%， 英伟达 涨3.49%， 奈飞 涨2.13%， 苹果 涨0.23%。 美股 稀土 板块上扬，截至发稿，Critical Metals涨36.90%，USA Rare Earth涨20.97%，Energy Fuels涨13.47%，MP Materials涨9.40%，Ramaco Resources涨8.88%，TMC涨5.34%，Nio",
+     "source": "东方财富资讯",
+     "zh": "美股三大指数集体上涨 Anthropic涨超10% 稀土板块上扬、国际油价回落"
     },
     {
      "title": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
@@ -2271,14 +2335,6 @@
      "summary": "Carvana, Airbnb and a little-known manufacturing marketplace are among favored internet picks.",
      "source": "MarketWatch",
      "zh": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks"
-    },
-    {
-     "title": "国内算力需求高增长 金融租赁机构大力布局算力设施",
-     "link": "https://stock.eastmoney.com/news/11215,202612243962675525.html",
-     "pubDate": "Thu, 24 Dec 2026 03:49:51 +0800",
-     "summary": "金融机构正在加速布局算力基础设施。近日，由深圳市委金融办、福田区政府主办的2026年度投融资金融顾问联区赋能对接活动暨算力网产融对接会在深圳举行，现场10个算力网项目与金融机构达成意向签约额 437.7亿元 ，覆盖智算中心建设、算力设备 租赁 采购等领域。 多家机构人士认为，算力需求仍处高景气区间，金融 租赁 正凭借“融物”优势加快布局算力基础设施，从资金提供者向设备组织者、风险分担者延伸，为算力网建设和新质生产力发展提供更稳定的中长期资金支持。 “随着国产算力大规模上量，头部互联网厂商资本开支明显加大。”一家头部金租公司 租赁 业务部门负责人韦江（化名）对证券时报记者表示。 他分析，未来三年",
-     "source": "东方财富股票",
-     "zh": "国内算力需求高增长 金融租赁机构大力布局算力设施"
     },
     {
      "title": "Treasury sets rule for state-level stablecoin regulation under the GENIUS Act",
@@ -2305,38 +2361,6 @@
      "zh": "SpaceX confirms restricting satellite communications used by Ukrainian military drones"
     },
     {
-     "title": "早知天下事|特朗普：出口管制法案或损害美国芯片产业；俄罗斯已启动激光武器量产；英国首相愿学习中国五年规划；黄仁勋制定应急接班方案",
-     "link": "https://finance.eastmoney.com/news/1354,202612243962684051.html",
-     "pubDate": "Thu, 24 Dec 2026 03:38:46 +0800",
-     "summary": "美国总统特朗普当地时间22日就《2026年出口管制现代化法案》表态称：该法案如果成为法律，可能损害美国芯片产业，“因为我们也在制造芯片”。 在被问及是否会签署该法案时，特朗普说：“走着瞧，我现在正在研究”。 特朗普同日在社交媒体发布长文，“我拿下了格陵兰岛，拿下了委内瑞拉，而且距离彻底解决伊朗问题也已经非常接近”： 1. 伊朗如今正在为生存而战，而我们根本没有与其交战，我们只是在那里“晃悠”，这场冲突中90%的时间我们都是这么做的； 2. 委内瑞拉行动全面胜利，战争成本已经通过收益收回了20倍； 3. 格陵兰岛，实际上，我们以零美元的价格就实现了收购。 特朗普在与到访的以色列总理埃森科特讨论伊",
-     "source": "东方财富股票",
-     "zh": "早知天下事|特朗普：出口管制法案或损害美国芯片产业；俄罗斯已启动激光武器量产；英国首相愿学习中国五年规划；黄仁勋制定应急接班方案"
-    },
-    {
-     "title": "Blockbusters and surprise hits power box office comeback",
-     "link": "https://seekingalpha.com/news/4686434-blockbusters-and-surprise-hits-power-box-office-comeback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 14:36:39 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Blockbusters and surprise hits power box office comeback"
-    },
-    {
-     "title": "WTI原油期货结算价为每桶81.29美元 下跌3.05美元",
-     "link": "https://finance.eastmoney.com/news/11233,202612243962683912.html",
-     "pubDate": "Thu, 24 Dec 2026 03:36:11 +0800",
-     "summary": "WTI原油 期货 结算价为每桶81.29美元，下跌3.05美元，跌幅3.62%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "WTI原油期货结算价为每桶81.29美元 下跌3.05美元"
-    },
-    {
-     "title": "油轮等新船造价维持高位 船东溢价转售在建船舶",
-     "link": "https://stock.eastmoney.com/news/11215,202612243962678186.html",
-     "pubDate": "Thu, 24 Dec 2026 03:30:55 +0800",
-     "summary": "当前，油轮、 汽车 船等船型新船造价持续运行在相对高位，但高昂的建造门槛并未抑制市场热度。在运价走强、交付紧张的背景下，早年低价锁定订单的船东，选择在高位溢价转售在建新船，提前兑现资产增值收益。四季度以来，多家上市公司披露新建船舶订单，涉及 汽车 船、集装箱船、VLCC（超大型油轮）等。 新船造价维持高位 截至2026年11月底， 克拉克森 新造船价格指数为 187.33点 ，与2021年11月相比，上涨幅度约为23%；VLCC新造船价升至 1.32亿美元 ，创 历史新高 。尽管原油轮与成品油轮板块的盈利水平已从前期峰值有所回落，但整体依然保持相对强劲。 在此背景下，与新造船价同步走高的，是船",
-     "source": "东方财富股票",
-     "zh": "油轮等新船造价维持高位 船东溢价转售在建船舶"
-    },
-    {
      "title": "Investors backed by powerful UAE royal divest from Trump crypto firm",
      "link": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
      "pubDate": "Wed, 23 Dec 2026 19:28:30 GMT",
@@ -2345,36 +2369,12 @@
      "zh": "Investors backed by powerful UAE royal divest from Trump crypto firm"
     },
     {
-     "title": "泽连斯基称乌方将采取一切必要措施确保停火",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962683862.html",
-     "pubDate": "Thu, 24 Dec 2026 03:27:22 +0800",
-     "summary": "乌克兰总统泽连斯基当地时间23日表示，乌俄第一阶段停火预计于基辅时间当天23时开始实施。停火计划分为三个阶段，分别安排在岁末年初不同时间，每个阶段持续48小时，总计144小时。 泽连斯基表示，乌克兰准备采取一切必要措施确保停火。如果俄罗斯方面违反停火安排，乌方将采取对等回应。 泽连斯基还表示，乌方希望近期按照此前达成的安排推进新一轮战俘交换，目前相关准备工作正在进行。 俄国防部宣布岁末年初俄乌交火线停火3次 本月14日，俄罗斯国防部发布消息称，俄军联合部队集群司令部已下达指令，要求俄军在以下三个时段停止在整条交战接触线上的军事行动，并停止对乌克兰纵深地区实施打击： 莫斯科时间2026年12月2",
-     "source": "东方财富股票",
-     "zh": "泽连斯基称乌方将采取一切必要措施确保停火"
-    },
-    {
      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
      "pubDate": "Wed, 23 Dec 2026 19:16:00 GMT",
      "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
      "source": "MarketWatch",
      "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
-    },
-    {
-     "title": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著",
-     "link": "https://stock.eastmoney.com/news/11215,202612243962678372.html",
-     "pubDate": "Thu, 24 Dec 2026 03:15:55 +0800",
-     "summary": "受AI算力需求驱动，今年以来高端 PCB （ 印制电路板 ）景气度持续向好，头部企业纷纷扩产。上海证券报记者近日在江西采访了解到，与高端市场形成反差的是，生产中低端 PCB 产品的企业正面临“有订单、缺材料”的困境，部分企业开工率回落至五成左右。 但受访企业认为，这样的分化在未来也存在变数。对于高端 PCB 产业而言，本轮扩产窗口期集中、投资规模大，叠加折旧刚性约束，若后续需求不及预期，或出现供需错配、产能下沉挤压中低端产品订单等风险。对于生产中低端PCB的企业而言，海外市场更新换代需求逐步释放，为中低端产品提供了相对稳定的支撑；头部企业资源向高端产线倾斜后，导致其中低端订单成本抬升，部分订单",
-     "source": "东方财富股票",
-     "zh": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著"
-    },
-    {
-     "title": "美股三大指数集体上涨 Anthropic涨超10% 稀土板块上扬、国际油价回落",
-     "link": "https://finance.eastmoney.com/news/1345,202612233962618755.html",
-     "pubDate": "Thu, 24 Dec 2026 03:01:41 +0800",
-     "summary": "美东时间周三，美股三大指数集体上涨， 截至发稿， 道琼斯指数涨0.47%，标普500指数涨0.57%， 纳斯达克 综合 指数涨0.84%。 大型科技股多数上涨，截至发稿， Anthropic 涨10.70%，市值重回2万亿美元； SpaceX 涨3.40%， 英伟达 涨3.49%， 奈飞 涨2.13%， 苹果 涨0.23%。 美股 稀土 板块上扬，截至发稿，Critical Metals涨36.90%，USA Rare Earth涨20.97%，Energy Fuels涨13.47%，MP Materials涨9.40%，Ramaco Resources涨8.88%，TMC涨5.34%，Nio",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数集体上涨 Anthropic涨超10% 稀土板块上扬、国际油价回落"
     },
     {
      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",

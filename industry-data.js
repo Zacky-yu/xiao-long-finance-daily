@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/24 06:32:27",
+ "generated_at": "2026/12/24 06:52:04",
  "recent_days": 7,
  "industries": [
   {
@@ -66,6 +66,14 @@ window.INDUSTRY_DATA = {
      "zh": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer"
     },
     {
+     "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+     "link": "https://www.qbitai.com/2026/12/519073.html",
+     "pubDate": "Wed, 23 Dec 2026 14:10:35 +0000",
+     "summary": "从数据基座到统一训练，让具身模型更快跑起来",
+     "source": "量子位",
+     "zh": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来"
+    },
+    {
      "title": "离谱！OpenAI甚至开始聘请占星师提供指导了",
      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751358&idx=1&sn=101522be08357ffd9090134b4f7cdc54",
      "pubDate": "Wed, 23 Dec 2026 22:06:00 +0800",
@@ -90,12 +98,52 @@ window.INDUSTRY_DATA = {
      "zh": "Top 6 Python Libraries for Structured LLM Outputs"
     },
     {
+     "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+     "link": "https://www.qbitai.com/2026/12/519067.html",
+     "pubDate": "Wed, 23 Dec 2026 10:32:35 +0000",
+     "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+     "source": "量子位",
+     "zh": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代"
+    },
+    {
+     "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+     "link": "https://www.qbitai.com/2026/12/519046.html",
+     "pubDate": "Wed, 23 Dec 2026 06:35:16 +0000",
+     "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+     "source": "量子位",
+     "zh": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点"
+    },
+    {
      "title": "黄仁勋：像造GPU一样管理英伟达，AGI也有打不过的AI",
      "link": "https://zhidx.com/p/623035.html",
      "pubDate": "Wed, 23 Dec 2026 14:23:30 +0800",
      "summary": "智东西 编译 | 孙小雯 编辑 | 云鹏 智东西12月23日消息，昨日，英伟达创始人兼CEO黄仁勋复职后的 首场深度专访上线 。针对近期备受争议的 芯片流向 、国家安全及 CEO接班人 等问题，黄仁勋在AI播客节目《No Priors》中逐一作出回应。 谈及备受关注的接班人问题，黄仁勋透露，他近期已 亲自写下CEO继任计划 ，但仍不愿提前指定接班人。 “你以为自己提拔了一个人，实际上却降低了另外59个人的地位”。他认为，这既会打击其他高管的积极性，也可能让被选中的人 成为众矢之的 ，甚至因此离职。 此次与黄仁勋对谈的是AI风投机构Conviction创始人Sarah Guo和拥有20多年科技投",
      "source": "智东西",
      "zh": "黄仁勋：像造GPU一样管理英伟达，AGI也有打不过的AI"
+    },
+    {
+     "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+     "link": "https://www.qbitai.com/2026/12/519021.html",
+     "pubDate": "Wed, 23 Dec 2026 05:52:33 +0000",
+     "summary": "李开复2027最新AI认知分享。",
+     "source": "量子位",
+     "zh": "李开复被问到「大睡理论」：有些公司睡一觉确实没了"
+    },
+    {
+     "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+     "link": "https://www.qbitai.com/2026/12/518985.html",
+     "pubDate": "Wed, 23 Dec 2026 05:39:19 +0000",
+     "summary": "",
+     "source": "量子位",
+     "zh": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」"
+    },
+    {
+     "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+     "link": "https://www.qbitai.com/2026/12/518952.html",
+     "pubDate": "Wed, 23 Dec 2026 05:21:23 +0000",
+     "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+     "source": "量子位",
+     "zh": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra"
     },
     {
      "title": "让人类经验成为灵巧手的训练教材：清华、生数科技推出DexWAM",
@@ -200,54 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
      "source": "OpenAI",
      "zh": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
-    },
-    {
-     "title": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples",
-     "link": "https://www.kdnuggets.com/abacus-ai-for-business-automation",
-     "pubDate": "Tue, 22 Dec 2026 18:25:40 +0000",
-     "summary": "Find out how artificial intelligence (AI) is changing the way business processes are handled and how entrepreneurs can use AI-based agents and automation to grow and run their businesses.",
-     "source": "KDnuggets",
-     "zh": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples"
-    },
-    {
-     "title": "Guardio vs Bitdefender: Browser Protection or Full Suite",
-     "link": "https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite",
-     "pubDate": "Tue, 22 Dec 2026 16:53:47 +0000",
-     "summary": "Guardio vs Bitdefender: Guardio's browser-focused scam and phishing protection next to Bitdefender Total Security's broader device defences.",
-     "source": "KDnuggets",
-     "zh": "Guardio vs Bitdefender: Browser Protection or Full Suite"
-    },
-    {
-     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-     "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-     "pubDate": "Tue, 22 Dec 2026 16:41:50 +0000",
-     "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-     "source": "TechCrunch AI",
-     "zh": "Cognition brings its AI coding agent Devin to iPhone and iPad"
-    },
-    {
-     "title": "Embedding-free topic discovery in Google Shopping",
-     "link": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
-     "pubDate": "Tue, 22 Dec 2026 15:57:40 +0000",
-     "summary": "Machine Intelligence",
-     "source": "Google Research",
-     "zh": "Embedding-free topic discovery in Google Shopping"
-    },
-    {
-     "title": "Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio",
-     "link": "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio",
-     "pubDate": "Tue, 22 Dec 2026 15:00:00 +0000",
-     "summary": "Build a batch URL checker in Python four ways: a sequential loop, threading, asyncio, and a production-level version with semaphores, timeouts, and queuing. Compare their speed and resilience for I/O-bound work.",
-     "source": "KDnuggets",
-     "zh": "Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio"
-    },
-    {
-     "title": "Bringing real-time security oversight to AI agents",
-     "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-     "pubDate": "Tue, 22 Dec 2026 14:02:46 +0000",
-     "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-     "source": "DeepMind",
-     "zh": "Bringing real-time security oversight to AI agents"
     }
    ]
   },
@@ -922,6 +922,14 @@ window.INDUSTRY_DATA = {
      "zh": "California’s 745 MW Home Battery Dispatch Shows VPPs Growing Up"
     },
     {
+     "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
+     "link": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+     "pubDate": "Wed, 23 Dec 2026 10:34:13 -0500",
+     "summary": "The announcement follows Texas regulators&rsquo; approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.",
+     "source": "Utility Dive",
+     "zh": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania"
+    },
+    {
      "title": "Germany finalizes grid tariff reform, keeps battery storage deadline",
      "link": "https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline/",
      "pubDate": "Wed, 23 Dec 2026 15:05:00 +0000",
@@ -978,6 +986,14 @@ window.INDUSTRY_DATA = {
      "zh": "Italy awards 12 GW of battery storage in record capacity auction"
     },
     {
+     "title": "PJM faces ‘serious’ 16-GW reliability shortfall as capacity prices hit cap again",
+     "link": "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/",
+     "pubDate": "Wed, 23 Dec 2026 07:50:43 -0500",
+     "summary": "The grid operator had signaled that it expected to miss its targets, but the size of the gap was a surprise to some. Total supply cleared was about 7 GW lower than the previous auction, it said.",
+     "source": "Utility Dive",
+     "zh": "PJM faces ‘serious’ 16-GW reliability shortfall as capacity prices hit cap again"
+    },
+    {
      "title": "Germany awards 2.23GW in latest oversubscribed utility-scale PV tender as average prices fall",
      "link": "https://www.pv-tech.org/germany-ground-mount-pv-tender-oversubscribed/",
      "pubDate": "Wed, 23 Dec 2026 12:05:56 +0000",
@@ -1032,22 +1048,6 @@ window.INDUSTRY_DATA = {
      "summary": "Hithium recently announced a BESS designed for long-duration energy storage (LDES) applications, but how does it work and how does it compare to other solutions out there?",
      "source": "Energy Storage News",
      "zh": "Hithium announces new BESS for LDES era: an analysis and comparison"
-    },
-    {
-     "title": "Hybrid dealmaking and robust economics: LevelTen looks ahead to solar finance trends in 2027",
-     "link": "https://www.pv-tech.org/hybrid-dealmaking-robust-economics-levelten-solar-finance-trends-2027/",
-     "pubDate": "Wed, 23 Dec 2026 10:00:00 +0000",
-     "summary": "PV Tech spoke to LevelTen's Plácido Ostos about the company's work in 2026 and financial trends to look out for in 2027.",
-     "source": "PV Tech",
-     "zh": "Hybrid dealmaking and robust economics: LevelTen looks ahead to solar finance trends in 2027"
-    },
-    {
-     "title": "Capturing silver from end-of-life solar cells with tin–bismuth alloys",
-     "link": "https://www.pv-magazine.com/2026/12/23/capturing-silver-from-end-of-life-solar-cells-with-tin-bismuth-alloys/",
-     "pubDate": "Wed, 23 Dec 2026 09:45:00 +0000",
-     "summary": "Researchers developed an acid-leaching-free method to extract silver from discarded crystalline silicon solar cells using molten tin–bismuth alloys. Under optimized conditions, the process removed 95.49% of the silver from the solar cell powder. The post Capturing silver from end-of-life solar cells",
-     "source": "pv magazine",
-     "zh": "Capturing silver from end-of-life solar cells with tin–bismuth alloys"
     }
    ]
   },
@@ -1258,6 +1258,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Humanity now has its first Fully Recoverable Rocket",
+     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
+     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Humanity now has its first Fully Recoverable Rocket"
+    },
+    {
      "title": "'Avengers: Doomsday' mid-credits and post-credits scenes explained",
      "link": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-mid-credits-and-post-credits-scenes-explained",
      "pubDate": "Wed, 23 Dec 2026 19:00:00 +0000",
@@ -1290,20 +1298,20 @@ window.INDUSTRY_DATA = {
      "zh": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission"
     },
     {
-     "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
-     "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
-     "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
-     "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
-     "source": "Space.com",
-     "zh": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes"
-    },
-    {
      "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
      "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
      "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
      "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
      "source": "Space.com",
      "zh": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet"
+    },
+    {
+     "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
+     "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
+     "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
+     "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
+     "source": "Space.com",
+     "zh": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes"
     },
     {
      "title": "Christmas in Low Earth Orbit",
@@ -1488,14 +1496,6 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
      "source": "Spaceflight Now",
      "zh": "SpaceX places first Starship booster on Florida launch pad ahead of testing"
-    },
-    {
-     "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
-     "link": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
-     "pubDate": "Thu, 17 Dec 2026 22:42:01 +0000",
-     "summary": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is delayed to an undetermined date and time.",
-     "source": "Spaceflight Now",
-     "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     }
    ]
   },
@@ -1733,7 +1733,7 @@ window.INDUSTRY_DATA = {
      "title": "Ironies of Automation [pdf]",
      "link": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
      "pubDate": "Wed, 23 Dec 2026 21:53:41 +0000",
-     "summary": "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf Comments URL: https://news.ycombinator.com/item?id=51029408 Points: 7 # Comments: 1",
+     "summary": "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf Comments URL: https://news.ycombinator.com/item?id=51029408 Points: 13 # Comments: 1",
      "source": "Hacker News",
      "zh": "Ironies of Automation [pdf]"
     },
@@ -1749,7 +1749,7 @@ window.INDUSTRY_DATA = {
      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
      "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
      "pubDate": "Wed, 23 Dec 2026 21:18:15 +0000",
-     "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 11 # Comments: 0",
+     "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 17 # Comments: 3",
      "source": "Hacker News",
      "zh": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth"
     },
@@ -1765,7 +1765,7 @@ window.INDUSTRY_DATA = {
      "title": "Exercise does not cause Atrial Fibrillation in men",
      "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
      "pubDate": "Wed, 23 Dec 2026 21:04:41 +0000",
-     "summary": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 23 # Comments: 13",
+     "summary": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 27 # Comments: 15",
      "source": "Hacker News",
      "zh": "Exercise does not cause Atrial Fibrillation in men"
     },
@@ -1781,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "Anthropic's \"shadow company\" of AI agents",
      "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
      "pubDate": "Wed, 23 Dec 2026 20:58:30 +0000",
-     "summary": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 44 # Comments: 22",
+     "summary": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 53 # Comments: 26",
      "source": "Hacker News",
      "zh": "Anthropic's \"shadow company\" of AI agents"
     },
@@ -1789,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "Paged Out Issue #10 [pdf]",
      "link": "https://pagedout.institute/download/PagedOut_010.pdf",
      "pubDate": "Wed, 23 Dec 2026 20:57:30 +0000",
-     "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 58 # Comments: 2",
+     "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 68 # Comments: 5",
      "source": "Hacker News",
      "zh": "Paged Out Issue #10 [pdf]"
     },
@@ -1962,6 +1962,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Aether wants to bring Android apps to Macs without relying on emulators",
+     "link": "https://www.androidauthority.com/aether-android-apps-macos-without-emulator-3749865/",
+     "pubDate": "Wed, 23 Dec 2026 22:35:31 +0000",
+     "summary": "The experimental project starts with basic apps, but aims to support more complex ones.",
+     "source": "Android Authority",
+     "zh": "Aether wants to bring Android apps to Macs without relying on emulators"
+    },
+    {
      "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
      "link": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
      "pubDate": "Wed, 23 Dec 2026 22:26:32 +0000",
@@ -2106,14 +2114,6 @@ window.INDUSTRY_DATA = {
      "zh": "New Moto G leaks in official-looking image"
     },
     {
-     "title": "Gemini and Claude are chipping away at ChatGPT’s lead",
-     "link": "https://www.androidauthority.com/chatgpt-gemini-claude-web-traffic-share-3749805/",
-     "pubDate": "Wed, 23 Dec 2026 18:26:34 +0000",
-     "summary": "Claude’s annual web traffic surged by a staggering 508%.",
-     "source": "Android Authority",
-     "zh": "Gemini and Claude are chipping away at ChatGPT’s lead"
-    },
-    {
      "title": "Netflix just dropped an action-packed trailer for season two of 3 Body Problem",
      "link": "https://www.engadget.com/2355619/netflix-just-dropped-an-action-packed-trailer-for-season-two-of-3-body-problem/",
      "pubDate": "Wed, 23 Dec 2026 18:20:02 +0000",
@@ -2210,12 +2210,124 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Kairos Pharma receives non-compliance notice from NYSE",
+     "link": "https://seekingalpha.com/news/4686506-kairos-pharma-receives-non-compliance-notice-from-nyse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 17:45:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Kairos Pharma receives non-compliance notice from NYSE"
+    },
+    {
+     "title": "大摩警告美国芯片出口管制新法案或冲击半导体设备行业 特朗普最终决定成市场关注焦点",
+     "link": "https://stock.eastmoney.com/news/1768,202612233962651996.html",
+     "pubDate": "Thu, 24 Dec 2026 06:36:30 +0800",
+     "summary": "摩根士丹利 在12月22日发布的最新研究报告中指出，随着美国国会通过涉及 半导体 制造设备出口管制的MATCH法案，全球 半导体 设备行业面临新的政策不确定性。如果相关法案最终生效，并将浸没式深紫外光刻(DUV)设备纳入强制管制范围， 半导体 设备市场需求预期将面临显著下行风险。不过，考虑到后续政策执行仍存在调整空间，该行暂不急于下调相关业绩预测。 由分析师Shane Brett及Joseph Moore等人组成的 摩根士丹利 研究团队指出，在美国2027财年《国防授权法案》(NDAA)立法进程受阻后，美国众议院于12月21日通过了一揽子芯片出口管制法案，其中包括MATCH法案。 最新通过的M",
+     "source": "东方财富股票",
+     "zh": "大摩警告美国芯片出口管制新法案或冲击半导体设备行业 特朗普最终决定成市场关注焦点"
+    },
+    {
+     "title": "“AI+消费”多点开花，打开市场增长新空间",
+     "link": "https://finance.eastmoney.com/news/1355,202612243962707812.html",
+     "pubDate": "Thu, 24 Dec 2026 06:35:38 +0800",
+     "summary": "智能好物激发商品消费热情，技术赋能推动服务迭代升级 “AI+消费”多点开花，打开市场增长新空间 “以前开会有没听清的地方，会后还得四处借笔记。现在有了智能耳机，发言人讲到哪字幕就跟到哪，会后还能生成纪要草稿。”近日，北京市民张先生入手了一副AI耳机，能把讲话内容实时转成文字显示在手机屏幕上，大大提高了他的工作效率。 从“会后补整理”到“会上同步看”，张先生的体验正是AI消费产品融入日常场景的一个缩影。 今年以来，AI产品热销，同时 人工智能 加速向 餐饮 、文旅等服务场景延伸。日前，商务部等8部门印发《关于加快“ 人工智能 +消费”发展的实施意见》，围绕商品消费、服务消费和消费场景创新等作出部",
+     "source": "东方财富股票",
+     "zh": "“AI+消费”多点开花，打开市场增长新空间"
+    },
+    {
+     "title": "美股收盘：三大指数集体上涨，纳指涨超1%；存储芯片、半导体板块齐涨，西部数据涨超3%；Anthropic暴涨约11%，英伟达涨超4%，SpaceX涨超3%",
+     "link": "https://finance.eastmoney.com/news/11228,202612243962707762.html",
+     "pubDate": "Thu, 24 Dec 2026 06:33:50 +0800",
+     "summary": "当地时间周三，美股三大股指集体收涨，纳指涨超1%。 美东时间12月23日16：00(北京时间12月24日5：00)，道指收涨325.23点，涨幅为0.65%，报50106.46；纳指收涨282.98点，涨幅为1.14%，报25028.96点；标普500指数收涨60.37点，涨幅为0.82%，报7378.44点。 板块方面，大型科技股涨跌不一， 英伟达 涨4.36%， 特斯拉 涨0.47%， 微软 涨0.28%， 苹果 涨0.26%， 亚马逊 涨0.15%，谷歌跌0.17%，脸书跌0.25%。 存储芯片 股多数上涨， 美光科技 跌0.37%， 闪迪 涨1.13%， SK海力士 涨1.72%， 西",
+     "source": "东方财富股票",
+     "zh": "美股收盘：三大指数集体上涨，纳指涨超1%；存储芯片、半导体板块齐涨，西部数据涨超3%；Anthropic暴涨约11%，英伟达涨超4%，SpaceX涨超3%"
+    },
+    {
+     "title": "能源早新闻丨我国新能源乘用车零售市场渗透率连续八个月突破60%",
+     "link": "https://finance.eastmoney.com/news/11219,202612243962707664.html",
+     "pubDate": "Thu, 24 Dec 2026 06:33:40 +0800",
+     "summary": "新闻聚焦 两部门：统筹算力设施绿电需求和 新能源 消纳需要。12月23日，国家发展改革委、国家数据局发布的《关于开展数据赋能服务业扩能提质行动的通知》指出，加快完善国家温室气体排放因子、产品碳足迹因子数据库，探索利用数智工具开展碳排放和碳足迹核算、供应链碳管理。统筹算力设施绿电需求和 新能源 消纳需要，攻关柔性负荷调度、绿电直连等技术和标准，完善绿证绿电交易机制。【更多详情】 国内新闻 商务部： 新能源 乘用车 零售市场渗透率连续八个月突破60% 。据央视新闻报道，12月23日，商务部消费促进司负责人谈2026年1—11月我国消费市场情况。1—11月，我国消费市场规模稳步扩大，提质升级步伐加快",
+     "source": "东方财富股票",
+     "zh": "能源早新闻丨我国新能源乘用车零售市场渗透率连续八个月突破60%"
+    },
+    {
+     "title": "10派31.25元，A股大手笔分红，就在今天！",
+     "link": "https://finance.eastmoney.com/news/11134,202612243962707433.html",
+     "pubDate": "Thu, 24 Dec 2026 06:32:53 +0800",
+     "summary": "重要新闻提示 博迈科 拟特别分红10派2元； 艾罗能源 每10股派发现金红利31.25元，现金红利发放日为12月24日 三峡新材 ：拟收购珠海赛纬100%股份并募集配套资金，构成关联交易及重大资产重组；拟调增募集配套资金至不超过12亿元，构成重组方案重大调整 财经新闻 1. 12月23日，根据中国证监会《关于2027年部分节假日放假调休和休市安排的通知》，沪深北交易所发布2027年部分节假日休市安排有关事项通知。 2. 12月22日，深交所召开第六届理事会战略发展委员会2026年工作会议。深交所负责同志表示，将会同资本市场各相关方深入贯彻落实中央经济工作会议、国务院常务会议和全国金融系统工作会",
+     "source": "东方财富股票",
+     "zh": "10派31.25元，A股大手笔分红，就在今天！"
+    },
+    {
+     "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+     "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+     "pubDate": "Wed, 23 Dec 2026 22:31:49 GMT",
+     "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+     "source": "CNBC",
+     "zh": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation"
+    },
+    {
+     "title": "汽车强制性国家标准发布：关键功能必须保留实体操纵件；赛力斯申请问界E系列商标 | 汽车早参",
+     "link": "https://finance.eastmoney.com/news/11219,202612243962706898.html",
+     "pubDate": "Thu, 24 Dec 2026 06:31:46 +0800",
+     "summary": "| 2026年12月24日星期四 | NO.1 商务部： 新能源 乘用车 渗透率连续八个月突破60% 12月23日，据央视新闻报道，商务部数据显示，1至11月，消费品以旧换新带动相关商品销售超2.2万亿元，惠及超2.8亿人次。绿色、智能消费需求旺盛，高能效等级家电零售额增长超20%，智能眼镜等可穿戴智能设备零售额持续高速增长， 新能源 乘用车 零售市场渗透率（即 新能源 乘用车 零售销量占乘用车总零售销量的比例）连续八个月突破60%，其中11月份达72.6%。 点评： 新能源乘用车渗透率持续走高，消费结构转型趋势稳固。以旧换新政策持续释放内需，绿色智能消费成为拉动国内 汽车 与家电市场的重要抓",
+     "source": "东方财富股票",
+     "zh": "汽车强制性国家标准发布：关键功能必须保留实体操纵件；赛力斯申请问界E系列商标 | 汽车早参"
+    },
+    {
+     "title": "Zevia receives average closing price deficiency notice from NYSE",
+     "link": "https://seekingalpha.com/news/4686505-zevia-receives-average-closing-price-deficiency-notice-from-nyse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 17:31:37 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Zevia receives average closing price deficiency notice from NYSE"
+    },
+    {
+     "title": "华尔街集体看空2027年油价 全球油市迎“海湾复产潮”？",
+     "link": "https://stock.eastmoney.com/news/1768,202612233962638695.html",
+     "pubDate": "Thu, 24 Dec 2026 06:27:00 +0800",
+     "summary": "据英国《金融时报》， 华尔街 银行 均预计明年油价将下跌，因中东冲突的结束将向全球市场释放一波原油。 摩根士丹利 预计，2027年第四季度布伦特原油价格将降至每桶75美元； 高盛 预计，到明年年底，布油价格将回落至略低于每桶80美元的水平。 摩根大通 分析师则在报告中指出，战事已使中东产油国的产量连续数月受限。一旦出口障碍消除，海湾各国为夺回失去的市场份额，可能在短时间内向国际市场投放大量原油。 周三，布伦特原油跌超3%，至90美元附近，此前美国总统特朗普表示，美国和以色列“没有立即计划”对伊朗进行新打击，此前几周因战争的不确定性导致价格波动。 自美以今年2月底对伊朗发动打击以来，海湾产油国已",
+     "source": "东方财富资讯",
+     "zh": "华尔街集体看空2027年油价 全球油市迎“海湾复产潮”？"
+    },
+    {
+     "title": "Canopy Growth CFO Thomas Stewart steps down",
+     "link": "https://seekingalpha.com/news/4686504-canopy-growth-cfo-thomas-stewart-steps-down?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 17:25:42 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Canopy Growth CFO Thomas Stewart steps down"
+    },
+    {
+     "title": "Gold ticks higher despite stronger than expected PCE inflation reading",
+     "link": "https://seekingalpha.com/news/4686493-gold-ticks-higher-despite-stronger-than-expected-pce-inflation-reading?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 17:25:11 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Gold ticks higher despite stronger than expected PCE inflation reading"
+    },
+    {
+     "title": "特朗普暗示倾向否决芯片管制法案：担心引发“严重贸易战” “芯片市场在崩盘！”",
+     "link": "https://stock.eastmoney.com/news/1611,202612243962683294.html",
+     "pubDate": "Thu, 24 Dec 2026 06:24:37 +0800",
+     "summary": "美国国会两党一致通过的 AI芯片 出口管制法案，正遭遇来自特朗普的强烈质疑。 当地时间周三凌晨两点刚过，美国总统特朗普在发给《华尔街日报》的短信中警告， “芯片市场正在崩盘！”他表示，该法案一旦成为法律，将损害美国经济，并“很可能引发一场大规模贸易战，甚至带来更糟糕的后果”。 对于芯片出口管制的范围，特朗普明确表示： “我们应该只保护Blackwell和未来的顶级芯片。其他的全部卖出去。” 据彭博，特朗普在分别接受《华尔街日报》和Politico采访时的表态，释放出倾向于否决该法案的信号。不过，特朗普本人尚未明确表示是否会行使否决权。 而鉴于该法案在国会获得的压倒性支持，即便特朗普选择否决，也",
+     "source": "东方财富资讯",
+     "zh": "特朗普暗示倾向否决芯片管制法案：担心引发“严重贸易战” “芯片市场在崩盘！”"
+    },
+    {
      "title": "Haveli Investments to acquire Commerce.com for $380M",
      "link": "https://seekingalpha.com/news/4686503-haveli-investments-to-acquire-commercecom-for-380m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 23 Dec 2026 17:23:50 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Haveli Investments to acquire Commerce.com for $380M"
+    },
+    {
+     "title": "奥特曼再次呼吁设立AI监管机构：AI在一些重要方面已经超越人类 必须给AI智能设上限",
+     "link": "https://finance.eastmoney.com/news/1351,202612243962706163.html",
+     "pubDate": "Thu, 24 Dec 2026 06:20:04 +0800",
+     "summary": "全球AI竞赛愈演愈烈之际，OpenAI CEO奥特曼正呼吁美国政府为这场竞赛设定速度和能力上限。 美东时间12月23日周三，奥特曼在社交平台X上发表长文，明确表示，OpenAI已经主动大幅放缓模型能力提升的速度，以集中精力解决安全问题。他同时敦促美国联邦政府尽快介入，建立统一的AI监管框架。 更引人关注的是，奥特曼提出，未来监管机构最终将不得不对AI相对于人类的智能水平设定上限，以确保人类继续掌控自己的未来。随着人类自身能力的提升，这一上限可以逐 提高。 然而就在前一天，白宫AI特别工作组发布备忘录，强调现有法律已经广泛覆盖AI可能造成的危害。与此同时，包括OpenAI、 Anthropic ",
+     "source": "东方财富资讯",
+     "zh": "奥特曼再次呼吁设立AI监管机构：AI在一些重要方面已经超越人类 必须给AI智能设上限"
     },
     {
      "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
@@ -2234,6 +2346,14 @@ window.INDUSTRY_DATA = {
      "zh": "Netcapital receives additional Nasdaq notice over delayed quarterly filing"
     },
     {
+     "title": "华谊兄弟入局AI电影 加入“持械入唐”制作",
+     "link": "https://stock.eastmoney.com/news/11215,202612233962622823.html",
+     "pubDate": "Thu, 24 Dec 2026 06:18:50 +0800",
+     "summary": "华谊兄弟（证券简称“ ST华谊 ”，代码300027）要与《持械入宋》总策划张汉生等合作，制作AI电影“持械入唐”。 12月23日晚间，华谊兄弟公告，公司全资子公司华谊兄弟电影有限公司（以下简称“华谊电影”）根据实际经营需要和安排，与张汉生和A股上市公司 挖金客 （301380）签署了《片单合作协议》。 协议三方约定根据《狄仁杰》影视系列IP进行改编创作，制作AI电影，项目名称暂定为《狄仁杰之持械入唐》，具体项目信息以协议约定为准。公告披露，该项目预计投资不低于1500万元，且不超过2000万元。 协议还约定了三方的具体分工。其中，张汉生在收到华谊兄弟的剧本和算力预付款后，负责策划、制作、后期",
+     "source": "东方财富资讯",
+     "zh": "华谊兄弟入局AI电影 加入“持械入唐”制作"
+    },
+    {
      "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
      "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
      "pubDate": "Wed, 23 Dec 2026 22:13:00 GMT",
@@ -2250,20 +2370,12 @@ window.INDUSTRY_DATA = {
      "zh": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill"
     },
     {
-     "title": "Faraday Future announces 1-for-80 reverse stock split",
-     "link": "https://seekingalpha.com/news/4686502-faraday-future-announces-1-for-80-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 17:12:21 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Faraday Future announces 1-for-80 reverse stock split"
-    },
-    {
-     "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-     "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-     "pubDate": "Wed, 23 Dec 2026 22:04:35 GMT",
-     "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
-     "source": "CNBC",
-     "zh": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation"
+     "title": "12月24日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
+     "link": "https://finance.eastmoney.com/news/1621,202612243962657887.html",
+     "pubDate": "Thu, 24 Dec 2026 06:03:55 +0800",
+     "summary": "12月24日(星期四)，今日报刊头条主要内容精华如下： 上海证券报 多项外汇政策再优化 跨境资金结算进一步降本增效 国家外汇管理局日前发布关于进一步优化经常项目外汇管理有关事项的通知（简称“通知”），从拓宽业务适用场景、范围和种类，降低企业资金结算和交易成本等方面推出9项便利化政策举措。国家外汇管理局相关部门负责人表示，相关便利化政策举措涵盖货物贸易和服务贸易，涉及企业、个人、保险机构、支付机构等主体，有望进一步优化经常项目跨境资金结算，助力我国涉外经济高质量发展。 多方明确2027年金融发力方向 重点支持科创、“六张网”建设等领域 中央经济工作会议定调后，金融管理部门、金融机构及多个地方明确",
+     "source": "东方财富资讯",
+     "zh": "12月24日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
     },
     {
      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
@@ -2282,92 +2394,12 @@ window.INDUSTRY_DATA = {
      "zh": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
     },
     {
-     "title": "特朗普：最先进的芯片留给美国 其他好的芯片出口世界",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962698245.html",
-     "pubDate": "Thu, 24 Dec 2026 05:58:08 +0800",
-     "summary": "美国总统特朗普：我们的芯片政策很简单。我们要在美国制造芯片，把Blackwell等最先进的芯片留给自己，同时把其他非常、非常好的芯片出口到世界各地，包括那些高质量芯片。希望世界会依赖我们来制造芯片，而不是其他国家。 （文章来源：金十数据）",
-     "source": "东方财富资讯",
-     "zh": "特朗普：最先进的芯片留给美国 其他好的芯片出口世界"
-    },
-    {
-     "title": "Bit Digital files on Form S-3 for potential resale of WhiteFiber shares",
-     "link": "https://seekingalpha.com/news/4686490-bit-digital-files-on-form-s-3-for-potential-resale-of-whitefiber-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 16:57:05 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Bit Digital files on Form S-3 for potential resale of WhiteFiber shares"
-    },
-    {
-     "title": "美股稀土概念尾盘跳水 盘后延续跌幅",
-     "link": "https://hk.eastmoney.com/news/11487,202612243962696297.html",
-     "pubDate": "Thu, 24 Dec 2026 05:56:40 +0800",
-     "summary": "美股 稀土 概念尾盘跳水，盘后延续跌幅，Critical Metals跌超6%，MP Materials、USA Rare Earth跌3%。 （文章来源： 东方财富 (国际)快讯）",
-     "source": "东方财富股票",
-     "zh": "美股稀土概念尾盘跳水 盘后延续跌幅"
-    },
-    {
-     "title": "International Battery Company to go public in $600M SPAC deal",
-     "link": "https://seekingalpha.com/news/4686500-international-battery-company-to-go-public-in-600m-spac-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 16:56:23 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "International Battery Company to go public in $600M SPAC deal"
-    },
-    {
      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
      "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
      "pubDate": "Wed, 23 Dec 2026 21:55:01 GMT",
      "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
      "source": "CNBC",
      "zh": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits"
-    },
-    {
-     "title": "美国总统特朗普：今天刚和美国参议院民主党领袖舒默和美国众议院少数党领袖杰弗瑞斯通了话",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962696068.html",
-     "pubDate": "Thu, 24 Dec 2026 05:50:39 +0800",
-     "summary": "美国总统特朗普：今天刚和美国参议院民主党领袖舒默和美国众议院少数党领袖杰弗瑞斯通了话。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国总统特朗普：今天刚和美国参议院民主党领袖舒默和美国众议院少数党领袖杰弗瑞斯通了话"
-    },
-    {
-     "title": "美国总统特朗普：如果我们要在军事上保护其他国家，他们就必须购买我们的产品",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962695336.html",
-     "pubDate": "Thu, 24 Dec 2026 05:50:20 +0800",
-     "summary": "美国总统特朗普：如果我们要在军事上保护其他国家，他们就必须购买我们的产品。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国总统特朗普：如果我们要在军事上保护其他国家，他们就必须购买我们的产品"
-    },
-    {
-     "title": "美国总统特朗普：我们没有做上一届政府做的事：向那些拥有大量资金的人提供数十亿美元",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962695264.html",
-     "pubDate": "Thu, 24 Dec 2026 05:50:20 +0800",
-     "summary": "美国总统特朗普：我们没有做上一届政府做的事：向那些拥有大量资金的人提供数十亿美元。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国总统特朗普：我们没有做上一届政府做的事：向那些拥有大量资金的人提供数十亿美元"
-    },
-    {
-     "title": "特朗普：从霍尔木兹海峡运出的石油比战前更多",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962695964.html",
-     "pubDate": "Thu, 24 Dec 2026 05:48:23 +0800",
-     "summary": "特朗普：从霍尔木兹海峡运出的石油比战前更多。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "特朗普：从霍尔木兹海峡运出的石油比战前更多"
-    },
-    {
-     "title": "美国总统特朗普：我们将与民主党人合作",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962695183.html",
-     "pubDate": "Thu, 24 Dec 2026 05:48:20 +0800",
-     "summary": "美国总统特朗普：我们将与民主党人合作。我们将办成很多事。我真的有这种感觉。我觉得自己就像一艘独自漂在大海上的船。我有否决权，所以我可以否决他们做的一切，但我不想否决。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国总统特朗普：我们将与民主党人合作"
-    },
-    {
-     "title": "MIRA Pharmaceuticals plans 1-for-60 reverse stock split",
-     "link": "https://seekingalpha.com/news/4686498-mira-pharmaceuticals-plans-1-for-60-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 16:45:51 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "MIRA Pharmaceuticals plans 1-for-60 reverse stock split"
     },
     {
      "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
@@ -2402,14 +2434,6 @@ window.INDUSTRY_DATA = {
      "zh": "US and China agree 6-month extension to trade truce"
     },
     {
-     "title": "东方财富财经早餐 12月24日周四",
-     "link": "https://finance.eastmoney.com/news/1344,202612233962612069.html",
-     "pubDate": "Thu, 24 Dec 2026 05:23:38 +0800",
-     "summary": "每日精选 深交所工作会议 ： 深交所召开第六届理事会战略发展委员会2026年工作会议。深交所负责同志表示，将会同资本市场各相关方深入贯彻落实中央经济工作会议、国务院常务会议和全国金融系统工作会议各项部署，在中国证监会领导下，坚持防风险、强监管、促高质量发展工作主线， 进一步坚定发展信心，凝聚共识、汇聚合力，全力维护市场平稳运行 ，强化全链条监管，加快构建适配科技创新规律的直接融资服务体系，更好服务经济高质量发展大局 。 外交部回应 ： 外交部发言人郭嘉昆主持例行记者会。法新社记者提问， 美国总统特朗普称，他仍在考虑是否否决芯片出口管制法案 。请问外交部对此有何评论？郭嘉昆表示，关于美国国会的有",
-     "source": "东方财富资讯",
-     "zh": "东方财富财经早餐 12月24日周四"
-    },
-    {
      "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
      "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
      "pubDate": "Wed, 23 Dec 2026 21:22:00 GMT",
@@ -2418,36 +2442,12 @@ window.INDUSTRY_DATA = {
      "zh": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?"
     },
     {
-     "title": "12月24日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
-     "link": "https://finance.eastmoney.com/news/1621,202612243962657887.html",
-     "pubDate": "Thu, 24 Dec 2026 05:17:55 +0800",
-     "summary": "12月24日(星期四)，今日报刊头条主要内容精华如下： 上海证券报 多项外汇政策再优化 跨境资金结算进一步降本增效 国家外汇管理局日前发布关于进一步优化经常项目外汇管理有关事项的通知（简称“通知”），从拓宽业务适用场景、范围和种类，降低企业资金结算和交易成本等方面推出9项便利化政策举措。国家外汇管理局相关部门负责人表示，相关便利化政策举措涵盖货物贸易和服务贸易，涉及企业、个人、保险机构、支付机构等主体，有望进一步优化经常项目跨境资金结算，助力我国涉外经济高质量发展。 多方明确2027年金融发力方向 重点支持科创、“六张网”建设等领域 中央经济工作会议定调后，金融管理部门、金融机构及多个地方明确",
-     "source": "东方财富资讯",
-     "zh": "12月24日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
-    },
-    {
-     "title": "全球市场：美股三大指数集体收涨 纳指涨超1% Anthropic涨超10%",
-     "link": "https://stock.eastmoney.com/news/11784,202612243962688587.html",
-     "pubDate": "Thu, 24 Dec 2026 05:15:07 +0800",
-     "summary": "美股市场： 美股三大指数12月23日收盘全线上涨。截至收盘，道琼斯工业平均指数比前一交易日上涨325.23点，收于50106.46点，涨幅为0.65%； 标准普尔 500种股票指数上涨60.37点，收于7378.44点，涨幅为0.82%； 纳斯达克 综合 指数上涨282.98点，收于25028.96点，涨幅为1.14%。 大型科技股多数上涨， Anthropic 涨10.92%，总市值再次站上2万亿美元； 英伟达 涨超4%， SpaceX 涨超3%， 博通 涨超2%。 板块方面，加密矿企、 计算机 硬件、 半导体 涨幅居前， 超微电脑 涨超5%， 昆腾 、 戴尔科技 、 西部数据 、 希捷科技",
-     "source": "东方财富资讯",
-     "zh": "全球市场：美股三大指数集体收涨 纳指涨超1% Anthropic涨超10%"
-    },
-    {
-     "title": "美通胀压力扩大、通胀保值资产抢手：五年期TIPS标售需求强劲",
-     "link": "https://wallstreetcn.com/articles/3788787",
-     "pubDate": "Thu, 24 Dec 2026 05:11:10 +0800",
-     "summary": "随着个人消费支出（PCE）数据显示美国通胀压力正在蔓延，市场对通胀保护资产的配置意愿明显升温。 周三美国财政部完成的240亿美元5年期通胀保值国债（TIPS）标售获得强劲需求， 中标收益率创下2008年金融危机以来的最高水平。 此次标售的中标实际收益率为2.712%，仍较此前市场发行前市场预期的2.725%低1.3个基点。同时，投标倍数达到2.62倍，创一年来最强覆盖率，显示出在当前高实际收益率的吸引下，终端买盘入场意愿积极。 从认购结构来看， 海外及机构投资者成为本次标售的主力 。包括外国央行和实际货币基金在内的间接投标人获配比例跃升至72.31%，显著高于前值和近期均值，致使一级交易商最终",
+     "title": "奥特曼再次呼吁设立AI监管机构：AI在一些重要方面已经超越人类，必须给AI智能设上限",
+     "link": "https://wallstreetcn.com/articles/3788790",
+     "pubDate": "Thu, 24 Dec 2026 05:18:53 +0800",
+     "summary": "就在白宫强调美国现有法律已能够广泛覆盖AI相关风险之际，OpenAI CEO奥特曼再次呼吁联邦政府介入AI发展，甚至提出未来必须限制AI与人类之间的智能差距。 美东时间12月23日周三，奥特曼在社交平台X上发表长文， 警告AI的发展已经出现质变，并透露OpenAI已主动大幅放缓模型能力提升速度，以集中精力解决安全问题。 奥特曼提出了五项监管原则，包括设立专门的联邦监管机构，为最强大的AI系统设定统一能力上限，赋予监管机构检查企业研发活动的权力，并最终由美国牵头制定国际监管标准。 “我们认为，这个机构最终将不得不对AI能比人类聪明多少设定限制，以确保人类继续掌控未来。” 奥特曼写道。 这一提议迅",
      "source": "华尔街见闻",
-     "zh": "美通胀压力扩大、通胀保值资产抢手：五年期TIPS标售需求强劲"
-    },
-    {
-     "title": "俄罗斯国防部宣布24日至26日特别军事行动全线临时停火",
-     "link": "https://finance.eastmoney.com/news/1356,202612243962687686.html",
-     "pubDate": "Thu, 24 Dec 2026 05:04:06 +0800",
-     "summary": "俄罗斯国防部24日凌晨通报说，自莫斯科时间24日零时至26日零时，俄军在特别军事行动的整条交火线上实施临时停火。 （文章来源：新华社）",
-     "source": "东方财富资讯",
-     "zh": "俄罗斯国防部宣布24日至26日特别军事行动全线临时停火"
+     "zh": "奥特曼再次呼吁设立AI监管机构：AI在一些重要方面已经超越人类，必须给AI智能设上限"
     }
    ]
   },

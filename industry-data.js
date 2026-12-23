@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/24 05:52:17",
+ "generated_at": "2026/12/24 06:12:10",
  "recent_days": 7,
  "industries": [
   {
@@ -13,7 +13,7 @@ window.INDUSTRY_DATA = {
      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
      "pubDate": "Wed, 23 Dec 2026 18:51:10 +0000",
-     "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+     "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
      "source": "TechCrunch AI",
      "zh": "Inside Anthropic, AI agents run the show and humans try to catch up"
     },
@@ -610,6 +610,22 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "America’s most affordable new EV is finally rolling off the assembly line [video]",
+     "link": "https://electrek.co/2026/12/23/americas-most-affordable-new-ev-is-finally-rolling-off-the-assembly-line-video/",
+     "pubDate": "Wed, 23 Dec 2026 22:06:41 +0000",
+     "summary": "After years of teasers, prototypes, grand openings, and promises of a back-to-basics pickup that won’t cost a fortune, Slate Auto’s electric trucks are finally rolling off the company’s new Indiana assembly line! more…",
+     "source": "Electrek",
+     "zh": "America’s most affordable new EV is finally rolling off the assembly line [video]"
+    },
+    {
+     "title": "The US Air Force is using solar panels that can outsmart shade",
+     "link": "https://electrek.co/2026/12/23/us-air-force-is-using-solar-panels-that-can-outsmart-shade/",
+     "pubDate": "Wed, 23 Dec 2026 21:59:46 +0000",
+     "summary": "The US Air Force is now generating electricity with solar panels that can draw more power from sunlight, even when they’re partially shaded or dirty. more…",
+     "source": "Electrek",
+     "zh": "The US Air Force is using solar panels that can outsmart shade"
+    },
+    {
      "title": "The 8 cheapest EVs to lease right now, starting under $400/month",
      "link": "https://electrek.co/2026/12/23/8-cheapest-evs-to-lease-right-now-starting-under-400-month/",
      "pubDate": "Wed, 23 Dec 2026 21:40:25 +0000",
@@ -658,28 +674,12 @@ window.INDUSTRY_DATA = {
      "zh": "EcoFlow RIVER 256Wh and 512Wh Gen4 power stations hit new lows from $218, Segway Max G2 e-scooter $630, more"
     },
     {
-     "title": "Tesla Cybercab ‘delivers itself’ to first buyer — we’ve seen this stunt",
-     "link": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
-     "pubDate": "Wed, 23 Dec 2026 18:42:03 +0000",
-     "summary": "Tesla delivered its first Cybercab to a private customer in Austin today, and the company says the $29,990 two-seater drove itself to the buyer’s home. If that sounds familiar, it’s because Tesla did the same thing with a Model Y in June 2025. It called that one the “world’s first autonomous deliver",
-     "source": "Electrek",
-     "zh": "Tesla Cybercab ‘delivers itself’ to first buyer — we’ve seen this stunt"
-    },
-    {
-     "title": "BMW’s new EVs get a taste of BYD’s game-changing 5-minute charging tech [Video]",
-     "link": "https://electrek.co/2026/12/23/bmws-new-evs-meet-byds-5-minute-charging-tech-video/",
-     "pubDate": "Wed, 23 Dec 2026 18:17:43 +0000",
-     "summary": "BMW’s new EVs are bringing some major improvements, but BYD is making EV charging about as fast as filling up as fast as filling up a gas-powered car — and even BMW is apparently taking notice. more…",
-     "source": "Electrek",
-     "zh": "BMW’s new EVs get a taste of BYD’s game-changing 5-minute charging tech [Video]"
-    },
-    {
-     "title": "Tesla Just Delivered Its First Self-Driving Cybercab To A Customer",
+     "title": "Tesla Just Sold Someone A Car With No Steering Wheel",
      "link": "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab/",
      "pubDate": "Wed, 23 Dec 2026 17:21:56 +0000",
-     "summary": "A buyer in Texas took delivery of the steering wheel-free two-seater on Wednesday.",
+     "summary": "A buyer in Texas took delivery of the two-seat Cybercab on Wednesday, a first for the company.",
      "source": "InsideEVs",
-     "zh": "Tesla Just Delivered Its First Self-Driving Cybercab To A Customer"
+     "zh": "Tesla Just Sold Someone A Car With No Steering Wheel"
     },
     {
      "title": "Everyone Hates PHEVs. After Driving One For 30,000 Miles, It's The Best Car I've Owned",
@@ -1714,6 +1714,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash (The Information)",
+     "link": "https://www.techmeme.com/261223/p32#a261223p32",
+     "pubDate": "Wed, 23 Dec 2026 16:55:02 -0500",
+     "summary": "The Information : Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash &nbsp; &mdash;&nbsp; When OpenAI earlier this year laid out an ambitious plan to spend $750 billion through 2030 on computin",
+     "source": "Techmeme",
+     "zh": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash (The Information)"
+    },
+    {
      "title": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and limiting \"how smart AI can be relative to people\" (Sam Altman/@sama)",
      "link": "https://www.techmeme.com/261223/p31#a261223p31",
      "pubDate": "Wed, 23 Dec 2026 16:30:01 -0500",
@@ -1733,7 +1741,7 @@ window.INDUSTRY_DATA = {
      "title": "Exercise does not cause Atrial Fibrillation in men",
      "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
      "pubDate": "Wed, 23 Dec 2026 21:04:41 +0000",
-     "summary": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 5 # Comments: 1",
+     "summary": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 17 # Comments: 5",
      "source": "Hacker News",
      "zh": "Exercise does not cause Atrial Fibrillation in men"
     },
@@ -1749,7 +1757,7 @@ window.INDUSTRY_DATA = {
      "title": "Anthropic's \"shadow company\" of AI agents",
      "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
      "pubDate": "Wed, 23 Dec 2026 20:58:30 +0000",
-     "summary": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 14 # Comments: 0",
+     "summary": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 35 # Comments: 12",
      "source": "Hacker News",
      "zh": "Anthropic's \"shadow company\" of AI agents"
     },
@@ -1757,7 +1765,7 @@ window.INDUSTRY_DATA = {
      "title": "Paged Out Issue #10 [pdf]",
      "link": "https://pagedout.institute/download/PagedOut_010.pdf",
      "pubDate": "Wed, 23 Dec 2026 20:57:30 +0000",
-     "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 16 # Comments: 0",
+     "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 43 # Comments: 1",
      "source": "Hacker News",
      "zh": "Paged Out Issue #10 [pdf]"
     },
@@ -1773,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
      "link": "https://hexagonmath.org/2612.06298v1",
      "pubDate": "Wed, 23 Dec 2026 20:45:35 +0000",
-     "summary": "Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 12 # Comments: 0",
+     "summary": "Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 21 # Comments: 3",
      "source": "Hacker News",
      "zh": "Integer Factorization Reduces to Finding Nash Equilibrium"
     },
@@ -1781,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "Perplexity for Engineering",
      "link": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
      "pubDate": "Wed, 23 Dec 2026 20:41:53 +0000",
-     "summary": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering Comments URL: https://news.ycombinator.com/item?id=51028620 Points: 5 # Comments: 5",
+     "summary": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering Comments URL: https://news.ycombinator.com/item?id=51028620 Points: 10 # Comments: 7",
      "source": "Hacker News",
      "zh": "Perplexity for Engineering"
     },
@@ -1834,12 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "Hundreds of papers include randomly generated data"
     },
     {
-     "title": "SpaceX says it found extensive unauthorized drone use on Starlink in Ukraine, much of it via retail units rather than military terminals allowed by its contract (Akash Sriram/Reuters)",
+     "title": "SpaceX acknowledges it imposed an 80-mph limit on Starlink use in Ukraine in October, citing suspected drone use not authorized under its US Air Force contract (Reuters)",
      "link": "https://www.techmeme.com/261223/p27#a261223p27",
      "pubDate": "Wed, 23 Dec 2026 12:25:01 -0500",
-     "summary": "Akash Sriram / Reuters : SpaceX says it found extensive unauthorized drone use on Starlink in Ukraine, much of it via retail units rather than military terminals allowed by its contract &nbsp; &mdash;&nbsp; SpaceX (SPCX.O) said on Wednesday it found extensive unauthorized drone use on its Starlink n",
+     "summary": "Reuters : SpaceX acknowledges it imposed an 80-mph limit on Starlink use in Ukraine in October, citing suspected drone use not authorized under its US Air Force contract &nbsp; &mdash;&nbsp; Elon Musk's SpaceX (SPCX.O) acknowledged for the first time on Wednesday that it had imposed speed limits on ",
      "source": "Techmeme",
-     "zh": "SpaceX says it found extensive unauthorized drone use on Starlink in Ukraine, much of it via retail units rather than military terminals allowed by its contract (Akash Sriram/Reuters)"
+     "zh": "SpaceX acknowledges it imposed an 80-mph limit on Starlink use in Ukraine in October, citing suspected drone use not authorized under its US Air Force contract (Reuters)"
     },
     {
      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
@@ -1856,14 +1864,6 @@ window.INDUSTRY_DATA = {
      "summary": "Users can opt out of recommendations.",
      "source": "Ars Technica",
      "zh": "Roku's home screen is recommending Fox apps following acquisition"
-    },
-    {
-     "title": "An Anthropic researcher describes a \"shadow company\" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)",
-     "link": "https://www.techmeme.com/261223/p26#a261223p26",
-     "pubDate": "Wed, 23 Dec 2026 12:05:13 -0500",
-     "summary": "Samuel Marks / @saprmarks : An Anthropic researcher describes a &ldquo;shadow company&rdquo; of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules &nbsp; &mdash;&nbsp; Most work inside Anthropic is done by an enormous fleet of interacting multi-a",
-     "source": "Techmeme",
-     "zh": "An Anthropic researcher describes a \"shadow company\" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)"
     },
     {
      "title": "渲染器、模拟器、规划器：世界模型的三条路线，别混为一谈",
@@ -2210,6 +2210,110 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+     "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+     "pubDate": "Wed, 23 Dec 2026 22:07:54 GMT",
+     "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+     "source": "CNBC",
+     "zh": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts"
+    },
+    {
+     "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+     "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+     "pubDate": "Wed, 23 Dec 2026 22:04:35 GMT",
+     "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+     "source": "CNBC",
+     "zh": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation"
+    },
+    {
+     "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+     "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+     "pubDate": "Wed, 23 Dec 2026 22:03:00 GMT",
+     "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
+     "source": "MarketWatch",
+     "zh": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill"
+    },
+    {
+     "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+     "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+     "pubDate": "Wed, 23 Dec 2026 22:00:00 GMT",
+     "summary": "“He’s promised to pay me back in full by the end of March.”",
+     "source": "MarketWatch",
+     "zh": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
+    },
+    {
+     "title": "特朗普：最先进的芯片留给美国 其他好的芯片出口世界",
+     "link": "https://finance.eastmoney.com/news/1351,202612243962698245.html",
+     "pubDate": "Thu, 24 Dec 2026 05:58:08 +0800",
+     "summary": "美国总统特朗普：我们的芯片政策很简单。我们要在美国制造芯片，把Blackwell等最先进的芯片留给自己，同时把其他非常、非常好的芯片出口到世界各地，包括那些高质量芯片。希望世界会依赖我们来制造芯片，而不是其他国家。 （文章来源：金十数据）",
+     "source": "东方财富资讯",
+     "zh": "特朗普：最先进的芯片留给美国 其他好的芯片出口世界"
+    },
+    {
+     "title": "Bit Digital files on Form S-3 for potential resale of WhiteFiber shares",
+     "link": "https://seekingalpha.com/news/4686490-bit-digital-files-on-form-s-3-for-potential-resale-of-whitefiber-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 16:57:05 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Bit Digital files on Form S-3 for potential resale of WhiteFiber shares"
+    },
+    {
+     "title": "美股稀土概念尾盘跳水 盘后延续跌幅",
+     "link": "https://hk.eastmoney.com/news/11487,202612243962696297.html",
+     "pubDate": "Thu, 24 Dec 2026 05:56:40 +0800",
+     "summary": "美股 稀土 概念尾盘跳水，盘后延续跌幅，Critical Metals跌超6%，MP Materials、USA Rare Earth跌3%。 （文章来源： 东方财富 (国际)快讯）",
+     "source": "东方财富股票",
+     "zh": "美股稀土概念尾盘跳水 盘后延续跌幅"
+    },
+    {
+     "title": "International Battery Company to go public in $600M SPAC deal",
+     "link": "https://seekingalpha.com/news/4686500-international-battery-company-to-go-public-in-600m-spac-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 16:56:23 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "International Battery Company to go public in $600M SPAC deal"
+    },
+    {
+     "title": "美国总统特朗普：今天刚和美国参议院民主党领袖舒默和美国众议院少数党领袖杰弗瑞斯通了话",
+     "link": "https://finance.eastmoney.com/news/1351,202612243962696068.html",
+     "pubDate": "Thu, 24 Dec 2026 05:50:39 +0800",
+     "summary": "美国总统特朗普：今天刚和美国参议院民主党领袖舒默和美国众议院少数党领袖杰弗瑞斯通了话。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国总统特朗普：今天刚和美国参议院民主党领袖舒默和美国众议院少数党领袖杰弗瑞斯通了话"
+    },
+    {
+     "title": "美国总统特朗普：如果我们要在军事上保护其他国家，他们就必须购买我们的产品",
+     "link": "https://finance.eastmoney.com/news/1351,202612243962695336.html",
+     "pubDate": "Thu, 24 Dec 2026 05:50:20 +0800",
+     "summary": "美国总统特朗普：如果我们要在军事上保护其他国家，他们就必须购买我们的产品。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国总统特朗普：如果我们要在军事上保护其他国家，他们就必须购买我们的产品"
+    },
+    {
+     "title": "美国总统特朗普：我们没有做上一届政府做的事：向那些拥有大量资金的人提供数十亿美元",
+     "link": "https://finance.eastmoney.com/news/1351,202612243962695264.html",
+     "pubDate": "Thu, 24 Dec 2026 05:50:20 +0800",
+     "summary": "美国总统特朗普：我们没有做上一届政府做的事：向那些拥有大量资金的人提供数十亿美元。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国总统特朗普：我们没有做上一届政府做的事：向那些拥有大量资金的人提供数十亿美元"
+    },
+    {
+     "title": "特朗普：从霍尔木兹海峡运出的石油比战前更多",
+     "link": "https://finance.eastmoney.com/news/1351,202612243962695964.html",
+     "pubDate": "Thu, 24 Dec 2026 05:48:23 +0800",
+     "summary": "特朗普：从霍尔木兹海峡运出的石油比战前更多。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "特朗普：从霍尔木兹海峡运出的石油比战前更多"
+    },
+    {
+     "title": "美国总统特朗普：我们将与民主党人合作",
+     "link": "https://finance.eastmoney.com/news/1351,202612243962695183.html",
+     "pubDate": "Thu, 24 Dec 2026 05:48:20 +0800",
+     "summary": "美国总统特朗普：我们将与民主党人合作。我们将办成很多事。我真的有这种感觉。我觉得自己就像一艘独自漂在大海上的船。我有否决权，所以我可以否决他们做的一切，但我不想否决。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国总统特朗普：我们将与民主党人合作"
+    },
+    {
      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
      "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
      "pubDate": "Wed, 23 Dec 2026 21:47:50 GMT",
@@ -2232,14 +2336,6 @@ window.INDUSTRY_DATA = {
      "summary": "The artificial-intelligence company has returned to a $2 trillion valuation",
      "source": "MarketWatch",
      "zh": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027"
-    },
-    {
-     "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-     "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-     "pubDate": "Wed, 23 Dec 2026 21:43:19 GMT",
-     "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
-     "source": "CNBC",
-     "zh": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation"
     },
     {
      "title": "Cadiz Inc. 8.875% DEP PFD A declares $0.55 dividend",
@@ -2266,76 +2362,12 @@ window.INDUSTRY_DATA = {
      "zh": "GOWell Energy Technology GAAP EPS of -$0.92 misses by $0.99, revenue of $14.58M misses by $0.17M"
     },
     {
-     "title": "BankUnited declares $0.33 dividend",
-     "link": "https://seekingalpha.com/news/4686496-bankunited-declares-0_33-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 16:39:25 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "BankUnited declares $0.33 dividend"
-    },
-    {
-     "title": "Boqii Holding Limited GAAP EPS of -$0.17, revenue of $36.14M",
-     "link": "https://seekingalpha.com/news/4686495-boqii-holding-limited-gaap-eps-of-0_17-revenue-of-36_14m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 16:38:50 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Boqii Holding Limited GAAP EPS of -$0.17, revenue of $36.14M"
-    },
-    {
-     "title": "美国总统特朗普：关税正在让我们变得富有",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962692616.html",
-     "pubDate": "Thu, 24 Dec 2026 05:38:20 +0800",
-     "summary": "美国总统特朗普：关税正在让我们变得富有。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国总统特朗普：关税正在让我们变得富有"
-    },
-    {
-     "title": "美国总统特朗普表示：将降低肥料成本 在美国生产肥料",
-     "link": "https://finance.eastmoney.com/news/1350,202612243962692313.html",
-     "pubDate": "Thu, 24 Dec 2026 05:37:41 +0800",
-     "summary": "美国总统特朗普表示，将降低肥料成本，在美国生产肥料。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国总统特朗普表示：将降低肥料成本 在美国生产肥料"
-    },
-    {
      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
      "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
      "pubDate": "Wed, 23 Dec 2026 21:37:12 GMT",
      "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
      "source": "CNBC",
      "zh": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’"
-    },
-    {
-     "title": "巴西国家石油公司与EDF Power Solutions将在巴西开发2.12亿美元风电场",
-     "link": "https://finance.eastmoney.com/news/1355,202612243962692170.html",
-     "pubDate": "Thu, 24 Dec 2026 05:35:14 +0800",
-     "summary": "巴西国有石油公司巴西国家石油公司（Petrobras）表示，已与法国EDF Power Solutions签署协议，将在巴西巴伊亚州建设一座风电场，预计投资额为12亿雷亚尔（约合2.12亿美元）。 巴西国家石油公司在一份证券文件中表示，该风电场预计将于2029年投入运营，装机容量为167.4兆瓦。 巴西国家石油公司与EDF Power Solutions将各持有该项目50%的股权，并等额出资开发。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "巴西国家石油公司与EDF Power Solutions将在巴西开发2.12亿美元风电场"
-    },
-    {
-     "title": "SpaceX称曾对乌克兰境内“星链”服务限速",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962691871.html",
-     "pubDate": "Thu, 24 Dec 2026 05:34:03 +0800",
-     "summary": "当地时间12月23日，美国太空探索技术公司（ SpaceX ）在一份声明中表示，在10月中旬获悉其网络服务可能被用于 无人机 作战后，该公司对乌克兰境内的“星链”服务实施了限速。 声明表示，为了防止滥用，该公司将乌克兰境内所有基于“星链”的 通信 速度限制在每小时80英里。 SpaceX 还表示，根据其与美国空军签订的合同，向乌克兰提供的“星盾”服务，仅限用于陆地和海上行动，不得用于航空器。 “星盾”由 SpaceX 研发，是“星链”系统的军用版本，主要为美国政府和军方服务。乌方10月起多次通报，搭载“星盾”终端的航空器时速一旦超过160公里就会遭遇“断网”，导致乌军多项任务中断。SpaceX",
-     "source": "东方财富股票",
-     "zh": "SpaceX称曾对乌克兰境内“星链”服务限速"
-    },
-    {
-     "title": "纳斯达克金龙中国指数收跌0.02%",
-     "link": "https://finance.eastmoney.com/news/11790,202612243962692965.html",
-     "pubDate": "Thu, 24 Dec 2026 05:33:24 +0800",
-     "summary": "当地的时间12月23日， 纳斯达克 金龙中国指数收跌0.02%，报5490.88点，绝大部分时间处于下跌状态，美股盘初冲高回落、尾盘再度短暂转涨。 万国数据 涨超5%， 世纪互联 涨超4%， 腾讯控股 涨超3%， 网易 、 哔哩哔哩 涨超1%， 爱奇艺 、 好未来 跌超1%， 小鹏集团 、 蔚来 跌超4%。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "纳斯达克金龙中国指数收跌0.02%"
-    },
-    {
-     "title": "早知天下事〔2026.12.24〕",
-     "link": "https://finance.eastmoney.com/news/11790,202612243962691638.html",
-     "pubDate": "Thu, 24 Dec 2026 05:32:51 +0800",
-     "summary": "习近平 对全国老干部工作作出重要指示强调，强化政治引领、管理监督、激励关怀，努力让广大老干部生活幸福、老有所为。 外交部发言人表示，欢迎更多外资企业融入中国创新链、产业链，在开放合作中实现共赢、促进发展。 截至2026年9月，我国网民规模达11.34亿人，较2025年12月增长836万人。 市场监管总局（国家标准委）批准发布《 汽车 操纵件、指示器及信号装置的标志》（GB 4094—2026）强制性国家标准。新规将自2027年7月1日起正式实施，适用于载客、载货类 汽车 。 前11个月，全国 统一大市场 建设稳步推进，全国省际贸易持续向好，跨省异地销售经营主体户数较快增长，交通 物流 省际运输",
-     "source": "东方财富股票",
-     "zh": "早知天下事〔2026.12.24〕"
     },
     {
      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -2354,6 +2386,14 @@ window.INDUSTRY_DATA = {
      "zh": "US and China agree 6-month extension to trade truce"
     },
     {
+     "title": "东方财富财经早餐 12月24日周四",
+     "link": "https://finance.eastmoney.com/news/1344,202612233962612069.html",
+     "pubDate": "Thu, 24 Dec 2026 05:23:38 +0800",
+     "summary": "每日精选 深交所工作会议 ： 深交所召开第六届理事会战略发展委员会2026年工作会议。深交所负责同志表示，将会同资本市场各相关方深入贯彻落实中央经济工作会议、国务院常务会议和全国金融系统工作会议各项部署，在中国证监会领导下，坚持防风险、强监管、促高质量发展工作主线， 进一步坚定发展信心，凝聚共识、汇聚合力，全力维护市场平稳运行 ，强化全链条监管，加快构建适配科技创新规律的直接融资服务体系，更好服务经济高质量发展大局 。 外交部回应 ： 外交部发言人郭嘉昆主持例行记者会。法新社记者提问， 美国总统特朗普称，他仍在考虑是否否决芯片出口管制法案 。请问外交部对此有何评论？郭嘉昆表示，关于美国国会的有",
+     "source": "东方财富资讯",
+     "zh": "东方财富财经早餐 12月24日周四"
+    },
+    {
      "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
      "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
      "pubDate": "Wed, 23 Dec 2026 21:22:00 GMT",
@@ -2362,12 +2402,36 @@ window.INDUSTRY_DATA = {
      "zh": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?"
     },
     {
+     "title": "12月24日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
+     "link": "https://finance.eastmoney.com/news/1621,202612243962657887.html",
+     "pubDate": "Thu, 24 Dec 2026 05:17:55 +0800",
+     "summary": "12月24日(星期四)，今日报刊头条主要内容精华如下： 上海证券报 多项外汇政策再优化 跨境资金结算进一步降本增效 国家外汇管理局日前发布关于进一步优化经常项目外汇管理有关事项的通知（简称“通知”），从拓宽业务适用场景、范围和种类，降低企业资金结算和交易成本等方面推出9项便利化政策举措。国家外汇管理局相关部门负责人表示，相关便利化政策举措涵盖货物贸易和服务贸易，涉及企业、个人、保险机构、支付机构等主体，有望进一步优化经常项目跨境资金结算，助力我国涉外经济高质量发展。 多方明确2027年金融发力方向 重点支持科创、“六张网”建设等领域 中央经济工作会议定调后，金融管理部门、金融机构及多个地方明确",
+     "source": "东方财富资讯",
+     "zh": "12月24日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
+    },
+    {
+     "title": "全球市场：美股三大指数集体收涨 纳指涨超1% Anthropic涨超10%",
+     "link": "https://stock.eastmoney.com/news/11784,202612243962688587.html",
+     "pubDate": "Thu, 24 Dec 2026 05:15:07 +0800",
+     "summary": "美股市场： 美股三大指数12月23日收盘全线上涨。截至收盘，道琼斯工业平均指数比前一交易日上涨325.23点，收于50106.46点，涨幅为0.65%； 标准普尔 500种股票指数上涨60.37点，收于7378.44点，涨幅为0.82%； 纳斯达克 综合 指数上涨282.98点，收于25028.96点，涨幅为1.14%。 大型科技股多数上涨， Anthropic 涨超10%，总市值再次站上2万亿美元； 英伟达 涨超4%， SpaceX 涨超3%， 博通 涨超2%。 板块方面，加密矿企、 计算机 硬件、 半导体 涨幅居前， 超微电脑 涨超5%， 昆腾 、 戴尔科技 、 西部数据 、 希捷科技 涨",
+     "source": "东方财富资讯",
+     "zh": "全球市场：美股三大指数集体收涨 纳指涨超1% Anthropic涨超10%"
+    },
+    {
      "title": "美通胀压力扩大、通胀保值资产抢手：五年期TIPS标售需求强劲",
      "link": "https://wallstreetcn.com/articles/3788787",
      "pubDate": "Thu, 24 Dec 2026 05:11:10 +0800",
      "summary": "随着个人消费支出（PCE）数据显示美国通胀压力正在蔓延，市场对通胀保护资产的配置意愿明显升温。 周三美国财政部完成的240亿美元5年期通胀保值国债（TIPS）标售获得强劲需求， 中标收益率创下2008年金融危机以来的最高水平。 此次标售的中标实际收益率为2.712%，仍较此前市场发行前市场预期的2.725%低1.3个基点。同时，投标倍数达到2.62倍，创一年来最强覆盖率，显示出在当前高实际收益率的吸引下，终端买盘入场意愿积极。 从认购结构来看， 海外及机构投资者成为本次标售的主力 。包括外国央行和实际货币基金在内的间接投标人获配比例跃升至72.31%，显著高于前值和近期均值，致使一级交易商最终",
      "source": "华尔街见闻",
      "zh": "美通胀压力扩大、通胀保值资产抢手：五年期TIPS标售需求强劲"
+    },
+    {
+     "title": "俄罗斯国防部宣布24日至26日特别军事行动全线临时停火",
+     "link": "https://finance.eastmoney.com/news/1356,202612243962687686.html",
+     "pubDate": "Thu, 24 Dec 2026 05:04:06 +0800",
+     "summary": "俄罗斯国防部24日凌晨通报说，自莫斯科时间24日零时至26日零时，俄军在特别军事行动的整条交火线上实施临时停火。 （文章来源：新华社）",
+     "source": "东方财富资讯",
+     "zh": "俄罗斯国防部宣布24日至26日特别军事行动全线临时停火"
     },
     {
      "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
@@ -2384,70 +2448,6 @@ window.INDUSTRY_DATA = {
      "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
      "source": "CNBC",
      "zh": "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand"
-    },
-    {
-     "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-     "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-     "pubDate": "Wed, 23 Dec 2026 21:00:00 GMT",
-     "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
-     "source": "MarketWatch",
-     "zh": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?"
-    },
-    {
-     "title": "美国上周商业原油库存意外回升，战略油储连降十周、再创历史新低",
-     "link": "https://wallstreetcn.com/articles/3788788",
-     "pubDate": "Thu, 24 Dec 2026 04:56:13 +0800",
-     "summary": "特朗普释放对伊朗局势降温信号之际，美国原油库存意外增加，进一步加剧油价跌势。但与此同时，美国战略石油储备持续告急，中东海上运输风险也远未消退。 美东时间周三，特朗普在与以色列总理埃森科特会晤后表示，伊朗的军事实力和经济实力已经削弱， 美方目前没有对伊朗采取军事行动的计划 。受此影响，WTI原油跌超3%，至每桶81.50美元附近，布伦特原油此前连续五个交易日的涨势也告一段落。 随后，美国能源信息署（EIA）公布的数据显示，上周美国商业原油库存意外增加82.8万桶，市场此前预计减少100万桶。WTI原油交割地库欣库存创10月初以来最大单周增幅，数据公布后WTI油价进一步走低。 然而，美国战略石油储",
-     "source": "华尔街见闻",
-     "zh": "美国上周商业原油库存意外回升，战略油储连降十周、再创历史新低"
-    },
-    {
-     "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-     "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-     "pubDate": "Wed, 23 Dec 2026 20:54:00 GMT",
-     "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
-     "source": "MarketWatch",
-     "zh": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack"
-    },
-    {
-     "title": "特斯拉首次向私人客户交付Cybercab！售价不到3万美元，但每月不交订阅费开不了",
-     "link": "https://wallstreetcn.com/articles/3788783",
-     "pubDate": "Thu, 24 Dec 2026 04:16:06 +0800",
-     "summary": "特斯拉无人驾驶商业化迈出关键一步，没有方向盘和踏板的Cybercab正式进入私人消费市场。 当地时间12月23日周三，特斯拉CEO马斯克宣布，公司已向首位外部客户交付Cybercab，标志着这款专为无人驾驶设计的出租车首次走出特斯拉自营Robotaxi车队，直接出售给私人消费者。 Cybercab起售价为29990美元，车主还必须每月支付299美元的自动驾驶订阅费，才能正常使用车辆。 目前，其行驶范围仅限于奥斯汀、达拉斯和迈阿密的部分区域。 此次交付之际， 美国监管机构仍在调查Cybercab是否符合联邦机动车安全标准。 与此同时，特斯拉正加大对无人驾驶业务的押注，甚至计划停止在得克萨斯州生产",
-     "source": "华尔街见闻",
-     "zh": "特斯拉首次向私人客户交付Cybercab！售价不到3万美元，但每月不交订阅费开不了"
-    },
-    {
-     "title": "电厂转供数据中心大户，美国最大电网警告：明年6700万人面临断电风险",
-     "link": "https://wallstreetcn.com/articles/3788785",
-     "pubDate": "Thu, 24 Dec 2026 04:10:37 +0800",
-     "summary": "随着人工智能数据中心争夺稀缺电力资源，美国最大电网运营商PJM Interconnection正面临日益严峻的供应短缺与可靠性危机。 12月23日周三，PJM总裁兼首席执行官David Mills发表公开声明，将矛头直指受价格上限扭曲的市场机制。他表示，面对被封顶的拍卖价格， 部分现有发电商正将电力资源撤出PJM市场，转而以更高价格与数据中心签署私人双边协议。 他警告称，供应萎缩叠加需求激增，已对PJM覆盖的6700万人口构成“真正的可靠性威胁”。就在上周， PJM已发出预警，最早在2027年夏季，弗吉尼亚州、马里兰州及华盛顿特区部分地区可能实施控制性停电。 华尔街见闻提及 ，周二公布的202",
-     "source": "华尔街见闻",
-     "zh": "电厂转供数据中心大户，美国最大电网警告：明年6700万人面临断电风险"
-    },
-    {
-     "title": "Investors backed by powerful UAE royal divest from Trump crypto firm",
-     "link": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
-     "pubDate": "Wed, 23 Dec 2026 19:28:30 GMT",
-     "summary": "Abu Dhabi braces for greater scrutiny over deals with US president and his affiliates as Democrats circle",
-     "source": "Financial Times",
-     "zh": "Investors backed by powerful UAE royal divest from Trump crypto firm"
-    },
-    {
-     "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-     "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-     "pubDate": "Wed, 23 Dec 2026 17:54:37 GMT",
-     "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
-     "source": "CNBC",
-     "zh": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts"
-    },
-    {
-     "title": "最新发票数据显示：全国省际贸易持续向好",
-     "link": "http://www.eeo.com.cn/2026/1224/1137574.shtml",
-     "pubDate": "Thu, 24 Dec 2026 01:26:30 +0800",
-     "summary": "12月23日，国家税务总局最新公布的发票数据显示，今年前11个月，全国统一大市场建设稳步推进，呈现三方面积极特点。 一是全国省际贸易持续向好。前11个月，全国省际贸易销售额占全部销售额的比重为41.4%，同比提高0.3个百分点。全国31个省份中，有17个省份的省际销售额同比正增长，增长面超五成。特别是重点地区的区域外销售额增长较快，前11个月，京津冀、长三角地区的区域外销售额增速分别快于这两个地区销售额总体增速...",
-     "source": "经济观察网",
-     "zh": "最新发票数据显示：全国省际贸易持续向好"
     }
    ]
   },

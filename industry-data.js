@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/24 04:32:17",
+ "generated_at": "2026/12/24 04:39:01",
  "recent_days": 7,
  "industries": [
   {
@@ -1962,6 +1962,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Galaxy S27 series may support Ocean Mode video recording in Expert RAW",
+     "link": "https://www.gsmarena.com/galaxy_s27_series_may_support_ocean_mode_video_recording_in_expert_raw-news-76037.php",
+     "pubDate": "Wed, 23 Dec 2026 21:31:03 +0100",
+     "summary": "According to a new report, the Galaxy S27 series could gain underwater video recording support through an updated Expert RAW app. Samsung is reportedly developing a new version of the app specifically for its upcoming flagship lineup. While performing a teardown of version 6.0.04.6 of the Expert RAW",
+     "source": "GSMArena",
+     "zh": "Galaxy S27 series may support Ocean Mode video recording in Expert RAW"
+    },
+    {
      "title": "YouTube users report endless buffering and painfully low video quality",
      "link": "https://www.androidauthority.com/youtube-buffering-playback-issues-3749843/",
      "pubDate": "Wed, 23 Dec 2026 20:26:01 +0000",
@@ -2192,14 +2200,6 @@ window.INDUSTRY_DATA = {
      "summary": "At the end of 2026, each of our editors picked one of their most memorable photos from the year to share. Mathew Anderson tells us more about an image he captured while visiting his grandmother.",
      "source": "DPReview",
      "zh": "Mathew’s 2026 Photo of the Year: Ice cream with grandma"
-    },
-    {
-     "title": "Oppo dropped the A7 Ultra from the edge of space for a Guinness record",
-     "link": "https://www.gsmarena.com/oppo_dropped_the_a7_ultra_from_the_edge_of_space_for_a_guinness_record-news-76036.php",
-     "pubDate": "Wed, 23 Dec 2026 15:01:02 +0100",
-     "summary": "Oppo has set a Guinness World Record with the upcoming A7 Ultra, and it did so by dropping the phone from a balloon at 29,820.58 meters over Sheffield in the UK. The record, certified on December 16, is for the highest air-drop of a smartphone. Note the wording: it is a height record, not a toughnes",
-     "source": "GSMArena",
-     "zh": "Oppo dropped the A7 Ultra from the edge of space for a Guinness record"
     }
    ]
   },
@@ -2426,28 +2426,28 @@ window.INDUSTRY_DATA = {
      "zh": "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand"
     },
     {
-     "title": "最新发票数据显示：全国省际贸易持续向好",
-     "link": "http://www.eeo.com.cn/2026/1224/1137574.shtml",
-     "pubDate": "Thu, 24 Dec 2026 01:26:30 +0800",
-     "summary": "12月23日，国家税务总局最新公布的发票数据显示，今年前11个月，全国统一大市场建设稳步推进，呈现三方面积极特点。 一是全国省际贸易持续向好。前11个月，全国省际贸易销售额占全部销售额的比重为41.4%，同比提高0.3个百分点。全国31个省份中，有17个省份的省际销售额同比正增长，增长面超五成。特别是重点地区的区域外销售额增长较快，前11个月，京津冀、长三角地区的区域外销售额增速分别快于这两个地区销售额总体增速...",
-     "source": "经济观察网",
-     "zh": "最新发票数据显示：全国省际贸易持续向好"
-    },
-    {
-     "title": "中国人民银行：11月末债券市场托管余额213.9万亿元",
-     "link": "http://www.eeo.com.cn/2026/1224/1137573.shtml",
-     "pubDate": "Thu, 24 Dec 2026 01:26:23 +0800",
-     "summary": "12月23日，中国人民银行发布2026年11月份金融市场运行情况。从货币市场运行情况来看，2026年11月份，同业拆借日均成交3152.7亿元，同比减少15.3%；银行间市场债券回购日均成交7.2万亿元，同比减少4.0%。2026年11月末，同业拆借未到期余额1.0万亿元，银行间市场债券回购未到期余额10.5万亿元。 2026年11月份，银行业存款类金融机构间利率债隔夜质押式回购（DR001）月加权平均利率为1.29%，环比上升1个基点；银行间市场隔夜...",
-     "source": "经济观察网",
-     "zh": "中国人民银行：11月末债券市场托管余额213.9万亿元"
-    },
-    {
      "title": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
      "link": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra&utm_source=finextrafeed",
      "pubDate": "Wed, 23 Dec 2026 16:23:00 GMT",
      "summary": "Kakao Pay has partnered with the US cryptocurrency exchange to develop a won-backed stablecoin, Reuters reported.",
      "source": "Finextra",
      "zh": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase"
+    },
+    {
+     "title": "大摩2027机器人年鉴（三）：算力瓶颈倒逼大模型“上岸”，物理AI成科技巨头终极消费级入口",
+     "link": "https://wallstreetcn.com/articles/3788777",
+     "pubDate": "Thu, 24 Dec 2026 00:09:17 +0800",
+     "summary": "当单纯依靠堆砌算力推动大模型进化的路径面临越来越多的现实约束，科技巨头的下一场争夺战，可能将在物理世界展开。 美东时间12月22日，摩根士丹利Adam Jonas领衔的具身AI研究团队发布《2027机器人年鉴》第三卷，聚焦自动驾驶、脑机接口以及科技巨头的机器人野心。 大摩指出，随着电力供应、资本投入、安全问题以及当地居民对数据中心建设的抵制可能限制算力扩张，前沿AI实验室或将被迫向产业链上层的应用领域进军。 在大摩看来，物理AI是AI的终极消费级应用。 如果说2025年至2028年是AI向知识经济加速渗透的阶段，那么从2028年至2050年，AI的主战场将进一步延伸至物理经济，触及交通运输、制",
+     "source": "华尔街见闻",
+     "zh": "大摩2027机器人年鉴（三）：算力瓶颈倒逼大模型“上岸”，物理AI成科技巨头终极消费级入口"
+    },
+    {
+     "title": "美国高按揭利率打压楼市：11月新屋销售环比大跌11.1%创四年新低，降价也卖不动了？",
+     "link": "https://wallstreetcn.com/articles/3788780",
+     "pubDate": "Wed, 23 Dec 2026 23:38:59 +0800",
+     "summary": "美国房地产市场最后一个逆势反弹的指标也倒下了。面对居高不下的抵押贷款利率，建筑商赖以维持销量的降价促销策略正逐渐失效。 12月23日周三，美国人口普查局公布的数据显示， 美国11月新屋销售环比大跌11.1%，经季节性调整后年化总数降至56.2万户，创2022年9月以来最低水平，远低于市场预期的65万户，甚至低于彭博调查中全部42位经济学家的预期。 更令人担忧的是， 此前一度令市场振奋的10月新屋销售数据遭到大幅下修，环比增幅从14.2%骤降至2.8%。11月新屋销售同比暴跌25.8%，创2022年7月以来最大降幅。 随着销售急剧放缓，美国新屋库存去化周期已升至10.1个月，创2022年以来最高",
+     "source": "华尔街见闻",
+     "zh": "美国高按揭利率打压楼市：11月新屋销售环比大跌11.1%创四年新低，降价也卖不动了？"
     }
    ]
   },

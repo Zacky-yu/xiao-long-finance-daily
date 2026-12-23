@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/24 03:52:19",
+ "generated_at": "2026/12/24 04:12:14",
  "recent_days": 7,
  "industries": [
   {
@@ -306,14 +306,6 @@ window.INDUSTRY_DATA = {
      "zh": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience"
     },
     {
-     "title": "Coal Use Rising",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/markets/coal-use-rising-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 14:22:59 +0000",
-     "summary": "Coal consumption will rise globally in 2026 despite earlier projections to the contrary, says the International Energy Agency Coal 2026 report. At the end of 2025, the IEA had still […] The post Coal Use Rising appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Coal Use Rising"
-    },
-    {
      "title": "Building a SystemVerilog Simulator within an IDE",
      "link": "https://semiwiki.com/eda/amiq-eda/377762-building-a-systemverilog-simulator-within-an-ide/",
      "pubDate": "Wed, 23 Dec 2026 14:00:06 +0000",
@@ -410,46 +402,6 @@ window.INDUSTRY_DATA = {
      "zh": "US intelligence agencies share economic intelligence with OpenAI, Anthropic"
     },
     {
-     "title": "Italy doubtful on backing EU-subsidised datacentre",
-     "link": "https://www.electronicsweekly.com/news/business/italy-doubtful-on-backing-eu-subsidised-datacentre-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 06:14:07 +0000",
-     "summary": "The future of an EU-subsidised datacentre in Italy is looking problematic as potential investors question whether it will generate adequate returns. Last July the EU asked for tenders by 31 […] The post Italy doubtful on backing EU-subsidised datacentre appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Italy doubtful on backing EU-subsidised datacentre"
-    },
-    {
-     "title": "Infineon secures 200mm SiC supply",
-     "link": "https://www.electronicsweekly.com/news/business/infineon-secures-200mm-sic-supply-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 06:09:11 +0000",
-     "summary": "Infineon and Resonac Corporation have signed a new multi-year supply agreement for 200mm SiC epitaxial materials, supporting Infineon’s transition to 200mm SiC manufacturing. “Silicon carbide is a key technology for […] The post Infineon secures 200mm SiC supply appeared first on Electronics Weekly ",
-     "source": "Electronics Weekly",
-     "zh": "Infineon secures 200mm SiC supply"
-    },
-    {
-     "title": "Japanese satellite to monitor killer satellites",
-     "link": "https://www.electronicsweekly.com/news/business/japan-to-monitor-killer-satellites-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 06:08:35 +0000",
-     "summary": "Japan is to take on the task of keeping an eye on Chinese and Russian killer satellites. Next February, Japan intends to launch a “space domain awareness satellite“ for surveillance […] The post Japanese satellite to monitor killer satellites appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Japanese satellite to monitor killer satellites"
-    },
-    {
-     "title": "Accelerated transition to PQC",
-     "link": "https://www.electronicsweekly.com/news/business/accelerated-transition-to-pqc-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 06:04:04 +0000",
-     "summary": "AI advances have prompted cybersecurity authorities such as the UK’s National Cyber Security Centre (NCSC), the US National Institute of Standards and Technology (NIST) and Germany’s Federal Office for Information […] The post Accelerated transition to PQC appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Accelerated transition to PQC"
-    },
-    {
-     "title": "Upgraded PQC certification for Marvell module",
-     "link": "https://www.electronicsweekly.com/news/business/upgraded-pqc-certification-for-marvell-module-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 06:02:09 +0000",
-     "summary": "The Marvell LiquidSecurity 2 (LS2) hardware security module (HSM) has been certified by the US National Institute of Standards and Technology (NIST) for two post-quantum cryptography (PQC) algorithms through its […] The post Upgraded PQC certification for Marvell module appeared first on Electronics",
-     "source": "Electronics Weekly",
-     "zh": "Upgraded PQC certification for Marvell module"
-    },
-    {
      "title": "Four Giants and a Wedding",
      "link": "https://www.eetimes.com/four-giants-and-a-wedding/",
      "pubDate": "Wed, 23 Dec 2026 01:00:00 +0000",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "Explore how Wolfspeed’s silicon carbide innovations aim to boost AI data centers and grid infrastructure efficiency—watch the discussion. The post Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure"
+    },
+    {
+     "title": "yieldWerx IQ Reengineering Semiconductor Yield Intelligence for the Multi-Die Era",
+     "link": "https://semiwiki.com/eda/yieldwerx/377650-yieldwerx-iq-reengineering-semiconductor-yield-intelligence-for-the-multi-die-era/",
+     "pubDate": "Tue, 22 Dec 2026 18:00:38 +0000",
+     "summary": "The semiconductor industry is undergoing one of its most significant architectural transformations in decades. As conventional transistor scaling becomes increasingly expensive and technically challenging, manufacturers are embracing chiplets, heterogeneous integration, advanced packaging, co-packag",
+     "source": "SemiWiki",
+     "zh": "yieldWerx IQ Reengineering Semiconductor Yield Intelligence for the Multi-Die Era"
+    },
+    {
+     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
+     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
+     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
+     "source": "Semiconductor Today",
+     "zh": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps"
+    },
+    {
+     "title": "Innoscience and Uniontec Intelligent target $138bn humanoid robotics market with GaN technology",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/innoscience-221226.shtml",
+     "pubDate": "Tue, 22 Dec 2026 13:13:46 GMT",
+     "summary": "China-based Innoscience (Suzhou) Technology Holding Co Ltd (which manufactures GaN-on-silicon power chips on 8” silicon wafers) is collaborating with Uniontec Intelligent on the Dexa Cyclo cycloidal joint module series, which integrates power electronics, mechanical components and control into a sin",
+     "source": "Semiconductor Today",
+     "zh": "Innoscience and Uniontec Intelligent target $138bn humanoid robotics market with GaN technology"
+    },
+    {
+     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
+     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
+     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
+    },
+    {
+     "title": "2026 In Review: Faster Design, Harder To Trust",
+     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
+     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
+     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "2026 In Review: Faster Design, Harder To Trust"
+    },
+    {
+     "title": "The Top 6 Tech Policy Stories of 2026",
+     "link": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+     "pubDate": "Mon, 21 Dec 2026 16:00:02 +0000",
+     "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address i",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "The Top 6 Tech Policy Stories of 2026"
     }
    ]
   },
@@ -610,6 +610,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and a real Model Y threat",
+     "link": "https://electrek.co/2026/12/23/rivian-r2-with-point-to-point-autonomy-is-electreks-2026-vehicle-of-the-year-and-a-real-model-y-threat/",
+     "pubDate": "Wed, 23 Dec 2026 20:08:56 +0000",
+     "summary": "At Electrek, we’re always looking for the big step changes on the road to an all-electric future. In 2026, the biggest step changes came early in the year and then again late in 2026 — both from the same company. Rivian’s R2 is absolutely the best electric off-road SUV at a reasonable price, and at ",
+     "source": "Electrek",
+     "zh": "Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and a real Model Y threat"
+    },
+    {
      "title": "Tesla delivers its first Cybercab to a private customer",
      "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
      "pubDate": "Wed, 23 Dec 2026 19:27:01 +0000",
@@ -680,14 +688,6 @@ window.INDUSTRY_DATA = {
      "summary": "A Tesla Robotaxi was filmed driving at night with no rear left tire, grinding along on the bare wheel and throwing sparks down the street. The 17-second clip was posted on X today. It shows a black Model Y with the Robotaxi logo waiting at a light, then pulling away on three tires like nothing’s wro",
      "source": "Electrek",
      "zh": "Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly"
-    },
-    {
-     "title": "Kia has a hit on its hands with the PV5, and its electric van lineup is about to grow",
-     "link": "https://electrek.co/2026/12/23/kia-hit-pv5-electric-van-lineup-about-to-grow/",
-     "pubDate": "Wed, 23 Dec 2026 14:57:28 +0000",
-     "summary": "Kia’s first electric van is proving to be a bigger hit than the automaker expected. The PV5 has already topped 70,000 global sales, accounting for roughly one in every three electric vans sold in its class in Europe this year. And Kia is just getting started. more…",
-     "source": "Electrek",
-     "zh": "Kia has a hit on its hands with the PV5, and its electric van lineup is about to grow"
     },
     {
      "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
@@ -810,6 +810,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates",
+     "link": "https://oilprice.com/Energy/Energy-General/China-Eyes-Rare-Earth-Export-Ban-as-US-Chip-War-Escalates.html",
+     "pubDate": "Wed, 23 Dec 2026 14:00:00 -0600",
+     "summary": "Washington’s latest attempt to curb China’s semiconductor ambitions could backfire spectacularly, with Beijing considering sweeping new rare earth export restrictions that threaten to disrupt Western technology supply chains. Chinese officials are weighing several retaliatory measures, including a p",
+     "source": "OilPrice",
+     "zh": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates"
+    },
+    {
      "title": "China Makes New Inroads Into Central Asia’s Energy and Mining Sectors",
      "link": "https://oilprice.com/Energy/Energy-General/China-Makes-New-Inroads-Into-Central-Asias-Energy-and-Mining-Sectors.html",
      "pubDate": "Wed, 23 Dec 2026 13:00:00 -0600",
@@ -896,14 +904,6 @@ window.INDUSTRY_DATA = {
      "summary": "Crude oil inventories in the United States saw an increase of 800,000 barrels during the week ending December 18, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday. The increase brings commercial stockpiles to 423.3 million barrels, according to govern",
      "source": "OilPrice",
      "zh": "EIA Shows US Petroleum Inventories Resume Their Climb"
-    },
-    {
-     "title": "PJM Watchdog Wants Data Center Hookups Stopped Immediately",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/PJM-Watchdog-Wants-Data-Center-Hookups-Stopped-Immediately.html",
-     "pubDate": "Wed, 23 Dec 2026 10:30:00 -0600",
-     "summary": "The independent watchdog of PJM Interconnection is urging the biggest U.S. grid operator to stop interconnecting large data center loads when there is not capacity available to serve them reliably. The watchdog, Monitoring Analytics, appealed to PJM to stop hooking up data centers without enough ava",
-     "source": "OilPrice",
-     "zh": "PJM Watchdog Wants Data Center Hookups Stopped Immediately"
     },
     {
      "title": "PPL, Camus Energy partner on flexible interconnection for data centers",
@@ -1290,20 +1290,20 @@ window.INDUSTRY_DATA = {
      "zh": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission"
     },
     {
-     "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-     "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
-     "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
-     "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
-     "source": "Space.com",
-     "zh": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet"
-    },
-    {
      "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
      "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
      "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
      "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
      "source": "Space.com",
      "zh": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes"
+    },
+    {
+     "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
+     "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+     "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
+     "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
+     "source": "Space.com",
+     "zh": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet"
     },
     {
      "title": "Christmas in Low Earth Orbit",
@@ -1714,6 +1714,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+     "link": "https://gpumart.com/listings",
+     "pubDate": "Wed, 23 Dec 2026 19:34:22 +0000",
+     "summary": "Article URL: https://gpumart.com/listings Comments URL: https://news.ycombinator.com/item?id=51027798 Points: 9 # Comments: 9",
+     "source": "Hacker News",
+     "zh": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?"
+    },
+    {
      "title": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)",
      "link": "https://www.techmeme.com/261223/p29#a261223p29",
      "pubDate": "Wed, 23 Dec 2026 14:25:01 -0500",
@@ -1725,7 +1733,7 @@ window.INDUSTRY_DATA = {
      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
      "link": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
      "pubDate": "Wed, 23 Dec 2026 19:02:35 +0000",
-     "summary": "Article URL: https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/ Comments URL: https://news.ycombinator.com/item?id=51027369 Points: 38 # Comments: 13",
+     "summary": "Article URL: https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/ Comments URL: https://news.ycombinator.com/item?id=51027369 Points: 59 # Comments: 31",
      "source": "Hacker News",
      "zh": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked"
     },
@@ -1757,7 +1765,7 @@ window.INDUSTRY_DATA = {
      "title": "No human or AI has collected our security bounty yet",
      "link": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
      "pubDate": "Wed, 23 Dec 2026 18:20:05 +0000",
-     "summary": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 37 # Comments: 21",
+     "summary": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 45 # Comments: 27",
      "source": "Hacker News",
      "zh": "No human or AI has collected our security bounty yet"
     },
@@ -1773,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "What happened to SkyMall's IP addresses?",
      "link": "https://quin.fyi/posts/skymall.html",
      "pubDate": "Wed, 23 Dec 2026 17:58:39 +0000",
-     "summary": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 46 # Comments: 10",
+     "summary": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 50 # Comments: 12",
      "source": "Hacker News",
      "zh": "What happened to SkyMall's IP addresses?"
     },
@@ -1789,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
      "pubDate": "Wed, 23 Dec 2026 17:46:50 +0000",
-     "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 119 # Comments: 48",
+     "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 134 # Comments: 57",
      "source": "Hacker News",
      "zh": "Show HN: Tracking HN sentiment on AI labs and their models"
     },
@@ -1821,17 +1829,9 @@ window.INDUSTRY_DATA = {
      "title": "Inference Engineering for Decision Models",
      "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
      "pubDate": "Wed, 23 Dec 2026 17:15:15 +0000",
-     "summary": "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/ Comments URL: https://news.ycombinator.com/item?id=51025904 Points: 48 # Comments: 3",
+     "summary": "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/ Comments URL: https://news.ycombinator.com/item?id=51025904 Points: 55 # Comments: 5",
      "source": "Hacker News",
      "zh": "Inference Engineering for Decision Models"
-    },
-    {
-     "title": "Shellvetica",
-     "link": "https://eieio.games/shellvetica/",
-     "pubDate": "Wed, 23 Dec 2026 17:13:48 +0000",
-     "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 470 # Comments: 85",
-     "source": "Hacker News",
-     "zh": "Shellvetica"
     },
     {
      "title": "An Anthropic researcher describes a \"shadow company\" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)",
@@ -2210,6 +2210,38 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+     "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+     "pubDate": "Wed, 23 Dec 2026 20:04:52 GMT",
+     "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+     "source": "CNBC",
+     "zh": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation"
+    },
+    {
+     "title": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
+     "link": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
+     "pubDate": "Wed, 23 Dec 2026 19:51:00 GMT",
+     "summary": "Carvana, Airbnb and a little-known manufacturing marketplace are among favored internet picks.",
+     "source": "MarketWatch",
+     "zh": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks"
+    },
+    {
+     "title": "国内算力需求高增长 金融租赁机构大力布局算力设施",
+     "link": "https://stock.eastmoney.com/news/11215,202612243962675525.html",
+     "pubDate": "Thu, 24 Dec 2026 03:49:51 +0800",
+     "summary": "金融机构正在加速布局算力基础设施。近日，由深圳市委金融办、福田区政府主办的2026年度投融资金融顾问联区赋能对接活动暨算力网产融对接会在深圳举行，现场10个算力网项目与金融机构达成意向签约额 437.7亿元 ，覆盖智算中心建设、算力设备 租赁 采购等领域。 多家机构人士认为，算力需求仍处高景气区间，金融 租赁 正凭借“融物”优势加快布局算力基础设施，从资金提供者向设备组织者、风险分担者延伸，为算力网建设和新质生产力发展提供更稳定的中长期资金支持。 “随着国产算力大规模上量，头部互联网厂商资本开支明显加大。”一家头部金租公司 租赁 业务部门负责人韦江（化名）对证券时报记者表示。 他分析，未来三年",
+     "source": "东方财富股票",
+     "zh": "国内算力需求高增长 金融租赁机构大力布局算力设施"
+    },
+    {
+     "title": "Treasury sets rule for state-level stablecoin regulation under the GENIUS Act",
+     "link": "https://seekingalpha.com/news/4686450-treasury-sets-rule-for-state-level-stablecoin-regulation-under-the-genius-act?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 14:49:45 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Treasury sets rule for state-level stablecoin regulation under the GENIUS Act"
+    },
+    {
      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
      "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
      "pubDate": "Wed, 23 Dec 2026 19:49:30 GMT",
@@ -2218,12 +2250,28 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits"
     },
     {
+     "title": "The cheapest and priciest cybersecurity stocks of 2026 - Fiscal.ai",
+     "link": "https://seekingalpha.com/news/4686468-the-cheapest-and-priciest-cybersecurity-stocks-of-2026-fiscal-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 14:47:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "The cheapest and priciest cybersecurity stocks of 2026 - Fiscal.ai"
+    },
+    {
      "title": "SpaceX confirms restricting satellite communications used by Ukrainian military drones",
      "link": "https://seekingalpha.com/news/4686469-spacex-confirms-restricting-satellite-communications-used-by-ukrainian-military-drones?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 23 Dec 2026 14:41:44 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "SpaceX confirms restricting satellite communications used by Ukrainian military drones"
+    },
+    {
+     "title": "早知天下事|特朗普：出口管制法案或损害美国芯片产业；俄罗斯已启动激光武器量产；英国首相愿学习中国五年规划；黄仁勋制定应急接班方案",
+     "link": "https://finance.eastmoney.com/news/1354,202612243962684051.html",
+     "pubDate": "Thu, 24 Dec 2026 03:38:46 +0800",
+     "summary": "美国总统特朗普当地时间22日就《2026年出口管制现代化法案》表态称：该法案如果成为法律，可能损害美国芯片产业，“因为我们也在制造芯片”。 在被问及是否会签署该法案时，特朗普说：“走着瞧，我现在正在研究”。 特朗普同日在社交媒体发布长文，“我拿下了格陵兰岛，拿下了委内瑞拉，而且距离彻底解决伊朗问题也已经非常接近”： 1. 伊朗如今正在为生存而战，而我们根本没有与其交战，我们只是在那里“晃悠”，这场冲突中90%的时间我们都是这么做的； 2. 委内瑞拉行动全面胜利，战争成本已经通过收益收回了20倍； 3. 格陵兰岛，实际上，我们以零美元的价格就实现了收购。 特朗普在与到访的以色列总理埃森科特讨论伊",
+     "source": "东方财富股票",
+     "zh": "早知天下事|特朗普：出口管制法案或损害美国芯片产业；俄罗斯已启动激光武器量产；英国首相愿学习中国五年规划；黄仁勋制定应急接班方案"
     },
     {
      "title": "Blockbusters and surprise hits power box office comeback",
@@ -2266,28 +2314,20 @@ window.INDUSTRY_DATA = {
      "zh": "油轮等新船造价维持高位 船东溢价转售在建船舶"
     },
     {
+     "title": "Investors backed by powerful UAE royal divest from Trump crypto firm",
+     "link": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
+     "pubDate": "Wed, 23 Dec 2026 19:28:30 GMT",
+     "summary": "Abu Dhabi braces for greater scrutiny over deals with US president and his affiliates as Democrats circle",
+     "source": "Financial Times",
+     "zh": "Investors backed by powerful UAE royal divest from Trump crypto firm"
+    },
+    {
      "title": "泽连斯基称乌方将采取一切必要措施确保停火",
      "link": "https://finance.eastmoney.com/news/1351,202612243962683862.html",
      "pubDate": "Thu, 24 Dec 2026 03:27:22 +0800",
      "summary": "乌克兰总统泽连斯基当地时间23日表示，乌俄第一阶段停火预计于基辅时间当天23时开始实施。停火计划分为三个阶段，分别安排在岁末年初不同时间，每个阶段持续48小时，总计144小时。 泽连斯基表示，乌克兰准备采取一切必要措施确保停火。如果俄罗斯方面违反停火安排，乌方将采取对等回应。 泽连斯基还表示，乌方希望近期按照此前达成的安排推进新一轮战俘交换，目前相关准备工作正在进行。 俄国防部宣布岁末年初俄乌交火线停火3次 本月14日，俄罗斯国防部发布消息称，俄军联合部队集群司令部已下达指令，要求俄军在以下三个时段停止在整条交战接触线上的军事行动，并停止对乌克兰纵深地区实施打击： 莫斯科时间2026年12月2",
      "source": "东方财富股票",
      "zh": "泽连斯基称乌方将采取一切必要措施确保停火"
-    },
-    {
-     "title": "Porter & Company Porter Portfolio Index ETF declares $0.1727 dividend",
-     "link": "https://seekingalpha.com/news/4686465-porter-and-company-porter-portfolio-index-etf-declares-0_1727-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 14:17:33 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Porter & Company Porter Portfolio Index ETF declares $0.1727 dividend"
-    },
-    {
-     "title": "Porter & Company Property & Casualty Index ETF declares $0.1685 dividend",
-     "link": "https://seekingalpha.com/news/4686464-porter-and-company-property-and-casualty-index-etf-declares-0_1685-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 14:17:13 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Porter & Company Property & Casualty Index ETF declares $0.1685 dividend"
     },
     {
      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -2306,26 +2346,10 @@ window.INDUSTRY_DATA = {
      "zh": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著"
     },
     {
-     "title": "特朗普暗示倾向否决芯片管制法案：担心引发“严重贸易战”，“芯片市场在崩盘！”",
-     "link": "https://stock.eastmoney.com/news/1611,202612243962683294.html",
-     "pubDate": "Thu, 24 Dec 2026 03:13:31 +0800",
-     "summary": "美国国会两党一致通过的 AI芯片 出口管制法案，正遭遇来自特朗普的强烈质疑。 当地时间周三凌晨两点刚过，美国总统特朗普在发给《华尔街日报》的短信中警告， “芯片市场正在崩盘！”他表示，该法案一旦成为法律，将损害美国经济，并“很可能引发一场大规模贸易战，甚至带来更糟糕的后果”。 对于芯片出口管制的范围，特朗普明确表示： “我们应该只保护Blackwell和未来的顶级芯片。其他的全部卖出去。” 据彭博，特朗普在分别接受《华尔街日报》和Politico采访时的表态，释放出倾向于否决该法案的信号。不过，特朗普本人尚未明确表示是否会行使否决权。 而鉴于该法案在国会获得的压倒性支持，即便特朗普选择否决，也",
-     "source": "东方财富股票",
-     "zh": "特朗普暗示倾向否决芯片管制法案：担心引发“严重贸易战”，“芯片市场在崩盘！”"
-    },
-    {
-     "title": "GPT-Ada动画制作：水珠滑落的模拟细致到0.14毫米，创作者还能逐项精修细节",
-     "link": "https://stock.eastmoney.com/news/1768,202612243962680641.html",
-     "pubDate": "Thu, 24 Dec 2026 03:10:18 +0800",
-     "summary": "一滴水珠如何从叶片上脱落，一串气泡如何在水下升腾，如今都可以交给AI用代码推演，搭建出的三维场景还能逐项修改。OpenAI展示GPT-Ada动画创作能力，称希望依托该模型，让个人创作者和小团队也能完成过去力所不及的动画项目。 当地时间12月23日， OpenAI发文展示旗下模型GPT-Ada的动画创作能力。该模型生成的动画场景便于艺术家后续修改，灯光、镜头和角色动作等元素均可单独调整，既可以用对话提出要求，也可以亲手编辑。 12月21日，OpenAI宣布推出Voyager计划，让入选的企业和研究机构提前使用其尚未公开的AI模型，合作解决芯片设计、游戏开发等领域的难题。GPT-Ada是该计划的首",
-     "source": "东方财富股票",
-     "zh": "GPT-Ada动画制作：水珠滑落的模拟细致到0.14毫米，创作者还能逐项精修细节"
-    },
-    {
      "title": "美股三大指数集体上涨 Anthropic涨超10% 稀土板块上扬、国际油价回落",
      "link": "https://finance.eastmoney.com/news/1345,202612233962618755.html",
      "pubDate": "Thu, 24 Dec 2026 03:01:41 +0800",
-     "summary": "美东时间周三，美股三大指数集体上涨， 截至发稿， 道琼斯指数涨0.52%，标普500指数涨0.59%， 纳斯达克 综合 指数涨0.84%。 大型科技股多数上涨，截至发稿， Anthropic 涨10.01%，市值重回2万亿美元； SpaceX 涨4.48%， 英伟达 涨3.04%， 奈飞 涨2.22%， 苹果 涨0.38%。 美股 稀土 板块上扬，截至发稿，Critical Metals涨33.65%，USA Rare Earth涨21.47%，Energy Fuels涨12.89%，MP Materials涨9.18%，Ramaco Resources涨6.87%，TMC涨4.61%，Nio",
+     "summary": "美东时间周三，美股三大指数集体上涨， 截至发稿， 道琼斯指数涨0.47%，标普500指数涨0.57%， 纳斯达克 综合 指数涨0.84%。 大型科技股多数上涨，截至发稿， Anthropic 涨10.70%，市值重回2万亿美元； SpaceX 涨3.40%， 英伟达 涨3.49%， 奈飞 涨2.13%， 苹果 涨0.23%。 美股 稀土 板块上扬，截至发稿，Critical Metals涨36.90%，USA Rare Earth涨20.97%，Energy Fuels涨13.47%，MP Materials涨9.40%，Ramaco Resources涨8.88%，TMC涨5.34%，Nio",
      "source": "东方财富资讯",
      "zh": "美股三大指数集体上涨 Anthropic涨超10% 稀土板块上扬、国际油价回落"
     },
@@ -2370,14 +2394,6 @@ window.INDUSTRY_DATA = {
      "zh": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
     },
     {
-     "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-     "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
-     "pubDate": "Wed, 23 Dec 2026 18:16:00 GMT",
-     "summary": "Anthropic’s fiery rally puts a $2 trillion market cap back into view.",
-     "source": "MarketWatch",
-     "zh": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027"
-    },
-    {
      "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
      "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
      "pubDate": "Wed, 23 Dec 2026 17:54:37 GMT",
@@ -2386,20 +2402,28 @@ window.INDUSTRY_DATA = {
      "zh": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts"
     },
     {
-     "title": "US new home sales fall to four-year low",
-     "link": "https://www.ft.com/content/7524803d-93dc-415a-bceb-fb212f647abd?syn-25a6b1a6=1",
-     "pubDate": "Wed, 23 Dec 2026 17:53:36 GMT",
-     "summary": "Declining purchases are the latest sign that high mortgage rates are hitting the housing market",
-     "source": "Financial Times",
-     "zh": "US new home sales fall to four-year low"
-    },
-    {
      "title": "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
      "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
      "pubDate": "Wed, 23 Dec 2026 17:48:13 GMT",
      "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
      "source": "CNBC",
      "zh": "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand"
+    },
+    {
+     "title": "最新发票数据显示：全国省际贸易持续向好",
+     "link": "http://www.eeo.com.cn/2026/1224/1137574.shtml",
+     "pubDate": "Thu, 24 Dec 2026 01:26:30 +0800",
+     "summary": "12月23日，国家税务总局最新公布的发票数据显示，今年前11个月，全国统一大市场建设稳步推进，呈现三方面积极特点。 一是全国省际贸易持续向好。前11个月，全国省际贸易销售额占全部销售额的比重为41.4%，同比提高0.3个百分点。全国31个省份中，有17个省份的省际销售额同比正增长，增长面超五成。特别是重点地区的区域外销售额增长较快，前11个月，京津冀、长三角地区的区域外销售额增速分别快于这两个地区销售额总体增速...",
+     "source": "经济观察网",
+     "zh": "最新发票数据显示：全国省际贸易持续向好"
+    },
+    {
+     "title": "中国人民银行：11月末债券市场托管余额213.9万亿元",
+     "link": "http://www.eeo.com.cn/2026/1224/1137573.shtml",
+     "pubDate": "Thu, 24 Dec 2026 01:26:23 +0800",
+     "summary": "12月23日，中国人民银行发布2026年11月份金融市场运行情况。从货币市场运行情况来看，2026年11月份，同业拆借日均成交3152.7亿元，同比减少15.3%；银行间市场债券回购日均成交7.2万亿元，同比减少4.0%。2026年11月末，同业拆借未到期余额1.0万亿元，银行间市场债券回购未到期余额10.5万亿元。 2026年11月份，银行业存款类金融机构间利率债隔夜质押式回购（DR001）月加权平均利率为1.29%，环比上升1个基点；银行间市场隔夜...",
+     "source": "经济观察网",
+     "zh": "中国人民银行：11月末债券市场托管余额213.9万亿元"
     },
     {
      "title": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
@@ -2424,30 +2448,6 @@ window.INDUSTRY_DATA = {
      "summary": "美国房地产市场最后一个逆势反弹的指标也倒下了。面对居高不下的抵押贷款利率，建筑商赖以维持销量的降价促销策略正逐渐失效。 12月23日周三，美国人口普查局公布的数据显示， 美国11月新屋销售环比大跌11.1%，经季节性调整后年化总数降至56.2万户，创2022年9月以来最低水平，远低于市场预期的65万户，甚至低于彭博调查中全部42位经济学家的预期。 更令人担忧的是， 此前一度令市场振奋的10月新屋销售数据遭到大幅下修，环比增幅从14.2%骤降至2.8%。11月新屋销售同比暴跌25.8%，创2022年7月以来最大降幅。 随着销售急剧放缓，美国新屋库存去化周期已升至10.1个月，创2022年以来最高",
      "source": "华尔街见闻",
      "zh": "美国高按揭利率打压楼市：11月新屋销售环比大跌11.1%创四年新低，降价也卖不动了？"
-    },
-    {
-     "title": "美国11月核心PCE同比加速至3.4%，创三年新高！市场继续押注1月加息",
-     "link": "https://wallstreetcn.com/articles/3788773",
-     "pubDate": "Wed, 23 Dec 2026 23:33:40 +0800",
-     "summary": "美国通胀压力仍未消退。尽管整体PCE通胀略有放缓，但11月核心PCE同比涨幅仍超出预期，创2023年末以来新高，进一步加大美联储维持紧缩立场、最快于明年1月加息的压力。 12月23日，美国经济分析局公布的数据显示， 11月核心PCE物价指数同比上涨3.4%，高于市场预期的3.3%，也高于10月的3.3%，创2023年11月以来新高；环比上涨0.2%，符合预期，低于10月的0.3%。 11月整体PCE物价指数同比上涨3.8%，高于市场预期的3.7%，但低于经修正后10月的3.9%（此前公布为3.8%）；环比上涨0.1%，高于预期的0%，低于10月的0.3%。 消费方面，经通胀调整后的个人消费支出",
-     "source": "华尔街见闻",
-     "zh": "美国11月核心PCE同比加速至3.4%，创三年新高！市场继续押注1月加息"
-    },
-    {
-     "title": "美股年末掀起税损收割潮，英伟达、谷歌成主要减仓对象",
-     "link": "https://wallstreetcn.com/articles/3788772",
-     "pubDate": "Wed, 23 Dec 2026 23:05:07 +0800",
-     "summary": "美股年末回调正在催生一轮税务驱动的交易潮，投资者一边兑现亏损抵扣税款，一边借机调整此前过度集中的科技股持仓。 12月23日，据彭博报道， 随着美股近期持续走弱，越来越多投资者开始赶在12月31日前卖出账面浮亏的股票，以抵消今年已经实现的资本利得，降低2026年的应税收益。 这一策略被称为“税务亏损收割”（Tax-loss harvesting）。英伟达和谷歌母公司Alphabet等大型科技股成为主要减仓对象，自10月初以来，英伟达股价下跌近40%，Alphabet下跌15%。 这轮税损收割潮背后，是AI交易降温与年末税务筹划需求的叠加。标普500指数已较10月6日高点下跌6%，科技股过去三个月",
-     "source": "华尔街见闻",
-     "zh": "美股年末掀起税损收割潮，英伟达、谷歌成主要减仓对象"
-    },
-    {
-     "title": "Republicans are losing faith in the economy under Trump, surveys show",
-     "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
-     "pubDate": "Wed, 23 Dec 2026 15:03:18 GMT",
-     "summary": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
-     "source": "CNBC",
-     "zh": "Republicans are losing faith in the economy under Trump, surveys show"
     }
    ]
   },

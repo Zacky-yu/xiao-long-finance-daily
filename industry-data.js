@@ -2386,14 +2386,6 @@ window.INDUSTRY_DATA = {
      "zh": "美国11月核心PCE同比升至3.4%，创2023年末以来新高！市场继续押注1月加息"
     },
     {
-     "title": "美国11月核心PCE价格指数环比增长0.2% 符合市场预期",
-     "link": "https://finance.eastmoney.com/news/1345,202612233962551176.html",
-     "pubDate": "Wed, 23 Dec 2026 21:30:07 +0800",
-     "summary": "美国11月个人消费支出核心价格指数（ PCE） 环比增长0.2%，预估为0.2%，前值为0.3%。美国11月PCE价格指数环比上涨0.1%，预期为持平。 美国11月PCE价格指数同比上涨3.8%，预期上涨3.7%；核心PCE价格指数同比上涨3.4%，预期上涨3.3%。 美国经济分析局（BEA）公布的第三季度GDP第三次估算显示，美国实际GDP按年化季率计算增长4.3%，与第二次估算持平。第三季度名义GDP增长6.3%，实际私人国内最终销售增长5.5%，实际国内总收入（GDI）增长4.6%。第三季度PCE价格指数增长2.2%，核心PCE价格指数增长2.6%，均较此前估算上修0.1个百分点。 美国",
-     "source": "东方财富资讯",
-     "zh": "美国11月核心PCE价格指数环比增长0.2% 符合市场预期"
-    },
-    {
      "title": "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
      "link": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
      "pubDate": "Wed, 23 Dec 2026 13:30:00 GMT",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/24 01:32:26",
+ "generated_at": "2026/12/24 01:41:15",
  "recent_days": 7,
  "industries": [
   {
@@ -809,6 +809,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Germany's Chemical Industry Braces for a Tougher 2027",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Germanys-Chemical-Industry-Braces-for-a-Tougher-2027.html",
+     "pubDate": "Wed, 23 Dec 2026 11:30:00 -0600",
+     "summary": "Following a brief reprieve earlier this year, Germany’s chemicals industry expects a more difficult 2027 amid high energy and raw material costs, which are expected to expose the structural weakness of Europe’s chemicals sector. The business climate in Germany’s chemical industry improved slightly i",
+     "source": "OilPrice",
+     "zh": "Germany's Chemical Industry Braces for a Tougher 2027"
+    },
+    {
      "title": "EIA Shows US Petroleum Inventories Resume Their Climb",
      "link": "https://oilprice.com/Energy/Crude-Oil/EIA-Shows-US-Petroleum-Inventories-Resume-Their-Climb.html",
      "pubDate": "Wed, 23 Dec 2026 11:05:00 -0600",
@@ -879,14 +887,6 @@
      "summary": "Antonio Cammisecra, president and CEO of developer ContourGlobal, takes part in our annual Q&A series.",
      "source": "Energy Storage News",
      "zh": "Year in Review: IPP ContourGlobal on ‘solar after sunset’ and why Europe needs a better tolling and PPA culture"
-    },
-    {
-     "title": "Iran's Oil Blockade Could Reignite the War, DBS Warns",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html",
-     "pubDate": "Wed, 23 Dec 2026 08:00:00 -0600",
-     "summary": "The current stalemate of “no peace, no war” in the Middle East could escalate if Iran’s oil exports continue to be severely restricted due to the U.S. blockade, according to DBS. Iran has been sneaking oil through unofficial channels not needing the Strait of Hormuz, bypassing the U.S. blockade in t",
-     "source": "OilPrice",
-     "zh": "Iran's Oil Blockade Could Reignite the War, DBS Warns"
     },
     {
      "title": "The PV Review, 2026: US solar manufacturing moves upstream",
@@ -2209,52 +2209,100 @@
    "total": 13,
    "items": [
     {
-     "title": "TrueShares Structured Outcome (June) ETF declares $0.8263 dividend",
-     "link": "https://seekingalpha.com/news/4686367-trueshares-structured-outcome-june-etf-declares-0_8263-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 12:29:16 -0500",
+     "title": "TrueShares Quarterly Bear Hedge ETF declares $1.7096 dividend",
+     "link": "https://seekingalpha.com/news/4686373-trueshares-quarterly-bear-hedge-etf-declares-1_7096-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 12:33:04 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "TrueShares Structured Outcome (June) ETF declares $0.8263 dividend"
+     "zh": "TrueShares Quarterly Bear Hedge ETF declares $1.7096 dividend"
     },
     {
-     "title": "TrueShares Structured Outcome (June) ETF declares a $0.006 dividend",
-     "link": "https://seekingalpha.com/news/4686366-trueshares-structured-outcome-june-etf-declares-0_006-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 12:28:29 -0500",
+     "title": "TrueShares Structured Outcome (October) ETF declares $1.2764 dividend",
+     "link": "https://seekingalpha.com/news/4686371-trueshares-structured-outcome-october-etf-declares-1_2764-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 12:32:17 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "TrueShares Structured Outcome (June) ETF declares a $0.006 dividend"
+     "zh": "TrueShares Structured Outcome (October) ETF declares $1.2764 dividend"
     },
     {
-     "title": "TrueShares Structured Outcome (July) ETF declares $1.0411 dividend",
-     "link": "https://seekingalpha.com/news/4686364-trueshares-structured-outcome-july-etf-declares-1_0411-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 12:25:56 -0500",
+     "title": "TrueShares Structured Outcome (November) ETF declares $1.0796 dividend",
+     "link": "https://seekingalpha.com/news/4686370-trueshares-structured-outcome-november-etf-declares-1_0796-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 12:31:34 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "TrueShares Structured Outcome (July) ETF declares $1.0411 dividend"
+     "zh": "TrueShares Structured Outcome (November) ETF declares $1.0796 dividend"
     },
     {
-     "title": "TrueShares Structured Outcome (July) ETF declares $0.8971 dividend",
-     "link": "https://seekingalpha.com/news/4686363-trueshares-structured-outcome-july-etf-declares-0_8971-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 12:25:16 -0500",
+     "title": "Chip stocks under pressure as export curbs weigh on equipment makers",
+     "link": "https://seekingalpha.com/news/4686378-chip-stocks-fall-as-export-curbs-weigh-on-equipment-makers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 12:31:12 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "TrueShares Structured Outcome (July) ETF declares $0.8971 dividend"
+     "zh": "Chip stocks under pressure as export curbs weigh on equipment makers"
     },
     {
-     "title": "ProShares Inflation Expectations ETF declares quarterly distribution of $\t0.432747",
-     "link": "https://seekingalpha.com/news/4686383-proshares-inflation-expectations-etf-declares-quarterly-distribution-of-0432747?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 12:24:17 -0500",
+     "title": "TrueShares Structured Outcome (May) ETF declares $0.7774 dividend",
+     "link": "https://seekingalpha.com/news/4686369-trueshares-structured-outcome-may-etf-declares-0_7774-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 12:31:04 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "ProShares Inflation Expectations ETF declares quarterly distribution of $\t0.432747"
+     "zh": "TrueShares Structured Outcome (May) ETF declares $0.7774 dividend"
     },
     {
-     "title": "ProShares Global Listed Private Equity ETF declares quarterly distribution of $1.3007",
-     "link": "https://seekingalpha.com/news/4686382-proshares-global-listed-private-equity-etf-declares-quarterly-distribution-of-13007?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 12:23:30 -0500",
+     "title": "以军称空袭黎巴嫩真主党武器生产设施",
+     "link": "https://finance.eastmoney.com/news/11790,202612243962672735.html",
+     "pubDate": "Thu, 24 Dec 2026 01:30:52 +0800",
+     "summary": "以色列国防军当地时间23日发表声明称，以色列空军根据情报，对位于黎巴嫩贝卡谷地坚塔地区的一处黎巴嫩真主党军事设施内的部分目标实施了空袭。以军称，该设施此前曾被用于生产导弹。以军曾多次对该设施实施打击。 对此，黎巴嫩真主党方面暂无回应。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "以军称空袭黎巴嫩真主党武器生产设施"
+    },
+    {
+     "title": "经参思享汇·年终智见 | 粤开证券首席经济学家罗志恒：提高财政资金使用效率 把钱花在刀刃上",
+     "link": "https://finance.eastmoney.com/news/11383,202612243962674181.html",
+     "pubDate": "Thu, 24 Dec 2026 01:30:28 +0800",
+     "summary": "近日召开的中央经济工作会议提出，实施更加积极有效的财政政策，优化财政支出结构，提高资金使用效益，同时“把实施扩大内需战略和就业优先战略摆在突出位置”。 财政政策基调缘何调整？资金如何更多投向人、投向消费？扩大内需与就业优先又该如何贯通起来？围绕这些问题，粤开证券首席经济学家罗志恒日前在接受《经济参考报》记者专访时表示，当前积极财政政策的重要着力点，是把扩大内需和就业优先贯通起来，推动增量资金更多投向人、投向消费。 罗志恒认为，新一年财政政策“ 更加积极有效 ”，意味着既要保持必要支持力度、更要注重实际效果，是紧平衡形势下提高资金使用效率的必然要求。数据印证了必要性。2026年1月至11月，全国",
+     "source": "东方财富股票",
+     "zh": "经参思享汇·年终智见 | 粤开证券首席经济学家罗志恒：提高财政资金使用效率 把钱花在刀刃上"
+    },
+    {
+     "title": "解码中央经济工作会议 加速构建房地产发展新模式 供需协同发力稳市场",
+     "link": "https://finance.eastmoney.com/news/11261,202612243962672956.html",
+     "pubDate": "Thu, 24 Dec 2026 01:30:28 +0800",
+     "summary": "2026年中央经济工作会议提出“要坚定不移控增量、分类施策去库存”“推动 房地产 发展新模式基础制度平稳落地”等具体部署。业内专家表示，随着行业转型深化、供需两端政策协同发力，2027年 房地产 市场有望逐步筑底企稳，为经济转型提供坚实支撑。 中央财办有关负责人介绍，今年前11个月，我国新房和二手房交易总量与去年同期基本持平。近几个月来，一线城市房价环比上涨，二三线城市环比降幅总体收窄，但不同城市间分化比较明显。同时，二手房交易占比持续超过新房成为今年 房地产 市场最突出特点，市场正转向存量交易为主阶段。 “构建房地产发展新模式是推动经济转型发展的重要举措。要推动项目公司制、主办 银行 制、现",
+     "source": "东方财富股票",
+     "zh": "解码中央经济工作会议 加速构建房地产发展新模式 供需协同发力稳市场"
+    },
+    {
+     "title": "TrueShares Structured Outcome (March) ETF declares $0.7714 dividend",
+     "link": "https://seekingalpha.com/news/4686368-trueshares-structured-outcome-march-etf-declares-0_7714-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 12:30:25 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "ProShares Global Listed Private Equity ETF declares quarterly distribution of $1.3007"
+     "zh": "TrueShares Structured Outcome (March) ETF declares $0.7714 dividend"
+    },
+    {
+     "title": "何小鹏：中国汽车工业有能力定义下一代汽车",
+     "link": "https://finance.eastmoney.com/news/11231,202612243962672639.html",
+     "pubDate": "Thu, 24 Dec 2026 01:30:16 +0800",
+     "summary": "不久前， 小鹏集团 公布11月交付数据：单月交付60041辆，同比增长63%，环比增长20%， 首次突破6万辆 ，连续第二个月刷新单月交付纪录。截至11月底， 小鹏集团 全球累计交付突破140万辆。 在持续刷新 汽车 交付数据的同时，今年4月1日，公司中文名称由“小鹏 汽车 有限公司”变更为“ 小鹏集团 ”，明确 “ 物理AI ＋全球化” 两大方向。在今年的广州车展上，小鹏集团再次将展台概念主题定为“ 物理AI 科技馆”，15辆展车、8台IRON人形 机器人 同台亮相。 “一家刚刚刷新交付纪录的车企，为什么持续把资源投向芯片、大模型、 机器人 、飞行 汽车 ？”针对这个问题，小鹏集团董事长、C",
+     "source": "东方财富股票",
+     "zh": "何小鹏：中国汽车工业有能力定义下一代汽车"
+    },
+    {
+     "title": "换电生态圈扩容 成本逻辑改写技术选择",
+     "link": "https://finance.eastmoney.com/news/11219,202612243962672461.html",
+     "pubDate": "Thu, 24 Dec 2026 01:30:16 +0800",
+     "summary": "一块动力 电池 ，应该随车一次性买断，还是拆出来按月租用、在车与站之间流转？2026年以来，随着换电合作名单持续拉长，这个问题正从技术路线选择，变成一笔需要车企、 电池 企业、运营方和消费者共同计算的成本账。 记者梳理发现，推动这轮扩容的已不只是“换得更快”，更是成本链条的重构，而这种重构正在改变企业的技术路线选择和消费者的购车账本。 换电合作加速扩围 车企从“单打独斗”走向“抱团建网” 换电赛道最直观的变化，是参与主体正在加速扩展到整车、 电池 、能源运营等多方。 北汽 新能源 董事长刘观桥日前表示，明年极狐全系将推出换电版本。他介绍，截至9月底，北汽 新能源 与 宁德时代 合作已建成 超2",
+     "source": "东方财富股票",
+     "zh": "换电生态圈扩容 成本逻辑改写技术选择"
+    },
+    {
+     "title": "兆驰半导体：在红海里“长”出“芯”市场",
+     "link": "https://finance.eastmoney.com/news/1355,202612243962673529.html",
+     "pubDate": "Thu, 24 Dec 2026 01:30:10 +0800",
+     "summary": "在南昌高新区江西兆驰 半导体 有限公司（以下简称“兆驰 半导体 ”）的外延车间，一片片泛着乳白色的 蓝宝石 衬底被送入金属有机物化学气相沉积（MOCVD）设备。反应腔内，三甲基镓等金属有机源与氨气在高温下分解、反应，镓原子与氮原子在衬底表面逐层“落位”，外延生长出 氮化镓 基薄膜——其中 氮化镓 的多量子阱结构，正是决定芯片发光效率与颜色的核心。 记者了解到，这片“长”出来的外延片随后进入芯片车间，经光刻、刻蚀、镀膜、减薄、划片等工序，一片4英寸晶圆可切出数万颗微小芯片，最终应用于Mini LED 电视背光、车载照明和影院大屏等场景。而兆驰 半导体 在南昌高新区建成大规模采用PSS（图形化 蓝",
+     "source": "东方财富股票",
+     "zh": "兆驰半导体：在红海里“长”出“芯”市场"
     },
     {
      "title": "‘Jarring’ new forecast shows Social Security’s insolvency arriving even earlier in 2032, with deeper cuts",
@@ -2265,14 +2313,6 @@
      "zh": "‘Jarring’ new forecast shows Social Security’s insolvency arriving even earlier in 2032, with deeper cuts"
     },
     {
-     "title": "加拿大公共雇员工会(CUPE)消息：加拿大北方航空乘务员批准新合同 首年平均工资涨幅达30%",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962670444.html",
-     "pubDate": "Thu, 24 Dec 2026 01:15:34 +0800",
-     "summary": "加拿大公共雇员工会(CUPE)消息，加拿大北方航空乘务员批准新合同，首年平均工资涨幅达30%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "加拿大公共雇员工会(CUPE)消息：加拿大北方航空乘务员批准新合同 首年平均工资涨幅达30%"
-    },
-    {
      "title": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
      "link": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
      "pubDate": "Wed, 23 Dec 2026 17:12:00 GMT",
@@ -2281,52 +2321,12 @@
      "zh": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’"
     },
     {
-     "title": "克里姆林宫发言人佩斯科夫：俄罗斯希望前往阿勒颇的人道主义车队能在新年前派出",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962670273.html",
-     "pubDate": "Thu, 24 Dec 2026 01:10:51 +0800",
-     "summary": "克里姆林宫发言人佩斯科夫：俄罗斯希望前往阿勒颇的人道主义车队能在新年前派出。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "克里姆林宫发言人佩斯科夫：俄罗斯希望前往阿勒颇的人道主义车队能在新年前派出"
-    },
-    {
      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
      "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
      "pubDate": "Wed, 23 Dec 2026 17:10:38 GMT",
      "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
      "source": "CNBC",
      "zh": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia"
-    },
-    {
-     "title": "乌克兰国家紧急情况局：扎波罗热发生无人机袭击，造成9人受伤，其中包括一名儿童",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962670933.html",
-     "pubDate": "Thu, 24 Dec 2026 01:09:47 +0800",
-     "summary": "乌克兰国家紧急情况局：扎波罗热发生 无人机 袭击，造成9人受伤，其中包括一名儿童。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "乌克兰国家紧急情况局：扎波罗热发生无人机袭击，造成9人受伤，其中包括一名儿童"
-    },
-    {
-     "title": "据以色列媒体：以色列总理埃森科特结束美国访问后，国家安全内阁会议将于明日召开",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962668264.html",
-     "pubDate": "Thu, 24 Dec 2026 01:08:51 +0800",
-     "summary": "据以色列媒体：以色列总理埃森科特结束美国访问后，国家安全内阁会议将于明日召开。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "据以色列媒体：以色列总理埃森科特结束美国访问后，国家安全内阁会议将于明日召开"
-    },
-    {
-     "title": "克里姆林宫发言人佩斯科夫：俄罗斯将遵守与乌克兰达成的圣诞和新年停火协议",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962668095.html",
-     "pubDate": "Thu, 24 Dec 2026 01:08:51 +0800",
-     "summary": "克里姆林宫发言人佩斯科夫：俄罗斯将遵守与乌克兰达成的圣诞和新年停火协议。但若乌克兰协议，俄罗斯将立即作出回应。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "克里姆林宫发言人佩斯科夫：俄罗斯将遵守与乌克兰达成的圣诞和新年停火协议"
-    },
-    {
-     "title": "克里姆林宫发言人佩斯科夫：俄罗斯预计美国谈判代表不会在今年年底前抵达莫斯科",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962667931.html",
-     "pubDate": "Thu, 24 Dec 2026 01:08:51 +0800",
-     "summary": "克里姆林宫发言人佩斯科夫：俄罗斯预计美国谈判代表不会在今年年底前抵达莫斯科。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "克里姆林宫发言人佩斯科夫：俄罗斯预计美国谈判代表不会在今年年底前抵达莫斯科"
     },
     {
      "title": "美股三大指数震荡上涨 Anthropic涨超9% 稀土板块上扬、国际油价回落",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/24 03:12:07",
+ "generated_at": "2026/12/24 03:32:16",
  "recent_days": 7,
  "industries": [
   {
@@ -305,14 +305,6 @@
      "zh": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience"
     },
     {
-     "title": "Coal Use Rising",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/markets/coal-use-rising-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 14:22:59 +0000",
-     "summary": "Coal consumption will rise globally in 2026 despite earlier projections to the contrary, says the International Energy Agency Coal 2026 report. At the end of 2025, the IEA had still […] The post Coal Use Rising appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Coal Use Rising"
-    },
-    {
      "title": "Building a SystemVerilog Simulator within an IDE",
      "link": "https://semiwiki.com/eda/amiq-eda/377762-building-a-systemverilog-simulator-within-an-ide/",
      "pubDate": "Wed, 23 Dec 2026 14:00:06 +0000",
@@ -409,46 +401,6 @@
      "zh": "US intelligence agencies share economic intelligence with OpenAI, Anthropic"
     },
     {
-     "title": "Italy doubtful on backing EU-subsidised datacentre",
-     "link": "https://www.electronicsweekly.com/news/business/italy-doubtful-on-backing-eu-subsidised-datacentre-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 06:14:07 +0000",
-     "summary": "The future of an EU-subsidised datacentre in Italy is looking problematic as potential investors question whether it will generate adequate returns. Last July the EU asked for tenders by 31 […] The post Italy doubtful on backing EU-subsidised datacentre appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Italy doubtful on backing EU-subsidised datacentre"
-    },
-    {
-     "title": "Infineon secures 200mm SiC supply",
-     "link": "https://www.electronicsweekly.com/news/business/infineon-secures-200mm-sic-supply-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 06:09:11 +0000",
-     "summary": "Infineon and Resonac Corporation have signed a new multi-year supply agreement for 200mm SiC epitaxial materials, supporting Infineon’s transition to 200mm SiC manufacturing. “Silicon carbide is a key technology for […] The post Infineon secures 200mm SiC supply appeared first on Electronics Weekly ",
-     "source": "Electronics Weekly",
-     "zh": "Infineon secures 200mm SiC supply"
-    },
-    {
-     "title": "Japanese satellite to monitor killer satellites",
-     "link": "https://www.electronicsweekly.com/news/business/japan-to-monitor-killer-satellites-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 06:08:35 +0000",
-     "summary": "Japan is to take on the task of keeping an eye on Chinese and Russian killer satellites. Next February, Japan intends to launch a “space domain awareness satellite“ for surveillance […] The post Japanese satellite to monitor killer satellites appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Japanese satellite to monitor killer satellites"
-    },
-    {
-     "title": "Accelerated transition to PQC",
-     "link": "https://www.electronicsweekly.com/news/business/accelerated-transition-to-pqc-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 06:04:04 +0000",
-     "summary": "AI advances have prompted cybersecurity authorities such as the UK’s National Cyber Security Centre (NCSC), the US National Institute of Standards and Technology (NIST) and Germany’s Federal Office for Information […] The post Accelerated transition to PQC appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Accelerated transition to PQC"
-    },
-    {
-     "title": "Upgraded PQC certification for Marvell module",
-     "link": "https://www.electronicsweekly.com/news/business/upgraded-pqc-certification-for-marvell-module-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 06:02:09 +0000",
-     "summary": "The Marvell LiquidSecurity 2 (LS2) hardware security module (HSM) has been certified by the US National Institute of Standards and Technology (NIST) for two post-quantum cryptography (PQC) algorithms through its […] The post Upgraded PQC certification for Marvell module appeared first on Electronics",
-     "source": "Electronics Weekly",
-     "zh": "Upgraded PQC certification for Marvell module"
-    },
-    {
      "title": "Four Giants and a Wedding",
      "link": "https://www.eetimes.com/four-giants-and-a-wedding/",
      "pubDate": "Wed, 23 Dec 2026 01:00:00 +0000",
@@ -495,6 +447,54 @@
      "summary": "Explore how Wolfspeed’s silicon carbide innovations aim to boost AI data centers and grid infrastructure efficiency—watch the discussion. The post Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure"
+    },
+    {
+     "title": "yieldWerx IQ Reengineering Semiconductor Yield Intelligence for the Multi-Die Era",
+     "link": "https://semiwiki.com/eda/yieldwerx/377650-yieldwerx-iq-reengineering-semiconductor-yield-intelligence-for-the-multi-die-era/",
+     "pubDate": "Tue, 22 Dec 2026 18:00:38 +0000",
+     "summary": "The semiconductor industry is undergoing one of its most significant architectural transformations in decades. As conventional transistor scaling becomes increasingly expensive and technically challenging, manufacturers are embracing chiplets, heterogeneous integration, advanced packaging, co-packag",
+     "source": "SemiWiki",
+     "zh": "yieldWerx IQ Reengineering Semiconductor Yield Intelligence for the Multi-Die Era"
+    },
+    {
+     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
+     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
+     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
+     "source": "Semiconductor Today",
+     "zh": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps"
+    },
+    {
+     "title": "Innoscience and Uniontec Intelligent target $138bn humanoid robotics market with GaN technology",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/innoscience-221226.shtml",
+     "pubDate": "Tue, 22 Dec 2026 13:13:46 GMT",
+     "summary": "China-based Innoscience (Suzhou) Technology Holding Co Ltd (which manufactures GaN-on-silicon power chips on 8” silicon wafers) is collaborating with Uniontec Intelligent on the Dexa Cyclo cycloidal joint module series, which integrates power electronics, mechanical components and control into a sin",
+     "source": "Semiconductor Today",
+     "zh": "Innoscience and Uniontec Intelligent target $138bn humanoid robotics market with GaN technology"
+    },
+    {
+     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
+     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
+     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
+    },
+    {
+     "title": "2026 In Review: Faster Design, Harder To Trust",
+     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
+     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
+     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "2026 In Review: Faster Design, Harder To Trust"
+    },
+    {
+     "title": "The Top 6 Tech Policy Stories of 2026",
+     "link": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+     "pubDate": "Mon, 21 Dec 2026 16:00:02 +0000",
+     "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address i",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "The Top 6 Tech Policy Stories of 2026"
     }
    ]
   },
@@ -608,6 +608,14 @@
    "accent": "#fb7185",
    "total": 5,
    "items": [
+    {
+     "title": "Tesla delivers its first Cybercab to a private customer",
+     "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+     "pubDate": "Wed, 23 Dec 2026 19:27:01 +0000",
+     "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+     "source": "TechCrunch Transport",
+     "zh": "Tesla delivers its first Cybercab to a private customer"
+    },
     {
      "title": "Geely Shipped Its First Batch Of Electric Crossovers To Canada",
      "link": "https://insideevs.com/news/819961/geely-e5-canada-import-boat/",
@@ -791,14 +799,6 @@
      "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
      "source": "TechCrunch Transport",
      "zh": "Tesla Cybercab crash in Texas comes amid robotaxi expansion"
-    },
-    {
-     "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-     "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
-     "pubDate": "Thu, 17 Dec 2026 21:03:48 +0000",
-     "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
-     "source": "TechCrunch Transport",
-     "zh": "VW spinoff Scout Motors will build an off-road Audi for the US market"
     }
    ]
   },
@@ -1713,12 +1713,28 @@
    "total": 18,
    "items": [
     {
-     "title": "Europe's BepiColombo spacecraft finds another obstacle on rocky ride to Mercury",
+     "title": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)",
+     "link": "https://www.techmeme.com/261223/p29#a261223p29",
+     "pubDate": "Wed, 23 Dec 2026 14:25:01 -0500",
+     "summary": "Meir Orbach / CTech : Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M &nbsp; &mdash;&nbsp; The cybersecurity giant confirmed its agreement to acquire the Israeli company, whose AI agents ",
+     "source": "Techmeme",
+     "zh": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)"
+    },
+    {
+     "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+     "link": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+     "pubDate": "Wed, 23 Dec 2026 19:02:35 +0000",
+     "summary": "Article URL: https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/ Comments URL: https://news.ycombinator.com/item?id=51027369 Points: 16 # Comments: 4",
+     "source": "Hacker News",
+     "zh": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked"
+    },
+    {
+     "title": "One of the most intricate planetary missions ever stung by its own complexity",
      "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
      "pubDate": "Wed, 23 Dec 2026 19:00:10 +0000",
      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
      "source": "Ars Technica",
-     "zh": "Europe's BepiColombo spacecraft finds another obstacle on rocky ride to Mercury"
+     "zh": "One of the most intricate planetary missions ever stung by its own complexity"
     },
     {
      "title": "Sources: DAZN, valued at £16B in August, is exploring options including a sale, a merger, or an IPO; source: DAZN and Disney are in commercial partnership talks (Reuters)",
@@ -1740,7 +1756,7 @@
      "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
      "link": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
      "pubDate": "Wed, 23 Dec 2026 18:20:05 +0000",
-     "summary": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 14 # Comments: 0",
+     "summary": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 31 # Comments: 17",
      "source": "Hacker News",
      "zh": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet"
     },
@@ -1753,12 +1769,12 @@
      "zh": "Palo Alto Networks to acquire Terra Security to tackle AI security threats"
     },
     {
-     "title": "What the hell happened to SkyMall's IP addresses?",
+     "title": "What happened to SkyMall's IP addresses?",
      "link": "https://quin.fyi/posts/skymall.html",
      "pubDate": "Wed, 23 Dec 2026 17:58:39 +0000",
-     "summary": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 24 # Comments: 1",
+     "summary": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 39 # Comments: 5",
      "source": "Hacker News",
-     "zh": "What the hell happened to SkyMall's IP addresses?"
+     "zh": "What happened to SkyMall's IP addresses?"
     },
     {
      "title": "Hundreds of papers include randomly generated data",
@@ -1772,7 +1788,7 @@
      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
      "pubDate": "Wed, 23 Dec 2026 17:46:50 +0000",
-     "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 52 # Comments: 16",
+     "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 97 # Comments: 43",
      "source": "Hacker News",
      "zh": "Show HN: Tracking HN sentiment on AI labs and their models"
     },
@@ -1804,7 +1820,7 @@
      "title": "Inference Engineering for Decision Models",
      "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
      "pubDate": "Wed, 23 Dec 2026 17:15:15 +0000",
-     "summary": "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/ Comments URL: https://news.ycombinator.com/item?id=51025904 Points: 30 # Comments: 0",
+     "summary": "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/ Comments URL: https://news.ycombinator.com/item?id=51025904 Points: 44 # Comments: 3",
      "source": "Hacker News",
      "zh": "Inference Engineering for Decision Models"
     },
@@ -1812,7 +1828,7 @@
      "title": "Shellvetica",
      "link": "https://eieio.games/shellvetica/",
      "pubDate": "Wed, 23 Dec 2026 17:13:48 +0000",
-     "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 330 # Comments: 71",
+     "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 422 # Comments: 79",
      "source": "Hacker News",
      "zh": "Shellvetica"
     },
@@ -1839,14 +1855,6 @@
      "summary": "本文来自微信公众号： 旧叔笔谈 ，作者：旧叔 随着俞浩在朋友圈写下深刻反思，并且京东当天宣布注资追觅、当晚又在平台挂出低至半价的追觅产品年终清仓，关于“宇宙浩”的故事已经告一段落。 就在半年前，追觅还曾按700亿元的估值四下融资找钱。此时此刻，它却不得不低头求援京东，且要先卖掉扫地机和洗地机，才能换回复产的钱。 俞浩为什么低头？京东又为什么选择先接下追觅库存？这些问题在结果面前，已经显得没那么重要。 重要的是，追觅似乎又活了。而在真正被盘活之前，它仍有更重要的问题需要去解决。 反思写在清仓那晚 22日晚，俞浩写下反思朋友圈，这段反思不长，也不再像过去种种惊人言论那般震天动地。 在感谢完刘强东和",
      "source": "虎嗅",
      "zh": "追觅缺的不是反思，是把存货变成现金"
-    },
-    {
-     "title": "OSS Scanner: Early results and updates",
-     "link": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-     "pubDate": "Wed, 23 Dec 2026 16:41:44 +0000",
-     "summary": "Article URL: https://www.anthropic.com/research/oss-scanner-dec-2026 Comments URL: https://news.ycombinator.com/item?id=51025439 Points: 35 # Comments: 18",
-     "source": "Hacker News",
-     "zh": "OSS Scanner: Early results and updates"
     },
     {
      "title": "METR&apos;s alignment assessment shows Model 7 is strong at no-CoT reasoning and Anthropic walked back key claims about how it detects and mitigates misalignment (Buck Shlegeris/Redwood Research)",
@@ -1943,14 +1951,6 @@
      "summary": "IT之家 12 月 23 日消息，索尼 PS5 主机越狱迎来最新进展。据 Videocardz 今日报道，开发者 BreadJS、Ascend 和 GK1899 发布了一款名为 ElNino 的 WebKit 漏洞利用工具，支持 PS5 固件 14.00、14.10、14.22 和 14.23。 演示视频显示，其越狱过程最快约 20 秒即可完成，并能开启系统调试功能、运行 ELF 格式的自制程序。 值得一提的是，虽然 ElNino 支持较新的固件，但目前这套方案尚未实现完整的 Kstuff 和 FPKG 支持。开发者已将项目代码公开在 GitHub 仓库 。 ElNino 基于 PS5 内置浏",
      "source": "IT之家",
      "zh": "索尼 PS5 越狱攻至 14.23 固件：最快 20 秒完成破解，lNino 已开源"
-    },
-    {
-     "title": "微信鸿蒙版 App 获 8.0.25.32 邀测升级，观看竖屏视频阔直板设备支持沉浸显示",
-     "link": "https://www.ithome.com/1/046/603.htm",
-     "pubDate": "Wed, 23 Dec 2026 15:52:44 GMT",
-     "summary": "IT之家 12 月 23 日消息，微信鸿蒙版 App 在华为应用市场（App Gallery）发布了 8.0.25.32 (8395040) 版本邀测升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/12/23-2027/1/22。 和往常一样，本次更新的说明依旧为“修复了一些已知问题”。据博主 @伤心萨摩耶、MeoW 整理，8.0.25 版本的微信新增了如下特性： 1.设置＞朋友权限新增「仅聊天」入口，可管理仅聊天的朋友； 2.聊天支持爱心互碰、炸便便等表情互动（需两人分开发送完成互动）； 3.转发内容选择聊天后新增支持点击聊天头像查看好友资料或群聊成员，支持点击聊天名称查看聊",
-     "source": "IT之家",
-     "zh": "微信鸿蒙版 App 获 8.0.25.32 邀测升级，观看竖屏视频阔直板设备支持沉浸显示"
     }
    ]
   },
@@ -1960,6 +1960,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more",
+     "link": "https://9to5google.com/2026/12/23/lawnchair-16-launcher-update/",
+     "pubDate": "Wed, 23 Dec 2026 19:15:00 +0000",
+     "summary": "Google’s Pixel Launcher is a clean experience, but whether you just want more from it or want to use it on another device, Lawnchair has been the go-to option in the Android community and, today, the developers are announcing a major new update. more…",
+     "source": "9to5Google",
+     "zh": "Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more"
+    },
     {
      "title": "Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users",
      "link": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/",
@@ -2153,14 +2161,6 @@
      "zh": "This $99 'phone' comes with six apps and lets you vibe code the rest"
     },
     {
-     "title": "Fitbit Air discount cuts the price to $89 with free second band included",
-     "link": "https://9to5google.com/2026/12/23/fitbit-air-discount-cuts-the-price-to-89-with-free-second-band-included/",
-     "pubDate": "Wed, 23 Dec 2026 15:55:00 +0000",
-     "summary": "Google offered up the first actual discount on the Fitbit Air earlier this month and, on top of that, you can also bundle in a free band depending on where you buy. more…",
-     "source": "9to5Google",
-     "zh": "Fitbit Air discount cuts the price to $89 with free second band included"
-    },
-    {
      "title": "Handy tech tips that will get you through TSA faster this holiday season",
      "link": "https://www.engadget.com/2348211/tsa-tricks-tsa-faster-holiday-season/",
      "pubDate": "Wed, 23 Dec 2026 15:45:00 +0000",
@@ -2209,52 +2209,60 @@
    "total": 13,
    "items": [
     {
-     "title": "ProShares Ultra MSCI EAFE declares quarterly distribution of $0.5335",
-     "link": "https://seekingalpha.com/news/4686456-proshares-ultra-msci-eafe-declares-quarterly-distribution-of-05335?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 14:06:17 -0500",
+     "title": "Porter & Company Porter Portfolio Index ETF declares $0.1727 dividend",
+     "link": "https://seekingalpha.com/news/4686465-porter-and-company-porter-portfolio-index-etf-declares-0_1727-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 14:17:33 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "ProShares Ultra MSCI EAFE declares quarterly distribution of $0.5335"
+     "zh": "Porter & Company Porter Portfolio Index ETF declares $0.1727 dividend"
     },
     {
-     "title": "ProShares Ultra MSCI Brazil Capped declares quarterly distribution of $0.1733",
-     "link": "https://seekingalpha.com/news/4686455-proshares-ultra-msci-brazil-capped-declares-quarterly-distribution-of-01733?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 14:05:46 -0500",
+     "title": "Porter & Company Property & Casualty Index ETF declares $0.1685 dividend",
+     "link": "https://seekingalpha.com/news/4686464-porter-and-company-property-and-casualty-index-etf-declares-0_1685-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 14:17:13 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "ProShares Ultra MSCI Brazil Capped declares quarterly distribution of $0.1733"
+     "zh": "Porter & Company Property & Casualty Index ETF declares $0.1685 dividend"
     },
     {
-     "title": "ProShares Ultra Industrials declares quarterly distribution of $0.1485",
-     "link": "https://seekingalpha.com/news/4686454-proshares-ultra-industrials-declares-quarterly-distribution-of-01485?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 14:05:14 -0500",
+     "title": "Tuttle Capital Hvy Assts LO ETF declares $0.1381 dividend",
+     "link": "https://seekingalpha.com/news/4686463-tuttle-capital-hvy-assts-lo-etf-declares-0_1381-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 14:16:53 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "ProShares Ultra Industrials declares quarterly distribution of $0.1485"
+     "zh": "Tuttle Capital Hvy Assts LO ETF declares $0.1381 dividend"
     },
     {
-     "title": "ProShares Ultra High Yield declares quarterly distribution of $0.5810",
-     "link": "https://seekingalpha.com/news/4686453-proshares-ultra-high-yield-declares-quarterly-distribution-of-05810?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 14:04:35 -0500",
+     "title": "T-Strive Digital Credit Preferred Income ETF declares $0.0479 dividend",
+     "link": "https://seekingalpha.com/news/4686462-t-strive-digital-credit-preferred-income-etf-declares-0_0479-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 14:16:34 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "ProShares Ultra High Yield declares quarterly distribution of $0.5810"
+     "zh": "T-Strive Digital Credit Preferred Income ETF declares $0.0479 dividend"
     },
     {
-     "title": "ProShares Ultra FTSE Europe declares quarterly distribution of $4.2866",
-     "link": "https://seekingalpha.com/news/4686452-proshares-ultra-ftse-europe-declares-quarterly-distribution-of-42866?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 14:03:22 -0500",
+     "title": "Brendan Wood TopGun ETF declares $0.7391 dividend",
+     "link": "https://seekingalpha.com/news/4686461-brendan-wood-topgun-etf-declares-0_7391-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 14:16:17 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "ProShares Ultra FTSE Europe declares quarterly distribution of $4.2866"
+     "zh": "Brendan Wood TopGun ETF declares $0.7391 dividend"
     },
     {
-     "title": "ProShares Ultra FTSE China 50 declares quarterly distribution of $0.2060",
-     "link": "https://seekingalpha.com/news/4686451-proshares-ultra-ftse-china-50-declares-quarterly-distribution-of-02060?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 14:02:03 -0500",
+     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+     "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+     "pubDate": "Wed, 23 Dec 2026 19:16:00 GMT",
+     "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+     "source": "MarketWatch",
+     "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
+    },
+    {
+     "title": "ProShares Ultra Nasdaq Cloud Computing declares quarterly distribution of $0.0219",
+     "link": "https://seekingalpha.com/news/4686460-proshares-ultra-nasdaq-cloud-computing-declares-quarterly-distribution-of-00219?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 14:10:47 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "ProShares Ultra FTSE China 50 declares quarterly distribution of $0.2060"
+     "zh": "ProShares Ultra Nasdaq Cloud Computing declares quarterly distribution of $0.0219"
     },
     {
      "title": "美股三大指数集体上涨 Anthropic涨超10% 稀土板块上扬、国际油价回落",
@@ -2319,14 +2327,6 @@
      "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
      "source": "CNBC",
      "zh": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits"
-    },
-    {
-     "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-     "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
-     "pubDate": "Wed, 23 Dec 2026 18:08:00 GMT",
-     "summary": "President Donald Trump is expected to sign the farm bill at an event at around 4 p.m. Eastern time today.",
-     "source": "MarketWatch",
-     "zh": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks"
     },
     {
      "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
@@ -2457,6 +2457,14 @@
    "total": 8,
    "items": [
     {
+     "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
+     "link": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
+     "pubDate": "Wed, 23 Dec 2026 19:17:32 +0000",
+     "summary": "The 3,200-year-old tomb of an Egyptian prince has been discovered in Egypt. He is regarded by some as the world's \"first archaeologist\" for his interest in restoring historical remains.",
+     "source": "Live Science",
+     "zh": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt"
+    },
+    {
      "title": "Physicists use light to “see” an atom, without actually illuminating it",
      "link": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
      "pubDate": "Wed, 23 Dec 2026 12:30:00 -0500",
@@ -2551,14 +2559,6 @@
      "summary": "The cause of a man's hyperrealistic hallucinations was revealed by a brain scan.",
      "source": "Live Science",
      "zh": "A man suddenly began seeing visions of his wife after she'd leave a room"
-    },
-    {
-     "title": "Scientists discover precursor to building blocks of life on Saturn's giant moon Titan",
-     "link": "https://www.livescience.com/space/saturn/scientists-discover-precursor-to-building-blocks-of-life-on-saturns-giant-moon-titan",
-     "pubDate": "Wed, 23 Dec 2026 10:00:00 +0000",
-     "summary": "Scientists studying Saturn's largest moon, Titan, discovered evidence of a molecule that could lead to the building blocks of life.",
-     "source": "Live Science",
-     "zh": "Scientists discover precursor to building blocks of life on Saturn's giant moon Titan"
     },
     {
      "title": "A bizarre contagious cancer is spreading from fish to fish",

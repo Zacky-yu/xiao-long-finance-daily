@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/24 07:32:07",
+ "generated_at": "2026/12/24 07:52:02",
  "recent_days": 7,
  "industries": [
   {
@@ -322,6 +322,14 @@ window.INDUSTRY_DATA = {
      "zh": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience"
     },
     {
+     "title": "Coal Use Rising",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/markets/coal-use-rising-2026-12/",
+     "pubDate": "Wed, 23 Dec 2026 14:22:59 +0000",
+     "summary": "Coal consumption will rise globally in 2026 despite earlier projections to the contrary, says the International Energy Agency Coal 2026 report. At the end of 2025, the IEA had still […] The post Coal Use Rising appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Coal Use Rising"
+    },
+    {
      "title": "Building a SystemVerilog Simulator within an IDE",
      "link": "https://semiwiki.com/eda/amiq-eda/377762-building-a-systemverilog-simulator-within-an-ide/",
      "pubDate": "Wed, 23 Dec 2026 14:00:06 +0000",
@@ -418,6 +426,46 @@ window.INDUSTRY_DATA = {
      "zh": "US intelligence agencies share economic intelligence with OpenAI, Anthropic"
     },
     {
+     "title": "Italy doubtful on backing EU-subsidised datacentre",
+     "link": "https://www.electronicsweekly.com/news/business/italy-doubtful-on-backing-eu-subsidised-datacentre-2026-12/",
+     "pubDate": "Wed, 23 Dec 2026 06:14:07 +0000",
+     "summary": "The future of an EU-subsidised datacentre in Italy is looking problematic as potential investors question whether it will generate adequate returns. Last July the EU asked for tenders by 31 […] The post Italy doubtful on backing EU-subsidised datacentre appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Italy doubtful on backing EU-subsidised datacentre"
+    },
+    {
+     "title": "Infineon secures 200mm SiC supply",
+     "link": "https://www.electronicsweekly.com/news/business/infineon-secures-200mm-sic-supply-2026-12/",
+     "pubDate": "Wed, 23 Dec 2026 06:09:11 +0000",
+     "summary": "Infineon and Resonac Corporation have signed a new multi-year supply agreement for 200mm SiC epitaxial materials, supporting Infineon’s transition to 200mm SiC manufacturing. “Silicon carbide is a key technology for […] The post Infineon secures 200mm SiC supply appeared first on Electronics Weekly ",
+     "source": "Electronics Weekly",
+     "zh": "Infineon secures 200mm SiC supply"
+    },
+    {
+     "title": "Japanese satellite to monitor killer satellites",
+     "link": "https://www.electronicsweekly.com/news/business/japan-to-monitor-killer-satellites-2026-12/",
+     "pubDate": "Wed, 23 Dec 2026 06:08:35 +0000",
+     "summary": "Japan is to take on the task of keeping an eye on Chinese and Russian killer satellites. Next February, Japan intends to launch a “space domain awareness satellite“ for surveillance […] The post Japanese satellite to monitor killer satellites appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Japanese satellite to monitor killer satellites"
+    },
+    {
+     "title": "Accelerated transition to PQC",
+     "link": "https://www.electronicsweekly.com/news/business/accelerated-transition-to-pqc-2026-12/",
+     "pubDate": "Wed, 23 Dec 2026 06:04:04 +0000",
+     "summary": "AI advances have prompted cybersecurity authorities such as the UK’s National Cyber Security Centre (NCSC), the US National Institute of Standards and Technology (NIST) and Germany’s Federal Office for Information […] The post Accelerated transition to PQC appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Accelerated transition to PQC"
+    },
+    {
+     "title": "Upgraded PQC certification for Marvell module",
+     "link": "https://www.electronicsweekly.com/news/business/upgraded-pqc-certification-for-marvell-module-2026-12/",
+     "pubDate": "Wed, 23 Dec 2026 06:02:09 +0000",
+     "summary": "The Marvell LiquidSecurity 2 (LS2) hardware security module (HSM) has been certified by the US National Institute of Standards and Technology (NIST) for two post-quantum cryptography (PQC) algorithms through its […] The post Upgraded PQC certification for Marvell module appeared first on Electronics",
+     "source": "Electronics Weekly",
+     "zh": "Upgraded PQC certification for Marvell module"
+    },
+    {
      "title": "Four Giants and a Wedding",
      "link": "https://www.eetimes.com/four-giants-and-a-wedding/",
      "pubDate": "Wed, 23 Dec 2026 01:00:00 +0000",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Dr. Farimah Farahmandi is the Co-Founder of Caspia Technologies, a company with the mission to ensure the security and trustworthiness of the chips that power our increasingly connected world. She is the Wally Rhines Endowed Professor in Hardware Security and Associate Professor at the University of",
      "source": "SemiWiki",
      "zh": "CTO Interview with Dr. Farimah Farahmandi of Caspia Technologies"
-    },
-    {
-     "title": "Solving Supply Chain Challenges",
-     "link": "https://www.eetimes.com/solving-supply-chain-challenges/",
-     "pubDate": "Tue, 22 Dec 2026 19:52:24 +0000",
-     "summary": "Learn how Fusion Worldwide helps OEMs, EMS providers, and distributors reduce supply chain risk, manage inventory, and maintain continuity. The post Solving Supply Chain Challenges appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Solving Supply Chain Challenges"
-    },
-    {
-     "title": "yieldWerx IQ Reengineering Semiconductor Yield Intelligence for the Multi-Die Era",
-     "link": "https://semiwiki.com/eda/yieldwerx/377650-yieldwerx-iq-reengineering-semiconductor-yield-intelligence-for-the-multi-die-era/",
-     "pubDate": "Tue, 22 Dec 2026 18:00:38 +0000",
-     "summary": "The semiconductor industry is undergoing one of its most significant architectural transformations in decades. As conventional transistor scaling becomes increasingly expensive and technically challenging, manufacturers are embracing chiplets, heterogeneous integration, advanced packaging, co-packag",
-     "source": "SemiWiki",
-     "zh": "yieldWerx IQ Reengineering Semiconductor Yield Intelligence for the Multi-Die Era"
-    },
-    {
-     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
-     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
-     "source": "Semiconductor Today",
-     "zh": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps"
-    },
-    {
-     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
-     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
-     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
-     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
-    },
-    {
-     "title": "2026 In Review: Faster Design, Harder To Trust",
-     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
-     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
-     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "2026 In Review: Faster Design, Harder To Trust"
-    },
-    {
-     "title": "The Top 6 Tech Policy Stories of 2026",
-     "link": "https://spectrum.ieee.org/top-tech-policy-news-2026",
-     "pubDate": "Mon, 21 Dec 2026 16:00:02 +0000",
-     "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address i",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "The Top 6 Tech Policy Stories of 2026"
     }
    ]
   },
@@ -1714,12 +1714,28 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "“你写的文AI味太重了”",
+     "link": "https://www.huxiu.com/article/4916331.html?f=rss",
+     "pubDate": "Thu, 24 Dec 2026 07:29:48 +0800",
+     "summary": "本文来自微信公众号： 新潮沉思录 ，作者：潮思 无论屏幕前的你如何看待目前AI对社会造成的影响，有一点应该没什么疑问，未来十年，AI将无可挽回地、永久性地重塑社会的生产、组织形态与日常生活。最近笔者打篇写三篇相关的文章，本篇第是一篇。标题读者们也看到了，这一篇聊的是AI创作让产权制度正在瓦解的问题。 这里预告一下，第二篇，笔者打算在力所能及的调研范围内，从当下产业链的具体形态与资本循环的实际过程入手谈谈AI带来的影响和合理的发展路径；第三篇则把目光投向未来，从AI语境下的各类加速主义切入，追问整个社会改革和前进的方向究竟何在。 这么说吧，第二篇想写的是AI这个冲击性因素的结构与动力，属于中观的",
+     "source": "虎嗅",
+     "zh": "“你写的文AI味太重了”"
+    },
+    {
      "title": "Tesla delivers its first Cybercab to a private customer, in Austin, as NHTSA investigates whether the $29,990 robotaxi meets federal vehicle safety standards (Aisha Malik/TechCrunch)",
      "link": "https://www.techmeme.com/261223/p34#a261223p34",
      "pubDate": "Wed, 23 Dec 2026 18:25:00 -0500",
      "summary": "Aisha Malik / TechCrunch : Tesla delivers its first Cybercab to a private customer, in Austin, as NHTSA investigates whether the $29,990 robotaxi meets federal vehicle safety standards &nbsp; &mdash;&nbsp; Tesla has delivered its first Cybercab to an external customer, CEO Elon Musk said on Wednesda",
      "source": "Techmeme",
      "zh": "Tesla delivers its first Cybercab to a private customer, in Austin, as NHTSA investigates whether the $29,990 robotaxi meets federal vehicle safety standards (Aisha Malik/TechCrunch)"
+    },
+    {
+     "title": "【钛晨报】事关服务业提质扩能，两部门最新部署；美“星舰”首次在同一任务中实现助推器及飞船回收；沪深北交易所发布2027年部分节假日休市安排",
+     "link": "https://www.tmtpost.com/8251036.html",
+     "pubDate": "Thu, 24 Dec 2026 07:20:00 +0800",
+     "summary": "恒大海花岛即将易主；理想前“智驾一号位”郎咸朋已加入新石器，获合伙人级别待遇；燕麦奶巨头OATLY出售大中华区业务；马斯克：Neuralink的Blindsight已准备好进行首次人类植入，正等待FDA批准；OpenAI为ChatGPT新增金融服务功能；中国首个预包装食品数字标签国家标准发布；财政部出台指导意见加快推进会计数智化工作；填补技术规范空白，首个国际旅行医学服务指南国家标准发布；工信部：进一步规范稀土领域相关行政处罚裁量工作；促进新技术规范应用，汽车强制性国家标准发布；央行：11月同业拆借日均成交3152.7亿元，同比减少15.3%；全球ETF行业前11个月净流入破3万亿美元，主动E",
+     "source": "钛媒体",
+     "zh": "【钛晨报】事关服务业提质扩能，两部门最新部署；美“星舰”首次在同一任务中实现助推器及飞船回收；沪深北交易所发布2027年部分节假日休市安排"
     },
     {
      "title": "Anthropic 内部智能体监管评估披露更多细节：85% 模拟违规操作未被自动拦截",
@@ -1770,6 +1786,14 @@ window.INDUSTRY_DATA = {
      "zh": "价值观相近的人总会相遇"
     },
     {
+     "title": "Ono-Sendai Model 7",
+     "link": "https://runbeyondreality.com/",
+     "pubDate": "Wed, 23 Dec 2026 23:06:06 +0000",
+     "summary": "Article URL: https://runbeyondreality.com/ Comments URL: https://news.ycombinator.com/item?id=51030392 Points: 7 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Ono-Sendai Model 7"
+    },
+    {
      "title": "OpenAI 奥尔特曼：某些方面 AI 已经比人聪明了，呼吁给 AI 智商“戴上紧箍咒”",
      "link": "https://www.ithome.com/1/046/614.htm",
      "pubDate": "Wed, 23 Dec 2026 23:03:03 GMT",
@@ -1805,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "The Tragedy of WebRTC",
      "link": "https://pion.ly/blog/the-tragedy-of-webrtc/",
      "pubDate": "Wed, 23 Dec 2026 22:12:22 +0000",
-     "summary": "Article URL: https://pion.ly/blog/the-tragedy-of-webrtc/ Comments URL: https://news.ycombinator.com/item?id=51029680 Points: 12 # Comments: 1",
+     "summary": "Article URL: https://pion.ly/blog/the-tragedy-of-webrtc/ Comments URL: https://news.ycombinator.com/item?id=51029680 Points: 14 # Comments: 2",
      "source": "Hacker News",
      "zh": "The Tragedy of WebRTC"
     },
@@ -1829,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "Ironies of Automation [pdf]",
      "link": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
      "pubDate": "Wed, 23 Dec 2026 21:53:41 +0000",
-     "summary": "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf Comments URL: https://news.ycombinator.com/item?id=51029408 Points: 23 # Comments: 2",
+     "summary": "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf Comments URL: https://news.ycombinator.com/item?id=51029408 Points: 26 # Comments: 2",
      "source": "Hacker News",
      "zh": "Ironies of Automation [pdf]"
     },
@@ -1845,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
      "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
      "pubDate": "Wed, 23 Dec 2026 21:18:15 +0000",
-     "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 37 # Comments: 13",
+     "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 41 # Comments: 14",
      "source": "Hacker News",
      "zh": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth"
     },
@@ -1861,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "Exercise does not cause Atrial Fibrillation in men",
      "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
      "pubDate": "Wed, 23 Dec 2026 21:04:41 +0000",
-     "summary": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 43 # Comments: 19",
+     "summary": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 44 # Comments: 21",
      "source": "Hacker News",
      "zh": "Exercise does not cause Atrial Fibrillation in men"
     },
@@ -1874,18 +1898,10 @@ window.INDUSTRY_DATA = {
      "zh": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine"
     },
     {
-     "title": "Anthropic's \"shadow company\" of AI agents",
-     "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-     "pubDate": "Wed, 23 Dec 2026 20:58:30 +0000",
-     "summary": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 77 # Comments: 58",
-     "source": "Hacker News",
-     "zh": "Anthropic's \"shadow company\" of AI agents"
-    },
-    {
      "title": "Paged Out Issue #10 [pdf]",
      "link": "https://pagedout.institute/download/PagedOut_010.pdf",
      "pubDate": "Wed, 23 Dec 2026 20:57:30 +0000",
-     "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 97 # Comments: 8",
+     "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 101 # Comments: 10",
      "source": "Hacker News",
      "zh": "Paged Out Issue #10 [pdf]"
     },
@@ -1936,22 +1952,6 @@ window.INDUSTRY_DATA = {
      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
      "source": "Ars Technica",
      "zh": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”"
-    },
-    {
-     "title": "渲染器、模拟器、规划器：世界模型的三条路线，别混为一谈",
-     "link": "https://www.huxiu.com/article/4916379.html?f=rss",
-     "pubDate": "Thu, 24 Dec 2026 00:57:05 +0800",
-     "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 一场\"吵得起来却分不出高下\"的争论，和一个被忽略的真相。 世界模型现在是AI最热的词，也是AI最乱的词。但乱的不只是\"定义没共识\"——比定义更乱的是路线。 2026年，这个赛道至少挤着三条截然不同的技术路线，背后站着截然不同的大佬：李飞飞押空间智能，杨立昆赌因果认知架构，英伟达做物理一致性的世界基础模型。三拨人用的词不一样、技术不一样、甚至连\"世界模型该长什么样\"的想象都不一样。 外界爱把这写成\"路线之争\"、\"谁将胜出\"。但如果只看热闹，你会得出一个错误结论——以为他们在抢同一个王座。 真相恰恰相反：他们根本不在抢同一个位置。吵得起来，却很",
-     "source": "虎嗅",
-     "zh": "渲染器、模拟器、规划器：世界模型的三条路线，别混为一谈"
-    },
-    {
-     "title": "追觅缺的不是反思，是把存货变成现金",
-     "link": "https://www.huxiu.com/article/4916365.html?f=rss",
-     "pubDate": "Thu, 24 Dec 2026 00:50:38 +0800",
-     "summary": "本文来自微信公众号： 旧叔笔谈 ，作者：旧叔 随着俞浩在朋友圈写下深刻反思，并且京东当天宣布注资追觅、当晚又在平台挂出低至半价的追觅产品年终清仓，关于“宇宙浩”的故事已经告一段落。 就在半年前，追觅还曾按700亿元的估值四下融资找钱。此时此刻，它却不得不低头求援京东，且要先卖掉扫地机和洗地机，才能换回复产的钱。 俞浩为什么低头？京东又为什么选择先接下追觅库存？这些问题在结果面前，已经显得没那么重要。 重要的是，追觅似乎又活了。而在真正被盘活之前，它仍有更重要的问题需要去解决。 反思写在清仓那晚 22日晚，俞浩写下反思朋友圈，这段反思不长，也不再像过去种种惊人言论那般震天动地。 在感谢完刘强东和",
-     "source": "虎嗅",
-     "zh": "追觅缺的不是反思，是把存货变成现金"
     }
    ]
   },
@@ -2210,6 +2210,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "中国动力：融资净偿还1686.02万元，融资余额7.75亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612243962779530.html",
+     "pubDate": "Thu, 24 Dec 2026 07:42:42 +0800",
+     "summary": "交易所最新数据显示， 中国动力 于2026年12月23日获融资买入2293.34万元，融资偿还3979.35万元， 当日融资净偿还1686.02万元。 目前，该股融资余额7.75亿，占流通市值比例为1.17%。 该股当日融券卖出1600股，融券偿还3.74万股， 融券净偿还3.58万股。 目前，该股融券余量15.43万股，融券余额449.17万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资",
+     "source": "东方财富股票",
+     "zh": "中国动力：融资净偿还1686.02万元，融资余额7.75亿元"
+    },
+    {
+     "title": "先导基电：融资净偿还909.15万元，融资余额13.36亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612243962779066.html",
+     "pubDate": "Thu, 24 Dec 2026 07:42:39 +0800",
+     "summary": "交易所最新数据显示， 先导基电 于2026年12月23日获融资买入1.34亿元，融资偿还1.43亿元， 当日融资净偿还909.15万元。 目前，该股融资余额13.36亿，占流通市值比例为4.92%。 该股当日融券卖出5300股，融券偿还2.57万股， 融券净偿还2.04万股。 目前，该股融券余量38.2万股，融券余额1114.29万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分",
+     "source": "东方财富股票",
+     "zh": "先导基电：融资净偿还909.15万元，融资余额13.36亿元"
+    },
+    {
+     "title": "天和磁材：融资净买入520.56万元，融资余额1.72亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612243962775729.html",
+     "pubDate": "Thu, 24 Dec 2026 07:42:08 +0800",
+     "summary": "交易所最新数据显示， 天和磁材 于2026年12月23日获融资买入3336.79万元，融资偿还2816.23万元， 当日融资净买入520.56万元。 目前，该股融资余额1.72亿，占流通市值比例为4.76%。 该股当日融券卖出1.89万股，融券偿还800股， 融券净卖出1.81万股。 目前，该股融券余量4.4万股，融券余额126.32万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或",
+     "source": "东方财富股票",
+     "zh": "天和磁材：融资净买入520.56万元，融资余额1.72亿元"
+    },
+    {
+     "title": "恒力重工：融资净偿还700.25万元，融资余额7.69亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612243962775658.html",
+     "pubDate": "Thu, 24 Dec 2026 07:42:08 +0800",
+     "summary": "交易所最新数据显示， 恒力重工 于2026年12月23日获融资买入3348.75万元，融资偿还4049.00万元， 当日融资净偿还700.25万元。 目前，该股融资余额7.69亿，占流通市值比例为1.83%。 该股当日无融券交易。目前，该股融券余量1.33万股，融券余额239.52万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用",
+     "source": "东方财富股票",
+     "zh": "恒力重工：融资净偿还700.25万元，融资余额7.69亿元"
+    },
+    {
+     "title": "Shareholders approve Organigram's acquisition of Aurora Cannabis",
+     "link": "https://seekingalpha.com/news/4686511-shareholders-approve-organigram-acquisition-aurora-cannabis?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 18:31:01 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Shareholders approve Organigram's acquisition of Aurora Cannabis"
+    },
+    {
+     "title": "英伟达、SpaceX突传大消息！明年拟狂买2500亿美元芯片！",
+     "link": "https://finance.eastmoney.com/news/1344,202612243962757693.html",
+     "pubDate": "Thu, 24 Dec 2026 07:29:03 +0800",
+     "summary": "SpaceX 已成为 英伟达 最大客户。 据《 纽约时报 》12月23日报道，马斯克旗下的 SpaceX 已成为 英伟达 最大客户，预计2027年将采购价值约2500亿美元的 英伟达 芯片，相当于英伟达同期7000亿美元预期销售额的三分之一以上。 报道援引知情人士表示，英伟达向 SpaceX 提供芯片及其他产品折扣，并在部分情况下给予其优先采购待遇。 受此消息提振，12月23日美股盘前，SpaceX、英伟达双双拉升，其中SpaceX一度涨近2%。截至收盘，英伟达涨超4%，SpaceX涨超3%。 报道指出，SpaceX的 人工智能 数据中心 使用约200万颗英伟达先进芯片，其AI业务已成为公司最",
+     "source": "东方财富资讯",
+     "zh": "英伟达、SpaceX突传大消息！明年拟狂买2500亿美元芯片！"
+    },
+    {
+     "title": "突发警报！三大超级巨头曝出异常事件",
+     "link": "https://fund.eastmoney.com/news/11383,202612243962720225.html",
+     "pubDate": "Thu, 24 Dec 2026 07:25:22 +0800",
+     "summary": "随着AI产业不断发展，AI安全相关议题受到越来越多的关注！ 自6月以来，谷歌、OpenAI和 Anthropic 已有 至少24名 AI安全、伦理领域的资深研究人员、工程师及负责人离职。其中，10人在辞职时明确提及安全或治理方面的担忧，另有8人离开企业，转向独立AI安全工作。OpenAI还有三名员工在争议性情况下被解雇。 AI治理风险暴露 这一轮离职反映出，前沿AI企业在能力快速提升的同时，其安全保障、监测体系和治理结构能否同步跟上，正引发更广泛的争论。 近期关注度较高的离职发生在谷歌DeepMind。负责机制可解释性团队的尼尔·南达于12月18日宣布辞职，并表示将加入独立AI评估机构METR",
+     "source": "东方财富资讯",
+     "zh": "突发警报！三大超级巨头曝出异常事件"
+    },
+    {
      "title": "华尔街见闻早餐FM-Radio | 2026年12月24日",
      "link": "https://wallstreetcn.com/articles/3788779",
      "pubDate": "Thu, 24 Dec 2026 07:16:03 +0800",
@@ -2224,6 +2280,14 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Soybean futures rise as outlook for South American weather turns adverse for crops"
+    },
+    {
+     "title": "美国拟出台规定禁止进口部分电网设备",
+     "link": "https://finance.eastmoney.com/news/1345,202612243962715670.html",
+     "pubDate": "Thu, 24 Dec 2026 07:14:10 +0800",
+     "summary": "美国能源部拟出台规定，禁止进口部分外国制造的变压器及其他关键 电网设备 ，以落实总统唐纳德·特朗普发布的一项紧急行政命令。美国能源部周三发表声明称，此举旨在建立一套审查机制，评估美国境外生产、可能对国家安全构成威胁的设备。拟议规定将涵盖与受到美国武器禁运或制裁的国家有关联的设备。特朗普8月以国家安全为由签署了上述行政命令。上述行政命令总体上禁止美国采购、进口或安装某些外国制造的大型 电力 系统电气设备及相关软件，但将具体细节交由能源部制定。 （文章来源：新浪财经）",
+     "source": "东方财富资讯",
+     "zh": "美国拟出台规定禁止进口部分电网设备"
     },
     {
      "title": "US and China agree 6-month extension to trade truce",
@@ -2274,12 +2338,12 @@ window.INDUSTRY_DATA = {
      "zh": "Elon Musk's Neuralink completes first brain implant in pivotal trial"
     },
     {
-     "title": "特朗普质疑芯片管制法案，芯片股带动美股指反弹，美矿产股冲高回落，原油下挫",
+     "title": "市场关注贸易信号，芯片股领涨美股，英伟达涨逾4%，稀土股冲高回落，原油回落",
      "link": "https://wallstreetcn.com/articles/3788746",
      "pubDate": "Thu, 24 Dec 2026 06:52:49 +0800",
-     "summary": "市场在圣诞假期前迎来一轮风险偏好修复，特朗普表示芯片出口管制法案可能引发大规模贸易战，收盘前美国财长贝森特释放中美贸易向好信号，美股周三无视通胀压力全线收高。 周三标普500收于7,378.44点，涨0.82%；纳斯达克综合指数收于25,028.96点，涨1.14%；道琼斯工业平均指数收于50,106.46点，涨0.65%。科技板块涨1.35%、工业板块涨1.31%领涨，通信服务板块涨0.11%垫底。 周三美股反弹围绕芯片法案的预期变化展开。法案正式递交后的10天决定期正在逼近，而国会议员可用三分之二多数推翻总统否决的规则，让白宫难以轻率行事。 美国经济数据则呈现出复杂信号。美国第三季度GDP",
+     "summary": "市场在圣诞假期前迎来一轮风险偏好修复，特朗普表示芯片出口管制法案可能引发大规模贸易战，收盘前美国财长贝森特释放中美贸易向好信号，美股周三无视通胀压力全线收高。 周三标普500收于7,378.44点，涨0.82%；纳斯达克综合指数收于25,028.96点，涨1.14%；道琼斯工业平均指数收于50,106.46点，涨0.65%。科技板块涨1.35%、工业板块涨1.31%领涨，通信服务板块涨0.11%垫底。 特朗普尚未决定是否签署国会通过的AI芯片出口限制法案。他周二表示正在研究相关立法，并警告此举可能损害美国芯片企业及美中关系。 法案正式递交后的10天决定期正在逼近，而国会议员可用三分之二多数推翻",
      "source": "华尔街见闻",
-     "zh": "特朗普质疑芯片管制法案，芯片股带动美股指反弹，美矿产股冲高回落，原油下挫"
+     "zh": "市场关注贸易信号，芯片股领涨美股，英伟达涨逾4%，稀土股冲高回落，原油回落"
     },
     {
      "title": "记者手记丨一颗石头的四十年，从代工车间到品牌橱窗还有多远",
@@ -2290,6 +2354,14 @@ window.INDUSTRY_DATA = {
      "zh": "记者手记丨一颗石头的四十年，从代工车间到品牌橱窗还有多远"
     },
     {
+     "title": "SK海力士将向新成立的AI及芯片基金投资100亿美元",
+     "link": "https://finance.eastmoney.com/news/1345,202612243962708736.html",
+     "pubDate": "Thu, 24 Dec 2026 06:47:22 +0800",
+     "summary": "SK海力士 将于2027年向 人工智能 及芯片基金投资100亿美元。 （文章来源：新浪财经）",
+     "source": "东方财富资讯",
+     "zh": "SK海力士将向新成立的AI及芯片基金投资100亿美元"
+    },
+    {
      "title": "Kairos Pharma receives non-compliance notice from NYSE",
      "link": "https://seekingalpha.com/news/4686506-kairos-pharma-receives-non-compliance-notice-from-nyse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 23 Dec 2026 17:45:54 -0500",
@@ -2298,12 +2370,20 @@ window.INDUSTRY_DATA = {
      "zh": "Kairos Pharma receives non-compliance notice from NYSE"
     },
     {
-     "title": "Zevia receives average closing price deficiency notice from NYSE",
-     "link": "https://seekingalpha.com/news/4686505-zevia-receives-average-closing-price-deficiency-notice-from-nyse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 17:31:37 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Zevia receives average closing price deficiency notice from NYSE"
+     "title": "大摩警告美国芯片出口管制新法案或冲击半导体设备行业 特朗普最终决定成市场关注焦点",
+     "link": "https://stock.eastmoney.com/news/1768,202612233962651996.html",
+     "pubDate": "Thu, 24 Dec 2026 06:36:30 +0800",
+     "summary": "摩根士丹利 在12月22日发布的最新研究报告中指出，随着美国国会通过涉及 半导体 制造设备出口管制的MATCH法案，全球 半导体 设备行业面临新的政策不确定性。如果相关法案最终生效，并将浸没式深紫外光刻(DUV)设备纳入强制管制范围， 半导体 设备市场需求预期将面临显著下行风险。不过，考虑到后续政策执行仍存在调整空间，该行暂不急于下调相关业绩预测。 由分析师Shane Brett及Joseph Moore等人组成的 摩根士丹利 研究团队指出，在美国2027财年《国防授权法案》(NDAA)立法进程受阻后，美国众议院于12月21日通过了一揽子芯片出口管制法案，其中包括MATCH法案。 最新通过的M",
+     "source": "东方财富资讯",
+     "zh": "大摩警告美国芯片出口管制新法案或冲击半导体设备行业 特朗普最终决定成市场关注焦点"
+    },
+    {
+     "title": "AI制药带火“卖铲人”！基因测序迎景气周期 多股获融资加仓(名单)",
+     "link": "https://finance.eastmoney.com/news/1349,202612243962707510.html",
+     "pubDate": "Thu, 24 Dec 2026 06:29:53 +0800",
+     "summary": "AI制药热潮带动 基因测序 仪需求，生命科学设备商成\"卖铲人\"。 机构认为， 医疗器械 行业拐点已至，创新与出海双击值得关注。 AI制药带火实验室设备， 测序成 \"卖铲人\" 行情数据显示，今年以来全球生命科学设备企业 总市值增加近2700亿美元 ，投资者将 基因测序 仪和实验室耗材供应商视为这轮AI制药热潮中的\"卖铲人\"。今年4月初至12月中旬，全球115家生命科学技术公司合计市值增长33%，同期MSCI世界医疗保健指数仅上涨16%。 提供 基因测序 和分析工具的企业表现尤为抢眼，Illumina、牛津纳米孔科技和Revvity 股价均上涨逾六成 。牛津纳米孔科技表示，公司迎来\"一批全新的客户",
+     "source": "东方财富资讯",
+     "zh": "AI制药带火“卖铲人”！基因测序迎景气周期 多股获融资加仓(名单)"
     },
     {
      "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
@@ -2368,86 +2448,6 @@ window.INDUSTRY_DATA = {
      "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
      "source": "CNBC",
      "zh": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’"
-    },
-    {
-     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-     "pubDate": "Wed, 23 Dec 2026 21:30:00 GMT",
-     "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-     "source": "MarketWatch",
-     "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
-    },
-    {
-     "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
-     "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-     "pubDate": "Wed, 23 Dec 2026 21:22:00 GMT",
-     "summary": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
-     "source": "MarketWatch",
-     "zh": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?"
-    },
-    {
-     "title": "美通胀压力扩大、通胀保值资产抢手：五年期TIPS标售需求强劲",
-     "link": "https://wallstreetcn.com/articles/3788787",
-     "pubDate": "Thu, 24 Dec 2026 05:11:10 +0800",
-     "summary": "随着个人消费支出（PCE）数据显示美国通胀压力正在蔓延，市场对通胀保护资产的配置意愿明显升温。 周三美国财政部完成的240亿美元5年期通胀保值国债（TIPS）标售获得强劲需求， 中标收益率创下2008年金融危机以来的最高水平。 此次标售的中标实际收益率为2.712%，仍较此前市场发行前市场预期的2.725%低1.3个基点。同时，投标倍数达到2.62倍，创一年来最强覆盖率，显示出在当前高实际收益率的吸引下，终端买盘入场意愿积极。 从认购结构来看， 海外及机构投资者成为本次标售的主力 。包括外国央行和实际货币基金在内的间接投标人获配比例跃升至72.31%，显著高于前值和近期均值，致使一级交易商最终",
-     "source": "华尔街见闻",
-     "zh": "美通胀压力扩大、通胀保值资产抢手：五年期TIPS标售需求强劲"
-    },
-    {
-     "title": "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-     "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-     "pubDate": "Wed, 23 Dec 2026 21:02:02 GMT",
-     "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-     "source": "CNBC",
-     "zh": "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand"
-    },
-    {
-     "title": "美国上周商业原油库存意外回升，战略油储连降十周、再创历史新低",
-     "link": "https://wallstreetcn.com/articles/3788788",
-     "pubDate": "Thu, 24 Dec 2026 04:56:13 +0800",
-     "summary": "特朗普释放对伊朗局势降温信号之际，美国原油库存意外增加，进一步加剧油价跌势。但与此同时，美国战略石油储备持续告急，中东海上运输风险也远未消退。 美东时间周三，特朗普在与以色列总理埃森科特会晤后表示，伊朗的军事实力和经济实力已经削弱， 美方目前没有对伊朗采取军事行动的计划 。受此影响，WTI原油跌超3%，至每桶81.50美元附近，布伦特原油此前连续五个交易日的涨势也告一段落。 随后，美国能源信息署（EIA）公布的数据显示，上周美国商业原油库存意外增加82.8万桶，市场此前预计减少100万桶。WTI原油交割地库欣库存创10月初以来最大单周增幅，数据公布后WTI油价进一步走低。 然而，美国战略石油储",
-     "source": "华尔街见闻",
-     "zh": "美国上周商业原油库存意外回升，战略油储连降十周、再创历史新低"
-    },
-    {
-     "title": "特斯拉首次向私人客户交付Cybercab！售价不到3万美元，但每月不交订阅费开不了",
-     "link": "https://wallstreetcn.com/articles/3788783",
-     "pubDate": "Thu, 24 Dec 2026 04:16:06 +0800",
-     "summary": "特斯拉无人驾驶商业化迈出关键一步，没有方向盘和踏板的Cybercab正式进入私人消费市场。 当地时间12月23日周三，特斯拉CEO马斯克宣布，公司已向首位外部客户交付Cybercab，标志着这款专为无人驾驶设计的出租车首次走出特斯拉自营Robotaxi车队，直接出售给私人消费者。 Cybercab起售价为29990美元，车主还必须每月支付299美元的自动驾驶订阅费，才能正常使用车辆。 目前，其行驶范围仅限于奥斯汀、达拉斯和迈阿密的部分区域。 此次交付之际， 美国监管机构仍在调查Cybercab是否符合联邦机动车安全标准。 与此同时，特斯拉正加大对无人驾驶业务的押注，甚至计划停止在得克萨斯州生产",
-     "source": "华尔街见闻",
-     "zh": "特斯拉首次向私人客户交付Cybercab！售价不到3万美元，但每月不交订阅费开不了"
-    },
-    {
-     "title": "Investors backed by powerful UAE royal divest from Trump crypto firm",
-     "link": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
-     "pubDate": "Wed, 23 Dec 2026 19:28:30 GMT",
-     "summary": "Abu Dhabi braces for greater scrutiny over deals with US president and his affiliates as Democrats circle",
-     "source": "Financial Times",
-     "zh": "Investors backed by powerful UAE royal divest from Trump crypto firm"
-    },
-    {
-     "title": "最新发票数据显示：全国省际贸易持续向好",
-     "link": "http://www.eeo.com.cn/2026/1224/1137574.shtml",
-     "pubDate": "Thu, 24 Dec 2026 01:26:30 +0800",
-     "summary": "12月23日，国家税务总局最新公布的发票数据显示，今年前11个月，全国统一大市场建设稳步推进，呈现三方面积极特点。 一是全国省际贸易持续向好。前11个月，全国省际贸易销售额占全部销售额的比重为41.4%，同比提高0.3个百分点。全国31个省份中，有17个省份的省际销售额同比正增长，增长面超五成。特别是重点地区的区域外销售额增长较快，前11个月，京津冀、长三角地区的区域外销售额增速分别快于这两个地区销售额总体增速...",
-     "source": "经济观察网",
-     "zh": "最新发票数据显示：全国省际贸易持续向好"
-    },
-    {
-     "title": "中国人民银行：11月末债券市场托管余额213.9万亿元",
-     "link": "http://www.eeo.com.cn/2026/1224/1137573.shtml",
-     "pubDate": "Thu, 24 Dec 2026 01:26:23 +0800",
-     "summary": "12月23日，中国人民银行发布2026年11月份金融市场运行情况。从货币市场运行情况来看，2026年11月份，同业拆借日均成交3152.7亿元，同比减少15.3%；银行间市场债券回购日均成交7.2万亿元，同比减少4.0%。2026年11月末，同业拆借未到期余额1.0万亿元，银行间市场债券回购未到期余额10.5万亿元。 2026年11月份，银行业存款类金融机构间利率债隔夜质押式回购（DR001）月加权平均利率为1.29%，环比上升1个基点；银行间市场隔夜...",
-     "source": "经济观察网",
-     "zh": "中国人民银行：11月末债券市场托管余额213.9万亿元"
-    },
-    {
-     "title": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
-     "link": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Wed, 23 Dec 2026 16:23:00 GMT",
-     "summary": "Kakao Pay has partnered with the US cryptocurrency exchange to develop a won-backed stablecoin, Reuters reported.",
-     "source": "Finextra",
-     "zh": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase"
     }
    ]
   },

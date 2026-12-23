@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/24 01:52:11",
+ "generated_at": "2026/12/24 02:12:10",
  "recent_days": 7,
  "industries": [
   {
@@ -257,6 +257,14 @@
    "total": 9,
    "items": [
     {
+     "title": "CXO Interview with Gilligan Choe of Chips&Media",
+     "link": "https://semiwiki.com/ip/chipsmedia/377789-cxo-interview-with-gilligan-choe-of-chipsmedia/",
+     "pubDate": "Wed, 23 Dec 2026 18:00:12 +0000",
+     "summary": "Gilligan Choe is Head of Sales at Chips&Media, with more than 20 years of experience in semiconductor and silicon IP licensing, marketing, and sales. He holds a Bachelor’s degree in Chinese Language and Literature from Seoul National University. Gilligan first joined Chips&Media in 2005 and spent ne",
+     "source": "SemiWiki",
+     "zh": "CXO Interview with Gilligan Choe of Chips&Media"
+    },
+    {
      "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
      "link": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/",
      "pubDate": "Wed, 23 Dec 2026 16:04:32 +0000",
@@ -487,14 +495,6 @@
      "summary": "Explore how Wolfspeed’s silicon carbide innovations aim to boost AI data centers and grid infrastructure efficiency—watch the discussion. The post Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure"
-    },
-    {
-     "title": "yieldWerx IQ Reengineering Semiconductor Yield Intelligence for the Multi-Die Era",
-     "link": "https://semiwiki.com/eda/yieldwerx/377650-yieldwerx-iq-reengineering-semiconductor-yield-intelligence-for-the-multi-die-era/",
-     "pubDate": "Tue, 22 Dec 2026 18:00:38 +0000",
-     "summary": "The semiconductor industry is undergoing one of its most significant architectural transformations in decades. As conventional transistor scaling becomes increasingly expensive and technically challenging, manufacturers are embracing chiplets, heterogeneous integration, advanced packaging, co-packag",
-     "source": "SemiWiki",
-     "zh": "yieldWerx IQ Reengineering Semiconductor Yield Intelligence for the Multi-Die Era"
     }
    ]
   },
@@ -609,12 +609,12 @@
    "total": 5,
    "items": [
     {
-     "title": "Tesla Just Delivered Its First Cybercab To A Customer",
+     "title": "Tesla Just Delivered Its First Self-Driving Cybercab To A Customer",
      "link": "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab/",
      "pubDate": "Wed, 23 Dec 2026 17:21:56 +0000",
      "summary": "A buyer in Texas took delivery of the steering wheel-free two-seater on Wednesday.",
      "source": "InsideEVs",
-     "zh": "Tesla Just Delivered Its First Cybercab To A Customer"
+     "zh": "Tesla Just Delivered Its First Self-Driving Cybercab To A Customer"
     },
     {
      "title": "This EV maker is throwing in a free e-bike and home charger with its $40K SUV",
@@ -1281,20 +1281,20 @@
      "zh": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission"
     },
     {
-     "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
-     "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
-     "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
-     "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
-     "source": "Space.com",
-     "zh": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes"
-    },
-    {
      "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
      "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
      "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
      "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
      "source": "Space.com",
      "zh": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet"
+    },
+    {
+     "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
+     "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
+     "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
+     "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
+     "source": "Space.com",
+     "zh": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes"
     },
     {
      "title": "Christmas in Low Earth Orbit",
@@ -1713,6 +1713,14 @@
    "total": 18,
    "items": [
     {
+     "title": "Researchers find many papers have randomly generated data",
+     "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+     "pubDate": "Wed, 23 Dec 2026 17:50:51 +0000",
+     "summary": "Only a subset of cases present the random data as genuine, though.",
+     "source": "Ars Technica",
+     "zh": "Researchers find many papers have randomly generated data"
+    },
+    {
      "title": "SpaceX says it found extensive unauthorized drone use on Starlink in Ukraine, much of it via retail units rather than military terminals allowed by its contract (Akash Sriram/Reuters)",
      "link": "https://www.techmeme.com/261223/p27#a261223p27",
      "pubDate": "Wed, 23 Dec 2026 12:25:01 -0500",
@@ -1737,10 +1745,18 @@
      "zh": "Roku's home screen is recommending Fox apps following acquisition"
     },
     {
+     "title": "Inference Engineering for Decision Models",
+     "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+     "pubDate": "Wed, 23 Dec 2026 17:15:15 +0000",
+     "summary": "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/ Comments URL: https://news.ycombinator.com/item?id=51025904 Points: 6 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Inference Engineering for Decision Models"
+    },
+    {
      "title": "Shellvetica",
      "link": "https://eieio.games/shellvetica/",
      "pubDate": "Wed, 23 Dec 2026 17:13:48 +0000",
-     "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 87 # Comments: 15",
+     "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 202 # Comments: 37",
      "source": "Hacker News",
      "zh": "Shellvetica"
     },
@@ -1772,7 +1788,7 @@
      "title": "OSS Scanner: Early results and updates",
      "link": "https://www.anthropic.com/research/oss-scanner-dec-2026",
      "pubDate": "Wed, 23 Dec 2026 16:41:44 +0000",
-     "summary": "Article URL: https://www.anthropic.com/research/oss-scanner-dec-2026 Comments URL: https://news.ycombinator.com/item?id=51025439 Points: 18 # Comments: 7",
+     "summary": "Article URL: https://www.anthropic.com/research/oss-scanner-dec-2026 Comments URL: https://news.ycombinator.com/item?id=51025439 Points: 26 # Comments: 13",
      "source": "Hacker News",
      "zh": "OSS Scanner: Early results and updates"
     },
@@ -1804,7 +1820,7 @@
      "title": "Beating optimized CUDA with ordinary Rust",
      "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
      "pubDate": "Wed, 23 Dec 2026 16:29:20 +0000",
-     "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 64 # Comments: 14",
+     "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 100 # Comments: 37",
      "source": "Hacker News",
      "zh": "Beating optimized CUDA with ordinary Rust"
     },
@@ -1831,6 +1847,14 @@
      "summary": "IT之家 12 月 24 日消息，博主 @鹏鹏君驾到 分享了一个华为鸿蒙 HarmonyOS 系统的小彩蛋 ——“遥遥领先”Emoji 表情。他表示：“ 听说上面的表情，只有鸿蒙手机才能看到。 ” IT之家注意到，从网页端查看博主的微博确实无法看见这一表情， 不过搭载鸿蒙系统的手机上却可以正常显示 （安卓 / iOS 端也无法正常显示，安卓显示为空白，iOS 显示“？”）。 IT之家注：Emoji 表情符号系统最初由栗田穰崇创作，采用 12×12 像素设计。2010 年 10 月，Emoji 被纳入 Unicode 标准；2011 年 iOS 5 加入 Emoji 输入法后，该符号开始在国际市",
      "source": "IT之家",
      "zh": "华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”Emoji 表情"
+    },
+    {
+     "title": "Anthropic doesn't need you forever",
+     "link": "https://news.ycombinator.com/item?id=51025030",
+     "pubDate": "Wed, 23 Dec 2026 16:13:27 +0000",
+     "summary": "Over the past week there's been a significant amount of outrage over Anthropic's decision to restrict pretraining use-cases on their latest 5.6 models. Many people have begun taking this moment to \"de-claude\", forsaking their subscription and turning to competitors in hopes of making Anthropic feel ",
+     "source": "Hacker News",
+     "zh": "Anthropic doesn't need you forever"
     },
     {
      "title": "中国人该住什么样的房子？",
@@ -1916,7 +1940,7 @@
      "title": "The Economics of Shitposting",
      "link": "https://artificialconfidence.com/p/the-economics-of-shitposting",
      "pubDate": "Wed, 23 Dec 2026 15:42:18 +0000",
-     "summary": "Article URL: https://artificialconfidence.com/p/the-economics-of-shitposting Comments URL: https://news.ycombinator.com/item?id=51024575 Points: 10 # Comments: 1",
+     "summary": "Article URL: https://artificialconfidence.com/p/the-economics-of-shitposting Comments URL: https://news.ycombinator.com/item?id=51024575 Points: 14 # Comments: 7",
      "source": "Hacker News",
      "zh": "The Economics of Shitposting"
     },
@@ -1927,30 +1951,6 @@
      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
      "source": "Ars Technica",
      "zh": "Starship’s triumph in Texas this week is a victory for NASA, too"
-    },
-    {
-     "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-     "link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-     "pubDate": "Wed, 23 Dec 2026 15:30:14 +0000",
-     "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-     "source": "Ars Technica",
-     "zh": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons"
-    },
-    {
-     "title": "循环神经网络又要回来了",
-     "link": "https://www.solidot.org/story?sid=86241",
-     "pubDate": "Wed, 23 Dec 2026 23:16:11 +0800",
-     "summary": "2017 年一篇关于 Transformer 架构的论文彻底改变了 AI 行业。Transformer 是语言模型的核心，ChatGPT 中的 T 指的就是 Transformer。在 Transformer 前处理文本等数据序列的标准方法是循环机制。Transformer 论文认为可以完全摒弃循环。但最近令人惊讶的事情是循环又要回来了。在循环神经网络中，系统会逐个处理数据。每处理一个都会更新自身内部状态，利用该状态指导后续响应；在生成答案的过程中，它会持续更新这一状态。这种循序渐进的处理方式，实际上是在不断修正其记忆。Transformer 的工作方式则截然不同：它能并行处理问题中的每一个词",
-     "source": "Solidot",
-     "zh": "循环神经网络又要回来了"
-    },
-    {
-     "title": "Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo (Sherif Saed/Eurogamer.net)",
-     "link": "https://www.techmeme.com/261223/p22#a261223p22",
-     "pubDate": "Wed, 23 Dec 2026 09:50:00 -0500",
-     "summary": "Sherif Saed / Eurogamer.net : Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo &nbsp; &mdash;&nbsp; &ldquo;I'm really disappointed and stressed out.&rdquo;&nbsp; &mdash;&nbsp; Follow Basemen",
-     "source": "Techmeme",
-     "zh": "Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo (Sherif Saed/Eurogamer.net)"
     }
    ]
   },
@@ -1960,6 +1960,30 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "YouTube Music rolling out fullscreen cover art, Library pinning",
+     "link": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/",
+     "pubDate": "Wed, 23 Dec 2026 18:08:15 +0000",
+     "summary": "Following the split view Now Playing redesign on Android, YouTube Music is rolling out fullscreen cover art and Library pinning. more…",
+     "source": "9to5Google",
+     "zh": "YouTube Music rolling out fullscreen cover art, Library pinning"
+    },
+    {
+     "title": "Apple Home has two new products launching next year, here’s what’s coming",
+     "link": "https://9to5mac.com/2026/12/23/apple-home-has-two-new-products-launching-next-year-heres-whats-coming/",
+     "pubDate": "Wed, 23 Dec 2026 18:02:27 +0000",
+     "summary": "Apple has 22+ products rumored to launch next year, including two new Apple Home devices. Here’s what’s coming. more…",
+     "source": "9to5Mac",
+     "zh": "Apple Home has two new products launching next year, here’s what’s coming"
+    },
+    {
+     "title": "Which Android streaming box is the most similar to the Apple TV 4K?",
+     "link": "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/",
+     "pubDate": "Wed, 23 Dec 2026 17:45:00 +0000",
+     "summary": "If you're not an Apple fan, you can still get a great streaming experience by going with one of these Android TV alternatives for the Apple TV 4K.",
+     "source": "Engadget",
+     "zh": "Which Android streaming box is the most similar to the Apple TV 4K?"
+    },
     {
      "title": "Gemini is creeping some users out by responding with gibberish sounds",
      "link": "https://www.androidauthority.com/gemini-bug-causes-gibberish-responses-3749774/",
@@ -2113,14 +2137,6 @@
      "zh": "Fitbit Air discount cuts the price to $89 with free second band included"
     },
     {
-     "title": "This $249 smart ring does everything I need, complete with Google Health Connect and no subscription",
-     "link": "https://9to5google.com/2026/12/23/this-249-smart-ring-does-everything-i-need-complete-with-google-health-connect-and-no-subscription/",
-     "pubDate": "Wed, 23 Dec 2026 15:51:00 +0000",
-     "summary": "I’ve been using the Aivela Ring Pro for the last 5 weeks, and it’s given me plenty of reasons to keep wearing it daily. more…",
-     "source": "9to5Google",
-     "zh": "This $249 smart ring does everything I need, complete with Google Health Connect and no subscription"
-    },
-    {
      "title": "Handy tech tips that will get you through TSA faster this holiday season",
      "link": "https://www.engadget.com/2348211/tsa-tricks-tsa-faster-holiday-season/",
      "pubDate": "Wed, 23 Dec 2026 15:45:00 +0000",
@@ -2153,14 +2169,6 @@
      "zh": "Security Bite Podcast: Breaking into macOS security in 2027, with Stuart Ashenbrenner (Part 2)"
     },
     {
-     "title": "iPhone 20 Pro: Three new features coming next year",
-     "link": "https://9to5mac.com/2026/12/23/iphone-20-pro-three-new-features-coming-next-year/",
-     "pubDate": "Wed, 23 Dec 2026 15:19:29 +0000",
-     "summary": "Apple has a big iPhone update reportedly coming next year for the product’s 20th anniversary. Here are three rumored features of the ‘iPhone 20 Pro.’ more…",
-     "source": "9to5Mac",
-     "zh": "iPhone 20 Pro: Three new features coming next year"
-    },
-    {
      "title": "Mathew’s 2026 Photo of the Year: Ice cream with grandma",
      "link": "https://www.dpreview.com/articles/mathews-2026-photo-of-the-year-ice-cream-with-grandma/",
      "pubDate": "Wed, 23 Dec 2026 15:18:56 +0000",
@@ -2191,14 +2199,6 @@
      "summary": "From a cheaper MacBook to weird little AI guys, here's what caught our eye this year.",
      "source": "Engadget",
      "zh": "Tech's biggest winners of 2026"
-    },
-    {
-     "title": "A Meta AI bot tried to read one of our articles over 200,000 times",
-     "link": "https://www.gsmarena.com/a_meta_ai_bot_tried_to_read_one_of_our_articles_over_200000_times-news-76034.php",
-     "pubDate": "Wed, 23 Dec 2026 13:44:02 +0100",
-     "summary": "Now, let us start by saying that this is not a cry for help or anything like that. The modern internet in 2026 is a hellish place in more ways than one. If you are really determined to do something nefarious to a public-facing server, you can pretty much get access to millions of real residential IP",
-     "source": "GSMArena",
-     "zh": "A Meta AI bot tried to read one of our articles over 200,000 times"
     }
    ]
   },
@@ -2209,12 +2209,124 @@
    "total": 13,
    "items": [
     {
-     "title": "Altria, Japan Tobacco make ‘final’ £40/share cash offer to buy Imperial (update)",
-     "link": "https://seekingalpha.com/news/4686115-altria-japan-tobacco-make-final-40-share-cash-offer-to-buy-imperial?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 12:44:53 -0500",
+     "title": "Eos Energy Enterprises climbs 8%; recovers from recent decline",
+     "link": "https://seekingalpha.com/news/4686395-eos-energy-enterprises-climbs-8-recovers-from-recent-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 13:08:57 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Altria, Japan Tobacco make ‘final’ £40/share cash offer to buy Imperial (update)"
+     "zh": "Eos Energy Enterprises climbs 8%; recovers from recent decline"
+    },
+    {
+     "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+     "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+     "pubDate": "Wed, 23 Dec 2026 18:08:00 GMT",
+     "summary": "President Donald Trump is expected to sign the farm bill at an event at around 4 p.m. Eastern time today.",
+     "source": "MarketWatch",
+     "zh": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks"
+    },
+    {
+     "title": "Chip equipment stocks face biggest risk from tighter China export curbs",
+     "link": "https://seekingalpha.com/news/4686267-chip-equipment-stocks-face-biggest-risk-from-tighter-china-export-curbs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 13:06:55 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Chip equipment stocks face biggest risk from tighter China export curbs"
+    },
+    {
+     "title": "IRM extends gains to 7th consecutive session, rising nearly 2%",
+     "link": "https://seekingalpha.com/news/4686385-irm-extends-gains-to-7th-consecutive-session-rising-nearly-2?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 13:03:19 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "IRM extends gains to 7th consecutive session, rising nearly 2%"
+    },
+    {
+     "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+     "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+     "pubDate": "Wed, 23 Dec 2026 18:02:21 GMT",
+     "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+     "source": "CNBC",
+     "zh": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits"
+    },
+    {
+     "title": "Magnificent Seven split: Three climb, four sink in volatile 2026",
+     "link": "https://seekingalpha.com/news/4686391-magnificent-seven-split-three-climb-four-sink-in-volatile-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 12:59:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Magnificent Seven split: Three climb, four sink in volatile 2026"
+    },
+    {
+     "title": "ProShares Merger ETF declares quarterly distribution of $0.060332",
+     "link": "https://seekingalpha.com/news/4686392-proshares-merger-etf-declares-quarterly-distribution-of-0060332?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 12:56:38 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "ProShares Merger ETF declares quarterly distribution of $0.060332"
+    },
+    {
+     "title": "ProShares Large Cap Core Plus declares quarterly distribution of $0.340196",
+     "link": "https://seekingalpha.com/news/4686389-proshares-large-cap-core-plus-declares-quarterly-distribution-of-0340196?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 12:55:39 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "ProShares Large Cap Core Plus declares quarterly distribution of $0.340196"
+    },
+    {
+     "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+     "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+     "pubDate": "Wed, 23 Dec 2026 17:54:37 GMT",
+     "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+     "source": "CNBC",
+     "zh": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts"
+    },
+    {
+     "title": "乌拉圭宣布明年1月1日起对中国公民实施免签政策",
+     "link": "https://finance.eastmoney.com/news/11790,202612243962677789.html",
+     "pubDate": "Thu, 24 Dec 2026 01:51:41 +0800",
+     "summary": "乌拉圭政府发布行政决定，宣布自2027年1月1日起，对持有含有芯片的普通护照、以旅游或商务为目的短期赴乌的中国公民实施免签政策。根据该决定，符合免签条件的中国公民可经五个指定口岸入境，最长停留期限为90天，并可申请延长90天。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "乌拉圭宣布明年1月1日起对中国公民实施免签政策"
+    },
+    {
+     "title": "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+     "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+     "pubDate": "Wed, 23 Dec 2026 17:48:13 GMT",
+     "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+     "source": "CNBC",
+     "zh": "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand"
+    },
+    {
+     "title": "OpenAI发布新一轮动画技术预览",
+     "link": "https://stock.eastmoney.com/news/1416,202612243962677056.html",
+     "pubDate": "Thu, 24 Dec 2026 01:47:48 +0800",
+     "summary": "OpenAI官网发布新一轮动画技术预览，展示旗下Voyager项目中的GPT-Ada模型的动画创作能力。通过OpenAI Voyager，正让部分精选企业和研究机构更早获得这些最先进AI能力的使用权限。该项目首批模型之一是 GPT-Ada，它能编写代码并使用专业3D工具，创建构成一部动画电影的角色、环境和镜头运动。由于艺术家可以独立编辑其中每一个元素，他们能在整个制作过程中反复调整创作决策、尝试不同方向，并保留他们想保留的场景细节。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "OpenAI发布新一轮动画技术预览"
+    },
+    {
+     "title": "多家“A+H”公司推出H股股份激励计划",
+     "link": "https://stock.eastmoney.com/news/11134,202612243962666710.html",
+     "pubDate": "Thu, 24 Dec 2026 01:47:12 +0800",
+     "summary": "12月22日， 东鹏饮料 （集团）股份有限公司（以下简称“ 东鹏饮料 ”）公告称，董事会已决议建议采纳H股股份奖励计划，授权限额为7270.77万股，约占公司已发行股份总数（不含库存股）的10%，自采纳之日起10年内有效。 今年以来，已有包括无锡 先导智能 装备股份有限公司（以下简称“ 先导智能 ”）、深圳市 星源材质 科技股份有限公司、 澜起科技 股份有限公司（以下简称“ 澜起科技 ”）、宁波 均胜电子 股份有限公司、上海 剑桥科技 股份有限公司等在内的多家“A+H”上市公司公布了H股股份激励计划。 其中不少计划已进入授予阶段。例如， 澜起科技 2026年H股激励计划6月24日获年度股东会通",
+     "source": "东方财富股票",
+     "zh": "多家“A+H”公司推出H股股份激励计划"
+    },
+    {
+     "title": "惠誉评级称：2027年全球信用展望总体温和 但深层不确定性犹存",
+     "link": "https://finance.eastmoney.com/news/1959,202612243962677362.html",
+     "pubDate": "Thu, 24 Dec 2026 01:47:02 +0800",
+     "summary": "惠誉评级称，2027年全球信用展望总体温和，但深层不确定性犹存。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "惠誉评级称：2027年全球信用展望总体温和 但深层不确定性犹存"
+    },
+    {
+     "title": "从“划界确权”到市场化协同 稀土行业加快整合步伐",
+     "link": "https://stock.eastmoney.com/news/11219,202612243962668973.html",
+     "pubDate": "Thu, 24 Dec 2026 01:45:42 +0800",
+     "summary": "12月23日， 盛和资源 控股股份有限公司（以下简称“ 盛和资源 ”）披露公告称，公司与 中国稀土 集团产业发展有限公司（以下简称“中稀发展”）签署《 股权转让 合作协议之补充协议》， 盛和资源 拟向中稀发展转让的4家 稀土 冶炼分离子公司51%股权，最终转让价款合计约17.71亿元。中稀发展为中央企业 中国稀土 集团有限公司（以下简称“ 中国稀土 集团”）的全资子公司。 眺远影响力研究院院长高承远在接受《证券日报》记者采访时表示，国内 稀土 行业整合脉络清晰：已从 “划界确权”升级为“产权整合与产能治理” 。 奠定双核格局 2011年5月份，《国务院关于促进 稀土 行业持续健康发展的若干意见",
+     "source": "东方财富股票",
+     "zh": "从“划界确权”到市场化协同 稀土行业加快整合步伐"
     },
     {
      "title": "How AI helped us plan our 55th anniversary trip to Italy",
@@ -2225,28 +2337,12 @@
      "zh": "How AI helped us plan our 55th anniversary trip to Italy"
     },
     {
-     "title": "YPF, Shell apply for Argentina's RIGI program for $23B of energy projects",
-     "link": "https://seekingalpha.com/news/4686384-ypf-shell-apply-for-argentinas-rigi-program-for-23b-of-energy-projects?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 12:39:16 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "YPF, Shell apply for Argentina's RIGI program for $23B of energy projects"
-    },
-    {
-     "title": "东诚药业签署授权许可协议 交易金额最高约2.36亿美元",
-     "link": "https://finance.eastmoney.com/news/11215,202612243962675121.html",
-     "pubDate": "Thu, 24 Dec 2026 01:39:15 +0800",
-     "summary": "12月23日晚间， 东诚药业 （002675）公告，控股子公司烟台蓝纳成生物技术股份有限公司（下称“蓝纳成”）就双靶点PET示踪剂项目与Mantle Nuclear Medicine Limited（下称“Mantle”）签署《授权许可协议》。 根据协议，蓝纳成将18F-/68Ga-LNC1007相关许可专利及 知识产权 ，在中国以外的全球范围内授予Mantle独家的开发、研究、使用、销售、要约出售、进口、出口及商业化等许可权利，并且Mantle有权进行分许可。 根据《授权许可协议》，蓝纳成将获得不可退还的首付款、近期里程碑款合计 1175万美元 ，和最高 2.25亿美元 的研发、注册及销售里",
+     "title": "深交所：加快构建适配科技创新规律的直接融资服务体系",
+     "link": "https://finance.eastmoney.com/news/1350,202612243962676354.html",
+     "pubDate": "Thu, 24 Dec 2026 01:40:10 +0800",
+     "summary": "12月22日，深交所召开第六届理事会战略发展委员会2026年工作会议。来自中国证监会系统相关单位、证券基金 银行 机构的20位委员代表参加会议，围绕维护市场稳定、吸引中长期资金入市、服务高质量发展以及做好明年工作进行深入交流。 会上，大家一致认为，党中央、国务院高度重视资本市场，中央经济工作会议对完善资本市场稳市机制、促进资本市场平稳健康发展作出重要部署，国务院常务会议专题研究资本市场工作，进一步增强了各方对资本市场改革发展稳定的信心。今年以来，我国宏观经济保持稳健前行，动能向新、结构向优态势更趋明显，为资本市场高质量发展提供了良好环境。同时，与会委员代表提出了相关意见建议，包括：持续发挥好稳",
      "source": "东方财富股票",
-     "zh": "东诚药业签署授权许可协议 交易金额最高约2.36亿美元"
-    },
-    {
-     "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-     "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-     "pubDate": "Wed, 23 Dec 2026 17:36:45 GMT",
-     "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
-     "source": "CNBC",
-     "zh": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts"
+     "zh": "深交所：加快构建适配科技创新规律的直接融资服务体系"
     },
     {
      "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
@@ -2255,78 +2351,6 @@
      "summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
      "source": "MarketWatch",
      "zh": "Why history gives the stock market a 74.1% chance of rising again in 2027"
-    },
-    {
-     "title": "芬兰称在东部边境领空击落一个不明飞行物",
-     "link": "https://finance.eastmoney.com/news/1959,202612243962675017.html",
-     "pubDate": "Thu, 24 Dec 2026 01:34:02 +0800",
-     "summary": "芬兰国防军23日说，芬兰空军当天在芬东部边境领空击落一个不明飞行物，该飞行物可能是 无人机 或导弹。芬兰国防军当天发布的最新通报说，该飞行物于当地时间11时18分进入芬兰领空，芬兰空军战斗机随即升空追踪，并在芬兰中部皮赫蒂普达斯市东北约20公里处将其击落。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "芬兰称在东部边境领空击落一个不明飞行物"
-    },
-    {
-     "title": "TrueShares Quarterly Bear Hedge ETF declares $1.7096 dividend",
-     "link": "https://seekingalpha.com/news/4686373-trueshares-quarterly-bear-hedge-etf-declares-1_7096-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 12:33:04 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "TrueShares Quarterly Bear Hedge ETF declares $1.7096 dividend"
-    },
-    {
-     "title": "TrueShares Structured Outcome (October) ETF declares $1.2764 dividend",
-     "link": "https://seekingalpha.com/news/4686371-trueshares-structured-outcome-october-etf-declares-1_2764-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 12:32:17 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "TrueShares Structured Outcome (October) ETF declares $1.2764 dividend"
-    },
-    {
-     "title": "TrueShares Structured Outcome (November) ETF declares $1.0796 dividend",
-     "link": "https://seekingalpha.com/news/4686370-trueshares-structured-outcome-november-etf-declares-1_0796-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 12:31:34 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "TrueShares Structured Outcome (November) ETF declares $1.0796 dividend"
-    },
-    {
-     "title": "Chip stocks under pressure as export curbs weigh on equipment makers",
-     "link": "https://seekingalpha.com/news/4686378-chip-stocks-fall-as-export-curbs-weigh-on-equipment-makers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 12:31:12 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Chip stocks under pressure as export curbs weigh on equipment makers"
-    },
-    {
-     "title": "以军称空袭黎巴嫩真主党武器生产设施",
-     "link": "https://finance.eastmoney.com/news/11790,202612243962672735.html",
-     "pubDate": "Thu, 24 Dec 2026 01:30:52 +0800",
-     "summary": "以色列国防军当地时间23日发表声明称，以色列空军根据情报，对位于黎巴嫩贝卡谷地坚塔地区的一处黎巴嫩真主党军事设施内的部分目标实施了空袭。以军称，该设施此前曾被用于生产导弹。以军曾多次对该设施实施打击。 对此，黎巴嫩真主党方面暂无回应。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "以军称空袭黎巴嫩真主党武器生产设施"
-    },
-    {
-     "title": "经参思享汇·年终智见 | 粤开证券首席经济学家罗志恒：提高财政资金使用效率 把钱花在刀刃上",
-     "link": "https://finance.eastmoney.com/news/11383,202612243962674181.html",
-     "pubDate": "Thu, 24 Dec 2026 01:30:28 +0800",
-     "summary": "近日召开的中央经济工作会议提出，实施更加积极有效的财政政策，优化财政支出结构，提高资金使用效益，同时“把实施扩大内需战略和就业优先战略摆在突出位置”。 财政政策基调缘何调整？资金如何更多投向人、投向消费？扩大内需与就业优先又该如何贯通起来？围绕这些问题，粤开证券首席经济学家罗志恒日前在接受《经济参考报》记者专访时表示，当前积极财政政策的重要着力点，是把扩大内需和就业优先贯通起来，推动增量资金更多投向人、投向消费。 罗志恒认为，新一年财政政策“ 更加积极有效 ”，意味着既要保持必要支持力度、更要注重实际效果，是紧平衡形势下提高资金使用效率的必然要求。数据印证了必要性。2026年1月至11月，全国",
-     "source": "东方财富股票",
-     "zh": "经参思享汇·年终智见 | 粤开证券首席经济学家罗志恒：提高财政资金使用效率 把钱花在刀刃上"
-    },
-    {
-     "title": "解码中央经济工作会议 加速构建房地产发展新模式 供需协同发力稳市场",
-     "link": "https://finance.eastmoney.com/news/11261,202612243962672956.html",
-     "pubDate": "Thu, 24 Dec 2026 01:30:28 +0800",
-     "summary": "2026年中央经济工作会议提出“要坚定不移控增量、分类施策去库存”“推动 房地产 发展新模式基础制度平稳落地”等具体部署。业内专家表示，随着行业转型深化、供需两端政策协同发力，2027年 房地产 市场有望逐步筑底企稳，为经济转型提供坚实支撑。 中央财办有关负责人介绍，今年前11个月，我国新房和二手房交易总量与去年同期基本持平。近几个月来，一线城市房价环比上涨，二三线城市环比降幅总体收窄，但不同城市间分化比较明显。同时，二手房交易占比持续超过新房成为今年 房地产 市场最突出特点，市场正转向存量交易为主阶段。 “构建房地产发展新模式是推动经济转型发展的重要举措。要推动项目公司制、主办 银行 制、现",
-     "source": "东方财富股票",
-     "zh": "解码中央经济工作会议 加速构建房地产发展新模式 供需协同发力稳市场"
-    },
-    {
-     "title": "先进制造集链成群 科创广开产业图谱 南昌高新区：英雄城崛起新质高地",
-     "link": "https://finance.eastmoney.com/news/1354,202612243962674749.html",
-     "pubDate": "Thu, 24 Dec 2026 01:30:22 +0800",
-     "summary": "赣鄱大地，英雄洪都，一片科创热土蓄势勃发。 全国每四台笔记本电脑，就有一部产自这里；全球每三部手机，就有一部装配这里生产的 LED 闪光灯；这里是新中国第一架飞机的诞生地，拥有国内面积最大的航空产业集聚区……南昌高新区，正在不断立起产业 新坐标 。 三十余年躬耕不辍，南昌高新区在全国国家级高新区榜单上持续进位，一批主导产业跻身全国乃至全球产业链关键环节。2025年，南昌高新区以 不到南昌市面积的4%，贡献了全市14%的GDP、33%的规上工业总产值、46%的进出口总额 。南昌高新区的探索与突破，诠释着高新技术产业开发区的无限活力。 在接受记者采访时，南昌高新区党工委书记陈江宁表示，高新区坚持“",
-     "source": "东方财富股票",
-     "zh": "先进制造集链成群 科创广开产业图谱 南昌高新区：英雄城崛起新质高地"
     },
     {
      "title": "最新发票数据显示：全国省际贸易持续向好",
@@ -2377,22 +2401,6 @@
      "zh": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war"
     },
     {
-     "title": "AI is hungry for energy and debt — and individual investors could help feed it in 2027",
-     "link": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
-     "pubDate": "Wed, 23 Dec 2026 16:55:00 GMT",
-     "summary": "“Prepay” energy municipal bonds are a new frontier for AI funding.",
-     "source": "MarketWatch",
-     "zh": "AI is hungry for energy and debt — and individual investors could help feed it in 2027"
-    },
-    {
-     "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-     "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-     "pubDate": "Wed, 23 Dec 2026 16:40:33 GMT",
-     "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
-     "source": "CNBC",
-     "zh": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power"
-    },
-    {
      "title": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
      "link": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra&utm_source=finextrafeed",
      "pubDate": "Wed, 23 Dec 2026 16:23:00 GMT",
@@ -2439,14 +2447,6 @@
      "summary": "美股年末回调正在催生一轮税务驱动的交易潮，投资者一边兑现亏损抵扣税款，一边借机调整此前过度集中的科技股持仓。 12月23日，据彭博报道， 随着美股近期持续走弱，越来越多投资者开始赶在12月31日前卖出账面浮亏的股票，以抵消今年已经实现的资本利得，降低2026年的应税收益。 这一策略被称为“税务亏损收割”（Tax-loss harvesting）。英伟达和谷歌母公司Alphabet等大型科技股成为主要减仓对象，自10月初以来，英伟达股价下跌近40%，Alphabet下跌15%。 这轮税损收割潮背后，是AI交易降温与年末税务筹划需求的叠加。标普500指数已较10月6日高点下跌6%，科技股过去三个月",
      "source": "华尔街见闻",
      "zh": "美股年末掀起税损收割潮，英伟达、谷歌成主要减仓对象"
-    },
-    {
-     "title": "Republicans are losing faith in the economy under Trump, surveys show",
-     "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
-     "pubDate": "Wed, 23 Dec 2026 15:03:18 GMT",
-     "summary": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
-     "source": "CNBC",
-     "zh": "Republicans are losing faith in the economy under Trump, surveys show"
     }
    ]
   },
@@ -2456,6 +2456,14 @@
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Hundreds of papers include randomly generated data",
+     "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+     "pubDate": "Wed, 23 Dec 2026 17:50:51 +0000",
+     "summary": "Only a subset of cases present the random data as genuine, though.",
+     "source": "Ars Technica Science",
+     "zh": "Hundreds of papers include randomly generated data"
+    },
     {
      "title": "Physicists use light to “see” an atom, without actually illuminating it",
      "link": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
@@ -2687,14 +2695,6 @@
      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
      "source": "Ars Technica Science",
      "zh": "Chemists turn carbon dioxide from the air into recyclable plastic"
-    },
-    {
-     "title": "Foxfire is the key to this wooden necklace's green glow",
-     "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
-     "pubDate": "Fri, 18 Dec 2026 19:40:03 +0000",
-     "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
-     "source": "Ars Technica Science",
-     "zh": "Foxfire is the key to this wooden necklace's green glow"
     }
    ]
   }

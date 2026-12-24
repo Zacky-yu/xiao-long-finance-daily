@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/24 16:12:04",
+ "generated_at": "2026/12/24 16:24:20",
  "recent_days": 7,
  "industries": [
   {
@@ -10,6 +10,14 @@ window.INDUSTRY_DATA = {
    "total": 16,
    "items": [
     {
+     "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+     "link": "https://www.qbitai.com/2026/12/519232.html",
+     "pubDate": "Thu, 24 Dec 2026 06:59:29 +0000",
+     "summary": "将大语言模型领域的强化学习方法，用到机器人操作上。",
+     "source": "量子位",
+     "zh": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化"
+    },
+    {
      "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
      "link": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
      "pubDate": "Thu, 24 Dec 2026 06:45:15 +0000",
@@ -18,12 +26,36 @@ window.INDUSTRY_DATA = {
      "zh": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50"
     },
     {
+     "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+     "link": "https://www.qbitai.com/2026/12/519214.html",
+     "pubDate": "Thu, 24 Dec 2026 06:45:06 +0000",
+     "summary": "",
+     "source": "量子位",
+     "zh": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？"
+    },
+    {
      "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
      "link": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
      "pubDate": "Thu, 24 Dec 2026 06:13:54 +0000",
      "summary": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers. The post OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus a",
      "source": "MarkTechPost",
      "zh": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus"
+    },
+    {
+     "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
+     "link": "https://www.qbitai.com/2026/12/519165.html",
+     "pubDate": "Thu, 24 Dec 2026 04:46:27 +0000",
+     "summary": "AI办公四强浮出水面。",
+     "source": "量子位",
+     "zh": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有"
+    },
+    {
+     "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+     "link": "https://www.qbitai.com/2026/12/519077.html",
+     "pubDate": "Thu, 24 Dec 2026 04:05:53 +0000",
+     "summary": "通用AI的工业化改造",
+     "source": "量子位",
+     "zh": "告别文档苦力！智能体接手用例编写，工程师回归实车测试"
     },
     {
      "title": "智谱GLM-5.4开源！海外开发者：让封闭模式公司更难推销！",
@@ -98,6 +130,14 @@ window.INDUSTRY_DATA = {
      "zh": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer"
     },
     {
+     "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+     "link": "https://www.qbitai.com/2026/12/519073.html",
+     "pubDate": "Wed, 23 Dec 2026 14:10:35 +0000",
+     "summary": "从数据基座到统一训练，让具身模型更快跑起来",
+     "source": "量子位",
+     "zh": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来"
+    },
+    {
      "title": "离谱！OpenAI甚至开始聘请占星师提供指导了",
      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751358&idx=1&sn=101522be08357ffd9090134b4f7cdc54",
      "pubDate": "Wed, 23 Dec 2026 22:06:00 +0800",
@@ -128,6 +168,14 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | 程茜 编辑 | 李水青 智东西12月23日消息，今日，北京Token工厂提供商 淘肯智能 宣布近期已经完成 8000万元 天使轮融资，投后估值 1.28亿元 。本轮融资由 智谱 、并行科技、趋境科技、共绩科技等参投。 本来轮资金将主要用于扩建Token工厂产能、加强核心技术团队建设。 淘肯智能成立于2026年6月，专注于AI编程推理优化及打造Token工厂。其GLM Token工厂已于今年7月1日上线，7月至11月月Token消耗量增长约 20倍 ，现有产能持续处于满负荷运行状态。 该公司目前整合的社会化弹性算力资源可调度规模已达 10万卡量级 ，完成 十余种国产AI芯片与国",
      "source": "智东西",
      "zh": "智谱，投了一家北京Token工厂"
+    },
+    {
+     "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+     "link": "https://www.qbitai.com/2026/12/519067.html",
+     "pubDate": "Wed, 23 Dec 2026 10:32:35 +0000",
+     "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+     "source": "量子位",
+     "zh": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代"
     },
     {
      "title": "黄仁勋：像造GPU一样管理英伟达，AGI也有打不过的AI",
@@ -200,54 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "GPT-6.3「伪造」遇上克星！国产AI打假，登顶全球榜单"
-    },
-    {
-     "title": "Animating worlds",
-     "link": "https://openai.com/index/animating-worlds",
-     "pubDate": "Wed, 23 Dec 2026 00:00:00 GMT",
-     "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-     "source": "OpenAI",
-     "zh": "Animating worlds"
-    },
-    {
-     "title": "A Sonnet for Another Machine",
-     "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-     "pubDate": "Wed, 23 Dec 2026 00:00:00 GMT",
-     "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-     "source": "OpenAI",
-     "zh": "A Sonnet for Another Machine"
-    },
-    {
-     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-     "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-     "pubDate": "Tue, 22 Dec 2026 21:13:30 +0000",
-     "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-     "source": "TechCrunch AI",
-     "zh": "Friend’s AI pendant now does errands — for a whopping $999 a month"
-    },
-    {
-     "title": "AI agents are asking questions about their consciousness",
-     "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-     "pubDate": "Tue, 22 Dec 2026 20:43:51 +0000",
-     "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-     "source": "TechCrunch AI",
-     "zh": "AI agents are asking questions about their consciousness"
-    },
-    {
-     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-     "link": "https://openai.com/index/chatgpt-financial-services-updates",
-     "pubDate": "Tue, 22 Dec 2026 19:00:00 GMT",
-     "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-     "source": "OpenAI",
-     "zh": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
-    },
-    {
-     "title": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples",
-     "link": "https://www.kdnuggets.com/abacus-ai-for-business-automation",
-     "pubDate": "Tue, 22 Dec 2026 18:25:40 +0000",
-     "summary": "Find out how artificial intelligence (AI) is changing the way business processes are handled and how entrepreneurs can use AI-based agents and automation to grow and run their businesses.",
-     "source": "KDnuggets",
-     "zh": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples"
     }
    ]
   },
@@ -810,6 +810,22 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "SunWize reshores rugged small-format solar modules for off-grid industrial applications",
+     "link": "https://www.pv-magazine.com/2026/12/24/sunwize-reshores-rugged-small-format-solar-modules-for-off-grid-industrial-applications/",
+     "pubDate": "Thu, 24 Dec 2026 08:19:12 +0000",
+     "summary": "SunWize Power & Battery is bringing small-format and specialty solar module manufacturing back to the United States as tariff shifts across Asia and customer demand for remote monitoring reshape its business. The company plans to start a 2 MW to 4 MW domestic line, targeting initial product off the ",
+     "source": "pv magazine",
+     "zh": "SunWize reshores rugged small-format solar modules for off-grid industrial applications"
+    },
+    {
+     "title": "Livguard launches all-in-one wall-mounted energy storage system for homes",
+     "link": "https://www.pv-magazine.com/2026/12/24/livguard-launches-wall-mounted-lithium-inverter-battery/",
+     "pubDate": "Thu, 24 Dec 2026 08:16:34 +0000",
+     "summary": "Livguard's latest addition to the Lithium X Series combines a 1100VA pure sine wave inverter with a 100 Ah lithium battery. It features app-based monitoring and comes with a five-year warranty on backup performance. The post Livguard launches all-in-one wall-mounted energy storage system for homes a",
+     "source": "pv magazine",
+     "zh": "Livguard launches all-in-one wall-mounted energy storage system for homes"
+    },
+    {
      "title": "Upstream integration to take centre stage in India’s next solar manufacturing phase in 2027",
      "link": "https://www.pv-tech.org/upstream-integration-to-take-centre-stage-in-indias-next-solar-manufacturing-phase-in-2027/",
      "pubDate": "Thu, 24 Dec 2026 07:48:57 +0000",
@@ -1032,22 +1048,6 @@ window.INDUSTRY_DATA = {
      "summary": "Spain's low solar capture prices are creating significant opportunities for adding battery energy storage to existing PV projects.",
      "source": "PV Tech",
      "zh": "The opportunity in Spanish storage sits behind existing solar"
-    },
-    {
-     "title": "Hail damages up to 70% of panels at 305 MW Argentine solar park",
-     "link": "https://www.pv-magazine.com/2026/12/23/hail-damages-up-to-70-of-panels-at-305-mw-argentine-solar-park/",
-     "pubDate": "Wed, 23 Dec 2026 10:30:00 +0000",
-     "summary": "YPF Luz says daily generation at its 305 MW El Quemado solar park in Mendoza, Argentina, fell 72% after a Dec. 7 hailstorm, with full operating capacity expected to be restored in the first quarter of 2027. The post Hail damages up to 70% of panels at 305 MW Argentine solar park appeared first on pv",
-     "source": "pv magazine",
-     "zh": "Hail damages up to 70% of panels at 305 MW Argentine solar park"
-    },
-    {
-     "title": "Hybrid dealmaking and robust economics: LevelTen looks ahead to solar finance trends in 2027",
-     "link": "https://www.pv-tech.org/hybrid-dealmaking-robust-economics-levelten-solar-finance-trends-2027/",
-     "pubDate": "Wed, 23 Dec 2026 10:00:00 +0000",
-     "summary": "PV Tech spoke to LevelTen's Plácido Ostos about the company's work in 2026 and financial trends to look out for in 2027.",
-     "source": "PV Tech",
-     "zh": "Hybrid dealmaking and robust economics: LevelTen looks ahead to solar finance trends in 2027"
     }
    ]
   },
@@ -1714,6 +1714,46 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "让不让修中国的343台光刻机，在等特朗普签字",
+     "link": "https://www.huxiu.com/article/4916598.html?f=rss",
+     "pubDate": "Thu, 24 Dec 2026 16:09:16 +0800",
+     "summary": "本文来自微信公众号： 果壳 ，作者：Duanfox，编辑：吴欧 12月21日，美国众议院投出了一个结果：331票赞成，0票反对。 通过的是一项芯片出口管制法案。法案里有一部分内容，让远在荷兰的光刻机巨头阿斯麦（ASML）坐不住了。美国国会想让盟友收紧对华设备管制，连已经卖到中国的机器，往后维修和技术支持都可能受影响。 荷兰政府说，这事“不必要，也不明智”；中国商务部批评美方“长臂管辖”，表示如果美方一意孤行，中方将采取措施反制。阿斯麦也发出警告：一旦售后受限，公司履行在华服务义务的能力可能受损，还可能加快中国替代方案的发展。[1][2][3] 这就把一个问题摆上了台面：一家荷兰公司，给中国客户",
+     "source": "虎嗅",
+     "zh": "让不让修中国的343台光刻机，在等特朗普签字"
+    },
+    {
+     "title": "大二就被预定：当人才从资源变成战略物资",
+     "link": "https://www.huxiu.com/article/4916594.html?f=rss",
+     "pubDate": "Thu, 24 Dec 2026 16:07:30 +0800",
+     "summary": "本文来自微信公众号： 青萍见 ，作者：shushuhn 招聘这件事，长期有条默认的时间线：企业放岗位，学生临近毕业投简历，双方在春招秋招里双向选择。人才的流动，几乎都发生在成品阶段——等你学成了，我再来看你。 韩国人把这条线往前挪了一大截。 首尔大学正在筹备一个半导体合同系，计划2028学年首招约40人。按目前讨论中的方案，学生大二时可在三星和SK海力士之间选定一家，两家各出资700亿韩元、合计约1400亿韩元（约7亿人民币），用于该系运营。方案尚待校方2027年上半年最终审议。 舆论的第一反应往往是大二就定终身。但站在产业里看，这件事一点不荒诞，甚至相当清醒——它根本不是教育新闻，而是一份企",
+     "source": "虎嗅",
+     "zh": "大二就被预定：当人才从资源变成战略物资"
+    },
+    {
+     "title": "实测腾讯首个金融Personal Agent",
+     "link": "https://www.huxiu.com/article/4916591.html?f=rss",
+     "pubDate": "Thu, 24 Dec 2026 16:01:33 +0800",
+     "summary": "本文来自微信公众号： 全天候科技 ，作者：郑敏芳 金融Personal Agent行业正在迎来新玩家。 日前，据腾讯金融科技Agent策略产品负责人杨春雪透露，腾讯首个金融Personal Agent将于12月底推出，产品名为Rena览财（下称“览财”）。 在此之前，览财曾以金融Agent的定位开放网页端的公测，支持免费体验。 据全天候科技了解，览财目前主要由腾讯内部的理财通团队操刀。 这款Agent瞄准了个人投资者的投研需求。目前，览财通过MCP接入腾讯旗下通用办公Agent WorkBuddy。 此次全天候科技体验了览财网页端，并以紫金矿业为样本，将其与WorkBuddy进行了两轮对比测试",
+     "source": "虎嗅",
+     "zh": "实测腾讯首个金融Personal Agent"
+    },
+    {
+     "title": "短剧开抢电视屏",
+     "link": "https://www.tmtpost.com/8251760.html",
+     "pubDate": "Thu, 24 Dec 2026 16:01:00 +0800",
+     "summary": "登上大屏的短剧，到底应该把电视竖起来，还是让短剧横过来。",
+     "source": "钛媒体",
+     "zh": "短剧开抢电视屏"
+    },
+    {
+     "title": "对话沈黎：AI降低了试错的成本，也降低了自欺欺人的成本",
+     "link": "https://www.huxiu.com/article/4916571.html?f=rss",
+     "pubDate": "Thu, 24 Dec 2026 16:00:01 +0800",
+     "summary": "本文来自微信公众号： 405游局 ，访谈：筱宁，对话嘉宾：沈黎，头图来自：AI生成 过去一年，沈黎玩游戏的时间少了许多，空余时间大多花在了Vibe Coding上。 在游戏行业待了二十多年，从早年的育碧到后来掌舵腾讯NExT Studios，再到如今自己创办铼三实验室做孵化与早期投资。沈黎这一年私下却很少拿AI做游戏，反倒把以前花钱买过的各种工具软件照着个人习惯挨个重写了一遍，Vibe Coding的即时反馈甚至比玩游戏还让人上瘾。 把目光移回熟悉的游戏与投资，这种兴奋劲儿很快冷却下来：&ldquo;我们感觉到AI会改变很多东西，但是我们也不知道，它究竟会改变什么。&rdquo; 工具越来越强",
+     "source": "虎嗅",
+     "zh": "对话沈黎：AI降低了试错的成本，也降低了自欺欺人的成本"
+    },
+    {
      "title": "如何靠看动画片，在数学界青史留名？",
      "link": "https://www.huxiu.com/article/4916194.html?f=rss",
      "pubDate": "Thu, 24 Dec 2026 16:00:00 +0800",
@@ -1802,14 +1842,6 @@ window.INDUSTRY_DATA = {
      "zh": "凭借低成本、“闪电速度”的推理服务，比特小鹿拓展AI基础设施业务"
     },
     {
-     "title": "父亲五十",
-     "link": "https://www.huxiu.com/article/4916564.html?f=rss",
-     "pubDate": "Thu, 24 Dec 2026 15:42:24 +0800",
-     "summary": "本文来自微信公众号： 蔚为大观 ，作者：傅蔚冈，题图来自：AI生成 一 父亲走后的这几年，每逢一些特别的日子，我总会想起一个问题：父亲在我这个年纪的时候，他在做什么？他正在经历些什么？ 今天是冬至，家乡有祭拜先人的习俗。站在杭州永兴寺前父亲的墓地，望着墓前尚未消融的残雪，我又想到了这个问题。 按照家乡计算年龄的方式，我今年已经五十了。父亲五十岁的时候是1998年。那一年，他的大儿子，也就是我的兄长，已经在杭州工作了六年多。如果从1989年到杭州上学算起，离家独立生活已近九年；他的二儿子，也就是我，正在西安上大学，读大学三年级的第一个学期。 如果仅仅从子女的角度看，那时的我们家，在外人看来应该算",
-     "source": "虎嗅",
-     "zh": "父亲五十"
-    },
-    {
      "title": "键盘鼠标“失宠”？AI 巨头集体押注语音交互",
      "link": "https://www.ithome.com/1/046/943.htm",
      "pubDate": "Thu, 24 Dec 2026 07:42:05 GMT",
@@ -1834,44 +1866,12 @@ window.INDUSTRY_DATA = {
      "zh": "Anthropic 为 Claude Code 加入跨项目通信支持，用户不用再当 AI 的“传话筒”"
     },
     {
-     "title": "“不要上报人类”：Anthropic惊现“影子公司”，AI造黑话、立规矩，还学会了瞒报",
-     "link": "https://www.tmtpost.com/8251627.html",
-     "pubDate": "Thu, 24 Dec 2026 15:38:44 +0800",
-     "summary": "不仅要好用，还得算得过来账。",
-     "source": "钛媒体",
-     "zh": "“不要上报人类”：Anthropic惊现“影子公司”，AI造黑话、立规矩，还学会了瞒报"
-    },
-    {
-     "title": "机器人，开始炒涨价了",
-     "link": "https://www.huxiu.com/article/4916566.html?f=rss",
-     "pubDate": "Thu, 24 Dec 2026 15:38:24 +0800",
-     "summary": "出品｜妙投APP 作者｜董必政 编辑｜丁萍 头图｜AI制图 机器人板块又涨了。 12月24日早盘，截至11时06分，中证机器人指数上涨5.50%，谐波减速器龙头绿的谐波上涨近15%，禾川科技、斯菱智驱等涨幅居前。 盘面之外，一条关于谐波减速器涨价的消息也在流传。 有市场异动解析称，斯菱智驱谐波减速器获得新订单并实现涨价。不过，涨价幅度、客户、产品型号等信息均未披露，目前也没有公司公告佐证。 一条尚未证实的涨价消息，为什么值得市场兴奋？ 要知道，特斯拉此前多次给出量产目标，是机器人零部件环节的风向标，实际进度却曾多次低于预期。 这一次，零部件价格涨价的信号有望进一步支撑特斯拉量产的预期。当下，机",
-     "source": "虎嗅",
-     "zh": "机器人，开始炒涨价了"
-    },
-    {
      "title": "华为 nova 17 View 现身官网：红黑白三色，提供 12GB+512GB 版本可选",
      "link": "https://www.ithome.com/1/046/940.htm",
      "pubDate": "Thu, 24 Dec 2026 07:35:48 GMT",
      "summary": "IT之家 12 月 24 日消息，华为 nova 17 View 已于今日 12:08 开启预订。这也是华为旗下第三款阔直板手机。 IT之家注意到，目前这款新机已现身官网，披露了部分配置信息。页面显示，其将提供红、黑、白三色。其中，白色命名为零度白（其他配色暂不可选择）。 nova 17 View 还会提供 12GB+512GB 版本 （其他规格暂未显示）。 华为 nova 17 View 官图如下： 消息称华为 nova 17 系列有“三杯”：标准版和超能版搭载麒麟 9010S 处理器， 而 nova 17 View 阔直板手机疑似会首发麒麟 9015S 处理器 ，并有望采用三摄 + 长焦方",
      "source": "IT之家",
      "zh": "华为 nova 17 View 现身官网：红黑白三色，提供 12GB+512GB 版本可选"
-    },
-    {
-     "title": "修路架桥的地方城投，为啥开始卖算力了？",
-     "link": "https://www.huxiu.com/article/4916585.html?f=rss",
-     "pubDate": "Thu, 24 Dec 2026 15:35:17 +0800",
-     "summary": "本文来自微信公众号： 正解局 ，作者：正解局 修路架桥的城投公司，开始卖算力了。 把服务器搬进机房，装上算力芯片，再将算力出租给企业。 这门听起来属于互联网大厂的生意，却越来越多地出现在地方城投的业务版图中。 城投让人想到的，通常是土地整理、道路建设和产业园开发。 算力连接的，则是芯片、算法和大模型。 两类看起来几乎没有交集的生意，正在地方项目中走到一起。 以基建见长的地方平台，为何集体盯上了最前沿的AI生意？ 参与这门生意的城市，不算少数。 福州鼓楼区开始建设智算中心，永州城发成立数字经济和算力中心项目部，通辽城发谋划绿电智算产业园。 从一线城市、省会城市，到地级市和区县，越来越多城投把算力",
-     "source": "虎嗅",
-     "zh": "修路架桥的地方城投，为啥开始卖算力了？"
-    },
-    {
-     "title": "对话沈黎：AI 降低了试错的成本，也降低了自欺欺人的成本",
-     "link": "https://www.huxiu.com/article/4916571.html?f=rss",
-     "pubDate": "Thu, 24 Dec 2026 15:32:46 +0800",
-     "summary": "本文来自微信公众号： 405游局 ，作者：405游局 写在前面： 本文为《405游局》播客的文字稿，可在小宇宙、苹果播客、机核、微信公众号收听我们的节目。 播客原文约26000字，精简稿提炼后约10000字。阅读全文预估需要~30min。 过去一年，沈黎玩游戏的时间少了许多，空余时间大多花在了Vibe Coding上。 在游戏行业待了二十多年，从早年的育碧到后来掌舵腾讯NExT Studios，再到如今自己创办铼三实验室做孵化与早期投资。沈黎这一年私下却很少拿AI做游戏，反倒把以前花钱买过的各种工具软件照着个人习惯挨个重写了一遍，Vibe Coding的即时反馈甚至比玩游戏还让人上瘾。 把目光",
-     "source": "虎嗅",
-     "zh": "对话沈黎：AI 降低了试错的成本，也降低了自欺欺人的成本"
     },
     {
      "title": "德国包装法注册号未下来，货被卡在清关和回款环节怎么办？",
@@ -2210,6 +2210,30 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Microchip Technology awarded up to $95.2M U.S. Naval Observatory contract",
+     "link": "https://seekingalpha.com/news/4686531-microchip-technology-awarded-up-to-952m-us-naval-observatory-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 03:14:24 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Microchip Technology awarded up to $95.2M U.S. Naval Observatory contract"
+    },
+    {
+     "title": "Honda eyes capital tie-up with Nissan after Toyota's hybrid technology offer - report",
+     "link": "https://seekingalpha.com/news/4686537-honda-eyes-capital-tie-up-with-nissan-after-toyotas-hybrid-technology-offer---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 03:14:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Honda eyes capital tie-up with Nissan after Toyota's hybrid technology offer - report"
+    },
+    {
+     "title": "China simplifies cross-border trade forex settlement starting Feb. 1, 2027",
+     "link": "https://seekingalpha.com/news/4686539-china-simplifies-cross-border-trade-forex-settlement-starting-feb-1-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 03:11:28 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "China simplifies cross-border trade forex settlement starting Feb. 1, 2027"
+    },
+    {
      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
      "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
      "pubDate": "Thu, 24 Dec 2026 08:03:00 GMT",
@@ -2218,12 +2242,52 @@ window.INDUSTRY_DATA = {
      "zh": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill"
     },
     {
+     "title": "泉峰汽车：截至12月18日最新股东户数2.57万户，较上期增加0.93%",
+     "link": "https://stock.eastmoney.com/news/11111,202612243963345215.html",
+     "pubDate": "Thu, 24 Dec 2026 15:57:40 +0800",
+     "summary": "泉峰汽车 最新披露数据显示，截至12月18日公司股东户数为2.57万户，较上期(2026年12月10日) 增加237户，增幅为0.93% 。户均持有流通股数量 由上期的1.33万股下降至1.32万股， 户均持股金额 由上期的6.77万元增加至6.88万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类",
+     "source": "东方财富股票",
+     "zh": "泉峰汽车：截至12月18日最新股东户数2.57万户，较上期增加0.93%"
+    },
+    {
      "title": "我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务",
      "link": "https://finance.eastmoney.com/news/1345,202612243963345098.html",
      "pubDate": "Thu, 24 Dec 2026 15:57:04 +0800",
      "summary": "我国明年将组织实施神舟二十五号载人飞行、神舟二十六号载人飞行、天舟十一号飞行、梦舟一号飞行试验、轻舟一号飞行试验、长征十号运载火箭技术验证飞行试验、嫦娥七号飞行、揽月一号飞行试验等八次任务。中国载人 航天工程 办公室24日启动2027年度载人航天飞行任务标识征集活动。 （文章来源：央视新闻客户端）",
-     "source": "东方财富资讯",
+     "source": "东方财富股票",
      "zh": "我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务"
+    },
+    {
+     "title": "欧洲天然气价格或连续第六周下跌，创三年多来最长连跌纪录",
+     "link": "https://finance.eastmoney.com/news/1351,202612243963345669.html",
+     "pubDate": "Thu, 24 Dec 2026 15:56:35 +0800",
+     "summary": "由于天气较为温和、 天然气 供应充足，市场对供需脆弱平衡的持续担忧未能阻止价格下跌，欧洲 天然气 价格有望创下三年多来最长的周度连跌纪录。圣诞假期前，欧洲 天然气 基准 期货 价格有所波动，维持在每兆瓦时67欧元附近，但本周累计下跌约7%。这已是天然气价格连续第六周下跌，创下自2023年6月以来最长的连续周度下跌纪录。欧洲液化天然气（LNG）进口量仍接近历史最高水平，这主要得益于美国出口大幅增长、中东供应流量恢复，以及亚洲市场对天然气的竞争需求相对疲软。此外，特朗普本周早些时候表示，目前没有立即恢复对伊朗发动袭击的计划，这一表态也缓解了能源市场的紧张情绪。随着假期临近，部分市场参与者开始平仓此",
+     "source": "东方财富股票",
+     "zh": "欧洲天然气价格或连续第六周下跌，创三年多来最长连跌纪录"
+    },
+    {
+     "title": "厄尔尼诺肆虐 南美多国天气异常",
+     "link": "https://finance.eastmoney.com/news/1959,202612243963344718.html",
+     "pubDate": "Thu, 24 Dec 2026 15:55:46 +0800",
+     "summary": "新华财经北京12月24日电 受当前 超强厄尔尼诺现象 影响，正处于夏季的南美洲多国近期持续遭遇异常天气。巴西里约热内卢发布最高级别高温预警，巴拉圭宣布进入“气候灾难”状态，秘鲁强降雨引发泥石流致重大人员伤亡……恶劣天气给各国民生带来多重考验。 里约热内卢市政府在社交媒体上发帖说，该市自2024年创立高温预警机制以来，于本月23日首次启动 最高级别高温预警 ，这意味着当地将至少连续三天遭遇极端高温天气，可能迎来有记录以来最热的夏天之一。市政府警告，天气预报显示每天至少有连续两个小时的体感温度指数超过44摄氏度，为保护市民生命安全，“所有受极端高温天气威胁、存在风险的活动必须停止”。 热浪不仅对老",
+     "source": "东方财富股票",
+     "zh": "厄尔尼诺肆虐 南美多国天气异常"
+    },
+    {
+     "title": "英美资源集团智利Los Bronces铜矿停产再延长15个工作日",
+     "link": "https://finance.eastmoney.com/news/1351,202612243963345144.html",
+     "pubDate": "Thu, 24 Dec 2026 15:54:34 +0800",
+     "summary": "英美资源集团表示，旗下位于智利的Los Bronces 铜 矿将继续停产15个工作日。公司目前仍在努力防止发生水体泄漏事故，此前相关泄漏已污染为智利首都圣地亚哥供水的水道。智利矿业监管机构于周三下令，该矿必须继续关闭，直至公司采取必要措施确保运营安全。监管机构并未明确规定停产期限。英美资源集团表示，停产时间可能进一步延长，这意味着该矿的生产中断可能持续更长时间。此次危机不断升级，已经引发街头抗议和刑事调查，并可能使英美资源集团承担巨额环境修复成本。智利矿业监管机构Sernageomin表示，尽管英美资源集团已停止向PérezCaldera尾矿设施注入新的尾矿，但公司尚未完全满足监管要求，相关风",
+     "source": "东方财富股票",
+     "zh": "英美资源集团智利Los Bronces铜矿停产再延长15个工作日"
+    },
+    {
+     "title": "新加坡国立医疗集团数据泄露涉及110万人",
+     "link": "https://finance.eastmoney.com/news/1416,202612243963345864.html",
+     "pubDate": "Thu, 24 Dec 2026 15:53:46 +0800",
+     "summary": "新加坡国立医疗集团数据泄露涉及110万人。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "新加坡国立医疗集团数据泄露涉及110万人"
     },
     {
      "title": "A股成交额创年内新低！三大指数收红 这些细节值得关注",
@@ -2314,22 +2378,6 @@ window.INDUSTRY_DATA = {
      "zh": "L3Harris unit wins $49.3M Navy contract modification for undersea warfare training ranges"
     },
     {
-     "title": "Primary Hydrogen names Jordan Hierath interim CFO and corporate secretary",
-     "link": "https://seekingalpha.com/news/4686529-primary-hydrogen-names-jordan-hierath-interim-cfo-and-corporate-secretary?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 02:00:38 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Primary Hydrogen names Jordan Hierath interim CFO and corporate secretary"
-    },
-    {
-     "title": "Destination XL board reiterates opposition to FullBeauty merger",
-     "link": "https://seekingalpha.com/news/4686534-destination-xl-board-reiterates-opposition-to-fullbeauty-merger?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 01:47:58 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Destination XL board reiterates opposition to FullBeauty merger"
-    },
-    {
      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
      "pubDate": "Thu, 24 Dec 2026 06:41:17 GMT",
@@ -2344,14 +2392,6 @@ window.INDUSTRY_DATA = {
      "summary": "据 央视新闻 ，美东时间2026年12月21日，美国国会审议通过《2026年出口管制现代化法案》，涵盖此前《硬件技术控制多边协同法案》（MATCH法案）、《人工智能监管法案》《芯片安全法案》《阻止美国人工智能被窃取法案》以及《2018年出口管制改革法》修订法案等内容。 在法案送达白宫后，特朗普态度趋于强硬，否决信号持续释放。预测市场最新数据显示， 市场押注特朗普否决该法案的概率已升至65% 。 据华尔街见闻文章此前写道，彭博社称，特朗普分别接受《华尔街日报》和Politico采访时的表态，释放出倾向于否决的信号。他在周三凌晨两点刚过发给《华尔街日报》的短信中警告： “芯片市场正在崩盘！” 他表",
      "source": "华尔街见闻",
      "zh": "特朗普准备否决MATCH法案？预测市场押注概率升至65%"
-    },
-    {
-     "title": "Lantern Pharma files 3.85M-share secondary resale prospectus, notes Nasdaq deadlines",
-     "link": "https://seekingalpha.com/news/4686528-lantern-pharma-files-385m-share-secondary-resale-prospectus-notes-nasdaq-deadlines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 01:37:11 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Lantern Pharma files 3.85M-share secondary resale prospectus, notes Nasdaq deadlines"
     },
     {
      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
@@ -2408,46 +2448,6 @@ window.INDUSTRY_DATA = {
      "summary": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
      "source": "Financial Times",
      "zh": "Trump family crypto ventures hard hit in digital assets slump"
-    },
-    {
-     "title": "Democrats acquire the ‘Jesus-speak secret sauce’",
-     "link": "https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1",
-     "pubDate": "Thu, 24 Dec 2026 05:00:09 GMT",
-     "summary": "Party’s popularity with Christians comes after decades of ceding the faith’s voters to Republicans",
-     "source": "Financial Times",
-     "zh": "Democrats acquire the ‘Jesus-speak secret sauce’"
-    },
-    {
-     "title": "媒体、市场与品牌塑造--最火科技播客TBPN的经验之谈",
-     "link": "https://wallstreetcn.com/articles/3788812",
-     "pubDate": "Thu, 24 Dec 2026 13:00:05 +0800",
-     "summary": "以恶搞起家的播客TBPN，凭借独特的“F1赞助模式”和极度垂直的高净值受众，摒弃了传统的流量变现套路，仅用数月便实现百万日均播放量，并在核心受众群中实现了对传统商业电视网络的超越。 12月23日，Founders播客主持人David Senra 对话科技商业直播节目 TBPN 联合创始人Jordi Hays与John Coogan，拆解了这档节目的操盘路径。 如今创作者经济与科技播客正卡在一道隐蔽的变现天花板上。受头部早期形态的影响，行业普遍依赖前贴片口播或机构品牌背书维持运转；广告主苦于单集投放难以归因、续约率波动，创作者则被迫陷入反复拉赞助的消耗战。 与此同时，传统财经电视媒体在 55 岁",
-     "source": "华尔街见闻",
-     "zh": "媒体、市场与品牌塑造--最火科技播客TBPN的经验之谈"
-    },
-    {
-     "title": "当人类指挥权只剩3%、数万AI集群工作，Anthropic这场“人类失权”正揭示下一代组织形态？",
-     "link": "https://wallstreetcn.com/articles/3788816",
-     "pubDate": "Thu, 24 Dec 2026 12:23:03 +0800",
-     "summary": "上个月刚刚在纳斯达克敲钟的Anthropic，成为全球首家公开上市的前沿AI巨头。短短一个月后，它已经冲进纳斯达克100指数，市值站上约2万亿美元。 就是这样一家站在全球AI竞赛最前沿的上市公司，本周揭开了自己内部真实的运作方式。在这家公司的办公室里，坐着约5300名人类员工，但真正日夜连轴转的， 是一个规模比人类员工大10倍的“AI影子公司”。 公司大部分代码已经由智能体编写，51%的AI研发由AI主导，有的监督团队研究员甚至好几个月没见过同事亲手读或写一行代码。 当地时间12月22日，入驻Anthropic办公室近三个月的非营利安全测试机构METR，放出了两份总计数百页的超长篇审计报告。 ",
-     "source": "华尔街见闻",
-     "zh": "当人类指挥权只剩3%、数万AI集群工作，Anthropic这场“人类失权”正揭示下一代组织形态？"
-    },
-    {
-     "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
-     "link": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
-     "pubDate": "Thu, 24 Dec 2026 02:52:00 GMT",
-     "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
-     "source": "MarketWatch",
-     "zh": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails"
-    },
-    {
-     "title": "Tokyo’s dying nightlife",
-     "link": "https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1",
-     "pubDate": "Thu, 24 Dec 2026 01:00:07 GMT",
-     "summary": "Inflation and growing abstinence among salarymen are forcing many ‘izakaya’ to close",
-     "source": "Financial Times",
-     "zh": "Tokyo’s dying nightlife"
     }
    ]
   },

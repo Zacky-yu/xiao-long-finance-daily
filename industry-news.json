@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/24 22:49:52",
+ "generated_at": "2026/12/24 23:05:08",
  "recent_days": 7,
  "industries": [
   {
@@ -617,10 +617,18 @@
    "total": 5,
    "items": [
     {
+     "title": "The Rivian R2PD Is The First R2 Police Car",
+     "link": "https://insideevs.com/news/819939/rivian-r2-police-interceptor-upfitting/",
+     "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
+     "summary": "Meet the R2PD, the first Rivian R2 turned into a police vehicle.",
+     "source": "InsideEVs",
+     "zh": "Rivian R2PD 是第一辆 R2 警车"
+    },
+    {
      "title": "All I want for Christmas is a REAL electric sports car, and Nissan should build it",
      "link": "https://electrek.co/2026/12/24/all-i-want-for-christmas-is-a-real-electric-sports-car-and-nissan-should-build-it/",
      "pubDate": "Thu, 24 Dec 2026 14:46:54 +0000",
-     "summary": "Nissan just took the wraps off its next-generation Skyline, and with its turbocharged six-cylinder engine, manual transmission, and rear-wheel drive, it is everything the JDM gatekeepers could ever ask for. Despite what a deep dive into my past lives might tell you, though, I am not a GT-R purist. I",
+     "summary": "Nissan just took the wraps off its next-generation Skyline, and with its turbocharged six-cylinder engine, manual transmission, and rear-wheel drive, it is everything the JDM gatekeepers could ever ask for . Despite what a deep dive into my past lives might tell you, though, I am not a GT-R purist. ",
      "source": "Electrek",
      "zh": "我圣诞节想要的只是一辆真正的电动跑车，日产应该制造它"
     },
@@ -670,7 +678,7 @@
      "pubDate": "Thu, 24 Dec 2026 03:37:46 +0000",
      "summary": "The 2027 Zeekr 001 comes standard with a 900-volt high-voltage architecture and a 95-kWh battery, capable of charging from 10% to 80% in as little as 5.5 minutes. Read the full article on CnEVPost .",
      "source": "CnEVPost",
-     "zh": "Zeekr 开始预售更新后的 001，预计 1 月 8 日上市和交付"
+     "zh": "Zeekr 开始预售更新后的 001，预计于 1 月 8 日上市和交付"
     },
     {
      "title": "Chery's iCar refutes viral photos of torn EV, releases icy-road crash data and scene images",
@@ -767,14 +775,6 @@
      "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
      "source": "TechCrunch Transport",
      "zh": "Lucid 工厂内部，豪华电动汽车和机器人出租车并存"
-    },
-    {
-     "title": "China’s $32,000 Electric Sports Car Is Far More Expensive In Europe",
-     "link": "https://insideevs.com/news/819884/sc01-ev-sports-car-europe/",
-     "pubDate": "Wed, 23 Dec 2026 11:19:22 +0000",
-     "summary": "The good news is that the longer you wait to buy one, the cheaper it gets. Until they run out.",
-     "source": "InsideEVs",
-     "zh": "中国售价 32,000 美元的电动跑车在欧洲要贵得多"
     },
     {
      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
@@ -1078,7 +1078,7 @@
      "pubDate": "Thu, 24 Dec 2026 09:30:00 +0000",
      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
      "source": "STAT News",
-     "zh": "STAT+：重大医疗改革的 3 个障碍可能会阻碍新国会"
+     "zh": "STAT+：重大医疗改革的三大障碍可能会阻碍新国会"
     },
     {
      "title": "Opinion: Women’s health needs more than recognition. It needs science",
@@ -1158,7 +1158,7 @@
      "pubDate": "Wed, 23 Dec 2026 07:42:00 -0500",
      "summary": "The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and Incyte reported mixed outcomes in two skin disease trials.",
      "source": "BioPharma Dive",
-     "zh": "安全争论掩盖了库里南数据； FDA 开始审查默克、Moderna 疫苗"
+     "zh": "安全争论掩盖了库里南数据； FDA 开始审查默克公司和 Moderna 疫苗"
     },
     {
      "title": "AstraZeneca axes bispecific cancer drug in research setback",
@@ -1721,6 +1721,70 @@
    "total": 18,
    "items": [
     {
+     "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+     "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+     "pubDate": "Thu, 24 Dec 2026 15:00:23 +0000",
+     "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+     "source": "Ars Technica",
+     "zh": "一艘航天器回望地球，看看如何发现系外行星上的海洋"
+    },
+    {
+     "title": "Popular to-do app Things now works with ChatGPT and Claude",
+     "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+     "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
+     "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+     "source": "TechCrunch",
+     "zh": "流行的待办事项应用 Things 现在可与 ChatGPT 和 Claude 配合使用"
+    },
+    {
+     "title": "OpenAI 更新 AI 研究加速报告，模型能力提升步伐加快",
+     "link": "https://www.ithome.com/1/047/226.htm",
+     "pubDate": "Thu, 24 Dec 2026 14:58:54 GMT",
+     "summary": "IT之家 12 月 24 日消息，OpenAI 昨日在官网更新《研究加速：参差不齐的能力前沿》研究报告，将 7 款此前未公开的内部模型、最新的公开模型纳入自研综合能力指数 OpenAI ECI 的统计范围。 据最新 OpenAI ECI 指标，该公司模型最高得分于 2025 年上涨约 9 分，2026 年进一步上涨约 22 分，表明模型能力提升速度有所加快。 截至 11 月 22 日的四周内，活跃研究人员人均开展的实验数量达到 2025 年基准水平的 2.83 倍。对比 10 月 18 日和 11 月 24 日的两个 28 天统计周期，研究人员每日 Token 用量中位数增长 3%， 按 AP",
+     "source": "IT之家",
+     "zh": "OpenAI 更新 AI 研究加速报告，模型能力提升步伐加快"
+    },
+    {
+     "title": "苏宁易购：股价首次低于 1 元，存在可能因股价低于面值被终止上市的风险",
+     "link": "https://www.ithome.com/1/047/225.htm",
+     "pubDate": "Thu, 24 Dec 2026 14:57:09 GMT",
+     "summary": "IT之家 12 月 24 日消息，苏宁易购集团股份有限公司今晚发布公告，公司股票 2026 年 12 月 24 日收盘价为 0.99 元 / 股， 首次低于 1 元，存在因股价低于面值被终止上市的风险 。 苏宁易购表示，已审议通过回购方案， 拟回购资金不低于 1.5 亿元且不超过 2.5 亿元 。公司经营正常，前三季度易采云收入同比增长 15.18%，出海业务销售规模同比增长 21.42%。 IT之家查询苏宁易购集团股份有限公司 2026 年第三季度报告获悉，2026 年前三季度该公司营业收入 268.9 亿元；新开加盟门店 1521 家，销售收入同比增长 1.93%；实现归属于上市公司股东的",
+     "source": "IT之家",
+     "zh": "苏宁易购：股价首次低于 1 元，存在可能因股价低于面值被终止上市的风险"
+    },
+    {
+     "title": "新一代理想 L6 流媒体后视镜上线，限时 2999 元无损安装",
+     "link": "https://www.ithome.com/1/047/224.htm",
+     "pubDate": "Thu, 24 Dec 2026 14:55:29 GMT",
+     "summary": "IT之家 12 月 24 日消息，据理想汽车产品经理 @若愚_Allen 今日透露，新一代理想 L6 的流媒体后视镜后装产品现已上线。该产品官方售价为 3499 元，限时上新价为 2999 元， 适用于未搭载流媒体后视镜的新一代理想 L6 车型 。 据介绍，该后装流媒体后视镜无法复用 2025 年之前的款式，原因是新一代理想 L6 采用了新一代电子电器架构平台，适配工作需从最底层重新做起，全部推倒重来。产品在功能上与前代及前装版本没有区别。 在硬件配置方面，该后视镜采用前装同款 8M 像素摄像头与内后视镜，搭配 120° 超宽视角，官方称可真实还原路况。画面具备清晰低延迟、色彩细腻真实的特点，",
+     "source": "IT之家",
+     "zh": "新一代理想 L6 流媒体后视镜上线，限时 2999 元无损安装"
+    },
+    {
+     "title": "米哈游联创蔡浩宇主导 AI 游戏《星之低语》上线 16 个月停服，开放全额退款",
+     "link": "https://www.ithome.com/1/047/223.htm",
+     "pubDate": "Thu, 24 Dec 2026 14:44:58 GMT",
+     "summary": "IT之家 12 月 24 日消息，米哈游联合创始人蔡浩宇创立的 AI 公司 Anuttacon 旗下游戏《Whispers from the Star》（《星之低语》）今日正式停服，12 月 23 日为最后运营日。该作在国内市场于 2025 年 8 月登陆 Steam 平台， 国区售价 33.99 元 ，运营约 16 个月。 据 Steam 停服及退款公告，本次停服原因为公司政策调整，游戏服务器已正式关闭。《星之低语》是一款 AI 驱动的科幻互动叙事游戏，玩家通过实时语音、文字与受困在外星球的宇航员 Stella 自由对话，角色的语言、情绪和行为会根据交流内容动态变化。 退款方面， 官方同步开",
+     "source": "IT之家",
+     "zh": "米哈游联创蔡浩宇主导 AI 游戏《星之低语》上线 16 个月停服，开放全额退款"
+    },
+    {
+     "title": "Saber Interactive：《星球大战：旧共和国武士 重制版》游戏首发不会加入 XGP",
+     "link": "https://www.ithome.com/1/047/222.htm",
+     "pubDate": "Thu, 24 Dec 2026 14:43:33 GMT",
+     "summary": "IT之家 12 月 24 日消息，据科技媒体 Windows Central 今天报道，Saber Interactive CEO 马特・卡奇表示，此前泄露的《星球大战：旧共和国武士 重制版》预告片出现 XGP 标志纯属失误， 本作不会首发加入 XBOX Game Pass 订阅库 。 IT之家从原报道获悉，这款游戏的预告片在 TGA 2026 正式亮相时，有关 XGP 的内容已经被移除。马特・卡奇表示，这款游戏是他们有史以来开发成本最高的游戏，且由于合作伙伴的坚决反对，本作开发过程中并未使用 AI。 此外，这名 CEO 表示，考虑到公司在这款游戏上投入了大量资源，《星球大战：旧共和国武士 2",
+     "source": "IT之家",
+     "zh": "Saber Interactive：《星球大战：旧共和国武士 重制版》游戏首发不会加入 XGP"
+    },
+    {
+     "title": "曝台积电产能利用率升至 97%，2/3/5nm 制程节点几乎没有余量",
+     "link": "https://www.ithome.com/1/047/221.htm",
+     "pubDate": "Thu, 24 Dec 2026 14:38:49 GMT",
+     "summary": "IT之家 12 月 24 日消息，台积电先进制程产能持续面临供应压力。根据 DigiTimes 今日报道，受 AI 数据中心扩张带动，台积电整体产能利用率已升至 97%，甚至中国台湾地区晶圆代工行业整体产能利用率也已超过 90%。 消息人士称，台积电 2nm、3nm 和 5nm 等先进制程需求持续超过供应能力，其中 2nm 和 3nm 产线的产能已被 AI 加速器及旗舰智能手机客户提前预订，部分产能订单已排至 2027 年。 高产能利用率也增强了台积电的定价能力。DigiTimes 称，台积电计划从 2027 年开始上调晶圆代工价格，先进制程价格预计上涨 5% 至 10%。对于高性能计算（HP",
+     "source": "IT之家",
+     "zh": "曝台积电产能利用率升至 97%，2/3/5nm 制程节点几乎没有余量"
+    },
+    {
      "title": "国际复材定增获受理：电子布“第二曲线”上马，瓶颈与产能过热待解",
      "link": "https://www.tmtpost.com/8252561.html",
      "pubDate": "Thu, 24 Dec 2026 22:38:28 +0800",
@@ -1753,36 +1817,12 @@
      "zh": "三代模型，一条长线：面壁智能要把AI带进生活现场"
     },
     {
-     "title": "FCC 实施新禁令，“换标”大疆无人机、相机无法在美国销售",
-     "link": "https://www.ithome.com/1/047/219.htm",
-     "pubDate": "Thu, 24 Dec 2026 14:27:09 GMT",
-     "summary": "IT之家 12 月 24 日消息，据科技媒体 Engadget 今天报道，美国联邦通信委员会（FCC）正式实施新禁令，禁止在美国进口和销售“换标”的大疆无人机、相机产品。 据报道，该禁令于今年 7 月提出，涉及 Xtra、Anzu、Cogito、Fikaxo、Lyno、Skyhigh Tech、Spatial Hover、SZ Knowact 和 WaveGo 等多个品牌，并包含广州极飞科技（XAG）生产的无人机零部件。上述企业的关联公司或子公司生产的零部件和产品，也在禁令之内。 相关企业和零售商有两个月时间下架产品，此前获得 FCC 批准的设备和零部件也得下架。已经购买产品的消费者仍可继续使",
-     "source": "IT之家",
-     "zh": "FCC 实施新禁令，“换标”大疆无人机、相机无法在美国销售"
-    },
-    {
-     "title": "开发者成功让索尼 PS5 原生运行微软 Win11，支持 AMD 显卡驱动和 DualSense 手柄控制器",
-     "link": "https://www.ithome.com/1/047/218.htm",
-     "pubDate": "Thu, 24 Dec 2026 14:26:43 GMT",
-     "summary": "IT之家 12 月 24 日消息，据 Windows Central 今日报道，GitHub 开发者 mr-Native 开源了 PSWloader 项目，可让索尼 PlayStation 5 游戏主机原生运行 Win11，将主机变成一台基于 AMD 硬件的 Windows 游戏 PC。 该项目不依赖虚拟机，也不需要模拟运行 Windows，而是通过定制 UEFI 固件和专用驱动，让 Windows 直通 PS5 硬件。 根据 GitHub 文档，该工具支持 PS5 光驱版和数字版 10.00 至 13.60 版本系统，以及 PS5 Pro 11.00 至 13.60 版本系统，旧版固件尚未得",
-     "source": "IT之家",
-     "zh": "开发者成功让索尼 PS5 原生运行微软 Win11，支持 AMD 显卡驱动和 DualSense 手柄控制器"
-    },
-    {
      "title": "北大国际医生落地：普通人看病的难题，有了一站式答案",
      "link": "https://www.tmtpost.com/8250297.html",
      "pubDate": "Thu, 24 Dec 2026 22:24:53 +0800",
      "summary": "专业AI打底、专家接力护航，把“看病难”拆成可落地的服务。",
      "source": "钛媒体",
      "zh": "北大国际医生落地：普通人看病的难题，有了一站式答案"
-    },
-    {
-     "title": "奇瑞 iCAR 国内第 20 万台整车下线，主打“方盒子”SUV",
-     "link": "https://www.ithome.com/1/047/217.htm",
-     "pubDate": "Thu, 24 Dec 2026 14:23:21 GMT",
-     "summary": "IT之家 12 月 24 日消息，奇瑞旗下新能源品牌 iCAR 汽车今日宣布，品牌在国内市场的第 20 万台 整车正式下线。 奇瑞股份市场与营销副主任、iCAR 汽车执行副总裁赵长江表示，iCAR 近两年累计销量已突破 20 万台，并已迈开国际化步伐，后续将坚持品牌原生特质，贴近新生代用户，注重产品与品牌的长期价值。 据IT之家 12 月 4 日报道，赵长江此前发文宣布出任奇瑞股份有限公司市场与营销副主任，并兼任 iCAR 汽车执行副总，负责品牌运营管理；其此前在比亚迪工作 16 年，后加入智界汽车担任执行董事及执行副总裁。 iCAR 是奇瑞集团旗下的独立新能源品牌，2023 年 4 月推出，",
-     "source": "IT之家",
-     "zh": "奇瑞 iCAR 国内第 20 万台整车下线，主打“方盒子”SUV"
     },
     {
      "title": "企业志 | 阿里健康：氢离子10亿估值背后的AI医疗布局",
@@ -1793,44 +1833,12 @@
      "zh": "企业志 | 阿里健康：氢离子10亿估值背后的AI医疗布局"
     },
     {
-     "title": "449 元 Nothing CMF Buds Pro 2 耳机国行发售：50 dB 混合主动降噪，双驱动声学、43h 续航",
-     "link": "https://www.ithome.com/1/047/216.htm",
-     "pubDate": "Thu, 24 Dec 2026 14:17:39 GMT",
-     "summary": "IT之家 12 月 24 日消息，CMF by Nothing Buds Pro 2 已在京东开售，提供深灰、浅灰、橙色、蓝色四种配色，定价为 449 元，晒单返 20 元红包。 京东 NOTHING CMF by Nothing Buds Pro 2 蓝牙耳机真无线降噪耳机【礼物】 时尚个性 深灰色 449 元 直达链接 这款耳机支持 50 dB 混合主动降噪，降噪频率范围可达 5000 Hz，并支持智能自适应模式。耳机同时提供通透模式；支持 360° 空间音频，基于 HRTF 头部相关传输函数算法。 声学配置上，耳机采用双驱动设计，由 11mm 钛涂层低音驱动器和 6mm 微平面高音扬声器",
-     "source": "IT之家",
-     "zh": "449 元 Nothing CMF Buds Pro 2 耳机国行发售：50 dB 混合主动降噪，双驱动声学、43h 续航"
-    },
-    {
      "title": "耐克裁掉19年“老员工”杜兰特，曾经的神鞋也卖不动了？",
      "link": "https://www.huxiu.com/article/4916748.html?f=rss",
      "pubDate": "Thu, 24 Dec 2026 22:14:27 +0800",
      "summary": "本文来自微信公众号： 酷玩实验室 ，作者：酷玩实验室 谁能想到呢，终身offer也有被收回的一天。 12月21日，耐克宣布与合作了19年的NBA球星杜兰特终止合作，即刻生效。不少网友一脸懵：啊？他们签的不是终身合同吗？ 果然打工人还是不好干啊！ 01、终身合同也能被裁？ 按照杜兰特本人的说法，这次被耐克解约，是因为他投资了一个青少年篮球联赛。有意思的是，2023年双方签订终身合同时，还特意提到，未来将在青少年篮球领域展开更多合作。 怎么杜兰特真掏钱给孩子们办比赛，耐克反倒不乐意了？ 其实，耐克自己就经营着一个精英青少年篮球联赛（EYBL），按照耐克旗下Jr.EYBL联赛2024年的比赛规则，参",
      "source": "虎嗅",
      "zh": "耐克裁掉19年“老员工”杜兰特，曾经的神鞋也卖不动了？"
-    },
-    {
-     "title": "799 元 JBL Tune Beam 3 真无线耳机国行上市：透明充电盒、10mm 动圈、48 小时续航",
-     "link": "https://www.ithome.com/1/047/209.htm",
-     "pubDate": "Thu, 24 Dec 2026 14:10:49 GMT",
-     "summary": "IT之家 12 月 24 日消息，JBL TUNE BEAM 3 真无线自适应主动降噪耳机已在京东开售，定价 1299 元，首发 799 元，提供清新绿、水晶白、丹青黑三种配色。 京东 JBL【圣诞重磅新品】TUNE BEAM3 真无线自适应主动降噪耳塞 晶透长续航 快速充电 入耳式 圣诞好礼 799 元 直达链接 这款耳机采用透明外壳充电盒，可看到内部电子元器件。机身自带挂绳孔，标配原装编织挂绳，外观为鹅卵石造型。 耳机内置 10mm 动圈单元，支持 JBL Pure Bass Sound 和 JBL Spatial Sound 空间音频。空间音频提供电影、音乐、游戏三种模式。 这款耳机支持",
-     "source": "IT之家",
-     "zh": "799 元 JBL Tune Beam 3 真无线耳机国行上市：透明充电盒、10mm 动圈、48 小时续航"
-    },
-    {
-     "title": "Rust 1.101.0",
-     "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-     "pubDate": "Thu, 24 Dec 2026 14:10:34 +0000",
-     "summary": "Article URL: https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/ Comments URL: https://news.ycombinator.com/item?id=51037898 Points: 22 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "生锈 1.101.0"
-    },
-    {
-     "title": "微信严打“有偿辅助解封”行为：兼职赚佣金可能成黑灰产帮凶",
-     "link": "https://www.ithome.com/1/047/207.htm",
-     "pubDate": "Thu, 24 Dec 2026 14:09:48 GMT",
-     "summary": "IT之家 12 月 24 日消息，微信安全中心今日在公众号发文称，近期有不法分子以“兼职派单、动动手指赚佣金、扫码助力拿红包”等话术为诱饵，在网络平台、社群等渠道发布任务，招揽普通用户接单，为陌生账号提供辅助解封验证。 经核查，这些被辅助解封的账号多属于黑灰产账号，此前即因电信网络诈骗、网络赌博、色情引流、恶意营销等违法违规活动被处置，解封后多被再次用于同类活动。黑灰产团伙刻意隐瞒账号真实用途，借助普通用户的辅助突破平台风控，持续盘活违规账号，危害平台生态与广大用户财产安全。 IT之家了解到，辅助验证本是微信面向真实好友设置的安全机制，用于协助正常误触规则的账号完成核验恢复，并非可供交易、接单",
-     "source": "IT之家",
-     "zh": "微信严打“有偿辅助解封”行为：兼职赚佣金可能成黑灰产帮凶"
     },
     {
      "title": "追觅科技：从700亿到50亿，一场“无边界”扩张的估值自由落体",
@@ -1889,14 +1897,6 @@
      "zh": "人形机器人进厂，自动化设备榜前十有五家工控企业"
     },
     {
-     "title": "Loyal Puli 1.5",
-     "link": "https://loyal.ai/puli1.5",
-     "pubDate": "Thu, 24 Dec 2026 13:33:24 +0000",
-     "summary": "Article URL: https://loyal.ai/puli1.5 Comments URL: https://news.ycombinator.com/item?id=51037432 Points: 34 # Comments: 13",
-     "source": "Hacker News",
-     "zh": "忠诚埔里1.5"
-    },
-    {
      "title": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance&apos;s CEO as the head of the AI unit Seed (The Information)",
      "link": "https://www.techmeme.com/261224/p17#a261224p17",
      "pubDate": "Thu, 24 Dec 2026 08:30:00 -0500",
@@ -1905,28 +1905,12 @@
      "zh": "资料来源：2025 年加入字节跳动的前 DeepMind 研究员吴永辉，在被字节跳动 CEO 接替担任 AI 部门 Seed 负责人后即将离职（The Information）"
     },
     {
-     "title": "Show HN: BUSE – Block Devices in Userspace",
-     "link": "https://github.com/guilt/buse",
-     "pubDate": "Thu, 24 Dec 2026 13:12:45 +0000",
-     "summary": "Article URL: https://github.com/guilt/buse Comments URL: https://news.ycombinator.com/item?id=51037202 Points: 8 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "显示 HN：BUSE – 用户空间中的块设备"
-    },
-    {
      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
      "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
      "pubDate": "Thu, 24 Dec 2026 13:00:41 +0000",
      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
      "source": "Ars Technica",
      "zh": "2026 年最好的技术并不是公司希望我购买的东西"
-    },
-    {
-     "title": "OpenAI has banned composing music in Codex",
-     "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-     "pubDate": "Thu, 24 Dec 2026 12:47:51 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 97 # Comments: 46",
-     "source": "Hacker News",
-     "zh": "OpenAI 禁止在 Codex 中创作音乐"
     },
     {
      "title": "A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters)",
@@ -1945,20 +1929,36 @@
      "zh": "我们对 2026 年航天领域做出了一些重大预测。我们做得怎么样？"
     },
     {
-     "title": "Meta Glasses Banned in the Netherlands",
-     "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-     "pubDate": "Thu, 24 Dec 2026 11:45:46 +0000",
-     "summary": "Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602 Comments URL: https://news.ycombinator.com/item?id=51036267 Points: 384 # Comments: 59",
-     "source": "Hacker News",
-     "zh": "荷兰禁止​​使用 Meta 眼镜"
+     "title": "OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI)",
+     "link": "https://www.techmeme.com/261224/p15#a261224p15",
+     "pubDate": "Thu, 24 Dec 2026 06:30:01 -0500",
+     "summary": "OpenAI : OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 &nbsp; &mdash;&nbsp; Update on December 23, 2026: We are sharing an interim update to our November report.&nbsp; The most significan",
+     "source": "Techmeme",
+     "zh": "OpenAI 更新了其聚合能力指标 (ECI)，添加了 7 个内部模型，显示 2026 年能力得分将提高 22 分，高于 2025 年的约 9 分 (OpenAI)"
     },
     {
-     "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-     "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-     "pubDate": "Thu, 24 Dec 2026 11:35:41 +0000",
-     "summary": "Article URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct Comments URL: https://news.ycombinator.com/item?id=51036197 Points: 682 # Comments: 316",
-     "source": "Hacker News",
-     "zh": "荷兰法官禁止使用 Meta 眼镜，立即生效"
+     "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
+     "link": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
+     "pubDate": "Thu, 24 Dec 2026 11:30:00 +0000",
+     "summary": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more.",
+     "source": "WIRED",
+     "zh": "6 个最佳预付费电话套餐 (2026)：Tello、Boost、Google Fi 等"
+    },
+    {
+     "title": "Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have \"substantially different creative writing styles\" (Pangram)",
+     "link": "https://www.techmeme.com/261224/p14#a261224p14",
+     "pubDate": "Thu, 24 Dec 2026 06:10:01 -0500",
+     "summary": "Pangram : Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have &ldquo;substantially different creative writing styles&rdquo; &nbsp; &mdash;&nbsp; Pangram 4.2 is an AI detection model released by Pangram Labs.&nbsp; Pangram 4.2 is a retraining o",
+     "source": "Techmeme",
+     "zh": "Pangram 发布了 Pangram 4.2，改进了对 GPT-6.3 Astra 等具有“截然不同的创意写作风格”的前沿 AI 模型的检测 (Pangram)"
+    },
+    {
+     "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
+     "link": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
+     "pubDate": "Thu, 24 Dec 2026 11:02:00 +0000",
+     "summary": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?",
+     "source": "WIRED",
+     "zh": "EcoFlow Titan 5000 Plus 评论：值得购买停电保险吗？"
     }
    ]
   },
@@ -2217,20 +2217,132 @@
    "total": 13,
    "items": [
     {
+     "title": "Long-shot trade eyes $700M if 10-year U.S. Treasury yield falls below 4%",
+     "link": "https://seekingalpha.com/news/4686629-long-shot-trade-eyes-700m-if-10-year-u-s-treasury-yield-falls-below-4-percent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 10:01:38 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "如果10年期美国国债收益率跌破4%，贸易目标将达到7亿美元"
+    },
+    {
+     "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+     "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 15:01:00 GMT",
+     "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
+     "source": "MarketWatch",
+     "zh": "“我应该退休去当保姆奶奶吗？”是我们今年最受欢迎的退休问题"
+    },
+    {
+     "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+     "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 15:01:00 GMT",
+     "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
+     "source": "MarketWatch",
+     "zh": "现在预订春假航班是值得的——是的，在假期期间——如果你使用这个旅行技巧"
+    },
+    {
+     "title": "National Grid, Endesa lead 10 top-rated foreign utilities stocks at year-end",
+     "link": "https://seekingalpha.com/news/4686631-national-grid-endesa-lead-10-top-rated-foreign-utilities-stocks-at-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 10:00:51 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "国家电网、Endesa 领衔年末 10 只最受好评的外国公用事业股"
+    },
+    {
+     "title": "Roundhill Magnificent Seven Covered Call ETF declares $0.2074 dividend",
+     "link": "https://seekingalpha.com/news/4686634-roundhill-magnificent-seven-covered-call-etf-declares-0_2074-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 10:00:43 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Roundhill Magnificent Seven Covered Call ETF 宣布股息 0.2074 美元"
+    },
+    {
+     "title": "Morgan Dempsey Large Cap Value ETF declares $0.18 dividend",
+     "link": "https://seekingalpha.com/news/4686633-morgan-dempsey-large-cap-value-etf-declares-0_18-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 09:59:28 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "摩根登普西大盘价值 ETF 宣布派息 0.18 美元"
+    },
+    {
+     "title": "美股加密货币概念股走高 Strategy涨近5%",
+     "link": "https://finance.eastmoney.com/news/1351,202612243963677625.html",
+     "pubDate": "Thu, 24 Dec 2026 22:59:07 +0800",
+     "summary": "美股加密货币概念股走高，Strategy涨近5%，Coinbase、Circle涨超2%。比特币盘中涨幅扩大，重回4.9万美元关口上方。 （文章来源： 东方财富 (国际)快讯）",
+     "source": "东方财富股票",
+     "zh": "美股加密货币概念股走高 Strategy涨近5%"
+    },
+    {
+     "title": "Freedom 100 Emerging Markets ETF declares $0.7922 dividend",
+     "link": "https://seekingalpha.com/news/4686632-freedom-100-emerging-markets-etf-declares-0_7922-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 09:58:24 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Freedom 100 新兴市场 ETF 宣布股息 0.7922 美元"
+    },
+    {
+     "title": "Anthropic创下新的记录新高",
+     "link": "https://finance.eastmoney.com/news/11228,202612243963677566.html",
+     "pubDate": "Thu, 24 Dec 2026 22:58:18 +0800",
+     "summary": "Anthropic 盘中一度上涨4.5%，创下新的记录新高，最新总市值约2.1万亿美元。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "Anthropic创下新的记录新高"
+    },
+    {
+     "title": "今夜！A股 三大利好来袭！",
+     "link": "https://finance.eastmoney.com/news/1354,202612243963677058.html",
+     "pubDate": "Thu, 24 Dec 2026 22:57:04 +0800",
+     "summary": "多则利好消息传来！ 首先， 央行行长潘功胜与证监会主席吴清12月24日举行会谈 。双方就共同推动用好支持资本市场两项工具，进一步优化中央汇金公司的 类“平准基金”功能 ，提供充足流动性保障等议题进行了深入讨论。 其次，A股 存储芯片 龙头 兆易创新 （603986）的实控人火速完成 增持计划 ，另有多家A股公司抛出增持或 回购计划 。 第三， 国际投行密集看多中国资产 。 高盛 预计2027年 MSCI中国 指数和沪深300指数将分别升至85点和4500点。 一场重要会谈 12月24日傍晚，据央行网站消息，2026年12月24日，中国人民 银行 行长潘功胜与中国证监会主席吴清举行会谈。双方就共",
+     "source": "东方财富股票",
+     "zh": "今夜！A股 三大利好来袭！"
+    },
+    {
+     "title": "加密货币走高",
+     "link": "https://finance.eastmoney.com/news/11790,202612243963676379.html",
+     "pubDate": "Thu, 24 Dec 2026 22:56:26 +0800",
+     "summary": "加密货币走高，截至目前，比特币日内涨4.84%，报48936美元；以太坊涨4.85%，报1573.95美元。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "加密货币走高"
+    },
+    {
+     "title": "翰森制药：阿美替尼三项新增适应症申请获英国药品与保健品监管局确认受理",
+     "link": "https://hk.eastmoney.com/news/1535,202612243963678145.html",
+     "pubDate": "Thu, 24 Dec 2026 22:55:50 +0800",
+     "summary": "翰森制药 (03692.HK)公告，近日，本集团 创新药 阿美替尼的三项新增适应症申请已获英国药品与 保健品 监管局确认受理。适应症分别为：(i)用于既往接受过手术完全切除、具有表皮生长因子受体(EGFR)突变的II-IIIB期非小细胞肺癌(NSCLC)成人患者的辅助治疗；(ii)用于接受含铂放化疗期间或之后未出现疾病进展，及具有EGFR突变的局部晚期、不可切除(III期)NSCLC成人患者的治疗；以及(iii)联合培美曲塞和铂类化疗药物用于具有EGFR突变的晚期NSCLC成人患者的一线治疗。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "翰森制药：阿美替尼三项新增适应症申请获英国药品与保健品监管局确认受理"
+    },
+    {
+     "title": "Coinbase sees tokenization, stablecoins and onchain trading driving crypto growth in 2027",
+     "link": "https://seekingalpha.com/news/4686628-coinbase-sees-tokenization-stablecoins-and-onchain-trading-driving-crypto-growth-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 09:55:24 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Coinbase 认为代币化、稳定币和链上交易将推动 2027 年加密货币增长"
+    },
+    {
+     "title": "优必选机器人跨界“卖奶茶”！CFO详解商业化新布局",
+     "link": "https://finance.eastmoney.com/news/11223,202612243963676180.html",
+     "pubDate": "Thu, 24 Dec 2026 22:54:55 +0800",
+     "summary": "【导读】 优必选 拓展商业服务场景，张钜预计2027年工业场景部分岗位有望实现规模化收入 继进入 汽车 制造、 消费电子 等工业场景后， 优必选 将 机器人 带进了奶茶店。 12月24日，中国基金报记者获悉， 优必选 与新茶饮品牌茉莉奶白联合打造的 全球首家茉莉奶白具身智能 机器人 茶饮旗舰店 ，将于12月28日正式开业。不同类型的 机器人 将在门店承担迎宾、点单、制茶、互动等工作。 “奶茶店只是商业服务的一个开始。”优必选CFO兼董秘张钜在接受记者采访时表示，相较于工业制造和家庭消费场景，商业服务场景的需求更为多元，有望为具身智能 机器人 打开新的市场空间。 在张钜看来，随着大模型技术持续突",
+     "source": "东方财富股票",
+     "zh": "优必选机器人跨界“卖奶茶”！CFO详解商业化新布局"
+    },
+    {
+     "title": "圣诞节前夕AI交易延续复苏，标普有望录得周线两连涨，Anthropic涨超4%，美债持平，金涨油跌",
+     "link": "https://wallstreetcn.com/articles/3788839",
+     "pubDate": "Thu, 24 Dec 2026 22:48:22 +0800",
+     "summary": "圣诞节前夕，美股期指延续反弹势头，人工智能股票的回暖为市场提供支撑。标普500指数有望自9月初以来首次连续两周上涨。 周四美股开盘，标普500指数涨0.24%，道琼斯工业平均指数涨0.26%，纳斯达克综合指数涨0.33%，纳斯达克100指数涨0.3%。 个股方面，Anthropic涨4.1%，特斯拉、谷歌A、Nebius集团、苹果、CoreWeave等至多涨1%，Cerebras系统、阿斯麦ADR、英伟达、美光、闪迪、SK海力士ADR至多跌1.5%。稀土概念股中，Critical Metals跌10%，USA Rare Earth跌9.1%，MP材料跌6.6%。XPLR Infrastruct",
+     "source": "华尔街见闻",
+     "zh": "圣诞节前夕AI交易延续复苏，标普有望录得周线两连涨，Anthropic涨超4%，美债持平，金涨油跌"
+    },
+    {
      "title": "Business is booming in the year-round Christmas town",
      "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
      "pubDate": "Thu, 24 Dec 2026 14:45:10 GMT",
      "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
      "source": "CNBC",
      "zh": "圣诞小镇一年四季生意兴隆"
-    },
-    {
-     "title": "Wall Street rises on Christmas Eve as the U.S. and China extend trade truce",
-     "link": "https://seekingalpha.com/news/4686614-wall-street-rises-on-christmas-eve-as-the-us-and-china-extend-trade-truce?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 09:44:14 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "随着美国和中国延长贸易休战协议，华尔街股市在平安夜上涨"
     },
     {
      "title": "扩表放缓打开负债调整窗口，股份行年内净偿还超万亿同业存单",
@@ -2249,14 +2361,6 @@
      "zh": "实测腾讯首个金融Personal Agent"
     },
     {
-     "title": "LeBron James sticks with Nike, ends relationship with Futures League",
-     "link": "https://seekingalpha.com/news/4686624-lebron-james-sticks-with-nike-ends-relationship-with-futures-league?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 09:33:10 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "勒布朗·詹姆斯坚持与耐克合作，结束与未来联盟的关系"
-    },
-    {
      "title": "莲花汽车调整营销体系 欲以圈层运营推进增长",
      "link": "http://www.eeo.com.cn/2026/1224/1139109.shtml",
      "pubDate": "Thu, 24 Dec 2026 22:30:51 +0800",
@@ -2273,44 +2377,12 @@
      "zh": "交易商协会：坚持“零容忍” 进一步强化自律管理"
     },
     {
-     "title": "Tiziana Life Sciences rises after CEO, Executive Chairman and Founder acquire shares",
-     "link": "https://seekingalpha.com/news/4686584-tiziana-life-sciences-announces-acquisition-of-shares-by-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 09:24:30 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "首席执行官、执行主席和创始人收购股份后 Tiziana Life Sciences 股价上涨"
-    },
-    {
-     "title": "Petrobras, EDF to develop $212M wind farm in Brazil",
-     "link": "https://seekingalpha.com/news/4686620-petrobras-edf-to-develop-212m-wind-farm-in-brazil?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 09:22:01 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "巴西国家石油公司 (Petrobras) 与法国电力公司 (EDF) 将斥资 2.12 亿美元在巴西开发风电场"
-    },
-    {
      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
      "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
      "pubDate": "Thu, 24 Dec 2026 14:18:35 GMT",
      "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
      "source": "CNBC",
      "zh": "12 位匿名高管预测 2027 年将震撼体育和媒体的事件"
-    },
-    {
-     "title": "Defiance US 100 Tech Ex Software ETF declares $0.0494 dividend",
-     "link": "https://seekingalpha.com/news/4686623-defiance-us-100-tech-ex-software-etf-declares-0_0494-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 09:14:20 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Defiance US 100 Tech Ex Software ETF 宣布股息 0.0494 美元"
-    },
-    {
-     "title": "Defiance Robotics Actuators ETF declares $0.0148 dividend",
-     "link": "https://seekingalpha.com/news/4686622-defiance-robotics-actuators-etf-declares-0_0148-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 09:13:54 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Defiance Robotics Actuators ETF 宣布派息 0.0148 美元"
     },
     {
      "title": "禾元生物：选举产生第五届董事会并聘任高级管理人员",
@@ -2374,7 +2446,7 @@
      "pubDate": "Thu, 24 Dec 2026 13:15:00 GMT",
      "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
      "source": "MarketWatch",
-     "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
+     "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我应该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
     },
     {
      "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
@@ -2383,78 +2455,6 @@
      "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
      "source": "MarketWatch",
      "zh": "山姆·奥尔特曼在提出新的联邦护栏时警告说，人工智能正变得比人类更聪明"
-    },
-    {
-     "title": "AI巨头全球扫书！Anthropic从亚洲采购超850吨，韩国出版社接连收到“神秘大单”",
-     "link": "https://wallstreetcn.com/articles/3788846",
-     "pubDate": "Thu, 24 Dec 2026 20:55:22 +0800",
-     "summary": "为争夺高质量AI训练数据，Anthropic等美国科技巨头已将触角延伸至亚洲传统出版市场，以\"买书—切脊—扫描—销毁\"的流水线方式系统性地将纸质书转化为训练语料，规模之大令出版业始料未及。 韩国出版协会12月24日发布的调查报告显示，在受访的121家出版社中，逾四分之一曾在过去三年内收到来自陌生客户的大批量购书请求，但多数出版社当时并未意识到这些订单与AI训练有关。 据媒体对国际货运数据库的调查， Anthropic代号\"巴拿马计划\"（Project Panama）的图书采购项目已从韩国、日本等国家与地区累计购入超850吨纸质书。 这股采购潮背后，是美国法院在版权诉讼中确立的合理使用规则——合",
-     "source": "华尔街见闻",
-     "zh": "AI巨头全球扫书！Anthropic从亚洲采购超850吨，韩国出版社接连收到“神秘大单”"
-    },
-    {
-     "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
-     "link": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
-     "pubDate": "Thu, 24 Dec 2026 12:55:00 GMT",
-     "summary": "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
-     "source": "MarketWatch",
-     "zh": "英伟达如何从全球最有价值公司的宝座上跌落——一张图表"
-    },
-    {
-     "title": "You could have over $400 in unused perks hiding in your subscriptions",
-     "link": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
-     "pubDate": "Thu, 24 Dec 2026 12:48:00 GMT",
-     "summary": "Time to check whether those recurring charges are worth your hard-earned money.",
-     "source": "MarketWatch",
-     "zh": "您的订阅中可能隐藏着超过 400 美元的未使用福利"
-    },
-    {
-     "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
-     "link": "https://wallstreetcn.com/articles/3782813",
-     "pubDate": "Thu, 24 Dec 2026 20:26:54 +0800",
-     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
-     "source": "华尔街见闻",
-     "zh": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！"
-    },
-    {
-     "title": "单任务成本暴降88%！Anthropic证明：更强模型也能更省钱？",
-     "link": "https://wallstreetcn.com/articles/3788844",
-     "pubDate": "Thu, 24 Dec 2026 20:24:08 +0800",
-     "summary": "Anthropic最新旗舰模型Claude Opus 5.6在刷新多项性能排行榜榜首的同时，单任务执行成本较上代模型大幅缩减约88%，印证了一个新的竞争逻辑： 模型能力与成本效率可以同向改善，二者共同构筑起更深的护城河。 Anthropic本周正式推出Claude Opus 5.6和Sonnet 5.6。根据杰富瑞最新发布的报告，前者在SemiAnalysis GDPx排行榜中以33.7%的得分摘得榜首，并以65分夺得AA智能指数综合最高分，高于竞争对手GPT-6.3 Astra的61分，同时在科学推理、代码生成和智能体自动化等核心指标上全面超越上代产品。定价方面，每百万输入/输出token仍",
-     "source": "华尔街见闻",
-     "zh": "单任务成本暴降88%！Anthropic证明：更强模型也能更省钱？"
-    },
-    {
-     "title": "曾年销6亿的拉面说清空线上店铺，新消费速食品牌步入出清期",
-     "link": "https://wallstreetcn.com/articles/3788842",
-     "pubDate": "Thu, 24 Dec 2026 18:25:13 +0800",
-     "summary": "曾创下年销售额6亿元纪录的网红速食拉面品牌“拉面说”，在创立十年后走到了停业的边缘。 近日，曾在电商平台一年狂卖数亿元的“拉面说”已经清空天猫、淘宝、抖音、微信服务号等各大平台的线上店铺。其中天猫旗舰店拥有约490万粉丝，店内仅剩“购物金”一项，商品页均显示“已过期”或“已下架”，人工客服也不再应答。12月24日，红星资本局致电该公司在工商信息渠道披露的电话，接电话人员回应“关掉了，不卖了”，未说明具体原因。 拉面说的运营主体为上海锐舒电子商务有限公司。工商及司法公示信息显示，该公司目前卷入20余起司法案件，案由涉及商标权纠纷、房屋租赁、银行借款和供应商货款等，被执行总金额约75.56万元。2",
-     "source": "华尔街见闻",
-     "zh": "曾年销6亿的拉面说清空线上店铺，新消费速食品牌步入出清期"
-    },
-    {
-     "title": "The SpaceX moonshot | FT Film",
-     "link": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1?syn-25a6b1a6=1",
-     "pubDate": "Thu, 24 Dec 2026 05:01:35 GMT",
-     "summary": "SpaceX’s $1.8tn IPO: can Musk deliver?",
-     "source": "Financial Times",
-     "zh": "SpaceX 登月计划 |金融时报薄膜"
-    },
-    {
-     "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
-     "link": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
-     "pubDate": "Thu, 24 Dec 2026 05:00:18 GMT",
-     "summary": "Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’",
-     "source": "Financial Times",
-     "zh": "尽管人工智能支出蓬勃发展，华尔街股票回购仍创下 1.2 万亿美元的纪录"
-    },
-    {
-     "title": "Trump family crypto ventures hard hit in digital assets slump",
-     "link": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
-     "pubDate": "Thu, 24 Dec 2026 05:00:18 GMT",
-     "summary": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
-     "source": "Financial Times",
-     "zh": "特朗普家族的加密企业在数字资产暴跌中遭受重创"
     }
    ]
   },
@@ -2464,6 +2464,22 @@
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
+     "link": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
+     "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
+     "summary": "We already know Swarovski produces some outstanding optics — so could the NL Pure 10x52s be the perfect happy medium for both stargazing and birdwatching in one?",
+     "source": "Live Science",
+     "zh": "Swarovski NL Pure 10x52 评论：他们能同时掌握观鸟和观星吗？"
+    },
+    {
+     "title": "Can we mine Earth's hydrogen?",
+     "link": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen",
+     "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
+     "summary": "Reservoirs of hydrogen gas that form naturally in Earth's crust could help humans decarbonize. The challenges now are finding these accumulations and working out how best to mine them, experts say.",
+     "source": "Live Science",
+     "zh": "我们可以开采地球上的氢吗？"
+    },
     {
      "title": "What does 'Yellowstone' mean?",
      "link": "https://www.livescience.com/planet-earth/science-word-of-the-day-yellowstone",
@@ -2513,14 +2529,6 @@
      "zh": "成员之间的工资不平等阻碍了工会的发展"
     },
     {
-     "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
-     "link": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
-     "pubDate": "Wed, 23 Dec 2026 19:17:32 +0000",
-     "summary": "The 3,200-year-old tomb of an Egyptian prince has been discovered in Egypt. He is regarded by some as the world's \"first archaeologist\" for his interest in restoring historical remains.",
-     "source": "Live Science",
-     "zh": "埃及发现拉美西斯二世儿子 3200 年前的坟墓，“绝对壮观”"
-    },
-    {
      "title": "Hundreds of papers include randomly generated data",
      "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
      "pubDate": "Wed, 23 Dec 2026 17:50:51 +0000",
@@ -2543,14 +2551,6 @@
      "summary": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in life could offer meaningful heart protection.",
      "source": "ScienceDaily",
      "zh": "我们开始服用他汀类药物是否太晚了？一项针对近 20,000 名年轻人的研究提供了线索"
-    },
-    {
-     "title": "'The universe is littered': How the James Webb telescope's view of the most gigantic ancient black holes is rewriting cosmology",
-     "link": "https://www.livescience.com/space/black-holes/the-universe-is-littered-how-the-james-webb-telescopes-view-of-the-most-gigantic-ancient-black-holes-is-rewriting-cosmology",
-     "pubDate": "Wed, 23 Dec 2026 17:02:26 +0000",
-     "summary": "Since its launch in December 2021, the James Webb Space Telescope has been spotting enormous black holes in the early universe that defy all expectations. Now, astronomers are finally deciphering the origins of these cosmic behemoths.",
-     "source": "Live Science",
-     "zh": "“宇宙里到处都是垃圾”：詹姆斯·韦伯望远镜对最巨大古代黑洞的看法如何改写宇宙学"
     },
     {
      "title": "Study may explain how the adult brain can learn new information quickly",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/24 09:51:57",
+ "generated_at": "2026/12/24 10:01:13",
  "recent_days": 7,
  "industries": [
   {
@@ -922,6 +922,14 @@ window.INDUSTRY_DATA = {
      "zh": "PPL, Camus Energy partner on flexible interconnection for data centers"
     },
     {
+     "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
+     "link": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+     "pubDate": "Wed, 23 Dec 2026 10:34:13 -0500",
+     "summary": "The announcement follows Texas regulators&rsquo; approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.",
+     "source": "Utility Dive",
+     "zh": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania"
+    },
+    {
      "title": "Germany finalizes grid tariff reform, keeps battery storage deadline",
      "link": "https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline/",
      "pubDate": "Wed, 23 Dec 2026 15:05:00 +0000",
@@ -1040,14 +1048,6 @@ window.INDUSTRY_DATA = {
      "summary": "PV Tech spoke to LevelTen's Plácido Ostos about the company's work in 2026 and financial trends to look out for in 2027.",
      "source": "PV Tech",
      "zh": "Hybrid dealmaking and robust economics: LevelTen looks ahead to solar finance trends in 2027"
-    },
-    {
-     "title": "Capturing silver from end-of-life solar cells with tin–bismuth alloys",
-     "link": "https://www.pv-magazine.com/2026/12/23/capturing-silver-from-end-of-life-solar-cells-with-tin-bismuth-alloys/",
-     "pubDate": "Wed, 23 Dec 2026 09:45:00 +0000",
-     "summary": "Researchers developed an acid-leaching-free method to extract silver from discarded crystalline silicon solar cells using molten tin–bismuth alloys. Under optimized conditions, the process removed 95.49% of the silver from the solar cell powder. The post Capturing silver from end-of-life solar cells",
-     "source": "pv magazine",
-     "zh": "Capturing silver from end-of-life solar cells with tin–bismuth alloys"
     }
    ]
   },
@@ -1314,20 +1314,20 @@ window.INDUSTRY_DATA = {
      "zh": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission"
     },
     {
-     "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
-     "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
-     "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
-     "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
-     "source": "Space.com",
-     "zh": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes"
-    },
-    {
      "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
      "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
      "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
      "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
      "source": "Space.com",
      "zh": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet"
+    },
+    {
+     "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
+     "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
+     "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
+     "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
+     "source": "Space.com",
+     "zh": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes"
     },
     {
      "title": "Christmas in Low Earth Orbit",
@@ -1714,12 +1714,36 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "美邦服饰曝现金流危机：员工欠薪，股价已至退市边缘",
+     "link": "https://www.huxiu.com/article/4916424.html?f=rss",
+     "pubDate": "Thu, 24 Dec 2026 09:45:00 +0800",
+     "summary": "本文来自微信公众号： 界面新闻 ，作者：朱咏玲 12月22日，有美邦服饰员工向界面新闻爆料，美邦服饰拖欠大批员工数月的工资和公积金，被欠薪员工的维权群人数已超150人。 美邦服饰员工辛涛（化名）向界面新闻提供的工资转账记录显示，公司仅按上海月最低工资标准向其发放2026年7月和8月工资，即2740元，9月工资正常发放，10月和11月的工资至今未到账。未正常发薪的四个月，公司也并未向其提供工资条。 公积金则更早就断缴了。按照《住房公积金管理条例》，公积金由个人和单位共同缴纳，个人部分由公司从工资中代扣代缴。辛涛表示，公司一直从其工资中扣除公积金，但今年5月起，其公积金账户再无进账。辛涛向界面新闻",
+     "source": "虎嗅",
+     "zh": "美邦服饰曝现金流危机：员工欠薪，股价已至退市边缘"
+    },
+    {
+     "title": "京东官宣注资之后，追觅再获 6000 万美元贷款",
+     "link": "https://www.ithome.com/1/046/661.htm",
+     "pubDate": "Thu, 24 Dec 2026 01:44:50 GMT",
+     "summary": "IT之家 12 月 24 日消息，据界面新闻今日报道，几乎在京东集团官宣向追觅科技注资的同时，另一笔资金支持也接近达成。 国际金融公司 IFC 于 12 月 18 日披露，董事会已批准向追觅科技提供 6,000 万美元 （IT之家注：现汇率约合 4.03 亿元人民币） 贷款 。这意味着追觅已经通过了最关键的审批关口，只待正式签署协议，即可进入拨款流程。 IFC 表示，6,000 万美元贷款主要用于 追觅在越南、马来西亚和泰国搭建开发、采购、生产和分销产品的本地生态系统 。 同时 IFC 还有意为追觅协调其他商业银行的平行贷款。 京东集团 12 月 22 日发布声明称 ，决定向追觅科技注资，帮助",
+     "source": "IT之家",
+     "zh": "京东官宣注资之后，追觅再获 6000 万美元贷款"
+    },
+    {
      "title": "美客多墨西哥入驻后物流仓配人手排期怎么安排？",
      "link": "https://www.baijing.cn/question/639628",
      "pubDate": "Thu, 24 Dec 2026 01:43:06 +0000",
      "summary": "刚拿到美客多墨西哥站入驻资质，团队3个人，其中1个兼职做客服，月预算2万比索。用了平台官方物流Full仓，但第一次预约入仓就卡在打包和贴标，备货1200件SKU，从确认入仓到发货只有5天，人手根本排不开。也试过找本地第三方仓代贴标，报价每件加收8比索。现在纠结是继续用Full仓但把SKU砍到300件先跑，还是改自发货用美客多物流配送。想听同行判断，在人力只有3人的情况下，Full仓和自发货怎么取舍？",
      "source": "白鲸出海",
      "zh": "美客多墨西哥入驻后物流仓配人手排期怎么安排？"
+    },
+    {
+     "title": "AI 掀起华尔街“冰火两重天”：顶尖交易员狂涨薪，初级分析师饭碗难保",
+     "link": "https://www.ithome.com/1/046/660.htm",
+     "pubDate": "Thu, 24 Dec 2026 01:42:59 GMT",
+     "summary": "IT之家 12 月 24 日消息，彭博社昨日（12 月 23 日）发布博文，报道称在 AI 基建融资火爆背景下，引发华尔街金融两极分化， 有人涨薪走上人生新巅峰、有人却饭碗难保。 报告指出 AI 基建融资热潮推高了美国资产支持证券（ABS）的发行量，今年 ABS 销售额约 3,890 亿美元 （IT之家注：现汇率约合 2.61 万亿元人民币） ，同比增长约 6%，是金融危机以来的最高水平。 根据猎头公司 Options Group 预测，美国证券化产品销售与交易人员的平均总薪酬（含薪资和奖金）将比 2025 年增长 4.7%。 Options Group 首席执行官迈克 · 卡普表示，大型银行",
+     "source": "IT之家",
+     "zh": "AI 掀起华尔街“冰火两重天”：顶尖交易员狂涨薪，初级分析师饭碗难保"
     },
     {
      "title": "高盛：明年消费电子还要涨价",
@@ -1736,6 +1760,14 @@ window.INDUSTRY_DATA = {
      "summary": "但大红果不是视频模型厂商追求的大结果。",
      "source": "钛媒体",
      "zh": "红果亦是果：AI视频借短剧跨越死亡谷"
+    },
+    {
+     "title": "华为第三款阔直板手机来了：nova 17 View 今起开启预订",
+     "link": "https://www.ithome.com/1/046/657.htm",
+     "pubDate": "Thu, 24 Dec 2026 01:36:36 GMT",
+     "summary": "IT之家 12 月 24 日消息，@华为终端 宣布，华为 nova 17 View 将于 12 月 24 日 12:08 开启预订 。官方为该机推出的宣传语为“打破边界，自成风潮，一握便‘阔’不释手”。 今天早些时候，华为终端宣布，华为 nova 17 系列及全场景新品发布会定档 2027 年 1 月 5 日 14:30 。据悉，nova 17 View 将是继 Pura X View 和星芒 OSTA O1 Pro 之后的第三款华为阔直板手机。 消息称华为 nova 17 系列有“三杯”：标准版和超能版搭载麒麟 9010S 处理器， 而 nova 17 View 阔直板手机疑似会首发麒麟 9",
+     "source": "IT之家",
+     "zh": "华为第三款阔直板手机来了：nova 17 View 今起开启预订"
     },
     {
      "title": "Airbnb盯上演唱会，想在你订房前就做成生意",
@@ -1770,12 +1802,28 @@ window.INDUSTRY_DATA = {
      "zh": "具身智能，拐点将至"
     },
     {
+     "title": "“我们的老板是 ChatGPT”：当领导用 AI 管人，打工人快被逼疯了",
+     "link": "https://www.ithome.com/1/046/656.htm",
+     "pubDate": "Thu, 24 Dec 2026 01:31:07 GMT",
+     "summary": "IT之家 12 月 24 日消息，法新社昨日（12 月 23 日）报道，越来越多的管理者开始借助 AI 与团队沟通，从撰写普通邮件到打造 AI 虚拟形象，不一而足， 但这种做法正引发员工的不信任与反感。 报道指出随着生成式 AI 加速渗透职场， 企业内部的管理链条正被重塑，上下层之间的矛盾也愈发尖锐。 在不少科技公司和互联网企业中， 以“上传下达”为主要职责的中层管理者，正成为降本增效的首要对象。 企业希望借助 AI 工具完成信息汇总、进度跟踪和周报整理等工作，从而压缩管理层级，让决策者与一线员工更直接地沟通。 IT之家援引博文介绍，法国就业机构 APEC 的一项研究显示， 法国有 55% 的",
+     "source": "IT之家",
+     "zh": "“我们的老板是 ChatGPT”：当领导用 AI 管人，打工人快被逼疯了"
+    },
+    {
      "title": "20元租一天LV，年轻人想换个“大结果”",
      "link": "https://www.tmtpost.com/8251100.html",
      "pubDate": "Thu, 24 Dec 2026 09:31:06 +0800",
      "summary": "给毛坯人生镶点金边。",
      "source": "钛媒体",
      "zh": "20元租一天LV，年轻人想换个“大结果”"
+    },
+    {
+     "title": "消息称 SK 海力士不再投片 128 层 NAND 闪存，加速工艺升级",
+     "link": "https://www.ithome.com/1/046/655.htm",
+     "pubDate": "Thu, 24 Dec 2026 01:29:19 GMT",
+     "summary": "IT之家 12 月 24 日消息，韩媒 the bell 当地时间 21 日报道称， SK 海力士已不再向其 128 层 V6 NAND 生产线投入新晶圆 ，生产线将在既有晶圆完成制造后停产。 IT之家了解到， SK 海力士在 2019 年实现了 128 层 3D NAND 的量产 ，后续又分别在 2022、2023、2024 年实现 176 层 V7、238 层 V8、321 层 V9 的量产。该企业目前最先进的 NAND 技术是 375 层 V10 。 从以往经验来看， 7 年的量产周期对于一个 NAND 节点来说相对偏长 。这与本轮存储器“超级周期”前低迷的市场行情有关：当时 SK 海力",
+     "source": "IT之家",
+     "zh": "消息称 SK 海力士不再投片 128 层 NAND 闪存，加速工艺升级"
     },
     {
      "title": "宽基ETF，爆量力度罕见",
@@ -1786,20 +1834,12 @@ window.INDUSTRY_DATA = {
      "zh": "宽基ETF，爆量力度罕见"
     },
     {
-     "title": "今年的流行语怎么这么招人烦？",
-     "link": "https://www.huxiu.com/article/4916406.html?f=rss",
-     "pubDate": "Thu, 24 Dec 2026 09:25:51 +0800",
-     "summary": "本文来自微信公众号： Vista看天下 ，作者：张雪莹，原文标题：《&ldquo;一看到内核稳定，我的内核就不稳定了&rdquo;，今年的流行语怎么这么招人烦？》，题图来自：视觉中国 2026年快过完了，你的主体性增强了吗？内核稳定了吗？学会课题分离了吗？拿到大结果了吗？ 如果你原本还算稳定的内核，读到这里已经有些不稳定了，欢迎参加今年网友自发举办的&ldquo;年度恶心词汇大赏&rdquo;。 每年年底，人们都习惯用几个流行语来概括过去一年的生活。今年，网友们似乎更关心另一件事，哪些词最好能随着2026年一起翻篇。 提名相当踊跃。除了上述几个词，&ldquo;配得感&rdquo;&ldquo",
-     "source": "虎嗅",
-     "zh": "今年的流行语怎么这么招人烦？"
-    },
-    {
-     "title": "一年被盗超 100 亿美元！2026 全球加密货币失窃额翻倍，创下历史新高",
-     "link": "https://www.ithome.com/1/046/652.htm",
-     "pubDate": "Thu, 24 Dec 2026 01:20:37 GMT",
-     "summary": "IT之家 12 月 24 日消息，区块链分析公司 Chainalysis 本月 17 日发布的报告显示，2026 年 1 月至 12 月初， 全球加密货币被盗金额已超过 100 亿美元 （IT之家注：现汇率约合 671.14 亿元人民币） ，创下历史新高，较 2025 年（43.4 亿美元 （现汇率约合 291.27 亿元人民币） ）增长一倍多。 其中，币安遭黑客攻击一案涉案金额达 64 亿美元 （现汇率约合 429.53 亿元人民币） ，约占全年损失的 65%。其中，针对加密货币服务平台的攻击造成近 90 亿美元 （现汇率约合 604.03 亿元人民币） 损失，约占报告所统计被盗总额的 88",
+     "title": "三星 Bixby 5.0 应用自动化功能曝光：可代替用户操控应用，但禁止跳过广告",
+     "link": "https://www.ithome.com/1/046/654.htm",
+     "pubDate": "Thu, 24 Dec 2026 01:26:21 GMT",
+     "summary": "IT之家 12 月 24 日消息，据 SammyGuru 当地时间 12 月 22 日报道，继谷歌为 Gemini 推出任务自动化功能后，三星也计划为旗下 AI 助手 Bixby 引入类似能力。 该媒体在 Bixby 5.0 测试版中发现了一项名为“应用自动化”（App automation）的新功能。 Bixby 可以代替用户打开应用，通过点击、输入文字及滑动屏幕等操作完成任务，整个过程用户均可实时观看。 据悉，该功能将在 Bixby 设置中拥有独立页面，用户可以自行选择允许 Bixby 操控的应用。根据应用代码中发现的字符串，用户还可以为每款应用分别设置“始终允许”“每次询问”或“永不允许",
      "source": "IT之家",
-     "zh": "一年被盗超 100 亿美元！2026 全球加密货币失窃额翻倍，创下历史新高"
+     "zh": "三星 Bixby 5.0 应用自动化功能曝光：可代替用户操控应用，但禁止跳过广告"
     },
     {
      "title": "The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10 (Reuters)",
@@ -1826,52 +1866,20 @@ window.INDUSTRY_DATA = {
      "zh": "英国独立站拒付率1.8%，备货和退货怎么影响申诉成功率？"
     },
     {
-     "title": "OpenAI 升级 ChatGPT 与 Codex 声音生成能力：支持高保真立体声，向所有付费用户开放",
-     "link": "https://www.ithome.com/1/046/651.htm",
-     "pubDate": "Thu, 24 Dec 2026 01:15:41 GMT",
-     "summary": "IT之家 12 月 24 日消息，美国太平洋时间 12 月 23 日下午 4 时 21 分（北京时间 12 月 24 日上午 8 时 21 分），OpenAI 通过旗下开发者官方账号宣布，已升级 ChatGPT 和 Codex 的声音生成能力。 用户现在可以为游戏、视频及虚拟世界生成逼真的音效、环境音、器乐和人声，并以高保真立体声进行分层混音。 OpenAI 同时发布了一段时长 1 分 07 秒的演示视频，并建议用户戴上耳机体验。 据 OpenAI 介绍，ChatGPT 和 Codex 现在可以调用专门为声音生成打造的模型。用户既可以为已有项目添加声音，也可以在创建新项目之初就将音频设计纳入其",
-     "source": "IT之家",
-     "zh": "OpenAI 升级 ChatGPT 与 Codex 声音生成能力：支持高保真立体声，向所有付费用户开放"
-    },
-    {
-     "title": "像追剧一样看书：安卓版 Kindle 应用推出“前情回顾”，专治忘剧情",
-     "link": "https://www.ithome.com/1/046/650.htm",
-     "pubDate": "Thu, 24 Dec 2026 01:13:40 GMT",
-     "summary": "IT之家 12 月 24 日消息，科技媒体 PhoneArena 昨日（12 月 23 日）发布博文，亚马逊宣布升级安卓版 Kindle 应用， 新增“剧情回顾”（Recaps）和“向本书提问”（Ask this Book）两项功能，帮助用户重新拾起中断已久的书籍或系列作品。 IT之家援引博文介绍，“剧情回顾”类似电视剧开头的“前情提要”，在开始阅读系列的下一本书之前，该功能会总结已读书籍的关键情节、人物和场景。 用户在 Kindle 应用主屏幕长按书籍封面，选择“剧情回顾”选项即可查看。整本书的回顾功能目前仅在美国地区开放。 “向本书提问”主要扮演 AI 阅读助手角色，用户阅读时点击三点菜单",
-     "source": "IT之家",
-     "zh": "像追剧一样看书：安卓版 Kindle 应用推出“前情回顾”，专治忘剧情"
-    },
-    {
-     "title": "华为第三款阔直板登场？nova 17 系列及全场景新品发布会定档明年 1 月 5 日",
-     "link": "https://www.ithome.com/1/046/648.htm",
-     "pubDate": "Thu, 24 Dec 2026 01:12:26 GMT",
-     "summary": "IT之家 12 月 24 日消息，今天（24 日）上午，@华为终端 官微宣布，华为 nova 17 系列及全场景新品发布会定档 2027 年 1 月 5 日 14:30。 参考IT之家此前报道，最新爆料显示，华为 nova 17 系列有“三杯”：标准版和超能版搭载麒麟 9010S 处理器， 而 nova 17 View 阔直板手机疑似会首发麒麟 9015S 处理器 。 此外，爆料称 nova 17 View 有望采用三摄 + 长焦方案。 关于该系列新机的具体的配置信息，华为官方暂未公布。IT之家将保持关注，并在第一时间带来新机最新情报。",
-     "source": "IT之家",
-     "zh": "华为第三款阔直板登场？nova 17 系列及全场景新品发布会定档明年 1 月 5 日"
-    },
-    {
-     "title": "日本 AI 翻译公司 MetaReal 发布最严“工作禁令”：员工只能干三件事，其余所有工作都让 AI 来做",
-     "link": "https://www.ithome.com/1/046/647.htm",
-     "pubDate": "Thu, 24 Dec 2026 01:10:13 GMT",
-     "summary": "IT之家 12 月 24 日消息，MetaReal 是一家开发 AI 翻译软件及其他产品的日本开发商，该公司于 12 月 22 日宣布，已正式对公司及其子公司 Rosetta 的所有员工实施“工作禁令”， 原则上禁止人类在不使用 AI 的情况下开展工作 。 该公司正转向一种运营模式：人类可自行承担的任务仅限于三类 —— “问题设定”、“判断”和“人际互动” —— 其余所有工作则交由 AI 完成。 MetaReal 在公告中提到，在公司内部，现在到了一个 AI 在速度和质量上都超过人类的时代。对公司来说， 人类自己去做工作反而是慢且质量低的选择 。所以公司颠倒了原先的设定，原则上工作是由 AI ",
-     "source": "IT之家",
-     "zh": "日本 AI 翻译公司 MetaReal 发布最严“工作禁令”：员工只能干三件事，其余所有工作都让 AI 来做"
-    },
-    {
-     "title": "再有《CS2》赛事落地中国：StarLadder 群星联赛 S21 明年 10 月 21~24 日举行",
-     "link": "https://www.ithome.com/1/046/646.htm",
-     "pubDate": "Thu, 24 Dec 2026 01:10:00 GMT",
-     "summary": "IT之家 12 月 24 日消息，电子竞技赛事主办方 StarLadder 当地时间今日宣布，《CS2》赛事 StarSeries（群星联赛）第 21 赛季将于 2027 年 10 月 21~24 日在中国举行。 作为一家成立于 2011 年的老牌电竞赛事组织者，StarLadder 此前曾与中国电竞组织 ImbaTV 合作举办了著名的 SLi 联赛。StarSeries S21 也将是 StarLadder 自 2019 年后首次在中国办赛 。 IT之家了解到，将有 8 支来自世界各地的《CS2》战队在为期四天的双败赛制对决中争夺 150 万美元 （IT之家注：现汇率约合 1,006.7 万",
-     "source": "IT之家",
-     "zh": "再有《CS2》赛事落地中国：StarLadder 群星联赛 S21 明年 10 月 21~24 日举行"
-    },
-    {
      "title": "巴西LGPD新规下客服外包还能把葡语会话数据放在本地吗？",
      "link": "https://www.baijing.cn/question/639626",
      "pubDate": "Thu, 24 Dec 2026 00:57:36 +0000",
      "summary": "我们做拉美葡语区消费金融App，团队18人，巴西日活约6万，客服外包给圣保罗一家BPO，用Zendesk接WhatsApp和电话，月服务费约4万雷亚尔。最近外包方通知，因LGPD数据处理协议要求变更，涉及会话录音和身份信息的存储位置需要重新确认，否则月底无法续约。我们已让法务审了DPA，但卡在录音留存期限和跨境传输的合法性基础上，不确定是否必须把数据留在巴西本地。这种合规变更下，是继续外包并改数据架构，还是把客服收回自建更划算？",
      "source": "白鲸出海",
      "zh": "巴西LGPD新规下客服外包还能把葡语会话数据放在本地吗？"
+    },
+    {
+     "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+     "link": "https://nissestyrelsen.dk/en/index.html",
+     "pubDate": "Thu, 24 Dec 2026 00:50:46 +0000",
+     "summary": "Article URL: https://nissestyrelsen.dk/en/index.html Comments URL: https://news.ycombinator.com/item?id=51031398 Points: 5 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes"
     },
     {
      "title": "Edge AI Daily 早报（12月24日）",
@@ -1885,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
      "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
      "pubDate": "Thu, 24 Dec 2026 00:49:37 +0000",
-     "summary": "Article URL: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF Comments URL: https://news.ycombinator.com/item?id=51031390 Points: 34 # Comments: 9",
+     "summary": "Article URL: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF Comments URL: https://news.ycombinator.com/item?id=51031390 Points: 48 # Comments: 14",
      "source": "Hacker News",
      "zh": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B"
     },
@@ -1909,7 +1917,7 @@ window.INDUSTRY_DATA = {
      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
      "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
      "pubDate": "Wed, 23 Dec 2026 23:53:32 +0000",
-     "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 153 # Comments: 88",
+     "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 192 # Comments: 104",
      "source": "Hacker News",
      "zh": "Opus 5.6 passes Opus 5.5 as most condescending model"
     },
@@ -1917,7 +1925,7 @@ window.INDUSTRY_DATA = {
      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
      "link": "https://devin.ai/blog/neon-vs-opus",
      "pubDate": "Wed, 23 Dec 2026 23:51:07 +0000",
-     "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 73 # Comments: 28",
+     "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 83 # Comments: 30",
      "source": "Hacker News",
      "zh": "Neon vs. Opus: we measured what benchmarks can't tell you"
     },
@@ -1944,14 +1952,6 @@ window.INDUSTRY_DATA = {
      "summary": "恒大海花岛即将易主；理想前“智驾一号位”郎咸朋已加入新石器，获合伙人级别待遇；燕麦奶巨头OATLY出售大中华区业务；马斯克：Neuralink的Blindsight已准备好进行首次人类植入，正等待FDA批准；OpenAI为ChatGPT新增金融服务功能；中国首个预包装食品数字标签国家标准发布；财政部出台指导意见加快推进会计数智化工作；填补技术规范空白，首个国际旅行医学服务指南国家标准发布；工信部：进一步规范稀土领域相关行政处罚裁量工作；促进新技术规范应用，汽车强制性国家标准发布；央行：11月同业拆借日均成交3152.7亿元，同比减少15.3%；全球ETF行业前11个月净流入破3万亿美元，主动E",
      "source": "钛媒体",
      "zh": "【钛晨报】事关服务业提质扩能，两部门最新部署；美“星舰”首次在同一任务中实现助推器及飞船回收；沪深北交易所发布2027年部分节假日休市安排"
-    },
-    {
-     "title": "In Memoriam: Clint Eastwood",
-     "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-     "pubDate": "Wed, 23 Dec 2026 23:10:59 +0000",
-     "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-     "source": "Ars Technica",
-     "zh": "In Memoriam: Clint Eastwood"
     }
    ]
   },
@@ -2210,28 +2210,60 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "12月24日集合竞价：蒙娜丽莎3连板 德豪润达2连板",
-     "link": "https://stock.eastmoney.com/news/11752,202612243963155051.html",
-     "pubDate": "Thu, 24 Dec 2026 09:26:09 +0800",
-     "summary": "12月24日，三大指数开盘涨跌互现，上证指数低开0.01%，深证成指高开0.41%，创业板指高开0.5%。板块方面，纺织 化学制品 领涨， 闰土股份 涨10.02%， 瓷砖地板 、 视频媒体 等开盘涨幅居前。 个股方面，6股竞价涨停，其中 蒙娜丽莎 3连板、 德豪润达 2连板、 恒宝股份 2连板、 嘉美包装 2连板、 爱丽家居 2连板。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分",
-     "source": "东方财富资讯",
-     "zh": "12月24日集合竞价：蒙娜丽莎3连板 德豪润达2连板"
+     "title": "美国居民股票持仓规模，已经超过互联网泡沫时期",
+     "link": "https://wallstreetcn.com/articles/3788801",
+     "pubDate": "Thu, 24 Dec 2026 09:57:00 +0800",
+     "summary": "在最新的年度复盘报告中，高盛全球对冲基金业务主管Tony Pasquariello指出： 美国股票目前已占美国家庭资产的54%，家庭股票持仓相当于GDP的231% ，两项均创历史纪录，且双双越过互联网泡沫时期的峰值。 在80年市场经验大多依然成立的背景下，居民的股票暴露程度成为这份报告里最醒目的变化。 这一持仓结构意味着美国家庭持有超过一半的美股市场，财富效应对经济的传导强度随之抬升。瑞银测算，当前股票财富效应已达到互联网泡沫峰值的两倍。换言之，股市不再是经济的影子，而是家庭资产负债表的主变量。 Pasquariello对2027年的判断是“棘手”。在长期数据依然偏多的表象之下，居民创纪录持仓",
+     "source": "华尔街见闻",
+     "zh": "美国居民股票持仓规模，已经超过互联网泡沫时期"
     },
     {
-     "title": "宽基ETF尾盘爆量力度罕见 地量地价之下是何信号？",
-     "link": "https://stock.eastmoney.com/news/11217,202612243963048180.html",
-     "pubDate": "Thu, 24 Dec 2026 09:10:37 +0800",
-     "summary": "A股成交额降至年内次低，稳市资金借道ETF持续入场。 12月23日临近收盘，沪深300ETF易方达放出巨量， 收盘前25分钟成交超100亿元 ，全天成交额较上一日 放大超14倍 。 中证500 ETF华夏全天成交41.17亿元，刷新该基金今年1月28日创下的单日成交纪录。 当天A股缩量调整， 成交额1.32万亿元，为年内次低 ，仅比11月19日的年内地量多出约44亿元；较1月14日的年内高点回落66.92%，较今年以来日均成交额低43.96%。 Wind数据显示，9月28日至12月23日，股票型ETF 累计净流入9850.42亿元 ，多只产品份额创成立以来新高。 沪深300ETF易方达尾盘爆量",
-     "source": "东方财富资讯",
-     "zh": "宽基ETF尾盘爆量力度罕见 地量地价之下是何信号？"
+     "title": "伊朗最高领袖在伊朗“父亲节”缅怀哈梅内伊",
+     "link": "https://finance.eastmoney.com/news/11790,202612243963142050.html",
+     "pubDate": "Thu, 24 Dec 2026 09:54:32 +0800",
+     "summary": "据伊朗伊斯兰共和国通讯社(IRNA)23日报道，伊朗最高领袖穆杰塔巴在伊玛目阿里诞辰纪念日、伊朗“父亲节”当天发表致辞。 穆杰塔巴表示，在这场“强加的战争”开启以来近三百个日夜里，伊朗民众展现出前所未有的坚定风貌。既为坚守防线的伊朗将士提振士气，也令傲慢强权和伊朗敌对势力心生忌惮。“这将写入这一代人的光荣历史，也预示着伊朗光明的前路”。 当日是伊朗“父亲节”，致辞中，穆杰塔巴缅怀了父亲、伊朗已故最高领袖阿里·哈梅内伊。 穆杰塔巴说，今年伊朗民众迎来父亲节之时，他们那位慈爱、仁厚的“父亲”哈梅内伊已经安息。穆杰塔巴表示，哈梅内伊始终坚定地维护伊朗人民的利益，推动国家不断取得进步和发展，从未允许任",
+     "source": "东方财富股票",
+     "zh": "伊朗最高领袖在伊朗“父亲节”缅怀哈梅内伊"
     },
     {
-     "title": "两年之后重谈合并！日产同时找上本田、丰田 疑因现金流告急",
-     "link": "https://finance.eastmoney.com/news/11262,202612243963037458.html",
-     "pubDate": "Thu, 24 Dec 2026 09:06:21 +0800",
-     "summary": "据知情人士对媒体爆料，日产 汽车 与 本田汽车 近日重启关于合并的磋商，而此时距离两家车企首次尝试合并宣告失败已近两年。 该知情人士称，日产明年将面临大额债务兑付，现金流压力促使日产同时向本田与丰田 汽车 寻求支持。 尽管目前日产和本田两家企业均未证实相关谈判，但市场已经开始提前做出反应。在美股盘中，日产 汽车 在OTC市场 收盘涨近15%，创近两年最大单日涨幅 。 在此之前，日媒另有报道称， 日产与丰田也在接触 。报道称双方处于早期商谈阶段，议题包括丰田入股日产、混动动力总成供应，同时也提及日产与本田建立资本联系的可能性。 丰田方面否认投资计划，表示“目前不考虑与日产开展资本联盟”，但拒绝确",
-     "source": "东方财富资讯",
-     "zh": "两年之后重谈合并！日产同时找上本田、丰田 疑因现金流告急"
+     "title": "大北农成立乳业公司，含母婴用品制造业务",
+     "link": "https://finance.eastmoney.com/news/11219,202612243963173286.html",
+     "pubDate": "Thu, 24 Dec 2026 09:52:03 +0800",
+     "summary": "企查查APP显示，近日，北京京丰胜 乳业 有限公司成立，经营范围包含：母婴用品销售；母婴用品制造；婴幼儿配方乳粉及其他婴幼儿配方食品销售；初级 农产品 收购等。企查查股权穿透显示，该公司由 大北农 全资持股。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "大北农成立乳业公司，含母婴用品制造业务"
+    },
+    {
+     "title": "日本拟将面向个人投资者的国债发行规模翻倍至958亿美元",
+     "link": "https://finance.eastmoney.com/news/1351,202612243963172977.html",
+     "pubDate": "Thu, 24 Dec 2026 09:50:46 +0800",
+     "summary": "据知情人士透露，日本财务省计划在明年4月开始的财政年度内，向个人投资者发行约15.5万亿日元（958亿美元）的日本国债，远高于本财年计划发行的5.9万亿日元。日本政府债券的发行大致分为两类：面向市场发行，以及面向个人投资者发行。其中一位知情人士表示，明年面向市场发行的日本国债规模将维持不变，与2026财年最初制定的计划一致，为168.5万亿日元。《日本经济新闻》此前也报道了类似数据，日本财务省一名官员则拒绝对此置评。日本政府预计将于周五，在敲定2027财年预算案的同时，正式确定年度国债发行计划。如果个人投资者的需求进一步增强，将有助于扩大日本国债的投资者基础，并填补日本央行逐步缩减购债规模后留",
+     "source": "东方财富股票",
+     "zh": "日本拟将面向个人投资者的国债发行规模翻倍至958亿美元"
+    },
+    {
+     "title": "沙特主导的多国联军发言人图尔基·马利基：拦截并摧毁了胡塞组织向沙特东部发射的弹道导弹",
+     "link": "https://finance.eastmoney.com/news/1351,202612243963172324.html",
+     "pubDate": "Thu, 24 Dec 2026 09:50:46 +0800",
+     "summary": "沙特主导的多国联军发言人图尔基·马利基：拦截并摧毁了胡塞组织向沙特东部发射的弹道导弹。碎片落地，但没有造成人员伤亡。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "沙特主导的多国联军发言人图尔基·马利基：拦截并摧毁了胡塞组织向沙特东部发射的弹道导弹"
+    },
+    {
+     "title": "印尼一客机因舱内起火紧急返航",
+     "link": "https://finance.eastmoney.com/news/11790,202612243963172494.html",
+     "pubDate": "Thu, 24 Dec 2026 09:50:02 +0800",
+     "summary": "据印尼泗水朱安达国际 机场 消息，印尼佩利塔航空公司一架由泗水飞往雅加达的客机今天（12月24日）起飞后发生火灾，随后紧急返航。据悉，涉事客机上载有100多名乘客，乘客均已安全下机。目前，佩利塔航空公司尚未就火灾原因及后续航班安排发表官方声明。（CCTV国际时讯） （文章来源：CCTV国际时讯）",
+     "source": "东方财富股票",
+     "zh": "印尼一客机因舱内起火紧急返航"
+    },
+    {
+     "title": "突发，002440开盘涨停",
+     "link": "https://finance.eastmoney.com/news/11215,202612243963172246.html",
+     "pubDate": "Thu, 24 Dec 2026 09:48:36 +0800",
+     "summary": "12月24日早盘， 闰土股份 （002440）开盘涨停，涨停封单一度超30万手， 染料 板块 浙江龙盛 、 广信股份 、 善水科技 、 吉华集团 等大幅高开。 （文章来源：数据宝）",
+     "source": "东方财富股票",
+     "zh": "突发，002440开盘涨停"
     },
     {
      "title": "Woodside sells Browse gas stake to Abu Dhabi's XRG for up to $400M",
@@ -2256,30 +2288,6 @@ window.INDUSTRY_DATA = {
      "summary": "Inflation and growing abstinence among salarymen are forcing many ‘izakaya’ to close",
      "source": "Financial Times",
      "zh": "Tokyo’s dying nightlife"
-    },
-    {
-     "title": "微短剧用户逼近8亿！官方定调“增长最快” 商业化临界点已被跨越？(附股)",
-     "link": "https://finance.eastmoney.com/news/11822,202612243962989345.html",
-     "pubDate": "Thu, 24 Dec 2026 08:56:26 +0800",
-     "summary": "我国微短剧用户规模已达7.7亿人，2026年出海规模预计达60亿至90亿美元。机构认为， AI视频 技术重塑短剧成本结构，行业正步入精品化与出海“双轮驱动”阶段。 用户激增与供给优化共振 12月23日，中国互联网络信息中心（CNNIC）发布 第58次 《中国互联网络发展状况统计报告》。 报告显示，截至今年9月，我国微短剧用户规模达 7.7亿人 ，较2025年12月增长1.06亿人，微短剧成为用户规模增长最快的互联网应用。 与此同时，供给端正经历一轮出清。截至9月中旬，全网下架微短剧 6.8万部 ，监管正推动行业从“野蛮生长”转向精品化。就在本月初，广电总局召开微短剧专项治理推进会，部署八个方面",
-     "source": "东方财富资讯",
-     "zh": "微短剧用户逼近8亿！官方定调“增长最快” 商业化临界点已被跨越？(附股)"
-    },
-    {
-     "title": "大胆押注降息！三菱日联：2年期美债收益率明年底前将降至3.75%",
-     "link": "https://bond.eastmoney.com/news/1326,202612243962965881.html",
-     "pubDate": "Thu, 24 Dec 2026 08:52:26 +0800",
-     "summary": "三菱日联金融 集团最新预测，随着美联储被迫降息， 两年期美国国债收益率将在明年年底前降至3.75% 。 该行策略师在周二的一份报告中写道，金融状况的收紧程度“超出了美联储可能愿意接受的水平”。 他们表示，美联储明年不大可能如市场所定价的那样加息两次，而是可能会选择在第一季度至少加息一次，随后于全年晚些时候转向降息。 该行策略师认为，在美联储转向鸽派政策的背景下，基准10年期国债收益率也将在明年年底前降至4.375%。 三菱日联的这一观点可以说与华尔街的许多同行截然相反。 各大 银行 目前依然预测，在通胀趋缓和经济持续增长的背景下，2027年美国国债收益率将温和上升。掉期市场已完全定价了明年夏季",
-     "source": "东方财富资讯",
-     "zh": "大胆押注降息！三菱日联：2年期美债收益率明年底前将降至3.75%"
-    },
-    {
-     "title": "AI通胀来袭！高盛预警：明年消费电子还要涨价 内存是主要推手",
-     "link": "https://fund.eastmoney.com/news/11383,202612243962971697.html",
-     "pubDate": "Thu, 24 Dec 2026 08:51:59 +0800",
-     "summary": "过去一年多， 消费电子 行业正迎来一轮罕见的“涨价潮”。对于那些盼着硬件降价来升级游戏设备的人来说，有个坏消息：2027年 消费电子 产品价格或将进一步上涨。背后推手是AI。 高盛 集团首席美国经济学家David Mericle在最新报告中表示， 今年大规模AI基建一直是通胀驱动因素之一，这一涨价压力将持续传导至 计算机 硬件领域 。 “AI 数据中心 对 计算机 内存和其他关键投入品的需求激增，涨价效应已蔓延至消费端价格。”他表示。“我们估计，目前AI带来的价格压力对核心PCE（个人消费支出）通胀的贡献为 0.5个百分点 ，其中0.3个百分点属于真实通胀压力，另外 0.2 个百分点来自统计测",
-     "source": "东方财富资讯",
-     "zh": "AI通胀来袭！高盛预警：明年消费电子还要涨价 内存是主要推手"
     },
     {
      "title": "大摩年度对冲基金报告：平均盈利2.2%，存储“极致抱团后又疯狂撤离”，当下极度超配医药",
@@ -2400,14 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "U.S. drilling rig count up 2 in latest Baker Hughes survey"
-    },
-    {
-     "title": "华尔街见闻早餐FM-Radio | 2026年12月24日",
-     "link": "https://wallstreetcn.com/articles/3788779",
-     "pubDate": "Thu, 24 Dec 2026 07:16:03 +0800",
-     "summary": "华见早安之声 要闻精选 中国 中国外交部 回应特朗普称仍在考虑是否否决国会通过的“芯片法案” ：中方对美输华芯片立场是一贯的。 中国商务部 ： 两家在华日资企业规避中国出口管制措施，未经许可擅自大量出口管制物项金属镓 ，没收其违法所得并处罚款合计超5亿元。 国内税务部门 多方联系不上潘石屹妻子 潘张欣 ，公告 提醒 ： 申报离岸信托个税 。 海外 特朗普 暗示倾向否决芯片管制法案 ：担心引发“严重贸易战”，警告“芯片市场在崩盘”。 美联储青睐通胀指标 凸显加息压力 ： 美国11月核心PCE 同比加速涨3.4% 、 创三年新高 。期货市场押注1月加息概率超八成。 美国三季度GDP终值 增长4.3",
-     "source": "华尔街见闻",
-     "zh": "华尔街见闻早餐FM-Radio | 2026年12月24日"
     },
     {
      "title": "Soybean futures rise as outlook for South American weather turns adverse for crops",

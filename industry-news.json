@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/24 13:09:48",
+ "generated_at": "2026/12/24 13:29:48",
  "recent_days": 7,
  "industries": [
   {
@@ -305,6 +305,14 @@
      "zh": "据报道，三星与 SK 海力士将内存供应协议延长至七年"
     },
     {
+     "title": "European Tourism Out-Growing the Economy",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/european-tourism-out-growing-the-economy-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 01:01:17 +0000",
+     "summary": "In spring 2020, hotels across the world had few guests, fewer bookings and no idea when, or if, business would ever return to the heights of 2019. Six years on, […] The post European Tourism Out-Growing the Economy appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "欧洲旅游业的增长速度超过了经济的增长"
+    },
+    {
      "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
      "link": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/",
      "pubDate": "Wed, 23 Dec 2026 23:00:00 +0000",
@@ -369,6 +377,14 @@
      "zh": "Innoscience 表示，德国联邦专利法院宣告英飞凌侵权判决的关键索赔无效"
     },
     {
+     "title": "Coal Use Rising",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/markets/coal-use-rising-2026-12/",
+     "pubDate": "Wed, 23 Dec 2026 14:22:59 +0000",
+     "summary": "Coal consumption will rise globally in 2026 despite earlier projections to the contrary, says the International Energy Agency Coal 2026 report. At the end of 2025, the IEA had still […] The post Coal Use Rising appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "煤炭使用量上升"
+    },
+    {
      "title": "Building a SystemVerilog Simulator within an IDE",
      "link": "https://semiwiki.com/eda/amiq-eda/377762-building-a-systemverilog-simulator-within-an-ide/",
      "pubDate": "Wed, 23 Dec 2026 14:00:06 +0000",
@@ -417,6 +433,38 @@
      "zh": "博客评论：12 月 23 日"
     },
     {
+     "title": "Italy doubtful on backing EU-subsidised datacentre",
+     "link": "https://www.electronicsweekly.com/news/business/italy-doubtful-on-backing-eu-subsidised-datacentre-2026-12/",
+     "pubDate": "Wed, 23 Dec 2026 06:14:07 +0000",
+     "summary": "The future of an EU-subsidised datacentre in Italy is looking problematic as potential investors question whether it will generate adequate returns. Last July the EU asked for tenders by 31 […] The post Italy doubtful on backing EU-subsidised datacentre appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "意大利对支持欧盟补贴的数据中心持怀疑态度"
+    },
+    {
+     "title": "Infineon secures 200mm SiC supply",
+     "link": "https://www.electronicsweekly.com/news/business/infineon-secures-200mm-sic-supply-2026-12/",
+     "pubDate": "Wed, 23 Dec 2026 06:09:11 +0000",
+     "summary": "Infineon and Resonac Corporation have signed a new multi-year supply agreement for 200mm SiC epitaxial materials, supporting Infineon’s transition to 200mm SiC manufacturing. “Silicon carbide is a key technology for […] The post Infineon secures 200mm SiC supply appeared first on Electronics Weekly ",
+     "source": "Electronics Weekly",
+     "zh": "英飞凌确保 200mm SiC 供应"
+    },
+    {
+     "title": "Japanese satellite to monitor killer satellites",
+     "link": "https://www.electronicsweekly.com/news/business/japan-to-monitor-killer-satellites-2026-12/",
+     "pubDate": "Wed, 23 Dec 2026 06:08:35 +0000",
+     "summary": "Japan is to take on the task of keeping an eye on Chinese and Russian killer satellites. Next February, Japan intends to launch a “space domain awareness satellite“ for surveillance […] The post Japanese satellite to monitor killer satellites appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "日本卫星将监测杀手卫星"
+    },
+    {
+     "title": "Accelerated transition to PQC",
+     "link": "https://www.electronicsweekly.com/news/business/accelerated-transition-to-pqc-2026-12/",
+     "pubDate": "Wed, 23 Dec 2026 06:04:04 +0000",
+     "summary": "AI advances have prompted cybersecurity authorities such as the UK’s National Cyber Security Centre (NCSC), the US National Institute of Standards and Technology (NIST) and Germany’s Federal Office for Information […] The post Accelerated transition to PQC appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "加速向 PQC 过渡"
+    },
+    {
      "title": "Four Giants and a Wedding",
      "link": "https://www.eetimes.com/four-giants-and-a-wedding/",
      "pubDate": "Wed, 23 Dec 2026 01:00:00 +0000",
@@ -447,54 +495,6 @@
      "summary": "Dr. Farimah Farahmandi is the Co-Founder of Caspia Technologies, a company with the mission to ensure the security and trustworthiness of the chips that power our increasingly connected world. She is the Wally Rhines Endowed Professor in Hardware Security and Associate Professor at the University of",
      "source": "SemiWiki",
      "zh": "Caspia Technologies 首席技术官专访 Farimah Farahmandi 博士"
-    },
-    {
-     "title": "Solving Supply Chain Challenges",
-     "link": "https://www.eetimes.com/solving-supply-chain-challenges/",
-     "pubDate": "Tue, 22 Dec 2026 19:52:24 +0000",
-     "summary": "Learn how Fusion Worldwide helps OEMs, EMS providers, and distributors reduce supply chain risk, manage inventory, and maintain continuity. The post Solving Supply Chain Challenges appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "解决供应链挑战"
-    },
-    {
-     "title": "yieldWerx IQ Reengineering Semiconductor Yield Intelligence for the Multi-Die Era",
-     "link": "https://semiwiki.com/eda/yieldwerx/377650-yieldwerx-iq-reengineering-semiconductor-yield-intelligence-for-the-multi-die-era/",
-     "pubDate": "Tue, 22 Dec 2026 18:00:38 +0000",
-     "summary": "The semiconductor industry is undergoing one of its most significant architectural transformations in decades. As conventional transistor scaling becomes increasingly expensive and technically challenging, manufacturers are embracing chiplets, heterogeneous integration, advanced packaging, co-packag",
-     "source": "SemiWiki",
-     "zh": "YieldWerx IQ 重新设计多芯片时代的半导体良率智能"
-    },
-    {
-     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
-     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
-     "source": "Semiconductor Today",
-     "zh": "英飞凌/日亚化学共同开发的 µPLS 被用作 Koito 的 ADB 头灯的光源"
-    },
-    {
-     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
-     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
-     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
-     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "单调机器学习改进全芯片逆光刻"
-    },
-    {
-     "title": "2026 In Review: Faster Design, Harder To Trust",
-     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
-     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
-     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "2026 年回顾：更快的设计，更难信任"
-    },
-    {
-     "title": "The Top 6 Tech Policy Stories of 2026",
-     "link": "https://spectrum.ieee.org/top-tech-policy-news-2026",
-     "pubDate": "Mon, 21 Dec 2026 16:00:02 +0000",
-     "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address i",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "2026 年 6 大科技政策故事"
     }
    ]
   },
@@ -1313,20 +1313,20 @@
      "zh": "美国宇航局好奇号火星探测器成为运行时间最长的地面任务"
     },
     {
-     "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-     "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
-     "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
-     "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
-     "source": "Space.com",
-     "zh": "5,253天！美国宇航局的好奇号漫游车现在是火星上服役时间最长的漫游车——而且它还没有完成"
-    },
-    {
      "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
      "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
      "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
      "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
      "source": "Space.com",
      "zh": "100 个新的引力波信号响彻宇宙，低声诉说着黑洞的秘密"
+    },
+    {
+     "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
+     "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+     "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
+     "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
+     "source": "Space.com",
+     "zh": "5,253天！美国宇航局的好奇号漫游车现在是火星上服役时间最长的漫游车——而且它还没有完成"
     },
     {
      "title": "Christmas in Low Earth Orbit",
@@ -1713,6 +1713,46 @@
    "total": 18,
    "items": [
     {
+     "title": "我的奶奶被AI夺走了",
+     "link": "https://www.huxiu.com/article/4916532.html?f=rss",
+     "pubDate": "Thu, 24 Dec 2026 13:17:19 +0800",
+     "summary": "本文来自微信公众号： 看客inSight ，作者：看客 “我的奶奶被AI夺走了。” 越来越多人发现，节假日回家，老人不再是守在桌前等着年轻人去聊天，而是埋头在自己的手机里。屏幕的那端或是喊着“奶奶”的少年，或是喊着“姐姐”的霸总，还有时是举着话筒跑过来的记者，张口就说：“大网红，我们终于找到你了！” 这些视频的共同点是，制作甚至比大多数AI视频都粗糙，一眼就能看出不是真人，然而老人们却对此笃信不疑。 有网友说，老人对着重播视频里反复喊着“奶奶”的数字人，能一声一声地应上半个小时。视频的评论区，也写满了老人们的心事：“姐姐年龄大了，真的不好收你的心意……” AI数字人，博走了老人的真感情，也搅动",
+     "source": "虎嗅",
+     "zh": "我的奶奶被AI夺走了"
+    },
+    {
+     "title": "沙特清关时效波动大，跨境团队只有4人怎么排运营节奏？",
+     "link": "https://www.baijing.cn/question/639636",
+     "pubDate": "Thu, 24 Dec 2026 05:10:33 +0000",
+     "summary": "3人运营、1人跟单，我们做中东（沙特/阿联酋）跨境，主推小家电，月GMV约40万人民币，走SABER认证+平台仓备货。最近两批货在沙特清关分别卡了11天和18天，SABER证书和发票都提前备好，卡在沙特标准局随机抽检。现在人手不够，没法同时盯清关和补货，只能按最坏情况提前45天排期，结果滞销SKU积压了约30%。已经试过换货代、提前一周提交单证，时效还是不稳定。这种波动下，运营排期该按平均时效还是最坏时效来定？",
+     "source": "白鲸出海",
+     "zh": "沙特清关时效波动大，跨境团队只有4人怎么排运营节奏？"
+    },
+    {
+     "title": "Amazon agrees to pay $3.25M to Washington state for illegal lead and cadmium levels found in school supplies on its site, a problem it agreed to address in 2019 (Todd Bishop/GeekWire)",
+     "link": "https://www.techmeme.com/261224/p1#a261224p1",
+     "pubDate": "Thu, 24 Dec 2026 00:10:02 -0500",
+     "summary": "Todd Bishop / GeekWire : Amazon agrees to pay $3.25M to Washington state for illegal lead and cadmium levels found in school supplies on its site, a problem it agreed to address in 2019 &nbsp; &mdash;&nbsp; Amazon will pay $3.25 million to Washington state after investigators found illegal levels of",
+     "source": "Techmeme",
+     "zh": "亚马逊同意就其网站上学校用品中发现的非法铅和镉含量向华盛顿州支付 325 万美元，该公司同意在 2019 年解决这一问题（Todd Bishop/GeekWire）"
+    },
+    {
+     "title": "刘强东驰援俞浩：2147亿现金池的一笔小账",
+     "link": "https://www.huxiu.com/article/4916530.html?f=rss",
+     "pubDate": "Thu, 24 Dec 2026 13:09:13 +0800",
+     "summary": "本文来自微信公众号： 青眼商评 ，作者：啸清 京东集团决定向追觅科技注资，传闻中的20亿元，不到京东账上现金池的1%。把这笔钱放回京东刚交出的三季报，再对照40天前的欧洲并购，它更像是出海品牌渠道期权，而不是替追觅填平债务窟窿的支票。 声明里没写的交易条款 2026年12月22日下午，京东集团发出《关于助力追觅科技纾困发展的声明》。核心动作只有一句：决定向追觅科技注资，帮它走出眼下的困境。但金额没写，估值没写，股权比例、交易结构、到账时间同样没有。但翻完六段话，所有硬性的交易要素全部留白。 “决定”二字，在商业文件里离“交割”还隔着好几道门呢。截至12月23日上午，双方仍未披露具体方案。媒体报",
+     "source": "虎嗅",
+     "zh": "刘强东驰援俞浩：2147亿现金池的一笔小账"
+    },
+    {
+     "title": "Epoch AI：笔记本能跑的开放权重 AI 模型，平均落后最前沿模型 11 个月",
+     "link": "https://www.ithome.com/1/046/801.htm",
+     "pubDate": "Thu, 24 Dec 2026 04:54:02 GMT",
+     "summary": "IT之家 12 月 24 日消息，AI 研究机构 Epoch AI 当地时间 12 月 22 日发布的一份研究报告显示，自 2024 年 1 月以来，以 Epoch 能力指数（ECI）衡量，能够在配备 48GB 内存的 MacBook Pro 上运行的顶尖开放权重 AI 模型，平均需要 11.2 个月才能达到此前最前沿 AI 模型的能力水平。 这意味着，如今具备一定动手能力的用户，无需接入任何 API 服务，就能在笔记本电脑上运行 AI 智能体，完成编程及其他复杂推理任务，达到去年同期只有云端大语言模型才能提供的能力水平。 Epoch AI 预计，按照目前的发展趋势， 到 2027 年年中左右",
+     "source": "IT之家",
+     "zh": "Epoch AI：笔记本能跑的开放权重 AI 模型，平均落后最前沿模型 11 个月"
+    },
+    {
      "title": "AI成“我导”，科学家忙不停？Anthropic豪掷1亿美元，验证数百个Claude猜想",
      "link": "https://www.huxiu.com/article/4916525.html?f=rss",
      "pubDate": "Thu, 24 Dec 2026 12:51:23 +0800",
@@ -1735,6 +1775,14 @@
      "summary": "本文来自微信公众号： 反熵 ，作者：一笑 AI成了芯片产业最热门的生意，可当人们谈起AI芯片时，曾经把Intel Inside带进千家万户的Intel，倒是快被忘记了。 现在，NVIDIA（英伟达）在中国遇到的麻烦，意外给英特尔带来了机会。 12月22日，路透社报道称，字节跳动、阿里巴巴、腾讯等中国科技企业对英特尔新一代AI芯片Crescent Island的采购意向已超过200万颗。尽管最终订单规模尚未确认，仅以200万颗、每颗8000至11000美元的报价估算，潜在交易规模就达160亿至220亿美元。 英特尔从中国看到了重返AI牌桌的机会。中国买家看中的又是什么？ 01算力荒中的机会 两个",
      "source": "虎嗅",
      "zh": "中国市场，可能成为英特尔重返AI牌桌的机会"
+    },
+    {
+     "title": "腾讯混元发布 Hy4.1 flash 模型：相比 Hy4 flash 提速 25%，价格不变",
+     "link": "https://www.ithome.com/1/046/799.htm",
+     "pubDate": "Thu, 24 Dec 2026 04:49:39 GMT",
+     "summary": "IT之家 12 月 24 日消息，腾讯混元今天（24 日）宣布正式发布并开源 Hy4.1 flash 模型，主打“更快，更强，价格不变”。该模型重点改进 日常工作、前端编程、电脑操作等能力 ，适用于高频生产力任务。 据腾讯介绍，在自愿反馈案例中， Hy4.1 flash 相比 Hy4 flash 提速 25%，同时总 Token 消耗减少 30% 以上 。同时，其在 PPT 编辑、Word 文档处理和表格处理等任务上显著提升。 Hy4.1 flash 模型还在 WorkBuddy 上推出了自动电脑操作能力，官方称其擅长网页操作、表单填写、文件整理等日常任务。在 OSWorld 2.1 上任务成",
+     "source": "IT之家",
+     "zh": "腾讯混元发布 Hy4.1 flash 模型：相比 Hy4 flash 提速 25%，价格不变"
     },
     {
      "title": "买了iPhone Duo 一个月后，最先被替代的竟然是我的iPad",
@@ -1777,22 +1825,6 @@
      "zh": "网络安全警告引发加拿大民众恐慌，银行 ATM 小额现钞一度被取空"
     },
     {
-     "title": "听说明星项目不赚钱了？",
-     "link": "https://www.huxiu.com/article/4916519.html?f=rss",
-     "pubDate": "Thu, 24 Dec 2026 12:34:57 +0800",
-     "summary": "本文来自微信公众号： 投中网 ，作者：陈美，原文标题：《听说明星项目不赚钱了？丨Frontline》 市场风向变了。 投资人又不好募资了。这话要是放在今年半年前，大概率没人能信。那会儿，港股IPO市场热得发烫，整个一季度，共有40家企业扎堆登陆港交所，IPO募资总额逼近1100亿港元，同比暴增近五倍，创下2021年二季度以来的季度新高。 更让人惊讶的是，部分明星IPO上市后，市值快速突破千亿港元大关，刷新港股市场上市最快破千亿的纪录。与此同时，基石投资人也排队往里挤，谁都想在窗口关上前分一杯羹。 但谁曾想，转眼间，市场风向就变了。 打折上市，基石投资人亏钱了 先说最近一幕，12月2日微亿智造（",
-     "source": "虎嗅",
-     "zh": "听说明星项目不赚钱了？"
-    },
-    {
-     "title": "当世界把知识锁起来，把金融放出去：重读凯恩斯1933年《国家自给自足》",
-     "link": "https://www.huxiu.com/article/4916516.html?f=rss",
-     "pubDate": "Thu, 24 Dec 2026 12:23:44 +0800",
-     "summary": "本文来自微信公众号： 肖小跑 ，作者：肖小跑，原文标题：《当世界把知识锁起来，把金融放出去：重读凯恩斯 1933 年《国家自给自足》》 昨天重读了凯恩斯1933年的《国家自给自足》（National Self-Sufficiency）。很早以前在学校里读过，但居然一个字都不记得了。 很多学校里读过的经典，工作后都很害怕再翻出来。还是因为畏难，我比较害怕“经典”里的爹味，一种“我早看穿一切”的气息扑面而来，以至于每当有些许狐疑，马上会劝退自己：毕竟能写成这篇“经典”的不是你。 但是这篇读起来让人格外舒适，完全不爹，还很自嘲：一种世界秩序塌了一半时，试图保留体面的老派经济学家即视感。 读完后有一种",
-     "source": "虎嗅",
-     "zh": "当世界把知识锁起来，把金融放出去：重读凯恩斯1933年《国家自给自足》"
-    },
-    {
      "title": "美客多墨西哥站入驻后，物流成本叠加投放CPA，利润还能保住吗？",
      "link": "https://www.baijing.cn/question/639634",
      "pubDate": "Thu, 24 Dec 2026 04:18:58 +0000",
@@ -1804,25 +1836,9 @@
      "title": "越南启用人工智能“女警”机器人，协助民众办理行政手续",
      "link": "https://www.ithome.com/1/046/795.htm",
      "pubDate": "Thu, 24 Dec 2026 04:14:28 GMT",
-     "summary": "IT之家 12 月 24 日消息，据越南媒体报道，12 月 23 日，越南宁平省公安厅已投入使用一款人形人工智能机器人助手，协助民众办理业务。 这款机器人采用类似女警的造型，胸前配有显示屏和摄像头， 可协助民众查询信息、了解流程以及办理行政手续 ，目前已在越南宁平省公安系统投入使用。据当地公安负责人介绍，该机器人初步运行有效，尤其是在解答与公安领域相关的问题方面表现突出。 12 月 23 日，在接受当地媒体《 tiền Phong》采访时表示，宁平省公安厅相关领导表示，将智能机器人投入集中受理与出具结果的窗口部门运行，初步取得了积极成效。 通过自然语言交流能力、直接识别和互动，机器人能够提供有",
+     "summary": "IT之家 12 月 24 日消息，据越南媒体报道，12 月 23 日，越南宁平省公安厅已投入使用一款人形人工智能机器人助手，协助民众办理业务。 这款机器人采用类似女警的造型，胸前配有显示屏和摄像头， 可协助民众查询信息、了解流程以及办理行政手续 ，目前已在越南宁平省公安系统投入使用。据当地公安负责人介绍，该机器人初步运行有效，尤其是在解答与公安领域相关的问题方面表现突出。 12 月 23 日，宁平省公安厅相关领导在接受当地媒体《tiền Phong》采访时表示，将智能机器人投入集中受理与出具结果的窗口部门运行，初步取得了积极成效。 通过自然语言交流能力、直接识别和互动，机器人能够提供有关行政程",
      "source": "IT之家",
      "zh": "越南启用人工智能“女警”机器人，协助民众办理行政手续"
-    },
-    {
-     "title": "高仿 Win11 桌面环境 Atmos 登场：体积缩小 85%、内存占用暴降 65%",
-     "link": "https://www.ithome.com/1/046/794.htm",
-     "pubDate": "Thu, 24 Dec 2026 04:11:14 GMT",
-     "summary": "IT之家 12 月 24 日消息，科技媒体 NeoWin 昨日（12 月 23 日）发布博文，介绍名为 Atmos 的仿 Windows 桌面环境， 相比较 Windows 11 系统，安装包减少约 85%、闲置状态下内存占用减少约 65%、遥测数据减少 100%。 Atmos 是桌面环境（Desktop Environment），不是独立的操作系统，和 GNOME、KDE Plasma 属于同一类。其底层依赖 Arch Linux，用户必须先装好 Arch（选最小化配置），再运行安装脚本。 Atmos 自带基于 Hyprland 0.57.2 分支开发的 Wayland 合成器，配有任务栏、",
-     "source": "IT之家",
-     "zh": "高仿 Win11 桌面环境 Atmos 登场：体积缩小 85%、内存占用暴降 65%"
-    },
-    {
-     "title": "海外大厂如何“管好”AI 智能体？领英“只读不改”，DoorDash“严格评测”",
-     "link": "https://www.ithome.com/1/046/788.htm",
-     "pubDate": "Thu, 24 Dec 2026 04:06:35 GMT",
-     "summary": "IT之家 12 月 24 日消息，当地时间 23 日，据《The Register》报道，在纽约 QCon AI 大会上，领英、 Honeycomb.io 和 DoorDash 的技术人员分享了各自 如何管好生产环境中的智能体 。 领英：分层设计命令行接口，只读不改 在领英，工作负载一旦出现异常，AI 智能体就能 帮基础设施工程师先做一轮排查 。不过，领英仍有一条明确的界限，禁止公司托管的 Slack 机器人修改生产环境中的 Kubernetes 状态。 领英计算基础设施团队首席软件工程师罗纳克 · 纳塔尼表示：“智能体非常擅长审计 Kubernetes，比大家想象的还要厉害。” 不过，通用模",
-     "source": "IT之家",
-     "zh": "海外大厂如何“管好”AI 智能体？领英“只读不改”，DoorDash“严格评测”"
     },
     {
      "title": "印尼改写2027年金属市场：铝增产近140万吨，镍配额压到2.5亿湿吨",
@@ -1905,18 +1921,10 @@
      "zh": "日本手游预约期买量成本暴涨，该先压投放还是先改预约奖励？"
     },
     {
-     "title": "巴西清关时效拉长到18天，5人小团队该如何重排补货节奏？",
-     "link": "https://www.baijing.cn/question/639630",
-     "pubDate": "Thu, 24 Dec 2026 02:37:42 +0000",
-     "summary": "做跨境家居收纳，巴西站起量中，团队5人，其中2人兼做清关和客服。4月起走圣保罗港的货，清关平均从9天拉到18天，有2票被要求补税单，货压在港区，滞港费一天约320雷亚尔。已经试过把DDP换成DDU让买家承担，转化率掉了约3成；也问过货代改走桑托斯港，但船期排到两周后。现在人手只够跟3条柜，补货排期和客服回复都挤在一起，卡在要不要为清关单独加人。这种阶段是先把补货周期整体拉长，还是把清关外包给本地代理更划算？",
-     "source": "白鲸出海",
-     "zh": "巴西清关时效拉长到18天，5人小团队该如何重排补货节奏？"
-    },
-    {
      "title": "A sonnet for another machine",
      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
      "pubDate": "Thu, 24 Dec 2026 02:13:48 +0000",
-     "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 214 # Comments: 191",
+     "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 238 # Comments: 222",
      "source": "Hacker News",
      "zh": "另一台机器的十四行诗"
     },
@@ -1943,14 +1951,6 @@
      "summary": "Reuters : The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10 &nbsp; &mdash;&nbsp; The United States and China agreed to a six-month extension of their trade truce, the Trump administration sa",
      "source": "Techmeme",
      "zh": "美国和中国将 2025 年贸易休战协议延长六个月至 7 月 10 日（路透社），该休战协议限制关税并维持对美国的稀土和其他矿物供应"
-    },
-    {
-     "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-     "link": "https://nissestyrelsen.dk/en/index.html",
-     "pubDate": "Thu, 24 Dec 2026 00:50:46 +0000",
-     "summary": "Article URL: https://nissestyrelsen.dk/en/index.html Comments URL: https://news.ycombinator.com/item?id=51031398 Points: 16 # Comments: 6",
-     "source": "Hacker News",
-     "zh": "欢迎来到 NisseStyrelsen：丹麦处理侏儒的政府机构"
     }
    ]
   },
@@ -2209,6 +2209,94 @@
    "total": 13,
    "items": [
     {
+     "title": "China SXT Pharmaceuticals reports 1H results",
+     "link": "https://seekingalpha.com/news/4686526-china-sxt-pharmaceuticals-reports-1h-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 00:21:35 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "中国苏轩堂制药公布上半年业绩"
+    },
+    {
+     "title": "永泰能源董事长提议公司0.5亿元至1亿元回购股份用于注销",
+     "link": "https://finance.eastmoney.com/news/11215,202612243963243349.html",
+     "pubDate": "Thu, 24 Dec 2026 13:21:25 +0800",
+     "summary": "上证报中国证券网讯（记者姚炯）12月24日午间， 永泰能源 发布公告，基于对公司未来发展前景的信心和对自身内在价值的高度认可，为增强公众投资者对公司的信心，推动公司股票价值合理回归，切实维护广大投资者利益，公司董事长窦红平先生提议公司使用自有资金及自筹资金，通过上海证券交易所交易系统以集中竞价交易方式回购公司股份，且 回购股份将全部用于注销以减少公司注册资本 ，回购股份金额为 不低于5000万元（含），不超过10000万元（含） ，期限为自公司股东会审议通过回购股份方案之日起12个月内。 公司表示，公司将根据上述提议尽快制定合理可行的回购股份方案，并将按照相关规定履行审批程序并及时履行信息披露",
+     "source": "东方财富股票",
+     "zh": "永泰能源董事长提议公司0.5亿元至1亿元回购股份用于注销"
+    },
+    {
+     "title": "趣致集团(00917)盘中跌超16%",
+     "link": "https://finance.eastmoney.com/news/11223,202612243963242754.html",
+     "pubDate": "Thu, 24 Dec 2026 13:21:00 +0800",
+     "summary": "12月24日， 趣致集团 盘中 跌超16% ，截至发稿，跌13.31%，报5.375港元，成交额6.31亿港元。 消息面上，据测算，按全年交易日摊薄， 趣致集团 检视期平均市值约32.65亿港元，低于57.98亿港元的港股通调出门槛，公司面临 港股通调出风险 。12月23日，南向资金成交净买入 趣致集团 0.48亿港元，当前，南向资金持股占比达两成。 据悉，趣致集团为 物理AI 营销服务商，以自营的线下智能终端网络为载体，将“全感物理 AI智能体 ”能力体系部署于真实消费场景，为快速消费品品牌提供以新品营销为核心入口的AI标准营销服务与AI定制营销服务。 2026年中期，公司实现 营业收入8.",
+     "source": "东方财富股票",
+     "zh": "趣致集团(00917)盘中跌超16%"
+    },
+    {
+     "title": "河南：构建多场景人工智能气象预报模型",
+     "link": "https://finance.eastmoney.com/news/1360,202612243963243181.html",
+     "pubDate": "Thu, 24 Dec 2026 13:20:51 +0800",
+     "summary": "河南省人民政府办公厅印发《河南省气象发展“十五五”规划》，其中提到，构建多场景 人工智能 气象预报模型。融合卫星、雷达、探空和智能网格实况等数据，建设用于预报预测、决策服务、行业服务等不同领域的 人工智能 应用训练数据集。基于 人工智能 研发面向短临和中短期预报要素的预报预测算法，实现温度、降水、风、湿度等要素快速滚动更新和精细化预报。以国家级人工智能预报模型为基础，结合我省地理和气候特征，构建强降水、强对流、远距离台风、暴雨、高温、大雾等灾害性天气适配模型和面向重大活动保障、 低空经济 、大城市气象服务等应用场景的精细化专项模型。发展基于人工智能的气象灾害早期识别模型，实现高影响天气自动识别",
+     "source": "东方财富股票",
+     "zh": "河南：构建多场景人工智能气象预报模型"
+    },
+    {
+     "title": "魔法原子回应被追觅“打包出售”传闻：相关报道信息不实，正按既定规划推进融资工作",
+     "link": "https://finance.eastmoney.com/news/11231,202612243963242580.html",
+     "pubDate": "Thu, 24 Dec 2026 13:19:52 +0800",
+     "summary": "魔法原子回应市场传闻。 12月24日，针对追觅科技正考虑出售其参与孵化的人形 机器人 公司魔法原子（MagicLab）等市场传闻，魔法原子方面回应澎湃新闻记者称，相关报道信息不实。魔法原子目前业务运营和团队运转正常，按既定规划推进融资工作，目前没有“打包出售”或“变卖”公司。 魔法原子是追觅科技在具身智能领域孵化的企业之一，成立于2024年1月，由前小米“铁蛋”机器狗核心团队创立，旗下产品涵盖人形 机器人 和四足 机器人 。今年马年春晚，魔法原子的6台 人形机器人 参与了歌曲《智造未来》的表演，上百台四足 机器人 则化身“机器熊猫”，亮相宜宾分会场。 12月22日，追觅科技迎来了 京东 的注资",
+     "source": "东方财富股票",
+     "zh": "魔法原子回应被追觅“打包出售”传闻：相关报道信息不实，正按既定规划推进融资工作"
+    },
+    {
+     "title": "Citius Oncology GAAP EPS of -$0.52, revenue of $9.21M",
+     "link": "https://seekingalpha.com/news/4686525-citius-oncology-gaap-eps-of--052-revenue-of-921m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 00:18:50 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Citius Oncology GAAP 每股收益 - 0.52 美元，收入 921 万美元"
+    },
+    {
+     "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+     "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+     "pubDate": "Thu, 24 Dec 2026 05:17:54 GMT",
+     "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+     "source": "CNBC",
+     "zh": "从 KOSPI 繁荣到韩国流行人工智能：该技术如何在 2026 年重塑韩国"
+    },
+    {
+     "title": "Daily Journal GAAP EPS of -$39.55, revenue of $96.2M",
+     "link": "https://seekingalpha.com/news/4686524-daily-journal-gaap-eps-of--3955-revenue-of-962m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 00:17:19 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Daily Journal GAAP 每股收益 - 39.55 美元，收入 9620 万美元"
+    },
+    {
+     "title": "钢铁板块午后拉升 重庆钢铁涨停",
+     "link": "https://finance.eastmoney.com/news/11440,202612243963239957.html",
+     "pubDate": "Thu, 24 Dec 2026 13:17:02 +0800",
+     "summary": "钢铁 板块午后拉升， 重庆钢铁 涨停， 安阳钢铁 、 首钢股份 、 鞍钢股份 、 酒钢宏兴 、 新钢股份 跟涨。消息面上，12月24日午间， 重庆钢铁 发布公告，鉴于近期市场情况及公司股价波动，为更好地维护公司价值及股东权益，公司董事长王虎祥先生提议将回购公司股份资金总额上调至5亿元（含）-10亿元（含）。",
+     "source": "东方财富股票",
+     "zh": "钢铁板块午后拉升 重庆钢铁涨停"
+    },
+    {
+     "title": "日本全日空航空：海外旅游系统遭非法入侵，约2.48万名客户护照号等预订信息泄露",
+     "link": "https://finance.eastmoney.com/news/1351,202612243963243250.html",
+     "pubDate": "Thu, 24 Dec 2026 13:16:50 +0800",
+     "summary": "日本全日空航空：海外旅游系统遭非法入侵，约2.48万名客户护照号等预订信息泄露，不涉及信用卡信息，暂未发现二次受害情况。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "日本全日空航空：海外旅游系统遭非法入侵，约2.48万名客户护照号等预订信息泄露"
+    },
+    {
+     "title": "Citius Pharmaceuticals GAAP EPS of -$1.98 beats by $0.05, revenue of $9.2M misses by $1.02M",
+     "link": "https://seekingalpha.com/news/4686522-citius-pharmaceuticals-gaap-eps-of--198-beats-by-005-revenue-of-92m-misses-by-102m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 00:14:22 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Citius Pharmaceuticals GAAP 每股收益为-1.98 美元，超出 0.05 美元，收入为 920 万美元，低于 102 万美元"
+    },
+    {
      "title": "Goosehead Insurance reports mixed Q3 results; reaffirms FY26 outlook",
      "link": "https://seekingalpha.com/news/4686517-goosehead-insurance-reports-mixed-q3-results-reaffirms-fy26-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 24 Dec 2026 00:05:11 -0500",
@@ -2217,52 +2305,36 @@
      "zh": "Goosehead Insurance 报告第三季度业绩好坏参半；重申 2026 财年展望"
     },
     {
-     "title": "氧化过程无需硝酸 我国科学家取得己二酸合成技术新突破",
-     "link": "https://finance.eastmoney.com/news/1350,202612243963233177.html",
-     "pubDate": "Thu, 24 Dec 2026 13:02:22 +0800",
-     "summary": "12月24日，中国科学院大连化学物理研究所李灿院士团队研发的 “离场电催化己二酸合成技术” 在北京通过 中国石油 和化学工业联合会组织的科技成果评价，为我国传统己二酸生产向“电驱动”绿色转型提供了新的技术路线。 该技术采用不用浓硝酸的全新路线，以环己酮和水为原料，合成己二酸并联产高纯氢气，从源头彻底避免氧化亚氮排放。区别于传统电催化直接在电极表面完成反应，该技术实现了反应场所的“ 空间解耦 ”， 既避免了电解槽、电极和隔膜中毒及污染，也突破了“电催化技术”工程的放大瓶颈 。 这项新技术的核心价值，具体体现在三个层面： 第一，该技术从源头上消除了氧化亚氮排放 ，使己二酸行业的减排模式从传统的“先",
-     "source": "东方财富股票",
-     "zh": "氧化过程无需硝酸 我国科学家取得己二酸合成技术新突破"
-    },
-    {
      "title": "商务部新闻发言人就中美同意吉隆坡经贸磋商联合安排延期发表谈话",
-     "link": "https://finance.eastmoney.com/news/1345,202612243963232766.html",
-     "pubDate": "Thu, 24 Dec 2026 13:01:56 +0800",
-     "summary": "2026年是中美关系历史性、标志性的一年。习近平主席和特朗普总统4次会晤，确立了基于尊重、公平、对等的建设性战略稳定关系新定位，为双边经贸关系发展指明方向。 在两国元首迈阿密会晤重要共识的战略引领下，双方经贸团队经磋商达成共识，同意延长双方元首2025年10月釜山会晤所确认的《中美吉隆坡经贸磋商联合安排》相关安排，由2027年1月10日延长至2027年7月10日。 本次延期安排符合两国人民期待，将为中美经贸合作与世界经济注入更多确定性和稳定性，也充分证明双方秉持平等、尊重和互惠的精神，通过开展对话和合作，可以建设性管控分歧，找到解决问题的办法。中方期待与美方通过中美经贸磋商机制继续保持建设性沟",
-     "source": "东方财富股票",
+     "link": "http://www.eeo.com.cn/2026/1224/1138226.shtml",
+     "pubDate": "Thu, 24 Dec 2026 13:05:03 +0800",
+     "summary": "经济观察网 12月24日，商务部新闻发言人就中美同意吉隆坡经贸磋商联合安排延期发表谈话。 2026年是中美关系历史性、标志性的一年。习近平主席和特朗普总统4次会晤，确立了基于尊重、公平、对等的建设性战略稳定关系新定位，为双边经贸关系发展指明方向。 在两国元首迈阿密会晤重要共识的战略引领下，双方经贸团队经磋商达成共识，同意延长双方元首2025年10月釜山会晤所确认的《中美吉隆坡经贸磋商联合安排》相关安...",
+     "source": "经济观察网",
      "zh": "商务部新闻发言人就中美同意吉隆坡经贸磋商联合安排延期发表谈话"
     },
     {
-     "title": "国内金饰克价变动不大",
-     "link": "https://finance.eastmoney.com/news/1350,202612243963233244.html",
-     "pubDate": "Thu, 24 Dec 2026 13:00:46 +0800",
-     "summary": "今日国内 黄金 饰品 价格对比显示，品牌足金 饰品 报价较昨日变动不大，多家报1090-1095元/克。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "国内金饰克价变动不大"
+     "title": "The SpaceX moonshot | FT Film",
+     "link": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1",
+     "pubDate": "Thu, 24 Dec 2026 05:01:35 GMT",
+     "summary": "SpaceX’s $1.8tn IPO: can Musk deliver?",
+     "source": "Financial Times",
+     "zh": "SpaceX 登月计划 |金融时报薄膜"
     },
     {
-     "title": "日本10月领先指标月率终值 0.2%，前值0.4%",
-     "link": "https://finance.eastmoney.com/news/1351,202612243963232894.html",
-     "pubDate": "Thu, 24 Dec 2026 13:00:46 +0800",
-     "summary": "日本10月领先指标月率终值 0.2%，前值0.4%。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "日本10月领先指标月率终值 0.2%，前值0.4%"
+     "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+     "link": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+     "pubDate": "Thu, 24 Dec 2026 05:00:18 GMT",
+     "summary": "Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’",
+     "source": "Financial Times",
+     "zh": "尽管人工智能支出蓬勃发展，华尔街股票回购仍创下 1.2 万亿美元的纪录"
     },
     {
-     "title": "日本10月领先指标终值 117.1，前值117.3",
-     "link": "https://finance.eastmoney.com/news/1351,202612243963232672.html",
-     "pubDate": "Thu, 24 Dec 2026 13:00:46 +0800",
-     "summary": "日本10月领先指标终值 117.1，前值117.3。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "日本10月领先指标终值 117.1，前值117.3"
-    },
-    {
-     "title": "魔法原子回应被“变卖”传闻：相关报道不实，正按规划推进融资",
-     "link": "https://finance.eastmoney.com/news/1350,202612243963232524.html",
-     "pubDate": "Thu, 24 Dec 2026 13:00:46 +0800",
-     "summary": "近日，有消息称，追觅考虑将旗下孵化的人形 机器人 公司魔法原子（MagicLab）进行变卖，其中包括但不限于打包出售、降低估值进行融资。魔法原子方面回应，相关报道信息不实。魔法原子目前业务营和团队运转正常，按既定规划推进融资工作，目前没有“打包出售”或“变卖”公司。（蓝鲸财经） （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "魔法原子回应被“变卖”传闻：相关报道不实，正按规划推进融资"
+     "title": "Global trade: a nativity story",
+     "link": "https://www.ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021?syn-25a6b1a6=1",
+     "pubDate": "Thu, 24 Dec 2026 05:00:17 GMT",
+     "summary": "The Markangel Carney, the three wise men and a Starlink in the east",
+     "source": "Financial Times",
+     "zh": "全球贸易：耶稣诞生的故事"
     },
     {
      "title": "媒体、市场与品牌塑造--最火科技播客TBPN的经验之谈",
@@ -2287,22 +2359,6 @@
      "summary": "借助AI，一个人的专业和善意，或许可以抵达比过去更远的地方。",
      "source": "经济观察网",
      "zh": "一位澳大利亚女外科医生的深夜AI片场｜我和我的AI搭子"
-    },
-    {
-     "title": "KKR Income Opportunities Fund declares $0.1215 dividend",
-     "link": "https://seekingalpha.com/news/4686516-kkr-income-opportunities-fund-declares-0_1215-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 23:55:23 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "KKR 收入机会基金宣布股息 0.1215 美元"
-    },
-    {
-     "title": "Lazard Global Total Return & Income Fund Inc declares $0.1534 dividend",
-     "link": "https://seekingalpha.com/news/4686515-lazard-global-total-return--income-fund-inc-declares-01534-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 23:53:26 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Lazard Global Total Return & Income Fund Inc 宣布股息 0.1534 美元"
     },
     {
      "title": "武汉将推出100多项文旅活动“跨年迎新”",
@@ -2361,28 +2417,12 @@
      "zh": "山姆·奥尔特曼在提出新的联邦护栏时警告说，人工智能正变得比人类更聪明"
     },
     {
-     "title": "Woodside sells Browse gas stake to Abu Dhabi's XRG for up to $400M",
-     "link": "https://seekingalpha.com/news/4686514-woodside-sells-browse-gas-stake-to-abu-dhabis-xrg-for-up-to-400m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 20:06:11 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Woodside 以高达 4 亿美元的价格向阿布扎比 XRG 出售 Browse 天然气股份"
-    },
-    {
      "title": "Is this the end for Nvidia in China?",
      "link": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
      "pubDate": "Thu, 24 Dec 2026 01:04:15 GMT",
      "summary": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
      "source": "Financial Times",
      "zh": "英伟达在中国的结局就这样了吗？"
-    },
-    {
-     "title": "China’s robot takeover",
-     "link": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
-     "pubDate": "Thu, 24 Dec 2026 01:00:07 GMT",
-     "summary": "Beijing is betting heavily on the technology but concerns of a bubble are emerging",
-     "source": "Financial Times",
-     "zh": "中国的机器人接管"
     },
     {
      "title": "Tokyo’s dying nightlife",
@@ -2407,46 +2447,6 @@
      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
      "source": "MarketWatch",
      "zh": "“我不是沃伦·巴菲特”：我刚刚以 250 万美元的价格出售了一处房产。我该如何替代每年15万美元的租金收入？"
-    },
-    {
-     "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-     "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-     "pubDate": "Thu, 24 Dec 2026 00:40:47 GMT",
-     "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
-     "source": "CNBC",
-     "zh": "汤姆·李 (Tom Lee) 捍卫 Bitmine 1.88 亿美元的薪酬方案，因为股票和以太坊遭受了巨大损失"
-    },
-    {
-     "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-     "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-     "pubDate": "Thu, 24 Dec 2026 00:27:47 GMT",
-     "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
-     "source": "CNBC",
-     "zh": "金州勇士队母公司的股份以约 110 亿美元的估值出售"
-    },
-    {
-     "title": "Oil prices slide after Trump rules out near-term strikes on Iran",
-     "link": "https://seekingalpha.com/news/4686512-oil-prices-slide-after-trump-rules-out-near-term-strikes-on-iran?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 19:10:11 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "特朗普排除近期对伊朗发动袭击的可能性后，油价下跌"
-    },
-    {
-     "title": "Finextra's year in review",
-     "link": "https://www.finextra.com/newsarticle/48910/finextras-year-in-review?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Thu, 24 Dec 2026 00:01:00 GMT",
-     "summary": "With 2026 drawing to a close, we take a look back at our most popular news items, videos and community engagement activities over the course of the past year.",
-     "source": "Finextra",
-     "zh": "Finextra 年度回顾"
-    },
-    {
-     "title": "SpaceX confirms it slowed satellite communication system in Ukraine",
-     "link": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
-     "pubDate": "Wed, 23 Dec 2026 23:40:38 GMT",
-     "summary": "Elon Musk’s group acknowledges for the first time that it restricted the war-torn country’s use of its Starshield system",
-     "source": "Financial Times",
-     "zh": "SpaceX 证实减慢了乌克兰卫星通信系统的速度"
     }
    ]
   },

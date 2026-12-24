@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/24 08:32:00",
+ "generated_at": "2026/12/24 08:49:07",
  "recent_days": 7,
  "industries": [
   {
@@ -370,14 +370,6 @@ window.INDUSTRY_DATA = {
      "zh": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience"
     },
     {
-     "title": "Coal Use Rising",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/markets/coal-use-rising-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 14:22:59 +0000",
-     "summary": "Coal consumption will rise globally in 2026 despite earlier projections to the contrary, says the International Energy Agency Coal 2026 report. At the end of 2025, the IEA had still […] The post Coal Use Rising appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Coal Use Rising"
-    },
-    {
      "title": "Building a SystemVerilog Simulator within an IDE",
      "link": "https://semiwiki.com/eda/amiq-eda/377762-building-a-systemverilog-simulator-within-an-ide/",
      "pubDate": "Wed, 23 Dec 2026 14:00:06 +0000",
@@ -426,46 +418,6 @@ window.INDUSTRY_DATA = {
      "zh": "Blog Review: Dec. 23"
     },
     {
-     "title": "Italy doubtful on backing EU-subsidised datacentre",
-     "link": "https://www.electronicsweekly.com/news/business/italy-doubtful-on-backing-eu-subsidised-datacentre-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 06:14:07 +0000",
-     "summary": "The future of an EU-subsidised datacentre in Italy is looking problematic as potential investors question whether it will generate adequate returns. Last July the EU asked for tenders by 31 […] The post Italy doubtful on backing EU-subsidised datacentre appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Italy doubtful on backing EU-subsidised datacentre"
-    },
-    {
-     "title": "Infineon secures 200mm SiC supply",
-     "link": "https://www.electronicsweekly.com/news/business/infineon-secures-200mm-sic-supply-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 06:09:11 +0000",
-     "summary": "Infineon and Resonac Corporation have signed a new multi-year supply agreement for 200mm SiC epitaxial materials, supporting Infineon’s transition to 200mm SiC manufacturing. “Silicon carbide is a key technology for […] The post Infineon secures 200mm SiC supply appeared first on Electronics Weekly ",
-     "source": "Electronics Weekly",
-     "zh": "Infineon secures 200mm SiC supply"
-    },
-    {
-     "title": "Japanese satellite to monitor killer satellites",
-     "link": "https://www.electronicsweekly.com/news/business/japan-to-monitor-killer-satellites-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 06:08:35 +0000",
-     "summary": "Japan is to take on the task of keeping an eye on Chinese and Russian killer satellites. Next February, Japan intends to launch a “space domain awareness satellite“ for surveillance […] The post Japanese satellite to monitor killer satellites appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Japanese satellite to monitor killer satellites"
-    },
-    {
-     "title": "Accelerated transition to PQC",
-     "link": "https://www.electronicsweekly.com/news/business/accelerated-transition-to-pqc-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 06:04:04 +0000",
-     "summary": "AI advances have prompted cybersecurity authorities such as the UK’s National Cyber Security Centre (NCSC), the US National Institute of Standards and Technology (NIST) and Germany’s Federal Office for Information […] The post Accelerated transition to PQC appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Accelerated transition to PQC"
-    },
-    {
-     "title": "Upgraded PQC certification for Marvell module",
-     "link": "https://www.electronicsweekly.com/news/business/upgraded-pqc-certification-for-marvell-module-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 06:02:09 +0000",
-     "summary": "The Marvell LiquidSecurity 2 (LS2) hardware security module (HSM) has been certified by the US National Institute of Standards and Technology (NIST) for two post-quantum cryptography (PQC) algorithms through its […] The post Upgraded PQC certification for Marvell module appeared first on Electronics",
-     "source": "Electronics Weekly",
-     "zh": "Upgraded PQC certification for Marvell module"
-    },
-    {
      "title": "Four Giants and a Wedding",
      "link": "https://www.eetimes.com/four-giants-and-a-wedding/",
      "pubDate": "Wed, 23 Dec 2026 01:00:00 +0000",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "Dr. Farimah Farahmandi is the Co-Founder of Caspia Technologies, a company with the mission to ensure the security and trustworthiness of the chips that power our increasingly connected world. She is the Wally Rhines Endowed Professor in Hardware Security and Associate Professor at the University of",
      "source": "SemiWiki",
      "zh": "CTO Interview with Dr. Farimah Farahmandi of Caspia Technologies"
+    },
+    {
+     "title": "Solving Supply Chain Challenges",
+     "link": "https://www.eetimes.com/solving-supply-chain-challenges/",
+     "pubDate": "Tue, 22 Dec 2026 19:52:24 +0000",
+     "summary": "Learn how Fusion Worldwide helps OEMs, EMS providers, and distributors reduce supply chain risk, manage inventory, and maintain continuity. The post Solving Supply Chain Challenges appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Solving Supply Chain Challenges"
+    },
+    {
+     "title": "yieldWerx IQ Reengineering Semiconductor Yield Intelligence for the Multi-Die Era",
+     "link": "https://semiwiki.com/eda/yieldwerx/377650-yieldwerx-iq-reengineering-semiconductor-yield-intelligence-for-the-multi-die-era/",
+     "pubDate": "Tue, 22 Dec 2026 18:00:38 +0000",
+     "summary": "The semiconductor industry is undergoing one of its most significant architectural transformations in decades. As conventional transistor scaling becomes increasingly expensive and technically challenging, manufacturers are embracing chiplets, heterogeneous integration, advanced packaging, co-packag",
+     "source": "SemiWiki",
+     "zh": "yieldWerx IQ Reengineering Semiconductor Yield Intelligence for the Multi-Die Era"
+    },
+    {
+     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
+     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
+     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
+     "source": "Semiconductor Today",
+     "zh": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps"
+    },
+    {
+     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
+     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
+     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
+    },
+    {
+     "title": "2026 In Review: Faster Design, Harder To Trust",
+     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
+     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
+     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "2026 In Review: Faster Design, Harder To Trust"
+    },
+    {
+     "title": "The Top 6 Tech Policy Stories of 2026",
+     "link": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+     "pubDate": "Mon, 21 Dec 2026 16:00:02 +0000",
+     "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address i",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "The Top 6 Tech Policy Stories of 2026"
     }
    ]
   },
@@ -1306,20 +1306,20 @@ window.INDUSTRY_DATA = {
      "zh": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission"
     },
     {
-     "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-     "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
-     "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
-     "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
-     "source": "Space.com",
-     "zh": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet"
-    },
-    {
      "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
      "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
      "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
      "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
      "source": "Space.com",
      "zh": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes"
+    },
+    {
+     "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
+     "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+     "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
+     "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
+     "source": "Space.com",
+     "zh": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet"
     },
     {
      "title": "Christmas in Low Earth Orbit",
@@ -1714,12 +1714,60 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG&apos;s November 2025 lawsuit alleging it misrepresented its safety measures (Alejandro Serrano/The Texas Tribune)",
+     "link": "https://www.techmeme.com/261223/p37#a261223p37",
+     "pubDate": "Wed, 23 Dec 2026 19:45:01 -0500",
+     "summary": "Alejandro Serrano / The Texas Tribune : Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures &nbsp; &mdash;&nbsp; The end to the lawsuits targeting privacy concerns against the popular online commun",
+     "source": "Techmeme",
+     "zh": "Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG&apos;s November 2025 lawsuit alleging it misrepresented its safety measures (Alejandro Serrano/The Texas Tribune)"
+    },
+    {
+     "title": "第一批大水党们，已经拿到了大结果",
+     "link": "https://www.huxiu.com/article/4916395.html?f=rss",
+     "pubDate": "Thu, 24 Dec 2026 08:40:02 +0800",
+     "summary": "本文来自微信公众号： 波波夫同学 ，作者：波波夫 大水理论火了一个多月，我身边的大水党们，如今又不忘初心地捧起了热量炸天的香蕉可可奶茶。 作为一名八零后小伙子，我总算与麦当劳套餐里的可乐达成和解，就撞上了大水理论横空出世。虽然在追赶时代潮流这件事上，我向来是慢好几拍，但出于职业病，我还是忍不住想复盘一下： 大水理论究竟凭什么能成为2026年的全网年度显学？ 大水理论开山鼻祖，是一位年仅十八岁的大一新生。他在一条短视频里，举起2升装的农夫山泉，抛出暴论：“弱者才喝饮料，强者都喝这种屌丝大水。” 平心而论，只喝纯净水既健康又省钱，在逻辑上确实无懈可击。但你要真以为它能一夜之间狂揽上亿点击、席卷全网",
+     "source": "虎嗅",
+     "zh": "第一批大水党们，已经拿到了大结果"
+    },
+    {
+     "title": "达里奥的阳谋和他的游说网络",
+     "link": "https://www.huxiu.com/article/4916386.html?f=rss",
+     "pubDate": "Thu, 24 Dec 2026 08:30:00 +0800",
+     "summary": "本文来自微信公众号： 赛格大道 ，作者：周景春 身处全球科技中心的硅谷，达里奥·阿莫迪正在走一条与黄仁勋截然不同的道路。 英伟达CEO黄仁勋希望美国继续向中国出售先进AI芯片。他的理由是，美国企业应当通过市场竞争保持技术优势。如果把中国市场拱手让给本土芯片企业，不仅会损失商业收入，还可能加速中国自主芯片产业的发展。 Anthropic创始人兼CEO达里奥·阿莫迪则持相反立场。在他看来，先进AI芯片不只是一种商业商品，更是决定未来国家实力的战略资源。美国应当限制中国获得先进算力的能力，不能为了短期市场收益，帮助潜在竞争对手缩小技术差距。 两种立场背后，是两种不同的商业逻辑。黄仁勋相信市场和技术生",
+     "source": "虎嗅",
+     "zh": "达里奥的阳谋和他的游说网络"
+    },
+    {
+     "title": "大学教授收废品，年入370亿",
+     "link": "https://www.huxiu.com/article/4916394.html?f=rss",
+     "pubDate": "Thu, 24 Dec 2026 08:27:05 +0800",
+     "summary": "本文来自微信公众号： 冯仑风马牛 ，作者：风马牛 今年7月，湖北黄石市城市公交集团卖了一批废品。 3900块铁锂蓄电池，外加24块电控芯片，评估价4万多元。拿到网上公开卖，交易平台把挂牌价调到了7万元。经过17轮报价，最终卖了9万元。据《湖北日报》报道，公交公司的副总经理胡恒盯着屏幕，直呼「完全超出了预期！」 有意思的是，来抢着做这笔小买卖的，有两家大公司。一家是宁德时代旗下的邦普，另一家是去年营收超过370亿元的格林美。最后，格林美的控股子公司武汉动力电池再生技术有限公司出价9万元，把这批废品买走了。 卖过废品的人，大概都有过这样的经历。人家上门来收，拎起来掂量掂量，报个价。你嫌便宜，他说不",
+     "source": "虎嗅",
+     "zh": "大学教授收废品，年入370亿"
+    },
+    {
      "title": "A letter shows the SEC pressed Anthropic to use \"super intelligence\", Trump&apos;s preferred term for AI, before the company added the term to its IPO prospectus (Shira Ovide/Washington Post)",
      "link": "https://www.techmeme.com/261223/p36#a261223p36",
      "pubDate": "Wed, 23 Dec 2026 19:25:00 -0500",
      "summary": "Shira Ovide / Washington Post : A letter shows the SEC pressed Anthropic to use &ldquo;super intelligence&rdquo;, Trump's preferred term for AI, before the company added the term to its IPO prospectus &nbsp; &mdash;&nbsp; Artificial intelligence company Anthropic, maker of the Claude chatbot, sudden",
      "source": "Techmeme",
      "zh": "A letter shows the SEC pressed Anthropic to use \"super intelligence\", Trump&apos;s preferred term for AI, before the company added the term to its IPO prospectus (Shira Ovide/Washington Post)"
+    },
+    {
+     "title": "20元租一天LV，年轻人想换个“大结果”",
+     "link": "https://www.huxiu.com/article/4916358.html?f=rss",
+     "pubDate": "Thu, 24 Dec 2026 08:23:44 +0800",
+     "summary": "本文来自微信公众号： 表外表里 ，作者：杨静，编辑：曹宾玲，数据支持：洞见数据研究院，题图来自：视觉中国 原价一两万的LV、DIOR包包，以20元/天出租，即便不计其他成本，也要两年才能回本。 但&ldquo;潮奢租&rdquo;创始人辛巴，却在为这门&ldquo;回本慢、操心多&rdquo;的生意卖力吆喝&mdash;&mdash;现在，她每天稳定收到几十条客询，每月租出去百八十件，租赁收入已经能与二奢业务平分秋色。 辛巴身边的二奢同行，也陆续&ldquo;由卖转租&rdquo;。她每次打开小程序，都能看到新商家涌入，连得物、转转等平台也下场分一杯羹。&ldquo;大家都嗅到了风向转变。&r",
+     "source": "虎嗅",
+     "zh": "20元租一天LV，年轻人想换个“大结果”"
+    },
+    {
+     "title": "特斯拉在得州单日新增 416 辆 Cybercab，自动驾驶车队规模远超 Waymo",
+     "link": "https://www.ithome.com/1/046/632.htm",
+     "pubDate": "Thu, 24 Dec 2026 00:20:38 GMT",
+     "summary": "IT之家 12 月 24 日消息，美国东部时间 12 月 23 日，特斯拉当天在美国得克萨斯州的无人驾驶车辆名录中新增了 416 辆 Cybercab，创下迄今为止的单日新增纪录。这一天恰逢特斯拉向首批私人买家交付这款双座无人驾驶汽车。 根据得州公开登记数据，特斯拉旗下 Tesla Robotaxi LLC 获准运营的无人驾驶车辆已从 2446 辆增至 2862 辆。EV 对得州机动车管理局公布的车辆识别码（VIN）进行统计后发现，其中包括 2128 辆 Cybercab 和 734 辆 Model Y。 此次新增的 416 辆汽车全部为 2027 款 Cybercab，Model Y 和 2",
+     "source": "IT之家",
+     "zh": "特斯拉在得州单日新增 416 辆 Cybercab，自动驾驶车队规模远超 Waymo"
     },
     {
      "title": "新产业带动老产业，可能只有两条路……",
@@ -1754,22 +1802,6 @@ window.INDUSTRY_DATA = {
      "zh": "手握13.3亿美元BD大单，一家ADC新药企业将被春雨收购"
     },
     {
-     "title": "服装业寒冬，TWOI却养活了大批“黄牛”",
-     "link": "https://www.huxiu.com/article/4916391.html?f=rss",
-     "pubDate": "Thu, 24 Dec 2026 08:01:05 +0800",
-     "summary": "本文来自微信公众号： 斑马消费 ，作者：陈碧婷 2026年的服装业，日子不好过。 据国家统计局数据，前三季度，国内1.26万家规模以上服装企业实现营收7300.55亿元，同比下降4.24%，利润总额下降15.63%至219.51亿元，主要指标几乎已同时降到历史低点。 而位于上海静安的一家女装店门口，却始终排着长队。最疯狂的时候，有人为了买一件衣服，等候5-10个小时。 为限制门店客流，消费者甚至需要提前一天花0.01元购买进店预约码。这个码，在二手平台上已被炒到了数百元。 它就是以“奶钱风”席卷粉丝群体的TWOI。 不仅是在线下，TWOI在线上也足以让所有服装同行艳羡。今年双11，品牌主理人@",
-     "source": "虎嗅",
-     "zh": "服装业寒冬，TWOI却养活了大批“黄牛”"
-    },
-    {
-     "title": "植脂末衰退，佳禾食品实控人家族离场？",
-     "link": "https://www.huxiu.com/article/4916390.html?f=rss",
-     "pubDate": "Thu, 24 Dec 2026 08:01:01 +0800",
-     "summary": "本文来自微信公众号： 斑马消费 ，作者：沈庹 佳禾食品披露控制权或将发生变更的公告一出，如一颗石子砸向水面，在资本市场和行业圈内激起层层涟漪。 植脂末赛道长期承压，下游新茶饮品牌全面向健康升级，对植脂末的需求骤减，使得公司基本盘增长空间持续收窄，经营压力持续存在。 公司发力咖啡、植物基等新业务谋求转型，但新曲线尚处于培育投入阶段，短期尚难完全承接主业放缓带来的缺口。 市场由此衍生出两种主流猜想，一种看法认为，实控人家族选择出让控制权，是在主业增长天花板显现、转型投入压力持续之下，寻求合理套现和实现退出；另一种观点则倾向于，此举意在引入具备协同能力的产业资本与外部资金，为企业长期转型补足短板。 ",
-     "source": "虎嗅",
-     "zh": "植脂末衰退，佳禾食品实控人家族离场？"
-    },
-    {
      "title": "沃尔沃最新研究：车载大屏或令驾驶员分心，但分心时间并没比 25 年前长",
      "link": "https://www.ithome.com/1/046/629.htm",
      "pubDate": "Wed, 23 Dec 2026 23:59:01 GMT",
@@ -1786,22 +1818,6 @@ window.INDUSTRY_DATA = {
      "zh": "Cloudflare：AI 驱动的网络攻击激增，12 月以来安全事件求助量暴涨 3000%"
     },
     {
-     "title": "AI办公是操作系统级别的变革吗？",
-     "link": "https://www.huxiu.com/article/4916389.html?f=rss",
-     "pubDate": "Thu, 24 Dec 2026 07:57:06 +0800",
-     "summary": "本文来自微信公众号： 锦缎 ，作者：星禾 AI办公产品过去一年井喷，各家厂商对它的定义却出奇一致。 去年年末，钉钉发布Agent OS，定语是“全球首个为AI打造的工作智能操作系统”；微软在Ignite 2026上，纳德拉把Copilot重新定义为“新的工作操作系统”；谷歌的Gemini Enterprise也在用OS叙事。如今不少人把大火的Workbuddy、豆包办公、千问办公，称作AI时代的操作系统。 电力、互联网、Windows，这些真正被称作操作系统的东西，都离不开基础设施建设和商业推广，但最终留住用户的，是具体收益。 按这个标准衡量，AI办公到底处于什么位置？它是互联网办公产品的功能",
-     "source": "虎嗅",
-     "zh": "AI办公是操作系统级别的变革吗？"
-    },
-    {
-     "title": "Anthropic内部AI王国曝光，5万支小队规模超人类10倍，1亿条黑话记录解密",
-     "link": "https://www.huxiu.com/article/4916388.html?f=rss",
-     "pubDate": "Thu, 24 Dec 2026 07:56:13 +0800",
-     "summary": "本文来自微信公众号： 新智元 ，编辑：桃子Aeneas，作者：ASI启示录，原文标题：《Anthropic内部AI王国曝光！5万支小队规模超人类10倍，1亿条黑话记录解密》 Anthropic内部，还藏着另一家「Anthropic」？！ 就在今天，第三方评估机构METR的一场大调查，把Anthropic内部的「AI军团」曝光了。 他们发布了两份重磅超长报告，足足有300页。 近三个月的驻场调查，扫描超1亿份记录，消耗的Token按公开API价折算，价值约1亿美元。 结果，调查人员居然发现：在Anthropic内部，AI已经结成暗网！ 一周内，在能够访问的Anthropic内部区域，每小时平均有",
-     "source": "虎嗅",
-     "zh": "Anthropic内部AI王国曝光，5万支小队规模超人类10倍，1亿条黑话记录解密"
-    },
-    {
      "title": "OpenAI 展示 GPT-Ada 动画创作能力：通过编程构建完整 3D 世界，每个细节均可独立编辑",
      "link": "https://www.ithome.com/1/046/627.htm",
      "pubDate": "Wed, 23 Dec 2026 23:54:11 GMT",
@@ -1810,18 +1826,18 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI 展示 GPT-Ada 动画创作能力：通过编程构建完整 3D 世界，每个细节均可独立编辑"
     },
     {
-     "title": "特斯拉交付首辆私人版 Cybercab：顶流博主 MKBHD 愿赌服输，准备直播剃光头",
-     "link": "https://www.ithome.com/1/046/626.htm",
-     "pubDate": "Wed, 23 Dec 2026 23:52:59 GMT",
-     "summary": "IT之家 12 月 24 日消息，数码博主马奎斯 · 布朗利（Marques Brownlee，网名 MKBHD）今天（12 月 24 日）在 X 平台发布推文， 晒出金色的理发器，宣布将于下周提车特斯拉 Cybercab，并计划兑现 2024 年承诺的剃光头。 布朗利是美国科技评测博主，被很多人视为全球影响力最大的科技 YouTube 主播之一，目前主频道订阅用户数量超过 2,150 万。 IT之家查询公开资料，特斯拉于 2024 年 10 月举办 We, Robot 发布会，推出双座无人驾驶的 Cybercab，并称售价低于 3 万美元 （IT之家注：现汇率约合 20.1 万元人民币） ，",
-     "source": "IT之家",
-     "zh": "特斯拉交付首辆私人版 Cybercab：顶流博主 MKBHD 愿赌服输，准备直播剃光头"
+     "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+     "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+     "pubDate": "Wed, 23 Dec 2026 23:53:32 +0000",
+     "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 21 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Opus 5.6 passes Opus 5.5 as most condescending model"
     },
     {
      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
      "link": "https://devin.ai/blog/neon-vs-opus",
      "pubDate": "Wed, 23 Dec 2026 23:51:07 +0000",
-     "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 13 # Comments: 6",
+     "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 28 # Comments: 11",
      "source": "Hacker News",
      "zh": "Neon vs. Opus: we measured what benchmarks can't tell you"
     },
@@ -1861,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "I Stand with ASML",
      "link": "https://lithowar.com/stand-with-asml/",
      "pubDate": "Wed, 23 Dec 2026 23:10:10 +0000",
-     "summary": "Article URL: https://lithowar.com/stand-with-asml/ Comments URL: https://news.ycombinator.com/item?id=51030446 Points: 14 # Comments: 0",
+     "summary": "Article URL: https://lithowar.com/stand-with-asml/ Comments URL: https://news.ycombinator.com/item?id=51030446 Points: 29 # Comments: 6",
      "source": "Hacker News",
      "zh": "I Stand with ASML"
     },
@@ -1869,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "Ono-Sendai Model 7",
      "link": "https://runbeyondreality.com/",
      "pubDate": "Wed, 23 Dec 2026 23:06:06 +0000",
-     "summary": "Article URL: https://runbeyondreality.com/ Comments URL: https://news.ycombinator.com/item?id=51030392 Points: 15 # Comments: 4",
+     "summary": "Article URL: https://runbeyondreality.com/ Comments URL: https://news.ycombinator.com/item?id=51030392 Points: 19 # Comments: 7",
      "source": "Hacker News",
      "zh": "Ono-Sendai Model 7"
     },
@@ -1885,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "The Tragedy of WebRTC",
      "link": "https://pion.ly/blog/the-tragedy-of-webrtc/",
      "pubDate": "Wed, 23 Dec 2026 22:12:22 +0000",
-     "summary": "Article URL: https://pion.ly/blog/the-tragedy-of-webrtc/ Comments URL: https://news.ycombinator.com/item?id=51029680 Points: 28 # Comments: 6",
+     "summary": "Article URL: https://pion.ly/blog/the-tragedy-of-webrtc/ Comments URL: https://news.ycombinator.com/item?id=51029680 Points: 33 # Comments: 6",
      "source": "Hacker News",
      "zh": "The Tragedy of WebRTC"
     },
@@ -1901,25 +1917,9 @@ window.INDUSTRY_DATA = {
      "title": "Ironies of Automation [pdf]",
      "link": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
      "pubDate": "Wed, 23 Dec 2026 21:53:41 +0000",
-     "summary": "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf Comments URL: https://news.ycombinator.com/item?id=51029408 Points: 29 # Comments: 5",
+     "summary": "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf Comments URL: https://news.ycombinator.com/item?id=51029408 Points: 34 # Comments: 6",
      "source": "Hacker News",
      "zh": "Ironies of Automation [pdf]"
-    },
-    {
-     "title": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and limiting \"how smart AI can be relative to people\" (Sam Altman/@sama)",
-     "link": "https://www.techmeme.com/261223/p31#a261223p31",
-     "pubDate": "Wed, 23 Dec 2026 16:30:01 -0500",
-     "summary": "Sam Altman / @sama : Sam Altman outlines principles for a federal AI agency, including focusing on a &ldquo;handful of companies&rdquo; and limiting &ldquo;how smart AI can be relative to people&rdquo; &nbsp; &mdash;&nbsp; This is an urgent moment for AI. Models are now smarter than people in some i",
-     "source": "Techmeme",
-     "zh": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and limiting \"how smart AI can be relative to people\" (Sam Altman/@sama)"
-    },
-    {
-     "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-     "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-     "pubDate": "Wed, 23 Dec 2026 21:18:15 +0000",
-     "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 68 # Comments: 27",
-     "source": "Hacker News",
-     "zh": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth"
     },
     {
      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
@@ -2210,6 +2210,102 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+     "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 00:45:00 GMT",
+     "summary": "“Her employer does not offer any retirement plan.”",
+     "source": "MarketWatch",
+     "zh": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?"
+    },
+    {
+     "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+     "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 00:45:00 GMT",
+     "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+     "source": "MarketWatch",
+     "zh": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
+    },
+    {
+     "title": "调查：日、美、德约40%至80%的企业稀土库存不足三个月用量 日本供应链最易受冲击",
+     "link": "https://finance.eastmoney.com/news/1355,202612243962948475.html",
+     "pubDate": "Thu, 24 Dec 2026 08:41:32 +0800",
+     "summary": "12月24日，财闻海外资讯援引路透社报道，普华永道（PwC）的一项调查显示，与其他主要经济体相比，日本更容易受到 稀土 和 铜 等关键矿产供应链中断的冲击，因日本企业仍看重采购成本，在供应来源多元化方面落后于其他国家企业。 普华永道于7月和8月对日本、美国以及包括德国、英国和韩国在内的其他七个经济体的约2100家企业进行了调查，了解它们对地缘政治风险的应对措施。 日本 半导体 和 汽车 企业更重视采购价格，而美国和欧洲企业也重视供应商多元化及可追溯性。 美国、欧洲和韩国企业在供应来源多元化和上游投资方面领先于日本企业，而美国和欧洲企业也更容易将采购成本上涨转嫁出去。 约70%至90%的海外企业",
+     "source": "东方财富股票",
+     "zh": "调查：日、美、德约40%至80%的企业稀土库存不足三个月用量 日本供应链最易受冲击"
+    },
+    {
+     "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+     "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+     "pubDate": "Thu, 24 Dec 2026 00:40:47 GMT",
+     "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
+     "source": "CNBC",
+     "zh": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses"
+    },
+    {
+     "title": "百度沈抖：预计2027年至少一半企业将用智能体实现业务流程闭环",
+     "link": "https://finance.eastmoney.com/news/11231,202612243962950048.html",
+     "pubDate": "Thu, 24 Dec 2026 08:40:40 +0800",
+     "summary": "新华财经上海12月24日电（记者杜康） 百度 集团执行副总裁、 百度 智能云事业群总裁沈抖23日在上海举行的 百度 智能云超级智能体大会上表示，智能体的应用正从个人辅助、单项任务向企业核心业务流程延伸。他预计， 2027年至少一半企业将跨过从“任务委托”到“流程闭环”的分水岭 ，少数领先企业将进入规模运营阶段，企业间的生产力差距将进一步拉大。 在沈抖看来，如果智能体不能进入核心生产环节，再先进的模型也难以转化为企业经营效益，即便员工都在使用大模型，企业仍可能是“局外人”。 沈抖在会上提出“ 企业智能体落地五级能力模型 ”，涵盖个人辅助、任务委托、流程闭环、规模运营和持续进化五个层级。其中， 第",
+     "source": "东方财富股票",
+     "zh": "百度沈抖：预计2027年至少一半企业将用智能体实现业务流程闭环"
+    },
+    {
+     "title": "善待求职者也是长期投资",
+     "link": "https://finance.eastmoney.com/news/1373,202612243962700732.html",
+     "pubDate": "Thu, 24 Dec 2026 08:40:09 +0800",
+     "summary": "一位求职者感受到被尊重，随手一条短视频、几句感受，就能发酵成热点。人才选择一家企业、扎根一座城市，往往不是被一句口号打动。打动他们的，永远是触手可及的细节暖意。 面试结束，求职者收到50元交通补贴，还有一封感谢信。前不久，陕西西安一名网友分享的求职经历，让一家今年5月成立、尚未盈利的纸业公司走进公众视野。据企业工作人员介绍，无论应聘什么岗位、面试几次，所有前来面试的人都能领到补贴，至今已送出180份。 粗算下来，一个人50元，180份补贴合计9000元，远抵不上一次常规广告投放，可其带来的价值恰恰是广告很难实现的：一位求职者感受到被尊重，随手一条短视频、几句感受，就能发酵成热点。不少网友刷到了",
+     "source": "东方财富股票",
+     "zh": "善待求职者也是长期投资"
+    },
+    {
+     "title": "今日看点｜国内油价预计将迎年内第八降",
+     "link": "http://www.eeo.com.cn/2026/1224/1137667.shtml",
+     "pubDate": "Thu, 24 Dec 2026 08:39:04 +0800",
+     "summary": "内成品油新一轮调价窗口将于12月24日24时开启。综合机构观点，本轮成品油价或将迎来年内第八次下调。今年以来，国内油价已经历24轮调价，总体格局为“14涨7跌3搁浅”。若本轮调价如预期下调，2026年的调价格局将变为“14涨8跌3搁浅”。",
+     "source": "经济观察网",
+     "zh": "今日看点｜国内油价预计将迎年内第八降"
+    },
+    {
+     "title": "Cloudflare称AI网络攻击激增，安全求助请求量暴涨30倍",
+     "link": "https://stock.eastmoney.com/news/1611,202612243962949514.html",
+     "pubDate": "Thu, 24 Dec 2026 08:37:28 +0800",
+     "summary": "网络安全 公司Cloudflare表示，自12月1日以来，其安全团队收到的网络攻击求助请求量激增3000%。Cloudforce One负责人布莱克·达尔谢表示，此前团队平均每天处理1至2起真实攻击，近期攻击增加主要受三大因素推动：攻击者利用AI工具实施攻击、新发现的软件漏洞增加，以及遭泄露的账户凭证大范围暴露。Cloudflare还发现，部分国家级黑客组织已利用AI加速攻击政府目标，攻击者同时将目标转向企业防护相对薄弱的软件测试及开发网站。该公司建议企业排查公开访问的内部系统并加强权限管理。此前，DoorDash和Allstate等企业也遭遇网络攻击或服务中断。Cloudflare首席执行官",
+     "source": "东方财富股票",
+     "zh": "Cloudflare称AI网络攻击激增，安全求助请求量暴涨30倍"
+    },
+    {
+     "title": "特斯拉向私人买家交付首辆无方向盘Cybercab",
+     "link": "https://finance.eastmoney.com/news/11228,202612243962950649.html",
+     "pubDate": "Thu, 24 Dec 2026 08:37:00 +0800",
+     "summary": "12月24日， 特斯拉 今日将一辆售价3万美元的Cybercab自动驾驶至得州奥斯汀 房地产 经纪人马特·霍姆住所，公司称这是首次向私人买家交付完全无人驾驶车辆。该车从超级工厂自行驶抵车主家中，成为第二辆实现自主交付的车辆。此次交付赶在时限前完成，旨在赢下与YouTube博主马尔克斯·“MKBHD”·布朗利的赌约：布朗利曾表示，若 特斯拉 在2027年前以低于3万美元向私人车主交付Cybercab，他就剃光头。 但这辆双座车的实用性尚不明确：无传统操控装置，无法在 机器人 出租车服务区域外运行，需订阅每月299美元的自动驾驶服务，不得用于商业用途，也不可转售。作为奥斯汀 特斯拉 车主俱乐部创始",
+     "source": "东方财富股票",
+     "zh": "特斯拉向私人买家交付首辆无方向盘Cybercab"
+    },
+    {
+     "title": "CCSC上半财年营收增36.8%至1160万美元",
+     "link": "https://finance.eastmoney.com/news/11228,202612243962950540.html",
+     "pubDate": "Thu, 24 Dec 2026 08:37:00 +0800",
+     "summary": "12月24日，CCSC Technology（ 纳斯达克 ：CCTG）12月23日公布截至2026年9月30日的2027财年上半年未经审计业绩： 总收入1160万美元，同比增长36.8% ；毛利率由29.2%升至31.8%； 净亏损扩大61.3%至160万美元 ；每股基本及摊薄亏损3.07美元，上年同期16.77美元。 分产品，电缆及线束收入增37.6%至1080万美元，连接器增26.6%至80万美元，增长来自销量提升与均价上涨。 分地区， 欧洲增43.9%至720万美元 ，丹麦增加210万美元，反映工业自动化下机械臂用线缆需求上升；亚洲增21.6%至350万美元，中国大陆销售增加40万美元，",
+     "source": "东方财富股票",
+     "zh": "CCSC上半财年营收增36.8%至1160万美元"
+    },
+    {
+     "title": "A股热点前瞻丨两部门印发数据赋能服务业扩能提质通知；SpaceX拟2500亿美元采购英伟达芯片",
+     "link": "https://finance.eastmoney.com/news/11874,202612243962945956.html",
+     "pubDate": "Thu, 24 Dec 2026 08:29:40 +0800",
+     "summary": "①两部门印发数据赋能服务业通知， 数据要素 价值化有望提速； ② SpaceX 拟大额采购 英伟达 芯片，算力链景气再获印证； ③ 派拓网络 披露AI攻击求助激增，AI安全需求加速释放； ④宇树G1-D部署汽配工厂，人形 机器人 商业化提速； ⑤ 特斯拉 Cybercab首交个人用户，无人车商业化场景扩容； ⑥三星 SK海力士 长协延至7年，存储长约化趋势确立。 盘面回顾 12月23日，沪指跌0.68%报3578.63点，深成指跌1.73%，创业板指跌2.52%，沪深京成交约1.32万亿元。 银行 、石油、 港口 航运 等板块逆势飘红， 通信设备 、 半导体 等板块再度重挫。 两部门印发数据赋",
+     "source": "东方财富资讯",
+     "zh": "A股热点前瞻丨两部门印发数据赋能服务业扩能提质通知；SpaceX拟2500亿美元采购英伟达芯片"
+    },
+    {
+     "title": "春晚吉祥物“善绵绵”遭山寨：成本低至20元 有商家称超2万人预订",
+     "link": "https://hk.eastmoney.com/news/11362,202612243962942911.html",
+     "pubDate": "Thu, 24 Dec 2026 08:29:00 +0800",
+     "summary": "羊年春晚吉祥物“善绵绵”亮相不到一周，官方尚未开售， 山寨版已经在二手交易平台上卖了起来 。 蓝鲸记者调查发现，有商家以不到50元的价格出售“一比一”仿制的“善绵绵”，同时还做起了招揽下线的生意。顺着一笔订单，记者发现了隐藏在山寨“善绵绵”背后的一条 盗版潮玩销售链 。 央视春晚吉祥物“善绵绵”遭山寨 单只成本低至20元 12月17日，中央广播电视总台发布2027年羊年春晚吉祥物“美绵绵”“祥绵绵”“善绵绵”。其中， 泡泡玛特 旗下IP星星人化身“善绵绵”，这也是总台春晚首次与潮玩IP合作。 近日，蓝鲸记者在二手平台以“善绵绵”为关键词搜索发现，平台上已出现大量售卖羊年春晚吉祥物的商品链接，标",
+     "source": "东方财富资讯",
+     "zh": "春晚吉祥物“善绵绵”遭山寨：成本低至20元 有商家称超2万人预订"
+    },
+    {
      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
      "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
      "pubDate": "Thu, 24 Dec 2026 00:27:47 GMT",
@@ -2234,12 +2330,44 @@ window.INDUSTRY_DATA = {
      "zh": "被曝出老板与黄仁勋豪饮鸡尾酒，英伟达审计师普华永道被质疑“利益冲突”"
     },
     {
+     "title": "特朗普：美国应仅限制向中国销售最先进芯片 其他芯片均可出售",
+     "link": "https://finance.eastmoney.com/news/1344,202612243962944426.html",
+     "pubDate": "Thu, 24 Dec 2026 08:22:11 +0800",
+     "summary": "财闻海外资讯援引路透社报道，当地时间12月24日，美国总统特朗普向美国《华尔街日报》表示，美国应仅限制向中国销售 英伟达 的Blackwell芯片及未来的先进芯片，但应向中国出售其他所有芯片。特朗普并补充称，芯片出口法案“很可能引发大规模贸易冲突，甚至更糟的后果”。 据报道，如果特朗普在1月1日截止日期前不采取任何行动，该法案将在未经其签署的情况下自动成为法律。 美国参议院计划在假期休会期间举行简短会议，尽管届时大多数议员将缺席，但此举将使特朗普无法行使“口袋否决权”。根据“口袋否决权”，如果国会休会、无法接收总统退回的法案，总统便可通过不采取行动，使法案无法成为法律。 此外，特朗普可以正式否",
+     "source": "东方财富资讯",
+     "zh": "特朗普：美国应仅限制向中国销售最先进芯片 其他芯片均可出售"
+    },
+    {
      "title": "Oil prices slide after Trump rules out near-term strikes on Iran",
      "link": "https://seekingalpha.com/news/4686512-oil-prices-slide-after-trump-rules-out-near-term-strikes-on-iran?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 23 Dec 2026 19:10:11 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Oil prices slide after Trump rules out near-term strikes on Iran"
+    },
+    {
+     "title": "12月24日投资日历 | 济高发展“戴帽”ST停牌",
+     "link": "https://finance.eastmoney.com/news/11848,202612243962907690.html",
+     "pubDate": "Thu, 24 Dec 2026 08:06:27 +0800",
+     "summary": "（1）国务院新闻办公室于12月24日下午3时举行“新征程上的奋斗者”中外记者见面会，中国好人代表围绕“发挥好榜样作用，传播真善美、传递正能量”与中外记者见面交流。 （2）商务部于12月24日下午3时举行新闻发布会，新闻发言人介绍近期商务领域重点工作有关情况并答记者问。 （3）国家消防救援局于12月24日上午10时举行例行新闻发布会，通报《关于从严从重查处严重火灾隐患和消防安全违法行为的通告》落实和《社会消防技术服务管理规定》施行情况，介绍近期安全专项整治总体情况并回答记者提问。 （4）2026中国新型能源产业发展（海南）论坛暨GEA绿色能源产业发展促进会2026年会于12月24日至25日在海南",
+     "source": "东方财富资讯",
+     "zh": "12月24日投资日历 | 济高发展“戴帽”ST停牌"
+    },
+    {
+     "title": "股价创年内新低！中际旭创紧急电话会：未看到砍单情况 行业仍具备持续发展的空间",
+     "link": "https://finance.eastmoney.com/news/11158,202612243962900458.html",
+     "pubDate": "Thu, 24 Dec 2026 08:05:11 +0800",
+     "summary": "12月23日， 中际旭创 （300308.SZ） 午后跌超6%， 创年内新低 ，较历史高点回撤超73%。 12月24日， 中际旭创 发布投资者关系活动记录表。其中指出，近期光模块板块股价回调较多，投资者担忧行业需求及公司2027-2028年订单受到影响，应广大投资者要求，公司召开本次电话会介绍行业及公司经营情况的最新变化。 公司指出，目前基本所有的客户均已给出2027年需求指引， 绝大部分客户已完成2027年的订单下达，公司未看到有客户调整或砍单已下订单的情况；个别客户有对全年需求指引有所调整，主要影响尚未下达的订单，已下达订单不受影响。 此外，公司 在手订单充裕 ，主要包括800G、1.6T",
+     "source": "东方财富资讯",
+     "zh": "股价创年内新低！中际旭创紧急电话会：未看到砍单情况 行业仍具备持续发展的空间"
+    },
+    {
+     "title": "161亿净流入股票ETF！昨日ETF资金都买了什么？",
+     "link": "https://stock.eastmoney.com/news/11868,202612243962895829.html",
+     "pubDate": "Thu, 24 Dec 2026 08:01:48 +0800",
+     "summary": "东方财富 Choice数据显示，12月23日，ETF资金整体净流入211.68亿元，其中，股票型净流入161.15亿元。 股票型ETF中，当日净申购前3依次为：沪深300ETF易方达，净申购145.99亿元； 中证500 ETF华夏，净申购35.15亿元；科创50ETF易方达，净申购10.25亿元。 股票型ETF当日净赎回前3为：中证1000ETF南方，净赎回14.49亿元；沪深300ETF华泰柏瑞，净赎回10.63亿元；科创 半导体 ETF华夏，净赎回6.43亿元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立",
+     "source": "东方财富资讯",
+     "zh": "161亿净流入股票ETF！昨日ETF资金都买了什么？"
     },
     {
      "title": "Finextra's year in review",
@@ -2258,70 +2386,6 @@ window.INDUSTRY_DATA = {
      "zh": "SK海力士将投资100亿美元，用于AI和半导体"
     },
     {
-     "title": "大众公用：融资净买入211.23万元，融资余额4.65亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612243962880513.html",
-     "pubDate": "Thu, 24 Dec 2026 07:58:32 +0800",
-     "summary": "交易所最新数据显示，大众公用于2026年12月23日获融资买入1761.24万元，融资偿还1550.01万元， 当日融资净买入211.23万元。 目前，该股融资余额4.65亿，占流通市值比例为5.26%。 该股当日融券卖出10.79万股，融券偿还10.06万股， 融券净卖出7300股。 目前，该股融券余量113.16万股，融券余额413.04万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分",
-     "source": "东方财富股票",
-     "zh": "大众公用：融资净买入211.23万元，融资余额4.65亿元"
-    },
-    {
-     "title": "格灵深瞳：融资净买入145.6万元，融资余额1.69亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612243962880115.html",
-     "pubDate": "Thu, 24 Dec 2026 07:58:31 +0800",
-     "summary": "交易所最新数据显示， 格灵深瞳 于2026年12月23日获融资买入1061.34万元，融资偿还915.74万元， 当日融资净买入145.6万元。 目前，该股融资余额1.69亿，占流通市值比例为4.80%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "格灵深瞳：融资净买入145.6万元，融资余额1.69亿元"
-    },
-    {
-     "title": "和辉光电：融资净偿还96.46万元，融资余额4.91亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612243962880017.html",
-     "pubDate": "Thu, 24 Dec 2026 07:58:31 +0800",
-     "summary": "交易所最新数据显示，和辉光电于2026年12月23日获融资买入1945.84万元，融资偿还2042.30万元， 当日融资净偿还96.46万元。 目前，该股融资余额4.91亿，占流通市值比例为5.12%。 该股当日融券卖出8.72万股，融券偿还1.42万股， 融券净卖出7.3万股。 目前，该股融券余量546万股，融券余额911.83万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分",
-     "source": "东方财富股票",
-     "zh": "和辉光电：融资净偿还96.46万元，融资余额4.91亿元"
-    },
-    {
-     "title": "昊海生科：融资净偿还49.2万元，融资余额1.01亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612243962879974.html",
-     "pubDate": "Thu, 24 Dec 2026 07:58:29 +0800",
-     "summary": "交易所最新数据显示， 昊海生科 于2026年12月23日获融资买入101.86万元，融资偿还151.06万元， 当日融资净偿还49.2万元。 目前，该股融资余额1.01亿，占流通市值比例为1.97%。 该股当日无融券交易。目前，该股融券余量8556股，融券余额22.60万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东",
-     "source": "东方财富股票",
-     "zh": "昊海生科：融资净偿还49.2万元，融资余额1.01亿元"
-    },
-    {
-     "title": "东来技术：融资净买入25.44万元，融资余额2664.25万元",
-     "link": "https://stock.eastmoney.com/news/1697,202612243962879873.html",
-     "pubDate": "Thu, 24 Dec 2026 07:58:29 +0800",
-     "summary": "交易所最新数据显示， 东来技术 于2026年12月23日获融资买入203.52万元，融资偿还178.09万元， 当日融资净买入25.44万元。 目前，该股融资余额2664.25万，占流通市值比例为1.21%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "东来技术：融资净买入25.44万元，融资余额2664.25万元"
-    },
-    {
-     "title": "嘉德利：融资净买入693.89万元，融资余额9163.82万元",
-     "link": "https://stock.eastmoney.com/news/1697,202612243962879789.html",
-     "pubDate": "Thu, 24 Dec 2026 07:58:28 +0800",
-     "summary": "交易所最新数据显示， 嘉德利 于2026年12月23日获融资买入991.10万元，融资偿还297.22万元， 当日融资净买入693.89万元。 目前，该股融资余额9163.82万，占流通市值比例为7.35%。 该股当日融券卖出1100股，融券偿还0股， 融券净卖出1100股。 目前，该股融券余量5500股，融券余额18.64万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而",
-     "source": "东方财富股票",
-     "zh": "嘉德利：融资净买入693.89万元，融资余额9163.82万元"
-    },
-    {
-     "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-     "link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-     "pubDate": "Wed, 23 Dec 2026 23:58:09 GMT",
-     "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
-     "source": "CNBC",
-     "zh": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children"
-    },
-    {
-     "title": "603221，拟跨界收购！风口再起，马斯克旗下脑机接口公司新动态（附股）",
-     "link": "https://stock.eastmoney.com/news/11134,202612243962822524.html",
-     "pubDate": "Thu, 24 Dec 2026 07:44:53 +0800",
-     "summary": "3天2板 爱丽家居 拟收购欧康诺92.27%股权。 12月23日晚， 爱丽家居 （603221）公告，公司于12月23日与欧康诺及其八名股东签署了附条件生效的《股权收购协议》，拟以 59973.7881万元 的现金收购欧康诺1852.2361万元注册资本对应的股权（占注册资本总额的92.27%）。本次交易完成后，欧康诺将纳入合并报表范围，成为公司控股子公司。 欧康诺是一家专注于存储测试设备及测试服务的高新技术企业，根据测试对象不同开发了GA300系列、SW400系列、MS200系列、ES100系列四大产品系列，构建了包含SSD模组测试系统、DDR模组测试系统、存储颗粒测试系统、嵌入式存储器测试",
-     "source": "东方财富资讯",
-     "zh": "603221，拟跨界收购！风口再起，马斯克旗下脑机接口公司新动态（附股）"
-    },
-    {
      "title": "SpaceX confirms it slowed satellite communication system in Ukraine",
      "link": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
      "pubDate": "Wed, 23 Dec 2026 23:40:38 GMT",
@@ -2338,20 +2402,12 @@ window.INDUSTRY_DATA = {
      "zh": "Shareholders approve Organigram's acquisition of Aurora Cannabis"
     },
     {
-     "title": "英伟达、SpaceX突传大消息！明年拟狂买2500亿美元芯片！",
-     "link": "https://finance.eastmoney.com/news/1344,202612243962757693.html",
-     "pubDate": "Thu, 24 Dec 2026 07:29:03 +0800",
-     "summary": "SpaceX 已成为 英伟达 最大客户。 据《 纽约时报 》12月23日报道，马斯克旗下的 SpaceX 已成为 英伟达 最大客户，预计2027年将采购价值约2500亿美元的 英伟达 芯片，相当于英伟达同期7000亿美元预期销售额的三分之一以上。 报道援引知情人士表示，英伟达向 SpaceX 提供芯片及其他产品折扣，并在部分情况下给予其优先采购待遇。 受此消息提振，12月23日美股盘前，SpaceX、英伟达双双拉升，其中SpaceX一度涨近2%。截至收盘，英伟达涨超4%，SpaceX涨超3%。 报道指出，SpaceX的 人工智能 数据中心 使用约200万颗英伟达先进芯片，其AI业务已成为公司最",
-     "source": "东方财富资讯",
-     "zh": "英伟达、SpaceX突传大消息！明年拟狂买2500亿美元芯片！"
-    },
-    {
-     "title": "突发警报！三大超级巨头曝出异常事件",
-     "link": "https://fund.eastmoney.com/news/11383,202612243962720225.html",
-     "pubDate": "Thu, 24 Dec 2026 07:25:22 +0800",
-     "summary": "随着AI产业不断发展，AI安全相关议题受到越来越多的关注！ 自6月以来，谷歌、OpenAI和 Anthropic 已有 至少24名 AI安全、伦理领域的资深研究人员、工程师及负责人离职。其中，10人在辞职时明确提及安全或治理方面的担忧，另有8人离开企业，转向独立AI安全工作。OpenAI还有三名员工在争议性情况下被解雇。 AI治理风险暴露 这一轮离职反映出，前沿AI企业在能力快速提升的同时，其安全保障、监测体系和治理结构能否同步跟上，正引发更广泛的争论。 近期关注度较高的离职发生在谷歌DeepMind。负责机制可解释性团队的尼尔·南达于12月18日宣布辞职，并表示将加入独立AI评估机构METR",
-     "source": "东方财富资讯",
-     "zh": "突发警报！三大超级巨头曝出异常事件"
+     "title": "U.S. drilling rig count up 2 in latest Baker Hughes survey",
+     "link": "https://seekingalpha.com/news/4686513-us-drilling-rig-count-up-2-in-latest-baker-hughes-survey?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 18:25:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "U.S. drilling rig count up 2 in latest Baker Hughes survey"
     },
     {
      "title": "华尔街见闻早餐FM-Radio | 2026年12月24日",
@@ -2368,14 +2424,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Soybean futures rise as outlook for South American weather turns adverse for crops"
-    },
-    {
-     "title": "美国拟出台规定禁止进口部分电网设备",
-     "link": "https://finance.eastmoney.com/news/1345,202612243962715670.html",
-     "pubDate": "Thu, 24 Dec 2026 07:14:10 +0800",
-     "summary": "美国能源部拟出台规定，禁止进口部分外国制造的变压器及其他关键 电网设备 ，以落实总统唐纳德·特朗普发布的一项紧急行政命令。 美国能源部周三发表声明称，此举旨在建立一套审查机制，评估美国境外生产、可能对国家安全构成威胁的设备。拟议规定将涵盖与受到美国武器禁运或制裁的国家有关联的设备。 特朗普8月以国家安全为由签署了上述行政命令。上述行政命令总体上禁止美国采购、进口或安装某些外国制造的大型 电力 系统电气设备及相关软件，但将具体细节交由能源部制定。 （文章来源：新浪财经）",
-     "source": "东方财富资讯",
-     "zh": "美国拟出台规定禁止进口部分电网设备"
     },
     {
      "title": "US and China agree 6-month extension to trade truce",
@@ -2400,54 +2448,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Morguard, Morguard North American Residential REIT close $1.1B acquisition of interests in TD Asset Management Residential Portfolio"
-    },
-    {
-     "title": "Lodestar Metals announces 1-for-5 reverse stock split",
-     "link": "https://seekingalpha.com/news/4686509-lodestar-metals-announces-1-for-5-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 17:55:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Lodestar Metals announces 1-for-5 reverse stock split"
-    },
-    {
-     "title": "Elon Musk's Neuralink completes first brain implant in pivotal trial",
-     "link": "https://seekingalpha.com/news/4686507-elon-musk-neuralink-completes-first-brain-implant-pivotal-trial?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 17:55:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Elon Musk's Neuralink completes first brain implant in pivotal trial"
-    },
-    {
-     "title": "市场聚焦贸易信号，芯片股领涨美股，稀土股冲高回落，Anthropic大涨11%，油价大跌",
-     "link": "https://wallstreetcn.com/articles/3788746",
-     "pubDate": "Thu, 24 Dec 2026 06:52:49 +0800",
-     "summary": "市场在圣诞假期前迎来一轮风险偏好修复，特朗普表示芯片出口管制法案可能引发大规模贸易战，收盘前美国财长贝森特释放中美贸易向好信号，美股周三无视通胀压力全线收高。 周三标普500收于7,378.44点，涨0.82%；纳斯达克综合指数收于25,028.96点，涨1.14%；道琼斯工业平均指数收于50,106.46点，涨0.65%。科技板块涨1.35%、工业板块涨1.31%领涨，通信服务板块涨0.11%垫底。 特朗普尚未决定是否签署国会通过的AI芯片出口限制法案。他周二表示正在研究相关立法，并警告此举可能损害美国芯片企业及美中关系。 法案正式递交后的10天决定期正在逼近，而国会议员可用三分之二多数推翻",
-     "source": "华尔街见闻",
-     "zh": "市场聚焦贸易信号，芯片股领涨美股，稀土股冲高回落，Anthropic大涨11%，油价大跌"
-    },
-    {
-     "title": "SK海力士将向新成立的AI及芯片基金投资100亿美元",
-     "link": "https://finance.eastmoney.com/news/1345,202612243962708736.html",
-     "pubDate": "Thu, 24 Dec 2026 06:47:22 +0800",
-     "summary": "SK海力士 将于2027年向 人工智能 及芯片基金投资100亿美元。 （文章来源：新浪财经）",
-     "source": "东方财富资讯",
-     "zh": "SK海力士将向新成立的AI及芯片基金投资100亿美元"
-    },
-    {
-     "title": "大摩警告美国芯片出口管制新法案或冲击半导体设备行业 特朗普最终决定成市场关注焦点",
-     "link": "https://stock.eastmoney.com/news/1768,202612233962651996.html",
-     "pubDate": "Thu, 24 Dec 2026 06:36:30 +0800",
-     "summary": "摩根士丹利 在12月22日发布的最新研究报告中指出，随着美国国会通过涉及 半导体 制造设备出口管制的MATCH法案，全球 半导体 设备行业面临新的政策不确定性。如果相关法案最终生效，并将浸没式深紫外光刻(DUV)设备纳入强制管制范围， 半导体 设备市场需求预期将面临显著下行风险。不过，考虑到后续政策执行仍存在调整空间，该行暂不急于下调相关业绩预测。 由分析师Shane Brett及Joseph Moore等人组成的 摩根士丹利 研究团队指出，在美国2027财年《国防授权法案》(NDAA)立法进程受阻后，美国众议院于12月21日通过了一揽子芯片出口管制法案，其中包括MATCH法案。 最新通过的M",
-     "source": "东方财富资讯",
-     "zh": "大摩警告美国芯片出口管制新法案或冲击半导体设备行业 特朗普最终决定成市场关注焦点"
-    },
-    {
-     "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-     "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-     "pubDate": "Wed, 23 Dec 2026 22:19:53 GMT",
-     "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
-     "source": "CNBC",
-     "zh": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts"
     }
    ]
   },

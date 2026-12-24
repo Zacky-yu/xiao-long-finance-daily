@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/25 05:32:11",
+ "generated_at": "2026/12/25 05:44:35",
  "recent_days": 7,
  "industries": [
   {
@@ -177,6 +177,54 @@
      "zh": "刚刚，腾讯开源Hy4.1 flash！更快更强"
     },
     {
+     "title": "(Why) Are AI Models Dishonest?",
+     "link": "https://arxiv.org/abs/2612.37768",
+     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a ",
+     "source": "arXiv cs.AI",
+     "zh": "(Why) Are AI Models Dishonest?"
+    },
+    {
+     "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+     "link": "https://arxiv.org/abs/2612.37838",
+     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agen",
+     "source": "arXiv cs.AI",
+     "zh": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems"
+    },
+    {
+     "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+     "link": "https://arxiv.org/abs/2612.37840",
+     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, ",
+     "source": "arXiv cs.AI",
+     "zh": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs"
+    },
+    {
+     "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+     "link": "https://arxiv.org/abs/2612.37875",
+     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-spe",
+     "source": "arXiv cs.AI",
+     "zh": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading"
+    },
+    {
+     "title": "Rethinking Abstraction in AI",
+     "link": "https://arxiv.org/abs/2612.37879",
+     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prom",
+     "source": "arXiv cs.AI",
+     "zh": "Rethinking Abstraction in AI"
+    },
+    {
+     "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+     "link": "https://arxiv.org/abs/2612.37882",
+     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic ",
+     "source": "arXiv cs.AI",
+     "zh": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models"
+    },
+    {
      "title": "AAAI'27 | 7B性能反超32B！首次统一，建模4D占用预测与场景推理",
      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751527&idx=3&sn=600b26932d0441bd0529cc7cafad77aa",
      "pubDate": "Thu, 24 Dec 2026 11:37:00 +0800",
@@ -199,54 +247,6 @@
      "summary": "",
      "source": "新智元",
      "zh": "全球Agent大战，中国队打出一张新牌！效率飙升75%，80%拿满分"
-    },
-    {
-     "title": "智谱GLM-5.4开源！海外开发者：让封闭模式公司更难推销！",
-     "link": "https://zhidx.com/p/623352.html",
-     "pubDate": "Thu, 24 Dec 2026 10:20:58 +0800",
-     "summary": "智东西 作者 | 李水青 编辑 | 心缘 智东西12月24日报道，昨晚，智谱正式开放旗舰模型 GLM-5.4 的模型权重，提供MXFP8和BF16两个开源版本。作为智谱 首款采用Loop Transformer架构 的旗舰模型，GLM-5.4拥有 750B 级别参数规模，智能水平可媲美2T-3T参数规模的模型。 ▲智谱发文宣布GLM-5.4模型开源（图源：智谱X社交账号） GLM-5.4于11月24日正式亮相，该模型新增了视觉能力与更强的 泛Coding 能力，推理速度同样亮眼。根据智谱官方数据，GLM-5.4非高峰时段速度可达 200 tokens/s ，高峰时段速度能达到 70-80 to",
-     "source": "智东西",
-     "zh": "智谱GLM-5.4开源！海外开发者：让封闭模式公司更难推销！"
-    },
-    {
-     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-     "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-     "pubDate": "Wed, 23 Dec 2026 22:19:38 +0000",
-     "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-     "source": "TechCrunch AI",
-     "zh": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
-    },
-    {
-     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-     "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-     "pubDate": "Wed, 23 Dec 2026 18:51:10 +0000",
-     "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-     "source": "TechCrunch AI",
-     "zh": "Inside Anthropic, AI agents run the show and humans try to catch up"
-    },
-    {
-     "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-     "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-     "pubDate": "Wed, 23 Dec 2026 18:12:10 +0000",
-     "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-     "source": "TechCrunch AI",
-     "zh": "Palo Alto Networks to acquire Terra Security to tackle AI security threats"
-    },
-    {
-     "title": "See the data behind our investigation of deaths at the border",
-     "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-     "pubDate": "Wed, 23 Dec 2026 17:00:00 +0000",
-     "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information co",
-     "source": "MIT Tech Review AI",
-     "zh": "See the data behind our investigation of deaths at the border"
-    },
-    {
-     "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-     "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-     "pubDate": "Wed, 23 Dec 2026 17:00:00 +0000",
-     "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agent",
-     "source": "MIT Tech Review AI",
-     "zh": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it."
     }
    ]
   },
@@ -2201,12 +2201,36 @@
    "total": 13,
    "items": [
     {
+     "title": "美股成交额前20：Anthropic市值破2万亿居首 Strategy涨逾7%",
+     "link": "https://finance.eastmoney.com/news/1768,202612253963716368.html",
+     "pubDate": "Fri, 25 Dec 2026 05:28:20 +0800",
+     "summary": "周四（圣诞前夜）美股提前收盘，三大股指全线收涨，成交额前20榜单如下。 周四美股成交额第1名 Anthropic 涨2.77%至157.14美元，成交额156.64亿美元高居榜首。本周该公司发布Claude Sonnet 5.6与Opus 5.6两款新模型，市值突破2万亿美元，超越 SpaceX 跻身全球第六大上市公司，股价连续刷新上市以来新高。 第2名 英伟达 涨0.72%至141.83美元，成交额149.08亿美元。此前一日遭标普下调信用评级后股价企稳， 纽约时报 报道 SpaceX 明年或将采购约2,500亿美元 英伟达 芯片，为 AI芯片 需求提供支撑。 第3名 美光科技 跌1.32%",
+     "source": "东方财富股票",
+     "zh": "美股成交额前20：Anthropic市值破2万亿居首 Strategy涨逾7%"
+    },
+    {
+     "title": "俄外交部无限期禁止16名外国人入境俄罗斯",
+     "link": "https://finance.eastmoney.com/news/1351,202612253963716177.html",
+     "pubDate": "Fri, 25 Dec 2026 05:26:20 +0800",
+     "summary": "俄罗斯外交部24日宣布，为回应日方对俄制裁，俄方无限期禁止15名日企日籍高管和1名日企英国籍高管进入俄罗斯联邦境内。 俄外交部网站24日发布的新闻公报强调，俄方禁止以上16人入境，是因为日本官方以俄在乌克兰实施特别军事行动为由，持续对俄实施制裁。 该公报详细列出这16人的姓名、任职企业和职务，涉及日本特拉 无人机 公司、“大都会气象”公司以及从事 网络安全 服务、软件与数据集成、冷藏设备制造、 机器人 研制、卫星定位、地雷探测、 人工智能 、 通信 网络等业务的企业。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "俄外交部无限期禁止16名外国人入境俄罗斯"
+    },
+    {
      "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
      "link": "https://finance.eastmoney.com/news/1351,202612253963716033.html",
      "pubDate": "Fri, 25 Dec 2026 05:25:04 +0800",
      "summary": "美国总统特朗普24日表示，美国将评估是否对古巴采取军事行动，并在未来几周内作出决定。 特朗普在接受美国全国广播公司电话采访时作出上述表态。被问及美国军事介入古巴的可能性时，特朗普说，“我们目前还不清楚，但在接下来的几周内我们会弄清楚的”。他还说，古巴问题在日程安排上“还有点早”，暗示军事行动并非迫在眉睫。 据美国媒体22日披露，美国政府正加紧策划对古巴实施军事打击或秘密袭击。美军南方司令部发言人21日说，美军在加勒比海地区举行了一系列海上与两栖演习，地点包括位于古巴关塔那摩的美国海军基地附近。 美国长期对古巴实施经济、金融封锁和贸易禁运。今年，美国对委内瑞拉、伊朗相继发起军事行动后，特朗普多次",
      "source": "东方财富股票",
      "zh": "特朗普称将在几周内决定是否对古巴采取军事行动"
+    },
+    {
+     "title": "美国30年期固定利率抵押贷款平均利率为7.21%，前一周为7.15%",
+     "link": "https://finance.eastmoney.com/news/1359,202612253963716265.html",
+     "pubDate": "Fri, 25 Dec 2026 05:24:02 +0800",
+     "summary": "据美国住宅贷款抵押公司房地美，截至12月24日当周，美国30年期固定利率抵押贷款平均利率为7.21%，前一周为7.15%。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "美国30年期固定利率抵押贷款平均利率为7.21%，前一周为7.15%"
     },
     {
      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
@@ -2223,30 +2247,6 @@
      "summary": "美国联邦航空管理局将调查 达美航空 868号航班事件。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
      "zh": "美国联邦航空管理局将调查达美航空868号航班事件"
-    },
-    {
-     "title": "富时A50期指连续夜盘收跌0.02%，报12687点",
-     "link": "https://finance.eastmoney.com/news/1351,202612253963715896.html",
-     "pubDate": "Fri, 25 Dec 2026 05:15:32 +0800",
-     "summary": "富时A50期指连续夜盘收跌0.02%，报12687点。 （文章来源： 东方财富 (国际)快讯）",
-     "source": "东方财富股票",
-     "zh": "富时A50期指连续夜盘收跌0.02%，报12687点"
-    },
-    {
-     "title": "据伊朗媒体Fars News：伊朗革命卫队称，2艘隐匿行踪在霍尔木兹海峡东部航行的违规油轮因触雷起火",
-     "link": "https://finance.eastmoney.com/news/1351,202612253963715175.html",
-     "pubDate": "Fri, 25 Dec 2026 05:15:10 +0800",
-     "summary": "据伊朗媒体Fars News：伊朗革命卫队称，数小时前，2艘隐匿行踪在霍尔木兹海峡东部航行的违规油轮因触雷起火。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "据伊朗媒体Fars News：伊朗革命卫队称，2艘隐匿行踪在霍尔木兹海峡东部航行的违规油轮因触雷起火"
-    },
-    {
-     "title": "伊朗方面消息：军方称数小时前，两艘隐匿行踪、在霍尔木兹海峡东部航行的违规油轮撞上水雷后起火",
-     "link": "https://finance.eastmoney.com/news/1351,202612253963715322.html",
-     "pubDate": "Fri, 25 Dec 2026 05:15:09 +0800",
-     "summary": "伊朗方面消息：军方称数小时前，两艘隐匿行踪、在霍尔木兹海峡东部航行的违规油轮撞上水雷后起火。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "伊朗方面消息：军方称数小时前，两艘隐匿行踪、在霍尔木兹海峡东部航行的违规油轮撞上水雷后起火"
     },
     {
      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
@@ -2271,6 +2271,14 @@
      "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
      "source": "MarketWatch",
      "zh": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’"
+    },
+    {
+     "title": "台积电得州投资暴增近20倍？特朗普喊出4500亿美元，官方数字仅226亿",
+     "link": "https://wallstreetcn.com/articles/3788860",
+     "pubDate": "Fri, 25 Dec 2026 05:01:39 +0800",
+     "summary": "特朗普再度为台积电在美投资“加码”，但其口中的投资规模与台积电官方公布的数字相去甚远。 据中国台湾媒体报道，当地时间12月23日周三，美国总统特朗普在佛罗里达州海湖庄园出席活动时表示，台积电正在亚利桑那州投资3650亿美元，他还听说，台积电计划在得克萨斯州再投资3650亿美元，甚至可能达到4000亿至4500亿美元。 然而，台积电此前已澄清，其在亚利桑那州的投资计划仍为2650亿美元。至于得州，台积电此前正式宣布的投资金额仅为226亿美元，用于在布拉索斯县（Brazos County）建设一座新的晶圆厂。 按照特朗普给出的最高数字计算，台积电在得州的潜在投资规模将是目前官方公布金额的近20倍。",
+     "source": "华尔街见闻",
+     "zh": "台积电得州投资暴增近20倍？特朗普喊出4500亿美元，官方数字仅226亿"
     },
     {
      "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
@@ -2431,14 +2439,6 @@
      "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
      "source": "CNBC",
      "zh": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann"
-    },
-    {
-     "title": "Democrats say they will oppose any US military action in Cuba",
-     "link": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
-     "pubDate": "Thu, 24 Dec 2026 16:33:57 GMT",
-     "summary": "Donald Trump has escalated the rhetoric against the communist island and weighed launching strikes",
-     "source": "Financial Times",
-     "zh": "Democrats say they will oppose any US military action in Cuba"
     }
    ]
   },

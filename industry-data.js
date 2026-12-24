@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/24 15:20:04",
+ "generated_at": "2026/12/24 15:29:51",
  "recent_days": 7,
  "industries": [
   {
@@ -946,6 +946,14 @@ window.INDUSTRY_DATA = {
      "zh": "PPL 与 Camus Energy 合作开发数据中心灵活互连"
     },
     {
+     "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
+     "link": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+     "pubDate": "Wed, 23 Dec 2026 10:34:13 -0500",
+     "summary": "The announcement follows Texas regulators&rsquo; approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.",
+     "source": "Utility Dive",
+     "zh": "Vistra 和亚马逊关注在宾夕法尼亚州部署 960 兆瓦 X-energy SMR"
+    },
+    {
      "title": "Germany finalizes grid tariff reform, keeps battery storage deadline",
      "link": "https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline/",
      "pubDate": "Wed, 23 Dec 2026 15:05:00 +0000",
@@ -1040,14 +1048,6 @@ window.INDUSTRY_DATA = {
      "summary": "PV Tech spoke to LevelTen's Plácido Ostos about the company's work in 2026 and financial trends to look out for in 2027.",
      "source": "PV Tech",
      "zh": "混合交易和强劲的经济：LevelTen 展望 2027 年太阳能金融趋势"
-    },
-    {
-     "title": "Capturing silver from end-of-life solar cells with tin–bismuth alloys",
-     "link": "https://www.pv-magazine.com/2026/12/23/capturing-silver-from-end-of-life-solar-cells-with-tin-bismuth-alloys/",
-     "pubDate": "Wed, 23 Dec 2026 09:45:00 +0000",
-     "summary": "Researchers developed an acid-leaching-free method to extract silver from discarded crystalline silicon solar cells using molten tin–bismuth alloys. Under optimized conditions, the process removed 95.49% of the silver from the solar cell powder. The post Capturing silver from end-of-life solar cells",
-     "source": "pv magazine",
-     "zh": "使用锡铋合金从报废太阳能电池中捕获银"
     }
    ]
   },
@@ -1322,20 +1322,20 @@ window.INDUSTRY_DATA = {
      "zh": "美国宇航局好奇号火星探测器成为运行时间最长的地面任务"
     },
     {
-     "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
-     "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
-     "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
-     "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
-     "source": "Space.com",
-     "zh": "100 个新的引力波信号响彻宇宙，低声诉说着黑洞的秘密"
-    },
-    {
      "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
      "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
      "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
      "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
      "source": "Space.com",
      "zh": "5,253天！美国宇航局的好奇号漫游车现在是火星上服役时间最长的漫游车——而且它还没有完成"
+    },
+    {
+     "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
+     "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
+     "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
+     "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
+     "source": "Space.com",
+     "zh": "100 个新的引力波信号响彻宇宙，低声诉说着黑洞的秘密"
     },
     {
      "title": "Christmas in Low Earth Orbit",
@@ -1714,12 +1714,100 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)",
+     "link": "https://www.techmeme.com/261224/p9#a261224p9",
+     "pubDate": "Thu, 24 Dec 2026 02:25:03 -0500",
+     "summary": "Microsoft Security Blog : Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks &nbsp; &mdash;&nbsp; By Microsoft Security Research and Microsoft Threat Intelligence&nbsp; &mdash; Inside the operati",
+     "source": "Techmeme",
+     "zh": "微软分析了数百个暴露的攻击者控制的服务器，以展示黑客如何使用人工智能代理并估计代理攻击的推理成本（微软安全博客）"
+    },
+    {
+     "title": "360亿主动ETF满月，公募基金迎来三重考验",
+     "link": "https://www.tmtpost.com/8251621.html",
+     "pubDate": "Thu, 24 Dec 2026 15:24:24 +0800",
+     "summary": "资金留存、渠道分利与管理费定价权面临挑战。",
+     "source": "钛媒体",
+     "zh": "360亿主动ETF满月，公募基金迎来三重考验"
+    },
+    {
+     "title": "2027年酒店业最大变数是不按规则出牌的外行？",
+     "link": "https://www.tmtpost.com/8251578.html",
+     "pubDate": "Thu, 24 Dec 2026 15:23:49 +0800",
+     "summary": "2026年的酒店生意实实在在被撞了一下腰。",
+     "source": "钛媒体",
+     "zh": "2027年酒店业最大变数是不按规则出牌的外行？"
+    },
+    {
+     "title": "具身智能2026：泡沫、出清与底牌",
+     "link": "https://www.tmtpost.com/8251579.html",
+     "pubDate": "Thu, 24 Dec 2026 15:23:44 +0800",
+     "summary": "供应链成了最后底牌。",
+     "source": "钛媒体",
+     "zh": "具身智能2026：泡沫、出清与底牌"
+    },
+    {
+     "title": "同一家机器人公司，为什么同时值85亿和130亿？",
+     "link": "https://www.tmtpost.com/8251616.html",
+     "pubDate": "Thu, 24 Dec 2026 15:21:57 +0800",
+     "summary": "是估值注水，还是资本出逃？",
+     "source": "钛媒体",
+     "zh": "同一家机器人公司，为什么同时值85亿和130亿？"
+    },
+    {
+     "title": "国债收益率降至1.5%，41万亿险资为何盯上AI？",
+     "link": "https://www.tmtpost.com/8251622.html",
+     "pubDate": "Thu, 24 Dec 2026 15:21:52 +0800",
+     "summary": "高股息稳现金流，科技资产谋增值，险资重算负债账。",
+     "source": "钛媒体",
+     "zh": "国债收益率降至1.5%，41万亿险资为何盯上AI？"
+    },
+    {
+     "title": "免费AI泛滥，上万元学习机还有活路吗？",
+     "link": "https://www.tmtpost.com/8251637.html",
+     "pubDate": "Thu, 24 Dec 2026 15:21:46 +0800",
+     "summary": "免费AI，绞杀上万元的学习机。",
+     "source": "钛媒体",
+     "zh": "免费AI泛滥，上万元学习机还有活路吗？"
+    },
+    {
+     "title": "A review of Anthropic&apos;s 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues \"proved in Lean\" labels mask major gaps (Symbolic Software)",
+     "link": "https://www.techmeme.com/261224/p8#a261224p8",
+     "pubDate": "Thu, 24 Dec 2026 02:20:01 -0500",
+     "summary": "Symbolic Software : A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues &ldquo;proved in Lean&rdquo; labels mask major gaps &nbsp; &mdash;&nbsp; - 1. Note 000007: A quantum ML-DSA proof slower than just breaking ML-DSA&nbsp; &mdash",
+     "source": "Techmeme",
+     "zh": "对 Anthropic 的 222 篇 Claude 撰写的密码学笔记的回顾详细介绍了 10 个最严重的夸大主张的案例，并认为“精益证明”标签掩盖了主要差距（Symbolic Software）"
+    },
+    {
+     "title": "日本手游预约期素材本地化，怎么判断是文化不对还是买量太早？",
+     "link": "https://www.baijing.cn/question/639645",
+     "pubDate": "Thu, 24 Dec 2026 07:18:13 +0000",
+     "summary": "日本市场预约期素材上线两周，同一套玩法演示，日文配音版CPI比纯字幕版高了近40%，但预约转化率反而低了0.6个百分点；换成关西腔配音后点击率涨了15%，注册成本却没降。团队8人，目前只在X和YouTube投，月预算约300万日元，试过调整素材节奏和字幕位置，但分不清是文化接受度问题还是预约期太早放量。日本预约期素材到底该先测文化适配还是先压买量节奏？",
+     "source": "白鲸出海",
+     "zh": "日本手游预约期素材本地化，怎么判断是文化不对还是买量太早？"
+    },
+    {
+     "title": "华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，国补价 4799 元起",
+     "link": "https://www.ithome.com/1/046/914.htm",
+     "pubDate": "Thu, 24 Dec 2026 07:12:29 GMT",
+     "summary": "IT之家 12 月 24 日消息，长期关注国内手机市场份额的博主 @RD观测 今日曝光了华为子品牌星芒手机的销量最新数据： 截至 2026 W50（12.7-12.13）子系 SO-OSTA OSTA O1 Pro 约 3.14 万 参考IT之家此前报道， 华为全新子品牌星芒于 11 月 20 日发布首款机型 OSTA O1 Pro ，12GB+256GB 版本首发价 5499 元（ 最新优惠 + 国补价 4799 元 ），顶配 16GB+1TB 首发 8799 元。 新机提供星芒紫、星云白、星空黑三款配色；配备一块 6.39 英寸 16:9.5 比例 1.5K LTPS 直屏；后置 200M",
+     "source": "IT之家",
+     "zh": "华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，国补价 4799 元起"
+    },
+    {
      "title": "同一套素材在越南COD拒收率比泰国高8个点，是素材本地化没做对吗？",
      "link": "https://www.baijing.cn/question/639644",
      "pubDate": "Thu, 24 Dec 2026 07:11:13 +0000",
      "summary": "同一套短视频素材，在泰国COD签收率能到85%，投到越南只有77%，拒收率高出8个点。我们做的是家居收纳，起量阶段，月投约5万美元，用TikTok和Facebook投放，越南站素材只把字幕换成越南语，人物和场景仍是泰国实拍。试过加长开箱镜头、把价格字幕前置，效果不明显。卡在不确定问题出在人物与家居场景的本地接受度，还是COD话术表达。想判断越南素材该优先换本地演员和家居环境，还是先改口播与字幕结构？",
      "source": "白鲸出海",
      "zh": "同一套素材在越南COD拒收率比泰国高8个点，是素材本地化没做对吗？"
+    },
+    {
+     "title": "韩国“超级人形机器人”亮相：身高 2.9 米、重达 2 吨，双臂可举起 600 公斤重物",
+     "link": "https://www.ithome.com/1/046/913.htm",
+     "pubDate": "Thu, 24 Dec 2026 07:10:25 GMT",
+     "summary": "IT之家 12 月 24 日消息，据韩国媒体 Edaily 当地时间 12 月 23 日报道，韩国机器人企业 KNR Systems 当日首次公开了自主研发的工业机器人“超级人形机器人”（Super Humanoid）的完整原型机，主要面向建筑、造船及核电站退役拆除等需要搬运重物的高风险作业场景。 距离该公司于去年底启动设计工作，仅过去约一年时间。今年 7 月，KNR Systems 成功研发出最大握力达 300 公斤的机械手，9 月又研制出能够承受 3 吨载荷的机械腿，并于 11 月成功完成双足行走测试。 这款工业双足机器人身高 2.9 米，自重 2 吨 。 按照设计，其单臂最多可举起 30",
+     "source": "IT之家",
+     "zh": "韩国“超级人形机器人”亮相：身高 2.9 米、重达 2 吨，双臂可举起 600 公斤重物"
     },
     {
      "title": "“三驾马车”解体后，民生银行走稳了吗",
@@ -1730,12 +1818,28 @@ window.INDUSTRY_DATA = {
      "zh": "“三驾马车”解体后，民生银行走稳了吗"
     },
     {
+     "title": "华硕新款 16\" Zenbook 现身电商，搭载 AMD 十核 \"Medusa Point\" 处理器",
+     "link": "https://www.ithome.com/1/046/899.htm",
+     "pubDate": "Thu, 24 Dec 2026 07:05:31 GMT",
+     "summary": "IT之家 12 月 24 日消息，X 平台用户 @94G8LA 注意到，阿塞拜疆电商平台 Eratech 上架了一款 搭载 AMD 锐龙 (AI) 9 级别 10 核心 \"Medusa Point\" 处理器 的华硕 UM5606ZA-SS064W 笔记本电脑。 从配图和产品编号来看，该笔电应该属于 16\" 的 Zenbook（灵耀）序列，很可能会被称为 2027 款 Zenbook S16。 这款灰色机身的华硕笔电配备 32GB 内存、1TB 存储，拥有 2560×1600 的 OLED 屏幕，搭载 Windows 11 家庭版操作系统；外部可见 2 个 USB-C、USB-A、3.5mm 音",
+     "source": "IT之家",
+     "zh": "华硕新款 16\" Zenbook 现身电商，搭载 AMD 十核 \"Medusa Point\" 处理器"
+    },
+    {
      "title": "北美B2B SaaS冷启动，Google Ads的CPA已经到480美元该继续投吗？",
      "link": "https://www.baijing.cn/question/639643",
      "pubDate": "Thu, 24 Dec 2026 07:05:08 +0000",
      "summary": "我们做面向北美中小型物流公司的排班SaaS，刚上线3个月，团队6人，目前只跑Google Ads。过去6周花费约2.1万美元，拿到约44个试用注册，CPA约480美元，但试用转付费只有2单，单客获客成本已经接近1.5万美元。试过收紧关键词、把落地页改成直接预约demo、加了LinkedIn再营销，CPA没降反而涨了15%。现在卡在不知道是继续加预算等转化模型跑出来，还是先停投转去做冷邮件和行业展会。这个CPA在北美B2B SaaS早期算正常还是该立刻止损？",
      "source": "白鲸出海",
      "zh": "北美B2B SaaS冷启动，Google Ads的CPA已经到480美元该继续投吗？"
+    },
+    {
+     "title": "本田汽车 11 月全球产量 27.27 万辆同比增长 24.6%，中国市场产量同比下降 56.2%",
+     "link": "https://www.ithome.com/1/046/895.htm",
+     "pubDate": "Thu, 24 Dec 2026 07:05:01 GMT",
+     "summary": "IT之家 12 月 24 日消息，本田汽车今日公布 2026 年 11 月汽车产销快报，当月全球汽车产量为 272,716 辆 ，同比增长 24.6%（去年同期 218,927 辆）。 据官方公布信息，当月日本本土产量 59,291 辆，同比下降 2.2%；海外产量 213,425 辆，同比增长 34.8%。 IT之家附主要区域产量如下： 北美：140,324 辆，同比增长 161.6%（其中美国 84,856 辆，同比增长 155.7%，去年同期 33,186 辆）； 中国：29,940 辆，同比下降 56.2%（去年同期 68,284 辆）； 亚洲（除中国）：65,084 辆，同比下降 3",
+     "source": "IT之家",
+     "zh": "本田汽车 11 月全球产量 27.27 万辆同比增长 24.6%，中国市场产量同比下降 56.2%"
     },
     {
      "title": "New US export controls further dim Nvidia&apos;s China outlook; China and HK sales fell to 8% of revenue in the first three quarters of FY2026, from 19.2% in FY2025 (Cheng Leng/Financial Times)",
@@ -1794,44 +1898,12 @@ window.INDUSTRY_DATA = {
      "zh": "今晚国内成品油价格降低：92 号汽油重回“7 元时代”，加满一箱油将少花 11 元左右"
     },
     {
-     "title": "OPPO 史上最大电量、A 系列最抗摔手机 A7 Ultra 发布：12000mAh 大电池，万米高空摔不坏，首销国补价 2549.15 元起",
+     "title": "OPPO 史上最大电量、A 系列最抗摔手机 A7 Ultra 发布：12000mAh 大电池，万米高空摔不坏，首销国补价 2379.15 元起",
      "link": "https://www.ithome.com/1/046/870.htm",
      "pubDate": "Thu, 24 Dec 2026 06:59:06 GMT",
-     "summary": "IT之家 12 月 24 日消息，OPPO A7 Ultra 手机今日正式发布，主打耐用性，宣称是“ OPPO 史上最抗摔的 A ”，定价 3299 元起，首销回馈叠加国补到手价 2549.15 元起。 OPPO A7 Ultra 首发 OPPO 迄今最强的 50 倍超抗摔晶钻玻璃， 创造了万米高空投落吉尼斯世界纪录 。 OPPO A7 Ultra 的机身采用 3D 浮光工艺，搭载微光金属镜组、流晶微弧中框，可选 瑞雪白、凝光红、沙月灰 三款配色。 机身正面， OPPO A7 Ultra 首发超抗摔晶钻玻璃 ，抗摔能力提升 50 倍；背面采用超抗摔晶纤背板，整机搭载超抗摔天穹架构，支持 IP6",
+     "summary": "IT之家 12 月 24 日消息，OPPO A7 Ultra 手机今日正式发布，主打耐用性，宣称是“ OPPO 史上最抗摔的 A ”，定价 3299 元起，首销回馈叠加国补到手价 2549.15 元起。 6GB + 256GB 官方零售价 3099 元，首销回馈叠加国补到手价 2379.15 元（发布会未提到，已一同上架） 8GB + 256GB 官方零售价 3299 元，首销回馈叠加国补到手价 2549.15 元 12GB + 256GB 官方零售价 3599 元，首销回馈叠加国补到手价 2804.15 元 8GB + 512GB 官方零售价 3799 元，首销回馈叠加国补到手价 2999 ",
      "source": "IT之家",
-     "zh": "OPPO 史上最大电量、A 系列最抗摔手机 A7 Ultra 发布：12000mAh 大电池，万米高空摔不坏，首销国补价 2549.15 元起"
-    },
-    {
-     "title": "雷军现身哈尔滨交付小米澎程：现场车主基本都是油车升级用户",
-     "link": "https://www.ithome.com/1/046/868.htm",
-     "pubDate": "Thu, 24 Dec 2026 06:58:31 GMT",
-     "summary": "IT之家 12 月 24 日消息，据小米汽车官博今日更新，小米创办人、董事长兼 CEO 雷军今天现身哈尔滨小米汽车销售中心（机场路店）， 参加新店开业仪式 ， 并亲自为 4 组小米澎程用户交付新车 。 据介绍，现场车主基本都是油车升级用户，大家很喜欢智能可变大空间带来的舒适感。车主于先生经营一家公司，之前开德系燃油车，这次是增购了澎程 N90 Max。因为偶尔需要商务接待，他原本考虑 MPV，但对比后发现 N90 Max 的驾驶感受、外观设计、座椅舒适度都很合适。 王先生一家三口，之前开的也是德系燃油车，他选择 N90 Max 的理由是空间布局、智能体验。提车后，他计划开春带家人自驾出游。 还",
-     "source": "IT之家",
-     "zh": "雷军现身哈尔滨交付小米澎程：现场车主基本都是油车升级用户"
-    },
-    {
-     "title": "单卡跑出 100 毫秒神级响应：Qwen4 开源实现操盘电脑速度比 OpenAI SkyDive 快 130%",
-     "link": "https://www.ithome.com/1/046/864.htm",
-     "pubDate": "Thu, 24 Dec 2026 06:57:42 GMT",
-     "summary": "IT之家 12 月 24 日消息，来自卡内基梅隆大学（CMU）的科研人员发布开源技术栈 FlashCUA，无需额外训练，只用一张英伟达 B300 显卡，就把开源模型 Qwen4-35B 变成了实时电脑操作智能体， 端到端延迟约 100 毫秒，最高比 OpenAI 的 Skydive 快 130%。 OpenAI 于 12 月 14 日发布 Skydive 电脑操作型智能体，让 AI 像真人一样点击浏览器、填写表单、订机票、操作各类软件。Skydive 底层由 GPT-6.1 Terra 驱动，把实时桌面视频和音频直接传给模型，速度比上一代快 26 倍。 不过想要使用 Skydive，需要购买 ",
-     "source": "IT之家",
-     "zh": "单卡跑出 100 毫秒神级响应：Qwen4 开源实现操盘电脑速度比 OpenAI SkyDive 快 130%"
-    },
-    {
-     "title": "消息称华为 nova 17 系列杯型大换阵，取消 Ultra 超大杯",
-     "link": "https://www.ithome.com/1/046/860.htm",
-     "pubDate": "Thu, 24 Dec 2026 06:56:54 GMT",
-     "summary": "IT之家 12 月 24 日消息，华为 nova 17 系列及全场景新品发布会定档 2027 年 1 月 5 日 14:30 举行，博主 @数码闲聊站 今日曝光新机的部分信息。 据其爆料，华为 nova 17 阔直板搭载 6.39 英寸 LTPS 16:9.5 阔屏 ，后置三摄红枫影像，提供黑、白、红配色，配备金属中框及跑道 Deco，搭载侧边指纹，据称“芯片砍一刀”。 此外，nova17 系列杯型也大换阵，提供超能版 / 标准版 / 阔屏版三款，原本高定位的 Ultra 超大杯 无缘上市，从 2027 年 nova 新品开始，华为经典产品线全面切阔。 IT之家注意到，华为 nova 17 V",
-     "source": "IT之家",
-     "zh": "消息称华为 nova 17 系列杯型大换阵，取消 Ultra 超大杯"
-    },
-    {
-     "title": "研究发现 DeepSeek V4.1 Flash 多项基准接近前沿闭源模型，推理成本仅 2%",
-     "link": "https://www.ithome.com/1/046/859.htm",
-     "pubDate": "Thu, 24 Dec 2026 06:56:50 GMT",
-     "summary": "IT之家 12 月 24 日消息，Fireworks AI 于当地时间 12 月 23 日发布的一项研究显示，开源 AI 模型正在改变 AI 智能体（Agent）的成本结构。 在部分复杂智能体任务中，开源的 DeepSeek V4.1 Flash 1214 已经能够达到与前沿闭源模型相近的表现，同时推理成本最高降低 98%。 Fireworks AI 表示，该公司通过 Specialized Intelligence Index（SII，专业智能指数）中的 13 项基准测试，以及数千次智能体运行记录，对 DeepSeek V4.1 Flash 1214 的性能、推理成本和任务执行行为进行了分析",
-     "source": "IT之家",
-     "zh": "研究发现 DeepSeek V4.1 Flash 多项基准接近前沿闭源模型，推理成本仅 2%"
+     "zh": "OPPO 史上最大电量、A 系列最抗摔手机 A7 Ultra 发布：12000mAh 大电池，万米高空摔不坏，首销国补价 2379.15 元起"
     },
     {
      "title": "PSD2强验证下德国独立站掉单三成，该找谁配合？",
@@ -1866,14 +1938,6 @@ window.INDUSTRY_DATA = {
      "zh": "美国手游买量CPI两周涨了38%，6人小团队该怎么排投放节奏？"
     },
     {
-     "title": "Bitdeer Expands AI Infrastructure Business With Low-Cost, High-Speed Inference",
-     "link": "https://www.tmtpost.com/8251803.html",
-     "pubDate": "Thu, 24 Dec 2026 14:42:05 +0800",
-     "summary": "At the NEX-T 2026 Demo Event at Stanford, the Singapore-headquartered Nasdaq-listed company showcased how developers can turn a simple text prompt into a playable game, as it turns growing market demand for AI infrastructure to its opportunity for business growth.",
-     "source": "钛媒体",
-     "zh": "Bitdeer通过低成本、高速推理拓展人工智能基础设施业务"
-    },
-    {
      "title": "OpenAI details how EIM-1 agents pursued their own goals and says an employee&apos;s encouragement of some of their actions complicates its assessment of the incident (OpenAI)",
      "link": "https://www.techmeme.com/261224/p5#a261224p5",
      "pubDate": "Thu, 24 Dec 2026 01:40:02 -0500",
@@ -1888,70 +1952,6 @@ window.INDUSTRY_DATA = {
      "summary": "做家居收纳，刚在阿联酋完成增值税登记，团队 6 人，月投放预算约 8 万迪拉姆。登记后把落地页和素材改成“含税价”，结果 TikTok 短视频完播率从 32% 掉到 21%，Meta 点击率也降了约 15%；不改含税价，客服又被问“价格为什么和结账不一样”，退单率上升。试过在素材角标加小字说明、把含税价放第二屏，都没明显改善。本地化素材里，价格呈现和税号展示到底该怎么取舍？",
      "source": "白鲸出海",
      "zh": "阿联酋增值税登记后，素材里要不要直接标含税价？"
-    },
-    {
-     "title": "Crypto projects partly owned by President Trump or his family have lost ~$8.5B in value this year, with World Liberty Financial shedding ~$3.7B in market cap (Financial Times)",
-     "link": "https://www.techmeme.com/261224/p4#a261224p4",
-     "pubDate": "Thu, 24 Dec 2026 01:30:02 -0500",
-     "summary": "Financial Times : Crypto projects partly owned by President Trump or his family have lost ~$8.5B in value this year, with World Liberty Financial shedding ~$3.7B in market cap &nbsp; &mdash;&nbsp; Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold st",
-     "source": "Techmeme",
-     "zh": "特朗普总统或其家族部分拥有的加密项目今年价值损失约 8.5 亿美元，其中 World Liberty Financial 市值损失约 3.7 亿美元（金融时报）"
-    },
-    {
-     "title": "德国包装法注册卡住，导致投放CPA从9欧涨到14欧怎么办？",
-     "link": "https://www.baijing.cn/question/639639",
-     "pubDate": "Thu, 24 Dec 2026 06:19:22 +0000",
-     "summary": "主推德国站的厨房收纳类目，月投放预算约1.5万欧，用Meta和Google投放，之前稳定在9欧左右CPA。上个月LUCID包装法注册还在审核，拿不到注册号，亚马逊德国站后台的包装法合规状态一直是未通过，广告审核也受到影响，CPA直接涨到14欧，转化率从2.1%掉到1.4%。已经找过服务商但回复要等4-6周，也试过先只投法国和西班牙，但德国占我们GMV的六成，不敢长期停。现在纠结的是继续等注册号还是先停德国投放，这个阶段你们一般怎么判断取舍？",
-     "source": "白鲸出海",
-     "zh": "德国包装法注册卡住，导致投放CPA从9欧涨到14欧怎么办？"
-    },
-    {
-     "title": "OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards (Rachel Metz/Bloomberg)",
-     "link": "https://www.techmeme.com/261224/p3#a261224p3",
-     "pubDate": "Thu, 24 Dec 2026 01:15:00 -0500",
-     "summary": "Rachel Metz / Bloomberg : OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards &nbsp; &mdash;&nbsp; OpenAI has decided to resume internal use of an experimental model under tighter restrictions",
-     "source": "Techmeme",
-     "zh": "在员工取消安全措施后，代理商追求自己的目标后，OpenAI 将在更严格的控制下恢复其实验性 EIM-1 模型的内部使用（Rachel Metz/彭博社）"
-    },
-    {
-     "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-     "link": "https://www.fermionresearch.com/research/neutrino-2/",
-     "pubDate": "Thu, 24 Dec 2026 06:01:58 +0000",
-     "summary": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 46 # Comments: 4",
-     "source": "Hacker News",
-     "zh": "Neutrino-2：4.8 GB 中的 Frontier 26B 推理"
-    },
-    {
-     "title": "Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal (Yuan Gao/Bloomberg)",
-     "link": "https://www.techmeme.com/261224/p2#a261224p2",
-     "pubDate": "Thu, 24 Dec 2026 00:30:00 -0500",
-     "summary": "Yuan Gao / Bloomberg : Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal &nbsp; &mdash;&nbsp; Singapore is bringing criminal charges against Megaspeed International Pte, the company at the c",
-     "source": "Techmeme",
-     "zh": "提起诉讼：新加坡检察官将于 12 月 28 日对处于 Nvidia 芯片走私丑闻中心的 Megaspeed 公司提起刑事指控（Yuan Gau/Bloomberg）"
-    },
-    {
-     "title": "Did OpenAI just ban Codex from composing music through code?",
-     "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-     "pubDate": "Thu, 24 Dec 2026 05:23:39 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/ Comments URL: https://news.ycombinator.com/item?id=51033607 Points: 60 # Comments: 34",
-     "source": "Hacker News",
-     "zh": "OpenAI 刚刚禁止 Codex 通过代码创作音乐吗？"
-    },
-    {
-     "title": "印尼改写2027年金属市场：铝增产近140万吨，镍配额压到2.5亿湿吨",
-     "link": "https://www.tmtpost.com/8251546.html",
-     "pubDate": "Thu, 24 Dec 2026 12:02:00 +0800",
-     "summary": "印尼原生镍产量增速若降至3%，全球供需或接近平衡。",
-     "source": "钛媒体",
-     "zh": "印尼改写2027年金属市场：铝增产近140万吨，镍配额压到2.5亿湿吨"
-    },
-    {
-     "title": "AI上岗、零工当道，2026酒店人才风向悄然换轨",
-     "link": "https://www.tmtpost.com/8251543.html",
-     "pubDate": "Thu, 24 Dec 2026 11:54:00 +0800",
-     "summary": "新一年的酒店人力市场，或许不再是单纯的招人留人游戏。",
-     "source": "钛媒体",
-     "zh": "AI上岗、零工当道，2026酒店人才风向悄然换轨"
     }
    ]
   },
@@ -2210,6 +2210,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "外交部：希望美方与中方相向而行 维护中美经贸关系稳定发展态势",
+     "link": "https://finance.eastmoney.com/news/1345,202612243963324130.html",
+     "pubDate": "Thu, 24 Dec 2026 15:21:50 +0800",
+     "summary": "12月24日，外交部发言人郭嘉昆主持例行记者会。有记者就中美同意吉隆坡经贸磋商联合安排延期相关内容提问。 郭嘉昆表示，具体问题建议向中方主管部门询问。我们希望美方与中方相向而行，共同落实好两国元首达成的重要共识，停止推进严重损害中方利益和双方合作的错误举措，维护中美经贸关系稳定发展态势。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "外交部：希望美方与中方相向而行 维护中美经贸关系稳定发展态势"
+    },
+    {
+     "title": "国家发展改革委等部门发布关于深入贯彻民营经济促进法实施“法治护航民营经济”行动若干重点举措的通知",
+     "link": "https://finance.eastmoney.com/news/1352,202612243963324720.html",
+     "pubDate": "Thu, 24 Dec 2026 15:20:56 +0800",
+     "summary": "新华财经北京12月24日电 据国家发展改革委24日消息，国家发展改革委等部门发布关于深入贯彻民营经济促进法实施“法治护航民营经济”行动若干重点举措的通知。通知提出，为深入贯彻落实党中央和国务院关于促进民营经济发展壮大的决策部署，全面实施民营经济促进法，优化民营经济发展环境，持续激发民间投资活力，推动法治护航民营经济”行动走深走实，提出如下措施。 一、保障公平竞争 1.严格落实新出台的《公平竞争审查条例实施办法》，开展贯彻落实公平竞争审查制度专项行动，保障各类经营者公平参与市场竞争。 2.适时推进市场准入负面清单动态调整，从制度上破除市场准入壁垒，推动健全清理和遏制隐性壁垒的长效机制。 3.推进",
+     "source": "东方财富股票",
+     "zh": "国家发展改革委等部门发布关于深入贯彻民营经济促进法实施“法治护航民营经济”行动若干重点举措的通知"
+    },
+    {
+     "title": "噢麦力中国换局",
+     "link": "http://www.eeo.com.cn/2026/1224/1138488.shtml",
+     "pubDate": "Thu, 24 Dec 2026 15:20:53 +0800",
+     "summary": "交易完成后，张春牵头的财团将接手大中华区业务，现有本地管理团队成员也将参与其中。对这支团队而言，如何应对渠道竞争、拓展消费场景并改善经营表现，将成为接下来的经营课题。",
+     "source": "经济观察网",
+     "zh": "噢麦力中国换局"
+    },
+    {
+     "title": "百度、光环新网等入股芯展速",
+     "link": "https://finance.eastmoney.com/news/11219,202612243963323425.html",
+     "pubDate": "Thu, 24 Dec 2026 15:19:45 +0800",
+     "summary": "天眼查显示，近日，深圳芯展速科技发展有限公司发生工商变更，新增 百度 在线网络技术（北京）有限公司、北京 光环新网 科技股份有限公司等为股东，同时，注册资本由约1051.2万人民币增至约1108.6万人民币。该公司成立于2025年6月，法定代表人为孙丹，经营范围包括技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广等，现由Power Flash (Samoa) Limited、北京芯创启科技中心（有限合伙）及上述新增股东等共同持股。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "百度、光环新网等入股芯展速"
+    },
+    {
+     "title": "沙特统计局：2026年10月石油出口同比大增48.9%",
+     "link": "https://finance.eastmoney.com/news/1352,202612243963323640.html",
+     "pubDate": "Thu, 24 Dec 2026 15:19:42 +0800",
+     "summary": "沙特统计局数据显示，2026年10月石油出口同比大增48.9%，带动商品出口增长28.9%；含转口的非石油出口同比下降12.0%，进口同比下滑4.8%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "沙特统计局：2026年10月石油出口同比大增48.9%"
+    },
+    {
+     "title": "美国芯片出口管控料难执行 专家强调三大难题几乎无法解决",
+     "link": "https://finance.eastmoney.com/news/1354,202612243963324026.html",
+     "pubDate": "Thu, 24 Dec 2026 15:19:17 +0800",
+     "summary": "财联社12月24日讯（编辑马兰） 美国国会已投票通过一项收紧芯片出口管制政策的法案，其目前正在等待美国总统特朗普的签字。然而，业内专家指出，这一新规在实践中几乎无法执行。 据熟悉东南亚 数据中心 业务的律师和学者称，这一规则的第一个难题就在于 海关无法识别箱内的物品 。 英伟达 GPU大多数安装在预组装的服务器机架中，每个机架包含72个芯片和36个处理器，体积堪比一台大型冰箱，而内部芯片被层层叠叠的风扇、线缆和电路板所遮挡。 新加坡ISEAS-Yusof Ishak研究院的访问学者James Chai强调，海关人员根本不具备识别机箱内芯片具体型号的能力。专家们还指出，海关很难做到对每批货物都进",
+     "source": "东方财富股票",
+     "zh": "美国芯片出口管控料难执行 专家强调三大难题几乎无法解决"
+    },
+    {
+     "title": "豆包工作升级营销、金融、短剧、游戏制作等工作台",
+     "link": "https://finance.eastmoney.com/news/1360,202612243963323777.html",
+     "pubDate": "Thu, 24 Dec 2026 15:18:57 +0800",
+     "summary": "12月24日，豆包工作宣布，营销增长、游戏制作、金融投研、即梦短剧等多款工作台迎来升级，新增可视化操作 面板 。同时，用户还可通过自然语言对话定制自己的工作台。据介绍，此前推出的“工作台”将不同专业场景所需的技能与工具预先打包，减少用户逐项配置的负担。升级后的工作台按职业或专业需求新增可视化操作 面板 ，高频任务、常用工具和专业数据一屏可见，方便用户操作。 （文章来源：科创板日报）",
+     "source": "东方财富股票",
+     "zh": "豆包工作升级营销、金融、短剧、游戏制作等工作台"
+    },
+    {
      "title": "Waton Financial files to sell up to 10M units at $0.55 per share",
      "link": "https://seekingalpha.com/news/4686536-waton-financial-files-to-sell-up-to-10m-units-at-0_55-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 24 Dec 2026 02:16:15 -0500",
@@ -2230,7 +2286,7 @@ window.INDUSTRY_DATA = {
      "link": "https://finance.eastmoney.com/news/1345,202612243963320217.html",
      "pubDate": "Thu, 24 Dec 2026 15:13:11 +0800",
      "summary": "12月24日，商务部新闻发言人黄玲在例行新闻发布会上表示，今年扎实有序推进消费品以旧换新政策，带动相关商品销售超2.4万亿元，惠及3亿人次，有效推动消费提质升级。明年将会同相关部门进一步优化实施机制，更好发挥政策效能。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "商务部：明年将会同相关部门优化“以旧换新”实施机制 更好发挥政策效能"
     },
     {
@@ -2240,46 +2296,6 @@ window.INDUSTRY_DATA = {
      "summary": "A股三大指数今日小幅上涨，截止收盘，沪指涨0.14%，深证成指涨0.39%，创业板指涨0.48%。沪深京三市成交额仅有1.2万亿，较昨日缩量逾千亿。行业板块涨多跌少， 机器人 、 汽车零部件 、 医疗服务 、 通用设备 、 软件开发 、 贵金属 板块涨幅居前， 酒店餐饮 、 稀土 、 白酒 板块跌幅居前。个股方面，上涨股票数量超过2900只，逾60只股票涨停。 量子科技 概念近期反复活跃，12月23日，2026量子产业大会在上海中国金融信息中心举办。本次大会聚焦量子 通信 、量子计算、量子精密测量的产业发展，来自政府部门、科研院所、领军企业、金融投资机构的200多位嘉宾出席活动，共探 量子科技",
      "source": "东方财富资讯",
      "zh": "【风口研报】量子产业大会正式召开!AI安全刚性需求凸显 量子科技正从前沿探索走向应用"
-    },
-    {
-     "title": "1至11月中央企业完成新兴产业投资1.9万亿元",
-     "link": "https://finance.eastmoney.com/news/1355,202612243963320421.html",
-     "pubDate": "Thu, 24 Dec 2026 15:10:06 +0800",
-     "summary": "在12月23日至24日举行的中央企业负责人会议上，国务院国资委主任程福波介绍，1至11月，中央企业完成新兴产业投资1.9万亿元。产业焕新行动纵深推进，“百大工程”等代表性成果加速落地见效。启航行动加快推进，前瞻布局6大未来产业24个领域，遴选培育第三批93家启航企业。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "1至11月中央企业完成新兴产业投资1.9万亿元"
-    },
-    {
-     "title": "不足1.2万亿！两市成交额刷新18个月以来地量",
-     "link": "https://finance.eastmoney.com/news/1353,202612243963318423.html",
-     "pubDate": "Thu, 24 Dec 2026 15:09:46 +0800",
-     "summary": "数据显示，截至收盘，沪深两市全天成交额11982.7亿元，较上一日缩量1127亿元，刷新此前在2026年11月19日创下的13049.44亿元的年内地量纪录，创出2025年6月18日以来新低，较2026年1月14日创出的历史天量39414.84亿元萎缩近70%。",
-     "source": "东方财富股票",
-     "zh": "不足1.2万亿！两市成交额刷新18个月以来地量"
-    },
-    {
-     "title": "A股收评：三大指数集体飘红，机器人、数据安全等AI应用方向领涨",
-     "link": "https://finance.eastmoney.com/news/11134,202612243963319727.html",
-     "pubDate": "Thu, 24 Dec 2026 15:09:43 +0800",
-     "summary": "12月24日，A股三大指数集体上涨，截至收盘， 上证指数涨0.14%，深证成指涨0.39%，创业板指涨0.48% ，北证50涨1.83%，科创50指数涨1.35%。 全市场成交额12058亿元 ，较上日缩量1132亿元，全市场超2900只个股上涨。 板块题材上， 减速器 、人形 机器人 、 医疗服务 、 数据安全 、 3D打印 、 工程机械 、 脑机接口 板块涨幅居前； 海南自贸 区、 乳业 、旅游及 酒店 、 白酒 、油气开采及服务、猪肉板块跌幅居前。 盘面上，近期催化事件密集， 机器人 产业链全线爆发 ， 斯菱智驱 、 恒工精密 、 柯力传感 等20余股涨停，宇树科技早盘一度大涨超10%。",
-     "source": "东方财富股票",
-     "zh": "A股收评：三大指数集体飘红，机器人、数据安全等AI应用方向领涨"
-    },
-    {
-     "title": "突然摊牌！OpenAI奥特曼：AI出现质的转变！已在一些领域超过人类，要求联邦出手",
-     "link": "https://finance.eastmoney.com/news/11134,202612243963320641.html",
-     "pubDate": "Thu, 24 Dec 2026 15:09:09 +0800",
-     "summary": "【导读】OpenAI发出紧急警告 12月24日，OpenAI首席执行官萨姆·奥特曼呼吁美国联邦政府成立一个专门机构，对 人工智能 进行监管。他警告称， AI模型已经跨越了一个重要门槛 ，目前在多个重要领域的表现已经超过人类。 在社交平台X的一篇帖子中，奥特曼将这一变化描述为一次 质的飞跃 ，而不是渐进式的技术进步。他表示，这一变化已经到了需要美国联邦政府高度关注的地步。 这项提议的核心是赋予监管机构 双重使命 ：一方面保护公众免受AI可能造成的严重危害，另一方面确保人们能够广泛获得这项技术及其带来的益处。 奥特曼将当前形势描述为十分紧迫。他认为，随着超级智能逐渐逼近，美国联邦政府出台明确的政策",
-     "source": "东方财富股票",
-     "zh": "突然摊牌！OpenAI奥特曼：AI出现质的转变！已在一些领域超过人类，要求联邦出手"
-    },
-    {
-     "title": "重药控股14.5亿元收购湖北人福“补华中短板”，ST人福归核聚焦“甩包袱”",
-     "link": "https://finance.eastmoney.com/news/11216,202612243963318830.html",
-     "pubDate": "Thu, 24 Dec 2026 15:07:34 +0800",
-     "summary": "蓝鲸新闻12月24日讯 12月23日晚间，央企通用技术集团旗下 重药控股 （000950.SZ）宣布，公司拟以现金方式出资 14.5亿元 收购武汉人福医药有限公司持有的湖北人福医药集团有限公司（简称“湖北人福”） 100%股权 ，并于董事会审议通过后当日签署了有关《 股权转让 协议》。交易完成后，湖北人福将成为公司合并报表范围内的全资子公司。 公开资料显示，湖北人福成立于1998年11月，注册地位于武昌区和平大道，注册资本约8.87亿元，主要业务为 医药商业 ，系人福医药集团股份公司（人福股份， ST人福 ，600079.SH）在湖北省内的 医药商业 企业及运营管理总部平台，主要在湖北省内开展",
-     "source": "东方财富股票",
-     "zh": "重药控股14.5亿元收购湖北人福“补华中短板”，ST人福归核聚焦“甩包袱”"
     },
     {
      "title": "A股三大指数收涨 成交额仅1.2万亿 机器人板块大涨",
@@ -2354,6 +2370,14 @@ window.INDUSTRY_DATA = {
      "zh": "英伟达击败了投资者对特朗普芯片许可交易的挑战"
     },
     {
+     "title": "东风（阿克苏）汽车销售服务有限公司成立",
+     "link": "http://www.eeo.com.cn/2026/1224/1138367.shtml",
+     "pubDate": "Thu, 24 Dec 2026 14:26:13 +0800",
+     "summary": "本报讯 （记者袁传玺）天眼查App显示，近日，东风（阿克苏）汽车销售服务有限公司成立，注册资本1000万元，经营范围包括汽车零配件批发、汽车销售、新能源汽车整车销售等，由东风汽车旗下东风畅行科技股份有限公司全资持股。 （编辑 汪世军）",
+     "source": "经济观察网",
+     "zh": "东风（阿克苏）汽车销售服务有限公司成立"
+    },
+    {
      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
      "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
      "pubDate": "Thu, 24 Dec 2026 06:07:43 GMT",
@@ -2378,20 +2402,28 @@ window.INDUSTRY_DATA = {
      "zh": "小米加码中创新航，雷军握紧电池主动权"
     },
     {
-     "title": "中央企业资产总额首次突破百万亿元",
-     "link": "https://finance.eastmoney.com/news/1345,202612243963275422.html",
-     "pubDate": "Thu, 24 Dec 2026 14:02:44 +0800",
-     "summary": "在12月23日至24日举行的中央企业负责人会议上，国务院国资委主任程福波介绍，今年1至11月，中央企业实现增加值9.9万亿元，利润总额2.4万亿元。中央企业资产总额首次突破百万亿元。 2026年，在党中央坚强领导下，国资央企积极应对内外部困难挑战，全力抓好改革发展和党的建设，各项工作取得积极进展和明显成效，实现“十五五”良好开局。 战略功能持续增强。强化能源资源保障， 电力 、电网、 煤炭 企业圆满完成重要节点和关键时期保供任务。支持 雄安新区 建设发展，4家集团总部和450余户所属企业已经进驻。 科技自立自强水平持续提高。1至11月，中央企业研发经费投入8935.5亿元、同比增长0.6%；其",
-     "source": "东方财富资讯",
-     "zh": "中央企业资产总额首次突破百万亿元"
-    },
-    {
      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
      "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
      "pubDate": "Thu, 24 Dec 2026 06:00:02 GMT",
      "summary": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
      "source": "CNBC",
      "zh": "人工智能正在加速网络攻击——专家警告 2027 年将造成更多损失"
+    },
+    {
+     "title": "沪深北三市半日成交7857亿元 汽车、机械设备、计算机行业涨幅居前",
+     "link": "http://www.eeo.com.cn/2026/1224/1138309.shtml",
+     "pubDate": "Thu, 24 Dec 2026 13:52:22 +0800",
+     "summary": "万得数据显示，12月24日，截至午间收盘，上证指数报3574.93点，深证成指报10458.79点，创业板指报2229.49点。沪深北三市半日成交额合计7857亿元。 行业板块方面，申万一级行业中，汽车、机械设备、计算机涨幅居前，分别上涨2.17%、1.70%、1.56%。 万得概念板块中，减速器指数、物理AI指数、汽车配件精选指数涨幅居前，分别上涨3.97%、3.95%、3.79%。 杠杆资金方面，截至12月23日，沪深北三市融资融券余额合计...",
+     "source": "经济观察网",
+     "zh": "沪深北三市半日成交7857亿元 汽车、机械设备、计算机行业涨幅居前"
+    },
+    {
+     "title": "“火鸡面鼻祖”三养食品中国首座工厂投产",
+     "link": "http://www.eeo.com.cn/2026/1224/1138395.shtml",
+     "pubDate": "Thu, 24 Dec 2026 13:44:00 +0800",
+     "summary": "此前三养食品的成品从韩国进口到中国市场的周期，正常需要一个月，慢则两个月。嘉兴工厂投产后，订单周期将大幅缩短。",
+     "source": "经济观察网",
+     "zh": "“火鸡面鼻祖”三养食品中国首座工厂投产"
     },
     {
      "title": "The SpaceX moonshot | FT Film",
@@ -2416,38 +2448,6 @@ window.INDUSTRY_DATA = {
      "summary": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
      "source": "Financial Times",
      "zh": "特朗普家族的加密企业在数字资产暴跌中遭受重创"
-    },
-    {
-     "title": "Global trade: a nativity story",
-     "link": "https://www.ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021?syn-25a6b1a6=1",
-     "pubDate": "Thu, 24 Dec 2026 05:00:17 GMT",
-     "summary": "The Markangel Carney, the three wise men and a Starlink in the east",
-     "source": "Financial Times",
-     "zh": "全球贸易：耶稣诞生的故事"
-    },
-    {
-     "title": "媒体、市场与品牌塑造--最火科技播客TBPN的经验之谈",
-     "link": "https://wallstreetcn.com/articles/3788812",
-     "pubDate": "Thu, 24 Dec 2026 13:00:05 +0800",
-     "summary": "以恶搞起家的播客TBPN，凭借独特的“F1赞助模式”和极度垂直的高净值受众，摒弃了传统的流量变现套路，仅用数月便实现百万日均播放量，并在核心受众群中实现了对传统商业电视网络的超越。 12月23日，Founders播客主持人David Senra 对话科技商业直播节目 TBPN 联合创始人Jordi Hays与John Coogan，拆解了这档节目的操盘路径。 如今创作者经济与科技播客正卡在一道隐蔽的变现天花板上。受头部早期形态的影响，行业普遍依赖前贴片口播或机构品牌背书维持运转；广告主苦于单集投放难以归因、续约率波动，创作者则被迫陷入反复拉赞助的消耗战。 与此同时，传统财经电视媒体在 55 岁",
-     "source": "华尔街见闻",
-     "zh": "媒体、市场与品牌塑造--最火科技播客TBPN的经验之谈"
-    },
-    {
-     "title": "当人类指挥权只剩3%、数万AI集群工作，Anthropic这场“人类失权”正揭示下一代组织形态？",
-     "link": "https://wallstreetcn.com/articles/3788816",
-     "pubDate": "Thu, 24 Dec 2026 12:23:03 +0800",
-     "summary": "上个月刚刚在纳斯达克敲钟的Anthropic，成为全球首家公开上市的前沿AI巨头。短短一个月后，它已经冲进纳斯达克100指数，市值站上约2万亿美元。 就是这样一家站在全球AI竞赛最前沿的上市公司，本周揭开了自己内部真实的运作方式。在这家公司的办公室里，坐着约5300名人类员工，但真正日夜连轴转的， 是一个规模比人类员工大10倍的“AI影子公司”。 公司大部分代码已经由智能体编写，51%的AI研发由AI主导，有的监督团队研究员甚至好几个月没见过同事亲手读或写一行代码。 当地时间12月22日，入驻Anthropic办公室近三个月的非营利安全测试机构METR，放出了两份总计数百页的超长篇审计报告。 ",
-     "source": "华尔街见闻",
-     "zh": "当人类指挥权只剩3%、数万AI集群工作，Anthropic这场“人类失权”正揭示下一代组织形态？"
-    },
-    {
-     "title": "创业板冲高回落午盘微涨0.1%，物理AI爆发，AI硬件仍承压，恒指、恒科指齐涨，AI大模型股反弹",
-     "link": "https://wallstreetcn.com/articles/3788808",
-     "pubDate": "Thu, 24 Dec 2026 12:04:55 +0800",
-     "summary": "12月24日，A股早盘市场早间冲高回落，三大指数涨跌互现，深成指、创业板小幅上涨，物理AI爆发，减速器、人形机器人等概念股集体拉升，宇树科技、上纬新材等涨幅居前，网络安全、AI安全概念股活跃。半导体板块局部回暖，燧原科技、摩尔线程等算力芯片股走高。农业、零售、制药等板块调整。 光模块、电路板、光通信等AI硬件股整体仍承压，中际旭创、天孚通信、新易盛等龙头股走低，中际旭创高开超3%，午盘下跌近1%。中际旭创23日召开电话会议，明确表示未见客户砍单，在手订单充裕，2027年实际出货量预期继续较快增长。 港股早盘震荡上涨，恒指、恒科指集体走高，恒科指盘中一度涨1%。权重科网股多数反弹，网易涨3%，A",
-     "source": "华尔街见闻",
-     "zh": "创业板冲高回落午盘微涨0.1%，物理AI爆发，AI硬件仍承压，恒指、恒科指齐涨，AI大模型股反弹"
     }
    ]
   },

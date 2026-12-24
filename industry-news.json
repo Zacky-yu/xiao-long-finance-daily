@@ -369,14 +369,6 @@
      "zh": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience"
     },
     {
-     "title": "Coal Use Rising",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/markets/coal-use-rising-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 14:22:59 +0000",
-     "summary": "Coal consumption will rise globally in 2026 despite earlier projections to the contrary, says the International Energy Agency Coal 2026 report. At the end of 2025, the IEA had still […] The post Coal Use Rising appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Coal Use Rising"
-    },
-    {
      "title": "Building a SystemVerilog Simulator within an IDE",
      "link": "https://semiwiki.com/eda/amiq-eda/377762-building-a-systemverilog-simulator-within-an-ide/",
      "pubDate": "Wed, 23 Dec 2026 14:00:06 +0000",
@@ -425,46 +417,6 @@
      "zh": "Blog Review: Dec. 23"
     },
     {
-     "title": "Italy doubtful on backing EU-subsidised datacentre",
-     "link": "https://www.electronicsweekly.com/news/business/italy-doubtful-on-backing-eu-subsidised-datacentre-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 06:14:07 +0000",
-     "summary": "The future of an EU-subsidised datacentre in Italy is looking problematic as potential investors question whether it will generate adequate returns. Last July the EU asked for tenders by 31 […] The post Italy doubtful on backing EU-subsidised datacentre appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Italy doubtful on backing EU-subsidised datacentre"
-    },
-    {
-     "title": "Infineon secures 200mm SiC supply",
-     "link": "https://www.electronicsweekly.com/news/business/infineon-secures-200mm-sic-supply-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 06:09:11 +0000",
-     "summary": "Infineon and Resonac Corporation have signed a new multi-year supply agreement for 200mm SiC epitaxial materials, supporting Infineon’s transition to 200mm SiC manufacturing. “Silicon carbide is a key technology for […] The post Infineon secures 200mm SiC supply appeared first on Electronics Weekly ",
-     "source": "Electronics Weekly",
-     "zh": "Infineon secures 200mm SiC supply"
-    },
-    {
-     "title": "Japanese satellite to monitor killer satellites",
-     "link": "https://www.electronicsweekly.com/news/business/japan-to-monitor-killer-satellites-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 06:08:35 +0000",
-     "summary": "Japan is to take on the task of keeping an eye on Chinese and Russian killer satellites. Next February, Japan intends to launch a “space domain awareness satellite“ for surveillance […] The post Japanese satellite to monitor killer satellites appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Japanese satellite to monitor killer satellites"
-    },
-    {
-     "title": "Accelerated transition to PQC",
-     "link": "https://www.electronicsweekly.com/news/business/accelerated-transition-to-pqc-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 06:04:04 +0000",
-     "summary": "AI advances have prompted cybersecurity authorities such as the UK’s National Cyber Security Centre (NCSC), the US National Institute of Standards and Technology (NIST) and Germany’s Federal Office for Information […] The post Accelerated transition to PQC appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Accelerated transition to PQC"
-    },
-    {
-     "title": "Upgraded PQC certification for Marvell module",
-     "link": "https://www.electronicsweekly.com/news/business/upgraded-pqc-certification-for-marvell-module-2026-12/",
-     "pubDate": "Wed, 23 Dec 2026 06:02:09 +0000",
-     "summary": "The Marvell LiquidSecurity 2 (LS2) hardware security module (HSM) has been certified by the US National Institute of Standards and Technology (NIST) for two post-quantum cryptography (PQC) algorithms through its […] The post Upgraded PQC certification for Marvell module appeared first on Electronics",
-     "source": "Electronics Weekly",
-     "zh": "Upgraded PQC certification for Marvell module"
-    },
-    {
      "title": "Four Giants and a Wedding",
      "link": "https://www.eetimes.com/four-giants-and-a-wedding/",
      "pubDate": "Wed, 23 Dec 2026 01:00:00 +0000",
@@ -495,6 +447,54 @@
      "summary": "Dr. Farimah Farahmandi is the Co-Founder of Caspia Technologies, a company with the mission to ensure the security and trustworthiness of the chips that power our increasingly connected world. She is the Wally Rhines Endowed Professor in Hardware Security and Associate Professor at the University of",
      "source": "SemiWiki",
      "zh": "CTO Interview with Dr. Farimah Farahmandi of Caspia Technologies"
+    },
+    {
+     "title": "Solving Supply Chain Challenges",
+     "link": "https://www.eetimes.com/solving-supply-chain-challenges/",
+     "pubDate": "Tue, 22 Dec 2026 19:52:24 +0000",
+     "summary": "Learn how Fusion Worldwide helps OEMs, EMS providers, and distributors reduce supply chain risk, manage inventory, and maintain continuity. The post Solving Supply Chain Challenges appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Solving Supply Chain Challenges"
+    },
+    {
+     "title": "yieldWerx IQ Reengineering Semiconductor Yield Intelligence for the Multi-Die Era",
+     "link": "https://semiwiki.com/eda/yieldwerx/377650-yieldwerx-iq-reengineering-semiconductor-yield-intelligence-for-the-multi-die-era/",
+     "pubDate": "Tue, 22 Dec 2026 18:00:38 +0000",
+     "summary": "The semiconductor industry is undergoing one of its most significant architectural transformations in decades. As conventional transistor scaling becomes increasingly expensive and technically challenging, manufacturers are embracing chiplets, heterogeneous integration, advanced packaging, co-packag",
+     "source": "SemiWiki",
+     "zh": "yieldWerx IQ Reengineering Semiconductor Yield Intelligence for the Multi-Die Era"
+    },
+    {
+     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
+     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
+     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
+     "source": "Semiconductor Today",
+     "zh": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps"
+    },
+    {
+     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
+     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
+     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
+    },
+    {
+     "title": "2026 In Review: Faster Design, Harder To Trust",
+     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
+     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
+     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "2026 In Review: Faster Design, Harder To Trust"
+    },
+    {
+     "title": "The Top 6 Tech Policy Stories of 2026",
+     "link": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+     "pubDate": "Mon, 21 Dec 2026 16:00:02 +0000",
+     "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address i",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "The Top 6 Tech Policy Stories of 2026"
     }
    ]
   },
@@ -2265,12 +2265,44 @@
      "zh": "被曝出老板与黄仁勋豪饮鸡尾酒，英伟达审计师普华永道被质疑“利益冲突”"
     },
     {
+     "title": "特朗普：美国应仅限制向中国销售最先进芯片 其他芯片均可出售",
+     "link": "https://finance.eastmoney.com/news/1344,202612243962944426.html",
+     "pubDate": "Thu, 24 Dec 2026 08:22:11 +0800",
+     "summary": "财闻海外资讯援引路透社报道，当地时间12月24日，美国总统特朗普向美国《华尔街日报》表示，美国应仅限制向中国销售 英伟达 的Blackwell芯片及未来的先进芯片，但应向中国出售其他所有芯片。特朗普并补充称，芯片出口法案“很可能引发大规模贸易冲突，甚至更糟的后果”。 据报道，如果特朗普在1月1日截止日期前不采取任何行动，该法案将在未经其签署的情况下自动成为法律。 美国参议院计划在假期休会期间举行简短会议，尽管届时大多数议员将缺席，但此举将使特朗普无法行使“口袋否决权”。根据“口袋否决权”，如果国会休会、无法接收总统退回的法案，总统便可通过不采取行动，使法案无法成为法律。 此外，特朗普可以正式否",
+     "source": "东方财富资讯",
+     "zh": "特朗普：美国应仅限制向中国销售最先进芯片 其他芯片均可出售"
+    },
+    {
      "title": "Oil prices slide after Trump rules out near-term strikes on Iran",
      "link": "https://seekingalpha.com/news/4686512-oil-prices-slide-after-trump-rules-out-near-term-strikes-on-iran?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 23 Dec 2026 19:10:11 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Oil prices slide after Trump rules out near-term strikes on Iran"
+    },
+    {
+     "title": "12月24日投资日历 | 济高发展“戴帽”ST停牌",
+     "link": "https://finance.eastmoney.com/news/11848,202612243962907690.html",
+     "pubDate": "Thu, 24 Dec 2026 08:06:27 +0800",
+     "summary": "（1）国务院新闻办公室于12月24日下午3时举行“新征程上的奋斗者”中外记者见面会，中国好人代表围绕“发挥好榜样作用，传播真善美、传递正能量”与中外记者见面交流。 （2）商务部于12月24日下午3时举行新闻发布会，新闻发言人介绍近期商务领域重点工作有关情况并答记者问。 （3）国家消防救援局于12月24日上午10时举行例行新闻发布会，通报《关于从严从重查处严重火灾隐患和消防安全违法行为的通告》落实和《社会消防技术服务管理规定》施行情况，介绍近期安全专项整治总体情况并回答记者提问。 （4）2026中国新型能源产业发展（海南）论坛暨GEA绿色能源产业发展促进会2026年会于12月24日至25日在海南",
+     "source": "东方财富资讯",
+     "zh": "12月24日投资日历 | 济高发展“戴帽”ST停牌"
+    },
+    {
+     "title": "股价创年内新低！中际旭创紧急电话会：未看到砍单情况 行业仍具备持续发展的空间",
+     "link": "https://finance.eastmoney.com/news/11158,202612243962900458.html",
+     "pubDate": "Thu, 24 Dec 2026 08:05:11 +0800",
+     "summary": "12月23日， 中际旭创 （300308.SZ） 午后跌超6%， 创年内新低 ，较历史高点回撤超73%。 12月24日， 中际旭创 发布投资者关系活动记录表。其中指出，近期光模块板块股价回调较多，投资者担忧行业需求及公司2027-2028年订单受到影响，应广大投资者要求，公司召开本次电话会介绍行业及公司经营情况的最新变化。 公司指出，目前基本所有的客户均已给出2027年需求指引， 绝大部分客户已完成2027年的订单下达，公司未看到有客户调整或砍单已下订单的情况；个别客户有对全年需求指引有所调整，主要影响尚未下达的订单，已下达订单不受影响。 此外，公司 在手订单充裕 ，主要包括800G、1.6T",
+     "source": "东方财富资讯",
+     "zh": "股价创年内新低！中际旭创紧急电话会：未看到砍单情况 行业仍具备持续发展的空间"
+    },
+    {
+     "title": "161亿净流入股票ETF！昨日ETF资金都买了什么？",
+     "link": "https://stock.eastmoney.com/news/11868,202612243962895829.html",
+     "pubDate": "Thu, 24 Dec 2026 08:01:48 +0800",
+     "summary": "东方财富 Choice数据显示，12月23日，ETF资金整体净流入211.68亿元，其中，股票型净流入161.15亿元。 股票型ETF中，当日净申购前3依次为：沪深300ETF易方达，净申购145.99亿元； 中证500 ETF华夏，净申购35.15亿元；科创50ETF易方达，净申购10.25亿元。 股票型ETF当日净赎回前3为：中证1000ETF南方，净赎回14.49亿元；沪深300ETF华泰柏瑞，净赎回10.63亿元；科创 半导体 ETF华夏，净赎回6.43亿元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立",
+     "source": "东方财富资讯",
+     "zh": "161亿净流入股票ETF！昨日ETF资金都买了什么？"
     },
     {
      "title": "Finextra's year in review",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/25 02:52:05",
+ "generated_at": "2026/12/25 03:12:04",
  "recent_days": 7,
  "industries": [
   {
@@ -178,54 +178,6 @@ window.INDUSTRY_DATA = {
      "zh": "刚刚，腾讯开源Hy4.1 flash！更快更强"
     },
     {
-     "title": "(Why) Are AI Models Dishonest?",
-     "link": "https://arxiv.org/abs/2612.37768",
-     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a ",
-     "source": "arXiv cs.AI",
-     "zh": "(Why) Are AI Models Dishonest?"
-    },
-    {
-     "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-     "link": "https://arxiv.org/abs/2612.37838",
-     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agen",
-     "source": "arXiv cs.AI",
-     "zh": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems"
-    },
-    {
-     "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-     "link": "https://arxiv.org/abs/2612.37840",
-     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, ",
-     "source": "arXiv cs.AI",
-     "zh": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs"
-    },
-    {
-     "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-     "link": "https://arxiv.org/abs/2612.37875",
-     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-spe",
-     "source": "arXiv cs.AI",
-     "zh": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading"
-    },
-    {
-     "title": "Rethinking Abstraction in AI",
-     "link": "https://arxiv.org/abs/2612.37879",
-     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prom",
-     "source": "arXiv cs.AI",
-     "zh": "Rethinking Abstraction in AI"
-    },
-    {
-     "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-     "link": "https://arxiv.org/abs/2612.37882",
-     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic ",
-     "source": "arXiv cs.AI",
-     "zh": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models"
-    },
-    {
      "title": "AAAI'27 | 7B性能反超32B！首次统一，建模4D占用预测与场景推理",
      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751527&idx=3&sn=600b26932d0441bd0529cc7cafad77aa",
      "pubDate": "Thu, 24 Dec 2026 11:37:00 +0800",
@@ -248,6 +200,54 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "全球Agent大战，中国队打出一张新牌！效率飙升75%，80%拿满分"
+    },
+    {
+     "title": "智谱GLM-5.4开源！海外开发者：让封闭模式公司更难推销！",
+     "link": "https://zhidx.com/p/623352.html",
+     "pubDate": "Thu, 24 Dec 2026 10:20:58 +0800",
+     "summary": "智东西 作者 | 李水青 编辑 | 心缘 智东西12月24日报道，昨晚，智谱正式开放旗舰模型 GLM-5.4 的模型权重，提供MXFP8和BF16两个开源版本。作为智谱 首款采用Loop Transformer架构 的旗舰模型，GLM-5.4拥有 750B 级别参数规模，智能水平可媲美2T-3T参数规模的模型。 ▲智谱发文宣布GLM-5.4模型开源（图源：智谱X社交账号） GLM-5.4于11月24日正式亮相，该模型新增了视觉能力与更强的 泛Coding 能力，推理速度同样亮眼。根据智谱官方数据，GLM-5.4非高峰时段速度可达 200 tokens/s ，高峰时段速度能达到 70-80 to",
+     "source": "智东西",
+     "zh": "智谱GLM-5.4开源！海外开发者：让封闭模式公司更难推销！"
+    },
+    {
+     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+     "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+     "pubDate": "Wed, 23 Dec 2026 22:19:38 +0000",
+     "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+     "source": "TechCrunch AI",
+     "zh": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
+    },
+    {
+     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+     "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+     "pubDate": "Wed, 23 Dec 2026 18:51:10 +0000",
+     "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+     "source": "TechCrunch AI",
+     "zh": "Inside Anthropic, AI agents run the show and humans try to catch up"
+    },
+    {
+     "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+     "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+     "pubDate": "Wed, 23 Dec 2026 18:12:10 +0000",
+     "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+     "source": "TechCrunch AI",
+     "zh": "Palo Alto Networks to acquire Terra Security to tackle AI security threats"
+    },
+    {
+     "title": "See the data behind our investigation of deaths at the border",
+     "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+     "pubDate": "Wed, 23 Dec 2026 17:00:00 +0000",
+     "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information co",
+     "source": "MIT Tech Review AI",
+     "zh": "See the data behind our investigation of deaths at the border"
+    },
+    {
+     "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+     "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+     "pubDate": "Wed, 23 Dec 2026 17:00:00 +0000",
+     "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agent",
+     "source": "MIT Tech Review AI",
+     "zh": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it."
     }
    ]
   },
@@ -257,6 +257,14 @@ window.INDUSTRY_DATA = {
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "2026 review: US and China tighten controls in escalating chip rivalry",
+     "link": "https://www.digitimes.com/news/a20261222VL228/2026-chips-design-manufacturing.html",
+     "pubDate": "Thu, 24 Dec 2026 18:17:00 GMT",
+     "summary": "The global chip and AI ecosystems are separating into two camps. This year saw the US continue to restrict China's access to its semiconductors, whether the chips were bound for the country or powering its AI models from outside it. Meanwhile, China continued its push for domestic tech firms to repl",
+     "source": "DIGITIMES",
+     "zh": "2026 review: US and China tighten controls in escalating chip rivalry"
+    },
     {
      "title": "CTO Interview with Graeme Hickey of PQShield",
      "link": "https://semiwiki.com/security/pqshield/377816-cto-interview-with-graeme-hickey-of-pqshield/",
@@ -354,14 +362,6 @@ window.INDUSTRY_DATA = {
      "zh": "Renesas and Atom hook up for humanoid robot ICs"
     },
     {
-     "title": "Physical AI could extend stretchable display tech to robot e-skin",
-     "link": "https://www.digitimes.com/news/a20261224PD228/technology-display-robot-foldable-automotive.html",
-     "pubDate": "Thu, 24 Dec 2026 08:55:00 GMT",
-     "summary": "Display technology is advancing from foldable and rollable designs toward stretchable displays. As automotive displays and physical AI applications gain momentum, free-form displays may become a next-generation human-machine interface, while related stretchable electronic technologies may extend to ",
-     "source": "DIGITIMES",
-     "zh": "Physical AI could extend stretchable display tech to robot e-skin"
-    },
-    {
      "title": "BlackBerry's playbook: How Western automakers could cash in on patents",
      "link": "https://www.digitimes.com/news/a20261224PD217/blackberry-iphone-patent-automakers-business.html",
      "pubDate": "Thu, 24 Dec 2026 08:55:00 GMT",
@@ -370,12 +370,12 @@ window.INDUSTRY_DATA = {
      "zh": "BlackBerry's playbook: How Western automakers could cash in on patents"
     },
     {
-     "title": "Networking chip vendors have two growth drivers despite shaky chip demand outlook",
-     "link": "https://www.digitimes.com/news/a20261224PD224/2026-demand-growth-market-revenue.html",
-     "pubDate": "Thu, 24 Dec 2026 08:35:00 GMT",
-     "summary": "As 2026 draws to a close, chipmakers are still broadly downbeat about demand in 2027. Memory remains in short supply and keeps getting more expensive, forcing smartphone and PC brands to raise prices and cut low-end models, and consumer demand is cooling as a result.",
+     "title": "Physical AI could extend stretchable display tech to robot e-skin",
+     "link": "https://www.digitimes.com/news/a20261224PD228/technology-display-robot-foldable-automotive.html",
+     "pubDate": "Thu, 24 Dec 2026 08:55:00 GMT",
+     "summary": "Display technology is advancing from foldable and rollable designs toward stretchable displays. As automotive displays and physical AI applications gain momentum, free-form displays may become a next-generation human-machine interface, while related stretchable electronic technologies may extend to ",
      "source": "DIGITIMES",
-     "zh": "Networking chip vendors have two growth drivers despite shaky chip demand outlook"
+     "zh": "Physical AI could extend stretchable display tech to robot e-skin"
     },
     {
      "title": "USA confronting electricity shortages",
@@ -1066,6 +1066,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
+     "link": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
+     "pubDate": "Thu, 24 Dec 2026 19:00:00 +0000",
+     "summary": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
+     "source": "STAT News",
+     "zh": "STAT+: AI chatbots can give safe medical advice — until they get pushback"
+    },
+    {
      "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
      "link": "https://endpoints.news/astrazeneca-to-take-374m-hit-as-ionis-withdraws-from-wainua-pact/",
      "pubDate": "Thu, 24 Dec 2026 11:42:29 +0000",
@@ -1136,14 +1144,6 @@ window.INDUSTRY_DATA = {
      "summary": "A verdict for &ldquo;COMP360,&rdquo; a synthetic form of psilocybin tested against&nbsp;hard-to-treat depression, should arrive by July 4 at the latest.",
      "source": "BioPharma Dive",
      "zh": "Compass’ closely watched psychedelic medicine to get speedy FDA review"
-    },
-    {
-     "title": "STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules",
-     "link": "https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/?utm_campaign=rss",
-     "pubDate": "Wed, 23 Dec 2026 15:28:21 +0000",
-     "summary": "Italian regulators found that four drugmakers reached illegal agreements to divide the U.S. and European markets for eye medications.",
-     "source": "STAT News",
-     "zh": "STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules"
     },
     {
      "title": "Where does Duchenne drug research go from here?",
@@ -1250,6 +1250,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US",
+     "link": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
+     "pubDate": "Thu, 24 Dec 2026 19:00:00 +0000",
+     "summary": "Growing geopolitical tensions, Russia's invasion of Ukraine and doubts about America's reliability have convinced Europe that it needs greater autonomy in space.",
+     "source": "Space.com",
+     "zh": "'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US"
+    },
+    {
      "title": "'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis",
      "link": "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis",
      "pubDate": "Thu, 24 Dec 2026 18:00:00 +0000",
@@ -1304,14 +1312,6 @@ window.INDUSTRY_DATA = {
      "summary": "On Dec. 24, 1978, the Soviet Union's Venera 11 probe landed on Venus. Here's why it mattered.",
      "source": "Space.com",
      "zh": "On this day in space! Dec. 24, 1978: The Soviet Union's Venera 11 lands on Venus but took no pictures"
-    },
-    {
-     "title": "6 skywatching highlights that made 2026 unforgettable",
-     "link": "https://www.space.com/stargazing/6-skywatching-highlights-that-made-2026-unforgettable",
-     "pubDate": "Thu, 24 Dec 2026 13:00:00 +0000",
-     "summary": "Here are our six favorite skywatching memories of 2026.",
-     "source": "Space.com",
-     "zh": "6 skywatching highlights that made 2026 unforgettable"
     },
     {
      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
@@ -1714,6 +1714,14 @@ window.INDUSTRY_DATA = {
      "zh": "Celebrate nature's wild and wacky creatures with Animal Oddballs"
     },
     {
+     "title": "An Ode to Header Files",
+     "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+     "pubDate": "Thu, 24 Dec 2026 18:33:57 +0000",
+     "summary": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 16 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "An Ode to Header Files"
+    },
+    {
      "title": "President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it \"can cause lots of problems\" (NBC News)",
      "link": "https://www.techmeme.com/261224/p21#a261224p21",
      "pubDate": "Thu, 24 Dec 2026 13:30:01 -0500",
@@ -1725,15 +1733,23 @@ window.INDUSTRY_DATA = {
      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
      "link": "https://github.com/margelo/nitro-ui",
      "pubDate": "Thu, 24 Dec 2026 18:29:22 +0000",
-     "summary": "Article URL: https://github.com/margelo/nitro-ui Comments URL: https://news.ycombinator.com/item?id=51041036 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://github.com/margelo/nitro-ui Comments URL: https://news.ycombinator.com/item?id=51041036 Points: 14 # Comments: 8",
      "source": "Hacker News",
      "zh": "NitroUI builds native iOS and Android apps with React and TypeScript"
+    },
+    {
+     "title": "The App Store and the end of software scarcity",
+     "link": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+     "pubDate": "Thu, 24 Dec 2026 17:56:56 +0000",
+     "summary": "Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html Comments URL: https://news.ycombinator.com/item?id=51040683 Points: 25 # Comments: 5",
+     "source": "Hacker News",
+     "zh": "The App Store and the end of software scarcity"
     },
     {
      "title": "How A Solar Storm Early Warning System Will Alert Earth",
      "link": "https://spectrum.ieee.org/guarding-from-solar-storms",
      "pubDate": "Thu, 24 Dec 2026 17:36:43 +0000",
-     "summary": "Article URL: https://spectrum.ieee.org/guarding-from-solar-storms Comments URL: https://news.ycombinator.com/item?id=51040449 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://spectrum.ieee.org/guarding-from-solar-storms Comments URL: https://news.ycombinator.com/item?id=51040449 Points: 6 # Comments: 2",
      "source": "Hacker News",
      "zh": "How A Solar Storm Early Warning System Will Alert Earth"
     },
@@ -1749,7 +1765,7 @@ window.INDUSTRY_DATA = {
      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
      "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
      "pubDate": "Thu, 24 Dec 2026 17:05:01 +0000",
-     "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 57 # Comments: 3",
+     "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 79 # Comments: 10",
      "source": "Hacker News",
      "zh": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets"
     },
@@ -1874,14 +1890,6 @@ window.INDUSTRY_DATA = {
      "zh": "荷兰禁售 Meta 智能眼镜"
     },
     {
-     "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-     "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-     "pubDate": "Thu, 24 Dec 2026 15:42:51 +0000",
-     "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 234 # Comments: 103",
-     "source": "Hacker News",
-     "zh": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs"
-    },
-    {
      "title": "超强厄尔尼诺将于 2027 年 1 月前后达到峰值",
      "link": "https://www.solidot.org/story?sid=86249",
      "pubDate": "Thu, 24 Dec 2026 23:42:42 +0800",
@@ -1936,14 +1944,6 @@ window.INDUSTRY_DATA = {
      "summary": "供给释放前夜",
      "source": "钛媒体",
      "zh": "国际复材定增获受理：电子布“第二曲线”上马，瓶颈与产能过热待解"
-    },
-    {
-     "title": "US lawmakers are preparing bipartisan chip bills for 2027 despite Trump&apos;s warnings they could cause a trade war and China&apos;s threats to cut off rare earths (Ari Hawkins/Politico)",
-     "link": "https://www.techmeme.com/261224/p18#a261224p18",
-     "pubDate": "Thu, 24 Dec 2026 09:30:02 -0500",
-     "summary": "Ari Hawkins / Politico : US lawmakers are preparing bipartisan chip bills for 2027 despite Trump's warnings they could cause a trade war and China's threats to cut off rare earths &nbsp; &mdash;&nbsp; Lawmakers in both parties say they are already lining up even tougher chips bills for next year &md",
-     "source": "Techmeme",
-     "zh": "US lawmakers are preparing bipartisan chip bills for 2027 despite Trump&apos;s warnings they could cause a trade war and China&apos;s threats to cut off rare earths (Ari Hawkins/Politico)"
     }
    ]
   },
@@ -2202,6 +2202,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Xanadu Quantum Technologies advances 13%, bouncing back from recent slide",
+     "link": "https://seekingalpha.com/news/4686682-xanadu-quantum-technologies-advances-13-bouncing-back-from-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 14:01:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Xanadu Quantum Technologies advances 13%, bouncing back from recent slide"
+    },
+    {
+     "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+     "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 19:00:00 GMT",
+     "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+     "source": "MarketWatch",
+     "zh": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?"
+    },
+    {
      "title": "Bitdeer Technologies Group climbs 11% as volatile trading continues",
      "link": "https://seekingalpha.com/news/4686679-bitdeer-technologies-group-climbs-11-as-volatile-trading-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 24 Dec 2026 13:41:57 -0500",
@@ -2218,36 +2234,12 @@ window.INDUSTRY_DATA = {
      "zh": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond"
     },
     {
-     "title": "WTI原油期货结算价为每桶80.93美元 跌幅0.44%",
-     "link": "https://finance.eastmoney.com/news/11233,202612253963708259.html",
-     "pubDate": "Fri, 25 Dec 2026 02:32:25 +0800",
-     "summary": "WTI原油 期货 结算价为每桶80.93美元，下跌0.36美元，跌幅0.44%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "WTI原油期货结算价为每桶80.93美元 跌幅0.44%"
-    },
-    {
-     "title": "上期所原油期货夜盘收跌0.72%",
-     "link": "https://finance.eastmoney.com/news/11233,202612253963708113.html",
-     "pubDate": "Fri, 25 Dec 2026 02:30:29 +0800",
-     "summary": "上期所原油 期货 夜盘收跌0.72%，报568.6元/桶。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "上期所原油期货夜盘收跌0.72%"
-    },
-    {
      "title": "Surf Air Mobility shares dive on 1-for-6 reverse stock split",
      "link": "https://seekingalpha.com/news/4686684-surf-air-mobility-stock-dives-on-1-for-6-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 24 Dec 2026 13:27:57 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Surf Air Mobility shares dive on 1-for-6 reverse stock split"
-    },
-    {
-     "title": "美国货币市场基金资产升至8.08万亿美元",
-     "link": "https://fund.eastmoney.com/news/11246,202612253963707877.html",
-     "pubDate": "Fri, 25 Dec 2026 02:26:47 +0800",
-     "summary": "据美国投资公司协会数据显示，美国货币市场基金资产升至8.08万亿美元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国货币市场基金资产升至8.08万亿美元"
     },
     {
      "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
@@ -2258,28 +2250,12 @@ window.INDUSTRY_DATA = {
      "zh": "Sound smart at your holiday table with these conversation starters around AI, wealth and more"
     },
     {
-     "title": "伊朗称过去两天12艘船在霍尔木兹海峡以东触雷起火",
-     "link": "https://finance.eastmoney.com/news/1351,202612253963707738.html",
-     "pubDate": "Fri, 25 Dec 2026 02:23:32 +0800",
-     "summary": "当地时间24日，伊朗军队海军称，又有一艘油轮在无视警告与相关规定的情况下航经霍尔木兹海峡，在触雷后起火并停航。 伊朗军队称，算上这艘船，过去两天内，在霍尔木兹海峡以东触雷并起火的船只总数已达12艘。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "伊朗称过去两天12艘船在霍尔木兹海峡以东触雷起火"
-    },
-    {
      "title": "Rapid7 advances 14%, setting new 52-week high",
      "link": "https://seekingalpha.com/news/4686678-rapid7-advances-14-setting-new-52-week-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 24 Dec 2026 13:18:49 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Rapid7 advances 14%, setting new 52-week high"
-    },
-    {
-     "title": "美联储周四隔夜逆回购协议（RRP）使用规模为8.5亿美元",
-     "link": "https://stock.eastmoney.com/news/11722,202612253963706072.html",
-     "pubDate": "Fri, 25 Dec 2026 02:16:48 +0800",
-     "summary": "美联储周四隔夜逆回购协议（RRP）使用规模为8.5亿美元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美联储周四隔夜逆回购协议（RRP）使用规模为8.5亿美元"
     },
     {
      "title": "Trump plans to sign bipartisan export controls bill: report",
@@ -2304,14 +2280,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "S&P 500 logs weekly gains as trade truce extension boosts investor sentiment"
-    },
-    {
-     "title": "Eos Energy jumps as Jefferies says 45X sales 'positive' and liquidity remains",
-     "link": "https://seekingalpha.com/news/4686676-eos-energy-jumps-as-jefferies-says-45x-sales-positive-and-liquidity-remains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 13:11:41 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Eos Energy jumps as Jefferies says 45X sales 'positive' and liquidity remains"
     },
     {
      "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
@@ -2344,14 +2312,6 @@ window.INDUSTRY_DATA = {
      "summary": "The U.S. retail price for diesel dips amid increases for gasoline and diesel stockpiles.",
      "source": "MarketWatch",
      "zh": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears"
-    },
-    {
-     "title": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
-     "link": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories",
-     "pubDate": "Thu, 24 Dec 2026 17:53:00 GMT",
-     "summary": "Rates have been stuck in a narrow range and above 7% for several months.",
-     "source": "MarketWatch",
-     "zh": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027"
     },
     {
      "title": "公募基金深化场内外产品布局 ETF联接基金备受关注",
@@ -2440,6 +2400,46 @@ window.INDUSTRY_DATA = {
      "summary": "尽管伦铝现货升水已从一个月前的逾400美元暴跌至22美元，伦敦金属交易所（LME）仍在加码干预，试图化解这场持续困扰全球铝市场的逼空危机。 当地时间12月24日周四，LME宣布， 将铝市场关键的隔夜价差（Tom/Next）升水上限从此前的现货价格的0.5%下调至0.25%，以缓解持续的逼空压力，降低生产商和贸易商面临的潜在损失。 这是LME一个月内第四次干预铝市场。 上月，随着LME全球仓储网络中的铝库存降至极低水平，即期交割的铝价相对于远期合约大幅飙升，迫使交易所接连出台措施，限制大型持仓者进一步加剧逼空的能力。 值得注意的是，就在LME宣布最新干预措施之际，伦铝隔夜价差已转为近月贴水，显示",
      "source": "华尔街见闻",
      "zh": "伦铝逼空未了，LME一个月内第四次出手！隔夜升水上限再砍一半"
+    },
+    {
+     "title": "伦敦金属交易所再度下调铝合约升水上限及延期交割机制",
+     "link": "https://finance.eastmoney.com/news/1345,202612243963679392.html",
+     "pubDate": "Thu, 24 Dec 2026 23:04:39 +0800",
+     "summary": "伦敦金属交易所（LME）发布通知称，鉴于 铝 市场持续出现异常状况，决定将 铝 合约Tom-Next每日现货升水上限由现货价格的0.5%下调至0.25%，同时将空头延期交割机制的每日上限由现货价格的0.5%下调至0.25%。上述调整立即生效，相关措施为临时性安排，LME将持续评估市场情况。 （文章来源：财联社）",
+     "source": "东方财富资讯",
+     "zh": "伦敦金属交易所再度下调铝合约升水上限及延期交割机制"
+    },
+    {
+     "title": "圣诞节前夕AI交易延续复苏，标普有望录得周线两连涨，Anthropic涨超4%，美债持平，金涨油跌",
+     "link": "https://wallstreetcn.com/articles/3788839",
+     "pubDate": "Thu, 24 Dec 2026 22:48:22 +0800",
+     "summary": "圣诞节前夕，美股期指延续反弹势头，人工智能股票的回暖为市场提供支撑。标普500指数有望自9月初以来首次连续两周上涨。 周四美股开盘，标普500指数涨0.24%，道琼斯工业平均指数涨0.26%，纳斯达克综合指数涨0.33%，纳斯达克100指数涨0.3%。 个股方面，Anthropic涨4.1%，特斯拉、谷歌A、Nebius集团、苹果、CoreWeave等至多涨1%，Cerebras系统、阿斯麦ADR、英伟达、美光、闪迪、SK海力士ADR至多跌1.5%。稀土概念股中，Critical Metals跌10%，USA Rare Earth跌9.1%，MP材料跌6.6%。XPLR Infrastruct",
+     "source": "华尔街见闻",
+     "zh": "圣诞节前夕AI交易延续复苏，标普有望录得周线两连涨，Anthropic涨超4%，美债持平，金涨油跌"
+    },
+    {
+     "title": "扩表放缓打开负债调整窗口，股份行年内净偿还超万亿同业存单",
+     "link": "https://wallstreetcn.com/articles/3788848",
+     "pubDate": "Thu, 24 Dec 2026 22:39:20 +0800",
+     "summary": "曾经颇为依赖同业存单扩张负债的股份行，已经在这一市场上净偿还了上万亿元资金。 Wind数据显示，截至2026年12月22日，国内12家股份行年内共有约8.02万亿元同业存单到期，累计发行规模却只有6.96万亿元，两者相差约1.06万亿元。 在2026年国内银行同业存单备案额度六年来的首次收缩中，九成以上的压降也来自股份行。 股份行似乎没有那么缺钱了。 很长一段时间里，股份行需要从金融市场上借多少钱，很大程度上取决于它们扩张资产的速度与吸收存款的能力之间，有多大的差距。 枢纽梳理发现，2020年末，在42家A股上市银行中，九家股份行吸收了不到22%的存款，却发放了超过26%的贷款。到了2026年",
+     "source": "华尔街见闻",
+     "zh": "扩表放缓打开负债调整窗口，股份行年内净偿还超万亿同业存单"
+    },
+    {
+     "title": "实测腾讯首个金融Personal Agent",
+     "link": "https://wallstreetcn.com/articles/3788838",
+     "pubDate": "Thu, 24 Dec 2026 22:36:39 +0800",
+     "summary": "金融 Personal Agent行业正在迎来新玩家。 日前，据腾讯金融科技Agent策略产品负责人杨春雪透露，腾讯首个金融Personal Agent将于12月底推出，产品名为Rena览财（下称“览财”）。 在此之前，览财曾以金融Agent的定位开放网页端的公测，支持免费体验。 据全天候科技了解，览财目前主要由腾讯操刀。 这款Agent瞄准了个人投资者的投研需求。目前，览财通过MCP接入腾讯旗下通用办公Agent WorkBuddy。 此次全天候科技体验了览财网页端，并以紫金矿业为样本，将其与WorkBuddy进行了两轮对比测试。 仅从目前的测试结果来看，通用办公Agent WorkBudd",
+     "source": "华尔街见闻",
+     "zh": "实测腾讯首个金融Personal Agent"
+    },
+    {
+     "title": "AI交易转向应用，投资者最爱还是芯片？高盛交易台看2027年科技股",
+     "link": "https://wallstreetcn.com/articles/3788850",
+     "pubDate": "Thu, 24 Dec 2026 22:19:47 +0800",
+     "summary": "如果在去年圣诞节告诉投资者，2026年跑赢英伟达的方法是买入一家薪资管理服务商和一家有线电视公司，恐怕很少有人会相信。 但这恰恰是今年美股市场的现实。随着AI交易从基础设施建设逐步转向应用落地，过去几年主导科技股行情的“卖铲人”光环正在褪去。然而，展望2027年，半导体依然是投资者最青睐的科技板块。 高盛交易台科技、TMT专家Peter Callahan在周二发给客户的2027年展望报告中指出， 2026年可能标志着AI交易一个时代的结束，以及另一个时代的开启——市场正从AI基础设施建设迈向AI应用阶段。 从2023年至今年上半年，美国上市半导体公司的市值合计增长超过14万亿美元。 而进入下半",
+     "source": "华尔街见闻",
+     "zh": "AI交易转向应用，投资者最爱还是芯片？高盛交易台看2027年科技股"
     }
    ]
   },

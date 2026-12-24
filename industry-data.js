@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/24 16:24:20",
+ "generated_at": "2026/12/24 16:31:55",
  "recent_days": 7,
  "industries": [
   {
@@ -810,6 +810,22 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "3D-printed lithium-ion battery anodes made from waste solar cells, household plastics",
+     "link": "https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics/",
+     "pubDate": "Thu, 24 Dec 2026 08:28:53 +0000",
+     "summary": "Canadian researchers have developed a circular manufacturing process combining recycled silicon with waste-derived carbon nanotubes. The resulting electrodes achieved a specific capacity of up to 1,044 mAh/g and retained 73% of their capacity after 120 cycles. The post 3D-printed lithium-ion battery",
+     "source": "pv magazine",
+     "zh": "3D-printed lithium-ion battery anodes made from waste solar cells, household plastics"
+    },
+    {
+     "title": "China retrofits coal plant with 480 MWh of molten salt storage",
+     "link": "https://www.pv-magazine.com/2026/12/24/china-retrofits-coal-plant-with-480-mwh-of-molten-salt-storage/",
+     "pubDate": "Thu, 24 Dec 2026 08:25:23 +0000",
+     "summary": "The system enables a coal-fired unit to stop exporting electricity while maintaining heat supplies and remaining connected to the grid. The post China retrofits coal plant with 480 MWh of molten salt storage appeared first on pv magazine Global .",
+     "source": "pv magazine",
+     "zh": "China retrofits coal plant with 480 MWh of molten salt storage"
+    },
+    {
      "title": "SunWize reshores rugged small-format solar modules for off-grid industrial applications",
      "link": "https://www.pv-magazine.com/2026/12/24/sunwize-reshores-rugged-small-format-solar-modules-for-off-grid-industrial-applications/",
      "pubDate": "Thu, 24 Dec 2026 08:19:12 +0000",
@@ -1026,28 +1042,12 @@ window.INDUSTRY_DATA = {
      "zh": "Germany awards 2.23GW in latest oversubscribed utility-scale PV tender as average prices fall"
     },
     {
-     "title": "SEG Solar plans automated HJT module factory in Texas",
-     "link": "https://www.pv-magazine.com/2026/12/23/seg-solar-plans-automated-hjt-module-factory-in-texas/",
-     "pubDate": "Wed, 23 Dec 2026 12:00:00 +0000",
-     "summary": "SEG Solar plans to invest $350 million in a new 700,000-square-foot module factory in Greater Houston, Texas, as it expands its US manufacturing capacity to a planned 14.6 GW. The post SEG Solar plans automated HJT module factory in Texas appeared first on pv magazine Global .",
-     "source": "pv magazine",
-     "zh": "SEG Solar plans automated HJT module factory in Texas"
-    },
-    {
      "title": "Shell sells Silicon Ranch stake as renewables retreat continues",
      "link": "https://www.pv-tech.org/shell-sells-silicon-ranch-stake-renewables-retreat-continues/",
      "pubDate": "Wed, 23 Dec 2026 11:09:14 +0000",
      "summary": "Oil and gas major Shell has announced the sale of its equity stake in the prominent US independent power producer, Silicon Ranch, in its latest renewables divestment.",
      "source": "PV Tech",
      "zh": "Shell sells Silicon Ranch stake as renewables retreat continues"
-    },
-    {
-     "title": "The opportunity in Spanish storage sits behind existing solar",
-     "link": "https://www.pv-tech.org/solar-plus-battery-storage-spain-low-capture-price/",
-     "pubDate": "Wed, 23 Dec 2026 10:58:56 +0000",
-     "summary": "Spain's low solar capture prices are creating significant opportunities for adding battery energy storage to existing PV projects.",
-     "source": "PV Tech",
-     "zh": "The opportunity in Spanish storage sits behind existing solar"
     }
    ]
   },
@@ -1714,6 +1714,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "豆包工作升级“工作台”：营销、游戏、金融、短剧等上新",
+     "link": "https://www.ithome.com/1/046/971.htm",
+     "pubDate": "Thu, 24 Dec 2026 08:14:14 GMT",
+     "summary": "IT之家 12 月 24 日消息，豆包工作今日宣布升级“工作台”功能， 新增可视化操作面板 ，上手更简单。 据介绍， 工作台现已新增即梦短剧工作台 ，只需点击“新建画布”就能开工，对话框跟豆包工作聊想法，画布直接调分镜和节点，一个窗口搞定剧本、分镜和成片。营销增长工作台接入抖音热榜、蝉妈妈，免费看清热点和商品趋势，并新增“分析视频”，贴入抖音链接就能拆解镜头和内容思路。 同时，金融投研工作台还可免费查看 Wind 市场、个股数据，指数、热点、板块轮动信息，游戏制作工作台新增灵感库试玩区，也能直接对豆包工作说：“做一个越野跑酷游戏”，不满意可对话调整修改。 据IT之家此前报道 ，豆包工作「工作台",
+     "source": "IT之家",
+     "zh": "豆包工作升级“工作台”：营销、游戏、金融、短剧等上新"
+    },
+    {
      "title": "让不让修中国的343台光刻机，在等特朗普签字",
      "link": "https://www.huxiu.com/article/4916598.html?f=rss",
      "pubDate": "Thu, 24 Dec 2026 16:09:16 +0800",
@@ -1730,12 +1738,36 @@ window.INDUSTRY_DATA = {
      "zh": "大二就被预定：当人才从资源变成战略物资"
     },
     {
+     "title": "英伟达 H-1B 签证基本薪资曝光，部分软件工程师与 AI 研究员超 40 万美元",
+     "link": "https://www.ithome.com/1/046/952.htm",
+     "pubDate": "Thu, 24 Dec 2026 08:07:06 GMT",
+     "summary": "IT之家 12 月 24 日消息，当地时间 12 月 23 日，据 Business Insider 分析美国劳工部 H-1B 签证申报文件，英伟达披露了各岗位基本年薪区间：部分软件工程师与研究人员底薪超过 40 万美元 （IT之家注：现汇率约合 268.5 万元人民币） （约合人民币 267.28 万元）。 H-1B 签证是美国针对特殊专业人员设立的 非移民工作签证 ，由美国公司为雇佣具有专业技能的外籍员工申请，有效期最长为 6 年，每年限额 8.5 万个。申报规模方面，2026 财年下半年（4 月 1 日至 9 月 30 日）， 美国劳工部核准英伟达近 1800 份 H-1B 申请 ，高于",
+     "source": "IT之家",
+     "zh": "英伟达 H-1B 签证基本薪资曝光，部分软件工程师与 AI 研究员超 40 万美元"
+    },
+    {
+     "title": "网安危机令打印机厂商成意外赢家：施乐股价过去五天大涨超 110%",
+     "link": "https://www.ithome.com/1/046/951.htm",
+     "pubDate": "Thu, 24 Dec 2026 08:02:11 GMT",
+     "summary": "IT之家 12 月 24 日消息，据《商业内幕》今天（24 日）下午报道，借助 AI 发动的网络攻击激增，投资者开始押注纸质记录需求回升。过去五天，以打印机和复印机闻名的百年科技企业 —— 施乐， 股价大涨超过 110% 。 报道认为，对施乐来说，股价反弹来得正是时候。当地时间 23 日，施乐股价收于 1.16 美元 （IT之家注：现汇率约合 7.8 元人民币） ，然而年初至今累计跌幅仍超过 50%。今年第三季度，施乐营收 同比下滑 4.7% 至 18.7 亿美元 （现汇率约合 125.5 亿元人民币） 。 受益于网络安全危机的印刷企业还有伊士曼柯达公司，也就是人们熟知的柯达，过去五天股价上涨",
+     "source": "IT之家",
+     "zh": "网安危机令打印机厂商成意外赢家：施乐股价过去五天大涨超 110%"
+    },
+    {
      "title": "实测腾讯首个金融Personal Agent",
      "link": "https://www.huxiu.com/article/4916591.html?f=rss",
      "pubDate": "Thu, 24 Dec 2026 16:01:33 +0800",
      "summary": "本文来自微信公众号： 全天候科技 ，作者：郑敏芳 金融Personal Agent行业正在迎来新玩家。 日前，据腾讯金融科技Agent策略产品负责人杨春雪透露，腾讯首个金融Personal Agent将于12月底推出，产品名为Rena览财（下称“览财”）。 在此之前，览财曾以金融Agent的定位开放网页端的公测，支持免费体验。 据全天候科技了解，览财目前主要由腾讯内部的理财通团队操刀。 这款Agent瞄准了个人投资者的投研需求。目前，览财通过MCP接入腾讯旗下通用办公Agent WorkBuddy。 此次全天候科技体验了览财网页端，并以紫金矿业为样本，将其与WorkBuddy进行了两轮对比测试",
      "source": "虎嗅",
      "zh": "实测腾讯首个金融Personal Agent"
+    },
+    {
+     "title": "2027 款极氪 001 开启预售：标配 95 度神盾金砖电池、900V 兆瓦智充，可选蝙蝠侠套件",
+     "link": "https://www.ithome.com/1/046/950.htm",
+     "pubDate": "Thu, 24 Dec 2026 08:01:03 GMT",
+     "summary": "IT之家 12 月 24 日消息，2027 款极氪 001 今日正式开启预售，提供 Max、Ultra、Ultra+ 三大版型，宣称“六大更新”。 新车将于 1 月 8 日正式上市并开启交付 ，参与预售可享 2,000 元意向金抵扣 7,000 元尾款。 IT之家附 2027 款极氪 001 各版型配置如下： 据介绍，2027 款极氪 001 全系标配 900V 兆瓦智充、900V 高性能碳化硅电驱系统、95 度神盾金砖电池、前双叉臂后集成多连杆悬架、CCD 电磁减振系统；四驱版标配闭式双腔空气悬架，可选 KW 高性能绞牙避震系统；全系可选 103 度麒麟电池、极氪 001 蝙蝠侠限量套装；全",
+     "source": "IT之家",
+     "zh": "2027 款极氪 001 开启预售：标配 95 度神盾金砖电池、900V 兆瓦智充，可选蝙蝠侠套件"
     },
     {
      "title": "短剧开抢电视屏",
@@ -1794,6 +1826,22 @@ window.INDUSTRY_DATA = {
      "zh": "韩国小学生因母亲强迫吃泡菜，听信 AI 建议报警举报母亲"
     },
     {
+     "title": "Martin Fowler's Take on Coding in the Age of AI Agents",
+     "link": "https://martinfowler.com/fragments/2026-12-21.html",
+     "pubDate": "Thu, 24 Dec 2026 07:52:25 +0000",
+     "summary": "Article URL: https://martinfowler.com/fragments/2026-12-21.html Comments URL: https://news.ycombinator.com/item?id=51034665 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Martin Fowler's Take on Coding in the Age of AI Agents"
+    },
+    {
+     "title": "The new programming languages are telling you what your job is now",
+     "link": "https://www.theunwindai.com/p/the-new-programming-languages-are-telling-you-what-your-job-is-now",
+     "pubDate": "Thu, 24 Dec 2026 07:52:14 +0000",
+     "summary": "Article URL: https://www.theunwindai.com/p/the-new-programming-languages-are-telling-you-what-your-job-is-now Comments URL: https://news.ycombinator.com/item?id=51034663 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "The new programming languages are telling you what your job is now"
+    },
+    {
      "title": "Claude Code之父：人类想点子的速度赶不上AI了",
      "link": "https://www.tmtpost.com/8251731.html",
      "pubDate": "Thu, 24 Dec 2026 15:50:00 +0800",
@@ -1808,14 +1856,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 投资界 ，作者：杨继云 信号。 报道/投资界PEdaily 春江水暖往往FA先知。 “最近都在推消费项目。”FA朋友向我们聊起了最新变化。此刻，正值一级市场科技赛道融资迎来不同程度的降温。 无独有偶，投资界SuperLink会上，上海某头部基金的掌门人也透露，内部在设立一只消费基金，“团队一直在跟踪研究消费，这几年消费公司都很便宜。” 言外之意，现在消费是估值洼地。 周期轮转，消费永不眠。经历上半年估值动辄“一个月涨三倍”的蒙眼狂奔，身处当下，稳定、可验证、看得见的现金流才是最珍贵的故事。依然是那个朴素的道理——坐拥14亿人口，中国消费市场永远“坡长雪厚”。 红杉中国密集",
      "source": "虎嗅",
      "zh": "FA说，最近都推消费了"
-    },
-    {
-     "title": "不法分子以发放高额养老金名义诱导下载 App 骗取钱财，人社部提醒",
-     "link": "https://www.ithome.com/1/046/944.htm",
-     "pubDate": "Thu, 24 Dec 2026 07:46:58 GMT",
-     "summary": "IT之家 12 月 24 日消息，人力资源社会保障部养老保险司、社保中心 12 月 24 日发布公告。公告称，近日接到群众举报，有不法分子冒充人社部工作人员，以发放高额养老金为名，诱导群众下载 “福万家”“颐享养老”“银龄康养” 等所谓养老 App。诈骗环节包括缴纳激活费、手续费、保证金、解冻费等，以此骗取钱财。 公告提醒，社会保障卡银行账户是参保人员领取养老金的正规途径，各级社会保险经办机构是发放基本养老金的官方渠道。 社保部门不会通过 App、微信、QQ 等方式对接发放社保待遇 ，更不会要求群众先行转账缴费。 公告请广大群众提高防范意识，如遇上述情况，立即拨打 110 报警或 96110 ",
-     "source": "IT之家",
-     "zh": "不法分子以发放高额养老金名义诱导下载 App 骗取钱财，人社部提醒"
     },
     {
      "title": "追觅缺的不是反思，是把存货变成现金",
@@ -1842,36 +1882,12 @@ window.INDUSTRY_DATA = {
      "zh": "凭借低成本、“闪电速度”的推理服务，比特小鹿拓展AI基础设施业务"
     },
     {
-     "title": "键盘鼠标“失宠”？AI 巨头集体押注语音交互",
-     "link": "https://www.ithome.com/1/046/943.htm",
-     "pubDate": "Thu, 24 Dec 2026 07:42:05 GMT",
-     "summary": "IT之家 12 月 24 日消息，CNBC 昨日（12 月 23 日）发布博文， 报道称用了几十年的键盘和鼠标，正面临 AI 语音交互的挑战。 OpenAI、Anthropic 和 Meta 等主流公司接连发布支持语音操作的 AI 产品和服务，希望抢占新兴的语音 AI 市场。 OpenAI 上周推出的 Skydive ，让用户直接开口指挥电脑。它能在不同应用之间点击、输入和切换，用户还可以实时反馈、随时调整。官方称，其速度比现有的计算机操作能力快 10 倍以上。 Anthropic 随后上线了测试版的“快速写作” ，用户可用语音在几乎任何电脑应用或网站中输入内容。Claude 语音模式同步升级",
-     "source": "IT之家",
-     "zh": "键盘鼠标“失宠”？AI 巨头集体押注语音交互"
-    },
-    {
      "title": "How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins (Wall Street Journal)",
      "link": "https://www.techmeme.com/261224/p11#a261224p11",
      "pubDate": "Thu, 24 Dec 2026 02:40:01 -0500",
      "summary": "Wall Street Journal : How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins &nbsp; &mdash;&nbsp; The tech giant's close relationship with OpenAI was at odds with the scathing portrayal of founde",
      "source": "Techmeme",
      "zh": "How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins (Wall Street Journal)"
-    },
-    {
-     "title": "Anthropic 为 Claude Code 加入跨项目通信支持，用户不用再当 AI 的“传话筒”",
-     "link": "https://www.ithome.com/1/046/942.htm",
-     "pubDate": "Thu, 24 Dec 2026 07:39:24 GMT",
-     "summary": "IT之家 12 月 24 日消息，Anthropic 今日宣布 Claude Code 新增跨项目通信功能，用户现在可以让不同 Projects（项目）中的 Claude 直接互相发送消息，查询信息、传递决策或交接任务，无需再手动切换项目、复制粘贴内容，当 AI 的“传话筒”。 根据 Claude Code 官方更新日志，Projects 现已支持项目间互发消息，该功能目前处于 Beta 测试阶段，覆盖 Claude 和 Claude Code，面向 Pro、Max 和 Ultra 订阅用户开放。 在 Claude Code 中，不同项目拥有各自独立的上下文。当用户同时推进多个项目时，如果其中",
-     "source": "IT之家",
-     "zh": "Anthropic 为 Claude Code 加入跨项目通信支持，用户不用再当 AI 的“传话筒”"
-    },
-    {
-     "title": "华为 nova 17 View 现身官网：红黑白三色，提供 12GB+512GB 版本可选",
-     "link": "https://www.ithome.com/1/046/940.htm",
-     "pubDate": "Thu, 24 Dec 2026 07:35:48 GMT",
-     "summary": "IT之家 12 月 24 日消息，华为 nova 17 View 已于今日 12:08 开启预订。这也是华为旗下第三款阔直板手机。 IT之家注意到，目前这款新机已现身官网，披露了部分配置信息。页面显示，其将提供红、黑、白三色。其中，白色命名为零度白（其他配色暂不可选择）。 nova 17 View 还会提供 12GB+512GB 版本 （其他规格暂未显示）。 华为 nova 17 View 官图如下： 消息称华为 nova 17 系列有“三杯”：标准版和超能版搭载麒麟 9010S 处理器， 而 nova 17 View 阔直板手机疑似会首发麒麟 9015S 处理器 ，并有望采用三摄 + 长焦方",
-     "source": "IT之家",
-     "zh": "华为 nova 17 View 现身官网：红黑白三色，提供 12GB+512GB 版本可选"
     },
     {
      "title": "德国包装法注册号未下来，货被卡在清关和回款环节怎么办？",
@@ -1933,25 +1949,9 @@ window.INDUSTRY_DATA = {
      "title": "Derek Lowe: A Clinical Trial Nightmare",
      "link": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
      "pubDate": "Thu, 24 Dec 2026 07:18:00 +0000",
-     "summary": "Article URL: https://www.science.org/content/blog-post/clinical-trial-nightmare Comments URL: https://news.ycombinator.com/item?id=51034426 Points: 4 # Comments: 2",
+     "summary": "Article URL: https://www.science.org/content/blog-post/clinical-trial-nightmare Comments URL: https://news.ycombinator.com/item?id=51034426 Points: 6 # Comments: 2",
      "source": "Hacker News",
      "zh": "Derek Lowe: A Clinical Trial Nightmare"
-    },
-    {
-     "title": "同一套素材在越南COD拒收率比泰国高8个点，是素材本地化没做对吗？",
-     "link": "https://www.baijing.cn/question/639644",
-     "pubDate": "Thu, 24 Dec 2026 07:11:13 +0000",
-     "summary": "同一套短视频素材，在泰国COD签收率能到85%，投到越南只有77%，拒收率高出8个点。我们做的是家居收纳，起量阶段，月投约5万美元，用TikTok和Facebook投放，越南站素材只把字幕换成越南语，人物和场景仍是泰国实拍。试过加长开箱镜头、把价格字幕前置，效果不明显。卡在不确定问题出在人物与家居场景的本地接受度，还是COD话术表达。想判断越南素材该优先换本地演员和家居环境，还是先改口播与字幕结构？",
-     "source": "白鲸出海",
-     "zh": "同一套素材在越南COD拒收率比泰国高8个点，是素材本地化没做对吗？"
-    },
-    {
-     "title": "泰坦星发现甲亚胺",
-     "link": "https://www.solidot.org/story?sid=86243",
-     "pubDate": "Thu, 24 Dec 2026 15:10:46 +0800",
-     "summary": "泰坦星是土星最大的卫星，以有浓厚大气层著称，因此被怀疑可能有生命。加州理工学院研究团队报告在其大气中探测到一种与生命起源密切相关的有机分子——甲亚胺。这种有机分子是合成氨基酸和核酸碱基的重要前体。研究表明，即使没有生命参与，泰坦上的化学反应也可能自然生成生命必需的有机物。这一发现为研究地球早期生命起源的化学过程、评估泰坦星的宜居性提供了新线索。研究团队利用位于智利阿塔卡马沙漠的阿塔卡马大型毫米波/亚毫米波阵列（ALMA），对泰坦星大气开展光谱观测。不同分子在不同转动能级之间跃迁时会发出具有特定频率的电磁波，如同各自独有的“指纹”。研究团队据此确认了甲亚胺的存在，其在大气中的含量仅为十亿分之零点",
-     "source": "Solidot",
-     "zh": "泰坦星发现甲亚胺"
     }
    ]
   },
@@ -1961,6 +1961,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Samsung Galaxy S23 FE finally gets One UI 9 beta",
+     "link": "https://www.gsmarena.com/samsung_galaxy_s23_fe_android_17_one_ui_9_beta-news-76047.php",
+     "pubDate": "Thu, 24 Dec 2026 09:22:02 +0100",
+     "summary": "Samsung rolled out the stable One UI 9 update for the Galaxy S23 series in October, but it wasn't clear when it would release the update for the Galaxy S23 FE, since it wasn't even part of the beta program. While we still don't know when exactly the Galaxy S23 FE will receive the One UI 9 stable upd",
+     "source": "GSMArena",
+     "zh": "Samsung Galaxy S23 FE finally gets One UI 9 beta"
+    },
     {
      "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
      "link": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
@@ -2048,14 +2056,6 @@ window.INDUSTRY_DATA = {
      "summary": "OpenAI has announced that its ChatGPT app and Codex tools will drop official support for Intel-based Macs next month. Here are the details. more…",
      "source": "9to5Mac",
      "zh": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month"
-    },
-    {
-     "title": "iPhone Duo 2 to get a redesigned camera island",
-     "link": "https://www.gsmarena.com/iphone_duo_2_to_get_a_redesigned_camera_island-news-76043.php",
-     "pubDate": "Wed, 23 Dec 2026 23:17:02 +0100",
-     "summary": "Apple launched its first folding smartphone this year, the iPhone Duo, and the company is rumored to be already working on its successor which we'll call the iPhone Duo 2 for simplicity. Today, a tipster on Weibo is claiming that the upcoming device will sport a redesigned camera island compared to ",
-     "source": "GSMArena",
-     "zh": "iPhone Duo 2 to get a redesigned camera island"
     },
     {
      "title": "Here’s every Emmy, Grammy, Oscar, and Tony Apple TV won in 2026",
@@ -2210,6 +2210,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "植田和男：AI是判断后续加息时机与步伐的重要因素，短期推高通胀、中长期或压低通胀",
+     "link": "https://wallstreetcn.com/articles/3788834",
+     "pubDate": "Thu, 24 Dec 2026 16:26:57 +0800",
+     "summary": "日本央行行长植田和男明确表示， 全球人工智能（AI）的发展已成为决定后续加息时机与节奏的关键因素 ，央行的基本立场依然是根据经济、物价和金融状况来推进利率正常化。 据媒体12月24日报道，在年内最后一次预定演讲中，植田和男指出， 短期内全球AI相关需求的激增正在带动日本出口和资本投资扩张 ，并通过半导体等耐用商品价格的上涨， 对日本物价构成了实质性的上行压力 。 他同时强调， 中长期来看，AI技术可能提升经济的供给能力和潜在增长率，进而压低通胀 ，并对劳动力市场及金融体系产生深远影响。这一表态表明，技术变革正在显著增加货币政策路径的复杂性。 尽管植田和男重申了AI对政策制定的重要性，但 他并未",
+     "source": "华尔街见闻",
+     "zh": "植田和男：AI是判断后续加息时机与步伐的重要因素，短期推高通胀、中长期或压低通胀"
+    },
+    {
+     "title": "AMTD Digital announces 1-for-200 reverse ADS split effective Jan. 12, 2027",
+     "link": "https://seekingalpha.com/news/4686541-amtd-digital-announces-1-for-200-reverse-ads-split-effective-jan-12-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 03:26:07 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "AMTD Digital announces 1-for-200 reverse ADS split effective Jan. 12, 2027"
+    },
+    {
+     "title": "A股三大指数缩量收涨，科创50尾盘拉升涨超1%，物理AI爆发，恒指、恒科指齐涨，AI大模型股反弹",
+     "link": "https://wallstreetcn.com/articles/3788808",
+     "pubDate": "Thu, 24 Dec 2026 16:25:49 +0800",
+     "summary": "12月24日，A股全天震荡上涨，午后三大股指小幅上涨，物理AI、人形机器人、网络安全爆发，个股掀起涨停潮，宇树科技、上纬新材等显著拉升。尾盘科创50拉升，收涨超1%，算力硬件局部回暖，光模块、电路板、光通信等概念股活跃。农业、零售、制药等板块调整。光模块龙头股中际旭创、天孚通信、新易盛走势分化，中际旭创高开超3%，收盘涨0.5%。中际旭创23日召开电话会议，明确表示未见客户砍单，在手订单充裕，2027年实际出货量预期继续较快增长。 据 中国基金报 ，值得注意的是，尽管盘中成交低迷，但大资金不断出手买入，多只宽基ETF放量。其中，科创50ETF易方达，大资金盘中起码出手了四次，拉升了四次。中证1",
+     "source": "华尔街见闻",
+     "zh": "A股三大指数缩量收涨，科创50尾盘拉升涨超1%，物理AI爆发，恒指、恒科指齐涨，AI大模型股反弹"
+    },
+    {
+     "title": "Figure亮出全球最大机器人训练厂：400台人形机器人24小时干家务，经验实时共享",
+     "link": "https://wallstreetcn.com/articles/3788827",
+     "pubDate": "Thu, 24 Dec 2026 16:25:49 +0800",
+     "summary": "Figure把400台Figure 03人形机器人放进同一栋建筑，让它们在同一套洗碗工位上全自主运行。每五分钟，整个车队把这一轮的成功与失败上传，公司据此微调其最大模型，再把更新后的控制策略回传全部400台机器人。 这家公司称，该设施名为The Loop，是同类中规模最大的真实世界强化学习研究设施。 Figure创始人兼首席执行官Brett Adcock在X上表示，数据上传、模型训练与空中下载更新合计约需五分钟，这也是设施名称的由来。 他说，要造出真正的通用人形机器人，机器人需要像孩子一样，通过与物理世界互动、不断试错来学习。公司称，凭借数百台机器人处于相似物理条件这一前提，The Loop可",
+     "source": "华尔街见闻",
+     "zh": "Figure亮出全球最大机器人训练厂：400台人形机器人24小时干家务，经验实时共享"
+    },
+    {
+     "title": "Lockheed Martin’s Sikorsky wins $43.1M Navy order for CH-53K helicopter support",
+     "link": "https://seekingalpha.com/news/4686540-lockheed-martin-s-sikorsky-wins-43_1m-navy-order-for-chminus-53k-helicopter-support?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 03:22:14 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Lockheed Martin’s Sikorsky wins $43.1M Navy order for CH-53K helicopter support"
+    },
+    {
+     "title": "RTX’s Pratt & Whitney wins $13.8M Air Force order for F-15, F-16 turbine blades",
+     "link": "https://seekingalpha.com/news/4686533-rtxs-pratt-whitney-wins-138m-air-force-order-for-f-15-f-16-turbine-blades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 03:19:47 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "RTX’s Pratt & Whitney wins $13.8M Air Force order for F-15, F-16 turbine blades"
+    },
+    {
+     "title": "全球市场2027年还有最后一场狂欢，2028年便是万丈悬崖？",
+     "link": "https://wallstreetcn.com/articles/3788830",
+     "pubDate": "Thu, 24 Dec 2026 16:18:02 +0800",
+     "summary": "当华尔街还在为2027年究竟是“软着陆”还是“增长失速”争论不休时，宏观研究机构TS Lombard抛出了一个极具冲击力的剧本：全球风险资产有望在2027年迎来“最后一场狂欢”，随后在2028年初直面万丈悬崖。该机构首席经济学家Freya Beamish团队在最新年度展望中警告， 美国劳动力短缺周期与全球AI繁荣—萧条周期正加速冲向迎面相撞的临界点——2027年的经济越是火热，越是在为2028年的硬着陆蓄力。 引爆这场“先狂欢、后崩盘”大戏的核心导火索，是美联储远超市场预期的紧缩路径。 TS Lombard预计，移民锐减引发的用工荒将推动2027年美国GDP年均增速加快至2.8%、失业率降至3",
+     "source": "华尔街见闻",
+     "zh": "全球市场2027年还有最后一场狂欢，2028年便是万丈悬崖？"
+    },
+    {
      "title": "Microchip Technology awarded up to $95.2M U.S. Naval Observatory contract",
      "link": "https://seekingalpha.com/news/4686531-microchip-technology-awarded-up-to-952m-us-naval-observatory-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 24 Dec 2026 03:14:24 -0500",
@@ -2314,14 +2370,6 @@ window.INDUSTRY_DATA = {
      "zh": "陈春花：从连接走向组织外共生"
     },
     {
-     "title": "China accuses U.S. of abusing trade remedies and export controls in 2026 WTO report",
-     "link": "https://seekingalpha.com/news/4686520-china-accuses-us-of-abusing-trade-remedies-and-export-controls-in-2026-wto-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 02:39:45 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "China accuses U.S. of abusing trade remedies and export controls in 2026 WTO report"
-    },
-    {
      "title": "上交所年报预约披露时间出炉 璞源材料拔得头筹",
      "link": "https://finance.eastmoney.com/news/1345,202612243963332438.html",
      "pubDate": "Thu, 24 Dec 2026 15:33:10 +0800",
@@ -2354,28 +2402,12 @@ window.INDUSTRY_DATA = {
      "zh": "噢麦力中国换局"
     },
     {
-     "title": "Waton Financial files to sell up to 10M units at $0.55 per share",
-     "link": "https://seekingalpha.com/news/4686536-waton-financial-files-to-sell-up-to-10m-units-at-0_55-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 02:16:15 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Waton Financial files to sell up to 10M units at $0.55 per share"
-    },
-    {
      "title": "小米7.79亿港元“抄底”中创新航，锁定核心电池供应商",
      "link": "https://wallstreetcn.com/articles/3788829",
      "pubDate": "Thu, 24 Dec 2026 15:15:40 +0800",
      "summary": "小米集团以约 7.79亿港元 入股中创新航，持股比例约4%。此举将双方关系从战略合作协议推进至股权绑定层面，市场视之为小米锁定核心电池供应商的实质性举动。 根据中创新航12月24日披露的公告，公司已于12月23日与认购人Green Better Limited签订认购协议， 拟发行73,845,900股H股，认购价为每股10.55港元 。Green Better Limited为小米集团的全资子公司。交易完成后，小米合计耗资约7.79亿港元。 截至24日收盘， 中创新航股价涨0.66% ，总市值约188亿港元； 小米集团股价同步涨超2% 。。值得关注的是，中创新航股价较年内高点已跌逾70%。1",
      "source": "华尔街见闻",
      "zh": "小米7.79亿港元“抄底”中创新航，锁定核心电池供应商"
-    },
-    {
-     "title": "L3Harris unit wins $49.3M Navy contract modification for undersea warfare training ranges",
-     "link": "https://seekingalpha.com/news/4686532-l3harris-unit-wins-493m-navy-contract-modification-for-undersea-warfare-training-ranges?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 02:15:04 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "L3Harris unit wins $49.3M Navy contract modification for undersea warfare training ranges"
     },
     {
      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
@@ -2402,22 +2434,6 @@ window.INDUSTRY_DATA = {
      "zh": "The controversial Rosebank oil field in Britain highlights a global energy tension"
     },
     {
-     "title": "暴涨300%后，存储芯片将迎大跌？高盛：AI推高的通胀将在2028年转为“通缩”",
-     "link": "https://wallstreetcn.com/articles/3788823",
-     "pubDate": "Thu, 24 Dec 2026 14:07:28 +0800",
-     "summary": "AI数据中心的爆发式需求在今年将存储芯片价格推高约300%，并持续向消费电子终端传导，引发美联储对通胀粘性的高度关注 。高盛经济学家David Mericle在12月22日的研报中指出， 受存储成本飙升推动，预计到2027年底电脑和智能手机价格仍将分别上涨10%和5%；但随着新增产能集中释放，存储芯片有望在2028年迎来周期性下跌，进而使AI对美国通胀的影响由推升逆转为轻微的“通缩”拖累 。 存储芯片是决定AI通胀走向及消费电子调价的最核心推手。高盛及市场一致预期显示，由于今年暴涨大幅抬升了存储在整机中的成本占比， 2027年终端硬件涨势回落将相对温和，存储价格涨幅（按第四季度同比口径，下同）",
-     "source": "华尔街见闻",
-     "zh": "暴涨300%后，存储芯片将迎大跌？高盛：AI推高的通胀将在2028年转为“通缩”"
-    },
-    {
-     "title": "小米加码中创新航，雷军握紧电池主动权",
-     "link": "https://wallstreetcn.com/articles/3788824",
-     "pubDate": "Thu, 24 Dec 2026 14:04:55 +0800",
-     "summary": "12月24日早间，中创新航（03931.HK）公告称，公司拟向小米集团全资子公司Green Better Limited配发7384.59万股新H股，占扩大后总股本约4.00%。小米拟出资约7.79亿港元（约合人民币6.66亿元）。算上湖北小米长江产业基金此前持股，若交易完成，小米系合计持股将由1.78%升至5.71%。 本次认购价每股10.55港元，与12月23日收盘价持平，小米同时自愿锁仓12个月。对照中创新航2022年10月38港元的IPO发行价，这一价格已跌去超七成。 这是近两个月内，小米集团创始人、董事长兼CEO雷军第二次重金加码动力电池。 11月27日，欣旺达公告小米科技全资子公司",
-     "source": "华尔街见闻",
-     "zh": "小米加码中创新航，雷军握紧电池主动权"
-    },
-    {
      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
      "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
      "pubDate": "Thu, 24 Dec 2026 06:00:02 GMT",
@@ -2432,22 +2448,6 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX’s $1.8tn IPO: can Musk deliver?",
      "source": "Financial Times",
      "zh": "The SpaceX moonshot | FT Film"
-    },
-    {
-     "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
-     "link": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
-     "pubDate": "Thu, 24 Dec 2026 05:00:18 GMT",
-     "summary": "Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’",
-     "source": "Financial Times",
-     "zh": "Wall Street buybacks hit record $1.2tn despite AI spending boom"
-    },
-    {
-     "title": "Trump family crypto ventures hard hit in digital assets slump",
-     "link": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
-     "pubDate": "Thu, 24 Dec 2026 05:00:18 GMT",
-     "summary": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
-     "source": "Financial Times",
-     "zh": "Trump family crypto ventures hard hit in digital assets slump"
     }
    ]
   },

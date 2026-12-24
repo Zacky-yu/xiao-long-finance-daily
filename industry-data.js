@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/25 05:12:04",
+ "generated_at": "2026/12/25 05:32:11",
  "recent_days": 7,
  "industries": [
   {
@@ -1706,10 +1706,18 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "消费股拥抱科技：1+1>2，还是1+1<N？",
+     "link": "https://www.huxiu.com/article/4916771.html?f=rss",
+     "pubDate": "Fri, 25 Dec 2026 05:21:03 +0800",
+     "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 速览：消费股集体冲进AI，方向没悬念，姿势才是胜负手。差别不在决心，而在三件事：用谁的钱、押在哪一层、能不能把技术灌回主业——它决定了这是1+1>2的协同增值，还是滑向1+1 方向没悬念，姿势定成败 消费股这两年很焦虑：账面不缺钱，主业却难增长，调味品、保健品、白酒流通、户外服饰、果汁、百货、家电几乎全是存量博弈。于是集体把目光投向AI。 同样是“拥抱科技”，一家户外装备公司花五年并购五家芯片公司，把自研芯片塞进1.8公斤的智能外骨骼；一家白酒流通公司的新子公司，却签下相当于账面现金七成以上的“计算机部件”采购合同。一个把技术缝进产品，一个",
+     "source": "虎嗅",
+     "zh": "消费股拥抱科技：1+1>2，还是1+1<N？"
+    },
+    {
      "title": "Roc is sans-io",
      "link": "https://arjunbajaj.com/roc-is-sans-io/",
      "pubDate": "Thu, 24 Dec 2026 20:40:16 +0000",
-     "summary": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 22 # Comments: 6",
      "source": "Hacker News",
      "zh": "Roc is sans-io"
     },
@@ -1725,7 +1733,7 @@ window.INDUSTRY_DATA = {
      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
      "link": "https://github.com/openai/codex/issues/70477",
      "pubDate": "Thu, 24 Dec 2026 20:02:13 +0000",
-     "summary": "Article URL: https://github.com/openai/codex/issues/70477 Comments URL: https://news.ycombinator.com/item?id=51042083 Points: 68 # Comments: 25",
+     "summary": "Article URL: https://github.com/openai/codex/issues/70477 Comments URL: https://news.ycombinator.com/item?id=51042083 Points: 158 # Comments: 43",
      "source": "Hacker News",
      "zh": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
     },
@@ -1736,6 +1744,14 @@ window.INDUSTRY_DATA = {
      "summary": "Benjamin Oreskes / New York Times : Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US &nbsp; &mdash;&nbsp; The law is one of the strictest in the country regulating the construction of data ",
      "source": "Techmeme",
      "zh": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes/New York Times)"
+    },
+    {
+     "title": "Backdoor in upstream anacron since Dec 2025",
+     "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+     "pubDate": "Thu, 24 Dec 2026 19:48:05 +0000",
+     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 24 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Backdoor in upstream anacron since Dec 2025"
     },
     {
      "title": "The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via \"Cyber Effects as a Service\" (Dustin Volz/New York Times)",
@@ -1757,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "An Ode to Header Files",
      "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
      "pubDate": "Thu, 24 Dec 2026 18:33:57 +0000",
-     "summary": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 65 # Comments: 42",
+     "summary": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 69 # Comments: 48",
      "source": "Hacker News",
      "zh": "An Ode to Header Files"
     },
@@ -1773,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
      "link": "https://github.com/margelo/nitro-ui",
      "pubDate": "Thu, 24 Dec 2026 18:29:22 +0000",
-     "summary": "Article URL: https://github.com/margelo/nitro-ui Comments URL: https://news.ycombinator.com/item?id=51041036 Points: 24 # Comments: 16",
+     "summary": "Article URL: https://github.com/margelo/nitro-ui Comments URL: https://news.ycombinator.com/item?id=51041036 Points: 29 # Comments: 17",
      "source": "Hacker News",
      "zh": "NitroUI builds native iOS and Android apps with React and TypeScript"
     },
@@ -1789,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
      "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
      "pubDate": "Thu, 24 Dec 2026 17:05:01 +0000",
-     "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 122 # Comments: 50",
+     "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 133 # Comments: 53",
      "source": "Hacker News",
      "zh": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets"
     },
@@ -1874,28 +1890,12 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)"
     },
     {
-     "title": "过个圣诞节，没什么大不了",
-     "link": "https://www.huxiu.com/article/4916755.html?f=rss",
-     "pubDate": "Fri, 25 Dec 2026 00:07:26 +0800",
-     "summary": "本文来自微信公众号： 元淦恭说 ，作者：元淦恭 刚刚回家的时候，门口的挂钩上照例挂了一个物业送的“平安果”。 一年到头交那么多物业费，物业总还是要给业主提供点情绪价值。其实大多数人也不会反感物业这种做法，一个苹果不值钱，但“平安”这个谐音的好意头，哪个人不喜欢呢？ 中国人过平安夜，过圣诞节，其实就是这样。许多人知道这个节日，也“过”这个节日，但一点都不在乎这个节日背后是不是宗教渗透，文化入侵。当上个世纪上半叶，中国人开始流行在平安夜送苹果的时候，这个节日就已经开始“中国化”了。 如果从全球眼光来看，“中国化”从某种程度上说就是“世俗化”。大部分中国的节日，不管是怎样的源头，最终都外化成欢乐的聚",
-     "source": "虎嗅",
-     "zh": "过个圣诞节，没什么大不了"
-    },
-    {
      "title": "Epic 圣诞喜加一：原价 165 元《星之海：日落版》游戏免费领",
      "link": "https://www.ithome.com/1/047/238.htm",
      "pubDate": "Thu, 24 Dec 2026 16:05:17 GMT",
      "summary": "IT之家 12 月 25 日消息，Epic 官方宣布，2026 年圣诞夜神秘免费游戏为 《星之海：日落版》（Sea of Stars: Sunset Edition） 。 玩家可在 12 月 26 日 00:00 前领取。这也是 Epic 圣诞假期 16 连送的第九款游戏。 该作于 2026 年 6 月发售，Steam 原价 165 元，目前处于史低 82.5 元促销中，是《星海》的最终版本。相较 2023 年原版，日落版新增电影化开场、扩展剧情和玩法调整。 游戏采用手绘像素美术，环境带动态光照。战斗为回合制，需把握按键时机并执行连招；地图移动不采用固定网格，可跳跃、游泳和翻越地形，遇敌非随机",
      "source": "IT之家",
      "zh": "Epic 圣诞喜加一：原价 165 元《星之海：日落版》游戏免费领"
-    },
-    {
-     "title": "Tell HN: Merry Christmas",
-     "link": "https://news.ycombinator.com/item?id=51039205",
-     "pubDate": "Thu, 24 Dec 2026 15:58:26 +0000",
-     "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eigh",
-     "source": "Hacker News",
-     "zh": "Tell HN: Merry Christmas"
     },
     {
      "title": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路",
@@ -2202,6 +2202,70 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
+     "link": "https://finance.eastmoney.com/news/1351,202612253963716033.html",
+     "pubDate": "Fri, 25 Dec 2026 05:25:04 +0800",
+     "summary": "美国总统特朗普24日表示，美国将评估是否对古巴采取军事行动，并在未来几周内作出决定。 特朗普在接受美国全国广播公司电话采访时作出上述表态。被问及美国军事介入古巴的可能性时，特朗普说，“我们目前还不清楚，但在接下来的几周内我们会弄清楚的”。他还说，古巴问题在日程安排上“还有点早”，暗示军事行动并非迫在眉睫。 据美国媒体22日披露，美国政府正加紧策划对古巴实施军事打击或秘密袭击。美军南方司令部发言人21日说，美军在加勒比海地区举行了一系列海上与两栖演习，地点包括位于古巴关塔那摩的美国海军基地附近。 美国长期对古巴实施经济、金融封锁和贸易禁运。今年，美国对委内瑞拉、伊朗相继发起军事行动后，特朗普多次",
+     "source": "东方财富股票",
+     "zh": "特朗普称将在几周内决定是否对古巴采取军事行动"
+    },
+    {
+     "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+     "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+     "pubDate": "Thu, 24 Dec 2026 21:23:37 GMT",
+     "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+     "source": "CNBC",
+     "zh": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says"
+    },
+    {
+     "title": "美国联邦航空管理局将调查达美航空868号航班事件",
+     "link": "https://stock.eastmoney.com/news/1611,202612253963715281.html",
+     "pubDate": "Fri, 25 Dec 2026 05:16:10 +0800",
+     "summary": "美国联邦航空管理局将调查 达美航空 868号航班事件。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国联邦航空管理局将调查达美航空868号航班事件"
+    },
+    {
+     "title": "富时A50期指连续夜盘收跌0.02%，报12687点",
+     "link": "https://finance.eastmoney.com/news/1351,202612253963715896.html",
+     "pubDate": "Fri, 25 Dec 2026 05:15:32 +0800",
+     "summary": "富时A50期指连续夜盘收跌0.02%，报12687点。 （文章来源： 东方财富 (国际)快讯）",
+     "source": "东方财富股票",
+     "zh": "富时A50期指连续夜盘收跌0.02%，报12687点"
+    },
+    {
+     "title": "据伊朗媒体Fars News：伊朗革命卫队称，2艘隐匿行踪在霍尔木兹海峡东部航行的违规油轮因触雷起火",
+     "link": "https://finance.eastmoney.com/news/1351,202612253963715175.html",
+     "pubDate": "Fri, 25 Dec 2026 05:15:10 +0800",
+     "summary": "据伊朗媒体Fars News：伊朗革命卫队称，数小时前，2艘隐匿行踪在霍尔木兹海峡东部航行的违规油轮因触雷起火。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "据伊朗媒体Fars News：伊朗革命卫队称，2艘隐匿行踪在霍尔木兹海峡东部航行的违规油轮因触雷起火"
+    },
+    {
+     "title": "伊朗方面消息：军方称数小时前，两艘隐匿行踪、在霍尔木兹海峡东部航行的违规油轮撞上水雷后起火",
+     "link": "https://finance.eastmoney.com/news/1351,202612253963715322.html",
+     "pubDate": "Fri, 25 Dec 2026 05:15:09 +0800",
+     "summary": "伊朗方面消息：军方称数小时前，两艘隐匿行踪、在霍尔木兹海峡东部航行的违规油轮撞上水雷后起火。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "伊朗方面消息：军方称数小时前，两艘隐匿行踪、在霍尔木兹海峡东部航行的违规油轮撞上水雷后起火"
+    },
+    {
+     "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+     "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 21:15:00 GMT",
+     "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+     "source": "MarketWatch",
+     "zh": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
+    },
+    {
+     "title": "Anthropic rally helps lift Nasdaq 1.2% during Christmas week",
+     "link": "https://seekingalpha.com/news/4686690-anthropic-rally-helps-lift-nasdaq-12-during-christmas-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 16:05:38 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Anthropic rally helps lift Nasdaq 1.2% during Christmas week"
+    },
+    {
      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
      "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
      "pubDate": "Thu, 24 Dec 2026 21:03:00 GMT",
@@ -2218,14 +2282,6 @@ window.INDUSTRY_DATA = {
      "zh": "Is the stock market open on Christmas? Will the post office deliver mail?"
     },
     {
-     "title": "也门胡塞武装：过去24小时内，防空部队击落12架沙特敌军无人机",
-     "link": "https://finance.eastmoney.com/news/1351,202612253963713755.html",
-     "pubDate": "Fri, 25 Dec 2026 04:59:08 +0800",
-     "summary": "也门胡塞武装：过去24小时内，防空部队击落12架沙特敌军 无人机 。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "也门胡塞武装：过去24小时内，防空部队击落12架沙特敌军无人机"
-    },
-    {
      "title": "无视芯片股承压，标普连续两周上涨，Anthropic一度涨近6%，稀土股由跌转涨",
      "link": "https://wallstreetcn.com/articles/3788839",
      "pubDate": "Fri, 25 Dec 2026 04:54:51 +0800",
@@ -2234,52 +2290,12 @@ window.INDUSTRY_DATA = {
      "zh": "无视芯片股承压，标普连续两周上涨，Anthropic一度涨近6%，稀土股由跌转涨"
     },
     {
-     "title": "美国国防部发布《2026年网络战略》，加码进攻性网络行动",
-     "link": "https://finance.eastmoney.com/news/1351,202612253963713660.html",
-     "pubDate": "Fri, 25 Dec 2026 04:51:07 +0800",
-     "summary": "据 纽约时报 报道，美国国防部计划进一步扩大私营军事承包商在网络攻击行动中的参与程度。这是特朗普政府整体战略的一部分，旨在更加积极地将数字武器作为战争、外交及威慑网络犯罪的工具。美国现任及前任官员表示，五角大楼周四发布的《2026年网络战略》文件提出了这一新方针。与过去历届政府更加重视网络防御不同，新战略将重点转向进攻性网络行动，标志着美国网络军事政策发生重大转变。五角大楼正逐步推动 人工智能 更深入地融入日常工作和军事作战，包括网络空间行动。美国国防部已投入数十亿美元，利用AI开发能够减少人工控制的武器，并对网络系统乃至核武器相关代码进行测试，以确保其不会被对手的AI系统破解。 （文章来源：",
-     "source": "东方财富股票",
-     "zh": "美国国防部发布《2026年网络战略》，加码进攻性网络行动"
-    },
-    {
-     "title": "圣诞节前拉美货币涨跌互现，古巴局势紧张",
-     "link": "https://finance.eastmoney.com/news/1351,202612253963713411.html",
-     "pubDate": "Fri, 25 Dec 2026 04:48:09 +0800",
-     "summary": "周四，随着市场在圣诞节假期前逐渐收尾，拉美多数货币涨跌不一，而古巴则因美国可能对该岛采取军事行动的可能性而处于高度紧张状态。MSCI拉丁美洲货币指数涨0.2%，而相应的区域股指涨0.3%。两者均有望连续第二周上涨。墨西哥比索兑美元涨0.3%，而当地股市基本持平。巴西雷亚尔兑美元汇率基本持平。圣保罗证券交易所因圣诞节休市。2026年迄今，拉丁美洲市场经历了动荡的一年，既要应对美国的关税威胁，又要应对伊朗战争带来的通胀压力。智利比索持平，而IPSA指数涨0.2%。该货币有望成为2026年拉美货币中表现最差的货币。哥伦比亚比索兑美元汇率上涨0.6%，该国股市涨1%。墨西哥、智利和秘鲁的股市在圣诞假期",
-     "source": "东方财富股票",
-     "zh": "圣诞节前拉美货币涨跌互现，古巴局势紧张"
-    },
-    {
-     "title": "挪威天然气运输管理公司：12月24日至12月26日，NJORD气田发生计划外停产，减产880万立方米/天",
-     "link": "https://finance.eastmoney.com/news/1351,202612253963713539.html",
-     "pubDate": "Fri, 25 Dec 2026 04:48:06 +0800",
-     "summary": "挪威 天然气 运输管理公司（GASSCO）：12月24日至12月26日，NJORD气田发生计划外停产，减产880万立方米/天。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "挪威天然气运输管理公司：12月24日至12月26日，NJORD气田发生计划外停产，减产880万立方米/天"
-    },
-    {
-     "title": "特朗普发文针对美国企业白领岗位外包，下令评估限制手段",
-     "link": "https://finance.eastmoney.com/news/1351,202612253963713387.html",
-     "pubDate": "Fri, 25 Dec 2026 04:44:58 +0800",
-     "summary": "特朗普将矛头对准把白领岗位离岸外包的美国雇主。特朗普发布备忘录，指示政府厘清自身权限范围，以劝阻、阻止包括联邦承包商及其分包商在内的企业向外转移白领岗位。在这份周四发布的备忘录中，特朗普称，美国本土企业越来越多地把高技能、高薪岗位转移海外，利用海外廉价劳动力。备忘录写道，岗位外流最初主要集中在呼叫中心和常规信息技术服务，现已扩大到会计、财务、工程等整套核心业务部门。特朗普要求政府与劳工部协商，在 45 天内提交一份经济评估报告，分析美国白领岗位通过第三方承包商或海外子公司外包带来的影响，同时列明受冲击最严重的行业与岗位。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "特朗普发文针对美国企业白领岗位外包，下令评估限制手段"
-    },
-    {
      "title": "Revolution to roll out Rasonque rapidly under deal with French government",
      "link": "https://seekingalpha.com/news/4686689-revolution-roll-out-rasonque-rapidly-under-deal-french-government?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 24 Dec 2026 15:43:26 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Revolution to roll out Rasonque rapidly under deal with French government"
-    },
-    {
-     "title": "伊朗军队公布了一批新型且成本效益较高的FPV无人机，这些无人机能够实施精确打击",
-     "link": "https://finance.eastmoney.com/news/1351,202612253963713193.html",
-     "pubDate": "Fri, 25 Dec 2026 04:40:21 +0800",
-     "summary": "伊朗军队公布了一批新型且成本效益较高的FPV 无人机 ，这些 无人机 能够实施精确打击。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "伊朗军队公布了一批新型且成本效益较高的FPV无人机，这些无人机能够实施精确打击"
     },
     {
      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
@@ -2330,28 +2346,12 @@ window.INDUSTRY_DATA = {
      "zh": "Northcliff Resources announces C$10.3M private placement financing"
     },
     {
-     "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-     "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-     "pubDate": "Thu, 24 Dec 2026 19:08:00 GMT",
-     "summary": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
-     "source": "MarketWatch",
-     "zh": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit"
-    },
-    {
      "title": "Xanadu Quantum Technologies advances 13%, bouncing back from recent slide",
      "link": "https://seekingalpha.com/news/4686682-xanadu-quantum-technologies-advances-13-bouncing-back-from-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 24 Dec 2026 14:01:20 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Xanadu Quantum Technologies advances 13%, bouncing back from recent slide"
-    },
-    {
-     "title": "Bitdeer Technologies Group climbs 11% as volatile trading continues",
-     "link": "https://seekingalpha.com/news/4686679-bitdeer-technologies-group-climbs-11-as-volatile-trading-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 13:41:57 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Bitdeer Technologies Group climbs 11% as volatile trading continues"
     },
     {
      "title": "KPMG global bosses approve bailout of scandal-hit Australia business",

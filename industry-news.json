@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/25 00:39:33",
+ "generated_at": "2026/12/25 00:52:12",
  "recent_days": 7,
  "industries": [
   {
@@ -1681,12 +1681,12 @@
      "zh": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks"
     },
     {
-     "title": "Healthcare Sector Gets New AI-Focused Playbooks",
+     "title": "Healthcare Gets New AI-Focused Playbooks",
      "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
      "pubDate": "Wed, 23 Dec 2026 18:49:38 GMT",
      "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
      "source": "Dark Reading",
-     "zh": "Healthcare Sector Gets New AI-Focused Playbooks"
+     "zh": "Healthcare Gets New AI-Focused Playbooks"
     },
     {
      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
@@ -1721,12 +1721,28 @@
    "total": 18,
    "items": [
     {
+     "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+     "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+     "pubDate": "Thu, 24 Dec 2026 16:38:02 +0000",
+     "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+     "source": "TechCrunch",
+     "zh": "Maven Pet tracks your dog’s vitals so you can chew them over with AI"
+    },
+    {
      "title": "假如我有个给马斯克做零件的朋友",
      "link": "https://www.huxiu.com/article/4916762.html?f=rss",
      "pubDate": "Fri, 25 Dec 2026 00:32:19 +0800",
      "summary": "本文来自微信公众号： 奋进的肚腩 ，作者：肚腩哥 假如我有个给SpaceX做火箭零件的朋友，12月23日早上，我一定约他出来吃碗面。 面还没上来，先把手机往他面前一推。 “老马又把火箭接住了。这回上下两截全接住了。” “唉。” “你叹什么气啊？他现在一年往天上打一百多回，你们家生意好得不得了吧？” “跟你说句心里话，有时候我还真盼着他那火箭炸了。” “为啥？” “去年卖给他的东西，他今年还在用。你让我今年卖他什么？” 这位朋友是我编的。 我自己看完视频，挺震撼的，马斯克真牛逼。 北京时间12月22日清早，得州海边那双大筷子先夹住了星舰下面的助推器。趁着上面那艘飞船还在绕地球转，地面的人赶紧把助",
      "source": "虎嗅",
      "zh": "假如我有个给马斯克做零件的朋友"
+    },
+    {
+     "title": "SpaceX employee died after pressured to work 80 hrs/wk, denied medical leave",
+     "link": "https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169",
+     "pubDate": "Thu, 24 Dec 2026 16:31:38 +0000",
+     "summary": "Article URL: https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169 Comments URL: https://news.ycombinator.com/item?id=51039616 Points: 37 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "SpaceX employee died after pressured to work 80 hrs/wk, denied medical leave"
     },
     {
      "title": "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查",
@@ -1820,7 +1836,7 @@
      "title": "The Hackintosh Is Back",
      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
      "pubDate": "Thu, 24 Dec 2026 15:42:51 +0000",
-     "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 82 # Comments: 23",
+     "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 104 # Comments: 44",
      "source": "Hacker News",
      "zh": "The Hackintosh Is Back"
     },
@@ -1913,28 +1929,12 @@
      "zh": "北大国际医生落地：普通人看病的难题，有了一站式答案"
     },
     {
-     "title": "2027年值得关注的3大全球投资趋势",
-     "link": "https://www.tmtpost.com/8252577.html",
-     "pubDate": "Thu, 24 Dec 2026 22:16:29 +0800",
-     "summary": "继续下注，只是挑剔一点。",
-     "source": "钛媒体",
-     "zh": "2027年值得关注的3大全球投资趋势"
-    },
-    {
      "title": "Rust 1.101.0",
      "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
      "pubDate": "Thu, 24 Dec 2026 14:10:34 +0000",
-     "summary": "Article URL: https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/ Comments URL: https://news.ycombinator.com/item?id=51037898 Points: 94 # Comments: 10",
+     "summary": "Article URL: https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/ Comments URL: https://news.ycombinator.com/item?id=51037898 Points: 101 # Comments: 13",
      "source": "Hacker News",
      "zh": "Rust 1.101.0"
-    },
-    {
-     "title": "阿斯利康及另外5只值得认真关注的生物科技股票",
-     "link": "https://www.tmtpost.com/8252569.html",
-     "pubDate": "Thu, 24 Dec 2026 22:08:51 +0800",
-     "summary": "大型制药公司有相当大一部分销售额所依赖的专利即将到期，它们正急着寻找新的治疗方案来补上这一缺口。",
-     "source": "钛媒体",
-     "zh": "阿斯利康及另外5只值得认真关注的生物科技股票"
     },
     {
      "title": "China's E-commerce Giant JD.com's Bailout for Dreame",
@@ -1945,20 +1945,20 @@
      "zh": "China's E-commerce Giant JD.com's Bailout for Dreame"
     },
     {
+     "title": "CES首发之后，中国品牌绕不开的五个问题 ｜ 钛媒体 CES 2027",
+     "link": "https://www.tmtpost.com/8252359.html",
+     "pubDate": "Thu, 24 Dec 2026 21:49:07 +0800",
+     "summary": "钛媒体 CES 2027「Talk to the World」系列活动之「中国品牌出海实战日」开放报名。",
+     "source": "钛媒体",
+     "zh": "CES首发之后，中国品牌绕不开的五个问题 ｜ 钛媒体 CES 2027"
+    },
+    {
      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
      "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
      "pubDate": "Thu, 24 Dec 2026 13:45:26 +0000",
      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
      "source": "TechCrunch",
      "zh": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks"
-    },
-    {
-     "title": "Loyal Puli 1.5",
-     "link": "https://loyal.ai/puli1.5",
-     "pubDate": "Thu, 24 Dec 2026 13:33:24 +0000",
-     "summary": "Article URL: https://loyal.ai/puli1.5 Comments URL: https://news.ycombinator.com/item?id=51037432 Points: 102 # Comments: 33",
-     "source": "Hacker News",
-     "zh": "Loyal Puli 1.5"
     }
    ]
   },
@@ -2217,6 +2217,46 @@
    "total": 13,
    "items": [
     {
+     "title": "Is it fair to ask a family member for a loan right before Christmas?",
+     "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 16:46:00 GMT",
+     "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+     "source": "MarketWatch",
+     "zh": "Is it fair to ask a family member for a loan right before Christmas?"
+    },
+    {
+     "title": "California Resources CEO pushes for oil industry revival in his state",
+     "link": "https://seekingalpha.com/news/4686656-california-resources-ceo-pushes-for-oil-industry-revival-in-his-state?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 11:45:13 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "California Resources CEO pushes for oil industry revival in his state"
+    },
+    {
+     "title": "Cyberattacks are driving the next big AI trade",
+     "link": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 16:45:00 GMT",
+     "summary": "Also in Weekend Reads: How AI affects mortgage borrowers, stocks with heavy insider buying, a present to brighten your child’s financial future and the Moneyist’s year-end roundup.",
+     "source": "MarketWatch",
+     "zh": "Cyberattacks are driving the next big AI trade"
+    },
+    {
+     "title": "S&P 500 approaches historic pre-Christmas streak amid early Christmas Eve close",
+     "link": "https://seekingalpha.com/news/4686660-sp-500-approaches-historic-pre-christmas-streak-amid-early-christmas-eve-close?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 11:42:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "S&P 500 approaches historic pre-Christmas streak amid early Christmas Eve close"
+    },
+    {
+     "title": "Broadcom validating Samsung's next-gen packaging could create leverage: Wedbush",
+     "link": "https://seekingalpha.com/news/4686658-broadcom-validating-samsungs-next-gen-packaging-could-create-leverage-wedbush?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 11:37:30 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Broadcom validating Samsung's next-gen packaging could create leverage: Wedbush"
+    },
+    {
      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
      "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
      "pubDate": "Thu, 24 Dec 2026 16:34:28 GMT",
@@ -2231,6 +2271,14 @@
      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
      "source": "MarketWatch",
      "zh": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
+    },
+    {
+     "title": "美股三大指数集体上涨 Anthropic股价创上市以来新高",
+     "link": "https://finance.eastmoney.com/news/1345,202612243963659924.html",
+     "pubDate": "Fri, 25 Dec 2026 00:23:39 +0800",
+     "summary": "美东时间周四，美股三大指数上涨，截至发稿，道指涨0.79%，纳指涨0.84%，标普500指数涨0.72%。 Anthropic 盘中最大涨幅超5%，股价创上市以来新高。 全球要闻 美股今晚提前3小时休市 美股今晚提前3小时休市，盘中交易时段为北京时间22:30至次日02:00，盘后交易时段为次日02:00至次日06:00。12月25日休市。 “芯片法案”后续会影响中美贸易吗？外交部：敦促美方不得推动法案落地实施 12月24日，外交部发言人郭嘉昆主持例行记者会。法新社记者提问，中美双方今天同意将贸易“休战”延长六个月。而这距离美国国会通过芯片立法仅过去了数天。中方是否理解或者说是否希望特朗普否决",
+     "source": "东方财富资讯",
+     "zh": "美股三大指数集体上涨 Anthropic股价创上市以来新高"
     },
     {
      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
@@ -2297,102 +2345,6 @@
      "zh": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart"
     },
     {
-     "title": "北京地铁22号线12月26日通车 燕郊到北京CBD核心区约37分钟",
-     "link": "https://finance.eastmoney.com/news/1355,202612243963690563.html",
-     "pubDate": "Thu, 24 Dec 2026 23:57:55 +0800",
-     "summary": "据“北京发布”12月24日晚消息，2026年12月26日（周六）首班车起，轨道交通22号线（红庙—平谷）及14号线红庙站将开通试运营。作为京冀首条跨省域城市轨道交通线路，22号线开通后，河北燕郊至北京城市副中心约11分钟，至北京朝阳CBD核心区红庙站约37分钟，北三县、平谷区正式迈入首都“1小时交通圈”。 22号线开通后，将突破性实现河北省三河市与北京城市轨道交通线网的“无缝衔接”，对加强首都东部区域联络、推动 京津冀 交通一体化具有重要意义。 伴随新线投用，北京城市轨道交通运营里程增至987公里，叠加市郊铁路370公里，北京轨道交通总里程达1357公里，线路规模及总里程位居全国首位。 （文章",
-     "source": "东方财富股票",
-     "zh": "北京地铁22号线12月26日通车 燕郊到北京CBD核心区约37分钟"
-    },
-    {
-     "title": "AI交易转向应用 投资者最爱还是芯片？高盛交易台看2027年科技股",
-     "link": "https://stock.eastmoney.com/news/1611,202612243963689729.html",
-     "pubDate": "Thu, 24 Dec 2026 23:56:07 +0800",
-     "summary": "如果在去年圣诞节告诉投资者，2026年跑赢 英伟达 的方法是买入一家薪资管理服务商和一家有线电视公司，恐怕很少有人会相信。 但这恰恰是今年美股市场的现实。随着AI交易从基础设施建设逐步转向应用落地，过去几年主导科技股行情的“卖铲人”光环正在褪去。然而，展望2027年， 半导体 依然是投资者最青睐的科技板块。 高盛 交易台科技、TMT专家Peter Callahan在周二发给客户的2027年展望报告中指出， 2026年可能标志着AI交易一个时代的结束，以及另一个时代的开启——市场正从AI基础设施建设迈向 AI应用 阶段。 从2023年至今年上半年，美国上市 半导体 公司的市值合计增长超过14万亿",
-     "source": "东方财富股票",
-     "zh": "AI交易转向应用 投资者最爱还是芯片？高盛交易台看2027年科技股"
-    },
-    {
-     "title": "特瑞斯：拟1250万至2500万元回购股份用于减少注册资本",
-     "link": "https://finance.eastmoney.com/news/11215,202612243963689571.html",
-     "pubDate": "Thu, 24 Dec 2026 23:54:13 +0800",
-     "summary": "特瑞斯 公告，公司拟以竞价方式回购股份，回购资金总额不低于1250万元（含）、不超过2500万元（含），回购价格不超过15元/股，资金来源为自有资金及 工商银行 常州中吴支行提供的股票回购专项贷款。本次回购股份用于减少注册资本。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "特瑞斯：拟1250万至2500万元回购股份用于减少注册资本"
-    },
-    {
-     "title": "美国行业协会欢迎农业法案签署生效，称有助农户降低能源成本",
-     "link": "https://finance.eastmoney.com/news/1351,202612243963690133.html",
-     "pubDate": "Thu, 24 Dec 2026 23:53:25 +0800",
-     "summary": "美国总统特朗普签署《2026年农业法案》使其正式成为法律。美国 太阳能 行业协会（SEIA）首席执行官蒂姆·波伦蒂表示，该法案有望通过恢复美国农业部相关资源的使用渠道，帮助农户利用“美国农村能源计划”（REAP）获得 太阳能 发电及储能项目融资，从而降低能源成本。波伦蒂表示：“面临高成本压力的农户和农村小企业如今可以利用REAP计划，获得降低成本、增强能源韧性所需的资源。”他还指出，这包括将 太阳能 设施与牲畜放牧或农作物种植相结合的农业双重利用模式。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国行业协会欢迎农业法案签署生效，称有助农户降低能源成本"
-    },
-    {
-     "title": "美国与巴西就大使签证问题达成协议 结束双方此前的外交僵局",
-     "link": "https://finance.eastmoney.com/news/11790,202612243963689673.html",
-     "pubDate": "Thu, 24 Dec 2026 23:51:51 +0800",
-     "summary": "美国与巴西就大使签证问题达成协议，结束双方此前的外交僵局。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国与巴西就大使签证问题达成协议 结束双方此前的外交僵局"
-    },
-    {
-     "title": "乌克兰副总理：被冻结俄资产应优先用于满足乌方战争资金需求",
-     "link": "https://finance.eastmoney.com/news/1351,202612243963689346.html",
-     "pubDate": "Thu, 24 Dec 2026 23:51:25 +0800",
-     "summary": "乌克兰副总理兼欧洲一体化事务负责人弗谢沃洛德·琴佐夫表示，被冻结的俄罗斯资产应成为满足乌克兰战争资金需求的主要资金来源。他在周四表示：“乌克兰短期内的一项关键优先任务，是通过扩大‘乌克兰支持贷款’规模，额外筹集450亿欧元（约合480亿美元）资金。我预计，欧洲理事会在2027年1月中旬举行会议后，将就此作出相应决定。”他重申，稳定、可预期的资金支持对乌克兰至关重要，称这不仅是“公平问题和经济合理性问题，也是集体安全问题”。琴佐夫本月早些时候在接受采访时曾表示，乌克兰已暂停推动动用被冻结的俄罗斯央行资产，以避免这一问题影响乌克兰与欧盟就新一轮援助资金展开的谈判。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "乌克兰副总理：被冻结俄资产应优先用于满足乌方战争资金需求"
-    },
-    {
-     "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-     "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-     "pubDate": "Thu, 24 Dec 2026 15:50:00 GMT",
-     "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-     "source": "MarketWatch",
-     "zh": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?"
-    },
-    {
-     "title": "Atlanta Fed lowers Q4 GDPNow estimate to 0-handle territory",
-     "link": "https://seekingalpha.com/news/4686645-atlanta-fed-lowers-q4-gdpnow-estimate-to-0-handle-territory?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 10:46:33 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Atlanta Fed lowers Q4 GDPNow estimate to 0-handle territory"
-    },
-    {
-     "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-     "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-     "pubDate": "Thu, 24 Dec 2026 15:45:00 GMT",
-     "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-     "source": "MarketWatch",
-     "zh": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement"
-    },
-    {
-     "title": "IREN Limited climbs 8% as it hopes to extend its gain",
-     "link": "https://seekingalpha.com/news/4686650-iren-limited-climbs-8-as-it-hopes-to-extend-its-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 10:44:53 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "IREN Limited climbs 8% as it hopes to extend its gain"
-    },
-    {
-     "title": "LIS Technologies gains 17% amid NRC exemption for licensing report",
-     "link": "https://seekingalpha.com/news/4686641-lis-technologies-gains-17-percent-amid-nrc-exemption-for-licensing-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 10:43:23 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "LIS Technologies gains 17% amid NRC exemption for licensing report"
-    },
-    {
-     "title": "美股三大指数集体上涨 Anthropic股价创上市以来新高",
-     "link": "https://finance.eastmoney.com/news/1345,202612243963659924.html",
-     "pubDate": "Thu, 24 Dec 2026 23:13:56 +0800",
-     "summary": "美东时间周四，美股三大指数上涨，截至发稿，道指涨0.79%，纳指涨0.84%，标普500指数涨0.72%。 Anthropic 盘中最大涨幅超5%，股价创上市以来新高。 全球要闻 美股今晚提前3小时休市 美股今晚提前3小时休市，盘中交易时段为北京时间22:30至次日02:00，盘后交易时段为次日02:00至次日06:00。12月25日休市。 “芯片法案”后续会影响中美贸易吗？外交部：敦促美方不得推动法案落地实施 12月24日，外交部发言人郭嘉昆主持例行记者会。法新社记者提问，中美双方今天同意将贸易“休战”延长六个月。而这距离美国国会通过芯片立法仅过去了数天。中方是否理解或者说是否希望特朗普否决",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数集体上涨 Anthropic股价创上市以来新高"
-    },
-    {
      "title": "伦敦金属交易所再度下调铝合约升水上限及延期交割机制",
      "link": "https://finance.eastmoney.com/news/1345,202612243963679392.html",
      "pubDate": "Thu, 24 Dec 2026 23:04:39 +0800",
@@ -2455,6 +2407,54 @@
      "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
      "source": "CNBC",
      "zh": "12 anonymous executives predict the events that will shake up sports and media in 2027"
+    },
+    {
+     "title": "禾元生物：选举产生第五届董事会并聘任高级管理人员",
+     "link": "http://www.eeo.com.cn/2026/1224/1139092.shtml",
+     "pubDate": "Thu, 24 Dec 2026 21:52:37 +0800",
+     "summary": "证券日报网讯12月24日，禾元生物发布公告称，2026年12月24日，公司召开2026年第一次临时股东会，通过累积投票制方式选举杨代常先生、杨洋先生、兰有金先生、詹少青先生、丁师哲先生为公司第五届董事会非独立董事，选举余玉苗先生、孙晋先生、肖国樱先生为公司第五届董事会独立董事。2026年12月24日，公司召开第五届董事会第一次会议，审议通过了《关于选举公司第五届董事会董事长的议案》《关于选举公司第五届董事会副董事长的...",
+     "source": "经济观察网",
+     "zh": "禾元生物：选举产生第五届董事会并聘任高级管理人员"
+    },
+    {
+     "title": "禾元生物：选举田晔女士担任第五届董事会职工董事",
+     "link": "http://www.eeo.com.cn/2026/1224/1139084.shtml",
+     "pubDate": "Thu, 24 Dec 2026 21:26:43 +0800",
+     "summary": "证券日报网讯12月24日，禾元生物发布公告称，公司于2026年12月24日召开职工代表大会，同意选举田晔女士担任公司第五届董事会职工董事。田晔女士作为公司第五届董事会职工董事，与公司2026年第一次临时股东会选举产生的5名非独立董事、3名独立董事共同组成公司第五届董事会，任期与公司第五届董事会任期一致。 （编辑 赵思卓）",
+     "source": "经济观察网",
+     "zh": "禾元生物：选举田晔女士担任第五届董事会职工董事"
+    },
+    {
+     "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
+     "link": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+     "pubDate": "Thu, 24 Dec 2026 13:15:01 GMT",
+     "summary": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
+     "source": "CNBC",
+     "zh": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap"
+    },
+    {
+     "title": "12月24日东方财富财经晚报（附新闻联播）",
+     "link": "https://finance.eastmoney.com/news/1353,202612243963552442.html",
+     "pubDate": "Thu, 24 Dec 2026 21:00:43 +0800",
+     "summary": "热点聚焦 潘功胜与吴清举行会谈 ： 中国人民 银行 行长潘功胜与中国证监会主席吴清举行会谈。双方就共同推动用好支持资本市场两项工具， 进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障，完善资本市场稳市机制 ，深化资本市场改革，推动债券市场互联互通和协同监管等议题进行了深入讨论。中国人民 银行 副行长邹澜、中国证监会副主席陈华平及中国人民 银行 、中国证监会有关部门负责同志参加会谈。 外交部回应 ： 外交部发言人郭嘉昆主持例行记者会。法新社记者提问，中美双方今天同意将贸易“休战”延长六个月。而这距离美国国会通过芯片立法仅过去了数天。中方是否理解或者说是否希望特朗普否决这项立法？如果",
+     "source": "东方财富资讯",
+     "zh": "12月24日东方财富财经晚报（附新闻联播）"
+    },
+    {
+     "title": "连续三个月缩量续作 央行将开展2000亿元MLF操作 跨年资金面将如何演绎？",
+     "link": "https://finance.eastmoney.com/news/1352,202612243963608371.html",
+     "pubDate": "Thu, 24 Dec 2026 20:58:05 +0800",
+     "summary": "今日，央行表示25日将开展 2000亿元MLF操作 ，期限为1年期。由于当日将有4000亿元MLF到期，这意味着12月MLF为缩量续作，缩量规模2000亿元，为 连续第三个月缩量 。 12月，全月中期流动性实现了等量对冲，背后释放什么信号？专家对财联社记者表示，由此反映央行流动性管理思路是，在总量上维持充裕的基调不变，灵活运用MLF、买断式逆回购与短端逆回购之间的期限分工和协同配合。 对于年底跨年资金面，市场预计央行仍将延续中长期工具灵活调控、短端适时补位的操作思路，重点关注跨年逆回购投放力度及非银机构跨年资金成本。 央行开展2000亿MLF操作 中期流动性投放等量对冲 “考虑到明年年初 银行",
+     "source": "东方财富资讯",
+     "zh": "连续三个月缩量续作 央行将开展2000亿元MLF操作 跨年资金面将如何演绎？"
+    },
+    {
+     "title": "AI巨头全球扫书！Anthropic从亚洲采购超850吨，韩国出版社接连收到“神秘大单”",
+     "link": "https://wallstreetcn.com/articles/3788846",
+     "pubDate": "Thu, 24 Dec 2026 20:55:22 +0800",
+     "summary": "为争夺高质量AI训练数据，Anthropic等美国科技巨头已将触角延伸至亚洲传统出版市场，以\"买书—切脊—扫描—销毁\"的流水线方式系统性地将纸质书转化为训练语料，规模之大令出版业始料未及。 韩国出版协会12月24日发布的调查报告显示，在受访的121家出版社中，逾四分之一曾在过去三年内收到来自陌生客户的大批量购书请求，但多数出版社当时并未意识到这些订单与AI训练有关。 据媒体对国际货运数据库的调查， Anthropic代号\"巴拿马计划\"（Project Panama）的图书采购项目已从韩国、日本等国家与地区累计购入超850吨纸质书。 这股采购潮背后，是美国法院在版权诉讼中确立的合理使用规则——合",
+     "source": "华尔街见闻",
+     "zh": "AI巨头全球扫书！Anthropic从亚洲采购超850吨，韩国出版社接连收到“神秘大单”"
     }
    ]
   },

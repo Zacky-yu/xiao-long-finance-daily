@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/25 03:29:56",
+ "generated_at": "2026/12/25 03:49:55",
  "recent_days": 7,
  "industries": [
   {
@@ -178,54 +178,6 @@ window.INDUSTRY_DATA = {
      "zh": "刚刚，腾讯开源Hy4.1 flash！更快更强"
     },
     {
-     "title": "(Why) Are AI Models Dishonest?",
-     "link": "https://arxiv.org/abs/2612.37768",
-     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a ",
-     "source": "arXiv cs.AI",
-     "zh": "（为什么）人工智能模型不诚实？"
-    },
-    {
-     "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-     "link": "https://arxiv.org/abs/2612.37838",
-     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agen",
-     "source": "arXiv cs.AI",
-     "zh": "制作工程基准 (PEB)：对实时制作系统上的 AI 代理进行评分"
-    },
-    {
-     "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-     "link": "https://arxiv.org/abs/2612.37840",
-     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, ",
-     "source": "arXiv cs.AI",
-     "zh": "叙事供应链：跨法学硕士培训、提炼和部署交接的行为安全证据范围"
-    },
-    {
-     "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-     "link": "https://arxiv.org/abs/2612.37875",
-     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-spe",
-     "source": "arXiv cs.AI",
-     "zh": "MathStack-DE：具有可执行评分的自然语言和符号数学语料库"
-    },
-    {
-     "title": "Rethinking Abstraction in AI",
-     "link": "https://arxiv.org/abs/2612.37879",
-     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prom",
-     "source": "arXiv cs.AI",
-     "zh": "重新思考人工智能中的抽象"
-    },
-    {
-     "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-     "link": "https://arxiv.org/abs/2612.37882",
-     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic ",
-     "source": "arXiv cs.AI",
-     "zh": "从奥林匹克竞赛到应用题：揭示大型语言模型中的推理差距"
-    },
-    {
      "title": "AAAI'27 | 7B性能反超32B！首次统一，建模4D占用预测与场景推理",
      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751527&idx=3&sn=600b26932d0441bd0529cc7cafad77aa",
      "pubDate": "Thu, 24 Dec 2026 11:37:00 +0800",
@@ -248,6 +200,54 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "全球Agent大战，中国队打出一张新牌！效率飙升75%，80%拿满分"
+    },
+    {
+     "title": "智谱GLM-5.4开源！海外开发者：让封闭模式公司更难推销！",
+     "link": "https://zhidx.com/p/623352.html",
+     "pubDate": "Thu, 24 Dec 2026 10:20:58 +0800",
+     "summary": "智东西 作者 | 李水青 编辑 | 心缘 智东西12月24日报道，昨晚，智谱正式开放旗舰模型 GLM-5.4 的模型权重，提供MXFP8和BF16两个开源版本。作为智谱 首款采用Loop Transformer架构 的旗舰模型，GLM-5.4拥有 750B 级别参数规模，智能水平可媲美2T-3T参数规模的模型。 ▲智谱发文宣布GLM-5.4模型开源（图源：智谱X社交账号） GLM-5.4于11月24日正式亮相，该模型新增了视觉能力与更强的 泛Coding 能力，推理速度同样亮眼。根据智谱官方数据，GLM-5.4非高峰时段速度可达 200 tokens/s ，高峰时段速度能达到 70-80 to",
+     "source": "智东西",
+     "zh": "智谱GLM-5.4开源！海外开发者：让封闭模式公司更难推销！"
+    },
+    {
+     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+     "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+     "pubDate": "Wed, 23 Dec 2026 22:19:38 +0000",
+     "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+     "source": "TechCrunch AI",
+     "zh": "萨姆·奥尔特曼提议成立一个新的联邦机构，称人工智能安全“需要联邦政府的关注”"
+    },
+    {
+     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+     "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+     "pubDate": "Wed, 23 Dec 2026 18:51:10 +0000",
+     "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+     "source": "TechCrunch AI",
+     "zh": "在 Anthropic 内部，人工智能代理主导一切，而人类则试图迎头赶上"
+    },
+    {
+     "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+     "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+     "pubDate": "Wed, 23 Dec 2026 18:12:10 +0000",
+     "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+     "source": "TechCrunch AI",
+     "zh": "Palo Alto Networks 收购 Terra Security 以应对人工智能安全威胁"
+    },
+    {
+     "title": "See the data behind our investigation of deaths at the border",
+     "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+     "pubDate": "Wed, 23 Dec 2026 17:00:00 +0000",
+     "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information co",
+     "source": "MIT Tech Review AI",
+     "zh": "查看我们边境死亡调查背后的数据"
+    },
+    {
+     "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+     "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+     "pubDate": "Wed, 23 Dec 2026 17:00:00 +0000",
+     "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agent",
+     "source": "MIT Tech Review AI",
+     "zh": "联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员并没有看到这一点。"
     }
    ]
   },
@@ -306,6 +306,14 @@ window.INDUSTRY_DATA = {
      "zh": "代理人工智能正在使内存和打包成为计算问题的一部分"
     },
     {
+     "title": "Fable: Lincolnshire Logic",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 14:05:45 +0000",
+     "summary": "179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass […] The post Fable: Lincolnshire Logic appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "寓言：林肯郡逻辑"
+    },
+    {
      "title": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster",
      "link": "https://semiwiki.com/semiconductor-services/flow-accel/377665-no-shortcuts-no-silver-bullets-engineer-the-system-to-deliver-faster/",
      "pubDate": "Thu, 24 Dec 2026 14:00:10 +0000",
@@ -330,12 +338,28 @@ window.INDUSTRY_DATA = {
      "zh": "西班牙科技投资主管概述了光子学战略"
     },
     {
+     "title": "Merry Christmas! But the Web never sleeps…",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 12:00:00 +0000",
+     "summary": "A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. The post Merry Christmas! But the Web never sleeps… appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "圣诞快乐！但网络永不眠……"
+    },
+    {
      "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
      "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
      "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
      "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
      "source": "EE Times",
      "zh": "Microchip PIC32CM PL10 MCU 在 2026 年 EE Awards Asia 荣获两项荣誉"
+    },
+    {
+     "title": "Renesas and Atom hook up for humanoid robot ICs",
+     "link": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 08:56:55 +0000",
+     "summary": "Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom […] The post Renesas and Atom hook up for humanoid robot ICs appeared first on Electronics Wee",
+     "source": "Electronics Weekly",
+     "zh": "瑞萨电子与 Atom 合作开发人形机器人 IC"
     },
     {
      "title": "BlackBerry's playbook: How Western automakers could cash in on patents",
@@ -352,6 +376,30 @@ window.INDUSTRY_DATA = {
      "summary": "Display technology is advancing from foldable and rollable designs toward stretchable displays. As automotive displays and physical AI applications gain momentum, free-form displays may become a next-generation human-machine interface, while related stretchable electronic technologies may extend to ",
      "source": "DIGITIMES",
      "zh": "物理人工智能可以将可拉伸显示技术扩展到机器人电子皮肤"
+    },
+    {
+     "title": "USA confronting electricity shortages",
+     "link": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:16:21 +0000",
+     "summary": "PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has […] The post USA confronting electricity shortages appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "美国面临电力短缺"
+    },
+    {
+     "title": "The role of MRSS in 6G",
+     "link": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:10:06 +0000",
+     "summary": "Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS […] The post The role of MRSS in 6G appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "MRSS在6G中的作用"
+    },
+    {
+     "title": "Qubits running on photons",
+     "link": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:09:18 +0000",
+     "summary": "In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. […] The post Qubits running on photons appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "在光子上运行的量子位"
     },
     {
      "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
      "source": "Semiconductor Engineering",
      "zh": "芯片行业技术论文综述：12 月 23 日"
-    },
-    {
-     "title": "Blog Review: Dec. 23",
-     "link": "https://semiengineering.com/blog-review-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
-     "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "博客评论：12 月 23 日"
-    },
-    {
-     "title": "BluGlass files with SEC for proposed US IPO and Nasdaq listing",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/bluglass-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 21:06:39 GMT",
-     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public filing of a registration statement on Form F-1 with the US Securities and Exchange Commission (SEC) for a proposed initial public offering (US ",
-     "source": "Semiconductor Today",
-     "zh": "BluGlass 向 SEC 提交美国 IPO 和纳斯达克上市计划的文件"
-    },
-    {
-     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
-     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
-     "source": "Semiconductor Today",
-     "zh": "英飞凌/日亚化学共同开发的 µPLS 被用作 Koito 的 ADB 头灯的光源"
-    },
-    {
-     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
-     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
-     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
-     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "单调机器学习改进全芯片逆光刻"
-    },
-    {
-     "title": "2026 In Review: Faster Design, Harder To Trust",
-     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
-     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
-     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "2026 年回顾：更快的设计，更难信任"
-    },
-    {
-     "title": "The Top 6 Tech Policy Stories of 2026",
-     "link": "https://spectrum.ieee.org/top-tech-policy-news-2026",
-     "pubDate": "Mon, 21 Dec 2026 16:00:02 +0000",
-     "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address i",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "2026 年 6 大科技政策故事"
     }
    ]
   },
@@ -1498,12 +1498,12 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
-     "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+     "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
      "pubDate": "Thu, 24 Dec 2026 21:32:30 +0530",
-     "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being develop",
+     "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received conf",
      "source": "The Hacker News",
-     "zh": "PaperCut 警告 AI 生成的针对面向互联网的 NG/MF 服务器的攻击"
+     "zh": "PaperCut 警告面向互联网的 NG/MF 服务器中多个未修补缺陷的主动利用"
     },
     {
      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -1725,7 +1725,7 @@ window.INDUSTRY_DATA = {
      "title": "An Ode to Header Files",
      "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
      "pubDate": "Thu, 24 Dec 2026 18:33:57 +0000",
-     "summary": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 26 # Comments: 5",
+     "summary": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 32 # Comments: 11",
      "source": "Hacker News",
      "zh": "头文件颂歌"
     },
@@ -1741,7 +1741,7 @@ window.INDUSTRY_DATA = {
      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
      "link": "https://github.com/margelo/nitro-ui",
      "pubDate": "Thu, 24 Dec 2026 18:29:22 +0000",
-     "summary": "Article URL: https://github.com/margelo/nitro-ui Comments URL: https://news.ycombinator.com/item?id=51041036 Points: 16 # Comments: 11",
+     "summary": "Article URL: https://github.com/margelo/nitro-ui Comments URL: https://news.ycombinator.com/item?id=51041036 Points: 20 # Comments: 12",
      "source": "Hacker News",
      "zh": "NitroUI 使用 React 和 TypeScript 构建原生 iOS 和 Android 应用程序"
     },
@@ -1749,7 +1749,7 @@ window.INDUSTRY_DATA = {
      "title": "The App Store and the end of software scarcity",
      "link": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
      "pubDate": "Thu, 24 Dec 2026 17:56:56 +0000",
-     "summary": "Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html Comments URL: https://news.ycombinator.com/item?id=51040683 Points: 30 # Comments: 13",
+     "summary": "Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html Comments URL: https://news.ycombinator.com/item?id=51040683 Points: 39 # Comments: 18",
      "source": "Hacker News",
      "zh": "App Store 和软件稀缺的终结"
     },
@@ -1765,7 +1765,7 @@ window.INDUSTRY_DATA = {
      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
      "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
      "pubDate": "Thu, 24 Dec 2026 17:05:01 +0000",
-     "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 85 # Comments: 17",
+     "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 91 # Comments: 22",
      "source": "Hacker News",
      "zh": "中央情报局墨西哥站：最后一次肯尼迪暗杀记录秘密"
     },
@@ -1893,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
      "pubDate": "Thu, 24 Dec 2026 15:42:51 +0000",
-     "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 267 # Comments: 120",
+     "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 273 # Comments: 125",
      "source": "Hacker News",
      "zh": "带有适用于 AMD RDNA3 GPU 的 Metal 驱动程序的 Arm Hackintosh"
     },
@@ -2202,6 +2202,38 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "U.S. plans $45B in LNG sales to Europe after Russian ban kicks in - FT",
+     "link": "https://seekingalpha.com/news/4686685-us-plans-45b-in-lng-sales-to-europe-after-russian-ban-kicks-in---ft?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 14:35:41 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "俄罗斯禁令生效后，美国计划向欧洲出售 450 亿美元液化天然气 - FT"
+    },
+    {
+     "title": "乌拉圭国家石油公司Ancap就海上油气勘探禁令提起上诉",
+     "link": "https://finance.eastmoney.com/news/1356,202612253963710565.html",
+     "pubDate": "Fri, 25 Dec 2026 03:30:25 +0800",
+     "summary": "乌拉圭国家石油公司Ancap就海上油气勘探禁令提起上诉。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "乌拉圭国家石油公司Ancap就海上油气勘探禁令提起上诉"
+    },
+    {
+     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+     "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 19:30:00 GMT",
+     "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+     "source": "MarketWatch",
+     "zh": "我的兄弟破产了。我父母正以折扣价卖给他价值 85 万美元的房子。我反对是自私吗？"
+    },
+    {
+     "title": "伊拉克巴比伦省两辆汽车遭袭 至少3人死亡",
+     "link": "https://finance.eastmoney.com/news/11790,202612253963710491.html",
+     "pubDate": "Fri, 25 Dec 2026 03:29:31 +0800",
+     "summary": "伊拉克安全部门消息人士称，该国巴比伦省朱尔夫塞赫尔地区发生针对两辆 汽车 的袭击，已致至少3人死亡。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "伊拉克巴比伦省两辆汽车遭袭 至少3人死亡"
+    },
+    {
      "title": "Northcliff Resources announces C$10.3M private placement financing",
      "link": "https://seekingalpha.com/news/4686687-northcliff-resources-announces-c-10_3m-private-placement-financing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 24 Dec 2026 14:20:20 -0500",
@@ -2242,12 +2274,12 @@ window.INDUSTRY_DATA = {
      "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
     },
     {
-     "title": "土耳其财政部长表示，市场监管机构将于下周采取提高自由流通股比例的措施",
+     "title": "土耳其财政部长表示 市场监管机构将于下周采取提高自由流通股比例的措施",
      "link": "https://finance.eastmoney.com/news/11790,202612253963708598.html",
      "pubDate": "Fri, 25 Dec 2026 02:48:44 +0800",
      "summary": "土耳其财政部长表示，市场监管机构将于下周采取提高自由流通股比例的措施。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "土耳其财政部长表示，市场监管机构将于下周采取提高自由流通股比例的措施"
+     "zh": "土耳其财政部长表示 市场监管机构将于下周采取提高自由流通股比例的措施"
     },
     {
      "title": "Bitdeer Technologies Group climbs 11% as volatile trading continues",
@@ -2264,22 +2296,6 @@ window.INDUSTRY_DATA = {
      "summary": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
      "source": "MarketWatch",
      "zh": "这项新的 2,000 美元慈善税收减免是在“捐赠星期二”及以后捐款的另一个重要原因"
-    },
-    {
-     "title": "WTI原油期货结算价为每桶80.93美元 跌幅0.44%",
-     "link": "https://finance.eastmoney.com/news/11233,202612253963708259.html",
-     "pubDate": "Fri, 25 Dec 2026 02:32:25 +0800",
-     "summary": "WTI原油 期货 结算价为每桶80.93美元，下跌0.36美元，跌幅0.44%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "WTI原油期货结算价为每桶80.93美元 跌幅0.44%"
-    },
-    {
-     "title": "上期所原油期货夜盘收跌0.72%",
-     "link": "https://finance.eastmoney.com/news/11233,202612253963708113.html",
-     "pubDate": "Fri, 25 Dec 2026 02:30:29 +0800",
-     "summary": "上期所原油 期货 夜盘收跌0.72%，报568.6元/桶。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "上期所原油期货夜盘收跌0.72%"
     },
     {
      "title": "Surf Air Mobility shares dive on 1-for-6 reverse stock split",
@@ -2322,14 +2338,6 @@ window.INDUSTRY_DATA = {
      "zh": "Rapid7 上涨 14%，创 52 周新高"
     },
     {
-     "title": "Trump plans to sign bipartisan export controls bill: report",
-     "link": "https://seekingalpha.com/news/4686677-trump-plans-to-sign-bipartisan-export-controls-bill-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 13:16:23 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "特朗普计划签署两党出口管制法案：报告"
-    },
-    {
      "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
      "link": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
      "pubDate": "Thu, 24 Dec 2026 18:13:50 GMT",
@@ -2354,12 +2362,44 @@ window.INDUSTRY_DATA = {
      "zh": "美股三大指数集体收涨 Anthropic股价创上市以来新高"
     },
     {
-     "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-     "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-     "pubDate": "Thu, 24 Dec 2026 18:00:00 GMT",
-     "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
-     "source": "MarketWatch",
-     "zh": "OpenAI 人工智能代理的病毒式婚礼的内部观察：“这些都是外星人的思想”"
+     "title": "公募基金深化场内外产品布局 ETF联接基金备受关注",
+     "link": "http://www.eeo.com.cn/2026/1225/1139156.shtml",
+     "pubDate": "Fri, 25 Dec 2026 01:52:27 +0800",
+     "summary": "随着公募基金管理人持续完善场内外指数产品布局，投资者参与指数化投资的渠道进一步丰富。 今年以来，多只ETF（交易型开放式指数基金）联接基金获逾万户认购。12月23日，富国中证智选船舶产业ETF发起式联接基金发布基金合同生效公告，有效认购户数达27857户，募集规模约1.75亿元。 万得数据显示，截至12月24日，今年以来新成立的ETF联接基金中，有35只有效认购户数达到1万户及以上（不同份额合并统计），其中3只超...",
+     "source": "经济观察网",
+     "zh": "公募基金深化场内外产品布局 ETF联接基金备受关注"
+    },
+    {
+     "title": "中央企业2027年六大工作重点确定",
+     "link": "http://www.eeo.com.cn/2026/1225/1139155.shtml",
+     "pubDate": "Fri, 25 Dec 2026 01:52:25 +0800",
+     "summary": "在12月23日至24日召开的中央企业负责人会议上，《证券日报》记者了解到，2026年中央企业资产总额首次突破百万亿元，原创技术策源地建设第一阶段取得标志性成果384项，在现代农业等重点行业实施30个AI（人工智能）+科学研究项目，完成新兴产业投资超1.9万亿元。 作为国务院国资委每年召开的重要会议，中央企业负责人会议在总结2026年工作、分析当前形势的基础上，进一步研究部署2027年重点任务。 今年以来，面对复杂...",
+     "source": "经济观察网",
+     "zh": "中央企业2027年六大工作重点确定"
+    },
+    {
+     "title": "证券行业数字化能力成熟度整体迈入发展级",
+     "link": "http://www.eeo.com.cn/2026/1225/1139154.shtml",
+     "pubDate": "Fri, 25 Dec 2026 01:52:20 +0800",
+     "summary": "12月24日，《证券日报》记者从券商获悉，为引导行业机构系统梳理数字化转型过程中的短板弱项与突出问题，科学谋划数字化转型路径，中国证券业协会（以下简称“中证协”）于今年3月份至6月份，面向全行业开展了数字化能力成熟度调查评估工作，并于近日发布《证券公司数字化能力成熟度调查评估报告》，总结当前行业数字化转型的四方面突出问题，并提出对策建议，以期推动行业数字化转型提质增效。 目前，数字化能力成熟度已...",
+     "source": "经济观察网",
+     "zh": "证券行业数字化能力成熟度整体迈入发展级"
+    },
+    {
+     "title": "七部门发布通知 推动法治护航民营经济",
+     "link": "http://www.eeo.com.cn/2026/1225/1139153.shtml",
+     "pubDate": "Fri, 25 Dec 2026 01:52:18 +0800",
+     "summary": "12月24日，国家发展改革委发布消息显示，为全面落实民营经济促进法，进一步优化民营经济发展环境，激发民间投资活力，近日，国家发展改革委、最高人民法院、最高人民检察院、司法部、中国人民银行、市场监管总局、金融监管总局等七部门联合印发《关于深入贯彻民营经济促进法实施“法治护航民营经济”行动若干重点举措的通知》（以下简称《通知》）。 《通知》围绕保障公平竞争、规范涉企执法、依法保护合法权益、完善投资...",
+     "source": "经济观察网",
+     "zh": "七部门发布通知 推动法治护航民营经济"
+    },
+    {
+     "title": "全国住房城乡建设工作会议召开 推动房地产发展新模式基础制度平稳落地",
+     "link": "http://www.eeo.com.cn/2026/1225/1139152.shtml",
+     "pubDate": "Fri, 25 Dec 2026 01:52:13 +0800",
+     "summary": "12月23日至24日，全国住房城乡建设工作会议在北京召开。会议总结回顾2026年工作，分析面临的形势和任务，研究部署2027年重点工作。 会议认为，2026年是“十五五”开局之年，住房城乡建设系统全力编制实施住房城乡建设领域“十五五”规划，统筹推进现代化人民城市建设，加快构建房地产发展新模式制度体系，稳步推进建筑业转型升级，大力建设安全舒适绿色智慧的“好房子”，深入整治群众身边不正之风和腐败问题，有力有序推...",
+     "source": "经济观察网",
+     "zh": "全国住房城乡建设工作会议召开 推动房地产发展新模式基础制度平稳落地"
     },
     {
      "title": "报道：特朗普将签署芯片出口管制法案以使其生效",
@@ -2370,6 +2410,14 @@ window.INDUSTRY_DATA = {
      "zh": "报道：特朗普将签署芯片出口管制法案以使其生效"
     },
     {
+     "title": "七部门发文！30项举措护航民营经济，这类企业可按规定申请缓缴社保费",
+     "link": "http://www.eeo.com.cn/2026/1225/1139131.shtml",
+     "pubDate": "Fri, 25 Dec 2026 00:39:15 +0800",
+     "summary": "每经记者｜周逸斐每经编辑｜杜宇 为全面落实民营经济促进法，进一步优化民营经济发展环境，激发民间投资活力，12月24日，国家发改委等七部门发布《关于深入贯彻民营经济促进法实施“法治护航民营经济”行动若干重点举措的通知》（以下简称《通知》）。 《通知》坚持问题导向和目标导向，围绕保障公平竞争、规范涉企执法、依法保护合法权益、完善投资融资支持机制、...",
+     "source": "经济观察网",
+     "zh": "七部门发文！30项举措护航民营经济，这类企业可按规定申请缓缴社保费"
+    },
+    {
      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
      "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
      "pubDate": "Thu, 24 Dec 2026 16:34:28 GMT",
@@ -2378,68 +2426,20 @@ window.INDUSTRY_DATA = {
      "zh": "Airbnb 早期投资者 Rick Heitzmann 表示，武器化人工智能使网络安全成为 2027 年的首要任务"
     },
     {
+     "title": "Democrats say they will oppose any US military action in Cuba",
+     "link": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
+     "pubDate": "Thu, 24 Dec 2026 16:33:57 GMT",
+     "summary": "Donald Trump has escalated the rhetoric against the communist island and weighed launching strikes",
+     "source": "Financial Times",
+     "zh": "民主党人表示他们将反对美国在古巴采取任何军事行动"
+    },
+    {
      "title": "Business is booming in the year-round Christmas town",
      "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
      "pubDate": "Thu, 24 Dec 2026 16:08:01 GMT",
      "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
      "source": "CNBC",
      "zh": "圣诞小镇一年四季生意兴隆"
-    },
-    {
-     "title": "Majority of Cloudflare connections are now post-quantum encrypted",
-     "link": "https://www.finextra.com/newsarticle/48926/majority-of-cloudflare-connections-are-now-post-quantum-encrypted?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Thu, 24 Dec 2026 16:08:00 GMT",
-     "summary": "The cloud computing giant reported that since the first half of 2026, its post-quantum cryptography protected connections rose from roughly 50% to 73%.",
-     "source": "Finextra",
-     "zh": "大多数 Cloudflare 连接现已进行后量子加密"
-    },
-    {
-     "title": "伦铝逼空未了，LME一个月内第四次出手！隔夜升水上限再砍一半",
-     "link": "https://wallstreetcn.com/articles/3788852",
-     "pubDate": "Thu, 24 Dec 2026 23:47:00 +0800",
-     "summary": "尽管伦铝现货升水已从一个月前的逾400美元暴跌至22美元，伦敦金属交易所（LME）仍在加码干预，试图化解这场持续困扰全球铝市场的逼空危机。 当地时间12月24日周四，LME宣布， 将铝市场关键的隔夜价差（Tom/Next）升水上限从此前的现货价格的0.5%下调至0.25%，以缓解持续的逼空压力，降低生产商和贸易商面临的潜在损失。 这是LME一个月内第四次干预铝市场。 上月，随着LME全球仓储网络中的铝库存降至极低水平，即期交割的铝价相对于远期合约大幅飙升，迫使交易所接连出台措施，限制大型持仓者进一步加剧逼空的能力。 值得注意的是，就在LME宣布最新干预措施之际，伦铝隔夜价差已转为近月贴水，显示",
-     "source": "华尔街见闻",
-     "zh": "伦铝逼空未了，LME一个月内第四次出手！隔夜升水上限再砍一半"
-    },
-    {
-     "title": "伦敦金属交易所再度下调铝合约升水上限及延期交割机制",
-     "link": "https://finance.eastmoney.com/news/1345,202612243963679392.html",
-     "pubDate": "Thu, 24 Dec 2026 23:04:39 +0800",
-     "summary": "伦敦金属交易所（LME）发布通知称，鉴于 铝 市场持续出现异常状况，决定将 铝 合约Tom-Next每日现货升水上限由现货价格的0.5%下调至0.25%，同时将空头延期交割机制的每日上限由现货价格的0.5%下调至0.25%。上述调整立即生效，相关措施为临时性安排，LME将持续评估市场情况。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "伦敦金属交易所再度下调铝合约升水上限及延期交割机制"
-    },
-    {
-     "title": "圣诞节前夕AI交易延续复苏，标普有望录得周线两连涨，Anthropic涨超4%，美债持平，金涨油跌",
-     "link": "https://wallstreetcn.com/articles/3788839",
-     "pubDate": "Thu, 24 Dec 2026 22:48:22 +0800",
-     "summary": "圣诞节前夕，美股期指延续反弹势头，人工智能股票的回暖为市场提供支撑。标普500指数有望自9月初以来首次连续两周上涨。 周四美股开盘，标普500指数涨0.24%，道琼斯工业平均指数涨0.26%，纳斯达克综合指数涨0.33%，纳斯达克100指数涨0.3%。 个股方面，Anthropic涨4.1%，特斯拉、谷歌A、Nebius集团、苹果、CoreWeave等至多涨1%，Cerebras系统、阿斯麦ADR、英伟达、美光、闪迪、SK海力士ADR至多跌1.5%。稀土概念股中，Critical Metals跌10%，USA Rare Earth跌9.1%，MP材料跌6.6%。XPLR Infrastruct",
-     "source": "华尔街见闻",
-     "zh": "圣诞节前夕AI交易延续复苏，标普有望录得周线两连涨，Anthropic涨超4%，美债持平，金涨油跌"
-    },
-    {
-     "title": "扩表放缓打开负债调整窗口，股份行年内净偿还超万亿同业存单",
-     "link": "https://wallstreetcn.com/articles/3788848",
-     "pubDate": "Thu, 24 Dec 2026 22:39:20 +0800",
-     "summary": "曾经颇为依赖同业存单扩张负债的股份行，已经在这一市场上净偿还了上万亿元资金。 Wind数据显示，截至2026年12月22日，国内12家股份行年内共有约8.02万亿元同业存单到期，累计发行规模却只有6.96万亿元，两者相差约1.06万亿元。 在2026年国内银行同业存单备案额度六年来的首次收缩中，九成以上的压降也来自股份行。 股份行似乎没有那么缺钱了。 很长一段时间里，股份行需要从金融市场上借多少钱，很大程度上取决于它们扩张资产的速度与吸收存款的能力之间，有多大的差距。 枢纽梳理发现，2020年末，在42家A股上市银行中，九家股份行吸收了不到22%的存款，却发放了超过26%的贷款。到了2026年",
-     "source": "华尔街见闻",
-     "zh": "扩表放缓打开负债调整窗口，股份行年内净偿还超万亿同业存单"
-    },
-    {
-     "title": "实测腾讯首个金融Personal Agent",
-     "link": "https://wallstreetcn.com/articles/3788838",
-     "pubDate": "Thu, 24 Dec 2026 22:36:39 +0800",
-     "summary": "金融 Personal Agent行业正在迎来新玩家。 日前，据腾讯金融科技Agent策略产品负责人杨春雪透露，腾讯首个金融Personal Agent将于12月底推出，产品名为Rena览财（下称“览财”）。 在此之前，览财曾以金融Agent的定位开放网页端的公测，支持免费体验。 据全天候科技了解，览财目前主要由腾讯操刀。 这款Agent瞄准了个人投资者的投研需求。目前，览财通过MCP接入腾讯旗下通用办公Agent WorkBuddy。 此次全天候科技体验了览财网页端，并以紫金矿业为样本，将其与WorkBuddy进行了两轮对比测试。 仅从目前的测试结果来看，通用办公Agent WorkBudd",
-     "source": "华尔街见闻",
-     "zh": "实测腾讯首个金融Personal Agent"
-    },
-    {
-     "title": "AI交易转向应用，投资者最爱还是芯片？高盛交易台看2027年科技股",
-     "link": "https://wallstreetcn.com/articles/3788850",
-     "pubDate": "Thu, 24 Dec 2026 22:19:47 +0800",
-     "summary": "如果在去年圣诞节告诉投资者，2026年跑赢英伟达的方法是买入一家薪资管理服务商和一家有线电视公司，恐怕很少有人会相信。 但这恰恰是今年美股市场的现实。随着AI交易从基础设施建设逐步转向应用落地，过去几年主导科技股行情的“卖铲人”光环正在褪去。然而，展望2027年，半导体依然是投资者最青睐的科技板块。 高盛交易台科技、TMT专家Peter Callahan在周二发给客户的2027年展望报告中指出， 2026年可能标志着AI交易一个时代的结束，以及另一个时代的开启——市场正从AI基础设施建设迈向AI应用阶段。 从2023年至今年上半年，美国上市半导体公司的市值合计增长超过14万亿美元。 而进入下半",
-     "source": "华尔街见闻",
-     "zh": "AI交易转向应用，投资者最爱还是芯片？高盛交易台看2027年科技股"
     }
    ]
   },
@@ -2482,20 +2482,20 @@ window.INDUSTRY_DATA = {
      "zh": "揭示突触的隐藏架构"
     },
     {
-     "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
-     "link": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
-     "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
-     "summary": "We already know Swarovski produces some outstanding optics — so could the NL Pure 10x52s be the perfect happy medium for both stargazing and birdwatching in one?",
-     "source": "Live Science",
-     "zh": "Swarovski NL Pure 10x52 评论：他们能同时掌握观鸟和观星吗？"
-    },
-    {
      "title": "Can we mine Earth's hydrogen?",
      "link": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen",
      "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
      "summary": "Reservoirs of hydrogen gas that form naturally in Earth's crust could help humans decarbonize. The challenges now are finding these accumulations and working out how best to mine them, experts say.",
      "source": "Live Science",
      "zh": "我们可以开采地球上的氢吗？"
+    },
+    {
+     "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
+     "link": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
+     "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
+     "summary": "We already know Swarovski produces some outstanding optics — so could the NL Pure 10x52s be the perfect happy medium for both stargazing and birdwatching in one?",
+     "source": "Live Science",
+     "zh": "Swarovski NL Pure 10x52 评论：他们能同时掌握观鸟和观星吗？"
     },
     {
      "title": "What does 'Yellowstone' mean?",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/25 00:52:12",
+ "generated_at": "2026/12/25 00:55:20",
  "recent_days": 7,
  "industries": [
   {
@@ -266,14 +266,6 @@ window.INDUSTRY_DATA = {
      "zh": "Agentic AI is Making Memory and Packaging Part of the Compute Problem"
     },
     {
-     "title": "Fable: Lincolnshire Logic",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 14:05:45 +0000",
-     "summary": "179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass […] The post Fable: Lincolnshire Logic appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Fable: Lincolnshire Logic"
-    },
-    {
      "title": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster",
      "link": "https://semiwiki.com/semiconductor-services/flow-accel/377665-no-shortcuts-no-silver-bullets-engineer-the-system-to-deliver-faster/",
      "pubDate": "Thu, 24 Dec 2026 14:00:10 +0000",
@@ -298,28 +290,12 @@ window.INDUSTRY_DATA = {
      "zh": "Spain’s Tech Investment Chief Outlines a Photonics Strategy"
     },
     {
-     "title": "Merry Christmas! But the Web never sleeps…",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 12:00:00 +0000",
-     "summary": "A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. The post Merry Christmas! But the Web never sleeps… appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Merry Christmas! But the Web never sleeps…"
-    },
-    {
      "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
      "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
      "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
      "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
      "source": "EE Times",
      "zh": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia"
-    },
-    {
-     "title": "Renesas and Atom hook up for humanoid robot ICs",
-     "link": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 08:56:55 +0000",
-     "summary": "Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom […] The post Renesas and Atom hook up for humanoid robot ICs appeared first on Electronics Wee",
-     "source": "Electronics Weekly",
-     "zh": "Renesas and Atom hook up for humanoid robot ICs"
     },
     {
      "title": "Physical AI could extend stretchable display tech to robot e-skin",
@@ -360,30 +336,6 @@ window.INDUSTRY_DATA = {
      "summary": "After five years of restructuring, Polytronics Technology's US subsidiary TCLAD has shown significant operational improvement since 2026 and is expected to stop weighing on the group's overall performance and become one of its next growth drivers. Polytronics expects its 2026 earnings to reach a nea",
      "source": "DIGITIMES",
      "zh": "Polytronics says embedded die substrates deliver 6x performance, TCLAD orders strong"
-    },
-    {
-     "title": "USA confronting electricity shortages",
-     "link": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 06:16:21 +0000",
-     "summary": "PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has […] The post USA confronting electricity shortages appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "USA confronting electricity shortages"
-    },
-    {
-     "title": "The role of MRSS in 6G",
-     "link": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 06:10:06 +0000",
-     "summary": "Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS […] The post The role of MRSS in 6G appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "The role of MRSS in 6G"
-    },
-    {
-     "title": "Qubits running on photons",
-     "link": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 06:09:18 +0000",
-     "summary": "In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. […] The post Qubits running on photons appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Qubits running on photons"
     },
     {
      "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Blog Review: Dec. 23"
+    },
+    {
+     "title": "Four Giants and a Wedding",
+     "link": "https://www.eetimes.com/four-giants-and-a-wedding/",
+     "pubDate": "Wed, 23 Dec 2026 01:00:00 +0000",
+     "summary": "OpenAI, Anthropic, Synopsys, and Cadence are squeezing AI-EDA startups; defensible data, proofs, and physics may decide winners. The post Four Giants and a Wedding appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Four Giants and a Wedding"
+    },
+    {
+     "title": "BluGlass files with SEC for proposed US IPO and Nasdaq listing",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/bluglass-221226.shtml",
+     "pubDate": "Tue, 22 Dec 2026 21:06:39 GMT",
+     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public filing of a registration statement on Form F-1 with the US Securities and Exchange Commission (SEC) for a proposed initial public offering (US ",
+     "source": "Semiconductor Today",
+     "zh": "BluGlass files with SEC for proposed US IPO and Nasdaq listing"
+    },
+    {
+     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
+     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
+     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
+     "source": "Semiconductor Today",
+     "zh": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps"
+    },
+    {
+     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
+     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
+     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
+    },
+    {
+     "title": "2026 In Review: Faster Design, Harder To Trust",
+     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
+     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
+     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "2026 In Review: Faster Design, Harder To Trust"
+    },
+    {
+     "title": "The Top 6 Tech Policy Stories of 2026",
+     "link": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+     "pubDate": "Mon, 21 Dec 2026 16:00:02 +0000",
+     "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address i",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "The Top 6 Tech Policy Stories of 2026"
     }
    ]
   },
@@ -2218,12 +2218,28 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Electra Therapeutics advances 12% as shares rebound from four-day slide",
+     "link": "https://seekingalpha.com/news/4686648-electra-therapeutics-advances-12-as-shares-rebound-from-four-day-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 11:46:07 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Electra Therapeutics advances 12% as shares rebound from four-day slide"
+    },
+    {
      "title": "Is it fair to ask a family member for a loan right before Christmas?",
      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
      "pubDate": "Thu, 24 Dec 2026 16:46:00 GMT",
      "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
      "source": "MarketWatch",
      "zh": "Is it fair to ask a family member for a loan right before Christmas?"
+    },
+    {
+     "title": "央企资产总额首超百万亿元意味着什么？专家：是全新的起点，但真正“家底”要看国有资本权益等指标",
+     "link": "https://finance.eastmoney.com/news/1352,202612253963696731.html",
+     "pubDate": "Fri, 25 Dec 2026 00:45:23 +0800",
+     "summary": "在12月23日至24日举行的中央企业负责人会议上，国务院国资委发布了一项重磅数据：今年1月至11月，中央企业实现增加值9.9万亿元，利润总额2.4万亿元。中央企业 资产总额首次突破百万亿元 。 央企资产总额首次突破百万亿元意味着什么？中国企业研究院首席研究员李锦在接受《每日经济新闻》记者书面采访时表示，跨过百万亿元这个门槛，传递出一个很明确的信号，央企作为国民经济的 压舱石作用越来越突出 。 “百万亿元规模是全新的起点，但国有资本做强做优做大，不等于一味追求规模，而是用好这笔庞大的国有资产，转化成更强的创新能力。”李锦说。 央企资产规模连续跨越多个台阶 国务院国资委主任程福波在中央企业负责人会",
+     "source": "东方财富股票",
+     "zh": "央企资产总额首超百万亿元意味着什么？专家：是全新的起点，但真正“家底”要看国有资本权益等指标"
     },
     {
      "title": "California Resources CEO pushes for oil industry revival in his state",
@@ -2242,6 +2258,14 @@ window.INDUSTRY_DATA = {
      "zh": "Cyberattacks are driving the next big AI trade"
     },
     {
+     "title": "12天6板！002017澄清：尚未产生后量子密码领域相关收入",
+     "link": "https://finance.eastmoney.com/news/11215,202612253963696554.html",
+     "pubDate": "Fri, 25 Dec 2026 00:43:23 +0800",
+     "summary": "12个交易日、6个涨停板、区间涨幅60% —— 东信和平 （SZ002017，股价20.88元，总市值 121.19 亿元）成为12月“后量子密码”概念中热度最高的标的之一。 12月24日晚间，公司披露股票交易异常波动公告称，股票连续2个交易日（12月23日、12月24日）收盘价涨幅偏离值累计超过20%。公告明确，经公司核查，截至目前 尚未产生后量子密码领域相关收入 ，主营业务、基本面均未发生重大变化。 12个交易日6次涨停 据 同花顺 行情数据，本轮行情的起点是12月9日。当日 东信和平 以14.36元收盘，涨幅10.04%；12月10日、12月11 日连续两个交易日涨停，收盘价分别站上15",
+     "source": "东方财富股票",
+     "zh": "12天6板！002017澄清：尚未产生后量子密码领域相关收入"
+    },
+    {
      "title": "S&P 500 approaches historic pre-Christmas streak amid early Christmas Eve close",
      "link": "https://seekingalpha.com/news/4686660-sp-500-approaches-historic-pre-christmas-streak-amid-early-christmas-eve-close?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 24 Dec 2026 11:42:20 -0500",
@@ -2250,12 +2274,44 @@ window.INDUSTRY_DATA = {
      "zh": "S&P 500 approaches historic pre-Christmas streak amid early Christmas Eve close"
     },
     {
+     "title": "拜耳72.5亿美元“农达”和解案遭美国癌症患者上诉",
+     "link": "https://finance.eastmoney.com/news/1351,202612253963696369.html",
+     "pubDate": "Fri, 25 Dec 2026 00:40:08 +0800",
+     "summary": "数十名起诉德国拜耳（Bayer）、声称其“农达”（Roundup）除草剂致癌的原告，已就美国密苏里州法官批准该公司72.5亿美元和解方案一事提起上诉，令拜耳了结逾六万起相关诉讼的最新努力再生变数。上诉方之一（约50人）挑战和解的核心条款，尤其是法官允许将全美农达索赔纳入单一集体诉讼和解的裁定，一旦挑战成功可能导致整份协议瓦解。该案背景还叠加了美国政府对农达与癌症关联研究的重新审视。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "拜耳72.5亿美元“农达”和解案遭美国癌症患者上诉"
+    },
+    {
+     "title": "曾经年营收60亿元的房企，提前锁定退市！",
+     "link": "https://finance.eastmoney.com/news/11215,202612253963695921.html",
+     "pubDate": "Fri, 25 Dec 2026 00:39:25 +0800",
+     "summary": "12月24日盘后， *ST发展 （SZ000838，股价0.35元）披露《关于公司股票存在可能因股价低于面值被终止上市的第三次 风险提示 公告》。公告称，截至12月24日，公司股票收盘价格已 连续11个交易日均低于1元 ，收盘总市值已连续3个交易日低于5亿元。 二级市场上，公司股价年内持续走低：2026年初至12月24日，前复权累计跌幅为88.67%。 值得注意的是，公司股价在剩余9个交易日内，即使每日按10%涨停，收盘价最高也只能到0.84元左右——20个交易日连续低于1元已无回旋余地， 面值退市实质锁定 ，第20个交易日约在2027年1月7日。 令人唏嘘的是，这曾是一家 年营收60亿元的房",
+     "source": "东方财富股票",
+     "zh": "曾经年营收60亿元的房企，提前锁定退市！"
+    },
+    {
+     "title": "也门胡塞武装：沙特阿拉伯空军对首都萨那等地进行了146次空袭",
+     "link": "https://finance.eastmoney.com/news/1351,202612253963696295.html",
+     "pubDate": "Fri, 25 Dec 2026 00:38:24 +0800",
+     "summary": "也门胡塞武装：沙特阿拉伯空军对首都萨那等地进行了146次空袭，目标是民用设施。自冲突升级以来，沙特和美国的联军总共进行了9162次空袭和导弹攻击。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "也门胡塞武装：沙特阿拉伯空军对首都萨那等地进行了146次空袭"
+    },
+    {
      "title": "Broadcom validating Samsung's next-gen packaging could create leverage: Wedbush",
      "link": "https://seekingalpha.com/news/4686658-broadcom-validating-samsungs-next-gen-packaging-could-create-leverage-wedbush?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 24 Dec 2026 11:37:30 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Broadcom validating Samsung's next-gen packaging could create leverage: Wedbush"
+    },
+    {
+     "title": "俄罗斯经济发展部长马克西姆·列舍特尼科夫当选俄外贸银行（VTB）监事会主席",
+     "link": "https://finance.eastmoney.com/news/1351,202612253963696479.html",
+     "pubDate": "Fri, 25 Dec 2026 00:37:23 +0800",
+     "summary": "俄罗斯经济发展部长马克西姆·列舍特尼科夫当选俄外贸 银行 （VTB）监事会主席。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "俄罗斯经济发展部长马克西姆·列舍特尼科夫当选俄外贸银行（VTB）监事会主席"
     },
     {
      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
@@ -2330,14 +2386,6 @@ window.INDUSTRY_DATA = {
      "zh": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way"
     },
     {
-     "title": "Anthropic gains, neoclouds rise and AI chip stocks remain relatively static",
-     "link": "https://seekingalpha.com/news/4686627-anthropic-gains-neoclouds-rise-and-ai-chip-stocks-remain-relatively-static?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 11:00:09 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Anthropic gains, neoclouds rise and AI chip stocks remain relatively static"
-    },
-    {
      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
      "pubDate": "Thu, 24 Dec 2026 16:00:00 GMT",
@@ -2408,54 +2456,6 @@ window.INDUSTRY_DATA = {
      "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
      "source": "CNBC",
      "zh": "12 anonymous executives predict the events that will shake up sports and media in 2027"
-    },
-    {
-     "title": "禾元生物：选举产生第五届董事会并聘任高级管理人员",
-     "link": "http://www.eeo.com.cn/2026/1224/1139092.shtml",
-     "pubDate": "Thu, 24 Dec 2026 21:52:37 +0800",
-     "summary": "证券日报网讯12月24日，禾元生物发布公告称，2026年12月24日，公司召开2026年第一次临时股东会，通过累积投票制方式选举杨代常先生、杨洋先生、兰有金先生、詹少青先生、丁师哲先生为公司第五届董事会非独立董事，选举余玉苗先生、孙晋先生、肖国樱先生为公司第五届董事会独立董事。2026年12月24日，公司召开第五届董事会第一次会议，审议通过了《关于选举公司第五届董事会董事长的议案》《关于选举公司第五届董事会副董事长的...",
-     "source": "经济观察网",
-     "zh": "禾元生物：选举产生第五届董事会并聘任高级管理人员"
-    },
-    {
-     "title": "禾元生物：选举田晔女士担任第五届董事会职工董事",
-     "link": "http://www.eeo.com.cn/2026/1224/1139084.shtml",
-     "pubDate": "Thu, 24 Dec 2026 21:26:43 +0800",
-     "summary": "证券日报网讯12月24日，禾元生物发布公告称，公司于2026年12月24日召开职工代表大会，同意选举田晔女士担任公司第五届董事会职工董事。田晔女士作为公司第五届董事会职工董事，与公司2026年第一次临时股东会选举产生的5名非独立董事、3名独立董事共同组成公司第五届董事会，任期与公司第五届董事会任期一致。 （编辑 赵思卓）",
-     "source": "经济观察网",
-     "zh": "禾元生物：选举田晔女士担任第五届董事会职工董事"
-    },
-    {
-     "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
-     "link": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
-     "pubDate": "Thu, 24 Dec 2026 13:15:01 GMT",
-     "summary": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
-     "source": "CNBC",
-     "zh": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap"
-    },
-    {
-     "title": "12月24日东方财富财经晚报（附新闻联播）",
-     "link": "https://finance.eastmoney.com/news/1353,202612243963552442.html",
-     "pubDate": "Thu, 24 Dec 2026 21:00:43 +0800",
-     "summary": "热点聚焦 潘功胜与吴清举行会谈 ： 中国人民 银行 行长潘功胜与中国证监会主席吴清举行会谈。双方就共同推动用好支持资本市场两项工具， 进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障，完善资本市场稳市机制 ，深化资本市场改革，推动债券市场互联互通和协同监管等议题进行了深入讨论。中国人民 银行 副行长邹澜、中国证监会副主席陈华平及中国人民 银行 、中国证监会有关部门负责同志参加会谈。 外交部回应 ： 外交部发言人郭嘉昆主持例行记者会。法新社记者提问，中美双方今天同意将贸易“休战”延长六个月。而这距离美国国会通过芯片立法仅过去了数天。中方是否理解或者说是否希望特朗普否决这项立法？如果",
-     "source": "东方财富资讯",
-     "zh": "12月24日东方财富财经晚报（附新闻联播）"
-    },
-    {
-     "title": "连续三个月缩量续作 央行将开展2000亿元MLF操作 跨年资金面将如何演绎？",
-     "link": "https://finance.eastmoney.com/news/1352,202612243963608371.html",
-     "pubDate": "Thu, 24 Dec 2026 20:58:05 +0800",
-     "summary": "今日，央行表示25日将开展 2000亿元MLF操作 ，期限为1年期。由于当日将有4000亿元MLF到期，这意味着12月MLF为缩量续作，缩量规模2000亿元，为 连续第三个月缩量 。 12月，全月中期流动性实现了等量对冲，背后释放什么信号？专家对财联社记者表示，由此反映央行流动性管理思路是，在总量上维持充裕的基调不变，灵活运用MLF、买断式逆回购与短端逆回购之间的期限分工和协同配合。 对于年底跨年资金面，市场预计央行仍将延续中长期工具灵活调控、短端适时补位的操作思路，重点关注跨年逆回购投放力度及非银机构跨年资金成本。 央行开展2000亿MLF操作 中期流动性投放等量对冲 “考虑到明年年初 银行",
-     "source": "东方财富资讯",
-     "zh": "连续三个月缩量续作 央行将开展2000亿元MLF操作 跨年资金面将如何演绎？"
-    },
-    {
-     "title": "AI巨头全球扫书！Anthropic从亚洲采购超850吨，韩国出版社接连收到“神秘大单”",
-     "link": "https://wallstreetcn.com/articles/3788846",
-     "pubDate": "Thu, 24 Dec 2026 20:55:22 +0800",
-     "summary": "为争夺高质量AI训练数据，Anthropic等美国科技巨头已将触角延伸至亚洲传统出版市场，以\"买书—切脊—扫描—销毁\"的流水线方式系统性地将纸质书转化为训练语料，规模之大令出版业始料未及。 韩国出版协会12月24日发布的调查报告显示，在受访的121家出版社中，逾四分之一曾在过去三年内收到来自陌生客户的大批量购书请求，但多数出版社当时并未意识到这些订单与AI训练有关。 据媒体对国际货运数据库的调查， Anthropic代号\"巴拿马计划\"（Project Panama）的图书采购项目已从韩国、日本等国家与地区累计购入超850吨纸质书。 这股采购潮背后，是美国法院在版权诉讼中确立的合理使用规则——合",
-     "source": "华尔街见闻",
-     "zh": "AI巨头全球扫书！Anthropic从亚洲采购超850吨，韩国出版社接连收到“神秘大单”"
     }
    ]
   },
@@ -2490,20 +2490,20 @@ window.INDUSTRY_DATA = {
      "zh": "Surfacing the hidden architecture of synapses"
     },
     {
-     "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
-     "link": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
-     "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
-     "summary": "We already know Swarovski produces some outstanding optics — so could the NL Pure 10x52s be the perfect happy medium for both stargazing and birdwatching in one?",
-     "source": "Live Science",
-     "zh": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?"
-    },
-    {
      "title": "Can we mine Earth's hydrogen?",
      "link": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen",
      "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
      "summary": "Reservoirs of hydrogen gas that form naturally in Earth's crust could help humans decarbonize. The challenges now are finding these accumulations and working out how best to mine them, experts say.",
      "source": "Live Science",
      "zh": "Can we mine Earth's hydrogen?"
+    },
+    {
+     "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
+     "link": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
+     "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
+     "summary": "We already know Swarovski produces some outstanding optics — so could the NL Pure 10x52s be the perfect happy medium for both stargazing and birdwatching in one?",
+     "source": "Live Science",
+     "zh": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?"
     },
     {
      "title": "What does 'Yellowstone' mean?",

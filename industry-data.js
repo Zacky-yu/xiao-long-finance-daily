@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/24 23:05:08",
+ "generated_at": "2026/12/24 23:10:10",
  "recent_days": 7,
  "industries": [
   {
@@ -279,7 +279,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 12:51:48 GMT",
      "summary": "MediaTek's Rick Tsai has been listed as among the world's top 10 CEOs according to performance on the S&P1200 based on shareholder returns this year. His appearance on the list illustrates the successful transformation of the chipmaker known for smartphone silicon to the lucrative AI data center mar",
      "source": "DIGITIMES",
-     "zh": "联发科技的 Rick Tsai 被评为 2026 年表现最佳首席执行官之一"
+     "zh": "联发科技的蔡瑞克 (Rick Tsai) 被评为 2026 年表现最佳的首席执行官之一"
     },
     {
      "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
@@ -679,7 +679,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 03:37:46 +0000",
      "summary": "The 2027 Zeekr 001 comes standard with a 900-volt high-voltage architecture and a 95-kWh battery, capable of charging from 10% to 80% in as little as 5.5 minutes. Read the full article on CnEVPost .",
      "source": "CnEVPost",
-     "zh": "Zeekr 开始预售更新后的 001，预计于 1 月 8 日上市和交付"
+     "zh": "Zeekr 开始预售更新后的 001，预计 1 月 8 日上市和交付"
     },
     {
      "title": "Chery's iCar refutes viral photos of torn EV, releases icy-road crash data and scene images",
@@ -817,6 +817,14 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+     "link": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+     "pubDate": "Thu, 24 Dec 2026 09:08:00 -0600",
+     "summary": "Oil traders put the war premium back into crude this week after attacks on tankers and reported strikes on Saudi energy facilities raised the risk to Middle East supply. By Wednesday, sellers were taking some of it back out after President Donald Trump said the U.S. had no immediate plan for new mil",
+     "source": "OilPrice",
+     "zh": "油轮袭击引发反弹后石油回馈战争溢价"
+    },
     {
      "title": "Why hail risk matters for solar projects worldwide",
      "link": "https://www.pv-magazine.com/2026/12/24/why-hail-risk-matters-for-solar-projects-worldwide/",
@@ -986,14 +994,6 @@ window.INDUSTRY_DATA = {
      "zh": "中国在中亚能源和矿业领域取得新进展"
     },
     {
-     "title": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
-     "pubDate": "Wed, 23 Dec 2026 13:00:00 -0600",
-     "summary": "Russia is on track to collect its lowest annual oil and gas revenue since 2020, despite a 50% surge in Brent crude prices this year. Even a sharp recovery in tax receipts during the final months of 2026 has failed to make up for falling production and a record bill for domestic fuel subsidies. Accor",
-     "source": "OilPrice",
-     "zh": "尽管价格飙升，俄罗斯石油收入仍将创六年新低"
-    },
-    {
      "title": "Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!",
      "link": "https://cleantechnica.com/2026/12/23/power-rolls-lightweight-flexible-film-made-in-a-fully-roll-to-roll-process-similar-to-printing-sets-a-global-efficiency-record/",
      "pubDate": "Wed, 23 Dec 2026 18:46:58 +0000",
@@ -1079,7 +1079,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 09:30:00 +0000",
      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
      "source": "STAT News",
-     "zh": "STAT+：重大医疗改革的三大障碍可能会阻碍新国会"
+     "zh": "STAT+：重大医疗改革的 3 个障碍可能会阻碍新国会"
     },
     {
      "title": "Opinion: Women’s health needs more than recognition. It needs science",
@@ -1159,7 +1159,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 23 Dec 2026 07:42:00 -0500",
      "summary": "The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and Incyte reported mixed outcomes in two skin disease trials.",
      "source": "BioPharma Dive",
-     "zh": "安全争论掩盖了库里南数据； FDA 开始审查默克公司和 Moderna 疫苗"
+     "zh": "安全争论掩盖了库里南数据； FDA 开始审查默克、Moderna 疫苗"
     },
     {
      "title": "AstraZeneca axes bispecific cancer drug in research setback",
@@ -1738,38 +1738,6 @@ window.INDUSTRY_DATA = {
      "zh": "流行的待办事项应用 Things 现在可与 ChatGPT 和 Claude 配合使用"
     },
     {
-     "title": "OpenAI 更新 AI 研究加速报告，模型能力提升步伐加快",
-     "link": "https://www.ithome.com/1/047/226.htm",
-     "pubDate": "Thu, 24 Dec 2026 14:58:54 GMT",
-     "summary": "IT之家 12 月 24 日消息，OpenAI 昨日在官网更新《研究加速：参差不齐的能力前沿》研究报告，将 7 款此前未公开的内部模型、最新的公开模型纳入自研综合能力指数 OpenAI ECI 的统计范围。 据最新 OpenAI ECI 指标，该公司模型最高得分于 2025 年上涨约 9 分，2026 年进一步上涨约 22 分，表明模型能力提升速度有所加快。 截至 11 月 22 日的四周内，活跃研究人员人均开展的实验数量达到 2025 年基准水平的 2.83 倍。对比 10 月 18 日和 11 月 24 日的两个 28 天统计周期，研究人员每日 Token 用量中位数增长 3%， 按 AP",
-     "source": "IT之家",
-     "zh": "OpenAI 更新 AI 研究加速报告，模型能力提升步伐加快"
-    },
-    {
-     "title": "苏宁易购：股价首次低于 1 元，存在可能因股价低于面值被终止上市的风险",
-     "link": "https://www.ithome.com/1/047/225.htm",
-     "pubDate": "Thu, 24 Dec 2026 14:57:09 GMT",
-     "summary": "IT之家 12 月 24 日消息，苏宁易购集团股份有限公司今晚发布公告，公司股票 2026 年 12 月 24 日收盘价为 0.99 元 / 股， 首次低于 1 元，存在因股价低于面值被终止上市的风险 。 苏宁易购表示，已审议通过回购方案， 拟回购资金不低于 1.5 亿元且不超过 2.5 亿元 。公司经营正常，前三季度易采云收入同比增长 15.18%，出海业务销售规模同比增长 21.42%。 IT之家查询苏宁易购集团股份有限公司 2026 年第三季度报告获悉，2026 年前三季度该公司营业收入 268.9 亿元；新开加盟门店 1521 家，销售收入同比增长 1.93%；实现归属于上市公司股东的",
-     "source": "IT之家",
-     "zh": "苏宁易购：股价首次低于 1 元，存在可能因股价低于面值被终止上市的风险"
-    },
-    {
-     "title": "新一代理想 L6 流媒体后视镜上线，限时 2999 元无损安装",
-     "link": "https://www.ithome.com/1/047/224.htm",
-     "pubDate": "Thu, 24 Dec 2026 14:55:29 GMT",
-     "summary": "IT之家 12 月 24 日消息，据理想汽车产品经理 @若愚_Allen 今日透露，新一代理想 L6 的流媒体后视镜后装产品现已上线。该产品官方售价为 3499 元，限时上新价为 2999 元， 适用于未搭载流媒体后视镜的新一代理想 L6 车型 。 据介绍，该后装流媒体后视镜无法复用 2025 年之前的款式，原因是新一代理想 L6 采用了新一代电子电器架构平台，适配工作需从最底层重新做起，全部推倒重来。产品在功能上与前代及前装版本没有区别。 在硬件配置方面，该后视镜采用前装同款 8M 像素摄像头与内后视镜，搭配 120° 超宽视角，官方称可真实还原路况。画面具备清晰低延迟、色彩细腻真实的特点，",
-     "source": "IT之家",
-     "zh": "新一代理想 L6 流媒体后视镜上线，限时 2999 元无损安装"
-    },
-    {
-     "title": "米哈游联创蔡浩宇主导 AI 游戏《星之低语》上线 16 个月停服，开放全额退款",
-     "link": "https://www.ithome.com/1/047/223.htm",
-     "pubDate": "Thu, 24 Dec 2026 14:44:58 GMT",
-     "summary": "IT之家 12 月 24 日消息，米哈游联合创始人蔡浩宇创立的 AI 公司 Anuttacon 旗下游戏《Whispers from the Star》（《星之低语》）今日正式停服，12 月 23 日为最后运营日。该作在国内市场于 2025 年 8 月登陆 Steam 平台， 国区售价 33.99 元 ，运营约 16 个月。 据 Steam 停服及退款公告，本次停服原因为公司政策调整，游戏服务器已正式关闭。《星之低语》是一款 AI 驱动的科幻互动叙事游戏，玩家通过实时语音、文字与受困在外星球的宇航员 Stella 自由对话，角色的语言、情绪和行为会根据交流内容动态变化。 退款方面， 官方同步开",
-     "source": "IT之家",
-     "zh": "米哈游联创蔡浩宇主导 AI 游戏《星之低语》上线 16 个月停服，开放全额退款"
-    },
-    {
      "title": "Saber Interactive：《星球大战：旧共和国武士 重制版》游戏首发不会加入 XGP",
      "link": "https://www.ithome.com/1/047/222.htm",
      "pubDate": "Thu, 24 Dec 2026 14:43:33 GMT",
@@ -1792,6 +1760,14 @@ window.INDUSTRY_DATA = {
      "summary": "供给释放前夜",
      "source": "钛媒体",
      "zh": "国际复材定增获受理：电子布“第二曲线”上马，瓶颈与产能过热待解"
+    },
+    {
+     "title": "正式交付：华为联合中国移动子公司 Zong 建成巴基斯坦首个 5G 室内网络",
+     "link": "https://www.ithome.com/1/047/220.htm",
+     "pubDate": "Thu, 24 Dec 2026 14:31:56 GMT",
+     "summary": "IT之家 12 月 24 日消息，华为官方今日宣布，近日，巴基斯坦移动通信运营商 Zong（中国移动的子公司）携手华为，正式交付伊斯兰堡国际机场 5G 室内网络， 建成巴基斯坦首个 5G 室内网络项目 。 据介绍，传统室内网络方案已难以满足机场复杂场景下的 5G 网络需求。针对机场广覆盖、高容量和智能运维需求， Zong 采用华为 1.8G+2.1G+2.6G 三频一体化 LampSite pRRU 解决方案 ，提升了网络性能与建设运营效率： 三频合一：方案通过三频融合设计， 实现航站楼重点区域 5G 深度覆盖 。实测下行平均速率提升 10 倍，有效改善高峰时段网络拥塞。 灵活扩容：方案采用极",
+     "source": "IT之家",
+     "zh": "正式交付：华为联合中国移动子公司 Zong 建成巴基斯坦首个 5G 室内网络"
     },
     {
      "title": "在“最讨厌的国家”游戏里，中国成了传奇耐毒王",
@@ -1818,12 +1794,36 @@ window.INDUSTRY_DATA = {
      "zh": "三代模型，一条长线：面壁智能要把AI带进生活现场"
     },
     {
+     "title": "FCC 实施新禁令，“换标”大疆无人机、相机无法在美国销售",
+     "link": "https://www.ithome.com/1/047/219.htm",
+     "pubDate": "Thu, 24 Dec 2026 14:27:09 GMT",
+     "summary": "IT之家 12 月 24 日消息，据科技媒体 Engadget 今天报道，美国联邦通信委员会（FCC）正式实施新禁令，禁止在美国进口和销售“换标”的大疆无人机、相机产品。 据报道，该禁令于今年 7 月提出，涉及 Xtra、Anzu、Cogito、Fikaxo、Lyno、Skyhigh Tech、Spatial Hover、SZ Knowact 和 WaveGo 等多个品牌，并包含广州极飞科技（XAG）生产的无人机零部件。上述企业的关联公司或子公司生产的零部件和产品，也在禁令之内。 相关企业和零售商有两个月时间下架产品，此前获得 FCC 批准的设备和零部件也得下架。已经购买产品的消费者仍可继续使",
+     "source": "IT之家",
+     "zh": "FCC 实施新禁令，“换标”大疆无人机、相机无法在美国销售"
+    },
+    {
+     "title": "开发者成功让索尼 PS5 原生运行微软 Win11，支持 AMD 显卡驱动和 DualSense 手柄控制器",
+     "link": "https://www.ithome.com/1/047/218.htm",
+     "pubDate": "Thu, 24 Dec 2026 14:26:43 GMT",
+     "summary": "IT之家 12 月 24 日消息，据 Windows Central 今日报道，GitHub 开发者 mr-Native 开源了 PSWloader 项目，可让索尼 PlayStation 5 游戏主机原生运行 Win11，将主机变成一台基于 AMD 硬件的 Windows 游戏 PC。 该项目不依赖虚拟机，也不需要模拟运行 Windows，而是通过定制 UEFI 固件和专用驱动，让 Windows 直通 PS5 硬件。 根据 GitHub 文档，该工具支持 PS5 光驱版和数字版 10.00 至 13.60 版本系统，以及 PS5 Pro 11.00 至 13.60 版本系统，旧版固件尚未得",
+     "source": "IT之家",
+     "zh": "开发者成功让索尼 PS5 原生运行微软 Win11，支持 AMD 显卡驱动和 DualSense 手柄控制器"
+    },
+    {
      "title": "北大国际医生落地：普通人看病的难题，有了一站式答案",
      "link": "https://www.tmtpost.com/8250297.html",
      "pubDate": "Thu, 24 Dec 2026 22:24:53 +0800",
      "summary": "专业AI打底、专家接力护航，把“看病难”拆成可落地的服务。",
      "source": "钛媒体",
      "zh": "北大国际医生落地：普通人看病的难题，有了一站式答案"
+    },
+    {
+     "title": "奇瑞 iCAR 国内第 20 万台整车下线，主打“方盒子”SUV",
+     "link": "https://www.ithome.com/1/047/217.htm",
+     "pubDate": "Thu, 24 Dec 2026 14:23:21 GMT",
+     "summary": "IT之家 12 月 24 日消息，奇瑞旗下新能源品牌 iCAR 汽车今日宣布，品牌在国内市场的第 20 万台 整车正式下线。 奇瑞股份市场与营销副主任、iCAR 汽车执行副总裁赵长江表示，iCAR 近两年累计销量已突破 20 万台，并已迈开国际化步伐，后续将坚持品牌原生特质，贴近新生代用户，注重产品与品牌的长期价值。 据IT之家 12 月 4 日报道，赵长江此前发文宣布出任奇瑞股份有限公司市场与营销副主任，并兼任 iCAR 汽车执行副总，负责品牌运营管理；其此前在比亚迪工作 16 年，后加入智界汽车担任执行董事及执行副总裁。 iCAR 是奇瑞集团旗下的独立新能源品牌，2023 年 4 月推出，",
+     "source": "IT之家",
+     "zh": "奇瑞 iCAR 国内第 20 万台整车下线，主打“方盒子”SUV"
     },
     {
      "title": "企业志 | 阿里健康：氢离子10亿估值背后的AI医疗布局",
@@ -1840,6 +1840,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 酷玩实验室 ，作者：酷玩实验室 谁能想到呢，终身offer也有被收回的一天。 12月21日，耐克宣布与合作了19年的NBA球星杜兰特终止合作，即刻生效。不少网友一脸懵：啊？他们签的不是终身合同吗？ 果然打工人还是不好干啊！ 01、终身合同也能被裁？ 按照杜兰特本人的说法，这次被耐克解约，是因为他投资了一个青少年篮球联赛。有意思的是，2023年双方签订终身合同时，还特意提到，未来将在青少年篮球领域展开更多合作。 怎么杜兰特真掏钱给孩子们办比赛，耐克反倒不乐意了？ 其实，耐克自己就经营着一个精英青少年篮球联赛（EYBL），按照耐克旗下Jr.EYBL联赛2024年的比赛规则，参",
      "source": "虎嗅",
      "zh": "耐克裁掉19年“老员工”杜兰特，曾经的神鞋也卖不动了？"
+    },
+    {
+     "title": "Rust 1.101.0",
+     "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+     "pubDate": "Thu, 24 Dec 2026 14:10:34 +0000",
+     "summary": "Article URL: https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/ Comments URL: https://news.ycombinator.com/item?id=51037898 Points: 35 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "生锈 1.101.0"
     },
     {
      "title": "追觅科技：从700亿到50亿，一场“无边界”扩张的估值自由落体",
@@ -1898,6 +1906,14 @@ window.INDUSTRY_DATA = {
      "zh": "人形机器人进厂，自动化设备榜前十有五家工控企业"
     },
     {
+     "title": "Loyal Puli 1.5",
+     "link": "https://loyal.ai/puli1.5",
+     "pubDate": "Thu, 24 Dec 2026 13:33:24 +0000",
+     "summary": "Article URL: https://loyal.ai/puli1.5 Comments URL: https://news.ycombinator.com/item?id=51037432 Points: 45 # Comments: 13",
+     "source": "Hacker News",
+     "zh": "忠诚埔里1.5"
+    },
+    {
      "title": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance&apos;s CEO as the head of the AI unit Seed (The Information)",
      "link": "https://www.techmeme.com/261224/p17#a261224p17",
      "pubDate": "Thu, 24 Dec 2026 08:30:00 -0500",
@@ -1906,12 +1922,28 @@ window.INDUSTRY_DATA = {
      "zh": "资料来源：2025 年加入字节跳动的前 DeepMind 研究员吴永辉，在被字节跳动 CEO 接替担任 AI 部门 Seed 负责人后即将离职（The Information）"
     },
     {
+     "title": "Show HN: BUSE – Block Devices in Userspace",
+     "link": "https://github.com/guilt/buse",
+     "pubDate": "Thu, 24 Dec 2026 13:12:45 +0000",
+     "summary": "Article URL: https://github.com/guilt/buse Comments URL: https://news.ycombinator.com/item?id=51037202 Points: 11 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "显示 HN：BUSE – 用户空间中的块设备"
+    },
+    {
      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
      "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
      "pubDate": "Thu, 24 Dec 2026 13:00:41 +0000",
      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
      "source": "Ars Technica",
      "zh": "2026 年最好的技术并不是公司希望我购买的东西"
+    },
+    {
+     "title": "OpenAI has banned composing music in Codex",
+     "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+     "pubDate": "Thu, 24 Dec 2026 12:47:51 +0000",
+     "summary": "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 122 # Comments: 54",
+     "source": "Hacker News",
+     "zh": "OpenAI 禁止在 Codex 中创作音乐"
     },
     {
      "title": "A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters)",
@@ -1928,38 +1960,6 @@ window.INDUSTRY_DATA = {
      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
      "source": "Ars Technica",
      "zh": "我们对 2026 年航天领域做出了一些重大预测。我们做得怎么样？"
-    },
-    {
-     "title": "OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI)",
-     "link": "https://www.techmeme.com/261224/p15#a261224p15",
-     "pubDate": "Thu, 24 Dec 2026 06:30:01 -0500",
-     "summary": "OpenAI : OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 &nbsp; &mdash;&nbsp; Update on December 23, 2026: We are sharing an interim update to our November report.&nbsp; The most significan",
-     "source": "Techmeme",
-     "zh": "OpenAI 更新了其聚合能力指标 (ECI)，添加了 7 个内部模型，显示 2026 年能力得分将提高 22 分，高于 2025 年的约 9 分 (OpenAI)"
-    },
-    {
-     "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
-     "link": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
-     "pubDate": "Thu, 24 Dec 2026 11:30:00 +0000",
-     "summary": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more.",
-     "source": "WIRED",
-     "zh": "6 个最佳预付费电话套餐 (2026)：Tello、Boost、Google Fi 等"
-    },
-    {
-     "title": "Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have \"substantially different creative writing styles\" (Pangram)",
-     "link": "https://www.techmeme.com/261224/p14#a261224p14",
-     "pubDate": "Thu, 24 Dec 2026 06:10:01 -0500",
-     "summary": "Pangram : Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have &ldquo;substantially different creative writing styles&rdquo; &nbsp; &mdash;&nbsp; Pangram 4.2 is an AI detection model released by Pangram Labs.&nbsp; Pangram 4.2 is a retraining o",
-     "source": "Techmeme",
-     "zh": "Pangram 发布了 Pangram 4.2，改进了对 GPT-6.3 Astra 等具有“截然不同的创意写作风格”的前沿 AI 模型的检测 (Pangram)"
-    },
-    {
-     "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
-     "link": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
-     "pubDate": "Thu, 24 Dec 2026 11:02:00 +0000",
-     "summary": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?",
-     "source": "WIRED",
-     "zh": "EcoFlow Titan 5000 Plus 评论：值得购买停电保险吗？"
     }
    ]
   },
@@ -2218,12 +2218,36 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "American Customer Satisfaction ETF declares $0.699 dividend",
+     "link": "https://seekingalpha.com/news/4686636-american-customer-satisfaction-etf-declares-0_699-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 10:02:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "美国客户满意度 ETF 宣布派息 0.699 美元"
+    },
+    {
      "title": "Long-shot trade eyes $700M if 10-year U.S. Treasury yield falls below 4%",
      "link": "https://seekingalpha.com/news/4686629-long-shot-trade-eyes-700m-if-10-year-u-s-treasury-yield-falls-below-4-percent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 24 Dec 2026 10:01:38 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "如果10年期美国国债收益率跌破4%，贸易目标将达到7亿美元"
+    },
+    {
+     "title": "ST龙大：公司生产经营正常 重整工作有序推进",
+     "link": "https://finance.eastmoney.com/news/11215,202612243963678471.html",
+     "pubDate": "Thu, 24 Dec 2026 23:01:35 +0800",
+     "summary": "12月24日，A股ST板块多家企业先后大幅下跌，板块内个股分时走势相似度较高，盘中多个时段出现快速下跌的情形，显示板块内资金情绪明显趋弱。 《中国经营报》记者了解到， ST龙大 （002726.SZ）今日盘中11时左右突然加速下跌触及跌停，此前该公司因可转债最终兑付、接连签署《重整投资协议》等事项备受市场关注。关于跌停原因以及重整相关进展等市场集中关注的问题，公司工作人员表示， 公司生产经营正常开展，目前公司重整工作正在有序推进 ，后续涉及到需披露的事项，公司将按照相关规定在指定信息披露媒体进行披露。 相关信息显示，2026年7月 ST龙大 启动预重整，此后招募吸引了27家投资人报名，公司于1",
+     "source": "东方财富股票",
+     "zh": "ST龙大：公司生产经营正常 重整工作有序推进"
+    },
+    {
+     "title": "拟引资25亿元！中国一重子公司获5大金融机构增资，包括农银投资、工融金投等",
+     "link": "https://finance.eastmoney.com/news/11215,202612243963678758.html",
+     "pubDate": "Thu, 24 Dec 2026 23:01:34 +0800",
+     "summary": "12月24日盘后， 中国一重 （601106.SH，股价2.65元）披露，公司董事会会议日前已审议通过相关议案，拟引入农银金融资产投资有限公司等5家金融类第三方投资者，对控股子公司一重集团大连核电石化有限公司（以下简称标的公司）实施增资——即实施 市场化债转股 。 本次增资总金额合计 25亿元 ，采用非公开协议方式进行。 根据公告披露，增资资金将专项用于偿还公司合并报表范围内以 银行 贷款为主的存量金融机构债务。交易完成后， 中国一重 及其控股股东仍将保持对标的公司的控股地位。 五家金融机构出资25亿元专项偿债 本次拟引入的5家投资者均为金融资产投资公司及其管理的股权投资机构。 各方均以自有资",
+     "source": "东方财富股票",
+     "zh": "拟引资25亿元！中国一重子公司获5大金融机构增资，包括农银投资、工融金投等"
     },
     {
      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
@@ -2258,6 +2282,14 @@ window.INDUSTRY_DATA = {
      "zh": "Roundhill Magnificent Seven Covered Call ETF 宣布股息 0.2074 美元"
     },
     {
+     "title": "比特币涨破49000美元，日内涨4.19%",
+     "link": "https://stock.eastmoney.com/news/1439,202612243963678531.html",
+     "pubDate": "Thu, 24 Dec 2026 22:59:44 +0800",
+     "summary": "24日晚间，比特币涨破49000美元，日内涨4.19%。 （文章来源：中新经纬）",
+     "source": "东方财富股票",
+     "zh": "比特币涨破49000美元，日内涨4.19%"
+    },
+    {
      "title": "Morgan Dempsey Large Cap Value ETF declares $0.18 dividend",
      "link": "https://seekingalpha.com/news/4686633-morgan-dempsey-large-cap-value-etf-declares-0_18-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 24 Dec 2026 09:59:28 -0500",
@@ -2274,6 +2306,14 @@ window.INDUSTRY_DATA = {
      "zh": "美股加密货币概念股走高 Strategy涨近5%"
     },
     {
+     "title": "上海发布AI驱动创新创业新政 打造全球OPC创业首选地",
+     "link": "https://finance.eastmoney.com/news/11362,202612243963678386.html",
+     "pubDate": "Thu, 24 Dec 2026 22:58:54 +0800",
+     "summary": "上证报中国证券网讯（记者宋薇萍）随着 人工智能 加速重构创业组织方式和产业生产模式，上海聚焦不断涌现的初创微型企业（简称“OPC”），出台了新一轮扶持政策。 近日，上海市政府办公厅印发《上海市关于加快 人工智能 驱动创新创业生态建设的实施意见》（简称“实施意见”），上海市经济信息化委同步印发《上海市关于加快 人工智能 驱动创新创业生态建设的若干措施》（简称“沪十条”）。 在12月23日举行的上海市政府新闻通气会上，上海市经济信息化委副主任蒲亚鹏表示，两份文件聚焦OPC发展所需的空间、要素、路径、服务，着力营造开放包容、活力迸发的创业氛围，将上海建设成为 全球OPC创业首选地 。 OPC即借助大",
+     "source": "东方财富股票",
+     "zh": "上海发布AI驱动创新创业新政 打造全球OPC创业首选地"
+    },
+    {
      "title": "Freedom 100 Emerging Markets ETF declares $0.7922 dividend",
      "link": "https://seekingalpha.com/news/4686632-freedom-100-emerging-markets-etf-declares-0_7922-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 24 Dec 2026 09:58:24 -0500",
@@ -2288,46 +2328,6 @@ window.INDUSTRY_DATA = {
      "summary": "Anthropic 盘中一度上涨4.5%，创下新的记录新高，最新总市值约2.1万亿美元。 （文章来源：财联社）",
      "source": "东方财富股票",
      "zh": "Anthropic创下新的记录新高"
-    },
-    {
-     "title": "今夜！A股 三大利好来袭！",
-     "link": "https://finance.eastmoney.com/news/1354,202612243963677058.html",
-     "pubDate": "Thu, 24 Dec 2026 22:57:04 +0800",
-     "summary": "多则利好消息传来！ 首先， 央行行长潘功胜与证监会主席吴清12月24日举行会谈 。双方就共同推动用好支持资本市场两项工具，进一步优化中央汇金公司的 类“平准基金”功能 ，提供充足流动性保障等议题进行了深入讨论。 其次，A股 存储芯片 龙头 兆易创新 （603986）的实控人火速完成 增持计划 ，另有多家A股公司抛出增持或 回购计划 。 第三， 国际投行密集看多中国资产 。 高盛 预计2027年 MSCI中国 指数和沪深300指数将分别升至85点和4500点。 一场重要会谈 12月24日傍晚，据央行网站消息，2026年12月24日，中国人民 银行 行长潘功胜与中国证监会主席吴清举行会谈。双方就共",
-     "source": "东方财富股票",
-     "zh": "今夜！A股 三大利好来袭！"
-    },
-    {
-     "title": "加密货币走高",
-     "link": "https://finance.eastmoney.com/news/11790,202612243963676379.html",
-     "pubDate": "Thu, 24 Dec 2026 22:56:26 +0800",
-     "summary": "加密货币走高，截至目前，比特币日内涨4.84%，报48936美元；以太坊涨4.85%，报1573.95美元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "加密货币走高"
-    },
-    {
-     "title": "翰森制药：阿美替尼三项新增适应症申请获英国药品与保健品监管局确认受理",
-     "link": "https://hk.eastmoney.com/news/1535,202612243963678145.html",
-     "pubDate": "Thu, 24 Dec 2026 22:55:50 +0800",
-     "summary": "翰森制药 (03692.HK)公告，近日，本集团 创新药 阿美替尼的三项新增适应症申请已获英国药品与 保健品 监管局确认受理。适应症分别为：(i)用于既往接受过手术完全切除、具有表皮生长因子受体(EGFR)突变的II-IIIB期非小细胞肺癌(NSCLC)成人患者的辅助治疗；(ii)用于接受含铂放化疗期间或之后未出现疾病进展，及具有EGFR突变的局部晚期、不可切除(III期)NSCLC成人患者的治疗；以及(iii)联合培美曲塞和铂类化疗药物用于具有EGFR突变的晚期NSCLC成人患者的一线治疗。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "翰森制药：阿美替尼三项新增适应症申请获英国药品与保健品监管局确认受理"
-    },
-    {
-     "title": "Coinbase sees tokenization, stablecoins and onchain trading driving crypto growth in 2027",
-     "link": "https://seekingalpha.com/news/4686628-coinbase-sees-tokenization-stablecoins-and-onchain-trading-driving-crypto-growth-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 09:55:24 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Coinbase 认为代币化、稳定币和链上交易将推动 2027 年加密货币增长"
-    },
-    {
-     "title": "优必选机器人跨界“卖奶茶”！CFO详解商业化新布局",
-     "link": "https://finance.eastmoney.com/news/11223,202612243963676180.html",
-     "pubDate": "Thu, 24 Dec 2026 22:54:55 +0800",
-     "summary": "【导读】 优必选 拓展商业服务场景，张钜预计2027年工业场景部分岗位有望实现规模化收入 继进入 汽车 制造、 消费电子 等工业场景后， 优必选 将 机器人 带进了奶茶店。 12月24日，中国基金报记者获悉， 优必选 与新茶饮品牌茉莉奶白联合打造的 全球首家茉莉奶白具身智能 机器人 茶饮旗舰店 ，将于12月28日正式开业。不同类型的 机器人 将在门店承担迎宾、点单、制茶、互动等工作。 “奶茶店只是商业服务的一个开始。”优必选CFO兼董秘张钜在接受记者采访时表示，相较于工业制造和家庭消费场景，商业服务场景的需求更为多元，有望为具身智能 机器人 打开新的市场空间。 在张钜看来，随着大模型技术持续突",
-     "source": "东方财富股票",
-     "zh": "优必选机器人跨界“卖奶茶”！CFO详解商业化新布局"
     },
     {
      "title": "圣诞节前夕AI交易延续复苏，标普有望录得周线两连涨，Anthropic涨超4%，美债持平，金涨油跌",
@@ -2663,7 +2663,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 16:25:56 +0000",
      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
      "source": "Quanta Magazine",
-     "zh": "旗舰假说的反驳让计算机科学家感到震惊"
+     "zh": "旗舰假设的反驳让计算机科学家感到震惊"
     },
     {
      "title": "Following health tips can take up to 22 hours daily. Who has that?",
@@ -2698,12 +2698,12 @@ window.INDUSTRY_DATA = {
      "zh": "是什么导致 2026 年出现异常炎热和暴风雨？厄尔尼诺现象只是答案的一部分。"
     },
     {
-     "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-     "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-     "pubDate": "Fri, 18 Dec 2026 23:23:02 +0000",
-     "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
-     "source": "Ars Technica Science",
-     "zh": "化学家将空气中的二氧化碳转化为可回收塑料"
+     "title": "White-tailed deer could help Rudolph pull Santa’s sleigh",
+     "link": "https://www.sciencenews.org/article/white-tailed-deer-rudolph-santa-uv",
+     "pubDate": "Fri, 18 Dec 2026 17:15:03 +0000",
+     "summary": "Like Rudolph’s red nose, the tails and some glands of white-tailed deer glow. But only under ultraviolet light.",
+     "source": "Science News",
+     "zh": "白尾鹿可以帮助鲁道夫拉圣诞老人的雪橇"
     }
    ]
   }

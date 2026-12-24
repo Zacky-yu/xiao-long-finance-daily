@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/25 00:55:20",
+ "generated_at": "2026/12/25 01:12:13",
  "recent_days": 7,
  "industries": [
   {
@@ -257,12 +257,28 @@
    "total": 9,
    "items": [
     {
+     "title": "2026 review: From selling intelligence to work, AI agents promise productivity revolution, but can the economics keep up?",
+     "link": "https://www.digitimes.com/news/a20261221VL222/2027-tech-outlook-ai-agent-data-demand-openai-software.html",
+     "pubDate": "Thu, 24 Dec 2026 16:35:00 GMT",
+     "summary": "In 2026, the artificial intelligence (AI) industry's competitive battleground shifted from developing models capable of generating sophisticated responses to building systems capable of executing complex tasks. As AI agents gained access to enterprise data, software applications, and computing envir",
+     "source": "DIGITIMES",
+     "zh": "2026 review: From selling intelligence to work, AI agents promise productivity revolution, but can the economics keep up?"
+    },
+    {
      "title": "Agentic AI is Making Memory and Packaging Part of the Compute Problem",
      "link": "https://semiwiki.com/semiconductor-manufacturers/applied-materials/377617-agentic-ai-is-making-memory-and-packaging-part-of-the-compute-problem/",
      "pubDate": "Thu, 24 Dec 2026 16:00:38 +0000",
      "summary": "IEDM 2026 broke another record this year with both papers submitted and registrations. This has been an amazing year for the semiconductor industry, absolutely. In addition to the conference there are private dinners and other offsite events. This dinner panel was sponsored by Applied Materials. The",
      "source": "SemiWiki",
      "zh": "Agentic AI is Making Memory and Packaging Part of the Compute Problem"
+    },
+    {
+     "title": "Fable: Lincolnshire Logic",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 14:05:45 +0000",
+     "summary": "179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass […] The post Fable: Lincolnshire Logic appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Fable: Lincolnshire Logic"
     },
     {
      "title": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster",
@@ -289,6 +305,14 @@
      "zh": "Spain’s Tech Investment Chief Outlines a Photonics Strategy"
     },
     {
+     "title": "Merry Christmas! But the Web never sleeps…",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 12:00:00 +0000",
+     "summary": "A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. The post Merry Christmas! But the Web never sleeps… appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Merry Christmas! But the Web never sleeps…"
+    },
+    {
      "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
      "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
      "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
@@ -297,12 +321,12 @@
      "zh": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia"
     },
     {
-     "title": "Physical AI could extend stretchable display tech to robot e-skin",
-     "link": "https://www.digitimes.com/news/a20261224PD228/technology-display-robot-foldable-automotive.html",
-     "pubDate": "Thu, 24 Dec 2026 08:55:00 GMT",
-     "summary": "Display technology is advancing from foldable and rollable designs toward stretchable displays. As automotive displays and physical AI applications gain momentum, free-form displays may become a next-generation human-machine interface, while related stretchable electronic technologies may extend to ",
-     "source": "DIGITIMES",
-     "zh": "Physical AI could extend stretchable display tech to robot e-skin"
+     "title": "Renesas and Atom hook up for humanoid robot ICs",
+     "link": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 08:56:55 +0000",
+     "summary": "Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom […] The post Renesas and Atom hook up for humanoid robot ICs appeared first on Electronics Wee",
+     "source": "Electronics Weekly",
+     "zh": "Renesas and Atom hook up for humanoid robot ICs"
     },
     {
      "title": "BlackBerry's playbook: How Western automakers could cash in on patents",
@@ -311,6 +335,14 @@
      "summary": "After the iPhone upended its phone business, BlackBerry made a decisive move: it sold 32,000 noncore legacy patents to fund its transformation. In the third quarter, revenue at its automotive software unit, QNX, hit a record high. Germany's auto industry, by contrast, is short of cash amid the shift",
      "source": "DIGITIMES",
      "zh": "BlackBerry's playbook: How Western automakers could cash in on patents"
+    },
+    {
+     "title": "Physical AI could extend stretchable display tech to robot e-skin",
+     "link": "https://www.digitimes.com/news/a20261224PD228/technology-display-robot-foldable-automotive.html",
+     "pubDate": "Thu, 24 Dec 2026 08:55:00 GMT",
+     "summary": "Display technology is advancing from foldable and rollable designs toward stretchable displays. As automotive displays and physical AI applications gain momentum, free-form displays may become a next-generation human-machine interface, while related stretchable electronic technologies may extend to ",
+     "source": "DIGITIMES",
+     "zh": "Physical AI could extend stretchable display tech to robot e-skin"
     },
     {
      "title": "Networking chip vendors have two growth drivers despite shaky chip demand outlook",
@@ -329,12 +361,28 @@
      "zh": "SK Hynix seeks Korean probe card suppliers as HBM demand surges"
     },
     {
-     "title": "Polytronics says embedded die substrates deliver 6x performance, TCLAD orders strong",
-     "link": "https://www.digitimes.com/news/a20261224PD222/polytronics-technology-subsidiary-performance-embedded-2026.html",
-     "pubDate": "Thu, 24 Dec 2026 08:08:00 GMT",
-     "summary": "After five years of restructuring, Polytronics Technology's US subsidiary TCLAD has shown significant operational improvement since 2026 and is expected to stop weighing on the group's overall performance and become one of its next growth drivers. Polytronics expects its 2026 earnings to reach a nea",
-     "source": "DIGITIMES",
-     "zh": "Polytronics says embedded die substrates deliver 6x performance, TCLAD orders strong"
+     "title": "USA confronting electricity shortages",
+     "link": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:16:21 +0000",
+     "summary": "PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has […] The post USA confronting electricity shortages appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "USA confronting electricity shortages"
+    },
+    {
+     "title": "The role of MRSS in 6G",
+     "link": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:10:06 +0000",
+     "summary": "Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS […] The post The role of MRSS in 6G appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "The role of MRSS in 6G"
+    },
+    {
+     "title": "Qubits running on photons",
+     "link": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:09:18 +0000",
+     "summary": "In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. […] The post Qubits running on photons appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Qubits running on photons"
     },
     {
      "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
@@ -447,54 +495,6 @@
      "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Blog Review: Dec. 23"
-    },
-    {
-     "title": "Four Giants and a Wedding",
-     "link": "https://www.eetimes.com/four-giants-and-a-wedding/",
-     "pubDate": "Wed, 23 Dec 2026 01:00:00 +0000",
-     "summary": "OpenAI, Anthropic, Synopsys, and Cadence are squeezing AI-EDA startups; defensible data, proofs, and physics may decide winners. The post Four Giants and a Wedding appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Four Giants and a Wedding"
-    },
-    {
-     "title": "BluGlass files with SEC for proposed US IPO and Nasdaq listing",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/bluglass-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 21:06:39 GMT",
-     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public filing of a registration statement on Form F-1 with the US Securities and Exchange Commission (SEC) for a proposed initial public offering (US ",
-     "source": "Semiconductor Today",
-     "zh": "BluGlass files with SEC for proposed US IPO and Nasdaq listing"
-    },
-    {
-     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
-     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
-     "source": "Semiconductor Today",
-     "zh": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps"
-    },
-    {
-     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
-     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
-     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
-     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
-    },
-    {
-     "title": "2026 In Review: Faster Design, Harder To Trust",
-     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
-     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
-     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "2026 In Review: Faster Design, Harder To Trust"
-    },
-    {
-     "title": "The Top 6 Tech Policy Stories of 2026",
-     "link": "https://spectrum.ieee.org/top-tech-policy-news-2026",
-     "pubDate": "Mon, 21 Dec 2026 16:00:02 +0000",
-     "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address i",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "The Top 6 Tech Policy Stories of 2026"
     }
    ]
   },
@@ -1033,6 +1033,14 @@
      "zh": "PPL, Camus Energy partner on flexible interconnection for data centers"
     },
     {
+     "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
+     "link": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+     "pubDate": "Wed, 23 Dec 2026 10:34:13 -0500",
+     "summary": "The announcement follows Texas regulators&rsquo; approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.",
+     "source": "Utility Dive",
+     "zh": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania"
+    },
+    {
      "title": "Year in Review: IPP ContourGlobal on ‘solar after sunset’ and why Europe needs a better tolling and PPA culture",
      "link": "https://www.energy-storage.news/year-in-review-ipp-contourglobal-on-solar-after-sunset-and-why-europe-needs-a-better-tolling-and-ppa-culture/",
      "pubDate": "Wed, 23 Dec 2026 14:58:51 +0000",
@@ -1047,14 +1055,6 @@
      "summary": "For US PV manufacturing, 2026 was a year characterised by rapid evolution as trade policies began to bite, driving upstream growth.",
      "source": "PV Tech",
      "zh": "The PV Review, 2026: US solar manufacturing moves upstream"
-    },
-    {
-     "title": "Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion",
-     "link": "https://www.energy-storage.news/year-in-review-organic-flow-battery-tech-startup-cmblu-on-why-the-market-needs-more-than-lithium-ion/",
-     "pubDate": "Wed, 23 Dec 2026 13:38:05 +0000",
-     "summary": "Year in Review series perspectives, from long-duration energy storage (LDES) to data centres, from Giovanni Damato, President of CMBLU Energy",
-     "source": "Energy Storage News",
-     "zh": "Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion"
     }
    ]
   },
@@ -1649,12 +1649,12 @@
      "zh": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner"
     },
     {
-     "title": "F5 Bets Agent Intent will Become a Critical Security Control",
+     "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
      "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
      "pubDate": "Wed, 23 Dec 2026 22:51:14 GMT",
      "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
      "source": "Dark Reading",
-     "zh": "F5 Bets Agent Intent will Become a Critical Security Control"
+     "zh": "F5 Bets Agent Intent Will Become a Critical Security Control"
     },
     {
      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -1721,12 +1721,28 @@
    "total": 18,
    "items": [
     {
+     "title": "7.47亿AI 相关投入落地，绑定Kimi、DeepSeek 的汤臣倍健能否改写增长逻辑？",
+     "link": "https://www.huxiu.com/article/4916765.html?f=rss",
+     "pubDate": "Fri, 25 Dec 2026 01:00:59 +0800",
+     "summary": "本文来自微信公众号： 大公产经晚间消息 ，作者：大公科技 卖蛋白粉的把钱砸给Kimi和DeepSeek，账算得过来吗？ 放在两年前，这像一句财经圈的段子；放到2026年末，这成了“保健品一哥”汤臣倍健（300146.SZ）最真实的资金去向。 12月21日晚间，汤臣倍健发布进展公告：正式签署F轮《增资协议》，再掏7000万元认购北京月之暗面科技股份有限公司（Kimi开发商）新增股份。 截图自汤臣倍健公告 值得注意的是，这是它年内第三次押注月之暗面——三笔砸下去累计约1.75亿元，换回的持股比例是精准到小数点后两位的0.13%（相比前两笔多花7000万元，持股比例仅净增0.01个百分点，系新股摊薄",
+     "source": "虎嗅",
+     "zh": "7.47亿AI 相关投入落地，绑定Kimi、DeepSeek 的汤臣倍健能否改写增长逻辑？"
+    },
+    {
      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
      "pubDate": "Thu, 24 Dec 2026 16:38:02 +0000",
      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
      "source": "TechCrunch",
      "zh": "Maven Pet tracks your dog’s vitals so you can chew them over with AI"
+    },
+    {
+     "title": "砺算发布 30.0.2260.1155 显卡驱动：修复《白银之城》《影之刃零》《QQ 炫舞》《卡拉彼丘》等游戏问题",
+     "link": "https://www.ithome.com/1/047/240.htm",
+     "pubDate": "Thu, 24 Dec 2026 16:37:58 GMT",
+     "summary": "IT之家 12 月 25 日消息，砺算科技于 12 月 24 日发布了最新的 v30.0.2260.1155 显卡驱动，适用于 Windows 系统。 此次更新，控制面板新增风扇静音模式，并为 Win+G 录屏及远程桌面增加硬件编码支持。同时修复 OBS 特定 FPS 下花屏、PotPlayer 窗口缩放、腾讯视频切换码流分辨率等问题。 系统层面，该版本驱动修复了 Windows 10 息屏后低概率无法唤醒、屏幕夜间模式强度调整、特定显示模式下 HDR 无法打开，以及特定 src / dst 分辨率组合下部分 App 显示错误。 游戏方面，此次驱动更新修复了多款作品启动异常，包括《从军》《死神",
+     "source": "IT之家",
+     "zh": "砺算发布 30.0.2260.1155 显卡驱动：修复《白银之城》《影之刃零》《QQ 炫舞》《卡拉彼丘》等游戏问题"
     },
     {
      "title": "假如我有个给马斯克做零件的朋友",
@@ -1737,12 +1753,12 @@
      "zh": "假如我有个给马斯克做零件的朋友"
     },
     {
-     "title": "SpaceX employee died after pressured to work 80 hrs/wk, denied medical leave",
-     "link": "https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169",
-     "pubDate": "Thu, 24 Dec 2026 16:31:38 +0000",
-     "summary": "Article URL: https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169 Comments URL: https://news.ycombinator.com/item?id=51039616 Points: 37 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "SpaceX employee died after pressured to work 80 hrs/wk, denied medical leave"
+     "title": "Anthropic 新模型拒绝回答数学问题",
+     "link": "https://www.solidot.org/story?sid=86251",
+     "pubDate": "Fri, 25 Dec 2026 00:22:35 +0800",
+     "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处。多伦多大学数学教授 Daniel Litt 表示，他向 Opus 5.6 提出了一个算术几何问题后，立即被降级到较弱的型号 Opus 5.5，他认为这非常荒诞。瑞士苏黎世联邦理工学院计算机科学博士生 Jasper Dekoninck 运行衡量 AI 模型数学能力的基准测试 Ma",
+     "source": "Solidot",
+     "zh": "Anthropic 新模型拒绝回答数学问题"
     },
     {
      "title": "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查",
@@ -1836,7 +1852,7 @@
      "title": "The Hackintosh Is Back",
      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
      "pubDate": "Thu, 24 Dec 2026 15:42:51 +0000",
-     "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 104 # Comments: 44",
+     "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 123 # Comments: 54",
      "source": "Hacker News",
      "zh": "The Hackintosh Is Back"
     },
@@ -1879,14 +1895,6 @@
      "summary": "在 AI 辅助漏洞发现的时代，安全漏洞从披露到被利用的时间间隔越来越短。以前开发漏洞利用需要耗费数天甚至更长时间，因此不同时区响应新披露安全漏洞的几小时差异并不重要。但在 AI 时代，当一个时区的工作时段披露了一个安全漏洞，另一个时区的开发者在睡醒之后可能会发现漏洞利用已经开始了。Python 软件基金会的安全开发者 Seth Larson 探讨了时区如何影响漏洞响应速度。他分析了 2026 年的 CVE 数据集，发现位于 UTC+4 到 UTC+8 时区的开发者面临明显的漏洞响应时间差异的影响。他还发现漏洞在星期几公布也很重要，一个地方是星期五，另一个地方可能已经开始过周末了。他建议尽量避免",
      "source": "Solidot",
      "zh": "时区如何影响漏洞响应速度"
-    },
-    {
-     "title": "用废塑料制作蛋白棒？MIT 用细菌将塑料废弃物转化为维生素和牛肉蛋白",
-     "link": "https://www.ithome.com/1/047/234.htm",
-     "pubDate": "Thu, 24 Dec 2026 15:29:28 GMT",
-     "summary": "IT之家 12 月 24 日消息，麻省理工学院（MIT）科研人员开发出一种利用塑料废弃物生产营养物质的新方法。 他们通过基因工程改造土壤细菌，使其将塑料废物衍生化合物转化为核黄素、β-胡萝卜素和牛源蛋白，并以此制作出蛋白棒原型。 相关研究于当地时间 12 月 24 日发表于《Nature Chemical Engineering》。第一作者丹尼尔 · 尤（Daniel Yoo）为 MIT 前博士后、现德州理工大学化学工程助理教授。 据 MIT 官方介绍，美国每年产生超过 4000 万吨塑料废弃物。由于聚乙烯等塑料具有稳定的化学结构，微生物难以直接分解。研究团队因此采用化学与生物相结合的两阶段处",
-     "source": "IT之家",
-     "zh": "用废塑料制作蛋白棒？MIT 用细菌将塑料废弃物转化为维生素和牛肉蛋白"
     },
     {
      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
@@ -1932,7 +1940,7 @@
      "title": "Rust 1.101.0",
      "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
      "pubDate": "Thu, 24 Dec 2026 14:10:34 +0000",
-     "summary": "Article URL: https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/ Comments URL: https://news.ycombinator.com/item?id=51037898 Points: 101 # Comments: 13",
+     "summary": "Article URL: https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/ Comments URL: https://news.ycombinator.com/item?id=51037898 Points: 111 # Comments: 14",
      "source": "Hacker News",
      "zh": "Rust 1.101.0"
     },
@@ -1951,14 +1959,6 @@
      "summary": "钛媒体 CES 2027「Talk to the World」系列活动之「中国品牌出海实战日」开放报名。",
      "source": "钛媒体",
      "zh": "CES首发之后，中国品牌绕不开的五个问题 ｜ 钛媒体 CES 2027"
-    },
-    {
-     "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
-     "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-     "pubDate": "Thu, 24 Dec 2026 13:45:26 +0000",
-     "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
-     "source": "TechCrunch",
-     "zh": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks"
     }
    ]
   },
@@ -2217,12 +2217,108 @@
    "total": 13,
    "items": [
     {
-     "title": "Electra Therapeutics advances 12% as shares rebound from four-day slide",
-     "link": "https://seekingalpha.com/news/4686648-electra-therapeutics-advances-12-as-shares-rebound-from-four-day-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 11:46:07 -0500",
+     "title": "N.Y. governor signs bill to extend data center moratorium through end of 2027",
+     "link": "https://seekingalpha.com/news/4686659-n-y-governor-signs-bill-to-extend-data-center-moratorium-through-end-of-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 12:04:34 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Electra Therapeutics advances 12% as shares rebound from four-day slide"
+     "zh": "N.Y. governor signs bill to extend data center moratorium through end of 2027"
+    },
+    {
+     "title": "Bitcoin rebounds to near $50K amid broader market rise, easing quantum worries",
+     "link": "https://seekingalpha.com/news/4686657-bitcoin-rebounds-to-near-50k-amid-broader-market-rise-easing-quantum-worries?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 12:00:53 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Bitcoin rebounds to near $50K amid broader market rise, easing quantum worries"
+    },
+    {
+     "title": "美股三大指数集体上涨 Anthropic股价创上市以来新高",
+     "link": "https://finance.eastmoney.com/news/1345,202612243963659924.html",
+     "pubDate": "Fri, 25 Dec 2026 01:00:18 +0800",
+     "summary": "美东时间周四，美股三大指数上涨，截至发稿，道指涨0.79%，纳指涨0.84%，标普500指数涨0.72%。 Anthropic 盘中最大涨幅超5%，股价创上市以来新高。 全球要闻 美股今晚提前3小时休市 美股今晚提前3小时休市，盘中交易时段为北京时间22:30至次日02:00，盘后交易时段为次日02:00至次日06:00。12月25日休市。 “芯片法案”后续会影响中美贸易吗？外交部：敦促美方不得推动法案落地实施 12月24日，外交部发言人郭嘉昆主持例行记者会。法新社记者提问，中美双方今天同意将贸易“休战”延长六个月。而这距离美国国会通过芯片立法仅过去了数天。中方是否理解或者说是否希望特朗普否决",
+     "source": "东方财富股票",
+     "zh": "美股三大指数集体上涨 Anthropic股价创上市以来新高"
+    },
+    {
+     "title": "Ford raises warning over Bronco, Escape exhaust leak",
+     "link": "https://seekingalpha.com/news/4686661-ford-raises-warning-over-bronco-escape-exhaust-leak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 12:00:16 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Ford raises warning over Bronco, Escape exhaust leak"
+    },
+    {
+     "title": "SpaceX称计划于12月27日从范登堡太空军基地发射猎鹰9号执行USSF-494任务",
+     "link": "https://finance.eastmoney.com/news/1354,202612253963697642.html",
+     "pubDate": "Fri, 25 Dec 2026 00:55:51 +0800",
+     "summary": "SpaceX 称计划于12月27日从范登堡太空军基地发射猎鹰9号执行USSF-494任务。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "SpaceX称计划于12月27日从范登堡太空军基地发射猎鹰9号执行USSF-494任务"
+    },
+    {
+     "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+     "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 16:55:00 GMT",
+     "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+     "source": "MarketWatch",
+     "zh": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’"
+    },
+    {
+     "title": "Gyre Therapeutics gains 12%, recovering from two-day slide",
+     "link": "https://seekingalpha.com/news/4686651-gyre-therapeutics-gains-12-recovering-from-two-day-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 11:52:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Gyre Therapeutics gains 12%, recovering from two-day slide"
+    },
+    {
+     "title": "X-Energy advances 9%, extending strong monthly gains",
+     "link": "https://seekingalpha.com/news/4686649-x-energy-advances-9-extending-strong-monthly-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 11:52:45 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "X-Energy advances 9%, extending strong monthly gains"
+    },
+    {
+     "title": "以色列前总理内塔尼亚胡：即使没有美国的支持，我也会攻击伊朗",
+     "link": "https://finance.eastmoney.com/news/1351,202612253963697472.html",
+     "pubDate": "Fri, 25 Dec 2026 00:52:42 +0800",
+     "summary": "以色列前总理内塔尼亚胡：即使没有美国的支持，我也会攻击伊朗。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "以色列前总理内塔尼亚胡：即使没有美国的支持，我也会攻击伊朗"
+    },
+    {
+     "title": "SpaceX(SPCX.O)：计划于12月27日从范登堡太空军基地发射猎鹰9号执行USSF-494任务",
+     "link": "https://stock.eastmoney.com/news/1611,202612253963697387.html",
+     "pubDate": "Fri, 25 Dec 2026 00:52:42 +0800",
+     "summary": "SpaceX (SPCX.O)：计划于12月27日从范登堡太空军基地发射猎鹰9号执行USSF-494任务。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "SpaceX(SPCX.O)：计划于12月27日从范登堡太空军基地发射猎鹰9号执行USSF-494任务"
+    },
+    {
+     "title": "长电科技：江阴厂区一厂房屋顶发生火情 未造成人员伤亡",
+     "link": "https://finance.eastmoney.com/news/11219,202612253963697522.html",
+     "pubDate": "Fri, 25 Dec 2026 00:52:12 +0800",
+     "summary": "长电科技 发布关于 长电科技 江阴厂区火情的情况说明，12月24日18时50分许，位于江阴的长电 先进封装 有限公司一厂房屋顶发生火情。公司立即启动突发事件应急预案，并全力配合消防部门开展灭火救援。火情已被及时扑灭，未造成人员伤亡。 事发时，该厂区正按计划开展例行停电检修及施工。经初步排查，过火范围主要位于厂房屋顶，未直接波及主要生产区域。 目前，起火原因仍在调查中，公司正协同相关单位开展后续评估与处置工作。公司将根据实际情况及时通报后续进展。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "长电科技：江阴厂区一厂房屋顶发生火情 未造成人员伤亡"
+    },
+    {
+     "title": "欧洲地中海地震中心：印度喜马偕尔邦发生5.0级地震，震源深度10.0公里",
+     "link": "https://finance.eastmoney.com/news/1351,202612253963697275.html",
+     "pubDate": "Fri, 25 Dec 2026 00:50:42 +0800",
+     "summary": "欧洲地中海地震中心：印度喜马偕尔邦发生5.0级地震，震源深度10.0公里。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "欧洲地中海地震中心：印度喜马偕尔邦发生5.0级地震，震源深度10.0公里"
+    },
+    {
+     "title": "Axon Enterprise climbs 6% as shares rebound from recent slide",
+     "link": "https://seekingalpha.com/news/4686662-axon-enterprise-climbs-6-as-shares-rebound-from-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 11:50:26 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Axon Enterprise climbs 6% as shares rebound from recent slide"
     },
     {
      "title": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -2233,22 +2329,6 @@
      "zh": "Is it fair to ask a family member for a loan right before Christmas?"
     },
     {
-     "title": "央企资产总额首超百万亿元意味着什么？专家：是全新的起点，但真正“家底”要看国有资本权益等指标",
-     "link": "https://finance.eastmoney.com/news/1352,202612253963696731.html",
-     "pubDate": "Fri, 25 Dec 2026 00:45:23 +0800",
-     "summary": "在12月23日至24日举行的中央企业负责人会议上，国务院国资委发布了一项重磅数据：今年1月至11月，中央企业实现增加值9.9万亿元，利润总额2.4万亿元。中央企业 资产总额首次突破百万亿元 。 央企资产总额首次突破百万亿元意味着什么？中国企业研究院首席研究员李锦在接受《每日经济新闻》记者书面采访时表示，跨过百万亿元这个门槛，传递出一个很明确的信号，央企作为国民经济的 压舱石作用越来越突出 。 “百万亿元规模是全新的起点，但国有资本做强做优做大，不等于一味追求规模，而是用好这笔庞大的国有资产，转化成更强的创新能力。”李锦说。 央企资产规模连续跨越多个台阶 国务院国资委主任程福波在中央企业负责人会",
-     "source": "东方财富股票",
-     "zh": "央企资产总额首超百万亿元意味着什么？专家：是全新的起点，但真正“家底”要看国有资本权益等指标"
-    },
-    {
-     "title": "California Resources CEO pushes for oil industry revival in his state",
-     "link": "https://seekingalpha.com/news/4686656-california-resources-ceo-pushes-for-oil-industry-revival-in-his-state?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 11:45:13 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "California Resources CEO pushes for oil industry revival in his state"
-    },
-    {
      "title": "Cyberattacks are driving the next big AI trade",
      "link": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
      "pubDate": "Thu, 24 Dec 2026 16:45:00 GMT",
@@ -2257,60 +2337,12 @@
      "zh": "Cyberattacks are driving the next big AI trade"
     },
     {
-     "title": "12天6板！002017澄清：尚未产生后量子密码领域相关收入",
-     "link": "https://finance.eastmoney.com/news/11215,202612253963696554.html",
-     "pubDate": "Fri, 25 Dec 2026 00:43:23 +0800",
-     "summary": "12个交易日、6个涨停板、区间涨幅60% —— 东信和平 （SZ002017，股价20.88元，总市值 121.19 亿元）成为12月“后量子密码”概念中热度最高的标的之一。 12月24日晚间，公司披露股票交易异常波动公告称，股票连续2个交易日（12月23日、12月24日）收盘价涨幅偏离值累计超过20%。公告明确，经公司核查，截至目前 尚未产生后量子密码领域相关收入 ，主营业务、基本面均未发生重大变化。 12个交易日6次涨停 据 同花顺 行情数据，本轮行情的起点是12月9日。当日 东信和平 以14.36元收盘，涨幅10.04%；12月10日、12月11 日连续两个交易日涨停，收盘价分别站上15",
-     "source": "东方财富股票",
-     "zh": "12天6板！002017澄清：尚未产生后量子密码领域相关收入"
-    },
-    {
-     "title": "S&P 500 approaches historic pre-Christmas streak amid early Christmas Eve close",
-     "link": "https://seekingalpha.com/news/4686660-sp-500-approaches-historic-pre-christmas-streak-amid-early-christmas-eve-close?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 11:42:20 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "S&P 500 approaches historic pre-Christmas streak amid early Christmas Eve close"
-    },
-    {
-     "title": "拜耳72.5亿美元“农达”和解案遭美国癌症患者上诉",
-     "link": "https://finance.eastmoney.com/news/1351,202612253963696369.html",
-     "pubDate": "Fri, 25 Dec 2026 00:40:08 +0800",
-     "summary": "数十名起诉德国拜耳（Bayer）、声称其“农达”（Roundup）除草剂致癌的原告，已就美国密苏里州法官批准该公司72.5亿美元和解方案一事提起上诉，令拜耳了结逾六万起相关诉讼的最新努力再生变数。上诉方之一（约50人）挑战和解的核心条款，尤其是法官允许将全美农达索赔纳入单一集体诉讼和解的裁定，一旦挑战成功可能导致整份协议瓦解。该案背景还叠加了美国政府对农达与癌症关联研究的重新审视。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "拜耳72.5亿美元“农达”和解案遭美国癌症患者上诉"
-    },
-    {
-     "title": "曾经年营收60亿元的房企，提前锁定退市！",
-     "link": "https://finance.eastmoney.com/news/11215,202612253963695921.html",
-     "pubDate": "Fri, 25 Dec 2026 00:39:25 +0800",
-     "summary": "12月24日盘后， *ST发展 （SZ000838，股价0.35元）披露《关于公司股票存在可能因股价低于面值被终止上市的第三次 风险提示 公告》。公告称，截至12月24日，公司股票收盘价格已 连续11个交易日均低于1元 ，收盘总市值已连续3个交易日低于5亿元。 二级市场上，公司股价年内持续走低：2026年初至12月24日，前复权累计跌幅为88.67%。 值得注意的是，公司股价在剩余9个交易日内，即使每日按10%涨停，收盘价最高也只能到0.84元左右——20个交易日连续低于1元已无回旋余地， 面值退市实质锁定 ，第20个交易日约在2027年1月7日。 令人唏嘘的是，这曾是一家 年营收60亿元的房",
-     "source": "东方财富股票",
-     "zh": "曾经年营收60亿元的房企，提前锁定退市！"
-    },
-    {
-     "title": "也门胡塞武装：沙特阿拉伯空军对首都萨那等地进行了146次空袭",
-     "link": "https://finance.eastmoney.com/news/1351,202612253963696295.html",
-     "pubDate": "Fri, 25 Dec 2026 00:38:24 +0800",
-     "summary": "也门胡塞武装：沙特阿拉伯空军对首都萨那等地进行了146次空袭，目标是民用设施。自冲突升级以来，沙特和美国的联军总共进行了9162次空袭和导弹攻击。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "也门胡塞武装：沙特阿拉伯空军对首都萨那等地进行了146次空袭"
-    },
-    {
-     "title": "Broadcom validating Samsung's next-gen packaging could create leverage: Wedbush",
-     "link": "https://seekingalpha.com/news/4686658-broadcom-validating-samsungs-next-gen-packaging-could-create-leverage-wedbush?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 11:37:30 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Broadcom validating Samsung's next-gen packaging could create leverage: Wedbush"
-    },
-    {
-     "title": "俄罗斯经济发展部长马克西姆·列舍特尼科夫当选俄外贸银行（VTB）监事会主席",
-     "link": "https://finance.eastmoney.com/news/1351,202612253963696479.html",
-     "pubDate": "Fri, 25 Dec 2026 00:37:23 +0800",
-     "summary": "俄罗斯经济发展部长马克西姆·列舍特尼科夫当选俄外贸 银行 （VTB）监事会主席。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "俄罗斯经济发展部长马克西姆·列舍特尼科夫当选俄外贸银行（VTB）监事会主席"
+     "title": "七部门发文！30项举措护航民营经济，这类企业可按规定申请缓缴社保费",
+     "link": "http://www.eeo.com.cn/2026/1225/1139131.shtml",
+     "pubDate": "Fri, 25 Dec 2026 00:39:15 +0800",
+     "summary": "每经记者｜周逸斐每经编辑｜杜宇 为全面落实民营经济促进法，进一步优化民营经济发展环境，激发民间投资活力，12月24日，国家发改委等七部门发布《关于深入贯彻民营经济促进法实施“法治护航民营经济”行动若干重点举措的通知》（以下简称《通知》）。 《通知》坚持问题导向和目标导向，围绕保障公平竞争、规范涉企执法、依法保护合法权益、完善投资融资支持机制、...",
+     "source": "经济观察网",
+     "zh": "七部门发文！30项举措护航民营经济，这类企业可按规定申请缓缴社保费"
     },
     {
      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
@@ -2329,36 +2361,12 @@
      "zh": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
     },
     {
-     "title": "美股三大指数集体上涨 Anthropic股价创上市以来新高",
-     "link": "https://finance.eastmoney.com/news/1345,202612243963659924.html",
-     "pubDate": "Fri, 25 Dec 2026 00:23:39 +0800",
-     "summary": "美东时间周四，美股三大指数上涨，截至发稿，道指涨0.79%，纳指涨0.84%，标普500指数涨0.72%。 Anthropic 盘中最大涨幅超5%，股价创上市以来新高。 全球要闻 美股今晚提前3小时休市 美股今晚提前3小时休市，盘中交易时段为北京时间22:30至次日02:00，盘后交易时段为次日02:00至次日06:00。12月25日休市。 “芯片法案”后续会影响中美贸易吗？外交部：敦促美方不得推动法案落地实施 12月24日，外交部发言人郭嘉昆主持例行记者会。法新社记者提问，中美双方今天同意将贸易“休战”延长六个月。而这距离美国国会通过芯片立法仅过去了数天。中方是否理解或者说是否希望特朗普否决",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数集体上涨 Anthropic股价创上市以来新高"
-    },
-    {
      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
      "pubDate": "Thu, 24 Dec 2026 16:15:00 GMT",
      "summary": "“Her employer does not offer any retirement plan.”",
      "source": "MarketWatch",
      "zh": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?"
-    },
-    {
-     "title": "Agility Robotics resumes rally on factory deployment hopes, Morgan Stanley nod",
-     "link": "https://seekingalpha.com/news/4686653-agility-robotics-resumes-rally-on-factory-deployment-hopes-morgan-stanley-nod?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 11:11:37 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Agility Robotics resumes rally on factory deployment hopes, Morgan Stanley nod"
-    },
-    {
-     "title": "Midday Need to Know: Rare earth stocks slide, diesel prices fall below $5 & more",
-     "link": "https://seekingalpha.com/news/4686655-midday-need-to-know-rare-earth-stocks-slide-diesel-prices-fall-below-5-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 11:08:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Midday Need to Know: Rare earth stocks slide, diesel prices fall below $5 & more"
     },
     {
      "title": "Business is booming in the year-round Christmas town",
@@ -2385,22 +2393,6 @@
      "zh": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way"
     },
     {
-     "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-     "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-     "pubDate": "Thu, 24 Dec 2026 16:00:00 GMT",
-     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-     "source": "MarketWatch",
-     "zh": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart"
-    },
-    {
-     "title": "伦敦金属交易所再度下调铝合约升水上限及延期交割机制",
-     "link": "https://finance.eastmoney.com/news/1345,202612243963679392.html",
-     "pubDate": "Thu, 24 Dec 2026 23:04:39 +0800",
-     "summary": "伦敦金属交易所（LME）发布通知称，鉴于 铝 市场持续出现异常状况，决定将 铝 合约Tom-Next每日现货升水上限由现货价格的0.5%下调至0.25%，同时将空头延期交割机制的每日上限由现货价格的0.5%下调至0.25%。上述调整立即生效，相关措施为临时性安排，LME将持续评估市场情况。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "伦敦金属交易所再度下调铝合约升水上限及延期交割机制"
-    },
-    {
      "title": "圣诞节前夕AI交易延续复苏，标普有望录得周线两连涨，Anthropic涨超4%，美债持平，金涨油跌",
      "link": "https://wallstreetcn.com/articles/3788839",
      "pubDate": "Thu, 24 Dec 2026 22:48:22 +0800",
@@ -2425,22 +2417,6 @@
      "zh": "实测腾讯首个金融Personal Agent"
     },
     {
-     "title": "莲花汽车调整营销体系 欲以圈层运营推进增长",
-     "link": "http://www.eeo.com.cn/2026/1224/1139109.shtml",
-     "pubDate": "Thu, 24 Dec 2026 22:30:51 +0800",
-     "summary": "此次营销体系调整是莲花汽车战略转向的最新动作，当莲花从“纯电新势力”回归到“混动+燃油+纯电”的多动力组合，且2027年缺乏全新产品时，营销职能的重心将从追求声量的大众曝光，转向存量用户的深度运营。",
-     "source": "经济观察网",
-     "zh": "莲花汽车调整营销体系 欲以圈层运营推进增长"
-    },
-    {
-     "title": "交易商协会：坚持“零容忍” 进一步强化自律管理",
-     "link": "http://www.eeo.com.cn/2026/1224/1139103.shtml",
-     "pubDate": "Thu, 24 Dec 2026 22:26:09 +0800",
-     "summary": "上证报中国证券网讯（记者 范子萌）记者今日获悉，交易商协会于12月24日组织召开银行间市场乱象整治暨促进债券市场高质量发展座谈会，座谈会由交易商协会副会长徐忠主持。 与会机构一致认为，当前低价承销、一二级倒挂等突出问题不仅不利于债券市场健康可持续发展，还会损害市场机构的执业质量、制约行业专业化发展，影响债券市场服务实体经济质效。良好的市场生态需要发行人、主承销商、投资人等市场各方共同维护。 <...",
-     "source": "经济观察网",
-     "zh": "交易商协会：坚持“零容忍” 进一步强化自律管理"
-    },
-    {
      "title": "AI交易转向应用，投资者最爱还是芯片？高盛交易台看2027年科技股",
      "link": "https://wallstreetcn.com/articles/3788850",
      "pubDate": "Thu, 24 Dec 2026 22:19:47 +0800",
@@ -2455,6 +2431,30 @@
      "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
      "source": "CNBC",
      "zh": "12 anonymous executives predict the events that will shake up sports and media in 2027"
+    },
+    {
+     "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
+     "link": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+     "pubDate": "Thu, 24 Dec 2026 13:15:01 GMT",
+     "summary": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
+     "source": "CNBC",
+     "zh": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap"
+    },
+    {
+     "title": "AI巨头全球扫书！Anthropic从亚洲采购超850吨，韩国出版社接连收到“神秘大单”",
+     "link": "https://wallstreetcn.com/articles/3788846",
+     "pubDate": "Thu, 24 Dec 2026 20:55:22 +0800",
+     "summary": "为争夺高质量AI训练数据，Anthropic等美国科技巨头已将触角延伸至亚洲传统出版市场，以\"买书—切脊—扫描—销毁\"的流水线方式系统性地将纸质书转化为训练语料，规模之大令出版业始料未及。 韩国出版协会12月24日发布的调查报告显示，在受访的121家出版社中，逾四分之一曾在过去三年内收到来自陌生客户的大批量购书请求，但多数出版社当时并未意识到这些订单与AI训练有关。 据媒体对国际货运数据库的调查， Anthropic代号\"巴拿马计划\"（Project Panama）的图书采购项目已从韩国、日本等国家与地区累计购入超850吨纸质书。 这股采购潮背后，是美国法院在版权诉讼中确立的合理使用规则——合",
+     "source": "华尔街见闻",
+     "zh": "AI巨头全球扫书！Anthropic从亚洲采购超850吨，韩国出版社接连收到“神秘大单”"
+    },
+    {
+     "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
+     "link": "https://wallstreetcn.com/articles/3782813",
+     "pubDate": "Thu, 24 Dec 2026 20:26:54 +0800",
+     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
+     "source": "华尔街见闻",
+     "zh": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！"
     }
    ]
   },

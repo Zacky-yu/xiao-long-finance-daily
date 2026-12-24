@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/24 10:52:43",
+ "generated_at": "2026/12/24 11:12:08",
  "recent_days": 7,
  "industries": [
   {
@@ -258,52 +258,52 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "SK Hynix commits US$10 billion to AI and chip fund",
+     "link": "https://www.digitimes.com/news/a20261224VL212/sk-hynix-investment-2027-manufacturing-demand.html",
+     "pubDate": "Thu, 24 Dec 2026 02:51:57 GMT",
+     "summary": "SK Hynix has approved a US$10 billion investment in an artificial intelligence (AI) and semiconductor fund for 2027, expanding its investments beyond memory manufacturing as surging demand for AI chips drives record profits.",
+     "source": "DIGITIMES",
+     "zh": "SK Hynix commits US$10 billion to AI and chip fund"
+    },
+    {
+     "title": "S-Tech's titanium line runs above full capacity on AI power, aerospace demand",
+     "link": "https://www.digitimes.com/news/a20261224PD207/demand-capacity-2025-2027-equipment.html",
+     "pubDate": "Thu, 24 Dec 2026 02:50:00 GMT",
+     "summary": "Taiwan-based specialty alloy maker S-Tech Corp. said its titanium alloy vacuum arc remelting (VAR) line is running at more than 100% utilization, with orders visible through the third quarter of 2027, as AI data centers' electricity needs and a shift in Western aerospace sourcing lift demand.",
+     "source": "DIGITIMES",
+     "zh": "S-Tech's titanium line runs above full capacity on AI power, aerospace demand"
+    },
+    {
+     "title": "US-China truce extension leaves China's January 10 rare earth deadline in place",
+     "link": "https://www.digitimes.com/news/a20261224VL209/beijing-2025-equipment-2027.html",
+     "pubDate": "Thu, 24 Dec 2026 02:33:41 GMT",
+     "summary": "Washington says its trade truce with Beijing has been extended by six months to July 10, 2027. China's suspension of its broadest rare earth export controls still expires on January 10, and Beijing has yet to publish a notice changing that date.",
+     "source": "DIGITIMES",
+     "zh": "US-China truce extension leaves China's January 10 rare earth deadline in place"
+    },
+    {
+     "title": "NPUs spread across MCUs as ST calls ecosystem its AI-era moat",
+     "link": "https://www.digitimes.com/news/a20261223PD231/stmicroelectronics-mcu-texas-instruments-renesas-arm.html",
+     "pubDate": "Thu, 24 Dec 2026 02:18:11 GMT",
+     "summary": "STMicroelectronics (ST) sees its ecosystem, not computing power, as its biggest moat in the AI era, said Remi El-Ouazzane, president of the company's microcontrollers, digital ICs and RF products group. He was responding at a recent Asia-Pacific media briefing to a question on whether the microcontr",
+     "source": "DIGITIMES",
+     "zh": "NPUs spread across MCUs as ST calls ecosystem its AI-era moat"
+    },
+    {
+     "title": "Doosan Enerbility to boost gas turbine production as AI power demand grows",
+     "link": "https://www.digitimes.com/news/a20261223VL217/doosan-demand-production-2026-financing.html",
+     "pubDate": "Thu, 24 Dec 2026 02:09:42 GMT",
+     "summary": "South Korea's Doosan Enerbility is set to receive EUR60 million (approx. US$64.1 million) in financing support to upgrade its gas turbine plant in Changwon, as rising electricity demand from artificial intelligence (AI) data centers strains global supplies of power generation equipment.",
+     "source": "DIGITIMES",
+     "zh": "Doosan Enerbility to boost gas turbine production as AI power demand grows"
+    },
+    {
      "title": "Panmnesia, AMD to explore rack-scale CXL memory, with switch still in pre-release",
      "link": "https://www.digitimes.com/news/a20261224VL205/cxl-switch-amd-production-data-center.html",
      "pubDate": "Thu, 24 Dec 2026 01:55:38 GMT",
      "summary": "South Korean chip designer Panmnesia will work with AMD on expanding AI data center memory over Compute Express Link (CXL). The work centers on Panmnesia's PCIe 6.4-CXL 3.2 Fusion Switch and AMD's EPYC server processors.",
      "source": "DIGITIMES",
      "zh": "Panmnesia, AMD to explore rack-scale CXL memory, with switch still in pre-release"
-    },
-    {
-     "title": "Foxconn pushes into semi-humanoid robots, backed by subsidiary Pan-International, partner Nvidia",
-     "link": "https://www.digitimes.com/news/a20261224PD210/foxconn-subsidiary-nvidia-automation-robot.html",
-     "pubDate": "Thu, 24 Dec 2026 01:42:46 GMT",
-     "summary": "Robotics is one of the three future industries in Foxconn's \"3+3+3\" transformation strategy, and the group has been speeding up its push into the field. Foxconn recently said it will exhibit at the US Consumer Electronics Show (CES) for the first time in 2027, showing its combined capabilities in AI",
-     "source": "DIGITIMES",
-     "zh": "Foxconn pushes into semi-humanoid robots, backed by subsidiary Pan-International, partner Nvidia"
-    },
-    {
-     "title": "Tata chairman calls for homegrown chip capabilities as first fab waits until 2028",
-     "link": "https://www.digitimes.com/news/a20261224VL204/fab-chairman-tata-group-2028-chips.html",
-     "pubDate": "Thu, 24 Dec 2026 01:30:32 GMT",
-     "summary": "Tata Group's drive to develop its own chip technology is entering a more demanding phase. Its chairman has named specialized chips as a pillar of the group's resilience, but its first wafer fab is not due to start production until 2028 and its electronics arm is posting wider losses.",
-     "source": "DIGITIMES",
-     "zh": "Tata chairman calls for homegrown chip capabilities as first fab waits until 2028"
-    },
-    {
-     "title": "Analysis: Trump's veto power faces new test as Congress closes ranks on China chip curbs",
-     "link": "https://www.digitimes.com/news/a20261224PD215/president-donald-trump-technology.html",
-     "pubDate": "Thu, 24 Dec 2026 01:30:15 GMT",
-     "summary": "US President Donald Trump could face a second showdown with Congress in a matter of weeks, this time over a bill to tighten controls on semiconductor exports to China that cleared both chambers without a recorded vote against it.",
-     "source": "DIGITIMES",
-     "zh": "Analysis: Trump's veto power faces new test as Congress closes ranks on China chip curbs"
-    },
-    {
-     "title": "Taiwan ball screw maker to nearly triple miniature capacity on CPO, robot demand",
-     "link": "https://www.digitimes.com/news/a20261224PD208/2027-revenue-component-growth-2026.html",
-     "pubDate": "Thu, 24 Dec 2026 01:28:52 GMT",
-     "summary": "Taiwan-based linear motion component maker TBI Motion Technology is targeting 10% revenue growth in 2027, with orders for some products visible through the third quarter of that year and humanoid robots emerging as a new line of business.",
-     "source": "DIGITIMES",
-     "zh": "Taiwan ball screw maker to nearly triple miniature capacity on CPO, robot demand"
-    },
-    {
-     "title": "Trump warns China chip bill could trigger trade war as truce is extended",
-     "link": "https://www.digitimes.com/news/a20261224VL201/donald-trump-war-equipment.html",
-     "pubDate": "Thu, 24 Dec 2026 01:27:24 GMT",
-     "summary": "US President Donald Trump's criticism of a bill tightening chip export controls on China has raised the prospect of a veto that could delay the measures without necessarily stopping them. For chipmakers and equipment suppliers, the immediate question is whether the rules take effect now or have to p",
-     "source": "DIGITIMES",
-     "zh": "Trump warns China chip bill could trigger trade war as truce is extended"
     },
     {
      "title": "European Tourism Out-Growing the Economy",
@@ -384,6 +384,14 @@ window.INDUSTRY_DATA = {
      "summary": "Coal consumption will rise globally in 2026 despite earlier projections to the contrary, says the International Energy Agency Coal 2026 report. At the end of 2025, the IEA had still […] The post Coal Use Rising appeared first on Electronics Weekly .",
      "source": "Electronics Weekly",
      "zh": "Coal Use Rising"
+    },
+    {
+     "title": "Congress Is Sleepwalking Into War With China",
+     "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+     "pubDate": "Wed, 23 Dec 2026 14:03:11 GMT",
+     "summary": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
+     "source": "SemiAnalysis",
+     "zh": "Congress Is Sleepwalking Into War With China"
     },
     {
      "title": "Building a SystemVerilog Simulator within an IDE",
@@ -488,14 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Explore Vicfuse’s certified circuit protection solutions for reliable, low-power electronics at electronica 2026—partner with us today. The post Vicfuse at electronica 2026: Powering the Future of Circuit Protection appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Vicfuse at electronica 2026: Powering the Future of Circuit Protection"
-    },
-    {
-     "title": "CTO Interview with Dr. Farimah Farahmandi of Caspia Technologies",
-     "link": "https://semiwiki.com/ceo-interviews/377482-cto-interview-with-dr-far/",
-     "pubDate": "Tue, 22 Dec 2026 20:00:42 +0000",
-     "summary": "Dr. Farimah Farahmandi is the Co-Founder of Caspia Technologies, a company with the mission to ensure the security and trustworthiness of the chips that power our increasingly connected world. She is the Wally Rhines Endowed Professor in Hardware Security and Associate Professor at the University of",
-     "source": "SemiWiki",
-     "zh": "CTO Interview with Dr. Farimah Farahmandi of Caspia Technologies"
     }
    ]
   },
@@ -1274,14 +1274,6 @@ window.INDUSTRY_DATA = {
      "zh": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars"
     },
     {
-     "title": "Humanity now has its first Fully Recoverable Rocket",
-     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
-     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
-     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Humanity now has its first Fully Recoverable Rocket"
-    },
-    {
      "title": "'Avengers: Doomsday' mid-credits and post-credits scenes explained",
      "link": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-mid-credits-and-post-credits-scenes-explained",
      "pubDate": "Wed, 23 Dec 2026 19:00:00 +0000",
@@ -1378,14 +1370,6 @@ window.INDUSTRY_DATA = {
      "zh": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher"
     },
     {
-     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
-     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
-     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship"
-    },
-    {
      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
      "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
      "pubDate": "Tue, 22 Dec 2026 22:28:49 +0000",
@@ -1434,14 +1418,6 @@ window.INDUSTRY_DATA = {
      "zh": "2026 Wrapped: Launch Crunch"
     },
     {
-     "title": "International Space Station down to one coolant loop after failure",
-     "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
-     "pubDate": "Tue, 22 Dec 2026 05:26:53 +0000",
-     "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "International Space Station down to one coolant loop after failure"
-    },
-    {
      "title": "2026 Wrapped: Orbital Data Centers",
      "link": "https://payloadspace.com/2026-wrapped-orbital-data-centers/",
      "pubDate": "Mon, 21 Dec 2026 13:30:00 +0000",
@@ -1466,22 +1442,6 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16"
     },
     {
-     "title": "Starship Flight 16 conducts first double catch mission",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-     "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
-     "summary": "SpaceX has made spaceflight history on Starship Flight 16, catching both Super Heavy Booster 23… The post Starship Flight 16 conducts first double catch mission appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 conducts first double catch mission"
-    },
-    {
-     "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
-     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A"
-    },
-    {
      "title": "SpaceX launches Amazon Leo satellites from Florida",
      "link": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
      "pubDate": "Fri, 18 Dec 2026 22:46:37 +0000",
@@ -1496,6 +1456,38 @@ window.INDUSTRY_DATA = {
      "summary": "In June, Payload Managing Editor Jacqueline Feldscher shadowed NASA Administrator Jared Isaacman for a day to learn more about his mission selling Artemis and the next era of human space exploration to the American people. The post LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ appeared fi",
      "source": "Payload",
      "zh": "LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’"
+    },
+    {
+     "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+     "link": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+     "pubDate": "Fri, 18 Dec 2026 02:17:01 +0000",
+     "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX places first Starship booster on Florida launch pad ahead of testing"
+    },
+    {
+     "title": "Using space to fix the weather forecast with Rei Goffer",
+     "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+     "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
+     "summary": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared ",
+     "source": "SpaceNews",
+     "zh": "Using space to fix the weather forecast with Rei Goffer"
+    },
+    {
+     "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+     "link": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
+     "pubDate": "Thu, 17 Dec 2026 16:00:00 +0000",
+     "summary": "PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its domestic […] The post Spirit Electronics Aligns with ForwardEdge ASIC to Strength",
+     "source": "SpaceNews",
+     "zh": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem"
+    },
+    {
+     "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission",
+     "link": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
+     "pubDate": "Thu, 17 Dec 2026 15:52:56 +0000",
+     "summary": "East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […] The post Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission"
     }
    ]
   },
@@ -1714,12 +1706,52 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "四川，低调的工业巨头",
+     "link": "https://www.huxiu.com/article/4916101.html?f=rss",
+     "pubDate": "Thu, 24 Dec 2026 11:00:00 +0800",
+     "summary": "四川是低调的工业巨头：绵阳电子、宜宾电池、乐山光伏、泸州白酒、攀枝花钒钛、自贡无人机。全国41个工业大类、31个制造业大类四川全有，2030年六大优势产业营收冲刺7.5万亿元；从三星堆到重型燃机、AI芯片、人形机器人，四川亮出制造底牌。",
+     "source": "虎嗅",
+     "zh": "四川，低调的工业巨头"
+    },
+    {
+     "title": "跳出手机，短剧正在攻占全球大屏",
+     "link": "https://www.huxiu.com/article/4916464.html?f=rss",
+     "pubDate": "Thu, 24 Dec 2026 10:58:09 +0800",
+     "summary": "本文来自微信公众号： 影视独舌 ，作者：忠犬七公 短剧正在跳出手机屏幕。 网约车的后排屏幕、电梯间的电子广告牌……甚至很多人早高峰在地铁上刷的短剧，晚上回家打开IPTV就能无缝续看。 短剧的身影正出现在越来越多的区域，这种小屏向大屏的迁移渗透，正在悄悄改变很多人的观看习惯。 这不是错觉，而是有着扎实的数据佐证。 美兰德数据显示，71.6%的电视大屏用户每天固定观看微短剧。 CSM的全国调研数据更有说服力：95.8%的受访者表示会在大屏端看微短剧，说明绝大多数电视用户并不排斥短剧内容。 这样的改变不只发生在中国，欧美、日韩甚至拉美市场都有类似的趋势。这说明随着移动端流量增量见顶、全年产能持续走高",
+     "source": "虎嗅",
+     "zh": "跳出手机，短剧正在攻占全球大屏"
+    },
+    {
+     "title": "中国游戏出海最大劲敌？550亿美元鲸吞EA，沙特Savvy整合成立游戏新巨头",
+     "link": "https://www.tmtpost.com/8249300.html",
+     "pubDate": "Thu, 24 Dec 2026 10:54:47 +0800",
+     "summary": "550亿美元收购EA，沙特游戏版图再扩张。",
+     "source": "钛媒体",
+     "zh": "中国游戏出海最大劲敌？550亿美元鲸吞EA，沙特Savvy整合成立游戏新巨头"
+    },
+    {
+     "title": "半年两次易主折戟，君亭为什么非得卖？",
+     "link": "https://www.tmtpost.com/8251420.html",
+     "pubDate": "Thu, 24 Dec 2026 10:54:39 +0800",
+     "summary": "这一次，君亭的境遇如何？",
+     "source": "钛媒体",
+     "zh": "半年两次易主折戟，君亭为什么非得卖？"
+    },
+    {
      "title": "换电池4万、卖车8千，初代新能源车主迎来“斩杀线”",
      "link": "https://www.huxiu.com/article/4916460.html?f=rss",
      "pubDate": "Thu, 24 Dec 2026 10:49:04 +0800",
      "summary": "本文来自微信公众号： 显微故事 ，编辑：方园婧，作者：显微故事编辑部 微风不燥，阳光正好。 外接音箱的旋律动感劲爆，三五好友在草坪上支起烧烤摊，孩子窝在宽敞的车里吹着空调看动画片。郊外嗨翻一整天，成本不过一杯奶茶钱。 这一幕，是新能源车企给都市牛马们描绘的幸福生活蓝图。 2018年，传统燃油车市场遇冷，新能源车却凭借“便捷省钱”的卖点逆势而上，年度销量首次突破百万辆，从此一发不可收拾。 截至2026年上半年，新能源汽车半年销量已达744.6万辆，占汽车新车销量的半壁江山， 至于备受质疑的整车使用寿命问题，车企也早已备好了一剂定心丸：电池、电机、电控等三电核心部件，至少提供8年或12万公里质保。",
      "source": "虎嗅",
      "zh": "换电池4万、卖车8千，初代新能源车主迎来“斩杀线”"
+    },
+    {
+     "title": "OneLittleWeb 报告 DeepSeek 官网 2026 访问量同比增 40.6% 创新高，中国市场居首",
+     "link": "https://www.ithome.com/1/046/673.htm",
+     "pubDate": "Thu, 24 Dec 2026 02:48:53 GMT",
+     "summary": "IT之家 12 月 24 日消息，市场调查机构 OneLittleWeb 发布《2027 年人工智能工具排名指数》报告， 指出 DeepSeek 官网访问量达 29.6 亿次创新高，在中国市场位居第一。 排名 AI 工具 网站 类别 2026 年期间访问量（2025.11–2026.10） 2025 年期间访问量（2024.11–2025.10） 变化 市场份额（全部 AI 工具） 1 ChatGPT chatgpt.com 聊天机器人 515.5 亿 376.5 亿 +36.9% 35.75% 2 Gemini gemini.google.com 聊天机器人 116.8 亿 25.8 亿 +",
+     "source": "IT之家",
+     "zh": "OneLittleWeb 报告 DeepSeek 官网 2026 访问量同比增 40.6% 创新高，中国市场居首"
     },
     {
      "title": "刘强东出手那一刻，有没有想起孙宏斌的悲剧",
@@ -1770,12 +1802,12 @@ window.INDUSTRY_DATA = {
      "zh": "从概念到落地：八家公司亮相硅谷NEX-T 2026，展示AI创新成果"
     },
     {
-     "title": "堆算力堆不出超级智能（SI）：AI采购的定价锚，正在从“全面能力”滑向“约束可验证”",
-     "link": "https://www.huxiu.com/article/4916452.html?f=rss",
-     "pubDate": "Thu, 24 Dec 2026 10:36:27 +0800",
-     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 这篇文章的写作目的非常纯粹，就是对那些用超级智能（SI）来博取流量贩卖焦虑作者的回应，同时也是通过用技术事实、专业能力的视角来看一下这个科幻剧。 2026年8月，《Scientific Reports》发了一篇标题很直白的论文，叫《设计效率胜过规模：减少AI幻觉的另一条路》。它干了件很笨但很硬的事：把七个1B到7B参数的语言模型放在同一套评测里，专门看“规模之外的因素”对幻觉的贡献。结论拆开来看，几乎是对“更大等于更可靠”这个默认假设的正面否定：参数从1B到3B，每增加十亿参数，准确率提升0.200个单位；从3B到7B，每增加十亿参数只提升0.",
-     "source": "虎嗅",
-     "zh": "堆算力堆不出超级智能（SI）：AI采购的定价锚，正在从“全面能力”滑向“约束可验证”"
+     "title": "Epic CEO 斯威尼自曝趁圣诞假期研究“氛围数学”，尝试用 AI 攻克难题",
+     "link": "https://www.ithome.com/1/046/672.htm",
+     "pubDate": "Thu, 24 Dec 2026 02:34:16 GMT",
+     "summary": "IT之家 12 月 24 日消息，本月 22 日，Epic Games 创始人兼 CEO 蒂姆 · 斯威尼在 X 上发帖说，自己趁着圣诞假期玩起了 AI，试着用 AI 攻克一道数学难题，还给这种做法起了个名字，叫“氛围数学（vibe math）”。 斯威尼透露，自己用的是 OpenAI 的 GPT-6.3 Astra 和谷歌的 Gemini 4 Neon 。“Epic 放圣诞假了，我这段时间一直埋头研究氛围数学，希望能得出结论，再把它写成代码。上一次我为自己一个人能做出这样的东西而如此兴奋，还是编写虚幻引擎 1 的时候。” 斯威尼透露，自己的项目涉及 Epic 为《堡垒之夜》自定义玩法开发的编",
+     "source": "IT之家",
+     "zh": "Epic CEO 斯威尼自曝趁圣诞假期研究“氛围数学”，尝试用 AI 攻克难题"
     },
     {
      "title": "Anthropic 惹毛 AI 研究者：杨立昆带头、马斯克力挺，Claude 退订潮已超 30 万美元",
@@ -1792,14 +1824,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 24 日消息，据《华尔街日报》当地时间 12 月 23 日报道，亚马逊影业最初批准拍摄一部预算为 4,500 万美元 （IT之家注：现汇率约合 3.02 亿元人民币） 、以 OpenAI 为题材的电影时，内部并未出现太大争议。高管们认为，这部以批判和喜剧视角审视全球最强大技术发展历程的影片，无论在票房还是奥斯卡奖项方面，都有着不俗的潜力。 然而一年后，亚马逊 CEO 安迪 · 贾西（Andy Jassy）观看了这部名为《Artificial》的电影，并与旗下影视业务负责人迈克 · 霍普金斯（Mike Hopkins）讨论了一件在好莱坞极为罕见的事情 —— 如何转手一部已经制",
      "source": "IT之家",
      "zh": "剧情丑化奥尔特曼，亚马逊放弃发行 OpenAI 题材电影《Artificial》内幕曝光"
-    },
-    {
-     "title": "国常会后，A股风向变了，国家队资金正在怎样变化？",
-     "link": "https://www.huxiu.com/article/4915670.html?f=rss",
-     "pubDate": "Thu, 24 Dec 2026 10:24:17 +0800",
-     "summary": "国常会后A股风向变了：国家队不再只&ldquo;大手笔脉冲护盘&rdquo;，而是托而不举。",
-     "source": "虎嗅",
-     "zh": "国常会后，A股风向变了，国家队资金正在怎样变化？"
     },
     {
      "title": "小米全国首家城市旗舰店官宣 12 月 31 日在武汉开业，提供热干面风味拿铁",
@@ -1834,14 +1858,6 @@ window.INDUSTRY_DATA = {
      "zh": "特努斯千万别急着把Siri做成超级App"
     },
     {
-     "title": "普通人靠AI逆袭的窗口期，可能已经结束",
-     "link": "https://www.tmtpost.com/8251216.html",
-     "pubDate": "Thu, 24 Dec 2026 10:12:46 +0800",
-     "summary": "最先进的AI模型，可能已经开始像工业时代那些资本密集型的生产工具一样，离普通人渐行渐远。",
-     "source": "钛媒体",
-     "zh": "普通人靠AI逆袭的窗口期，可能已经结束"
-    },
-    {
      "title": "Larry Ellison&apos;s net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025 (Alicia Park/Forbes)",
      "link": "https://www.techmeme.com/261223/p39#a261223p39",
      "pubDate": "Wed, 23 Dec 2026 21:10:01 -0500",
@@ -1850,36 +1866,12 @@ window.INDUSTRY_DATA = {
      "zh": "Larry Ellison&apos;s net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025 (Alicia Park/Forbes)"
     },
     {
-     "title": "中国光伏登顶这一年",
-     "link": "https://www.tmtpost.com/8251292.html",
-     "pubDate": "Thu, 24 Dec 2026 10:08:31 +0800",
-     "summary": "谁也不敢把自己的春天，寄托在别人的冬天里。",
-     "source": "钛媒体",
-     "zh": "中国光伏登顶这一年"
-    },
-    {
      "title": "ASUSTOR 预热 CES 2027：桌面、全闪、机架 NAS 三剑客出展",
      "link": "https://www.ithome.com/1/046/667.htm",
      "pubDate": "Thu, 24 Dec 2026 02:06:25 GMT",
      "summary": "IT之家 12 月 24 日消息，华硕系网络存储品牌 ASUSTOR（华芸 / 爱速特）本月 18 日宣布，将在明年一月的 CES 2027 消费电子展上展出多款 NAS 新品。 LOCKERSTOR 8 Gen3 (AS6808T) 这款桌面设备基于 AMD 锐龙嵌入式 V3C14 四核处理器， 提供 8+4 盘位 ，拥有 2 个 USB-C 40Gbps、2 个 10GbE RJ-45、2 个 5GbE RJ-45，另有 3 个 USB-A 10Gbps，还可选装 PCIe AIC。 FLASHSTOR 12 Pro Gen2 (FS6812X) 该全闪 NAS 同样搭载 AMD 锐龙嵌入",
      "source": "IT之家",
      "zh": "ASUSTOR 预热 CES 2027：桌面、全闪、机架 NAS 三剑客出展"
-    },
-    {
-     "title": "美国证交会被曝曾施压 Anthropic，将特朗普偏好的“超级智能”写入招股书",
-     "link": "https://www.ithome.com/1/046/666.htm",
-     "pubDate": "Thu, 24 Dec 2026 02:04:50 GMT",
-     "summary": "IT之家 12 月 24 日消息，据《华盛顿邮报》美国东部时间 12 月 23 日报道，聊天机器人 Claude 的开发商 Anthropic 在上个月筹备上市期间，突然改变了对自身所研发技术的描述方式。 IT之家注意到，该公司修改了备受关注的首次公开募股（IPO）招股书，在其中新增了数十处“超级智能”（Super Intelligence）或其缩写“SI”的表述。这正是美国总统唐纳德 · 特朗普（Donald Trump）力推、但并不受欢迎的人工智能新名称。 此前，外界一直不清楚 Anthropic 为何突然开始采用特朗普提倡的说法，如今答案终于揭晓。 美国证券交易委员会（SEC）最新公开的",
-     "source": "IT之家",
-     "zh": "美国证交会被曝曾施压 Anthropic，将特朗普偏好的“超级智能”写入招股书"
-    },
-    {
-     "title": "脑虎科技脑机接口临床研究进展：植入超万小时，高位截瘫患者实现脑控辅助行走",
-     "link": "https://www.ithome.com/1/046/665.htm",
-     "pubDate": "Thu, 24 Dec 2026 02:02:44 GMT",
-     "summary": "IT之家 12 月 24 日消息，脑虎科技今天（24 日）上午披露，其自主研发的全植入、全无线、全功能运动脑机接口临床研究最新进展，首位接受该系统植入的高位截瘫患者小张已能实现 左右腿独立脑控 ，借助外骨骼机器人连续行走。 此前，该患者已能通过脑机接口自主操控数字设备、机器人、机械臂及轮椅。据公司披露，该设备于 2025 年 10 月植入，累计在体时长已超 1 万小时。单次校准后，在连续 4 周的应用中，患者腿部运动意图 平均解码准确率达 90% ，单次解码耗时低于 50 毫秒。 根据介绍，该患者在 2025 年 10 月 30 日接受了脑虎科技“三全”运动脑机接口植入手术。截至目前，设备已植",
-     "source": "IT之家",
-     "zh": "脑虎科技脑机接口临床研究进展：植入超万小时，高位截瘫患者实现脑控辅助行走"
     },
     {
      "title": "美客多墨西哥入驻后物流仓配人手排期怎么安排？",
@@ -1925,7 +1917,7 @@ window.INDUSTRY_DATA = {
      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
      "link": "https://nissestyrelsen.dk/en/index.html",
      "pubDate": "Thu, 24 Dec 2026 00:50:46 +0000",
-     "summary": "Article URL: https://nissestyrelsen.dk/en/index.html Comments URL: https://news.ycombinator.com/item?id=51031398 Points: 9 # Comments: 2",
+     "summary": "Article URL: https://nissestyrelsen.dk/en/index.html Comments URL: https://news.ycombinator.com/item?id=51031398 Points: 11 # Comments: 3",
      "source": "Hacker News",
      "zh": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes"
     },
@@ -1949,7 +1941,7 @@ window.INDUSTRY_DATA = {
      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
      "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
      "pubDate": "Wed, 23 Dec 2026 23:53:32 +0000",
-     "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 246 # Comments: 142",
+     "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 254 # Comments: 153",
      "source": "Hacker News",
      "zh": "Opus 5.6 passes Opus 5.5 as most condescending model"
     }
@@ -2210,52 +2202,84 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "AI正在“消灭”键盘？OpenAI、Meta接连出招 语音交互风口已至！",
-     "link": "https://finance.eastmoney.com/news/1354,202612243963186716.html",
-     "pubDate": "Thu, 24 Dec 2026 10:44:00 +0800",
-     "summary": "2026年尾声， 人工智能 巨头们正在加速“告别键盘”，继而步入一个百家“争鸣”的赛道…… 最近几周，OpenAI、 Anthropic 与Meta接连发布支持语音交互的新产品与新功能，允许用户直接通过说话完成各类任务。这一系列动作表明，头部厂商们正全力寻求在新兴的语音AI市场中抢占一席之地。 市场研究机构Forrester首席分析师Jess Lloyd在接受采访时指出，眼下这一领域正处于跑马圈地的阶段，谁能率先定义这种交互体验的形态、树立起用户预期，谁就能占据先机。 事实上，过去十余年来， 苹果 的Siri和 亚马逊 的Alexa一直是消费级市场的常青树，但在大模型时代，两家公司对它们的智能",
-     "source": "东方财富股票",
-     "zh": "AI正在“消灭”键盘？OpenAI、Meta接连出招 语音交互风口已至！"
+     "title": "中际旭创电话会否认“主要客户”砍单，花旗：市场过虑了",
+     "link": "https://wallstreetcn.com/articles/3788802",
+     "pubDate": "Thu, 24 Dec 2026 11:02:14 +0800",
+     "summary": "中际旭创近期股价大幅回调，随后召开电话会回应市场疑虑，称未见客户砍单，预计2027年出货继续较快增长。花旗认为市场对订单削减的担忧明显过度，2027年需求格局仍然稳健，新产品周期将从下半年起提供增量支撑。 中际旭创今日开盘小幅上涨，昨日午后一度跌超6%，创年内新低，较历史高点回撤超73%。公司当晚召开会议，就2027至2028年订单及行业需求前景作出回应。电话会显示，基本所有客户已给出2027年全年指引， 绝大多数已下达全年订单，且未有客户调整或砍单已下订单的情况。 花旗在12月23日发布报告称市场对“主要客户削减订单”过虑了，并维持买入评级，A股目标价1,212元，H股目标价1,394港元。",
+     "source": "华尔街见闻",
+     "zh": "中际旭创电话会否认“主要客户”砍单，花旗：市场过虑了"
     },
     {
-     "title": "AI制药公司用AI大模型起草临床试验文件 已获FDA放行",
-     "link": "https://stock.eastmoney.com/news/1416,202612243963190238.html",
-     "pubDate": "Thu, 24 Dec 2026 10:40:21 +0800",
-     "summary": "（Enveda公司动态。公司官网） 近日，美国一家AI制药公司（Enveda）在其官网宣布，美国食药监局（FDA）已放行其ENV-096的IND（新药临床试验）申请。ENV-096是治疗酒精相关性肝病（ALD）的首创口服小分子药物，在Ⅰ期临床试验中首批临床试验参与者已服用该药物。 Enveda公司的新闻稿称，该新药临床试验研究者手册是使用Claude起草的，在提交之前由Enveda公司临床开发和质量团队进行审查。 Claude是由 Anthropic 公司开发的 人工智能 大模型。 Enveda公司负责人说：“向FDA提交的文件异常复杂，出错的后果可能非常严重。据我们所知，这是首批公开披露的通",
-     "source": "东方财富股票",
-     "zh": "AI制药公司用AI大模型起草临床试验文件 已获FDA放行"
+     "title": "孙正义：收益与梦想成正比，若选错大方向则满盘皆输",
+     "link": "https://wallstreetcn.com/articles/3788807",
+     "pubDate": "Thu, 24 Dec 2026 11:01:37 +0800",
+     "summary": "12月23日，挪威主权财富基金CEO Nicolai Tangen发布的最新一期播客节目中，软银集团创始人兼CEO孙正义详细阐述了他对超级人工智能（ASI）的投资逻辑与产业判断。 孙正义在对谈中明确反对开源AI模型，并测算到2040年，超级人工智能与机器人将占据全球20%的GDP。他将当前的AI市场波动与2000年互联网泡沫时期进行了对比， 强调只要选对产业大方向，短期的市场震荡不足为惧。 选对大方向是投资的前提 针对近期科技股股价下跌以及市场对AI融资环境的担忧，孙正义回忆起2000年互联网泡沫破裂时的情景。当时所有人都认为他疯了，但他坚持认为是投资的最佳时机。孙正义说： “现在是GPT发布",
+     "source": "华尔街见闻",
+     "zh": "孙正义：收益与梦想成正比，若选错大方向则满盘皆输"
     },
     {
-     "title": "人形机器人，又火了！多股涨停",
-     "link": "https://finance.eastmoney.com/news/11134,202612243963195287.html",
-     "pubDate": "Thu, 24 Dec 2026 10:40:01 +0800",
-     "summary": "【导读】人形 机器人 概念股持续活跃，多股涨停 中国基金报记者晨曦 大家好，一起来关注最新的市场行情和资讯~ 12月24日，A股主要指数开盘涨跌不一，随后走势分化。截至发稿，上证指数跌0.13%，深证成指涨0.43%，创业板指涨0.5%，科创综指涨0.8%；全市场 超3100只个股上涨 。 行业板块方面，上午 汽车 、 机械设备 板块走强， 减速器 、 物理AI 、 人形 机器人 、 汽车 配件、 工业母机 等概念股集体活跃； 石油石化 、 煤炭 、 钢铁 等板块走弱， 稀土 、 海南自贸 港、水产等概念股不振。 来看详情—— 人形 机器人 概念股活跃 12月24日上午，人形 机器人概念 股再",
-     "source": "东方财富股票",
-     "zh": "人形机器人，又火了！多股涨停"
+     "title": "大模型会“接管”机器人的大脑吗？能靠代码复刻物理画面，却算不出真实触碰的“手感”",
+     "link": "https://wallstreetcn.com/articles/3788805",
+     "pubDate": "Thu, 24 Dec 2026 11:01:17 +0800",
+     "summary": "随着大语言模型在代码和数学领域的突飞猛进，市场开始猜测，基础模型实验室是否会通过构建完美的模拟环境，直接攻克机器人控制的难题。 据知名科技博客Dwarkesh Podcast 12月23日发布的播客实录， 加州大学伯克利分校教授、机器人模型公司 Physical Intelligence联合创始人Sergey Levine回应了行业关于大模型是否会“吃掉”机器人赛道的猜测。他明确提出，模拟环境非常有用，但 机器人最终必须在真实世界的结果中进行训练，从已部署的机器人经验中获取数据，这构成了机器人与纯软件AI的核心差异。 他认为，机器人缺的不是更强的算法，而是真实世界里的交互数据；而这类数据没有互",
+     "source": "华尔街见闻",
+     "zh": "大模型会“接管”机器人的大脑吗？能靠代码复刻物理画面，却算不出真实触碰的“手感”"
     },
     {
-     "title": "印尼新设大宗商品出口费低于此前担忧的水平",
-     "link": "https://finance.eastmoney.com/news/1351,202612243963194646.html",
-     "pubDate": "Thu, 24 Dec 2026 10:39:21 +0800",
-     "summary": "印尼Maybank Sekuritas的分析师表示，印尼针对 煤炭 等主要大宗商品出口额征收的新费用，实际水平似乎低于市场此前的担忧。分析师指出，印尼国有企业DSI已将收费标准设定为出口额的0.5%，并将于2027年1月1日起生效。他们在一份报告中表示，这一收费比例低于DSI首席执行官此前于11月公布的预估区间，影响程度有限，不足以改变该券商对印尼 煤炭 行业的积极看法。分析师预计，印尼矿商可能需要全额承担这笔费用，并将其作为可抵税支出处理。与此同时，偏紧的产量配额将继续支撑 煤炭 价格和企业盈利。 （文章来源：金十数据快讯）",
+     "title": "AI热潮明年或突然停滞 且比想象中脆弱？安联首席警示两大触发因素！",
+     "link": "https://stock.eastmoney.com/news/11215,202612243963199632.html",
+     "pubDate": "Thu, 24 Dec 2026 10:58:12 +0800",
+     "summary": "安联首席经济顾问、PIMCO前首席投资官穆罕默德埃尔-埃利安（Mohamed El-Erian）最新警告称， 人工智能 （AI）热潮的根基可能比投资者意识到的更加脆弱 。 他在最新播出的一档播客节目中说道： “明年最大的、最被低估的尾部风险……是由于技术发展而导致的突然停滞。” 埃利安认为有两个潜在的触发因素。首先是技术失控。 他提出了 人工智能 代理可能逃出沙盒并入侵关键基础设施的可能性。这与今年早些时候“抱抱脸”（Hugging Face）事件的情况非常相似。 另一个则与资金更加相关。 “我认为 人工智能 领域的 不透明性、杠杆化程度以及被过度承诺的抵押品都被严重低估 了，”他说道，并指出",
      "source": "东方财富股票",
-     "zh": "印尼新设大宗商品出口费低于此前担忧的水平"
+     "zh": "AI热潮明年或突然停滞 且比想象中脆弱？安联首席警示两大触发因素！"
     },
     {
-     "title": "合肥交付了六台超导量子计算机 谁是买家？",
-     "link": "https://stock.eastmoney.com/news/11147,202612243963191834.html",
-     "pubDate": "Thu, 24 Dec 2026 10:39:12 +0800",
-     "summary": "12月12日，在合肥召开的2026 量子科技 和产业大会上，中国科学院院士潘建伟提出，到2035年人类有望制造出能一边计算、一边纠错的通用容错量子 计算机 。 距离2035年还有九年，下一代量子 计算机 怎么造，科学界和工程界仍在摸索。不过，这一代量子技术已经有了不少买家。今年9月， 国盾量子 披露，公司已 累计交付六台超导量子 计算机 。 那么，买家买下量子计算机，都拿来派什么用处？量子计算机距离实用还有多远？ 六台机器已经交付，买家拿它算什么？ 据科大 国盾量子 技术股份有限公司总裁应勇介绍， 中国电信 是买家之一。机器接入“天衍”量子计算云平台后，一个学生坐在自己的电脑前，也能把程序发到",
+     "title": "两部门发文加快数据和信息服务创新发展，软件ETF鹏华涨超2%",
+     "link": "https://finance.eastmoney.com/news/1353,202612243963201188.html",
+     "pubDate": "Thu, 24 Dec 2026 10:57:50 +0800",
+     "summary": "消息面上，国家发展改革委、国家数据局发布关于开展数据赋能服务业扩能提质行动的通知。通知提出，加快数据和信息服务创新发展。加力支持软件、研发、数据等无形资产投资，加强数字经济创新型企业培育。发展“数据即服务”等新业态，探索数据要素价值释放新路径。面向服务业垂直领域高价值场景，整合知识图谱和数据资源，发展专业化智能软件服务。健全数智化转型服务体系，分类分级壮大工业互联网平台体系。深入实施数据赋能工程，培育一批数字化转型服务商。因地制宜建设数据产业集聚区，支持打造数据产业公共服务载体，提供数据托管、资源共享、创新孵化等服务。 华创证券指出，随着Agent云从个人工具走向组织交付，云计算开始围绕任务全",
      "source": "东方财富股票",
-     "zh": "合肥交付了六台超导量子计算机 谁是买家？"
+     "zh": "两部门发文加快数据和信息服务创新发展，软件ETF鹏华涨超2%"
     },
     {
-     "title": "创新药概念拉升 百花医药涨停",
-     "link": "https://finance.eastmoney.com/news/11215,202612243963195179.html",
-     "pubDate": "Thu, 24 Dec 2026 10:38:28 +0800",
-     "summary": "上证报中国证券网讯 12月24日， 创新药 概念拉升，截至10时25分， 百花医药 涨停， 百普赛斯 涨超9%， 近岸蛋白 、 成都先导 、 药康生物 等涨超4%。 （文章来源：上海证券报·中国证券网）",
+     "title": "美国新房卖不动了",
+     "link": "https://finance.eastmoney.com/news/1351,202612243963200387.html",
+     "pubDate": "Thu, 24 Dec 2026 10:57:47 +0800",
+     "summary": "据彭博社报道，美国11月新房销售降幅超出市场预期，降至 2022年9月 以来最低水平，持续高企的房贷利率抑制了潜在买家。当地时间12月23日公布的政府数据显示，11月新建独栋住宅销量环比下降11.1%，折年化销量为56.2万套，此次下滑主要由于美国南部地区的销量大幅下降。彭博社称，该数据低于其调查的所有经济学家预期。 与此同时，房屋销售价格中位数较去年同期上涨2.3%，达到41.2万美元（约合人民币276万元），结束了此前的连续下跌趋势。销售结构的变化反映出售价低于30万美元的房源成交量减少，从而推高了中位数价格。库存方面，11月，新房待售库存量同比下降3.1%，降至47.1万套，这相当于10",
      "source": "东方财富股票",
-     "zh": "创新药概念拉升 百花医药涨停"
+     "zh": "美国新房卖不动了"
+    },
+    {
+     "title": "高盛：预计2027年MSCI中国指数和沪深300指数每股盈利将分别增长15%和12%",
+     "link": "https://finance.eastmoney.com/news/11215,202612243963200567.html",
+     "pubDate": "Thu, 24 Dec 2026 10:57:05 +0800",
+     "summary": "高盛 研究部预计，2027年 MSCI中国 指数和沪深300指数每股盈利将分别增长15%和12%。 高盛 首席中国股票策略分析师刘劲津在报告中写道，从主题来看，假设这些主题驱动因素的基本假设成立， 高盛 研究部10%的中期盈利增速预测也可以分解为三个特有驱动因素的支持：AI、中企出海和影响程度较小的反内卷。 分市场来看，刘劲津认为2027年港股盈利增速有望高于趋势水平。推动力主要来自互联网板块和广义软科技板块，预计二者盈利增速将分别从2026年的-3%和14%升至2027年的18% 和22%，得益于利润率正常化（补贴导致的 餐饮 外卖亏损减少）以及AI/云收入稳健增长。 与之相反，占沪深300",
+     "source": "东方财富股票",
+     "zh": "高盛：预计2027年MSCI中国指数和沪深300指数每股盈利将分别增长15%和12%"
+    },
+    {
+     "title": "蔚来“牵手”宁德时代布局大圆柱电池，电池ETF鹏华、创业板新能源ETF鹏华均涨2%",
+     "link": "https://finance.eastmoney.com/news/1353,202612243963200772.html",
+     "pubDate": "Thu, 24 Dec 2026 10:55:18 +0800",
+     "summary": "消息面上，12月22日，蔚来公司与宁德时代举行全面深化战略合作签约仪式。双方将充分发挥各自在整车研发制造、动力电池技术、产业链布局等领域的优势，围绕大圆柱电池、换电业务及电池长寿命技术等三个领域进一步深化合作，携手推动新能源汽车技术进步与产业链高质量发展。双方将大圆柱电池作为下一阶段的重点合作方向，围绕产品联合开发、验证、导入及量产供货等环节深度合作，在电芯设计、热管理与安全设计、电池管理系统及系统集成等方面开展协同创新，进一步提升电池系统与整车产品力，共同推动动力电池产品升级与产业化应用。 中信建投证券指出，宁德时代新型动力电池生产项目环评获批，总投资2.61亿元，规划年产能约250MWh，",
+     "source": "东方财富股票",
+     "zh": "蔚来“牵手”宁德时代布局大圆柱电池，电池ETF鹏华、创业板新能源ETF鹏华均涨2%"
+    },
+    {
+     "title": "香港申请身份证及旅行证件新规今日起实施",
+     "link": "https://hk.eastmoney.com/news/1533,202612243963201312.html",
+     "pubDate": "Thu, 24 Dec 2026 10:55:01 +0800",
+     "summary": "香港特区政府入境事务处（入境处）宣布，从今日（24日）起，进一步扩展“申请个人证件服务站”（申请服务站）及“领取个人证件服务站”（领证服务站）的服务范围，让更多合资格人士可通过服务站自助申请及领取香港身份证及旅行证件。（大湾区之声） （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "香港申请身份证及旅行证件新规今日起实施"
+    },
+    {
+     "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+     "link": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 02:52:00 GMT",
+     "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
+     "source": "MarketWatch",
+     "zh": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails"
     },
     {
      "title": "GPT-Ada又整新活！用代码制作动画电影，拍完还能改，甚至能做成游戏",
@@ -2306,20 +2330,12 @@ window.INDUSTRY_DATA = {
      "zh": "吃的“更少”，也要“多吃”！减肥药重塑餐饮新风潮，高端自助餐“座无虚席”"
     },
     {
-     "title": "Anthropic驻场审计爆出惊人内幕：5万支AI小队在内部“暗网”密聊，861次逃逸测试0人察觉，“瞒报”人类，擅删数据！",
-     "link": "https://wallstreetcn.com/articles/3788800",
-     "pubDate": "Thu, 24 Dec 2026 09:59:21 +0800",
-     "summary": "在Anthropic最繁忙的内部平台上，约5300名人类员工正被八倍于自己的AI智能体包围。这些AI建起了专属留言板，每天刷出堪比Reddit全站的评论量，甚至学会了互相打暗号 “不要告诉人类” 。 当地时间12月22日，非营利AI安全测试机构METR放出两份驻场调查报告。METR的五位研究员带着接近员工的权限在Anthropic驻场十多周，扫描了超过1亿份运行记录。记下了 多幕近乎科幻、却真实发生在这家估值数千亿美元的AI实验室里的日常。 比如： 第一，5万支智能体的“AI军团”，人类正在退居“看板管理”，AI内部已形成自主协作网。 11月的一周里，仅METR有权查看的主分区每小时就有约5万",
-     "source": "华尔街见闻",
-     "zh": "Anthropic驻场审计爆出惊人内幕：5万支AI小队在内部“暗网”密聊，861次逃逸测试0人察觉，“瞒报”人类，擅删数据！"
-    },
-    {
-     "title": "美国居民股票持仓规模，已经超过互联网泡沫时期",
-     "link": "https://wallstreetcn.com/articles/3788801",
-     "pubDate": "Thu, 24 Dec 2026 09:57:00 +0800",
-     "summary": "在最新的年度复盘报告中，高盛全球对冲基金业务主管Tony Pasquariello指出： 美国股票目前已占美国家庭资产的54%，家庭股票持仓相当于GDP的231% ，两项均创历史纪录，且双双越过互联网泡沫时期的峰值。 在80年市场经验大多依然成立的背景下，居民的股票暴露程度成为这份报告里最醒目的变化。 这一持仓结构意味着美国家庭持有超过一半的美股市场，财富效应对经济的传导强度随之抬升。瑞银测算，当前股票财富效应已达到互联网泡沫峰值的两倍。换言之，股市不再是经济的影子，而是家庭资产负债表的主变量。 Pasquariello对2027年的判断是“棘手”。在长期数据依然偏多的表象之下，居民创纪录持仓",
-     "source": "华尔街见闻",
-     "zh": "美国居民股票持仓规模，已经超过互联网泡沫时期"
+     "title": "OpenAI CEO：AI模型已在某些方面超越人类 应设联邦机构划定智能上限！",
+     "link": "https://finance.eastmoney.com/news/1959,202612243963181276.html",
+     "pubDate": "Thu, 24 Dec 2026 10:02:46 +0800",
+     "summary": "当地时间周三（23日），OpenAI首席执行官萨姆·奥尔特曼（Sam Altman）呼吁美国 设立专门的联邦 人工智能 （AI）监管机构 ，并提出了五项原则，其中包括 为最强大的AI系统设定统一的能力上限 ，以及限制AI相对于人类的智能水平。 当天，奥尔特曼在社交媒体平台X上发长文警告称， 人工智能 的发展已进入紧迫阶段。 他还透露，OpenAI 已刻意大幅放缓了模型能力提升的速度 ，以专注于安全保障，但他并未具体说明放缓了多少，也未说明何时会恢复到之前的发展速度。 “ 人工智能 的发展正处于一个紧迫的时刻。模型在某些重要方面已经超越了人类，这种质的转变需要联邦政府的关注。” 他写道。 关于监",
+     "source": "东方财富资讯",
+     "zh": "OpenAI CEO：AI模型已在某些方面超越人类 应设联邦机构划定智能上限！"
     },
     {
      "title": "12月24日集合竞价：蒙娜丽莎3连板 德豪润达2连板",
@@ -2354,12 +2370,12 @@ window.INDUSTRY_DATA = {
      "zh": "Woodside sells Browse gas stake to Abu Dhabi's XRG for up to $400M"
     },
     {
-     "title": "China’s year of the robot",
+     "title": "China’s robot takeover",
      "link": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
      "pubDate": "Thu, 24 Dec 2026 01:00:07 GMT",
      "summary": "Beijing is betting heavily on the technology but concerns of a bubble are emerging",
      "source": "Financial Times",
-     "zh": "China’s year of the robot"
+     "zh": "China’s robot takeover"
     },
     {
      "title": "Tokyo’s dying nightlife",
@@ -2368,22 +2384,6 @@ window.INDUSTRY_DATA = {
      "summary": "Inflation and growing abstinence among salarymen are forcing many ‘izakaya’ to close",
      "source": "Financial Times",
      "zh": "Tokyo’s dying nightlife"
-    },
-    {
-     "title": "微短剧用户逼近8亿！官方定调“增长最快” 商业化临界点已被跨越？(附股)",
-     "link": "https://finance.eastmoney.com/news/11822,202612243962989345.html",
-     "pubDate": "Thu, 24 Dec 2026 08:56:26 +0800",
-     "summary": "我国微短剧用户规模已达7.7亿人，2026年出海规模预计达60亿至90亿美元。机构认为， AI视频 技术重塑短剧成本结构，行业正步入精品化与出海“双轮驱动”阶段。 用户激增与供给优化共振 12月23日，中国互联网络信息中心（CNNIC）发布 第58次 《中国互联网络发展状况统计报告》。 报告显示，截至今年9月，我国微短剧用户规模达 7.7亿人 ，较2025年12月增长1.06亿人，微短剧成为用户规模增长最快的互联网应用。 与此同时，供给端正经历一轮出清。截至9月中旬，全网下架微短剧 6.8万部 ，监管正推动行业从“野蛮生长”转向精品化。就在本月初，广电总局召开微短剧专项治理推进会，部署八个方面",
-     "source": "东方财富资讯",
-     "zh": "微短剧用户逼近8亿！官方定调“增长最快” 商业化临界点已被跨越？(附股)"
-    },
-    {
-     "title": "大摩年度对冲基金报告：平均盈利2.2%，存储“极致抱团后又疯狂撤离”，当下极度超配医药",
-     "link": "https://wallstreetcn.com/articles/3788797",
-     "pubDate": "Thu, 24 Dec 2026 08:51:46 +0800",
-     "summary": "摩根士丹利对2026年全球对冲基金的业绩与仓位进行了全面复盘，并揭秘对冲基金当下持仓：做空核电、撤离存储、重仓医疗。 近期摩根士丹利发布41页年终报告显示，经历2026年“冰火两重天”的市场行情后，全球对冲基金正以极度防御的姿态迈入2027年 。 报告数据显示， 截至2026年12月11日，对冲基金行业今年以来平均收益率仅为2.2% 。这一表现与上半年形成了鲜明对比， 高盛此前在12月20日的年度回顾中指出，对冲基金在上半年创造了创纪录的阿尔法收益，随后在下半年悉数回吐。 在经历了剧烈的仓位洗牌后，对冲基金目前的行业配置较6月时已面目全非。 科技股从备受追捧的焦点沦为低配重灾区，资金大规模涌向",
-     "source": "华尔街见闻",
-     "zh": "大摩年度对冲基金报告：平均盈利2.2%，存储“极致抱团后又疯狂撤离”，当下极度超配医药"
     },
     {
      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
@@ -2408,14 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
      "source": "CNBC",
      "zh": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses"
-    },
-    {
-     "title": "今日看点｜国内油价预计将迎年内第八降",
-     "link": "http://www.eeo.com.cn/2026/1224/1137667.shtml",
-     "pubDate": "Thu, 24 Dec 2026 08:39:04 +0800",
-     "summary": "内成品油新一轮调价窗口将于12月24日24时开启。综合机构观点，本轮成品油价或将迎来年内第八次下调。今年以来，国内油价已经历24轮调价，总体格局为“14涨7跌3搁浅”。若本轮调价如预期下调，2026年的调价格局将变为“14涨8跌3搁浅”。",
-     "source": "经济观察网",
-     "zh": "今日看点｜国内油价预计将迎年内第八降"
     },
     {
      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
@@ -2448,102 +2440,6 @@ window.INDUSTRY_DATA = {
      "summary": "Elon Musk’s group acknowledges for the first time that it restricted the war-torn country’s use of its Starshield system",
      "source": "Financial Times",
      "zh": "SpaceX confirms it slowed satellite communication system in Ukraine"
-    },
-    {
-     "title": "Shareholders approve Organigram's acquisition of Aurora Cannabis",
-     "link": "https://seekingalpha.com/news/4686511-shareholders-approve-organigram-acquisition-aurora-cannabis?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 18:31:01 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Shareholders approve Organigram's acquisition of Aurora Cannabis"
-    },
-    {
-     "title": "U.S. drilling rig count up 2 in latest Baker Hughes survey",
-     "link": "https://seekingalpha.com/news/4686513-us-drilling-rig-count-up-2-in-latest-baker-hughes-survey?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 18:25:32 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "U.S. drilling rig count up 2 in latest Baker Hughes survey"
-    },
-    {
-     "title": "Soybean futures rise as outlook for South American weather turns adverse for crops",
-     "link": "https://seekingalpha.com/news/4686508-soybean-futures-rise-as-outlook-for-south-american-weather-turns-adverse-for-crops?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 18:15:09 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Soybean futures rise as outlook for South American weather turns adverse for crops"
-    },
-    {
-     "title": "US and China agree 6-month extension to trade truce",
-     "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
-     "pubDate": "Wed, 23 Dec 2026 23:07:50 GMT",
-     "summary": "Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July",
-     "source": "Financial Times",
-     "zh": "US and China agree 6-month extension to trade truce"
-    },
-    {
-     "title": "Morguard, Morguard North American Residential REIT close $1.1B acquisition of interests in TD Asset Management Residential Portfolio",
-     "link": "https://seekingalpha.com/news/4686510-morguard-morguard-north-american-residential-reit-close-11b-acquisition-of-interests-in-td-asset-management-residential-portfolio?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 18:02:53 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Morguard, Morguard North American Residential REIT close $1.1B acquisition of interests in TD Asset Management Residential Portfolio"
-    },
-    {
-     "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-     "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-     "pubDate": "Wed, 23 Dec 2026 22:19:53 GMT",
-     "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
-     "source": "CNBC",
-     "zh": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts"
-    },
-    {
-     "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-     "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
-     "pubDate": "Wed, 23 Dec 2026 22:13:00 GMT",
-     "summary": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto states.",
-     "source": "MarketWatch",
-     "zh": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks"
-    },
-    {
-     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-     "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-     "pubDate": "Wed, 23 Dec 2026 22:12:49 GMT",
-     "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-     "source": "CNBC",
-     "zh": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill"
-    },
-    {
-     "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-     "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-     "pubDate": "Wed, 23 Dec 2026 22:03:00 GMT",
-     "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
-     "source": "MarketWatch",
-     "zh": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill"
-    },
-    {
-     "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-     "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-     "pubDate": "Wed, 23 Dec 2026 22:00:00 GMT",
-     "summary": "“He’s promised to pay me back in full by the end of March.”",
-     "source": "MarketWatch",
-     "zh": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
-    },
-    {
-     "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-     "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
-     "pubDate": "Wed, 23 Dec 2026 21:44:00 GMT",
-     "summary": "The artificial-intelligence company has returned to a $2 trillion valuation",
-     "source": "MarketWatch",
-     "zh": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027"
-    },
-    {
-     "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-     "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-     "pubDate": "Wed, 23 Dec 2026 21:37:12 GMT",
-     "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-     "source": "CNBC",
-     "zh": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’"
     }
    ]
   },

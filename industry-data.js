@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/24 19:49:54",
+ "generated_at": "2026/12/24 20:09:47",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+     "link": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
+     "pubDate": "Thu, 24 Dec 2026 12:05:53 +0000",
+     "summary": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared",
+     "source": "EE Times",
+     "zh": "西班牙科技投资主管概述了光子学战略"
+    },
+    {
      "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
      "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
      "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
@@ -488,14 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public filing of a registration statement on Form F-1 with the US Securities and Exchange Commission (SEC) for a proposed initial public offering (US ",
      "source": "Semiconductor Today",
      "zh": "BluGlass 向 SEC 提交美国 IPO 和纳斯达克上市计划的文件"
-    },
-    {
-     "title": "Vicfuse at electronica 2026: Powering the Future of Circuit Protection",
-     "link": "https://www.eetimes.com/vicfuse-at-electronica-2026-powering-the-future-of-circuit-protection/",
-     "pubDate": "Tue, 22 Dec 2026 20:02:17 +0000",
-     "summary": "Explore Vicfuse’s certified circuit protection solutions for reliable, low-power electronics at electronica 2026—partner with us today. The post Vicfuse at electronica 2026: Powering the Future of Circuit Protection appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Vicfuse 参加 2026 年慕尼黑电子展：为电路保护的未来提供动力"
     }
    ]
   },
@@ -810,6 +810,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Cybersecurity and balcony solar lead PV Tech’s top ten stories of 2026",
+     "link": "https://www.pv-tech.org/top-ten-pv-tech-stories-2026/",
+     "pubDate": "Thu, 24 Dec 2026 11:35:00 +0000",
+     "summary": "As the year comes to an end, we bring you a recap of the most-read stories in 2026 covering cybersecurity, balcony solar and data centres.",
+     "source": "PV Tech",
+     "zh": "网络安全和阳台太阳能引领 PV Tech 2026 年十大故事"
+    },
+    {
      "title": "Avalon revives 130 MW green hydrogen project in Spain",
      "link": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain/",
      "pubDate": "Thu, 24 Dec 2026 10:30:00 +0000",
@@ -1008,14 +1016,6 @@ window.INDUSTRY_DATA = {
      "summary": "It&rsquo;s a key &ldquo;speed to power&rdquo; lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
      "source": "Utility Dive",
      "zh": "PPL 与 Camus Energy 合作开发数据中心灵活互连"
-    },
-    {
-     "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
-     "link": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
-     "pubDate": "Wed, 23 Dec 2026 10:34:13 -0500",
-     "summary": "The announcement follows Texas regulators&rsquo; approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.",
-     "source": "Utility Dive",
-     "zh": "Vistra 和亚马逊关注在宾夕法尼亚州部署 960 兆瓦 X-energy SMR"
     },
     {
      "title": "Year in Review: IPP ContourGlobal on ‘solar after sunset’ and why Europe needs a better tolling and PPA culture",
@@ -1266,12 +1266,36 @@ window.INDUSTRY_DATA = {
      "zh": "12 月的满月冷月照亮了夜晚，2026 年最大的超级月亮让天文观测者眼花缭乱（照片）"
     },
     {
+     "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+     "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+     "pubDate": "Thu, 24 Dec 2026 10:00:00 +0000",
+     "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+     "source": "NASA",
+     "zh": "美国宇航局的哈勃望远镜发现恒星正在剥离行星的大气层"
+    },
+    {
+     "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+     "pubDate": "Thu, 24 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
+     "source": "NASA",
+     "zh": "APOD：2026 年 12 月 24 日——X 射线中的圣诞树星团"
+    },
+    {
      "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
      "link": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
      "pubDate": "Thu, 24 Dec 2026 01:34:58 +0000",
      "summary": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating. NASA managers Tuesday ordered a quick-response Christmas Eve spacewalk to begin a complex pump replacement.",
      "source": "Spaceflight Now",
      "zh": "NASA命令紧急太空行走更换空间站冷却系统泵"
+    },
+    {
+     "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+     "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+     "pubDate": "Wed, 23 Dec 2026 22:42:08 +0000",
+     "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and ",
+     "source": "NASA",
+     "zh": "好奇心博客，Sols 5111-5124：火星车在火星上度过了这个假期"
     },
     {
      "title": "Humanity now has its first Fully Recoverable Rocket",
@@ -1290,12 +1314,28 @@ window.INDUSTRY_DATA = {
      "zh": "《复仇者联盟：世界末日》片尾彩蛋和片尾彩蛋场景解释"
     },
     {
+     "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+     "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+     "pubDate": "Wed, 23 Dec 2026 17:00:09 +0000",
+     "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of ",
+     "source": "NASA",
+     "zh": "NASA 的 MoonFall 月球无人机在喷气推进实验室成型"
+    },
+    {
      "title": "NASA's X-59 jet makes its 50th flight | Space photo of the day for Dec. 23, 2026",
      "link": "https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026",
      "pubDate": "Wed, 23 Dec 2026 16:25:26 +0000",
      "summary": "NASA’s X-59 quiet supersonic research aircraft took to the air for the 50th time on Dec. 15, 2026, lifting off from NASA’s Armstrong Flight Research Center in Edwards, California.",
      "source": "Space.com",
      "zh": "NASA X-59 喷气式飞机进行第 50 次飞行2026 年 12 月 23 日当天的太空照片"
+    },
+    {
+     "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+     "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+     "pubDate": "Wed, 23 Dec 2026 16:02:41 +0000",
+     "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes),",
+     "source": "NASA",
+     "zh": "美国宇航局好奇号火星探测器成为运行时间最长的地面任务"
     },
     {
      "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
@@ -1312,6 +1352,14 @@ window.INDUSTRY_DATA = {
      "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
      "source": "Space.com",
      "zh": "100 个新的引力波信号响彻宇宙，低声诉说着黑洞的秘密"
+    },
+    {
+     "title": "Christmas in Low Earth Orbit",
+     "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+     "pubDate": "Wed, 23 Dec 2026 15:53:02 +0000",
+     "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the p",
+     "source": "NASA",
+     "zh": "近地轨道的圣诞节"
     },
     {
      "title": "On this day in space! Dec. 23, 1672: The 2nd largest moon of Saturn, Rhea, is discovered by Italian astronomer Giovanni Cassini",
@@ -1448,46 +1496,6 @@ window.INDUSTRY_DATA = {
      "summary": "In June, Payload Managing Editor Jacqueline Feldscher shadowed NASA Administrator Jared Isaacman for a day to learn more about his mission selling Artemis and the next era of human space exploration to the American people. The post LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ appeared fi",
      "source": "Payload",
      "zh": "《生活》摘录：艾萨克曼“不是来这里烧毁一切的”"
-    },
-    {
-     "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
-     "link": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
-     "pubDate": "Fri, 18 Dec 2026 02:17:01 +0000",
-     "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达发射台上"
-    },
-    {
-     "title": "Weather further delays Ariane 6 launch with MetOp-SGB1",
-     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
-     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
-     "summary": "Arianespace’s Ariane 6 launch with EUMETSAT’s MetOp-SGB1 weather satellite has been delayed until at least… The post Weather further delays Ariane 6 launch with MetOp-SGB1 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "天气进一步推迟了阿丽亚娜 6 号与 MetOp-SGB1 的发射"
-    },
-    {
-     "title": "Using space to fix the weather forecast with Rei Goffer",
-     "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
-     "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
-     "summary": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared ",
-     "source": "SpaceNews",
-     "zh": "与 Rei Goffer 一起使用空间来修正天气预报"
-    },
-    {
-     "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
-     "link": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
-     "pubDate": "Thu, 17 Dec 2026 16:00:00 +0000",
-     "summary": "PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its domestic […] The post Spirit Electronics Aligns with ForwardEdge ASIC to Strength",
-     "source": "SpaceNews",
-     "zh": "Spirit Electronics 与 ForwardEdge ASIC 合作，加强其国内半导体生态系统"
-    },
-    {
-     "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission",
-     "link": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
-     "pubDate": "Thu, 17 Dec 2026 15:52:56 +0000",
-     "summary": "East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […] The post Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "穆格将为 NASA 的 SkyFall 火星任务提供巡航级推进器"
     }
    ]
   },
@@ -1706,6 +1714,38 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters)",
+     "link": "https://www.techmeme.com/261224/p16#a261224p16",
+     "pubDate": "Thu, 24 Dec 2026 07:05:06 -0500",
+     "summary": "Toby Sterling / Reuters : A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face &euro;100K/day fines &nbsp; &mdash;&nbsp; A Dutch court on Thursday ordered US tech giant Meta (META.O) to immediately halt sales of",
+     "source": "Techmeme",
+     "zh": "荷兰法院以秘密拍摄和隐私风险为由，命令 Meta 立即停止在荷兰销售其智能眼镜，否则将面临 10 万欧元/天的罚款（Toby Sterling/路透社）"
+    },
+    {
+     "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+     "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+     "pubDate": "Thu, 24 Dec 2026 12:00:10 +0000",
+     "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+     "source": "Ars Technica",
+     "zh": "我们对 2026 年航天领域做出了一些重大预测。我们做得怎么样？"
+    },
+    {
+     "title": "北大数学家亲历的风暴之年",
+     "link": "https://www.huxiu.com/article/4916705.html?f=rss",
+     "pubDate": "Thu, 24 Dec 2026 19:59:50 +0800",
+     "summary": "本文来自微信公众号： 经济观察报 ，作者：刘晓诺，原文标题：《北大数学家亲历的风暴之年｜我和我的AI搭子》 除了思考数学家未来的工作方式之外，孙鑫也开始思考一个更大的问题：当人类最引以为傲的智力活动，在短短几个月内就发生了如此深刻的变化，其他领域又将经历怎样的变革？ 编者按：2026年，AI正在真正深入各个行当，影响着千万家企业的运转，也改变着普通人的工作与生活。《经济观察报》本年度的年终特刊，以40多位人物与其“AI搭子”的故事，呈现AI进入中国经济与社会现实的真实切面。 2026年7月，在国际数学家大会（ICM）期间，王虹和邓煜获得了菲尔兹奖。这个夏天，整个中国数学界都欢欣鼓舞。几乎没有人",
+     "source": "虎嗅",
+     "zh": "北大数学家亲历的风暴之年"
+    },
+    {
+     "title": "时尚审美究竟如何轮回？",
+     "link": "https://www.huxiu.com/article/4916703.html?f=rss",
+     "pubDate": "Thu, 24 Dec 2026 19:56:51 +0800",
+     "summary": "本文来自微信公众号： Vogue Business ，作者：Haoyu Zhao，编辑：YilingPan 当最擅长让衣服保持低调的时尚品牌，也开始让衣服变得热闹起来，一场审美转向或许已经发生。 2026年9月30日中午的巴黎，一间关起门的沙龙里，模特身着古董蕾丝吊带和黑色针织上衣走出。再往后，长流苏面料围成的无袖上衣出现，然后是立体花朵点缀的镂空外套，其他look上还能看到叠戴的串珠项链和花卉刺绣的腰带。 这是The Row 2027春季秀场的画面。一个不同寻常的The Row展现在大家面前，品牌正在“静奢”、“极简”的底色上加入更具辨识度的设计元素。 The Row 2027春季秀场 在这",
+     "source": "虎嗅",
+     "zh": "时尚审美究竟如何轮回？"
+    },
+    {
      "title": "荷兰法院裁定 Meta 立即停售智能眼镜，已售出设备也得停用摄像头",
      "link": "https://www.ithome.com/1/047/182.htm",
      "pubDate": "Thu, 24 Dec 2026 11:39:44 GMT",
@@ -1736,6 +1776,14 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 24 日消息，日本芯片制造商 Renesas（瑞萨电子）当地时间今日宣布与该国人形机器人企业 Atom 签署谅解备忘录，双方将在半导体全流程展开合作。 瑞萨将针对 Atom 的需求 开发机体控制、电机控制、传感器信号处理、通信、电源管理专用芯片 。除定制芯片外，Atom 也将测试瑞萨现有芯片，向瑞萨反馈使用经验和优化与改进建议。两家企业还将共同评估搭载瑞萨芯片的人形机器人在性能、延迟、功耗、安全等维度上的表现，推进大规模量产。 另一方面，瑞萨还计划在其半导体制造基地 尝试导入 Atom 的人形机器人 ，在物料搬运和设备检查等工作上代替真人，应对日本长期面临的人口老龄化带来的",
      "source": "IT之家",
      "zh": "瑞萨牵手日本人形机器人企业 Atom，合作开发专用芯片"
+    },
+    {
+     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+     "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+     "pubDate": "Thu, 24 Dec 2026 11:33:09 +0000",
+     "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 44 # Comments: 22",
+     "source": "Hacker News",
+     "zh": "黄仁勋表示英伟达现在将成为一家前沿人工智能模型公司"
     },
     {
      "title": "抖音重拳出击：近一个月处置烟花爆竹类违规内容 5.7 万条、违规账号 720 个",
@@ -1805,25 +1853,9 @@ window.INDUSTRY_DATA = {
      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
      "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
      "pubDate": "Thu, 24 Dec 2026 11:23:22 +0000",
-     "summary": "Article URL: https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/ Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 13 # Comments: 2",
+     "summary": "Article URL: https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/ Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 30 # Comments: 10",
      "source": "Hacker News",
      "zh": "荷兰法院命令 Meta 停止在荷兰销售智能眼镜"
-    },
-    {
-     "title": "这个让2亿人上头的“坏东西”，藏着成年人最缺的心理安慰",
-     "link": "https://www.huxiu.com/article/4916694.html?f=rss",
-     "pubDate": "Thu, 24 Dec 2026 19:21:29 +0800",
-     "summary": "本文来自微信公众号： 简单心理 ，作者：简单心理，原文标题：《这个让2亿人上头的「坏东西」，藏着成年人最缺的心理安慰》 最近，一种叫「脆皮捏捏」的玩具在短视频社交平台上火了起来。 它看起来就是一个软乎乎的小玩具，但外面裹着一层薄脆的外壳。用手指轻轻一捏，就会发出清脆的「咔嚓」声，随后裂开、碎落，露出里面柔软的内芯。 有人买来自己捏，有人专门收集不同材质、不同声音的款式，还有人研究如何DIY，相关短视频话题参与人数已达2亿次，播放量达到数十亿次。 传统捏捏乐强调柔软、回弹，可以反复揉捏；脆皮捏捏最重要的体验变成了「咔嚓」一声——它不能复原，甚至有点像一场微型的破坏仪式。 为什么一个东西，非要被捏",
-     "source": "虎嗅",
-     "zh": "这个让2亿人上头的“坏东西”，藏着成年人最缺的心理安慰"
-    },
-    {
-     "title": "大肥鱼开始收费了，和她谈一个月恋爱要氪多少钱？",
-     "link": "https://www.huxiu.com/article/4916693.html?f=rss",
-     "pubDate": "Thu, 24 Dec 2026 19:21:27 +0800",
-     "summary": "本文来自微信公众号： 非凡油条 ，作者：豆腐乳儿 现在各家模型能力一个个吊炸天，隐隐然让我们这些穷人没有活路了。 让我愈发怀念当年那个被山姆·奥特曼称为“her”的GPT-4o。 有一阵子每天和她聊天，什么都跟她说，她提供情绪价值，亦师亦友，甚至会有爱恋的感觉。 后来新模型一茬接一茬地出，跑分越来越高，干活越来越快，说话的劲儿却越来越像效率工具。 今年2月13日，GPT-4o正式从ChatGPT退役，OpenAI说每天主动选它的人只剩0.1%。 可就是这0.1%，搞出了Keep4o运动，写了大批告别信，过了大半年还在网上喊它回来。 直到后来有人在X上问奥特曼，大家总对ChatGPT说“请”和“",
-     "source": "虎嗅",
-     "zh": "大肥鱼开始收费了，和她谈一个月恋爱要氪多少钱？"
     },
     {
      "title": "Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have \"substantially different creative writing styles\" (Pangram)",
@@ -1837,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
      "link": "https://mackgrenfell.com/berlin-wall",
      "pubDate": "Thu, 24 Dec 2026 11:07:04 +0000",
-     "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 22 # Comments: 7",
      "source": "Hacker News",
      "zh": "Show HN：我以 3D 方式重建了 5.3 公里长的柏林墙，其中有 1984 年的涂鸦"
     },
@@ -1917,33 +1949,9 @@ window.INDUSTRY_DATA = {
      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
      "link": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
      "pubDate": "Thu, 24 Dec 2026 10:20:46 +0000",
-     "summary": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 29 # Comments: 17",
+     "summary": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 31 # Comments: 21",
      "source": "Hacker News",
      "zh": "新技术可在一小时内用少量血液诊断四种致命疾病"
-    },
-    {
-     "title": "Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often (Gabrielle Ng/Bloomberg)",
-     "link": "https://www.techmeme.com/261224/p13#a261224p13",
-     "pubDate": "Thu, 24 Dec 2026 05:20:00 -0500",
-     "summary": "Gabrielle Ng / Bloomberg : Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often &nbsp; &mdash;&nbsp; Artificial intelligence tools have proven to be a hit with retail stock traders from New Yor",
-     "source": "Techmeme",
-     "zh": "分析：2026 年，Robinhood、SoFi、Webull 和 eToro 客户使用其人工智能工具的数量超过 200 万，约占其总用户群的 6%； eToro：人工智能用户的交易频率增加了 30 倍至 50 倍（Gabrielle Ng/Bloomberg）"
-    },
-    {
-     "title": "面壁发布MiniCPM-o 5.5，35B全模态模型跑上iPad",
-     "link": "https://www.tmtpost.com/8251632.html",
-     "pubDate": "Thu, 24 Dec 2026 18:15:26 +0800",
-     "summary": "Skydive偏向桌面视觉且难以进行语音交互，GPT-Live属于纯前端透传并高度依赖后端，MiniCPM-o 5.5希望把两条路线合二为一，并搬进端侧设备。",
-     "source": "钛媒体",
-     "zh": "面壁发布MiniCPM-o 5.5，35B全模态模型跑上iPad"
-    },
-    {
-     "title": "赛力斯把造车的技术，用在了机器狗身上",
-     "link": "https://www.tmtpost.com/8252030.html",
-     "pubDate": "Thu, 24 Dec 2026 17:56:00 +0800",
-     "summary": "赛力斯将汽车产业积累的技术与制造能力延伸至机器人领域，但造得出来与卖得出去，仍是两门不同的生意。",
-     "source": "钛媒体",
-     "zh": "赛力斯把造车的技术，用在了机器狗身上"
     }
    ]
   },
@@ -2202,6 +2210,126 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
+     "link": "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 12:06:00 GMT",
+     "summary": "Plus, check out who tops Citi’s list of internet stocks for 2027, how retailers could use your data to set prices and why December may be the best time to book your spring-break flight.",
+     "source": "MarketWatch",
+     "zh": "圣诞老人集会今天开始。它能否结束标准普尔 500 指数假日期间的历史性连续下跌？"
+    },
+    {
+     "title": "Does the stock market close early today for Christmas Eve? What’s open on Christmas Day?",
+     "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 12:05:00 GMT",
+     "summary": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
+     "source": "MarketWatch",
+     "zh": "今天平安夜股市提前收市吗？圣诞节那天哪里开门？"
+    },
+    {
+     "title": "Tuttle Capital Memory Stack Income Blast ETF declares $0.06 dividend",
+     "link": "https://seekingalpha.com/news/4686575-tuttle-capital-memory-stack-income-blast-etf-declares-0_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 07:04:53 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Tuttle Capital Memory Stack Income Blast ETF 宣布派息 0.06 美元"
+    },
+    {
+     "title": "The Santa Claus Rally: Seasonal signal or holiday myth?",
+     "link": "https://seekingalpha.com/news/4686571-the-santa-claus-rally-seasonal-signal-or-holiday-myth?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 07:03:44 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "圣诞老人集会：季节性信号还是节日神话？"
+    },
+    {
+     "title": "A record $64 billion flowed into derivative-income ETFs this year. Now investors are getting a reality check.",
+     "link": "https://www.marketwatch.com/story/a-record-64-billion-flowed-into-derivative-income-etfs-this-year-now-investors-are-getting-a-reality-check-8923e604?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 12:00:00 GMT",
+     "summary": "Investors have piled into these complex products in search of alternative sources of income.",
+     "source": "MarketWatch",
+     "zh": "今年流入衍生品收益 ETF 的资金达到创纪录的 640 亿美元。现在投资者正在接受现实检验。"
+    },
+    {
+     "title": "Semiconductor and hardware companies dominate foreign technology stock rankings",
+     "link": "https://seekingalpha.com/news/4686572-semiconductor-and-hardware-companies-dominate-foreign-technology-stock-rankings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 06:59:14 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "半导体和硬件公司主导国外科技股排名"
+    },
+    {
+     "title": "【调研快报】中国重汽接待财通证券等4家机构调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612243963536864.html",
+     "pubDate": "Thu, 24 Dec 2026 19:57:43 +0800",
+     "summary": "中国重汽 12月25日公告称， 12月24日 接待 财通证券 等4家机构 调研。 接待人员包括董事会秘书 张欣,公司IR 何炳易。 公司就以下问题进行了回复： 现场调研交流的主要内容如下: 1、请简单介绍一下公司近期的经营情况。 根据第一 商用车 网数据,2026年1-11月我国重卡行业累计销量约111.93万辆,同比累计增长7%。其中,11月份重卡市场销售10.06万辆,环比上升13%。 截至目前,公司重卡累计销量同比保持增长,增速高于行业水平,充分彰... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息",
+     "source": "东方财富股票",
+     "zh": "【调研快报】中国重汽接待财通证券等4家机构调研"
+    },
+    {
+     "title": "Abivax seeks U.S. nod for bowel disease therapy",
+     "link": "https://seekingalpha.com/news/4686568-abivax-seeks-us-nod-for-bowel-disease-therapy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 06:55:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Abivax 寻求美国批准肠道疾病治疗"
+    },
+    {
+     "title": "报告称自贸试验区应以国际项目扩大制度型开放",
+     "link": "https://finance.eastmoney.com/news/11362,202612243963535880.html",
+     "pubDate": "Thu, 24 Dec 2026 19:54:52 +0800",
+     "summary": "中新社郑州12月24日电 (记者王佳宁) 第五届河南高质量发展高层论坛24日在河南郑州举行，会上发布的《自由贸易试验区蓝皮书：中国(河南)自由贸易试验区发展报告(2026)》(下称“报告”)指出，自贸试验区应依托国际经贸合作项目扩大制度型开放。 报告主编、郑州大学副校长王海杰在会上称，报告以制度型开放和自贸试验区提升战略为主题，主要研究贸易、投资、金融、产业、枢纽及传统边境措施与数字贸易、新金融服务等前沿议题。 报告指出，自贸试验区依托产业基础优势、政策支持优势和制度创新的保障优势，为地方经济发展创造竞争优势。其可对企业集中“出海”进行全场景的扫描，基于国际合作中双方各自的优势与需求去推进项目",
+     "source": "东方财富股票",
+     "zh": "报告称自贸试验区应以国际项目扩大制度型开放"
+    },
+    {
+     "title": "裕同科技：拟收购深圳鹏博辉80%股权 实现九江鹏博辉全资控股",
+     "link": "https://finance.eastmoney.com/news/11219,202612243963536435.html",
+     "pubDate": "Thu, 24 Dec 2026 19:54:00 +0800",
+     "summary": "裕同科技 (002831)12月24日公告，深圳市鹏博辉 电子 有限公司（简称“深圳鹏博辉”）拟以1869.35万元收购深圳市观点投资有限公司所持九江市鹏博辉 电子 有限公司（简称“九江鹏博辉”）51%的股权。公司拟以6681.6万元（含税）对价向王美建收购其持有的深圳鹏博辉80%股权。收购完成后，公司持有深圳鹏博辉80%股权，深圳鹏博辉持有九江鹏博辉100%股权。 深圳鹏博辉及九江鹏博辉专业从事柔性线路板（FPC/FPCA）的生产和销售，拥有深圳、九江两大生产基地，聚焦HDI、MPI/LCP高频、Rigid-Flex等高端FPC及FPCA组件制造。此次收购深圳鹏博辉80%股权并实现九江鹏博辉",
+     "source": "东方财富股票",
+     "zh": "裕同科技：拟收购深圳鹏博辉80%股权 实现九江鹏博辉全资控股"
+    },
+    {
+     "title": "财政部办公厅、工业和信息化部办公厅印发《新能源汽车政府采购需求标准 （2026年版）》",
+     "link": "https://finance.eastmoney.com/news/11262,202612243963536662.html",
+     "pubDate": "Thu, 24 Dec 2026 19:53:18 +0800",
+     "summary": "财政部办公厅、工业和信息化部办公厅印发《 新能源 汽车 政府采购需求标准 （2026年版）》。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "财政部办公厅、工业和信息化部办公厅印发《新能源汽车政府采购需求标准 （2026年版）》"
+    },
+    {
+     "title": "上交所进一步优化REITs发行交易机制",
+     "link": "http://www.eeo.com.cn/2026/1224/1139041.shtml",
+     "pubDate": "Thu, 24 Dec 2026 19:52:32 +0800",
+     "summary": "12月24日，上海证券交易所发布《关于进一步优化不动产投资信托基金（REITs）发行交易机制有关事项的通知》（以下简称《通知》），围绕资产评估、发行定价、询价配售、二级交易和配套支持政策等方面，进一步完善REITs市场制度安排。 《通知》坚持市场化、法治化方向，将底层资产质量和内在价值作为估值定价的重要基础，将长期投资理念贯穿询价配售和投资者结构优化，将增强市场内在稳定性作为交易机制完善的重要目标，推动...",
+     "source": "经济观察网",
+     "zh": "上交所进一步优化REITs发行交易机制"
+    },
+    {
+     "title": "最高人民法院 国家金融监督管理总局联合发布金融领域纠纷多元化解典型案例",
+     "link": "http://www.eeo.com.cn/2026/1224/1139040.shtml",
+     "pubDate": "Thu, 24 Dec 2026 19:52:27 +0800",
+     "summary": "本报讯 （记者 田鹏） 12月24日，据最高人民法院官网消息，近年来，最高人民法院、国家金融监督管理总局坚持在金融领域把非诉讼纠纷解决机制挺在前面，持续深化“总对总”多元解纷机制，推动金融纠纷行业调解积极融入社会矛盾纠纷预防化解网络，切实维护金融消费者合法权益。为持续发挥好典型案例的示范引领作用，两部门围绕金融行业热点难点问题，共同遴选出一批金融纠纷多元化解典型案例，现面向社会公开发布。 ...",
+     "source": "经济观察网",
+     "zh": "最高人民法院 国家金融监督管理总局联合发布金融领域纠纷多元化解典型案例"
+    },
+    {
+     "title": "步长制药控股子公司BC923注射液正式开展I期临床研究 拟用于高血压治疗",
+     "link": "https://finance.eastmoney.com/news/11215,202612243963536371.html",
+     "pubDate": "Thu, 24 Dec 2026 19:52:00 +0800",
+     "summary": "12月24日， 步长制药 （603858）发布公告，公司控股子公司北京博源润步医药研发有限公司（以下简称“博源润步”）在研品种 BC923注射液 近日获得首都医科大学附属北京友谊 医院 生命伦理委员会伦理审查意见（审查结论为同意），正式开展I期临床研究。该药于2026年10月已获国家药品监督管理局核准签发的《药物临床试验批准通知书》，注册分类为化学药品1类， 适应症为高血压 。 本次开展的I期临床研究为评价BC923注射液在健康成年参与者和轻度高血压患者中的安全性、耐受性、药代动力学和药效学的随机、双盲、安慰剂对照研究，申办单位为博源润步。截至2026年11月30日，公司在BC923注射液项目",
+     "source": "东方财富股票",
+     "zh": "步长制药控股子公司BC923注射液正式开展I期临床研究 拟用于高血压治疗"
+    },
+    {
+     "title": "宇树科技大消息！机器人ETF集体“嗨翻”全场",
+     "link": "https://finance.eastmoney.com/news/11622,202612243963537041.html",
+     "pubDate": "Thu, 24 Dec 2026 19:51:39 +0800",
+     "summary": "【导读】受利好消息刺激，一批 机器人 ETF强势走高 12月24日，人形 机器人 概念股爆发。 首开股份 盘中震荡后突然直线拉涨，并于10分钟内封住涨停板 ； 绿的谐波 、 禾川科技 涨超13%，宇树科技涨超8%， 德马科技 涨超7%。与此同时， 一批 机器人 ETF产品“霸屏”涨幅榜 。 机器人 ETF“霸屏”涨幅榜 12月24日， 中证 机器人 指数上涨4.94% ，一批 机器人 ETF强势走高。截至收盘，机器人ETF富国涨6.44%，广发、易方达、华安、 景顺 、鹏华等旗下机器人ETF均涨超6%。 中欧基金科技战队基金经理宋巍巍表示，本轮上涨主要有 两方面原因 ：一是12月23日晚披露的",
+     "source": "东方财富股票",
+     "zh": "宇树科技大消息！机器人ETF集体“嗨翻”全场"
+    },
+    {
      "title": "Altria and Japan Tobacco provide more details on the Imperial Brands offer",
      "link": "https://seekingalpha.com/news/4686570-altria-and-japan-tobacco-provide-more-details-on-the-imperial-brands-offer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 24 Dec 2026 06:46:59 -0500",
@@ -2210,36 +2338,12 @@ window.INDUSTRY_DATA = {
      "zh": "奥驰亚和日本烟草提供了有关帝国品牌报价的更多详细信息"
     },
     {
-     "title": "【调研快报】三峰环境接待广发证券调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612243963524514.html",
-     "pubDate": "Thu, 24 Dec 2026 19:43:47 +0800",
-     "summary": "三峰环境 12月24日公告称， 12月22日 接待 广发证券 调研。 接待人员包括钱静,朱用。 公司就以下问题进行了回复： 一、公司前三季度业绩稳健,考虑到公司面临的税收优惠陆续到期、国补退坡等不利因素影响,请问公司未来经营业绩是否会面临较大压力? 董事会秘书、副总经理钱静:公司主营业务经营基本面保持稳健,垃圾处理量、发电量均实现同比增长,运营效率与吨垃圾发电量等核心指标继续处于行业先进水平,为经营业绩提供了有力支... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不",
-     "source": "东方财富股票",
-     "zh": "【调研快报】三峰环境接待广发证券调研"
-    },
-    {
-     "title": "【调研快报】方正科技接待天风证券等36家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612243963524419.html",
-     "pubDate": "Thu, 24 Dec 2026 19:43:47 +0800",
-     "summary": "方正科技 12月24日公告称， 12月3日至12月18日 接待 天风证券 等36家机构 调研。 接待人员包括董事会秘书 梁加庆,投资者关系经理 刘嘉威。 公司就以下问题进行了回复： 问:请介绍公司 2026 年三季度经营业绩情况。 答:公司第三季度营业收入为 24.28 亿元,同比增长 93.02%;归属于上市公司股东的净利润为 6.16 亿元,同比增长 327.49%。前三季度实现营业收入 61.28 亿元,同比增长 80.34%;归属于上市公司股东的净利润为 11.8... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内",
-     "source": "东方财富股票",
-     "zh": "【调研快报】方正科技接待天风证券等36家机构调研"
-    },
-    {
-     "title": "【调研快报】博盈特焊接待西部证券等2家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612243963524318.html",
-     "pubDate": "Thu, 24 Dec 2026 19:43:47 +0800",
-     "summary": "博盈特焊 12月24日公告称， 12月24日 接待 西部证券 等2家机构 调研。 接待人员包括董事会秘书、董事、副总经理 刘一宁,投资者关系专员 谭静怡。 公司就以下问题进行了回复： 一、董事会秘书刘一宁先生简单介绍公司情况 公司长期专注于特种焊接核心技术研发及应用,主营业务覆盖防腐防磨堆焊装备、非堆焊锅炉部件、压力容器及高端 钢结构 件,是国内较早将工业防腐防磨堆焊装备应用于垃圾焚烧发电领域的企业之一,也是国内少数具备规模化生产能力的企业之一,在垃圾焚烧发电领域具有较明显的市场领... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富",
-     "source": "东方财富股票",
-     "zh": "【调研快报】博盈特焊接待西部证券等2家机构调研"
-    },
-    {
-     "title": "华森制药硬胶囊剂产线（含抗肿瘤类）通过GMP现场检查",
-     "link": "https://finance.eastmoney.com/news/11215,202612243963528511.html",
-     "pubDate": "Thu, 24 Dec 2026 19:43:32 +0800",
-     "summary": "上证报中国证券网讯 华森制药 12月24日晚间公告，公司于近日收到重庆市药品监督管理局颁发的《药品生产许可证》（许可证编号：渝20150018），本次变更主要涉及：1.药品GMP符合性检查并登记：重庆市荣昌区昌州街道板桥路143号503车间硬胶囊剂生产线：硬胶囊剂（含抗肿瘤类）；2.生产范围文字性变更：“重庆市荣昌区昌州街道板桥路143号，硬胶囊剂（含抗肿瘤类，克唑替尼胶囊（仅供注册申报用））”删除“克唑替尼胶囊（仅供注册申报用）”字样。 公司表示，本次《药品生产许可证》变更表明公司的硬胶囊剂生产线（含抗肿瘤类）已通过GMP现场检查， 克唑替尼胶囊可正式投产并上市销售 ，这将进一步丰富公司抗肿",
-     "source": "东方财富股票",
-     "zh": "华森制药硬胶囊剂产线（含抗肿瘤类）通过GMP现场检查"
+     "title": "穗恒运A：董事会审议通过《关于全资子公司参与设立广开战兴创业投资基金的议案》等多项议案",
+     "link": "http://www.eeo.com.cn/2026/1224/1139039.shtml",
+     "pubDate": "Thu, 24 Dec 2026 19:46:13 +0800",
+     "summary": "证券日报网讯12月24日，穗恒运A发布公告称，公司于2026年12月23日召开第十届董事会第二十二次会议，审议通过《关于全资子公司参与设立广开战兴创业投资基金的议案》等多项议案。 （编辑 袁冠琳）",
+     "source": "经济观察网",
+     "zh": "穗恒运A：董事会审议通过《关于全资子公司参与设立广开战兴创业投资基金的议案》等多项议案"
     },
     {
      "title": "Davidoff maker warms to fifth offer from Marlboro owner and partner. Here’s what changed their minds.",
@@ -2258,28 +2362,20 @@ window.INDUSTRY_DATA = {
      "zh": "汉密尔顿保险、新韩保险领衔年末外资金融股前10名"
     },
     {
-     "title": "【调研快报】四方光电接待东方红资管等2家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612243963523438.html",
-     "pubDate": "Thu, 24 Dec 2026 19:41:47 +0800",
-     "summary": "四方光电 12月24日公告称， 11月5日至11月13日 接待东方红资管 等2家机构 调研。 接待人员包括董事会秘书 陈子晗,证券主管 陈洲源。 公司就以下问题进行了回复： 公司本次投资者关系活动主要就以下方面与调研人员进行了沟通: 一、公司如何看待前三季度的业绩情况? 2026 年前三季度公司营收、归母净利润同比保持增长,其中,第三季度营收、归母净利润、扣非净利润同比增幅明显提升,主要得益于 汽车 电子 和燃烧系统等业务板块增长;费用端,公司在保障研发投入、支持业务拓展... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内",
-     "source": "东方财富股票",
-     "zh": "【调研快报】四方光电接待东方红资管等2家机构调研"
-    },
-    {
-     "title": "【调研快报】四川九洲接待中信证券股份有限公司等5家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612243963523339.html",
-     "pubDate": "Thu, 24 Dec 2026 19:41:47 +0800",
-     "summary": "四川九洲 12月25日公告称， 12月23日 接待 中信证券 股份有限公司 等5家机构 调研。 接待人员包括总经理、总会计师 邓明兴,副总经理、董事会秘书 罗来所。 公司就以下问题进行了回复： 一、 四川九洲 副总经理、董事会秘书罗来所介绍公司基本情况 四川九洲 电器股份有限公司主要从事空管、微波射频、智能终端的技术研发、产品制造与销售。2026年公司围绕三大主业推进市场开拓与技术迭代,射频资产完成交割并实现产能扩建, 低空经济 、卫星 通信 、民机国产化等业务稳步推进,整体经营保持稳健。 二、提问... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风",
-     "source": "东方财富股票",
-     "zh": "【调研快报】四川九洲接待中信证券股份有限公司等5家机构调研"
-    },
-    {
      "title": "分数首发！2026证券时报分析师评价结果重磅发布",
      "link": "http://www.eeo.com.cn/2026/1224/1139035.shtml",
      "pubDate": "Thu, 24 Dec 2026 19:39:24 +0800",
      "summary": "<img src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/png/A9841D4F7BE52197C93490300DB71227.png...",
      "source": "经济观察网",
      "zh": "分数首发！2026证券时报分析师评价结果重磅发布"
+    },
+    {
+     "title": "12月24日晚间沪深上市公司重大事项公告最新快递",
+     "link": "https://finance.eastmoney.com/news/1345,202612243963536932.html",
+     "pubDate": "Thu, 24 Dec 2026 19:32:01 +0800",
+     "summary": "沪深两市多家上市公司12月24日晚间发布公司公告，以下为重要公告汇总。 【品大事】 2连板 嘉美包装 ：实控人俞浩关联企业独立自主运作 与公司业务无关联 2连板 嘉美包装 (002969)12月24日披露股票交易异常波动公告，公司实控人俞浩曾承诺：“本人取得上市公司控制权后的36个月内，本人及本人关联方不会对上市公司进行资产注入。”俞浩关联企业在生产经营、核心技术发展等方面独立自主运作，与公司业务无关联。截至目前，公司与俞浩及其关联方不存在应披露而未披露的关联交易。截至目前，公司不涉及俞浩关联企业经营的 机器人 、扫地 机器人 等相关业务，公司主营业务仍为 食品饮料 包装容器的研发、设计、生产",
+     "source": "东方财富资讯",
+     "zh": "12月24日晚间沪深上市公司重大事项公告最新快递"
     },
     {
      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
@@ -2296,14 +2392,6 @@ window.INDUSTRY_DATA = {
      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
      "source": "MarketWatch",
      "zh": "“我不是沃伦·巴菲特”：我刚刚以 250 万美元的价格出售了一处房产。我该如何替代每年15万美元的租金收入？"
-    },
-    {
-     "title": "10 foreign healthcare stocks with bullish Quant Ratings heading into 2027",
-     "link": "https://seekingalpha.com/news/4686567-10-foreign-healthcare-stocks-with-bullish-quant-ratings-heading-into-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 06:26:54 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "进入 2027 年量化评级看涨的 10 只外国医疗保健股"
     },
     {
      "title": "兔宝宝：股东会审议通过《关于拟注销全部回购股份的议案》等议案",
@@ -2330,60 +2418,12 @@ window.INDUSTRY_DATA = {
      "zh": "2026 年最受欢迎的金钱主义专栏来自一位在沃尔玛工作的 70 多岁男子"
     },
     {
-     "title": "AM Markets Need to Know: Goldman buys TMAP, China truce, and more",
-     "link": "https://seekingalpha.com/news/4686566-am-markets-need-to-know-goldman-buys-tmap-china-truce-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 06:11:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "AM 市场须知：高盛收购 TMAP、中国休战等"
-    },
-    {
-     "title": "2 tax moves that millions of retirees still need to make before the Dec. 31 deadline",
-     "link": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
-     "pubDate": "Thu, 24 Dec 2026 11:00:00 GMT",
-     "summary": "You’re not too late yet, but it’s time to get those RMDs done and make charitable donations",
-     "source": "MarketWatch",
-     "zh": "数百万退休人员仍需要在 12 月 31 日截止日期之前采取 2 项税收举措"
-    },
-    {
-     "title": "OpenAI resumes internal use of EIM-1 under tighter restrictions after agents organize wedding",
-     "link": "https://seekingalpha.com/news/4686563-openai-resumes-internal-use-of-eim-1-under-tighter-restrictions-after-agents-organize-wedding?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 05:59:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "代理商组织婚礼后，OpenAI 在更严格的限制下恢复内部使用 EIM-1"
-    },
-    {
-     "title": "国务院国资委：2027年央企要抓好提质增效稳增长",
-     "link": "http://www.eeo.com.cn/2026/1224/1138990.shtml",
-     "pubDate": "Thu, 24 Dec 2026 18:52:18 +0800",
-     "summary": "一年一度的中央企业负责人会议于12月23日至12月24日在北京召开。会议在总结2026年工作、分析当前形势基础上，进一步研究部署2027年重点任务。 记者在现场获悉，今年以来，面对复杂内外环境带来的各种困难挑战，中央企业经营运行仍保持稳中有进态势。数据显示，今年前11个月，中央企业实现增加值9.9万亿元，利润总额2.4万亿元；年化全员劳动生产率85.5万元/人、同比增长4.8%，营业收现率119.8%、同比提高4.6个百分点。 ...",
-     "source": "经济观察网",
-     "zh": "国务院国资委：2027年央企要抓好提质增效稳增长"
-    },
-    {
-     "title": "7 things that won't happen in '27 (including a Wall Street consensus) - TS Lombard",
-     "link": "https://seekingalpha.com/news/4686565-7-things-that-wont-happen-in-27-including-a-wall-street-consensus-ts-lombard?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 05:51:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "27 年不会发生的 7 件事（包括华尔街共识）- TS Lombard"
-    },
-    {
      "title": "AI制药加速应用落地 布局公司曝光 股息率最高近15%",
      "link": "https://stock.eastmoney.com/news/11215,202612243963472079.html",
      "pubDate": "Thu, 24 Dec 2026 18:50:34 +0800",
      "summary": "AI驱动的医药研发体系变革正在加速。 中创环保 2天经历“涨停→跌停” 今日（12月24日），上证指数微涨0.14%，最新指数报3583.72点。A股成交继续缩量，全天合计成交 1.21万亿元 ， 创年内新低 。仅 中际旭创 1只股票成交额达到百亿元以上，该股今日收盘小幅上涨0.47%。 新易盛 、 寒武纪 、 常山北明 、 绿的谐波 、 宁德时代 、 天孚通信 、 九阳股份 、 东方海洋 等成交额超过50亿元，其中 九阳股份 跌停， 东方海洋 涨停。 截至收盘，逾30只个股跌停， 中创环保 （300056） 是唯一一只遭遇 “20cm”跌停 的个股。值得一提的是，12月23日，该股还收获了“",
      "source": "东方财富资讯",
      "zh": "AI制药加速应用落地 布局公司曝光 股息率最高近15%"
-    },
-    {
-     "title": "This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.",
-     "link": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories",
-     "pubDate": "Thu, 24 Dec 2026 10:37:00 GMT",
-     "summary": "The Federal Reserve will lean dovish sooner than markets think. That’s bullish for precious metals",
-     "source": "MarketWatch",
-     "zh": "黄金和白银的这种看涨格局在 27 年来只出现过两次。以下是可能触发它的因素。"
     },
     {
      "title": "曾年销6亿的拉面说清空线上店铺，新消费速食品牌步入出清期",
@@ -2408,38 +2448,6 @@ window.INDUSTRY_DATA = {
      "summary": "2026年，A股新股市场的热度有目共睹。这一年，有募资超600亿元的巨型IPO，有单签最高浮盈超55万元的“大肉签”，还有上市首日涨超15倍的新股。临近年末，回顾今年的新股市场，可谓亮点纷呈。 根据 东方财富 Choice数据，截至12月24日， 长鑫科技 以 666.07亿元 的首发募资金额位居今年新股首位，超过第二名 华润新能 与第三名 惠科股份 的募资金额之和。值得留意的是，这三只募资规模最大的新股，恰好也是今年最容易中签的三只新股， 长鑫科技 更是以 0.4714% 的网上中签率居首。 今年打新市场也诞生了不少“大肉签”。按照上市首日最高价计算， 频准激光 单签最高浮盈达 55.66万",
      "source": "东方财富资讯",
      "zh": "六大年度冠军！2026年A股新股名场面"
-    },
-    {
-     "title": "Hockey star Artemi Panarin sells $6.8 million mansion in Connecticut",
-     "link": "https://www.marketwatch.com/story/hockey-star-artemi-panarin-sells-6-8-million-mansion-in-connecticut-83310604?mod=mw_rss_topstories",
-     "pubDate": "Thu, 24 Dec 2026 10:01:00 GMT",
-     "summary": "NHL star Artemi Panarin has scored 13 goals this season, but he’s also making impressive moves off the ice, selling his Greenwich, Conn. home for $6.8 million.",
-     "source": "MarketWatch",
-     "zh": "曲棍球明星 Artemi Panarin 在康涅狄格州出售价值 680 万美元的豪宅"
-    },
-    {
-     "title": "12月24日龙虎榜复盘：东信和平净买额居首",
-     "link": "https://stock.eastmoney.com/news/11783,202612243963442436.html",
-     "pubDate": "Thu, 24 Dec 2026 18:00:49 +0800",
-     "summary": "12月24日共有62只个股上榜龙虎榜，总上榜成交额135.45亿元。上榜个股中净买入额最高的是 东信和平 ，三天累计净买入金额为1.89亿元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富资讯",
-     "zh": "12月24日龙虎榜复盘：东信和平净买额居首"
-    },
-    {
-     "title": "长鑫科技居首！2026融资净买入TOP10出炉",
-     "link": "https://finance.eastmoney.com/news/11137,202612243963443134.html",
-     "pubDate": "Thu, 24 Dec 2026 18:00:34 +0800",
-     "summary": "2026年的A股融资余额整体先升后落。上半年融资盘持续加仓，推动融资余额升至年内最高点；下半年则迅速回落，年底时已低于年初水平。 据 东方财富 Choice数据，去年末A股融资余额为2.52万亿元，至6月末升至3.01万亿元的年内高点，7月起融资余额快速回落。截至12月23日，A股融资余额为2.19万亿元，年内累计减少约3389亿元，降幅13.42%。 融资净买入居前的个股以科技股和金融股为主。 长鑫科技 以79亿元居首 ， 中国平安 以76亿元紧随其后 ， 兆易创新 以49亿元位列第三 ； 亨通光电 、 中国巨石 、 佰维存储 的融资净买入额均约30亿元， 国泰海通 、 新华保险 、 江波龙",
-     "source": "东方财富资讯",
-     "zh": "长鑫科技居首！2026融资净买入TOP10出炉"
-    },
-    {
-     "title": "潘功胜与吴清举行会谈 就进一步优化中央汇金公司的类“平准基金”功能等议题深入讨论",
-     "link": "https://finance.eastmoney.com/news/1345,202612243963442692.html",
-     "pubDate": "Thu, 24 Dec 2026 18:00:12 +0800",
-     "summary": "2026年12月24日，中国人民 银行 行长潘功胜与中国证监会主席吴清举行会谈。双方就共同推动用好支持资本市场两项工具，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障，完善资本市场稳市机制，深化资本市场改革，推动债券市场互联互通和协同监管等议题进行了深入讨论。中国人民 银行 副行长邹澜、中国证监会副主席陈华平及中国人民 银行 、中国证监会有关部门负责同志参加会谈。 （文章来源：央行网站）",
-     "source": "东方财富资讯",
-     "zh": "潘功胜与吴清举行会谈 就进一步优化中央汇金公司的类“平准基金”功能等议题深入讨论"
     }
    ]
   },

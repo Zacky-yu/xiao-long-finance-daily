@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/25 01:32:04",
+ "generated_at": "2026/12/25 01:52:14",
  "recent_days": 7,
  "industries": [
   {
@@ -282,6 +282,14 @@ window.INDUSTRY_DATA = {
      "zh": "Agentic AI is Making Memory and Packaging Part of the Compute Problem"
     },
     {
+     "title": "Fable: Lincolnshire Logic",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 14:05:45 +0000",
+     "summary": "179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass […] The post Fable: Lincolnshire Logic appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Fable: Lincolnshire Logic"
+    },
+    {
      "title": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster",
      "link": "https://semiwiki.com/semiconductor-services/flow-accel/377665-no-shortcuts-no-silver-bullets-engineer-the-system-to-deliver-faster/",
      "pubDate": "Thu, 24 Dec 2026 14:00:10 +0000",
@@ -306,12 +314,28 @@ window.INDUSTRY_DATA = {
      "zh": "Spain’s Tech Investment Chief Outlines a Photonics Strategy"
     },
     {
+     "title": "Merry Christmas! But the Web never sleeps…",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 12:00:00 +0000",
+     "summary": "A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. The post Merry Christmas! But the Web never sleeps… appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Merry Christmas! But the Web never sleeps…"
+    },
+    {
      "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
      "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
      "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
      "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
      "source": "EE Times",
      "zh": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia"
+    },
+    {
+     "title": "Renesas and Atom hook up for humanoid robot ICs",
+     "link": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 08:56:55 +0000",
+     "summary": "Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom […] The post Renesas and Atom hook up for humanoid robot ICs appeared first on Electronics Wee",
+     "source": "Electronics Weekly",
+     "zh": "Renesas and Atom hook up for humanoid robot ICs"
     },
     {
      "title": "BlackBerry's playbook: How Western automakers could cash in on patents",
@@ -344,6 +368,30 @@ window.INDUSTRY_DATA = {
      "summary": "SK Hynix is reportedly stepping up efforts to qualify South Korean suppliers of probe cards used in high-bandwidth memory (HBM) production, as rising demand for AI chips stretches component supplies and threatens to slow the company's expansion.",
      "source": "DIGITIMES",
      "zh": "SK Hynix seeks Korean probe card suppliers as HBM demand surges"
+    },
+    {
+     "title": "USA confronting electricity shortages",
+     "link": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:16:21 +0000",
+     "summary": "PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has […] The post USA confronting electricity shortages appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "USA confronting electricity shortages"
+    },
+    {
+     "title": "The role of MRSS in 6G",
+     "link": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:10:06 +0000",
+     "summary": "Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS […] The post The role of MRSS in 6G appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "The role of MRSS in 6G"
+    },
+    {
+     "title": "Qubits running on photons",
+     "link": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:09:18 +0000",
+     "summary": "In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. […] The post Qubits running on photons appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Qubits running on photons"
     },
     {
      "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
      "source": "Semiconductor Engineering",
      "zh": "Chip Industry Technical Paper Roundup: Dec. 23"
-    },
-    {
-     "title": "Blog Review: Dec. 23",
-     "link": "https://semiengineering.com/blog-review-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
-     "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Blog Review: Dec. 23"
-    },
-    {
-     "title": "BluGlass files with SEC for proposed US IPO and Nasdaq listing",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/bluglass-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 21:06:39 GMT",
-     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public filing of a registration statement on Form F-1 with the US Securities and Exchange Commission (SEC) for a proposed initial public offering (US ",
-     "source": "Semiconductor Today",
-     "zh": "BluGlass files with SEC for proposed US IPO and Nasdaq listing"
-    },
-    {
-     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
-     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
-     "source": "Semiconductor Today",
-     "zh": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps"
-    },
-    {
-     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
-     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
-     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
-     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
-    },
-    {
-     "title": "2026 In Review: Faster Design, Harder To Trust",
-     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
-     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
-     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "2026 In Review: Faster Design, Harder To Trust"
-    },
-    {
-     "title": "The Top 6 Tech Policy Stories of 2026",
-     "link": "https://spectrum.ieee.org/top-tech-policy-news-2026",
-     "pubDate": "Mon, 21 Dec 2026 16:00:02 +0000",
-     "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address i",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "The Top 6 Tech Policy Stories of 2026"
     }
    ]
   },
@@ -842,6 +842,14 @@ window.INDUSTRY_DATA = {
      "zh": "Oil Gives Back War Premium After Tanker Attacks Spark Rally"
     },
     {
+     "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+     "link": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
+     "pubDate": "Thu, 24 Dec 2026 09:52:44 -0500",
+     "summary": "One attorney called the proposal &ldquo;half-baked.&rdquo; The National Electrical Manufacturers Association said &ldquo;it&rsquo;s clear the details will really matter&rdquo; in the final rule. The largest trade group for investor-owned utilities said it is reviewing the proposal.",
+     "source": "Utility Dive",
+     "zh": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail"
+    },
+    {
      "title": "Why hail risk matters for solar projects worldwide",
      "link": "https://www.pv-magazine.com/2026/12/24/why-hail-risk-matters-for-solar-projects-worldwide/",
      "pubDate": "Thu, 24 Dec 2026 14:09:41 +0000",
@@ -1034,28 +1042,20 @@ window.INDUSTRY_DATA = {
      "zh": "PPL, Camus Energy partner on flexible interconnection for data centers"
     },
     {
+     "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
+     "link": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+     "pubDate": "Wed, 23 Dec 2026 10:34:13 -0500",
+     "summary": "The announcement follows Texas regulators&rsquo; approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.",
+     "source": "Utility Dive",
+     "zh": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania"
+    },
+    {
      "title": "Year in Review: IPP ContourGlobal on ‘solar after sunset’ and why Europe needs a better tolling and PPA culture",
      "link": "https://www.energy-storage.news/year-in-review-ipp-contourglobal-on-solar-after-sunset-and-why-europe-needs-a-better-tolling-and-ppa-culture/",
      "pubDate": "Wed, 23 Dec 2026 14:58:51 +0000",
      "summary": "Antonio Cammisecra, president and CEO of developer ContourGlobal, takes part in our annual Q&A series.",
      "source": "Energy Storage News",
      "zh": "Year in Review: IPP ContourGlobal on ‘solar after sunset’ and why Europe needs a better tolling and PPA culture"
-    },
-    {
-     "title": "The PV Review, 2026: US solar manufacturing moves upstream",
-     "link": "https://www.pv-tech.org/2026-review-us-pv-manufacturing-rapid-evolution/",
-     "pubDate": "Wed, 23 Dec 2026 14:00:00 +0000",
-     "summary": "For US PV manufacturing, 2026 was a year characterised by rapid evolution as trade policies began to bite, driving upstream growth.",
-     "source": "PV Tech",
-     "zh": "The PV Review, 2026: US solar manufacturing moves upstream"
-    },
-    {
-     "title": "Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion",
-     "link": "https://www.energy-storage.news/year-in-review-organic-flow-battery-tech-startup-cmblu-on-why-the-market-needs-more-than-lithium-ion/",
-     "pubDate": "Wed, 23 Dec 2026 13:38:05 +0000",
-     "summary": "Year in Review series perspectives, from long-duration energy storage (LDES) to data centres, from Giovanni Damato, President of CMBLU Energy",
-     "source": "Energy Storage News",
-     "zh": "Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion"
     }
    ]
   },
@@ -1826,22 +1826,6 @@ window.INDUSTRY_DATA = {
      "zh": "Epic 圣诞喜加一：原价 165 元《星之海：日落版》游戏免费领"
     },
     {
-     "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-     "link": "https://news.ycombinator.com/item?id=51039208",
-     "pubDate": "Thu, 24 Dec 2026 15:58:39 +0000",
-     "summary": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the har",
-     "source": "Hacker News",
-     "zh": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?"
-    },
-    {
-     "title": "Merry Christmas!",
-     "link": "https://news.ycombinator.com/item?id=51039205",
-     "pubDate": "Thu, 24 Dec 2026 15:58:26 +0000",
-     "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eigh",
-     "source": "Hacker News",
-     "zh": "Merry Christmas!"
-    },
-    {
      "title": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路",
      "link": "https://www.ithome.com/1/047/237.htm",
      "pubDate": "Thu, 24 Dec 2026 15:55:10 GMT",
@@ -1856,14 +1840,6 @@ window.INDUSTRY_DATA = {
      "summary": "荷兰阿姆斯特丹法院周四下令禁售 Meta 智能眼镜。法院认为内置摄像头的智能眼镜可能导致大规模、系统性隐私侵犯。除禁售外，法院还要求 Meta 停止为训练 AI 模型而处理或使用涉及荷兰居民的资料。如果 Meta 不遵守裁决，将从明年 1 月 18日 起面临每天 10 万欧元的罚款，最高 1000 万欧元。Meta 表示将提起上诉，不认同法庭裁决，称其智能眼镜的隐私保护措施符合欧盟 GDPR 等隐私保护法规。",
      "source": "Solidot",
      "zh": "荷兰禁售 Meta 智能眼镜"
-    },
-    {
-     "title": "The Hackintosh Is Back",
-     "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-     "pubDate": "Thu, 24 Dec 2026 15:42:51 +0000",
-     "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 144 # Comments: 61",
-     "source": "Hacker News",
-     "zh": "The Hackintosh Is Back"
     },
     {
      "title": "超强厄尔尼诺将于 2027 年 1 月前后达到峰值",
@@ -1946,20 +1922,44 @@ window.INDUSTRY_DATA = {
      "zh": "北大国际医生落地：普通人看病的难题，有了一站式答案"
     },
     {
-     "title": "2027年值得关注的3大全球投资趋势",
-     "link": "https://www.tmtpost.com/8252577.html",
-     "pubDate": "Thu, 24 Dec 2026 22:16:29 +0800",
-     "summary": "继续下注，只是挑剔一点。",
+     "title": "China's E-commerce Giant JD.com's Bailout for Dreame",
+     "link": "https://www.tmtpost.com/8252506.html",
+     "pubDate": "Thu, 24 Dec 2026 21:49:35 +0800",
+     "summary": "Dreame is in a major transition phase — receiving a bailout from JD.com, pausing its planned Hong Kong IPO, and shifting focus after cutting jobs, closing its car business and expanding into new product lines and markets.",
      "source": "钛媒体",
-     "zh": "2027年值得关注的3大全球投资趋势"
+     "zh": "China's E-commerce Giant JD.com's Bailout for Dreame"
     },
     {
-     "title": "Rust 1.101.0",
-     "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-     "pubDate": "Thu, 24 Dec 2026 14:10:34 +0000",
-     "summary": "Article URL: https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/ Comments URL: https://news.ycombinator.com/item?id=51037898 Points: 122 # Comments: 15",
-     "source": "Hacker News",
-     "zh": "Rust 1.101.0"
+     "title": "CES首发之后，中国品牌绕不开的五个问题 ｜ 钛媒体 CES 2027",
+     "link": "https://www.tmtpost.com/8252359.html",
+     "pubDate": "Thu, 24 Dec 2026 21:49:07 +0800",
+     "summary": "钛媒体 CES 2027「Talk to the World」系列活动之「中国品牌出海实战日」开放报名。",
+     "source": "钛媒体",
+     "zh": "CES首发之后，中国品牌绕不开的五个问题 ｜ 钛媒体 CES 2027"
+    },
+    {
+     "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+     "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+     "pubDate": "Thu, 24 Dec 2026 13:45:26 +0000",
+     "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+     "source": "TechCrunch",
+     "zh": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks"
+    },
+    {
+     "title": "人形机器人进厂，自动化设备榜前十有五家工控企业",
+     "link": "https://www.tmtpost.com/8252522.html",
+     "pubDate": "Thu, 24 Dec 2026 21:40:40 +0800",
+     "summary": "79家公司的ESG-V综合评级为AA级3家、A级11家、BBB级18家、BB级16家、B级22家、CCC级7家、CC级1家。怡合达、汇川技术和博实股份分列前三，分别来自其他自动化设备、工控设备和机器人三个领域。",
+     "source": "钛媒体",
+     "zh": "人形机器人进厂，自动化设备榜前十有五家工控企业"
+    },
+    {
+     "title": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance&apos;s CEO as the head of the AI unit Seed (The Information)",
+     "link": "https://www.techmeme.com/261224/p17#a261224p17",
+     "pubDate": "Thu, 24 Dec 2026 08:30:00 -0500",
+     "summary": "The Information : Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed &nbsp; &mdash;&nbsp; The executive who ran ByteDance's AI division until a leadership shakeup two weeks ago, Wu Yonghui, i",
+     "source": "Techmeme",
+     "zh": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance&apos;s CEO as the head of the AI unit Seed (The Information)"
     }
    ]
   },
@@ -2218,6 +2218,38 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "SEGG drops 18% after announcing a 1-for-6 reverse stock split",
+     "link": "https://seekingalpha.com/news/4686674-segg-drops-18-after-announcing-a-1-for-6-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 12:37:44 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "SEGG drops 18% after announcing a 1-for-6 reverse stock split"
+    },
+    {
+     "title": "Generac Holdings climbs 7%, extending monthly gains",
+     "link": "https://seekingalpha.com/news/4686670-generac-holdings-climbs-7-extending-monthly-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 12:37:36 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Generac Holdings climbs 7%, extending monthly gains"
+    },
+    {
+     "title": "Strategy climbs 7% as Bitcoin rebounds",
+     "link": "https://seekingalpha.com/news/4686671-strategy-climbs-7-as-bitcoin-rebounds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 12:33:06 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Strategy climbs 7% as Bitcoin rebounds"
+    },
+    {
+     "title": "How far can the Trump Accounts momentum carry?",
+     "link": "https://seekingalpha.com/news/4686663-how-far-can-the-trump-accounts-momentum-carry?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 24 Dec 2026 12:29:03 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "How far can the Trump Accounts momentum carry?"
+    },
+    {
      "title": "Maase gains 26%, extending strong monthly gains",
      "link": "https://seekingalpha.com/news/4686652-maase-gains-26-exnteding-strong-monthly-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 24 Dec 2026 12:24:47 -0500",
@@ -2232,86 +2264,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "LME makes another aluminum trading intervention to address market squeeze"
-    },
-    {
-     "title": "刚果民主共和国卫生部报告：本周强降雨在首都引发洪灾，造成115人死亡",
-     "link": "https://finance.eastmoney.com/news/1351,202612253963699796.html",
-     "pubDate": "Fri, 25 Dec 2026 01:15:01 +0800",
-     "summary": "刚果民主共和国卫生部报告：本周强降雨在首都引发洪灾，造成115人死亡。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "刚果民主共和国卫生部报告：本周强降雨在首都引发洪灾，造成115人死亡"
-    },
-    {
-     "title": "Mortgage rates stay above 7% for about three months",
-     "link": "https://seekingalpha.com/news/4686665-mortgage-rates-stay-above-7-for-about-three-months?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 12:13:48 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Mortgage rates stay above 7% for about three months"
-    },
-    {
-     "title": "Ondas climbs 8%; recovers from recent slide",
-     "link": "https://seekingalpha.com/news/4686668-ondas-climbs-8-recovers-from-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 12:13:27 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Ondas climbs 8%; recovers from recent slide"
-    },
-    {
-     "title": "AI助长网络攻击潮 Cloudflare本月收到的求助激增3000%",
-     "link": "https://finance.eastmoney.com/news/11228,202612253963699530.html",
-     "pubDate": "Fri, 25 Dec 2026 01:12:15 +0800",
-     "summary": "财联社12月25日讯 美国 网络安全 公司Cloudflare发文称，自12月1日以来，其应急响应团队REACT收到的 网络安全 求助数量 激增3000% 。 Cloudflare副总裁、威胁情报团队Cloudforce One负责人布莱克·达尔谢（Blake Darché）透露，12月1日之前，REACT团队平均每天处理一到两起经确认的网络攻击事件。 达尔谢认为，除了黑客越来越多地利用 人工智能 （AI）发动攻击，还有两大因素推高了求助量。一是新发现的软件漏洞数量大幅增加，二是大量被盗的账号、密码等登录凭证在网上流传。 据Cloudflare观察，到12月初，已有多个黑客组织借助 AI智能体",
-     "source": "东方财富股票",
-     "zh": "AI助长网络攻击潮 Cloudflare本月收到的求助激增3000%"
-    },
-    {
-     "title": "叙利亚首都一出租车发生爆炸致3死7伤",
-     "link": "https://finance.eastmoney.com/news/1351,202612253963699444.html",
-     "pubDate": "Fri, 25 Dec 2026 01:10:40 +0800",
-     "summary": "一辆出租车24日在叙利亚首都大马士革西部迈宰区发生爆炸。叙利亚国家通讯社援引叙过渡政府卫生部消息说，爆炸已造成3人死亡、7人受伤。 总部位于英国的“叙利亚人权观察组织”称，涉事出租车在一处安全检查站附近发生爆炸。 叙通社援引叙安全部队消息说，有关部门已封锁现场，并展开调查，以确定爆炸性质及具体情况。 目前尚无组织或个人宣布对本次事件负责。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "叙利亚首都一出租车发生爆炸致3死7伤"
-    },
-    {
-     "title": "Red Cat Holdings climbs 7% as broader market ETFs gain",
-     "link": "https://seekingalpha.com/news/4686667-red-cat-holdings-climbs-7-percent-as-broader-market-etfs-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 12:10:15 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Red Cat Holdings climbs 7% as broader market ETFs gain"
-    },
-    {
-     "title": "Aurora Cannabis climbs 8% as shareholders approve Organigram acquisition",
-     "link": "https://seekingalpha.com/news/4686666-aurora-cannabis-climbs-8-percent-as-shareholders-approve-organigram-acquisition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 12:09:27 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Aurora Cannabis climbs 8% as shareholders approve Organigram acquisition"
-    },
-    {
-     "title": "科威特军方称正在应对敌方无人机袭击",
-     "link": "https://finance.eastmoney.com/news/1351,202612253963699689.html",
-     "pubDate": "Fri, 25 Dec 2026 01:09:01 +0800",
-     "summary": "科威特军方称正在应对敌方 无人机 袭击。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "科威特军方称正在应对敌方无人机袭击"
-    },
-    {
-     "title": "中石化驻粤企业“二次创业”答卷： 筑牢湾区能源韧性 加快产业向新",
-     "link": "https://finance.eastmoney.com/news/11219,202612253963698697.html",
-     "pubDate": "Fri, 25 Dec 2026 01:05:34 +0800",
-     "summary": "近日， 中国石化 驻粤企业联合发布《2026年驻粤企业社会责任报告》。报告以“二次创业向新而行”为年度主题，集中展示驻粤企业服务广东高质量发展的责任答卷。 广东是 中国石化 下属企业最集中的省份之一，19家驻粤单位（机构）形成涵盖炼油、化工、油品和化工产品销售、石油化工 工程建设 等业务的中下游一体化产业链，是保障华南能源安全、服务广东“制造业当家”的重要力量。 能源韧性：筑牢大湾区能源供应的“大动脉” 全长81千米的博茂石脑油长输线连接茂名博贺港与炼厂，打通石脑油原料上岸、出海新通道，为华南炼化生产增添保供底气。 一条管线背后，是全产业链协同。 中国石化 销售股份有限公司华南分公司以 铁山 ",
-     "source": "东方财富股票",
-     "zh": "中石化驻粤企业“二次创业”答卷： 筑牢湾区能源韧性 加快产业向新"
-    },
-    {
-     "title": "广发证券股份有限公司 高质量发展 年度“金”口碑服务证券公司",
-     "link": "https://finance.eastmoney.com/news/11219,202612253963698837.html",
-     "pubDate": "Fri, 25 Dec 2026 01:05:16 +0800",
-     "summary": "广发证券 成立于1991年，是国内首批 综合 类证券公司，先后于2010年和2015年在深圳证券交易所及香港联合交易所主板上市。35年来，公司坚持深耕粤港澳大湾区、布局全国、拓展海外，全业务链布局完备，各项业务均衡发展，主要经营指标始终稳居行业前列，是中国资本市场最具影响力的证券公司之一。 广发证券 始终坚持“以客户为中心”导向，是专注于中国优质企业及众多有金融产品与服务需求的投资者的，拥有行业领先创新能力的资本市场 综合 服务商。公司拥有投资 银行 、财富管理、交易及机构和投资管理四大业务板块，具有全业务牌照，能够满足企业、个人及机构投资者、金融机构及政府客户的多样化金融需求，为客户提供全生",
-     "source": "东方财富股票",
-     "zh": "广发证券股份有限公司 高质量发展 年度“金”口碑服务证券公司"
     },
     {
      "title": "美股三大指数集体上涨 Anthropic股价创上市以来新高",
@@ -2456,6 +2408,54 @@ window.INDUSTRY_DATA = {
      "summary": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
      "source": "CNBC",
      "zh": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap"
+    },
+    {
+     "title": "12月24日东方财富财经晚报（附新闻联播）",
+     "link": "https://finance.eastmoney.com/news/1353,202612243963552442.html",
+     "pubDate": "Thu, 24 Dec 2026 21:00:43 +0800",
+     "summary": "热点聚焦 潘功胜与吴清举行会谈 ： 中国人民 银行 行长潘功胜与中国证监会主席吴清举行会谈。双方就共同推动用好支持资本市场两项工具， 进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障，完善资本市场稳市机制 ，深化资本市场改革，推动债券市场互联互通和协同监管等议题进行了深入讨论。中国人民 银行 副行长邹澜、中国证监会副主席陈华平及中国人民 银行 、中国证监会有关部门负责同志参加会谈。 外交部回应 ： 外交部发言人郭嘉昆主持例行记者会。法新社记者提问，中美双方今天同意将贸易“休战”延长六个月。而这距离美国国会通过芯片立法仅过去了数天。中方是否理解或者说是否希望特朗普否决这项立法？如果",
+     "source": "东方财富资讯",
+     "zh": "12月24日东方财富财经晚报（附新闻联播）"
+    },
+    {
+     "title": "连续三个月缩量续作 央行将开展2000亿元MLF操作 跨年资金面将如何演绎？",
+     "link": "https://finance.eastmoney.com/news/1352,202612243963608371.html",
+     "pubDate": "Thu, 24 Dec 2026 20:58:05 +0800",
+     "summary": "今日，央行表示25日将开展 2000亿元MLF操作 ，期限为1年期。由于当日将有4000亿元MLF到期，这意味着12月MLF为缩量续作，缩量规模2000亿元，为 连续第三个月缩量 。 12月，全月中期流动性实现了等量对冲，背后释放什么信号？专家对财联社记者表示，由此反映央行流动性管理思路是，在总量上维持充裕的基调不变，灵活运用MLF、买断式逆回购与短端逆回购之间的期限分工和协同配合。 对于年底跨年资金面，市场预计央行仍将延续中长期工具灵活调控、短端适时补位的操作思路，重点关注跨年逆回购投放力度及非银机构跨年资金成本。 央行开展2000亿MLF操作 中期流动性投放等量对冲 “考虑到明年年初 银行",
+     "source": "东方财富资讯",
+     "zh": "连续三个月缩量续作 央行将开展2000亿元MLF操作 跨年资金面将如何演绎？"
+    },
+    {
+     "title": "AI巨头全球扫书！Anthropic从亚洲采购超850吨，韩国出版社接连收到“神秘大单”",
+     "link": "https://wallstreetcn.com/articles/3788846",
+     "pubDate": "Thu, 24 Dec 2026 20:55:22 +0800",
+     "summary": "为争夺高质量AI训练数据，Anthropic等美国科技巨头已将触角延伸至亚洲传统出版市场，以\"买书—切脊—扫描—销毁\"的流水线方式系统性地将纸质书转化为训练语料，规模之大令出版业始料未及。 韩国出版协会12月24日发布的调查报告显示，在受访的121家出版社中，逾四分之一曾在过去三年内收到来自陌生客户的大批量购书请求，但多数出版社当时并未意识到这些订单与AI训练有关。 据媒体对国际货运数据库的调查， Anthropic代号\"巴拿马计划\"（Project Panama）的图书采购项目已从韩国、日本等国家与地区累计购入超850吨纸质书。 这股采购潮背后，是美国法院在版权诉讼中确立的合理使用规则——合",
+     "source": "华尔街见闻",
+     "zh": "AI巨头全球扫书！Anthropic从亚洲采购超850吨，韩国出版社接连收到“神秘大单”"
+    },
+    {
+     "title": "私募MOM备案恢复！时隔一年多 4只产品集中落地",
+     "link": "https://simujigou.eastmoney.com/news/11065,202612243963578648.html",
+     "pubDate": "Thu, 24 Dec 2026 20:46:23 +0800",
+     "summary": "私募MOM新增备案在暂停逾一年后正式重启。 券商中国记者查询中国证券投资基金业协会（下称“中基协”）信息发现，2026年12月14日至16日， 4只私募MOM产品集中完成备案 。这是自2025年9月2日之后，协会首次新增私募MOM备案记录。 从最新一批备案名单看，华鑫证券、上海证券、国金资管再度现身，延续了暂停前的格局，券商中国记者了解到，主动管理能力将成为今后券商MOM业务的建设重点。 私募MOM备案重启，4只产品集中备案 中基协信息显示，本轮恢复备案的4只产品中， 华鑫证券占2只，上海证券、国金资管各1只 。从产品结构看，本轮备案既有集合资管计划，也有单一资管计划；单一产品聚合多家量化私募",
+     "source": "东方财富资讯",
+     "zh": "私募MOM备案恢复！时隔一年多 4只产品集中落地"
+    },
+    {
+     "title": "暴涨54%！一则收购公告突然引爆！",
+     "link": "https://stock.eastmoney.com/news/11219,202612243963578452.html",
+     "pubDate": "Thu, 24 Dec 2026 20:46:16 +0800",
+     "summary": "一则收购公告，引爆大涨行情。 12月24日盘后， 华友钴业 公告，公司全资子公司华友国际矿业（香港）有限公司（以下称“华友国际矿业”）于当日向 伦敦证券交易所 上市公司Andrada Mining Limited（ 伦敦证券交易所 股票代码：ATM，下称“目标公司或Andrada”）董事会提交了一项 非约束性现金收购要约 ，华友国际矿业或其指定的关联方拟以 每股0.1183美元 的价格，收购目标公司全部已发行及将发行的股本。 公告显示，以2026年12月23日英镑兑美元汇率1.2747计算，该潜在要约价格折合每股9.28便士，较目标公司12月23日收盘价5.45便士 溢价约70.3% ，较前三",
+     "source": "东方财富资讯",
+     "zh": "暴涨54%！一则收购公告突然引爆！"
+    },
+    {
+     "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
+     "link": "https://wallstreetcn.com/articles/3782813",
+     "pubDate": "Thu, 24 Dec 2026 20:26:54 +0800",
+     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
+     "source": "华尔街见闻",
+     "zh": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！"
     }
    ]
   },
@@ -2528,6 +2528,22 @@ window.INDUSTRY_DATA = {
      "summary": "Moderate exercise boosts the number of tiny molecular messengers in breast milk, but more research is needed to determine whether these changes benefit babies' health.",
      "source": "Live Science",
      "zh": "Tiny 'bubbles' in breast milk may pass on benefits of exercise to babies, early study hints"
+    },
+    {
+     "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+     "pubDate": "Thu, 24 Dec 2026 06:11:57 EST",
+     "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+     "source": "ScienceDaily",
+     "zh": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds"
+    },
+    {
+     "title": "Scientists discover a surprisingly human trait in baboons",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+     "pubDate": "Thu, 24 Dec 2026 05:24:55 EST",
+     "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
+     "source": "ScienceDaily",
+     "zh": "Scientists discover a surprisingly human trait in baboons"
     },
     {
      "title": "MIT engineers turn plastic waste into food ingredients",
@@ -2626,14 +2642,6 @@ window.INDUSTRY_DATA = {
      "zh": "This fish’s cells can be turned into tiny lasers"
     },
     {
-     "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-     "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-     "pubDate": "Tue, 22 Dec 2026 10:37:12 EST",
-     "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
-     "source": "ScienceDaily",
-     "zh": "Stanford scientists discover a surprising seafood that may reverse signs of aging"
-    },
-    {
      "title": "The top 10 MIT discoveries of 2026",
      "link": "https://news.mit.edu/2026/mit-top-research-stories-1222",
      "pubDate": "Tue, 22 Dec 2026 10:00:00 -0500",
@@ -2688,14 +2696,6 @@ window.INDUSTRY_DATA = {
      "summary": "The rock musical fails to hit all the right notes but succeeds where it counts.",
      "source": "Science News",
      "zh": "“Galileo” briefly brought science to Broadway"
-    },
-    {
-     "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
-     "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-     "pubDate": "Mon, 21 Dec 2026 07:31:27 EST",
-     "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
-     "source": "ScienceDaily",
-     "zh": "Boosting one protein helps the brain clear its own Alzheimer’s plaques"
     },
     {
      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",

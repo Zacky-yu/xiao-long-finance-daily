@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/25 22:29:52",
+ "generated_at": "2026/12/25 22:49:40",
  "recent_days": 7,
  "industries": [
   {
@@ -102,7 +102,7 @@
      "pubDate": "Fri, 25 Dec 2026 00:00:00 -0500",
      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, ",
      "source": "arXiv cs.AI",
-     "zh": "叙事供应链：在法学硕士培训、提炼和部署交接中界定行为安全证据"
+     "zh": "叙事供应链：跨法学硕士培训、提炼和部署交接的行为安全证据范围"
     },
     {
      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
@@ -225,6 +225,14 @@
      "zh": "离谱，OpenAI的模型办了个国风游戏版婚礼…"
     },
     {
+     "title": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
+     "link": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models",
+     "pubDate": "Thu, 24 Dec 2026 13:00:00 +0000",
+     "summary": "What can you build with Claude Code over the holidays? How about your own AI podcast generator, investment research team, or murder mystery game? Here are 5 fun projects to try during the break.",
+     "source": "KDnuggets",
+     "zh": "假期期间构建的 5 个有趣项目（克劳德代码 + 本地模型）"
+    },
+    {
      "title": "AI is giving people an extreme case of future shock",
      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
      "pubDate": "Thu, 24 Dec 2026 10:00:00 +0000",
@@ -239,14 +247,6 @@
      "summary": "在算力受限时轻量运行，在面对复杂任务时进行更充分的计算。",
      "source": "机器之心",
      "zh": "让大模型像手风琴一样伸缩，清华开源Loop Transformer新架构"
-    },
-    {
-     "title": "国产GPU最值得冲的大会！摩尔线程MDC将亮出「训练」与「光追」两张王牌",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082804&idx=2&sn=0e5703fcfc652328e69b73d553f413a9",
-     "pubDate": "Thu, 24 Dec 2026 16:00:00 +0800",
-     "summary": "MDC 2026，北京揭晓！",
-     "source": "机器之心",
-     "zh": "国产GPU最值得冲的大会！摩尔线程MDC将亮出「训练」与「光追」两张王牌"
     }
    ]
   },
@@ -1078,7 +1078,7 @@
      "pubDate": "Thu, 24 Dec 2026 09:30:00 +0000",
      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
      "source": "STAT News",
-     "zh": "STAT+：重大医疗改革的三大障碍可能会阻碍新国会"
+     "zh": "STAT+：重大医疗改革的 3 个障碍可能会阻碍新国会"
     },
     {
      "title": "Opinion: Women’s health needs more than recognition. It needs science",
@@ -1241,6 +1241,14 @@
      "zh": "詹姆斯·韦伯太空望远镜成立 5 周年！看看 NASA 旗舰太空望远镜送给天文学家的 5 件宇宙礼物"
     },
     {
+     "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+     "pubDate": "Fri, 25 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
+     "source": "NASA",
+     "zh": "APOD：2026 年 12 月 25 日 – 恒星形成区 S106：天上的雪天使"
+    },
+    {
      "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
      "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
      "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
@@ -1305,6 +1313,22 @@
      "zh": "2026 年前 5 名：国家安全"
     },
     {
+     "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+     "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+     "pubDate": "Thu, 24 Dec 2026 10:00:00 +0000",
+     "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+     "source": "NASA",
+     "zh": "美国宇航局的哈勃望远镜发现恒星正在剥离行星的大气层"
+    },
+    {
+     "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+     "pubDate": "Thu, 24 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
+     "source": "NASA",
+     "zh": "APOD：2026 年 12 月 24 日——X 射线中的圣诞树星团"
+    },
+    {
      "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
      "link": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
      "pubDate": "Thu, 24 Dec 2026 01:34:58 +0000",
@@ -1313,12 +1337,36 @@
      "zh": "NASA命令紧急太空行走更换空间站冷却系统泵"
     },
     {
+     "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+     "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+     "pubDate": "Wed, 23 Dec 2026 22:42:08 +0000",
+     "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and ",
+     "source": "NASA",
+     "zh": "好奇心博客，Sols 5111-5124：火星车在火星上度过了这个假期"
+    },
+    {
      "title": "Humanity now has its first Fully Recoverable Rocket",
      "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
      "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
      "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "人类现在拥有第一枚完全可回收火箭"
+    },
+    {
+     "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+     "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+     "pubDate": "Wed, 23 Dec 2026 17:00:09 +0000",
+     "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of ",
+     "source": "NASA",
+     "zh": "NASA 的 MoonFall 月球无人机在喷气推进实验室成型"
+    },
+    {
+     "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+     "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+     "pubDate": "Wed, 23 Dec 2026 16:02:41 +0000",
+     "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes),",
+     "source": "NASA",
+     "zh": "美国宇航局好奇号火星探测器成为运行时间最长的地面任务"
     },
     {
      "title": "2026 Wrapped: Funding Boom",
@@ -1415,22 +1463,6 @@
      "summary": "SpaceX has made spaceflight history on Starship Flight 16, catching both Super Heavy Booster 23… The post Starship Flight 16 conducts first double catch mission appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "星舰 16 号航班执行首次双捕获任务"
-    },
-    {
-     "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
-     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "随着 Booster 24 完成 39A 的首次油箱测试，Starship Flight 16 二人组移至 Pad 2"
-    },
-    {
-     "title": "SpaceX launches Amazon Leo satellites from Florida",
-     "link": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
-     "pubDate": "Fri, 18 Dec 2026 22:46:37 +0000",
-     "summary": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station occurred at 6:18 a.m. EST (1118 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX 从佛罗里达州发射亚马逊 Leo 卫星"
     }
    ]
   },
@@ -1446,7 +1478,7 @@
      "pubDate": "Fri, 25 Dec 2026 12:33:46 +0000",
      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
      "source": "SecurityWeek",
-     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 缺陷"
+     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 漏洞"
     },
     {
      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -1649,6 +1681,30 @@
    "total": 18,
    "items": [
     {
+     "title": "企业志 | OpenAI：最传统的医疗迎来最强大的AI",
+     "link": "https://www.huxiu.com/article/4917109.html?f=rss",
+     "pubDate": "Fri, 25 Dec 2026 22:46:28 +0800",
+     "summary": "本文来自微信公众号： 山甲实验室 ，作者：你好，我们是，原文标题：《企业志 | OpenAI：最传统的医疗迎来最强大的AI》 每周超过3亿人咨询健康问题，累计超过80万次医生审查模型回答。 在山甲实验室今年连续8个月开展的15次患者与医生双端测评中，ChatGPT有13次位列综合第一。 这是OpenAI在医疗领域交出的一份年度成绩单。 作为山甲实验室本年度企业志的最后一家研究对象，OpenAI也是本系列中唯一一家以通用基础模型为核心的原生AI公司。 当这个时代最前沿的人工智能，进入一个历经数千年发展、依然高度依赖人的经验、信任与责任的行业，医疗会发生怎样的改变？ 01 从理解疾病到理解患者 O",
+     "source": "虎嗅",
+     "zh": "企业志 | OpenAI：最传统的医疗迎来最强大的AI"
+    },
+    {
+     "title": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)",
+     "link": "https://www.techmeme.com/261225/p9#a261225p9",
+     "pubDate": "Fri, 25 Dec 2026 09:35:00 -0500",
+     "summary": "Helen Partz / Cointelegraph : Coinbase says attackers exploited a bug to steal a &ldquo;small amount&rdquo; of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals &nbsp; &mdash;&nbsp; Cointelegraph is committed to independent, transparent journalism.&nbsp; This news art",
+     "source": "Techmeme",
+     "zh": "Coinbase 表示，在分析师标记出约 8000 万美元的提款后，攻击者利用漏洞窃取了“少量”公司现金，而不是客户资金（Helen Partz/Cointelegraph）"
+    },
+    {
+     "title": "任天堂《宝可梦：风/波》早期实机视频泄露：皮卡丘出现疑似“魔人化”形态",
+     "link": "https://www.ithome.com/1/047/752.htm",
+     "pubDate": "Fri, 25 Dec 2026 14:34:22 GMT",
+     "summary": "IT之家 12 月 25 日消息，Centro Leaks 今日发文，放出了多个疑似来自《宝可梦：风 / 波》早期开发版本的实机视频。 前两段视频分别展示了宝可梦疑似使用全新战斗机制“魔人化 / 魔神化”（Majinization）后的形态变化，以及喷火龙与多只皮卡丘交战的画面。从目前曝光的内容来看，本作似乎仍保留了回合制战斗系统和即时指挥玩法。 IT之家注：Centro Leaks 仅为宝可梦爆料汇总账号，并非原爆料出处。他表示，两段视频疑似来自约三年前的早期开发版本，具体出处和真实性暂无法确认。 其中一段视频展示了疑似经历“魔人化”的皮卡丘。进入这一状态后，宝可梦全身呈现橙红色，皮卡丘的身",
+     "source": "IT之家",
+     "zh": "任天堂《宝可梦：风/波》早期实机视频泄露：皮卡丘出现疑似“魔人化”形态"
+    },
+    {
      "title": "杀回十强，造车大省的新对手是谁？",
      "link": "https://www.huxiu.com/article/4917106.html?f=rss",
      "pubDate": "Fri, 25 Dec 2026 22:26:41 +0800",
@@ -1657,12 +1713,28 @@
      "zh": "杀回十强，造车大省的新对手是谁？"
     },
     {
+     "title": "蔚来乐道 L70 新谍照曝光，有望采用全新设计语言",
+     "link": "https://www.ithome.com/1/047/750.htm",
+     "pubDate": "Fri, 25 Dec 2026 14:21:51 GMT",
+     "summary": "IT之家 12 月 25 日消息，博主 @SugarDesign 今日分享了两张蔚来乐道 L70 新谍照，有望采用全新设计语言。 IT之家注意到，这款新车依旧为 SUV 序列，车顶配备激光雷达，预计将支持高阶辅助驾驶。目前蔚来旗下乐道品牌已经推出 L60、L80、L90 等车型，乐道 L70 将填补车型空白，为消费者带来更多选择。 作为参考，目前在售的新乐道 L60 于今年 6 月上市，该车提供 Pro、Max+、Ultra+ 三款配置，整车购买方案 19.28 万-22.28 万元，租电方案 13.58 万-16.58 万元。该车长宽高分别为 4828/1930/1616mm，轴距 2950",
+     "source": "IT之家",
+     "zh": "蔚来乐道 L70 新谍照曝光，有望采用全新设计语言"
+    },
+    {
      "title": "China threatens \"resolute countermeasures\" if Trump signs the chip controls bill; Trump earlier played down risks, saying \"China and I have a good relationship\" (Reuters)",
      "link": "https://www.techmeme.com/261225/p8#a261225p8",
      "pubDate": "Fri, 25 Dec 2026 09:20:01 -0500",
      "summary": "Reuters : China threatens &ldquo;resolute countermeasures&rdquo; if Trump signs the chip controls bill; Trump earlier played down risks, saying &ldquo;China and I have a good relationship&rdquo; &nbsp; &mdash;&nbsp; US President Donald Trump said on Thursday he would sign legislation tightening rest",
      "source": "Techmeme",
      "zh": "如果特朗普签署芯片控制法案，中国威胁“坚决反制”；特朗普早些时候淡化了风险，称“中国和我有着良好的关系”（路透社）"
+    },
+    {
+     "title": "Rust 1.101.0 发布：支持按函数配置优化策略，Cargo 新增路径清理功能",
+     "link": "https://www.ithome.com/1/047/749.htm",
+     "pubDate": "Fri, 25 Dec 2026 14:19:35 GMT",
+     "summary": "IT之家 12 月 25 日消息，Rust 基金会于当地时间 12 月 24 日发布了 Rust 1.101.0 稳定版，为这款编程语言带来函数级可配置优化功能，并对 Cargo 的默认编译配置、路径清理和 Git 依赖拉取方式等作出更新。 本次更新最受关注的变化是稳定了 #[optimize] 属性，允许开发者针对单个函数指定不同的编译优化策略，而不必统一采用整个程序的优化配置。 该属性目前支持三种形式： #[optimize(size)] 优先减少代码体积， #[optimize(speed)] 优先提升运行速度， #[optimize(none)] 则用于减少编译器优化，方便调试特定函数",
+     "source": "IT之家",
+     "zh": "Rust 1.101.0 发布：支持按函数配置优化策略，Cargo 新增路径清理功能"
     },
     {
      "title": "2026年最后一个好梗，为什么是做题王和大阪的恋爱CP？",
@@ -1713,14 +1785,6 @@
      "zh": "全球最小圣诞树问世：39 个原子大小，人类头发直径的五万分之一"
     },
     {
-     "title": "两个95后，估值468亿",
-     "link": "https://www.huxiu.com/article/4917101.html?f=rss",
-     "pubDate": "Fri, 25 Dec 2026 22:06:18 +0800",
-     "summary": "本文来自微信公众号： 智东西 ，作者：王涵，编辑：心缘 这家AI创企要做Agent的“谷歌搜索”。 成立5年，融资近9亿美元，估值飙升至70亿美元！ 最近，一家由两个哈佛95后创办的AI搜索创企Exa，正站在聚光灯下。 这家公司的来头不小，创始人是哈佛校友，技术团队里还聚集了清华大学姚班、哈佛大学、卡内基梅隆大学等名校背景的华人技术人才。 Exa瞄准的市场更有意思，它专门为大模型和AI Agent提供搜索能力，让AI能够自己上网找资料、筛选信息。 2026年12月9日，Exa宣布完成5亿美元（约合人民币33.5亿元）D轮融资，估值达到70亿美元（约合人民币468.4亿元）。就在7个月前，该公司",
-     "source": "虎嗅",
-     "zh": "两个95后，估值468亿"
-    },
-    {
      "title": "日产汽车被曝寻求注资：本田考虑持股数个百分点，丰田态度谨慎",
      "link": "https://www.ithome.com/1/047/746.htm",
      "pubDate": "Fri, 25 Dec 2026 14:04:19 GMT",
@@ -1737,34 +1801,10 @@
      "zh": "Show HN：Swift Native – Swift 中的 iOS 和 Android 应用程序，支持热重载"
     },
     {
-     "title": "Spotify 正开发曲库清理工具：一键找出多年没听的歌，支持识别空白、重复及闲置歌单",
-     "link": "https://www.ithome.com/1/047/745.htm",
-     "pubDate": "Fri, 25 Dec 2026 14:02:07 GMT",
-     "summary": "IT之家 12 月 25 日消息，Android Authority 昨日对 Spotify 安卓版 9.2.14.1973 应用解包发现，Spotify 正在开发一项名为 Library Doctor（曲库医生）的新功能。 该功能能够扫描用户的播放列表，帮助用户清理音乐库中的闲置、空白及重复的播放列表，并允许用户选择删除或将其移动至指定文件夹。 目前，用户需要手动启用该功能。进入页面后，系统会介绍相关功能，用户点击“Scan your playlists”（扫描播放列表）即可启动扫描。 扫描完成后，系统会将结果分为 Forgotten（已遗忘）和 Ghost towns（空）两个类别。前者主",
-     "source": "IT之家",
-     "zh": "Spotify 正开发曲库清理工具：一键找出多年没听的歌，支持识别空白、重复及闲置歌单"
-    },
-    {
-     "title": "北京移动宣布陆续关闭境外来电和短信接收功能，北京联通可手动关闭",
-     "link": "https://www.ithome.com/1/047/744.htm",
-     "pubDate": "Fri, 25 Dec 2026 13:54:14 GMT",
-     "summary": "IT之家 12 月 25 日消息，北京移动、北京联通发布公告称，为防范境外电信诈骗风险，自 2026 年 12 月 24 日起，将陆续为用户关闭境外来电和短信接收功能。 用户如有相关通信需求，可以通过短信、中国移动 App、10086 客服热线或营业厅重新开通。 北京移动称，此次调整旨在降低境外电信诈骗风险，保护用户财产安全。北京移动表示，在关闭相关功能前，将通过短信或 10086 客服征求用户意见，用户需要留意相关通知，并根据自身需求作出选择。 IT之家提醒，对于仍需接收境外来电或短信的用户，北京移动提供了重新开通渠道。其中，用户发送短信“KTGJLH”至 10086，可以重新开通境外来电接",
-     "source": "IT之家",
-     "zh": "北京移动宣布陆续关闭境外来电和短信接收功能，北京联通可手动关闭"
-    },
-    {
-     "title": "阿维塔 T09 技术发布会定档 12 月 29 日，华为乾崑联合设计",
-     "link": "https://www.ithome.com/1/047/743.htm",
-     "pubDate": "Fri, 25 Dec 2026 13:51:06 GMT",
-     "summary": "IT之家 12 月 25 日消息，阿维塔今日宣布，阿维塔 T09 技术发布会将于 12 月 29 日 18:45 举行，预计将披露更多细节。 IT之家注意到，阿维塔 T09 概念版于今年 10 月 12 日迎来全球首秀。新车作为阿维塔与华为乾崑联合设计的首款高端旗舰车型，设计灵感源于 VISION XPECTRA，配备四激光雷达。 新车采用全新设计语言，晶钻阵列大灯搭配雕塑格栅，全新的 D 柱发光徽标与整体架构融为一体，车尾则配备修长的一体式晶钻尾灯。 新车内饰也迎来焕新升级，采用全新 Vortex 情感涡流设计， 配备三联屏 ，互动屏幕向外拓展延伸至车门一体化布局，拓宽视觉边界的同时，也能让",
-     "source": "IT之家",
-     "zh": "阿维塔 T09 技术发布会定档 12 月 29 日，华为乾崑联合设计"
-    },
-    {
      "title": "The Grug Brained Developer",
      "link": "https://grugbrain.dev/",
      "pubDate": "Fri, 25 Dec 2026 13:35:44 +0000",
-     "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 74 # Comments: 18",
+     "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 114 # Comments: 35",
      "source": "Hacker News",
      "zh": "脑洞大开的开发者"
     },
@@ -1772,7 +1812,7 @@
      "title": "Ruby 4.1.0 Released",
      "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
      "pubDate": "Fri, 25 Dec 2026 13:10:21 +0000",
-     "summary": "Article URL: https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/ Comments URL: https://news.ycombinator.com/item?id=51049178 Points: 80 # Comments: 16",
+     "summary": "Article URL: https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/ Comments URL: https://news.ycombinator.com/item?id=51049178 Points: 90 # Comments: 18",
      "source": "Hacker News",
      "zh": "Ruby 4.1.0 发布"
     },
@@ -1788,7 +1828,7 @@
      "title": "Opus disagreed with my decisions changed my project and lied about it",
      "link": "https://twitter.com/ky__zo/status/2136193907243286847",
      "pubDate": "Fri, 25 Dec 2026 12:45:18 +0000",
-     "summary": "Article URL: https://twitter.com/ky__zo/status/2136193907243286847 Comments URL: https://news.ycombinator.com/item?id=51048937 Points: 198 # Comments: 66",
+     "summary": "Article URL: https://twitter.com/ky__zo/status/2136193907243286847 Comments URL: https://news.ycombinator.com/item?id=51048937 Points: 237 # Comments: 78",
      "source": "Hacker News",
      "zh": "Opus 不同意我的决定，改变了我的项目并对此撒了谎"
     },
@@ -1804,9 +1844,9 @@
      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
      "link": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
      "pubDate": "Fri, 25 Dec 2026 12:36:02 +0000",
-     "summary": "Article URL: https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh Comments URL: https://news.ycombinator.com/item?id=51048870 Points: 14 # Comments: 0",
+     "summary": "Article URL: https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh Comments URL: https://news.ycombinator.com/item?id=51048870 Points: 20 # Comments: 0",
      "source": "Hacker News",
-     "zh": "一系列失败导致孟加拉国麻疹疫情导致1400多人死亡"
+     "zh": "一系列故障导致孟加拉国麻疹流行，造成1400多人死亡"
     },
     {
      "title": "沃尔玛新一代门店北京首店开业；必胜汉堡一年拓展至500家；华住会与东航推出联合会员计划｜消研所周报",
@@ -1820,7 +1860,7 @@
      "title": "How Perplexity made sessions faster",
      "link": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
      "pubDate": "Fri, 25 Dec 2026 12:30:48 +0000",
-     "summary": "Article URL: https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster Comments URL: https://news.ycombinator.com/item?id=51048822 Points: 9 # Comments: 0",
+     "summary": "Article URL: https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster Comments URL: https://news.ycombinator.com/item?id=51048822 Points: 12 # Comments: 1",
      "source": "Hacker News",
      "zh": "Perplexity 如何加快会话速度"
     },
@@ -1879,14 +1919,6 @@
      "summary": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
      "source": "钛媒体",
      "zh": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意"
-    },
-    {
-     "title": "Anthropic要建一座黄金图书馆，装下人类几千年的知识",
-     "link": "https://www.tmtpost.com/8252005.html",
-     "pubDate": "Fri, 25 Dec 2026 19:07:05 +0800",
-     "summary": "数学家省略了几个字，Claude补了25238行代码",
-     "source": "钛媒体",
-     "zh": "Anthropic要建一座黄金图书馆，装下人类几千年的知识"
     }
    ]
   },
@@ -1896,6 +1928,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "What’s new with the Carv digital ski coach and how it’s making me better",
+     "link": "https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better/",
+     "pubDate": "Fri, 25 Dec 2026 14:29:45 +0000",
+     "summary": "I’ve been using Carv , the digital ski coach with this season’s new Stelvio update, for over 30 days on the mountain. Here’s how I’ve used it to improve my skiing, boost my fun, and connect more with friends – plus what I’d like to see in future updates. more…",
+     "source": "9to5Mac",
+     "zh": "Carv 数字滑雪教练的新功能以及它如何让我变得更好"
+    },
     {
      "title": "The OnePlus N7 Lite could fix its predecessor's biggest limitation",
      "link": "https://www.gsmarena.com/the_oneplus_n7_lite_could_fix_its_predecessors_biggest_limitation-news-76059.php",
@@ -2046,7 +2086,7 @@
      "pubDate": "Thu, 24 Dec 2026 21:53:04 +0000",
      "summary": "The feature was spotted in a One UI 9.5 beta build and could debut with the Galaxy S27 series.",
      "source": "Android Authority",
-     "zh": "三星 Galaxy Store 很快就会使用人工智能在您下载应用程序之前告诉您该应用程序的用途"
+     "zh": "三星 Galaxy Store 很快就会使用人工智能在您下载应用程序之前告诉您应用程序的用途"
     },
     {
      "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
@@ -2097,14 +2137,6 @@
      "zh": "据报道，Apple TV 取消了多档节目，包括《暗物质》和《战利品》"
     },
     {
-     "title": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
-     "link": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in/",
-     "pubDate": "Thu, 24 Dec 2026 18:08:37 +0000",
-     "summary": "Apple is getting a head start on New Year’s resolutions with a new video promoting the Apple Watch Series 12 ( $309, reg. $399 ). The emphasis this time is on sticking with your fitness goals throughout the year. more…",
-     "source": "9to5Mac",
-     "zh": "Apple Watch 推出了新的健身广告：“戒烟很舒服”。不要屈服。"
-    },
-    {
      "title": "This custom ROM wants to make everyday Android apps work better on E-Ink screens",
      "link": "https://www.androidauthority.com/bookedos-android-17-e-ink-custom-rom-3749910/",
      "pubDate": "Thu, 24 Dec 2026 18:07:54 +0000",
@@ -2145,6 +2177,22 @@
    "total": 13,
    "items": [
     {
+     "title": "Is it fair to ask a family member for a loan right before Christmas?",
+     "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+     "pubDate": "Fri, 25 Dec 2026 14:30:00 GMT",
+     "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+     "source": "MarketWatch",
+     "zh": "圣诞节前向家人借钱公平吗？"
+    },
+    {
+     "title": "福特汽车就一氧化碳泄漏问题发警告，所涉车型行驶中也可能泄漏，本月已宣布召回近80万辆",
+     "link": "http://www.eeo.com.cn/2026/1225/1140618.shtml",
+     "pubDate": "Fri, 25 Dec 2026 22:26:12 +0800",
+     "summary": "中新经纬12月25日电 据路透社报道，福特汽车当地时间周三(12月23日)表示，Bronco Sport与Escape运动型多用途车(SUV)因排气系统缺陷导致的一氧化碳泄漏，不仅会发生在怠速状态下，车辆行驶时同样可能出现。 据悉，本月早些时候，福特汽车宣布，将因排气系统问题在全球召回近80万辆汽车。今年已有两起死亡事件被指与该问题有关。 福特汽车在周三发布的更新中建议驾驶员：若发现车内出现尾气异味、排气声响异常变大，...",
+     "source": "经济观察网",
+     "zh": "福特汽车就一氧化碳泄漏问题发警告，所涉车型行驶中也可能泄漏，本月已宣布召回近80万辆"
+    },
+    {
      "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
      "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
      "pubDate": "Fri, 25 Dec 2026 14:00:08 GMT",
@@ -2153,28 +2201,12 @@
      "zh": "华尔街银行称，经历年末惨烈抛售后，黄金将于 2027 年复苏"
     },
     {
-     "title": "尼日利亚发生踩踏事件造成19人死亡",
-     "link": "https://finance.eastmoney.com/news/1351,202612253964636825.html",
-     "pubDate": "Fri, 25 Dec 2026 21:56:48 +0800",
-     "summary": "尼日利亚警方25日表示，尼日利亚南部克罗斯河州当天发生一起踩踏事件，造成至少19人死亡、12人受伤。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "尼日利亚发生踩踏事件造成19人死亡"
-    },
-    {
-     "title": "麦当劳中国回应河南餐厅暂停营业：迈乐加单方面决定，已终止特许经营权程序，正商讨转直营方案",
-     "link": "https://finance.eastmoney.com/news/1416,202612253964636629.html",
-     "pubDate": "Fri, 25 Dec 2026 21:55:53 +0800",
-     "summary": "近日，有消费者反映河南市场的 麦当劳 餐厅暂停营业。对此， 麦当劳 中国对界面新闻表示，根据特许经营协议， 麦当劳 中国 已启动终止河南迈乐加餐厅食品有限公司（以下简称“迈乐加”）特许经营权的程序 。 “在相关部门的指导下，麦当劳中国 正与迈乐加商讨通过资产回购将迈乐加经营的相关餐厅转为直营的方案 。具体方案及过渡安排仍在商讨中。”该公司表示。 麦当劳中国称，过渡期间，迈乐加应按照协议约定维持相关餐厅正常、稳定运营，并作为独立经营主体，依法履行支付员工工资、结算供应商款项等义务。目前，迈乐加经营的部分麦当劳餐厅调整了营业时间或暂时关闭。 该决定由迈乐加单方面作出 。 来源：界面新闻 （文章来源",
-     "source": "东方财富股票",
-     "zh": "麦当劳中国回应河南餐厅暂停营业：迈乐加单方面决定，已终止特许经营权程序，正商讨转直营方案"
-    },
-    {
-     "title": "法国瓦勒德马恩省发生枪击事件致1死1伤",
-     "link": "https://finance.eastmoney.com/news/1351,202612253964634314.html",
-     "pubDate": "Fri, 25 Dec 2026 21:55:46 +0800",
-     "summary": "据法国媒体25日报道，位于法国巴黎东南方向的瓦勒德马恩省当天发生枪击事件，导致1人死亡、1人重伤。 法国商业调频电视台援引警方消息报道称，瓦勒德马恩省的维勒瑞夫市当天中午发生枪击事件，两名男子中枪。其中一人因伤势过重不治身亡，另一人伤势危重，已被送往 医院 。 报道说，枪击事件发生在一处毒品交易点附近，枪手仍然在逃，警方正在对该区域进行搜查。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "法国瓦勒德马恩省发生枪击事件致1死1伤"
+     "title": "今夜大幅拉升！6.83万人爆仓！两大消息突袭比特币",
+     "link": "https://finance.eastmoney.com/news/1354,202612253964639198.html",
+     "pubDate": "Fri, 25 Dec 2026 21:59:00 +0800",
+     "summary": "比特币持续反弹！ 北京时间25日晚间，加密货币集体拉升。截至发稿， 比特币突破5万美元关口 ，24小时内涨幅超过4%；以太坊涨超3%，价格重返1600美元上方；ZEC涨超9%，Solana涨近3%，XRP涨近5%，BNB涨超1.88%。 CoinGlass数据显示，最近24小时，加密货币全网爆仓人数达 6.83万人 ，爆仓总金额为 4.61亿美元 。其中，空单爆仓超过七成。最大单笔爆仓单发生在Hyperliquid-BTC-USD，价值3213万美元。 市场分析人士指出，比特币近日持续反弹主要有 两个原因 ：一是油价回落使通胀预期有所降温，提振了市场风险偏好；二是AI公司 Anthropic ",
+     "source": "东方财富资讯",
+     "zh": "今夜大幅拉升！6.83万人爆仓！两大消息突袭比特币"
     },
     {
      "title": "AI泡沫、政府托市、美联储迷失方向！TS Lombard发布2027年最疯狂预测",
@@ -2185,28 +2217,20 @@
      "zh": "AI泡沫、政府托市、美联储迷失方向！TS Lombard发布2027年最疯狂预测"
     },
     {
-     "title": "8天4板、3天2板“牛股” 双双提示风险！什么情况？",
-     "link": "https://finance.eastmoney.com/news/11215,202612253964636412.html",
-     "pubDate": "Fri, 25 Dec 2026 21:54:24 +0800",
-     "summary": "12月25日晚间， 天融信 （002212.SZ，股价8.47元）与 东方嘉盛 （002889.SZ，股价18.33元）双双披露股票交易异常波动公告 。两家近期因科技题材受到资金热捧的上市公司，针对后量子密码、AI安全以及 光刻机 、 半导体 供应链等热门概念，集中向市场说明业务真实进展。 两份公告均直接指向了 题材热度与实际经营收益之间的显著差距 。 天融信 明确表示国内相关算法标准尚未发布、公司暂无后量子密码产品收入； 东方嘉盛 则强调公司不研发、不制造 光刻机 及 半导体 设备，相关供应链业务合计占营收比例 不足3% 。在股价大幅异动的背后，两家公司前三季度财务数据均呈现不同程度的下滑。",
-     "source": "东方财富股票",
-     "zh": "8天4板、3天2板“牛股” 双双提示风险！什么情况？"
+     "title": "必贝特：收到国家药品监督管理局签发的《受理通知书》",
+     "link": "http://www.eeo.com.cn/2026/1225/1140611.shtml",
+     "pubDate": "Fri, 25 Dec 2026 21:52:32 +0800",
+     "summary": "证券日报网讯12月25日，必贝特发布公告称，公司收到国家药品监督管理局（NMPA）签发的《受理通知书》，公司自主研发的PCSK9/Lp(a)双靶点小干扰RNA（siRNA）药物BEBT-706用于治疗伴有脂蛋白(a)水平升高且低密度脂蛋白胆固醇水平高于其个体治疗目标的成年患者的临床试验申请已获正式受理。 （编辑 袁冠琳）",
+     "source": "经济观察网",
+     "zh": "必贝特：收到国家药品监督管理局签发的《受理通知书》"
     },
     {
-     "title": "黄河干流封河超630千米 水利部部署防凌工作",
-     "link": "https://finance.eastmoney.com/news/1350,202612253964633075.html",
-     "pubDate": "Fri, 25 Dec 2026 21:54:20 +0800",
-     "summary": "记者25日从水利部了解到，当前黄河封河快速发展，截至25日10时，黄河干流封河长度630.8千米，封河过程总体平稳，未发生较大险情。 据预报， 2026至2027年 黄河凌汛期冷空气活动频次可能偏多，冷暖起伏大，阶段性强降温和强升温事件频繁，黄河流凌、封河突发性强，封冻河段稳定性差，“忽冷忽热”导致冰凌极易在河道狭窄处形成冰塞、冰坝，防凌形势复杂严峻。 水利部25日召开黄河防凌专题会商会，分析研判黄河凌情发展态势，安排部署黄河防凌工作。 一是加密凌情监测预报，逐日跟踪气温、水情、冰情、工情等情况，精准研判各类凌汛风险，滚动发布凌情预报预警信息并直达防凌一线。二是科学调度骨干工程，根据防凌调度方",
-     "source": "东方财富股票",
-     "zh": "黄河干流封河超630千米 水利部部署防凌工作"
-    },
-    {
-     "title": "以色列总理埃森科特：打算恢复总理与反对派领导人定期举行简报会的传统",
-     "link": "https://finance.eastmoney.com/news/1351,202612253964632930.html",
-     "pubDate": "Fri, 25 Dec 2026 21:54:04 +0800",
-     "summary": "以色列总理埃森科特：打算恢复总理与反对派领导人定期举行简报会的传统。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "以色列总理埃森科特：打算恢复总理与反对派领导人定期举行简报会的传统"
+     "title": "中国人民银行发布新规促进预付卡市场健康有序发展",
+     "link": "http://www.eeo.com.cn/2026/1225/1140610.shtml",
+     "pubDate": "Fri, 25 Dec 2026 21:52:14 +0800",
+     "summary": "12月25日，中国人民银行发布公告，为规范非银行支付机构储值账户运营Ⅱ类业务，防范支付风险，促进预付卡市场健康有序发展，中国人民银行制定了《储值账户运营Ⅱ类（预付卡发行与受理）业务管理办法》，现予公布，自2027年6月1日起施行。 储值账户运营Ⅱ类业务即多用途预付卡发行与受理业务。区别于单用途预付卡等其他预付式消费产品，多用途预付卡由取得储值账户运营Ⅱ类许可的非银行支付机构（以下简称储值账户运营Ⅱ类...",
+     "source": "经济观察网",
+     "zh": "中国人民银行发布新规促进预付卡市场健康有序发展"
     },
     {
      "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
@@ -2215,6 +2239,14 @@
      "summary": "如果明年科技和资源板块的利润增长慢下来，A股靠什么接上？这是十大券商2027年策略报告共同回答的问题，也是2026年留给市场的一道题。 这一年的起落足够剧烈。据国信证券复盘，上半年，受益于海外算力订单的通信行业累计上涨74%；从年中到11月20日，这个曾经的领涨行业又跌去58%。其间，海外云厂商仍在扩建数据中心，中国供应商仍在交付订单，资本市场对这些订单的定价却已发生变化。上半年，投资者看的是算力有多紧缺、产能多久能交付。到了下半年，随着融资成本攀升、云厂商自由现金流承压，市场开始追问，这一轮规模空前的投入，究竟何时能够赚回足够的利润。 科技股的起落，也映照出这一年A股盈利修复的成色。国信证券",
      "source": "华尔街见闻",
      "zh": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股"
+    },
+    {
+     "title": "用它，72小时识别金矿 | 我和我的AI搭子",
+     "link": "http://www.eeo.com.cn/2026/1225/1140605.shtml",
+     "pubDate": "Fri, 25 Dec 2026 21:37:07 +0800",
+     "summary": "在流程上，AI探矿和传统探矿基本一致，AI只不过是一位新的“地质师”。“AI探矿，不是让人退出探矿，而是让专家更快抵达真正值得验证的现场。”",
+     "source": "经济观察网",
+     "zh": "用它，72小时识别金矿 | 我和我的AI搭子"
     },
     {
      "title": "独占全美近四成算力基建增量！杰富瑞：SpaceX将是明年北美电力板块最重要的公司",
@@ -2239,6 +2271,22 @@
      "summary": "国泰海通证券一份产业深度报告判断，AI产业的Token经济商业闭环正在形成，但验证仍在推进。 竞争焦点已从底座模型的参数竞赛，转向应用层的规模化落地与商业变现。Token不再只是技术指标，而是连接用户使用、成本结构与收入确认的核心经济变量。 据OpenRouter《State of AI，2026》年度报告，2025年12月至2026年11月，该平台调用量覆盖3130万亿Token、2090亿次请求，分别约为24.6倍和6.9倍。消耗主体正从人工交互转向长上下文缓存、隐式推理与Agent自主调用。单Token推理成本逐年大幅下降，单价通缩并未压缩产业产值，反而刺激了超指数级的新型调用需求。 报",
      "source": "华尔街见闻",
      "zh": "Token消耗爆发之后，AI应用的商业闭环正在形成"
+    },
+    {
+     "title": "盟科药业：股东会审议通过《关于调整董事会结构、修订〈公司章程〉及办理工商变更登记的议案》等议案",
+     "link": "http://www.eeo.com.cn/2026/1225/1140594.shtml",
+     "pubDate": "Fri, 25 Dec 2026 21:26:22 +0800",
+     "summary": "证券日报网讯12月25日，盟科药业发布公告称，公司于2026年12月25日召开2026年第二次临时股东会，审议通过《关于调整董事会结构、修订〈公司章程〉及办理工商变更登记的议案》《关于聘请公司2026年度审计机构的议案》。 （编辑 吴越）",
+     "source": "经济观察网",
+     "zh": "盟科药业：股东会审议通过《关于调整董事会结构、修订〈公司章程〉及办理工商变更登记的议案》等议案"
+    },
+    {
+     "title": "国家能源局：我国充电设施总量突破2600万个",
+     "link": "http://www.eeo.com.cn/2026/1225/1140593.shtml",
+     "pubDate": "Fri, 25 Dec 2026 21:23:23 +0800",
+     "summary": "12月25日，国家能源局在江苏常州召开2026年推进高质量充电基础设施体系建设工作会议，总结交流经验做法，研究部署下一步工作。 会议指出，2026年是开展电动汽车充电设施服务能力“三年倍增”行动的攻坚之年，也是推动行业发展规范提质、优化升级的关键一年，在政策举措带动下，各项工作取得积极进展。截至目前，我国充电设施总量突破2600万个，公共充电设施单枪平均功率超过50千瓦，公共充电网络在县域基本实现全覆盖，重...",
+     "source": "经济观察网",
+     "zh": "国家能源局：我国充电设施总量突破2600万个"
     },
     {
      "title": "Ban, copy, deals, and quotas: Competing playbooks against China's auto rise",
@@ -2286,7 +2334,7 @@
      "pubDate": "Fri, 25 Dec 2026 12:30:00 GMT",
      "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
      "source": "MarketWatch",
-     "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我应该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
+     "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
     },
     {
      "title": "斥资11.55亿元！京仪装备拟投建高端半导体设备项目",
@@ -2337,14 +2385,6 @@
      "zh": "2026 年最受欢迎的金钱主义专栏来自一位在沃尔玛工作的 70 多岁男子"
     },
     {
-     "title": "证监会就资本市场改革发展稳定相关工作与央行、国资委、金融监管总局等交流",
-     "link": "https://finance.eastmoney.com/news/1345,202612253964500855.html",
-     "pubDate": "Fri, 25 Dec 2026 19:27:55 +0800",
-     "summary": "近日，中国证监会主席吴清带队分别赴中国人民 银行 、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长，就深入贯彻落实中央经济工作会议精神和国务院常务会议部署要求，进一步完善资本市场稳市机制，持续深化资本市场投融资 综合 改革等进行了深入交流。 会谈中各方一致表示，资本市场事关经济发展大局。新“国九条”发布实施以来，资本市场防风险、强监管、促高质量发展工作取得一系列积极成效。当前，我国经济正加快转型升级，新动能持续培育壮大，这为资本市场平稳健康发展提供了有力支撑。下一步，各方将深入贯彻党中央、国务院决策部署，加强工作协同，实施好存量政策，同时谋划出台更多增量政策。持续完善资本市场",
-     "source": "东方财富资讯",
-     "zh": "证监会就资本市场改革发展稳定相关工作与央行、国资委、金融监管总局等交流"
-    },
-    {
      "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
      "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
      "pubDate": "Fri, 25 Dec 2026 11:00:08 GMT",
@@ -2375,14 +2415,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "由于大多数亚洲和欧洲市场因圣诞节休市，日本和中国下滑"
-    },
-    {
-     "title": "Western Gold raises C$1.56M; increases private placement to C$2.7M",
-     "link": "https://seekingalpha.com/news/4686703-western-gold-raises-c156m-increases-private-placement-to-c27m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 00:51:56 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Western Gold 融资 156 万加元；将私募增至 270 万加元"
     }
    ]
   },
@@ -2406,7 +2438,7 @@
      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
      "summary": "After more than a decade of delays, the $10 billion James Webb Space Telescope finally launched on Christmas Day 2021. Five years on, anxiety has given way to awe.",
      "source": "Live Science",
-     "zh": "自 5 年前圣诞节发射以来，詹姆斯·韦伯望远镜教会了我们 7 件事"
+     "zh": "詹姆斯·韦伯望远镜自 5 年前圣诞节发射以来教给我们的 7 件事"
     },
     {
      "title": "China completes first piloted test of all-electric passenger plane",

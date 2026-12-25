@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/25 12:51:51",
+ "generated_at": "2026/12/25 13:12:12",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,54 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "(Why) Are AI Models Dishonest?",
+     "link": "https://arxiv.org/abs/2612.37768",
+     "pubDate": "Fri, 25 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a ",
+     "source": "arXiv cs.AI",
+     "zh": "(Why) Are AI Models Dishonest?"
+    },
+    {
+     "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+     "link": "https://arxiv.org/abs/2612.37838",
+     "pubDate": "Fri, 25 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agen",
+     "source": "arXiv cs.AI",
+     "zh": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems"
+    },
+    {
+     "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+     "link": "https://arxiv.org/abs/2612.37840",
+     "pubDate": "Fri, 25 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, ",
+     "source": "arXiv cs.AI",
+     "zh": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs"
+    },
+    {
+     "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+     "link": "https://arxiv.org/abs/2612.37875",
+     "pubDate": "Fri, 25 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-spe",
+     "source": "arXiv cs.AI",
+     "zh": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading"
+    },
+    {
+     "title": "Rethinking Abstraction in AI",
+     "link": "https://arxiv.org/abs/2612.37879",
+     "pubDate": "Fri, 25 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prom",
+     "source": "arXiv cs.AI",
+     "zh": "Rethinking Abstraction in AI"
+    },
+    {
+     "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+     "link": "https://arxiv.org/abs/2612.37882",
+     "pubDate": "Fri, 25 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic ",
+     "source": "arXiv cs.AI",
+     "zh": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models"
+    },
     {
      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
      "link": "https://www.qbitai.com/2026/12/519396.html",
@@ -199,54 +247,6 @@
      "summary": "智东西 作者 | 孙小雯 编辑 | 云鹏 智东西12月24日报道，今天，OpenAI集中展示了一批由其 最新模型GPT-Ada 参与制作的3D动画。创作者可以通过对话单独修改动画中的角色、场景、灯光和镜头，分轨调整音效，还可以将动画中的3D世界改编成可玩的游戏。 12月22日，OpenAI正式发布全新合作计划OpenAI Voyager，并同步推出首个模型GPT-Ada。在发布同时，OpenAI已展示GPT-Ada 从零设计64位CPU核 、操控机器人弹钢琴、两天写出超过37.5万行代码 和测试等工程能力。 而在官方公布的案例集中，OpenAI进一步展示了GPT-Ada如何利用编程和物理仿真能",
      "source": "智东西",
      "zh": "GPT-Ada 3D动画再封神！角色场景音效全能改，还能直接改编成游戏"
-    },
-    {
-     "title": "刚刚，腾讯开源Hy4.1 flash！更快更强",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082691&idx=1&sn=5178eef210e0402b3307c381f19b1483",
-     "pubDate": "Thu, 24 Dec 2026 13:08:00 +0800",
-     "summary": "距 11 月 16 日推出主打性价比的 Hy4 flash 才过 38 天，腾讯混元刚刚又端出了升级版 Hy4.1 flash，并且直接开源。 这次更新最讨打工人和开发者欢心的地方，是性能涨了、干活快了，账单反而变薄了。Hy4.1 flash 扩大了后训练规模，但 API 价格纹丝不动，依然维持每百万 token 输入 0.5 元、输出 2 元，命中缓存低至 0.02 元。 此前数千人参与的公测中，自愿反馈案例显示它比 Hy4 flash 提速 25%，总 token 消耗却减少 30% 以上。单价不变、废话更少、交卷更快，等于悄悄给高频调用打了个折。 省钱之外，Hy4.1 flash 专挑职",
-     "source": "机器之心",
-     "zh": "刚刚，腾讯开源Hy4.1 flash！更快更强"
-    },
-    {
-     "title": "AAAI'27 | 7B性能反超32B！首次统一，建模4D占用预测与场景推理",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751527&idx=3&sn=600b26932d0441bd0529cc7cafad77aa",
-     "pubDate": "Thu, 24 Dec 2026 11:37:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "AAAI'27 | 7B性能反超32B！首次统一，建模4D占用预测与场景推理"
-    },
-    {
-     "title": "Anthropic砸1亿刀悬赏，意外截胡！中国黑马已抢先揭榜",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751527&idx=2&sn=6fb6979f25c9d8e3da7312224ab477e9",
-     "pubDate": "Thu, 24 Dec 2026 11:37:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "Anthropic砸1亿刀悬赏，意外截胡！中国黑马已抢先揭榜"
-    },
-    {
-     "title": "全球Agent大战，中国队打出一张新牌！效率飙升75%，80%拿满分",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751527&idx=1&sn=44f6282533ed1d21cbbb25c92433cb33",
-     "pubDate": "Thu, 24 Dec 2026 11:37:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "全球Agent大战，中国队打出一张新牌！效率飙升75%，80%拿满分"
-    },
-    {
-     "title": "智谱GLM-5.4开源！海外开发者：让封闭模式公司更难推销！",
-     "link": "https://zhidx.com/p/623352.html",
-     "pubDate": "Thu, 24 Dec 2026 10:20:58 +0800",
-     "summary": "智东西 作者 | 李水青 编辑 | 心缘 智东西12月24日报道，昨晚，智谱正式开放旗舰模型 GLM-5.4 的模型权重，提供MXFP8和BF16两个开源版本。作为智谱 首款采用Loop Transformer架构 的旗舰模型，GLM-5.4拥有 750B 级别参数规模，智能水平可媲美2T-3T参数规模的模型。 ▲智谱发文宣布GLM-5.4模型开源（图源：智谱X社交账号） GLM-5.4于11月24日正式亮相，该模型新增了视觉能力与更强的 泛Coding 能力，推理速度同样亮眼。根据智谱官方数据，GLM-5.4非高峰时段速度可达 200 tokens/s ，高峰时段速度能达到 70-80 to",
-     "source": "智东西",
-     "zh": "智谱GLM-5.4开源！海外开发者：让封闭模式公司更难推销！"
-    },
-    {
-     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-     "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-     "pubDate": "Wed, 23 Dec 2026 22:19:38 +0000",
-     "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-     "source": "TechCrunch AI",
-     "zh": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
     }
    ]
   },
@@ -1681,6 +1681,38 @@
    "total": 18,
    "items": [
     {
+     "title": "How Supermicro, one of Nvidia&apos;s oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times)",
+     "link": "https://www.techmeme.com/261225/p1#a261225p1",
+     "pubDate": "Fri, 25 Dec 2026 00:00:15 -0500",
+     "summary": "New York Times : How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling &nbsp; &mdash;&nbsp; For three decades, Nvidia and Super Micro rose side by side in Silicon Valley.&nbsp; &mdash;&nbsp; Jensen ",
+     "source": "Techmeme",
+     "zh": "How Supermicro, one of Nvidia&apos;s oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times)"
+    },
+    {
+     "title": "先马幻境界 3 机箱上架：斜切玻璃灯带设计、兼容 360 mm 水冷，首发价 259 元",
+     "link": "https://www.ithome.com/1/047/414.htm",
+     "pubDate": "Fri, 25 Dec 2026 04:58:25 GMT",
+     "summary": "IT之家 12 月 25 日消息，先马现已在京东上架幻境界 3 机箱，该产品采用斜切玻璃灯带设计，首发价为 259 元。 京东 先马幻境界 3 机箱 259 元 直达链接 该机箱整体尺寸为 447mmx238mmx490mm，采用无立柱直角超宽全景侧透方案，前板与左侧板均配备钢化玻璃，底座部分融入机甲切割线条与银灰撞色斜切饰条，搭配格栅纹理与 ARGB 灯条设计，使电源仓前端形成斜切面造型。 该机箱支持 ATX、M-ATX 以及 ITX 规格主板，提供 7 个 PCI 扩展卡槽，并支持显卡竖装。机箱 CPU 散热器限高为 180mm，显卡限长为 415mm，ATX 电源限长为 160mm。机箱",
+     "source": "IT之家",
+     "zh": "先马幻境界 3 机箱上架：斜切玻璃灯带设计、兼容 360 mm 水冷，首发价 259 元"
+    },
+    {
+     "title": "北美短剧投放CPA从8美元涨到21美元，是素材问题还是平台问题？",
+     "link": "https://www.baijing.cn/question/639657",
+     "pubDate": "Fri, 25 Dec 2026 04:54:21 +0000",
+     "summary": "北美短剧刚上线三个月，月投流预算10万美元左右，主要在Meta和TikTok跑Reels和短视频素材。前两周CPI还能压在8-9美元，第三周起同素材CPA直接冲到21美元，7日付费转化率从2.3%掉到1.1%。已经试过换竖屏前3秒钩子、加投TikTok Spark Ads、把预算拆到5个广告组，成本还是降不下来。现在卡在不知道是素材衰减还是北美短剧类目竞价整体上去了，判断该先砍量保ROI还是继续加素材硬扛？",
+     "source": "白鲸出海",
+     "zh": "北美短剧投放CPA从8美元涨到21美元，是素材问题还是平台问题？"
+    },
+    {
+     "title": "燕郊等来了地铁，楼市还在等买家",
+     "link": "https://www.huxiu.com/article/4916898.html?f=rss",
+     "pubDate": "Fri, 25 Dec 2026 12:52:58 +0800",
+     "summary": "本文来自微信公众号： 经济观察报 ，作者：田国宝 地铁还未开通，燕郊的房产中介已在站口附近招起了人。 12月22日上午10时左右，北京地铁22号线高楼站附近，两名房地产营销人员正在拍视频。一人举着手机，另一人对着镜头，边挥手边高声介绍房源。反复拍了几遍，两人才满意地开车离去。 高楼站位于河北省三河市。往东约10公里，紧挨京秦高速公路的齐心庄站是河北段唯一的高架站。每隔几分钟，就有一列空载列车从高架桥上驶过。站里站外，工人们还在做收尾工作。 22号线红庙至平谷段从北京平谷进入河北三河，途经齐心庄、高楼、潮白大街、神威大街和燕郊五站，跨过潮白河，经通州抵达北京朝阳区红庙。据北京市交通委消息，地铁2",
+     "source": "虎嗅",
+     "zh": "燕郊等来了地铁，楼市还在等买家"
+    },
+    {
      "title": "Rabbit R1 获推 OS3 系统，定位转向 AI 智能体集群“专用遥控器”",
      "link": "https://www.ithome.com/1/047/403.htm",
      "pubDate": "Fri, 25 Dec 2026 04:43:52 GMT",
@@ -1753,14 +1785,6 @@
      "zh": "AI 重构增长，老板请回答！20余位重磅嘉宾给出答案 | 2027节点增长大会"
     },
     {
-     "title": "黄生教授：中国资本市场已入存量时代，“我最期待并购重组，而不是IPO”",
-     "link": "https://www.huxiu.com/article/4916887.html?f=rss",
-     "pubDate": "Fri, 25 Dec 2026 12:11:18 +0800",
-     "summary": "本文来自微信公众号： 华尔街见闻 ，作者：鲍奕龙，原文标题：《黄生教授：中国资本市场已入存量时代，“我最期待并购重组，而不是IPO”｜Alpha峰会》 精彩观点： 1、未来十年资本市场最值得期待的关键词是“并购重组”。维持A股市场运行每年需要两万多亿元的增量资金，有限的市场资源和尚不完善的退市机制决定了监管必须“优化增量”、拧紧IPO水龙头。尽管实际推进力度不及预期，但从新“国九条”到“并购六条”等一系列政策，未来十年资本市场最值得期待的是整合存量、活跃并购。 2、二级市场步入“存量时代”，全球中企上市总数接近美国市场历史峰值。目前，在A股（约5,500家）、港股（1,000多家）及美股上市的",
-     "source": "虎嗅",
-     "zh": "黄生教授：中国资本市场已入存量时代，“我最期待并购重组，而不是IPO”"
-    },
-    {
      "title": "北美站广告CPC涨了四成，是不是该先压竞价保回款？",
      "link": "https://www.baijing.cn/question/639655",
      "pubDate": "Fri, 25 Dec 2026 04:07:53 +0000",
@@ -1791,14 +1815,6 @@
      "summary": "IT之家 12 月 25 日消息，京东今日已在内部发放年终奖公告，O 序列同事 2 月 3 日（腊月二十七）到账年终奖，P 序列同事 2 月 25 日到账。IT之家附公告全文： 2026 年，全体京东人拼搏进取，持续创新，夯实业务基础，强化战略竞争力。这一年，大家辛苦了！岁末年初，公司 2026 年年终奖发放计划安排如下： 2027 年春节假期较往年提前，年终奖也将相应提前发放 ：O 序列同事 2 月 3 日（腊月二十七）到账，P 序列同事 2 月 25 日到账。 2026 年薪酬结构继续升级，今年升级为 20 薪的部门内， 绩效 A+ 同事将获得 12 倍月薪年终奖；绩效 A 同事将获得 1",
      "source": "IT之家",
      "zh": "京东 2026 年终奖发放计划公布，最高可得 12 倍月薪"
-    },
-    {
-     "title": "集成尾灯：机械革命预热 CES 2027 游戏本新品",
-     "link": "https://www.ithome.com/1/047/389.htm",
-     "pubDate": "Fri, 25 Dec 2026 04:00:01 GMT",
-     "summary": "IT之家 12 月 25 日消息，机械革命 (Mechrevo) 近日发布 CES 2027 新品预热，表示“光影交汇，轮廓重构；明暗之间，勾勒下一代性能美学”。 可以看到，配图中的笔记本电脑 配备尾端 RGB 灯带 。而从整体厚度来看，该笔电应该属于游戏本范畴。考虑产品定位等因素，展示的机型很可能属于旗舰等级的“耀世 / 苍龙”序列。 尽管 2027 年初并无移动端独立显卡新品，但英特尔第 4 代酷睿 Ultra 处理器 \"Nova Lake\"、AMD 的锐龙 AI 500 处理器 \"Medusa Point\" 都将发布，游戏本制造商也将对机型模具进行更新，而 新增灯效也是拉升产品定位的一种",
-     "source": "IT之家",
-     "zh": "集成尾灯：机械革命预热 CES 2027 游戏本新品"
     },
     {
      "title": "Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy&apos;s $500B Ohio data center falls behind schedule (Bloomberg)",
@@ -1833,14 +1849,6 @@
      "zh": "AI进车企车间什么能做，什么不能做？"
     },
     {
-     "title": "Apocalypse Warning System",
-     "link": "https://apocalypse.watch/",
-     "pubDate": "Fri, 25 Dec 2026 03:13:52 +0000",
-     "summary": "Article URL: https://apocalypse.watch/ Comments URL: https://news.ycombinator.com/item?id=51045715 Points: 4 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "Apocalypse Warning System"
-    },
-    {
      "title": "菲律宾独立站接本地支付后CPA反而涨了40%，该不该继续加码？",
      "link": "https://www.baijing.cn/question/639653",
      "pubDate": "Fri, 25 Dec 2026 03:09:09 +0000",
@@ -1852,7 +1860,7 @@
      "title": "What's New in Ruby 4.1",
      "link": "https://nithinbekal.com/posts/ruby-4-1/",
      "pubDate": "Fri, 25 Dec 2026 02:58:54 +0000",
-     "summary": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 51 # Comments: 6",
+     "summary": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 57 # Comments: 7",
      "source": "Hacker News",
      "zh": "What's New in Ruby 4.1"
     },
@@ -1868,7 +1876,7 @@
      "title": "Zerotier Data Security Incident",
      "link": "https://status.zerotier.com/posts/details/PEAUZTB",
      "pubDate": "Fri, 25 Dec 2026 02:49:27 +0000",
-     "summary": "Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 34 # Comments: 21",
+     "summary": "Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 40 # Comments: 25",
      "source": "Hacker News",
      "zh": "Zerotier Data Security Incident"
     },
@@ -1897,14 +1905,6 @@
      "zh": "豪特节能：增收不增利，应收账款激增，亿元级坏账拨备高悬"
     },
     {
-     "title": "韩语短剧素材上线后付费率跌了四成，本地化到底该改到哪一层？",
-     "link": "https://www.baijing.cn/question/639651",
-     "pubDate": "Fri, 25 Dec 2026 02:17:19 +0000",
-     "summary": "我们做竖屏短剧，韩国站刚上线两个月，团队15人，月投放预算约30万元人民币。同一批剧用中文原声加韩语硬字幕，首周付费转化约2.1%；换成韩语配音加本地演员重拍关键桥段后，转化反而掉到1.3%，Facebook和TikTok上的完播率也跌了18%。素材侧试过把男主改成财阀设定、把冲突前置到前5秒，但韩国用户评论区反复提“台词不像韩国人说的”。现在卡在判断：是继续加钱重拍，还是只改字幕和配音语调？在韩国市场，素材本地化到底要改到台词层还是表演层，判断标准是什么？",
-     "source": "白鲸出海",
-     "zh": "韩语短剧素材上线后付费率跌了四成，本地化到底该改到哪一层？"
-    },
-    {
      "title": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we&apos;re benefitting from their content without sharing the benefits($$)\" (Dominic Preston/The Verge)",
      "link": "https://www.techmeme.com/261224/p26#a261224p26",
      "pubDate": "Thu, 24 Dec 2026 20:20:00 -0500",
@@ -1916,7 +1916,7 @@
      "title": "Meta's legal exposure for spammy ads isn't going away quickly",
      "link": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
      "pubDate": "Fri, 25 Dec 2026 01:04:56 +0000",
-     "summary": "Article URL: https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm Comments URL: https://news.ycombinator.com/item?id=51044928 Points: 33 # Comments: 4",
+     "summary": "Article URL: https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm Comments URL: https://news.ycombinator.com/item?id=51044928 Points: 34 # Comments: 4",
      "source": "Hacker News",
      "zh": "Meta's legal exposure for spammy ads isn't going away quickly"
     }
@@ -2177,52 +2177,60 @@
    "total": 13,
    "items": [
     {
-     "title": "比特币明年Q1或反弹至9万美元 但加密老兵警告：只是死猫反弹",
-     "link": "https://stock.eastmoney.com/news/1439,202612253964241881.html",
-     "pubDate": "Fri, 25 Dec 2026 12:40:09 +0800",
-     "summary": "受到投资者情绪改善的提振，加密货币市场近日连续反弹， 比特币价格重返48000美元上方 ，以太坊、Solana等代币价格也得到支撑。 BitMEX联合创始人Arthur Hayes表示，他已转为看涨比特币，并增持了其他加密货币，但他认为这只是 死猫反弹的最后挣扎 ，而非新一轮牛市的开始。 他预测，比特币可能在明年第一季度反弹至 7万至9万美元 ，之后 人工智能 投资热潮将达到顶峰，包括加密货币在内的所有市场都可能同步暴跌，重演2008年金融危机的崩盘模式。 他近期由看跌转为看涨的关键触发因素是 12月中美联储重启资产负债表扩张 。稍早些时候，他还表示，市场流通的货币量对比特币价格的影响远大于利",
-     "source": "东方财富股票",
-     "zh": "比特币明年Q1或反弹至9万美元 但加密老兵警告：只是死猫反弹"
+     "title": "Friday's Economic Calendar",
+     "link": "https://seekingalpha.com/news/4686599-fridays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 00:00:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Friday's Economic Calendar"
     },
     {
-     "title": "浙江开出首张脑机接口处方 首例植入手术在杭完成",
-     "link": "https://finance.eastmoney.com/news/1360,202612253964254415.html",
-     "pubDate": "Fri, 25 Dec 2026 12:36:00 +0800",
-     "summary": "据杭州发布，近日，西湖大学医学院附属杭州市第一人民 医院 为一名高位脊髓损伤患者成功实施植入式 脑机接口 手术。这是博睿康植入式 脑机接口 手部运动功能代偿系统（NEO）获批上市后浙江省开出的首张处方，也是该产品在浙江的首次临床应用，标志着浙江省侵入式 脑机接口 已经从临床研究阶段进入临床应用阶段。 （文章来源：人民财讯）",
+     "title": "印尼总统普拉博沃：我就任总统的第一个月就拒绝了10亿美元贿赂",
+     "link": "https://finance.eastmoney.com/news/1351,202612253964256077.html",
+     "pubDate": "Fri, 25 Dec 2026 12:59:40 +0800",
+     "summary": "综合 外媒报道，印度尼西亚总统普拉博沃22日在雅加达总检察长办公室的一场活动上透露，曾有人试图贿赂他，行贿开价从500万美元到10亿美元不等。 图片来源：外媒报道截图 普拉博沃透露，他就职总统不到一个月时，有人向他开出10亿美元的贿赂。普拉博沃称：“那一刻我才意识到，原来总统职位竟也明码标价。”他表示，自己拒绝了这笔贿赂。 普拉博沃还提起，另有行贿者拿出500万美元，请求他不要调动一名官员。普拉博沃表示：“对方手握500万美元现金，这令我感到震惊。我随后很快将这名官员调离。” 普拉博沃还表示，大多数行贿者都是习惯于通过贿赂官员来谋取商业利益的人。他没有透露涉事人员的身份，也没有说明他们试图影响",
      "source": "东方财富股票",
-     "zh": "浙江开出首张脑机接口处方 首例植入手术在杭完成"
+     "zh": "印尼总统普拉博沃：我就任总统的第一个月就拒绝了10亿美元贿赂"
     },
     {
-     "title": "微信推出“微短剧&小说”2027年激励活动",
-     "link": "https://finance.eastmoney.com/news/11362,202612253964254378.html",
-     "pubDate": "Fri, 25 Dec 2026 12:34:00 +0800",
-     "summary": "12月25日，据微信营销助手消息，微信开放平台联合微信营销推出“微短剧&小说”2027年激励活动。其中提到，绿泡泡短剧（短剧官方小程序）“联合发行模式”持续高激励，剧目人均播放时长达标可享受80% 综合 激励，被选中为优质新剧可享受100% 综合 激励。同时，活动推出公众号小说改编短剧合作计划，额外5%现金分成专项激励， 综合 激励比例最高可达105%。 （文章来源：界面新闻）",
+     "title": "河南多地麦当劳仅营业6小时，工作人员回应：门店要转为总部直营，业务调整需要更改营业时间",
+     "link": "https://finance.eastmoney.com/news/1354,202612253964255818.html",
+     "pubDate": "Fri, 25 Dec 2026 12:56:59 +0800",
+     "summary": "12月24日，河南郑州多位消费者反映，前往 麦当劳 被告知营业时间调整，从原来的24小时营业调整为11点到17点营业。 12月25日，郑州一 麦当劳 门店工作人员表示，最近河南地区门店要转为总部直营，因业务正在调整中，需要更改营业时间，预计持续到明年1月15日。 关于转为总部直营的原因，工作人员表示不太清楚。 麦当劳 客服表示，对于河南地区麦当劳营业时间调整的情况会记录反馈，由专员回复，截止至发稿前未得回应。（正在新闻） （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "微信推出“微短剧&小说”2027年激励活动"
+     "zh": "河南多地麦当劳仅营业6小时，工作人员回应：门店要转为总部直营，业务调整需要更改营业时间"
     },
     {
-     "title": "宇通重工20台纯电无人矿卡投运 助力云南磷矿开采绿色智能转型",
-     "link": "https://stock.eastmoney.com/news/11219,202612253964254045.html",
-     "pubDate": "Fri, 25 Dec 2026 12:31:00 +0800",
-     "summary": "上证报记者从 宇通重工 获悉，12月24日，宇通20台无人驾驶矿卡正式交付 云天化 云南磷化集团晋宁磷矿。该项目是云南省首个无人驾驶矿卡应用项目，也是西南地区露天矿山首个规模达20台的矿用卡车无人驾驶混编工程，为行业智能化转型提供了借鉴。 公开资料显示，云南磷化集团是 云天化 股份有限公司的全资子公司，是国内现代化露天磷矿采选重要基地，所属昆阳磷矿、晋宁磷矿、尖山磷矿均获评“国家级绿色矿山”。据了解，此次在晋宁磷矿投运纯电无人驾驶矿卡，不仅实现露天运输装备的系统性迭代，预计年节能4900吨标煤、减碳1.35万吨。 云南磷化集团负责人介绍，本次投用的无人驾驶矿卡，依托原生线控底盘与多 传感器 融",
+     "title": "AI助手代打电话 逼疯韩国接线员：有公务员被纠缠3小时",
+     "link": "https://finance.eastmoney.com/news/1351,202612253964255376.html",
+     "pubDate": "Fri, 25 Dec 2026 12:54:02 +0800",
+     "summary": "据韩国纽西斯通讯社25日报道，随着AI助手服务在韩国迅速普及，越来越多的消费者开始让AI代替自己打电话，处理餐厅预约、 医院 咨询、业务取消甚至二手商品议价等事务。然而，这一技术在为使用者提供便利的同时，却给接听电话的一方增加了负担。 首尔一家餐厅的经营者表示，最近每周大约会接到两三次AI助手打来的电话订餐，有时甚至误以为是恶作剧。 韩国全国民主劳动组合总联盟23日公布的一项针对708名公共及民营机构呼叫中心工作人员的调查显示，76.3%的受访者在过去两周内接到过AI助手打来的电话，其中88.9%表示工作条件或心理状态受到负面影响。在能够比较普通客户与AI助手通话时长的受访者中，64%表示与A",
      "source": "东方财富股票",
-     "zh": "宇通重工20台纯电无人矿卡投运 助力云南磷矿开采绿色智能转型"
+     "zh": "AI助手代打电话 逼疯韩国接线员：有公务员被纠缠3小时"
     },
     {
-     "title": "京东2026年年终奖提前发放，5年内从14薪涨至20薪",
-     "link": "https://finance.eastmoney.com/news/11231,202612253964254242.html",
-     "pubDate": "Fri, 25 Dec 2026 12:29:48 +0800",
-     "summary": "本文来源：时代周报 12月25日， 京东 发布2026年年终奖发放计划。 时代周报记者从 京东 方面获悉，2027年春节假期较往年提前，年终奖也将相应提前发放：O序列同事2月3日（腊月二十七）到账，P序列同事2月25日到账。 与2025年相比，2026年薪酬结构进一步升级。通知提到，今年升级为20薪的部门内，绩效A+同事将获得12倍月薪年终奖；绩效A同事将获得10倍月薪年终奖；绩效B+同事将获得8倍月薪年终奖。采销同事将达到全年平均26薪，上不封顶。 与此同时， 京东 集团约90%的员工可拿到全薪及以上，因部分业务业绩未达预期，受少数团队绩效结果影响，比例略低于去年的92%。 2021年至20",
+     "title": "国民技术：已在金融和可信计算等场景开展抗量子密码技术试点",
+     "link": "https://finance.eastmoney.com/news/11219,202612253964255716.html",
+     "pubDate": "Fri, 25 Dec 2026 12:52:58 +0800",
+     "summary": "12月25日， 国民技术 向界面新闻记者表示，公司已在金融、可信计算等部分场景开展抗量子密码技术试点，现阶段以方案验证、合规评估和混合证书试点为主。由于国内算法标准尚未完全确定，目前还不能简单认为相关金融场景已完成PQC商用。 （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "京东2026年年终奖提前发放，5年内从14薪涨至20薪"
+     "zh": "国民技术：已在金融和可信计算等场景开展抗量子密码技术试点"
     },
     {
-     "title": "从一人剧组到院线长片：AI视频重新定义 “拍电影” |年终特稿",
-     "link": "https://finance.eastmoney.com/news/11231,202612253964253951.html",
-     "pubDate": "Fri, 25 Dec 2026 12:27:41 +0800",
-     "summary": "《科创板日报》12月25日讯（记者王耐） 一条白色、闪着光的龙，穿梭在雪山之间。这是导演许宏宇，用Seedance 2.6制作的AI短片《此刻》中印象最深的一段画面。 导演许宏宇首部AI作品《此刻》，由Seedance 2.6制作 哪怕时间拉回2025年，这样的大特效制作，完全用AI生成还是天方夜谭。但到2026年年底，加导演10个人左右的剧组加上一台电脑，就可以构建出此前几十、上百人团队才能造出的虚拟世界。 导演许宏宇最早是一名影视剪辑师，如今第一次做了一名AI导演。他觉得两者很大的共性是“总觉得有更好的可能性”，“剪辑时间线铺开，你永远都会觉得要不试试这个、试试那个。” “十年过去，第一次",
+     "title": "国民技术：具备后量子密码相关能力的芯片已批量出货",
+     "link": "https://finance.eastmoney.com/news/11219,202612253964255688.html",
+     "pubDate": "Fri, 25 Dec 2026 12:52:40 +0800",
+     "summary": "12月25日，界面新闻记者向 国民技术 获悉，公司具备后量子密码（PQC）相关能力的芯片已批量出货。其中，N32S032、N32S033面向 物联网 、身份认证及终端安全，具备PQC组件支持。NS350系列面向可信计算、服务器和云等场景，具备PQC技术布局。pqSE、pqTPM/pqTCM、pqUSBToken为下一代产品研发方向。（界面新闻记者梁宝欣） （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "从一人剧组到院线长片：AI视频重新定义 “拍电影” |年终特稿"
+     "zh": "国民技术：具备后量子密码相关能力的芯片已批量出货"
+    },
+    {
+     "title": "京东2026年薪酬结构升级 采销将达到全年平均26薪",
+     "link": "https://finance.eastmoney.com/news/11231,202612253964255939.html",
+     "pubDate": "Fri, 25 Dec 2026 12:50:53 +0800",
+     "summary": "北京商报讯（记者何倩）12月25日， 京东 集团发布2026年年终奖发放计划通知。据 京东 介绍，2026年薪酬结构继续升级，今年升级为20薪的部门内，绩效A+员工将获得12倍月薪年终奖，绩效A员工获得10倍月薪年终奖，绩效B+员工获得8倍月薪年终奖。采销员工将达到全年平均26薪，上不封顶。 通知还提及，因2027年春节假期较往年提前，年终奖将相应提前发放：O序列员工于2月3日（腊月二十七）到账，P序列员工于2月25日到账。 此外，在覆盖面上， 京东 全集团约90%的员工可拿到全薪及以上，因部分业务业绩未达预期，受少数团队绩效结果影响，该比例略低于去年。 （文章来源：北京商报）",
+     "source": "东方财富股票",
+     "zh": "京东2026年薪酬结构升级 采销将达到全年平均26薪"
     },
     {
      "title": "千亿山姆的定位迷局",
@@ -2249,60 +2257,12 @@
      "zh": "沪深北三市半日成交7821亿元 金融板块走强"
     },
     {
-     "title": "A股三大股指早盘集体下跌，创业板跌超1%，科创50再跌超2%，光通信、光模块走低，大金融、稀土逆势拉升",
-     "link": "https://wallstreetcn.com/articles/3788878",
-     "pubDate": "Fri, 25 Dec 2026 12:03:49 +0800",
-     "summary": "12月25日，A股早盘震荡下跌，沪指盘初一度上冲，随后回落接近平盘，深成指、创业板指承压，科创综指、科创50延续跌势，AI硬件股再度下挫，电路板、光模块、光通信等概念股集体走低。此外，AI应用、AI短剧、物理AI等概念股同样走低。稀土、网络安全、量子技术等概念股逆势活跃。保险、券商、银行等大金融走强。油气、港口、军工等板块上涨。 港股今天因假期休市。债市方面，国债期货集体下跌。商品方面，国内商品期货多数下跌。核心市场走势： A股 ：截至发稿，沪指跌0.42%，深成指跌1.14%，创业板指跌1.52%。 港股 ：休市 债市 ：国债期货全线下跌，截至发稿，30年期主力合约跌0.37%，10年期主力",
-     "source": "华尔街见闻",
-     "zh": "A股三大股指早盘集体下跌，创业板跌超1%，科创50再跌超2%，光通信、光模块走低，大金融、稀土逆势拉升"
-    },
-    {
      "title": "《国家职业健康保护“十五五”规划》解读",
      "link": "http://www.eeo.com.cn/2026/1225/1139578.shtml",
      "pubDate": "Fri, 25 Dec 2026 11:44:00 +0800",
      "summary": "下一步，国家卫生健康委将会同相关部门，推动各项任务落实，确保《规划》落地见效。",
      "source": "经济观察网",
      "zh": "《国家职业健康保护“十五五”规划》解读"
-    },
-    {
-     "title": "农商行先挨罚，股份行后“补课”：光大银行上海分行因涉贷款违规被罚",
-     "link": "https://wallstreetcn.com/articles/3788888",
-     "pubDate": "Fri, 25 Dec 2026 11:43:14 +0800",
-     "summary": "对贷款管理的合规和审慎原则，监管方面一直追的很紧。 12月23日，上海金融监管局一次公开13条行政处罚信息，其中12条处罚信息落在光大银行上海分行及其分支机构和个人身上。 其中金额最高的一张罚单，开给了光大银行上海分行南市支行，罚款100万元，此外，永和新城支行、花木支行、浦东支行、联洋支行、市西支行也被罚款，光大银行上海分行本部亦接罚单。 另外，包括光大银行上海分行时任零售信贷部总经理、浦东支行业务总办、花木支行业务副经理、南市支行业务副经理等人亦同时领罚，5名责任人均被处以警告，其中2人被罚款5万元。 上海分行合计被罚320万元 粗略统计，光大银行上海分行此次12笔罚单合计被罚320万元，",
-     "source": "华尔街见闻",
-     "zh": "农商行先挨罚，股份行后“补课”：光大银行上海分行因涉贷款违规被罚"
-    },
-    {
-     "title": "25.18 万亿！私募规模连续两月高位震荡",
-     "link": "https://wallstreetcn.com/articles/3788886",
-     "pubDate": "Fri, 25 Dec 2026 11:20:31 +0800",
-     "summary": "私募行业结束此前持续扩张态势，总规模连续两个月出现回落，这是过去几年罕见的现象。 根据中国证券投资基金业协会（后简称中基协）数据，截至 2026 年 11 月末，私募总规模为 25.18 万亿元，行业于高位出现连续回调。 受二级市场行情影响，证券类私募承压，行业板块与区域之间的分化进一步加剧。 私募规模连续两月高位回调 根据相关发布，2025 年 7 月至 2026 年 9 月，私募管理规模由 20.68 万亿元攀升至 25.83 万亿元，连续 15 个月稳步扩张。 到今年 10 月，这一增势转向，规模首次回落至 25.22 万亿元；11 月继续小幅下行 0.04 万亿元，达到 25.18 万",
-     "source": "华尔街见闻",
-     "zh": "25.18 万亿！私募规模连续两月高位震荡"
-    },
-    {
-     "title": "与一年前相比几乎全面推翻！Claude Code 之父再发12条AI使用建议",
-     "link": "https://wallstreetcn.com/articles/3788879",
-     "pubDate": "Fri, 25 Dec 2026 11:19:14 +0800",
-     "summary": "Claude Code的创造者Boris Cherny于12月24日发布长帖，完整分享了自己当前使用Claude Code的12条建议，工作方式与一年前相比几乎全面推翻： 95%的工作已在Projects中完成，任务全部搬上云端，所有会话默认开启auto mode（自动模式） ，而他自己最初写下的CLI，如今用得也不多了。 这次分享距今年1月初的上一轮经验帖不足一年。当时他会在终端里同时运行5个Claude，网页版上再开5到10个，多数会话从Plan mode起步；如今这些做法已被他整体放弃， 12条建议中，Plan mode一次都没有出现 。 新帖中最具分量的信息来自验证与授权环节。 他已将",
-     "source": "华尔街见闻",
-     "zh": "与一年前相比几乎全面推翻！Claude Code 之父再发12条AI使用建议"
-    },
-    {
-     "title": "2027年，美国经济加速驶向悬崖？",
-     "link": "https://wallstreetcn.com/articles/3788882",
-     "pubDate": "Fri, 25 Dec 2026 11:08:54 +0800",
-     "summary": "华尔街对2027年美国经济的主流判断分成两派。一派讲软着陆，顺带指望AI提高生产率；另一派认为增长恐慌已经开场。研究机构TS Lombard给出了第三种答案：先加速，后坠落。 TS Lombard首席经济学家Freya Beamish率全球团队在近日发布报告《2027年度展望：加速驶向悬崖》。报告预计， 美国经济明年提速，失业率降到3.7%，沃什领导的美联储一路加息到5%附近；到2028年初，经济坠崖，GDP增速跌到0.3%，失业率上升整整一个百分点，美联储回头降息150个基点。 开篇写道：“两大全球周期，美国劳动力周期与全球AI的繁荣与退潮，正在迎头相撞，美国经济将加速冲向这场坠落。” Be",
-     "source": "华尔街见闻",
-     "zh": "2027年，美国经济加速驶向悬崖？"
-    },
-    {
-     "title": "东吴人寿增资扩股10亿元，地方保险机构也走上增资扩股路",
-     "link": "https://wallstreetcn.com/articles/3788885",
-     "pubDate": "Fri, 25 Dec 2026 11:05:19 +0800",
-     "summary": "又一家地方保险机构披露增资公告。 东吴人寿保险股份有限公司日前披露，公司在新近召开的临时股东会上，审议通过 10 亿元增资扩股方案。 东吴人寿此次增资，全部由苏州国资机构认购，且新增机构与公司大股东苏州国发等有关联公司。因此，股东会上相关股东回避了表决。 虽然东吴人寿本次增资尚需监管批复后方可生效，但作为由苏州市财政局实际控制的保险机构，东吴人寿两年内连续获得本地国资加码，引发市场对其股权结构、投资方背景以及资本现状的关注。 增资获股东会内部审议通过 2026 年 11 月 27 日，东吴人寿召开 2026 年第二次临时股东会，同意将注册资本由 60 亿元提升至 68.2644628 亿元；本",
-     "source": "华尔街见闻",
-     "zh": "东吴人寿增资扩股10亿元，地方保险机构也走上增资扩股路"
     },
     {
      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
@@ -2385,14 +2345,6 @@
      "zh": "Trump set to impose export controls on AI chips to China"
     },
     {
-     "title": "Saltire appoints Mark Kozlowski as SanStone CEO and chair",
-     "link": "https://seekingalpha.com/news/4686691-saltire-appoints-mark-kozlowski-as-sanstone-ceo-and-chair?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 17:06:15 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Saltire appoints Mark Kozlowski as SanStone CEO and chair"
-    },
-    {
      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
      "pubDate": "Thu, 24 Dec 2026 21:15:00 GMT",
@@ -2415,6 +2367,54 @@
      "summary": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
      "source": "MarketWatch",
      "zh": "Is the stock market open on Christmas? Will the post office deliver mail?"
+    },
+    {
+     "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+     "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 20:30:00 GMT",
+     "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+     "source": "MarketWatch",
+     "zh": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?"
+    },
+    {
+     "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+     "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 20:00:00 GMT",
+     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+     "source": "MarketWatch",
+     "zh": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart"
+    },
+    {
+     "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
+     "link": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+     "pubDate": "Thu, 24 Dec 2026 18:13:50 GMT",
+     "summary": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information",
+     "source": "Financial Times",
+     "zh": "KPMG global bosses approve bailout of scandal-hit Australia business"
+    },
+    {
+     "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+     "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+     "pubDate": "Thu, 24 Dec 2026 16:34:28 GMT",
+     "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+     "source": "CNBC",
+     "zh": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann"
+    },
+    {
+     "title": "Democrats say they will oppose any US military action in Cuba",
+     "link": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
+     "pubDate": "Thu, 24 Dec 2026 16:33:57 GMT",
+     "summary": "Donald Trump has escalated the rhetoric against the communist island and weighed launching strikes",
+     "source": "Financial Times",
+     "zh": "Democrats say they will oppose any US military action in Cuba"
+    },
+    {
+     "title": "Majority of Cloudflare connections are now post-quantum encrypted",
+     "link": "https://www.finextra.com/newsarticle/48926/majority-of-cloudflare-connections-are-now-post-quantum-encrypted?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Thu, 24 Dec 2026 16:08:00 GMT",
+     "summary": "The cloud computing giant reported that since the first half of 2026, its post-quantum cryptography protected connections rose from roughly 50% to 73%.",
+     "source": "Finextra",
+     "zh": "Majority of Cloudflare connections are now post-quantum encrypted"
     }
    ]
   },
@@ -2457,20 +2457,20 @@
      "zh": "Surfacing the hidden architecture of synapses"
     },
     {
-     "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
-     "link": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
-     "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
-     "summary": "We already know Swarovski produces some outstanding optics — so could the NL Pure 10x52s be the perfect happy medium for both stargazing and birdwatching in one?",
-     "source": "Live Science",
-     "zh": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?"
-    },
-    {
      "title": "Can we mine Earth's hydrogen?",
      "link": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen",
      "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
      "summary": "Reservoirs of hydrogen gas that form naturally in Earth's crust could help humans decarbonize. The challenges now are finding these accumulations and working out how best to mine them, experts say.",
      "source": "Live Science",
      "zh": "Can we mine Earth's hydrogen?"
+    },
+    {
+     "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
+     "link": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
+     "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
+     "summary": "We already know Swarovski produces some outstanding optics — so could the NL Pure 10x52s be the perfect happy medium for both stargazing and birdwatching in one?",
+     "source": "Live Science",
+     "zh": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?"
     },
     {
      "title": "What does 'Yellowstone' mean?",

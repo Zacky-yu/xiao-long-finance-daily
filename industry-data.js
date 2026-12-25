@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/25 10:00:33",
+ "generated_at": "2026/12/25 10:12:12",
  "recent_days": 7,
  "industries": [
   {
@@ -618,6 +618,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "BYD to open 3,000th highway flash-charging station in northeast China, highlighting extreme-cold performance",
+     "link": "https://cnevpost.com/2026/12/25/byd-to-open-3000th-highway-flash-charging-station-china/?ref=rss",
+     "pubDate": "Fri, 25 Dec 2026 01:58:36 +0000",
+     "summary": "BYD already met its full-year target of 2,000 highway flash charging stations set in March ahead of schedule in September. Read the full article on CnEVPost .",
+     "source": "CnEVPost",
+     "zh": "BYD to open 3,000th highway flash-charging station in northeast China, highlighting extreme-cold performance"
+    },
+    {
      "title": "BYD Fang Cheng Bao surpasses 700,000 cumulative sales as 2026 volume more than doubles",
      "link": "https://cnevpost.com/2026/12/25/byd-fang-cheng-bao-surpasses-700000-cumulative-sales/?ref=rss",
      "pubDate": "Fri, 25 Dec 2026 01:22:13 +0000",
@@ -720,14 +728,6 @@ window.INDUSTRY_DATA = {
      "summary": "A wholly-owned Xiaomi subsidiary will subscribe for about 73.85 million new CALB H shares, lifting Xiaomi Group's combined stake to 5.71%. Read the full article on CnEVPost .",
      "source": "CnEVPost",
      "zh": "Xiaomi boosts stake in EV battery maker CALB following Sunwoda deal"
-    },
-    {
-     "title": "Zeekr starts pre-sales of refreshed 001, with launch and deliveries set for January 8",
-     "link": "https://cnevpost.com/2026/12/24/zeekr-starts-pre-sales-2027-001/?ref=rss",
-     "pubDate": "Thu, 24 Dec 2026 03:37:46 +0000",
-     "summary": "The 2027 Zeekr 001 comes standard with a 900-volt high-voltage architecture and a 95-kWh battery, capable of charging from 10% to 80% in as little as 5.5 minutes. Read the full article on CnEVPost .",
-     "source": "CnEVPost",
-     "zh": "Zeekr starts pre-sales of refreshed 001, with launch and deliveries set for January 8"
     },
     {
      "title": "You Can't Charge The Tesla Cybercab At Home. Here's The Workaround",
@@ -1216,14 +1216,6 @@ window.INDUSTRY_DATA = {
      "summary": "The partnership with UCSD—San Diego’s only National Cancer Institute (NCI)-designated Comprehensive Cancer Center—is the eighth clinical research collaboration launched by 10x with top-tier institutions in the United States, Europe, or Asia announced in 2026. The post 10x Genomics Doubles Down on Cl",
      "source": "GEN",
      "zh": "10x Genomics Doubles Down on Clinical Collaborations"
-    },
-    {
-     "title": "Long-Read RNA Sequencing Platforms Compared in New Benchmark",
-     "link": "https://www.genengnews.com/topics/omics/long-read-rna-sequencing-platforms-compared-in-new-benchmark/",
-     "pubDate": "Fri, 18 Dec 2026 02:08:56 +0000",
-     "summary": "A new open dataset from ONJCRI and WEHI benchmarks long-read RNA sequencing platforms across eight lung cancer cell lines, showing strong gene-level agreement but less consistent transcript- and isoform-level results. The post Long-Read RNA Sequencing Platforms Compared in New Benchmark appeared fir",
-     "source": "GEN",
-     "zh": "Long-Read RNA Sequencing Platforms Compared in New Benchmark"
     }
    ]
   },
@@ -1690,6 +1682,54 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "圣诞节，投资人们又赚翻了",
+     "link": "https://www.huxiu.com/article/4916829.html?f=rss",
+     "pubDate": "Fri, 25 Dec 2026 10:03:34 +0800",
+     "summary": "本文来自微信公众号： 东四十条资本 ，作者：陈美，编辑：王庆武 光芯片赛道也再添一员大将。 岁末年底，投资人又迎来一个硬核IPO。 今日，羲禾科技（688815）正式登陆科创板，发行价格为88.7元/股，募资金额约28.87亿元。按募资规模计，羲禾科技将成为年底光芯片领域最大IPO。更为难得的是，当前市场环境骤变的情况下，开盘后羲禾科技不仅开盘大涨250%，市值还达到400亿元大关，显示出市场对于这家“硅光集成芯片”的高度认可。 回望过去，光芯片赛道已走出多家上市公司，包括源杰科技、长光华芯、仕佳光子、曦智科技等。如今，随着羲禾科技的上市，光芯片赛道也再添一员大将。 五年，“硅光老兵”带出一个",
+     "source": "虎嗅",
+     "zh": "圣诞节，投资人们又赚翻了"
+    },
+    {
+     "title": "盖世小鸡 × 《人中之龙》联名款 G7 Pro 手柄国行上市，549 元",
+     "link": "https://www.ithome.com/1/047/301.htm",
+     "pubDate": "Fri, 25 Dec 2026 02:02:52 GMT",
+     "summary": "IT之家 12 月 25 日消息，盖世小鸡 (GameSir) 与世嘉经典游戏 IP《人中之龙》（如龙）合作推出的联名款 G7 Pro 手柄现已在国行渠道上市， 标价为 549 元 。 这款 XBOX 授权控制器主体采用经典银红配色，装饰以“堂岛之龙”图案，ABXY 字符刻印也与游戏日本黑道主题相契合；充电底座则反以红色为主并配有银色的东城会徽记。 盖世小鸡 G7 Pro 手柄支持三模连接，搭载定制隧道磁阻 (TMR) 传感器摇杆，扳机可在霍尔效应传感器 / 微动 2 种模式间切换，搭载光学微动 ABXY、微动 D-Pad、轻触开关肩键，额外提供微动小肩键和轻触开关背键，集成两对震动马达。 其",
+     "source": "IT之家",
+     "zh": "盖世小鸡 × 《人中之龙》联名款 G7 Pro 手柄国行上市，549 元"
+    },
+    {
+     "title": "2026 年国内十大科技新闻揭晓：华为“韬定律”、两位中国数学家获菲尔兹奖等入选",
+     "link": "https://www.ithome.com/1/047/300.htm",
+     "pubDate": "Fri, 25 Dec 2026 02:00:26 GMT",
+     "summary": "IT之家 12 月 25 日消息，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国内、国际十大科技新闻，于昨天（24 日）正式揭晓。 据IT之家了解， 入选的 2026 年国内十大科技新闻分别是： 加强基础研究座谈会召开 可扩展量子中继基本模块成功构建 全球首款侵入式脑机接口医疗器械获批上市 多年生水稻“基因开关”找到 “韬定律”引发广泛关注 我国运载火箭回收实现海陆“双突破” 两位中国数学家获菲尔兹奖 我国科学家证实胶球存在 钍-229 核光钟研制成功 中国空间站造出已知最冷物质 加强基础研究座谈会召开 4 月 30 日，加强基础研究座谈会召开。这次会议对加强基础研究、推",
+     "source": "IT之家",
+     "zh": "2026 年国内十大科技新闻揭晓：华为“韬定律”、两位中国数学家获菲尔兹奖等入选"
+    },
+    {
+     "title": "别再说你水果自由了，99%的人都不达标",
+     "link": "https://www.huxiu.com/article/4916243.html?f=rss",
+     "pubDate": "Fri, 25 Dec 2026 10:00:00 +0800",
+     "summary": "本文由虎嗅旗下健康与抗衰公众号&ldquo;九叶刀研究&rdquo;首发，全文约2200字。封面图来自Pixabay。 回想一下，你上次吃水果是什么时候？想不起来？这就对了，研究显示，99%的人都没吃够水果。 全球吃水果达标率＜1% 今年12月15日，全球疾病、伤害和风险因素负担研究 （GBD） 项目在《柳叶刀&middot;公共健康》 （The Lancent Public Health） 发表研究指出，1998-2023年，全球人有10类食物摄入不足，按严重程度从高到低分别为： 水果、蔬菜、全谷物、坚果/种子、豆类、膳食纤维、海鲜Omega‑3、Omega‑6多不饱和脂肪酸、牛奶和钙。 [",
+     "source": "虎嗅",
+     "zh": "别再说你水果自由了，99%的人都不达标"
+    },
+    {
+     "title": "两名主播用语音指令让 OpenAI 旗下 Skydive 代打《堡垒之夜》，Epic 紧急发布公告封杀此类行为",
+     "link": "https://www.ithome.com/1/047/299.htm",
+     "pubDate": "Fri, 25 Dec 2026 01:58:47 GMT",
+     "summary": "IT之家 12 月 25 日消息，《堡垒之夜》开发商 Epic Games 在 X 平台发布声明，警告“玩家不得使用 AI 在公开岛屿中与其他玩家对战，否则相关账号可能面临封禁”，不过相应公告引起了一定争议。 回顾前情，OpenAI 于 12 月 14 推出了 Skydive 功能，该功能可以监控用户屏幕，并根据语音指令自动操作键盘和鼠标。 因此有主播 Lacy 和 StableRonaldo 很快想到在游戏中测试这项功能，尝试实现仅通过语音指令操控角色进行游戏 。 于是，这两名主播分别使用 Skydive 控制游戏角色，在《堡垒之夜》创意模式中展开对战，最终 StableRonaldo 以 ",
+     "source": "IT之家",
+     "zh": "两名主播用语音指令让 OpenAI 旗下 Skydive 代打《堡垒之夜》，Epic 紧急发布公告封杀此类行为"
+    },
+    {
+     "title": "让 AI 干活可以躺平？25 岁女 CEO 揭秘：每周多加班 10 小时",
+     "link": "https://www.ithome.com/1/047/298.htm",
+     "pubDate": "Fri, 25 Dec 2026 01:51:30 GMT",
+     "summary": "IT之家 12 月 25 日消息，科技媒体 Business Insider 昨日（12 月 24 日）发布博文，以 25 岁女 CEO 阿姆丽塔 · 巴辛（Amrita Bhasin）为视角， 指出 AI 智能体虽能提升团队效率，但反而拉长工作时间，让其更难真正从工作中抽身。 巴辛是库存管理软件公司 Sotira 的联合创始人兼首席执行官，现年 25 岁，公司主要为制造商、零售商和品牌商提供过剩库存管理软件，目前只有 4 名开发人员。 巴辛表示在其小团队中，AI 智能体已深度参与日常运营，覆盖销售流程、设计、客户演示、演示文稿和网站建设等工作。她本人一次最多同时管理 5 到 8 个智能体，职",
+     "source": "IT之家",
+     "zh": "让 AI 干活可以躺平？25 岁女 CEO 揭秘：每周多加班 10 小时"
+    },
+    {
      "title": "哥伦比亚物流时效拖垮投放，CPA从8美元涨到23美元怎么办？",
      "link": "https://www.baijing.cn/question/639650",
      "pubDate": "Fri, 25 Dec 2026 01:50:57 +0000",
@@ -1698,44 +1738,44 @@ window.INDUSTRY_DATA = {
      "zh": "哥伦比亚物流时效拖垮投放，CPA从8美元涨到23美元怎么办？"
     },
     {
+     "title": "直接跑通 CUDA编译器！5大难题盲测国产Agent对标Anthropic真实工作能力，结果出乎意料",
+     "link": "https://www.tmtpost.com/8248947.html",
+     "pubDate": "Fri, 25 Dec 2026 09:49:22 +0800",
+     "summary": "一场 AI 生产力实测以及背后的思考。",
+     "source": "钛媒体",
+     "zh": "直接跑通 CUDA编译器！5大难题盲测国产Agent对标Anthropic真实工作能力，结果出乎意料"
+    },
+    {
+     "title": "IT之家 Windows 版 9.0 重磅上架：WinUI 重构、全功能、Win11/10 专属优化！",
+     "link": "https://www.ithome.com/1/047/297.htm",
+     "pubDate": "Fri, 25 Dec 2026 01:47:36 GMT",
+     "summary": "距离IT之家 UWP 客户端上一次大版本 7.0 更新，已经过去整整五年。今日，IT之家 Windows 客户端终于以全新面貌 ——9.0 全新 WinUI 重构版，再次和大家见面了，喜欢在电脑上刷IT之家的小伙伴们，快 去商店下载 吧。 抱歉，着实让大家久等了。在此也感谢所有参与内测、公测的家友 —— 大魔导和他的伙伴们 3 个月、1034 次提交，加上大家一条条宝贵的建议和反馈，才有了今天的IT之家 9.0！ 9.0，全新在哪里？ 向安卓 / iOS / 鸿蒙端看齐 这次更新是IT之家客户端全量功能的一次性补全：资讯浏览、朗读播报、评论互动、圈子、好物、发现、搜索、收藏、浏览历史、消息推送",
+     "source": "IT之家",
+     "zh": "IT之家 Windows 版 9.0 重磅上架：WinUI 重构、全功能、Win11/10 专属优化！"
+    },
+    {
      "title": "为诈骗集团服务了九年，这家公司如今成了AI巨头的数据合作伙伴",
      "link": "https://www.huxiu.com/article/4916550.html?f=rss",
      "pubDate": "Fri, 25 Dec 2026 09:47:34 +0800",
-     "summary": "本文来自微信公众号： 动察Beating ，作者：Sleepy 今年8月，Google在一场破产拍卖会上，以一千万美元的价格，竞得了美国精神航空员工留下的工作记录，准备用来训练AI。 在随后对AI巨头数据供应商的调查中，我们发现，其中一家公司曾经参与了长达九年的大规模诈骗活动。 事情的起因，是我们在查阅这场拍卖会另一位竞买人Mercor的收购协议草案时，注意到了清单上的交易记录。 后来，精神航空与Google约定，把乘客交易、退款、机上购物和Wi-Fi销售等数据库排除在交易之外。 不过，Google的另一项生意，长年需要借助人们在现实世界里的消费记录，来估算一则广告究竟给商家带来了多少收入。 ",
+     "summary": "本文来自微信公众号： 动察Beating ，作者：Sleepy，题图来自：AI生成 今年8月，Google在一场破产拍卖会上，以一千万美元的价格，竞得了美国精神航空员工留下的工作记录，准备用来训练AI。 在随后对AI巨头数据供应商的调查中，我们发现，其中一家公司曾经参与了长达九年的大规模诈骗活动。 事情的起因，是我们在查阅这场拍卖会另一位竞买人Mercor的收购协议草案时，注意到了清单上的交易记录。 后来，精神航空与Google约定，把乘客交易、退款、机上购物和Wi-Fi销售等数据库排除在交易之外。 不过，Google的另一项生意，长年需要借助人们在现实世界里的消费记录，来估算一则广告究竟给商",
      "source": "虎嗅",
      "zh": "为诈骗集团服务了九年，这家公司如今成了AI巨头的数据合作伙伴"
     },
     {
-     "title": "曝智驾方案供应商元戎启行持续缩减人员，深圳总部约 50 人受影响",
-     "link": "https://www.ithome.com/1/047/292.htm",
-     "pubDate": "Fri, 25 Dec 2026 01:39:05 GMT",
-     "summary": "IT之家 12 月 25 日消息，据界面新闻今日报道，第三方智驾供应商元戎启行近期进行了多轮人员调整。 报道称，如果将外包人员计算在内，此次调整涉及的人员减少规模约为 400 人 。两名知情人士确认，元戎启行深圳总部约有 50 名员工 受到影响。 多名元戎启行在职及离职员工称，相关调整至少从今年 10 月开始，12 月中旬后明显加速，涉及路测、安全员、软件测试和功能逻辑开发等岗位，波及深圳元戎启行科技有限公司及其子公司。其中，测试相关岗位受到的影响较大。 不同员工获得的离职补偿也有所差异。报道援引离职员工消息称，有人获得了“ N+1 ”补偿，此前元戎启行全资子公司深圳市云舟致远科技有限公司部分",
+     "title": "位于吉林松原，比亚迪第 3000 座闪充高速站官宣明天落成",
+     "link": "https://www.ithome.com/1/047/296.htm",
+     "pubDate": "Fri, 25 Dec 2026 01:46:57 GMT",
+     "summary": "IT之家 12 月 25 日消息，@比亚迪 官微今天（25 日）上午宣布，“闪充中国”战略迎来又一重大里程碑：比亚迪第 3000 座闪充高速站落成仪式将于 12 月 26 日在吉林省松原市查干湖服务区举行。 就在本月早些时候，比亚迪漠河闪充站 —— 中国最北的闪充站 正式投入运营 。同时，比亚迪闪充冬季极寒测试也在漠河站进行，参与测试的车型均实现 12 分钟充饱。 据IT之家了解，比亚迪闪充技术于 2026 年 3 月 5 日发布，配套单枪峰值功率 1500kW 的闪充桩，配合第二代刀片电池，常温下电量从 10% 充至 97% 用时 9 分钟，零下 30℃ 环境下从 20% 充至 97% 约需",
      "source": "IT之家",
-     "zh": "曝智驾方案供应商元戎启行持续缩减人员，深圳总部约 50 人受影响"
+     "zh": "位于吉林松原，比亚迪第 3000 座闪充高速站官宣明天落成"
     },
     {
-     "title": "总市值 8 个月上涨 33%！AI 药物研发带火超百家生命科技企业",
-     "link": "https://www.ithome.com/1/047/289.htm",
-     "pubDate": "Fri, 25 Dec 2026 01:35:05 GMT",
-     "summary": "IT之家 12 月 25 日消息，AI 药物研发热潮正在为生命科学设备行业带来新的增长预期。当地时间 23 日，英国《金融时报》公布的分析称，2026 年，全球 115 家生命科学技术企业的 总市值大幅增加 ，投资者押注基因测序设备和实验室耗材制造商将成为 AI 药物研发产业链中的基础设施供应商 。 从 4 月初到 12 月中旬，这 115 家企业的 总市值上涨了 33% ，远高于同期 MSCI 全球医疗保健指数 16% 的涨幅。据估算，这一轮上涨为相关企业增加了近 2700 亿美元的市值。 市场热情的升温，与 AI 企业和制药公司高管接连谈及新技术在药物研发领域的潜力有关。今年 3 月，Op",
-     "source": "IT之家",
-     "zh": "总市值 8 个月上涨 33%！AI 药物研发带火超百家生命科技企业"
-    },
-    {
-     "title": "V社为 Steam 客户端推出更新，修复特定场合下“创意工坊模组显示为 0 字节并反复重新下载”问题",
-     "link": "https://www.ithome.com/1/047/287.htm",
-     "pubDate": "Fri, 25 Dec 2026 01:34:43 GMT",
-     "summary": "IT之家 12 月 25 日消息，Valve 发布新闻稿，宣布为 Steam 客户端推出正式版更新，修复了创意工坊识别异常、启动页加载失败、Windows 老游戏覆盖层以及 Linux 平台 Flatpak 兼容等多项问题。 通用更新 修复当客户端 appcache/ appinfo.vdf 文件为空时，Steam 创意工坊模组显示为 0 字节、被重新下载或无法被游戏识别的问题。官方指出该问题多由部分第三方工具不当占用或重建该缓存文件引发。 修复当启动位置（Start Up Location）未设置为 \" 库 \" 时，客户端首次加载页面失败的问题。 Windows 修复部分老旧游戏的游戏内覆盖",
-     "source": "IT之家",
-     "zh": "V社为 Steam 客户端推出更新，修复特定场合下“创意工坊模组显示为 0 字节并反复重新下载”问题"
-    },
-    {
-     "title": "超 200 万散户已入局：券商狂推 AI 炒股，专家泼冷水称高频不等于高收益",
-     "link": "https://www.ithome.com/1/047/285.htm",
-     "pubDate": "Fri, 25 Dec 2026 01:33:43 GMT",
-     "summary": "IT之家 12 月 25 日消息，彭博社昨日（12 月 24 日）发布博文，报道称券商纷纷推出 AI 交易机器人，散户交易热度随之升温。这些工具拉高了散户的交易频率， 券商因此获益，但专家泼冷水称高频不等于高收益。 IT之家援引博文介绍，彭博社统计 Robinhood、SoFi、Webull 和 eToro 四家主流券商数据后， 指出今年已吸引逾 200 万名客户使用。 虽然使用 AI 炒股的股民在四家券商客户总数中的占比仅为 6%，但交易频率却明显更高。 Webull 称，客户首次使用其 Vega AI 机器人后，下单量增加 40% 以上。eToro 称，AI 用户的交易频率是非 AI 用户",
-     "source": "IT之家",
-     "zh": "超 200 万散户已入局：券商狂推 AI 炒股，专家泼冷水称高频不等于高收益"
+     "title": "这位分析师将Bloom Energy视为他在2027年的“唯一最佳投资标的”",
+     "link": "https://www.tmtpost.com/8252747.html",
+     "pubDate": "Fri, 25 Dec 2026 09:36:41 +0800",
+     "summary": "Bloom Energy 的股价目前低于其创历史纪录的收盘高点，而 Jordan Klein 将其视为明年“唯一最佳的做多标的”。",
+     "source": "钛媒体",
+     "zh": "这位分析师将Bloom Energy视为他在2027年的“唯一最佳投资标的”"
     },
     {
      "title": "上海刚罚完网约车平台5000万，反手就收编了高德？",
@@ -1752,22 +1792,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 界面新闻 ，作者：王臻 第三方智驾供应商元戎启行近期进行了多轮人员调整。 界面新闻从两名独立信源处获悉，如果将外包人员计算在内，此次调整涉及的人员减少规模约为400人。另据两名知情人士向界面新闻确认，元戎启行深圳总部约有50名员工受到影响。 多名元戎启行在职及离职员工称，相关调整至少从今年10月开始，12月中旬后明显加速，涉及路测、安全员、软件测试和功能逻辑开发等岗位，波及深圳元戎启行科技有限公司及其子公司。其中，测试相关岗位受到的影响较大。 一位离职的员工告诉界面新闻，截至其离职当天，所在的20多人小组已有7人离开。另一个70多人的团队中，约有20人离开。 “从12月1",
      "source": "虎嗅",
      "zh": "元戎启行持续缩减人员，深圳总部约50人受到影响"
-    },
-    {
-     "title": "全新 Pro Max 来了，vivo“耐用科技旗舰”官宣",
-     "link": "https://www.ithome.com/1/047/278.htm",
-     "pubDate": "Fri, 25 Dec 2026 01:30:36 GMT",
-     "summary": "IT之家 12 月 25 日消息，vivo 今日发布三张海报，预告了一款“ 耐用科技旗舰 ”，“全新 Pro Max，来了”。 vivo 官方没有公布新机的完整型号，IT之家小伙伴可以猜测一下。vivo 手机三大系列中，主打耐用的预计属于 Y 系列，目前最新型号为 Y600 系列。 博主 @数码闲聊站 曾在 12 月 23 日发布一条爆料信息， 一款万级大电池新机主打抗摔耐用 ，屏幕不仅上了微晶玻璃，甚至给了同档唯一金属中框，暂定 1 月发布，“可以预订同档最强外围配置”。",
-     "source": "IT之家",
-     "zh": "全新 Pro Max 来了，vivo“耐用科技旗舰”官宣"
-    },
-    {
-     "title": "Steam 喜加一：肉鸽射击游戏《CyberArena》转付费前免费领",
-     "link": "https://www.ithome.com/1/047/277.htm",
-     "pubDate": "Fri, 25 Dec 2026 01:30:29 GMT",
-     "summary": "IT之家 12 月 25 日消息，俄罗斯独立开发者 Demid Aleksandrovich 宣布旗下肉鸽射击游戏《CyberArena》将于 2026 年 12 月 29 日起转为付费游戏，转为付费前免费领取游戏的玩家，可以永久保留完整版本，后续更新也无需额外付费。IT之家附游戏商品页（ https://store.steampowered.com/app/3751810/CyberArena/ ）。 据介绍，《CyberArena》支持简体中文界面，玩法参考了《吸血鬼幸存者》和《迈阿密热线》，采用俯视角竞技场射击设计，并融入了 Roguelike 随机强化机制。 在游戏中，玩家需要操控战斗",
-     "source": "IT之家",
-     "zh": "Steam 喜加一：肉鸽射击游戏《CyberArena》转付费前免费领"
     },
     {
      "title": "英国独立站拒付率2.1%，CPA还被拉高，处理流程该先动哪一环？",
@@ -1794,28 +1818,20 @@ window.INDUSTRY_DATA = {
      "zh": "做TOB别太相信客户的痛点"
     },
     {
-     "title": "台积电70%营收来自这6家美企",
-     "link": "https://www.huxiu.com/article/4916818.html?f=rss",
-     "pubDate": "Fri, 25 Dec 2026 09:14:47 +0800",
-     "summary": "本文来自微信公众号： 芯智讯 ，编辑：芯智讯-浪客剑，作者：芯智讯-浪客剑，原文标题：《台积电70%营收来自这6家美企！》 12月24日消息，根据摩根大通近日公布的《AI Tracker》报告，受益于全球人工智能（AI）算力需求的持续爆发，英伟达预计将在2026年超越苹果，成为台积电最大客户，贡献其全年约22%的营收。与此同时，台积电前七大客户的营收贡献预计将达到77%，其中六家美国企业合计占比高达70%。 这一变化不仅反映出AI芯片需求正在重塑台积电的客户结构，也凸显了美国科技产业与台积电之间日益紧密的相互依赖关系。这或许也解释了台积电为什么持续加码在美国扩产。 英伟达超越苹果，前三大客户贡",
-     "source": "虎嗅",
-     "zh": "台积电70%营收来自这6家美企"
-    },
-    {
-     "title": "想追AI风口，中国床垫大王却被债务困住",
-     "link": "https://www.huxiu.com/article/4916816.html?f=rss",
-     "pubDate": "Fri, 25 Dec 2026 09:12:58 +0800",
-     "summary": "本文来自微信公众号： 商业评论零售现场 ，作者：响马 AI热潮席卷全球，床垫龙头纷纷布局，但坏消息也不断传出。 在国外，今年6月，最早提出智能床垫概念、高端款卖到上万美元的“床垫界特斯拉”——Sleep Number申请破产；12月，美国拥有67年历史的床垫制造商Pleasant Mattress也申请破产保护，计划通过重组业务应对经营压力。 而在国内，作为公认的床垫大王，喜临门也处于“至暗时刻”。 最近的消息是，喜临门控股股东重整获得法院受理。准确地说，12月8日，ST喜临门公告，公司控股股东浙江华易智能制造有限公司及其一致行动人华瀚投资的重整申请，已获绍兴市越城区人民法院裁定正式受理。 此",
-     "source": "虎嗅",
-     "zh": "想追AI风口，中国床垫大王却被债务困住"
-    },
-    {
      "title": "独家｜算力中心试着绕开电网配绿电，离网试验的方案与订单首次披露",
      "link": "https://www.tmtpost.com/8251111.html",
      "pubDate": "Fri, 25 Dec 2026 09:10:00 +0800",
      "summary": "不断电的绿电。",
      "source": "钛媒体",
      "zh": "独家｜算力中心试着绕开电网配绿电，离网试验的方案与订单首次披露"
+    },
+    {
+     "title": "Meta's Legal Exposure for Spammy Ads Isn't Going Away Quickly",
+     "link": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+     "pubDate": "Fri, 25 Dec 2026 01:04:56 +0000",
+     "summary": "Article URL: https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm Comments URL: https://news.ycombinator.com/item?id=51044928 Points: 6 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Meta's Legal Exposure for Spammy Ads Isn't Going Away Quickly"
     },
     {
      "title": "北美旺季备货，海外仓压货和回款周期怎么平衡？",
@@ -1853,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Ombrine – a web browser written from scratch in Go",
      "link": "https://github.com/ombrine/ombrine",
      "pubDate": "Thu, 24 Dec 2026 22:37:23 +0000",
-     "summary": "Article URL: https://github.com/ombrine/ombrine Comments URL: https://news.ycombinator.com/item?id=51043687 Points: 51 # Comments: 36",
+     "summary": "Article URL: https://github.com/ombrine/ombrine Comments URL: https://news.ycombinator.com/item?id=51043687 Points: 54 # Comments: 40",
      "source": "Hacker News",
      "zh": "Ombrine – a web browser written from scratch in Go"
     },
@@ -1869,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
      "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
      "pubDate": "Thu, 24 Dec 2026 21:58:46 +0000",
-     "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 154 # Comments: 45",
+     "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 159 # Comments: 45",
      "source": "Hacker News",
      "zh": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation"
     },
@@ -1877,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "A full 0-click AirDrop chain from a TLS bug",
      "link": "https://calif.io/research/airdrop",
      "pubDate": "Thu, 24 Dec 2026 21:42:31 +0000",
-     "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 131 # Comments: 32",
+     "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 136 # Comments: 36",
      "source": "Hacker News",
      "zh": "A full 0-click AirDrop chain from a TLS bug"
     },
@@ -1885,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "Roc is sans-io",
      "link": "https://arjunbajaj.com/roc-is-sans-io/",
      "pubDate": "Thu, 24 Dec 2026 20:40:16 +0000",
-     "summary": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 89 # Comments: 14",
+     "summary": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 93 # Comments: 15",
      "source": "Hacker News",
      "zh": "Roc is sans-io"
     },
@@ -1904,30 +1920,6 @@ window.INDUSTRY_DATA = {
      "summary": "Benjamin Oreskes / New York Times : Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US &nbsp; &mdash;&nbsp; The law is one of the strictest in the country regulating the construction of data ",
      "source": "Techmeme",
      "zh": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes/New York Times)"
-    },
-    {
-     "title": "Backdoor in upstream anacron since Dec 2025",
-     "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-     "pubDate": "Thu, 24 Dec 2026 19:48:05 +0000",
-     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 305 # Comments: 73",
-     "source": "Hacker News",
-     "zh": "Backdoor in upstream anacron since Dec 2025"
-    },
-    {
-     "title": "The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via \"Cyber Effects as a Service\" (Dustin Volz/New York Times)",
-     "link": "https://www.techmeme.com/261224/p22#a261224p22",
-     "pubDate": "Thu, 24 Dec 2026 14:25:01 -0500",
-     "summary": "Dustin Volz / New York Times : The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via &ldquo;Cyber Effects as a Service&rdquo; &nbsp; &mdash;&nbsp; A new Pentagon strategy aims to more aggressively leverage digital weapons in war",
-     "source": "Techmeme",
-     "zh": "The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via \"Cyber Effects as a Service\" (Dustin Volz/New York Times)"
-    },
-    {
-     "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-     "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-     "pubDate": "Thu, 24 Dec 2026 18:44:38 +0000",
-     "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-     "source": "Ars Technica",
-     "zh": "Celebrate nature's wild and wacky creatures with Animal Oddballs"
     }
    ]
   },
@@ -2186,52 +2178,52 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "领益智造、长光辰芯等在长春成立创投合伙企业",
-     "link": "https://finance.eastmoney.com/news/11219,202612253964190354.html",
-     "pubDate": "Fri, 25 Dec 2026 09:50:07 +0800",
-     "summary": "企查查APP显示，近日，长光二期（长春）创业投资合伙企业（有限合伙）成立，经营范围包含：创业投资（限投资未上市企业）。企查查股权穿透显示，该企业由 领益智造 、 长光辰芯 等共同出资。 （文章来源：人民财讯）",
+     "title": "暖冬冲击服装市场 北面羽绒服在日本卖不动 过去三年下降了36% 英国零售商10月就开始打折促销",
+     "link": "https://finance.eastmoney.com/news/11158,202612253964193452.html",
+     "pubDate": "Fri, 25 Dec 2026 09:55:22 +0800",
+     "summary": "据韩国《朝鲜日报》24日消息，由于厄尔尼诺现象和全球变暖导致异常温暖的天气持续，美国、欧洲和日本主要服装公司正面临冬季服装销售疲软的困境。 据报道，以厚羽绒服闻名的户外运动品牌北面(The North Face)在日本羽绒服销量 过去三年下降了36% 。在法国，9月份厚款女装(如外套)销量同比下降了45%，短裤销量则增长了24%。由于气候温暖，冬季服装积压严重，英国零售商 从10月下旬就开始打折销售 。 近日，美国、欧洲和日本的服装公司均表示，高温是导致今年秋季业绩不佳的原因之一。据欧盟气候监测机构Copernicus称，今年9月至11月的 全球平均气温创 历史新高 。美国经历132年来最热秋",
      "source": "东方财富股票",
-     "zh": "领益智造、长光辰芯等在长春成立创投合伙企业"
+     "zh": "暖冬冲击服装市场 北面羽绒服在日本卖不动 过去三年下降了36% 英国零售商10月就开始打折促销"
     },
     {
-     "title": "人形机器人概念探底回升 联域股份5天3板",
-     "link": "https://finance.eastmoney.com/news/11440,202612253964189777.html",
-     "pubDate": "Fri, 25 Dec 2026 09:48:46 +0800",
-     "summary": "早盘人形 机器人 概念探底回升， 联域股份 5天3板，此前 秦川机床 2连板， 恒而达 涨超10%， 欧科亿 、 维宏股份 、 恒锋工具 、 北特科技 跟涨。消息面上，据媒体从多家 机器人 公司获悉，近半年来，由于人形 机器人 和AI需求快速增长，带动整个上游需求增加，包括 谐波 减速器 在内的自动化供应链的货期和价格都较为紧张， 谐波 减速器 已涨价。",
+     "title": "钢铁板块短线走低，重庆钢铁跌超6%",
+     "link": "https://finance.eastmoney.com/news/11215,202612253964193532.html",
+     "pubDate": "Fri, 25 Dec 2026 09:54:33 +0800",
+     "summary": "每经AI快讯，12月25日， 钢铁 板块短线走低， 重庆钢铁 跌超6%， 山东钢铁 、 酒钢宏兴 、 杭钢股份 、 安阳钢铁 等跟跌。 （文章来源：每日经济新闻）",
      "source": "东方财富股票",
-     "zh": "人形机器人概念探底回升 联域股份5天3板"
+     "zh": "钢铁板块短线走低，重庆钢铁跌超6%"
     },
     {
-     "title": "证券板块盘中迅速拉升 中银证券涨停 长江证券涨逾4%",
-     "link": "https://finance.eastmoney.com/news/1345,202612253964189668.html",
-     "pubDate": "Fri, 25 Dec 2026 09:47:56 +0800",
-     "summary": "证券板块盘中迅速拉升， 中银证券 涨停、 长江证券 涨逾4%、 湘财股份 涨逾3.6%。",
+     "title": "国家药监局批准2款中药创新药上市",
+     "link": "https://finance.eastmoney.com/news/1355,202612253964192947.html",
+     "pubDate": "Fri, 25 Dec 2026 09:54:13 +0800",
+     "summary": "近日，国家药品监督管理局批准江苏 康缘药业 股份有限公司申报的中药1.1类中药 创新药 六味苷糖片、苏辛鼻通颗粒上市。 六味苷糖片具有滋补肾阴、填补肾精的功效，用于更年期 综合 征中医 辩证 属肾阴虚证，症见潮热汗出、眩晕、骨关节肌肉痛、口干欲饮，舌红少苔、脉象细数。该药品的上市为更年期 综合 征（肾阴虚证）患者提供一种新的治疗选择。 苏辛鼻通颗粒具有疏风宣肺，通利鼻窍的功效，用于持续性变应性鼻炎未合并季节性过敏原属风邪犯肺证者，症见鼻痒、喷嚏、流清涕、鼻塞、眼痒、咽痒、恶风，舌质淡，苔薄白，脉浮。该药品的上市为持续性变应性鼻炎未合并季节性过敏原属风邪犯肺证者提供一种新的治疗选择。 （文章来源",
      "source": "东方财富股票",
-     "zh": "证券板块盘中迅速拉升 中银证券涨停 长江证券涨逾4%"
+     "zh": "国家药监局批准2款中药创新药上市"
     },
     {
-     "title": "大金融板块短线拉升 中银证券逼近涨停",
-     "link": "https://finance.eastmoney.com/news/11440,202612253964187927.html",
-     "pubDate": "Fri, 25 Dec 2026 09:46:22 +0800",
-     "summary": "大金融板块短线拉升， 中银证券 逼近涨停， 瑞达期货 涨超6%， 长江证券 、 湘财股份 、 中金公司 、 中国太保 、 中国人保 跟涨。消息面上，财政部发布2026年1-11月财政收支情况，1-11月，印花税收入4907亿元，同比增长21.3%。其中，证券交易印花税收入2675亿元，同比增长44.2%。",
+     "title": "京东方、凌云光等成立科技公司，含集成电路芯片业务",
+     "link": "https://finance.eastmoney.com/news/11134,202612253964192518.html",
+     "pubDate": "Fri, 25 Dec 2026 09:54:07 +0800",
+     "summary": "企查查APP显示，近日，北京聚晟达科技有限公司成立，经营范围包含：集成电路设计； 集成电路制造 ；集成电路销售；集成电路芯片及产品销售等。企查查股权穿透显示，该公司由 京东方A 全资子公司北京 京东 方聚晟科技有限公司、 凌云光 、北京 电子 量检测装备有限责任公司共同持股。 （文章来源：人民财讯）",
      "source": "东方财富股票",
-     "zh": "大金融板块短线拉升 中银证券逼近涨停"
+     "zh": "京东方、凌云光等成立科技公司，含集成电路芯片业务"
     },
     {
-     "title": "关税休战延长至2027年7月10日，南方基金旗下恒生科技ETF南方(520570)昨日低开翻红",
-     "link": "https://stock.eastmoney.com/news/11622,202612253964189587.html",
-     "pubDate": "Fri, 25 Dec 2026 09:46:12 +0800",
-     "summary": "截至12月24日收盘，恒生科技指数报3621.78点，涨0.81%。 恒生科技ETF 南方（520570）报0.572元，涨0.53%。 恒科低开后翻红，港股大模型和部分硬件股走强，头部互联网平台涨跌互现。关税休战延长至2027年7月10日，短期贸易摩擦担忧有所缓和。 先进芯片出口管制法案仍待美方决定，港股云服务商的算力采购和部署节奏仍取决于后续政策。 某国内 机器人 厂商已将双臂人形 机器人 部署在 汽车零部件 工厂，执行多项上下料作业。对港股产业链而言，后续可关注这类应用能否从单一工厂扩展至更多产线，带动精密传动、 传感器 和 机器视觉 环节的批量订单。 相关产品包括 恒生科技ETF 南方",
+     "title": "日本财务大臣片山皋月：2027财年的预算兼顾了经济增长支出与财政可持续性",
+     "link": "https://finance.eastmoney.com/news/1351,202612253964193243.html",
+     "pubDate": "Fri, 25 Dec 2026 09:53:21 +0800",
+     "summary": "日本财务大臣片山皋月：2027财年的预算兼顾了经济增长支出与财政可持续性。 （文章来源：金十数据快讯）",
      "source": "东方财富股票",
-     "zh": "关税休战延长至2027年7月10日，南方基金旗下恒生科技ETF南方(520570)昨日低开翻红"
+     "zh": "日本财务大臣片山皋月：2027财年的预算兼顾了经济增长支出与财政可持续性"
     },
     {
-     "title": "润泽科技、富泽人寿保险等成立红土星舰二号私募基金",
-     "link": "https://finance.eastmoney.com/news/11065,202612253964188050.html",
-     "pubDate": "Fri, 25 Dec 2026 09:46:07 +0800",
-     "summary": "企查查APP显示，近日，深圳市红土星舰二号私募股权投资基金合伙企业（有限合伙）成立，经营范围包含：以私募基金从事股权投资、投资管理、 资产管理 等活动。企查查股权穿透显示，该企业由富泽人寿保险股份有限公司、 润泽科技 、信达（中国）投资有限公司全资子公司华建 国际实业 （深圳）有限公司等共同出资。 （文章来源：人民财讯）",
+     "title": "特斯拉Optimus人形机器人产线建设提速，机器人ETF天弘（159770）标的指数盘中跌0.35%，申购达300万份为深市同标的第一",
+     "link": "https://stock.eastmoney.com/news/11622,202612253964191754.html",
+     "pubDate": "Fri, 25 Dec 2026 09:52:30 +0800",
+     "summary": "盘面上，两市震荡走高， 机器人 概念下跌。相关ETF方面， 机器人 ETF天弘（159770）标的指数盘中跌0.35%，申购额达300万份，为深市同标的第一；成交额达3025.46万元；换手率达0.55%。成分股中， 丰立智能 、 巨轮智能 、 亿嘉和 等多股跟跌。 截至2026年12月24日，该基金最新规模为55.79亿元，为深市同标的第一。 机器人 ETF天弘（159770）紧密跟踪 机器人 指数，其行业配置主要包括 自动化设备 （40.78%）、 家电零部件Ⅱ （9.04%）、 汽车零部件 （8.99%）等，前五大成分股为 汇川技术 、 三花智控 、 科大讯飞 、 恒立液压 、 拓普集团",
      "source": "东方财富股票",
-     "zh": "润泽科技、富泽人寿保险等成立红土星舰二号私募基金"
+     "zh": "特斯拉Optimus人形机器人产线建设提速，机器人ETF天弘（159770）标的指数盘中跌0.35%，申购达300万份为深市同标的第一"
     },
     {
      "title": "中一签赚超11万元 A股再现“大肉签”",
@@ -2258,22 +2250,6 @@ window.INDUSTRY_DATA = {
      "zh": "脑机接口迎来“iPhone时刻”？面向渐冻症 Neuralink完成首例关键性研究手术"
     },
     {
-     "title": "“是时候拿出业绩了！”高盛定调2027年为“AI大清算”，硬件狂欢或正步入尾声",
-     "link": "https://wallstreetcn.com/articles/3788872",
-     "pubDate": "Fri, 25 Dec 2026 09:21:02 +0800",
-     "summary": "如果去年圣诞节有人告诉你，2026年跑赢英伟达的办法是买入一家薪资处理公司和一家有线电视公司，你会觉得他在开玩笑。但在高盛顶级TMT专家Peter Callahan周二向客户发送的《2027年TMT展望》报告中表示，这个玩笑确实实现了。“2026年，PayPal、高通、Paychex、康卡斯特、Workday 和 T-Mobile 的股价都跑赢了英伟达。” Callahan 给2027年定的关键词是 “Prove It（证明出来）”，意思是别讲故事了，拿财务数据说话。 他的判断是，2026年结束了AI行情的上一段。从2023年到今年上半年，在美国上市的半导体公司合计增加逾14万亿美元市值， 这",
-     "source": "华尔街见闻",
-     "zh": "“是时候拿出业绩了！”高盛定调2027年为“AI大清算”，硬件狂欢或正步入尾声"
-    },
-    {
-     "title": "知名科技投资人：AI攻击激增，网络安全成2027年顶级投资主题",
-     "link": "https://wallstreetcn.com/articles/3788874",
-     "pubDate": "Fri, 25 Dec 2026 09:20:53 +0800",
-     "summary": "随着人工智能技术大幅降低网络攻击门槛，网络安全板块正引发机构资金的高度关注。知名科技投资人、FirstMark Capital创始合伙人Rick Heitzmann将网络安全列为2027年首要投资主题，旗下机构已在该板块积极布局。他预计，AI驱动的攻击频率上升将持续推动行业需求扩张，并带动板块并购加速。 据CNBC报道，Heitzmann于12月22日（周二）接受该媒体采访时表示，AI技术的扩散正在同步壮大攻击方的力量。 AI不仅会让普通人获益，也会让坏人获益，这将是一场间谍对间谍的博弈，尤其是当你还在用老旧系统的时候。旧有的记录系统将持续遭受攻击，连我们那些较新的公司也看到攻击数量在上升。 ",
-     "source": "华尔街见闻",
-     "zh": "知名科技投资人：AI攻击激增，网络安全成2027年顶级投资主题"
-    },
-    {
      "title": "人民锐评：美国的出口管制 中国的突破阶梯",
      "link": "https://finance.eastmoney.com/news/1345,202612253964163376.html",
      "pubDate": "Fri, 25 Dec 2026 09:20:11 +0800",
@@ -2298,52 +2274,12 @@ window.INDUSTRY_DATA = {
      "zh": "美国经济衰退的“金丝雀”叫了！但这次华尔街执意不信邪"
     },
     {
-     "title": "连续14周高于7%，美国30年期房贷利率回升至7.21%，高利率或延续至明年9月",
-     "link": "https://wallstreetcn.com/articles/3788869",
-     "pubDate": "Fri, 25 Dec 2026 08:50:46 +0800",
-     "summary": "美国30年期固定利率按揭贷款平均利率连续第14周维持在7%以上，购房可负担性压力持续加剧。 12月24日，房地美发布的声明显示， 30年期固定按揭利率由上周的7.15%回升至7.21%，较一年前的6.18%高出逾1个百分点。 高利率与高房价的叠加效应正使成屋销售滑向2008年金融危机以来低点，同时卖家数量大幅反超买家，市场分化进一步加深。 利率与成交：成屋销售创2008年以来新低 在经历了上周的短暂回落后，美国按揭贷款利率再度上行，令本已承压的购房者面临更高融资成本。 从历史对比来看，当前7.21%的平均水平显著高于去年同期的6.18%。叠加居高不下的房价，购房门槛进一步抬升，上月成屋销售已跌",
-     "source": "华尔街见闻",
-     "zh": "连续14周高于7%，美国30年期房贷利率回升至7.21%，高利率或延续至明年9月"
-    },
-    {
-     "title": "产能利用率飙至97%！AI订单挤爆先进制程，传台积电2027年涨价5%–10%",
-     "link": "https://wallstreetcn.com/articles/3788871",
-     "pubDate": "Fri, 25 Dec 2026 08:50:45 +0800",
-     "summary": "台积电先进制程产能利用率已攀升至97%，几乎没有承接新订单的空间。这家全球最大的晶圆代工厂商正凭借其在2nm、3nm和5nm等领先技术上的垄断地位，获得前所未有的定价权，计划2027年第一季度起对先进制程全面提价。 据DigiTimes24日报道，AI加速器和旗舰移动设备客户已预订了台积电2nm和3nm产线至2027年的产能，推动公司整体产能利用率达到97%。 面对供不应求的局面，台积电将在2027年对先进制程涨价5%至10%，而高性能计算订单若超出承诺产能，将在基准涨幅之上面临更高附加费。 这一涨价举措直接影响全球主要芯片设计公司的成本结构。更广泛的台湾晶圆代工行业产能利用率也已超过90%，",
-     "source": "华尔街见闻",
-     "zh": "产能利用率飙至97%！AI订单挤爆先进制程，传台积电2027年涨价5%–10%"
-    },
-    {
      "title": "中东局势风波未平：以色列据称正筹划对伊军事行动 配合美国封锁措施",
      "link": "https://futures.eastmoney.com/news/1512,202612253963969244.html",
      "pubDate": "Fri, 25 Dec 2026 08:46:40 +0800",
      "summary": "当地时间周四，以色列总理加迪·艾森科特在安全内阁会议上表示，以色列正筹备一场军事行动，以配合美国对伊朗的海上封锁。 以色列正筹备军事行动 据央视新闻援引以色列方面消息称，埃森科特在周四会议上向部长们通报了其与美国总统特朗普首次会晤的情况。 报道称，在潜在打击行动前，艾森科特正优先推进伊朗境内目标识别，以及以色列政治与军事领导层之间的协调。 据艾森科特办公室消息，艾森科特就任以来首次访问摩萨德总部时，对高级情报官员表示，尽管以色列在多条战线作战三年并取得重大战果，但尚未实现战争目标。 摩萨德局长罗曼·戈夫曼也与艾森科特、国防部长阿维格多·利伯曼举行了闭门会议。他对总理表示：“我们已经准备好，也希",
      "source": "东方财富资讯",
      "zh": "中东局势风波未平：以色列据称正筹划对伊军事行动 配合美国封锁措施"
-    },
-    {
-     "title": "今日看点｜央行将开展2000亿元1年期MLF操作",
-     "link": "http://www.eeo.com.cn/2026/1225/1139236.shtml",
-     "pubDate": "Fri, 25 Dec 2026 08:38:40 +0800",
-     "summary": "12月24日，中国人民银行发布2026年12月中期借贷便利招标公告称，为保持银行体系流动性充裕，2026年12月25日，将以固定数量、利率招标、多重价位中标方式开展2000亿元MLF操作，期限为1年期。",
-     "source": "经济观察网",
-     "zh": "今日看点｜央行将开展2000亿元1年期MLF操作"
-    },
-    {
-     "title": "美国AI电力2028年或现拐点，早于市场预期的2030年，电源面临砍单风险",
-     "link": "https://wallstreetcn.com/articles/3788867",
-     "pubDate": "Fri, 25 Dec 2026 08:27:52 +0800",
-     "summary": "美国AI电力市场正从绝对紧缺的叙事转向潜在的供需逆转。新增电力供给超过AI数据中心建设需求的拐点预计将在2028年到来，这比市场此前普遍预期的2030年提前了两年。 华泰证券在2026年12月23日发布的最新研究报告中指出，美国AI数据中心的建设节奏正在降速。 新兴云厂商面临严峻的融资瓶颈，同时美国中期选举后，地方政府对数据中心的环境与社区影响审查趋严，直接构成了项目落地的行政阻碍。 这些约束条件正在向供应链传导，引发实质性的市场冲击。 电源设备制造商开始面临订单被取消的风险，并网设备价格持续上涨的市场预期被打破。 AI电力板块的估值逻辑正经历剧烈调整。 投资者对电力设备的偏好已从追求“快速投",
-     "source": "华尔街见闻",
-     "zh": "美国AI电力2028年或现拐点，早于市场预期的2030年，电源面临砍单风险"
-    },
-    {
-     "title": "AI如何影响股票投研策略？",
-     "link": "https://wallstreetcn.com/articles/3788866",
-     "pubDate": "Fri, 25 Dec 2026 08:27:04 +0800",
-     "summary": "AI正在压缩股票市场的信息差和反应时间。对主动投资者而言，优势正在转向更快的筛选、更准的判断、更清晰的交易纪律，以及在必要时拉长周期的耐心。 据国海证券研究所12月22日策略专题报告，AI提高信息处理效率后，业绩、海外市场、主题催化和研报观点进入价格的速度同步加快。业绩利好预告发布后前两个交易日兑现的超额收益占阶段性峰值比重，2024年达到61.2%，2025年和2026年分别为39.4%和41.1%，整体高于2016-2020年水平。 报告显示，海外映射也在提速。费城半导体指数隔夜涨跌幅与申万电子次日开盘跳价的同向概率，2026年截至12月3日升至76.6%，为2010年以来高位。英伟达产业",
-     "source": "华尔街见闻",
-     "zh": "AI如何影响股票投研策略？"
     },
     {
      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
@@ -2424,6 +2360,62 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Saltire appoints Mark Kozlowski as SanStone CEO and chair"
+    },
+    {
+     "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+     "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 21:15:00 GMT",
+     "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+     "source": "MarketWatch",
+     "zh": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
+    },
+    {
+     "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+     "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 21:03:00 GMT",
+     "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+     "source": "MarketWatch",
+     "zh": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’"
+    },
+    {
+     "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
+     "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 21:00:00 GMT",
+     "summary": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
+     "source": "MarketWatch",
+     "zh": "Is the stock market open on Christmas? Will the post office deliver mail?"
+    },
+    {
+     "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+     "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 20:30:00 GMT",
+     "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+     "source": "MarketWatch",
+     "zh": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?"
+    },
+    {
+     "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+     "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+     "pubDate": "Thu, 24 Dec 2026 20:00:00 GMT",
+     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+     "source": "MarketWatch",
+     "zh": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart"
+    },
+    {
+     "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
+     "link": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+     "pubDate": "Thu, 24 Dec 2026 18:13:50 GMT",
+     "summary": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information",
+     "source": "Financial Times",
+     "zh": "KPMG global bosses approve bailout of scandal-hit Australia business"
+    },
+    {
+     "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+     "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+     "pubDate": "Thu, 24 Dec 2026 16:34:28 GMT",
+     "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+     "source": "CNBC",
+     "zh": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann"
     }
    ]
   },

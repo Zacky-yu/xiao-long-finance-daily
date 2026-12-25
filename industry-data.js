@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/26 05:42:06",
+ "generated_at": "2026/12/26 05:51:59",
  "recent_days": 7,
  "industries": [
   {
@@ -1287,7 +1287,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
      "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
+     "zh": "美国宇航局在文件中概述了月球基地到火星的计划；确定月球探索的技术差距"
     },
     {
      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
@@ -1674,6 +1674,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "/visualize (open-source skill to visualize anything)",
+     "link": "https://aaryan1524.github.io/Visualize/",
+     "pubDate": "Fri, 25 Dec 2026 21:11:10 +0000",
+     "summary": "Article URL: https://aaryan1524.github.io/Visualize/ Comments URL: https://news.ycombinator.com/item?id=51053961 Points: 7 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "/visualize (open-source skill to visualize anything)"
+    },
+    {
      "title": "New US chip export controls could delay Xi Jinping&apos;s strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion)",
      "link": "https://www.techmeme.com/261225/p13#a261225p13",
      "pubDate": "Fri, 25 Dec 2026 16:05:01 -0500",
@@ -1685,7 +1693,7 @@ window.INDUSTRY_DATA = {
      "title": "Recreation of the EIM-1 wedding alignment incident",
      "link": "https://heartofthelake.art/",
      "pubDate": "Fri, 25 Dec 2026 20:44:57 +0000",
-     "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 8 # Comments: 4",
      "source": "Hacker News",
      "zh": "Recreation of the EIM-1 wedding alignment incident"
     },
@@ -1693,7 +1701,7 @@ window.INDUSTRY_DATA = {
      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
      "link": "https://github.com/daedlock/hyperbox",
      "pubDate": "Fri, 25 Dec 2026 20:26:59 +0000",
-     "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 9 # Comments: 0",
+     "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 14 # Comments: 2",
      "source": "Hacker News",
      "zh": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
     },
@@ -1701,7 +1709,7 @@ window.INDUSTRY_DATA = {
      "title": "I Built a Ruby Compiler",
      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
      "pubDate": "Fri, 25 Dec 2026 20:05:39 +0000",
-     "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 41 # Comments: 33",
+     "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 43 # Comments: 37",
      "source": "Hacker News",
      "zh": "I Built a Ruby Compiler"
     },
@@ -1709,7 +1717,7 @@ window.INDUSTRY_DATA = {
      "title": "Hy4.1 Flash",
      "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
      "pubDate": "Fri, 25 Dec 2026 19:50:33 +0000",
-     "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 42 # Comments: 5",
+     "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 51 # Comments: 6",
      "source": "Hacker News",
      "zh": "Hy4.1 Flash"
     },
@@ -1717,7 +1725,7 @@ window.INDUSTRY_DATA = {
      "title": "Jev 1.16",
      "link": "https://typesafe.ai/blog/jev-1-16",
      "pubDate": "Fri, 25 Dec 2026 19:15:02 +0000",
-     "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 87 # Comments: 47",
+     "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 93 # Comments: 50",
      "source": "Hacker News",
      "zh": "Jev 1.16"
     },
@@ -1728,14 +1736,6 @@ window.INDUSTRY_DATA = {
      "summary": "Lawrence Abrams / BleepingComputer : Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 &nbsp; &mdash;&nbsp; Google security researchers discovered a backdoor planted a year ago in Debian's An",
      "source": "Techmeme",
      "zh": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)"
-    },
-    {
-     "title": "Why does England have green belts?",
-     "link": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
-     "pubDate": "Fri, 25 Dec 2026 18:49:05 +0000",
-     "summary": "Article URL: https://worksinprogress.co/issue/why-does-england-have-green-belts/ Comments URL: https://news.ycombinator.com/item?id=51052555 Points: 6 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Why does England have green belts?"
     },
     {
      "title": "China&apos;s humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
@@ -2170,6 +2170,14 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "伊朗警告美国：若再袭将摧毁美在中东AI数据中心，军舰是潜在目标",
+     "link": "https://wallstreetcn.com/articles/3788955",
+     "pubDate": "Sat, 26 Dec 2026 05:48:15 +0800",
+     "summary": "伊朗再度向美国发出严厉警告，打击目标涵盖AI基础设施、航空母舰以及能源设施。 据媒体12月25日报道，伊朗伊斯兰革命卫队发言人侯赛因·穆赫比（Hossein Mohebbi）警告， 如果美国再次对伊朗发动军事打击，伊朗将把美国在该地区投资数千亿美元建设的AI基础设施列为打击目标。 穆赫比还将美国航母明确列为打击目标， 宣称“美国航母的时代已经结束”，并警告称，“一艘满载弹药的军舰随时可能爆炸，化为地狱。” 伊朗的威胁还延伸至全球能源供应。穆赫比声称，一旦针对伊朗的空袭重启， 该地区每日2500万桶石油和20亿立方米天然气的生产将完全停止，整个中东的油气生产将陷入长达两至三年的瘫痪。 美国科技企",
+     "source": "华尔街见闻",
+     "zh": "伊朗警告美国：若再袭将摧毁美在中东AI数据中心，军舰是潜在目标"
+    },
+    {
      "title": "以防长要求调查内塔尼亚胡卸任前下令打击伊朗一事",
      "link": "https://finance.eastmoney.com/news/1351,202612263964709144.html",
      "pubDate": "Sat, 26 Dec 2026 05:31:11 +0800",
@@ -2360,14 +2368,6 @@ window.INDUSTRY_DATA = {
      "summary": "第1眼TV-华龙网讯（记者 杨洋）12月25日，重庆江北国际机场发布消息，截至当日，该机场今年旅客吞吐量达到5000万人次，较去年提前6天，同比增速位居西部地区千万级机场前列。 <img src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/4E6622226F4E1050DEE588496C0BB5AF.jpg\" alt=\"重庆江北国际机场年旅客吞吐量突破5000万人次。受访单位供图\" width=\"1023\" height=\"682\" data-title=\"d4bdd57f04d567ae...",
      "source": "经济观察网",
      "zh": "重庆江北国际机场年旅客吞吐量突破5000万人次"
-    },
-    {
-     "title": "得州拟推迟并网审查，亚马逊靠核电直供抢得数据中心用电先机",
-     "link": "https://wallstreetcn.com/articles/3788942",
-     "pubDate": "Fri, 25 Dec 2026 22:52:55 +0800",
-     "summary": "AI数据中心建设热潮持续升温，但电力供应正成为制约算力扩张的重要瓶颈。随着大型数据中心用电需求激增，能否提前锁定稳定电源，正在成为科技巨头争夺AI基础设施优势的关键。 得州的电力接入压力进一步显现。据Wedbush Securities近日发布的报告， 得州电力可靠性委员会（ERCOT）拟将大型数据中心并网研究结果推迟至2027年10月，较原定时间延后约六个月。大批数据中心开发商可能因此需要等待更长时间，才能明确可获得的电网容量。 与之形成对比的是，亚马逊正通过长期购电协议和核电直供提前锁定电力资源。 该公司已与Vistra签署宾夕法尼亚州比弗谷核电站20年购电协议，并获批从得州科曼奇峰核电站",
-     "source": "华尔街见闻",
-     "zh": "得州拟推迟并网审查，亚马逊靠核电直供抢得数据中心用电先机"
     },
     {
      "title": "福特汽车就一氧化碳泄漏问题发警告，所涉车型行驶中也可能泄漏，本月已宣布召回近80万辆",

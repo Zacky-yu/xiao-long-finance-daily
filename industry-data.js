@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/26 04:57:28",
+ "generated_at": "2026/12/26 05:10:02",
  "recent_days": 7,
  "industries": [
   {
@@ -466,6 +466,14 @@ window.INDUSTRY_DATA = {
      "zh": "Innoscience 表示，德国联邦专利法院宣告英飞凌侵权判决的关键索赔无效"
     },
     {
+     "title": "Congress Is Sleepwalking Into War With China",
+     "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+     "pubDate": "Wed, 23 Dec 2026 14:03:11 GMT",
+     "summary": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
+     "source": "SemiAnalysis",
+     "zh": "国会正在梦游般地与中国开战"
+    },
+    {
      "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
      "link": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
      "pubDate": "Wed, 23 Dec 2026 13:00:00 +0000",
@@ -488,14 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "用于半导体掩模合成的单调机器学习"
-    },
-    {
-     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
-     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
-     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
-     "source": "Semiconductor Engineering",
-     "zh": "芯片行业技术论文综述：12 月 23 日"
     }
    ]
   },
@@ -1282,14 +1282,6 @@ window.INDUSTRY_DATA = {
      "zh": "APOD：2026 年 12 月 25 日 – 恒星形成区 S106：天上的雪天使"
     },
     {
-     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
-     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
-     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
-     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "美国宇航局在文件中概述了月球基地到火星的计划；确定月球探索的技术差距"
-    },
-    {
      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
      "pubDate": "Thu, 24 Dec 2026 13:35:32 +0000",
@@ -1338,14 +1330,6 @@ window.INDUSTRY_DATA = {
      "zh": "好奇心博客，Sols 5111-5124：火星车在火星上度过了这个假期"
     },
     {
-     "title": "Humanity now has its first Fully Recoverable Rocket",
-     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
-     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
-     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "人类现在拥有第一枚完全可回收火箭"
-    },
-    {
      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
      "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
      "pubDate": "Wed, 23 Dec 2026 17:00:09 +0000",
@@ -1376,14 +1360,6 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
      "source": "Spaceflight Now",
      "zh": "双重收获：SpaceX 革命性星舰发射器的历史性里程碑"
-    },
-    {
-     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
-     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
-     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "发射预览：Falcon 9、Soyuz 和 Electron 将于 2026 年倒数第二周发射，Starship 重点强调"
     },
     {
      "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
@@ -1426,14 +1402,6 @@ window.INDUSTRY_DATA = {
      "zh": "2026 年已结束：启动紧缩"
     },
     {
-     "title": "International Space Station down to one coolant loop after failure",
-     "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
-     "pubDate": "Tue, 22 Dec 2026 05:26:53 +0000",
-     "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "国际空间站发生故障后只剩下一个冷却剂回路"
-    },
-    {
      "title": "Arianespace launch of Metop-SGB1 delayed to January",
      "link": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
      "pubDate": "Sun, 20 Dec 2026 23:40:59 +0000",
@@ -1450,12 +1418,12 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX 在 Starship Flight 16 上捕获第一个版本 3 超重型助推器"
     },
     {
-     "title": "Starship Flight 16 conducts first double catch mission",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-     "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
-     "summary": "SpaceX has made spaceflight history on Starship Flight 16, catching both Super Heavy Booster 23… The post Starship Flight 16 conducts first double catch mission appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "星舰 16 号航班执行首次双捕获任务"
+     "title": "SpaceX launches Amazon Leo satellites from Florida",
+     "link": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
+     "pubDate": "Fri, 18 Dec 2026 22:46:37 +0000",
+     "summary": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station occurred at 6:18 a.m. EST (1118 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX 从佛罗里达州发射亚马逊 Leo 卫星"
     }
    ]
   },
@@ -1674,10 +1642,26 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "New US chip export controls could delay Xi Jinping&apos;s strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion)",
+     "link": "https://www.techmeme.com/261225/p13#a261225p13",
+     "pubDate": "Fri, 25 Dec 2026 16:05:01 -0500",
+     "summary": "Noah Smith / Noahpinion : New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion &nbsp; &mdash;&nbsp; You rarely see Congress pass anything unanimously.&nbsp; But both the House and the Senate passed a",
+     "source": "Techmeme",
+     "zh": "美国新的芯片出口管制可能会推迟习近平通过科技工业霸主统治世界的战略，从而降低台湾入侵的风险（Noah Smith/Noahpinion）"
+    },
+    {
+     "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+     "link": "https://github.com/daedlock/hyperbox",
+     "pubDate": "Fri, 25 Dec 2026 20:26:59 +0000",
+     "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Daedlock/hyperbox：超快速电子邮件客户端。 Linux、macOS 和 Windows"
+    },
+    {
      "title": "I Built a Ruby Compiler",
      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
      "pubDate": "Fri, 25 Dec 2026 20:05:39 +0000",
-     "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 19 # Comments: 10",
+     "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 32 # Comments: 25",
      "source": "Hacker News",
      "zh": "我构建了一个 Ruby 编译器"
     },
@@ -1685,31 +1669,31 @@ window.INDUSTRY_DATA = {
      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
      "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
      "pubDate": "Fri, 25 Dec 2026 19:58:31 +0000",
-     "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 52 # Comments: 23",
+     "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 68 # Comments: 46",
      "source": "Hacker News",
      "zh": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执"
+    },
+    {
+     "title": "Ask HN: What fiction books have you been reading in 2026?",
+     "link": "https://news.ycombinator.com/item?id=51053147",
+     "pubDate": "Fri, 25 Dec 2026 19:53:20 +0000",
+     "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read th",
+     "source": "Hacker News",
+     "zh": "问 HN：2026 年您读了哪些小说？"
     },
     {
      "title": "Hy4.1 Flash",
      "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
      "pubDate": "Fri, 25 Dec 2026 19:50:33 +0000",
-     "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 24 # Comments: 2",
+     "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 34 # Comments: 3",
      "source": "Hacker News",
      "zh": "Hy4.1闪存"
-    },
-    {
-     "title": "Dune: The Worm Turns",
-     "link": "https://www.oreilly.com/tim/herbert/ch07.html",
-     "pubDate": "Fri, 25 Dec 2026 19:43:09 +0000",
-     "summary": "Article URL: https://www.oreilly.com/tim/herbert/ch07.html Comments URL: https://news.ycombinator.com/item?id=51053047 Points: 11 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "沙丘：蠕虫转动"
     },
     {
      "title": "Jev 1.16",
      "link": "https://typesafe.ai/blog/jev-1-16",
      "pubDate": "Fri, 25 Dec 2026 19:15:02 +0000",
-     "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 70 # Comments: 38",
+     "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 83 # Comments: 43",
      "source": "Hacker News",
      "zh": "现象1.16"
     },
@@ -1720,14 +1704,6 @@ window.INDUSTRY_DATA = {
      "summary": "Lawrence Abrams / BleepingComputer : Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 &nbsp; &mdash;&nbsp; Google security researchers discovered a backdoor planted a year ago in Debian's An",
      "source": "Techmeme",
      "zh": "谷歌在 Linux 实用程序 Anacron 中发现了一个已有一年的后门，可以让本地攻击者获得 root 访问权限；它在预发行版 Debian 和稳定的 Ubuntu 26.10 中提供（Lawrence Abrams/BleepingComputer）"
-    },
-    {
-     "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-     "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-     "pubDate": "Fri, 25 Dec 2026 18:32:19 +0000",
-     "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 25 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "宇航员进行平安夜太空行走以修复国际空间站"
     },
     {
      "title": "China&apos;s humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
@@ -1872,14 +1848,6 @@ window.INDUSTRY_DATA = {
      "summary": "Reuters : China threatens &ldquo;resolute countermeasures&rdquo; if Trump signs the chip controls bill; Trump earlier played down risks, saying &ldquo;China and I have a good relationship&rdquo; &nbsp; &mdash;&nbsp; US President Donald Trump said on Thursday he would sign legislation tightening rest",
      "source": "Techmeme",
      "zh": "如果特朗普签署芯片控制法案，中国威胁“坚决反制”；特朗普早些时候淡化了风险，称“中国和我有着良好的关系”（路透社）"
-    },
-    {
-     "title": "Sources: the Frontier Model Forum is coordinating AI firms&apos; compliance with Trump&apos;s voluntary safety accord, retaining outside counsel to formalize its work (The Information)",
-     "link": "https://www.techmeme.com/261225/p7#a261225p7",
-     "pubDate": "Fri, 25 Dec 2026 08:05:01 -0500",
-     "summary": "The Information : Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work &nbsp; &mdash;&nbsp; Months after the White House abandoned an effort to create a self-regulatory organization for the AI ind",
-     "source": "Techmeme",
-     "zh": "资料来源：前沿模型论坛正在协调人工智能公司遵守特朗普的自愿安全协议，并聘请外部顾问以正式其工作（The Information）"
     },
     {
      "title": "扭亏节点易主、复牌首日遇冷，蓝帆医疗这场交易藏着一套“双向置换”",
@@ -2178,6 +2146,14 @@ window.INDUSTRY_DATA = {
      "zh": "标普七个交易日反弹8%，对冲基金却又开始做空了"
     },
     {
+     "title": "伊朗Press TV报道，伊朗称又有两艘油轮在霍尔木兹海峡附近触雷",
+     "link": "https://finance.eastmoney.com/news/1351,202612263964707836.html",
+     "pubDate": "Sat, 26 Dec 2026 04:48:28 +0800",
+     "summary": "伊朗Press TV报道，伊朗称又有两艘油轮在霍尔木兹海峡附近触雷。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "伊朗Press TV报道，伊朗称又有两艘油轮在霍尔木兹海峡附近触雷"
+    },
+    {
      "title": "对比全球城市和10年消费数据，上海下一张牌该怎么打？",
      "link": "https://finance.eastmoney.com/news/1352,202612263964707495.html",
      "pubDate": "Sat, 26 Dec 2026 04:44:03 +0800",
@@ -2211,19 +2187,11 @@ window.INDUSTRY_DATA = {
     },
     {
      "title": "Meta每年向一家未具名媒体支付1559万美元新闻授权费",
-     "link": "https://finance.eastmoney.com/news/1416,202612263964707248.html",
+     "link": "https://stock.eastmoney.com/news/1416,202612263964707248.html",
      "pubDate": "Sat, 26 Dec 2026 04:34:21 +0800",
      "summary": "《Entrepreneur》杂志 出版 商Entrepreneur Media在与Meta的版权诉讼中披露了后者一份新闻授权合同的部分条款。原告于12月23日向美国加州北区联邦地区法院提交的文件显示，Meta（META）每年需向一家未具名的新闻机构支付1559万美元的授权费。 （文章来源：财联社）",
      "source": "东方财富股票",
      "zh": "Meta每年向一家未具名媒体支付1559万美元新闻授权费"
-    },
-    {
-     "title": "马斯克：SpaceX AI训练效率仍有较大提升空间",
-     "link": "https://stock.eastmoney.com/news/1611,202612263964707067.html",
-     "pubDate": "Sat, 26 Dec 2026 04:34:19 +0800",
-     "summary": "SpaceX (SPCX.O)创始人马斯克此前表示，公司仅需20天即可利用22万块 英伟达 GB300训练3.6万亿参数模型，训练数据量约130万亿Token。Epoch AI研究员估算，该训练计算量约为 微软 MAI-Base-2模型的数倍，马斯克随后进一步上调了计算量估算值，并指出目前训练仍以BF16为最低计算精度，未来采用NVFP4量化技术，并优化NVLink和以太网传输效率，仍有望进一步缩短训练时间。他指出，目前计算资源相对充足，GPU之间的 通信 效率、网络带宽及大规模集群的故障处理仍是主要瓶颈。其中，星链团队将卫星网络 通信 优化技术应用于AI训练网络层，有效解决连接不稳定和数据包",
-     "source": "东方财富股票",
-     "zh": "马斯克：SpaceX AI训练效率仍有较大提升空间"
     },
     {
      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",

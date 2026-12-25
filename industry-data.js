@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/25 20:09:57",
+ "generated_at": "2026/12/25 20:29:52",
  "recent_days": 7,
  "industries": [
   {
@@ -679,7 +679,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 18:40:01 +0000",
      "summary": "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside. more…",
      "source": "Electrek",
-     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技驾驶室 [视频]"
+     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技座舱 [视频]"
     },
     {
      "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
@@ -845,7 +845,7 @@ window.INDUSTRY_DATA = {
      "title": "Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells",
      "link": "https://cleantechnica.com/2026/12/24/orphan-wells-pollution-regulation-legislation-us-well-done-foundation/",
      "pubDate": "Thu, 24 Dec 2026 18:20:19 +0000",
-     "summary": "A new report from the Sabine Center at Columbia University takes underscores crucial gaps in \"orphan well\" regulation across the US. The post Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells appeared first on CleanTechnica .",
+     "summary": "A new report from the Sabine Center at Columbia University underscores crucial gaps in \"orphan well\" regulation across the US. The post Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells appeared first on CleanTechnica .",
      "source": "CleanTechnica",
      "zh": "先付款，后钻井：350 万口孤井的经验教训"
     },
@@ -1682,6 +1682,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "郭为退出神州控股管理层，“神州系”治理格局摇动",
+     "link": "https://www.huxiu.com/article/4917067.html?f=rss",
+     "pubDate": "Fri, 25 Dec 2026 20:22:49 +0800",
+     "summary": "本文来自微信公众号： 经济观察报 ，作者：郑晨烨 随着郭为退出神州控股管理层、旧部集体回归接手，“神州系”控制权的悬念，集中到了这笔尚未分割的48亿元A股股权上。 12月24日，神州控股（00861.HK）在港交所发布公告，63岁的创始人郭为辞任执行董事、董事会主席及首席执行官职务，不再担任公司任何董事及高管职务。董事会授予其“荣誉主席”称号，并委任原高级副总裁孙洋接任董事会主席。 神州控股在公告中还提到，2026年11月至12月期间，郭为通过一系列交易，直接及间接向前妻郭郑俐转让合计约1.86亿股公司普通股，约占已发行股份总数的11.1%。 按12月24日神州控股收盘价1.80港元/股计算，",
+     "source": "虎嗅",
+     "zh": "郭为退出神州控股管理层，“神州系”治理格局摇动"
+    },
+    {
+     "title": "「AI老天才」印奇",
+     "link": "https://www.huxiu.com/article/4917064.html?f=rss",
+     "pubDate": "Fri, 25 Dec 2026 20:11:57 +0800",
+     "summary": "本文来自微信公众号： 潮涌AI ，作者：潮涌AI编辑部，原文标题：《「AI老天才」印奇》 2026年1月，印奇在硅谷谈到了梁文锋。 他说，最近两人聊过，DeepSeek的人才体系跟旷视“非常相似”：都偏爱聪明的年轻人，尤其是数学、信息学、物理竞赛出身的工程师；都相信算法、编程和动手能力，比一份漂亮的履历更重要。 主持人骆轶航顺势提到，旷视已经成了AI人才的“黄埔军校”。 印奇没有把这当成恭维。 “这话是骂人的。”他说。 这句话背后，是一份无法回避的对照：十多年前，旷视用相似的方式聚集了一批年轻人，做出人脸识别，成为“AI四小龙”之一；十多年后，DeepSeek用开源模型改写了全球AI竞争，四小",
+     "source": "虎嗅",
+     "zh": "「AI老天才」印奇"
+    },
+    {
+     "title": "科学家研发自供电纱布：无需电池也能促进伤口愈合，小鼠伤口再上皮化时间由 14 天缩短至 8 天",
+     "link": "https://www.ithome.com/1/047/728.htm",
+     "pubDate": "Fri, 25 Dec 2026 12:02:34 GMT",
+     "summary": "IT之家 12 月 25 日消息，美国威斯康星大学麦迪逊分校研究团队联合开发出一种新型电刺激纱布。这种纱布能够将人体呼吸、心跳和肌肉运动产生的微小机械形变转化为电信号，在不使用电池或外接电源的情况下，为伤口提供持续电刺激。 在动物实验中，使用这种新型纱布后，伤口表皮再生速度明显加快，约 8 天即可完成再上皮化，而使用普通棉纱布的对照组则需要约 14 天。 这项研究由威斯康星大学麦迪逊分校材料科学与工程教授王旭东（Xudong Wang）、外科副教授 Angela Gibson，以及科罗拉多大学丹佛分校安舒茨医学院生物医学工程教授 Kristyn Masters 等人参与完成，研究成果于 12 ",
+     "source": "IT之家",
+     "zh": "科学家研发自供电纱布：无需电池也能促进伤口愈合，小鼠伤口再上皮化时间由 14 天缩短至 8 天"
+    },
+    {
      "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
      "link": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
      "pubDate": "Fri, 25 Dec 2026 12:00:00 +0000",
@@ -1725,7 +1749,7 @@ window.INDUSTRY_DATA = {
      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
      "link": "https://yle.fi/a/74-20264001",
      "pubDate": "Fri, 25 Dec 2026 11:44:04 +0000",
-     "summary": "Article URL: https://yle.fi/a/74-20264001 Comments URL: https://news.ycombinator.com/item?id=51048515 Points: 37 # Comments: 16",
+     "summary": "Article URL: https://yle.fi/a/74-20264001 Comments URL: https://news.ycombinator.com/item?id=51048515 Points: 79 # Comments: 35",
      "source": "Hacker News",
      "zh": "芬兰击落的物体“极有可能”是俄罗斯巡航导弹"
     },
@@ -1762,20 +1786,12 @@ window.INDUSTRY_DATA = {
      "zh": "欧洲车企越来越依赖中国零部件：进口电机数量增长至 24 倍，零跑欧宝合作车型计划 2028 年上市"
     },
     {
-     "title": "吴永辉走后，字节没了背锅侠",
-     "link": "https://www.huxiu.com/article/4917050.html?f=rss",
-     "pubDate": "Fri, 25 Dec 2026 19:29:50 +0800",
-     "summary": "本文来自微信公众号： 25号观察 ，作者：Mr.25，题图来自：视觉中国 吴永辉离开字节，圈里其实没多少人意外。 两周前梁汝波亲自兼任大模型部门负责人时，这出戏的结局就已经写好了。站在 2026 年的寒冬里，有两件事对字节而言格外刺眼： 第一，同样是从美国顶尖实验室高规格请来的科学家，腾讯去年底请来OpenAI 研究员姚顺雨，4个月就交出Hy3 预览版，迅速打出口碑；字节请来在谷歌干了近17年的吴永辉，折腾一年多体面分手，Seed大语言模型至今查无此人。 第二，字节手里攥着国内最厚的算力家底。外资测算，按等效B300算力，阿里24万张、腾讯21万张，字节足足有64万张，超过阿里和腾讯之和。可卡",
-     "source": "虎嗅",
-     "zh": "吴永辉走后，字节没了背锅侠"
-    },
-    {
-     "title": "携程开始组团带老外来中国看病了",
-     "link": "https://www.huxiu.com/article/4917054.html?f=rss",
-     "pubDate": "Fri, 25 Dec 2026 19:28:41 +0800",
-     "summary": "本文来自微信公众号： 超聚焦foci ，作者：肖恩 12月初，博主“老K家的啰嗦鸭”带自己的美国老公来上海公立医院看牙，被美国牙医建议拔光牙的他，被诊断得了严重的牙周炎。 后来二人去了私立口腔医院，工作日洗牙只要30块钱，拍完片当天下午就做了龈下刮治，才花了1200元，在美国可能要花费这个价位的美元，两个人都被深深震惊了。 以后外国人打开携程之类的旅行App，订完飞中国的机票和酒店，说不定还会顺手预约一次洗牙。 12月24日，携程披露了入境医疗业务的最新进展。目前，携程已在北京、上海、广州、深圳等六个城市对接了20多家医疗机构，首批体检、洗牙、验光配镜、中医康养产品，正在东南亚和欧美市场陆续上",
-     "source": "虎嗅",
-     "zh": "携程开始组团带老外来中国看病了"
+     "title": "Show HN: Open-source Pixel Art games harness",
+     "link": "https://pixelart.studio/",
+     "pubDate": "Fri, 25 Dec 2026 11:34:31 +0000",
+     "summary": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness. Comments URL: https://news.y",
+     "source": "Hacker News",
+     "zh": "Show HN：开源 Pixel Art 游戏工具"
     },
     {
      "title": "演唱会“内部票”“专业代抢”靠谱吗？微信 110 发布安全提醒",
@@ -1858,14 +1874,6 @@ window.INDUSTRY_DATA = {
      "zh": "压力又一次给到了姚顺雨"
     },
     {
-     "title": "2027 年度载人航天飞行任务清单公布，新一代载人飞船梦舟一号明年到访“天宫”",
-     "link": "https://www.ithome.com/1/047/676.htm",
-     "pubDate": "Fri, 25 Dec 2026 11:06:26 GMT",
-     "summary": "IT之家 12 月 25 日消息，据央视新闻报道，中国载人航天工程办公室昨天公布 2027 年度载人航天飞行任务，明年，中国航天将在近地轨道与地月之间同时发力，八项飞行任务梯次展开。 IT之家附具体安排如下： 按计划， 神舟二十五号、神舟二十六号载人飞行任务均从酒泉卫星发射中心发射，飞行乘组各由 3 名航天员组成。 神舟二十五号入轨后对接空间站核心舱径向端口，神舟二十六号对接核心舱前向端口。任务期间，乘组将实施航天员出舱和货物气闸舱出舱任务，持续开展空间科学实验与技术试验，并承担空间站平台管理、航天员保障和科普教育等工作。 货运保障同步跟进。 天舟十一号货运飞船从文昌航天发射场发射 ，对接核心",
-     "source": "IT之家",
-     "zh": "2027 年度载人航天飞行任务清单公布，新一代载人飞船梦舟一号明年到访“天宫”"
-    },
-    {
      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
      "pubDate": "Fri, 25 Dec 2026 11:00:28 +0000",
@@ -1912,14 +1920,6 @@ window.INDUSTRY_DATA = {
      "summary": "财新网报道，暗网监测账号 DarkWebInformer 披露，一名卖家 12 月 23 日在暗网出售 2.3 亿招商银行的数据库，标价 780 美元。卖家声称，这批数据包含姓名、手机号码、身份证号码、开户行、账户余额，以及账单、支付和交易记录等信息。卖家还附上一份样本，列出两笔据称属于同一名客户、发生于今年 9月 的交易。招商银行随后回应说“正在核查中”。当天中午，招商银行首席科技官周天虹告诉财新，“已核实，全部是假数据”，“否则也不可能只卖 780 美元”。招商银行同日公开发布声明称，个别账号近期在境外网络平台发布有人贩卖所谓招行客户信息的情况；经核查，网传信息与招商银行真实客户信息不符，",
      "source": "Solidot",
      "zh": "招商银行否认客户信息泄漏"
-    },
-    {
-     "title": "This Is What a Quantum Guitar Sounds Like",
-     "link": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
-     "pubDate": "Fri, 25 Dec 2026 10:00:00 +0000",
-     "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
-     "source": "WIRED",
-     "zh": "这就是量子吉他的声音"
     }
    ]
   },
@@ -2063,7 +2063,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 21:53:04 +0000",
      "summary": "The feature was spotted in a One UI 9.5 beta build and could debut with the Galaxy S27 series.",
      "source": "Android Authority",
-     "zh": "三星 Galaxy Store 很快就会使用人工智能在您下载应用程序之前告诉您应用程序的用途"
+     "zh": "三星 Galaxy Store 很快就会使用人工智能在您下载应用程序之前告诉您该应用程序的用途"
     },
     {
      "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
@@ -2178,6 +2178,30 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "紧急关停！日本政府门户网站被黑，30万人信息泄露",
+     "link": "https://wallstreetcn.com/articles/3788931",
+     "pubDate": "Fri, 25 Dec 2026 20:00:54 +0800",
+     "summary": "日本政府数字基础设施再遭网络安全考验，公共服务数字化进程面临数据安全与系统防护的双重挑战。 据彭博报道，日本数字厅12月25日表示， 政府门户网站“个人编号”（My Number）系统遭黑客攻击，约30万人的个人信息可能泄露，涉及姓名、住址、银行账号及12位个人编号等敏感数据。 数字厅已暂停相关服务，计划在查明未授权访问和信息泄露范围后，于明年1月恢复门户运行。 报道指出，此次事件是日本今年遭遇的一系列网络攻击中的最新一起，凸显出日本在AI驱动的黑客攻击浪潮面前的脆弱性。 数字厅称，此次入侵是在上周六用户访问门户时出现错误后发现的。作为预防措施，数字厅当天暂停服务。目前已确认可能泄露的银行账号",
+     "source": "华尔街见闻",
+     "zh": "紧急关停！日本政府门户网站被黑，30万人信息泄露"
+    },
+    {
+     "title": "【调研快报】乔锋智能接待固禾基金等6家机构调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612253964536615.html",
+     "pubDate": "Fri, 25 Dec 2026 19:57:36 +0800",
+     "summary": "乔锋智能 12月25日公告称， 12月25日 接待固禾基金 等6家机构 调研。 接待人员包括董事会秘书 谭笑,证券事务代表 王璐,证券事务专员 汪泳展。 公司就以下问题进行了回复： 1、结合当前数控机床行业的竞争格局与发展趋势,公司有哪些核心竞争优势? 我国数控机床行业整体呈现市场规模大、集中度低、中低端同质化竞争较充分、高端供给不足、部分核心功能部件对外依赖度较高的特点;同时,国产替代加速、存量设备更新需求释放,以及AI液冷散热、人形 机器人 等新兴应用场景带来结构性增量。... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布",
+     "source": "东方财富股票",
+     "zh": "【调研快报】乔锋智能接待固禾基金等6家机构调研"
+    },
+    {
+     "title": "神马股份控股股东增持计划实施完成 合计持股比例升至62.73%",
+     "link": "https://finance.eastmoney.com/news/11215,202612253964537316.html",
+     "pubDate": "Fri, 25 Dec 2026 19:57:12 +0800",
+     "summary": "12月25日晚间， 神马股份 公告，控股股东中国平煤神马集团 增持计划 已实施完成。截至2026年12月24日，中国平煤神马集团累计增持公司A股4789.955万股，占公司总股本的4.40%，累计增持金额2.71亿元（不含手续费）。增持后，集团及其一致行动人合计持股68224.5037万股，持股比例升至62.73%。 （文章来源：北京商报）",
+     "source": "东方财富股票",
+     "zh": "神马股份控股股东增持计划实施完成 合计持股比例升至62.73%"
+    },
+    {
      "title": "闪存先跌、内存仍紧：2027年存储芯片价格怎么走？",
      "link": "http://www.eeo.com.cn/2026/1225/1140519.shtml",
      "pubDate": "Fri, 25 Dec 2026 19:55:15 +0800",
@@ -2186,11 +2210,27 @@ window.INDUSTRY_DATA = {
      "zh": "闪存先跌、内存仍紧：2027年存储芯片价格怎么走？"
     },
     {
+     "title": "【调研快报】拓邦股份接待长盛基金等20家机构调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612253964529690.html",
+     "pubDate": "Fri, 25 Dec 2026 19:53:37 +0800",
+     "summary": "拓邦股份 12月26日公告称， 12月21日至12月25日 接待长盛基金 等20家机构 调研。 接待人员包括证券部 文朝晖,杨桥桥,沈子豪。 公司就以下问题进行了回复： (本投资者关系活动记录表中所涉及的未来经营计划、预测是公司基于目前的行业、市场环境制定的战略发展规划及判断,不构成业绩承诺,敬请投资者保持足够的风险意识,并理解业务计划、预测与承诺之间的差异。) 一、投资者提出的问题及公司回复情况问题 1:公司近几年收入增速放缓原因、未来收入趋势和主要的业务增长... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播",
+     "source": "东方财富股票",
+     "zh": "【调研快报】拓邦股份接待长盛基金等20家机构调研"
+    },
+    {
+     "title": "电广传媒：参股公司羲禾科技在科创板上市",
+     "link": "https://finance.eastmoney.com/news/11134,202612253964536546.html",
+     "pubDate": "Fri, 25 Dec 2026 19:53:00 +0800",
+     "summary": "电广传媒 (000917)12月25日公告，公司参股公司羲禾科技(688815)当日在上海证券交易所科创板上市。按照羲禾科技上市首日股票收盘价测算，预计对公司当期净利润影响金额约为2081.93万元。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "电广传媒：参股公司羲禾科技在科创板上市"
+    },
+    {
      "title": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
      "link": "https://finance.eastmoney.com/news/1345,202612253964529182.html",
      "pubDate": "Fri, 25 Dec 2026 19:52:39 +0800",
      "summary": "问：美东时间12月24日，美国总统特朗普接受媒体采访表示，尽管担忧国会通过的《2026年出口管制现代化法案》可能引发诸多问题，但仍将签署该法案。请问中方对此有何评论？ 答：我们注意到有关情况。中方已多次就此阐明严正立场。中方重申，美国会推动的相关立法严重干涉他国主权，严重破坏国际经贸秩序，严重冲击全球产供链稳定，严重阻碍科技普惠发展与良性竞争，我们对此坚决反对。中方必将坚决反制，坚定维护国家主权、安全、发展利益。 美相关立法如若实施，必将引发国际产供链的巨大震荡和混乱，美方对此应承担全部责任。 （文章来源：商务部网站）",
-     "source": "东方财富资讯",
+     "source": "东方财富股票",
      "zh": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问"
     },
     {
@@ -2200,6 +2240,14 @@ window.INDUSTRY_DATA = {
      "summary": "本报讯 （记者 刘琪） 12月25日，国家金融监督管理总局发布消息，为深入贯彻《中华人民共和国行政复议法》及其实施条例，规范金融监管领域行政复议工作，推进法治政府建设，金融监管总局制定了《国家金融监督管理总局行政复议办法》（以下简称《办法》），自2027年2月1日起施行。 制定《办法》是深入贯彻落实党中央、国务院关于行政复议工作的重要决策部署，立足行政复议化解行政争议主渠道定位，持续推进金融法治...",
      "source": "经济观察网",
      "zh": "《国家金融监督管理总局行政复议办法》自2027年2月1日起施行"
+    },
+    {
+     "title": "知名分析师Ives重申苹果\"跑赢大盘\"评级及400美元目标价",
+     "link": "https://finance.eastmoney.com/news/11228,202612253964538748.html",
+     "pubDate": "Fri, 25 Dec 2026 19:52:08 +0800",
+     "summary": "Yorkville Ives分析师Daniel Ives看好该公司AI布局与iPhone业务的进一步增长，重申\"跑赢大盘\"评级及400美元目标价。Daniel Ives将 苹果 称为\"消费级AI 高速公路 上的收费员\"，认为其庞大的装机量与高毛利服务业务，将在AI融入日常消费产品的过程中形成优势。鉴于 苹果 超过25亿台活跃设备，为推出新AI服务提供了庞大的用户基座。Daniel Ives认为，在首席执行官John Ternus领导下，公司可借助开发者生态把更多AI工具带给消费者，包括健康与健身领域。他预计AI相关收入将在未来数年推动服务业务增长至少15%，并将这一潜在增量估值折合为每股额外7",
+     "source": "东方财富股票",
+     "zh": "知名分析师Ives重申苹果\"跑赢大盘\"评级及400美元目标价"
     },
     {
      "title": "子公司IPO搁浅，孙正义5000亿美元数据中心豪赌迎融资大考",
@@ -2322,14 +2370,6 @@ window.INDUSTRY_DATA = {
      "zh": "中国AI云市场上半年同比增长123%，阿里和火山引擎合占52.8%"
     },
     {
-     "title": "明年如何布局贵金属？散户押注黄金，华尔街看好白银反超",
-     "link": "https://wallstreetcn.com/articles/3788917",
-     "pubDate": "Fri, 25 Dec 2026 18:41:45 +0800",
-     "summary": "经历2026年的剧烈波动后，贵金属市场的下一轮行情成为投资者关注焦点。展望2027年，黄金仍是散户最看好的金属，但部分机构认为，白银的上涨弹性可能更大。 Kitco News最新调查显示，在214名散户投资者中，44%看好黄金成为2027年表现最好的金属，39%选择白银，押注铜和铂金的比例分别只有10%和7%。 散户对黄金的偏好仍占上风，但白银与黄金之间的差距并不大。 机构对贵金属的整体判断同样偏向乐观，但普遍认为行情可能不会在年初立即展开。高利率和市场波动或令金银继续盘整，随着美联储政策预期变化，下半年有望迎来更明显的上涨。State Street预计，2027年下半年金价升至每盎司4500",
-     "source": "华尔街见闻",
-     "zh": "明年如何布局贵金属？散户押注黄金，华尔街看好白银反超"
-    },
-    {
      "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
      "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
      "pubDate": "Fri, 25 Dec 2026 10:05:00 GMT",
@@ -2343,7 +2383,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 02:55:26 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "埃隆·马斯克 (Elon Musk) 表示，到 2027 年，数字超级智能将在所有方面超越人类"
+     "zh": "埃隆·马斯克表示，到 2027 年，数字超级智能将在所有方面超越人类"
     },
     {
      "title": "Japan, China slip as most Asian and European markets remain closed for Christmas",
@@ -2376,46 +2416,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "1911 Gold 获得 1000 万美元黄金流以推进 True North 项目"
-    },
-    {
-     "title": "Carbon Streaming names new CFO, targets C$300K in annual savings",
-     "link": "https://seekingalpha.com/news/4686698-carbon-streaming-names-new-cfo-targets-c300k-in-annual-savings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 00:28:59 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Carbon Streaming 任命新首席财务官，目标是每年节省 30 万加元"
-    },
-    {
-     "title": "Wine investors toast gains after three years in the red",
-     "link": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
-     "pubDate": "Fri, 25 Dec 2026 05:00:18 GMT",
-     "summary": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy",
-     "source": "Financial Times",
-     "zh": "葡萄酒投资者在经历三年亏损后迎来收益"
-    },
-    {
-     "title": "There’s a reason we return to old films at Christmas",
-     "link": "https://www.ft.com/content/b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5",
-     "pubDate": "Fri, 25 Dec 2026 05:00:18 GMT",
-     "summary": "This is the season for temporarily liberating ourselves from the tyranny of the new",
-     "source": "Financial Times",
-     "zh": "我们在圣诞节重温老电影是有原因的"
-    },
-    {
-     "title": "‘Technologies come and go’: inside Oxford’s great library",
-     "link": "https://www.ft.com/content/1e5a58b7-654c-4abc-931c-a4e69424f444?syn-25a6b1a6=1",
-     "pubDate": "Fri, 25 Dec 2026 05:00:09 GMT",
-     "summary": "As technology reshapes learning, the Bodleian remains committed to the benefits of paper, silence and scholarly community",
-     "source": "Financial Times",
-     "zh": "“技术来来去去”：牛津大学图书馆内部"
-    },
-    {
-     "title": "How the Gulf conflict reshaped the global airline map",
-     "link": "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1",
-     "pubDate": "Fri, 25 Dec 2026 05:00:09 GMT",
-     "summary": "Airspace closures and rerouted flights have led to carriers adding millions of extra miles and billions to their costs",
-     "source": "Financial Times",
-     "zh": "海湾冲突如何重塑全球航空公司版图"
     }
    ]
   },
@@ -2466,20 +2466,20 @@ window.INDUSTRY_DATA = {
      "zh": "揭示突触的隐藏架构"
     },
     {
-     "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
-     "link": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
-     "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
-     "summary": "We already know Swarovski produces some outstanding optics — so could the NL Pure 10x52s be the perfect happy medium for both stargazing and birdwatching in one?",
-     "source": "Live Science",
-     "zh": "Swarovski NL Pure 10x52 评论：他们能同时掌握观鸟和观星吗？"
-    },
-    {
      "title": "Can we mine Earth's hydrogen?",
      "link": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen",
      "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
      "summary": "Reservoirs of hydrogen gas that form naturally in Earth's crust could help humans decarbonize. The challenges now are finding these accumulations and working out how best to mine them, experts say.",
      "source": "Live Science",
      "zh": "我们可以开采地球上的氢吗？"
+    },
+    {
+     "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
+     "link": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
+     "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
+     "summary": "We already know Swarovski produces some outstanding optics — so could the NL Pure 10x52s be the perfect happy medium for both stargazing and birdwatching in one?",
+     "source": "Live Science",
+     "zh": "Swarovski NL Pure 10x52 评论：他们能同时掌握观鸟和观星吗？"
     },
     {
      "title": "What does 'Yellowstone' mean?",
@@ -2647,7 +2647,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 16:25:56 +0000",
      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
      "source": "Quanta Magazine",
-     "zh": "旗舰假说的反驳让计算机科学家感到震惊"
+     "zh": "旗舰假设的反驳让计算机科学家感到震惊"
     },
     {
      "title": "Following health tips can take up to 22 hours daily. Who has that?",

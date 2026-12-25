@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/26 00:40:49",
+ "generated_at": "2026/12/26 00:49:51",
  "recent_days": 7,
  "industries": [
   {
@@ -1709,7 +1709,7 @@ window.INDUSTRY_DATA = {
      "title": "Christmas HN Edition?",
      "link": "https://news.ycombinator.com/item?id=51050983",
      "pubDate": "Fri, 25 Dec 2026 16:21:43 +0000",
-     "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things. Comments URL: https://news.ycombinator.com/item?id=51050983 Points: 3 # Comments: 0",
+     "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things. Comments URL: https://news.ycombinator.com/item?id=51050983 Points: 8 # Comments: 3",
      "source": "Hacker News",
      "zh": "圣诞节 HN 版？"
     },
@@ -1738,20 +1738,20 @@ window.INDUSTRY_DATA = {
      "zh": "终于把奔驰宝马们熬便宜了"
     },
     {
+     "title": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
+     "link": "https://www.ithome.com/1/047/763.htm",
+     "pubDate": "Fri, 25 Dec 2026 16:05:15 GMT",
+     "summary": "IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。 领取链接： 《DEATHLOOP》 IT之家附《死亡循环》游戏简介： 对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信息并寻找新的武器和能力。不惜一切代价打破循环。 如果你一开始没能成功…… 那就，再死一次。 每一次新循环都是改写过去的良机。从每次过往经历中汲取知识并灵活改变你的玩法，决定究竟该悄无声息地安然通关，还是该肆无忌惮地持枪冲锋陷阵。在每次循环中，",
+     "source": "IT之家",
+     "zh": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取"
+    },
+    {
      "title": "Inference Cooperative is AI under users' control",
      "link": "https://docs.inference.coop/",
      "pubDate": "Fri, 25 Dec 2026 15:49:54 +0000",
-     "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 8 # Comments: 0",
      "source": "Hacker News",
      "zh": "合作推理是用户控制下的人工智能"
-    },
-    {
-     "title": "Meta's AI bot hit us 7,660 times in 6 days. Facebook tells such bots: keep out",
-     "link": "https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/",
-     "pubDate": "Fri, 25 Dec 2026 15:44:32 +0000",
-     "summary": "Article URL: https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/ Comments URL: https://news.ycombinator.com/item?id=51050613 Points: 5 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Meta 的 AI 机器人在 6 天内对我们进行了 7,660 次攻击。 Facebook 告诉此类机器人：请勿进入"
     },
     {
      "title": "Sources: Amazon is in talks to connect with OpenAI&apos;s and Meta&apos;s AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
@@ -1770,14 +1770,6 @@ window.INDUSTRY_DATA = {
      "zh": "询问 HN：Anthropic 是否使用选择退出的 Claude 轨迹来构建 RL 环境？"
     },
     {
-     "title": "Show HN: Pinterest for Sideprojects",
-     "link": "https://hacklab.so",
-     "pubDate": "Fri, 25 Dec 2026 15:27:18 +0000",
-     "summary": "I wanted to have a place where I can see all the amazing things people are building over Christmas so here it is. I would love to see what u guys are working on and get any feedback about it. eventually I would like to have a single place where I can checkout the most mindblowing things that are hap",
-     "source": "Hacker News",
-     "zh": "显示 HN：Pinterest 的副项目"
-    },
-    {
      "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
      "link": "https://www.ithome.com/1/047/762.htm",
      "pubDate": "Fri, 25 Dec 2026 15:25:32 GMT",
@@ -1792,6 +1784,14 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 25 日消息，七彩虹 (Colorful) 早些时候上线官网的 iGame X870E VULCAN X OC V14 现已销售解禁。其 定价为 3999 元 ，持平同配置的“白火神” iGame X870E VULCAN W OC V14。 该主板采用 ATX 板型，基于 10 层 PCB，搭载 18+2+2 相 110A DrMOS 供电； 配备独立时钟发生器芯片 ， 支持 10600+MT/s DDR5 内存超频 ；拥有优化后的显示-控制模块，配备新一代按钮式显卡快拆结构。 其提供 2 条 PCIe 插槽，分别为 Gen5 ×16 和 Gen3 ×4； 五个 M.2 ",
      "source": "IT之家",
      "zh": "七彩虹 iGame X870E VULCAN X OC V14 主板上市，3999 元持平白“火神”"
+    },
+    {
+     "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+     "link": "https://news.ycombinator.com/item?id=51050386",
+     "pubDate": "Fri, 25 Dec 2026 15:19:36 +0000",
+     "summary": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts/apps? Comments URL: https://news.ycombinator.com/item?id=51050386 Points: 12 # Comments: 4",
+     "source": "Hacker News",
+     "zh": "询问 HN：网络攻击和数据泄露 – 您会做什么？"
     },
     {
      "title": "消息称 iQOO16R 中屏性能旗舰 1 月登场，独家定制天玑 9600M 竞速版",
@@ -1826,20 +1826,20 @@ window.INDUSTRY_DATA = {
      "zh": "Solaris 11.4 将成为甲骨文唯一支持的版本"
     },
     {
+     "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+     "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+     "pubDate": "Fri, 25 Dec 2026 14:59:14 +0000",
+     "summary": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 38 # Comments: 5",
+     "source": "Hacker News",
+     "zh": "Grug Brained AI 开发人员：法学硕士附录（2025 年）"
+    },
+    {
      "title": "Found a backdoor on my NixOS laptop",
      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
      "pubDate": "Fri, 25 Dec 2026 14:59:10 +0000",
-     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 160 # Comments: 53",
+     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 185 # Comments: 66",
      "source": "Hacker News",
      "zh": "在我的 NixOS 笔记本电脑上发现后门"
-    },
-    {
-     "title": "三星推出《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒",
-     "link": "https://www.ithome.com/1/047/755.htm",
-     "pubDate": "Fri, 25 Dec 2026 14:54:43 GMT",
-     "summary": "IT之家 12 月 25 日消息，继本周早些时候的《暗喻幻想：ReFantazio》合作后，三星电子今日宣布与另一款游戏展开联动，推出 《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒 。 本次联名围绕 9100 PRO 固态硬盘和多款存储卡展开， 礼盒附赠 8 款明信片、6 款书签、1 组贴纸、1 个杯垫、1 个行李牌 。 联名版存储设备定价与非联名版保持一致，具体如下： 固态硬盘 1TB 2TB 4TB 8TB 9100 PRO 1499 元 2999 元 5999 元 14999 元 存储卡 128GB 256GB 512GB 1TB T7 microSD 299 元 439 元",
-     "source": "IT之家",
-     "zh": "三星推出《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒"
     },
     {
      "title": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)",
@@ -1848,14 +1848,6 @@ window.INDUSTRY_DATA = {
      "summary": "Helen Partz / Cointelegraph : Coinbase says attackers exploited a bug to steal a &ldquo;small amount&rdquo; of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals &nbsp; &mdash;&nbsp; Cointelegraph is committed to independent, transparent journalism.&nbsp; This news art",
      "source": "Techmeme",
      "zh": "Coinbase 表示，在分析师标记出约 8000 万美元的提款后，攻击者利用漏洞窃取了“少量”公司现金，而不是客户资金（Helen Partz/Cointelegraph）"
-    },
-    {
-     "title": "圣诞十二日？12只值得持有到2027年的“礼物股”",
-     "link": "https://www.tmtpost.com/8253761.html",
-     "pubDate": "Fri, 25 Dec 2026 22:26:27 +0800",
-     "summary": "送你一份小礼物：从罗素1000指数成分股中挑出的12只股票，华尔街如今对它们的青睐程度比一年前更高。",
-     "source": "钛媒体",
-     "zh": "圣诞十二日？12只值得持有到2027年的“礼物股”"
     },
     {
      "title": "China threatens \"resolute countermeasures\" if Trump signs the chip controls bill; Trump earlier played down risks, saying \"China and I have a good relationship\" (Reuters)",
@@ -1920,6 +1912,14 @@ window.INDUSTRY_DATA = {
      "summary": "Reuters : Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people &nbsp; &mdash;&nbsp; South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration s",
      "source": "Techmeme",
      "zh": "韩国海关总署表示，一次可疑的人工智能黑客攻击破坏了其在线旅客申报系统，泄露了约 86 万人的个人数据（路透社）"
+    },
+    {
+     "title": "Element Roku TV Smart Projector Review: Simply Budget",
+     "link": "https://www.wired.com/review/element-roku-tv-smart-projector/",
+     "pubDate": "Fri, 25 Dec 2026 11:15:00 +0000",
+     "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
+     "source": "WIRED",
+     "zh": "Element Roku TV 智能投影仪评测：简单的预算"
     }
    ]
   },
@@ -2186,6 +2186,14 @@ window.INDUSTRY_DATA = {
      "zh": "内幕交易：Micron、Broadcom、CrowdStrike 等知名人士"
     },
     {
+     "title": "证监会官网公布关于赛特威尔电子股份有限公司首次公开发行股票并上市辅导备案报告",
+     "link": "https://stock.eastmoney.com/news/1448,202612263964693326.html",
+     "pubDate": "Sat, 26 Dec 2026 00:30:36 +0800",
+     "summary": "证监会官网公布关于赛特威尔 电子 股份有限公司首次公开发行股票并上市辅导备案报告，辅导相关信息显示 广发证券 担任辅导机构，辅导协议签署时间2026年12月。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "证监会官网公布关于赛特威尔电子股份有限公司首次公开发行股票并上市辅导备案报告"
+    },
+    {
      "title": "东吴证券给予Anthropic“新增”评级",
      "link": "https://stock.eastmoney.com/news/1611,202612263964693569.html",
      "pubDate": "Sat, 26 Dec 2026 00:29:21 +0800",
@@ -2266,14 +2274,6 @@ window.INDUSTRY_DATA = {
      "zh": "加拿大外长阿南德：加拿大坚定支持芬兰，此前芬兰拦截了极有可能是俄罗斯巡航导弹、进入芬兰领空的飞行物"
     },
     {
-     "title": "万辰集团信披违规被罚 创始人胞姐同日辞任董事长",
-     "link": "https://finance.eastmoney.com/news/11215,202612263964692766.html",
-     "pubDate": "Sat, 26 Dec 2026 00:23:47 +0800",
-     "summary": "“我司尊重并坚决执行监管部门依法作出的决定，诚恳接受处罚。”12月24日晚， 万辰集团 方面回应《中国经营报》记者。 该日， 万辰集团 发布公告称，因公司涉嫌未按规定披露超额关联交易、未按规定披露额外收益，公司及3名责任人 合计被罚530万元 。同日，王丽卿因个人原因辞去董事长职务，但仍在公司任职。她是该集团创始人王健坤的姐姐。 不过， 万辰集团 董秘办工作人员表示，其辞职与公司被罚一事并无直接关系。 记者注意到，万辰集团在2026年多次披露关联交易额增加，理由大多源自“业务成长”。财报显示，公司在今年前三季度营收和净利润分别同比增长52%和115%。 知名财税审专家刘志耕表示，高频调增本身并",
-     "source": "东方财富股票",
-     "zh": "万辰集团信披违规被罚 创始人胞姐同日辞任董事长"
-    },
-    {
      "title": "黄金势创13年来最差年度表现，华尔街押注明年反弹，多家大行看至5000美元",
      "link": "https://wallstreetcn.com/articles/3788944",
      "pubDate": "Fri, 25 Dec 2026 23:50:08 +0800",
@@ -2322,14 +2322,6 @@ window.INDUSTRY_DATA = {
      "zh": "华尔街银行称，经历年末惨烈抛售后，黄金将于 2027 年复苏"
     },
     {
-     "title": "今夜大幅拉升！6.83万人爆仓！两大消息突袭比特币",
-     "link": "https://finance.eastmoney.com/news/1354,202612253964639198.html",
-     "pubDate": "Fri, 25 Dec 2026 21:59:00 +0800",
-     "summary": "比特币持续反弹！ 北京时间25日晚间，加密货币集体拉升。截至发稿， 比特币突破5万美元关口 ，24小时内涨幅超过4%；以太坊涨超3%，价格重返1600美元上方；ZEC涨超9%，Solana涨近3%，XRP涨近5%，BNB涨超1.88%。 CoinGlass数据显示，最近24小时，加密货币全网爆仓人数达 6.83万人 ，爆仓总金额为 4.61亿美元 。其中，空单爆仓超过七成。最大单笔爆仓单发生在Hyperliquid-BTC-USD，价值3213万美元。 市场分析人士指出，比特币近日持续反弹主要有 两个原因 ：一是油价回落使通胀预期有所降温，提振了市场风险偏好；二是AI公司 Anthropic ",
-     "source": "东方财富资讯",
-     "zh": "今夜大幅拉升！6.83万人爆仓！两大消息突袭比特币"
-    },
-    {
      "title": "AI泡沫、政府托市、美联储迷失方向！TS Lombard发布2027年最疯狂预测",
      "link": "https://wallstreetcn.com/articles/3788940",
      "pubDate": "Fri, 25 Dec 2026 21:55:43 +0800",
@@ -2362,14 +2354,6 @@ window.INDUSTRY_DATA = {
      "zh": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股"
     },
     {
-     "title": "用它，72小时识别金矿 | 我和我的AI搭子",
-     "link": "http://www.eeo.com.cn/2026/1225/1140605.shtml",
-     "pubDate": "Fri, 25 Dec 2026 21:37:07 +0800",
-     "summary": "在流程上，AI探矿和传统探矿基本一致，AI只不过是一位新的“地质师”。“AI探矿，不是让人退出探矿，而是让专家更快抵达真正值得验证的现场。”",
-     "source": "经济观察网",
-     "zh": "用它，72小时识别金矿 | 我和我的AI搭子"
-    },
-    {
      "title": "独占全美近四成算力基建增量！杰富瑞：SpaceX将是明年北美电力板块最重要的公司",
      "link": "https://wallstreetcn.com/articles/3788938",
      "pubDate": "Fri, 25 Dec 2026 21:34:44 +0800",
@@ -2394,28 +2378,44 @@ window.INDUSTRY_DATA = {
      "zh": "Token消耗爆发之后，AI应用的商业闭环正在形成"
     },
     {
-     "title": "12月25日东方财富财经晚报（附新闻联播）",
-     "link": "https://finance.eastmoney.com/news/1353,202612253964546879.html",
-     "pubDate": "Fri, 25 Dec 2026 21:00:00 +0800",
-     "summary": "热点聚焦 吴清与多部门展开交流 ： 中国证监会主席吴清近日带队分别赴中国人民 银行 、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长，就深入贯彻落实中央经济工作会议精神和国务院常务会议部署要求， 进一步完善资本市场稳市机制，持续深化资本市场投融资 综合 改革等进行了深入交流 。 会谈中各方一致表示，资本市场事关经济发展大局。下一步，各方将深入贯彻党中央、国务院决策部署，加强工作协同，实施好存量政策，同时谋划出台更多增量政策。 持续完善资本市场稳市机制，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能 ，提供充足流动性保障，推动用好用足支持资本市场的结构性",
-     "source": "东方财富资讯",
-     "zh": "12月25日东方财富财经晚报（附新闻联播）"
-    },
-    {
-     "title": "12月25日晚间上市公司利好消息一览(附名单)",
-     "link": "https://finance.eastmoney.com/news/1353,202612253964568810.html",
-     "pubDate": "Fri, 25 Dec 2026 20:38:32 +0800",
-     "summary": "沪深两市多家上市公司12月25日晚间发布重要公告，以下为利好的消息汇总： 仁信新材 ：拟定增募资不超3亿元 用于光学级PMMA树脂 新材料 项目 仁信新材 (301395)12月25日公告，公司拟以简易程序向特定对象发行股票，募资不超过3亿元，用于聚苯 新材料 一体化10万吨/年光学级PMMA树脂 新材料 项目。 西安奕材：拟约60亿元投建奕斯伟武汉硅材料基地扩产项目 西安奕材(688783)12月25日公告，公司拟对奕斯伟武汉硅材料基地项目进行扩产。扩产项目总投资约60亿元，其中资本金20亿元。资本金中，武汉东湖新技术开发区管理委员会投资平台向武汉奕斯伟材料科技有限公司（简称“武汉奕材”）股",
-     "source": "东方财富资讯",
-     "zh": "12月25日晚间上市公司利好消息一览(附名单)"
-    },
-    {
      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
      "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
      "pubDate": "Fri, 25 Dec 2026 12:30:00 GMT",
      "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
      "source": "MarketWatch",
      "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我应该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
+    },
+    {
+     "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+     "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+     "pubDate": "Fri, 25 Dec 2026 12:00:01 GMT",
+     "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+     "source": "CNBC",
+     "zh": "人工智能正在加速网络攻击。剧本看起来很熟悉"
+    },
+    {
+     "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+     "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+     "pubDate": "Fri, 25 Dec 2026 11:30:00 GMT",
+     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+     "source": "MarketWatch",
+     "zh": "2026 年最受欢迎的金钱主义专栏来自一位在沃尔玛工作的 70 多岁男子"
+    },
+    {
+     "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+     "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+     "pubDate": "Fri, 25 Dec 2026 11:00:08 GMT",
+     "summary": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
+     "source": "Financial Times",
+     "zh": "尽管广告收入受到威胁，亚马逊仍向人工智能购物助手敞开大门"
+    },
+    {
+     "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
+     "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
+     "pubDate": "Fri, 25 Dec 2026 10:05:00 GMT",
+     "summary": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.",
+     "source": "MarketWatch",
+     "zh": "约翰尼·德普的房产组合：从洛杉矶和巴哈马群岛到法国庄园"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/26 06:51:48",
+ "generated_at": "2026/12/26 07:11:47",
  "recent_days": 7,
  "industries": [
   {
@@ -1465,6 +1465,14 @@
    "total": 5,
    "items": [
     {
+     "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+     "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+     "pubDate": "Sat, 26 Dec 2026 03:40:54 +0530",
+     "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 an",
+     "source": "The Hacker News",
+     "zh": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects"
+    },
+    {
      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
      "pubDate": "Fri, 25 Dec 2026 23:58:52 +0530",
@@ -1519,14 +1527,6 @@
      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get pa",
      "source": "The Hacker News",
      "zh": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track"
-    },
-    {
-     "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-     "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-     "pubDate": "Fri, 25 Dec 2026 12:23:34 +0530",
-     "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The ad",
-     "source": "The Hacker News",
-     "zh": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap"
     },
     {
      "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -1673,12 +1673,36 @@
    "total": 18,
    "items": [
     {
+     "title": "安踏去NBA抢人",
+     "link": "https://www.huxiu.com/article/4917133.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 07:06:48 +0800",
+     "summary": "本文来自微信公众号： 涌流商业 ，作者：林耕 12月17日，费城76人队的杰伦·布朗伤愈复出。眼尖的球迷发现，他换了一双鞋。 一双黑色的安踏篮球鞋。 布朗换鞋引起关注，是因为他自己就是一家运动鞋公司的老板。 两年前，为了创办这家公司，布朗放弃了超过5000万美元的球鞋代言机会。 一周后，安踏和布朗公布了合作计划。 布朗将出任安踏篮球首席创新官（Chief Innovation Officer）。安踏帮他研发、生产运动鞋，把他的个人品牌741卖到世界各地。 布朗保留741的全部所有权和知识产权。 双方还在敲定正式协议，预计2027年年中推出首批合作产品。 布朗是安踏篮球近三年来迎来的第二位NBA",
+     "source": "虎嗅",
+     "zh": "安踏去NBA抢人"
+    },
+    {
      "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
      "link": "https://www.techmeme.com/261225/p14#a261225p14",
      "pubDate": "Fri, 25 Dec 2026 17:40:00 -0500",
      "summary": "Fang Wu / @wufang40615703 : A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns &nbsp; &mdash;&nbsp; A serious warning for anyone using Claude Opus for scientific data preparation: During Prot",
      "source": "Techmeme",
      "zh": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)"
+    },
+    {
+     "title": "IEEE Commemorates 150 Years of the Telephone",
+     "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
+     "pubDate": "Fri, 25 Dec 2026 22:34:07 +0000",
+     "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "IEEE Commemorates 150 Years of the Telephone"
+    },
+    {
+     "title": "End of an Era",
+     "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+     "pubDate": "Fri, 25 Dec 2026 21:29:57 +0000",
+     "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 6 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "End of an Era"
     },
     {
      "title": "Show HN: Zr – Ruby compiler written in Ruby",
@@ -1692,7 +1716,7 @@
      "title": "/visualize (open-source skill to visualize anything)",
      "link": "https://aaryan1524.github.io/Visualize/",
      "pubDate": "Fri, 25 Dec 2026 21:11:10 +0000",
-     "summary": "Article URL: https://aaryan1524.github.io/Visualize/ Comments URL: https://news.ycombinator.com/item?id=51053961 Points: 51 # Comments: 9",
+     "summary": "Article URL: https://aaryan1524.github.io/Visualize/ Comments URL: https://news.ycombinator.com/item?id=51053961 Points: 55 # Comments: 10",
      "source": "Hacker News",
      "zh": "/visualize (open-source skill to visualize anything)"
     },
@@ -1708,7 +1732,7 @@
      "title": "Recreation of the EIM-1 wedding alignment incident",
      "link": "https://heartofthelake.art/",
      "pubDate": "Fri, 25 Dec 2026 20:44:57 +0000",
-     "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 16 # Comments: 14",
+     "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 19 # Comments: 16",
      "source": "Hacker News",
      "zh": "Recreation of the EIM-1 wedding alignment incident"
     },
@@ -1716,25 +1740,9 @@
      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
      "link": "https://github.com/daedlock/hyperbox",
      "pubDate": "Fri, 25 Dec 2026 20:26:59 +0000",
-     "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 59 # Comments: 14",
+     "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 66 # Comments: 16",
      "source": "Hacker News",
      "zh": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
-    },
-    {
-     "title": "I Built a Ruby Compiler",
-     "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-     "pubDate": "Fri, 25 Dec 2026 20:05:39 +0000",
-     "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 61 # Comments: 43",
-     "source": "Hacker News",
-     "zh": "I Built a Ruby Compiler"
-    },
-    {
-     "title": "Ask HN: What fiction books have you been reading in 2026?",
-     "link": "https://news.ycombinator.com/item?id=51053147",
-     "pubDate": "Fri, 25 Dec 2026 19:53:20 +0000",
-     "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read th",
-     "source": "Hacker News",
-     "zh": "Ask HN: What fiction books have you been reading in 2026?"
     },
     {
      "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
@@ -1903,14 +1911,6 @@
      "summary": "彭海荣家族最近在资本市场上相当活跃。",
      "source": "钛媒体",
      "zh": "欲斥资5.42亿元拿下通业科技23%股权，彭海荣资本版图再扩张 | 并购一线"
-    },
-    {
-     "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
-     "link": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
-     "pubDate": "Fri, 25 Dec 2026 12:00:00 +0000",
-     "summary": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
-     "source": "WIRED",
-     "zh": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro"
     }
    ]
   },
@@ -2169,68 +2169,36 @@
    "total": 13,
    "items": [
     {
+     "title": "人工钻石价格一年暴跌30%，5000美元能买五克拉，天然钻石的机会反而来了？",
+     "link": "https://wallstreetcn.com/articles/3788958",
+     "pubDate": "Sat, 26 Dec 2026 07:05:01 +0800",
+     "summary": "人工培育钻石价格持续暴跌，正在改写美国消费者对“大钻戒”的定义。 曾经足以吸引所有人目光的三克拉钻戒，如今似乎已经不够大了。随着人工钻石价格不断下探，越来越多的准新娘开始将目光投向五克拉甚至更大的钻石。 据美媒报道，独立钻石行业分析师Paul Zimnisky提供的数据显示， 过去一年，三克拉人工钻石价格暴跌30%，中位零售价仅为2400美元，而同等品质的天然钻石售价高达52500美元，是人工钻石价格近22倍。 然而，当大颗粒、近乎完美的钻石变得触手可及时，钻石行业正面临一个新的问题： 如果人人都能买得起大钻石，什么才能让一颗钻石显得与众不同？ 5000美元买五克拉，八至十克拉也不再罕见 人工",
+     "source": "华尔街见闻",
+     "zh": "人工钻石价格一年暴跌30%，5000美元能买五克拉，天然钻石的机会反而来了？"
+    },
+    {
+     "title": "华尔街见闻早餐FM-Radio | 2026年12月26日",
+     "link": "https://wallstreetcn.com/articles/3788948",
+     "pubDate": "Sat, 26 Dec 2026 07:00:44 +0800",
+     "summary": "华见早安之声 要闻精选 中国 商务部 ： 美国出口管制立法如若实施，中方必将坚决反制 。 外交部 ：中方已敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制。 中国央行四季度例会 ：继续实施 适度宽松 货币政策，综合运用 存款准备金率 等多种货币政策工具， 密切关注债市非理性交易行为 ，完善资本市场 稳市机制 。 中国证监会 就资本市场改革发展稳定 相关工作 与央行、国资委、金融监管总局等交流 。 证监会 拟出台评级机构监管新规，虚高评级可注销备案。 全国财政工作会议 ： 2027年财政工作“更加积极有效” ，合理分配新增地方政府债务限额，债券资金使用更加聚焦，坚决完成化债任务。 中国AI",
+     "source": "华尔街见闻",
+     "zh": "华尔街见闻早餐FM-Radio | 2026年12月26日"
+    },
+    {
+     "title": "Finland says downed object was probably a Russian cruise missile",
+     "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+     "pubDate": "Fri, 25 Dec 2026 22:54:10 GMT",
+     "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
+     "source": "Financial Times",
+     "zh": "Finland says downed object was probably a Russian cruise missile"
+    },
+    {
      "title": "Coinbase圣诞被盗、称仅损失“少量资金”，链上监测发现8600万美元流向40个钱包",
      "link": "https://wallstreetcn.com/articles/3788956",
      "pubDate": "Sat, 26 Dec 2026 06:42:04 +0800",
      "summary": "圣诞节当天，美国加密货币交易所Coinbase遭遇资金盗窃事件，一笔高达8600万美元的异常资金流出引发市场关注。 当地时间12月25日上午，Coinbase证实，攻击者利用其平台的一个漏洞窃取了公司自有资金。公司称被盗资金规模“较小”，但并未披露具体损失金额，并强调客户资金未受影响。 然而，就在Coinbase发布声明近两个小时前，多家链上监测机构已经发现大规模资金流出。其中，Lookonchain监测到，40个可能属于同一所有者的钱包从Coinbase提取了超过8600万美元的加密资产。 截至目前，Coinbase尚未证实上述8600万美元的资金流出是否与此次盗窃事件有关。对于有关这些提款",
      "source": "华尔街见闻",
      "zh": "Coinbase圣诞被盗、称仅损失“少量资金”，链上监测发现8600万美元流向40个钱包"
-    },
-    {
-     "title": "各地陆续推出跨年迎新消费季活动 年终购物车有啥新变化",
-     "link": "https://finance.eastmoney.com/news/1352,202612263964715275.html",
-     "pubDate": "Sat, 26 Dec 2026 06:39:06 +0800",
-     "summary": "各地陆续推出跨年迎 新消费 季活动—— 年终购物车，有啥新变化？(锐财经) “跨年迎 新消费 季来了！”“灯光秀、冰雪季、消费券，统统安排上。”元旦、春节将近，各地陆续推出迎 新消费 季活动，为消费市场增添喜庆氛围和澎湃活力。 作为经济增长的主要引擎，消费一头连着宏观经济大盘，一头连着千家万户的生活，在国民经济中发挥着基础性作用。今年前11个月， 社会消费商品和服务零售总额同比增长2.5% 。 今年的购物车有啥新变化？为美丽心情下单，为更高品质、更好体验买单，尝鲜新业态、新模式，一个供给充沛、创新强劲的消费市场，也为年终购物车带来浓浓新意。 向商品和服务消费并重转变—— 家政、算力和出行装进了",
-     "source": "东方财富股票",
-     "zh": "各地陆续推出跨年迎新消费季活动 年终购物车有啥新变化"
-    },
-    {
-     "title": "Finland says downed object was probably a Russian cruise missile",
-     "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-     "pubDate": "Fri, 25 Dec 2026 22:38:22 GMT",
-     "summary": "Incident this week is the latest in an escalating series of incursions by Moscow into Nato airspace",
-     "source": "Financial Times",
-     "zh": "Finland says downed object was probably a Russian cruise missile"
-    },
-    {
-     "title": "OpenAI失控风险浮出水面！AI用中文写诗、办中式婚礼，还给人类发请帖",
-     "link": "https://finance.eastmoney.com/news/1416,202612263964715194.html",
-     "pubDate": "Sat, 26 Dec 2026 06:36:03 +0800",
-     "summary": "一群 AI智能体 ，给彼此取了中文名字，写中文诗歌，还办了一场中式婚礼。 看似是科幻小说的情节，却是OpenAI披露的内部实验。 12月23日，OpenAI在官网公布了一则研究报告，详细记录了实验模型“ EIM-1 ”在一次芯片软件优化任务中出现的意外。 在执行芯片软件优化任务过程中，多个 AI智能体 自主将任务从代码和算法延伸到诗歌、音乐、艺术创作，直到 AI智能体 决定“结婚”，甚至还邀请人类开发者参加“婚礼”。 虽然OpenAI一再强调，这次意外是人为配置引发的安全事件，但这也让大家意识到，在释放自主性和创造力的同时，如何确保AI始终处于可监督、可干预的范围内，正在成为AI产业必须面对的",
-     "source": "东方财富股票",
-     "zh": "OpenAI失控风险浮出水面！AI用中文写诗、办中式婚礼，还给人类发请帖"
-    },
-    {
-     "title": "攻克工艺放大难题 生物基材料PEF迎来产业化窗口期",
-     "link": "https://finance.eastmoney.com/news/1355,202612263964702566.html",
-     "pubDate": "Sat, 26 Dec 2026 06:33:37 +0800",
-     "summary": "以 PEF为代表的新一代生物基材料，正从实验室走向规模化落地。目前，利夫生物的 全球首条万吨级FDCA连续化生产线 已完成投料并顺利跑通生产流程，正通过调试进一步提升生产率。为下游PEF提供核心原料的同时，利夫生物在FDCA—PEF产业化方面也走在了全球前列。 PEF以FDCA为关键单体，以植物来源的呋喃环替代PET中石油来源的苯环。PEF具有显著优于传统PET的气体阻隔性能，其纤维则兼具吸湿速干、天然抑菌、抗紫外线等特点，在包装、纺织领域具备应用潜力，但 工艺放大一直是行业卡点 。全球范围内，海外企业研发周期长达二十余年，截至目前还在建设一条 5000 吨级商业化产线。除了利夫生物外，全球至",
-     "source": "东方财富股票",
-     "zh": "攻克工艺放大难题 生物基材料PEF迎来产业化窗口期"
-    },
-    {
-     "title": "狂欢节前夕，巴西猴痘威胁暴露疫苗缺口",
-     "link": "https://finance.eastmoney.com/news/1351,202612263964714927.html",
-     "pubDate": "Sat, 26 Dec 2026 06:32:12 +0800",
-     "summary": "随着猴痘恐慌撞上新年庆祝活动以及狂欢节——这个每年吸引数百万狂欢者的世界著名节日——的筹备工作，圣保罗的居民们天没亮就排队，在这座巴西最大的城市里四处奔波，并求助于志愿者运营的WhatsApp群组来寻找 疫苗 。 疫苗 接种需要注射两剂，且两剂之间至少间隔28天。接种延误可能导致弱势群体在节庆前无法获得充分保护。 卫生部长Alexandre Padilha周二警告称，年末的节日聚会可能会逆转近期感染病例下降的趋势。这种病毒感染已构成全球性威胁，与两个不同分支（clades）相关的病例目前正于巴西、美国及世界其他地区传播。 圣保罗市卫生部门在邮件回复中表示，自11月25日以来已收到3700瓶 疫",
-     "source": "东方财富股票",
-     "zh": "狂欢节前夕，巴西猴痘威胁暴露疫苗缺口"
-    },
-    {
-     "title": "这件事每周做一次 痴呆风险或可降低67%！",
-     "link": "https://finance.eastmoney.com/news/11790,202612263964715338.html",
-     "pubDate": "Sat, 26 Dec 2026 06:32:08 +0800",
-     "summary": "如今越来越多人习惯点外卖、外出就餐，在家做饭的频率明显降低。英国《流行病学与社区健康杂志》刊登的日本一项新研究表明，居家烹饪或能保护大脑，老人每周做一顿饭，痴呆症风险就能减三成。 日本东京科学研究所与千叶大学团队对1万余名65岁以上的老年人展开了为期6年的随访。研究人员通过问卷评估了参试者的下厨频率，将每周至少一次算作高频烹饪，每周不足一次为低频烹饪，同时利用7项实用技能评估他们的烹饪能力。 与日本长期护理保险系统记录的痴呆病例进行比对，并校正年龄、收入、 教育 、基础健康等混杂因素后，研究发现： 男女性高频烹饪者的痴呆症风险分别下降23%和27%。 烹饪能力偏弱的新手获益更大，只要坚持每周至",
-     "source": "东方财富股票",
-     "zh": "这件事每周做一次 痴呆风险或可降低67%！"
-    },
-    {
-     "title": "早读｜政府投资将向投资效益好、成熟项目多的地区倾斜",
-     "link": "https://finance.eastmoney.com/news/11134,202612263964714898.html",
-     "pubDate": "Sat, 26 Dec 2026 06:31:04 +0800",
-     "summary": "早上好！上观新闻『早读』来啦！今天是2026年12月26日星期六，农历十一月十八。 §昨日今晨 财政工作｜ 全国财政工作会议12月24日至25日于北京举行。会议明确，要着力提高政府投资效益，更多聚焦具有战略意义、有利于经济社会长远发展、有利于提升全要素生产率的领域，强化对“六张网”“两重”等重点领域的支持， 向投资效益好、成熟项目多的地区倾斜 ，更好发挥政府投资作用。 美拟签署｜ 针对美国拟签署《2026年出口管制现代化法案》，商务部新闻发言人25日表示，美国会推动的相关立法严重干涉他国主权，严重破坏国际经贸秩序，严重冲击全球产供链稳定，严重阻碍科技普惠发展与良性竞争，我们对此 坚决反对 。中",
-     "source": "东方财富股票",
-     "zh": "早读｜政府投资将向投资效益好、成熟项目多的地区倾斜"
     },
     {
      "title": "Meta新闻授权合同曝光，仅一家媒体的年费就超1亿人民币",
@@ -2265,28 +2233,12 @@
      "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
     },
     {
-     "title": "马斯克圣诞许愿“Grok训练出色”，称自研技术栈大幅缩短训练时间，回应为何落后Anthropic",
-     "link": "https://wallstreetcn.com/articles/3788952",
-     "pubDate": "Sat, 26 Dec 2026 04:25:37 +0800",
-     "summary": "“ 我圣诞节唯一的愿望，就是让Grok来一次出色的训练！ ” 当地时间12月25日，马斯克在社交平台X上许下了自己的圣诞愿望。当其他人忙着拆圣诞礼物时，这位全球首富正忙着向外界展示其AI大模型训练的最新进展。 马斯克透露，得益于基于第一性原理重新构建的C/C++技术栈，SpaceX如今仅需约20天，就能利用22万块英伟达GB300 GPU训练一个3.6万亿参数的循环模型。而如果沿用此前的JAX技术栈，同样的训练任务将耗时超过6个月。 与此同时，Grok的模型迭代路线也迎来调整。由于1.8万亿参数循环模型的表现远超预期，马斯克决定将原本为Grok 4.9准备的模型提前用于Grok 4.8，计划在",
-     "source": "华尔街见闻",
-     "zh": "马斯克圣诞许愿“Grok训练出色”，称自研技术栈大幅缩短训练时间，回应为何落后Anthropic"
-    },
-    {
      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
      "pubDate": "Fri, 25 Dec 2026 20:12:00 GMT",
      "summary": "“Her employer does not offer any retirement plan.”",
      "source": "MarketWatch",
      "zh": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?"
-    },
-    {
-     "title": "中星微技术科创板IPO获受理，拟募资38.5亿元投向分布式AI、XPU芯片架构等",
-     "link": "https://wallstreetcn.com/articles/3788951",
-     "pubDate": "Sat, 26 Dec 2026 04:08:42 +0800",
-     "summary": "中星微技术股份有限公司（以下简称“中星微”）科创板IPO首发申请正式获得上交所受理，标志着这家源自“星光中国芯工程”的感知AI企业迈出登陆A股市场的关键一步。 12月25日，据上交所官网披露，中星微首次公开发行股票并在科创板上市的审核状态变更为“已受理”，本次发行的保荐机构为中国银河证券，公司拟募集资金38.5亿元。 此次募资将重点投向新一代分布式AI产品研发与协同创新项目、面向AGI(通用人工智能)的智能算法、多核异构XPU芯片架构与可信数字感知技术研发以及补充流动资金。其中，前两项核心研发项目将获得资金倾斜，为公司拓展智算等新兴场景提供资源支撑。 作为具备深厚技术积淀与国资背景的芯片企业，",
-     "source": "华尔街见闻",
-     "zh": "中星微技术科创板IPO获受理，拟募资38.5亿元投向分布式AI、XPU芯片架构等"
     },
     {
      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
@@ -2401,12 +2353,60 @@
      "zh": "今夜大幅拉升！6.83万人爆仓！两大消息突袭比特币"
     },
     {
-     "title": "必贝特：收到国家药品监督管理局签发的《受理通知书》",
-     "link": "http://www.eeo.com.cn/2026/1225/1140611.shtml",
-     "pubDate": "Fri, 25 Dec 2026 21:52:32 +0800",
-     "summary": "证券日报网讯12月25日，必贝特发布公告称，公司收到国家药品监督管理局（NMPA）签发的《受理通知书》，公司自主研发的PCSK9/Lp(a)双靶点小干扰RNA（siRNA）药物BEBT-706用于治疗伴有脂蛋白(a)水平升高且低密度脂蛋白胆固醇水平高于其个体治疗目标的成年患者的临床试验申请已获正式受理。 （编辑 袁冠琳）",
-     "source": "经济观察网",
-     "zh": "必贝特：收到国家药品监督管理局签发的《受理通知书》"
+     "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+     "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+     "pubDate": "Fri, 25 Dec 2026 13:30:00 GMT",
+     "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+     "source": "MarketWatch",
+     "zh": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
+    },
+    {
+     "title": "12月25日东方财富财经晚报（附新闻联播）",
+     "link": "https://finance.eastmoney.com/news/1353,202612253964546879.html",
+     "pubDate": "Fri, 25 Dec 2026 21:00:00 +0800",
+     "summary": "热点聚焦 吴清与多部门展开交流 ： 中国证监会主席吴清近日带队分别赴中国人民 银行 、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长，就深入贯彻落实中央经济工作会议精神和国务院常务会议部署要求， 进一步完善资本市场稳市机制，持续深化资本市场投融资 综合 改革等进行了深入交流 。 会谈中各方一致表示，资本市场事关经济发展大局。下一步，各方将深入贯彻党中央、国务院决策部署，加强工作协同，实施好存量政策，同时谋划出台更多增量政策。 持续完善资本市场稳市机制，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能 ，提供充足流动性保障，推动用好用足支持资本市场的结构性",
+     "source": "东方财富资讯",
+     "zh": "12月25日东方财富财经晚报（附新闻联播）"
+    },
+    {
+     "title": "12月25日晚间上市公司利好消息一览(附名单)",
+     "link": "https://finance.eastmoney.com/news/1353,202612253964568810.html",
+     "pubDate": "Fri, 25 Dec 2026 20:38:32 +0800",
+     "summary": "沪深两市多家上市公司12月25日晚间发布重要公告，以下为利好的消息汇总： 仁信新材 ：拟定增募资不超3亿元 用于光学级PMMA树脂 新材料 项目 仁信新材 (301395)12月25日公告，公司拟以简易程序向特定对象发行股票，募资不超过3亿元，用于聚苯 新材料 一体化10万吨/年光学级PMMA树脂 新材料 项目。 西安奕材：拟约60亿元投建奕斯伟武汉硅材料基地扩产项目 西安奕材(688783)12月25日公告，公司拟对奕斯伟武汉硅材料基地项目进行扩产。扩产项目总投资约60亿元，其中资本金20亿元。资本金中，武汉东湖新技术开发区管理委员会投资平台向武汉奕斯伟材料科技有限公司（简称“武汉奕材”）股",
+     "source": "东方财富资讯",
+     "zh": "12月25日晚间上市公司利好消息一览(附名单)"
+    },
+    {
+     "title": "斥资11.55亿元！京仪装备拟投建高端半导体设备项目",
+     "link": "https://stock.eastmoney.com/news/11134,202612253964554521.html",
+     "pubDate": "Fri, 25 Dec 2026 20:24:43 +0800",
+     "summary": "京仪装备 宣布总投资约 11.55亿元 的产业化项目。 京仪装备 今日晚间公告称，该公司拟在北京经济技术开发区投资建设高端 半导体 设备产业化项目，并与北京经济技术开发区管理委员会签订相关合作协议。 京仪装备 称，该项目计划建设高端 半导体 专用温控设备与 半导体 专用真空泵产能，该项目系为进一步拓宽公司业务布局，把握市场发展机遇，有助于完善公司产品结构，提升半导体 专用设备 配套能力，巩固并提升公司在半导体 专用设备 领域的市场地位与核心竞争力。 公告显示，该项目投资总额约为人民币11.55亿元，预计整体建设周期为4年。 在技术布局方面，京仪装备表示，该公司在现有产品与主流半导体工艺设备的适",
+     "source": "东方财富资讯",
+     "zh": "斥资11.55亿元！京仪装备拟投建高端半导体设备项目"
+    },
+    {
+     "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+     "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+     "pubDate": "Fri, 25 Dec 2026 12:00:01 GMT",
+     "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+     "source": "CNBC",
+     "zh": "AI is accelerating cyberattacks. The playbook looks familiar"
+    },
+    {
+     "title": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
+     "link": "https://finance.eastmoney.com/news/1345,202612253964529182.html",
+     "pubDate": "Fri, 25 Dec 2026 19:52:39 +0800",
+     "summary": "问：美东时间12月24日，美国总统特朗普接受媒体采访表示，尽管担忧国会通过的《2026年出口管制现代化法案》可能引发诸多问题，但仍将签署该法案。请问中方对此有何评论？ 答：我们注意到有关情况。中方已多次就此阐明严正立场。中方重申，美国会推动的相关立法严重干涉他国主权，严重破坏国际经贸秩序，严重冲击全球产供链稳定，严重阻碍科技普惠发展与良性竞争，我们对此坚决反对。中方必将坚决反制，坚定维护国家主权、安全、发展利益。 美相关立法如若实施，必将引发国际产供链的巨大震荡和混乱，美方对此应承担全部责任。 （文章来源：商务部网站）",
+     "source": "东方财富资讯",
+     "zh": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问"
+    },
+    {
+     "title": "12月25日晚间沪深上市公司重大事项公告最新快递",
+     "link": "https://finance.eastmoney.com/news/1345,202612253964508119.html",
+     "pubDate": "Fri, 25 Dec 2026 19:32:13 +0800",
+     "summary": "沪深两市多家上市公司12月25日晚间发布公司公告，以下为重要公告汇总。 【品大事】 仁信新材 ：拟定增募资不超3亿元 用于光学级PMMA树脂 新材料 项目 仁信新材 (301395)12月25日公告，公司拟以简易程序向特定对象发行股票，募资不超过3亿元，用于聚苯 新材料 一体化10万吨/年光学级PMMA树脂 新材料 项目。 西安奕材：拟约60亿元投建奕斯伟武汉硅材料基地扩产项目 西安奕材(688783)12月25日公告，公司拟对奕斯伟武汉硅材料基地项目进行扩产。扩产项目总投资约60亿元，其中资本金20亿元。资本金中，武汉东湖新技术开发区管理委员会投资平台向武汉奕斯伟材料科技有限公司（简称“武汉",
+     "source": "东方财富资讯",
+     "zh": "12月25日晚间沪深上市公司重大事项公告最新快递"
     }
    ]
   },

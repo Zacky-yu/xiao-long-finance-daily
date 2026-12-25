@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/26 00:09:54",
+ "generated_at": "2026/12/26 00:16:48",
  "recent_days": 7,
  "industries": [
   {
@@ -225,14 +225,6 @@
      "zh": "离谱，OpenAI的模型办了个国风游戏版婚礼…"
     },
     {
-     "title": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
-     "link": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models",
-     "pubDate": "Thu, 24 Dec 2026 13:00:00 +0000",
-     "summary": "What can you build with Claude Code over the holidays? How about your own AI podcast generator, investment research team, or murder mystery game? Here are 5 fun projects to try during the break.",
-     "source": "KDnuggets",
-     "zh": "假期期间构建的 5 个有趣项目（克劳德代码 + 本地模型）"
-    },
-    {
      "title": "AI is giving people an extreme case of future shock",
      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
      "pubDate": "Thu, 24 Dec 2026 10:00:00 +0000",
@@ -247,6 +239,14 @@
      "summary": "在算力受限时轻量运行，在面对复杂任务时进行更充分的计算。",
      "source": "机器之心",
      "zh": "让大模型像手风琴一样伸缩，清华开源Loop Transformer新架构"
+    },
+    {
+     "title": "国产GPU最值得冲的大会！摩尔线程MDC将亮出「训练」与「光追」两张王牌",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082804&idx=2&sn=0e5703fcfc652328e69b73d553f413a9",
+     "pubDate": "Thu, 24 Dec 2026 16:00:00 +0800",
+     "summary": "MDC 2026，北京揭晓！",
+     "source": "机器之心",
+     "zh": "国产GPU最值得冲的大会！摩尔线程MDC将亮出「训练」与「光追」两张王牌"
     }
    ]
   },
@@ -1681,6 +1681,14 @@
    "total": 18,
    "items": [
     {
+     "title": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
+     "link": "https://www.tmtpost.com/8253796.html",
+     "pubDate": "Sat, 26 Dec 2026 00:13:05 +0800",
+     "summary": "\"We look for companies that history books will be written about, like a Tesla or a SpaceX,\" said Steve Jurvetson, a prominent venture capitalist who invested in Tesla and SpaceX in their initial stages.",
+     "source": "钛媒体",
+     "zh": "Steve Jurvetson 表示人工智能“更像是养育孩子而不是编程”"
+    },
+    {
      "title": "Sources: Amazon is in talks to connect with OpenAI&apos;s and Meta&apos;s AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
      "link": "https://www.techmeme.com/261225/p10#a261225p10",
      "pubDate": "Fri, 25 Dec 2026 10:35:01 -0500",
@@ -1695,6 +1703,14 @@
      "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your accou",
      "source": "Hacker News",
      "zh": "询问 HN：Anthropic 是否使用选择退出的 Claude 轨迹来构建 RL 环境？"
+    },
+    {
+     "title": "Show HN: Pinterest for Sideprojects",
+     "link": "https://hacklab.so",
+     "pubDate": "Fri, 25 Dec 2026 15:27:18 +0000",
+     "summary": "I wanted to have a place where I can see all the amazing things people are building over Christmas so here it is. I would love to see what u guys are working on and get any feedback about it. eventually I would like to have a single place where I can checkout the most mindblowing things that are hap",
+     "source": "Hacker News",
+     "zh": "显示 HN：Pinterest 的副项目"
     },
     {
      "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
@@ -1748,7 +1764,7 @@
      "title": "The Grug Brained AI-Developer: An LLM Appendix",
      "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
      "pubDate": "Fri, 25 Dec 2026 14:59:14 +0000",
-     "summary": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 21 # Comments: 1",
+     "summary": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 30 # Comments: 3",
      "source": "Hacker News",
      "zh": "Grug Brained AI 开发人员：LLM 附录"
     },
@@ -1756,7 +1772,7 @@
      "title": "Found a backdoor on my NixOS laptop",
      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
      "pubDate": "Fri, 25 Dec 2026 14:59:10 +0000",
-     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 115 # Comments: 20",
+     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 140 # Comments: 42",
      "source": "Hacker News",
      "zh": "在我的 NixOS 笔记本电脑上发现后门"
     },
@@ -1777,10 +1793,18 @@
      "zh": "Coinbase 表示，在分析师标记出约 8000 万美元的提款后，攻击者利用漏洞窃取了“少量”公司现金，而不是客户资金（Helen Partz/Cointelegraph）"
     },
     {
+     "title": "圣诞十二日？12只值得持有到2027年的“礼物股”",
+     "link": "https://www.tmtpost.com/8253761.html",
+     "pubDate": "Fri, 25 Dec 2026 22:26:27 +0800",
+     "summary": "送你一份小礼物：从罗素1000指数成分股中挑出的12只股票，华尔街如今对它们的青睐程度比一年前更高。",
+     "source": "钛媒体",
+     "zh": "圣诞十二日？12只值得持有到2027年的“礼物股”"
+    },
+    {
      "title": "Coinbase Hack – $80M+ Stolen",
      "link": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
      "pubDate": "Fri, 25 Dec 2026 14:24:43 +0000",
-     "summary": "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 68 # Comments: 9",
+     "summary": "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 82 # Comments: 10",
      "source": "Hacker News",
      "zh": "Coinbase 黑客攻击 – 价值 8000 万美元以上被盗"
     },
@@ -1799,14 +1823,6 @@
      "summary": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity. Comments U",
      "source": "Hacker News",
      "zh": "Show HN：Swift Native – Swift 中的 iOS 和 Android 应用程序，支持热重载"
-    },
-    {
-     "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
-     "link": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
-     "pubDate": "Fri, 25 Dec 2026 14:00:12 +0000",
-     "summary": "Article URL: https://codewithrails.com/blog/ruby-4-1-whats-new/ Comments URL: https://news.ycombinator.com/item?id=51049653 Points: 15 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "与 Ruby 4.0 和 3.4 相比，Ruby 4.1 中的新增功能"
     },
     {
      "title": "Sources: the Frontier Model Forum is coordinating AI firms&apos; compliance with Trump&apos;s voluntary safety accord, retaining outside counsel to formalize its work (The Information)",
@@ -1879,22 +1895,6 @@
      "summary": "卡住FSD在中国普及的，不只是价格。",
      "source": "钛媒体",
      "zh": "FSD正开向全球，谁来给中国的智驾定价？"
-    },
-    {
-     "title": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
-     "link": "https://www.tmtpost.com/8252822.html",
-     "pubDate": "Fri, 25 Dec 2026 19:07:08 +0800",
-     "summary": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
-     "source": "钛媒体",
-     "zh": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意"
-    },
-    {
-     "title": "Anthropic要建一座黄金图书馆，装下人类几千年的知识",
-     "link": "https://www.tmtpost.com/8252005.html",
-     "pubDate": "Fri, 25 Dec 2026 19:07:05 +0800",
-     "summary": "数学家省略了几个字，Claude补了25238行代码",
-     "source": "钛媒体",
-     "zh": "Anthropic要建一座黄金图书馆，装下人类几千年的知识"
     },
     {
      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",

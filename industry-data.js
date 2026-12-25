@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/26 01:09:55",
+ "generated_at": "2026/12/26 01:30:02",
  "recent_days": 7,
  "industries": [
   {
@@ -103,7 +103,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 00:00:00 -0500",
      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, ",
      "source": "arXiv cs.AI",
-     "zh": "叙事供应链：在法学硕士培训、提炼和部署交接中界定行为安全证据"
+     "zh": "叙事供应链：跨法学硕士培训、提炼和部署交接的行为安全证据范围"
     },
     {
      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
@@ -679,7 +679,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 18:40:01 +0000",
      "summary": "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside. more…",
      "source": "Electrek",
-     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技驾驶室 [视频]"
+     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技座舱 [视频]"
     },
     {
      "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
@@ -1071,7 +1071,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 09:30:00 +0000",
      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
      "source": "STAT News",
-     "zh": "STAT+：重大医疗改革的三大障碍可能会阻碍新国会"
+     "zh": "STAT+：重大医疗改革的 3 个障碍可能会阻碍新国会"
     },
     {
      "title": "Opinion: Women’s health needs more than recognition. It needs science",
@@ -1271,7 +1271,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
      "summary": "The James Webb Space Telescope launched five years ago on Christmas Day 2021; since then, it has given scientists some incredible gifts, some of which were complete surprises.",
      "source": "Space.com",
-     "zh": "詹姆斯·韦伯太空望远镜成立 5 周年！看看 NASA 旗舰太空望远镜送给天文学家的 5 件宇宙礼物"
+     "zh": "詹姆斯·韦伯太空望远镜诞生 5 周年！看看 NASA 旗舰太空望远镜送给天文学家的 5 件宇宙礼物"
     },
     {
      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
@@ -1674,6 +1674,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "China&apos;s humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
+     "link": "https://www.techmeme.com/261225/p11#a261225p11",
+     "pubDate": "Fri, 25 Dec 2026 12:25:01 -0500",
+     "summary": "Financial Times : China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years &nbsp; &mdash;&nbsp; China's rapidly growing ranks of humanoid robots began 2026 on a high, boxing and backflipping their way i",
+     "source": "Techmeme",
+     "zh": "中国仿人机器人产业预计2026年机器人出货量将超过5万台，但已出现泡沫迹象；过去两年近30家公司倒闭（金融时报）"
+    },
+    {
+     "title": "I think I suffer from what I'd call AGI nihilism",
+     "link": "https://twitter.com/nicbstme/status/2135928039590805633",
+     "pubDate": "Fri, 25 Dec 2026 16:47:52 +0000",
+     "summary": "Article URL: https://twitter.com/nicbstme/status/2135928039590805633 Comments URL: https://news.ycombinator.com/item?id=51051239 Points: 18 # Comments: 6",
+     "source": "Hacker News",
+     "zh": "我想我患有所谓的 AGI 虚无主义"
+    },
+    {
      "title": "上海最大的贸易伙伴，换人了",
      "link": "https://www.huxiu.com/article/4917131.html?f=rss",
      "pubDate": "Sat, 26 Dec 2026 00:36:09 +0800",
@@ -1701,7 +1717,7 @@ window.INDUSTRY_DATA = {
      "title": "Christmas HN Edition?",
      "link": "https://news.ycombinator.com/item?id=51050983",
      "pubDate": "Fri, 25 Dec 2026 16:21:43 +0000",
-     "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things. Comments URL: https://news.ycombinator.com/item?id=51050983 Points: 19 # Comments: 10",
+     "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things. Comments URL: https://news.ycombinator.com/item?id=51050983 Points: 37 # Comments: 14",
      "source": "Hacker News",
      "zh": "圣诞节 HN 版？"
     },
@@ -1749,7 +1765,7 @@ window.INDUSTRY_DATA = {
      "title": "Inference Cooperative is AI under users' control",
      "link": "https://docs.inference.coop/",
      "pubDate": "Fri, 25 Dec 2026 15:49:54 +0000",
-     "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 28 # Comments: 1",
+     "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 56 # Comments: 8",
      "source": "Hacker News",
      "zh": "合作推理是用户控制下的人工智能"
     },
@@ -1789,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
      "link": "https://news.ycombinator.com/item?id=51050386",
      "pubDate": "Fri, 25 Dec 2026 15:19:36 +0000",
-     "summary": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts/apps? Comments URL: https://news.ycombinator.com/item?id=51050386 Points: 14 # Comments: 9",
+     "summary": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts/apps? Comments URL: https://news.ycombinator.com/item?id=51050386 Points: 24 # Comments: 20",
      "source": "Hacker News",
      "zh": "询问 HN：网络攻击和数据泄露 – 您会做什么？"
     },
@@ -1829,17 +1845,9 @@ window.INDUSTRY_DATA = {
      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
      "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
      "pubDate": "Fri, 25 Dec 2026 14:59:14 +0000",
-     "summary": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 42 # Comments: 8",
+     "summary": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 52 # Comments: 9",
      "source": "Hacker News",
      "zh": "Grug Brained AI 开发人员：法学硕士附录（2025 年）"
-    },
-    {
-     "title": "Found a backdoor on my NixOS laptop",
-     "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-     "pubDate": "Fri, 25 Dec 2026 14:59:10 +0000",
-     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 210 # Comments: 77",
-     "source": "Hacker News",
-     "zh": "在我的 NixOS 笔记本电脑上发现后门"
     },
     {
      "title": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)",
@@ -1904,14 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "Aaron Mok / Inc : AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers &nbsp; &mdash;&nbsp; Exclusive: Plaud has raised a $73 million series A. Can its hardware-first approach compete with app",
      "source": "Techmeme",
      "zh": "AI 录音设备制造商 Plaud 从 Vertex 和 Carbide 等投资者那里筹集了 7300 万美元的 A 轮融资，估值为 10 亿美元；它拥有 3M 用户和 8K 商业客户（Aaron Mok/Inc）"
-    },
-    {
-     "title": "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)",
-     "link": "https://www.techmeme.com/261225/p5#a261225p5",
-     "pubDate": "Fri, 25 Dec 2026 06:20:03 -0500",
-     "summary": "Reuters : Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people &nbsp; &mdash;&nbsp; South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration s",
-     "source": "Techmeme",
-     "zh": "韩国海关总署表示，一次可疑的人工智能黑客攻击破坏了其在线旅客申报系统，泄露了约 86 万人的个人数据（路透社）"
     }
    ]
   },
@@ -2170,6 +2170,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "SoftBank’s $500B Ohio data center bet tested by unit IPO pause: Bloomberg",
+     "link": "https://seekingalpha.com/news/4686720-softbanks-500b-ohio-data-center-bet-tested-by-unit-ipo-pause-bloomberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 12:22:38 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "软银 500B 美元的俄亥俄州数据中心押注因单位 IPO 暂停而受到考验：彭博社"
+    },
+    {
+     "title": "马斯克：SpaceX(SPCX.O)目前正在训练参数规模达3.6万亿的循环模型",
+     "link": "https://stock.eastmoney.com/news/1611,202612263964697798.html",
+     "pubDate": "Sat, 26 Dec 2026 01:15:04 +0800",
+     "summary": "马斯克： SpaceX (SPCX.O)目前正在训练参数规模达3.6万亿的循环模型，预计约20天完成训练。该模型采用k=2循环架构，训练数据规模约为130万亿Token，使用22万颗GB300芯片进行训练。 SpaceX 自主开发的C/C++训练软件栈显著提升了训练效率，相比之下，旧版JAX软件栈受GPU扩展能力限制，完成同等训练任务预计需要超过6个月。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "马斯克：SpaceX(SPCX.O)目前正在训练参数规模达3.6万亿的循环模型"
+    },
+    {
+     "title": "市场消息：以色列国防部长要求该国总检察长审查前总理滥用职权",
+     "link": "https://finance.eastmoney.com/news/1351,202612263964698818.html",
+     "pubDate": "Sat, 26 Dec 2026 01:14:48 +0800",
+     "summary": "市场消息：以色列国防部长阿维格多·利伯曼周五要求该国总检察长审查是否应就前总理本雅明·内塔尼亚胡涉嫌滥用职权下令准备对伊朗发动袭击一事展开刑事调查。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "市场消息：以色列国防部长要求该国总检察长审查前总理滥用职权"
+    },
+    {
+     "title": "本周机构重点聚焦半导体产业链 中际旭创成调研“团宠”",
+     "link": "https://stock.eastmoney.com/news/11134,202612263964695040.html",
+     "pubDate": "Sat, 26 Dec 2026 01:13:40 +0800",
+     "summary": "本周（12月21日—25日）共有 125家A股上市公司 接受机构投资者调研。从赚钱效应看，超三成机构调研公司周内实现正收益，其中， 恒锋工具 涨39.59%； 天融信 8天4板，本周累计涨23.47%； 麦加芯彩 涨11.9%。 热门调研标的方面， 中际旭创 接受百家以上机构投资者调研 ， 华锐精密 接受70家机构调研， TCL中环 、 威胜信息 、 中航重机 、 百利天恒 等接受40家以上机构调研。 中际旭创 ：预计NPO产品 于2027年下半年开始起量 本周， 中际旭创 召开电话会介绍行业及公司经营最新变化，共有 127家机构投资者 参与调研。据 中际旭创 高管介绍，目前基本所有客户均已给",
+     "source": "东方财富股票",
+     "zh": "本周机构重点聚焦半导体产业链 中际旭创成调研“团宠”"
+    },
+    {
+     "title": "据阿拉比亚电视台：消息人士称胡塞武装从其在萨布尔山的据点向塔伊兹街区发动炮击",
+     "link": "https://finance.eastmoney.com/news/1351,202612263964694639.html",
+     "pubDate": "Sat, 26 Dec 2026 01:08:09 +0800",
+     "summary": "据阿拉比亚电视台：消息人士称胡塞武装从其在萨布尔山的据点向塔伊兹街区发动炮击，此前，胡塞武装已控制萨布尔马瓦迪姆地区。随后，也门政府军击退了胡塞武装从萨布尔山方向企图攻入该市的行动。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "据阿拉比亚电视台：消息人士称胡塞武装从其在萨布尔山的据点向塔伊兹街区发动炮击"
+    },
+    {
+     "title": "全国粮食和物资储备工作会议召开 抓好粮食保供稳价 提升流通质效",
+     "link": "https://finance.eastmoney.com/news/1352,202612263964695769.html",
+     "pubDate": "Sat, 26 Dec 2026 01:08:02 +0800",
+     "summary": "12月24日至25日，全国粮食和物资储备工作会议在北京召开。会议总结2026年粮食和物资储备工作，分析当前形势，部署2027年重点任务。 会议指出，2026年，全国粮食和物资储备系统扎实推进粮食和物资储备工作，粮食市场运行保持平稳、粮食流通质效进一步提升，储备实力不断壮大、保障作用有效发挥，制度机制进一步完善、管粮管储扎实有力，创新发展迈出新步伐、国际合作实现新突破，现代化粮食流通体系和国家储备体系加快构建，主要目标任务全面完成，为实现“十五五”良好开局提供了有力支撑。 会议明确，2027年要抓好粮食保供稳价，深入推进粮食流通提质增效，提高管粮管储水平和应急保障效能，守好安全和稳定底线，进一步",
+     "source": "东方财富股票",
+     "zh": "全国粮食和物资储备工作会议召开 抓好粮食保供稳价 提升流通质效"
+    },
+    {
+     "title": "工程建设标准“十五五”规划发布 加快“好房子”等新型标准体系建设",
+     "link": "https://finance.eastmoney.com/news/11261,202612263964696154.html",
+     "pubDate": "Sat, 26 Dec 2026 01:07:58 +0800",
+     "summary": "住房城乡建设部近日印发的《 工程建设 标准“十五五”规划》（以下简称《规划》）提出，到2030年， 建成先进适用、科学合理、开放兼容的高质量现代化 工程建设 标准体系 。《规划》明确建立支撑重点工作标准体系，在“好房子”建设、城市更新、工程消防、新型能源设施等方面构建新型标准体系。 根据《规划》，到2030年，国家标准体系进一步完善，在城市建设、建筑业转型升级、公共服务建设、基础设施建设、新型能源基础设施建设等重点领域实现标准高质量有效供给。 采纳共性关键技术和应用类科研成果的标准占比达到50%以上 ，国家标准平均制定周期大幅缩短。 在住房和 房地产 领域，《规划》提出， 加快“好房子”标准体",
+     "source": "东方财富股票",
+     "zh": "工程建设标准“十五五”规划发布 加快“好房子”等新型标准体系建设"
+    },
+    {
      "title": "Corgi FTSE Fallen Angels Bond ETF declares $0.1855 dividend",
      "link": "https://seekingalpha.com/news/4686730-corgi-ftse-fallen-angels-bond-etf-declares-0_1855-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 25 Dec 2026 12:03:49 -0500",
@@ -2208,54 +2264,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Corgi 航空航天和商业航空 ETF 宣布股息 0.2386 美元"
-    },
-    {
-     "title": "Corgi FTSE BBB Rated Corporate Bond ETF declares $0.15 dividend",
-     "link": "https://seekingalpha.com/news/4686725-corgi-ftse-bbb-rated-corporate-bond-etf-declares-0_15-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 12:00:56 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi 富时 BBB 评级公司债券 ETF 宣布派息 0.15 美元"
-    },
-    {
-     "title": "意大利支付巨头Nexi遭黑客入侵：银行卡详情等交易数据外泄，事态已获控制",
-     "link": "https://finance.eastmoney.com/news/1351,202612263964694346.html",
-     "pubDate": "Sat, 26 Dec 2026 00:59:46 +0800",
-     "summary": "意大利支付集团Nexi（NEXII.MI）在官方博客中披露，公司在12月10日发现的一起 网络安全 事件中遭遇黑客入侵，包括 银行 卡详细信息在内的部分支付交易数据被窃取。Nexi在这篇落款为12月21日的博客中称：“经调查，我们已成功控制住该事件，并高度确定部分与支付交易相关的数据（包括 银行 卡详细信息）遭到窃取。”在少数案例中， 银行 卡安全码（CVV）亦遭到泄露；在极少数案例中，客户的联系方式受到波及。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "意大利支付巨头Nexi遭黑客入侵：银行卡详情等交易数据外泄，事态已获控制"
-    },
-    {
-     "title": "存储芯片“小巨人”驰拓科技获超10亿C轮融资 中国移动链长基金、中国船舶集团投了",
-     "link": "https://stock.eastmoney.com/news/1416,202612253964684761.html",
-     "pubDate": "Sat, 26 Dec 2026 00:50:26 +0800",
-     "summary": "近日，浙江驰拓科技有限公司（下称“驰拓科技”）获 超10亿元C轮融资 。 本轮投资方包括 中国移动 链长基金、 中国船舶 集团、浙江产投集团、珠海科技产业集团、临安科投集团、中信金石、富浙基金等，老股东中国诚通混改基金再度加码，募集资金将用于产品开发及新一代技术研发。 驰拓科技成立于2016年1月，总部位于杭州临安青山湖科技城，主要从事磁随机存储器（MRAM）的研发、生产及销售，于2024年获评国家级 专精特新 “小巨人”企业。 去年营收翻倍仍亏损1.64亿元 财务数据方面，据中电海康集团有限公司2025年审计报告，驰拓科技去年实现 营收2.06亿元，同比增长120.78% 。同期，该公司净亏",
-     "source": "东方财富股票",
-     "zh": "存储芯片“小巨人”驰拓科技获超10亿C轮融资 中国移动链长基金、中国船舶集团投了"
-    },
-    {
-     "title": "民主党拿下美国得州全州职位后，富裕得州人将目光转向佛罗里达豪宅市场",
-     "link": "https://finance.eastmoney.com/news/1351,202612263964693998.html",
-     "pubDate": "Sat, 26 Dec 2026 00:46:20 +0800",
-     "summary": "据 豪华 房地产 行业高管透露，在民主党于长期由共和党主导的得克萨斯州取得一系列出人意料的选举胜利后，富裕的得州人正把目光转向南佛罗里达，寻求置业“逃离”。 （文章来源：华尔街见闻）",
-     "source": "东方财富股票",
-     "zh": "民主党拿下美国得州全州职位后，富裕得州人将目光转向佛罗里达豪宅市场"
-    },
-    {
-     "title": "证监会官网公布关于赛特威尔电子股份有限公司首次公开发行股票并上市辅导备案报告",
-     "link": "https://stock.eastmoney.com/news/1448,202612263964693711.html",
-     "pubDate": "Sat, 26 Dec 2026 00:30:36 +0800",
-     "summary": "证监会官网公布关于赛特威尔 电子 股份有限公司首次公开发行股票并上市辅导备案报告，辅导相关信息显示 广发证券 担任辅导机构，辅导协议签署时间2026年12月。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "证监会官网公布关于赛特威尔电子股份有限公司首次公开发行股票并上市辅导备案报告"
-    },
-    {
-     "title": "东吴证券给予Anthropic“新增”评级",
-     "link": "https://stock.eastmoney.com/news/1611,202612263964693569.html",
-     "pubDate": "Sat, 26 Dec 2026 00:29:21 +0800",
-     "summary": "东吴证券 给予 Anthropic “新增”评级。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "东吴证券给予Anthropic“新增”评级"
     },
     {
      "title": "黄金势创13年来最差年度表现，华尔街押注明年反弹，多家大行看至5000美元",
@@ -2400,14 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.",
      "source": "MarketWatch",
      "zh": "约翰尼·德普的房产组合：从洛杉矶和巴哈马群岛到法国庄园"
-    },
-    {
-     "title": "There’s a reason we return to old films at Christmas",
-     "link": "https://www.ft.com/content/b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5",
-     "pubDate": "Fri, 25 Dec 2026 05:00:18 GMT",
-     "summary": "This is the season for temporarily liberating ourselves from the tyranny of the new",
-     "source": "Financial Times",
-     "zh": "我们在圣诞节重温老电影是有原因的"
     }
    ]
   },
@@ -2447,7 +2447,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
      "summary": "After more than a decade of delays, the $10 billion James Webb Space Telescope finally launched on Christmas Day 2021. Five years on, anxiety has given way to awe.",
      "source": "Live Science",
-     "zh": "自 5 年前圣诞节发射以来，詹姆斯·韦伯望远镜教会了我们 7 件事"
+     "zh": "詹姆斯·韦伯望远镜自 5 年前圣诞节发射以来教给我们的 7 件事"
     },
     {
      "title": "China completes first piloted test of all-electric passenger plane",
@@ -2639,7 +2639,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 16:25:56 +0000",
      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
      "source": "Quanta Magazine",
-     "zh": "旗舰假说的反驳让计算机科学家感到震惊"
+     "zh": "旗舰假设的反驳让计算机科学家感到震惊"
     },
     {
      "title": "Following health tips can take up to 22 hours daily. Who has that?",

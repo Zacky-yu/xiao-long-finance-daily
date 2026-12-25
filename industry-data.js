@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/25 23:10:55",
+ "generated_at": "2026/12/25 23:29:53",
  "recent_days": 7,
  "industries": [
   {
@@ -466,14 +466,6 @@ window.INDUSTRY_DATA = {
      "zh": "Innoscience 表示，德国联邦专利法院宣告英飞凌侵权判决的关键索赔无效"
     },
     {
-     "title": "Congress Is Sleepwalking Into War With China",
-     "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
-     "pubDate": "Wed, 23 Dec 2026 14:03:11 GMT",
-     "summary": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
-     "source": "SemiAnalysis",
-     "zh": "国会正在梦游般地与中国开战"
-    },
-    {
      "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
      "link": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
      "pubDate": "Wed, 23 Dec 2026 13:00:00 +0000",
@@ -496,6 +488,14 @@ window.INDUSTRY_DATA = {
      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "用于半导体掩模合成的单调机器学习"
+    },
+    {
+     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
+     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
+     "source": "Semiconductor Engineering",
+     "zh": "芯片行业技术论文综述：12 月 23 日"
     }
    ]
   },
@@ -1250,6 +1250,14 @@ window.INDUSTRY_DATA = {
      "zh": "APOD：2026 年 12 月 25 日 – 恒星形成区 S106：天上的雪天使"
     },
     {
+     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
+     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "美国宇航局在文件中概述了月球基地到火星的计划；确定月球探索的技术差距"
+    },
+    {
      "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
      "link": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
      "pubDate": "Thu, 24 Dec 2026 19:08:06 +0000",
@@ -1338,6 +1346,14 @@ window.INDUSTRY_DATA = {
      "zh": "好奇心博客，Sols 5111-5124：火星车在火星上度过了这个假期"
     },
     {
+     "title": "Humanity now has its first Fully Recoverable Rocket",
+     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
+     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "人类现在拥有第一枚完全可回收火箭"
+    },
+    {
      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
      "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
      "pubDate": "Wed, 23 Dec 2026 17:00:09 +0000",
@@ -1368,6 +1384,14 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
      "source": "Spaceflight Now",
      "zh": "双重收获：SpaceX 革命性星舰发射器的历史性里程碑"
+    },
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
+     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "发射预览：Falcon 9、Soyuz 和 Electron 将于 2026 年倒数第二周发射，Starship 重点强调"
     },
     {
      "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
@@ -1410,6 +1434,14 @@ window.INDUSTRY_DATA = {
      "zh": "2026 年已结束：启动紧缩"
     },
     {
+     "title": "International Space Station down to one coolant loop after failure",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
+     "pubDate": "Tue, 22 Dec 2026 05:26:53 +0000",
+     "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "国际空间站发生故障后只剩下一个冷却剂回路"
+    },
+    {
      "title": "Arianespace launch of Metop-SGB1 delayed to January",
      "link": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
      "pubDate": "Sun, 20 Dec 2026 23:40:59 +0000",
@@ -1426,12 +1458,12 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX 在 Starship Flight 16 上捕获第一个版本 3 超重型助推器"
     },
     {
-     "title": "SpaceX launches Amazon Leo satellites from Florida",
-     "link": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
-     "pubDate": "Fri, 18 Dec 2026 22:46:37 +0000",
-     "summary": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station occurred at 6:18 a.m. EST (1118 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX 从佛罗里达州发射亚马逊 Leo 卫星"
+     "title": "Starship Flight 16 conducts first double catch mission",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+     "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
+     "summary": "SpaceX has made spaceflight history on Starship Flight 16, catching both Super Heavy Booster 23… The post Starship Flight 16 conducts first double catch mission appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "星舰 16 号航班执行首次双捕获任务"
     }
    ]
   },
@@ -1441,6 +1473,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+     "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+     "pubDate": "Fri, 25 Dec 2026 10:21:32 -0500",
+     "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+     "source": "BleepingComputer",
+     "zh": "谷歌发现一年前的 Anacron 后门影响 Debian、Ubuntu、Kali Linux"
+    },
     {
      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
      "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
@@ -1602,14 +1642,6 @@ window.INDUSTRY_DATA = {
      "zh": "F5 押注代理意图将成为关键的安全控制"
     },
     {
-     "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-     "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-     "pubDate": "Wed, 23 Dec 2026 15:56:29 -0500",
-     "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-     "source": "BleepingComputer",
-     "zh": "卡西欧称 Yotpo 泄露事件暴露了 135 万条客户记录"
-    },
-    {
      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
      "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
      "pubDate": "Wed, 23 Dec 2026 20:00:16 GMT",
@@ -1650,10 +1682,42 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "AI能救VR头显吗？",
+     "link": "https://www.huxiu.com/article/4917119.html?f=rss",
+     "pubDate": "Fri, 25 Dec 2026 23:18:16 +0800",
+     "summary": "本文来自微信公众号： AIX财经 ，作者：AIX财经团队，编辑：魏佳 内容制作更容易了，VR头显依然不好卖。 AIX财经（AIXcaijing）原创 VR行业长期面临一个“先有鸡还是先有蛋”的难题。优质内容不足，消费者缺乏购买VR头显的动力。硬件销量有限，开发者又难以获得足够的商业回报。 近几年，尽管VR头显在显示效果、佩戴舒适度等方面不断改善，市场规模却在持续萎缩。据Wellsenn统计，今年第三季度，全球VR头显销量同比下降42%。 但厂商并没有放弃这一赛道。9月，Meta公布新一代VR设备Meta VR Glasses，将AI智能体融入操作系统，并为开发者提供AI辅助开发工具。12月2日",
+     "source": "虎嗅",
+     "zh": "AI能救VR头显吗？"
+    },
+    {
+     "title": "中国云计算，正在失去一种确定性",
+     "link": "https://www.huxiu.com/article/4917117.html?f=rss",
+     "pubDate": "Fri, 25 Dec 2026 23:16:16 +0800",
+     "summary": "本文来自微信公众号： 新眸 ，作者：桑明强 老客户还在，下一笔生意归谁？ 新眸原创·作者|桑明强 中国云计算行业应该很怀念字节跳动还是个大客户的日子。 2019年，贵州一家名叫白山云的公司准备登陆科创板。在回复上交所的问询时，它披露了一组颇为惊人的数字。 2017年，字节跳动贡献了这家公司6.74%的收入。到了2018年，这个数字变成了35.71%。又过了半年，白山云超过一半的收入，来自字节跳动一家。 赶上抖音崛起的好时候，白山云从字节跳动一家拿到的收入，半年就超过了前一整年。2018年是3.76亿元，2019年上半年是3.84亿元。 分享这场繁荣的还有阿里云、金山云和网宿科技。它们都是字节跳",
+     "source": "虎嗅",
+     "zh": "中国云计算，正在失去一种确定性"
+    },
+    {
+     "title": "深度调整期什么酒最好卖？哪款酒最赚钱？",
+     "link": "https://www.huxiu.com/article/4917118.html?f=rss",
+     "pubDate": "Fri, 25 Dec 2026 23:14:25 +0800",
+     "summary": "本文来自微信公众号： 湾酒观察 ，编辑：马建忠，作者：张海霞 白酒调整期，酒企的战略在变，酒商的选择也在变。 南都湾财社在第三十三期《西南酒价》的调研中发现，真正困扰酒商的已不只是价格涨跌，而是旧生意逻辑的松动，酒商过去靠囤名酒博差价，如今价格频繁调整让库存从资产变成风险；销量缩水、大客户流失，又迫使酒商把有限资金转向动销更稳的产品。 目前来看，厂家在推量价平衡、直面C端，酒商则在“卖得动”与“赚得到”之间重新算账。什么酒好卖？哪款酒赚钱？对酒商而言，不只是一道选品题，更是渠道在深度调整中的生存题。 南都湾财社记者摄 白酒价格波动，酒商拿货愈发谨慎 在本次调研中，成都锦江区一位酒商李先生表示，",
+     "source": "虎嗅",
+     "zh": "深度调整期什么酒最好卖？哪款酒最赚钱？"
+    },
+    {
+     "title": "全球首创：我国全旋转近钻头导向系统研发成功，给钻头装上“方向盘”和“眼睛”",
+     "link": "https://www.ithome.com/1/047/756.htm",
+     "pubDate": "Fri, 25 Dec 2026 15:08:39 GMT",
+     "summary": "IT之家 12 月 25 日消息，中国石化今日宣布，近日，中国石化经纬公司自主研发的全旋转近钻头地质导向钻井系统原理样机在胜利基地顺利完成首次入井实钻试验。标志着 我国全旋转近钻头导向系统研发成功，实现“从 0 到 1”的重大突破 。 这意味着，在长期由少数国外公司主导的高端旋转导向领域， 我国有了自主可控的技术路线和产品方案 ，将大幅提升复杂油气藏开发动用潜力，有力支撑保障国家能源安全。 IT之家注：旋转导向钻井系统被誉为石油工程技术“ 皇冠上的明珠 ”，此前长期由少数几家国外油服公司主导。通俗地讲， 它相当于给钻头装上了“方向盘”和“眼睛” 。 也可以形象地把它 比作“贪吃蛇” ，传感器紧",
+     "source": "IT之家",
+     "zh": "全球首创：我国全旋转近钻头导向系统研发成功，给钻头装上“方向盘”和“眼睛”"
+    },
+    {
      "title": "Found a backdoor on my NixOS laptop",
      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
      "pubDate": "Fri, 25 Dec 2026 14:59:10 +0000",
-     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 38 # Comments: 2",
      "source": "Hacker News",
      "zh": "在我的 NixOS 笔记本电脑上发现后门"
     },
@@ -1733,17 +1797,9 @@ window.INDUSTRY_DATA = {
      "title": "Coinbase Hack – $80M+ Stolen",
      "link": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
      "pubDate": "Fri, 25 Dec 2026 14:24:43 +0000",
-     "summary": "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 19 # Comments: 2",
+     "summary": "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 35 # Comments: 3",
      "source": "Hacker News",
      "zh": "Coinbase 黑客攻击 – 价值 8000 万美元以上被盗"
-    },
-    {
-     "title": "蔚来乐道 L70 新谍照曝光，有望采用全新设计语言",
-     "link": "https://www.ithome.com/1/047/750.htm",
-     "pubDate": "Fri, 25 Dec 2026 14:21:51 GMT",
-     "summary": "IT之家 12 月 25 日消息，博主 @SugarDesign 今日分享了两张蔚来乐道 L70 新谍照，有望采用全新设计语言。 IT之家注意到，这款新车依旧为 SUV 序列，车顶配备激光雷达，预计将支持高阶辅助驾驶。目前蔚来旗下乐道品牌已经推出 L60、L80、L90 等车型，乐道 L70 将填补车型空白，为消费者带来更多选择。 作为参考，目前在售的新乐道 L60 于今年 6 月上市，该车提供 Pro、Max+、Ultra+ 三款配置，整车购买方案 19.28 万-22.28 万元，租电方案 13.58 万-16.58 万元。该车长宽高分别为 4828/1930/1616mm，轴距 2950",
-     "source": "IT之家",
-     "zh": "蔚来乐道 L70 新谍照曝光，有望采用全新设计语言"
     },
     {
      "title": "China threatens \"resolute countermeasures\" if Trump signs the chip controls bill; Trump earlier played down risks, saying \"China and I have a good relationship\" (Reuters)",
@@ -1754,28 +1810,12 @@ window.INDUSTRY_DATA = {
      "zh": "如果特朗普签署芯片控制法案，中国威胁“坚决反制”；特朗普早些时候淡化了风险，称“中国和我有着良好的关系”（路透社）"
     },
     {
-     "title": "2026年最后一个好梗，为什么是做题王和大阪的恋爱CP？",
-     "link": "https://www.huxiu.com/article/4917105.html?f=rss",
-     "pubDate": "Fri, 25 Dec 2026 22:16:46 +0800",
-     "summary": "本文来自微信公众号： BB姬 ，作者：真新镇小茂 “传说做题王做题到极限的时候，天空会重新染上蓝色，父母会重新变得和善，绿皮火车咣当咣当的噪音会被当成旅行的意义，食堂阿姨打的饭会变多，老师布置的作业会变少，丢掉的蓝牙耳机会被找到，楼下超市会有特价草莓，会有黑框眼镜的少女路过，会拥有一条可爱的小狗。” 可是传说之所以是传说，因为它永远不会真正降临到你头上，就像我们都没能等到霍格沃茨的录取通知书。 好在我们还有AI，以及许许多多的二创艺术。于是突然之间，做题王和大阪的跨次元CP在网上火了。 “做题王”是一个由“做题区”演化来的梗，被设定为一个无情的做题机器。这张脸来自人们对理科学霸的刻板印象，寸头",
-     "source": "虎嗅",
-     "zh": "2026年最后一个好梗，为什么是做题王和大阪的恋爱CP？"
-    },
-    {
-     "title": "致许同学诸君：别向这个荒诞的世界认输",
-     "link": "https://www.huxiu.com/article/4917104.html?f=rss",
-     "pubDate": "Fri, 25 Dec 2026 22:13:50 +0800",
-     "summary": "本文来自微信公众号： 游戏寿司 ，作者：何北航 2026年岁末，一条令人痛心的消息，再次将一个年轻生命的逝去置于公众视野。 一位刚刚走出名校校门、入职仅三个多月的22岁女孩，永远地离开了这个世界。 在讨论任何社会问题之前，我想先向逝者表达哀悼。 我们并不了解她生命中经历过的全部事情，也不应该仅凭有限的信息，替任何人、任何机构或一段尚未厘清的经历作出判决。但一个年轻生命的消逝，本身就足以让人感到沉重。 愿逝者安息。 之所以想以“致许同学诸君”为题，是因为我不愿意将这件事仅仅视作一则孤立的社会新闻。 在无数写字楼、实验室和出租屋里，还有许多刚刚走出校园的年轻人，正在经历着相似的困惑：他们曾经相信努",
-     "source": "虎嗅",
-     "zh": "致许同学诸君：别向这个荒诞的世界认输"
-    },
-    {
-     "title": "那个要当世界首富的男人，把公司从700亿搞到了50亿",
-     "link": "https://www.huxiu.com/article/4917103.html?f=rss",
-     "pubDate": "Fri, 25 Dec 2026 22:11:57 +0800",
-     "summary": "本文来自微信公众号： 酷玩实验室 ，作者：酷玩实验室 第一章：谢谢东哥 2026年12月22日晚上，追觅创始人俞浩发了条朋友圈，感恩东哥和京东在追觅最困难的时候伸出援手。 当天，京东集团宣布向追觅科技注资，这笔交易金额预计有20亿到30亿元，半个月前经中间人牵线，由刘强东直接敲定。 熟悉俞浩的网友读完这条朋友圈，多少有点绷不住了。 今年上半年俞总可还不是这么说话的。那时候他的目标还是要在五年内当上世界首富，和马斯克、黄仁勋掰手腕，还要把追觅做成人类历史上第一个百万亿美元的公司生态。 5月里有一个星期，他发了409条抖音、393条微博和291条小红书，平均每天还要再发12条朋友圈，生产队的驴看了",
-     "source": "虎嗅",
-     "zh": "那个要当世界首富的男人，把公司从700亿搞到了50亿"
+     "title": "Ask HN: What's up with all the AI hate?",
+     "link": "https://news.ycombinator.com/item?id=51049713",
+     "pubDate": "Fri, 25 Dec 2026 14:06:50 +0000",
+     "summary": "Every day, someone or few people will appear on random social channels, hating AI and calling others’ work “slop” being derogatory and disrespectful of their effort and usage of the technology. Why is this happening in the industry? Anyone else experiencing this wave of negativity and toxicity? Comm",
+     "source": "Hacker News",
+     "zh": "问 HN：所有对人工智能的仇恨是怎么回事？"
     },
     {
      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
@@ -1789,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
      "link": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
      "pubDate": "Fri, 25 Dec 2026 14:00:12 +0000",
-     "summary": "Article URL: https://codewithrails.com/blog/ruby-4-1-whats-new/ Comments URL: https://news.ycombinator.com/item?id=51049653 Points: 7 # Comments: 0",
+     "summary": "Article URL: https://codewithrails.com/blog/ruby-4-1-whats-new/ Comments URL: https://news.ycombinator.com/item?id=51049653 Points: 11 # Comments: 0",
      "source": "Hacker News",
      "zh": "与 Ruby 4.0 和 3.4 相比，Ruby 4.1 中的新增功能"
     },
@@ -1797,17 +1837,9 @@ window.INDUSTRY_DATA = {
      "title": "The Grug Brained Developer",
      "link": "https://grugbrain.dev/",
      "pubDate": "Fri, 25 Dec 2026 13:35:44 +0000",
-     "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 186 # Comments: 58",
+     "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 218 # Comments: 61",
      "source": "Hacker News",
      "zh": "脑洞大开的开发者"
-    },
-    {
-     "title": "Ruby 4.1.0 Released",
-     "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-     "pubDate": "Fri, 25 Dec 2026 13:10:21 +0000",
-     "summary": "Article URL: https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/ Comments URL: https://news.ycombinator.com/item?id=51049178 Points: 105 # Comments: 20",
-     "source": "Hacker News",
-     "zh": "Ruby 4.1.0 发布"
     },
     {
      "title": "Sources: the Frontier Model Forum is coordinating AI firms&apos; compliance with Trump&apos;s voluntary safety accord, retaining outside counsel to formalize its work (The Information)",
@@ -1880,6 +1912,14 @@ window.INDUSTRY_DATA = {
      "summary": "卡住FSD在中国普及的，不只是价格。",
      "source": "钛媒体",
      "zh": "FSD正开向全球，谁来给中国的智驾定价？"
+    },
+    {
+     "title": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
+     "link": "https://www.tmtpost.com/8252822.html",
+     "pubDate": "Fri, 25 Dec 2026 19:07:08 +0800",
+     "summary": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
+     "source": "钛媒体",
+     "zh": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意"
     }
    ]
   },
@@ -2138,52 +2178,52 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "河南多地门店停业，麦当劳中国回应",
-     "link": "https://finance.eastmoney.com/news/1373,202612253964667970.html",
-     "pubDate": "Fri, 25 Dec 2026 23:01:02 +0800",
-     "summary": "近日，河南多地 麦当劳 门店出现暂停营业、营业时间大幅缩短等情况，引发消费者关注。12月25日晚， 麦当劳 中国回应新京报记者表示，已启动终止河南迈乐加餐厅食品有限公司（以下简称“迈乐加”）特许经营权的程序。 郑州、许昌、新乡、焦作等地网友近日反映，当地部分 麦当劳 门店暂停营业，或营业时间由24小时缩至每日11:00至16:30、17:00；有消费者称点不到麦乐送外卖，堂食仅剩炸鸡块、薯条、可乐、冰淇淋等少数品类，少数直营门店仍正常营业。今年11月，还有网友称河南麦当劳推迟发工资，部分人表示“11月5日只到账一半工资”。 麦当劳中国在回复新京报记者采访时表示，根据特许经营协议，麦当劳中国已启",
+     "title": "英国国王圣诞致辞：科技再耀眼，也不能遮蔽人性光辉",
+     "link": "https://finance.eastmoney.com/news/1351,202612253964673912.html",
+     "pubDate": "Fri, 25 Dec 2026 23:17:08 +0800",
+     "summary": "英国国王查尔斯三世在圣诞致辞中呼吁，无论科技发展多么迅速，都不能让它遮蔽人们内心的人性光辉。他表示，技术进步和社会变迁容易让人感到不安甚至恐惧，也容易让人忽略彼此之间的共同点。新技术的潜力近乎无限，既能给人类带来巨大福祉，也可能造成严重伤害。查尔斯说，许多人为了创造更美好的未来而投身社区服务，让他深感希望。他们都有一种共同的品质，就是愿意无私地向有需要的人伸出援手。在他看来，这份善意是人之所以为人的根本，无法写进 计算机 代码，也无法嵌入芯片。王室一名高级助理表示，查尔斯看到了 人工智能 带来的长期机遇，同时强调应妥善使用和引导这项技术。这番话也呼应了伊丽莎白二世1983年的圣诞致辞。她当时曾",
      "source": "东方财富股票",
-     "zh": "河南多地门店停业，麦当劳中国回应"
+     "zh": "英国国王圣诞致辞：科技再耀眼，也不能遮蔽人性光辉"
     },
     {
-     "title": "新疆克孜勒苏州阿克陶县发生3.4级地震，震源深度10千米",
-     "link": "https://finance.eastmoney.com/news/11790,202612253964668188.html",
-     "pubDate": "Fri, 25 Dec 2026 23:00:08 +0800",
-     "summary": "中国地震台网正式测定：12月25日22时46分在新疆克孜勒苏州阿克陶县（北纬39.40度，东经73.63度）发生3.4级地震，震源深度10千米。 （文章来源：界面新闻）",
+     "title": "“地天板”后，重庆钢铁再跌破1元面值！董事长提议回购最高10亿元能救局吗？",
+     "link": "https://finance.eastmoney.com/news/11215,202612253964675971.html",
+     "pubDate": "Fri, 25 Dec 2026 23:15:19 +0800",
+     "summary": "重庆钢铁 （601005.SH，股价0.97元）股价 再度跌破1元面值 。12月25日，公司A股股票收盘报0.97元/股，单日下跌9.35%。这是公司在经历前一日股价上演“地天板”大涨反弹后，新一轮退市风险计数周期的首个跌破面值交易日，退市警报再度拉响。 根据交易所规则，若上市公司连续20个交易日的每日股票收盘价均低于1元，将触及交易类强制退市情形，且股票不进入退市整理期。为了稳定市场预期，公司董事长已提议将股份回购资金规模大幅提升至 最高10亿元 。但在基本面亏损扩大的背景下，这场围绕“1元线”的保卫战依然充满考验。 股价反弹后再度破面，董事长提议将回购额度提至5亿至10亿元 回顾近几个交易",
      "source": "东方财富股票",
-     "zh": "新疆克孜勒苏州阿克陶县发生3.4级地震，震源深度10千米"
+     "zh": "“地天板”后，重庆钢铁再跌破1元面值！董事长提议回购最高10亿元能救局吗？"
     },
     {
-     "title": "沙特朱拜勒附近一艘油轮遭不明飞行物袭击并起火 船员均安全",
-     "link": "https://finance.eastmoney.com/news/1356,202612253964667440.html",
-     "pubDate": "Fri, 25 Dec 2026 22:58:47 +0800",
-     "summary": "英国海上贸易行动办公室（UKMTO）表示，接到第三方报告称，沙特阿拉伯朱拜勒附近海域一艘油轮遭不明飞行物击中并起火，火势随后已被扑灭。所有船员均安全，暂无环境影响报告。 （文章来源：财联社）",
+     "title": "履新两月再调岗，传祺BU总裁李勇赴广汽本田“救火”",
+     "link": "https://finance.eastmoney.com/news/11219,202612253964672156.html",
+     "pubDate": "Fri, 25 Dec 2026 23:14:11 +0800",
+     "summary": "近日，根据 广汽集团 整体工作部署， 广汽集团 战略执行委员会委员、传祺BU原总裁李勇接替高洪祥出任广汽 本田汽车 有限公司执行副总经理，高洪祥调回 广汽集团 ，另有任用。 同日，有媒体获悉 广汽集团 发布内部招聘公告，面向集团系统内公开招聘传祺BU总裁1名，公告表述为贯彻“事业选人、组织管人、业绩留人”的干部管理原则，深化干部体制机制改革，进一步拓宽选人用人渠道。 两项安排在同一日公布，市场认为， 广汽集团 正在将一名具有自主品牌运营经验的干部调往其压力最为集中的合资板块，同时以内部竞聘方式填补自主板块随之出现的高层空缺。 李勇此次履新广汽本田，距其出任传祺BU总裁不足三个月。 2026年1",
      "source": "东方财富股票",
-     "zh": "沙特朱拜勒附近一艘油轮遭不明飞行物袭击并起火 船员均安全"
+     "zh": "履新两月再调岗，传祺BU总裁李勇赴广汽本田“救火”"
     },
     {
-     "title": "重整执行推进，*ST 香雪下周一停牌，实施每10股转增14股出资人权益调整",
-     "link": "https://finance.eastmoney.com/news/11215,202612253964667242.html",
-     "pubDate": "Fri, 25 Dec 2026 22:57:59 +0800",
-     "summary": "12月25日盘后， *ST香雪 （300147.SZ，即香雪制药，股价5.84元）管理人披露《关于公司股票停牌的提示性公告》。 *ST香雪 股票将于2026年12月28日（星期一）开市起 停牌一个交易日 ，并于12月29日（星期二）开市起复牌。 停牌原因是办理资本公积金转增股本事项：根据广东省广州市中级人民法院12月22日裁定批准的《广州市香雪制药股份有限公司重整计划》，公司将调整出资人权益；本次资本公积转增股本的股权登记日为12月28日，转增股份上市日为12月29日。 停牌一日办理转增登记 *ST香雪 以中药制造为主营业务，集现代中药及中药饮片的研发、生产与销售，以及细胞 免疫治疗 肿瘤创新",
+     "title": "北京移动：为了防控境外电信诈骗风险，将陆续为用户关闭境外来电和短信接收功能",
+     "link": "https://finance.eastmoney.com/news/1670,202612253964676159.html",
+     "pubDate": "Fri, 25 Dec 2026 23:13:38 +0800",
+     "summary": "据“北京移动”微信公众号12月25日披露：为了防控境外电信诈骗风险，守护您的财产安全，自2026年12月24日起，北京移动将陆续为用户关闭境外来电和短信接收功能。为不影响您使用，在关闭前我们会通过短信或10086客服征求您的意见，请您及时关注提醒并按需选择。如果您需要重新开通，可以短信发送“KTGJLH”、“KTGJDX”至10086分别开通境外来电和短信接收功能，还可以登录 中国移动 APP、拨打10086客服热线、前往营业厅等多种方式办理。 （文章来源：新京报）",
      "source": "东方财富股票",
-     "zh": "重整执行推进，*ST 香雪下周一停牌，实施每10股转增14股出资人权益调整"
+     "zh": "北京移动：为了防控境外电信诈骗风险，将陆续为用户关闭境外来电和短信接收功能"
     },
     {
-     "title": "ST联光：公司涉及重大诉讼，涉案20.29亿元，可能被叠加实施其他风险警示",
-     "link": "https://finance.eastmoney.com/news/11215,202612253964667894.html",
-     "pubDate": "Fri, 25 Dec 2026 22:55:00 +0800",
-     "summary": "ST联光 公告，公司近日收到新增诉讼及仲裁材料，涉及违规担保纠纷，涉案本金余额20.29亿元。该事项系公司实控人以公司或全资子公司名义，擅自为其控制的其他企业融资提供增信或担保所致，且未履行相关审议程序。 目前，依据相关司法解释，涉案担保合同对公司不发生效力，最终责任认定需结合监管立案调查及法院判决结果。 本次涉案金额占公司2025年经审计净资产的45.48%，若公司无法在1个月内解决该违规担保事项，股票可能被叠加实施其他风险警示。公司已聘请律师团队应对并加强内控管理，相关事项存在不确定性，提请投资者注意投资风险。 （文章来源：21财经）",
+     "title": "3只个股大宗交易超5000万元",
+     "link": "https://finance.eastmoney.com/news/11134,202612253964676036.html",
+     "pubDate": "Fri, 25 Dec 2026 23:13:00 +0800",
+     "summary": "证券时报·数据宝统计，12月25日共有50只个股现身大宗交易平台，累计成交量0.82亿股，累计成交额11.02亿元，其中22只个股交易额超千万元。 网宿科技 交易额最高，大宗交易共25笔，成交额2.86亿元；其次是 联合化学 ，大宗交易共15笔，成交额1.21亿元。 12月25日大宗交易成交额居前股票 证券代码 证券简称 涨幅（%） 收盘价（元） 成交量（万股） 成交额（万元） 笔数 成交价（元） 折溢价（%） 300017 网宿科技 0.52 19.21 1653.10 28582.07 25 17.29 -9.99 301209 联合化学 -0.86 45.85 313.60 12076.",
      "source": "东方财富股票",
-     "zh": "ST联光：公司涉及重大诉讼，涉案20.29亿元，可能被叠加实施其他风险警示"
+     "zh": "3只个股大宗交易超5000万元"
     },
     {
-     "title": "孟加拉国驻新德里大使馆官员表示，如果前孟加拉国总理“非法进入孟加拉国”，执法机构将采取必要行动",
-     "link": "https://finance.eastmoney.com/news/1351,202612253964667354.html",
-     "pubDate": "Fri, 25 Dec 2026 22:54:55 +0800",
-     "summary": "孟加拉国驻新德里大使馆官员表示，如果前孟加拉国总理哈西娜以任何理由“非法进入孟加拉国”，执法机构将采取必要行动。 （文章来源：新浪财经快讯）",
+     "title": "龙虎榜机构新动向：净买入11股 净卖出20股",
+     "link": "https://finance.eastmoney.com/news/11134,202612253964675856.html",
+     "pubDate": "Fri, 25 Dec 2026 23:13:00 +0800",
+     "summary": "12月25日沪指下跌0.73%，盘后龙虎榜数据显示，机构现身31只个股龙虎榜，净买入11只，净卖出20只。 证券时报·数据宝统计显示，12月25日机构专用席位现身31只个股龙虎榜，合计净卖出7.34亿元。个股来看，净买入11只，净卖出20只。 机构龙虎榜净买卖个股 机构专用席位净买入金额最多的是 常山北明 ，该股今日收盘跌停，全天换手率为18.41%，成交额为50.48亿元。因日跌幅偏离值达-7.91%上榜龙虎榜，前五大买卖营业部中有5家机构专用席位，为买一、买二、买三、卖一、卖二，合计净买入9155.90万元。资金流向方面，该股全天资金净流出1.88亿元。 启明星辰 ，今日收盘涨停，全天换手",
      "source": "东方财富股票",
-     "zh": "孟加拉国驻新德里大使馆官员表示，如果前孟加拉国总理“非法进入孟加拉国”，执法机构将采取必要行动"
+     "zh": "龙虎榜机构新动向：净买入11股 净卖出20股"
     },
     {
      "title": "得州拟推迟并网审查，亚马逊靠核电直供抢得数据中心用电先机",

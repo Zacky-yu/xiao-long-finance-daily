@@ -201,14 +201,6 @@
      "zh": "AI成了互联网“眼替”，腾讯拿下国内第一"
     },
     {
-     "title": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
-     "link": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models",
-     "pubDate": "Thu, 24 Dec 2026 13:00:00 +0000",
-     "summary": "What can you build with Claude Code over the holidays? How about your own AI podcast generator, investment research team, or murder mystery game? Here are 5 fun projects to try during the break.",
-     "source": "KDnuggets",
-     "zh": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)"
-    },
-    {
      "title": "AI is giving people an extreme case of future shock",
      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
      "pubDate": "Thu, 24 Dec 2026 10:00:00 +0000",
@@ -247,6 +239,14 @@
      "summary": "智东西 作者 | 孙小雯 编辑 | 云鹏 智东西12月24日报道，今天，腾讯正式发布并开源新一代 多模态模型Hy4.1 flash ，总参数量2200亿，激活参数量约120亿，支持100万Token上下文。腾讯称，这是混元系列 迄今性价比最高的模型 。 ▲Hy4.1 flash开源主页（图源：Hugging Face） 距离上一代Hy4 flash发布，仅过去一个多月。据腾讯披露，Hy4.1 flash在正式发布前已有数千名用户参与公测。从用户主动反馈的使用案例来看，新模型 较上一代提速25% ， 总Token消耗减少30% 以上 。 此次升级主要集中在 日常办公、前端编程和电脑操作 三方面。",
      "source": "智东西",
      "zh": "腾讯：史上性价比最高！Hy4.1 flash开源，实测生成速度暴涨"
+    },
+    {
+     "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+     "link": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+     "pubDate": "Thu, 24 Dec 2026 06:45:15 +0000",
+     "summary": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTec",
+     "source": "MarkTechPost",
+     "zh": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50"
     }
    ]
   },
@@ -321,14 +321,6 @@
      "zh": "Agentic AI is Making Memory and Packaging Part of the Compute Problem"
     },
     {
-     "title": "Fable: Lincolnshire Logic",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 14:05:45 +0000",
-     "summary": "179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass […] The post Fable: Lincolnshire Logic appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Fable: Lincolnshire Logic"
-    },
-    {
      "title": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster",
      "link": "https://semiwiki.com/semiconductor-services/flow-accel/377665-no-shortcuts-no-silver-bullets-engineer-the-system-to-deliver-faster/",
      "pubDate": "Thu, 24 Dec 2026 14:00:10 +0000",
@@ -353,52 +345,12 @@
      "zh": "Spain’s Tech Investment Chief Outlines a Photonics Strategy"
     },
     {
-     "title": "Merry Christmas! But the Web never sleeps…",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 12:00:00 +0000",
-     "summary": "A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. The post Merry Christmas! But the Web never sleeps… appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Merry Christmas! But the Web never sleeps…"
-    },
-    {
      "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
      "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
      "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
      "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
      "source": "EE Times",
      "zh": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia"
-    },
-    {
-     "title": "Renesas and Atom hook up for humanoid robot ICs",
-     "link": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 08:56:55 +0000",
-     "summary": "Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom […] The post Renesas and Atom hook up for humanoid robot ICs appeared first on Electronics Wee",
-     "source": "Electronics Weekly",
-     "zh": "Renesas and Atom hook up for humanoid robot ICs"
-    },
-    {
-     "title": "USA confronting electricity shortages",
-     "link": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 06:16:21 +0000",
-     "summary": "PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has […] The post USA confronting electricity shortages appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "USA confronting electricity shortages"
-    },
-    {
-     "title": "The role of MRSS in 6G",
-     "link": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 06:10:06 +0000",
-     "summary": "Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS […] The post The role of MRSS in 6G appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "The role of MRSS in 6G"
-    },
-    {
-     "title": "Qubits running on photons",
-     "link": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 06:09:18 +0000",
-     "summary": "In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. […] The post Qubits running on photons appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Qubits running on photons"
     },
     {
      "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
@@ -495,6 +447,54 @@
      "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
      "source": "Semiconductor Engineering",
      "zh": "Chip Industry Technical Paper Roundup: Dec. 23"
+    },
+    {
+     "title": "Blog Review: Dec. 23",
+     "link": "https://semiengineering.com/blog-review-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
+     "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Blog Review: Dec. 23"
+    },
+    {
+     "title": "BluGlass files with SEC for proposed US IPO and Nasdaq listing",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/bluglass-221226.shtml",
+     "pubDate": "Tue, 22 Dec 2026 21:06:39 GMT",
+     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public filing of a registration statement on Form F-1 with the US Securities and Exchange Commission (SEC) for a proposed initial public offering (US ",
+     "source": "Semiconductor Today",
+     "zh": "BluGlass files with SEC for proposed US IPO and Nasdaq listing"
+    },
+    {
+     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
+     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
+     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
+     "source": "Semiconductor Today",
+     "zh": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps"
+    },
+    {
+     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
+     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
+     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
+    },
+    {
+     "title": "2026 In Review: Faster Design, Harder To Trust",
+     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
+     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
+     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "2026 In Review: Faster Design, Harder To Trust"
+    },
+    {
+     "title": "The Top 6 Tech Policy Stories of 2026",
+     "link": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+     "pubDate": "Mon, 21 Dec 2026 16:00:02 +0000",
+     "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address i",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "The Top 6 Tech Policy Stories of 2026"
     }
    ]
   },
@@ -2249,36 +2249,12 @@
      "zh": "2027年如何布局红利？银行筑底，煤炭、石化增厚收益"
     },
     {
-     "title": "日本计划五年投资160万亿日元布局芯片与物理AI等领域",
-     "link": "https://finance.eastmoney.com/news/1345,202612253964343850.html",
-     "pubDate": "Fri, 25 Dec 2026 16:18:38 +0800",
-     "summary": "财闻海外资讯援引首尔经济日报报道，日本内阁12月25日批准《日本增长战略行动计划》，计划2026年至2031年间向17个战略增长产业投入160万亿日元的公共与私人资金。 政府财政支出将承担38万亿日元，占比超20%。加上后续规划，到2040年累计投资将扩至370万亿日元。 资金分配方面， 半导体 产业独占39.4万亿日元，目标2030年将日本国产 半导体 销售额提升至15万亿日元。 云计算 与 数据中心 、蓄 电池 获21.9万亿日元；游戏与动画内容产业16.9万亿日元；实体 人工智能 （AI）4.6万亿日元；关键矿产冶炼与回收等经济安全领域6.2万亿日元。 同日批准的2027财年一般账户预算",
-     "source": "东方财富资讯",
-     "zh": "日本计划五年投资160万亿日元布局芯片与物理AI等领域"
-    },
-    {
-     "title": "互联网巨头鏖战AI办公 谁能抢下下一个流量入口？",
-     "link": "https://finance.eastmoney.com/news/1345,202612253964340978.html",
-     "pubDate": "Fri, 25 Dec 2026 16:06:46 +0800",
-     "summary": "过去十年，企业协同办公的入口已被企业微信、钉钉、飞书及其他Saas软件瓜分完毕。但这一局面，如今已被AI打破。 今年下半年，互联网大厂热衷于请人喝咖啡。 11月，腾讯WorkBuddy联合 星巴克 （SBUX.US） 推出10万杯咖啡赠送活动。半个月后，豆包工作与瑞幸咖啡合作，用户邀请好友体验产品即可获得咖啡券。12月，千问办公又联合 古茗 （01364.HK） 推出10万张咖啡券抽奖活动。 财闻观察到，今年以来，各地 机场 和 高铁 站内密集出现AI办公产品的广告，包括WorkBuddy、千问办公、豆包工作等。 据《晚点LatePost》报道， 阿里巴巴 （BABA.US） 计划在2027年",
-     "source": "东方财富资讯",
-     "zh": "互联网巨头鏖战AI办公 谁能抢下下一个流量入口？"
-    },
-    {
      "title": "不良贷款批转年内大增五成，银行加速个贷市场化出清",
      "link": "https://wallstreetcn.com/articles/3788907",
      "pubDate": "Fri, 25 Dec 2026 15:58:14 +0800",
      "summary": "临近2026年收官，商业银行处置个人不良贷款的节奏与结构同步生变：无抵押信用类个贷在批量转让端明显提速，有抵押的房贷与经营贷不良则在不良资产支持证券（下称“不良ABS”）端加速放量。 华尔街见闻统计发现，截至2026年12月25日，银行业信贷资产登记流转中心（下称“银登中心”）年内累计发布不良贷款转让公告2480条，同比增长50.1%，12月单月达425条，创年内新高；其中个人不良贷款1822条，占总量的73.5%。 在银登中心承接的无抵押个贷中，最突出的结构变化是信用卡透支与个人经营贷的快速抬升。 按公告条数看，消费贷虽仍占三分之二，但个人经营贷同比增长54.3%，增速居首；按金额口径看，信",
      "source": "华尔街见闻",
      "zh": "不良贷款批转年内大增五成，银行加速个贷市场化出清"
-    },
-    {
-     "title": "马斯克落子机器人上游设备：特斯拉获批收购德国机床厂商 后者系业界“隐型冠军”",
-     "link": "https://stock.eastmoney.com/news/11228,202612253964335953.html",
-     "pubDate": "Fri, 25 Dec 2026 15:56:17 +0800",
-     "summary": "当地时间12月23日， 德国联邦 卡特 尔局（Bundeskartellamt）宣布，批准 特斯拉 收购德国精密机床制造商埃马克（EMAG）集团的部分资产，案件编号B5-132/26，申报时间为11月23日 。 根据监管披露的文件， 交易标的包括制造系统与高精度机床（金属成型、电化学加工设备）、激光加工设备、配套 知识产权 以及相关人员 。 德国联邦 卡特 尔局在公告中明确表示， 特斯拉 将使用埃马克的机床为旗下产品制造零部件，其中包括人形 机器人 所需的零部件。另外，两家公司此前已在 机器人 零部件领域展开密切合作 。 美东时间12月24日，马斯克在社交平台回应了这则收购消息。 财经资讯账号",
-     "source": "东方财富资讯",
-     "zh": "马斯克落子机器人上游设备：特斯拉获批收购德国机床厂商 后者系业界“隐型冠军”"
     },
     {
      "title": "Elon Musk says digital superintelligence could outsmart humans at everything by 2027",
@@ -2295,14 +2271,6 @@
      "summary": "量子计算对传统加密体系的潜在威胁，正推动金融业提前启动抗量子密码迁移。 开源证券12月24日发布的研报指出， 金融行业或将成为量子安全最先落地的场景之一，主要原因在于金融数据保密周期长、系统改造复杂，而密码迁移的前置准备与落地周期可能长达5至10年。 该机构认为，“先窃取、后解密”使长期留存的金融数据面临潜在风险，而金融系统涉及大量软硬件、业务流程及第三方供应商，迁移难以一蹴而就，必须提前规划。 香港金管局12月21日成立量子金融专家小组，推动制订后量子密码学（PQC）过渡方案、评估量子密钥分发（QKD）应用，并开发测试量子运算方案，金融业抗量子迁移由此进入试点推进阶段。 数据保密周期长，系统",
      "source": "华尔街见闻",
      "zh": "系统改造等不起！金融业或率先启动抗量子密码迁移"
-    },
-    {
-     "title": "机构调研丨先进封装+EDA概念 这家公司参股光刻机企业 代工MEMS-OCS已处于试产阶段",
-     "link": "https://finance.eastmoney.com/news/11822,202612253964334812.html",
-     "pubDate": "Fri, 25 Dec 2026 15:53:05 +0800",
-     "summary": "12月25日，多家上市公司发布投资者关系活动记录表公告，披露各自与机构之间的业务交流内容，其中透露出公司业务布局的诸多进展与亮点。 赛微电子 ：参股芯东来保障供应链安全，MEMS-IMU量产订单交付期12-18个月 MEMS代工厂商 赛微电子 近日接受 国海证券 、 中信证券 、 中金公司 、New Street Research等近三十家机构调研，除刚公告量产的MEMS-IMU外，公司参股 光刻机 企业芯东来的布局亦受关注。 关于IMU（惯性测量单元）量产订单，公司透露该MEMS-IMU在代工序列中属中高端品类，客户为行业头部设计公司。“该量产订单预计交付时间约为12-18个月，涉及交付晶圆",
-     "source": "东方财富资讯",
-     "zh": "机构调研丨先进封装+EDA概念 这家公司参股光刻机企业 代工MEMS-OCS已处于试产阶段"
     },
     {
      "title": "国家统计局：2026年全国棉花总产量658.4万吨 比2025年减少5.7万吨",
@@ -2327,22 +2295,6 @@
      "summary": "12月25日，A股全天低开低走，午后进一步下跌，三大股指纷纷扩大跌幅，深成指跌超1%，创业板跌超2%，科创综指、科创50则继续大跌，双双跌超2%，AI硬件股再度下挫，电路板、光模块、光通信等概念股集体走低。此外，AI应用、AI短剧、物理AI等概念股同样走低。稀土、网络安全、量子技术等概念股逆势活跃。保险、券商、银行等大金融走强。油气、港口、军工等板块上涨。 多只宽基ETF午后放量，托抬部分科技权重。科创50ETF广发全天成交近90亿，创历史天量，较上一日激增超11.6倍，全天换手率达99.6%；沪深300ETF华夏成交83.5亿，较上一日增超13.7倍。港股今天因假期休市。债市方面，国债期货集",
      "source": "华尔街见闻",
      "zh": "A股三大股指集体收跌，创业板跌超2%，中际旭创再创年内新低，大金融、稀土、网安逆势拉升"
-    },
-    {
-     "title": "马斯克称明年AI将全方面超越人类",
-     "link": "https://finance.eastmoney.com/news/1360,202612253964332779.html",
-     "pubDate": "Fri, 25 Dec 2026 15:49:02 +0800",
-     "summary": "特斯拉 和 SpaceX 首席执行官马斯克25日在社交平台转发网友帖文，并评论：“到2027年，AI将在几乎所有方面超越人类。”他认为，人类实际上已经进入AI奇点时代，未来10至15年全球 机器人 数量可能达到数十亿，AI的智能水平也将远超人类总和。马斯克甚至预测，得益于AI和 机器人 技术的发展，未来5至10年人类有望迎来所谓的“全民极致高收入”。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "马斯克称明年AI将全方面超越人类"
-    },
-    {
-     "title": "市场震荡调整！大资金依旧出手ETF 何时否极泰来？",
-     "link": "https://stock.eastmoney.com/news/11215,202612253964335051.html",
-     "pubDate": "Fri, 25 Dec 2026 15:49:00 +0800",
-     "summary": "今天的市场，简单回顾一下吧。 12月25日，市场全天震荡调整， 三大指数集体下挫 。截至收盘， 沪指跌0.72%，深成指跌1.6%，创业板指跌2.18% 。 个股呈现普跌态势，沪深京三市 超4700股飘绿 ，今日成交1.23万亿元。 稀土永磁 板块逆市走强 ， 华宏科技 、 盛和资源 涨停。消息面上，美国总统特朗普表示，尽管心存诸多疑虑，他仍将签署国会本周一致通过的一揽子全面出口管制措施，使之成为法律，并称“我不会否决”。市场预期，中方可能会有一些反制措辞。 网络安全 、 量子科技 概念股局部活跃， 格尔软件 、 恒宝股份 、 天融信 等涨停。 固态电池 板块盘中拉升， 科恒股份 、 龙蟠科技",
-     "source": "东方财富资讯",
-     "zh": "市场震荡调整！大资金依旧出手ETF 何时否极泰来？"
     },
     {
      "title": "招行辟谣客户信息被倒卖传言：不存在客户信息泄露的情况！",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/26 00:29:59",
+ "generated_at": "2026/12/26 00:40:49",
  "recent_days": 7,
  "industries": [
   {
@@ -1682,6 +1682,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "上海最大的贸易伙伴，换人了",
+     "link": "https://www.huxiu.com/article/4917131.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 00:36:09 +0800",
+     "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 12月25日，上海海关披露，今年前11个月，上海与东盟的进出口总额达到8084.7亿元，同比增长38.2%，首次超过欧盟，成为上海第一大贸易伙伴。 同期，上海与欧盟的进出口总额为8069.4亿元，同比增长8.7%。 双方只差了15.3亿元。 按照今年前11个月的贸易规模计算，上海与东盟平均每天的进出口额约为24亿元。上海最大的两个贸易伙伴，只差了大半天的生意。 但在一年前，欧洲人还拥有相当大的领先优势。 2025年前11个月，上海与欧盟的贸易额为7423.1亿元，与东盟的贸易额为5846.8亿元，相差1576.3亿元。 一年时间，",
+     "source": "虎嗅",
+     "zh": "上海最大的贸易伙伴，换人了"
+    },
+    {
+     "title": "A厂“焚书”记",
+     "link": "https://www.huxiu.com/article/4917130.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 00:29:47 +0800",
+     "summary": "本文来自微信公众号： 旧叔笔谈 ，作者：旧叔 随着Anthropic收书85万公斤挂上微博热搜第一，这家做出Claude的公司两年间在东亚买书的事，才被卖书人和普罗大众看清楚。 一方面，卖了两年的书，大多数卖家到此刻才知道买家是谁。韩国出版文化协会此前公布的调查显示，121家出版社有28家接过陌生客户的大宗订单，其中有22家发了货，而当时猜到对方要拿去训练AI的只有8家，有人甚至以为是在给图书馆供货。 另一方面，人们对Anthropic表面道德说教、实则道貌岸然的观感进一步加剧。不论国内还是国外，对这家AI大厂心生厌恶的人群不在少数。 韩国的出版社该不该拒单，日本的批发商算不算失职，这些问题在",
+     "source": "虎嗅",
+     "zh": "A厂“焚书”记"
+    },
+    {
      "title": "世界第一大港，开始用飞机运汽车了？",
      "link": "https://www.huxiu.com/article/4917129.html?f=rss",
      "pubDate": "Sat, 26 Dec 2026 00:25:21 +0800",
@@ -1834,6 +1850,14 @@ window.INDUSTRY_DATA = {
      "zh": "Coinbase 表示，在分析师标记出约 8000 万美元的提款后，攻击者利用漏洞窃取了“少量”公司现金，而不是客户资金（Helen Partz/Cointelegraph）"
     },
     {
+     "title": "圣诞十二日？12只值得持有到2027年的“礼物股”",
+     "link": "https://www.tmtpost.com/8253761.html",
+     "pubDate": "Fri, 25 Dec 2026 22:26:27 +0800",
+     "summary": "送你一份小礼物：从罗素1000指数成分股中挑出的12只股票，华尔街如今对它们的青睐程度比一年前更高。",
+     "source": "钛媒体",
+     "zh": "圣诞十二日？12只值得持有到2027年的“礼物股”"
+    },
+    {
      "title": "China threatens \"resolute countermeasures\" if Trump signs the chip controls bill; Trump earlier played down risks, saying \"China and I have a good relationship\" (Reuters)",
      "link": "https://www.techmeme.com/261225/p8#a261225p8",
      "pubDate": "Fri, 25 Dec 2026 09:20:01 -0500",
@@ -1896,30 +1920,6 @@ window.INDUSTRY_DATA = {
      "summary": "Reuters : Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people &nbsp; &mdash;&nbsp; South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration s",
      "source": "Techmeme",
      "zh": "韩国海关总署表示，一次可疑的人工智能黑客攻击破坏了其在线旅客申报系统，泄露了约 86 万人的个人数据（路透社）"
-    },
-    {
-     "title": "Element Roku TV Smart Projector Review: Simply Budget",
-     "link": "https://www.wired.com/review/element-roku-tv-smart-projector/",
-     "pubDate": "Fri, 25 Dec 2026 11:15:00 +0000",
-     "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
-     "source": "WIRED",
-     "zh": "Element Roku TV 智能投影仪评测：简单的预算"
-    },
-    {
-     "title": "FSD正开向全球，谁来给中国的智驾定价？",
-     "link": "https://www.tmtpost.com/8253250.html",
-     "pubDate": "Fri, 25 Dec 2026 19:07:10 +0800",
-     "summary": "卡住FSD在中国普及的，不只是价格。",
-     "source": "钛媒体",
-     "zh": "FSD正开向全球，谁来给中国的智驾定价？"
-    },
-    {
-     "title": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
-     "link": "https://www.tmtpost.com/8252822.html",
-     "pubDate": "Fri, 25 Dec 2026 19:07:08 +0800",
-     "summary": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
-     "source": "钛媒体",
-     "zh": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意"
     }
    ]
   },
@@ -1929,6 +1929,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
+     "link": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/",
+     "pubDate": "Fri, 25 Dec 2026 16:30:00 +0000",
+     "summary": "The YouTube app is now on Android Auto, giving drivers a chance to catch up on videos through their car’s display and speakers when the vehicle is parked. Support is limited, though, but a clever little workaround enables support in more cars. more…",
+     "source": "9to5Google",
+     "zh": "Android Auto 解决方案将 YouTube 应用引入更多汽车 [图库]"
+    },
     {
      "title": "vivo teases a new Pro Max phone, could belong to the Y600 series",
      "link": "https://www.gsmarena.com/vivo_teases_a_new_pro_max_phone_could_belong_to_the_y600_series-news-76065.php",
@@ -2160,14 +2168,6 @@ window.INDUSTRY_DATA = {
      "summary": "A custom display engine tackles ghosting and sluggish scrolling.",
      "source": "Android Authority",
      "zh": "这款定制 ROM 旨在让日常 Android 应用程序在电子墨水屏幕上更好地运行"
-    },
-    {
-     "title": "4 downsides of using solar thermal energy you should know about",
-     "link": "https://www.engadget.com/2349952/downsides-of-using-solar-thermal-energy/",
-     "pubDate": "Thu, 24 Dec 2026 17:45:00 +0000",
-     "summary": "Heating with solar thermal energy has some efficiency benefits, but it also comes with limitations and costs that may make the investment not worth it.",
-     "source": "Engadget",
-     "zh": "您应该了解的使用太阳能热能的 4 个缺点"
     }
    ]
   },
@@ -2177,6 +2177,38 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Insider trades: Micron, Broadcom, CrowdStrike among notable names",
+     "link": "https://seekingalpha.com/news/4686719-insider-trades-micron-broadcom-crowdstrike-among-notable-names?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 11:35:23 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "内幕交易：Micron、Broadcom、CrowdStrike 等知名人士"
+    },
+    {
+     "title": "东吴证券给予Anthropic“新增”评级",
+     "link": "https://stock.eastmoney.com/news/1611,202612263964693569.html",
+     "pubDate": "Sat, 26 Dec 2026 00:29:21 +0800",
+     "summary": "东吴证券 给予 Anthropic “新增”评级。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "东吴证券给予Anthropic“新增”评级"
+    },
+    {
+     "title": "也门胡塞武装：在过去24小时内，沙特阿拉伯空军进行了135次空袭和导弹攻",
+     "link": "https://finance.eastmoney.com/news/1351,202612263964693231.html",
+     "pubDate": "Sat, 26 Dec 2026 00:28:54 +0800",
+     "summary": "也门胡塞武装：在过去24小时内，沙特阿拉伯空军进行了135次空袭和导弹攻击，目标是首都萨那等地的民用设施。自从对我国的升级行动开始以来，沙特-美国联军的空袭和导弹攻击总计已达到9297次。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "也门胡塞武装：在过去24小时内，沙特阿拉伯空军进行了135次空袭和导弹攻"
+    },
+    {
+     "title": "科威特敦促伊拉克政府采取必要措施，制止武装组织的此类袭击",
+     "link": "https://finance.eastmoney.com/news/1351,202612263964693463.html",
+     "pubDate": "Sat, 26 Dec 2026 00:27:37 +0800",
+     "summary": "科威特敦促伊拉克政府采取必要措施，制止武装组织的此类袭击，确保伊拉克领土不被用作针对科威特的“敌对行动”的发射台。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "科威特敦促伊拉克政府采取必要措施，制止武装组织的此类袭击"
+    },
     {
      "title": "Brookstone Intermediate Bond ETF declares $0.1514 dividend",
      "link": "https://seekingalpha.com/news/4686718-brookstone-intermediate-bond-etf-declares-0_1514-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -2218,60 +2250,28 @@ window.INDUSTRY_DATA = {
      "zh": "Brookstone 价值股票 ETF 宣布派息 0.042 美元"
     },
     {
-     "title": "Brookstone Yield ETF declares $0.0634 dividend",
-     "link": "https://seekingalpha.com/news/4686713-brookstone-yield-etf-declares-0_0634-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 11:24:54 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Brookstone Yield ETF 宣布股息 0.0634 美元"
+     "title": "科威特外交部：周四针对科威特的无人机袭击是从伊拉克领土发起的",
+     "link": "https://finance.eastmoney.com/news/1351,202612263964692911.html",
+     "pubDate": "Sat, 26 Dec 2026 00:24:35 +0800",
+     "summary": "科威特外交部：周四针对科威特的 无人机 袭击是从伊拉克领土发起的。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "科威特外交部：周四针对科威特的无人机袭击是从伊拉克领土发起的"
     },
     {
-     "title": "中国证监会主席吴清带队，分别赴央行、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长深入交流",
-     "link": "https://stock.eastmoney.com/news/11215,202612253964690979.html",
-     "pubDate": "Fri, 25 Dec 2026 23:58:20 +0800",
-     "summary": "中国证监会网站12月25日消息，近日，中国证监会主席吴清带队分别赴中国人民 银行 、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长，就深入贯彻落实中央经济工作会议精神和国务院常务会议部署要求， 进一步完善资本市场稳市机制 ， 持续深化资本市场投融资 综合 改革 等进行了深入交流。 会谈中各方一致表示，资本市场事关经济发展大局。新“国九条”发布实施以来，资本市场防风险、强监管、促高质量发展工作取得一系列积极成效。当前，我国经济正加快转型升级，新动能持续培育壮大，这为资本市场平稳健康发展提供了有力支撑。 下一步，各方将深入贯彻党中央、国务院决策部署，加强工作协同，实施好存量政策，",
+     "title": "加拿大外长阿南德：加拿大坚定支持芬兰，此前芬兰拦截了极有可能是俄罗斯巡航导弹、进入芬兰领空的飞行物",
+     "link": "https://finance.eastmoney.com/news/1351,202612263964692869.html",
+     "pubDate": "Sat, 26 Dec 2026 00:24:35 +0800",
+     "summary": "加拿大外长阿南德：加拿大坚定支持芬兰，此前芬兰拦截了极有可能是俄罗斯巡航导弹、进入芬兰领空的飞行物。我们谴责俄罗斯这一鲁莽且挑衅性的行动，并随时准备捍卫北约领土的每一寸土地。 （文章来源：金十数据快讯）",
      "source": "东方财富股票",
-     "zh": "中国证监会主席吴清带队，分别赴央行、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长深入交流"
+     "zh": "加拿大外长阿南德：加拿大坚定支持芬兰，此前芬兰拦截了极有可能是俄罗斯巡航导弹、进入芬兰领空的飞行物"
     },
     {
-     "title": "宁波市奉化区国资管理中心赴兴源环境调研 推动国企平台与上市公司协同发展",
-     "link": "https://finance.eastmoney.com/news/11219,202612253964690073.html",
-     "pubDate": "Fri, 25 Dec 2026 23:57:57 +0800",
-     "summary": "上证报中国证券网讯（彭飞记者操子怡）“ 兴源环境 及控股子公司在奉化区已承接 新能源 、市政、水利项目，并正在紧密对接 虚拟电厂 、 新能源 、污水处理、市政园林、水利疏浚等多个项目。”12月24日， 兴源环境 总裁任钱波在浙江省宁波市奉化区国资管理中心赴公司调研座谈会上介绍称。 当天上午，宁波市奉化区国有 资产管理 中心党工委书记、主任章维超率队赴 兴源环境 调研座谈，城开集团、农商控股、宁南资管等区属国企负责人一同参加。双方围绕加强业务赋能、支持上市公司稳健发展进行交流。 章维超表示，奉化区国资管理中心将建立常态化沟通联系机制，在业务协同、资源协调、资产结构优化等方面主动赋能，推动城开集团",
+     "title": "万辰集团信披违规被罚 创始人胞姐同日辞任董事长",
+     "link": "https://finance.eastmoney.com/news/11215,202612263964692766.html",
+     "pubDate": "Sat, 26 Dec 2026 00:23:47 +0800",
+     "summary": "“我司尊重并坚决执行监管部门依法作出的决定，诚恳接受处罚。”12月24日晚， 万辰集团 方面回应《中国经营报》记者。 该日， 万辰集团 发布公告称，因公司涉嫌未按规定披露超额关联交易、未按规定披露额外收益，公司及3名责任人 合计被罚530万元 。同日，王丽卿因个人原因辞去董事长职务，但仍在公司任职。她是该集团创始人王健坤的姐姐。 不过， 万辰集团 董秘办工作人员表示，其辞职与公司被罚一事并无直接关系。 记者注意到，万辰集团在2026年多次披露关联交易额增加，理由大多源自“业务成长”。财报显示，公司在今年前三季度营收和净利润分别同比增长52%和115%。 知名财税审专家刘志耕表示，高频调增本身并",
      "source": "东方财富股票",
-     "zh": "宁波市奉化区国资管理中心赴兴源环境调研 推动国企平台与上市公司协同发展"
-    },
-    {
-     "title": "绿地控股第二大股东25日累计增持3500万股公司股份",
-     "link": "https://finance.eastmoney.com/news/11215,202612253964690174.html",
-     "pubDate": "Fri, 25 Dec 2026 23:57:44 +0800",
-     "summary": "上证报中国证券网讯（记者严晓菲）12月25日， 绿地控股 公告称，公司第二大股东上海地产于12月25日以集中竞价交易方式累计增持公司股份3500万股，占公司总股本的约0.25%。本次权益变动后，上海地产持有公司股份比例由25.82%上升至26.07%。 （文章来源：上海证券报·中国证券网）",
-     "source": "东方财富股票",
-     "zh": "绿地控股第二大股东25日累计增持3500万股公司股份"
-    },
-    {
-     "title": "京东PC端上线语音支付功能",
-     "link": "https://finance.eastmoney.com/news/11231,202612253964690543.html",
-     "pubDate": "Fri, 25 Dec 2026 23:56:58 +0800",
-     "summary": "上证报中国证券网讯（记者刘暄）用户只需开口说句话，就能轻松完成支付。12月25日， 京东 PC端上线语音支付功能，意味着行业首个面向AI操作电脑（Computer Use）场景的语音支付功能落地。 据介绍，在AI协助用户选定商品并进入收银台页面、展示金额后，用户可按提示进行语音确认，经声纹核验及风控检查后完成付款。用户无需手动输入支付密码，同时保留每笔付款的确认权，保障资金安全。 此外，已接入 京东 收银台的商家可一键升级开通语音支付；新商家和开发者则可由AI协助完成从配置到上线的全流程。 接入语音支付后，商家网站从展示信息的“橱窗”变成直接成交的“柜台”。同时，该能力不绑定特定硬件终端，也不",
-     "source": "东方财富股票",
-     "zh": "京东PC端上线语音支付功能"
-    },
-    {
-     "title": "龙兴航电下半年完成近2亿元融资",
-     "link": "https://finance.eastmoney.com/news/1416,202612253964690891.html",
-     "pubDate": "Fri, 25 Dec 2026 23:56:48 +0800",
-     "summary": "上证报中国证券网讯（彭飞记者操子怡）12月25日，龙兴航电官方微信公众号发布消息称，2026年下半年，公司接连完成三组融资，总金额近2亿元，募集资金将重点用于航电核心技术升级、主力产品适航取证、商业化场景落地及产业链业务延伸。 龙兴航电称，本轮系列融资汇聚杭实集团、华控基金、粤科金融集团、华禹 创投 、丹贝 创投 、萧山资本、钱江世纪城基金等七家机构，形成省级科技金融平台、杭州属地国资与专业市场化投资机构协同支持的格局，这既是对公司技术路线与商业化进展的认可，也显示资本市场对航空航电产业长期价值的看好。 据公司官微介绍，自2020年成立以来，龙兴航电专注于航电设备的研发与制造，在航空 通信 、",
-     "source": "东方财富股票",
-     "zh": "龙兴航电下半年完成近2亿元融资"
-    },
-    {
-     "title": "钱江生化获浙江国资国企创新大赛一等奖",
-     "link": "https://finance.eastmoney.com/news/11219,202612253964689980.html",
-     "pubDate": "Fri, 25 Dec 2026 23:56:41 +0800",
-     "summary": "上证报中国证券网讯（记者操子怡）12月25日，记者从 钱江生化 获悉，公司申报的“ 合成生物 技术赋能的赤霉酸原药及制剂产品生产工艺绿色化关键技术研究与示范”项目，在第二届“领航者杯”浙江国资国企创新大赛荣获一等奖。 据悉，赤霉酸是重要的植物生长调节剂，其原药及制剂生产工艺的绿色化水平直接关系到产品竞争力与产业可持续发展。 钱江生化 表示，公司将以此次获奖为契机，持续放大 合成生物 技术赋能效应。 （文章来源：上海证券报·中国证券网）",
-     "source": "东方财富股票",
-     "zh": "钱江生化获浙江国资国企创新大赛一等奖"
+     "zh": "万辰集团信披违规被罚 创始人胞姐同日辞任董事长"
     },
     {
      "title": "黄金势创13年来最差年度表现，华尔街押注明年反弹，多家大行看至5000美元",
@@ -2394,14 +2394,6 @@ window.INDUSTRY_DATA = {
      "zh": "Token消耗爆发之后，AI应用的商业闭环正在形成"
     },
     {
-     "title": "盟科药业：股东会审议通过《关于调整董事会结构、修订〈公司章程〉及办理工商变更登记的议案》等议案",
-     "link": "http://www.eeo.com.cn/2026/1225/1140594.shtml",
-     "pubDate": "Fri, 25 Dec 2026 21:26:22 +0800",
-     "summary": "证券日报网讯12月25日，盟科药业发布公告称，公司于2026年12月25日召开2026年第二次临时股东会，审议通过《关于调整董事会结构、修订〈公司章程〉及办理工商变更登记的议案》《关于聘请公司2026年度审计机构的议案》。 （编辑 吴越）",
-     "source": "经济观察网",
-     "zh": "盟科药业：股东会审议通过《关于调整董事会结构、修订〈公司章程〉及办理工商变更登记的议案》等议案"
-    },
-    {
      "title": "12月25日东方财富财经晚报（附新闻联播）",
      "link": "https://finance.eastmoney.com/news/1353,202612253964546879.html",
      "pubDate": "Fri, 25 Dec 2026 21:00:00 +0800",
@@ -2416,6 +2408,14 @@ window.INDUSTRY_DATA = {
      "summary": "沪深两市多家上市公司12月25日晚间发布重要公告，以下为利好的消息汇总： 仁信新材 ：拟定增募资不超3亿元 用于光学级PMMA树脂 新材料 项目 仁信新材 (301395)12月25日公告，公司拟以简易程序向特定对象发行股票，募资不超过3亿元，用于聚苯 新材料 一体化10万吨/年光学级PMMA树脂 新材料 项目。 西安奕材：拟约60亿元投建奕斯伟武汉硅材料基地扩产项目 西安奕材(688783)12月25日公告，公司拟对奕斯伟武汉硅材料基地项目进行扩产。扩产项目总投资约60亿元，其中资本金20亿元。资本金中，武汉东湖新技术开发区管理委员会投资平台向武汉奕斯伟材料科技有限公司（简称“武汉奕材”）股",
      "source": "东方财富资讯",
      "zh": "12月25日晚间上市公司利好消息一览(附名单)"
+    },
+    {
+     "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+     "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+     "pubDate": "Fri, 25 Dec 2026 12:30:00 GMT",
+     "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+     "source": "MarketWatch",
+     "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我应该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
     }
    ]
   },

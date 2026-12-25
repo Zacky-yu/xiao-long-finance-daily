@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/26 04:09:57",
+ "generated_at": "2026/12/26 04:29:54",
  "recent_days": 7,
  "industries": [
   {
@@ -505,6 +505,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Video Friday: Happy Robot Holidays 2026!",
+     "link": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+     "pubDate": "Fri, 25 Dec 2026 17:00:02 +0000",
+     "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2027, SEOUL RSS 2027 : 6–11 July ",
+     "source": "IEEE Spectrum 机器人",
+     "zh": "视频星期五：2026 年机器人假期快乐！"
+    },
+    {
      "title": "Humanoid Robots Take a Step Back From Legs",
      "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
      "pubDate": "Thu, 24 Dec 2026 14:00:03 +0000",
@@ -670,7 +678,7 @@
      "pubDate": "Thu, 24 Dec 2026 18:40:01 +0000",
      "summary": "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside. more…",
      "source": "Electrek",
-     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技座舱 [视频]"
+     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技驾驶室 [视频]"
     },
     {
      "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
@@ -1062,7 +1070,7 @@
      "pubDate": "Thu, 24 Dec 2026 09:30:00 +0000",
      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
      "source": "STAT News",
-     "zh": "STAT+：重大医疗改革的 3 个障碍可能会阻碍新国会"
+     "zh": "STAT+：重大医疗改革的三大障碍可能会阻碍新国会"
     },
     {
      "title": "Opinion: Women’s health needs more than recognition. It needs science",
@@ -1134,7 +1142,7 @@
      "pubDate": "Wed, 23 Dec 2026 07:42:00 -0500",
      "summary": "The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and Incyte reported mixed outcomes in two skin disease trials.",
      "source": "BioPharma Dive",
-     "zh": "安全争论掩盖了库里南数据； FDA 开始审查默克公司和 Moderna 疫苗"
+     "zh": "安全争论掩盖了库里南数据； FDA 开始审查默克、Moderna 疫苗"
     },
     {
      "title": "AstraZeneca axes bispecific cancer drug in research setback",
@@ -1246,7 +1254,7 @@
      "pubDate": "Fri, 25 Dec 2026 15:53:27 +0000",
      "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
      "source": "Space.com",
-     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外面度过圣诞节，但从未离开过地球”（视频）"
+     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外地过圣诞节，但从未离开过地球”（视频）"
     },
     {
      "title": "Top 5 of 2026: Lunar",
@@ -1334,7 +1342,7 @@
      "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
      "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "人类现在拥有了第一个完全可回收的火箭"
+     "zh": "人类现在拥有第一枚完全可回收火箭"
     },
     {
      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
@@ -1489,6 +1497,14 @@
      "zh": "谷歌发现一年前的 Anacron 后门影响 Debian、Ubuntu、Kali Linux"
     },
     {
+     "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+     "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+     "pubDate": "Fri, 25 Dec 2026 12:33:46 +0000",
+     "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
+     "source": "SecurityWeek",
+     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 缺陷"
+    },
+    {
      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
      "pubDate": "Fri, 25 Dec 2026 15:31:01 +0530",
@@ -1553,6 +1569,30 @@
      "zh": "PaperCut NG、MF 服务器成为人工智能辅助零日攻击的目标"
     },
     {
+     "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+     "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+     "pubDate": "Thu, 24 Dec 2026 12:34:14 +0000",
+     "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "CISA 下令紧急修复两个量子 CatDV 零日漏洞"
+    },
+    {
+     "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+     "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+     "pubDate": "Thu, 24 Dec 2026 12:25:47 +0000",
+     "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "攻击中利用的三个可移动类型漏洞"
+    },
+    {
+     "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+     "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+     "pubDate": "Thu, 24 Dec 2026 12:19:04 +0000",
+     "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "ScyllaDB Cloud 漏洞暴露了客户数据和源代码"
+    },
+    {
      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
      "pubDate": "Thu, 24 Dec 2026 05:50:25 -0500",
@@ -1567,6 +1607,22 @@
      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
      "source": "BleepingComputer",
      "zh": "MongoDB 警告存在导致管理员密码重置的严重缺陷"
+    },
+    {
+     "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+     "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+     "pubDate": "Thu, 24 Dec 2026 08:59:53 +0000",
+     "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "Palo Alto Networks 将以 5 亿美元收购 Terra Security"
+    },
+    {
+     "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+     "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+     "pubDate": "Thu, 24 Dec 2026 06:29:15 +0000",
+     "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "开源项目修复了 Anthropic 的 AI 扫描仪报告的 21,000 个问题"
     },
     {
      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
@@ -1617,10 +1673,26 @@
    "total": 18,
    "items": [
     {
+     "title": "I Built a Ruby Compiler",
+     "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+     "pubDate": "Fri, 25 Dec 2026 20:05:39 +0000",
+     "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 6 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "我构建了一个 Ruby 编译器"
+    },
+    {
+     "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+     "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+     "pubDate": "Fri, 25 Dec 2026 19:58:31 +0000",
+     "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 20 # Comments: 4",
+     "source": "Hacker News",
+     "zh": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执"
+    },
+    {
      "title": "Jev 1.16 Released",
      "link": "https://typesafe.ai/blog/jev-1-16",
      "pubDate": "Fri, 25 Dec 2026 19:15:02 +0000",
-     "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 24 # Comments: 2",
+     "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 48 # Comments: 20",
      "source": "Hacker News",
      "zh": "Jev 1.16 发布"
     },
@@ -1636,7 +1708,7 @@
      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
      "pubDate": "Fri, 25 Dec 2026 18:32:19 +0000",
-     "summary": "Article URL: https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/ Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 18 # Comments: 0",
+     "summary": "Article URL: https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/ Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 22 # Comments: 0",
      "source": "Hacker News",
      "zh": "宇航员进行平安夜太空行走以修复国际空间站"
     },
@@ -1644,7 +1716,7 @@
      "title": "Challenging projects every programmer should try (2019)",
      "link": "https://austinhenley.com/blog/challengingprojects.html",
      "pubDate": "Fri, 25 Dec 2026 18:26:27 +0000",
-     "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 41 # Comments: 11",
+     "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 48 # Comments: 13",
      "source": "Hacker News",
      "zh": "每个程序员都应该尝试的具有挑战性的项目 (2019)"
     },
@@ -1657,28 +1729,12 @@
      "zh": "LiveWhere：住在那里感觉如何？"
     },
     {
-     "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
-     "link": "https://freenet.org/about/news/freenet-1-0/",
-     "pubDate": "Fri, 25 Dec 2026 18:01:56 +0000",
-     "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 189 # Comments: 45",
-     "source": "Hacker News",
-     "zh": "Freenet 1.0：Freenet 是万维网的去中心化替代品"
-    },
-    {
-     "title": "What Makes a Quantum Programming Language?",
-     "link": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-     "pubDate": "Fri, 25 Dec 2026 17:59:16 +0000",
-     "summary": "Article URL: https://abhamra.com/blog/what-makes-a-quantum-pl/ Comments URL: https://news.ycombinator.com/item?id=51052017 Points: 16 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "是什么造就了量子编程语言？"
-    },
-    {
      "title": "China&apos;s humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
      "link": "https://www.techmeme.com/261225/p11#a261225p11",
      "pubDate": "Fri, 25 Dec 2026 12:25:01 -0500",
      "summary": "Financial Times : China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years &nbsp; &mdash;&nbsp; China's rapidly growing ranks of humanoid robots began 2026 on a high, boxing and backflipping their way i",
      "source": "Techmeme",
-     "zh": "中国仿人机器人产业预计2026年出货量将超过5万台，但已出现泡沫迹象；过去两年近30家公司倒闭（金融时报）"
+     "zh": "中国仿人机器人产业预计2026年机器人出货量将超过5万台，但已出现泡沫迹象；过去两年近30家公司倒闭（金融时报）"
     },
     {
      "title": "上海最大的贸易伙伴，换人了",
@@ -2113,6 +2169,22 @@
    "total": 13,
    "items": [
     {
+     "title": "马斯克圣诞许愿“Grok训练出色”，称自研技术栈大幅缩短训练时间，回应为何落后Anthropic",
+     "link": "https://wallstreetcn.com/articles/3788952",
+     "pubDate": "Sat, 26 Dec 2026 04:25:37 +0800",
+     "summary": "“ 我圣诞节唯一的愿望，就是让Grok来一次出色的训练！ ” 当地时间12月25日，马斯克在社交平台X上许下了自己的圣诞愿望。当其他人忙着拆圣诞礼物时，这位全球首富正忙着向外界展示其AI大模型训练的最新进展。 马斯克透露，得益于基于第一性原理重新构建的C/C++技术栈，SpaceX如今仅需约20天，就能利用22万块英伟达GB300 GPU训练一个3.6万亿参数的循环模型。而如果沿用此前的JAX技术栈，同样的训练任务将耗时超过6个月。 与此同时，Grok的模型迭代路线也迎来调整。由于1.8万亿参数循环模型的表现远超预期，马斯克决定将原本为Grok 4.9准备的模型提前用于Grok 4.8，计划在",
+     "source": "华尔街见闻",
+     "zh": "马斯克圣诞许愿“Grok训练出色”，称自研技术栈大幅缩短训练时间，回应为何落后Anthropic"
+    },
+    {
+     "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+     "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+     "pubDate": "Fri, 25 Dec 2026 20:12:00 GMT",
+     "summary": "“Her employer does not offer any retirement plan.”",
+     "source": "MarketWatch",
+     "zh": "我的女儿 39 岁，收入 115,000 美元，免租居住，并有 30,000 美元用于退休。追赶还来得及吗？"
+    },
+    {
      "title": "中星微技术科创板IPO获受理，拟募资38.5亿元投向分布式AI、XPU芯片架构等",
      "link": "https://wallstreetcn.com/articles/3788951",
      "pubDate": "Sat, 26 Dec 2026 04:08:42 +0800",
@@ -2329,28 +2401,12 @@
      "zh": "必贝特：收到国家药品监督管理局签发的《受理通知书》"
     },
     {
-     "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
-     "link": "https://wallstreetcn.com/articles/3788913",
-     "pubDate": "Fri, 25 Dec 2026 21:43:16 +0800",
-     "summary": "如果明年科技和资源板块的利润增长慢下来，A股靠什么接上？这是十大券商2027年策略报告共同回答的问题，也是2026年留给市场的一道题。 这一年的起落足够剧烈。据国信证券复盘，上半年，受益于海外算力订单的通信行业累计上涨74%；从年中到11月20日，这个曾经的领涨行业又跌去58%。其间，海外云厂商仍在扩建数据中心，中国供应商仍在交付订单，资本市场对这些订单的定价却已发生变化。上半年，投资者看的是算力有多紧缺、产能多久能交付。到了下半年，随着融资成本攀升、云厂商自由现金流承压，市场开始追问，这一轮规模空前的投入，究竟何时能够赚回足够的利润。 科技股的起落，也映照出这一年A股盈利修复的成色。国信证券",
-     "source": "华尔街见闻",
-     "zh": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股"
-    },
-    {
      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
      "pubDate": "Fri, 25 Dec 2026 13:30:00 GMT",
      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
      "source": "MarketWatch",
      "zh": "“我不是沃伦·巴菲特”：我刚刚以 250 万美元的价格出售了一处房产。我该如何替代每年15万美元的租金收入？"
-    },
-    {
-     "title": "12月25日东方财富财经晚报（附新闻联播）",
-     "link": "https://finance.eastmoney.com/news/1353,202612253964546879.html",
-     "pubDate": "Fri, 25 Dec 2026 21:00:00 +0800",
-     "summary": "热点聚焦 吴清与多部门展开交流 ： 中国证监会主席吴清近日带队分别赴中国人民 银行 、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长，就深入贯彻落实中央经济工作会议精神和国务院常务会议部署要求， 进一步完善资本市场稳市机制，持续深化资本市场投融资 综合 改革等进行了深入交流 。 会谈中各方一致表示，资本市场事关经济发展大局。下一步，各方将深入贯彻党中央、国务院决策部署，加强工作协同，实施好存量政策，同时谋划出台更多增量政策。 持续完善资本市场稳市机制，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能 ，提供充足流动性保障，推动用好用足支持资本市场的结构性",
-     "source": "东方财富资讯",
-     "zh": "12月25日东方财富财经晚报（附新闻联播）"
     }
    ]
   },
@@ -2422,7 +2478,7 @@
      "pubDate": "Thu, 24 Dec 2026 10:50:00 -0500",
      "summary": "MIT neuroscientists shed new light on the features and function of the brain’s signaling stations.&nbsp;",
      "source": "MIT News",
-     "zh": "揭示突触的隐藏结构"
+     "zh": "揭示突触的隐藏架构"
     },
     {
      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",

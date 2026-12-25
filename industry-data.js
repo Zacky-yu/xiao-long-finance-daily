@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/25 08:44:10",
+ "generated_at": "2026/12/25 08:51:59",
  "recent_days": 7,
  "industries": [
   {
@@ -186,54 +186,6 @@ window.INDUSTRY_DATA = {
      "zh": "刚刚，腾讯开源Hy4.1 flash！更快更强"
     },
     {
-     "title": "(Why) Are AI Models Dishonest?",
-     "link": "https://arxiv.org/abs/2612.37768",
-     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a ",
-     "source": "arXiv cs.AI",
-     "zh": "(Why) Are AI Models Dishonest?"
-    },
-    {
-     "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-     "link": "https://arxiv.org/abs/2612.37838",
-     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agen",
-     "source": "arXiv cs.AI",
-     "zh": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems"
-    },
-    {
-     "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-     "link": "https://arxiv.org/abs/2612.37840",
-     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, ",
-     "source": "arXiv cs.AI",
-     "zh": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs"
-    },
-    {
-     "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-     "link": "https://arxiv.org/abs/2612.37875",
-     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-spe",
-     "source": "arXiv cs.AI",
-     "zh": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading"
-    },
-    {
-     "title": "Rethinking Abstraction in AI",
-     "link": "https://arxiv.org/abs/2612.37879",
-     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prom",
-     "source": "arXiv cs.AI",
-     "zh": "Rethinking Abstraction in AI"
-    },
-    {
-     "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-     "link": "https://arxiv.org/abs/2612.37882",
-     "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic ",
-     "source": "arXiv cs.AI",
-     "zh": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models"
-    },
-    {
      "title": "AAAI'27 | 7B性能反超32B！首次统一，建模4D占用预测与场景推理",
      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751527&idx=3&sn=600b26932d0441bd0529cc7cafad77aa",
      "pubDate": "Thu, 24 Dec 2026 11:37:00 +0800",
@@ -248,6 +200,54 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "Anthropic砸1亿刀悬赏，意外截胡！中国黑马已抢先揭榜"
+    },
+    {
+     "title": "全球Agent大战，中国队打出一张新牌！效率飙升75%，80%拿满分",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751527&idx=1&sn=44f6282533ed1d21cbbb25c92433cb33",
+     "pubDate": "Thu, 24 Dec 2026 11:37:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "全球Agent大战，中国队打出一张新牌！效率飙升75%，80%拿满分"
+    },
+    {
+     "title": "智谱GLM-5.4开源！海外开发者：让封闭模式公司更难推销！",
+     "link": "https://zhidx.com/p/623352.html",
+     "pubDate": "Thu, 24 Dec 2026 10:20:58 +0800",
+     "summary": "智东西 作者 | 李水青 编辑 | 心缘 智东西12月24日报道，昨晚，智谱正式开放旗舰模型 GLM-5.4 的模型权重，提供MXFP8和BF16两个开源版本。作为智谱 首款采用Loop Transformer架构 的旗舰模型，GLM-5.4拥有 750B 级别参数规模，智能水平可媲美2T-3T参数规模的模型。 ▲智谱发文宣布GLM-5.4模型开源（图源：智谱X社交账号） GLM-5.4于11月24日正式亮相，该模型新增了视觉能力与更强的 泛Coding 能力，推理速度同样亮眼。根据智谱官方数据，GLM-5.4非高峰时段速度可达 200 tokens/s ，高峰时段速度能达到 70-80 to",
+     "source": "智东西",
+     "zh": "智谱GLM-5.4开源！海外开发者：让封闭模式公司更难推销！"
+    },
+    {
+     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+     "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+     "pubDate": "Wed, 23 Dec 2026 22:19:38 +0000",
+     "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+     "source": "TechCrunch AI",
+     "zh": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
+    },
+    {
+     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+     "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+     "pubDate": "Wed, 23 Dec 2026 18:51:10 +0000",
+     "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+     "source": "TechCrunch AI",
+     "zh": "Inside Anthropic, AI agents run the show and humans try to catch up"
+    },
+    {
+     "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+     "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+     "pubDate": "Wed, 23 Dec 2026 18:12:10 +0000",
+     "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+     "source": "TechCrunch AI",
+     "zh": "Palo Alto Networks to acquire Terra Security to tackle AI security threats"
+    },
+    {
+     "title": "See the data behind our investigation of deaths at the border",
+     "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+     "pubDate": "Wed, 23 Dec 2026 17:00:00 +0000",
+     "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information co",
+     "source": "MIT Tech Review AI",
+     "zh": "See the data behind our investigation of deaths at the border"
     }
    ]
   },
@@ -466,14 +466,6 @@ window.INDUSTRY_DATA = {
      "zh": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience"
     },
     {
-     "title": "Congress Is Sleepwalking Into War With China",
-     "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
-     "pubDate": "Wed, 23 Dec 2026 14:03:11 GMT",
-     "summary": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
-     "source": "SemiAnalysis",
-     "zh": "Congress Is Sleepwalking Into War With China"
-    },
-    {
      "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
      "link": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
      "pubDate": "Wed, 23 Dec 2026 13:00:00 +0000",
@@ -496,6 +488,14 @@ window.INDUSTRY_DATA = {
      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
+    },
+    {
+     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
+     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
+     "source": "Semiconductor Engineering",
+     "zh": "Chip Industry Technical Paper Roundup: Dec. 23"
     }
    ]
   },
@@ -1234,6 +1234,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
+     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
+    },
+    {
      "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
      "link": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
      "pubDate": "Thu, 24 Dec 2026 19:08:06 +0000",
@@ -1330,6 +1338,14 @@ window.INDUSTRY_DATA = {
      "zh": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars"
     },
     {
+     "title": "Humanity now has its first Fully Recoverable Rocket",
+     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
+     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Humanity now has its first Fully Recoverable Rocket"
+    },
+    {
      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
      "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
      "pubDate": "Wed, 23 Dec 2026 17:00:09 +0000",
@@ -1368,6 +1384,14 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
      "source": "Spaceflight Now",
      "zh": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher"
+    },
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
+     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship"
     },
     {
      "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
@@ -1410,6 +1434,14 @@ window.INDUSTRY_DATA = {
      "zh": "2026 Wrapped: Launch Crunch"
     },
     {
+     "title": "International Space Station down to one coolant loop after failure",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
+     "pubDate": "Tue, 22 Dec 2026 05:26:53 +0000",
+     "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "International Space Station down to one coolant loop after failure"
+    },
+    {
      "title": "2026 Wrapped: Orbital Data Centers",
      "link": "https://payloadspace.com/2026-wrapped-orbital-data-centers/",
      "pubDate": "Mon, 21 Dec 2026 13:30:00 +0000",
@@ -1434,12 +1466,12 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16"
     },
     {
-     "title": "SpaceX launches Amazon Leo satellites from Florida",
-     "link": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
-     "pubDate": "Fri, 18 Dec 2026 22:46:37 +0000",
-     "summary": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station occurred at 6:18 a.m. EST (1118 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches Amazon Leo satellites from Florida"
+     "title": "Starship Flight 16 conducts first double catch mission",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+     "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
+     "summary": "SpaceX has made spaceflight history on Starship Flight 16, catching both Super Heavy Booster 23… The post Starship Flight 16 conducts first double catch mission appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 conducts first double catch mission"
     }
    ]
   },
@@ -1658,20 +1690,76 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "2026年中国具身智能产业报告：从规模领先到商业兑现，还有多远？",
+     "link": "https://www.huxiu.com/article/4916809.html?f=rss",
+     "pubDate": "Fri, 25 Dec 2026 08:44:15 +0800",
+     "summary": "本文来自微信公众号： 技术领导力 ，作者：Mr.K 机器人跑步、翻跟头、跳舞的视频，已经很难让科技爱好者感到新鲜。过去需要反复解释的动作能力，如今成了不少新品发布会的常规展示。展厅里有机器人介绍产品，工厂里有机器人搬运料箱，消费者也能在电商平台上找到价格越来越低的人形机器人。 看完这些演示，一个问题自然会出现：它们到底能替人工作多久？ 完成一次搬运，与连续工作一个月，客户的评价标准差别很大。采购负责人要计算设备投入，产线主管要考虑停机风险，现场工人要确认出了故障该怎么处理。视频里的几分钟，覆盖不了这些细节。 2026年，具身智能获得了更明确的政策定位。“十五五”规划中，具身智能被列入新的经济增",
+     "source": "虎嗅",
+     "zh": "2026年中国具身智能产业报告：从规模领先到商业兑现，还有多远？"
+    },
+    {
+     "title": "沃尔玛把要把山姆招式带进社区",
+     "link": "https://www.huxiu.com/article/4916808.html?f=rss",
+     "pubDate": "Fri, 25 Dec 2026 08:43:43 +0800",
+     "summary": "本文来自微信公众号： 全天候科技 ，作者：全天候科技 零售行业的新一轮扩张潮中，沃尔玛中国终于坐不住了。 12月25日，沃尔玛在苏州、北京同时开出两家不同业态的新店。 位于苏州工业园区新光天地的社区店，是这一店型经过近两年打磨后首次走出深圳。 沃尔玛方面向华尔街见闻·全天候科技透露，目前深圳社区店已开出30余家，接下来还将陆续进入广州、西安、杭州、北京等城市。 另一家位于北京BHG Mall顺义金街购物中心的新店，则是沃尔玛正在力推的新一代大店。 今年7月，沃尔玛已在北京顺义、天通苑及回龙观签下三家新一代大店。9月以来，这一店型相继在成都、南宁、深圳亮相。 另一边，沃尔玛旗下食品自有品牌“沃集",
+     "source": "虎嗅",
+     "zh": "沃尔玛把要把山姆招式带进社区"
+    },
+    {
+     "title": "“最佳复出”的郑钦文，颠覆了今年被鼓吹的“强女”人设",
+     "link": "https://www.huxiu.com/article/4916807.html?f=rss",
+     "pubDate": "Fri, 25 Dec 2026 08:39:37 +0800",
+     "summary": "本文来自微信公众号： 新周刊 ，作者：河田田，编辑：贾小凡 今年新吹起的“强女心态”“学习强女”风潮，不能只因为她赢了才被归类其中。应对自己的弱小与困境，也需要很大的勇气。 近日，郑钦文当选世界女子网球年度复出球员，同时位列福布斯2026年全球女子运动员收入第五名。在经历过上半年的低谷与争议后，下半年郑钦文的“凤凰涅槃”般绝地重生，让她这不平凡的一年在漫长的休赛期中画上了一个圆满的句号。 （图/@WTA国际女子网球协会） 今年她让网友记忆最深刻的，除了霸王茶姬为中网夺冠筹备的“买一送一”活动以外，当数她的“女王语录”： “迎万难，赢万难”“奇迹只发生在相信奇迹的人身上”…… 随着事业回春，郑钦",
+     "source": "虎嗅",
+     "zh": "“最佳复出”的郑钦文，颠覆了今年被鼓吹的“强女”人设"
+    },
+    {
+     "title": "藏在代码里的投保套路：自动预填信息、默认勾选，悄无声息扣费",
+     "link": "https://www.huxiu.com/article/4916805.html?f=rss",
+     "pubDate": "Fri, 25 Dec 2026 08:35:33 +0800",
+     "summary": "本文来自微信公众号： 界面新闻 ，作者：冯丽君 小白的银行卡被莫名扣费了。 不止一笔，毫无头绪。看着银行账单里几个月前的扣费记录，后知后觉的小白在表哥的帮助下费尽功夫终于找到扣费的源头：保险。 他们查询后发现，小白已投保数款国任财险的保险产品，中介机构为保通保险代理有限公司（天眼查显示，2026年7月该中介公司更名为云保保险代理有限公司）。 据小白回忆，这一切的源头来自于一则短信链接，在点击进去后，他“稀里糊涂”地就投保了数款保险产品，此后银行卡被自动扣费。 多位程序员和保险中介技术人员在分析了一系列类似链接的页面源代码后告诉界面新闻记者，这是一套“针对特定人群的精准保险营销套路”，即在相关链",
+     "source": "虎嗅",
+     "zh": "藏在代码里的投保套路：自动预填信息、默认勾选，悄无声息扣费"
+    },
+    {
+     "title": "为什么人们一边呼吁保护版权，一边又在悼念一座“盗版”图书馆？",
+     "link": "https://www.huxiu.com/article/4916780.html?f=rss",
+     "pubDate": "Fri, 25 Dec 2026 08:35:17 +0800",
+     "summary": "本文来自微信公众号： 界面文化 ，作者：邓乔尹，编辑：姜妍，题图来自：视觉中国 《出版商协会欢迎臭名昭著的盗版网络安娜档案馆关闭》，12月18日，英国出版商协会以此为标题发表了一份声明。就在声明发布的两天前，其标题里所提及的&ldquo;臭名昭著的&rdquo;安娜档案馆 （Anna&rsquo;s Archive） 的运营团队在一封告别信中宣布，他们已经无法登录服务器，因此安娜档案馆很可能就此关闭。 安娜档案馆是世界上规模最大的影子图书馆之一。根据意大利学术期刊《Engramma》的《安娜，一座世界图书馆》一文，2025年3月，安娜档案馆的日均下载量已超过65万次。所谓影子图书馆 （shad",
+     "source": "虎嗅",
+     "zh": "为什么人们一边呼吁保护版权，一边又在悼念一座“盗版”图书馆？"
+    },
+    {
      "title": "当教育没有给你想要的结果",
      "link": "https://www.huxiu.com/article/4916781.html?f=rss",
      "pubDate": "Fri, 25 Dec 2026 08:33:17 +0800",
-     "summary": "本文来自微信公众号： 唐僧的碎碎念 ，作者：唐二僧 那教育到底还有没有意义 先把正题放在前面：这依旧是2026年下半年的给青海玉树藏区小学生们的“众筹文”。跟过去三年的一样，所有过去半年来读者给唐僧的所有打赏、企鹅给的文中插入广告的流量费等这个公众号的所有收入，我过几天收的差不多了凑个整以后一起打过去。 算算三年读者们也“众筹”了二十多万了呢，这些对于读者们也许是举手之劳，但是对于孩子们来说，也许就是改变命运的契机。今年目标依然不变：我不需要5个1万块，希望能有1万个5块。 而且今年有一个特别的读者加入了我的阵营： 我请项目方的老师帮我找了一个跟她一样大的三年级小姑娘.闺女从每周的零花钱里拿出",
+     "summary": "本文来自微信公众号： 唐僧的碎碎念 ，作者：唐二僧，题图来自：视觉中国 先把正题放在前面：这依旧是2026年下半年的给青海玉树藏区小学生们的&ldquo;众筹文&rdquo;。跟过去三年的一样，所有过去半年来读者给唐僧的所有打赏、企鹅给的文中插入广告的流量费等这个公众号的所有收入，我过几天收的差不多了凑个整以后一起打过去。 算算三年读者们也&ldquo;众筹&rdquo;了二十多万了呢，这些对于读者们也许是举手之劳，但是对于孩子们来说，也许就是改变命运的契机。今年目标依然不变：我不需要5个1万块，希望能有1万个5块。 而且今年有一个特别的读者加入了我的阵营： 我请项目方的老师帮我找了一个跟她一",
      "source": "虎嗅",
      "zh": "当教育没有给你想要的结果"
     },
     {
-     "title": "新药首发定价落地，药企如何算好商业账？市场准入负责人、行业专家解读",
-     "link": "https://www.huxiu.com/article/4916802.html?f=rss",
-     "pubDate": "Fri, 25 Dec 2026 08:32:26 +0800",
-     "summary": "本文来自微信公众号： 深蓝观 ，编辑：王晨，作者：深蓝观团队 国家医保局正式发布创新药首发价格机制后，外资药企市场准入负责人李哲（化名）和同事对照最新的企业自评量表，测算了自家产品的分数，发现想达到70分都很难。而按照新规，一款创新药要拿到90分，才能获得最大程度的定价自主权。 12月21日，国家医保局正式印发《关于建立创新药等新上市药品首发价格形成机制分类优化平台挂网服务的通知》，自2027年1月1日起试行。酝酿近三年的创新药首发价格机制终于落地，配套的企业自评量表与挂网操作指引同步出台。 不过，政策发布后，医药行业内的反应并不一致。有企业已经组织市场、财务、医学等多个部门评估影响，也有企业",
-     "source": "虎嗅",
-     "zh": "新药首发定价落地，药企如何算好商业账？市场准入负责人、行业专家解读"
+     "title": "无法在家充电：特斯拉 Cybercab 首位个人买家遭遇充电尴尬",
+     "link": "https://www.ithome.com/1/047/264.htm",
+     "pubDate": "Fri, 25 Dec 2026 00:32:12 GMT",
+     "summary": "IT之家 12 月 25 日消息，美国得州房地产经纪人马特 · 霍尔姆（Matt Holm）昨日（12 月 24 日）在其 X 平台发布系列推文，分享了使用全球首辆私人版 Cybercab 使用体验。 根据系列推文视频内容，霍尔姆遇到的第一个问题是充电，他家里虽有四个充电桩， 但都是普通家用桩，无法为 Cybercab 供电。 特斯拉的购车协议写明，Cybercab 只能使用特斯拉专用直流快充接口。特斯拉建议，需要充电时让车自动驾驶前往有工作人员的超级充电站，由工作人员代为充电后再送回家。 IT之家查询海外媒体报道，Cybercab 没有车载充电器（把交流电转换成电池可存储的直流电的部件），因",
+     "source": "IT之家",
+     "zh": "无法在家充电：特斯拉 Cybercab 首位个人买家遭遇充电尴尬"
+    },
+    {
+     "title": "高盛首席美国经济学家警告：明年消费电子还得涨价",
+     "link": "https://www.ithome.com/1/047/263.htm",
+     "pubDate": "Fri, 25 Dec 2026 00:32:12 GMT",
+     "summary": "IT之家 12 月 25 日消息，想等硬件降价再升级游戏电脑的消费者，恐怕还要失望一段时间。当地时间 24 日，据《商业内幕》报道，高盛预计 AI 基础设施建设带来的成本压力将 继续传导至消费电子市场 ，2027 年电脑、智能手机等产品的价格仍将上涨。 高盛首席美国经济学家戴维 · 梅里克指出，今年大规模 AI 基础设施建设是推动通胀的重要因素之一，其影响还将 进一步波及消费级硬件 。“AI 数据中心对内存及其他关键零部件的需求激增，推高了消费品价格。我们估计，目前 AI 带来的价格压力为核心 PCE 通胀贡献了 0.5 个百分点，其中 0.3 个百分点属于实际价格上涨，另外 0.2 个百分点",
+     "source": "IT之家",
+     "zh": "高盛首席美国经济学家警告：明年消费电子还得涨价"
+    },
+    {
+     "title": "白酒2026：产业在筑底，资金已在赌拐点",
+     "link": "https://www.tmtpost.com/8252567.html",
+     "pubDate": "Fri, 25 Dec 2026 08:30:00 +0800",
+     "summary": "从压货到开瓶，全面向C。",
+     "source": "钛媒体",
+     "zh": "白酒2026：产业在筑底，资金已在赌拐点"
     },
     {
      "title": "开发者将 PS3 独占游戏《杀戮地带 2》移植至 Windows / macOS / Linux 平台，Steam Deck 玩家可原生运行本作",
@@ -1690,14 +1778,6 @@ window.INDUSTRY_DATA = {
      "zh": "Edge AI Daily 早报（12月25日）"
     },
     {
-     "title": "AI让资本和劳动变成同一件事，工资最终会趋近于０？",
-     "link": "https://www.huxiu.com/article/4916796.html?f=rss",
-     "pubDate": "Fri, 25 Dec 2026 08:17:37 +0800",
-     "summary": "本文来自微信公众号： TOP创新区研究院 ，作者：趋势研究组 2026年12月，硅谷投资人Elad Gil发了一篇爆文《AI正在让资本和劳动变成同一件事》。 Elad Gil是硅谷知名的连续创业者/投资人，参与或领投过Stripe、Airbnb、Coinbase、Figma、Anduril、OpenAI、Anthropic、Perplexity等大批公司，他的观点值得一看。 而且，文章的写作方式也很特别—— Gil自己只写了开头两小段，后面的正文由他给AI出题，再由AI完成。 一篇讨论“资本正在变成劳动”的文章，已经先把这件事演示了一遍。 ５个核心论点 第一，钱可以直接购买认知劳动。 过去，企",
-     "source": "虎嗅",
-     "zh": "AI让资本和劳动变成同一件事，工资最终会趋近于０？"
-    },
-    {
      "title": "Pebble 智能手表迎来重大更新：新增插件功能、定时深色模式、续航暴涨...",
      "link": "https://www.ithome.com/1/047/261.htm",
      "pubDate": "Fri, 25 Dec 2026 00:16:10 GMT",
@@ -1714,52 +1794,12 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI 筹建 AI 转型学院：年薪超 40 万美元招校长，培养“AI 落地推动者”"
     },
     {
-     "title": "找个人工客服，越来越难了",
-     "link": "https://www.huxiu.com/article/4916795.html?f=rss",
-     "pubDate": "Fri, 25 Dec 2026 08:13:24 +0800",
-     "summary": "本文来自微信公众号： 中国企业家杂志 ，编辑：李原，作者：林秋艺 AI客服时代的降本增效，演变成用户与算法之间的耐心消耗战。 当AI越像人，人也越来越难找。遍寻不到人工客服的经历，正在变成大众的日常。 “转人工！我要投诉！”怒吼出这句话之后，周敏的电话里终于传来“进入人工座席排队”的提示音。她想查的问题很简单，自己办理的宽带和手机套餐绑定业务，两年合约一共要交多少钱。她跟着语音提示，在键盘上点了三轮，也没找到人工客服的选项。只有AI语音助手给她机械地念费用明细，反问她是要咨询宽带、套餐资费还是退订。 周敏怒气值直线上飙，直到喊出“投诉”，才等到真人客服上场。2分钟后她就得到了答案，“两年一共1",
-     "source": "虎嗅",
-     "zh": "找个人工客服，越来越难了"
-    },
-    {
      "title": "美国“最严”数据中心监管条例出台，纽约州新项目审批暂停将延长至明年",
      "link": "https://www.ithome.com/1/047/259.htm",
      "pubDate": "Fri, 25 Dec 2026 00:12:42 GMT",
      "summary": "IT之家 12 月 25 日消息，据 abc7NY、Gizmodo 等外媒报道，当地时间 23 日，纽约州州长凯西 · 霍楚尔签署《负责任数据中心开发法》，对大型数据中心建设实施 更严格的监管 。据悉，这也是美国最严格的数据中心监管条例之一。 根据新法，开发商不仅需要承担更多能源成本，还必须满足可再生能源使用要求，并向项目所在地社区提供经济补偿和发展支持。 新法同时取消部分税收优惠，并将纽约州 新建超大规模数据中心的暂停审批期限延长至 2027 年 。霍楚尔强调：“大型科技公司如果想在纽约州开展业务，就必须 自行承担电费、投资当地社区 ，并让纽约居民 有机会参与决定 自家周边建设什么设施。” ",
      "source": "IT之家",
      "zh": "美国“最严”数据中心监管条例出台，纽约州新项目审批暂停将延长至明年"
-    },
-    {
-     "title": "新药首发定价新规明年1月实施：满分150，企业怎么拿更高分？更高分能定更高价吗？",
-     "link": "https://www.huxiu.com/article/4916794.html?f=rss",
-     "pubDate": "Fri, 25 Dec 2026 08:10:27 +0800",
-     "summary": "本文来自微信公众号： 健闻咨询 ，作者：健闻咨询，编辑：李琳 药品全生命周期价格管理，终于补上了首发定价这一环。 此前，部分新药上市时的挂网价与医保谈判后的价格之间，存在较大落差：上市时挂网价格偏高，谈判时再明显下调。国谈、集采等政策已经覆盖药品上市后的主要价格关口，但在新药定价的“最初一公里”，如何通过价格反映药品的临床价值和市场价值，一直缺少明确规则。 医保部门将价格治理进一步延伸至首发上市阶段。 12月21日，国家医保局发布《关于建立创新药等新上市药品首发价格形成机制分类优化平台挂网服务的通知》（以下简称《通知》），并召开通气会。 《通知》明确，我国将建立创新药等新上市药品首发价格形成机",
-     "source": "虎嗅",
-     "zh": "新药首发定价新规明年1月实施：满分150，企业怎么拿更高分？更高分能定更高价吗？"
-    },
-    {
-     "title": "以日为鉴，普通人的退路在哪里？",
-     "link": "https://www.huxiu.com/article/4916793.html?f=rss",
-     "pubDate": "Fri, 25 Dec 2026 08:07:59 +0800",
-     "summary": "本文来自微信公众号： 薛洪言微语 ，作者：薛洪言 考公、买房、养老、育儿，很多家庭的焦虑看似分散，其实都指向同一个问题：当收入增速、财政支出和资产价格发生变化，过去形成的长期安排还能不能维持。 日本“失去的三十年”常被写成一份长长的问题清单。报考热度起落、教师职业吸引力下降、医疗和养老承压、房贷家庭被长期锁定，这些现象分布在不同行业，有时还彼此矛盾。逐条看，每个领域都有自己的原因；但放在一起，又能看到共同的背景：经济从增量扩张转入存量调整后，许多长期承诺的支付来源和兑现方式都发生了变化。 普通人很难改变宏观周期，但可以提前判断：哪些支出具有刚性，哪些资产难以变现，哪些风险集中在同一个行业，哪些",
-     "source": "虎嗅",
-     "zh": "以日为鉴，普通人的退路在哪里？"
-    },
-    {
-     "title": "智能戒指制造商 Oura 诉三星 Galaxy Ring 专利侵权案初步裁决二度延期至 2027 年 1 月",
-     "link": "https://www.ithome.com/1/047/258.htm",
-     "pubDate": "Fri, 25 Dec 2026 00:04:11 GMT",
-     "summary": "IT之家 12 月 25 日消息，据外媒 SAMMobile 报道，智能戒指厂商 Oura 于 2025 年 11 月针对三星 Galaxy Ring 提起专利侵权诉讼，相关案件原定于 2026 年 12 月 22 日公布初步裁决，但最终未能如期发布。 美国国际贸易委员会（ITC）已将初步裁决时间推迟至 2027 年 1 月 11 日 。负责调查的行政法官表示，由于还需要处理其他案件，希望获得更多时间完成裁决文件。 这已经是该案初步裁决第二次延期，最终裁决时间也从原定的 2027 年 4 月 22 日推迟至 5 月 11 日。Oura 指控三星 Galaxy Ring 侵犯了其 4 项智能戒指",
-     "source": "IT之家",
-     "zh": "智能戒指制造商 Oura 诉三星 Galaxy Ring 专利侵权案初步裁决二度延期至 2027 年 1 月"
-    },
-    {
-     "title": "新加坡医疗系统遭 AI 网络攻击，约 110 万人信息泄露",
-     "link": "https://www.ithome.com/1/047/257.htm",
-     "pubDate": "Thu, 24 Dec 2026 23:59:45 GMT",
-     "summary": "IT之家 12 月 25 日消息，新加坡国家医疗集团 NHG Health 与新加坡公共医疗系统 IT 服务提供商 Synapxe 于昨日发布联合声明称，相关部门于 2026 年 12 月 22 日开展网络安全威胁排查时发现一起数据泄露事件，约 110 万人受到影响。 据 NHG Health 披露，攻击者通过一款用于管理患者及居民互动信息的反馈调查应用程序获取访问权限。在检测到异常访问活动后，IT 团队对历史系统日志进行了分析，发现攻击者曾于 2026 年 8 月和 9 月三次入侵 NHG Health 的客户关系管理（CRM）系统。目前 NHG Health 与 Synapxe 已禁用了受",
-     "source": "IT之家",
-     "zh": "新加坡医疗系统遭 AI 网络攻击，约 110 万人信息泄露"
     },
     {
      "title": "【钛晨报】REITs发行交易机制再优化：上交所强调评估定价审慎，推动“长钱长投”；央行与证监会就资本市场流动性保障及稳市机制进行深入讨论；吴永辉将离开字节跳动",
@@ -1773,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "Ombrine – a web browser written from scratch in Go",
      "link": "https://github.com/ombrine/ombrine",
      "pubDate": "Thu, 24 Dec 2026 22:37:23 +0000",
-     "summary": "Article URL: https://github.com/ombrine/ombrine Comments URL: https://news.ycombinator.com/item?id=51043687 Points: 32 # Comments: 25",
+     "summary": "Article URL: https://github.com/ombrine/ombrine Comments URL: https://news.ycombinator.com/item?id=51043687 Points: 39 # Comments: 32",
      "source": "Hacker News",
      "zh": "Ombrine – a web browser written from scratch in Go"
     },
@@ -1789,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
      "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
      "pubDate": "Thu, 24 Dec 2026 21:58:46 +0000",
-     "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 100 # Comments: 19",
+     "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 108 # Comments: 29",
      "source": "Hacker News",
      "zh": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation"
     },
@@ -1797,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "A full 0-click AirDrop chain from a TLS bug",
      "link": "https://calif.io/research/airdrop",
      "pubDate": "Thu, 24 Dec 2026 21:42:31 +0000",
-     "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 91 # Comments: 24",
+     "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 100 # Comments: 26",
      "source": "Hacker News",
      "zh": "A full 0-click AirDrop chain from a TLS bug"
     },
@@ -1805,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "Roc is sans-io",
      "link": "https://arjunbajaj.com/roc-is-sans-io/",
      "pubDate": "Thu, 24 Dec 2026 20:40:16 +0000",
-     "summary": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 73 # Comments: 14",
+     "summary": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 75 # Comments: 14",
      "source": "Hacker News",
      "zh": "Roc is sans-io"
     },
@@ -1816,14 +1856,6 @@ window.INDUSTRY_DATA = {
      "summary": "Greg Otto / CyberScoop : SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers &nbsp; &mdash;&nbsp; Researchers uncovered a detailed record of five hacking campaigns in which humans picked the tar",
      "source": "Techmeme",
      "zh": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)"
-    },
-    {
-     "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-     "link": "https://github.com/openai/codex/issues/70477",
-     "pubDate": "Thu, 24 Dec 2026 20:02:13 +0000",
-     "summary": "Article URL: https://github.com/openai/codex/issues/70477 Comments URL: https://news.ycombinator.com/item?id=51042083 Points: 438 # Comments: 189",
-     "source": "Hacker News",
-     "zh": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
     },
     {
      "title": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes/New York Times)",
@@ -1837,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Backdoor in upstream anacron since Dec 2025",
      "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
      "pubDate": "Thu, 24 Dec 2026 19:48:05 +0000",
-     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 259 # Comments: 51",
+     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 267 # Comments: 56",
      "source": "Hacker News",
      "zh": "Backdoor in upstream anacron since Dec 2025"
     },
@@ -1856,6 +1888,14 @@ window.INDUSTRY_DATA = {
      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
      "source": "Ars Technica",
      "zh": "Celebrate nature's wild and wacky creatures with Animal Oddballs"
+    },
+    {
+     "title": "An Ode to Header Files",
+     "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+     "pubDate": "Thu, 24 Dec 2026 18:33:57 +0000",
+     "summary": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 107 # Comments: 70",
+     "source": "Hacker News",
+     "zh": "An Ode to Header Files"
     },
     {
      "title": "President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it \"can cause lots of problems\" (NBC News)",
@@ -1888,14 +1928,6 @@ window.INDUSTRY_DATA = {
      "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处。多伦多大学数学教授 Daniel Litt 表示，他向 Opus 5.6 提出了一个算术几何问题后，立即被降级到较弱的型号 Opus 5.5，他认为这非常荒诞。瑞士苏黎世联邦理工学院计算机科学博士生 Jasper Dekoninck 运行衡量 AI 模型数学能力的基准测试 Ma",
      "source": "Solidot",
      "zh": "Anthropic 新模型拒绝回答数学问题"
-    },
-    {
-     "title": "荷兰禁售 Meta 智能眼镜",
-     "link": "https://www.solidot.org/story?sid=86250",
-     "pubDate": "Thu, 24 Dec 2026 23:49:55 +0800",
-     "summary": "荷兰阿姆斯特丹法院周四下令禁售 Meta 智能眼镜。法院认为内置摄像头的智能眼镜可能导致大规模、系统性隐私侵犯。除禁售外，法院还要求 Meta 停止为训练 AI 模型而处理或使用涉及荷兰居民的资料。如果 Meta 不遵守裁决，将从明年 1 月 18日 起面临每天 10 万欧元的罚款，最高 1000 万欧元。Meta 表示将提起上诉，不认同法庭裁决，称其智能眼镜的隐私保护措施符合欧盟 GDPR 等隐私保护法规。",
-     "source": "Solidot",
-     "zh": "荷兰禁售 Meta 智能眼镜"
     }
    ]
   },
@@ -2154,6 +2186,38 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "今日看点｜央行将开展2000亿元1年期MLF操作",
+     "link": "http://www.eeo.com.cn/2026/1225/1139236.shtml",
+     "pubDate": "Fri, 25 Dec 2026 08:38:40 +0800",
+     "summary": "12月24日，中国人民银行发布2026年12月中期借贷便利招标公告称，为保持银行体系流动性充裕，2026年12月25日，将以固定数量、利率招标、多重价位中标方式开展2000亿元MLF操作，期限为1年期。",
+     "source": "经济观察网",
+     "zh": "今日看点｜央行将开展2000亿元1年期MLF操作"
+    },
+    {
+     "title": "美国纽约州出台更严格的数据中心监管条例 新项目审批暂停将延长至明年",
+     "link": "https://finance.eastmoney.com/news/1355,202612253963965390.html",
+     "pubDate": "Fri, 25 Dec 2026 08:36:41 +0800",
+     "summary": "当地时间12月23日，纽约州州长凯西·霍楚尔（Kathy Hochul）签署《负责任 数据中心 开发法》，对大型 数据中心 建设实施更严格的监管。根据新法，开发商不仅需要承担更多能源成本，还必须满足可再生能源使用要求，并向项目所在地社区提供经济补偿和发展支持。新法同时取消部分税收优惠，并将纽约州新建超大规模 数据中心 的暂停审批期限延长至2027年。霍楚尔强调：“大型科技公司如果想在纽约州开展业务，就必须自行承担电费、投资当地社区，并让纽约居民有机会参与决定自家周边建设什么设施。” （文章来源：科创板日报）",
+     "source": "东方财富股票",
+     "zh": "美国纽约州出台更严格的数据中心监管条例 新项目审批暂停将延长至明年"
+    },
+    {
+     "title": "东方证券：MiniMax牵手EDA厂商 AI赋能芯片设计按下加速键",
+     "link": "https://finance.eastmoney.com/news/1355,202612253963965263.html",
+     "pubDate": "Fri, 25 Dec 2026 08:36:41 +0800",
+     "summary": "东方证券 最新研报称，MiniMax牵手EDA厂商进军芯片设计，体现国产模型 专业工程 能力跃迁，AI赋能芯片设计按下加速键。该机构称，EDA作为工业软件皇冠上的明珠，国产基础模型切入该场景，意味着能力边界已经跳出通用文本、通用代码生成范畴，进入高壁垒垂直工业场景，其适配落地将成为衡量国产基础模型能力的重要标尺，同时将对模型公司的商业模式拓展、工业软件企业的AI升级带来积极影响。 （文章来源：科创板日报）",
+     "source": "东方财富股票",
+     "zh": "东方证券：MiniMax牵手EDA厂商 AI赋能芯片设计按下加速键"
+    },
+    {
+     "title": "A股热点前瞻丨住建部部署明年努力稳住房地产市场；全国发电装机容量突破42亿千瓦",
+     "link": "https://finance.eastmoney.com/news/11822,202612253963965057.html",
+     "pubDate": "Fri, 25 Dec 2026 08:35:22 +0800",
+     "summary": "（1）住建部部署明年努力稳住 房地产 市场，政策预期再升温； （2）商务部将优化以旧换新机制，消费政策效能有望提升； （3） Anthropic 新旗舰登顶多榜，模型降本提速 AI应用 ； （4）全国发电装机容量突破42亿千瓦，绿电高增延续； （5）孟加拉国签约采购歼-10CE， 军工 出海添大单； （6）CAR-T明年起回输即可报销， 创新药 支付环境改善。 盘面回顾 12月24日，沪指涨0.14%报3583.72点，深成指涨0.39%，创业板指涨0.48%，科创50涨1.35%，两市成交约1.2万亿元； 机器人 、 工业母机 、 传媒 等领涨， 餐饮 、 渔业 、 煤炭 等领跌。 全国住房",
+     "source": "东方财富股票",
+     "zh": "A股热点前瞻丨住建部部署明年努力稳住房地产市场；全国发电装机容量突破42亿千瓦"
+    },
+    {
      "title": "25.31亿元重整投资款全额到账，*ST易录重整或迎来关键进展",
      "link": "https://stock.eastmoney.com/news/11215,202612253963963515.html",
      "pubDate": "Fri, 25 Dec 2026 08:35:05 +0800",
@@ -2178,28 +2242,12 @@ window.INDUSTRY_DATA = {
      "zh": "002306拉响退市警报 股价年内已“腰斩”"
     },
     {
-     "title": "曝AI部门负责人吴永辉将离开字节跳动 知情人士：将回到美国硅谷继续工作生活 去年2月刚加入字节",
-     "link": "https://stock.eastmoney.com/news/1416,202612253963963070.html",
-     "pubDate": "Fri, 25 Dec 2026 08:31:48 +0800",
-     "summary": "记者12月24日从知情人士处获悉，两周前卸任字节跳动AI部门负责人的吴永辉，即将离职。据了解，吴永辉出于个人和家庭方面的考虑，将回到美国硅谷工作生活。 截至发稿，字节跳动未就此发布公开说明。 吴永辉是字节跳动从海外引入的大模型核心人物。加入字节前，他曾在谷歌工作近17年。2025年2月，他加入字节跳动出任Seed基础研究负责人，直接向CEO梁汝波汇报。 12月8日，字节跳动刚完成新一轮组织架构调整：梁汝波亲自兼任Seed Model部门负责人，吴永辉、项亮、时光、朱文佳等转为直接向梁汝波汇报。 吴永辉于1997年考入南京大学 计算机 系，2008年获得加州大学河滨分校 计算机 科学博士学位。 ",
-     "source": "东方财富股票",
-     "zh": "曝AI部门负责人吴永辉将离开字节跳动 知情人士：将回到美国硅谷继续工作生活 去年2月刚加入字节"
-    },
-    {
      "title": "AI武器化风险升温！知名科技投资人：网络安全是2027年头号投资主题",
      "link": "https://finance.eastmoney.com/news/1344,202612253963963673.html",
      "pubDate": "Fri, 25 Dec 2026 08:31:17 +0800",
      "summary": "一位以早期投资Airbnb（ 爱彼迎 ）和Shopify而闻名的科技投资人， 将 网络安全 列为其2027年的头号投资主题 。他认为， 网络安全 将是 人工智能 （AI）繁荣的受益者。 FirstMark Capital的创始人兼合伙人Rick Heitzmann正在 网络安全 领域积极布局，因为 人工智能 的进步使得发动网络攻击变得更容易、成本更低。 Heitzmann还因早期投资Pinterest和DraftKings而知名。他提到了AI武器化的风险。 “ 人工智能 不仅将赋能普通人，也将赋能坏人。因此，这将变成一场间谍对间谍的较量，尤其是如果你还在使用旧系统的话，”Heitzmann日前",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "AI武器化风险升温！知名科技投资人：网络安全是2027年头号投资主题"
-    },
-    {
-     "title": "土耳其启动放弃俄制S400进程",
-     "link": "https://finance.eastmoney.com/news/11790,202612253963964372.html",
-     "pubDate": "Fri, 25 Dec 2026 08:31:13 +0800",
-     "summary": "土耳其国防部发言人12月24日表示，已启动放弃俄制S-400防空系统的进程。该发言人称，S-400防空系统移交程序完成将为美国解除对土耳其相关制裁、消除土耳其采购F-35战斗机的法律障碍创造有利条件。另据土耳其媒体报道，土耳其已经开始向印度尼西亚移交俄制S-400系统。而据俄方消息，土耳其如向第三国转让S-400系统，还需获得俄方批准。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "土耳其启动放弃俄制S400进程"
     },
     {
      "title": "什么信号？OpenAI要办“AI转型学院” 年薪超40万美元招募院长！",
@@ -2376,22 +2424,6 @@ window.INDUSTRY_DATA = {
      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
      "source": "MarketWatch",
      "zh": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
-    },
-    {
-     "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-     "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-     "pubDate": "Thu, 24 Dec 2026 21:03:00 GMT",
-     "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
-     "source": "MarketWatch",
-     "zh": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’"
-    },
-    {
-     "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
-     "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-     "pubDate": "Thu, 24 Dec 2026 21:00:00 GMT",
-     "summary": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
-     "source": "MarketWatch",
-     "zh": "Is the stock market open on Christmas? Will the post office deliver mail?"
     }
    ]
   },
@@ -2434,20 +2466,20 @@ window.INDUSTRY_DATA = {
      "zh": "Surfacing the hidden architecture of synapses"
     },
     {
-     "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
-     "link": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
-     "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
-     "summary": "We already know Swarovski produces some outstanding optics — so could the NL Pure 10x52s be the perfect happy medium for both stargazing and birdwatching in one?",
-     "source": "Live Science",
-     "zh": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?"
-    },
-    {
      "title": "Can we mine Earth's hydrogen?",
      "link": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen",
      "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
      "summary": "Reservoirs of hydrogen gas that form naturally in Earth's crust could help humans decarbonize. The challenges now are finding these accumulations and working out how best to mine them, experts say.",
      "source": "Live Science",
      "zh": "Can we mine Earth's hydrogen?"
+    },
+    {
+     "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
+     "link": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
+     "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
+     "summary": "We already know Swarovski produces some outstanding optics — so could the NL Pure 10x52s be the perfect happy medium for both stargazing and birdwatching in one?",
+     "source": "Live Science",
+     "zh": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?"
     },
     {
      "title": "What does 'Yellowstone' mean?",

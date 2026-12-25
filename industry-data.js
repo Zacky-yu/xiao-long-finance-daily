@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/25 13:31:53",
+ "generated_at": "2026/12/25 13:52:02",
  "recent_days": 7,
  "industries": [
   {
@@ -1682,6 +1682,62 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "豆包手机这场压力测试，字节很难独享答案",
+     "link": "https://www.huxiu.com/article/4916905.html?f=rss",
+     "pubDate": "Fri, 25 Dec 2026 13:37:04 +0800",
+     "summary": "本文来自微信公众号： 冯伟冯大白 ，作者：冯大白 过去十几年，互联网公司花了大笔钱，让人一想到买东西、订票、点外卖，就习惯性地点开自家的应用。如今，手机厂商想卖给同一批人的一项新本事，恰好是替他们省掉这一步。 顾客点开购物软件的时候，往往已经选好了上哪儿买。改由手机去挑，顾客能省多少钱，得看手机肯替他问哪几家。 字节跳动有了抖音商城，还想参与决定顾客先看哪几家的报价。为了让人在别家店里看中了东西，也能随手叫来豆包，字节愿意出钱，请手机厂商把原本留给自家助手的位置让出来。 字节和中兴拿两部手机试了一年。别家手机厂商已经能用上豆包的大模型，还能把替顾客挑应用的机会留给自己。 这是字节第二次在手机上",
+     "source": "虎嗅",
+     "zh": "豆包手机这场压力测试，字节很难独享答案"
+    },
+    {
+     "title": "巴西市场用Pix收款，备货和退货的资金节奏怎么配？",
+     "link": "https://www.baijing.cn/question/639659",
+     "pubDate": "Fri, 25 Dec 2026 05:37:02 +0000",
+     "summary": "巴西站刚起量，月GMV约8万美元，用Pix收款，但平台T+30结算，备货海运要45天，退货率约12%，退货退款却要7天内处理。目前用自有资金垫付，已试过缩短备货周期和调低部分SKU退货率，卡在资金回笼与退货退款的时间差上。从选品和供应链角度，该优先调整备货深度，还是先优化退货处理流程？",
+     "source": "白鲸出海",
+     "zh": "巴西市场用Pix收款，备货和退货的资金节奏怎么配？"
+    },
+    {
+     "title": "高盛：存储价格，2028年明显回落",
+     "link": "https://www.huxiu.com/article/4916907.html?f=rss",
+     "pubDate": "Fri, 25 Dec 2026 13:36:55 +0800",
+     "summary": "本文来自微信公众号： 财联社 ，作者：刘蕊 高盛最新研究估算，AI相关价格压力目前对美国核心PCE同比涨幅的贡献约为0.5个百分点，而明年，这一贡献将降至0.15个百分点，并在2028年转负，降至负0.05个百分点。 这意味着AI对美国通胀的影响将由“推动因素”转为轻微拖累。 这份报告由高盛首席美国经济学家大卫・梅里克团队撰写。梅里克团队支出，与关税、地缘政治冲击等可能造成物价水平一次性抬升的因素不同，AI相关通胀的特殊性在于：需求快速且持续增长，而供给扩张暂时难以跟上——但这一趋势会在未来两年逐渐转变。 中期供需变化减弱通胀压力 展望未来两年，中期供需变化是通胀压力消退的关键。 高盛将AI向",
+     "source": "虎嗅",
+     "zh": "高盛：存储价格，2028年明显回落"
+    },
+    {
+     "title": "专访《博德之门》设计总监：拖到最后一刻才动手，是创作者的天性",
+     "link": "https://www.huxiu.com/article/4916751.html?f=rss",
+     "pubDate": "Fri, 25 Dec 2026 13:33:51 +0800",
+     "summary": "本文来自微信公众号： 游戏研究社 ，作者：林致 《博德之门》之父，跟我一样是DDL战士……？ 不久前，我们整理了詹姆斯·奥伦（James Ohlen）在知乎游戏&BGM游戏展联合发起的「游戏制作人大师课」上的分享。那是个看着就像Claude跑出来的PPT，但实际内容质量相当不错，得到了不少从业者的好评。 你就说像不像吧 分享之前，奥伦告诉我们，PPT是他把所有相关的素材和这次分享的需求扔给Claude做的，演讲稿则是火急火燎地在出租车上改完的，他的妻子在一旁十分震惊地看着他重写了几乎所有内容。而他在美国的时候，磨磨蹭蹭的，怎么也开始不了。真是应了那句“Deadline是第一生产力”。 之所以说",
+     "source": "虎嗅",
+     "zh": "专访《博德之门》设计总监：拖到最后一刻才动手，是创作者的天性"
+    },
+    {
+     "title": "对标苹果 iPhone Handoff：谷歌安卓 18 版“双机共号”细节曝光",
+     "link": "https://www.ithome.com/1/047/419.htm",
+     "pubDate": "Fri, 25 Dec 2026 05:33:25 GMT",
+     "summary": "IT之家 12 月 25 日消息，科技媒体 Android Authority 于 12 月 23 日发布博文，在分析安卓 18 系统后， 发现了“双机共号”功能 Fast Switch 的更多细节。 针对苹果的 iPhone Handoff 功能，谷歌也在为自家安卓系统开发“双机共号”功能，上线后预估名为 Android Fast Switch，目标让用户在两部手机之间共用同一个手机号码，并能在设备间顺畅切换。 IT之家曾于今年 9 月报道， 苹果公司推出 iPhone Handoff ，主要依赖运营商的 eSIM 支持，无需实体 SIM 卡，让两部 iPhone 共享同一个手机号。首批仅支",
+     "source": "IT之家",
+     "zh": "对标苹果 iPhone Handoff：谷歌安卓 18 版“双机共号”细节曝光"
+    },
+    {
+     "title": "浙江开出首张脑机接口处方，首例植入手术在杭州成功实施",
+     "link": "https://www.ithome.com/1/047/418.htm",
+     "pubDate": "Fri, 25 Dec 2026 05:33:14 GMT",
+     "summary": "IT之家 12 月 25 日消息，“杭州发布”今天（25 日）午间发文披露，西湖大学医学院附属杭州市第一人民医院为一名高位脊髓损伤患者 成功实施植入式脑机接口手术 。这是博睿康植入式脑机接口手部运动功能代偿系统（NEO）获批上市后 浙江省开出的首张处方 ，也是该产品在浙江的首次临床应用，标志着浙江省侵入式脑机接口已经从临床研究阶段进入临床应用阶段。 报道提到，55 岁的邱先生（化名）在一年多前从高处摔下，伤到了脊髓，经过康复治疗后仍留下四肢截瘫，功能改善进入平台期。据悉，他希望能进一步改善手脚功能。 杭州市一医院功能神经外科主任徐炎指出，重度脊髓损伤往往造成严重的运动功能障碍，常规药物与康复手",
+     "source": "IT之家",
+     "zh": "浙江开出首张脑机接口处方，首例植入手术在杭州成功实施"
+    },
+    {
+     "title": "CounterPoint：苹果正将 HomeView 作为 Siri AI 进入家庭场景的关键载体，产品兼容性仍为生态铺开主要障碍",
+     "link": "https://www.ithome.com/1/047/416.htm",
+     "pubDate": "Fri, 25 Dec 2026 05:26:26 GMT",
+     "summary": "IT之家 12 月 25 日消息，市场研究机构 CounterPoint Research 发布报告，对苹果新款智能家居设备 HomeView 的战略定位进行分析。 CounterPoint 认为，随着谷歌将 Gemini 深度整合至手机、笔记本电脑和智能家居设备，以及亚马逊推动 Alexa 向 Alexa+ 等高级 AI 能力演进，Siri 正面临越来越大的竞争压力。当前，苹果正将 HomeView 作为 Siri AI 进入家庭场景的关键载体，该产品可谓苹果展示 Siri AI 跨设备协同能力的一次重要尝试。 在配件生态方面，苹果已与 LG 电子联合开发 7 款配件，覆盖摄像头、视频门铃、",
+     "source": "IT之家",
+     "zh": "CounterPoint：苹果正将 HomeView 作为 Siri AI 进入家庭场景的关键载体，产品兼容性仍为生态铺开主要障碍"
+    },
+    {
      "title": "孟加拉站物流时效拖慢投放，CPA 涨到 11 美元还值得继续加预算吗？",
      "link": "https://www.baijing.cn/question/639658",
      "pubDate": "Fri, 25 Dec 2026 05:19:56 +0000",
@@ -1696,6 +1752,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 环球旅讯 ，作者：赵琳琳 2026年，AI依旧是旅游科技行业最热门的话题之一，但这股热潮并没有带动旅游创业融资全面回暖。 今年前三季度，全球旅游初创企业的融资笔数同比减少了近三成，平均单笔融资金额却增长了三成。 根据Phocuswright发布的《Travel Forward:Data,Insights&Trends for 2027》报告，2026年前9个月，全球旅游初创企业共完成约113笔融资，融资总额达32亿美元，低于2025年同期的35亿美元和161笔融资。 换句话说，资本依然愿意开出大额支票，但出手的次数越来越少了。 从融资活跃度来看，2026年第一季度和第二季",
      "source": "虎嗅",
      "zh": "AI火热，旅游创投融资为何越来越冷？"
+    },
+    {
+     "title": "北汽星钽 5X 燃油版车型正式上市，官方指导价 10.99-12.49 万元",
+     "link": "https://www.ithome.com/1/047/415.htm",
+     "pubDate": "Fri, 25 Dec 2026 05:12:40 GMT",
+     "summary": "IT之家 12 月 25 日消息，北京越野旗下全新中大型 SUV 星钽 5X 燃油版今日正式上市。新车搭载 2.0T 发动机，最大功率 187kW， 官方指导价 10.99-12.49 万元 ，叠加 3000 元置换补贴后，限时焕新价 10.69 万元起。 该车提供星夜黑、雪线白、晨雾灰、镜湖银四色，整体轮廓硬派，车身使用传统造型门把手，车尾换装全尺寸备胎。 内饰方面，北汽星钽 5X 燃油版配备 8.8 英寸仪表、15.6 英寸中控屏、高通骁龙 8155 芯片，车辆前后排均配齐石墨烯加热和靠背、坐垫双通风，前排提供电动调节、记忆、腿托和八点按摩特性。 新车出厂预留丰富拓展接口：高强度铝合金行李",
+     "source": "IT之家",
+     "zh": "北汽星钽 5X 燃油版车型正式上市，官方指导价 10.99-12.49 万元"
     },
     {
      "title": "告别恒大，海花岛或被国资接盘",
@@ -1778,36 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "Rabbit R1 获推 OS3 系统，定位转向 AI 智能体集群“专用遥控器”"
     },
     {
-     "title": "雷神预览 CES 2027 两大类产品阵容，暗示桌面 NAS",
-     "link": "https://www.ithome.com/1/047/402.htm",
-     "pubDate": "Fri, 25 Dec 2026 04:43:40 GMT",
-     "summary": "IT之家 12 月 25 日消息，雷神 (THUNDEROBOT) 今日预览了其 CES 2027 消费电子展产品阵容。 可以看到，在游戏电竞方面，雷神将带来游戏笔记本电脑、游戏台式整机、显示器、手柄控制器、耳机、鼠标、键盘等类别的产品。 而在人工智能板块，雷神的产品阵容则包括桌面多卡工作站、移动工作站、（四盘位）桌面 NAS、迷你工作站、迷你主机等新品。值得注意的是， 这 预计 将是雷神桌面 NAS 产品的首次公开亮相 。 相关阅读： 《 雷神科技确认参展 CES 2027，全场景电竞与 AI 算力硬件同台亮相 》",
-     "source": "IT之家",
-     "zh": "雷神预览 CES 2027 两大类产品阵容，暗示桌面 NAS"
-    },
-    {
-     "title": "2027年百货业或迎来三个突破",
-     "link": "https://www.huxiu.com/article/4916895.html?f=rss",
-     "pubDate": "Fri, 25 Dec 2026 12:43:32 +0800",
-     "summary": "本文来自微信公众号： 联商网 ，编辑：娜娜，作者：潘玉明 活下来的路径无非三条——要么高端，要么好逛，要么可靠。 全文约4000字，阅读需约10分钟 2026年，百货店进入深度调整期。 总体承压，出清加速；少数头部标杆与区域样板店负重增长；复合型店铺靠内容深耕维持人气；传统存量店被动调改。 基本面趋冷，据点化凸显 先看基本面。行业权威调查显示，超六成样本百货企业营收持续下滑；初步统计，年内约31家门店关闭，其中25家彻底消失——不是转型，是退场。 与整体遇冷并存的，是消费的据点化：选择性消费加速向热点商圈店和区域口碑店聚集。 高端会所式奢侈品店依旧赚钱，高净值客群要的就是线下体验；社区型生活中",
-     "source": "虎嗅",
-     "zh": "2027年百货业或迎来三个突破"
-    },
-    {
-     "title": "爆火的卡车直播镜头之外，她们在6平米内憋尿、哺乳",
-     "link": "https://www.huxiu.com/article/4916835.html?f=rss",
-     "pubDate": "Fri, 25 Dec 2026 12:35:30 +0800",
-     "summary": "本文来自微信公众号： 新周刊 ，作者：叶丹璇，题图来自：视觉中国 这是丁盼的社交媒体账号停更的第437天。 她曾经试着更新自己作为&ldquo;卡嫂&rdquo;跟车的日常，但路上的颠簸和疲惫，让她很难维持稳定的更新频率，有时候两三周才更新一次。 后来，丁盼怀孕了。怀孕6个月时，她停止了跟车生活，回到丈夫的老家待产，更新彻底中断。 &ldquo;卡嫂&rdquo;是中国公路货运行业特有的概念，指男性卡车司机的配偶。 她们通常随车与丈夫同行，协助看管货物、装卸，也负责卡车内的一切生活起居。少数像丁盼一样的卡嫂，还会和丈夫轮班开车，分担长途行驶的压力。 丁盼和丈夫黄伟军一起跑车4年，常年往返于广西",
-     "source": "虎嗅",
-     "zh": "爆火的卡车直播镜头之外，她们在6平米内憋尿、哺乳"
-    },
-    {
-     "title": "郭广昌，正在告别一家好银行",
-     "link": "https://www.huxiu.com/article/4916846.html?f=rss",
-     "pubDate": "Fri, 25 Dec 2026 12:34:38 +0800",
-     "summary": "出品 | 妙投APP 作者 | 刘国辉 编辑 | 丁萍 头图 | AI制图 郭广昌正在告别一家持有了十多年的银行。 港交所信息显示，郭广昌控股的复星国际通过旗下企业近日在场内再度减持219.2万股渝农商行H股，均价每股6.41港元，套现约1405万港元。 年初至今，复星累计减持渝农商行H股已近2.15亿股，套现规模接近14亿港元，在渝农商行的持股比例也由年初的3%减少到1.11%，所持H股占渝农商行H股总数的比例已经低于5%，此后减持不用再披露。 复星加速清仓离场，让渝农商行看上去像&ldquo;弃子&rdquo;。 颇具反差的是，渝农商行的业绩、股价正迎来修复。这场资本告别，实际上是复星降负",
-     "source": "虎嗅",
-     "zh": "郭广昌，正在告别一家好银行"
+     "title": "Windows 3.1 source code from OS/2 leaked",
+     "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+     "pubDate": "Fri, 25 Dec 2026 04:43:34 +0000",
+     "summary": "Article URL: https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code Comments URL: https://news.ycombinator.com/item?id=51046210 Points: 10 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Windows 3.1 source code from OS/2 leaked"
     },
     {
      "title": "非洲假发选品该押短卷还是长直？先卡在物流时效和回款上",
@@ -1832,30 +1872,6 @@ window.INDUSTRY_DATA = {
      "summary": "美国站厨房收纳类目，团队8人，投放预算月6万美元，起量阶段。近两周SP广告CPC从0.85美元涨到1.2美元，ACOS从22%飙到31%，但FBA补货周期要28天，回款还要等14天，现金流已经绷紧。试过把自动广告竞价下调15%、否掉点击超50次无转化的词，CPC降了一点但单量掉了两成。现在卡在压竞价丢单量和硬扛成本之间，判断标准到底该看ACOS还是看回款周期？",
      "source": "白鲸出海",
      "zh": "北美站广告CPC涨了四成，是不是该先压竞价保回款？"
-    },
-    {
-     "title": "vivo 公布“耐用科技旗舰”Pro Max 新机外观细节，号称 5 大耐用科技加持",
-     "link": "https://www.ithome.com/1/047/392.htm",
-     "pubDate": "Fri, 25 Dec 2026 04:04:29 GMT",
-     "summary": "IT之家 12 月 25 日消息，在今天（25 日）早些时候预告了一款“耐用科技旗舰”Pro Max 新机之后，vivo 随后又通过预告视频展示了这款新机的外观细节，并宣布其将拥有“5 大耐用科技”，硬核拉满。 这款手机有望用上金属中框，配有凸起的圆形双摄模组，闪光灯下方还可以看到一个橙色圆点，不排除是控制灯光按键的可能。除此之外，这款手机的其他信息暂时不得而知。 vivo 官方没有公布新机的完整型号，IT之家小伙伴可以猜测一下。vivo 手机三大系列中，主打耐用的预计属于 Y 系列，目前最新型号为 Y600 系列。 博主 @数码闲聊站 曾在 12 月 23 日发布一条爆料信息， 一款万级大电",
-     "source": "IT之家",
-     "zh": "vivo 公布“耐用科技旗舰”Pro Max 新机外观细节，号称 5 大耐用科技加持"
-    },
-    {
-     "title": "苹果 Apple Watch 圣诞宣传视频：放弃是安逸的，但别向它低头",
-     "link": "https://www.ithome.com/1/047/391.htm",
-     "pubDate": "Fri, 25 Dec 2026 04:04:09 GMT",
-     "summary": "IT之家 12 月 25 日消息，苹果公司昨日（12 月 24 日）发布圣诞 Apple Watch 宣传视频， 核心文案为“放弃是安逸的，但别向它低头”。 IT之家附上相关视频如下： 该宣传视频用轻松幽默的方式表现“坚持”的意义。画面中出现枕头从空中掉落的场景，这些柔软舒适的枕头象征着让人想要停下、躺平的诱惑。即便如此，主角依然没有被打断，继续奔跑。 这条广告延续了苹果近年来 Apple Watch 营销思路，不强调参数与功能，主要围绕健康生活方式讲故事，把“合上圆环”与日常自律联系起来。 活动圆环是 Apple Watch 最具辨识度的功能之一，通过运动、站立和活动三个维度，激励用户每天完",
-     "source": "IT之家",
-     "zh": "苹果 Apple Watch 圣诞宣传视频：放弃是安逸的，但别向它低头"
-    },
-    {
-     "title": "京东 2026 年终奖发放计划公布，最高可得 12 倍月薪",
-     "link": "https://www.ithome.com/1/047/390.htm",
-     "pubDate": "Fri, 25 Dec 2026 04:00:19 GMT",
-     "summary": "IT之家 12 月 25 日消息，京东今日已在内部发放年终奖公告，O 序列同事 2 月 3 日（腊月二十七）到账年终奖，P 序列同事 2 月 25 日到账。IT之家附公告全文： 2026 年，全体京东人拼搏进取，持续创新，夯实业务基础，强化战略竞争力。这一年，大家辛苦了！岁末年初，公司 2026 年年终奖发放计划安排如下： 2027 年春节假期较往年提前，年终奖也将相应提前发放 ：O 序列同事 2 月 3 日（腊月二十七）到账，P 序列同事 2 月 25 日到账。 2026 年薪酬结构继续升级，今年升级为 20 薪的部门内， 绩效 A+ 同事将获得 12 倍月薪年终奖；绩效 A 同事将获得 1",
-     "source": "IT之家",
-     "zh": "京东 2026 年终奖发放计划公布，最高可得 12 倍月薪"
     },
     {
      "title": "Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy&apos;s $500B Ohio data center falls behind schedule (Bloomberg)",
@@ -1885,23 +1901,15 @@ window.INDUSTRY_DATA = {
      "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
      "link": "https://github.com/Ionavel/WPSplinter-askey",
      "pubDate": "Fri, 25 Dec 2026 03:09:24 +0000",
-     "summary": "Article URL: https://github.com/Ionavel/WPSplinter-askey Comments URL: https://news.ycombinator.com/item?id=51045685 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://github.com/Ionavel/WPSplinter-askey Comments URL: https://news.ycombinator.com/item?id=51045685 Points: 9 # Comments: 0",
      "source": "Hacker News",
      "zh": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)"
-    },
-    {
-     "title": "菲律宾独立站接本地支付后CPA反而涨了40%，该不该继续加码？",
-     "link": "https://www.baijing.cn/question/639653",
-     "pubDate": "Fri, 25 Dec 2026 03:09:09 +0000",
-     "summary": "菲律宾独立站上线第3个月，团队6人，主推客单价约1200比索的日用小家电，月投放预算约8万比索。之前只接信用卡，用Meta和Google投放，CPA稳定在约350比索。上个月接入GCash和Maya后，支付成功率从61%提到78%，但CPA涨到约490比索，加购到支付环节的流失仍卡在22%。已经试过把预算往GCash渠道倾斜、调整落地页首屏文案，效果不明显。现在纠结的是：这个CPA涨幅算正常爬坡，还是本地支付渠道的转化人群本身更贵？判断要不要继续加码的标准是什么？",
-     "source": "白鲸出海",
-     "zh": "菲律宾独立站接本地支付后CPA反而涨了40%，该不该继续加码？"
     },
     {
      "title": "What's New in Ruby 4.1",
      "link": "https://nithinbekal.com/posts/ruby-4-1/",
      "pubDate": "Fri, 25 Dec 2026 02:58:54 +0000",
-     "summary": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 68 # Comments: 9",
+     "summary": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 73 # Comments: 11",
      "source": "Hacker News",
      "zh": "What's New in Ruby 4.1"
     },
@@ -1909,17 +1917,9 @@ window.INDUSTRY_DATA = {
      "title": "Zerotier Data Security Incident",
      "link": "https://status.zerotier.com/posts/details/PEAUZTB",
      "pubDate": "Fri, 25 Dec 2026 02:49:27 +0000",
-     "summary": "Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 46 # Comments: 25",
+     "summary": "Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 54 # Comments: 24",
      "source": "Hacker News",
      "zh": "Zerotier Data Security Incident"
-    },
-    {
-     "title": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we&apos;re benefitting from their content without sharing the benefits($$)\" (Dominic Preston/The Verge)",
-     "link": "https://www.techmeme.com/261224/p26#a261224p26",
-     "pubDate": "Thu, 24 Dec 2026 20:20:00 -0500",
-     "summary": "Dominic Preston / The Verge : Filing: Meta staff discussed how AI answers could hurt sites used for training; one said &ldquo;we're benefitting from their content without sharing the benefits($$)&rdquo; &nbsp; &mdash;&nbsp; An unredacted filing from Entrepreneur magazine's lawsuit reveals Meta knew ",
-     "source": "Techmeme",
-     "zh": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we&apos;re benefitting from their content without sharing the benefits($$)\" (Dominic Preston/The Verge)"
     }
    ]
   },
@@ -2178,20 +2178,108 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "多地逐步统一医保最低缴费年限为男30年、女25年 专家：未来有望全国统一",
-     "link": "https://finance.eastmoney.com/news/1352,202612253964266474.html",
-     "pubDate": "Fri, 25 Dec 2026 13:25:19 +0800",
-     "summary": "近日，河南省医保局和安徽省医保局先后发布通知，称将从明年1月1日开始，通过逐步调整的方式，河南省调整省直职工医保最低缴费年限，安徽省统一全省职工医保缴费年限标准，两地均明确2027年1月1日起逐步调整为 男职工30年、女职工25年 。有安徽省的医保服务工作人员表示，目前当地还在执行原来的标准，随着近期新政策的出台，来咨询的人增加了很多。 12月24日，首都医科大学国家医疗保障研究院执行院长应亚珍接受红星新闻记者采访时表示，统一医保缴费年限有助于让医保基金更加安全、更可预测。随着各个省份逐步实现统一的最低缴费年限， 未来全国范围统一标准 就成为了可以预期的事情，这对今后省级之间的人员流动是有好处",
+     "title": "高盛：到2028年整体存储产品价格将转为下降约15%",
+     "link": "https://finance.eastmoney.com/news/1345,202612253964277670.html",
+     "pubDate": "Fri, 25 Dec 2026 13:41:26 +0800",
+     "summary": "12月25日， 高盛 最新研究估算，AI相关价格压力目前对美国核心PCE同比涨幅的贡献约为0.5个百分点，而明年，这一贡献将降至0.15个百分点，并在2028年转负，降至负0.05个百分点。 高盛 分析师预计，到2027年第四季度，整体存储产品价格涨幅将大幅放缓至约10%—15%；到2028年，则将转为 下降约15% 。分产品看，2027年NAND闪存价格预计下跌5%，DRAM价格预计上涨12%；到2028年，两类产品预计分别下跌13%和17%。 相关报道 AI涨价潮将退？高盛：AI通胀影响或明年见顶 存储价格2028年明显回落 高盛 最新研究估算，AI相关价格压力目前对美国核心PCE同比涨幅",
      "source": "东方财富股票",
-     "zh": "多地逐步统一医保最低缴费年限为男30年、女25年 专家：未来有望全国统一"
+     "zh": "高盛：到2028年整体存储产品价格将转为下降约15%"
     },
     {
-     "title": "日本政府数字厅系统遭未经授权访问，约30万人的个人信息或泄露",
-     "link": "https://finance.eastmoney.com/news/11790,202612253964266371.html",
-     "pubDate": "Fri, 25 Dec 2026 13:22:59 +0800",
-     "summary": "12月25日，日本数字厅表示，旗下使用“个人编号门户”（Mynaportal）的在线申请系统遭未经授权访问，约30万人的个人信息可能泄露，包括姓名、地址、 电子 邮箱及电话号码，部分申请人的个人编号和 银行 账户号码也可能受到影响。其中，约9000人的个人编号、约1.1万人的 银行 账户号码存在泄露风险。 目前尚未发现相关信息被滥用造成二次损害。受事件影响，部分在线申请服务已暂停，数字厅计划于2027年1月尽快恢复服务。 （文章来源：界面新闻）",
+     "title": "纽约州将大型数据中心审批暂停延至2027年底，适用门槛从50兆瓦降至20兆瓦",
+     "link": "https://wallstreetcn.com/articles/3788890",
+     "pubDate": "Fri, 25 Dec 2026 13:40:34 +0800",
+     "summary": "在人工智能算力狂飙突进、居民电费账单却面临转嫁隐忧的背景下，纽约州决定给科技巨头的“圈地耗电”踩下一脚重刹。 纽约州州长凯西·霍楚尔（Kathy Hochul）近日正式签署《负责任数据中心发展法案》， 将大型新建数据中心的审批冻结期延长至2027年底，把纳入监管约束的用电规模下限从今年7月行政令设定的50兆瓦大幅下调至20兆瓦，并取消了相关项目的州销售税豁免与廉价水电补贴，立下全美迄今最严苛的算力基建准入门槛之一。 新规通过分档约束全面抬高了合规要求。凡用电负荷达20兆瓦及以上的数据中心，均不得再享受州级销售税减免及纽约州电力局的优惠水电与财政激励，且须在2040年前实现至少70%的可再生能源",
+     "source": "华尔街见闻",
+     "zh": "纽约州将大型数据中心审批暂停延至2027年底，适用门槛从50兆瓦降至20兆瓦"
+    },
+    {
+     "title": "梁汝波接管大模型两周后，字节Seed原负责人吴永辉将离职",
+     "link": "https://wallstreetcn.com/articles/3788895",
+     "pubDate": "Fri, 25 Dec 2026 13:40:13 +0800",
+     "summary": "加入字节跳动不到两年，吴永辉即将离开。 12月25日消息，接近字节的知情人士向华尔街见闻透露，字节跳动Seed基础研究负责人吴永辉出于个人和家庭方面的考虑，将回到美国硅谷工作生活。截至目前，字节跳动尚未就此事公开回应。 就在两周前，字节跳动刚刚完成新一轮组织架构调整，CEO梁汝波亲自兼任Seed Model部门负责人，吴永辉、项亮、时光、朱文佳等向梁汝波汇报。 从引入海外顶尖科学家掌舵大模型研发，到CEO亲自接管，过去不到两年时间里，字节跳动围绕大模型业务进行了多轮组织调整。 吴永辉曾是字节跳动在全球AI人才市场上最受关注的引援之一。 加入字节跳动前，吴永辉在谷歌工作近17年，曾获评Googl",
+     "source": "华尔街见闻",
+     "zh": "梁汝波接管大模型两周后，字节Seed原负责人吴永辉将离职"
+    },
+    {
+     "title": "Japan's unemployment rate rises to 2.5% in November",
+     "link": "https://seekingalpha.com/news/4686700-japan-unemployment-rate-rises-to-25-in-november?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 00:39:56 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Japan's unemployment rate rises to 2.5% in November"
+    },
+    {
+     "title": "研发老将蒋文虎升任中国一汽副总经理",
+     "link": "https://wallstreetcn.com/articles/3788894",
+     "pubDate": "Fri, 25 Dec 2026 13:39:15 +0800",
+     "summary": "中国一汽领导班子再添一名技术出身的高管。 12月25日，中国一汽发布消息称，近日，中国第一汽车集团有限公司召开会议，根据中央组织部关于集团公司领导班子成员任职通知，蒋文虎任中国第一汽车集团有限公司党委常委、副总经理。 至此，中国一汽重新形成了9位高管组成的决策层格局。并且，随着48岁的蒋文虎的加入，一汽4位分管业务的总经理已有3位是“75后”，高管年龄层进一步年轻化。 此次履新前，蒋文虎担任中国一汽总经理助理、红旗品牌运营委员会副总裁兼研发总院党委书记、院长，同时分管产品规划工作。 蒋文虎是中国一汽内部培养起来的技术型管理人员，其职业经历覆盖了技术研发、供应链管理、产品规划等新车量产前的多个核",
+     "source": "华尔街见闻",
+     "zh": "研发老将蒋文虎升任中国一汽副总经理"
+    },
+    {
+     "title": "三星电子、SK海力士狂发奖金 明年一季度预计达3000亿元",
+     "link": "https://finance.eastmoney.com/news/1351,202612253964276639.html",
+     "pubDate": "Fri, 25 Dec 2026 13:39:14 +0800",
+     "summary": "据韩国 联合讯息 （Yonhap Infomax）25日报道，随着 半导体 行业景气度持续提升，三星 电子 和 SK海力士 预计将于明年初发放巨额绩效奖金，引发韩国外汇市场关注。市场人士认为，为满足韩元资金需求，韩国出口企业可能加大美元出售力度，进而影响韩元汇率。 韩国央行 曾发布 报告称，韩国 半导体 、 汽车 、造船等行业的主要企业2027年发放的税前绩效奖金总额预计将达到60万亿至70万亿韩元，约为今年（10.9万亿韩元）的6倍。其中，仅三星 电子 和 SK海力士 两家公司 明年一季度 的绩效奖金合计就可能达到 60万亿韩元（约合人民币3000亿元） 。 韩国Kiwoom证券经济学家在2",
      "source": "东方财富股票",
-     "zh": "日本政府数字厅系统遭未经授权访问，约30万人的个人信息或泄露"
+     "zh": "三星电子、SK海力士狂发奖金 明年一季度预计达3000亿元"
+    },
+    {
+     "title": "高股息红利股持续活跃 招商港口等多股创历史新高",
+     "link": "https://finance.eastmoney.com/news/11215,202612253964277020.html",
+     "pubDate": "Fri, 25 Dec 2026 13:39:11 +0800",
+     "summary": "午后高股息 红利股 持续活跃， 招商港口 、 青岛港 、 瀚蓝环境 、 华新建材 、 中信银行 均创 历史新高 ， 盐田港 、 东鹏控股 、 宇通客车 、 中国人保 等多股涨超3%。",
+     "source": "东方财富股票",
+     "zh": "高股息红利股持续活跃 招商港口等多股创历史新高"
+    },
+    {
+     "title": "土耳其飞马航空表示已解决2027年交付的6架空客A321neo的融资问题",
+     "link": "https://finance.eastmoney.com/news/1354,202612253964277512.html",
+     "pubDate": "Fri, 25 Dec 2026 13:38:31 +0800",
+     "summary": "土耳其飞马航空表示已解决2027年交付的6架空客A321neo的融资问题。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "土耳其飞马航空表示已解决2027年交付的6架空客A321neo的融资问题"
+    },
+    {
+     "title": "中国大洋101航次起航",
+     "link": "https://finance.eastmoney.com/news/1350,202612253964275887.html",
+     "pubDate": "Fri, 25 Dec 2026 13:38:10 +0800",
+     "summary": "12月25日，中国大洋101航次暨中印度洋深海典型生境和生态环境 综合 调查国际航次从深圳起航。 由自然资源部组织的本航次以“探索印度洋‘生命迁徙十字路口’”为主题，“深海一号”船携“蛟龙”号载人潜水器等装备将在中印度洋海区围绕热液区、海山和断裂带等典型生境采集环境数据、水体和底质样品及高清影像资料。 本航次为期约50天，是“数字化深海典型生境”大科学计划框架下的第二个国际合作航次，来自7个国家和地区的约20位科学家参加现场调查。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "中国大洋101航次起航"
+    },
+    {
+     "title": "中信银行，股价历史新高",
+     "link": "https://finance.eastmoney.com/news/11215,202612253964276029.html",
+     "pubDate": "Fri, 25 Dec 2026 13:38:08 +0800",
+     "summary": "午后， 银行 板块持续活跃。截至发稿， 中信银行 涨1.67%，此前该股一度涨近3%， 股价创 历史新高 ； 农业银行 涨超2%； 工商银行 、 齐鲁银行 、 交通银行 、 邮储银行 等跟涨。 消息面上， 中信证券 研报显示，展望2027年， 银行 资产负债表有望延续速度稳定、质量占优策略，助力 银行 业务长期可持续发展。预计2027年银行个股表现分化加大， 长期可持续ROE水平是关键 ，股息率和业绩增速亦是重要参考。 作者：王远 （文章来源：上海证券报）",
+     "source": "东方财富股票",
+     "zh": "中信银行，股价历史新高"
+    },
+    {
+     "title": "1911 Gold secures $10M gold stream to advance True North project",
+     "link": "https://seekingalpha.com/news/4686701-1911-gold-secures-10m-gold-stream-to-advance-true-north-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 00:38:03 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "1911 Gold secures $10M gold stream to advance True North project"
+    },
+    {
+     "title": "Carbon Streaming names new CFO, targets C$300K in annual savings",
+     "link": "https://seekingalpha.com/news/4686698-carbon-streaming-names-new-cfo-targets-c300k-in-annual-savings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 00:28:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Carbon Streaming names new CFO, targets C$300K in annual savings"
+    },
+    {
+     "title": "SpaceX“Starmind”计划引发担忧，天文学家警告：不仅有光污染，一旦相撞，通信干扰可能持续数年",
+     "link": "http://www.eeo.com.cn/2026/1225/1139786.shtml",
+     "pubDate": "Fri, 25 Dec 2026 13:26:11 +0800",
+     "summary": "中新经纬12月25日电 (宋亚芬)据美国全国公共广播电台(NPR)报道，近年来近地轨道上的卫星数量快速攀升，已经引发全球天文学界的广泛忧虑。 公开数据显示，当前美国在轨运行的卫星总数已接近17000颗，其中约65%归属SpaceX公司运营。而在美国联邦通信委员会(FCC)上月刚批准的“Starmind”计划中，SpaceX提出要部署总计100万颗搭载AI数据中心功能的卫星，这一项目落地后，全球在轨卫星规模将迎来指数级的爆发式增长。 ...",
+     "source": "经济观察网",
+     "zh": "SpaceX“Starmind”计划引发担忧，天文学家警告：不仅有光污染，一旦相撞，通信干扰可能持续数年"
     },
     {
      "title": "Centerspace declares $0.004 special dividend",
@@ -2202,44 +2290,12 @@ window.INDUSTRY_DATA = {
      "zh": "Centerspace declares $0.004 special dividend"
     },
     {
-     "title": "阿联酋投资者全面撤出特朗普家族加密货币企业",
-     "link": "https://stock.eastmoney.com/news/1416,202612253964265335.html",
-     "pubDate": "Fri, 25 Dec 2026 13:22:01 +0800",
-     "summary": "12月25日，财闻海外资讯援引CNBC报道，知情人士透露，在阿联酋国家安全顾问阿勒纳哈扬支持下， 阿联酋投资者已放弃特朗普家族拟建加密货币 银行 控股公司中持有的49%股份，并全面退出“世界自由金融”企业。 此前报道称，一家相关实体已将其持有的世界自由组织49%的股份捐赠给由前爱荷华州民主党参议员汤姆·哈金监管的美国慈善 信托 基金。选择该 信托 基金部分原因是哈金与阿联酋无商业往来，阿联酋政府鼓励此次撤资旨在维护与美方关系。 2025年1月特朗普重返总统职位前四天，阿联酋投资者同意支付5亿美元出售其在World Liberty的股份。据对总统年度财务披露的分析，特朗普家族两个实体在2025年",
-     "source": "东方财富股票",
-     "zh": "阿联酋投资者全面撤出特朗普家族加密货币企业"
-    },
-    {
-     "title": "知名投资人Naval：就AI而言苹果并非真正的硬件公司 终将被数字奇点吞噬",
-     "link": "https://stock.eastmoney.com/news/1416,202612253964263820.html",
-     "pubDate": "Fri, 25 Dec 2026 13:21:00 +0800",
-     "summary": "12月25日，财闻海外资讯消息，知名天使投资人、AngelList联合创始人Naval Ravikant在X平台发文表示，就AI而言， 苹果 并非真正意义上的硬件公司。 Naval指出， 苹果 实际上是一家既没有晶圆厂（fabless）也没有自有工厂（factory-less）的设计与软件公司，最终将被数字奇点（digital singularity）吞噬。 （文章来源：财闻）",
-     "source": "东方财富股票",
-     "zh": "知名投资人Naval：就AI而言苹果并非真正的硬件公司 终将被数字奇点吞噬"
-    },
-    {
      "title": "Brookfield Real Assets Income Fund declares $0.118 dividend",
      "link": "https://seekingalpha.com/news/4686697-brookfield-real-assets-income-fund-declares-0_118-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 25 Dec 2026 00:20:03 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Brookfield Real Assets Income Fund declares $0.118 dividend"
-    },
-    {
-     "title": "山姆能加热羽绒马甲火了 售价199元起 一度断货只能线下买 多款已售罄",
-     "link": "https://finance.eastmoney.com/news/1350,202612253964264771.html",
-     "pubDate": "Fri, 25 Dec 2026 13:19:06 +0800",
-     "summary": "能加热的羽绒服，你见过吗？在山姆 超市 ，记者就看到了这种羽绒服——一款温控羽绒马甲，女款售价199.9元，男款售价229.9元。 它本身的充绒量并不高，M-L码只有34-40g，但介绍里称有3档智能调温加热，发热区域主要在背部的位置，口袋里有一根USB线，可以连接有3C认证、带输入功能的充电宝进行调温。 这款马甲在月初时曾一度断货，只能线下购买。网上关于它的评价还是以好评居多。不少购买过的网友发帖表示挺热乎，还能机洗，方便。也有人吐槽充电宝实在太麻烦，小的容易没电，大的又太过厚重。 可不只是羽绒服能加热，现在连 户外露营 椅也安排上了加热功能，山姆售价169.9元，同样是靠充电宝加热。 这也",
-     "source": "东方财富股票",
-     "zh": "山姆能加热羽绒马甲火了 售价199元起 一度断货只能线下买 多款已售罄"
-    },
-    {
-     "title": "广湛园开放十大应用场景 以智慧农业助湛江特色农渔产业升级",
-     "link": "https://finance.eastmoney.com/news/1355,202612253964266138.html",
-     "pubDate": "Fri, 25 Dec 2026 13:18:58 +0800",
-     "summary": "中新网广州12月25日电 据广州市—湛江市产业转移合作园管理委员会25日消息，立足广湛协作“1+9”产业园区联动发展体系和对口帮扶工作实际，聚焦湛江本地特色产业发展需求，“ 智慧农业 ·产销协同”广湛合作应用场景供需对接活动近日在广州市—湛江市产业转移合作园(简称“广湛园”)举办。 据介绍，活动由广州对口帮扶协作湛江指挥部指导，广州市—湛江市产业转移合作园管理委员会主办，通过场景需求推介、创新主体路演等方式，促进广州以及全国的优质产业创新主体与湛江特色资源基础有效对接，以应用场景创新促进帮扶协作工作落实见效，探索广湛“双向赋能”的新路径。 活动现场，广湛园业务负责人集中介绍了十大对口帮扶应用场",
-     "source": "东方财富股票",
-     "zh": "广湛园开放十大应用场景 以智慧农业助湛江特色农渔产业升级"
     },
     {
      "title": "Friday's Economic Calendar",
@@ -2250,12 +2306,28 @@ window.INDUSTRY_DATA = {
      "zh": "Friday's Economic Calendar"
     },
     {
+     "title": "基金公司的“不眠员工” | 我和我的AI搭子",
+     "link": "http://www.eeo.com.cn/2026/1225/1139777.shtml",
+     "pubDate": "Fri, 25 Dec 2026 13:00:00 +0800",
+     "summary": "2026年，AI越来越深入地参与到这两个人的工作中。一个从事投资研究，一个负责技术研发，过去需要他们亲力亲为的许多事情，如今都可以交给AI了。 至于省下来的时间去了哪里，他们也逐渐有了自己的答案。",
+     "source": "经济观察网",
+     "zh": "基金公司的“不眠员工” | 我和我的AI搭子"
+    },
+    {
      "title": "亚洲股市年终盘点：日韩涨幅均超两成 牛股也坐过山车",
      "link": "https://finance.eastmoney.com/news/1354,202612253964255183.html",
      "pubDate": "Fri, 25 Dec 2026 12:49:38 +0800",
      "summary": "如果一名投资者在今年年初买入日韩两国的股指基金，随后关掉行情软件，直到圣诞节前才重新打开，他大概会觉得，这是颇为令人满意的一年。 截至12月24日，韩国 综合 指数年内累计上涨 24.49% ，日经225指数上涨 20.41% 。 而那些每天看盘的股民，恐怕会给出截然不同的评价。 今年6月，韩国 综合 指数一度较去年末上涨 116% ，日经225指数也首次突破70000点。仅仅五个月后，两大指数便分别 从历史高位跌去了48%和22% 。 从 存储芯片 、 先进封装 到光 通信 、 电力 设备，全球科技巨头的AI投资热潮在亚洲资本市场催生了一批股价翻倍、甚至翻了数倍的上市公司，也在下半年引发了一",
      "source": "东方财富资讯",
      "zh": "亚洲股市年终盘点：日韩涨幅均超两成 牛股也坐过山车"
+    },
+    {
+     "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
+     "link": "https://wallstreetcn.com/articles/3782813",
+     "pubDate": "Fri, 25 Dec 2026 12:45:48 +0800",
+     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
+     "source": "华尔街见闻",
+     "zh": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！"
     },
     {
      "title": "比特币明年Q1或反弹至9万美元 但加密老兵警告：只是死猫反弹",
@@ -2330,54 +2402,6 @@ window.INDUSTRY_DATA = {
      "zh": "重磅催化！保险逆势走强 机构看好“新业务价值”"
     },
     {
-     "title": "《国家职业健康保护“十五五”规划》解读",
-     "link": "http://www.eeo.com.cn/2026/1225/1139578.shtml",
-     "pubDate": "Fri, 25 Dec 2026 11:44:00 +0800",
-     "summary": "下一步，国家卫生健康委将会同相关部门，推动各项任务落实，确保《规划》落地见效。",
-     "source": "经济观察网",
-     "zh": "《国家职业健康保护“十五五”规划》解读"
-    },
-    {
-     "title": "农商行先挨罚，股份行后“补课”：光大银行上海分行因涉贷款违规被罚",
-     "link": "https://wallstreetcn.com/articles/3788888",
-     "pubDate": "Fri, 25 Dec 2026 11:43:14 +0800",
-     "summary": "对贷款管理的合规和审慎原则，监管方面一直追的很紧。 12月23日，上海金融监管局一次公开13条行政处罚信息，其中12条处罚信息落在光大银行上海分行及其分支机构和个人身上。 其中金额最高的一张罚单，开给了光大银行上海分行南市支行，罚款100万元，此外，永和新城支行、花木支行、浦东支行、联洋支行、市西支行也被罚款，光大银行上海分行本部亦接罚单。 另外，包括光大银行上海分行时任零售信贷部总经理、浦东支行业务总办、花木支行业务副经理、南市支行业务副经理等人亦同时领罚，5名责任人均被处以警告，其中2人被罚款5万元。 上海分行合计被罚320万元 粗略统计，光大银行上海分行此次12笔罚单合计被罚320万元，",
-     "source": "华尔街见闻",
-     "zh": "农商行先挨罚，股份行后“补课”：光大银行上海分行因涉贷款违规被罚"
-    },
-    {
-     "title": "全国财政工作会议在北京召开 2027年重点抓好十方面工作",
-     "link": "https://finance.eastmoney.com/news/1345,202612253964243465.html",
-     "pubDate": "Fri, 25 Dec 2026 11:40:43 +0800",
-     "summary": "12月24日至25日，全国财政工作会议在北京召开。会议以习近平新时代中国特色社会主义思想为指导，全面贯彻党的二十大和二十届历次全会以及中央经济工作会议精神，总结2026年财政工作，布置2027年重点任务。财政部党组书记、部长蓝佛安作工作报告。 会议指出，2026年，在以习近平同志为核心的党中央坚强领导下，财政部门认真贯彻党中央、国务院决策部署，全力以赴服务保障党中央治国理政、当家理财，实施更加积极的财政政策，财政改革发展实现新突破、取得新成效，有力推动实现“十五五”良好开局。 一是 有力促进高质量发展。创设并优化实施财政金融协同促内需政策，合理加快超长期特别国债、专项债券发行使用，加大对基础研",
-     "source": "东方财富资讯",
-     "zh": "全国财政工作会议在北京召开 2027年重点抓好十方面工作"
-    },
-    {
-     "title": "25.18 万亿！私募规模连续两月高位震荡",
-     "link": "https://wallstreetcn.com/articles/3788886",
-     "pubDate": "Fri, 25 Dec 2026 11:20:31 +0800",
-     "summary": "私募行业结束此前持续扩张态势，总规模连续两个月出现回落，这是过去几年罕见的现象。 根据中国证券投资基金业协会（后简称中基协）数据，截至 2026 年 11 月末，私募总规模为 25.18 万亿元，行业于高位出现连续回调。 受二级市场行情影响，证券类私募承压，行业板块与区域之间的分化进一步加剧。 私募规模连续两月高位回调 根据相关发布，2025 年 7 月至 2026 年 9 月，私募管理规模由 20.68 万亿元攀升至 25.83 万亿元，连续 15 个月稳步扩张。 到今年 10 月，这一增势转向，规模首次回落至 25.22 万亿元；11 月继续小幅下行 0.04 万亿元，达到 25.18 万",
-     "source": "华尔街见闻",
-     "zh": "25.18 万亿！私募规模连续两月高位震荡"
-    },
-    {
-     "title": "与一年前相比几乎全面推翻！Claude Code 之父再发12条AI使用建议",
-     "link": "https://wallstreetcn.com/articles/3788879",
-     "pubDate": "Fri, 25 Dec 2026 11:19:14 +0800",
-     "summary": "Claude Code的创造者Boris Cherny于12月24日发布长帖，完整分享了自己当前使用Claude Code的12条建议，工作方式与一年前相比几乎全面推翻： 95%的工作已在Projects中完成，任务全部搬上云端，所有会话默认开启auto mode（自动模式） ，而他自己最初写下的CLI，如今用得也不多了。 这次分享距今年1月初的上一轮经验帖不足一年。当时他会在终端里同时运行5个Claude，网页版上再开5到10个，多数会话从Plan mode起步；如今这些做法已被他整体放弃， 12条建议中，Plan mode一次都没有出现 。 新帖中最具分量的信息来自验证与授权环节。 他已将",
-     "source": "华尔街见闻",
-     "zh": "与一年前相比几乎全面推翻！Claude Code 之父再发12条AI使用建议"
-    },
-    {
-     "title": "2027年，美国经济加速驶向悬崖？",
-     "link": "https://wallstreetcn.com/articles/3788882",
-     "pubDate": "Fri, 25 Dec 2026 11:08:54 +0800",
-     "summary": "华尔街对2027年美国经济的主流判断分成两派。一派讲软着陆，顺带指望AI提高生产率；另一派认为增长恐慌已经开场。研究机构TS Lombard给出了第三种答案：先加速，后坠落。 TS Lombard首席经济学家Freya Beamish率全球团队在近日发布报告《2027年度展望：加速驶向悬崖》。报告预计， 美国经济明年提速，失业率降到3.7%，沃什领导的美联储一路加息到5%附近；到2028年初，经济坠崖，GDP增速跌到0.3%，失业率上升整整一个百分点，美联储回头降息150个基点。 开篇写道：“两大全球周期，美国劳动力周期与全球AI的繁荣与退潮，正在迎头相撞，美国经济将加速冲向这场坠落。” Be",
-     "source": "华尔街见闻",
-     "zh": "2027年，美国经济加速驶向悬崖？"
-    },
-    {
      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
      "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
      "pubDate": "Fri, 25 Dec 2026 02:26:05 GMT",
@@ -2392,30 +2416,6 @@ window.INDUSTRY_DATA = {
      "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
      "source": "CNBC",
      "zh": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says"
-    },
-    {
-     "title": "Main Sector Rotation ETF declares $0.1395 dividend",
-     "link": "https://seekingalpha.com/news/4686696-main-sector-rotation-etf-declares-0_1395-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 17:50:45 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Main Sector Rotation ETF declares $0.1395 dividend"
-    },
-    {
-     "title": "Main Active Rotation ETF declares $0.0665 dividend",
-     "link": "https://seekingalpha.com/news/4686695-main-active-rotation-etf-declares-0_0665-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 17:50:18 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Main Active Rotation ETF declares $0.0665 dividend"
-    },
-    {
-     "title": "Main International ETF declares $0.2759 dividend",
-     "link": "https://seekingalpha.com/news/4686694-main-international-etf-declares-0_2759-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 24 Dec 2026 17:49:45 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Main International ETF declares $0.2759 dividend"
     }
    ]
   },

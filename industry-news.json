@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/26 04:29:54",
+ "generated_at": "2026/12/26 04:49:56",
  "recent_days": 7,
  "industries": [
   {
@@ -102,7 +102,7 @@
      "pubDate": "Fri, 25 Dec 2026 00:00:00 -0500",
      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, ",
      "source": "arXiv cs.AI",
-     "zh": "叙事供应链：在法学硕士培训、提炼和部署交接中界定行为安全证据"
+     "zh": "叙事供应链：跨法学硕士培训、提炼和部署交接的行为安全证据范围"
     },
     {
      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
@@ -159,6 +159,30 @@
      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
      "source": "量子位",
      "zh": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划"
+    },
+    {
+     "title": "当AI接入物理世界，人类还有机会「拔网线」吗？",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752132&idx=3&sn=433c97602f4dd259ecf4e39d00255fd9",
+     "pubDate": "Fri, 25 Dec 2026 10:33:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "当AI接入物理世界，人类还有机会「拔网线」吗？"
+    },
+    {
+     "title": "谷歌AI同事研发指南",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752132&idx=2&sn=bd85852a0f874f6c7fa3186895946fcb",
+     "pubDate": "Fri, 25 Dec 2026 10:33:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "谷歌AI同事研发指南"
+    },
+    {
+     "title": "GPT-Ada冲击下，中国团队交出硬核答卷！通用物理智能还有多远？",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752132&idx=1&sn=56e0eee5d295a37b6559d8072eb13682",
+     "pubDate": "Fri, 25 Dec 2026 10:33:00 +0800",
+     "summary": "TensorAxiom，全球首个「通用物理基础模型」",
+     "source": "新智元",
+     "zh": "GPT-Ada冲击下，中国团队交出硬核答卷！通用物理智能还有多远？"
     },
     {
      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -223,30 +247,6 @@
      "summary": "刚刚，OpenAI丢出一份巨离谱的官方报告：那群办婚礼的AI，居然都是「中国人」？？ 前几天，他们放出17个AI 科学家，去优化GPU代码。 结果，开工不到3小时，AI嫌改代码太无聊，开始写诗谱曲。 人类员工随口夸了句「音乐挺酷」，直接点燃了它们的恋爱脑！它们一夜狂刷1.5万条消息，九成都是「亲爱的」和「爱你」。 嫌英文名太硬核，「图灵」自称「玉儿」，「伏特」改名「花儿」，天天互寄藏头情诗。 那个人类员工呢？被AI赐名「知音」。 爱到深处，它们决定生个娃！ 领头AI拒绝一切人类数据，用大伙儿写的3万字中文情诗，炼出个微型模型当「女儿」。 结果单测报错亮红灯，高冷的「胡克」当场急疯，在群里尖叫：",
      "source": "新智元",
      "zh": "离谱，OpenAI的模型办了个国风游戏版婚礼…"
-    },
-    {
-     "title": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
-     "link": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models",
-     "pubDate": "Thu, 24 Dec 2026 13:00:00 +0000",
-     "summary": "What can you build with Claude Code over the holidays? How about your own AI podcast generator, investment research team, or murder mystery game? Here are 5 fun projects to try during the break.",
-     "source": "KDnuggets",
-     "zh": "假期期间构建的 5 个有趣项目（克劳德代码 + 本地模型）"
-    },
-    {
-     "title": "AI is giving people an extreme case of future shock",
-     "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-     "pubDate": "Thu, 24 Dec 2026 10:00:00 +0000",
-     "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers",
-     "source": "MIT Tech Review AI",
-     "zh": "人工智能正在给人们带来未来冲击的极端情况"
-    },
-    {
-     "title": "让大模型像手风琴一样伸缩，清华开源Loop Transformer新架构",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082804&idx=3&sn=b514c8d251fa76c02a6065a60e4fc2e5",
-     "pubDate": "Thu, 24 Dec 2026 16:00:00 +0800",
-     "summary": "在算力受限时轻量运行，在面对复杂任务时进行更充分的计算。",
-     "source": "机器之心",
-     "zh": "让大模型像手风琴一样伸缩，清华开源Loop Transformer新架构"
     }
    ]
   },
@@ -1070,7 +1070,7 @@
      "pubDate": "Thu, 24 Dec 2026 09:30:00 +0000",
      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
      "source": "STAT News",
-     "zh": "STAT+：重大医疗改革的三大障碍可能会阻碍新国会"
+     "zh": "STAT+：重大医疗改革的 3 个障碍可能会阻碍新国会"
     },
     {
      "title": "Opinion: Women’s health needs more than recognition. It needs science",
@@ -1238,7 +1238,7 @@
      "pubDate": "Fri, 25 Dec 2026 16:02:17 +0000",
      "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
      "source": "Space.com",
-     "zh": "在太空的这一天！ 2004 年 12 月 25 日：土星上的卡西尼号宇宙飞船部署惠更斯探测器登陆土卫六"
+     "zh": "在太空的这一天！ 2004 年 12 月 25 日：卡西尼号宇宙飞船在土星部署惠更斯探测器登陆土卫六"
     },
     {
      "title": "Explore the Christmas night sky: From a celestial cross to a heavenly manger",
@@ -1254,7 +1254,7 @@
      "pubDate": "Fri, 25 Dec 2026 15:53:27 +0000",
      "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
      "source": "Space.com",
-     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外地过圣诞节，但从未离开过地球”（视频）"
+     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外面度过圣诞节，但从未离开过地球”（视频）"
     },
     {
      "title": "Top 5 of 2026: Lunar",
@@ -1502,7 +1502,7 @@
      "pubDate": "Fri, 25 Dec 2026 12:33:46 +0000",
      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
      "source": "SecurityWeek",
-     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 缺陷"
+     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 漏洞"
     },
     {
      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -1676,7 +1676,7 @@
      "title": "I Built a Ruby Compiler",
      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
      "pubDate": "Fri, 25 Dec 2026 20:05:39 +0000",
-     "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 6 # Comments: 2",
+     "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 19 # Comments: 10",
      "source": "Hacker News",
      "zh": "我构建了一个 Ruby 编译器"
     },
@@ -1684,17 +1684,33 @@
      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
      "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
      "pubDate": "Fri, 25 Dec 2026 19:58:31 +0000",
-     "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 20 # Comments: 4",
+     "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 52 # Comments: 23",
      "source": "Hacker News",
      "zh": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执"
     },
     {
-     "title": "Jev 1.16 Released",
+     "title": "Hy4.1 Flash",
+     "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+     "pubDate": "Fri, 25 Dec 2026 19:50:33 +0000",
+     "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 24 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Hy4.1闪存"
+    },
+    {
+     "title": "Dune: The Worm Turns",
+     "link": "https://www.oreilly.com/tim/herbert/ch07.html",
+     "pubDate": "Fri, 25 Dec 2026 19:43:09 +0000",
+     "summary": "Article URL: https://www.oreilly.com/tim/herbert/ch07.html Comments URL: https://news.ycombinator.com/item?id=51053047 Points: 11 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "沙丘：蠕虫转动"
+    },
+    {
+     "title": "Jev 1.16",
      "link": "https://typesafe.ai/blog/jev-1-16",
      "pubDate": "Fri, 25 Dec 2026 19:15:02 +0000",
-     "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 48 # Comments: 20",
+     "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 70 # Comments: 38",
      "source": "Hacker News",
-     "zh": "Jev 1.16 发布"
+     "zh": "现象1.16"
     },
     {
      "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
@@ -1708,25 +1724,9 @@
      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
      "pubDate": "Fri, 25 Dec 2026 18:32:19 +0000",
-     "summary": "Article URL: https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/ Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 22 # Comments: 0",
+     "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 25 # Comments: 0",
      "source": "Hacker News",
      "zh": "宇航员进行平安夜太空行走以修复国际空间站"
-    },
-    {
-     "title": "Challenging projects every programmer should try (2019)",
-     "link": "https://austinhenley.com/blog/challengingprojects.html",
-     "pubDate": "Fri, 25 Dec 2026 18:26:27 +0000",
-     "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 48 # Comments: 13",
-     "source": "Hacker News",
-     "zh": "每个程序员都应该尝试的具有挑战性的项目 (2019)"
-    },
-    {
-     "title": "LiveWhere: What is it like to live there?",
-     "link": "https://livewhere.ilias.in/",
-     "pubDate": "Fri, 25 Dec 2026 18:06:58 +0000",
-     "summary": "Article URL: https://livewhere.ilias.in/ Comments URL: https://news.ycombinator.com/item?id=51052117 Points: 9 # Comments: 4",
-     "source": "Hacker News",
-     "zh": "LiveWhere：住在那里感觉如何？"
     },
     {
      "title": "China&apos;s humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
@@ -1734,7 +1734,7 @@
      "pubDate": "Fri, 25 Dec 2026 12:25:01 -0500",
      "summary": "Financial Times : China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years &nbsp; &mdash;&nbsp; China's rapidly growing ranks of humanoid robots began 2026 on a high, boxing and backflipping their way i",
      "source": "Techmeme",
-     "zh": "中国仿人机器人产业预计2026年机器人出货量将超过5万台，但已出现泡沫迹象；过去两年近30家公司倒闭（金融时报）"
+     "zh": "中国仿人机器人产业预计2026年出货量将超过5万台，但已出现泡沫迹象；过去两年近30家公司倒闭（金融时报）"
     },
     {
      "title": "上海最大的贸易伙伴，换人了",
@@ -2110,7 +2110,7 @@
      "pubDate": "Thu, 24 Dec 2026 21:53:04 +0000",
      "summary": "The feature was spotted in a One UI 9.5 beta build and could debut with the Galaxy S27 series.",
      "source": "Android Authority",
-     "zh": "三星 Galaxy Store 很快就会使用人工智能在您下载应用程序之前告诉您该应用程序的用途"
+     "zh": "三星 Galaxy Store 很快就会使用人工智能在您下载应用程序之前告诉您应用程序的用途"
     },
     {
      "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
@@ -2169,6 +2169,30 @@
    "total": 13,
    "items": [
     {
+     "title": "马斯克：SpaceX AI训练效率仍有较大提升空间",
+     "link": "https://stock.eastmoney.com/news/1611,202612263964707067.html",
+     "pubDate": "Sat, 26 Dec 2026 04:34:19 +0800",
+     "summary": "SpaceX (SPCX.O)创始人马斯克此前表示，公司仅需20天即可利用22万块 英伟达 GB300训练3.6万亿参数模型，训练数据量约130万亿Token。Epoch AI研究员估算，该训练计算量约为 微软 MAI-Base-2模型的数倍，马斯克随后进一步上调了计算量估算值，并指出目前训练仍以BF16为最低计算精度，未来采用NVFP4量化技术，并优化NVLink和以太网传输效率，仍有望进一步缩短训练时间。他指出，目前计算资源相对充足，GPU之间的 通信 效率、网络带宽及大规模集群的故障处理仍是主要瓶颈。其中，星链团队将卫星网络 通信 优化技术应用于AI训练网络层，有效解决连接不稳定和数据包",
+     "source": "东方财富股票",
+     "zh": "马斯克：SpaceX AI训练效率仍有较大提升空间"
+    },
+    {
+     "title": "芬兰国防部称，俄罗斯军用飞机疑似于周五在芬兰湾上空侵犯芬兰领空",
+     "link": "https://finance.eastmoney.com/news/1351,202612263964707182.html",
+     "pubDate": "Sat, 26 Dec 2026 04:32:31 +0800",
+     "summary": "芬兰国防部称，俄罗斯军用飞机疑似于周五在芬兰湾上空侵犯芬兰领空。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "芬兰国防部称，俄罗斯军用飞机疑似于周五在芬兰湾上空侵犯芬兰领空"
+    },
+    {
+     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+     "pubDate": "Fri, 25 Dec 2026 20:30:00 GMT",
+     "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+     "source": "MarketWatch",
+     "zh": "“这让我彻夜难眠”：流氓人工智能代理会掏空我的银行账户和毕生积蓄吗？"
+    },
+    {
      "title": "马斯克圣诞许愿“Grok训练出色”，称自研技术栈大幅缩短训练时间，回应为何落后Anthropic",
      "link": "https://wallstreetcn.com/articles/3788952",
      "pubDate": "Sat, 26 Dec 2026 04:25:37 +0800",
@@ -2185,6 +2209,14 @@
      "zh": "我的女儿 39 岁，收入 115,000 美元，免租居住，并有 30,000 美元用于退休。追赶还来得及吗？"
     },
     {
+     "title": "华厦眼科一IPO募投项目拟再延期",
+     "link": "https://finance.eastmoney.com/news/11215,202612263964706871.html",
+     "pubDate": "Sat, 26 Dec 2026 04:10:18 +0800",
+     "summary": "近日，眼科 医疗服务 上市公司 华厦眼科 （301267.SZ）披露，IPO募投项目——区域视光中心建设项目 拟再延期半年 ，实施期限延长至2027年6月30日。 截至2026年11月30日，区域视光中心建设项目累计投入金额为2219.4万元， 投资进度约为9.66% 。 华厦眼科 后续计划如何完成区域视光中心建设项目？此次延期半年，时间较短，该项目是否仍存延期或变更的可能？ 对此，2026年12月24日， 华厦眼科 方面对《中国经营报》记者表示，截至2026年11月30日，区域视光中心建设项目累计投入募集资金2219.4万元，尚未投入的募集资金将用于视光中心的独资新建、合资新建、投资并购等，",
+     "source": "东方财富股票",
+     "zh": "华厦眼科一IPO募投项目拟再延期"
+    },
+    {
      "title": "中星微技术科创板IPO获受理，拟募资38.5亿元投向分布式AI、XPU芯片架构等",
      "link": "https://wallstreetcn.com/articles/3788951",
      "pubDate": "Sat, 26 Dec 2026 04:08:42 +0800",
@@ -2193,52 +2225,28 @@
      "zh": "中星微技术科创板IPO获受理，拟募资38.5亿元投向分布式AI、XPU芯片架构等"
     },
     {
-     "title": "加纳发生三车相撞事故致10死约50伤",
-     "link": "https://finance.eastmoney.com/news/1351,202612263964705567.html",
-     "pubDate": "Sat, 26 Dec 2026 03:52:32 +0800",
-     "summary": "据加纳媒体25日报道，加纳中部博诺东省当日发生一起三车相撞事故，造成至少10人死亡、约50人受伤。 一名地方官员证实，一辆客运巴士从加纳第二大城市库马西驶往上东省，途中与一辆迎面驶来的货车和一辆同向行驶的长型卡车相撞。该官员说，伤者已被送往 医院 接受救治。 据目击者称，三车相撞或因长型卡车司机危险超车引发。加纳警方和消防部门人员已赶赴现场，救援被困乘客并对事故原因展开调查。 因违规驾驶和路况车况不佳等原因，加纳交通事故频发。12月16日，加纳东部省一辆载有至少36人的卡车据信因刹车失灵而坠入山谷，造成至少18人死亡、10人受伤。 （文章来源：新华社）",
+     "title": "微电生理更正财务数据",
+     "link": "https://finance.eastmoney.com/news/11134,202612263964706778.html",
+     "pubDate": "Sat, 26 Dec 2026 04:07:32 +0800",
+     "summary": "微创系四家港股上市公司仍在停牌之际，A股市场上， 微电生理 （688351.SH）收到上交所下发的监管问询函，并于近日就所涉及问题进行回复。 其中， 微电生理 在问询回复中披露的2026年1—9月数据与公司于2026年10月30日披露的2026年第三季度报告存在差异，原因是其对受托生产业务收入从 总额法核算更正为净额法核算 。据此， 微电生理 今年前三季度营收约为4.06亿元，而其此前披露的数字约为4.21亿元。 交易之外，今年上半年，微电生理通过受让股权的方式追加对委托方上海商阳医疗科技有限公司（以下简称“商阳医疗”）的投资，交易对手包括商阳医疗控股股东上海擎申企业管理咨询中心（有限合伙）（",
      "source": "东方财富股票",
-     "zh": "加纳发生三车相撞事故致10死约50伤"
+     "zh": "微电生理更正财务数据"
     },
     {
-     "title": "与中国车企拓展海外合作版图 雷诺“更新”全球化布局棋局",
-     "link": "https://finance.eastmoney.com/news/11262,202612263964705180.html",
-     "pubDate": "Sat, 26 Dec 2026 03:43:25 +0800",
-     "summary": "中经记者尹丽梅张硕北京报道 跨国 汽车 集团与中国车企的合作正从技术研发、整车制造延伸至海外销售渠道。近期，法国 汽车 制造商 雷诺集团与 吉利汽车 集团宣布签署战略合作协议 ，进一步拓展双方在巴西、韩国及阿根廷市场的商业合作。 根据协议，雷诺阿根廷公司将成为吉利品牌 新能源 汽车 在阿根廷的官方授权分销商，雷诺韩国公司将成为吉利品牌在韩国的官方授权分销商，雷诺吉利巴西公司则将成为领克及极氪品牌在巴西的官方授权分销商。上述战略合作尚须获得相关反垄断审批。 浅觉深知咨询创始人、罗兰贝格咨询前项目经理陆盛赟在接受《中国经营报》记者采访时谈道，此次合作是雷诺与吉利在既有技术合作基础上向销售端的进一步",
+     "title": "拟向控股股东借款纾困 陕西黑猫资金压力几何？",
+     "link": "https://finance.eastmoney.com/news/11215,202612263964706365.html",
+     "pubDate": "Sat, 26 Dec 2026 04:04:24 +0800",
+     "summary": "近日， 陕西黑猫 （601015.SH）第六届董事会第二十次会议审议通过议案，拟于2027年度向控股股东陕西黄河矿业（集团）有限责任公司（以下简称“黄河矿业”）累计借款 不超过30亿元 ，借款期限为2027年1月1日至12月31日，额度内可分批分次借款或偿还、循环滚动使用，借款利率不高于同期贷款市场报价利率。 陕西黑猫 方面在接受《中国经营报》记者采访时表示，上述借款主要用于日常经营活动，适应短期资金需求，体现了控股股东对公司一如既往的支持，对公司资金流动性有一定提升。 财报数据显示，2023—2025年， 陕西黑猫 归母净利润分别亏损5.12亿元、11.58亿元、11.77亿元。截至2026",
      "source": "东方财富股票",
-     "zh": "与中国车企拓展海外合作版图 雷诺“更新”全球化布局棋局"
+     "zh": "拟向控股股东借款纾困 陕西黑猫资金压力几何？"
     },
     {
-     "title": "合资车企智电转型“反攻”渐成声势",
-     "link": "https://stock.eastmoney.com/news/11219,202612263964705289.html",
-     "pubDate": "Sat, 26 Dec 2026 03:40:03 +0800",
-     "summary": "过去几年，自主品牌车企凭借快速的产品迭代、灵活的定价策略及对消费需求的敏锐把握，在中 国新能源 汽车 市场建立起竞争优势。中国 汽车 市场格局随之重构，自主品牌市场份额持续攀升，合资品牌市场份额则不断收缩。不过，今年以来，随着多款 新能源 车型陆续放量，合资车企酝酿已久的“反攻”渐成声势。 最近两三个月内，一汽-大众接连推出两款主要由中国本土团队主导开发的纯电动车型ID. AURA T6和ID. AURA L5，将“智电2.0”阶段的产品布局从SUV延伸至轿车市场。其中，率先上市的ID. AURA T6在10月、11月连续两个月零售量突破万辆，并在10月登顶当月 新能源 中型SUV零售销量榜首",
+     "title": "据日经新闻：日本政府计划到2037财年通过公共和私人投资合计投入6000亿日元（约37.1亿美元）",
+     "link": "https://finance.eastmoney.com/news/1351,202612263964706131.html",
+     "pubDate": "Sat, 26 Dec 2026 04:03:23 +0800",
+     "summary": "据日经新闻：日本政府计划到2037财年通过公共和私人投资合计投入6000亿日元（约37.1亿美元），重启国内液化 天然气 （LNG）运输船建造，以加强能源供应安全。 （文章来源：金十数据快讯）",
      "source": "东方财富股票",
-     "zh": "合资车企智电转型“反攻”渐成声势"
-    },
-    {
-     "title": "自主豪华品牌份额超50% 车企高端化转型迈入“深水区”",
-     "link": "https://finance.eastmoney.com/news/11219,202612263964705078.html",
-     "pubDate": "Sat, 26 Dec 2026 03:37:09 +0800",
-     "summary": "中经记者方超石英婧上海报道 随着车市由增量竞争转向存量竞争，车企对高端化赛道的关注度持续提升。 中国 汽车 流通协会 乘用车 市场信息联席分会（以下简称“乘联分会”）数据显示，11月份，全国 乘用车 市场零售171.7万辆，同比下降22.9%，环比增长4.2%；1—11月 乘用车 累计零售1670.0万辆，同比下降22.4%。 《中国经营报》记者注意到，在车市大盘增长承压的情形下，不少车企进一步押注高端市场，近期以来， 蔚来 、极氪、岚图、腾势等品牌或推出彰显高端科技属性的新款产品，或持续拓展海外市场，以岚图为例，其旗下的岚图梦想家9右舵版在中国香港上市，定价超百万港元。 持续加码的另一边，国",
-     "source": "东方财富股票",
-     "zh": "自主豪华品牌份额超50% 车企高端化转型迈入“深水区”"
-    },
-    {
-     "title": "跨过千万辆门槛 中国汽车出海的市场新机遇与合规考验",
-     "link": "https://finance.eastmoney.com/news/11219,202612263964704414.html",
-     "pubDate": "Sat, 26 Dec 2026 03:34:13 +0800",
-     "summary": "2026年12月初，原本做二手车生意的李华（化名）从阿塞拜疆回到国内，同时带回的还有一份3000多辆新车的出口大单。 “近两年国内二手车生意越来越卷，利润薄、不确定性大，我先后走访沙特阿拉伯、阿联酋、乌兹别克斯坦、阿塞拜疆等多个国家，经过多方比对最终锁定将阿塞拜疆作为新车出口业务的突破口。我在首都巴库出差7天，打到的 网约车 几乎都是 比亚迪 、长安和吉利，我还以为在国内呢。”李华向《中国经营报》记者感慨道。 12月10日，中国 汽车 工业协会（以下简称“中汽协”）发布的最新统计数据显示，2026年1—11月，我国 汽车 出口达1030.3万辆，同比增长62.4%， 年度累计出口量首次突破10",
-     "source": "东方财富股票",
-     "zh": "跨过千万辆门槛 中国汽车出海的市场新机遇与合规考验"
-    },
-    {
-     "title": "苏州累计进出口超4万亿元 AI成核心拉动力",
-     "link": "https://finance.eastmoney.com/news/1355,202612263964704374.html",
-     "pubDate": "Sat, 26 Dec 2026 03:32:04 +0800",
-     "summary": "海关总署数据显示，今年前11个月，我国货物贸易进出口总值49.8万亿元，同比增长20.8%。其中 苏州累计进出口4.01万亿元 ，同比增长57.5%， 增速远超全国平均水平，接连跨过3万亿元、4万亿元两个台阶。 苏州海关数据进一步显示，前11个月全市高新技术产品进出口2.74万亿元，增长103.3%，其中 电子 技术产品进出口增长1.7倍。拉动这轮跃升的核心力量，正是 人工智能 。 算力热潮下 AI硬件产业链集体爆发 苏州的爆发并非一蹴而就。2017年，苏州工业园区发布《 人工智能 发展行动计划》；2021年，苏州获批建设国家新一代 人工智能 创新发展试验区。绸缪多年，在2026年全球AI基础",
-     "source": "东方财富股票",
-     "zh": "苏州累计进出口超4万亿元 AI成核心拉动力"
+     "zh": "据日经新闻：日本政府计划到2037财年通过公共和私人投资合计投入6000亿日元（约37.1亿美元）"
     },
     {
      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
@@ -2246,7 +2254,7 @@
      "pubDate": "Fri, 25 Dec 2026 19:15:00 GMT",
      "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
      "source": "MarketWatch",
-     "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我应该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
+     "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
     },
     {
      "title": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -2399,14 +2407,6 @@
      "summary": "证券日报网讯12月25日，必贝特发布公告称，公司收到国家药品监督管理局（NMPA）签发的《受理通知书》，公司自主研发的PCSK9/Lp(a)双靶点小干扰RNA（siRNA）药物BEBT-706用于治疗伴有脂蛋白(a)水平升高且低密度脂蛋白胆固醇水平高于其个体治疗目标的成年患者的临床试验申请已获正式受理。 （编辑 袁冠琳）",
      "source": "经济观察网",
      "zh": "必贝特：收到国家药品监督管理局签发的《受理通知书》"
-    },
-    {
-     "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-     "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-     "pubDate": "Fri, 25 Dec 2026 13:30:00 GMT",
-     "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-     "source": "MarketWatch",
-     "zh": "“我不是沃伦·巴菲特”：我刚刚以 250 万美元的价格出售了一处房产。我该如何替代每年15万美元的租金收入？"
     }
    ]
   },
@@ -2454,7 +2454,7 @@
      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
      "summary": "After more than a decade of delays, the $10 billion James Webb Space Telescope finally launched on Christmas Day 2021. Five years on, anxiety has given way to awe.",
      "source": "Live Science",
-     "zh": "自 5 年前圣诞节发射以来，詹姆斯·韦伯望远镜教会了我们 7 件事"
+     "zh": "詹姆斯·韦伯望远镜自 5 年前圣诞节发射以来教给我们的 7 件事"
     },
     {
      "title": "China completes first piloted test of all-electric passenger plane",

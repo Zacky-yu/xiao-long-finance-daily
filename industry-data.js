@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/26 00:49:51",
+ "generated_at": "2026/12/26 01:09:55",
  "recent_days": 7,
  "industries": [
   {
@@ -600,14 +600,6 @@ window.INDUSTRY_DATA = {
      "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2027, SEOUL RSS 2027 : 6–11 July ",
      "source": "IEEE Spectrum 机器人",
      "zh": "周五视频：全地形四足动物摇动手臂"
-    },
-    {
-     "title": "Congratulations to the IEEE RAS Humanoids 2026 award winners",
-     "link": "https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/",
-     "pubDate": "Fri, 18 Dec 2026 16:55:55 +0000",
-     "summary": "The main hall at IEEE RAS Humanoids 2026, held in Santa Clara from 6-9 December. Congratulations to the award winners at IEEE-RAS Humanoids 2026! It’s always inspiring to see the creativity and rigor of the robotics community, and this year’s winners are no exception. Mike Stilman Award Foundational",
-     "source": "Robohub",
-     "zh": "祝贺 IEEE RAS Humanoids 2026 获奖者"
     }
    ]
   },
@@ -1226,6 +1218,22 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
+     "link": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
+     "pubDate": "Fri, 25 Dec 2026 17:00:00 +0000",
+     "summary": "A self-burrowing probe inspired by the movement of sandworms from “Dune” could offer a new way to investigate what lies beneath Earth's surface.",
+     "source": "Space.com",
+     "zh": "科学家使沙丘沙虫成为地下和海底探索的现实"
+    },
+    {
+     "title": "High-flying holiday portrait | Space photo of the day for Dec. 25, 2026",
+     "link": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
+     "pubDate": "Fri, 25 Dec 2026 16:57:39 +0000",
+     "summary": "Four Expedition 75 flight engineers pose for a festive holiday portrait inside the Unity node aboard the International Space Station.",
+     "source": "Space.com",
+     "zh": "高飞假日写真| 2026 年 12 月 25 日当天的太空照片"
+    },
+    {
      "title": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
      "pubDate": "Fri, 25 Dec 2026 16:02:17 +0000",
@@ -1280,22 +1288,6 @@ window.INDUSTRY_DATA = {
      "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "美国宇航局在文件中概述了月球基地到火星的计划；确定月球探索的技术差距"
-    },
-    {
-     "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
-     "link": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
-     "pubDate": "Thu, 24 Dec 2026 19:08:06 +0000",
-     "summary": "NASA astronaut Anil Menon and Joshua Kutryk with the Canadian Space Agency performed a Christmas Eve spacewalk outside the International Space Station to begin replacing a failed coolant pump.",
-     "source": "Space.com",
-     "zh": "平安夜太空行走的宇航员开始修复国际空间站冷却系统，但因流体管线卡住而受阻"
-    },
-    {
-     "title": "'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US",
-     "link": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
-     "pubDate": "Thu, 24 Dec 2026 19:00:00 +0000",
-     "summary": "Growing geopolitical tensions, Russia's invasion of Ukraine and doubts about America's reliability have convinced Europe that it needs greater autonomy in space.",
-     "source": "Space.com",
-     "zh": "“历史性决定”：欧洲推动太空更大自主权，减少对美国的依赖"
     },
     {
      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
@@ -1474,6 +1466,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+     "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+     "pubDate": "Fri, 25 Dec 2026 21:23:47 +0530",
+     "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisor",
+     "source": "The Hacker News",
+     "zh": "管理员修复了关键的预授权 RCE 缺陷，但官方 Docker 镜像仍然发布有漏洞的版本"
+    },
+    {
      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
      "pubDate": "Fri, 25 Dec 2026 10:21:32 -0500",
@@ -1536,14 +1536,6 @@ window.INDUSTRY_DATA = {
      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
      "source": "BleepingComputer",
      "zh": "新加坡医疗数据泄露影响 110 万人"
-    },
-    {
-     "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-     "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-     "pubDate": "Thu, 24 Dec 2026 21:32:30 +0530",
-     "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received conf",
-     "source": "The Hacker News",
-     "zh": "PaperCut 警告面向互联网的 NG/MF 服务器中多个未修补缺陷的主动利用"
     },
     {
      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -1709,7 +1701,7 @@ window.INDUSTRY_DATA = {
      "title": "Christmas HN Edition?",
      "link": "https://news.ycombinator.com/item?id=51050983",
      "pubDate": "Fri, 25 Dec 2026 16:21:43 +0000",
-     "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things. Comments URL: https://news.ycombinator.com/item?id=51050983 Points: 8 # Comments: 3",
+     "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things. Comments URL: https://news.ycombinator.com/item?id=51050983 Points: 19 # Comments: 10",
      "source": "Hacker News",
      "zh": "圣诞节 HN 版？"
     },
@@ -1728,6 +1720,14 @@ window.INDUSTRY_DATA = {
      "summary": "\"We look for companies that history books will be written about, like a Tesla or a SpaceX,\" said Steve Jurvetson, a prominent venture capitalist who invested in Tesla and SpaceX in their initial stages.",
      "source": "钛媒体",
      "zh": "Steve Jurvetson 表示人工智能“更像是养育孩子而不是编程”"
+    },
+    {
+     "title": "好奇号漫游车创造火星表面运行时长记录",
+     "link": "https://www.solidot.org/story?sid=86259",
+     "pubDate": "Sat, 26 Dec 2026 00:09:56 +0800",
+     "summary": "本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延长。机遇号于 2003 年发射，2004 年 1 月 25 日着陆于子午线高原，2018 年受火星沙尘暴影响进入低电量休眠状态，由于未能恢复联系 NASA 于 2019 年 2 月 13 日宣布任务结束。",
+     "source": "Solidot",
+     "zh": "好奇号漫游车创造火星表面运行时长记录"
     },
     {
      "title": "终于把奔驰宝马们熬便宜了",
@@ -1749,7 +1749,7 @@ window.INDUSTRY_DATA = {
      "title": "Inference Cooperative is AI under users' control",
      "link": "https://docs.inference.coop/",
      "pubDate": "Fri, 25 Dec 2026 15:49:54 +0000",
-     "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 8 # Comments: 0",
+     "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 28 # Comments: 1",
      "source": "Hacker News",
      "zh": "合作推理是用户控制下的人工智能"
     },
@@ -1789,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
      "link": "https://news.ycombinator.com/item?id=51050386",
      "pubDate": "Fri, 25 Dec 2026 15:19:36 +0000",
-     "summary": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts/apps? Comments URL: https://news.ycombinator.com/item?id=51050386 Points: 12 # Comments: 4",
+     "summary": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts/apps? Comments URL: https://news.ycombinator.com/item?id=51050386 Points: 14 # Comments: 9",
      "source": "Hacker News",
      "zh": "询问 HN：网络攻击和数据泄露 – 您会做什么？"
     },
@@ -1829,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
      "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
      "pubDate": "Fri, 25 Dec 2026 14:59:14 +0000",
-     "summary": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 38 # Comments: 5",
+     "summary": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 42 # Comments: 8",
      "source": "Hacker News",
      "zh": "Grug Brained AI 开发人员：法学硕士附录（2025 年）"
     },
@@ -1837,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "Found a backdoor on my NixOS laptop",
      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
      "pubDate": "Fri, 25 Dec 2026 14:59:10 +0000",
-     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 185 # Comments: 66",
+     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 210 # Comments: 77",
      "source": "Hacker News",
      "zh": "在我的 NixOS 笔记本电脑上发现后门"
     },
@@ -1912,14 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "Reuters : Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people &nbsp; &mdash;&nbsp; South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration s",
      "source": "Techmeme",
      "zh": "韩国海关总署表示，一次可疑的人工智能黑客攻击破坏了其在线旅客申报系统，泄露了约 86 万人的个人数据（路透社）"
-    },
-    {
-     "title": "Element Roku TV Smart Projector Review: Simply Budget",
-     "link": "https://www.wired.com/review/element-roku-tv-smart-projector/",
-     "pubDate": "Fri, 25 Dec 2026 11:15:00 +0000",
-     "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
-     "source": "WIRED",
-     "zh": "Element Roku TV 智能投影仪评测：简单的预算"
     }
    ]
   },
@@ -2178,16 +2170,80 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Insider trades: Micron, Broadcom, CrowdStrike among notable names",
-     "link": "https://seekingalpha.com/news/4686719-insider-trades-micron-broadcom-crowdstrike-among-notable-names?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 11:35:23 -0500",
+     "title": "Corgi FTSE Fallen Angels Bond ETF declares $0.1855 dividend",
+     "link": "https://seekingalpha.com/news/4686730-corgi-ftse-fallen-angels-bond-etf-declares-0_1855-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 12:03:49 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "内幕交易：Micron、Broadcom、CrowdStrike 等知名人士"
+     "zh": "Corgi FTSE Fallen Angels Bond ETF 宣布股息 0.1855 美元"
+    },
+    {
+     "title": "Corgi Bay Area Based ETF declares $0.1865 dividend",
+     "link": "https://seekingalpha.com/news/4686729-corgi-bay-area-based-etf-declares-0_1865-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 12:02:57 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "基于柯基湾区的 ETF 宣派股息 0.1865 美元"
+    },
+    {
+     "title": "Corgi FTSE U.S. Aggregate Bond ETF declares $0.1352 dividend",
+     "link": "https://seekingalpha.com/news/4686728-corgi-ftse-u-s-aggregate-bond-etf-declares-0_1352-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 12:02:12 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi FTSE 美国综合债券 ETF 宣布股息 0.1352 美元"
+    },
+    {
+     "title": "Corgi US Equities 10% Strctrd Bffr ETF - Aug S declares $0.0363 dividend",
+     "link": "https://seekingalpha.com/news/4686727-corgi-us-equities-10-percent-strctrd-bffr-etf-aug-s-declares-0_0363-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 12:01:52 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi 美国股票 10% Strctrd Bffr ETF - Aug S 宣布股息 0.0363 美元"
+    },
+    {
+     "title": "Corgi Aerospace & Commercial Aviation ETF declares $0.2386 dividend",
+     "link": "https://seekingalpha.com/news/4686726-corgi-aerospace-and-commercial-aviation-etf-declares-0_2386-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 12:01:27 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi 航空航天和商业航空 ETF 宣布股息 0.2386 美元"
+    },
+    {
+     "title": "Corgi FTSE BBB Rated Corporate Bond ETF declares $0.15 dividend",
+     "link": "https://seekingalpha.com/news/4686725-corgi-ftse-bbb-rated-corporate-bond-etf-declares-0_15-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 12:00:56 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi 富时 BBB 评级公司债券 ETF 宣布派息 0.15 美元"
+    },
+    {
+     "title": "意大利支付巨头Nexi遭黑客入侵：银行卡详情等交易数据外泄，事态已获控制",
+     "link": "https://finance.eastmoney.com/news/1351,202612263964694346.html",
+     "pubDate": "Sat, 26 Dec 2026 00:59:46 +0800",
+     "summary": "意大利支付集团Nexi（NEXII.MI）在官方博客中披露，公司在12月10日发现的一起 网络安全 事件中遭遇黑客入侵，包括 银行 卡详细信息在内的部分支付交易数据被窃取。Nexi在这篇落款为12月21日的博客中称：“经调查，我们已成功控制住该事件，并高度确定部分与支付交易相关的数据（包括 银行 卡详细信息）遭到窃取。”在少数案例中， 银行 卡安全码（CVV）亦遭到泄露；在极少数案例中，客户的联系方式受到波及。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "意大利支付巨头Nexi遭黑客入侵：银行卡详情等交易数据外泄，事态已获控制"
+    },
+    {
+     "title": "存储芯片“小巨人”驰拓科技获超10亿C轮融资 中国移动链长基金、中国船舶集团投了",
+     "link": "https://stock.eastmoney.com/news/1416,202612253964684761.html",
+     "pubDate": "Sat, 26 Dec 2026 00:50:26 +0800",
+     "summary": "近日，浙江驰拓科技有限公司（下称“驰拓科技”）获 超10亿元C轮融资 。 本轮投资方包括 中国移动 链长基金、 中国船舶 集团、浙江产投集团、珠海科技产业集团、临安科投集团、中信金石、富浙基金等，老股东中国诚通混改基金再度加码，募集资金将用于产品开发及新一代技术研发。 驰拓科技成立于2016年1月，总部位于杭州临安青山湖科技城，主要从事磁随机存储器（MRAM）的研发、生产及销售，于2024年获评国家级 专精特新 “小巨人”企业。 去年营收翻倍仍亏损1.64亿元 财务数据方面，据中电海康集团有限公司2025年审计报告，驰拓科技去年实现 营收2.06亿元，同比增长120.78% 。同期，该公司净亏",
+     "source": "东方财富股票",
+     "zh": "存储芯片“小巨人”驰拓科技获超10亿C轮融资 中国移动链长基金、中国船舶集团投了"
+    },
+    {
+     "title": "民主党拿下美国得州全州职位后，富裕得州人将目光转向佛罗里达豪宅市场",
+     "link": "https://finance.eastmoney.com/news/1351,202612263964693998.html",
+     "pubDate": "Sat, 26 Dec 2026 00:46:20 +0800",
+     "summary": "据 豪华 房地产 行业高管透露，在民主党于长期由共和党主导的得克萨斯州取得一系列出人意料的选举胜利后，富裕的得州人正把目光转向南佛罗里达，寻求置业“逃离”。 （文章来源：华尔街见闻）",
+     "source": "东方财富股票",
+     "zh": "民主党拿下美国得州全州职位后，富裕得州人将目光转向佛罗里达豪宅市场"
     },
     {
      "title": "证监会官网公布关于赛特威尔电子股份有限公司首次公开发行股票并上市辅导备案报告",
-     "link": "https://stock.eastmoney.com/news/1448,202612263964693326.html",
+     "link": "https://stock.eastmoney.com/news/1448,202612263964693711.html",
      "pubDate": "Sat, 26 Dec 2026 00:30:36 +0800",
      "summary": "证监会官网公布关于赛特威尔 电子 股份有限公司首次公开发行股票并上市辅导备案报告，辅导相关信息显示 广发证券 担任辅导机构，辅导协议签署时间2026年12月。 （文章来源：财联社）",
      "source": "东方财富股票",
@@ -2200,78 +2256,6 @@ window.INDUSTRY_DATA = {
      "summary": "东吴证券 给予 Anthropic “新增”评级。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
      "zh": "东吴证券给予Anthropic“新增”评级"
-    },
-    {
-     "title": "也门胡塞武装：在过去24小时内，沙特阿拉伯空军进行了135次空袭和导弹攻",
-     "link": "https://finance.eastmoney.com/news/1351,202612263964693231.html",
-     "pubDate": "Sat, 26 Dec 2026 00:28:54 +0800",
-     "summary": "也门胡塞武装：在过去24小时内，沙特阿拉伯空军进行了135次空袭和导弹攻击，目标是首都萨那等地的民用设施。自从对我国的升级行动开始以来，沙特-美国联军的空袭和导弹攻击总计已达到9297次。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "也门胡塞武装：在过去24小时内，沙特阿拉伯空军进行了135次空袭和导弹攻"
-    },
-    {
-     "title": "科威特敦促伊拉克政府采取必要措施，制止武装组织的此类袭击",
-     "link": "https://finance.eastmoney.com/news/1351,202612263964693463.html",
-     "pubDate": "Sat, 26 Dec 2026 00:27:37 +0800",
-     "summary": "科威特敦促伊拉克政府采取必要措施，制止武装组织的此类袭击，确保伊拉克领土不被用作针对科威特的“敌对行动”的发射台。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "科威特敦促伊拉克政府采取必要措施，制止武装组织的此类袭击"
-    },
-    {
-     "title": "Brookstone Intermediate Bond ETF declares $0.1514 dividend",
-     "link": "https://seekingalpha.com/news/4686718-brookstone-intermediate-bond-etf-declares-0_1514-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 11:26:15 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Brookstone Intermediate Bond ETF 宣布股息 0.1514 美元"
-    },
-    {
-     "title": "Brookstone Dividend Stock ETF declares $0.0809 dividend",
-     "link": "https://seekingalpha.com/news/4686717-brookstone-dividend-stock-etf-declares-0_0809-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 11:25:58 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Brookstone Dividend Stock ETF 宣布股息 0.0809 美元"
-    },
-    {
-     "title": "Brookstone Opportunities ETF declares $0.1143 dividend",
-     "link": "https://seekingalpha.com/news/4686716-brookstone-opportunities-etf-declares-0_1143-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 11:25:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Brookstone Opportunities ETF 宣布股息 0.1143 美元"
-    },
-    {
-     "title": "Brookstone Ultra-Short Bond ETF declares $0.1183 dividend",
-     "link": "https://seekingalpha.com/news/4686715-brookstone-ultra-short-bond-etf-declares-0_1183-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 11:25:27 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Brookstone 超短期债券 ETF 宣布股息 0.1183 美元"
-    },
-    {
-     "title": "Brookstone Value Stock ETF declares $0.042 dividend",
-     "link": "https://seekingalpha.com/news/4686714-brookstone-value-stock-etf-declares-0_042-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 11:25:11 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Brookstone 价值股票 ETF 宣布派息 0.042 美元"
-    },
-    {
-     "title": "科威特外交部：周四针对科威特的无人机袭击是从伊拉克领土发起的",
-     "link": "https://finance.eastmoney.com/news/1351,202612263964692911.html",
-     "pubDate": "Sat, 26 Dec 2026 00:24:35 +0800",
-     "summary": "科威特外交部：周四针对科威特的 无人机 袭击是从伊拉克领土发起的。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "科威特外交部：周四针对科威特的无人机袭击是从伊拉克领土发起的"
-    },
-    {
-     "title": "加拿大外长阿南德：加拿大坚定支持芬兰，此前芬兰拦截了极有可能是俄罗斯巡航导弹、进入芬兰领空的飞行物",
-     "link": "https://finance.eastmoney.com/news/1351,202612263964692869.html",
-     "pubDate": "Sat, 26 Dec 2026 00:24:35 +0800",
-     "summary": "加拿大外长阿南德：加拿大坚定支持芬兰，此前芬兰拦截了极有可能是俄罗斯巡航导弹、进入芬兰领空的飞行物。我们谴责俄罗斯这一鲁莽且挑衅性的行动，并随时准备捍卫北约领土的每一寸土地。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "加拿大外长阿南德：加拿大坚定支持芬兰，此前芬兰拦截了极有可能是俄罗斯巡航导弹、进入芬兰领空的飞行物"
     },
     {
      "title": "黄金势创13年来最差年度表现，华尔街押注明年反弹，多家大行看至5000美元",
@@ -2416,6 +2400,14 @@ window.INDUSTRY_DATA = {
      "summary": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.",
      "source": "MarketWatch",
      "zh": "约翰尼·德普的房产组合：从洛杉矶和巴哈马群岛到法国庄园"
+    },
+    {
+     "title": "There’s a reason we return to old films at Christmas",
+     "link": "https://www.ft.com/content/b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5",
+     "pubDate": "Fri, 25 Dec 2026 05:00:18 GMT",
+     "summary": "This is the season for temporarily liberating ourselves from the tyranny of the new",
+     "source": "Financial Times",
+     "zh": "我们在圣诞节重温老电影是有原因的"
     }
    ]
   },
@@ -2425,6 +2417,14 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "'The kidneys can be 100 times the normal size': What happens when tiny 'antenna' on cells malfunction",
+     "link": "https://www.livescience.com/health/the-kidneys-can-be-100-times-the-normal-size-what-happens-when-tiny-antenna-on-cells-malfunction",
+     "pubDate": "Fri, 25 Dec 2026 17:00:00 +0000",
+     "summary": "The tiny thread-like structures do key jobs in kidneys, lungs, heart valves and more — and are implicated in a growing number of disorders.",
+     "source": "Live Science",
+     "zh": "“肾脏的大小可以是正常大小的 100 倍”：当细胞上的微小“天线”发生故障时会发生什么"
+    },
     {
      "title": "This youthful amphibian never grows up!",
      "link": "https://www.livescience.com/animals/amphibians/this-youthful-amphibian-never-grows-up",
@@ -2464,14 +2464,6 @@ window.INDUSTRY_DATA = {
      "summary": "A new noodle-shape battery can be safely consumed, early animal tests suggest. Scientists hope to use the battery to power implanted medical devices.",
      "source": "Live Science",
      "zh": "科学家发明了可以吃的电池，形状像面条"
-    },
-    {
-     "title": "9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to interior decorating with animal skulls",
-     "link": "https://www.livescience.com/archaeology/neanderthals/9-biggest-neanderthal-findings-of-2026-from-an-ancient-stabbing-victim-to-interior-decorating-with-animal-skulls",
-     "pubDate": "Thu, 24 Dec 2026 16:00:00 +0000",
-     "summary": "Findings about our extinct relatives, the Neanderthals, continue to surprise us, especially those from 2026.",
-     "source": "Live Science",
-     "zh": "2026 年尼安德特人的 9 项最大发现，从古代刺伤受害者到动物头骨室内装饰"
     },
     {
      "title": "Pancreatic cancer research leapt forward in 2026",

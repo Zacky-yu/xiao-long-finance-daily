@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/26 03:49:52",
+ "generated_at": "2026/12/26 04:09:57",
  "recent_days": 7,
  "industries": [
   {
@@ -103,7 +103,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 00:00:00 -0500",
      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, ",
      "source": "arXiv cs.AI",
-     "zh": "叙事供应链：跨法学硕士培训、提炼和部署交接的行为安全证据范围"
+     "zh": "叙事供应链：在法学硕士培训、提炼和部署交接中界定行为安全证据"
     },
     {
      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
@@ -794,6 +794,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
+     "link": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
+     "pubDate": "Fri, 25 Dec 2026 14:00:00 -0600",
+     "summary": "Nigeria is steadily expanding its oil and gas production while also pursuing long-term ambitions to develop its renewable energy capacity to support a green transition. The government hopes to add value to drilling operations by developing the country’s refining capacity. Meanwhile, the development ",
+     "source": "OilPrice",
+     "zh": "尼日利亚能否成为石油强国和清洁能源领导者？"
+    },
+    {
      "title": "Agrivoltaic system increases grape production at Spanish vineyard",
      "link": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard/",
      "pubDate": "Fri, 25 Dec 2026 08:30:00 +0000",
@@ -832,14 +840,6 @@ window.INDUSTRY_DATA = {
      "summary": "A new report from the Sabine Center at Columbia University underscores crucial gaps in \"orphan well\" regulation across the US. The post Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells appeared first on CleanTechnica .",
      "source": "CleanTechnica",
      "zh": "先付款，后钻井：350 万口孤井的经验教训"
-    },
-    {
-     "title": "These Zombie Energy Projects Are Rising From the Dead",
-     "link": "https://oilprice.com/Energy/Energy-General/These-Zombie-Energy-Projects-Are-Rising-From-the-Dead.html",
-     "pubDate": "Thu, 24 Dec 2026 12:00:00 -0600",
-     "summary": "Over the course of the global clean energy transition, we’ve been promised many silver-bullet solutions that were supposed to save the world and the climate, from nuclear fusion to algal biofuels to green hydrogen. As of today, none of those panaceas have materialized. Some are still in the pipeline",
-     "source": "OilPrice",
-     "zh": "这些僵尸能源项目正在起死回生"
     },
     {
      "title": "Fatal Crash Between Tesla Model 3 And Tractor Trailer Results In Wrongful Death Lawsuit",
@@ -1135,7 +1135,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 23 Dec 2026 07:42:00 -0500",
      "summary": "The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and Incyte reported mixed outcomes in two skin disease trials.",
      "source": "BioPharma Dive",
-     "zh": "安全争论掩盖了库里南数据； FDA 开始审查默克、Moderna 疫苗"
+     "zh": "安全争论掩盖了库里南数据； FDA 开始审查默克公司和 Moderna 疫苗"
     },
     {
      "title": "AstraZeneca axes bispecific cancer drug in research setback",
@@ -1247,7 +1247,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 15:53:27 +0000",
      "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
      "source": "Space.com",
-     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外地过圣诞节，但从未离开过地球”（视频）"
+     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外面度过圣诞节，但从未离开过地球”（视频）"
     },
     {
      "title": "Top 5 of 2026: Lunar",
@@ -1263,7 +1263,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
      "summary": "The James Webb Space Telescope launched five years ago on Christmas Day 2021; since then, it has given scientists some incredible gifts, some of which were complete surprises.",
      "source": "Space.com",
-     "zh": "詹姆斯·韦伯太空望远镜诞生 5 周年！看看 NASA 旗舰太空望远镜送给天文学家的 5 件宇宙礼物"
+     "zh": "詹姆斯·韦伯太空望远镜成立 5 周年！看看 NASA 旗舰太空望远镜送给天文学家的 5 件宇宙礼物"
     },
     {
      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
@@ -1335,7 +1335,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
      "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "人类现在拥有第一枚完全可回收火箭"
+     "zh": "人类现在拥有了第一个完全可回收的火箭"
     },
     {
      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
@@ -1490,14 +1490,6 @@ window.INDUSTRY_DATA = {
      "zh": "谷歌发现一年前的 Anacron 后门影响 Debian、Ubuntu、Kali Linux"
     },
     {
-     "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-     "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-     "pubDate": "Fri, 25 Dec 2026 12:33:46 +0000",
-     "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
-     "source": "SecurityWeek",
-     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 缺陷"
-    },
-    {
      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
      "pubDate": "Fri, 25 Dec 2026 15:31:01 +0530",
@@ -1562,30 +1554,6 @@ window.INDUSTRY_DATA = {
      "zh": "PaperCut NG、MF 服务器成为人工智能辅助零日攻击的目标"
     },
     {
-     "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-     "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-     "pubDate": "Thu, 24 Dec 2026 12:34:14 +0000",
-     "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
-     "source": "SecurityWeek",
-     "zh": "CISA 下令紧急修复两个量子 CatDV 零日漏洞"
-    },
-    {
-     "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-     "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-     "pubDate": "Thu, 24 Dec 2026 12:25:47 +0000",
-     "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
-     "source": "SecurityWeek",
-     "zh": "攻击中利用的三个可移动类型漏洞"
-    },
-    {
-     "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-     "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-     "pubDate": "Thu, 24 Dec 2026 12:19:04 +0000",
-     "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
-     "source": "SecurityWeek",
-     "zh": "ScyllaDB Cloud 漏洞暴露了客户数据和源代码"
-    },
-    {
      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
      "pubDate": "Thu, 24 Dec 2026 05:50:25 -0500",
@@ -1600,22 +1568,6 @@ window.INDUSTRY_DATA = {
      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
      "source": "BleepingComputer",
      "zh": "MongoDB 警告存在导致管理员密码重置的严重缺陷"
-    },
-    {
-     "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-     "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-     "pubDate": "Thu, 24 Dec 2026 08:59:53 +0000",
-     "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
-     "source": "SecurityWeek",
-     "zh": "Palo Alto Networks 将以 5 亿美元收购 Terra Security"
-    },
-    {
-     "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-     "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-     "pubDate": "Thu, 24 Dec 2026 06:29:15 +0000",
-     "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
-     "source": "SecurityWeek",
-     "zh": "开源项目修复了 Anthropic 的 AI 扫描仪报告的 21,000 个问题"
     },
     {
      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
@@ -1666,6 +1618,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Jev 1.16 Released",
+     "link": "https://typesafe.ai/blog/jev-1-16",
+     "pubDate": "Fri, 25 Dec 2026 19:15:02 +0000",
+     "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 24 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Jev 1.16 发布"
+    },
+    {
      "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
      "link": "https://www.techmeme.com/261225/p12#a261225p12",
      "pubDate": "Fri, 25 Dec 2026 14:10:01 -0500",
@@ -1677,7 +1637,7 @@ window.INDUSTRY_DATA = {
      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
      "pubDate": "Fri, 25 Dec 2026 18:32:19 +0000",
-     "summary": "Article URL: https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/ Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 13 # Comments: 0",
+     "summary": "Article URL: https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/ Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 18 # Comments: 0",
      "source": "Hacker News",
      "zh": "宇航员进行平安夜太空行走以修复国际空间站"
     },
@@ -1685,7 +1645,7 @@ window.INDUSTRY_DATA = {
      "title": "Challenging projects every programmer should try (2019)",
      "link": "https://austinhenley.com/blog/challengingprojects.html",
      "pubDate": "Fri, 25 Dec 2026 18:26:27 +0000",
-     "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 35 # Comments: 7",
+     "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 41 # Comments: 11",
      "source": "Hacker News",
      "zh": "每个程序员都应该尝试的具有挑战性的项目 (2019)"
     },
@@ -1693,7 +1653,7 @@ window.INDUSTRY_DATA = {
      "title": "LiveWhere: What is it like to live there?",
      "link": "https://livewhere.ilias.in/",
      "pubDate": "Fri, 25 Dec 2026 18:06:58 +0000",
-     "summary": "Article URL: https://livewhere.ilias.in/ Comments URL: https://news.ycombinator.com/item?id=51052117 Points: 7 # Comments: 3",
+     "summary": "Article URL: https://livewhere.ilias.in/ Comments URL: https://news.ycombinator.com/item?id=51052117 Points: 9 # Comments: 4",
      "source": "Hacker News",
      "zh": "LiveWhere：住在那里感觉如何？"
     },
@@ -1701,7 +1661,7 @@ window.INDUSTRY_DATA = {
      "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
      "link": "https://freenet.org/about/news/freenet-1-0/",
      "pubDate": "Fri, 25 Dec 2026 18:01:56 +0000",
-     "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 149 # Comments: 30",
+     "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 189 # Comments: 45",
      "source": "Hacker News",
      "zh": "Freenet 1.0：Freenet 是万维网的去中心化替代品"
     },
@@ -1709,17 +1669,9 @@ window.INDUSTRY_DATA = {
      "title": "What Makes a Quantum Programming Language?",
      "link": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
      "pubDate": "Fri, 25 Dec 2026 17:59:16 +0000",
-     "summary": "Article URL: https://abhamra.com/blog/what-makes-a-quantum-pl/ Comments URL: https://news.ycombinator.com/item?id=51052017 Points: 14 # Comments: 2",
+     "summary": "Article URL: https://abhamra.com/blog/what-makes-a-quantum-pl/ Comments URL: https://news.ycombinator.com/item?id=51052017 Points: 16 # Comments: 2",
      "source": "Hacker News",
      "zh": "是什么造就了量子编程语言？"
-    },
-    {
-     "title": "Is Your API Latin or Mandarin?",
-     "link": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
-     "pubDate": "Fri, 25 Dec 2026 17:56:10 +0000",
-     "summary": "Article URL: https://truelathe.com/blog/is-your-API-Latin-or-Mandarin Comments URL: https://news.ycombinator.com/item?id=51051982 Points: 39 # Comments: 6",
-     "source": "Hacker News",
-     "zh": "您的 API 是拉丁语还是普通话？"
     },
     {
      "title": "China&apos;s humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
@@ -1727,7 +1679,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 12:25:01 -0500",
      "summary": "Financial Times : China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years &nbsp; &mdash;&nbsp; China's rapidly growing ranks of humanoid robots began 2026 on a high, boxing and backflipping their way i",
      "source": "Techmeme",
-     "zh": "中国仿人机器人产业预计2026年机器人出货量将超过5万台，但已出现泡沫迹象；过去两年近30家公司倒闭（金融时报）"
+     "zh": "中国仿人机器人产业预计2026年出货量将超过5万台，但已出现泡沫迹象；过去两年近30家公司倒闭（金融时报）"
     },
     {
      "title": "上海最大的贸易伙伴，换人了",
@@ -2162,6 +2114,46 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "中星微技术科创板IPO获受理，拟募资38.5亿元投向分布式AI、XPU芯片架构等",
+     "link": "https://wallstreetcn.com/articles/3788951",
+     "pubDate": "Sat, 26 Dec 2026 04:08:42 +0800",
+     "summary": "中星微技术股份有限公司（以下简称“中星微”）科创板IPO首发申请正式获得上交所受理，标志着这家源自“星光中国芯工程”的感知AI企业迈出登陆A股市场的关键一步。 12月25日，据上交所官网披露，中星微首次公开发行股票并在科创板上市的审核状态变更为“已受理”，本次发行的保荐机构为中国银河证券，公司拟募集资金38.5亿元。 此次募资将重点投向新一代分布式AI产品研发与协同创新项目、面向AGI(通用人工智能)的智能算法、多核异构XPU芯片架构与可信数字感知技术研发以及补充流动资金。其中，前两项核心研发项目将获得资金倾斜，为公司拓展智算等新兴场景提供资源支撑。 作为具备深厚技术积淀与国资背景的芯片企业，",
+     "source": "华尔街见闻",
+     "zh": "中星微技术科创板IPO获受理，拟募资38.5亿元投向分布式AI、XPU芯片架构等"
+    },
+    {
+     "title": "加纳发生三车相撞事故致10死约50伤",
+     "link": "https://finance.eastmoney.com/news/1351,202612263964705567.html",
+     "pubDate": "Sat, 26 Dec 2026 03:52:32 +0800",
+     "summary": "据加纳媒体25日报道，加纳中部博诺东省当日发生一起三车相撞事故，造成至少10人死亡、约50人受伤。 一名地方官员证实，一辆客运巴士从加纳第二大城市库马西驶往上东省，途中与一辆迎面驶来的货车和一辆同向行驶的长型卡车相撞。该官员说，伤者已被送往 医院 接受救治。 据目击者称，三车相撞或因长型卡车司机危险超车引发。加纳警方和消防部门人员已赶赴现场，救援被困乘客并对事故原因展开调查。 因违规驾驶和路况车况不佳等原因，加纳交通事故频发。12月16日，加纳东部省一辆载有至少36人的卡车据信因刹车失灵而坠入山谷，造成至少18人死亡、10人受伤。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "加纳发生三车相撞事故致10死约50伤"
+    },
+    {
+     "title": "与中国车企拓展海外合作版图 雷诺“更新”全球化布局棋局",
+     "link": "https://finance.eastmoney.com/news/11262,202612263964705180.html",
+     "pubDate": "Sat, 26 Dec 2026 03:43:25 +0800",
+     "summary": "中经记者尹丽梅张硕北京报道 跨国 汽车 集团与中国车企的合作正从技术研发、整车制造延伸至海外销售渠道。近期，法国 汽车 制造商 雷诺集团与 吉利汽车 集团宣布签署战略合作协议 ，进一步拓展双方在巴西、韩国及阿根廷市场的商业合作。 根据协议，雷诺阿根廷公司将成为吉利品牌 新能源 汽车 在阿根廷的官方授权分销商，雷诺韩国公司将成为吉利品牌在韩国的官方授权分销商，雷诺吉利巴西公司则将成为领克及极氪品牌在巴西的官方授权分销商。上述战略合作尚须获得相关反垄断审批。 浅觉深知咨询创始人、罗兰贝格咨询前项目经理陆盛赟在接受《中国经营报》记者采访时谈道，此次合作是雷诺与吉利在既有技术合作基础上向销售端的进一步",
+     "source": "东方财富股票",
+     "zh": "与中国车企拓展海外合作版图 雷诺“更新”全球化布局棋局"
+    },
+    {
+     "title": "合资车企智电转型“反攻”渐成声势",
+     "link": "https://stock.eastmoney.com/news/11219,202612263964705289.html",
+     "pubDate": "Sat, 26 Dec 2026 03:40:03 +0800",
+     "summary": "过去几年，自主品牌车企凭借快速的产品迭代、灵活的定价策略及对消费需求的敏锐把握，在中 国新能源 汽车 市场建立起竞争优势。中国 汽车 市场格局随之重构，自主品牌市场份额持续攀升，合资品牌市场份额则不断收缩。不过，今年以来，随着多款 新能源 车型陆续放量，合资车企酝酿已久的“反攻”渐成声势。 最近两三个月内，一汽-大众接连推出两款主要由中国本土团队主导开发的纯电动车型ID. AURA T6和ID. AURA L5，将“智电2.0”阶段的产品布局从SUV延伸至轿车市场。其中，率先上市的ID. AURA T6在10月、11月连续两个月零售量突破万辆，并在10月登顶当月 新能源 中型SUV零售销量榜首",
+     "source": "东方财富股票",
+     "zh": "合资车企智电转型“反攻”渐成声势"
+    },
+    {
+     "title": "自主豪华品牌份额超50% 车企高端化转型迈入“深水区”",
+     "link": "https://finance.eastmoney.com/news/11219,202612263964705078.html",
+     "pubDate": "Sat, 26 Dec 2026 03:37:09 +0800",
+     "summary": "中经记者方超石英婧上海报道 随着车市由增量竞争转向存量竞争，车企对高端化赛道的关注度持续提升。 中国 汽车 流通协会 乘用车 市场信息联席分会（以下简称“乘联分会”）数据显示，11月份，全国 乘用车 市场零售171.7万辆，同比下降22.9%，环比增长4.2%；1—11月 乘用车 累计零售1670.0万辆，同比下降22.4%。 《中国经营报》记者注意到，在车市大盘增长承压的情形下，不少车企进一步押注高端市场，近期以来， 蔚来 、极氪、岚图、腾势等品牌或推出彰显高端科技属性的新款产品，或持续拓展海外市场，以岚图为例，其旗下的岚图梦想家9右舵版在中国香港上市，定价超百万港元。 持续加码的另一边，国",
+     "source": "东方财富股票",
+     "zh": "自主豪华品牌份额超50% 车企高端化转型迈入“深水区”"
+    },
+    {
      "title": "跨过千万辆门槛 中国汽车出海的市场新机遇与合规考验",
      "link": "https://finance.eastmoney.com/news/11219,202612263964704414.html",
      "pubDate": "Sat, 26 Dec 2026 03:34:13 +0800",
@@ -2176,38 +2168,6 @@ window.INDUSTRY_DATA = {
      "summary": "海关总署数据显示，今年前11个月，我国货物贸易进出口总值49.8万亿元，同比增长20.8%。其中 苏州累计进出口4.01万亿元 ，同比增长57.5%， 增速远超全国平均水平，接连跨过3万亿元、4万亿元两个台阶。 苏州海关数据进一步显示，前11个月全市高新技术产品进出口2.74万亿元，增长103.3%，其中 电子 技术产品进出口增长1.7倍。拉动这轮跃升的核心力量，正是 人工智能 。 算力热潮下 AI硬件产业链集体爆发 苏州的爆发并非一蹴而就。2017年，苏州工业园区发布《 人工智能 发展行动计划》；2021年，苏州获批建设国家新一代 人工智能 创新发展试验区。绸缪多年，在2026年全球AI基础",
      "source": "东方财富股票",
      "zh": "苏州累计进出口超4万亿元 AI成核心拉动力"
-    },
-    {
-     "title": "奔驰140年，S级如何超越自己？",
-     "link": "https://finance.eastmoney.com/news/11262,202612263964704573.html",
-     "pubDate": "Sat, 26 Dec 2026 03:31:12 +0800",
-     "summary": "杭州的12月，西湖收起了最后的秋色。 12月18日，新一代梅赛德斯-奔驰S级轿车正式上市。上市前夕，一支由奔驰经典车及新车组成的跨时代车队驶过杭州城市地标：1886年诞生的奔驰一号走在最前——三个轮子、一台单缸发动机，跑不过今天任何一个快步的行人；20世纪30年代的SL鸥翼门像一只准备起飞的鸟；全球首款搭载ABS的五代S级W116紧随其后；十一代S级轿车鱼贯而出。 140年的 汽车 工业史，就这样被折叠成一条路。 如果用一句话概括这条路，或许只有一个词：“拥抱”。1886年， 汽车 拥抱速度；1951年，S级拥抱舒适；1978年，W116拥抱安全。而当时间来到2026年岁末，新一代梅赛德斯-奔",
-     "source": "东方财富股票",
-     "zh": "奔驰140年，S级如何超越自己？"
-    },
-    {
-     "title": "手持智能相机进入分化期 云台相机均价Q3同比暴增Q4或低于预期",
-     "link": "https://finance.eastmoney.com/news/11134,202612263964704615.html",
-     "pubDate": "Sat, 26 Dec 2026 03:19:03 +0800",
-     "summary": "12月22日，国际数据公司（IDC）发布的《2026年第三季度全球手持智能相机市场跟踪报告》显示，2026年前三季度，全球手持智能相机市场出货量达到 1676万台 。其中，第三季度全球市场出货量接近 673万台 ，同比增长55%，销售额超过210亿元，同比增长71%。 IDC将手持智能相机定义为具备计算处理能力、搭载 电子 或光学等防抖功能、分辨率达到2K及以上且可手持使用的消费级便携影像设备，主要包括运动相机、全景相机和云台相机三大品类。 从细分市场来看， 云台相机成为本轮增长的主要 驱动力 。2026年第三季度，全球云台相机出货量超过360万台，同比增长超过150%，成为手持智能相机市场中",
-     "source": "东方财富股票",
-     "zh": "手持智能相机进入分化期 云台相机均价Q3同比暴增Q4或低于预期"
-    },
-    {
-     "title": "巴菲特花13亿美元买的可口可乐股票 今年分红近8.5亿美元",
-     "link": "https://stock.eastmoney.com/news/11228,202612263964704286.html",
-     "pubDate": "Sat, 26 Dec 2026 03:18:53 +0800",
-     "summary": "12月15日，伯克希尔·哈撒韦收到 可口可乐 派发的2.12亿美元现金股息。仅这一季，伯克希尔拿到的钱就接近1994年全年的三倍。 这是 可口可乐 今年最后一次派息。据报道，伯克希尔今年从 可口可乐 获得的现金股息合计 8.48亿美元 ，平均每天约232万美元。 当年，沃伦·巴菲特执掌的伯克希尔买下这批股票，总共花了约 13亿美元 。 从一年7500万美元到一季2.12亿美元 1988年，伯克希尔大举买入可口可乐股票。巴菲特在当年的致股东信中写道，对于那些业务出色、管理层优秀的企业，“我们最喜欢的持有期限是永远”。 巴菲特在2022年致股东信中回顾道，伯克希尔用了七年时间，到1994年8月才完",
-     "source": "东方财富股票",
-     "zh": "巴菲特花13亿美元买的可口可乐股票 今年分红近8.5亿美元"
-    },
-    {
-     "title": "微信最新公告：严打这类行为",
-     "link": "https://finance.eastmoney.com/news/11790,202612263964704050.html",
-     "pubDate": "Sat, 26 Dec 2026 03:16:09 +0800",
-     "summary": "日前，“微信珊瑚安全”发布关于打击有偿协助违规账号解封行为的公告。 近期，结合用户投诉与平台巡查，我们发现有不法分子以“ 兼职派单、动动手指赚佣金、扫码助力拿红包 ”等话术为诱饵，在网络平台、社群等渠道发布任务，招揽普通用户接单，为陌生账号提供辅助解封验证。 经核查，这些被辅助解封的账号多属于黑灰产账号，此前即因电信网络诈骗、网络赌博、色情引流、恶意营销等违法违规活动被处置，解封后多被再次用于同类活动。 黑灰产团伙刻意隐瞒账号真实用途，借助普通用户的辅助突破平台风控，持续盘活违规账号，危害平台生态与广大用户财产安全。 辅助验证本是微信面向真实好友设置的安全机制，用于协助正常误触规则的账号完成核",
-     "source": "东方财富股票",
-     "zh": "微信最新公告：严打这类行为"
     },
     {
      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
@@ -2255,7 +2215,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 12:45:57 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Corgi 1-5 年投资级公司债券 ETF 宣布股息 0.1303 美元"
+     "zh": "Corgi 1-5 年期投资级公司债券 ETF 宣布股息 0.1303 美元"
     },
     {
      "title": "Corgi 0-5 Year High Yield Corporate Bond ETF declares $0.1857 dividend",
@@ -2378,14 +2338,6 @@ window.INDUSTRY_DATA = {
      "zh": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股"
     },
     {
-     "title": "独占全美近四成算力基建增量！杰富瑞：SpaceX将是明年北美电力板块最重要的公司",
-     "link": "https://wallstreetcn.com/articles/3788938",
-     "pubDate": "Fri, 25 Dec 2026 21:34:44 +0800",
-     "summary": "AI数据中心建设持续推高北美电力需求，电力设备供应链的订单和定价权也逐渐向头部算力建设商集中，马斯克旗下SpaceX正成为其中的关键变量。 杰富瑞12月24日发布的电力与公用事业研究报告指出， SpaceX将是2027年北美电力板块最值得关注的公司。该公司计划新增约10吉瓦算力设施负载，占全美数据中心2027年预计新增部署规模约27吉瓦的近37%，是近期规模最大的电力承购方。 杰富瑞认为，市场尚未充分认识到SpaceX在电力采购中的集中度。其采购计划能否兑现，不仅关系到GE Vernova（GEV）、Bloom Energy（BE）等电力设备商的订单，也将影响整个AI基础设施交易的市场情绪。 ",
-     "source": "华尔街见闻",
-     "zh": "独占全美近四成算力基建增量！杰富瑞：SpaceX将是明年北美电力板块最重要的公司"
-    },
-    {
      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
      "pubDate": "Fri, 25 Dec 2026 13:30:00 GMT",
@@ -2447,7 +2399,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
      "summary": "After more than a decade of delays, the $10 billion James Webb Space Telescope finally launched on Christmas Day 2021. Five years on, anxiety has given way to awe.",
      "source": "Live Science",
-     "zh": "詹姆斯·韦伯望远镜自 5 年前圣诞节发射以来教给我们的 7 件事"
+     "zh": "自 5 年前圣诞节发射以来，詹姆斯·韦伯望远镜教会了我们 7 件事"
     },
     {
      "title": "China completes first piloted test of all-electric passenger plane",
@@ -2471,7 +2423,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 10:50:00 -0500",
      "summary": "MIT neuroscientists shed new light on the features and function of the brain’s signaling stations.&nbsp;",
      "source": "MIT News",
-     "zh": "揭示突触的隐藏架构"
+     "zh": "揭示突触的隐藏结构"
     },
     {
      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",

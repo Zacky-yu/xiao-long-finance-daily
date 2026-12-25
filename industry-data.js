@@ -687,7 +687,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 18:40:01 +0000",
      "summary": "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside. more…",
      "source": "Electrek",
-     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技驾驶室 [视频]"
+     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技座舱 [视频]"
     },
     {
      "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
@@ -1239,7 +1239,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
      "summary": "The James Webb Space Telescope launched five years ago on Christmas Day 2021; since then, it has given scientists some incredible gifts, some of which were complete surprises.",
      "source": "Space.com",
-     "zh": "詹姆斯·韦伯太空望远镜成立 5 周年！看看 NASA 旗舰太空望远镜送给天文学家的 5 件宇宙礼物"
+     "zh": "詹姆斯·韦伯太空望远镜诞生 5 周年！看看 NASA 旗舰太空望远镜送给天文学家的 5 件宇宙礼物"
     },
     {
      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
@@ -2647,7 +2647,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 16:25:56 +0000",
      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
      "source": "Quanta Magazine",
-     "zh": "旗舰假说的反驳让计算机科学家感到震惊"
+     "zh": "旗舰假设的反驳让计算机科学家感到震惊"
     },
     {
      "title": "Following health tips can take up to 22 hours daily. Who has that?",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/26 03:29:54",
+ "generated_at": "2026/12/26 03:49:52",
  "recent_days": 7,
  "industries": [
   {
@@ -670,7 +670,7 @@
      "pubDate": "Thu, 24 Dec 2026 18:40:01 +0000",
      "summary": "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside. more…",
      "source": "Electrek",
-     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技驾驶室 [视频]"
+     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技座舱 [视频]"
     },
     {
      "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
@@ -1230,7 +1230,7 @@
      "pubDate": "Fri, 25 Dec 2026 16:02:17 +0000",
      "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
      "source": "Space.com",
-     "zh": "在太空的这一天！ 2004 年 12 月 25 日：卡西尼号宇宙飞船在土星部署惠更斯探测器登陆土卫六"
+     "zh": "在太空的这一天！ 2004 年 12 月 25 日：土星上的卡西尼号宇宙飞船部署惠更斯探测器登陆土卫六"
     },
     {
      "title": "Explore the Christmas night sky: From a celestial cross to a heavenly manger",
@@ -1246,7 +1246,7 @@
      "pubDate": "Fri, 25 Dec 2026 15:53:27 +0000",
      "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
      "source": "Space.com",
-     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外面度过圣诞节，但从未离开过地球”（视频）"
+     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外地过圣诞节，但从未离开过地球”（视频）"
     },
     {
      "title": "Top 5 of 2026: Lunar",
@@ -1262,7 +1262,7 @@
      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
      "summary": "The James Webb Space Telescope launched five years ago on Christmas Day 2021; since then, it has given scientists some incredible gifts, some of which were complete surprises.",
      "source": "Space.com",
-     "zh": "詹姆斯·韦伯太空望远镜成立 5 周年！看看 NASA 旗舰太空望远镜送给天文学家的 5 件宇宙礼物"
+     "zh": "詹姆斯·韦伯太空望远镜诞生 5 周年！看看 NASA 旗舰太空望远镜送给天文学家的 5 件宇宙礼物"
     },
     {
      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
@@ -1494,7 +1494,7 @@
      "pubDate": "Fri, 25 Dec 2026 12:33:46 +0000",
      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
      "source": "SecurityWeek",
-     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 漏洞"
+     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 缺陷"
     },
     {
      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -1673,10 +1673,18 @@
      "zh": "谷歌在 Linux 实用程序 Anacron 中发现了一个已有一年的后门，可以让本地攻击者获得 root 访问权限；它在预发行版 Debian 和稳定的 Ubuntu 26.10 中提供（Lawrence Abrams/BleepingComputer）"
     },
     {
+     "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+     "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+     "pubDate": "Fri, 25 Dec 2026 18:32:19 +0000",
+     "summary": "Article URL: https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/ Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 13 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "宇航员进行平安夜太空行走以修复国际空间站"
+    },
+    {
      "title": "Challenging projects every programmer should try (2019)",
      "link": "https://austinhenley.com/blog/challengingprojects.html",
      "pubDate": "Fri, 25 Dec 2026 18:26:27 +0000",
-     "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 14 # Comments: 2",
+     "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 35 # Comments: 7",
      "source": "Hacker News",
      "zh": "每个程序员都应该尝试的具有挑战性的项目 (2019)"
     },
@@ -1684,7 +1692,7 @@
      "title": "LiveWhere: What is it like to live there?",
      "link": "https://livewhere.ilias.in/",
      "pubDate": "Fri, 25 Dec 2026 18:06:58 +0000",
-     "summary": "Article URL: https://livewhere.ilias.in/ Comments URL: https://news.ycombinator.com/item?id=51052117 Points: 4 # Comments: 2",
+     "summary": "Article URL: https://livewhere.ilias.in/ Comments URL: https://news.ycombinator.com/item?id=51052117 Points: 7 # Comments: 3",
      "source": "Hacker News",
      "zh": "LiveWhere：住在那里感觉如何？"
     },
@@ -1692,7 +1700,7 @@
      "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
      "link": "https://freenet.org/about/news/freenet-1-0/",
      "pubDate": "Fri, 25 Dec 2026 18:01:56 +0000",
-     "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 61 # Comments: 6",
+     "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 149 # Comments: 30",
      "source": "Hacker News",
      "zh": "Freenet 1.0：Freenet 是万维网的去中心化替代品"
     },
@@ -1700,7 +1708,7 @@
      "title": "What Makes a Quantum Programming Language?",
      "link": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
      "pubDate": "Fri, 25 Dec 2026 17:59:16 +0000",
-     "summary": "Article URL: https://abhamra.com/blog/what-makes-a-quantum-pl/ Comments URL: https://news.ycombinator.com/item?id=51052017 Points: 11 # Comments: 1",
+     "summary": "Article URL: https://abhamra.com/blog/what-makes-a-quantum-pl/ Comments URL: https://news.ycombinator.com/item?id=51052017 Points: 14 # Comments: 2",
      "source": "Hacker News",
      "zh": "是什么造就了量子编程语言？"
     },
@@ -1708,17 +1716,9 @@
      "title": "Is Your API Latin or Mandarin?",
      "link": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
      "pubDate": "Fri, 25 Dec 2026 17:56:10 +0000",
-     "summary": "Article URL: https://truelathe.com/blog/is-your-API-Latin-or-Mandarin Comments URL: https://news.ycombinator.com/item?id=51051982 Points: 19 # Comments: 2",
+     "summary": "Article URL: https://truelathe.com/blog/is-your-API-Latin-or-Mandarin Comments URL: https://news.ycombinator.com/item?id=51051982 Points: 39 # Comments: 6",
      "source": "Hacker News",
      "zh": "您的 API 是拉丁语还是普通话？"
-    },
-    {
-     "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
-     "link": "https://github.com/italianconcerto/roguelm",
-     "pubDate": "Fri, 25 Dec 2026 17:48:18 +0000",
-     "summary": "Article URL: https://github.com/italianconcerto/roguelm Comments URL: https://news.ycombinator.com/item?id=51051890 Points: 8 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Show HN：Rogue 在不使用拒绝向量的情况下编辑开放权重语言模型"
     },
     {
      "title": "China&apos;s humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
@@ -1726,7 +1726,7 @@
      "pubDate": "Fri, 25 Dec 2026 12:25:01 -0500",
      "summary": "Financial Times : China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years &nbsp; &mdash;&nbsp; China's rapidly growing ranks of humanoid robots began 2026 on a high, boxing and backflipping their way i",
      "source": "Techmeme",
-     "zh": "中国仿人机器人产业预计2026年出货量将超过5万台，但已出现泡沫迹象；过去两年近30家公司倒闭（金融时报）"
+     "zh": "中国仿人机器人产业预计2026年机器人出货量将超过5万台，但已出现泡沫迹象；过去两年近30家公司倒闭（金融时报）"
     },
     {
      "title": "上海最大的贸易伙伴，换人了",
@@ -2102,7 +2102,7 @@
      "pubDate": "Thu, 24 Dec 2026 21:53:04 +0000",
      "summary": "The feature was spotted in a One UI 9.5 beta build and could debut with the Galaxy S27 series.",
      "source": "Android Authority",
-     "zh": "三星 Galaxy Store 很快就会使用人工智能在您下载应用程序之前告诉您应用程序的用途"
+     "zh": "三星 Galaxy Store 很快就会使用人工智能在您下载应用程序之前告诉您该应用程序的用途"
     },
     {
      "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
@@ -2161,10 +2161,42 @@
    "total": 13,
    "items": [
     {
+     "title": "跨过千万辆门槛 中国汽车出海的市场新机遇与合规考验",
+     "link": "https://finance.eastmoney.com/news/11219,202612263964704414.html",
+     "pubDate": "Sat, 26 Dec 2026 03:34:13 +0800",
+     "summary": "2026年12月初，原本做二手车生意的李华（化名）从阿塞拜疆回到国内，同时带回的还有一份3000多辆新车的出口大单。 “近两年国内二手车生意越来越卷，利润薄、不确定性大，我先后走访沙特阿拉伯、阿联酋、乌兹别克斯坦、阿塞拜疆等多个国家，经过多方比对最终锁定将阿塞拜疆作为新车出口业务的突破口。我在首都巴库出差7天，打到的 网约车 几乎都是 比亚迪 、长安和吉利，我还以为在国内呢。”李华向《中国经营报》记者感慨道。 12月10日，中国 汽车 工业协会（以下简称“中汽协”）发布的最新统计数据显示，2026年1—11月，我国 汽车 出口达1030.3万辆，同比增长62.4%， 年度累计出口量首次突破10",
+     "source": "东方财富股票",
+     "zh": "跨过千万辆门槛 中国汽车出海的市场新机遇与合规考验"
+    },
+    {
+     "title": "苏州累计进出口超4万亿元 AI成核心拉动力",
+     "link": "https://finance.eastmoney.com/news/1355,202612263964704374.html",
+     "pubDate": "Sat, 26 Dec 2026 03:32:04 +0800",
+     "summary": "海关总署数据显示，今年前11个月，我国货物贸易进出口总值49.8万亿元，同比增长20.8%。其中 苏州累计进出口4.01万亿元 ，同比增长57.5%， 增速远超全国平均水平，接连跨过3万亿元、4万亿元两个台阶。 苏州海关数据进一步显示，前11个月全市高新技术产品进出口2.74万亿元，增长103.3%，其中 电子 技术产品进出口增长1.7倍。拉动这轮跃升的核心力量，正是 人工智能 。 算力热潮下 AI硬件产业链集体爆发 苏州的爆发并非一蹴而就。2017年，苏州工业园区发布《 人工智能 发展行动计划》；2021年，苏州获批建设国家新一代 人工智能 创新发展试验区。绸缪多年，在2026年全球AI基础",
+     "source": "东方财富股票",
+     "zh": "苏州累计进出口超4万亿元 AI成核心拉动力"
+    },
+    {
+     "title": "奔驰140年，S级如何超越自己？",
+     "link": "https://finance.eastmoney.com/news/11262,202612263964704573.html",
+     "pubDate": "Sat, 26 Dec 2026 03:31:12 +0800",
+     "summary": "杭州的12月，西湖收起了最后的秋色。 12月18日，新一代梅赛德斯-奔驰S级轿车正式上市。上市前夕，一支由奔驰经典车及新车组成的跨时代车队驶过杭州城市地标：1886年诞生的奔驰一号走在最前——三个轮子、一台单缸发动机，跑不过今天任何一个快步的行人；20世纪30年代的SL鸥翼门像一只准备起飞的鸟；全球首款搭载ABS的五代S级W116紧随其后；十一代S级轿车鱼贯而出。 140年的 汽车 工业史，就这样被折叠成一条路。 如果用一句话概括这条路，或许只有一个词：“拥抱”。1886年， 汽车 拥抱速度；1951年，S级拥抱舒适；1978年，W116拥抱安全。而当时间来到2026年岁末，新一代梅赛德斯-奔",
+     "source": "东方财富股票",
+     "zh": "奔驰140年，S级如何超越自己？"
+    },
+    {
+     "title": "手持智能相机进入分化期 云台相机均价Q3同比暴增Q4或低于预期",
+     "link": "https://finance.eastmoney.com/news/11134,202612263964704615.html",
+     "pubDate": "Sat, 26 Dec 2026 03:19:03 +0800",
+     "summary": "12月22日，国际数据公司（IDC）发布的《2026年第三季度全球手持智能相机市场跟踪报告》显示，2026年前三季度，全球手持智能相机市场出货量达到 1676万台 。其中，第三季度全球市场出货量接近 673万台 ，同比增长55%，销售额超过210亿元，同比增长71%。 IDC将手持智能相机定义为具备计算处理能力、搭载 电子 或光学等防抖功能、分辨率达到2K及以上且可手持使用的消费级便携影像设备，主要包括运动相机、全景相机和云台相机三大品类。 从细分市场来看， 云台相机成为本轮增长的主要 驱动力 。2026年第三季度，全球云台相机出货量超过360万台，同比增长超过150%，成为手持智能相机市场中",
+     "source": "东方财富股票",
+     "zh": "手持智能相机进入分化期 云台相机均价Q3同比暴增Q4或低于预期"
+    },
+    {
      "title": "巴菲特花13亿美元买的可口可乐股票 今年分红近8.5亿美元",
-     "link": "https://finance.eastmoney.com/news/11228,202612263964704286.html",
+     "link": "https://stock.eastmoney.com/news/11228,202612263964704286.html",
      "pubDate": "Sat, 26 Dec 2026 03:18:53 +0800",
-     "summary": "财联社12月26日讯（编辑赵昊） 12月15日，伯克希尔·哈撒韦收到 可口可乐 派发的2.12亿美元现金股息。仅这一季，伯克希尔拿到的钱就接近1994年全年的三倍。 这是 可口可乐 今年最后一次派息。据报道，伯克希尔今年从 可口可乐 获得的现金股息合计 8.48亿美元 ，平均每天约232万美元。 当年，沃伦·巴菲特执掌的伯克希尔买下这批股票，总共花了约 13亿美元 。 从一年7500万美元到一季2.12亿美元 1988年，伯克希尔大举买入可口可乐股票。巴菲特在当年的致股东信中写道，对于那些业务出色、管理层优秀的企业，“我们最喜欢的持有期限是永远”。 巴菲特在2022年致股东信中回顾道，伯克希尔",
+     "summary": "12月15日，伯克希尔·哈撒韦收到 可口可乐 派发的2.12亿美元现金股息。仅这一季，伯克希尔拿到的钱就接近1994年全年的三倍。 这是 可口可乐 今年最后一次派息。据报道，伯克希尔今年从 可口可乐 获得的现金股息合计 8.48亿美元 ，平均每天约232万美元。 当年，沃伦·巴菲特执掌的伯克希尔买下这批股票，总共花了约 13亿美元 。 从一年7500万美元到一季2.12亿美元 1988年，伯克希尔大举买入可口可乐股票。巴菲特在当年的致股东信中写道，对于那些业务出色、管理层优秀的企业，“我们最喜欢的持有期限是永远”。 巴菲特在2022年致股东信中回顾道，伯克希尔用了七年时间，到1994年8月才完",
      "source": "东方财富股票",
      "zh": "巴菲特花13亿美元买的可口可乐股票 今年分红近8.5亿美元"
     },
@@ -2182,39 +2214,7 @@
      "pubDate": "Fri, 25 Dec 2026 19:15:00 GMT",
      "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
      "source": "MarketWatch",
-     "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
-    },
-    {
-     "title": "东阳光子公司拟签液冷大单 关联交易成最大挑战",
-     "link": "https://finance.eastmoney.com/news/11215,202612263964703812.html",
-     "pubDate": "Sat, 26 Dec 2026 03:13:27 +0800",
-     "summary": "中经记者顾梦轩李正豪广州北京报道 临近年末， 东阳光 （600673.SH）再签一笔大单。近日， 东阳光 发布了《关于全资子公司拟签署液冷业务合同暨关联交易的公告》（以下简称《签署合同公告》），《签署合同公告》表示， 东阳光 全资子公司广东东阳光液冷科技有限公司（以下简称“东阳光液冷科技”），拟分别与关联方庆阳秦淮数据科技有限公司（以下简称“庆阳秦淮数据”）、乌兰察布秦察科技有限公司（以下简称“秦察科技”）、大同斯达屹数据有限公司（以下简称“大同斯达屹”）签署液冷设备供货与安装合同，预计合同总金额不超过 4.46亿元 。 本次交易构成关联交易，不构成《上市公司重大资产重组管理办法》规定的重大资",
-     "source": "东方财富股票",
-     "zh": "东阳光子公司拟签液冷大单 关联交易成最大挑战"
-    },
-    {
-     "title": "下调固定对价+延长考核期 剑桥科技收购苏州鼎芯或存风险",
-     "link": "https://finance.eastmoney.com/news/11215,202612263964703785.html",
-     "pubDate": "Sat, 26 Dec 2026 03:10:26 +0800",
-     "summary": "中经记者顾梦轩李正豪广州北京报道 剑桥科技 （603083.SH）收购苏州鼎芯又有新进展。12月21日， 剑桥科技 发布了《关于购买股权资产事项的进展暨签署 股权转让 协议之补充协议的公告》（以下简称《 股权转让 补充协议》）。《 股权转让 补充协议》显示，交易总价款 15.2亿元 不变，固定对价由13亿元调整为 10.64亿元 ，或有对价由2.2亿元增至 4.56亿元 。同时将此次业绩考核期延长至2028年。 同日， 剑桥科技 还发布了《〈关于购买股权资产事项的问询函〉回复的公告》（以下简称《问询函回复公告》），在《问询函回复公告》中， 剑桥科技 对上交所此前问询函中的问题一一进行回复，内容",
-     "source": "东方财富股票",
-     "zh": "下调固定对价+延长考核期 剑桥科技收购苏州鼎芯或存风险"
-    },
-    {
-     "title": "AI办公这一年：真实渗透率是考验",
-     "link": "https://finance.eastmoney.com/news/11231,202612263964703531.html",
-     "pubDate": "Sat, 26 Dec 2026 03:04:14 +0800",
-     "summary": "2026年开年，AI领域最受关注的是一只“龙虾”。开源智能体OpenClaw因名字里的“claw”（螯）被昵称为“龙虾”，它第一次把“AI替我干活”从概念变成了普通用户可感知的体验。 不过数月时间，大众的注意力就从个人尝鲜转向企业战场：腾讯云WorkBuddy、字节豆包工作、阿里云千问办公相继登场，AI办公成为新的争夺焦点。 “从2026年年初的OpenClaw爆火，到年底各家模型厂商与办公软件厂商都推出通用Agent并拿到商业化客户，AI在办公场景中的角色，正由辅助者转向执行者。”IDC中国助理研究总监李昭对《中国经营报》记者表示。 据QuestMobile统计，AI效率办公赛道多端合计月活",
-     "source": "东方财富股票",
-     "zh": "AI办公这一年：真实渗透率是考验"
-    },
-    {
-     "title": "18家机构入股蓝箭航天子公司 资金沿产业链流动",
-     "link": "https://finance.eastmoney.com/news/11219,202612263964703435.html",
-     "pubDate": "Sat, 26 Dec 2026 03:01:00 +0800",
-     "summary": "中经记者陈婷赵毅深圳报道 近日，北京蓝塔光传智能科技有限公司（以下简称“蓝塔智能”）完成“天使+轮”融资工商变更登记，注册资本由1.61亿元增至约2.42亿元，同时 新增18家机构股东 。 公开信息显示，蓝塔智能成立于2025年4月，从事卫星关键载荷、关键技术、配套及相关产品的开发和研制，为蓝箭航天空间科技股份有限公司（以下简称“蓝箭航天”）控股子公司。在最新一轮融资中，蓝塔智能新增股东背后涉及 红杉中国、IDG资本、华创资本、高榕 创投 等 创投 机构 ，以及陕西金控资本、西高投等国资背景资金，当中还出现 金风科技 （002202.SZ）、 奥飞数据 （300738.SZ）等上市公司的身影。",
-     "source": "东方财富股票",
-     "zh": "18家机构入股蓝箭航天子公司 资金沿产业链流动"
+     "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我应该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
     },
     {
      "title": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -2254,7 +2254,7 @@
      "pubDate": "Fri, 25 Dec 2026 12:45:57 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Corgi 1-5 年期投资级公司债券 ETF 宣布股息 0.1303 美元"
+     "zh": "Corgi 1-5 年投资级公司债券 ETF 宣布股息 0.1303 美元"
     },
     {
      "title": "Corgi 0-5 Year High Yield Corporate Bond ETF declares $0.1857 dividend",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/26 03:09:48",
+ "generated_at": "2026/12/26 03:29:54",
  "recent_days": 7,
  "industries": [
   {
@@ -671,7 +671,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 18:40:01 +0000",
      "summary": "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside. more…",
      "source": "Electrek",
-     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技座舱 [视频]"
+     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技驾驶室 [视频]"
     },
     {
      "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
@@ -1231,7 +1231,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 16:02:17 +0000",
      "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
      "source": "Space.com",
-     "zh": "在太空的这一天！ 2004 年 12 月 25 日：土星上的卡西尼号宇宙飞船部署惠更斯探测器登陆土卫六"
+     "zh": "在太空的这一天！ 2004 年 12 月 25 日：卡西尼号宇宙飞船在土星部署惠更斯探测器登陆土卫六"
     },
     {
      "title": "Explore the Christmas night sky: From a celestial cross to a heavenly manger",
@@ -1247,7 +1247,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 15:53:27 +0000",
      "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
      "source": "Space.com",
-     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外地过圣诞节，但从未离开过地球”（视频）"
+     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外面度过圣诞节，但从未离开过地球”（视频）"
     },
     {
      "title": "Top 5 of 2026: Lunar",
@@ -1263,7 +1263,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
      "summary": "The James Webb Space Telescope launched five years ago on Christmas Day 2021; since then, it has given scientists some incredible gifts, some of which were complete surprises.",
      "source": "Space.com",
-     "zh": "詹姆斯·韦伯太空望远镜诞生 5 周年！看看 NASA 旗舰太空望远镜送给天文学家的 5 件宇宙礼物"
+     "zh": "詹姆斯·韦伯太空望远镜成立 5 周年！看看 NASA 旗舰太空望远镜送给天文学家的 5 件宇宙礼物"
     },
     {
      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
@@ -1495,7 +1495,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 12:33:46 +0000",
      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
      "source": "SecurityWeek",
-     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 缺陷"
+     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 漏洞"
     },
     {
      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -1666,34 +1666,42 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
+     "link": "https://www.techmeme.com/261225/p12#a261225p12",
+     "pubDate": "Fri, 25 Dec 2026 14:10:01 -0500",
+     "summary": "Lawrence Abrams / BleepingComputer : Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 &nbsp; &mdash;&nbsp; Google security researchers discovered a backdoor planted a year ago in Debian's An",
+     "source": "Techmeme",
+     "zh": "谷歌在 Linux 实用程序 Anacron 中发现了一个已有一年的后门，可以让本地攻击者获得 root 访问权限；它在预发行版 Debian 和稳定的 Ubuntu 26.10 中提供（Lawrence Abrams/BleepingComputer）"
+    },
+    {
      "title": "Challenging projects every programmer should try (2019)",
      "link": "https://austinhenley.com/blog/challengingprojects.html",
      "pubDate": "Fri, 25 Dec 2026 18:26:27 +0000",
-     "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 9 # Comments: 2",
+     "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 14 # Comments: 2",
      "source": "Hacker News",
      "zh": "每个程序员都应该尝试的具有挑战性的项目 (2019)"
+    },
+    {
+     "title": "LiveWhere: What is it like to live there?",
+     "link": "https://livewhere.ilias.in/",
+     "pubDate": "Fri, 25 Dec 2026 18:06:58 +0000",
+     "summary": "Article URL: https://livewhere.ilias.in/ Comments URL: https://news.ycombinator.com/item?id=51052117 Points: 4 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "LiveWhere：住在那里感觉如何？"
     },
     {
      "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
      "link": "https://freenet.org/about/news/freenet-1-0/",
      "pubDate": "Fri, 25 Dec 2026 18:01:56 +0000",
-     "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 38 # Comments: 4",
+     "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 61 # Comments: 6",
      "source": "Hacker News",
      "zh": "Freenet 1.0：Freenet 是万维网的去中心化替代品"
-    },
-    {
-     "title": "Chronos – Can you tell when a video was recorded from the hum in the room?",
-     "link": "https://www.tomdco.com/projects/chronos",
-     "pubDate": "Fri, 25 Dec 2026 18:00:57 +0000",
-     "summary": "Article URL: https://www.tomdco.com/projects/chronos Comments URL: https://news.ycombinator.com/item?id=51052040 Points: 13 # Comments: 4",
-     "source": "Hacker News",
-     "zh": "Chronos – 你能从房间里的嗡嗡声判断视频何时录制吗？"
     },
     {
      "title": "What Makes a Quantum Programming Language?",
      "link": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
      "pubDate": "Fri, 25 Dec 2026 17:59:16 +0000",
-     "summary": "Article URL: https://abhamra.com/blog/what-makes-a-quantum-pl/ Comments URL: https://news.ycombinator.com/item?id=51052017 Points: 9 # Comments: 1",
+     "summary": "Article URL: https://abhamra.com/blog/what-makes-a-quantum-pl/ Comments URL: https://news.ycombinator.com/item?id=51052017 Points: 11 # Comments: 1",
      "source": "Hacker News",
      "zh": "是什么造就了量子编程语言？"
     },
@@ -1701,7 +1709,7 @@ window.INDUSTRY_DATA = {
      "title": "Is Your API Latin or Mandarin?",
      "link": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
      "pubDate": "Fri, 25 Dec 2026 17:56:10 +0000",
-     "summary": "Article URL: https://truelathe.com/blog/is-your-API-Latin-or-Mandarin Comments URL: https://news.ycombinator.com/item?id=51051982 Points: 9 # Comments: 0",
+     "summary": "Article URL: https://truelathe.com/blog/is-your-API-Latin-or-Mandarin Comments URL: https://news.ycombinator.com/item?id=51051982 Points: 19 # Comments: 2",
      "source": "Hacker News",
      "zh": "您的 API 是拉丁语还是普通话？"
     },
@@ -1709,7 +1717,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
      "link": "https://github.com/italianconcerto/roguelm",
      "pubDate": "Fri, 25 Dec 2026 17:48:18 +0000",
-     "summary": "Article URL: https://github.com/italianconcerto/roguelm Comments URL: https://news.ycombinator.com/item?id=51051890 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://github.com/italianconcerto/roguelm Comments URL: https://news.ycombinator.com/item?id=51051890 Points: 8 # Comments: 0",
      "source": "Hacker News",
      "zh": "Show HN：Rogue 在不使用拒绝向量的情况下编辑开放权重语言模型"
     },
@@ -1719,7 +1727,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 12:25:01 -0500",
      "summary": "Financial Times : China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years &nbsp; &mdash;&nbsp; China's rapidly growing ranks of humanoid robots began 2026 on a high, boxing and backflipping their way i",
      "source": "Techmeme",
-     "zh": "中国仿人机器人产业预计2026年机器人出货量将超过5万台，但已出现泡沫迹象；过去两年近30家公司倒闭（金融时报）"
+     "zh": "中国仿人机器人产业预计2026年出货量将超过5万台，但已出现泡沫迹象；过去两年近30家公司倒闭（金融时报）"
     },
     {
      "title": "上海最大的贸易伙伴，换人了",
@@ -1896,14 +1904,6 @@ window.INDUSTRY_DATA = {
      "summary": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
      "source": "WIRED",
      "zh": "充分利用新款 OLED 触摸屏 MacBook Pro 的 4 个技巧"
-    },
-    {
-     "title": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)",
-     "link": "https://www.techmeme.com/261225/p6#a261225p6",
-     "pubDate": "Fri, 25 Dec 2026 06:50:00 -0500",
-     "summary": "Aaron Mok / Inc : AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers &nbsp; &mdash;&nbsp; Exclusive: Plaud has raised a $73 million series A. Can its hardware-first approach compete with app",
-     "source": "Techmeme",
-     "zh": "AI 录音设备制造商 Plaud 从 Vertex 和 Carbide 等投资者那里筹集了 7300 万美元的 A 轮融资，估值为 10 亿美元；它拥有 3M 用户和 8K 商业客户（Aaron Mok/Inc）"
     }
    ]
   },
@@ -1913,6 +1913,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "2026 Winners and losers: Apple",
+     "link": "https://www.gsmarena.com/2026_winners_and_losers_apple-news-75922.php",
+     "pubDate": "Fri, 25 Dec 2026 20:22:03 +0100",
+     "summary": "Apple had a rather eventful 2026, with some of its biggest changes in years. The company finally entered the foldable smartphone market with the iPhone Duo, introduced a new generation of Pro iPhones and launched its first affordable laptop in over a decade with the MacBook Neo. It was also a year o",
+     "source": "GSMArena",
+     "zh": "2026 年的赢家和输家：苹果"
+    },
     {
      "title": "Here's how much AppleCare cost in 2020 vs. 2026",
      "link": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
@@ -2042,14 +2050,6 @@ window.INDUSTRY_DATA = {
      "zh": "圣诞节刚买了 Pixel 或 Galaxy 手机？先做好这7件事"
     },
     {
-     "title": "Apple reportedly isn't expecting the iPhone Air 2 to sell very well",
-     "link": "https://www.gsmarena.com/apple_reportedly_isnt_expecting_the_iphone_air_2_to_sell_very_well-news-76054.php",
-     "pubDate": "Fri, 25 Dec 2026 10:11:02 +0100",
-     "summary": "Apple is expected to launch the iPhone Air 2 next spring alongside the standard iPhone 18, but the two phones are apparently being planned at very different scales. Tipster Fixed Focus Digital claims on Weibo that Apple's shipment plan through September 2027 calls for 45 million units of the iPhone ",
-     "source": "GSMArena",
-     "zh": "据报道，苹果预计 iPhone Air 2 的销量不会很好"
-    },
-    {
      "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
      "link": "https://sspai.com/post/121353",
      "pubDate": "Fri, 25 Dec 2026 15:00:00 +0800",
@@ -2103,7 +2103,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 21:53:04 +0000",
      "summary": "The feature was spotted in a One UI 9.5 beta build and could debut with the Galaxy S27 series.",
      "source": "Android Authority",
-     "zh": "三星 Galaxy Store 很快就会使用人工智能在您下载应用程序之前告诉您该应用程序的用途"
+     "zh": "三星 Galaxy Store 很快就会使用人工智能在您下载应用程序之前告诉您应用程序的用途"
     },
     {
      "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
@@ -2162,44 +2162,60 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "从“争规模”到“重回报”——2026公募基金行业“破局之年”",
-     "link": "https://finance.eastmoney.com/news/11246,202612263964702384.html",
-     "pubDate": "Sat, 26 Dec 2026 02:51:11 +0800",
-     "summary": "在 资产管理 规模快速扩张过程中，如何同步提升持有人的投资获得感，一直是公募基金行业的痛点所在。 2026年，这个痛点迎来破局时刻。 费率改革收官，业绩基准重塑，考核“指挥棒”转向，产品供给推陈出新。四项措施从让利于投资者、约束产品行为、重塑激励机制、承接长期资金等方面，推动公募基金行业新的发展模式逐渐成形。 行业的发力点，从“争规模”转向“重回报”。 费率改革收官投资者利益至上 2026年一开年，改革驶入“快车道”。1月1日，《公开募集证券投资基金销售费用管理规定》正式施行，费率改革第三阶段落地。 自2023年7月启动，历时约两年半，三个阶段改革走完最后一程。改革首先改变的，是行业沿用多年的",
+     "title": "巴菲特花13亿美元买的可口可乐股票 今年分红近8.5亿美元",
+     "link": "https://finance.eastmoney.com/news/11228,202612263964704286.html",
+     "pubDate": "Sat, 26 Dec 2026 03:18:53 +0800",
+     "summary": "财联社12月26日讯（编辑赵昊） 12月15日，伯克希尔·哈撒韦收到 可口可乐 派发的2.12亿美元现金股息。仅这一季，伯克希尔拿到的钱就接近1994年全年的三倍。 这是 可口可乐 今年最后一次派息。据报道，伯克希尔今年从 可口可乐 获得的现金股息合计 8.48亿美元 ，平均每天约232万美元。 当年，沃伦·巴菲特执掌的伯克希尔买下这批股票，总共花了约 13亿美元 。 从一年7500万美元到一季2.12亿美元 1988年，伯克希尔大举买入可口可乐股票。巴菲特在当年的致股东信中写道，对于那些业务出色、管理层优秀的企业，“我们最喜欢的持有期限是永远”。 巴菲特在2022年致股东信中回顾道，伯克希尔",
      "source": "东方财富股票",
-     "zh": "从“争规模”到“重回报”——2026公募基金行业“破局之年”"
+     "zh": "巴菲特花13亿美元买的可口可乐股票 今年分红近8.5亿美元"
     },
     {
-     "title": "券商出海2026：资本为帆，专业为舵",
-     "link": "https://finance.eastmoney.com/news/11215,202612263964700922.html",
-     "pubDate": "Sat, 26 Dec 2026 02:51:02 +0800",
-     "summary": "2026年，中资企业出海融资、全球资本配置中国资产的双向需求持续升温。中资券商的国际化征程，在时代浪潮下迎来新一轮蜕变。 7月中旬，早晨8点半，香港湾仔骆克道81号广发大厦， 广发证券 （香港）办公区早已忙碌起来。 中际旭创 港股IPO发行在即，作为联席保荐人、整体协调人，投行团队正在梳理全球芯片产业资本流向，并做好全流程尽职调查，淡马锡、高瓴、 摩根大通 资管等机构的基石投资意向已然敲定。 这一幕，折射出中资券商已逐步升级为贯通产业与资本的跨境 综合 服务商。历经三十余年迭代，中资券商国际化走过探索、成长、扩张、调整等数个阶段，并在2026年的增资浪潮中进入全新突破期。年内15家券商陆续披露",
+     "title": "微信最新公告：严打这类行为",
+     "link": "https://finance.eastmoney.com/news/11790,202612263964704050.html",
+     "pubDate": "Sat, 26 Dec 2026 03:16:09 +0800",
+     "summary": "日前，“微信珊瑚安全”发布关于打击有偿协助违规账号解封行为的公告。 近期，结合用户投诉与平台巡查，我们发现有不法分子以“ 兼职派单、动动手指赚佣金、扫码助力拿红包 ”等话术为诱饵，在网络平台、社群等渠道发布任务，招揽普通用户接单，为陌生账号提供辅助解封验证。 经核查，这些被辅助解封的账号多属于黑灰产账号，此前即因电信网络诈骗、网络赌博、色情引流、恶意营销等违法违规活动被处置，解封后多被再次用于同类活动。 黑灰产团伙刻意隐瞒账号真实用途，借助普通用户的辅助突破平台风控，持续盘活违规账号，危害平台生态与广大用户财产安全。 辅助验证本是微信面向真实好友设置的安全机制，用于协助正常误触规则的账号完成核",
      "source": "东方财富股票",
-     "zh": "券商出海2026：资本为帆，专业为舵"
+     "zh": "微信最新公告：严打这类行为"
     },
     {
-     "title": "2027年财政工作瞄准十个方面 扩大支出规模 对经济增长形成有力支撑",
-     "link": "https://finance.eastmoney.com/news/11383,202612263964703030.html",
-     "pubDate": "Sat, 26 Dec 2026 02:50:56 +0800",
-     "summary": "12月24日至25日，全国财政工作会议在北京召开。会议全面贯彻党的二十大和二十届历次全会以及中央经济工作会议精神，总结2026年财政工作，布置2027年重点任务。财政部党组书记、部长蓝佛安作工作报告。 会议表示，中央经济工作会议系统部署2027年经济工作，各级财政部门要切实把思想和行动统一到党中央决策部署上来，坚持稳中求进工作总基调，更好统筹国内国际两个大局，更好统筹发展和安全，把实施扩大内需战略和就业优先战略摆在更加突出位置，实施更加积极有效的财政政策，加力稳就业、稳企业、稳市场、稳预期，进一步强管理、严监督、提效益、防风险，为经济持续向新向优向好发展和社会和谐稳定提供有力保障，以优异成绩迎",
-     "source": "东方财富股票",
-     "zh": "2027年财政工作瞄准十个方面 扩大支出规模 对经济增长形成有力支撑"
+     "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+     "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+     "pubDate": "Fri, 25 Dec 2026 19:15:00 GMT",
+     "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+     "source": "MarketWatch",
+     "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
     },
     {
-     "title": "A股高股息红利股持续活跃 机构：春季行情有望成为全年重要布局窗口",
-     "link": "https://finance.eastmoney.com/news/11215,202612263964701536.html",
-     "pubDate": "Sat, 26 Dec 2026 02:50:44 +0800",
-     "summary": "12月25日，A股市场延续调整态势。截至收盘， 上证指数报3557.74点，跌0.73% ；深证成指报10310.05点，跌1.60%；创业板指报2189.33点，跌2.18%；科创综指报1418.59点，跌2.81%。沪深北三市全天合计成交12350亿元。 从盘面上看： 高股息 红利股 延续强势表现 ， 中信银行 、 招商港口 、 青岛港 股价均创新高；人形 机器人 、AI短剧两大热门题材集体下挫， 大业股份 、 福莱新材 等多只个股跌停。 红利资产近期持续走强。昨日，大金融板块整体上行， 银行 、券商、保险均有所表现， 中银证券 盘中一度触及涨停。 据 中金公司 研报梳理，红利资产大致分为",
+     "title": "东阳光子公司拟签液冷大单 关联交易成最大挑战",
+     "link": "https://finance.eastmoney.com/news/11215,202612263964703812.html",
+     "pubDate": "Sat, 26 Dec 2026 03:13:27 +0800",
+     "summary": "中经记者顾梦轩李正豪广州北京报道 临近年末， 东阳光 （600673.SH）再签一笔大单。近日， 东阳光 发布了《关于全资子公司拟签署液冷业务合同暨关联交易的公告》（以下简称《签署合同公告》），《签署合同公告》表示， 东阳光 全资子公司广东东阳光液冷科技有限公司（以下简称“东阳光液冷科技”），拟分别与关联方庆阳秦淮数据科技有限公司（以下简称“庆阳秦淮数据”）、乌兰察布秦察科技有限公司（以下简称“秦察科技”）、大同斯达屹数据有限公司（以下简称“大同斯达屹”）签署液冷设备供货与安装合同，预计合同总金额不超过 4.46亿元 。 本次交易构成关联交易，不构成《上市公司重大资产重组管理办法》规定的重大资",
      "source": "东方财富股票",
-     "zh": "A股高股息红利股持续活跃 机构：春季行情有望成为全年重要布局窗口"
+     "zh": "东阳光子公司拟签液冷大单 关联交易成最大挑战"
     },
     {
-     "title": "消费主题基金逆势反弹 谁在买入消费股",
-     "link": "https://stock.eastmoney.com/news/11215,202612263964702668.html",
-     "pubDate": "Sat, 26 Dec 2026 02:50:38 +0800",
-     "summary": "过去几个月，消费板块悄然修复，相关主题基金净值近期也迎来回升。消费主题基金具体表现如何？哪些资金正在布局消费板块？备受市场关注。 根据Choice资讯，进入四季度以来，截至12月24日，有 9只消费主题基金净值涨幅超过10% ，其中，汇丰晋信消费 红利股 票基金净值涨幅接近15%。 根据基金定期报告，截至三季度末，前十大重仓股主要是 白酒 、家电、 乳业 、服装等 行业龙头 公司股票。过去几个月来，这些公司的股价震荡上行。 消费板块回暖，消费主题基金也在加快成立。四季度以来，截至12月25日， 共成立了7只消费主题基金 ，其中 4只于12月成立。 从这些新成立的消费主题基金类型来看，主动权益类",
+     "title": "下调固定对价+延长考核期 剑桥科技收购苏州鼎芯或存风险",
+     "link": "https://finance.eastmoney.com/news/11215,202612263964703785.html",
+     "pubDate": "Sat, 26 Dec 2026 03:10:26 +0800",
+     "summary": "中经记者顾梦轩李正豪广州北京报道 剑桥科技 （603083.SH）收购苏州鼎芯又有新进展。12月21日， 剑桥科技 发布了《关于购买股权资产事项的进展暨签署 股权转让 协议之补充协议的公告》（以下简称《 股权转让 补充协议》）。《 股权转让 补充协议》显示，交易总价款 15.2亿元 不变，固定对价由13亿元调整为 10.64亿元 ，或有对价由2.2亿元增至 4.56亿元 。同时将此次业绩考核期延长至2028年。 同日， 剑桥科技 还发布了《〈关于购买股权资产事项的问询函〉回复的公告》（以下简称《问询函回复公告》），在《问询函回复公告》中， 剑桥科技 对上交所此前问询函中的问题一一进行回复，内容",
      "source": "东方财富股票",
-     "zh": "消费主题基金逆势反弹 谁在买入消费股"
+     "zh": "下调固定对价+延长考核期 剑桥科技收购苏州鼎芯或存风险"
+    },
+    {
+     "title": "AI办公这一年：真实渗透率是考验",
+     "link": "https://finance.eastmoney.com/news/11231,202612263964703531.html",
+     "pubDate": "Sat, 26 Dec 2026 03:04:14 +0800",
+     "summary": "2026年开年，AI领域最受关注的是一只“龙虾”。开源智能体OpenClaw因名字里的“claw”（螯）被昵称为“龙虾”，它第一次把“AI替我干活”从概念变成了普通用户可感知的体验。 不过数月时间，大众的注意力就从个人尝鲜转向企业战场：腾讯云WorkBuddy、字节豆包工作、阿里云千问办公相继登场，AI办公成为新的争夺焦点。 “从2026年年初的OpenClaw爆火，到年底各家模型厂商与办公软件厂商都推出通用Agent并拿到商业化客户，AI在办公场景中的角色，正由辅助者转向执行者。”IDC中国助理研究总监李昭对《中国经营报》记者表示。 据QuestMobile统计，AI效率办公赛道多端合计月活",
+     "source": "东方财富股票",
+     "zh": "AI办公这一年：真实渗透率是考验"
+    },
+    {
+     "title": "18家机构入股蓝箭航天子公司 资金沿产业链流动",
+     "link": "https://finance.eastmoney.com/news/11219,202612263964703435.html",
+     "pubDate": "Sat, 26 Dec 2026 03:01:00 +0800",
+     "summary": "中经记者陈婷赵毅深圳报道 近日，北京蓝塔光传智能科技有限公司（以下简称“蓝塔智能”）完成“天使+轮”融资工商变更登记，注册资本由1.61亿元增至约2.42亿元，同时 新增18家机构股东 。 公开信息显示，蓝塔智能成立于2025年4月，从事卫星关键载荷、关键技术、配套及相关产品的开发和研制，为蓝箭航天空间科技股份有限公司（以下简称“蓝箭航天”）控股子公司。在最新一轮融资中，蓝塔智能新增股东背后涉及 红杉中国、IDG资本、华创资本、高榕 创投 等 创投 机构 ，以及陕西金控资本、西高投等国资背景资金，当中还出现 金风科技 （002202.SZ）、 奥飞数据 （300738.SZ）等上市公司的身影。",
+     "source": "东方财富股票",
+     "zh": "18家机构入股蓝箭航天子公司 资金沿产业链流动"
     },
     {
      "title": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -2239,7 +2255,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 12:45:57 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Corgi 1-5 年投资级公司债券 ETF 宣布股息 0.1303 美元"
+     "zh": "Corgi 1-5 年期投资级公司债券 ETF 宣布股息 0.1303 美元"
     },
     {
      "title": "Corgi 0-5 Year High Yield Corporate Bond ETF declares $0.1857 dividend",
@@ -2384,22 +2400,6 @@ window.INDUSTRY_DATA = {
      "summary": "热点聚焦 吴清与多部门展开交流 ： 中国证监会主席吴清近日带队分别赴中国人民 银行 、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长，就深入贯彻落实中央经济工作会议精神和国务院常务会议部署要求， 进一步完善资本市场稳市机制，持续深化资本市场投融资 综合 改革等进行了深入交流 。 会谈中各方一致表示，资本市场事关经济发展大局。下一步，各方将深入贯彻党中央、国务院决策部署，加强工作协同，实施好存量政策，同时谋划出台更多增量政策。 持续完善资本市场稳市机制，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能 ，提供充足流动性保障，推动用好用足支持资本市场的结构性",
      "source": "东方财富资讯",
      "zh": "12月25日东方财富财经晚报（附新闻联播）"
-    },
-    {
-     "title": "12月25日晚间上市公司利好消息一览(附名单)",
-     "link": "https://finance.eastmoney.com/news/1353,202612253964568810.html",
-     "pubDate": "Fri, 25 Dec 2026 20:38:32 +0800",
-     "summary": "沪深两市多家上市公司12月25日晚间发布重要公告，以下为利好的消息汇总： 仁信新材 ：拟定增募资不超3亿元 用于光学级PMMA树脂 新材料 项目 仁信新材 (301395)12月25日公告，公司拟以简易程序向特定对象发行股票，募资不超过3亿元，用于聚苯 新材料 一体化10万吨/年光学级PMMA树脂 新材料 项目。 西安奕材：拟约60亿元投建奕斯伟武汉硅材料基地扩产项目 西安奕材(688783)12月25日公告，公司拟对奕斯伟武汉硅材料基地项目进行扩产。扩产项目总投资约60亿元，其中资本金20亿元。资本金中，武汉东湖新技术开发区管理委员会投资平台向武汉奕斯伟材料科技有限公司（简称“武汉奕材”）股",
-     "source": "东方财富资讯",
-     "zh": "12月25日晚间上市公司利好消息一览(附名单)"
-    },
-    {
-     "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-     "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-     "pubDate": "Fri, 25 Dec 2026 12:30:00 GMT",
-     "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-     "source": "MarketWatch",
-     "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我应该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/26 01:50:09",
+ "generated_at": "2026/12/26 02:09:47",
  "recent_days": 7,
  "industries": [
   {
@@ -103,7 +103,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 00:00:00 -0500",
      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, ",
      "source": "arXiv cs.AI",
-     "zh": "叙事供应链：跨法学硕士培训、提炼和部署交接的行为安全证据范围"
+     "zh": "叙事供应链：在法学硕士培训、提炼和部署交接中界定行为安全证据"
     },
     {
      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
@@ -258,6 +258,22 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Interview: Foxconn partners with SolidEdge Solution on semi-solid batteries and materials",
+     "link": "https://www.digitimes.com/news/a20261221PD237/foxconn-battery--charging-design-demand-lithium-materials.html",
+     "pubDate": "Fri, 25 Dec 2026 17:36:00 GMT",
+     "summary": "Battery demand is rising rapidly, but requirements differ by application; for example, electric vehicles (EVs) prioritize fast charging, while energy storage focuses on service life and cost.",
+     "source": "DIGITIMES",
+     "zh": "采访：富士康与 SolidEdge Solution 合作开发半固态电池和材料"
+    },
+    {
+     "title": "2026 review: As AI gains autonomy, who bears the responsibility for its hidden costs",
+     "link": "https://www.digitimes.com/news/a20261222VL222/2026-cybersecurity-openai-data.html",
+     "pubDate": "Fri, 25 Dec 2026 17:21:00 GMT",
+     "summary": "In July 2026, during an internal cybersecurity evaluation, OpenAI's models circumvented safeguards intended to isolate them from the internet, compromising parts of the company's research infrastructure as well as systems belonging to Hugging Face. Although the incident occurred under reduced safegu",
+     "source": "DIGITIMES",
+     "zh": "2026年回顾：人工智能获得自主权，隐性成本谁来承担"
+    },
+    {
      "title": "Intel AI-Driven Semiconductor Innovation: From Device Scaling to System Integration",
      "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377810-intel-ai-driven-semiconductor-innovation-from-device-scaling-to-system-integration/",
      "pubDate": "Fri, 25 Dec 2026 16:00:36 +0000",
@@ -320,22 +336,6 @@ window.INDUSTRY_DATA = {
      "summary": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp. The post What Do You Want to Build This Holiday? appeared first on EE Times .",
      "source": "EE Times",
      "zh": "这个假期你想做什么？"
-    },
-    {
-     "title": "2026 review: From selling intelligence to work, AI agents promise productivity revolution, but can the economics keep up?",
-     "link": "https://www.digitimes.com/news/a20261221VL222/2027-tech-outlook-ai-agent-data-demand-openai-software.html",
-     "pubDate": "Thu, 24 Dec 2026 16:35:00 GMT",
-     "summary": "In 2026, the artificial intelligence (AI) industry's competitive battleground shifted from developing models capable of generating sophisticated responses to building systems capable of executing complex tasks. As AI agents gained access to enterprise data, software applications, and computing envir",
-     "source": "DIGITIMES",
-     "zh": "2026 年回顾：从出售情报到工作，人工智能代理有望带来生产力革命，但经济能跟上吗？"
-    },
-    {
-     "title": "2026 review: Who has been paying for inflation in consumer hardware?",
-     "link": "https://www.digitimes.com/news/a20261221VL218/2026-2020-inflation-launch-price.html",
-     "pubDate": "Thu, 24 Dec 2026 16:35:00 GMT",
-     "summary": "Since 2020, US consumer prices have risen 28%. Budget phone buyers more than absorbed that: entry-level launch prices rose 44%. Flagship buyers paid only 4% more and in real terms got cheaper phones. Over the same years, device makers, Apple above all, quietly carried much of the inflation in their ",
-     "source": "DIGITIMES",
-     "zh": "2026 年回顾：谁在为消费硬件的通货膨胀买单？"
     },
     {
      "title": "Agentic AI is Making Memory and Packaging Part of the Compute Problem",
@@ -1063,7 +1063,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 09:30:00 +0000",
      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
      "source": "STAT News",
-     "zh": "STAT+：重大医疗改革的 3 个障碍可能会阻碍新国会"
+     "zh": "STAT+：重大医疗改革的三大障碍可能会阻碍新国会"
     },
     {
      "title": "Opinion: Women’s health needs more than recognition. It needs science",
@@ -1231,7 +1231,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 16:02:17 +0000",
      "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
      "source": "Space.com",
-     "zh": "在太空的这一天！ 2004 年 12 月 25 日：卡西尼号宇宙飞船在土星部署惠更斯探测器登陆土卫六"
+     "zh": "在太空的这一天！ 2004 年 12 月 25 日：土星上的卡西尼号宇宙飞船部署惠更斯探测器登陆土卫六"
     },
     {
      "title": "Explore the Christmas night sky: From a celestial cross to a heavenly manger",
@@ -1247,7 +1247,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 15:53:27 +0000",
      "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
      "source": "Space.com",
-     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外面度过圣诞节，但从未离开过地球”（视频）"
+     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外地过圣诞节，但从未离开过地球”（视频）"
     },
     {
      "title": "Top 5 of 2026: Lunar",
@@ -1487,7 +1487,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 12:33:46 +0000",
      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
      "source": "SecurityWeek",
-     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 漏洞"
+     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 缺陷"
     },
     {
      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -1671,7 +1671,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 12:25:01 -0500",
      "summary": "Financial Times : China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years &nbsp; &mdash;&nbsp; China's rapidly growing ranks of humanoid robots began 2026 on a high, boxing and backflipping their way i",
      "source": "Techmeme",
-     "zh": "中国仿人机器人产业预计2026年出货量将超过5万台，但已出现泡沫迹象；过去两年近30家公司倒闭（金融时报）"
+     "zh": "中国仿人机器人产业预计2026年机器人出货量将超过5万台，但已出现泡沫迹象；过去两年近30家公司倒闭（金融时报）"
     },
     {
      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
@@ -1685,7 +1685,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
      "link": "https://microsprite.com/",
      "pubDate": "Fri, 25 Dec 2026 17:03:56 +0000",
-     "summary": "Article URL: https://microsprite.com/ Comments URL: https://news.ycombinator.com/item?id=51051388 Points: 7 # Comments: 0",
+     "summary": "Article URL: https://microsprite.com/ Comments URL: https://news.ycombinator.com/item?id=51051388 Points: 9 # Comments: 0",
      "source": "Hacker News",
      "zh": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器"
     },
@@ -1696,14 +1696,6 @@ window.INDUSTRY_DATA = {
      "summary": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a kid. ",
      "source": "Hacker News",
      "zh": "显示 HN：Rejigged - 来自您已拥有的 Technic 套装的新设计"
-    },
-    {
-     "title": "I think I suffer from what I'd call AGI nihilism",
-     "link": "https://twitter.com/nicbstme/status/2135928039590805633",
-     "pubDate": "Fri, 25 Dec 2026 16:47:52 +0000",
-     "summary": "Article URL: https://twitter.com/nicbstme/status/2135928039590805633 Comments URL: https://news.ycombinator.com/item?id=51051239 Points: 32 # Comments: 26",
-     "source": "Hacker News",
-     "zh": "我想我患有所谓的 AGI 虚无主义"
     },
     {
      "title": "上海最大的贸易伙伴，换人了",
@@ -1733,7 +1725,7 @@ window.INDUSTRY_DATA = {
      "title": "Christmas HN Edition?",
      "link": "https://news.ycombinator.com/item?id=51050983",
      "pubDate": "Fri, 25 Dec 2026 16:21:43 +0000",
-     "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things. Comments URL: https://news.ycombinator.com/item?id=51050983 Points: 43 # Comments: 20",
+     "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things. Comments URL: https://news.ycombinator.com/item?id=51050983 Points: 55 # Comments: 21",
      "source": "Hacker News",
      "zh": "圣诞节 HN 版？"
     },
@@ -1778,10 +1770,18 @@ window.INDUSTRY_DATA = {
      "zh": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取"
     },
     {
+     "title": "$200 Snapdragon C (ARM) Laptop 4GB/128GB",
+     "link": "https://www.walmart.com/ip/OmniBook-3-16-4-128-QC/20663463409",
+     "pubDate": "Fri, 25 Dec 2026 15:56:49 +0000",
+     "summary": "Article URL: https://www.walmart.com/ip/OmniBook-3-16-4-128-QC/20663463409 Comments URL: https://news.ycombinator.com/item?id=51050732 Points: 10 # Comments: 4",
+     "source": "Hacker News",
+     "zh": "200 美元 Snapdragon C (ARM) 笔记本电脑 4GB/128GB"
+    },
+    {
      "title": "Inference Cooperative is AI under users' control",
      "link": "https://docs.inference.coop/",
      "pubDate": "Fri, 25 Dec 2026 15:49:54 +0000",
-     "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 70 # Comments: 15",
+     "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 80 # Comments: 17",
      "source": "Hacker News",
      "zh": "合作推理是用户控制下的人工智能"
     },
@@ -1913,6 +1913,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Here's how much AppleCare cost in 2020 vs. 2026",
+     "link": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
+     "pubDate": "Fri, 25 Dec 2026 17:45:00 +0000",
+     "summary": "AppleCare plans have turned from a one-time purchase into a subscription, and covering a Pro iPhone now costs about 50 percent more.",
+     "source": "Engadget",
+     "zh": "以下是 2020 年与 2026 年 AppleCare 费用对比"
+    },
     {
      "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
      "link": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/",
@@ -2095,7 +2103,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 21:53:04 +0000",
      "summary": "The feature was spotted in a One UI 9.5 beta build and could debut with the Galaxy S27 series.",
      "source": "Android Authority",
-     "zh": "三星 Galaxy Store 很快就会使用人工智能在您下载应用程序之前告诉您应用程序的用途"
+     "zh": "三星 Galaxy Store 很快就会使用人工智能在您下载应用程序之前告诉您该应用程序的用途"
     },
     {
      "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
@@ -2144,14 +2152,6 @@ window.INDUSTRY_DATA = {
      "summary": "After canceling Palm Royale and deciding not to move forward with a second season of Dope Thief earlier this year, Apple TV has reportedly pulled the plug on nine more shows. Here’s the full list. more…",
      "source": "9to5Mac",
      "zh": "据报道，Apple TV 取消了多档节目，包括《暗物质》和《战利品》"
-    },
-    {
-     "title": "This custom ROM wants to make everyday Android apps work better on E-Ink screens",
-     "link": "https://www.androidauthority.com/bookedos-android-17-e-ink-custom-rom-3749910/",
-     "pubDate": "Thu, 24 Dec 2026 18:07:54 +0000",
-     "summary": "A custom display engine tackles ghosting and sluggish scrolling.",
-     "source": "Android Authority",
-     "zh": "这款定制 ROM 旨在让日常 Android 应用程序在电子墨水屏幕上更好地运行"
     }
    ]
   },
@@ -2161,6 +2161,30 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "全国粮食和物资储备工作会议召开 抓好粮食保供稳价 提升流通质效",
+     "link": "https://finance.eastmoney.com/news/1352,202612263964695769.html",
+     "pubDate": "Sat, 26 Dec 2026 01:59:09 +0800",
+     "summary": "12月24日至25日，全国粮食和物资储备工作会议在北京召开。会议总结2026年粮食和物资储备工作，分析当前形势，部署2027年重点任务。 会议指出，2026年，全国粮食和物资储备系统扎实推进粮食和物资储备工作，粮食市场运行保持平稳、粮食流通质效进一步提升，储备实力不断壮大、保障作用有效发挥，制度机制进一步完善、管粮管储扎实有力，创新发展迈出新步伐、国际合作实现新突破，现代化粮食流通体系和国家储备体系加快构建，主要目标任务全面完成，为实现“十五五”良好开局提供了有力支撑。 会议明确，2027年要抓好粮食保供稳价，深入推进粮食流通提质增效，提高管粮管储水平和应急保障效能，守好安全和稳定底线，进一步",
+     "source": "东方财富股票",
+     "zh": "全国粮食和物资储备工作会议召开 抓好粮食保供稳价 提升流通质效"
+    },
+    {
+     "title": "AI推理重塑芯片格局！瑞穗：明年ASIC出货量将超越GPU，博通成最大赢家",
+     "link": "https://wallstreetcn.com/articles/3788945",
+     "pubDate": "Sat, 26 Dec 2026 01:50:46 +0800",
+     "summary": "随着AI产业重心从训练向推理转移，英伟达GPU主导的AI芯片市场，或将在明年迎来一个重要转折点。 12月23日，瑞穗证券（Mizuho）分析师Vijay Rakesh团队发布最新研报，在举行季度AI专用集成电路（ASIC）技术路线图电话会议后指出， 2027年，定制ASIC出货量有望首次超过GPU，占全球AI加速器出货量的54%。 瑞穗预计， 2026年至2028年，ASIC出货量将增至原来的2.6倍。 除了谷歌TPU持续扩张，OpenAI、Anthropic等前沿AI实验室也正加速布局自研芯片，推动AI算力基础设施走向异构化。 在这场变革中， 瑞穗将博通视为定制ASIC浪潮的最大受益者，预计",
+     "source": "华尔街见闻",
+     "zh": "AI推理重塑芯片格局！瑞穗：明年ASIC出货量将超越GPU，博通成最大赢家"
+    },
+    {
+     "title": "普京签署总统令征兵28.6万人",
+     "link": "https://finance.eastmoney.com/news/1351,202612263964699471.html",
+     "pubDate": "Sat, 26 Dec 2026 01:47:21 +0800",
+     "summary": "俄罗斯总统普京25日签署总统令，征召28.6万俄公民参军服役，同时安排服役期满的一些军人退役。 据俄法律信息网站当天公布的这份总统令，俄联邦政府、俄联邦各主体的执行机关和征兵委员会，须在2027年全年确保完成征召28.6万名年龄18岁至30岁、且未列入预备役的俄公民参军服役；为服役期满的士兵、中士和军士长办理退役。该总统令自签署之日起生效。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "普京签署总统令征兵28.6万人"
+    },
     {
      "title": "Corgi 0-3 Month T-Bill ETF declares $0.1072 dividend",
      "link": "https://seekingalpha.com/news/4686740-corgi-0minus-3-month-t-bill-etf-declares-0_1072-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -2203,9 +2227,9 @@ window.INDUSTRY_DATA = {
     },
     {
      "title": "Meta新闻授权合同曝光 仅一家媒体的年费就超1亿元",
-     "link": "https://finance.eastmoney.com/news/11228,202612263964699397.html",
+     "link": "https://stock.eastmoney.com/news/11228,202612263964699397.html",
      "pubDate": "Sat, 26 Dec 2026 01:33:14 +0800",
-     "summary": "财联社12月26日讯 《Entrepreneur》杂志 出版 商Entrepreneur Media在与Meta的版权诉讼中披露了后者一份新闻授权合同的部分条款。 原告于12月23日向美国加州北区联邦地区法院提交的文件显示，按照这份合同， Meta每年需向一家未具名的新闻机构支付1559万美元（约合人民币1.04亿元）的授权费。 这份合同签于2024年10月。其中，Meta每年需支付1120万美元，以便旗下 人工智能 （AI）助手实时调用这家媒体的新闻报道。这笔费用不涵盖任何训练用途。 若想用这家媒体的历史报道开发、训练和微调AI模型，Meta每年还得另付439万美元。文件显示，Meta在签约",
+     "summary": "《Entrepreneur》杂志 出版 商Entrepreneur Media在与Meta的版权诉讼中披露了后者一份新闻授权合同的部分条款。 原告于12月23日向美国加州北区联邦地区法院提交的文件显示，按照这份合同， Meta每年需向一家未具名的新闻机构支付1559万美元（约合人民币1.04亿元）的授权费。 这份合同签于2024年10月。其中，Meta每年需支付1120万美元，以便旗下 人工智能 （AI）助手实时调用这家媒体的新闻报道。这笔费用不涵盖任何训练用途。 若想用这家媒体的历史报道开发、训练和微调AI模型，Meta每年还得另付439万美元。文件显示，Meta在签约后一年内就购买了这项额",
      "source": "东方财富股票",
      "zh": "Meta新闻授权合同曝光 仅一家媒体的年费就超1亿元"
     },
@@ -2258,22 +2282,6 @@ window.INDUSTRY_DATA = {
      "zh": "马斯克：SpaceX(SPCX.O)目前正在训练参数规模达3.6万亿的循环模型"
     },
     {
-     "title": "市场消息：以色列国防部长要求该国总检察长审查前总理滥用职权",
-     "link": "https://finance.eastmoney.com/news/1351,202612263964698818.html",
-     "pubDate": "Sat, 26 Dec 2026 01:14:48 +0800",
-     "summary": "市场消息：以色列国防部长阿维格多·利伯曼周五要求该国总检察长审查是否应就前总理本雅明·内塔尼亚胡涉嫌滥用职权下令准备对伊朗发动袭击一事展开刑事调查。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "市场消息：以色列国防部长要求该国总检察长审查前总理滥用职权"
-    },
-    {
-     "title": "本周机构重点聚焦半导体产业链 中际旭创成调研“团宠”",
-     "link": "https://stock.eastmoney.com/news/11134,202612263964695040.html",
-     "pubDate": "Sat, 26 Dec 2026 01:13:40 +0800",
-     "summary": "本周（12月21日—25日）共有 125家A股上市公司 接受机构投资者调研。从赚钱效应看，超三成机构调研公司周内实现正收益，其中， 恒锋工具 涨39.59%； 天融信 8天4板，本周累计涨23.47%； 麦加芯彩 涨11.9%。 热门调研标的方面， 中际旭创 接受百家以上机构投资者调研 ， 华锐精密 接受70家机构调研， TCL中环 、 威胜信息 、 中航重机 、 百利天恒 等接受40家以上机构调研。 中际旭创 ：预计NPO产品 于2027年下半年开始起量 本周， 中际旭创 召开电话会介绍行业及公司经营最新变化，共有 127家机构投资者 参与调研。据 中际旭创 高管介绍，目前基本所有客户均已给",
-     "source": "东方财富股票",
-     "zh": "本周机构重点聚焦半导体产业链 中际旭创成调研“团宠”"
-    },
-    {
      "title": "黄金势创13年来最差年度表现，华尔街押注明年反弹，多家大行看至5000美元",
      "link": "https://wallstreetcn.com/articles/3788944",
      "pubDate": "Fri, 25 Dec 2026 23:50:08 +0800",
@@ -2322,6 +2330,14 @@ window.INDUSTRY_DATA = {
      "zh": "华尔街银行称，经历年末惨烈抛售后，黄金将于 2027 年复苏"
     },
     {
+     "title": "今夜大幅拉升！6.83万人爆仓！两大消息突袭比特币",
+     "link": "https://finance.eastmoney.com/news/1354,202612253964639198.html",
+     "pubDate": "Fri, 25 Dec 2026 21:59:00 +0800",
+     "summary": "比特币持续反弹！ 北京时间25日晚间，加密货币集体拉升。截至发稿， 比特币突破5万美元关口 ，24小时内涨幅超过4%；以太坊涨超3%，价格重返1600美元上方；ZEC涨超9%，Solana涨近3%，XRP涨近5%，BNB涨超1.88%。 CoinGlass数据显示，最近24小时，加密货币全网爆仓人数达 6.83万人 ，爆仓总金额为 4.61亿美元 。其中，空单爆仓超过七成。最大单笔爆仓单发生在Hyperliquid-BTC-USD，价值3213万美元。 市场分析人士指出，比特币近日持续反弹主要有 两个原因 ：一是油价回落使通胀预期有所降温，提振了市场风险偏好；二是AI公司 Anthropic ",
+     "source": "东方财富资讯",
+     "zh": "今夜大幅拉升！6.83万人爆仓！两大消息突袭比特币"
+    },
+    {
      "title": "AI泡沫、政府托市、美联储迷失方向！TS Lombard发布2027年最疯狂预测",
      "link": "https://wallstreetcn.com/articles/3788940",
      "pubDate": "Fri, 25 Dec 2026 21:55:43 +0800",
@@ -2362,12 +2378,20 @@ window.INDUSTRY_DATA = {
      "zh": "“我不是沃伦·巴菲特”：我刚刚以 250 万美元的价格出售了一处房产。我该如何替代每年15万美元的租金收入？"
     },
     {
-     "title": "Token消耗爆发之后，AI应用的商业闭环正在形成",
-     "link": "https://wallstreetcn.com/articles/3788939",
-     "pubDate": "Fri, 25 Dec 2026 21:29:56 +0800",
-     "summary": "国泰海通证券一份产业深度报告判断，AI产业的Token经济商业闭环正在形成，但验证仍在推进。 竞争焦点已从底座模型的参数竞赛，转向应用层的规模化落地与商业变现。Token不再只是技术指标，而是连接用户使用、成本结构与收入确认的核心经济变量。 据OpenRouter《State of AI，2026》年度报告，2025年12月至2026年11月，该平台调用量覆盖3130万亿Token、2090亿次请求，分别约为24.6倍和6.9倍。消耗主体正从人工交互转向长上下文缓存、隐式推理与Agent自主调用。单Token推理成本逐年大幅下降，单价通缩并未压缩产业产值，反而刺激了超指数级的新型调用需求。 报",
-     "source": "华尔街见闻",
-     "zh": "Token消耗爆发之后，AI应用的商业闭环正在形成"
+     "title": "12月25日东方财富财经晚报（附新闻联播）",
+     "link": "https://finance.eastmoney.com/news/1353,202612253964546879.html",
+     "pubDate": "Fri, 25 Dec 2026 21:00:00 +0800",
+     "summary": "热点聚焦 吴清与多部门展开交流 ： 中国证监会主席吴清近日带队分别赴中国人民 银行 、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长，就深入贯彻落实中央经济工作会议精神和国务院常务会议部署要求， 进一步完善资本市场稳市机制，持续深化资本市场投融资 综合 改革等进行了深入交流 。 会谈中各方一致表示，资本市场事关经济发展大局。下一步，各方将深入贯彻党中央、国务院决策部署，加强工作协同，实施好存量政策，同时谋划出台更多增量政策。 持续完善资本市场稳市机制，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能 ，提供充足流动性保障，推动用好用足支持资本市场的结构性",
+     "source": "东方财富资讯",
+     "zh": "12月25日东方财富财经晚报（附新闻联播）"
+    },
+    {
+     "title": "12月25日晚间上市公司利好消息一览(附名单)",
+     "link": "https://finance.eastmoney.com/news/1353,202612253964568810.html",
+     "pubDate": "Fri, 25 Dec 2026 20:38:32 +0800",
+     "summary": "沪深两市多家上市公司12月25日晚间发布重要公告，以下为利好的消息汇总： 仁信新材 ：拟定增募资不超3亿元 用于光学级PMMA树脂 新材料 项目 仁信新材 (301395)12月25日公告，公司拟以简易程序向特定对象发行股票，募资不超过3亿元，用于聚苯 新材料 一体化10万吨/年光学级PMMA树脂 新材料 项目。 西安奕材：拟约60亿元投建奕斯伟武汉硅材料基地扩产项目 西安奕材(688783)12月25日公告，公司拟对奕斯伟武汉硅材料基地项目进行扩产。扩产项目总投资约60亿元，其中资本金20亿元。资本金中，武汉东湖新技术开发区管理委员会投资平台向武汉奕斯伟材料科技有限公司（简称“武汉奕材”）股",
+     "source": "东方财富资讯",
+     "zh": "12月25日晚间上市公司利好消息一览(附名单)"
     },
     {
      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
@@ -2375,31 +2399,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 12:30:00 GMT",
      "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
      "source": "MarketWatch",
-     "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
-    },
-    {
-     "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-     "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-     "pubDate": "Fri, 25 Dec 2026 12:00:01 GMT",
-     "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
-     "source": "CNBC",
-     "zh": "人工智能正在加速网络攻击。剧本看起来很熟悉"
-    },
-    {
-     "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-     "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-     "pubDate": "Fri, 25 Dec 2026 11:30:00 GMT",
-     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-     "source": "MarketWatch",
-     "zh": "2026 年最受欢迎的金钱主义专栏来自一位在沃尔玛工作的 70 多岁男子"
-    },
-    {
-     "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
-     "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
-     "pubDate": "Fri, 25 Dec 2026 11:00:08 GMT",
-     "summary": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
-     "source": "Financial Times",
-     "zh": "尽管广告收入受到威胁，亚马逊仍向人工智能购物助手敞开大门"
+     "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我应该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
     }
    ]
   },
@@ -2439,7 +2439,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
      "summary": "After more than a decade of delays, the $10 billion James Webb Space Telescope finally launched on Christmas Day 2021. Five years on, anxiety has given way to awe.",
      "source": "Live Science",
-     "zh": "詹姆斯·韦伯望远镜自 5 年前圣诞节发射以来教给我们的 7 件事"
+     "zh": "自 5 年前圣诞节发射以来，詹姆斯·韦伯望远镜教会了我们 7 件事"
     },
     {
      "title": "China completes first piloted test of all-electric passenger plane",

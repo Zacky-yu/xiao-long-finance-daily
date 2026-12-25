@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/26 01:30:02",
+ "generated_at": "2026/12/26 01:50:09",
  "recent_days": 7,
  "industries": [
   {
@@ -591,14 +591,6 @@
      "summary": "How do you build an independent research career when uncertainty, rejection and self-doubt are part of the job? In this episode of Human Stories Behind the Robots, Professor Shan Luo, Chair of Robotics and AI at King’s College London, shares his journey through tactile sensing, computer vision and r",
      "source": "Robohub",
      "zh": "机器人背后的人类故事：智能机器人背后的人类疑虑"
-    },
-    {
-     "title": "Video Friday: All-Terrain Quadruped Rocks Arms",
-     "link": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
-     "pubDate": "Fri, 18 Dec 2026 17:30:01 +0000",
-     "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2027, SEOUL RSS 2027 : 6–11 July ",
-     "source": "IEEE Spectrum 机器人",
-     "zh": "周五视频：全地形四足动物摇动手臂"
     }
    ]
   },
@@ -678,7 +670,7 @@
      "pubDate": "Thu, 24 Dec 2026 18:40:01 +0000",
      "summary": "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside. more…",
      "source": "Electrek",
-     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技座舱 [视频]"
+     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技驾驶室 [视频]"
     },
     {
      "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
@@ -1238,7 +1230,7 @@
      "pubDate": "Fri, 25 Dec 2026 16:02:17 +0000",
      "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
      "source": "Space.com",
-     "zh": "在太空的这一天！ 2004 年 12 月 25 日：土星上的卡西尼号宇宙飞船部署惠更斯探测器登陆土卫六"
+     "zh": "在太空的这一天！ 2004 年 12 月 25 日：卡西尼号宇宙飞船在土星部署惠更斯探测器登陆土卫六"
     },
     {
      "title": "Explore the Christmas night sky: From a celestial cross to a heavenly manger",
@@ -1254,7 +1246,7 @@
      "pubDate": "Fri, 25 Dec 2026 15:53:27 +0000",
      "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
      "source": "Space.com",
-     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外地过圣诞节，但从未离开过地球”（视频）"
+     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外面度过圣诞节，但从未离开过地球”（视频）"
     },
     {
      "title": "Top 5 of 2026: Lunar",
@@ -1270,7 +1262,7 @@
      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
      "summary": "The James Webb Space Telescope launched five years ago on Christmas Day 2021; since then, it has given scientists some incredible gifts, some of which were complete surprises.",
      "source": "Space.com",
-     "zh": "詹姆斯·韦伯太空望远镜诞生 5 周年！看看 NASA 旗舰太空望远镜送给天文学家的 5 件宇宙礼物"
+     "zh": "詹姆斯·韦伯太空望远镜成立 5 周年！看看 NASA 旗舰太空望远镜送给天文学家的 5 件宇宙礼物"
     },
     {
      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
@@ -1465,6 +1457,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+     "pubDate": "Fri, 25 Dec 2026 22:49:21 +0530",
+     "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds w",
+     "source": "The Hacker News",
+     "zh": "黑客利用 Coinbase 存款处理漏洞窃取公司资金"
+    },
+    {
      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
      "pubDate": "Fri, 25 Dec 2026 21:23:47 +0530",
@@ -1486,7 +1486,7 @@
      "pubDate": "Fri, 25 Dec 2026 12:33:46 +0000",
      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
      "source": "SecurityWeek",
-     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 缺陷"
+     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 漏洞"
     },
     {
      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -1519,14 +1519,6 @@
      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against",
      "source": "The Hacker News",
      "zh": "泄露的 Adoptium 密钥用于签署 Temurin 17 市场列表（下载 URL 已更改）"
-    },
-    {
-     "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-     "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-     "pubDate": "Fri, 25 Dec 2026 11:16:28 +0530",
-     "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher ",
-     "source": "The Hacker News",
-     "zh": "谷歌发现隐藏在 Ubuntu 和 Debian 附带的 Anacron 软件包中的 Linux 后门"
     },
     {
      "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -1678,13 +1670,37 @@
      "pubDate": "Fri, 25 Dec 2026 12:25:01 -0500",
      "summary": "Financial Times : China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years &nbsp; &mdash;&nbsp; China's rapidly growing ranks of humanoid robots began 2026 on a high, boxing and backflipping their way i",
      "source": "Techmeme",
-     "zh": "中国仿人机器人产业预计2026年机器人出货量将超过5万台，但已出现泡沫迹象；过去两年近30家公司倒闭（金融时报）"
+     "zh": "中国仿人机器人产业预计2026年出货量将超过5万台，但已出现泡沫迹象；过去两年近30家公司倒闭（金融时报）"
+    },
+    {
+     "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+     "link": "https://github.com/ErikHellman/kiri/",
+     "pubDate": "Fri, 25 Dec 2026 17:15:56 +0000",
+     "summary": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary. I created Kiri with the help of Claude. It can open re",
+     "source": "Hacker News",
+     "zh": "Show HN: Kiri – 带有 SSH、GB 文件和实时 Markdown 预览的 macOS 文本编辑器"
+    },
+    {
+     "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+     "link": "https://microsprite.com/",
+     "pubDate": "Fri, 25 Dec 2026 17:03:56 +0000",
+     "summary": "Article URL: https://microsprite.com/ Comments URL: https://news.ycombinator.com/item?id=51051388 Points: 7 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器"
+    },
+    {
+     "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+     "link": "https://rejigged.app/",
+     "pubDate": "Fri, 25 Dec 2026 16:49:28 +0000",
+     "summary": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a kid. ",
+     "source": "Hacker News",
+     "zh": "显示 HN：Rejigged - 来自您已拥有的 Technic 套装的新设计"
     },
     {
      "title": "I think I suffer from what I'd call AGI nihilism",
      "link": "https://twitter.com/nicbstme/status/2135928039590805633",
      "pubDate": "Fri, 25 Dec 2026 16:47:52 +0000",
-     "summary": "Article URL: https://twitter.com/nicbstme/status/2135928039590805633 Comments URL: https://news.ycombinator.com/item?id=51051239 Points: 18 # Comments: 6",
+     "summary": "Article URL: https://twitter.com/nicbstme/status/2135928039590805633 Comments URL: https://news.ycombinator.com/item?id=51051239 Points: 32 # Comments: 26",
      "source": "Hacker News",
      "zh": "我想我患有所谓的 AGI 虚无主义"
     },
@@ -1716,7 +1732,7 @@
      "title": "Christmas HN Edition?",
      "link": "https://news.ycombinator.com/item?id=51050983",
      "pubDate": "Fri, 25 Dec 2026 16:21:43 +0000",
-     "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things. Comments URL: https://news.ycombinator.com/item?id=51050983 Points: 37 # Comments: 14",
+     "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things. Comments URL: https://news.ycombinator.com/item?id=51050983 Points: 43 # Comments: 20",
      "source": "Hacker News",
      "zh": "圣诞节 HN 版？"
     },
@@ -1764,7 +1780,7 @@
      "title": "Inference Cooperative is AI under users' control",
      "link": "https://docs.inference.coop/",
      "pubDate": "Fri, 25 Dec 2026 15:49:54 +0000",
-     "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 56 # Comments: 8",
+     "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 70 # Comments: 15",
      "source": "Hacker News",
      "zh": "合作推理是用户控制下的人工智能"
     },
@@ -1775,14 +1791,6 @@
      "summary": "Rafe Rosner-Uddin / Financial Times : Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions &nbsp; &mdash;&nbsp; The ecommerce giant is partnering with AI agent Instinct to recommend Amazon prod",
      "source": "Techmeme",
      "zh": "消息来源：亚马逊正在洽谈与 OpenAI 和 Meta 的人工智能代理建立联系；高管们对 Meta 的数据共享及其收取佣金的前景持谨慎态度（Rafe Rosner-Uddin/金融时报）"
-    },
-    {
-     "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-     "link": "https://news.ycombinator.com/item?id=51050528",
-     "pubDate": "Fri, 25 Dec 2026 15:34:21 +0000",
-     "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your accou",
-     "source": "Hacker News",
-     "zh": "询问 HN：Anthropic 是否使用选择退出的 Claude 轨迹来构建 RL 环境？"
     },
     {
      "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
@@ -1799,14 +1807,6 @@
      "summary": "IT之家 12 月 25 日消息，七彩虹 (Colorful) 早些时候上线官网的 iGame X870E VULCAN X OC V14 现已销售解禁。其 定价为 3999 元 ，持平同配置的“白火神” iGame X870E VULCAN W OC V14。 该主板采用 ATX 板型，基于 10 层 PCB，搭载 18+2+2 相 110A DrMOS 供电； 配备独立时钟发生器芯片 ， 支持 10600+MT/s DDR5 内存超频 ；拥有优化后的显示-控制模块，配备新一代按钮式显卡快拆结构。 其提供 2 条 PCIe 插槽，分别为 Gen5 ×16 和 Gen3 ×4； 五个 M.2 ",
      "source": "IT之家",
      "zh": "七彩虹 iGame X870E VULCAN X OC V14 主板上市，3999 元持平白“火神”"
-    },
-    {
-     "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
-     "link": "https://news.ycombinator.com/item?id=51050386",
-     "pubDate": "Fri, 25 Dec 2026 15:19:36 +0000",
-     "summary": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts/apps? Comments URL: https://news.ycombinator.com/item?id=51050386 Points: 24 # Comments: 20",
-     "source": "Hacker News",
-     "zh": "询问 HN：网络攻击和数据泄露 – 您会做什么？"
     },
     {
      "title": "消息称 iQOO16R 中屏性能旗舰 1 月登场，独家定制天玑 9600M 竞速版",
@@ -1839,14 +1839,6 @@
      "summary": "甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本，之后采用持续交付模式（Continuous Delivery Model）每月释出 SRU 更新，其中包括补丁和更新的组件。Solaris 10 和 11.3 将支持到 2027 年 1 月，而 Solaris 11.4 将一直支持到 2037 年。这意味着 Solaris 10 和 11.3 用户如果升级到 11.4，则将能继续获得 10 年的支持。从下个月开始，甲骨文将只维护 Solaris 11.4。",
      "source": "Solidot",
      "zh": "Solaris 11.4 将成为甲骨文唯一支持的版本"
-    },
-    {
-     "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-     "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-     "pubDate": "Fri, 25 Dec 2026 14:59:14 +0000",
-     "summary": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 52 # Comments: 9",
-     "source": "Hacker News",
-     "zh": "Grug Brained AI 开发人员：法学硕士附录（2025 年）"
     },
     {
      "title": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)",
@@ -2102,7 +2094,7 @@
      "pubDate": "Thu, 24 Dec 2026 21:53:04 +0000",
      "summary": "The feature was spotted in a One UI 9.5 beta build and could debut with the Galaxy S27 series.",
      "source": "Android Authority",
-     "zh": "三星 Galaxy Store 很快就会使用人工智能在您下载应用程序之前告诉您该应用程序的用途"
+     "zh": "三星 Galaxy Store 很快就会使用人工智能在您下载应用程序之前告诉您应用程序的用途"
     },
     {
      "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
@@ -2169,12 +2161,92 @@
    "total": 13,
    "items": [
     {
-     "title": "SoftBank’s $500B Ohio data center bet tested by unit IPO pause: Bloomberg",
-     "link": "https://seekingalpha.com/news/4686720-softbanks-500b-ohio-data-center-bet-tested-by-unit-ipo-pause-bloomberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 12:22:38 -0500",
+     "title": "Corgi 0-3 Month T-Bill ETF declares $0.1072 dividend",
+     "link": "https://seekingalpha.com/news/4686740-corgi-0minus-3-month-t-bill-etf-declares-0_1072-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 12:46:19 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "软银 500B 美元的俄亥俄州数据中心押注因单位 IPO 暂停而受到考验：彭博社"
+     "zh": "Corgi 0-3 个月国债 ETF 宣布股息 0.1072 美元"
+    },
+    {
+     "title": "Corgi 1-5 Year Investment Grade Corporate Bond ETF declares $0.1303 dividend",
+     "link": "https://seekingalpha.com/news/4686739-corgi-1minus-5-year-investment-grade-corporate-bond-etf-declares-0_1303-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 12:45:57 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi 1-5 年期投资级公司债券 ETF 宣布股息 0.1303 美元"
+    },
+    {
+     "title": "Corgi 0-5 Year High Yield Corporate Bond ETF declares $0.1857 dividend",
+     "link": "https://seekingalpha.com/news/4686738-corgi-0minus-5-year-high-yield-corporate-bond-etf-declares-0_1857-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 12:44:50 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi 0-5 年期高收益公司债券 ETF 宣布股息 0.1857 美元"
+    },
+    {
+     "title": "Corgi US Equities 15% Structured Bffr ETF - July S declares $0.0711 dividend",
+     "link": "https://seekingalpha.com/news/4686736-corgi-us-equities-15-percent-structured-bffr-etf-july-s-declares-0_0711-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 12:44:05 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi 美国股票 15% 结构性 Bffr ETF - July S 宣布股息 0.0711 美元"
+    },
+    {
+     "title": "Corgi U.S. Equities 15% Structured Bffr ETF-June S declares $0.0709 dividend",
+     "link": "https://seekingalpha.com/news/4686735-corgi-u-s-equities-15-percent-structured-bffr-etf-june-s-declares-0_0709-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 12:43:45 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi 美国股票 15% 结构性 Bffr ETF-June S 宣布派息 0.0709 美元"
+    },
+    {
+     "title": "Meta新闻授权合同曝光 仅一家媒体的年费就超1亿元",
+     "link": "https://finance.eastmoney.com/news/11228,202612263964699397.html",
+     "pubDate": "Sat, 26 Dec 2026 01:33:14 +0800",
+     "summary": "财联社12月26日讯 《Entrepreneur》杂志 出版 商Entrepreneur Media在与Meta的版权诉讼中披露了后者一份新闻授权合同的部分条款。 原告于12月23日向美国加州北区联邦地区法院提交的文件显示，按照这份合同， Meta每年需向一家未具名的新闻机构支付1559万美元（约合人民币1.04亿元）的授权费。 这份合同签于2024年10月。其中，Meta每年需支付1120万美元，以便旗下 人工智能 （AI）助手实时调用这家媒体的新闻报道。这笔费用不涵盖任何训练用途。 若想用这家媒体的历史报道开发、训练和微调AI模型，Meta每年还得另付439万美元。文件显示，Meta在签约",
+     "source": "东方财富股票",
+     "zh": "Meta新闻授权合同曝光 仅一家媒体的年费就超1亿元"
+    },
+    {
+     "title": "马斯克称SpaceX现在仅需约20天 就能训练数据量约130万亿token的模型",
+     "link": "https://finance.eastmoney.com/news/1354,202612263964699289.html",
+     "pubDate": "Sat, 26 Dec 2026 01:28:42 +0800",
+     "summary": "马斯克称 SpaceX 现在仅需约20天，就能在22万块GB300上训练一个3.6万亿参数、循环层数k=2、训练数据量约130万亿token的模型。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "马斯克称SpaceX现在仅需约20天 就能训练数据量约130万亿token的模型"
+    },
+    {
+     "title": "保险产品设计及承保理赔有望获跨领域数据支撑",
+     "link": "http://www.eeo.com.cn/2026/1226/1140671.shtml",
+     "pubDate": "Sat, 26 Dec 2026 01:26:24 +0800",
+     "summary": "近日，国家发展改革委、国家数据局发布《关于开展数据赋能服务业扩能提质行动的通知》（以下简称《通知》），明确“推动金融、税务、工商、社保等跨领域数据融合建模，优化信贷业务管理和保险产品设计及承保理赔服务”。 作为提供多领域风险保障的金融机构，保险机构在承保理赔时往往需要综合利用跨领域数据进行风险识别。北京排排网保险代理有限公司总经理杨帆告诉《证券日报》记者，《通知》的发布，将推动保险行业的数...",
+     "source": "经济观察网",
+     "zh": "保险产品设计及承保理赔有望获跨领域数据支撑"
+    },
+    {
+     "title": "上海涉宅用地年内成交1344.32亿元",
+     "link": "http://www.eeo.com.cn/2026/1226/1140670.shtml",
+     "pubDate": "Sat, 26 Dec 2026 01:26:21 +0800",
+     "summary": "中指研究院监测数据显示，截至2026年12月25日，上海招拍挂涉宅用地年内共成交54宗，总成交建面263.02万平方米，成交总价1344.32亿元，多个热门地块以较高溢价率出让。 2026年上海宅地出让（以下简称“土拍”）呈现“总量收缩、单价抬升、冷热两极”的格局。从成交结构来看，上海高价地块的竞争依然激烈，今年溢价率超过30%的地块有5宗，其中达到40%的有两宗。 “今年上海土拍市场，‘总量收缩’主要指出让金规模和...",
+     "source": "经济观察网",
+     "zh": "上海涉宅用地年内成交1344.32亿元"
+    },
+    {
+     "title": "莫让消费者被“智能推荐”误导",
+     "link": "http://www.eeo.com.cn/2026/1226/1140669.shtml",
+     "pubDate": "Sat, 26 Dec 2026 01:26:13 +0800",
+     "summary": "■李春莲 12月23日，中国互联网络信息中心发布的第58次《中国互联网络发展状况统计报告》显示，我国网络购物用户规模接近十亿，其中近两亿用户使用人工智能（AI）辅助消费决策。这意味着AI已不再只是电商平台的营销工具，而是逐步进入商品筛选、参数比较、需求匹配等消费决策环节，成为影响用户选择的重要因素。 AI助力消费决策，首先带来的是效率提升。面对海量商品、复杂参数和分散评价，消费者往往需要花费大量...",
+     "source": "经济观察网",
+     "zh": "莫让消费者被“智能推荐”误导"
+    },
+    {
+     "title": "以色列国防部长利伯曼要求调查内塔尼亚胡卸任前下令袭击伊朗一事",
+     "link": "https://finance.eastmoney.com/news/1351,202612263964699141.html",
+     "pubDate": "Sat, 26 Dec 2026 01:25:23 +0800",
+     "summary": "据《以色列时报》报道，利伯曼要求总检察长调查前总理内塔尼亚胡是否涉嫌违法。利伯曼称，内塔尼亚胡卸任前一日曾下令军方在三天内袭击伊朗，即使没有美国支持也要执行，质疑此举可能出于阻止新政府组建或迫使其陷入安全困境等政治目的。此外，内塔尼亚胡未获政府或安全内阁正式授权便下达袭击命令，可能违反《政府基本法》。利伯曼要求调查命令的合法性及背后动机，并考虑启动刑事调查。此前，内塔尼亚胡指责利伯曼和现任总理埃森科特取消了袭击计划。以军总参谋长扎米尔则称，军方没有足够时间执行命令，且行动需要与美国协调。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "以色列国防部长利伯曼要求调查内塔尼亚胡卸任前下令袭击伊朗一事"
     },
     {
      "title": "马斯克：SpaceX(SPCX.O)目前正在训练参数规模达3.6万亿的循环模型",
@@ -2199,70 +2271,6 @@
      "summary": "本周（12月21日—25日）共有 125家A股上市公司 接受机构投资者调研。从赚钱效应看，超三成机构调研公司周内实现正收益，其中， 恒锋工具 涨39.59%； 天融信 8天4板，本周累计涨23.47%； 麦加芯彩 涨11.9%。 热门调研标的方面， 中际旭创 接受百家以上机构投资者调研 ， 华锐精密 接受70家机构调研， TCL中环 、 威胜信息 、 中航重机 、 百利天恒 等接受40家以上机构调研。 中际旭创 ：预计NPO产品 于2027年下半年开始起量 本周， 中际旭创 召开电话会介绍行业及公司经营最新变化，共有 127家机构投资者 参与调研。据 中际旭创 高管介绍，目前基本所有客户均已给",
      "source": "东方财富股票",
      "zh": "本周机构重点聚焦半导体产业链 中际旭创成调研“团宠”"
-    },
-    {
-     "title": "据阿拉比亚电视台：消息人士称胡塞武装从其在萨布尔山的据点向塔伊兹街区发动炮击",
-     "link": "https://finance.eastmoney.com/news/1351,202612263964694639.html",
-     "pubDate": "Sat, 26 Dec 2026 01:08:09 +0800",
-     "summary": "据阿拉比亚电视台：消息人士称胡塞武装从其在萨布尔山的据点向塔伊兹街区发动炮击，此前，胡塞武装已控制萨布尔马瓦迪姆地区。随后，也门政府军击退了胡塞武装从萨布尔山方向企图攻入该市的行动。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "据阿拉比亚电视台：消息人士称胡塞武装从其在萨布尔山的据点向塔伊兹街区发动炮击"
-    },
-    {
-     "title": "全国粮食和物资储备工作会议召开 抓好粮食保供稳价 提升流通质效",
-     "link": "https://finance.eastmoney.com/news/1352,202612263964695769.html",
-     "pubDate": "Sat, 26 Dec 2026 01:08:02 +0800",
-     "summary": "12月24日至25日，全国粮食和物资储备工作会议在北京召开。会议总结2026年粮食和物资储备工作，分析当前形势，部署2027年重点任务。 会议指出，2026年，全国粮食和物资储备系统扎实推进粮食和物资储备工作，粮食市场运行保持平稳、粮食流通质效进一步提升，储备实力不断壮大、保障作用有效发挥，制度机制进一步完善、管粮管储扎实有力，创新发展迈出新步伐、国际合作实现新突破，现代化粮食流通体系和国家储备体系加快构建，主要目标任务全面完成，为实现“十五五”良好开局提供了有力支撑。 会议明确，2027年要抓好粮食保供稳价，深入推进粮食流通提质增效，提高管粮管储水平和应急保障效能，守好安全和稳定底线，进一步",
-     "source": "东方财富股票",
-     "zh": "全国粮食和物资储备工作会议召开 抓好粮食保供稳价 提升流通质效"
-    },
-    {
-     "title": "工程建设标准“十五五”规划发布 加快“好房子”等新型标准体系建设",
-     "link": "https://finance.eastmoney.com/news/11261,202612263964696154.html",
-     "pubDate": "Sat, 26 Dec 2026 01:07:58 +0800",
-     "summary": "住房城乡建设部近日印发的《 工程建设 标准“十五五”规划》（以下简称《规划》）提出，到2030年， 建成先进适用、科学合理、开放兼容的高质量现代化 工程建设 标准体系 。《规划》明确建立支撑重点工作标准体系，在“好房子”建设、城市更新、工程消防、新型能源设施等方面构建新型标准体系。 根据《规划》，到2030年，国家标准体系进一步完善，在城市建设、建筑业转型升级、公共服务建设、基础设施建设、新型能源基础设施建设等重点领域实现标准高质量有效供给。 采纳共性关键技术和应用类科研成果的标准占比达到50%以上 ，国家标准平均制定周期大幅缩短。 在住房和 房地产 领域，《规划》提出， 加快“好房子”标准体",
-     "source": "东方财富股票",
-     "zh": "工程建设标准“十五五”规划发布 加快“好房子”等新型标准体系建设"
-    },
-    {
-     "title": "Corgi FTSE Fallen Angels Bond ETF declares $0.1855 dividend",
-     "link": "https://seekingalpha.com/news/4686730-corgi-ftse-fallen-angels-bond-etf-declares-0_1855-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 12:03:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi FTSE Fallen Angels Bond ETF 宣布股息 0.1855 美元"
-    },
-    {
-     "title": "Corgi Bay Area Based ETF declares $0.1865 dividend",
-     "link": "https://seekingalpha.com/news/4686729-corgi-bay-area-based-etf-declares-0_1865-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 12:02:57 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "基于柯基湾区的 ETF 宣派股息 0.1865 美元"
-    },
-    {
-     "title": "Corgi FTSE U.S. Aggregate Bond ETF declares $0.1352 dividend",
-     "link": "https://seekingalpha.com/news/4686728-corgi-ftse-u-s-aggregate-bond-etf-declares-0_1352-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 12:02:12 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi FTSE 美国综合债券 ETF 宣布股息 0.1352 美元"
-    },
-    {
-     "title": "Corgi US Equities 10% Strctrd Bffr ETF - Aug S declares $0.0363 dividend",
-     "link": "https://seekingalpha.com/news/4686727-corgi-us-equities-10-percent-strctrd-bffr-etf-aug-s-declares-0_0363-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 12:01:52 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi 美国股票 10% Strctrd Bffr ETF - Aug S 宣布股息 0.0363 美元"
-    },
-    {
-     "title": "Corgi Aerospace & Commercial Aviation ETF declares $0.2386 dividend",
-     "link": "https://seekingalpha.com/news/4686726-corgi-aerospace-and-commercial-aviation-etf-declares-0_2386-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 12:01:27 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi 航空航天和商业航空 ETF 宣布股息 0.2386 美元"
     },
     {
      "title": "黄金势创13年来最差年度表现，华尔街押注明年反弹，多家大行看至5000美元",
@@ -2329,14 +2337,6 @@
      "zh": "必贝特：收到国家药品监督管理局签发的《受理通知书》"
     },
     {
-     "title": "中国人民银行发布新规促进预付卡市场健康有序发展",
-     "link": "http://www.eeo.com.cn/2026/1225/1140610.shtml",
-     "pubDate": "Fri, 25 Dec 2026 21:52:14 +0800",
-     "summary": "12月25日，中国人民银行发布公告，为规范非银行支付机构储值账户运营Ⅱ类业务，防范支付风险，促进预付卡市场健康有序发展，中国人民银行制定了《储值账户运营Ⅱ类（预付卡发行与受理）业务管理办法》，现予公布，自2027年6月1日起施行。 储值账户运营Ⅱ类业务即多用途预付卡发行与受理业务。区别于单用途预付卡等其他预付式消费产品，多用途预付卡由取得储值账户运营Ⅱ类许可的非银行支付机构（以下简称储值账户运营Ⅱ类...",
-     "source": "经济观察网",
-     "zh": "中国人民银行发布新规促进预付卡市场健康有序发展"
-    },
-    {
      "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
      "link": "https://wallstreetcn.com/articles/3788913",
      "pubDate": "Fri, 25 Dec 2026 21:43:16 +0800",
@@ -2374,7 +2374,7 @@
      "pubDate": "Fri, 25 Dec 2026 12:30:00 GMT",
      "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
      "source": "MarketWatch",
-     "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我应该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
+     "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
     },
     {
      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
@@ -2399,14 +2399,6 @@
      "summary": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
      "source": "Financial Times",
      "zh": "尽管广告收入受到威胁，亚马逊仍向人工智能购物助手敞开大门"
-    },
-    {
-     "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
-     "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
-     "pubDate": "Fri, 25 Dec 2026 10:05:00 GMT",
-     "summary": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.",
-     "source": "MarketWatch",
-     "zh": "约翰尼·德普的房产组合：从洛杉矶和巴哈马群岛到法国庄园"
     }
    ]
   },

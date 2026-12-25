@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/26 00:16:48",
+ "generated_at": "2026/12/26 00:29:59",
  "recent_days": 7,
  "industries": [
   {
@@ -226,6 +226,14 @@ window.INDUSTRY_DATA = {
      "zh": "离谱，OpenAI的模型办了个国风游戏版婚礼…"
     },
     {
+     "title": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
+     "link": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models",
+     "pubDate": "Thu, 24 Dec 2026 13:00:00 +0000",
+     "summary": "What can you build with Claude Code over the holidays? How about your own AI podcast generator, investment research team, or murder mystery game? Here are 5 fun projects to try during the break.",
+     "source": "KDnuggets",
+     "zh": "假期期间构建的 5 个有趣项目（克劳德代码 + 本地模型）"
+    },
+    {
      "title": "AI is giving people an extreme case of future shock",
      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
      "pubDate": "Thu, 24 Dec 2026 10:00:00 +0000",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "在算力受限时轻量运行，在面对复杂任务时进行更充分的计算。",
      "source": "机器之心",
      "zh": "让大模型像手风琴一样伸缩，清华开源Loop Transformer新架构"
-    },
-    {
-     "title": "国产GPU最值得冲的大会！摩尔线程MDC将亮出「训练」与「光追」两张王牌",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082804&idx=2&sn=0e5703fcfc652328e69b73d553f413a9",
-     "pubDate": "Thu, 24 Dec 2026 16:00:00 +0800",
-     "summary": "MDC 2026，北京揭晓！",
-     "source": "机器之心",
-     "zh": "国产GPU最值得冲的大会！摩尔线程MDC将亮出「训练」与「光追」两张王牌"
     }
    ]
   },
@@ -1682,12 +1682,60 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "世界第一大港，开始用飞机运汽车了？",
+     "link": "https://www.huxiu.com/article/4917129.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 00:25:21 +0800",
+     "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 今年1月8日早上6点，一架从比利时列日飞来的波音747-400全货机，降落在宁波栎社国际机场。 4个小时后，这架飞机装上104吨来自宁波及周边地区的货物，返回欧洲。货舱里装的主要是手机壳、保护套、服装等中国消费者再熟悉不过的商品。 这是宁波至列日国际货运航线停航半年后的首次复航。 13天后，这条航线迎来了一批特殊的货物。 几辆急需运往欧洲的国产新能源汽车，在宁波机场完成通关手续，准备搭乘3V827航班飞往比利时。这批车中包括路特斯的纯电动和混动车型，抵达列日后，将分别运往德国和瑞典，开展后续测试。 在中国，可能很难找到第二座像宁波这样，有",
+     "source": "虎嗅",
+     "zh": "世界第一大港，开始用飞机运汽车了？"
+    },
+    {
+     "title": "Christmas HN Edition?",
+     "link": "https://news.ycombinator.com/item?id=51050983",
+     "pubDate": "Fri, 25 Dec 2026 16:21:43 +0000",
+     "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things. Comments URL: https://news.ycombinator.com/item?id=51050983 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "圣诞节 HN 版？"
+    },
+    {
+     "title": "从土地兼并到智力兼并，普通人靠什么翻身？",
+     "link": "https://www.huxiu.com/article/4917127.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 00:14:22 +0800",
+     "summary": "本文来自微信公众号： 浪潮AI观察室 ，作者：范志辉 过去几年，随着全球AI军备竞赛持续升温，科技巨头对算力的争夺，已经从GPU、高带宽内存（HBM）延伸至数据中心、电网乃至核电站。 据中信建投统计，2026年第三季度，微软、谷歌母公司Alphabet、亚马逊和Meta四家公司的资本开支合计约2087亿美元，同比增长84.2%。 以谷歌为例，三季度514亿美元的资本开支，绝大部分用于支撑AI业务的技术基础设施。其中，约65%投向服务器和网络设备，35%投向数据中心。同期，微软452亿美元的资本开支中，约四分之三用于购置以CPU、GPU为主的短周期资产。 这些曾经以轻资产、高利润著称的互联网巨头",
+     "source": "虎嗅",
+     "zh": "从土地兼并到智力兼并，普通人靠什么翻身？"
+    },
+    {
      "title": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
      "link": "https://www.tmtpost.com/8253796.html",
      "pubDate": "Sat, 26 Dec 2026 00:13:05 +0800",
      "summary": "\"We look for companies that history books will be written about, like a Tesla or a SpaceX,\" said Steve Jurvetson, a prominent venture capitalist who invested in Tesla and SpaceX in their initial stages.",
      "source": "钛媒体",
      "zh": "Steve Jurvetson 表示人工智能“更像是养育孩子而不是编程”"
+    },
+    {
+     "title": "终于把奔驰宝马们熬便宜了",
+     "link": "https://www.huxiu.com/article/4917128.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 00:09:37 +0800",
+     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：钱鸣 引子：再不努力，只能去开BBA了 最近一条二手车商的视频在朋友圈刷屏：当年花60多万元落地提回家的老款保时捷Macan，如今在主流二手车平台上挂出了13万元的低价，关键还没人要。 13万是什么概念？放在几年前，这笔钱大概只够在保时捷选配单上勾一套真皮内饰、一块罗盘秒表，外加四个带彩色盾徽的轮毂盖。 过去二十年，BBA（奔驰、宝马和奥迪的简称）和保时捷在中国车主的清单里向来排在食物链顶端。谁也没想到，短短几年，从“曾经高攀不起”，到“如今爱搭不理”——大家甚至没怎么进店砍价，只是捂紧口袋在门外多站了一会儿，就把奔驰宝马们生生熬便宜了。 网友们纷纷调",
+     "source": "虎嗅",
+     "zh": "终于把奔驰宝马们熬便宜了"
+    },
+    {
+     "title": "Inference Cooperative is AI under users' control",
+     "link": "https://docs.inference.coop/",
+     "pubDate": "Fri, 25 Dec 2026 15:49:54 +0000",
+     "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "合作推理是用户控制下的人工智能"
+    },
+    {
+     "title": "Meta's AI bot hit us 7,660 times in 6 days. Facebook tells such bots: keep out",
+     "link": "https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/",
+     "pubDate": "Fri, 25 Dec 2026 15:44:32 +0000",
+     "summary": "Article URL: https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/ Comments URL: https://news.ycombinator.com/item?id=51050613 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Meta 的 AI 机器人在 6 天内对我们进行了 7,660 次攻击。 Facebook 告诉此类机器人：请勿进入"
     },
     {
      "title": "Sources: Amazon is in talks to connect with OpenAI&apos;s and Meta&apos;s AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
@@ -1762,18 +1810,10 @@ window.INDUSTRY_DATA = {
      "zh": "Solaris 11.4 将成为甲骨文唯一支持的版本"
     },
     {
-     "title": "The Grug Brained AI-Developer: An LLM Appendix",
-     "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-     "pubDate": "Fri, 25 Dec 2026 14:59:14 +0000",
-     "summary": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 30 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "Grug Brained AI 开发人员：LLM 附录"
-    },
-    {
      "title": "Found a backdoor on my NixOS laptop",
      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
      "pubDate": "Fri, 25 Dec 2026 14:59:10 +0000",
-     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 140 # Comments: 42",
+     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 160 # Comments: 53",
      "source": "Hacker News",
      "zh": "在我的 NixOS 笔记本电脑上发现后门"
     },
@@ -1794,36 +1834,12 @@ window.INDUSTRY_DATA = {
      "zh": "Coinbase 表示，在分析师标记出约 8000 万美元的提款后，攻击者利用漏洞窃取了“少量”公司现金，而不是客户资金（Helen Partz/Cointelegraph）"
     },
     {
-     "title": "圣诞十二日？12只值得持有到2027年的“礼物股”",
-     "link": "https://www.tmtpost.com/8253761.html",
-     "pubDate": "Fri, 25 Dec 2026 22:26:27 +0800",
-     "summary": "送你一份小礼物：从罗素1000指数成分股中挑出的12只股票，华尔街如今对它们的青睐程度比一年前更高。",
-     "source": "钛媒体",
-     "zh": "圣诞十二日？12只值得持有到2027年的“礼物股”"
-    },
-    {
-     "title": "Coinbase Hack – $80M+ Stolen",
-     "link": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-     "pubDate": "Fri, 25 Dec 2026 14:24:43 +0000",
-     "summary": "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 82 # Comments: 10",
-     "source": "Hacker News",
-     "zh": "Coinbase 黑客攻击 – 价值 8000 万美元以上被盗"
-    },
-    {
      "title": "China threatens \"resolute countermeasures\" if Trump signs the chip controls bill; Trump earlier played down risks, saying \"China and I have a good relationship\" (Reuters)",
      "link": "https://www.techmeme.com/261225/p8#a261225p8",
      "pubDate": "Fri, 25 Dec 2026 09:20:01 -0500",
      "summary": "Reuters : China threatens &ldquo;resolute countermeasures&rdquo; if Trump signs the chip controls bill; Trump earlier played down risks, saying &ldquo;China and I have a good relationship&rdquo; &nbsp; &mdash;&nbsp; US President Donald Trump said on Thursday he would sign legislation tightening rest",
      "source": "Techmeme",
      "zh": "如果特朗普签署芯片控制法案，中国威胁“坚决反制”；特朗普早些时候淡化了风险，称“中国和我有着良好的关系”（路透社）"
-    },
-    {
-     "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
-     "link": "https://github.com/cl3m/swift-native",
-     "pubDate": "Fri, 25 Dec 2026 14:02:29 +0000",
-     "summary": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity. Comments U",
-     "source": "Hacker News",
-     "zh": "Show HN：Swift Native – Swift 中的 iOS 和 Android 应用程序，支持热重载"
     },
     {
      "title": "Sources: the Frontier Model Forum is coordinating AI firms&apos; compliance with Trump&apos;s voluntary safety accord, retaining outside counsel to formalize its work (The Information)",
@@ -1898,28 +1914,12 @@ window.INDUSTRY_DATA = {
      "zh": "FSD正开向全球，谁来给中国的智驾定价？"
     },
     {
-     "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-     "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-     "pubDate": "Fri, 25 Dec 2026 11:00:28 +0000",
-     "summary": "This holiday season, give the gift of repairability.",
-     "source": "Ars Technica",
-     "zh": "我的烟雾报警器像一盒牛奶一样过期了——你的节日小玩意不必这样"
-    },
-    {
-     "title": "Folding Phones Finally Broke Through in 2026",
-     "link": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
-     "pubDate": "Fri, 25 Dec 2026 11:00:00 +0000",
-     "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
-     "source": "WIRED",
-     "zh": "折叠手机终于在 2026 年取得突破"
-    },
-    {
-     "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
-     "link": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
-     "pubDate": "Fri, 25 Dec 2026 11:00:00 +0000",
-     "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
-     "source": "WIRED",
-     "zh": "今年每个品牌都承诺解决您的滚动问题"
+     "title": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
+     "link": "https://www.tmtpost.com/8252822.html",
+     "pubDate": "Fri, 25 Dec 2026 19:07:08 +0800",
+     "summary": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
+     "source": "钛媒体",
+     "zh": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意"
     }
    ]
   },
@@ -2178,6 +2178,54 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Brookstone Intermediate Bond ETF declares $0.1514 dividend",
+     "link": "https://seekingalpha.com/news/4686718-brookstone-intermediate-bond-etf-declares-0_1514-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 11:26:15 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Brookstone Intermediate Bond ETF 宣布股息 0.1514 美元"
+    },
+    {
+     "title": "Brookstone Dividend Stock ETF declares $0.0809 dividend",
+     "link": "https://seekingalpha.com/news/4686717-brookstone-dividend-stock-etf-declares-0_0809-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 11:25:58 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Brookstone Dividend Stock ETF 宣布股息 0.0809 美元"
+    },
+    {
+     "title": "Brookstone Opportunities ETF declares $0.1143 dividend",
+     "link": "https://seekingalpha.com/news/4686716-brookstone-opportunities-etf-declares-0_1143-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 11:25:42 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Brookstone Opportunities ETF 宣布股息 0.1143 美元"
+    },
+    {
+     "title": "Brookstone Ultra-Short Bond ETF declares $0.1183 dividend",
+     "link": "https://seekingalpha.com/news/4686715-brookstone-ultra-short-bond-etf-declares-0_1183-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 11:25:27 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Brookstone 超短期债券 ETF 宣布股息 0.1183 美元"
+    },
+    {
+     "title": "Brookstone Value Stock ETF declares $0.042 dividend",
+     "link": "https://seekingalpha.com/news/4686714-brookstone-value-stock-etf-declares-0_042-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 11:25:11 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Brookstone 价值股票 ETF 宣布派息 0.042 美元"
+    },
+    {
+     "title": "Brookstone Yield ETF declares $0.0634 dividend",
+     "link": "https://seekingalpha.com/news/4686713-brookstone-yield-etf-declares-0_0634-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 11:24:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Brookstone Yield ETF 宣布股息 0.0634 美元"
+    },
+    {
      "title": "中国证监会主席吴清带队，分别赴央行、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长深入交流",
      "link": "https://stock.eastmoney.com/news/11215,202612253964690979.html",
      "pubDate": "Fri, 25 Dec 2026 23:58:20 +0800",
@@ -2354,22 +2402,6 @@ window.INDUSTRY_DATA = {
      "zh": "盟科药业：股东会审议通过《关于调整董事会结构、修订〈公司章程〉及办理工商变更登记的议案》等议案"
     },
     {
-     "title": "Ban, copy, deals, and quotas: Competing playbooks against China's auto rise",
-     "link": "https://seekingalpha.com/news/4686706-ban-copy-deals-and-quotas-competing-playbooks-against-chinas-auto-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 08:15:02 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "禁令、仿制、交易和配额：对抗中国汽车崛起的竞争策略"
-    },
-    {
-     "title": "From Soldier Field to Brazil: Netflix's big sports push",
-     "link": "https://seekingalpha.com/news/4686654-from-soldier-field-to-brazil-netflixs-big-sports-push?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 08:00:50 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "从士兵场到巴西：Netflix 大力推动体育运动"
-    },
-    {
      "title": "12月25日东方财富财经晚报（附新闻联播）",
      "link": "https://finance.eastmoney.com/news/1353,202612253964546879.html",
      "pubDate": "Fri, 25 Dec 2026 21:00:00 +0800",
@@ -2384,38 +2416,6 @@ window.INDUSTRY_DATA = {
      "summary": "沪深两市多家上市公司12月25日晚间发布重要公告，以下为利好的消息汇总： 仁信新材 ：拟定增募资不超3亿元 用于光学级PMMA树脂 新材料 项目 仁信新材 (301395)12月25日公告，公司拟以简易程序向特定对象发行股票，募资不超过3亿元，用于聚苯 新材料 一体化10万吨/年光学级PMMA树脂 新材料 项目。 西安奕材：拟约60亿元投建奕斯伟武汉硅材料基地扩产项目 西安奕材(688783)12月25日公告，公司拟对奕斯伟武汉硅材料基地项目进行扩产。扩产项目总投资约60亿元，其中资本金20亿元。资本金中，武汉东湖新技术开发区管理委员会投资平台向武汉奕斯伟材料科技有限公司（简称“武汉奕材”）股",
      "source": "东方财富资讯",
      "zh": "12月25日晚间上市公司利好消息一览(附名单)"
-    },
-    {
-     "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-     "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-     "pubDate": "Fri, 25 Dec 2026 12:30:00 GMT",
-     "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-     "source": "MarketWatch",
-     "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我应该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
-    },
-    {
-     "title": "斥资11.55亿元！京仪装备拟投建高端半导体设备项目",
-     "link": "https://stock.eastmoney.com/news/11134,202612253964554521.html",
-     "pubDate": "Fri, 25 Dec 2026 20:24:43 +0800",
-     "summary": "京仪装备 宣布总投资约 11.55亿元 的产业化项目。 京仪装备 今日晚间公告称，该公司拟在北京经济技术开发区投资建设高端 半导体 设备产业化项目，并与北京经济技术开发区管理委员会签订相关合作协议。 京仪装备 称，该项目计划建设高端 半导体 专用温控设备与 半导体 专用真空泵产能，该项目系为进一步拓宽公司业务布局，把握市场发展机遇，有助于完善公司产品结构，提升半导体 专用设备 配套能力，巩固并提升公司在半导体 专用设备 领域的市场地位与核心竞争力。 公告显示，该项目投资总额约为人民币11.55亿元，预计整体建设周期为4年。 在技术布局方面，京仪装备表示，该公司在现有产品与主流半导体工艺设备的适",
-     "source": "东方财富资讯",
-     "zh": "斥资11.55亿元！京仪装备拟投建高端半导体设备项目"
-    },
-    {
-     "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-     "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-     "pubDate": "Fri, 25 Dec 2026 12:00:01 GMT",
-     "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
-     "source": "CNBC",
-     "zh": "人工智能正在加速网络攻击。剧本看起来很熟悉"
-    },
-    {
-     "title": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
-     "link": "https://finance.eastmoney.com/news/1345,202612253964529182.html",
-     "pubDate": "Fri, 25 Dec 2026 19:52:39 +0800",
-     "summary": "问：美东时间12月24日，美国总统特朗普接受媒体采访表示，尽管担忧国会通过的《2026年出口管制现代化法案》可能引发诸多问题，但仍将签署该法案。请问中方对此有何评论？ 答：我们注意到有关情况。中方已多次就此阐明严正立场。中方重申，美国会推动的相关立法严重干涉他国主权，严重破坏国际经贸秩序，严重冲击全球产供链稳定，严重阻碍科技普惠发展与良性竞争，我们对此坚决反对。中方必将坚决反制，坚定维护国家主权、安全、发展利益。 美相关立法如若实施，必将引发国际产供链的巨大震荡和混乱，美方对此应承担全部责任。 （文章来源：商务部网站）",
-     "source": "东方财富资讯",
-     "zh": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问"
     }
    ]
   },

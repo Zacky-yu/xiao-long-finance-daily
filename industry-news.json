@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/26 05:51:59",
+ "generated_at": "2026/12/26 06:12:01",
  "recent_days": 7,
  "industries": [
   {
@@ -465,6 +465,14 @@
      "zh": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience"
     },
     {
+     "title": "Congress Is Sleepwalking Into War With China",
+     "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+     "pubDate": "Wed, 23 Dec 2026 14:03:11 GMT",
+     "summary": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
+     "source": "SemiAnalysis",
+     "zh": "Congress Is Sleepwalking Into War With China"
+    },
+    {
      "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
      "link": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
      "pubDate": "Wed, 23 Dec 2026 13:00:00 +0000",
@@ -487,14 +495,6 @@
      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
-    },
-    {
-     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
-     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
-     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
-     "source": "Semiconductor Engineering",
-     "zh": "Chip Industry Technical Paper Roundup: Dec. 23"
     }
    ]
   },
@@ -801,6 +801,14 @@
    "total": 9,
    "items": [
     {
+     "title": "World’s Largest Wind Farm Begins Operations in North Sea",
+     "link": "https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html",
+     "pubDate": "Fri, 25 Dec 2026 16:00:00 -0600",
+     "summary": "The blades have started turning on the world’s largest wind farm, located about 74 miles off England’s Norfolk coast. First power was generated from the Hornsea 3 offshore wind farm project, which is jointly owned by Denmark’s Ørsted and Apollo-managed funds. The site covers about 269 square miles o",
+     "source": "OilPrice",
+     "zh": "World’s Largest Wind Farm Begins Operations in North Sea"
+    },
+    {
      "title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
      "link": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
      "pubDate": "Fri, 25 Dec 2026 14:00:00 -0600",
@@ -999,14 +1007,6 @@
      "summary": "Wall Street is split on whether AI revenue will grow fast enough to pay for the data center buildout, which is the trillion-dollar question for future gas demand. The hyperscalers, a group Morningstar counts as including SpaceX, will spend about $900 billion on capex this year, and 2026 is \"the firs",
      "source": "OilPrice",
      "zh": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself"
-    },
-    {
-     "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
-     "link": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
-     "pubDate": "Wed, 23 Dec 2026 17:00:00 -0600",
-     "summary": "Two months ago, the price of liquefied gas on the Asian spot market topped $30 per million British thermal units, as war-driven supply disruption weighed on market balance. Now, there's talk about a glut and dropping prices. In late October, the price of a ton of LNG in Asia surged past $30 per mmBt",
-     "source": "OilPrice",
-     "zh": "$320 Billion LNG Investment Boom Revives Oversupply Fears"
     },
     {
      "title": "My year-end gratitude list for California’s clean energy wins",
@@ -1281,14 +1281,6 @@
      "zh": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel"
     },
     {
-     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
-     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
-     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
-     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "美国宇航局在文件中概述了月球基地到火星的计划；确定月球探索的技术差距"
-    },
-    {
      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
      "pubDate": "Thu, 24 Dec 2026 13:35:32 +0000",
@@ -1337,14 +1329,6 @@
      "zh": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars"
     },
     {
-     "title": "Humanity now has its first Fully Recoverable Rocket",
-     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
-     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
-     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Humanity now has its first Fully Recoverable Rocket"
-    },
-    {
      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
      "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
      "pubDate": "Wed, 23 Dec 2026 17:00:09 +0000",
@@ -1375,14 +1359,6 @@
      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
      "source": "Spaceflight Now",
      "zh": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher"
-    },
-    {
-     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
-     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
-     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship"
     },
     {
      "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
@@ -1425,14 +1401,6 @@
      "zh": "2026 Wrapped: Launch Crunch"
     },
     {
-     "title": "International Space Station down to one coolant loop after failure",
-     "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
-     "pubDate": "Tue, 22 Dec 2026 05:26:53 +0000",
-     "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "International Space Station down to one coolant loop after failure"
-    },
-    {
      "title": "Arianespace launch of Metop-SGB1 delayed to January",
      "link": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
      "pubDate": "Sun, 20 Dec 2026 23:40:59 +0000",
@@ -1449,12 +1417,12 @@
      "zh": "SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16"
     },
     {
-     "title": "Starship Flight 16 conducts first double catch mission",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-     "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
-     "summary": "SpaceX has made spaceflight history on Starship Flight 16, catching both Super Heavy Booster 23… The post Starship Flight 16 conducts first double catch mission appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 conducts first double catch mission"
+     "title": "SpaceX launches Amazon Leo satellites from Florida",
+     "link": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
+     "pubDate": "Fri, 18 Dec 2026 22:46:37 +0000",
+     "summary": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station occurred at 6:18 a.m. EST (1118 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches Amazon Leo satellites from Florida"
     }
    ]
   },
@@ -1676,7 +1644,7 @@
      "title": "/visualize (open-source skill to visualize anything)",
      "link": "https://aaryan1524.github.io/Visualize/",
      "pubDate": "Fri, 25 Dec 2026 21:11:10 +0000",
-     "summary": "Article URL: https://aaryan1524.github.io/Visualize/ Comments URL: https://news.ycombinator.com/item?id=51053961 Points: 7 # Comments: 0",
+     "summary": "Article URL: https://aaryan1524.github.io/Visualize/ Comments URL: https://news.ycombinator.com/item?id=51053961 Points: 19 # Comments: 2",
      "source": "Hacker News",
      "zh": "/visualize (open-source skill to visualize anything)"
     },
@@ -1692,7 +1660,7 @@
      "title": "Recreation of the EIM-1 wedding alignment incident",
      "link": "https://heartofthelake.art/",
      "pubDate": "Fri, 25 Dec 2026 20:44:57 +0000",
-     "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 8 # Comments: 4",
+     "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 10 # Comments: 4",
      "source": "Hacker News",
      "zh": "Recreation of the EIM-1 wedding alignment incident"
     },
@@ -1700,7 +1668,7 @@
      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
      "link": "https://github.com/daedlock/hyperbox",
      "pubDate": "Fri, 25 Dec 2026 20:26:59 +0000",
-     "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 14 # Comments: 2",
+     "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 25 # Comments: 5",
      "source": "Hacker News",
      "zh": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
     },
@@ -1708,7 +1676,7 @@
      "title": "I Built a Ruby Compiler",
      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
      "pubDate": "Fri, 25 Dec 2026 20:05:39 +0000",
-     "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 43 # Comments: 37",
+     "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 48 # Comments: 38",
      "source": "Hacker News",
      "zh": "I Built a Ruby Compiler"
     },
@@ -1716,7 +1684,7 @@
      "title": "Hy4.1 Flash",
      "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
      "pubDate": "Fri, 25 Dec 2026 19:50:33 +0000",
-     "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 51 # Comments: 6",
+     "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 63 # Comments: 6",
      "source": "Hacker News",
      "zh": "Hy4.1 Flash"
     },
@@ -1724,7 +1692,7 @@
      "title": "Jev 1.16",
      "link": "https://typesafe.ai/blog/jev-1-16",
      "pubDate": "Fri, 25 Dec 2026 19:15:02 +0000",
-     "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 93 # Comments: 50",
+     "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 100 # Comments: 55",
      "source": "Hacker News",
      "zh": "Jev 1.16"
     },
@@ -2169,6 +2137,14 @@
    "total": 13,
    "items": [
     {
+     "title": "Meta新闻授权合同曝光，仅一家媒体的年费就超1亿人民币",
+     "link": "https://wallstreetcn.com/articles/3788953",
+     "pubDate": "Sat, 26 Dec 2026 05:55:19 +0800",
+     "summary": "最新曝光的法庭文件罕见揭示了科技巨头为AI模型获取新闻内容的真实定价，Meta每年的新闻授权支出已超过1亿美元。 12月23日，《Entrepreneur》杂志出版商Entrepreneur Media向美国加州北区联邦地区法院提交的诉讼文件显示，Meta于2024年10月与一家未具名新闻机构签署授权协议，年费总额高达1559万美元（约合人民币1.04亿元）。 此外，Meta授权负责人在证词中透露，公司新闻授权交易的年化支出规模“超过1亿美元”。 文件同时披露，Meta内部员工曾明确警示，其AI工具正截留出版商的网络流量，导致“我们在没有分享收益的情况下从其内容中获益”。 对投资者而言，这起诉",
+     "source": "华尔街见闻",
+     "zh": "Meta新闻授权合同曝光，仅一家媒体的年费就超1亿人民币"
+    },
+    {
      "title": "伊朗警告美国：若再袭将摧毁美在中东AI数据中心，军舰是潜在目标",
      "link": "https://wallstreetcn.com/articles/3788955",
      "pubDate": "Sat, 26 Dec 2026 05:48:15 +0800",
@@ -2177,44 +2153,52 @@
      "zh": "伊朗警告美国：若再袭将摧毁美在中东AI数据中心，军舰是潜在目标"
     },
     {
-     "title": "以防长要求调查内塔尼亚胡卸任前下令打击伊朗一事",
-     "link": "https://finance.eastmoney.com/news/1351,202612263964709144.html",
-     "pubDate": "Sat, 26 Dec 2026 05:31:11 +0800",
-     "summary": "当地时间25日， 总台记者 获悉，以色列国防部长利伯曼已致函总检察长加莉·巴哈拉夫-米亚拉，要求调查反对党领袖内塔尼亚胡是否在卸任总理前违法下达打击伊朗的命令。 利伯曼在信中称，内塔尼亚胡于12月9日，即其担任总理的最后一个完整工作日，命令以军在三天内打击伊朗，即使没有美国支持也要行动。他认为，下令时机令人严重怀疑该决定涉及政治及其他无关因素，可能意在阻挠新政府成立或迫使新政府陷入复杂安全局面。 利伯曼还指称，内塔尼亚胡下令前，未按法律要求获得政府或安全内阁的正式战争授权。 他要求立即核查事件经过、命令合法性、下令背景、决策过程及动机，并尽快决定是否启动刑事调查。 信中称，利伯曼在12月11日",
+     "title": "持续用力、突出提效 更加积极有效的财政政策如何落地",
+     "link": "https://finance.eastmoney.com/news/1352,202612263964710088.html",
+     "pubDate": "Sat, 26 Dec 2026 05:47:47 +0800",
+     "summary": "12月24日至25日，全国财政工作会议在北京举行。中央经济工作会议要求的“更加积极有效的财政政策”如何落地？此次会议给出更加明确的“计划书”和“施工图”。 优化实施财政金融协同促内需政策 财政部部长蓝佛安表示，2027年财政政策更加积极有效，既要 持续用力 ，用好用足政策空间，加强年度间政策衔接，保持适当支出强度；更要 突出提效 ，紧扣当前经济发展中最主要的问题，精准发力、协同施策、强化管理，使政策效果更好、资金效益更高。 发挥财政资金撬动引导作用，大力提振居民消费和民间投资。当前财政支持扩内需的重头戏是要优化实施财政金融协同促内需政策。同时，要更好实施以旧换新政策，优化支持范围和补贴标准等。",
      "source": "东方财富股票",
-     "zh": "以防长要求调查内塔尼亚胡卸任前下令打击伊朗一事"
+     "zh": "持续用力、突出提效 更加积极有效的财政政策如何落地"
     },
     {
-     "title": "富时A50期指连续夜盘收涨0.06%",
-     "link": "https://finance.eastmoney.com/news/11233,202612263964708990.html",
-     "pubDate": "Sat, 26 Dec 2026 05:19:03 +0800",
-     "summary": "富时A50期指连续夜盘收涨0.06%，报12691点。 （文章来源：财联社）",
+     "title": "中央企业资产总额首超百万亿元",
+     "link": "https://finance.eastmoney.com/news/1352,202612263964709938.html",
+     "pubDate": "Sat, 26 Dec 2026 05:47:47 +0800",
+     "summary": "本报北京12月25日电 （记者李心萍） 记者从中央企业负责人会议获悉：前11月，中央企业实现增加值9.9万亿元，利润总额2.4万亿元，完成新兴产业投资1.9万亿元，中央企业资产总额首次超过百万亿元。 发展质量不断提升。前11月，中央企业年化全员劳动生产率85.5万元/人、同比增长4.8%，营业收现率119.8%、同比提高4.6个百分点。 创新能力持续提高。前11月，中央企业研发经费投入8935.5亿元、同比增长0.6%；其中，基础研究投入823.2亿元、同比增长6.5%。 原创技术策源地建设第一阶段取得标志性成果384项；组建中央企业科技成果产业化联合体，开放中试服务近2000项；深入实施科技",
      "source": "东方财富股票",
-     "zh": "富时A50期指连续夜盘收涨0.06%"
+     "zh": "中央企业资产总额首超百万亿元"
     },
     {
-     "title": "富时A50期指连续夜盘收涨0.06%，报12691点",
-     "link": "https://finance.eastmoney.com/news/1351,202612263964709065.html",
-     "pubDate": "Sat, 26 Dec 2026 05:15:32 +0800",
-     "summary": "富时A50期指连续夜盘收涨0.06%，报12691点。 （文章来源： 东方财富 (国际)快讯）",
+     "title": "辅助推进黎曼猜想证明、批量发布论文手稿……AI给数学带来的连续冲击引发关注 “AI数学家”袭来，人类数学家何为（瞰前沿）",
+     "link": "https://finance.eastmoney.com/news/1348,202612263964710169.html",
+     "pubDate": "Sat, 26 Dec 2026 05:47:46 +0800",
+     "summary": "数学领域，迎来一次次猛烈冲击：11月20日，一家 人工智能 （AI）企业的数学家称与AI模型合作，找到黎曼猜想的证明，并公开了4页说明和约1700万行代码。在此之前，有AI企业一次性发布700余篇论文手稿，涵盖数论、几何、代数等领域。 这些连续突破，迅速引起数学界乃至全社会关注。当AI能够辅助解决数学难题，会带来怎样的挑战与机遇？面对“AI数学家”，人类数学家怎么想？ 冲击还是机遇？ 更强的工具，让我们敢于提出更大的问题 也许科学真理是无穷的，也许AI无法掌握已知的所有知识，但AI正通过强大算力，聚合起人类文明行驶至今的智识，并进一步打开人类的想象力。 那么，对人类数学家而言，AI是冲击还是机",
      "source": "东方财富股票",
-     "zh": "富时A50期指连续夜盘收涨0.06%，报12691点"
+     "zh": "辅助推进黎曼猜想证明、批量发布论文手稿……AI给数学带来的连续冲击引发关注 “AI数学家”袭来，人类数学家何为（瞰前沿）"
     },
     {
-     "title": "伊朗称两艘油轮在霍尔木兹海峡以东海域起火",
-     "link": "https://finance.eastmoney.com/news/1351,202612263964708180.html",
-     "pubDate": "Sat, 26 Dec 2026 05:06:06 +0800",
-     "summary": "当地时间25日晚，伊朗军队海军称当天21时40分至22时45分之间，两艘油轮在霍尔木兹海峡以东海域起火。 伊朗海军强调，维护霍尔木兹海峡的海上安全、遵守既定法规与指令，是一项不可推卸的责任。伊朗军方敦促各船只避免进入禁航区，并确保其航线与武装部队保持协调，同时符合相关法规要求。 （文章来源：央视新闻客户端）",
+     "title": "安徽多方位满足群众“住有宜居”需求 对标高品质 建设“好房子”（深阅读）",
+     "link": "https://finance.eastmoney.com/news/11261,202612263964709839.html",
+     "pubDate": "Sat, 26 Dec 2026 05:47:46 +0800",
+     "summary": "近日举行的中央经济工作会议提出，“完善住房需求支持政策，鼓励地方积极探索城市更新可持续发展模式”。“十五五”规划纲要提出，“建设安全舒适绿色智慧的‘好房子’”。 近年来，安徽积极推进“好房子”建设，在提升品质、增加供给、问需于民等方向上发力，逐渐探索出一条覆盖新房建设、旧房改造、保障房提质的实践路径，推动居民住房需求从“住有所居”迈向“住有宜居”。 新房建设注重品质 雨天，在合肥市中海悦府小区半地下车库，空气比户外干爽得多。 “就是梅雨天，也不用担心车子受潮。”小区业主王海超说。原来，小区车库不再采取“全地下形态”，而是整体抬高，以利于通风、采光、避免雨水倒灌，其内部还安装了除湿机，使地面能够",
      "source": "东方财富股票",
-     "zh": "伊朗称两艘油轮在霍尔木兹海峡以东海域起火"
+     "zh": "安徽多方位满足群众“住有宜居”需求 对标高品质 建设“好房子”（深阅读）"
     },
     {
-     "title": "据半岛电视台：卡塔尔外交部表示就伊朗袭击卡塔尔天然气运输船一事向联合国及安理会致函",
-     "link": "https://finance.eastmoney.com/news/1351,202612263964708396.html",
-     "pubDate": "Sat, 26 Dec 2026 05:05:53 +0800",
-     "summary": "据半岛电视台：卡塔尔外交部表示已就伊朗袭击卡塔尔 天然气 运输船“北方号”（Al Shamal）一事，向联合国及安理会致函，要求伊朗立即停止针对邻国的一切敌对行动。 （文章来源：金十数据快讯）",
+     "title": "首批商业航天公共试验与中试验证平台目录发布",
+     "link": "https://finance.eastmoney.com/news/1355,202612263964709738.html",
+     "pubDate": "Sat, 26 Dec 2026 05:47:46 +0800",
+     "summary": "本报北京电 （记者李君强）国家航天局近日发布首批 商业航天 公共试验与中试验证平台目录。 为统筹解决 商业航天 企业试验验证难、创新成本高和试验验证平台建设散等痛点，避免低水平重复建设，国家航天局组织编制首批 商业航天 公共试验与中试验证平台创建指南，并在2026年中国航天日活动期间公开发布。经评估遴选，形成首批平台目录。 首批平台聚焦商业液体运载火箭动力系统及发动机试验、商业运载火箭和卫星 综合 环境试验两个方面，涵盖商业液体运载火箭动力系统等7个公共试验与中试验证平台。各平台将建立开放共享机制，面向商业航天企事业单位提供优质公共试验服务，助力商业航 天安 全可控、集约高效、健康有序发展。 ",
      "source": "东方财富股票",
-     "zh": "据半岛电视台：卡塔尔外交部表示就伊朗袭击卡塔尔天然气运输船一事向联合国及安理会致函"
+     "zh": "首批商业航天公共试验与中试验证平台目录发布"
+    },
+    {
+     "title": "杭州临平 立足长三角沃土推进“AI+” 激活全域新质生产力",
+     "link": "https://finance.eastmoney.com/news/11134,202612263964709665.html",
+     "pubDate": "Sat, 26 Dec 2026 05:47:45 +0800",
+     "summary": "制造业是我国经济命脉所系，是立国之本、强国之基。“十五五”开局之年，我国持续推进 新型工业化 ，加快发展新质生产力，推动制造业高端化、智能化、绿色化发展不断取得新突破。当前，浙江省正全力建设全球先进制造业基地，扛起“经济大省挑大梁”的责任担当。 浙江省杭州市临平区，地处长三角G60科创走廊、杭州城东智造大走廊与城西科创大走廊“三廊交汇处”，是浙江省制造业的重要板块，现有规模以上工业企业800余家以及一批先进制造业企业， 高端装备 等3个产业集群达千亿级，正推进以算力小镇、鼎湖科技岛、杭州市具身智能核心零部件产业园为主体的“3+N”新兴科创社区建设。今年以来，临平区立足“深度融沪桥头堡、产城融合",
+     "source": "东方财富股票",
+     "zh": "杭州临平 立足长三角沃土推进“AI+” 激活全域新质生产力"
     },
     {
      "title": "标普七个交易日反弹8%，对冲基金却又开始做空了",
@@ -2353,14 +2337,6 @@
      "zh": "莫让消费者被“智能推荐”误导"
     },
     {
-     "title": "黄金势创13年来最差年度表现，华尔街押注明年反弹，多家大行看至5000美元",
-     "link": "https://wallstreetcn.com/articles/3788944",
-     "pubDate": "Fri, 25 Dec 2026 23:50:08 +0800",
-     "summary": "经历了13年来最惨烈的年度抛售后，华尔街仍然看好黄金，预计随着美国货币政策转向宽松，叠加全球央行持续购金及黄金ETF需求回升，金价有望在2027年重拾涨势。 据英国《金融时报》对华尔街分析师进行的一项调查， 受访分析师对2027年底金价的预测中值约为4500美元/盎司，较当前水平有约24%的上涨空间。 其中， 高盛预计，金价将在2027年底逐步攀升至4650美元，并于2028年底进一步涨至5600美元。美国银行、德意志银行和瑞银均预计金价将重返5000美元，渣打银行则给出了高达5100美元的目标价。 不过，黄金的反弹之路可能并不平坦。 多数分析师预计，2027年上半年，美国利率仍将对金价构成压",
-     "source": "华尔街见闻",
-     "zh": "黄金势创13年来最差年度表现，华尔街押注明年反弹，多家大行看至5000美元"
-    },
-    {
      "title": "重庆江北国际机场年旅客吞吐量突破5000万人次",
      "link": "http://www.eeo.com.cn/2026/1225/1140634.shtml",
      "pubDate": "Fri, 25 Dec 2026 23:26:16 +0800",
@@ -2399,14 +2375,6 @@
      "summary": "证券日报网讯12月25日，必贝特发布公告称，公司收到国家药品监督管理局（NMPA）签发的《受理通知书》，公司自主研发的PCSK9/Lp(a)双靶点小干扰RNA（siRNA）药物BEBT-706用于治疗伴有脂蛋白(a)水平升高且低密度脂蛋白胆固醇水平高于其个体治疗目标的成年患者的临床试验申请已获正式受理。 （编辑 袁冠琳）",
      "source": "经济观察网",
      "zh": "必贝特：收到国家药品监督管理局签发的《受理通知书》"
-    },
-    {
-     "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-     "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-     "pubDate": "Fri, 25 Dec 2026 13:30:00 GMT",
-     "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-     "source": "MarketWatch",
-     "zh": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
     }
    ]
   },

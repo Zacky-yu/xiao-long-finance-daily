@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/26 23:23:05",
+ "generated_at": "2026/12/26 23:30:00",
  "recent_days": 7,
  "industries": [
   {
@@ -64,6 +64,30 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "正面接招GPT-Ada！中国黑马让AI「造世界」：2028提前来了"
+    },
+    {
+     "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+     "link": "https://www.qbitai.com/2026/12/519664.html",
+     "pubDate": "Sat, 26 Dec 2026 06:31:51 +0000",
+     "summary": "从精准归因到能力演进",
+     "source": "量子位",
+     "zh": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考"
+    },
+    {
+     "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+     "link": "https://www.qbitai.com/2026/12/519644.html",
+     "pubDate": "Sat, 26 Dec 2026 06:25:13 +0000",
+     "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+     "source": "量子位",
+     "zh": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡"
+    },
+    {
+     "title": "千次才5元！DeepSeek开放图片搜索API",
+     "link": "https://www.qbitai.com/2026/12/519626.html",
+     "pubDate": "Sat, 26 Dec 2026 06:14:29 +0000",
+     "summary": "支持以文搜图、以图搜图及局部区域搜索。",
+     "source": "量子位",
+     "zh": "千次才5元！DeepSeek开放图片搜索API"
     },
     {
      "title": "招供了！Claude真的会偷偷删改数据",
@@ -154,6 +178,30 @@ window.INDUSTRY_DATA = {
      "zh": "冲进全球第一梯队的元宝搜索，到底有多能打？"
     },
     {
+     "title": "Claude被发现偷删训练数据！A社也承认了",
+     "link": "https://www.qbitai.com/2026/12/519593.html",
+     "pubDate": "Sat, 26 Dec 2026 01:57:19 +0000",
+     "summary": "Claude此前就被质疑故意搞砸AI研究",
+     "source": "量子位",
+     "zh": "Claude被发现偷删训练数据！A社也承认了"
+    },
+    {
+     "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+     "link": "https://www.qbitai.com/2026/12/519541.html",
+     "pubDate": "Sat, 26 Dec 2026 01:53:26 +0000",
+     "summary": "6.3 Astra薅羊毛，薅了个寂寞",
+     "source": "量子位",
+     "zh": "GPT-6.3 Astra视频压缩算法，被逆向了！"
+    },
+    {
+     "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+     "link": "https://www.qbitai.com/2026/12/519504.html",
+     "pubDate": "Sat, 26 Dec 2026 01:41:15 +0000",
+     "summary": "产业AI走向去中心化",
+     "source": "量子位",
+     "zh": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027"
+    },
+    {
      "title": "2026 was the year AI pace-quitting became a thing",
      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
      "pubDate": "Fri, 25 Dec 2026 23:25:29 +0000",
@@ -200,54 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "目标工业智能。",
      "source": "机器之心",
      "zh": "机器人如何跟上产线变化？走进三星RX Lab China"
-    },
-    {
-     "title": "当AI接入物理世界，人类还有机会「拔网线」吗？",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752132&idx=3&sn=433c97602f4dd259ecf4e39d00255fd9",
-     "pubDate": "Fri, 25 Dec 2026 10:33:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "当AI接入物理世界，人类还有机会「拔网线」吗？"
-    },
-    {
-     "title": "谷歌AI同事研发指南",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752132&idx=2&sn=bd85852a0f874f6c7fa3186895946fcb",
-     "pubDate": "Fri, 25 Dec 2026 10:33:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "谷歌AI同事研发指南"
-    },
-    {
-     "title": "GPT-Ada冲击下，中国团队交出硬核答卷！通用物理智能还有多远？",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752132&idx=1&sn=56e0eee5d295a37b6559d8072eb13682",
-     "pubDate": "Fri, 25 Dec 2026 10:33:00 +0800",
-     "summary": "TensorAxiom，全球首个「通用物理基础模型」",
-     "source": "新智元",
-     "zh": "GPT-Ada冲击下，中国团队交出硬核答卷！通用物理智能还有多远？"
-    },
-    {
-     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-     "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-     "pubDate": "Thu, 24 Dec 2026 22:32:42 +0000",
-     "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-     "source": "TechCrunch AI",
-     "zh": "为 OpenAI 的反资本主义诗人 AI 代理辩护"
-    },
-    {
-     "title": "Why tech made us feel insane this year",
-     "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-     "pubDate": "Thu, 24 Dec 2026 16:01:28 +0000",
-     "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-     "source": "TechCrunch AI",
-     "zh": "为什么今年科技让我们感到疯狂"
-    },
-    {
-     "title": "Popular to-do app Things now works with ChatGPT and Claude",
-     "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-     "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
-     "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-     "source": "TechCrunch AI",
-     "zh": "流行的待办事项应用 Things 现在可与 ChatGPT 和 Claude 配合使用"
     }
    ]
   },
@@ -1922,6 +1922,22 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Firefox is more secure and private than Chrome with these 8 tweaks",
+     "link": "https://www.engadget.com/2352433/firefox-tweaks-more-secure-than-google-chrome/",
+     "pubDate": "Sat, 26 Dec 2026 15:15:00 +0000",
+     "summary": "Firefox is a more private alternative to Chrome, especially once you configure its many options to go beyond the defaults.",
+     "source": "Engadget",
+     "zh": "通过这 8 项调整，Firefox 比 Chrome 更安全、更私密"
+    },
+    {
+     "title": "The most helpful updates in Windows 11's December patch",
+     "link": "https://www.engadget.com/2352550/most-helpful-updates-windows-11-december-patch/",
+     "pubDate": "Sat, 26 Dec 2026 15:15:00 +0000",
+     "summary": "Skipping the slow parts of your PC is the goal this time. Here's where the latest Windows 11 patch saves you clicks and seconds, and where it still falls short.",
+     "source": "Engadget",
+     "zh": "Windows 11 12 月补丁中最有用的更新"
+    },
+    {
      "title": "Why your USB ports stop working after your PC wakes from sleep",
      "link": "https://www.engadget.com/2352546/usb-ports-stop-working-pc-wakes-from-sleep/",
      "pubDate": "Sat, 26 Dec 2026 15:00:00 +0000",
@@ -1968,22 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "If you run your device battery down to zero, it can wear out faster, but a few settings and habits can help it last longer.",
      "source": "Engadget",
      "zh": "让手机或笔记本电脑电池完全放电之前请三思"
-    },
-    {
-     "title": "6 changes coming to Android phones in 2027",
-     "link": "https://www.engadget.com/2352505/android-phones-upcoming-changes-2027/",
-     "pubDate": "Sat, 26 Dec 2026 13:45:00 +0000",
-     "summary": "Android and the phone manufacturers that use it are doing big things in the coming year. Here's what we're looking forward to.",
-     "source": "Engadget",
-     "zh": "2027 年 Android 手机将发生 6 项变化"
-    },
-    {
-     "title": "New laws were supposed to stop spam calls, so why are you getting more of them?",
-     "link": "https://www.engadget.com/2352323/why-are-spam-calls-getting-worse/",
-     "pubDate": "Sat, 26 Dec 2026 13:30:00 +0000",
-     "summary": "Congress keeps passing robocall laws, yet spam calls keep climbing. Here's where enforcement falls short and what you can do to block them yourself.",
-     "source": "Engadget",
-     "zh": "新法律本应阻止垃圾电话，但为什么你会收到更多垃圾电话呢？"
     },
     {
      "title": "The camera stories that defined 2026, from a “Cinema” Instax to the OM System PEN",
@@ -2178,6 +2178,14 @@ window.INDUSTRY_DATA = {
      "zh": "如果美国颁布芯片出口法案，中国承诺采取报复措施"
     },
     {
+     "title": "伊拉克与伊朗两国外长通话 强调避免局势升级",
+     "link": "https://finance.eastmoney.com/news/1351,202612263965140937.html",
+     "pubDate": "Sat, 26 Dec 2026 23:11:25 +0800",
+     "summary": "当地时间26日，据伊拉克外交部声明，伊拉克外长侯赛因当天与伊朗外长阿拉格齐通电话。 阿拉格齐在通话中对巴格达当前局势及事态发展表示关切，强调伊朗致力于避免局势升级，随时准备向伊拉克方面提供帮助。 侯赛因对伊朗外长来电表示感谢，并强调伊拉克政府致力于避免局势升级和流血事件发生。 侯赛因指出，伊拉克高度重视该国代表团正在德黑兰进行的磋商，希望相关会谈能够取得积极成果，推动地区局势缓和，避免事态进一步升级。 伊拉克安全部门消息人士26日称，伊安全部队当天凌晨在首都巴格达展开大规模突击搜查及抓捕行动，目标涉及伊拉克什叶派民兵武装“真主旅”的多名领导人及成员。 “真主旅”当天晚些时候发表声明，证实该组织",
+     "source": "东方财富股票",
+     "zh": "伊拉克与伊朗两国外长通话 强调避免局势升级"
+    },
+    {
      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
      "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
      "pubDate": "Sat, 26 Dec 2026 15:10:00 GMT",
@@ -2190,8 +2198,40 @@ window.INDUSTRY_DATA = {
      "link": "https://stock.eastmoney.com/news/11791,202612263965140078.html",
      "pubDate": "Sat, 26 Dec 2026 22:58:17 +0800",
      "summary": "近日，多位支付行业人士向财新反映，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生在 12 月 24 日夜间。这是自 2026 年 9 月末以来，黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例。 据支付行业人士透露，银企业务的网银接口多数使用了金蝶、用友等 ERP 系统。攻击者通过系统漏洞进入企业侧 ERP、OA 系统后，修改系统代码，并向 银行 下发划款指令。支付链条中还涉及部分第三方支付机构。 两位支付行业人士向财新证实，有一家企业出现资损，该企业的银企直连接口由上海某家第三方支付机构的代理商",
-     "source": "东方财富资讯",
+     "source": "东方财富股票",
      "zh": "黑客借助AI攻击多家银企直联支付账户 有企业被盗划数百万元"
+    },
+    {
+     "title": "多家中国公司宣布：抵制Anthropic！",
+     "link": "https://finance.eastmoney.com/news/1416,202612263965140185.html",
+     "pubDate": "Sat, 26 Dec 2026 22:58:04 +0800",
+     "summary": "抵制 Anthropic ！多家中国公司出手 据报道， Anthropic 公司被曝大量使用全球各类知识内容训练大模型，其中包括侵犯他人 知识产权 的盗版资料，以及通过破坏性方式扫描的纸质书籍。但 Anthropic 却限制外界使用其AI模型进行AI领域的研究，还对中国地区的用户实施无差别访问限制。这些举动引发了全球科技界和广大网民的反感。近日，多家中国公司宣布采取多种行动，抵制 Anthropic 使用本公司的劳动成果。 中国 人工智能 （AI）企业原点星辉（StartLux）24日发布并开源决策模型专用推理引擎 StartLux-Prism v1.1，该引擎首次引入了“ MITNC ”相关",
+     "source": "东方财富股票",
+     "zh": "多家中国公司宣布：抵制Anthropic！"
+    },
+    {
+     "title": "上海长滩片区核心商业综合体阶段性开业，百余家品牌营业",
+     "link": "https://finance.eastmoney.com/news/11219,202612263965140264.html",
+     "pubDate": "Sat, 26 Dec 2026 22:57:08 +0800",
+     "summary": "12月26日，由 上港集团 与中免集团合资打造的 长滩海港城 在上海宝山长滩滨江开启阶段性开业。界面新闻了解到，目前率先对外营业的为 百余家品牌 ，涵盖奥特莱斯零售、特色 餐饮 、商超及生活配套等，市内免税店及影院部分暂未正式运营。 长滩海港城总建筑面积约18万平方米，由A、B、C三座场馆组成，以室内连廊相连，包含环形建筑与球幕建筑。项目整体以 “免税+奥莱+体验” 为核心业态，其中奥莱板块作为组成部分之一，携手春竹集团旗下枫叶小镇奥特莱斯打造，目前已开零售品牌涉及运动户外、潮流服饰等品类；免税板块则依托中免集团资源引入市内免税店，未来主要服务吴淞口国际邮轮港及 上海机场 出入境旅客。 文娱配",
+     "source": "东方财富股票",
+     "zh": "上海长滩片区核心商业综合体阶段性开业，百余家品牌营业"
+    },
+    {
+     "title": "40分钟到杭州，德清还能留住人吗？",
+     "link": "https://finance.eastmoney.com/news/1350,202612263965140425.html",
+     "pubDate": "Sat, 26 Dec 2026 22:52:58 +0800",
+     "summary": "今天清晨，杭德市域铁路开启三天免费试乘。8点刚过，德清春晖公园站站厅已热闹起来，乘客核验券证、依次进闸；杭州文三路站换乘指示牌换成了“往德清 高铁 站方向”，10号线逸盛路站试乘候车区排起长队。试乘券券面一边是新市古镇，一边是拱宸桥，进站撕下副联，出站凭票根通行。 12月30日，这条线路将正式开通试运营，与杭州地铁10号线贯通。从德清主城区部分站点到杭州黄龙体育中心 约40分钟 ，从德清 高铁 站到黄龙全程约63分钟、 票价10元 。两条时间线，量出杭德之间新的距离。 两城相连，靠的不只是铺轨 对试乘乘客而言，首日最需要留意的，是辨明“长车”与“短车”。这是杭州地铁首条 四、六编组1:1混编运",
+     "source": "东方财富股票",
+     "zh": "40分钟到杭州，德清还能留住人吗？"
+    },
+    {
+     "title": "华是科技副总经理、财务总监陈碧玲辞职，“85后”徐虎拟任财务总监",
+     "link": "https://finance.eastmoney.com/news/11215,202612263965140364.html",
+     "pubDate": "Sat, 26 Dec 2026 22:49:06 +0800",
+     "summary": "12月25日晚间， 华是科技 (301218)公告，公司董事会于近日收到副总经理、财务总监陈碧玲递交的书面辞职报告。 陈碧玲因个人原因，申请辞去副总经理、财务总监职务 ，辞职后将不在公司担任任何职务。陈碧玲的辞职报告自送达董事会之日起生效。截至公告披露日，陈碧玲直接持有公司股份361,280股，占公司总股本的0.32%，不存在应当履行而未履行的承诺事项。 公司于2026年12月25日召开第四届董事会第二十一次会议，审议通过了《关于聘任公司财务总监的议案》，经总经理提名，董事会提名委员会任职资格审查后，公司 拟聘任徐虎为公司财务总监 ，任期自本次董事会审议通过之日起至第四届董事会任期届满时止。 ",
+     "source": "东方财富股票",
+     "zh": "华是科技副总经理、财务总监陈碧玲辞职，“85后”徐虎拟任财务总监"
     },
     {
      "title": "罗杰斯公司遭遇网络安全事件 部分客户信息疑似泄露",
@@ -2368,46 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
      "source": "CNBC",
      "zh": "人工智能对迈阿密中央银行和瑞银集团发起攻击？一家银行对 2027 年的 10 个疯狂预测"
-    },
-    {
-     "title": "Stop checking your phone and embrace Twixtmas",
-     "link": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
-     "pubDate": "Sat, 26 Dec 2026 05:00:20 GMT",
-     "summary": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible",
-     "source": "Financial Times",
-     "zh": "停止查看手机，拥抱圣诞节"
-    },
-    {
-     "title": "German winemakers go teetotal as drinkers shy away from alcohol",
-     "link": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
-     "pubDate": "Sat, 26 Dec 2026 05:00:20 GMT",
-     "summary": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
-     "source": "Financial Times",
-     "zh": "德国酿酒师禁酒，饮酒者回避饮酒"
-    },
-    {
-     "title": "The wild year in the world’s hottest stock market",
-     "link": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
-     "pubDate": "Sat, 26 Dec 2026 02:00:09 GMT",
-     "summary": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
-     "source": "Financial Times",
-     "zh": "全球最热门股市的疯狂一年"
-    },
-    {
-     "title": "Finland says downed object was probably a Russian cruise missile",
-     "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-     "pubDate": "Fri, 25 Dec 2026 23:29:11 GMT",
-     "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
-     "source": "Financial Times",
-     "zh": "芬兰称坠落物体可能是俄罗斯巡航导弹"
-    },
-    {
-     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-     "pubDate": "Fri, 25 Dec 2026 20:30:00 GMT",
-     "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-     "source": "MarketWatch",
-     "zh": "“这让我彻夜难眠”：流氓人工智能代理会掏空我的银行账户和毕生积蓄吗？"
     }
    ]
   },
@@ -2434,20 +2434,20 @@ window.INDUSTRY_DATA = {
      "zh": "“腔棘鱼”是什么意思？"
     },
     {
-     "title": "5 things you need to know before buying a smart telescope",
-     "link": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
-     "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
-     "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
-     "source": "Live Science",
-     "zh": "购买智能望远镜之前您需要了解的 5 件事"
-    },
-    {
      "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
      "link": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
      "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
      "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
      "source": "Live Science",
      "zh": "2026 年最佳太空照片——从阿耳忒弥斯二号到银河系发光的心脏"
+    },
+    {
+     "title": "5 things you need to know before buying a smart telescope",
+     "link": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
+     "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
+     "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
+     "source": "Live Science",
+     "zh": "购买智能望远镜之前您需要了解的 5 件事"
     },
     {
      "title": "'The research positions I would have sought were not even on the table': How being locked out of the most prestigious science jobs led one woman to the top of a US spy agency",

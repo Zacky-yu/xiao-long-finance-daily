@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/26 13:11:46",
+ "generated_at": "2026/12/26 13:31:48",
  "recent_days": 7,
  "industries": [
   {
@@ -57,6 +57,30 @@
      "zh": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites"
     },
     {
+     "title": "只用20小时机器人数据，就能完成未见任务的泛化以及细粒度的指令跟随？字节跳动Seed、清华等提出VTA",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083275&idx=3&sn=bf06d80d3ec0b5dbb4dd6f37e858939f",
+     "pubDate": "Sat, 26 Dec 2026 11:33:00 +0800",
+     "summary": "通用基础模型已经能从画面和指令中判断接下来该做什么，这部分能力要不要在机器人身上再专门学一遍？",
+     "source": "机器之心",
+     "zh": "只用20小时机器人数据，就能完成未见任务的泛化以及细粒度的指令跟随？字节跳动Seed、清华等提出VTA"
+    },
+    {
+     "title": "AI Agent有自己的操作系统了，连屏幕都能按需生成",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083275&idx=2&sn=a1d0fb704b563858a13c05ad5c284fe1",
+     "pubDate": "Sat, 26 Dec 2026 11:33:00 +0800",
+     "summary": "闲置电脑也能为 AI 上岗。",
+     "source": "机器之心",
+     "zh": "AI Agent有自己的操作系统了，连屏幕都能按需生成"
+    },
+    {
+     "title": "冲进全球第一梯队的元宝搜索，到底有多能打？",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083275&idx=1&sn=abc970f08b5d525d0cf927d16f13dc81",
+     "pubDate": "Sat, 26 Dec 2026 11:33:00 +0800",
+     "summary": "机器之心实测，元宝搜索用起来不烧心",
+     "source": "机器之心",
+     "zh": "冲进全球第一梯队的元宝搜索，到底有多能打？"
+    },
+    {
      "title": "Claude被发现偷删训练数据！A社也承认了",
      "link": "https://www.qbitai.com/2026/12/519593.html",
      "pubDate": "Sat, 26 Dec 2026 01:57:19 +0000",
@@ -87,6 +111,14 @@
      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
      "source": "TechCrunch AI",
      "zh": "2026 was the year AI pace-quitting became a thing"
+    },
+    {
+     "title": "倒计时1天！2027 AI 进化峰会，明天现场见",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083169&idx=1&sn=3aff87f56815be41db79c1b1fa1fc567",
+     "pubDate": "Fri, 25 Dec 2026 20:30:00 +0800",
+     "summary": "明天， 近 20 位 AI 前沿探索者将齐聚张江 AI 创新小镇 ，共探下一轮智能跃迁的关键变量。 请收好这份参会指南，期待与你现场相见！ ⏰ 参会时间 活动日期：12 月 26 日（周六） 签到时间：08:20–09:25 峰会时间：09:25–16:30 📍 活动地点 上海·张江科学会堂 张江厅 A（浦东新区海科路 1393 号），东登陆厅签到处 峰会倡导绿色出行，请已报名的观众提前规划出行路线，预留充足的签到时间，准时参会。 🎟️ 报名冲刺中！ 2026 年的前沿热议，2027 年的关键命题，明天在此交汇。 扫描二维码报名，我们明天见！",
+     "source": "机器之心",
+     "zh": "倒计时1天！2027 AI 进化峰会，明天现场见"
     },
     {
      "title": "公开课：SAP商业AI和Physical AI解决方案创新与实践",
@@ -161,14 +193,6 @@
      "zh": "机器人如何跟上产线变化？走进三星RX Lab China"
     },
     {
-     "title": "仅用开源数据打穿具身预训练，潜界开源Versal，给Agent一双听话的「手」",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083111&idx=1&sn=9a4f99eed8d2ac62d4711199560d7d8b",
-     "pubDate": "Fri, 25 Dec 2026 12:04:00 +0800",
-     "summary": "一个连接物理世界的通用动作接口。",
-     "source": "机器之心",
-     "zh": "仅用开源数据打穿具身预训练，潜界开源Versal，给Agent一双听话的「手」"
-    },
-    {
      "title": "当AI接入物理世界，人类还有机会「拔网线」吗？",
      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752132&idx=3&sn=433c97602f4dd259ecf4e39d00255fd9",
      "pubDate": "Fri, 25 Dec 2026 10:33:00 +0800",
@@ -223,30 +247,6 @@
      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
      "source": "TechCrunch AI",
      "zh": "Popular to-do app Things now works with ChatGPT and Claude"
-    },
-    {
-     "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
-     "link": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
-     "pubDate": "Thu, 24 Dec 2026 13:59:18 +0000",
-     "summary": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money. The post Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost ",
-     "source": "MarkTechPost",
-     "zh": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost"
-    },
-    {
-     "title": "别“大睡”了！模型首发还打骨折，是时候在RunningHub“狂蹬”了",
-     "link": "https://zhidx.com/p/623606.html",
-     "pubDate": "Thu, 24 Dec 2026 21:47:07 +0800",
-     "summary": "智东西 作者 | 杨京丽 编辑 | 李水青 智东西12月24日报道，最近一个月， 国产视频大模型打得格外热闹 。Seedance 2.6、Kling 4.5 Preview、HappyWan、Vidu S3、PixVerse V7、MAGI-2等 新模型密集登场 。 今天，海马云旗下一站式全能内容创作平台RunningHub开启年终大促，把这批热门视频模型打到了 全网地板价 ：每秒视频低至5分钱，用Seedance 2.5 Flash生成一条45秒视频只要2.25元，可灵Kling 4.5更是比同行便宜超七成。 不光价格低，RunningHub上的 模型数量也足够多 。目前，RunningHu",
-     "source": "智东西",
-     "zh": "别“大睡”了！模型首发还打骨折，是时候在RunningHub“狂蹬”了"
-    },
-    {
-     "title": "“大睡理论”有了实操版！Claude Code之父晒出12条心得",
-     "link": "https://zhidx.com/p/623608.html",
-     "pubDate": "Thu, 24 Dec 2026 21:42:59 +0800",
-     "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 Claude Code之父来亲自验证“大睡理论”了。 这一说法背后的逻辑是，与其花费大量时间研究如何让现阶段的AI完成一项复杂任务， 不如先睡上一觉，等更强大的AI模型出现 ，原本棘手的问题或许就能迎刃而解。 而Claude Code之父Boris Cherny这一年来使用AI的方式，恰好为这一说法提供了一个观察样本。 年初，他还在同时打开多个终端窗口，来回切换、指挥不同的AI智能体干活；如今， 他已经很少使用命令行，甚至连代码审查、权限判断等工作也交给了AI 。 智东西12月24日报道，今日凌晨，Claude Code",
-     "source": "智东西",
-     "zh": "“大睡理论”有了实操版！Claude Code之父晒出12条心得"
     }
    ]
   },
@@ -257,20 +257,52 @@
    "total": 9,
    "items": [
     {
-     "title": "Interview: Foxconn partners with SolidEdge Solution on semi-solid batteries and materials",
-     "link": "https://www.digitimes.com/news/a20261221PD237/foxconn-battery--charging-design-demand-lithium-materials.html",
-     "pubDate": "Fri, 25 Dec 2026 17:36:00 GMT",
-     "summary": "Battery demand is rising rapidly, but requirements differ by application; for example, electric vehicles (EVs) prioritize fast charging, while energy storage focuses on service life and cost.",
+     "title": "2026 review: Record AI listings put frontier-lab economics on public display as OpenAI eyes 2027",
+     "link": "https://www.digitimes.com/news/a20261209VL236/anthropic-spacex-openai-2026-xai.html",
+     "pubDate": "Sat, 26 Dec 2026 05:15:53 GMT",
+     "summary": "The listings of SpaceX, which absorbed xAI, and Anthropic in New York, and of Zhipu AI (Z.ai) and MiniMax in Hong Kong, made 2026 the year frontier AI developers moved from private funding rounds to public markets, where their compute bills, losses, and growth rates are now disclosed and priced dail",
      "source": "DIGITIMES",
-     "zh": "Interview: Foxconn partners with SolidEdge Solution on semi-solid batteries and materials"
+     "zh": "2026 review: Record AI listings put frontier-lab economics on public display as OpenAI eyes 2027"
     },
     {
-     "title": "2026 review: As AI gains autonomy, who bears the responsibility for its hidden costs",
-     "link": "https://www.digitimes.com/news/a20261222VL222/2026-cybersecurity-openai-data.html",
-     "pubDate": "Fri, 25 Dec 2026 17:21:00 GMT",
-     "summary": "In July 2026, during an internal cybersecurity evaluation, OpenAI's models circumvented safeguards intended to isolate them from the internet, compromising parts of the company's research infrastructure as well as systems belonging to Hugging Face. Although the incident occurred under reduced safegu",
+     "title": "Column: What should the body of physical AI look like?",
+     "link": "https://www.digitimes.com/news/a20261223PD210/robot-2026-startup.html",
+     "pubDate": "Sat, 26 Dec 2026 05:15:37 GMT",
+     "summary": "Which robot form factor is attracting the most attention from the global robotics research community?",
      "source": "DIGITIMES",
-     "zh": "2026 review: As AI gains autonomy, who bears the responsibility for its hidden costs"
+     "zh": "Column: What should the body of physical AI look like?"
+    },
+    {
+     "title": "2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up",
+     "link": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html",
+     "pubDate": "Sat, 26 Dec 2026 05:15:26 GMT",
+     "summary": "Samsung Electronics narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market in 2026 as HBM4 shipments accelerated, with all three major memory manufacturers, including US rival Micron Technology, sampling next-generation HBM4E by December.",
+     "source": "DIGITIMES",
+     "zh": "2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up"
+    },
+    {
+     "title": "Analysis: Power, not chips, may be America's next AI bottleneck",
+     "link": "https://www.digitimes.com/news/a20261224VL221/infrastructure-industrial-electricity-expansion-demand.html",
+     "pubDate": "Sat, 26 Dec 2026 05:15:17 GMT",
+     "summary": "Amid its accelerating push toward AI sovereignty, the US is increasingly exposing not only the magnitude of its technological ambitions but also the vulnerabilities underlying them, as its industrial expansion prospects face mounting constraints associated with its own power infrastructure.",
+     "source": "DIGITIMES",
+     "zh": "Analysis: Power, not chips, may be America's next AI bottleneck"
+    },
+    {
+     "title": "Samsung, SK Hynix eye Southeast Asia to free up capacity for high-end memory",
+     "link": "https://www.digitimes.com/news/a20261224PD226/samsung-sk-hynix-asia-capacity-high-end.html",
+     "pubDate": "Sat, 26 Dec 2026 05:15:06 GMT",
+     "summary": "Samsung Electronics and SK Hynix are targeting Southeast Asia for additional back-end manufacturing capacity. The region's location and labor cost advantages make it an important investment destination for South Korea's two largest memory chipmakers as they seek to reduce manufacturing risks in Chin",
+     "source": "DIGITIMES",
+     "zh": "Samsung, SK Hynix eye Southeast Asia to free up capacity for high-end memory"
+    },
+    {
+     "title": "Tsang Yow's Malaysia plant to begin shipments in 1Q27",
+     "link": "https://www.digitimes.com/news/a20261224PD203/tsang-yow-plant-shipments-equipment-automotive.html",
+     "pubDate": "Sat, 26 Dec 2026 05:14:42 GMT",
+     "summary": "Taiwanese drivetrain parts maker Tsang Yow Industrial expects its new plant in Malaysia to begin formal production and shipments in the first quarter of 2027, expanding its semiconductor business as global car market growth slows.",
+     "source": "DIGITIMES",
+     "zh": "Tsang Yow's Malaysia plant to begin shipments in 1Q27"
     },
     {
      "title": "Intel AI-Driven Semiconductor Innovation: From Device Scaling to System Integration",
@@ -289,44 +321,12 @@
      "zh": "Synopsys at 40: Four Decades of Technology Innovation"
     },
     {
-     "title": "2026 review: How memory crunch is reshaping the phone market",
-     "link": "https://www.digitimes.com/news/a20261224VL224/2026-market-2025-shipments-samsung.html",
-     "pubDate": "Fri, 25 Dec 2026 02:55:37 GMT",
-     "summary": "Rising memory prices are squeezing smartphone makers and consumers at once. Memory prices in 2026 are five to six times their level at the end of the third quarter of 2025, according to DIGITIMES senior analyst Luke Lin, and global smartphone retail prices have risen about 20% since January. Brands ",
-     "source": "DIGITIMES",
-     "zh": "2026 review: How memory crunch is reshaping the phone market"
-    },
-    {
-     "title": "TSMC widens foundry lead as AI boom lifts rivals",
-     "link": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html",
-     "pubDate": "Fri, 25 Dec 2026 02:55:19 GMT",
-     "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) widened its lead over rivals in the third quarter of 2026, with revenue growing nearly twice as fast as that of other pure-play foundries as spending on artificial intelligence (AI) infrastructure surged.",
-     "source": "DIGITIMES",
-     "zh": "TSMC widens foundry lead as AI boom lifts rivals"
-    },
-    {
-     "title": "2026 review: US and China tighten controls in escalating chip rivalry",
-     "link": "https://www.digitimes.com/news/a20261222VL228/2026-chips-design-manufacturing.html",
-     "pubDate": "Thu, 24 Dec 2026 18:17:00 GMT",
-     "summary": "The global chip and AI ecosystems are separating into two camps. This year saw the US continue to restrict China's access to its semiconductors, whether the chips were bound for the country or powering its AI models from outside it. Meanwhile, China continued its push for domestic tech firms to repl",
-     "source": "DIGITIMES",
-     "zh": "2026 review: US and China tighten controls in escalating chip rivalry"
-    },
-    {
      "title": "CTO Interview with Graeme Hickey of PQShield",
      "link": "https://semiwiki.com/security/pqshield/377816-cto-interview-with-graeme-hickey-of-pqshield/",
      "pubDate": "Thu, 24 Dec 2026 18:00:44 +0000",
      "summary": "Graeme Hickey is Chief Technology Officer at post-quantum cryptography company, PQShield . He has more than 30 years of experience in the semiconductor industry, leading the development, productization and commercialization of silicon and intellectual property. His leadership spans the full technolo",
      "source": "SemiWiki",
      "zh": "CTO Interview with Graeme Hickey of PQShield"
-    },
-    {
-     "title": "Interview: Faster chip iterations squeeze validation cycles; Keysight's David Lo says data transmission is AI's scaling bottleneck",
-     "link": "https://www.digitimes.com/news/a20261218PD225/data-keysight-chips-design-market.html",
-     "pubDate": "Thu, 24 Dec 2026 17:33:00 GMT",
-     "summary": "AI computing is moving beyond single chips to system-level architectures that span racks and even data centers, and high-speed interconnects have become a critical bottleneck. The AI market is noisy and product cycles keep getting shorter. Against that backdrop, David Lo, president and general manag",
-     "source": "DIGITIMES",
-     "zh": "Interview: Faster chip iterations squeeze validation cycles; Keysight's David Lo says data transmission is AI's scaling bottleneck"
     },
     {
      "title": "What Do You Want to Build This Holiday?",
@@ -1673,6 +1673,38 @@
    "total": 18,
    "items": [
     {
+     "title": "东南亚跨境小包清关时效拉长，投流成本该怎么重新算？",
+     "link": "https://www.baijing.cn/question/639681",
+     "pubDate": "Sat, 26 Dec 2026 05:26:33 +0000",
+     "summary": "我们在印尼和菲律宾做低价家居小件，团队12人，投放主要跑Meta和TikTok，日预算约3000美元。最近两个月跨境小包清关时效从平均8天拉到14天以上，菲律宾部分订单甚至超过20天。我们试过换物流商、加急走空运，也把落地页改成“预计15天送达”，但CPA还是从6美元涨到9.5美元，ROI掉到0.8。卡在不知道是继续压投放等时效恢复，还是把预算转去本地仓。这种情况下，判断止损的标准应该看签收时效还是看CPA？",
+     "source": "白鲸出海",
+     "zh": "东南亚跨境小包清关时效拉长，投流成本该怎么重新算？"
+    },
+    {
+     "title": "各掷6亿元互换控制权，蓝帆医疗将迎来新实控人王国梁，原实控人布局医疗产业金融",
+     "link": "https://www.huxiu.com/article/4917198.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 13:21:49 +0800",
+     "summary": "本文来自微信公众号： 时代周报 ，编辑：韩迅，作者：曹予 韩迅 在停牌两日之后，蓝帆医疗（002382.SZ）的控制权变更方案浮出水面。 12月25日，蓝帆医疗复牌后高开低走，开盘报5.38元/股，随后股价快速回落。截至收盘，公司股价报4.88元/股，跌5.24%。 12月24日晚间，蓝帆医疗披露公告称，公司控股股东淄博蓝帆投资有限公司（下简称“蓝帆投资”）的股东拟以6亿元转让其合计持有的蓝帆投资52.7605%股权，受让方为上海青囊启元健康科技有限公司（下称“青囊启元”）。若交易顺利完成，蓝帆医疗实际控制人将由李振平变更为王国梁。 与这笔交易同步推进的，还有王国梁旗下另一家企业的控制权转让。",
+     "source": "虎嗅",
+     "zh": "各掷6亿元互换控制权，蓝帆医疗将迎来新实控人王国梁，原实控人布局医疗产业金融"
+    },
+    {
+     "title": "封测龙头厂区起火，长电科技回应：起火点位于角落，整体影响较小",
+     "link": "https://www.huxiu.com/article/4917197.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 13:19:11 +0800",
+     "summary": "本文来自微信公众号： 时代周报 ，编辑：韩迅，作者：管越，原文标题：《封测龙头厂区起火！长电科技回应：起火点位于角落，整体影响较小》 “冬天里的一把火”，烧在封测龙头长电科技（600584.SH）的厂区里。 12月25日凌晨，长电科技通过官方微信公众号发布情况说明称，12月24日18时50分许，公司位于江阴的一处厂房屋顶起火，公司立即响应、配合消防灭火，火情已被及时扑灭，未造成人员伤亡。 关于起火原因，情况说明称“仍在调查中”，并表示“过火范围主要位于厂房屋顶，未直接波及主要生产区域”，公司“将根据实际情况及时通报后续进展”。 12月25日下午，时代周报记者致电长电科技，其公司人士透露，起火点",
+     "source": "虎嗅",
+     "zh": "封测龙头厂区起火，长电科技回应：起火点位于角落，整体影响较小"
+    },
+    {
+     "title": "致每一个许同学，那只不过是一份工而已",
+     "link": "https://www.huxiu.com/article/4917196.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 13:18:38 +0800",
+     "summary": "本文来自微信公众号： 开水与白面包 ，作者：开水与白面包 年仅22岁的许同学，入职一份工作3个月后，结束了自己年轻的生命。不要温和地走进那个良夜，要学会“逃跑”。 12月21日，22岁的许同学从深圳一处员工宿舍楼坠亡。警方通报排除刑事案件可能，相关情况仍在调查。家属和公司各执一词，但有一件事不用等通报： 那只不过是一份工而已。 许同学，很遗憾以这样的方式认识你。 第一次看到她，是我随手点开了群里发的一个视频，戴着博士帽的年轻女孩，漂亮聪明，言辞得体，看着就让人喜欢。 短短的一段毕业致辞看完，我才看群里的上下文，才大惊失色： “什么？这个姑娘没了？！” 后来的事，大家都知道了。 在惋惜许同学的同",
+     "source": "虎嗅",
+     "zh": "致每一个许同学，那只不过是一份工而已"
+    },
+    {
      "title": "马来TikTok Shop达人寄样后，货代签收与回款周期怎么卡这么死？",
      "link": "https://www.baijing.cn/question/639680",
      "pubDate": "Sat, 26 Dec 2026 04:59:24 +0000",
@@ -1687,6 +1719,14 @@
      "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：|张南，作者：推动新汽车向前进 日本要在未来五年投入2.5万亿日元（约1037亿元人民币）追赶自动驾驶。但按目前能算出的数，政府只出575亿日元（约23.9亿元人民币），占2%多一点，不到一个零头。 剩下的近98%，要靠车企和其他企业自己投。2026年，本田在电动车上巨额亏损，日产资金紧张，而自动驾驶需要长期投入，短期看不到回报。 2026年12月24日，日本政府在首相官邸召开经济财政咨询会议与日本增长战略会议联席会议，敲定《日本增长战略执行计划》，25日经内阁会议通过。 它计划把2027财年起的五年定为“集中投资期”，在半导体、AI等17个战略领域",
      "source": "虎嗅",
      "zh": "日本要用2.5万亿日元，追回自动驾驶失去的十年"
+    },
+    {
+     "title": "前纳德拉顾问韦洛索：原生框架 WinUI 执念正拖累微软 Win11 生态",
+     "link": "https://www.ithome.com/1/047/865.htm",
+     "pubDate": "Sat, 26 Dec 2026 04:54:37 GMT",
+     "summary": "IT之家 12 月 26 日消息，科技媒体 Windows Latest 今天（12 月 26 日）发布博文，报道称曾担任微软 CEO 萨蒂亚 · 纳德拉技术顾问 4 年的马特 · 韦洛索（Mat Velloso）公开表示， 微软不应再把 WinUI 作为构建 Windows 应用的首选方案。 IT之家援引博文介绍，该言论的导火索是开源项目 WinRust 走红，该项目不依赖.NET 与 Electron，用 Rust 编写替换了 Windows 11 的任务栏、文件资源管理器、文件搜索和任务管理器。 测试只在一台搭载 Windows 11 IoT 企业版和 RTX 4060 显卡的笔记本上进",
+     "source": "IT之家",
+     "zh": "前纳德拉顾问韦洛索：原生框架 WinUI 执念正拖累微软 Win11 生态"
     },
     {
      "title": "带着三个AI“搭子”，他在一块GPU上让大模型学会自我进化",
@@ -1705,20 +1745,12 @@
      "zh": "产业互联网八年未竟：比互联更大的机遇"
     },
     {
-     "title": "暴露组学：个性化医疗离我们还有多远？",
-     "link": "https://www.huxiu.com/article/4917190.html?f=rss",
-     "pubDate": "Sat, 26 Dec 2026 12:48:49 +0800",
-     "summary": "本文来自微信公众号： 自然系列 ，作者：Nature Portfolio 现在是2050年。在常规就诊时，患者会提供自己的血液和尿液样本、邮政编码，并且描述生活方式和习惯。这些样本将被用于检测患者曾摄入的营养物质和药物、曾感染的细菌和病毒，以及接触过的各种化学物质。 患者的居住地点可以揭示空气污染、噪声和化学品暴露等关键信息。通过将这些信息与个体的基因组数据相结合，临床医生能够迅速评估出这名患者特有的疾病风险，并确定最有可能延缓甚至遏制疾病进展的干预措施或治疗方案。 这是暴露组学（exposome）研究人员致力于开创的未来。 暴露组是环境暴露与生活方式因素的总和，与遗传因素共同作用，决定了一个",
-     "source": "虎嗅",
-     "zh": "暴露组学：个性化医疗离我们还有多远？"
-    },
-    {
-     "title": "Ten years of indie hacking, killed by AI",
+     "title": "Goodbye, Indie Hacking",
      "link": "https://www.coryzue.com/writing/the-end-of-an-era/",
      "pubDate": "Sat, 26 Dec 2026 04:40:48 +0000",
-     "summary": "Article URL: https://www.coryzue.com/writing/the-end-of-an-era/ Comments URL: https://news.ycombinator.com/item?id=51057482 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://www.coryzue.com/writing/the-end-of-an-era/ Comments URL: https://news.ycombinator.com/item?id=51057482 Points: 30 # Comments: 9",
      "source": "Hacker News",
-     "zh": "Ten years of indie hacking, killed by AI"
+     "zh": "Goodbye, Indie Hacking"
     },
     {
      "title": "Coupang 跨境入驻审核新规后，韩国站还能怎么补材料？",
@@ -1735,22 +1767,6 @@
      "summary": "IT之家 12 月 26 日消息，据中国广核集团公众号，12 月 25 日，国内首个民营资本参股核电项目 —— 中广核浙江三澳核电首笔电力批发交易在杭州签约，中广核将实现首批零碳电力证书划转，标志着国内核电企业向核电零碳电力交易 迈出了关键一步 。 中广核浙江三澳核电是全国首个引入民营资本的核电项目，也是目前民营资本占比最高的核电项目。本次交易是 中广核浙江三澳核电首笔电力批发交易 ，采用双边协商方式与浙能能服公司达成，交易电量约占三澳核电 1 号机组年度发电量的 10%。 IT之家从官方说明获悉，本次交易电力将通过浙能能服公司 向吉利部分汽车用电企业供给 ，待零碳电力证书核发后划转至用电企业",
      "source": "IT之家",
      "zh": "国内核电零碳电力交易迎来首单，中广核浙江三澳核电首笔电力批发交易落地"
-    },
-    {
-     "title": "人类的精神状态，已经凉到这个地步了？",
-     "link": "https://www.huxiu.com/article/4916195.html?f=rss",
-     "pubDate": "Sat, 26 Dec 2026 12:30:00 +0800",
-     "summary": "出品 | 虎嗅青年文化组 作者 | 阿珂可 编辑 | 渣渣郡 本文首发于虎嗅年轻内容公众号&ldquo;那個NG&rdquo;（ID：huxiu4youth）。在这里，我们呈现当下年轻人的面貌、故事和态度。 2027，或许是海水般凉爽的一年。 最近，潘通色彩研究所公布了它的2027年度颜色&mdash;&mdash;&mdash;&mdash;水漾飞溅。 正如它的字面意思一样，这种颜色融合了纯粹的蓝色和绿色，呈现出充满水感的蓝绿色调。它带着一丝冰凉的玻璃质感，让人联想到夏日冰箱里的波子汽水，苹果系统里的佩尼达精灵坠崖壁纸，又像是跃入泳池的那个瞬间。 潘通色彩研究所执行董事Leatrice Ei",
-     "source": "虎嗅",
-     "zh": "人类的精神状态，已经凉到这个地步了？"
-    },
-    {
-     "title": "苹果、Costco、法拉利这些公司高市盈率合不合理？",
-     "link": "https://www.huxiu.com/article/4917186.html?f=rss",
-     "pubDate": "Sat, 26 Dec 2026 12:23:25 +0800",
-     "summary": "本文来自微信公众号： 方伟看十年 ，作者：投资向善 “无数事实证明，再好的资产，如果买入价格过高，也会变成糟糕的投资；很少有资产差到，在足够便宜的价格下，依然不能成为好投资。投资成功，不在于你买了什么，而在于你付出什么价格。” ——霍华德·马克思 投资有两层： 第一层是好公司，好就是好，烂就是烂，他是公司原始的状态，跟交易市场是否存在无关； 第二层是好价格，交易市场总爱每天给公司报价，公司还是那家公司，但因为市场看法的不一样，会形成很大的价格差。 而好的投资=好公司+好价格。 1998年的可乐是好公司，但50多倍的PE不是好价格； 2021年的茅台也是好公司，但60多倍的PE也不是好价格。 反",
-     "source": "虎嗅",
-     "zh": "苹果、Costco、法拉利这些公司高市盈率合不合理？"
     },
     {
      "title": "尼日利亚假发选品转向蕾丝前额款后，支付回款与履约时效怎么配？",
@@ -1801,28 +1817,12 @@
      "zh": "7 款 Linux 文件系统比武：XFS 领跑，Rust 重写的 Bcachefs 1.40 垫底"
     },
     {
-     "title": "享界 S9、S9T 首批入选北京智能网联汽车保险试点",
-     "link": "https://www.ithome.com/1/047/819.htm",
-     "pubDate": "Sat, 26 Dec 2026 03:31:03 GMT",
-     "summary": "IT之家 12 月 26 日消息，今天（26 日）上午，享界汽车宣布，享界 S9、S9T 首批入选北京智能网联汽车保险试点。 根据介绍，智能网联汽车保险具备的优势如下： 覆盖场景更多元：将高速领航、城市领航、自动泊车等辅助驾驶场景纳入保障范围，并将车上人员责任保险调整为使用人员责任保险，保障对象拓展至车外操控车辆的人员。 软硬件保障更全面：进一步覆盖激光雷达、订阅智驾软件，并新增付费升级软硬件损失附加险。 约定场景出险不计入理赔次数：符合约定条件的辅助驾驶出险不纳入 NCD 核算基数，使用辅助驾驶功能更安心。 特定场景保额提升：针对智能驾驶“低频高损”的风险特点，新增驾驶自动化功能激活期间保障",
-     "source": "IT之家",
-     "zh": "享界 S9、S9T 首批入选北京智能网联汽车保险试点"
-    },
-    {
      "title": "印尼清真认证卡住后，食品投放CPA从多少涨到多少？",
      "link": "https://www.baijing.cn/question/639676",
      "pubDate": "Sat, 26 Dec 2026 03:25:03 +0000",
      "summary": "我们做即食调味酱，印尼刚起量，团队12人，月投放预算约3.5万美元，主投TikTok和Shopee站内。第一轮清真认证材料被BPJPH退回，补件期间广告仍在跑，CPA从1.8万印尼盾涨到3.1万印尼盾，转化率掉了约四成。已经停掉部分计划、把预算挪到越南和泰国测品，但印尼这边不知道该等认证还是先做小规模自然流量。这种认证卡壳期，投放上你们会直接砍预算还是保留低预算养账户？",
      "source": "白鲸出海",
      "zh": "印尼清真认证卡住后，食品投放CPA从多少涨到多少？"
-    },
-    {
-     "title": "北美海外仓新规后，旺季备货逻辑该怎么改？",
-     "link": "https://www.baijing.cn/question/639675",
-     "pubDate": "Sat, 26 Dec 2026 03:02:48 +0000",
-     "summary": "做北美站家具配件，月GMV约80万美元，旺季前按老策略把30%库存前置到美国海外仓。但最近平台对海外仓发货的时效考核加严，延迟履约率超5%就限流，我们备货节奏没跟上，10月延迟率冲到7%，广告成本涨了40%。已经试过加急补货和调整发货地，但合规库存占比和时效考核两头卡。现在纠结：旺季前海外仓备货到底该压到多少比例，还是转回国内直发？",
-     "source": "白鲸出海",
-     "zh": "北美海外仓新规后，旺季备货逻辑该怎么改？"
     },
     {
      "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
@@ -1841,6 +1841,14 @@
      "zh": "Investigation: hackers behind North Korea&apos;s FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)"
     },
     {
+     "title": "FTLC is a _fast_ C and C++ compiler",
+     "link": "https://github.com/rysana-os/ftlc",
+     "pubDate": "Sat, 26 Dec 2026 02:35:56 +0000",
+     "summary": "Article URL: https://github.com/rysana-os/ftlc Comments URL: https://news.ycombinator.com/item?id=51056627 Points: 7 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "FTLC is a _fast_ C and C++ compiler"
+    },
+    {
      "title": "PICO卖到15999，AI能救VR吗？",
      "link": "https://www.tmtpost.com/8253789.html",
      "pubDate": "Sat, 26 Dec 2026 10:33:35 +0800",
@@ -1852,7 +1860,7 @@
      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
      "link": "https://mindstalk.net/vinge/vinge-sing.html",
      "pubDate": "Sat, 26 Dec 2026 02:23:44 +0000",
-     "summary": "Article URL: https://mindstalk.net/vinge/vinge-sing.html Comments URL: https://news.ycombinator.com/item?id=51056536 Points: 13 # Comments: 0",
+     "summary": "Article URL: https://mindstalk.net/vinge/vinge-sing.html Comments URL: https://news.ycombinator.com/item?id=51056536 Points: 25 # Comments: 4",
      "source": "Hacker News",
      "zh": "The Coming Technological Singularity, Vernor Vinge (1993)"
     },
@@ -1892,7 +1900,7 @@
      "title": "Thin NbP wires outperform copper in computer chips",
      "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
      "pubDate": "Sat, 26 Dec 2026 00:39:14 +0000",
-     "summary": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 31 # Comments: 24",
+     "summary": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 41 # Comments: 27",
      "source": "Hacker News",
      "zh": "Thin NbP wires outperform copper in computer chips"
     },
@@ -1900,17 +1908,9 @@
      "title": "Dolphin Progress Release 2612",
      "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
      "pubDate": "Sat, 26 Dec 2026 00:37:41 +0000",
-     "summary": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 86 # Comments: 16",
+     "summary": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 86 # Comments: 18",
      "source": "Hacker News",
      "zh": "Dolphin Progress Release 2612"
-    },
-    {
-     "title": "A look back at the European unicorns of 2026",
-     "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-     "pubDate": "Fri, 25 Dec 2026 23:45:00 +0000",
-     "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-     "source": "TechCrunch",
-     "zh": "A look back at the European unicorns of 2026"
     }
    ]
   },
@@ -2169,12 +2169,92 @@
    "total": 13,
    "items": [
     {
-     "title": "人民日报三谈警惕所谓“经济寒冬论”流感病毒",
-     "link": "https://finance.eastmoney.com/news/1344,202612263964922074.html",
-     "pubDate": "Sat, 26 Dec 2026 12:29:05 +0800",
-     "summary": "近日，人民日报接连刊发三篇文章，谈论“警惕所谓‘经济寒冬论’ 流感 病毒”。 “工作不好找？”强身健体找准新动向——三谈警惕所谓“经济寒冬论” 流感 病毒 12月25日，人民日报发文《“工作不好找？”强身健体找准新动向——三谈警惕所谓“经济寒冬论” 流感 病毒》，全文如下： 就业，一头连着千家万户的基本民生，一头连着宏观经济的健康运行，是微观与宏观联系的“接口”。2026年前三季度，全国城镇调查失业率平均值为5.2%，城镇新增就业1052万人，已完成全年目标的87.7%。就业与经济增长同向而行。 在总量稳定的前提下，也要清醒看到新旧动能转换必然意味着就业结构调整。一些群体短期内难以适应，产生了",
-     "source": "东方财富资讯",
-     "zh": "人民日报三谈警惕所谓“经济寒冬论”流感病毒"
+     "title": "印度宣布试验成功",
+     "link": "https://finance.eastmoney.com/news/1351,202612263964925371.html",
+     "pubDate": "Sat, 26 Dec 2026 13:23:36 +0800",
+     "summary": "据《印度时报》网站12月25日报道，印度国防研究与发展组织下属海军科技实验室研发的高续航自主水下航行器，已在阿拉伯海成功完成深潜试验。 该航行器进行了多次下潜，展示了自主导航、制导与控制能力，其动力控制核心采用印度自主研发的自动驾驶仪。航行器还使用印度自主研发的声呐开展了实验。这些系统成功探测到目标并绘制了海床地图。 该航行器后续还将进一步提升自主能力和远程 通信 能力，并计划在更深海域开展试验。印度国防部长拉杰纳特·辛格对国防研究与发展组织、印度海军及产业合作伙伴表达了祝贺，称此次试验的成功将增强印度的自主水下作战能力。 报道称，各国海军都在投资这类系统，原因是它们具备隐蔽性、续航力强，并能",
+     "source": "东方财富股票",
+     "zh": "印度宣布试验成功"
+    },
+    {
+     "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
+     "link": "https://wallstreetcn.com/articles/3788913",
+     "pubDate": "Sat, 26 Dec 2026 13:21:10 +0800",
+     "summary": "如果明年科技和资源板块的利润增长慢下来，A股靠什么接上？这是十大券商2027年策略报告共同回答的问题，也是2026年留给市场的一道题。 这一年的起落足够剧烈。据国信证券复盘，上半年，受益于海外算力订单的通信行业累计上涨74%；从年中到11月20日，这个曾经的领涨行业又跌去58%。其间，海外云厂商仍在扩建数据中心，中国供应商仍在交付订单，资本市场对这些订单的定价却已发生变化。上半年，投资者看的是算力有多紧缺、产能多久能交付。到了下半年，随着融资成本攀升、云厂商自由现金流承压，市场开始追问，这一轮规模空前的投入，究竟何时能够赚回足够的利润。 科技股的起落，也映照出这一年A股盈利修复的成色。国信证券",
+     "source": "华尔街见闻",
+     "zh": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股"
+    },
+    {
+     "title": "央广财评丨百万亿央企“含科量” 从“量大”向“质优”华丽转身",
+     "link": "https://finance.eastmoney.com/news/1348,202612263964925079.html",
+     "pubDate": "Sat, 26 Dec 2026 13:13:41 +0800",
+     "summary": "随着中央企业负责人会议落下帷幕，一组标志性数据引发广泛关注： 中央企业资产总额首次突破百万亿元大关 。这份不断增厚的家底，既是国资央企改革发展成果的直观体现，更是我国国有经济实力持续壮大的重要里程碑。更值得关注的是，百万亿量级跨越的背后，比规模增长更重要的，是发展质量的稳步提升。 衡量央企发展成色，不能只看资产“体量”，更要看效益“含金量”。2026年1至11月，中央企业实现增加值9.9万亿元、利润总额2.4万亿元，在复杂外部环境下稳住了工业经济基本盘。质量指标持续向好： 年化全员劳动生产率达到85.5万元/人，同比增长4.8% ；营业收现率达119.8%，同比提高4.6个百分点。 劳动效率稳",
+     "source": "东方财富股票",
+     "zh": "央广财评丨百万亿央企“含科量” 从“量大”向“质优”华丽转身"
+    },
+    {
+     "title": "蚂蚁发布 Ling-3.3-flash 并同步适配平头哥芯片",
+     "link": "https://finance.eastmoney.com/news/11231,202612263964925123.html",
+     "pubDate": "Sat, 26 Dec 2026 13:07:32 +0800",
+     "summary": "新京报 贝壳 财经讯（记者罗亦丹）12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash 。该模型延续上一代 560B 总参数、25B 激活参数的规模，支持 1M Token 上下文，在复杂智能体任务、多模态理解和推理效率等方面实现跃级提升。 根据第三方评测机构 Artificial Analysis 最新智能指数（Intelligence Index v5.1.1），Ling-3.3-flash 综合 得分从3.2版本的30分升至41分， 位居全球开源模型第二、开源 Flash 模型首位 。定价方面，Ling-3.3-flash 每百万 Token 输入2",
+     "source": "东方财富股票",
+     "zh": "蚂蚁发布 Ling-3.3-flash 并同步适配平头哥芯片"
+    },
+    {
+     "title": "第一阶段节日停火结束 俄称对乌实施集群打击",
+     "link": "https://finance.eastmoney.com/news/1351,202612263964924570.html",
+     "pubDate": "Sat, 26 Dec 2026 13:06:03 +0800",
+     "summary": "当地时间12月26日，俄罗斯国防部通报称，随着停火期限结束，俄军当天凌晨使用陆基高精度武器对乌克兰实施了集群打击。 俄国防部称，俄军打击了位于乌首都基辅、为乌 军工 企业提供能源保障的一座热电厂。此外，俄军还打击了一艘正在海上航行、向敖德萨港运送军用物资的干货船。 另据总台记者消息，当地时间26日凌晨，乌克兰首都基辅响起爆炸声。 俄罗斯和乌克兰此前达成协议，在 2027年 新年前后，实施三个时段停火，每次持续两天，其中第一阶段停火时间为莫斯科时间2026年12月24日零时1分至26日零时1分。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "第一阶段节日停火结束 俄称对乌实施集群打击"
+    },
+    {
+     "title": "688171，拟重大资产重组！",
+     "link": "https://finance.eastmoney.com/news/11134,202612263964925259.html",
+     "pubDate": "Sat, 26 Dec 2026 13:04:00 +0800",
+     "summary": "纬德信息 (688171)12月25日晚披露重大资产购买报告书（草案），拟通过控股子公司北京双洲科技有限公司（下称双洲科技）以 9180万元 现金收购厦门海晟融创信息技术有限公司（下称海晟融创） 51%股权 。本次交易构成重大资产重组。 交易完成后，海晟融创将成为 纬德信息 控股孙公司并纳入合并报表， 纬德信息 业务将延伸至烟草行业数字化领域。 海晟融创聚焦烟草信息化，提供软件定制开发、系统集成和运维服务，产品应用于烟叶生产收购、复烤、卷烟制造、市场营销与 物流 运输。经审计， 2025年海晟融创营业收入约2.90亿元、净利润2926.68万元 ；2026年前8个月营业收入约1.03亿元，净亏",
+     "source": "东方财富股票",
+     "zh": "688171，拟重大资产重组！"
+    },
+    {
+     "title": "长鑫科技，启动回购",
+     "link": "https://stock.eastmoney.com/news/11134,202612263964924030.html",
+     "pubDate": "Sat, 26 Dec 2026 13:02:32 +0800",
+     "summary": "12月25日盘后， 长鑫科技 （SH688825，股价36.98元）发布《 长鑫科技 集团股份有限公司关于以集中竞价交易方式首次回购公司股份的公告》。公告显示，公司当日通过上海证券交易所系统以集中竞价交易方式 首次回购公司股份1352.04万股 ，支付的资金总额为 5亿元 （不含交易费用）。 首次回购落地 根据公告，公司回购方案的落地经过多次审议：2026年10月30日，公司召开第二届董事会第八次会议，审议通过《关于以集中竞价交易方式回购公司股份方案的议案》；11月19日召开第二届董事会第九次会议，审议通过《关于调整以集中竞价交易方式回购公司股份方案的议案》；12月9日召开2026年第三次临时",
+     "source": "东方财富股票",
+     "zh": "长鑫科技，启动回购"
+    },
+    {
+     "title": "China on course for $300bn tax record after crackdown on wealthy",
+     "link": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
+     "pubDate": "Sat, 26 Dec 2026 05:00:20 GMT",
+     "summary": "Beijing has stepped up enforcement in 2026 to boost central government revenues",
+     "source": "Financial Times",
+     "zh": "China on course for $300bn tax record after crackdown on wealthy"
+    },
+    {
+     "title": "Stop checking your phone and embrace Twixtmas",
+     "link": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
+     "pubDate": "Sat, 26 Dec 2026 05:00:20 GMT",
+     "summary": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible",
+     "source": "Financial Times",
+     "zh": "Stop checking your phone and embrace Twixtmas"
+    },
+    {
+     "title": "German winemakers go teetotal as drinkers shy away from alcohol",
+     "link": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
+     "pubDate": "Sat, 26 Dec 2026 05:00:20 GMT",
+     "summary": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
+     "source": "Financial Times",
+     "zh": "German winemakers go teetotal as drinkers shy away from alcohol"
+    },
+    {
+     "title": "Amazon falls further behind Starlink in satellite internet race",
+     "link": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+     "pubDate": "Sat, 26 Dec 2026 05:00:10 GMT",
+     "summary": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
+     "source": "Financial Times",
+     "zh": "Amazon falls further behind Starlink in satellite internet race"
     },
     {
      "title": "傅盛，不想大睡",
@@ -2183,14 +2263,6 @@
      "summary": "奇点临近之时，过去所有的经验不仅没用，还有可能都是错的。",
      "source": "经济观察网",
      "zh": "傅盛，不想大睡"
-    },
-    {
-     "title": "摩托车龙头历史新高！高股息+抗跌股浮出水面 最牛股年内涨幅翻倍",
-     "link": "https://finance.eastmoney.com/news/1344,202612263964917064.html",
-     "pubDate": "Sat, 26 Dec 2026 11:53:16 +0800",
-     "summary": "近期A股成交走低、行情分化，一批兼具高股息与抗跌属性的个股浮出水面。 隆鑫通用 股价创 历史新高 12月25日， 隆鑫通用 （603766）上涨2.92%，最新收盘价创 历史新高 （前复权）。截至目前，该股年内累计上涨21.53%。公司所属的 汽车 行业指数年内累计下跌27.74%，远远跑输同期上证指数。对比之下， 隆鑫通用 股价走势显得尤为坚挺。 公开资料显示，隆鑫通用是国内 摩托车 行业龙头 之一，主要产品包括两轮 摩托车 、全地形车、三轮 摩托车 、摩托车发动机、通用机械等。2026年前三季度，公司实现净利润15.43亿元，同比下滑2.14%。 在整个行业走势低迷的背景下，隆鑫通用逆势走",
-     "source": "东方财富资讯",
-     "zh": "摩托车龙头历史新高！高股息+抗跌股浮出水面 最牛股年内涨幅翻倍"
     },
     {
      "title": "明年美国电力行业会如何？盯着SpaceX就行了",
@@ -2233,36 +2305,12 @@
      "zh": "上海航交所：本周多数航线运价上涨"
     },
     {
-     "title": "一周至少4家券商及从业人员被监管点名 国泰海通遭自律调查、华龙证券被罚66万",
-     "link": "https://stock.eastmoney.com/news/11219,202612263964913489.html",
-     "pubDate": "Sat, 26 Dec 2026 11:09:20 +0800",
-     "summary": "12月25日晚间， 中国银行 间市场交易商协会宣布，因涉嫌违反 银行 间债券市场自律管理相关规定，对 国泰海通 证券股份有限公司 （下称“ 国泰海通 ”，601211.SH、02611.HK）启动自律调查。 澎湃新闻记者梳理公开信息发现，本周（12月21日至25日），至少有 国泰海通 、中山证券、联储证券、华龙证券 4家券商及其从业人员被监管部门或自律组织点名 。 交易商协会公告称，根据市场机构反映的情况和日常监测信息， 国泰海通 未遵守其签署的自律公约，在提供中介服务过程中存在 “内卷式”竞争 ，干扰市场正常秩序。协会依据《 银行 间债券市场自律处分规则》对其启动调查。公告未披露具体涉及的项",
-     "source": "东方财富资讯",
-     "zh": "一周至少4家券商及从业人员被监管点名 国泰海通遭自律调查、华龙证券被罚66万"
-    },
-    {
      "title": "对话蔡磊：我可能看不到太阳升起，但我感受到了破晓前的温度",
      "link": "http://www.eeo.com.cn/2026/1226/1140935.shtml",
      "pubDate": "Sat, 26 Dec 2026 10:59:15 +0800",
      "summary": "AI带来的不是“无工可做”的终局，而是一次迟到已久的搬迁：把人从不得不做的劳动里搬向真正值得做的事。几千年前，我们的祖先无法想象今天；今天，我们同样无法想象未来。唯一可以确定的是，那时的工作会比现在更像人本来就该做的事。",
      "source": "经济观察网",
      "zh": "对话蔡磊：我可能看不到太阳升起，但我感受到了破晓前的温度"
-    },
-    {
-     "title": "工信部：综合整治无序非理性竞争 做好光伏、锂电池等的产能调控",
-     "link": "https://finance.eastmoney.com/news/1355,202612263964910331.html",
-     "pubDate": "Sat, 26 Dec 2026 10:59:12 +0800",
-     "summary": "12月25日至26日，全国工业和信息化工作会议在京召开。会议强调，2027年，要加强和改进行业治理。健全规划政策落实机制，增强政策实施效果。 综合 整治无序非理性竞争，做好光伏、 锂 电池 等的产能调控。围绕培育全国一体化技术市场等改革任务推出一系列政策举措。完善标准体系，实施以国家标准提升引领传统产业优化升级行动和 新产业 标准化领航工程。推动工信领域全国性行业协会商会规范健康发展。 工信部：加快建设新一代 通信 网，积极推进6G创新发展，建设超大规模智算集群 12月25日至26日，全国工业和信息化工作会议在京召开。会议强调，2027年，要持续推进信息 通信 业高质量发展。加快建设新一代 通",
-     "source": "东方财富资讯",
-     "zh": "工信部：综合整治无序非理性竞争 做好光伏、锂电池等的产能调控"
-    },
-    {
-     "title": "利好来了！北京重磅发布！推动银行、证券机构等高质量发展",
-     "link": "https://money.eastmoney.com/news/11261,202612263964912274.html",
-     "pubDate": "Sat, 26 Dec 2026 10:58:38 +0800",
-     "summary": "《北京市“十五五”时期金融业发展规划》出炉！ 日前，中共北京市委金融委员会正式印发《北京市“十五五”时期金融业发展规划》（以下简称《规划》），目标 到2030年 ，北京国家金融管理中心基础功能全面加强，逐步建立健全与首都地位、与金融强国建设需要相匹配的现代金融体系。 到2035年 ，北京国家金融管理中心 综合 实力显著增强，成为打造全球金融治理网络的重要枢纽，在构建具有高度适应性、竞争力、普惠性的中国特色现代金融体系中走在前、作表率。 《规划》提到，支持科创板“1+6”、创业板改革、再融资改革等政策在京落地见效，支持上市公司通过再融资、并购重组向新质生产力方向转型升级；推动北京证券交易所深化改",
-     "source": "东方财富资讯",
-     "zh": "利好来了！北京重磅发布！推动银行、证券机构等高质量发展"
     },
     {
      "title": "北京萌冬管理咨询有限公司成立",
@@ -2279,14 +2327,6 @@
      "summary": "软银旗下SB Energy上市搁浅，使俄亥俄州超大型数据中心的融资缺口进一步暴露，这一OpenAI“星际之门”核心项目能否如期建成，正面临资金、担保、租约和电力的多重考验。 据彭博报道，软银已无限期暂停SB Energy的IPO，孙正义的副手们正在制定预案，以应对俄亥俄项目可能出现的数年延误。SB Energy则表示，将分阶段出资建设园区，首期仍有望在2028年投运，公司希望在市场条件成熟时上市。 影响不止于募资本身。英伟达承诺的部分投资和一笔最高30亿美元的信贷额度均与IPO挂钩。招股书显示，部分租约的融资等关键节点最早将在2027年到期，若未按时完成，租赁双方均可终止相应租约。 对投资者而",
      "source": "华尔街见闻",
      "zh": "全球最大数据中心悬了！软银无限期暂停SB Energy IPO，危及“星际之门”核心项目资金链"
-    },
-    {
-     "title": "北京移动：将陆续关闭境外来电和短信接收功能",
-     "link": "https://finance.eastmoney.com/news/1344,202612263964907339.html",
-     "pubDate": "Sat, 26 Dec 2026 10:29:40 +0800",
-     "summary": "北京移动微信公众号于12月25日发布公告，为了防控境外电信诈骗风险，守护用户的财产安全，自2026年12月24日起，北京移动将陆续为用户关闭境外来电和短信接收功能。 为不影响用户使用，在关闭前，北京移动方面会通过短信或10086客服征求用户的意见，并请用户及时关注提醒并按需选择。 公告中还说明了重新开通相关功能的方法和渠道。 （文章来源：财闻）",
-     "source": "东方财富资讯",
-     "zh": "北京移动：将陆续关闭境外来电和短信接收功能"
     },
     {
      "title": "The wild year in the world’s hottest stock market",
@@ -2311,14 +2351,6 @@
      "summary": "经历了13年来最惨烈的年度抛售后，华尔街仍然看好黄金，预计随着美国货币政策转向宽松，叠加全球央行持续购金及黄金ETF需求回升，金价有望在2027年重拾涨势。 据英国《金融时报》对华尔街分析师进行的一项调查， 受访分析师对2027年底金价的预测中值约为4500美元/盎司，较当前水平有约24%的上涨空间。 其中， 高盛预计，金价将在2027年底逐步攀升至4650美元，并于2028年底进一步涨至5600美元。美国银行、德意志银行和瑞银均预计金价将重返5000美元，渣打银行则给出了高达5100美元的目标价。 不过，黄金的反弹之路可能并不平坦。 多数分析师预计，2027年上半年，美国利率仍将对金价构成压",
      "source": "华尔街见闻",
      "zh": "黄金高点回撤34%、创十三年最惨！但华尔街依然看好：2027年或重返5000美元"
-    },
-    {
-     "title": "抢在新国会调查前，阿联酋退出特朗普家族加密货币公司",
-     "link": "https://wallstreetcn.com/articles/3788959",
-     "pubDate": "Sat, 26 Dec 2026 08:41:20 +0800",
-     "summary": "阿联酋王室突然将其秘密持有的特朗普家族加密公司World Liberty Financial的49%股权全部捐出，距离民主党重新掌控国会并获得传票权仅剩不到两周。 12月23日周三，据《华尔街日报》报道， 阿联酋王室已决定退出对World Liberty Financial的投资，不再持有该公司49%的股权。 这笔交易的幕后支持者是阿联酋国家安全顾问、总统之弟Sheikh Tahnoon bin Zayed Al Nahyan。 受市场剧烈波动影响，这部分股权目前的估值据估计已跌至约1.3亿美元。 该笔交易最初达成于2025年1月，就在特朗普宣誓就职前四天，阿联酋方面当时同意出资5亿美元秘密购",
-     "source": "华尔街见闻",
-     "zh": "抢在新国会调查前，阿联酋退出特朗普家族加密货币公司"
     },
     {
      "title": "Finland says downed object was probably a Russian cruise missile",
@@ -2375,38 +2407,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Corgi 1-5 Year Investment Grade Corporate Bond ETF declares $0.1303 dividend"
-    },
-    {
-     "title": "Corgi 0-5 Year High Yield Corporate Bond ETF declares $0.1857 dividend",
-     "link": "https://seekingalpha.com/news/4686738-corgi-0minus-5-year-high-yield-corporate-bond-etf-declares-0_1857-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 12:44:50 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi 0-5 Year High Yield Corporate Bond ETF declares $0.1857 dividend"
-    },
-    {
-     "title": "Corgi US Equities 15% Structured Bffr ETF - July S declares $0.0711 dividend",
-     "link": "https://seekingalpha.com/news/4686736-corgi-us-equities-15-percent-structured-bffr-etf-july-s-declares-0_0711-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 12:44:05 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi US Equities 15% Structured Bffr ETF - July S declares $0.0711 dividend"
-    },
-    {
-     "title": "Corgi U.S. Equities 15% Structured Bffr ETF-June S declares $0.0709 dividend",
-     "link": "https://seekingalpha.com/news/4686735-corgi-u-s-equities-15-percent-structured-bffr-etf-june-s-declares-0_0709-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 12:43:45 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi U.S. Equities 15% Structured Bffr ETF-June S declares $0.0709 dividend"
-    },
-    {
-     "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
-     "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
-     "pubDate": "Fri, 25 Dec 2026 14:00:08 GMT",
-     "summary": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher",
-     "source": "Financial Times",
-     "zh": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks"
     }
    ]
   },

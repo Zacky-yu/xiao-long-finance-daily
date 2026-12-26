@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/27 02:51:54",
+ "generated_at": "2026/12/27 03:06:54",
  "recent_days": 7,
  "industries": [
   {
@@ -474,14 +474,6 @@ window.INDUSTRY_DATA = {
      "zh": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience"
     },
     {
-     "title": "Congress Is Sleepwalking Into War With China",
-     "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
-     "pubDate": "Wed, 23 Dec 2026 14:03:11 GMT",
-     "summary": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
-     "source": "SemiAnalysis",
-     "zh": "Congress Is Sleepwalking Into War With China"
-    },
-    {
      "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
      "link": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
      "pubDate": "Wed, 23 Dec 2026 13:00:00 +0000",
@@ -496,6 +488,14 @@ window.INDUSTRY_DATA = {
      "summary": "Navitas Semiconductor Corp of Torrance, CA, USA — which provides GaNFast gallium nitride (GaN), GeneSiC silicon carbide (SiC) power semiconductors and integrated voltage regulator (IVR) technologies — says that the United States District Court for the District of Delaware stayed litigation between i",
      "source": "Semiconductor Today",
      "zh": "Wolfspeed’s patent infringement lawsuit against Navitas paused for patent office reexaminations"
+    },
+    {
+     "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+     "link": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:51 +0000",
+     "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
     }
    ]
   },
@@ -1298,6 +1298,14 @@ window.INDUSTRY_DATA = {
      "zh": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel"
     },
     {
+     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
+     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
+    },
+    {
      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
      "pubDate": "Thu, 24 Dec 2026 13:35:32 +0000",
@@ -1346,6 +1354,14 @@ window.INDUSTRY_DATA = {
      "zh": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars"
     },
     {
+     "title": "Humanity now has its first Fully Recoverable Rocket",
+     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
+     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Humanity now has its first Fully Recoverable Rocket"
+    },
+    {
      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
      "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
      "pubDate": "Wed, 23 Dec 2026 17:00:09 +0000",
@@ -1368,6 +1384,14 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
      "source": "Spaceflight Now",
      "zh": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher"
+    },
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
+     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship"
     },
     {
      "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
@@ -1408,6 +1432,14 @@ window.INDUSTRY_DATA = {
      "summary": "When news broke this year that SpaceX would reportedly be pausing rideshare missions—and retiring its Falcon 9 rocket—the industry realized it would soon be facing a launch crunch. The post 2026 Wrapped: Launch Crunch appeared first on Payload .",
      "source": "Payload",
      "zh": "2026 Wrapped: Launch Crunch"
+    },
+    {
+     "title": "International Space Station down to one coolant loop after failure",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
+     "pubDate": "Tue, 22 Dec 2026 05:26:53 +0000",
+     "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "International Space Station down to one coolant loop after failure"
     },
     {
      "title": "Arianespace launch of Metop-SGB1 delayed to January",
@@ -1669,7 +1701,7 @@ window.INDUSTRY_DATA = {
      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
      "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
      "pubDate": "Sat, 26 Dec 2026 17:35:31 +0000",
-     "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 27 # Comments: 2",
+     "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 41 # Comments: 2",
      "source": "Hacker News",
      "zh": "Proxmox VE flaw lets container console users run commands as root on the host"
     },
@@ -1677,7 +1709,7 @@ window.INDUSTRY_DATA = {
      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
      "link": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
      "pubDate": "Sat, 26 Dec 2026 17:32:50 +0000",
-     "summary": "Article URL: https://surgehq.ai/blog/amazon-ergo-coding-benchmarks Comments URL: https://news.ycombinator.com/item?id=51063915 Points: 11 # Comments: 0",
+     "summary": "Article URL: https://surgehq.ai/blog/amazon-ergo-coding-benchmarks Comments URL: https://news.ycombinator.com/item?id=51063915 Points: 25 # Comments: 1",
      "source": "Hacker News",
      "zh": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27"
     },
@@ -1685,7 +1717,7 @@ window.INDUSTRY_DATA = {
      "title": "Ask HN: How are you hoping build a business in the AI era?",
      "link": "https://news.ycombinator.com/item?id=51063812",
      "pubDate": "Sat, 26 Dec 2026 17:23:59 +0000",
-     "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 15 # Comments: 10",
+     "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 26 # Comments: 15",
      "source": "Hacker News",
      "zh": "Ask HN: How are you hoping build a business in the AI era?"
     },
@@ -1693,7 +1725,7 @@ window.INDUSTRY_DATA = {
      "title": "Why doesn't the compiler do that?",
      "link": "https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/",
      "pubDate": "Sat, 26 Dec 2026 17:00:32 +0000",
-     "summary": "Article URL: https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/ Comments URL: https://news.ycombinator.com/item?id=51063507 Points: 11 # Comments: 3",
+     "summary": "Article URL: https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/ Comments URL: https://news.ycombinator.com/item?id=51063507 Points: 11 # Comments: 5",
      "source": "Hacker News",
      "zh": "Why doesn't the compiler do that?"
     },
@@ -1701,7 +1733,7 @@ window.INDUSTRY_DATA = {
      "title": "My blog does not have DNSSEC any more",
      "link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
      "pubDate": "Sat, 26 Dec 2026 16:48:44 +0000",
-     "summary": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=51063338 Points: 19 # Comments: 4",
+     "summary": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=51063338 Points: 23 # Comments: 7",
      "source": "Hacker News",
      "zh": "My blog does not have DNSSEC any more"
     },
@@ -1890,6 +1922,22 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "What is Samsung's One UI Home app and do you need it?",
+     "link": "https://www.engadget.com/2352656/samsung-one-ui-home-app-explained/",
+     "pubDate": "Sat, 26 Dec 2026 19:00:00 +0000",
+     "summary": "You may have noticed this app popping up in your battery usage report.",
+     "source": "Engadget",
+     "zh": "What is Samsung's One UI Home app and do you need it?"
+    },
+    {
+     "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
+     "link": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
+     "pubDate": "Sat, 26 Dec 2026 18:53:27 +0000",
+     "summary": "Nearly four years ago at this point, there were plentiful rumors that Apple would be ditching the physical volume and power buttons on the iPhone 15 Pro, in favor of solid state haptic buttons. This project ultimately ended up being canned because of the complexity. However, quite some time has pass",
+     "source": "9to5Mac",
+     "zh": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?"
+    },
+    {
      "title": "The One UI 9 security settings you may want to have on",
      "link": "https://www.engadget.com/2352653/one-ui-9-security-settings-have-on/",
      "pubDate": "Sat, 26 Dec 2026 18:45:00 +0000",
@@ -1928,14 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "Wear over-ear headphones and break out your styluses this holiday season.",
      "source": "Engadget",
      "zh": "Some of our favorite gadgets serve an extra purpose in winter"
-    },
-    {
-     "title": "The simple reason your iPhone's Notification swipe isn't working",
-     "link": "https://www.engadget.com/2352636/iphone-notification-swipe-simple-reason-not-working/",
-     "pubDate": "Sat, 26 Dec 2026 17:45:00 +0000",
-     "summary": "With iOS 27, the way to access the notification center has changed -- but only for some phones.",
-     "source": "Engadget",
-     "zh": "The simple reason your iPhone's Notification swipe isn't working"
     },
     {
      "title": "Samsung Galaxy A58 bags one more certification",
@@ -2120,14 +2160,6 @@ window.INDUSTRY_DATA = {
      "summary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。 查看全文",
      "source": "少数派",
      "zh": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm"
-    },
-    {
-     "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
-     "link": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
-     "pubDate": "Fri, 25 Dec 2026 01:33:46 +0000",
-     "summary": "Apple has big plans for the iPhone 20 Pro series launching next year, including a dramatic redesign with quad-curved glass. A new leak today allegedly reveals a closer look at one of the components that will enable the bezel-free design. The leak comes amid a wave of recent reports about Apple’s pla",
-     "source": "9to5Mac",
-     "zh": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass"
     }
    ]
   },
@@ -2146,14 +2178,6 @@ window.INDUSTRY_DATA = {
      "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
     },
     {
-     "title": "全球储能竞速 中国企业优势何在？",
-     "link": "https://stock.eastmoney.com/news/11219,202612263965129350.html",
-     "pubDate": "Sun, 27 Dec 2026 02:40:25 +0800",
-     "summary": "中新网上海12月26日电(记者缪璐)“储能正在 从能源体系的‘配套选项’变为全球主要经济体竞相布局的‘战略必选项’ 。中国已形成制造与供应链的显著优势，但下一步的关键是要在技术研发、良性竞争和全球合作中把优势转化为长期领先。”近日，在上海举办的“智汇金桥”储能产业对话会上，上海第二工业大学能源与材料学院副院长许剑光接受中新网记者采访时说。 储能是什么？用最朴素的话说，它解决的是 电力 的“时间错配”问题。风、光发电看天吃饭，用电高峰与发电高峰并不重合，储能系统在 电力 富余时把电存下来，在短缺时放出去，让不稳定的可再生能源变成可以稳定调用的 电力 。 当前，全球能源转型正迈入深水区，储能作为平",
-     "source": "东方财富股票",
-     "zh": "全球储能竞速 中国企业优势何在？"
-    },
-    {
      "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
      "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
      "pubDate": "Sat, 26 Dec 2026 18:38:00 GMT",
@@ -2170,14 +2194,6 @@ window.INDUSTRY_DATA = {
      "zh": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?"
     },
     {
-     "title": "苹果携手伯克希尔 成为今年AI交易的意外对冲标的",
-     "link": "https://stock.eastmoney.com/news/11228,202612273965144839.html",
-     "pubDate": "Sun, 27 Dec 2026 02:20:57 +0800",
-     "summary": "今年以来，当芯片股频频遭遇重挫时，科技巨头 苹果 和投资巨头伯克希尔·哈撒韦却屡屡逆势上涨，成为华尔街对冲 人工智能 （AI）交易风险的意外之选。 根据公开行情数据测算，截至12月24日，费城 半导体 指数今年共有60个交易日跌幅达到或超过2%。在这些交易日中， 苹果 有34天上涨，伯克希尔B类股则有40天上涨，逆势上涨比例分别达到 56.7%和66.7% 。 据相关统计，在1997年以来的典型年份，费城 半导体 指数单日下跌至少2%时， 苹果 逆势上涨的比例通常仅为七分之一左右，伯克希尔则不足三分之一。这意味着，苹果今年的逆势上涨比例达到历史通常水平的约四倍。 在上述60个交易日中，有49天",
-     "source": "东方财富股票",
-     "zh": "苹果携手伯克希尔 成为今年AI交易的意外对冲标的"
-    },
-    {
      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
      "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
      "pubDate": "Sat, 26 Dec 2026 18:15:00 GMT",
@@ -2192,14 +2208,6 @@ window.INDUSTRY_DATA = {
      "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
      "source": "MarketWatch",
      "zh": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?"
-    },
-    {
-     "title": "从货车司机到AI创业者 初中毕业的他为何能逆袭？",
-     "link": "https://stock.eastmoney.com/news/11219,202612263965134964.html",
-     "pubDate": "Sun, 27 Dec 2026 02:00:05 +0800",
-     "summary": "初中毕业的货车司机，能不能开发一款软件？ 没有接受过专业影视训练的普通人，能不能制作一部播放量超过百亿次的短剧？ 产业一线的普通员工，能不能成为推动企业技术创新的人？ 过去，这些问题的答案往往取决于一个人的专业背景、技术积累，以及能够调动的资源。今天， 人工智能 正在提供新的答案。 在山东威海，47岁的货车司机胡宏基跑完一单，常会打开那台2019年款的旧电脑。他看不懂英文报错，也不熟悉技术术语。 程序跑不通，就把报错发给豆包，请它“翻译成人话”，再照着改。就这样，他做出了一个面向货车司机的“AI健康工具”。 故事背后，是一场正在发生的变化。中国互联网络信息中心发布的《生成式 人工智能 应用发展",
-     "source": "东方财富股票",
-     "zh": "从货车司机到AI创业者 初中毕业的他为何能逆袭？"
     },
     {
      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
@@ -2226,36 +2234,12 @@ window.INDUSTRY_DATA = {
      "zh": "U.S. Navy warship spotted off Cuba as fears of a strike grow"
     },
     {
-     "title": "以军在加沙多地发动军事行动打死8人",
-     "link": "https://finance.eastmoney.com/news/11790,202612273965144796.html",
-     "pubDate": "Sun, 27 Dec 2026 00:59:47 +0800",
-     "summary": "据巴勒斯坦方面26日消息，以色列在加沙多地发动军事行动，共打死8人，其中包括1名儿童。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "以军在加沙多地发动军事行动打死8人"
-    },
-    {
-     "title": "胖东来郑州店公开招聘条件：涉及五个方面，价值观考核采用开卷形式；预设学历门槛为近三年本科生，重点院校优先",
-     "link": "https://finance.eastmoney.com/news/1416,202612273965144083.html",
-     "pubDate": "Sun, 27 Dec 2026 00:42:47 +0800",
-     "summary": "据大象新闻，12月26日，在河南许昌胖东来天使城，许昌文旅推荐官魏小胖接受记者采访时透露，胖东来郑州新店开业前将面向社会公开招聘。招聘条件涉及五个方面， 价值观考核 正是其中之一，也是最特别的一项。 魏小胖介绍，价值观考核采用 开卷形式 ——胖东来会把企业文化材料提供给应聘者，请对方写出自己的理解。只有真正认同胖东来企业文化的人，才有可能获得入职机会。用他的话来说：“胖东来是以文化理念著称的，所以更注重打造好的企业文化，让员工认同企业文化。” 事实上，胖东来此前发布的招聘公告中，“文化认同”已被列为第一道关卡：简历投递阶段就设置文化理念评估，对企业文化认知欠缺或未充分理解者，不可进入后续招聘环",
-     "source": "东方财富股票",
-     "zh": "胖东来郑州店公开招聘条件：涉及五个方面，价值观考核采用开卷形式；预设学历门槛为近三年本科生，重点院校优先"
-    },
-    {
      "title": "Bayer faces appeals challenging $7.25B Roundup settlement",
      "link": "https://seekingalpha.com/news/4686747-bayer-faces-appeals-challenging-7_25b-roundup-settlement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 26 Dec 2026 11:41:57 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Bayer faces appeals challenging $7.25B Roundup settlement"
-    },
-    {
-     "title": "老人“去看病难” 陪诊行业需求大、订单少该如何破局？",
-     "link": "https://finance.eastmoney.com/news/1350,202612273965143210.html",
-     "pubDate": "Sun, 27 Dec 2026 00:40:03 +0800",
-     "summary": "老人行动不便，子女分身乏术，看病多靠亲友邻居，难免欠下人情。陪诊，正成为补上家庭照护缺口的新选择。2025年末，全国60岁及以上人口达到3.2338亿，占总人口的23%。与此同时，持证陪诊师却等不到稳定的订单。 “巨大需求”与“订单不足”为何同时存在？从老人实实在在的难处，到陪诊师真正接到订单，中间还隔着什么？《新闻调查》走进 医院 、社区、考场和陪诊平台，寻找两端之间的断点。 年轻人当陪诊师给患者做临时家人 门槛在哪？ “看病难、看病贵”是长期以来老年人就医的社会痛点，但是随着医改的深入，一个新的难题出现了——“去看病难”。老人行动不便，子女不在身边，独立就医有困难，陪诊正从家庭私事变为备受",
-     "source": "东方财富股票",
-     "zh": "老人“去看病难” 陪诊行业需求大、订单少该如何破局？"
     },
     {
      "title": "焚书销毁、双标操作，Anthropic遭遇多方抵制潮！学者批驳：“科技铁幕”，应制定国际规范，促进AI良性合作｜宅男财经",
@@ -2376,6 +2360,54 @@ window.INDUSTRY_DATA = {
      "summary": "12月25日，位于湖南郴州永兴县的“天下银楼”及景区相关资产在阿里资产平台第三次拍卖中以 2095.21万元底价成交 ，较二拍挂牌价下调约524万元，相当于整体评估价3273.76万元的约64%，折价约1178.55万元。 六折底价成交 这宗由湖南鑫达银业股份有限公司破产清算引出的文旅资产包，在经历两次流拍、 白银 价格较年初高位显著回落后，最终以“1人报名、1次出价”的方式完成处置。 本次成交价对应整体评估价约为0.64倍。资产包内含永兴县便江街道永兴大道256号一宗工业用地（约21860平方米，剩余使用年限约28.96年）、地上仿古建筑群、苗木、银楼 白银 、银楼佛像及雕塑，二拍时新增的1",
      "source": "东方财富资讯",
      "zh": "“天下银楼” 2095万卖了！五万两白银打造 六折底价成交"
+    },
+    {
+     "title": "茅台公布渠道新政，非标产品代售佣金最高档升至8%",
+     "link": "https://wallstreetcn.com/articles/3788976",
+     "pubDate": "Sat, 26 Dec 2026 18:50:00 +0800",
+     "summary": "贵州茅台正在完善非标产品代售模式的渠道激励机制。 12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开。会上披露的代售方案显示，2027年茅台将实行超额累进佣金制度，基础销售额仍按5%计提佣金，“激励包”则分别按照6.5%、8%两档计提佣金。 代售产品范围也有所调整，包括陈年贵州茅台酒（15、30、50）、精品茅台酒及羊年生肖酒经典款。其中，陈年茅台30年、50年并未出现在今年3月公布的代售产品名单中。 此前，茅台已在12月中旬召开的六省区渠道商座谈会上明确，2027年将进一步优化代售激励机制，引入“赛马”机制，并配套实行超额累进佣金制度。 今年3月，茅台开始推动精品、生肖、陈年等多款非标",
+     "source": "华尔街见闻",
+     "zh": "茅台公布渠道新政，非标产品代售佣金最高档升至8%"
+    },
+    {
+     "title": "存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险",
+     "link": "https://wallstreetcn.com/articles/3788975",
+     "pubDate": "Sat, 26 Dec 2026 18:09:36 +0800",
+     "summary": "存储周期的裂痕正在扩大，NAND率先转弱，DRAM的韧性面临考验，硬盘（HDD）则有望走出不同行情。 据追风交易台消息，法国巴黎银行（BNP Paribas，下称“法巴”）在12月14日的报告中称，NAND疲软正蔓延至美国云客户。 其调研中最悲观的反馈显示，自2027年第一季度起的4至6个季度内，NAND平均售价（ASP）可能下跌60%至70%。 供应端已经出现反应。法巴指出，三星正以DRAM价格折扣换取客户采购NAND。这令其他供应商更难出货，可能使长期协议以外的NAND价格跌得更快、更深。 对投资者而言，美光和闪迪虽已较高点大幅回落，风险仍未解除。法巴对两者均给予“中性”评级，并更看好硬盘",
+     "source": "华尔街见闻",
+     "zh": "存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险"
+    },
+    {
+     "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
+     "link": "https://wallstreetcn.com/articles/3788972",
+     "pubDate": "Sat, 26 Dec 2026 17:18:29 +0800",
+     "summary": "AI投资热潮是美国经济韧性的关键支柱，也正成为最突出的下行风险。德意志银行认为，一旦AI资本开支显著降温，美国经济增速将逼近失速，美联储的政策路径可能由加息转向降息。 据追风交易台，德银首席美国经济学家Matthew Luzzetti团队在12月21日发布的报告中推演了一个“温和下行”情景： 2027年美国实际GDP增速向1%放缓，失业率较基准预测上升约0.5个百分点，核心PCE通胀回落至2%-2.25%。 利率影响尤为直接。德银测算，若上述情景成真，政策规则指向的利率水平将比基准情景低约100至150个基点。基准情景则是美联储在2027年初再加息两次后按兵不动。 市场已开始重新评估AI相关风",
+     "source": "华尔街见闻",
+     "zh": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！"
+    },
+    {
+     "title": "谁会先砍AI预算？美银调查：56%的基金经理押注半年内有巨头出手",
+     "link": "https://wallstreetcn.com/articles/3788970",
+     "pubDate": "Sat, 26 Dec 2026 15:49:29 +0800",
+     "summary": "华尔街对AI交易的态度正在出现分化：一边继续买入股票，一边押注支撑行情的巨额开支即将收缩，市场对风险的关注也从估值转向债务。 美国银行12月全球基金经理调查显示 ，56%的受访者预计，未来六个月内将有一家头部AI投资方宣布削减资本开支。仅14%希望企业增加开支，为2020年4月以来最低。与此同时，这些基金经理对股票更加乐观，现金水平降至3.5%以下。 科技巨头目前尚未放慢脚步。亚马逊、Alphabet、微软、Meta和甲骨文最新财季资本开支合计2396亿美元，同比增长91%。 对投资者而言，焦点正转向谁在为这轮建设融资。 在美银调查中，42%的受访者认为AI债务最有可能引发系统性信用事件，高于",
+     "source": "华尔街见闻",
+     "zh": "谁会先砍AI预算？美银调查：56%的基金经理押注半年内有巨头出手"
+    },
+    {
+     "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
+     "link": "https://wallstreetcn.com/articles/3782813",
+     "pubDate": "Sat, 26 Dec 2026 14:37:34 +0800",
+     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
+     "source": "华尔街见闻",
+     "zh": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！"
+    },
+    {
+     "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+     "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+     "pubDate": "Sat, 26 Dec 2026 06:00:01 GMT",
+     "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+     "source": "CNBC",
+     "zh": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027"
     }
    ]
   },

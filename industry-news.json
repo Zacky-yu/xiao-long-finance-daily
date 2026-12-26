@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/26 20:11:37",
+ "generated_at": "2026/12/26 20:31:38",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "中国智能硬件出海迎下一轮机会，谷歌掏独家经验教你避坑",
+     "link": "https://zhidx.com/p/624182.html",
+     "pubDate": "Sat, 26 Dec 2026 20:14:51 +0800",
+     "summary": "智东西 作者 | ZeR0 编辑 | 漠影 智东西12月26日报道，在CES 2027开幕前夕，谷歌中国大客户部行业副总裁Katherine Zhang与智东西等媒体进行交流，分享了谷歌对中国智能硬件出海下一程的最新观察与助力。 “AI Search（AI搜索）是最大的变化。”Katherine谈道，从挖掘潜在消费需求、借助YouTube创作者拓展用户群体，到将广告融入AI多轮对话，谷歌正将其在搜索、视频、广告和AI领域的能力串联起来，帮助中国智能硬件走进更多海外普通家庭。 Katherine告诉智东西，谷歌正在推进智能体电商（ Agentic Commerce ），已有一些中国出海客户在积极",
+     "source": "智东西",
+     "zh": "中国智能硬件出海迎下一轮机会，谷歌掏独家经验教你避坑"
+    },
     {
      "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
      "link": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
@@ -215,14 +223,6 @@
      "summary": "智东西 作者 | 江宇 编辑｜漠影 一款大模型发布十个月后，还能有多大的影响力？ 今年9月，蚂蚁推出实时交互模型Realtime-Venus-Omni，腾讯混元团队发布全模态交互智能体Gander。两个月后，上海人工智能实验室又推出了Sage-Interaction。 三支团队，三款模型，指向了同一个起点——今年2月，面壁智能开源的 MiniCPM-o 4.5 。 在大模型迭代周期不断缩短的今天，这款问世近一年的国产“小钢炮”，仍在生长出新的技术分支。 而在12月23日，它的下一代来了。 在面壁智能与OpenBMB联合举办的TECHDAY 2026技术开放日上， 全球首个原生全双工全模态智能体",
      "source": "智东西",
      "zh": "面壁智能再秀肌肉！原生全双工全模态智能体来了，边听边看边干活"
-    },
-    {
-     "title": "阿里快乐虾米2.0来了：支持翻唱、局部精修，可生成10分钟长曲",
-     "link": "https://zhidx.com/p/624044.html",
-     "pubDate": "Fri, 25 Dec 2026 18:39:30 +0800",
-     "summary": "智东西 作者 | 李水青 编辑 | 心缘 智东西12月25日报道，刚刚，阿里巴巴旗下 音乐生成大模型HappyShrimp （中文名：快乐虾米）发布 2.0 版本。 此次升级带来 人声精准模仿、全能参考、精细化编辑 和 10分钟长曲生成 四项核心能力。用户既可以通过自然语言描述 心情、故事，生成完整歌曲 ，也能进一步 调整人声、旋律、歌词 等细节，实现更精细的音乐创作。 此前8月中旬，阿里首发AI音乐模型HappyShrimp 1.0。该模型端到端整曲生成，用户用简单的自然语言，即可生成符合需求的作品；而后11月13日，基于该模型的AI音乐创作平台HappyShrimp正式上线App版本，同步",
-     "source": "智东西",
-     "zh": "阿里快乐虾米2.0来了：支持翻唱、局部精修，可生成10分钟长曲"
     },
     {
      "title": "从密集特征到紧凑隐空间，中科院、国防科大联合提出60Hz实时世界动作模型CoLa-WAM",
@@ -862,7 +862,7 @@
      "pubDate": "Thu, 24 Dec 2026 14:00:00 -0600",
      "summary": "Japan has ambitious plans for nuclear energy expansion after more than a decade spent shifting away from it. Its nuclear energy goals support the government’s plans for broader decarbonisation. However, several challenges could prevent Japan from reaching its green transition targets unless it doubl",
      "source": "OilPrice",
-     "zh": "Japan’s Nuclear Comeback Is Running Out of Time"
+     "zh": "日本的核复兴已经没有时间了"
     },
     {
      "title": "Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells",
@@ -870,7 +870,7 @@
      "pubDate": "Thu, 24 Dec 2026 18:20:19 +0000",
      "summary": "A new report from the Sabine Center at Columbia University underscores crucial gaps in \"orphan well\" regulation across the US. The post Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells appeared first on CleanTechnica .",
      "source": "CleanTechnica",
-     "zh": "Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells"
+     "zh": "先付款，后钻井：350 万口孤井的经验教训"
     },
     {
      "title": "Fatal Crash Between Tesla Model 3 And Tractor Trailer Results In Wrongful Death Lawsuit",
@@ -902,7 +902,7 @@
      "pubDate": "Thu, 24 Dec 2026 09:52:44 -0500",
      "summary": "One attorney called the proposal &ldquo;half-baked.&rdquo; The National Electrical Manufacturers Association said &ldquo;it&rsquo;s clear the details will really matter&rdquo; in the final rule. The largest trade group for investor-owned utilities said it is reviewing the proposal.",
      "source": "Utility Dive",
-     "zh": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail"
+     "zh": "美国能源部外国电网设备规则草案避免全面禁令，但缺乏细节"
     },
     {
      "title": "Why hail risk matters for solar projects worldwide",
@@ -910,7 +910,7 @@
      "pubDate": "Thu, 24 Dec 2026 14:09:41 +0000",
      "summary": "As solar capacity continues to expand, understanding local hail exposure is increasingly important to protecting long-term performance. The post Why hail risk matters for solar projects worldwide appeared first on pv magazine Global .",
      "source": "pv magazine",
-     "zh": "Why hail risk matters for solar projects worldwide"
+     "zh": "为什么冰雹风险对全球太阳能项目很重要"
     },
     {
      "title": "The PV Review, 2026: High prices, low deployment and company shutdowns highlight uncertain solar financial dynamics",
@@ -918,7 +918,7 @@
      "pubDate": "Thu, 24 Dec 2026 14:00:00 +0000",
      "summary": "2026 saw marginal growth, or even a contraction, in capacity additions, as the business case for new solar deployments struggled.",
      "source": "PV Tech",
-     "zh": "The PV Review, 2026: High prices, low deployment and company shutdowns highlight uncertain solar financial dynamics"
+     "zh": "2026 年光伏评论：高价格、低部署和公司关闭凸显了太阳能金融动态的不确定性"
     },
     {
      "title": "Cybersecurity and balcony solar lead PV Tech’s top ten stories of 2026",
@@ -950,7 +950,7 @@
      "pubDate": "Thu, 24 Dec 2026 08:34:14 +0000",
      "summary": "Irish solar installer Activ8 Solar Energies has developed its own bifacial n-type TOPCon solar panel series, with power outputs of 450 W to 470 W and efficiencies of up to 23.5%. The company has secured production slots in China for the next two years. The post ‘We came up with the recipe for the pe",
      "source": "pv magazine",
-     "zh": "‘We came up with the recipe for the perfect solar panel in Ireland’"
+     "zh": "“我们想出了爱尔兰完美太阳能电池板的配方”"
     },
     {
      "title": "UK government approves 381 MW solar plant with storage in Lincolnshire",
@@ -966,7 +966,7 @@
      "pubDate": "Thu, 24 Dec 2026 03:30:00 -0500",
      "summary": "Canary Media published hundreds of stories this year, but readers like you loved 10 of them more than the rest. From balcony solar updates to charts, charts, and more charts, here are our most-read stories of 2026. 10. Balcony solar is taking state legislatures by storm If 2026 was the year of anyth",
      "source": "Canary Media",
-     "zh": "Canary Media’s most-read stories of 2026"
+     "zh": "Canary Media 2026 年阅读次数最多的故事"
     },
     {
      "title": "Upstream integration to take centre stage in India’s next solar manufacturing phase in 2027",
@@ -974,7 +974,7 @@
      "pubDate": "Thu, 24 Dec 2026 07:48:57 +0000",
      "summary": "India’s solar manufacturing sector looks towards 2027, with upstream integration and policy continuity expected to drive its next phase.",
      "source": "PV Tech",
-     "zh": "Upstream integration to take centre stage in India’s next solar manufacturing phase in 2027"
+     "zh": "上游整合将成为印度 2027 年下一个太阳能制造阶段的中心舞台"
     },
     {
      "title": "Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics",
@@ -998,7 +998,7 @@
      "pubDate": "Thu, 24 Dec 2026 06:07:40 +0000",
      "summary": "Major Chinese energy storage players Hithium and Rept Battero have announced deals that advance their position in markets across Asia.",
      "source": "Energy Storage News",
-     "zh": "Hithium and Rept Battero sign BESS deals in Thailand and Japan"
+     "zh": "Hithium 和 Rept Battero 在泰国和日本签署 BESS 协议"
     },
     {
      "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
@@ -1014,7 +1014,7 @@
      "pubDate": "Wed, 23 Dec 2026 13:00:00 -0500",
      "summary": "This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it weekly via Substack. Welcome to the last California Wire for 2026! I’m sure you’re looking forward to spending time with family and friends — and away from the manic-depressiv",
      "source": "Canary Media",
-     "zh": "My year-end gratitude list for California’s clean energy wins"
+     "zh": "我对加州清洁能源胜利的年终感谢清单"
     },
     {
      "title": "PPL, Camus Energy partner on flexible interconnection for data centers",
@@ -1054,7 +1054,7 @@
      "pubDate": "Thu, 24 Dec 2026 19:00:00 +0000",
      "summary": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
      "source": "STAT News",
-     "zh": "STAT+: AI chatbots can give safe medical advice — until they get pushback"
+     "zh": "STAT+：人工智能聊天机器人可以提供安全的医疗建议——直到遭到反对"
     },
     {
      "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
@@ -1070,7 +1070,7 @@
      "pubDate": "Thu, 24 Dec 2026 09:30:00 +0000",
      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
      "source": "STAT News",
-     "zh": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress"
+     "zh": "STAT+：重大医疗改革的三大障碍可能会阻碍新国会"
     },
     {
      "title": "Opinion: Women’s health needs more than recognition. It needs science",
@@ -1126,7 +1126,7 @@
      "pubDate": "Wed, 23 Dec 2026 11:01:00 -0500",
      "summary": "A verdict for &ldquo;COMP360,&rdquo; a synthetic form of psilocybin tested against&nbsp;hard-to-treat depression, should arrive by July 4 at the latest.",
      "source": "BioPharma Dive",
-     "zh": "Compass’ closely watched psychedelic medicine to get speedy FDA review"
+     "zh": "Compass 备受关注的迷幻药将获得 FDA 快速审查"
     },
     {
      "title": "Where does Duchenne drug research go from here?",
@@ -1198,7 +1198,7 @@
      "pubDate": "Mon, 21 Dec 2026 16:29:51 +0000",
      "summary": "Stanford bioengineering student Brian Bahr Goldshtein began research in high school, engineering SIRT7 proteins to study their relationship with lung carcinoma. This experience transformed Goldshtein's view on understanding research. The post Undergrad Researcher Engineers Proteins to Study Lung Car",
      "source": "GEN",
-     "zh": "Undergrad Researcher Engineers Proteins to Study Lung Carcinoma"
+     "zh": "本科生研究人员设计蛋白质来研究肺癌"
     },
     {
      "title": "10x Genomics Doubles Down on Clinical Collaborations",
@@ -1223,14 +1223,6 @@
      "summary": "The gas giant Jupiter and the waning moon will meet for a gorgeous rendezvous overnight on Dec. 26-27. Here's how to see it.",
      "source": "Space.com",
      "zh": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight"
-    },
-    {
-     "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-     "pubDate": "Sat, 26 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 26 – Starry Night by Jean-François Millet"
     },
     {
      "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
@@ -1262,7 +1254,7 @@
      "pubDate": "Fri, 25 Dec 2026 15:56:46 +0000",
      "summary": "From Orion's festive Christmas package to the Three Kings and the Shepherd's Star, the December sky is brimming with seasonal celestial treasures.",
      "source": "Space.com",
-     "zh": "探索圣诞夜空：从天上的十字架到天上的马槽"
+     "zh": "Explore the Christmas night sky: From a celestial cross to a heavenly manger"
     },
     {
      "title": "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
@@ -1270,7 +1262,7 @@
      "pubDate": "Fri, 25 Dec 2026 15:53:27 +0000",
      "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
      "source": "Space.com",
-     "zh": "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)"
+     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外地过圣诞节，但从未离开过地球”（视频）"
     },
     {
      "title": "Top 5 of 2026: Lunar",
@@ -1279,14 +1271,6 @@
      "summary": "2026 was an exciting year for lunar lovers, with April’s round-the-Moon Artemis II mission providing a daily dose of “Moon joy”—and enough high-def photos and videos to satisfy even the biggest space nerds. The post Top 5 of 2026: Lunar appeared first on Payload .",
      "source": "Payload",
      "zh": "Top 5 of 2026: Lunar"
-    },
-    {
-     "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-     "pubDate": "Fri, 25 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel"
     },
     {
      "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
@@ -1313,22 +1297,6 @@
      "zh": "Top 5 of 2026: National Security"
     },
     {
-     "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-     "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-     "pubDate": "Thu, 24 Dec 2026 10:00:00 +0000",
-     "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-     "source": "NASA",
-     "zh": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere"
-    },
-    {
-     "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-     "pubDate": "Thu, 24 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays"
-    },
-    {
      "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
      "link": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
      "pubDate": "Thu, 24 Dec 2026 01:34:58 +0000",
@@ -1337,28 +1305,12 @@
      "zh": "NASA orders emergency spacewalks to replace space station cooling system pump"
     },
     {
-     "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-     "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-     "pubDate": "Wed, 23 Dec 2026 22:42:08 +0000",
-     "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and ",
-     "source": "NASA",
-     "zh": "好奇心博客，Sols 5111-5124：火星车在火星上度过了这个假期"
-    },
-    {
      "title": "Humanity now has its first Fully Recoverable Rocket",
      "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
      "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
      "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "Humanity now has its first Fully Recoverable Rocket"
-    },
-    {
-     "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-     "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-     "pubDate": "Wed, 23 Dec 2026 17:00:09 +0000",
-     "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of ",
-     "source": "NASA",
-     "zh": "NASA’s MoonFall Lunar Drones Taking Shape at JPL"
+     "zh": "人类现在拥有了第一个完全可回收的火箭"
     },
     {
      "title": "2026 Wrapped: Funding Boom",
@@ -1366,7 +1318,7 @@
      "pubDate": "Wed, 23 Dec 2026 13:30:00 +0000",
      "summary": "We did the math: If you were to stack up all the money raised by space companies in 2026, you’d get a 67-mile-high pile of Benjamins (cue the Payload team juggling invisible balls). The post 2026 Wrapped: Funding Boom appeared first on Payload .",
      "source": "Payload",
-     "zh": "2026 年即将结束：融资热潮"
+     "zh": "2026 Wrapped: Funding Boom"
     },
     {
      "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
@@ -1430,7 +1382,7 @@
      "pubDate": "Tue, 22 Dec 2026 05:26:53 +0000",
      "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "International Space Station down to one coolant loop after failure"
+     "zh": "国际空间站发生故障后只剩下一个冷却剂回路"
     },
     {
      "title": "Arianespace launch of Metop-SGB1 delayed to January",
@@ -1486,7 +1438,7 @@
      "pubDate": "Sat, 26 Dec 2026 03:40:54 +0530",
      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 an",
      "source": "The Hacker News",
-     "zh": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects"
+     "zh": "国际刑警组织主导的网络欺诈行动查获 1.42 亿美元，识别 5,760 名嫌疑人"
     },
     {
      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
@@ -1526,7 +1478,7 @@
      "pubDate": "Fri, 25 Dec 2026 12:33:46 +0000",
      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
      "source": "SecurityWeek",
-     "zh": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw"
+     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 缺陷"
     },
     {
      "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -1534,7 +1486,7 @@
      "pubDate": "Thu, 24 Dec 2026 15:35:45 -0500",
      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
      "source": "BleepingComputer",
-     "zh": "Singapore healthcare data breach impacts 1.1 million people"
+     "zh": "新加坡医疗数据泄露影响 110 万人"
     },
     {
      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -1550,7 +1502,7 @@
      "pubDate": "Thu, 24 Dec 2026 09:00:43 -0500",
      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
      "source": "BleepingComputer",
-     "zh": "日本肯德基警告数据泄露，影响多达 1745 万顾客"
+     "zh": "KFC Japan warns of data breach affecting up to 17.45 million customers"
     },
     {
      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -1566,7 +1518,7 @@
      "pubDate": "Thu, 24 Dec 2026 08:02:50 -0500",
      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
      "source": "BleepingComputer",
-     "zh": "PaperCut NG、MF 服务器成为人工智能辅助零日攻击的目标"
+     "zh": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks"
     },
     {
      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
@@ -1582,7 +1534,7 @@
      "pubDate": "Thu, 24 Dec 2026 12:25:47 +0000",
      "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "攻击中利用的三个可移动类型漏洞"
+     "zh": "Three Movable Type Vulnerabilities Exploited in Attacks"
     },
     {
      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
@@ -1638,7 +1590,7 @@
      "pubDate": "Wed, 23 Dec 2026 20:00:16 GMT",
      "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
      "source": "Dark Reading",
-     "zh": "卡内基梅隆大学、杜克大学面临人工智能辅助的网络攻击"
+     "zh": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks"
     },
     {
      "title": "Healthcare Gets New AI-Focused Playbooks",
@@ -1672,6 +1624,30 @@
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "华硕 a 豆 microSD 存储卡 8GB 上市：读速 100MB/s，售 25.9 元",
+     "link": "https://www.ithome.com/1/047/970.htm",
+     "pubDate": "Sat, 26 Dec 2026 12:07:42 GMT",
+     "summary": "IT之家 12 月 26 日消息，华硕 a 豆存储卡新增了 8GB 版本，与之前推出的大容量红色版本不同，8GB 版本采用陨石灰配色，定价为 25.9 元。 京东 华硕（ASUS）a 豆存储卡 a 豆存储卡 8GB 25.9 元 直达链接 该产品为 microSD HC 规格存储卡，卡面印有 adol 品牌标识以及 V10、A1、U1 等性能等级标识，外壳采用环氧树脂材质，尺寸约 11mm × 15mm × 1mm。 性能方面，这款存储卡读取速度约 100MB/s，写入速度约 30MB/s，符合 A1、V10、U1 国际传输标准。 华硕表示，该产品采用 S+ 级全新升级高速芯片，保障数据传输过",
+     "source": "IT之家",
+     "zh": "华硕 a 豆 microSD 存储卡 8GB 上市：读速 100MB/s，售 25.9 元"
+    },
+    {
+     "title": "Ilya第一个产品，终于要来了？SSI连申多国商标",
+     "link": "https://www.huxiu.com/article/4917263.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 20:05:32 +0800",
+     "summary": "本文来自微信公众号： 新智元 ，编辑：大卫Aeneas，作者：ASI启示录 原OpenAI首席科学家Ilya Sutskever终于要亮出底牌了？ 他创立了Safe Superintelligence Inc.（SSI），一家估值高达320亿美元的超级独角兽，却零公开模型、零学术论文、零商业产品。 嘴上说着不急着做产品的SSI，过去一年半里被被曝竟在暗中横跨美国、英国、欧盟三大司法管辖区，密集织起了一张指向「商业软件与AI云服务」的大网。 更魔幻的是，他们甚至还在欧洲一口气抢注了「法国超级智能」、「德国超级智能」和「瑞典超级智能」。 一直闭关修仙的Ilya，到底在酝酿什么？ 顺着美国专利商标局",
+     "source": "虎嗅",
+     "zh": "Ilya第一个产品，终于要来了？SSI连申多国商标"
+    },
+    {
+     "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+     "link": "https://9mothers.com/careers",
+     "pubDate": "Sat, 26 Dec 2026 12:00:09 +0000",
+     "summary": "Article URL: https://9mothers.com/careers Comments URL: https://news.ycombinator.com/item?id=51060154 Points: 0 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "9 Mothers (YC P26) 正在德克萨斯州奥斯汀招聘"
+    },
     {
      "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
      "link": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
@@ -1756,17 +1732,9 @@
      "title": "London's facial recognition cameras blur the lines between security and privacy",
      "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
      "pubDate": "Sat, 26 Dec 2026 11:10:31 +0000",
-     "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 20 # Comments: 2",
+     "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 36 # Comments: 11",
      "source": "Hacker News",
      "zh": "London's facial recognition cameras blur the lines between security and privacy"
-    },
-    {
-     "title": "麦当劳和河南加盟商，怎么走到这一步？",
-     "link": "https://www.huxiu.com/article/4917255.html?f=rss",
-     "pubDate": "Sat, 26 Dec 2026 19:06:51 +0800",
-     "summary": "本文来自微信公众号： 餐企老板内参 ，作者：内参君 河南人，要失去麦当劳了？ 品牌官方回应 近日，河南不少消费者发现，熟悉的麦当劳餐厅突然变得“不对劲”。 在社交媒体上，许多河南网友发帖称，包括郑州、开封、信阳、许昌、新乡、焦作等河南多地，多家麦当劳门店营业时间从24小时变成6小时，比如11:00–17:00或11:30–16:30。 有的门店麦乐送暂停接单，有的门店则直接停止营业。即便能够堂食，店内也只剩下薯条、可乐、冰淇淋等少数产品可以购买。 而据时代财经消息，多家门店店员表示目前店内货品处于不足状态，个别店铺连汉堡胚都已售空，即便明天恢复正常营业，也会出现部分商品无法售卖的情况。 今日1",
-     "source": "虎嗅",
-     "zh": "麦当劳和河南加盟商，怎么走到这一步？"
     },
     {
      "title": "海信昂扬回音壁音响 U500T 开售：真 5.1 声道、总功率 660W，2499 元",
@@ -1809,28 +1777,20 @@
      "zh": "大型金矿 +1，新疆腾龙岭矿区探明 27.4 吨金矿资源"
     },
     {
-     "title": "TCL Q10N 系列 SQD-Mini LED 电视发售：55~98 英寸 7999~31499 元",
-     "link": "https://www.ithome.com/1/047/961.htm",
-     "pubDate": "Sat, 26 Dec 2026 10:45:05 GMT",
-     "summary": "IT之家 12 月 26 日消息，TCL Q10N 及 Q10N Pro 系列 SQD-Mini LED 电视现已在京东上架，IT之家汇总价格如下： TCL Q10N 98 英寸：首发价 24999 元，叠加国补后 23499 元，叠加 500 元券后 22999 元 85 英寸：首发价 15999 元，叠加国补后 14499 元，叠加 500 元券后 13999 元 75 英寸：首发价 12999 元，叠加国补后 11499 元，叠加 500 元券后 10999 元 65 英寸：首发价 9999 元，叠加国补后 8499 元，叠加 500 元券后 7999 元 55 英寸：首发价 7999 ",
-     "source": "IT之家",
-     "zh": "TCL Q10N 系列 SQD-Mini LED 电视发售：55~98 英寸 7999~31499 元"
-    },
-    {
      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
      "pubDate": "Sat, 26 Dec 2026 10:30:00 +0000",
      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
      "source": "WIRED",
-     "zh": "Google Gemini AI Gems 正在成为技能，并且免费供所有人使用"
+     "zh": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use"
     },
     {
      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
      "link": "https://github.com/MaxGramser/homeassistant_espscreen",
      "pubDate": "Sat, 26 Dec 2026 10:26:18 +0000",
-     "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 25 # Comments: 4",
+     "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 42 # Comments: 6",
      "source": "Hacker News",
-     "zh": "显示 HN：家庭助理触摸屏 – esphome / lvgl"
+     "zh": "Show HN: Touch screens for Home Assistant – esphome / lvgl"
     },
     {
      "title": "孟加拉国麻疹疫情致 1468 人死亡",
@@ -1857,12 +1817,12 @@
      "zh": "35GW储能、超1亿千瓦光伏！浙江“十五五”要干哪些大事？"
     },
     {
-     "title": "2.1毫米软镜卖到100多国，4亿元营收的宏济医疗冲刺A股",
-     "link": "https://www.tmtpost.com/8253984.html",
-     "pubDate": "Sat, 26 Dec 2026 16:59:01 +0800",
-     "summary": "一次性内窥镜解决的并非参数上的小改进，而是对医院工作流的一次重排。",
-     "source": "钛媒体",
-     "zh": "2.1毫米软镜卖到100多国，4亿元营收的宏济医疗冲刺A股"
+     "title": "Glibc cbrt is not monotonic",
+     "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+     "pubDate": "Sat, 26 Dec 2026 08:55:13 +0000",
+     "summary": "Article URL: https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic Comments URL: https://news.ycombinator.com/item?id=51058956 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Glibc cbrt is not monotonic"
     },
     {
      "title": "日本短剧投放CPA涨到1.8万日元，付费习惯撑得住吗？",
@@ -1903,14 +1863,6 @@
      "summary": "去年 11 月在澳大利亚和新西兰站点上线 AI 客服，覆盖英语与简体中文，用的是 Zendesk 加第三方多语言机器人，团队 12 人，月投放预算约 8 万澳元。上线后客服首次响应从 4 小时降到 3 分钟，但 Google 与 Meta 的 CPA 从 42 澳元涨到 58 澳元，涨了 38%，转化率还掉了 1.2 个百分点。已试过按语言拆分广告组、把机器人接管率从 60% 降到 40%，均无改善。问题卡在无法判断是投放素材问题还是机器人答非所问拉低了落地页体验。想听结论：先停投做归因，还是先把多语言部署拆成人工兜底再测？",
      "source": "白鲸出海",
      "zh": "澳新市场 AI 客服多语言上线后，CPA 反而涨了 38%，该砍投放还是改部署？"
-    },
-    {
-     "title": "GPSR 标签不合规，德国站广告 CPA 涨了 40% 怎么处理？",
-     "link": "https://www.baijing.cn/question/639687",
-     "pubDate": "Sat, 26 Dec 2026 07:56:15 +0000",
-     "summary": "3 月德国站投 Meta 和 Google Shopping，投手按旧素材跑，结果一批商品详情页没贴 GPSR 要求的欧盟负责人信息，被平台下架后，广告落地页转化掉了约 30%，CPA 从 9 欧涨到 12.6 欧。现在在补标签，但不确定是先把不合规 SKU 暂停投放止损，还是等标签全部改完再重启。已让设计出了 2 版标签模板，卡在负责人信息该放主图还是详情页。你们判断标签合格的标准是什么？",
-     "source": "白鲸出海",
-     "zh": "GPSR 标签不合规，德国站广告 CPA 涨了 40% 怎么处理？"
     }
    ]
   },
@@ -1942,7 +1894,7 @@
      "pubDate": "Sat, 26 Dec 2026 09:01:02 +0100",
      "summary": "Samsung’s latest foldable smartphone, the Galaxy Z Fold8 Ultra, is currently available at a heavily discounted price on Amazon UK. If you’re not interested in the widescreen Galaxy Z Fold8 and prefer the traditional foldable aspect ratio, the Ultra is a great option. The 12GB/512GB variant of the Ga",
      "source": "GSMArena",
-     "zh": "促销：三星 Galaxy Z Fold8 Ultra 现价 470 英镑"
+     "zh": "Deal: the Samsung Galaxy Z Fold8 Ultra is £470 off right now"
     },
     {
      "title": "The Honor Tablet X10 Note is going on sale before the year ends",
@@ -1982,7 +1934,7 @@
      "pubDate": "Sat, 26 Dec 2026 00:09:02 +0100",
      "summary": "If you’ve got the Pixel 9 or older, the Google Pixel 11 Pro makes for a good upgrade, especially when it’s available at a discount. The Pro model offers better camera hardware over the standard variant and is more premium overall. When it first launched, the Pixel 11 Pro was priced at $1,099 for the",
      "source": "GSMArena",
-     "zh": "Deal: Google Pixel 11 Pro gets a $350 price cut"
+     "zh": "促销：Google Pixel 11 Pro 降价 350 美元"
     },
     {
      "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
@@ -2006,7 +1958,7 @@
      "pubDate": "Fri, 25 Dec 2026 20:22:03 +0100",
      "summary": "Apple had a rather eventful 2026, with some of its biggest changes in years. The company finally entered the foldable smartphone market with the iPhone Duo, introduced a new generation of Pro iPhones and launched its first affordable laptop in over a decade with the MacBook Neo. It was also a year o",
      "source": "GSMArena",
-     "zh": "2026 Winners and losers: Apple"
+     "zh": "2026 年的赢家和输家：苹果"
     },
     {
      "title": "Here's how much AppleCare cost in 2020 vs. 2026",
@@ -2014,7 +1966,7 @@
      "pubDate": "Fri, 25 Dec 2026 17:45:00 +0000",
      "summary": "AppleCare plans have turned from a one-time purchase into a subscription, and covering a Pro iPhone now costs about 50 percent more.",
      "source": "Engadget",
-     "zh": "Here's how much AppleCare cost in 2020 vs. 2026"
+     "zh": "以下是 2020 年与 2026 年 AppleCare 费用对比"
     },
     {
      "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
@@ -2022,7 +1974,7 @@
      "pubDate": "Fri, 25 Dec 2026 16:30:00 +0000",
      "summary": "The YouTube app is now on Android Auto, giving drivers a chance to catch up on videos through their car’s display and speakers when the vehicle is parked. Support is limited, though, but a clever little workaround enables support in more cars. more…",
      "source": "9to5Google",
-     "zh": "Android Auto workaround brings the YouTube app to more cars [Gallery]"
+     "zh": "Android Auto 解决方案将 YouTube 应用引入更多汽车 [图库]"
     },
     {
      "title": "Common reasons your iPhone battery can drain while charging",
@@ -2038,7 +1990,7 @@
      "pubDate": "Fri, 25 Dec 2026 15:40:00 +0000",
      "summary": "As a little holiday treat today, Google has shared wallpapers that show off the internals of every Google Pixel generation to date. more…",
      "source": "9to5Google",
-     "zh": "谷歌分享了展示迄今为止每个 Pixel 内部的壁纸 [图库]"
+     "zh": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery]"
     },
     {
      "title": "What’s new with the Carv digital ski coach and how it’s making me better",
@@ -2054,7 +2006,7 @@
      "pubDate": "Fri, 25 Dec 2026 13:29:57 +0000",
      "summary": "Just got a new Android smartphone for the holidays? If it’s your first one, it could be a little intimidating, so to get you started, here are a few apps you should immediately install or set up on a new Android device. Alternatively, if you’re not already using these apps, it might be time to give ",
      "source": "9to5Google",
-     "zh": "您在新的 Android 智能手机上安装或试用这些应用程序"
+     "zh": "You install or try these apps on your new Android smartphone"
     },
     {
      "title": "5 ways Apple's accessibility features have updated with iOS 27",
@@ -2062,7 +2014,7 @@
      "pubDate": "Fri, 25 Dec 2026 13:15:00 +0000",
      "summary": "Apple was already strong when it came to accessibility features that make life easier for persons with disabilities. iOS 27 is using AI to supercharge it.",
      "source": "Engadget",
-     "zh": "5 ways Apple's accessibility features have updated with iOS 27"
+     "zh": "iOS 27 更新了 Apple 辅助功能的 5 种方式"
     },
     {
      "title": "Merry Christmas and happy holidays from DPReview!",
@@ -2070,7 +2022,7 @@
      "pubDate": "Fri, 25 Dec 2026 11:36:05 +0000",
      "summary": "Thanks for sticking with us through a big year of changes.",
      "source": "DPReview",
-     "zh": "DPReview 祝您圣诞快乐、节日快乐！"
+     "zh": "Merry Christmas and happy holidays from DPReview!"
     },
     {
      "title": "X's free users can now post long-form articles",
@@ -2142,7 +2094,7 @@
      "pubDate": "Fri, 25 Dec 2026 00:28:54 +0000",
      "summary": "As a holiday surprise for users, Google on Christmas Eve reset the Gemini quota in Antigravity. more…",
      "source": "9to5Google",
-     "zh": "Google Antigravity resets Gemini quota as holiday surprise"
+     "zh": "谷歌反重力重置双子座配额作为假期惊喜"
     },
     {
      "title": "Samsung Galaxy Store could soon use AI to tell you what an app does before you download it",
@@ -2150,7 +2102,7 @@
      "pubDate": "Thu, 24 Dec 2026 21:53:04 +0000",
      "summary": "The feature was spotted in a One UI 9.5 beta build and could debut with the Galaxy S27 series.",
      "source": "Android Authority",
-     "zh": "Samsung Galaxy Store could soon use AI to tell you what an app does before you download it"
+     "zh": "三星 Galaxy Store 很快就会使用人工智能在您下载应用程序之前告诉您该应用程序的用途"
     },
     {
      "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
@@ -2350,15 +2302,7 @@
      "pubDate": "Sat, 26 Dec 2026 05:00:20 GMT",
      "summary": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
      "source": "Financial Times",
-     "zh": "German winemakers go teetotal as drinkers shy away from alcohol"
-    },
-    {
-     "title": "傅盛，不想大睡",
-     "link": "http://www.eeo.com.cn/2026/1226/1141086.shtml",
-     "pubDate": "Sat, 26 Dec 2026 12:21:00 +0800",
-     "summary": "奇点临近之时，过去所有的经验不仅没用，还有可能都是错的。",
-     "source": "经济观察网",
-     "zh": "傅盛，不想大睡"
+     "zh": "德国酿酒师禁酒，饮酒者回避饮酒"
     },
     {
      "title": "The wild year in the world’s hottest stock market",
@@ -2374,7 +2318,7 @@
      "pubDate": "Fri, 25 Dec 2026 23:29:11 GMT",
      "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
      "source": "Financial Times",
-     "zh": "芬兰称坠落物体可能是俄罗斯巡航导弹"
+     "zh": "Finland says downed object was probably a Russian cruise missile"
     },
     {
      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -2390,7 +2334,7 @@
      "pubDate": "Fri, 25 Dec 2026 20:12:00 GMT",
      "summary": "“Her employer does not offer any retirement plan.”",
      "source": "MarketWatch",
-     "zh": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?"
+     "zh": "我的女儿 39 岁，收入 115,000 美元，免租居住，并有 30,000 美元用于退休。追赶还来得及吗？"
     },
     {
      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
@@ -2407,6 +2351,14 @@
      "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
      "source": "MarketWatch",
      "zh": "Is it fair to ask a family member for a loan right before Christmas?"
+    },
+    {
+     "title": "Corgi 0-3 Month T-Bill ETF declares $0.1072 dividend",
+     "link": "https://seekingalpha.com/news/4686740-corgi-0minus-3-month-t-bill-etf-declares-0_1072-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 12:46:19 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi 0-3 个月国债 ETF 宣布股息 0.1072 美元"
     }
    ]
   },
@@ -2417,20 +2369,20 @@
    "total": 8,
    "items": [
     {
-     "title": "5 things you need to know before buying a smart telescope",
-     "link": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
-     "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
-     "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
-     "source": "Live Science",
-     "zh": "购买智能望远镜之前您需要了解的 5 件事"
-    },
-    {
      "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
      "link": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
      "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
      "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
      "source": "Live Science",
-     "zh": "2026 年最佳太空照片——从阿耳忒弥斯二号到银河系发光的心脏"
+     "zh": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart"
+    },
+    {
+     "title": "5 things you need to know before buying a smart telescope",
+     "link": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
+     "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
+     "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
+     "source": "Live Science",
+     "zh": "5 things you need to know before buying a smart telescope"
     },
     {
      "title": "'The research positions I would have sought were not even on the table': How being locked out of the most prestigious science jobs led one woman to the top of a US spy agency",
@@ -2446,7 +2398,7 @@
      "pubDate": "Sat, 26 Dec 2026 10:00:00 +0000",
      "summary": "Aliens would spot several signs of Earth's habitability throughout its lifetime, but the real smoking gun only came recently.",
      "source": "Live Science",
-     "zh": "外星人什么时候第一次认识到地球上有生命？"
+     "zh": "When could aliens have first recognized life on Earth?"
     },
     {
      "title": "An experimental hair-loss treatment reawakens sleeping follicles — what to know",
@@ -2454,7 +2406,7 @@
      "pubDate": "Fri, 25 Dec 2026 19:00:00 +0000",
      "summary": "A new treatment promises to awaken dormant hair follicles and reverse hair loss. However, \"the publicity is substantially ahead of the clinical evidence,\" an expert told Live Science.",
      "source": "Live Science",
-     "zh": "An experimental hair-loss treatment reawakens sleeping follicles — what to know"
+     "zh": "实验性脱发治疗重新唤醒沉睡的毛囊——要知道什么"
     },
     {
      "title": "'The kidneys can be 100 times the normal size': What happens when tiny 'antenna' on cells malfunction",
@@ -2470,7 +2422,7 @@
      "pubDate": "Thu, 24 Dec 2026 16:00:00 +0000",
      "summary": "With the approval of the new drug daraxonrasib and progress in vaccine development, pancreatic cancer research saw major advances in 2026.",
      "source": "Science News",
-     "zh": "2026年胰腺癌研究将取得飞跃"
+     "zh": "Pancreatic cancer research leapt forward in 2026"
     },
     {
      "title": "Surfacing the hidden architecture of synapses",
@@ -2486,7 +2438,7 @@
      "pubDate": "Thu, 24 Dec 2026 06:11:57 EST",
      "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
      "source": "ScienceDaily",
-     "zh": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds"
+     "zh": "AI 只需 5 分钟就改变了近三分之一的人的想法"
     },
     {
      "title": "Scientists discover a surprisingly human trait in baboons",
@@ -2582,7 +2534,7 @@
      "pubDate": "Wed, 23 Dec 2026 06:51:31 EST",
      "summary": "An enhanced Mediterranean diet combined with moderate exercise and professional support reduced the risk of type 2 diabetes by 31% in a major six-year clinical trial. The findings highlight how relatively modest lifestyle changes could help combat a growing global health crisis.",
      "source": "ScienceDaily",
-     "zh": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%"
+     "zh": "地中海饮食的简单升级可将糖尿病风险降低 31%"
     },
     {
      "title": "A bizarre contagious cancer is spreading from fish to fish",
@@ -2598,7 +2550,7 @@
      "pubDate": "Tue, 22 Dec 2026 16:00:00 +0000",
      "summary": "The natural world has long inspired laser physicists. To emit a focused beam, neon tetra fish’s cells just need a dye and a power boost.",
      "source": "Science News",
-     "zh": "这种鱼的细胞可以变成微型激光"
+     "zh": "This fish’s cells can be turned into tiny lasers"
     },
     {
      "title": "The top 10 MIT discoveries of 2026",
@@ -2614,7 +2566,7 @@
      "pubDate": "Tue, 22 Dec 2026 14:00:00 +0000",
      "summary": "In this bonus episode of The Deep End, Laura Sanders talks with psychologist Valeria Pfeifer about how talking less can increase our disconnectedness.",
      "source": "Science News",
-     "zh": "我们话少了。这就是为什么这很重要"
+     "zh": "We’re talking less. Here’s why that matters"
     },
     {
      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
@@ -2622,7 +2574,7 @@
      "pubDate": "Tue, 22 Dec 2026 08:59:40 EST",
      "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
      "source": "ScienceDaily",
-     "zh": "自 1972 年以来密封的月球岩石揭示了与地球上任何东西都不同的化学特征"
+     "zh": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth"
     },
     {
      "title": "We may have spotted a cluster of the Universe's first stars",
@@ -2638,7 +2590,7 @@
      "pubDate": "Mon, 21 Dec 2026 16:25:56 +0000",
      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
      "source": "Quanta Magazine",
-     "zh": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling"
+     "zh": "旗舰假设的反驳让计算机科学家感到震惊"
     },
     {
      "title": "Following health tips can take up to 22 hours daily. Who has that?",

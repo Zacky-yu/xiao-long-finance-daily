@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/27 05:52:05",
+ "generated_at": "2026/12/27 06:12:16",
  "recent_days": 7,
  "industries": [
   {
@@ -1677,9 +1677,17 @@ window.INDUSTRY_DATA = {
      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
      "pubDate": "Sat, 26 Dec 2026 21:18:28 +0000",
-     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 20 # Comments: 4",
      "source": "Hacker News",
      "zh": "Just 56 neurons drive buffer overflow detection in Qwen3-32B"
+    },
+    {
+     "title": "Embrace the suck",
+     "link": "https://arslan.io/2026/12/25/embrace-the-suck/",
+     "pubDate": "Sat, 26 Dec 2026 21:16:53 +0000",
+     "summary": "Article URL: https://arslan.io/2026/12/25/embrace-the-suck/ Comments URL: https://news.ycombinator.com/item?id=51066780 Points: 5 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Embrace the suck"
     },
     {
      "title": "It’s a tough time for influencers",
@@ -1693,7 +1701,7 @@ window.INDUSTRY_DATA = {
      "title": "UK Pirate Radio – Archive of British pirate radio stations",
      "link": "https://ukpirateradio.co.uk/",
      "pubDate": "Sat, 26 Dec 2026 20:44:20 +0000",
-     "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 46 # Comments: 2",
+     "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 55 # Comments: 6",
      "source": "Hacker News",
      "zh": "UK Pirate Radio – Archive of British pirate radio stations"
     },
@@ -1701,7 +1709,7 @@ window.INDUSTRY_DATA = {
      "title": "C/C++: Faster Than Light Compiler",
      "link": "https://rysana.com/ftlc",
      "pubDate": "Sat, 26 Dec 2026 20:23:20 +0000",
-     "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 27 # Comments: 16",
+     "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 36 # Comments: 23",
      "source": "Hacker News",
      "zh": "C/C++: Faster Than Light Compiler"
     },
@@ -1749,7 +1757,7 @@ window.INDUSTRY_DATA = {
      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
      "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
      "pubDate": "Sat, 26 Dec 2026 17:35:31 +0000",
-     "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 102 # Comments: 30",
+     "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 109 # Comments: 32",
      "source": "Hacker News",
      "zh": "Proxmox VE flaw lets container console users run commands as root on the host"
     },
@@ -1757,17 +1765,9 @@ window.INDUSTRY_DATA = {
      "title": "Ask HN: How are you hoping to build a business in the AI era?",
      "link": "https://news.ycombinator.com/item?id=51063812",
      "pubDate": "Sat, 26 Dec 2026 17:23:59 +0000",
-     "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 129 # Comments: 149",
+     "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 142 # Comments: 163",
      "source": "Hacker News",
      "zh": "Ask HN: How are you hoping to build a business in the AI era?"
-    },
-    {
-     "title": "My blog does not have DNSSEC any more",
-     "link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-     "pubDate": "Sat, 26 Dec 2026 16:48:44 +0000",
-     "summary": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=51063338 Points: 52 # Comments: 21",
-     "source": "Hacker News",
-     "zh": "My blog does not have DNSSEC any more"
     },
     {
      "title": "慢慢地，强烈地",
@@ -1922,6 +1922,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Apple will let you customize its products — here's how to do it",
+     "link": "https://www.engadget.com/2352898/apple-product-customization-guide/",
+     "pubDate": "Sat, 26 Dec 2026 22:00:00 +0000",
+     "summary": "Which Apple items can you get engraved?",
+     "source": "Engadget",
+     "zh": "Apple will let you customize its products — here's how to do it"
+    },
+    {
      "title": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
      "link": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it/",
      "pubDate": "Sat, 26 Dec 2026 21:45:50 +0000",
@@ -1968,14 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "The most powerful handheld PC is here, but it comes with a hefty price tag. See how it compares to the PS5 Pro and whether the Steam Deck still wins.",
      "source": "Engadget",
      "zh": "What is the most powerful handheld PC in 2026?"
-    },
-    {
-     "title": "The 5 coolest new iOS 27 features that came out in 2026",
-     "link": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
-     "pubDate": "Sat, 26 Dec 2026 20:30:00 +0000",
-     "summary": "iOS 27 was a big leap for the OS, with improvements and new features that stretch far beyond the headline-grabbing Siri AI. Here are some of the best.",
-     "source": "Engadget",
-     "zh": "The 5 coolest new iOS 27 features that came out in 2026"
     },
     {
      "title": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",

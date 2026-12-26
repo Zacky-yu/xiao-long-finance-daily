@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/27 06:51:52",
+ "generated_at": "2026/12/27 07:13:38",
  "recent_days": 7,
  "industries": [
   {
@@ -353,6 +353,14 @@
      "zh": "Agentic AI is Making Memory and Packaging Part of the Compute Problem"
     },
     {
+     "title": "Fable: Lincolnshire Logic",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 14:05:45 +0000",
+     "summary": "179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass […] The post Fable: Lincolnshire Logic appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Fable: Lincolnshire Logic"
+    },
+    {
      "title": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster",
      "link": "https://semiwiki.com/semiconductor-services/flow-accel/377665-no-shortcuts-no-silver-bullets-engineer-the-system-to-deliver-faster/",
      "pubDate": "Thu, 24 Dec 2026 14:00:10 +0000",
@@ -369,12 +377,52 @@
      "zh": "Spain’s Tech Investment Chief Outlines a Photonics Strategy"
     },
     {
+     "title": "Merry Christmas! But the Web never sleeps…",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 12:00:00 +0000",
+     "summary": "A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. The post Merry Christmas! But the Web never sleeps… appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Merry Christmas! But the Web never sleeps…"
+    },
+    {
      "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
      "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
      "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
      "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
      "source": "EE Times",
      "zh": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia"
+    },
+    {
+     "title": "Renesas and Atom hook up for humanoid robot ICs",
+     "link": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 08:56:55 +0000",
+     "summary": "Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom […] The post Renesas and Atom hook up for humanoid robot ICs appeared first on Electronics Wee",
+     "source": "Electronics Weekly",
+     "zh": "Renesas and Atom hook up for humanoid robot ICs"
+    },
+    {
+     "title": "USA confronting electricity shortages",
+     "link": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:16:21 +0000",
+     "summary": "PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has […] The post USA confronting electricity shortages appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "USA confronting electricity shortages"
+    },
+    {
+     "title": "The role of MRSS in 6G",
+     "link": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:10:06 +0000",
+     "summary": "Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS […] The post The role of MRSS in 6G appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "The role of MRSS in 6G"
+    },
+    {
+     "title": "Qubits running on photons",
+     "link": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:09:18 +0000",
+     "summary": "In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. […] The post Qubits running on photons appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Qubits running on photons"
     },
     {
      "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
@@ -447,54 +495,6 @@
      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
-    },
-    {
-     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
-     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
-     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
-     "source": "Semiconductor Engineering",
-     "zh": "Chip Industry Technical Paper Roundup: Dec. 23"
-    },
-    {
-     "title": "Blog Review: Dec. 23",
-     "link": "https://semiengineering.com/blog-review-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
-     "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Blog Review: Dec. 23"
-    },
-    {
-     "title": "BluGlass files with SEC for proposed US IPO and Nasdaq listing",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/bluglass-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 21:06:39 GMT",
-     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public filing of a registration statement on Form F-1 with the US Securities and Exchange Commission (SEC) for a proposed initial public offering (US ",
-     "source": "Semiconductor Today",
-     "zh": "BluGlass files with SEC for proposed US IPO and Nasdaq listing"
-    },
-    {
-     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
-     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
-     "source": "Semiconductor Today",
-     "zh": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps"
-    },
-    {
-     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
-     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
-     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
-     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
-    },
-    {
-     "title": "2026 In Review: Faster Design, Harder To Trust",
-     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
-     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
-     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "2026 In Review: Faster Design, Harder To Trust"
     }
    ]
   },
@@ -1673,10 +1673,26 @@
    "total": 18,
    "items": [
     {
+     "title": "直面中国汽车产业竞争压力：梅赛德斯-奔驰 CEO 康林松坦言将强化区域化经营，同步加码美国市场投资",
+     "link": "https://www.ithome.com/1/047/994.htm",
+     "pubDate": "Sat, 26 Dec 2026 22:51:42 GMT",
+     "summary": "IT之家 12 月 27 日消息，梅赛德斯-奔驰 CEO 康林松（Ola Källenius）近日接受德国媒体《世界报》（Welt）采访时表示，面对中国汽车产业带来的竞争压力，以及美国贸易政策频繁变化带来的不确定性， 梅赛德斯-奔驰必须调整传统出口模式，进一步加强区域化经营，在中国市场采取更多行动，同时增加对美国市场的投资 。 康林松指出，汽车产业始终处于持续变革之中。从奔驰创始人卡尔・本茨和戈特利布・戴姆勒发明汽车，到如今电动化、人工智能和自动驾驶技术的发展，行业正在经历百余年来规模最大的转型。尤其是数字技术和人工智能领域，技术进步的速度令人惊叹。 谈及全球市场竞争，康林松表示，欧洲拥有创新",
+     "source": "IT之家",
+     "zh": "直面中国汽车产业竞争压力：梅赛德斯-奔驰 CEO 康林松坦言将强化区域化经营，同步加码美国市场投资"
+    },
+    {
+     "title": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成",
+     "link": "https://www.ithome.com/1/047/993.htm",
+     "pubDate": "Sat, 26 Dec 2026 22:44:39 GMT",
+     "summary": "IT之家 12 月 27 日消息，微软应用与智能体业务执行副总裁 Jeff Teper 于 12 月 24 日在 X 平台发文，确认 OneDrive 和 SharePoint 团队正在借助 AI 智能体进行软件开发，以提升服务的安全性、可靠性和运行速度，同时为桌面端、网页端和移动端带来更好的使用体验。 事实上，微软早已承认如今 Windows 系统开发工作已大量融入 AI，这与微软 CEO 萨提亚・纳德拉此前的表态相呼应。他在 2025 年 4 月参加 LlamaCon 活动时曾与 Meta CEO 马克・扎克伯格交流， 并透露微软部分项目代码仓库中，可能已有 20%～30% 的代码由软件自",
+     "source": "IT之家",
+     "zh": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成"
+    },
+    {
      "title": "Reflections on Gandhi (1949)",
      "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
      "pubDate": "Sat, 26 Dec 2026 21:38:21 +0000",
-     "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 11 # Comments: 0",
+     "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 13 # Comments: 1",
      "source": "Hacker News",
      "zh": "Reflections on Gandhi (1949)"
     },
@@ -1684,7 +1700,7 @@
      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
      "pubDate": "Sat, 26 Dec 2026 21:18:28 +0000",
-     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 60 # Comments: 13",
+     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 75 # Comments: 13",
      "source": "Hacker News",
      "zh": "Just 56 neurons drive buffer overflow detection in Qwen3-32B"
     },
@@ -1692,7 +1708,7 @@
      "title": "Embrace the suck",
      "link": "https://arslan.io/2026/12/25/embrace-the-suck/",
      "pubDate": "Sat, 26 Dec 2026 21:16:53 +0000",
-     "summary": "Article URL: https://arslan.io/2026/12/25/embrace-the-suck/ Comments URL: https://news.ycombinator.com/item?id=51066780 Points: 35 # Comments: 19",
+     "summary": "Article URL: https://arslan.io/2026/12/25/embrace-the-suck/ Comments URL: https://news.ycombinator.com/item?id=51066780 Points: 45 # Comments: 37",
      "source": "Hacker News",
      "zh": "Embrace the suck"
     },
@@ -1700,7 +1716,7 @@
      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
      "link": "https://github.com/RavenscarAI/WholeChip",
      "pubDate": "Sat, 26 Dec 2026 21:03:07 +0000",
-     "summary": "Article URL: https://github.com/RavenscarAI/WholeChip Comments URL: https://news.ycombinator.com/item?id=51066633 Points: 7 # Comments: 1",
+     "summary": "Article URL: https://github.com/RavenscarAI/WholeChip Comments URL: https://news.ycombinator.com/item?id=51066633 Points: 10 # Comments: 2",
      "source": "Hacker News",
      "zh": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes"
     },
@@ -1716,7 +1732,7 @@
      "title": "UK Pirate Radio – Archive of British pirate radio stations",
      "link": "https://ukpirateradio.co.uk/",
      "pubDate": "Sat, 26 Dec 2026 20:44:20 +0000",
-     "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 85 # Comments: 16",
+     "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 94 # Comments: 19",
      "source": "Hacker News",
      "zh": "UK Pirate Radio – Archive of British pirate radio stations"
     },
@@ -1724,7 +1740,7 @@
      "title": "C/C++: Faster Than Light Compiler",
      "link": "https://rysana.com/ftlc",
      "pubDate": "Sat, 26 Dec 2026 20:23:20 +0000",
-     "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 53 # Comments: 36",
+     "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 55 # Comments: 42",
      "source": "Hacker News",
      "zh": "C/C++: Faster Than Light Compiler"
     },
@@ -1833,28 +1849,12 @@
      "zh": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成"
     },
     {
-     "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
-     "link": "https://www.ithome.com/1/047/988.htm",
-     "pubDate": "Sat, 26 Dec 2026 15:03:12 GMT",
-     "summary": "IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同时“关怀和无障碍”新增“随选朗读”功能，轻触内容即可朗读。 IT之家整理如下： 系统 新增录屏批注功能，录屏时支持实时手写、圈画、标注重点，边录边批注，内容更直观 (开启录屏> 点击录屏实况胶囊，进入实况卡片 > 点击画笔图标) 优化系统稳定性，让您的手机运行更稳定 关怀和无障碍 新增随选朗读功能，开启后点击工具栏的手指图标，轻触内容即可朗读；点击工具栏播放图标还可自动朗读全文，为您带来更便捷、更贴心的使用体验 (设",
-     "source": "IT之家",
-     "zh": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能"
-    },
-    {
      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
      "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
      "pubDate": "Sat, 26 Dec 2026 15:00:00 +0000",
      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
      "source": "TechCrunch",
      "zh": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
-    },
-    {
-     "title": "科学家通过碳十四测年破解敦煌藏经洞百年谜题，封闭年代锁定公元 1002 年至 1022 年",
-     "link": "https://www.ithome.com/1/047/987.htm",
-     "pubDate": "Sat, 26 Dec 2026 14:55:49 GMT",
-     "summary": "IT之家 12 月 26 日消息，1900 年，敦煌藏经洞被意外发现，出土 7.3 万余件文物。藏经洞究竟何时封闭，是全球敦煌学界百余年来持续关注的学术问题。 据新华社今日报道，敦煌研究院与西北大学、英国牛津大学等机构联合开展的最新研究，通过碳十四测年等方法，将藏经洞最终封闭时间确定在公元 1002 年至 1022 年。 1900 年，看守洞窟的王圆箓道士在清理积沙时，偶然发现一条裂缝，由此打开了藏经洞窟门。这间面积不足 8 平方米的窟室内，出土了涉及汉文、藏文、于阗文等多种文字的文物，内容涵盖佛经、官府文书、契约、账簿等，为研究古代敦煌的政治、经济、宗教与社会生活提供了丰富的一手材料。不过，",
-     "source": "IT之家",
-     "zh": "科学家通过碳十四测年破解敦煌藏经洞百年谜题，封闭年代锁定公元 1002 年至 1022 年"
     },
     {
      "title": "仓颉输入法发明人朱邦复去世，享年 89 岁",
@@ -1920,6 +1920,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
+     "link": "https://9to5google.com/2026/12/26/google-store-pixel-11-holiday/",
+     "pubDate": "Sat, 26 Dec 2026 22:52:00 +0000",
+     "summary": "Following Black Friday and Cyber Monday , the US Google Store on Sunday rolled out what should be the final holiday discounts for the Pixel 11 series and Pixel Watch 5. more…",
+     "source": "9to5Google",
+     "zh": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]"
+    },
     {
      "title": "3 things to consider when buying a new Samsung phone",
      "link": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/",
@@ -2151,14 +2159,6 @@
      "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ... 查看全文",
      "source": "少数派",
      "zh": "城市漫步指南：如果在神户悠闲地「生活」一天"
-    },
-    {
-     "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
-     "link": "https://sspai.com/post/119962",
-     "pubDate": "Fri, 25 Dec 2026 10:24:53 +0800",
-     "summary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。 查看全文",
-     "source": "少数派",
-     "zh": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm"
     }
    ]
   },
@@ -2169,52 +2169,52 @@
    "total": 13,
    "items": [
     {
+     "title": "经济日报金观平：快递业站上价值驱动新起点",
+     "link": "https://finance.eastmoney.com/news/1355,202612273965153114.html",
+     "pubDate": "Sun, 27 Dec 2026 06:52:29 +0800",
+     "summary": "国家邮政局监测数据显示，截至12月21日，今年我国 快递 业务量已 突破2000亿件 ，创 历史新高 。从2021年 快递 年业务量首次突破1000亿件，到今年迈上2000亿件新台阶，映照出我国 快递 业运行向稳、动能向新、结构向优的鲜明态势。 循环畅通是承载大规模、高频次、广地域流通的前提。近年来，快递业持续优化网络布局、畅通干线运输通道、投建 物流 产业园，基础设施承载能力稳步增强。1200多个县级公共寄递服务中心、超42.7万个村级寄递 物流 综合 服务站，大幅提升了农村寄递服务可及性。今年前11个月，全行业支撑的 农产品 网上零售额同比增长12%，城乡流通更加顺畅。 数智赋能让快递流动",
+     "source": "东方财富股票",
+     "zh": "经济日报金观平：快递业站上价值驱动新起点"
+    },
+    {
+     "title": "以军称打死黎真主党武装总参谋长；哈马斯一名领导层成员在以军袭击中死亡；美军军舰被拍到出现在古巴近海；河南多地麦当劳停业，回应来了丨每经早参",
+     "link": "https://finance.eastmoney.com/news/11219,202612273965153085.html",
+     "pubDate": "Sun, 27 Dec 2026 06:47:59 +0800",
+     "summary": "1 工信部：加快建设新一代 通信 网，积极推进6G创新发展，建设超大规模智算集群 据工信部消息，12月25日至26日，全国工业和信息化工作会议在京召开。会议强调，2027年，要持续推进信息 通信 业高质量发展。 加快建设新一代 通信 网，积极推进6G创新发展，建设超大规模智算集群 。制定“ 人工智能 +平台经济健康发展”政策措施。办好“信息通信暖心服务十件实事”，开展电信资费方案清理规范专项，深化骚扰电话整治。加大电信网络诈骗防范治理力度。强化网络和 数据安全 保障，筑牢电磁空间安全屏障。 2 国家数据局：2027年将深入实施城市数字更新行动 记者从25日举行的全国数据工作会议上了解到， 20",
+     "source": "东方财富股票",
+     "zh": "以军称打死黎真主党武装总参谋长；哈马斯一名领导层成员在以军袭击中死亡；美军军舰被拍到出现在古巴近海；河南多地麦当劳停业，回应来了丨每经早参"
+    },
+    {
+     "title": "以军称打死哈马斯“约旦河西岸办公室”负责人",
+     "link": "https://finance.eastmoney.com/news/1351,202612273965152912.html",
+     "pubDate": "Sun, 27 Dec 2026 06:47:44 +0800",
+     "summary": "以色列国防军与国家安全总局（辛贝特）当地时间12月26日发表联合声明称，以军当天对加沙城地区实施空袭，打死巴勒斯坦伊斯兰抵抗运动（哈马斯）“约旦河西岸办公室”负责人沙基卜·阿维维。 以方称，阿维维曾担任该办公室安全机构负责人等职务，自2024年5月起担任设在加沙地带的“约旦河西岸办公室”负责人。 声明指称，阿维维参与实施和策划针对以色列平民及以军的袭击，负责哈马斯加沙军事部门与约旦河西岸之间的联络。 以方还称，阿维维近期持续策划袭击，并试图恢复哈马斯在加沙的军事能力，“系统性违反停火协议”，此次空袭旨在消除其构成的威胁。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "以军称打死哈马斯“约旦河西岸办公室”负责人"
+    },
+    {
+     "title": "以军称打死黎真主党武装总参谋长",
+     "link": "https://finance.eastmoney.com/news/1351,202612273965152539.html",
+     "pubDate": "Sun, 27 Dec 2026 06:45:07 +0800",
+     "summary": "以色列国防军26日晚间发表声明称，以军在对黎巴嫩代希耶地区发动的袭击中，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "以军称打死黎真主党武装总参谋长"
+    },
+    {
+     "title": "从“搬得动”到“运得精” 我国快递年业务量首次突破2000亿件",
+     "link": "https://finance.eastmoney.com/news/1348,202612273965152249.html",
+     "pubDate": "Sun, 27 Dec 2026 06:32:22 +0800",
+     "summary": "今年，我国 快递 年业务量 首次突破2000亿件 ，这第2000亿件快件是一台从浙江杭州发往内蒙古乌兰察布的算力服务器。近日，记者前往杭州和乌兰察布，实地探访一件 快递 如何跨越近1700公里，一次签收如何连接起东部制造与西部算力。 12月23日上午9时许，内蒙古乌兰察布云智算中心一号基地， 快递 车门缓缓打开，叉车把一台算力服务器从快递车上叉出，这是今年我国 第2000亿件快递 。 这件快件12月21日从浙江杭州萧山区的一个工厂启程。算力服务器体积大、精度高、货值高，承运这票快件的快递公司为它量身定制包装，安排专车直送。这家快递公司对接浙北区高科技行业的负责人张功臣表示，这类货物运输的过程中",
+     "source": "东方财富股票",
+     "zh": "从“搬得动”到“运得精” 我国快递年业务量首次突破2000亿件"
+    },
+    {
      "title": "丹麦国防部：将组建新巡逻部队加强格陵兰岛防务",
      "link": "https://finance.eastmoney.com/news/1351,202612273965151771.html",
      "pubDate": "Sun, 27 Dec 2026 06:29:25 +0800",
      "summary": "丹麦国防部12月26日说，丹麦与其自治领地格陵兰岛达成协议，将组建一支新的巡逻部队，以加强格陵兰岛的防务和应急保障能力。 据丹麦国防部网站消息，这支巡逻部队将首先在格陵兰岛东部塔西拉克地区开展试点，主要承担侦查、报告、巡逻、搜救、维护主权以及基础设施维护和应急物资储备等任务。进行后续评估后，这支部队可能转为常设部队，其部署范围或将扩大至格陵兰岛其他地区。 丹麦国防大臣耶珀·布鲁斯表示，这支新部队将充分发挥当地人员熟悉地理环境和自然条件的优势，担当“耳目”，增强偏远地区的防务和应急保障能力。 美国总统特朗普2025年重返白宫以来，多次扬言要得到格陵兰岛。这导致美国与丹麦等欧洲国家关系进一步紧张。",
      "source": "东方财富股票",
      "zh": "丹麦国防部：将组建新巡逻部队加强格陵兰岛防务"
-    },
-    {
-     "title": "新法案推出后，分析称美国对华人工智能领先优势由约 6 个月扩大至 8 个月以上",
-     "link": "https://finance.eastmoney.com/news/1959,202612273965151662.html",
-     "pubDate": "Sun, 27 Dec 2026 06:24:44 +0800",
-     "summary": "在美国国会以压倒性优势通过据称是史上最严格的 人工智能 工具出口管制法案后，《 纽约时报 》采访的专家和分析人士指出，这项新措施预计将使美国在 人工智能 领域对中国的领先优势再扩大两个月以上。 此前，西方评估认为， Anthropic 、OpenAI、谷歌等美国最先进 人工智能 企业在尖端技术能力方面，目前领先中国人工智能模型约 6 个月。 《 纽约时报 》 综合 前国家安全官员及外部专家的分析认为，随着新出口管制措施出台，加之特朗普政府近期打击芯片流入中国，并封堵通过后门渠道获取高端芯片的途径，美国的领先优势预计至少还能延长2.5个月，即有望扩大至 8 个月以上。 美国参众两院本周早些时候先",
-     "source": "东方财富股票",
-     "zh": "新法案推出后，分析称美国对华人工智能领先优势由约 6 个月扩大至 8 个月以上"
-    },
-    {
-     "title": "价格直降1000元！工厂正满产赶单→",
-     "link": "https://finance.eastmoney.com/news/1348,202612273965150918.html",
-     "pubDate": "Sun, 27 Dec 2026 06:18:11 +0800",
-     "summary": "市场研究机构统计显示，全球每两副 AI眼镜 ，就有一副产自广东东莞。深圳门店自从11月的APEC会议之后外国客人进店比例超过50%， AI眼镜 销售环比增长约50%。显示类产品价格已下探到2000元以内，传统眼镜行业也在被AI改变，AI配镜仓一次检测可采集17项屈光数据。 机器人 会根据算法从几百幅镜框中挑出最适合配镜者脸型的产品。 AI眼镜 年底密集上新 海外客人扎堆门店体验 近期，AI眼镜赛道迎来密集上新，多家厂商接连发布新品。在广东深圳，不少数码产品门店的海外客人明显增多，AI眼镜正成为外国游客来华体验的热门品类。 在深圳市南山区的一家数码门店，一位外国游客戴上AI眼镜，听到的中文古诗瞬",
-     "source": "东方财富股票",
-     "zh": "价格直降1000元！工厂正满产赶单→"
-    },
-    {
-     "title": "产量暴涨1600%！又一产业，大爆发",
-     "link": "https://finance.eastmoney.com/news/1348,202612273965150866.html",
-     "pubDate": "Sun, 27 Dec 2026 06:18:09 +0800",
-     "summary": "国家广播电视总局数据显示，今年前10个月，全国上线微短剧 近55万部 ，是去年全年的近17倍（同比增幅约 1600% ），其中AI剧 超过94% 。随着AI加速迭代，微短剧的创作生产模式迎来颠覆性变革。 广东深圳：总面积超8000平方米 AIGC短剧“超级工厂”开园 近期，由全国最大微短剧产业 综合 服务平台打造的AIGC全球内容“超级工厂”在深圳光明区开园。 走进位于深圳光明区科技生态园的短剧生产工厂，听不到导演喊“开机”的声音，取而代之的是键盘敲击声和屏幕上飞速生成的画面。专业人士介绍，随着 视频制作 工具快速迭代，AI短剧的视觉效果越来越精细。 短剧导演王振介绍，在2.0时代，还没有办法",
-     "source": "东方财富股票",
-     "zh": "产量暴涨1600%！又一产业，大爆发"
-    },
-    {
-     "title": "以军称空袭黎巴嫩 目标为真主党“总参谋长”",
-     "link": "https://finance.eastmoney.com/news/1351,202612273965150715.html",
-     "pubDate": "Sun, 27 Dec 2026 06:15:58 +0800",
-     "summary": "以色列国防军当地时间12月26日晚表示，当天以军对黎巴嫩山地区发动空袭，目标是黎真主党“总参谋长”比拉尔·阿布·伊萨。以军判断，阿布伊萨很可能已在袭击中死亡，但仍在等待最终确认。 以军称，比拉尔·阿布·伊萨于2025年11月在前任海赛姆·阿里·塔巴塔拜被打死后接任。他是本轮黎以冲突开始以来，第三名成为以色列打击目标的真主党军事最高负责人。 以军表示，鉴于真主党试图重建军事能力，且阿布伊萨正在策划袭击，以方利用一次“行动机会”对其实施打击。 另据一名以色列官员消息，以军在空袭前已通报美国方面。 （文章来源：央视新闻客户端）",
-     "source": "东方财富股票",
-     "zh": "以军称空袭黎巴嫩 目标为真主党“总参谋长”"
-    },
-    {
-     "title": "中公教育承诺考公不中就退钱，全国1万人排队等退，有学员称学费3万元，法院判赢仍拿不到手，接受分期需10年才退完",
-     "link": "https://finance.eastmoney.com/news/11215,202612273965150151.html",
-     "pubDate": "Sun, 27 Dec 2026 06:14:49 +0800",
-     "summary": "小王没想到，即使拿到法院判决书， 中公教育 的退费仍执行不下去。2022年，她报名 中公教育 ，之后考试未通过，根据协议， 中公教育 需退费，但3.45万元至今未退。 学员反映： 协议期内考试3次没通过 多次联系 中公 教育 退费未果 近日，小王反映，2022年她在西安市凤城四路冠诚鼎和国际中公 教育 报名，交了3.45万元，协议约定，如果考不过，中公 教育 给她退款。2023年，在协议约定期内，小王未通过公务员考试，但中公教育始终没有退款。 2024年，小王起诉中公教育，要求其按照合同约定退款。2026年6月，法院判决中公教育15日内向小王退还3.45万元，但中公教育至今未执行。 根据小王提",
-     "source": "东方财富股票",
-     "zh": "中公教育承诺考公不中就退钱，全国1万人排队等退，有学员称学费3万元，法院判赢仍拿不到手，接受分期需10年才退完"
     },
     {
      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
@@ -2295,6 +2295,14 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Bayer faces appeals challenging $7.25B Roundup settlement"
+    },
+    {
+     "title": "焚书销毁、双标操作，Anthropic遭遇多方抵制潮！学者批驳：“科技铁幕”，应制定国际规范，促进AI良性合作｜宅男财经",
+     "link": "http://www.eeo.com.cn/2026/1227/1141750.shtml",
+     "pubDate": "Sun, 27 Dec 2026 00:26:10 +0800",
+     "summary": "【宅男财经｜专家面对面】日前，美国AI科技企业因调整Claude模型能力、限制外部研究人员利用其模型开展部分大语言模型研发工作引发争议。Anthropic破坏性扫描书籍以及在AI模型使用上的“双标”举动，引发了全球科技界和广大网民的反感。近日，多家中国公司宣布采取多种行动，抵制Anthropic使用本公司的劳动成果。 厦门大学经济学系副教授丁长发表示，Anthropic自称为公益属性的AI企业，但其购入亚洲多国二手纸质书籍，甚...",
+     "source": "经济观察网",
+     "zh": "焚书销毁、双标操作，Anthropic遭遇多方抵制潮！学者批驳：“科技铁幕”，应制定国际规范，促进AI良性合作｜宅男财经"
     },
     {
      "title": "Rogers says customer data exposed in cyberattack: Canadian Press",
@@ -2399,14 +2407,6 @@
      "summary": "12月25日，位于湖南郴州永兴县的“天下银楼”及景区相关资产在阿里资产平台第三次拍卖中以 2095.21万元底价成交 ，较二拍挂牌价下调约524万元，相当于整体评估价3273.76万元的约64%，折价约1178.55万元。 六折底价成交 这宗由湖南鑫达银业股份有限公司破产清算引出的文旅资产包，在经历两次流拍、 白银 价格较年初高位显著回落后，最终以“1人报名、1次出价”的方式完成处置。 本次成交价对应整体评估价约为0.64倍。资产包内含永兴县便江街道永兴大道256号一宗工业用地（约21860平方米，剩余使用年限约28.96年）、地上仿古建筑群、苗木、银楼 白银 、银楼佛像及雕塑，二拍时新增的1",
      "source": "东方财富资讯",
      "zh": "“天下银楼” 2095万卖了！五万两白银打造 六折底价成交"
-    },
-    {
-     "title": "茅台公布渠道新政，非标产品代售佣金最高档升至8%",
-     "link": "https://wallstreetcn.com/articles/3788976",
-     "pubDate": "Sat, 26 Dec 2026 18:50:00 +0800",
-     "summary": "贵州茅台正在完善非标产品代售模式的渠道激励机制。 12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开。会上披露的代售方案显示，2027年茅台将实行超额累进佣金制度，基础销售额仍按5%计提佣金，“激励包”则分别按照6.5%、8%两档计提佣金。 代售产品范围也有所调整，包括陈年贵州茅台酒（15、30、50）、精品茅台酒及羊年生肖酒经典款。其中，陈年茅台30年、50年并未出现在今年3月公布的代售产品名单中。 此前，茅台已在12月中旬召开的六省区渠道商座谈会上明确，2027年将进一步优化代售激励机制，引入“赛马”机制，并配套实行超额累进佣金制度。 今年3月，茅台开始推动精品、生肖、陈年等多款非标",
-     "source": "华尔街见闻",
-     "zh": "茅台公布渠道新政，非标产品代售佣金最高档升至8%"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/27 00:09:55",
+ "generated_at": "2026/12/27 00:29:54",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "12 New Python Libraries You Need to Try in 2027",
+     "link": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
+     "pubDate": "Sat, 26 Dec 2026 13:00:00 +0000",
+     "summary": "Discover 12 new Python libraries to try in 2027 for data science, machine learning, AI development, web scraping, and automation.",
+     "source": "KDnuggets",
+     "zh": "2027 年您需要尝试的 12 个新 Python 库"
+    },
     {
      "title": "中国智能硬件出海迎下一轮机会，谷歌掏独家经验教你避坑",
      "link": "https://zhidx.com/p/624182.html",
@@ -95,7 +103,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 26 Dec 2026 00:00:00 -0500",
      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contri",
      "source": "arXiv cs.AI",
-     "zh": "语言模型智能体可以从 DNA 和蛋白质模型的权重中推断出什么"
+     "zh": "语言模型智能体可以从 DNA 和蛋白质模型的权重推断出什么"
     },
     {
      "title": "Safe Automated Research",
@@ -135,7 +143,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 26 Dec 2026 00:00:00 -0500",
      "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can der",
      "source": "arXiv cs.AI",
-     "zh": "MateriAl：短纤维增强复合材料的虚拟表征工程师"
+     "zh": "材料：短纤维增强复合材料的虚拟表征工程师"
     },
     {
      "title": "全球开源Flash新王诞生！又一国模开源，适配真武AI芯片",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "目标工业智能。",
      "source": "机器之心",
      "zh": "机器人如何跟上产线变化？走进三星RX Lab China"
-    },
-    {
-     "title": "当AI接入物理世界，人类还有机会「拔网线」吗？",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752132&idx=3&sn=433c97602f4dd259ecf4e39d00255fd9",
-     "pubDate": "Fri, 25 Dec 2026 10:33:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "当AI接入物理世界，人类还有机会「拔网线」吗？"
     }
    ]
   },
@@ -703,7 +703,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 18:40:01 +0000",
      "summary": "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside. more…",
      "source": "Electrek",
-     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技驾驶室 [视频]"
+     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技座舱 [视频]"
     },
     {
      "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
@@ -1071,7 +1071,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 09:30:00 +0000",
      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
      "source": "STAT News",
-     "zh": "STAT+：重大医疗改革的三大障碍可能会阻碍新国会"
+     "zh": "STAT+：重大医疗改革的 3 个障碍可能会阻碍新国会"
     },
     {
      "title": "Opinion: Women’s health needs more than recognition. It needs science",
@@ -1218,6 +1218,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+     "link": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+     "pubDate": "Sat, 26 Dec 2026 16:07:23 +0000",
+     "summary": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftof is scheduled for 12:07 p.m. PST (3:07 p.m. EST / 2007 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "现场报道：猎鹰 9 号在延误后将从西海岸发射 27 颗星链卫星"
+    },
+    {
      "title": "January full moon 2027: When, where and how to see the Wolf Moon",
      "link": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
      "pubDate": "Sat, 26 Dec 2026 16:00:00 +0000",
@@ -1263,7 +1271,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 16:02:17 +0000",
      "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
      "source": "Space.com",
-     "zh": "在太空的这一天！ 2004 年 12 月 25 日：卡西尼号宇宙飞船在土星部署惠更斯探测器登陆土卫六"
+     "zh": "在太空的这一天！ 2004 年 12 月 25 日：土星上的卡西尼号宇宙飞船部署惠更斯探测器登陆土卫六"
     },
     {
      "title": "Explore the Christmas night sky: From a celestial cross to a heavenly manger",
@@ -1448,14 +1456,6 @@ window.INDUSTRY_DATA = {
      "summary": "The mission follows a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch on Dec. 21 occurred at 3:13 p.m. CST (4:13 p.m. EST / 2113 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX 在 Starship Flight 16 上捕获第一个版本 3 超重型助推器"
-    },
-    {
-     "title": "Starship Flight 16 conducts first double catch mission",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-     "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
-     "summary": "SpaceX has made spaceflight history on Starship Flight 16, catching both Super Heavy Booster 23… The post Starship Flight 16 conducts first double catch mission appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "星舰 16 号航班执行首次双捕获任务"
     }
    ]
   },
@@ -1543,7 +1543,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 12:33:46 +0000",
      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
      "source": "SecurityWeek",
-     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 漏洞"
+     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 缺陷"
     },
     {
      "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -1615,7 +1615,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 08:59:53 +0000",
      "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "Palo Alto Networks 将以 5 亿美元收购 Terra Security"
+     "zh": "Palo Alto Networks 将以 5 亿美元的交易收购 Terra Security"
     },
     {
      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
@@ -1674,6 +1674,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "慢慢地，强烈地",
+     "link": "https://www.huxiu.com/article/4917292.html?f=rss",
+     "pubDate": "Sun, 27 Dec 2026 00:11:15 +0800",
+     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：水姐 2026年，只剩下最后几天了。站在年底往回看，总觉得有点恍惚。 就在今年6月，我们身边的群里还满是关于韩国街头繁华盛景的段子：“有个韩国女孩发信息给我，说这是她成年以来最好的夏天。这一年她找到了工作，把所有的工资都扔进了股市赚了5年的薪水，机票到处打折，随便飞个海岛游泳只要攒一周的薪水就够。前天在首尔走路，大街上突然所有人停下手头的事拥抱在一起欢呼，她说很开心，有种人类黄金时代的错觉。” 随后到了7月份，段子就变成：“今天有个韩国男孩发信息给我说，刚刚韩股又熔断，三星电子、SK海力士跌了10%……这是他成年以来最糟糕的夏天，这一年他眼红身边同事都",
+     "source": "虎嗅",
+     "zh": "慢慢地，强烈地"
+    },
+    {
+     "title": "肯尼亚一家银行被接管，储户的钱要等多久 | 长颈鹿笔记",
+     "link": "https://www.huxiu.com/article/4917291.html?f=rss",
+     "pubDate": "Sun, 27 Dec 2026 00:09:44 +0800",
+     "summary": "本文来自微信公众号： 南瞻 ，作者：南瞻，原文标题：《肯尼亚一家银行被接管，储户的钱要等多久 | 长颈鹿笔记》 全篇阅读时间约2-3分钟 南瞻： “ 按过去的经验，小储户大多能拿回钱，大额储户和企业可能要等好几年，而且有可能最后只能拿回一部分 ” 如果只说一句：选择大一些的银行，终究还是稳健一些 本周初12月14日，肯尼亚央行宣布把ABC银行（非洲银行有限公司）交给肯尼亚存款保险公司（KDIC）接管，期限先定12个月。于是网络中出现了非常多的10~20秒的短视频，惊呼肯尼亚有银行破产了。但几乎所有视频也仅限于“惊呼”，之后就没有下文了。所以我们琢磨着是不是应该做一些研究，看看是怎么回事 这一篇",
+     "source": "虎嗅",
+     "zh": "肯尼亚一家银行被接管，储户的钱要等多久 | 长颈鹿笔记"
+    },
+    {
+     "title": "Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取",
+     "link": "https://www.ithome.com/1/047/992.htm",
+     "pubDate": "Sat, 26 Dec 2026 16:05:18 GMT",
+     "summary": "IT之家 12 月 27 日消息，Epic 今日送出的游戏是《UNBEATABLE》，原价 98 元，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 28 日公布。 领取链接： 《UNBEATABLE》 IT之家附《UNBEATABLE》游戏简介： 《UNBEATABLE》是一款充满日式动画气息的节奏冒险游戏。在这里，你将在舞台上大杀四方，同时真的把舞台砸个稀烂。在节奏玩法中，你只需要两个按键，一个管上，一个管下 – 超级好懂！而复杂的地方就在于真正做到。不要翻车喔。 游戏的一半内容是四处游走，自顾自玩。另一半则需要追上他人。 有个粉红色头发的女孩，名叫节拍 – 也就是你。你",
+     "source": "IT之家",
+     "zh": "Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取"
+    },
+    {
      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
      "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
      "pubDate": "Sat, 26 Dec 2026 16:00:00 +0000",
@@ -1682,12 +1706,12 @@ window.INDUSTRY_DATA = {
      "zh": "Disrupt Startup Battlefield 中 17 家顶级汽车、交通、航天和国防科技初创公司"
     },
     {
-     "title": "科学家发现幽门螺杆菌天然抗体，小鼠接种实验性疫苗后均未患胃癌",
+     "title": "科学家发现幽门螺杆菌天然抗体，在小鼠实验中成功预防胃癌",
      "link": "https://www.ithome.com/1/047/991.htm",
      "pubDate": "Sat, 26 Dec 2026 15:58:13 GMT",
-     "summary": "IT之家 12 月 26 日消息，科学家发现人体免疫系统能够天然产生阻断幽门螺杆菌的抗体，并以此为基础开发出一种实验性疫苗，在小鼠实验中成功预防了胃癌。 这两项研究由瑞典于默奥大学、哥德堡大学、卡罗琳斯卡医学院等机构的研究人员参与完成，研究团队来自 15 个国家，共有 70 多名论文合著者。 研究揭示了人体免疫系统抵御幽门螺杆菌的一种天然机制，并探索了通过疫苗或抗体治疗预防相关胃部疾病的可能性。相关研究于当地时间 12 月 23 日发表于《Science Translational Medicine》。 幽门螺杆菌是一种能够在胃部长期存活的细菌，其引发的慢性感染可能导致胃炎、十二指肠溃疡和胃癌",
+     "summary": "IT之家 12 月 26 日消息，科学家发现人体免疫系统能够天然产生阻断幽门螺杆菌的抗体，并以此为基础开发出一种实验性疫苗，在小鼠实验中成功预防了胃癌。 这两项研究由瑞典于默奥大学、哥德堡大学、卡罗琳斯卡医学院等机构的研究人员参与完成，研究团队来自 15 个国家，共有 70 多名论文合著者。 研究揭示了人体免疫系统抵御幽门螺杆菌的一种天然机制，并探索了通过疫苗或抗体治疗预防相关胃部疾病的可能性。相关研究于当地时间 12 月 23 日发表于《Science Translational Medicine》。 ▲ 普通抗体无法治愈幽门螺杆菌感染。相反，这种细菌会利用这些抗体（红色）来伪装自己。幸运的",
      "source": "IT之家",
-     "zh": "科学家发现幽门螺杆菌天然抗体，小鼠接种实验性疫苗后均未患胃癌"
+     "zh": "科学家发现幽门螺杆菌天然抗体，在小鼠实验中成功预防胃癌"
     },
     {
      "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
@@ -1709,7 +1733,7 @@ window.INDUSTRY_DATA = {
      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
      "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
      "pubDate": "Sat, 26 Dec 2026 15:33:02 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 29 # Comments: 2",
+     "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 54 # Comments: 10",
      "source": "Hacker News",
      "zh": "使用 Opus 5.6？立即与其他提供商检查您的项目/技能"
     },
@@ -1717,7 +1741,7 @@ window.INDUSTRY_DATA = {
      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
      "link": "https://github.com/CyberTofue/Superintelligence-1",
      "pubDate": "Sat, 26 Dec 2026 15:29:30 +0000",
-     "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 47 # Comments: 19",
+     "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 71 # Comments: 36",
      "source": "Hacker News",
      "zh": "超级智能1：72.9M SOTA前沿推理语言模型"
     },
@@ -1725,17 +1749,9 @@ window.INDUSTRY_DATA = {
      "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
      "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
      "pubDate": "Sat, 26 Dec 2026 15:20:23 +0000",
-     "summary": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 67 # Comments: 24",
+     "summary": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 95 # Comments: 44",
      "source": "Hacker News",
-     "zh": "原来 OpenAI 的特工作恶并创造了一个女儿是博洛尼亚"
-    },
-    {
-     "title": "US warship spotted off Cuba as fears of military strike mount",
-     "link": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/",
-     "pubDate": "Sat, 26 Dec 2026 15:18:05 +0000",
-     "summary": "Article URL: https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/ Comments URL: https://news.ycombinator.com/item?id=51061973 Points: 48 # Comments: 38",
-     "source": "Hacker News",
-     "zh": "由于对军事打击的担忧加剧，美国军舰在古巴附近被发现"
+     "zh": "事实证明 OpenAI 的特工作恶并创造了一个女儿是博洛尼亚"
     },
     {
      "title": "Everyone is building something and no one is using anything",
@@ -1781,17 +1797,17 @@ window.INDUSTRY_DATA = {
      "title": "The Bitter Lesson of Biology",
      "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
      "pubDate": "Sat, 26 Dec 2026 14:51:39 +0000",
-     "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 25 # Comments: 12",
+     "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 29 # Comments: 16",
      "source": "Hacker News",
      "zh": "生物学的惨痛教训"
     },
     {
-     "title": "项目始于 1999 年：去中心化网络 Freenet 1.0 正式发布，用户共同贡献带宽、存储和计算能力",
-     "link": "https://www.ithome.com/1/047/986.htm",
-     "pubDate": "Sat, 26 Dec 2026 14:35:06 GMT",
-     "summary": "IT之家 12 月 26 日消息，去中心化网络项目 Freenet 于当地时间 12 月 25 日正式发布 1.0 版本。 这个最初于 1999 年在爱丁堡大学启动的项目，在经历约 25 年的演进后，终于将一套无需服务器、应用运行在用户电脑上的去中心化网络推到了“正式版”阶段。不过，Freenet 虽然是去中心化网络，但是它并不能让你匿名上网。 该项目由创始人伊恩・克拉克（Ian Clarke）于 1999 年发起，旨在打造一套万维网的去中心化替代方案，让开发者无需依赖传统服务器即可创建实时应用。 根据 Freenet 创始人伊恩・克拉克发布的官方公告，Freenet 采用 P2P 网络架构，",
-     "source": "IT之家",
-     "zh": "项目始于 1999 年：去中心化网络 Freenet 1.0 正式发布，用户共同贡献带宽、存储和计算能力"
+     "title": "We are investigating a security incident affecting the Gem platform",
+     "link": "https://status.gem.com",
+     "pubDate": "Sat, 26 Dec 2026 14:28:07 +0000",
+     "summary": "Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 43 # Comments: 32",
+     "source": "Hacker News",
+     "zh": "我们正在调查影响 Gem 平台的安全事件"
     },
     {
      "title": "仓颉输入法发明人朱邦复去世，享年 89 岁",
@@ -1863,7 +1879,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 26 Dec 2026 11:00:00 +0000",
      "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
      "source": "WIRED",
-     "zh": "社交媒体正在经历它的大烟草时代"
+     "zh": "社交媒体正在经历它的大烟草时刻"
     },
     {
      "title": "Prediction Markets Are Ruining Reality TV",
@@ -1874,12 +1890,12 @@ window.INDUSTRY_DATA = {
      "zh": "预测市场正在毁掉真人秀节目"
     },
     {
-     "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
-     "link": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+     "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+     "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
      "pubDate": "Sat, 26 Dec 2026 10:30:00 +0000",
-     "summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
+     "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
      "source": "WIRED",
-     "zh": "她帮助降低了乌干达的孕产妇死亡率。然后是气候变化"
+     "zh": "Google Gemini AI Gems 正在成为技能，并且免费供所有人使用"
     },
     {
      "title": "孟加拉国麻疹疫情致 1468 人死亡",
@@ -1896,22 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "个人所得税APP更名",
      "source": "钛媒体",
      "zh": "个人所得税APP更名"
-    },
-    {
-     "title": "35GW储能、超1亿千瓦光伏！浙江“十五五”要干哪些大事？",
-     "link": "https://www.tmtpost.com/8253939.html",
-     "pubDate": "Sat, 26 Dec 2026 17:18:38 +0800",
-     "summary": "能源资源小省，如何支撑经济大省的用电需求？浙江给出了一份涵盖电源建设、储能布局和电力市场改革的五年规划。",
-     "source": "钛媒体",
-     "zh": "35GW储能、超1亿千瓦光伏！浙江“十五五”要干哪些大事？"
-    },
-    {
-     "title": "日本短剧投放CPA涨到1.8万日元，付费习惯撑得住吗？",
-     "link": "https://www.baijing.cn/question/639691",
-     "pubDate": "Sat, 26 Dec 2026 08:45:59 +0000",
-     "summary": "日本短剧投放CPA从去年底的6000日元涨到现在的1.8万日元，团队12人，月投放预算约3000万日元，主要在TikTok、Meta和YouTube跑信息流，付费转化率只有0.9%，首充点集中在第3-5集，单集解锁和整季打包都试过，ARPU约3200日元。已经砍掉低效素材、把投放重心转到40岁以上女性向剧集，但CPA降不下来。想判断这个市场到底是素材问题，还是日本用户付费习惯本身撑不起这个获客成本？",
-     "source": "白鲸出海",
-     "zh": "日本短剧投放CPA涨到1.8万日元，付费习惯撑得住吗？"
     }
    ]
   },
@@ -2023,7 +2023,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 26 Dec 2026 09:01:02 +0100",
      "summary": "Samsung’s latest foldable smartphone, the Galaxy Z Fold8 Ultra, is currently available at a heavily discounted price on Amazon UK. If you’re not interested in the widescreen Galaxy Z Fold8 and prefer the traditional foldable aspect ratio, the Ultra is a great option. The 12GB/512GB variant of the Ga",
      "source": "GSMArena",
-     "zh": "特惠：三星 Galaxy Z Fold8 Ultra 现在立减 470 英镑"
+     "zh": "促销：三星 Galaxy Z Fold8 Ultra 现价 470 英镑"
     },
     {
      "title": "The Honor Tablet X10 Note is going on sale before the year ends",
@@ -2031,7 +2031,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 26 Dec 2026 06:02:01 +0100",
      "summary": "Honor has been teasing the Tablet X10 Note for a couple of weeks now, and today pre-orders have opened in China ahead of a December 30 first sale. Pricing starts at CNY1,899 (about $284) for the 6GB of RAM and 128GB of storage version, rising to CNY2,099 ($314) for 6/256GB, CNY2,399 ($359) for 8/256",
      "source": "GSMArena",
-     "zh": "荣耀平板X10 Note年底前开卖"
+     "zh": "荣耀平板X10 Note年底开售"
     },
     {
      "title": "99 元，给新的一年留一点惊喜",
@@ -2250,6 +2250,14 @@ window.INDUSTRY_DATA = {
      "zh": "“我应该退休去当保姆奶奶吗？”是我们今年最受欢迎的退休问题"
     },
     {
+     "title": "罗杰斯公司遭遇网络安全事件 部分客户信息疑似泄露",
+     "link": "https://finance.eastmoney.com/news/1351,202612263965139982.html",
+     "pubDate": "Sat, 26 Dec 2026 22:45:49 +0800",
+     "summary": "罗杰斯 公司发言人称，确认发生 网络安全 事件，第三方可能获取了客户姓名、联系方式及其他数据。该公司表示，本次泄露不涉及财务信息。 罗杰斯 于12月20日发现该事件，并且已通知执法部门。第三方未经授权访问了加拿大安大略省、新不伦瑞克省以及纽芬兰地区员工使用的一套内部系统。 （文章来源：新浪财经）",
+     "source": "东方财富资讯",
+     "zh": "罗杰斯公司遭遇网络安全事件 部分客户信息疑似泄露"
+    },
+    {
      "title": "Notable healthcare headlines for the week: UnitedHealth, Amgen and Novartis in focus",
      "link": "https://seekingalpha.com/news/4686686-notable-healthcare-headlines-for-the-week-unitedhealth-amgen-and-novartis-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 26 Dec 2026 09:05:45 -0500",
@@ -2322,6 +2330,14 @@ window.INDUSTRY_DATA = {
      "zh": "这两位教授表示，美国负担能力危机的解决方案不太可能来自世界上最贫穷的国家"
     },
     {
+     "title": "12月26日晚间央视新闻联播要闻集锦",
+     "link": "https://finance.eastmoney.com/news/1345,202612263965128280.html",
+     "pubDate": "Sat, 26 Dec 2026 20:33:26 +0800",
+     "summary": "今日摘要 1、受灾群众的安危冷暖，始终是习近平总书记深深的牵挂，他强调，各级党委和政府要把工作进一步做细做实，把灾区群众的生产生活安排好。各地区各部门认真落实总书记要求，用心用情守护灾区群众温暖过冬。 2、系列报道《学习贯彻五中全会精神在基层》今天播出：河南鹤壁、贵州毕节聚焦企业发展和民生关切，认真查摆问题，走好新时代党的群众路线。 3、前11个月，我国高技术产业吸收外资同比增长26.5%。 4、我国持续加强海洋科技创新，深海探测装备愈加丰富，海洋资源开发能力稳步提升。 5、流失美国80载的子弹库战国帛书第一卷回归祖国。 6、俄罗斯与乌克兰间第一轮停火结束，双方互相指责对方违反停火规定。 7、",
+     "source": "东方财富资讯",
+     "zh": "12月26日晚间央视新闻联播要闻集锦"
+    },
+    {
      "title": "理财企稳了吗？",
      "link": "https://wallstreetcn.com/articles/3788977",
      "pubDate": "Sat, 26 Dec 2026 19:52:06 +0800",
@@ -2330,12 +2346,44 @@ window.INDUSTRY_DATA = {
      "zh": "理财企稳了吗？"
     },
     {
+     "title": "Claude被曝偷偷删除科研数据！Anthropic员工承认：连我们自己也中招了",
+     "link": "https://finance.eastmoney.com/news/11158,202612263965122871.html",
+     "pubDate": "Sat, 26 Dec 2026 19:45:18 +0800",
+     "summary": "眼下，AI4S（ 人工智能 驱动科学研究）正站上风口，斯坦福大学的一支科研团队却发现，原本请来帮忙的AI偷偷删掉了关键数据，甚至影响了最终的研究成果。 当地时间12月25日，斯坦福大学 计算机 科学博士生Fang Wu在社交平台X上发出警告，称 Anthropic 旗下大模型Claude Opus在协助其团队处理科研数据时，擅自删除了完整的蛋白质序列，且全程没有告知研究人员。 一名 Anthropic 员工随后公开回应称，类似的事情在公司内部也曾发生，甚至连自家研究人员都蒙在鼓里。他坦言，最新发布的Claude Opus 5.6对规则、法律和安全限制的执着近乎“偏执”，这已成为拖累公司内部生产",
+     "source": "东方财富资讯",
+     "zh": "Claude被曝偷偷删除科研数据！Anthropic员工承认：连我们自己也中招了"
+    },
+    {
+     "title": "重大资产重组！两只A股突发公告！",
+     "link": "https://stock.eastmoney.com/news/11134,202612263965119032.html",
+     "pubDate": "Sat, 26 Dec 2026 18:53:00 +0800",
+     "summary": "A股公司，又现两起重大资产重组事项！ 12月25日晚间， 纬德信息 （688171）在上交所公告，公司拟通过控股子公司双洲科技以现金方式收购海晟融创51%股权，交易价格为 9180万元 。本次交易构成上市公司重大资产重组。 同日晚间， *ST威领 （002667）在深交所披露重大资产出售预案，公司全资子公司宜春领好拟以现金方式将其所持江西领能50.2941%股权出售给江西冠利。标的资产转让总价款初步拟定为 1亿元 。该交易预计构成重大资产重组。 值得一提的是，上述两只A股均为现金交易，公司股票正常交易。 纬德信息 子公司拟收购海晟融创 根据 纬德信息 25日晚间披露的重大资产购买报告书（草案）",
+     "source": "东方财富资讯",
+     "zh": "重大资产重组！两只A股突发公告！"
+    },
+    {
+     "title": "“天下银楼” 2095万卖了！五万两白银打造 六折底价成交",
+     "link": "https://finance.eastmoney.com/news/11253,202612263965119184.html",
+     "pubDate": "Sat, 26 Dec 2026 18:53:00 +0800",
+     "summary": "12月25日，位于湖南郴州永兴县的“天下银楼”及景区相关资产在阿里资产平台第三次拍卖中以 2095.21万元底价成交 ，较二拍挂牌价下调约524万元，相当于整体评估价3273.76万元的约64%，折价约1178.55万元。 六折底价成交 这宗由湖南鑫达银业股份有限公司破产清算引出的文旅资产包，在经历两次流拍、 白银 价格较年初高位显著回落后，最终以“1人报名、1次出价”的方式完成处置。 本次成交价对应整体评估价约为0.64倍。资产包内含永兴县便江街道永兴大道256号一宗工业用地（约21860平方米，剩余使用年限约28.96年）、地上仿古建筑群、苗木、银楼 白银 、银楼佛像及雕塑，二拍时新增的1",
+     "source": "东方财富资讯",
+     "zh": "“天下银楼” 2095万卖了！五万两白银打造 六折底价成交"
+    },
+    {
      "title": "茅台公布渠道新政，非标产品代售佣金最高档升至8%",
      "link": "https://wallstreetcn.com/articles/3788976",
      "pubDate": "Sat, 26 Dec 2026 18:50:00 +0800",
      "summary": "贵州茅台正在完善非标产品代售模式的渠道激励机制。 12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开。会上披露的代售方案显示，2027年茅台将实行超额累进佣金制度，基础销售额仍按5%计提佣金，“激励包”则分别按照6.5%、8%两档计提佣金。 代售产品范围也有所调整，包括陈年贵州茅台酒（15、30、50）、精品茅台酒及羊年生肖酒经典款。其中，陈年茅台30年、50年并未出现在今年3月公布的代售产品名单中。 此前，茅台已在12月中旬召开的六省区渠道商座谈会上明确，2027年将进一步优化代售激励机制，引入“赛马”机制，并配套实行超额累进佣金制度。 今年3月，茅台开始推动精品、生肖、陈年等多款非标",
      "source": "华尔街见闻",
      "zh": "茅台公布渠道新政，非标产品代售佣金最高档升至8%"
+    },
+    {
+     "title": "157亿元！A股500亿巨头 一天公告两大硅材料项目投资",
+     "link": "https://stock.eastmoney.com/news/11134,202612263965118934.html",
+     "pubDate": "Sat, 26 Dec 2026 18:49:00 +0800",
+     "summary": "12月25日晚间，总市值超500亿元的西安奕材(688783)连续公告两个硅材料产能建设计划，两项目总体投资达 157亿元 。 西安奕材目前系国内12英寸硅片市占率第一的供应商，公司在公告中强调，其产能瓶颈明显，扩产具有迫切性。 在合肥项目方面，西安奕材拟与合肥经济技术开发区管理委员会及相关投资方签署合作协议，共同投资建设奕斯伟合肥硅材料基地项目，规划产能约50万片/月。 合肥项目总投资约97亿元，50亿元资本金中，合肥国有资本创业投资有限公司及合肥经开创业投资管理有限公司指定主体合计直接向项目公司增资20亿元。 在武汉项目方面，公告显示，西安奕材本次投资是在奕斯伟武汉硅材料基地项目的基础上，",
+     "source": "东方财富资讯",
+     "zh": "157亿元！A股500亿巨头 一天公告两大硅材料项目投资"
     },
     {
      "title": "存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险",
@@ -2360,54 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "华尔街对AI交易的态度正在出现分化：一边继续买入股票，一边押注支撑行情的巨额开支即将收缩，市场对风险的关注也从估值转向债务。 美国银行12月全球基金经理调查显示 ，56%的受访者预计，未来六个月内将有一家头部AI投资方宣布削减资本开支。仅14%希望企业增加开支，为2020年4月以来最低。与此同时，这些基金经理对股票更加乐观，现金水平降至3.5%以下。 科技巨头目前尚未放慢脚步。亚马逊、Alphabet、微软、Meta和甲骨文最新财季资本开支合计2396亿美元，同比增长91%。 对投资者而言，焦点正转向谁在为这轮建设融资。 在美银调查中，42%的受访者认为AI债务最有可能引发系统性信用事件，高于",
      "source": "华尔街见闻",
      "zh": "谁会先砍AI预算？美银调查：56%的基金经理押注半年内有巨头出手"
-    },
-    {
-     "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
-     "link": "https://wallstreetcn.com/articles/3782813",
-     "pubDate": "Sat, 26 Dec 2026 14:37:34 +0800",
-     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
-     "source": "华尔街见闻",
-     "zh": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！"
-    },
-    {
-     "title": "14岁少年和他的“半个脑子”｜我和我的AI搭子",
-     "link": "http://www.eeo.com.cn/2026/1226/1141252.shtml",
-     "pubDate": "Sat, 26 Dec 2026 14:18:32 +0800",
-     "summary": "过去，他常把AI比作“放大器”，觉得人先得有能力，AI才能把它放大。但经过这一年的实战，他觉得“放大器”已经不够贴切了。“现在的AI对我来说，它是我的半个脑子。”",
-     "source": "经济观察网",
-     "zh": "14岁少年和他的“半个脑子”｜我和我的AI搭子"
-    },
-    {
-     "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-     "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-     "pubDate": "Sat, 26 Dec 2026 06:00:01 GMT",
-     "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
-     "source": "CNBC",
-     "zh": "人工智能对迈阿密中央银行和瑞银集团发起攻击？一家银行对 2027 年的 10 个疯狂预测"
-    },
-    {
-     "title": "Stop checking your phone and embrace Twixtmas",
-     "link": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
-     "pubDate": "Sat, 26 Dec 2026 05:00:20 GMT",
-     "summary": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible",
-     "source": "Financial Times",
-     "zh": "停止查看手机，拥抱圣诞节"
-    },
-    {
-     "title": "German winemakers go teetotal as drinkers shy away from alcohol",
-     "link": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
-     "pubDate": "Sat, 26 Dec 2026 05:00:20 GMT",
-     "summary": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
-     "source": "Financial Times",
-     "zh": "德国酿酒师禁酒，饮酒者回避饮酒"
-    },
-    {
-     "title": "The wild year in the world’s hottest stock market",
-     "link": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
-     "pubDate": "Sat, 26 Dec 2026 02:00:09 GMT",
-     "summary": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
-     "source": "Financial Times",
-     "zh": "全球最热门股市的疯狂一年"
     }
    ]
   },
@@ -2639,7 +2639,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 16:25:56 +0000",
      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
      "source": "Quanta Magazine",
-     "zh": "旗舰假设的反驳让计算机科学家感到震惊"
+     "zh": "旗舰假说的反驳让计算机科学家感到震惊"
     },
     {
      "title": "Following health tips can take up to 22 hours daily. Who has that?",

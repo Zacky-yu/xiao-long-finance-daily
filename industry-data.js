@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/26 23:05:04",
+ "generated_at": "2026/12/26 23:10:00",
  "recent_days": 7,
  "industries": [
   {
@@ -103,7 +103,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 26 Dec 2026 00:00:00 -0500",
      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contri",
      "source": "arXiv cs.AI",
-     "zh": "语言模型智能体可以从 DNA 和蛋白质模型的权重推断出什么"
+     "zh": "语言模型智能体可以从 DNA 和蛋白质模型的权重中推断出什么"
     },
     {
      "title": "Safe Automated Research",
@@ -143,7 +143,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 26 Dec 2026 00:00:00 -0500",
      "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can der",
      "source": "arXiv cs.AI",
-     "zh": "材料：短纤维增强复合材料的虚拟表征工程师"
+     "zh": "MateriAl：短纤维增强复合材料的虚拟表征工程师"
     },
     {
      "title": "全球开源Flash新王诞生！又一国模开源，适配真武AI芯片",
@@ -354,14 +354,6 @@ window.INDUSTRY_DATA = {
      "zh": "代理人工智能正在使内存和打包成为计算问题的一部分"
     },
     {
-     "title": "Fable: Lincolnshire Logic",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 14:05:45 +0000",
-     "summary": "179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass […] The post Fable: Lincolnshire Logic appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "寓言：林肯郡逻辑"
-    },
-    {
      "title": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster",
      "link": "https://semiwiki.com/semiconductor-services/flow-accel/377665-no-shortcuts-no-silver-bullets-engineer-the-system-to-deliver-faster/",
      "pubDate": "Thu, 24 Dec 2026 14:00:10 +0000",
@@ -378,52 +370,12 @@ window.INDUSTRY_DATA = {
      "zh": "西班牙科技投资主管概述了光子学战略"
     },
     {
-     "title": "Merry Christmas! But the Web never sleeps…",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 12:00:00 +0000",
-     "summary": "A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. The post Merry Christmas! But the Web never sleeps… appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "圣诞快乐！但网络永不眠……"
-    },
-    {
      "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
      "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
      "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
      "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
      "source": "EE Times",
      "zh": "Microchip PIC32CM PL10 MCU 在 2026 年 EE Awards Asia 荣获两项荣誉"
-    },
-    {
-     "title": "Renesas and Atom hook up for humanoid robot ICs",
-     "link": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 08:56:55 +0000",
-     "summary": "Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom […] The post Renesas and Atom hook up for humanoid robot ICs appeared first on Electronics Wee",
-     "source": "Electronics Weekly",
-     "zh": "瑞萨电子与 Atom 合作开发人形机器人 IC"
-    },
-    {
-     "title": "USA confronting electricity shortages",
-     "link": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 06:16:21 +0000",
-     "summary": "PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has […] The post USA confronting electricity shortages appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "美国面临电力短缺"
-    },
-    {
-     "title": "The role of MRSS in 6G",
-     "link": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 06:10:06 +0000",
-     "summary": "Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS […] The post The role of MRSS in 6G appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "MRSS在6G中的作用"
-    },
-    {
-     "title": "Qubits running on photons",
-     "link": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 06:09:18 +0000",
-     "summary": "In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. […] The post Qubits running on photons appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "在光子上运行的量子位"
     },
     {
      "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "用于半导体掩模合成的单调机器学习"
+    },
+    {
+     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
+     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
+     "source": "Semiconductor Engineering",
+     "zh": "芯片行业技术论文综述：12 月 23 日"
+    },
+    {
+     "title": "Blog Review: Dec. 23",
+     "link": "https://semiengineering.com/blog-review-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
+     "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "博客评论：12 月 23 日"
+    },
+    {
+     "title": "BluGlass files with SEC for proposed US IPO and Nasdaq listing",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/bluglass-221226.shtml",
+     "pubDate": "Tue, 22 Dec 2026 21:06:39 GMT",
+     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public filing of a registration statement on Form F-1 with the US Securities and Exchange Commission (SEC) for a proposed initial public offering (US ",
+     "source": "Semiconductor Today",
+     "zh": "BluGlass 向 SEC 提交美国 IPO 和纳斯达克上市计划的文件"
+    },
+    {
+     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
+     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
+     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
+     "source": "Semiconductor Today",
+     "zh": "英飞凌/日亚化学共同开发的 µPLS 被用作 Koito 的 ADB 头灯的光源"
+    },
+    {
+     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
+     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
+     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "单调机器学习改进全芯片逆光刻"
+    },
+    {
+     "title": "2026 In Review: Faster Design, Harder To Trust",
+     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
+     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
+     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "2026 年回顾：更快的设计，更难信任"
     }
    ]
   },
@@ -703,7 +703,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 18:40:01 +0000",
      "summary": "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside. more…",
      "source": "Electrek",
-     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技座舱 [视频]"
+     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技驾驶室 [视频]"
     },
     {
      "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
@@ -1071,7 +1071,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 09:30:00 +0000",
      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
      "source": "STAT News",
-     "zh": "STAT+：重大医疗改革的 3 个障碍可能会阻碍新国会"
+     "zh": "STAT+：重大医疗改革的三大障碍可能会阻碍新国会"
     },
     {
      "title": "Opinion: Women’s health needs more than recognition. It needs science",
@@ -1255,7 +1255,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 16:02:17 +0000",
      "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
      "source": "Space.com",
-     "zh": "在太空的这一天！ 2004 年 12 月 25 日：土星上的卡西尼号宇宙飞船部署惠更斯探测器登陆土卫六"
+     "zh": "在太空的这一天！ 2004 年 12 月 25 日：卡西尼号宇宙飞船在土星部署惠更斯探测器登陆土卫六"
     },
     {
      "title": "Explore the Christmas night sky: From a celestial cross to a heavenly manger",
@@ -1271,7 +1271,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 15:53:27 +0000",
      "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
      "source": "Space.com",
-     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外地过圣诞节，但从未离开过地球”（视频）"
+     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外面度过圣诞节，但从未离开过地球”（视频）"
     },
     {
      "title": "Top 5 of 2026: Lunar",
@@ -1535,7 +1535,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 12:33:46 +0000",
      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
      "source": "SecurityWeek",
-     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 缺陷"
+     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 漏洞"
     },
     {
      "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -1615,7 +1615,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 08:59:53 +0000",
      "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "Palo Alto Networks 将以 5 亿美元的交易收购 Terra Security"
+     "zh": "Palo Alto Networks 将以 5 亿美元收购 Terra Security"
     },
     {
      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
@@ -1674,6 +1674,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
+     "link": "https://www.ithome.com/1/047/989.htm",
+     "pubDate": "Sat, 26 Dec 2026 15:04:11 GMT",
+     "summary": "IT之家 12 月 26 日消息，据共同社 24 日报道称，卡普空社长辻本春弘在接受采访时强调，游戏中的角色设计、操作手感等 创意性环节，应当由人类来完成 。 他表示，人工智能将主要用于检查错误等旨在提升业务效率的方面。 卡普空已明确方针， 不会在产品中使用由 AI 生成的素材 。辻本春弘表示，对于那些需要开发者发挥创造力的工作，“我们并不打算用 AI 来替代”。 IT之家注意到，辻本春弘这一立场与此前的表态保持一致。在 5 月召开的财报说明会上，卡普空曾表示，由于游戏需要提供超越用户期待的体验，因此“作为核心的创造性工作，应当由人工来完成”。 据悉，生成式 AI 被卡普空定位为一种辅助工具，",
+     "source": "IT之家",
+     "zh": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成"
+    },
+    {
+     "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
+     "link": "https://www.ithome.com/1/047/988.htm",
+     "pubDate": "Sat, 26 Dec 2026 15:03:12 GMT",
+     "summary": "IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同时“关怀和无障碍”新增“随选朗读”功能，轻触内容即可朗读。 IT之家整理如下： 系统 新增录屏批注功能，录屏时支持实时手写、圈画、标注重点，边录边批注，内容更直观 (开启录屏> 点击录屏实况胶囊，进入实况卡片 > 点击画笔图标) 优化系统稳定性，让您的手机运行更稳定 关怀和无障碍 新增随选朗读功能，开启后点击工具栏的手指图标，轻触内容即可朗读；点击工具栏播放图标还可自动朗读全文，为您带来更便捷、更贴心的使用体验 (设",
+     "source": "IT之家",
+     "zh": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能"
+    },
+    {
      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
      "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
      "pubDate": "Sat, 26 Dec 2026 15:00:00 +0000",
@@ -1712,14 +1728,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 26 日消息，蔚来 firefly 萤火虫今日宣布，今日在上海迎来 第 11 万台交付 。 据IT之家了解，2025 年 4 月 29 日，蔚来 firefly 萤火虫开启首批交付，距今约 20 个月。今年 11 月 27 日，firefly 萤火虫在 2026 广州车展宣布达成 10 万台交付里程碑。 12 月 1 日，蔚来集团发布公告，2026 年 11 月交付 34,323 辆汽车， 其中萤火虫品牌 10,430 辆 。 萤火虫于 12 月 11 日推出 3 台「glow rod」收藏版，全球限量 3 台，整车售价 18.18 万元，选择 BaaS 电池租用服务 14",
      "source": "IT之家",
      "zh": "用时约 20 个月，蔚来 firefly 萤火虫第 11 万台交付"
-    },
-    {
-     "title": "索尼 PS5 最新 14.42 固件发布约一周后遭破解，ElNino 越狱工具新增支持",
-     "link": "https://www.ithome.com/1/047/983.htm",
-     "pubDate": "Sat, 26 Dec 2026 14:23:07 GMT",
-     "summary": "IT之家 12 月 26 日消息，索尼 PS5 游戏主机最新系统固件 14.42 已被破解，浏览器越狱工具 ElNino 现已支持最新的 14.42 版本固件。 值得注意的是，这次更新距离索尼发布 14.42 固件仅过去约一周，开发者还透露，DeepSeek AI 在此次越狱工具的部分开发过程中提供了帮助。 ElNino 由 BreadJS、Ascend、GK1899 参与开发，利用 PS5 内置浏览器中的 WebKit 漏洞实现越狱。 BreadJS 于 12 月 25 日宣布将 14.42 固件纳入支持范围，目前官方项目页面列出的支持范围已覆盖 14.00、14.10、14.20、14.2",
-     "source": "IT之家",
-     "zh": "索尼 PS5 最新 14.42 固件发布约一周后遭破解，ElNino 越狱工具新增支持"
     },
     {
      "title": "从Alpine 到Gucci Racing：一场在F1重启的品牌叙事",
@@ -1762,14 +1770,6 @@ window.INDUSTRY_DATA = {
      "zh": "问 HN：为什么电话网络还没有受到损害？"
     },
     {
-     "title": "韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业",
-     "link": "https://www.ithome.com/1/047/982.htm",
-     "pubDate": "Sat, 26 Dec 2026 14:00:34 GMT",
-     "summary": "IT之家 12 月 26 日消息，韩国总统李在明 12 月 26 日在 X 平台发帖，就政府全民 AI 服务 ModuAI 表态，称 AI 已是日常生活的必需生存工具，国家命脉不能完全依赖他国民营企业 。帖文附有一段 SBS 字幕新闻视频。 李在明表示，外国 AI 虽暂时免费，但随时可能被随意封锁、转为付费、使用费无限制地大幅上调；即便最坏情况下仍能无限制使用的主权 AI 是必需的，希望公众理解并配合。帖文称，欠缺的只是便利层面的问题；但若根本没有自主 AI，除依附之外将无法生存。 IT之家此前报道，ModuAI（韩语名《모두의 AI》，英文称 AI for All）是韩国政府与民间合作提供的",
-     "source": "IT之家",
-     "zh": "韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业"
-    },
-    {
      "title": "How lab-made lightning is creating cleaner fertiliser",
      "link": "https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels",
      "pubDate": "Sat, 26 Dec 2026 13:49:38 +0000",
@@ -1807,7 +1807,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 26 Dec 2026 13:43:39 +0000",
      "summary": "Article URL: https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305 Comments URL: https://news.ycombinator.com/item?id=51060935 Points: 35 # Comments: 9",
      "source": "Hacker News",
-     "zh": "星际争霸 2 WannaCry 恶意软件：地图发布已禁用"
+     "zh": "星际争霸 2 WannaCry 恶意软件：地图发布被禁用"
     },
     {
      "title": "仓颉输入法发明人朱邦复去世，享年 89 岁",
@@ -1895,7 +1895,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 26 Dec 2026 11:00:00 +0000",
      "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
      "source": "WIRED",
-     "zh": "社交媒体正在经历它的大烟草时刻"
+     "zh": "社交媒体正在经历它的大烟草时代"
     },
     {
      "title": "Prediction Markets Are Ruining Reality TV",
@@ -1921,6 +1921,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Why your USB ports stop working after your PC wakes from sleep",
+     "link": "https://www.engadget.com/2352546/usb-ports-stop-working-pc-wakes-from-sleep/",
+     "pubDate": "Sat, 26 Dec 2026 15:00:00 +0000",
+     "summary": "If the USB accessories you plugged into your PC suddenly aren't working after a sleep session, it may be the fault of one of Windows' USB power quirks.",
+     "source": "Engadget",
+     "zh": "为什么电脑从睡眠状态唤醒后 USB 端口停止工作"
+    },
     {
      "title": "What do your phone's service bars actually mean?",
      "link": "https://www.engadget.com/2352529/what-phone-service-bars-actually-mean/",
@@ -1978,14 +1986,6 @@ window.INDUSTRY_DATA = {
      "zh": "新法律本应阻止垃圾电话，但为什么你会收到更多垃圾电话呢？"
     },
     {
-     "title": "Which smart glasses have the best battery life?",
-     "link": "https://www.engadget.com/2352069/smart-glasses-with-best-battery-life/",
-     "pubDate": "Sat, 26 Dec 2026 13:15:00 +0000",
-     "summary": "Smart glasses battery life varies by category, not just brand. We sort audio-only, camera and display frames so their ratings can be compared fairly.",
-     "source": "Engadget",
-     "zh": "哪种智能眼镜的电池续航时间最长？"
-    },
-    {
      "title": "The camera stories that defined 2026, from a “Cinema” Instax to the OM System PEN",
      "link": "https://www.dpreview.com/photography/the-gear-stories-that-defined-the-photography-world-in-2026/",
      "pubDate": "Sat, 26 Dec 2026 13:00:00 +0000",
@@ -2015,7 +2015,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 26 Dec 2026 09:01:02 +0100",
      "summary": "Samsung’s latest foldable smartphone, the Galaxy Z Fold8 Ultra, is currently available at a heavily discounted price on Amazon UK. If you’re not interested in the widescreen Galaxy Z Fold8 and prefer the traditional foldable aspect ratio, the Ultra is a great option. The 12GB/512GB variant of the Ga",
      "source": "GSMArena",
-     "zh": "促销：三星 Galaxy Z Fold8 Ultra 现价 470 英镑"
+     "zh": "特惠：三星 Galaxy Z Fold8 Ultra 现在立减 470 英镑"
     },
     {
      "title": "The Honor Tablet X10 Note is going on sale before the year ends",
@@ -2023,7 +2023,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 26 Dec 2026 06:02:01 +0100",
      "summary": "Honor has been teasing the Tablet X10 Note for a couple of weeks now, and today pre-orders have opened in China ahead of a December 30 first sale. Pricing starts at CNY1,899 (about $284) for the 6GB of RAM and 128GB of storage version, rising to CNY2,099 ($314) for 6/256GB, CNY2,399 ($359) for 8/256",
      "source": "GSMArena",
-     "zh": "荣耀平板X10 Note年底开售"
+     "zh": "荣耀平板X10 Note年底前开卖"
     },
     {
      "title": "99 元，给新的一年留一点惊喜",
@@ -2170,52 +2170,12 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "黑客借助AI攻击多家银企直联支付账户有企业被盗划数百万元",
-     "link": "https://stock.eastmoney.com/news/11791,202612263965140078.html",
-     "pubDate": "Sat, 26 Dec 2026 22:58:17 +0800",
-     "summary": "近日，多位支付行业人士向财新反映，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生在 12 月 24 日夜间。这是自 2026 年 9 月末以来，黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例。 据支付行业人士透露，银企业务的网银接口多数使用了金蝶、用友等 ERP 系统。攻击者通过系统漏洞进入企业侧 ERP、OA 系统后，修改系统代码，并向 银行 下发划款指令。支付链条中还涉及部分第三方支付机构。 两位支付行业人士向财新证实，有一家企业出现资损，该企业的银企直连接口由上海某家第三方支付机构的代理商",
-     "source": "东方财富股票",
-     "zh": "黑客借助AI攻击多家银企直联支付账户有企业被盗划数百万元"
-    },
-    {
-     "title": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%",
-     "link": "https://finance.eastmoney.com/news/1355,202612263965139881.html",
-     "pubDate": "Sat, 26 Dec 2026 22:47:18 +0800",
-     "summary": "中新社南昌12月26日电 (朱莹)中国国际 电子 商务中心主任徐兴锋26日在江西南昌表示，商务部 大数据 监测显示，今年1月至11月的重点监测平台 智能穿戴 产品网上零售额同比增长14.5%，其中智能手表增长18.7%、 AI眼镜 增长83.3%。 2026中国(南昌) 智能穿戴 产业对接活动当天在南昌举行。2026南昌智能经济展示体验活动同期举办，集中展示 智能穿戴 、智能终端、 智能家居 等领域产品。 12月26日，江西南昌，2026南昌智能经济展示体验活动现场展示的智能服装。(活动主办方供图) 徐兴锋在活动现场介绍，智能手表(手环)、智能眼镜等已纳入2026年消费品以旧换新补贴范围。商务",
-     "source": "东方财富股票",
-     "zh": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%"
-    },
-    {
      "title": "罗杰斯遭遇网络安全事件 部分客户信息疑似泄露",
      "link": "https://finance.eastmoney.com/news/1351,202612263965139982.html",
      "pubDate": "Sat, 26 Dec 2026 22:45:49 +0800",
      "summary": "罗杰斯 公司发言人称，确认发生 网络安全 事件，第三方可能获取了客户姓名、联系方式及其他数据。该公司表示，本次泄露不涉及财务信息。 罗杰斯 于12月20日发现该事件，并且已通知执法部门。第三方未经授权访问了加拿大安大略省、新不伦瑞克省以及纽芬兰地区员工使用的一套内部系统。 （文章来源：新浪财经）",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "罗杰斯遭遇网络安全事件 部分客户信息疑似泄露"
-    },
-    {
-     "title": "【财闻联播】年产6万片晶圆，星钥光子8英寸硅光量产线通线！我国锂电池储能柜首次实现铁路运输",
-     "link": "https://finance.eastmoney.com/news/11219,202612263965139056.html",
-     "pubDate": "Sat, 26 Dec 2026 22:44:17 +0800",
-     "summary": "★ 宏观动态 ★ 工信部：推动 人工智能 终端消费应用，培育银发产品、超高清、 虚拟现实 等消费增长点 12月25日至26日，全国工业和信息化工作会议在京召开。会议强调，2027年，要全力保持工业经济平稳增长。发挥重点地区重点行业带动作用。实施“ 人工智能 +三品”专项行动，推动 人工智能 终端消费应用，培育银发产品、超高清、 虚拟现实 等消费增长点。建立保持制造业合理比重投入机制，推动工业领域大规模设备更新。发挥国家产融合作平台作用。保持烟草行业平稳发展。增强 新型工业化 吸纳就业能力。 三部门：到2030年全国居民健康素养水平力争提升到40% 国家卫生健康委、国家中医药局、国家疾控局日前联",
-     "source": "东方财富股票",
-     "zh": "【财闻联播】年产6万片晶圆，星钥光子8英寸硅光量产线通线！我国锂电池储能柜首次实现铁路运输"
-    },
-    {
-     "title": "今夜，全线拉升！“女股神”，突然发声！",
-     "link": "https://finance.eastmoney.com/news/11228,202612263965138981.html",
-     "pubDate": "Sat, 26 Dec 2026 22:44:14 +0800",
-     "summary": "“女股神”凯茜·伍德最新发声！ 北京时间12月26日晚间，暗盘市场 AI硬件股集体拉升 。截至券商中国记者发稿， 英伟达 暗盘涨近1%， 美光科技 涨近0.6%， 超威半导体 、 英特尔 、 SK海力士 、 迈威尔科技 、 闪迪 、 康宁 、 希捷科技 等纷纷上涨。 日前，华尔街“女股神”、方舟投资（ARK）创始人凯茜·伍德表示，AI革命才刚刚开始，芯片短缺还将持续相当长一段时间。 伍德认为，当前AI热潮与20世纪90年代末电信泡沫的关键区别在于：如今是 算力短缺 ，当年则是 基础设施过剩 。她在X平台上发文称：“电信泡沫以产能过剩告终。今天的AI周期面临不同制约： 芯片短缺可能持续存在 。”",
-     "source": "东方财富股票",
-     "zh": "今夜，全线拉升！“女股神”，突然发声！"
-    },
-    {
-     "title": "回归投研！黎海威，卸任副总经理！",
-     "link": "https://finance.eastmoney.com/news/11219,202612263965139232.html",
-     "pubDate": "Sat, 26 Dec 2026 22:44:12 +0800",
-     "summary": "12月26日， 景顺 长城基金发布高级管理人员变更公告。 该公告显示，黎海威因工作调整，自2026年12月25日起 卸任 景顺 长城基金副总经理职务，专注于投资管理工作 。该事项已经公司董事会审议通过，并将按相关规定履行备案程序。 黎海威作为国内量化投资领域的资深从业者，长期在 景顺 长城基金负责相关投资业务及管理工作，此次从副总经理岗位离任后将把全部精力投入到一线投资管理业务中，继续为持有人提供投资服务。 黎海威作为拥有23年证券从业经验的资深从业者，公募管理经验超过13年。公开资料显示，他曾任职美国 穆迪 KMV公司研究员、美国 贝莱德 集团（原 巴克莱 国际投资管理有限公司）主动股票部基",
-     "source": "东方财富股票",
-     "zh": "回归投研！黎海威，卸任副总经理！"
     },
     {
      "title": "Notable healthcare headlines for the week: UnitedHealth, Amgen and Novartis in focus",
@@ -2354,14 +2314,6 @@ window.INDUSTRY_DATA = {
      "zh": "存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险"
     },
     {
-     "title": "AI狂飙引发离职潮！OpenAI等三巨头至少16人出走",
-     "link": "https://stock.eastmoney.com/news/1416,202612263965117816.html",
-     "pubDate": "Sat, 26 Dec 2026 18:08:09 +0800",
-     "summary": "当全球AI巨头争分夺秒地推出更强大的大模型时，一批亲手参与大模型研发的人却接连选择辞职。据统计，自今年2月以来，OpenAI、 Anthropic 和谷歌DeepMind已有 至少16名研究人员和工程师离职 。 翻看其中多人的辞职声明，字里行间都透露出对AI发展速度的焦虑。有人担心人类很快就会失去对AI的控制，有人开始怀疑自己供职的公司是否还有存在的价值，甚至有人直言，留给人类避免灭绝的时间可能已经不多了。 为此，TechCrunch专门造了一个新词——“ Pace-quitting ”，用来形容这股因AI发展过快而掀起的离职潮。 AI巨头离职潮 今年夏末，曾负责 Anthropic 内部研究",
-     "source": "东方财富资讯",
-     "zh": "AI狂飙引发离职潮！OpenAI等三巨头至少16人出走"
-    },
-    {
      "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
      "link": "https://wallstreetcn.com/articles/3788972",
      "pubDate": "Sat, 26 Dec 2026 17:18:29 +0800",
@@ -2408,6 +2360,54 @@ window.INDUSTRY_DATA = {
      "summary": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible",
      "source": "Financial Times",
      "zh": "停止查看手机，拥抱圣诞节"
+    },
+    {
+     "title": "German winemakers go teetotal as drinkers shy away from alcohol",
+     "link": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
+     "pubDate": "Sat, 26 Dec 2026 05:00:20 GMT",
+     "summary": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
+     "source": "Financial Times",
+     "zh": "德国酿酒师禁酒，饮酒者回避饮酒"
+    },
+    {
+     "title": "The wild year in the world’s hottest stock market",
+     "link": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
+     "pubDate": "Sat, 26 Dec 2026 02:00:09 GMT",
+     "summary": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
+     "source": "Financial Times",
+     "zh": "全球最热门股市的疯狂一年"
+    },
+    {
+     "title": "Finland says downed object was probably a Russian cruise missile",
+     "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+     "pubDate": "Fri, 25 Dec 2026 23:29:11 GMT",
+     "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
+     "source": "Financial Times",
+     "zh": "芬兰称坠落物体可能是俄罗斯巡航导弹"
+    },
+    {
+     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+     "pubDate": "Fri, 25 Dec 2026 20:30:00 GMT",
+     "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+     "source": "MarketWatch",
+     "zh": "“这让我彻夜难眠”：流氓人工智能代理会掏空我的银行账户和毕生积蓄吗？"
+    },
+    {
+     "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+     "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+     "pubDate": "Fri, 25 Dec 2026 20:12:00 GMT",
+     "summary": "“Her employer does not offer any retirement plan.”",
+     "source": "MarketWatch",
+     "zh": "我的女儿 39 岁，收入 115,000 美元，免租居住，并有 30,000 美元用于退休。追赶还来得及吗？"
+    },
+    {
+     "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+     "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+     "pubDate": "Fri, 25 Dec 2026 19:15:00 GMT",
+     "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+     "source": "MarketWatch",
+     "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
     }
    ]
   },
@@ -2639,7 +2639,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 16:25:56 +0000",
      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
      "source": "Quanta Magazine",
-     "zh": "旗舰假说的反驳让计算机科学家感到震惊"
+     "zh": "旗舰假设的反驳让计算机科学家感到震惊"
     },
     {
      "title": "Following health tips can take up to 22 hours daily. Who has that?",

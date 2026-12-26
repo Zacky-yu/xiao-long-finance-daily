@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/26 22:49:47",
+ "generated_at": "2026/12/26 23:05:04",
  "recent_days": 7,
  "industries": [
   {
@@ -103,7 +103,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 26 Dec 2026 00:00:00 -0500",
      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contri",
      "source": "arXiv cs.AI",
-     "zh": "语言模型智能体可以从 DNA 和蛋白质模型的权重中推断出什么"
+     "zh": "语言模型智能体可以从 DNA 和蛋白质模型的权重推断出什么"
     },
     {
      "title": "Safe Automated Research",
@@ -143,7 +143,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 26 Dec 2026 00:00:00 -0500",
      "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can der",
      "source": "arXiv cs.AI",
-     "zh": "MateriAl：短纤维增强复合材料的虚拟表征工程师"
+     "zh": "材料：短纤维增强复合材料的虚拟表征工程师"
     },
     {
      "title": "全球开源Flash新王诞生！又一国模开源，适配真武AI芯片",
@@ -257,6 +257,14 @@ window.INDUSTRY_DATA = {
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+     "link": "https://spectrum.ieee.org/analog-ai-chips",
+     "pubDate": "Sat, 26 Dec 2026 15:00:02 +0000",
+     "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI i",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "高耗能数据中心将于 2027 年迎来模拟芯片"
+    },
     {
      "title": "2026 review: Record AI listings put frontier-lab economics on public display as OpenAI eyes 2027",
      "link": "https://www.digitimes.com/news/a20261209VL236/anthropic-spacex-openai-2026-xai.html",
@@ -488,14 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "用于半导体掩模合成的单调机器学习"
-    },
-    {
-     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
-     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
-     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
-     "source": "Semiconductor Engineering",
-     "zh": "芯片行业技术论文综述：12 月 23 日"
     }
    ]
   },
@@ -610,6 +610,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "The world’s largest offshore wind farm just generated its first power",
+     "link": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
+     "pubDate": "Sat, 26 Dec 2026 15:00:00 +0000",
+     "summary": "Hornsea 3, which will be the world’s largest single offshore wind farm, is now sending clean electricity to the UK’s grid. more…",
+     "source": "Electrek",
+     "zh": "全球最大海上风电场刚刚发电"
+    },
+    {
      "title": "Nio Firefly reaches 110,000th delivery, just 29 days after hitting 100,000",
      "link": "https://cnevpost.com/2026/12/26/nio-firefly-110000th-delivery/?ref=rss",
      "pubDate": "Sat, 26 Dec 2026 14:38:22 +0000",
@@ -695,7 +703,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 18:40:01 +0000",
      "summary": "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside. more…",
      "source": "Electrek",
-     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技驾驶室 [视频]"
+     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技座舱 [视频]"
     },
     {
      "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
@@ -704,14 +712,6 @@ window.INDUSTRY_DATA = {
      "summary": "Toyota’s quirky, egg-shaped minivan could be getting a second life, and this time, it might be going electric. more…",
      "source": "Electrek",
      "zh": "丰田的蛋形小型货车可能会卷土重来，这次是电动汽车"
-    },
-    {
-     "title": "Juiced Scrambler Mini review: This is THE e-bike I’d actually recommend for your teenager",
-     "link": "https://electrek.co/2026/12/24/juiced-scrambler-mini-review-this-is-the-e-bike-id-actually-recommend-for-your-teenager/",
-     "pubDate": "Thu, 24 Dec 2026 15:24:48 +0000",
-     "summary": "There are a lot of e-bikes out there that teenagers would love to get their hands on. The problem is that many of those are also e-bikes that parents would probably rather their teenagers not get their hands on. The Juiced Scrambler Mini feels like it was designed to bridge that gap. This e-bike has",
-     "source": "Electrek",
-     "zh": "Juiced Scrambler Mini 评论：这是我真正推荐给青少年的电动自行车"
     },
     {
      "title": "The Rivian R2PD Is The First R2 Police Car",
@@ -1071,7 +1071,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 09:30:00 +0000",
      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
      "source": "STAT News",
-     "zh": "STAT+：重大医疗改革的三大障碍可能会阻碍新国会"
+     "zh": "STAT+：重大医疗改革的 3 个障碍可能会阻碍新国会"
     },
     {
      "title": "Opinion: Women’s health needs more than recognition. It needs science",
@@ -1615,7 +1615,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 08:59:53 +0000",
      "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "Palo Alto Networks 将以 5 亿美元收购 Terra Security"
+     "zh": "Palo Alto Networks 将以 5 亿美元的交易收购 Terra Security"
     },
     {
      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
@@ -1674,6 +1674,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+     "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+     "pubDate": "Sat, 26 Dec 2026 15:00:00 +0000",
+     "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+     "source": "TechCrunch",
+     "zh": "Disrupt Startup Battlefield 中 18 家顶级农业、食品、能源和清洁技术初创公司"
+    },
+    {
+     "title": "科学家通过碳十四测年破解敦煌藏经洞百年谜题，封闭年代锁定公元 1002 年至 1022 年",
+     "link": "https://www.ithome.com/1/047/987.htm",
+     "pubDate": "Sat, 26 Dec 2026 14:55:49 GMT",
+     "summary": "IT之家 12 月 26 日消息，1900 年，敦煌藏经洞被意外发现，出土 7.3 万余件文物。藏经洞究竟何时封闭，是全球敦煌学界百余年来持续关注的学术问题。 据新华社今日报道，敦煌研究院与西北大学、英国牛津大学等机构联合开展的最新研究，通过碳十四测年等方法，将藏经洞最终封闭时间确定在公元 1002 年至 1022 年。 1900 年，看守洞窟的王圆箓道士在清理积沙时，偶然发现一条裂缝，由此打开了藏经洞窟门。这间面积不足 8 平方米的窟室内，出土了涉及汉文、藏文、于阗文等多种文字的文物，内容涵盖佛经、官府文书、契约、账簿等，为研究古代敦煌的政治、经济、宗教与社会生活提供了丰富的一手材料。不过，",
+     "source": "IT之家",
+     "zh": "科学家通过碳十四测年破解敦煌藏经洞百年谜题，封闭年代锁定公元 1002 年至 1022 年"
+    },
+    {
      "title": "项目始于 1999 年：去中心化网络 Freenet 1.0 正式发布，用户共同贡献带宽、存储和计算能力",
      "link": "https://www.ithome.com/1/047/986.htm",
      "pubDate": "Sat, 26 Dec 2026 14:35:06 GMT",
@@ -1725,7 +1741,7 @@ window.INDUSTRY_DATA = {
      "title": "One Flipped Bit Sent Russian Missile into Finland",
      "link": "https://100toolkit.com/blog/kh101-finland/",
      "pubDate": "Sat, 26 Dec 2026 14:11:10 +0000",
-     "summary": "Article URL: https://100toolkit.com/blog/kh101-finland/ Comments URL: https://news.ycombinator.com/item?id=51061201 Points: 18 # Comments: 4",
+     "summary": "Article URL: https://100toolkit.com/blog/kh101-finland/ Comments URL: https://news.ycombinator.com/item?id=51061201 Points: 19 # Comments: 4",
      "source": "Hacker News",
      "zh": "一枚翻转的比特将俄罗斯导弹射入芬兰"
     },
@@ -1741,7 +1757,7 @@ window.INDUSTRY_DATA = {
      "title": "Ask HN: Why are phone networks not compromised yet?",
      "link": "https://news.ycombinator.com/item?id=51061126",
      "pubDate": "Sat, 26 Dec 2026 14:04:54 +0000",
-     "summary": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet? Comments URL: https://news.ycombinator.com/item?id=51061126 Points: 18 # Comments: 13",
+     "summary": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet? Comments URL: https://news.ycombinator.com/item?id=51061126 Points: 20 # Comments: 14",
      "source": "Hacker News",
      "zh": "问 HN：为什么电话网络还没有受到损害？"
     },
@@ -1752,14 +1768,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 26 日消息，韩国总统李在明 12 月 26 日在 X 平台发帖，就政府全民 AI 服务 ModuAI 表态，称 AI 已是日常生活的必需生存工具，国家命脉不能完全依赖他国民营企业 。帖文附有一段 SBS 字幕新闻视频。 李在明表示，外国 AI 虽暂时免费，但随时可能被随意封锁、转为付费、使用费无限制地大幅上调；即便最坏情况下仍能无限制使用的主权 AI 是必需的，希望公众理解并配合。帖文称，欠缺的只是便利层面的问题；但若根本没有自主 AI，除依附之外将无法生存。 IT之家此前报道，ModuAI（韩语名《모두의 AI》，英文称 AI for All）是韩国政府与民间合作提供的",
      "source": "IT之家",
      "zh": "韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业"
-    },
-    {
-     "title": "涨价与供应短缺：Steam Deck 2026 年销量预计仅 27 万台，同比下降约 76%",
-     "link": "https://www.ithome.com/1/047/981.htm",
-     "pubDate": "Sat, 26 Dec 2026 13:54:31 GMT",
-     "summary": "IT之家 12 月 26 日消息，据 Wccftech 今日报道，Valve 旗下掌机 Steam Deck 2026 年销量大幅下滑，全年预计仅售出约 27 万台，较上一年下降约 76%。 Boiling Steam 最新统计数据显示，内存和存储成本上涨导致产品涨价，加上此前出现的供应短缺问题，共同影响了这款掌上游戏 PC 的销售表现。 Boiling Steam 根据 Steam 平台每周销量排名进行估算，Valve 2025 年售出的 Steam Deck 约为 90 万至 140 万台，中位数约为 113 万台；2026 年销量则降至 20 万至 34 万台，中位数约为 27 万台。按",
-     "source": "IT之家",
-     "zh": "涨价与供应短缺：Steam Deck 2026 年销量预计仅 27 万台，同比下降约 76%"
     },
     {
      "title": "How lab-made lightning is creating cleaner fertiliser",
@@ -1781,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "German voice actors who fear being dubbed out of existence by AI",
      "link": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
      "pubDate": "Sat, 26 Dec 2026 13:48:56 +0000",
-     "summary": "Article URL: https://www.bbc.com/news/articles/c3rrr5gdreveo Comments URL: https://news.ycombinator.com/item?id=51060978 Points: 21 # Comments: 19",
+     "summary": "Article URL: https://www.bbc.com/news/articles/c3rrr5gdreveo Comments URL: https://news.ycombinator.com/item?id=51060978 Points: 23 # Comments: 20",
      "source": "Hacker News",
      "zh": "德国配音演员担心被人工智能称为不复存在"
     },
@@ -1797,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
      "link": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
      "pubDate": "Sat, 26 Dec 2026 13:43:39 +0000",
-     "summary": "Article URL: https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305 Comments URL: https://news.ycombinator.com/item?id=51060935 Points: 34 # Comments: 9",
+     "summary": "Article URL: https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305 Comments URL: https://news.ycombinator.com/item?id=51060935 Points: 35 # Comments: 9",
      "source": "Hacker News",
      "zh": "星际争霸 2 WannaCry 恶意软件：地图发布已禁用"
     },
@@ -1887,7 +1895,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 26 Dec 2026 11:00:00 +0000",
      "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
      "source": "WIRED",
-     "zh": "社交媒体正在经历它的大烟草时代"
+     "zh": "社交媒体正在经历它的大烟草时刻"
     },
     {
      "title": "Prediction Markets Are Ruining Reality TV",
@@ -1904,14 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
      "source": "WIRED",
      "zh": "Google Gemini AI Gems 正在成为技能，并且免费供所有人使用"
-    },
-    {
-     "title": "孟加拉国麻疹疫情致 1468 人死亡",
-     "link": "https://www.solidot.org/story?sid=86261",
-     "pubDate": "Sat, 26 Dec 2026 17:47:36 +0800",
-     "summary": "麻疹在全球卷土重来，其中孟加拉国的疫情最为严重。根据 WHO 的数据，孟加拉国今年报告了 313,148 例病例，其中 1468 例死亡病例；死亡病例中 5 岁以下儿童占到了 94%。为何孟加拉国麻疹疫情如此严重？《科学》报道，一个重要原因是前政府下台临时政府成立之后疫苗采购和分发系统瘫痪。来自 WHO、孟加拉国卫生部等机构组成的独立调查小组报告，在革命发生时孟加拉国的疫苗接种覆盖率已经没有达标，临时政府的失误则进一步恶化了疫苗问题，有五分之一的儿童错过了常规疫苗接种。根据《Emerging Infectious Diseases》上的一项研究，孟加拉国研究人员称临时政府麻疹疫苗接种所针对人群",
-     "source": "Solidot",
-     "zh": "孟加拉国麻疹疫情致 1468 人死亡"
     }
    ]
   },
@@ -1921,6 +1921,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "What do your phone's service bars actually mean?",
+     "link": "https://www.engadget.com/2352529/what-phone-service-bars-actually-mean/",
+     "pubDate": "Sat, 26 Dec 2026 14:45:00 +0000",
+     "summary": "Two phones on the same carrier can report very different readings, and a fancy new badge doesn't always deliver what it promises. Here's how to sort it out.",
+     "source": "Engadget",
+     "zh": "您手机上的服务栏实际上意味着什么？"
+    },
     {
      "title": "Apple @ Work: The password you type twice a week is the weakest security link on your Mac",
      "link": "https://9to5mac.com/2026/12/26/the-password-you-type-twice-a-week-is-the-weakest-link-on-your-mac/",
@@ -1967,7 +1975,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 26 Dec 2026 13:30:00 +0000",
      "summary": "Congress keeps passing robocall laws, yet spam calls keep climbing. Here's where enforcement falls short and what you can do to block them yourself.",
      "source": "Engadget",
-     "zh": "新法律本应阻止垃圾电话，但为什么你会收到越来越多的垃圾电话呢？"
+     "zh": "新法律本应阻止垃圾电话，但为什么你会收到更多垃圾电话呢？"
     },
     {
      "title": "Which smart glasses have the best battery life?",
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "Smart glasses battery life varies by category, not just brand. We sort audio-only, camera and display frames so their ratings can be compared fairly.",
      "source": "Engadget",
      "zh": "哪种智能眼镜的电池续航时间最长？"
-    },
-    {
-     "title": "6 surprising things you can do with your Ring camera",
-     "link": "https://www.engadget.com/2352426/ring-camera-surprising-uses/",
-     "pubDate": "Sat, 26 Dec 2026 13:15:00 +0000",
-     "summary": "How to use a Ring doorbell camera beyond motion alerts: Alexa routines, Quick Replies, Search Party, Snapshot Capture and Familiar Faces, explained.",
-     "source": "Engadget",
-     "zh": "使用环形相机可以做 6 件令人惊奇的事情"
     },
     {
      "title": "The camera stories that defined 2026, from a “Cinema” Instax to the OM System PEN",
@@ -2170,44 +2170,52 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "马斯克发文回忆中国室友 获热烈回应",
-     "link": "https://finance.eastmoney.com/news/1354,202612263965136093.html",
-     "pubDate": "Sat, 26 Dec 2026 22:40:27 +0800",
-     "summary": "北京时间12月25日夜，美国企业家马斯克在社交媒体上转发一段中国好友任宇翔的采访视频，回忆两人31年前共同求学的往事。26日上午，任宇翔亲自发文回应。 1995年，马斯克与任宇翔一起从宾夕法尼亚大学开车横穿美国前往斯坦福大学。两人选择了同一所研究生院，却走上了不同的道路。 “他继续读书，我则中断学业，创办了一家互联网公司。”马斯克写道。 任宇翔26日回忆，两人一路谈天说地，从电动 汽车 、太空旅行、储能、纳米制造，聊到世界上的各种语言。他们还参观了圣路易斯的拱门，以及当时刚建成、行李处理系统无法正常运转的丹佛国际 机场 。 据此前报道，两人在宾大读书时是室友，也是物理实验搭档。任宇翔在采访中说",
+     "title": "黑客借助AI攻击多家银企直联支付账户有企业被盗划数百万元",
+     "link": "https://stock.eastmoney.com/news/11791,202612263965140078.html",
+     "pubDate": "Sat, 26 Dec 2026 22:58:17 +0800",
+     "summary": "近日，多位支付行业人士向财新反映，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生在 12 月 24 日夜间。这是自 2026 年 9 月末以来，黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例。 据支付行业人士透露，银企业务的网银接口多数使用了金蝶、用友等 ERP 系统。攻击者通过系统漏洞进入企业侧 ERP、OA 系统后，修改系统代码，并向 银行 下发划款指令。支付链条中还涉及部分第三方支付机构。 两位支付行业人士向财新证实，有一家企业出现资损，该企业的银企直连接口由上海某家第三方支付机构的代理商",
      "source": "东方财富股票",
-     "zh": "马斯克发文回忆中国室友 获热烈回应"
+     "zh": "黑客借助AI攻击多家银企直联支付账户有企业被盗划数百万元"
     },
     {
-     "title": "尼日利亚发生踩踏事件造成至少20人死亡",
-     "link": "https://finance.eastmoney.com/news/11790,202612263965138135.html",
-     "pubDate": "Sat, 26 Dec 2026 22:29:09 +0800",
-     "summary": "尼日利亚包奇州州长12月26日表示，当天在包奇州举行的一场礼物分发活动上发生踩踏事件，造成至少20人死亡，多人受伤。 （文章来源：财联社）",
+     "title": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%",
+     "link": "https://finance.eastmoney.com/news/1355,202612263965139881.html",
+     "pubDate": "Sat, 26 Dec 2026 22:47:18 +0800",
+     "summary": "中新社南昌12月26日电 (朱莹)中国国际 电子 商务中心主任徐兴锋26日在江西南昌表示，商务部 大数据 监测显示，今年1月至11月的重点监测平台 智能穿戴 产品网上零售额同比增长14.5%，其中智能手表增长18.7%、 AI眼镜 增长83.3%。 2026中国(南昌) 智能穿戴 产业对接活动当天在南昌举行。2026南昌智能经济展示体验活动同期举办，集中展示 智能穿戴 、智能终端、 智能家居 等领域产品。 12月26日，江西南昌，2026南昌智能经济展示体验活动现场展示的智能服装。(活动主办方供图) 徐兴锋在活动现场介绍，智能手表(手环)、智能眼镜等已纳入2026年消费品以旧换新补贴范围。商务",
      "source": "东方财富股票",
-     "zh": "尼日利亚发生踩踏事件造成至少20人死亡"
+     "zh": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%"
     },
     {
-     "title": "美国大使馆受威胁 伊拉克加强首都安保",
-     "link": "https://finance.eastmoney.com/news/11790,202612263965137317.html",
-     "pubDate": "Sat, 26 Dec 2026 22:23:27 +0800",
-     "summary": "伊拉克内政部26日发表声明说，内政部长亚西尔·马利基已指示内政部各安全单位在首都巴格达全境进行部署，以加强安保措施，并坚决打击任何违法行为或破坏公共安全与秩序的企图。当天早些时候，伊拉克什叶派武装组织“真主旅”安全官员阿布·穆贾希德·阿萨夫发表声明，警告巴格达居民远离美国驻伊拉克大使馆。 （文章来源：财联社）",
+     "title": "罗杰斯遭遇网络安全事件 部分客户信息疑似泄露",
+     "link": "https://finance.eastmoney.com/news/1351,202612263965139982.html",
+     "pubDate": "Sat, 26 Dec 2026 22:45:49 +0800",
+     "summary": "罗杰斯 公司发言人称，确认发生 网络安全 事件，第三方可能获取了客户姓名、联系方式及其他数据。该公司表示，本次泄露不涉及财务信息。 罗杰斯 于12月20日发现该事件，并且已通知执法部门。第三方未经授权访问了加拿大安大略省、新不伦瑞克省以及纽芬兰地区员工使用的一套内部系统。 （文章来源：新浪财经）",
      "source": "东方财富股票",
-     "zh": "美国大使馆受威胁 伊拉克加强首都安保"
+     "zh": "罗杰斯遭遇网络安全事件 部分客户信息疑似泄露"
     },
     {
-     "title": "受超强厄尔尼诺影响 多国遭遇极端天气",
-     "link": "https://finance.eastmoney.com/news/11790,202612263965137423.html",
-     "pubDate": "Sat, 26 Dec 2026 22:22:46 +0800",
-     "summary": "受当前超强厄尔尼诺现象影响，南美洲和非洲多国近期持续遭遇异常天气。巴西广袤的亚马孙地区长期处于干旱状态的同时，厄瓜多尔、秘鲁、巴拉圭和刚果（金）等多国遭遇暴雨侵袭，并造成人员伤亡。 （文章来源：财联社）",
+     "title": "【财闻联播】年产6万片晶圆，星钥光子8英寸硅光量产线通线！我国锂电池储能柜首次实现铁路运输",
+     "link": "https://finance.eastmoney.com/news/11219,202612263965139056.html",
+     "pubDate": "Sat, 26 Dec 2026 22:44:17 +0800",
+     "summary": "★ 宏观动态 ★ 工信部：推动 人工智能 终端消费应用，培育银发产品、超高清、 虚拟现实 等消费增长点 12月25日至26日，全国工业和信息化工作会议在京召开。会议强调，2027年，要全力保持工业经济平稳增长。发挥重点地区重点行业带动作用。实施“ 人工智能 +三品”专项行动，推动 人工智能 终端消费应用，培育银发产品、超高清、 虚拟现实 等消费增长点。建立保持制造业合理比重投入机制，推动工业领域大规模设备更新。发挥国家产融合作平台作用。保持烟草行业平稳发展。增强 新型工业化 吸纳就业能力。 三部门：到2030年全国居民健康素养水平力争提升到40% 国家卫生健康委、国家中医药局、国家疾控局日前联",
      "source": "东方财富股票",
-     "zh": "受超强厄尔尼诺影响 多国遭遇极端天气"
+     "zh": "【财闻联播】年产6万片晶圆，星钥光子8英寸硅光量产线通线！我国锂电池储能柜首次实现铁路运输"
     },
     {
-     "title": "胡塞武装打击沙特电站和雷达设施",
-     "link": "https://finance.eastmoney.com/news/1351,202612263965136516.html",
-     "pubDate": "Sat, 26 Dec 2026 22:22:46 +0800",
-     "summary": "萨那消息：也门胡塞武装26日说，该组织打击了沙特阿拉伯首都利雅得的两座电站及沙特西南部的一处雷达设施。 胡塞武装军事发言人叶海亚·萨雷亚当天通过该组织控制的马西拉电视台发表声明称，打击造成利雅得8号电站“严重受损”，5号电站起火。针对沙特西南部阿西尔地区海米斯穆谢特一处雷达设施的打击造成该设施“停止运行”。 声明称，上述袭击是为了回应沙特对也门电站发动的空袭，以及沙特空袭造成的也门平民伤亡。胡塞武装将不断升级军事行动，直至沙特停止空袭并解除对胡塞武装控制区的封锁。 萨雷亚未在声明中透露袭击发生的具体时间及所使用的武器类型。 2014年，胡塞武装夺取首都萨那，也门政府被迫迁至南部城市亚丁。201",
+     "title": "今夜，全线拉升！“女股神”，突然发声！",
+     "link": "https://finance.eastmoney.com/news/11228,202612263965138981.html",
+     "pubDate": "Sat, 26 Dec 2026 22:44:14 +0800",
+     "summary": "“女股神”凯茜·伍德最新发声！ 北京时间12月26日晚间，暗盘市场 AI硬件股集体拉升 。截至券商中国记者发稿， 英伟达 暗盘涨近1%， 美光科技 涨近0.6%， 超威半导体 、 英特尔 、 SK海力士 、 迈威尔科技 、 闪迪 、 康宁 、 希捷科技 等纷纷上涨。 日前，华尔街“女股神”、方舟投资（ARK）创始人凯茜·伍德表示，AI革命才刚刚开始，芯片短缺还将持续相当长一段时间。 伍德认为，当前AI热潮与20世纪90年代末电信泡沫的关键区别在于：如今是 算力短缺 ，当年则是 基础设施过剩 。她在X平台上发文称：“电信泡沫以产能过剩告终。今天的AI周期面临不同制约： 芯片短缺可能持续存在 。”",
      "source": "东方财富股票",
-     "zh": "胡塞武装打击沙特电站和雷达设施"
+     "zh": "今夜，全线拉升！“女股神”，突然发声！"
+    },
+    {
+     "title": "回归投研！黎海威，卸任副总经理！",
+     "link": "https://finance.eastmoney.com/news/11219,202612263965139232.html",
+     "pubDate": "Sat, 26 Dec 2026 22:44:12 +0800",
+     "summary": "12月26日， 景顺 长城基金发布高级管理人员变更公告。 该公告显示，黎海威因工作调整，自2026年12月25日起 卸任 景顺 长城基金副总经理职务，专注于投资管理工作 。该事项已经公司董事会审议通过，并将按相关规定履行备案程序。 黎海威作为国内量化投资领域的资深从业者，长期在 景顺 长城基金负责相关投资业务及管理工作，此次从副总经理岗位离任后将把全部精力投入到一线投资管理业务中，继续为持有人提供投资服务。 黎海威作为拥有23年证券从业经验的资深从业者，公募管理经验超过13年。公开资料显示，他曾任职美国 穆迪 KMV公司研究员、美国 贝莱德 集团（原 巴克莱 国际投资管理有限公司）主动股票部基",
+     "source": "东方财富股票",
+     "zh": "回归投研！黎海威，卸任副总经理！"
     },
     {
      "title": "Notable healthcare headlines for the week: UnitedHealth, Amgen and Novartis in focus",
@@ -2255,7 +2263,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 26 Dec 2026 08:33:32 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "据说亚马逊正在关注 Meta 和 OpenAI 的人工智能购物助手"
+     "zh": "据称亚马逊正在关注 Meta 和 OpenAI 等人工智能购物助手"
     },
     {
      "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
@@ -2378,6 +2386,14 @@ window.INDUSTRY_DATA = {
      "zh": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！"
     },
     {
+     "title": "14岁少年和他的“半个脑子”｜我和我的AI搭子",
+     "link": "http://www.eeo.com.cn/2026/1226/1141252.shtml",
+     "pubDate": "Sat, 26 Dec 2026 14:18:32 +0800",
+     "summary": "过去，他常把AI比作“放大器”，觉得人先得有能力，AI才能把它放大。但经过这一年的实战，他觉得“放大器”已经不够贴切了。“现在的AI对我来说，它是我的半个脑子。”",
+     "source": "经济观察网",
+     "zh": "14岁少年和他的“半个脑子”｜我和我的AI搭子"
+    },
+    {
      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
      "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
      "pubDate": "Sat, 26 Dec 2026 06:00:01 GMT",
@@ -2392,22 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible",
      "source": "Financial Times",
      "zh": "停止查看手机，拥抱圣诞节"
-    },
-    {
-     "title": "German winemakers go teetotal as drinkers shy away from alcohol",
-     "link": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
-     "pubDate": "Sat, 26 Dec 2026 05:00:20 GMT",
-     "summary": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
-     "source": "Financial Times",
-     "zh": "德国酿酒师禁酒，饮酒者回避饮酒"
-    },
-    {
-     "title": "The wild year in the world’s hottest stock market",
-     "link": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
-     "pubDate": "Sat, 26 Dec 2026 02:00:09 GMT",
-     "summary": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
-     "source": "Financial Times",
-     "zh": "全球最热门股市的疯狂一年"
     }
    ]
   },
@@ -2418,6 +2418,14 @@ window.INDUSTRY_DATA = {
    "total": 8,
    "items": [
     {
+     "title": "Have you ever seen a funnier set of animal videos than this?",
+     "link": "https://www.livescience.com/animals/have-you-ever-seen-a-funnier-set-of-animal-videos-than-this",
+     "pubDate": "Sat, 26 Dec 2026 15:00:00 +0000",
+     "summary": "Nikon's Comedy Wildlife Awards had us cracking up this year — check out the finalists from the video category.",
+     "source": "Live Science",
+     "zh": "你见过比这更有趣的动物视频吗？"
+    },
+    {
      "title": "What does 'coelacanth' mean?",
      "link": "https://www.livescience.com/animals/fish/science-word-of-the-day-coelacanth",
      "pubDate": "Sat, 26 Dec 2026 14:00:00 +0000",
@@ -2426,20 +2434,20 @@ window.INDUSTRY_DATA = {
      "zh": "“腔棘鱼”是什么意思？"
     },
     {
-     "title": "5 things you need to know before buying a smart telescope",
-     "link": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
-     "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
-     "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
-     "source": "Live Science",
-     "zh": "购买智能望远镜之前您需要了解的 5 件事"
-    },
-    {
      "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
      "link": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
      "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
      "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
      "source": "Live Science",
      "zh": "2026 年最佳太空照片——从阿耳忒弥斯二号到银河系发光的心脏"
+    },
+    {
+     "title": "5 things you need to know before buying a smart telescope",
+     "link": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
+     "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
+     "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
+     "source": "Live Science",
+     "zh": "购买智能望远镜之前您需要了解的 5 件事"
     },
     {
      "title": "'The research positions I would have sought were not even on the table': How being locked out of the most prestigious science jobs led one woman to the top of a US spy agency",
@@ -2456,14 +2464,6 @@ window.INDUSTRY_DATA = {
      "summary": "Aliens would spot several signs of Earth's habitability throughout its lifetime, but the real smoking gun only came recently.",
      "source": "Live Science",
      "zh": "外星人什么时候第一次认识到地球上有生命？"
-    },
-    {
-     "title": "An experimental hair-loss treatment reawakens sleeping follicles — what to know",
-     "link": "https://www.livescience.com/health/medicine-drugs/an-experimental-hair-loss-treatment-reawakens-sleeping-follicles-what-to-know",
-     "pubDate": "Fri, 25 Dec 2026 19:00:00 +0000",
-     "summary": "A new treatment promises to awaken dormant hair follicles and reverse hair loss. However, \"the publicity is substantially ahead of the clinical evidence,\" an expert told Live Science.",
-     "source": "Live Science",
-     "zh": "实验性脱发治疗重新唤醒沉睡的毛囊——要知道什么"
     },
     {
      "title": "Pancreatic cancer research leapt forward in 2026",
@@ -2639,7 +2639,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 16:25:56 +0000",
      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
      "source": "Quanta Magazine",
-     "zh": "旗舰假设的反驳让计算机科学家感到震惊"
+     "zh": "旗舰假说的反驳让计算机科学家感到震惊"
     },
     {
      "title": "Following health tips can take up to 22 hours daily. Who has that?",

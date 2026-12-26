@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/26 14:48:46",
+ "generated_at": "2026/12/26 14:49:49",
  "recent_days": 7,
  "industries": [
   {
@@ -23,7 +23,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 26 Dec 2026 00:00:00 -0500",
      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contri",
      "source": "arXiv cs.AI",
-     "zh": "语言模型智能体可以从 DNA 和蛋白质模型的权重中推断出什么"
+     "zh": "语言模型智能体可以从 DNA 和蛋白质模型的权重推断出什么"
     },
     {
      "title": "Safe Automated Research",
@@ -63,7 +63,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 26 Dec 2026 00:00:00 -0500",
      "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can der",
      "source": "arXiv cs.AI",
-     "zh": "MateriAl：短纤维增强复合材料的虚拟表征工程师"
+     "zh": "材料：短纤维增强复合材料的虚拟表征工程师"
     },
     {
      "title": "只用20小时机器人数据，就能完成未见任务的泛化以及细粒度的指令跟随？字节跳动Seed、清华等提出VTA",
@@ -687,7 +687,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 18:40:01 +0000",
      "summary": "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside. more…",
      "source": "Electrek",
-     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技驾驶室 [视频]"
+     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技座舱 [视频]"
     },
     {
      "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
@@ -1071,7 +1071,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 09:30:00 +0000",
      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
      "source": "STAT News",
-     "zh": "STAT+：重大医疗改革的三大障碍可能会阻碍新国会"
+     "zh": "STAT+：重大医疗改革的 3 个障碍可能会阻碍新国会"
     },
     {
      "title": "Opinion: Women’s health needs more than recognition. It needs science",
@@ -1279,7 +1279,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
      "summary": "The James Webb Space Telescope launched five years ago on Christmas Day 2021; since then, it has given scientists some incredible gifts, some of which were complete surprises.",
      "source": "Space.com",
-     "zh": "詹姆斯·韦伯太空望远镜成立 5 周年！看看 NASA 旗舰太空望远镜送给天文学家的 5 件宇宙礼物"
+     "zh": "詹姆斯·韦伯太空望远镜诞生 5 周年！看看 NASA 旗舰太空望远镜送给天文学家的 5 件宇宙礼物"
     },
     {
      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
@@ -1682,6 +1682,14 @@ window.INDUSTRY_DATA = {
      "zh": "归档：Meta 在新闻内容方面的支出“每年超过 1 亿美元”，其中包括 2024 年 10 月每年价值 1120 万美元的“实时人工智能使用”交易（Lara O'Reilly/Business Insider）"
     },
     {
+     "title": "企业志｜百川智能：200亿估值下的AI医疗征程",
+     "link": "https://www.huxiu.com/article/4917214.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 14:39:43 +0800",
+     "summary": "本文来自微信公众号： 稳定的坤 ，作者：吕坤，原文标题：《企业志｜百川智能：200亿估值下的AI医疗征程》 “我太早开始做医疗了，相当于拿AGI的钱跑来做AI医生了。” 2026年，王小川在接受《健闻咨询》采访时，对百川过去几年的战略选择进行了反思。 2023年，百川智能进入中国通用大模型的创业浪潮。2024年7月，百川宣布完成总额50亿元的A轮融资，并计划以200亿元估值开启B轮融资。 两年之后，智谱、MiniMax陆续走向资本市场，百川则全面聚焦医疗，进入一个验证周期更长、商业机制更复杂的行业。 200亿元估值背后，是资本对百川未来成长的期待；数十亿元融资背后，则是投资人交付的资源与信任。",
+     "source": "虎嗅",
+     "zh": "企业志｜百川智能：200亿估值下的AI医疗征程"
+    },
+    {
      "title": "现在最重要的是抓住生活",
      "link": "https://www.huxiu.com/article/4917215.html?f=rss",
      "pubDate": "Sat, 26 Dec 2026 14:38:46 +0800",
@@ -1704,14 +1712,6 @@ window.INDUSTRY_DATA = {
      "summary": "“易通缩的事”与“抗通缩的事”。",
      "source": "钛媒体",
      "zh": "造模型的人在劝大家睡大觉"
-    },
-    {
-     "title": "安耐美 RTⅢ S1000 白金全模组电源上架：可选黑白双色，913 元起",
-     "link": "https://www.ithome.com/1/047/874.htm",
-     "pubDate": "Sat, 26 Dec 2026 06:24:35 GMT",
-     "summary": "IT之家 12 月 26 日消息，安耐美现已在京东上架 RTⅢ S1000 电源，该产品采用 ATX3.1 白金全模组设计，提供黑白双色可选，定价为 913 元起。 京东 安耐美白金 RTIIIS1000W 电源 913 元起 直达链接 该电源尺寸为 150x140x86mm，支持 ATX 3.1 和 PCIe 5.1 规范，搭载主动式 PFC+ 全桥 LLC+DC-DC 架构，通过了 Cybenetics 白金效能认证，在 50% 负载下的转换效率超过 92%，接近钛金效能。 该电源配备 105 °C 全日系电容，电源内部线路还经过优化，降低纹波，为系统输出更纯净的电流。电源提供过流保护（O",
-     "source": "IT之家",
-     "zh": "安耐美 RTⅢ S1000 白金全模组电源上架：可选黑白双色，913 元起"
     },
     {
      "title": "消息称小米 18 标准版 10 天累计激活销量 15.6W±，华为 Mate X8 手机 17 天 20.1W",
@@ -1818,12 +1818,12 @@ window.INDUSTRY_DATA = {
      "zh": "华为的难题"
     },
     {
-     "title": "深圳城中村水电降价之后",
-     "link": "https://www.huxiu.com/article/4917199.html?f=rss",
-     "pubDate": "Sat, 26 Dec 2026 13:30:40 +0800",
-     "summary": "本文来自微信公众号： 交叉验证 ，作者：参验 2026年6月，深圳市政府公布了一组阶段性数据：经过城中村水电燃气违规加价治理，全市城中村居民用水均价下降34%，电价下降53%；日均投诉量在此前一年下降95%的基础上，当年又下降19.6%。 价格下降和投诉减少说明集中治理有效，但深圳同时启动了夏季专项执法，并把提高直供到户比例列为源头措施。这意味着，问题并没有因为一批房东被处罚而彻底结束。 水电加价看似只是“每度多收几毛钱”，背后却是一套复杂的收费关系：供水供电企业向总表计费，房东、二房东、物业或社区组织再向租户分收。租户看不见完整账单，也难以核对总分表差额，只能接受一张手写收据或微信通知。 如",
-     "source": "虎嗅",
-     "zh": "深圳城中村水电降价之后"
+     "title": "苹果美国开放圣诞退货通道：无需送礼人出面，收礼人可退货换礼品卡",
+     "link": "https://www.ithome.com/1/047/867.htm",
+     "pubDate": "Sat, 26 Dec 2026 05:28:13 GMT",
+     "summary": "IT之家 12 月 26 日消息，科技媒体 MacRumors 今天（12 月 26 日）发布博文，报道称苹果公司在美国开放礼品退货通道，用户如果在圣诞节期间收到不需要的苹果产品（ 购买渠道来自苹果官网 ）， 不需要通过送礼人代为退货，可以直接退回苹果换取礼品卡。 本次活动限于 11 月 6 日至 12 月 25 日期间购买或收到的礼物，最晚可在 1 月 8 日前退回。 IT之家访问苹果在美国专门设置的礼品退货页面，有产品序列号、订单号（或者包装盒上的 UPC 码），即可为通过苹果在线商店购买的大多数产品发起退货。 提交信息后，苹果会提供预付运费的运单。用户可自行打印，再预约快递公司上门取件，",
+     "source": "IT之家",
+     "zh": "苹果美国开放圣诞退货通道：无需送礼人出面，收礼人可退货换礼品卡"
     },
     {
      "title": "东南亚跨境小包清关时效拉长，投流成本该怎么重新算？",
@@ -1903,7 +1903,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 26 Dec 2026 01:53:14 +0000",
      "summary": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 31 # Comments: 2",
      "source": "Hacker News",
-     "zh": "浏览器内 STM32 裸机类 Arduino IDE"
+     "zh": "浏览器内 STM32 裸机 Arduino 式 IDE"
     },
     {
      "title": "Edge AI Daily 早报（12月26日）",
@@ -2170,14 +2170,6 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "大唐发电：潮州三期项目全容量投产",
-     "link": "https://finance.eastmoney.com/news/11219,202612263965101280.html",
-     "pubDate": "Sat, 26 Dec 2026 14:37:42 +0800",
-     "summary": "据 大唐发电 消息，12月25日，潮州发电公司三期2×100万千瓦扩建工程项目6号机组顺利通过168小时满负荷试运行，正式移交生产并投入商业运营。继11月28日5号机组投运后，该项目实现“年内双投”，标志着三期项目全容量投产。至此，该公司在役总装机容量达到526万千瓦，成为中国大唐在南方区域装机规模最大的 火力发电 企业。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "大唐发电：潮州三期项目全容量投产"
-    },
-    {
      "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
      "link": "https://wallstreetcn.com/articles/3782813",
      "pubDate": "Sat, 26 Dec 2026 14:37:34 +0800",
@@ -2186,44 +2178,12 @@ window.INDUSTRY_DATA = {
      "zh": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！"
     },
     {
-     "title": "7家A股公司6天合计被罚5330万元",
-     "link": "https://finance.eastmoney.com/news/11215,202612263965101129.html",
-     "pubDate": "Sat, 26 Dec 2026 14:37:27 +0800",
-     "summary": "中经实习记者于怡朗记者夏欣北京报道 截至12月26日，本周 7家A股公司 披露收到证监部门《行政处罚决定书》或《行政处罚事先告知书》，合计（拟）罚款金额达 5330万元 。 其中， 神马股份 （600810.SH） 12月25日公告，经查明， 神马股份 因2025年半年度报告虚增利润和2025年半年度财务信息存在虚假记载，河南证监局拟决定，对 神马股份 给予警告，并处以450万元罚款；对时任董事长李本斌、时任总经理王兵、时任财务总监江泳给予警告，并分别处以130万元、120万元、110万元罚款。 万辰集团 （300972.SZ） 12月24日公告称，因公司涉嫌未按规定披露超额关联交易，未按规定",
-     "source": "东方财富股票",
-     "zh": "7家A股公司6天合计被罚5330万元"
-    },
-    {
-     "title": "北特科技股价多次涨停背后：汽车零部件厂商27.5亿元押注人形机器人",
-     "link": "https://stock.eastmoney.com/news/11215,202612263965100563.html",
-     "pubDate": "Sat, 26 Dec 2026 14:36:01 +0800",
-     "summary": "中经记者郭阳琛石英婧上海报道 上海 北特科技 集团股份有限公司旗下昆山行星滚柱丝杠研发生产基地。受访者/图 2026年12月24日，上海 北特科技 集团股份有限公司（以下简称“ 北特科技 ”，603009.SH）迎来了 12月份的第5个涨停 ，收报79.21元/股。 在北特科技受到资本市场热捧背后，这家 汽车 底盘零部件企业正加速向人形 机器人 丝杠赛道延伸产业链。 《中国经营报》记者注意到，过去两年，北特科技在江苏省昆山市和泰国布局两大丝杠生产基地， 总投资约27.5亿元 ，是2014年上市以来累计净利润的4.4倍。这也折射出北特科技转型人形 机器人 、发掘“第二增长曲线”的决心。 对于近期",
-     "source": "东方财富股票",
-     "zh": "北特科技股价多次涨停背后：汽车零部件厂商27.5亿元押注人形机器人"
-    },
-    {
-     "title": "马斯克谈中国室友：31年前一起奔赴斯坦福，20年后联手造车",
-     "link": "https://finance.eastmoney.com/news/1354,202612263965100817.html",
-     "pubDate": "Sat, 26 Dec 2026 14:34:45 +0800",
-     "summary": "北京时间12月26日，埃隆·马斯克在X上回忆， 1995年，他和宾夕法尼亚大学的中国室友任宇翔一起开车去斯坦福 。两人选了同一所研究生院，到加州后却走上了不同的路。“他继续读书，我则退学创办了一家互联网公司。” 马斯克随后还确认了任宇翔回忆的一个细节：他当时已经想造火箭，但手头没钱，也认为没人会投资，得先赚到第一桶金。 马斯克于12月25日23时43分转发任宇翔的采访片段，讲起两人同行的经历。任宇翔在采访中说，马斯克当年判断加州的互联网行业将迎来一场“淘金热”，打算先做互联网生意，等赚到钱再回来造火箭、去火星。 一名网友摘引了任宇翔关于他缺钱、找不到投资人的回忆，马斯克于26日3时37分只回了",
-     "source": "东方财富股票",
-     "zh": "马斯克谈中国室友：31年前一起奔赴斯坦福，20年后联手造车"
-    },
-    {
      "title": "价格周报｜本周猪价先跌后涨 逼近10元/公斤",
      "link": "https://finance.eastmoney.com/news/1344,202612263965100316.html",
      "pubDate": "Sat, 26 Dec 2026 14:32:49 +0800",
      "summary": "据农业农村部监测，12月25日，全国 农产品 批发市场猪肉平均价格为15.33元/公斤，与上周五（12月18日）的15.24元/公斤相比，上涨0.6%。本周的平均价格为15.34元/公斤，与上周的15.38元/公斤相比，下降0.3%。 本周国内生猪价格呈先降后涨走势。据中国养猪网的数据，12月25日，生猪（外三元）价格为9.95元/公斤，与上周五（12月18日）的9.82元/公斤相比，上涨1.3%。从一周均价来看，本周生猪均价为9.76元/公斤，与上周9.81元/公斤的均价相比，下降0.5%。 近期的猪肉和生猪价格。制表澎湃新闻 本周全国生猪交易均重微涨。 卓创资讯 监测全国生猪平均交易体重为",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "价格周报｜本周猪价先跌后涨 逼近10元/公斤"
-    },
-    {
-     "title": "神马股份换帅仅四天收罚单！因虚增利润逾9400万元，公司及新任董事长等拟被罚810万元",
-     "link": "https://finance.eastmoney.com/news/11219,202612263965100959.html",
-     "pubDate": "Sat, 26 Dec 2026 14:31:42 +0800",
-     "summary": "神马股份 （600810.SH）12月25日晚公告，公司于近日收到中国证监会河南监管局下发的《行政处罚事先告知书》，因2025年半年度报告 虚增利润合计逾9400万元 ，公司及三名时任核心高管被警告， 拟被罚款合计810万元 。 《行政处罚事先告知书》披露，经查明， 神马股份 部分在建工程项目未及时结转至固定资产，少列支固定资产折旧、无形资产摊销、财务费用及管理费用，导致2025年半年度虚增利润9037.85万元 ，不符合《企业会计准则第4 号—固定资产》(财会[2006]3 号)第九条和第十四条、《企业会计准则第17号—借款费用》(财会[2006]3 号)第十三条的规定。 公司对参股公司投资",
-     "source": "东方财富股票",
-     "zh": "神马股份换帅仅四天收罚单！因虚增利润逾9400万元，公司及新任董事长等拟被罚810万元"
     },
     {
      "title": "2027年多模态AI十大预测：视频生成降本后，产业价值向何处转移？",
@@ -2242,12 +2202,52 @@ window.INDUSTRY_DATA = {
      "zh": "14岁少年和他的“半个脑子”｜我和我的AI搭子"
     },
     {
+     "title": "硬科技投行的能力拼图：并购、再融资与IPO三线较量",
+     "link": "https://finance.eastmoney.com/news/1344,202612263965075242.html",
+     "pubDate": "Sat, 26 Dec 2026 14:03:10 +0800",
+     "summary": "2026年，硬科技成为并购重组与股权融资的共同主线。并购端，逻辑从“买规模”转向“买技术、补链条”；再融资端，审核提速、竞价定增主导，资金向新质生产力集中；IPO端，两创板募资占比升至六成，单项目体量明显抬升。 中信证券 、 国泰海通 分别在再融资端和IPO端各自领跑，华泰联合在并购端居首。而三条线合起来，更能看清券商在硬科技赛道上的真实位置。 硬科技并购升温 2026年的并购重组市场，硬科技是核心主线。“并购六条”与“科创板八条”落地后，审核效率提升、支付工具多元、估值包容性增强，并购逻辑从“买规模、扩产能”转向“买技术、补链条”。 据Wind统计，按经监管审核通过口径，截至12月23日，2",
+     "source": "东方财富资讯",
+     "zh": "硬科技投行的能力拼图：并购、再融资与IPO三线较量"
+    },
+    {
      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
      "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
      "pubDate": "Sat, 26 Dec 2026 06:00:01 GMT",
      "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
      "source": "CNBC",
      "zh": "人工智能对迈阿密中央银行和瑞银集团发起攻击？一家银行对 2027 年的 10 个疯狂预测"
+    },
+    {
+     "title": "伊朗：若美国再攻击伊朗 或将数年告别每天2500万桶的石油供应",
+     "link": "https://finance.eastmoney.com/news/1344,202612263965045622.html",
+     "pubDate": "Sat, 26 Dec 2026 13:58:49 +0800",
+     "summary": "据央视新闻，伊朗伊斯兰革命卫队发言人侯赛因·莫赫比25日表示，如果美国针对伊朗发动任何攻击，该地区的石油和 天然气 出口将中断数年。 伊朗伊斯兰革命卫队发言人侯赛因·莫赫比说，如果（美军）这种（袭击）行动真的发生，那么至少在未来几年内，你们恐怕就得彻底告别每天2500万桶的石油供应了。 莫赫比表示，美方应谨慎对待当前局势，以免造成损失。他还警告称，美国的 人工智能 数据中心 也将成为伊朗的打击目标。 22日，美国总统特朗普在会见到访的以色列新任总理埃森科特后对媒体说，目前没有立即针对伊朗采取新军事行动的计划。 目前，海湾地区石油出口量正在逐渐恢复。据 高盛 集团估计，今年11月海湾原油出口量已",
+     "source": "东方财富资讯",
+     "zh": "伊朗：若美国再攻击伊朗 或将数年告别每天2500万桶的石油供应"
+    },
+    {
+     "title": "娃哈哈发布下沙基地复工复产通知：全体员工须于周一到岗上班 逾期未返岗的 按旷工处理",
+     "link": "https://finance.eastmoney.com/news/1344,202612263965007663.html",
+     "pubDate": "Sat, 26 Dec 2026 13:53:17 +0800",
+     "summary": "据21世纪经济报道，12月26日，21记者获悉， 娃哈哈集团下发通知，娃哈哈下沙基地将于12月28日复工复产，通知要求下沙基地的全体员工须于2026年12月28日（星期一）到岗上班，逾期未返岗的，自2026年12月28日起按旷工处理。 不过，21记者了解到，该决定遭到不少员工的质疑和反对，其要求先就薪资问题提供解决方案。 11月13日以来，娃哈哈下沙生产基地停产已逾一个月，基地内有4家生产主体，包括杭州娃哈哈饮料有限公司、杭州娃哈哈非常可乐有限公司、杭州娃哈哈宏振包装有限公司、杭州娃哈哈百立食品有限公司。 （文章来源：每日经济新闻）",
+     "source": "东方财富资讯",
+     "zh": "娃哈哈发布下沙基地复工复产通知：全体员工须于周一到岗上班 逾期未返岗的 按旷工处理"
+    },
+    {
+     "title": "黄金年内暴跌16%！华尔街齐声唱多：明年将迎新一轮飙升",
+     "link": "https://finance.eastmoney.com/news/1344,202612263964982766.html",
+     "pubDate": "Sat, 26 Dec 2026 13:50:55 +0800",
+     "summary": "2026年国际金价遭遇罕见暴跌。据行情数据， 今年迄今为止，金价已下跌约16%。如果这一跌势持续到年底，这将是自2013年以来最大的年度跌幅 。 今年1月底，现货 黄金 曾一度逼近5600美元的 历史新高 。从这一峰值到最新的3636.99美元，金价已回落约35%。 这一行情走势与市场直觉相悖。今年以来，地缘政治冲突持续发酵，中东局势紧张推高能源价格，全球通胀居高不下。按照传统逻辑， 黄金 作为避险和对冲通胀的资产，理应获得支撑。然而，金价却大幅下跌，其核心原因在于高利率环境下持有 黄金 的机会成本过高。 美联储今年已加息两次。 银行 存款和美国国债能够持续提供稳定的利息收入，而黄金本身不产生",
+     "source": "东方财富资讯",
+     "zh": "黄金年内暴跌16%！华尔街齐声唱多：明年将迎新一轮飙升"
+    },
+    {
+     "title": "2026年我国人形机器人出货量占全球九成以上",
+     "link": "https://finance.eastmoney.com/news/1350,202612263964949432.html",
+     "pubDate": "Sat, 26 Dec 2026 13:47:05 +0800",
+     "summary": "记者从中国 电子 信息产业发展研究院了解到，2026年我国人形 机器人 产量再创新高，出货量占到全球九成以上。 中国 电子 信息产业发展研究院发布的《2027年我国具身智能产业发展形势展望》报告显示，我国具身智能产业规模迈上新台阶。2026年上半年，我国人形 机器人 整机产品已突破了400款，产量超过4万台，预计全年产量将突破10万台。 伺服电机、精密 减速器 、 传感器 等具身智能关键零部件加速国产化。产品出口方面，今年前9个月，智能仿生 机器人 出口近1.7万台，价值14.17亿元。 专家指出，2027年随着整机批量生产落地，规模效应将推动 机器人 成本进一步下降。 赛迪研究院科技与标准研",
+     "source": "东方财富资讯",
+     "zh": "2026年我国人形机器人出货量占全球九成以上"
     },
     {
      "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
@@ -2263,7 +2263,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 26 Dec 2026 05:00:20 GMT",
      "summary": "Beijing has stepped up enforcement in 2026 to boost central government revenues",
      "source": "Financial Times",
-     "zh": "打击富人之后，中国的税收有望创下3000亿美元的纪录"
+     "zh": "打击富人后，中国税收有望创下3000亿美元纪录"
     },
     {
      "title": "Stop checking your phone and embrace Twixtmas",
@@ -2455,7 +2455,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
      "summary": "After more than a decade of delays, the $10 billion James Webb Space Telescope finally launched on Christmas Day 2021. Five years on, anxiety has given way to awe.",
      "source": "Live Science",
-     "zh": "自 5 年前圣诞节发射以来，詹姆斯·韦伯望远镜教会了我们 7 件事"
+     "zh": "詹姆斯·韦伯望远镜自 5 年前圣诞节发射以来教给我们的 7 件事"
     },
     {
      "title": "China completes first piloted test of all-electric passenger plane",
@@ -2639,7 +2639,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 16:25:56 +0000",
      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
      "source": "Quanta Magazine",
-     "zh": "旗舰假设的反驳让计算机科学家感到震惊"
+     "zh": "旗舰假说的反驳让计算机科学家感到震惊"
     },
     {
      "title": "Following health tips can take up to 22 hours daily. Who has that?",

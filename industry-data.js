@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/27 06:46:40",
+ "generated_at": "2026/12/27 06:51:52",
  "recent_days": 7,
  "industries": [
   {
@@ -1677,7 +1677,7 @@ window.INDUSTRY_DATA = {
      "title": "Reflections on Gandhi (1949)",
      "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
      "pubDate": "Sat, 26 Dec 2026 21:38:21 +0000",
-     "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 8 # Comments: 0",
+     "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 11 # Comments: 0",
      "source": "Hacker News",
      "zh": "Reflections on Gandhi (1949)"
     },
@@ -1685,7 +1685,7 @@ window.INDUSTRY_DATA = {
      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
      "pubDate": "Sat, 26 Dec 2026 21:18:28 +0000",
-     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 44 # Comments: 13",
+     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 60 # Comments: 13",
      "source": "Hacker News",
      "zh": "Just 56 neurons drive buffer overflow detection in Qwen3-32B"
     },
@@ -1693,7 +1693,7 @@ window.INDUSTRY_DATA = {
      "title": "Embrace the suck",
      "link": "https://arslan.io/2026/12/25/embrace-the-suck/",
      "pubDate": "Sat, 26 Dec 2026 21:16:53 +0000",
-     "summary": "Article URL: https://arslan.io/2026/12/25/embrace-the-suck/ Comments URL: https://news.ycombinator.com/item?id=51066780 Points: 22 # Comments: 15",
+     "summary": "Article URL: https://arslan.io/2026/12/25/embrace-the-suck/ Comments URL: https://news.ycombinator.com/item?id=51066780 Points: 35 # Comments: 19",
      "source": "Hacker News",
      "zh": "Embrace the suck"
     },
@@ -1701,7 +1701,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
      "link": "https://github.com/RavenscarAI/WholeChip",
      "pubDate": "Sat, 26 Dec 2026 21:03:07 +0000",
-     "summary": "Article URL: https://github.com/RavenscarAI/WholeChip Comments URL: https://news.ycombinator.com/item?id=51066633 Points: 6 # Comments: 1",
+     "summary": "Article URL: https://github.com/RavenscarAI/WholeChip Comments URL: https://news.ycombinator.com/item?id=51066633 Points: 7 # Comments: 1",
      "source": "Hacker News",
      "zh": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes"
     },
@@ -1717,7 +1717,7 @@ window.INDUSTRY_DATA = {
      "title": "UK Pirate Radio – Archive of British pirate radio stations",
      "link": "https://ukpirateradio.co.uk/",
      "pubDate": "Sat, 26 Dec 2026 20:44:20 +0000",
-     "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 70 # Comments: 13",
+     "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 85 # Comments: 16",
      "source": "Hacker News",
      "zh": "UK Pirate Radio – Archive of British pirate radio stations"
     },
@@ -1725,7 +1725,7 @@ window.INDUSTRY_DATA = {
      "title": "C/C++: Faster Than Light Compiler",
      "link": "https://rysana.com/ftlc",
      "pubDate": "Sat, 26 Dec 2026 20:23:20 +0000",
-     "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 46 # Comments: 32",
+     "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 53 # Comments: 36",
      "source": "Hacker News",
      "zh": "C/C++: Faster Than Light Compiler"
     },
@@ -2298,14 +2298,6 @@ window.INDUSTRY_DATA = {
      "zh": "Bayer faces appeals challenging $7.25B Roundup settlement"
     },
     {
-     "title": "焚书销毁、双标操作，Anthropic遭遇多方抵制潮！学者批驳：“科技铁幕”，应制定国际规范，促进AI良性合作｜宅男财经",
-     "link": "http://www.eeo.com.cn/2026/1227/1141750.shtml",
-     "pubDate": "Sun, 27 Dec 2026 00:26:10 +0800",
-     "summary": "【宅男财经｜专家面对面】日前，美国AI科技企业因调整Claude模型能力、限制外部研究人员利用其模型开展部分大语言模型研发工作引发争议。Anthropic破坏性扫描书籍以及在AI模型使用上的“双标”举动，引发了全球科技界和广大网民的反感。近日，多家中国公司宣布采取多种行动，抵制Anthropic使用本公司的劳动成果。 厦门大学经济学系副教授丁长发表示，Anthropic自称为公益属性的AI企业，但其购入亚洲多国二手纸质书籍，甚...",
-     "source": "经济观察网",
-     "zh": "焚书销毁、双标操作，Anthropic遭遇多方抵制潮！学者批驳：“科技铁幕”，应制定国际规范，促进AI良性合作｜宅男财经"
-    },
-    {
      "title": "Rogers says customer data exposed in cyberattack: Canadian Press",
      "link": "https://seekingalpha.com/news/4686746-rogers-says-customer-data-exposed-cyberattack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 26 Dec 2026 10:45:41 -0500",
@@ -2408,6 +2400,14 @@ window.INDUSTRY_DATA = {
      "summary": "12月25日，位于湖南郴州永兴县的“天下银楼”及景区相关资产在阿里资产平台第三次拍卖中以 2095.21万元底价成交 ，较二拍挂牌价下调约524万元，相当于整体评估价3273.76万元的约64%，折价约1178.55万元。 六折底价成交 这宗由湖南鑫达银业股份有限公司破产清算引出的文旅资产包，在经历两次流拍、 白银 价格较年初高位显著回落后，最终以“1人报名、1次出价”的方式完成处置。 本次成交价对应整体评估价约为0.64倍。资产包内含永兴县便江街道永兴大道256号一宗工业用地（约21860平方米，剩余使用年限约28.96年）、地上仿古建筑群、苗木、银楼 白银 、银楼佛像及雕塑，二拍时新增的1",
      "source": "东方财富资讯",
      "zh": "“天下银楼” 2095万卖了！五万两白银打造 六折底价成交"
+    },
+    {
+     "title": "茅台公布渠道新政，非标产品代售佣金最高档升至8%",
+     "link": "https://wallstreetcn.com/articles/3788976",
+     "pubDate": "Sat, 26 Dec 2026 18:50:00 +0800",
+     "summary": "贵州茅台正在完善非标产品代售模式的渠道激励机制。 12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开。会上披露的代售方案显示，2027年茅台将实行超额累进佣金制度，基础销售额仍按5%计提佣金，“激励包”则分别按照6.5%、8%两档计提佣金。 代售产品范围也有所调整，包括陈年贵州茅台酒（15、30、50）、精品茅台酒及羊年生肖酒经典款。其中，陈年茅台30年、50年并未出现在今年3月公布的代售产品名单中。 此前，茅台已在12月中旬召开的六省区渠道商座谈会上明确，2027年将进一步优化代售激励机制，引入“赛马”机制，并配套实行超额累进佣金制度。 今年3月，茅台开始推动精品、生肖、陈年等多款非标",
+     "source": "华尔街见闻",
+     "zh": "茅台公布渠道新政，非标产品代售佣金最高档升至8%"
     }
    ]
   },

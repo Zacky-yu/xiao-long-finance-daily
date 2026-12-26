@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/26 16:51:50",
+ "generated_at": "2026/12/26 17:11:47",
  "recent_days": 7,
  "industries": [
   {
@@ -1674,12 +1674,68 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "2026 年日本网络攻击受害事件达 1285 起，同比翻倍",
+     "link": "https://www.ithome.com/1/047/926.htm",
+     "pubDate": "Sat, 26 Dec 2026 09:00:24 GMT",
+     "summary": "IT之家 12 月 26 日消息，据共同社报道，信息安全公司趋势科技（Trend Micro）表示，截至 15 日，日本国内企业和地方政府公布的 2026 年网络攻击受害事件为 1285 起 ，达到上年的两倍以上（2024 年 645 起，2025 年 594 起）。 该公司负责人分析称：“滥用人工智能（AI）的现象已十分广泛，导致攻击速度加快且数量急剧增加。”到年底这一数字可能会进一步上升。 从 2026 年的月份数据来看，10 月以 269 起居首，11 月紧随其后为 257 起。自 2024 年开始统计以来， 截至今年 9 月，单月数量从未超过 100 起 。统计数据再次印证了今年下半年",
+     "source": "IT之家",
+     "zh": "2026 年日本网络攻击受害事件达 1285 起，同比翻倍"
+    },
+    {
+     "title": "华为 Pura X View 阔直板推送鸿蒙 HarmonyOS 7.0.0.136 SP8 版本：新增轮班制闹钟、智感畅行模式等",
+     "link": "https://www.ithome.com/1/047/925.htm",
+     "pubDate": "Sat, 26 Dec 2026 08:57:03 GMT",
+     "summary": "IT之家 12 月 26 日消息，华为 Pura X View 阔直板等机型推送鸿蒙 HarmonyOS 7.0.0.136 SP8 版本，本次更新时钟支持轮班制闹钟，可根据班次设置闹钟，同时新增智感畅行模式。 IT之家整理如下： 时钟 新增轮班制闹钟，支持根据不同班次情况自定义闹钟，起床闹钟设置更便捷 音频 优化音效体验，调整为尊享模式、舒享模式、静享模式三档音质，不同场景为您提供不同音效体验 (设置> 声音和振动 > 音质) 情景模式 新增智感畅行模式，支持智能路况提醒、通话自动免提、智能延迟熄屏等功能，还能设置触发条件自动生效该模式，让出行工作更智能 (设置> 情景模式 > 智感畅行) ",
+     "source": "IT之家",
+     "zh": "华为 Pura X View 阔直板推送鸿蒙 HarmonyOS 7.0.0.136 SP8 版本：新增轮班制闹钟、智感畅行模式等"
+    },
+    {
+     "title": "331票零反对：美国对华技术管制，从白宫搬进国会",
+     "link": "https://www.huxiu.com/article/4917235.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 16:54:56 +0800",
+     "summary": "本文来自微信公众号： Internet Law Review ，作者：张颖 2026年12月21日，美国国会一致通过了2026年《出口管制现代化法案》（S.6088，以下简称ECMA）。这是美国第119届国会最后几项议程之一，也是近年来美国国会在技术出口管制管理方面最具影响力的举措之一。如果能够全面实施，那么将从市场准入、先进计算和半导体制造能力等方面极大地影响到中国科技行业。 上周，由于《国防授权法案》的谈判破裂，参议院选择将《人工智能监管法案》、《硬件技术控制多边协调法案》（MATCH法案）和《芯片安全法案》、《阻止2026年大规模对抗性蒸馏努力法案》，以及部分《远程访问安全法》（RASA",
+     "source": "虎嗅",
+     "zh": "331票零反对：美国对华技术管制，从白宫搬进国会"
+    },
+    {
+     "title": "如何来畅通“内循环”的堵点",
+     "link": "https://www.huxiu.com/article/4917236.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 16:53:44 +0800",
+     "summary": "本文来自微信公众号： 沧海一土狗 ，作者：沧海一土狗 完全竞争市场和垄断竞争市场 一般来说，微观经济学教材总有一种市场原教旨主义的倾向，他们会以很大的篇幅去鼓吹完全竞争。然而，这些老学究对过分竞争的弊端却是提示不足，非要等这帮学生去现实世界碰的头破血流。 如上图所示，对于任意一种要素x，在完全竞争的条件下，其供给曲线为一条横线，即S1。给定需求曲线D，我们会获得一个市场价格P*和一个供给量Q*，整个x市场的市值为Vx=P*×Q*（ps：即橙色区域）。 更进一步，我们会发现，在这种情况下，消费者享受了巨大的消费者剩余，记为Ux（ps：即浅蓝色区域）。 在福利经济学领域，经济学家把Vx和Ux统称为",
+     "source": "虎嗅",
+     "zh": "如何来畅通“内循环”的堵点"
+    },
+    {
+     "title": "消息称某厂 2nm 旗舰阔直板工程机搭载 6.39 英寸 OLED 屏，预计为荣耀旗下",
+     "link": "https://www.ithome.com/1/047/923.htm",
+     "pubDate": "Sat, 26 Dec 2026 08:48:13 GMT",
+     "summary": "IT之家 12 月 26 日消息，据博主 @数码闲聊站 今日爆料，某厂阔直板工程机的屏幕是 6.39 英寸京东方 OLED 屏，搭载 2nm 旗舰芯片。结合博主表情符号暗示及评论区讨论，该机预计归属荣耀旗下。 此前爆料显示，某厂阔直板旗舰工程机正在测试 2nm 骁龙 8E6 系列旗舰芯片，屏幕尺寸 6.39 英寸，电池容量“保 8 争 9K”； 芯片方面，爆料显示工程机倾向于采用 SM8950 方案，即第六代骁龙 8 至尊版（骁龙 8 Elite Gen 6），为台积电 2nm 工艺。 屏幕与形态上，该机采用 6.39 英寸阔直板直屏，比例约为 16:9.5；有网友询问新机是否与华为阔直板尺寸",
+     "source": "IT之家",
+     "zh": "消息称某厂 2nm 旗舰阔直板工程机搭载 6.39 英寸 OLED 屏，预计为荣耀旗下"
+    },
+    {
      "title": "日本短剧投放CPA涨到1.8万日元，付费习惯撑得住吗？",
      "link": "https://www.baijing.cn/question/639691",
      "pubDate": "Sat, 26 Dec 2026 08:45:59 +0000",
      "summary": "日本短剧投放CPA从去年底的6000日元涨到现在的1.8万日元，团队12人，月投放预算约3000万日元，主要在TikTok、Meta和YouTube跑信息流，付费转化率只有0.9%，首充点集中在第3-5集，单集解锁和整季打包都试过，ARPU约3200日元。已经砍掉低效素材、把投放重心转到40岁以上女性向剧集，但CPA降不下来。想判断这个市场到底是素材问题，还是日本用户付费习惯本身撑不起这个获客成本？",
      "source": "白鲸出海",
      "zh": "日本短剧投放CPA涨到1.8万日元，付费习惯撑得住吗？"
+    },
+    {
+     "title": "华为云：通过国家首批智算云服务安全评估试点",
+     "link": "https://www.ithome.com/1/047/922.htm",
+     "pubDate": "Sat, 26 Dec 2026 08:45:43 GMT",
+     "summary": "IT之家 12 月 26 日消息，华为云今日宣布，近日，由国家网信办牵头、四部委联合组织的智算云安全评估总结会召开， 华为云试点顺利通过首批智算云服务安全评估 。 IT之家获悉，本次评估由国家网信办正式委托中国电子技术标准化研究院承担检查工作，围绕智算云服务及交付平台，开展多轮深度现场测试。 据官方介绍，华为云纵深防御体系横向聚焦三大核心防护： 大模型安全 ：现网监测显示，华为云大模型防火墙正常业务请求扰动水平低于 0.01%（误报率）；支持在原生 WAF、模型网关、MaaS 服务等位置开启；支持多种主流语言的提示词注入攻击、敏感信息泄露等检测；面对多轮诱导、间接注入等复杂攻击，支持 256K",
+     "source": "IT之家",
+     "zh": "华为云：通过国家首批智算云服务安全评估试点"
+    },
+    {
+     "title": "22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可",
+     "link": "https://www.ithome.com/1/047/920.htm",
+     "pubDate": "Sat, 26 Dec 2026 08:38:22 GMT",
+     "summary": "IT之家 12 月 26 日消息，金融科技公司 Fintool 创始人尼古拉斯 · 布斯塔曼特（Nicolas Bustamante）根据马斯克此前披露的训练规模和时间，估算了 SpaceXAI 训练新一代 3.6 万亿参数 Grok 模型所需的算力成本。马斯克则回应称“Bullseye”（正中靶心）。 按照他的估算，以 SpaceX 使用 22 万块英伟达 GB300 连续运行 20 天计算，单次训练的自有硬件成本约为 2.44 亿美元 （IT之家注：现汇率约合 16.32 亿元人民币） ；而如果按照云服务商公开报价计算，同等算力的租赁费用可能高达 19 亿美元 （现汇率约合 127.08 ",
+     "source": "IT之家",
+     "zh": "22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可"
     },
     {
      "title": "沉迷AI的老板们，生意更好做了吗？",
@@ -1722,22 +1778,6 @@ window.INDUSTRY_DATA = {
      "zh": "我国锂电池储能柜首次实现铁路运输，从重庆发往厦门再海运至中东"
     },
     {
-     "title": "华南地区最长公路隧道在海南建成通车，双洞合计 16542 米",
-     "link": "https://www.ithome.com/1/047/907.htm",
-     "pubDate": "Sat, 26 Dec 2026 08:14:38 GMT",
-     "summary": "IT之家 12 月 26 日消息，据央视新闻报道，今天（26 日），海南琼中什运至白沙高速公路鹦哥岭隧道及连接线工程建成通车。鹦哥岭隧道左线长 8282 米、右线长 8260 米，双洞合计 16542 米，是目前华南地区已建成通车的最长公路隧道。 IT之家从报道获悉，什运至白沙高速公路鹦哥岭隧道及连接线工程全长 18.65 公里，采用双向四车道标准建设，设计时速 80 公里，概算总投资 32.99 亿元。按设计时速测算， 车辆穿行鹦哥岭隧道约需 6 分半钟 。工程衔接 G9811 中线高速公路、G361 国道和儋白高速，是海南落实“全省一盘棋、全岛同城化”部署的重点交通项目。 项目建成通车后，",
-     "source": "IT之家",
-     "zh": "华南地区最长公路隧道在海南建成通车，双洞合计 16542 米"
-    },
-    {
-     "title": "2026 年科技圈荒诞事件盘点：Anthropic 与五角大楼冲突、OpenAI 智能体越狱、英伟达黄仁勋婚外情风波",
-     "link": "https://www.ithome.com/1/047/905.htm",
-     "pubDate": "Sat, 26 Dec 2026 08:09:49 GMT",
-     "summary": "IT之家 12 月 26 日消息，科技媒体 TechCrunch 昨日发文，盘点了 2026 年科技行业的一系列离奇事件。与去年相比，今年的种种怪象显得更加复杂，也更令人不安。 去年，AI 能力不断提升，科技巨头与白宫的关系日益紧密，同时也出现了马斯克打造 AI 二次元女友、抗衰老富豪布莱恩 · 约翰逊（Bryan Johnson）直播服用致幻蘑菇、OpenAI CEO 萨姆 · 奥尔特曼（Sam Altman）因橄榄油用法受到调侃等事件。 今年类似趋势仍在延续，AI 开始解决数学难题，SpaceX 与 xAI 业务在合并后启用 SpaceXAI 名称，随后又因美国总统特朗普有关“超级智能”称",
-     "source": "IT之家",
-     "zh": "2026 年科技圈荒诞事件盘点：Anthropic 与五角大楼冲突、OpenAI 智能体越狱、英伟达黄仁勋婚外情风波"
-    },
-    {
      "title": "澳新市场 AI 客服多语言上线后，CPA 反而涨了 38%，该砍投放还是改部署？",
      "link": "https://www.baijing.cn/question/639688",
      "pubDate": "Sat, 26 Dec 2026 08:08:33 +0000",
@@ -1746,36 +1786,12 @@ window.INDUSTRY_DATA = {
      "zh": "澳新市场 AI 客服多语言上线后，CPA 反而涨了 38%，该砍投放还是改部署？"
     },
     {
-     "title": "华为何刚回顾余承东当年临时宣布只做鸿蒙，未提前与团队商量",
-     "link": "https://www.ithome.com/1/047/904.htm",
-     "pubDate": "Sat, 26 Dec 2026 08:05:16 GMT",
-     "summary": "IT之家 12 月 26 日消息，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中回顾了华为当年下定决心全面转向原生鸿蒙的经过。 据其透露，余承东在发布会上临时宣布华为未来新机只做鸿蒙、采用单框架路线，事先并未和团队商量。该决定公布后，余承东事后解释了两点考虑： 一是不给自己留退路，二是给开发者信心 。 何刚提到，不给自己留退路是指如果鸿蒙不成功， 那华为终端基本上就走不下去了 。给开发者信心就是要让开发者相信，华为未来的每一台发货，每一台消费者买的华为手机，未来都是原生鸿蒙系统。所以通过这种方式，让开发者更有信心的支持应用开发。 据IT之家 12 月 2 日报道，在华为鸿蒙生态",
-     "source": "IT之家",
-     "zh": "华为何刚回顾余承东当年临时宣布只做鸿蒙，未提前与团队商量"
-    },
-    {
-     "title": "全球存储芯片价格今年暴涨 300%，高盛预估 2028 年将迎来拐点",
-     "link": "https://www.ithome.com/1/047/903.htm",
-     "pubDate": "Sat, 26 Dec 2026 08:04:21 GMT",
-     "summary": "IT之家 12 月 26 日消息，@央视网 今天（12 月 26 日）发布微博，援引美国投行高盛 12 月 22 日报告， 称在人工智能（AI）数据中心需求爆发的推动下，今年全球存储芯片价格涨幅约为 300%。 IT之家查询公开资料，该报告作者是首席美国经济学家大卫 · 梅里克（David Mericle）团队，主要面向高盛客户发布，暂未找到公开的免费全文。 报告称涨价潮正在向消费电子终端传导。受存储成本飙升影响，预计到 2027 年底，电脑和智能手机价格仍将分别上涨 10% 和 5%。 报告称，存储价格是 AI 推高美国通胀这一问题中最重要的变量，目前 AI 相关价格压力对美国核心 PCE ",
-     "source": "IT之家",
-     "zh": "全球存储芯片价格今年暴涨 300%，高盛预估 2028 年将迎来拐点"
-    },
-    {
      "title": "这病态的社会让我病了",
      "link": "https://www.huxiu.com/article/4917042.html?f=rss",
      "pubDate": "Sat, 26 Dec 2026 16:00:00 +0800",
      "summary": "本文来自微信公众号： 佩妮Penny的世界 ，作者：佩妮小阿姨，头图来自：AI生成 大家好，我是佩妮。想和大家说明一下，我把之前关于&ldquo;本质哥&rdquo; （后面称张林） 的两篇文章下架了。现在号内应该已经没有了，没有任何非自愿，是我主动的行为。 今天上午，张林的家属找到我，说明他已经去医院治疗了，也为打扰到大家感到很抱歉。 他的家人知道这个事情，是因为张林本人主动把文章转发到了家庭群里。他的家人对此也很不理解，于是就赶紧让父母停下手头的工作，去上海强行带他入院治疗。 根据医生初步诊断，属于躁狂发作，目前住院治疗中 。(信息披露已征得家属同意) 看到这个结果，我真的很遗憾，也为自己",
      "source": "虎嗅",
      "zh": "这病态的社会让我病了"
-    },
-    {
-     "title": "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮",
-     "link": "https://www.ithome.com/1/047/902.htm",
-     "pubDate": "Sat, 26 Dec 2026 07:59:12 GMT",
-     "summary": "IT之家 12 月 26 日消息，新紫光集团今日宣布，12 月 23 日，旗下智遨通自主研发的 全球首款 3D 近存大算力 GPGPU 芯片“天胜一号” 在天津成功点亮，测试科目全部通过，达到预期目标。 据介绍，“天胜一号”基于自主提出的“紫弦”三维近存计算 GPGPU 芯片架构设计，具备超大数据访存带宽、大容量、高计算效率等特点， 可采用相对落后的制造工艺，且不依赖 HBM3/HBM4 ，实现等效高性能。 业内首创四类异质芯粒的 3.5D 集成架构 。“天胜一号”将计算、存储控制、存储和高速互联四类芯粒集于一体：计算逻辑与存储控制逻辑通过高密度垂直互连协同工作，多个堆叠单元还可横向互联，按需",
-     "source": "IT之家",
-     "zh": "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮"
     },
     {
      "title": "GPSR 标签不合规，德国站广告 CPA 涨了 40% 怎么处理？",
@@ -1818,26 +1834,10 @@ window.INDUSTRY_DATA = {
      "zh": "A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US (Wall Street Journal)"
     },
     {
-     "title": "最火网红要IPO了",
-     "link": "https://www.huxiu.com/article/4917226.html?f=rss",
-     "pubDate": "Sat, 26 Dec 2026 15:29:13 +0800",
-     "summary": "本文来自微信公众号： 投资界 ，作者：陈佳 占据抖音半壁江山。 报道/投资界PEdaily “网红千千万，无忧占一半。” 如今这家网红工厂要IPO了。业内消息流出，无忧传媒近日完成数亿元Pre-IPO轮融资，公司计划向港交所递表。随后，公司工商变更新增了三家国资机构。 这家网红帝国的起点，是一位湖南80后，雷彬艺。 你或许对这个名字陌生，但一定刷到过他旗下的网红。从凭借一句“好嗨哟”红遍大江南北的毛毛姐，到拎着钥匙四处收租的广东夫妇，再到曾带着千万网友居家跳操的刘畊宏，背后都有无忧传媒的身影。 十年前，雷彬艺拉着几个素未谋面的网友起家，浮沉多年终于踩上抖音的风口。如今，他麾下聚集了超过10万名",
-     "source": "虎嗅",
-     "zh": "最火网红要IPO了"
-    },
-    {
-     "title": "RISC-V的2026年，从电源芯片到数据中心",
-     "link": "https://www.huxiu.com/article/4917223.html?f=rss",
-     "pubDate": "Sat, 26 Dec 2026 15:14:41 +0800",
-     "summary": "本文来自微信公众号： 冯伟冯大白 ，作者：冯大白 2026年，RISC-V在芯片行业里赢得的一些重要生意，出货量上看不出来。一家设备厂照旧向原来的供应商买无线芯片，订单数量不变。上一代芯片里，RISC-V小核可能只管定时读取传感器数据。到了下一代，RISC-V就有机会当上主处理器。反过来，哪怕数据中心里的服务器台台都装上一颗RISC-V芯片，英特尔也未必少卖一颗中央处理器。 RISC-V是一套开放的指令集，规定了软件可以向处理器下达哪些指令。中国公司已经用它开发出小到在电源里调节电压、大到能运行服务器操作系统的各种芯片。芯片公司可以照着这套规范自己设计处理器，也可以花钱买一套现成的设计。设备厂",
-     "source": "虎嗅",
-     "zh": "RISC-V的2026年，从电源芯片到数据中心"
-    },
-    {
      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
      "link": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
      "pubDate": "Sat, 26 Dec 2026 07:02:46 +0000",
-     "summary": "Article URL: https://hardenedvault.com/articles/sonicboom-v0-2-0 Comments URL: https://news.ycombinator.com/item?id=51058253 Points: 27 # Comments: 0",
+     "summary": "Article URL: https://hardenedvault.com/articles/sonicboom-v0-2-0 Comments URL: https://news.ycombinator.com/item?id=51058253 Points: 29 # Comments: 0",
      "source": "Hacker News",
      "zh": "SonicBoom-v0.2.0, Vulkan and compacted SBoM"
     },
@@ -1853,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "Happy Eyeballs v3 in Firefox",
      "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
      "pubDate": "Sat, 26 Dec 2026 06:49:32 +0000",
-     "summary": "Article URL: https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00 Comments URL: https://news.ycombinator.com/item?id=51058181 Points: 7 # Comments: 2",
+     "summary": "Article URL: https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00 Comments URL: https://news.ycombinator.com/item?id=51058181 Points: 16 # Comments: 5",
      "source": "Hacker News",
      "zh": "Happy Eyeballs v3 in Firefox"
     },
@@ -1869,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Bookworm is a 3D PDF reader",
      "link": "https://github.com/resarytrew/bookworm",
      "pubDate": "Sat, 26 Dec 2026 06:32:15 +0000",
-     "summary": "Article URL: https://github.com/resarytrew/bookworm Comments URL: https://news.ycombinator.com/item?id=51058093 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://github.com/resarytrew/bookworm Comments URL: https://news.ycombinator.com/item?id=51058093 Points: 11 # Comments: 0",
      "source": "Hacker News",
      "zh": "Bookworm is a 3D PDF reader"
     },
@@ -1893,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
      "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
      "pubDate": "Sat, 26 Dec 2026 06:21:09 +0000",
-     "summary": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 7 # Comments: 0",
+     "summary": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 17 # Comments: 3",
      "source": "Hacker News",
      "zh": "Abandonment of safe medical advice by LLMs under patient resistance"
     },
@@ -2170,52 +2170,60 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "广东明确：支持有条件的地方推广中小学春秋假",
-     "link": "https://finance.eastmoney.com/news/1350,202612263965112539.html",
-     "pubDate": "Sat, 26 Dec 2026 16:41:09 +0800",
-     "summary": "在广东省人民政府新闻办公室举行的新闻发布会上，广东省委 教育 工委书记，省 教育 厅党组书记、厅长林如鹏介绍，“十五五”期间，广东支持有条件的地方推广中小学春秋假。梳理全省情况可以看到，目前广东已经有多地明确中小学春秋假安排，主要有佛山、清远、云浮等地市、珠海、湛江、东莞等地也在推进或鼓励试点。 （文章来源：财联社）",
+     "title": "屠光绍：当前居民财富结构呈现由不动产向金融市场转移的长期趋势",
+     "link": "https://fund.eastmoney.com/news/11383,202612263965113272.html",
+     "pubDate": "Sat, 26 Dec 2026 17:03:00 +0800",
+     "summary": "12月25日，上海市原常务副市长、上海交通大学上海高级金融学院原理事长屠光绍在“三亚财经论坛暨第六届三亚财富管理大会”上表示，经济体系“三转”，即 增长动能转换、经济发展转型和金融体系转轨 。增长动能转换是经济体系的系统性变迁，是包括资源要素、资产形态、产业体系、市场功能、投资趋势、消费结构、行业业态、企业模式、开放水平、基础设施等在内容、属性、特征等从传统到新质的变动趋势。 他同时提出， 增长动能转换是高质量发展的必然要求 。此轮数智化、AI等成为动能转换的主要动力。与此同时，增长动能转换伴随人口结构变动、经济周期叠加等因素，加大了经济和产业结构分化。“既要抓住增长动能转换的机遇，也要应对其",
      "source": "东方财富股票",
-     "zh": "广东明确：支持有条件的地方推广中小学春秋假"
+     "zh": "屠光绍：当前居民财富结构呈现由不动产向金融市场转移的长期趋势"
     },
     {
-     "title": "广西横钦高速通车 打造零碳货运廊道",
-     "link": "https://stock.eastmoney.com/news/11219,202612263965109656.html",
-     "pubDate": "Sat, 26 Dec 2026 16:39:16 +0800",
-     "summary": "12月26日，由 中国能建 葛洲坝集团投资建设的鹿寨至钦州港公路(横县至钦州港段)(简称“横钦高速”)正式通车。这条连接广西茉莉花产区和钦州港的向海通道，打造规模化、全链条 零碳货运廊道 ，与平陆运河在钦州港水陆呼应，构建起公路、水运联动的 综合 联运体系。 图为12月26日举行的横钦高速通车仪式现场。翟李强摄 横钦高速是《广西 高速公路 网规划(2018—2030年)》“纵5线”重要组成，也是西部陆海新通道骨干交通工程。线路起于南宁横州市云表镇，终点顺接滨海一级公路直达钦州港区， 全长166.024公里 ，双向四车道，设计时速120公里，总投资约205.88亿元人民币。 12月26日，横钦高",
+     "title": "四川泸州市泸县附近发生4.6级左右地震",
+     "link": "https://finance.eastmoney.com/news/11790,202612263965113378.html",
+     "pubDate": "Sat, 26 Dec 2026 17:02:00 +0800",
+     "summary": "中国地震台网自动测定：12月26日16时58分在四川泸州市泸县附近（北纬29.08度，东经105.45度）发生4.6级左右地震，最终结果以正式速报为准。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "广西横钦高速通车 打造零碳货运廊道"
+     "zh": "四川泸州市泸县附近发生4.6级左右地震"
     },
     {
-     "title": "“这是假消息” 印尼否认计划从土耳其购买S-400防空系统",
-     "link": "https://finance.eastmoney.com/news/1351,202612263965111215.html",
-     "pubDate": "Sat, 26 Dec 2026 16:38:58 +0800",
-     "summary": "路透社26日报道，印尼国防部在一份发给路透社的声明中表示： “关于有关土耳其向印尼转让S-400防空系统的报道，我们可以确认该信息不属实。” “迄今为止，印尼政府尚未与土耳其达成任何购买S-400导弹系统的协议或决定，也没有任何交付发生。” 印尼国防部表示。 美国总统特朗普上周表示，土耳其已同意“处理掉”S-400防空导弹系统，但他拒绝透露这些系统将被送往何处。两位知情人士透露，最终目的地是印度尼西亚，但没有提供更多细节。 土耳其总统埃尔多安表示，土耳其已与印度尼西亚和俄罗斯就其从莫斯科购买的S-400导弹防御系统举行了会谈。 土耳其购买S-400防空系统促使美国在2019年将这个北约盟国从F",
+     "title": "以色列防长要求调查内塔尼亚胡",
+     "link": "https://finance.eastmoney.com/news/11790,202612263965112925.html",
+     "pubDate": "Sat, 26 Dec 2026 16:56:52 +0800",
+     "summary": "据以色列媒体12月25日报道，以色列国防部长利伯曼当天呼吁调查前总理内塔尼亚胡在下台前一天下令以色列国防军打击伊朗一事。利伯曼称，内塔尼亚胡在新旧政府权力交接前夕，未经法律规定的批准程序，指示以军准备采取军事行动，企图造成以色列“不得不发动战争”的既成事实，此举“超越了他的权限”并违反以色列基本法相关规定。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "“这是假消息” 印尼否认计划从土耳其购买S-400防空系统"
+     "zh": "以色列防长要求调查内塔尼亚胡"
     },
     {
-     "title": "快观察 | 对峙、握手、羁押、\"硅幕\"：这个西方圣诞季，世界不消停",
-     "link": "https://finance.eastmoney.com/news/1438,202612263965112473.html",
-     "pubDate": "Sat, 26 Dec 2026 16:38:00 +0800",
-     "summary": "本周，西方进入传统圣诞季。在民众传递平安喜乐的祝福声中，世界不同角落的冲突与复杂的政治博弈仍在持续上演。强烈的反差，给节日氛围平添许多沉重。 先来看俄乌战场。 在美方推动下，俄乌完成了三轮节日停火安排中的第一轮，这也是乌克兰危机升级近五年来，俄乌 首次实现圣诞节停火 。 “灯光太美了，就像一颗颗大星星！”当扎波罗热时隔多年首次点亮大型圣诞树，一名6岁的男孩发出感叹。但也有人坦言“寂静反而让我们害怕”——空袭警报早已成为日常，骤然安静，反倒让他们无所适从。 此次停火本质上是对战场局势的临时管控，更多出于营造节日氛围、迎合美方诉求的需要，且保障措施十分脆弱。因此可以看到，停火期间，俄乌相互指责对方",
+     "title": "总投资约5亿元 两个重点项目在厦门成功拿地",
+     "link": "https://finance.eastmoney.com/news/1350,202612263965112830.html",
+     "pubDate": "Sat, 26 Dec 2026 16:56:05 +0800",
+     "summary": "据海西晨报消息，近日，海泛智能制造有限公司、镝尔智创（厦门）科技有限公司入驻厦门海洋高新技术产业园区，两家公司分别竞得临空经济片区海洋高新区2026XG03-G、2026XG06-G地块，合计用地56.1亩，总投资约5亿元。项目投用后，将进一步完善临空经济片区船用零部件及装备产业链，助力厦门加快打造海洋 高端装备 产业集群。 海泛智造项目总投资约3亿元，规划建设约70000平方米的智慧 港口 、 自动化设备 研发和生产基地，由厦门海泛 机械设备 有限公司全资子公司厦门海泛智能制造有限公司投资建设。 海泛机械专注于智慧 港口 自动化设备 及解决方案，自主研发生产 港口 搬运车、港口码垛车等核心设",
      "source": "东方财富股票",
-     "zh": "快观察 | 对峙、握手、羁押、\"硅幕\"：这个西方圣诞季，世界不消停"
+     "zh": "总投资约5亿元 两个重点项目在厦门成功拿地"
     },
     {
-     "title": "（年终特稿）中国汽车驶向“全球化2.0”",
-     "link": "https://finance.eastmoney.com/news/11219,202612263965110434.html",
-     "pubDate": "Sat, 26 Dec 2026 16:35:42 +0800",
-     "summary": "中新社北京12月26日电 (记者刘文文) 临近年末的广州南沙港， 汽车 滚装船陆续驶离泊位；万里之外的西班牙萨拉戈萨，一款中国品牌纯电SUV接连下线。两处场景交织，映照出2026年中国 汽车 全球化进程的新变化。 中国 汽车 工业协会数据显示，2026年1至11月，中国汽车出口 1030.3万辆 ，同比增长62.4%，突破千万大关。其中， 新能源 汽车出口 517.4万辆 ，占比过半。 出口规模跃升的同时，中国汽车出海的底层逻辑也在加快转变，产业链海外布局持续深化，一批整车及零部件项目从规划走向投产、量产。 3月， 长安汽车 巴西工厂投产；6月，小鹏汽车位于马来西亚的全球第三个本地化生产基地正",
+     "title": "上海发布中心城区低温蓝色预警：最低气温将降至零下2℃左右",
+     "link": "https://finance.eastmoney.com/news/11790,202612263965112747.html",
+     "pubDate": "Sat, 26 Dec 2026 16:53:57 +0800",
+     "summary": "上海市气象台2026年12月26日16时50分发布中心城区低温蓝色预警信号：预计明天早晨中心城区大部最低气温将降至零下2℃左右，请敏感人群做好防寒保暖措施。 （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "（年终特稿）中国汽车驶向“全球化2.0”"
+     "zh": "上海发布中心城区低温蓝色预警：最低气温将降至零下2℃左右"
     },
     {
-     "title": "受厄尔尼诺影响 部分非洲国家出现恶劣天气",
-     "link": "https://finance.eastmoney.com/news/1352,202612263965110314.html",
-     "pubDate": "Sat, 26 Dec 2026 16:29:19 +0800",
-     "summary": "部分非洲国家受到超强厄尔尼诺影响。刚果（金）首都金沙萨近日因强降雨引发洪灾，已造成115人死亡。该国气象部门表示，金沙萨及南部地区降雨量呈现高于正常水平的趋势，这种情况可能持续至2027年3月。莫桑比克部分地区近日则出现严重干旱，当地农民生计受影响。 （文章来源：财联社）",
+     "title": "办公室“让位”产线！实探海泰新光：淄博新产线拟2027年5月投产，光互联已获订单",
+     "link": "https://finance.eastmoney.com/news/11134,202612263965113192.html",
+     "pubDate": "Sat, 26 Dec 2026 16:52:34 +0800",
+     "summary": "“你看比米粒要小得多了。” 近日，在 海泰新光 （688677.SH）总部展厅，公司副总经理、财务总监、董事会秘书汪方华指着一排尺寸极小的光互联器件，对包括《华夏时报》在内的媒体记者说。几步之外，是公司内窥镜整机的演示区。 谈到淄博基地扩产，汪方华提起一个细节：为了尽快扩大生产，原先淄博基地的办公室“都没了”，全部调整用于生产，他上次去淄博，“都是在会议室里坐”。 展厅里的产品与产线上的变化，对应着投资者当下最关心的三个问题：新一代内窥镜何时量产？国内自主品牌整机何时走出投入期？光互联业务何时形成规模收入？ 2025年， 海泰新光 实现营业收入6.03亿元，同比增长36.08%； 归母净利润1",
      "source": "东方财富股票",
-     "zh": "受厄尔尼诺影响 部分非洲国家出现恶劣天气"
+     "zh": "办公室“让位”产线！实探海泰新光：淄博新产线拟2027年5月投产，光互联已获订单"
+    },
+    {
+     "title": "美军军舰被拍摄到出现在古巴近海",
+     "link": "https://finance.eastmoney.com/news/11158,202612263965109591.html",
+     "pubDate": "Sat, 26 Dec 2026 16:09:49 +0800",
+     "summary": "在美方威胁对古巴采取军事行动之际，多家外媒25日报道称，有目击者24日拍摄到一艘美军军舰出现在古巴近海海域。 路透社报道说，一名游轮乘客24日在古巴附近海域拍摄到美国海军军舰照片和视频，并发布在社交媒体上。画面显示，一艘军舰正在距离拍摄者不远处的海面行驶，甲板上停有多架直升机。路透社称，经比对舰尾、甲板特征及历史照片，确认该舰为美海军“赫谢尔·伍迪· 威廉姆斯 ”号远征移动基地舰。这艘军舰当时距离古巴科瓦鲁维亚斯海滩约12公里，该海滩距古巴首都哈瓦那约10小时车程。 美国广播公司报道说，有人24日上午从古巴东端海岸附近的一艘游轮上拍摄到这艘军舰“正驶向古巴”。当被问及该舰情况及位置时，美军南方",
+     "source": "东方财富资讯",
+     "zh": "美军军舰被拍摄到出现在古巴近海"
     },
     {
      "title": "谁会先砍AI预算？美银调查：56%的基金经理押注半年内有巨头出手",
@@ -2226,6 +2234,30 @@ window.INDUSTRY_DATA = {
      "zh": "谁会先砍AI预算？美银调查：56%的基金经理押注半年内有巨头出手"
     },
     {
+     "title": "地方国资加速布局商业航天 火圣宇航A轮现宁波国资身影",
+     "link": "https://simujigou.eastmoney.com/news/11065,202612263965106453.html",
+     "pubDate": "Sat, 26 Dec 2026 15:28:22 +0800",
+     "summary": "地方国资正在加速布局 商业航天 。 财联社记者获悉，火圣宇航（北京）科技有限公司近日完成 近亿元A轮融资 ，资方名单中出现宁波地方国资背景主体。此外， 近段时间，宁波30亿元 商业航天 基金落地，合肥注册资本15亿元的“太空云”公司投入运营，湖北、海南等地相继跟进，地方对 商业航天 的支持正从出台规划、开放场景，转向设立基金、直接出资。 郭松峤制图 直接出资的动作同样密集：四川国资连续多轮加注星际荣耀，西安国资进入蓝箭航天旗下卫星载荷公司，山东20亿元国资基金完成首笔出资。泰伯智库数据显示，截至11月15日，今年商业航天领域累计融资 约477亿元 ，超过过去三年总和。 11月以来多地设立产业基",
+     "source": "东方财富资讯",
+     "zh": "地方国资加速布局商业航天 火圣宇航A轮现宁波国资身影"
+    },
+    {
+     "title": "127家机构！密集调研中际旭创",
+     "link": "https://finance.eastmoney.com/news/1344,202612263965102065.html",
+     "pubDate": "Sat, 26 Dec 2026 14:59:11 +0800",
+     "summary": "Choice数据统计，近两周已有268家A股上市公司获机构投资者调研。其中， 国芯科技 、 中际旭创 、奥比中光3家公司获至少100家机构 密集调研 。 数据来源：Choice 机构调研个股排名 近两周，机构投资者调研的上市公司中，共3家公司接待调研机构家数至少100家。获机构调研最多的是 国芯科技 ，调研机构家数146家，参与调研的机构包括13家券商、50家基金、24家私募和6家保险等； 中际旭创 获127家机构调研，奥比中光获100家机构调研。此外， 华宝股份 、 风华高科 、 华锐精密 获70家以上机构调研。 12月23日， 中际旭创 表示，近期光模块板块股价回调较多，投资者担忧行业需求",
+     "source": "东方财富资讯",
+     "zh": "127家机构！密集调研中际旭创"
+    },
+    {
+     "title": "突发！中东局势传出新消息！美军基地遭袭",
+     "link": "https://finance.eastmoney.com/news/1344,202612263965101671.html",
+     "pubDate": "Sat, 26 Dec 2026 14:48:22 +0800",
+     "summary": "中东局势传出新消息！ 据新华社报道，伊拉克什叶派武装组织“真主旅”25日发表声明说，该组织24日袭击一处美军驻科威特基地，以回应美军近日从该基地发动对伊拉克的袭击。声明说，此次袭击使用“适当武器”，达成既定目标。 科威特外交部25日发表声明，强烈谴责伊拉克境内武装24日晚使用 无人机 对科威特发动袭击，称此举公然侵犯科威特主权。 据伊拉克通讯社报道，一辆 汽车 21日在伊拉克南部济加尔省 高速公路 起火，造成4名乘客死亡、司机受伤。据美国《华盛顿邮报》21日报道，美军当天在伊拉克境内对伊朗支持的民兵武装人员发动打击。“真主旅”22日发表声明，指责美国和以色列发动“背信弃义的罪恶袭击”。 另据央",
+     "source": "东方财富资讯",
+     "zh": "突发！中东局势传出新消息！美军基地遭袭"
+    },
+    {
      "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
      "link": "https://wallstreetcn.com/articles/3782813",
      "pubDate": "Sat, 26 Dec 2026 14:37:34 +0800",
@@ -2234,12 +2266,36 @@ window.INDUSTRY_DATA = {
      "zh": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！"
     },
     {
+     "title": "价格周报｜本周猪价先跌后涨 逼近10元/公斤",
+     "link": "https://finance.eastmoney.com/news/1344,202612263965100316.html",
+     "pubDate": "Sat, 26 Dec 2026 14:32:49 +0800",
+     "summary": "据农业农村部监测，12月25日，全国 农产品 批发市场猪肉平均价格为15.33元/公斤，与上周五（12月18日）的15.24元/公斤相比，上涨0.6%。本周的平均价格为15.34元/公斤，与上周的15.38元/公斤相比，下降0.3%。 本周国内生猪价格呈先降后涨走势。据中国养猪网的数据，12月25日，生猪（外三元）价格为9.95元/公斤，与上周五（12月18日）的9.82元/公斤相比，上涨1.3%。从一周均价来看，本周生猪均价为9.76元/公斤，与上周9.81元/公斤的均价相比，下降0.5%。 近期的猪肉和生猪价格。制表澎湃新闻 本周全国生猪交易均重微涨。 卓创资讯 监测全国生猪平均交易体重为",
+     "source": "东方财富资讯",
+     "zh": "价格周报｜本周猪价先跌后涨 逼近10元/公斤"
+    },
+    {
      "title": "2027年多模态AI十大预测：视频生成降本后，产业价值向何处转移？",
      "link": "https://wallstreetcn.com/articles/3788968",
      "pubDate": "Sat, 26 Dec 2026 14:28:04 +0800",
      "summary": "AI正在让视频生产变得更便宜，但省下的成本未必会成为制作方的利润。随着生成能力普及，产业价值有望进一步向稀缺的IP、用户注意力和平台集中。 华泰研究在2026年12月25日发布的报告中，就2027年AI视频产业提出十大预测。该机构测算， 若2027年入门档模型API价格较2026年11月下降50%，生成100分钟视频的API费用有望降至480元。 内容端的回报压力已经显现。据澎湃新闻报道，国内AI短剧万次播放收益由2025年的30至100元降至2026年的5至10元。华泰研究认为，单纯的生产效率已难以构成核心壁垒。 对投资者而言，关注点正从“谁能生成视频”转向“谁能掌握用户、内容与变现渠道”。",
      "source": "华尔街见闻",
      "zh": "2027年多模态AI十大预测：视频生成降本后，产业价值向何处转移？"
+    },
+    {
+     "title": "A股2026年大盘点：涨超900% “最牛股”是它！这些正走出新一轮翻倍行情！",
+     "link": "https://stock.eastmoney.com/news/11134,202612263965099269.html",
+     "pubDate": "Sat, 26 Dec 2026 14:23:15 +0800",
+     "summary": "仅剩几个交易日，2026年的A股将要画上句号。 从时间轴来看，今年的市场以年中为切线，可分为 上半年主升牛市，下半年下跌市 ，不少曾经的数倍牛股也由此“从牛转弱”，如 中船特气 ，曾经9倍，如今股价下跌七成。但也有不少个股穿越波动，如 比音勒芬 、 吉林高速 等，均走出了稳稳的翻倍行情。 A股还有机会 比音勒芬 “直线”翻倍下的风口 最近几天，个股的涨跌分化进一步加剧，12月25日，5000多只个股中，735只上涨，4700余只下跌。 拉长周期，把时间线放到全年来看，个股的分化同样明显。 截至12月25日收盘（下同），近900只个股实现上涨，占全A股市场约16%。与之相对，4600余只个股收出",
+     "source": "东方财富资讯",
+     "zh": "A股2026年大盘点：涨超900% “最牛股”是它！这些正走出新一轮翻倍行情！"
+    },
+    {
+     "title": "14岁少年和他的“半个脑子”｜我和我的AI搭子",
+     "link": "http://www.eeo.com.cn/2026/1226/1141252.shtml",
+     "pubDate": "Sat, 26 Dec 2026 14:18:32 +0800",
+     "summary": "过去，他常把AI比作“放大器”，觉得人先得有能力，AI才能把它放大。但经过这一年的实战，他觉得“放大器”已经不够贴切了。“现在的AI对我来说，它是我的半个脑子。”",
+     "source": "经济观察网",
+     "zh": "14岁少年和他的“半个脑子”｜我和我的AI搭子"
     },
     {
      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
@@ -2290,12 +2346,28 @@ window.INDUSTRY_DATA = {
      "zh": "Amazon falls further behind Starlink in satellite internet race"
     },
     {
+     "title": "傅盛，不想大睡",
+     "link": "http://www.eeo.com.cn/2026/1226/1141086.shtml",
+     "pubDate": "Sat, 26 Dec 2026 12:21:00 +0800",
+     "summary": "奇点临近之时，过去所有的经验不仅没用，还有可能都是错的。",
+     "source": "经济观察网",
+     "zh": "傅盛，不想大睡"
+    },
+    {
      "title": "明年美国电力行业会如何？盯着SpaceX就行了",
      "link": "https://wallstreetcn.com/articles/3788965",
      "pubDate": "Sat, 26 Dec 2026 11:33:20 +0800",
      "summary": "2027年美国电力与工业板块的最大变量，可能是一家公司的采购单。SpaceX能否兑现算力扩张计划并持续买电，将左右设备订单、价格走势和市场对AI交易的信心。 Jefferies在12月24日发布的研报中预计， SpaceX明年将新增约10 GW数据中心设施负荷，约占全市场27 GW新增规模的37%。该行认为，SpaceX是近期最值得关注的单一电力买家，其目标能否落地，是相关板块估值重估的关键。 最新动向显示采购仍在加码。一份空气许可申请显示，SpaceX是德州一个约3.5 GW燃气轮机项目的主要客户。若公司继续推进对Bloom Energy（BE）等供应商的采购，GE Vernova（GEV）",
      "source": "华尔街见闻",
      "zh": "明年美国电力行业会如何？盯着SpaceX就行了"
+    },
+    {
+     "title": "在黔西南，让教育多走一步 ｜ 我和我的AI搭子",
+     "link": "http://www.eeo.com.cn/2026/1226/1140990.shtml",
+     "pubDate": "Sat, 26 Dec 2026 11:29:22 +0800",
+     "summary": "过去的一年里，黄继良在贵州省黔西南布依族苗族自治州内做了不少分享，向中小学教师们传授将AI融入教学的方法；他还走出贵州，把经验和工具带到江苏、广东等东南沿海省份，让更多的一线教师们能用起AI、用好AI。",
+     "source": "经济观察网",
+     "zh": "在黔西南，让教育多走一步 ｜ 我和我的AI搭子"
     },
     {
      "title": "载入AI史册的2026年：Agent元年、Anthropic逆袭、黄仁勋风波与科技大突破",
@@ -2336,78 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "“Her employer does not offer any retirement plan.”",
      "source": "MarketWatch",
      "zh": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?"
-    },
-    {
-     "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-     "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-     "pubDate": "Fri, 25 Dec 2026 19:15:00 GMT",
-     "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-     "source": "MarketWatch",
-     "zh": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?"
-    },
-    {
-     "title": "Is it fair to ask a family member for a loan right before Christmas?",
-     "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-     "pubDate": "Fri, 25 Dec 2026 18:33:00 GMT",
-     "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
-     "source": "MarketWatch",
-     "zh": "Is it fair to ask a family member for a loan right before Christmas?"
-    },
-    {
-     "title": "Corgi 0-3 Month T-Bill ETF declares $0.1072 dividend",
-     "link": "https://seekingalpha.com/news/4686740-corgi-0minus-3-month-t-bill-etf-declares-0_1072-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 12:46:19 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi 0-3 Month T-Bill ETF declares $0.1072 dividend"
-    },
-    {
-     "title": "Corgi 1-5 Year Investment Grade Corporate Bond ETF declares $0.1303 dividend",
-     "link": "https://seekingalpha.com/news/4686739-corgi-1minus-5-year-investment-grade-corporate-bond-etf-declares-0_1303-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 12:45:57 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi 1-5 Year Investment Grade Corporate Bond ETF declares $0.1303 dividend"
-    },
-    {
-     "title": "Corgi 0-5 Year High Yield Corporate Bond ETF declares $0.1857 dividend",
-     "link": "https://seekingalpha.com/news/4686738-corgi-0minus-5-year-high-yield-corporate-bond-etf-declares-0_1857-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 12:44:50 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi 0-5 Year High Yield Corporate Bond ETF declares $0.1857 dividend"
-    },
-    {
-     "title": "Corgi US Equities 15% Structured Bffr ETF - July S declares $0.0711 dividend",
-     "link": "https://seekingalpha.com/news/4686736-corgi-us-equities-15-percent-structured-bffr-etf-july-s-declares-0_0711-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 12:44:05 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi US Equities 15% Structured Bffr ETF - July S declares $0.0711 dividend"
-    },
-    {
-     "title": "Corgi U.S. Equities 15% Structured Bffr ETF-June S declares $0.0709 dividend",
-     "link": "https://seekingalpha.com/news/4686735-corgi-u-s-equities-15-percent-structured-bffr-etf-june-s-declares-0_0709-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 25 Dec 2026 12:43:45 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi U.S. Equities 15% Structured Bffr ETF-June S declares $0.0709 dividend"
-    },
-    {
-     "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-     "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-     "pubDate": "Fri, 25 Dec 2026 13:30:00 GMT",
-     "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-     "source": "MarketWatch",
-     "zh": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
-    },
-    {
-     "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-     "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-     "pubDate": "Fri, 25 Dec 2026 12:00:01 GMT",
-     "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
-     "source": "CNBC",
-     "zh": "AI is accelerating cyberattacks. The playbook looks familiar"
     }
    ]
   },

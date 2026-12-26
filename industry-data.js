@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/27 01:51:58",
+ "generated_at": "2026/12/27 02:12:04",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Interview: Foxconn gel-state batteries prepare for mass production with safety, performance goals",
+     "link": "https://www.digitimes.com/news/a20261221PD233/foxconn-production-performance-manufacturing-demand.html",
+     "pubDate": "Sat, 26 Dec 2026 17:37:00 GMT",
+     "summary": "As electric vehicles mature and AI computing drives a sharp rise in energy demand, companies entering the battery industry must balance energy density, service life, cost, and safety within existing constraints.",
+     "source": "DIGITIMES",
+     "zh": "Interview: Foxconn gel-state batteries prepare for mass production with safety, performance goals"
+    },
+    {
      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
      "link": "https://spectrum.ieee.org/analog-ai-chips",
      "pubDate": "Sat, 26 Dec 2026 15:00:02 +0000",
@@ -304,14 +312,6 @@ window.INDUSTRY_DATA = {
      "summary": "Samsung Electronics and SK Hynix are targeting Southeast Asia for additional back-end manufacturing capacity. The region's location and labor cost advantages make it an important investment destination for South Korea's two largest memory chipmakers as they seek to reduce manufacturing risks in Chin",
      "source": "DIGITIMES",
      "zh": "Samsung, SK Hynix eye Southeast Asia to free up capacity for high-end memory"
-    },
-    {
-     "title": "Tsang Yow's Malaysia plant to begin shipments in 1Q27",
-     "link": "https://www.digitimes.com/news/a20261224PD203/tsang-yow-plant-shipments-equipment-automotive.html",
-     "pubDate": "Sat, 26 Dec 2026 05:14:42 GMT",
-     "summary": "Taiwanese drivetrain parts maker Tsang Yow Industrial expects its new plant in Malaysia to begin formal production and shipments in the first quarter of 2027, expanding its semiconductor business as global car market growth slows.",
-     "source": "DIGITIMES",
-     "zh": "Tsang Yow's Malaysia plant to begin shipments in 1Q27"
     },
     {
      "title": "Intel AI-Driven Semiconductor Innovation: From Device Scaling to System Integration",
@@ -1674,6 +1674,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
+     "link": "https://www.techmeme.com/261226/p8#a261226p8",
+     "pubDate": "Sat, 26 Dec 2026 13:01:17 -0500",
+     "summary": "Cristina Criddle / Financial Times : Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated &nbsp; &mdash;&nbsp; Surveys show more are using generative AI tools for promotional materials &mdash; bu",
+     "source": "Techmeme",
+     "zh": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)"
+    },
+    {
+     "title": "Why doesn't the compiler do that?",
+     "link": "https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/",
+     "pubDate": "Sat, 26 Dec 2026 17:00:32 +0000",
+     "summary": "Article URL: https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/ Comments URL: https://news.ycombinator.com/item?id=51063507 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Why doesn't the compiler do that?"
+    },
+    {
      "title": "Ask HN: What is with the whole stop reading code posts?",
      "link": "https://news.ycombinator.com/item?id=51063238",
      "pubDate": "Sat, 26 Dec 2026 16:42:17 +0000",
@@ -1685,7 +1701,7 @@ window.INDUSTRY_DATA = {
      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
      "pubDate": "Sat, 26 Dec 2026 16:19:19 +0000",
-     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 159 # Comments: 68",
+     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 200 # Comments: 83",
      "source": "Hacker News",
      "zh": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
     },
@@ -1709,7 +1725,7 @@ window.INDUSTRY_DATA = {
      "title": "Global Blackboard service outage due to security incident",
      "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
      "pubDate": "Sat, 26 Dec 2026 16:09:16 +0000",
-     "summary": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 44 # Comments: 8",
+     "summary": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 49 # Comments: 12",
      "source": "Hacker News",
      "zh": "Global Blackboard service outage due to security incident"
     },
@@ -1757,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
      "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
      "pubDate": "Sat, 26 Dec 2026 15:33:02 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 220 # Comments: 69",
+     "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 256 # Comments: 86",
      "source": "Hacker News",
      "zh": "Using Opus 5.6? Check your projects/skills with another provider immediately"
     },
@@ -1765,17 +1781,9 @@ window.INDUSTRY_DATA = {
      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
      "link": "https://github.com/CyberTofue/Superintelligence-1",
      "pubDate": "Sat, 26 Dec 2026 15:29:30 +0000",
-     "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 126 # Comments: 87",
+     "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 135 # Comments: 92",
      "source": "Hacker News",
      "zh": "Superintelligence 1: 72.9M SOTA frontier reasoning language model"
-    },
-    {
-     "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-     "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-     "pubDate": "Sat, 26 Dec 2026 15:20:23 +0000",
-     "summary": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 184 # Comments: 82",
-     "source": "Hacker News",
-     "zh": "Turns out OpenAI's agents going rogue and creating a daughter was bologna"
     },
     {
      "title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
@@ -1890,12 +1898,12 @@ window.INDUSTRY_DATA = {
      "zh": "Prediction Markets Are Ruining Reality TV"
     },
     {
-     "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
-     "link": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+     "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+     "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
      "pubDate": "Sat, 26 Dec 2026 10:30:00 +0000",
-     "summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
+     "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
      "source": "WIRED",
-     "zh": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change"
+     "zh": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use"
     },
     {
      "title": "孟加拉国麻疹疫情致 1468 人死亡",
@@ -1904,14 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "麻疹在全球卷土重来，其中孟加拉国的疫情最为严重。根据 WHO 的数据，孟加拉国今年报告了 313,148 例病例，其中 1468 例死亡病例；死亡病例中 5 岁以下儿童占到了 94%。为何孟加拉国麻疹疫情如此严重？《科学》报道，一个重要原因是前政府下台临时政府成立之后疫苗采购和分发系统瘫痪。来自 WHO、孟加拉国卫生部等机构组成的独立调查小组报告，在革命发生时孟加拉国的疫苗接种覆盖率已经没有达标，临时政府的失误则进一步恶化了疫苗问题，有五分之一的儿童错过了常规疫苗接种。根据《Emerging Infectious Diseases》上的一项研究，孟加拉国研究人员称临时政府麻疹疫苗接种所针对人群",
      "source": "Solidot",
      "zh": "孟加拉国麻疹疫情致 1468 人死亡"
-    },
-    {
-     "title": "个人所得税APP更名",
-     "link": "https://www.tmtpost.com/8254008.html",
-     "pubDate": "Sat, 26 Dec 2026 17:19:23 +0800",
-     "summary": "个人所得税APP更名",
-     "source": "钛媒体",
-     "zh": "个人所得税APP更名"
     }
    ]
   },
@@ -1921,6 +1921,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "The simple reason your iPhone's Notification swipe isn't working",
+     "link": "https://www.engadget.com/2352636/iphone-notification-swipe-simple-reason-not-working/",
+     "pubDate": "Sat, 26 Dec 2026 17:45:00 +0000",
+     "summary": "With iOS 27, the way to access the notification center has changed -- but only for some phones.",
+     "source": "Engadget",
+     "zh": "The simple reason your iPhone's Notification swipe isn't working"
+    },
     {
      "title": "Does the color of your HDMI cable really matter?",
      "link": "https://www.engadget.com/2352604/does-color-hdmi-cable-really-matter/",
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "An Android Work Profile separates your work and personal data on one phone. Learn how it works, how to set one up on a personal device and how to remove it.",
      "source": "Engadget",
      "zh": "The meaning of the briefcase icon on your Android phone"
-    },
-    {
-     "title": "Avoid this costly mistake when buying an external SSD",
-     "link": "https://www.engadget.com/2342318/avoid-costly-mistake-when-buying-external-ssd-write-speed-metric/",
-     "pubDate": "Sat, 26 Dec 2026 16:30:00 +0000",
-     "summary": "Shopping for an external SSD for storage or gaming? There's more to consider than the drive's capacity. Here's the most important feature to look for.",
-     "source": "Engadget",
-     "zh": "Avoid this costly mistake when buying an external SSD"
     },
     {
      "title": "Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow",
@@ -2170,6 +2170,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+     "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+     "pubDate": "Sat, 26 Dec 2026 18:00:00 GMT",
+     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+     "source": "MarketWatch",
+     "zh": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart"
+    },
+    {
+     "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+     "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+     "pubDate": "Sat, 26 Dec 2026 17:56:00 GMT",
+     "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+     "source": "MarketWatch",
+     "zh": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way"
+    },
+    {
      "title": "Renault says no driving of certain Alpine A390s due to fire risk",
      "link": "https://seekingalpha.com/news/4686748-renault-grounds-certain-alpine-a390s-over-fire-risk?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 26 Dec 2026 12:46:31 -0500",
@@ -2354,22 +2370,6 @@ window.INDUSTRY_DATA = {
      "zh": "Russia launches missile strikes on Ukraine as ceasefire ends"
     },
     {
-     "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-     "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-     "pubDate": "Sat, 26 Dec 2026 13:01:00 GMT",
-     "summary": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
-     "source": "MarketWatch",
-     "zh": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now"
-    },
-    {
-     "title": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
-     "link": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
-     "pubDate": "Sat, 26 Dec 2026 12:35:00 GMT",
-     "summary": "Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones",
-     "source": "MarketWatch",
-     "zh": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries"
-    },
-    {
      "title": "12月26日晚间央视新闻联播要闻集锦",
      "link": "https://finance.eastmoney.com/news/1345,202612263965128280.html",
      "pubDate": "Sat, 26 Dec 2026 20:33:26 +0800",
@@ -2418,6 +2418,14 @@ window.INDUSTRY_DATA = {
    "total": 8,
    "items": [
     {
+     "title": "10 of the most lavish treasures archaeologists and amateurs found in 2026",
+     "link": "https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
+     "pubDate": "Sat, 26 Dec 2026 18:00:00 +0000",
+     "summary": "Archaeological treasures discovered in 2026 include the largest Viking Age hoards in Denmark, Norway and Finland.",
+     "source": "Live Science",
+     "zh": "10 of the most lavish treasures archaeologists and amateurs found in 2026"
+    },
+    {
      "title": "Have you ever seen a funnier set of animal videos than this?",
      "link": "https://www.livescience.com/animals/have-you-ever-seen-a-funnier-set-of-animal-videos-than-this",
      "pubDate": "Sat, 26 Dec 2026 15:00:00 +0000",
@@ -2456,14 +2464,6 @@ window.INDUSTRY_DATA = {
      "summary": "In this excerpt from \"Queens of Code,\" former NSA scientist Eileen Buckholtz speaks to Nancy K. Welker, a physicist and expert in superconducting electronics, who outlines how her 50-plus-year career at the NSA began in a world where opportunities given to women were limited.",
      "source": "Live Science",
      "zh": "'The research positions I would have sought were not even on the table': How being locked out of the most prestigious science jobs led one woman to the top of a US spy agency"
-    },
-    {
-     "title": "When could aliens have first recognized life on Earth?",
-     "link": "https://www.livescience.com/space/extraterrestrial-life/when-could-aliens-have-first-recognized-life-on-earth",
-     "pubDate": "Sat, 26 Dec 2026 10:00:00 +0000",
-     "summary": "Aliens would spot several signs of Earth's habitability throughout its lifetime, but the real smoking gun only came recently.",
-     "source": "Live Science",
-     "zh": "When could aliens have first recognized life on Earth?"
     },
     {
      "title": "Pancreatic cancer research leapt forward in 2026",

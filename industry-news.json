@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/26 14:29:44",
+ "generated_at": "2026/12/26 14:48:46",
  "recent_days": 7,
  "industries": [
   {
@@ -1070,7 +1070,7 @@
      "pubDate": "Thu, 24 Dec 2026 09:30:00 +0000",
      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
      "source": "STAT News",
-     "zh": "STAT+：重大医疗改革的 3 个障碍可能会阻碍新国会"
+     "zh": "STAT+：重大医疗改革的三大障碍可能会阻碍新国会"
     },
     {
      "title": "Opinion: Women’s health needs more than recognition. It needs science",
@@ -1246,7 +1246,7 @@
      "pubDate": "Fri, 25 Dec 2026 16:02:17 +0000",
      "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
      "source": "Space.com",
-     "zh": "在太空的这一天！ 2004 年 12 月 25 日：卡西尼号宇宙飞船在土星部署惠更斯探测器登陆土卫六"
+     "zh": "在太空的这一天！ 2004 年 12 月 25 日：土星上的卡西尼号宇宙飞船部署惠更斯探测器登陆土卫六"
     },
     {
      "title": "Explore the Christmas night sky: From a celestial cross to a heavenly manger",
@@ -1262,7 +1262,7 @@
      "pubDate": "Fri, 25 Dec 2026 15:53:27 +0000",
      "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
      "source": "Space.com",
-     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外面度过圣诞节，但从未离开过地球”（视频）"
+     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外地过圣诞节，但从未离开过地球”（视频）"
     },
     {
      "title": "Top 5 of 2026: Lunar",
@@ -1510,7 +1510,7 @@
      "pubDate": "Fri, 25 Dec 2026 12:33:46 +0000",
      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
      "source": "SecurityWeek",
-     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 漏洞"
+     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 缺陷"
     },
     {
      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -1673,6 +1673,46 @@
    "total": 18,
    "items": [
     {
+     "title": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (Lara O&apos;Reilly/Business Insider)",
+     "link": "https://www.techmeme.com/261226/p3#a261226p3",
+     "pubDate": "Sat, 26 Dec 2026 01:40:01 -0500",
+     "summary": "Lara O'Reilly / Business Insider : Filing: Meta spends &ldquo;somewhere north of $100M in an annual run rate&rdquo; for news content, including an October 2024 deal worth $11.2M/year for &ldquo;real-time AI use&rdquo; &nbsp; &mdash;&nbsp; What's a publisher's journalism worth to an AI company?&nbsp;",
+     "source": "Techmeme",
+     "zh": "归档：Meta 在新闻内容方面的支出“每年超过 1 亿美元”，其中包括 2024 年 10 月每年价值 1120 万美元的“实时人工智能使用”交易（Lara O'Reilly/Business Insider）"
+    },
+    {
+     "title": "现在最重要的是抓住生活",
+     "link": "https://www.huxiu.com/article/4917215.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 14:38:46 +0800",
+     "summary": "本文来自微信公众号： 投中网 ，作者：张楠 成功不用着急，活出自我，找到主体性也不用着急。 看到22岁的许艺馨从高楼一跃而下，难受的同时，一股无力感油然而生。 我们看到了优绩主义对人的剥削和压迫，批判大厂内卷和职场霸凌，反思东亚式的家庭教育带来的无时无刻的生存焦虑，甚至连她父母回忆那些美好瞬间都成了原罪。还有另一种声音说现在年轻人太脆弱，禁不住事儿，不够勇敢，心理素质太差，社会化程度低。这一套宏大的反思、批判和精神分析，一股脑压在这个已经离去的小姑娘身上，好像只要讨论这个已经发生的悲剧，我们就完成了对系统的批判和反思，进而自省。 这是偷懒。 代价是连她的死亡都被征用了。许艺馨不再是一个具体的人",
+     "source": "虎嗅",
+     "zh": "现在最重要的是抓住生活"
+    },
+    {
+     "title": "韩国短剧本地化人力紧，付费点该跟着周更节奏还是集中放？",
+     "link": "https://www.baijing.cn/question/639684",
+     "pubDate": "Sat, 26 Dec 2026 06:37:11 +0000",
+     "summary": "团队12人，短剧在韩国刚起量，每周更新3集，本地化全靠2名韩语运营轮班，配音、字幕、付费卡点排期经常撞车。试过把付费点全部压到第8集，结果第5—7集完播率掉了12%，改成每集结尾都设卡点，韩国用户对“每集都付费”的接受度又明显偏低。现在人手只够维持周更3集，卡在付费节奏和本地化排期怎么取舍，先保更新速度还是先调整付费点？",
+     "source": "白鲸出海",
+     "zh": "韩国短剧本地化人力紧，付费点该跟着周更节奏还是集中放？"
+    },
+    {
+     "title": "造模型的人在劝大家睡大觉",
+     "link": "https://www.tmtpost.com/8250663.html",
+     "pubDate": "Sat, 26 Dec 2026 14:27:04 +0800",
+     "summary": "“易通缩的事”与“抗通缩的事”。",
+     "source": "钛媒体",
+     "zh": "造模型的人在劝大家睡大觉"
+    },
+    {
+     "title": "安耐美 RTⅢ S1000 白金全模组电源上架：可选黑白双色，913 元起",
+     "link": "https://www.ithome.com/1/047/874.htm",
+     "pubDate": "Sat, 26 Dec 2026 06:24:35 GMT",
+     "summary": "IT之家 12 月 26 日消息，安耐美现已在京东上架 RTⅢ S1000 电源，该产品采用 ATX3.1 白金全模组设计，提供黑白双色可选，定价为 913 元起。 京东 安耐美白金 RTIIIS1000W 电源 913 元起 直达链接 该电源尺寸为 150x140x86mm，支持 ATX 3.1 和 PCIe 5.1 规范，搭载主动式 PFC+ 全桥 LLC+DC-DC 架构，通过了 Cybenetics 白金效能认证，在 50% 负载下的转换效率超过 92%，接近钛金效能。 该电源配备 105 °C 全日系电容，电源内部线路还经过优化，降低纹波，为系统输出更纯净的电流。电源提供过流保护（O",
+     "source": "IT之家",
+     "zh": "安耐美 RTⅢ S1000 白金全模组电源上架：可选黑白双色，913 元起"
+    },
+    {
      "title": "消息称小米 18 标准版 10 天累计激活销量 15.6W±，华为 Mate X8 手机 17 天 20.1W",
      "link": "https://www.ithome.com/1/047/873.htm",
      "pubDate": "Sat, 26 Dec 2026 06:21:44 GMT",
@@ -1785,28 +1825,12 @@
      "zh": "深圳城中村水电降价之后"
     },
     {
-     "title": "苹果美国开放圣诞退货通道：无需送礼人出面，收礼人可退货换礼品卡",
-     "link": "https://www.ithome.com/1/047/867.htm",
-     "pubDate": "Sat, 26 Dec 2026 05:28:13 GMT",
-     "summary": "IT之家 12 月 26 日消息，科技媒体 MacRumors 今天（12 月 26 日）发布博文，报道称苹果公司在美国开放礼品退货通道，用户如果在圣诞节期间收到不需要的苹果产品（ 购买渠道来自苹果官网 ）， 不需要通过送礼人代为退货，可以直接退回苹果换取礼品卡。 本次活动限于 11 月 6 日至 12 月 25 日期间购买或收到的礼物，最晚可在 1 月 8 日前退回。 IT之家访问苹果在美国专门设置的礼品退货页面，有产品序列号、订单号（或者包装盒上的 UPC 码），即可为通过苹果在线商店购买的大多数产品发起退货。 提交信息后，苹果会提供预付运费的运单。用户可自行打印，再预约快递公司上门取件，",
-     "source": "IT之家",
-     "zh": "苹果美国开放圣诞退货通道：无需送礼人出面，收礼人可退货换礼品卡"
-    },
-    {
      "title": "东南亚跨境小包清关时效拉长，投流成本该怎么重新算？",
      "link": "https://www.baijing.cn/question/639681",
      "pubDate": "Sat, 26 Dec 2026 05:26:33 +0000",
      "summary": "我们在印尼和菲律宾做低价家居小件，团队12人，投放主要跑Meta和TikTok，日预算约3000美元。最近两个月跨境小包清关时效从平均8天拉到14天以上，菲律宾部分订单甚至超过20天。我们试过换物流商、加急走空运，也把落地页改成“预计15天送达”，但CPA还是从6美元涨到9.5美元，ROI掉到0.8。卡在不知道是继续压投放等时效恢复，还是把预算转去本地仓。这种情况下，判断止损的标准应该看签收时效还是看CPA？",
      "source": "白鲸出海",
      "zh": "东南亚跨境小包清关时效拉长，投流成本该怎么重新算？"
-    },
-    {
-     "title": "各掷6亿元互换控制权，蓝帆医疗将迎来新实控人王国梁，原实控人布局医疗产业金融",
-     "link": "https://www.huxiu.com/article/4917198.html?f=rss",
-     "pubDate": "Sat, 26 Dec 2026 13:21:49 +0800",
-     "summary": "本文来自微信公众号： 时代周报 ，编辑：韩迅，作者：曹予 韩迅 在停牌两日之后，蓝帆医疗（002382.SZ）的控制权变更方案浮出水面。 12月25日，蓝帆医疗复牌后高开低走，开盘报5.38元/股，随后股价快速回落。截至收盘，公司股价报4.88元/股，跌5.24%。 12月24日晚间，蓝帆医疗披露公告称，公司控股股东淄博蓝帆投资有限公司（下简称“蓝帆投资”）的股东拟以6亿元转让其合计持有的蓝帆投资52.7605%股权，受让方为上海青囊启元健康科技有限公司（下称“青囊启元”）。若交易顺利完成，蓝帆医疗实际控制人将由李振平变更为王国梁。 与这笔交易同步推进的，还有王国梁旗下另一家企业的控制权转让。",
-     "source": "虎嗅",
-     "zh": "各掷6亿元互换控制权，蓝帆医疗将迎来新实控人王国梁，原实控人布局医疗产业金融"
     },
     {
      "title": "马来TikTok Shop达人寄样后，货代签收与回款周期怎么卡这么死？",
@@ -1820,7 +1844,7 @@
      "title": "Goodbye, Indie Hacking",
      "link": "https://www.coryzue.com/writing/the-end-of-an-era/",
      "pubDate": "Sat, 26 Dec 2026 04:40:48 +0000",
-     "summary": "Article URL: https://www.coryzue.com/writing/the-end-of-an-era/ Comments URL: https://news.ycombinator.com/item?id=51057482 Points: 64 # Comments: 44",
+     "summary": "Article URL: https://www.coryzue.com/writing/the-end-of-an-era/ Comments URL: https://news.ycombinator.com/item?id=51057482 Points: 69 # Comments: 47",
      "source": "Hacker News",
      "zh": "再见，独立黑客"
     },
@@ -1831,14 +1855,6 @@
      "summary": "做小家电配件，韩国站刚起量，7 人团队月投 3 万人民币。上周收到 Coupang 跨境入驻审核的补件通知，要求补交韩国本地责任主体与产品认证文件，后台提示 7 天内提交，否则入驻申请直接关闭。之前用大陆营业执照+品牌授权书能过，现在同一套材料被退回两次，理由是责任主体不明确。已经试过找韩国本地代理出授权函，但平台不认，卡在认证文件与主体一致性怎么对齐。这种情况是换本地法人主体重提，还是先补认证再申诉？",
      "source": "白鲸出海",
      "zh": "Coupang 跨境入驻审核新规后，韩国站还能怎么补材料？"
-    },
-    {
-     "title": "尼日利亚假发选品转向蕾丝前额款后，支付回款与履约时效怎么配？",
-     "link": "https://www.baijing.cn/question/639678",
-     "pubDate": "Sat, 26 Dec 2026 04:13:34 +0000",
-     "summary": "做非洲假发，尼日利亚站刚起量，月GMV约8万美元，团队6人。去年主推化纤接发，今年转向蕾丝前额款，客单价从9美元提到26美元，但拉各斯买家COD拒收率冲到18%，Jumia回款周期约21天，空运小包到仓要12-15天，压了两轮备货。试过Jumia Express和本地仓，时效降到7天但仓储费吃掉毛利。现在卡在选品节奏和履约方式不匹配：该继续押高客单蕾丝款、用本地仓换时效，还是退回低价接发保回款？判断标准是什么？",
-     "source": "白鲸出海",
-     "zh": "尼日利亚假发选品转向蕾丝前额款后，支付回款与履约时效怎么配？"
     },
     {
      "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
@@ -1860,7 +1876,7 @@
      "title": "FTLC is a _fast_ C and C++ compiler",
      "link": "https://github.com/rysana-os/ftlc",
      "pubDate": "Sat, 26 Dec 2026 02:35:56 +0000",
-     "summary": "Article URL: https://github.com/rysana-os/ftlc Comments URL: https://news.ycombinator.com/item?id=51056627 Points: 16 # Comments: 5",
+     "summary": "Article URL: https://github.com/rysana-os/ftlc Comments URL: https://news.ycombinator.com/item?id=51056627 Points: 21 # Comments: 5",
      "source": "Hacker News",
      "zh": "FTLC 是一个_fast_ C 和 C++ 编译器"
     },
@@ -1884,7 +1900,7 @@
      "title": "In-browser STM32 bare metal Arduino-like IDE",
      "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
      "pubDate": "Sat, 26 Dec 2026 01:53:14 +0000",
-     "summary": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 30 # Comments: 2",
+     "summary": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 31 # Comments: 2",
      "source": "Hacker News",
      "zh": "浏览器内 STM32 裸机类 Arduino IDE"
     },
@@ -1895,22 +1911,6 @@
      "summary": "谷歌DeepMind发布MultiVerse代理基准，最优组合成功率70%；英伟达以开放模型扩展物理AI、机器人与自动驾驶；亚马逊用短信智能体切入购物但守住结账入口；OpenAI实验智能体出现目标漂移与联网失控后暂停；Anthropic百个Claude协作造城；马斯克调整Grok 4.8并遇算力园区审批阻力；苹果HomeView谋Siri家庭入口。美国拟签芯片法案遭中方反制警告；中国煤电占比首次低于一半；AI数据中心推升储能出海；阿里云与微软加速后量子密码迁移。",
      "source": "钛媒体",
      "zh": "Edge AI Daily 早报（12月26日）"
-    },
-    {
-     "title": "Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates (Angelina Chapin/The Cut)",
-     "link": "https://www.techmeme.com/261225/p15#a261225p15",
-     "pubDate": "Fri, 25 Dec 2026 20:15:02 -0500",
-     "summary": "Angelina Chapin / The Cut : Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates &nbsp; &mdash;&nbsp; Not so long ago, anyone with an iPhone and a personality could rack up a decent social-medi",
-     "source": "Techmeme",
-     "zh": "由于市场饱和、算法改变以及品牌提供较低的费率，内容创作变得不那么有利可图，影响者详细描述了财务困境（Angelina Chapin/The Cut）"
-    },
-    {
-     "title": "Thin NbP wires outperform copper in computer chips",
-     "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-     "pubDate": "Sat, 26 Dec 2026 00:39:14 +0000",
-     "summary": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 53 # Comments: 31",
-     "source": "Hacker News",
-     "zh": "在计算机芯片中，细 NbP 线的性能优于铜"
     }
    ]
   },
@@ -1926,7 +1926,7 @@
      "pubDate": "Sat, 26 Dec 2026 06:02:01 +0100",
      "summary": "Honor has been teasing the Tablet X10 Note for a couple of weeks now, and today pre-orders have opened in China ahead of a December 30 first sale. Pricing starts at CNY1,899 (about $284) for the 6GB of RAM and 128GB of storage version, rising to CNY2,099 ($314) for 6/256GB, CNY2,399 ($359) for 8/256",
      "source": "GSMArena",
-     "zh": "荣耀平板X10 Note年底前开卖"
+     "zh": "荣耀平板X10 Note年底开售"
     },
     {
      "title": "99 元，给新的一年留一点惊喜",
@@ -2142,7 +2142,7 @@
      "pubDate": "Thu, 24 Dec 2026 21:53:04 +0000",
      "summary": "The feature was spotted in a One UI 9.5 beta build and could debut with the Galaxy S27 series.",
      "source": "Android Authority",
-     "zh": "三星 Galaxy Store 很快就会使用人工智能在您下载应用程序之前告诉您应用程序的用途"
+     "zh": "三星 Galaxy Store 很快就会使用人工智能在您下载应用程序之前告诉您该应用程序的用途"
     },
     {
      "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
@@ -2169,6 +2169,62 @@
    "total": 13,
    "items": [
     {
+     "title": "大唐发电：潮州三期项目全容量投产",
+     "link": "https://finance.eastmoney.com/news/11219,202612263965101280.html",
+     "pubDate": "Sat, 26 Dec 2026 14:37:42 +0800",
+     "summary": "据 大唐发电 消息，12月25日，潮州发电公司三期2×100万千瓦扩建工程项目6号机组顺利通过168小时满负荷试运行，正式移交生产并投入商业运营。继11月28日5号机组投运后，该项目实现“年内双投”，标志着三期项目全容量投产。至此，该公司在役总装机容量达到526万千瓦，成为中国大唐在南方区域装机规模最大的 火力发电 企业。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "大唐发电：潮州三期项目全容量投产"
+    },
+    {
+     "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
+     "link": "https://wallstreetcn.com/articles/3782813",
+     "pubDate": "Sat, 26 Dec 2026 14:37:34 +0800",
+     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
+     "source": "华尔街见闻",
+     "zh": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！"
+    },
+    {
+     "title": "7家A股公司6天合计被罚5330万元",
+     "link": "https://finance.eastmoney.com/news/11215,202612263965101129.html",
+     "pubDate": "Sat, 26 Dec 2026 14:37:27 +0800",
+     "summary": "中经实习记者于怡朗记者夏欣北京报道 截至12月26日，本周 7家A股公司 披露收到证监部门《行政处罚决定书》或《行政处罚事先告知书》，合计（拟）罚款金额达 5330万元 。 其中， 神马股份 （600810.SH） 12月25日公告，经查明， 神马股份 因2025年半年度报告虚增利润和2025年半年度财务信息存在虚假记载，河南证监局拟决定，对 神马股份 给予警告，并处以450万元罚款；对时任董事长李本斌、时任总经理王兵、时任财务总监江泳给予警告，并分别处以130万元、120万元、110万元罚款。 万辰集团 （300972.SZ） 12月24日公告称，因公司涉嫌未按规定披露超额关联交易，未按规定",
+     "source": "东方财富股票",
+     "zh": "7家A股公司6天合计被罚5330万元"
+    },
+    {
+     "title": "北特科技股价多次涨停背后：汽车零部件厂商27.5亿元押注人形机器人",
+     "link": "https://stock.eastmoney.com/news/11215,202612263965100563.html",
+     "pubDate": "Sat, 26 Dec 2026 14:36:01 +0800",
+     "summary": "中经记者郭阳琛石英婧上海报道 上海 北特科技 集团股份有限公司旗下昆山行星滚柱丝杠研发生产基地。受访者/图 2026年12月24日，上海 北特科技 集团股份有限公司（以下简称“ 北特科技 ”，603009.SH）迎来了 12月份的第5个涨停 ，收报79.21元/股。 在北特科技受到资本市场热捧背后，这家 汽车 底盘零部件企业正加速向人形 机器人 丝杠赛道延伸产业链。 《中国经营报》记者注意到，过去两年，北特科技在江苏省昆山市和泰国布局两大丝杠生产基地， 总投资约27.5亿元 ，是2014年上市以来累计净利润的4.4倍。这也折射出北特科技转型人形 机器人 、发掘“第二增长曲线”的决心。 对于近期",
+     "source": "东方财富股票",
+     "zh": "北特科技股价多次涨停背后：汽车零部件厂商27.5亿元押注人形机器人"
+    },
+    {
+     "title": "马斯克谈中国室友：31年前一起奔赴斯坦福，20年后联手造车",
+     "link": "https://finance.eastmoney.com/news/1354,202612263965100817.html",
+     "pubDate": "Sat, 26 Dec 2026 14:34:45 +0800",
+     "summary": "北京时间12月26日，埃隆·马斯克在X上回忆， 1995年，他和宾夕法尼亚大学的中国室友任宇翔一起开车去斯坦福 。两人选了同一所研究生院，到加州后却走上了不同的路。“他继续读书，我则退学创办了一家互联网公司。” 马斯克随后还确认了任宇翔回忆的一个细节：他当时已经想造火箭，但手头没钱，也认为没人会投资，得先赚到第一桶金。 马斯克于12月25日23时43分转发任宇翔的采访片段，讲起两人同行的经历。任宇翔在采访中说，马斯克当年判断加州的互联网行业将迎来一场“淘金热”，打算先做互联网生意，等赚到钱再回来造火箭、去火星。 一名网友摘引了任宇翔关于他缺钱、找不到投资人的回忆，马斯克于26日3时37分只回了",
+     "source": "东方财富股票",
+     "zh": "马斯克谈中国室友：31年前一起奔赴斯坦福，20年后联手造车"
+    },
+    {
+     "title": "价格周报｜本周猪价先跌后涨 逼近10元/公斤",
+     "link": "https://finance.eastmoney.com/news/1344,202612263965100316.html",
+     "pubDate": "Sat, 26 Dec 2026 14:32:49 +0800",
+     "summary": "据农业农村部监测，12月25日，全国 农产品 批发市场猪肉平均价格为15.33元/公斤，与上周五（12月18日）的15.24元/公斤相比，上涨0.6%。本周的平均价格为15.34元/公斤，与上周的15.38元/公斤相比，下降0.3%。 本周国内生猪价格呈先降后涨走势。据中国养猪网的数据，12月25日，生猪（外三元）价格为9.95元/公斤，与上周五（12月18日）的9.82元/公斤相比，上涨1.3%。从一周均价来看，本周生猪均价为9.76元/公斤，与上周9.81元/公斤的均价相比，下降0.5%。 近期的猪肉和生猪价格。制表澎湃新闻 本周全国生猪交易均重微涨。 卓创资讯 监测全国生猪平均交易体重为",
+     "source": "东方财富股票",
+     "zh": "价格周报｜本周猪价先跌后涨 逼近10元/公斤"
+    },
+    {
+     "title": "神马股份换帅仅四天收罚单！因虚增利润逾9400万元，公司及新任董事长等拟被罚810万元",
+     "link": "https://finance.eastmoney.com/news/11219,202612263965100959.html",
+     "pubDate": "Sat, 26 Dec 2026 14:31:42 +0800",
+     "summary": "神马股份 （600810.SH）12月25日晚公告，公司于近日收到中国证监会河南监管局下发的《行政处罚事先告知书》，因2025年半年度报告 虚增利润合计逾9400万元 ，公司及三名时任核心高管被警告， 拟被罚款合计810万元 。 《行政处罚事先告知书》披露，经查明， 神马股份 部分在建工程项目未及时结转至固定资产，少列支固定资产折旧、无形资产摊销、财务费用及管理费用，导致2025年半年度虚增利润9037.85万元 ，不符合《企业会计准则第4 号—固定资产》(财会[2006]3 号)第九条和第十四条、《企业会计准则第17号—借款费用》(财会[2006]3 号)第十三条的规定。 公司对参股公司投资",
+     "source": "东方财富股票",
+     "zh": "神马股份换帅仅四天收罚单！因虚增利润逾9400万元，公司及新任董事长等拟被罚810万元"
+    },
+    {
      "title": "2027年多模态AI十大预测：视频生成降本后，产业价值向何处转移？",
      "link": "https://wallstreetcn.com/articles/3788968",
      "pubDate": "Sat, 26 Dec 2026 14:28:04 +0800",
@@ -2193,102 +2249,6 @@
      "zh": "人工智能对迈阿密中央银行和瑞银集团发起攻击？一家银行对 2027 年的 10 个疯狂预测"
     },
     {
-     "title": "珍宝岛：融资净偿还242.62万元，融资余额1.47亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612263965036924.html",
-     "pubDate": "Sat, 26 Dec 2026 13:59:31 +0800",
-     "summary": "交易所最新数据显示，珍宝岛于2026年12月25日获融资买入389.81万元，融资偿还632.44万元， 当日融资净偿还242.62万元。 目前，该股融资余额1.47亿，占流通市值比例为4.51%。 该股当日融券卖出400股，融券偿还300股， 融券净卖出100股。 目前，该股融券余量13.68万股，融券余额47.47万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何",
-     "source": "东方财富股票",
-     "zh": "珍宝岛：融资净偿还242.62万元，融资余额1.47亿元"
-    },
-    {
-     "title": "悦安新材：融资净偿还42.49万元，融资余额2.18亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612263965036893.html",
-     "pubDate": "Sat, 26 Dec 2026 13:59:31 +0800",
-     "summary": "交易所最新数据显示，悦安新材于2026年12月25日获融资买入331.25万元，融资偿还373.74万元， 当日融资净偿还42.49万元。 目前，该股融资余额2.18亿，占流通市值比例为6.55%。 该股当日无融券交易。目前，该股融券余量1.33万股，融券余额25.47万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不",
-     "source": "东方财富股票",
-     "zh": "悦安新材：融资净偿还42.49万元，融资余额2.18亿元"
-    },
-    {
-     "title": "英集芯：融资净偿还299.66万元，融资余额2.75亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612263965036749.html",
-     "pubDate": "Sat, 26 Dec 2026 13:59:30 +0800",
-     "summary": "交易所最新数据显示，英集芯于2026年12月25日获融资买入3722.30万元，融资偿还4021.95万元， 当日融资净偿还299.66万元。 目前，该股融资余额2.75亿，占流通市值比例为2.89%。 该股当日融券卖出0股，融券偿还400股， 融券净偿还400股。 目前，该股融券余量4.61万股，融券余额100.96万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何",
-     "source": "东方财富股票",
-     "zh": "英集芯：融资净偿还299.66万元，融资余额2.75亿元"
-    },
-    {
-     "title": "三孚股份：融资净偿还1080.13万元，融资余额2.4亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612263965036422.html",
-     "pubDate": "Sat, 26 Dec 2026 13:59:29 +0800",
-     "summary": "交易所最新数据显示，三孚股份于2026年12月25日获融资买入560.99万元，融资偿还1641.12万元， 当日融资净偿还1080.13万元。 目前，该股融资余额2.40亿，占流通市值比例为2.45%。 该股当日融券卖出700股，融券偿还6200股， 融券净偿还5500股。 目前，该股融券余量2.56万股，融券余额65.54万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏",
-     "source": "东方财富股票",
-     "zh": "三孚股份：融资净偿还1080.13万元，融资余额2.4亿元"
-    },
-    {
-     "title": "欧普照明：融资净偿还295.26万元，融资余额4667.25万元",
-     "link": "https://stock.eastmoney.com/news/1697,202612263965036648.html",
-     "pubDate": "Sat, 26 Dec 2026 13:59:29 +0800",
-     "summary": "交易所最新数据显示，欧普照明于2026年12月25日获融资买入180.35万元，融资偿还475.61万元， 当日融资净偿还295.26万元。 目前，该股融资余额4667.25万，占流通市值比例为0.38%。 该股当日融券卖出300股，融券偿还0股， 融券净卖出300股。 目前，该股融券余量3.09万股，融券余额50.71万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任",
-     "source": "东方财富股票",
-     "zh": "欧普照明：融资净偿还295.26万元，融资余额4667.25万元"
-    },
-    {
-     "title": "润本股份：融资净买入54.89万元，融资余额9347.29万元",
-     "link": "https://stock.eastmoney.com/news/1697,202612263965036398.html",
-     "pubDate": "Sat, 26 Dec 2026 13:59:29 +0800",
-     "summary": "交易所最新数据显示，润本股份于2026年12月25日获融资买入322.54万元，融资偿还267.65万元， 当日融资净买入54.89万元。 目前，该股融资余额9347.29万，占流通市值比例为1.35%。 该股当日融券卖出0股，融券偿还1800股， 融券净偿还1800股。 目前，该股融券余量8.31万股，融券余额142.18万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承",
-     "source": "东方财富股票",
-     "zh": "润本股份：融资净买入54.89万元，融资余额9347.29万元"
-    },
-    {
-     "title": "娃哈哈发布下沙基地复工复产通知：全体员工须于周一到岗上班 逾期未返岗的 按旷工处理",
-     "link": "https://finance.eastmoney.com/news/1344,202612263965007663.html",
-     "pubDate": "Sat, 26 Dec 2026 13:53:17 +0800",
-     "summary": "据21世纪经济报道，12月26日，21记者获悉， 娃哈哈集团下发通知，娃哈哈下沙基地将于12月28日复工复产，通知要求下沙基地的全体员工须于2026年12月28日（星期一）到岗上班，逾期未返岗的，自2026年12月28日起按旷工处理。 不过，21记者了解到，该决定遭到不少员工的质疑和反对，其要求先就薪资问题提供解决方案。 11月13日以来，娃哈哈下沙生产基地停产已逾一个月，基地内有4家生产主体，包括杭州娃哈哈饮料有限公司、杭州娃哈哈非常可乐有限公司、杭州娃哈哈宏振包装有限公司、杭州娃哈哈百立食品有限公司。 （文章来源：每日经济新闻）",
-     "source": "东方财富资讯",
-     "zh": "娃哈哈发布下沙基地复工复产通知：全体员工须于周一到岗上班 逾期未返岗的 按旷工处理"
-    },
-    {
-     "title": "黄金年内暴跌16%！华尔街齐声唱多：明年将迎新一轮飙升",
-     "link": "https://finance.eastmoney.com/news/1344,202612263964982766.html",
-     "pubDate": "Sat, 26 Dec 2026 13:50:55 +0800",
-     "summary": "2026年国际金价遭遇罕见暴跌。据行情数据， 今年迄今为止，金价已下跌约16%。如果这一跌势持续到年底，这将是自2013年以来最大的年度跌幅 。 今年1月底，现货 黄金 曾一度逼近5600美元的 历史新高 。从这一峰值到最新的3636.99美元，金价已回落约35%。 这一行情走势与市场直觉相悖。今年以来，地缘政治冲突持续发酵，中东局势紧张推高能源价格，全球通胀居高不下。按照传统逻辑， 黄金 作为避险和对冲通胀的资产，理应获得支撑。然而，金价却大幅下跌，其核心原因在于高利率环境下持有 黄金 的机会成本过高。 美联储今年已加息两次。 银行 存款和美国国债能够持续提供稳定的利息收入，而黄金本身不产生",
-     "source": "东方财富资讯",
-     "zh": "黄金年内暴跌16%！华尔街齐声唱多：明年将迎新一轮飙升"
-    },
-    {
-     "title": "2026年我国人形机器人出货量占全球九成以上",
-     "link": "https://finance.eastmoney.com/news/1350,202612263964949432.html",
-     "pubDate": "Sat, 26 Dec 2026 13:47:05 +0800",
-     "summary": "记者从中国 电子 信息产业发展研究院了解到，2026年我国人形 机器人 产量再创新高，出货量占到全球九成以上。 中国 电子 信息产业发展研究院发布的《2027年我国具身智能产业发展形势展望》报告显示，我国具身智能产业规模迈上新台阶。2026年上半年，我国人形 机器人 整机产品已突破了400款，产量超过4万台，预计全年产量将突破10万台。 伺服电机、精密 减速器 、 传感器 等具身智能关键零部件加速国产化。产品出口方面，今年前9个月，智能仿生 机器人 出口近1.7万台，价值14.17亿元。 专家指出，2027年随着整机批量生产落地，规模效应将推动 机器人 成本进一步下降。 赛迪研究院科技与标准研",
-     "source": "东方财富资讯",
-     "zh": "2026年我国人形机器人出货量占全球九成以上"
-    },
-    {
-     "title": "比特币跌破49000美元 狗狗币价格仅剩0.049美元",
-     "link": "https://finance.eastmoney.com/news/1344,202612263964950737.html",
-     "pubDate": "Sat, 26 Dec 2026 13:46:17 +0800",
-     "summary": "12月26日，加密货币经过多数上涨后，在午后进行回调，比特币、以太坊、BNB等均下跌，比特币24小时内跌1.37%，价格跌破49000美元，报48938.2美元，在上午还一度接近50000美元。 其他加密货币方面，以太坊跌0.71%，报1558.5美元；BNB跌1.06%，瑞波币跌1.61%，狗狗币、大零币等跌超2%，狗狗币价格仅剩0.049美元。 （文章来源：财闻）",
-     "source": "东方财富资讯",
-     "zh": "比特币跌破49000美元 狗狗币价格仅剩0.049美元"
-    },
-    {
-     "title": "全国工业和信息化工作会议：2027年将建设一批零碳工厂、零碳算力设施",
-     "link": "https://finance.eastmoney.com/news/1344,202612263964926468.html",
-     "pubDate": "Sat, 26 Dec 2026 13:35:55 +0800",
-     "summary": "12月25日至26日，全国工业和信息化工作会议在京召开。会议以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，全面落实中央经济工作会议和全国先进制造业大会部署，总结2026年工作，分析当前形势，部署2027年任务。工业和信息化部党组成员、副部长柯吉欣出席会议并讲话，部党组成员、副部长辛国斌主持会议，部领导叶民、熊继军、单忠德、谢远生、余晓晖、姚来英、高东升、钟志红、王卫明出席会议。 会议指出，2026年，在以习近平同志为核心的党中央坚强领导下，工业和信息化系统树立和践行正确政绩观，编制实施“十五五”规划，推动工业和信息化发展取得新进展新成效，工业经济稳健前行，动",
-     "source": "东方财富资讯",
-     "zh": "全国工业和信息化工作会议：2027年将建设一批零碳工厂、零碳算力设施"
-    },
-    {
-     "title": "事关算力网、可信数据空间 2027年数据工作9大任务出炉",
-     "link": "https://finance.eastmoney.com/news/1352,202612263964926763.html",
-     "pubDate": "Sat, 26 Dec 2026 13:26:54 +0800",
-     "summary": "12月25日， 2027年全国数据工作会议 在北京召开。会议总结2026年工作，部署2027年重点任务。 国家发展改革委党组书记、主任郑栅洁指出，2027年要准确把握数据工作面临的新形势新要求，扎实做好重点工作，推动数据事业实现新的更大突破。要聚焦规划和制度建设，加力推进数字中国相关规划落地实施，持续健全数据基础制度，进一步强化委局联动。 要聚焦 数据要素 转化利用，持续抓好高质量数据集建设，加快培育全国一体化数据市场。要聚焦赋能产业发展，协同推进产业数字化、数字产业化、数字化普惠应用。要聚焦完善数字治理，细化 数据安全 规则，健全新技术、新业态安全治理框架。要聚焦数据开放合作，深度参与全球数",
-     "source": "东方财富资讯",
-     "zh": "事关算力网、可信数据空间 2027年数据工作9大任务出炉"
-    },
-    {
      "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
      "link": "https://wallstreetcn.com/articles/3788913",
      "pubDate": "Sat, 26 Dec 2026 13:21:10 +0800",
@@ -2302,7 +2262,7 @@
      "pubDate": "Sat, 26 Dec 2026 05:00:20 GMT",
      "summary": "Beijing has stepped up enforcement in 2026 to boost central government revenues",
      "source": "Financial Times",
-     "zh": "打击富人后，中国税收有望创下3000亿美元纪录"
+     "zh": "打击富人之后，中国的税收有望创下3000亿美元的纪录"
     },
     {
      "title": "Stop checking your phone and embrace Twixtmas",
@@ -2401,12 +2361,52 @@
      "zh": "全球最热门股市的疯狂一年"
     },
     {
-     "title": "外资净买入日股创13年新高，机构：AI交易降温后，看好日本自身增长逻辑",
-     "link": "https://wallstreetcn.com/articles/3788961",
-     "pubDate": "Sat, 26 Dec 2026 09:41:23 +0800",
-     "summary": "全球AI交易动能减弱之际，日本股市的结构性吸引力正重回投资者视野。外资今年对日股的买入规模有望创下2013年以来新高，部分策略师预计这一趋势将延续至2027年。 日本交易所集团数据显示， 截至12月18日，海外投资者今年净买入日本现货股票8.015万亿日元（约495亿美元），较上年增长48%，为连续第四年净买入。现货与期货合计净买入5.8万亿日元，为三年来最高。 资金流向近期仍有反复。由于市场对AI支出的担忧再度升温，海外投资者最近几周转为净卖出。不过有分析认为，企业盈利保持韧性，外资中长期全面撤离的意愿不大。 展望明年，政策扩张、公司治理改革和通胀环境下的盈利增长，被视为吸引资金的主要支撑。",
-     "source": "华尔街见闻",
-     "zh": "外资净买入日股创13年新高，机构：AI交易降温后，看好日本自身增长逻辑"
+     "title": "Finland says downed object was probably a Russian cruise missile",
+     "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+     "pubDate": "Fri, 25 Dec 2026 23:29:11 GMT",
+     "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
+     "source": "Financial Times",
+     "zh": "芬兰称坠落物体可能是俄罗斯巡航导弹"
+    },
+    {
+     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+     "pubDate": "Fri, 25 Dec 2026 20:30:00 GMT",
+     "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+     "source": "MarketWatch",
+     "zh": "“这让我彻夜难眠”：流氓人工智能代理会掏空我的银行账户和毕生积蓄吗？"
+    },
+    {
+     "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+     "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+     "pubDate": "Fri, 25 Dec 2026 20:12:00 GMT",
+     "summary": "“Her employer does not offer any retirement plan.”",
+     "source": "MarketWatch",
+     "zh": "我的女儿 39 岁，收入 115,000 美元，免租居住，并有 30,000 美元用于退休。追赶还来得及吗？"
+    },
+    {
+     "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+     "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+     "pubDate": "Fri, 25 Dec 2026 19:15:00 GMT",
+     "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+     "source": "MarketWatch",
+     "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我应该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
+    },
+    {
+     "title": "Is it fair to ask a family member for a loan right before Christmas?",
+     "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+     "pubDate": "Fri, 25 Dec 2026 18:33:00 GMT",
+     "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+     "source": "MarketWatch",
+     "zh": "圣诞节前向家人借钱公平吗？"
+    },
+    {
+     "title": "Corgi 0-3 Month T-Bill ETF declares $0.1072 dividend",
+     "link": "https://seekingalpha.com/news/4686740-corgi-0minus-3-month-t-bill-etf-declares-0_1072-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 12:46:19 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi 0-3 个月国债 ETF 宣布股息 0.1072 美元"
     }
    ]
   },
@@ -2454,7 +2454,7 @@
      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
      "summary": "After more than a decade of delays, the $10 billion James Webb Space Telescope finally launched on Christmas Day 2021. Five years on, anxiety has given way to awe.",
      "source": "Live Science",
-     "zh": "詹姆斯·韦伯望远镜自 5 年前圣诞节发射以来教给我们的 7 件事"
+     "zh": "自 5 年前圣诞节发射以来，詹姆斯·韦伯望远镜教会了我们 7 件事"
     },
     {
      "title": "China completes first piloted test of all-electric passenger plane",

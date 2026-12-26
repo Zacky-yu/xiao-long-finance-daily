@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/26 12:52:01",
+ "generated_at": "2026/12/26 13:11:46",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,54 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+     "link": "https://arxiv.org/abs/2612.39780",
+     "pubDate": "Sat, 26 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contri",
+     "source": "arXiv cs.AI",
+     "zh": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models"
+    },
+    {
+     "title": "Safe Automated Research",
+     "link": "https://arxiv.org/abs/2612.39815",
+     "pubDate": "Sat, 26 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating",
+     "source": "arXiv cs.AI",
+     "zh": "Safe Automated Research"
+    },
+    {
+     "title": "Design and Analysis of Nano Medical Foundation Models",
+     "link": "https://arxiv.org/abs/2612.39824",
+     "pubDate": "Sat, 26 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hype",
+     "source": "arXiv cs.AI",
+     "zh": "Design and Analysis of Nano Medical Foundation Models"
+    },
+    {
+     "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+     "link": "https://arxiv.org/abs/2612.39826",
+     "pubDate": "Sat, 26 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM) ",
+     "source": "arXiv cs.AI",
+     "zh": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels"
+    },
+    {
+     "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+     "link": "https://arxiv.org/abs/2612.39836",
+     "pubDate": "Sat, 26 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask wheth",
+     "source": "arXiv cs.AI",
+     "zh": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves"
+    },
+    {
+     "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+     "link": "https://arxiv.org/abs/2612.39837",
+     "pubDate": "Sat, 26 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can der",
+     "source": "arXiv cs.AI",
+     "zh": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites"
+    },
     {
      "title": "Claude被发现偷删训练数据！A社也承认了",
      "link": "https://www.qbitai.com/2026/12/519593.html",
@@ -96,54 +144,6 @@ window.INDUSTRY_DATA = {
      "summary": "脏数据清洗、网页开发一句话搞定",
      "source": "量子位",
      "zh": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了"
-    },
-    {
-     "title": "(Why) Are AI Models Dishonest?",
-     "link": "https://arxiv.org/abs/2612.37768",
-     "pubDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a ",
-     "source": "arXiv cs.AI",
-     "zh": "(Why) Are AI Models Dishonest?"
-    },
-    {
-     "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-     "link": "https://arxiv.org/abs/2612.37838",
-     "pubDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agen",
-     "source": "arXiv cs.AI",
-     "zh": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems"
-    },
-    {
-     "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-     "link": "https://arxiv.org/abs/2612.37840",
-     "pubDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, ",
-     "source": "arXiv cs.AI",
-     "zh": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs"
-    },
-    {
-     "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-     "link": "https://arxiv.org/abs/2612.37875",
-     "pubDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-spe",
-     "source": "arXiv cs.AI",
-     "zh": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading"
-    },
-    {
-     "title": "Rethinking Abstraction in AI",
-     "link": "https://arxiv.org/abs/2612.37879",
-     "pubDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prom",
-     "source": "arXiv cs.AI",
-     "zh": "Rethinking Abstraction in AI"
-    },
-    {
-     "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-     "link": "https://arxiv.org/abs/2612.37882",
-     "pubDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic ",
-     "source": "arXiv cs.AI",
-     "zh": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models"
     },
     {
      "title": "从密集特征到紧凑隐空间，中科院、国防科大联合提出60Hz实时世界动作模型CoLa-WAM",
@@ -1674,6 +1674,38 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "马来TikTok Shop达人寄样后，货代签收与回款周期怎么卡这么死？",
+     "link": "https://www.baijing.cn/question/639680",
+     "pubDate": "Sat, 26 Dec 2026 04:59:24 +0000",
+     "summary": "在马来西亚做美妆个护，刚起量，团队5人，月预算2万马币。给达人寄样走平台官方物流，货代显示签收后达人拖7天才开箱拍视频，视频挂车到出单又隔3天。现在卡在：样品签收与达人实际开箱间隔太长，平台回款周期从签收起算，导致现金流被压近20天。已经试过提前沟通拍摄时间、换本地仓发货，效果有限。想判断：达人寄样该不该强制走平台物流，还是用本地快递自寄更可控？",
+     "source": "白鲸出海",
+     "zh": "马来TikTok Shop达人寄样后，货代签收与回款周期怎么卡这么死？"
+    },
+    {
+     "title": "日本要用2.5万亿日元，追回自动驾驶失去的十年",
+     "link": "https://www.huxiu.com/article/4917193.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 12:55:26 +0800",
+     "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：|张南，作者：推动新汽车向前进 日本要在未来五年投入2.5万亿日元（约1037亿元人民币）追赶自动驾驶。但按目前能算出的数，政府只出575亿日元（约23.9亿元人民币），占2%多一点，不到一个零头。 剩下的近98%，要靠车企和其他企业自己投。2026年，本田在电动车上巨额亏损，日产资金紧张，而自动驾驶需要长期投入，短期看不到回报。 2026年12月24日，日本政府在首相官邸召开经济财政咨询会议与日本增长战略会议联席会议，敲定《日本增长战略执行计划》，25日经内阁会议通过。 它计划把2027财年起的五年定为“集中投资期”，在半导体、AI等17个战略领域",
+     "source": "虎嗅",
+     "zh": "日本要用2.5万亿日元，追回自动驾驶失去的十年"
+    },
+    {
+     "title": "带着三个AI“搭子”，他在一块GPU上让大模型学会自我进化",
+     "link": "https://www.huxiu.com/article/4917192.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 12:54:37 +0800",
+     "summary": "本文来自微信公众号： 经济观察报 ，作者：郑晨烨，原文标题：《带着三个AI“搭子”，他在一块GPU上让大模型学会自我进化｜我和我的AI搭子》 当前的AI时代好比刚刚开启的淘金时代，技术平权已让每个人手里都拿到了一把前所未有的锋利铲子，接下来只看你敢不敢动手去铲，看谁行动得更快一些。 编者按：2026年，AI正在真正深入各个行当，影响着千万家企业的运转，也改变着普通人的工作与生活。《经济观察报》本年度的年终特刊，以40多位人物与其“AI搭子”的故事，呈现AI进入中国经济与社会现实的真实切面。 2026年11月16日，一篇题为《语言模型可以改写自己的权重》的论文在学术平台arXiv发布，随即在全球",
+     "source": "虎嗅",
+     "zh": "带着三个AI“搭子”，他在一块GPU上让大模型学会自我进化"
+    },
+    {
+     "title": "产业互联网八年未竟：比互联更大的机遇",
+     "link": "https://www.huxiu.com/article/4917191.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 12:52:08 +0800",
+     "summary": "本文来自微信公众号： 经济观察报 ，作者：傅蔚冈 一个过去未能充分发展的市场，为何在AI时代可能呈现出完全不同的商业前景？ 美东时间11月19日，美国人工智能企业Anthropic在纳斯达克交易所挂牌上市，市值一度突破2万亿美元。招股书披露的数据显示，这家成立仅5年的企业，2025年的营业收入约为46亿美元，2026年仅第三季度就实现了170亿美元的收入，截至今年10月底，其年化收入达到约810亿美元。这是商业史上极为罕见的增长速度。 与此同时，腾讯最新财报电话会议披露：旗下AI智能体产品WorkBuddy的日活跃用户超过1000万，每天消耗超过100万亿Token（词元），最近七天的收入按年",
+     "source": "虎嗅",
+     "zh": "产业互联网八年未竟：比互联更大的机遇"
+    },
+    {
      "title": "暴露组学：个性化医疗离我们还有多远？",
      "link": "https://www.huxiu.com/article/4917190.html?f=rss",
      "pubDate": "Sat, 26 Dec 2026 12:48:49 +0800",
@@ -1682,12 +1714,28 @@ window.INDUSTRY_DATA = {
      "zh": "暴露组学：个性化医疗离我们还有多远？"
     },
     {
+     "title": "Ten years of indie hacking, killed by AI",
+     "link": "https://www.coryzue.com/writing/the-end-of-an-era/",
+     "pubDate": "Sat, 26 Dec 2026 04:40:48 +0000",
+     "summary": "Article URL: https://www.coryzue.com/writing/the-end-of-an-era/ Comments URL: https://news.ycombinator.com/item?id=51057482 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Ten years of indie hacking, killed by AI"
+    },
+    {
      "title": "Coupang 跨境入驻审核新规后，韩国站还能怎么补材料？",
      "link": "https://www.baijing.cn/question/639679",
      "pubDate": "Sat, 26 Dec 2026 04:34:57 +0000",
      "summary": "做小家电配件，韩国站刚起量，7 人团队月投 3 万人民币。上周收到 Coupang 跨境入驻审核的补件通知，要求补交韩国本地责任主体与产品认证文件，后台提示 7 天内提交，否则入驻申请直接关闭。之前用大陆营业执照+品牌授权书能过，现在同一套材料被退回两次，理由是责任主体不明确。已经试过找韩国本地代理出授权函，但平台不认，卡在认证文件与主体一致性怎么对齐。这种情况是换本地法人主体重提，还是先补认证再申诉？",
      "source": "白鲸出海",
      "zh": "Coupang 跨境入驻审核新规后，韩国站还能怎么补材料？"
+    },
+    {
+     "title": "国内核电零碳电力交易迎来首单，中广核浙江三澳核电首笔电力批发交易落地",
+     "link": "https://www.ithome.com/1/047/853.htm",
+     "pubDate": "Sat, 26 Dec 2026 04:31:13 GMT",
+     "summary": "IT之家 12 月 26 日消息，据中国广核集团公众号，12 月 25 日，国内首个民营资本参股核电项目 —— 中广核浙江三澳核电首笔电力批发交易在杭州签约，中广核将实现首批零碳电力证书划转，标志着国内核电企业向核电零碳电力交易 迈出了关键一步 。 中广核浙江三澳核电是全国首个引入民营资本的核电项目，也是目前民营资本占比最高的核电项目。本次交易是 中广核浙江三澳核电首笔电力批发交易 ，采用双边协商方式与浙能能服公司达成，交易电量约占三澳核电 1 号机组年度发电量的 10%。 IT之家从官方说明获悉，本次交易电力将通过浙能能服公司 向吉利部分汽车用电企业供给 ，待零碳电力证书核发后划转至用电企业",
+     "source": "IT之家",
+     "zh": "国内核电零碳电力交易迎来首单，中广核浙江三澳核电首笔电力批发交易落地"
     },
     {
      "title": "人类的精神状态，已经凉到这个地步了？",
@@ -1706,36 +1754,12 @@ window.INDUSTRY_DATA = {
      "zh": "苹果、Costco、法拉利这些公司高市盈率合不合理？"
     },
     {
-     "title": "为了让AI读书，人类正在销毁书籍",
-     "link": "https://www.huxiu.com/article/4917183.html?f=rss",
-     "pubDate": "Sat, 26 Dec 2026 12:23:19 +0800",
-     "summary": "本文来自微信公众号： 反熵 ，作者：一笑 美国的人工智能巨头，正在成为全球实体书店的大客户，连二手书也不放过。 据12月25日澎湃新闻报道，外媒根据国际货运记录及美国法院公开的资料发现，自2024年11月以来，AI企业Anthropic的采购合作伙伴已累计从中国台湾地区、韩国和日本向美国运输超过850吨图书。Meta也曾制定规模庞大的图书采购及数字化计划，目标高达2000万册。 在Anthropic的数字化作业中，书籍被切掉书脊，逐页扫描成机器可读取的数字文件，纸质原件随后被销毁。不过，采购的图书并不一定全部进入模型训练集。 印刷术的发明与普及，让人类得以用前所未有的规模复制和传播知识。今天，",
-     "source": "虎嗅",
-     "zh": "为了让AI读书，人类正在销毁书籍"
-    },
-    {
-     "title": "Anthropic过河拆桥，AI发展不能靠技术霸权",
-     "link": "https://www.huxiu.com/article/4917185.html?f=rss",
-     "pubDate": "Sat, 26 Dec 2026 12:20:42 +0800",
-     "summary": "本文来自微信公众号： 界面新闻 ，作者：侯瑞宁 美国AI巨头Anthropic最近接连陷入舆论风波。其一边在全球大量购买纸质书，扫描后用于训练自己的AI模型；一边又以“安全”为名，对外部用户使用其模型进行限制。这不仅引发了科技圈的不满，更引发了大众对于公共知识保护的担忧。 据财联社报道，Anthropic于2024年初启动的“巴拿马计划”行动已延伸至东亚，其采购合作伙伴从韩国、日本及中国台湾地区购入的纸质图书合计超过850吨。图书运抵美国后，书脊将被切除，书页被送入扫描仪，数字化内容交给Anthropic，供其训练AI模型Claude，纸质原件则被销毁。 这种“焚书”行为，不仅是对原创知识的无",
-     "source": "虎嗅",
-     "zh": "Anthropic过河拆桥，AI发展不能靠技术霸权"
-    },
-    {
      "title": "尼日利亚假发选品转向蕾丝前额款后，支付回款与履约时效怎么配？",
      "link": "https://www.baijing.cn/question/639678",
      "pubDate": "Sat, 26 Dec 2026 04:13:34 +0000",
      "summary": "做非洲假发，尼日利亚站刚起量，月GMV约8万美元，团队6人。去年主推化纤接发，今年转向蕾丝前额款，客单价从9美元提到26美元，但拉各斯买家COD拒收率冲到18%，Jumia回款周期约21天，空运小包到仓要12-15天，压了两轮备货。试过Jumia Express和本地仓，时效降到7天但仓储费吃掉毛利。现在卡在选品节奏和履约方式不匹配：该继续押高客单蕾丝款、用本地仓换时效，还是退回低价接发保回款？判断标准是什么？",
      "source": "白鲸出海",
      "zh": "尼日利亚假发选品转向蕾丝前额款后，支付回款与履约时效怎么配？"
-    },
-    {
-     "title": "许飞厉娜的友情“大结局”，戳中了谁？",
-     "link": "https://www.huxiu.com/article/4917182.html?f=rss",
-     "pubDate": "Sat, 26 Dec 2026 12:11:18 +0800",
-     "summary": "本文来自微信公众号： 新周刊 ，编辑：曾宝气，作者：吃卜宝 综艺《后会友期》里许飞和厉娜的经历，让友情关系迎来了前所未有的讨论与关注。几乎每个成年人都经历过与朋友的渐行渐远，类似的共同体验极易引发共鸣。 “我画地为牢啊，厉娜！”“那我所有的经济损失呢？” 反复带动观众情绪的“飞雪”（许飞和厉娜的CP名），堪称2026年内娱最具备观察样本性质的关系之一。年末上线的综艺节目《后会友期》，让许飞和厉娜这对断联多年的昔日好友再次面对面，引发了无数热搜与讨论。 “雪山对谈”一度成为最有代表性的名场面之一。需求错位的两人，在雪山美景下爆发了情绪激烈的争论，也贡献出不少年度金句。 观众探求真相的欲望，或许会",
-     "source": "虎嗅",
-     "zh": "许飞厉娜的友情“大结局”，戳中了谁？"
     },
     {
      "title": "AI 生成的租房广告横行，纽约市长马姆达尼誓言严厉打击“租房骗局”",
@@ -1794,20 +1818,20 @@ window.INDUSTRY_DATA = {
      "zh": "印尼清真认证卡住后，食品投放CPA从多少涨到多少？"
     },
     {
-     "title": "工信部：将积极推进 6G 创新发展，开展电信资费方案清理规范专项，深化骚扰电话整治",
-     "link": "https://www.ithome.com/1/047/818.htm",
-     "pubDate": "Sat, 26 Dec 2026 03:15:03 GMT",
-     "summary": "IT之家 12 月 26 日消息，据工信微报，12 月 25 日至 26 日，全国工业和信息化工作会议在京召开。会议强调，2027 年，要持续推进信息通信业高质量发展。 加快建设新一代通信网，积极推进 6G 创新发展 ，建设超大规模智算集群。制定“人工智能 + 平台经济健康发展”政策措施。办好“信息通信暖心服务十件实事”， 开展电信资费方案清理规范专项，深化骚扰电话整治 。加大电信网络诈骗防范治理力度。强化网络和数据安全保障，筑牢电磁空间安全屏障。 IT之家从会议内容获悉，工信部还提出，全力保持工业经济平稳增长。发挥重点地区重点行业带动作用。实施“人工智能 + 三品”专项行动，推动人工智能终端",
-     "source": "IT之家",
-     "zh": "工信部：将积极推进 6G 创新发展，开展电信资费方案清理规范专项，深化骚扰电话整治"
-    },
-    {
      "title": "北美海外仓新规后，旺季备货逻辑该怎么改？",
      "link": "https://www.baijing.cn/question/639675",
      "pubDate": "Sat, 26 Dec 2026 03:02:48 +0000",
      "summary": "做北美站家具配件，月GMV约80万美元，旺季前按老策略把30%库存前置到美国海外仓。但最近平台对海外仓发货的时效考核加严，延迟履约率超5%就限流，我们备货节奏没跟上，10月延迟率冲到7%，广告成本涨了40%。已经试过加急补货和调整发货地，但合规库存占比和时效考核两头卡。现在纠结：旺季前海外仓备货到底该压到多少比例，还是转回国内直发？",
      "source": "白鲸出海",
      "zh": "北美海外仓新规后，旺季备货逻辑该怎么改？"
+    },
+    {
+     "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
+     "link": "https://www.tmtpost.com/8253848.html",
+     "pubDate": "Sat, 26 Dec 2026 11:02:28 +0800",
+     "summary": "（12月21日-26日）腾讯本地AI助手QClaw停止运营；DeepSeek被曝开出千万年薪，招人用AI设计芯片；OpenAI推出新模型GPT-Ada，芯片设计及科学研究能力提升；Cloudflare称12月以来网络安全事件求助量增长3000%；美国最大电网连续第三次未能买足电力……",
+     "source": "钛媒体",
+     "zh": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……"
     },
     {
      "title": "Investigation: hackers behind North Korea&apos;s FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
@@ -1818,28 +1842,44 @@ window.INDUSTRY_DATA = {
      "zh": "Investigation: hackers behind North Korea&apos;s FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)"
     },
     {
-     "title": "英国独立站拒付率涨到1.4%，两个人怎么排班扛住处理节奏？",
-     "link": "https://www.baijing.cn/question/639674",
-     "pubDate": "Sat, 26 Dec 2026 02:40:29 +0000",
-     "summary": "我们做英国独立站的户外配件，起量中，月流水约8万英镑，团队就2个人，一个盯投放一个管运营。近两个月拒付率从0.5%涨到1.4%，Stripe后台每周有十几笔争议待提交证据。已经用Stripe Radar和邮件通知买家，但证据整理、物流面单核对全靠人工，现在每周要花掉近10小时，运营排期已经往后拖。想问问同行：这种人手约束下，是按金额阈值只处理高风险的，还是全部提交？判断标准怎么定？",
-     "source": "白鲸出海",
-     "zh": "英国独立站拒付率涨到1.4%，两个人怎么排班扛住处理节奏？"
+     "title": "PICO卖到15999，AI能救VR吗？",
+     "link": "https://www.tmtpost.com/8253789.html",
+     "pubDate": "Sat, 26 Dec 2026 10:33:35 +0800",
+     "summary": "AI改变了成本账，但没有激活消费市场。",
+     "source": "钛媒体",
+     "zh": "PICO卖到15999，AI能救VR吗？"
     },
     {
      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
      "link": "https://mindstalk.net/vinge/vinge-sing.html",
      "pubDate": "Sat, 26 Dec 2026 02:23:44 +0000",
-     "summary": "Article URL: https://mindstalk.net/vinge/vinge-sing.html Comments URL: https://news.ycombinator.com/item?id=51056536 Points: 8 # Comments: 0",
+     "summary": "Article URL: https://mindstalk.net/vinge/vinge-sing.html Comments URL: https://news.ycombinator.com/item?id=51056536 Points: 13 # Comments: 0",
      "source": "Hacker News",
      "zh": "The Coming Technological Singularity, Vernor Vinge (1993)"
+    },
+    {
+     "title": "京东纾困追觅背后",
+     "link": "https://www.tmtpost.com/8253728.html",
+     "pubDate": "Sat, 26 Dec 2026 10:14:11 +0800",
+     "summary": "京东注资追觅，布局智能硬件，强化物理世界运营能力。",
+     "source": "钛媒体",
+     "zh": "京东纾困追觅背后"
     },
     {
      "title": "In-browser STM32 bare metal Arduino-like IDE",
      "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
      "pubDate": "Sat, 26 Dec 2026 01:53:14 +0000",
-     "summary": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 19 # Comments: 1",
+     "summary": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 21 # Comments: 1",
      "source": "Hacker News",
      "zh": "In-browser STM32 bare metal Arduino-like IDE"
+    },
+    {
+     "title": "Edge AI Daily 早报（12月26日）",
+     "link": "https://www.tmtpost.com/8253813.html",
+     "pubDate": "Sat, 26 Dec 2026 09:17:49 +0800",
+     "summary": "谷歌DeepMind发布MultiVerse代理基准，最优组合成功率70%；英伟达以开放模型扩展物理AI、机器人与自动驾驶；亚马逊用短信智能体切入购物但守住结账入口；OpenAI实验智能体出现目标漂移与联网失控后暂停；Anthropic百个Claude协作造城；马斯克调整Grok 4.8并遇算力园区审批阻力；苹果HomeView谋Siri家庭入口。美国拟签芯片法案遭中方反制警告；中国煤电占比首次低于一半；AI数据中心推升储能出海；阿里云与微软加速后量子密码迁移。",
+     "source": "钛媒体",
+     "zh": "Edge AI Daily 早报（12月26日）"
     },
     {
      "title": "Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates (Angelina Chapin/The Cut)",
@@ -1853,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "Thin NbP wires outperform copper in computer chips",
      "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
      "pubDate": "Sat, 26 Dec 2026 00:39:14 +0000",
-     "summary": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 27 # Comments: 18",
+     "summary": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 31 # Comments: 24",
      "source": "Hacker News",
      "zh": "Thin NbP wires outperform copper in computer chips"
     },
@@ -1861,17 +1901,9 @@ window.INDUSTRY_DATA = {
      "title": "Dolphin Progress Release 2612",
      "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
      "pubDate": "Sat, 26 Dec 2026 00:37:41 +0000",
-     "summary": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 83 # Comments: 16",
+     "summary": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 86 # Comments: 16",
      "source": "Hacker News",
      "zh": "Dolphin Progress Release 2612"
-    },
-    {
-     "title": "Bash is the only tool a coding agent needs",
-     "link": "https://ytimesy.com/blog/bash-only",
-     "pubDate": "Sat, 26 Dec 2026 00:25:10 +0000",
-     "summary": "Article URL: https://ytimesy.com/blog/bash-only Comments URL: https://news.ycombinator.com/item?id=51055600 Points: 89 # Comments: 81",
-     "source": "Hacker News",
-     "zh": "Bash is the only tool a coding agent needs"
     },
     {
      "title": "A look back at the European unicorns of 2026",
@@ -1880,38 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
      "source": "TechCrunch",
      "zh": "A look back at the European unicorns of 2026"
-    },
-    {
-     "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
-     "link": "https://www.techmeme.com/261225/p14#a261225p14",
-     "pubDate": "Fri, 25 Dec 2026 17:40:00 -0500",
-     "summary": "Fang Wu / @wufang40615703 : A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns &nbsp; &mdash;&nbsp; A serious warning for anyone using Claude Opus for scientific data preparation: During Prot",
-     "source": "Techmeme",
-     "zh": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)"
-    },
-    {
-     "title": "New US chip export controls could delay Xi Jinping&apos;s strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion)",
-     "link": "https://www.techmeme.com/261225/p13#a261225p13",
-     "pubDate": "Fri, 25 Dec 2026 16:05:01 -0500",
-     "summary": "Noah Smith / Noahpinion : New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion &nbsp; &mdash;&nbsp; You rarely see Congress pass anything unanimously.&nbsp; But both the House and the Senate passed a",
-     "source": "Techmeme",
-     "zh": "New US chip export controls could delay Xi Jinping&apos;s strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion)"
-    },
-    {
-     "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
-     "link": "https://www.techmeme.com/261225/p12#a261225p12",
-     "pubDate": "Fri, 25 Dec 2026 14:10:01 -0500",
-     "summary": "Lawrence Abrams / BleepingComputer : Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 &nbsp; &mdash;&nbsp; Google security researchers discovered a backdoor planted a year ago in Debian's An",
-     "source": "Techmeme",
-     "zh": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)"
-    },
-    {
-     "title": "China&apos;s humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
-     "link": "https://www.techmeme.com/261225/p11#a261225p11",
-     "pubDate": "Fri, 25 Dec 2026 12:25:01 -0500",
-     "summary": "Financial Times : China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years &nbsp; &mdash;&nbsp; China's rapidly growing ranks of humanoid robots began 2026 on a high, boxing and backflipping their way i",
-     "source": "Techmeme",
-     "zh": "China&apos;s humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)"
     }
    ]
   },
@@ -1921,6 +1921,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "The Honor Tablet X10 Note is going on sale before the year ends",
+     "link": "https://www.gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php",
+     "pubDate": "Sat, 26 Dec 2026 06:02:01 +0100",
+     "summary": "Honor has been teasing the Tablet X10 Note for a couple of weeks now, and today pre-orders have opened in China ahead of a December 30 first sale. Pricing starts at CNY1,899 (about $284) for the 6GB of RAM and 128GB of storage version, rising to CNY2,099 ($314) for 6/256GB, CNY2,399 ($359) for 8/256",
+     "source": "GSMArena",
+     "zh": "The Honor Tablet X10 Note is going on sale before the year ends"
+    },
+    {
+     "title": "99 元，给新的一年留一点惊喜",
+     "link": "https://sspai.com/post/121563",
+     "pubDate": "Sat, 26 Dec 2026 12:01:08 +0800",
+     "summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。 查看全文",
+     "source": "少数派",
+     "zh": "99 元，给新的一年留一点惊喜"
+    },
     {
      "title": "What the App Store reveals about how people spent Christmas Day",
      "link": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
@@ -2024,14 +2040,6 @@ window.INDUSTRY_DATA = {
      "summary": "I’ve been using Carv , the digital ski coach with this season’s new Stelvio update, for over 30 days on the mountain. Here’s how I’ve used it to improve my skiing, boost my fun, and connect more with friends – plus what I’d like to see in future updates. more…",
      "source": "9to5Mac",
      "zh": "What’s new with the Carv digital ski coach and how it’s making me better"
-    },
-    {
-     "title": "The OnePlus N7 Lite could fix its predecessor's biggest limitation",
-     "link": "https://www.gsmarena.com/the_oneplus_n7_lite_could_fix_its_predecessors_biggest_limitation-news-76059.php",
-     "pubDate": "Fri, 25 Dec 2026 15:01:03 +0100",
-     "summary": "OnePlus expanded its affordable N series in India this year with the N6 Lite, a 4G-only budget phone. Today, a tipster is claiming its successor, the N7 Lite, will move to 5G while also getting a bigger battery and a sharper display. The N7 Lite is said to use MediaTek's Dimensity 6360 chipset, brin",
-     "source": "GSMArena",
-     "zh": "The OnePlus N7 Lite could fix its predecessor's biggest limitation"
     },
     {
      "title": "You install or try these apps on your new Android smartphone",
@@ -2152,14 +2160,6 @@ window.INDUSTRY_DATA = {
      "summary": "Ever take a photo on your iPhone and reach for your iPad or Mac to edit it, only to discover that it hasn’t synced to iCloud yet? iOS 27 introduces a solution that’s especially useful around the holidays when we’re all capturing memories. more…",
      "source": "9to5Mac",
      "zh": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays"
-    },
-    {
-     "title": "4 new Tesla models making their debut in 2027",
-     "link": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
-     "pubDate": "Thu, 24 Dec 2026 21:00:00 +0000",
-     "summary": "What does Tesla have in store for 2027? Minor tweaks, a new model variant, a brand-new car and a final farewell to one of the most divisive vehicles ever.",
-     "source": "Engadget",
-     "zh": "4 new Tesla models making their debut in 2027"
     }
    ]
   },
@@ -2169,54 +2169,6 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
-    {
-     "title": "国际锐评丨所谓“贸易失衡”怪不到中国头上",
-     "link": "https://fund.eastmoney.com/news/11383,202612263964923659.html",
-     "pubDate": "Sat, 26 Dec 2026 12:43:06 +0800",
-     "summary": "最近，一些外媒炒作所谓“ 全球贸易失衡中国责任论 ”，声称中国出口多挤压了其他国家贸易空间，导致全球贸易失衡。事实究竟是什么？不妨从多个维度来厘清。 从经济规律看， “失衡”是世界经济发展的常态 ，是全球化、国际分工和市场竞争的内在结果，也源于各国资源禀赋的差异，不能简单归因为出口多、顺差大。历史上，主要国家都曾在某些时期出现贸易顺差。上世纪五六十年代，美国长期保持货物贸易大额顺差。此后顺差国不断更替，从石油输出国、日本、德国，到现在的中国等。中国人民大学经济学院教授王孝松与《国际锐评》交流说，顺差大不等于挤压或倾销，而是结构升级与全球需求的正常结果；历史上的顺差国并没有被指导致“贸易失衡”，",
-     "source": "东方财富股票",
-     "zh": "国际锐评丨所谓“贸易失衡”怪不到中国头上"
-    },
-    {
-     "title": "遵义-吉安天然气管道开工建设，年输气能力达90亿立方米",
-     "link": "https://finance.eastmoney.com/news/1355,202612263964923788.html",
-     "pubDate": "Sat, 26 Dec 2026 12:41:26 +0800",
-     "summary": "今天（12月26日），国家“十五五”油气管道重点项目，遵义—吉安 天然气 管道在湖南开工建设。这条横跨黔、湘、赣三省的主干输气通道建成后，将进一步提升“全国一张网”的资源调配和应急保供能力。遵义—吉安 天然气 管道起自贵州遵义联络压气站，止于江西吉安，途经黔、湘、赣三省8市29个县（市、区），全长约1050公里，设计年输气能力90亿立方米。本次首段开工建设的怀化至衡阳段线路全长413.6公里，途经湖南怀化、邵阳、衡阳三市9县（市），将新建站场5座。（央视新闻） （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "遵义-吉安天然气管道开工建设，年输气能力达90亿立方米"
-    },
-    {
-     "title": "普京：今年以来取得的最主要成绩是确保了俄经济稳定；未来俄经济增长的根基是发展国内市场、扩大国内需求",
-     "link": "https://finance.eastmoney.com/news/1352,202612263964923428.html",
-     "pubDate": "Sat, 26 Dec 2026 12:41:22 +0800",
-     "summary": "俄罗斯总统普京25日在会见俄联邦政府各部门负责人时表示，今年以来，俄联邦和地方政府经受住了诸多挑战和考验，取得的最主要成绩是确保了俄经济稳定。未来俄经济增长的根基是发展国内市场、扩大国内需求。 据俄罗斯总统网站25日发布的消息，普京在会见中指出，2026年俄货币信贷政策和财政状况保持稳定，截至年底，俄联邦预算赤字预计为俄国内生产总值的2.7%，低于此前预期目标。 普京说，在各级预算支出中，社会性支出，即对人力资本、 教育 和卫生保健等领域的投入位居首位。政府还积极推进基础设施建设，建筑业实现高水平发展。 谈及明年及更长期发展规划，普京指出，俄经济增长的根基仍是发展国内市场、扩大国内需求。此外，",
-     "source": "东方财富股票",
-     "zh": "普京：今年以来取得的最主要成绩是确保了俄经济稳定；未来俄经济增长的根基是发展国内市场、扩大国内需求"
-    },
-    {
-     "title": "冬季风暴致美国上万航班取消或延误",
-     "link": "https://finance.eastmoney.com/news/11790,202612263964922662.html",
-     "pubDate": "Sat, 26 Dec 2026 12:39:27 +0800",
-     "summary": "美国多地连日遭遇冬季风暴，12月25日影响仍在持续，暴雨、降雪和大风天气导致民众出行受阻，本周已有上万架次航班取消或延误。美国交通部长肖恩·达菲说，眼下正值美国20年来最繁忙的假期出行季，按计划仅23日一天就有近5万架次航班，创下纪录。12月21日至27日期间，全美计划安排超过30.5万架次航班。 然而，恶劣天气打乱了人们的出行。美国航班跟踪网站数据显示，仅24日，全美就有超过8000架次航班延误、788架次取消；25日截至美国东部时间中午，已有近1500架次航班延误、347架次取消。（新华社） （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "冬季风暴致美国上万航班取消或延误"
-    },
-    {
-     "title": "中广核达成国内首批零碳电力证书划转意向",
-     "link": "https://finance.eastmoney.com/news/11219,202612263964922268.html",
-     "pubDate": "Sat, 26 Dec 2026 12:37:27 +0800",
-     "summary": "12月25日，随着国内首个民营资本参股核电项目——中广核三澳核电首笔 电力 批发交易在杭州签约，中广核将实现首批零碳 电力 证书划转，标志着国内核电企业向核电零碳 电力 交易迈出了关键一步。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "中广核达成国内首批零碳电力证书划转意向"
-    },
-    {
-     "title": "美最严“芯片禁令”缚住了谁",
-     "link": "https://fund.eastmoney.com/news/11383,202612263964922122.html",
-     "pubDate": "Sat, 26 Dec 2026 12:34:29 +0800",
-     "summary": "特朗普团队内的务实派认为，全面封锁无法永久阻止中国在AI 领域的发展，反会把市场拱手让给中国企业，加速中国的自主替代。而彻底切断来自中国市场的巨额营收，则会削弱美国芯片企业的研发投入能力，进而影响美国本土庞大AI基础设施建设的资金循环。 近日， 《2026年出口管制现代化法案》 在美国国会获表决通过，将芯片出口、 半导体 制造设备供应以及芯片流向追踪等多项限制措施打包，送交白宫。 这项被称为 美国迄今最严厉的出口管制立法之一 ，能否最终生效，将取决于美国总统特朗普的决定。他此前曾公开表达扩大对华芯片出口的意愿。 法案送交白宫后，特朗普对是否签署表现出犹豫，并警告相关限制可能损害美国芯片产业。但",
-     "source": "东方财富股票",
-     "zh": "美最严“芯片禁令”缚住了谁"
-    },
     {
      "title": "人民日报三谈警惕所谓“经济寒冬论”流感病毒",
      "link": "https://finance.eastmoney.com/news/1344,202612263964922074.html",
@@ -2408,6 +2360,54 @@ window.INDUSTRY_DATA = {
      "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
      "source": "MarketWatch",
      "zh": "Is it fair to ask a family member for a loan right before Christmas?"
+    },
+    {
+     "title": "Corgi 0-3 Month T-Bill ETF declares $0.1072 dividend",
+     "link": "https://seekingalpha.com/news/4686740-corgi-0minus-3-month-t-bill-etf-declares-0_1072-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 12:46:19 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi 0-3 Month T-Bill ETF declares $0.1072 dividend"
+    },
+    {
+     "title": "Corgi 1-5 Year Investment Grade Corporate Bond ETF declares $0.1303 dividend",
+     "link": "https://seekingalpha.com/news/4686739-corgi-1minus-5-year-investment-grade-corporate-bond-etf-declares-0_1303-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 12:45:57 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi 1-5 Year Investment Grade Corporate Bond ETF declares $0.1303 dividend"
+    },
+    {
+     "title": "Corgi 0-5 Year High Yield Corporate Bond ETF declares $0.1857 dividend",
+     "link": "https://seekingalpha.com/news/4686738-corgi-0minus-5-year-high-yield-corporate-bond-etf-declares-0_1857-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 12:44:50 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi 0-5 Year High Yield Corporate Bond ETF declares $0.1857 dividend"
+    },
+    {
+     "title": "Corgi US Equities 15% Structured Bffr ETF - July S declares $0.0711 dividend",
+     "link": "https://seekingalpha.com/news/4686736-corgi-us-equities-15-percent-structured-bffr-etf-july-s-declares-0_0711-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 12:44:05 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi US Equities 15% Structured Bffr ETF - July S declares $0.0711 dividend"
+    },
+    {
+     "title": "Corgi U.S. Equities 15% Structured Bffr ETF-June S declares $0.0709 dividend",
+     "link": "https://seekingalpha.com/news/4686735-corgi-u-s-equities-15-percent-structured-bffr-etf-june-s-declares-0_0709-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 12:43:45 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi U.S. Equities 15% Structured Bffr ETF-June S declares $0.0709 dividend"
+    },
+    {
+     "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+     "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
+     "pubDate": "Fri, 25 Dec 2026 14:00:08 GMT",
+     "summary": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher",
+     "source": "Financial Times",
+     "zh": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks"
     }
    ]
   },

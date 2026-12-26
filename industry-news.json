@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/26 07:51:52",
+ "generated_at": "2026/12/26 08:11:50",
  "recent_days": 7,
  "industries": [
   {
@@ -1756,7 +1756,7 @@
      "title": "150 Years of the Telephone",
      "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
      "pubDate": "Fri, 25 Dec 2026 22:34:07 +0000",
-     "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 22 # Comments: 3",
+     "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 25 # Comments: 4",
      "source": "Hacker News",
      "zh": "150 Years of the Telephone"
     },
@@ -1764,9 +1764,17 @@
      "title": "End of an Era",
      "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
      "pubDate": "Fri, 25 Dec 2026 21:29:57 +0000",
-     "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 50 # Comments: 16",
+     "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 72 # Comments: 35",
      "source": "Hacker News",
      "zh": "End of an Era"
+    },
+    {
+     "title": "Show HN: Zr – Ruby compiler written in Ruby",
+     "link": "https://github.com/ryanseys/zr",
+     "pubDate": "Fri, 25 Dec 2026 21:17:37 +0000",
+     "summary": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can co",
+     "source": "Hacker News",
+     "zh": "Show HN: Zr – Ruby compiler written in Ruby"
     },
     {
      "title": "/visualize (open-source skill to visualize anything)",
@@ -1788,7 +1796,7 @@
      "title": "Recreation of the EIM-1 wedding alignment incident",
      "link": "https://heartofthelake.art/",
      "pubDate": "Fri, 25 Dec 2026 20:44:57 +0000",
-     "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 29 # Comments: 26",
+     "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 31 # Comments: 27",
      "source": "Hacker News",
      "zh": "Recreation of the EIM-1 wedding alignment incident"
     },
@@ -1796,17 +1804,9 @@
      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
      "link": "https://github.com/daedlock/hyperbox",
      "pubDate": "Fri, 25 Dec 2026 20:26:59 +0000",
-     "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 86 # Comments: 31",
+     "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 88 # Comments: 33",
      "source": "Hacker News",
      "zh": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
-    },
-    {
-     "title": "I Built a Ruby Compiler",
-     "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-     "pubDate": "Fri, 25 Dec 2026 20:05:39 +0000",
-     "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 72 # Comments: 51",
-     "source": "Hacker News",
-     "zh": "I Built a Ruby Compiler"
     },
     {
      "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
@@ -1905,12 +1905,12 @@
      "zh": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)"
     },
     {
-     "title": "扭亏节点易主、复牌首日遇冷，蓝帆医疗这场交易藏着一套“双向置换”",
-     "link": "https://www.tmtpost.com/8253575.html",
-     "pubDate": "Fri, 25 Dec 2026 20:43:44 +0800",
-     "summary": "一家同时布局健康防护耗材与心脑血管器械的上市公司，其控制权调整，和一家央企合资金融平台股东的股权安排被放进了同一套交易框架之中。",
+     "title": "圣诞十二日？12只值得持有到2027年的“礼物股”",
+     "link": "https://www.tmtpost.com/8253761.html",
+     "pubDate": "Fri, 25 Dec 2026 22:26:27 +0800",
+     "summary": "送你一份小礼物：从罗素1000指数成分股中挑出的12只股票，华尔街如今对它们的青睐程度比一年前更高。",
      "source": "钛媒体",
-     "zh": "扭亏节点易主、复牌首日遇冷，蓝帆医疗这场交易藏着一套“双向置换”"
+     "zh": "圣诞十二日？12只值得持有到2027年的“礼物股”"
     }
    ]
   },
@@ -2169,52 +2169,60 @@
    "total": 13,
    "items": [
     {
-     "title": "金辰股份：融资净买入0元，融资余额1.34亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612263964775594.html",
-     "pubDate": "Sat, 26 Dec 2026 07:43:29 +0800",
-     "summary": "交易所最新数据显示，金辰股份于2026年12月25日获融资买入0元，融资偿还0元， 当日融资净买入0元。 目前，该股融资余额1.34亿，占流通市值比例为4.19%。 该股当日无融券交易。目前，该股融券余量6500股，融券余额15.03万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "title": "思科瑞：融资净买入0元，融资余额2165.02万元",
+     "link": "https://stock.eastmoney.com/news/1697,202612263964871536.html",
+     "pubDate": "Sat, 26 Dec 2026 07:57:40 +0800",
+     "summary": "交易所最新数据显示， 思科瑞 于2026年12月25日获融资买入0元，融资偿还0元， 当日融资净买入0元。 目前，该股融资余额2165.02万，占流通市值比例为0.87%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
      "source": "东方财富股票",
-     "zh": "金辰股份：融资净买入0元，融资余额1.34亿元"
+     "zh": "思科瑞：融资净买入0元，融资余额2165.02万元"
     },
     {
-     "title": "一拖股份：融资净买入0元，融资余额9065.88万元",
-     "link": "https://stock.eastmoney.com/news/1697,202612263964775223.html",
-     "pubDate": "Sat, 26 Dec 2026 07:43:27 +0800",
-     "summary": "交易所最新数据显示，一拖股份于2026年12月25日获融资买入0元，融资偿还0元， 当日融资净买入0元。 目前，该股融资余额9065.88万，占流通市值比例为0.88%。 该股当日无融券交易。目前，该股融券余量8.40万股，融券余额117.85万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "title": "养元饮品：融资净买入0元，融资余额4.3亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612263964871479.html",
+     "pubDate": "Sat, 26 Dec 2026 07:57:39 +0800",
+     "summary": "交易所最新数据显示， 养元饮品 于2026年12月25日获融资买入0元，融资偿还0元， 当日融资净买入0元。 目前，该股融资余额4.30亿，占流通市值比例为1.11%。 该股当日无融券交易。目前，该股融券余量44.68万股，融券余额1371.68万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的",
      "source": "东方财富股票",
-     "zh": "一拖股份：融资净买入0元，融资余额9065.88万元"
+     "zh": "养元饮品：融资净买入0元，融资余额4.3亿元"
     },
     {
-     "title": "亚星锚链：融资净买入0元，融资余额2.63亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612263964775197.html",
-     "pubDate": "Sat, 26 Dec 2026 07:43:27 +0800",
-     "summary": "交易所最新数据显示，亚星锚链于2026年12月25日获融资买入0元，融资偿还0元， 当日融资净买入0元。 目前，该股融资余额2.63亿，占流通市值比例为3.64%。 该股当日无融券交易。目前，该股融券余量32.32万股，融券余额243.05万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "title": "博拓生物：融资净买入0元，融资余额2.52亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612263964871315.html",
+     "pubDate": "Sat, 26 Dec 2026 07:57:36 +0800",
+     "summary": "交易所最新数据显示， 博拓生物 于2026年12月25日获融资买入0元，融资偿还0元， 当日融资净买入0元。 目前，该股融资余额2.52亿，占流通市值比例为4.74%。 该股当日无融券交易。目前，该股融券余量7718股，融券余额27.41万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
      "source": "东方财富股票",
-     "zh": "亚星锚链：融资净买入0元，融资余额2.63亿元"
+     "zh": "博拓生物：融资净买入0元，融资余额2.52亿元"
     },
     {
-     "title": "工商银行：融资净买入0元，融资余额18.66亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612263964775082.html",
-     "pubDate": "Sat, 26 Dec 2026 07:43:25 +0800",
-     "summary": "交易所最新数据显示，工商银行于2026年12月25日获融资买入0元，融资偿还0元， 当日融资净买入0元。 目前，该股融资余额18.66亿，占流通市值比例为0.08%。 该股当日无融券交易。目前，该股融券余量1756.32万股，融券余额1.57亿元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "title": "微电生理：融资净买入0元，融资余额1.93亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612263964871231.html",
+     "pubDate": "Sat, 26 Dec 2026 07:57:35 +0800",
+     "summary": "交易所最新数据显示， 微电生理 于2026年12月25日获融资买入0元，融资偿还0元， 当日融资净买入0元。 目前，该股融资余额1.93亿，占流通市值比例为2.27%。 该股当日无融券交易。目前，该股融券余量5.91万股，融券余额106.74万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保",
      "source": "东方财富股票",
-     "zh": "工商银行：融资净买入0元，融资余额18.66亿元"
+     "zh": "微电生理：融资净买入0元，融资余额1.93亿元"
     },
     {
-     "title": "悦安新材：融资净买入0元，融资余额2.19亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612263964774996.html",
-     "pubDate": "Sat, 26 Dec 2026 07:43:25 +0800",
-     "summary": "交易所最新数据显示，悦安新材于2026年12月25日获融资买入0元，融资偿还0元， 当日融资净买入0元。 目前，该股融资余额2.19亿，占流通市值比例为6.56%。 该股当日无融券交易。目前，该股融券余量1.33万股，融券余额25.47万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "title": "科力远：融资净买入0元，融资余额2.68亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612263964871187.html",
+     "pubDate": "Sat, 26 Dec 2026 07:57:32 +0800",
+     "summary": "交易所最新数据显示，科力远于2026年12月25日获融资买入0元，融资偿还0元， 当日融资净买入0元。 目前，该股融资余额2.68亿，占流通市值比例为5.34%。 该股当日无融券交易。目前，该股融券余量35.83万股，融券余额106.06万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
      "source": "东方财富股票",
-     "zh": "悦安新材：融资净买入0元，融资余额2.19亿元"
+     "zh": "科力远：融资净买入0元，融资余额2.68亿元"
     },
     {
-     "title": "赛特新材：融资净买入0元，融资余额3.03亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612263964774822.html",
-     "pubDate": "Sat, 26 Dec 2026 07:43:23 +0800",
-     "summary": "交易所最新数据显示，赛特新材于2026年12月25日获融资买入0元，融资偿还0元， 当日融资净买入0元。 目前，该股融资余额3.03亿，占流通市值比例为10.04%。 该股当日无融券交易。目前，该股融券余量1.69万股，融券余额30.43万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "title": "旭升集团：融资净买入0元，融资余额6.06亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612263964871088.html",
+     "pubDate": "Sat, 26 Dec 2026 07:57:31 +0800",
+     "summary": "交易所最新数据显示， 旭升集团 于2026年12月25日获融资买入0元，融资偿还0元， 当日融资净买入0元。 目前，该股融资余额6.06亿，占流通市值比例为4.00%。 该股当日无融券交易。目前，该股融券余量37.92万股，融券余额496.75万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担",
      "source": "东方财富股票",
-     "zh": "赛特新材：融资净买入0元，融资余额3.03亿元"
+     "zh": "旭升集团：融资净买入0元，融资余额6.06亿元"
+    },
+    {
+     "title": "业绩预期获大幅上调 16家潜力绩优公司获机构扎堆调研（附名单）",
+     "link": "https://stock.eastmoney.com/news/11134,202612263964721479.html",
+     "pubDate": "Sat, 26 Dec 2026 07:30:00 +0800",
+     "summary": "近期，上交所公布沪市公司2026年年报预约披露时间表，预计率先披露年报的公司受到市场关注。 6家沪市公司2月率先披露年报 根据披露时间表，2月将披露2026年年报的公司有6家。 拔得头筹的是 纺织服饰 行业的 璞源材料 ，公司将于2027年2月2日披露年报。公司在原有精品服装业务基础上新增 锂 电池 粘结剂业务，形成了“ 锂 电池 粘结剂+服装”的双主业经营格局。今年前三季度，公司 净利润同比增长超165% 。12月25日早盘， 璞源材料 涨幅一度逼近8%。 紧随其后的是 农林牧渔 行业的 *ST景谷 ，将于2027年2月19日披露年报，今年前三季度公司扭亏为盈。12月25日，公司涨停。 领先",
+     "source": "东方财富资讯",
+     "zh": "业绩预期获大幅上调 16家潜力绩优公司获机构扎堆调研（附名单）"
     },
     {
      "title": "Finland says downed object was probably a Russian cruise missile",
@@ -2297,6 +2305,14 @@
      "zh": "伊朗警告美国：若再袭将摧毁美在中东AI数据中心，军舰是潜在目标"
     },
     {
+     "title": "培育钻降价带动美国消费者钻戒越买越大 大钻光环褪去后天然小钻石将重获青睐？",
+     "link": "https://finance.eastmoney.com/news/1355,202612263964707354.html",
+     "pubDate": "Sat, 26 Dec 2026 04:41:43 +0800",
+     "summary": "培育钻石 零售价走低，美国一些消费者挑钻戒时，开始选择更大克拉的 培育钻石 。有分析师提出猜想：当大钻光环褪去，市场审美或许会转向小颗天然钻石。 据媒体当地时间24日报道， 培育钻石 零售价下跌，正在改变美国消费者对钻戒大小的看法。培育钻石在实验室里制成，其物理性质、化学成分和晶体结构与天然钻石基本相同。 据报道，钻石行业分析师Paul Zimnisky的数据显示，目前三克拉培育钻石的零售价中位数约为2400美元，过去一年下跌约30%，不到2020年约2.89万美元的十分之一。 品质相近的三克拉天然钻石价格约为5.25万美元， 是培育钻石的约22倍 ，但也比2023年约8.1万美元的高点低了约",
+     "source": "东方财富资讯",
+     "zh": "培育钻降价带动美国消费者钻戒越买越大 大钻光环褪去后天然小钻石将重获青睐？"
+    },
+    {
      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
      "pubDate": "Fri, 25 Dec 2026 20:30:00 GMT",
@@ -2311,6 +2327,14 @@
      "summary": "“Her employer does not offer any retirement plan.”",
      "source": "MarketWatch",
      "zh": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?"
+    },
+    {
+     "title": "AI办公的效率悖论：干活越来越快 下班却未必更早",
+     "link": "https://finance.eastmoney.com/news/1670,202612263964705435.html",
+     "pubDate": "Sat, 26 Dec 2026 03:51:14 +0800",
+     "summary": "用生成式 人工智能 （AI）起草邮件、整理会议纪要，能省下不少时间。但对上班族来说，更快地完成手头的工作，未必就能早点下班。 美国职场数据分析公司ActivTrak旗下的生产力实验室分析了467家企业共9140名知识型员工的电脑使用记录。研究人员按员工使用AI的频率和时长分组，对比了他们今年4月1日至9月25日的工作情况。 研究发现，不使用生成式AI的员工，每天最早和最晚两次办公记录之间平均相隔约7小时35分钟。各组AI用户的平均值则在8小时25分钟至9小时5分钟之间，比前者长约50至90分钟。 下班后回一封邮件，也会拉长时长 这并不意味着AI用户每天多工作了50至90分钟。按照ActivTr",
+     "source": "东方财富资讯",
+     "zh": "AI办公的效率悖论：干活越来越快 下班却未必更早"
     },
     {
      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
@@ -2383,30 +2407,6 @@
      "summary": "中指研究院监测数据显示，截至2026年12月25日，上海招拍挂涉宅用地年内共成交54宗，总成交建面263.02万平方米，成交总价1344.32亿元，多个热门地块以较高溢价率出让。 2026年上海宅地出让（以下简称“土拍”）呈现“总量收缩、单价抬升、冷热两极”的格局。从成交结构来看，上海高价地块的竞争依然激烈，今年溢价率超过30%的地块有5宗，其中达到40%的有两宗。 “今年上海土拍市场，‘总量收缩’主要指出让金规模和...",
      "source": "经济观察网",
      "zh": "上海涉宅用地年内成交1344.32亿元"
-    },
-    {
-     "title": "莫让消费者被“智能推荐”误导",
-     "link": "http://www.eeo.com.cn/2026/1226/1140669.shtml",
-     "pubDate": "Sat, 26 Dec 2026 01:26:13 +0800",
-     "summary": "■李春莲 12月23日，中国互联网络信息中心发布的第58次《中国互联网络发展状况统计报告》显示，我国网络购物用户规模接近十亿，其中近两亿用户使用人工智能（AI）辅助消费决策。这意味着AI已不再只是电商平台的营销工具，而是逐步进入商品筛选、参数比较、需求匹配等消费决策环节，成为影响用户选择的重要因素。 AI助力消费决策，首先带来的是效率提升。面对海量商品、复杂参数和分散评价，消费者往往需要花费大量...",
-     "source": "经济观察网",
-     "zh": "莫让消费者被“智能推荐”误导"
-    },
-    {
-     "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
-     "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
-     "pubDate": "Fri, 25 Dec 2026 14:00:08 GMT",
-     "summary": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher",
-     "source": "Financial Times",
-     "zh": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks"
-    },
-    {
-     "title": "今夜大幅拉升！6.83万人爆仓！两大消息突袭比特币",
-     "link": "https://finance.eastmoney.com/news/1354,202612253964639198.html",
-     "pubDate": "Fri, 25 Dec 2026 21:59:00 +0800",
-     "summary": "比特币持续反弹！ 北京时间25日晚间，加密货币集体拉升。截至发稿， 比特币突破5万美元关口 ，24小时内涨幅超过4%；以太坊涨超3%，价格重返1600美元上方；ZEC涨超9%，Solana涨近3%，XRP涨近5%，BNB涨超1.88%。 CoinGlass数据显示，最近24小时，加密货币全网爆仓人数达 6.83万人 ，爆仓总金额为 4.61亿美元 。其中，空单爆仓超过七成。最大单笔爆仓单发生在Hyperliquid-BTC-USD，价值3213万美元。 市场分析人士指出，比特币近日持续反弹主要有 两个原因 ：一是油价回落使通胀预期有所降温，提振了市场风险偏好；二是AI公司 Anthropic ",
-     "source": "东方财富资讯",
-     "zh": "今夜大幅拉升！6.83万人爆仓！两大消息突袭比特币"
     }
    ]
   },

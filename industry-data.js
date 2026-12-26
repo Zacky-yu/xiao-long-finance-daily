@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/27 01:12:12",
+ "generated_at": "2026/12/27 01:32:11",
  "recent_days": 7,
  "industries": [
   {
@@ -354,6 +354,14 @@ window.INDUSTRY_DATA = {
      "zh": "Agentic AI is Making Memory and Packaging Part of the Compute Problem"
     },
     {
+     "title": "Fable: Lincolnshire Logic",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 14:05:45 +0000",
+     "summary": "179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass […] The post Fable: Lincolnshire Logic appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Fable: Lincolnshire Logic"
+    },
+    {
      "title": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster",
      "link": "https://semiwiki.com/semiconductor-services/flow-accel/377665-no-shortcuts-no-silver-bullets-engineer-the-system-to-deliver-faster/",
      "pubDate": "Thu, 24 Dec 2026 14:00:10 +0000",
@@ -370,12 +378,52 @@ window.INDUSTRY_DATA = {
      "zh": "Spain’s Tech Investment Chief Outlines a Photonics Strategy"
     },
     {
+     "title": "Merry Christmas! But the Web never sleeps…",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 12:00:00 +0000",
+     "summary": "A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. The post Merry Christmas! But the Web never sleeps… appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Merry Christmas! But the Web never sleeps…"
+    },
+    {
      "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
      "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
      "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
      "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
      "source": "EE Times",
      "zh": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia"
+    },
+    {
+     "title": "Renesas and Atom hook up for humanoid robot ICs",
+     "link": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 08:56:55 +0000",
+     "summary": "Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom […] The post Renesas and Atom hook up for humanoid robot ICs appeared first on Electronics Wee",
+     "source": "Electronics Weekly",
+     "zh": "Renesas and Atom hook up for humanoid robot ICs"
+    },
+    {
+     "title": "USA confronting electricity shortages",
+     "link": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:16:21 +0000",
+     "summary": "PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has […] The post USA confronting electricity shortages appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "USA confronting electricity shortages"
+    },
+    {
+     "title": "The role of MRSS in 6G",
+     "link": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:10:06 +0000",
+     "summary": "Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS […] The post The role of MRSS in 6G appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "The role of MRSS in 6G"
+    },
+    {
+     "title": "Qubits running on photons",
+     "link": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:09:18 +0000",
+     "summary": "In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. […] The post Qubits running on photons appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Qubits running on photons"
     },
     {
      "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
-    },
-    {
-     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
-     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
-     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
-     "source": "Semiconductor Engineering",
-     "zh": "Chip Industry Technical Paper Roundup: Dec. 23"
-    },
-    {
-     "title": "Blog Review: Dec. 23",
-     "link": "https://semiengineering.com/blog-review-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
-     "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Blog Review: Dec. 23"
-    },
-    {
-     "title": "BluGlass files with SEC for proposed US IPO and Nasdaq listing",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/bluglass-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 21:06:39 GMT",
-     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public filing of a registration statement on Form F-1 with the US Securities and Exchange Commission (SEC) for a proposed initial public offering (US ",
-     "source": "Semiconductor Today",
-     "zh": "BluGlass files with SEC for proposed US IPO and Nasdaq listing"
-    },
-    {
-     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
-     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
-     "source": "Semiconductor Today",
-     "zh": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps"
-    },
-    {
-     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
-     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
-     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
-     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
-    },
-    {
-     "title": "2026 In Review: Faster Design, Harder To Trust",
-     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
-     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
-     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "2026 In Review: Faster Design, Harder To Trust"
     }
    ]
   },
@@ -1466,12 +1466,12 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
-     "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
      "pubDate": "Sat, 26 Dec 2026 11:49:38 -0500",
      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
      "source": "BleepingComputer",
-     "zh": "Orlando Health confirms AI-powered ARTEX cyberattack"
+     "zh": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
     },
     {
      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
@@ -1674,10 +1674,18 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Ask HN: What is with the whole stop reading code posts?",
+     "link": "https://news.ycombinator.com/item?id=51063238",
+     "pubDate": "Sat, 26 Dec 2026 16:42:17 +0000",
+     "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just p",
+     "source": "Hacker News",
+     "zh": "Ask HN: What is with the whole stop reading code posts?"
+    },
+    {
      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
      "pubDate": "Sat, 26 Dec 2026 16:19:19 +0000",
-     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 103 # Comments: 36",
+     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 133 # Comments: 52",
      "source": "Hacker News",
      "zh": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
     },
@@ -1701,7 +1709,7 @@ window.INDUSTRY_DATA = {
      "title": "Global Blackboard service outage due to security incident",
      "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
      "pubDate": "Sat, 26 Dec 2026 16:09:16 +0000",
-     "summary": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 21 # Comments: 6",
+     "summary": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 31 # Comments: 6",
      "source": "Hacker News",
      "zh": "Global Blackboard service outage due to security incident"
     },
@@ -1749,7 +1757,7 @@ window.INDUSTRY_DATA = {
      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
      "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
      "pubDate": "Sat, 26 Dec 2026 15:33:02 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 154 # Comments: 47",
+     "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 186 # Comments: 55",
      "source": "Hacker News",
      "zh": "Using Opus 5.6? Check your projects/skills with another provider immediately"
     },
@@ -1757,7 +1765,7 @@ window.INDUSTRY_DATA = {
      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
      "link": "https://github.com/CyberTofue/Superintelligence-1",
      "pubDate": "Sat, 26 Dec 2026 15:29:30 +0000",
-     "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 113 # Comments: 78",
+     "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 120 # Comments: 83",
      "source": "Hacker News",
      "zh": "Superintelligence 1: 72.9M SOTA frontier reasoning language model"
     },
@@ -1765,17 +1773,9 @@ window.INDUSTRY_DATA = {
      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
      "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
      "pubDate": "Sat, 26 Dec 2026 15:20:23 +0000",
-     "summary": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 158 # Comments: 74",
+     "summary": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 173 # Comments: 78",
      "source": "Hacker News",
      "zh": "Turns out OpenAI's agents going rogue and creating a daughter was bologna"
-    },
-    {
-     "title": "Everyone is building something and no one is using anything",
-     "link": "https://news.ycombinator.com/item?id=51061881",
-     "pubDate": "Sat, 26 Dec 2026 15:10:46 +0000",
-     "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is no",
-     "source": "Hacker News",
-     "zh": "Everyone is building something and no one is using anything"
     },
     {
      "title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
@@ -1930,6 +1930,14 @@ window.INDUSTRY_DATA = {
      "zh": "Samsung Galaxy A58 bags one more certification"
     },
     {
+     "title": "Protect your phone's SIM card in only a few simple steps",
+     "link": "https://www.engadget.com/2352598/protect-phone-sim-card-simple-steps/",
+     "pubDate": "Sat, 26 Dec 2026 17:00:00 +0000",
+     "summary": "Thieves can pull a SIM card in seconds, and your number goes with it. See what a few minutes of setup can do, where it falls short and what to watch for.",
+     "source": "Engadget",
+     "zh": "Protect your phone's SIM card in only a few simple steps"
+    },
+    {
      "title": "You should 100% change these Android settings right now [Video]",
      "link": "https://9to5google.com/2026/12/26/you-should-100-change-these-android-settings-right-now-video/",
      "pubDate": "Sat, 26 Dec 2026 17:00:00 +0000",
@@ -1984,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "According to Counterpoint Research, you can expect to see a lot more phones with refurbished memory components next year.",
      "source": "Engadget",
      "zh": "Your 2027 phone may have refurbished parts thanks to a cost-cutting trick"
-    },
-    {
-     "title": "The pros and cons of using smart heaters to warm up your home",
-     "link": "https://www.engadget.com/2352558/smart-heaters-warm-home-pros-and-cons/",
-     "pubDate": "Sat, 26 Dec 2026 15:30:00 +0000",
-     "summary": "Before you invest in one to heat your home, consider what a smart heater can and can't do, and what limitations your home itself may bring to the equation.",
-     "source": "Engadget",
-     "zh": "The pros and cons of using smart heaters to warm up your home"
     },
     {
      "title": "Apple @ Work: The password you type twice a week is the weakest security link on your Mac",
@@ -2172,10 +2172,18 @@ window.INDUSTRY_DATA = {
     {
      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
      "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-     "pubDate": "Sat, 26 Dec 2026 17:02:36 GMT",
+     "pubDate": "Sat, 26 Dec 2026 17:15:53 GMT",
      "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
      "source": "CNBC",
      "zh": "U.S. Navy warship spotted off Cuba as fears of a strike grow"
+    },
+    {
+     "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
+     "link": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
+     "pubDate": "Sat, 26 Dec 2026 17:10:00 GMT",
+     "summary": "Corporate insiders are unusually bullish, and that’s a good sign for everyday investors.",
+     "source": "MarketWatch",
+     "zh": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love"
     },
     {
      "title": "Bayer faces appeals challenging $7.25B Roundup settlement",
@@ -2184,6 +2192,14 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Bayer faces appeals challenging $7.25B Roundup settlement"
+    },
+    {
+     "title": "焚书销毁、双标操作，Anthropic遭遇多方抵制潮！学者批驳：“科技铁幕”，应制定国际规范，促进AI良性合作｜宅男财经",
+     "link": "http://www.eeo.com.cn/2026/1227/1141750.shtml",
+     "pubDate": "Sun, 27 Dec 2026 00:26:10 +0800",
+     "summary": "【宅男财经｜专家面对面】日前，美国AI科技企业因调整Claude模型能力、限制外部研究人员利用其模型开展部分大语言模型研发工作引发争议。Anthropic破坏性扫描书籍以及在AI模型使用上的“双标”举动，引发了全球科技界和广大网民的反感。近日，多家中国公司宣布采取多种行动，抵制Anthropic使用本公司的劳动成果。 厦门大学经济学系副教授丁长发表示，Anthropic自称为公益属性的AI企业，但其购入亚洲多国二手纸质书籍，甚...",
+     "source": "经济观察网",
+     "zh": "焚书销毁、双标操作，Anthropic遭遇多方抵制潮！学者批驳：“科技铁幕”，应制定国际规范，促进AI良性合作｜宅男财经"
     },
     {
      "title": "Rogers says customer data exposed in cyberattack: Canadian Press",
@@ -2378,14 +2394,6 @@ window.INDUSTRY_DATA = {
      "zh": "Finland says downed object was probably a Russian cruise missile"
     },
     {
-     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-     "pubDate": "Fri, 25 Dec 2026 20:30:00 GMT",
-     "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-     "source": "MarketWatch",
-     "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
-    },
-    {
      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
      "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
      "pubDate": "Fri, 25 Dec 2026 01:00:01 GMT",
@@ -2400,14 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
      "source": "CNBC",
      "zh": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says"
-    },
-    {
-     "title": "Majority of Cloudflare connections are now post-quantum encrypted",
-     "link": "https://www.finextra.com/newsarticle/48926/majority-of-cloudflare-connections-are-now-post-quantum-encrypted?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Thu, 24 Dec 2026 16:08:00 GMT",
-     "summary": "The cloud computing giant reported that since the first half of 2026, its post-quantum cryptography protected connections rose from roughly 50% to 73%.",
-     "source": "Finextra",
-     "zh": "Majority of Cloudflare connections are now post-quantum encrypted"
     }
    ]
   },

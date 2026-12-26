@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/27 02:12:04",
+ "generated_at": "2026/12/27 02:31:41",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+     "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+     "pubDate": "Sat, 26 Dec 2026 18:25:12 +0000",
+     "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+     "source": "TechCrunch AI",
+     "zh": "Study finds AI chatbots abandon safe medical advice when users push back"
+    },
     {
      "title": "12 New Python Libraries You Need to Try in 2027",
      "link": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
@@ -239,14 +247,6 @@
      "summary": "0.5B模型实现60Hz实时推理",
      "source": "机器之心",
      "zh": "从密集特征到紧凑隐空间，中科院、国防科大联合提出60Hz实时世界动作模型CoLa-WAM"
-    },
-    {
-     "title": "机器人如何跟上产线变化？走进三星RX Lab China",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083111&idx=2&sn=c08571b3da38acfb24ab523207070179",
-     "pubDate": "Fri, 25 Dec 2026 12:04:00 +0800",
-     "summary": "目标工业智能。",
-     "source": "机器之心",
-     "zh": "机器人如何跟上产线变化？走进三星RX Lab China"
     }
    ]
   },
@@ -473,6 +473,14 @@
      "zh": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience"
     },
     {
+     "title": "Congress Is Sleepwalking Into War With China",
+     "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+     "pubDate": "Wed, 23 Dec 2026 14:03:11 GMT",
+     "summary": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
+     "source": "SemiAnalysis",
+     "zh": "Congress Is Sleepwalking Into War With China"
+    },
+    {
      "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
      "link": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
      "pubDate": "Wed, 23 Dec 2026 13:00:00 +0000",
@@ -487,14 +495,6 @@
      "summary": "Navitas Semiconductor Corp of Torrance, CA, USA — which provides GaNFast gallium nitride (GaN), GeneSiC silicon carbide (SiC) power semiconductors and integrated voltage regulator (IVR) technologies — says that the United States District Court for the District of Delaware stayed litigation between i",
      "source": "Semiconductor Today",
      "zh": "Wolfspeed’s patent infringement lawsuit against Navitas paused for patent office reexaminations"
-    },
-    {
-     "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
-     "link": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:51 +0000",
-     "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
     }
    ]
   },
@@ -1297,14 +1297,6 @@
      "zh": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel"
     },
     {
-     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
-     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
-     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
-     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
-    },
-    {
      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
      "pubDate": "Thu, 24 Dec 2026 13:35:32 +0000",
@@ -1353,14 +1345,6 @@
      "zh": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars"
     },
     {
-     "title": "Humanity now has its first Fully Recoverable Rocket",
-     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
-     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
-     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Humanity now has its first Fully Recoverable Rocket"
-    },
-    {
      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
      "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
      "pubDate": "Wed, 23 Dec 2026 17:00:09 +0000",
@@ -1383,14 +1367,6 @@
      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
      "source": "Spaceflight Now",
      "zh": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher"
-    },
-    {
-     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
-     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
-     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship"
     },
     {
      "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
@@ -1431,14 +1407,6 @@
      "summary": "When news broke this year that SpaceX would reportedly be pausing rideshare missions—and retiring its Falcon 9 rocket—the industry realized it would soon be facing a launch crunch. The post 2026 Wrapped: Launch Crunch appeared first on Payload .",
      "source": "Payload",
      "zh": "2026 Wrapped: Launch Crunch"
-    },
-    {
-     "title": "International Space Station down to one coolant loop after failure",
-     "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
-     "pubDate": "Tue, 22 Dec 2026 05:26:53 +0000",
-     "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "International Space Station down to one coolant loop after failure"
     },
     {
      "title": "Arianespace launch of Metop-SGB1 delayed to January",
@@ -1673,6 +1641,14 @@
    "total": 18,
    "items": [
     {
+     "title": "国资巨象与平台的终局博弈",
+     "link": "https://www.huxiu.com/article/4917294.html?f=rss",
+     "pubDate": "Sun, 27 Dec 2026 02:09:11 +0800",
+     "summary": "本文来自微信公众号： 超先声 ，作者：超先声 12月24日，上海人的手机多了一个新入口。 在高德打车里，一个名为“上海的士”的聚合页面悄然上线。牵头的是上海市出租汽车暨汽车租赁行业协会，站台的是强生、锦江、大众、银建这几家老牌骨干车企。 规则写得很明白：巡游出租车接网约单，司机可以在打表计价和线上计价之间自由切换。 四天前，新版《上海市出租汽车条例》刚刚落地。一边是不合规网约车被勒令退场，另一边是“国家队”携老牌车企和高德联手入场。 国资套上了互联网的马甲，底色会有变化吗？ 表面上，这是一次以“反内卷”为名的运力出清；放进十余年的政经周期里看，它是地方行政权力与本土持牌资本，同经历过“政治折旧",
+     "source": "虎嗅",
+     "zh": "国资巨象与平台的终局博弈"
+    },
+    {
      "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
      "link": "https://www.techmeme.com/261226/p8#a261226p8",
      "pubDate": "Sat, 26 Dec 2026 13:01:17 -0500",
@@ -1681,12 +1657,36 @@
      "zh": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)"
     },
     {
+     "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+     "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+     "pubDate": "Sat, 26 Dec 2026 17:35:31 +0000",
+     "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 18 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Proxmox VE flaw lets container console users run commands as root on the host"
+    },
+    {
+     "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+     "link": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+     "pubDate": "Sat, 26 Dec 2026 17:32:50 +0000",
+     "summary": "Article URL: https://surgehq.ai/blog/amazon-ergo-coding-benchmarks Comments URL: https://news.ycombinator.com/item?id=51063915 Points: 7 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27"
+    },
+    {
      "title": "Why doesn't the compiler do that?",
      "link": "https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/",
      "pubDate": "Sat, 26 Dec 2026 17:00:32 +0000",
-     "summary": "Article URL: https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/ Comments URL: https://news.ycombinator.com/item?id=51063507 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/ Comments URL: https://news.ycombinator.com/item?id=51063507 Points: 8 # Comments: 3",
      "source": "Hacker News",
      "zh": "Why doesn't the compiler do that?"
+    },
+    {
+     "title": "My blog does not have DNSSEC any more",
+     "link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+     "pubDate": "Sat, 26 Dec 2026 16:48:44 +0000",
+     "summary": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=51063338 Points: 14 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "My blog does not have DNSSEC any more"
     },
     {
      "title": "Ask HN: What is with the whole stop reading code posts?",
@@ -1700,7 +1700,7 @@
      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
      "pubDate": "Sat, 26 Dec 2026 16:19:19 +0000",
-     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 200 # Comments: 83",
+     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 255 # Comments: 105",
      "source": "Hacker News",
      "zh": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
     },
@@ -1719,14 +1719,6 @@
      "summary": "本文来自微信公众号： 南瞻 ，作者：南瞻，原文标题：《肯尼亚一家银行被接管，储户的钱要等多久 | 长颈鹿笔记》 全篇阅读时间约2-3分钟 南瞻： “ 按过去的经验，小储户大多能拿回钱，大额储户和企业可能要等好几年，而且有可能最后只能拿回一部分 ” 如果只说一句：选择大一些的银行，终究还是稳健一些 本周初12月14日，肯尼亚央行宣布把ABC银行（非洲银行有限公司）交给肯尼亚存款保险公司（KDIC）接管，期限先定12个月。于是网络中出现了非常多的10~20秒的短视频，惊呼肯尼亚有银行破产了。但几乎所有视频也仅限于“惊呼”，之后就没有下文了。所以我们琢磨着是不是应该做一些研究，看看是怎么回事 这一篇",
      "source": "虎嗅",
      "zh": "肯尼亚一家银行被接管，储户的钱要等多久 | 长颈鹿笔记"
-    },
-    {
-     "title": "Global Blackboard service outage due to security incident",
-     "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-     "pubDate": "Sat, 26 Dec 2026 16:09:16 +0000",
-     "summary": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 49 # Comments: 12",
-     "source": "Hacker News",
-     "zh": "Global Blackboard service outage due to security incident"
     },
     {
      "title": "Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取",
@@ -1767,22 +1759,6 @@
      "summary": "IT之家 12 月 26 日消息，华为商城在 12 月 19 日前后上架了 Mate 80 系列官方翻新机，涵盖 Mate 80、Mate 80 Pro、Mate 80 Pro Max 和 Mate 80 RS 非凡大师四款机型，售价 4199 元至 9999 元。 官方翻新版本中，Mate 80 官方翻新版仅提供 12GB+512GB 曜石黑版本，售价 4199 元；Mate 80 Pro 提供 12GB+512GB 曜石黑、雪域白版本，售价 5299 元，以及 16GB+512GB 雪域白版本，售价 5799 元。 华为 Mate 80 Pro Max 官方翻新版提供 16GB+512GB",
      "source": "IT之家",
      "zh": "4199 元起华为 Mate 80/Pro 系列官方翻新机上市：非凡大师最高 9999 元，较新机低 1200~2300 元"
-    },
-    {
-     "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
-     "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-     "pubDate": "Sat, 26 Dec 2026 15:33:02 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 256 # Comments: 86",
-     "source": "Hacker News",
-     "zh": "Using Opus 5.6? Check your projects/skills with another provider immediately"
-    },
-    {
-     "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-     "link": "https://github.com/CyberTofue/Superintelligence-1",
-     "pubDate": "Sat, 26 Dec 2026 15:29:30 +0000",
-     "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 135 # Comments: 92",
-     "source": "Hacker News",
-     "zh": "Superintelligence 1: 72.9M SOTA frontier reasoning language model"
     },
     {
      "title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
@@ -1897,20 +1873,12 @@
      "zh": "Prediction Markets Are Ruining Reality TV"
     },
     {
-     "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-     "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+     "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+     "link": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
      "pubDate": "Sat, 26 Dec 2026 10:30:00 +0000",
-     "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+     "summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
      "source": "WIRED",
-     "zh": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use"
-    },
-    {
-     "title": "孟加拉国麻疹疫情致 1468 人死亡",
-     "link": "https://www.solidot.org/story?sid=86261",
-     "pubDate": "Sat, 26 Dec 2026 17:47:36 +0800",
-     "summary": "麻疹在全球卷土重来，其中孟加拉国的疫情最为严重。根据 WHO 的数据，孟加拉国今年报告了 313,148 例病例，其中 1468 例死亡病例；死亡病例中 5 岁以下儿童占到了 94%。为何孟加拉国麻疹疫情如此严重？《科学》报道，一个重要原因是前政府下台临时政府成立之后疫苗采购和分发系统瘫痪。来自 WHO、孟加拉国卫生部等机构组成的独立调查小组报告，在革命发生时孟加拉国的疫苗接种覆盖率已经没有达标，临时政府的失误则进一步恶化了疫苗问题，有五分之一的儿童错过了常规疫苗接种。根据《Emerging Infectious Diseases》上的一项研究，孟加拉国研究人员称临时政府麻疹疫苗接种所针对人群",
-     "source": "Solidot",
-     "zh": "孟加拉国麻疹疫情致 1468 人死亡"
+     "zh": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change"
     }
    ]
   },
@@ -1920,6 +1888,30 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "6 apps we wish we could use with Android Auto",
+     "link": "https://www.engadget.com/2354311/apps-we-want-on-android-auto/",
+     "pubDate": "Sat, 26 Dec 2026 18:15:00 +0000",
+     "summary": "Many app categories work on Android Auto, but we'd love to see support for other apps to make their important information easily accessible.",
+     "source": "Engadget",
+     "zh": "6 apps we wish we could use with Android Auto"
+    },
+    {
+     "title": "You can turn your smartphone into a satellite phone — here's how",
+     "link": "https://www.engadget.com/2352641/how-to-turn-smartphone-into-satellite-phone/",
+     "pubDate": "Sat, 26 Dec 2026 18:15:00 +0000",
+     "summary": "Recent iPhones and some Android devices offer satellite features.",
+     "source": "Engadget",
+     "zh": "You can turn your smartphone into a satellite phone — here's how"
+    },
+    {
+     "title": "Some of our favorite gadgets serve an extra purpose in winter",
+     "link": "https://www.engadget.com/2352639/favorite-gadgets-serve-extra-winter-purpose/",
+     "pubDate": "Sat, 26 Dec 2026 18:00:00 +0000",
+     "summary": "Wear over-ear headphones and break out your styluses this holiday season.",
+     "source": "Engadget",
+     "zh": "Some of our favorite gadgets serve an extra purpose in winter"
+    },
     {
      "title": "The simple reason your iPhone's Notification swipe isn't working",
      "link": "https://www.engadget.com/2352636/iphone-notification-swipe-simple-reason-not-working/",
@@ -1945,14 +1937,6 @@
      "zh": "15 weird and rare phones you've probably never heard of"
     },
     {
-     "title": "How much electricity can a 6kW solar power system produce for your home?",
-     "link": "https://www.engadget.com/2352602/how-much-6kw-solar-power-system-produce-for-home/",
-     "pubDate": "Sat, 26 Dec 2026 17:15:00 +0000",
-     "summary": "You have helpful tools at your disposal to understand the level of output to expect from a 6kW solar array and how much you can actually use.",
-     "source": "Engadget",
-     "zh": "How much electricity can a 6kW solar power system produce for your home?"
-    },
-    {
      "title": "Samsung Galaxy A58 bags one more certification",
      "link": "https://www.gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php",
      "pubDate": "Sat, 26 Dec 2026 18:02:01 +0100",
@@ -1961,28 +1945,12 @@
      "zh": "Samsung Galaxy A58 bags one more certification"
     },
     {
-     "title": "Protect your phone's SIM card in only a few simple steps",
-     "link": "https://www.engadget.com/2352598/protect-phone-sim-card-simple-steps/",
-     "pubDate": "Sat, 26 Dec 2026 17:00:00 +0000",
-     "summary": "Thieves can pull a SIM card in seconds, and your number goes with it. See what a few minutes of setup can do, where it falls short and what to watch for.",
-     "source": "Engadget",
-     "zh": "Protect your phone's SIM card in only a few simple steps"
-    },
-    {
      "title": "You should 100% change these Android settings right now [Video]",
      "link": "https://9to5google.com/2026/12/26/you-should-100-change-these-android-settings-right-now-video/",
      "pubDate": "Sat, 26 Dec 2026 17:00:00 +0000",
      "summary": "For whatever reason, Android, as customizable as it is, has a ton of settings disabled by default. Some you should 100% enable right now on basically any supported Android phone. more…",
      "source": "9to5Google",
      "zh": "You should 100% change these Android settings right now [Video]"
-    },
-    {
-     "title": "The meaning of the briefcase icon on your Android phone",
-     "link": "https://www.engadget.com/2342221/briefcase-icon-on-android-phone-meaning/",
-     "pubDate": "Sat, 26 Dec 2026 16:45:00 +0000",
-     "summary": "An Android Work Profile separates your work and personal data on one phone. Learn how it works, how to set one up on a personal device and how to remove it.",
-     "source": "Engadget",
-     "zh": "The meaning of the briefcase icon on your Android phone"
     },
     {
      "title": "Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow",
@@ -2169,6 +2137,22 @@
    "total": 13,
    "items": [
     {
+     "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+     "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+     "pubDate": "Sat, 26 Dec 2026 18:15:00 GMT",
+     "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+     "source": "MarketWatch",
+     "zh": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?"
+    },
+    {
+     "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+     "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+     "pubDate": "Sat, 26 Dec 2026 18:12:00 GMT",
+     "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+     "source": "MarketWatch",
+     "zh": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?"
+    },
+    {
      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
      "pubDate": "Sat, 26 Dec 2026 18:00:00 GMT",
@@ -2241,14 +2225,6 @@
      "zh": "老人“去看病难” 陪诊行业需求大、订单少该如何破局？"
     },
     {
-     "title": "焚书销毁、双标操作，Anthropic遭遇多方抵制潮！学者批驳：“科技铁幕”，应制定国际规范，促进AI良性合作｜宅男财经",
-     "link": "http://www.eeo.com.cn/2026/1227/1141750.shtml",
-     "pubDate": "Sun, 27 Dec 2026 00:26:10 +0800",
-     "summary": "【宅男财经｜专家面对面】日前，美国AI科技企业因调整Claude模型能力、限制外部研究人员利用其模型开展部分大语言模型研发工作引发争议。Anthropic破坏性扫描书籍以及在AI模型使用上的“双标”举动，引发了全球科技界和广大网民的反感。近日，多家中国公司宣布采取多种行动，抵制Anthropic使用本公司的劳动成果。 厦门大学经济学系副教授丁长发表示，Anthropic自称为公益属性的AI企业，但其购入亚洲多国二手纸质书籍，甚...",
-     "source": "经济观察网",
-     "zh": "焚书销毁、双标操作，Anthropic遭遇多方抵制潮！学者批驳：“科技铁幕”，应制定国际规范，促进AI良性合作｜宅男财经"
-    },
-    {
      "title": "多家中国公司宣布：抵制Anthropic！",
      "link": "https://stock.eastmoney.com/news/1416,202612263965140185.html",
      "pubDate": "Sun, 27 Dec 2026 00:20:16 +0800",
@@ -2297,14 +2273,6 @@
      "zh": "China pledges retaliatory measures if U.S. enacts chip export bill"
     },
     {
-     "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-     "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-     "pubDate": "Sat, 26 Dec 2026 15:10:00 GMT",
-     "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-     "source": "MarketWatch",
-     "zh": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year"
-    },
-    {
      "title": "黑客借助AI攻击多家银企直联支付账户 有企业被盗划数百万元",
      "link": "https://stock.eastmoney.com/news/11791,202612263965140078.html",
      "pubDate": "Sat, 26 Dec 2026 22:58:17 +0800",
@@ -2327,14 +2295,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Notable healthcare headlines for the week: UnitedHealth, Amgen and Novartis in focus"
-    },
-    {
-     "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-     "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
-     "pubDate": "Sat, 26 Dec 2026 14:04:00 GMT",
-     "summary": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
-     "source": "MarketWatch",
-     "zh": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?"
     },
     {
      "title": "Trump: Ukraine will soon receive U.S. air defense interceptors",
@@ -2407,6 +2367,14 @@
      "summary": "12月25日，位于湖南郴州永兴县的“天下银楼”及景区相关资产在阿里资产平台第三次拍卖中以 2095.21万元底价成交 ，较二拍挂牌价下调约524万元，相当于整体评估价3273.76万元的约64%，折价约1178.55万元。 六折底价成交 这宗由湖南鑫达银业股份有限公司破产清算引出的文旅资产包，在经历两次流拍、 白银 价格较年初高位显著回落后，最终以“1人报名、1次出价”的方式完成处置。 本次成交价对应整体评估价约为0.64倍。资产包内含永兴县便江街道永兴大道256号一宗工业用地（约21860平方米，剩余使用年限约28.96年）、地上仿古建筑群、苗木、银楼 白银 、银楼佛像及雕塑，二拍时新增的1",
      "source": "东方财富资讯",
      "zh": "“天下银楼” 2095万卖了！五万两白银打造 六折底价成交"
+    },
+    {
+     "title": "茅台公布渠道新政，非标产品代售佣金最高档升至8%",
+     "link": "https://wallstreetcn.com/articles/3788976",
+     "pubDate": "Sat, 26 Dec 2026 18:50:00 +0800",
+     "summary": "贵州茅台正在完善非标产品代售模式的渠道激励机制。 12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开。会上披露的代售方案显示，2027年茅台将实行超额累进佣金制度，基础销售额仍按5%计提佣金，“激励包”则分别按照6.5%、8%两档计提佣金。 代售产品范围也有所调整，包括陈年贵州茅台酒（15、30、50）、精品茅台酒及羊年生肖酒经典款。其中，陈年茅台30年、50年并未出现在今年3月公布的代售产品名单中。 此前，茅台已在12月中旬召开的六省区渠道商座谈会上明确，2027年将进一步优化代售激励机制，引入“赛马”机制，并配套实行超额累进佣金制度。 今年3月，茅台开始推动精品、生肖、陈年等多款非标",
+     "source": "华尔街见闻",
+     "zh": "茅台公布渠道新政，非标产品代售佣金最高档升至8%"
     }
    ]
   },

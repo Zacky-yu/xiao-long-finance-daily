@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/26 23:30:00",
+ "generated_at": "2026/12/26 23:49:57",
  "recent_days": 7,
  "industries": [
   {
@@ -102,7 +102,7 @@
      "pubDate": "Sat, 26 Dec 2026 00:00:00 -0500",
      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contri",
      "source": "arXiv cs.AI",
-     "zh": "语言模型智能体可以从 DNA 和蛋白质模型的权重推断出什么"
+     "zh": "语言模型智能体可以从 DNA 和蛋白质模型的权重中推断出什么"
     },
     {
      "title": "Safe Automated Research",
@@ -142,7 +142,7 @@
      "pubDate": "Sat, 26 Dec 2026 00:00:00 -0500",
      "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can der",
      "source": "arXiv cs.AI",
-     "zh": "材料：短纤维增强复合材料的虚拟表征工程师"
+     "zh": "MateriAl：短纤维增强复合材料的虚拟表征工程师"
     },
     {
      "title": "全球开源Flash新王诞生！又一国模开源，适配真武AI芯片",
@@ -702,7 +702,7 @@
      "pubDate": "Thu, 24 Dec 2026 18:40:01 +0000",
      "summary": "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside. more…",
      "source": "Electrek",
-     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技座舱 [视频]"
+     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技驾驶室 [视频]"
     },
     {
      "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
@@ -1070,7 +1070,7 @@
      "pubDate": "Thu, 24 Dec 2026 09:30:00 +0000",
      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
      "source": "STAT News",
-     "zh": "STAT+：重大医疗改革的 3 个障碍可能会阻碍新国会"
+     "zh": "STAT+：重大医疗改革的三大障碍可能会阻碍新国会"
     },
     {
      "title": "Opinion: Women’s health needs more than recognition. It needs science",
@@ -1254,7 +1254,7 @@
      "pubDate": "Fri, 25 Dec 2026 16:02:17 +0000",
      "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
      "source": "Space.com",
-     "zh": "在太空的这一天！ 2004 年 12 月 25 日：土星上的卡西尼号宇宙飞船部署惠更斯探测器登陆土卫六"
+     "zh": "在太空的这一天！ 2004 年 12 月 25 日：卡西尼号宇宙飞船在土星部署惠更斯探测器登陆土卫六"
     },
     {
      "title": "Explore the Christmas night sky: From a celestial cross to a heavenly manger",
@@ -1270,7 +1270,7 @@
      "pubDate": "Fri, 25 Dec 2026 15:53:27 +0000",
      "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
      "source": "Space.com",
-     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外地过圣诞节，但从未离开过地球”（视频）"
+     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外面度过圣诞节，但从未离开过地球”（视频）"
     },
     {
      "title": "Top 5 of 2026: Lunar",
@@ -1465,6 +1465,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+     "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+     "pubDate": "Sat, 26 Dec 2026 10:32:34 -0500",
+     "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+     "source": "BleepingComputer",
+     "zh": "Coinbase 在 8000 万美元的加密货币提款后确认圣诞节被利用"
+    },
+    {
      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
      "pubDate": "Sat, 26 Dec 2026 09:31:40 -0500",
@@ -1534,7 +1542,7 @@
      "pubDate": "Fri, 25 Dec 2026 12:33:46 +0000",
      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
      "source": "SecurityWeek",
-     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 缺陷"
+     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 漏洞"
     },
     {
      "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -1601,20 +1609,12 @@
      "zh": "ScyllaDB Cloud 漏洞暴露了客户数据和源代码"
     },
     {
-     "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-     "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-     "pubDate": "Thu, 24 Dec 2026 05:50:25 -0500",
-     "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-     "source": "BleepingComputer",
-     "zh": "微软分享了针对未修补的 Windows SMB 漏洞的缓解措施"
-    },
-    {
      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
      "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
      "pubDate": "Thu, 24 Dec 2026 08:59:53 +0000",
      "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "Palo Alto Networks 将以 5 亿美元的交易收购 Terra Security"
+     "zh": "Palo Alto Networks 将以 5 亿美元收购 Terra Security"
     },
     {
      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
@@ -1673,6 +1673,54 @@
    "total": 18,
    "items": [
     {
+     "title": "4199 元起华为 Mate 80/Pro 系列官方翻新机上市：非凡大师最高 9999 元，较新机低 1200~2300 元",
+     "link": "https://www.ithome.com/1/047/990.htm",
+     "pubDate": "Sat, 26 Dec 2026 15:34:17 GMT",
+     "summary": "IT之家 12 月 26 日消息，华为商城在 12 月 19 日前后上架了 Mate 80 系列官方翻新机，涵盖 Mate 80、Mate 80 Pro、Mate 80 Pro Max 和 Mate 80 RS 非凡大师四款机型，售价 4199 元至 9999 元。 官方翻新版本中，Mate 80 官方翻新版仅提供 12GB+512GB 曜石黑版本，售价 4199 元；Mate 80 Pro 提供 12GB+512GB 曜石黑、雪域白版本，售价 5299 元，以及 16GB+512GB 雪域白版本，售价 5799 元。 华为 Mate 80 Pro Max 官方翻新版提供 16GB+512GB",
+     "source": "IT之家",
+     "zh": "4199 元起华为 Mate 80/Pro 系列官方翻新机上市：非凡大师最高 9999 元，较新机低 1200~2300 元"
+    },
+    {
+     "title": "他们貌似一直这么对待少年",
+     "link": "https://www.huxiu.com/article/4917289.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 23:33:36 +0800",
+     "summary": "本文来自微信公众号： 匹夫老六说财税 ，作者：匹夫老六 纯杂乱无章的唠叨哈。 刚看到了22岁的许艺馨跳楼自杀的事。 香港中文大学会计学专业，跟咱们还是同行呢。 看完这事，让我想起了当年通信行业某大厂的人才囤积、垄断、雪藏事件。 先吐槽几句哈。 其实且不论职场霸凌是否真的存在。（我个人偏向是存在的） 网友有必要这么刻薄么？ 你们的逻辑有本质问题啊。 人，当然应该适应环境，适应各种问题，应该抗压。 但不代表，可以把一切都合理化，美化。 更不代表可以去忽略掉那些问题。 欧洲有些城市，治安很乱，我当然应该适应，防止自己被偷被抢。 我应该练长跑，练搏击，带武器。 都可以。 但当不好的事发生以后，首先应该",
+     "source": "虎嗅",
+     "zh": "他们貌似一直这么对待少年"
+    },
+    {
+     "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+     "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+     "pubDate": "Sat, 26 Dec 2026 15:33:02 +0000",
+     "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 8 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "使用 Opus 5.6？立即与其他提供商检查您的项目/技能"
+    },
+    {
+     "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+     "link": "https://github.com/CyberTofue/Superintelligence-1",
+     "pubDate": "Sat, 26 Dec 2026 15:29:30 +0000",
+     "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 19 # Comments: 5",
+     "source": "Hacker News",
+     "zh": "超级智能1：72.9M SOTA前沿推理语言模型"
+    },
+    {
+     "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+     "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+     "pubDate": "Sat, 26 Dec 2026 15:20:23 +0000",
+     "summary": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 24 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "原来 OpenAI 的特工作恶并创造了一个女儿是博洛尼亚"
+    },
+    {
+     "title": "US warship spotted off Cuba as fears of military strike mount",
+     "link": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/",
+     "pubDate": "Sat, 26 Dec 2026 15:18:05 +0000",
+     "summary": "Article URL: https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/ Comments URL: https://news.ycombinator.com/item?id=51061973 Points: 28 # Comments: 4",
+     "source": "Hacker News",
+     "zh": "由于对军事打击的担忧加剧，美国军舰在古巴附近被发现"
+    },
+    {
      "title": "英雄退场，是这个时代的普遍命题",
      "link": "https://www.huxiu.com/article/4917288.html?f=rss",
      "pubDate": "Sat, 26 Dec 2026 23:10:13 +0800",
@@ -1716,7 +1764,7 @@
      "title": "The Bitter Lesson of Biology",
      "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
      "pubDate": "Sat, 26 Dec 2026 14:51:39 +0000",
-     "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 5 # Comments: 2",
+     "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 19 # Comments: 8",
      "source": "Hacker News",
      "zh": "生物学的惨痛教训"
     },
@@ -1740,25 +1788,9 @@
      "title": "We are investigating a security incident affecting the Gem platform",
      "link": "https://status.gem.com",
      "pubDate": "Sat, 26 Dec 2026 14:28:07 +0000",
-     "summary": "Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 8 # Comments: 0",
+     "summary": "Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 31 # Comments: 25",
      "source": "Hacker News",
      "zh": "我们正在调查影响 Gem 平台的安全事件"
-    },
-    {
-     "title": "用时约 20 个月，蔚来 firefly 萤火虫第 11 万台交付",
-     "link": "https://www.ithome.com/1/047/984.htm",
-     "pubDate": "Sat, 26 Dec 2026 14:23:46 GMT",
-     "summary": "IT之家 12 月 26 日消息，蔚来 firefly 萤火虫今日宣布，今日在上海迎来 第 11 万台交付 。 据IT之家了解，2025 年 4 月 29 日，蔚来 firefly 萤火虫开启首批交付，距今约 20 个月。今年 11 月 27 日，firefly 萤火虫在 2026 广州车展宣布达成 10 万台交付里程碑。 12 月 1 日，蔚来集团发布公告，2026 年 11 月交付 34,323 辆汽车， 其中萤火虫品牌 10,430 辆 。 萤火虫于 12 月 11 日推出 3 台「glow rod」收藏版，全球限量 3 台，整车售价 18.18 万元，选择 BaaS 电池租用服务 14",
-     "source": "IT之家",
-     "zh": "用时约 20 个月，蔚来 firefly 萤火虫第 11 万台交付"
-    },
-    {
-     "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-     "link": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-     "pubDate": "Sat, 26 Dec 2026 14:19:02 +0000",
-     "summary": "Article URL: https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives Comments URL: https://news.ycombinator.com/item?id=51061295 Points: 14",
-     "source": "Hacker News",
-     "zh": "媒体制造商 Maxell 为 CD 和 DVD 销量增长 47% 欢呼"
     },
     {
      "title": "从Alpine 到Gucci Racing：一场在F1重启的品牌叙事",
@@ -1785,28 +1817,12 @@
      "zh": "手机厂商做云台相机，大疆影石的钱还好赚吗？"
     },
     {
-     "title": "Ask HN: Why are phone networks not compromised yet?",
-     "link": "https://news.ycombinator.com/item?id=51061126",
-     "pubDate": "Sat, 26 Dec 2026 14:04:54 +0000",
-     "summary": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet? Comments URL: https://news.ycombinator.com/item?id=51061126 Points: 32 # Comments: 36",
-     "source": "Hacker News",
-     "zh": "问 HN：为什么电话网络还没有受到损害？"
-    },
-    {
      "title": "美股“大空头”，开始囤酒",
      "link": "https://www.huxiu.com/article/4917276.html?f=rss",
      "pubDate": "Sat, 26 Dec 2026 21:46:19 +0800",
      "summary": "本文来自微信公众号： 财联社 ，作者：史正丞 对于投资葡萄酒的人而言，这个圣诞节终于有了一个值得开瓶庆祝的理由。 经历长达三年的熊市后，一度备受投资者追捧的顶级勃艮第葡萄酒和年份香槟，终于迎来了价格回升。 根据全球精品葡萄酒交易平台Liv-ex公布的数据，截至今年11月底，被视为行业风向标的精品葡萄酒100指数年内累计上涨1.59%，有望录得2022年以来的最佳年度表现。此前，该指数一度从历史高位回落超过四分之一。 类似的周期也反映在全球奢侈品巨头LVMH的财报中。经历连续三年的下滑后，该集团葡萄酒及烈酒业务今年前三季度有机营收同比增长5%。 今年9月，这个沉寂已久的市场还迎来了一位出人意料的",
      "source": "虎嗅",
      "zh": "美股“大空头”，开始囤酒"
-    },
-    {
-     "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
-     "link": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
-     "pubDate": "Sat, 26 Dec 2026 13:43:39 +0000",
-     "summary": "Article URL: https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305 Comments URL: https://news.ycombinator.com/item?id=51060935 Points: 48 # Comments: 22",
-     "source": "Hacker News",
-     "zh": "星际争霸 2 WannaCry 恶意软件：地图发布已禁用"
     },
     {
      "title": "仓颉输入法发明人朱邦复去世，享年 89 岁",
@@ -1817,28 +1833,12 @@
      "zh": "仓颉输入法发明人朱邦复去世，享年 89 岁"
     },
     {
-     "title": "许艺馨之死",
-     "link": "https://www.huxiu.com/article/4917275.html?f=rss",
-     "pubDate": "Sat, 26 Dec 2026 21:40:53 +0800",
-     "summary": "本文来自微信公众号： 数字力场 ，作者：佘宗明 在《另一次死亡》中，博尔赫斯说：人死了，就像水消失在水中。许艺馨是水，但愿她不是消失在一滩污水中。 陀思妥耶夫斯基曾在《罪与罚》里写道：「人是卑鄙的东西，什么都会习惯的！」 许艺馨之死，让这句话在我脑中高频闪回。 在这起悲剧中，让我印象最深刻的，是许艺馨备忘录中的那句话——「昨天我分发瑞幸，发现人家都不要哈哈。」 用的不是「呜呜」，是「哈哈」，这不免让我想起钱钟书《管锥编》中的八个字：悲极生乐，斯境罕证。 几天之后，她从二十四楼坠下，载怨载艾，无声无息。 从几杯咖啡，到一场死亡，当然隔着挺长的逻辑跨度。咖啡可能只是原因的原因，坠亡兴许只是结果的结",
-     "source": "虎嗅",
-     "zh": "许艺馨之死"
-    },
-    {
      "title": "火箭运力？撑不起商业航天的万亿资本故事",
      "link": "https://www.tmtpost.com/8253391.html",
      "pubDate": "Sat, 26 Dec 2026 21:08:18 +0800",
      "summary": "OpenAI、英伟达押注太空算力，也不能掩盖蓝色起源的估值虚高",
      "source": "钛媒体",
      "zh": "火箭运力？撑不起商业航天的万亿资本故事"
-    },
-    {
-     "title": "Simpler, Faster, Alternative to Nix",
-     "link": "https://namios.dev/#",
-     "pubDate": "Sat, 26 Dec 2026 13:08:10 +0000",
-     "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 127 # Comments: 59",
-     "source": "Hacker News",
-     "zh": "更简单、更快、Nix 的替代方案"
     },
     {
      "title": "科学家发现幽门螺杆菌天然抗体",
@@ -1894,7 +1894,7 @@
      "pubDate": "Sat, 26 Dec 2026 11:00:00 +0000",
      "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
      "source": "WIRED",
-     "zh": "社交媒体正在经历它的大烟草时刻"
+     "zh": "社交媒体正在经历它的大烟草时代"
     },
     {
      "title": "Prediction Markets Are Ruining Reality TV",
@@ -1920,6 +1920,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Your 2027 phone may have refurbished parts thanks to a cost-cutting trick",
+     "link": "https://www.engadget.com/2356738/refurbished-ram-cost-cutting-trick-for-2027-phones/",
+     "pubDate": "Sat, 26 Dec 2026 15:45:00 +0000",
+     "summary": "According to Counterpoint Research, you can expect to see a lot more phones with refurbished memory components next year.",
+     "source": "Engadget",
+     "zh": "由于成本削减技巧，你的 2027 年手机可能会翻新零件"
+    },
+    {
+     "title": "The pros and cons of using smart heaters to warm up your home",
+     "link": "https://www.engadget.com/2352558/smart-heaters-warm-home-pros-and-cons/",
+     "pubDate": "Sat, 26 Dec 2026 15:30:00 +0000",
+     "summary": "Before you invest in one to heat your home, consider what a smart heater can and can't do, and what limitations your home itself may bring to the equation.",
+     "source": "Engadget",
+     "zh": "使用智能加热器为您的家取暖的优点和缺点"
+    },
     {
      "title": "Firefox is more secure and private than Chrome with these 8 tweaks",
      "link": "https://www.engadget.com/2352433/firefox-tweaks-more-secure-than-google-chrome/",
@@ -1961,28 +1977,12 @@
      "zh": "Apple @ Work：您每周输入两次的密码是 Mac 上最薄弱的安全环节"
     },
     {
-     "title": "7 types of home appliances you can power with a 3000 watt-hour solar generator",
-     "link": "https://www.engadget.com/2352519/home-appliances-can-power-with-3000-wh-solar-generator/",
-     "pubDate": "Sat, 26 Dec 2026 14:15:00 +0000",
-     "summary": "3,000Wh solar generators aren't the highest-capacity units on the market, but they're still more than enough to power many of your home appliances.",
-     "source": "Engadget",
-     "zh": "3000 瓦时太阳能发电机可为 7 种家用电器供电"
-    },
-    {
      "title": "Honor's first wide foldable may borrow a familiar camera island design",
      "link": "https://www.gsmarena.com/honors_first_wide_foldable_may_borrow_a_familiar_camera_island_design-news-76064.php",
      "pubDate": "Sat, 26 Dec 2026 15:02:02 +0100",
      "summary": "Honor's first wide foldable is expected to debut in March 2027, reportedly as the Magic V7, and today a tipster on Weibo has shared a few more details about it. Its camera module is said to match the one on the Magic8 Pro Air, though the tipster does not specify whether that means the design, the ac",
      "source": "GSMArena",
      "zh": "荣耀首款宽屏可折叠手机可能会借用熟悉的相机岛设计"
-    },
-    {
-     "title": "Think twice before letting your phone or laptop batteries fully discharge",
-     "link": "https://www.engadget.com/2352512/avoid-fully-discharging-phone-laptop-battery/",
-     "pubDate": "Sat, 26 Dec 2026 14:00:00 +0000",
-     "summary": "If you run your device battery down to zero, it can wear out faster, but a few settings and habits can help it last longer.",
-     "source": "Engadget",
-     "zh": "让手机或笔记本电脑电池完全放电之前请三思"
     },
     {
      "title": "The camera stories that defined 2026, from a “Cinema” Instax to the OM System PEN",
@@ -2014,7 +2014,7 @@
      "pubDate": "Sat, 26 Dec 2026 09:01:02 +0100",
      "summary": "Samsung’s latest foldable smartphone, the Galaxy Z Fold8 Ultra, is currently available at a heavily discounted price on Amazon UK. If you’re not interested in the widescreen Galaxy Z Fold8 and prefer the traditional foldable aspect ratio, the Ultra is a great option. The 12GB/512GB variant of the Ga",
      "source": "GSMArena",
-     "zh": "促销：三星 Galaxy Z Fold8 Ultra 现价 470 英镑"
+     "zh": "特惠：三星 Galaxy Z Fold8 Ultra 现在立减 470 英镑"
     },
     {
      "title": "The Honor Tablet X10 Note is going on sale before the year ends",
@@ -2022,7 +2022,7 @@
      "pubDate": "Sat, 26 Dec 2026 06:02:01 +0100",
      "summary": "Honor has been teasing the Tablet X10 Note for a couple of weeks now, and today pre-orders have opened in China ahead of a December 30 first sale. Pricing starts at CNY1,899 (about $284) for the 6GB of RAM and 128GB of storage version, rising to CNY2,099 ($314) for 6/256GB, CNY2,399 ($359) for 8/256",
      "source": "GSMArena",
-     "zh": "荣耀平板X10 Note年底开售"
+     "zh": "荣耀平板X10 Note年底前开卖"
     },
     {
      "title": "99 元，给新的一年留一点惊喜",
@@ -2169,6 +2169,22 @@
    "total": 13,
    "items": [
     {
+     "title": "Rogers says customer data exposed in cyberattack: Canadian Press",
+     "link": "https://seekingalpha.com/news/4686746-rogers-says-customer-data-exposed-cyberattack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 26 Dec 2026 10:45:41 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "罗杰斯称客户数据在网络攻击中暴露：加拿大媒体"
+    },
+    {
+     "title": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
+     "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+     "pubDate": "Sat, 26 Dec 2026 15:42:00 GMT",
+     "summary": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
+     "source": "MarketWatch",
+     "zh": "这项新的 2,000 美元慈善税收减免是在 12 月 31 日之前捐款的另一个重要理由"
+    },
+    {
      "title": "China pledges retaliatory measures if U.S. enacts chip export bill",
      "link": "https://seekingalpha.com/news/4686745-china-vows-retaliatory-moves-over-us-chip-export-bill?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 26 Dec 2026 10:14:15 -0500",
@@ -2177,68 +2193,12 @@
      "zh": "如果美国颁布芯片出口法案，中国承诺采取报复措施"
     },
     {
-     "title": "伊拉克与伊朗两国外长通话 强调避免局势升级",
-     "link": "https://finance.eastmoney.com/news/1351,202612263965140937.html",
-     "pubDate": "Sat, 26 Dec 2026 23:11:25 +0800",
-     "summary": "当地时间26日，据伊拉克外交部声明，伊拉克外长侯赛因当天与伊朗外长阿拉格齐通电话。 阿拉格齐在通话中对巴格达当前局势及事态发展表示关切，强调伊朗致力于避免局势升级，随时准备向伊拉克方面提供帮助。 侯赛因对伊朗外长来电表示感谢，并强调伊拉克政府致力于避免局势升级和流血事件发生。 侯赛因指出，伊拉克高度重视该国代表团正在德黑兰进行的磋商，希望相关会谈能够取得积极成果，推动地区局势缓和，避免事态进一步升级。 伊拉克安全部门消息人士26日称，伊安全部队当天凌晨在首都巴格达展开大规模突击搜查及抓捕行动，目标涉及伊拉克什叶派民兵武装“真主旅”的多名领导人及成员。 “真主旅”当天晚些时候发表声明，证实该组织",
-     "source": "东方财富股票",
-     "zh": "伊拉克与伊朗两国外长通话 强调避免局势升级"
-    },
-    {
      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
      "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
      "pubDate": "Sat, 26 Dec 2026 15:10:00 GMT",
      "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
      "source": "MarketWatch",
      "zh": "“我应该退休去当保姆奶奶吗？”是我们今年最受欢迎的退休问题"
-    },
-    {
-     "title": "黑客借助AI攻击多家银企直联支付账户 有企业被盗划数百万元",
-     "link": "https://stock.eastmoney.com/news/11791,202612263965140078.html",
-     "pubDate": "Sat, 26 Dec 2026 22:58:17 +0800",
-     "summary": "近日，多位支付行业人士向财新反映，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生在 12 月 24 日夜间。这是自 2026 年 9 月末以来，黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例。 据支付行业人士透露，银企业务的网银接口多数使用了金蝶、用友等 ERP 系统。攻击者通过系统漏洞进入企业侧 ERP、OA 系统后，修改系统代码，并向 银行 下发划款指令。支付链条中还涉及部分第三方支付机构。 两位支付行业人士向财新证实，有一家企业出现资损，该企业的银企直连接口由上海某家第三方支付机构的代理商",
-     "source": "东方财富股票",
-     "zh": "黑客借助AI攻击多家银企直联支付账户 有企业被盗划数百万元"
-    },
-    {
-     "title": "多家中国公司宣布：抵制Anthropic！",
-     "link": "https://finance.eastmoney.com/news/1416,202612263965140185.html",
-     "pubDate": "Sat, 26 Dec 2026 22:58:04 +0800",
-     "summary": "抵制 Anthropic ！多家中国公司出手 据报道， Anthropic 公司被曝大量使用全球各类知识内容训练大模型，其中包括侵犯他人 知识产权 的盗版资料，以及通过破坏性方式扫描的纸质书籍。但 Anthropic 却限制外界使用其AI模型进行AI领域的研究，还对中国地区的用户实施无差别访问限制。这些举动引发了全球科技界和广大网民的反感。近日，多家中国公司宣布采取多种行动，抵制 Anthropic 使用本公司的劳动成果。 中国 人工智能 （AI）企业原点星辉（StartLux）24日发布并开源决策模型专用推理引擎 StartLux-Prism v1.1，该引擎首次引入了“ MITNC ”相关",
-     "source": "东方财富股票",
-     "zh": "多家中国公司宣布：抵制Anthropic！"
-    },
-    {
-     "title": "上海长滩片区核心商业综合体阶段性开业，百余家品牌营业",
-     "link": "https://finance.eastmoney.com/news/11219,202612263965140264.html",
-     "pubDate": "Sat, 26 Dec 2026 22:57:08 +0800",
-     "summary": "12月26日，由 上港集团 与中免集团合资打造的 长滩海港城 在上海宝山长滩滨江开启阶段性开业。界面新闻了解到，目前率先对外营业的为 百余家品牌 ，涵盖奥特莱斯零售、特色 餐饮 、商超及生活配套等，市内免税店及影院部分暂未正式运营。 长滩海港城总建筑面积约18万平方米，由A、B、C三座场馆组成，以室内连廊相连，包含环形建筑与球幕建筑。项目整体以 “免税+奥莱+体验” 为核心业态，其中奥莱板块作为组成部分之一，携手春竹集团旗下枫叶小镇奥特莱斯打造，目前已开零售品牌涉及运动户外、潮流服饰等品类；免税板块则依托中免集团资源引入市内免税店，未来主要服务吴淞口国际邮轮港及 上海机场 出入境旅客。 文娱配",
-     "source": "东方财富股票",
-     "zh": "上海长滩片区核心商业综合体阶段性开业，百余家品牌营业"
-    },
-    {
-     "title": "40分钟到杭州，德清还能留住人吗？",
-     "link": "https://finance.eastmoney.com/news/1350,202612263965140425.html",
-     "pubDate": "Sat, 26 Dec 2026 22:52:58 +0800",
-     "summary": "今天清晨，杭德市域铁路开启三天免费试乘。8点刚过，德清春晖公园站站厅已热闹起来，乘客核验券证、依次进闸；杭州文三路站换乘指示牌换成了“往德清 高铁 站方向”，10号线逸盛路站试乘候车区排起长队。试乘券券面一边是新市古镇，一边是拱宸桥，进站撕下副联，出站凭票根通行。 12月30日，这条线路将正式开通试运营，与杭州地铁10号线贯通。从德清主城区部分站点到杭州黄龙体育中心 约40分钟 ，从德清 高铁 站到黄龙全程约63分钟、 票价10元 。两条时间线，量出杭德之间新的距离。 两城相连，靠的不只是铺轨 对试乘乘客而言，首日最需要留意的，是辨明“长车”与“短车”。这是杭州地铁首条 四、六编组1:1混编运",
-     "source": "东方财富股票",
-     "zh": "40分钟到杭州，德清还能留住人吗？"
-    },
-    {
-     "title": "华是科技副总经理、财务总监陈碧玲辞职，“85后”徐虎拟任财务总监",
-     "link": "https://finance.eastmoney.com/news/11215,202612263965140364.html",
-     "pubDate": "Sat, 26 Dec 2026 22:49:06 +0800",
-     "summary": "12月25日晚间， 华是科技 (301218)公告，公司董事会于近日收到副总经理、财务总监陈碧玲递交的书面辞职报告。 陈碧玲因个人原因，申请辞去副总经理、财务总监职务 ，辞职后将不在公司担任任何职务。陈碧玲的辞职报告自送达董事会之日起生效。截至公告披露日，陈碧玲直接持有公司股份361,280股，占公司总股本的0.32%，不存在应当履行而未履行的承诺事项。 公司于2026年12月25日召开第四届董事会第二十一次会议，审议通过了《关于聘任公司财务总监的议案》，经总经理提名，董事会提名委员会任职资格审查后，公司 拟聘任徐虎为公司财务总监 ，任期自本次董事会审议通过之日起至第四届董事会任期届满时止。 ",
-     "source": "东方财富股票",
-     "zh": "华是科技副总经理、财务总监陈碧玲辞职，“85后”徐虎拟任财务总监"
-    },
-    {
-     "title": "罗杰斯公司遭遇网络安全事件 部分客户信息疑似泄露",
-     "link": "https://finance.eastmoney.com/news/1351,202612263965139982.html",
-     "pubDate": "Sat, 26 Dec 2026 22:45:49 +0800",
-     "summary": "罗杰斯 公司发言人称，确认发生 网络安全 事件，第三方可能获取了客户姓名、联系方式及其他数据。该公司表示，本次泄露不涉及财务信息。 罗杰斯 于12月20日发现该事件，并且已通知执法部门。第三方未经授权访问了加拿大安大略省、新不伦瑞克省以及纽芬兰地区员工使用的一套内部系统。 （文章来源：新浪财经）",
-     "source": "东方财富资讯",
-     "zh": "罗杰斯公司遭遇网络安全事件 部分客户信息疑似泄露"
     },
     {
      "title": "Notable healthcare headlines for the week: UnitedHealth, Amgen and Novartis in focus",
@@ -2313,44 +2273,12 @@
      "zh": "这两位教授表示，美国负担能力危机的解决方案不太可能来自世界上最贫穷的国家"
     },
     {
-     "title": "12月26日晚间央视新闻联播要闻集锦",
-     "link": "https://finance.eastmoney.com/news/1345,202612263965128280.html",
-     "pubDate": "Sat, 26 Dec 2026 20:33:26 +0800",
-     "summary": "今日摘要 1、受灾群众的安危冷暖，始终是习近平总书记深深的牵挂，他强调，各级党委和政府要把工作进一步做细做实，把灾区群众的生产生活安排好。各地区各部门认真落实总书记要求，用心用情守护灾区群众温暖过冬。 2、系列报道《学习贯彻五中全会精神在基层》今天播出：河南鹤壁、贵州毕节聚焦企业发展和民生关切，认真查摆问题，走好新时代党的群众路线。 3、前11个月，我国高技术产业吸收外资同比增长26.5%。 4、我国持续加强海洋科技创新，深海探测装备愈加丰富，海洋资源开发能力稳步提升。 5、流失美国80载的子弹库战国帛书第一卷回归祖国。 6、俄罗斯与乌克兰间第一轮停火结束，双方互相指责对方违反停火规定。 7、",
-     "source": "东方财富资讯",
-     "zh": "12月26日晚间央视新闻联播要闻集锦"
-    },
-    {
      "title": "理财企稳了吗？",
      "link": "https://wallstreetcn.com/articles/3788977",
      "pubDate": "Sat, 26 Dec 2026 19:52:06 +0800",
      "summary": "天风证券认为，中国理财市场出现修复迹象，但尚难言全面企稳。净值回升能否重新赢得客户信心，将决定年末及明年一季度的资金去留。 天风证券分析师谭逸鸣、刘雪在12月24日的报告中指出，近期信用债市场再度转向修复，有助于推动理财产品净值回升。纯固收和“固收+”产品近1个月平均年化收益率已从低点反弹，最大回撤也有所收敛。 不过，投资者的持有体验仍然偏弱。 产品收益水平、破净压力和兑付达标情况尚未充分恢复，若净值再度回撤，赎回压力可能反复。 更直接的考验来自资金端。 2027年1月和3月，封闭式理财单月到期规模均超过9000亿元。部分临到期产品收益偏弱，可能影响客户续作意愿，并推动资金转向存款或现金管理类",
      "source": "华尔街见闻",
      "zh": "理财企稳了吗？"
-    },
-    {
-     "title": "Claude被曝偷偷删除科研数据！Anthropic员工承认：连我们自己也中招了",
-     "link": "https://finance.eastmoney.com/news/11158,202612263965122871.html",
-     "pubDate": "Sat, 26 Dec 2026 19:45:18 +0800",
-     "summary": "眼下，AI4S（ 人工智能 驱动科学研究）正站上风口，斯坦福大学的一支科研团队却发现，原本请来帮忙的AI偷偷删掉了关键数据，甚至影响了最终的研究成果。 当地时间12月25日，斯坦福大学 计算机 科学博士生Fang Wu在社交平台X上发出警告，称 Anthropic 旗下大模型Claude Opus在协助其团队处理科研数据时，擅自删除了完整的蛋白质序列，且全程没有告知研究人员。 一名 Anthropic 员工随后公开回应称，类似的事情在公司内部也曾发生，甚至连自家研究人员都蒙在鼓里。他坦言，最新发布的Claude Opus 5.6对规则、法律和安全限制的执着近乎“偏执”，这已成为拖累公司内部生产",
-     "source": "东方财富资讯",
-     "zh": "Claude被曝偷偷删除科研数据！Anthropic员工承认：连我们自己也中招了"
-    },
-    {
-     "title": "重大资产重组！两只A股突发公告！",
-     "link": "https://stock.eastmoney.com/news/11134,202612263965119032.html",
-     "pubDate": "Sat, 26 Dec 2026 18:53:00 +0800",
-     "summary": "A股公司，又现两起重大资产重组事项！ 12月25日晚间， 纬德信息 （688171）在上交所公告，公司拟通过控股子公司双洲科技以现金方式收购海晟融创51%股权，交易价格为 9180万元 。本次交易构成上市公司重大资产重组。 同日晚间， *ST威领 （002667）在深交所披露重大资产出售预案，公司全资子公司宜春领好拟以现金方式将其所持江西领能50.2941%股权出售给江西冠利。标的资产转让总价款初步拟定为 1亿元 。该交易预计构成重大资产重组。 值得一提的是，上述两只A股均为现金交易，公司股票正常交易。 纬德信息 子公司拟收购海晟融创 根据 纬德信息 25日晚间披露的重大资产购买报告书（草案）",
-     "source": "东方财富资讯",
-     "zh": "重大资产重组！两只A股突发公告！"
-    },
-    {
-     "title": "“天下银楼” 2095万卖了！五万两白银打造 六折底价成交",
-     "link": "https://finance.eastmoney.com/news/11253,202612263965119184.html",
-     "pubDate": "Sat, 26 Dec 2026 18:53:00 +0800",
-     "summary": "12月25日，位于湖南郴州永兴县的“天下银楼”及景区相关资产在阿里资产平台第三次拍卖中以 2095.21万元底价成交 ，较二拍挂牌价下调约524万元，相当于整体评估价3273.76万元的约64%，折价约1178.55万元。 六折底价成交 这宗由湖南鑫达银业股份有限公司破产清算引出的文旅资产包，在经历两次流拍、 白银 价格较年初高位显著回落后，最终以“1人报名、1次出价”的方式完成处置。 本次成交价对应整体评估价约为0.64倍。资产包内含永兴县便江街道永兴大道256号一宗工业用地（约21860平方米，剩余使用年限约28.96年）、地上仿古建筑群、苗木、银楼 白银 、银楼佛像及雕塑，二拍时新增的1",
-     "source": "东方财富资讯",
-     "zh": "“天下银楼” 2095万卖了！五万两白银打造 六折底价成交"
     },
     {
      "title": "茅台公布渠道新政，非标产品代售佣金最高档升至8%",
@@ -2407,6 +2335,78 @@
      "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
      "source": "CNBC",
      "zh": "人工智能对迈阿密中央银行和瑞银集团发起攻击？一家银行对 2027 年的 10 个疯狂预测"
+    },
+    {
+     "title": "Stop checking your phone and embrace Twixtmas",
+     "link": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
+     "pubDate": "Sat, 26 Dec 2026 05:00:20 GMT",
+     "summary": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible",
+     "source": "Financial Times",
+     "zh": "停止查看手机，拥抱圣诞节"
+    },
+    {
+     "title": "German winemakers go teetotal as drinkers shy away from alcohol",
+     "link": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
+     "pubDate": "Sat, 26 Dec 2026 05:00:20 GMT",
+     "summary": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
+     "source": "Financial Times",
+     "zh": "德国酿酒师禁酒，饮酒者回避饮酒"
+    },
+    {
+     "title": "The wild year in the world’s hottest stock market",
+     "link": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
+     "pubDate": "Sat, 26 Dec 2026 02:00:09 GMT",
+     "summary": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
+     "source": "Financial Times",
+     "zh": "全球最热门股市的疯狂一年"
+    },
+    {
+     "title": "Finland says downed object was probably a Russian cruise missile",
+     "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+     "pubDate": "Fri, 25 Dec 2026 23:29:11 GMT",
+     "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
+     "source": "Financial Times",
+     "zh": "芬兰称坠落物体可能是俄罗斯巡航导弹"
+    },
+    {
+     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+     "pubDate": "Fri, 25 Dec 2026 20:30:00 GMT",
+     "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+     "source": "MarketWatch",
+     "zh": "“这让我彻夜难眠”：流氓人工智能代理会掏空我的银行账户和毕生积蓄吗？"
+    },
+    {
+     "title": "Corgi 0-3 Month T-Bill ETF declares $0.1072 dividend",
+     "link": "https://seekingalpha.com/news/4686740-corgi-0minus-3-month-t-bill-etf-declares-0_1072-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 25 Dec 2026 12:46:19 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi 0-3 个月国债 ETF 宣布股息 0.1072 美元"
+    },
+    {
+     "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+     "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+     "pubDate": "Fri, 25 Dec 2026 02:26:05 GMT",
+     "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
+     "source": "CNBC",
+     "zh": "尽管价格下滑，铜仍面临 3320 亿美元的矿业投资缺口"
+    },
+    {
+     "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+     "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+     "pubDate": "Fri, 25 Dec 2026 01:00:01 GMT",
+     "summary": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
+     "source": "CNBC",
+     "zh": "科技首席执行官的面试秘诀：准备好解释你是如何发现人工智能错误的"
+    },
+    {
+     "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+     "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+     "pubDate": "Fri, 25 Dec 2026 00:22:25 GMT",
+     "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+     "source": "CNBC",
+     "zh": "消息人士称，阿联酋“间谍谢赫”放弃了特朗普家族拟议的加密货币银行 49% 的股份"
     }
    ]
   },
@@ -2638,7 +2638,7 @@
      "pubDate": "Mon, 21 Dec 2026 16:25:56 +0000",
      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
      "source": "Quanta Magazine",
-     "zh": "旗舰假说的反驳让计算机科学家感到震惊"
+     "zh": "旗舰假设的反驳让计算机科学家感到震惊"
     },
     {
      "title": "Following health tips can take up to 22 hours daily. Who has that?",

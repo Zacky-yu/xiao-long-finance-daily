@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/27 00:52:11",
+ "generated_at": "2026/12/27 01:12:12",
  "recent_days": 7,
  "industries": [
   {
@@ -354,14 +354,6 @@ window.INDUSTRY_DATA = {
      "zh": "Agentic AI is Making Memory and Packaging Part of the Compute Problem"
     },
     {
-     "title": "Fable: Lincolnshire Logic",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 14:05:45 +0000",
-     "summary": "179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass […] The post Fable: Lincolnshire Logic appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Fable: Lincolnshire Logic"
-    },
-    {
      "title": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster",
      "link": "https://semiwiki.com/semiconductor-services/flow-accel/377665-no-shortcuts-no-silver-bullets-engineer-the-system-to-deliver-faster/",
      "pubDate": "Thu, 24 Dec 2026 14:00:10 +0000",
@@ -378,52 +370,12 @@ window.INDUSTRY_DATA = {
      "zh": "Spain’s Tech Investment Chief Outlines a Photonics Strategy"
     },
     {
-     "title": "Merry Christmas! But the Web never sleeps…",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 12:00:00 +0000",
-     "summary": "A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. The post Merry Christmas! But the Web never sleeps… appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Merry Christmas! But the Web never sleeps…"
-    },
-    {
      "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
      "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
      "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
      "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
      "source": "EE Times",
      "zh": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia"
-    },
-    {
-     "title": "Renesas and Atom hook up for humanoid robot ICs",
-     "link": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 08:56:55 +0000",
-     "summary": "Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom […] The post Renesas and Atom hook up for humanoid robot ICs appeared first on Electronics Wee",
-     "source": "Electronics Weekly",
-     "zh": "Renesas and Atom hook up for humanoid robot ICs"
-    },
-    {
-     "title": "USA confronting electricity shortages",
-     "link": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 06:16:21 +0000",
-     "summary": "PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has […] The post USA confronting electricity shortages appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "USA confronting electricity shortages"
-    },
-    {
-     "title": "The role of MRSS in 6G",
-     "link": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 06:10:06 +0000",
-     "summary": "Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS […] The post The role of MRSS in 6G appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "The role of MRSS in 6G"
-    },
-    {
-     "title": "Qubits running on photons",
-     "link": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 06:09:18 +0000",
-     "summary": "In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. […] The post Qubits running on photons appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Qubits running on photons"
     },
     {
      "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
+    },
+    {
+     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
+     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
+     "source": "Semiconductor Engineering",
+     "zh": "Chip Industry Technical Paper Roundup: Dec. 23"
+    },
+    {
+     "title": "Blog Review: Dec. 23",
+     "link": "https://semiengineering.com/blog-review-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
+     "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Blog Review: Dec. 23"
+    },
+    {
+     "title": "BluGlass files with SEC for proposed US IPO and Nasdaq listing",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/bluglass-221226.shtml",
+     "pubDate": "Tue, 22 Dec 2026 21:06:39 GMT",
+     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public filing of a registration statement on Form F-1 with the US Securities and Exchange Commission (SEC) for a proposed initial public offering (US ",
+     "source": "Semiconductor Today",
+     "zh": "BluGlass files with SEC for proposed US IPO and Nasdaq listing"
+    },
+    {
+     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
+     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
+     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
+     "source": "Semiconductor Today",
+     "zh": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps"
+    },
+    {
+     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
+     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
+     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
+    },
+    {
+     "title": "2026 In Review: Faster Design, Harder To Trust",
+     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
+     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
+     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "2026 In Review: Faster Design, Harder To Trust"
     }
    ]
   },
@@ -1677,7 +1677,7 @@ window.INDUSTRY_DATA = {
      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
      "pubDate": "Sat, 26 Dec 2026 16:19:19 +0000",
-     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 14 # Comments: 2",
+     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 103 # Comments: 36",
      "source": "Hacker News",
      "zh": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
     },
@@ -1701,7 +1701,7 @@ window.INDUSTRY_DATA = {
      "title": "Global Blackboard service outage due to security incident",
      "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
      "pubDate": "Sat, 26 Dec 2026 16:09:16 +0000",
-     "summary": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 21 # Comments: 6",
      "source": "Hacker News",
      "zh": "Global Blackboard service outage due to security incident"
     },
@@ -1749,7 +1749,7 @@ window.INDUSTRY_DATA = {
      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
      "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
      "pubDate": "Sat, 26 Dec 2026 15:33:02 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 88 # Comments: 20",
+     "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 154 # Comments: 47",
      "source": "Hacker News",
      "zh": "Using Opus 5.6? Check your projects/skills with another provider immediately"
     },
@@ -1757,17 +1757,17 @@ window.INDUSTRY_DATA = {
      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
      "link": "https://github.com/CyberTofue/Superintelligence-1",
      "pubDate": "Sat, 26 Dec 2026 15:29:30 +0000",
-     "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 99 # Comments: 55",
+     "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 113 # Comments: 78",
      "source": "Hacker News",
      "zh": "Superintelligence 1: 72.9M SOTA frontier reasoning language model"
     },
     {
-     "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+     "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
      "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
      "pubDate": "Sat, 26 Dec 2026 15:20:23 +0000",
-     "summary": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 126 # Comments: 55",
+     "summary": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 158 # Comments: 74",
      "source": "Hacker News",
-     "zh": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna"
+     "zh": "Turns out OpenAI's agents going rogue and creating a daughter was bologna"
     },
     {
      "title": "Everyone is building something and no one is using anything",
@@ -1890,12 +1890,12 @@ window.INDUSTRY_DATA = {
      "zh": "Prediction Markets Are Ruining Reality TV"
     },
     {
-     "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-     "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+     "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+     "link": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
      "pubDate": "Sat, 26 Dec 2026 10:30:00 +0000",
-     "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+     "summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
      "source": "WIRED",
-     "zh": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use"
+     "zh": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change"
     },
     {
      "title": "孟加拉国麻疹疫情致 1468 人死亡",
@@ -1921,6 +1921,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Samsung Galaxy A58 bags one more certification",
+     "link": "https://www.gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php",
+     "pubDate": "Sat, 26 Dec 2026 18:02:01 +0100",
+     "summary": "Samsung unveiled the Galaxy A57 in March, and we expect the brand to announce the Galaxy A58 around the same time next year. We still don't have its launch date, but development is progressing, as the Galaxy A58 has secured another certification, bringing it a step closer to launch. The Samsung Gala",
+     "source": "GSMArena",
+     "zh": "Samsung Galaxy A58 bags one more certification"
+    },
+    {
+     "title": "You should 100% change these Android settings right now [Video]",
+     "link": "https://9to5google.com/2026/12/26/you-should-100-change-these-android-settings-right-now-video/",
+     "pubDate": "Sat, 26 Dec 2026 17:00:00 +0000",
+     "summary": "For whatever reason, Android, as customizable as it is, has a ton of settings disabled by default. Some you should 100% enable right now on basically any supported Android phone. more…",
+     "source": "9to5Google",
+     "zh": "You should 100% change these Android settings right now [Video]"
+    },
     {
      "title": "The meaning of the briefcase icon on your Android phone",
      "link": "https://www.engadget.com/2342221/briefcase-icon-on-android-phone-meaning/",
@@ -2058,14 +2074,6 @@ window.INDUSTRY_DATA = {
      "zh": "iQOO 16R shows up in a carrier listing with a huge battery"
     },
     {
-     "title": "Deal: Google Pixel 11 Pro gets a $350 price cut",
-     "link": "https://www.gsmarena.com/deal_google_pixel_11_pro_gets_a_350_price_cut-news-76068.php",
-     "pubDate": "Sat, 26 Dec 2026 00:09:02 +0100",
-     "summary": "If you’ve got the Pixel 9 or older, the Google Pixel 11 Pro makes for a good upgrade, especially when it’s available at a discount. The Pro model offers better camera hardware over the standard variant and is more premium overall. When it first launched, the Pixel 11 Pro was priced at $1,099 for the",
-     "source": "GSMArena",
-     "zh": "Deal: Google Pixel 11 Pro gets a $350 price cut"
-    },
-    {
      "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
      "link": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
      "pubDate": "Fri, 25 Dec 2026 22:28:40 +0000",
@@ -2152,14 +2160,6 @@ window.INDUSTRY_DATA = {
      "summary": "Apple has big plans for the iPhone 20 Pro series launching next year, including a dramatic redesign with quad-curved glass. A new leak today allegedly reveals a closer look at one of the components that will enable the bezel-free design. The leak comes amid a wave of recent reports about Apple’s pla",
      "source": "9to5Mac",
      "zh": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass"
-    },
-    {
-     "title": "What new Google Messages features are rolling out [December 2026]",
-     "link": "https://9to5google.com/2026/12/24/new-google-messages-features/",
-     "pubDate": "Fri, 25 Dec 2026 01:15:00 +0000",
-     "summary": "Like other Google apps, Messages for Android A/B tests many features. It can take the RCS/SMS client a rather long time to actually launch new functionality in stable. From various reports, Google announcements , and devices we’ve checked, this is the current state of Messages. more…",
-     "source": "9to5Google",
-     "zh": "What new Google Messages features are rolling out [December 2026]"
     }
    ]
   },
@@ -2170,60 +2170,20 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+     "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+     "pubDate": "Sat, 26 Dec 2026 17:02:36 GMT",
+     "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+     "source": "CNBC",
+     "zh": "U.S. Navy warship spotted off Cuba as fears of a strike grow"
+    },
+    {
      "title": "Bayer faces appeals challenging $7.25B Roundup settlement",
      "link": "https://seekingalpha.com/news/4686747-bayer-faces-appeals-challenging-7_25b-roundup-settlement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 26 Dec 2026 11:41:57 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Bayer faces appeals challenging $7.25B Roundup settlement"
-    },
-    {
-     "title": "老人“去看病难” 陪诊行业需求大、订单少该如何破局？",
-     "link": "https://finance.eastmoney.com/news/1350,202612273965143210.html",
-     "pubDate": "Sun, 27 Dec 2026 00:40:03 +0800",
-     "summary": "老人行动不便，子女分身乏术，看病多靠亲友邻居，难免欠下人情。陪诊，正成为补上家庭照护缺口的新选择。2025年末，全国60岁及以上人口达到3.2338亿，占总人口的23%。与此同时，持证陪诊师却等不到稳定的订单。 “巨大需求”与“订单不足”为何同时存在？从老人实实在在的难处，到陪诊师真正接到订单，中间还隔着什么？《新闻调查》走进 医院 、社区、考场和陪诊平台，寻找两端之间的断点。 年轻人当陪诊师给患者做临时家人 门槛在哪？ “看病难、看病贵”是长期以来老年人就医的社会痛点，但是随着医改的深入，一个新的难题出现了——“去看病难”。老人行动不便，子女不在身边，独立就医有困难，陪诊正从家庭私事变为备受",
-     "source": "东方财富股票",
-     "zh": "老人“去看病难” 陪诊行业需求大、订单少该如何破局？"
-    },
-    {
-     "title": "多家中国公司宣布：抵制Anthropic！",
-     "link": "https://stock.eastmoney.com/news/1416,202612263965140185.html",
-     "pubDate": "Sun, 27 Dec 2026 00:20:16 +0800",
-     "summary": "抵制 Anthropic ！多家中国公司出手 据报道， Anthropic 公司被曝大量使用全球各类知识内容训练大模型，其中包括侵犯他人 知识产权 的盗版资料，以及通过破坏性方式扫描的纸质书籍。但 Anthropic 却限制外界使用其AI模型进行AI领域的研究，还对中国地区的用户实施无差别访问限制。这些举动引发了全球科技界和广大网民的反感。近日，多家中国公司宣布采取多种行动，抵制 Anthropic 使用本公司的劳动成果。 中国 人工智能 （AI）企业原点星辉（StartLux）24日发布并开源决策模型专用推理引擎 StartLux-Prism v1.1，该引擎首次引入了“ MITNC ”相关",
-     "source": "东方财富股票",
-     "zh": "多家中国公司宣布：抵制Anthropic！"
-    },
-    {
-     "title": "沙特称拦截胡塞武装导弹 碎片坠落致2死24伤",
-     "link": "https://finance.eastmoney.com/news/1351,202612273965142584.html",
-     "pubDate": "Sun, 27 Dec 2026 00:00:41 +0800",
-     "summary": "沙特阿拉伯民防总局26日发表声明说，也门胡塞武装当天向沙特利雅得省发射的一枚巡航导弹被拦截并摧毁，导弹碎片坠落造成2人死亡、24人受伤。 声明说，袭击还造成利雅得市部分民用设施受损。 胡塞武装军事发言人叶海亚·萨雷亚26日通过该组织控制的马西拉电视台发表声明称，胡塞武装打击了沙特首都利雅得的两座电站及沙特西南部的一处雷达设施。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "沙特称拦截胡塞武装导弹 碎片坠落致2死24伤"
-    },
-    {
-     "title": "德国工业联合会：2026年德国工业产出预计连续第五年下降，工业危机正在加深",
-     "link": "https://finance.eastmoney.com/news/1438,202612263965143188.html",
-     "pubDate": "Sat, 26 Dec 2026 23:54:34 +0800",
-     "summary": "12月25日，德国工业联合会（BDI）主席坦娅·根纳在接受采访时警告称，德国的工业危机正在加深，预计 2026年德国工业产量将连续第五年下降 。 “事态正朝着关键时刻发展。”根纳称，BDI预计， 2026年德国工业产值将下降1.5% ，许多工厂以远低于产能的水平运转，投资和新的生产线正日益转移到国外，导致德国工业产能和就业岗位流失。 她警告，一旦生产能力丧失，就无法恢复，并敦促政府改善企业经营环境。 据BDI此前估计，在德国， 每月约有1.5万个工业岗位流失 。 格纳还指出，越来越多的中小企业倒闭，威胁支撑德国工业的供应链。她提到，许多行业的公司都在努力维持其经济生存能力。由于成本高昂，德国在",
-     "source": "东方财富股票",
-     "zh": "德国工业联合会：2026年德国工业产出预计连续第五年下降，工业危机正在加深"
-    },
-    {
-     "title": "四项会计差错致财报信披出错，敦煌种业被责令改正，三名高管遭警示，公司追溯调整财报",
-     "link": "https://finance.eastmoney.com/news/11215,202612263965143032.html",
-     "pubDate": "Sat, 26 Dec 2026 23:53:38 +0800",
-     "summary": "12月25日， 敦煌种业 （600354） 发布公告，公司收到甘肃证监局出具的警示函，因公司存在财务核算不规范的情形被要求责令改正， 公司董事长周彪、总经理王栋、财务总监武兴旺 对此次违规行为负有主要责任，被出具警示函。 具体问题包括：一是公司销售亲本 种子 业务不满足收入确认条件。二是公司部分 种子 销售业务未按照合同约定的风险报酬转移时点确认收入。三是部分分子公司将非生产加工季应记入营业成本的生产用固定资产折旧错误记入管理费用。四是将已发生减值的品种权账面价值一次性全额摊销，未按照资产减值进行会计处理。上述问题导致 敦煌种业 2025年年报及2026年一季报、半年报、三季报 信息披露不准确",
-     "source": "东方财富股票",
-     "zh": "四项会计差错致财报信披出错，敦煌种业被责令改正，三名高管遭警示，公司追溯调整财报"
-    },
-    {
-     "title": "焚书销毁、双标操作，Anthropic遭遇多方抵制潮！学者批驳：“科技铁幕”，应制定国际规范，促进AI良性合作｜宅男财经",
-     "link": "https://finance.eastmoney.com/news/1354,202612263965142749.html",
-     "pubDate": "Sat, 26 Dec 2026 23:50:41 +0800",
-     "summary": "【宅男财经｜专家面对面】日前，美国AI科技企业因调整Claude模型能力、限制外部研究人员利用其模型开展部分大语言模型研发工作引发争议。 Anthropic 破坏性扫描书籍以及在AI模型使用上的“双标”举动，引发了全球科技界和广大网民的反感。近日，多家中国公司宣布采取多种行动，抵制 Anthropic 使用本公司的劳动成果。 厦门大学经济学系副教授丁长发表示， Anthropic 自称为公益属性的AI企业，但其购入亚洲多国二手纸质书籍，甚至部分绝版书籍，将相关内容投喂模型训练；同时对部分地区实施访问限制，本质是配合美国国会两院最近通过的AI相关法案，构筑“科技铁幕”，对内则进行全面开放，形成明",
-     "source": "东方财富股票",
-     "zh": "焚书销毁、双标操作，Anthropic遭遇多方抵制潮！学者批驳：“科技铁幕”，应制定国际规范，促进AI良性合作｜宅男财经"
     },
     {
      "title": "Rogers says customer data exposed in cyberattack: Canadian Press",
@@ -2408,6 +2368,46 @@ window.INDUSTRY_DATA = {
      "summary": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
      "source": "Financial Times",
      "zh": "The wild year in the world’s hottest stock market"
+    },
+    {
+     "title": "Finland says downed object was probably a Russian cruise missile",
+     "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+     "pubDate": "Fri, 25 Dec 2026 23:29:11 GMT",
+     "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
+     "source": "Financial Times",
+     "zh": "Finland says downed object was probably a Russian cruise missile"
+    },
+    {
+     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+     "pubDate": "Fri, 25 Dec 2026 20:30:00 GMT",
+     "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+     "source": "MarketWatch",
+     "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
+    },
+    {
+     "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+     "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+     "pubDate": "Fri, 25 Dec 2026 01:00:01 GMT",
+     "summary": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
+     "source": "CNBC",
+     "zh": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes"
+    },
+    {
+     "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+     "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+     "pubDate": "Fri, 25 Dec 2026 00:22:25 GMT",
+     "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+     "source": "CNBC",
+     "zh": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says"
+    },
+    {
+     "title": "Majority of Cloudflare connections are now post-quantum encrypted",
+     "link": "https://www.finextra.com/newsarticle/48926/majority-of-cloudflare-connections-are-now-post-quantum-encrypted?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Thu, 24 Dec 2026 16:08:00 GMT",
+     "summary": "The cloud computing giant reported that since the first half of 2026, its post-quantum cryptography protected connections rose from roughly 50% to 73%.",
+     "source": "Finextra",
+     "zh": "Majority of Cloudflare connections are now post-quantum encrypted"
     }
    ]
   },

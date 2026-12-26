@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/26 14:09:51",
+ "generated_at": "2026/12/26 14:29:44",
  "recent_days": 7,
  "industries": [
   {
@@ -465,14 +465,6 @@
      "zh": "Innoscience 表示，德国联邦专利法院宣告英飞凌侵权判决的关键索赔无效"
     },
     {
-     "title": "Congress Is Sleepwalking Into War With China",
-     "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
-     "pubDate": "Wed, 23 Dec 2026 14:03:11 GMT",
-     "summary": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
-     "source": "SemiAnalysis",
-     "zh": "国会正在梦游般地与中国开战"
-    },
-    {
      "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
      "link": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
      "pubDate": "Wed, 23 Dec 2026 13:00:00 +0000",
@@ -495,6 +487,14 @@
      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "用于半导体掩模合成的单调机器学习"
+    },
+    {
+     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
+     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
+     "source": "Semiconductor Engineering",
+     "zh": "芯片行业技术论文综述：12 月 23 日"
     }
    ]
   },
@@ -1070,7 +1070,7 @@
      "pubDate": "Thu, 24 Dec 2026 09:30:00 +0000",
      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
      "source": "STAT News",
-     "zh": "STAT+：重大医疗改革的三大障碍可能会阻碍新国会"
+     "zh": "STAT+：重大医疗改革的 3 个障碍可能会阻碍新国会"
     },
     {
      "title": "Opinion: Women’s health needs more than recognition. It needs science",
@@ -1246,7 +1246,7 @@
      "pubDate": "Fri, 25 Dec 2026 16:02:17 +0000",
      "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
      "source": "Space.com",
-     "zh": "在太空的这一天！ 2004 年 12 月 25 日：土星上的卡西尼号宇宙飞船部署惠更斯探测器登陆土卫六"
+     "zh": "在太空的这一天！ 2004 年 12 月 25 日：卡西尼号宇宙飞船在土星部署惠更斯探测器登陆土卫六"
     },
     {
      "title": "Explore the Christmas night sky: From a celestial cross to a heavenly manger",
@@ -1262,7 +1262,7 @@
      "pubDate": "Fri, 25 Dec 2026 15:53:27 +0000",
      "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
      "source": "Space.com",
-     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外地过圣诞节，但从未离开过地球”（视频）"
+     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外面度过圣诞节，但从未离开过地球”（视频）"
     },
     {
      "title": "Top 5 of 2026: Lunar",
@@ -1287,6 +1287,14 @@
      "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
      "source": "NASA",
      "zh": "APOD：2026 年 12 月 25 日 – 恒星形成区 S106：天上的雪天使"
+    },
+    {
+     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
+     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "美国宇航局在文件中概述了月球基地到火星的计划；确定月球探索的技术差距"
     },
     {
      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
@@ -1337,6 +1345,14 @@
      "zh": "好奇心博客，Sols 5111-5124：火星车在火星上度过了这个假期"
     },
     {
+     "title": "Humanity now has its first Fully Recoverable Rocket",
+     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
+     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "人类现在拥有了第一个完全可回收的火箭"
+    },
+    {
      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
      "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
      "pubDate": "Wed, 23 Dec 2026 17:00:09 +0000",
@@ -1359,6 +1375,14 @@
      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
      "source": "Spaceflight Now",
      "zh": "双重收获：SpaceX 革命性星舰发射器的历史性里程碑"
+    },
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
+     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "发射预览：Falcon 9、Soyuz 和 Electron 将于 2026 年倒数第二周发射，Starship 重点强调"
     },
     {
      "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
@@ -1401,6 +1425,14 @@
      "zh": "2026 年已结束：启动紧缩"
     },
     {
+     "title": "International Space Station down to one coolant loop after failure",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
+     "pubDate": "Tue, 22 Dec 2026 05:26:53 +0000",
+     "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "国际空间站发生故障后只剩下一个冷却剂回路"
+    },
+    {
      "title": "Arianespace launch of Metop-SGB1 delayed to January",
      "link": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
      "pubDate": "Sun, 20 Dec 2026 23:40:59 +0000",
@@ -1415,6 +1447,14 @@
      "summary": "The mission follows a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch on Dec. 21 occurred at 3:13 p.m. CST (4:13 p.m. EST / 2113 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX 在 Starship Flight 16 上捕获第一个版本 3 超重型助推器"
+    },
+    {
+     "title": "Starship Flight 16 conducts first double catch mission",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+     "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
+     "summary": "SpaceX has made spaceflight history on Starship Flight 16, catching both Super Heavy Booster 23… The post Starship Flight 16 conducts first double catch mission appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "星舰 16 号航班执行首次双捕获任务"
     }
    ]
   },
@@ -1470,7 +1510,7 @@
      "pubDate": "Fri, 25 Dec 2026 12:33:46 +0000",
      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
      "source": "SecurityWeek",
-     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 缺陷"
+     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 漏洞"
     },
     {
      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -1633,12 +1673,44 @@
    "total": 18,
    "items": [
     {
+     "title": "消息称小米 18 标准版 10 天累计激活销量 15.6W±，华为 Mate X8 手机 17 天 20.1W",
+     "link": "https://www.ithome.com/1/047/873.htm",
+     "pubDate": "Sat, 26 Dec 2026 06:21:44 GMT",
+     "summary": "IT之家 12 月 26 日消息，数码博主 @数码闲聊站 今天（12 月 26 日）发布微博， 对比近期新旗舰手机的累计激活销量对比。 IT之家附上微博内容如下： 更新一波近期新旗舰的销量： 某 Mi18 累计激活销量 ——15.6W±(10 天) 某 X8 累计激活销量 ——20.1W (17 天) 从日均数据看，Mi18 的表现略高于 X8。按博文数据粗略换算，前者日均约 1.56 万台，后者日均约 1.18 万台。 延伸阅读 数码闲聊站是微博上的知名数码博主，长期发布新机爆料、行业销量等数据，其内容常被IT之家等科技媒体引用。 “累计激活销量”指手机售出后被用户开机激活的数量，通常被视为",
+     "source": "IT之家",
+     "zh": "消息称小米 18 标准版 10 天累计激活销量 15.6W±，华为 Mate X8 手机 17 天 20.1W"
+    },
+    {
+     "title": "墨西哥独立站接入分期付款后，素材里怎么讲清利息才不掉转化？",
+     "link": "https://www.baijing.cn/question/639683",
+     "pubDate": "Sat, 26 Dec 2026 06:15:08 +0000",
+     "summary": "在墨西哥做家居独立站，刚上线三个月，团队6人，月预算约1.5万美元。接入分期付款后，结账转化率从2.1%升到3.4%，但素材放“12期免息”后，落地页跳出率反而升到62%，评论区有人问“利息谁来付”。我们试过换成“月付低至XX比索”，也把分期条款放到首屏，跳出率只降到57%。现在卡在素材里该不该直接写月供金额、还是只讲免息，以及首屏要放多细的费率说明才不影响转化，判断标准是什么？",
+     "source": "白鲸出海",
+     "zh": "墨西哥独立站接入分期付款后，素材里怎么讲清利息才不掉转化？"
+    },
+    {
+     "title": "盛色推出“G52D”23.8 英寸显示器：2K 180Hz，588 元",
+     "link": "https://www.ithome.com/1/047/872.htm",
+     "pubDate": "Sat, 26 Dec 2026 06:08:39 GMT",
+     "summary": "IT之家 12 月 26 日消息，盛色现已在京东上架“G52D”23.8 英寸显示器，该机主打 2K 180Hz，定价为 588 元，部分地区国补后低至 529 元。 京东 SANC 盛色“G52D”显示器 588 元 直达链接 该机配备一块 2560x1440 分辨率 180Hz Fast IPS 面板，GtG 响应速度 1ms，峰值亮度 350 尼特，对比度 1000:1，显示器覆盖 99% sRGB 色域。 该机采用固定支架，显示器本体支持 VESA 75x75mm 壁挂，提供 2 个 HDMI 2.0、1 个 DP 1.4、1 个 3.5mm 音频接口。IT之家附显示器参数：",
+     "source": "IT之家",
+     "zh": "盛色推出“G52D”23.8 英寸显示器：2K 180Hz，588 元"
+    },
+    {
      "title": "“鬼压床”为何如此真实？",
      "link": "https://www.huxiu.com/article/4917208.html?f=rss",
      "pubDate": "Sat, 26 Dec 2026 14:07:48 +0800",
      "summary": "本文来自微信公众号： 神经现实 ，作者：Amy Fleming，编译：EY 哈佛大学神经科学家巴兰德·贾拉勒（Baland Jalal）正在思索人脑深不可测的奥秘。“它能思考自身，也能思考浩瀚的星系、鬼魂、灵魂、诗歌、爱因斯坦。可你把它拿在手里，又觉得它那么不起眼。”让贾拉勒痴迷、也促使他走上科研道路的，是睡眠瘫痪。这种大脑一时失调的状态能带来逼真到极点的恐惧，甚至留下持久的创伤。“睡眠瘫痪让你非常接近的，”他说，“是心智的主观世界。这很难用语言表达。” 他对此应该深有体会——他花了271页来尝试表达。在新书《幻影心智》（The Phantom Mind）中，他提出，探索睡眠瘫痪发生的睡眠边界",
      "source": "虎嗅",
      "zh": "“鬼压床”为何如此真实？"
+    },
+    {
+     "title": "iOS 27.3.1 已部分修复：苹果隔空投送“零点击”漏洞被披露",
+     "link": "https://www.ithome.com/1/047/871.htm",
+     "pubDate": "Sat, 26 Dec 2026 06:06:05 GMT",
+     "summary": "IT之家 12 月 26 日消息，安全研究团队 Calif 于 12 月 24 日发布研究，称苹果近日修复的 TLS 漏洞（CVE-2026-114015）不仅能用于窃听网络流量， 还能被用来攻击隔空投送（AirDrop），苹果公司在 iOS 27.3.1 版本中已部分修复。 根据该团队分享的攻击演示，无需受害者操作，攻击者把恶意文件发到 iPhone 上并让它自动打开，即使隔空投送设置为默认的“仅限联系人”也无济于事。 在演示中，研究人员用一台笔记本向运行 iOS 27.3、AirDrop 设为“仅限联系人”的 iPhone 18 Pro 发送了一张圣诞贺卡 PDF。 手机把笔记本当成机主本",
+     "source": "IT之家",
+     "zh": "iOS 27.3.1 已部分修复：苹果隔空投送“零点击”漏洞被披露"
     },
     {
      "title": "Chinese state media: China&apos;s National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)",
@@ -1737,14 +1809,6 @@
      "zh": "各掷6亿元互换控制权，蓝帆医疗将迎来新实控人王国梁，原实控人布局医疗产业金融"
     },
     {
-     "title": "首款预装《扫雷》的微软系统：尘封 34 年，Win3.1 源代码遭泄露",
-     "link": "https://www.ithome.com/1/047/866.htm",
-     "pubDate": "Sat, 26 Dec 2026 05:15:08 GMT",
-     "summary": "IT之家 12 月 26 日消息，科技媒体 BornCity 今天（12 月 26 日）发布博文，Windows 3.1 源代码疑似流出， 相关文件已于 12 月 25 日现身互联网档案馆（Internet Archive）。 该页面标题显示，其内容与 IBM OS/2 2.x 及 Windows 3.1 源代码相关。IT之家援引 Hacker News 讨论帖内容，本次泄露的并非微软零售版 Windows 3.1 的代码， 是随 OS/2 发行的 Windows 3.1 子系统代码。 零售版是微软在裸机 DOS 上运行的完整 Windows 3.1；而 WIN-OS/2 是 IBM 改造的版",
-     "source": "IT之家",
-     "zh": "首款预装《扫雷》的微软系统：尘封 34 年，Win3.1 源代码遭泄露"
-    },
-    {
      "title": "马来TikTok Shop达人寄样后，货代签收与回款周期怎么卡这么死？",
      "link": "https://www.baijing.cn/question/639680",
      "pubDate": "Sat, 26 Dec 2026 04:59:24 +0000",
@@ -1753,18 +1817,10 @@
      "zh": "马来TikTok Shop达人寄样后，货代签收与回款周期怎么卡这么死？"
     },
     {
-     "title": "前纳德拉顾问韦洛索：原生框架 WinUI 执念正拖累微软 Win11 生态",
-     "link": "https://www.ithome.com/1/047/865.htm",
-     "pubDate": "Sat, 26 Dec 2026 04:54:37 GMT",
-     "summary": "IT之家 12 月 26 日消息，科技媒体 Windows Latest 今天（12 月 26 日）发布博文，报道称曾担任微软 CEO 萨蒂亚 · 纳德拉技术顾问 4 年的马特 · 韦洛索（Mat Velloso）公开表示， 微软不应再把 WinUI 作为构建 Windows 应用的首选方案。 IT之家援引博文介绍，该言论的导火索是开源项目 WinRust 走红，该项目不依赖.NET 与 Electron，用 Rust 编写替换了 Windows 11 的任务栏、文件资源管理器、文件搜索和任务管理器。 测试只在一台搭载 Windows 11 IoT 企业版和 RTX 4060 显卡的笔记本上进",
-     "source": "IT之家",
-     "zh": "前纳德拉顾问韦洛索：原生框架 WinUI 执念正拖累微软 Win11 生态"
-    },
-    {
      "title": "Goodbye, Indie Hacking",
      "link": "https://www.coryzue.com/writing/the-end-of-an-era/",
      "pubDate": "Sat, 26 Dec 2026 04:40:48 +0000",
-     "summary": "Article URL: https://www.coryzue.com/writing/the-end-of-an-era/ Comments URL: https://news.ycombinator.com/item?id=51057482 Points: 45 # Comments: 21",
+     "summary": "Article URL: https://www.coryzue.com/writing/the-end-of-an-era/ Comments URL: https://news.ycombinator.com/item?id=51057482 Points: 64 # Comments: 44",
      "source": "Hacker News",
      "zh": "再见，独立黑客"
     },
@@ -1777,28 +1833,12 @@
      "zh": "Coupang 跨境入驻审核新规后，韩国站还能怎么补材料？"
     },
     {
-     "title": "国内核电零碳电力交易迎来首单，中广核浙江三澳核电首笔电力批发交易落地",
-     "link": "https://www.ithome.com/1/047/853.htm",
-     "pubDate": "Sat, 26 Dec 2026 04:31:13 GMT",
-     "summary": "IT之家 12 月 26 日消息，据中国广核集团公众号，12 月 25 日，国内首个民营资本参股核电项目 —— 中广核浙江三澳核电首笔电力批发交易在杭州签约，中广核将实现首批零碳电力证书划转，标志着国内核电企业向核电零碳电力交易 迈出了关键一步 。 中广核浙江三澳核电是全国首个引入民营资本的核电项目，也是目前民营资本占比最高的核电项目。本次交易是 中广核浙江三澳核电首笔电力批发交易 ，采用双边协商方式与浙能能服公司达成，交易电量约占三澳核电 1 号机组年度发电量的 10%。 IT之家从官方说明获悉，本次交易电力将通过浙能能服公司 向吉利部分汽车用电企业供给 ，待零碳电力证书核发后划转至用电企业",
-     "source": "IT之家",
-     "zh": "国内核电零碳电力交易迎来首单，中广核浙江三澳核电首笔电力批发交易落地"
-    },
-    {
      "title": "尼日利亚假发选品转向蕾丝前额款后，支付回款与履约时效怎么配？",
      "link": "https://www.baijing.cn/question/639678",
      "pubDate": "Sat, 26 Dec 2026 04:13:34 +0000",
      "summary": "做非洲假发，尼日利亚站刚起量，月GMV约8万美元，团队6人。去年主推化纤接发，今年转向蕾丝前额款，客单价从9美元提到26美元，但拉各斯买家COD拒收率冲到18%，Jumia回款周期约21天，空运小包到仓要12-15天，压了两轮备货。试过Jumia Express和本地仓，时效降到7天但仓储费吃掉毛利。现在卡在选品节奏和履约方式不匹配：该继续押高客单蕾丝款、用本地仓换时效，还是退回低价接发保回款？判断标准是什么？",
      "source": "白鲸出海",
      "zh": "尼日利亚假发选品转向蕾丝前额款后，支付回款与履约时效怎么配？"
-    },
-    {
-     "title": "德国站收到DSA卖家义务通知后，我们该怎么改商品页和售后流程？",
-     "link": "https://www.baijing.cn/question/639677",
-     "pubDate": "Sat, 26 Dec 2026 03:46:26 +0000",
-     "summary": "上周德国站后台弹出DSA卖家义务提醒，要求我们在商品页补齐责任人信息、售后与投诉入口。我们做户外照明，欧洲月GMV约60万欧元，团队15人，主站德国、法国。通知后商品页转化率从3.2%掉到2.6%，客服工单涨了约40%，大多是问投诉渠道和退货责任。已按模板补了信息，但不确定“交易型卖家”是否还要在商品详情里单独披露声明，也担心法国、西班牙站点规则不同。现在卡在改页面还是改售后流程，判断标准是什么？",
-     "source": "白鲸出海",
-     "zh": "德国站收到DSA卖家义务通知后，我们该怎么改商品页和售后流程？"
     },
     {
      "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
@@ -1820,7 +1860,7 @@
      "title": "FTLC is a _fast_ C and C++ compiler",
      "link": "https://github.com/rysana-os/ftlc",
      "pubDate": "Sat, 26 Dec 2026 02:35:56 +0000",
-     "summary": "Article URL: https://github.com/rysana-os/ftlc Comments URL: https://news.ycombinator.com/item?id=51056627 Points: 10 # Comments: 2",
+     "summary": "Article URL: https://github.com/rysana-os/ftlc Comments URL: https://news.ycombinator.com/item?id=51056627 Points: 16 # Comments: 5",
      "source": "Hacker News",
      "zh": "FTLC 是一个_fast_ C 和 C++ 编译器"
     },
@@ -1831,14 +1871,6 @@
      "summary": "AI改变了成本账，但没有激活消费市场。",
      "source": "钛媒体",
      "zh": "PICO卖到15999，AI能救VR吗？"
-    },
-    {
-     "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
-     "link": "https://mindstalk.net/vinge/vinge-sing.html",
-     "pubDate": "Sat, 26 Dec 2026 02:23:44 +0000",
-     "summary": "Article URL: https://mindstalk.net/vinge/vinge-sing.html Comments URL: https://news.ycombinator.com/item?id=51056536 Points: 27 # Comments: 6",
-     "source": "Hacker News",
-     "zh": "即将到来的技术奇点，Vernor Vinge (1993)"
     },
     {
      "title": "京东纾困追觅背后",
@@ -1852,7 +1884,7 @@
      "title": "In-browser STM32 bare metal Arduino-like IDE",
      "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
      "pubDate": "Sat, 26 Dec 2026 01:53:14 +0000",
-     "summary": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 25 # Comments: 2",
+     "summary": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 30 # Comments: 2",
      "source": "Hacker News",
      "zh": "浏览器内 STM32 裸机类 Arduino IDE"
     },
@@ -1871,6 +1903,14 @@
      "summary": "Angelina Chapin / The Cut : Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates &nbsp; &mdash;&nbsp; Not so long ago, anyone with an iPhone and a personality could rack up a decent social-medi",
      "source": "Techmeme",
      "zh": "由于市场饱和、算法改变以及品牌提供较低的费率，内容创作变得不那么有利可图，影响者详细描述了财务困境（Angelina Chapin/The Cut）"
+    },
+    {
+     "title": "Thin NbP wires outperform copper in computer chips",
+     "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+     "pubDate": "Sat, 26 Dec 2026 00:39:14 +0000",
+     "summary": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 53 # Comments: 31",
+     "source": "Hacker News",
+     "zh": "在计算机芯片中，细 NbP 线的性能优于铜"
     }
    ]
   },
@@ -1886,7 +1926,7 @@
      "pubDate": "Sat, 26 Dec 2026 06:02:01 +0100",
      "summary": "Honor has been teasing the Tablet X10 Note for a couple of weeks now, and today pre-orders have opened in China ahead of a December 30 first sale. Pricing starts at CNY1,899 (about $284) for the 6GB of RAM and 128GB of storage version, rising to CNY2,099 ($314) for 6/256GB, CNY2,399 ($359) for 8/256",
      "source": "GSMArena",
-     "zh": "荣耀平板X10 Note年底开售"
+     "zh": "荣耀平板X10 Note年底前开卖"
     },
     {
      "title": "99 元，给新的一年留一点惊喜",
@@ -2102,7 +2142,7 @@
      "pubDate": "Thu, 24 Dec 2026 21:53:04 +0000",
      "summary": "The feature was spotted in a One UI 9.5 beta build and could debut with the Galaxy S27 series.",
      "source": "Android Authority",
-     "zh": "三星 Galaxy Store 很快就会使用人工智能在您下载应用程序之前告诉您该应用程序的用途"
+     "zh": "三星 Galaxy Store 很快就会使用人工智能在您下载应用程序之前告诉您应用程序的用途"
     },
     {
      "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
@@ -2128,6 +2168,22 @@
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "2027年多模态AI十大预测：视频生成降本后，产业价值向何处转移？",
+     "link": "https://wallstreetcn.com/articles/3788968",
+     "pubDate": "Sat, 26 Dec 2026 14:28:04 +0800",
+     "summary": "AI正在让视频生产变得更便宜，但省下的成本未必会成为制作方的利润。随着生成能力普及，产业价值有望进一步向稀缺的IP、用户注意力和平台集中。 华泰研究在2026年12月25日发布的报告中，就2027年AI视频产业提出十大预测。该机构测算， 若2027年入门档模型API价格较2026年11月下降50%，生成100分钟视频的API费用有望降至480元。 内容端的回报压力已经显现。据澎湃新闻报道，国内AI短剧万次播放收益由2025年的30至100元降至2026年的5至10元。华泰研究认为，单纯的生产效率已难以构成核心壁垒。 对投资者而言，关注点正从“谁能生成视频”转向“谁能掌握用户、内容与变现渠道”。",
+     "source": "华尔街见闻",
+     "zh": "2027年多模态AI十大预测：视频生成降本后，产业价值向何处转移？"
+    },
+    {
+     "title": "14岁少年和他的“半个脑子”｜我和我的AI搭子",
+     "link": "http://www.eeo.com.cn/2026/1226/1141252.shtml",
+     "pubDate": "Sat, 26 Dec 2026 14:18:32 +0800",
+     "summary": "过去，他常把AI比作“放大器”，觉得人先得有能力，AI才能把它放大。但经过这一年的实战，他觉得“放大器”已经不够贴切了。“现在的AI对我来说，它是我的半个脑子。”",
+     "source": "经济观察网",
+     "zh": "14岁少年和他的“半个脑子”｜我和我的AI搭子"
+    },
     {
      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
      "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
@@ -2246,7 +2302,7 @@
      "pubDate": "Sat, 26 Dec 2026 05:00:20 GMT",
      "summary": "Beijing has stepped up enforcement in 2026 to boost central government revenues",
      "source": "Financial Times",
-     "zh": "打击富人之后，中国的税收有望创下3000亿美元的纪录"
+     "zh": "打击富人后，中国税收有望创下3000亿美元纪录"
     },
     {
      "title": "Stop checking your phone and embrace Twixtmas",
@@ -2329,14 +2385,6 @@
      "zh": "对话蔡磊：我可能看不到太阳升起，但我感受到了破晓前的温度"
     },
     {
-     "title": "北京萌冬管理咨询有限公司成立",
-     "link": "http://www.eeo.com.cn/2026/1226/1140920.shtml",
-     "pubDate": "Sat, 26 Dec 2026 10:52:20 +0800",
-     "summary": "本报讯 （记者袁传玺）天眼查App显示，近日，北京萌冬管理咨询有限公司成立，法定代表人为王责亦，注册资本1000万元，经营范围包括企业管理、企业管理咨询、计算机系统服务等，该公司由抖音有限公司全资持股。 （编辑 王浩）",
-     "source": "经济观察网",
-     "zh": "北京萌冬管理咨询有限公司成立"
-    },
-    {
      "title": "全球最大数据中心悬了！软银无限期暂停SB Energy IPO，危及“星际之门”核心项目资金链",
      "link": "https://wallstreetcn.com/articles/3788964",
      "pubDate": "Sat, 26 Dec 2026 10:35:27 +0800",
@@ -2359,14 +2407,6 @@
      "summary": "全球AI交易动能减弱之际，日本股市的结构性吸引力正重回投资者视野。外资今年对日股的买入规模有望创下2013年以来新高，部分策略师预计这一趋势将延续至2027年。 日本交易所集团数据显示， 截至12月18日，海外投资者今年净买入日本现货股票8.015万亿日元（约495亿美元），较上年增长48%，为连续第四年净买入。现货与期货合计净买入5.8万亿日元，为三年来最高。 资金流向近期仍有反复。由于市场对AI支出的担忧再度升温，海外投资者最近几周转为净卖出。不过有分析认为，企业盈利保持韧性，外资中长期全面撤离的意愿不大。 展望明年，政策扩张、公司治理改革和通胀环境下的盈利增长，被视为吸引资金的主要支撑。",
      "source": "华尔街见闻",
      "zh": "外资净买入日股创13年新高，机构：AI交易降温后，看好日本自身增长逻辑"
-    },
-    {
-     "title": "黄金高点回撤34%、创十三年最惨！但华尔街依然看好：2027年或重返5000美元",
-     "link": "https://wallstreetcn.com/articles/3788944",
-     "pubDate": "Sat, 26 Dec 2026 09:11:19 +0800",
-     "summary": "经历了13年来最惨烈的年度抛售后，华尔街仍然看好黄金，预计随着美国货币政策转向宽松，叠加全球央行持续购金及黄金ETF需求回升，金价有望在2027年重拾涨势。 据英国《金融时报》对华尔街分析师进行的一项调查， 受访分析师对2027年底金价的预测中值约为4500美元/盎司，较当前水平有约24%的上涨空间。 其中， 高盛预计，金价将在2027年底逐步攀升至4650美元，并于2028年底进一步涨至5600美元。美国银行、德意志银行和瑞银均预计金价将重返5000美元，渣打银行则给出了高达5100美元的目标价。 不过，黄金的反弹之路可能并不平坦。 多数分析师预计，2027年上半年，美国利率仍将对金价构成压",
-     "source": "华尔街见闻",
-     "zh": "黄金高点回撤34%、创十三年最惨！但华尔街依然看好：2027年或重返5000美元"
     }
    ]
   },
@@ -2414,7 +2454,7 @@
      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
      "summary": "After more than a decade of delays, the $10 billion James Webb Space Telescope finally launched on Christmas Day 2021. Five years on, anxiety has given way to awe.",
      "source": "Live Science",
-     "zh": "自 5 年前圣诞节发射以来，詹姆斯·韦伯望远镜教会了我们 7 件事"
+     "zh": "詹姆斯·韦伯望远镜自 5 年前圣诞节发射以来教给我们的 7 件事"
     },
     {
      "title": "China completes first piloted test of all-electric passenger plane",

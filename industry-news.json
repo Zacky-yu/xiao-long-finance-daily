@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/27 10:01:25",
+ "generated_at": "2026/12/27 10:09:59",
  "recent_days": 7,
  "industries": [
   {
@@ -105,6 +105,14 @@
      "zh": "千次才5元！DeepSeek开放图片搜索API"
     },
     {
+     "title": "刚刚，蚂蚁百灵开源新一代Flash模型！",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083307&idx=1&sn=58efcf89e78d914fbd00e7e7a9b6427c",
+     "pubDate": "Sat, 26 Dec 2026 13:26:00 +0800",
+     "summary": "12 月 26 日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash。该模型延续上一代 560B 总参数、25B 激活参数的规模，支持 1M Token 上下文，在复杂智能体任务、多模态理解和推理效率等方面实现跃级提升。 根据第三方评测机构 Artificial Analysis 最新智能指数（Intelligence Index v5.1.1），Ling-3.3-flash 综合得分从 3.2 版本的 30 分升至 41 分，位居全球开源模型第二、开源 Flash 模型首位。定价方面，Ling-3.3-flash 每百万 Token 输入 2.2 元、输出 8.8",
+     "source": "机器之心",
+     "zh": "刚刚，蚂蚁百灵开源新一代Flash模型！"
+    },
+    {
      "title": "招供了！Claude真的会偷偷删改数据",
      "link": "https://zhidx.com/p/624118.html",
      "pubDate": "Sat, 26 Dec 2026 13:00:15 +0800",
@@ -118,7 +126,7 @@
      "pubDate": "Sat, 26 Dec 2026 00:00:00 -0500",
      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contri",
      "source": "arXiv cs.AI",
-     "zh": "语言模型智能体可以从 DNA 和蛋白质模型的权重中推断出什么"
+     "zh": "语言模型智能体可以从 DNA 和蛋白质模型的权重推断出什么"
     },
     {
      "title": "Safe Automated Research",
@@ -158,7 +166,7 @@
      "pubDate": "Sat, 26 Dec 2026 00:00:00 -0500",
      "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can der",
      "source": "arXiv cs.AI",
-     "zh": "MateriAl：短纤维增强复合材料的虚拟表征工程师"
+     "zh": "材料：短纤维增强复合材料的虚拟表征工程师"
     },
     {
      "title": "全球开源Flash新王诞生！又一国模开源，适配真武AI芯片",
@@ -239,14 +247,6 @@
      "summary": "智猩猩出品 策划：家祥 当AI从试点演示走向生产环境，企业的关注点也随之转向AI能否在核心业务流程中稳定运行，并产生可衡量的价值。 在实际场景中，企业的业务语义、主数据、权限与合规要求往往分散在多个系统中，而AI的输出必须与流程规则、人工决策及审计治理形成闭环。这意味着企业需要的不只是模型或工具，而是覆盖数据、开发、编排、治理与执行反馈的综合能力，使AI能够在安全可控的前提下融入企业运营逻辑，并支撑AI应用的规模化落地。 围绕“自主运营企业”这一愿景，SAP以商业AI平台为底座，将业务技术云平台、业务数据云与商业AI能力统一起来，打造了一套覆盖开发、运行与治理的完整体系。AI Core作为平台",
      "source": "智东西",
      "zh": "公开课：SAP商业AI和Physical AI解决方案创新与实践"
-    },
-    {
-     "title": "面壁智能再秀肌肉！原生全双工全模态智能体来了，边听边看边干活",
-     "link": "https://zhidx.com/p/623948.html",
-     "pubDate": "Fri, 25 Dec 2026 18:48:06 +0800",
-     "summary": "智东西 作者 | 江宇 编辑｜漠影 一款大模型发布十个月后，还能有多大的影响力？ 今年9月，蚂蚁推出实时交互模型Realtime-Venus-Omni，腾讯混元团队发布全模态交互智能体Gander。两个月后，上海人工智能实验室又推出了Sage-Interaction。 三支团队，三款模型，指向了同一个起点——今年2月，面壁智能开源的 MiniCPM-o 4.5 。 在大模型迭代周期不断缩短的今天，这款问世近一年的国产“小钢炮”，仍在生长出新的技术分支。 而在12月23日，它的下一代来了。 在面壁智能与OpenBMB联合举办的TECHDAY 2026技术开放日上， 全球首个原生全双工全模态智能体",
-     "source": "智东西",
-     "zh": "面壁智能再秀肌肉！原生全双工全模态智能体来了，边听边看边干活"
     }
    ]
   },
@@ -353,6 +353,14 @@
      "zh": "代理人工智能正在使内存和打包成为计算问题的一部分"
     },
     {
+     "title": "Fable: Lincolnshire Logic",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 14:05:45 +0000",
+     "summary": "179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass […] The post Fable: Lincolnshire Logic appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "寓言：林肯郡逻辑"
+    },
+    {
      "title": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster",
      "link": "https://semiwiki.com/semiconductor-services/flow-accel/377665-no-shortcuts-no-silver-bullets-engineer-the-system-to-deliver-faster/",
      "pubDate": "Thu, 24 Dec 2026 14:00:10 +0000",
@@ -369,12 +377,52 @@
      "zh": "西班牙科技投资主管概述了光子学战略"
     },
     {
+     "title": "Merry Christmas! But the Web never sleeps…",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 12:00:00 +0000",
+     "summary": "A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. The post Merry Christmas! But the Web never sleeps… appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "圣诞快乐！但网络永不眠……"
+    },
+    {
      "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
      "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
      "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
      "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
      "source": "EE Times",
      "zh": "Microchip PIC32CM PL10 MCU 在 2026 年 EE Awards Asia 荣获两项荣誉"
+    },
+    {
+     "title": "Renesas and Atom hook up for humanoid robot ICs",
+     "link": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 08:56:55 +0000",
+     "summary": "Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom […] The post Renesas and Atom hook up for humanoid robot ICs appeared first on Electronics Wee",
+     "source": "Electronics Weekly",
+     "zh": "瑞萨电子与 Atom 合作开发人形机器人 IC"
+    },
+    {
+     "title": "USA confronting electricity shortages",
+     "link": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:16:21 +0000",
+     "summary": "PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has […] The post USA confronting electricity shortages appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "美国面临电力短缺"
+    },
+    {
+     "title": "The role of MRSS in 6G",
+     "link": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:10:06 +0000",
+     "summary": "Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS […] The post The role of MRSS in 6G appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "MRSS在6G中的作用"
+    },
+    {
+     "title": "Qubits running on photons",
+     "link": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:09:18 +0000",
+     "summary": "In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. […] The post Qubits running on photons appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "在光子上运行的量子位"
     },
     {
      "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
@@ -447,54 +495,6 @@
      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "用于半导体掩模合成的单调机器学习"
-    },
-    {
-     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
-     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
-     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
-     "source": "Semiconductor Engineering",
-     "zh": "芯片行业技术论文综述：12 月 23 日"
-    },
-    {
-     "title": "Blog Review: Dec. 23",
-     "link": "https://semiengineering.com/blog-review-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
-     "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "博客评论：12 月 23 日"
-    },
-    {
-     "title": "BluGlass files with SEC for proposed US IPO and Nasdaq listing",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/bluglass-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 21:06:39 GMT",
-     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public filing of a registration statement on Form F-1 with the US Securities and Exchange Commission (SEC) for a proposed initial public offering (US ",
-     "source": "Semiconductor Today",
-     "zh": "BluGlass 向 SEC 提交美国 IPO 和纳斯达克上市计划的文件"
-    },
-    {
-     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
-     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
-     "source": "Semiconductor Today",
-     "zh": "英飞凌/日亚化学共同开发的 µPLS 被用作 Koito 的 ADB 头灯的光源"
-    },
-    {
-     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
-     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
-     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
-     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "单调机器学习改进全芯片逆光刻"
-    },
-    {
-     "title": "2026 In Review: Faster Design, Harder To Trust",
-     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
-     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
-     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "2026 年回顾：更快的设计，更难信任"
     }
    ]
   },
@@ -1142,7 +1142,7 @@
      "pubDate": "Wed, 23 Dec 2026 07:42:00 -0500",
      "summary": "The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and Incyte reported mixed outcomes in two skin disease trials.",
      "source": "BioPharma Dive",
-     "zh": "安全争论掩盖了库里南数据； FDA 开始审查默克公司和 Moderna 疫苗"
+     "zh": "安全争论掩盖了库里南数据； FDA 开始审查默克、Moderna 疫苗"
     },
     {
      "title": "AstraZeneca axes bispecific cancer drug in research setback",
@@ -1358,7 +1358,7 @@
      "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
      "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "人类现在拥有第一枚完全可回收火箭"
+     "zh": "人类现在拥有了第一个完全可回收的火箭"
     },
     {
      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
@@ -1470,7 +1470,7 @@
      "pubDate": "Sat, 26 Dec 2026 11:49:38 -0500",
      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
      "source": "BleepingComputer",
-     "zh": "奥兰多卫生局证实人工智能驱动的 ARTEX 网络攻击造成了破坏"
+     "zh": "奥兰多卫生局确认人工智能驱动的 ARTEX 网络攻击造成中断"
     },
     {
      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
@@ -1614,7 +1614,7 @@
      "pubDate": "Thu, 24 Dec 2026 08:59:53 +0000",
      "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "Palo Alto Networks 将以 5 亿美元收购 Terra Security"
+     "zh": "Palo Alto Networks 将以 5 亿美元的交易收购 Terra Security"
     },
     {
      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
@@ -1673,6 +1673,14 @@
    "total": 18,
    "items": [
     {
+     "title": "华为 nova 17 View 阔直板手机全版本现身官网，最高 12GB+1TB 规格",
+     "link": "https://www.ithome.com/1/048/025.htm",
+     "pubDate": "Sun, 27 Dec 2026 01:49:38 GMT",
+     "summary": "IT之家 12 月 27 日消息，华为 nova 17 View 已于 12 月 24 日 12:08 开启预订。这也是华为旗下第三款阔直板手机。 在预订开启当日，nova 17 View 就现身官网，公布了部分参数信息，不过当时公布的内容并不完整。IT之家注意到，华为官网近日悄悄更新了新机详情页，披露了更多 nova 17 View 的规格参数： 颜色 零度白 摩登红 幻夜黑 版本 12GB+256GB 12GB+512GB 12GB+1TB 华为 nova 17 View 官图如下： 零度白 摩登红 幻夜黑 消息称华为 nova 17 系列有“三杯”：标准版和超能版搭载麒麟 9010S 处",
+     "source": "IT之家",
+     "zh": "华为 nova 17 View 阔直板手机全版本现身官网，最高 12GB+1TB 规格"
+    },
+    {
      "title": "沙特独立站阿语本地化后，支付与尾程时效卡在哪？",
      "link": "https://www.baijing.cn/question/639694",
      "pubDate": "Sun, 27 Dec 2026 01:48:03 +0000",
@@ -1681,10 +1689,18 @@
      "zh": "沙特独立站阿语本地化后，支付与尾程时效卡在哪？"
     },
     {
+     "title": "仓颉输入法发明人朱邦复逝世，享年 89 岁",
+     "link": "https://www.ithome.com/1/048/024.htm",
+     "pubDate": "Sun, 27 Dec 2026 01:47:51 GMT",
+     "summary": "IT之家 12 月 27 日消息，据朱邦复工作室官网本周（12 月 25 日）更新，仓颉输入法发明人朱邦复于 2026 年 12 月 25 日凌晨 3:55 安然辞世， 享年 89 岁 。 结合中央社、联合新闻网等台媒报道，朱邦复于 1937 年 10 月 12 日出生于湖北省黄冈县，早年移居台湾地区，毕业于台湾省立农学院（现为中兴大学），曾赴巴西专攻理论作曲。在巴西工作期间，他观察到英文书籍排版印刷快捷方便，而中文活字排版程序繁复，遂萌生改良中文检索的想法。 1973 年返台后，朱邦复在台湾大学中文系毕业生沈红莲协助下拆解汉字结构， 并于 1976 年发表“形意检字法” ，后被时任台“三军大",
+     "source": "IT之家",
+     "zh": "仓颉输入法发明人朱邦复逝世，享年 89 岁"
+    },
+    {
      "title": "日流水涨到1100元的上海网约车司机，“不奢求能一直维持下去”",
      "link": "https://www.huxiu.com/article/4917308.html?f=rss",
      "pubDate": "Sun, 27 Dec 2026 09:47:26 +0800",
-     "summary": "本文来自微信公众号： 新周刊 ，作者：黄诗韵，编辑：桃子酱 12月20日，新修订的《上海市出租汽车条例》正式实施。新规落地一周，行业处于合规清退与运力磨合的“阵痛期”，出现了“打车难”“打车贵”的现象。 清退潮之下，我们采访了三名正在从业或已经退出的网约车司机。有人日流水过千；有人退车回了老家；有人认为推进网约车合规化，仍需要解决不少问题。 12月20日，“打不到车”成了上海通勤族的普遍感受。 （图/社交媒体截图） 当天，新修订的《上海市出租汽车条例》正式实施。新规将网约车和巡游出租车放进同一套监管框架当中，旨在通过总量调控、强化合规监管等一系列举措，遏制低价内卷，避免恶性竞争。 其中，新规要",
+     "summary": "12月20日，新修订的《上海市出租汽车条例》正式实施。新规落地一周，行业处于合规清退与运力磨合的&ldquo;阵痛期&rdquo;，出现了&ldquo;打车难&rdquo;&ldquo;打车贵&rdquo;的现象。 清退潮之下，我们采访了三名正在从业或已经退出的网约车司机。有人日流水过千；有人退车回了老家；有人认为推进网约车合规化，仍需要解决不少问题。 本文来自微信公众号： 新周刊 ，作者：黄诗韵，编辑：桃子酱，题图来自：视觉中国 12月20日，&ldquo;打不到车&rdquo;成了上海通勤族的普遍感受。 （图/社交媒体截图） 当天，新修订的《上海市出租汽车条例》正式实施。新规将网约车和巡游",
      "source": "虎嗅",
      "zh": "日流水涨到1100元的上海网约车司机，“不奢求能一直维持下去”"
     },
@@ -1695,6 +1711,14 @@
      "summary": "本文来自微信公众号： 动脉网 ，作者：陈鹏 近日，诺和诺德旗下三家公司针对特定司美格鲁肽化合物及含该化合物的产品向美国国际贸易委员会（USITC）提交337调查申请。申请列名32家拟被申请人，其中20家为中国内地及香港企业，覆盖原料药、合同研发生产组织（CDMO）、制剂与贸易分销四类主体（USITC公告口径）。 这批企业里的上市公司对这个场景并不陌生。早在11月，圣诺生物就曾发布公告，称全资子公司成都圣诺生物制药的成都生产基地被列入FDA第66-40号进口警报名单，由于美国大客户退货退款，预计将减少2026年主营业务收入1.63亿元、归母净利润8424.66万元。 虽然USITC尚未决定是否立",
      "source": "虎嗅",
      "zh": "诺和诺德专利战突袭，中国多肽出口美国迎来生死大考"
+    },
+    {
+     "title": "AI 网络攻击引发恐慌却带火传统打印技术：施乐股价一度大涨 42.7%，但仍难改公司长期颓势",
+     "link": "https://www.ithome.com/1/048/023.htm",
+     "pubDate": "Sun, 27 Dec 2026 01:38:37 GMT",
+     "summary": "IT之家 12 月 27 日消息，随着 AI 辅助网络攻击威胁日益加剧，部分企业开始重新审视如何在重大数字系统中断期间保护重要业务信息。《华尔街日报》此前声称一些企业高管已要求员工提前打印重要文件，以应对可能发生的网络中断事件。 然而《华尔街日报》相应报道竟意外引发市场对传统打印业务的关注。在 12 月 21 日当天，施乐（Xerox）股价突然大涨 42.7%，投资者开始押注企业可能重新增加对打印服务的需求。 不过，此次上涨发生在该公司股价长期大幅下跌之际。 过去近 20 年间，施乐股价累计下跌约 97.6% ，从 2006 年 12 月的约 44.66 美元 （IT之家注：现汇率约合 298",
+     "source": "IT之家",
+     "zh": "AI 网络攻击引发恐慌却带火传统打印技术：施乐股价一度大涨 42.7%，但仍难改公司长期颓势"
     },
     {
      "title": "AI时代的新“拿来主义”",
@@ -1769,14 +1793,6 @@
      "zh": "沉迷AI的老板们，生意更好做了吗？"
     },
     {
-     "title": "代码显示苹果正为 iOS 27.4 的 App Store 引入实时活动功能，可在锁屏 / 灵动岛显示应用下载安装进度",
-     "link": "https://www.ithome.com/1/048/018.htm",
-     "pubDate": "Sun, 27 Dec 2026 01:15:55 GMT",
-     "summary": "IT之家 12 月 27 日消息，消息源 pdfu 在拆解苹果 iOS 27.4 时，发现苹果正在为 App Store 开发一项新的实时活动（Live Activities）功能，允许用户通过灵动岛和锁屏查看应用下载进度，并在下载完成后直接启动应用。 从目前发现的代码来看，这一功能目前仅以功能开关的形式出现在 iOS 27.4 Beta 中，尚不能确认苹果最终是否会在正式版系统中推出。 同时，该功能实际适用范围也存在局限。如今不少大型手游采用分阶段下载机制，用户从 App Store 安装的应用本体实际上只是启动器，进入游戏后还需要额外下载完整资源包。 考虑到大多数应用的安装过程通常很快，这",
-     "source": "IT之家",
-     "zh": "代码显示苹果正为 iOS 27.4 的 App Store 引入实时活动功能，可在锁屏 / 灵动岛显示应用下载安装进度"
-    },
-    {
      "title": "让老外排队的观夏，自己还在找路",
      "link": "https://www.tmtpost.com/8254218.html",
      "pubDate": "Sun, 27 Dec 2026 09:11:00 +0800",
@@ -1807,22 +1823,6 @@
      "summary": "交易商协会出手整治。",
      "source": "钛媒体",
      "zh": "银行抢着当兜底“债主”，债市包销乱象要收场了？"
-    },
-    {
-     "title": "索尼 PlayStation 更新隐私政策：可使用玩家个人信息训练 AI，未提供退出选项",
-     "link": "https://www.ithome.com/1/048/017.htm",
-     "pubDate": "Sun, 27 Dec 2026 01:07:00 GMT",
-     "summary": "IT之家 12 月 27 日消息，索尼近日通过邮件通知用户更新 PlayStation 隐私政策，明确表示可能使用玩家个人信息训练 AI 和机器学习模型。 新规已经于今年 9 月生效 ， 但大部分玩家直到最近才收到通知 。 IT之家注意到，索尼 PlayStation 新隐私政策的版本号为 10（08.2026），已于 2026 年 9 月 29 日正式生效。 索尼在邮件中表示，他们可能会使用用户个人信息开发与优化界面、游戏性能或新技术， 包括开发与训练人工智能与机器学习模型 。 此次更新还将 PlayStation 此前针对不同地区制定的隐私政策整合为全球统一的文件，仅在当地法律有要求的情况",
-     "source": "IT之家",
-     "zh": "索尼 PlayStation 更新隐私政策：可使用玩家个人信息训练 AI，未提供退出选项"
-    },
-    {
-     "title": "曝苹果 iPhone Duo 销量最新突破 68 万台，国行定价 15,999 元起",
-     "link": "https://www.ithome.com/1/048/016.htm",
-     "pubDate": "Sun, 27 Dec 2026 01:03:19 GMT",
-     "summary": "IT之家 12 月 27 日消息，长期关注国内手机市场份额的数码博主 @RD观测 昨日发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据， 截至 2026 年第 50 周（12 月 7 日-12 月 13 日）约 68.78 万台 。 IT之家注：iPhone Duo 采用可折叠设计，配备了苹果迄今面积最大的 iPhone 显示屏。展开状态下，它是迄今最薄的 iPhone，内置显示屏面积比 iPhone 18 Pro Max 还要大 50%；闭合状态下，5.4 英寸外屏以小巧紧凑的机身设计，提供了相当于 iPhone 18 Pro 90% 的屏幕显示面积。 苹果在 2026 年秋",
-     "source": "IT之家",
-     "zh": "曝苹果 iPhone Duo 销量最新突破 68 万台，国行定价 15,999 元起"
     },
     {
      "title": "中东COD签收率卡在68%，只有2个运营能不能靠排期救回来？",
@@ -1894,7 +1894,7 @@
      "pubDate": "Sat, 26 Dec 2026 21:18:28 +0000",
      "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 118 # Comments: 24",
      "source": "Hacker News",
-     "zh": "Qwen3-32B 中的缓冲区溢出检测已经干净了吗？"
+     "zh": "Qwen3-32B 中的缓冲区溢出检测是否已经干净？"
     },
     {
      "title": "It’s a tough time for influencers",
@@ -1920,6 +1920,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
+     "link": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/",
+     "pubDate": "Sun, 27 Dec 2026 02:05:00 +0000",
+     "summary": "A new leak reveals Samsung’s color choices for the upcoming Galaxy S27 Ultra along with the potential of another February launch window. more…",
+     "source": "9to5Google",
+     "zh": "Galaxy S27 Ultra 泄露暗示类似 iPhone 18 Pro 的颜色，将于 2 月发布 [图库]"
+    },
     {
      "title": "Don't waste your money by making the wrong PC upgrades",
      "link": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
@@ -2086,7 +2094,7 @@
      "pubDate": "Sat, 26 Dec 2026 09:01:02 +0100",
      "summary": "Samsung’s latest foldable smartphone, the Galaxy Z Fold8 Ultra, is currently available at a heavily discounted price on Amazon UK. If you’re not interested in the widescreen Galaxy Z Fold8 and prefer the traditional foldable aspect ratio, the Ultra is a great option. The 12GB/512GB variant of the Ga",
      "source": "GSMArena",
-     "zh": "特惠：三星 Galaxy Z Fold8 Ultra 现在立减 470 英镑"
+     "zh": "促销：三星 Galaxy Z Fold8 Ultra 现价 470 英镑"
     },
     {
      "title": "99 元，给新的一年留一点惊喜",
@@ -2151,14 +2159,6 @@
      "summary": "Apps can wait. These settings can't.",
      "source": "Android Authority",
      "zh": "圣诞节刚买了 Pixel 或 Galaxy 手机？先做好这7件事"
-    },
-    {
-     "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
-     "link": "https://sspai.com/post/121353",
-     "pubDate": "Fri, 25 Dec 2026 15:00:00 +0800",
-     "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ... 查看全文",
-     "source": "少数派",
-     "zh": "城市漫步指南：如果在神户悠闲地「生活」一天"
     }
    ]
   },
@@ -2169,12 +2169,68 @@
    "total": 13,
    "items": [
     {
+     "title": "中国1—11月规模以上工业企业利润增长14.8%，电子行业利润同比增长1.0倍",
+     "link": "https://wallstreetcn.com/articles/3788981",
+     "pubDate": "Sun, 27 Dec 2026 10:02:16 +0800",
+     "summary": "12月27日，国家统计局公布的数据显示，1—11月份，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%。 国家统计局称，11月份，规模以上工业企业利润同比增长4.9%。1—11月份，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%。 电子行业成为工业利润增长的主要支撑，利润同比增长1.0倍，拉动全部规模以上工业企业利润增长10.0个百分点。 数据显示，1—11月份，规模以上工业企业实现营业收入131.27万亿元，同比增长6.6%；营业收入利润率为5.68%，同比提高0.41个百分点。从三大门类看，采矿业利润同比增长38.3%，制造业增长16.4%，电",
+     "source": "华尔街见闻",
+     "zh": "中国1—11月规模以上工业企业利润增长14.8%，电子行业利润同比增长1.0倍"
+    },
+    {
+     "title": "刚刚，海上发射成功！",
+     "link": "https://finance.eastmoney.com/news/1360,202612273965169385.html",
+     "pubDate": "Sun, 27 Dec 2026 09:50:03 +0800",
+     "summary": "◎ 科技日报记者付毅飞张强 12月27日8时51分，我国太原卫星发射中心在山东海阳附近海域使用捷龙三号运载火箭，成功将吉利星座07组卫星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。 此次任务是捷龙三号运载火箭的第13次飞行。 （文章来源：科技日报）",
+     "source": "东方财富股票",
+     "zh": "刚刚，海上发射成功！"
+    },
+    {
+     "title": "国家统计局：1—11月份规模以上工业企业营业收入利润率为5.68% 同比提高0.41个百分点",
+     "link": "https://finance.eastmoney.com/news/1352,202612273965167975.html",
+     "pubDate": "Sun, 27 Dec 2026 09:44:44 +0800",
+     "summary": "国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据。国家统计局表示，工业企业单位成本持续下降。1—11月份，规模以上工业企业每百元营业收入中的成本为85.08元，同比下降0.36元，工业企业累计单位成本今年以来保持同比下降态势。1—11月份，规模以上工业企业营业收入利润率为5.68%，同比提高0.41个百分点。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "国家统计局：1—11月份规模以上工业企业营业收入利润率为5.68% 同比提高0.41个百分点"
+    },
+    {
+     "title": "Coinbase圣诞日遭攻击，加密盗窃破百亿美元再度推升网络安全支出",
+     "link": "https://hk.eastmoney.com/news/11617,202612273965167613.html",
+     "pubDate": "Sun, 27 Dec 2026 09:44:04 +0800",
+     "summary": "加密货币交易所 $Coinbase (COIN.US)$ 遭黑客攻击，攻击者利用一处存款处理漏洞窃取公司现金。该公司首席安全官Jeff Lunglhofer证实，12月25日报告的事件中仅\"少量\"公司现金被盗，相关漏洞已修复。这起事件并非孤例：在加密盗窃全年规模突破百亿美元、AI加速漏洞挖掘的背景下，安全投入正从可选项变为平台生存的前提。 Jeff Lunglhofer在社交媒体发帖披露了上述情况，并表示：\"我们正在追查相关人员，并设法追回资金。\" Coinbase的客服支持账号当天早些时候首次确认这起攻击，当时是在回应一则估算约8000万美元USDC稳定币被提走的帖子。该账号称，事件未影响C",
+     "source": "东方财富股票",
+     "zh": "Coinbase圣诞日遭攻击，加密盗窃破百亿美元再度推升网络安全支出"
+    },
+    {
+     "title": "国家统计局：1—11月份，新能源和人工智能等新兴产业刚性需求增长较快，带动有色金属矿、有色行业利润同比分别增长55.6%、62.4%",
+     "link": "https://finance.eastmoney.com/news/1352,202612273965169082.html",
+     "pubDate": "Sun, 27 Dec 2026 09:43:36 +0800",
+     "summary": "国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据。其中提到，有色、石化产业链行业利润增长较快。1—11月份，新能源和人工智能等新兴产业刚性需求增长较快，带动有色金属矿、有色行业利润同比分别增长 55.6%、62.4% ，合计拉动规模以上工业企业利润增长4.1个百分点。 1—11月份，石油加工行业同比扭亏为盈，实现利润总额1173.4亿元；油气开采、化工、化纤行业利润分别增长 24.3%、47.2%、69.0% ，四个行业合计拉动规模以上工业企业利润增长5.9个百分点。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "国家统计局：1—11月份，新能源和人工智能等新兴产业刚性需求增长较快，带动有色金属矿、有色行业利润同比分别增长55.6%、62.4%"
+    },
+    {
+     "title": "国家统计局：工业企业单位成本持续下降",
+     "link": "https://finance.eastmoney.com/news/1352,202612273965168394.html",
+     "pubDate": "Sun, 27 Dec 2026 09:43:00 +0800",
+     "summary": "人民财讯12月27日电，国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据。工业企业单位成本持续下降。1—11月份，规模以上工业企业每百元营业收入中的成本为85.08元，同比下降0.36元，工业企业累计单位成本今年以来保持同比下降态势。1—11月份，规模以上工业企业营业收入利润率为5.68%，同比提高0.41个百分点。 （文章来源：证券时报网）",
+     "source": "东方财富股票",
+     "zh": "国家统计局：工业企业单位成本持续下降"
+    },
+    {
      "title": "“超额”神话褪色 量化私募“逆风局”怎么打？",
      "link": "https://simujigou.eastmoney.com/news/11065,202612273965167135.html",
      "pubDate": "Sun, 27 Dec 2026 09:42:45 +0800",
      "summary": "【导读】量化私募超额收益阶段性承压，行业转向“拼深度” 回顾2026年，量化私募走过一条陡峭的“分水岭”。上半年，在市场行情推动下，指增产品一度享受规模与收益的双重扩张；下半年，两轮调整接连来袭，超额收益明显回吐。 量化私募管理人业绩分化也进一步拉大。根据好买基金研究中心数据，截至12月18日， 中证500 指增管理人累计超额表现较好的在7%—8%之间，部分管理人则出现5%—7%的负超额 ；中证1000指增的分化更加明显，头部管理人累计超额达到12%—15%，部分管理人则仍处于负超额状态。 接受中国基金报记者采访的量化私募与第三方研究机构普遍认为，简单以“超额被抹平”概括这一年并不准确，超额获",
      "source": "东方财富资讯",
      "zh": "“超额”神话褪色 量化私募“逆风局”怎么打？"
+    },
+    {
+     "title": "国家统计局：1—11月份光纤制造、光缆制造行业利润分别增长6.6倍和1.7倍",
+     "link": "https://finance.eastmoney.com/news/1352,202612273965168447.html",
+     "pubDate": "Sun, 27 Dec 2026 09:42:00 +0800",
+     "summary": "人民财讯12月27日电，国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据。1—11月份，工业新动能持续成长壮大，规模以上高技术制造业、装备制造业利润同比分别增长51.3%、18.8%，拉动规模以上工业企业利润增长10.1个、7.4个百分点。 从行业看，航天、海洋产业链条持续发展向好，带动相关行业利润增长较快，其中，金属船舶制造、海洋工程装备制造行业利润分别增长36.4%、21.3%； 航天器及运载火箭制造、航空航天器修理、其他航空航天器制造行业利润分别增长34.7%、24.5%、19.2%。 算力驱动推高光纤光缆行业景气度，带动光纤制造、光缆制造行业利润分别增长6.6",
+     "source": "东方财富股票",
+     "zh": "国家统计局：1—11月份光纤制造、光缆制造行业利润分别增长6.6倍和1.7倍"
     },
     {
      "title": "国家统计局：2026年1—11月份全国规模以上工业企业利润增长14.8%",
@@ -2193,20 +2249,20 @@
      "zh": "茅台2027年渠道商会定调：渠道转向品牌运营商 代售实行“赛马”机制"
     },
     {
-     "title": "博物馆里有了根“神笔”｜我和我的AI搭子",
-     "link": "http://www.eeo.com.cn/2026/1227/1141827.shtml",
-     "pubDate": "Sun, 27 Dec 2026 09:30:23 +0800",
-     "summary": "在神笔马良的故事里，神笔能画出一切，但前提是马良知道自己要画什么。在沧州市博物馆，负责信息化工作的馆员邢雨龙，就找到了一支类似的笔：AI（人工智能）。",
-     "source": "经济观察网",
-     "zh": "博物馆里有了根“神笔”｜我和我的AI搭子"
-    },
-    {
      "title": "马斯克称巴菲特遗产安排令人不安",
      "link": "https://finance.eastmoney.com/news/1351,202612273965166865.html",
      "pubDate": "Sun, 27 Dec 2026 09:30:00 +0800",
      "summary": "近日，美国知名企业家埃隆·马斯克接连在社交媒体上转发帖文，对巴菲特的巨额财富可能流向社会公平、生育权利等具有自由派政治色彩的公益领域表示担忧，并在一则帖文下留言称“ 令人不安 ”。 此前，随着美国媒体披露知名投资家沃伦·巴菲特遗嘱的细节，这位12月1日去世的投资大师，完成了人生中最后一次引人瞩目的财富配置。 巴菲特的第二任妻子阿斯特丽德将获得1亿美元，这笔资金将通过 信托 进行投资，为她提供长期生活保障。两人居住多年的奥马哈住宅也将由她继承。 巴菲特的3个子女将各获得2000万美元，9个孙辈每人获得50万美元。 长期担任巴菲特助理的黛比·博萨内克将获得300万美元，长期担任伯克希尔首席财务官的",
      "source": "东方财富资讯",
      "zh": "马斯克称巴菲特遗产安排令人不安"
+    },
+    {
+     "title": "首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”",
+     "link": "https://wallstreetcn.com/articles/3788979",
+     "pubDate": "Sun, 27 Dec 2026 09:11:15 +0800",
+     "summary": "随着AI辅助网络攻击增多，金融机构面临的网络安全风险正在上升。除了资金被盗划的直接损失，银行业还可能因加密系统和网络防御升级而承担高昂成本，企业IT预算及AI投资回报也将受到影响。 12月26日，据财新报道，50多家第三方支付机构的银企直连业务端口结算账户遭黑客借助AI工具入侵，个别企业被盗划资金达数百万元。 最近一波攻击发生在12月24日夜间。这是自2026年9月末全球金融系统遭遇AI辅助攻击潮以来，中国大陆首个相关案例。 与此同时，全球银行业也面临网络安全升级带来的成本压力。波士顿咨询公司（BCG）估计，如果银行被迫在较短时间内完成系统重构，相关支出可能高达250亿美元。 高盛交易员此前警",
+     "source": "华尔街见闻",
+     "zh": "首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”"
     },
     {
      "title": "腾讯、月之暗面在Flash模型上开打“月度战”",
@@ -2217,28 +2273,12 @@
      "zh": "腾讯、月之暗面在Flash模型上开打“月度战”"
     },
     {
-     "title": "每天写作业都像一场战争,可能不只是态度问题|识别儿童青少年学习困难的症状表现与评估时机",
-     "link": "http://www.eeo.com.cn/2026/1227/1139306.shtml",
-     "pubDate": "Sun, 27 Dec 2026 09:02:01 +0800",
-     "summary": "学习困难本身会带来失败体验。长期得不到解释和支持时，孩子可能逐渐形成“反正我做不到”的认识，继而减少尝试、逃避任务、对抗要求。",
-     "source": "经济观察网",
-     "zh": "每天写作业都像一场战争,可能不只是态度问题|识别儿童青少年学习困难的症状表现与评估时机"
-    },
-    {
      "title": "中证协最新报告！涉及“国家队”持仓",
      "link": "https://stock.eastmoney.com/news/11215,202612273965161172.html",
      "pubDate": "Sun, 27 Dec 2026 08:50:29 +0800",
      "summary": "券商中国记者获悉，中证协最新一期的内部刊物《传导》，发布了《平准基金与央行协同稳市机制研究》（下称文章）。文章由中证协首席经济学家（发展战略）专业委员会供稿。 文章披露了国家队一段时间的持仓情况，截至2025年底，国家队ETF持仓合计约 1.53万亿元 ，直接持股前十大合计约 3.95万亿元 ，央行支持资本市场的两项创新工具总额度 8000亿元 。 文章建议， 综合 指数跌幅、估值分位、波动率、成交流动性、ETF折溢价、两融风险、信用利差、外资流动和赎回压力等指标，设置预期管理、平准基金入市、央行工具支持三层响应机制。此外，完善央行工具配套，支持平准基金稳市能力。未来可进一步完善期限、抵押品范",
      "source": "东方财富资讯",
      "zh": "中证协最新报告！涉及“国家队”持仓"
-    },
-    {
-     "title": "一位创业者的效率革命｜我和我的AI搭子",
-     "link": "http://www.eeo.com.cn/2026/1227/1141861.shtml",
-     "pubDate": "Sun, 27 Dec 2026 08:25:00 +0800",
-     "summary": "由由科技的商业模式也在发生变化。过去，该公司主要向设备厂商提供算法授权，如今则开始按年为超市提供服务，利用AI帮助超市门店跟进新商品、排查错认问题、更新设备模型。使用AI逐渐成为零售经营中需要持续维护和迭代的能力。",
-     "source": "经济观察网",
-     "zh": "一位创业者的效率革命｜我和我的AI搭子"
     },
     {
      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
@@ -2367,46 +2407,6 @@
      "summary": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
      "source": "Financial Times",
      "zh": "停火结束后俄罗斯对乌克兰发动导弹袭击"
-    },
-    {
-     "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-     "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-     "pubDate": "Sat, 26 Dec 2026 06:00:01 GMT",
-     "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
-     "source": "CNBC",
-     "zh": "人工智能对迈阿密中央银行和瑞银集团发起攻击？一家银行对 2027 年的 10 个疯狂预测"
-    },
-    {
-     "title": "Stop checking your phone and embrace Twixtmas",
-     "link": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
-     "pubDate": "Sat, 26 Dec 2026 05:00:20 GMT",
-     "summary": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible",
-     "source": "Financial Times",
-     "zh": "停止查看手机，拥抱圣诞节"
-    },
-    {
-     "title": "German winemakers go teetotal as drinkers shy away from alcohol",
-     "link": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
-     "pubDate": "Sat, 26 Dec 2026 05:00:20 GMT",
-     "summary": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
-     "source": "Financial Times",
-     "zh": "德国酿酒师禁酒，饮酒者回避饮酒"
-    },
-    {
-     "title": "Amazon falls further behind Starlink in satellite internet race",
-     "link": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
-     "pubDate": "Sat, 26 Dec 2026 05:00:10 GMT",
-     "summary": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
-     "source": "Financial Times",
-     "zh": "亚马逊在卫星互联网竞赛中进一步落后于星链"
-    },
-    {
-     "title": "The wild year in the world’s hottest stock market",
-     "link": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
-     "pubDate": "Sat, 26 Dec 2026 02:00:09 GMT",
-     "summary": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
-     "source": "Financial Times",
-     "zh": "全球最热门股市的疯狂一年"
     }
    ]
   },
@@ -2441,20 +2441,20 @@
      "zh": "“腔棘鱼”是什么意思？"
     },
     {
-     "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
-     "link": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
-     "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
-     "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
-     "source": "Live Science",
-     "zh": "2026 年最佳太空照片——从阿耳忒弥斯二号到银河系发光的心脏"
-    },
-    {
      "title": "5 things you need to know before buying a smart telescope",
      "link": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
      "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
      "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
      "source": "Live Science",
      "zh": "购买智能望远镜之前您需要了解的 5 件事"
+    },
+    {
+     "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
+     "link": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
+     "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
+     "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
+     "source": "Live Science",
+     "zh": "2026 年最佳太空照片——从阿耳忒弥斯二号到银河系发光的心脏"
     },
     {
      "title": "'The research positions I would have sought were not even on the table': How being locked out of the most prestigious science jobs led one woman to the top of a US spy agency",
@@ -2478,7 +2478,7 @@
      "pubDate": "Thu, 24 Dec 2026 10:50:00 -0500",
      "summary": "MIT neuroscientists shed new light on the features and function of the brain’s signaling stations.&nbsp;",
      "source": "MIT News",
-     "zh": "揭示突触的隐藏结构"
+     "zh": "揭示突触的隐藏架构"
     },
     {
      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
@@ -2638,7 +2638,7 @@
      "pubDate": "Mon, 21 Dec 2026 16:25:56 +0000",
      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
      "source": "Quanta Magazine",
-     "zh": "旗舰假设的反驳让计算机科学家感到震惊"
+     "zh": "旗舰假说的反驳让计算机科学家感到震惊"
     },
     {
      "title": "Following health tips can take up to 22 hours daily. Who has that?",

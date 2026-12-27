@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/27 08:32:01",
+ "generated_at": "2026/12/27 08:51:57",
  "recent_days": 7,
  "industries": [
   {
@@ -474,14 +474,6 @@ window.INDUSTRY_DATA = {
      "zh": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience"
     },
     {
-     "title": "Congress Is Sleepwalking Into War With China",
-     "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
-     "pubDate": "Wed, 23 Dec 2026 14:03:11 GMT",
-     "summary": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
-     "source": "SemiAnalysis",
-     "zh": "Congress Is Sleepwalking Into War With China"
-    },
-    {
      "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
      "link": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
      "pubDate": "Wed, 23 Dec 2026 13:00:00 +0000",
@@ -496,6 +488,14 @@ window.INDUSTRY_DATA = {
      "summary": "Navitas Semiconductor Corp of Torrance, CA, USA — which provides GaNFast gallium nitride (GaN), GeneSiC silicon carbide (SiC) power semiconductors and integrated voltage regulator (IVR) technologies — says that the United States District Court for the District of Delaware stayed litigation between i",
      "source": "Semiconductor Today",
      "zh": "Wolfspeed’s patent infringement lawsuit against Navitas paused for patent office reexaminations"
+    },
+    {
+     "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+     "link": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:51 +0000",
+     "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
     }
    ]
   },
@@ -1298,6 +1298,14 @@ window.INDUSTRY_DATA = {
      "zh": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel"
     },
     {
+     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
+     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
+    },
+    {
      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
      "pubDate": "Thu, 24 Dec 2026 13:35:32 +0000",
@@ -1346,6 +1354,14 @@ window.INDUSTRY_DATA = {
      "zh": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars"
     },
     {
+     "title": "Humanity now has its first Fully Recoverable Rocket",
+     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
+     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Humanity now has its first Fully Recoverable Rocket"
+    },
+    {
      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
      "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
      "pubDate": "Wed, 23 Dec 2026 17:00:09 +0000",
@@ -1368,6 +1384,14 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
      "source": "Spaceflight Now",
      "zh": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher"
+    },
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
+     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship"
     },
     {
      "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
@@ -1408,6 +1432,14 @@ window.INDUSTRY_DATA = {
      "summary": "When news broke this year that SpaceX would reportedly be pausing rideshare missions—and retiring its Falcon 9 rocket—the industry realized it would soon be facing a launch crunch. The post 2026 Wrapped: Launch Crunch appeared first on Payload .",
      "source": "Payload",
      "zh": "2026 Wrapped: Launch Crunch"
+    },
+    {
+     "title": "International Space Station down to one coolant loop after failure",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
+     "pubDate": "Tue, 22 Dec 2026 05:26:53 +0000",
+     "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "International Space Station down to one coolant loop after failure"
     },
     {
      "title": "Arianespace launch of Metop-SGB1 delayed to January",
@@ -1642,44 +1674,60 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "“AI美元”，强势崛起",
+     "link": "https://www.huxiu.com/article/4917307.html?f=rss",
+     "pubDate": "Sun, 27 Dec 2026 08:25:05 +0800",
+     "summary": "本文来自微信公众号： 财联社 ，作者：夏军雄 尽管欧洲央行今年的加息次数超过美联储，欧元兑美元仍累计下跌近9%，可能创下2015年以来的最大年度跌幅。 美国人工智能（AI）投资热潮及其吸引的大量海外资金，正成为支撑美元走强的重要力量。德意志银行将这一现象称为“AI美元”（AI Dollar）。 欧元兑美元明年会否再度跌至平价？据媒体梳理，此次涉及的机构均未将平价列为2027年的基准情景，但对欧元走势分歧明显，其中五家机构给出的年末汇率预测介于1.05至1.16之间。 今年1月，欧元兑美元一度升破1.20，创逾四年新高，12月16日却跌至1.0662，创2025年3月以来新低。欧洲央行12月24",
+     "source": "虎嗅",
+     "zh": "“AI美元”，强势崛起"
+    },
+    {
+     "title": "飞利浦推出“27E3N2200ZS”27 英寸显示器：1080P 180Hz，649 元",
+     "link": "https://www.ithome.com/1/048/010.htm",
+     "pubDate": "Sun, 27 Dec 2026 00:17:54 GMT",
+     "summary": "IT之家 12 月 27 日消息，飞利浦现已在京东上架一款型号为“27E3N2200ZS”的 27 英寸显示器，该机主打 1080P 180Hz，定价为 649 元。 京东 飞利浦“27E3N2200ZS”显示器 649 元 直达链接 该机配备一块 1920x1080 分辨率 180Hz IPS 面板，显示器亮度 250 尼特，对比度 1500:1，GtG 响应速度 4ms，显示器支持 8-Bit 色彩，覆盖 97.6% sRGB、81.2% DCI-P3、83.7% AdobeRGB 色域。 该机采用固定支架，显示器本体支持 VESA 100x100mm 壁挂，提供 1 个 HDMI 2.1",
+     "source": "IT之家",
+     "zh": "飞利浦推出“27E3N2200ZS”27 英寸显示器：1080P 180Hz，649 元"
+    },
+    {
+     "title": "SK 海力士宣布完成 HBM4E 研发，正式进入量产",
+     "link": "https://www.ithome.com/1/048/009.htm",
+     "pubDate": "Sun, 27 Dec 2026 00:13:02 GMT",
+     "summary": "IT之家 12 月 27 日消息，SK 海力士今日宣布，其新一代超高性能 DRAM 产品 HBM4E 的研发工作已完成， 正式进入量产阶段 。 IT之家了解到，SK 海力士此次率先量产的是 8 层堆叠 HBM4E。 该产品由 8 颗容量为 32Gb 的 DRAM 裸片垂直堆叠而成 ，顺应客户需求。 与上一代 HBM4 相比，HBM4E 的性能和能效大幅提升。其单引脚数据传输速率超过 16Gbps，达到行业领先水平，能效提升超过 20%，能够满足不同 AI 系统环境下的严苛需求。 此外，海力士 HBM4E 采用第六代 10nm 级（1c）制程的 32Gb DRAM 裸片，搭配 12nm 基础裸片",
+     "source": "IT之家",
+     "zh": "SK 海力士宣布完成 HBM4E 研发，正式进入量产"
+    },
+    {
+     "title": "表面可能存在液态水：研究人员用 GPT-6.3 Astra 揪出一颗位于恒星宜居带的潜在系外行星",
+     "link": "https://www.ithome.com/1/048/008.htm",
+     "pubDate": "Sun, 27 Dec 2026 00:10:07 GMT",
+     "summary": "IT之家 12 月 27 日消息，据外媒 Skydex 报道，研究人员 Emmett Bicker 借助 GPT-6.3 Astra 分析了 NASA TESS（凌日系外行星巡天卫星）在 2018 年至 2025 年间收集的数据， 发现一颗位于恒星宜居带的潜在系外行星，其表面可能存在液态水 。 据介绍，Emmett Bicker 在分析数据时，发现编号为 TIC 38515255 的恒星亮度出现周期性下降现象，后续其借助 GPT-6.3 Astra 进行分析，推测这颗系外行星将围绕一颗距离地球约 196 光年的橙矮星运行，其半径预计为地球的 1.36 至 1.37 倍。 据估算，该星球绕恒星公",
+     "source": "IT之家",
+     "zh": "表面可能存在液态水：研究人员用 GPT-6.3 Astra 揪出一颗位于恒星宜居带的潜在系外行星"
+    },
+    {
+     "title": "基于开源鸿蒙的智能硬件正式突破 13.5 亿台，星闪芯片累计出货超 3.8 亿颗",
+     "link": "https://www.ithome.com/1/048/007.htm",
+     "pubDate": "Sun, 27 Dec 2026 00:05:51 GMT",
+     "summary": "IT之家 12 月 27 日消息，12 月 26 日，上海海思举办了首届开发者大会。据海思技术有限公司公众号昨日分享，目前，开源鸿蒙已迈入规模化发展新阶段， 基于开源鸿蒙的智能硬件已超过 13.5 亿台 （工信部公开数据）， 星闪芯片累计出货超过 3.8 亿颗 ，落地产品超过 1100 款（星闪联盟官方数据）。 IT之家注：开放原子开源鸿蒙（OpenAtom OpenHarmony，简称“开源鸿蒙”或“OpenHarmony”）是由开放原子国际开源基金会（OPENATOM INTERNATIONAL FOUNDATION）孵化及运营的开源项目。 截至 2026 年 11 月 30 日， 开放原",
+     "source": "IT之家",
+     "zh": "基于开源鸿蒙的智能硬件正式突破 13.5 亿台，星闪芯片累计出货超 3.8 亿颗"
+    },
+    {
+     "title": "苹果 MacBook 全机型更换触屏时间预测：14 英寸入门 Pro 机型先行，Neo 最晚 2029 年后",
+     "link": "https://www.ithome.com/1/048/006.htm",
+     "pubDate": "Sun, 27 Dec 2026 00:04:19 GMT",
+     "summary": "IT之家 12 月 27 日消息，外媒 9To5Mac 昨日发文，预测苹果 MacBook 全系机型何时更换触屏。作为参考，苹果今秋发布首款触屏 MacBook Pro，市场反应较为平淡。一方面是内存价格持续飙升导致新机售价高昂，另一方面则是苹果并没有充分体现电脑加上触控屏的价值。 无论你是否喜欢用手指点电脑屏幕，如今触控屏已经成为 MacBook 产品线的一部分。彭博社记者马克 · 古尔曼曾在今年 10 月表示，如果触屏 MacBook Pro 一切顺利，那么不久的将来，可以想象一下所有带屏幕的 Mac 都支持触控。 MacBook Pro 据悉， 苹果很有可能率先将触屏下放至入门级 14 ",
+     "source": "IT之家",
+     "zh": "苹果 MacBook 全机型更换触屏时间预测：14 英寸入门 Pro 机型先行，Neo 最晚 2029 年后"
+    },
+    {
      "title": "三星 Galaxy S27 Ultra 手机配色曝光：提供蓝黑、奶油、覆盆子红等五款风格可选",
      "link": "https://www.ithome.com/1/048/005.htm",
      "pubDate": "Sun, 27 Dec 2026 00:02:14 GMT",
      "summary": "IT之家 12 月 27 日消息，知名爆料人士 Evan Blass 现已在 X 平台曝光了三星 Galaxy S27 Ultra 手机配色信息，相应机型预计提供以下五种配色：水蓝色（Aqua Blue）、蓝黑色（Blue Black）、奶油色（Cream）、香草粉（Pink Vanilla）和覆盆子红（Raspberry）。 IT之家注意到，这些名称与此前曝光的 Galaxy S27 Pro 和 Galaxy S27 Ultra 官方壁纸存在一定关联，先前流出的壁纸提供了五种色调设计。作为参考，三星通常会针对不同机身配色推出对应的主题壁纸，因此可以尝试将此次曝光的名称与壁纸颜色进行匹配：水蓝",
      "source": "IT之家",
      "zh": "三星 Galaxy S27 Ultra 手机配色曝光：提供蓝黑、奶油、覆盆子红等五款风格可选"
-    },
-    {
-     "title": "微软工程师为 Linux 7.5 内核引入优化补丁：消除二次复杂度冗余遍历，令多核心服务器启动更快",
-     "link": "https://www.ithome.com/1/048/004.htm",
-     "pubDate": "Sat, 26 Dec 2026 23:51:55 GMT",
-     "summary": "IT之家 12 月 27 日消息，据 Phoronix 报道，微软工程师 Saurabh Sengar 现已为 Linux 内核启动流程带来一项优化，在多核服务器及虚拟机环境中减少 CPU 初始化耗时。相关补丁已合并至 Linux 7.5 内核的 Workqueue（工作队列）代码，能够避免系统启动时重复遍历所有 CPU 工作线程池。 在技术层面，此前 Linux 内核在执行 workqueue_online_cpu () 函数时，会遍历所有工作线程池，并对每个线程池获取 wq_pool_attach_mutex 互斥锁，即使部分线程池实际上绑定在其他 CPU 上，也需要执行相应检查。由于系统",
-     "source": "IT之家",
-     "zh": "微软工程师为 Linux 7.5 内核引入优化补丁：消除二次复杂度冗余遍历，令多核心服务器启动更快"
-    },
-    {
-     "title": "维护成本高昂：美国传统铜缆固话业务加速退场，运营商 AT&T 已获准在 20 个州部分地区关停服务",
-     "link": "https://www.ithome.com/1/048/003.htm",
-     "pubDate": "Sat, 26 Dec 2026 23:46:18 GMT",
-     "summary": "IT之家 12 月 27 日消息，据外媒 Phonearena 报道，近期美国传统铜缆固定电话服务（POTS，Plain Old Telephone Service）正加速退出市场，随着美国联邦通信委员会（FCC）陆续批准申请，AT&amp;T、Verizon 两家运营商正大力推动用户转向光纤网络和蜂窝通信服务。 据介绍，AT&amp;T 和 Verizon 希望停止提供传统铜缆固定电话服务的原因， 主要在于这类基础设施维护成本较高，容易受到线路故障影响，采用的模拟通信技术也相对落后，同时铜缆还经常成为盗窃目标 。两家运营商计划将现有用户迁移至现代光纤和蜂窝网络，以降低维护成本并更新通信基础设",
-     "source": "IT之家",
-     "zh": "维护成本高昂：美国传统铜缆固话业务加速退场，运营商 AT&T 已获准在 20 个州部分地区关停服务"
-    },
-    {
-     "title": "索尼实体游戏营销翻车后，任天堂晒出相隔 28 年的两份《塞尔达传说》圣诞礼物",
-     "link": "https://www.ithome.com/1/048/002.htm",
-     "pubDate": "Sat, 26 Dec 2026 23:38:32 GMT",
-     "summary": "IT之家 12 月 27 日消息，任天堂欧洲社交媒体账号于圣诞节（12 月 25 日）发文，晒出相隔 28 年的两份圣诞礼物：《塞尔达传说：时之笛》（N64）和《塞尔达传说：时之笛重制版》（Switch 2）。 尽管任天堂并没有在正文中说什么，但评论区的玩家们很快拿索尼对比。作为参考，索尼今年 7 月宣布，自 2028 年 1 月起，PlayStation 平台的新游戏将仅以数字形式发售，不再推出实体光盘版本。 据IT之家此前报道 ，索尼 PlayStation 德国 X 账号近期发文，询问玩家在圣诞树下收到最难忘的 PlayStation 游戏是哪款。此文发出后大量网友开始批评索尼，后来账号",
-     "source": "IT之家",
-     "zh": "索尼实体游戏营销翻车后，任天堂晒出相隔 28 年的两份《塞尔达传说》圣诞礼物"
-    },
-    {
-     "title": "IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙未与团队商量；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
-     "link": "https://www.ithome.com/1/048/001.htm",
-     "pubDate": "Sat, 26 Dec 2026 23:26:19 GMT",
-     "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 27 日星期日，今天的重要科技资讯有： 1. 多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源 因 Anthropic 限制 Claude 用于预训练研究，引发全球开源社区抵制，国内声湃、蚂蚁 inclusionAI、原点星辉先后从内容访问、开源授权等方面限制 Anthropic 相关资源获取。>> 查看详情 2. 华为何刚回顾余承东当年临时宣布只做鸿蒙，未提前与团队商量 华为终端 CEO 何刚在访谈中透露，余承东曾在发布会上临时宣布新机仅搭载鸿蒙系统，事",
-     "source": "IT之家",
-     "zh": "IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙未与团队商量；地平线余凯回应不造车；个人所得税 App 更名“个人税费”..."
     },
     {
      "title": "把管理能力，做成患者能感知的品牌",
@@ -1693,17 +1741,9 @@ window.INDUSTRY_DATA = {
      "title": "The Art of the Holzhausen",
      "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
      "pubDate": "Sat, 26 Dec 2026 23:19:56 +0000",
-     "summary": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 15 # Comments: 1",
+     "summary": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 19 # Comments: 3",
      "source": "Hacker News",
      "zh": "The Art of the Holzhausen"
-    },
-    {
-     "title": "“全太阳系首发 iOS 加屏下指纹”！小米 REDMI K90 刷入 iOS 26 最新解决 Touch ID 难题",
-     "link": "https://www.ithome.com/1/048/000.htm",
-     "pubDate": "Sat, 26 Dec 2026 23:18:49 GMT",
-     "summary": "IT之家 12 月 27 日消息，B站 UP 主“iiiiol”昨晚最新分享了小米 REDMI K90 刷入 iOS 26 系统的进展。 该 UP 主直接在标题宣布，这次实现了“ 全太阳系首发 iOS 加屏下指纹 ”。 据介绍，在 AI 的协助下，成功让小米 REDMI K90 手机在 iOS 26 系统下实现了屏下指纹功能，模拟机型为 iPhone 17。从画面可以看到， 这台 K90 手机在设置页面能够找到“触控 ID 与密码”设置项 ，进去后可以添加指纹， 并支持用于 iPhone 解锁、App Store 和自动填充密码 。 点击录入指纹后，演示画面会显示搭载 Touch ID 的非全",
-     "source": "IT之家",
-     "zh": "“全太阳系首发 iOS 加屏下指纹”！小米 REDMI K90 刷入 iOS 26 最新解决 Touch ID 难题"
     },
     {
      "title": "在巴西雇一名工人，一年要花多少钱？",
@@ -1725,7 +1765,7 @@ window.INDUSTRY_DATA = {
      "title": "Can AI Do Your Taxes? Not Quite Yet",
      "link": "https://blog.colelabs.dev/posts/irs-solving-part1/",
      "pubDate": "Sat, 26 Dec 2026 22:49:13 +0000",
-     "summary": "Article URL: https://blog.colelabs.dev/posts/irs-solving-part1/ Comments URL: https://news.ycombinator.com/item?id=51067754 Points: 14 # Comments: 20",
+     "summary": "Article URL: https://blog.colelabs.dev/posts/irs-solving-part1/ Comments URL: https://news.ycombinator.com/item?id=51067754 Points: 22 # Comments: 34",
      "source": "Hacker News",
      "zh": "Can AI Do Your Taxes? Not Quite Yet"
     },
@@ -1733,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "State of Obsidian 2026",
      "link": "https://obsidian.md/2026/",
      "pubDate": "Sat, 26 Dec 2026 21:54:54 +0000",
-     "summary": "Article URL: https://obsidian.md/2026/ Comments URL: https://news.ycombinator.com/item?id=51067212 Points: 42 # Comments: 21",
+     "summary": "Article URL: https://obsidian.md/2026/ Comments URL: https://news.ycombinator.com/item?id=51067212 Points: 48 # Comments: 30",
      "source": "Hacker News",
      "zh": "State of Obsidian 2026"
     },
@@ -1741,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "Reflections on Gandhi (1949)",
      "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
      "pubDate": "Sat, 26 Dec 2026 21:38:21 +0000",
-     "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 25 # Comments: 10",
+     "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 28 # Comments: 10",
      "source": "Hacker News",
      "zh": "Reflections on Gandhi (1949)"
     },
@@ -1749,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
      "pubDate": "Sat, 26 Dec 2026 21:18:28 +0000",
-     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 103 # Comments: 20",
+     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 106 # Comments: 20",
      "source": "Hacker News",
      "zh": "Is buffer overflow detection already clean in Qwen3-32B?"
     },
@@ -1757,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
      "link": "https://github.com/RavenscarAI/WholeChip",
      "pubDate": "Sat, 26 Dec 2026 21:03:07 +0000",
-     "summary": "Article URL: https://github.com/RavenscarAI/WholeChip Comments URL: https://news.ycombinator.com/item?id=51066633 Points: 15 # Comments: 3",
+     "summary": "Article URL: https://github.com/RavenscarAI/WholeChip Comments URL: https://news.ycombinator.com/item?id=51066633 Points: 16 # Comments: 4",
      "source": "Hacker News",
      "zh": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes"
     },
@@ -1792,14 +1832,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 12月17日，美国国际开发金融公司（DFC）专门举办了一场庆祝活动，迎接一批来自非洲的铜。 八天前，一艘从安哥拉洛比托港出发的散货船抵达美国新奥尔良，船上装载着约1.2万吨阴极铜。这是美国出资支持洛比托铁路改造以来，首批经由这条铁路运输、再从洛比托港乘散货船直航美国的铜。 为了打通这条运输通道，美国国际开发金融公司向铁路运营商提供了5.53亿美元贷款。降低关键矿产供应链对中国的依赖，是美国政府支持这一项目的重要原因。 几天后，美国媒体Semafor查阅了这批货物的进口记录，发现了一件颇为有趣的事。 船上的12143吨阴极铜，来自中",
      "source": "虎嗅",
      "zh": "非洲的铜，究竟应该运往大西洋还是印度洋？"
-    },
-    {
-     "title": "国资巨象与平台的终局博弈",
-     "link": "https://www.huxiu.com/article/4917294.html?f=rss",
-     "pubDate": "Sun, 27 Dec 2026 02:09:11 +0800",
-     "summary": "本文来自微信公众号： 超先声 ，作者：超先声 12月24日，上海人的手机多了一个新入口。 在高德打车里，一个名为“上海的士”的聚合页面悄然上线。牵头的是上海市出租汽车暨汽车租赁行业协会，站台的是强生、锦江、大众、银建这几家老牌骨干车企。 规则写得很明白：巡游出租车接网约单，司机可以在打表计价和线上计价之间自由切换。 四天前，新版《上海市出租汽车条例》刚刚落地。一边是不合规网约车被勒令退场，另一边是“国家队”携老牌车企和高德联手入场。 国资套上了互联网的马甲，底色会有变化吗？ 表面上，这是一次以“反内卷”为名的运力出清；放进十余年的政经周期里看，它是地方行政权力与本土持牌资本，同经历过“政治折旧",
-     "source": "虎嗅",
-     "zh": "国资巨象与平台的终局博弈"
     },
     {
      "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
@@ -1890,6 +1922,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Stop using your cheap smart plugs — they could be a security risk",
+     "link": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
+     "pubDate": "Sun, 27 Dec 2026 00:30:00 +0000",
+     "summary": "Cheap smart plugs often have vulnerabilities that create back doors to your home network. Here are some things to check.",
+     "source": "Engadget",
+     "zh": "Stop using your cheap smart plugs — they could be a security risk"
+    },
+    {
      "title": "10 devices that can be powered by an Ethernet cable",
      "link": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
      "pubDate": "Sun, 27 Dec 2026 00:15:00 +0000",
@@ -1952,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "If you got an Apple Watch Series 12 or Ultra 4 for Christmas, you can put your live heart rate and step count on your watch face right away. A third number, your readiness score, takes a little longer. Readiness needs at least seven nights of sleep data. If you started tracking sleep on Christmas ni",
      "source": "9to5Mac",
      "zh": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it"
-    },
-    {
-     "title": "The reason why your PlayStation 5 has so many firmware updates",
-     "link": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/",
-     "pubDate": "Sat, 26 Dec 2026 21:30:00 +0000",
-     "summary": "It might seem like your PlayStation 5 is getting way more firmware updates than it needs, but Sony pushes them to your console for several good reasons.",
-     "source": "Engadget",
-     "zh": "The reason why your PlayStation 5 has so many firmware updates"
     },
     {
      "title": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",
@@ -2138,11 +2170,67 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "中央气象台继续发布大风蓝色预警",
+     "link": "https://finance.eastmoney.com/news/11790,202612273965160593.html",
+     "pubDate": "Sun, 27 Dec 2026 08:42:22 +0800",
+     "summary": "中央气象台12月27日06时继续发布大风蓝色预警：预计，12月27日08时至28日08时，西藏、青海南部、川西高原北部、内蒙古中西部、辽东半岛、山西北部、河北北部、山东半岛、福建东部、广西南部等地部分地区将有5~6级风、阵风7~8级。黄海北部部分海域、东海南部部分海域、台湾海峡、台湾以东洋面、巴士海峡、南海大部海域将有7~8级、阵风9~10级的大风。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "中央气象台继续发布大风蓝色预警"
+    },
+    {
+     "title": "2026年，A股209家公司定增募资5549亿，资产整合贡献近四成",
+     "link": "https://finance.eastmoney.com/news/11134,202612273965160021.html",
+     "pubDate": "Sun, 27 Dec 2026 08:33:06 +0800",
+     "summary": "2026年A股定增市场延续回暖，呈现“ 量增额减 ”的结构性特征。据证券时报统计，以增发上市日为基准、数据截至12月21日收盘，年内209家公司实施定向增发234次，合计募资5548.71亿元；对比2025年全年，实施家数从172家增长约21%，募资额较8877.32亿元下降约37.5%。 规模回落核心源于上年高基数。2025年 中国银行 、 邮储银行 、 交通银行 、 建设银行 四家大行合计定增募资约5200亿元，占当年总额近六成；剔除该部分后，2025年其余定增募资约3677亿元，以此计算2026年同比增长约五成。 家数连续两年回升 定增实施家数在2024年降至145家、募资1730.52",
+     "source": "东方财富股票",
+     "zh": "2026年，A股209家公司定增募资5549亿，资产整合贡献近四成"
+    },
+    {
+     "title": "300308，获超百家机构调研：预计NPO产品于2027年下半年开始起量",
+     "link": "https://finance.eastmoney.com/news/11134,202612273965160432.html",
+     "pubDate": "Sun, 27 Dec 2026 08:33:00 +0800",
+     "summary": "上周机构重点聚焦 半导体 产业链。 上周（12月21日—25日）共有125家A股上市公司接受机构投资者调研。从赚钱效应看，超三成机构调研公司周内实现正收益。 热门调研标的方面， 中际旭创 (300308) 接受百家以上机构投资者调研， 华锐精密 接受70家机构调研， TCL中环 、 威胜信息 、 中航重机 、 百利天恒 等接受40家以上机构调研。 中际旭创 ：预计NPO产品于2027年下半年开始起量 上周， 中际旭创 召开电话会介绍行业及公司经营最新变化，共有127家机构投资者参与调研。 据 中际旭创 高管介绍，目前基本所有客户均已给出2027年需求指引，绝大部分客户已完成2027年的订单下达",
+     "source": "东方财富股票",
+     "zh": "300308，获超百家机构调研：预计NPO产品于2027年下半年开始起量"
+    },
+    {
+     "title": "大睡可以 装睡不行",
+     "link": "https://finance.eastmoney.com/news/11158,202612273965159765.html",
+     "pubDate": "Sun, 27 Dec 2026 08:31:54 +0800",
+     "summary": "一句“AI建议人类多睡觉”，近日随着“大睡理论”的梗图传遍社交网络。 在看完GPT-6.3 Astra实测后，《黑神话：悟空》制作人冯骥用“惨绝人寰”形容自己的震撼，同时建议：AI若真能帮你省下时间，请拿去休息、玩乐、散步、恋爱、发呆，甚至直接浪费掉。 网友把冯骥这段话提炼成“ AI负责卷，人负责睡 ”，“大睡理论”就此成型。更耐人寻味的是，劝睡与狂飙发生在同一群人中。 一边，语言模型以“天”为单位迭代：GPT-6.3 Astra发布仅10天，OpenAI又推新模型， Anthropic 同日连发两款，其联合创始人杰克·克拉克预言，明年AI带来的体感变化将是今年的10倍，并建议大家趁新年好好睡",
+     "source": "东方财富股票",
+     "zh": "大睡可以 装睡不行"
+    },
+    {
+     "title": "以军就打击黎真主党武装参谋长修改声明 未言明其生死",
+     "link": "https://finance.eastmoney.com/news/11790,202612273965157919.html",
+     "pubDate": "Sun, 27 Dec 2026 08:14:38 +0800",
+     "summary": "以色列国防军26日晚修改其稍早前声明称，以军当天打击黎巴嫩的黎巴嫩山省一处地点，目标是黎真主党武装参谋长比拉尔·阿布·伊萨。声明未言明其生死。以军26日早些时候在社交媒体发布声明称，比拉尔·阿布·伊萨已被打死。修改后的声明称，以军当天在情报部门指引下，对比拉尔·阿布·伊萨的“藏身点”实施了打击。比拉尔·阿布·伊萨于约一年前出任黎真主党武装参谋长一职，接替了在2025年11月被以军打死的前任。声明称，比拉尔·阿布·伊萨多年来担任过黎真主党多个高级职务，他“致力于重建”黎真主党军事能力。以军“绝不允许”黎真主党重建其军事能力，并将继续采取行动以“消除威胁”。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "以军就打击黎真主党武装参谋长修改声明 未言明其生死"
+    },
+    {
+     "title": "SK海力士刚刚宣布：完成HBM4E开发，并启动量产；此次量产产品为8层HBM4E，展现了超出预期的性能与稳定性",
+     "link": "https://finance.eastmoney.com/news/1354,202612273965158542.html",
+     "pubDate": "Sun, 27 Dec 2026 08:14:00 +0800",
+     "summary": "12月27日， SK海力士 官网宣布，已完成面向AI的高性能DRAM新产品HBM4E的开发，并正式启动量产。 SK海力士 表示，本次启动量产的8层HBM4E产品，自初期样品阶段起，在与大型科技客户共同推进验证过程中，展现了超出预期的性能与稳定性，获得高度评价。 （文章来源：中新经纬）",
+     "source": "东方财富股票",
+     "zh": "SK海力士刚刚宣布：完成HBM4E开发，并启动量产；此次量产产品为8层HBM4E，展现了超出预期的性能与稳定性"
+    },
+    {
+     "title": "厄尔尼诺“爆表”：一个历史经验失效的冬天",
+     "link": "https://finance.eastmoney.com/news/11158,202612273965157497.html",
+     "pubDate": "Sun, 27 Dec 2026 08:01:47 +0800",
+     "summary": "12月初，北京迎来一场大雪，寒意骤然加深；与此同时，南方一些城市气温却仍接近30℃，仿佛又回到夏天。同一个冬季，有的地方寒潮来袭，有的地方暖意迟迟不退，冷热反差之下，天气显得格外反常。 更惊人的变化出现在全球温度计上。欧盟哥白尼气候变化服务局数据显示，11月28日，全球日平均气温较工业化前同期水平 高出2.3℃ ，日温度距平创下有器测记录以来的记录；11月19日至30日，全球日平均气温 连续12天达到或超过工业化前同期水平2℃以上 。 一场达到历史罕见强度的“超强”级别厄尔尼诺正在刷新公众对这一历史周期性发生的气候现象的认知，并可能持续影响全球气温、降水和大气环流格局。 用AI预测天气的“远景",
+     "source": "东方财富资讯",
+     "zh": "厄尔尼诺“爆表”：一个历史经验失效的冬天"
+    },
+    {
      "title": "*ST启环下周一停牌！已锁定退市",
      "link": "https://finance.eastmoney.com/news/1345,202612273965157320.html",
      "pubDate": "Sun, 27 Dec 2026 07:57:17 +0800",
      "summary": "*ST启环 （000826）12月25日晚披露，因公司股票连续20个交易日收盘价低于1元，深交所已送达《终止上市事先告知书》（下称《告知书》），公司股票将于12月28日开市起停牌。 同时， *ST启环 宣布，宜昌市中级人民法院（以下简称“宜昌中院”）终结公司预重整程序，并裁定不予受理破产重整申请，产业与财务投资人随后解除投资协议。 截至12月25日， *ST启环 股票已连续11个交易日跌停，其中自12月14日起连续10个交易日一字跌停。 已锁定面值退市 《告知书》载明，11月30日至12月25日，*ST启环股票连续20个交易日每日收盘价均低于1元，触及交易类强制退市情形，深交所拟决定终止其股票",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "*ST启环下周一停牌！已锁定退市"
     },
     {
@@ -2150,40 +2238,16 @@ window.INDUSTRY_DATA = {
      "link": "https://finance.eastmoney.com/news/1355,202612273965155929.html",
      "pubDate": "Sun, 27 Dec 2026 07:51:13 +0800",
      "summary": "“对于卫星制造企业而言，降低卫星制造成本与获取大规模订单之间，存在一个‘ 先有鸡还是先有蛋 ’的问题。”上海巡天千河空间技术有限公司（以下简称“巡天千河”）创始人、总经理魏然日前在接受包括《中国经营报》在内的媒体记者采访时如此表示。 “上游供应商希望在获得足够规模的订单后，通过批量化生产降低产品价格，而下游客户则希望在卫星制造成本进一步下降后，再进行大规模采购。”魏然告诉记者，在这种情况下，公司作为制造企业，要勇敢地迈出第一步。 日前，巡天千河位于上海市松江区的总部基地正式启用。据魏然介绍，从2024年成立时的200平方米，到2025年的2000平方米，再到如今的 近2万平方米 ，两年时间里，",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "巡天千河魏然：商业航天降本不能等订单"
-    },
-    {
-     "title": "【大宗周刊】2026年大宗商品现货市场大事记",
-     "link": "https://finance.eastmoney.com/news/11233,202612273965156083.html",
-     "pubDate": "Sun, 27 Dec 2026 07:50:51 +0800",
-     "summary": "2026年是“十五五”开局之年，也是全国 统一大市场 建设纵深推进的关键之年。4月，国务院印发《关于推进服务业扩能提质的意见》，明确提出“引导大宗商品现货市场合理布局，推进期现联动发展”。在合规治理、枢纽建设、模式创新、数字赋能与高水平开放的协同驱动下，现货市场在规范与升级进程中加速蝶变。 期货 日报记者梳理了2026年大宗商品现货市场 十大关键词 ，以十个标志性事件勾勒行业年度发展图景，串联起全年市场发展主线。 一、开票经济纠治 2026年1月1日起， 《中央企业违规经营投资责任追究实施办法》 （国资委令第46号）正式施行，追责情形由72种扩容至98种，融资性贸易、空转走单、循环贸易类事项从",
-     "source": "东方财富股票",
-     "zh": "【大宗周刊】2026年大宗商品现货市场大事记"
     },
     {
      "title": "多家中国公司相继出手 抵制Anthropic：禁止商业和非商业使用",
      "link": "https://finance.eastmoney.com/news/1345,202612273965155294.html",
      "pubDate": "Sun, 27 Dec 2026 07:49:23 +0800",
      "summary": "据报道， Anthropic 公司被曝大量使用全球各类知识内容训练大模型，其中包括侵犯他人 知识产权 的盗版资料，以及通过破坏性方式扫描的纸质书籍。但 Anthropic 却限制外界使用其AI模型进行AI领域的研究，还对中国地区的用户实施无差别访问限制。这些举动引发了全球科技界和广大网民的反感。近日，多家中国公司宣布采取多种行动，抵制 Anthropic 使用本公司的劳动成果。 中国 人工智能 （AI）企业原点星辉（StartLux）24日发布并开源决策模型专用推理引擎 StartLux-Prism v1.1，该引擎首次引入了“MITNC”相关条款。公司表态称，“针对Anthropic及其关联",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "多家中国公司相继出手 抵制Anthropic：禁止商业和非商业使用"
-    },
-    {
-     "title": "10派10元！A股大手笔分红，就在明天",
-     "link": "https://finance.eastmoney.com/news/11215,202612273965156186.html",
-     "pubDate": "Sun, 27 Dec 2026 07:49:15 +0800",
-     "summary": "重要新闻提示 工信部： 综合 整治无序非理性竞争，做好光伏、 锂 电池 等的产能调控 古井贡酒 ：每10股派发现金红利10元（含税），除权除息日及现金红利发放日为12月28日 财经新闻 1. 新华社消息，记者从国家数据局获悉，截至2026年11月底，我国 日均词元调用量已超过1200万亿 。这一数据从2024年初的1000亿增至今年6月的500万亿，近半年时间又增长了一倍多。 2. 12月25日，2027年全国数据工作会议在北京召开。会议要求，全国数据系统要把握数据事业发展大势，分析面临的挑战和机遇，聚焦重点和关键，抓好工作任务落实。2027年，要深化数据资源开发利用。发挥全国数据资源年度统计",
-     "source": "东方财富股票",
-     "zh": "10派10元！A股大手笔分红，就在明天"
-    },
-    {
-     "title": "突发！以军袭击黎巴嫩、加沙城！“约20架美国军机向佛罗里达州集结”！多国预警，“可能打破1950年以来所有纪录”",
-     "link": "https://finance.eastmoney.com/news/1351,202612273965156475.html",
-     "pubDate": "Sun, 27 Dec 2026 07:49:00 +0800",
-     "summary": "大家好，来看一些热点消息。 以军对黎巴嫩、加沙城实施袭击 据央视新闻报道，以色列国防军与国家安全总局（辛贝特）当地时间12月26日发表联合声明称，以军当天对加沙城地区实施空袭，打死巴勒斯坦伊斯兰抵抗运动（哈马斯）“约旦河西岸办公室”负责人沙基卜·阿维维。 以方称，阿维维曾担任该办公室安全机构负责人等职务，自2024年5月起担任设在加沙地带的“约旦河西岸办公室”负责人。 声明指称，阿维维参与实施和策划针对以色列平民及以军的袭击，负责哈马斯加沙军事部门与约旦河西岸之间的联络。 以方还称，阿维维近期持续策划袭击，并试图恢复哈马斯在加沙的军事能力，“系统性违反停火协议”，此次空袭旨在消除其构成的威胁。",
-     "source": "东方财富股票",
-     "zh": "突发！以军袭击黎巴嫩、加沙城！“约20架美国军机向佛罗里达州集结”！多国预警，“可能打破1950年以来所有纪录”"
     },
     {
      "title": "SK海力士宣布完成HBM4E的研发并启动量产",
@@ -2192,30 +2256,6 @@ window.INDUSTRY_DATA = {
      "summary": "SK海力士 周日发布声明称，公司已完成HBM4E的研发工作，较原定计划提前开启量产。首席营销官JustinKim表示，提前量产能够让多家全球客户在自家产品发布前完成产品认证。 SK海力士 计划跟随需求节奏提升产能，并与核心客户联合开发定制化HBM。公司在这份声明中没有披露客户名称，也未给出大规模出货的时间表。 （文章来源：财联社）",
      "source": "东方财富资讯",
      "zh": "SK海力士宣布完成HBM4E的研发并启动量产"
-    },
-    {
-     "title": "一周大涨近40% 人形机器人“卖铲子”概念火了",
-     "link": "https://stock.eastmoney.com/news/11134,202612273965154398.html",
-     "pubDate": "Sun, 27 Dec 2026 07:32:28 +0800",
-     "summary": "人形 机器人 产业链火爆。 中际旭创 （300308）有 127家机构调研 ，是近一周（12月19日至25日）唯一一只超百家机构调研的股票。 中际旭创 在调研中透露，目前基本所有的客户均已给出2027年需求指引，绝大部分客户已完成2027年订单下达，公司未看到有客户调整或砍单已下订单的情况。个别客户对全年需求指引有所调整，主要影响尚未下达的订单，已下达订单不受影响。 公司在手订单充裕，主要包括800G、1.6T以及预计于2027年下半年开始出货的NPO、 XPO 等新产品。行业仍在持续发展，随着重点客户的新一代芯片于2027年下半年开始部署，scale-out、scale-up等场景的新光连接",
-     "source": "东方财富资讯",
-     "zh": "一周大涨近40% 人形机器人“卖铲子”概念火了"
-    },
-    {
-     "title": "危险：ERP、财务软件与银行直连的安全被AI攻破了！",
-     "link": "https://finance.eastmoney.com/news/1345,202612273965154047.html",
-     "pubDate": "Sun, 27 Dec 2026 07:21:14 +0800",
-     "summary": "12月24日夜间，黑客借助AI工具，通过系统漏洞进入企业侧的ERP或OA等业务系统，修改系统代码，直接向 银行 下发划款指令。超过50家第三方支付机构的银企直连端口被卷入，个别企业账户被盗划数百万元。这是2026年9月末全球AI辅助攻击金融系统潮以来，首个确认的中国大陆案例。 这是金蝶12月25日发的紧急通知，字里行间都是后怕。通知要求客户关闭银企直连支付结算服务，在未开通“网银二次审核”前改由人工处理；开通后，银企直连付款指令必须经复核人员登录网银确认，从“系统自动放行”升级为“系统+人工”双重确认；同时设置收款方白名单、单笔和日累计限额、夜间及节假日关闭直连付款。用友和 银行 也给出了同类",
-     "source": "东方财富资讯",
-     "zh": "危险：ERP、财务软件与银行直连的安全被AI攻破了！"
-    },
-    {
-     "title": "经济日报金观平：快递业站上价值驱动新起点",
-     "link": "https://finance.eastmoney.com/news/1355,202612273965153114.html",
-     "pubDate": "Sun, 27 Dec 2026 06:52:29 +0800",
-     "summary": "国家邮政局监测数据显示，截至12月21日，今年我国 快递 业务量已 突破2000亿件 ，创 历史新高 。从2021年 快递 年业务量首次突破1000亿件，到今年迈上2000亿件新台阶，映照出我国 快递 业运行向稳、动能向新、结构向优的鲜明态势。 循环畅通是承载大规模、高频次、广地域流通的前提。近年来，快递业持续优化网络布局、畅通干线运输通道、投建 物流 产业园，基础设施承载能力稳步增强。1200多个县级公共寄递服务中心、超42.7万个村级寄递 物流 综合 服务站，大幅提升了农村寄递服务可及性。今年前11个月，全行业支撑的 农产品 网上零售额同比增长12%，城乡流通更加顺畅。 数智赋能让快递流动",
-     "source": "东方财富资讯",
-     "zh": "经济日报金观平：快递业站上价值驱动新起点"
     },
     {
      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
@@ -2368,14 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "贵州茅台正在完善非标产品代售模式的渠道激励机制。 12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开。会上披露的代售方案显示，2027年茅台将实行超额累进佣金制度，基础销售额仍按5%计提佣金，“激励包”则分别按照6.5%、8%两档计提佣金。 代售产品范围也有所调整，包括陈年贵州茅台酒（15、30、50）、精品茅台酒及羊年生肖酒经典款。其中，陈年茅台30年、50年并未出现在今年3月公布的代售产品名单中。 此前，茅台已在12月中旬召开的六省区渠道商座谈会上明确，2027年将进一步优化代售激励机制，引入“赛马”机制，并配套实行超额累进佣金制度。 今年3月，茅台开始推动精品、生肖、陈年等多款非标",
      "source": "华尔街见闻",
      "zh": "茅台公布渠道新政，非标产品代售佣金最高档升至8%"
-    },
-    {
-     "title": "存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险",
-     "link": "https://wallstreetcn.com/articles/3788975",
-     "pubDate": "Sat, 26 Dec 2026 18:09:36 +0800",
-     "summary": "存储周期的裂痕正在扩大，NAND率先转弱，DRAM的韧性面临考验，硬盘（HDD）则有望走出不同行情。 据追风交易台消息，法国巴黎银行（BNP Paribas，下称“法巴”）在12月14日的报告中称，NAND疲软正蔓延至美国云客户。 其调研中最悲观的反馈显示，自2027年第一季度起的4至6个季度内，NAND平均售价（ASP）可能下跌60%至70%。 供应端已经出现反应。法巴指出，三星正以DRAM价格折扣换取客户采购NAND。这令其他供应商更难出货，可能使长期协议以外的NAND价格跌得更快、更深。 对投资者而言，美光和闪迪虽已较高点大幅回落，风险仍未解除。法巴对两者均给予“中性”评级，并更看好硬盘",
-     "source": "华尔街见闻",
-     "zh": "存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险"
     }
    ]
   },

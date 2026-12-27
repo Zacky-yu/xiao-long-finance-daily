@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/27 10:28:59",
+ "generated_at": "2026/12/27 10:29:45",
  "recent_days": 7,
  "industries": [
   {
@@ -126,7 +126,7 @@
      "pubDate": "Sat, 26 Dec 2026 00:00:00 -0500",
      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contri",
      "source": "arXiv cs.AI",
-     "zh": "语言模型智能体可以从 DNA 和蛋白质模型的权重中推断出什么"
+     "zh": "语言模型智能体可以从 DNA 和蛋白质模型的权重推断出什么"
     },
     {
      "title": "Safe Automated Research",
@@ -166,7 +166,7 @@
      "pubDate": "Sat, 26 Dec 2026 00:00:00 -0500",
      "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can der",
      "source": "arXiv cs.AI",
-     "zh": "MateriAl：短纤维增强复合材料的虚拟表征工程师"
+     "zh": "材料：短纤维增强复合材料的虚拟表征工程师"
     },
     {
      "title": "全球开源Flash新王诞生！又一国模开源，适配真武AI芯片",
@@ -1142,7 +1142,7 @@
      "pubDate": "Wed, 23 Dec 2026 07:42:00 -0500",
      "summary": "The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and Incyte reported mixed outcomes in two skin disease trials.",
      "source": "BioPharma Dive",
-     "zh": "安全争论掩盖了库里南数据； FDA 开始审查默克公司和 Moderna 疫苗"
+     "zh": "安全争论掩盖了库里南数据； FDA 开始审查默克、Moderna 疫苗"
     },
     {
      "title": "AstraZeneca axes bispecific cancer drug in research setback",
@@ -1358,7 +1358,7 @@
      "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
      "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "人类现在拥有第一枚完全可回收火箭"
+     "zh": "人类现在拥有了第一个完全可回收的火箭"
     },
     {
      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
@@ -1470,7 +1470,7 @@
      "pubDate": "Sat, 26 Dec 2026 11:49:38 -0500",
      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
      "source": "BleepingComputer",
-     "zh": "奥兰多卫生局证实人工智能驱动的 ARTEX 网络攻击造成了破坏"
+     "zh": "奥兰多卫生局确认人工智能驱动的 ARTEX 网络攻击造成中断"
     },
     {
      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
@@ -1614,7 +1614,7 @@
      "pubDate": "Thu, 24 Dec 2026 08:59:53 +0000",
      "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "Palo Alto Networks 将以 5 亿美元收购 Terra Security"
+     "zh": "Palo Alto Networks 将以 5 亿美元的交易收购 Terra Security"
     },
     {
      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
@@ -1673,30 +1673,6 @@
    "total": 18,
    "items": [
     {
-     "title": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
-     "link": "https://www.ithome.com/1/048/031.htm",
-     "pubDate": "Sun, 27 Dec 2026 02:28:07 GMT",
-     "summary": "IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。这是自今年 9 月以来， 黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例 。 据报道，此次攻击路径指向企业内部系统。支付行业人士透露，银企业务的网银接口多数使用了金蝶、用友等 ERP 系统； 攻击者利用漏洞进入企业侧 ERP（企业资源计划） 、 OA （IT之家注：办公自动化）系统 ，修改系统代码并向银行下发划款指令。 两位人士证实，一家出现资金损失的",
-     "source": "IT之家",
-     "zh": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元"
-    },
-    {
-     "title": "技嘉“G25F30T”24.5 英寸显示器发售：1080P 300Hz，699 元",
-     "link": "https://www.ithome.com/1/048/030.htm",
-     "pubDate": "Sun, 27 Dec 2026 02:20:58 GMT",
-     "summary": "IT之家 12 月 27 日消息，技嘉旗下“G25F30T”24.5 英寸显示器现已在京东发售，该机为 1080P 300Hz 规格，定价为 699 元。 京东 技嘉 G25F30T 显示器 699 元 直达链接 该机配备一块 1920x1080 分辨率 300Hz SuperSpeed IPS，GtG 响应速度 1ms，显示器亮度 300 尼特，静态对比度 1000:1，显示器支持 8-Bit 色彩，覆盖 120% sRGB 色域容积。 该机支架支持俯仰，显示器本体支持 VESA 100x100mm 壁挂，提供 2 个 HDMI 2.1、1 个 DP1.4、1 个 3.5mm 音频接口。 I",
-     "source": "IT之家",
-     "zh": "技嘉“G25F30T”24.5 英寸显示器发售：1080P 300Hz，699 元"
-    },
-    {
-     "title": "华为途灵平台官宣入选工信部装备中心 2026 年度汽车技术与装备创新成果典型案例",
-     "link": "https://www.ithome.com/1/048/029.htm",
-     "pubDate": "Sun, 27 Dec 2026 02:18:30 GMT",
-     "summary": "IT之家 12 月 27 日消息，鸿蒙智行官方宣布， 华为途灵平台入选工信部装备中心 2026 年度汽车技术与装备创新成果典型案例 。 据IT之家此前报道，2023 年 11 月 28 日， 智界 S7 首发华为途灵智能底盘 ，搭载多模态融合感知系统、HUAWEI DATS 动态自适应扭矩系统、HUAWEI xMotion 智能车身协同控制系统，官方称将智能控制与机械调校完美结合，兼备操控性与舒适性。 今年 6 月，在鸿蒙智行 TECH DAY —— 华为途灵平台技术专场上，鸿蒙智行披露，自 2023 年 11 月推出至今， 华为途灵平台已经完成三轮结构性技术升级，技术成果全面应用到鸿蒙智行五",
-     "source": "IT之家",
-     "zh": "华为途灵平台官宣入选工信部装备中心 2026 年度汽车技术与装备创新成果典型案例"
-    },
-    {
      "title": "用AI做小游戏的年轻人，站在新风口上还是新工厂的螺丝钉？",
      "link": "https://www.huxiu.com/article/4917317.html?f=rss",
      "pubDate": "Sun, 27 Dec 2026 10:16:50 +0800",
@@ -1727,22 +1703,6 @@
      "summary": "本文来自微信公众号： 科技导报 ，作者：罗周卿， 叶子尧，原文标题：《生命能否用更精简的方式编码？AI用19种氨基酸重设计大肠杆菌核糖体蛋白丨深度报道》 在自然界中，迄今发现的所有独立存续的细胞生命都依赖20种标准氨基酸构建蛋白质。生命是否必须依赖20种氨基酸，还是可以在此基础上进一步精简？ 哥伦比亚大学的Harris H.Wang及其合作团队开展了一项探索性研究，在保留生物学功能的前提下，将大肠杆菌核糖体蛋白中的异亮氨酸（Isoleucine，Ile）替换成其他氨基酸。2026年4月30日，相关成果发表于《Science》。 图片由AI生成 谨慎的选择：Ile的可替换性 评估 全局进化序列分",
      "source": "虎嗅",
      "zh": "生命能否用更精简的方式编码？AI用19种氨基酸重设计大肠杆菌核糖体蛋白"
-    },
-    {
-     "title": "开发者成功为破解版任天堂 Switch 2 带来 Steam 客户端，可通过 Wine 运行 Windows 版游戏",
-     "link": "https://www.ithome.com/1/048/028.htm",
-     "pubDate": "Sun, 27 Dec 2026 02:11:08 GMT",
-     "summary": "IT之家 12 月 27 日消息，开发者 Marcus André 现已在 GitHub 平台发布 Steamgrator 项目，成功将 Steam 客户端带到破解后的任天堂 Switch 2 游戏机上，支持二维码登录、游戏库浏览、游戏下载运行、成就同步及云存档等功能。 据介绍，Steamgrator 项目主要由两部分组成：运行在 Switch 2 上的客户端负责处理 Steam 相关功能，另一部分则是 Valve 的 Wine 兼容层移植版本，负责在主机上运行 Windows 游戏。如果没有安装 Wine 组件，用户仍然可以登录 Steam、浏览游戏库和下载游戏，但无法直接启动游戏。 此外，",
-     "source": "IT之家",
-     "zh": "开发者成功为破解版任天堂 Switch 2 带来 Steam 客户端，可通过 Wine 运行 Windows 版游戏"
-    },
-    {
-     "title": "博主万字帖文造谣上市公司：刻意隐瞒文章由 AI 生成，法院判赔 1 万元、赔礼道歉",
-     "link": "https://www.ithome.com/1/048/027.htm",
-     "pubDate": "Sun, 27 Dec 2026 02:09:05 GMT",
-     "summary": "IT之家 12 月 27 日消息，据央视新闻今日报道，广州互联网法院近期发布一起涉 AI 生成内容的网络侵权责任纠纷案。 IT之家从原报道获悉，曹某运营一家财经类微信公众号，账号标注其拥有注册会计师、资产评估师等多项专业资质，自称有三十年行业从业经历。2025 年，曹某将一份 1700 字、无法核实来源的文档输入生成式 AI，指令 AI 以此为基础，扩写生成一篇不少于 1 万字的深度长文。 AI 经过 7 次深度思考、联网搜索不同信息来源后，产出一篇大约 1.5 万字的文章，标题为《某集团公司某高管的 3.2 亿犯罪细节曝光》。该文主要介绍该高管职务犯罪的细节，但同时也介绍了原告公司存在数据异",
-     "source": "IT之家",
-     "zh": "博主万字帖文造谣上市公司：刻意隐瞒文章由 AI 生成，法院判赔 1 万元、赔礼道歉"
     },
     {
      "title": "微软把换锁工期砍了两年，AI 还没破一把锁",
@@ -1785,12 +1745,52 @@
      "zh": "沙特独立站阿语本地化后，支付与尾程时效卡在哪？"
     },
     {
+     "title": "仓颉输入法发明人朱邦复逝世，享年 89 岁",
+     "link": "https://www.ithome.com/1/048/024.htm",
+     "pubDate": "Sun, 27 Dec 2026 01:47:51 GMT",
+     "summary": "IT之家 12 月 27 日消息，据朱邦复工作室官网本周（12 月 25 日）更新，仓颉输入法发明人朱邦复于 2026 年 12 月 25 日凌晨 3:55 安然辞世， 享年 89 岁 。 结合中央社、联合新闻网等台媒报道，朱邦复于 1937 年 10 月 12 日出生于湖北省黄冈县，早年移居台湾地区，毕业于台湾省立农学院（现为中兴大学），曾赴巴西专攻理论作曲。在巴西工作期间，他观察到英文书籍排版印刷快捷方便，而中文活字排版程序繁复，遂萌生改良中文检索的想法。 1973 年返台后，朱邦复在台湾大学中文系毕业生沈红莲协助下拆解汉字结构， 并于 1976 年发表“形意检字法” ，后被时任台“三军大",
+     "source": "IT之家",
+     "zh": "仓颉输入法发明人朱邦复逝世，享年 89 岁"
+    },
+    {
      "title": "日流水涨到1100元的上海网约车司机，“不奢求能一直维持下去”",
      "link": "https://www.huxiu.com/article/4917308.html?f=rss",
      "pubDate": "Sun, 27 Dec 2026 09:47:26 +0800",
      "summary": "12月20日，新修订的《上海市出租汽车条例》正式实施。新规落地一周，行业处于合规清退与运力磨合的&ldquo;阵痛期&rdquo;，出现了&ldquo;打车难&rdquo;&ldquo;打车贵&rdquo;的现象。 清退潮之下，我们采访了三名正在从业或已经退出的网约车司机。有人日流水过千；有人退车回了老家；有人认为推进网约车合规化，仍需要解决不少问题。 本文来自微信公众号： 新周刊 ，作者：黄诗韵，编辑：桃子酱，题图来自：视觉中国 12月20日，&ldquo;打不到车&rdquo;成了上海通勤族的普遍感受。 （图/社交媒体截图） 当天，新修订的《上海市出租汽车条例》正式实施。新规将网约车和巡游",
      "source": "虎嗅",
      "zh": "日流水涨到1100元的上海网约车司机，“不奢求能一直维持下去”"
+    },
+    {
+     "title": "AI 网络攻击引发恐慌却带火传统打印技术：施乐股价一度大涨 42.7%，但仍难改公司长期颓势",
+     "link": "https://www.ithome.com/1/048/023.htm",
+     "pubDate": "Sun, 27 Dec 2026 01:38:37 GMT",
+     "summary": "IT之家 12 月 27 日消息，随着 AI 辅助网络攻击威胁日益加剧，部分企业开始重新审视如何在重大数字系统中断期间保护重要业务信息。《华尔街日报》此前声称一些企业高管已要求员工提前打印重要文件，以应对可能发生的网络中断事件。 然而《华尔街日报》相应报道竟意外引发市场对传统打印业务的关注。在 12 月 21 日当天，施乐（Xerox）股价突然大涨 42.7%，投资者开始押注企业可能重新增加对打印服务的需求。 不过，此次上涨发生在该公司股价长期大幅下跌之际。 过去近 20 年间，施乐股价累计下跌约 97.6% ，从 2006 年 12 月的约 44.66 美元 （IT之家注：现汇率约合 298",
+     "source": "IT之家",
+     "zh": "AI 网络攻击引发恐慌却带火传统打印技术：施乐股价一度大涨 42.7%，但仍难改公司长期颓势"
+    },
+    {
+     "title": "任天堂 PlayStation 原型机失传文件被找到，含完整 SDK、BIOS 镜像等",
+     "link": "https://www.ithome.com/1/048/022.htm",
+     "pubDate": "Sun, 27 Dec 2026 01:26:17 GMT",
+     "summary": "IT之家 12 月 27 日消息，Limited Run Games 创始人乔什 · 费尔赫斯特（Josh Fairhurst）本周二在 X 平台透露，游戏工作室 Screaming Villains 创始人泰勒 · 霍格尔（Tyler Hogle）发现了一批与“任天堂 PlayStation”原型机有关的失传文件。 据介绍，霍格尔在一块存有开发商 Digital Pictures 备份数据的硬盘中， 发现了任天堂 PlayStation 原型机的完整软件开发工具包（SDK）、BIOS 镜像、一份 Demo 项目，以及两款未发行游戏的源代码 。 费尔赫斯特随后表示，这两款未发行游戏分别是《夜间",
+     "source": "IT之家",
+     "zh": "任天堂 PlayStation 原型机失传文件被找到，含完整 SDK、BIOS 镜像等"
+    },
+    {
+     "title": "全新 Linux 桌面环境 Sinty Desktop 开放测试：基于 Wayland 构建、提供 52 款自带应用",
+     "link": "https://www.ithome.com/1/048/021.htm",
+     "pubDate": "Sun, 27 Dec 2026 01:25:44 GMT",
+     "summary": "IT之家 12 月 27 日消息，据外媒 Linuxiac 报道，由 Vanilla OS 和 Bottles 项目创作者 Mirko Brombin 开发的新款 Linux 桌面环境 Sinty Desktop 现已开放测试，相应项目基于 Wayland 构建，使用 Foundation 编程语言编写，支持 Arch Linux、Fedora 等 9 个 Linux 发行版，IT之家附项目地址（ https://sinty.dev/get-started/ ）。 从界面设计来看，该桌面环境明显借鉴了 macOS 的设计风格，提供顶部面板、底部 Dock 栏以及类似 Spotlight 的搜索",
+     "source": "IT之家",
+     "zh": "全新 Linux 桌面环境 Sinty Desktop 开放测试：基于 Wayland 构建、提供 52 款自带应用"
+    },
+    {
+     "title": "一箭 12 星：我国成功发射吉利星座 07 组卫星",
+     "link": "https://www.ithome.com/1/048/020.htm",
+     "pubDate": "Sun, 27 Dec 2026 01:24:09 GMT",
+     "summary": "IT之家 12 月 27 日消息，据央视新闻报道，北京时间 2026 年 12 月 27 日 8 时 51 分， 吉利星座 07 组卫星发射成功 。 IT之家查询获悉，今天上午，由烟台海阳东方航天港总装出厂的捷龙三号遥十四运载火箭，搭乘“东方航天港”号发射船，在山东海阳近海海域点火升空， 采用一箭十二星海上发射方式 ，将吉利星座 07 组 12 颗卫星送入预定轨道。 此次任务是捷龙三号运载火箭第 13 次发射。对海阳东方航天港而言，这也是 2026 年最后一次海上发射， 标志着全年高密度海上发射任务圆满收官 。",
+     "source": "IT之家",
+     "zh": "一箭 12 星：我国成功发射吉利星座 07 组卫星"
     },
     {
      "title": "印度站备货退货两头压，GST合规怎么算清？",
@@ -1894,7 +1894,7 @@
      "pubDate": "Sat, 26 Dec 2026 21:18:28 +0000",
      "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 122 # Comments: 25",
      "source": "Hacker News",
-     "zh": "Qwen3-32B 中的缓冲区溢出检测已经干净了吗？"
+     "zh": "Qwen3-32B 中的缓冲区溢出检测是否已经干净？"
     },
     {
      "title": "It’s a tough time for influencers",
@@ -2169,6 +2169,14 @@
    "total": 13,
    "items": [
     {
+     "title": "抢先找到“癌王”|我和我的AI搭子",
+     "link": "http://www.eeo.com.cn/2026/1227/1141912.shtml",
+     "pubDate": "Sun, 27 Dec 2026 10:24:01 +0800",
+     "summary": "朱柯磊是一名“80后”，他在肝胆胰外科做了二十多年医生，见过太多这样的患者：第一次走进诊室，就已错过最佳手术窗口，外科医生能做的很有限。近两年，他想做点什么来改变这种局面。",
+     "source": "经济观察网",
+     "zh": "抢先找到“癌王”|我和我的AI搭子"
+    },
+    {
      "title": "中国1—11月规模以上工业企业利润增长14.8%，电子行业利润同比增长1.0倍",
      "link": "https://wallstreetcn.com/articles/3788981",
      "pubDate": "Sun, 27 Dec 2026 10:02:16 +0800",
@@ -2303,14 +2311,6 @@
      "summary": "券商中国记者获悉，中证协最新一期的内部刊物《传导》，发布了《平准基金与央行协同稳市机制研究》（下称文章）。文章由中证协首席经济学家（发展战略）专业委员会供稿。 文章披露了国家队一段时间的持仓情况，截至2025年底，国家队ETF持仓合计约 1.53万亿元 ，直接持股前十大合计约 3.95万亿元 ，央行支持资本市场的两项创新工具总额度 8000亿元 。 文章建议， 综合 指数跌幅、估值分位、波动率、成交流动性、ETF折溢价、两融风险、信用利差、外资流动和赎回压力等指标，设置预期管理、平准基金入市、央行工具支持三层响应机制。此外，完善央行工具配套，支持平准基金稳市能力。未来可进一步完善期限、抵押品范",
      "source": "东方财富资讯",
      "zh": "中证协最新报告！涉及“国家队”持仓"
-    },
-    {
-     "title": "一位创业者的效率革命｜我和我的AI搭子",
-     "link": "http://www.eeo.com.cn/2026/1227/1141861.shtml",
-     "pubDate": "Sun, 27 Dec 2026 08:25:00 +0800",
-     "summary": "由由科技的商业模式也在发生变化。过去，该公司主要向设备厂商提供算法授权，如今则开始按年为超市提供服务，利用AI帮助超市门店跟进新商品、排查错认问题、更新设备模型。使用AI逐渐成为零售经营中需要持续维护和迭代的能力。",
-     "source": "经济观察网",
-     "zh": "一位创业者的效率革命｜我和我的AI搭子"
     },
     {
      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
@@ -2478,7 +2478,7 @@
      "pubDate": "Thu, 24 Dec 2026 10:50:00 -0500",
      "summary": "MIT neuroscientists shed new light on the features and function of the brain’s signaling stations.&nbsp;",
      "source": "MIT News",
-     "zh": "揭示突触的隐藏结构"
+     "zh": "揭示突触的隐藏架构"
     },
     {
      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
@@ -2638,7 +2638,7 @@
      "pubDate": "Mon, 21 Dec 2026 16:25:56 +0000",
      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
      "source": "Quanta Magazine",
-     "zh": "旗舰假设的反驳让计算机科学家感到震惊"
+     "zh": "旗舰假说的反驳让计算机科学家感到震惊"
     },
     {
      "title": "Following health tips can take up to 22 hours daily. Who has that?",

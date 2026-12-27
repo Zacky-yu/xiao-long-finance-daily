@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/28 00:32:01",
+ "generated_at": "2026/12/28 00:37:55",
  "recent_days": 7,
  "industries": [
   {
@@ -1690,6 +1690,14 @@ window.INDUSTRY_DATA = {
      "zh": "秦朔：有好秩序，才有好经济"
     },
     {
+     "title": "Epic 喜加一：《纪念碑谷 3》游戏免费领取",
+     "link": "https://www.ithome.com/1/048/266.htm",
+     "pubDate": "Sun, 27 Dec 2026 16:05:26 GMT",
+     "summary": "IT之家 12 月 28 日消息，Epic 今日送出的游戏是《 纪念碑谷 3 》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 29 日公布。 领取链接： 《纪念碑谷 3》 IT之家附《纪念碑谷 3》游戏简介： 在这款屡获殊荣的《纪念碑谷》系列游戏的最新作品中扬帆起航，开启冒险之旅。 踏上激动人心的新旅程，进入一个迷人的解谜世界。引导年轻的学徒诺尔，穿梭于不断变化的建筑和不断上涨的潮汐之间，努力恢复逐渐消逝的光明。 打破常规视角，解开谜题 扭转重力。转换视角。重塑古老建筑。每个谜题都是对逻辑、直觉和想象力的全新挑战。 探索改变世界 从宁静的寺庙到摇摇欲坠的废墟，探索充满色彩",
+     "source": "IT之家",
+     "zh": "Epic 喜加一：《纪念碑谷 3》游戏免费领取"
+    },
+    {
      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
      "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
      "pubDate": "Sun, 27 Dec 2026 16:00:00 +0000",
@@ -1760,14 +1768,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 27 日消息，继 6 天前提出伯奇和斯温纳顿-戴尔猜想（BSD 猜想）弱形式的证明后，OpenAI 已于当地时间 12 月 25 日在其官方 GitHub 数学仓库中推送了新的预印本论文与配套文件，宣称证明了强 BSD 猜想（包含首项非零系数公式）以及更广泛的数域上阿贝尔簇的 BSD 猜想。 根据仓库更新日志，OpenAI 于 12 月 25 日上传了多篇数学手稿，其中包括阿贝尔簇版本论文《The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields》，以及同期上传的《Sy",
      "source": "IT之家",
      "zh": "再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天"
-    },
-    {
-     "title": "何刚称华为手机目标重返 2 亿台发货量，历史峰值 2019 年曾超 2.4 亿台",
-     "link": "https://www.ithome.com/1/048/259.htm",
-     "pubDate": "Sun, 27 Dec 2026 14:30:56 GMT",
-     "summary": "IT之家 12 月 27 日消息，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中，谈及了自己心目中华为终端的下一个里程碑。 他提到，现有业务里最重要的度量的标准就是手机发货。这两年其实手机由于内存涨价，大家整个市场都在下滑。自己过去的定的目标， 就是手机重返一亿台到两亿台（发货） 。 何刚表示，如果以当时的市场规模来说，两亿可能还是可以的，但是现在由于大家换机周期拉长，加上最近一年的内存涨价，整个空间都在下降，因此这两亿可能是一个虚值，但至少是一亿到二亿之间的一个数。但自己心中还是想挑战两亿这一目标。 他还提到，华为之前最高的发货量是在 2019 年，印象里是 2.4 亿台。由",
-     "source": "IT之家",
-     "zh": "何刚称华为手机目标重返 2 亿台发货量，历史峰值 2019 年曾超 2.4 亿台"
     },
     {
      "title": "Rust's LLM policy doesn't work",
@@ -1914,6 +1914,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "What is NAS used for and is it worth having in your home?",
+     "link": "https://www.engadget.com/2353363/what-nas-used-for-worth-having-home-explained/",
+     "pubDate": "Sun, 27 Dec 2026 16:30:00 +0000",
+     "summary": "A home NAS has multiple potential uses, but you have to consider the different types of network attached storage before you make a purchase.",
+     "source": "Engadget",
+     "zh": "What is NAS used for and is it worth having in your home?"
+    },
+    {
      "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
      "link": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
      "pubDate": "Sun, 27 Dec 2026 16:15:00 +0000",
@@ -1960,14 +1968,6 @@ window.INDUSTRY_DATA = {
      "summary": "Thinking about roof panels? Before you count on checks from the utility, look at what it costs to plug in and how the evening price of electricity works.",
      "source": "Engadget",
      "zh": "What you need to know about selling solar power back to the grid"
-    },
-    {
-     "title": "5 iPhone Calendar pro tips to truly organize your life",
-     "link": "https://www.engadget.com/2352441/iphone-calendar-pro-tips-organize-life/",
-     "pubDate": "Sun, 27 Dec 2026 15:15:00 +0000",
-     "summary": "Apple Calendar is great out of the box, but it really shines when you start utilizing Siri and adding more information to events.",
-     "source": "Engadget",
-     "zh": "5 iPhone Calendar pro tips to truly organize your life"
     },
     {
      "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
@@ -2178,46 +2178,6 @@ window.INDUSTRY_DATA = {
      "zh": "Bank of Israel Governor Amir Yaron stepping down early"
     },
     {
-     "title": "泽连斯基：乌首次使用本国弹道导弹打击俄境内目标",
-     "link": "https://finance.eastmoney.com/news/1351,202612273965309681.html",
-     "pubDate": "Sun, 27 Dec 2026 23:53:43 +0800",
-     "summary": "乌克兰总统泽连斯基27日称，乌克兰当天首次使用本国的弹道导弹成功打击俄罗斯境内目标。 泽连斯基在社交媒体发文称，乌军“首次完全依靠乌克兰本国的导弹和弹道能力，成功打击了俄罗斯境内的目标”。此次打击的目标为布良斯克州的一家工厂，该工厂为俄方生产“伊斯坎德尔”导弹和“匕首”导弹的关键部件。 帖文写道：“实现乌克兰弹道导弹的实战运用是我们2026年的任务，我们已经达成目标。” 泽连斯基还表示，在27日行动中，乌军 综合 使用了FP-5、“海王星”、FP-7等导弹，并取得预期成果，“我们已经设定了新的任务”。 泽连斯基22日在社交媒体发文称，乌克兰当天首次使用国产FP-7弹道导弹成功打击了俄军事目标，",
-     "source": "东方财富股票",
-     "zh": "泽连斯基：乌首次使用本国弹道导弹打击俄境内目标"
-    },
-    {
-     "title": "微软CEO纳德拉：呼吁就跨境人工智能风险开展全球合作",
-     "link": "https://finance.eastmoney.com/news/1351,202612273965309475.html",
-     "pubDate": "Sun, 27 Dec 2026 23:53:42 +0800",
-     "summary": "微软 CEO纳德拉：呼吁就跨境 人工智能 风险开展全球合作。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "微软CEO纳德拉：呼吁就跨境人工智能风险开展全球合作"
-    },
-    {
-     "title": "微软CEO纳德拉：呼吁限制人工智能代理的系统访问权限",
-     "link": "https://finance.eastmoney.com/news/1351,202612273965309389.html",
-     "pubDate": "Sun, 27 Dec 2026 23:53:41 +0800",
-     "summary": "微软 CEO纳德拉：呼吁限制 人工智能 代理的系统访问权限。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "微软CEO纳德拉：呼吁限制人工智能代理的系统访问权限"
-    },
-    {
-     "title": "微软CEO纳德拉：人工智能应配备紧急制动装置，经批准的人员可以拉动该装置",
-     "link": "https://finance.eastmoney.com/news/1351,202612273965309271.html",
-     "pubDate": "Sun, 27 Dec 2026 23:53:41 +0800",
-     "summary": "微软 CEO纳德拉： 人工智能 应配备紧急制动装置，经批准的人员可以拉动该装置。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "微软CEO纳德拉：人工智能应配备紧急制动装置，经批准的人员可以拉动该装置"
-    },
-    {
-     "title": "海南省委常委会会议专题研究部署海口南北通物流园安全隐患整改整治工作",
-     "link": "https://finance.eastmoney.com/news/1350,202612273965309179.html",
-     "pubDate": "Sun, 27 Dec 2026 23:51:32 +0800",
-     "summary": "海南省委常委会会议专题研究部署海口南北通 物流 园安全隐患整改整治工作。 会议要求，要动真碰硬抓好问题整改，挂牌督办、驻点督导，依法关停取缔违规项目，依法严惩不履行安全生产责任的园区运营方，严禁包庇、隐瞒租户违法生产行为；举一反三开展全面排查，紧盯临时建筑、仓储 物流 园区，加强动火、粉尘防爆等领域安全隐患排查整治；高标准严要求抓实整改，对中央安全生产考核巡查交办、历次督查检查和媒体曝光的问题全面开展“回头看”，坚决纠治纸面整改、虚假整改；健全隐患交办、现场核查、限期整改、专业复核、验收销号、定期复查的全链条闭环机制，防止隐患改了又冒、死灰复燃。要严格监管执法与纪律机制，建立健全安全隐患排查机",
-     "source": "东方财富股票",
-     "zh": "海南省委常委会会议专题研究部署海口南北通物流园安全隐患整改整治工作"
-    },
-    {
      "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
      "link": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
      "pubDate": "Sun, 27 Dec 2026 15:37:27 GMT",
@@ -2400,6 +2360,46 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Michael Burry flags Netflix growth concerns; favors Broadcom amid Nvidia woes"
+    },
+    {
+     "title": "PIMCO年末重磅报告：万亿美元AI融资盛宴背后，谁在赚钱、谁在买单？",
+     "link": "https://wallstreetcn.com/articles/3788990",
+     "pubDate": "Sun, 27 Dec 2026 15:09:08 +0800",
+     "summary": "万亿美元AI融资盛宴仍在升温，但这场资本狂潮的收益与成本，正在产业链不同环节之间加速分化。 芯片供应商受益于旺盛的AI基础设施需求，现金流持续改善；超大规模云厂商则承担着巨额资本开支，自由现金流承压，融资需求与成本同步上升。 12月21日，PIMCO投资组合经理Lotfi Karoui发布2026年末信用市场展望报告，以11张图表复盘全年市场变化并前瞻2027年。报告指出 ，AI融资规模激增不仅正在重塑企业现金流和融资格局，也已成为影响宏观经济与信用市场的重要变量。随着全球资本成本上升、借款人资质分化，信用市场正从普遍受益于流动性和经济增长，转向更加考验资产质量、融资能力与现金流表现的阶段。 ",
+     "source": "华尔街见闻",
+     "zh": "PIMCO年末重磅报告：万亿美元AI融资盛宴背后，谁在赚钱、谁在买单？"
+    },
+    {
+     "title": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？",
+     "link": "https://wallstreetcn.com/articles/3788988",
+     "pubDate": "Sun, 27 Dec 2026 14:09:17 +0800",
+     "summary": "AI基础设施投资热潮仍在持续，但巨额资本开支正给科技巨头带来越来越沉重的现金流压力。随着数据中心、芯片和算力基础设施投入不断增加，科技巨头的经营现金流已难以覆盖投资支出，融资需求也随之攀升。 摩根大通最新发布的报告显示， Alphabet、亚马逊、Meta、SpaceX、微软和甲骨文六家公司2026年至2028年合计自由现金流缺口约9300亿美元，其中2027年缺口最大，达到4750亿美元。该行预计，六家公司要到2029年才能实现合计自由现金流转正，届时盈余约1310亿美元，但这一结果高度依赖SpaceX的贡献。 从资本开支来看，六家公司2026年合计资本开支预计接近翻倍，达到9140亿美元；",
+     "source": "华尔街见闻",
+     "zh": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？"
+    },
+    {
+     "title": "China&apos;s lookalike cars are forcing Western automakers into a fight on two fronts",
+     "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+     "pubDate": "Sun, 27 Dec 2026 06:00:01 GMT",
+     "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+     "source": "CNBC",
+     "zh": "China&apos;s lookalike cars are forcing Western automakers into a fight on two fronts"
+    },
+    {
+     "title": "全球房地产都在崩盘",
+     "link": "https://wallstreetcn.com/articles/3788987",
+     "pubDate": "Sun, 27 Dec 2026 13:04:23 +0800",
+     "summary": "全球楼市正经历有相关记录以来持续时间最长的实际价格下行。借贷成本上升、通胀反弹持续侵蚀购房负担能力，全球房地产市场的复苏势头再度受挫。 据英国《金融时报》12月26日报道，国际清算银行（BIS）最新数据显示， 今年第二季度，经通胀调整的全球住宅价格同比下跌1.5%，为2023年以来最大跌幅。至此，全球实际房价已连续16个季度同比下滑，创下BIS自2008年有相关记录以来最长连跌周期。 美国、加拿大、英国和澳大利亚等多个主要市场均面临房价下行压力。第三季度，这些国家的实际房价进一步同比下跌，显示全球楼市疲软仍在延续。 对投资者而言，房地产等多类资产正面临资金成本上升带来的估值压力。 Panmur",
+     "source": "华尔街见闻",
+     "zh": "全球房地产都在崩盘"
+    },
+    {
+     "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+     "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+     "pubDate": "Sun, 27 Dec 2026 05:00:20 GMT",
+     "summary": "Stocks seen as protection against downturns have soared as AI rally has unwound",
+     "source": "Financial Times",
+     "zh": "Wall Street’s value stocks beat growth by widest margin in decades"
     }
    ]
   },

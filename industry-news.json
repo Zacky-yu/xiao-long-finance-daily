@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/27 23:11:56",
+ "generated_at": "2026/12/27 23:31:59",
  "recent_days": 7,
  "industries": [
   {
@@ -353,6 +353,14 @@
      "zh": "Agentic AI is Making Memory and Packaging Part of the Compute Problem"
     },
     {
+     "title": "Fable: Lincolnshire Logic",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 14:05:45 +0000",
+     "summary": "179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass […] The post Fable: Lincolnshire Logic appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Fable: Lincolnshire Logic"
+    },
+    {
      "title": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster",
      "link": "https://semiwiki.com/semiconductor-services/flow-accel/377665-no-shortcuts-no-silver-bullets-engineer-the-system-to-deliver-faster/",
      "pubDate": "Thu, 24 Dec 2026 14:00:10 +0000",
@@ -369,12 +377,52 @@
      "zh": "Spain’s Tech Investment Chief Outlines a Photonics Strategy"
     },
     {
+     "title": "Merry Christmas! But the Web never sleeps…",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 12:00:00 +0000",
+     "summary": "A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. The post Merry Christmas! But the Web never sleeps… appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Merry Christmas! But the Web never sleeps…"
+    },
+    {
      "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
      "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
      "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
      "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
      "source": "EE Times",
      "zh": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia"
+    },
+    {
+     "title": "Renesas and Atom hook up for humanoid robot ICs",
+     "link": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 08:56:55 +0000",
+     "summary": "Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom […] The post Renesas and Atom hook up for humanoid robot ICs appeared first on Electronics Wee",
+     "source": "Electronics Weekly",
+     "zh": "Renesas and Atom hook up for humanoid robot ICs"
+    },
+    {
+     "title": "USA confronting electricity shortages",
+     "link": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:16:21 +0000",
+     "summary": "PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has […] The post USA confronting electricity shortages appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "USA confronting electricity shortages"
+    },
+    {
+     "title": "The role of MRSS in 6G",
+     "link": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:10:06 +0000",
+     "summary": "Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS […] The post The role of MRSS in 6G appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "The role of MRSS in 6G"
+    },
+    {
+     "title": "Qubits running on photons",
+     "link": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:09:18 +0000",
+     "summary": "In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. […] The post Qubits running on photons appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Qubits running on photons"
     },
     {
      "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
@@ -447,54 +495,6 @@
      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
-    },
-    {
-     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
-     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
-     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
-     "source": "Semiconductor Engineering",
-     "zh": "Chip Industry Technical Paper Roundup: Dec. 23"
-    },
-    {
-     "title": "Blog Review: Dec. 23",
-     "link": "https://semiengineering.com/blog-review-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
-     "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Blog Review: Dec. 23"
-    },
-    {
-     "title": "BluGlass files with SEC for proposed US IPO and Nasdaq listing",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/bluglass-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 21:06:39 GMT",
-     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public filing of a registration statement on Form F-1 with the US Securities and Exchange Commission (SEC) for a proposed initial public offering (US ",
-     "source": "Semiconductor Today",
-     "zh": "BluGlass files with SEC for proposed US IPO and Nasdaq listing"
-    },
-    {
-     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
-     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
-     "source": "Semiconductor Today",
-     "zh": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps"
-    },
-    {
-     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
-     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
-     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
-     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
-    },
-    {
-     "title": "2026 In Review: Faster Design, Harder To Trust",
-     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
-     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
-     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "2026 In Review: Faster Design, Harder To Trust"
     }
    ]
   },
@@ -609,6 +609,14 @@
    "total": 5,
    "items": [
     {
+     "title": "There’s more than one way to electrify trucking: Volvo Electric semis get to work",
+     "link": "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work/",
+     "pubDate": "Sun, 27 Dec 2026 15:11:22 +0000",
+     "summary": "While many American trucking fleets continue to wait for someone else to start delivering its semi trucks at scale, 4 Gen Logistics is gettin’ the goods with the deployment of twenty new Volvo VNR Electric semi trucks at Port of Long Beach. more…",
+     "source": "Electrek",
+     "zh": "There’s more than one way to electrify trucking: Volvo Electric semis get to work"
+    },
+    {
      "title": "Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive",
      "link": "https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive/",
      "pubDate": "Sun, 27 Dec 2026 14:19:55 +0000",
@@ -711,14 +719,6 @@
      "summary": "Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW). more…",
      "source": "Electrek",
      "zh": "One of the US’s largest solar farms just added 2 million panels"
-    },
-    {
-     "title": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]",
-     "link": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/",
-     "pubDate": "Thu, 24 Dec 2026 18:40:01 +0000",
-     "summary": "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside. more…",
-     "source": "Electrek",
-     "zh": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]"
     },
     {
      "title": "The Rivian R2PD Is The First R2 Police Car",
@@ -1665,6 +1665,30 @@
    "total": 18,
    "items": [
     {
+     "title": "在小县城，该怎么开一人公司？",
+     "link": "https://www.huxiu.com/article/4917449.html?f=rss",
+     "pubDate": "Sun, 27 Dec 2026 23:05:02 +0800",
+     "summary": "本文来自微信公众号： 满分激光枪 ，作者：轩车干 前两天在上海跟朋友们过完平安夜、圣诞节，今天提前回河北陪家里人过元旦。 昨天我写在上海创业的故事，有人留言：“如果你不在上海呢？如果你没有名校身份呢？如果你没有聪明头脑呢？” 笑死，强者被质疑时，质疑声听起啦都像歌颂。 总之，我在飞机上就开始想这个问题：“如果我今天在山河四省某个小城市、只有高中学历、没有任何本钱和社会人脉、家庭助力，没有任何商业知识和经验，没有任何审美和艺术品位，我会通过什么方式再过上不错的生活？” 或者情况更普遍些，在小县城该这么开一人公司？“瞎猫理论”在小县城该怎么被普通的年轻人践行？ 咱不谈“好好读书，天天向上”的鸡汤 ",
+     "source": "虎嗅",
+     "zh": "在小县城，该怎么开一人公司？"
+    },
+    {
+     "title": "今日宜休王腾预告枕头产品下月登场：光成本就不止两位数",
+     "link": "https://www.ithome.com/1/048/261.htm",
+     "pubDate": "Sun, 27 Dec 2026 15:01:45 GMT",
+     "summary": "IT之家 12 月 27 日消息，12 月 26 日，今日宜休创始人王腾在社交平台回复网友时透露，品牌预计将于 2027 年 1 月推出一款主打护颈功能的枕头。 王腾表示，目前市面上一些热销枕头普遍偏软， 有护颈需求的消费者可以等一等今日宜休的新品 。关于价格，王腾称这款枕头的成本已经不止两位数，具体售价暂未公布。 IT之家注意到，今日宜休此前推出 ISHO Ring 智能戒指，标准版售价 1799 元，Pro 版售价 2199 元；该产品内置光学、惯性及温度等多种传感器，可采集心率、心率变异性、血氧、呼吸率、皮肤温度及微体动等数据，并生成精力评分。 王腾此前表示，依托中国优秀的工程师资源和顶",
+     "source": "IT之家",
+     "zh": "今日宜休王腾预告枕头产品下月登场：光成本就不止两位数"
+    },
+    {
+     "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+     "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "pubDate": "Sun, 27 Dec 2026 15:01:07 +0000",
+     "summary": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ Comments URL: https://news.ycombinator.com/item?id=51074534 Points: 8 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "Dedicated Cryptanalysis Safeguards for Gemini"
+    },
+    {
      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
      "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
      "pubDate": "Sun, 27 Dec 2026 15:00:00 +0000",
@@ -1729,18 +1753,10 @@
      "zh": "在最烂的盐湖里，中国练出了西方巨头押宝的提锂绝活"
     },
     {
-     "title": "国内首台：海目星 Micro LED 晶圆无接触 EL 巨量检测设备发布，约 11 分钟全检单片 4 英寸晶圆",
-     "link": "https://www.ithome.com/1/048/255.htm",
-     "pubDate": "Sun, 27 Dec 2026 14:08:37 GMT",
-     "summary": "IT之家 12 月 27 日消息，海目星于 12 月 25 日宣布，Micro LED 晶圆无接触 EL 巨量检测设备正式发布，系国内首台。 据介绍，目前 Micro LED 晶圆来料（Micro LED 芯片）的良率普遍低于 99.9%。以单片 6 英寸晶圆可产出 600 万颗芯片计，仅来料环节就带来约 6000 颗缺陷芯片。 而一块 8K 全彩屏约需十余片 6 英寸晶圆，即便巨量转移良率达到 100%，这块屏上仍会残留数万颗（每片约 6000 颗，十余片累计）量级的缺陷芯片。 任一缺陷芯片流入转移工序，都会直接变成屏幕坏点，导致高昂的修复或报废成本。 因此在转移前完成坏点识别与筛除，成为控",
-     "source": "IT之家",
-     "zh": "国内首台：海目星 Micro LED 晶圆无接触 EL 巨量检测设备发布，约 11 分钟全检单片 4 英寸晶圆"
-    },
-    {
      "title": "Ask HN: What software is made by humans?",
      "link": "https://news.ycombinator.com/item?id=51073954",
      "pubDate": "Sun, 27 Dec 2026 14:08:15 +0000",
-     "summary": "I can't find a list of software made entirely without the help of AI. All I can find are lists of software that doesn't integrate AI features, but when you check their github, they have AGENTS.md or LLM commits. Comments URL: https://news.ycombinator.com/item?id=51073954 Points: 24 # Comments: 24",
+     "summary": "I can't find a list of software made entirely without the help of AI. All I can find are lists of software that doesn't integrate AI features, but when you check their github, they have AGENTS.md or LLM commits. Comments URL: https://news.ycombinator.com/item?id=51073954 Points: 32 # Comments: 30",
      "source": "Hacker News",
      "zh": "Ask HN: What software is made by humans?"
     },
@@ -1748,7 +1764,7 @@
      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
      "link": "https://tinyapps.org/",
      "pubDate": "Sun, 27 Dec 2026 13:45:12 +0000",
-     "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 24 # Comments: 3",
+     "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 38 # Comments: 4",
      "source": "Hacker News",
      "zh": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac"
     },
@@ -1777,18 +1793,10 @@
      "zh": "AI基模，进军具身智能"
     },
     {
-     "title": "词元一天超1200万亿，你挑模型还得算缓存这笔账",
-     "link": "https://www.huxiu.com/article/4917434.html?f=rss",
-     "pubDate": "Sun, 27 Dec 2026 21:30:38 +0800",
-     "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 1200万亿是调用量，不是价签。你拿每百万tokens的输入价去比三家云，第一栏就容易比错：同一款Kimi K3.1 Pro，腾讯云、阿里云、火山引擎的缓存命中都按输入价一成算，可创建缓存一家收100%或200%，一家通用规则写125%，火山还按0.017元／百万token／小时另收存储费。谁也没报错价，是各家把同一段重复前缀拆成了不同计费项。你真正要挑的，是自己那段前缀值不值得先付一笔写入费；算完这笔账，决定也可能是干脆不开。 2024年初一天1000亿，如今一天1200万亿。 词元是大模型处理信息的最小单位，说白了就是模型读字、",
-     "source": "虎嗅",
-     "zh": "词元一天超1200万亿，你挑模型还得算缓存这笔账"
-    },
-    {
      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
      "pubDate": "Sun, 27 Dec 2026 13:29:24 +0000",
-     "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 19 # Comments: 3",
      "source": "Hacker News",
      "zh": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"
     },
@@ -1892,17 +1900,9 @@
      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
      "link": "https://eprint.iacr.org/2026/3595",
      "pubDate": "Sun, 27 Dec 2026 11:10:56 +0000",
-     "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 235 # Comments: 74",
+     "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 250 # Comments: 78",
      "source": "Hacker News",
      "zh": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)"
-    },
-    {
-     "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
-     "link": "https://www.wired.com/story/best-air-quality-monitors/",
-     "pubDate": "Sun, 27 Dec 2026 11:05:00 +0000",
-     "summary": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
-     "source": "WIRED",
-     "zh": "The Best Air Quality Monitor for Outdoors and Indoors in 2026"
     }
    ]
   },
@@ -1912,6 +1912,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "What you need to know about selling solar power back to the grid",
+     "link": "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained/",
+     "pubDate": "Sun, 27 Dec 2026 15:15:00 +0000",
+     "summary": "Thinking about roof panels? Before you count on checks from the utility, look at what it costs to plug in and how the evening price of electricity works.",
+     "source": "Engadget",
+     "zh": "What you need to know about selling solar power back to the grid"
+    },
+    {
+     "title": "5 iPhone Calendar pro tips to truly organize your life",
+     "link": "https://www.engadget.com/2352441/iphone-calendar-pro-tips-organize-life/",
+     "pubDate": "Sun, 27 Dec 2026 15:15:00 +0000",
+     "summary": "Apple Calendar is great out of the box, but it really shines when you start utilizing Siri and adding more information to events.",
+     "source": "Engadget",
+     "zh": "5 iPhone Calendar pro tips to truly organize your life"
+    },
     {
      "title": "6 iPhone apps for managing your money like a pro",
      "link": "https://www.engadget.com/2353350/iphone-apps-managing-money-like-pro/",
@@ -1951,22 +1967,6 @@
      "summary": "“Latest” and “greatest” officially split in 2026, at least in the tech world, as the AI era has impacts beyond the persistent chatbot that’s in literally every corner of our digital lives. On the Android side of things, it was easy to focus on the bad, but there were actually some pretty big highlig",
      "source": "9to5Google",
      "zh": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way"
-    },
-    {
-     "title": "Android XR is more than just headsets and glasses",
-     "link": "https://www.engadget.com/2353313/android-xr-glasses-two-different-types-it-matters-which-you-buy/",
-     "pubDate": "Sun, 27 Dec 2026 13:45:00 +0000",
-     "summary": "Google's Android XR comeback covers three very different devices. See how the Galaxy XR headset, Xreal Aura and intelligent eyewear stack up.",
-     "source": "Engadget",
-     "zh": "Android XR is more than just headsets and glasses"
-    },
-    {
-     "title": "The hidden Android feature for when you're overwhelmed with notifications",
-     "link": "https://www.engadget.com/2353302/hidden-android-notification-history-feature/",
-     "pubDate": "Sun, 27 Dec 2026 13:30:00 +0000",
-     "summary": "You don't have to cede your focus to the apps vying for your attention. Use this hidden feature to cut the noise without missing out on important messages.",
-     "source": "Engadget",
-     "zh": "The hidden Android feature for when you're overwhelmed with notifications"
     },
     {
      "title": "Redmi Turbo 6 specs leak",
@@ -2160,6 +2160,14 @@
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+     "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+     "pubDate": "Sun, 27 Dec 2026 15:25:00 GMT",
+     "summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
+     "source": "MarketWatch",
+     "zh": "Why history gives the stock market a 74.1% chance of rising again in 2027"
+    },
     {
      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
@@ -2391,14 +2399,6 @@
      "summary": "In the age of AI, GLP-1 drugs and endless distraction, doing difficult things can set us free",
      "source": "Financial Times",
      "zh": "Can a bit more discipline liberate me in 2027?"
-    },
-    {
-     "title": "Inside Ukraine’s $12bn scam call centre industry",
-     "link": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
-     "pubDate": "Sun, 27 Dec 2026 05:00:11 GMT",
-     "summary": "In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job. But he had walked into a criminal underworld",
-     "source": "Financial Times",
-     "zh": "Inside Ukraine’s $12bn scam call centre industry"
     }
    ]
   },

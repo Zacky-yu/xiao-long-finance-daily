@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/27 19:10:01",
+ "generated_at": "2026/12/27 19:29:47",
  "recent_days": 7,
  "industries": [
   {
@@ -610,6 +610,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties",
+     "link": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/?ref=rss",
+     "pubDate": "Sun, 27 Dec 2026 11:28:20 +0000",
+     "summary": "BYD plans to spend about HK$390 million ($49.8 million) to subscribe for 113.4 million Class B ordinary shares of Horizon Robotics. Read the full article on CnEVPost .",
+     "source": "CnEVPost",
+     "zh": "比亚迪增持地平线机器人，深化智能驾驶和人工智能关系"
+    },
+    {
      "title": "Nio flagship SUV ES9 reaches 50,000 cumulative deliveries, latest 10,000 taking 46 days",
      "link": "https://cnevpost.com/2026/12/27/nio-es9-50000-cumulative-deliveries/?ref=rss",
      "pubDate": "Sun, 27 Dec 2026 10:25:00 +0000",
@@ -674,14 +682,6 @@ window.INDUSTRY_DATA = {
      "zh": "Wheel-E 播客：2026 年最大的电动自行车相关故事"
     },
     {
-     "title": "Xpeng accelerates robotics talent buildup, expects R&D team to exceed 1,000 in 2027, report says",
-     "link": "https://cnevpost.com/2026/12/25/xpeng-accelerates-robotics-talent-buildup-rd-team-1000-2027/?ref=rss",
-     "pubDate": "Fri, 25 Dec 2026 10:39:32 +0000",
-     "summary": "Xpeng vice president Jacky Gu has stepped down as head of the powertrain center to focus full-time on robotics hardware architecture and mass production. Read the full article on CnEVPost .",
-     "source": "CnEVPost",
-     "zh": "报告称小鹏汽车加快机器人人才建设，预计2027年研发团队将突破1000人"
-    },
-    {
      "title": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind",
      "link": "https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/",
      "pubDate": "Thu, 24 Dec 2026 23:00:00 +0000",
@@ -703,7 +703,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 18:40:01 +0000",
      "summary": "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside. more…",
      "source": "Electrek",
-     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技驾驶室 [视频]"
+     "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技座舱 [视频]"
     },
     {
      "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
@@ -831,7 +831,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sun, 27 Dec 2026 03:24:14 +0000",
      "summary": "SpaceX has become the biggest builder of AI data centers in the country, and maybe the world. It started with xAI’s Colossus in Memphis, and in less than three years the buildout has spread into Mississippi, down to Starbase in Texas, and out to the Arizona desert, with solar-powered data ... [conti",
      "source": "CleanTechnica",
-     "zh": "SpaceX 建设数据中心的速度比任何人都快——它们对气候是有益还是有害？"
+     "zh": "SpaceX 建设数据中心的速度比任何人都快——它们是在帮助还是损害气候？"
     },
     {
      "title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
@@ -1055,7 +1055,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 19:00:00 +0000",
      "summary": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
      "source": "STAT News",
-     "zh": "STAT+：人工智能聊天机器人可以提供安全的医疗建议——直到遭到抵制"
+     "zh": "STAT+：人工智能聊天机器人可以提供安全的医疗建议——直到遭到反对"
     },
     {
      "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
@@ -1071,7 +1071,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 09:30:00 +0000",
      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
      "source": "STAT News",
-     "zh": "STAT+：重大医疗改革的三大障碍可能会阻碍新国会"
+     "zh": "STAT+：重大医疗改革的 3 个障碍可能会阻碍新国会"
     },
     {
      "title": "Opinion: Women’s health needs more than recognition. It needs science",
@@ -1191,7 +1191,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 22 Dec 2026 16:49:14 +0000",
      "summary": "Plus news about K2, AstraZeneca, XtalPi, ReviR, Sana and Regeneron. BioAge scores win in mid-stage trial: BioAge Labs’ oral NLRP3 inhibitor drug called BGE-102 met its primary endpoint in a Phase 2 study called QUELL-CV ...",
      "source": "Endpoints News",
-     "zh": "BioAge 达到有氧运动终点但股价下跌； Incyte皮肤数据参差不齐"
+     "zh": "BioAge 达到有氧运动终点，但股价下跌； Incyte皮肤数据参差不齐"
     },
     {
      "title": "Undergrad Researcher Engineers Proteins to Study Lung Carcinoma",
@@ -1615,7 +1615,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 08:59:53 +0000",
      "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "Palo Alto Networks 将以 5 亿美元收购 Terra Security"
+     "zh": "Palo Alto Networks 将以 5 亿美元的交易收购 Terra Security"
     },
     {
      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
@@ -1673,6 +1673,22 @@ window.INDUSTRY_DATA = {
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+     "link": "https://eprint.iacr.org/2026/3595",
+     "pubDate": "Sun, 27 Dec 2026 11:10:56 +0000",
+     "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 7 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "SHA-512 的新碰撞攻击（37 步和 38 步实际碰撞）"
+    },
+    {
+     "title": "大睡理论破产：3月同岗降薪1万，AI导演不再吃香",
+     "link": "https://www.huxiu.com/article/4917420.html?f=rss",
+     "pubDate": "Sun, 27 Dec 2026 19:10:35 +0800",
+     "summary": "本文来自微信公众号： 娱乐资本论 ，作者：娱子酱团队 “没必要追赶AI，毕竟三个月就从5.6升级到了6.1，不如大睡一觉。” 这句“大睡理论”最近传得很广，说的也没错。但另一面容易被忽略：三个月，一份AI导演的薪资，也能狂降35%-45%。也就是说，早学三个月，仍然有优势。 2026年9月23日，某家头部剧集公司北京地区挂出AI影视导演，月薪标到20-35K。岗位职责写得中规中矩：“负责AIGC影视作品全流程制作，作为导演把控整体风格、叙事节奏、镜头语言及视听呈现……” 到了12月底，这个岗位还在招。两份JD逐字比对下来一字未改，月薪区间却降到了15-20K——中位薪资少了1万块，降幅36%。",
+     "source": "虎嗅",
+     "zh": "大睡理论破产：3月同岗降薪1万，AI导演不再吃香"
+    },
     {
      "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
      "link": "https://www.wired.com/story/best-air-quality-monitors/",
@@ -1770,12 +1786,12 @@ window.INDUSTRY_DATA = {
      "zh": "算力基建大变局，AI竞赛迎来新拐点？"
     },
     {
-     "title": "地平线与比亚迪签署战略合作框架协议，覆盖先进技术研发、新兴领域探索等",
+     "title": "比亚迪追加投资地平线：潜在投资总金额约 1 亿美元，双方签署战略合作框架协议",
      "link": "https://www.ithome.com/1/048/217.htm",
      "pubDate": "Sun, 27 Dec 2026 10:39:52 GMT",
      "summary": "IT之家 12 月 27 日消息，地平线 Horizon Robotics 今日在港交所公告，于 2026 年 12 月 25 日，与比亚迪股份有限公司签署战略合作框架协议。 地平线与比亚迪拟在汽车智能化技术与产品领域既有合作基础上，升级成为全方位战略合作关系， 覆盖先进技术研发、新兴领域探索、供应链安全与合规、全球供应链协同及共建品牌影响力 等方面。 地平线及比亚迪同意进一步深化智能驾驶、智能座舱及前沿车规级半导体技术领域的合作，同意将各自的优势拓展至具身智能等新兴领域。 地平线及比亚迪遵循市场化原则，探索建立长期产能保障与供应链协同机制。战略合作框架协议的期限为五年，自 2026 年 12",
      "source": "IT之家",
-     "zh": "地平线与比亚迪签署战略合作框架协议，覆盖先进技术研发、新兴领域探索等"
+     "zh": "比亚迪追加投资地平线：潜在投资总金额约 1 亿美元，双方签署战略合作框架协议"
     },
     {
      "title": "资本押注AI影视工具一年，谁挣钱，谁得利，谁痛苦？",
@@ -1807,7 +1823,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sun, 27 Dec 2026 10:30:00 +0000",
      "summary": "With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.",
      "source": "WIRED",
-     "zh": "气候变化即将到来"
+     "zh": "气候变化正在影响你的咖啡"
     },
     {
      "title": "It’s Official. I’m a Widget Guy Now",
@@ -1853,17 +1869,9 @@ window.INDUSTRY_DATA = {
      "title": "Asahi Linux Progress Linux 7.4",
      "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
      "pubDate": "Sun, 27 Dec 2026 10:13:54 +0000",
-     "summary": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 10 # Comments: 0",
+     "summary": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 48 # Comments: 2",
      "source": "Hacker News",
      "zh": "Asahi Linux Progress Linux 7.4"
-    },
-    {
-     "title": "顶流直播网红，集体退潮",
-     "link": "https://www.huxiu.com/article/4917412.html?f=rss",
-     "pubDate": "Sun, 27 Dec 2026 18:13:50 +0800",
-     "summary": "本文来自微信公众号： 格隆 ，作者：独行侠 数据支持|勾股大数据（www.gogudata.com） 10月16日，停播两年后的小杨哥在“小杨臻选”直播间短暂露了面。 前后大概四五分钟，没挂商品链接，也没带货。 评论区有人问“他们是AI吗”，直播间累计观看不到2000人，最高同时在线只有几百人。 说起来，把时间拨回两年多前，画面完全不是这样。 2024年9月，他停播前的最后一场直播，单场GMV是1.5亿元，开播后在线人数一度超过百万。 一个亿级粉丝的账号，一个人站在镜头前，一场直播就是一个品牌全年最重要的销售节点。 然而两年后，观看人数连当年千分之一都不到。 这当然不只是小杨哥一个人的故事。 ",
-     "source": "虎嗅",
-     "zh": "顶流直播网红，集体退潮"
     },
     {
      "title": "韩国 Naver Cloud 公共机构云服务遭黑客攻击，200 余家客户信息泄露",
@@ -1901,17 +1909,9 @@ window.INDUSTRY_DATA = {
      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
      "link": "https://www.nippon.com/en/articles/-/58275",
      "pubDate": "Sun, 27 Dec 2026 09:16:39 +0000",
-     "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 85 # Comments: 37",
+     "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 110 # Comments: 57",
      "source": "Hacker News",
      "zh": "日本年度词汇是“gyurareru”，意思是“因为人工智能而失去工作”"
-    },
-    {
-     "title": "Ask HN: Writing a Book",
-     "link": "https://news.ycombinator.com/item?id=51071910",
-     "pubDate": "Sun, 27 Dec 2026 09:00:01 +0000",
-     "summary": "I'm writing a sci-fi/fantasy book series, I'm 117 pages in. Where would one post it to get feedback? Comments URL: https://news.ycombinator.com/item?id=51071910 Points: 14 # Comments: 14",
-     "source": "Hacker News",
-     "zh": "询问 HN：写一本书"
     }
    ]
   },
@@ -2170,12 +2170,60 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "裕湘食品连续24年服务“万人同吃福寿面”活动",
-     "link": "https://finance.eastmoney.com/news/11219,202612273965251096.html",
-     "pubDate": "Sun, 27 Dec 2026 18:54:00 +0800",
-     "summary": "本报讯 （记者肖伟）12月27日， 金健米业 股份有限公司（以下简称“ 金健米业 ”）通过公司官方微信公众号发布消息，子公司湖南裕湘食品有限公司（以下简称“裕湘食品”）连续24年为“万人同吃福寿面”活动供应福寿面。 活动期间，裕湘食品在湖南韶山精心布点。韶山游客换乘中心供应点在12月25日22点开放，承接深夜抵达游客，游客可免费乘坐 环保 车往返；棚内席位整齐，就餐区、煮面区、排队通道分区清楚，安保人员和志愿者引导分流。 集中供应、大锅烹煮，对面条的耐煮性、口感稳定性都是考验。为此，裕湘食品在原料遴选、生产工艺和面条规格上反复打磨、调试验证，形成适配现场烹煮的标准化参数。 2023年，裕湘食品",
+     "title": "冀中能源：公司、股东峰峰集团及相关当事人收到行政处罚事先告知书",
+     "link": "https://finance.eastmoney.com/news/11215,202612273965252721.html",
+     "pubDate": "Sun, 27 Dec 2026 19:10:31 +0800",
+     "summary": "上证智讯 12月27日晚间， 冀中能源 发布公告称，公司、股东 冀中能源 峰峰集团有限公司（以下简称“峰峰集团”）及相关当事人于2026年12月27日收到中国证监会河北监管局下发的《行政处罚事先告知书》（冀证监处罚字〔2026〕5号）；此前公司及峰峰集团于2026年12月12日收到《立案告知书》。 经查明，2024年12月公司与峰峰集团签署无商业实质的 煤炭 买卖合同，2025年1月2日至8日，公司向峰峰集团支付 煤炭 预付款约16.13亿元，峰峰集团收到预付款后未实际交付 煤炭 ，形成关联方非经营性资金占用，占公司最近一期经审计净资产的7.7%，分别占公司2025年半年度报告、2025年年度",
      "source": "东方财富股票",
-     "zh": "裕湘食品连续24年服务“万人同吃福寿面”活动"
+     "zh": "冀中能源：公司、股东峰峰集团及相关当事人收到行政处罚事先告知书"
+    },
+    {
+     "title": "ST龙元：部分董事、高管及核心骨干拟以1035万至2000万元增持公司股份",
+     "link": "https://finance.eastmoney.com/news/11215,202612273965252557.html",
+     "pubDate": "Sun, 27 Dec 2026 19:10:20 +0800",
+     "summary": "上证报中国证券网讯（记者骆民）ST龙元公告，公司部分董事、高级管理人员及核心骨干计划自公告日起6个月内，通过上海证券交易所交易系统以集中竞价交易方式使用自有资金增持公司股份，增持金额合计不低于1035万元且不超过2000万元。 （文章来源：上海证券报·中国证券网）",
+     "source": "东方财富股票",
+     "zh": "ST龙元：部分董事、高管及核心骨干拟以1035万至2000万元增持公司股份"
+    },
+    {
+     "title": "兴发集团：股东浙江金帆达拟以2亿至3.5亿元增持公司股份",
+     "link": "https://finance.eastmoney.com/news/11215,202612273965252425.html",
+     "pubDate": "Sun, 27 Dec 2026 19:10:14 +0800",
+     "summary": "上证报中国证券网讯（记者骆民） 兴发集团 公告，公司持股5%以上股东浙江金帆达生化股份有限公司（以下简称“浙江金帆达”）拟自公告日起6个月内，通过上海证券交易所系统以集中竞价交易方式，使用 银行 专项贷款及自有资金增持公司A股股份，增持金额不低于2亿元，不超过3.5亿元。本次 增持计划 不设增持价格区间，浙江金帆达将根据公司股票价格波动情况及资本市场整体走势择机实施。 （文章来源：上海证券报·中国证券网）",
+     "source": "东方财富股票",
+     "zh": "兴发集团：股东浙江金帆达拟以2亿至3.5亿元增持公司股份"
+    },
+    {
+     "title": "平高电气：中标国家电网项目 金额合计约9.84亿元",
+     "link": "https://finance.eastmoney.com/news/11215,202612273965252616.html",
+     "pubDate": "Sun, 27 Dec 2026 19:10:04 +0800",
+     "summary": "上证报中国证券网讯（记者骆民）平高电气公告，日前，国家电网有限公司电子商务平台发布了“国家电网有限公司2026年输变电项目第六次变电设备（含电缆）公开招标采购中标公告”“国家电网有限公司2026年输变电项目第六次变电设备直接采购（单一来源）成交公告”“国家电网有限公司2026年输变电项目第二次变电设备框架协议（协议库存）公开招标采购中标公告”，公司及子公司河南平芝高压开关有限公司、天津平高智能电气有限公司、上海平高天灵开关有限公司、河南平高通用电气有限公司、平高集团威海高压电器有限公司以及合营公司平高东芝（廊坊）避雷器有限公司为相关项目中标单位，中标金额合计约为9.84亿元，占2025年营业收",
+     "source": "东方财富股票",
+     "zh": "平高电气：中标国家电网项目 金额合计约9.84亿元"
+    },
+    {
+     "title": "重庆钢铁：拟斥资5亿至10亿元回购A股股份",
+     "link": "https://finance.eastmoney.com/news/11215,202612273965252379.html",
+     "pubDate": "Sun, 27 Dec 2026 19:09:59 +0800",
+     "summary": "上证报中国证券网讯（记者骆民）重庆钢铁公告，公司拟使用自有资金和自筹资金，以集中竞价交易方式回购公司部分A股股份，回购股份金额不低于5亿元，不超过10亿元，回购价格不高于1.55元/股。 本次回购股份用途分为两部分：为维护公司价值及股东权益，回购的股份在履行法定程序后注销，回购金额不低于2.5亿元，不超过5亿元，回购实施期限为董事会审议通过回购方案之日起3个月内；减少注册资本，回购金额不低于2.5亿元，不超过5亿元，回购实施期限为股东会审议通过回购方案之日起12个月内。 （文章来源：上海证券报·中国证券网）",
+     "source": "东方财富股票",
+     "zh": "重庆钢铁：拟斥资5亿至10亿元回购A股股份"
+    },
+    {
+     "title": "沪市主板超过60家公司近一周密集释放利好 提质增效2.0方案成为“重头戏”",
+     "link": "https://finance.eastmoney.com/news/11215,202612273965252222.html",
+     "pubDate": "Sun, 27 Dec 2026 19:09:42 +0800",
+     "summary": "上证报中国证券网讯（记者何昕怡）数据显示，12月21日至12月25日，沪市主板超过60家上市公司提交利好公告，涵盖新增回购增持计划、回购增持实施进展、经营信息及“提质增效重回报”2.0行动方案等。 据不完全统计，上述时间段新增回购或增持计划拟投入上限 超过36亿元 ，同时兆易创新、东阳光、盛屯矿业等多家公司的股东增持或公司回购积极推进，对应披露的已实施金额 超过30亿元 。亦有 近30家公司 提交2027年提质增效2.0方案，成为利好公告“重头戏”。 新增回购增持计划上限超36亿元 12月21日至12月25日，在新增回购方面，衢州发展控股股东衢州智宝提议回购2亿元至4亿元；山东钢铁、永泰能源计",
+     "source": "东方财富股票",
+     "zh": "沪市主板超过60家公司近一周密集释放利好 提质增效2.0方案成为“重头戏”"
+    },
+    {
+     "title": "IPO年终观察室｜问询、过会阶段卡壳 越疆科技等超50家公司还在闯关",
+     "link": "https://stock.eastmoney.com/news/11134,202612273965250939.html",
+     "pubDate": "Sun, 27 Dec 2026 18:55:47 +0800",
+     "summary": "2026年以来，A股新股上市节奏加快，超140只新股鸣锣上市，宇树科技、羲禾科技、 盛合晶微 等公司自IPO获受理到上市历时不足200天。但热闹之外，也有部分企业IPO“掉队”，在问询、过会阶段停滞已久。 经梳理，排队上市企业中，麦田能源、德耐尔、恒润达生、孕婴世界等46宗IPO早在2026年以前便进入问询阶段，至今未等到上会机会；越疆科技、雅图高新、广泰真空等5家公司IPO虽已于今年8月前上会获得通过，却迟迟未提交注册，进度落后于同期过会的其他企业。北京商报记者注意到，上述 51家IPO公司 中，半数公司系2025年6月扎堆申报。 多家公司卡在“问询关” 沪深北交易所的IPO排队公司中，冈智",
+     "source": "东方财富资讯",
+     "zh": "IPO年终观察室｜问询、过会阶段卡壳 越疆科技等超50家公司还在闯关"
     },
     {
      "title": "三环汽车：面向“十五五”，力争营收突破100亿元",
@@ -2184,46 +2232,6 @@ window.INDUSTRY_DATA = {
      "summary": "面向“十五五”，力争营业收入突破100亿元，跻身全国商用车第二梯队前列、新能源商用车第一梯队，并将以更加开放的姿态与全球伙伴共建产业生态、共享发展成果。",
      "source": "经济观察网",
      "zh": "三环汽车：面向“十五五”，力争营收突破100亿元"
-    },
-    {
-     "title": "冀中能源收到《行政处罚事先告知书》，涉嫌2025年年报存在重大遗漏",
-     "link": "https://finance.eastmoney.com/news/11215,202612273965250770.html",
-     "pubDate": "Sun, 27 Dec 2026 18:46:00 +0800",
-     "summary": "【导读】冀中能源收到《行政处罚事先告知书》，涉嫌2025年年报存在重大遗漏 中国基金报记者邱德坤 12月27日晚间，冀中能源发布公告称，公司涉嫌未按规定及时披露关联方非经营性资金占用事项，导致 2025年半年报及年报存在重大遗漏 。 截至12月25日收盘，冀中能源股价报3.65元/股，跌幅达1.08%，总市值为141.90亿元。 涉嫌关联方非经营性资金占用 12月27日，冀中能源、冀中能源峰峰集团有限公司（以下简称峰峰集团）及相关当事人收到河北证监局下发的《行政处罚事先告知书》。 《行政处罚事先告知书》显示，经查明，2024年12月，冀中能源与峰峰集团签署无商业实质的煤炭买卖合同。 2025年",
-     "source": "东方财富股票",
-     "zh": "冀中能源收到《行政处罚事先告知书》，涉嫌2025年年报存在重大遗漏"
-    },
-    {
-     "title": "深圳控股：拟2.43亿元认购深市上市生物医药企业1520万股",
-     "link": "https://finance.eastmoney.com/news/11362,202612273965250116.html",
-     "pubDate": "Sun, 27 Dec 2026 18:41:40 +0800",
-     "summary": "深圳控股有限公司在港交所发布公告称，于2026年12月25日，公司附属公司（「认购方」）与一间于中华人民共和国注册成立且其A股于深圳证券交易所上市的公司（「目标公司」）订立认购协议（「认购协议」）。根据认购协议，认购方同意按每股人民币16.01元认购，而目标公司同意通过向特定对象发行的方式配发及发行15,200,000股A股，总代价为人民币243,352,000元（「建议认购事项」）。建议认购事项须待深圳证券交易所等相关监管机构确认后方可完成。代价将由本公司的自有资金拨付。建议认购事项完成后，本公司预期将持有目标公司经扩大已发行股本约5.58%。建议认购事项属本公司于生物医药产业的一项战略性投",
-     "source": "东方财富股票",
-     "zh": "深圳控股：拟2.43亿元认购深市上市生物医药企业1520万股"
-    },
-    {
-     "title": "IPO年终观察室｜问询、过会阶段卡壳，越疆科技等超50家公司还在闯关",
-     "link": "https://finance.eastmoney.com/news/11134,202612273965250939.html",
-     "pubDate": "Sun, 27 Dec 2026 18:40:47 +0800",
-     "summary": "2026年以来，A股新股上市节奏加快，超140只新股鸣锣上市，宇树科技、羲禾科技、 盛合晶微 等公司自IPO获受理到上市历时不足200天。但热闹之外，也有部分企业IPO“掉队”，在问询、过会阶段停滞已久。 经梳理，排队上市企业中，麦田能源、德耐尔、恒润达生、孕婴世界等46宗IPO早在2026年以前便进入问询阶段，至今未等到上会机会；越疆科技、雅图高新、广泰真空等5家公司IPO虽已于今年8月前上会获得通过，却迟迟未提交注册，进度落后于同期过会的其他企业。北京商报记者注意到，上述 51家IPO公司 中，半数公司系2025年6月扎堆申报。 多家公司卡在“问询关” 沪深北交易所的IPO排队公司中，冈智",
-     "source": "东方财富股票",
-     "zh": "IPO年终观察室｜问询、过会阶段卡壳，越疆科技等超50家公司还在闯关"
-    },
-    {
-     "title": "迪安诊断证券简称拟变更为迪安健康",
-     "link": "https://finance.eastmoney.com/news/11215,202612273965251483.html",
-     "pubDate": "Sun, 27 Dec 2026 18:40:32 +0800",
-     "summary": "北京商报讯 （记者董亮实习记者胡庆姝）12月27日晚间，迪安诊断（300244）披露公告称，根据公司经营和业务发展需要，公司拟变更公司中文名称为“迪安健康科技集团股份有限公司”，变更中文证券简称为“迪安健康”，同时经营范围新增互联网数据服务、大数据服务、网络技术服务等经营项目，公司英文名称及英文简称相应变更，证券代码保持不变。此外，迪安诊断拟对《公司章程》进行修订，拟增设副董事长一职。 迪安诊断在公告中表示，本次公司名称及证券简称变更，是基于主营业务延伸发展与战略升级作出的安排。 （文章来源：北京商报）",
-     "source": "东方财富股票",
-     "zh": "迪安诊断证券简称拟变更为迪安健康"
-    },
-    {
-     "title": "一周内超60家沪市主板公司释放利好 “提质增效重回报”2.0成重头戏",
-     "link": "https://finance.eastmoney.com/news/11215,202612273965250233.html",
-     "pubDate": "Sun, 27 Dec 2026 18:36:52 +0800",
-     "summary": "财联社12月27日讯 （记者王彦琳） 数据显示，本周以来（12月21日至25日），沪市主板超60家上市公司发布利好公告，涵盖新增回购增持计划、回购增持实施进展、经营信息及“提质增效重回报”2.0行动方案等。 据不完全统计，一周内沪市主板公司新增回购增持计划拟投入上限 超36亿元 。同时，多家公司回购或股东增持持续推进，对应已披露实施金额 超30亿元 。此外，本周 近30家 沪市主板公司发布2027年“提质增效重回报”2.0行动方案，成为利好公告一大亮点。 沪市主板新增回购增持计划上限超36亿元 临近年底，沪市主板公司回购增持热潮延续。据统计，本周沪市主板公司新增回购计划对应上限金额 超20亿元",
-     "source": "东方财富股票",
-     "zh": "一周内超60家沪市主板公司释放利好 “提质增效重回报”2.0成重头戏"
     },
     {
      "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
@@ -2322,14 +2330,6 @@ window.INDUSTRY_DATA = {
      "zh": "去年领涨全球大类资产的白银，今年要垫底了？"
     },
     {
-     "title": "有报道称三星电子发生数据泄露 员工个人信息外泄",
-     "link": "https://stock.eastmoney.com/news/1416,202612273965226181.html",
-     "pubDate": "Sun, 27 Dec 2026 16:11:17 +0800",
-     "summary": "韩国《韩民族日报》周日报道称，三星 电子 发生数据泄露事件，超过1,600条包含个人信息的记录遭到泄露，其中包括员工的电话号码。 该报援引了韩国国会议员金炯渊办公室获得的文件。该报援引事故报告称，一名黑客从三星 电子 半导体 部门一家承包商的源代码存储库中窃取了数字证书，并利用该证书访问三星 电子 的内部文件共享平台，下载了文件。 三星电子已限制外部访问，并收紧私钥生成和存储方面的规定，正在等待韩国互联网振兴院的调查结果。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "有报道称三星电子发生数据泄露 员工个人信息外泄"
-    },
-    {
      "title": "2027年全球市场最密集的考验，就在3月中旬至4月底",
      "link": "https://wallstreetcn.com/articles/3788991",
      "pubDate": "Sun, 27 Dec 2026 15:45:03 +0800",
@@ -2407,7 +2407,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sun, 27 Dec 2026 05:00:11 GMT",
      "summary": "In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job. But he had walked into a criminal underworld",
      "source": "Financial Times",
-     "zh": "乌克兰价值 120 亿美元的呼叫中心诈骗行业内幕"
+     "zh": "乌克兰价值 120 亿美元的诈骗呼叫中心行业揭秘"
     }
    ]
   },
@@ -2458,12 +2458,12 @@ window.INDUSTRY_DATA = {
      "zh": "“腔棘鱼”是什么意思？"
     },
     {
-     "title": "5 things you need to know before buying a smart telescope",
-     "link": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
+     "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
+     "link": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
      "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
-     "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
+     "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
      "source": "Live Science",
-     "zh": "购买智能望远镜之前您需要了解的 5 件事"
+     "zh": "2026 年最佳太空照片——从阿耳忒弥斯二号到银河系发光的心脏"
     },
     {
      "title": "Pancreatic cancer research leapt forward in 2026",
@@ -2639,7 +2639,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 21 Dec 2026 16:25:56 +0000",
      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
      "source": "Quanta Magazine",
-     "zh": "旗舰假设的反驳让计算机科学家感到震惊"
+     "zh": "旗舰假说的反驳让计算机科学家感到震惊"
     },
     {
      "title": "Following health tips can take up to 22 hours daily. Who has that?",

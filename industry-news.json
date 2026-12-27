@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/27 22:09:46",
+ "generated_at": "2026/12/27 22:29:47",
  "recent_days": 7,
  "industries": [
   {
@@ -609,6 +609,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive",
+     "link": "https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive/",
+     "pubDate": "Sun, 27 Dec 2026 14:19:55 +0000",
+     "summary": "With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on non-electrified lines, Siemens’ new Vectron X Dual Mode locomotives are a huge efficiency win, allowing operators move cargo from electrified mainlines on to industr",
+     "source": "Electrek",
+     "zh": "可以是电动的，必须是柴油的：西门子的大型混合动力机车"
+    },
+    {
      "title": "VinFast Will Give You A Free E-Bike If You Buy A VF8 (You Still Shouldn't)",
      "link": "https://insideevs.com/news/819962/vinfast-vf8-free-ebike-deal/",
      "pubDate": "Sun, 27 Dec 2026 13:00:00 +0000",
@@ -711,14 +719,6 @@
      "summary": "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside. more…",
      "source": "Electrek",
      "zh": "现代汽车的新款 IONIQ P EV 配备大屏幕和高科技驾驶室 [视频]"
-    },
-    {
-     "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
-     "link": "https://electrek.co/2026/12/24/toyotas-egg-shaped-minivan-could-return-as-an-ev/",
-     "pubDate": "Thu, 24 Dec 2026 16:06:01 +0000",
-     "summary": "Toyota’s quirky, egg-shaped minivan could be getting a second life, and this time, it might be going electric. more…",
-     "source": "Electrek",
-     "zh": "丰田的蛋形小型货车可能会卷土重来，这次是电动汽车"
     },
     {
      "title": "The Rivian R2PD Is The First R2 Police Car",
@@ -1447,14 +1447,6 @@
      "summary": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. The launch was delayed to no earlier than early January.",
      "source": "Spaceflight Now",
      "zh": "阿丽亚娜航天公司 Metop-SGB1 的发射推迟到一月"
-    },
-    {
-     "title": "SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16",
-     "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
-     "pubDate": "Sun, 20 Dec 2026 14:24:25 +0000",
-     "summary": "The mission follows a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch on Dec. 21 occurred at 3:13 p.m. CST (4:13 p.m. EST / 2113 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX 在 Starship Flight 16 上捕获第一个版本 3 超重型助推器"
     }
    ]
   },
@@ -1673,20 +1665,60 @@
    "total": 18,
    "items": [
     {
+     "title": "开发者将可启动 Linux 与《毁灭战士》塞进 4.1MB PNG 图片，改后缀为 .html 即可浏览器运行",
+     "link": "https://www.ithome.com/1/048/257.htm",
+     "pubDate": "Sun, 27 Dec 2026 14:20:28 GMT",
+     "summary": "IT之家 12 月 27 日消息，据外媒 Tom's Hardware 报道，一名开发者推出了名为 Dope OS 的项目，将可启动的轻量级 Linux 系统以及经典游戏《毁灭战士》（Doom）打包进了一张普通的图片文件中：平时打开只是一张图片，但只要把扩展名改为 .html 并用浏览器打开，就能直接启动 Linux。 该项目目前提供两个版本，分别是 4.1MB 的 PNG 文件和 6.4MB 的动态 GIF 文件，同时还附带一个单独加载《毁灭战士》的 2.9MB 页面。 从原理上看，它相当于把一台无需安装的虚拟机装进了浏览器标签页中，与基于现有模拟器 TinyEMU 改造的 LinuxPDF",
+     "source": "IT之家",
+     "zh": "开发者将可启动 Linux 与《毁灭战士》塞进 4.1MB PNG 图片，改后缀为 .html 即可浏览器运行"
+    },
+    {
+     "title": "影驰 GeForce RTX 3070 Ti FIRE 显卡在售，3599 元",
+     "link": "https://www.ithome.com/1/048/256.htm",
+     "pubDate": "Sun, 27 Dec 2026 14:20:11 GMT",
+     "summary": "IT之家 12 月 27 日消息，影驰 (GALAX) 现已在电商平台上架 GeForce RTX 3070 Ti FIRE 显卡，到手价 3,599 元。 IT之家注意到，这也是 GeForce RTX 30 系列显卡中的第二款 FIRE 家族产品（首款是同样属于复产的 GeForce RTX 3060 FIRE Lite）。 该显卡 GPU 加速频率遵循 1770MHz 标准设定， TGP 为 320W ，需求 2 组 PCIe 8-Pin 供电，提供 3 个 DisplayPort 1.4a、1 个 HDMI 2.1。 其基于 12 层 PCB，搭载 10+4+3 相供电，配备 3 颗 ",
+     "source": "IT之家",
+     "zh": "影驰 GeForce RTX 3070 Ti FIRE 显卡在售，3599 元"
+    },
+    {
+     "title": "美团下场开健身房，可能是行业近年少有的利好",
+     "link": "https://www.huxiu.com/article/4917447.html?f=rss",
+     "pubDate": "Sun, 27 Dec 2026 22:19:15 +0800",
+     "summary": "本文来自微信公众号： 懒熊体育 ，作者：刘易斯，原文标题：《美团下场开健身房，可能是行业近年少有的利好｜有点意思》 这两天，健身行业出了个大新闻，美团亲自下场开健身房了。 美团旗下的自助健身品牌叫香蕉熊，主打200平方米左右的社区健身房，24小时营业，无人值守，单店投资预算在30万元左右，目前已经开始面向全国招募合伙人。 有人说，资本终于把魔爪伸向了健身行业。有人说，本来健身房的生意就不好做，现在连掌握着流量分配权的平台、目前国内健身房最重要的线上获客渠道之一的美团和点评都亲自下场了，以后还怎么做？还有人劝那些准备投资健身房的人，赶紧收手，千万别再开店了。 我看了一圈大家的讨论，发现我的观点跟",
+     "source": "虎嗅",
+     "zh": "美团下场开健身房，可能是行业近年少有的利好"
+    },
+    {
+     "title": "在最烂的盐湖里，中国练出了西方巨头押宝的提锂绝活",
+     "link": "https://www.huxiu.com/article/4917443.html?f=rss",
+     "pubDate": "Sun, 27 Dec 2026 22:11:30 +0800",
+     "summary": "本文来自微信公众号： 酷玩实验室 ，作者：酷玩实验室 锂，号称“白色黄金”。 虽然我们大部分人没见过它本尊，但谁都知道，它藏在手机里，藏在充电宝里，藏在满大街跑的新能源车里。 前些年锂价高的时候，一辆电动车光里面的锂就值2万。 2022年底，电池级碳酸锂一度卖到近60万一吨，车企老板们直呼受不了，天天在媒体上抱怨给电池厂打工。 电池厂老板也很委屈，谁不是在打工？我还在给矿老板打工呢。 结果风水轮流转，不到三年，锂价一路跌破了6万一吨，白色黄金直接打了一折。 今年好不容易又支棱起来，5月份冲回了20万，结果半年不到，又跌回了9万。 这么个上蹿下跳的行情，让矿主们也开始急了。 怎么样才能尽量压低锂",
+     "source": "虎嗅",
+     "zh": "在最烂的盐湖里，中国练出了西方巨头押宝的提锂绝活"
+    },
+    {
+     "title": "国内首台：海目星 Micro LED 晶圆无接触 EL 巨量检测设备发布，约 11 分钟全检单片 4 英寸晶圆",
+     "link": "https://www.ithome.com/1/048/255.htm",
+     "pubDate": "Sun, 27 Dec 2026 14:08:37 GMT",
+     "summary": "IT之家 12 月 27 日消息，海目星于 12 月 25 日宣布，Micro LED 晶圆无接触 EL 巨量检测设备正式发布，系国内首台。 据介绍，目前 Micro LED 晶圆来料（Micro LED 芯片）的良率普遍低于 99.9%。以单片 6 英寸晶圆可产出 600 万颗芯片计，仅来料环节就带来约 6000 颗缺陷芯片。 而一块 8K 全彩屏约需十余片 6 英寸晶圆，即便巨量转移良率达到 100%，这块屏上仍会残留数万颗（每片约 6000 颗，十余片累计）量级的缺陷芯片。 任一缺陷芯片流入转移工序，都会直接变成屏幕坏点，导致高昂的修复或报废成本。 因此在转移前完成坏点识别与筛除，成为控",
+     "source": "IT之家",
+     "zh": "国内首台：海目星 Micro LED 晶圆无接触 EL 巨量检测设备发布，约 11 分钟全检单片 4 英寸晶圆"
+    },
+    {
+     "title": "百度昆仑芯联合多家太空算力公司探索抗辐射改造，预计 2027 年下半年启动联合验证",
+     "link": "https://www.ithome.com/1/048/254.htm",
+     "pubDate": "Sun, 27 Dec 2026 14:07:02 GMT",
+     "summary": "IT之家 12 月 27 日消息，据每日经济新闻今日报道，12 月 26 日，在 2026 首届未来太空产业大会上，百度智能云太空智能业务负责人张健男透露，百度方面正基于昆仑芯， 与多家太空算力创业公司联合开展芯片抗辐射改造等探索 ，预计 2027 年下半年与几家太空算力公司启动联合验证。 据现场信息，百度智能云以全栈 AI 参与商业航天全产业链，业务聚焦太空算力场景。张健男表示，目前相关改造进展“比较快”。 IT之家注意到，本次大会在北京中关村展示中心举行，围绕天地一体化通信网络、太空计算、在轨服务、太空制造等商业航天赛道展开交流。 截至发稿，昆仑芯方面尚未公布本次抗辐射改造涉及的具体芯片型",
+     "source": "IT之家",
+     "zh": "百度昆仑芯联合多家太空算力公司探索抗辐射改造，预计 2027 年下半年启动联合验证"
+    },
+    {
      "title": "九号 M5 100 Mk2 电摩发布：极速 75km/h、7 英寸 TFT 彩屏",
      "link": "https://www.ithome.com/1/048/253.htm",
      "pubDate": "Sun, 27 Dec 2026 14:00:28 GMT",
      "summary": "IT之家 12 月 27 日消息，九号 M5 100 Mk2 电摩今晚发布，围绕动力、底盘、智能及配置进行全面升级。 新车采用全新铜扁线电机工艺，额定功率提升至 4kW， 最高车速达到 75km/h 。制动升级，前 240mm 制动盘 + 对置四活塞辐射卡钳，后 220mm 制动盘 + 对置双活塞辐射卡钳，并标配前后双通道阀式 ABS。 智能方面，仪表升级为 7 英寸 TFT 全彩大屏 ，搭载 RideyFUN™PRO 智驾系统，并下放双向转把、内置胎压监测及蓝牙音响等配置，进一步提升城际巡航的动力、安全与智能体验。 新车搭载 NimbleEEA™ 架构，支持整车稳定性、导航定位、亏电状态充电",
      "source": "IT之家",
      "zh": "九号 M5 100 Mk2 电摩发布：极速 75km/h、7 英寸 TFT 彩屏"
-    },
-    {
-     "title": "Agents write code faster than your pipeline can check it",
-     "link": "https://www.hackersandwizards.dev/blog/2026/verification-levels/",
-     "pubDate": "Sun, 27 Dec 2026 13:48:35 +0000",
-     "summary": "Article URL: https://www.hackersandwizards.dev/blog/2026/verification-levels/ Comments URL: https://news.ycombinator.com/item?id=51073769 Points: 5 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "代理编写代码的速度比管道检查代码的速度快"
     },
     {
      "title": "职场“好学生思维”的困境",
@@ -1721,14 +1753,6 @@
      "zh": "AI基模，进军具身智能"
     },
     {
-     "title": "税务部门回应“个人所得税”App 更名“个人税费”：办税功能、办理流程等均不变",
-     "link": "https://www.ithome.com/1/048/251.htm",
-     "pubDate": "Sun, 27 Dec 2026 13:34:43 GMT",
-     "summary": "IT之家 12 月 27 日消息，12 月 26 日，“个人所得税”App 更新 2.3.8 版，更名为“个人税费”，引发关注。 12 月 27 日，税务部门发布 12366 热点问答称， 本次仅修改视觉图标 ，办税功能、办理流程、登录方式均不变，全部历史办税缴费记录、申报和提交资料完整保留，不影响正常使用。 IT之家附官方问答如下： 问：“个人税费”是什么新的 App 吗？ 答：不是的，“个人税费”指的是目前大家常用的“个人所得税”App，本次只做了名字和标识的更新。 问：为什么把 12366 做成图标？启用新标识，12366 热线号码是否会改动？ 答：12366 是税费服务核心品牌，纳入图",
-     "source": "IT之家",
-     "zh": "税务部门回应“个人所得税”App 更名“个人税费”：办税功能、办理流程等均不变"
-    },
-    {
      "title": "词元一天超1200万亿，你挑模型还得算缓存这笔账",
      "link": "https://www.huxiu.com/article/4917434.html?f=rss",
      "pubDate": "Sun, 27 Dec 2026 21:30:38 +0800",
@@ -1737,44 +1761,12 @@
      "zh": "词元一天超1200万亿，你挑模型还得算缓存这笔账"
     },
     {
-     "title": "6位2026诺奖得主圆桌对谈：担忧英伟达式集权，警惕人工智能削弱思考乐趣",
-     "link": "https://www.huxiu.com/article/4917431.html?f=rss",
-     "pubDate": "Sun, 27 Dec 2026 21:30:00 +0800",
-     "summary": "本文来自微信公众号： AGI 2050 ，作者：AGI 2050，原文标题：《6 位 2026 诺奖得主圆桌对谈：担忧英伟达式集权，警惕人工智能削弱思考乐趣》 诺贝尔奖创立125周年之际，诺贝尔奖外展机构、瑞典电视台与英国广播公司联合推出年度圆桌节目《2026诺贝尔奖得主圆桌》。在斯德哥尔摩皇宫图书馆，6位分别来自经济学、物理学、生理学或医学、化学领域的新科诺贝尔奖得主齐聚一堂，围绕前沿科研与现实议题展开深度对话。 这场对谈不仅呈现了南极“冰立方”中微子天文台、大脑“光控开关”光遗传学、分子“同手性”化学反应以及现代央行危机调控等硬核突破，还直面当下全球科技与商业界最受关注的争议：英伟达与黄仁",
-     "source": "虎嗅",
-     "zh": "6位2026诺奖得主圆桌对谈：担忧英伟达式集权，警惕人工智能削弱思考乐趣"
-    },
-    {
-     "title": "《最终幻想 10》PS2 原版迎来非官方原生 PC 移植：支持插帧 60 FPS 与高清纹理",
-     "link": "https://www.ithome.com/1/048/250.htm",
-     "pubDate": "Sun, 27 Dec 2026 13:21:40 GMT",
-     "summary": "IT之家 12 月 27 日消息，开发者 Squall1904 推出了经典角色扮演游戏《最终幻想 10》（Final Fantasy X）的非官方原生 PC 移植项目 Final Fantasy X Recomp （仓库名 ffx-recomp）。 该项目并非通过模拟器运行，而是将原版 PS2 游戏代码静态重编译为原生 x86-64 程序并直接调用 PC 显卡渲染，旨在保留接近 1:1 的原版体验。 据外媒 VGTimes 报道，项目首个版本 1.0.0 于 12 月 14 日发布，随后几乎保持日更节奏，最新 1.0.13 版本于海外时间 12 月 26 日推出。 画面与性能方面，1.0.13",
-     "source": "IT之家",
-     "zh": "《最终幻想 10》PS2 原版迎来非官方原生 PC 移植：支持插帧 60 FPS 与高清纹理"
-    },
-    {
-     "title": "飞利浦推出 21.5 英寸 1080P 120Hz 显示器 22E3N1100L，预售 449 元",
-     "link": "https://www.ithome.com/1/048/248.htm",
-     "pubDate": "Sun, 27 Dec 2026 13:09:16 GMT",
-     "summary": "IT之家 12 月 27 日消息，飞利浦推出型号为 22E3N1100L 的 21.5 英寸显示器，现已开启预售， 预售价 449 元 。 这款显示器搭载 21.5 英寸 VA 面板，分辨率为 1920×1080，拥有 120Hz 高刷新率，GTG 响应时间 4ms，静态对比度 4000:1，亮度 250nits，色域覆盖 99.8% sRGB、84.1% DCI-P3、86.2% Adobe RGB。 这款显示器采用简约黑色窄边框 + 小底座造型，背部配备五向摇杆按键与竖插式接口，包含一个 VGA 与 HDMI 1.4 接口；支持 100×100mm VESA 壁挂；提供低蓝光模式、DC 不",
-     "source": "IT之家",
-     "zh": "飞利浦推出 21.5 英寸 1080P 120Hz 显示器 22E3N1100L，预售 449 元"
-    },
-    {
      "title": "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击",
      "link": "https://www.solidot.org/story?sid=86270",
      "pubDate": "Sun, 27 Dec 2026 21:06:12 +0800",
      "summary": "SHA-512 属于 SHA-2 哈希算法家族，标准方法是是进行 80 轮迭代。清华大学的两位研究人员发表论文，评估了减少迭代轮次的情况下碰撞攻击的可行性。所谓碰撞攻击是指两个不同的信息产生了相同的哈希值。此前的碰撞攻击研究已达到 36 轮迭代，最新研究评估了 37、38 和 39 轮迭代的碰撞攻击。结果显示，37 和 38 轮迭代都能实现实际的碰撞攻击，而 39 轮还不可行，研究降低了其理论攻击复杂度。研究人员利用了消息差分结构、布尔可满足性特征搜索、提前终止筛选等技术降低了攻击复杂度。",
      "source": "Solidot",
      "zh": "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击"
-    },
-    {
-     "title": "全国铁路将实行 2027 年一季度列车运行图，T（特）K（快）高铁明日开跑",
-     "link": "https://www.ithome.com/1/048/241.htm",
-     "pubDate": "Sun, 27 Dec 2026 13:01:55 GMT",
-     "summary": "IT之家 12 月 27 日消息，据中国铁路官方，12 月 28 日零时起，全国铁路将实行 2027 年一季度列车运行图，同时实施第二批列车车次变更。 按照 2026 版《列车车次编排规定》确定新图车次编码，其中安排最高运行时速 300 公里的 T（读“特”）字头动车组列车 4271 列，最高运行时速 200 公里（含）至 250 公里（含）的 K（读“快”）字头动车组列车 2766 列。 在 2027 年一季度运行图中： 原最高运行时速 350 公里的复兴号动车组列车继续沿用 G 字头，最高运行时速 350 公里的 C 字头复兴号动车组列车变更为 G 字头； 原最高运行时速 300 公里的 ",
-     "source": "IT之家",
-     "zh": "全国铁路将实行 2027 年一季度列车运行图，T（特）K（快）高铁明日开跑"
     },
     {
      "title": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times)",
@@ -1793,26 +1785,18 @@
      "zh": "问 HN：您最喜欢深刻、优雅或美丽的解释是什么？"
     },
     {
-     "title": "Managers, here's why you should still hire human engineers",
+     "title": "Why you should still hire human engineers",
      "link": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
      "pubDate": "Sun, 27 Dec 2026 12:42:29 +0000",
-     "summary": "Article URL: https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/ Comments URL: https://news.ycombinator.com/item?id=51073219 Points: 28 # Comments: 20",
+     "summary": "Article URL: https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/ Comments URL: https://news.ycombinator.com/item?id=51073219 Points: 33 # Comments: 23",
      "source": "Hacker News",
-     "zh": "经理们，这就是为什么你仍然应该雇用人类工程师"
-    },
-    {
-     "title": "卷完云端，大模型公司开始抢机器人了？",
-     "link": "https://www.huxiu.com/article/4917433.html?f=rss",
-     "pubDate": "Sun, 27 Dec 2026 20:41:47 +0800",
-     "summary": "本文来自微信公众号： 机器最前线 ，作者：关注具身智能的 12月的DeepSeek，消息密度高得好像不太符合它一向沉稳的公司气质。 先是月初，多家媒体报道其正以约2500亿美元的估值冲刺IPO，计划明年2月前提交上市申请。到14日，V4.1-Flash完成了英伟达与昇腾950DT的联合训练迭代。不久前，又有公开报道称，DeepSeek计划推出付费功能，向个人用户收费。 收费、IPO、模型更新，是挺热闹的，但除了新闻消息外，DeepSeek在官网挂出的几个岗位，也比较耐人寻味。 岗位名称里有几个带“具身”的，这个词以往更多出现在机器人厂商的招聘启事里，如今却落在大模型公司的岗位列表上。 单看一家",
-     "source": "虎嗅",
-     "zh": "卷完云端，大模型公司开始抢机器人了？"
+     "zh": "为什么你仍然应该聘请人类工程师"
     },
     {
      "title": "\"Goodbye, World \" A funeral for coding",
      "link": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
      "pubDate": "Sun, 27 Dec 2026 12:36:53 +0000",
-     "summary": "Article URL: https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/ Comments URL: https://news.ycombinator.com/item?id=51073170 Points: 43 # Comments: 30",
+     "summary": "Article URL: https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/ Comments URL: https://news.ycombinator.com/item?id=51073170 Points: 68 # Comments: 52",
      "source": "Hacker News",
      "zh": "《再见，世界》编码的葬礼"
     },
@@ -1892,7 +1876,7 @@
      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
      "link": "https://eprint.iacr.org/2026/3595",
      "pubDate": "Sun, 27 Dec 2026 11:10:56 +0000",
-     "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 176 # Comments: 44",
+     "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 189 # Comments: 52",
      "source": "Hacker News",
      "zh": "SHA-512 的新碰撞攻击（37 步和 38 步实际碰撞）"
     },
@@ -1911,6 +1895,14 @@
      "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
      "source": "WIRED",
      "zh": "特朗普的联邦调查局一直过度使用专门传票。现在轮到国会了"
+    },
+    {
+     "title": "Vibe Printing Is the Future of Manufacturing",
+     "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+     "pubDate": "Sun, 27 Dec 2026 11:00:00 +0000",
+     "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+     "source": "WIRED",
+     "zh": "Vibe 打印是制造业的未来"
     }
    ]
   },
@@ -2169,10 +2161,18 @@
    "total": 13,
    "items": [
     {
+     "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+     "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+     "pubDate": "Sun, 27 Dec 2026 14:15:00 GMT",
+     "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+     "source": "MarketWatch",
+     "zh": "我为我的侄子在 529 计划中投入了 5,000 美元——然后他的母亲收养了一只价值 1,000 美元的狗。我要报复吗？"
+    },
+    {
      "title": "海南省严查海口市南北通物流园违规生产弄虚作假问题",
      "link": "https://finance.eastmoney.com/news/1350,202612273965279098.html",
      "pubDate": "Sun, 27 Dec 2026 22:00:11 +0800",
-     "summary": "总台新闻频道《每周质量报告》栏目曝光了海口市南北通 物流 园存在消防安全隐患：该 物流 园违规改变仓储用途，违规开展产生可燃粉尘的作业活动，存在重大粉尘爆炸风险；企业应对检查弄虚作假，提前关停规避督查，安全主体责任严重落空；监管发现查处机制存在短板。节目播出后，海南省省长刘小明带队赴现场督查，对隐患排查整改工作提出明确要求。海口市第一时间部署核查处置，组织秀英区应急、消防、交通等有关部门成立联合专班，针对报道涉及的问题，严格标准，严查细查，启动行刑衔接调查。 （文章来源：财联社）",
+     "summary": "总台新闻频道《每周质量报告》栏目曝光了海口市南北通 物流 园存在消防安全隐患：该 物流 园违规改变仓储用途，违规开展产生可燃粉尘的作业活动，存在重大粉尘爆炸风险；企业应对检查弄虚作假，提前关停规避督查，安全主体责任严重落空；监管发现查处机制存在短板。节目播出后，海南省省长刘小明带队赴现场督查，对隐患排查整改工作提出明确要求。海口市第一时间部署核查处置，组织秀英区应急、消防、交通等有关部门成立联合专班，针对报道涉及的问题，严格标准，严查细查，启动行刑衔接调查。 （文章来源：央视新闻）",
      "source": "东方财富股票",
      "zh": "海南省严查海口市南北通物流园违规生产弄虚作假问题"
     },
@@ -2191,6 +2191,38 @@
      "summary": "电力 巡检是保障电网安全稳定运行的重要一环。如今，在四川部分输变电线路，具身智能统一决策系统已正式应用，固定摄像头、 无人机 、机器狗三套系统在统一调度下，完成自主协同巡视，变电站智能巡视由预设任务执行向自主决策转变。 当固定摄像头捕捉到设备疑似异常，系统会自动生成巡检任务。 无人机 升空，机器狗出发，一场空地协同的智能巡检随即展开。 这只机器狗可不只是会走路。可见光摄像头，能看清设备外观、读取仪表数据；红外摄像头，可以精准测温、发现异常发热点； 激光雷达 负责认路避障，让它自主规划路线。 更重要的是，它还有一颗随身携带的“算力大脑”，能够在现场完成识别和判断，一旦发现异常，立即告警，数据同步",
      "source": "东方财富股票",
      "zh": "变电站来了“机器狗”！空地协同巡检有多智能？"
+    },
+    {
+     "title": "五常市象鲜科技有限公司成立",
+     "link": "http://www.eeo.com.cn/2026/1227/1142671.shtml",
+     "pubDate": "Sun, 27 Dec 2026 21:52:21 +0800",
+     "summary": "本报讯 （记者袁传玺）天眼查App显示，近日，五常市象鲜科技有限公司成立，注册资本1000万元，经营范围包括互联网销售、餐饮管理、食用农产品零售等，由小象超市关联公司北京象鲜科技有限公司全资持股。 （编辑 张文玲）",
+     "source": "经济观察网",
+     "zh": "五常市象鲜科技有限公司成立"
+    },
+    {
+     "title": "合肥蔚来新能源科技有限公司成立",
+     "link": "http://www.eeo.com.cn/2026/1227/1142670.shtml",
+     "pubDate": "Sun, 27 Dec 2026 21:52:19 +0800",
+     "summary": "本报讯 （记者袁传玺）天眼查App显示，近日，合肥蔚来新能源科技有限公司成立，注册资本1亿元，经营范围包括电池制造、电池销售、电池零配件生产等，由蔚来汽车科技（安徽）有限公司全资持股。 （编辑 张文玲）",
+     "source": "经济观察网",
+     "zh": "合肥蔚来新能源科技有限公司成立"
+    },
+    {
+     "title": "合肥领吉欣汽车销售服务有限公司成立",
+     "link": "http://www.eeo.com.cn/2026/1227/1142669.shtml",
+     "pubDate": "Sun, 27 Dec 2026 21:52:17 +0800",
+     "summary": "本报讯 （记者袁传玺）天眼查App显示，近日，合肥领吉欣汽车销售服务有限公司成立，注册资本1000万元，经营范围包括新能源汽车整车销售、汽车销售、汽车零配件批发等，由领克汽车销售有限公司全资持股。 （编辑 张文玲）",
+     "source": "经济观察网",
+     "zh": "合肥领吉欣汽车销售服务有限公司成立"
+    },
+    {
+     "title": "茂名粤鲜达网络科技有限公司成立",
+     "link": "http://www.eeo.com.cn/2026/1227/1142672.shtml",
+     "pubDate": "Sun, 27 Dec 2026 21:52:12 +0800",
+     "summary": "本报讯 （记者袁传玺）天眼查App显示，近日，茂名粤鲜达网络科技有限公司成立，注册资本1000万元，经营范围包括网络技术服务、豆及薯类销售、谷物销售等，由盒马（中国）有限公司全资持股。 （编辑 张文玲）",
+     "source": "经济观察网",
+     "zh": "茂名粤鲜达网络科技有限公司成立"
     },
     {
      "title": "入境游再升温！华住用“中国服务” 让海外游客读懂中国",
@@ -2257,6 +2289,14 @@
      "zh": "12月27日晚间央视新闻联播要闻集锦"
     },
     {
+     "title": "储值账户运营Ⅱ类新规出台 多用途预付卡回归小额便民本源",
+     "link": "http://www.eeo.com.cn/2026/1227/1142663.shtml",
+     "pubDate": "Sun, 27 Dec 2026 20:52:15 +0800",
+     "summary": "12月25日，中国人民银行发布《储值账户运营Ⅱ类（预付卡发行与受理）业务管理办法》（以下简称《办法》），自2027年6月1日起施行。《办法》共七章五十七条，对多用途预付卡发行、受理、充值、使用、赎回、监督管理和消费者权益保护等作出系统规定。 修订体现在四个方面 所谓储值账户运营Ⅱ类业务，是指非银行支付机构发行预付卡，自行签约和管理特约商户，在特约商户按约定受理预付卡后，为特约商户、预付卡持卡人...",
+     "source": "经济观察网",
+     "zh": "储值账户运营Ⅱ类新规出台 多用途预付卡回归小额便民本源"
+    },
+    {
      "title": "银行防火墙没破 多家支付机构却被AI黑客“抄后门”？知名机构紧急通知：必要时关闭银企直联支付结算服务！专家分析",
      "link": "https://finance.eastmoney.com/news/1345,202612273965269384.html",
      "pubDate": "Sun, 27 Dec 2026 20:44:55 +0800",
@@ -2271,6 +2311,14 @@
      "summary": "AI时代黑客攻击效率升级，相关银企直联通道成为重点目标，近期多家 银行 、软件厂商密集发布安全 风险提示 。 券商中国记者从多方渠道了解到，今年12月中旬以来，针对用友、金蝶等涉及企业管理软件厂商产品的反序列化饱和扫荡持续升级，近期更有自动化探针在密集试探银企常用的报文接口。 12月下旬，已有多家 银行 向对公客户密集提示银企直联通道风险，部分企业选择暂停自动付款。据行业人士描述， 已有企业运维、财务人员紧急前往机房切断银企直联前置机网络 ——这不是演练，而是在出现资金未经审批被划转风险后的应急处置。 攻击手法升级：AI“看懂代码”后直接转走资金 从事 网络安全 的IT运维人士向券商中国记者直",
      "source": "东方财富资讯",
      "zh": "AI黑客来袭 银企直联遭攻击！多家机构紧急提示"
+    },
+    {
+     "title": "视涯科技：董事长提议以10000万元至20000万元回购公司股份",
+     "link": "http://www.eeo.com.cn/2026/1227/1142660.shtml",
+     "pubDate": "Sun, 27 Dec 2026 20:13:23 +0800",
+     "summary": "证券日报网讯12月27日，视涯科技发布公告称，公司于2026年12月27日收到实际控制人、董事长顾铁先生出具的提议回购公司股份的函，顾铁先生提议以自有资金或自筹资金通过上海证券交易所交易系统以集中竞价交易方式回购公司已发行的部分人民币普通股（A股）股份，资金总额不低于10,000万元且不超过20,000万元，用于员工持股计划或股权激励。 （编辑 任世碧）",
+     "source": "经济观察网",
+     "zh": "视涯科技：董事长提议以10000万元至20000万元回购公司股份"
     },
     {
      "title": "更多央行或加入购金行列，但每家买得更少，也更看重价格",
@@ -2351,62 +2399,6 @@
      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
      "source": "MarketWatch",
      "zh": "“我不是沃伦·巴菲特”：我刚刚以 250 万美元的价格出售了一处房产。我该如何替代每年15万美元的租金收入？"
-    },
-    {
-     "title": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？",
-     "link": "https://wallstreetcn.com/articles/3788988",
-     "pubDate": "Sun, 27 Dec 2026 14:09:17 +0800",
-     "summary": "AI基础设施投资热潮仍在持续，但巨额资本开支正给科技巨头带来越来越沉重的现金流压力。随着数据中心、芯片和算力基础设施投入不断增加，科技巨头的经营现金流已难以覆盖投资支出，融资需求也随之攀升。 摩根大通最新发布的报告显示， Alphabet、亚马逊、Meta、SpaceX、微软和甲骨文六家公司2026年至2028年合计自由现金流缺口约9300亿美元，其中2027年缺口最大，达到4750亿美元。该行预计，六家公司要到2029年才能实现合计自由现金流转正，届时盈余约1310亿美元，但这一结果高度依赖SpaceX的贡献。 从资本开支来看，六家公司2026年合计资本开支预计接近翻倍，达到9140亿美元；",
-     "source": "华尔街见闻",
-     "zh": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？"
-    },
-    {
-     "title": "China&apos;s lookalike cars are forcing Western automakers into a fight on two fronts",
-     "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
-     "pubDate": "Sun, 27 Dec 2026 06:00:01 GMT",
-     "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
-     "source": "CNBC",
-     "zh": "中国的相似汽车迫使西方汽车制造商在两条战线上展开战斗"
-    },
-    {
-     "title": "全球房地产都在崩盘",
-     "link": "https://wallstreetcn.com/articles/3788987",
-     "pubDate": "Sun, 27 Dec 2026 13:04:23 +0800",
-     "summary": "全球楼市正经历有相关记录以来持续时间最长的实际价格下行。借贷成本上升、通胀反弹持续侵蚀购房负担能力，全球房地产市场的复苏势头再度受挫。 据英国《金融时报》12月26日报道，国际清算银行（BIS）最新数据显示， 今年第二季度，经通胀调整的全球住宅价格同比下跌1.5%，为2023年以来最大跌幅。至此，全球实际房价已连续16个季度同比下滑，创下BIS自2008年有相关记录以来最长连跌周期。 美国、加拿大、英国和澳大利亚等多个主要市场均面临房价下行压力。第三季度，这些国家的实际房价进一步同比下跌，显示全球楼市疲软仍在延续。 对投资者而言，房地产等多类资产正面临资金成本上升带来的估值压力。 Panmur",
-     "source": "华尔街见闻",
-     "zh": "全球房地产都在崩盘"
-    },
-    {
-     "title": "Wall Street’s value stocks beat growth by widest margin in decades",
-     "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
-     "pubDate": "Sun, 27 Dec 2026 05:00:20 GMT",
-     "summary": "Stocks seen as protection against downturns have soared as AI rally has unwound",
-     "source": "Financial Times",
-     "zh": "华尔街价值股以数十年来最大幅度跑赢增长"
-    },
-    {
-     "title": "Can a bit more discipline liberate me in 2027?",
-     "link": "https://www.ft.com/content/ef5e73f0-06ce-4eda-b3c8-7f2d0a279f43?syn-25a6b1a6=1",
-     "pubDate": "Sun, 27 Dec 2026 05:00:20 GMT",
-     "summary": "In the age of AI, GLP-1 drugs and endless distraction, doing difficult things can set us free",
-     "source": "Financial Times",
-     "zh": "2027 年，多一点纪律能解放我吗？"
-    },
-    {
-     "title": "Inside Ukraine’s $12bn scam call centre industry",
-     "link": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
-     "pubDate": "Sun, 27 Dec 2026 05:00:11 GMT",
-     "summary": "In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job. But he had walked into a criminal underworld",
-     "source": "Financial Times",
-     "zh": "乌克兰价值 120 亿美元的呼叫中心诈骗行业内幕"
-    },
-    {
-     "title": "Gazans repay loans for destroyed homes",
-     "link": "https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1",
-     "pubDate": "Sun, 27 Dec 2026 05:00:11 GMT",
-     "summary": "Palestinian banks are deducting payments for assets that often no longer exist",
-     "source": "Financial Times",
-     "zh": "加沙人偿还被毁房屋的贷款"
     }
    ]
   },

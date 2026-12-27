@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/27 10:42:29",
+ "generated_at": "2026/12/27 10:46:08",
  "recent_days": 7,
  "industries": [
   {
@@ -354,6 +354,14 @@ window.INDUSTRY_DATA = {
      "zh": "Agentic AI is Making Memory and Packaging Part of the Compute Problem"
     },
     {
+     "title": "Fable: Lincolnshire Logic",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 14:05:45 +0000",
+     "summary": "179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass […] The post Fable: Lincolnshire Logic appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Fable: Lincolnshire Logic"
+    },
+    {
      "title": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster",
      "link": "https://semiwiki.com/semiconductor-services/flow-accel/377665-no-shortcuts-no-silver-bullets-engineer-the-system-to-deliver-faster/",
      "pubDate": "Thu, 24 Dec 2026 14:00:10 +0000",
@@ -370,12 +378,52 @@ window.INDUSTRY_DATA = {
      "zh": "Spain’s Tech Investment Chief Outlines a Photonics Strategy"
     },
     {
+     "title": "Merry Christmas! But the Web never sleeps…",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 12:00:00 +0000",
+     "summary": "A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. The post Merry Christmas! But the Web never sleeps… appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Merry Christmas! But the Web never sleeps…"
+    },
+    {
      "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
      "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
      "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
      "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
      "source": "EE Times",
      "zh": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia"
+    },
+    {
+     "title": "Renesas and Atom hook up for humanoid robot ICs",
+     "link": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 08:56:55 +0000",
+     "summary": "Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom […] The post Renesas and Atom hook up for humanoid robot ICs appeared first on Electronics Wee",
+     "source": "Electronics Weekly",
+     "zh": "Renesas and Atom hook up for humanoid robot ICs"
+    },
+    {
+     "title": "USA confronting electricity shortages",
+     "link": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:16:21 +0000",
+     "summary": "PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has […] The post USA confronting electricity shortages appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "USA confronting electricity shortages"
+    },
+    {
+     "title": "The role of MRSS in 6G",
+     "link": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:10:06 +0000",
+     "summary": "Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS […] The post The role of MRSS in 6G appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "The role of MRSS in 6G"
+    },
+    {
+     "title": "Qubits running on photons",
+     "link": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:09:18 +0000",
+     "summary": "In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. […] The post Qubits running on photons appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Qubits running on photons"
     },
     {
      "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
-    },
-    {
-     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
-     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
-     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
-     "source": "Semiconductor Engineering",
-     "zh": "Chip Industry Technical Paper Roundup: Dec. 23"
-    },
-    {
-     "title": "Blog Review: Dec. 23",
-     "link": "https://semiengineering.com/blog-review-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
-     "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Blog Review: Dec. 23"
-    },
-    {
-     "title": "BluGlass files with SEC for proposed US IPO and Nasdaq listing",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/bluglass-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 21:06:39 GMT",
-     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public filing of a registration statement on Form F-1 with the US Securities and Exchange Commission (SEC) for a proposed initial public offering (US ",
-     "source": "Semiconductor Today",
-     "zh": "BluGlass files with SEC for proposed US IPO and Nasdaq listing"
-    },
-    {
-     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
-     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
-     "source": "Semiconductor Today",
-     "zh": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps"
-    },
-    {
-     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
-     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
-     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
-     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
-    },
-    {
-     "title": "2026 In Review: Faster Design, Harder To Trust",
-     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
-     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
-     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "2026 In Review: Faster Design, Harder To Trust"
     }
    ]
   },
@@ -1781,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "Is by humans, for humans and about humans – statement of purpose",
      "link": "https://sic.pm/about/purpose/",
      "pubDate": "Sun, 27 Dec 2026 01:59:18 +0000",
-     "summary": "Article URL: https://sic.pm/about/purpose/ Comments URL: https://news.ycombinator.com/item?id=51069310 Points: 11 # Comments: 0",
+     "summary": "Article URL: https://sic.pm/about/purpose/ Comments URL: https://news.ycombinator.com/item?id=51069310 Points: 14 # Comments: 1",
      "source": "Hacker News",
      "zh": "Is by humans, for humans and about humans – statement of purpose"
     },
@@ -1869,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
      "link": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
      "pubDate": "Sun, 27 Dec 2026 00:26:40 +0000",
-     "summary": "Article URL: https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/ Comments URL: https://news.ycombinator.com/item?id=51068653 Points: 31 # Comments: 5",
+     "summary": "Article URL: https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/ Comments URL: https://news.ycombinator.com/item?id=51068653 Points: 37 # Comments: 8",
      "source": "Hacker News",
      "zh": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028"
     },
@@ -1877,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "The Art of the Holzhausen",
      "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
      "pubDate": "Sat, 26 Dec 2026 23:19:56 +0000",
-     "summary": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 32 # Comments: 6",
+     "summary": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 35 # Comments: 6",
      "source": "Hacker News",
      "zh": "The Art of the Holzhausen"
     },
@@ -1885,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "Reflections on Gandhi (1949)",
      "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
      "pubDate": "Sat, 26 Dec 2026 21:38:21 +0000",
-     "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 36 # Comments: 15",
+     "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 36 # Comments: 18",
      "source": "Hacker News",
      "zh": "Reflections on Gandhi (1949)"
     },
@@ -1893,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
      "pubDate": "Sat, 26 Dec 2026 21:18:28 +0000",
-     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 122 # Comments: 25",
+     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 123 # Comments: 27",
      "source": "Hacker News",
      "zh": "Is buffer overflow detection already clean in Qwen3-32B?"
     },
@@ -1909,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "UK Pirate Radio – Archive of British pirate radio stations",
      "link": "https://ukpirateradio.co.uk/",
      "pubDate": "Sat, 26 Dec 2026 20:44:20 +0000",
-     "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 133 # Comments: 41",
+     "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 136 # Comments: 41",
      "source": "Hacker News",
      "zh": "UK Pirate Radio – Archive of British pirate radio stations"
     }
@@ -2170,44 +2170,12 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "云南玉溪市峨山县发生3.3级地震 震源深度10千米",
-     "link": "https://finance.eastmoney.com/news/11790,202612273965175067.html",
-     "pubDate": "Sun, 27 Dec 2026 10:33:25 +0800",
-     "summary": "中国地震台网正式测定：12月27日10时26分在云南玉溪市峨山县（北纬24.19度，东经102.39度）发生3.3级地震，震源深度10千米。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "云南玉溪市峨山县发生3.3级地震 震源深度10千米"
-    },
-    {
-     "title": "湖北足协就伪造赛事公文报案",
-     "link": "https://finance.eastmoney.com/news/11790,202612273965174937.html",
-     "pubDate": "Sun, 27 Dec 2026 10:33:25 +0800",
-     "summary": "湖北省足球协会12月26日发布声明：近日，我协会发现网传一份标注为《第四届中国青少年足球联赛男子甲组（湖北赛区）预赛暨湖北省足球协会青少年男子足球联赛男子甲组比赛补充通知》的文件。该文件称上述赛事将于2027年1月24日至31日在宜昌市体育中心举行，并载明报到安排、食宿费用、接站标准及赛前联席会等事项，落款处加盖有仿冒我协会及湖北省体育局足球运动管理中心印章。 为维护正常足球赛事秩序，保护广大运动员、教练员、家长及各参赛单位合法权益，我协会已就冒用单位名义、伪造赛事公文一事向公安机关报案，相关情况正在依法调查处理中。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "湖北足协就伪造赛事公文报案"
-    },
-    {
-     "title": "云南玉溪市峨山县附近发生3.5级左右地震",
-     "link": "https://finance.eastmoney.com/news/11790,202612273965174873.html",
-     "pubDate": "Sun, 27 Dec 2026 10:31:25 +0800",
-     "summary": "中国地震台网自动测定：12月27日10时26分在云南玉溪市峨山县附近（北纬24.18度，东经102.39度）发生3.5级左右地震，最终结果以正式速报为准。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "云南玉溪市峨山县附近发生3.5级左右地震"
-    },
-    {
-     "title": "特斯拉-SpaceX合并谈判重启有望？分析师预期新年前后或有消息",
-     "link": "https://stock.eastmoney.com/news/11228,202612273965174264.html",
-     "pubDate": "Sun, 27 Dec 2026 10:29:17 +0800",
-     "summary": "特斯拉 股票本周上涨9%，引燃了市场对该公司与 SpaceX 重启合并谈判的希望。 未来基金管理合伙人Gary Black表示，目前 特斯拉 与 SpaceX 的转换比率约为2.5倍，而他认为 3倍将会是两家公司达成交易的合理水平 ，代表着 SpaceX 以20%的溢价换股 特斯拉 股票。Black因此乐观预期市场可能在新年前后看到交易谈判重启。 转换比率就像是股票并购交易中的汇率，收购方用自身股票换购被收购方股票，这个比率决定了各股东群体在合并后公司中所占的股份比例。 本月7号，特斯拉与SpaceX终止了合并谈判，原因是双方未能就估值和条款达成一致。但分析师们一直认为这并非最终结果。York",
-     "source": "东方财富股票",
-     "zh": "特斯拉-SpaceX合并谈判重启有望？分析师预期新年前后或有消息"
-    },
-    {
-     "title": "大手笔分红、明天发放！老牌白酒企业每10股派发10元",
-     "link": "https://finance.eastmoney.com/news/1416,202612273965174728.html",
-     "pubDate": "Sun, 27 Dec 2026 10:28:15 +0800",
-     "summary": "12月28日， 古井贡酒 将向全体股东每10股发放现金红利10元（含税），共计分配现金股利超5亿元。 下周还有 汉朔科技 、 国城矿业 等进行分红。 汉朔科技 将向全体股东每10股派发现金红利3元（含税），合计派发现金约1.25亿元； 国城矿业 将向全体股东每10股派发现金红利5.2元（含税），共计派发现金股利约6.10亿元。 （文章来源：财闻）",
-     "source": "东方财富股票",
-     "zh": "大手笔分红、明天发放！老牌白酒企业每10股派发10元"
+     "title": "抢先找到“癌王”|我和我的AI搭子",
+     "link": "http://www.eeo.com.cn/2026/1227/1141912.shtml",
+     "pubDate": "Sun, 27 Dec 2026 10:24:01 +0800",
+     "summary": "朱柯磊是一名“80后”，他在肝胆胰外科做了二十多年医生，见过太多这样的患者：第一次走进诊室，就已错过最佳手术窗口，外科医生能做的很有限。近两年，他想做点什么来改变这种局面。",
+     "source": "经济观察网",
+     "zh": "抢先找到“癌王”|我和我的AI搭子"
     },
     {
      "title": "2027年，当美国新数据中心受阻，谁将受益？",
@@ -2216,14 +2184,6 @@ window.INDUSTRY_DATA = {
      "summary": "美国地方层面对AI数据中心的抵制，正在改变AI基础设施产业链的受益格局。 道明银行旗下研究机构TD Cowen在其564页的《2027年最佳投资构想》报告中指出， 随着新项目审批趋严、电力供应紧张，现有电力资源、数据中心容量和网络设备的稀缺价值进一步凸显，相关企业有望获得更强的议价能力。 该机构重点看好电力供应商Vistra、数据中心运营商Equinix和网络设备商Arista Networks。不过，随着监管风险从数据中心选址延伸至AI模型本身，这一投资逻辑也面临新的不确定性。 美国电力供应紧张的信号本周进一步显现。美国电网运营商PJM周二举行的2029至2030年度容量拍卖出现创纪录的16",
      "source": "华尔街见闻",
      "zh": "2027年，当美国新数据中心受阻，谁将受益？"
-    },
-    {
-     "title": "马斯克与任宇翔回忆往事：两人开车横越美国，从电动车、太空旅行，聊到储能、纳米制造，世界各国语言",
-     "link": "https://finance.eastmoney.com/news/1354,202612273965174672.html",
-     "pubDate": "Sun, 27 Dec 2026 10:23:17 +0800",
-     "summary": "特斯拉 首席执行官马斯克(Elon Musk)25日揭露他与前 特斯拉 高层任宇翔(Robin Ren)的一段往事，回忆两人在宾夕法尼亚大学是朋友，也是物理课同学。两人1995年都选择进入斯坦福研究所，所以一起驱车前往就读；然而后来两人选择不同的人生道路，任宇翔继续念书，马斯克则辍学去创办网络公司。 马斯克写道：“我和任宇翔是朋友，也是物理课同学。我们都选了同一所研究所，一起从宾夕法尼亚大学开车去斯坦福。他继续念书，我则辍学去创办一家网络公司，就像很多人一样。” 马斯克是引用中文节目《天真一代》对任宇翔的一段采访。片中任宇翔谈到马斯克时说：“他的逻辑很清楚。他一开始就知道他最终要什么。他最终要",
-     "source": "东方财富股票",
-     "zh": "马斯克与任宇翔回忆往事：两人开车横越美国，从电动车、太空旅行，聊到储能、纳米制造，世界各国语言"
     },
     {
      "title": "中国1—11月规模以上工业企业利润增长14.8%，电子行业利润同比增长1.0倍",
@@ -2242,36 +2202,12 @@ window.INDUSTRY_DATA = {
      "zh": "Japan’s infrastructure ‘time bombs’"
     },
     {
-     "title": "“超额”神话褪色 量化私募“逆风局”怎么打？",
-     "link": "https://simujigou.eastmoney.com/news/11065,202612273965167135.html",
-     "pubDate": "Sun, 27 Dec 2026 09:42:45 +0800",
-     "summary": "【导读】量化私募超额收益阶段性承压，行业转向“拼深度” 回顾2026年，量化私募走过一条陡峭的“分水岭”。上半年，在市场行情推动下，指增产品一度享受规模与收益的双重扩张；下半年，两轮调整接连来袭，超额收益明显回吐。 量化私募管理人业绩分化也进一步拉大。根据好买基金研究中心数据，截至12月18日， 中证500 指增管理人累计超额表现较好的在7%—8%之间，部分管理人则出现5%—7%的负超额 ；中证1000指增的分化更加明显，头部管理人累计超额达到12%—15%，部分管理人则仍处于负超额状态。 接受中国基金报记者采访的量化私募与第三方研究机构普遍认为，简单以“超额被抹平”概括这一年并不准确，超额获",
-     "source": "东方财富资讯",
-     "zh": "“超额”神话褪色 量化私募“逆风局”怎么打？"
-    },
-    {
-     "title": "国家统计局：2026年1—11月份全国规模以上工业企业利润增长14.8%",
-     "link": "https://finance.eastmoney.com/news/1345,202612273965166414.html",
-     "pubDate": "Sun, 27 Dec 2026 09:31:34 +0800",
-     "summary": "1—11月份，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%（按可比口径计算，详见附注二）。 1—11月份，规模以上工业企业中，国有控股企业实现利润总额22676.9亿元，同比增长12.1%；股份制企业实现利润总额57958.6亿元，增长19.6%；外商及港澳台投资企业实现利润总额16289.6亿元，增长0.6%；私营企业实现利润总额19825.7亿元，增长8.8%。 1—11月份，采矿业实现利润总额10981.2亿元，同比增长38.3%；制造业实现利润总额56885.4亿元，增长16.4%； 电力 、热力、燃气及水生产和供应业实现利润总额6682.0亿元，下降17.6",
-     "source": "东方财富资讯",
-     "zh": "国家统计局：2026年1—11月份全国规模以上工业企业利润增长14.8%"
-    },
-    {
-     "title": "茅台2027年渠道商会定调：渠道转向品牌运营商 代售实行“赛马”机制",
-     "link": "https://stock.eastmoney.com/news/11219,202612273965167290.html",
-     "pubDate": "Sun, 27 Dec 2026 09:31:00 +0800",
-     "summary": "面对 白酒 行业承压之际， 贵州茅台 给出了2027年的打法。 12月26日，2027年 贵州茅台 酒全国渠道商会召开，茅台集团董事长陈华、总经理王莉及茅台酒销售公司负责人张旭先后发声，将“ 以消费者为中心、全面推动渠道转型、服务跃升 ”确定为明年主线。若把2026年看作改革破题之年，2027年则意味着这套以市场化、精细化为关键词的体系，正式进入利益机制重构的深水区。 四个变化与三个不变 回看2026年，茅台的调整举措也是有目共睹：今年1月1日普茅上线i茅台为标志，顺应市场形势推进市场改革，推进产品体系、价格机制、运营模式系列改革措施，保障了茅台酒基本盘的坚实；建立“随行就市、相对平稳、供需适",
-     "source": "东方财富资讯",
-     "zh": "茅台2027年渠道商会定调：渠道转向品牌运营商 代售实行“赛马”机制"
-    },
-    {
-     "title": "马斯克称巴菲特遗产安排令人不安",
-     "link": "https://finance.eastmoney.com/news/1351,202612273965166865.html",
-     "pubDate": "Sun, 27 Dec 2026 09:30:00 +0800",
-     "summary": "近日，美国知名企业家埃隆·马斯克接连在社交媒体上转发帖文，对巴菲特的巨额财富可能流向社会公平、生育权利等具有自由派政治色彩的公益领域表示担忧，并在一则帖文下留言称“ 令人不安 ”。 此前，随着美国媒体披露知名投资家沃伦·巴菲特遗嘱的细节，这位12月1日去世的投资大师，完成了人生中最后一次引人瞩目的财富配置。 巴菲特的第二任妻子阿斯特丽德将获得1亿美元，这笔资金将通过 信托 进行投资，为她提供长期生活保障。两人居住多年的奥马哈住宅也将由她继承。 巴菲特的3个子女将各获得2000万美元，9个孙辈每人获得50万美元。 长期担任巴菲特助理的黛比·博萨内克将获得300万美元，长期担任伯克希尔首席财务官的",
-     "source": "东方财富资讯",
-     "zh": "马斯克称巴菲特遗产安排令人不安"
+     "title": "博物馆里有了根“神笔”｜我和我的AI搭子",
+     "link": "http://www.eeo.com.cn/2026/1227/1141827.shtml",
+     "pubDate": "Sun, 27 Dec 2026 09:30:23 +0800",
+     "summary": "在神笔马良的故事里，神笔能画出一切，但前提是马良知道自己要画什么。在沧州市博物馆，负责信息化工作的馆员邢雨龙，就找到了一支类似的笔：AI（人工智能）。",
+     "source": "经济观察网",
+     "zh": "博物馆里有了根“神笔”｜我和我的AI搭子"
     },
     {
      "title": "首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”",
@@ -2282,12 +2218,12 @@ window.INDUSTRY_DATA = {
      "zh": "首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”"
     },
     {
-     "title": "腾讯、月之暗面在Flash模型上开打“月度战”",
-     "link": "https://hk.eastmoney.com/news/11362,202612273965164094.html",
-     "pubDate": "Sun, 27 Dec 2026 09:11:13 +0800",
-     "summary": "12月24日，腾讯混元发布并开源新一代轻量模型Hy4.1 Flash。相比上一代Hy4 Flash，新模型在此前数千人参与的公测反馈中 提速25%，总Token消耗减少30%以上 ，API价格保持不变。 这是腾讯混元在不到六周内推出的第二款Flash模型。回看今年的模型发布节奏，混元旗舰模型从Preview到正式版通常间隔两个月左右，而Flash模型的迭代周期明显缩短。 蓝鲸科技从混元团队处了解到，未来Flash系列还计划保持“小步快跑、高频迭代”的节奏。这一变化并非个例，近一周内，月之暗面、美团也相继推出Flash模型，其中月之暗面的Kimi K3.2 Flash是其首次推出的Flash模型",
-     "source": "东方财富资讯",
-     "zh": "腾讯、月之暗面在Flash模型上开打“月度战”"
+     "title": "每天写作业都像一场战争,可能不只是态度问题|识别儿童青少年学习困难的症状表现与评估时机",
+     "link": "http://www.eeo.com.cn/2026/1227/1139306.shtml",
+     "pubDate": "Sun, 27 Dec 2026 09:02:01 +0800",
+     "summary": "学习困难本身会带来失败体验。长期得不到解释和支持时，孩子可能逐渐形成“反正我做不到”的认识，继而减少尝试、逃避任务、对抗要求。",
+     "source": "经济观察网",
+     "zh": "每天写作业都像一场战争,可能不只是态度问题|识别儿童青少年学习困难的症状表现与评估时机"
     },
     {
      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
@@ -2408,6 +2344,70 @@ window.INDUSTRY_DATA = {
      "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
      "source": "CNBC",
      "zh": "Buffett&apos;s children remain in control at Berkshire... for now"
+    },
+    {
+     "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
+     "link": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+     "pubDate": "Sat, 26 Dec 2026 13:23:33 GMT",
+     "summary": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
+     "source": "Financial Times",
+     "zh": "Russia launches missile strikes on Ukraine as ceasefire ends"
+    },
+    {
+     "title": "理财企稳了吗？",
+     "link": "https://wallstreetcn.com/articles/3788977",
+     "pubDate": "Sat, 26 Dec 2026 19:52:06 +0800",
+     "summary": "天风证券认为，中国理财市场出现修复迹象，但尚难言全面企稳。净值回升能否重新赢得客户信心，将决定年末及明年一季度的资金去留。 天风证券分析师谭逸鸣、刘雪在12月24日的报告中指出，近期信用债市场再度转向修复，有助于推动理财产品净值回升。纯固收和“固收+”产品近1个月平均年化收益率已从低点反弹，最大回撤也有所收敛。 不过，投资者的持有体验仍然偏弱。 产品收益水平、破净压力和兑付达标情况尚未充分恢复，若净值再度回撤，赎回压力可能反复。 更直接的考验来自资金端。 2027年1月和3月，封闭式理财单月到期规模均超过9000亿元。部分临到期产品收益偏弱，可能影响客户续作意愿，并推动资金转向存款或现金管理类",
+     "source": "华尔街见闻",
+     "zh": "理财企稳了吗？"
+    },
+    {
+     "title": "茅台公布渠道新政，非标产品代售佣金最高档升至8%",
+     "link": "https://wallstreetcn.com/articles/3788976",
+     "pubDate": "Sat, 26 Dec 2026 18:50:00 +0800",
+     "summary": "贵州茅台正在完善非标产品代售模式的渠道激励机制。 12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开。会上披露的代售方案显示，2027年茅台将实行超额累进佣金制度，基础销售额仍按5%计提佣金，“激励包”则分别按照6.5%、8%两档计提佣金。 代售产品范围也有所调整，包括陈年贵州茅台酒（15、30、50）、精品茅台酒及羊年生肖酒经典款。其中，陈年茅台30年、50年并未出现在今年3月公布的代售产品名单中。 此前，茅台已在12月中旬召开的六省区渠道商座谈会上明确，2027年将进一步优化代售激励机制，引入“赛马”机制，并配套实行超额累进佣金制度。 今年3月，茅台开始推动精品、生肖、陈年等多款非标",
+     "source": "华尔街见闻",
+     "zh": "茅台公布渠道新政，非标产品代售佣金最高档升至8%"
+    },
+    {
+     "title": "存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险",
+     "link": "https://wallstreetcn.com/articles/3788975",
+     "pubDate": "Sat, 26 Dec 2026 18:09:36 +0800",
+     "summary": "存储周期的裂痕正在扩大，NAND率先转弱，DRAM的韧性面临考验，硬盘（HDD）则有望走出不同行情。 据追风交易台消息，法国巴黎银行（BNP Paribas，下称“法巴”）在12月14日的报告中称，NAND疲软正蔓延至美国云客户。 其调研中最悲观的反馈显示，自2027年第一季度起的4至6个季度内，NAND平均售价（ASP）可能下跌60%至70%。 供应端已经出现反应。法巴指出，三星正以DRAM价格折扣换取客户采购NAND。这令其他供应商更难出货，可能使长期协议以外的NAND价格跌得更快、更深。 对投资者而言，美光和闪迪虽已较高点大幅回落，风险仍未解除。法巴对两者均给予“中性”评级，并更看好硬盘",
+     "source": "华尔街见闻",
+     "zh": "存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险"
+    },
+    {
+     "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+     "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+     "pubDate": "Sat, 26 Dec 2026 06:00:01 GMT",
+     "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+     "source": "CNBC",
+     "zh": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027"
+    },
+    {
+     "title": "Stop checking your phone and embrace Twixtmas",
+     "link": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
+     "pubDate": "Sat, 26 Dec 2026 05:00:20 GMT",
+     "summary": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible",
+     "source": "Financial Times",
+     "zh": "Stop checking your phone and embrace Twixtmas"
+    },
+    {
+     "title": "Saab: the Swedish defence champion riding Europe’s rearmament wave",
+     "link": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1",
+     "pubDate": "Sat, 26 Dec 2026 05:00:20 GMT",
+     "summary": "The Gripen jet has made Sweden the envy of Europe as fellow Nato members try to build next-generation fighters",
+     "source": "Financial Times",
+     "zh": "Saab: the Swedish defence champion riding Europe’s rearmament wave"
+    },
+    {
+     "title": "Amazon falls further behind Starlink in satellite internet race",
+     "link": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+     "pubDate": "Sat, 26 Dec 2026 05:00:10 GMT",
+     "summary": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
+     "source": "Financial Times",
+     "zh": "Amazon falls further behind Starlink in satellite internet race"
     }
    ]
   },

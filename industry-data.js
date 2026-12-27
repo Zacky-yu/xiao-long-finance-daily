@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/28 00:43:24",
+ "generated_at": "2026/12/28 00:51:29",
  "recent_days": 7,
  "industries": [
   {
@@ -354,6 +354,14 @@ window.INDUSTRY_DATA = {
      "zh": "Agentic AI is Making Memory and Packaging Part of the Compute Problem"
     },
     {
+     "title": "Fable: Lincolnshire Logic",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 14:05:45 +0000",
+     "summary": "179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass […] The post Fable: Lincolnshire Logic appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Fable: Lincolnshire Logic"
+    },
+    {
      "title": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster",
      "link": "https://semiwiki.com/semiconductor-services/flow-accel/377665-no-shortcuts-no-silver-bullets-engineer-the-system-to-deliver-faster/",
      "pubDate": "Thu, 24 Dec 2026 14:00:10 +0000",
@@ -370,12 +378,52 @@ window.INDUSTRY_DATA = {
      "zh": "Spain’s Tech Investment Chief Outlines a Photonics Strategy"
     },
     {
+     "title": "Merry Christmas! But the Web never sleeps…",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 12:00:00 +0000",
+     "summary": "A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. The post Merry Christmas! But the Web never sleeps… appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Merry Christmas! But the Web never sleeps…"
+    },
+    {
      "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
      "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
      "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
      "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
      "source": "EE Times",
      "zh": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia"
+    },
+    {
+     "title": "Renesas and Atom hook up for humanoid robot ICs",
+     "link": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 08:56:55 +0000",
+     "summary": "Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom […] The post Renesas and Atom hook up for humanoid robot ICs appeared first on Electronics Wee",
+     "source": "Electronics Weekly",
+     "zh": "Renesas and Atom hook up for humanoid robot ICs"
+    },
+    {
+     "title": "USA confronting electricity shortages",
+     "link": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:16:21 +0000",
+     "summary": "PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has […] The post USA confronting electricity shortages appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "USA confronting electricity shortages"
+    },
+    {
+     "title": "The role of MRSS in 6G",
+     "link": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:10:06 +0000",
+     "summary": "Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS […] The post The role of MRSS in 6G appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "The role of MRSS in 6G"
+    },
+    {
+     "title": "Qubits running on photons",
+     "link": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
+     "pubDate": "Thu, 24 Dec 2026 06:09:18 +0000",
+     "summary": "In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. […] The post Qubits running on photons appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Qubits running on photons"
     },
     {
      "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
-    },
-    {
-     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
-     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
-     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
-     "source": "Semiconductor Engineering",
-     "zh": "Chip Industry Technical Paper Roundup: Dec. 23"
-    },
-    {
-     "title": "Blog Review: Dec. 23",
-     "link": "https://semiengineering.com/blog-review-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
-     "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Blog Review: Dec. 23"
-    },
-    {
-     "title": "BluGlass files with SEC for proposed US IPO and Nasdaq listing",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/bluglass-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 21:06:39 GMT",
-     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public filing of a registration statement on Form F-1 with the US Securities and Exchange Commission (SEC) for a proposed initial public offering (US ",
-     "source": "Semiconductor Today",
-     "zh": "BluGlass files with SEC for proposed US IPO and Nasdaq listing"
-    },
-    {
-     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
-     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
-     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
-     "source": "Semiconductor Today",
-     "zh": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps"
-    },
-    {
-     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
-     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
-     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
-     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
-    },
-    {
-     "title": "2026 In Review: Faster Design, Harder To Trust",
-     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
-     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
-     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "2026 In Review: Faster Design, Harder To Trust"
     }
    ]
   },
@@ -1458,6 +1458,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Vodafone data breach exposes banking details of some UK customers",
+     "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+     "pubDate": "Sun, 27 Dec 2026 11:40:59 -0500",
+     "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+     "source": "BleepingComputer",
+     "zh": "Vodafone data breach exposes banking details of some UK customers"
+    },
+    {
      "title": "Rogers warns of data breach impacting internet and TV customers",
      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
      "pubDate": "Sun, 27 Dec 2026 10:37:46 -0500",
@@ -1552,14 +1560,6 @@ window.INDUSTRY_DATA = {
      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
      "source": "SecurityWeek",
      "zh": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw"
-    },
-    {
-     "title": "Singapore healthcare data breach impacts 1.1 million people",
-     "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-     "pubDate": "Thu, 24 Dec 2026 15:35:45 -0500",
-     "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-     "source": "BleepingComputer",
-     "zh": "Singapore healthcare data breach impacts 1.1 million people"
     },
     {
      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -1665,6 +1665,14 @@ window.INDUSTRY_DATA = {
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "垂类互联网公司，要做怎样的Agent",
+     "link": "https://www.huxiu.com/article/4917455.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 00:39:45 +0800",
+     "summary": "本文来自微信公众号： 窄播 ，作者：窄播 过去，互联网公司围绕不同需求组织商业能力；Personal Agent则试图围绕一个具体的人组织商业能力。 小美更新的第二天早上，同事用它点了杯咖啡，对它帮忙凑单的能力挺满意。 同事能感受到小美想把用户从做选择到下单的整个消费过程都接过去的野心，但「凑满减这个事情对于我不是最难的。难的还是选择的那部分。」小美现在选出来的东西还不够合心意。 那如果让小美再多了解自己一点，会不会给出更恰当的选择？ 美团也是这样做的。12月21日推出的新版小美App被定义为一款基于Personal Agent（个人智能体）架构打造的个人助理。用户授权后，小美可以接入日历、提",
+     "source": "虎嗅",
+     "zh": "垂类互联网公司，要做怎样的Agent"
+    },
     {
      "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
      "link": "https://www.techmeme.com/261227/p9#a261227p9",
@@ -1834,6 +1842,54 @@ window.INDUSTRY_DATA = {
      "zh": "XGody Gimbal N8 Projector Review: Outclassed by the Competition"
     },
     {
+     "title": "比亚迪和吉利的第二战场，打到了新能源轻卡",
+     "link": "https://www.tmtpost.com/8254454.html",
+     "pubDate": "Sun, 27 Dec 2026 19:39:25 +0800",
+     "summary": "对物流企业而言，沿着运输线路分布的十座可用充电站，可能比一座城市拥有数百把闪充枪更重要。",
+     "source": "钛媒体",
+     "zh": "比亚迪和吉利的第二战场，打到了新能源轻卡"
+    },
+    {
+     "title": "老外开始组团来中国看病了",
+     "link": "https://www.tmtpost.com/8254413.html",
+     "pubDate": "Sun, 27 Dec 2026 19:39:20 +0800",
+     "summary": "大厂抢外国人的挂号单，医疗旅游反向出海了。",
+     "source": "钛媒体",
+     "zh": "老外开始组团来中国看病了"
+    },
+    {
+     "title": "飞行时代李德彪：增程+全倾转，捅破eVTOL商业化的窗户纸 | 钛资本航空航天组",
+     "link": "https://www.tmtpost.com/8238826.html",
+     "pubDate": "Sun, 27 Dec 2026 19:39:14 +0800",
+     "summary": "增程+全倾转，捅破eVTOL商业化的窗户纸。",
+     "source": "钛媒体",
+     "zh": "飞行时代李德彪：增程+全倾转，捅破eVTOL商业化的窗户纸 | 钛资本航空航天组"
+    },
+    {
+     "title": "一个月砸超23亿连投两大电池厂，小米下的什么棋？",
+     "link": "https://www.tmtpost.com/8254202.html",
+     "pubDate": "Sun, 27 Dec 2026 19:38:34 +0800",
+     "summary": "在车企们向愈发多元化的电池厂商敞开怀抱之际，小米最近一个月内接连出手，增持两大电池厂商。",
+     "source": "钛媒体",
+     "zh": "一个月砸超23亿连投两大电池厂，小米下的什么棋？"
+    },
+    {
+     "title": "超195亿元注册资本，三峡、华电、国家电投等5家央企密集落子，风光储氢全面铺开",
+     "link": "https://www.tmtpost.com/8254365.html",
+     "pubDate": "Sun, 27 Dec 2026 19:38:21 +0800",
+     "summary": "能源央企正在通过怎样的组织调整，争夺下一轮大型能源项目开发和综合能源服务市场？",
+     "source": "钛媒体",
+     "zh": "超195亿元注册资本，三峡、华电、国家电投等5家央企密集落子，风光储氢全面铺开"
+    },
+    {
+     "title": "复盘2026中国企业出海，“外地媳妇”终于成了“本地婆”？",
+     "link": "https://www.tmtpost.com/8254401.html",
+     "pubDate": "Sun, 27 Dec 2026 19:38:15 +0800",
+     "summary": "风浪不会停，但中国企业正从“借风出海”走向“与风浪共舞”……",
+     "source": "钛媒体",
+     "zh": "复盘2026中国企业出海，“外地媳妇”终于成了“本地婆”？"
+    },
+    {
      "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
      "link": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
      "pubDate": "Sun, 27 Dec 2026 11:30:00 +0000",
@@ -1848,62 +1904,6 @@ window.INDUSTRY_DATA = {
      "summary": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
      "source": "WIRED",
      "zh": "The Best Air Quality Monitor for Outdoors and Indoors in 2026"
-    },
-    {
-     "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
-     "link": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
-     "pubDate": "Sun, 27 Dec 2026 11:00:00 +0000",
-     "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
-     "source": "WIRED",
-     "zh": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn"
-    },
-    {
-     "title": "Vibe Printing Is the Future of Manufacturing",
-     "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-     "pubDate": "Sun, 27 Dec 2026 11:00:00 +0000",
-     "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
-     "source": "WIRED",
-     "zh": "Vibe Printing Is the Future of Manufacturing"
-    },
-    {
-     "title": "施乐打印机被认为能帮助抵御网络攻击而股价上涨",
-     "link": "https://www.solidot.org/story?sid=86267",
-     "pubDate": "Sun, 27 Dec 2026 18:33:06 +0800",
-     "summary": "对 AI 辅助网络攻击的担忧意外推动施乐股价大幅上涨。部分企业高管已要求员工在发生可能的网络故障前，将重要文件打印出来。施乐受打印需求可能回升这一预期影响而股价在 2026 年 12 月 21 日飙升 42.7%。但施乐的股价已经跌至 1 美元以下，因此实际并没有上涨多少。2006 年 12 月，施乐股价约为 44.66 美元；而到 2026 年 12 月 21 日，股价跌至 0.76 美元。到 2026 年 12 月 23 日，施乐的股价涨至 1.27 美元。",
-     "source": "Solidot",
-     "zh": "施乐打印机被认为能帮助抵御网络攻击而股价上涨"
-    },
-    {
-     "title": "Climate Change Is Coming for Your Cup of Coffee",
-     "link": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
-     "pubDate": "Sun, 27 Dec 2026 10:30:00 +0000",
-     "summary": "With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.",
-     "source": "WIRED",
-     "zh": "Climate Change Is Coming for Your Cup of Coffee"
-    },
-    {
-     "title": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (Tabby Kinder/Financial Times)",
-     "link": "https://www.techmeme.com/261227/p7#a261227p7",
-     "pubDate": "Sun, 27 Dec 2026 05:01:03 -0500",
-     "summary": "Tabby Kinder / Financial Times : Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX &nbsp; &mdash;&nbsp; Financial institutions are under particularly intense fire amid soaring corporate cybe",
-     "source": "Techmeme",
-     "zh": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (Tabby Kinder/Financial Times)"
-    },
-    {
-     "title": "EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序",
-     "link": "https://www.solidot.org/story?sid=86266",
-     "pubDate": "Sun, 27 Dec 2026 17:47:53 +0800",
-     "summary": "流行种子下载站 EZTV 被黑客入侵，基本上所有电视节目文件都被替换为 Windows 恶意程序。EZTV 网站托管的种子文件磁力链接被纂改指向恶意 .zip 文件。该 .zip 文件包含了一个 Windows 程序和一个 readme 文件。 VirusTotal 的自动化分析显示该 .zip 文件中隐藏的代码会从远程服务器下载第二个文件并运行。目前尚不清楚这第二个文件的具体用途。大部分安全软件目前尚未能正确识别该 .zip 文件为恶意程序。EZTV 不是近期唯一遭到攻击的下载站，Vimm’s Lair、Ziperto 等下载站都遭到了类似的攻击。攻击者被认为使用了自动化工具如 ARTEX。",
-     "source": "Solidot",
-     "zh": "EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序"
-    },
-    {
-     "title": "巴西站点素材本地化后，关税信息反而拉低转化？",
-     "link": "https://www.baijing.cn/question/639713",
-     "pubDate": "Sun, 27 Dec 2026 08:37:32 +0000",
-     "summary": "在巴西做家居小件跨境电商，月投约3万美元，素材刚本地化到第三版。葡萄牙语配音+本地模特后点击率涨了18%，但详情页一写明“进口关税由买家承担”，加购率从4.2%掉到2.6%。已经试过把税费拆到结算页、在素材里加“含税到手价”标签，转化仍没回来。卡在素材到底该不该前置讲清关税和清关时效，还是只讲产品本身？想听同行怎么判断这个取舍。",
-     "source": "白鲸出海",
-     "zh": "巴西站点素材本地化后，关税信息反而拉低转化？"
     }
    ]
   },
@@ -1913,6 +1913,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Can iOS 27.3 accurately guess your age based on your health habits?",
+     "link": "https://www.engadget.com/2353380/can-ios-27-3-guess-age-based-on-health-habits/",
+     "pubDate": "Sun, 27 Dec 2026 16:45:00 +0000",
+     "summary": "Apple's new Health Age measurement looks at data collected in the Health app and from your Apple Watch to determine how you're aging.",
+     "source": "Engadget",
+     "zh": "Can iOS 27.3 accurately guess your age based on your health habits?"
+    },
     {
      "title": "What is NAS used for and is it worth having in your home?",
      "link": "https://www.engadget.com/2353363/what-nas-used-for-worth-having-home-explained/",
@@ -1960,14 +1968,6 @@ window.INDUSTRY_DATA = {
      "summary": "Idle Android phones keep checking nearby signals, which can drain battery and weaken privacy. Find out why it happens and which menus on your device control it.",
      "source": "Engadget",
      "zh": "How to block your Android from always scanning for Wi-Fi and Bluetooth"
-    },
-    {
-     "title": "What you need to know about selling solar power back to the grid",
-     "link": "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained/",
-     "pubDate": "Sun, 27 Dec 2026 15:15:00 +0000",
-     "summary": "Thinking about roof panels? Before you count on checks from the utility, look at what it costs to plug in and how the evening price of electricity works.",
-     "source": "Engadget",
-     "zh": "What you need to know about selling solar power back to the grid"
     },
     {
      "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
@@ -2162,6 +2162,14 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+     "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+     "pubDate": "Sun, 27 Dec 2026 16:45:00 GMT",
+     "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+     "source": "MarketWatch",
+     "zh": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?"
+    },
+    {
      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
      "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
      "pubDate": "Sun, 27 Dec 2026 16:25:00 GMT",
@@ -2258,44 +2266,12 @@ window.INDUSTRY_DATA = {
      "zh": "Iran&apos;s nuclear activities are &apos;stronger than before,&apos; atomic energy chief says"
     },
     {
-     "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-     "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-     "pubDate": "Sun, 27 Dec 2026 13:15:00 GMT",
-     "summary": "“Her employer does not offer any retirement plan.”",
-     "source": "MarketWatch",
-     "zh": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?"
-    },
-    {
-     "title": "12月27日晚间央视新闻联播要闻集锦",
-     "link": "https://finance.eastmoney.com/news/1345,202612273965265057.html",
-     "pubDate": "Sun, 27 Dec 2026 21:00:22 +0800",
-     "summary": "今日摘要 习近平总书记指出，主动扩大优质服务进口，鼓励扩大知识密集型服务出口，以中国大市场机遇为世界提供新的发展动力，以高质量发展为全球提供更多更好的中国服务。今年以来，我国服务贸易保持较快增长，结构持续向优，为加快建设贸易强国提供有力支撑。 中央军委表彰全军装备保障先进单位和先进个人。 今年1—11月份规模以上工业企业利润同比增长14.8%。 我国油气产业韧性持续提升，有力保障能源安全。 今年以来，我国强化黑土地保护科技支撑，黑土地质量得到有效提升。 元旦将至，各地节前消费市场持续升温。 古巴国家主席称，古巴清楚面临的挑战和可能遭受侵略的潜在危险，古巴不会投降，也不会措手不及。美媒称，美军在",
-     "source": "东方财富资讯",
-     "zh": "12月27日晚间央视新闻联播要闻集锦"
-    },
-    {
      "title": "储值账户运营Ⅱ类新规出台 多用途预付卡回归小额便民本源",
      "link": "http://www.eeo.com.cn/2026/1227/1142663.shtml",
      "pubDate": "Sun, 27 Dec 2026 20:52:15 +0800",
      "summary": "12月25日，中国人民银行发布《储值账户运营Ⅱ类（预付卡发行与受理）业务管理办法》（以下简称《办法》），自2027年6月1日起施行。《办法》共七章五十七条，对多用途预付卡发行、受理、充值、使用、赎回、监督管理和消费者权益保护等作出系统规定。 修订体现在四个方面 所谓储值账户运营Ⅱ类业务，是指非银行支付机构发行预付卡，自行签约和管理特约商户，在特约商户按约定受理预付卡后，为特约商户、预付卡持卡人...",
      "source": "经济观察网",
      "zh": "储值账户运营Ⅱ类新规出台 多用途预付卡回归小额便民本源"
-    },
-    {
-     "title": "银行防火墙没破 多家支付机构却被AI黑客“抄后门”？知名机构紧急通知：必要时关闭银企直联支付结算服务！专家分析",
-     "link": "https://finance.eastmoney.com/news/1345,202612273965269384.html",
-     "pubDate": "Sun, 27 Dec 2026 20:44:55 +0800",
-     "summary": "近日，有媒体报道称，超50家第三方支付机构的银企直联业务端口及相关结算账户遭到AI黑客集中入侵，个别企业账户数百万元资金被盗划，最近的一波攻击发生在12月24日夜间。 12月27日，多家支付机构向《每日经济新闻》记者证实，近日确实受到了攻击。有机构人士表示，“确实有攻击，不只一天了，尤其集中在某一时间段。”另有机构人士称，“12月以来，我们的确受到了攻击，但通过系统防控和安全认证，确保了资金和信息安全。” 据记者了解，银企直联业务的网银接口多通过金蝶等ERP系统对接。日前，金蝶软件（中国）有限公司（以下简称金蝶）在其紧急通知中提及，“近期， 网络安全 风险严峻，接最新金融监管机构及多家 银行 ",
-     "source": "东方财富资讯",
-     "zh": "银行防火墙没破 多家支付机构却被AI黑客“抄后门”？知名机构紧急通知：必要时关闭银企直联支付结算服务！专家分析"
-    },
-    {
-     "title": "AI黑客来袭 银企直联遭攻击！多家机构紧急提示",
-     "link": "https://hk.eastmoney.com/news/11362,202612273965260667.html",
-     "pubDate": "Sun, 27 Dec 2026 20:23:00 +0800",
-     "summary": "AI时代黑客攻击效率升级，相关银企直联通道成为重点目标，近期多家 银行 、软件厂商密集发布安全 风险提示 。 券商中国记者从多方渠道了解到，今年12月中旬以来，针对用友、金蝶等涉及企业管理软件厂商产品的反序列化饱和扫荡持续升级，近期更有自动化探针在密集试探银企常用的报文接口。 12月下旬，已有多家 银行 向对公客户密集提示银企直联通道风险，部分企业选择暂停自动付款。据行业人士描述， 已有企业运维、财务人员紧急前往机房切断银企直联前置机网络 ——这不是演练，而是在出现资金未经审批被划转风险后的应急处置。 攻击手法升级：AI“看懂代码”后直接转走资金 从事 网络安全 的IT运维人士向券商中国记者直",
-     "source": "东方财富资讯",
-     "zh": "AI黑客来袭 银企直联遭攻击！多家机构紧急提示"
     },
     {
      "title": "视涯科技：董事长提议以10000万元至20000万元回购公司股份",
@@ -2312,30 +2288,6 @@ window.INDUSTRY_DATA = {
      "summary": "全球央行购金潮仍在延续，但增持逻辑正在发生变化：未来可能有更多国家加入购金行列，但随着部分先行买家逐渐接近配置目标，各国购金行为将更加分散，也更加看重价格。 东方汇理投资研究院（Amundi Investment Institute）近日发布报告指出，近期黄金回调主要受到美联储政策预期重新定价、美元走强及市场仓位拥挤等短期因素影响，中长期投资需求并未明显恶化。 报告预计，未来几年全球央行年度购金需求仍可能维持在约1000吨，但增量买家将更多来自新兴市场。与此同时，部分先行买家已经积累了较高的黄金储备，继续大规模增持的意愿可能下降。 在Amundi看来， 全球央行购金正进入新阶段：参与国家可能增",
      "source": "华尔街见闻",
      "zh": "更多央行或加入购金行列，但每家买得更少，也更看重价格"
-    },
-    {
-     "title": "12月27日晚间沪深上市公司重大事项公告最新快递",
-     "link": "https://finance.eastmoney.com/news/1345,202612273965253897.html",
-     "pubDate": "Sun, 27 Dec 2026 19:30:37 +0800",
-     "summary": "沪深两市多家上市公司12月27日晚间发布公司公告，以下为重要公告汇总。 【品大事】 德明利 ：增资宏祺芯已完成工商变更登记，公司持股7.05% 德明利 披露投资进展公告，公司已与深圳市宏祺芯科技有限责任公司（简称“宏祺芯”）签订增资认购协议、战略合作协议；公司关联方杜铁军、深圳市铭宏芯企业管理合伙企业（有限合伙）已与宏祺芯签订增资认购协议。截至公告披露日，宏祺芯已办理完成本轮融资的相关工商变更登记手续。宏祺芯本轮融资完成后，公司持股比例为7.054674%。本次投资及战略合作将有助于加强双方“主控芯片＋存储晶圆制造”的产业链互补优势，共同推动新型存储器规模化量产及产业化落地。 冀中能源 ：收到",
-     "source": "东方财富资讯",
-     "zh": "12月27日晚间沪深上市公司重大事项公告最新快递"
-    },
-    {
-     "title": "融资资金出逃股曝光（附名单）",
-     "link": "https://stock.eastmoney.com/news/11134,202612273965246341.html",
-     "pubDate": "Sun, 27 Dec 2026 19:25:00 +0800",
-     "summary": "近一周（12月18日至24日），A股融资余额窄幅震荡，由2.2万亿元上方小幅回落至最新的21845.53亿元。融资资金呈现净偿还态势，金额合计 225.15亿元 。 融资净偿还方面， 电子 金额排在首位，为61.08亿元； 通信 随后，净偿还额34.98亿元； 银行 、 机械设备 、 电力 设备、 计算机 和 非银金融 净偿还额均超过10亿元。融资净买入方面， 公用事业 、 医药生物 逾亿元，分别为2.86亿元、1.16亿元。 融资资金大举买入国产GPU龙头 个股方面， 27股融资净买入额超过1亿元 。 摩尔线程-U 、 九安医疗 、 宇信科技 、 双环传动 、 电科网安 、 长鑫科技 排名前",
-     "source": "东方财富资讯",
-     "zh": "融资资金出逃股曝光（附名单）"
-    },
-    {
-     "title": "IPO年终观察室｜问询、过会阶段卡壳 越疆科技等超50家公司还在闯关",
-     "link": "https://stock.eastmoney.com/news/11134,202612273965250939.html",
-     "pubDate": "Sun, 27 Dec 2026 18:55:47 +0800",
-     "summary": "2026年以来，A股新股上市节奏加快，超140只新股鸣锣上市，宇树科技、羲禾科技、 盛合晶微 等公司自IPO获受理到上市历时不足200天。但热闹之外，也有部分企业IPO“掉队”，在问询、过会阶段停滞已久。 经梳理，排队上市企业中，麦田能源、德耐尔、恒润达生、孕婴世界等46宗IPO早在2026年以前便进入问询阶段，至今未等到上会机会；越疆科技、雅图高新、广泰真空等5家公司IPO虽已于今年8月前上会获得通过，却迟迟未提交注册，进度落后于同期过会的其他企业。北京商报记者注意到，上述 51家IPO公司 中，半数公司系2025年6月扎堆申报。 多家公司卡在“问询关” 沪深北交易所的IPO排队公司中，冈智",
-     "source": "东方财富资讯",
-     "zh": "IPO年终观察室｜问询、过会阶段卡壳 越疆科技等超50家公司还在闯关"
     },
     {
      "title": "AI答对了也不一定老实，OpenAI开始花钱请外援查“作弊”",
@@ -2400,6 +2352,54 @@ window.INDUSTRY_DATA = {
      "summary": "Stocks seen as protection against downturns have soared as AI rally has unwound",
      "source": "Financial Times",
      "zh": "Wall Street’s value stocks beat growth by widest margin in decades"
+    },
+    {
+     "title": "Can a bit more discipline liberate me in 2027?",
+     "link": "https://www.ft.com/content/ef5e73f0-06ce-4eda-b3c8-7f2d0a279f43?syn-25a6b1a6=1",
+     "pubDate": "Sun, 27 Dec 2026 05:00:20 GMT",
+     "summary": "In the age of AI, GLP-1 drugs and endless distraction, doing difficult things can set us free",
+     "source": "Financial Times",
+     "zh": "Can a bit more discipline liberate me in 2027?"
+    },
+    {
+     "title": "Inside Ukraine’s $12bn scam call centre industry",
+     "link": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
+     "pubDate": "Sun, 27 Dec 2026 05:00:11 GMT",
+     "summary": "In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job. But he had walked into a criminal underworld",
+     "source": "Financial Times",
+     "zh": "Inside Ukraine’s $12bn scam call centre industry"
+    },
+    {
+     "title": "Gazans repay loans for destroyed homes",
+     "link": "https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1",
+     "pubDate": "Sun, 27 Dec 2026 05:00:11 GMT",
+     "summary": "Palestinian banks are deducting payments for assets that often no longer exist",
+     "source": "Financial Times",
+     "zh": "Gazans repay loans for destroyed homes"
+    },
+    {
+     "title": "Japan’s infrastructure ‘time bombs’",
+     "link": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
+     "pubDate": "Sun, 27 Dec 2026 02:00:10 GMT",
+     "summary": "A spending squeeze and labour shortages are making it harder to maintain ageing networks",
+     "source": "Financial Times",
+     "zh": "Japan’s infrastructure ‘time bombs’"
+    },
+    {
+     "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+     "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+     "pubDate": "Sat, 26 Dec 2026 21:04:40 GMT",
+     "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+     "source": "CNBC",
+     "zh": "U.S. Navy warship spotted off Cuba as fears of a strike grow"
+    },
+    {
+     "title": "Gold to bounce back in 2027 after record selloff: FT survey",
+     "link": "https://seekingalpha.com/news/4686749-gold-to-bounce-back-in-2027-after-record-selloff?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 26 Dec 2026 14:25:10 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Gold to bounce back in 2027 after record selloff: FT survey"
     }
    ]
   },

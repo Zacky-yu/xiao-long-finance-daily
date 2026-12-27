@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/27 14:11:47",
+ "generated_at": "2026/12/27 14:31:50",
  "recent_days": 7,
  "industries": [
   {
@@ -9,14 +9,6 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
-    {
-     "title": "Meet Orion: A New Superhuman Optimization Software",
-     "link": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
-     "pubDate": "Sun, 27 Dec 2026 05:43:54 +0000",
-     "summary": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems. The post Meet Orion: A New Superhuman Optimization Software appeared first on MarkTechPost .",
-     "source": "MarkTechPost",
-     "zh": "Meet Orion: A New Superhuman Optimization Software"
-    },
     {
      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -56,14 +48,6 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | ZeR0 编辑 | 漠影 智东西12月26日报道，在CES 2027开幕前夕，谷歌中国大客户部行业副总裁Katherine Zhang与智东西等媒体进行交流，分享了谷歌对中国智能硬件出海下一程的最新观察与助力。 “AI Search（AI搜索）是最大的变化。”Katherine谈道，从挖掘潜在消费需求、借助YouTube创作者拓展用户群体，到将广告融入AI多轮对话，谷歌正将其在搜索、视频、广告和AI领域的能力串联起来，帮助中国智能硬件走进更多海外普通家庭。 Katherine告诉智东西，谷歌正在推进智能体电商（ Agentic Commerce ），已有一些中国出海客户在积极",
      "source": "智东西",
      "zh": "中国智能硬件出海迎下一轮机会，谷歌掏独家经验教你避坑"
-    },
-    {
-     "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
-     "link": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
-     "pubDate": "Sat, 26 Dec 2026 11:16:24 +0000",
-     "summary": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks. The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTechPost .",
-     "source": "MarkTechPost",
-     "zh": "From Decision Models to World Models: Top 20 AI Technologies of 2026"
     },
     {
      "title": "梁圣送圣诞惊喜，DeepSeek API能图搜了！曝V5进入最后训练",
@@ -248,6 +232,22 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "谷歌AI同事研发指南"
+    },
+    {
+     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+     "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+     "pubDate": "Thu, 24 Dec 2026 22:32:42 +0000",
+     "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+     "source": "TechCrunch AI",
+     "zh": "In defense of OpenAI’s anti-capitalist poet AI agents"
+    },
+    {
+     "title": "Why tech made us feel insane this year",
+     "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+     "pubDate": "Thu, 24 Dec 2026 16:01:28 +0000",
+     "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+     "source": "TechCrunch AI",
+     "zh": "Why tech made us feel insane this year"
     }
    ]
   },
@@ -474,14 +474,6 @@ window.INDUSTRY_DATA = {
      "zh": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience"
     },
     {
-     "title": "Congress Is Sleepwalking Into War With China",
-     "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
-     "pubDate": "Wed, 23 Dec 2026 14:03:11 GMT",
-     "summary": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
-     "source": "SemiAnalysis",
-     "zh": "Congress Is Sleepwalking Into War With China"
-    },
-    {
      "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
      "link": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
      "pubDate": "Wed, 23 Dec 2026 13:00:00 +0000",
@@ -496,6 +488,14 @@ window.INDUSTRY_DATA = {
      "summary": "Navitas Semiconductor Corp of Torrance, CA, USA — which provides GaNFast gallium nitride (GaN), GeneSiC silicon carbide (SiC) power semiconductors and integrated voltage regulator (IVR) technologies — says that the United States District Court for the District of Delaware stayed litigation between i",
      "source": "Semiconductor Today",
      "zh": "Wolfspeed’s patent infringement lawsuit against Navitas paused for patent office reexaminations"
+    },
+    {
+     "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+     "link": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:51 +0000",
+     "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
     }
    ]
   },
@@ -1306,6 +1306,14 @@ window.INDUSTRY_DATA = {
      "zh": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel"
     },
     {
+     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
+     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
+    },
+    {
      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
      "pubDate": "Thu, 24 Dec 2026 13:35:32 +0000",
@@ -1354,6 +1362,14 @@ window.INDUSTRY_DATA = {
      "zh": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars"
     },
     {
+     "title": "Humanity now has its first Fully Recoverable Rocket",
+     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
+     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Humanity now has its first Fully Recoverable Rocket"
+    },
+    {
      "title": "2026 Wrapped: Funding Boom",
      "link": "https://payloadspace.com/2026-wrapped-funding-boom/",
      "pubDate": "Wed, 23 Dec 2026 13:30:00 +0000",
@@ -1368,6 +1384,14 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
      "source": "Spaceflight Now",
      "zh": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher"
+    },
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
+     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship"
     },
     {
      "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
@@ -1408,6 +1432,14 @@ window.INDUSTRY_DATA = {
      "summary": "When news broke this year that SpaceX would reportedly be pausing rideshare missions—and retiring its Falcon 9 rocket—the industry realized it would soon be facing a launch crunch. The post 2026 Wrapped: Launch Crunch appeared first on Payload .",
      "source": "Payload",
      "zh": "2026 Wrapped: Launch Crunch"
+    },
+    {
+     "title": "International Space Station down to one coolant loop after failure",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
+     "pubDate": "Tue, 22 Dec 2026 05:26:53 +0000",
+     "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "International Space Station down to one coolant loop after failure"
     },
     {
      "title": "Arianespace launch of Metop-SGB1 delayed to January",
@@ -1642,6 +1674,46 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "USPTO tries dismantling inter partes review, boosting patent trolls; Sec. of Commerce Lutnick has 50+ patents pending, and his kids&apos; firm sues with his patents (Mike Masnick/Techdirt)",
+     "link": "https://www.techmeme.com/261227/p4#a261227p4",
+     "pubDate": "Sun, 27 Dec 2026 01:25:00 -0500",
+     "summary": "Mike Masnick / Techdirt : USPTO tries dismantling inter partes review, boosting patent trolls; Sec. of Commerce Lutnick has 50+ patents pending, and his kids' firm sues with his patents &nbsp; &mdash;&nbsp; Over the past couple years we've been covering how the Trump US Patent and Trademark Office (",
+     "source": "Techmeme",
+     "zh": "USPTO tries dismantling inter partes review, boosting patent trolls; Sec. of Commerce Lutnick has 50+ patents pending, and his kids&apos; firm sues with his patents (Mike Masnick/Techdirt)"
+    },
+    {
+     "title": "沙特阿联酋COD签收率卡在62%，拒收和回款周期怎么一起压？",
+     "link": "https://www.baijing.cn/question/639705",
+     "pubDate": "Sun, 27 Dec 2026 06:22:19 +0000",
+     "summary": "我们在沙特和阿联酋跑轻小件家居，团队8人，日均COD单量约600单，用SMSA和Aramex发货，货到付款签收率长期卡在62%，拒收件退回仓要7-10天，回款周期被拉到25天以上，现金流很紧。已试过发货前WhatsApp确认地址、加收定金，签收只涨了5个点。到底该在派送前做确认，还是改预付加补贴？判断标准看哪几个数据？",
+     "source": "白鲸出海",
+     "zh": "沙特阿联酋COD签收率卡在62%，拒收和回款周期怎么一起压？"
+    },
+    {
+     "title": "Circle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle&apos;s Arc blockchain (Ben Weiss/Bloomberg)",
+     "link": "https://www.techmeme.com/261227/p3#a261227p3",
+     "pubDate": "Sun, 27 Dec 2026 01:20:01 -0500",
+     "summary": "Ben Weiss / Bloomberg : Circle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle's Arc blockchain &nbsp; &mdash;&nbsp; Stablecoin issuer Circle Internet Group Inc. is committing $300 million to a partnership with Va",
+     "source": "Techmeme",
+     "zh": "Circle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle&apos;s Arc blockchain (Ben Weiss/Bloomberg)"
+    },
+    {
+     "title": "企业志｜OpenEvidence，美国医生最喜欢的AI医疗产品",
+     "link": "https://www.huxiu.com/article/4917361.html?f=rss",
+     "pubDate": "Sun, 27 Dec 2026 14:17:52 +0800",
+     "summary": "本文来自微信公众号： 山甲实验室 ，作者：你好，我们是，原文标题：《企业志｜OpenEvidence，美国医生最喜欢的AI医疗产品》 2026年，全球AI医疗产业正在经历一场从技术竞争走向产业生态竞争的变革。 作为这一轮AI医疗浪潮中最具代表性的垂直医疗企业之一，OpenEvidence在今年9月的融资中估值达到150亿美元。 与此同时，自今年4月起，山甲实验室持续对OE开展医生端AI医疗测评。 作为「山甲企业志」系列的第一篇文章，我们将从AI医疗布局、产品力表现及商业化探索三个维度，回顾OpenEvidence的2026年。 01 从医学知识入口到临床工作流 纵观OpenEvidence这一",
+     "source": "虎嗅",
+     "zh": "企业志｜OpenEvidence，美国医生最喜欢的AI医疗产品"
+    },
+    {
+     "title": "Kawasaki Heavy Industries&apos; CEO calls humanoids \"almost meaningless\" in mass production tasks, arguing general-purpose robots cannot beat specialized hardware (Harry Dempsey/Financial Times)",
+     "link": "https://www.techmeme.com/261227/p2#a261227p2",
+     "pubDate": "Sun, 27 Dec 2026 01:15:44 -0500",
+     "summary": "Harry Dempsey / Financial Times : Kawasaki Heavy Industries' CEO calls humanoids &ldquo;almost meaningless&rdquo; in mass production tasks, arguing general-purpose robots cannot beat specialized hardware &nbsp; &mdash;&nbsp; Robots' ability to shake up manufacturing is far from certain, says Kawasak",
+     "source": "Techmeme",
+     "zh": "Kawasaki Heavy Industries&apos; CEO calls humanoids \"almost meaningless\" in mass production tasks, arguing general-purpose robots cannot beat specialized hardware (Harry Dempsey/Financial Times)"
+    },
+    {
      "title": "主创集体出走、自研IP搁置：白金工作室，正在努力生存下去",
      "link": "https://www.huxiu.com/article/4917293.html?f=rss",
      "pubDate": "Sun, 27 Dec 2026 14:01:37 +0800",
@@ -1754,18 +1826,10 @@ window.INDUSTRY_DATA = {
      "zh": "吴永辉，意难平"
     },
     {
-     "title": "没人能责备许艺馨",
-     "link": "https://www.huxiu.com/article/4917355.html?f=rss",
-     "pubDate": "Sun, 27 Dec 2026 13:18:20 +0800",
-     "summary": "本文来自微信公众号： 嬉笑创客 ，作者：CB 上个月我因为陪娃玩第一次玩了攀岩，在爬到最顶端后，往下降的时候需要往后一蹬，纵身一跃。在那一刹那人感觉到的是一种毫无保护的失重感。要往下跳是需要克服巨大的人性本能的，尽管明知道自己有安全绳的保护，也已经一遍遍看了其他人的示范。 这种本能的恐惧会使得无论成人还是儿童在第一次跳下去之前都不由自主地手脚发抖，还有的实在克服不了自己的恐惧，只好一级一级地往下爬。 我仅仅从自己的体验出发，就能稍微想象到许艺馨学妹在生命的最后时刻要面临多大的生理恐惧。至于她又经历了怎样的情绪崩溃和人生价值的破灭，我实在难以想象。 有人苛责她缺乏勇气，但我很难相信一个完全缺乏勇",
-     "source": "虎嗅",
-     "zh": "没人能责备许艺馨"
-    },
-    {
      "title": "Europe builds world-class EVs – but will Americans pay the price?",
      "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
      "pubDate": "Sun, 27 Dec 2026 05:12:31 +0000",
-     "summary": "Article URL: https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs Comments URL: https://news.ycombinator.com/item?id=51070619 Points: 15 # Comments: 1",
+     "summary": "Article URL: https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs Comments URL: https://news.ycombinator.com/item?id=51070619 Points: 18 # Comments: 2",
      "source": "Hacker News",
      "zh": "Europe builds world-class EVs – but will Americans pay the price?"
     },
@@ -1797,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
      "link": "https://tianxingwu.github.io/pages/WorldFlow/",
      "pubDate": "Sun, 27 Dec 2026 04:36:46 +0000",
-     "summary": "Article URL: https://tianxingwu.github.io/pages/WorldFlow/ Comments URL: https://news.ycombinator.com/item?id=51070392 Points: 19 # Comments: 2",
+     "summary": "Article URL: https://tianxingwu.github.io/pages/WorldFlow/ Comments URL: https://news.ycombinator.com/item?id=51070392 Points: 22 # Comments: 2",
      "source": "Hacker News",
      "zh": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space"
     },
@@ -1805,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "New Model Decay",
      "link": "https://jeremycai.com/writing/new-model-decay",
      "pubDate": "Sun, 27 Dec 2026 04:25:33 +0000",
-     "summary": "Article URL: https://jeremycai.com/writing/new-model-decay Comments URL: https://news.ycombinator.com/item?id=51070318 Points: 29 # Comments: 24",
+     "summary": "Article URL: https://jeremycai.com/writing/new-model-decay Comments URL: https://news.ycombinator.com/item?id=51070318 Points: 30 # Comments: 27",
      "source": "Hacker News",
      "zh": "New Model Decay"
     },
@@ -1821,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
      "link": "https://osaidefense.org/",
      "pubDate": "Sun, 27 Dec 2026 04:16:32 +0000",
-     "summary": "Article URL: https://osaidefense.org/ Comments URL: https://news.ycombinator.com/item?id=51070257 Points: 24 # Comments: 1",
+     "summary": "Article URL: https://osaidefense.org/ Comments URL: https://news.ycombinator.com/item?id=51070257 Points: 39 # Comments: 1",
      "source": "Hacker News",
      "zh": "OSAI Defense: AI You Control, Not AI That Controls You"
     },
@@ -1829,23 +1893,15 @@ window.INDUSTRY_DATA = {
      "title": "Parrot – Find tests that pass without testing anything",
      "link": "https://github.com/ghassan-gaidi/parrot",
      "pubDate": "Sun, 27 Dec 2026 04:11:48 +0000",
-     "summary": "Article URL: https://github.com/ghassan-gaidi/parrot Comments URL: https://news.ycombinator.com/item?id=51070233 Points: 13 # Comments: 1",
+     "summary": "Article URL: https://github.com/ghassan-gaidi/parrot Comments URL: https://news.ycombinator.com/item?id=51070233 Points: 14 # Comments: 1",
      "source": "Hacker News",
      "zh": "Parrot – Find tests that pass without testing anything"
-    },
-    {
-     "title": "孟加拉站投放CPA涨到2.8美元后，物流时效还能撑住利润吗？",
-     "link": "https://www.baijing.cn/question/639699",
-     "pubDate": "Sun, 27 Dec 2026 03:58:51 +0000",
-     "summary": "我们做3C配件，Daraz孟加拉站起量中，8人团队，月投放约1.2万美元。近两周CPA从1.9美元涨到2.8美元，同时达卡以外订单的配送时效从承诺5天拉长到9天，签收率掉了约6个百分点，退货和客诉一起上来。已经试过把预算集中到时效稳定的达卡城区、跟平台物流换更贵的线路，但CPA没降下来，利润被时效和投放两头夹。现在卡在要不要继续加投冲单量，还是先压投放等时效恢复。按你们经验，这种市场物流时效和CPA的平衡点怎么判断？",
-     "source": "白鲸出海",
-     "zh": "孟加拉站投放CPA涨到2.8美元后，物流时效还能撑住利润吗？"
     },
     {
      "title": "Dither is a programming language for creative coding",
      "link": "https://dither-lang.netlify.app/",
      "pubDate": "Sun, 27 Dec 2026 03:57:34 +0000",
-     "summary": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 30 # Comments: 2",
+     "summary": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 32 # Comments: 2",
      "source": "Hacker News",
      "zh": "Dither is a programming language for creative coding"
     },
@@ -1856,30 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "毛利率在下行，客户高度集中，应收账款激增。",
      "source": "钛媒体",
      "zh": "收入翻倍，毛利率跌到16%：富特科技上市两年三个月再赴港"
-    },
-    {
-     "title": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
-     "link": "https://www.tmtpost.com/8252991.html",
-     "pubDate": "Sun, 27 Dec 2026 10:24:07 +0800",
-     "summary": "人类指令不足3%，Anthropic要管束十倍大的AI“影子公司”。",
-     "source": "钛媒体",
-     "zh": "驻场Anthropic三个月，METR发现85%攻击穿透监控"
-    },
-    {
-     "title": "未来会不会出现“天网灭世”，2027年可能是关键奇点",
-     "link": "https://www.tmtpost.com/8254224.html",
-     "pubDate": "Sun, 27 Dec 2026 09:17:58 +0800",
-     "summary": "人类应该利用这个时间窗口做什么？",
-     "source": "钛媒体",
-     "zh": "未来会不会出现“天网灭世”，2027年可能是关键奇点"
-    },
-    {
-     "title": "孙正义，危如累卵",
-     "link": "https://www.tmtpost.com/8253999.html",
-     "pubDate": "Sun, 27 Dec 2026 09:17:53 +0800",
-     "summary": "如今的AI融资市场，让他想起了26年前的互联网泡沫。",
-     "source": "钛媒体",
-     "zh": "孙正义，危如累卵"
     }
    ]
   },
@@ -2138,11 +2170,43 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+     "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+     "pubDate": "Sun, 27 Dec 2026 06:27:00 GMT",
+     "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+     "source": "MarketWatch",
+     "zh": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
+    },
+    {
+     "title": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？",
+     "link": "https://wallstreetcn.com/articles/3788988",
+     "pubDate": "Sun, 27 Dec 2026 14:09:17 +0800",
+     "summary": "AI基础设施投资热潮仍在持续，但巨额资本开支正给科技巨头带来越来越沉重的现金流压力。随着数据中心、芯片和算力基础设施投入不断增加，科技巨头的经营现金流已难以覆盖投资支出，融资需求也随之攀升。 摩根大通最新发布的报告显示， Alphabet、亚马逊、Meta、SpaceX、微软和甲骨文六家公司2026年至2028年合计自由现金流缺口约9300亿美元，其中2027年缺口最大，达到4750亿美元。该行预计，六家公司要到2029年才能实现合计自由现金流转正，届时盈余约1310亿美元，但这一结果高度依赖SpaceX的贡献。 从资本开支来看，六家公司2026年合计资本开支预计接近翻倍，达到9140亿美元；",
+     "source": "华尔街见闻",
+     "zh": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？"
+    },
+    {
+     "title": "周末要闻汇总：证监会与央行、国资委等交流 谋划出台更多增量政策",
+     "link": "https://finance.eastmoney.com/news/1345,202612273965194558.html",
+     "pubDate": "Sun, 27 Dec 2026 14:00:09 +0800",
+     "summary": "本周末影响市场的重要资讯有：证监会与央行、国资委等交流，加力发挥“国家队”稳市作用，谋划出台更多增量政策；央行表态维护金融市场稳定运行，完善资本市场稳市机制，提供充足流动性保障；商务部就美拟签署《2026年出口管制现代化法案》答问；外交部称中方已敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制；国家数据局正研究出台相关政策促进词元生产供给；统计局数据显示，1至11月份全国规模以上工业企业利润增长14.8%。 宏观经济 央行：要继续实施适度宽松的货币政策 加强宏观政策统筹协调 提高政策效能 中国人民 银行 货币政策委员会2026年第四季度（总第115次）例会于12月19日召开。会议认为，今",
+     "source": "东方财富资讯",
+     "zh": "周末要闻汇总：证监会与央行、国资委等交流 谋划出台更多增量政策"
+    },
+    {
+     "title": "China&apos;s lookalike cars are forcing Western automakers into a fight on two fronts",
+     "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+     "pubDate": "Sun, 27 Dec 2026 06:00:01 GMT",
+     "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+     "source": "CNBC",
+     "zh": "China&apos;s lookalike cars are forcing Western automakers into a fight on two fronts"
+    },
+    {
      "title": "多所高校发布紧急通知",
      "link": "https://finance.eastmoney.com/news/11158,202612273965194159.html",
      "pubDate": "Sun, 27 Dec 2026 13:49:48 +0800",
      "summary": "“各单位要充分认识当前勒索病毒与AI攻击叠加的严峻形势，摒弃‘不会轮到我’的侥幸心理，切实提高安全意识和底线思维；严格落实 网络安全 主体责任。” 2026年12月25日，徐州工程学院信息化中心在《关于做好 网络安全 防护工作的紧急通知》当中称，近期勒索病毒持续高发，利用AI实施的网络攻击明显增多。 AI生成的钓鱼邮件、深度伪造语音视频、自动化漏洞探测等方式成本低、伪装性强，传统防护手段难以识别，业务系统和 数据中心 成为重点目标。 该校要求，各部门、各学院对所辖业务系统开展一次安全自查，重点核验漏洞补丁、口令强度、开放端口、权限配置和日志留存情况，摸清信息资产底数，做到底数清、责任明；操作系",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "多所高校发布紧急通知"
     },
     {
@@ -2152,38 +2216,6 @@ window.INDUSTRY_DATA = {
      "summary": "汽车纵横全媒体 曾经，在中国汽车圈有句名言，叫“多生儿子好打架”。大意是说通过推出不同的、更贴近消费者需求的车型，去占领各个档次的市场，从而赢得品牌整体的成功。 这句话可以说是早期自主品牌对“多品牌”战略的最初认知——朴素，直白，也带点那个年代特有的草莽气。只是时移世易，今天再提起这句话，圈内人的语气早已变了味。过去谈“多生儿子好打架”，谈的...",
      "source": "经济观察网",
      "zh": "“多生”战略如今在车圈走不通了？"
-    },
-    {
-     "title": "美军舰被拍到出现在古巴近海",
-     "link": "https://finance.eastmoney.com/news/11790,202612273965193844.html",
-     "pubDate": "Sun, 27 Dec 2026 13:31:39 +0800",
-     "summary": "据美国有线电视新闻网12月26日报道，美国政府正在加紧筹备可能对古巴实施的军事行动。有公开飞行数据显示，当天有超过20架美国空军飞机从美国多座军事基地抵达佛罗里达州。该州与古巴的最近距离约150公里。12月24日，有目击者拍摄到一艘美军军舰出现在古巴近海海域。美军南方司令部已于近日证实，美军正在包括古巴附近在内的加勒比海地区进行“训练演习”。(CCTV国际时讯) （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "美军舰被拍到出现在古巴近海"
-    },
-    {
-     "title": "开源策略：当一致预期过于一致",
-     "link": "https://finance.eastmoney.com/news/1344,202612273965193657.html",
-     "pubDate": "Sun, 27 Dec 2026 13:30:44 +0800",
-     "summary": "从显著的分歧，到罕见的一致 三季度投资者对于市场走势的显著分歧，在经历了2026年下半年的持续调整后，在当前已经演变成了相当一致的预期。 有意思的是，当问及2027年A股还有多大的下跌空间？我们得到的答案大多相对乐观。但如果进一步追问，既然认为下跌空间有限，当前位置是否愿意增加权益仓位？得到的答案又大多相对谨慎。当前对于2027年“弱势震荡”的一致预期最有可能错在哪里？假如一致预期大体正确，我们当下又应该如何做投资决策？ 投资者可能判断对了年底指数所处的位置，却低估了年内指数向上的弹性。 其一，海外AI产业的突破、国产替代的突破、内需政策的突破及美债利率的快速下行，均有可能打破“高波震荡”的基",
-     "source": "东方财富股票",
-     "zh": "开源策略：当一致预期过于一致"
-    },
-    {
-     "title": "香江控股加码AI服务 子公司签订5年大模型技术协议",
-     "link": "https://finance.eastmoney.com/news/11219,202612273965193911.html",
-     "pubDate": "Sun, 27 Dec 2026 13:29:00 +0800",
-     "summary": "12月26日， 香江控股 (600162)公告，公司全资子公司广州市香江云瀚科技有限公司（简称“香江云瀚”）近日与关联方深圳香江辞远科技有限公司（简称“香江辞远”）签订《技术服务协议》，由香江云瀚通过API接口方式向香江辞远及其关联方提供 大模型服务 。协议有效期为 5年 ，未约定具体总交易金额，实际费用以香江云瀚的服务完成度和确认后的月度使用账单为准。 公告披露，香江辞远成立于2026年11月27日，注册资本1亿元，主营互联网数据服务、 大数据 服务及技术运维服务等。股权结构方面，深圳市香江裕田未来投资有限公司持有香江辞远75%股权，而 香江控股 控股股东之一致行动人香江集团有限公司持有香江",
-     "source": "东方财富股票",
-     "zh": "香江控股加码AI服务 子公司签订5年大模型技术协议"
-    },
-    {
-     "title": "京沪高铁将首次启用直达列车！全程4小时8分",
-     "link": "https://finance.eastmoney.com/news/1349,202612273965194089.html",
-     "pubDate": "Sun, 27 Dec 2026 13:28:55 +0800",
-     "summary": "【大河财立方消息】 据中国国家铁路集团，12月28日零时起，全国铁路实施2027年一季度列车运行图， 京沪高铁 将 首次开行 北京南至上海虹桥间一站 直达列车 4列，中途不停，全程4小时08分，列车运行时间进一步压缩。 作为全国最繁忙的 高铁 干线之一，全长1318公里的 京沪高铁 如同一条“ 黄金 通道”，串联 京津冀 与长三角两大核心经济圈。 （文章来源：大河财立方）",
-     "source": "东方财富股票",
-     "zh": "京沪高铁将首次启用直达列车！全程4小时8分"
     },
     {
      "title": "SK海力士暗盘拉升，英伟达、英特尔、闪迪暗盘上涨",
@@ -2198,8 +2230,16 @@ window.INDUSTRY_DATA = {
      "link": "https://stock.eastmoney.com/news/11134,202612273965193179.html",
      "pubDate": "Sun, 27 Dec 2026 13:25:00 +0800",
      "summary": "MINIMAX-W 获南向资金抢筹 本周（12月21日至12月24日）港股市场主要股指全线上涨，恒生指数累计涨3.14%，恒生科技指数涨1.94%， 恒生中国企业 指数涨3.11%。据证券时报·数据宝统计，本周 南向资金合计净卖出13.17亿港元 。 从本周上榜成交活跃股名单来看，本周共有23只个股上榜， MINIMAX-W 本周港股通合计买卖总额最高 ，达到258.54亿港元， 智谱 紧随其后，为243.02亿港元，其他还有 腾讯控股 、 中芯国际 本周港股通买卖总额超过100亿港元。 从成交净买入金额来看，本周上榜的成交活跃股获南向资金买卖不一， MINIMAX-W 获南向资金净买入13.",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "南向资金本周爆买这只股 15股持股量环比增长超10%"
+    },
+    {
+     "title": "娃哈哈巢湖工厂已正式关停 一工作36年员工获补偿金22万元！下沙基地将于12月28日复工复产",
+     "link": "https://finance.eastmoney.com/news/1345,202612273965192782.html",
+     "pubDate": "Sun, 27 Dec 2026 13:19:55 +0800",
+     "summary": "娃哈哈又一座老工厂关停了。 12月26日，娃哈哈巢湖工厂一位生产主管向@中国新闻周刊证实，该工厂已经在12月24日关停，绝大多数员工签署了0.6N的离职补偿协议，部分员工的补偿款已经到账。该生产主管在娃哈哈工作了36年，2025年，他的劳动合同由娃哈哈转签至宏胜。如今，过去娃哈哈员工享有的干股分红也已不再发放。他此前月收入超过1万元，11月扣除五险一金后，到手工资仅1700元左右。这位生产主管于12月14日签署了相关协议，其补偿金额为22万元。 与此同时，停产一个多月的娃哈哈杭州下沙基地迎来了一纸复工通知。通知显示：下沙基地的全体员工须于12月28日到岗上班，“逾期未返岗的，自2026年12月",
+     "source": "东方财富资讯",
+     "zh": "娃哈哈巢湖工厂已正式关停 一工作36年员工获补偿金22万元！下沙基地将于12月28日复工复产"
     },
     {
      "title": "全球房地产都在崩盘",
@@ -2248,6 +2288,22 @@ window.INDUSTRY_DATA = {
      "summary": "Palestinian banks are deducting payments for assets that often no longer exist",
      "source": "Financial Times",
      "zh": "Gazans repay loans for destroyed homes"
+    },
+    {
+     "title": "茅台明确2027年代售制“赛马”规则 渠道商佣金最高8%！段永平评论",
+     "link": "https://stock.eastmoney.com/news/11219,202612273965185312.html",
+     "pubDate": "Sun, 27 Dec 2026 12:43:06 +0800",
+     "summary": "茅台明确2027年代售制“赛马”规则。今日，红星资本局获悉，12月26日，2027年 贵州茅台 酒全国渠道商会在贵阳召开，为推动渠道商向品牌运营商转型，茅台提高了2027年代售制茅台酒的渠道商佣金， 最高达到8% 。 ▲ 贵州茅台 酒全国渠道商会现场据 贵州茅台 公众号 茅台集团党委书记、董事长陈华在会上提及，2027年，茅台将推行代售“赛马”激励机制，通过梯度化的佣金政策、省级层面的产品统筹调剂。 茅台酒销售公司党委书记、董事长张旭详细阐述了代售制“赛马”规则：代售合作商按照“ 超额累进 ”方式获取提成，合作商完成基底销售额的佣金按照 5% 计提，在此之上的“激励包”佣金则根据6. 5% 、",
+     "source": "东方财富资讯",
+     "zh": "茅台明确2027年代售制“赛马”规则 渠道商佣金最高8%！段永平评论"
+    },
+    {
+     "title": "“大批军机集合”！美国策划秘密袭击古巴",
+     "link": "https://finance.eastmoney.com/news/11798,202612273965188364.html",
+     "pubDate": "Sun, 27 Dec 2026 12:10:46 +0800",
+     "summary": "据美国方面近日披露，美国政府正加紧谋划对古巴实施军事打击或秘密袭击。当地时间24日，有目击者拍摄到一艘美军军舰出现在古巴近海海域。俄罗斯方面26日援引公开飞行数据报道称，当天大约20架美国空军飞机从美国多座军事基地抵达佛罗里达州。该州与古巴的最近距离约150公里。 当地时间26日，古巴国家主席迪亚斯-卡内尔表示，古巴非常清楚面临的挑战和可能遭受侵略的潜在危险，一直在为此做准备。古巴不会投降，也不会措手不及。 迪亚斯-卡内尔当天在中部城市圣克拉拉市人民政权代表大会会议上作出上述表态。他说，古巴目前不仅面临能源封锁等各种经济压力，还面临一场针对国家未来的心理战和舆论攻势。古巴一贯以智慧和冷静予以应",
+     "source": "东方财富资讯",
+     "zh": "“大批军机集合”！美国策划秘密袭击古巴"
     },
     {
      "title": "全球房价连跌16个季度，为2008年以来最长连续跌幅",
@@ -2306,14 +2362,6 @@ window.INDUSTRY_DATA = {
      "zh": "2027年，当美国新数据中心受阻，谁将受益？"
     },
     {
-     "title": "中国1—11月规模以上工业企业利润增长14.8%，电子行业利润同比增长1.0倍",
-     "link": "https://wallstreetcn.com/articles/3788981",
-     "pubDate": "Sun, 27 Dec 2026 10:02:16 +0800",
-     "summary": "12月27日，国家统计局公布的数据显示，1—11月份，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%。 国家统计局称，11月份，规模以上工业企业利润同比增长4.9%。1—11月份，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%。 电子行业成为工业利润增长的主要支撑，利润同比增长1.0倍，拉动全部规模以上工业企业利润增长10.0个百分点。 数据显示，1—11月份，规模以上工业企业实现营业收入131.27万亿元，同比增长6.6%；营业收入利润率为5.68%，同比提高0.41个百分点。从三大门类看，采矿业利润同比增长38.3%，制造业增长16.4%，电",
-     "source": "华尔街见闻",
-     "zh": "中国1—11月规模以上工业企业利润增长14.8%，电子行业利润同比增长1.0倍"
-    },
-    {
      "title": "Japan’s infrastructure ‘time bombs’",
      "link": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
      "pubDate": "Sun, 27 Dec 2026 02:00:10 GMT",
@@ -2360,22 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "“I cannot get my head around spending.”",
      "source": "MarketWatch",
      "zh": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
-    },
-    {
-     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-     "pubDate": "Sat, 26 Dec 2026 18:45:00 GMT",
-     "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-     "source": "MarketWatch",
-     "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
-    },
-    {
-     "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-     "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-     "pubDate": "Sat, 26 Dec 2026 18:38:00 GMT",
-     "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
-     "source": "MarketWatch",
-     "zh": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack"
     }
    ]
   },

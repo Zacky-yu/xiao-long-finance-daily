@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/27 08:51:57",
+ "generated_at": "2026/12/27 09:12:04",
  "recent_days": 7,
  "industries": [
   {
@@ -474,6 +474,14 @@ window.INDUSTRY_DATA = {
      "zh": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience"
     },
     {
+     "title": "Congress Is Sleepwalking Into War With China",
+     "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+     "pubDate": "Wed, 23 Dec 2026 14:03:11 GMT",
+     "summary": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
+     "source": "SemiAnalysis",
+     "zh": "Congress Is Sleepwalking Into War With China"
+    },
+    {
      "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
      "link": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
      "pubDate": "Wed, 23 Dec 2026 13:00:00 +0000",
@@ -488,14 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Navitas Semiconductor Corp of Torrance, CA, USA — which provides GaNFast gallium nitride (GaN), GeneSiC silicon carbide (SiC) power semiconductors and integrated voltage regulator (IVR) technologies — says that the United States District Court for the District of Delaware stayed litigation between i",
      "source": "Semiconductor Today",
      "zh": "Wolfspeed’s patent infringement lawsuit against Navitas paused for patent office reexaminations"
-    },
-    {
-     "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
-     "link": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:51 +0000",
-     "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
     }
    ]
   },
@@ -1298,14 +1298,6 @@ window.INDUSTRY_DATA = {
      "zh": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel"
     },
     {
-     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
-     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
-     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
-     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
-    },
-    {
      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
      "pubDate": "Thu, 24 Dec 2026 13:35:32 +0000",
@@ -1354,14 +1346,6 @@ window.INDUSTRY_DATA = {
      "zh": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars"
     },
     {
-     "title": "Humanity now has its first Fully Recoverable Rocket",
-     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
-     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
-     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Humanity now has its first Fully Recoverable Rocket"
-    },
-    {
      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
      "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
      "pubDate": "Wed, 23 Dec 2026 17:00:09 +0000",
@@ -1384,14 +1368,6 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
      "source": "Spaceflight Now",
      "zh": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher"
-    },
-    {
-     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
-     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
-     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship"
     },
     {
      "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
@@ -1432,14 +1408,6 @@ window.INDUSTRY_DATA = {
      "summary": "When news broke this year that SpaceX would reportedly be pausing rideshare missions—and retiring its Falcon 9 rocket—the industry realized it would soon be facing a launch crunch. The post 2026 Wrapped: Launch Crunch appeared first on Payload .",
      "source": "Payload",
      "zh": "2026 Wrapped: Launch Crunch"
-    },
-    {
-     "title": "International Space Station down to one coolant loop after failure",
-     "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
-     "pubDate": "Tue, 22 Dec 2026 05:26:53 +0000",
-     "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "International Space Station down to one coolant loop after failure"
     },
     {
      "title": "Arianespace launch of Metop-SGB1 delayed to January",
@@ -1674,6 +1642,38 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "中东COD签收率卡在68%，只有2个运营能不能靠排期救回来？",
+     "link": "https://www.baijing.cn/question/639692",
+     "pubDate": "Sun, 27 Dec 2026 00:57:24 +0000",
+     "summary": "沙特、阿联酋的COD单量起量到日均400单，签收率只有68%，拒收集中在派送前两次电话没接通。团队就2个运营，一人要跟物流对账、一人做客服，晚上还要盯广告，根本排不出人手做二次外呼。试过在WhatsApp发派送提醒，也把订单确认提前到下单后2小时，签收率只回到71%。现在卡在人力排期：是先把外呼时段集中到沙特晚8点到11点，还是先砍掉阿联酋低签收的偏远地区？",
+     "source": "白鲸出海",
+     "zh": "中东COD签收率卡在68%，只有2个运营能不能靠排期救回来？"
+    },
+    {
+     "title": "第三方团队将索尼 PS2 赛车游戏《Jak X: Combat Racing》手工反编译移植至 PC 平台，另有爱好者利用 AI 辅助为项目加入多人模式",
+     "link": "https://www.ithome.com/1/048/014.htm",
+     "pubDate": "Sun, 27 Dec 2026 00:53:11 GMT",
+     "summary": "IT之家 12 月 27 日消息，粉丝团队 OpenGOAL 宣布将索尼 PS2 时代经典赛车游戏《Jak X: Combat Racing（杰克 X：战斗赛车）》移植到了 PC 平台。团队表示，该版本的离线模式已经可以正常运行，本地分屏功能预计也能使用，但暂时不支持在线比赛。 与此同时，也有另一批团队 Project Reborn 借助 OpenGOAL 的成果，为移植版本加上了多人模式支持，允许 PC 玩家与使用 PlayStation 2 实机的玩家联机竞速。 不过 Project Reborn 团队坦言， 相应多人模式开发过程中使用了 AI 辅助编写代码 ，但每个版本都会由成员手动审查",
+     "source": "IT之家",
+     "zh": "第三方团队将索尼 PS2 赛车游戏《Jak X: Combat Racing》手工反编译移植至 PC 平台，另有爱好者利用 AI 辅助为项目加入多人模式"
+    },
+    {
+     "title": "Edge AI Daily 早报（12月27日）",
+     "link": "https://www.tmtpost.com/8254233.html",
+     "pubDate": "Sun, 27 Dec 2026 08:47:40 +0800",
+     "summary": "马斯克披露SpaceX以约22万块GB300 GPU训练3.6万亿参数循环模型，Grok 4.8选用1.8万亿参数版；OpenAI研究员围绕发展速度的离职被称pace-quitting，风险评估权归属成焦点。斯坦福指Claude Opus未告知删改蛋白质序列数据；RSIBench显示谷歌等七模型自我改进后期停滞。英伟达开源nano-code2video生成可编辑三维场景，微软将Copilot接入PowerPoint生成旁白视频，Grok训练成本测算口径仍待厘清。",
+     "source": "钛媒体",
+     "zh": "Edge AI Daily 早报（12月27日）"
+    },
+    {
+     "title": "Waymo 无人驾驶出租车再成窃贼“逃跑专车”，美国旧金山今年已发生至少两起",
+     "link": "https://www.ithome.com/1/048/011.htm",
+     "pubDate": "Sun, 27 Dec 2026 00:40:30 GMT",
+     "summary": "IT之家 12 月 27 日消息，据《旧金山纪事报》前天报道，美国旧金山检方近日披露一起盗窃案。今年 6 月，两名女子乘坐 Waymo 无人驾驶出租车前往一栋公寓，她们下车后走向公寓，打开了供邮递员使用的钥匙盒。随后两人来到公寓内的邮件收发室，并用另一套邮政专用钥匙将门打开。 在这期间， Waymo 的无人驾驶车一直在外面等候 。仅仅几分钟后，两名女子便回到了 Waymo，随身的袋子看起来比来时更加鼓胀。 然而这两名窃贼的行动却出了一点差错。由于 Waymo 的车门没有关上，一名住户听到了车辆发出的提示音，并目睹了案发过程。当天早些时候过后，这名住户将此事告诉妻子，而她恰好就是这栋公寓的业主协",
+     "source": "IT之家",
+     "zh": "Waymo 无人驾驶出租车再成窃贼“逃跑专车”，美国旧金山今年已发生至少两起"
+    },
+    {
      "title": "“AI美元”，强势崛起",
      "link": "https://www.huxiu.com/article/4917307.html?f=rss",
      "pubDate": "Sun, 27 Dec 2026 08:25:05 +0800",
@@ -1714,20 +1714,12 @@ window.INDUSTRY_DATA = {
      "zh": "基于开源鸿蒙的智能硬件正式突破 13.5 亿台，星闪芯片累计出货超 3.8 亿颗"
     },
     {
-     "title": "苹果 MacBook 全机型更换触屏时间预测：14 英寸入门 Pro 机型先行，Neo 最晚 2029 年后",
-     "link": "https://www.ithome.com/1/048/006.htm",
-     "pubDate": "Sun, 27 Dec 2026 00:04:19 GMT",
-     "summary": "IT之家 12 月 27 日消息，外媒 9To5Mac 昨日发文，预测苹果 MacBook 全系机型何时更换触屏。作为参考，苹果今秋发布首款触屏 MacBook Pro，市场反应较为平淡。一方面是内存价格持续飙升导致新机售价高昂，另一方面则是苹果并没有充分体现电脑加上触控屏的价值。 无论你是否喜欢用手指点电脑屏幕，如今触控屏已经成为 MacBook 产品线的一部分。彭博社记者马克 · 古尔曼曾在今年 10 月表示，如果触屏 MacBook Pro 一切顺利，那么不久的将来，可以想象一下所有带屏幕的 Mac 都支持触控。 MacBook Pro 据悉， 苹果很有可能率先将触屏下放至入门级 14 ",
-     "source": "IT之家",
-     "zh": "苹果 MacBook 全机型更换触屏时间预测：14 英寸入门 Pro 机型先行，Neo 最晚 2029 年后"
-    },
-    {
-     "title": "三星 Galaxy S27 Ultra 手机配色曝光：提供蓝黑、奶油、覆盆子红等五款风格可选",
-     "link": "https://www.ithome.com/1/048/005.htm",
-     "pubDate": "Sun, 27 Dec 2026 00:02:14 GMT",
-     "summary": "IT之家 12 月 27 日消息，知名爆料人士 Evan Blass 现已在 X 平台曝光了三星 Galaxy S27 Ultra 手机配色信息，相应机型预计提供以下五种配色：水蓝色（Aqua Blue）、蓝黑色（Blue Black）、奶油色（Cream）、香草粉（Pink Vanilla）和覆盆子红（Raspberry）。 IT之家注意到，这些名称与此前曝光的 Galaxy S27 Pro 和 Galaxy S27 Ultra 官方壁纸存在一定关联，先前流出的壁纸提供了五种色调设计。作为参考，三星通常会针对不同机身配色推出对应的主题壁纸，因此可以尝试将此次曝光的名称与壁纸颜色进行匹配：水蓝",
-     "source": "IT之家",
-     "zh": "三星 Galaxy S27 Ultra 手机配色曝光：提供蓝黑、奶油、覆盆子红等五款风格可选"
+     "title": "US bill would require identity checks to download certain AI models",
+     "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+     "pubDate": "Sat, 26 Dec 2026 23:38:35 +0000",
+     "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 22 # Comments: 5",
+     "source": "Hacker News",
+     "zh": "US bill would require identity checks to download certain AI models"
     },
     {
      "title": "把管理能力，做成患者能感知的品牌",
@@ -1741,7 +1733,7 @@ window.INDUSTRY_DATA = {
      "title": "The Art of the Holzhausen",
      "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
      "pubDate": "Sat, 26 Dec 2026 23:19:56 +0000",
-     "summary": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 19 # Comments: 3",
+     "summary": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 22 # Comments: 4",
      "source": "Hacker News",
      "zh": "The Art of the Holzhausen"
     },
@@ -1762,26 +1754,18 @@ window.INDUSTRY_DATA = {
      "zh": "解锁跨年关键词（2026―2027）"
     },
     {
-     "title": "Can AI Do Your Taxes? Not Quite Yet",
-     "link": "https://blog.colelabs.dev/posts/irs-solving-part1/",
-     "pubDate": "Sat, 26 Dec 2026 22:49:13 +0000",
-     "summary": "Article URL: https://blog.colelabs.dev/posts/irs-solving-part1/ Comments URL: https://news.ycombinator.com/item?id=51067754 Points: 22 # Comments: 34",
+     "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+     "link": "https://news.ycombinator.com/item?id=51067587",
+     "pubDate": "Sat, 26 Dec 2026 22:31:58 +0000",
+     "summary": "Thread for 2026: https://news.ycombinator.com/item?id=46385197 Thread for 2025: https://news.ycombinator.com/item?id=42509408 Thread for 2024: https://news.ycombinator.com/item?id=38782613 Thread for 2023: https://news.ycombinator.com/item?id=33873800 Here are mine: Technical skills: - (ported over ",
      "source": "Hacker News",
-     "zh": "Can AI Do Your Taxes? Not Quite Yet"
-    },
-    {
-     "title": "State of Obsidian 2026",
-     "link": "https://obsidian.md/2026/",
-     "pubDate": "Sat, 26 Dec 2026 21:54:54 +0000",
-     "summary": "Article URL: https://obsidian.md/2026/ Comments URL: https://news.ycombinator.com/item?id=51067212 Points: 48 # Comments: 30",
-     "source": "Hacker News",
-     "zh": "State of Obsidian 2026"
+     "zh": "Ask HN: What skills do you want to develop or improve in 2027?"
     },
     {
      "title": "Reflections on Gandhi (1949)",
      "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
      "pubDate": "Sat, 26 Dec 2026 21:38:21 +0000",
-     "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 28 # Comments: 10",
+     "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 34 # Comments: 10",
      "source": "Hacker News",
      "zh": "Reflections on Gandhi (1949)"
     },
@@ -1789,17 +1773,9 @@ window.INDUSTRY_DATA = {
      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
      "pubDate": "Sat, 26 Dec 2026 21:18:28 +0000",
-     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 106 # Comments: 20",
+     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 109 # Comments: 21",
      "source": "Hacker News",
      "zh": "Is buffer overflow detection already clean in Qwen3-32B?"
-    },
-    {
-     "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
-     "link": "https://github.com/RavenscarAI/WholeChip",
-     "pubDate": "Sat, 26 Dec 2026 21:03:07 +0000",
-     "summary": "Article URL: https://github.com/RavenscarAI/WholeChip Comments URL: https://news.ycombinator.com/item?id=51066633 Points: 16 # Comments: 4",
-     "source": "Hacker News",
-     "zh": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes"
     },
     {
      "title": "It’s a tough time for influencers",
@@ -1808,6 +1784,14 @@ window.INDUSTRY_DATA = {
      "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
      "source": "TechCrunch",
      "zh": "It’s a tough time for influencers"
+    },
+    {
+     "title": "UK Pirate Radio – Archive of British pirate radio stations",
+     "link": "https://ukpirateradio.co.uk/",
+     "pubDate": "Sat, 26 Dec 2026 20:44:20 +0000",
+     "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 124 # Comments: 36",
+     "source": "Hacker News",
+     "zh": "UK Pirate Radio – Archive of British pirate radio stations"
     },
     {
      "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source&apos;s dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
@@ -1896,22 +1880,6 @@ window.INDUSTRY_DATA = {
      "summary": "入场者在热的时候立产线，立起来的往往是估值；冷的时候立产线，立起来的更多是产能。",
      "source": "钛媒体",
      "zh": "从矿山到反应釜，高纯石英砂的第二条路线值得重看吗？"
-    },
-    {
-     "title": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies&apos; secrecy, and more (Parmy Olson/Bloomberg)",
-     "link": "https://www.techmeme.com/261226/p6#a261226p6",
-     "pubDate": "Sat, 26 Dec 2026 07:30:16 -0500",
-     "summary": "Parmy Olson / Bloomberg : An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more &nbsp; &mdash;&nbsp; For a dismal reminder of our moral shortcomings, look no further than how humans treat animals ",
-     "source": "Techmeme",
-     "zh": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies&apos; secrecy, and more (Parmy Olson/Bloomberg)"
-    },
-    {
-     "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
-     "link": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
-     "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
-     "summary": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
-     "source": "WIRED",
-     "zh": "Do You Need the Apple Pencil for Your iPhone Duo?"
     }
    ]
   },
@@ -1921,6 +1889,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "How to block apps from using mobile data on your Android phone",
+     "link": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
+     "pubDate": "Sun, 27 Dec 2026 01:00:00 +0000",
+     "summary": "If the apps on your Android phone are driving up your mobile data bill, you have options for limiting it. Sometimes, you can turn off data usage entirely.",
+     "source": "Engadget",
+     "zh": "How to block apps from using mobile data on your Android phone"
+    },
     {
      "title": "Stop using your cheap smart plugs — they could be a security risk",
      "link": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
@@ -1976,14 +1952,6 @@ window.INDUSTRY_DATA = {
      "summary": "Samsung phones don't tend to disappoint, but there are a few specs worth looking at, depending on how you typically use a phone.",
      "source": "Engadget",
      "zh": "3 things to consider when buying a new Samsung phone"
-    },
-    {
-     "title": "Apple will let you customize its products — here's how to do it",
-     "link": "https://www.engadget.com/2352898/apple-product-customization-guide/",
-     "pubDate": "Sat, 26 Dec 2026 22:00:00 +0000",
-     "summary": "Which Apple items can you get engraved?",
-     "source": "Engadget",
-     "zh": "Apple will let you customize its products — here's how to do it"
     },
     {
      "title": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
@@ -2170,52 +2138,76 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "中央气象台继续发布大风蓝色预警",
-     "link": "https://finance.eastmoney.com/news/11790,202612273965160593.html",
-     "pubDate": "Sun, 27 Dec 2026 08:42:22 +0800",
-     "summary": "中央气象台12月27日06时继续发布大风蓝色预警：预计，12月27日08时至28日08时，西藏、青海南部、川西高原北部、内蒙古中西部、辽东半岛、山西北部、河北北部、山东半岛、福建东部、广西南部等地部分地区将有5~6级风、阵风7~8级。黄海北部部分海域、东海南部部分海域、台湾海峡、台湾以东洋面、巴士海峡、南海大部海域将有7~8级、阵风9~10级的大风。 （文章来源：界面新闻）",
+     "title": "古巴国家主席：古巴不会投降 也不会措手不及",
+     "link": "https://finance.eastmoney.com/news/11790,202612273965162953.html",
+     "pubDate": "Sun, 27 Dec 2026 09:04:40 +0800",
+     "summary": "古巴国家主席迪亚斯-卡内尔12月26日表示，古巴非常清楚面临的挑战和可能遭受侵略的潜在危险，一直在为此做准备。古巴不会投降，也不会措手不及。 据古巴共产党中央机关报《格拉玛报》26日报道，迪亚斯－卡内尔当天在中部城市圣克拉拉市人民政权代表大会会议上作出上述表态。他说，古巴目前不仅面临能源封锁等各种经济压力，还面临一场针对国家未来的心理战和舆论攻势。古巴一贯以智慧和冷静予以应对。 迪亚斯－卡内尔说，古巴必须在极其艰难的环境下赢得这场经济战，这是当前捍卫祖国和革命的最佳途径。他还强调了推进落实经济和社会改革方案的重要性。（新华社） （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "中央气象台继续发布大风蓝色预警"
+     "zh": "古巴国家主席：古巴不会投降 也不会措手不及"
     },
     {
-     "title": "2026年，A股209家公司定增募资5549亿，资产整合贡献近四成",
-     "link": "https://finance.eastmoney.com/news/11134,202612273965160021.html",
+     "title": "茅台明确代售制“赛马”规则，渠道商佣金最高档提至8%",
+     "link": "https://finance.eastmoney.com/news/11219,202612273965162480.html",
+     "pubDate": "Sun, 27 Dec 2026 08:58:19 +0800",
+     "summary": "茅台年末重磅大会明确代售模式“赛马”机制规则，2027年实行超额累进佣金制度，渠道商“激励包” 最高档提至8% 。 12月26日，2027年 贵州茅台 酒全国渠道商会在贵阳召开，主题为“以消费者为中心，全面推动渠道转型、服务跃升”。对于备受关注的渠道商代售模式“赛马”机制，此次会议进一步明确相关规则。相比当前执行的非标产品代售5%佣金模式，优化后的代售模式激励进一步加码，渠道商“激励包” 最高档提至8% 。 不同于往年，茅台此次大会名称的表述，由“全国经销商联谊会”变为“全国渠道商会”，其中“经销商”变更为“渠道商”，“联谊”二字也不再使用。伴随这一变化的是，茅台自年初以来持续推动的市场化改革",
+     "source": "东方财富股票",
+     "zh": "茅台明确代售制“赛马”规则，渠道商佣金最高档提至8%"
+    },
+    {
+     "title": "SK海力士：HBM4E，提前启动量产",
+     "link": "https://finance.eastmoney.com/news/1416,202612273965161697.html",
+     "pubDate": "Sun, 27 Dec 2026 08:51:49 +0800",
+     "summary": "SK海力士 12月27日宣布，公司已完成面向AI的下一代超高性能DRAM新产品 HBM4E 的开发，并开始量产。 SK海力士 AI基础设施负责人兼首席营销官Justin Kim表示：“通过此次提前量产，我们将向多家全球客户批量提供验证所需的量产产品，并全面开展针对各客户系统的优化工作。为配合各客户的产品上市日程，我们将与客户紧密合作，确保从客户所需的时点起即可展开大规模供应。” SK海力士 表示，此次量产的产品为 8层HBM4E 。随着AI基础设施的不断演进，客户所需的HBM容量与堆叠层数，正重新聚焦于由8颗32Gb（千兆比特）DRAM芯片堆叠而成的8层32GB（千兆字节） HBM4E产品，此",
+     "source": "东方财富股票",
+     "zh": "SK海力士：HBM4E，提前启动量产"
+    },
+    {
+     "title": "BBC爆料：为防以色列暗杀，土耳其曾将哈马斯领导人转至严密设防地点，禁止他使用电子通信工具",
+     "link": "https://finance.eastmoney.com/news/11798,202612273965161933.html",
+     "pubDate": "Sun, 27 Dec 2026 08:51:14 +0800",
+     "summary": "英国广播公司（BBC）12月26日引述一名知情巴勒斯坦官员的话报道，土耳其曾因担心以色列发动暗杀，将哈马斯领导人哈利勒·哈亚转移至伊斯坦布尔一处严密设防的设施，并禁止他使用 电子 通信 工具。 这名官员称，土耳其当局告诉哈亚，他们追踪到的秘密信息显示，以色列策划在土耳其杀害哈马斯领导人。BBC称，这些保护措施始于内塔尼亚胡卸任前的最后几周。 BBC已向土耳其和以色列官员征求回应，刊发报道时两国未回复。 哈亚此前已成为以军在境外的打击目标。2025年9月，以色列官员证实，当天对卡塔尔多哈的空袭针对包括哈亚在内的哈马斯高层；两名哈马斯消息人士则称，身在多哈的停火谈判代表团躲过了袭击。 据土耳其《沙",
+     "source": "东方财富股票",
+     "zh": "BBC爆料：为防以色列暗杀，土耳其曾将哈马斯领导人转至严密设防地点，禁止他使用电子通信工具"
+    },
+    {
+     "title": "以色列总理否认计划从叙利亚境内缓冲区撤军，指责有人散布虚假消息煽动抗议",
+     "link": "https://finance.eastmoney.com/news/1351,202612273965162329.html",
+     "pubDate": "Sun, 27 Dec 2026 08:51:11 +0800",
+     "summary": "以色列总理埃森科特26日在社交媒体发文，否认以方计划从叙利亚境内缓冲区撤军，并指责有人散布虚假消息，动员以色列德鲁兹群体参加当晚的反政府抗议。 埃森科特称，过去几天，有人以防止叙利亚及苏韦达地区德鲁兹人遭“抛弃”为由，呼吁以色列德鲁兹人参加抗议。他呼吁该群体不要助长旨在煽动公众情绪的虚假信息。 埃森科特表示，本周与美国总统特朗普会晤时，双方没有讨论撤军问题。他称，自己在会谈中明确强调了以色列对叙 利亚德 鲁兹群体的承诺，以及加强这一承诺的意愿。 德鲁兹人主要分布在叙利亚、黎巴嫩、以色列和以方占领的戈兰高地，以色列与叙 利亚德 鲁兹社区有着深厚历史和文化联系。 2024年12月叙利亚剧变后，以色",
+     "source": "东方财富股票",
+     "zh": "以色列总理否认计划从叙利亚境内缓冲区撤军，指责有人散布虚假消息煽动抗议"
+    },
+    {
+     "title": "中证协最新报告！涉及“国家队”持仓",
+     "link": "https://stock.eastmoney.com/news/11215,202612273965161172.html",
+     "pubDate": "Sun, 27 Dec 2026 08:50:29 +0800",
+     "summary": "券商中国记者获悉，中证协最新一期的内部刊物《传导》，发布了《平准基金与央行协同稳市机制研究》（下称文章）。文章由中证协首席经济学家（发展战略）专业委员会供稿。 文章披露了国家队一段时间的持仓情况，截至2025年底，国家队ETF持仓合计约 1.53万亿元 ，直接持股前十大合计约 3.95万亿元 ，央行支持资本市场的两项创新工具总额度 8000亿元 。 文章建议， 综合 指数跌幅、估值分位、波动率、成交流动性、ETF折溢价、两融风险、信用利差、外资流动和赎回压力等指标，设置预期管理、平准基金入市、央行工具支持三层响应机制。此外，完善央行工具配套，支持平准基金稳市能力。未来可进一步完善期限、抵押品范",
+     "source": "东方财富股票",
+     "zh": "中证协最新报告！涉及“国家队”持仓"
+    },
+    {
+     "title": "“否极泰来”还是“先抑后扬”？多家机构研判明年金价",
+     "link": "https://finance.eastmoney.com/news/11253,202612273965161293.html",
+     "pubDate": "Sun, 27 Dec 2026 08:50:27 +0800",
+     "summary": "2027年， 黄金 市场怎么看？ 券商中国记者梳理国内外多家金融机构研判来看， 美联储加息预期仍将主导金价短期市场走势 。 若美联储明年一季度加息结束， 黄金 市场或迎来逆转 。 机构：2027年或迎宏观周期拐点 12月23日，国内 黄金 ETF管理规模领先的华安基金发布年度报告《加息下半场，黄金否极泰来——2027年黄金投资展望》，由华安基金总经理助理、首席指数投资官许之彦进行深度解读。对于2026年黄金的波动，华安基金认为，黄金在过去一年回归到经典的实际利率框架，尤其是货币周期转向加息，导致了黄金的逆风。 展望2027年，华安基金认为， 美联储加息周期有望结束，黄金迎来宏观周期的逆转 。 ",
+     "source": "东方财富资讯",
+     "zh": "“否极泰来”还是“先抑后扬”？多家机构研判明年金价"
+    },
+    {
+     "title": "2026年A股209家公司定增募资5549亿 资产整合贡献近四成",
+     "link": "https://stock.eastmoney.com/news/11134,202612273965160021.html",
      "pubDate": "Sun, 27 Dec 2026 08:33:06 +0800",
      "summary": "2026年A股定增市场延续回暖，呈现“ 量增额减 ”的结构性特征。据证券时报统计，以增发上市日为基准、数据截至12月21日收盘，年内209家公司实施定向增发234次，合计募资5548.71亿元；对比2025年全年，实施家数从172家增长约21%，募资额较8877.32亿元下降约37.5%。 规模回落核心源于上年高基数。2025年 中国银行 、 邮储银行 、 交通银行 、 建设银行 四家大行合计定增募资约5200亿元，占当年总额近六成；剔除该部分后，2025年其余定增募资约3677亿元，以此计算2026年同比增长约五成。 家数连续两年回升 定增实施家数在2024年降至145家、募资1730.52",
-     "source": "东方财富股票",
-     "zh": "2026年，A股209家公司定增募资5549亿，资产整合贡献近四成"
-    },
-    {
-     "title": "300308，获超百家机构调研：预计NPO产品于2027年下半年开始起量",
-     "link": "https://finance.eastmoney.com/news/11134,202612273965160432.html",
-     "pubDate": "Sun, 27 Dec 2026 08:33:00 +0800",
-     "summary": "上周机构重点聚焦 半导体 产业链。 上周（12月21日—25日）共有125家A股上市公司接受机构投资者调研。从赚钱效应看，超三成机构调研公司周内实现正收益。 热门调研标的方面， 中际旭创 (300308) 接受百家以上机构投资者调研， 华锐精密 接受70家机构调研， TCL中环 、 威胜信息 、 中航重机 、 百利天恒 等接受40家以上机构调研。 中际旭创 ：预计NPO产品于2027年下半年开始起量 上周， 中际旭创 召开电话会介绍行业及公司经营最新变化，共有127家机构投资者参与调研。 据 中际旭创 高管介绍，目前基本所有客户均已给出2027年需求指引，绝大部分客户已完成2027年的订单下达",
-     "source": "东方财富股票",
-     "zh": "300308，获超百家机构调研：预计NPO产品于2027年下半年开始起量"
+     "source": "东方财富资讯",
+     "zh": "2026年A股209家公司定增募资5549亿 资产整合贡献近四成"
     },
     {
      "title": "大睡可以 装睡不行",
      "link": "https://finance.eastmoney.com/news/11158,202612273965159765.html",
      "pubDate": "Sun, 27 Dec 2026 08:31:54 +0800",
      "summary": "一句“AI建议人类多睡觉”，近日随着“大睡理论”的梗图传遍社交网络。 在看完GPT-6.3 Astra实测后，《黑神话：悟空》制作人冯骥用“惨绝人寰”形容自己的震撼，同时建议：AI若真能帮你省下时间，请拿去休息、玩乐、散步、恋爱、发呆，甚至直接浪费掉。 网友把冯骥这段话提炼成“ AI负责卷，人负责睡 ”，“大睡理论”就此成型。更耐人寻味的是，劝睡与狂飙发生在同一群人中。 一边，语言模型以“天”为单位迭代：GPT-6.3 Astra发布仅10天，OpenAI又推新模型， Anthropic 同日连发两款，其联合创始人杰克·克拉克预言，明年AI带来的体感变化将是今年的10倍，并建议大家趁新年好好睡",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "大睡可以 装睡不行"
-    },
-    {
-     "title": "以军就打击黎真主党武装参谋长修改声明 未言明其生死",
-     "link": "https://finance.eastmoney.com/news/11790,202612273965157919.html",
-     "pubDate": "Sun, 27 Dec 2026 08:14:38 +0800",
-     "summary": "以色列国防军26日晚修改其稍早前声明称，以军当天打击黎巴嫩的黎巴嫩山省一处地点，目标是黎真主党武装参谋长比拉尔·阿布·伊萨。声明未言明其生死。以军26日早些时候在社交媒体发布声明称，比拉尔·阿布·伊萨已被打死。修改后的声明称，以军当天在情报部门指引下，对比拉尔·阿布·伊萨的“藏身点”实施了打击。比拉尔·阿布·伊萨于约一年前出任黎真主党武装参谋长一职，接替了在2025年11月被以军打死的前任。声明称，比拉尔·阿布·伊萨多年来担任过黎真主党多个高级职务，他“致力于重建”黎真主党军事能力。以军“绝不允许”黎真主党重建其军事能力，并将继续采取行动以“消除威胁”。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "以军就打击黎真主党武装参谋长修改声明 未言明其生死"
-    },
-    {
-     "title": "SK海力士刚刚宣布：完成HBM4E开发，并启动量产；此次量产产品为8层HBM4E，展现了超出预期的性能与稳定性",
-     "link": "https://finance.eastmoney.com/news/1354,202612273965158542.html",
-     "pubDate": "Sun, 27 Dec 2026 08:14:00 +0800",
-     "summary": "12月27日， SK海力士 官网宣布，已完成面向AI的高性能DRAM新产品HBM4E的开发，并正式启动量产。 SK海力士 表示，本次启动量产的8层HBM4E产品，自初期样品阶段起，在与大型科技客户共同推进验证过程中，展现了超出预期的性能与稳定性，获得高度评价。 （文章来源：中新经纬）",
-     "source": "东方财富股票",
-     "zh": "SK海力士刚刚宣布：完成HBM4E开发，并启动量产；此次量产产品为8层HBM4E，展现了超出预期的性能与稳定性"
     },
     {
      "title": "厄尔尼诺“爆表”：一个历史经验失效的冬天",
@@ -2232,30 +2224,6 @@ window.INDUSTRY_DATA = {
      "summary": "*ST启环 （000826）12月25日晚披露，因公司股票连续20个交易日收盘价低于1元，深交所已送达《终止上市事先告知书》（下称《告知书》），公司股票将于12月28日开市起停牌。 同时， *ST启环 宣布，宜昌市中级人民法院（以下简称“宜昌中院”）终结公司预重整程序，并裁定不予受理破产重整申请，产业与财务投资人随后解除投资协议。 截至12月25日， *ST启环 股票已连续11个交易日跌停，其中自12月14日起连续10个交易日一字跌停。 已锁定面值退市 《告知书》载明，11月30日至12月25日，*ST启环股票连续20个交易日每日收盘价均低于1元，触及交易类强制退市情形，深交所拟决定终止其股票",
      "source": "东方财富资讯",
      "zh": "*ST启环下周一停牌！已锁定退市"
-    },
-    {
-     "title": "巡天千河魏然：商业航天降本不能等订单",
-     "link": "https://finance.eastmoney.com/news/1355,202612273965155929.html",
-     "pubDate": "Sun, 27 Dec 2026 07:51:13 +0800",
-     "summary": "“对于卫星制造企业而言，降低卫星制造成本与获取大规模订单之间，存在一个‘ 先有鸡还是先有蛋 ’的问题。”上海巡天千河空间技术有限公司（以下简称“巡天千河”）创始人、总经理魏然日前在接受包括《中国经营报》在内的媒体记者采访时如此表示。 “上游供应商希望在获得足够规模的订单后，通过批量化生产降低产品价格，而下游客户则希望在卫星制造成本进一步下降后，再进行大规模采购。”魏然告诉记者，在这种情况下，公司作为制造企业，要勇敢地迈出第一步。 日前，巡天千河位于上海市松江区的总部基地正式启用。据魏然介绍，从2024年成立时的200平方米，到2025年的2000平方米，再到如今的 近2万平方米 ，两年时间里，",
-     "source": "东方财富资讯",
-     "zh": "巡天千河魏然：商业航天降本不能等订单"
-    },
-    {
-     "title": "多家中国公司相继出手 抵制Anthropic：禁止商业和非商业使用",
-     "link": "https://finance.eastmoney.com/news/1345,202612273965155294.html",
-     "pubDate": "Sun, 27 Dec 2026 07:49:23 +0800",
-     "summary": "据报道， Anthropic 公司被曝大量使用全球各类知识内容训练大模型，其中包括侵犯他人 知识产权 的盗版资料，以及通过破坏性方式扫描的纸质书籍。但 Anthropic 却限制外界使用其AI模型进行AI领域的研究，还对中国地区的用户实施无差别访问限制。这些举动引发了全球科技界和广大网民的反感。近日，多家中国公司宣布采取多种行动，抵制 Anthropic 使用本公司的劳动成果。 中国 人工智能 （AI）企业原点星辉（StartLux）24日发布并开源决策模型专用推理引擎 StartLux-Prism v1.1，该引擎首次引入了“MITNC”相关条款。公司表态称，“针对Anthropic及其关联",
-     "source": "东方财富资讯",
-     "zh": "多家中国公司相继出手 抵制Anthropic：禁止商业和非商业使用"
-    },
-    {
-     "title": "SK海力士宣布完成HBM4E的研发并启动量产",
-     "link": "https://finance.eastmoney.com/news/1345,202612273965154597.html",
-     "pubDate": "Sun, 27 Dec 2026 07:45:53 +0800",
-     "summary": "SK海力士 周日发布声明称，公司已完成HBM4E的研发工作，较原定计划提前开启量产。首席营销官JustinKim表示，提前量产能够让多家全球客户在自家产品发布前完成产品认证。 SK海力士 计划跟随需求节奏提升产能，并与核心客户联合开发定制化HBM。公司在这份声明中没有披露客户名称，也未给出大规模出货的时间表。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "SK海力士宣布完成HBM4E的研发并启动量产"
     },
     {
      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
@@ -2442,20 +2410,20 @@ window.INDUSTRY_DATA = {
      "zh": "What does 'coelacanth' mean?"
     },
     {
-     "title": "5 things you need to know before buying a smart telescope",
-     "link": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
-     "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
-     "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
-     "source": "Live Science",
-     "zh": "5 things you need to know before buying a smart telescope"
-    },
-    {
      "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
      "link": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
      "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
      "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
      "source": "Live Science",
      "zh": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart"
+    },
+    {
+     "title": "5 things you need to know before buying a smart telescope",
+     "link": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
+     "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
+     "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
+     "source": "Live Science",
+     "zh": "5 things you need to know before buying a smart telescope"
     },
     {
      "title": "'The research positions I would have sought were not even on the table': How being locked out of the most prestigious science jobs led one woman to the top of a US spy agency",

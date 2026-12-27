@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/27 13:31:45",
+ "generated_at": "2026/12/27 13:51:47",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Meet Orion: A New Superhuman Optimization Software",
+     "link": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+     "pubDate": "Sun, 27 Dec 2026 05:43:54 +0000",
+     "summary": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems. The post Meet Orion: A New Superhuman Optimization Software appeared first on MarkTechPost .",
+     "source": "MarkTechPost",
+     "zh": "Meet Orion: A New Superhuman Optimization Software"
+    },
     {
      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "谷歌AI同事研发指南"
-    },
-    {
-     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-     "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-     "pubDate": "Thu, 24 Dec 2026 22:32:42 +0000",
-     "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-     "source": "TechCrunch AI",
-     "zh": "In defense of OpenAI’s anti-capitalist poet AI agents"
     }
    ]
   },
@@ -1674,6 +1674,62 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "印度站GST合规卡住后，投放CPA涨到多少你们会停？",
+     "link": "https://www.baijing.cn/question/639703",
+     "pubDate": "Sun, 27 Dec 2026 05:39:01 +0000",
+     "summary": "印度站刚起量，月投放预算约8万人民币，用Meta和Google跑家居收纳类目，CPA从6月的180卢比涨到现在的430卢比，转化率掉了近四成。我们自查发现是GST合规没跟上：本地仓发货的商品GSTIN和发票主体不一致，部分SKU被平台限流，广告审核也频繁被拒。已经找过服务商做GST注册和发票模板调整，但卡在平台后台的税务信息同步和广告账户资质复审上。想确认：在GST合规没完全跑通前，你们会先把投放压到多少、CPA到哪个数就停，还是先停投等复审？",
+     "source": "白鲸出海",
+     "zh": "印度站GST合规卡住后，投放CPA涨到多少你们会停？"
+    },
+    {
+     "title": "AOC 推出“Q27G41HE”27 英寸显示器：2K 210Hz 超频，841 元（国补后 799 元）",
+     "link": "https://www.ithome.com/1/048/106.htm",
+     "pubDate": "Sun, 27 Dec 2026 05:35:17 GMT",
+     "summary": "IT之家 12 月 27 日消息，AOC 现已在京东上架型号为“Q27G41HE”的 27 英寸显示器，该机主打 2K 210Hz 超频，定价为 841 元，部分地区国补后低至 799 元。 该机配备一块 2560x1440 分辨率 210Hz 超频 Fast IPS 面板，显示器亮度 300 尼特，GtG 响应速度 1ms，对比度 1000:1，显示器支持 10-Bit 色彩（8-Bit + FRC），覆盖 100% sRGB 和 94% DCI-P3 色域。 该机支架支持俯仰，显示器本体支持 VESA 100x100mm 壁挂，提供 HDMI 2.1、DP 1.4、3.5mm 音频接口。 ",
+     "source": "IT之家",
+     "zh": "AOC 推出“Q27G41HE”27 英寸显示器：2K 210Hz 超频，841 元（国补后 799 元）"
+    },
+    {
+     "title": "怎么护住60岁以上用户？拼多多决定让老人来电优化转人工",
+     "link": "https://www.tmtpost.com/8253059.html",
+     "pubDate": "Sun, 27 Dec 2026 13:34:56 +0800",
+     "summary": "当界面改造趋于同质化，什么才是留住老年用户的真正壁垒？",
+     "source": "钛媒体",
+     "zh": "怎么护住60岁以上用户？拼多多决定让老人来电优化转人工"
+    },
+    {
+     "title": "幽灵外卖之后，该查查“幽灵食材”了",
+     "link": "https://www.huxiu.com/article/4917357.html?f=rss",
+     "pubDate": "Sun, 27 Dec 2026 13:34:09 +0800",
+     "summary": "本文来自微信公众号： 超聚焦foci ，作者：肖恩 食品安全问题出在厨房之外？ 幽灵外卖越来越少了，餐桌上反而有了“幽灵食材”。 12月24日，山东广播电视台《关注》栏目曝光了美团旗下的餐饮供应链平台快驴进货。 记者从快驴购买了一款宣称无硫磺熏制的山柰，送检后二氧化硫残留量高达743毫克/公斤，而按照食品安全国家标准，作为调味品的山柰不得使用二氧化硫。 商家提供的合格检测报告，与检测机构留存的原件不一致。记者顺着平台登记信息找到供货商，老板起初甚至否认自己在快驴上开过店。 就在半年前，包括美团、京东、淘宝在内的七家电商平台，刚刚因为幽灵外卖系列案件被罚没35.97亿元。此次曝光前一周，快手也因",
+     "source": "虎嗅",
+     "zh": "幽灵外卖之后，该查查“幽灵食材”了"
+    },
+    {
+     "title": "复刻第五代换电站造型：699 元蔚来推出 250W 多口桌充，5C+1A、自带彩屏、还可联动车模",
+     "link": "https://www.ithome.com/1/048/105.htm",
+     "pubDate": "Sun, 27 Dec 2026 05:27:50 GMT",
+     "summary": "IT之家 12 月 27 日消息，蔚来现已在其 App 和小程序商城上架第五代换电站桌面充电器（NIO Power Swap Station Desktop Charger），该产品最大的特色是采用蔚来汽车换电站造型，提供 5C+1A 规格，还带有 TFT 彩屏， 预售价为 699 元 。 该产品正面带有蔚来发光品牌标识、显示屏位于“换电站”入口顶部，产品还适配 1:64 比例车模。将车模放入换电站入口，车模氛围灯便会自动点亮；取出车模后，氛围灯自动熄灭。 在充电能力方面，产品采用 5C+1A 接口配置，包括 5 个 USB-C 接口和 1 个 USB-A 接口，最大总输出功率达到 250W。",
+     "source": "IT之家",
+     "zh": "复刻第五代换电站造型：699 元蔚来推出 250W 多口桌充，5C+1A、自带彩屏、还可联动车模"
+    },
+    {
+     "title": "“史上最强荣耀 X 系列”：荣耀 X90 Pro Max 手机定档 1 月 4 日发布",
+     "link": "https://www.ithome.com/1/048/104.htm",
+     "pubDate": "Sun, 27 Dec 2026 05:25:00 GMT",
+     "summary": "IT之家 12 月 27 日消息，荣耀手机官方今日宣布， 荣耀 X90 Pro Max 手机将于 1 月 4 日 14:30 发布 。 根据官方此前预热，荣耀 X90 Pro Max 手机拥有全新配色，包括年年有鱼、月影白和幻夜黑。官方表示，新配色升级微透镜悬浮成像工艺，可以让掌中锦鲤光随影动，栩栩如生。 根据荣耀官方说法，这款新机是“史上最强荣耀 X 系列”。博主 @体验more 爆料， 荣耀 X90 Pro Max 采用微阔屏设计 ，屏幕比例是 18.8:9（6.96 英寸 2760*1320p 分辨率）。博主 @熊猫很禿然 爆料，该机内置 13500mAh 电池，支持 90W 快充， 还",
+     "source": "IT之家",
+     "zh": "“史上最强荣耀 X 系列”：荣耀 X90 Pro Max 手机定档 1 月 4 日发布"
+    },
+    {
+     "title": "吴永辉，意难平",
+     "link": "https://www.huxiu.com/article/4917356.html?f=rss",
+     "pubDate": "Sun, 27 Dec 2026 13:24:43 +0800",
+     "summary": "本文来自微信公众号： 版面之外 ，作者：画画 2025年2月，吴永辉离开谷歌。 在这家工作了近17年的公司，他已经做到Google Fellow、Google DeepMind研究副总裁。对于一名技术研究者而言，这几乎是职业生涯的高峰。 但转身他选择加入字节跳动，接手大模型基础研究团队Seed。 大约22个月之后的12月，吴永辉将离开字节的消息传出。多家媒体援引知情人士称，他计划回到硅谷工作生活，原因涉及个人和家庭考虑；截至消息传出时，字节尚未公开确认离职。 就在两周前的12月8日，字节CEO梁汝波刚刚宣布亲自兼任Seed Model负责人。 从谷歌到字节，再到传出离职，这段经历横跨全球大模型",
+     "source": "虎嗅",
+     "zh": "吴永辉，意难平"
+    },
+    {
      "title": "没人能责备许艺馨",
      "link": "https://www.huxiu.com/article/4917355.html?f=rss",
      "pubDate": "Sun, 27 Dec 2026 13:18:20 +0800",
@@ -1688,6 +1744,22 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 极客公园 ，作者：张勇毅，编辑：靖宇，原文标题：《玩了这个「千禧年模型」，治愈了我的 AI 焦虑》 人们怀念的，是真心相信明天会更好的自己。 过去这一周，全球互联网上最火热的除了OpenAI和Anthropic的新模型之外，还有另外一个模型。 有人认认真真把2026年的世界讲给它听，点开思考过程一看，它写的是，这显然是虚构的设定，自己只是配合对方演下去。 承载它的聊天网站叫ChatY2K，12月17日上线，帖子在X上拿到了超过157万次浏览。打开网页就能聊，满屏都是拨号上网年代的味道：建议用网景4.7浏览器和800x600分辨率访问，底栏标着56.6 kbps网速，摆着访",
      "source": "虎嗅",
      "zh": "玩了这个“千禧年模型”，治愈了我的AI 焦虑"
+    },
+    {
+     "title": "Europe builds world-class EVs – but will Americans pay the price?",
+     "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+     "pubDate": "Sun, 27 Dec 2026 05:12:31 +0000",
+     "summary": "Article URL: https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs Comments URL: https://news.ycombinator.com/item?id=51070619 Points: 8 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Europe builds world-class EVs – but will Americans pay the price?"
+    },
+    {
+     "title": "奥海推出 170W 带屏充电头：2C+1A、支持 PD 3.2 AVS，369 元",
+     "link": "https://www.ithome.com/1/048/103.htm",
+     "pubDate": "Sun, 27 Dec 2026 05:10:58 GMT",
+     "summary": "IT之家 12 月 27 日消息，奥海现已在京东上架新款 170W 带屏充电头，该产品采用 2C+1A 设计，支持 PD 3.2 AVS 协议， 定价为 369 元 。 京东 Aohi 奥海 170W 智显屏充电头 369 元 直达链接 该产品尺寸为 80x74.5x36mm，重量 360g，整体造型圆润，采用可折叠插脚，其正面配备 LCD 彩屏，底部配备 2 个 USB-C 140W 和 1 个 USB-A 30W 接口，在“狂暴模式”下可实现双 USB-C 100W+100W 或 140W+60W 输出，其支持 PD 3.2、QC、PPS、FCP、SCP、AFC、DCP 协议。 IT之家附",
+     "source": "IT之家",
+     "zh": "奥海推出 170W 带屏充电头：2C+1A、支持 PD 3.2 AVS，369 元"
     },
     {
      "title": "TikTok Shop 马来达人寄样规则收紧后，样品成本还能怎么控？",
@@ -1741,39 +1813,15 @@ window.INDUSTRY_DATA = {
      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
      "link": "https://tianxingwu.github.io/pages/WorldFlow/",
      "pubDate": "Sun, 27 Dec 2026 04:36:46 +0000",
-     "summary": "Article URL: https://tianxingwu.github.io/pages/WorldFlow/ Comments URL: https://news.ycombinator.com/item?id=51070392 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://tianxingwu.github.io/pages/WorldFlow/ Comments URL: https://news.ycombinator.com/item?id=51070392 Points: 9 # Comments: 2",
      "source": "Hacker News",
      "zh": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space"
-    },
-    {
-     "title": "AI眼镜线上卖三副退一副，200个功能没留住人",
-     "link": "https://www.huxiu.com/article/4917341.html?f=rss",
-     "pubDate": "Sun, 27 Dec 2026 12:30:38 +0800",
-     "summary": "本文来自微信公众号： 知形局 ，作者：武占国 2026年12月，深圳华强北一位做AI眼镜生意的商家刘强说，退回来的眼镜大部分开过箱、上过脸：没怎么用的，简单包装一下继续卖；使用痕迹明显的，低价处理掉。 同一篇报道里，二手平台闲鱼上挂着一副小米AI眼镜：标价1999元，挂牌570元，商品描述写着“非全新，无三包”。 标题里的“线上卖三副退一副”，是华强北一位经销商对线上渠道的估计，不是行业统一退货率；洛图科技给的全行业区间，是30%—70%。 AI眼镜已经卖出了声量，却还没卖出日常；退货单和降温的季报，把问题从“造不造得出”推到了“为什么每天戴”。 先把口径说清楚：标题里的“AI眼镜”沿用日常叫",
-     "source": "虎嗅",
-     "zh": "AI眼镜线上卖三副退一副，200个功能没留住人"
-    },
-    {
-     "title": "小孩情商越来越低，问题出在哪？",
-     "link": "https://www.huxiu.com/article/4917348.html?f=rss",
-     "pubDate": "Sun, 27 Dec 2026 12:28:25 +0800",
-     "summary": "本文来自微信公众号： 印客美学 ，作者：小印 现在的孩子，智商一个比一个高，情商却好像一代比一代“钝”。 不会说话、不懂共情、一言不合就破防。 到底是孩子变了，还是我们教错了什么？ 满屏低情商小孩? 刷社交媒体，你会发现“小孩情商低”已经是个日常话题了。 家长们在评论区集体倒苦水，老师们偷偷点头，连很多小孩自己都在自嘲：“我们好像确实不太有情商。” 有几类现象，大家一致觉得不太对劲。 症状一：用烂梗替代表达，共情力正在钝化。 现在的孩子对网络热梗的熟悉程度，远超对人情世故的理解。 “那咋了”“受着呗”“包的”“啊这”“破防”“666”......这些词现在像病毒一样人传人。 想缓解尴尬，甩出一",
-     "source": "虎嗅",
-     "zh": "小孩情商越来越低，问题出在哪？"
-    },
-    {
-     "title": "消息称苹果 iPhone Air 2 手机 OLED 面板由三星、LG 共同供应",
-     "link": "https://www.ithome.com/1/048/100.htm",
-     "pubDate": "Sun, 27 Dec 2026 04:27:16 GMT",
-     "summary": "IT之家 12 月 27 日消息，分析机构 UBI Research 近日发文称，乐金显示（LG Display）将于 2027 年 1 月起为苹果 iPhone Air 2 手机生产 OLED 面板，年供应规模约为 300 万块。 该机构预计，iPhone Air 2 将于 2027 年 3 月与 iPhone 18 标准版一同上市。苹果从 iPhone 18 系列开始采取分批发布策略，Pro 系列机型和 Duo 折叠屏于 2026 年秋季发布，标准版和 Air 机型则安排在 2027 年上半年。iPhone Air 2 屏幕将沿用上代规格，尺寸为 6.5 英寸，支持 120Hz ProMo",
-     "source": "IT之家",
-     "zh": "消息称苹果 iPhone Air 2 手机 OLED 面板由三星、LG 共同供应"
     },
     {
      "title": "New Model Decay",
      "link": "https://jeremycai.com/writing/new-model-decay",
      "pubDate": "Sun, 27 Dec 2026 04:25:33 +0000",
-     "summary": "Article URL: https://jeremycai.com/writing/new-model-decay Comments URL: https://news.ycombinator.com/item?id=51070318 Points: 9 # Comments: 3",
+     "summary": "Article URL: https://jeremycai.com/writing/new-model-decay Comments URL: https://news.ycombinator.com/item?id=51070318 Points: 22 # Comments: 15",
      "source": "Hacker News",
      "zh": "New Model Decay"
     },
@@ -1789,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
      "link": "https://osaidefense.org/",
      "pubDate": "Sun, 27 Dec 2026 04:16:32 +0000",
-     "summary": "Article URL: https://osaidefense.org/ Comments URL: https://news.ycombinator.com/item?id=51070257 Points: 8 # Comments: 0",
+     "summary": "Article URL: https://osaidefense.org/ Comments URL: https://news.ycombinator.com/item?id=51070257 Points: 17 # Comments: 2",
      "source": "Hacker News",
      "zh": "OSAI Defense: AI You Control, Not AI That Controls You"
     },
@@ -1797,25 +1845,9 @@ window.INDUSTRY_DATA = {
      "title": "Parrot – Find tests that pass without testing anything",
      "link": "https://github.com/ghassan-gaidi/parrot",
      "pubDate": "Sun, 27 Dec 2026 04:11:48 +0000",
-     "summary": "Article URL: https://github.com/ghassan-gaidi/parrot Comments URL: https://news.ycombinator.com/item?id=51070233 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://github.com/ghassan-gaidi/parrot Comments URL: https://news.ycombinator.com/item?id=51070233 Points: 12 # Comments: 0",
      "source": "Hacker News",
      "zh": "Parrot – Find tests that pass without testing anything"
-    },
-    {
-     "title": "吉利星座一期规划 72 颗卫星全部部署完成，有能力向全球用户提供通信服务",
-     "link": "https://www.ithome.com/1/048/098.htm",
-     "pubDate": "Sun, 27 Dec 2026 04:08:08 GMT",
-     "summary": "IT之家 12 月 27 日消息，北京时间 2026 年 12 月 27 日 8 时 51 分，我国太原卫星发射中心在山东海阳附近海域使用捷龙三号运载火箭， 成功将吉利星座 07 组卫星发射升空 ，卫星顺利进入预定轨道，发射任务取得圆满成功。 据央视新闻今日报道，捷龙三号运载火箭成功发射一箭 12 星，至此，吉利星座一期规划的 72 颗卫星全部部署完成，我国商业航天企业自主建设的低轨卫星物联网星座完成一期组网， 形成面向全球用户提供通信服务的能力 。 据介绍， 此次发射的 12 颗卫星搭载物联通信载荷 ，将与此前在轨卫星协同运行。与单颗卫星独立提供服务不同，完成组网后，72 颗卫星将通过系统协",
-     "source": "IT之家",
-     "zh": "吉利星座一期规划 72 颗卫星全部部署完成，有能力向全球用户提供通信服务"
-    },
-    {
-     "title": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
-     "link": "https://www.ithome.com/1/048/097.htm",
-     "pubDate": "Sun, 27 Dec 2026 04:01:00 GMT",
-     "summary": "IT之家 12 月 27 日消息，优必选工业人形机器人昨日累计下线突破 5000 台。 从第 1000 台到第 5000 台，恰好一年 。 IT之家从优必选科技公众号获悉，2023 年 12 月 29 日，该品牌首台工业人形机器人 Walker S 亮相。2025 年 12 月 26 日，第 1000 台优必选工业人形机器人 Walker S2 在柳州下线。2026 年 9 月，优必选万台级工业人形机器人超级智慧工厂投产，多款机型并行量产。 如今在优必选柳州超级智慧工厂，数十台 Walker S3 可以同步自主出箱，一台 Walker S3 跑步登场，接过工牌。 作为参考， 优必选 Walke",
-     "source": "IT之家",
-     "zh": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年"
     },
     {
      "title": "孟加拉站投放CPA涨到2.8美元后，物流时效还能撑住利润吗？",
@@ -1829,25 +1861,9 @@ window.INDUSTRY_DATA = {
      "title": "Dither is a programming language for creative coding",
      "link": "https://dither-lang.netlify.app/",
      "pubDate": "Sun, 27 Dec 2026 03:57:34 +0000",
-     "summary": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 14 # Comments: 2",
+     "summary": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 21 # Comments: 2",
      "source": "Hacker News",
      "zh": "Dither is a programming language for creative coding"
-    },
-    {
-     "title": "比亚迪天神之眼 C 搭载车辆超 300 万辆，消息称该系统将迎智驾体验 OTA 大升级",
-     "link": "https://www.ithome.com/1/048/078.htm",
-     "pubDate": "Sun, 27 Dec 2026 03:53:20 GMT",
-     "summary": "IT之家 12 月 27 日消息，本月 25 日上午，比亚迪汽车宣布，比亚迪智能化发布会将于 12 月 27 日 19 时正式举行，届时将带来“智能化技术的焕新与进化”，更将“超越期待”。 据财联社报道，消息人士称，比亚迪将于今日发布智能化领域的一系列重要成果， 其中包括对天神之眼 C 进行 OTA 升级 。 “ 目前搭载天神之眼 C 智驾系统的车辆已超过 300 万辆 ，比亚迪将分批次为这部分车型推送 OTA 技术升级。升级完成后， 相关用户将获得智驾体验方面的巨大提升 。”该人士称。 参考IT之家此前报道，12 月 15 日，比亚迪汽车宣布，比亚迪辅助驾驶车型的累计保有量已突破 441 万",
-     "source": "IT之家",
-     "zh": "比亚迪天神之眼 C 搭载车辆超 300 万辆，消息称该系统将迎智驾体验 OTA 大升级"
-    },
-    {
-     "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
-     "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-     "pubDate": "Sun, 27 Dec 2026 03:47:52 +0000",
-     "summary": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 8 # Comments: 5",
-     "source": "Hacker News",
-     "zh": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence"
     },
     {
      "title": "沙特站上线后阿语素材转化差一半，是内容本地化没做对吗？",
@@ -1858,12 +1874,12 @@ window.INDUSTRY_DATA = {
      "zh": "沙特站上线后阿语素材转化差一半，是内容本地化没做对吗？"
     },
     {
-     "title": "日本手游预约期素材本地化，成本涨了40%该怎么调？",
-     "link": "https://www.baijing.cn/question/639697",
-     "pubDate": "Sun, 27 Dec 2026 03:08:16 +0000",
-     "summary": "日本手游预约期买量，团队14人，月投放预算约600万日元，用Meta和Google UAC推预约。同一套素材，日文配音版比纯字幕版CPI低约35%，但把“预约送SSR”直接写进主视觉后，落地页预约转化率从6.2%掉到3.8%，评论区还出现“过剣”的负面反馈。已经试过替换声优和改文案，卡在不知道是素材表达还是奖励呈现出了问题。日本预约期素材的本地化优先级，到底该先调配音还是先改奖励呈现？",
-     "source": "白鲸出海",
-     "zh": "日本手游预约期素材本地化，成本涨了40%该怎么调？"
+     "title": "收入翻倍，毛利率跌到16%：富特科技上市两年三个月再赴港",
+     "link": "https://www.tmtpost.com/8254368.html",
+     "pubDate": "Sun, 27 Dec 2026 10:39:58 +0800",
+     "summary": "毛利率在下行，客户高度集中，应收账款激增。",
+     "source": "钛媒体",
+     "zh": "收入翻倍，毛利率跌到16%：富特科技上市两年三个月再赴港"
     },
     {
      "title": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
@@ -1896,22 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "活干快了，钱没多赚。",
      "source": "钛媒体",
      "zh": "沉迷AI的老板们，生意更好做了吗？"
-    },
-    {
-     "title": "让老外排队的观夏，自己还在找路",
-     "link": "https://www.tmtpost.com/8254218.html",
-     "pubDate": "Sun, 27 Dec 2026 09:11:00 +0800",
-     "summary": "东方意境，也要被算“功效”账。",
-     "source": "钛媒体",
-     "zh": "让老外排队的观夏，自己还在找路"
-    },
-    {
-     "title": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)",
-     "link": "https://www.techmeme.com/261226/p10#a261226p10",
-     "pubDate": "Sat, 26 Dec 2026 20:10:01 -0500",
-     "summary": "Christine Murray / Financial Times : A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports &nbsp; &mdash;&nbsp; US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a",
-     "source": "Techmeme",
-     "zh": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)"
     }
    ]
   },
@@ -1921,6 +1921,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Huawei nova 17 SE battery tipped to reach a new record for the brand",
+     "link": "https://www.gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php",
+     "pubDate": "Sun, 27 Dec 2026 06:32:02 +0100",
+     "summary": "Huawei has confirmed the nova 17 series will debut in China on January 5, with the wide nova 17 View as the only model officially acknowledged so far. The lineup is also expected to include the nova 17 and nova 17 SE, and today a tipster on Weibo has shared color details for all three, along with a ",
+     "source": "GSMArena",
+     "zh": "Huawei nova 17 SE battery tipped to reach a new record for the brand"
+    },
     {
      "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
      "link": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/",
@@ -2090,14 +2098,6 @@ window.INDUSTRY_DATA = {
      "zh": "The camera stories that defined 2026, from a “Cinema” Instax to the OM System PEN"
     },
     {
-     "title": "X's Articles feature for long-form content is now available to all users",
-     "link": "https://www.gsmarena.com/x_long_form_articles_free_users-news-76073.php",
-     "pubDate": "Sat, 26 Dec 2026 12:01:03 +0100",
-     "summary": "X, formerly called Twitter, introduced the Articles feature in 2024, allowing users to share long-form content. At first, it was only available to paid Premium+ subscribers and Verified Organizations, but that's no longer the case. Mridul Singhai from X's product engineering team announced that all ",
-     "source": "GSMArena",
-     "zh": "X's Articles feature for long-form content is now available to all users"
-    },
-    {
      "title": "Your Galaxy phone has a secret detective that tracks odd background behavior. Here’s how to use it",
      "link": "https://www.androidauthority.com/how-to-use-samsung-nice-catch-3748078/",
      "pubDate": "Sat, 26 Dec 2026 10:00:35 +0000",
@@ -2178,52 +2178,20 @@ window.INDUSTRY_DATA = {
      "zh": "SK海力士暗盘拉升，英伟达、英特尔、闪迪暗盘上涨"
     },
     {
+     "title": "南向资金本周爆买这只股 15股持股量环比增长超10%",
+     "link": "https://stock.eastmoney.com/news/11134,202612273965193179.html",
+     "pubDate": "Sun, 27 Dec 2026 13:25:00 +0800",
+     "summary": "MINIMAX-W 获南向资金抢筹 本周（12月21日至12月24日）港股市场主要股指全线上涨，恒生指数累计涨3.14%，恒生科技指数涨1.94%， 恒生中国企业 指数涨3.11%。据证券时报·数据宝统计，本周 南向资金合计净卖出13.17亿港元 。 从本周上榜成交活跃股名单来看，本周共有23只个股上榜， MINIMAX-W 本周港股通合计买卖总额最高 ，达到258.54亿港元， 智谱 紧随其后，为243.02亿港元，其他还有 腾讯控股 、 中芯国际 本周港股通买卖总额超过100亿港元。 从成交净买入金额来看，本周上榜的成交活跃股获南向资金买卖不一， MINIMAX-W 获南向资金净买入13.",
+     "source": "东方财富资讯",
+     "zh": "南向资金本周爆买这只股 15股持股量环比增长超10%"
+    },
+    {
      "title": "娃哈哈巢湖工厂已正式关停 一工作36年员工获补偿金22万元！下沙基地将于12月28日复工复产",
      "link": "https://finance.eastmoney.com/news/1345,202612273965192782.html",
      "pubDate": "Sun, 27 Dec 2026 13:19:55 +0800",
      "summary": "娃哈哈又一座老工厂关停了。 12月26日，娃哈哈巢湖工厂一位生产主管向@中国新闻周刊证实，该工厂已经在12月24日关停，绝大多数员工签署了0.6N的离职补偿协议，部分员工的补偿款已经到账。该生产主管在娃哈哈工作了36年，2025年，他的劳动合同由娃哈哈转签至宏胜。如今，过去娃哈哈员工享有的干股分红也已不再发放。他此前月收入超过1万元，11月扣除五险一金后，到手工资仅1700元左右。这位生产主管于12月14日签署了相关协议，其补偿金额为22万元。 与此同时，停产一个多月的娃哈哈杭州下沙基地迎来了一纸复工通知。通知显示：下沙基地的全体员工须于12月28日到岗上班，“逾期未返岗的，自2026年12月",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "娃哈哈巢湖工厂已正式关停 一工作36年员工获补偿金22万元！下沙基地将于12月28日复工复产"
-    },
-    {
-     "title": "银河证券：港股建议关注物理AI与机器人、AI应用端和算力硬件等",
-     "link": "https://hk.eastmoney.com/news/11223,202612273965192691.html",
-     "pubDate": "Sun, 27 Dec 2026 13:17:00 +0800",
-     "summary": "银河证券研报指出，港股跨年“躁动”的基础并不牢固，更可能呈现区间整固、结构分化的格局。下周港股投资主线大概率维持震荡筑底格局，结构性行情以红利防御与超跌反弹的轮动为主，核心约束来自美联储1月 加息 的高确定性压制，以及科技板块解禁压力与业绩真空期的叠加。 建议关注：（1）防御资产的高低切换与红利底仓。在利率高位、风险偏好收缩的环境下，运营商、 公用事业 、高股息必选消费的防御价值延续。 （2） 物理AI 与 机器人 。受OpenAI发布GPT-Ada、 英伟达 SuperSONIC等 物理AI 模型迭代及 机器人 产业催化驱动。 （3） AI应用 端和算力硬件。 AI应用 和互联网估值处于历史",
-     "source": "东方财富股票",
-     "zh": "银河证券：港股建议关注物理AI与机器人、AI应用端和算力硬件等"
-    },
-    {
-     "title": "人民银行上海总部：11月末长三角地区本外币各项存款余额93.1万亿元 同比增长7.9%",
-     "link": "https://finance.eastmoney.com/news/1352,202612273965192511.html",
-     "pubDate": "Sun, 27 Dec 2026 13:14:20 +0800",
-     "summary": "中国人民 银行 上海总部发布2026年11月长三角地区货币信贷运行情况。11月末，长三角地区本外币各项存款余额93.1万亿元，同比增长7.9%。其中，人民币存款余额90.03万亿元，同比增长8%；外币存款余额4580亿美元，同比增长12.2%。11月，长三角地区人民币存款增加2467亿元，同比多增76亿元。其中，住户部门存款增加5026亿元，同比多增3266亿元；非金融企业存款减少29亿元，同比多减759亿元；财政性存款减少353亿元，同比少减1369亿元；非 银行 业金融机构存款减少1936亿元，同比多减2921亿元。外币存款减少50亿美元，同比多减80亿美元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "人民银行上海总部：11月末长三角地区本外币各项存款余额93.1万亿元 同比增长7.9%"
-    },
-    {
-     "title": "马斯克发出警告",
-     "link": "https://finance.eastmoney.com/news/1354,202612273965191640.html",
-     "pubDate": "Sun, 27 Dec 2026 13:11:02 +0800",
-     "summary": "美国 特斯拉 首席执行官马斯克近日在社交平台X上发文称，到2027年，数字超级智能将在所有方面超越几乎所有人类。 这一表态是他在回应麻省理工学院物理学家泰格马克的相关言论时作出的。泰格马克表示，随着 人工智能 在数学和编程领域持续进步，系统或可加速自我改进，形成迭代速度不断加快的循环。他接触的多家 人工智能 公司内部人士认为，人类最早可能在2027年失去对 人工智能 的控制。 马斯克今年1月在瑞士达沃斯世界经济论坛上曾表示，人工智能可能在2026年底或最迟2027年变得比任何单个个体都更聪明，并预计到2030年或2031年，人工智能将超越人类整体智能的总和。 不过，也有业内人士对这一观点持保留",
-     "source": "东方财富股票",
-     "zh": "马斯克发出警告"
-    },
-    {
-     "title": "银河证券：A股跨年“躁动”概率提升 持续关注“杠铃”策略",
-     "link": "https://finance.eastmoney.com/news/11215,202612273965191852.html",
-     "pubDate": "Sun, 27 Dec 2026 13:11:00 +0800",
-     "summary": "银河证券策略研报认为，短期来看，市场下方有政策机制托底，叠加ETF端持续承接，指数进一步下行的空间相对有限；但向上则受制于增量资金不足、主线共识尚未形成，以及外部扰动的持续牵制。 短期调整后情绪有所消化，跨年躁动概率提升，后续行情启动仍需要等待成交放量确认资金面边际改善、外部扰动进一步落地、产业趋势带动主线共识进一步凝聚。 配置方面，持续关注 “杠铃”策略 。一端聚焦成长板块，经历近期调整后，AI产业链短期存在修复空间，主线凝聚仍需成交放量与产业催化配合，重点布局国产算力、 半导体 零部件、 半导体 设备、 AI应用 、人形 机器人 、 网络安全 等方向；另一端以红利为底仓，布局 银行 、 煤",
-     "source": "东方财富股票",
-     "zh": "银河证券：A股跨年“躁动”概率提升 持续关注“杠铃”策略"
-    },
-    {
-     "title": "马斯克在X上回复网友帖文时表示，Grok4.8在多项基准测试中已经优于Gemini Neon；但如果Gemini Neon2的测试数据属实，那我们可能需要3.6T参数版本，才能追",
-     "link": "https://finance.eastmoney.com/news/1360,202612273965191937.html",
-     "pubDate": "Sun, 27 Dec 2026 13:07:56 +0800",
-     "summary": "马斯克在X上回复网友帖文时表示，Grok4.8在多项基准测试中已经优于Gemini Neon；但如果Gemini Neon2的测试数据属实，那我们可能需要3.6T参数版本，才能追上Gemini Neon2。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "马斯克在X上回复网友帖文时表示，Grok4.8在多项基准测试中已经优于Gemini Neon；但如果Gemini Neon2的测试数据属实，那我们可能需要3.6T参数版本，才能追"
     },
     {
      "title": "全球房地产都在崩盘",
@@ -2282,6 +2250,14 @@ window.INDUSTRY_DATA = {
      "zh": "茅台明确2027年代售制“赛马”规则 渠道商佣金最高8%！段永平评论"
     },
     {
+     "title": "“大批军机集合”！美国策划秘密袭击古巴",
+     "link": "https://finance.eastmoney.com/news/11798,202612273965188364.html",
+     "pubDate": "Sun, 27 Dec 2026 12:10:46 +0800",
+     "summary": "据美国方面近日披露，美国政府正加紧谋划对古巴实施军事打击或秘密袭击。当地时间24日，有目击者拍摄到一艘美军军舰出现在古巴近海海域。俄罗斯方面26日援引公开飞行数据报道称，当天大约20架美国空军飞机从美国多座军事基地抵达佛罗里达州。该州与古巴的最近距离约150公里。 当地时间26日，古巴国家主席迪亚斯-卡内尔表示，古巴非常清楚面临的挑战和可能遭受侵略的潜在危险，一直在为此做准备。古巴不会投降，也不会措手不及。 迪亚斯-卡内尔当天在中部城市圣克拉拉市人民政权代表大会会议上作出上述表态。他说，古巴目前不仅面临能源封锁等各种经济压力，还面临一场针对国家未来的心理战和舆论攻势。古巴一贯以智慧和冷静予以应",
+     "source": "东方财富资讯",
+     "zh": "“大批军机集合”！美国策划秘密袭击古巴"
+    },
+    {
      "title": "基模厂商入场！具身数据市场迎拐点 从“拼小时数”转向多模态与触觉",
      "link": "https://stock.eastmoney.com/news/11134,202612273965180537.html",
      "pubDate": "Sun, 27 Dec 2026 11:53:37 +0800",
@@ -2306,14 +2282,6 @@ window.INDUSTRY_DATA = {
      "zh": "一则利好突袭芯片巨头！SK海力士暗盘股价直线拉升"
     },
     {
-     "title": "英伟达在HBM市场份额连续下跌 占需求总额明年预计降至43%",
-     "link": "https://stock.eastmoney.com/news/11228,202612273965180428.html",
-     "pubDate": "Sun, 27 Dec 2026 11:50:37 +0800",
-     "summary": "全球HBM市场的最大客户正在失去其主导力量，研究称，随着 人工智能 芯片需求转向AMD和定制芯片， 英伟达 明年出货可能受到影响，其在HBM的市场份额也将受到影响。 市场研究公司Omdia报告预测， 英伟达 在HBM总需求中的份额将 从去年的71%下降至今年的57%，明年将进一步降至43% ，两年内下降28个百分点。近期围绕 英伟达 管理层的动荡加剧了市场对 人工智能 行业增长速度的不确定性。 分析还显示，2026年至2027年的HBM市场已经通过长期供应协议得到保障，这意味着即使订单下降，短期内供货商的收入也不太可能受到冲击。 Omdia还在报告中指出，明年的HBM供应价格已预计将比今年 高",
-     "source": "东方财富资讯",
-     "zh": "英伟达在HBM市场份额连续下跌 占需求总额明年预计降至43%"
-    },
-    {
      "title": "SK海力士抢跑HBM4E！三星加速追赶，英伟达下一代AI芯片成关键变量",
      "link": "https://wallstreetcn.com/articles/3788986",
      "pubDate": "Sun, 27 Dec 2026 11:38:04 +0800",
@@ -2328,14 +2296,6 @@ window.INDUSTRY_DATA = {
      "summary": "中新经纬12月27日电 韩国SBS新闻27日消息，韩国首尔大学计算生物学教授Martin Steinegger近日宣布，他将停止使用Anthropic公司的AI模型Claude。 他表示，他曾将一些未发表的研究想法输入Claude模型，随后收到一封Anthropic员工的电子邮件，内容似乎与输入Claude的研究想法相关。 “我与Claude模型讨论的研究想法与邮件内容存在明显关联。”Steinegger教授也表示，无法证明两件事之间存在明确因果关系。 据报...",
      "source": "经济观察网",
      "zh": "首尔大学教授把未发表的研究聊给AI，疑似被Anthropic\"偷\"了"
-    },
-    {
-     "title": "有价证券充抵保证金“制度性降本”：五大交易所同步归零手续费、国债折扣升至90%",
-     "link": "https://futures.eastmoney.com/news/11233,202612273965179425.html",
-     "pubDate": "Sun, 27 Dec 2026 11:24:18 +0800",
-     "summary": "当 期货 市场为实体减负从“逐年续期的优惠”走向“写进规则的安排”，有价证券充抵保证金这项看似技术性的业务，便不再只是一笔费用的增减，而成为观察交易所治理逻辑从“做减法”转向“建规则”的一扇窗口。 日前，上期所及上期能源、郑商所、大商所、中金所、广期所分别发布《关于有价证券作为保证金业务有关事项的通知》。两项核心调整同时落地：自2026年12月29日起，标准仓单和国债作为保证金业务的 手续费标准调整为0 ；自2026年12月29日结算时起，国债作为保证金的 折扣比率调整为90% ，标准仓单维持80%不变。 业内人士指出，各家交易所以同一框架推进“手续费制度性归零”与“国债折扣差异化上调”，指向",
-     "source": "东方财富资讯",
-     "zh": "有价证券充抵保证金“制度性降本”：五大交易所同步归零手续费、国债折扣升至90%"
     },
     {
      "title": "大摩2027年度展望：11大主题与1个交易",
@@ -2408,6 +2368,46 @@ window.INDUSTRY_DATA = {
      "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
      "source": "MarketWatch",
      "zh": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement"
+    },
+    {
+     "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+     "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+     "pubDate": "Sat, 26 Dec 2026 19:30:00 GMT",
+     "summary": "“Her employer does not offer any retirement plan.”",
+     "source": "MarketWatch",
+     "zh": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?"
+    },
+    {
+     "title": "Gold to bounce back in 2027 after record selloff: FT survey",
+     "link": "https://seekingalpha.com/news/4686749-gold-to-bounce-back-in-2027-after-record-selloff?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 26 Dec 2026 14:25:10 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Gold to bounce back in 2027 after record selloff: FT survey"
+    },
+    {
+     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+     "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+     "pubDate": "Sat, 26 Dec 2026 19:15:00 GMT",
+     "summary": "“I cannot get my head around spending.”",
+     "source": "MarketWatch",
+     "zh": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
+    },
+    {
+     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+     "pubDate": "Sat, 26 Dec 2026 18:45:00 GMT",
+     "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+     "source": "MarketWatch",
+     "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
+    },
+    {
+     "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+     "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+     "pubDate": "Sat, 26 Dec 2026 18:38:00 GMT",
+     "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
+     "source": "MarketWatch",
+     "zh": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack"
     }
    ]
   },
@@ -2442,20 +2442,20 @@ window.INDUSTRY_DATA = {
      "zh": "What does 'coelacanth' mean?"
     },
     {
-     "title": "5 things you need to know before buying a smart telescope",
-     "link": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
-     "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
-     "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
-     "source": "Live Science",
-     "zh": "5 things you need to know before buying a smart telescope"
-    },
-    {
      "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
      "link": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
      "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
      "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
      "source": "Live Science",
      "zh": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart"
+    },
+    {
+     "title": "5 things you need to know before buying a smart telescope",
+     "link": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
+     "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
+     "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
+     "source": "Live Science",
+     "zh": "5 things you need to know before buying a smart telescope"
     },
     {
      "title": "'The research positions I would have sought were not even on the table': How being locked out of the most prestigious science jobs led one woman to the top of a US spy agency",

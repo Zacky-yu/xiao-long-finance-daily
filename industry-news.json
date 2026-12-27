@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/27 13:11:51",
+ "generated_at": "2026/12/27 13:31:45",
  "recent_days": 7,
  "industries": [
   {
@@ -31,6 +31,14 @@
      "summary": "近日，OpenAI研究工程师翁家翌发表了长文——《用代码击败神经网络》。 他得出了一个反常识的结论：代码是人工智能的第一种形式，也将是最后一种。 6.3 Astra，完全不用神经网络，仅靠纯代码和「启发式学习」，就在图像分类、雅达利游戏甚至围棋上，击败了AlexNet、DQN等经典神经网络模型。 六个月前，翁家翌还认为，AI绝对无法纯靠写Python代码来解决ImageNet难题。 但打脸来得太快：6.3 Astra写出了一段仅237行的纯代码，在 mageNet上获得了66.0%的准确率！这个成绩远超AlexNet（56.5%）。 更恐怖的是，这个分类器从训练到推理，没用一丝一毫的神经网络。",
      "source": "新智元",
      "zh": "OpenAI华人研究员：纯代码击败神经网络"
+    },
+    {
+     "title": "12 New Python Libraries You Need to Try in 2027",
+     "link": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
+     "pubDate": "Sat, 26 Dec 2026 13:00:00 +0000",
+     "summary": "Discover 12 new Python libraries to try in 2027 for data science, machine learning, AI development, web scraping, and automation.",
+     "source": "KDnuggets",
+     "zh": "12 New Python Libraries You Need to Try in 2027"
     },
     {
      "title": "中国智能硬件出海迎下一轮机会，谷歌掏独家经验教你避坑",
@@ -239,14 +247,6 @@
      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
      "source": "TechCrunch AI",
      "zh": "In defense of OpenAI’s anti-capitalist poet AI agents"
-    },
-    {
-     "title": "Why tech made us feel insane this year",
-     "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-     "pubDate": "Thu, 24 Dec 2026 16:01:28 +0000",
-     "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-     "source": "TechCrunch AI",
-     "zh": "Why tech made us feel insane this year"
     }
    ]
   },
@@ -1673,6 +1673,38 @@
    "total": 18,
    "items": [
     {
+     "title": "没人能责备许艺馨",
+     "link": "https://www.huxiu.com/article/4917355.html?f=rss",
+     "pubDate": "Sun, 27 Dec 2026 13:18:20 +0800",
+     "summary": "本文来自微信公众号： 嬉笑创客 ，作者：CB 上个月我因为陪娃玩第一次玩了攀岩，在爬到最顶端后，往下降的时候需要往后一蹬，纵身一跃。在那一刹那人感觉到的是一种毫无保护的失重感。要往下跳是需要克服巨大的人性本能的，尽管明知道自己有安全绳的保护，也已经一遍遍看了其他人的示范。 这种本能的恐惧会使得无论成人还是儿童在第一次跳下去之前都不由自主地手脚发抖，还有的实在克服不了自己的恐惧，只好一级一级地往下爬。 我仅仅从自己的体验出发，就能稍微想象到许艺馨学妹在生命的最后时刻要面临多大的生理恐惧。至于她又经历了怎样的情绪崩溃和人生价值的破灭，我实在难以想象。 有人苛责她缺乏勇气，但我很难相信一个完全缺乏勇",
+     "source": "虎嗅",
+     "zh": "没人能责备许艺馨"
+    },
+    {
+     "title": "玩了这个“千禧年模型”，治愈了我的AI 焦虑",
+     "link": "https://www.huxiu.com/article/4917353.html?f=rss",
+     "pubDate": "Sun, 27 Dec 2026 13:15:57 +0800",
+     "summary": "本文来自微信公众号： 极客公园 ，作者：张勇毅，编辑：靖宇，原文标题：《玩了这个「千禧年模型」，治愈了我的 AI 焦虑》 人们怀念的，是真心相信明天会更好的自己。 过去这一周，全球互联网上最火热的除了OpenAI和Anthropic的新模型之外，还有另外一个模型。 有人认认真真把2026年的世界讲给它听，点开思考过程一看，它写的是，这显然是虚构的设定，自己只是配合对方演下去。 承载它的聊天网站叫ChatY2K，12月17日上线，帖子在X上拿到了超过157万次浏览。打开网页就能聊，满屏都是拨号上网年代的味道：建议用网景4.7浏览器和800x600分辨率访问，底栏标着56.6 kbps网速，摆着访",
+     "source": "虎嗅",
+     "zh": "玩了这个“千禧年模型”，治愈了我的AI 焦虑"
+    },
+    {
+     "title": "TikTok Shop 马来达人寄样规则收紧后，样品成本还能怎么控？",
+     "link": "https://www.baijing.cn/question/639702",
+     "pubDate": "Sun, 27 Dec 2026 05:08:54 +0000",
+     "summary": "做马来站美妆个护，团队6人，起量中，月寄样预算约8万马币。最近TikTok Shop马来对达人合作和样品履约的规则调整后，我们按新流程走，寄样到签收平均多出3天，达人签收后7天内出视频的比例从约60%掉到35%，单条有效内容成本涨了近四成。已经试过把样品改成小规格、分批寄、提前跟达人确认档期，但卡在“规则要求走平台寄样流程”和“达人实际签收/出内容节奏”对不上这一步。现在到底是继续按新规走平台寄样，还是只给头部达人寄、长尾改纯佣金？判断标准该怎么定？",
+     "source": "白鲸出海",
+     "zh": "TikTok Shop 马来达人寄样规则收紧后，样品成本还能怎么控？"
+    },
+    {
+     "title": "外资总量下降，高技术投资增长",
+     "link": "https://www.huxiu.com/article/4917352.html?f=rss",
+     "pubDate": "Sun, 27 Dec 2026 13:06:51 +0800",
+     "summary": "本文来自微信公众号： 交叉验证 ，作者：参验 12月25日，商务部公布了一组数据：2026年1—11月，全国实际使用外资6616.3亿元，同比下降4.6％；新设立外商投资企业59851家，同比下降2.2％。同期高技术产业实际使用外资达到2799.3亿元，同比增长26.5％，占全部实际使用外资的42.3％，比上年同期提高10.4个百分点。 总量下降，企业数量下降，高技术投资却显著增长。这组数据很容易被两种相反叙事接管：一种认为，外资仍在撤退，所谓结构升级只是少数大项目制造的表面繁荣；另一种则认为，外资已经摆脱调整，中国正在完成从“引资大国”向“高质量引资大国”的转换。 两种判断都走得太快。总量压",
+     "source": "虎嗅",
+     "zh": "外资总量下降，高技术投资增长"
+    },
+    {
      "title": "当智能体进入工作流：人类如何做好“数字工头”",
      "link": "https://www.huxiu.com/article/4917350.html?f=rss",
      "pubDate": "Sun, 27 Dec 2026 12:56:30 +0800",
@@ -1737,18 +1769,10 @@
      "zh": "消息称苹果 iPhone Air 2 手机 OLED 面板由三星、LG 共同供应"
     },
     {
-     "title": "律师的外挂",
-     "link": "https://www.huxiu.com/article/4917347.html?f=rss",
-     "pubDate": "Sun, 27 Dec 2026 12:26:43 +0800",
-     "summary": "本文来自微信公众号： 经济观察报 ，作者：刘思璇，原文标题：《律师的外挂｜我和我的AI搭子》 法律工作有非常清晰的流程节点，与AI的工作逻辑高度契合。杨卫薪目前的AI化重点，正是定义并串联起各个节点，用工程化的方式，让AI重塑律师的工作方式。 编者按：2026年，AI正在真正深入各个行当，影响着千万家企业的运转，也改变着普通人的工作与生活。《经济观察报》本年度的年终特刊，以40多位人物与其“AI搭子”的故事，呈现AI进入中国经济与社会现实的真实切面。 每次开庭前，律师总要花很长时间做庭前准备，把诉请、关键证据等信息整理成能在庭上随时翻阅的材料。以前，这份材料的载体是一摞厚厚的纸，后来演变为电脑",
-     "source": "虎嗅",
-     "zh": "律师的外挂"
-    },
-    {
      "title": "New Model Decay",
      "link": "https://jeremycai.com/writing/new-model-decay",
      "pubDate": "Sun, 27 Dec 2026 04:25:33 +0000",
-     "summary": "Article URL: https://jeremycai.com/writing/new-model-decay Comments URL: https://news.ycombinator.com/item?id=51070318 Points: 7 # Comments: 2",
+     "summary": "Article URL: https://jeremycai.com/writing/new-model-decay Comments URL: https://news.ycombinator.com/item?id=51070318 Points: 9 # Comments: 3",
      "source": "Hacker News",
      "zh": "New Model Decay"
     },
@@ -1764,7 +1788,7 @@
      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
      "link": "https://osaidefense.org/",
      "pubDate": "Sun, 27 Dec 2026 04:16:32 +0000",
-     "summary": "Article URL: https://osaidefense.org/ Comments URL: https://news.ycombinator.com/item?id=51070257 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://osaidefense.org/ Comments URL: https://news.ycombinator.com/item?id=51070257 Points: 8 # Comments: 0",
      "source": "Hacker News",
      "zh": "OSAI Defense: AI You Control, Not AI That Controls You"
     },
@@ -1772,7 +1796,7 @@
      "title": "Parrot – Find tests that pass without testing anything",
      "link": "https://github.com/ghassan-gaidi/parrot",
      "pubDate": "Sun, 27 Dec 2026 04:11:48 +0000",
-     "summary": "Article URL: https://github.com/ghassan-gaidi/parrot Comments URL: https://news.ycombinator.com/item?id=51070233 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://github.com/ghassan-gaidi/parrot Comments URL: https://news.ycombinator.com/item?id=51070233 Points: 6 # Comments: 0",
      "source": "Hacker News",
      "zh": "Parrot – Find tests that pass without testing anything"
     },
@@ -1783,22 +1807,6 @@
      "summary": "IT之家 12 月 27 日消息，北京时间 2026 年 12 月 27 日 8 时 51 分，我国太原卫星发射中心在山东海阳附近海域使用捷龙三号运载火箭， 成功将吉利星座 07 组卫星发射升空 ，卫星顺利进入预定轨道，发射任务取得圆满成功。 据央视新闻今日报道，捷龙三号运载火箭成功发射一箭 12 星，至此，吉利星座一期规划的 72 颗卫星全部部署完成，我国商业航天企业自主建设的低轨卫星物联网星座完成一期组网， 形成面向全球用户提供通信服务的能力 。 据介绍， 此次发射的 12 颗卫星搭载物联通信载荷 ，将与此前在轨卫星协同运行。与单颗卫星独立提供服务不同，完成组网后，72 颗卫星将通过系统协",
      "source": "IT之家",
      "zh": "吉利星座一期规划 72 颗卫星全部部署完成，有能力向全球用户提供通信服务"
-    },
-    {
-     "title": "AI硬件第一批卖起来的，大多是旧东西加了个AI",
-     "link": "https://www.huxiu.com/article/4917344.html?f=rss",
-     "pubDate": "Sun, 27 Dec 2026 12:04:05 +0800",
-     "summary": "本文来自微信公众号： 知形局 ，作者：武占国 2025年2月28日，Humane的AI Pin停止连接公司服务器。这款2023年发布时定价699美元的无屏设备，曾被当作手机之后的新入口；2025年2月18日，惠普宣布以1.16亿美元收购Humane的关键资产，并称交易预计当月底完成。 差不多一年后的2026年2月，EssilorLuxottica在2025年业绩里披露：Meta AI眼镜——Ray-Ban Meta和Oakley Meta合计——全年卖出超过700万副。 一个想替代手机，一个只是把摄像头和AI放进一副本来就在卖的眼镜。把两个数字摆在一起，很容易得出“旧品类加AI赢了新物种”的结",
-     "source": "虎嗅",
-     "zh": "AI硬件第一批卖起来的，大多是旧东西加了个AI"
-    },
-    {
-     "title": "学习平板卖不动了，AI学习机均价却在涨",
-     "link": "https://www.huxiu.com/article/4917339.html?f=rss",
-     "pubDate": "Sun, 27 Dec 2026 12:01:17 +0800",
-     "summary": "本文来自微信公众号： 知形局 ，作者：武占国 今年新学期开学，广东六年级学生家长陈女士花4800元买了一台AI学习机。一个月后，她告诉《齐鲁晚报》，最核心的作业批改功能“完全就是个摆设”：孩子写的“7”被认成“9”，作文评语只会给出“结构完整、语言流畅”这类模板话，奥数题直接标“题目超纲”。现在，这台机器“基本上就是放在家里落灰”。 她想不通的是，为什么花近五千元买回来的“AI私教”，还不如几十块钱的教辅书。 另一边，二手平台上的价格也在往下掉。据Tech星球报道，官方售价7499元的科大讯飞T30 Lite，在闲鱼不到4000元便有成交。 同一篇报道里，一台原价近五千元的学而思X5，二手成交",
-     "source": "虎嗅",
-     "zh": "学习平板卖不动了，AI学习机均价却在涨"
     },
     {
      "title": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
@@ -1820,7 +1828,7 @@
      "title": "Dither is a programming language for creative coding",
      "link": "https://dither-lang.netlify.app/",
      "pubDate": "Sun, 27 Dec 2026 03:57:34 +0000",
-     "summary": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 11 # Comments: 2",
+     "summary": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 14 # Comments: 2",
      "source": "Hacker News",
      "zh": "Dither is a programming language for creative coding"
     },
@@ -1836,7 +1844,7 @@
      "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
      "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
      "pubDate": "Sun, 27 Dec 2026 03:47:52 +0000",
-     "summary": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 6 # Comments: 2",
+     "summary": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 8 # Comments: 5",
      "source": "Hacker News",
      "zh": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence"
     },
@@ -1855,22 +1863,6 @@
      "summary": "日本手游预约期买量，团队14人，月投放预算约600万日元，用Meta和Google UAC推预约。同一套素材，日文配音版比纯字幕版CPI低约35%，但把“预约送SSR”直接写进主视觉后，落地页预约转化率从6.2%掉到3.8%，评论区还出现“过剣”的负面反馈。已经试过替换声优和改文案，卡在不知道是素材表达还是奖励呈现出了问题。日本预约期素材的本地化优先级，到底该先调配音还是先改奖励呈现？",
      "source": "白鲸出海",
      "zh": "日本手游预约期素材本地化，成本涨了40%该怎么调？"
-    },
-    {
-     "title": "北美冷启动素材本地化后转化反而掉了，问题出在哪？",
-     "link": "https://www.baijing.cn/question/639696",
-     "pubDate": "Sun, 27 Dec 2026 02:43:54 +0000",
-     "summary": "我们做北美（美国/加拿大）的B2B SaaS，8人团队，产品刚上线3个月，主攻中型制造业客户的排产与工单管理。冷启动阶段月投放预算约1.5万美元，用LinkedIn和Google投放，素材最初用国内团队做的英文版，CTR 1.2%；后来请美国本地文案重写并加入本地客户案例、合规与数据驻留说明，CTR反而掉到0.6%，Demo预约率从4%降到2.3%。试过A/B测试标题和缩短表单，没改善。想判断到底是素材太“合规叙事”削弱了价值感，还是本地化方向本身错了，该怎么取舍？",
-     "source": "白鲸出海",
-     "zh": "北美冷启动素材本地化后转化反而掉了，问题出在哪？"
-    },
-    {
-     "title": "收入翻倍，毛利率跌到16%：富特科技上市两年三个月再赴港",
-     "link": "https://www.tmtpost.com/8254368.html",
-     "pubDate": "Sun, 27 Dec 2026 10:39:58 +0800",
-     "summary": "毛利率在下行，客户高度集中，应收账款激增。",
-     "source": "钛媒体",
-     "zh": "收入翻倍，毛利率跌到16%：富特科技上市两年三个月再赴港"
     },
     {
      "title": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
@@ -1911,6 +1903,14 @@
      "summary": "东方意境，也要被算“功效”账。",
      "source": "钛媒体",
      "zh": "让老外排队的观夏，自己还在找路"
+    },
+    {
+     "title": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)",
+     "link": "https://www.techmeme.com/261226/p10#a261226p10",
+     "pubDate": "Sat, 26 Dec 2026 20:10:01 -0500",
+     "summary": "Christine Murray / Financial Times : A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports &nbsp; &mdash;&nbsp; US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a",
+     "source": "Techmeme",
+     "zh": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)"
     }
    ]
   },
@@ -2169,52 +2169,116 @@
    "total": 13,
    "items": [
     {
-     "title": "下周大事件（12月28日至1月3日）",
-     "link": "https://stock.eastmoney.com/news/11753,202612273965187725.html",
-     "pubDate": "Sun, 27 Dec 2026 13:00:34 +0800",
-     "summary": "新股申购/上市 下周（12月28日至1月3日）沪深北三市有3只新股申购， 分别为 九目化学 、 保伦股份 、 朗高科技 。 明天（12月28日）无新股上市。 限售解禁 下周（12月28日至1月3日）有58家公司限售股陆续解禁，当期解禁总市值为1174.84亿元 ，151.11% 。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风",
-     "source": "东方财富股票",
-     "zh": "下周大事件（12月28日至1月3日）"
+     "title": "SK海力士暗盘拉升，英伟达、英特尔、闪迪暗盘上涨",
+     "link": "http://www.eeo.com.cn/2026/1227/1142194.shtml",
+     "pubDate": "Sun, 27 Dec 2026 13:26:11 +0800",
+     "summary": "据21财经雷达，北京时间12月27日，SK海力士暗盘股价短线拉升，截至12:09涨近0.2%，此前曾跌0.45%。 美股半导体股暗盘多数上涨，英伟达、AMD、英特尔、博通、闪迪等上涨，美光、迈威尔科技小幅下跌。消息面上，SK海力士周日发布声明称，公司已完成下一代超高性能HBM4EDRAM的研发工作，较原定计划提前开启量产。 此外，据央视财经报道，美国知名投行高盛最新发布报告说，受人工智能数据中心的爆发式需求推动，今年全...",
+     "source": "经济观察网",
+     "zh": "SK海力士暗盘拉升，英伟达、英特尔、闪迪暗盘上涨"
     },
     {
-     "title": "港股IPO周报：能源管理服务商豪特节能通过聆讯 芯天下等多家公司招股",
-     "link": "https://finance.eastmoney.com/news/11223,202612273965185975.html",
-     "pubDate": "Sun, 27 Dec 2026 12:52:00 +0800",
-     "summary": "财联社为您带来每周港股新股资讯。 据利弗莫尔证券显示，本周(12月21日-12月27日)，本周有一家公司通过聆讯，及四家公司招股。 先看聆讯，本周通过上市聆讯的公司有一家： 12月24日，广州豪特 节能环保 科技股份有限公司通过港交所主板上市聆讯， 广发证券 、 申万宏源香港 为其联席保荐人。 据招股书，该公司是一家来自中国的能源管理解决方案提供商，业务涵盖咨询服务、解决方案设计、设备选型及采购、项目集成及实施以及系统维护，应用于AI算力 数据中心 、边缘 数据中心 、智慧工业园区等场景。按2025年收入计，该公司是中国第九 大数据 中心能源管理解决方案提供商，市场份额为1.5%；按2025年",
+     "title": "娃哈哈巢湖工厂已正式关停 一工作36年员工获补偿金22万元！下沙基地将于12月28日复工复产",
+     "link": "https://finance.eastmoney.com/news/1345,202612273965192782.html",
+     "pubDate": "Sun, 27 Dec 2026 13:19:55 +0800",
+     "summary": "娃哈哈又一座老工厂关停了。 12月26日，娃哈哈巢湖工厂一位生产主管向@中国新闻周刊证实，该工厂已经在12月24日关停，绝大多数员工签署了0.6N的离职补偿协议，部分员工的补偿款已经到账。该生产主管在娃哈哈工作了36年，2025年，他的劳动合同由娃哈哈转签至宏胜。如今，过去娃哈哈员工享有的干股分红也已不再发放。他此前月收入超过1万元，11月扣除五险一金后，到手工资仅1700元左右。这位生产主管于12月14日签署了相关协议，其补偿金额为22万元。 与此同时，停产一个多月的娃哈哈杭州下沙基地迎来了一纸复工通知。通知显示：下沙基地的全体员工须于12月28日到岗上班，“逾期未返岗的，自2026年12月",
      "source": "东方财富股票",
-     "zh": "港股IPO周报：能源管理服务商豪特节能通过聆讯 芯天下等多家公司招股"
+     "zh": "娃哈哈巢湖工厂已正式关停 一工作36年员工获补偿金22万元！下沙基地将于12月28日复工复产"
     },
     {
-     "title": "宗馥莉：“大女主”没有爽文剧本",
-     "link": "https://finance.eastmoney.com/news/1373,202612273965186936.html",
-     "pubDate": "Sun, 27 Dec 2026 12:50:15 +0800",
-     "summary": "时至年底，宗馥莉现身宏胜集团的年度表彰大会。会上，据媒体报道，宏胜抛出 2027年300多亿元的销售目标 ，并公布“哈兜兜”“呦yo快线”等一批新商标规划。这是她退守供应链大本营之后，为数不多的一次公开定调。 很多人期待的“大女主”剧本，是继承家业、力挽狂澜、另起炉灶，最终赢下所有对手。但回看这一年，真实的剧本与这些期待相去甚远；博弈的轮廓，到年底才逐渐清晰。 这场博弈的主线不再是继承之战，而是另开棋局之后的落地之战。 2025年11月，宗馥莉卸任娃哈哈集团董事长，由许思敏接任，但后者上任约一年后即请辞。外界原本期待许思敏充当宗馥莉与娃哈哈集团之间的缓冲；随着其离场，这层平衡再度被打破。宗馥莉",
+     "title": "银河证券：港股建议关注物理AI与机器人、AI应用端和算力硬件等",
+     "link": "https://hk.eastmoney.com/news/11223,202612273965192691.html",
+     "pubDate": "Sun, 27 Dec 2026 13:17:00 +0800",
+     "summary": "银河证券研报指出，港股跨年“躁动”的基础并不牢固，更可能呈现区间整固、结构分化的格局。下周港股投资主线大概率维持震荡筑底格局，结构性行情以红利防御与超跌反弹的轮动为主，核心约束来自美联储1月 加息 的高确定性压制，以及科技板块解禁压力与业绩真空期的叠加。 建议关注：（1）防御资产的高低切换与红利底仓。在利率高位、风险偏好收缩的环境下，运营商、 公用事业 、高股息必选消费的防御价值延续。 （2） 物理AI 与 机器人 。受OpenAI发布GPT-Ada、 英伟达 SuperSONIC等 物理AI 模型迭代及 机器人 产业催化驱动。 （3） AI应用 端和算力硬件。 AI应用 和互联网估值处于历史",
      "source": "东方财富股票",
-     "zh": "宗馥莉：“大女主”没有爽文剧本"
+     "zh": "银河证券：港股建议关注物理AI与机器人、AI应用端和算力硬件等"
     },
     {
-     "title": "设计时速350公里！这条高铁开通运营",
-     "link": "https://finance.eastmoney.com/news/1355,202612273965186835.html",
-     "pubDate": "Sun, 27 Dec 2026 12:48:00 +0800",
-     "summary": "◎ 科技日报记者何亮 12月26日10时28分，G7000次首发列车从滨州站开出，沿着新建天津至潍坊高速铁路济南联络线（以下简称“济滨 高铁 ”）驶向济南东方向，标志着 济滨 高铁 正式开通运营 。 济滨 高铁 线路正线全长145.3公里， 设计时速350公里 ，全线设济南东、遥墙 机场 、济阳、商河、惠民、滨州6座车站，其中遥墙 机场 、济阳、商河、惠民为新建车站，济南东、滨州为既有改扩建车站，遥墙 机场 站为地下站、惠民站为桥式站。 建设过程中，各参建单位以信息化管理、先进装备和工艺革新攻克多项重难点工程。济阳黄河公铁两用特大桥主桥全长1178米，是 世界首座采用四塔三主跨、非对称、不等跨",
+     "title": "人民银行上海总部：11月末长三角地区本外币各项存款余额93.1万亿元 同比增长7.9%",
+     "link": "https://finance.eastmoney.com/news/1352,202612273965192511.html",
+     "pubDate": "Sun, 27 Dec 2026 13:14:20 +0800",
+     "summary": "中国人民 银行 上海总部发布2026年11月长三角地区货币信贷运行情况。11月末，长三角地区本外币各项存款余额93.1万亿元，同比增长7.9%。其中，人民币存款余额90.03万亿元，同比增长8%；外币存款余额4580亿美元，同比增长12.2%。11月，长三角地区人民币存款增加2467亿元，同比多增76亿元。其中，住户部门存款增加5026亿元，同比多增3266亿元；非金融企业存款减少29亿元，同比多减759亿元；财政性存款减少353亿元，同比少减1369亿元；非 银行 业金融机构存款减少1936亿元，同比多减2921亿元。外币存款减少50亿美元，同比多减80亿美元。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "设计时速350公里！这条高铁开通运营"
+     "zh": "人民银行上海总部：11月末长三角地区本外币各项存款余额93.1万亿元 同比增长7.9%"
+    },
+    {
+     "title": "马斯克发出警告",
+     "link": "https://finance.eastmoney.com/news/1354,202612273965191640.html",
+     "pubDate": "Sun, 27 Dec 2026 13:11:02 +0800",
+     "summary": "美国 特斯拉 首席执行官马斯克近日在社交平台X上发文称，到2027年，数字超级智能将在所有方面超越几乎所有人类。 这一表态是他在回应麻省理工学院物理学家泰格马克的相关言论时作出的。泰格马克表示，随着 人工智能 在数学和编程领域持续进步，系统或可加速自我改进，形成迭代速度不断加快的循环。他接触的多家 人工智能 公司内部人士认为，人类最早可能在2027年失去对 人工智能 的控制。 马斯克今年1月在瑞士达沃斯世界经济论坛上曾表示，人工智能可能在2026年底或最迟2027年变得比任何单个个体都更聪明，并预计到2030年或2031年，人工智能将超越人类整体智能的总和。 不过，也有业内人士对这一观点持保留",
+     "source": "东方财富股票",
+     "zh": "马斯克发出警告"
+    },
+    {
+     "title": "银河证券：A股跨年“躁动”概率提升 持续关注“杠铃”策略",
+     "link": "https://finance.eastmoney.com/news/11215,202612273965191852.html",
+     "pubDate": "Sun, 27 Dec 2026 13:11:00 +0800",
+     "summary": "银河证券策略研报认为，短期来看，市场下方有政策机制托底，叠加ETF端持续承接，指数进一步下行的空间相对有限；但向上则受制于增量资金不足、主线共识尚未形成，以及外部扰动的持续牵制。 短期调整后情绪有所消化，跨年躁动概率提升，后续行情启动仍需要等待成交放量确认资金面边际改善、外部扰动进一步落地、产业趋势带动主线共识进一步凝聚。 配置方面，持续关注 “杠铃”策略 。一端聚焦成长板块，经历近期调整后，AI产业链短期存在修复空间，主线凝聚仍需成交放量与产业催化配合，重点布局国产算力、 半导体 零部件、 半导体 设备、 AI应用 、人形 机器人 、 网络安全 等方向；另一端以红利为底仓，布局 银行 、 煤",
+     "source": "东方财富股票",
+     "zh": "银河证券：A股跨年“躁动”概率提升 持续关注“杠铃”策略"
+    },
+    {
+     "title": "马斯克在X上回复网友帖文时表示，Grok4.8在多项基准测试中已经优于Gemini Neon；但如果Gemini Neon2的测试数据属实，那我们可能需要3.6T参数版本，才能追",
+     "link": "https://finance.eastmoney.com/news/1360,202612273965191937.html",
+     "pubDate": "Sun, 27 Dec 2026 13:07:56 +0800",
+     "summary": "马斯克在X上回复网友帖文时表示，Grok4.8在多项基准测试中已经优于Gemini Neon；但如果Gemini Neon2的测试数据属实，那我们可能需要3.6T参数版本，才能追上Gemini Neon2。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "马斯克在X上回复网友帖文时表示，Grok4.8在多项基准测试中已经优于Gemini Neon；但如果Gemini Neon2的测试数据属实，那我们可能需要3.6T参数版本，才能追"
+    },
+    {
+     "title": "全球房地产都在崩盘",
+     "link": "https://wallstreetcn.com/articles/3788987",
+     "pubDate": "Sun, 27 Dec 2026 13:04:23 +0800",
+     "summary": "全球楼市正经历有相关记录以来持续时间最长的实际价格下行。借贷成本上升、通胀反弹持续侵蚀购房负担能力，全球房地产市场的复苏势头再度受挫。 据英国《金融时报》12月26日报道，国际清算银行（BIS）最新数据显示， 今年第二季度，经通胀调整的全球住宅价格同比下跌1.5%，为2023年以来最大跌幅。至此，全球实际房价已连续16个季度同比下滑，创下BIS自2008年有相关记录以来最长连跌周期。 美国、加拿大、英国和澳大利亚等多个主要市场均面临房价下行压力。第三季度，这些国家的实际房价进一步同比下跌，显示全球楼市疲软仍在延续。 对投资者而言，房地产等多类资产正面临资金成本上升带来的估值压力。 Panmur",
+     "source": "华尔街见闻",
+     "zh": "全球房地产都在崩盘"
+    },
+    {
+     "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+     "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+     "pubDate": "Sun, 27 Dec 2026 05:00:20 GMT",
+     "summary": "Stocks seen as protection against downturns have soared as AI rally has unwound",
+     "source": "Financial Times",
+     "zh": "Wall Street’s value stocks beat growth by widest margin in decades"
+    },
+    {
+     "title": "Can a bit more discipline liberate me in 2027?",
+     "link": "https://www.ft.com/content/ef5e73f0-06ce-4eda-b3c8-7f2d0a279f43?syn-25a6b1a6=1",
+     "pubDate": "Sun, 27 Dec 2026 05:00:20 GMT",
+     "summary": "In the age of AI, GLP-1 drugs and endless distraction, doing difficult things can set us free",
+     "source": "Financial Times",
+     "zh": "Can a bit more discipline liberate me in 2027?"
+    },
+    {
+     "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
+     "link": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
+     "pubDate": "Sun, 27 Dec 2026 05:00:20 GMT",
+     "summary": "Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February",
+     "source": "Financial Times",
+     "zh": "New ECB president faces ‘baptism of fire’ over public debt and inflation"
+    },
+    {
+     "title": "Inside Ukraine’s $12bn scam call centre industry",
+     "link": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
+     "pubDate": "Sun, 27 Dec 2026 05:00:11 GMT",
+     "summary": "In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job. But he had walked into a criminal underworld",
+     "source": "Financial Times",
+     "zh": "Inside Ukraine’s $12bn scam call centre industry"
+    },
+    {
+     "title": "Gazans repay loans for destroyed homes",
+     "link": "https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1",
+     "pubDate": "Sun, 27 Dec 2026 05:00:11 GMT",
+     "summary": "Palestinian banks are deducting payments for assets that often no longer exist",
+     "source": "Financial Times",
+     "zh": "Gazans repay loans for destroyed homes"
     },
     {
      "title": "茅台明确2027年代售制“赛马”规则 渠道商佣金最高8%！段永平评论",
      "link": "https://stock.eastmoney.com/news/11219,202612273965185312.html",
      "pubDate": "Sun, 27 Dec 2026 12:43:06 +0800",
      "summary": "茅台明确2027年代售制“赛马”规则。今日，红星资本局获悉，12月26日，2027年 贵州茅台 酒全国渠道商会在贵阳召开，为推动渠道商向品牌运营商转型，茅台提高了2027年代售制茅台酒的渠道商佣金， 最高达到8% 。 ▲ 贵州茅台 酒全国渠道商会现场据 贵州茅台 公众号 茅台集团党委书记、董事长陈华在会上提及，2027年，茅台将推行代售“赛马”激励机制，通过梯度化的佣金政策、省级层面的产品统筹调剂。 茅台酒销售公司党委书记、董事长张旭详细阐述了代售制“赛马”规则：代售合作商按照“ 超额累进 ”方式获取提成，合作商完成基底销售额的佣金按照 5% 计提，在此之上的“激励包”佣金则根据6. 5% 、",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "茅台明确2027年代售制“赛马”规则 渠道商佣金最高8%！段永平评论"
-    },
-    {
-     "title": "美多名议员警告特朗普：不要打古巴",
-     "link": "https://finance.eastmoney.com/news/1351,202612273965188035.html",
-     "pubDate": "Sun, 27 Dec 2026 12:36:56 +0800",
-     "summary": "新华社消息，据美国媒体26日报道，美国国会多名议员称古巴对美国国家安全不构成威胁，并警告特朗普政府不要对古巴发动军事打击。 美国《华盛顿邮报》报道说，民主党籍联邦众议员吉姆·海姆斯当天在社交媒体上发文说，古巴“对美国不构成安全威胁”，国会没有授权对古巴采取军事行动，也未被告知有威胁或态势出现任何变化。民主党籍联邦参议员鲁宾·加列戈、安迪·金以及联邦众议员罗布·梅嫩德斯同样表示，古巴对美国国家安全不构成迫在眉睫的威胁。 共和党籍联邦参议员比尔·卡西迪在社交媒体上说：“除非（古巴）对美国构成迫在眉睫的威胁，否则对古巴的先发制人打击应经国会批准。” 密歇根州新当选联邦参议员阿卜杜勒·赛义德在社交媒体",
-     "source": "东方财富股票",
-     "zh": "美多名议员警告特朗普：不要打古巴"
     },
     {
      "title": "基模厂商入场！具身数据市场迎拐点 从“拼小时数”转向多模态与触觉",
@@ -2273,14 +2337,6 @@
      "zh": "有价证券充抵保证金“制度性降本”：五大交易所同步归零手续费、国债折扣升至90%"
     },
     {
-     "title": "72星组网收官 中国商业航天迎来关键里程碑",
-     "link": "https://finance.eastmoney.com/news/1355,202612273965176919.html",
-     "pubDate": "Sun, 27 Dec 2026 10:59:00 +0800",
-     "summary": "北京时间2026年12月27日08时51分，我国在山东海阳附近海域，使用捷龙三号运载火箭以 一箭12星 的方式，成功将时空道宇星座一期收官卫星送入预定轨道。 自2022年6月首次发射以来，时空道宇通过七次整轨发射，完成一期 72颗卫星 的部署。这张由中国企业自主设计、研发、建设和运营的全球低轨卫星 物联网 星座，可谓中国版“铱星”。 作为全球低轨卫星 通信 商业化的先行者，美国铱星（Iridium）以卫星电话为起点，将低轨卫星 通信服务 推向全球市场。 如今，时空道宇以卫星 物联网 为切入点，凭借全栈自主研发与全球 通信 覆盖能力，不断拓展低轨卫星 通信 的产业应用边界。 透过这张由72颗卫星",
-     "source": "东方财富资讯",
-     "zh": "72星组网收官 中国商业航天迎来关键里程碑"
-    },
-    {
      "title": "大摩2027年度展望：11大主题与1个交易",
      "link": "https://wallstreetcn.com/articles/3788985",
      "pubDate": "Sun, 27 Dec 2026 10:54:22 +0800",
@@ -2337,22 +2393,6 @@
      "zh": "Japan’s infrastructure ‘time bombs’"
     },
     {
-     "title": "博物馆里有了根“神笔”｜我和我的AI搭子",
-     "link": "http://www.eeo.com.cn/2026/1227/1141827.shtml",
-     "pubDate": "Sun, 27 Dec 2026 09:30:23 +0800",
-     "summary": "在神笔马良的故事里，神笔能画出一切，但前提是马良知道自己要画什么。在沧州市博物馆，负责信息化工作的馆员邢雨龙，就找到了一支类似的笔：AI（人工智能）。",
-     "source": "经济观察网",
-     "zh": "博物馆里有了根“神笔”｜我和我的AI搭子"
-    },
-    {
-     "title": "首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”",
-     "link": "https://wallstreetcn.com/articles/3788979",
-     "pubDate": "Sun, 27 Dec 2026 09:11:15 +0800",
-     "summary": "随着AI辅助网络攻击增多，金融机构面临的网络安全风险正在上升。除了资金被盗划的直接损失，银行业还可能因加密系统和网络防御升级而承担高昂成本，企业IT预算及AI投资回报也将受到影响。 12月26日，据财新报道，50多家第三方支付机构的银企直连业务端口结算账户遭黑客借助AI工具入侵，个别企业被盗划资金达数百万元。 最近一波攻击发生在12月24日夜间。这是自2026年9月末全球金融系统遭遇AI辅助攻击潮以来，中国大陆首个相关案例。 与此同时，全球银行业也面临网络安全升级带来的成本压力。波士顿咨询公司（BCG）估计，如果银行被迫在较短时间内完成系统重构，相关支出可能高达250亿美元。 高盛交易员此前警",
-     "source": "华尔街见闻",
-     "zh": "首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”"
-    },
-    {
      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
      "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
      "pubDate": "Sat, 26 Dec 2026 21:04:40 GMT",
@@ -2367,46 +2407,6 @@
      "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
      "source": "MarketWatch",
      "zh": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement"
-    },
-    {
-     "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-     "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-     "pubDate": "Sat, 26 Dec 2026 19:30:00 GMT",
-     "summary": "“Her employer does not offer any retirement plan.”",
-     "source": "MarketWatch",
-     "zh": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?"
-    },
-    {
-     "title": "Gold to bounce back in 2027 after record selloff: FT survey",
-     "link": "https://seekingalpha.com/news/4686749-gold-to-bounce-back-in-2027-after-record-selloff?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 26 Dec 2026 14:25:10 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Gold to bounce back in 2027 after record selloff: FT survey"
-    },
-    {
-     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-     "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-     "pubDate": "Sat, 26 Dec 2026 19:15:00 GMT",
-     "summary": "“I cannot get my head around spending.”",
-     "source": "MarketWatch",
-     "zh": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
-    },
-    {
-     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-     "pubDate": "Sat, 26 Dec 2026 18:45:00 GMT",
-     "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-     "source": "MarketWatch",
-     "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
-    },
-    {
-     "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-     "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-     "pubDate": "Sat, 26 Dec 2026 18:38:00 GMT",
-     "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
-     "source": "MarketWatch",
-     "zh": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack"
     }
    ]
   },
@@ -2441,20 +2441,20 @@
      "zh": "What does 'coelacanth' mean?"
     },
     {
-     "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
-     "link": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
-     "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
-     "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
-     "source": "Live Science",
-     "zh": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart"
-    },
-    {
      "title": "5 things you need to know before buying a smart telescope",
      "link": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
      "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
      "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
      "source": "Live Science",
      "zh": "5 things you need to know before buying a smart telescope"
+    },
+    {
+     "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
+     "link": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
+     "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
+     "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
+     "source": "Live Science",
+     "zh": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart"
     },
     {
      "title": "'The research positions I would have sought were not even on the table': How being locked out of the most prestigious science jobs led one woman to the top of a US spy agency",

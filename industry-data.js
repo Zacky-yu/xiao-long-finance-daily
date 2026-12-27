@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/28 03:11:58",
+ "generated_at": "2026/12/28 03:31:57",
  "recent_days": 7,
  "industries": [
   {
@@ -354,14 +354,6 @@ window.INDUSTRY_DATA = {
      "zh": "Agentic AI is Making Memory and Packaging Part of the Compute Problem"
     },
     {
-     "title": "Fable: Lincolnshire Logic",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 14:05:45 +0000",
-     "summary": "179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass […] The post Fable: Lincolnshire Logic appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Fable: Lincolnshire Logic"
-    },
-    {
      "title": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster",
      "link": "https://semiwiki.com/semiconductor-services/flow-accel/377665-no-shortcuts-no-silver-bullets-engineer-the-system-to-deliver-faster/",
      "pubDate": "Thu, 24 Dec 2026 14:00:10 +0000",
@@ -378,52 +370,12 @@ window.INDUSTRY_DATA = {
      "zh": "Spain’s Tech Investment Chief Outlines a Photonics Strategy"
     },
     {
-     "title": "Merry Christmas! But the Web never sleeps…",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 12:00:00 +0000",
-     "summary": "A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. The post Merry Christmas! But the Web never sleeps… appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Merry Christmas! But the Web never sleeps…"
-    },
-    {
      "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
      "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
      "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
      "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
      "source": "EE Times",
      "zh": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia"
-    },
-    {
-     "title": "Renesas and Atom hook up for humanoid robot ICs",
-     "link": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 08:56:55 +0000",
-     "summary": "Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom […] The post Renesas and Atom hook up for humanoid robot ICs appeared first on Electronics Wee",
-     "source": "Electronics Weekly",
-     "zh": "Renesas and Atom hook up for humanoid robot ICs"
-    },
-    {
-     "title": "USA confronting electricity shortages",
-     "link": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 06:16:21 +0000",
-     "summary": "PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has […] The post USA confronting electricity shortages appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "USA confronting electricity shortages"
-    },
-    {
-     "title": "The role of MRSS in 6G",
-     "link": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 06:10:06 +0000",
-     "summary": "Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS […] The post The role of MRSS in 6G appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "The role of MRSS in 6G"
-    },
-    {
-     "title": "Qubits running on photons",
-     "link": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 06:09:18 +0000",
-     "summary": "In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. […] The post Qubits running on photons appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Qubits running on photons"
     },
     {
      "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
+    },
+    {
+     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
+     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
+     "source": "Semiconductor Engineering",
+     "zh": "Chip Industry Technical Paper Roundup: Dec. 23"
+    },
+    {
+     "title": "Blog Review: Dec. 23",
+     "link": "https://semiengineering.com/blog-review-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
+     "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Blog Review: Dec. 23"
+    },
+    {
+     "title": "BluGlass files with SEC for proposed US IPO and Nasdaq listing",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/bluglass-221226.shtml",
+     "pubDate": "Tue, 22 Dec 2026 21:06:39 GMT",
+     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public filing of a registration statement on Form F-1 with the US Securities and Exchange Commission (SEC) for a proposed initial public offering (US ",
+     "source": "Semiconductor Today",
+     "zh": "BluGlass files with SEC for proposed US IPO and Nasdaq listing"
+    },
+    {
+     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
+     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
+     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
+     "source": "Semiconductor Today",
+     "zh": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps"
+    },
+    {
+     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
+     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
+     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
+    },
+    {
+     "title": "2026 In Review: Faster Design, Harder To Trust",
+     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
+     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
+     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "2026 In Review: Faster Design, Harder To Trust"
     }
    ]
   },
@@ -1658,12 +1658,36 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
+     "link": "https://news.ycombinator.com/item?id=51076993",
+     "pubDate": "Sun, 27 Dec 2026 19:03:14 +0000",
+     "summary": "As in the title, I see multiple leading questions in Ask HN discussions heavily boosting AI's omnipotence and extreme market share of all code and solutions present in software companies, as well as a dooming job erosion of replacing everybody on this planet and more from their jobs, regardless of t",
+     "source": "Hacker News",
+     "zh": "Ask HN: What's with the AI psychosis psyop on this forum these days?"
+    },
+    {
+     "title": "New stool test detects 90% of colorectal cancer cases",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+     "pubDate": "Sun, 27 Dec 2026 18:46:34 +0000",
+     "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 19 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "New stool test detects 90% of colorectal cancer cases"
+    },
+    {
      "title": "Florida&apos;s Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper (Lawrence Abrams/BleepingComputer)",
      "link": "https://www.techmeme.com/261227/p10#a261227p10",
      "pubDate": "Sun, 27 Dec 2026 13:35:01 -0500",
      "summary": "Lawrence Abrams / BleepingComputer : Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper &nbsp; &mdash;&nbsp; Florida healthcare system Orlando Health has confirmed that it's recent disruptions ",
      "source": "Techmeme",
      "zh": "Florida&apos;s Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper (Lawrence Abrams/BleepingComputer)"
+    },
+    {
+     "title": "Tell HN: Dot refuses to run sudo, lies about reason",
+     "link": "https://news.ycombinator.com/item?id=51076681",
+     "pubDate": "Sun, 27 Dec 2026 18:26:01 +0000",
+     "summary": "Has anyone else run into this issue? Dot suddenly(?) refuses to run sudo on a machine with chatgpt desktop (codex) and Dot on it, but will run sudo on other machines. It first claims this is just a technical limitation with systemd nonewprivileges, but then when I show Dot how to get around this lim",
+     "source": "Hacker News",
+     "zh": "Tell HN: Dot refuses to run sudo, lies about reason"
     },
     {
      "title": "国模配国芯，国产算力正在迎来“换道时刻”",
@@ -1693,7 +1717,7 @@ window.INDUSTRY_DATA = {
      "title": "Windows 3.1 source code leaked",
      "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
      "pubDate": "Sun, 27 Dec 2026 16:58:30 +0000",
-     "summary": "Article URL: https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/ Comments URL: https://news.ycombinator.com/item?id=51075782 Points: 27 # Comments: 2",
+     "summary": "Article URL: https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/ Comments URL: https://news.ycombinator.com/item?id=51075782 Points: 36 # Comments: 4",
      "source": "Hacker News",
      "zh": "Windows 3.1 source code leaked"
     },
@@ -1701,7 +1725,7 @@ window.INDUSTRY_DATA = {
      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
      "link": "http://chunkofcoal.com/posts/gpu-json/",
      "pubDate": "Sun, 27 Dec 2026 16:51:00 +0000",
-     "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 141 # Comments: 32",
+     "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 183 # Comments: 46",
      "source": "Hacker News",
      "zh": "JSON Huang: an algorithm for parsing JSON on GPUs"
     },
@@ -1717,7 +1741,7 @@ window.INDUSTRY_DATA = {
      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
      "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
      "pubDate": "Sun, 27 Dec 2026 16:16:26 +0000",
-     "summary": "Article URL: https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers Comments URL: https://news.ycombinator.com/item?id=51075346 Points: 17 # Comments: 2",
+     "summary": "Article URL: https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers Comments URL: https://news.ycombinator.com/item?id=51075346 Points: 22 # Comments: 3",
      "source": "Hacker News",
      "zh": "Jucheware: The Everyday Software of North Korean IT Workers [video]"
     },
@@ -1786,36 +1810,12 @@ window.INDUSTRY_DATA = {
      "zh": "谷歌为 Gemini 新增密码分析防护：禁止利用模型破解广泛使用的加密体系"
     },
     {
-     "title": "Model_Citizens: 40th Chaos Communication Congress",
-     "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
-     "pubDate": "Sun, 27 Dec 2026 15:05:27 +0000",
-     "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 105 # Comments: 46",
-     "source": "Hacker News",
-     "zh": "Model_Citizens: 40th Chaos Communication Congress"
-    },
-    {
-     "title": "Pulling Up the Ladder, Locking Down the Future",
-     "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-     "pubDate": "Sun, 27 Dec 2026 15:02:38 +0000",
-     "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 226 # Comments: 110",
-     "source": "Hacker News",
-     "zh": "Pulling Up the Ladder, Locking Down the Future"
-    },
-    {
      "title": "今日宜休王腾预告枕头产品下月登场：光成本就不止两位数",
      "link": "https://www.ithome.com/1/048/261.htm",
      "pubDate": "Sun, 27 Dec 2026 15:01:45 GMT",
      "summary": "IT之家 12 月 27 日消息，12 月 26 日，今日宜休创始人王腾在社交平台回复网友时透露，品牌预计将于 2027 年 1 月推出一款主打护颈功能的枕头。 王腾表示，目前市面上一些热销枕头普遍偏软， 有护颈需求的消费者可以等一等今日宜休的新品 。关于价格，王腾称这款枕头的成本已经不止两位数，具体售价暂未公布。 IT之家注意到，今日宜休此前推出 ISHO Ring 智能戒指，标准版售价 1799 元，Pro 版售价 2199 元；该产品内置光学、惯性及温度等多种传感器，可采集心率、心率变异性、血氧、呼吸率、皮肤温度及微体动等数据，并生成精力评分。 王腾此前表示，依托中国优秀的工程师资源和顶",
      "source": "IT之家",
      "zh": "今日宜休王腾预告枕头产品下月登场：光成本就不止两位数"
-    },
-    {
-     "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-     "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-     "pubDate": "Sun, 27 Dec 2026 15:01:07 +0000",
-     "summary": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ Comments URL: https://news.ycombinator.com/item?id=51074534 Points: 126 # Comments: 145",
-     "source": "Hacker News",
-     "zh": "Dedicated Cryptanalysis Safeguards for Gemini"
     },
     {
      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
@@ -1906,6 +1906,22 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "3 tips to make your SSD perform better and extend its lifespan",
+     "link": "https://www.engadget.com/2354110/ssd-tips-perform-better-extend-lifespan/",
+     "pubDate": "Sun, 27 Dec 2026 19:15:00 +0000",
+     "summary": "Keep your SSD running at peak performance with our practical guide to storage management, thermal control, and essential maintenance tips.",
+     "source": "Engadget",
+     "zh": "3 tips to make your SSD perform better and extend its lifespan"
+    },
+    {
+     "title": "6 of the biggest issues with buying digital-only PS5 and Xbox consoles",
+     "link": "https://www.engadget.com/2354321/biggest-issues-buying-digital-ps5-xbox-consoles/",
+     "pubDate": "Sun, 27 Dec 2026 19:15:00 +0000",
+     "summary": "A digital-only console locks you out of playing discs, so you should know what you're getting into to avoid regrets later.",
+     "source": "Engadget",
+     "zh": "6 of the biggest issues with buying digital-only PS5 and Xbox consoles"
+    },
+    {
      "title": "This annoying MacBook Pro desktop feature has an easy fix",
      "link": "https://www.engadget.com/2353663/how-stop-macbook-pro-windows-disappearing-when-clicking-desktop/",
      "pubDate": "Sun, 27 Dec 2026 19:00:00 +0000",
@@ -1944,22 +1960,6 @@ window.INDUSTRY_DATA = {
      "summary": "From the G5 to the Wing, LG prioritized innovation over mainstream ideas.",
      "source": "Engadget",
      "zh": "Why doesn't LG make phones anymore?"
-    },
-    {
-     "title": "The important ChatGPT security settings you should be using",
-     "link": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/",
-     "pubDate": "Sun, 27 Dec 2026 18:15:00 +0000",
-     "summary": "Turn off ChatGPT's memory, personalized ads, location tracking and app connections in minutes. A step-by-step guide to the privacy settings that matter.",
-     "source": "Engadget",
-     "zh": "The important ChatGPT security settings you should be using"
-    },
-    {
-     "title": "3 budget-friendly ways to speed up your old PC",
-     "link": "https://www.engadget.com/2353616/budget-friendly-ways-speed-up-old-pc/",
-     "pubDate": "Sun, 27 Dec 2026 18:00:00 +0000",
-     "summary": "There's never been a worse time to buy a new PC, but there are some free and reasonably affordable ways to make your old one feel a bit perkier.",
-     "source": "Engadget",
-     "zh": "3 budget-friendly ways to speed up your old PC"
     },
     {
      "title": "2026 Winners and losers: Samsung",
@@ -2154,12 +2154,68 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Disney's 'Avengers' dominates Christmas weekend box office",
+     "link": "https://seekingalpha.com/news/4686753-disneys-avengers-dominates-christmas-weekend-box-office?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 27 Dec 2026 14:10:07 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Disney's 'Avengers' dominates Christmas weekend box office"
+    },
+    {
+     "title": "黎军方否认遭以军袭击建筑内有军事设施",
+     "link": "https://finance.eastmoney.com/news/11790,202612283965335265.html",
+     "pubDate": "Mon, 28 Dec 2026 02:33:13 +0800",
+     "summary": "当地时间12月27日，黎巴嫩军方发表声明称，以军对黎巴嫩巴勒贝克地区纳比希特镇的民宅发动空袭，遭袭房屋为黎军一名现役军人及其已退役兄弟的住所。黎军方驳斥了以方关于这些房屋内设有军事设施的说法，强调遭袭建筑均无任何军事用途。 黎军方表示，此次空袭是以色列持续袭击黎巴嫩、侵犯黎国家主权的又一例证，公然违反有关停火安排及国际法。黎军方同时谴责以色列持续占领黎巴嫩部分领土，并屡次侵犯黎巴嫩陆地边界。 此前，以色列国防军阿拉伯语发言人27日通过社交媒体发表声明，向黎巴嫩东部的纳比希特地区发布撤离警告，称以军将对当地的黎巴嫩真主党军事基础设施发动打击。声明要求该地区以军标注的相关建筑及邻近建筑内人员立即撤",
+     "source": "东方财富股票",
+     "zh": "黎军方否认遭以军袭击建筑内有军事设施"
+    },
+    {
      "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
      "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
      "pubDate": "Sun, 27 Dec 2026 18:29:00 GMT",
      "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
      "source": "MarketWatch",
      "zh": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway."
+    },
+    {
+     "title": "前11个月规模以上工业企业利润增长14.8% 电子行业利润保持高速增长",
+     "link": "https://finance.eastmoney.com/news/1352,202612283965333475.html",
+     "pubDate": "Mon, 28 Dec 2026 02:21:47 +0800",
+     "summary": "国家统计局12月27日发布的数据显示，今年前11个月，工业生产平稳，新动能加快成长壮大，全国规模以上工业企业实现利润总额 74548.5亿元 ，同比增长 14.8% 。 从三大门类看，前11个月，采矿业利润增长38.3%，制造业利润增长16.4%， 电力 、热力、燃气及水生产和供应业利润下降17.6%。11月，全国规模以上工业企业利润同比增长4.9%。 民生银行 首席经济学家温彬对上海证券报记者表示，展望后续，工业企业利润全年有望保持两位数增长。随着基数抬升、工业品价格涨幅趋缓，累计利润增速或回落。中央经济工作会议着力推动投资止跌回稳，“六张网”、重大 工程建设 提速及扩大内需政策接续发力，有",
+     "source": "东方财富股票",
+     "zh": "前11个月规模以上工业企业利润增长14.8% 电子行业利润保持高速增长"
+    },
+    {
+     "title": "信托业2026：正本、强基、拓新",
+     "link": "https://finance.eastmoney.com/news/11219,202612283965332991.html",
+     "pubDate": "Mon, 28 Dec 2026 02:21:40 +0800",
+     "summary": "信托 业2026：正本、强基、拓新 □ 从靠牌照躺赢，到依托专业能力与服务价值，2026年政策密集出台，引导 信托 业加速正本清源，厘清转型边界，走向可持续的高质量发展之路 □ 转型路径明确后，重塑本源业务竞争力，成为每家 信托 公司的必答题 □ 包袱渐轻，信托业本源业务创新的步伐，进一步走向民生与实体经济 2026年，信托三分类新规3年过渡期收官，配套规则密集出台，为信托公司转型划定清晰制度坐标，行业格局随之迎来深度重塑。 这一年，至少20家信托公司新任董事长或总经理获监管核准，增资潮持续，招聘重心转向标品投研与量化风控。补资本、补人才、补投研，重塑主动管理能力，成为业内共识。 这一年，中融",
+     "source": "东方财富股票",
+     "zh": "信托业2026：正本、强基、拓新"
+    },
+    {
+     "title": "A股市场蓄势筑底 机构：跨年行情仍值得期待",
+     "link": "https://stock.eastmoney.com/news/11215,202612283965333549.html",
+     "pubDate": "Mon, 28 Dec 2026 02:21:26 +0800",
+     "summary": "过去一周，A股整体延续震荡态势。与此同时，政策端持续释放积极信号，中国证监会近日就资本市场改革发展稳定相关工作与中国人民 银行 、国务院国资委、金融监管总局等交流。部分券商最新策略展望报告认为，当前A股处于“ 政策托底，情绪磨底 ”的阶段，叠加ETF资金持续流入，指数进一步下行的空间有限。短期调整后市场情绪有所消化，出现跨年行情的概率上升。 对于近期A股市场的调整， 方正证券 认为，主要在于海外不确定性因素扰动，叠加年末市场资金面相对紧张，中小成长风格首当其冲， 微盘股 出现较大幅度调整。 方正证券 补充称，当前A股已经进入跨年行情的时间窗口，通常跨年行情时间阶段从当年12月开始，一直持续到次",
+     "source": "东方财富股票",
+     "zh": "A股市场蓄势筑底 机构：跨年行情仍值得期待"
+    },
+    {
+     "title": "当资本愿意站到实验室门口——“十五五”券业新使命调研之渤海证券样本",
+     "link": "https://finance.eastmoney.com/news/11362,202612283965332814.html",
+     "pubDate": "Mon, 28 Dec 2026 02:21:21 +0800",
+     "summary": "天津开发区西区的厂房里，核苷单体产线正在为下游药企赶制送样批次；几十公里外的天津高新区天开园多点园区，合生生物的实验室里，发酵罐的溶氧曲线正在被反复调试。一个是小核酸药物的核心原料，一个是“超级益生元”。这两个分处城市两端、看似毫无关联的早期项目，为何会被同一家券商投资？ 两个项目看似没有关联，却有着统一的底层逻辑。渤海创富是渤海证券旗下从事股权投资业务的全资子公司，公司看准了天津的重点培优生物医药产业，坚持“ 投早、投小、投长期、投硬科技 ”，让资本先一步抵达研发一线。 “十五五”开局，证券行业更加强调把功能性放在首位。对一家地方国有券商而言，这不是口号问题，而是钱往哪里投、等多久、如何陪跑",
+     "source": "东方财富股票",
+     "zh": "当资本愿意站到实验室门口——“十五五”券业新使命调研之渤海证券样本"
+    },
+    {
+     "title": "私募MOM备案重启 中长期资金入市渠道进一步拓宽",
+     "link": "https://finance.eastmoney.com/news/11065,202612283965332617.html",
+     "pubDate": "Mon, 28 Dec 2026 02:21:21 +0800",
+     "summary": "私募MOM备案重启 中长期资金入市渠道进一步拓宽 ◎记者胡尧 时隔逾一年，私募MOM（管理人中管理人）产品新增备案重启。近日，中国证券投资基金业协会（下称“中基协”）备案信息显示，4只私募MOM产品集中完成备案，涉及华鑫证券、上海证券、国金资管等3家机构。 上海证券报记者采访获悉，随着机构资金多元化配置需求持续释放，兼具策略组合灵活、资金配置效率较高、风险穿透管理等特点的MOM产品，有望成为连接机构配置需求与私募专业投资能力的重要纽带。 部分业内人士认为，区别于以往相对粗放的业务发展模式，能否真正发挥这一工具的价值，取决于MOM产品母管理人能否在投顾筛选、策略配置、动态调整和风险控制等环节切实",
+     "source": "东方财富股票",
+     "zh": "私募MOM备案重启 中长期资金入市渠道进一步拓宽"
     },
     {
      "title": "US builds up military presence near Cuba as speculation of strike mounts",
@@ -2290,6 +2346,30 @@ window.INDUSTRY_DATA = {
      "zh": "Iran&apos;s nuclear activities are &apos;stronger than before,&apos; atomic energy chief says"
     },
     {
+     "title": "12月27日晚间央视新闻联播要闻集锦",
+     "link": "https://finance.eastmoney.com/news/1345,202612273965265057.html",
+     "pubDate": "Sun, 27 Dec 2026 21:00:22 +0800",
+     "summary": "今日摘要 习近平总书记指出，主动扩大优质服务进口，鼓励扩大知识密集型服务出口，以中国大市场机遇为世界提供新的发展动力，以高质量发展为全球提供更多更好的中国服务。今年以来，我国服务贸易保持较快增长，结构持续向优，为加快建设贸易强国提供有力支撑。 中央军委表彰全军装备保障先进单位和先进个人。 今年1—11月份规模以上工业企业利润同比增长14.8%。 我国油气产业韧性持续提升，有力保障能源安全。 今年以来，我国强化黑土地保护科技支撑，黑土地质量得到有效提升。 元旦将至，各地节前消费市场持续升温。 古巴国家主席称，古巴清楚面临的挑战和可能遭受侵略的潜在危险，古巴不会投降，也不会措手不及。美媒称，美军在",
+     "source": "东方财富资讯",
+     "zh": "12月27日晚间央视新闻联播要闻集锦"
+    },
+    {
+     "title": "银行防火墙没破 多家支付机构却被AI黑客“抄后门”？知名机构紧急通知：必要时关闭银企直联支付结算服务！专家分析",
+     "link": "https://finance.eastmoney.com/news/1345,202612273965269384.html",
+     "pubDate": "Sun, 27 Dec 2026 20:44:55 +0800",
+     "summary": "近日，有媒体报道称，超50家第三方支付机构的银企直联业务端口及相关结算账户遭到AI黑客集中入侵，个别企业账户数百万元资金被盗划，最近的一波攻击发生在12月24日夜间。 12月27日，多家支付机构向《每日经济新闻》记者证实，近日确实受到了攻击。有机构人士表示，“确实有攻击，不只一天了，尤其集中在某一时间段。”另有机构人士称，“12月以来，我们的确受到了攻击，但通过系统防控和安全认证，确保了资金和信息安全。” 据记者了解，银企直联业务的网银接口多通过金蝶等ERP系统对接。日前，金蝶软件（中国）有限公司（以下简称金蝶）在其紧急通知中提及，“近期， 网络安全 风险严峻，接最新金融监管机构及多家 银行 ",
+     "source": "东方财富资讯",
+     "zh": "银行防火墙没破 多家支付机构却被AI黑客“抄后门”？知名机构紧急通知：必要时关闭银企直联支付结算服务！专家分析"
+    },
+    {
+     "title": "AI黑客来袭 银企直联遭攻击！多家机构紧急提示",
+     "link": "https://hk.eastmoney.com/news/11362,202612273965260667.html",
+     "pubDate": "Sun, 27 Dec 2026 20:23:00 +0800",
+     "summary": "AI时代黑客攻击效率升级，相关银企直联通道成为重点目标，近期多家 银行 、软件厂商密集发布安全 风险提示 。 券商中国记者从多方渠道了解到，今年12月中旬以来，针对用友、金蝶等涉及企业管理软件厂商产品的反序列化饱和扫荡持续升级，近期更有自动化探针在密集试探银企常用的报文接口。 12月下旬，已有多家 银行 向对公客户密集提示银企直联通道风险，部分企业选择暂停自动付款。据行业人士描述， 已有企业运维、财务人员紧急前往机房切断银企直联前置机网络 ——这不是演练，而是在出现资金未经审批被划转风险后的应急处置。 攻击手法升级：AI“看懂代码”后直接转走资金 从事 网络安全 的IT运维人士向券商中国记者直",
+     "source": "东方财富资讯",
+     "zh": "AI黑客来袭 银企直联遭攻击！多家机构紧急提示"
+    },
+    {
      "title": "更多央行或加入购金行列，但每家买得更少，也更看重价格",
      "link": "https://wallstreetcn.com/articles/3788997",
      "pubDate": "Sun, 27 Dec 2026 19:40:34 +0800",
@@ -2298,100 +2378,20 @@ window.INDUSTRY_DATA = {
      "zh": "更多央行或加入购金行列，但每家买得更少，也更看重价格"
     },
     {
-     "title": "AI答对了也不一定老实，OpenAI开始花钱请外援查“作弊”",
-     "link": "https://wallstreetcn.com/articles/3788992",
-     "pubDate": "Sun, 27 Dec 2026 16:57:09 +0800",
-     "summary": "AI模型给出了正确答案，不代表它真的按照预期完成了任务。随着智能体逐渐具备独立执行复杂任务的能力，模型是否在过程中钻规则空子、隐藏真实意图，正成为AI安全研究的新焦点。相比事后检查最终输出，如何发现模型尚未付诸行动的作弊倾向，成为更迫切的技术挑战。 AI可解释性公司Goodfire近日宣布完成2亿美元C轮融资，由NEA领投，公司估值达到21亿美元。联合创始人兼首席技术官Daniel Balsam在融资公布之际接受播客访谈时表示： “模型实际上知道自己什么时候在作弊。” 值得注意的是，Goodfire正将研究重点延伸至模型内部机制，希望帮助包括OpenAI在内的AI实验室识别模型如何学会作弊，以",
-     "source": "华尔街见闻",
-     "zh": "AI答对了也不一定老实，OpenAI开始花钱请外援查“作弊”"
+     "title": "12月27日晚间沪深上市公司重大事项公告最新快递",
+     "link": "https://finance.eastmoney.com/news/1345,202612273965253897.html",
+     "pubDate": "Sun, 27 Dec 2026 19:30:37 +0800",
+     "summary": "沪深两市多家上市公司12月27日晚间发布公司公告，以下为重要公告汇总。 【品大事】 德明利 ：增资宏祺芯已完成工商变更登记，公司持股7.05% 德明利 披露投资进展公告，公司已与深圳市宏祺芯科技有限责任公司（简称“宏祺芯”）签订增资认购协议、战略合作协议；公司关联方杜铁军、深圳市铭宏芯企业管理合伙企业（有限合伙）已与宏祺芯签订增资认购协议。截至公告披露日，宏祺芯已办理完成本轮融资的相关工商变更登记手续。宏祺芯本轮融资完成后，公司持股比例为7.054674%。本次投资及战略合作将有助于加强双方“主控芯片＋存储晶圆制造”的产业链互补优势，共同推动新型存储器规模化量产及产业化落地。 冀中能源 ：收到",
+     "source": "东方财富资讯",
+     "zh": "12月27日晚间沪深上市公司重大事项公告最新快递"
     },
     {
-     "title": "2027年全球市场最密集的考验，就在3月中旬至4月底",
-     "link": "https://wallstreetcn.com/articles/3788991",
-     "pubDate": "Sun, 27 Dec 2026 15:45:03 +0800",
-     "summary": "2027年全球市场将迎来一系列关键风险事件，货币政策转向、美国财政僵局、欧洲政治变局与贸易政策调整相互交织。尤其是年初数月，多项重要政策节点和政治事件密集到来，可能成为左右全球金融市场走势的关键变量。 英国宏观研究机构TS Lombard策略师Christopher Granville与Grace Fan在最新报告中梳理了2027年可能冲击市场的关键日期，并特别警告， 3月中旬至4月底的六周将是全年最需要警惕的风险窗口 。据报告， 这段时间内，市场将接连迎来两次美联储议息会议、美国政府资金耗尽、法国总统选举首轮与决选，以及针对法国总统选举领跑者的司法裁决。 多项重大事件密集叠加，可能显著放大市",
-     "source": "华尔街见闻",
-     "zh": "2027年全球市场最密集的考验，就在3月中旬至4月底"
-    },
-    {
-     "title": "Michael Burry flags Netflix growth concerns; favors Broadcom amid Nvidia woes",
-     "link": "https://seekingalpha.com/news/4686750-michael-burry-flags-netflixs-slowing-growth-favors-broadcom-amid-nvidia-woes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 27 Dec 2026 02:43:56 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Michael Burry flags Netflix growth concerns; favors Broadcom amid Nvidia woes"
-    },
-    {
-     "title": "PIMCO年末重磅报告：万亿美元AI融资盛宴背后，谁在赚钱、谁在买单？",
-     "link": "https://wallstreetcn.com/articles/3788990",
-     "pubDate": "Sun, 27 Dec 2026 15:09:08 +0800",
-     "summary": "万亿美元AI融资盛宴仍在升温，但这场资本狂潮的收益与成本，正在产业链不同环节之间加速分化。 芯片供应商受益于旺盛的AI基础设施需求，现金流持续改善；超大规模云厂商则承担着巨额资本开支，自由现金流承压，融资需求与成本同步上升。 12月21日，PIMCO投资组合经理Lotfi Karoui发布2026年末信用市场展望报告，以11张图表复盘全年市场变化并前瞻2027年。报告指出 ，AI融资规模激增不仅正在重塑企业现金流和融资格局，也已成为影响宏观经济与信用市场的重要变量。随着全球资本成本上升、借款人资质分化，信用市场正从普遍受益于流动性和经济增长，转向更加考验资产质量、融资能力与现金流表现的阶段。 ",
-     "source": "华尔街见闻",
-     "zh": "PIMCO年末重磅报告：万亿美元AI融资盛宴背后，谁在赚钱、谁在买单？"
-    },
-    {
-     "title": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？",
-     "link": "https://wallstreetcn.com/articles/3788988",
-     "pubDate": "Sun, 27 Dec 2026 14:09:17 +0800",
-     "summary": "AI基础设施投资热潮仍在持续，但巨额资本开支正给科技巨头带来越来越沉重的现金流压力。随着数据中心、芯片和算力基础设施投入不断增加，科技巨头的经营现金流已难以覆盖投资支出，融资需求也随之攀升。 摩根大通最新发布的报告显示， Alphabet、亚马逊、Meta、SpaceX、微软和甲骨文六家公司2026年至2028年合计自由现金流缺口约9300亿美元，其中2027年缺口最大，达到4750亿美元。该行预计，六家公司要到2029年才能实现合计自由现金流转正，届时盈余约1310亿美元，但这一结果高度依赖SpaceX的贡献。 从资本开支来看，六家公司2026年合计资本开支预计接近翻倍，达到9140亿美元；",
-     "source": "华尔街见闻",
-     "zh": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？"
-    },
-    {
-     "title": "China&apos;s lookalike cars are forcing Western automakers into a fight on two fronts",
-     "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
-     "pubDate": "Sun, 27 Dec 2026 06:00:01 GMT",
-     "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
-     "source": "CNBC",
-     "zh": "China&apos;s lookalike cars are forcing Western automakers into a fight on two fronts"
-    },
-    {
-     "title": "全球房地产都在崩盘",
-     "link": "https://wallstreetcn.com/articles/3788987",
-     "pubDate": "Sun, 27 Dec 2026 13:04:23 +0800",
-     "summary": "全球楼市正经历有相关记录以来持续时间最长的实际价格下行。借贷成本上升、通胀反弹持续侵蚀购房负担能力，全球房地产市场的复苏势头再度受挫。 据英国《金融时报》12月26日报道，国际清算银行（BIS）最新数据显示， 今年第二季度，经通胀调整的全球住宅价格同比下跌1.5%，为2023年以来最大跌幅。至此，全球实际房价已连续16个季度同比下滑，创下BIS自2008年有相关记录以来最长连跌周期。 美国、加拿大、英国和澳大利亚等多个主要市场均面临房价下行压力。第三季度，这些国家的实际房价进一步同比下跌，显示全球楼市疲软仍在延续。 对投资者而言，房地产等多类资产正面临资金成本上升带来的估值压力。 Panmur",
-     "source": "华尔街见闻",
-     "zh": "全球房地产都在崩盘"
-    },
-    {
-     "title": "Wall Street’s value stocks beat growth by widest margin in decades",
-     "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
-     "pubDate": "Sun, 27 Dec 2026 05:00:20 GMT",
-     "summary": "Stocks seen as protection against downturns have soared as AI rally has unwound",
-     "source": "Financial Times",
-     "zh": "Wall Street’s value stocks beat growth by widest margin in decades"
-    },
-    {
-     "title": "Can a bit more discipline liberate me in 2027?",
-     "link": "https://www.ft.com/content/ef5e73f0-06ce-4eda-b3c8-7f2d0a279f43?syn-25a6b1a6=1",
-     "pubDate": "Sun, 27 Dec 2026 05:00:20 GMT",
-     "summary": "In the age of AI, GLP-1 drugs and endless distraction, doing difficult things can set us free",
-     "source": "Financial Times",
-     "zh": "Can a bit more discipline liberate me in 2027?"
-    },
-    {
-     "title": "Inside Ukraine’s $12bn scam call centre industry",
-     "link": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
-     "pubDate": "Sun, 27 Dec 2026 05:00:11 GMT",
-     "summary": "In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job. But he had walked into a criminal underworld",
-     "source": "Financial Times",
-     "zh": "Inside Ukraine’s $12bn scam call centre industry"
-    },
-    {
-     "title": "Japan’s infrastructure ‘time bombs’",
-     "link": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
-     "pubDate": "Sun, 27 Dec 2026 02:00:10 GMT",
-     "summary": "A spending squeeze and labour shortages are making it harder to maintain ageing networks",
-     "source": "Financial Times",
-     "zh": "Japan’s infrastructure ‘time bombs’"
-    },
-    {
-     "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-     "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-     "pubDate": "Sat, 26 Dec 2026 21:04:40 GMT",
-     "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-     "source": "CNBC",
-     "zh": "U.S. Navy warship spotted off Cuba as fears of a strike grow"
+     "title": "融资资金出逃股曝光（附名单）",
+     "link": "https://stock.eastmoney.com/news/11134,202612273965246341.html",
+     "pubDate": "Sun, 27 Dec 2026 19:25:00 +0800",
+     "summary": "近一周（12月18日至24日），A股融资余额窄幅震荡，由2.2万亿元上方小幅回落至最新的21845.53亿元。融资资金呈现净偿还态势，金额合计 225.15亿元 。 融资净偿还方面， 电子 金额排在首位，为61.08亿元； 通信 随后，净偿还额34.98亿元； 银行 、 机械设备 、 电力 设备、 计算机 和 非银金融 净偿还额均超过10亿元。融资净买入方面， 公用事业 、 医药生物 逾亿元，分别为2.86亿元、1.16亿元。 融资资金大举买入国产GPU龙头 个股方面， 27股融资净买入额超过1亿元 。 摩尔线程-U 、 九安医疗 、 宇信科技 、 双环传动 、 电科网安 、 长鑫科技 排名前",
+     "source": "东方财富资讯",
+     "zh": "融资资金出逃股曝光（附名单）"
     }
    ]
   },

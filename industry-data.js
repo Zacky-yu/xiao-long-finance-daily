@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/27 19:29:47",
+ "generated_at": "2026/12/27 19:49:44",
  "recent_days": 7,
  "industries": [
   {
@@ -1674,10 +1674,82 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？",
+     "link": "https://www.huxiu.com/article/4917422.html?f=rss",
+     "pubDate": "Sun, 27 Dec 2026 19:41:05 +0800",
+     "summary": "本文来自微信公众号： 华尔街见闻 ，作者：李佳 AI基础设施投资热潮仍在持续，但巨额资本开支正给科技巨头带来越来越沉重的现金流压力。随着数据中心、芯片和算力基础设施投入不断增加，科技巨头的经营现金流已难以覆盖投资支出，融资需求也随之攀升。 摩根大通最新发布的报告显示，Alphabet、亚马逊、Meta、SpaceX、微软和甲骨文六家公司2026年至2028年合计自由现金流缺口约9300亿美元，其中2027年缺口最大，达到4750亿美元。 该行预计，六家公司要到2029年才能实现合计自由现金流转正，届时盈余约1310亿美元，但这一结果高度依赖SpaceX的贡献。 从资本开支来看，六家公司2026",
+     "source": "虎嗅",
+     "zh": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？"
+    },
+    {
+     "title": "比亚迪和吉利的第二战场，打到了新能源轻卡",
+     "link": "https://www.tmtpost.com/8254454.html",
+     "pubDate": "Sun, 27 Dec 2026 19:39:25 +0800",
+     "summary": "对物流企业而言，沿着运输线路分布的十座可用充电站，可能比一座城市拥有数百把闪充枪更重要。",
+     "source": "钛媒体",
+     "zh": "比亚迪和吉利的第二战场，打到了新能源轻卡"
+    },
+    {
+     "title": "老外开始组团来中国看病了",
+     "link": "https://www.tmtpost.com/8254413.html",
+     "pubDate": "Sun, 27 Dec 2026 19:39:20 +0800",
+     "summary": "大厂抢外国人的挂号单，医疗旅游反向出海了。",
+     "source": "钛媒体",
+     "zh": "老外开始组团来中国看病了"
+    },
+    {
+     "title": "飞行时代李德彪：增程+全倾转，捅破eVTOL商业化的窗户纸 | 钛资本航空航天组",
+     "link": "https://www.tmtpost.com/8238826.html",
+     "pubDate": "Sun, 27 Dec 2026 19:39:14 +0800",
+     "summary": "增程+全倾转，捅破eVTOL商业化的窗户纸。",
+     "source": "钛媒体",
+     "zh": "飞行时代李德彪：增程+全倾转，捅破eVTOL商业化的窗户纸 | 钛资本航空航天组"
+    },
+    {
+     "title": "一个月砸超23亿连投两大电池厂，小米下的什么棋？",
+     "link": "https://www.tmtpost.com/8254202.html",
+     "pubDate": "Sun, 27 Dec 2026 19:38:34 +0800",
+     "summary": "在车企们向愈发多元化的电池厂商敞开怀抱之际，小米最近一个月内接连出手，增持两大电池厂商。",
+     "source": "钛媒体",
+     "zh": "一个月砸超23亿连投两大电池厂，小米下的什么棋？"
+    },
+    {
+     "title": "超195亿元注册资本，三峡、华电、国家电投等5家央企密集落子，风光储氢全面铺开",
+     "link": "https://www.tmtpost.com/8254365.html",
+     "pubDate": "Sun, 27 Dec 2026 19:38:21 +0800",
+     "summary": "能源央企正在通过怎样的组织调整，争夺下一轮大型能源项目开发和综合能源服务市场？",
+     "source": "钛媒体",
+     "zh": "超195亿元注册资本，三峡、华电、国家电投等5家央企密集落子，风光储氢全面铺开"
+    },
+    {
+     "title": "复盘2026中国企业出海，“外地媳妇”终于成了“本地婆”？",
+     "link": "https://www.tmtpost.com/8254401.html",
+     "pubDate": "Sun, 27 Dec 2026 19:38:15 +0800",
+     "summary": "风浪不会停，但中国企业正从“借风出海”走向“与风浪共舞”……",
+     "source": "钛媒体",
+     "zh": "复盘2026中国企业出海，“外地媳妇”终于成了“本地婆”？"
+    },
+    {
+     "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+     "link": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+     "pubDate": "Sun, 27 Dec 2026 11:30:00 +0000",
+     "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
+     "source": "WIRED",
+     "zh": "冷聚变的梦想正试图起死回生"
+    },
+    {
+     "title": "荣耀 800 与 800 Pro Max 现身数据库，数字系列首迎 Pro Max 标识",
+     "link": "https://www.ithome.com/1/048/222.htm",
+     "pubDate": "Sun, 27 Dec 2026 11:29:30 GMT",
+     "summary": "IT之家 12 月 27 日消息，GSMA IMEI 数据库 12 月 21 日登记两款荣耀新机，登记主体为 Honor Device Company Limited，面向海外市场： HONOR 800（LIN-NX9） 与 HONOR 800 Pro Max（LNP-NX9） 。 据数据库截图记录，两条登记仅列出品牌、机型名称与型号信息，未披露处理器、屏幕、影像、电池容量、快充等参数，外观配色、材质与机身厚度重量也未公布。 媒体按型号后缀推测，NX9 对应荣耀国际版本；参考荣耀 600 Pro 国际型号为 VKP-NX9，荣耀国行机型型号通常以 AN00 结尾。 IT之家注意到，荣耀数字系列",
+     "source": "IT之家",
+     "zh": "荣耀 800 与 800 Pro Max 现身数据库，数字系列首迎 Pro Max 标识"
+    },
+    {
      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
      "link": "https://eprint.iacr.org/2026/3595",
      "pubDate": "Sun, 27 Dec 2026 11:10:56 +0000",
-     "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 7 # Comments: 0",
+     "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 36 # Comments: 7",
      "source": "Hacker News",
      "zh": "SHA-512 的新碰撞攻击（37 步和 38 步实际碰撞）"
     },
@@ -1688,6 +1760,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 娱乐资本论 ，作者：娱子酱团队 “没必要追赶AI，毕竟三个月就从5.6升级到了6.1，不如大睡一觉。” 这句“大睡理论”最近传得很广，说的也没错。但另一面容易被忽略：三个月，一份AI导演的薪资，也能狂降35%-45%。也就是说，早学三个月，仍然有优势。 2026年9月23日，某家头部剧集公司北京地区挂出AI影视导演，月薪标到20-35K。岗位职责写得中规中矩：“负责AIGC影视作品全流程制作，作为导演把控整体风格、叙事节奏、镜头语言及视听呈现……” 到了12月底，这个岗位还在招。两份JD逐字比对下来一字未改，月薪区间却降到了15-20K——中位薪资少了1万块，降幅36%。",
      "source": "虎嗅",
      "zh": "大睡理论破产：3月同岗降薪1万，AI导演不再吃香"
+    },
+    {
+     "title": "欧盟拒绝在前沿 AI 竞赛中向中美认输，应用、模型双线发力",
+     "link": "https://www.ithome.com/1/048/220.htm",
+     "pubDate": "Sun, 27 Dec 2026 11:08:55 GMT",
+     "summary": "IT之家 12 月 27 日消息，据英国《金融时报》当地时间 12 月 27 日报道，在全球最先进人工智能模型的研发竞赛中，越来越多的欧洲政策制定者和科技企业不愿就此向美国和中国认输。 欧盟委员会负责技术主权事务的执行副主席亨娜 · 维尔库宁（Henna Virkkunen）今年 11 月接受《金融时报》采访时表示，欧洲参与这场竞争的紧迫性前所未有，必须加快自主模型的研发，避免完全依赖欧盟以外的国家。 不过，欧洲开发者与美国科技巨头之间仍存在明显差距，后者正投入巨额资金建设算力基础设施、研发能力更强的 AI 模型。 欧洲政策研究中心的安德烈亚 · 伦达（Andrea Renda）认为， 欧洲短",
+     "source": "IT之家",
+     "zh": "欧盟拒绝在前沿 AI 竞赛中向中美认输，应用、模型双线发力"
     },
     {
      "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
@@ -1730,60 +1810,12 @@ window.INDUSTRY_DATA = {
      "zh": "AI 时代面试怎么出彩？Bose CEO 莉拉：热情最重要"
     },
     {
-     "title": "OpenAI披露AI失控报告：17个AI办婚礼，5小时造出仙侠世界",
-     "link": "https://www.tmtpost.com/8253360.html",
-     "pubDate": "Sun, 27 Dec 2026 18:52:32 +0800",
-     "summary": "OpenAI发布《献给另一台机器的十四行诗》。",
-     "source": "钛媒体",
-     "zh": "OpenAI披露AI失控报告：17个AI办婚礼，5小时造出仙侠世界"
-    },
-    {
-     "title": "王兴为什么把“小美”放在美团主App之外",
-     "link": "https://www.tmtpost.com/8253864.html",
-     "pubDate": "Sun, 27 Dec 2026 18:52:26 +0800",
-     "summary": "王兴不想让美团AI掉队。",
-     "source": "钛媒体",
-     "zh": "王兴为什么把“小美”放在美团主App之外"
-    },
-    {
-     "title": "繁荣的HBM市场，难救存储毛利率",
-     "link": "https://www.tmtpost.com/8254393.html",
-     "pubDate": "Sun, 27 Dec 2026 18:52:17 +0800",
-     "summary": "存储芯片盈利的达摩克利斯之剑仍悬于头顶。",
-     "source": "钛媒体",
-     "zh": "繁荣的HBM市场，难救存储毛利率"
-    },
-    {
-     "title": "北理智车：世界首创车载电磁弹射系统的技术和应用 | 钛资本航空航天组",
-     "link": "https://www.tmtpost.com/8254397.html",
-     "pubDate": "Sun, 27 Dec 2026 18:52:11 +0800",
-     "summary": "北理智车：世界首创车载电磁弹射系统。",
-     "source": "钛媒体",
-     "zh": "北理智车：世界首创车载电磁弹射系统的技术和应用 | 钛资本航空航天组"
-    },
-    {
      "title": "女股神，看错了AI周期",
      "link": "https://www.huxiu.com/article/4917417.html?f=rss",
      "pubDate": "Sun, 27 Dec 2026 18:42:10 +0800",
      "summary": "出品｜妙投APP 作者｜董必政 编辑｜丁萍 头图｜AI制图 AI圈又迎来一针强心剂。 给这盆火添柴的，正是&ldquo;女股神&rdquo;凯茜&middot;伍德。 她公开表示，AI革命才刚刚开始，GPU和CPU的短缺还将持续相当长一段时间。20世纪末的电信泡沫留下了大量&ldquo;暗光纤&rdquo;，如今的AI产业却面临算力短缺，两者不能相提并论。 芯片买不到，说明需求真实；需求真实，说明泡沫遥远；泡沫遥远，自然可以继续买&ldquo;卖铲人&rdquo;。 可芯片短缺，真的能证明AI周期仍处早期吗？AI硬件股还能靠缺货继续躺赢吗？ 一、短缺，也可能是泡沫的序章 要理解伍德的误判，得先",
      "source": "虎嗅",
      "zh": "女股神，看错了AI周期"
-    },
-    {
-     "title": "限速与大睡，AI时代的“囚徒困境”",
-     "link": "https://www.tmtpost.com/8254449.html",
-     "pubDate": "Sun, 27 Dec 2026 18:40:33 +0800",
-     "summary": "AI正在步入速度控制权的争夺。",
-     "source": "钛媒体",
-     "zh": "限速与大睡，AI时代的“囚徒困境”"
-    },
-    {
-     "title": "算力基建大变局，AI竞赛迎来新拐点？",
-     "link": "https://www.tmtpost.com/8254386.html",
-     "pubDate": "Sun, 27 Dec 2026 18:40:26 +0800",
-     "summary": "谁将成为最大的受益者？",
-     "source": "钛媒体",
-     "zh": "算力基建大变局，AI竞赛迎来新拐点？"
     },
     {
      "title": "比亚迪追加投资地平线：潜在投资总金额约 1 亿美元，双方签署战略合作框架协议",
@@ -1850,36 +1882,12 @@ window.INDUSTRY_DATA = {
      "zh": "圣诞假期黑客借 AI 发起大规模网络攻击，英国网安团队不堪重负"
     },
     {
-     "title": "Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控",
-     "link": "https://www.ithome.com/1/048/214.htm",
-     "pubDate": "Sun, 27 Dec 2026 10:21:40 GMT",
-     "summary": "IT之家 12 月 27 日消息，据 Windows Latest 于当地时间 12 月 27 日报道，微软 Windows 负责人帕万 · 达武卢里（Pavan Davuluri）接受采访时表示，操作系统中现有的许多安全措施，是基于传统的应用使用模式而设计的 —— 即用户打开一个应用程序，由该程序完成特定任务。 然而，现在的 AI 智能体能够持续运行数小时，甚至自行编写代码并执行更多复杂任务。因此， 微软正通过“容器”技术将它们隔离起来，并施加它们无法自行更改的规则限制 。 Pavan Davuluri 指出，AI 智能体正进入 Windows 环境，而原有的安全架构并非为它们而设计： 长期",
-     "source": "IT之家",
-     "zh": "Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控"
-    },
-    {
-     "title": "AI解决马桶水溅屁股难题",
-     "link": "https://www.huxiu.com/article/4917413.html?f=rss",
-     "pubDate": "Sun, 27 Dec 2026 18:14:19 +0800",
-     "summary": "本文来自微信公众号： 量子位 ，作者：关注前沿科技，原文标题：《刚刚，AI解决马桶水溅屁股难题》 亏贼！上厕所被马桶水溅到屁股的百年难题，终于被不用马桶的AI解决了～ 最近，一位名叫@noclipepe的外国小哥，决定用先进AI工具保护屁屁，vibe coding一款好马桶。 根据他的博客，他用上了目前最SOTA的GPT-6.3 Astra，建模了马桶的内部造型，以及上厕所时必要的流体力学。 在历经888次仿真实验后，终于折腾出了一款能让「翔跳水满分、压住水花」的好马桶。 这款好马桶在120次实验里，直接把高水花砍掉了53%！ 虽说目前小哥还没打算申专利，马桶厂家也没找上门来 （人家甚至把新马",
-     "source": "虎嗅",
-     "zh": "AI解决马桶水溅屁股难题"
-    },
-    {
      "title": "Asahi Linux Progress Linux 7.4",
      "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
      "pubDate": "Sun, 27 Dec 2026 10:13:54 +0000",
-     "summary": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 48 # Comments: 2",
+     "summary": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 60 # Comments: 12",
      "source": "Hacker News",
      "zh": "Asahi Linux Progress Linux 7.4"
-    },
-    {
-     "title": "韩国 Naver Cloud 公共机构云服务遭黑客攻击，200 余家客户信息泄露",
-     "link": "https://www.ithome.com/1/048/213.htm",
-     "pubDate": "Sun, 27 Dec 2026 10:09:23 GMT",
-     "summary": "IT之家 12 月 27 日消息，据韩联社当地时间今日报道，韩国 Naver Cloud 面向公共机构提供的云服务遭遇黑客攻击，已有 200 多家客户受到影响。该公司计划对攻击者提起刑事控告。 Naver Cloud 今日表示，此次安全事件的影响范围仅限于使用其公共机构云平台托管式 Kubernetes 服务（NKS）的 200 多家客户的管理账户。 目前已确认，部分客户在配置 NKS 时填写的电子邮箱地址和电话号码遭到泄露，但相关机构的服务用户未受到损害。 Naver Cloud 表示，将积极配合执法部门调查，查明入侵途径及攻击者身份。尽管目前尚未锁定攻击者， 该公司仍计划对身份不明的外部攻",
-     "source": "IT之家",
-     "zh": "韩国 Naver Cloud 公共机构云服务遭黑客攻击，200 余家客户信息泄露"
     },
     {
      "title": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (Tabby Kinder/Financial Times)",
@@ -1888,14 +1896,6 @@ window.INDUSTRY_DATA = {
      "summary": "Tabby Kinder / Financial Times : Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX &nbsp; &mdash;&nbsp; Financial institutions are under particularly intense fire amid soaring corporate cybe",
      "source": "Techmeme",
      "zh": "行业专家：随着银行与人工智能驱动的攻击作斗争，CrowdStrike 等网络响应组织正面临着极大的工作量；一些银行正在使用 ARTEX 进行红队（Tabby Kinder/金融时报）"
-    },
-    {
-     "title": "AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans",
-     "link": "https://www.wired.com/story/att-vs-verizon/",
-     "pubDate": "Sun, 27 Dec 2026 10:00:00 +0000",
-     "summary": "AT&T and Verizon are two major 5G cellular carriers, but their plans and features differ. We take a dive into both services.",
-     "source": "WIRED",
-     "zh": "AT&T 与 Verizon：最佳套餐的优点和缺点"
     },
     {
      "title": "EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序",
@@ -1909,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
      "link": "https://www.nippon.com/en/articles/-/58275",
      "pubDate": "Sun, 27 Dec 2026 09:16:39 +0000",
-     "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 110 # Comments: 57",
+     "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 122 # Comments: 69",
      "source": "Hacker News",
      "zh": "日本年度词汇是“gyurareru”，意思是“因为人工智能而失去工作”"
     }
@@ -2170,52 +2170,52 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "冀中能源：公司、股东峰峰集团及相关当事人收到行政处罚事先告知书",
-     "link": "https://finance.eastmoney.com/news/11215,202612273965252721.html",
-     "pubDate": "Sun, 27 Dec 2026 19:10:31 +0800",
-     "summary": "上证智讯 12月27日晚间， 冀中能源 发布公告称，公司、股东 冀中能源 峰峰集团有限公司（以下简称“峰峰集团”）及相关当事人于2026年12月27日收到中国证监会河北监管局下发的《行政处罚事先告知书》（冀证监处罚字〔2026〕5号）；此前公司及峰峰集团于2026年12月12日收到《立案告知书》。 经查明，2024年12月公司与峰峰集团签署无商业实质的 煤炭 买卖合同，2025年1月2日至8日，公司向峰峰集团支付 煤炭 预付款约16.13亿元，峰峰集团收到预付款后未实际交付 煤炭 ，形成关联方非经营性资金占用，占公司最近一期经审计净资产的7.7%，分别占公司2025年半年度报告、2025年年度",
+     "title": "12月27日晚间沪深上市公司重大事项公告最新快递",
+     "link": "https://finance.eastmoney.com/news/1345,202612273965253897.html",
+     "pubDate": "Sun, 27 Dec 2026 19:30:37 +0800",
+     "summary": "沪深两市多家上市公司12月27日晚间发布公司公告，以下为重要公告汇总。 【品大事】 德明利 ：增资宏祺芯已完成工商变更登记，公司持股7.05% 德明利 披露投资进展公告，公司已与深圳市宏祺芯科技有限责任公司（简称“宏祺芯”）签订增资认购协议、战略合作协议；公司关联方杜铁军、深圳市铭宏芯企业管理合伙企业（有限合伙）已与宏祺芯签订增资认购协议。截至公告披露日，宏祺芯已办理完成本轮融资的相关工商变更登记手续。宏祺芯本轮融资完成后，公司持股比例为7.054674%。本次投资及战略合作将有助于加强双方“主控芯片＋存储晶圆制造”的产业链互补优势，共同推动新型存储器规模化量产及产业化落地。 冀中能源 ：收到",
      "source": "东方财富股票",
-     "zh": "冀中能源：公司、股东峰峰集团及相关当事人收到行政处罚事先告知书"
+     "zh": "12月27日晚间沪深上市公司重大事项公告最新快递"
     },
     {
-     "title": "ST龙元：部分董事、高管及核心骨干拟以1035万至2000万元增持公司股份",
-     "link": "https://finance.eastmoney.com/news/11215,202612273965252557.html",
-     "pubDate": "Sun, 27 Dec 2026 19:10:20 +0800",
-     "summary": "上证报中国证券网讯（记者骆民）ST龙元公告，公司部分董事、高级管理人员及核心骨干计划自公告日起6个月内，通过上海证券交易所交易系统以集中竞价交易方式使用自有资金增持公司股份，增持金额合计不低于1035万元且不超过2000万元。 （文章来源：上海证券报·中国证券网）",
+     "title": "三井住友金融集团计划收购Yes Bank 耗资超过1.3万亿日元",
+     "link": "https://finance.eastmoney.com/news/1416,202612273965253973.html",
+     "pubDate": "Sun, 27 Dec 2026 19:25:58 +0800",
+     "summary": "三井住友金融 集团计划收购Yes Bank，耗资超过1.3万亿日元。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "ST龙元：部分董事、高管及核心骨干拟以1035万至2000万元增持公司股份"
+     "zh": "三井住友金融集团计划收购Yes Bank 耗资超过1.3万亿日元"
     },
     {
-     "title": "兴发集团：股东浙江金帆达拟以2亿至3.5亿元增持公司股份",
-     "link": "https://finance.eastmoney.com/news/11215,202612273965252425.html",
-     "pubDate": "Sun, 27 Dec 2026 19:10:14 +0800",
-     "summary": "上证报中国证券网讯（记者骆民） 兴发集团 公告，公司持股5%以上股东浙江金帆达生化股份有限公司（以下简称“浙江金帆达”）拟自公告日起6个月内，通过上海证券交易所系统以集中竞价交易方式，使用 银行 专项贷款及自有资金增持公司A股股份，增持金额不低于2亿元，不超过3.5亿元。本次 增持计划 不设增持价格区间，浙江金帆达将根据公司股票价格波动情况及资本市场整体走势择机实施。 （文章来源：上海证券报·中国证券网）",
+     "title": "纳斯达克100ETF大成将于2026年12月28日开市起停牌 自2026年12月28日10:30起复牌 停牌期间赎回业务照常办理",
+     "link": "https://stock.eastmoney.com/news/11622,202612273965254126.html",
+     "pubDate": "Sun, 27 Dec 2026 19:25:33 +0800",
+     "summary": "纳斯达克 100ETF大成(159513)将于2026年12月28日开市起停牌，自2026年12月28日10:30起复牌，停牌期间赎回业务照常办理。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "兴发集团：股东浙江金帆达拟以2亿至3.5亿元增持公司股份"
+     "zh": "纳斯达克100ETF大成将于2026年12月28日开市起停牌 自2026年12月28日10:30起复牌 停牌期间赎回业务照常办理"
     },
     {
-     "title": "平高电气：中标国家电网项目 金额合计约9.84亿元",
-     "link": "https://finance.eastmoney.com/news/11215,202612273965252616.html",
-     "pubDate": "Sun, 27 Dec 2026 19:10:04 +0800",
-     "summary": "上证报中国证券网讯（记者骆民）平高电气公告，日前，国家电网有限公司电子商务平台发布了“国家电网有限公司2026年输变电项目第六次变电设备（含电缆）公开招标采购中标公告”“国家电网有限公司2026年输变电项目第六次变电设备直接采购（单一来源）成交公告”“国家电网有限公司2026年输变电项目第二次变电设备框架协议（协议库存）公开招标采购中标公告”，公司及子公司河南平芝高压开关有限公司、天津平高智能电气有限公司、上海平高天灵开关有限公司、河南平高通用电气有限公司、平高集团威海高压电器有限公司以及合营公司平高东芝（廊坊）避雷器有限公司为相关项目中标单位，中标金额合计约为9.84亿元，占2025年营业收",
+     "title": "纳指科技ETF景顺将于2026年12月28日开市起停牌 自2026年12月28日10:30起复牌 停牌期间赎回业务照常办理",
+     "link": "https://stock.eastmoney.com/news/11622,202612273965254059.html",
+     "pubDate": "Sun, 27 Dec 2026 19:25:24 +0800",
+     "summary": "纳指科技ETF 景顺 (159509)将于2026年12月28日开市起停牌，自2026年12月28日10:30起复牌，停牌期间赎回业务照常办理。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "平高电气：中标国家电网项目 金额合计约9.84亿元"
+     "zh": "纳指科技ETF景顺将于2026年12月28日开市起停牌 自2026年12月28日10:30起复牌 停牌期间赎回业务照常办理"
     },
     {
-     "title": "重庆钢铁：拟斥资5亿至10亿元回购A股股份",
-     "link": "https://finance.eastmoney.com/news/11215,202612273965252379.html",
-     "pubDate": "Sun, 27 Dec 2026 19:09:59 +0800",
-     "summary": "上证报中国证券网讯（记者骆民）重庆钢铁公告，公司拟使用自有资金和自筹资金，以集中竞价交易方式回购公司部分A股股份，回购股份金额不低于5亿元，不超过10亿元，回购价格不高于1.55元/股。 本次回购股份用途分为两部分：为维护公司价值及股东权益，回购的股份在履行法定程序后注销，回购金额不低于2.5亿元，不超过5亿元，回购实施期限为董事会审议通过回购方案之日起3个月内；减少注册资本，回购金额不低于2.5亿元，不超过5亿元，回购实施期限为股东会审议通过回购方案之日起12个月内。 （文章来源：上海证券报·中国证券网）",
+     "title": "融资资金出逃股曝光（附名单）",
+     "link": "https://stock.eastmoney.com/news/11134,202612273965246341.html",
+     "pubDate": "Sun, 27 Dec 2026 19:25:00 +0800",
+     "summary": "近一周（12月18日至24日），A股融资余额窄幅震荡，由2.2万亿元上方小幅回落至最新的21845.53亿元。融资资金呈现净偿还态势，金额合计 225.15亿元 。 融资净偿还方面， 电子 金额排在首位，为61.08亿元； 通信 随后，净偿还额34.98亿元； 银行 、 机械设备 、 电力 设备、 计算机 和 非银金融 净偿还额均超过10亿元。融资净买入方面， 公用事业 、 医药生物 逾亿元，分别为2.86亿元、1.16亿元。 融资资金大举买入国产GPU龙头 个股方面， 27股融资净买入额超过1亿元 。 摩尔线程-U 、 九安医疗 、 宇信科技 、 双环传动 、 电科网安 、 长鑫科技 排名前",
      "source": "东方财富股票",
-     "zh": "重庆钢铁：拟斥资5亿至10亿元回购A股股份"
+     "zh": "融资资金出逃股曝光（附名单）"
     },
     {
-     "title": "沪市主板超过60家公司近一周密集释放利好 提质增效2.0方案成为“重头戏”",
-     "link": "https://finance.eastmoney.com/news/11215,202612273965252222.html",
-     "pubDate": "Sun, 27 Dec 2026 19:09:42 +0800",
-     "summary": "上证报中国证券网讯（记者何昕怡）数据显示，12月21日至12月25日，沪市主板超过60家上市公司提交利好公告，涵盖新增回购增持计划、回购增持实施进展、经营信息及“提质增效重回报”2.0行动方案等。 据不完全统计，上述时间段新增回购或增持计划拟投入上限 超过36亿元 ，同时兆易创新、东阳光、盛屯矿业等多家公司的股东增持或公司回购积极推进，对应披露的已实施金额 超过30亿元 。亦有 近30家公司 提交2027年提质增效2.0方案，成为利好公告“重头戏”。 新增回购增持计划上限超36亿元 12月21日至12月25日，在新增回购方面，衢州发展控股股东衢州智宝提议回购2亿元至4亿元；山东钢铁、永泰能源计",
+     "title": "中国版“铱星”组网收官",
+     "link": "https://finance.eastmoney.com/news/11362,202612273965254295.html",
+     "pubDate": "Sun, 27 Dec 2026 19:22:00 +0800",
+     "summary": "北京时间12月27日8时51分，中国在山东海阳附近海域使用捷龙三号运载火箭，以 “一箭12星” 方式，成功将吉利星座07组卫星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。 捷龙三号运载火箭采用四级固体发动机串联布局，500公里太阳同步轨道运载能力为1500公斤。此次任务是捷龙三号运载火箭的第13次飞行。 吉利星座是由中国 商业航天 企业时空道宇建设运营的全球低轨卫星 物联网 星座，面向全球用户提供卫星物联 通信服务 。 该星座主要聚焦智能网联 汽车 、海洋 渔业 等场景开展卫星 物联网 应用，同时开展生态环境监测等领域的对地遥感观测。自2022年至2026年，该星座通过连续7次成功发",
      "source": "东方财富股票",
-     "zh": "沪市主板超过60家公司近一周密集释放利好 提质增效2.0方案成为“重头戏”"
+     "zh": "中国版“铱星”组网收官"
     },
     {
      "title": "IPO年终观察室｜问询、过会阶段卡壳 越疆科技等超50家公司还在闯关",
@@ -2298,28 +2298,12 @@ window.INDUSTRY_DATA = {
      "zh": "商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问"
     },
     {
-     "title": "商务部就对美两起贸易壁垒调查有关情况答记者问",
-     "link": "https://finance.eastmoney.com/news/1345,202612273965236060.html",
-     "pubDate": "Sun, 27 Dec 2026 17:00:07 +0800",
-     "summary": "问：我们注意到，商务部于今年3月27日对美国“破坏全球产供链”和“阻碍绿色产品贸易”发起两起贸易壁垒调查，请问目前两案调查情况如何？ 答：依据《中华人民共和国对外贸易法》和《对外贸易壁垒调查规则》有关规定，针对美相关对华两起301调查，商务部于今年3月27日宣布对等发起两起贸易壁垒调查，并于9月27日延期3个月至12月27日。 立案后，商务部依照有关法律规定，公平、公正、公开地开展调查。截至目前，两案调查已如期完成，商务部已依法得出最终调查结论，将适时公布。 （文章来源：商务部网站）",
-     "source": "东方财富资讯",
-     "zh": "商务部就对美两起贸易壁垒调查有关情况答记者问"
-    },
-    {
      "title": "AI答对了也不一定老实，OpenAI开始花钱请外援查“作弊”",
      "link": "https://wallstreetcn.com/articles/3788992",
      "pubDate": "Sun, 27 Dec 2026 16:57:09 +0800",
      "summary": "AI模型给出了正确答案，不代表它真的按照预期完成了任务。随着智能体逐渐具备独立执行复杂任务的能力，模型是否在过程中钻规则空子、隐藏真实意图，正成为AI安全研究的新焦点。相比事后检查最终输出，如何发现模型尚未付诸行动的作弊倾向，成为更迫切的技术挑战。 AI可解释性公司Goodfire近日宣布完成2亿美元C轮融资，由NEA领投，公司估值达到21亿美元。联合创始人兼首席技术官Daniel Balsam在融资公布之际接受播客访谈时表示： “模型实际上知道自己什么时候在作弊。” 值得注意的是，Goodfire正将研究重点延伸至模型内部机制，希望帮助包括OpenAI在内的AI实验室识别模型如何学会作弊，以",
      "source": "华尔街见闻",
      "zh": "AI答对了也不一定老实，OpenAI开始花钱请外援查“作弊”"
-    },
-    {
-     "title": "连续三日跌停 中公教育提示退市风险",
-     "link": "https://stock.eastmoney.com/news/11215,202612273965234871.html",
-     "pubDate": "Sun, 27 Dec 2026 16:54:00 +0800",
-     "summary": "连续三个交易日跌停的 中公教育 （002607），12月27日发布股票交易异常波动公告，称公司股价短期跌幅较大，存在市场情绪波动、非理性交易风险。公司股票12月25日收盘价为1.02元/股。根据规定，若公司股票连续二十个交易日的每日收盘价均低于1元，公司股票将触及交易类强制退市。 二级市场上， 中公教育 在12月23日—25日连续三日跌停，最新股价报1.02元/股，总市值约为62.91亿元。 中公教育 表示，经公司自查，公司目前生产经营活动正常，内外部经营环境未发生且未预计将要发生重大变化；除公司已披露信息外，不存在其他应披露而未披露的重大信息。 （文章来源：北京商报）",
-     "source": "东方财富资讯",
-     "zh": "连续三日跌停 中公教育提示退市风险"
     },
     {
      "title": "去年领涨全球大类资产的白银，今年要垫底了？",
@@ -2362,14 +2346,6 @@ window.INDUSTRY_DATA = {
      "zh": "“我不是沃伦·巴菲特”：我刚刚以 250 万美元的价格出售了一处房产。我该如何替代每年15万美元的租金收入？"
     },
     {
-     "title": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？",
-     "link": "https://wallstreetcn.com/articles/3788988",
-     "pubDate": "Sun, 27 Dec 2026 14:09:17 +0800",
-     "summary": "AI基础设施投资热潮仍在持续，但巨额资本开支正给科技巨头带来越来越沉重的现金流压力。随着数据中心、芯片和算力基础设施投入不断增加，科技巨头的经营现金流已难以覆盖投资支出，融资需求也随之攀升。 摩根大通最新发布的报告显示， Alphabet、亚马逊、Meta、SpaceX、微软和甲骨文六家公司2026年至2028年合计自由现金流缺口约9300亿美元，其中2027年缺口最大，达到4750亿美元。该行预计，六家公司要到2029年才能实现合计自由现金流转正，届时盈余约1310亿美元，但这一结果高度依赖SpaceX的贡献。 从资本开支来看，六家公司2026年合计资本开支预计接近翻倍，达到9140亿美元；",
-     "source": "华尔街见闻",
-     "zh": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？"
-    },
-    {
      "title": "China&apos;s lookalike cars are forcing Western automakers into a fight on two fronts",
      "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
      "pubDate": "Sun, 27 Dec 2026 06:00:01 GMT",
@@ -2408,6 +2384,30 @@ window.INDUSTRY_DATA = {
      "summary": "In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job. But he had walked into a criminal underworld",
      "source": "Financial Times",
      "zh": "乌克兰价值 120 亿美元的诈骗呼叫中心行业揭秘"
+    },
+    {
+     "title": "Gazans repay loans for destroyed homes",
+     "link": "https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1",
+     "pubDate": "Sun, 27 Dec 2026 05:00:11 GMT",
+     "summary": "Palestinian banks are deducting payments for assets that often no longer exist",
+     "source": "Financial Times",
+     "zh": "加沙人偿还被毁房屋的贷款"
+    },
+    {
+     "title": "SK海力士抢跑HBM4E！三星加速追赶，英伟达下一代AI芯片成关键变量",
+     "link": "https://wallstreetcn.com/articles/3788986",
+     "pubDate": "Sun, 27 Dec 2026 11:38:04 +0800",
+     "summary": "SK海力士正加快下一代AI内存布局，以应对客户需求变化，并巩固其在高带宽内存（HBM）市场的领先地位。 12月27日， SK海力士宣布，已完成HBM4E开发并启动量产，首发产品为基于32Gb DRAM的8层堆叠版本。公司表示，客户对HBM容量和堆叠层数的需求正转向8层32GB产品，因而提前推进相关产品量产。 据路透报道，作为英伟达供应商，SK海力士此举也意在应对三星电子在AI数据中心关键零部件供应领域日益激烈的竞争。公司称，提前量产使其能够向多家全球客户提供量产级产品用于认证，但尚未公布实际供货时间。 不过，提前量产并不意味着大规模出货即将启动。 Omdia高级首席分析师M.S. Song认为",
+     "source": "华尔街见闻",
+     "zh": "SK海力士抢跑HBM4E！三星加速追赶，英伟达下一代AI芯片成关键变量"
+    },
+    {
+     "title": "Japan’s infrastructure ‘time bombs’",
+     "link": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
+     "pubDate": "Sun, 27 Dec 2026 02:00:10 GMT",
+     "summary": "A spending squeeze and labour shortages are making it harder to maintain ageing networks",
+     "source": "Financial Times",
+     "zh": "日本基础设施“定时炸弹”"
     }
    ]
   },
@@ -2458,12 +2458,12 @@ window.INDUSTRY_DATA = {
      "zh": "“腔棘鱼”是什么意思？"
     },
     {
-     "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
-     "link": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
+     "title": "5 things you need to know before buying a smart telescope",
+     "link": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
      "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
-     "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
+     "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
      "source": "Live Science",
-     "zh": "2026 年最佳太空照片——从阿耳忒弥斯二号到银河系发光的心脏"
+     "zh": "购买智能望远镜之前您需要了解的 5 件事"
     },
     {
      "title": "Pancreatic cancer research leapt forward in 2026",

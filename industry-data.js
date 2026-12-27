@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/28 03:50:01",
+ "generated_at": "2026/12/28 04:09:57",
  "recent_days": 7,
  "industries": [
   {
@@ -23,7 +23,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sun, 27 Dec 2026 17:00:00 +0000",
      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
      "source": "TechCrunch AI",
-     "zh": "亚太地区 2026 年结束时保持高度网络警惕"
+     "zh": "2026 年亚太地区网络高度戒备"
     },
     {
      "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -1063,7 +1063,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 09:30:00 +0000",
      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
      "source": "STAT News",
-     "zh": "STAT+：重大医疗改革的 3 个障碍可能会阻碍新国会"
+     "zh": "STAT+：重大医疗改革的三大障碍可能会阻碍新国会"
     },
     {
      "title": "Opinion: Women’s health needs more than recognition. It needs science",
@@ -1183,7 +1183,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 22 Dec 2026 16:49:14 +0000",
      "summary": "Plus news about K2, AstraZeneca, XtalPi, ReviR, Sana and Regeneron. BioAge scores win in mid-stage trial: BioAge Labs’ oral NLRP3 inhibitor drug called BGE-102 met its primary endpoint in a Phase 2 study called QUELL-CV ...",
      "source": "Endpoints News",
-     "zh": "BioAge 达到有氧运动终点，但股价下跌； Incyte皮肤数据参差不齐"
+     "zh": "BioAge 达到有氧运动终点但股价下跌； Incyte皮肤数据参差不齐"
     },
     {
      "title": "Undergrad Researcher Engineers Proteins to Study Lung Carcinoma",
@@ -1551,7 +1551,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 12:33:46 +0000",
      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
      "source": "SecurityWeek",
-     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 缺陷"
+     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 漏洞"
     },
     {
      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -1599,7 +1599,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 08:59:53 +0000",
      "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "Palo Alto Networks 将以 5 亿美元的交易收购 Terra Security"
+     "zh": "Palo Alto Networks 将以 5 亿美元收购 Terra Security"
     },
     {
      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
@@ -1661,15 +1661,23 @@ window.INDUSTRY_DATA = {
      "title": "The anime girl blocking bots from websites",
      "link": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
      "pubDate": "Sun, 27 Dec 2026 19:34:00 +0000",
-     "summary": "Article URL: https://www.keyspace.blog/p/the-anime-girl-protecting-websites Comments URL: https://news.ycombinator.com/item?id=51077295 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://www.keyspace.blog/p/the-anime-girl-protecting-websites Comments URL: https://news.ycombinator.com/item?id=51077295 Points: 15 # Comments: 4",
      "source": "Hacker News",
      "zh": "阻止网站机器人的动漫女孩"
+    },
+    {
+     "title": "AI debt insurance cost surges to record level",
+     "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+     "pubDate": "Sun, 27 Dec 2026 19:28:49 +0000",
+     "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 7 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "AI债务保险成本飙升至创纪录水平"
     },
     {
      "title": "Things AI won't do in 2027",
      "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
      "pubDate": "Sun, 27 Dec 2026 19:18:59 +0000",
-     "summary": "Article URL: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027 Comments URL: https://news.ycombinator.com/item?id=51077159 Points: 13 # Comments: 3",
+     "summary": "Article URL: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027 Comments URL: https://news.ycombinator.com/item?id=51077159 Points: 26 # Comments: 12",
      "source": "Hacker News",
      "zh": "2027 年人工智能不会做的事情"
     },
@@ -1677,7 +1685,7 @@ window.INDUSTRY_DATA = {
      "title": "New stool test detects 90% of colorectal cancer cases",
      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
      "pubDate": "Sun, 27 Dec 2026 18:46:34 +0000",
-     "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 28 # Comments: 7",
+     "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 52 # Comments: 12",
      "source": "Hacker News",
      "zh": "新粪便检测可检测出 90% 的结直肠癌病例"
     },
@@ -1717,7 +1725,7 @@ window.INDUSTRY_DATA = {
      "title": "Windows 3.1 source code leaked",
      "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
      "pubDate": "Sun, 27 Dec 2026 16:58:30 +0000",
-     "summary": "Article URL: https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/ Comments URL: https://news.ycombinator.com/item?id=51075782 Points: 42 # Comments: 4",
+     "summary": "Article URL: https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/ Comments URL: https://news.ycombinator.com/item?id=51075782 Points: 52 # Comments: 7",
      "source": "Hacker News",
      "zh": "Windows 3.1源代码泄露"
     },
@@ -1725,7 +1733,7 @@ window.INDUSTRY_DATA = {
      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
      "link": "http://chunkofcoal.com/posts/gpu-json/",
      "pubDate": "Sun, 27 Dec 2026 16:51:00 +0000",
-     "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 206 # Comments: 48",
+     "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 229 # Comments: 50",
      "source": "Hacker News",
      "zh": "JSON Huang：一种在 GPU 上解析 JSON 的算法"
     },
@@ -1736,14 +1744,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 窄播 ，作者：窄播 过去，互联网公司围绕不同需求组织商业能力；Personal Agent则试图围绕一个具体的人组织商业能力。 小美更新的第二天早上，同事用它点了杯咖啡，对它帮忙凑单的能力挺满意。 同事能感受到小美想把用户从做选择到下单的整个消费过程都接过去的野心，但「凑满减这个事情对于我不是最难的。难的还是选择的那部分。」小美现在选出来的东西还不够合心意。 那如果让小美再多了解自己一点，会不会给出更恰当的选择？ 美团也是这样做的。12月21日推出的新版小美App被定义为一款基于Personal Agent（个人智能体）架构打造的个人助理。用户授权后，小美可以接入日历、提",
      "source": "虎嗅",
      "zh": "垂类互联网公司，要做怎样的Agent"
-    },
-    {
-     "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
-     "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
-     "pubDate": "Sun, 27 Dec 2026 16:16:26 +0000",
-     "summary": "Article URL: https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers Comments URL: https://news.ycombinator.com/item?id=51075346 Points: 23 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "Jucheware：朝鲜 IT 工人的日常软件 [视频]"
     },
     {
      "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
@@ -1906,6 +1906,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "How to access your Galaxy phone notifications by swiping anywhere",
+     "link": "https://www.engadget.com/2354114/how-change-home-screen-notification-gesture-galaxy-phone/",
+     "pubDate": "Sun, 27 Dec 2026 20:00:00 +0000",
+     "summary": "Stop stretching your thumb to the top of your screen. Learn how to enable the Galaxy home screen swipe-down gesture for easier one-handed notifications.",
+     "source": "Engadget",
+     "zh": "如何通过在任意位置滑动来访问 Galaxy 手机通知"
+    },
+    {
      "title": "5 clever Raspberry Pi ideas for a better bedroom setup",
      "link": "https://www.engadget.com/2354112/clever-raspberry-pi-ideas-better-bedroom-setup/",
      "pubDate": "Sun, 27 Dec 2026 19:45:00 +0000",
@@ -1935,7 +1943,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sun, 27 Dec 2026 19:15:00 +0000",
      "summary": "A digital-only console locks you out of playing discs, so you should know what you're getting into to avoid regrets later.",
      "source": "Engadget",
-     "zh": "购买纯数字 PS5 和 Xbox 游戏机的 6 个最大问题"
+     "zh": "购买纯数字版 PS5 和 Xbox 游戏机的 6 个最大问题"
     },
     {
      "title": "This annoying MacBook Pro desktop feature has an easy fix",
@@ -1944,14 +1952,6 @@ window.INDUSTRY_DATA = {
      "summary": "By default, recent versions of macOS will hide all open windows when you click on the desktop. Not a fan? It's thankfully very easy to change.",
      "source": "Engadget",
      "zh": "这个烦人的 MacBook Pro 桌面功能有一个简单的解决办法"
-    },
-    {
-     "title": "Which Android phones are most similar to the Nothing Phone 4a Pro?",
-     "link": "https://www.engadget.com/2354109/android-phones-most-similar-nothing-phone-4a-pro/",
-     "pubDate": "Sun, 27 Dec 2026 18:45:00 +0000",
-     "summary": "Nothing's Phone 4a Pro circles the $500 price point, but what are your other options?",
-     "source": "Engadget",
-     "zh": "哪些 Android 手机与 Nothing Phone 4a Pro 最相似？"
     },
     {
      "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
@@ -2154,6 +2154,14 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "胡塞武装称一天内对沙特发动四次军事行动",
+     "link": "https://finance.eastmoney.com/news/1351,202612283965336390.html",
+     "pubDate": "Mon, 28 Dec 2026 03:50:22 +0800",
+     "summary": "当地时间27日，也门胡塞武装方面称，其武装力量当天实施了四次军事行动。 第一轮行动再次对沙特首都利雅得的发电站发动袭击。 第二轮行动针对沙特吉达港内四个目标实施打击，目标包括一座发电站、一处仓储设施、一座油罐，以及码头和集装箱码头内的其他目标。 第三轮行动针对沙特吉赞省第18旅部队驻地实施打击。 第四轮行动针对沙特首都利雅得的一处重要目标实施打击。 沙特阿拉伯主导的多国联军发言人图尔基·马利基当天早些时候表示，沙特吉达一座变电站的一台变压器遭到胡塞武装袭击。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "胡塞武装称一天内对沙特发动四次军事行动"
+    },
+    {
      "title": "英国移动通信巨头沃达丰表示 公司数字业务遭到网络攻击",
      "link": "https://finance.eastmoney.com/news/1351,202612283965336038.html",
      "pubDate": "Mon, 28 Dec 2026 03:30:09 +0800",
@@ -2194,14 +2202,6 @@ window.INDUSTRY_DATA = {
      "zh": "A股年末迎来分红潮 全年规模突破2.5万亿元 上市公司现金分红规模已连续第五年站上2万亿元台阶"
     },
     {
-     "title": "锂电供需格局修复 稳价提质、理性扩产成共识",
-     "link": "https://finance.eastmoney.com/news/11215,202612283965335413.html",
-     "pubDate": "Mon, 28 Dec 2026 03:18:46 +0800",
-     "summary": "证券时报记者叶玲珍 “今年以来，公司产线持续满负荷运转，产能利用率一直处于高位，核心任务就是保交付。” 龙蟠科技 投资者关系经理王殷告诉证券时报记者，目前行业高端产能供需偏紧，享有一定的技术溢价。 前不久召开的中央经济工作会议指出，深入整治“内卷式”竞争，坚持优质优价，强化优胜劣汰，有效解决大企业拖欠中小企业账款问题。 锂 电产业链“反内卷”、产业秩序持续优化，正是这一要求的缩影。 2026年， 锂 电产业链“反内卷”向纵深推进，在需求及供给侧合力拉动下，各环节价格止跌回升，行业盈利普遍修复，扩产由“抢”转“稳”，产业链生态同步改善，各种新场景、新技术打开增量空间。 成效之外，分化与考验同样存",
-     "source": "东方财富股票",
-     "zh": "锂电供需格局修复 稳价提质、理性扩产成共识"
-    },
-    {
      "title": "Disney's 'Avengers' dominates Christmas weekend box office",
      "link": "https://seekingalpha.com/news/4686753-disneys-avengers-dominates-christmas-weekend-box-office?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 27 Dec 2026 14:10:07 -0500",
@@ -2232,46 +2232,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "微软纳德拉呼吁跨国合作应对人工智能风险"
-    },
-    {
-     "title": "制造强国建设步伐坚定有支撑",
-     "link": "http://www.eeo.com.cn/2026/1228/1142694.shtml",
-     "pubDate": "Mon, 28 Dec 2026 01:26:29 +0800",
-     "summary": "■寇佳丽 近日，由中国工程院与国家制造强国建设战略咨询委员会联合发布的《2026中国制造强国发展指数报告》披露，从2012年到2025年，中国制造强国发展指数排名跃居全球第三，实现了从制造大国向制造强国的跃升。 这一跃升并非偶然。我国制造强国建设步伐坚定、成果丰硕，其背后是政策精准供给、产业结构优化升级、创新链产业链深度对接、各类企业协同发展的有力支撑。 首先，从顶层设计到细分领域行业规划、...",
-     "source": "经济观察网",
-     "zh": "制造强国建设步伐坚定有支撑"
-    },
-    {
-     "title": "公示",
-     "link": "http://www.eeo.com.cn/2026/1228/1142693.shtml",
-     "pubDate": "Mon, 28 Dec 2026 01:26:27 +0800",
-     "summary": "为做好驻地方新闻采编工作，《证券日报》社有限责任公司通过严格考察、审查，录用以下人员并拟派驻至各地从事新闻采编工作。于2026年12月28日至2027年1月4日期间进行公示，如有异议请致电《证券日报》社有限责任公司。 拟派驻人员：江苏地区李亚男、毕凤杰，浙江地区戚辰琪，宁波地区吴奕萱、王楠。 联系电话：010-83251817/010-83251700 《证券日报》社有限责任公司 2026年12月28日",
-     "source": "经济观察网",
-     "zh": "公示"
-    },
-    {
-     "title": "让词元券红利落到真实场景中",
-     "link": "http://www.eeo.com.cn/2026/1228/1142692.shtml",
-     "pubDate": "Mon, 28 Dec 2026 01:26:24 +0800",
-     "summary": "■苏诗钰 近日，《成都市词元券实施方案（试行）》正式印发，根据方案，单个主体词元券支持额度不超过实际购买金额30%（小微企业不超过50%）、全年最高200万元，全市每年发放词元券总额不超过1亿元。此前，江苏省级层面已推出词元券，苏州、常州等地陆续启动相关申报，支持企业、高校、科研机构及一人公司（OPC）等主体采购词元服务。 梳理各地文件可以看到，政策普遍遵循按需使用、全程溯源、据实结算原则，要求调...",
-     "source": "经济观察网",
-     "zh": "让词元券红利落到真实场景中"
-    },
-    {
-     "title": "房地产回稳态势增强 基础性制度建设取得进展",
-     "link": "http://www.eeo.com.cn/2026/1228/1142691.shtml",
-     "pubDate": "Mon, 28 Dec 2026 01:26:19 +0800",
-     "summary": "2026年，房地产发展新模式稳步构建，房地产市场回稳态势增强，房地产行业逐步摆脱过去以规模扩张为主的发展路径，探索更加注重品质和可持续性的发展方式。 12月23日至24日召开的全国住房城乡建设工作会议提出，着力推动房地产高质量发展，不断提高人民群众居住水平。随着制度建设持续推进、住房市场交易结构加快调整、房地产企业经营方式转变，房地产高质量发展基础进一步夯实。展望未来，行业将逐步实现平稳转型，迈向更...",
-     "source": "经济观察网",
-     "zh": "房地产回稳态势增强 基础性制度建设取得进展"
-    },
-    {
-     "title": "AI debt insurance cost surges to record level",
-     "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
-     "pubDate": "Sun, 27 Dec 2026 17:00:00 GMT",
-     "summary": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
-     "source": "Financial Times",
-     "zh": "AI债务保险成本飙升至创纪录水平"
     },
     {
      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
@@ -2322,28 +2282,12 @@ window.INDUSTRY_DATA = {
      "zh": "为什么历史赋予股市2027年再次上涨的机会为74.1%"
     },
     {
-     "title": "五常市象鲜科技有限公司成立",
-     "link": "http://www.eeo.com.cn/2026/1227/1142671.shtml",
-     "pubDate": "Sun, 27 Dec 2026 21:52:21 +0800",
-     "summary": "本报讯 （记者袁传玺）天眼查App显示，近日，五常市象鲜科技有限公司成立，注册资本1000万元，经营范围包括互联网销售、餐饮管理、食用农产品零售等，由小象超市关联公司北京象鲜科技有限公司全资持股。 （编辑 张文玲）",
-     "source": "经济观察网",
-     "zh": "五常市象鲜科技有限公司成立"
-    },
-    {
-     "title": "合肥蔚来新能源科技有限公司成立",
-     "link": "http://www.eeo.com.cn/2026/1227/1142670.shtml",
-     "pubDate": "Sun, 27 Dec 2026 21:52:19 +0800",
-     "summary": "本报讯 （记者袁传玺）天眼查App显示，近日，合肥蔚来新能源科技有限公司成立，注册资本1亿元，经营范围包括电池制造、电池销售、电池零配件生产等，由蔚来汽车科技（安徽）有限公司全资持股。 （编辑 张文玲）",
-     "source": "经济观察网",
-     "zh": "合肥蔚来新能源科技有限公司成立"
-    },
-    {
      "title": "Iran&apos;s nuclear activities are &apos;stronger than before,&apos; atomic energy chief says",
      "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
      "pubDate": "Sun, 27 Dec 2026 13:42:06 GMT",
      "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
      "source": "CNBC",
-     "zh": "原子能部长表示伊朗的核活动“比以前更强”"
+     "zh": "原子能部长称伊朗核活动“比以前更强”"
     },
     {
      "title": "12月27日晚间央视新闻联播要闻集锦",
@@ -2392,6 +2336,62 @@ window.INDUSTRY_DATA = {
      "summary": "近一周（12月18日至24日），A股融资余额窄幅震荡，由2.2万亿元上方小幅回落至最新的21845.53亿元。融资资金呈现净偿还态势，金额合计 225.15亿元 。 融资净偿还方面， 电子 金额排在首位，为61.08亿元； 通信 随后，净偿还额34.98亿元； 银行 、 机械设备 、 电力 设备、 计算机 和 非银金融 净偿还额均超过10亿元。融资净买入方面， 公用事业 、 医药生物 逾亿元，分别为2.86亿元、1.16亿元。 融资资金大举买入国产GPU龙头 个股方面， 27股融资净买入额超过1亿元 。 摩尔线程-U 、 九安医疗 、 宇信科技 、 双环传动 、 电科网安 、 长鑫科技 排名前",
      "source": "东方财富资讯",
      "zh": "融资资金出逃股曝光（附名单）"
+    },
+    {
+     "title": "IPO年终观察室｜问询、过会阶段卡壳 越疆科技等超50家公司还在闯关",
+     "link": "https://stock.eastmoney.com/news/11134,202612273965250939.html",
+     "pubDate": "Sun, 27 Dec 2026 18:55:47 +0800",
+     "summary": "2026年以来，A股新股上市节奏加快，超140只新股鸣锣上市，宇树科技、羲禾科技、 盛合晶微 等公司自IPO获受理到上市历时不足200天。但热闹之外，也有部分企业IPO“掉队”，在问询、过会阶段停滞已久。 经梳理，排队上市企业中，麦田能源、德耐尔、恒润达生、孕婴世界等46宗IPO早在2026年以前便进入问询阶段，至今未等到上会机会；越疆科技、雅图高新、广泰真空等5家公司IPO虽已于今年8月前上会获得通过，却迟迟未提交注册，进度落后于同期过会的其他企业。北京商报记者注意到，上述 51家IPO公司 中，半数公司系2025年6月扎堆申报。 多家公司卡在“问询关” 沪深北交易所的IPO排队公司中，冈智",
+     "source": "东方财富资讯",
+     "zh": "IPO年终观察室｜问询、过会阶段卡壳 越疆科技等超50家公司还在闯关"
+    },
+    {
+     "title": "AI答对了也不一定老实，OpenAI开始花钱请外援查“作弊”",
+     "link": "https://wallstreetcn.com/articles/3788992",
+     "pubDate": "Sun, 27 Dec 2026 16:57:09 +0800",
+     "summary": "AI模型给出了正确答案，不代表它真的按照预期完成了任务。随着智能体逐渐具备独立执行复杂任务的能力，模型是否在过程中钻规则空子、隐藏真实意图，正成为AI安全研究的新焦点。相比事后检查最终输出，如何发现模型尚未付诸行动的作弊倾向，成为更迫切的技术挑战。 AI可解释性公司Goodfire近日宣布完成2亿美元C轮融资，由NEA领投，公司估值达到21亿美元。联合创始人兼首席技术官Daniel Balsam在融资公布之际接受播客访谈时表示： “模型实际上知道自己什么时候在作弊。” 值得注意的是，Goodfire正将研究重点延伸至模型内部机制，希望帮助包括OpenAI在内的AI实验室识别模型如何学会作弊，以",
+     "source": "华尔街见闻",
+     "zh": "AI答对了也不一定老实，OpenAI开始花钱请外援查“作弊”"
+    },
+    {
+     "title": "2027年全球市场最密集的考验，就在3月中旬至4月底",
+     "link": "https://wallstreetcn.com/articles/3788991",
+     "pubDate": "Sun, 27 Dec 2026 15:45:03 +0800",
+     "summary": "2027年全球市场将迎来一系列关键风险事件，货币政策转向、美国财政僵局、欧洲政治变局与贸易政策调整相互交织。尤其是年初数月，多项重要政策节点和政治事件密集到来，可能成为左右全球金融市场走势的关键变量。 英国宏观研究机构TS Lombard策略师Christopher Granville与Grace Fan在最新报告中梳理了2027年可能冲击市场的关键日期，并特别警告， 3月中旬至4月底的六周将是全年最需要警惕的风险窗口 。据报告， 这段时间内，市场将接连迎来两次美联储议息会议、美国政府资金耗尽、法国总统选举首轮与决选，以及针对法国总统选举领跑者的司法裁决。 多项重大事件密集叠加，可能显著放大市",
+     "source": "华尔街见闻",
+     "zh": "2027年全球市场最密集的考验，就在3月中旬至4月底"
+    },
+    {
+     "title": "Michael Burry flags Netflix growth concerns; favors Broadcom amid Nvidia woes",
+     "link": "https://seekingalpha.com/news/4686750-michael-burry-flags-netflixs-slowing-growth-favors-broadcom-amid-nvidia-woes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 27 Dec 2026 02:43:56 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "迈克尔·伯里 (Michael Burry) 对 Netflix 的增长表示担忧；在英伟达陷入困境之际青睐博通"
+    },
+    {
+     "title": "PIMCO年末重磅报告：万亿美元AI融资盛宴背后，谁在赚钱、谁在买单？",
+     "link": "https://wallstreetcn.com/articles/3788990",
+     "pubDate": "Sun, 27 Dec 2026 15:09:08 +0800",
+     "summary": "万亿美元AI融资盛宴仍在升温，但这场资本狂潮的收益与成本，正在产业链不同环节之间加速分化。 芯片供应商受益于旺盛的AI基础设施需求，现金流持续改善；超大规模云厂商则承担着巨额资本开支，自由现金流承压，融资需求与成本同步上升。 12月21日，PIMCO投资组合经理Lotfi Karoui发布2026年末信用市场展望报告，以11张图表复盘全年市场变化并前瞻2027年。报告指出 ，AI融资规模激增不仅正在重塑企业现金流和融资格局，也已成为影响宏观经济与信用市场的重要变量。随着全球资本成本上升、借款人资质分化，信用市场正从普遍受益于流动性和经济增长，转向更加考验资产质量、融资能力与现金流表现的阶段。 ",
+     "source": "华尔街见闻",
+     "zh": "PIMCO年末重磅报告：万亿美元AI融资盛宴背后，谁在赚钱、谁在买单？"
+    },
+    {
+     "title": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？",
+     "link": "https://wallstreetcn.com/articles/3788988",
+     "pubDate": "Sun, 27 Dec 2026 14:09:17 +0800",
+     "summary": "AI基础设施投资热潮仍在持续，但巨额资本开支正给科技巨头带来越来越沉重的现金流压力。随着数据中心、芯片和算力基础设施投入不断增加，科技巨头的经营现金流已难以覆盖投资支出，融资需求也随之攀升。 摩根大通最新发布的报告显示， Alphabet、亚马逊、Meta、SpaceX、微软和甲骨文六家公司2026年至2028年合计自由现金流缺口约9300亿美元，其中2027年缺口最大，达到4750亿美元。该行预计，六家公司要到2029年才能实现合计自由现金流转正，届时盈余约1310亿美元，但这一结果高度依赖SpaceX的贡献。 从资本开支来看，六家公司2026年合计资本开支预计接近翻倍，达到9140亿美元；",
+     "source": "华尔街见闻",
+     "zh": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？"
+    },
+    {
+     "title": "China&apos;s lookalike cars are forcing Western automakers into a fight on two fronts",
+     "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+     "pubDate": "Sun, 27 Dec 2026 06:00:01 GMT",
+     "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+     "source": "CNBC",
+     "zh": "中国的相似汽车迫使西方汽车制造商在两条战线上展开战斗"
     }
    ]
   },
@@ -2463,7 +2463,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 10:50:00 -0500",
      "summary": "MIT neuroscientists shed new light on the features and function of the brain’s signaling stations.&nbsp;",
      "source": "MIT News",
-     "zh": "揭示突触的隐藏结构"
+     "zh": "揭示突触的隐藏架构"
     },
     {
      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/27 10:46:08",
+ "generated_at": "2026/12/27 10:52:01",
  "recent_days": 7,
  "industries": [
   {
@@ -1673,6 +1673,22 @@
    "total": 18,
    "items": [
     {
+     "title": "北美冷启动素材本地化后转化反而掉了，问题出在哪？",
+     "link": "https://www.baijing.cn/question/639696",
+     "pubDate": "Sun, 27 Dec 2026 02:43:54 +0000",
+     "summary": "我们做北美（美国/加拿大）的B2B SaaS，8人团队，产品刚上线3个月，主攻中型制造业客户的排产与工单管理。冷启动阶段月投放预算约1.5万美元，用LinkedIn和Google投放，素材最初用国内团队做的英文版，CTR 1.2%；后来请美国本地文案重写并加入本地客户案例、合规与数据驻留说明，CTR反而掉到0.6%，Demo预约率从4%降到2.3%。试过A/B测试标题和缩短表单，没改善。想判断到底是素材太“合规叙事”削弱了价值感，还是本地化方向本身错了，该怎么取舍？",
+     "source": "白鲸出海",
+     "zh": "北美冷启动素材本地化后转化反而掉了，问题出在哪？"
+    },
+    {
+     "title": "收入翻倍，毛利率跌到16%：富特科技上市两年三个月再赴港",
+     "link": "https://www.tmtpost.com/8254368.html",
+     "pubDate": "Sun, 27 Dec 2026 10:39:58 +0800",
+     "summary": "毛利率在下行，客户高度集中，应收账款激增。",
+     "source": "钛媒体",
+     "zh": "收入翻倍，毛利率跌到16%：富特科技上市两年三个月再赴港"
+    },
+    {
      "title": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
      "link": "https://www.ithome.com/1/048/031.htm",
      "pubDate": "Sun, 27 Dec 2026 02:28:07 GMT",
@@ -1849,14 +1865,6 @@
      "zh": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)"
     },
     {
-     "title": "AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发",
-     "link": "https://www.tmtpost.com/8254231.html",
-     "pubDate": "Sun, 27 Dec 2026 09:07:35 +0800",
-     "summary": "这道门拦的是风险，还是别人的进度？",
-     "source": "钛媒体",
-     "zh": "AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发"
-    },
-    {
      "title": "中东COD签收率卡在68%，只有2个运营能不能靠排期救回来？",
      "link": "https://www.baijing.cn/question/639692",
      "pubDate": "Sun, 27 Dec 2026 00:57:24 +0000",
@@ -1903,14 +1911,6 @@
      "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
      "source": "TechCrunch",
      "zh": "It’s a tough time for influencers"
-    },
-    {
-     "title": "UK Pirate Radio – Archive of British pirate radio stations",
-     "link": "https://ukpirateradio.co.uk/",
-     "pubDate": "Sat, 26 Dec 2026 20:44:20 +0000",
-     "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 136 # Comments: 41",
-     "source": "Hacker News",
-     "zh": "UK Pirate Radio – Archive of British pirate radio stations"
     }
    ]
   },
@@ -2169,6 +2169,14 @@
    "total": 13,
    "items": [
     {
+     "title": "下周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
+     "link": "https://wallstreetcn.com/articles/3788982",
+     "pubDate": "Sun, 27 Dec 2026 10:44:31 +0800",
+     "summary": "12月28日 - 01月03日当周重磅财经事件一览，以下均为北京时间： 下周迎来2026年收官时刻，见闻财经日历提醒下周重点关注： 一是宏观定调。 美联储周四凌晨公布12月纪要，明年加息节奏是最大看点；同日中国12月PMI出炉，能否扭转连续两月低于荣枯线的局面受到关注。 二是科技博弈。 特朗普称将签署出口管制法案，签署最后期限为1月2日；摩尔线程MDC开发者大会下周二开幕，国产算力进展迎来检验。 三是年末行情。 下周全球美股、中国市场仅有四个交易日 。市场关注美股“圣诞行情”能否兑现，但流动性偏薄，叠加1830亿美元美债拍卖，需警惕波动放大。 2027见闻历，把全年重要财经日程，提前铺在你面前",
+     "source": "华尔街见闻",
+     "zh": "下周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限"
+    },
+    {
      "title": "抢先找到“癌王”|我和我的AI搭子",
      "link": "http://www.eeo.com.cn/2026/1227/1141912.shtml",
      "pubDate": "Sun, 27 Dec 2026 10:24:01 +0800",
@@ -2367,14 +2375,6 @@
      "summary": "贵州茅台正在完善非标产品代售模式的渠道激励机制。 12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开。会上披露的代售方案显示，2027年茅台将实行超额累进佣金制度，基础销售额仍按5%计提佣金，“激励包”则分别按照6.5%、8%两档计提佣金。 代售产品范围也有所调整，包括陈年贵州茅台酒（15、30、50）、精品茅台酒及羊年生肖酒经典款。其中，陈年茅台30年、50年并未出现在今年3月公布的代售产品名单中。 此前，茅台已在12月中旬召开的六省区渠道商座谈会上明确，2027年将进一步优化代售激励机制，引入“赛马”机制，并配套实行超额累进佣金制度。 今年3月，茅台开始推动精品、生肖、陈年等多款非标",
      "source": "华尔街见闻",
      "zh": "茅台公布渠道新政，非标产品代售佣金最高档升至8%"
-    },
-    {
-     "title": "存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险",
-     "link": "https://wallstreetcn.com/articles/3788975",
-     "pubDate": "Sat, 26 Dec 2026 18:09:36 +0800",
-     "summary": "存储周期的裂痕正在扩大，NAND率先转弱，DRAM的韧性面临考验，硬盘（HDD）则有望走出不同行情。 据追风交易台消息，法国巴黎银行（BNP Paribas，下称“法巴”）在12月14日的报告中称，NAND疲软正蔓延至美国云客户。 其调研中最悲观的反馈显示，自2027年第一季度起的4至6个季度内，NAND平均售价（ASP）可能下跌60%至70%。 供应端已经出现反应。法巴指出，三星正以DRAM价格折扣换取客户采购NAND。这令其他供应商更难出货，可能使长期协议以外的NAND价格跌得更快、更深。 对投资者而言，美光和闪迪虽已较高点大幅回落，风险仍未解除。法巴对两者均给予“中性”评级，并更看好硬盘",
-     "source": "华尔街见闻",
-     "zh": "存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险"
     },
     {
      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",

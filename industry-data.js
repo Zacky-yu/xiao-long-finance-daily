@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/28 00:54:31",
+ "generated_at": "2026/12/28 01:12:12",
  "recent_days": 7,
  "industries": [
   {
@@ -784,14 +784,6 @@ window.INDUSTRY_DATA = {
      "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
      "source": "TechCrunch Transport",
      "zh": "Slate Auto starts production of its low-cost analog EV pickup truck"
-    },
-    {
-     "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
-     "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
-     "pubDate": "Sun, 20 Dec 2026 17:05:00 +0000",
-     "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-     "source": "TechCrunch Transport",
-     "zh": "TechCrunch Mobility: From a beer run to a driverless truck business"
     }
    ]
   },
@@ -1666,6 +1658,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Asia-Pacific ends 2026 on high cyber alert",
+     "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+     "pubDate": "Sun, 27 Dec 2026 17:00:00 +0000",
+     "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+     "source": "TechCrunch",
+     "zh": "Asia-Pacific ends 2026 on high cyber alert"
+    },
+    {
      "title": "垂类互联网公司，要做怎样的Agent",
      "link": "https://www.huxiu.com/article/4917455.html?f=rss",
      "pubDate": "Mon, 28 Dec 2026 00:39:45 +0800",
@@ -1741,9 +1741,17 @@ window.INDUSTRY_DATA = {
      "title": "Model_Citizens: 40th Chaos Communication Congress",
      "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
      "pubDate": "Sun, 27 Dec 2026 15:05:27 +0000",
-     "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 38 # Comments: 1",
+     "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 53 # Comments: 7",
      "source": "Hacker News",
      "zh": "Model_Citizens: 40th Chaos Communication Congress"
+    },
+    {
+     "title": "Pulling Up the Ladder, Locking Down the Future",
+     "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+     "pubDate": "Sun, 27 Dec 2026 15:02:38 +0000",
+     "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 23 # Comments: 5",
+     "source": "Hacker News",
+     "zh": "Pulling Up the Ladder, Locking Down the Future"
     },
     {
      "title": "今日宜休王腾预告枕头产品下月登场：光成本就不止两位数",
@@ -1757,7 +1765,7 @@ window.INDUSTRY_DATA = {
      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
      "pubDate": "Sun, 27 Dec 2026 15:01:07 +0000",
-     "summary": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ Comments URL: https://news.ycombinator.com/item?id=51074534 Points: 82 # Comments: 90",
+     "summary": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ Comments URL: https://news.ycombinator.com/item?id=51074534 Points: 92 # Comments: 113",
      "source": "Hacker News",
      "zh": "Dedicated Cryptanalysis Safeguards for Gemini"
     },
@@ -1778,18 +1786,10 @@ window.INDUSTRY_DATA = {
      "zh": "再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天"
     },
     {
-     "title": "Rust's LLM policy doesn't work",
-     "link": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
-     "pubDate": "Sun, 27 Dec 2026 14:29:52 +0000",
-     "summary": "Article URL: https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/ Comments URL: https://news.ycombinator.com/item?id=51074176 Points: 23 # Comments: 30",
-     "source": "Hacker News",
-     "zh": "Rust's LLM policy doesn't work"
-    },
-    {
      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
      "link": "https://tinyapps.org/",
      "pubDate": "Sun, 27 Dec 2026 13:45:12 +0000",
-     "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 104 # Comments: 15",
+     "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 132 # Comments: 15",
      "source": "Hacker News",
      "zh": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac"
     },
@@ -1797,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
      "pubDate": "Sun, 27 Dec 2026 13:29:24 +0000",
-     "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 109 # Comments: 52",
+     "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 128 # Comments: 73",
      "source": "Hacker News",
      "zh": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"
     },
@@ -1896,14 +1896,6 @@ window.INDUSTRY_DATA = {
      "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
      "source": "WIRED",
      "zh": "The Dream of Cold Fusion Is Trying to Rise From the Dead"
-    },
-    {
-     "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
-     "link": "https://www.wired.com/story/best-air-quality-monitors/",
-     "pubDate": "Sun, 27 Dec 2026 11:05:00 +0000",
-     "summary": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
-     "source": "WIRED",
-     "zh": "The Best Air Quality Monitor for Outdoors and Indoors in 2026"
     }
    ]
   },
@@ -1913,6 +1905,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "5 iOS 27 upgrades for older iPhones that make updating worth it",
+     "link": "https://www.engadget.com/2353403/ios-27-upgrades-for-older-iphones/",
+     "pubDate": "Sun, 27 Dec 2026 17:02:00 +0000",
+     "summary": "Think iOS 27 has little to offer your older iPhone? These five overlooked upgrades tackle everyday annoyances and might just change your mind.",
+     "source": "Engadget",
+     "zh": "5 iOS 27 upgrades for older iPhones that make updating worth it"
+    },
+    {
+     "title": "2026 Winners and losers: Samsung",
+     "link": "https://www.gsmarena.com/2026_winners_and_losers_samsung-news-75967.php",
+     "pubDate": "Sun, 27 Dec 2026 18:01:02 +0100",
+     "summary": "2026 was a tough year in the smartphone world. Squeezed by the skyrocketing memory prices, brands limited their R&D budgets and focused on refining existing technologies like batteries, displays and cameras, instead of delivering more groundbreaking innovations. Looking at Samsung it had a few hits ",
+     "source": "GSMArena",
+     "zh": "2026 Winners and losers: Samsung"
+    },
     {
      "title": "Can iOS 27.3 accurately guess your age based on your health habits?",
      "link": "https://www.engadget.com/2353380/can-ios-27-3-guess-age-based-on-health-habits/",
@@ -1960,14 +1968,6 @@ window.INDUSTRY_DATA = {
      "summary": "Apple’s New Year sale in Japan starts January 2, but you can already download five free Daruma wallpapers for 2027. You don’t have to be in Japan, buy anything, or even sign in. more…",
      "source": "9to5Mac",
      "zh": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch"
-    },
-    {
-     "title": "How to block your Android from always scanning for Wi-Fi and Bluetooth",
-     "link": "https://www.engadget.com/2353353/how-to-block-wifi-and-bluetooth-scanning-on-android/",
-     "pubDate": "Sun, 27 Dec 2026 15:30:00 +0000",
-     "summary": "Idle Android phones keep checking nearby signals, which can drain battery and weaken privacy. Find out why it happens and which menus on your device control it.",
-     "source": "Engadget",
-     "zh": "How to block your Android from always scanning for Wi-Fi and Bluetooth"
     },
     {
      "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
@@ -2090,14 +2090,6 @@ window.INDUSTRY_DATA = {
      "zh": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease"
     },
     {
-     "title": "2026 Winners and Losers: Google",
-     "link": "https://www.gsmarena.com/2026_winners_and_losers_google-news-75904.php",
-     "pubDate": "Sat, 26 Dec 2026 21:02:02 +0100",
-     "summary": "Damn, 2026 went by fast - is it really December? Yes, alright, we've got some yearly grades to give out, so let's take a look at Google during the last 12 months. We gave the big G an overall positive review last year around this time, though looking at its 2026, some things haven't changed much. In",
-     "source": "GSMArena",
-     "zh": "2026 Winners and Losers: Google"
-    },
-    {
      "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
      "link": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
      "pubDate": "Sat, 26 Dec 2026 18:53:27 +0000",
@@ -2162,60 +2154,20 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+     "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+     "pubDate": "Sun, 27 Dec 2026 17:00:00 GMT",
+     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+     "source": "MarketWatch",
+     "zh": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart"
+    },
+    {
      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
      "pubDate": "Sun, 27 Dec 2026 16:45:00 GMT",
      "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
      "source": "MarketWatch",
      "zh": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?"
-    },
-    {
-     "title": "基辅市长表示，德斯尼扬斯基区一栋18层住宅楼遭无人机袭击后，第10层和第11层发生火灾",
-     "link": "https://finance.eastmoney.com/news/1351,202612283965317051.html",
-     "pubDate": "Mon, 28 Dec 2026 00:42:14 +0800",
-     "summary": "基辅市长表示，德斯尼扬斯基区一栋18层住宅楼遭 无人机 袭击后，第10层和第11层发生火灾。紧急救援人员正在赶往现场。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "基辅市长表示，德斯尼扬斯基区一栋18层住宅楼遭无人机袭击后，第10层和第11层发生火灾"
-    },
-    {
-     "title": "载有爆炸物的无人机袭击了伊拉克埃尔比勒西北部一处属于伊朗库尔德反对派组织的营地",
-     "link": "https://finance.eastmoney.com/news/1351,202612283965316497.html",
-     "pubDate": "Mon, 28 Dec 2026 00:42:13 +0800",
-     "summary": "安全消息人士称，载有爆炸物的 无人机 袭击了伊拉克埃尔比勒西北部一处属于伊朗库尔德反对派组织的营地。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "载有爆炸物的无人机袭击了伊拉克埃尔比勒西北部一处属于伊朗库尔德反对派组织的营地"
-    },
-    {
-     "title": "多国就苏丹东部边境近期局势发表联合声明",
-     "link": "https://finance.eastmoney.com/news/1351,202612283965317325.html",
-     "pubDate": "Mon, 28 Dec 2026 00:42:11 +0800",
-     "summary": "当地时间12月27日，巴基斯坦外交部发布通告称，埃及、科威特、巴基斯坦、卡塔尔、沙特阿拉伯和土耳其对苏丹东部边境近期事态发展，特别是隶属于苏丹快速支援部队的武装人员自埃塞俄比亚境内进入苏丹一事表示深切关切。 六国对军事冲突可能升级及其可能给苏丹和地区安全稳定带来的严重后果表示担忧。六国重申此前发表的声明，表示完全、坚定支持苏丹的主权、统一、独立和领土完整，坚决反对任何破坏苏丹国家机构或损害其安全与稳定的企图。 六国进一步强调，必须尊重各国主权，确保任何国家的领土或边境地区不被用作针对邻国发动军事行动的基地。 六国呼吁避免采取任何可能扩大冲突范围或导致地区局势进一步紧张的举措，同时强调苏丹邻国加",
-     "source": "东方财富股票",
-     "zh": "多国就苏丹东部边境近期局势发表联合声明"
-    },
-    {
-     "title": "苏丹安全与国防委员会举行会议 讨论国内安全局势",
-     "link": "https://finance.eastmoney.com/news/1351,202612283965316270.html",
-     "pubDate": "Mon, 28 Dec 2026 00:41:46 +0800",
-     "summary": "当地时间12月27日，苏丹安全与国防委员会在首都喀土穆举行会议，会议由苏丹主权委员会主席兼武装部队总司令布尔汉主持。会议讨论了苏丹国内安全局势，重点涉及12月25日苏丹快速支援部队从埃塞俄比亚境内对苏丹境内目标发动的袭击。 会议宣布埃塞俄比亚为“侵略国”，并申明苏方已掌握充分证据支持这一认定。 苏丹武装部队25日发表声明称，快速支援部队当天自埃塞俄比亚境内出发，向苏丹东部加达里夫州发动大规模地面袭击，苏丹军方击退对方，令其撤回埃塞境内。 苏丹外交和国际合作部长穆希丁·萨利姆26日表示，埃塞俄比亚利用快速支援部队对苏丹领土发动侵略行动，构成针对苏丹的战争行为。 埃塞俄比亚外交部26日发布声明，否",
-     "source": "东方财富股票",
-     "zh": "苏丹安全与国防委员会举行会议 讨论国内安全局势"
-    },
-    {
-     "title": "以色列首相埃森科特周日在耶路撒冷举行的内阁会议上赞扬安全部队",
-     "link": "https://finance.eastmoney.com/news/1351,202612283965317497.html",
-     "pubDate": "Mon, 28 Dec 2026 00:39:54 +0800",
-     "summary": "以色列首相埃森科特周日在耶路撒冷举行的内阁会议上赞扬安全部队。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "以色列首相埃森科特周日在耶路撒冷举行的内阁会议上赞扬安全部队"
-    },
-    {
-     "title": "高端装备出海有望迎来价值重估 船舶海工、工程机械成长确定性凸显",
-     "link": "https://stock.eastmoney.com/news/11218,202612283965314131.html",
-     "pubDate": "Mon, 28 Dec 2026 00:37:14 +0800",
-     "summary": "2026年，中国 高端装备 制造加速出海，绿色化与智能化两大引擎，正驱动行业从规模扩张迈向利润升级。 中信建投 机械首席分析师在分享2027年投资策略时表示，以船舶海工、轨交、 工程机械 为代表的细分板块，成长的确定性在当前尤为稀缺，普遍呈现“ 高景气、低估值 ”特征，有望迎来价值重估。 当前，全球新造船市场延续高景气，2026年新接订单规模已超过上一轮造船周期峰值。 中国船舶 集团经济研究中心预计，2027年，新船需求将高位回落，细分船型呈现结构性轮动。 华泰证券 指出，船坞排期饱满支撑船价，高价订单的交付有望持续改善船企盈利。 船舶板块：转向“交付与毛利驱动” 2026年，船舶板块在机械行",
-     "source": "东方财富股票",
-     "zh": "高端装备出海有望迎来价值重估 船舶海工、工程机械成长确定性凸显"
     },
     {
      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
@@ -2264,14 +2216,6 @@ window.INDUSTRY_DATA = {
      "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
      "source": "MarketWatch",
      "zh": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?"
-    },
-    {
-     "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
-     "link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
-     "pubDate": "Sun, 27 Dec 2026 14:00:00 GMT",
-     "summary": "The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?",
-     "source": "MarketWatch",
-     "zh": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?"
     },
     {
      "title": "五常市象鲜科技有限公司成立",
@@ -2330,6 +2274,22 @@ window.INDUSTRY_DATA = {
      "zh": "储值账户运营Ⅱ类新规出台 多用途预付卡回归小额便民本源"
     },
     {
+     "title": "银行防火墙没破 多家支付机构却被AI黑客“抄后门”？知名机构紧急通知：必要时关闭银企直联支付结算服务！专家分析",
+     "link": "https://finance.eastmoney.com/news/1345,202612273965269384.html",
+     "pubDate": "Sun, 27 Dec 2026 20:44:55 +0800",
+     "summary": "近日，有媒体报道称，超50家第三方支付机构的银企直联业务端口及相关结算账户遭到AI黑客集中入侵，个别企业账户数百万元资金被盗划，最近的一波攻击发生在12月24日夜间。 12月27日，多家支付机构向《每日经济新闻》记者证实，近日确实受到了攻击。有机构人士表示，“确实有攻击，不只一天了，尤其集中在某一时间段。”另有机构人士称，“12月以来，我们的确受到了攻击，但通过系统防控和安全认证，确保了资金和信息安全。” 据记者了解，银企直联业务的网银接口多通过金蝶等ERP系统对接。日前，金蝶软件（中国）有限公司（以下简称金蝶）在其紧急通知中提及，“近期， 网络安全 风险严峻，接最新金融监管机构及多家 银行 ",
+     "source": "东方财富资讯",
+     "zh": "银行防火墙没破 多家支付机构却被AI黑客“抄后门”？知名机构紧急通知：必要时关闭银企直联支付结算服务！专家分析"
+    },
+    {
+     "title": "AI黑客来袭 银企直联遭攻击！多家机构紧急提示",
+     "link": "https://hk.eastmoney.com/news/11362,202612273965260667.html",
+     "pubDate": "Sun, 27 Dec 2026 20:23:00 +0800",
+     "summary": "AI时代黑客攻击效率升级，相关银企直联通道成为重点目标，近期多家 银行 、软件厂商密集发布安全 风险提示 。 券商中国记者从多方渠道了解到，今年12月中旬以来，针对用友、金蝶等涉及企业管理软件厂商产品的反序列化饱和扫荡持续升级，近期更有自动化探针在密集试探银企常用的报文接口。 12月下旬，已有多家 银行 向对公客户密集提示银企直联通道风险，部分企业选择暂停自动付款。据行业人士描述， 已有企业运维、财务人员紧急前往机房切断银企直联前置机网络 ——这不是演练，而是在出现资金未经审批被划转风险后的应急处置。 攻击手法升级：AI“看懂代码”后直接转走资金 从事 网络安全 的IT运维人士向券商中国记者直",
+     "source": "东方财富资讯",
+     "zh": "AI黑客来袭 银企直联遭攻击！多家机构紧急提示"
+    },
+    {
      "title": "视涯科技：董事长提议以10000万元至20000万元回购公司股份",
      "link": "http://www.eeo.com.cn/2026/1227/1142660.shtml",
      "pubDate": "Sun, 27 Dec 2026 20:13:23 +0800",
@@ -2346,6 +2306,30 @@ window.INDUSTRY_DATA = {
      "zh": "更多央行或加入购金行列，但每家买得更少，也更看重价格"
     },
     {
+     "title": "12月27日晚间沪深上市公司重大事项公告最新快递",
+     "link": "https://finance.eastmoney.com/news/1345,202612273965253897.html",
+     "pubDate": "Sun, 27 Dec 2026 19:30:37 +0800",
+     "summary": "沪深两市多家上市公司12月27日晚间发布公司公告，以下为重要公告汇总。 【品大事】 德明利 ：增资宏祺芯已完成工商变更登记，公司持股7.05% 德明利 披露投资进展公告，公司已与深圳市宏祺芯科技有限责任公司（简称“宏祺芯”）签订增资认购协议、战略合作协议；公司关联方杜铁军、深圳市铭宏芯企业管理合伙企业（有限合伙）已与宏祺芯签订增资认购协议。截至公告披露日，宏祺芯已办理完成本轮融资的相关工商变更登记手续。宏祺芯本轮融资完成后，公司持股比例为7.054674%。本次投资及战略合作将有助于加强双方“主控芯片＋存储晶圆制造”的产业链互补优势，共同推动新型存储器规模化量产及产业化落地。 冀中能源 ：收到",
+     "source": "东方财富资讯",
+     "zh": "12月27日晚间沪深上市公司重大事项公告最新快递"
+    },
+    {
+     "title": "融资资金出逃股曝光（附名单）",
+     "link": "https://stock.eastmoney.com/news/11134,202612273965246341.html",
+     "pubDate": "Sun, 27 Dec 2026 19:25:00 +0800",
+     "summary": "近一周（12月18日至24日），A股融资余额窄幅震荡，由2.2万亿元上方小幅回落至最新的21845.53亿元。融资资金呈现净偿还态势，金额合计 225.15亿元 。 融资净偿还方面， 电子 金额排在首位，为61.08亿元； 通信 随后，净偿还额34.98亿元； 银行 、 机械设备 、 电力 设备、 计算机 和 非银金融 净偿还额均超过10亿元。融资净买入方面， 公用事业 、 医药生物 逾亿元，分别为2.86亿元、1.16亿元。 融资资金大举买入国产GPU龙头 个股方面， 27股融资净买入额超过1亿元 。 摩尔线程-U 、 九安医疗 、 宇信科技 、 双环传动 、 电科网安 、 长鑫科技 排名前",
+     "source": "东方财富资讯",
+     "zh": "融资资金出逃股曝光（附名单）"
+    },
+    {
+     "title": "IPO年终观察室｜问询、过会阶段卡壳 越疆科技等超50家公司还在闯关",
+     "link": "https://stock.eastmoney.com/news/11134,202612273965250939.html",
+     "pubDate": "Sun, 27 Dec 2026 18:55:47 +0800",
+     "summary": "2026年以来，A股新股上市节奏加快，超140只新股鸣锣上市，宇树科技、羲禾科技、 盛合晶微 等公司自IPO获受理到上市历时不足200天。但热闹之外，也有部分企业IPO“掉队”，在问询、过会阶段停滞已久。 经梳理，排队上市企业中，麦田能源、德耐尔、恒润达生、孕婴世界等46宗IPO早在2026年以前便进入问询阶段，至今未等到上会机会；越疆科技、雅图高新、广泰真空等5家公司IPO虽已于今年8月前上会获得通过，却迟迟未提交注册，进度落后于同期过会的其他企业。北京商报记者注意到，上述 51家IPO公司 中，半数公司系2025年6月扎堆申报。 多家公司卡在“问询关” 沪深北交易所的IPO排队公司中，冈智",
+     "source": "东方财富资讯",
+     "zh": "IPO年终观察室｜问询、过会阶段卡壳 越疆科技等超50家公司还在闯关"
+    },
+    {
      "title": "AI答对了也不一定老实，OpenAI开始花钱请外援查“作弊”",
      "link": "https://wallstreetcn.com/articles/3788992",
      "pubDate": "Sun, 27 Dec 2026 16:57:09 +0800",
@@ -2360,6 +2344,54 @@ window.INDUSTRY_DATA = {
      "summary": "2027年全球市场将迎来一系列关键风险事件，货币政策转向、美国财政僵局、欧洲政治变局与贸易政策调整相互交织。尤其是年初数月，多项重要政策节点和政治事件密集到来，可能成为左右全球金融市场走势的关键变量。 英国宏观研究机构TS Lombard策略师Christopher Granville与Grace Fan在最新报告中梳理了2027年可能冲击市场的关键日期，并特别警告， 3月中旬至4月底的六周将是全年最需要警惕的风险窗口 。据报告， 这段时间内，市场将接连迎来两次美联储议息会议、美国政府资金耗尽、法国总统选举首轮与决选，以及针对法国总统选举领跑者的司法裁决。 多项重大事件密集叠加，可能显著放大市",
      "source": "华尔街见闻",
      "zh": "2027年全球市场最密集的考验，就在3月中旬至4月底"
+    },
+    {
+     "title": "Michael Burry flags Netflix growth concerns; favors Broadcom amid Nvidia woes",
+     "link": "https://seekingalpha.com/news/4686750-michael-burry-flags-netflixs-slowing-growth-favors-broadcom-amid-nvidia-woes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 27 Dec 2026 02:43:56 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Michael Burry flags Netflix growth concerns; favors Broadcom amid Nvidia woes"
+    },
+    {
+     "title": "PIMCO年末重磅报告：万亿美元AI融资盛宴背后，谁在赚钱、谁在买单？",
+     "link": "https://wallstreetcn.com/articles/3788990",
+     "pubDate": "Sun, 27 Dec 2026 15:09:08 +0800",
+     "summary": "万亿美元AI融资盛宴仍在升温，但这场资本狂潮的收益与成本，正在产业链不同环节之间加速分化。 芯片供应商受益于旺盛的AI基础设施需求，现金流持续改善；超大规模云厂商则承担着巨额资本开支，自由现金流承压，融资需求与成本同步上升。 12月21日，PIMCO投资组合经理Lotfi Karoui发布2026年末信用市场展望报告，以11张图表复盘全年市场变化并前瞻2027年。报告指出 ，AI融资规模激增不仅正在重塑企业现金流和融资格局，也已成为影响宏观经济与信用市场的重要变量。随着全球资本成本上升、借款人资质分化，信用市场正从普遍受益于流动性和经济增长，转向更加考验资产质量、融资能力与现金流表现的阶段。 ",
+     "source": "华尔街见闻",
+     "zh": "PIMCO年末重磅报告：万亿美元AI融资盛宴背后，谁在赚钱、谁在买单？"
+    },
+    {
+     "title": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？",
+     "link": "https://wallstreetcn.com/articles/3788988",
+     "pubDate": "Sun, 27 Dec 2026 14:09:17 +0800",
+     "summary": "AI基础设施投资热潮仍在持续，但巨额资本开支正给科技巨头带来越来越沉重的现金流压力。随着数据中心、芯片和算力基础设施投入不断增加，科技巨头的经营现金流已难以覆盖投资支出，融资需求也随之攀升。 摩根大通最新发布的报告显示， Alphabet、亚马逊、Meta、SpaceX、微软和甲骨文六家公司2026年至2028年合计自由现金流缺口约9300亿美元，其中2027年缺口最大，达到4750亿美元。该行预计，六家公司要到2029年才能实现合计自由现金流转正，届时盈余约1310亿美元，但这一结果高度依赖SpaceX的贡献。 从资本开支来看，六家公司2026年合计资本开支预计接近翻倍，达到9140亿美元；",
+     "source": "华尔街见闻",
+     "zh": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？"
+    },
+    {
+     "title": "China&apos;s lookalike cars are forcing Western automakers into a fight on two fronts",
+     "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+     "pubDate": "Sun, 27 Dec 2026 06:00:01 GMT",
+     "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+     "source": "CNBC",
+     "zh": "China&apos;s lookalike cars are forcing Western automakers into a fight on two fronts"
+    },
+    {
+     "title": "全球房地产都在崩盘",
+     "link": "https://wallstreetcn.com/articles/3788987",
+     "pubDate": "Sun, 27 Dec 2026 13:04:23 +0800",
+     "summary": "全球楼市正经历有相关记录以来持续时间最长的实际价格下行。借贷成本上升、通胀反弹持续侵蚀购房负担能力，全球房地产市场的复苏势头再度受挫。 据英国《金融时报》12月26日报道，国际清算银行（BIS）最新数据显示， 今年第二季度，经通胀调整的全球住宅价格同比下跌1.5%，为2023年以来最大跌幅。至此，全球实际房价已连续16个季度同比下滑，创下BIS自2008年有相关记录以来最长连跌周期。 美国、加拿大、英国和澳大利亚等多个主要市场均面临房价下行压力。第三季度，这些国家的实际房价进一步同比下跌，显示全球楼市疲软仍在延续。 对投资者而言，房地产等多类资产正面临资金成本上升带来的估值压力。 Panmur",
+     "source": "华尔街见闻",
+     "zh": "全球房地产都在崩盘"
+    },
+    {
+     "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+     "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+     "pubDate": "Sun, 27 Dec 2026 05:00:20 GMT",
+     "summary": "Stocks seen as protection against downturns have soared as AI rally has unwound",
+     "source": "Financial Times",
+     "zh": "Wall Street’s value stocks beat growth by widest margin in decades"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/28 09:34:04",
+ "generated_at": "2026/12/28 09:52:04",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Ed The Caribbean Grifter",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/ed-goes-grifting-in-the-caribbean-2026-12/",
+     "pubDate": "Mon, 28 Dec 2026 01:01:39 +0000",
+     "summary": "I am still in the Caribbean after spending Christmas at the Sandy Lane hotel in Barbados courtesy of one of HMG‘s AI software contractors – these guys have loads of […] The post Ed The Caribbean Grifter appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Ed The Caribbean Grifter"
+    },
+    {
      "title": "India roundup: India's electronics ambitions face demand, investment and policy constraints",
      "link": "https://www.digitimes.com/news/a20261227VL200/electronics-investment-demand-localization-manufacturing.html",
      "pubDate": "Mon, 28 Dec 2026 00:57:55 GMT",
@@ -416,14 +424,6 @@ window.INDUSTRY_DATA = {
      "summary": "Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS […] The post The role of MRSS in 6G appeared first on Electronics Weekly .",
      "source": "Electronics Weekly",
      "zh": "The role of MRSS in 6G"
-    },
-    {
-     "title": "Qubits running on photons",
-     "link": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 06:09:18 +0000",
-     "summary": "In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. […] The post Qubits running on photons appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Qubits running on photons"
     },
     {
      "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
@@ -610,6 +610,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Xpeng announces new external supply partnership for chip unit following spin-off report",
+     "link": "https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit/?ref=rss",
+     "pubDate": "Mon, 28 Dec 2026 01:40:14 +0000",
+     "summary": "Xpeng's chip unit Xenith will work with 2 partners to develop domain controllers and launch L4 heavy-duty physical AI solutions based on the Turing chip. Read the full article on CnEVPost .",
+     "source": "CnEVPost",
+     "zh": "Xpeng announces new external supply partnership for chip unit following spin-off report"
+    },
+    {
      "title": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
      "link": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/",
      "pubDate": "Sun, 27 Dec 2026 21:53:35 +0000",
@@ -712,14 +720,6 @@ window.INDUSTRY_DATA = {
      "summary": "After thousands of miles driving EVs around Europe, my range anxiety faded away. Modern cars and chargers are just that good.",
      "source": "InsideEVs",
      "zh": "2026 Was The Year I Stopped Worrying About EV Range"
-    },
-    {
-     "title": "BYD opens 3,000th highway flash-charging station in China, plans 3,000 more in 2027",
-     "link": "https://cnevpost.com/2026/12/26/byd-opens-3000th-highway-flash-charging-station-china/?ref=rss",
-     "pubDate": "Sat, 26 Dec 2026 10:51:10 +0000",
-     "summary": "As of December 25, BYD had 31,894 flash-charging connectors across 356 cities in China. Read the full article on CnEVPost .",
-     "source": "CnEVPost",
-     "zh": "BYD opens 3,000th highway flash-charging station in China, plans 3,000 more in 2027"
     },
     {
      "title": "The Rivian R2PD Is The First R2 Police Car",
@@ -1658,10 +1658,74 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "韩国短剧平台新规后，付费点播的本地化定价该怎么重算？",
+     "link": "https://www.baijing.cn/question/639716",
+     "pubDate": "Mon, 28 Dec 2026 01:46:16 +0000",
+     "summary": "我们做韩国市场女频短剧，团队12人，起量中，月投约3万美元。最近收到平台通知，要求付费点播的定价和退款说明在韩文页面上单独标注，并调整了虚拟币充值档位展示规则。改版后韩文站付费转化率从4.1%掉到2.8%，单集解锁ARPU降了约18%。已重做韩文定价页、把退款条款前置、充值档位从5档压到3档，仍没回到原来水平。是继续调档位结构，还是把付费模式从单集解锁改成会员包月更稳？判断标准该看哪几个指标？",
+     "source": "白鲸出海",
+     "zh": "韩国短剧平台新规后，付费点播的本地化定价该怎么重算？"
+    },
+    {
+     "title": "40多天连跑四城，南昌高层密集出击",
+     "link": "https://www.huxiu.com/article/4917519.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 09:40:42 +0800",
+     "summary": "本文来自微信公众号： 雨前产经观察 ，作者：彭勇 四季度，南昌发起了一轮少见的招商攻势。 12月20日至21日，江西省委常委、南昌市委书记盛秋平率队赴京，两天走访六家企业，并召集头部投资机构座谈。 从11月上旬至此次北京之行，40多天里，盛秋平连跑苏州、广州、珠海、北京四城，密集对接10家外地重点企业总部。 就在北京之行前六天，江西召开全省扩大开放推动经济高质量发展暨推进内陆开放型经济试验区建设工作大会。省委书记尹弘明确提出，破除传统招商路径依赖。 此时的南昌，正面临万亿目标与经济增速下滑的双重压力。今年前三季度，南昌GDP增速已滑落至3.0%。 密集出击的南昌，正在改变怎样的招商打法？ 南昌",
+     "source": "虎嗅",
+     "zh": "40多天连跑四城，南昌高层密集出击"
+    },
+    {
+     "title": "日均1200万亿词元之后，AI产业需要一把新尺子",
+     "link": "https://www.huxiu.com/article/4917516.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 09:40:38 +0800",
+     "summary": "本文来自微信公众号： 交叉验证 ，作者：参验 国家数据局最新披露，截至2026年11月底，我国日均词元（Token）调用量已超过1200万亿。这一数字在2024年初还是1000亿，2026年6月达到500万亿，随后不到半年又增长一倍多。 如此陡峭的增长曲线，至少说明一件事：大模型已经不再只是发布会上的技术展示，而是在被个人、企业和各类信息系统高频调用。但接下来的问题是，词元调用量究竟衡量了什么？它能否代表人工智能产业的规模，甚至直接证明生产率正在同步提升？ 答案需要有所保留。词元是一个重要的使用强度指标，却不是天然统一的价值尺度。把1200万亿词元直接理解为1200万亿份“智能产出”，就像用键",
+     "source": "虎嗅",
+     "zh": "日均1200万亿词元之后，AI产业需要一把新尺子"
+    },
+    {
+     "title": "宜家日本约 288 万会员遭信息可能泄露：第三方服务商遭非法访问",
+     "link": "https://www.ithome.com/1/048/304.htm",
+     "pubDate": "Mon, 28 Dec 2026 01:31:53 GMT",
+     "summary": "IT之家 12 月 28 日消息，宜家日本于 12 月 25 日表示，由于负责管理商品评价的第三方服务商遭到非法访问， 日本国内约 288 万名消费者的个人信息可能泄露 。 ▲ 图源：宜家 IT之家注意到，此次事件涉及宜家“IKEA Family”的部分会员，2024 年 8 月 31 日被宜家使用电邮邀请评价商品的消费者受到波及，具体泄露信息可能包括昵称、电邮地址、以及受邀评价商品的订单信息，不涉及住址、电话号码、出生日期、登录密码、信用卡信息。 宜家日本正与该第三方服务商合作，力求掌握事件全貌，并调查此次事件的具体影响范围，消费者应警惕冒充宜家发布的可疑电邮或短信。",
+     "source": "IT之家",
+     "zh": "宜家日本约 288 万会员遭信息可能泄露：第三方服务商遭非法访问"
+    },
+    {
+     "title": "仍在铺路：开发者放出微软 Surface Duo 2 刷苹果 iOS 27 脚本",
+     "link": "https://www.ithome.com/1/048/303.htm",
+     "pubDate": "Mon, 28 Dec 2026 01:28:09 GMT",
+     "summary": "IT之家 12 月 28 日消息，博主 @none25smu 现已放出了微软 Surface Duo 2 刷苹果 iOS 27.1 完整脚本。该项目已针对 Surface Duo 双屏进行适配，目前能够在两块屏幕上正常显示内容、响应触控操作。 在硬件适配方面，该项目已经实现基础图形渲染，通过 Turnip 驱动调用 Surface Duo 2 搭载的高通骁龙 888 Plus 芯片中的 Adreno 660 GPU，并借助 Metal 提供图形支持。不过目前部分图形特效仍存在渲染错误情况，整体运行速度也比较缓慢。 none25smu 表示，目前电池、Wi-Fi 和蓝牙相关驱动已经能够启动，但尚",
+     "source": "IT之家",
+     "zh": "仍在铺路：开发者放出微软 Surface Duo 2 刷苹果 iOS 27 脚本"
+    },
+    {
+     "title": "大疆竞业纠纷仲裁结果出炉，裁决三名前员工支付违约金",
+     "link": "https://www.ithome.com/1/048/302.htm",
+     "pubDate": "Mon, 28 Dec 2026 01:27:14 GMT",
+     "summary": "IT之家 12 月 28 日消息，据新浪科技今日报道，深圳市劳动人事争议仲裁委员会近日就大疆与三名前员工的竞业限制纠纷作出裁决。 裁决文书显示，三名涉案前员工均为年薪高于普通员工，深度掌握核心技术机密与关键工程资源的高职级管理骨干。 三人在领取竞业限制补偿金期间，入职与大疆存在实质竞争关系的企业，违反竞业限制约定 。仲裁委裁决三人返还已领取的竞业限制补偿金，并支付相应违约金。 图源：Pexels 此前有消息称，大疆在相关纠纷中提交的视频涉及私人空间和个人隐私。仲裁过程中，涉案前员工也对视频取证提出异议。根据裁决书， 申请人提交的视频资料拍摄于办公大楼公共空间或附近区域 ，拍摄对象为相关人员在公",
+     "source": "IT之家",
+     "zh": "大疆竞业纠纷仲裁结果出炉，裁决三名前员工支付违约金"
+    },
+    {
+     "title": "雷神 H50 格斗手台发售：行业首款 8K 磁轴街机控制器，到手价 499 元",
+     "link": "https://www.ithome.com/1/048/301.htm",
+     "pubDate": "Mon, 28 Dec 2026 01:25:18 GMT",
+     "summary": "IT之家 12 月 28 日消息，雷神 (THUNDEROBOT) 的 业界首款 8K 磁轴街机控制器 H50 即将于今日 10:00 发售。这款格斗手台支持单模有线连接，优惠到手价 499 元。 京东 雷神 H50 街机控制器 499 元 直达链接 H50 采用无摇杆设计 ，设有 12+5 个按键；以哑光灰色面板搭配透明绿色键帽，辅以利爪暗纹装饰；顶部集成自定义屏幕，侧面集成合金旋钮。 该控制器 PCB 支持轴体热插拔 ；原装搭载高特矮磁轴，总行程 2.5±0.3mm，触发行程 0.1~2.5mm 可调，1.4mm 行程对应 45±10gf 压力，使用寿命约 1 亿次。 其支持 8kHz 轮",
+     "source": "IT之家",
+     "zh": "雷神 H50 格斗手台发售：行业首款 8K 磁轴街机控制器，到手价 499 元"
+    },
+    {
+     "title": "华硕 ROG 修改 CES 2027 预热新闻稿，放弃“新一代的显卡与电源”表述",
+     "link": "https://www.ithome.com/1/048/299.htm",
+     "pubDate": "Mon, 28 Dec 2026 01:18:59 GMT",
+     "summary": "IT之家 12 月 28 日消息，参考台媒 UNIKO's Hardware 的发现和 Wayback Machine 的记录，华硕 (ASUS) 已于协调世界时 12 月 15 日 08:00:02 到 12 月 16 日 02:31:50 期间修改了玩家国度 (ROG) 的 CES 2027 预热新闻稿， 调整了部分表述 。 原始： This year's lineup will feature next-generation graphics cards and power solutions…… 今（此处指 2027）年的展品阵容将包括新一代的显卡和电源解决方案…… 当前： This ",
+     "source": "IT之家",
+     "zh": "华硕 ROG 修改 CES 2027 预热新闻稿，放弃“新一代的显卡与电源”表述"
+    },
+    {
      "title": "在小县城，该怎么开一人公司？",
      "link": "https://www.huxiu.com/article/4917449.html?f=rss",
      "pubDate": "Mon, 28 Dec 2026 09:18:01 +0800",
-     "summary": "本文来自微信公众号： 满分激光枪 ，作者：轩车干 前两天在上海跟朋友们过完平安夜、圣诞节，今天提前回河北陪家里人过元旦。 昨天我写在上海创业的故事，有人留言：“如果你不在上海呢？如果你没有名校身份呢？如果你没有聪明头脑呢？” 笑死，强者被质疑时，质疑声听起啦都像歌颂。 总之，我在飞机上就开始想这个问题：“如果我今天在山河四省某个小城市、只有高中学历、没有任何本钱和社会人脉、家庭助力，没有任何商业知识和经验，没有任何审美和艺术品位，我会通过什么方式再过上不错的生活？” 或者情况更普遍些，在小县城该这么开一人公司？“瞎猫理论”在小县城该怎么被普通的年轻人践行？ 咱不谈“好好读书，天天向上”的鸡汤 ",
+     "summary": "本文来自微信公众号： 满分激光枪 ，作者：轩车干，题图来自：AI生成 前两天在上海跟朋友们过完平安夜、圣诞节，今天提前回河北陪家里人过元旦。 昨天我写在上海创业的故事，有人留言：&ldquo;如果你不在上海呢？如果你没有名校身份呢？如果你没有聪明头脑呢？&rdquo; 笑死，强者被质疑时，质疑声听起啦都像歌颂。 总之，我在飞机上就开始想这个问题：&ldquo;如果我今天在山河四省某个小城市、只有高中学历、没有任何本钱和社会人脉、家庭助力，没有任何商业知识和经验，没有任何审美和艺术品位，我会通过什么方式再过上不错的生活？&rdquo; 或者情况更普遍些，在小县城该这么开一人公司？&ldquo;瞎",
      "source": "虎嗅",
      "zh": "在小县城，该怎么开一人公司？"
     },
@@ -1706,60 +1770,12 @@ window.INDUSTRY_DATA = {
      "zh": "快看漫画想让AI故事连载下去"
     },
     {
-     "title": "vivo“耐用科技旗舰”新机官宣定名 Y700 Pro Max：自带手电筒，1 月 5 日见",
-     "link": "https://www.ithome.com/1/048/297.htm",
-     "pubDate": "Mon, 28 Dec 2026 01:09:21 GMT",
-     "summary": "IT之家 12 月 28 日消息，vivo 今日官宣，“耐用科技旗舰”新机将定名 vivo Y700 Pro Max ，1 月 5 日见。 vivo Y700 Pro Max 采用天圆地方经典设计，搭载“ 超耐摔微晶玻璃 ”和“ 超可靠航空铝金属中框 ”，拥有 5 大耐用科技。 博主 @数码闲聊站 曾在 12 月 23 日发布一条爆料信息，一款 万级大电池 新机主打抗摔耐用，屏幕不仅上了微晶玻璃，甚至给了同档唯一金属中框，暂定 1 月发布，“可以预订同档最强外围配置”。 从官方预热信息来看，vivo Y700 Pro Max 主打防尘防水、续航、抗摔、通信等，背部除了环状闪光灯，还有一个用于手",
+     "title": "首个年销量破 100 万新势力：零跑汽车官宣提前达成百万年销目标，单价 10 万以上产品占比超 7 成",
+     "link": "https://www.ithome.com/1/048/298.htm",
+     "pubDate": "Mon, 28 Dec 2026 01:11:54 GMT",
+     "summary": "IT之家 12 月 28 日消息，零跑汽车今日发布长文，宣布今年总交付量达到 100 万辆。数据显示，其中单价 10 万以上产品占比超 7 成。 这是零跑年销量首次突破 100 万辆 ，零跑也是目前首个年销量超过 100 万辆的新势力车企。 据IT之家此前报道，本月初，零跑汽车公布 11 月全球交付成绩：达 111823 台，同比增长 59%，实现连续 5 个月月销超 10 万台；稳居新势力领先位置，并位居中国新能源品牌前三、全球新能源品牌前四。 另外，11 月 19 日，零跑迎来第 200 万台整车下线（暨第 5 万台零跑 D19 下线），成为首家达成 200 万台下线的中国新势力品牌。11",
      "source": "IT之家",
-     "zh": "vivo“耐用科技旗舰”新机官宣定名 Y700 Pro Max：自带手电筒，1 月 5 日见"
-    },
-    {
-     "title": "半年六家车企换将，东风求解“新旧动能”失效焦虑",
-     "link": "https://www.huxiu.com/article/4917511.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 09:08:49 +0800",
-     "summary": "本文来自微信公众号： BusinessCars ，作者：袁英杰 密集的人事调动，东风想要走出乘用车焦虑。 2026年下半年，东风汽车乘用车板块迎来了一轮密集的人事调整。短短半年时间，从自主品牌到合资企业，从营销负责人到总经理、董事长，东风旗下六家核心乘用车企业相继出现管理层变动。 7月，在猛士M817改款上市期间，曾在东风日产、启辰体系深耕十余年的张茂华接管猛士销售业务，此前从华为引入、负责品牌营销及渠道建设的赵安则淡出公开管理团队。 8月11日，成立仅一年多的奕派科技再次调整营销体系。邓留超接任销售公司总经理，统管风神、奕派两大营销事业部，张俊不再兼任销售公司职务，耿树鑫主持奕派营销事业部工",
-     "source": "虎嗅",
-     "zh": "半年六家车企换将，东风求解“新旧动能”失效焦虑"
-    },
-    {
-     "title": "三次换防，本田“敲碎篱笆墙”想要新船票",
-     "link": "https://www.huxiu.com/article/4917509.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 09:08:36 +0800",
-     "summary": "本文来自微信公众号： BusinessCars ，作者：Roomy 产品框架搭好了，掌舵者到位了，就看体系极致能不能理顺了。 本田终于下定决心，一锤子敲碎自己的篱笆墙。 三次紧密的人事换防，侧写着本田的不破不立。曾经“花是樱花，人是武士”充满矛盾的日系车企，再次在痛彻骨髓的时代之变下，被逼迫着做出调整。 上一次，这样的变革故事，发生在2014年。 对于日系车企来说，2014年是深水区里自我重塑的一年。这一年，‌在华销量普遍未达目标，但集体转向年轻化设计、加速混动与本土化，并重构了整零关系‌。 这些为2015年日系车企在中国市场的反弹，埋下了“量变到质变”的积累。类似的故事，还能否重演？ 伏笔也",
-     "source": "虎嗅",
-     "zh": "三次换防，本田“敲碎篱笆墙”想要新船票"
-    },
-    {
-     "title": "IT 打工人破防：日本 2026 年度词汇揭晓，意为“被 AI 淘汰抢饭碗”的「ギュられる」登顶",
-     "link": "https://www.ithome.com/1/048/296.htm",
-     "pubDate": "Mon, 28 Dec 2026 01:05:51 GMT",
-     "summary": "IT之家 12 月 28 日消息，日本最大词典出版商三省堂近日公布 2026 年日本年度词汇榜单，网络流行语「ギュられる」（Gyurareru）从 10 个候选词中脱颖而出，成为年度词汇。 该词主要用于形容一个人因 AI 而被取代、淘汰，甚至失去工作 。 「ギュられる」能够成为年度词汇，与其在日本互联网社区中的使用频率不断上升有关。从词源来看，「ギュられる」由两个现有词汇组合而成。日媒 Nippon.com 解释称，该词源自「シンギュラリティ」（Singularity，技术奇点）的缩略形式「シンギュラリティ」，结合日语被动语态词尾「られる」构成。作为网络流行语，它主要表示因人工智能不断进步而在",
-     "source": "IT之家",
-     "zh": "IT 打工人破防：日本 2026 年度词汇揭晓，意为“被 AI 淘汰抢饭碗”的「ギュられる」登顶"
-    },
-    {
-     "title": "美国急诊医师学会致信 R 星，要求删除《GTA6》涉及医院的暴力任务",
-     "link": "https://www.ithome.com/1/048/295.htm",
-     "pubDate": "Mon, 28 Dec 2026 01:04:39 GMT",
-     "summary": "IT之家 12 月 28 日消息，据 IGN 今天报道，美国急诊医师学会近日致信 Rockstar Games，要求删除《GTA6》游戏中涉及医护人员的暴力任务，并将游戏中的医院改为安全区。 IT之家了解到，美国急诊医师学会（ACEP）拥有 3.8 万名会员，该组织向 R 星提出三项具体要求，包括删除“鼓励在医院内实施暴力或针对医护人员实施暴力”的任务和场景、 将医院改为禁止暴力行为的安全区 ，以及公开承认针对医护人员的职场暴力已经泛滥。 该组织还在信中提到，急诊科医生、护士及其他医疗专业人员每天在履行职责时，都面临着人身攻击和安全威胁。以娱乐为目的将医院暴力行为正常化、淡化其严重性是无法接受",
-     "source": "IT之家",
-     "zh": "美国急诊医师学会致信 R 星，要求删除《GTA6》涉及医院的暴力任务"
-    },
-    {
-     "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-     "link": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-     "pubDate": "Mon, 28 Dec 2026 01:04:18 +0000",
-     "summary": "Article URL: https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934 Comments URL: https://news.ycombinator.com/item?id=51080089 Points: 48 # Comments: 31",
-     "source": "Hacker News",
-     "zh": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'"
-    },
-    {
-     "title": "福布斯预测苹果将于 2027 年 3 月 1 日发布 iPhone 18/18e 手机，3 月 12 日开启首销",
-     "link": "https://www.ithome.com/1/048/294.htm",
-     "pubDate": "Mon, 28 Dec 2026 00:57:59 GMT",
-     "summary": "IT之家 12 月 28 日消息，福布斯发文，认为苹果预计于 2027 年 3 月 1 日（星期一）正式发布 iPhone 18、iPhone 18e 两款机型， 其中 iPhone 18/18e 将于 2027 年 3 月 12 日（星期五）开启首销 。 福布斯表示，今年 12 月初市场上开始流传“iPhone 18 可能无法按计划于 2027 年 3 月上市”的消息，有爆料称，该机原定于 2026 年 10 月或 11 月启动生产，但这一时间节点并未如期实现，因此大规模量产可能推迟至 2027 年 1 月第一周。 考虑到量产时间推迟，外界一度担心 iPhone 18 的上市计划也会受到影响",
-     "source": "IT之家",
-     "zh": "福布斯预测苹果将于 2027 年 3 月 1 日发布 iPhone 18/18e 手机，3 月 12 日开启首销"
+     "zh": "首个年销量破 100 万新势力：零跑汽车官宣提前达成百万年销目标，单价 10 万以上产品占比超 7 成"
     },
     {
      "title": "越南COD退货率压到多少才算可控？",
@@ -1773,31 +1789,23 @@ window.INDUSTRY_DATA = {
      "title": "M4 Max on Linux: up to 2.8× the battery life",
      "link": "https://axxzywastaken.github.io/aurora-feed/",
      "pubDate": "Mon, 28 Dec 2026 00:56:44 +0000",
-     "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 22 # Comments: 3",
+     "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 54 # Comments: 20",
      "source": "Hacker News",
      "zh": "M4 Max on Linux: up to 2.8× the battery life"
     },
     {
-     "title": "小鹏极睿智芯与斯年智驾、均联智行达成合作，将基于图灵 AI 芯片推出 L4 级重载物理 AI 解决方案",
-     "link": "https://www.ithome.com/1/048/293.htm",
-     "pubDate": "Mon, 28 Dec 2026 00:52:49 GMT",
-     "summary": "IT之家 12 月 28 日消息，小鹏汽车官方今日宣布，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行正式签署三方战略合作框架协议，将基于小鹏图灵 AI 芯片， 联合开发高算力域控制器并推出 L4 级重载物理 AI 解决方案 。 据IT之家此前援引 36 氪报道，多位行业人士称，小鹏汽车正将其自研的图灵芯片拆分，并计划引入外部融资，但小鹏现尚未大范围接触投资人。 目前图灵芯片业务已有公司实体，公司名为极睿智芯 。 小鹏汽车官方介绍称， 极睿智芯是小鹏集团旗下芯片业务对外商业化的主体 ，专注于大模型端侧推理，致力于成为全球领先的 AI 推理芯片及解决方案供应商。 小鹏汽车总裁顾宏地在接受 ",
-     "source": "IT之家",
-     "zh": "小鹏极睿智芯与斯年智驾、均联智行达成合作，将基于图灵 AI 芯片推出 L4 级重载物理 AI 解决方案"
-    },
-    {
-     "title": "贾跃亭：法拉第未来 CES 2027 将首秀“杀手级”机器狗新品，FF Robotics 机器人新工厂启动试生产",
-     "link": "https://www.ithome.com/1/048/292.htm",
-     "pubDate": "Mon, 28 Dec 2026 00:47:48 GMT",
-     "summary": "IT之家 12 月 28 日消息，贾跃亭今天（12 月 28 日）发布了 FFR 周报第 87 期，预告将于美西时间 2027 年 1 月 4 日下午 2 点举办 FF Robotics CES 2027“四核全智”机器人生态发布会，围绕 2027 年上半年三大核心战略带来三大重磅发布。 贾跃亭表示，打头阵的是 Built in USA 机器人世界 3.0 及首款 BIU 版“杀手级”新品首秀， 其声称“这款酝酿已久的新品将以‘两倍担当、一半价格’的超高性价比，成为中大型四足机器人的颠覆者” ，1 月 4 日正式揭晓。 第二项是机器人教育第一大脑的新技术新产品：继 FF OmniMind 夺得",
-     "source": "IT之家",
-     "zh": "贾跃亭：法拉第未来 CES 2027 将首秀“杀手级”机器狗新品，FF Robotics 机器人新工厂启动试生产"
+     "title": "I want my MTV Rewind",
+     "link": "https://wantmymtv.org/",
+     "pubDate": "Mon, 28 Dec 2026 00:54:50 +0000",
+     "summary": "Article URL: https://wantmymtv.org/ Comments URL: https://news.ycombinator.com/item?id=51080029 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "I want my MTV Rewind"
     },
     {
      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
      "link": "https://status.ansible.community",
      "pubDate": "Mon, 28 Dec 2026 00:46:43 +0000",
-     "summary": "Article URL: https://status.ansible.community Comments URL: https://news.ycombinator.com/item?id=51079983 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://status.ansible.community Comments URL: https://news.ycombinator.com/item?id=51079983 Points: 22 # Comments: 2",
      "source": "Hacker News",
      "zh": "Ansible Galaxy down over 24 hours, no ETA for recovery"
     },
@@ -1810,36 +1818,20 @@ window.INDUSTRY_DATA = {
      "zh": "A profile of New Mexico AG Raúl Torrez, who won nearly $26B in judgments against Meta this year and led a bipartisan group of AGs suing top AI developers (Jim Carlton/Wall Street Journal)"
     },
     {
-     "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-     "link": "https://int08h.com/post/p-256-obituary/",
-     "pubDate": "Mon, 28 Dec 2026 00:43:51 +0000",
-     "summary": "Article URL: https://int08h.com/post/p-256-obituary/ Comments URL: https://news.ycombinator.com/item?id=51079966 Points: 5 # Comments: 2",
+     "title": "Yes, P-256 is probably cooked",
+     "link": "https://int08h.com/post/how-cooked-are-your-keys/",
+     "pubDate": "Mon, 28 Dec 2026 00:44:18 +0000",
+     "summary": "Article URL: https://int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=51079971 Points: 6 # Comments: 2",
      "source": "Hacker News",
-     "zh": "P-256, Workhorse Elliptic Curve, Dies at 29"
+     "zh": "Yes, P-256 is probably cooked"
     },
     {
      "title": "Open Source Is Broken",
      "link": "https://kerrick.blog/articles/2026/open-source-is-broken/",
      "pubDate": "Mon, 28 Dec 2026 00:25:12 +0000",
-     "summary": "Article URL: https://kerrick.blog/articles/2026/open-source-is-broken/ Comments URL: https://news.ycombinator.com/item?id=51079836 Points: 10 # Comments: 0",
+     "summary": "Article URL: https://kerrick.blog/articles/2026/open-source-is-broken/ Comments URL: https://news.ycombinator.com/item?id=51079836 Points: 17 # Comments: 4",
      "source": "Hacker News",
      "zh": "Open Source Is Broken"
-    },
-    {
-     "title": "Edge AI Daily 早报（12月28日）",
-     "link": "https://www.tmtpost.com/8254722.html",
-     "pubDate": "Mon, 28 Dec 2026 07:48:44 +0800",
-     "summary": "纽约收紧大型数据中心能源、许可与社区投资规则，超大规模项目环境许可暂停期延长，算力扩张面临电力与审批变量。OpenAI称证明数域阿贝尔簇强BSD公式并给出Lean形式化，待同行审查。马斯克称Grok 4.8转1.8万亿参数循环模型，3.6万亿模型启动训练。谷歌Antigravity以远程代理部署应用，个人免费额度最多10个线上应用。微软OneDrive/SharePoint团队引入人机智能体协作开发，安全、可靠性与责任边界待解。",
-     "source": "钛媒体",
-     "zh": "Edge AI Daily 早报（12月28日）"
-    },
-    {
-     "title": "【钛晨报】北京印发“十五五”金融业发展规划，部署8方面30项任务；Anthropic限制外部预训练研究，蚂蚁、原点星辉等中国公司接连反制；高盛：今年存储芯片价格已暴涨300%，预计2028年转跌",
-     "link": "https://www.tmtpost.com/8254620.html",
-     "pubDate": "Mon, 28 Dec 2026 07:20:00 +0800",
-     "summary": "银企直连端口遭入侵，有企业出现百万元级损失；娃哈哈巢湖工厂关停，部分员工的补偿款已经到账；比亚迪追加投资地平线1亿美元，战略合作全面覆盖芯片、智驾等核心领域；SK海力士宣布完成HBM4E的研发并提前启动量产；业内辟谣“经营贷倒查十年”；今年前10个月全国上线微短剧近55万部，同比增幅约1600%；英国卫报警示2027全球经济五大风险",
-     "source": "钛媒体",
-     "zh": "【钛晨报】北京印发“十五五”金融业发展规划，部署8方面30项任务；Anthropic限制外部预训练研究，蚂蚁、原点星辉等中国公司接连反制；高盛：今年存储芯片价格已暴涨300%，预计2028年转跌"
     },
     {
      "title": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg)",
@@ -1896,6 +1888,14 @@ window.INDUSTRY_DATA = {
      "summary": "Lawrence Abrams / BleepingComputer : Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper &nbsp; &mdash;&nbsp; Florida healthcare system Orlando Health has confirmed that it's recent disruptions ",
      "source": "Techmeme",
      "zh": "Florida&apos;s Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper (Lawrence Abrams/BleepingComputer)"
+    },
+    {
+     "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+     "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+     "pubDate": "Sun, 27 Dec 2026 17:18:49 +0000",
+     "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+     "source": "TechCrunch",
+     "zh": "Vodafone says cyberattack affected ‘limited information about some customers’"
     }
    ]
   },
@@ -1905,6 +1905,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
+     "link": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
+     "pubDate": "Mon, 28 Dec 2026 01:30:00 +0000",
+     "summary": "Despite having the hardware capabilities, the S24 isn't getting several of the new features.",
+     "source": "Engadget",
+     "zh": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra"
+    },
     {
      "title": "My top 5 phones of 2026 - Kaloyan",
      "link": "https://www.gsmarena.com/my_top_5_phones_of_2026__kaloyan-news-75996.php",
@@ -1960,14 +1968,6 @@ window.INDUSTRY_DATA = {
      "summary": "国补带动销售超 2.4 万亿，将优化实施机制 黄仁勋称英伟达将成为前沿模型公司 北京移动默认关闭境外来电与短信接收功能 黑客借 AI 攻击银企直联账户，有企业被盗数百万元 央行发布多用途预付卡新规，首次将虚拟卡纳入监管 亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
      "source": "少数派",
      "zh": "派早报：国补带动销售超 2.4 万亿，将优化实施机制"
-    },
-    {
-     "title": "What is a SATA drive and how long do they typically last?",
-     "link": "https://www.engadget.com/2353073/sata-hard-drive-what-is-why-outdated/",
-     "pubDate": "Sun, 27 Dec 2026 23:00:00 +0000",
-     "summary": "Whether you're connecting a SATA drive directly to your PC or inside a USB-connected enclosure, it's important to keep drive's average lifespan in mind.",
-     "source": "Engadget",
-     "zh": "What is a SATA drive and how long do they typically last?"
     },
     {
      "title": "These are the first things I do when setting up a new Mac",
@@ -2154,60 +2154,68 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "日本即将离任的文部科学大臣关芳弘就政治集资宴会丑闻公开道歉",
+     "link": "https://finance.eastmoney.com/news/1351,202612283965411588.html",
+     "pubDate": "Mon, 28 Dec 2026 09:42:08 +0800",
+     "summary": "日本即将离任的文部科学大臣关芳弘就政治集资宴会丑闻公开道歉。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "日本即将离任的文部科学大臣关芳弘就政治集资宴会丑闻公开道歉"
+    },
+    {
+     "title": "半导体板块震荡走低 盛合晶微跌超10%",
+     "link": "https://finance.eastmoney.com/news/11440,202612283965410186.html",
+     "pubDate": "Mon, 28 Dec 2026 09:41:15 +0800",
+     "summary": "半导体 板块震荡走低， 盛合晶微 跌超10%， 康强电子 触及跌停， 盛合晶微 、 珂玛科技 、 国芯科技 、 敏芯股份 、 华虹宏力 跟跌。",
+     "source": "东方财富股票",
+     "zh": "半导体板块震荡走低 盛合晶微跌超10%"
+    },
+    {
+     "title": "日本即将离任的文部科学大臣关芳弘表示，希望避免影响下一届国会会期",
+     "link": "https://finance.eastmoney.com/news/1351,202612283965410216.html",
+     "pubDate": "Mon, 28 Dec 2026 09:40:08 +0800",
+     "summary": "日本即将离任的文部科学大臣关芳弘表示，希望避免影响下一届国会会期。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "日本即将离任的文部科学大臣关芳弘表示，希望避免影响下一届国会会期"
+    },
+    {
+     "title": "深演智能延续涨势，携手BytePlus推出TikTok海外社媒AI营销解决方案",
+     "link": "https://hk.eastmoney.com/news/1797,202612283965410023.html",
+     "pubDate": "Mon, 28 Dec 2026 09:40:08 +0800",
+     "summary": "深演智能 (02723.HK) 续升12%，股价报80.55港元，成交额超一亿港元。该股上周表现强势，累计暴涨245%。 消息面上， 深演智能 发布公告，为加速推进海外战略布局，公司与BytePlus达成深度合作，联合推出面向TikTok的海外社交媒体AI营销解决方案。董事会认为，此次合作可将本公司在决策AI领域的积累延伸至更多 海外业务 场景，有助于推动本公司 海外业务 的持续增长。 据悉，联合方案将TikTok Creative CenterTikTok One达人市场、TikTok Insights三类公开接口能力接入公司智能产品，使AI决策更有市场依据。并融合了BytePlus的大模型",
+     "source": "东方财富股票",
+     "zh": "深演智能延续涨势，携手BytePlus推出TikTok海外社媒AI营销解决方案"
+    },
+    {
+     "title": "软件ETF国泰（515230）连续3日获资金净流入，软件板块长期配置价值受关注",
+     "link": "https://stock.eastmoney.com/news/11622,202612283965410820.html",
+     "pubDate": "Mon, 28 Dec 2026 09:39:13 +0800",
+     "summary": "在数字化浪潮与 人工智能 技术加速演进的背景下，软件产业作为信息技术产业的核心和灵魂，正展现出强健的成长韧性与战略地位。作为聚焦 软件开发 领域的指数化投资工具，软件ETF国泰（515230）紧密跟踪中证全指软件指数，该指数从中证全指指数中选取业务涉及 软件开发 领域的上市公司证券作为指数样本，旨在全面、客观地反映 软件开发 主题上市公司证券的整体表现，为市场参与者捕捉软件行业技术升级与数字化转型红利提供了清晰的投资通道。 从资金流向角度观察，相关标的正迎来增量资金的持续布局。最新数据显示，软件ETF国泰（515230） 连续净流入3个交易日 ，在此连续净流入期间，资金净流入合计达 2847.",
+     "source": "东方财富股票",
+     "zh": "软件ETF国泰（515230）连续3日获资金净流入，软件板块长期配置价值受关注"
+    },
+    {
+     "title": "连续四日跌停！中公教育股价跌破1元",
+     "link": "https://finance.eastmoney.com/news/11215,202612283965409354.html",
+     "pubDate": "Mon, 28 Dec 2026 09:38:42 +0800",
+     "summary": "北京商报讯 （记者王蔓蕾）12月28日，中公教育（002607）开盘再度跌停，开于跌停价0.92元/股，股价跌破1元。 拉长时间来看，在12月23日—28日，中公教育股价已经连续四个交易日跌停。 12月27日晚间，中公教育曾发布股票交易异常波动公告，称公司股价短期跌幅较大，存在市场情绪波动、非理性交易风险。根据规定，若公司股票连续二十个交易日的每日收盘价均低于1元，公司股票将触及交易类强制退市。 中公教育表示，经公司自查，公司目前生产经营活动正常，内外部经营环境未发生且未预计将要发生重大变化；除公司已披露信息外，不存在其他应披露而未披露的重大信息。 （文章来源：北京商报）",
+     "source": "东方财富股票",
+     "zh": "连续四日跌停！中公教育股价跌破1元"
+    },
+    {
+     "title": "单月渗透率望破60%，重卡市场开启大规模存量替换时代",
+     "link": "http://www.eeo.com.cn/2026/1228/1142773.shtml",
+     "pubDate": "Mon, 28 Dec 2026 09:38:02 +0800",
+     "summary": "对中国重卡产业来说，当下这一轮新能源与智能化的改造，同时改写了整车架构、补能网络、运营组织与人力结构，把产业推向一个由技术主导的新周期。",
+     "source": "经济观察网",
+     "zh": "单月渗透率望破60%，重卡市场开启大规模存量替换时代"
+    },
+    {
      "title": "12月28日集合竞价：天融信、乐凯胶片竞价涨停",
      "link": "https://stock.eastmoney.com/news/11752,202612283965401663.html",
      "pubDate": "Mon, 28 Dec 2026 09:27:07 +0800",
      "summary": "12月28日，三大指数集体低开，上证指数低开0.26%，深证成指低开0.46%，创业板指低开0.56%。板块方面， 横向通用软件 领涨， 天融信 涨10.04%， 房屋建设Ⅲ 、 房屋建设Ⅱ 等开盘涨幅居前。 个股方面，2股竞价涨停，其中 天融信 3连板、 乐凯胶片 首板。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方",
      "source": "东方财富资讯",
      "zh": "12月28日集合竞价：天融信、乐凯胶片竞价涨停"
-    },
-    {
-     "title": "12月28日港股开盘：恒指低开0.19% 药明康德领跌成分股",
-     "link": "https://stock.eastmoney.com/news/11770,202612283965399336.html",
-     "pubDate": "Mon, 28 Dec 2026 09:23:21 +0800",
-     "summary": "港股12月28日低开，恒生指数开盘报22653.63点，跌43.78点，跌幅0.19%；恒生科技指数开盘报3608.31点，跌13.47点，跌幅0.37%。恒生指数成分股中 国药控股 、 网易 、 恒安国际 涨幅居前， 药明康德 、 联想集团 、 药明生物 跌幅靠前。恒生科技指数成分股中地平线 机器人 -W、 哔哩哔哩-W 、 网易 涨幅居前， 迅策 、 壁仞科技 、 联想集团 跌幅靠前。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公",
-     "source": "东方财富股票",
-     "zh": "12月28日港股开盘：恒指低开0.19% 药明康德领跌成分股"
-    },
-    {
-     "title": "港股开盘：恒指低开0.19% 药明康德领跌成分股",
-     "link": "https://stock.eastmoney.com/news/11771,202612283965399256.html",
-     "pubDate": "Mon, 28 Dec 2026 09:23:21 +0800",
-     "summary": "&nbsp; 港股12月28日 低开 ，恒生指数开盘报22653.63点，跌43.78点，跌幅0.19%； 恒生科技指数 开盘报3608.31点，跌13.47点，跌幅0.37%。 恒生指数成分股中 国药控股 、 网易 、 恒安国际 涨幅居前 ， 药明康德 、 联想集团 、 药明生物 跌幅靠前 。 恒生科技指数成分股中 地平线 机器人 -W、 哔哩哔哩-W 、 网易 涨幅居前 ， 迅策 、 壁仞科技 、 联想集团 跌幅靠前 。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准",
-     "source": "东方财富股票",
-     "zh": "港股开盘：恒指低开0.19% 药明康德领跌成分股"
-    },
-    {
-     "title": "港股开盘：恒生科技指数跌0.37% 恒生指数跌0.19%",
-     "link": "https://finance.eastmoney.com/news/1353,202612283965398798.html",
-     "pubDate": "Mon, 28 Dec 2026 09:21:35 +0800",
-     "summary": "港股开盘，恒生科技指数跌0.37%，恒生指数跌0.19%。个股方面， 深演智能 涨4.93%， 百奥赛图-B 涨4.01%， 地平线机器人-W 涨3.04%； 纳真科技 跌8.71%， 复宏汉霖 跌7.27%， 万科企业 跌7.06%， 金蝶国际 跌5.79%， 珞石机器人 跌4.67%。",
-     "source": "东方财富股票",
-     "zh": "港股开盘：恒生科技指数跌0.37% 恒生指数跌0.19%"
-    },
-    {
-     "title": "恒指开盘跌0.19%，恒科指跌0.37%",
-     "link": "https://hk.eastmoney.com/news/1797,202612283965398424.html",
-     "pubDate": "Mon, 28 Dec 2026 09:21:09 +0800",
-     "summary": "恒指开盘跌0.19%，恒科指跌0.37%。科指成分股中， 地平线机器人-W 涨3.04%， 迅策 跌4.56%， 壁仞科技 跌3.05%， 联想集团 跌3.01%， 中际旭创 跌2.88%。 （文章来源： 东方财富 (国际)快讯）",
-     "source": "东方财富股票",
-     "zh": "恒指开盘跌0.19%，恒科指跌0.37%"
-    },
-    {
-     "title": "小特朗普罕见反思：中国在考虑100年后的目标 美国政客却为了赢得选举采取一些极其愚蠢的政策",
-     "link": "https://finance.eastmoney.com/news/1351,202612283965397712.html",
-     "pubDate": "Mon, 28 Dec 2026 09:20:08 +0800",
-     "summary": "当地时间12月26日，美国总统特朗普的长子小唐纳德·特朗普接受美国播客节目《查理·柯克秀》的采访，罕见地对共和党中期选举失利以及美国经济面临的深层次问题进行反思。 小特朗普在访谈中多次批评美国政客的短视。他认为，美国政客经常仅仅为了赢得下一场选举便作出错误决策，通过迎合选民获取选票，导致国家债务不断增加。等到下一个选举周期到来，同样的事情又会重复上演，最终形成恶性循环。 他为父亲辩护称，特朗普采取了更加长远的做法，当前推动的一些重大投资项目，真正的受益者可能是2032年甚至2036年时的美国总统。 在谈到长远规划时，小特朗普还特别提到了中国。他认为，中国会考虑，100年后希望自己发展到什么程度",
-     "source": "东方财富股票",
-     "zh": "小特朗普罕见反思：中国在考虑100年后的目标 美国政客却为了赢得选举采取一些极其愚蠢的政策"
-    },
-    {
-     "title": "分析师：美股尚无泡沫崩盘之忧 但这两个板块要小心",
-     "link": "https://finance.eastmoney.com/news/11228,202612283965398576.html",
-     "pubDate": "Mon, 28 Dec 2026 09:19:32 +0800",
-     "summary": "一手创办了金融刊物Hulbert Financial Digest的知名 美国金融 分析师Mark Hulbert最新撰文表示，目前，整个美国股市处于泡沫中的概率并不显著高于过往平均水平。但细分来看，某些市场板块的情况则不然，尤其是石油和 黄金 行业…… 上述Hulbert的判断源自一项关于预测市场崩盘的研究。 该研究题为《法玛眼中的泡沫》(Bubbles for Fama)，由哈佛大学的Robin Greenwood、Andrei Shleifer以及香港大学的Yang You共同完成。 研究团队将“崩盘”定义为在两年内累计下跌至少40%，并发现此类崩盘的发生概率与此前两年的市场表现存在显著",
-     "source": "东方财富股票",
-     "zh": "分析师：美股尚无泡沫崩盘之忧 但这两个板块要小心"
     },
     {
      "title": "美国策划打击古巴？美国会议员警告特朗普：别卷入又一场战争！",
@@ -2384,14 +2392,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "SA Asks: What's the best-positioned AI developer stock right now?"
-    },
-    {
-     "title": "US builds up military presence near Cuba as speculation of strike mounts",
-     "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
-     "pubDate": "Sun, 27 Dec 2026 22:38:57 GMT",
-     "summary": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
-     "source": "Financial Times",
-     "zh": "US builds up military presence near Cuba as speculation of strike mounts"
     }
    ]
   },

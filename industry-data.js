@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/28 15:31:57",
+ "generated_at": "2026/12/28 15:51:58",
  "recent_days": 7,
  "industries": [
   {
@@ -794,6 +794,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "India’s LPG Imports Could Surge 30% by 2030",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-LPG-Imports-Could-Surge-30-by-2030.html",
+     "pubDate": "Mon, 28 Dec 2026 01:30:00 -0600",
+     "summary": "India’s imports of liquefied petroleum gas are set for a rise in the coming years, seen reaching 26.3 million tons by 2030 amid growing demand, brokerage DAM Capital has forecast, as cited by the Economic Times. According to DAM Capital, total LPG demand in the country is set to increase from 33.2 m",
+     "source": "OilPrice",
+     "zh": "India’s LPG Imports Could Surge 30% by 2030"
+    },
+    {
      "title": "Sumitomo offers zero-upfront PV-storage PPA for Japanese homes",
      "link": "https://www.pv-magazine.com/2026/12/28/sumitomo-offers-zero-upfront-pv-storage-ppa-for-japanese-homes-2/",
      "pubDate": "Mon, 28 Dec 2026 07:24:48 +0000",
@@ -928,14 +936,6 @@ window.INDUSTRY_DATA = {
      "summary": "The blades have started turning on the world’s largest wind farm, located about 74 miles off England’s Norfolk coast. First power was generated from the Hornsea 3 offshore wind farm project, which is jointly owned by Denmark’s Ørsted and Apollo-managed funds. The site covers about 269 square miles o",
      "source": "OilPrice",
      "zh": "World’s Largest Wind Farm Begins Operations in North Sea"
-    },
-    {
-     "title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
-     "link": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
-     "pubDate": "Fri, 25 Dec 2026 14:00:00 -0600",
-     "summary": "Nigeria is steadily expanding its oil and gas production while also pursuing long-term ambitions to develop its renewable energy capacity to support a green transition. The government hopes to add value to drilling operations by developing the country’s refining capacity. Meanwhile, the development ",
-     "source": "OilPrice",
-     "zh": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?"
     },
     {
      "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
@@ -1658,52 +1658,76 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "马斯克：Grok 1.8T 芯片设计能力已达到或超越所有公开前沿模型",
-     "link": "https://www.ithome.com/1/048/463.htm",
-     "pubDate": "Mon, 28 Dec 2026 07:23:23 GMT",
-     "summary": "IT之家 12 月 28 日消息，埃隆 · 马斯克于美国太平洋时间 12 月 27 日 10 时 24 分（北京时间 12 月 28 日 02 时 24 分）在 X 平台发文称， “今天早上的最新结果显示，Grok 1.8T 在真实世界的芯片设计方面已经达到或超过了所有（面向公众开放的）前沿模型。” 马斯克此次表态是对 X 用户 @XFreeze 讨论的回应。@XFreeze 此前发文呼吁外界不要仅凭基准测试评判 Grok 1.8T，而应在真实使用场景中体验其表现，并质疑 Claude Opus 5.6 的可信度不如 Grok。 在发布上述芯片设计进展前，马斯克还于北京时间 12 月 28 日",
+     "title": "快舟十二号运载火箭一级发动机系统试车试验取得圆满成功，计划 2027 年完成首飞并投入市场",
+     "link": "https://www.ithome.com/1/048/491.htm",
+     "pubDate": "Mon, 28 Dec 2026 07:41:11 GMT",
+     "summary": "IT之家 12 月 28 日消息，快舟航天空间科技有限公司今日宣布， 其成功完成了快舟十二号运载火箭一级发动机系统试车试验 ，试验过程中发动机工作正常，传感器采集正常，准确获取了有效试验数据，试验取得圆满成功。 IT之家查询获悉，快舟十二号运载火箭是按照标准化、模块化、积木式方式快速开发的低成本中型固液混合火箭，兼顾固体动力快速响应和液体上面级入轨精度优势， 近地轨道运载能力不低于 10 吨 ，发射成本不高于 2 万 / 公斤， 计划 2027 年完成首飞并投入市场 。 快舟航天空间科技有限公司表示，该火箭采用集束并联固体一级＋液体二级构型，全箭关键系统产品充分借鉴成熟型号产品与技术，可靠性高",
      "source": "IT之家",
-     "zh": "马斯克：Grok 1.8T 芯片设计能力已达到或超越所有公开前沿模型"
+     "zh": "快舟十二号运载火箭一级发动机系统试车试验取得圆满成功，计划 2027 年完成首飞并投入市场"
     },
     {
-     "title": "魅族 AI 小方块定位“手机之外的第二随身设备”：4 英寸四边等宽小方屏，背面 Unibody 一体式设计",
-     "link": "https://www.ithome.com/1/048/462.htm",
-     "pubDate": "Mon, 28 Dec 2026 07:21:57 GMT",
-     "summary": "IT之家 12 月 28 日消息，魅族 AI 小方块现已开启预约，新机将于 1 月 6 日 14:30 发布。 根据魅族科技官方最新预热， 魅族 AI 小方块的定位是“手机之外的第二随身设备” ：正面配备 4 英寸四边等宽小方屏，背面采用 Unibody 一体式设计。 参考IT之家此前报道， 在 9 月 2 日的腾讯 WorkBuddy 生态发布会上，魅族 AI 小方块概念机亮相 。据介绍，魅族 AI 小方块概念机搭载基于原生 AI 的 Flyme AIOS，通过深度融合智能交互与 WorkBuddy 云端 AI 工作台核心能力，带来全新 AI 协同办公体验。 这款设备非传统手机，而是端侧 A",
+     "title": "华硕 ROG 降临 TWS II OLED 游戏耳机曝光，充电盒集成屏幕",
+     "link": "https://www.ithome.com/1/048/489.htm",
+     "pubDate": "Mon, 28 Dec 2026 07:39:35 GMT",
+     "summary": "IT之家 12 月 28 日消息，X 平台消息人士 Evan Blass (@_evanblass_) 北京时间今日下午曝光了华硕 ROG 降临 TWS II OLED 真无线游戏耳机 (ROG Cetra True Wireless II OLED) 的外观设计。 结合其名称和外观可以发现，这款 TWS 耳机的充电盒 集成 OLED 屏幕 ，可显示多样化内容。相较前代降临 TWS，新品 耳机本体造型更为圆润 ；同时其 配备独立信号接收器 ，很有可能支持蓝牙和 2.4GHz 两种无线技术。 华硕在 ROG CES 2027 预热新闻稿配图中就提到了 \"Cetra\"，相信这款新品将在明年一月上旬",
      "source": "IT之家",
-     "zh": "魅族 AI 小方块定位“手机之外的第二随身设备”：4 英寸四边等宽小方屏，背面 Unibody 一体式设计"
+     "zh": "华硕 ROG 降临 TWS II OLED 游戏耳机曝光，充电盒集成屏幕"
     },
     {
-     "title": "VGN 霓虹 68 Turbo 磁轴键盘上架：霓虹家族“水冷”风格氛围灯带、8KHz 轮询率，359 元",
-     "link": "https://www.ithome.com/1/048/461.htm",
-     "pubDate": "Mon, 28 Dec 2026 07:21:48 GMT",
-     "summary": "IT之家 12 月 28 日消息，VGN 现已在京东上架霓虹 68 Turbo 有线磁轴键盘，该产品将于 1 月 5 日发售，定价为 359 元。 京东 VGN 霓虹 68 Turbo 键盘 359 元 直达链接 该键盘采用 Gasket 结构，使用 68 键紧凑配列，提供黑金、银白与桃粉三种配色版本，外围嵌入霓虹家族“水冷”风格氛围灯带，配合下灯位设计，在通电时可呈现出连贯的环绕灯效并支持音乐律动功能。 官方同时强调，该键盘机身面壳装饰件采用 CNC 二次阳极氧化，结合激光精雕振刀纹高光工艺，底壳则配有铝合金阳极氧化装饰背板与丝印字符，兼具结构质感与视觉辨识度。 该键盘搭载特调天霸 Turb",
+     "title": "荣耀 HONOR Life FlyClip 3 耳夹耳机开售：单只轻至 5.3g、Hi-Res 金标认证，349 元",
+     "link": "https://www.ithome.com/1/048/484.htm",
+     "pubDate": "Mon, 28 Dec 2026 07:36:11 GMT",
+     "summary": "IT之家 12 月 28 日消息，荣耀智慧生活今日宣布，全新 HONOR Life FlyClip 3 耳夹耳机正式开售，首销 349 元。 该耳机提供香槟金与曜石黑两种配色选择， 单只耳机重量约为 5.3g ，搭配高回弹连接桥以平衡夹持力度。充电盒重量为 35.3g，外壳涂覆准分子手感漆，具有防滑、耐刮且不易沾染指纹特性。 该耳机通过了 Hi-Res Wireless 认证 ，支持 LHDC 5.0、AAC 及 SBC 音频编码，内部搭载 10.8mm 双磁路动圈单元与镀钛振膜，结合软件动态低音补偿算法进行调校。产品采用定向传声 2.0 技术，配合跑道型出音孔与逆向发声口减少外泄音；通话方面",
      "source": "IT之家",
-     "zh": "VGN 霓虹 68 Turbo 磁轴键盘上架：霓虹家族“水冷”风格氛围灯带、8KHz 轮询率，359 元"
+     "zh": "荣耀 HONOR Life FlyClip 3 耳夹耳机开售：单只轻至 5.3g、Hi-Res 金标认证，349 元"
     },
     {
-     "title": "日本邮贮银行国际汇款服务遭入侵，739 名客户信息泄露",
-     "link": "https://www.ithome.com/1/048/459.htm",
-     "pubDate": "Mon, 28 Dec 2026 07:19:38 GMT",
-     "summary": "IT之家 12 月 28 日消息，日本邮贮银行（JAPAN POST BANK）上周（12 月 25 日）发布公告，确认其国际汇款服务遭第三方非法访问，导致部分客户个人信息泄露。 为防止损失进一步扩大， 日本邮贮银行自 12 月 24 日起暂停国际汇款网站服务 ，恢复时间未定。官方正调查事件原因及影响范围，对于已确认个人信息遭泄露的客户，官方将通过书面形式逐一通知。 IT之家注意到，本次事件影响 739 名客户， 可能泄露的信息包括拉丁字母姓名 、 银行账户和汇款详情等 。 邮贮银行表示，截至目前，与此次非法访问事件相关的账户均未发生未授权汇款行为。",
+     "title": "Nothing Phone (4c) 手机发布：6.67 英寸 720P LCD 面板、天玑 6300 芯片",
+     "link": "https://www.ithome.com/1/048/482.htm",
+     "pubDate": "Mon, 28 Dec 2026 07:35:43 GMT",
+     "summary": "IT之家 12 月 28 日消息，Nothing Phone (4c) 手机现已在海外市场发布。这款新机是 Nothing 目前最便宜的手机， 起售价 23,999 卢比 （IT之家注：现汇率约合 1,726 元人民币） 。 外观方面，这款手机采用不透明纹理背板，黑色、白色和蓝色三种配色，左上角配备后置双摄模组及 LED 闪光灯，取消了 Nothing 标志性的透明背板和 Glyph 灯效。正面配备 6.67 英寸 LCD 屏幕，分辨率为 720 × 1600，支持 120Hz 高刷和 240Hz 触控采样率，亮度为 480 尼特。 配置方面，该手机采用天玑 6300 芯片，最高主频为 2.4",
      "source": "IT之家",
-     "zh": "日本邮贮银行国际汇款服务遭入侵，739 名客户信息泄露"
+     "zh": "Nothing Phone (4c) 手机发布：6.67 英寸 720P LCD 面板、天玑 6300 芯片"
+    },
+    {
+     "title": "打开微信就能连上自己电脑，腾讯 WorkBuddy Code 小程序上线",
+     "link": "https://www.ithome.com/1/048/475.htm",
+     "pubDate": "Mon, 28 Dec 2026 07:32:41 GMT",
+     "summary": "IT之家 12 月 28 日消息，腾讯 WorkBuddy Code（IT之家注：原 CodeBuddy）官方今日宣布，WorkBuddy Code 小程序上线，扫码绑定一次， 之后打开微信就能连上自己的电脑， 让手机成为桌面 IDE 的「随身控制台」 。 官方表示，WorkBuddy Code 小程序的设计思路 不是把桌面 IDE 缩小塞进手机 ，而是只保留离开电脑时最常用的那几个动作，在「轻」和「全」之间做取舍。 手机端负责发起任务、补充上下文与追加指令，桌面 IDE 负责真正的执行； 卡在权限确认、Plan 评审或 Agent 追问时，手机随时能当场决策； 实时对话、过程透明、代码阅览与",
+     "source": "IT之家",
+     "zh": "打开微信就能连上自己电脑，腾讯 WorkBuddy Code 小程序上线"
+    },
+    {
+     "title": "中国博士生给AI开发“减肥药”，能帮DeepSeek省出10万块1TB硬盘",
+     "link": "https://www.huxiu.com/article/4917639.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 15:30:52 +0800",
+     "summary": "本文来自微信公众号： 字母AI ，作者：苗正 威斯康星大学麦迪逊分校的中国博士生蔡泽凡（Zefan Cai）联手Adobe研究团队，推出了LastKV。这是一种新的大模型缓存技术，能让AI读完长文后留下的“笔记”，就像吃了减肥药一样，少占近90%的显存。 比如，你把一本侦探小说发给AI，先问“凶手是谁”，再问“他第一次出场是在第几章”。 为了回答第二个问题，AI通常只要翻翻读书时做的“笔记”，也就是KV缓存。要是这份笔记被清掉了，又没在别处留底，AI就得把整本书重读一遍。 有了LastKV，同一张显卡就能留住更多人的笔记。 蔡泽凡和同事们拿一款30亿参数的模型做了个实验。同样读完128K个to",
+     "source": "虎嗅",
+     "zh": "中国博士生给AI开发“减肥药”，能帮DeepSeek省出10万块1TB硬盘"
+    },
+    {
+     "title": "九号第二代全栈自研平台首次亮相，电摩 10kW 快充方案可插汽车充电桩",
+     "link": "https://www.ithome.com/1/048/469.htm",
+     "pubDate": "Mon, 28 Dec 2026 07:30:47 GMT",
+     "summary": "IT之家 12 月 28 日消息，九号公司 2027 经销商大会暨新品发布会于 12 月 27 日在江苏常州举行。九号第二代全栈自研平台首次亮相，全新 SegPower 电立方能源生态落地。 IT之家获悉，九号展示了第二代全栈自研平台在核心零部件、整车电子电气架构、软件系统及能源补给等领域的系统性布局。 在智能化方面，九号持续推进凌波 OS（NimbleOS 短途交通全域操作系统）与 NimbleEEA 短途交通集中式电子电气架构协同，通过软硬件平台化建设，实现整车功能升级、OTA 迭代及更丰富的智能交互体验； 在动力方面，持续推进自研电池与扁线电机技术应用，提升整车动力和能源利用效率； 在操",
+     "source": "IT之家",
+     "zh": "九号第二代全栈自研平台首次亮相，电摩 10kW 快充方案可插汽车充电桩"
+    },
+    {
+     "title": "海底捞的公关，只会道歉？",
+     "link": "https://www.huxiu.com/article/4917638.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 15:25:46 +0800",
+     "summary": "本文来自微信公众号： 餐观局 ，作者：局哥 1 金晨直播吃火锅，说了一句午餐肉像假的。 海底捞立刻回应说，已经注意到网络上的一些不实评论，产品有严格的审核和送检，会有专人跟当事人沟通，妥善处理。 图｜媒体公开报道截图 然后海底捞就被骂了。 我倒觉得大家冤枉人家了，因为写这个回应的人绝对是个高手。 真的，我翻来覆去看了好几遍，越看越佩服。 先看“已经注意到”这几个字。这就相当于你对象生气了，你跟对象说一句我已经注意到你的情绪了，你看看你今天晚上能不能睡在床上。 正常人没有这么说话的，但是这句话跟领导说就特别好使，意思是领导我没睡，我盯着呢，您早上起来看到热搜千万别骂我。 再看“一些”。一些是多少",
+     "source": "虎嗅",
+     "zh": "海底捞的公关，只会道歉？"
     },
     {
      "title": "今年“最大”破产案诞生了",
      "link": "https://www.huxiu.com/article/4917635.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 15:16:58 +0800",
+     "pubDate": "Mon, 28 Dec 2026 15:16:59 +0800",
      "summary": "本文来自微信公众号： 投中网 ，作者：陈美，编辑：王庆武 市值跌超96%，股价不足1美元。 本文字数2483 手搓量丨93%AI含量丨7% 250亿美元债务，10年时间，一家美国第四大有线电视运营商，轰然倒塌。 这便是Optimum的“一生”，这家曾经被视为美国宽带与有线电视领域“最后堡垒”的电信巨头，曾靠着疯狂的杠杆并购席卷全美。如今，承载着昔日媒体帝国梦的亿万富豪德拉希（Patrick Drahi），却背负着超250亿美元（约合人民币1675亿元）的巨额债务，成为今年“最大”破产案。 近日，随着得克萨斯州法院正式收到宽带和有线电视运营商Optimum递交的《破产法》第11章破产保护。自此，",
      "source": "虎嗅",
      "zh": "今年“最大”破产案诞生了"
-    },
-    {
-     "title": "朱江明：2027 年一定是零跑的智驾元年，争取全年实现 140 万辆销量目标",
-     "link": "https://www.ithome.com/1/048/458.htm",
-     "pubDate": "Mon, 28 Dec 2026 07:15:18 GMT",
-     "summary": "IT之家 12 月 28 日消息，零跑汽车创始人、董事长兼首席执行官朱江明今日发布长文《百万零跑，奔赴下一个目标》， 宣布零跑完成了今年百万销量目标 ，这也是零跑连续第三年完成年度的销量目标。 朱江明表示，今年中国汽车大盘深度下行，中国新能源汽车销售同样是负增长，在这样的背景下，零跑实现了海外销量 240% 以上的增长，国内销量 46% 以上的增长， 跑赢了整个行业 。 对于 2027 年，朱江明表示，希望零跑明年国内、海外两个市场同样实现高速增长， 争取全年实现 140 万辆的销量目标 。 2027 年一定是零跑的智驾元年 ，争取大部分车型完成零跑世界模型智驾上车，把大家盼望已久的零跑世界模",
-     "source": "IT之家",
-     "zh": "朱江明：2027 年一定是零跑的智驾元年，争取全年实现 140 万辆销量目标"
     },
     {
      "title": "基金公司史上最大亏损",
@@ -1712,14 +1736,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 过客财经 ，作者：DBS路人甲 幸福的家庭都是相似的，不幸的家庭各有各的不幸。之前提到“活人微死”的基金公司，可以归类于开局吃到红利的躺平型公司，今天路人甲打算介绍一家另外一家命运多舛的基金公司。 之所以想起这家公司，源于两位北京基金固收人的诉讼。其中一个为周六上午的趣味运动会，向公司追讨半天加班费2648.28元；另一个的工资卡上，连续三个月只到账2420元。恰好两场诉讼的结果前后脚披露，这种反差自然成为了一个话题。 而恰恰是前面被追讨加班费的新华基金，堪称基金行业最悲情的公司，也刷新了路人甲对于公募基金公司运营风险的认知。 /主动权益褪色/ 从规模数据来看，新华基金是",
      "source": "虎嗅",
      "zh": "基金公司史上最大亏损"
-    },
-    {
-     "title": "AI 芯片涨价催生“内鬼”盗窃潮，SK 海力士合作商员工偷走 1.7 亿韩元存储卡获刑后已上诉",
-     "link": "https://www.ithome.com/1/048/457.htm",
-     "pubDate": "Mon, 28 Dec 2026 07:04:58 GMT",
-     "summary": "IT之家 12 月 28 日消息，韩国媒体 ChosunBiz 于韩国时间 12 月 28 日报道称，随着人工智能（AI）产业带动存储芯片价格飙升，韩国企业内部正面临日益严峻的半导体零部件盗窃风险。其中， SK 海力士一处生产基地此前发生的 1.7 亿韩元（IT之家注：现汇率约合 85.2 万元人民币）存储卡盗窃案在涉事员工提起上诉后再次引发关注，SK 海力士也已在厂区出入口引入人脸识别门禁以强化管控。 报道指出，该案中一名 SK 海力士合作企业员工将存储卡藏匿于线缆盒与劳保鞋中，在三个多月内多次躲过出入安检，累计盗走价值约 1.7 亿韩元 （现汇率约合 85.2 万元人民币） 的存储卡。该员",
-     "source": "IT之家",
-     "zh": "AI 芯片涨价催生“内鬼”盗窃潮，SK 海力士合作商员工偷走 1.7 亿韩元存储卡获刑后已上诉"
     },
     {
      "title": "韩国上线后因GRAC分级被要求整改，本地化合规该怎么补？",
@@ -1733,7 +1749,7 @@ window.INDUSTRY_DATA = {
      "title": "可扩展的心智、记忆与人的一生：心智的边界",
      "link": "https://www.huxiu.com/article/4917604.html?f=rss",
      "pubDate": "Mon, 28 Dec 2026 15:01:18 +0800",
-     "summary": "本文来自微信公众号： 互联世界的记忆 ，作者：鲍捷，原文标题：《可扩展的心智、记忆与人的一生（一）：心智的边界》，题图来自：AI生成 2026 年 11 月，我把能找到的文档、邮件、微博、论文都导进了自己写的日记系统&ldquo;起居注&rdquo;。导完我算了一笔账。我以前说过，一个人的一生是由 5 亿个字描述的。我丢掉的那 4 亿多字，就是我丢掉的认知盈余。我丢掉的算是少的，大部分人的一生，99.9% 都丢掉了。我只丢掉了 90%。 这一组文章讲三个问题： 心智能不能不在脑子里？ 记忆放到脑子外面以后，应该怎么组织？ 如果一个人的一生主要由记忆构成，那么记忆留下来，意味着什么？ 先说结论。",
+     "summary": "本文来自微信公众号： 互联世界的记忆 ，作者：鲍捷，原文标题：《可扩展的心智、记忆与人的一生（一）：心智的边界》，题图来自：AI生成 2026 年 11 月，我把能找到的文档、邮件、微博、论文都导进了自己写的日记系统&ldquo;起居注&rdquo;。导完我算了一笔账。我以前说过，一个人的一生是由 5 亿个字描述的。我丢掉的那 4 亿多字，就是我丢掉的认知盈余。我丢掉的算是少的，大部分人的一生，99.9% 都丢掉了。我只丢掉了 90%。 这一组文章讲三个问题： 1. 心智能不能不在脑子里？ 2. 记忆放到脑子外面以后，应该怎么组织？ 3. 如果一个人的一生主要由记忆构成，那么记忆留下来，意味着",
      "source": "虎嗅",
      "zh": "可扩展的心智、记忆与人的一生：心智的边界"
     },
@@ -1746,20 +1762,12 @@ window.INDUSTRY_DATA = {
      "zh": "大模型进入执行阶段：企业真正缺的不是更多智能体"
     },
     {
-     "title": "虎嗅【作·嗅之星】周榜第345～346期",
-     "link": "https://www.huxiu.com/article/4917614.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 15:00:08 +0800",
-     "summary": "作&middot;嗅之星榜单，以周榜的形式，呈现每周新鲜出炉的优秀作品。 一、2026年12月11日～2026年12月17日，虎嗅第345期，作&middot;嗅之星的获奖文章分别是： TOP 1：《 AI时代，普通人只有3条路可以走 》作者：缸脑Preston 二、2026年12月18日～2026年12月24日，虎嗅第346期，作&middot;嗅之星的获奖文章分别是： TOP 1：《 知识已死 》作者：智本社 TOP 2：《 第一性原理，是人生最大的捷径 》作者：缸脑Preston TOP 3：《 尊界&ldquo;刹车门&rdquo;水落石出，懂车帝：&ldquo;唉&rdquo; 》作",
-     "source": "虎嗅",
-     "zh": "虎嗅【作·嗅之星】周榜第345～346期"
-    },
-    {
-     "title": "营销没有新故事",
-     "link": "https://www.huxiu.com/article/4917628.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 14:53:32 +0800",
-     "summary": "本文来自微信公众号： 空手 ，作者：空手 2026年12月24日，也就是4天前，拉面说清空了天猫旗舰店，店内已无商品可买。又一个曾经盛极一时最终走向折戟沉沙的新消费网红品牌。不由得让人想起2026年5月破产的自嗨锅，2026年2月破产的肉班长。 列夫·托尔斯泰在《安娜·卡列尼娜》开篇写过一句经典开头：幸福的家庭都是相似的，不幸的家庭各有各的不幸。而回看上述品牌走过的路，你会发现他们成功和失败的配方都一模一样。 过去十年，业内有个热门概念叫做“新消费品牌”。新消费讲的故事如出一辙：那就是升级改造传统品类。产品功能端更高品质，并采用时新技术；包装设计上做得更时尚、新潮、精致，并叠加一定的品牌叙事，",
-     "source": "虎嗅",
-     "zh": "营销没有新故事"
+     "title": "日本丙午年迷信如何在几十年后产生影响",
+     "link": "https://www.solidot.org/story?sid=86272",
+     "pubDate": "Mon, 28 Dec 2026 14:58:18 +0800",
+     "summary": "2026 年是丙午年，日本民间认为丙午年不吉利，当年出生的女性会给丈夫带来厄运。丙午年迷信可追溯到江户时代，至今仍然能产生巨大的影响。每逢丙午年，日本新生儿数量都会大幅下降，人们会为了避开这一诅咒而推迟生育。1906 年日本的新生儿数量下降了 4%，60 年后的 1966 年新生儿数量下降了惊人的 25%——这意味着当年的新生儿数量比前后年份少约 50-60 万人。这种迷信带来了一个意想不到的后果——因为新生儿数量大幅下降，当年出生的人上大学时会面临更低的竞争压力，他们普遍的教育水平会更高，教育水平和健康相关，因此他们的健康状况也会更好。",
+     "source": "Solidot",
+     "zh": "日本丙午年迷信如何在几十年后产生影响"
     },
     {
      "title": "东南亚小包清关时效波动，备货和退货该怎么调整？",
@@ -1800,6 +1808,14 @@ window.INDUSTRY_DATA = {
      "summary": "做印尼和越南的跨境小包，同一批货在雅加达清关平均3天、到胡志明市却拖到7天。我们8人团队用J&T和Shopee物流，起量中月预算约15万，素材统一用中文转译的英文图文，印尼站点击率1.2%、越南站0.4%。试过把标题改成越南语、加本地节日元素，越南站点击率升到0.9%，但清关慢的订单退款率仍高。卡在不知道素材该按国家拆成几套、还是统一一套更省成本。判断标准该看点击率还是清关时效带来的退款率？",
      "source": "白鲸出海",
      "zh": "东南亚跨境小包清关时效波动时，本地化素材要不要按国家拆开做？"
+    },
+    {
+     "title": "Claude 客户端包含类木马的功能",
+     "link": "https://www.solidot.org/story?sid=86271",
+     "pubDate": "Mon, 28 Dec 2026 14:24:26 +0800",
+     "summary": "对 Claude 客户端 Claude Desktop、Claude Code CLI 和 Android APK 的分析发现，它包含了一个名为 umber-finch（resources/umber-finch.bin）的加密文件，密钥没有保存在本地，如果 Anthropic 远程激活该功能，它会向其发送一份关于用户信息的加密报告。它收集了系统与硬件、运行状态等相关的信息，甚至包括计算主窗口里 5 秒内发生了多少次键盘和鼠标事件。Anthropic 工程师 Addy Osmani 通过社交媒体回应了这一发现，声称是针对部分 Claude Desktop 账号进行的测试，目的是帮助识别违反其政",
+     "source": "Solidot",
+     "zh": "Claude 客户端包含类木马的功能"
     },
     {
      "title": "德国红人报价含税后CPM涨了四成，排期怎么排？",
@@ -1869,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "Do we need a cloud for small software?",
      "link": "https://www.ycombinator.com/rfs#a-cloud-for-small-software",
      "pubDate": "Mon, 28 Dec 2026 04:52:40 +0000",
-     "summary": "Article URL: https://www.ycombinator.com/rfs#a-cloud-for-small-software Comments URL: https://news.ycombinator.com/item?id=51082059 Points: 19 # Comments: 13",
+     "summary": "Article URL: https://www.ycombinator.com/rfs#a-cloud-for-small-software Comments URL: https://news.ycombinator.com/item?id=51082059 Points: 21 # Comments: 19",
      "source": "Hacker News",
      "zh": "Do we need a cloud for small software?"
     },
@@ -1877,25 +1893,9 @@ window.INDUSTRY_DATA = {
      "title": "FM Radio Cartridge for Game Boy",
      "link": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
      "pubDate": "Mon, 28 Dec 2026 04:39:26 +0000",
-     "summary": "Article URL: https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html Comments URL: https://news.ycombinator.com/item?id=51081936 Points: 44 # Comments: 0",
+     "summary": "Article URL: https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html Comments URL: https://news.ycombinator.com/item?id=51081936 Points: 54 # Comments: 1",
      "source": "Hacker News",
      "zh": "FM Radio Cartridge for Game Boy"
-    },
-    {
-     "title": "How China is remaking universities for tech, axing 12,000+ degrees in five years, mostly in arts and humanities, and approving 15 new AI and tech majors in 2026 (Sylvie Zhuang/CNN)",
-     "link": "https://www.techmeme.com/261227/p20#a261227p20",
-     "pubDate": "Sun, 27 Dec 2026 23:30:01 -0500",
-     "summary": "Sylvie Zhuang / CNN : How China is remaking universities for tech, axing 12,000+ degrees in five years, mostly in arts and humanities, and approving 15 new AI and tech majors in 2026 &nbsp; &mdash;&nbsp; As artificial intelligence forces its way into every area of human life, many teachers and stude",
-     "source": "Techmeme",
-     "zh": "How China is remaking universities for tech, axing 12,000+ degrees in five years, mostly in arts and humanities, and approving 15 new AI and tech majors in 2026 (Sylvie Zhuang/CNN)"
-    },
-    {
-     "title": "Time for Anthropic to Build the Tower",
-     "link": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
-     "pubDate": "Mon, 28 Dec 2026 03:57:44 +0000",
-     "summary": "Article URL: https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/ Comments URL: https://news.ycombinator.com/item?id=51081568 Points: 17 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "Time for Anthropic to Build the Tower"
     }
    ]
   },
@@ -1905,6 +1905,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Nothing Phone 4c launches with a simpler design, 4GB of RAM, and a ~$258 price tag",
+     "link": "https://www.androidauthority.com/nothing-phone-4c-launch-3750026/",
+     "pubDate": "Mon, 28 Dec 2026 07:43:10 +0000",
+     "summary": "The RAM crisis has given us a very different Nothing phone.",
+     "source": "Android Authority",
+     "zh": "Nothing Phone 4c launches with a simpler design, 4GB of RAM, and a ~$258 price tag"
+    },
+    {
+     "title": "Nothing Phone (4c) is official with a 6.67-inch display and 5,200mAh battery",
+     "link": "https://www.gsmarena.com/nothing_phone_4c_is_official_with_a_667inch_display_and_5200mah_battery-news-76076.php",
+     "pubDate": "Mon, 28 Dec 2026 08:41:02 +0100",
+     "summary": "As promised, Nothing has announced the Phone (4c) in India as the most affordable model in the lineup. The phone features a minimalist design language without the usual translucent elements that we’re used to seeing on a Nothing phone. The Phone (4c) features a plastic rear panel that has a patterne",
+     "source": "GSMArena",
+     "zh": "Nothing Phone (4c) is official with a 6.67-inch display and 5,200mAh battery"
+    },
     {
      "title": "Motorola Razr 2027 listing gives us first potential look, reveals wireless charging details",
      "link": "https://www.androidauthority.com/motorola-razr-2027-wireless-charging-listing-3750022/",
@@ -1976,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "When Apple introduced the redesigned M4 Mac mini in late 2024, it came in at a stellar pricetag: $499 for education, and $599 for everyone else. That was with 16GB of unified memory, and 256GB of storage. It was an incredible deal for any Apple computer. Now, because of the memory crisis, the M6 Mac",
      "source": "9to5Mac",
      "zh": "Is there room in the Mac desktop lineup for an even cheaper model?"
-    },
-    {
-     "title": "This clever AAWireless trick brings YouTube to unsupported Android Auto cars",
-     "link": "https://www.androidauthority.com/youtube-on-unsupported-older-android-auto-cars-workaround-3749984/",
-     "pubDate": "Mon, 28 Dec 2026 02:34:28 +0000",
-     "summary": "Your car might already support YouTube on Android Auto, thanks to this workaround.",
-     "source": "Android Authority",
-     "zh": "This clever AAWireless trick brings YouTube to unsupported Android Auto cars"
     },
     {
      "title": "Apple Music Club will air 12 exclusive DJ mixes for free on New Year’s Eve",
@@ -2136,14 +2144,6 @@ window.INDUSTRY_DATA = {
      "summary": "After holding out on the tech for years, Walmart finally rolled out NFC tap-to-pay support in stores this year and, now, it’s also adding Google Pay support to its Android app (and Apple Pay on iPhone). more…",
      "source": "9to5Google",
      "zh": "Walmart adds Google Pay in apps following tap-to-pay rollout in stores"
-    },
-    {
-     "title": "Ulefone Armor 35 Pro hands-on",
-     "link": "https://www.gsmarena.com/ulefone_armor_35_pro_handson-news-76075.php",
-     "pubDate": "Sun, 27 Dec 2026 10:02:03 +0100",
-     "summary": "Rugged phones have been the unorthodox proving ground, embracing maximalist “everything but the kitchen-sink” engineering that mainstream brands wouldn't dare touch. We’ve seen just about everything from devices with 25,000 mAh batteries and built-in projectors to units with lighters and everything ",
-     "source": "GSMArena",
-     "zh": "Ulefone Armor 35 Pro hands-on"
     }
    ]
   },
@@ -2154,6 +2154,86 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+     "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+     "pubDate": "Mon, 28 Dec 2026 07:49:05 GMT",
+     "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+     "source": "CNBC",
+     "zh": "Trump says U.S. launched a ‘precision strike’ against Cuba"
+    },
+    {
+     "title": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”",
+     "link": "https://wallstreetcn.com/articles/3789040",
+     "pubDate": "Mon, 28 Dec 2026 15:40:25 +0800",
+     "summary": "美国对古巴的施压已从制裁和燃料封锁升级为军事打击。特朗普政府再度动用军事力量，美古对峙风险急剧上升。 据 新华社 ， 美国总统特朗普28日在社交媒体上说，在他的命令下，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。特朗普称，美军已摧毁哈瓦那港的军事设施和海军造船厂。 古巴一直在哈瓦那港建造、组装和测试各类攻击型无人机，“这些无人机可能直接威胁美国”。 据新华社报道， 特朗普称，美军对古巴的打击取得“完全成功” ，所有进攻性武器均已被摧毁。如果古巴对美国采取任何进攻性行动，将遭到更强大、更严厉的打击。“我们已子弹上膛、准备就绪！”特朗普称，古巴不能建造和储存强大武器。 消息公布后，",
+     "source": "华尔街见闻",
+     "zh": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”"
+    },
+    {
+     "title": "2026年1—11月全国电力市场交易电量突破7万亿千瓦时 同比增长18.7%",
+     "link": "http://www.eeo.com.cn/2026/1228/1143170.shtml",
+     "pubDate": "Mon, 28 Dec 2026 15:36:42 +0800",
+     "summary": "2026年1—11月，全国各电力交易机构累计完成交易电量71564亿千瓦时，同比增长18.7%。从交易范围看，省内交易电量56019亿千瓦时，同比增长22.2%；跨省跨区交易电量15545亿千瓦时，同比增长7.4%。",
+     "source": "经济观察网",
+     "zh": "2026年1—11月全国电力市场交易电量突破7万亿千瓦时 同比增长18.7%"
+    },
+    {
+     "title": "美称打击古巴“规模有限” 无进一步行动计划",
+     "link": "https://finance.eastmoney.com/news/1345,202612283965582728.html",
+     "pubDate": "Mon, 28 Dec 2026 15:36:14 +0800",
+     "summary": "据美国方面消息，美国于美国东部时间28日凌晨2时对古巴军事基础设施发动打击，击中了首都哈瓦那的四个仓库。两名美国官员表示，此次打击“规模有限”，目前没有进一步行动的计划。 （文章来源：央视新闻客户端）",
+     "source": "东方财富资讯",
+     "zh": "美称打击古巴“规模有限” 无进一步行动计划"
+    },
+    {
+     "title": "Vodafone discloses cyberattack on digital systems; network unaffected",
+     "link": "https://seekingalpha.com/news/4686773-vodafone-discloses-cyberattack-on-digital-systems-network-unaffected?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 02:34:56 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Vodafone discloses cyberattack on digital systems; network unaffected"
+    },
+    {
+     "title": "50余家支付机构被AI黑客入侵，东方证券：安全从“成本项”变刚需、网安开支将持续抬升",
+     "link": "https://wallstreetcn.com/articles/3789039",
+     "pubDate": "Mon, 28 Dec 2026 15:32:44 +0800",
+     "summary": "AI驱动的网络攻击近期突穿企业资金通道，暴露出传统防御体系的脆弱性。 在威胁激增的催化下，网络安全产业的经济价值正面临根本性重估，其角色正加速从被动的合规成本项，转变为保障核心业务连续性的刚需底座。 12月28日早盘， A股网络安全与量子科技概念股再度走强 ，天融信，麒麟信安，永信至诚等个股涨幅居前。市场的敏锐反应直接源于一则行业突发事件： 国内50余家第三方支付机构的银企直连业务端口及相关结算账户，遭到黑客借助AI工具发起的入侵 。 据 第一财经 ， 中国新闻周刊 等媒体报道，此次攻击波及多家使用金蝶，用友等主流ERP系统的企业，部分企业遭遇数百万元乃至千万级的资金盗划。为阻断风险，软件厂商",
+     "source": "华尔街见闻",
+     "zh": "50余家支付机构被AI黑客入侵，东方证券：安全从“成本项”变刚需、网安开支将持续抬升"
+    },
+    {
+     "title": "OpenAI misses internal Q4 revenue targets as growth slows ahead of IPO - report",
+     "link": "https://seekingalpha.com/news/4686772-openai-misses-internal-q4-revenue-targets-as-growth-slows-ahead-of-ipo---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 02:28:45 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "OpenAI misses internal Q4 revenue targets as growth slows ahead of IPO - report"
+    },
+    {
+     "title": "中国人民银行法修改拟明确宏观审慎管理目标",
+     "link": "http://www.eeo.com.cn/2026/1228/1143161.shtml",
+     "pubDate": "Mon, 28 Dec 2026 15:28:07 +0800",
+     "summary": "记者12月28日从十四届全国人大常委会第二十六次会议获悉，中国人民银行法修改拟增加宏观审慎管理目标的内容、完善中国人民银行的职责等。",
+     "source": "经济观察网",
+     "zh": "中国人民银行法修改拟明确宏观审慎管理目标"
+    },
+    {
+     "title": "Trump announces U.S. strikes on Cuba in 'completely successful' operation",
+     "link": "https://seekingalpha.com/news/4686774-trump-announces-us-strikes-on-cuba-in-completely-successful-operation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 02:26:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Trump announces U.S. strikes on Cuba in 'completely successful' operation"
+    },
+    {
+     "title": "特朗普称不会签署相关芯片法案 外交部回应",
+     "link": "https://finance.eastmoney.com/news/1345,202612283965573656.html",
+     "pubDate": "Mon, 28 Dec 2026 15:25:00 +0800",
+     "summary": "12月28日，外交部发言人毛宁主持例行记者会。 路透社记者提问，美国总统特朗普表示他不会签署相关芯片法案，但会任由该法案继续走完立法程序并成为法律。中方如何看待这一动向？中方有关部门是否会与特朗普总统沟通，探讨如何尽可能减少该法案对中国 人工智能 （AI）发展的影响？ “中方已经多次就有关法案阐明了立场，我们也注意到各方都对这一法案表达了反对和关切。”毛宁指出，这一法案严重背离两国元首达成的重要共识和中美的经贸磋商安排，严重损害两国关系。法案一旦落地实施，将对国际经贸秩序，全球 半导体 产供链的稳定和国际 人工智能 合作带来严重的冲击和影响，损人害己，不得人心。 “我们再次敦促美方停止将经贸和",
+     "source": "东方财富资讯",
+     "zh": "特朗普称不会签署相关芯片法案 外交部回应"
+    },
+    {
      "title": "安全公司称亚马逊AI健康助手在测试中泄露内部信息，还列出了自身潜在代码缺陷",
      "link": "https://wallstreetcn.com/articles/3789034",
      "pubDate": "Mon, 28 Dec 2026 15:24:09 +0800",
@@ -2162,16 +2242,16 @@ window.INDUSTRY_DATA = {
      "zh": "安全公司称亚马逊AI健康助手在测试中泄露内部信息，还列出了自身潜在代码缺陷"
     },
     {
-     "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-     "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-     "pubDate": "Mon, 28 Dec 2026 07:21:25 GMT",
-     "summary": "",
-     "source": "CNBC",
-     "zh": "Trump says U.S. launched a ‘precision strike’ against Cuba"
+     "title": "外交部：敦促美方停止将经贸和科技问题政治化、武器化",
+     "link": "https://finance.eastmoney.com/news/1345,202612283965572363.html",
+     "pubDate": "Mon, 28 Dec 2026 15:21:33 +0800",
+     "summary": "12月28日，外交部发言人毛宁主持例行记者会。有记者问，针对美国国会日前通过出口管制相关法案，荷兰、欧盟等领导人纷纷表示反对，指出相关管制损害各国政策自主权，强迫欧洲公司为美政策买单，毫无正当理由，没有必要且不明智。不少美国企业也表达担忧，请问中方对此有何评论？ 毛宁表示，我们注意到各方的反应， 美方为维系自身的科技霸权，不惜损害他国甚至盟友的主权和发展利益，破坏全球产业链、供应链稳定，损人害己，不得人心 。 历史已经反复证明，遏制打压阻挡不了中国的发展，只会增强中国科技自立自强的决心和能力。中方维护自身正当发展权利的决心坚定不移， 强烈敦促美方正视产业发展的客观规律 ，认真倾听各方合理诉求，",
+     "source": "东方财富资讯",
+     "zh": "外交部：敦促美方停止将经贸和科技问题政治化、武器化"
     },
     {
      "title": "Trump says US has launched ‘precision strike’ on Cuba",
-     "link": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e",
+     "link": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
      "pubDate": "Mon, 28 Dec 2026 07:17:41 GMT",
      "summary": "Attack targeted drone and missile programme following days of military build-up",
      "source": "Financial Times",
@@ -2189,7 +2269,7 @@ window.INDUSTRY_DATA = {
      "title": "特朗普称美军已对古巴发动精确打击",
      "link": "https://finance.eastmoney.com/news/1345,202612283965568163.html",
      "pubDate": "Mon, 28 Dec 2026 15:09:27 +0800",
-     "summary": "当地时间28日，美国总统特朗普在社交媒体平台“真实社交”上发文表示，美国军方已对古巴 无人机 和导弹项目发动精确打击。 特朗普称，已摧毁哈瓦那港的军事设施和海军造船厂。 特朗普表示，对古巴的打击完全成功，所有进攻性武器均已被摧毁。如果古巴对美国采取任何进攻性行动，将遭到更强大、更严厉的打击。 （文章来源：央视新闻客户端）",
+     "summary": "当地时间28日，美国总统特朗普在社交媒体平台“真实社交”上发文表示，在他的命令下，美国军方已对古巴发动精确打击，摧毁其进攻性 无人机 和导弹项目。 特朗普称，美军已摧毁哈瓦那港的军事设施和海军造船厂。古巴一直在哈瓦那港建造、组装和测试各类攻击型 无人机 ，“这些 无人机 可能直接威胁美国”。 特朗普称，美军对古巴的打击取得“完全成功”，所有进攻性武器均已被摧毁。如果古巴对美国采取任何进攻性行动，将遭到更强大、更严厉的打击。“我们已子弹上膛、准备就绪！” 特朗普称，古巴不能建造和储存强大武器。 （文章来源：央视新闻客户端）",
      "source": "东方财富资讯",
      "zh": "特朗普称美军已对古巴发动精确打击"
     },
@@ -2200,14 +2280,6 @@ window.INDUSTRY_DATA = {
      "summary": "为进一步指导各级人民法院依法审理涉金融领域案件，依法惩治违法犯罪，妥善化解矛盾纠纷，不断筑牢金融安全法治屏障，服务防范化解金融风险，同时充分发挥司法裁判规范、 教育 、引领功能，促进金融市场健康发展，今天， 最高人民法院发布6件维护金融安全专题指导性案例，涉及非法经营犯罪、金融机构破产清算、上市公司退市、操纵证券市场行政处罚等领域的法律适用 ，以及证券虚假陈述责任纠纷的批量实质性化解等社会高度关注的问题。 本次发布具有 两个“首次” 特点，既是最高人民法院首次发布维护金融安全专题的指导性案例，也是首次发布调解类指导性案例，有以下三个方面的意义： 一是依法严惩金融领域违法犯罪。 依法严厉打击金融",
      "source": "东方财富资讯",
      "zh": "涉非法经营犯罪、上市公司退市等 最高法发布指导性案例"
-    },
-    {
-     "title": "A股三大指数涨跌不一 成交额不足1.2万亿 光纤概念涨幅居前",
-     "link": "https://finance.eastmoney.com/news/1345,202612283965565365.html",
-     "pubDate": "Mon, 28 Dec 2026 15:00:35 +0800",
-     "summary": "A股三大指数今日涨跌不一，截止收盘，沪指跌0.11%，收报3553.67点；深证成指跌0.34%，收报10274.88点；创业板指涨0.23%，收报2194.40点。沪深京三市成交额仅有1.14万亿，较上一交易日缩量近千亿。 行业板块涨少跌多，玻璃玻纤、稀土、房屋建设板块涨幅居前，酒店餐饮、贵金属、教育、乘用车、影视院线板块跌幅居前。 个股方面，上涨股票数量超过2000只，逾50只股票涨停。光纤概念股涨幅居前，长进光子20cm涨停，通鼎互联、永鼎股份、浙江众成、法尔胜涨停。 今日要闻 特朗普发文称不会签署芯片管制法案 因为它“没有必要”且会严重损害美中关系 美国总统特朗普当地时间27日在社交媒",
-     "source": "东方财富资讯",
-     "zh": "A股三大指数涨跌不一 成交额不足1.2万亿 光纤概念涨幅居前"
     },
     {
      "title": "Elon Musk says SpaceX will transfer two shares to more children 'as soon as possible'",
@@ -2224,22 +2296,6 @@ window.INDUSTRY_DATA = {
      "summary": "高盛预计，2027年美国经济将在增长温和、通胀回落中避免衰退，AI仍是投资主引擎，美联储政策有望从加息转向降息。 高盛经济学家David Mericle在12月27日发布的报告中预计， 美联储将在2027年1月再加息25个基点，至4.25%-4.5%，并于11月首次降息。 相比之下，债券市场目前定价还将加息约两次半。高盛认为美联储的实际立场将比市场预期温和，并预计2年期美债收益率在2027年下行，该收益率目前为4.86%。 通胀是这一判断的关键。高盛预计，随着关税、伊朗战争能源冲击和AI相关价格压力消退，核心PCE通胀将在2027年底降至2.4%，低于联邦公开市场委员会（FOMC）2.7%的预",
      "source": "华尔街见闻",
      "zh": "高盛2027年美国经济十大判断：AI通胀压力消退、美联储11月转向降息、衰退风险升至20%......"
-    },
-    {
-     "title": "抄底资金进场！直线拉升 20%涨停！这一赛道集体异动",
-     "link": "https://stock.eastmoney.com/news/11148,202612283965562035.html",
-     "pubDate": "Mon, 28 Dec 2026 14:46:48 +0800",
-     "summary": "光 通信 概念股集体反弹！ A股光 通信 概念股今日（12月28日）集体走强， 长进光子 盘中直线拉升至 20%涨停 ， 通鼎互联 、 浙江众成 、 法尔胜 、 永鼎股份 10%涨停， 天邑股份 、 长飞光纤 、 远东股份 、 长盈通 、 通光线缆 、 亨通光电 、 仕佳光子 等亦纷纷冲高。 市场分析人士指出，光 通信 概念股此前经历多日调整，部分资金选择入场抄底；与此同时，多家机构发布报告，表示看好光通信全链条发展前景。 从今日主力资金净流入数据来看，确实有资金入场抄底。 东方财富 数据显示，截至14:20，主力资金净流入的前三大概念板块分别为光纤、 通信技术 、光通信，分别净流入 26.9",
-     "source": "东方财富资讯",
-     "zh": "抄底资金进场！直线拉升 20%涨停！这一赛道集体异动"
-    },
-    {
-     "title": "中国人民银行法修改拟明确宏观审慎管理目标",
-     "link": "https://finance.eastmoney.com/news/1350,202612283965556922.html",
-     "pubDate": "Mon, 28 Dec 2026 14:43:57 +0800",
-     "summary": "记者12月28日从十四届全国人大常委会第二十六次会议获悉，中国人民 银行 法修改拟增加宏观审慎管理目标的内容、完善中国人民 银行 的职责等。 今年6月，全国人大常委会会议对中国人民 银行 法修订草案进行了初次审议，会后草案向社会公开征求意见。有意见认为，除制定和执行货币政策外，进行宏观审慎管理是中国人民银行的另一项重要职责，建议明确宏观审慎管理目标的内容。对此，提请本次会议审议的草案增加规定，宏观审慎管理目标是维护金融体系的整体健康与稳定，防范处置系统性金融风险。 据悉，有的人大代表、部门、地方和社会公众提出，根据有关规定，中国人民银行有负责金融科技相关工作、指导金融业 网络安全 和信息化工作",
-     "source": "东方财富资讯",
-     "zh": "中国人民银行法修改拟明确宏观审慎管理目标"
     },
     {
      "title": "A股三大股指午后震荡盘整，光模块反弹，网络安全活跃，国债全线上扬，恒科指跌超3%，智谱跌近15%",
@@ -2274,6 +2330,14 @@ window.INDUSTRY_DATA = {
      "zh": "主体性成长指南｜16 掌声与嘘声，都是外界噪声"
     },
     {
+     "title": "那些帮患者筹款的人｜穿梭在病房里的人",
+     "link": "http://www.eeo.com.cn/2026/1228/1143168.shtml",
+     "pubDate": "Mon, 28 Dec 2026 14:18:00 +0800",
+     "summary": "一条求助链接能传多远，关系着一个家庭能筹到多少医药费，也关系着筹款顾问能拿到多少奖金。点开链接、给患者捐钱的人，也可能成为水滴公司的保险客户。",
+     "source": "经济观察网",
+     "zh": "那些帮患者筹款的人｜穿梭在病房里的人"
+    },
+    {
      "title": "陈春花：资源共通，让资源在共生中生长的价值创造",
      "link": "http://www.eeo.com.cn/2026/1228/1143086.shtml",
      "pubDate": "Mon, 28 Dec 2026 14:16:21 +0800",
@@ -2298,60 +2362,12 @@ window.INDUSTRY_DATA = {
      "zh": "中欧混动出口有进展，欧盟为何另筑防线"
     },
     {
-     "title": "15名新广告人和他们的伙伴｜我和我的AI搭子",
-     "link": "http://www.eeo.com.cn/2026/1228/1143082.shtml",
-     "pubDate": "Mon, 28 Dec 2026 14:10:20 +0800",
-     "summary": "12月，前沿模型依然反复让人们“震惊瘫坐”。大模型GPT-6.3Astra的发布无疑是震撼级的，国内也有Mini－MaxM4这样颇受好评的模型发布。每一次模型发布，都会在这间位于成都高新区的办公室里引起讨论。",
-     "source": "经济观察网",
-     "zh": "15名新广告人和他们的伙伴｜我和我的AI搭子"
-    },
-    {
-     "title": "君子之交，求同存异",
-     "link": "http://www.eeo.com.cn/2026/1228/1143081.shtml",
-     "pubDate": "Mon, 28 Dec 2026 14:09:51 +0800",
-     "summary": "世间万物，皆处于一种奇妙的张力之中：“你中有我，我中有你”，却又各自独立、参差多态。",
-     "source": "经济观察网",
-     "zh": "君子之交，求同存异"
-    },
-    {
-     "title": "小鹏加速芯片外供，拓展至重载运输",
-     "link": "https://wallstreetcn.com/articles/3789032",
-     "pubDate": "Mon, 28 Dec 2026 14:01:26 +0800",
-     "summary": "继大众汽车之后，小鹏自研的图灵AI芯片迎来了新的合作伙伴。 12月28日，小鹏集团宣布，旗下极睿智芯与斯年智驾、均胜电子旗下均联智行签署战略合作框架协议，将联合开发高算力域控制器，并推出L4级重载自动驾驶解决方案，率先在干线物流、封闭及限定作业场景推进商业化落地。 这也是小鹏旗下芯片公司极睿智芯首次公开亮相。小鹏方面表示，极睿智芯是集团芯片业务对外商业化的主体，专注于大模型端侧推理，面向外部客户提供AI芯片及相关解决方案。 按照此次合作分工，极睿智芯负责提供芯片及算力平台，均联智行承担域控制器设计、软硬件集成及生产交付，斯年智驾则负责自动驾驶算法、应用软件开发及客户验证。 除重载车辆的自动驾驶",
-     "source": "华尔街见闻",
-     "zh": "小鹏加速芯片外供，拓展至重载运输"
-    },
-    {
      "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
      "link": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
      "pubDate": "Mon, 28 Dec 2026 06:00:01 GMT",
      "summary": "The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.",
      "source": "CNBC",
      "zh": "How the world’s super rich are investing in 2027 — and what they’re avoiding"
-    },
-    {
-     "title": "SK hynix begins mass production of 8-High HBM4E with over 16Gbps speeds",
-     "link": "https://seekingalpha.com/news/4686764-k-hynix-begins-mass-production-of-8-high-hbm4e-with-over-16gbps-speeds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 00:59:59 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SK hynix begins mass production of 8-High HBM4E with over 16Gbps speeds"
-    },
-    {
-     "title": "China's industrial profit growth slows sharply in November; Jan-Nov FDI drops 4.6% Y/Y",
-     "link": "https://seekingalpha.com/news/4686762-china-industrial-profit-growth-slows-sharply-in-november-jan-nov-fdi-drops-46-yy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 00:40:46 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "China's industrial profit growth slows sharply in November; Jan-Nov FDI drops 4.6% Y/Y"
-    },
-    {
-     "title": "Google bars Gemini from helping crack encryption",
-     "link": "https://seekingalpha.com/news/4686767-google-bars-gemini-from-helping-crack-encryption?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 00:39:44 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Google bars Gemini from helping crack encryption"
     },
     {
      "title": "The silent epidemic unleashed by heat",
@@ -2373,25 +2389,9 @@ window.INDUSTRY_DATA = {
      "title": "China puts brakes on infrastructure spending splurge",
      "link": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
      "pubDate": "Mon, 28 Dec 2026 05:00:02 GMT",
-     "summary": "Slowdown in public investment leaves the world’s second-largest economy dependent on exports for growth",
+     "summary": "Slowdown in investment comes as world’s second-largest economy relies heavily on exports for growth",
      "source": "Financial Times",
      "zh": "China puts brakes on infrastructure spending splurge"
-    },
-    {
-     "title": "比亚迪给智驾收费出了道难题",
-     "link": "https://wallstreetcn.com/articles/3789027",
-     "pubDate": "Mon, 28 Dec 2026 12:48:30 +0800",
-     "summary": "作者 | 周智宇 宣布给海鸥和秦PLUS免费推城区领航的这一天，比亚迪又和地平线站回了一起。 12月27日晚间，比亚迪宣布向300万名天神之眼C用户分批免费推送城市领航（视觉版），且终身不收软件费。按排期，海鸥、秦PLUS等入门车型里符合条件的存量车，明年一季度也将陆续用上城区领航，背后挑大梁的是比亚迪自研的新一代MoE架构。 同一天挂上港交所的公告，把视线拉回了两天前。12月25日，比亚迪已与地平线签下五年战略合作框架，并拟出资最高约7.8亿港元、按近期汇率折合约人民币6.7亿元，认购这家股价刚跌破发行价的芯片商增发新股与权证。 上一次两家公司如此高调同框，还是2024年北京车展前夕，一向很",
-     "source": "华尔街见闻",
-     "zh": "比亚迪给智驾收费出了道难题"
-    },
-    {
-     "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-     "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-     "pubDate": "Mon, 28 Dec 2026 04:04:59 GMT",
-     "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
-     "source": "CNBC",
-     "zh": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds"
     }
    ]
   },

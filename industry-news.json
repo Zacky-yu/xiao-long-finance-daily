@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/29 06:12:02",
+ "generated_at": "2026/12/29 06:32:07",
  "recent_days": 7,
  "industries": [
   {
@@ -257,6 +257,22 @@
    "total": 9,
    "items": [
     {
+     "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
+     "link": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
+     "pubDate": "Mon, 28 Dec 2026 22:22:59 +0000",
+     "summary": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Research. Abstract: “Cu–Cu hybrid bonding at reduced thermal budgets depends critically on reliable grain intermixing across the bonding interface. Yet interfacia",
+     "source": "Semiconductor Engineering",
+     "zh": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)"
+    },
+    {
+     "title": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
+     "link": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/",
+     "pubDate": "Mon, 28 Dec 2026 22:16:42 +0000",
+     "summary": "A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at University of California, Los Angeles (UCLA). Abstract Excerpt: “Cache-based side channels continue to pose a major security risk in contemporary computer syst",
+     "source": "Semiconductor Engineering",
+     "zh": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)"
+    },
+    {
      "title": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)",
      "link": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/",
      "pubDate": "Mon, 28 Dec 2026 22:08:54 +0000",
@@ -479,22 +495,6 @@
      "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI i",
      "source": "IEEE Spectrum 半导体",
      "zh": "Power-Hungry Data Centers Welcome Analog Chips in 2027"
-    },
-    {
-     "title": "What Do You Want to Build This Holiday?",
-     "link": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
-     "pubDate": "Thu, 24 Dec 2026 17:16:22 +0000",
-     "summary": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp. The post What Do You Want to Build This Holiday? appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "What Do You Want to Build This Holiday?"
-    },
-    {
-     "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
-     "link": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
-     "pubDate": "Thu, 24 Dec 2026 12:05:53 +0000",
-     "summary": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared",
-     "source": "EE Times",
-     "zh": "Spain’s Tech Investment Chief Outlines a Photonics Strategy"
     }
    ]
   },
@@ -649,6 +649,14 @@
    "total": 5,
    "items": [
     {
+     "title": "The Genesis GV70 EV beat its EPA range, but how does it fare against luxury rivals?",
+     "link": "https://electrek.co/2026/12/28/genesis-gv70-ev-beats-epa-range-can-it-keep-up-with-luxury-rivals/",
+     "pubDate": "Mon, 28 Dec 2026 22:19:11 +0000",
+     "summary": "The 2027 Genesis Electrified GV70 may drive a bit further than its official EPA numbers suggest. Here’s how it compares to other luxury electric SUVs in the real world. more…",
+     "source": "Electrek",
+     "zh": "The Genesis GV70 EV beat its EPA range, but how does it fare against luxury rivals?"
+    },
+    {
      "title": "Chevy’s bigger electric SUV could be running out of time",
      "link": "https://electrek.co/2026/12/28/chevys-bigger-electric-suv-could-be-running-out-of-time/",
      "pubDate": "Mon, 28 Dec 2026 20:22:21 +0000",
@@ -719,14 +727,6 @@
      "summary": "BYD Executive Vice President Stella Li said the U.S. should invite it to invest and build locally.",
      "source": "InsideEVs",
      "zh": "BYD Exec Says The U.S. EV Market Needs More Competition, Not Protection"
-    },
-    {
-     "title": "Volkswagen’s next affordable EV has just been spotted for the first time [Images]",
-     "link": "https://electrek.co/2026/12/28/volkswagens-next-affordable-ev-spotted-images/",
-     "pubDate": "Mon, 28 Dec 2026 17:36:16 +0000",
-     "summary": "Volkswagen is preparing to introduce the ID. Up, which will be its smallest, most affordable electric car built with Rivian DNA. more…",
-     "source": "Electrek",
-     "zh": "Volkswagen’s next affordable EV has just been spotted for the first time [Images]"
     },
     {
      "title": "The Aptera Solar EV Went On A Road Trip. Here's How Much It Charged Itself",
@@ -1681,6 +1681,30 @@
    "total": 18,
    "items": [
     {
+     "title": "超越导师制度：组织如何配置社会化支持",
+     "link": "https://www.huxiu.com/article/4917844.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 06:09:42 +0800",
+     "summary": "本文来自微信公众号： 清华管理评论 ，责编：高菁阳，作者：郝雨、郑晓明 传统师带徒模式依赖物理共处与高频互动，假定导师可在单一关系中整合信息传递、行为示范与情感支持，但这一基础正被混合式办公的趋势削弱。本文强调社会化成效有赖于多元关系在功能上的互补与协同，梳理社会化关系的五种典型配置模式并提出设计建议，推动管理者从“安排好导师”转向系统设计员工社会化关系的配置体系。 当社会化不再自然发生 近年来，全球人力资源管理领域的研究与实践均显示，新员工组织融入正面临新的挑战。领英《2024年全球人才趋势报告》指出，远程与混合办公正在重塑组织协作与人际联接方式，使企业在用工灵活性与团队凝聚力之间面临持续张",
+     "source": "虎嗅",
+     "zh": "超越导师制度：组织如何配置社会化支持"
+    },
+    {
+     "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
+     "link": "https://news.ycombinator.com/item?id=51095001",
+     "pubDate": "Mon, 28 Dec 2026 21:52:42 +0000",
+     "summary": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network. After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running. So",
+     "source": "Hacker News",
+     "zh": "Show HN: Domegle – A decentralized, open-source Omegle alternative"
+    },
+    {
+     "title": "Hollywood Might Be Doomed",
+     "link": "https://moritz.so/thoughts/hollywood-might-be-doomed/",
+     "pubDate": "Mon, 28 Dec 2026 21:43:25 +0000",
+     "summary": "Article URL: https://moritz.so/thoughts/hollywood-might-be-doomed/ Comments URL: https://news.ycombinator.com/item?id=51094853 Points: 7 # Comments: 6",
+     "source": "Hacker News",
+     "zh": "Hollywood Might Be Doomed"
+    },
+    {
      "title": "Megaspeed now faces criminal charges in Singapore",
      "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
      "pubDate": "Mon, 28 Dec 2026 21:24:37 +0000",
@@ -1689,18 +1713,10 @@
      "zh": "Megaspeed now faces criminal charges in Singapore"
     },
     {
-     "title": "Federal law enforcement is trying to unmask anonymous online critics of ICE",
-     "link": "https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media",
-     "pubDate": "Mon, 28 Dec 2026 21:22:32 +0000",
-     "summary": "Article URL: https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media Comments URL: https://news.ycombinator.com/item?id=51094527 Points: 21 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "Federal law enforcement is trying to unmask anonymous online critics of ICE"
-    },
-    {
      "title": "Caldera – Abstract Strategy Game",
      "link": "https://github.com/TheImmortalPython/caldera-game",
      "pubDate": "Mon, 28 Dec 2026 21:13:19 +0000",
-     "summary": "Article URL: https://github.com/TheImmortalPython/caldera-game Comments URL: https://news.ycombinator.com/item?id=51094404 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://github.com/TheImmortalPython/caldera-game Comments URL: https://news.ycombinator.com/item?id=51094404 Points: 9 # Comments: 1",
      "source": "Hacker News",
      "zh": "Caldera – Abstract Strategy Game"
     },
@@ -1713,10 +1729,18 @@
      "zh": "Trump's attempts to prop up coal aren't working"
     },
     {
+     "title": "Fraude – Anthropic Wall of Shame",
+     "link": "https://edison-land.github.io/fraude/?lang=en",
+     "pubDate": "Mon, 28 Dec 2026 20:39:57 +0000",
+     "summary": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 36 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Fraude – Anthropic Wall of Shame"
+    },
+    {
      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
      "link": "https://lamaterial.com/p/x2-six-flags-investigation",
      "pubDate": "Mon, 28 Dec 2026 20:39:24 +0000",
-     "summary": "Article URL: https://lamaterial.com/p/x2-six-flags-investigation Comments URL: https://news.ycombinator.com/item?id=51093891 Points: 46 # Comments: 5",
+     "summary": "Article URL: https://lamaterial.com/p/x2-six-flags-investigation Comments URL: https://news.ycombinator.com/item?id=51093891 Points: 59 # Comments: 8",
      "source": "Hacker News",
      "zh": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders"
     },
@@ -1724,25 +1748,9 @@
      "title": "Check if Claude's trojan ran on your device",
      "link": "https://github.com/LayoutXML/Umber-Finch-check",
      "pubDate": "Mon, 28 Dec 2026 20:36:56 +0000",
-     "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 228 # Comments: 73",
+     "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 313 # Comments: 102",
      "source": "Hacker News",
      "zh": "Check if Claude's trojan ran on your device"
-    },
-    {
-     "title": "Beyond the Git bottleneck: scaling Git on any server",
-     "link": "https://www.source.dev/journal/beyond-the-git-bottleneck",
-     "pubDate": "Mon, 28 Dec 2026 20:36:38 +0000",
-     "summary": "Article URL: https://www.source.dev/journal/beyond-the-git-bottleneck Comments URL: https://news.ycombinator.com/item?id=51093845 Points: 20 # Comments: 4",
-     "source": "Hacker News",
-     "zh": "Beyond the Git bottleneck: scaling Git on any server"
-    },
-    {
-     "title": "Time to DeClaude",
-     "link": "https://de-claude.net/",
-     "pubDate": "Mon, 28 Dec 2026 20:36:07 +0000",
-     "summary": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 374 # Comments: 62",
-     "source": "Hacker News",
-     "zh": "Time to DeClaude"
     },
     {
      "title": "An attacker breached Ansible&apos;s automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)",
@@ -1911,14 +1919,6 @@
      "summary": "气候变化、栖息地丧失以及农业日益集约化，蜜蜂越来越难以找到其生存繁衍所需的多样化开花植物。花蜜主要提供糖分，而花粉则提供生长发育所必需的蛋白质、脂肪、维生素及其它营养素。在这些营养素中，被称为甾醇（sterols）的脂类化合物蜜蜂无法自身合成，必须从食物中获取。当天然花粉匮乏时，养蜂人会提供人工食物，但这些人工食物缺乏蜜蜂所需的特定甾醇组合。研究团队通过基因工程改造了酵母菌 Yarrowia lipolytica，合成精确比例平衡的六种甾醇。实验显示，食用改良酵母的蜂群成功发育至蛹期的幼虫数量最高可达对照组蜂群的 15 倍。",
      "source": "Solidot",
      "zh": "科学家识别蜜蜂食物中缺少的营养"
-    },
-    {
-     "title": "索尼 A7S IV 微单谍照曝光，消息称明年 1 月发布",
-     "link": "https://www.ithome.com/1/048/810.htm",
-     "pubDate": "Mon, 28 Dec 2026 15:21:29 GMT",
-     "summary": "IT之家 12 月 28 日消息，SonyAlphaRumors 今日发布了索尼 A7S IV（A7S4）的实机泄露照片，这款新品将搭载索尼 FX5 同款传感器（有效像素数 1660 万像素），采用与 A7R VI（A7R6）相同的外观设计，并配备容量更大的 NP-SA100 电池。 据悉， 这款相机将在一月份发布 ，机身顶部和背面均有清晰的“α7S IV”标识，机身顶部新增了“Tally 灯”（红色录制指示灯），按键支持背光照明，并配有专门的背光控制按钮（与索尼 A7R VI 相同）。 SAR 表示，有消息源透露，索尼 A7S IV 可能并非此次发布的唯一产品，据称还有一款新镜头，不过具体规",
-     "source": "IT之家",
-     "zh": "索尼 A7S IV 微单谍照曝光，消息称明年 1 月发布"
     }
    ]
   },
@@ -1928,6 +1928,30 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "ChatGPT could take its Spotify integration a step further with full music playback",
+     "link": "https://www.androidauthority.com/chatgpt-spotify-built-in-music-player-3750349/",
+     "pubDate": "Mon, 28 Dec 2026 22:25:00 +0000",
+     "summary": "Premium requirements remain unclear.",
+     "source": "Android Authority",
+     "zh": "ChatGPT could take its Spotify integration a step further with full music playback"
+    },
+    {
+     "title": "The Galaxy Z Fold9 lineup may bring back S Pen support",
+     "link": "https://www.gsmarena.com/the_galaxy_z_fold9_lineup_may_bring_back_s_pen_support-news-76084.php",
+     "pubDate": "Mon, 28 Dec 2026 23:21:02 +0100",
+     "summary": "Samsung dropped S Pen support with the Galaxy Z Fold7, having offered it on the Galaxy Z Fold3, Fold4, Fold5, and Fold6. Now, a new report suggests the company could bring back stylus support with the Galaxy Z Fold9 series. According to SammyGuru, references found in version 4.4.51.9 of the Samsung ",
+     "source": "GSMArena",
+     "zh": "The Galaxy Z Fold9 lineup may bring back S Pen support"
+    },
+    {
+     "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
+     "link": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
+     "pubDate": "Mon, 28 Dec 2026 22:15:19 +0000",
+     "summary": "The DoD today confirmed its decision to remove Chinese memory maker CXMT from its list of Chinese military companies. Here’s what that could mean for Apple’s RAM supply. more…",
+     "source": "9to5Mac",
+     "zh": "Department of Defense removes potential Apple memory supplier from military blocklist"
+    },
     {
      "title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
      "link": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/",
@@ -2041,14 +2065,6 @@
      "zh": "Galaxy Z Fold 9 seems likely to revive S Pen support, Samsung app hints"
     },
     {
-     "title": "WhatsApp is bringing post-quantum protection to iPhone users",
-     "link": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users/",
-     "pubDate": "Mon, 28 Dec 2026 18:29:12 +0000",
-     "summary": "WABetaInfo reports that WhatsApp is rolling out post-quantum encryption for individual chats, with some group chats also starting to receive the upgrade. Here are the details. more…",
-     "source": "9to5Mac",
-     "zh": "WhatsApp is bringing post-quantum protection to iPhone users"
-    },
-    {
      "title": "Samsung’s leaked Galaxy Studio headphones look a lot like Sony’s bestseller",
      "link": "https://9to5google.com/2026/12/28/samsung-galaxy-studio-headphones-leaked-images/",
      "pubDate": "Mon, 28 Dec 2026 18:24:02 +0000",
@@ -2151,22 +2167,6 @@
      "summary": "After revealing the phone’s design and color options last week, Honor has now revealed the launch date for the X90 Pro Max. The brand has also confirmed the phone’s battery and display specs. The Honor X90 Pro Max will debut in China on January 4, the company revealed in a Weibo post. Honor also con",
      "source": "GSMArena",
      "zh": "Honor X90 Pro Max with 7-inch display and 13,500mAh battery launching January 4"
-    },
-    {
-     "title": "Android’s file picker redesign also adds full-screen previews for PDFs, photos, and videos",
-     "link": "https://www.androidauthority.com/android-file-picker-preview-files-apk-teardown-3750264/",
-     "pubDate": "Mon, 28 Dec 2026 14:47:22 +0000",
-     "summary": "We found the previews in Android Canary 2612, where a long-press also shows you a file's key details.",
-     "source": "Android Authority",
-     "zh": "Android’s file picker redesign also adds full-screen previews for PDFs, photos, and videos"
-    },
-    {
-     "title": "Realme 17 Ultra shows up in real-life photos with its cooling fan case",
-     "link": "https://www.gsmarena.com/realme_17_ultra_shows_up_in_reallife_photos_with_its_cooling_fan_case-news-76080.php",
-     "pubDate": "Mon, 28 Dec 2026 14:33:02 +0100",
-     "summary": "Realme has been teasing the 17 Ultra for weeks, first confirming its existence alongside a new slogan, then revealing its design and colors. A tipster later claimed it would come with a very special case, and today, another tipster on X has shared real-life photos of the phone and that case, and the",
-     "source": "GSMArena",
-     "zh": "Realme 17 Ultra shows up in real-life photos with its cooling fan case"
     }
    ]
   },
@@ -2176,6 +2176,22 @@
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "美袭古巴冲击“圣诞行情”，美股三大指数收跌，芯片股逆势收涨，美元走强，大宗商品承压",
+     "link": "https://wallstreetcn.com/articles/3789038",
+     "pubDate": "Tue, 29 Dec 2026 06:26:16 +0800",
+     "summary": "美国对古巴发动军事打击，叠加美国芯片出口限制，令圣诞假期归来的美股承压。美股三大指数周一全线收跌，科技股承压，纳斯达克跌幅居前，但半导体板块逆势反弹，限制了市场整体跌幅。 标普500收于7,418.97点，跌0.16%；纳斯达克综合指数收于25,090.63点，跌0.38%；道琼斯工业平均指数收于50,481.92点，跌0.11%。电信与可选消费板块跌幅靠前，能源与必需消费板块相对抗跌，芯片指数逆势上涨0.84%。 美股在12月23日、24日连续两天收涨后转向回落，当天跌幅有限，与年末假期的清淡交投有关。两件事在同一时间压住风险偏好：美军对古巴发动军事打击，以及特朗普决定不签署但允许AI芯片出",
+     "source": "华尔街见闻",
+     "zh": "美袭古巴冲击“圣诞行情”，美股三大指数收跌，芯片股逆势收涨，美元走强，大宗商品承压"
+    },
+    {
+     "title": "Southland secures NYSE American compliance extension through March 2028",
+     "link": "https://seekingalpha.com/news/4687059-southland-secures-nyse-american-compliance-extension-through-march-2028?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 17:24:30 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Southland secures NYSE American compliance extension through March 2028"
+    },
     {
      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
      "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
@@ -2297,14 +2313,6 @@
      "zh": "ARMOUR Residential REIT declares $0.24 dividend"
     },
     {
-     "title": "First Trust Enhanced Short Maturity ETF declares $0.215 dividend",
-     "link": "https://seekingalpha.com/news/4687051-first-trust-enhanced-short-maturity-etf-declares-0_215-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 16:19:30 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "First Trust Enhanced Short Maturity ETF declares $0.215 dividend"
-    },
-    {
      "title": "全球市场：美股三大指数收跌 加密货币、存储概念走低 金龙指数跌近3%",
      "link": "https://stock.eastmoney.com/news/11784,202612293966109878.html",
      "pubDate": "Tue, 29 Dec 2026 05:15:36 +0800",
@@ -2399,14 +2407,6 @@
      "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
      "source": "MarketWatch",
      "zh": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?"
-    },
-    {
-     "title": "美袭古巴重创邮轮股，比特币同步下跌，美元走强，黄金不涨反跌，原油冲高回落",
-     "link": "https://wallstreetcn.com/articles/3789064",
-     "pubDate": "Tue, 29 Dec 2026 03:02:38 +0800",
-     "summary": "美国对古巴发动军事打击，令全球金融市场在年末假期交易周遭遇新的地缘政治冲击。全球股市普遍承压，比特币同步下跌，美元走强，而黄金不涨反跌、原油短暂冲高后回落。市场的反应显示，投资者正在寻求流动性和美元资产，而非全面涌向传统避险资产。 全球股市承压，年末清淡交易放大波动 美东时间12月28日周一，全球股市普遍走低。MSCI全球股票指数下跌0.34%，新兴市场股票指数跌1%。亚洲市场中，日经225指数收跌0.49%，亚太地区（除日本）股指跌0.72%；欧洲斯托克600指数则逆势上涨0.44%，一定程度上受其科技股权重较低影响。 美股回落，三大指数集体低开。不过，市场下跌并非完全由古巴局势驱动。特朗普",
-     "source": "华尔街见闻",
-     "zh": "美袭古巴重创邮轮股，比特币同步下跌，美元走强，黄金不涨反跌，原油冲高回落"
     },
     {
      "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",

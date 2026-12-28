@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/29 06:32:07",
+ "generated_at": "2026/12/29 06:51:56",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+     "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+     "pubDate": "Mon, 28 Dec 2026 22:30:28 +0000",
+     "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+     "source": "TechCrunch AI",
+     "zh": "AI’s gift to workers in 2027 could be more security holes to patch"
+    },
     {
      "title": "What Is a Token Factory? How It Works, Costs and Limits",
      "link": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
@@ -239,14 +247,6 @@
      "summary": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens. Version 1.1.0 reports 18.95% on GSM8K and 79.40% on SciQ. We check the numbers, the training code and how it compares with small-model peers. The post Meet Superintelligence 1: A 72.9M Reasoning ",
      "source": "MarkTechPost",
      "zh": "Meet Superintelligence 1: A 72.9M Reasoning Model"
-    },
-    {
-     "title": "把VLA当工具，具身大脑如何下令？南洋理工双系统协作指南",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752644&idx=3&sn=384cef0e22fdaf922cec98e57aa8d904",
-     "pubDate": "Sun, 27 Dec 2026 15:00:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "把VLA当工具，具身大脑如何下令？南洋理工双系统协作指南"
     }
    ]
   },
@@ -256,6 +256,22 @@
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+     "link": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
+     "pubDate": "Mon, 28 Dec 2026 22:41:38 +0000",
+     "summary": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al. Abstract Excerpt: “We present ALDTwin, a hybrid physics-ba",
+     "source": "Semiconductor Engineering",
+     "zh": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)"
+    },
+    {
+     "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+     "link": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
+     "pubDate": "Mon, 28 Dec 2026 22:32:18 +0000",
+     "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent co",
+     "source": "Semiconductor Engineering",
+     "zh": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)"
+    },
     {
      "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
      "link": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
@@ -287,14 +303,6 @@
      "summary": "A new technical paper titled “StimForge: Branched Simulator-in-the-Loop Reinforcement Learning for Coverage Closure” was published by researchers at University of Southern California (USC). Abstract Excerpt: “Coverage closure, i.e., writing and refining stimulus until the coverage of a design under ",
      "source": "Semiconductor Engineering",
      "zh": "Improving Coverage Closure In Functional Verification Using Reinforcement Learning (USC)"
-    },
-    {
-     "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
-     "link": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
-     "pubDate": "Mon, 28 Dec 2026 21:46:35 +0000",
-     "summary": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University. Abstract Excerpt: “Contemporary large language models (LLMs) exhibit heterogeneous memory access patterns: bulk sequential",
-     "source": "Semiconductor Engineering",
-     "zh": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)"
     },
     {
      "title": "Silicon carbide UV single-photon detector with record-low dark count rate",
@@ -487,14 +495,6 @@
      "summary": "Kevin Berghoff is co-founder and CEO of QuantumDiamonds, where he leads commercial strategy, fundraising and partnerships. Before starting the company he was a consultant at McKinsey & Company, advising high-technology companies on growth strategy. He holds a master’s in international management, an",
      "source": "SemiWiki",
      "zh": "CEO Interview with Kevin Berghoff of QuantumDiamonds"
-    },
-    {
-     "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-     "link": "https://spectrum.ieee.org/analog-ai-chips",
-     "pubDate": "Sat, 26 Dec 2026 15:00:02 +0000",
-     "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI i",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "Power-Hungry Data Centers Welcome Analog Chips in 2027"
     }
    ]
   },
@@ -1553,6 +1553,14 @@
      "zh": "Microsoft to disable Exchange Online basic auth by default in January"
     },
     {
+     "title": "A Tour of Hacktivism in the United States",
+     "link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+     "pubDate": "Mon, 28 Dec 2026 14:30:00 GMT",
+     "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
+     "source": "Dark Reading",
+     "zh": "A Tour of Hacktivism in the United States"
+    },
+    {
      "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
      "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
      "pubDate": "Mon, 28 Dec 2026 14:00:00 GMT",
@@ -1657,14 +1665,6 @@
      "zh": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks"
     },
     {
-     "title": "Healthcare Gets New AI-Focused Playbooks",
-     "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
-     "pubDate": "Wed, 23 Dec 2026 18:49:38 GMT",
-     "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
-     "source": "Dark Reading",
-     "zh": "Healthcare Gets New AI-Focused Playbooks"
-    },
-    {
      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
      "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
      "pubDate": "Mon, 21 Dec 2026 23:05:56 +0000",
@@ -1681,12 +1681,28 @@
    "total": 18,
    "items": [
     {
+     "title": "三星三防手机 Galaxy XCover 8 渲染图曝光：改用高通芯片、8 年安卓更新",
+     "link": "https://www.ithome.com/1/048/814.htm",
+     "pubDate": "Mon, 28 Dec 2026 22:41:16 GMT",
+     "summary": "IT之家 12 月 29 日消息，科技媒体 SammyGuru 昨日（12 月 28 日）发布博文，分享了一组渲染图，并曝光了三星三防手机 Galaxy XCover 8 更多规格信息。 这款机型定位低于本月早些时候曝光的 Galaxy XCover 8 Pro Scan，面向想要坚固手机、又不愿为专用扫描器额外付费的企业团队。 外观方面，Galaxy XCover 8 沿用 Galaxy XCover7 设计方案，新机的黑色斜纹背壳已被取消，换成灰色面板，上面有五条竖向长纹，纹路不再铺满整个背板。 机身顶部采用类似 S2 Ultra 的摄像头模组，品牌标志也由底部移到了顶部。后置单摄周围和侧",
+     "source": "IT之家",
+     "zh": "三星三防手机 Galaxy XCover 8 渲染图曝光：改用高通芯片、8 年安卓更新"
+    },
+    {
      "title": "超越导师制度：组织如何配置社会化支持",
      "link": "https://www.huxiu.com/article/4917844.html?f=rss",
      "pubDate": "Tue, 29 Dec 2026 06:09:42 +0800",
      "summary": "本文来自微信公众号： 清华管理评论 ，责编：高菁阳，作者：郝雨、郑晓明 传统师带徒模式依赖物理共处与高频互动，假定导师可在单一关系中整合信息传递、行为示范与情感支持，但这一基础正被混合式办公的趋势削弱。本文强调社会化成效有赖于多元关系在功能上的互补与协同，梳理社会化关系的五种典型配置模式并提出设计建议，推动管理者从“安排好导师”转向系统设计员工社会化关系的配置体系。 当社会化不再自然发生 近年来，全球人力资源管理领域的研究与实践均显示，新员工组织融入正面临新的挑战。领英《2024年全球人才趋势报告》指出，远程与混合办公正在重塑组织协作与人际联接方式，使企业在用工灵活性与团队凝聚力之间面临持续张",
      "source": "虎嗅",
      "zh": "超越导师制度：组织如何配置社会化支持"
+    },
+    {
+     "title": "Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]",
+     "link": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer",
+     "pubDate": "Mon, 28 Dec 2026 22:04:21 +0000",
+     "summary": "Article URL: https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer Comments URL: https://news.ycombinator.com/item?id=51095170 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]"
     },
     {
      "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
@@ -1700,7 +1716,7 @@
      "title": "Hollywood Might Be Doomed",
      "link": "https://moritz.so/thoughts/hollywood-might-be-doomed/",
      "pubDate": "Mon, 28 Dec 2026 21:43:25 +0000",
-     "summary": "Article URL: https://moritz.so/thoughts/hollywood-might-be-doomed/ Comments URL: https://news.ycombinator.com/item?id=51094853 Points: 7 # Comments: 6",
+     "summary": "Article URL: https://moritz.so/thoughts/hollywood-might-be-doomed/ Comments URL: https://news.ycombinator.com/item?id=51094853 Points: 13 # Comments: 12",
      "source": "Hacker News",
      "zh": "Hollywood Might Be Doomed"
     },
@@ -1732,7 +1748,7 @@
      "title": "Fraude – Anthropic Wall of Shame",
      "link": "https://edison-land.github.io/fraude/?lang=en",
      "pubDate": "Mon, 28 Dec 2026 20:39:57 +0000",
-     "summary": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 36 # Comments: 0",
+     "summary": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 67 # Comments: 7",
      "source": "Hacker News",
      "zh": "Fraude – Anthropic Wall of Shame"
     },
@@ -1740,17 +1756,9 @@
      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
      "link": "https://lamaterial.com/p/x2-six-flags-investigation",
      "pubDate": "Mon, 28 Dec 2026 20:39:24 +0000",
-     "summary": "Article URL: https://lamaterial.com/p/x2-six-flags-investigation Comments URL: https://news.ycombinator.com/item?id=51093891 Points: 59 # Comments: 8",
+     "summary": "Article URL: https://lamaterial.com/p/x2-six-flags-investigation Comments URL: https://news.ycombinator.com/item?id=51093891 Points: 65 # Comments: 11",
      "source": "Hacker News",
      "zh": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders"
-    },
-    {
-     "title": "Check if Claude's trojan ran on your device",
-     "link": "https://github.com/LayoutXML/Umber-Finch-check",
-     "pubDate": "Mon, 28 Dec 2026 20:36:56 +0000",
-     "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 313 # Comments: 102",
-     "source": "Hacker News",
-     "zh": "Check if Claude's trojan ran on your device"
     },
     {
      "title": "An attacker breached Ansible&apos;s automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)",
@@ -1881,14 +1889,6 @@
      "zh": "Epic 喜加一：原价 198 元《异形：隔离》游戏免费领取"
     },
     {
-     "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-     "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
-     "pubDate": "Mon, 28 Dec 2026 16:00:00 +0000",
-     "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
-     "source": "TechCrunch",
-     "zh": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield"
-    },
-    {
      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
      "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
      "pubDate": "Mon, 28 Dec 2026 16:00:00 +0000",
@@ -1928,6 +1928,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Moto Razr Flex 27 teaser takes a jab at the iPhone Duo with a giant apple",
+     "link": "https://www.androidauthority.com/razr-flex-apple-3750346/",
+     "pubDate": "Mon, 28 Dec 2026 22:33:49 +0000",
+     "summary": "The iPhone Duo may have a larger footprint than the Razr Flex, but come ON.",
+     "source": "Android Authority",
+     "zh": "Moto Razr Flex 27 teaser takes a jab at the iPhone Duo with a giant apple"
+    },
     {
      "title": "ChatGPT could take its Spotify integration a step further with full music playback",
      "link": "https://www.androidauthority.com/chatgpt-spotify-built-in-music-player-3750349/",
@@ -2145,14 +2153,6 @@
      "zh": "Samsung Galaxy Buds Active may arrive without wireless charging support"
     },
     {
-     "title": "Factory resetting your old Google Home speaker could leave it unusable",
-     "link": "https://www.androidauthority.com/google-home-mini-factory-reset-setup-bug-3750287/",
-     "pubDate": "Mon, 28 Dec 2026 16:36:32 +0000",
-     "summary": "An authentication bug is affecting Google's first-generation smart speakers.",
-     "source": "Android Authority",
-     "zh": "Factory resetting your old Google Home speaker could leave it unusable"
-    },
-    {
      "title": "The Leica Q3 43 Monochrom: incredible sensor, sharp lens. Any questions?",
      "link": "https://www.dpreview.com/photography/the-leica-q3-43-monochrom-incredible-sensor-sharp-lens-any-questions/",
      "pubDate": "Mon, 28 Dec 2026 16:04:49 +0000",
@@ -2177,6 +2177,70 @@
    "total": 13,
    "items": [
     {
+     "title": "佛州古巴裔市长：美国袭击古巴令当地民众“深受触动”",
+     "link": "https://finance.eastmoney.com/news/1351,202612293966125178.html",
+     "pubDate": "Tue, 29 Dec 2026 06:39:44 +0800",
+     "summary": "据华尔街日报，美国佛罗里达州南部城市海厄利亚共和党籍市长布莱恩·卡尔沃表示，特朗普授权对古巴发动袭击的决定令当地民众“深受触动”。该市约75%的居民拥有古巴血统。卡尔沃表示：“第一步已经迈出……接下来就看看会发生什么。”海厄利亚及附近迈阿密的一些居民走上街头，庆祝此次袭击，并将其视为古巴有望迎来变革的一个进展信号。卡尔沃表示，他对此事的反应相对克制，因为许多人一直希望特朗普政府采取类似于此前美国军方突袭并抓获委内瑞拉强人马杜罗的行动。他说：“我认为人们多少有些期待美国采取更大规模的类似行动。这显然总比什么都不做要好，但这也正是让我有所保留的地方。我认为，接下来最大的压力将通过外交渠道施加。” ",
+     "source": "东方财富股票",
+     "zh": "佛州古巴裔市长：美国袭击古巴令当地民众“深受触动”"
+    },
+    {
+     "title": "年内增长两成多，旅游列车如何更好驶向“下一站”",
+     "link": "https://finance.eastmoney.com/news/1355,202612293966124857.html",
+     "pubDate": "Tue, 29 Dec 2026 06:39:27 +0800",
+     "summary": "新华财经北京12月29日电（记者叶昊鸣、向定杰、吉宁） 来自中国国家铁路集团有限公司的最新数据显示，今年以来，全国铁路累计开行旅游列车 3526列 ， 同比增长23.8% ；发送以旅游为主要目的的旅客 14.4亿人次 ，占全国铁路总客流的34.3%。 从只负责运送旅客到承载一段旅途生活，从卖出一张车票到带动一系列消费，快速升温的旅游列车，正变身流动文旅空间，串联沿线资源、激活消费潜力，持续拓展文旅融合新场景。 一列火车，带来丰富体验 12月22日20时许，北京站1站台。“东方之旅·霞客号”首发列车缓缓驶出，一路北上，在岁末开启一场穿越林海雪原的北国冰雪慢旅行。 这趟列车串联长春、伊春、哈尔滨、",
+     "source": "东方财富股票",
+     "zh": "年内增长两成多，旅游列车如何更好驶向“下一站”"
+    },
+    {
+     "title": "引进首店超5000家 北京消费“上新”又“出圈”",
+     "link": "https://finance.eastmoney.com/news/11362,202612293966124634.html",
+     "pubDate": "Tue, 29 Dec 2026 06:37:55 +0800",
+     "summary": "新华财经北京12月29日电（记者吉宁） 5年来，北京 累计引进各类首店超5000家 ，今年以来举办首发、首秀、首展活动千余场，这是记者28日从北京召开的新闻发布会获得的信息。 北京市商务局副局长卢慧玲表示，5000余家首店中 全球首店、亚洲首店等高能级首店763家 ，国际品牌在京布局由单一门店向地区总部、研发中心延伸，累计认定跨国公司地区总部289家、外资研发中心367家。 一家家首店、一场场首发活动，连着千家万户的日常消费，也串联起生产、流通、消费各环节。 5000余家首店的背后，不只是市场规模扩大，更是全球资源集聚、消费供给创新、空间载体提质和服务环境优化的 综合 体现，成为观察北京经济活",
+     "source": "东方财富股票",
+     "zh": "引进首店超5000家 北京消费“上新”又“出圈”"
+    },
+    {
+     "title": "据报道 SK海力士计划在2027年推出3D堆叠DRAM原型",
+     "link": "https://finance.eastmoney.com/news/1351,202612293966124283.html",
+     "pubDate": "Tue, 29 Dec 2026 06:37:54 +0800",
+     "summary": "据报道， SK海力士 计划在2027年推出3D堆叠DRAM原型。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "据报道 SK海力士计划在2027年推出3D堆叠DRAM原型"
+    },
+    {
+     "title": "Anthropic据报绕过算力中间商 直签52亿美元十年租约 Fluidstack转向自建数据中心",
+     "link": "https://stock.eastmoney.com/news/1611,202612293966124452.html",
+     "pubDate": "Tue, 29 Dec 2026 06:37:03 +0800",
+     "summary": "AI算力需求的爆发式增长，正在重塑整个 数据中心 产业链的利益格局。随着工程延期、成本超支等问题浮出水面， Anthropic 开始绕过算力中间商，直接向 数据中心 开发商锁定长期产能。 据The Information周一报道， Anthropic 已与美国 数据中心 开发商Cipher Digital达成协议，将在 云计算 服务商Fluidstack现有的十年租约到期后，直接接手其位于得克萨斯州的Barber Lake数据中心。根据Cipher此前披露的文件，这份新增的十年租约预计将带来约52亿美元的合同收入 这笔交易背后，是AI基础设施建设面临的现实困境。据报道，由Fluidstack参",
+     "source": "东方财富股票",
+     "zh": "Anthropic据报绕过算力中间商 直签52亿美元十年租约 Fluidstack转向自建数据中心"
+    },
+    {
+     "title": "特朗普：美对古军事行动目标达成 威胁古巴勿报复",
+     "link": "https://finance.eastmoney.com/news/1959,202612293966124568.html",
+     "pubDate": "Tue, 29 Dec 2026 06:37:00 +0800",
+     "summary": "新华社华盛顿12月28日电（记者黄强徐剑梅） 美国总统特朗普28日在佛罗里达州海湖庄园举行的新闻发布会上说，美军当天凌晨对古巴发动了“精确打击”，军事行动的目标已达成。他同时威胁古巴不要试图报复，否则将遭受“毁灭性”打击。 特朗普说，此次行动由美军南方司令部实施，旨在“摧毁古巴导弹计划以及数量众多且威力强大的攻击型 无人机 ”。此次行动摧毁了所有预定目标，位于哈瓦那港的军事设施及海军造船厂内的进攻性武器已被彻底摧毁。 特朗普称，古巴一直在秘密开发一个武器计划，其中包括各类 无人机 、导弹以及无人水下攻击系统，这些武器将威胁美方舰船和 航运 通道。“美国将确保本土在西半球绝不会受到任何威胁。” ",
+     "source": "东方财富股票",
+     "zh": "特朗普：美对古军事行动目标达成 威胁古巴勿报复"
+    },
+    {
+     "title": "Anthropic据报绕过算力中间商，直签52亿美元十年租约，Fluidstack转向自建数据中心",
+     "link": "https://wallstreetcn.com/articles/3789074",
+     "pubDate": "Tue, 29 Dec 2026 06:35:55 +0800",
+     "summary": "AI算力需求的爆发式增长，正在重塑整个数据中心产业链的利益格局。随着工程延期、成本超支等问题浮出水面，Anthropic开始绕过算力中间商，直接向数据中心开发商锁定长期产能。 据The Information周一报道，Anthropic已与美国数据中心开发商Cipher Digital达成协议，将在云计算服务商Fluidstack现有的十年租约到期后，直接接手其位于得克萨斯州的Barber Lake数据中心。根据Cipher此前披露的文件，这份新增的十年租约预计将带来约52亿美元的合同收入 这笔交易背后，是AI基础设施建设面临的现实困境。据报道，由Fluidstack参与管理的Barber L",
+     "source": "华尔街见闻",
+     "zh": "Anthropic据报绕过算力中间商，直签52亿美元十年租约，Fluidstack转向自建数据中心"
+    },
+    {
+     "title": "摩尔线程拟发布四款GPU新品，正与重点客户沟通订单需求",
+     "link": "https://wallstreetcn.com/articles/3789072",
+     "pubDate": "Tue, 29 Dec 2026 06:35:49 +0800",
+     "summary": "摩尔线程（688795.SH）于12月28日盘后公告，拟在2026 MUSA开发者大会发布应用于AI大模型训练、推理等场景的新产品，包括MTT S6000、MTT T1000及相关AI基础设施产品，以及MTT S180、MTT X500显卡。公司同时提示，相关产品尚处于市场导入期，尚未形成销售收入。 公告显示，MTT S6000是继MTT S5000之后驱动AI基础设施核心算力的新一代旗舰级GPU，主要面向云端大模型训练与推理。MTT T1000为数据中心级AI推理GPU，可组建承载更大模型参数量的超节点。MTT S180、MTT X500则分别定位全功能显卡与高性能专业显卡。 截至公告披露日",
+     "source": "华尔街见闻",
+     "zh": "摩尔线程拟发布四款GPU新品，正与重点客户沟通订单需求"
+    },
+    {
      "title": "美袭古巴冲击“圣诞行情”，美股三大指数收跌，芯片股逆势收涨，美元走强，大宗商品承压",
      "link": "https://wallstreetcn.com/articles/3789038",
      "pubDate": "Tue, 29 Dec 2026 06:26:16 +0800",
@@ -2193,12 +2257,36 @@
      "zh": "Southland secures NYSE American compliance extension through March 2028"
     },
     {
+     "title": "国产GPU龙头摩尔线程拟发四款GPU新品 前三季度营收增逾3倍",
+     "link": "https://stock.eastmoney.com/news/11134,202612283966026246.html",
+     "pubDate": "Tue, 29 Dec 2026 06:03:57 +0800",
+     "summary": "12月28日盘后， 摩尔线程-U （SH688795，股价320.11元）发布《关于发布新产品的自愿性披露公告》，称公司拟在2026摩尔线程MUSA开发者大会发布应用于AI（ 人工智能 ）大模型训练、推理等场景的新产品，包括 MTT S6000、MTT T1000 及相关AI基础设施产品，以及 MTT S180、MTT X500 显卡产品。公告同时提示，相关产品目前处于客户技术对接与订单需求沟通阶段，尚未形成销售收入。 四款新品将集中亮相，尚处客户对接阶段 公告显示，本次拟发布的新产品均基于公司自主研发的MUSA统一系统架构。基于该架构，公司实现单芯片同时支持AI计算加速、图形渲染、物理仿真和",
+     "source": "东方财富资讯",
+     "zh": "国产GPU龙头摩尔线程拟发四款GPU新品 前三季度营收增逾3倍"
+    },
+    {
+     "title": "12月29日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
+     "link": "https://finance.eastmoney.com/news/1344,202612293966073538.html",
+     "pubDate": "Tue, 29 Dec 2026 06:03:49 +0800",
+     "summary": "12月29日(星期二)，今日报刊头条主要内容精华如下： 上海证券报 消费级现货跌价 存储市场呈现结构性分化 进入12月，存储市场呈现“冰火两重天”态势。一方面，现货市场明显降温。据TrendForce统计，在截至12月7日的一周内，作为基准的512Gb TLC NAND晶圆现货价下跌20.46%至10.069美元，加上前一周8.18%的跌幅，两周累计下跌约27%。该价格此前曾接近22美元的峰值。DRAM现货跟着走弱：16Gb DDR5颗粒从10月底的61.50美元高点跌至12月23日的50.17美元，跌幅约18%；DDR4 16Gb从10月高点93.5美元跌至66美元，跌幅约29%。 天赐材料",
+     "source": "东方财富资讯",
+     "zh": "12月29日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
+    },
+    {
      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
      "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
      "pubDate": "Mon, 28 Dec 2026 22:02:35 GMT",
      "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
      "source": "CNBC",
      "zh": "U.S. investors double down on domestic prediction markets after regulatory losses in India"
+    },
+    {
+     "title": "东方财富财经早餐 12月29日周二",
+     "link": "https://finance.eastmoney.com/news/1344,202612283966063320.html",
+     "pubDate": "Tue, 29 Dec 2026 06:00:15 +0800",
+     "summary": "每日精选 美军对古巴发动精确打击 ： 美国总统特朗普当地时间28日在社交媒体平台“真实社交”上发文表示， 美国军方已对古巴 无人机 和导弹项目发动精确打击 。特朗普称，已摧毁哈瓦那港的军事设施和海军造船厂。特朗普表示，对古巴的打击完全成功，所有进攻性武器均已被摧毁。如果古巴对美国采取任何进攻性行动，将遭到更强大、更严厉的打击。而据央视记者了解到的最新消息， 古巴宣布将予以军事回应 。 关税调整 ： 国务院关税税则委员会发布《2027年关税调整方案》，《方案》将自2027年1月1日起实施。 2027年对936项商品实施低于最惠国税率的进口暂定税率 。一是加快发展新质生产力，助力构建以先进制造业为",
+     "source": "东方财富资讯",
+     "zh": "东方财富财经早餐 12月29日周二"
     },
     {
      "title": "Block gets preliminary court approval for $150M shareholder suit settlement",
@@ -2209,60 +2297,12 @@
      "zh": "Block gets preliminary court approval for $150M shareholder suit settlement"
     },
     {
-     "title": "12月29日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
-     "link": "https://finance.eastmoney.com/news/1344,202612293966073538.html",
-     "pubDate": "Tue, 29 Dec 2026 05:56:49 +0800",
-     "summary": "12月29日(星期二)，今日报刊头条主要内容精华如下： 上海证券报 消费级现货跌价 存储市场呈现结构性分化 进入12月，存储市场呈现“冰火两重天”态势。一方面，现货市场明显降温。据TrendForce统计，在截至12月7日的一周内，作为基准的512Gb TLC NAND晶圆现货价下跌20.46%至10.069美元，加上前一周8.18%的跌幅，两周累计下跌约27%。该价格此前曾接近22美元的峰值。DRAM现货跟着走弱：16Gb DDR5颗粒从10月底的61.50美元高点跌至12月23日的50.17美元，跌幅约18%；DDR4 16Gb从10月高点93.5美元跌至66美元，跌幅约29%。 天赐材料",
-     "source": "东方财富股票",
-     "zh": "12月29日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
-    },
-    {
-     "title": "经济日报财经早餐【12月29日星期二】",
-     "link": "https://finance.eastmoney.com/news/1352,202612293966114745.html",
-     "pubDate": "Tue, 29 Dec 2026 05:55:03 +0800",
-     "summary": "■ 中央军委最近印发《关于军队出席党的二十一大代表选举工作的通知》，对军队出席党的二十一大代表选举工作作出部署。【详情】 ■ 近日，中共中央办公厅印发《国家哲学社会科学发展“十五五”规划》，并发出通知，要求各地区各部门结合实际认真贯彻落实。 ■ 国务院办公厅日前印发《全民科学素质行动规划纲要实施方案》，对“十五五”时期全民科学素质工作作出部署。 ■ 国务院关税税则委员会28日对外发布公告，2027年1月1日起调整部分商品的进口关税税率和税目。【详情】 ■ 财政部、税务总局28日对外发布公告，根据《中华人民共和国契税法》相关规定，进一步明确土地出让环节契税有关规定，增强契税政策确定性。 ■ 国家",
-     "source": "东方财富股票",
-     "zh": "经济日报财经早餐【12月29日星期二】"
-    },
-    {
-     "title": "英伟达CEO黄仁勋于12月22日向其本人及妻子名下的基金会捐赠93.3万股英伟达股票",
-     "link": "https://stock.eastmoney.com/news/1611,202612293966114860.html",
-     "pubDate": "Tue, 29 Dec 2026 05:50:01 +0800",
-     "summary": "英伟达 CEO黄仁勋于12月22日向其本人及妻子名下的基金会捐赠93.3万股 英伟达 股票。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "英伟达CEO黄仁勋于12月22日向其本人及妻子名下的基金会捐赠93.3万股英伟达股票"
-    },
-    {
      "title": "Anthropic、OpenAI前研究员证词曝光：为抢发新模型降低安全标准，质疑模型安全影响晋升",
      "link": "https://wallstreetcn.com/articles/3789069",
      "pubDate": "Tue, 29 Dec 2026 05:49:51 +0800",
      "summary": "硅谷AI巨头之间愈演愈烈的军备竞赛，正在如何影响企业内部的安全审查？一批最新公开的法庭文件，揭开了前沿AI公司内部鲜为人知的一面。 据路透社12月28日报道，美国多个州的总检察长本月向法院提交了七名AI研究人员的宣誓证词，涉及OpenAI、Anthropic和Meta等科技巨头。 证词指称，部分企业为加快产品发布而免除或削弱安全审查，甚至在意识到难以兑现安全承诺后悄然降低标准。 其中，一名前Anthropic员工称，公司CEO Dario Amodei曾在内部文件中坦言，一项旨在防止AI被滥用于研发先进武器的安全标准，实际上是靠“发夹和胶带勉强拼凑起来的”。另一名前OpenAI研究员则称，一名",
      "source": "华尔街见闻",
      "zh": "Anthropic、OpenAI前研究员证词曝光：为抢发新模型降低安全标准，质疑模型安全影响晋升"
-    },
-    {
-     "title": "英伟达CEO黄仁勋于12月22日赠出93.3万股股票",
-     "link": "https://finance.eastmoney.com/news/1351,202612293966114486.html",
-     "pubDate": "Tue, 29 Dec 2026 05:49:47 +0800",
-     "summary": "英伟达 CEO黄仁勋于12月22日赠出93.3万股股票，将股票捐赠给了他和妻子名下的基金会。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "英伟达CEO黄仁勋于12月22日赠出93.3万股股票"
-    },
-    {
-     "title": "东方财富财经早餐 12月29日周二",
-     "link": "https://finance.eastmoney.com/news/1344,202612283966063320.html",
-     "pubDate": "Tue, 29 Dec 2026 05:49:15 +0800",
-     "summary": "每日精选 美军对古巴发动精确打击 ： 美国总统特朗普当地时间28日在社交媒体平台“真实社交”上发文表示， 美国军方已对古巴 无人机 和导弹项目发动精确打击 。特朗普称，已摧毁哈瓦那港的军事设施和海军造船厂。特朗普表示，对古巴的打击完全成功，所有进攻性武器均已被摧毁。如果古巴对美国采取任何进攻性行动，将遭到更强大、更严厉的打击。而据央视记者了解到的最新消息， 古巴宣布将予以军事回应 。 关税调整 ： 国务院关税税则委员会发布《2027年关税调整方案》，《方案》将自2027年1月1日起实施。 2027年对936项商品实施低于最惠国税率的进口暂定税率 。一是加快发展新质生产力，助力构建以先进制造业为",
-     "source": "东方财富股票",
-     "zh": "东方财富财经早餐 12月29日周二"
-    },
-    {
-     "title": "美元指数28日上涨",
-     "link": "https://finance.eastmoney.com/news/1351,202612293966113614.html",
-     "pubDate": "Tue, 29 Dec 2026 05:46:32 +0800",
-     "summary": "衡量美元对六种主要货币的美元指数当天上涨0.32%，在汇市尾市收于106.399。 截至纽约汇市尾市，1欧元兑换1.0671美元，低于前一交易日的1.0698美元；1英镑兑换1.2774美元，低于前一交易日的1.2786美元。 1美元兑换162.63日元，高于前一交易日的161.91日元；1美元兑换0.8644瑞士法郎，高于前一交易日的0.8626瑞士法郎；1美元兑换1.4356加元，高于前一交易日的1.4347加元；1美元兑换10.5084瑞典克朗，高于前一交易日的10.4990瑞典克朗。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "美元指数28日上涨"
     },
     {
      "title": "Medical Properties Trust closes on $866M credit facility refinancing",
@@ -2313,12 +2353,12 @@
      "zh": "ARMOUR Residential REIT declares $0.24 dividend"
     },
     {
-     "title": "全球市场：美股三大指数收跌 加密货币、存储概念走低 金龙指数跌近3%",
+     "title": "全球市场：美股三大指数收跌 加密货币、存储概念走低  国际金银价格普跌",
      "link": "https://stock.eastmoney.com/news/11784,202612293966109878.html",
      "pubDate": "Tue, 29 Dec 2026 05:15:36 +0800",
      "summary": "美股市场： 美股三大指数12月28日收盘全线下跌。截至收盘，道琼斯工业平均指数比前一交易日下跌57.23点，收于50481.92点，跌幅为0.11%； 标准普尔 500种股票指数下跌11.96点，收于7418.97点，跌幅为0.16%； 纳斯达克 综合 指数下跌96.52点，收于25090.63点，跌幅为0.38%。 大型科技股多数走低， 亚马逊 跌0.06%， 苹果 跌0.55%， 微软 跌0.62%， 谷歌-A 跌0.94%，Meta跌1.06%， 特斯拉 跌1.95%， Anthropic 跌1.85%； 英伟达 涨0.01%。 稀土 概念、 半导体 设备与材料涨幅居前， 阿斯麦 涨超4",
      "source": "东方财富资讯",
-     "zh": "全球市场：美股三大指数收跌 加密货币、存储概念走低 金龙指数跌近3%"
+     "zh": "全球市场：美股三大指数收跌 加密货币、存储概念走低  国际金银价格普跌"
     },
     {
      "title": "比特币熊市达425天创史上最长纪录，市场对触底信号现分歧",
@@ -2361,22 +2401,6 @@
      "zh": "AI巨头被曝压缩安全测试 前员工指OpenAI、Anthropic为赶进度放宽标准"
     },
     {
-     "title": "暖冬预期主导市场，美国天然气期货创近一年来最大单日跌幅",
-     "link": "https://wallstreetcn.com/articles/3789066",
-     "pubDate": "Tue, 29 Dec 2026 04:48:40 +0800",
-     "summary": "由于最新气象预报显示未来数周美国气温将大幅高于往年同期，美国天然气期货价格盘中暴跌约15%，创下自今年2月初以来的最大单日跌幅。 纽约时间12月28日中午12时29分，1月交割的美国天然气期货下跌50.3美分，跌幅达14.6%，报每百万英热单位2.941美元。 交投更为活跃的2月合约下跌11.39%，报每百万英热单位2.769美元。这一走势表明，看跌情绪正沿着期货曲线向远月合约蔓延。 华尔街见闻提及 ，受暖冬天气及充沛供应推动，圣诞假期前，欧洲基准天然气期连跌六周，创三年多最长连跌。 正值传统冬季取暖需求高峰期，异常温和的天气意味着供暖和发电燃料消耗量将低于预期。 这将进一步推高冬季结束后的美",
-     "source": "华尔街见闻",
-     "zh": "暖冬预期主导市场，美国天然气期货创近一年来最大单日跌幅"
-    },
-    {
-     "title": "美国11月商品贸易逆差创历史新高，AI投资热潮推高进口，四季度GDP再添压力",
-     "link": "https://wallstreetcn.com/articles/3789065",
-     "pubDate": "Tue, 29 Dec 2026 04:48:31 +0800",
-     "summary": "AI投资热潮在支撑美国经济增长的同时，也将美国商品贸易逆差推至前所未有的水平，甚至超过了去年特朗普加征关税前的“抢进口”高峰。 当地时间12月28日周一，美国人口普查局公布的初步数据显示， 美国11月商品贸易逆差环比扩大130亿美元，增幅达8.7%，至创纪录的1627亿美元，连续第五个月扩大，较去年同期的868亿美元接近翻倍。 这一数据超出了华尔街所有经济学家的预期。彭博调查的24位经济学家预计，11月商品贸易逆差将收窄至1464亿美元，即便是最悲观的预测也仅为1596亿美元。高盛此前预计逆差为1455亿美元，与实际数据相差172亿美元。 与去年关税生效前的抢进口潮不同，此次贸易逆差创纪录的主",
-     "source": "华尔街见闻",
-     "zh": "美国11月商品贸易逆差创历史新高，AI投资热潮推高进口，四季度GDP再添压力"
-    },
-    {
      "title": "The housing market is still struggling, but prices keep rising. Here&apos;s why",
      "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
      "pubDate": "Mon, 28 Dec 2026 19:56:55 GMT",
@@ -2391,30 +2415,6 @@
      "summary": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
      "source": "CNBC",
      "zh": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover"
-    },
-    {
-     "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
-     "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
-     "pubDate": "Mon, 28 Dec 2026 19:31:00 GMT",
-     "summary": "When picking dividend stocks, look beyond simply the yield",
-     "source": "MarketWatch",
-     "zh": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better."
-    },
-    {
-     "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
-     "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
-     "pubDate": "Mon, 28 Dec 2026 19:15:00 GMT",
-     "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
-     "source": "MarketWatch",
-     "zh": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?"
-    },
-    {
-     "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-     "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-     "pubDate": "Mon, 28 Dec 2026 19:00:00 GMT",
-     "summary": "“He has given them until March 2027 to move out.”",
-     "source": "MarketWatch",
-     "zh": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?"
     }
    ]
   },

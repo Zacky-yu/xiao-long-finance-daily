@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/29 05:52:26",
+ "generated_at": "2026/12/29 06:12:02",
  "recent_days": 7,
  "industries": [
   {
@@ -257,6 +257,22 @@
    "total": 9,
    "items": [
     {
+     "title": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)",
+     "link": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/",
+     "pubDate": "Mon, 28 Dec 2026 22:08:54 +0000",
+     "summary": "A new technical paper titled “Duet: Harmonizing Compute and Memory Demands for LLM Decoding” was published by researchers at Duke University and Meta. Abstract Excerpt: “The autoregressive decoding phase dominates the cost of serving large language models, and production systems execute it under con",
+     "source": "Semiconductor Engineering",
+     "zh": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)"
+    },
+    {
+     "title": "Improving Coverage Closure In Functional Verification Using Reinforcement Learning (USC)",
+     "link": "https://semiengineering.com/improving-coverage-closure-in-functional-verification-using-reinforcement-learning-usc/",
+     "pubDate": "Mon, 28 Dec 2026 21:56:34 +0000",
+     "summary": "A new technical paper titled “StimForge: Branched Simulator-in-the-Loop Reinforcement Learning for Coverage Closure” was published by researchers at University of Southern California (USC). Abstract Excerpt: “Coverage closure, i.e., writing and refining stimulus until the coverage of a design under ",
+     "source": "Semiconductor Engineering",
+     "zh": "Improving Coverage Closure In Functional Verification Using Reinforcement Learning (USC)"
+    },
+    {
      "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
      "link": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
      "pubDate": "Mon, 28 Dec 2026 21:46:35 +0000",
@@ -479,22 +495,6 @@
      "summary": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared",
      "source": "EE Times",
      "zh": "Spain’s Tech Investment Chief Outlines a Photonics Strategy"
-    },
-    {
-     "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
-     "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
-     "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
-     "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
-     "source": "EE Times",
-     "zh": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia"
-    },
-    {
-     "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
-     "link": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/",
-     "pubDate": "Wed, 23 Dec 2026 23:00:00 +0000",
-     "summary": "As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products. The post Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal"
     }
    ]
   },
@@ -825,6 +825,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
+     "link": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
+     "pubDate": "Mon, 28 Dec 2026 16:00:00 -0600",
+     "summary": "The last two cargoes of liquefied natural gas from Novatek’s Yamal LNG facility have left Russia and are en route to the European Union in what would be the last deliveries of Russian LNG to the bloc before a ban enters into effect on Friday. The timing could not have been worse. According to ship-t",
+     "source": "OilPrice",
+     "zh": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low"
+    },
+    {
      "title": "BAAJA Explained By A Solar Industry Insider We’ve Never Heard Of Before",
      "link": "https://cleantechnica.com/2026/12/28/baaja-ders-distributed-energy-resources-solar-storage/",
      "pubDate": "Mon, 28 Dec 2026 20:45:23 +0000",
@@ -871,14 +879,6 @@
      "summary": "With liquefied natural gas (LNG) having become the world’s top emergency energy supply after Russia invaded Ukraine on 24 February 2022 and U.S. President Donald Trump looking to expedite the rollout of his Abraham Accords-based foreign policy in the Middle East, it makes perfect sense for Washingto",
      "source": "OilPrice",
      "zh": "Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit"
-    },
-    {
-     "title": "Grid Constraints Threaten UK Truck and Bus Electrification Goals",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Threaten-UK-Truck-and-Bus-Electrification-Goals.html",
-     "pubDate": "Mon, 28 Dec 2026 11:30:00 -0600",
-     "summary": "Delays to connecting to the grid are stifling the UK’s push to boost heavy transport electrification as transport companies lament years of wait times for grid connections and call on the government to give truck and bus fleet operators priority status on par with other energy-intensive industries. ",
-     "source": "OilPrice",
-     "zh": "Grid Constraints Threaten UK Truck and Bus Electrification Goals"
     },
     {
      "title": "Hope Springs Eternal For Tesla Rival Lucid Motors",
@@ -1233,6 +1233,14 @@
      "zh": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration"
     },
     {
+     "title": "Avio’s Vega C launches all-Italian radar constellation",
+     "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+     "pubDate": "Mon, 28 Dec 2026 16:38:40 +0000",
+     "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Avio’s Vega C launches all-Italian radar constellation"
+    },
+    {
      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
      "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
      "pubDate": "Mon, 28 Dec 2026 15:25:51 +0000",
@@ -1313,6 +1321,14 @@
      "zh": "Counting Down to 2027: Four"
     },
     {
+     "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+     "link": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+     "pubDate": "Mon, 28 Dec 2026 04:44:00 +0000",
+     "summary": "NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "SLS Short Stack primed for 39B testing ahead of Artemis III"
+    },
+    {
      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
      "link": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
      "pubDate": "Sun, 27 Dec 2026 21:16:14 +0000",
@@ -1361,6 +1377,14 @@
      "zh": "Top 5 of 2026: Lunar"
     },
     {
+     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
+     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
+    },
+    {
      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
      "pubDate": "Thu, 24 Dec 2026 13:35:32 +0000",
@@ -1385,6 +1409,14 @@
      "zh": "NASA orders emergency spacewalks to replace space station cooling system pump"
     },
     {
+     "title": "Humanity now has its first Fully Recoverable Rocket",
+     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
+     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Humanity now has its first Fully Recoverable Rocket"
+    },
+    {
      "title": "2026 Wrapped: Funding Boom",
      "link": "https://payloadspace.com/2026-wrapped-funding-boom/",
      "pubDate": "Wed, 23 Dec 2026 13:30:00 +0000",
@@ -1399,6 +1431,14 @@
      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
      "source": "Spaceflight Now",
      "zh": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher"
+    },
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
+     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship"
     },
     {
      "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
@@ -1423,14 +1463,6 @@
      "summary": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment […] The post Sparkwing is ready for GEO: First geostationary flight wing co",
      "source": "SpaceNews",
      "zh": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat"
-    },
-    {
-     "title": "Exclusive: Xona Loses Test Sat, Says Service Still on Track",
-     "link": "https://payloadspace.com/exclusive-xona-loses-test-satellite-retires-pulsar-0/",
-     "pubDate": "Tue, 22 Dec 2026 13:55:00 +0000",
-     "summary": "Xona recently weathered anomalies on both its first satellite, Pulsar-0, and one of the experimental satellites it launched in October. The post Exclusive: Xona Loses Test Sat, Says Service Still on Track appeared first on Payload .",
-     "source": "Payload",
-     "zh": "Exclusive: Xona Loses Test Sat, Says Service Still on Track"
     }
    ]
   },
@@ -1657,6 +1689,22 @@
      "zh": "Megaspeed now faces criminal charges in Singapore"
     },
     {
+     "title": "Federal law enforcement is trying to unmask anonymous online critics of ICE",
+     "link": "https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media",
+     "pubDate": "Mon, 28 Dec 2026 21:22:32 +0000",
+     "summary": "Article URL: https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media Comments URL: https://news.ycombinator.com/item?id=51094527 Points: 21 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Federal law enforcement is trying to unmask anonymous online critics of ICE"
+    },
+    {
+     "title": "Caldera – Abstract Strategy Game",
+     "link": "https://github.com/TheImmortalPython/caldera-game",
+     "pubDate": "Mon, 28 Dec 2026 21:13:19 +0000",
+     "summary": "Article URL: https://github.com/TheImmortalPython/caldera-game Comments URL: https://news.ycombinator.com/item?id=51094404 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Caldera – Abstract Strategy Game"
+    },
+    {
      "title": "Trump's attempts to prop up coal aren't working",
      "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
      "pubDate": "Mon, 28 Dec 2026 21:06:04 +0000",
@@ -1668,7 +1716,7 @@
      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
      "link": "https://lamaterial.com/p/x2-six-flags-investigation",
      "pubDate": "Mon, 28 Dec 2026 20:39:24 +0000",
-     "summary": "Article URL: https://lamaterial.com/p/x2-six-flags-investigation Comments URL: https://news.ycombinator.com/item?id=51093891 Points: 38 # Comments: 4",
+     "summary": "Article URL: https://lamaterial.com/p/x2-six-flags-investigation Comments URL: https://news.ycombinator.com/item?id=51093891 Points: 46 # Comments: 5",
      "source": "Hacker News",
      "zh": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders"
     },
@@ -1676,7 +1724,7 @@
      "title": "Check if Claude's trojan ran on your device",
      "link": "https://github.com/LayoutXML/Umber-Finch-check",
      "pubDate": "Mon, 28 Dec 2026 20:36:56 +0000",
-     "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 184 # Comments: 45",
+     "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 228 # Comments: 73",
      "source": "Hacker News",
      "zh": "Check if Claude's trojan ran on your device"
     },
@@ -1684,7 +1732,7 @@
      "title": "Beyond the Git bottleneck: scaling Git on any server",
      "link": "https://www.source.dev/journal/beyond-the-git-bottleneck",
      "pubDate": "Mon, 28 Dec 2026 20:36:38 +0000",
-     "summary": "Article URL: https://www.source.dev/journal/beyond-the-git-bottleneck Comments URL: https://news.ycombinator.com/item?id=51093845 Points: 17 # Comments: 4",
+     "summary": "Article URL: https://www.source.dev/journal/beyond-the-git-bottleneck Comments URL: https://news.ycombinator.com/item?id=51093845 Points: 20 # Comments: 4",
      "source": "Hacker News",
      "zh": "Beyond the Git bottleneck: scaling Git on any server"
     },
@@ -1692,17 +1740,9 @@
      "title": "Time to DeClaude",
      "link": "https://de-claude.net/",
      "pubDate": "Mon, 28 Dec 2026 20:36:07 +0000",
-     "summary": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 275 # Comments: 45",
+     "summary": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 374 # Comments: 62",
      "source": "Hacker News",
      "zh": "Time to DeClaude"
-    },
-    {
-     "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
-     "link": "https://yacht-simulator.up.railway.app",
-     "pubDate": "Mon, 28 Dec 2026 20:35:37 +0000",
-     "summary": "Article URL: https://yacht-simulator.up.railway.app Comments URL: https://news.ycombinator.com/item?id=51093827 Points: 14 # Comments: 4",
-     "source": "Hacker News",
-     "zh": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises"
     },
     {
      "title": "An attacker breached Ansible&apos;s automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)",
@@ -1711,14 +1751,6 @@
      "summary": "Lava : An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates &nbsp; &mdash;&nbsp; Lava uncovered the exploitation of a critical zero-day vulnerability in Ansible's official registry, putting orga",
      "source": "Techmeme",
      "zh": "An attacker breached Ansible&apos;s automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)"
-    },
-    {
-     "title": "Linux man-pages are no longer maintained due to lack of funding",
-     "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-     "pubDate": "Mon, 28 Dec 2026 20:16:25 +0000",
-     "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 268 # Comments: 121",
-     "source": "Hacker News",
-     "zh": "Linux man-pages are no longer maintained due to lack of funding"
     },
     {
      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
@@ -2081,6 +2113,14 @@
      "zh": "Samsung is bringing an OLED display to CES with an astounding 1,100Hz refresh rate"
     },
     {
+     "title": "Leica says it was working on a mirrorless camera years before the Panasonic G1",
+     "link": "https://www.dpreview.com/news/leica-says-it-was-working-on-a-mirrorless-camera-years-before-the-panasonic-g1/",
+     "pubDate": "Mon, 28 Dec 2026 17:21:12 +0000",
+     "summary": "What if the first mirrorless camera had come out in 2001, rather than 2008?",
+     "source": "DPReview",
+     "zh": "Leica says it was working on a mirrorless camera years before the Panasonic G1"
+    },
+    {
      "title": "Samsung Galaxy Buds Active may arrive without wireless charging support",
      "link": "https://www.androidauthority.com/galaxy-buds-active-wireless-charging-3750295/",
      "pubDate": "Mon, 28 Dec 2026 16:55:42 +0000",
@@ -2095,6 +2135,14 @@
      "summary": "An authentication bug is affecting Google's first-generation smart speakers.",
      "source": "Android Authority",
      "zh": "Factory resetting your old Google Home speaker could leave it unusable"
+    },
+    {
+     "title": "The Leica Q3 43 Monochrom: incredible sensor, sharp lens. Any questions?",
+     "link": "https://www.dpreview.com/photography/the-leica-q3-43-monochrom-incredible-sensor-sharp-lens-any-questions/",
+     "pubDate": "Mon, 28 Dec 2026 16:04:49 +0000",
+     "summary": "It’s rare that we get the chance to put a camera with a monochrome sensor in front of our studio scene, so it’s a treat when one comes around. We recently had the chance to test out the ultra-niche Leica Q3 43 Monochrom, which features a 61MP full-frame sensor, sans color filter array, and during […",
+     "source": "DPReview",
+     "zh": "The Leica Q3 43 Monochrom: incredible sensor, sharp lens. Any questions?"
     },
     {
      "title": "Honor X90 Pro Max with 7-inch display and 13,500mAh battery launching January 4",
@@ -2119,22 +2167,6 @@
      "summary": "Realme has been teasing the 17 Ultra for weeks, first confirming its existence alongside a new slogan, then revealing its design and colors. A tipster later claimed it would come with a very special case, and today, another tipster on X has shared real-life photos of the phone and that case, and the",
      "source": "GSMArena",
      "zh": "Realme 17 Ultra shows up in real-life photos with its cooling fan case"
-    },
-    {
-     "title": "Samsung Galaxy S27 Ultra colors leak",
-     "link": "https://www.gsmarena.com/samsung_galaxy_s27_ultra_colors_leak-news-76079.php",
-     "pubDate": "Mon, 28 Dec 2026 12:33:02 +0100",
-     "summary": "There's been some confusion about when Samsung plans on announcing the Galaxy S27 series, with different reports claiming different months. Now, legendary leaker Evan Blass has weighed in on the matter, and according to him, the Galaxy S27 devices will be made official in February. Furthermore, he a",
-     "source": "GSMArena",
-     "zh": "Samsung Galaxy S27 Ultra colors leak"
-    },
-    {
-     "title": "派评 | 近期值得关注的 App",
-     "link": "https://sspai.com/post/121804",
-     "pubDate": "Mon, 28 Dec 2026 18:03:12 +0800",
-     "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
-     "source": "少数派",
-     "zh": "派评 | 近期值得关注的 App"
     }
    ]
   },
@@ -2144,6 +2176,78 @@
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+     "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+     "pubDate": "Mon, 28 Dec 2026 22:02:35 GMT",
+     "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+     "source": "CNBC",
+     "zh": "U.S. investors double down on domestic prediction markets after regulatory losses in India"
+    },
+    {
+     "title": "Block gets preliminary court approval for $150M shareholder suit settlement",
+     "link": "https://seekingalpha.com/news/4687058-block-gets-preliminary-court-approval-for-150m-shareholder-suit-settlement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 16:57:39 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Block gets preliminary court approval for $150M shareholder suit settlement"
+    },
+    {
+     "title": "12月29日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
+     "link": "https://finance.eastmoney.com/news/1344,202612293966073538.html",
+     "pubDate": "Tue, 29 Dec 2026 05:56:49 +0800",
+     "summary": "12月29日(星期二)，今日报刊头条主要内容精华如下： 上海证券报 消费级现货跌价 存储市场呈现结构性分化 进入12月，存储市场呈现“冰火两重天”态势。一方面，现货市场明显降温。据TrendForce统计，在截至12月7日的一周内，作为基准的512Gb TLC NAND晶圆现货价下跌20.46%至10.069美元，加上前一周8.18%的跌幅，两周累计下跌约27%。该价格此前曾接近22美元的峰值。DRAM现货跟着走弱：16Gb DDR5颗粒从10月底的61.50美元高点跌至12月23日的50.17美元，跌幅约18%；DDR4 16Gb从10月高点93.5美元跌至66美元，跌幅约29%。 天赐材料",
+     "source": "东方财富股票",
+     "zh": "12月29日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
+    },
+    {
+     "title": "经济日报财经早餐【12月29日星期二】",
+     "link": "https://finance.eastmoney.com/news/1352,202612293966114745.html",
+     "pubDate": "Tue, 29 Dec 2026 05:55:03 +0800",
+     "summary": "■ 中央军委最近印发《关于军队出席党的二十一大代表选举工作的通知》，对军队出席党的二十一大代表选举工作作出部署。【详情】 ■ 近日，中共中央办公厅印发《国家哲学社会科学发展“十五五”规划》，并发出通知，要求各地区各部门结合实际认真贯彻落实。 ■ 国务院办公厅日前印发《全民科学素质行动规划纲要实施方案》，对“十五五”时期全民科学素质工作作出部署。 ■ 国务院关税税则委员会28日对外发布公告，2027年1月1日起调整部分商品的进口关税税率和税目。【详情】 ■ 财政部、税务总局28日对外发布公告，根据《中华人民共和国契税法》相关规定，进一步明确土地出让环节契税有关规定，增强契税政策确定性。 ■ 国家",
+     "source": "东方财富股票",
+     "zh": "经济日报财经早餐【12月29日星期二】"
+    },
+    {
+     "title": "英伟达CEO黄仁勋于12月22日向其本人及妻子名下的基金会捐赠93.3万股英伟达股票",
+     "link": "https://stock.eastmoney.com/news/1611,202612293966114860.html",
+     "pubDate": "Tue, 29 Dec 2026 05:50:01 +0800",
+     "summary": "英伟达 CEO黄仁勋于12月22日向其本人及妻子名下的基金会捐赠93.3万股 英伟达 股票。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "英伟达CEO黄仁勋于12月22日向其本人及妻子名下的基金会捐赠93.3万股英伟达股票"
+    },
+    {
+     "title": "Anthropic、OpenAI前研究员证词曝光：为抢发新模型降低安全标准，质疑模型安全影响晋升",
+     "link": "https://wallstreetcn.com/articles/3789069",
+     "pubDate": "Tue, 29 Dec 2026 05:49:51 +0800",
+     "summary": "硅谷AI巨头之间愈演愈烈的军备竞赛，正在如何影响企业内部的安全审查？一批最新公开的法庭文件，揭开了前沿AI公司内部鲜为人知的一面。 据路透社12月28日报道，美国多个州的总检察长本月向法院提交了七名AI研究人员的宣誓证词，涉及OpenAI、Anthropic和Meta等科技巨头。 证词指称，部分企业为加快产品发布而免除或削弱安全审查，甚至在意识到难以兑现安全承诺后悄然降低标准。 其中，一名前Anthropic员工称，公司CEO Dario Amodei曾在内部文件中坦言，一项旨在防止AI被滥用于研发先进武器的安全标准，实际上是靠“发夹和胶带勉强拼凑起来的”。另一名前OpenAI研究员则称，一名",
+     "source": "华尔街见闻",
+     "zh": "Anthropic、OpenAI前研究员证词曝光：为抢发新模型降低安全标准，质疑模型安全影响晋升"
+    },
+    {
+     "title": "英伟达CEO黄仁勋于12月22日赠出93.3万股股票",
+     "link": "https://finance.eastmoney.com/news/1351,202612293966114486.html",
+     "pubDate": "Tue, 29 Dec 2026 05:49:47 +0800",
+     "summary": "英伟达 CEO黄仁勋于12月22日赠出93.3万股股票，将股票捐赠给了他和妻子名下的基金会。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "英伟达CEO黄仁勋于12月22日赠出93.3万股股票"
+    },
+    {
+     "title": "东方财富财经早餐 12月29日周二",
+     "link": "https://finance.eastmoney.com/news/1344,202612283966063320.html",
+     "pubDate": "Tue, 29 Dec 2026 05:49:15 +0800",
+     "summary": "每日精选 美军对古巴发动精确打击 ： 美国总统特朗普当地时间28日在社交媒体平台“真实社交”上发文表示， 美国军方已对古巴 无人机 和导弹项目发动精确打击 。特朗普称，已摧毁哈瓦那港的军事设施和海军造船厂。特朗普表示，对古巴的打击完全成功，所有进攻性武器均已被摧毁。如果古巴对美国采取任何进攻性行动，将遭到更强大、更严厉的打击。而据央视记者了解到的最新消息， 古巴宣布将予以军事回应 。 关税调整 ： 国务院关税税则委员会发布《2027年关税调整方案》，《方案》将自2027年1月1日起实施。 2027年对936项商品实施低于最惠国税率的进口暂定税率 。一是加快发展新质生产力，助力构建以先进制造业为",
+     "source": "东方财富股票",
+     "zh": "东方财富财经早餐 12月29日周二"
+    },
+    {
+     "title": "美元指数28日上涨",
+     "link": "https://finance.eastmoney.com/news/1351,202612293966113614.html",
+     "pubDate": "Tue, 29 Dec 2026 05:46:32 +0800",
+     "summary": "衡量美元对六种主要货币的美元指数当天上涨0.32%，在汇市尾市收于106.399。 截至纽约汇市尾市，1欧元兑换1.0671美元，低于前一交易日的1.0698美元；1英镑兑换1.2774美元，低于前一交易日的1.2786美元。 1美元兑换162.63日元，高于前一交易日的161.91日元；1美元兑换0.8644瑞士法郎，高于前一交易日的0.8626瑞士法郎；1美元兑换1.4356加元，高于前一交易日的1.4347加元；1美元兑换10.5084瑞典克朗，高于前一交易日的10.4990瑞典克朗。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "美元指数28日上涨"
+    },
     {
      "title": "Medical Properties Trust closes on $866M credit facility refinancing",
      "link": "https://seekingalpha.com/news/4687055-medical-properties-trust-closes-on-866m-credit-facility-refinancing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -2177,60 +2281,12 @@
      "zh": "How Trump’s Cuba campaign unfolded"
     },
     {
-     "title": "早知天下事〔2026.12.29〕",
-     "link": "https://finance.eastmoney.com/news/11219,202612293966112898.html",
-     "pubDate": "Tue, 29 Dec 2026 05:34:25 +0800",
-     "summary": "中央军委发出通知，部署军队出席党的二十一大代表选举工作。 中办印发《国家哲学社会科学发展“十五五”规划》。 国办印发《全民科学素质行动规划纲要实施方案》，提出“十五五”时期新目标：到2030年，我国公民具备科学素质比例达到22%，各地区、各人群科学素质发展不均衡状况进一步改善。 外交部发言人就美国对古巴发动打击答记者问。中方敦促美方立即停止对古巴的军事行动、封锁制裁等任何形式的胁迫施压。 国务院关税税则委员会对外发布公告，2027年1月1日起调整部分商品的进口关税税率和税目，我国将对936项商品实施低于最惠国税率的进口暂定税率。 中华人民共和国出入境管理局公告，自12月28日起，将往来港澳人才",
-     "source": "东方财富股票",
-     "zh": "早知天下事〔2026.12.29〕"
-    },
-    {
-     "title": "美国至12月23日当周外国央行持有美国国债50.86亿美元 前值287.67亿美元",
-     "link": "https://finance.eastmoney.com/news/1351,202612293966111797.html",
-     "pubDate": "Tue, 29 Dec 2026 05:34:24 +0800",
-     "summary": "美国至12月23日当周外国央行持有美国国债50.86亿美元，前值287.67亿美元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国至12月23日当周外国央行持有美国国债50.86亿美元 前值287.67亿美元"
-    },
-    {
-     "title": "美国11月商品贸易逆差达1627亿美元",
-     "link": "https://finance.eastmoney.com/news/1351,202612293966113140.html",
-     "pubDate": "Tue, 29 Dec 2026 05:30:15 +0800",
-     "summary": "当地时间12月28日，美国人口普查局公布的初步数据显示，美国11月的商品贸易逆差环比扩大8.7%至1627亿美元，超过2025年3月创下的1615亿美元纪录。其中，商品进口额升至3736亿美元，出口额降至2109亿美元。（央视新闻） （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "美国11月商品贸易逆差达1627亿美元"
-    },
-    {
-     "title": "中概股多数下跌，纳斯达克中国金龙指数跌2.77%",
-     "link": "https://finance.eastmoney.com/news/11134,202612293966111870.html",
-     "pubDate": "Tue, 29 Dec 2026 05:26:49 +0800",
-     "summary": "当地时间12月28日，中概股多数下跌， 纳斯达克 中国金龙指数跌2.77%， 哔哩哔哩 跌超8%， 金山云 跌逾6.5%，小鹏 汽车 、传奇生物跌超5%， 蔚来 、 禾赛 科技跌超4%， 百度 集团跌近4%， 霸王茶姬 涨超2%，盛美 半导体 涨超1%。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "中概股多数下跌，纳斯达克中国金龙指数跌2.77%"
-    },
-    {
-     "title": "恒指期货夜盘收涨0.49%",
-     "link": "https://stock.eastmoney.com/news/11233,202612293966112519.html",
-     "pubDate": "Tue, 29 Dec 2026 05:25:13 +0800",
-     "summary": "12月29日，港股期指夜盘收盘，恒生指数 期货 涨0.49%，恒生科技指数 期货 涨0.66%。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "恒指期货夜盘收涨0.49%"
-    },
-    {
-     "title": "应中俄要求 联合国安理会将召开涉古巴问题紧急会议",
-     "link": "https://finance.eastmoney.com/news/1351,202612293966110853.html",
-     "pubDate": "Tue, 29 Dec 2026 05:25:09 +0800",
-     "summary": "记者 获悉，应中国和俄罗斯要求，联合国安理会将于29日上午召开紧急会议，讨论美国对古巴使用武力问题。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "应中俄要求 联合国安理会将召开涉古巴问题紧急会议"
-    },
-    {
-     "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-     "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-     "pubDate": "Mon, 28 Dec 2026 21:20:46 GMT",
-     "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
-     "source": "CNBC",
-     "zh": "U.S. investors double down on domestic prediction markets after regulatory losses in India"
+     "title": "古巴国家主席出席抗议集会 否认遭袭后寻求与美对话",
+     "link": "https://finance.eastmoney.com/news/1351,202612293966110380.html",
+     "pubDate": "Tue, 29 Dec 2026 05:23:06 +0800",
+     "summary": "当地时间28日，古巴国家主席迪亚斯-卡内尔在古巴首都哈瓦那表示， 所谓“古巴在遭受美方侵略后曾寻求与美国对话”的说法是虚假的。他表示，古巴不会在胁迫或恐吓下进行对话。 28日，古巴民众在哈瓦那举行游行，并在反帝广场集会，抗议美国对古巴采取军事行动。古巴国家主席迪亚斯-卡内尔出席集会并发表讲话。 迪亚斯-卡内尔表示，美方当天凌晨袭击了哈瓦那一处位于人口稠密地区的设施，造成一人受伤。他谴责美方行动违反《联合国宪章》和国际法，并驳斥美方关于古巴正在制造用于攻击美国的武器的说法。 迪亚斯-卡内尔说，古方力求避免军事冲突升级。古巴革命武装力量已做好防御准备，古巴国防委员会及各省、市国防委员会保持戒备。古",
+     "source": "东方财富资讯",
+     "zh": "古巴国家主席出席抗议集会 否认遭袭后寻求与美对话"
     },
     {
      "title": "ARMOUR Residential REIT declares $0.24 dividend",
@@ -2249,12 +2305,12 @@
      "zh": "First Trust Enhanced Short Maturity ETF declares $0.215 dividend"
     },
     {
-     "title": "FT Vest Laddered Autocallable Barrr & Res Inc ETF declares $0.1324 dividend",
-     "link": "https://seekingalpha.com/news/4687050-ft-vest-laddered-autocallable-barrr-and-res-inc-etf-declares-0_1324-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 16:18:52 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "FT Vest Laddered Autocallable Barrr & Res Inc ETF declares $0.1324 dividend"
+     "title": "全球市场：美股三大指数收跌 加密货币、存储概念走低 金龙指数跌近3%",
+     "link": "https://stock.eastmoney.com/news/11784,202612293966109878.html",
+     "pubDate": "Tue, 29 Dec 2026 05:15:36 +0800",
+     "summary": "美股市场： 美股三大指数12月28日收盘全线下跌。截至收盘，道琼斯工业平均指数比前一交易日下跌57.23点，收于50481.92点，跌幅为0.11%； 标准普尔 500种股票指数下跌11.96点，收于7418.97点，跌幅为0.16%； 纳斯达克 综合 指数下跌96.52点，收于25090.63点，跌幅为0.38%。 大型科技股多数走低， 亚马逊 跌0.06%， 苹果 跌0.55%， 微软 跌0.62%， 谷歌-A 跌0.94%，Meta跌1.06%， 特斯拉 跌1.95%， Anthropic 跌1.85%； 英伟达 涨0.01%。 稀土 概念、 半导体 设备与材料涨幅居前， 阿斯麦 涨超4",
+     "source": "东方财富资讯",
+     "zh": "全球市场：美股三大指数收跌 加密货币、存储概念走低 金龙指数跌近3%"
     },
     {
      "title": "比特币熊市达425天创史上最长纪录，市场对触底信号现分歧",
@@ -2273,14 +2329,6 @@
      "zh": "美国战略石油储备连续四周创历史新低，EIA预计明年下半年明显回升"
     },
     {
-     "title": "美股三大指数集体收跌 大型科技股普遍走低",
-     "link": "https://finance.eastmoney.com/news/1345,202612283966001768.html",
-     "pubDate": "Tue, 29 Dec 2026 05:00:35 +0800",
-     "summary": "美东时间周一，美股三大指数集体下跌，截至收盘，道指跌0.11%，纳指跌0.38%，标普500指数跌0.16%，大型科技股普遍走低， 特斯拉 跌近2%，谷歌、 Anthropic 、Meta跌超1%。 稀土 概念、 半导体 设备与材料涨幅居前， 阿斯麦 涨超4%，泛林集团涨超3%， 科磊 、 科休半导体 、 应用材料 涨超2%。 加密货币概念、存储概念、旅游服务走低，Circle、Coinbase、Robinhood跌超3%， SK海力士 跌超2%， 嘉年华邮轮 跌近2%， 美光科技 跌超1%。 纳斯达克 中国金龙指数收跌2.77%，MAAS跌15.35%， 陆金所控股 跌10.75%，FXHO",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数集体收跌 大型科技股普遍走低"
-    },
-    {
      "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
      "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
      "pubDate": "Mon, 28 Dec 2026 20:59:00 GMT",
@@ -2295,6 +2343,14 @@
      "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut",
      "source": "MarketWatch",
      "zh": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears"
+    },
+    {
+     "title": "AI巨头被曝压缩安全测试 前员工指OpenAI、Anthropic为赶进度放宽标准",
+     "link": "https://finance.eastmoney.com/news/1351,202612293966102742.html",
+     "pubDate": "Tue, 29 Dec 2026 04:53:29 +0800",
+     "summary": "人工智能 (AI)行业竞争日趋白热化，头部企业的安全治理问题再度引发关注。多名前OpenAI和 Anthropic 研究人员近日在一宗诉讼中提交宣誓声明，指称两家公司曾为加快产品发布而压缩安全测试、放宽内部标准，暴露出AI企业在商业竞争与风险控制之间的矛盾。 据报道，相关声明由七名现任及前任AI研究人员提交，涉及美国四个州检察长针对多家AI企业提起的诉讼。他们指出，模型能力持续增强，但企业内部的安全审查机制却可能受到产品发布时间和商业目标的挤压。 前 Anthropic 研究人员Mrinank Sharma表示，公司在发布Claude Opus 4前调整了内部安全要求，缩小了部分需要防范的风险",
+     "source": "东方财富资讯",
+     "zh": "AI巨头被曝压缩安全测试 前员工指OpenAI、Anthropic为赶进度放宽标准"
     },
     {
      "title": "暖冬预期主导市场，美国天然气期货创近一年来最大单日跌幅",
@@ -2359,30 +2415,6 @@
      "summary": "“He has given them until March 2027 to move out.”",
      "source": "MarketWatch",
      "zh": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?"
-    },
-    {
-     "title": "Trump gives Cuba a ‘short’ window to negotiate after US strikes",
-     "link": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
-     "pubDate": "Mon, 28 Dec 2026 18:48:58 GMT",
-     "summary": "President declines to set out his demands but says he will order further military action if Havana does not agree to talks",
-     "source": "Financial Times",
-     "zh": "Trump gives Cuba a ‘short’ window to negotiate after US strikes"
-    },
-    {
-     "title": "金融法草案三审 进一步规范金融产品营销行为",
-     "link": "http://www.eeo.com.cn/2026/1229/1143540.shtml",
-     "pubDate": "Tue, 29 Dec 2026 02:13:23 +0800",
-     "summary": "《中华人民共和国金融法（草案）》（以下简称“金融法草案”或“草案”）12月28日提请十四届全国人大常委会第二十六次会议三次审议。草案三审稿进一步规范金融产品营销行为，针对不同类型的金融消费者、投资者实行差异化的保护制度。 金融法是我国金融领域管总的基础性、综合性、统领性法律，定位于金融法律体系中的“1”，发挥指导、统领、规范作用。2026年6月、11月，全国人大常委会会议对金融法草案先后进行了两次审议...",
-     "source": "经济观察网",
-     "zh": "金融法草案三审 进一步规范金融产品营销行为"
-    },
-    {
-     "title": "前11个月万能险保费近6000亿元",
-     "link": "http://www.eeo.com.cn/2026/1229/1143539.shtml",
-     "pubDate": "Tue, 29 Dec 2026 02:13:20 +0800",
-     "summary": "近日，国家金融监督管理总局发布前11个月人身险公司经营情况。从各细分险种来看，今年前11个月，寿险保费收入同比增长2.5%，意外险、健康险、投连险的保费收入同比下降。相较之下，保户投资款新增交费（以万能险相关资金为主）为5962亿元，同比增长6.9%，增速较高。 万能险是指包含保险保障功能并可追加保费或调整保险金额、设立单独保单账户、提供最低收益保证，且产品名称中包含“万能型”字样的人身保险产品。 ...",
-     "source": "经济观察网",
-     "zh": "前11个月万能险保费近6000亿元"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/28 10:12:04",
+ "generated_at": "2026/12/28 10:31:47",
  "recent_days": 7,
  "industries": [
   {
@@ -313,6 +313,22 @@
      "zh": "Ed The Caribbean Grifter"
     },
     {
+     "title": "PDF Solutions: From a Niche Yield Improvement Software Company to a Toll Collector on Semiconductor Autonomy",
+     "link": "https://semiwiki.com/eda/pdf-solutions/377421-pdf-solutions-from-a-niche-yield-improvement-software-company-to-a-toll-collector-on-semiconductor-autonomy/",
+     "pubDate": "Sun, 27 Dec 2026 18:00:21 +0000",
+     "summary": "Why PDF Solutions should increasingly be valued as infrastructure for autonomous semiconductor manufacturing. Looking Back I first bought shares of PDF Solutions after the company was introduced to me with a simple investment thesis: IYR would cover the company’s overhead, while Gainshare would prov",
+     "source": "SemiWiki",
+     "zh": "PDF Solutions: From a Niche Yield Improvement Software Company to a Toll Collector on Semiconductor Autonomy"
+    },
+    {
+     "title": "How Hardware Labs Uses Traffic Emulators to Test AI Network Workloads",
+     "link": "https://semiwiki.com/eda/keysight-eda/377862-how-hardware-labs-uses-traffic-emulators-to-test-ai-network-workloads/",
+     "pubDate": "Sun, 27 Dec 2026 14:00:15 +0000",
+     "summary": "Power measurements are a crucial indicator when evaluating the ideal network switch for your data center. Validation engineers first set up their DUT (device under test) and prepare their lab bench with a chamber that can simulate the thermal environment. For validating a data center switch, network",
+     "source": "SemiWiki",
+     "zh": "How Hardware Labs Uses Traffic Emulators to Test AI Network Workloads"
+    },
+    {
      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
      "link": "https://spectrum.ieee.org/analog-ai-chips",
      "pubDate": "Sat, 26 Dec 2026 15:00:02 +0000",
@@ -353,28 +369,12 @@
      "zh": "What Do You Want to Build This Holiday?"
     },
     {
-     "title": "Agentic AI is Making Memory and Packaging Part of the Compute Problem",
-     "link": "https://semiwiki.com/semiconductor-manufacturers/applied-materials/377617-agentic-ai-is-making-memory-and-packaging-part-of-the-compute-problem/",
-     "pubDate": "Thu, 24 Dec 2026 16:00:38 +0000",
-     "summary": "IEDM 2026 broke another record this year with both papers submitted and registrations. This has been an amazing year for the semiconductor industry, absolutely. In addition to the conference there are private dinners and other offsite events. This dinner panel was sponsored by Applied Materials. The",
-     "source": "SemiWiki",
-     "zh": "Agentic AI is Making Memory and Packaging Part of the Compute Problem"
-    },
-    {
      "title": "Fable: Lincolnshire Logic",
      "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
      "pubDate": "Thu, 24 Dec 2026 14:05:45 +0000",
      "summary": "179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass […] The post Fable: Lincolnshire Logic appeared first on Electronics Weekly .",
      "source": "Electronics Weekly",
      "zh": "Fable: Lincolnshire Logic"
-    },
-    {
-     "title": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster",
-     "link": "https://semiwiki.com/semiconductor-services/flow-accel/377665-no-shortcuts-no-silver-bullets-engineer-the-system-to-deliver-faster/",
-     "pubDate": "Thu, 24 Dec 2026 14:00:10 +0000",
-     "summary": "When a program can’t hit its dates, we reach for the shortcuts. Add headcount. Spend money. Raise the goal. Roll out a new framework from the top. They’re easy to see, easy to approve, and easy to report. And they rarely change the date, because none of them change how the work actually runs. There ",
-     "source": "SemiWiki",
-     "zh": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster"
     },
     {
      "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
@@ -473,14 +473,6 @@
      "zh": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience"
     },
     {
-     "title": "Congress Is Sleepwalking Into War With China",
-     "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
-     "pubDate": "Wed, 23 Dec 2026 14:03:11 GMT",
-     "summary": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
-     "source": "SemiAnalysis",
-     "zh": "Congress Is Sleepwalking Into War With China"
-    },
-    {
      "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
      "link": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
      "pubDate": "Wed, 23 Dec 2026 13:00:00 +0000",
@@ -495,6 +487,14 @@
      "summary": "Navitas Semiconductor Corp of Torrance, CA, USA — which provides GaNFast gallium nitride (GaN), GeneSiC silicon carbide (SiC) power semiconductors and integrated voltage regulator (IVR) technologies — says that the United States District Court for the District of Delaware stayed litigation between i",
      "source": "Semiconductor Today",
      "zh": "Wolfspeed’s patent infringement lawsuit against Navitas paused for patent office reexaminations"
+    },
+    {
+     "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+     "link": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:51 +0000",
+     "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
     }
    ]
   },
@@ -609,6 +609,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Leapmotor hits 1 million annual sales target ahead of schedule, eyes 1.4 million in 2027",
+     "link": "https://cnevpost.com/2026/12/28/leapmotor-hits-1-million-annual-sales-target-eyes-1-4-million-2027/?ref=rss",
+     "pubDate": "Mon, 28 Dec 2026 02:09:38 +0000",
+     "summary": "Leapmotor becomes the first Chinese EV startup to surpass 1 million in annual sales, with models priced above 100,000 yuan ($14,920) accounting for over 70%. Read the full article on CnEVPost .",
+     "source": "CnEVPost",
+     "zh": "Leapmotor hits 1 million annual sales target ahead of schedule, eyes 1.4 million in 2027"
+    },
+    {
      "title": "Xpeng announces new external supply partnership for chip unit following spin-off report",
      "link": "https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit/?ref=rss",
      "pubDate": "Mon, 28 Dec 2026 01:40:14 +0000",
@@ -703,14 +711,6 @@
      "summary": "Hornsea 3, which will be the world’s largest single offshore wind farm, is now sending clean electricity to the UK’s grid. more…",
      "source": "Electrek",
      "zh": "The world’s largest offshore wind farm just generated its first power"
-    },
-    {
-     "title": "Nio Firefly reaches 110,000th delivery, just 29 days after hitting 100,000",
-     "link": "https://cnevpost.com/2026/12/26/nio-firefly-110000th-delivery/?ref=rss",
-     "pubDate": "Sat, 26 Dec 2026 14:38:22 +0000",
-     "summary": "Firefly took about 20 months to reach the 110,000th milestone since beginning its first deliveries in April 2025. Read the full article on CnEVPost .",
-     "source": "CnEVPost",
-     "zh": "Nio Firefly reaches 110,000th delivery, just 29 days after hitting 100,000"
     },
     {
      "title": "2026 Was The Year I Stopped Worrying About EV Range",
@@ -1305,6 +1305,14 @@
      "zh": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel"
     },
     {
+     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
+     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
+    },
+    {
      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
      "pubDate": "Thu, 24 Dec 2026 13:35:32 +0000",
@@ -1353,6 +1361,14 @@
      "zh": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars"
     },
     {
+     "title": "Humanity now has its first Fully Recoverable Rocket",
+     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
+     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Humanity now has its first Fully Recoverable Rocket"
+    },
+    {
      "title": "2026 Wrapped: Funding Boom",
      "link": "https://payloadspace.com/2026-wrapped-funding-boom/",
      "pubDate": "Wed, 23 Dec 2026 13:30:00 +0000",
@@ -1367,6 +1383,14 @@
      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
      "source": "Spaceflight Now",
      "zh": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher"
+    },
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
+     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship"
     },
     {
      "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
@@ -1407,6 +1431,14 @@
      "summary": "When news broke this year that SpaceX would reportedly be pausing rideshare missions—and retiring its Falcon 9 rocket—the industry realized it would soon be facing a launch crunch. The post 2026 Wrapped: Launch Crunch appeared first on Payload .",
      "source": "Payload",
      "zh": "2026 Wrapped: Launch Crunch"
+    },
+    {
+     "title": "International Space Station down to one coolant loop after failure",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
+     "pubDate": "Tue, 22 Dec 2026 05:26:53 +0000",
+     "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "International Space Station down to one coolant loop after failure"
     }
    ]
   },
@@ -1625,6 +1657,78 @@
    "total": 18,
    "items": [
     {
+     "title": "2026，AI 究竟改变了我们的哪些日常？",
+     "link": "https://www.huxiu.com/article/4917532.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 10:15:41 +0800",
+     "summary": "本文来自微信公众号： Fast Company中文版 ，作者：Eric Xie、Mos Wu 如果要选出今年最令人印象深刻的一次使用AI的经历，你会想到什么？是春节期间用千问点的那杯免单奶茶，第一次试着让AI把自己的想法做成一款小程序，还是某天深夜，和它聊起了一件不知该向谁开口的心事？ 2026年，人们交给AI的事情越来越具体。从查找资料、挑选商品，到处理工作文件、开发软件、制作影像，甚至寻求情感陪伴，AI逐渐成为许多人日常生活的一部分。围绕这些日益具体的需求，科技公司展开了新一轮用户争夺，搜索引擎、电商平台乃至影视制作行业，也开始重新审视过去行之有效的商业模式与生产方式。 在本期年度回顾中，",
+     "source": "虎嗅",
+     "zh": "2026，AI 究竟改变了我们的哪些日常？"
+    },
+    {
+     "title": "沙特直播团队只有4个人，佣金怎么排班才能撑住？",
+     "link": "https://www.baijing.cn/question/639717",
+     "pubDate": "Mon, 28 Dec 2026 02:14:32 +0000",
+     "summary": "TikTok Shop 沙特站做斋月大促直播，我们团队只有4个人（1主播+1中控+1运营+1剪辑），在阿联酋和沙特两地排班。现在佣金按GMV阶梯给，但直播时长一拉到每天6小时，主播状态和场观就掉，单场GMV从1.2万里亚尔掉到7000左右。试过改佣金比例激励主播加播，结果中控跟不上、选品和脚本都来不及更新。卡在人力排期和佣金结构怎么匹配，是先砍直播时长保转化，还是加人摊薄佣金？",
+     "source": "白鲸出海",
+     "zh": "沙特直播团队只有4个人，佣金怎么排班才能撑住？"
+    },
+    {
+     "title": "大厂鏖战智能座舱，车企却偷偷留了后手",
+     "link": "https://www.huxiu.com/article/4917527.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 10:12:07 +0800",
+     "summary": "本文来自微信公众号： 量子商业社 ，作者：奎奎 12月16日，火山引擎一年一度的FORCE原动力大会，把签约台摆在了自己主场，对面站着东风奕派。 车企与云厂商签战略合作，多数在酒店宴会厅里关起门完成，这一次却把党委书记、总经理一并带到对方地盘。 同一天，豆包座舱助手双擎版发布，大模型第一次被部署到车载端侧，首搭赛豆科技旗下AIVA品牌的首款车型ME7。 实际上，AI这“入室抢劫”般的合作早就开始了。 搭载豆包大模型的智能汽车超过700万辆，覆盖50多个品牌、145款车型，日均座舱交互超3000万次； 华为鸿蒙座舱上车26个品牌，搭载量突破200万辆； 阿里千问进入宝马、比亚迪等车企座舱，飞猪、",
+     "source": "虎嗅",
+     "zh": "大厂鏖战智能座舱，车企却偷偷留了后手"
+    },
+    {
+     "title": "荣耀官宣首款7英寸阔屏手机，定档1月4日发布",
+     "link": "https://www.ithome.com/1/048/319.htm",
+     "pubDate": "Mon, 28 Dec 2026 02:08:33 GMT",
+     "summary": "IT之家 12 月 28 日消息，荣耀正式官宣首款 7 英寸阔屏手机 —— 荣耀X90 Pro Max。作为荣耀首款 7 英寸超窄边框大阔屏直板手机，该机定档 2027 年 1 月 4 日发布，主打大阔屏视野与长续航体验。 具体来看，荣耀X90 Pro Max 采用了一块 7 英寸 1.5K 绿洲护眼大阔屏，屏占比达到 94%，屏幕比例设定为独有的 18.8:9—— 尺寸和宽度刚好卡在常规直屏与传统阔屏之间。落到日常刷短剧、看直播或者开车看导航这类场景里，7 英寸大阔屏既比普通窄长直屏拥有更宽的横向视野，在播放竖屏短剧时又比更宽比例的屏幕显示更完整。 显示素质方面，这块屏幕支持 120Hz 臻",
+     "source": "IT之家",
+     "zh": "荣耀官宣首款7英寸阔屏手机，定档1月4日发布"
+    },
+    {
+     "title": "魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日",
+     "link": "https://www.ithome.com/1/048/318.htm",
+     "pubDate": "Mon, 28 Dec 2026 02:08:28 GMT",
+     "summary": "IT之家 12 月 28 日消息，魅族科技今日官宣，魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日 14:30 全网直播。 对未来的想象，从未停止 AI 的更多可能，等待我们一起探索 AI 明日设备，追求源于热爱 从官方预热海报来看，预计将推出魅族 AI 小方块新品。 魅族有一款新机于今年 11 月入网 ，型号 M2621Q，支持 4G 网络，机型未知。 据蓝鲸新闻 12 月 2 日报道 ，魅族方面回应称，该设备并非传统手机，而是魅族端侧 AI 设备 —— AI 小方块，目前处于系统端测试阶段，预计很快要上市。 博主 @数码闲聊站 表示，魅族的 AI 小方块预计将",
+     "source": "IT之家",
+     "zh": "魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日"
+    },
+    {
+     "title": "被传进入英伟达供应链，力王高科只有2%净利率",
+     "link": "https://www.huxiu.com/article/4917526.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 10:08:22 +0800",
+     "summary": "本文来自微信公众号： 芯流新能源 ，作者：其乐 今年上半年，力王高科的新能源产品销售收入同比增长67.25%，到了9月，却因做市商不足两家，股票在新三板流动性减弱。即便10月28日，公司披露前三季度归母净利润同比增长70.99%，也没能改变这一点。 从手机快充做到光储逆变器上游，力王高科究竟靠什么赚钱？“入链英伟达”的传闻又有几分可信？投资者看到的是估值洼地，还是流动性陷阱？ 01 PCS“卖水人”的真实身份 2026年11月11日，广东力王高新科技股份有限公司（下称“力王高科”）公告称，公司拿到了广东省制造业单项冠军企业证书。让它获奖的产品，藏在一只小小的手机充电头里。 手机快充功率越做越大",
+     "source": "虎嗅",
+     "zh": "被传进入英伟达供应链，力王高科只有2%净利率"
+    },
+    {
+     "title": "百度All in AI13年，起大早，赶晚集？",
+     "link": "https://www.huxiu.com/article/4917525.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 10:07:12 +0800",
+     "summary": "本文来自微信公众号： 芯流智库 ，作者：王启鑫，原文标题：《百度 All in AI 13年，起大早，赶晚集？》 13年前，百度成立深度学习研究院。那时候，ChatGPT还要再等近十年才会出现，今天国内最炙手可热的大模型创业公司甚至还没有成立。做深度学习框架、挖全球顶尖人才、造自动驾驶汽车、做大模型，百度几乎提前踩中了过去十几年AI产业的每一个重要节点。 可到了2026年，国内AI市场的主角却越来越多地变成了阿里和字节。千问背后是阿里云和庞大的商业生态，豆包背后是字节的流量与火山引擎，腾讯也正在把WorkBuddy、小微装进自己的社交和办公体系。最早一批拿到AI入场券的百度，反倒显得没有存在感",
+     "source": "虎嗅",
+     "zh": "百度All in AI13年，起大早，赶晚集？"
+    },
+    {
+     "title": "先进封装正在重算半导体成本",
+     "link": "https://www.huxiu.com/article/4917523.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 10:06:37 +0800",
+     "summary": "本文来自微信公众号： 交叉验证 ，作者：参验 先进封装正在重算半导体成本 Chiplet和先进封装的兴起，不意味着芯片竞争已经从先进制程转向简单拼装。它们真正改变的，是性能、良率与成本的计算单位：从一枚裸片，扩大到由计算、存储、互连、基板、散热和测试共同构成的封装系统。模块化能够降低部分制造风险，也会增加测试、协同和供应链责任。未来最有价值的未必是某个通用芯粒，而是把多枚昂贵芯粒稳定集成为产品的能力。 半导体行业正在把越来越多原本属于“一颗芯片”的功能，拆进不同裸片，再通过先进封装重新组合。 计算核心可以使用最先进制程，输入输出和模拟模块留在成熟制程，高带宽存储器则紧邻处理器放置。它们有的并排",
+     "source": "虎嗅",
+     "zh": "先进封装正在重算半导体成本"
+    },
+    {
+     "title": "全球最大 NOR 闪存制造商华邦遭遇网络安全事故，部分信息系统被未经授权访问",
+     "link": "https://www.ithome.com/1/048/317.htm",
+     "pubDate": "Mon, 28 Dec 2026 02:02:34 GMT",
+     "summary": "IT之家 12 月 28 日消息，中国台湾地区半导体企业华邦电子 (Winbond) 今日发布情况说明，表示该企业于昨日发现 公司部分信息系统被不明人士未经授权访问 。 IT之家注意到，华邦电子业务横跨存储半导体和逻辑半导体两大板块。其中在存储半导体方面， 该企业是全球最大的 NOR 闪存制造商 。 华邦在发现信息系统异常后，立即启动应急程序，对受影响系统采取必要的隔离、防护和访问控制措施，并进行事件调查和信息安全鉴别，以防止影响范围扩大。 本次事件 尚未对华邦的运营和财务构成重大影响 。至于是否涉及数据泄露、如有泄露相关数据内容及实际影响程度，还在进一步调查和评估之中。 此外，中国台湾地区芯",
+     "source": "IT之家",
+     "zh": "全球最大 NOR 闪存制造商华邦遭遇网络安全事故，部分信息系统被未经授权访问"
+    },
+    {
      "title": "从AlphaGo 到“蒸馏人类”：一文看懂RL 演进史",
      "link": "https://www.huxiu.com/article/4917512.html?f=rss",
      "pubDate": "Mon, 28 Dec 2026 10:00:00 +0800",
@@ -1633,12 +1737,20 @@
      "zh": "从AlphaGo 到“蒸馏人类”：一文看懂RL 演进史"
     },
     {
-     "title": "单品卖爆10亿之后，药食同源为何集体焦虑？",
-     "link": "https://www.huxiu.com/article/4917521.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 09:57:25 +0800",
-     "summary": "本文来自微信公众号： FDL数食主张 ，作者：foodatalink，原文标题：《单品卖爆10亿之后， 药食同源为何集体焦虑？》 走进2026年末的都市便利店，冷柜里的排面变迁比任何报告都更具说服力。中式草本植物饮料，已经稳稳接过无糖茶的接力棒，站上了货架C位。 与其他食品原料不同，药食同源天生带着一种罕见的双轨基因：往左走，它可以化作一瓶水、一块点心，成为大众无痛消费的轻养生；往右走，它又能沿着科学循证与法规注册的路径，切入高壁垒的重功效专业营养。 站在政策定调、目录扩容与合规门槛全面收紧的分水岭上，告别粗放红利的药食同源，下一波真正能穿越周期的增量，究竟藏在哪里？ 642亿茶饮升温、目录扩",
-     "source": "虎嗅",
-     "zh": "单品卖爆10亿之后，药食同源为何集体焦虑？"
+     "title": "HMD Solo 2 手机更多渲染图曝光：紫光展锐 T7250 + 8GB RAM",
+     "link": "https://www.ithome.com/1/048/314.htm",
+     "pubDate": "Mon, 28 Dec 2026 01:56:31 GMT",
+     "summary": "IT之家 12 月 28 日消息，消息源 Evan Blass 现已曝光了 HMD Solo 2 手机更多渲染图，并透露该机将于明年 2 月上市。 事实上，HMD 从未销售过名为“Solo 1”或任何名为“Solo”的手机，因此该机命名为 Solo 2 有些令人奇怪，可能指的是“手机电量能用 2 天”。 规格方面，该机型号为 TA-1771，机身正面采用 6.7 英寸 HD+ 120Hz IPS LCD 显示屏，匹配 13Mp 自拍摄像头，屏幕下方的下巴相当宽，以 2026 年的标准来看十分明显。 该机背面采用类似 iPhone Air 的药丸状相机凸起设计，使用 48Mp 主摄 + 2Mp ",
+     "source": "IT之家",
+     "zh": "HMD Solo 2 手机更多渲染图曝光：紫光展锐 T7250 + 8GB RAM"
+    },
+    {
+     "title": "22 年经典电视频道“游戏风云”官宣下线",
+     "link": "https://www.ithome.com/1/048/313.htm",
+     "pubDate": "Mon, 28 Dec 2026 01:56:19 GMT",
+     "summary": "IT之家 12 月 28 日消息，上海本地有线电视及综合信息服务运营商 OCN 东方有线 12 月 25 日在官网发布公告，为了给大家带来更优质的视听体验，东方有线将于 2026 年 12 月 29 日，完成 1 个频道新增、部分频道名称及序号调整，以及部分频道下线工作。 其中，“ 游戏风云 ”和“ 游戏风云高清 ”两个频道将于 12 月 29 日彻底下线。 IT之家查询公开资料获悉，“游戏风云”是全国性电子游戏类数字付费电视频道，于 2004 年获国家广电总局开办许可，主要栏目包括《休闲街区》《游戏大厅》等，还曾打造自有品牌电子竞技电视联赛《G 联赛》等。",
+     "source": "IT之家",
+     "zh": "22 年经典电视频道“游戏风云”官宣下线"
     },
     {
      "title": "A look at Bitcoin pioneer Erik Voorhees&apos; Venice AI, valued at $1B in July, which lets users access 200+ AI models, and claims $15M-$17M in November revenue (Francisco Rodrigues/CoinDesk)",
@@ -1649,20 +1761,36 @@
      "zh": "A look at Bitcoin pioneer Erik Voorhees&apos; Venice AI, valued at $1B in July, which lets users access 200+ AI models, and claims $15M-$17M in November revenue (Francisco Rodrigues/CoinDesk)"
     },
     {
-     "title": "知识付费这门生意，快把傻子用完了",
-     "link": "https://www.huxiu.com/article/4917520.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 09:46:39 +0800",
-     "summary": "本文来自微信公众号： 开森观察 ，作者：开森 用一句比较粗俗的话来概括，开森认为，中国相当一部分做知识付费的所谓KOL，其商业模式就是，先在互联网上说一大堆看似正确的废话，然后通过这些废话，筛选出谁是傻逼，最后，筛选出来的这些人，就是他们的客户。韭菜割完了，长得不会那么快。傻子们的钱花光了，很难赚到下一波钱。这是这门生意越做越小的底层原因。 开森最近琢磨明白了一件事情，为什么有些做知识付费的大V，明明说了一大堆正确的废话，却能赚到那么多钱。 以前我一直觉得，这是一个传播学问题。后来发现，这是一个销售学问题。 甚至可以说，那些让我听了两分钟就忍不住划走的短视频，恰恰完成了它们最重要的商业使命。原",
-     "source": "虎嗅",
-     "zh": "知识付费这门生意，快把傻子用完了"
+     "title": "硅谷精英：左手AI，右手玄学",
+     "link": "https://www.tmtpost.com/8254626.html",
+     "pubDate": "Mon, 28 Dec 2026 09:54:54 +0800",
+     "summary": "绕了一圈，那些掌握着最先进算力的人，又重新抬头望向了星空。",
+     "source": "钛媒体",
+     "zh": "硅谷精英：左手AI，右手玄学"
     },
     {
-     "title": "上海到底是个怎样的城市？",
-     "link": "https://www.huxiu.com/article/4917479.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 09:46:33 +0800",
-     "summary": "本文来自微信公众号： 元淦恭说 ，作者：元淦恭，题图来自：视觉中国 12月20日那天，新的《上海市出租汽车条例》开始实施。当天我正好在上海，车是肉眼可见地难打了。不仅等待时间变长，什么特惠之类的廉价单更是基本没可能。 没想到，关于上海&ldquo;打车难&rdquo;的舆情，从那时开始一直延宕了许久。而透过这次网约车监管的争议，我们也可以看见一个复杂的上海。 其实，事情并不复杂。11月20日，上海市人大常委会通过了这个《条例》，核心就是把传统的出租车和网约车纳入同一项法规来规制。不管是出租车还是网约车，都要有个总量管控。而原来许多网约车的《网络预约出租汽车驾驶员证》 （人证） 和《网络预约出租",
-     "source": "虎嗅",
-     "zh": "上海到底是个怎样的城市？"
+     "title": "CES 2027前瞻：物理AI走到台前，机器人迎来商业化落地大考",
+     "link": "https://www.tmtpost.com/8254671.html",
+     "pubDate": "Mon, 28 Dec 2026 09:54:52 +0800",
+     "summary": "拼的不只是产品力",
+     "source": "钛媒体",
+     "zh": "CES 2027前瞻：物理AI走到台前，机器人迎来商业化落地大考"
+    },
+    {
+     "title": "库博能源：产能利用率不足六成仍募资扩产，客户供应商双集中引关注",
+     "link": "https://www.tmtpost.com/8249213.html",
+     "pubDate": "Mon, 28 Dec 2026 09:51:03 +0800",
+     "summary": "库博能源收入高度集中于PowerCombo产品，2023至2025年该产品收入占比最高达到97.8%，产品结构单一，但报告期该产品的产能利用率分别为38.4%、50.4%、56.5%，产能闲置问题突出，在现有产能尚未充分消化的情况下募资扩产，其必要性与合理性有待解释。",
+     "source": "钛媒体",
+     "zh": "库博能源：产能利用率不足六成仍募资扩产，客户供应商双集中引关注"
+    },
+    {
+     "title": "“7 英寸大阔”：荣耀 X90Pro Max 手机搭载 13500mAh 青海湖电池",
+     "link": "https://www.ithome.com/1/048/309.htm",
+     "pubDate": "Mon, 28 Dec 2026 01:49:28 GMT",
+     "summary": "IT之家 12 月 28 日消息，荣耀官方今天宣布，荣耀 X90 Pro Max 手机将搭载 13500mAh 青海湖电池，号称“行业最大”。该机形态为“7 英寸大阔”， 1 月 4 日发布 。 IT之家注意到，根据官方此前预热，荣耀 X90 Pro Max 手机拥有全新配色，包括年年有鱼、月影白和幻夜黑。官方表示，新配色升级微透镜悬浮成像工艺，可以让掌中锦鲤光随影动，栩栩如生。 根据荣耀官方说法，这款新机是“史上最强荣耀 X 系列”。博主 @体验more 此前爆料称， 荣耀 X90 Pro Max 采用微阔屏设计 ，屏幕比例是 18.8:9（6.96 英寸 2760*1320p 分辨率）。@",
+     "source": "IT之家",
+     "zh": "“7 英寸大阔”：荣耀 X90Pro Max 手机搭载 13500mAh 青海湖电池"
     },
     {
      "title": "韩国短剧平台新规后，付费点播的本地化定价该怎么重算？",
@@ -1673,60 +1801,12 @@
      "zh": "韩国短剧平台新规后，付费点播的本地化定价该怎么重算？"
     },
     {
-     "title": "40多天连跑四城，南昌高层密集出击",
-     "link": "https://www.huxiu.com/article/4917519.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 09:40:42 +0800",
-     "summary": "本文来自微信公众号： 雨前产经观察 ，作者：彭勇 四季度，南昌发起了一轮少见的招商攻势。 12月20日至21日，江西省委常委、南昌市委书记盛秋平率队赴京，两天走访六家企业，并召集头部投资机构座谈。 从11月上旬至此次北京之行，40多天里，盛秋平连跑苏州、广州、珠海、北京四城，密集对接10家外地重点企业总部。 就在北京之行前六天，江西召开全省扩大开放推动经济高质量发展暨推进内陆开放型经济试验区建设工作大会。省委书记尹弘明确提出，破除传统招商路径依赖。 此时的南昌，正面临万亿目标与经济增速下滑的双重压力。今年前三季度，南昌GDP增速已滑落至3.0%。 密集出击的南昌，正在改变怎样的招商打法？ 南昌",
-     "source": "虎嗅",
-     "zh": "40多天连跑四城，南昌高层密集出击"
-    },
-    {
-     "title": "日均1200万亿词元之后，AI产业需要一把新尺子",
-     "link": "https://www.huxiu.com/article/4917516.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 09:40:38 +0800",
-     "summary": "本文来自微信公众号： 交叉验证 ，作者：参验 国家数据局最新披露，截至2026年11月底，我国日均词元（Token）调用量已超过1200万亿。这一数字在2024年初还是1000亿，2026年6月达到500万亿，随后不到半年又增长一倍多。 如此陡峭的增长曲线，至少说明一件事：大模型已经不再只是发布会上的技术展示，而是在被个人、企业和各类信息系统高频调用。但接下来的问题是，词元调用量究竟衡量了什么？它能否代表人工智能产业的规模，甚至直接证明生产率正在同步提升？ 答案需要有所保留。词元是一个重要的使用强度指标，却不是天然统一的价值尺度。把1200万亿词元直接理解为1200万亿份“智能产出”，就像用键",
-     "source": "虎嗅",
-     "zh": "日均1200万亿词元之后，AI产业需要一把新尺子"
-    },
-    {
-     "title": "宜家日本约 288 万会员遭信息可能泄露：第三方服务商遭非法访问",
-     "link": "https://www.ithome.com/1/048/304.htm",
-     "pubDate": "Mon, 28 Dec 2026 01:31:53 GMT",
-     "summary": "IT之家 12 月 28 日消息，宜家日本于 12 月 25 日表示，由于负责管理商品评价的第三方服务商遭到非法访问， 日本国内约 288 万名消费者的个人信息可能泄露 。 ▲ 图源：宜家 IT之家注意到，此次事件涉及宜家“IKEA Family”的部分会员，2024 年 8 月 31 日被宜家使用电邮邀请评价商品的消费者受到波及，具体泄露信息可能包括昵称、电邮地址、以及受邀评价商品的订单信息，不涉及住址、电话号码、出生日期、登录密码、信用卡信息。 宜家日本正与该第三方服务商合作，力求掌握事件全貌，并调查此次事件的具体影响范围，消费者应警惕冒充宜家发布的可疑电邮或短信。",
-     "source": "IT之家",
-     "zh": "宜家日本约 288 万会员遭信息可能泄露：第三方服务商遭非法访问"
-    },
-    {
-     "title": "仍在铺路：开发者放出微软 Surface Duo 2 刷苹果 iOS 27 脚本",
-     "link": "https://www.ithome.com/1/048/303.htm",
-     "pubDate": "Mon, 28 Dec 2026 01:28:09 GMT",
-     "summary": "IT之家 12 月 28 日消息，博主 @none25smu 现已放出了微软 Surface Duo 2 刷苹果 iOS 27.1 完整脚本。该项目已针对 Surface Duo 双屏进行适配，目前能够在两块屏幕上正常显示内容、响应触控操作。 在硬件适配方面，该项目已经实现基础图形渲染，通过 Turnip 驱动调用 Surface Duo 2 搭载的高通骁龙 888 Plus 芯片中的 Adreno 660 GPU，并借助 Metal 提供图形支持。不过目前部分图形特效仍存在渲染错误情况，整体运行速度也比较缓慢。 none25smu 表示，目前电池、Wi-Fi 和蓝牙相关驱动已经能够启动，但尚",
-     "source": "IT之家",
-     "zh": "仍在铺路：开发者放出微软 Surface Duo 2 刷苹果 iOS 27 脚本"
-    },
-    {
-     "title": "大疆竞业纠纷仲裁结果出炉，裁决三名前员工支付违约金",
-     "link": "https://www.ithome.com/1/048/302.htm",
-     "pubDate": "Mon, 28 Dec 2026 01:27:14 GMT",
-     "summary": "IT之家 12 月 28 日消息，据新浪科技今日报道，深圳市劳动人事争议仲裁委员会近日就大疆与三名前员工的竞业限制纠纷作出裁决。 裁决文书显示，三名涉案前员工均为年薪高于普通员工，深度掌握核心技术机密与关键工程资源的高职级管理骨干。 三人在领取竞业限制补偿金期间，入职与大疆存在实质竞争关系的企业，违反竞业限制约定 。仲裁委裁决三人返还已领取的竞业限制补偿金，并支付相应违约金。 图源：Pexels 此前有消息称，大疆在相关纠纷中提交的视频涉及私人空间和个人隐私。仲裁过程中，涉案前员工也对视频取证提出异议。根据裁决书， 申请人提交的视频资料拍摄于办公大楼公共空间或附近区域 ，拍摄对象为相关人员在公",
-     "source": "IT之家",
-     "zh": "大疆竞业纠纷仲裁结果出炉，裁决三名前员工支付违约金"
-    },
-    {
-     "title": "雷神 H50 格斗手台发售：行业首款 8K 磁轴街机控制器，到手价 499 元",
-     "link": "https://www.ithome.com/1/048/301.htm",
-     "pubDate": "Mon, 28 Dec 2026 01:25:18 GMT",
-     "summary": "IT之家 12 月 28 日消息，雷神 (THUNDEROBOT) 的 业界首款 8K 磁轴街机控制器 H50 即将于今日 10:00 发售。这款格斗手台支持单模有线连接，优惠到手价 499 元。 京东 雷神 H50 街机控制器 499 元 直达链接 H50 采用无摇杆设计 ，设有 12+5 个按键；以哑光灰色面板搭配透明绿色键帽，辅以利爪暗纹装饰；顶部集成自定义屏幕，侧面集成合金旋钮。 该控制器 PCB 支持轴体热插拔 ；原装搭载高特矮磁轴，总行程 2.5±0.3mm，触发行程 0.1~2.5mm 可调，1.4mm 行程对应 45±10gf 压力，使用寿命约 1 亿次。 其支持 8kHz 轮",
-     "source": "IT之家",
-     "zh": "雷神 H50 格斗手台发售：行业首款 8K 磁轴街机控制器，到手价 499 元"
-    },
-    {
-     "title": "华硕 ROG 修改 CES 2027 预热新闻稿，放弃“新一代的显卡与电源”表述",
-     "link": "https://www.ithome.com/1/048/299.htm",
-     "pubDate": "Mon, 28 Dec 2026 01:18:59 GMT",
-     "summary": "IT之家 12 月 28 日消息，参考台媒 UNIKO's Hardware 的发现和 Wayback Machine 的记录，华硕 (ASUS) 已于协调世界时 12 月 15 日 08:00:02 到 12 月 16 日 02:31:50 期间修改了玩家国度 (ROG) 的 CES 2027 预热新闻稿， 调整了部分表述 。 原始： This year's lineup will feature next-generation graphics cards and power solutions…… 今（此处指 2027）年的展品阵容将包括新一代的显卡和电源解决方案…… 当前： This ",
-     "source": "IT之家",
-     "zh": "华硕 ROG 修改 CES 2027 预热新闻稿，放弃“新一代的显卡与电源”表述"
+     "title": "外卖骑手闲下来了，但没有松弛下来",
+     "link": "https://www.tmtpost.com/8254681.html",
+     "pubDate": "Mon, 28 Dec 2026 09:36:37 +0800",
+     "summary": "生活不会给骑手放假。",
+     "source": "钛媒体",
+     "zh": "外卖骑手闲下来了，但没有松弛下来"
     },
     {
      "title": "M-Pesa 收款页在肯尼亚素材转化率差，该先换素材还是换支付通道？",
@@ -1735,22 +1815,6 @@
      "summary": "我们的工具类 App 在肯尼亚起量中，月预算约 1.2 万美元，接入 M-Pesa 收款后，用英语素材的支付页转化率约 3.1%，换成斯瓦希里语本地化素材后反而掉到 1.6%，同一批素材在尼日利亚和南非的测试转化率却稳定在 2.8% 左右。已经试过把 M-Pesa 图标前置、加本地客服电话、缩短表单，都没起色。卡在判断上：是肯尼亚用户对本地化素材的信任度差异导致，还是收款通道本身有流失？该先换素材组合还是先换支付通道？",
      "source": "白鲸出海",
      "zh": "M-Pesa 收款页在肯尼亚素材转化率差，该先换素材还是换支付通道？"
-    },
-    {
-     "title": "Ask HN: What are you building in your Christmas holidays?",
-     "link": "https://news.ycombinator.com/item?id=51080177",
-     "pubDate": "Mon, 28 Dec 2026 01:14:56 +0000",
-     "summary": "I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on! Still early stage, lots of bugs included, but that's what we're building things like this for, right? Video: https://www.youtube.com/watch?v=cS_yhG3PGwI PS: Also, belated Merry Christm",
-     "source": "Hacker News",
-     "zh": "Ask HN: What are you building in your Christmas holidays?"
-    },
-    {
-     "title": "首个年销量破 100 万新势力：零跑汽车官宣提前达成百万年销目标，单价 10 万以上产品占比超 7 成",
-     "link": "https://www.ithome.com/1/048/298.htm",
-     "pubDate": "Mon, 28 Dec 2026 01:11:54 GMT",
-     "summary": "IT之家 12 月 28 日消息，零跑汽车今日发布长文，宣布今年总交付量达到 100 万辆。数据显示，其中单价 10 万以上产品占比超 7 成。 这是零跑年销量首次突破 100 万辆 ，零跑也是目前首个年销量超过 100 万辆的新势力车企。 据IT之家此前报道，本月初，零跑汽车公布 11 月全球交付成绩：达 111823 台，同比增长 59%，实现连续 5 个月月销超 10 万台；稳居新势力领先位置，并位居中国新能源品牌前三、全球新能源品牌前四。 另外，11 月 19 日，零跑迎来第 200 万台整车下线（暨第 5 万台零跑 D19 下线），成为首家达成 200 万台下线的中国新势力品牌。11",
-     "source": "IT之家",
-     "zh": "首个年销量破 100 万新势力：零跑汽车官宣提前达成百万年销目标，单价 10 万以上产品占比超 7 成"
     },
     {
      "title": "越南COD退货率压到多少才算可控？",
@@ -1764,7 +1828,7 @@
      "title": "M4 Max on Linux: up to 2.8× the battery life",
      "link": "https://axxzywastaken.github.io/aurora-feed/",
      "pubDate": "Mon, 28 Dec 2026 00:56:44 +0000",
-     "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 80 # Comments: 29",
+     "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 98 # Comments: 38",
      "source": "Hacker News",
      "zh": "M4 Max on Linux: up to 2.8× the battery life"
     },
@@ -1772,7 +1836,7 @@
      "title": "I want my MTV Rewind",
      "link": "https://wantmymtv.org/",
      "pubDate": "Mon, 28 Dec 2026 00:54:50 +0000",
-     "summary": "Article URL: https://wantmymtv.org/ Comments URL: https://news.ycombinator.com/item?id=51080029 Points: 4 # Comments: 2",
+     "summary": "Article URL: https://wantmymtv.org/ Comments URL: https://news.ycombinator.com/item?id=51080029 Points: 6 # Comments: 3",
      "source": "Hacker News",
      "zh": "I want my MTV Rewind"
     },
@@ -1780,7 +1844,7 @@
      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
      "link": "https://status.ansible.community",
      "pubDate": "Mon, 28 Dec 2026 00:46:43 +0000",
-     "summary": "Article URL: https://status.ansible.community Comments URL: https://news.ycombinator.com/item?id=51079983 Points: 37 # Comments: 4",
+     "summary": "Article URL: https://status.ansible.community Comments URL: https://news.ycombinator.com/item?id=51079983 Points: 48 # Comments: 9",
      "source": "Hacker News",
      "zh": "Ansible Galaxy down over 24 hours, no ETA for recovery"
     },
@@ -1796,7 +1860,7 @@
      "title": "Open Source Is Broken",
      "link": "https://kerrick.blog/articles/2026/open-source-is-broken/",
      "pubDate": "Mon, 28 Dec 2026 00:25:12 +0000",
-     "summary": "Article URL: https://kerrick.blog/articles/2026/open-source-is-broken/ Comments URL: https://news.ycombinator.com/item?id=51079836 Points: 19 # Comments: 5",
+     "summary": "Article URL: https://kerrick.blog/articles/2026/open-source-is-broken/ Comments URL: https://news.ycombinator.com/item?id=51079836 Points: 23 # Comments: 10",
      "source": "Hacker News",
      "zh": "Open Source Is Broken"
     },
@@ -1804,65 +1868,33 @@
      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
      "link": "https://echo.ls/smb1-ace/",
      "pubDate": "Mon, 28 Dec 2026 00:21:13 +0000",
-     "summary": "Article URL: https://echo.ls/smb1-ace/ Comments URL: https://news.ycombinator.com/item?id=51079811 Points: 12 # Comments: 0",
+     "summary": "Article URL: https://echo.ls/smb1-ace/ Comments URL: https://news.ycombinator.com/item?id=51079811 Points: 18 # Comments: 2",
      "source": "Hacker News",
      "zh": "Running neural nets in Super Mario Bros. via arbitrary code execution"
     },
     {
-     "title": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg)",
-     "link": "https://www.techmeme.com/261227/p14#a261227p14",
-     "pubDate": "Sun, 27 Dec 2026 18:05:00 -0500",
-     "summary": "Albertina Torsoli / Bloomberg : Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories &nbsp; &mdash;&nbsp; Mistral AI suffered a &ldquo;security incident&rdquo; in November that impacted some o",
-     "source": "Techmeme",
-     "zh": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg)"
+     "title": "AI in 2050: Three obsessions and a utopia",
+     "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+     "pubDate": "Mon, 28 Dec 2026 00:19:36 +0000",
+     "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 19 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "AI in 2050: Three obsessions and a utopia"
     },
     {
-     "title": "Trump says he won&apos;t sign the chip export bill, which passed unanimously, because it does \"serious damage\" to US-China ties, but will let it move forward (Kevin Liptak/CNN)",
-     "link": "https://www.techmeme.com/261227/p13#a261227p13",
-     "pubDate": "Sun, 27 Dec 2026 17:15:00 -0500",
-     "summary": "Kevin Liptak / CNN : Trump says he won't sign the chip export bill, which passed unanimously, because it does &ldquo;serious damage&rdquo; to US-China ties, but will let it move forward &nbsp; &mdash;&nbsp; President Donald Trump is backtracking on his previous pledge to sign a bill limiting the exp",
-     "source": "Techmeme",
-     "zh": "Trump says he won&apos;t sign the chip export bill, which passed unanimously, because it does \"serious damage\" to US-China ties, but will let it move forward (Kevin Liptak/CNN)"
+     "title": "Edge AI Daily 早报（12月28日）",
+     "link": "https://www.tmtpost.com/8254722.html",
+     "pubDate": "Mon, 28 Dec 2026 07:48:44 +0800",
+     "summary": "纽约收紧大型数据中心能源、许可与社区投资规则，超大规模项目环境许可暂停期延长，算力扩张面临电力与审批变量。OpenAI称证明数域阿贝尔簇强BSD公式并给出Lean形式化，待同行审查。马斯克称Grok 4.8转1.8万亿参数循环模型，3.6万亿模型启动训练。谷歌Antigravity以远程代理部署应用，个人免费额度最多10个线上应用。微软OneDrive/SharePoint团队引入人机智能体协作开发，安全、可靠性与责任边界待解。",
+     "source": "钛媒体",
+     "zh": "Edge AI Daily 早报（12月28日）"
     },
     {
-     "title": "Tired of doomscrolling? Try these apps instead",
-     "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-     "pubDate": "Sun, 27 Dec 2026 22:00:00 +0000",
-     "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
-     "source": "TechCrunch",
-     "zh": "Tired of doomscrolling? Try these apps instead"
-    },
-    {
-     "title": "Elizabeth Holmes has a new legal team",
-     "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-     "pubDate": "Sun, 27 Dec 2026 20:46:37 +0000",
-     "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
-     "source": "TechCrunch",
-     "zh": "Elizabeth Holmes has a new legal team"
-    },
-    {
-     "title": "Sources: a text sent on Trump&apos;s behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan \"inevitable\", days after he said he&apos;d sign it (Alex Isenstadt/Axios)",
-     "link": "https://www.techmeme.com/261227/p12#a261227p12",
-     "pubDate": "Sun, 27 Dec 2026 15:45:00 -0500",
-     "summary": "Alex Isenstadt / Axios : Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan &ldquo;inevitable&rdquo;, days after he said he'd sign it &nbsp; &mdash;&nbsp; The White House is warning Republican members of Congress that legislation restrict",
-     "source": "Techmeme",
-     "zh": "Sources: a text sent on Trump&apos;s behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan \"inevitable\", days after he said he&apos;d sign it (Alex Isenstadt/Axios)"
-    },
-    {
-     "title": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)",
-     "link": "https://www.techmeme.com/261227/p11#a261227p11",
-     "pubDate": "Sun, 27 Dec 2026 15:15:00 -0500",
-     "summary": "Financial Times : Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 &nbsp; &mdash;&nbsp; The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
-     "source": "Techmeme",
-     "zh": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)"
-    },
-    {
-     "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-     "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-     "pubDate": "Sun, 27 Dec 2026 17:18:49 +0000",
-     "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
-     "source": "TechCrunch",
-     "zh": "Vodafone says cyberattack affected ‘limited information about some customers’"
+     "title": "【钛晨报】北京印发“十五五”金融业发展规划，部署8方面30项任务；Anthropic限制外部预训练研究，蚂蚁、原点星辉等中国公司接连反制；高盛：今年存储芯片价格已暴涨300%，预计2028年转跌",
+     "link": "https://www.tmtpost.com/8254620.html",
+     "pubDate": "Mon, 28 Dec 2026 07:20:00 +0800",
+     "summary": "银企直连端口遭入侵，有企业出现百万元级损失；娃哈哈巢湖工厂关停，部分员工的补偿款已经到账；比亚迪追加投资地平线1亿美元，战略合作全面覆盖芯片、智驾等核心领域；SK海力士宣布完成HBM4E的研发并提前启动量产；业内辟谣“经营贷倒查十年”；今年前10个月全国上线微短剧近55万部，同比增幅约1600%；英国卫报警示2027全球经济五大风险",
+     "source": "钛媒体",
+     "zh": "【钛晨报】北京印发“十五五”金融业发展规划，部署8方面30项任务；Anthropic限制外部预训练研究，蚂蚁、原点星辉等中国公司接连反制；高盛：今年存储芯片价格已暴涨300%，预计2028年转跌"
     }
    ]
   },
@@ -1872,6 +1904,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Apple Music Club will air 12 exclusive DJ mixes for free on New Year’s Eve",
+     "link": "https://9to5mac.com/2026/12/27/apple-music-club-free-new-years-eve-dj-mixes/",
+     "pubDate": "Mon, 28 Dec 2026 02:25:44 +0000",
+     "summary": "Apple Music Club will air 12 exclusive DJ mixes on New Year’s Eve. You can listen live for free, even if you don’t subscribe to Apple Music. more…",
+     "source": "9to5Mac",
+     "zh": "Apple Music Club will air 12 exclusive DJ mixes for free on New Year’s Eve"
+    },
+    {
+     "title": "The purpose of the four colored dots button on your Samsung remote",
+     "link": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
+     "pubDate": "Mon, 28 Dec 2026 02:15:00 +0000",
+     "summary": "Samsung TV remotes have a button with four colored dots and no explanation. Here's what each color does and whether the button works on your TV.",
+     "source": "Engadget",
+     "zh": "The purpose of the four colored dots button on your Samsung remote"
+    },
     {
      "title": "First look: Google is working on a hidden dino game for Gemini",
      "link": "https://www.androidauthority.com/gemini-chrome-style-dino-game-apk-teardown-3749974/",
@@ -1927,14 +1975,6 @@
      "summary": "AirPods are tiny, making them easy to leave behind. Thankfully, Apple has a feature that means the days of lost earbuds is coming to a close.",
      "source": "Engadget",
      "zh": "Your Apple AirPods can warn you when you leave them behind – here's how"
-    },
-    {
-     "title": "The pros and cons of using dual SIM instead of two separate phones",
-     "link": "https://www.engadget.com/2354124/pros-cons-using-dual-sim-instead-two-separate-phones/",
-     "pubDate": "Sun, 27 Dec 2026 23:30:00 +0000",
-     "summary": "Before you cancel that second phone plan, here's what daily life really looks like when two numbers have to share a pocket, a signal and a little patience.",
-     "source": "Engadget",
-     "zh": "The pros and cons of using dual SIM instead of two separate phones"
     },
     {
      "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
@@ -2079,14 +2119,6 @@
      "summary": "Following Black Friday and Cyber Monday , the US Google Store on Sunday rolled out what should be the final holiday discounts for the Pixel 11 series and Pixel Watch 5. more…",
      "source": "9to5Google",
      "zh": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]"
-    },
-    {
-     "title": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
-     "link": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it/",
-     "pubDate": "Sat, 26 Dec 2026 21:45:50 +0000",
-     "summary": "If you got an Apple Watch Series 12 or Ultra 4 for Christmas, you can put your live heart rate and step count on your watch face right away. A third number, your readiness score, takes a little longer. Readiness needs at least seven nights of sleep data. If you started tracking sleep on Christmas ni",
-     "source": "9to5Mac",
-     "zh": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it"
     },
     {
      "title": "You should 100% change these Android settings right now [Video]",

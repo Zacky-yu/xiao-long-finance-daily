@@ -506,6 +506,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "10 most popular robotics stories of 2026",
+     "link": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
+     "pubDate": "Mon, 28 Dec 2026 20:03:10 +0000",
+     "summary": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026. The post 10 most popular robotics stories of 2026 appeared first on The Robot Report .",
+     "source": "The Robot Report",
+     "zh": "10 most popular robotics stories of 2026"
+    },
+    {
      "title": "Robotics Summit 2027 call for speakers ends Dec. 30",
      "link": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
      "pubDate": "Mon, 28 Dec 2026 17:04:21 +0000",
@@ -2416,6 +2424,14 @@ window.INDUSTRY_DATA = {
      "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
      "source": "CNBC",
      "zh": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted"
+    },
+    {
+     "title": "美袭古巴冲击“圣诞行情”，三大美股指回落，芯片指数盘中跌超1%，稀土股大涨",
+     "link": "https://wallstreetcn.com/articles/3789038",
+     "pubDate": "Tue, 29 Dec 2026 00:31:19 +0800",
+     "summary": "美东时间12月28日周一，美股三大股指集体回落，上周四启动的年末“圣诞行情”未能延续。美国袭击古巴叠加特朗普考虑放行芯片出口限制法案，令科技股、尤其是半导体股承压，稀土矿商股则逆势大涨。 芯片股领跌，英伟达、美光走弱 周一早盘尾声时，三大美股指均跌不足1%，费城半导体指数（SOX）跌超1%。 上周四、圣诞节前最后一个交易日，三大股指已连续第二个交易日收涨，其中，标普500和纳指收创约六周新高，道指刷新两周高位。市场原本期待季节性“圣诞老人行情”延续，但周一的下跌令这一势头遭遇挑战。 芯片股成为抛售焦点。盘中英伟达（NVDA）曾跌超2%，美光（MU）跌超3%，英特尔（INTC）跌近2%。闪迪（S",
+     "source": "华尔街见闻",
+     "zh": "美袭古巴冲击“圣诞行情”，三大美股指回落，芯片指数盘中跌超1%，稀土股大涨"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/29 03:53:42",
+ "generated_at": "2026/12/29 04:12:06",
  "recent_days": 7,
  "industries": [
   {
@@ -298,6 +298,14 @@ window.INDUSTRY_DATA = {
      "zh": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India"
     },
     {
+     "title": "Where Tourists Matter",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/where-tourists-matter-2026-12/",
+     "pubDate": "Mon, 28 Dec 2026 14:25:24 +0000",
+     "summary": "Travel and tourism is projected to contribute 88.7% of Macau’s GDP in 2026, according to a report from the WTTC. Macau, a special administrative region of China, is a small […] The post Where Tourists Matter appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Where Tourists Matter"
+    },
+    {
      "title": "ChipAgents Named Startup of the Year: From Agentic AI to the Future of Semiconductor Engineering",
      "link": "https://semiwiki.com/eda/chipagents-ai/377774-chipagents-named-startup-of-the-year-from-agentic-ai-to-the-future-of-semiconductor-engineering/",
      "pubDate": "Mon, 28 Dec 2026 14:00:34 +0000",
@@ -386,6 +394,46 @@ window.INDUSTRY_DATA = {
      "zh": "SK Hynix eyes AI partners in Taiwan beyond TSMC"
     },
     {
+     "title": "HBM4E moves into mass production early",
+     "link": "https://www.electronicsweekly.com/news/business/hbm4e-moves-into-mass-production-early-2026-12/",
+     "pubDate": "Mon, 28 Dec 2026 06:16:00 +0000",
+     "summary": "SK hynix has started mass production of HBM4E earlier than expected. “By starting mass production early, we can supply production-grade units for qualification to multiple global customers and accelerate system-level […] The post HBM4E moves into mass production early appeared first on Electronics W",
+     "source": "Electronics Weekly",
+     "zh": "HBM4E moves into mass production early"
+    },
+    {
+     "title": "Trump says he won’t sign tech export bill but it will become law",
+     "link": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
+     "pubDate": "Mon, 28 Dec 2026 06:15:50 +0000",
+     "summary": "President Trump has said he will not sign the tech export bill passed by Congress last week but it will still become the law. Legislation passed by Congress can become […] The post Trump says he won’t sign tech export bill but it will become law appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Trump says he won’t sign tech export bill but it will become law"
+    },
+    {
+     "title": "AI pushing network ICs towards chiplet architectures",
+     "link": "https://www.electronicsweekly.com/news/business/ai-demands-pushing-networking-ics-to-chiplet-architectures-2026-12/",
+     "pubDate": "Mon, 28 Dec 2026 06:09:27 +0000",
+     "summary": "AI datacentres are driving demand for networking silicon that delivers higher bandwidth, lower latency, and greater power efficiency, says TrendForce. Switch ASICs have advanced from 51.2 Tbps to 102.4 Tbps […] The post AI pushing network ICs towards chiplet architectures appeared first on Electroni",
+     "source": "Electronics Weekly",
+     "zh": "AI pushing network ICs towards chiplet architectures"
+    },
+    {
+     "title": "SK Hynix  to set up $10bn tech investment fund",
+     "link": "https://www.electronicsweekly.com/news/business/sk-hynix-to-set-up-10bn-tech-investment-fund-2026-12/",
+     "pubDate": "Mon, 28 Dec 2026 06:09:03 +0000",
+     "summary": "SK Hynix is putting up $10 billion to invest in AI and IC companies. The money will be paid, in $2.5 billion quarterly instalments, into a fund which will be […] The post SK Hynix to set up $10bn tech investment fund appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "SK Hynix  to set up $10bn tech investment fund"
+    },
+    {
+     "title": "Samsung to retake DRAM crown",
+     "link": "https://www.electronicsweekly.com/news/business/samsung-to-retake-dram-crown-2026-12/",
+     "pubDate": "Mon, 28 Dec 2026 06:04:03 +0000",
+     "summary": "Samsung is expected to rank No. 1 in global DRAM revenue share in 2026 on an annual basis, at 38%, says Counterpoint Research. In 2025, SK hynix narrowly led Samsung […] The post Samsung to retake DRAM crown appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Samsung to retake DRAM crown"
+    },
+    {
      "title": "PDF Solutions: From a Niche Yield Improvement Software Company to a Toll Collector on Semiconductor Autonomy",
      "link": "https://semiwiki.com/eda/pdf-solutions/377421-pdf-solutions-from-a-niche-yield-improvement-software-company-to-a-toll-collector-on-semiconductor-autonomy/",
      "pubDate": "Sun, 27 Dec 2026 18:00:21 +0000",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "1AU Technologies of Austin, TX, USA — a directed energy company building semiconductor-based high-energy laser (HEL) and high-power microwave (HPM) systems — has secured multiple direct prime contracts with the US government designed to “advance national missile defense priorities and US Space Force",
      "source": "Semiconductor Today",
      "zh": "1AU emerges from stealth with $325m to deliver directed energy systems for US defense"
-    },
-    {
-     "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
-     "link": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/",
-     "pubDate": "Wed, 23 Dec 2026 16:04:32 +0000",
-     "summary": "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides. The post ADEPT FV in the AI Era: Who Checks the Proof Statement? appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "ADEPT FV in the AI Era: Who Checks the Proof Statement?"
-    },
-    {
-     "title": "EPC mass producing EPC2375 100V GaN FET for AI data-center, industrial and motor drive power systems",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/epc-231226.shtml",
-     "pubDate": "Wed, 23 Dec 2026 14:46:13 GMT",
-     "summary": "Efficient Power Conversion Corp (EPC) of El Segundo, CA, USA — which makes enhancement-mode gallium nitride on silicon (eGaN) power field-effect transistors (FETs) and integrated circuits for power management applications — has started mass production of the EPC2375, a 100V eGaN FET that delivers wh",
-     "source": "Semiconductor Today",
-     "zh": "EPC mass producing EPC2375 100V GaN FET for AI data-center, industrial and motor drive power systems"
-    },
-    {
-     "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
-     "link": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:51 +0000",
-     "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
-    },
-    {
-     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
-     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
-     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
-     "source": "Semiconductor Engineering",
-     "zh": "Chip Industry Technical Paper Roundup: Dec. 23"
-    },
-    {
-     "title": "Blog Review: Dec. 23",
-     "link": "https://semiengineering.com/blog-review-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
-     "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Blog Review: Dec. 23"
-    },
-    {
-     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
-     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
-     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
-     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
     }
    ]
   },
@@ -505,6 +505,14 @@ window.INDUSTRY_DATA = {
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "10 most popular robotics stories of 2026",
+     "link": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
+     "pubDate": "Mon, 28 Dec 2026 20:03:10 +0000",
+     "summary": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026. The post 10 most popular robotics stories of 2026 appeared first on The Robot Report .",
+     "source": "The Robot Report",
+     "zh": "10 most popular robotics stories of 2026"
+    },
     {
      "title": "Robotics Summit 2027 call for speakers ends Dec. 30",
      "link": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
@@ -826,6 +834,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
+     "link": "https://oilprice.com/Energy/Natural-Gas/Patagonia-Wants-a-Share-of-Argentinas-51-Billion-LNG-Boom.html",
+     "pubDate": "Mon, 28 Dec 2026 14:00:00 -0600",
+     "summary": "Residents in South America’s southernmost region, Patagonia, hope that the megaproject to bring natural gas from Argentina’s giant Vaca Muerta shale play to international markets will benefit local industry and infrastructure, too. At the end of November, Argentina’s YPF, Italy’s Eni, and Abu Dhabi’",
+     "source": "OilPrice",
+     "zh": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom"
+    },
+    {
      "title": "U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump",
      "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html",
      "pubDate": "Mon, 28 Dec 2026 13:30:00 -0600",
@@ -864,14 +880,6 @@ window.INDUSTRY_DATA = {
      "summary": "Delays to connecting to the grid are stifling the UK’s push to boost heavy transport electrification as transport companies lament years of wait times for grid connections and call on the government to give truck and bus fleet operators priority status on par with other energy-intensive industries. ",
      "source": "OilPrice",
      "zh": "Grid Constraints Threaten UK Truck and Bus Electrification Goals"
-    },
-    {
-     "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
-     "link": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
-     "pubDate": "Mon, 28 Dec 2026 11:00:00 -0600",
-     "summary": "Iran has stepped up its diplomatic engagement with Taliban-controlled Afghanistan, putting aside longstanding rivalries for pragmatism driven by their shared international isolation. Tehran still does not officially recognize the Taliban government, which retook power in August 2021, but its diploma",
-     "source": "OilPrice",
-     "zh": "War and Sanctions Are Driving Iran Into the Arms of the Taliban"
     },
     {
      "title": "Hope Springs Eternal For Tesla Rival Lucid Motors",
@@ -1474,6 +1482,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+     "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+     "pubDate": "Mon, 28 Dec 2026 14:59:35 -0500",
+     "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+     "source": "BleepingComputer",
+     "zh": "HaloPSA urges self-hosted users to go offline amid zero-day attacks"
+    },
+    {
      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
      "pubDate": "Mon, 28 Dec 2026 22:30:39 +0530",
@@ -1618,14 +1634,6 @@ window.INDUSTRY_DATA = {
      "zh": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026"
     },
     {
-     "title": "Vodafone data breach exposes banking details of some UK customers",
-     "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-     "pubDate": "Sun, 27 Dec 2026 11:40:59 -0500",
-     "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
-     "source": "BleepingComputer",
-     "zh": "Vodafone data breach exposes banking details of some UK customers"
-    },
-    {
      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
      "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
      "pubDate": "Thu, 24 Dec 2026 14:30:00 GMT",
@@ -1690,6 +1698,14 @@ window.INDUSTRY_DATA = {
      "zh": "Talk softly and carry a smart ring? Six dictation gadgets for the new year"
     },
     {
+     "title": "What Will Enter the Public Domain in 2027?",
+     "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+     "pubDate": "Mon, 28 Dec 2026 19:39:32 +0000",
+     "summary": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 20 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "What Will Enter the Public Domain in 2027?"
+    },
+    {
      "title": "Scientists turned fish cells into lasers",
      "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
      "pubDate": "Mon, 28 Dec 2026 19:35:02 +0000",
@@ -1698,12 +1714,12 @@ window.INDUSTRY_DATA = {
      "zh": "Scientists turned fish cells into lasers"
     },
     {
-     "title": "The current president of MIT faked her cancer research",
-     "link": "https://twitter.com/friknjoebravo77/status/2137209652924629044",
-     "pubDate": "Mon, 28 Dec 2026 19:19:43 +0000",
-     "summary": "Article URL: https://twitter.com/friknjoebravo77/status/2137209652924629044 Comments URL: https://news.ycombinator.com/item?id=51092698 Points: 13 # Comments: 3",
+     "title": "I am still not convinced",
+     "link": "https://news.ycombinator.com/item?id=51092820",
+     "pubDate": "Mon, 28 Dec 2026 19:28:44 +0000",
+     "summary": "I still don't think AI code output is that great. I don't think that humans can reason about all the code LLMs output. And I don't think that not knowing your codebase in any strong capacity is a sustainable solution for any business. I think we are still at a point where a lot of businesses have a ",
      "source": "Hacker News",
-     "zh": "The current president of MIT faked her cancer research"
+     "zh": "I am still not convinced"
     },
     {
      "title": "How Hinge is courting an AI-wary Gen Z",
@@ -1725,7 +1741,7 @@ window.INDUSTRY_DATA = {
      "title": "Why is everyone excited to be unemployed?",
      "link": "https://foal.neocities.org/post/llm_programming",
      "pubDate": "Mon, 28 Dec 2026 18:39:27 +0000",
-     "summary": "Article URL: https://foal.neocities.org/post/llm_programming Comments URL: https://news.ycombinator.com/item?id=51092087 Points: 29 # Comments: 5",
+     "summary": "Article URL: https://foal.neocities.org/post/llm_programming Comments URL: https://news.ycombinator.com/item?id=51092087 Points: 44 # Comments: 19",
      "source": "Hacker News",
      "zh": "Why is everyone excited to be unemployed?"
     },
@@ -1733,7 +1749,7 @@ window.INDUSTRY_DATA = {
      "title": "Wyoming Gov. Announces State of Emergency Designation Following Cyber Attacks",
      "link": "https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z",
      "pubDate": "Mon, 28 Dec 2026 18:28:15 +0000",
-     "summary": "Article URL: https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z Comments URL: https://news.ycombinator.com/item?id=51091911 Points: 16 # Comments: 1",
+     "summary": "Article URL: https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z Comments URL: https://news.ycombinator.com/item?id=51091911 Points: 25 # Comments: 2",
      "source": "Hacker News",
      "zh": "Wyoming Gov. Announces State of Emergency Designation Following Cyber Attacks"
     },
@@ -1741,7 +1757,7 @@ window.INDUSTRY_DATA = {
      "title": "Chemical from car tires might disrupt human brain cells and promote dementia",
      "link": "https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/",
      "pubDate": "Mon, 28 Dec 2026 18:07:30 +0000",
-     "summary": "Article URL: https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/ Comments URL: https://news.ycombinator.com/item?id=51091554 Points: 19 # Comments: 2",
+     "summary": "Article URL: https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/ Comments URL: https://news.ycombinator.com/item?id=51091554 Points: 26 # Comments: 3",
      "source": "Hacker News",
      "zh": "Chemical from car tires might disrupt human brain cells and promote dementia"
     },
@@ -1760,14 +1776,6 @@ window.INDUSTRY_DATA = {
      "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
      "source": "Ars Technica",
      "zh": "Why zombie-ant corpses linger longer"
-    },
-    {
-     "title": "File descriptors with strings attached",
-     "link": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
-     "pubDate": "Mon, 28 Dec 2026 17:03:47 +0000",
-     "summary": "Article URL: https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/ Comments URL: https://news.ycombinator.com/item?id=51090522 Points: 22 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "File descriptors with strings attached"
     },
     {
      "title": "Everything We Know About the US Attack on Cuba",
@@ -2178,6 +2186,14 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "The housing market is still struggling, but prices keep rising. Here&apos;s why",
+     "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+     "pubDate": "Mon, 28 Dec 2026 19:56:55 GMT",
+     "summary": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
+     "source": "CNBC",
+     "zh": "The housing market is still struggling, but prices keep rising. Here&apos;s why"
+    },
+    {
      "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
      "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
      "pubDate": "Mon, 28 Dec 2026 19:49:20 GMT",
@@ -2210,20 +2226,12 @@ window.INDUSTRY_DATA = {
      "zh": "日本防卫大臣对自卫队员死亡事件“深刻反省”"
     },
     {
-     "title": "The housing market is still struggling, but prices keep rising. Here&apos;s why",
-     "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-     "pubDate": "Mon, 28 Dec 2026 19:37:42 GMT",
-     "summary": "Home sales are falling, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
-     "source": "CNBC",
-     "zh": "The housing market is still struggling, but prices keep rising. Here&apos;s why"
-    },
-    {
-     "title": "WTI原油期货结算价为每桶79.89美元 下跌1.04美元 跌幅1.29%",
+     "title": "WTI原油期货结算价为每桶79.89美元 布伦特原油期货结算价为每桶90.15美元",
      "link": "https://finance.eastmoney.com/news/1351,202612293966098535.html",
      "pubDate": "Tue, 29 Dec 2026 03:36:55 +0800",
-     "summary": "WTI原油 期货 结算价为每桶79.89美元，下跌1.04美元，跌幅1.29%。",
+     "summary": "WTI原油 期货 结算价为每桶79.89美元，下跌1.04美元，跌幅1.29%。布伦特原油 期货 结算价为每桶90.15美元，下跌0.65美元，跌幅0.72%。",
      "source": "东方财富股票",
-     "zh": "WTI原油期货结算价为每桶79.89美元 下跌1.04美元 跌幅1.29%"
+     "zh": "WTI原油期货结算价为每桶79.89美元 布伦特原油期货结算价为每桶90.15美元"
     },
     {
      "title": "WTI原油期货结算价为每桶79.89美元，下跌1.04美元，跌幅1.29%",
@@ -2338,20 +2346,12 @@ window.INDUSTRY_DATA = {
      "zh": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?"
     },
     {
-     "title": "美股三大指数集体下跌 国际原油、金银价格同步下挫",
-     "link": "https://finance.eastmoney.com/news/1345,202612283966001768.html",
-     "pubDate": "Tue, 29 Dec 2026 02:58:35 +0800",
-     "summary": "美东时间周一，美股三大指数集体下跌，截至发稿， 道琼斯指数跌0.05%，标普500指数跌0.25%， 纳斯达克 综合 指数跌0.56%。 商品市场方面，国际原油、金银价格同步下挫，截至发稿，布伦特原油跌0.26%，报87.99美元/桶；现货 黄金 跌1.63%，报3587.01美元/盎司；现货 白银 跌2.46%，报41.71美元/盎司。 全球要闻 美国军事打击古巴 古巴国家主席连发多文！ 古巴国家主席迪亚斯-卡内尔28日在社交媒体上发文，谴责美方发动侵略。他说，这是一次有限袭击，造成一人受伤。古巴国家主席迪亚斯-卡内尔28日在社交媒体上说，古巴热爱和平，将尽一切努力避免军事冲突升级。他还警告",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数集体下跌 国际原油、金银价格同步下挫"
-    },
-    {
-     "title": "Donald Trump gives Cuba a ‘short’ window to negotiate after US strikes",
+     "title": "Trump gives Cuba a ‘short’ window to negotiate after US strikes",
      "link": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
      "pubDate": "Mon, 28 Dec 2026 18:48:58 GMT",
      "summary": "President declines to set out his demands but says he will order further military action if Havana does not agree to talks",
      "source": "Financial Times",
-     "zh": "Donald Trump gives Cuba a ‘short’ window to negotiate after US strikes"
+     "zh": "Trump gives Cuba a ‘short’ window to negotiate after US strikes"
     },
     {
      "title": "金融法草案三审 进一步规范金融产品营销行为",
@@ -2416,6 +2416,14 @@ window.INDUSTRY_DATA = {
      "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
      "source": "CNBC",
      "zh": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted"
+    },
+    {
+     "title": "美袭古巴冲击“圣诞行情”，三大美股指回落，芯片指数盘中跌超1%，稀土股大涨",
+     "link": "https://wallstreetcn.com/articles/3789038",
+     "pubDate": "Tue, 29 Dec 2026 00:31:19 +0800",
+     "summary": "美东时间12月28日周一，美股三大股指集体回落，上周四启动的年末“圣诞行情”未能延续。美国袭击古巴叠加特朗普考虑放行芯片出口限制法案，令科技股、尤其是半导体股承压，稀土矿商股则逆势大涨。 芯片股领跌，英伟达、美光走弱 周一早盘尾声时，三大美股指均跌不足1%，费城半导体指数（SOX）跌超1%。 上周四、圣诞节前最后一个交易日，三大股指已连续第二个交易日收涨，其中，标普500和纳指收创约六周新高，道指刷新两周高位。市场原本期待季节性“圣诞老人行情”延续，但周一的下跌令这一势头遭遇挑战。 芯片股成为抛售焦点。盘中英伟达（NVDA）曾跌超2%，美光（MU）跌超3%，英特尔（INTC）跌近2%。闪迪（S",
+     "source": "华尔街见闻",
+     "zh": "美袭古巴冲击“圣诞行情”，三大美股指回落，芯片指数盘中跌超1%，稀土股大涨"
     }
    ]
   },

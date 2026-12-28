@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/28 20:11:50",
+ "generated_at": "2026/12/28 20:31:51",
  "recent_days": 7,
  "industries": [
   {
@@ -463,7 +463,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 23 Dec 2026 16:04:32 +0000",
      "summary": "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides. The post ADEPT FV in the AI Era: Who Checks the Proof Statement? appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
-     "zh": "AI时代的ADEPT FV：谁来检查证明声明？"
+     "zh": "ADEPT FV in the AI Era: Who Checks the Proof Statement?"
     },
     {
      "title": "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios",
@@ -1458,6 +1458,22 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Academic publishing giant Springer Nature hit by cyberattack",
+     "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+     "pubDate": "Mon, 28 Dec 2026 07:23:41 -0500",
+     "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+     "source": "BleepingComputer",
+     "zh": "Academic publishing giant Springer Nature hit by cyberattack"
+    },
+    {
+     "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+     "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+     "pubDate": "Mon, 28 Dec 2026 12:15:22 +0000",
+     "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "Mistral AI Discloses Security Breach Affecting Vibe Users"
+    },
+    {
      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
      "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
      "pubDate": "Mon, 28 Dec 2026 09:57:23 +0000",
@@ -1586,22 +1602,6 @@ window.INDUSTRY_DATA = {
      "zh": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs"
     },
     {
-     "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-     "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-     "pubDate": "Fri, 25 Dec 2026 10:21:32 -0500",
-     "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-     "source": "BleepingComputer",
-     "zh": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux"
-    },
-    {
-     "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-     "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-     "pubDate": "Fri, 25 Dec 2026 12:33:46 +0000",
-     "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
-     "source": "SecurityWeek",
-     "zh": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw"
-    },
-    {
      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
      "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
      "pubDate": "Thu, 24 Dec 2026 14:30:00 GMT",
@@ -1666,6 +1666,38 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "AI短剧的2026：人被AI放大，又被AI抛弃",
+     "link": "https://www.huxiu.com/article/4917788.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 20:24:49 +0800",
+     "summary": "本文来自微信公众号： 甲子光年 ，作者：王丽霞，编辑：刘景丰，原文标题：《AI短剧的2026：人被AI放大，又被AI抛弃｜甲子光年》 他们的选择，成了观察AI对普通人影响的一个缩影。 最开始，Bamboo也想过留在这行。 2026年初，这名北京大学准毕业生进入一家头部短剧公司实习。面试短剧编剧岗，她遇到来自中戏、北电、中国戏曲学院的科班生，还有从悉尼大学、墨尔本大学留学回来的求职者。 实习岗月薪标着8000至12000元，她拿到顶格12000元，平均一天600元。“怎么能够拿这么多钱？”她至今记得那种震惊，“当时我觉得，简直就是命中注定让我做这个。” 可到毕业时，她转身去了房地产。身边的朋友难",
+     "source": "虎嗅",
+     "zh": "AI短剧的2026：人被AI放大，又被AI抛弃"
+    },
+    {
+     "title": "等了十年，核电拿到绿色身份，对绿证市场冲击多大？",
+     "link": "https://www.huxiu.com/article/4917787.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 20:24:37 +0800",
+     "summary": "本文来自微信公众号： 环球零碳 ，编辑：小澜，作者：环球零碳研究中心 摘要： 核电零碳电力证书不能卖钱，但很值钱。当可再生能源电力、核电同台竞技，绿证市场是否受冲击？ →这是《环球零碳》的2259篇原创 核电，这个长期在绿电绿证体系之外、有实无名的电源品种，终于在2026年的最后一个月，拿到了“绿色身份证”。 12月17日，国家发展改革委、国家能源局联合印发《关于核发核电零碳电力证书的通知》，明确自2027年1月1日起在全国范围核发核电零碳电力证书。 仅仅一周后，中广核苍南核电有限公司与浙江浙能能源服务有限公司达成全国首批核电零碳电力证书划转意向。交易电量约占三澳核电1号机组年度发电量的10%",
+     "source": "虎嗅",
+     "zh": "等了十年，核电拿到绿色身份，对绿证市场冲击多大？"
+    },
+    {
+     "title": "花钱买智商的人开始嫌别人笨了",
+     "link": "https://www.huxiu.com/article/4917783.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 20:17:37 +0800",
+     "summary": "本文来自微信公众号： 特急大炮 ，作者：软炮 特别是今年下半年，我对AI圈嘴上踩刹车，脚下踩油门的行为非常反感，因为上次出现这种情况还是在高三。 模型越来越强，越来越像马克思预言的绞死资本家的绳子，但现在看起来，要被绞死的首先就是我们这群打工的。 一位老哥在技术论坛V2EX上提了一嘴，就绝大多数人平时干的那点活，AI的强弱真的那么重要吗？可坏就坏在，他说自己用的是Grok 4.7。 评论区是几乎都在嘲讽，挖苦，质疑他的技术和智力，我能共情这位素未谋面的老哥，这种感觉大概和我在小红书发相亲帖附带自己的自拍的遭遇是一样的。 01用GPT的看不起用豆包的 你能使用哪一款模型的优越感远远超过你用模型做",
+     "source": "虎嗅",
+     "zh": "花钱买智商的人开始嫌别人笨了"
+    },
+    {
+     "title": "地摊经济在进化，城市怎么打好这张牌？",
+     "link": "https://www.huxiu.com/article/4917781.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 20:11:00 +0800",
+     "summary": "本文来自微信公众号： 财经无忌 ，作者：白嘉嘉 曾经逐“人流”而居的地摊，如今越来越多成为证照齐全、扎根固定夜市的“正规军”。 在城市的经济账本里，无论是文旅项目、城市烟火气的营造，还是15分钟便民生活圈的建设，都少不了他们的身影。 但他们的处境是否也因此变好了？ 城市对民营经济的重视，往往就藏在对这些最小经营单元的关照里。 12月19日，南京飘着小雪。因为寒冷和雨雪的影响，南京南站附近的乐乐街集市暂时收敛了忙碌的一面。接近60个摊点中，只有5位摊主出摊。 这条摊位租金1000元/月的夜市，是南京探索“政府统筹、摊主自治、第三方专业运营”一体化模式的标杆街区。今年7月南京推出地摊新政后，8月央",
+     "source": "虎嗅",
+     "zh": "地摊经济在进化，城市怎么打好这张牌？"
+    },
+    {
      "title": "A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor (Elisabeth Rosenthal/Washington Post)",
      "link": "https://www.techmeme.com/261228/p12#a261228p12",
      "pubDate": "Mon, 28 Dec 2026 07:05:01 -0500",
@@ -1688,14 +1720,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 格隆汇APP ，作者：麦克斯 数据支持|勾股大数据（www.gogudata.com） 年终岁末之际，特朗普又开始搞事情了。 今天，特朗普在自己的社交媒体上宣布，美军对古巴发动精确打击，目标限于哈瓦那港的无人机与导弹项目，F-35执行空袭，无地面部队参与。 消息一出，美股期指跳水：纳指期货盘中一度跌超1.3%，热门的AI科技板块，集体下跌。 都说枪声一响，黄金万两。 懂王这么突然来一炮，这会市场又要埋单吗？ 01 怎么突然就动手了? 打仗总得有个理由，哪怕找个借口也行。 但特朗普说古巴威胁美国，连美国自己人都不信。 一个连全国供电都只能维持每天数小时、医疗系统濒临瘫痪的国",
      "source": "虎嗅",
      "zh": "美国动手打古巴，市场又买单？"
-    },
-    {
-     "title": "一家区域医药龙头，被供应商和银行断供了",
-     "link": "https://www.huxiu.com/article/4917774.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 20:00:43 +0800",
-     "summary": "本文来自微信公众号： 动脉网 ，作者：张晓旭 “鑫斛鑫斛，健康幸福”，这句广告词曾被重庆消费者熟知。 而今，这家重庆老牌连锁药房正陷入经营风波，网络上陆续出现门店暂停营业、员工及供应商权益受到影响等消息，引发行业关注。在即时零售平台搜索“鑫斛”，也能发现部分门店显示“暂停营业”。 尽管网络流传的部分说法仍缺少相关方正式确认，平台状态也不能直接证明门店永久关闭。 但可以肯定的是，这家区域连锁药房的确经历了一系列变故：低价销售改革、供应商合作变化、产业资本进入又退出，公司经营遭遇挑战。 01 低价策略下的供应链博弈 鑫斛大药房是重庆本土连锁药房企业，品牌创立于1993年，经营主体重庆鑫斛药房连锁有",
-     "source": "虎嗅",
-     "zh": "一家区域医药龙头，被供应商和银行断供了"
     },
     {
      "title": "TV Technica: Our picks for best 2026 shows",
@@ -1722,36 +1746,12 @@ window.INDUSTRY_DATA = {
      "zh": "The 6 Best Laptops for Battery Life"
     },
     {
-     "title": "“集合店”大热背后：餐饮的另一场豪赌",
-     "link": "https://www.huxiu.com/article/4917773.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 19:57:34 +0800",
-     "summary": "本文来自微信公众号： 餐企老板内参 ，作者：月半 头部品牌 组团开出“集合店” 12月24日，2800家店的爷爷不泡茶，开出了“全球首家”集合店。选址浙江嘉兴桐乡万象汇，门店有三分之一的面积安排了座位区；产品方面，则更是大刀阔斧地上新——除了奶茶之外，还有现烤烘焙、咖啡、零食等，美式咖啡13元、黄油可颂15.9元、黑松露火腿饼干3.9元。价格较为亲民，新增品类大约40种。 网友戏称“这次爷爷是真的不泡茶了”。从单店模型来看，爷爷不泡茶把一家只售卖奶茶的茶饮店，改成了共用一套门店成本的多品类集合店，抢占多时段消费群体。 无独有偶，中式快餐大佬老乡鸡，也在最近开出了“板前”集合店。不只是简单的自选",
-     "source": "虎嗅",
-     "zh": "“集合店”大热背后：餐饮的另一场豪赌"
-    },
-    {
      "title": "荣耀 X90 Pro Max“7 英寸大阔”手机规格曝光，明年 1 月 4 日发布",
      "link": "https://www.ithome.com/1/048/757.htm",
      "pubDate": "Mon, 28 Dec 2026 11:56:45 GMT",
      "summary": "IT之家 12 月 28 日消息，荣耀首款 7 英寸阔屏手机 —— 荣耀 X90 Pro Max 将于 2027 年 1 月 4 日发布。博主 @熊猫很禿然 今日曝光了新机部分规格。 IT之家整理如下： 7 英寸 1.5K OLED 屏 13500mAh 电池 +90W 快充 联发科天玑 7550 处理器 机身尺寸 165*81.6*8.45mm 重量 239g 8GB+256GB/8GB+512GB/12GB+512GB 根据荣耀官方说法，这款新机是“史上最强荣耀 X 系列”，将搭载一块 13500mAh 青海湖电池。目前，荣耀 X90 Pro Max 已现身官网，公布了部分配置版本信息： ",
      "source": "IT之家",
      "zh": "荣耀 X90 Pro Max“7 英寸大阔”手机规格曝光，明年 1 月 4 日发布"
-    },
-    {
-     "title": "一个95后工程师的失眠夜：AI越强，我越慌",
-     "link": "https://www.huxiu.com/article/4917770.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 19:49:48 +0800",
-     "summary": "本文来自微信公众号： 经济观察报 ，作者：张英，原文标题：《一个95后工程师的失眠夜：AI越强，我越慌｜我和我的AI搭子》 他认为，工程师的时代已经在2026年分界了。2026年之前是古时，工程师练的东西好比骑马射箭；2026年之后是新时代，工程师要练开车打枪。 编者按：2026年，AI正在真正深入各个行当，影响着千万家企业的运转，也改变着普通人的工作与生活。《经济观察报》本年度的年终特刊，以40多位人物与其“AI搭子”的故事，呈现AI进入中国经济与社会现实的真实切面。 2026年，旧金山AI（人工智能）大厂每发布一次最新的大模型，浙江一名“95后”工程师就会陷入失眠。 他说不清失眠原因是什么",
-     "source": "虎嗅",
-     "zh": "一个95后工程师的失眠夜：AI越强，我越慌"
-    },
-    {
-     "title": "年销百万目标达成后，零跑下一步会怎么走？",
-     "link": "https://www.huxiu.com/article/4917769.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 19:49:26 +0800",
-     "summary": "本文来自微信公众号： 电动星球 ，作者：思为 2026年12月28日上午9点，零跑汽车宣布提前实现年销百万台的目标。 放在2019年，零跑首款量产车S01上市且全年交付1139台时，没人能想到零跑能在7年后销量上涨877倍，成为现阶段中国新造车销量表现最突出的新势力品牌。 这个在创立之初就把「自研」「自造」「高性价比」写进官方稿件里的品牌，在高话题度的特斯拉、蔚小理等以服务、智驾为标签的新造车面前，显得不够性感。 但也就是气质「草根」的零跑，率先成为新造车中冲过年销百万台标志线的品牌。 不过，朱江明在今天发布的《致全体零跑人的一封信》中，却没有过多地表达对成绩的庆祝，而是花了近半的篇幅，讲零跑",
-     "source": "虎嗅",
-     "zh": "年销百万目标达成后，零跑下一步会怎么走？"
     },
     {
      "title": "调查：2027 年韩国大企业研发招聘将收缩，IT 行业受 AI 影响最为明显",
@@ -1877,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
      "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
      "pubDate": "Mon, 28 Dec 2026 11:09:37 +0000",
-     "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220203223.htm Comments URL: https://news.ycombinator.com/item?id=51085572 Points: 25 # Comments: 2",
+     "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220203223.htm Comments URL: https://news.ycombinator.com/item?id=51085572 Points: 31 # Comments: 2",
      "source": "Hacker News",
      "zh": "Scientists found the missing nutrients bees need, boosting colonies up to 15x"
     },
@@ -1885,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
      "link": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
      "pubDate": "Mon, 28 Dec 2026 11:07:42 +0000",
-     "summary": "Article URL: https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html Comments URL: https://news.ycombinator.com/item?id=51085553 Points: 12 # Comments: 0",
+     "summary": "Article URL: https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html Comments URL: https://news.ycombinator.com/item?id=51085553 Points: 22 # Comments: 0",
      "source": "Hacker News",
      "zh": "Insecure RSA Keys in China's Passport-Issuing Certificates"
     },
@@ -2162,6 +2162,78 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "GEO Group names Meehan president and COO",
+     "link": "https://seekingalpha.com/news/4686819-geo-group-names-meehan-president-and-coo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 07:26:31 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "GEO Group names Meehan president and COO"
+    },
+    {
+     "title": "U.S. closes Cuba airspace to commercial flights after attack",
+     "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+     "pubDate": "Mon, 28 Dec 2026 12:25:14 GMT",
+     "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+     "source": "CNBC",
+     "zh": "U.S. closes Cuba airspace to commercial flights after attack"
+    },
+    {
+     "title": "Tesla deliveries preview: Europe strength puts the annual record in sight",
+     "link": "https://seekingalpha.com/news/4685941-tesla-deliveries-preview-europe-strength-puts-the-annual-record-in-sight?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 07:23:23 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Tesla deliveries preview: Europe strength puts the annual record in sight"
+    },
+    {
+     "title": "Ironwood Pharmaceuticals appoints Ted Myles as COO and CFO",
+     "link": "https://seekingalpha.com/news/4686817-ironwood-pharmaceuticals-appoints-ted-myles-as-coo-and-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 07:20:23 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Ironwood Pharmaceuticals appoints Ted Myles as COO and CFO"
+    },
+    {
+     "title": "U.S. strikes Cuba. Why tech stocks were already falling.",
+     "link": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
+     "pubDate": "Mon, 28 Dec 2026 12:16:00 GMT",
+     "summary": "Who will get chips now that U.S. restrictions look like they’re here to stay. Also, U.S. strikes on Cuba come as Wall Street kicks off its final trading week of 2026.",
+     "source": "MarketWatch",
+     "zh": "U.S. strikes Cuba. Why tech stocks were already falling."
+    },
+    {
+     "title": "华侨城A：控股股东拟以1亿元至2亿元增持公司股份",
+     "link": "http://www.eeo.com.cn/2026/1228/1143438.shtml",
+     "pubDate": "Mon, 28 Dec 2026 20:13:40 +0800",
+     "summary": "证券日报网讯12月28日，华侨城A发布公告称，公司控股股东华侨城集团有限公司计划自公告披露之日起6个月内，通过集中竞价或大宗交易方式增持公司股份，增持金额不低于1亿元人民币且不超过2亿元人民币。 （编辑 赵思卓）",
+     "source": "经济观察网",
+     "zh": "华侨城A：控股股东拟以1亿元至2亿元增持公司股份"
+    },
+    {
+     "title": "Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla",
+     "link": "https://seekingalpha.com/news/4686801-cathie-woods-weekly-trades-buys-9m-in-taiwan-semiconductor-trims-shopify-tesla?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 07:10:52 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla"
+    },
+    {
+     "title": "利率1.5%仍不够？高盛解读日央行12月纪要：警惕日元贬值与通胀上行，明年3月料再加息",
+     "link": "https://wallstreetcn.com/articles/3789053",
+     "pubDate": "Mon, 28 Dec 2026 20:06:40 +0800",
+     "summary": "日本央行的加息周期料将延续。高盛认为，日元贬值风险、通胀上行压力和依然宽松的金融环境，继续为进一步收紧政策提供依据，下一次加息预计在2027年3月。 日本央行12月28日公布12月货币政策会议意见摘要。该次会议将政策利率上调至1.50%，而摘要中仍有许多意见支持加息，理由包括日元贬值风险依然较高，以及金融环境仍然宽松。 高盛经济学家Tomohiro Ota在同日发布的报告中表示，摘要内容与日本央行行长会后记者会的表态大体一致。报告认为， 摘要支持继续加息，高盛维持明年3月再次行动的预测。 对投资者而言，汇率和物价仍是判断利率路径的关键线索。不过，摘要也显示，在利率已升至一定水平后，多条意见主张",
+     "source": "华尔街见闻",
+     "zh": "利率1.5%仍不够？高盛解读日央行12月纪要：警惕日元贬值与通胀上行，明年3月料再加息"
+    },
+    {
+     "title": "ECARX gets Nasdaq non-compliance notice",
+     "link": "https://seekingalpha.com/news/4686807-ecarx-gets-nasdaq-non-compliance-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 07:06:12 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "ECARX gets Nasdaq non-compliance notice"
+    },
+    {
      "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
      "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
      "pubDate": "Mon, 28 Dec 2026 12:01:42 GMT",
@@ -2170,12 +2242,12 @@ window.INDUSTRY_DATA = {
      "zh": "Trump says U.S. launched a ‘precision strike’ against Cuba"
     },
     {
-     "title": "美军空袭后，古巴发出强硬警告：将予以军事回应！此前特朗普称古方已准备谈判",
+     "title": "全面战备！古巴宣布将军事回应美军打击，总统誓言击退任何侵略",
      "link": "https://wallstreetcn.com/articles/3789045",
      "pubDate": "Mon, 28 Dec 2026 20:00:28 +0800",
-     "summary": "古巴方面最新宣布， 将对美国的军事行动予以军事回应，并强烈谴责美国侵犯古巴主权。 美国总统特朗普却释放谈判信号，称古巴已准备与美国进行谈判。 据央视新闻《国际时讯》报道，记者了解到的最新消息显示，古巴宣布将予以军事回应。 稍早前，据新华社报道，在美国对古巴军事设施发动打击后，古巴通讯部28日在社交媒体上发文，谴责美国发动侵略，要求美国尊重古巴主权。 古巴通讯部表示：“我们要求尊重古巴主权。这种侵略行径违反了国际法。” 同日，古巴外交部副部长德科西奥也在社交媒体上发表强硬表态： “为了祖国，不惜牺牲；我们终将胜利！” 古巴方面的表态显示，哈瓦那对美国军事行动予以强烈反对，并强调维护国家主权和独立",
+     "summary": "美国对古巴发动军事打击后，古巴迅速升级军事戒备。 据新华社，古巴国家主席迪亚斯-卡内尔28日宣布， 古巴武装力量处于全面战备状态，随时准备击退任何侵略，并警告将依据国际法行使自卫权，有力回击任何侵略。 与此同时，据CCTV国际时讯，12月28日，据记者了解到的最新消息，古巴宣布将予以军事回应。 稍早前，美国总统特朗普声称，美军已摧毁古巴进攻性无人机和导弹项目，并称古巴已准备与美国谈判。军事对抗与谈判信号同时出现，美古关系走向引发关注。 古巴进入全面战备，誓言回击美国任何侵略 据新华社12月28日报道，古巴国家主席迪亚斯-卡内尔当天在社交媒体发文称， 古巴武装力量处于全面战备状态，随时准备击退任",
      "source": "华尔街见闻",
-     "zh": "美军空袭后，古巴发出强硬警告：将予以军事回应！此前特朗普称古方已准备谈判"
+     "zh": "全面战备！古巴宣布将军事回应美军打击，总统誓言击退任何侵略"
     },
     {
      "title": "Google just pulled off a surprising AI comeback. Here’s how.",
@@ -2208,14 +2280,6 @@ window.INDUSTRY_DATA = {
      "summary": "今年以来涨势强劲的美元今日进一步走高。美国对古巴发动军事打击削弱了投资者的风险偏好，提振了避险资产的需求。美元兑日元一度升至162.91，创7月下旬以来新高。美元兑欧元、瑞士法郎和英镑也均有所上涨。美元指数一度上涨0.3%，今年以来累计上涨近5%，但仍低于12月早些时候触及的高点。市场对美联储加息的预期增强了美元相对于其他货币的吸引力，推动美元走强。 （文章来源：金十数据快讯）",
      "source": "东方财富股票",
      "zh": "美军空袭古巴引发避险情绪，美元兑日元升至7月下旬以来最高水平"
-    },
-    {
-     "title": "Hyatt Hotels is a top pick at Goldman Sachs for 2027",
-     "link": "https://seekingalpha.com/news/4686815-hyatt-hotels-is-a-top-pick-at-goldman-sachs-for-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 06:53:45 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Hyatt Hotels is a top pick at Goldman Sachs for 2027"
     },
     {
      "title": "德国政府就古巴遭袭事件表示：必须避免军事进一步升级，并须通过外交努力缓和局势",
@@ -2258,22 +2322,6 @@ window.INDUSTRY_DATA = {
      "zh": "亚马逊AI健康助手被诱骗暴露自身漏洞，或致患者信息泄露"
     },
     {
-     "title": "Materials stocks with the highest relative strength index readings in 2026",
-     "link": "https://seekingalpha.com/news/4686813-materials-stocks-with-the-highest-relative-strength-index-readings-in-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 06:51:34 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Materials stocks with the highest relative strength index readings in 2026"
-    },
-    {
-     "title": "Amazon's deal with Instinct is seen as giving it more e-commerce leverage",
-     "link": "https://seekingalpha.com/news/4686814-amazons-deal-with-instinct-is-seen-giving-it-more-e-commerce-leverage?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 06:48:45 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Amazon's deal with Instinct is seen as giving it more e-commerce leverage"
-    },
-    {
      "title": "Trump says US has launched ‘precision strike’ on Cuba",
      "link": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
      "pubDate": "Mon, 28 Dec 2026 11:47:48 GMT",
@@ -2282,28 +2330,12 @@ window.INDUSTRY_DATA = {
      "zh": "Trump says US has launched ‘precision strike’ on Cuba"
     },
     {
-     "title": "Cuba responds to U.S. strikes on Port of Havana",
-     "link": "https://seekingalpha.com/news/4686812-cuba-responds-to-u-s-strikes-on-port-of-havana?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 06:46:08 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Cuba responds to U.S. strikes on Port of Havana"
-    },
-    {
      "title": "“考公第一股”走到退市边缘 中公教育称管理层周末加班开会",
      "link": "http://www.eeo.com.cn/2026/1228/1143429.shtml",
      "pubDate": "Mon, 28 Dec 2026 19:46:00 +0800",
      "summary": "随着考公培训市场竞争加剧、学员退费问题暴露，中公教育的经营遭遇挑战。对于已经连续跌停的中公教育而言，1元退市面值红线无疑成为悬在该公司头上的一道关口。",
      "source": "经济观察网",
      "zh": "“考公第一股”走到退市边缘 中公教育称管理层周末加班开会"
-    },
-    {
-     "title": "Experian Health joins MEDITECH Alliance to integrate revenue cycle tools",
-     "link": "https://seekingalpha.com/news/4686809-experian-health-joins-meditech-alliance-to-integrate-revenue-cycle-tools?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 06:39:31 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Experian Health joins MEDITECH Alliance to integrate revenue cycle tools"
     },
     {
      "title": "古巴宣布将予以军事回应",
@@ -2368,38 +2400,6 @@ window.INDUSTRY_DATA = {
      "summary": "问：美国总统特朗普称，美军已对古巴发动精准打击，摧毁了古巴哈瓦那港的军事设施和海军造船厂，目标是消除古巴的进攻性 无人机 和导弹项目。中方对此有何评论？是否有中国公民伤亡？ 答：美国再次对一个主权国家动武，严重违反国际法，侵犯古巴主权，违反《联合国宪章》宗旨和原则，威胁拉美和加勒比地区乃至世界和平与安全，中方予以强烈谴责。中方敦促美方立即停止对古巴的军事行动、封锁制裁等任何形式的胁迫施压。中方将同国际社会一道，坚定支持古巴维护国家主权和安全。 目前，尚无中国公民伤亡报告。 （文章来源：外交部网站）",
      "source": "东方财富资讯",
      "zh": "外交部发言人就美国对古巴发动打击答记者问"
-    },
-    {
-     "title": "无人掌机｜寻影十年，用AI再造「摄制组」",
-     "link": "https://wallstreetcn.com/articles/3789050",
-     "pubDate": "Mon, 28 Dec 2026 18:56:50 +0800",
-     "summary": "11月底的成都，空气里透出丝丝寒意，风里已经有了冬天的味道。 兴隆湖畔的寻影总部里，却是另一番气象。这家刚过完十岁生日的影像公司，大家正热火朝天地筹划着下一个十年。 11月25日，寻影在麓湖边举办了十周年发布会。两个多小时里，从主题演讲、发布新品，再到串场主持、录制播客，再与投资人和媒体人面对面沟通，创始人兼CEO刘博几乎一个人“solo全场”。 台上的刘博忙得不可开交，台下负责拍摄的阵容却相当精简。 整场活动的直播，只用了四台寻影Tail系列相机。一台拍全身，一台拍特写，一台负责产品演示，还有一台对着观众。跟拍、构图全由AI寻影设备自主完成，导播台上只坐着一位负责切换画面的工作人员。 到了三",
-     "source": "华尔街见闻",
-     "zh": "无人掌机｜寻影十年，用AI再造「摄制组」"
-    },
-    {
-     "title": "2027年几月胜率高？超20年数据告诉你答案",
-     "link": "https://finance.eastmoney.com/news/11137,202612283965751349.html",
-     "pubDate": "Mon, 28 Dec 2026 18:52:22 +0800",
-     "summary": "2026年A股还有3个交易日就要收官，20 27年 将会怎么走？ 截至12月28日，2000年以来共 27年 的历史数据显示，上证指数年度上涨概率为51.85%， 27年 中有14个年份上涨。具体到月份，12个月份中，有7个月份上涨概率大于50%，分别是1月、2月、4月、6月、7月、11月、12月。其中 2月上涨概率最大，为77.78% 。此外1月上涨概率也有近52%，显示出春季躁动行情的特点。 至于2月为何上涨概率最大， 综合 来看主要有以下几个原因。 一是流动性节后回流。春节前居民取现、机构避险导致成交萎缩，节后资金回流，成交额显著放量。二是政策预期升温。2月通常临近全国两会，市场对产业政",
-     "source": "东方财富资讯",
-     "zh": "2027年几月胜率高？超20年数据告诉你答案"
-    },
-    {
-     "title": "光纤行业供需格局迎大变革 主力大幅加仓4股",
-     "link": "https://finance.eastmoney.com/news/1345,202612283965750688.html",
-     "pubDate": "Mon, 28 Dec 2026 18:51:31 +0800",
-     "summary": "光纤制造行业利润增6.6倍， 光纤概念 股拉升。 今日（12月28日）A股三大股指涨跌互现，沪指跌0.11%、深成指跌0.34%、创业板指涨0.23%；科创50受科技股表现拖累，表现最弱，在主要指数中跌幅最大，收跌1.83%。GPU、 物理AI 概念股持续走低， 教育 、 贵金属 股普跌，养殖概念调整，水产股领跌；玻璃纤维、光纤、 工业母机 、核聚变等概念股活跃。 工业母机 概念股中， 秦川机床 3天2板， 日发精机 涨停。消息面上，德国联邦 卡特 尔局宣布，批准 特斯拉 收购德国精密机床制造商埃马克（EMAG）集团的部分资产。 福莱特 （601865）盘后公告称，公司拟通过间接子公司FLAT",
-     "source": "东方财富资讯",
-     "zh": "光纤行业供需格局迎大变革 主力大幅加仓4股"
-    },
-    {
-     "title": "避险买盘撞上“最拥挤交易”，美元再度拉升，八周连涨后再获新推力",
-     "link": "https://wallstreetcn.com/articles/3789049",
-     "pubDate": "Mon, 28 Dec 2026 18:48:36 +0800",
-     "summary": "地缘政治风险为美元涨势注入新动力，避险需求推动美元走高，但拥挤的多头仓位意味着回调风险并未消退。 据新华社报道美国对古巴军事目标发动空袭后，避险资金流向美元。美元现货指数上涨0.3%。风险情绪转弱之际，美国10年期国债收益率小幅下行。 美元走强令其他十国集团（G10）货币承压，日元走弱，逼近163关口。特朗普表示，空袭“完全成功”，并警告若古巴对美国采取进攻行动，将面临更猛烈的打击。 市场当前的焦点是冲突是否升级。若敌对行动加剧，股市和风险敏感的新兴市场波动可能上升，年末流动性稀薄或放大这一风险。不过，也有观点认为，除非局势进一步恶化，地缘冲击对汇市的影响可能较为短暂。 空袭触发避险，市场情绪",
-     "source": "华尔街见闻",
-     "zh": "避险买盘撞上“最拥挤交易”，美元再度拉升，八周连涨后再获新推力"
     }
    ]
   },

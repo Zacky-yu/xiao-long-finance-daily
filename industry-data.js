@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/28 22:32:00",
+ "generated_at": "2026/12/28 22:52:11",
  "recent_days": 7,
  "industries": [
   {
@@ -26,14 +26,6 @@ window.INDUSTRY_DATA = {
      "zh": "手搓“豆包手机”iPhone版！40B模型本地可跑"
     },
     {
-     "title": "刚刚，中国第一家年销百万的新势力诞生了",
-     "link": "https://www.qbitai.com/2026/12/519965.html",
-     "pubDate": "Mon, 28 Dec 2026 11:49:55 +0000",
-     "summary": "在慢行业里做确定的事",
-     "source": "量子位",
-     "zh": "刚刚，中国第一家年销百万的新势力诞生了"
-    },
-    {
      "title": "直击上海海思首届开发者大会：轻智能时代，如何让AI走进百亿IoT终端？",
      "link": "https://zhidx.com/p/624355.html",
      "pubDate": "Mon, 28 Dec 2026 19:45:09 +0800",
@@ -50,28 +42,12 @@ window.INDUSTRY_DATA = {
      "zh": "DeepSeek研究员：别“大睡”了，明年AI强到难以想象"
     },
     {
-     "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
-     "link": "https://www.qbitai.com/2026/12/519961.html",
-     "pubDate": "Mon, 28 Dec 2026 09:56:53 +0000",
-     "summary": "",
-     "source": "量子位",
-     "zh": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布"
-    },
-    {
      "title": "What Is a Decision Model? How It Works, Best Models and Limits",
      "link": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
      "pubDate": "Mon, 28 Dec 2026 09:55:58 +0000",
      "summary": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail. The post What Is a Decision Model? How It Works, Best Models and Limits appeared",
      "source": "MarkTechPost",
      "zh": "What Is a Decision Model? How It Works, Best Models and Limits"
-    },
-    {
-     "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
-     "link": "https://www.qbitai.com/2026/12/519952.html",
-     "pubDate": "Mon, 28 Dec 2026 09:03:02 +0000",
-     "summary": "工业仿真迎来Scaling新维度",
-     "source": "量子位",
-     "zh": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环"
     },
     {
      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
@@ -130,6 +106,22 @@ window.INDUSTRY_DATA = {
      "zh": "物理AI该Scale什么？通吃12大领域，物理仿真的「大一统」来了？"
     },
     {
+     "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+     "link": "https://www.qbitai.com/2026/12/519893.html",
+     "pubDate": "Mon, 28 Dec 2026 03:59:39 +0000",
+     "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+     "source": "量子位",
+     "zh": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案"
+    },
+    {
+     "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+     "link": "https://www.qbitai.com/2026/12/519889.html",
+     "pubDate": "Mon, 28 Dec 2026 02:58:09 +0000",
+     "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+     "source": "量子位",
+     "zh": "20%任务吃掉80%Token预算！大模型算账指南来了"
+    },
+    {
      "title": "VLA一直在绕弯路！具身学习新范式RoLT：标准VLM+极简设计就够了",
      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752887&idx=3&sn=fcab70ecf0272b675382488d8921d859",
      "pubDate": "Mon, 28 Dec 2026 10:32:00 +0800",
@@ -152,6 +144,14 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "中国AI被美国榜坑惨！换张中国考卷，14万帧级铁证让它现原形"
+    },
+    {
+     "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+     "link": "https://www.qbitai.com/2026/12/519877.html",
+     "pubDate": "Mon, 28 Dec 2026 00:37:34 +0000",
+     "summary": "6天时间，从弱BSD干到强BSD",
+     "source": "量子位",
+     "zh": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求"
     },
     {
      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -338,54 +338,6 @@ window.INDUSTRY_DATA = {
      "zh": "SK Hynix eyes AI partners in Taiwan beyond TSMC"
     },
     {
-     "title": "HBM4E moves into mass production early",
-     "link": "https://www.electronicsweekly.com/news/business/hbm4e-moves-into-mass-production-early-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 06:16:00 +0000",
-     "summary": "SK hynix has started mass production of HBM4E earlier than expected. “By starting mass production early, we can supply production-grade units for qualification to multiple global customers and accelerate system-level […] The post HBM4E moves into mass production early appeared first on Electronics W",
-     "source": "Electronics Weekly",
-     "zh": "HBM4E moves into mass production early"
-    },
-    {
-     "title": "Trump says he won’t sign tech export bill but it will become law",
-     "link": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 06:15:50 +0000",
-     "summary": "President Trump has said he will not sign the tech export bill passed by Congress last week but it will still become the law. Legislation passed by Congress can become […] The post Trump says he won’t sign tech export bill but it will become law appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Trump says he won’t sign tech export bill but it will become law"
-    },
-    {
-     "title": "AI pushing network ICs towards chiplet architectures",
-     "link": "https://www.electronicsweekly.com/news/business/ai-demands-pushing-networking-ics-to-chiplet-architectures-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 06:09:27 +0000",
-     "summary": "AI datacentres are driving demand for networking silicon that delivers higher bandwidth, lower latency, and greater power efficiency, says TrendForce. Switch ASICs have advanced from 51.2 Tbps to 102.4 Tbps […] The post AI pushing network ICs towards chiplet architectures appeared first on Electroni",
-     "source": "Electronics Weekly",
-     "zh": "AI pushing network ICs towards chiplet architectures"
-    },
-    {
-     "title": "SK Hynix  to set up $10bn tech investment fund",
-     "link": "https://www.electronicsweekly.com/news/business/sk-hynix-to-set-up-10bn-tech-investment-fund-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 06:09:03 +0000",
-     "summary": "SK Hynix is putting up $10 billion to invest in AI and IC companies. The money will be paid, in $2.5 billion quarterly instalments, into a fund which will be […] The post SK Hynix to set up $10bn tech investment fund appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "SK Hynix  to set up $10bn tech investment fund"
-    },
-    {
-     "title": "Samsung to retake DRAM crown",
-     "link": "https://www.electronicsweekly.com/news/business/samsung-to-retake-dram-crown-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 06:04:03 +0000",
-     "summary": "Samsung is expected to rank No. 1 in global DRAM revenue share in 2026 on an annual basis, at 38%, says Counterpoint Research. In 2025, SK hynix narrowly led Samsung […] The post Samsung to retake DRAM crown appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Samsung to retake DRAM crown"
-    },
-    {
-     "title": "Ed The Caribbean Grifter",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/ed-goes-grifting-in-the-caribbean-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 01:01:39 +0000",
-     "summary": "I am still in the Caribbean after spending Christmas at the Sandy Lane hotel in Barbados courtesy of one of HMG‘s AI software contractors – these guys have loads of […] The post Ed The Caribbean Grifter appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Ed The Caribbean Grifter"
-    },
-    {
      "title": "PDF Solutions: From a Niche Yield Improvement Software Company to a Toll Collector on Semiconductor Autonomy",
      "link": "https://semiwiki.com/eda/pdf-solutions/377421-pdf-solutions-from-a-niche-yield-improvement-software-company-to-a-toll-collector-on-semiconductor-autonomy/",
      "pubDate": "Sun, 27 Dec 2026 18:00:21 +0000",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "China-based Innoscience (Suzhou) Technology Holding Co Ltd (which manufactures GaN-on-silicon power chips on 8” silicon wafers) has reported what it describes as two favorable developments in its German dispute over the gallium nitride (GaN) patent DE 10 2017 103 054 B4 of Infineon Technologies AG o",
      "source": "Semiconductor Today",
      "zh": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience"
+    },
+    {
+     "title": "Wolfspeed’s patent infringement lawsuit against Navitas paused for patent office reexaminations",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/navitas-wolfspeed-231226.shtml",
+     "pubDate": "Wed, 23 Dec 2026 09:48:27 GMT",
+     "summary": "Navitas Semiconductor Corp of Torrance, CA, USA — which provides GaNFast gallium nitride (GaN), GeneSiC silicon carbide (SiC) power semiconductors and integrated voltage regulator (IVR) technologies — says that the United States District Court for the District of Delaware stayed litigation between i",
+     "source": "Semiconductor Today",
+     "zh": "Wolfspeed’s patent infringement lawsuit against Navitas paused for patent office reexaminations"
+    },
+    {
+     "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+     "link": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:51 +0000",
+     "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
+    },
+    {
+     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
+     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
+     "source": "Semiconductor Engineering",
+     "zh": "Chip Industry Technical Paper Roundup: Dec. 23"
+    },
+    {
+     "title": "Blog Review: Dec. 23",
+     "link": "https://semiengineering.com/blog-review-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
+     "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Blog Review: Dec. 23"
+    },
+    {
+     "title": "BluGlass files with SEC for proposed US IPO and Nasdaq listing",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/bluglass-221226.shtml",
+     "pubDate": "Tue, 22 Dec 2026 21:06:39 GMT",
+     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public filing of a registration statement on Form F-1 with the US Securities and Exchange Commission (SEC) for a proposed initial public offering (US ",
+     "source": "Semiconductor Today",
+     "zh": "BluGlass files with SEC for proposed US IPO and Nasdaq listing"
+    },
+    {
+     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
+     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
+     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
     }
    ]
   },
@@ -1450,6 +1450,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Microsoft to disable Exchange Online basic auth by default in January",
+     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+     "pubDate": "Mon, 28 Dec 2026 09:39:18 -0500",
+     "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+     "source": "BleepingComputer",
+     "zh": "Microsoft to disable Exchange Online basic auth by default in January"
+    },
+    {
      "title": "Microsoft Teams now lets admins block custom file extensions",
      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
      "pubDate": "Mon, 28 Dec 2026 08:28:56 -0500",
@@ -1578,14 +1586,6 @@ window.INDUSTRY_DATA = {
      "zh": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
     },
     {
-     "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-     "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-     "pubDate": "Sat, 26 Dec 2026 10:32:34 -0500",
-     "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
-     "source": "BleepingComputer",
-     "zh": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals"
-    },
-    {
      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
      "pubDate": "Sat, 26 Dec 2026 14:17:44 +0530",
@@ -1658,6 +1658,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "2027美国CES，中国展商多了261家",
+     "link": "https://www.huxiu.com/article/4917824.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 22:33:16 +0800",
+     "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：|黄大路，作者：推动新汽车向前进 2026年12月28日，离迎来创办60周年的CES在拉斯维加斯开幕还有九天。美国总统特朗普宣布，美军打击了古巴哈瓦那港的军事设施和海军造船厂。 这一年快要结束的时候，世界又紧了一扣。 对中国车企来说，绳子在十一天前就收紧了。12月17日，美国国会两院通过了《2026年联网汽车安全法案》。如果法案按现有文本生效，2027年1月1日起，受限的中国车企原则上既不能在美国卖车，也不能在美国造车。 但是，翻开将于2027年1月6日开幕的美国CES展商名录，4527家展商中，有1437家来自中国。差不多每三家就有一家。 上届11",
+     "source": "虎嗅",
+     "zh": "2027美国CES，中国展商多了261家"
+    },
+    {
+     "title": "TCOMAS 公布 CES 2027 展品：进一步丰富液冷阵容，进军内存模组散热",
+     "link": "https://www.ithome.com/1/048/784.htm",
+     "pubDate": "Mon, 28 Dec 2026 14:30:50 GMT",
+     "summary": "IT之家 12 月 28 日消息，PC DIY 硬件品牌 TCOMAS（钛钽）本月 21 日宣布将在 CES 2027 上展出多款新品，包括处理器 AIO 液冷散热器和全新的内存模组散热产品线。 ▲ VELA 在今年先后推出凹三面屏 EXIT D3、主板微景观 GATE 后，该品牌将在 CES 2027 带来 VELA 和 SYNC 这两款新的液冷：VELA 结合 曲面 OLED 与隐藏式上出水管 设计，让整机视觉更为统一；而 SYNC 则以 数显屏幕和织物饰面 带来独特质感。 ▲ SYNC 面向 AI 工作站 / 服务器等 HPC 平台，钛钽则拿出了 BASE 液冷。其针对完整散热路径设计，",
+     "source": "IT之家",
+     "zh": "TCOMAS 公布 CES 2027 展品：进一步丰富液冷阵容，进军内存模组散热"
+    },
+    {
+     "title": "OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本",
+     "link": "https://www.ithome.com/1/048/782.htm",
+     "pubDate": "Mon, 28 Dec 2026 14:25:36 GMT",
+     "summary": "IT之家 12 月 28 日消息，据英国《金融时报》当地时间 12 月 28 日报道，多名 OpenAI 投资者表示，如果该公司希望明年以超过 1 万亿美元 （IT之家注：现汇率约合 6.69 万亿元人民币） 的估值成功上市，就必须削减成本，并证明自己有能力将庞大的用户群转化为收入。 今年，OpenAI 被主要竞争对手 Anthropic 超越，后者还抢先登陆资本市场。加之自身增长势头放缓，投资者对 OpenAI 能否顺利上市的担忧日益加剧。 据知情人士透露， OpenAI 目前的目标是在 2027 年上半年上市。 该公司于今年 6 月 8 日宣布，已秘密向美国证券交易委员会（SEC）提交 I",
+     "source": "IT之家",
+     "zh": "OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本"
+    },
+    {
      "title": "AI改单？金蝶让客户先关掉自动付款，钱还是被划走了",
      "link": "https://www.huxiu.com/article/4917820.html?f=rss",
      "pubDate": "Mon, 28 Dec 2026 22:23:36 +0800",
@@ -1714,14 +1738,6 @@ window.INDUSTRY_DATA = {
      "zh": "英伟达研究员透露公司正研发 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布"
     },
     {
-     "title": "东北第一城，“单挑”长三角",
-     "link": "https://www.huxiu.com/article/4917815.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 22:05:22 +0800",
-     "summary": "本文来自微信公众号： 城市进化论 ，作者：程晓玲 淡忠奎 全球船市迎来超预期发展的黄金期，连续16年稳坐全球头把交椅的中国，是无可争议的造船第一大国。 视线转向国内，头部造船格局正经历新一轮洗牌。 大连海关最新数据显示，今年1至11月，大连新造船舶出口150艘次，货值632.7亿元，同比分别增长138.1%、174.1%，出口货值跃居全国第二。 同期，上海船舶出口705.3亿元，增长37.3%。这也意味着，大连反超江苏一众传统造船重镇，成为全国仅次于上海的船舶出口第二城。 此番格局变动早有苗头。 今年前7个月，辽宁造船新接订单量首次超过江苏，跃居全国第一，一度引发业界关注。至前三季度，辽宁新接",
-     "source": "虎嗅",
-     "zh": "东北第一城，“单挑”长三角"
-    },
-    {
      "title": "Energy storage had a big 2026. Its future looks even brighter.",
      "link": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
      "pubDate": "Mon, 28 Dec 2026 14:04:00 +0000",
@@ -1746,14 +1762,6 @@ window.INDUSTRY_DATA = {
      "zh": "Pigeons in mo-cap gear show how attention spreads predator alerts"
     },
     {
-     "title": "月之暗面 Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度",
-     "link": "https://www.ithome.com/1/048/778.htm",
-     "pubDate": "Mon, 28 Dec 2026 13:56:39 GMT",
-     "summary": "IT之家 12 月 28 日消息，12 月 22 日，月之暗面推出首个 Flash 模型 Kimi 3.2 Flash。 月之暗面今日宣布，Kimi K3.2 Flash 模型 API 正式上线 Kimi 开放平台， 支持 5 档推理强度 （low、medium、high、xhigh 和 max）。 官方表示，考虑到 max 档位为了追求最高性能，可能会过度思考，推荐默认使用 medium 或 high，仅在最具挑战性的复杂任务中使用 xhigh 或 max。 价格方面，Kimi K3.2 Flash 模型每百万 token 输入 2 元，输出 8 元；命中缓存的输入 0.04 元，相比未命中",
-     "source": "IT之家",
-     "zh": "月之暗面 Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度"
-    },
-    {
      "title": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don&apos;t Worry About the Vase)",
      "link": "https://www.techmeme.com/261228/p15#a261228p15",
      "pubDate": "Mon, 28 Dec 2026 08:55:00 -0500",
@@ -1762,28 +1770,20 @@ window.INDUSTRY_DATA = {
      "zh": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don&apos;t Worry About the Vase)"
     },
     {
-     "title": "DRAM 直接堆叠在 GPU 上，消息称 SK 海力士明年拟推出 sHBM 样品",
-     "link": "https://www.ithome.com/1/048/777.htm",
-     "pubDate": "Mon, 28 Dec 2026 13:49:33 GMT",
-     "summary": "IT之家 12 月 28 日消息，据韩国经济新闻今日报道，在存储半导体行业的领先地位之争中，焦点正从高带宽内存（HBM）转向“3D 堆叠 DRAM”。继三星电子和美光科技之后，SK 海力士也加入了该技术的研发竞争。这项技术的核心在于 将 DRAM 直接堆叠在 GPU 之上 。 业内人士 28 日透露，SK 海力士将其 3D 堆叠 DRAM 命名为“sHBM”。该公司目前正在其位于忠清北道清州市的尖端封装工厂（P&amp;T6）内安装相关设备，以验证 sHBM 的性能，并计划于明年推出原型产品。 IT之家注意到，三星电子将其版本命名为“zHBM”，而美光科技则将其产品称为“垂直 HBM（vHBM",
-     "source": "IT之家",
-     "zh": "DRAM 直接堆叠在 GPU 上，消息称 SK 海力士明年拟推出 sHBM 样品"
-    },
-    {
-     "title": "华为应用市场面向开发者推出“预约 1v1 专家沟通服务”，提升上架效率",
-     "link": "https://www.ithome.com/1/048/776.htm",
-     "pubDate": "Mon, 28 Dec 2026 13:49:19 GMT",
-     "summary": "IT之家 12 月 28 日消息，HarmonyOS 开发者今日宣布，为帮助开发者更清晰地理解应用审核指南、规则理念及相关要求，提升应用上架效率，华为应用市场正式面向开发者推出“预约 1v1 专家沟通服务”。 IT之家从官方介绍获悉，若开发者需探讨审核指南 / 规则理念，或希望通过提前研讨规划提升通过率，可申请预约 1v1 专家沟通服务。申请通过后，审核专家将通过 华为云会议 展开深度交流。 预约场次 2026 年 1 月 6 日-1 月 7 日：1 月 4 日下午 18:00 之前提交申请 2026 年 1 月 20 日-1 月 21 日：1 月 6 日上午 9:00-1 月 18 日下午 ",
-     "source": "IT之家",
-     "zh": "华为应用市场面向开发者推出“预约 1v1 专家沟通服务”，提升上架效率"
-    },
-    {
      "title": "OpenSSH 10.7 Released",
      "link": "https://www.openssh.org/releasenotes.html",
      "pubDate": "Mon, 28 Dec 2026 13:41:43 +0000",
-     "summary": "Article URL: https://www.openssh.org/releasenotes.html Comments URL: https://news.ycombinator.com/item?id=51087429 Points: 97 # Comments: 8",
+     "summary": "Article URL: https://www.openssh.org/releasenotes.html Comments URL: https://news.ycombinator.com/item?id=51087429 Points: 117 # Comments: 15",
      "source": "Hacker News",
      "zh": "OpenSSH 10.7 Released"
+    },
+    {
+     "title": "AI will go down as the worst invention by humankind",
+     "link": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
+     "pubDate": "Mon, 28 Dec 2026 13:25:04 +0000",
+     "summary": "Article URL: https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/ Comments URL: https://news.ycombinator.com/item?id=51087197 Points: 22 # Comments: 9",
+     "source": "Hacker News",
+     "zh": "AI will go down as the worst invention by humankind"
     },
     {
      "title": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)",
@@ -1813,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
      "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
      "pubDate": "Mon, 28 Dec 2026 13:07:00 +0000",
-     "summary": "Article URL: https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/ Comments URL: https://news.ycombinator.com/item?id=51086990 Points: 32 # Comments: 4",
+     "summary": "Article URL: https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/ Comments URL: https://news.ycombinator.com/item?id=51086990 Points: 41 # Comments: 5",
      "source": "Hacker News",
      "zh": "A SpaceX Odyssey: Hacking the Starlink User Terminal"
     },
@@ -1837,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "FastAPI now supports MCP (powered by FastMCP)",
      "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
      "pubDate": "Mon, 28 Dec 2026 12:43:26 +0000",
-     "summary": "Article URL: https://fastapi.tiangolo.com/tutorial/mcp/ Comments URL: https://news.ycombinator.com/item?id=51086720 Points: 31 # Comments: 7",
+     "summary": "Article URL: https://fastapi.tiangolo.com/tutorial/mcp/ Comments URL: https://news.ycombinator.com/item?id=51086720 Points: 43 # Comments: 7",
      "source": "Hacker News",
      "zh": "FastAPI now supports MCP (powered by FastMCP)"
     },
@@ -1845,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "SomebodyGPT – Humans Replace AI",
      "link": "https://somebodygpt.com/",
      "pubDate": "Mon, 28 Dec 2026 12:39:41 +0000",
-     "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 103 # Comments: 55",
+     "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 124 # Comments: 62",
      "source": "Hacker News",
      "zh": "SomebodyGPT – Humans Replace AI"
     },
@@ -1853,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
      "link": "https://twitter.com/centendwiz/status/2137249654743941211",
      "pubDate": "Mon, 28 Dec 2026 12:36:17 +0000",
-     "summary": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211 Comments URL: https://news.ycombinator.com/item?id=51086611 Points: 54 # Comments: 4",
+     "summary": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211 Comments URL: https://news.ycombinator.com/item?id=51086611 Points: 124 # Comments: 22",
      "source": "Hacker News",
      "zh": "Anthropic is stealing researchers' work worldwide–and banning their accounts"
     },
@@ -1968,14 +1968,6 @@ window.INDUSTRY_DATA = {
      "summary": "\"The floodgates are absolutely open.\"",
      "source": "Engadget",
      "zh": "In 2026 social media companies really started losing in court"
-    },
-    {
-     "title": "The camera gear DPReview editors have loved most over the past decade",
-     "link": "https://www.dpreview.com/articles/the-camera-gear-dpreview-editors-have-loved-most-over-the-past-decade/",
-     "pubDate": "Mon, 28 Dec 2026 13:00:00 +0000",
-     "summary": "Our annual Gear of the Year awards have just one rule: write about the gear you most enjoyed using. Here's every pick from DPReview staff, past and present.",
-     "source": "DPReview",
-     "zh": "The camera gear DPReview editors have loved most over the past decade"
     },
     {
      "title": "Leak provides our best look yet at the Galaxy Buds Active and Galaxy Studio",
@@ -2144,6 +2136,14 @@ window.INDUSTRY_DATA = {
      "summary": "On Sunday morning (PT), Google announced that it is making two Gemini updates related to post-quantum cryptography (PQC). more…",
      "source": "9to5Google",
      "zh": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon"
+    },
+    {
+     "title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
+     "link": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/",
+     "pubDate": "Sun, 27 Dec 2026 15:30:32 +0000",
+     "summary": "Apple’s New Year sale in Japan starts January 2, but you can already download five free Daruma wallpapers for 2027. You don’t have to be in Japan, buy anything, or even sign in. more…",
+     "source": "9to5Mac",
+     "zh": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch"
     }
    ]
   },
@@ -2154,20 +2154,116 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Virax Biolabs to implement 1-for-4 reverse stock split amid Nasdaq delisting appeal",
-     "link": "https://seekingalpha.com/news/4686881-virax-biolabs-to-implement-1-forminus-4-reverse-stock-split-amid-nasdaq-delisting-appeal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 09:22:45 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Virax Biolabs to implement 1-for-4 reverse stock split amid Nasdaq delisting appeal"
+     "title": "FAA bars U.S. commercial flights from Cuba airspace after attack",
+     "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+     "pubDate": "Mon, 28 Dec 2026 14:49:11 GMT",
+     "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+     "source": "CNBC",
+     "zh": "FAA bars U.S. commercial flights from Cuba airspace after attack"
     },
     {
-     "title": "Corgi U.S. Equities 15% Structured Buffer ETF - September Series announces $0.0319 cash dividend, $0.2257 short-term capital gain",
-     "link": "https://seekingalpha.com/news/4686882-corgi-us-equities-15-structured-buffer-etf-september-series-announces-00319-cash-dividend-02257-short-term-capital-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 09:22:09 -0500",
+     "title": "Corgi FTSE U.S. Treasury Bond ETF declares $0.1226 dividend",
+     "link": "https://seekingalpha.com/news/4686897-corgi-ftse-u-s-treasury-bond-etf-declares-0_1226-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 09:49:06 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Corgi U.S. Equities 15% Structured Buffer ETF - September Series announces $0.0319 cash dividend, $0.2257 short-term capital gain"
+     "zh": "Corgi FTSE U.S. Treasury Bond ETF declares $0.1226 dividend"
+    },
+    {
+     "title": "WisdomTree Bianco Total Return Fund declares monthly distribution of $0.1906",
+     "link": "https://seekingalpha.com/news/4686896-wisdomtree-bianco-total-return-fund-declares-monthly-distribution-of-01906?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 09:48:09 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "WisdomTree Bianco Total Return Fund declares monthly distribution of $0.1906"
+    },
+    {
+     "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+     "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+     "pubDate": "Mon, 28 Dec 2026 14:47:49 GMT",
+     "summary": "Trump said a military facility was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+     "source": "CNBC",
+     "zh": "Trump says U.S. launched a ‘precision strike’ against Cuba"
+    },
+    {
+     "title": "Corgi Battery Energy Strg Sytm ETF declares $0.0566 dividend",
+     "link": "https://seekingalpha.com/news/4686895-corgi-battery-energy-strg-sytm-etf-declares-0_0566-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 09:47:49 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi Battery Energy Strg Sytm ETF declares $0.0566 dividend"
+    },
+    {
+     "title": "WisdomTree 7-10 Year Laddered Treasury Fund declares monthly distribution of $0.1816",
+     "link": "https://seekingalpha.com/news/4686894-wisdomtree-7-10-year-laddered-treasury-fund-declares-monthly-distribution-of-01816?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 09:47:26 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "WisdomTree 7-10 Year Laddered Treasury Fund declares monthly distribution of $0.1816"
+    },
+    {
+     "title": "WisdomTree 1-3 Year Laddered Treasury Fund declares monthly distribution of $0.1684",
+     "link": "https://seekingalpha.com/news/4686893-wisdomtree-1-3-year-laddered-treasury-fund-declares-monthly-distribution-of-01684?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 09:46:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "WisdomTree 1-3 Year Laddered Treasury Fund declares monthly distribution of $0.1684"
+    },
+    {
+     "title": "Corgi Travel & Leisure ETF declares $0.0025 dividend",
+     "link": "https://seekingalpha.com/news/4686892-corgi-travel-and-leisure-etf-declares-0_0025-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 09:45:52 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi Travel & Leisure ETF declares $0.0025 dividend"
+    },
+    {
+     "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+     "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+     "pubDate": "Mon, 28 Dec 2026 14:45:00 GMT",
+     "summary": "“He has given them until March 2027 to move out.”",
+     "source": "MarketWatch",
+     "zh": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?"
+    },
+    {
+     "title": "特朗普称“可能还会对古巴进行更多”军事打击",
+     "link": "https://finance.eastmoney.com/news/1345,202612283966013374.html",
+     "pubDate": "Mon, 28 Dec 2026 22:36:02 +0800",
+     "summary": "据美国媒体28日报道，美国总统特朗普说，美国“可能还会对古巴进行更多”军事打击。 （文章来源：新华社）",
+     "source": "东方财富资讯",
+     "zh": "特朗普称“可能还会对古巴进行更多”军事打击"
+    },
+    {
+     "title": "US attacks Havana naval base in escalation of pressure campaign",
+     "link": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
+     "pubDate": "Mon, 28 Dec 2026 14:33:53 GMT",
+     "summary": "Cuba denounces ‘limited but completely unjustified attack’",
+     "source": "Financial Times",
+     "zh": "US attacks Havana naval base in escalation of pressure campaign"
+    },
+    {
+     "title": "The Federal Reserve is the &apos;most dangerous enemy&apos; of the U.S., Trump says, calling for lower rates",
+     "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+     "pubDate": "Mon, 28 Dec 2026 14:33:25 GMT",
+     "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+     "source": "CNBC",
+     "zh": "The Federal Reserve is the &apos;most dangerous enemy&apos; of the U.S., Trump says, calling for lower rates"
+    },
+    {
+     "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+     "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+     "pubDate": "Mon, 28 Dec 2026 14:32:00 GMT",
+     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+     "source": "MarketWatch",
+     "zh": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s"
+    },
+    {
+     "title": "美股三大指数集体低开 存储板块下挫 国际金银价格走弱",
+     "link": "https://finance.eastmoney.com/news/1345,202612283966001768.html",
+     "pubDate": "Mon, 28 Dec 2026 22:30:17 +0800",
+     "summary": "美东时间周一，美股三大指数集体低开，截至发稿，道琼斯指数跌0.25%，标普500指数跌0.40%， 纳斯达克 综合 指数跌0.63%。 芯片股走低，存储板块领跌，截至发稿， 美光科技 、 SK海力士 、 闪迪 跌超4%， 西部数据 、 希捷科技 跌超2%。 商品市场方面，国际金银价格走低，截至发稿，现货 黄金 跌1.43%，报3594.20美元/盎司；现货 白银 跌2.03%，报41.89美元/盎司。 全球要闻 美国军事打击古巴 古巴国家主席连发多文！ 古巴国家主席迪亚斯-卡内尔28日在社交媒体上发文，谴责美方发动侵略。他说，这是一次有限袭击，造成一人受伤。古巴国家主席迪亚斯-卡内尔28日在社",
+     "source": "东方财富资讯",
+     "zh": "美股三大指数集体低开 存储板块下挫 国际金银价格走弱"
     },
     {
      "title": "Trump says he will let export control bill become law without his signature",
@@ -2176,54 +2272,6 @@ window.INDUSTRY_DATA = {
      "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
      "source": "CNBC",
      "zh": "Trump says he will let export control bill become law without his signature"
-    },
-    {
-     "title": "FangDD agrees to acquire online consumer platform for $96M",
-     "link": "https://seekingalpha.com/news/4686869-fangdd-agrees-to-acquire-online-consumer-platform-for-96m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 09:19:24 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "FangDD agrees to acquire online consumer platform for $96M"
-    },
-    {
-     "title": "Corgi FTSE High Yield Corporate Bond ETF declares $0.1988 dividend",
-     "link": "https://seekingalpha.com/news/4686879-corgi-ftse-high-yield-corporate-bond-etf-declares-0_1988-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 09:19:18 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi FTSE High Yield Corporate Bond ETF declares $0.1988 dividend"
-    },
-    {
-     "title": "Corgi U.S. Equities 30% Strctrd Bffr ETF - Aug S declares $0.0428 dividend",
-     "link": "https://seekingalpha.com/news/4686878-corgi-us-equities-30-strctrd-bffr-etf---aug-s-declares-00428-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 09:19:12 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi U.S. Equities 30% Strctrd Bffr ETF - Aug S declares $0.0428 dividend"
-    },
-    {
-     "title": "Corgi US Equities 100% Strctrd Buffer ETF - Aug S declares $0.0712 dividend",
-     "link": "https://seekingalpha.com/news/4686877-corgi-us-equities-100-percent-strctrd-buffer-etf-aug-s-declares-0_0712-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 09:18:36 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi US Equities 100% Strctrd Buffer ETF - Aug S declares $0.0712 dividend"
-    },
-    {
-     "title": "FAA bars U.S. commercial flights from Cuba airspace after attack",
-     "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-     "pubDate": "Mon, 28 Dec 2026 14:15:59 GMT",
-     "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
-     "source": "CNBC",
-     "zh": "FAA bars U.S. commercial flights from Cuba airspace after attack"
-    },
-    {
-     "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-     "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-     "pubDate": "Mon, 28 Dec 2026 14:15:27 GMT",
-     "summary": "Trump said a military facility was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
-     "source": "CNBC",
-     "zh": "Trump says U.S. launched a ‘precision strike’ against Cuba"
     },
     {
      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -2240,6 +2288,22 @@ window.INDUSTRY_DATA = {
      "summary": "证券日报网讯12月28日，必贝特发布公告称，公司于2026年12月28日召开的第二届董事会第十四次（临时）会议，审议通过了《关于聘任公司副总经理的议案》，同意聘任翁运幄先生为公司副总经理，任期自本次董事会审议通过之日起至本届董事会任期届满之日止。 （编辑 吴越）",
      "source": "经济观察网",
      "zh": "必贝特：聘任翁运幄为公司副总经理"
+    },
+    {
+     "title": "降息大消息！美联储突传重磅！特朗普再放狠话",
+     "link": "https://stock.eastmoney.com/news/11722,202612283965988071.html",
+     "pubDate": "Mon, 28 Dec 2026 22:12:00 +0800",
+     "summary": "美国总统特朗普对美联储的施压再度升级。 当地时间12月27日，特朗普在社交媒体Truth Social上发文，将美联储称为美国“ 最大且最危险的敌人 ”，并再次要求美国拥有全球最低利率。他还抱怨美国政府利息支出高企，称其已经超过军费等其他支出。 值得注意的是，本周美联储迎来关键节点： 北京时间周四（12月31日）凌晨3点 ，将公布12月货币政策会议纪要。 作为2026年收官周关注度最高的宏观事件，这份纪要将被投资者仔细研读，从中挖掘美联储明年加息路径的线索。目前美联储仍在发力，推动持续高于2%年度目标的通胀回落。 特朗普发帖称，美国应该认真审视未来的成本结构，并强调美国应当支付全球最低利率。他",
+     "source": "东方财富资讯",
+     "zh": "降息大消息！美联储突传重磅！特朗普再放狠话"
+    },
+    {
+     "title": "古巴宣布与美国断交",
+     "link": "https://finance.eastmoney.com/news/1345,202612283965970152.html",
+     "pubDate": "Mon, 28 Dec 2026 22:03:12 +0800",
+     "summary": "当地时间28日，古巴外交部在古巴国家饭店举行记者会。古巴外长罗德里格斯宣布与美国断绝外交关系。 （文章来源：央视新闻客户端）",
+     "source": "东方财富资讯",
+     "zh": "古巴宣布与美国断交"
     },
     {
      "title": "远望谷：董事会审议通过《关于为全资子公司申请授信提供担保的议案》",
@@ -2266,62 +2330,6 @@ window.INDUSTRY_DATA = {
      "zh": "渝开发：股东会审议通过《关于制定公司〈2026年度董事薪酬方案〉的议案》等议案"
     },
     {
-     "title": "美股存储概念股盘前集体走低，闪迪、SK海力士、美光科技跌约5%",
-     "link": "https://hk.eastmoney.com/news/11617,202612283965959864.html",
-     "pubDate": "Mon, 28 Dec 2026 21:57:46 +0800",
-     "summary": "美股存储概念股盘前集体走低， 闪迪 、 SK海力士 、 美光科技 跌约5%， 希捷科技 、 西部数据 跌超3%。 （文章来源： 东方财富 (国际)快讯）",
-     "source": "东方财富股票",
-     "zh": "美股存储概念股盘前集体走低，闪迪、SK海力士、美光科技跌约5%"
-    },
-    {
-     "title": "美两党多名议员批评特朗普对古巴发动袭击",
-     "link": "https://finance.eastmoney.com/news/1351,202612283965958467.html",
-     "pubDate": "Mon, 28 Dec 2026 21:56:51 +0800",
-     "summary": "当地时间12月28日，美国总统特朗普下令对古巴发动军事打击后，美国会民主、共和两党均有议员对此提出批评，质疑军事行动的合法性，并要求政府就袭击的必要性、持续时间以及是否寻求国会授权作出解释。 民主党籍众议员普拉米拉·贾亚帕尔发表声明称，尽管国会两党此前已发出警告，指出特朗普未经国会授权无权对古巴发动打击，但此次行动仍然发生。她将这一行动称为“非法且危险的局势升级”。 亚利桑那州民主党籍联邦参议员鲁本·加列戈将此次行动与美国此前在伊拉克和伊朗的军事行动相比，并表示美国民众已经明确表达了反对立场：“不要再发动海外战争。” 犹他州共和党籍联邦参议员迈克·李则表示，他期待尽快听取有关此次空袭的情况通报",
-     "source": "东方财富股票",
-     "zh": "美两党多名议员批评特朗普对古巴发动袭击"
-    },
-    {
-     "title": "Kimi K3.2 Flash模型API已上线",
-     "link": "https://finance.eastmoney.com/news/1360,202612283965958342.html",
-     "pubDate": "Mon, 28 Dec 2026 21:56:22 +0800",
-     "summary": "12月28日，据Kimi开放平台消息，Kimi K3.2 Flash模型API正式上线Kimi开放平台（platform.kimi.com）。Kimi K3.2 Flash模型API支持5档推理强度(reasoning_effort)，low、medium、high、xhigh和max。Kimi K3.2 Flash模型每百万token输入2元，输出8元，命中缓存的输入0.04元，仅为输入价格的2%。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "Kimi K3.2 Flash模型API已上线"
-    },
-    {
-     "title": "古巴军工企业成美军袭击目标 当地局势较为平静",
-     "link": "https://finance.eastmoney.com/news/11790,202612283965958633.html",
-     "pubDate": "Mon, 28 Dec 2026 21:54:21 +0800",
-     "summary": "当地时间12月28日，美军对古巴发动军事行动后，总台记者抵达古巴首都哈瓦那雷格拉区，当地的古巴 军工 企业“格拉玛”军事工业公司是美军袭击目标。目前，当地已经天亮，局势整体较为平静。当天稍早时，美国总统特朗普在社交媒体上宣布，在其指挥下，美军及美军南方司令部对古巴发动了“精确打击”。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "古巴军工企业成美军袭击目标 当地局势较为平静"
-    },
-    {
-     "title": "古巴外长：我们已准备好击退任何侵略",
-     "link": "https://finance.eastmoney.com/news/1351,202612283965953226.html",
-     "pubDate": "Mon, 28 Dec 2026 21:54:21 +0800",
-     "summary": "古巴外长：我们已准备好击退任何侵略。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "古巴外长：我们已准备好击退任何侵略"
-    },
-    {
-     "title": "The Federal Reserve is the &apos;most dangerous enemy&apos; of the U.S., Trump says, calling for lower rates",
-     "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-     "pubDate": "Mon, 28 Dec 2026 13:54:01 GMT",
-     "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
-     "source": "CNBC",
-     "zh": "The Federal Reserve is the &apos;most dangerous enemy&apos; of the U.S., Trump says, calling for lower rates"
-    },
-    {
-     "title": "跨界并购观察：“老股东们都盼着新故事”",
-     "link": "https://finance.eastmoney.com/news/11215,202612283965957564.html",
-     "pubDate": "Mon, 28 Dec 2026 21:53:58 +0800",
-     "summary": "从2024年开始，他们看了100多个项目，直到最近才下定决心：一是确实不再对行业复苏抱乐观预期；二是看到的标的质量不错，有吸引力，应该迈出去。 作者：刘墨 “我原本都准备退出了，但公司最新的收购给了我希望。” 五十多岁的张女士是一家传统地产设计类上市公司的前十大流通股东，“为了看这个新的收购项目，我特地从外地飞来参加股东会，这是我持有三年多以来第一次来公司。” 这家公司现金收购的是一个 半导体 项目。“感觉很不错，只是这个新业务我真看不懂，科技含量太高了。”张女士笑着说，“我不知道公司的管理层怎么去管理这样一家高科技企业——他们年纪跟我差不多，这是我最担心的地方。” 记者与这家上市公司管理层探",
-     "source": "东方财富股票",
-     "zh": "跨界并购观察：“老股东们都盼着新故事”"
-    },
-    {
      "title": "思特威：公司将注销回购专用证券账户中的536872股股份",
      "link": "http://www.eeo.com.cn/2026/1228/1143471.shtml",
      "pubDate": "Mon, 28 Dec 2026 21:52:52 +0800",
@@ -2344,14 +2352,6 @@ window.INDUSTRY_DATA = {
      "summary": "Assault on Havana’s drone and missile programme capped months-long pressure campaign",
      "source": "Financial Times",
      "zh": "Trump to speak after US strike on Cuba"
-    },
-    {
-     "title": "US attacks Havana naval base in escalation of pressure campaign",
-     "link": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
-     "pubDate": "Mon, 28 Dec 2026 13:47:50 GMT",
-     "summary": "Cuba denounces ‘limited but completely unjustified attack’",
-     "source": "Financial Times",
-     "zh": "US attacks Havana naval base in escalation of pressure campaign"
     },
     {
      "title": "“把钱放银行最安全”正在崩塌？圣诞3天，全球10国银行连环失守",

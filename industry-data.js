@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/28 08:22:50",
+ "generated_at": "2026/12/28 08:31:58",
  "recent_days": 7,
  "industries": [
   {
@@ -1658,6 +1658,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "国产诊断产品进13国采购清单，单次3.6美元",
+     "link": "https://www.huxiu.com/article/4917492.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 08:23:26 +0800",
+     "summary": "本文来自微信公众号： 动脉网 ，作者：张晓旭 无需费力咳痰，仅擦拭舌面取样，即可完成结核分枝杆菌核酸检测。近一年里，国内三款舌拭子结核分子检测试剂盒陆续获批上市。 在结核检测领域，尿液检测、耐药快检等新产品也陆续落地，产品共同指向更便捷的取样、更快的检测，以及更低的实验室和冷链依赖。 更重要的是，国内技术与产品的迭代，恰好与全球公共卫生体系对结核诊断需求的变化契合。国际捐助资金下降，采购方对成本、基层可及性和设备运行条件的要求进一步提高。 国产结核诊断的竞争，正从国内注册和临床验证，延伸至全球公共卫生采购体系。 01 结核检测样本边界持续拓宽 长期以来，结核病诊断主要依赖痰液检测和实验室检测。",
+     "source": "虎嗅",
+     "zh": "国产诊断产品进13国采购清单，单次3.6美元"
+    },
+    {
+     "title": "2027年，如何减速但不失速",
+     "link": "https://www.huxiu.com/article/4917489.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 08:20:41 +0800",
+     "summary": "本文来自微信公众号： 薛洪言微语 ，作者：薛洪言 世界银行在12月发布的《中国经济简报：弥合差距，提振需求》中预计，中国经济增速将由2026年的4.5%放缓至2027年的4.3%，2028年进一步降至4.2%。这组数字可以作为讨论2027年的起点，但真正决定普通人感受的，不是年度增速相差零点几个百分点，而是产出、就业、价格、企业盈利和财政现金流能否重新接上。 2027年更可能是减速但不失速的一年。出口在高基数下增速回落、地产深度调整和地方财政转型，会继续压低投资、消费和企业提价空间；制造业升级、服务消费扩容、政策托底和风险有序化解，则会缓冲下行，避免企业、居民和地方财政的收缩相互强化。 但缓冲",
+     "source": "虎嗅",
+     "zh": "2027年，如何减速但不失速"
+    },
+    {
      "title": "当GPT开始“吃掉一切”……",
      "link": "https://www.huxiu.com/article/4917486.html?f=rss",
      "pubDate": "Mon, 28 Dec 2026 08:13:49 +0800",
@@ -1676,7 +1692,7 @@ window.INDUSTRY_DATA = {
     {
      "title": "一位因抑郁离职的基层银行理财经理的来信",
      "link": "https://www.huxiu.com/article/4917473.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 08:12:30 +0800",
+     "pubDate": "Mon, 28 Dec 2026 08:12:31 +0800",
      "summary": "本文来自微信公众号： 蔡雅奇刑法 ，作者：蔡雅奇，原文标题：《某基层银行的理财经理，因抑郁已选择离职，这是ta的来信，略长》，题图来自：视觉中国 蔡老师您好： 我是一名来自基层银行单位的理财经理，目前因为抑郁已经选择离职，我从25年开始就观看您读基层工作者的来信，我想把我的经历和工作感想写给您。 我是25年7月份参加工作的，岗前实习期间，我还因为帮助一位孤寡老人办理社保业务 （该老人88岁认不得路，走错开户行，我带她前往其他网点并帮她拿到了攒了一年的养老金） ，获得了200多w观看，十几万的点赞。在当初看来，本以为是一个很好的开头，可是短短的6个月让我经历了太多，良心受挫，导致我抑郁，最终选择",
      "source": "虎嗅",
      "zh": "一位因抑郁离职的基层银行理财经理的来信"
@@ -1690,28 +1706,12 @@ window.INDUSTRY_DATA = {
      "zh": "第一批被AI 冲击的软件公司，已经出现了"
     },
     {
-     "title": "有线耳机，“文艺复兴”？",
-     "link": "https://www.huxiu.com/article/4917483.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 08:09:43 +0800",
-     "summary": "本文来自微信公众号： 斑马消费 ，作者：陈碧婷 如今，在地铁、咖啡馆、自习室，经常能看到这样的画面：年轻人穿着宽松的衣服，耳朵里塞着一副白色耳机，一根白线另一头直通口袋里的手机。 这种场景，恍惚让人回到了十年前。要知道，早在2016年苹果就率先取消了3.5毫米耳机孔。 谁能想到，有线耳机突然又火起来了。魔镜洞察报告显示，2025年12月到2026年11月，有线耳机在主流电商平台累计销售额为31.83亿元，卖出2648.7万件；销售额同比增长6.89%，销量同比增长16.86%。 到底是什么，让年轻人重新爱上了有线耳机？ 有线耳机，“杀”回来了 2016年，苹果正式发布iPhone 7，率先取消",
-     "source": "虎嗅",
-     "zh": "有线耳机，“文艺复兴”？"
-    },
-    {
      "title": "消息称鸿蒙智行尊界 X800 旗舰 SUV 分长轴和标轴，V800 也有典藏大观版本",
      "link": "https://www.ithome.com/1/048/282.htm",
      "pubDate": "Mon, 28 Dec 2026 00:08:31 GMT",
-     "summary": "IT之家 12 月 28 日消息，据博主 @电车总裁 透露， 鸿蒙智行尊界 X800 旗舰 SUV 分长轴和标轴 ，V800（MPV）也有典藏大观版本。 尊界是华为与江淮汽车采用鸿蒙智行模式合作推出的豪华汽车品牌。此前有爆料称尊界 SUV 将归“X”序列，以后更容易做好产品矩阵的区分， 尊界首款 SUV 有望于 2027 年年初上市 。 今年 6 月，尊界 S800 Grand Design 典藏大观正式发布，提供增程 / 纯电版本可选，提供 3 种外观颜色、2 种内饰配置可选，官方指导价 138.8 万元起，选配锦绣繁花主题套装 20 万元（老用户优惠 6 万）。 据IT之家此前报道，今年 ",
+     "summary": "IT之家 12 月 28 日消息，据博主 @电车总裁 透露， 鸿蒙智行尊界 X800 旗舰 SUV 分长轴和标轴 ，V800（MPV）也有典藏大观版本。 尊界是华为与江淮汽车采用鸿蒙智行模式合作推出的豪华汽车品牌。此前有爆料称尊界 SUV 将归“X”序列，以后更容易做好产品矩阵的区分， 尊界首款 SUV 有望于 2027 年年初上市 。 据IT之家此前报道，今年 9 月，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东现身合肥鸿蒙智行门店。 在接受门店工作人员提问时，余承东表示， 这台新车“快了”，明年年初可能就要陆续上市，大概在 2、3 月份 。他透露，尊界 SUV 非常高端。",
      "source": "IT之家",
      "zh": "消息称鸿蒙智行尊界 X800 旗舰 SUV 分长轴和标轴，V800 也有典藏大观版本"
-    },
-    {
-     "title": "秀才造反，十年不成",
-     "link": "https://www.huxiu.com/article/4917474.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 08:07:54 +0800",
-     "summary": "本文来自微信公众号： 唐僧的碎碎念 ，作者：唐二僧 书都白读了 依然不知道该说啥，随便点评下最近几个新闻吧： 第一，东哥成为白衣骑士，骑着白马来救追觅了。骑着白马的不都是唐僧，也有强东。 很多分析已经说过原因了，这里补充一个案例：当年美团收购摩拜。那个时候也有很多美团的股东不理解，为什么一定要收购一个半死不活的摩拜呢？ 答案是这个世界上很多决定并不都是纯粹数学模型的决策，也有很多人情世故的。如果你是王兴，你账上有一大笔现金，你的股东和摩拜的股东很多都是同一个，他们当年在你最困难最缺钱的时候成为了你的股东，现在因为投了摩拜退不出去职业生涯要有一个大污点了，这个时候你说：“不，收购摩拜不是一个理性",
-     "source": "虎嗅",
-     "zh": "秀才造反，十年不成"
     },
     {
      "title": "英特尔 Linux 显卡驱动“战未来”提速：Mesa 26.3 默认启用 Jay 编译器，游戏与 Vulkan AI 性能双提升",
@@ -1797,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Everything Wrong With Anubis('s default configuration)",
      "link": "https://hackerdude.tech/vault/Anubis/",
      "pubDate": "Sun, 27 Dec 2026 21:31:43 +0000",
-     "summary": "Article URL: https://hackerdude.tech/vault/Anubis/ Comments URL: https://news.ycombinator.com/item?id=51078422 Points: 41 # Comments: 10",
+     "summary": "Article URL: https://hackerdude.tech/vault/Anubis/ Comments URL: https://news.ycombinator.com/item?id=51078422 Points: 45 # Comments: 15",
      "source": "Hacker News",
      "zh": "Everything Wrong With Anubis('s default configuration)"
     },
@@ -1805,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "US AI Compute to More Than Quintuple by 2028",
      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
      "pubDate": "Sun, 27 Dec 2026 21:24:28 +0000",
-     "summary": "Article URL: https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028 Comments URL: https://news.ycombinator.com/item?id=51078365 Points: 57 # Comments: 48",
+     "summary": "Article URL: https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028 Comments URL: https://news.ycombinator.com/item?id=51078365 Points: 58 # Comments: 53",
      "source": "Hacker News",
      "zh": "US AI Compute to More Than Quintuple by 2028"
     },
@@ -1834,18 +1834,10 @@ window.INDUSTRY_DATA = {
      "zh": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)"
     },
     {
-     "title": "The anime girl blocking bots from websites",
-     "link": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
-     "pubDate": "Sun, 27 Dec 2026 19:34:00 +0000",
-     "summary": "Article URL: https://www.keyspace.blog/p/the-anime-girl-protecting-websites Comments URL: https://news.ycombinator.com/item?id=51077295 Points: 106 # Comments: 113",
-     "source": "Hacker News",
-     "zh": "The anime girl blocking bots from websites"
-    },
-    {
      "title": "AI debt insurance cost surges to record level",
      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
      "pubDate": "Sun, 27 Dec 2026 19:28:49 +0000",
-     "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 152 # Comments: 81",
+     "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 159 # Comments: 84",
      "source": "Hacker News",
      "zh": "AI debt insurance cost surges to record level"
     },
@@ -1853,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
      "link": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
      "pubDate": "Sun, 27 Dec 2026 19:02:55 +0000",
-     "summary": "Article URL: https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/ Comments URL: https://news.ycombinator.com/item?id=51076992 Points: 42 # Comments: 6",
+     "summary": "Article URL: https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/ Comments URL: https://news.ycombinator.com/item?id=51076992 Points: 44 # Comments: 6",
      "source": "Hacker News",
      "zh": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual"
     },
@@ -1861,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "New stool test detects 90% of colorectal cancer cases",
      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
      "pubDate": "Sun, 27 Dec 2026 18:46:34 +0000",
-     "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 225 # Comments: 87",
+     "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 241 # Comments: 88",
      "source": "Hacker News",
      "zh": "New stool test detects 90% of colorectal cancer cases"
     },
@@ -1880,6 +1872,14 @@ window.INDUSTRY_DATA = {
      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
      "source": "TechCrunch",
      "zh": "Vodafone says cyberattack affected ‘limited information about some customers’"
+    },
+    {
+     "title": "Windows 3.1 source code leaked",
+     "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+     "pubDate": "Sun, 27 Dec 2026 16:58:30 +0000",
+     "summary": "Article URL: https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/ Comments URL: https://news.ycombinator.com/item?id=51075782 Points: 146 # Comments: 28",
+     "source": "Hacker News",
+     "zh": "Windows 3.1 source code leaked"
     },
     {
      "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
@@ -1928,6 +1928,14 @@ window.INDUSTRY_DATA = {
      "summary": "Before you cancel that second phone plan, here's what daily life really looks like when two numbers have to share a pocket, a signal and a little patience.",
      "source": "Engadget",
      "zh": "The pros and cons of using dual SIM instead of two separate phones"
+    },
+    {
+     "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+     "link": "https://sspai.com/post/121734",
+     "pubDate": "Mon, 28 Dec 2026 07:21:09 +0800",
+     "summary": "国补带动销售超 2.4 万亿，将优化实施机制 黄仁勋称英伟达将成为前沿模型公司 北京移动默认关闭境外来电与短信接收功能 黑客借 AI 攻击银企直联账户，有企业被盗数百万元 央行发布多用途预付卡新规，首次将虚拟卡纳入监管 亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+     "source": "少数派",
+     "zh": "派早报：国补带动销售超 2.4 万亿，将优化实施机制"
     },
     {
      "title": "What is a SATA drive and how long do they typically last?",
@@ -2136,14 +2144,6 @@ window.INDUSTRY_DATA = {
      "summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。 查看全文",
      "source": "少数派",
      "zh": "99 元，给新的一年留一点惊喜"
-    },
-    {
-     "title": "Merry Christmas and happy holidays from DPReview!",
-     "link": "https://www.dpreview.com/articles/holiday-greetings-2026/",
-     "pubDate": "Fri, 25 Dec 2026 11:36:05 +0000",
-     "summary": "Thanks for sticking with us through a big year of changes.",
-     "source": "DPReview",
-     "zh": "Merry Christmas and happy holidays from DPReview!"
     }
    ]
   },
@@ -2234,22 +2234,6 @@ window.INDUSTRY_DATA = {
      "zh": "Trump blasts chip export bill but lets it become law"
     },
     {
-     "title": "特朗普披露拒签芯片法案原因：这项法案严重损害我们与中国的关系",
-     "link": "https://finance.eastmoney.com/news/1344,202612283965366652.html",
-     "pubDate": "Mon, 28 Dec 2026 07:50:54 +0800",
-     "summary": "美国总统特朗普12月27日表示，他不会签署《2026年出口管制现代化法案》。其态度逆转，令舆论哗然，因为他曾表示会签署该法案。特朗普27日也透露了自己态度逆转的原因。 美国总统特朗普12月27日在社交媒体上发文说：“我不会签署《2026年出口管制现代化法案》，因为它既无必要，又会严重损害我们与中国的关系。” 他还指出，自己是那个坚持理性的“孤独声音”。 特朗普强调：“更重要的是，与以往提出的任何法案相比，《2026年出口管制现代化法案》对美国农民的伤害都更为严重。中国原本计划大幅增加对美国 农产品 的采购——包括大豆、小麦、玉米、猪肉及其他各类产品——这将成为迄今为止美国历史上规模最大的 农产",
-     "source": "东方财富资讯",
-     "zh": "特朗普披露拒签芯片法案原因：这项法案严重损害我们与中国的关系"
-    },
-    {
-     "title": "2026年最后一批新股！3只细分龙头 谁是潜力大“肉签”？",
-     "link": "https://stock.eastmoney.com/news/11219,202612283965359083.html",
-     "pubDate": "Mon, 28 Dec 2026 07:36:02 +0800",
-     "summary": "2026年即将收官，根据目前的发行安排，本周将迎来本年度最后3只新股申购。 12月29日（周二）可申购 九目化学 （北交所，申购代码920313），12月30日（周三）可申购 保伦股份 （上交所，申购代码732295），12月31日（周四）可申购 朗高科技 （深交所，申购代码301685）。 目前仅 九目化学 确定发行价，为7.34元/股； 保伦股份 、 朗高科技 将于本周披露发行公告并确定发行价。 数据显示，自全面注册制在A股顺利落地（2023年4月10日）以来，截至今年12月25日，共有597只新股登陆A股； 进入2026年，144只新股上市首日更是实现零破发， 首日收盘平均涨幅达259.",
-     "source": "东方财富资讯",
-     "zh": "2026年最后一批新股！3只细分龙头 谁是潜力大“肉签”？"
-    },
-    {
      "title": "Trump says China export controls bill will become law without his signature",
      "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
      "pubDate": "Sun, 27 Dec 2026 23:35:47 GMT",
@@ -2272,22 +2256,6 @@ window.INDUSTRY_DATA = {
      "summary": "12月27日，央视总台《财经调查》栏目曝光了个别白酒生产企业直排污水，污染环境、影响居民生产生活。其中，湖南岳阳市平江县、四川达州开江县、重庆酉阳县、四川泸州市江阳区存在相关问题。 节目播出后，相关各地高度重视，第一时间组织有关部门成立联合调查组，对相关等问题开展调查核查，推进整改整治。 湖南岳阳市平江县成立由纪委监委、生态环境、市场监督、农业农村等部门组成的联合调查组，赶赴现场进行全...",
      "source": "经济观察网",
      "zh": "多地连夜成立联合调查组"
-    },
-    {
-     "title": "特朗普发文称不会签署芯片管制法案 因为它“没有必要”且会严重损害美中关系",
-     "link": "https://finance.eastmoney.com/news/1345,202612283965359534.html",
-     "pubDate": "Mon, 28 Dec 2026 07:25:06 +0800",
-     "summary": "美国总统特朗普当地时间27日在社交媒体平台上发文称，自己不会签署《2026年出口管制现代化法案》，理由是“它没有必要，且会严重损害美中关系”。 特朗普称，该法案“仅仅是为了虚张声势”，而美国已经拥有了法律使得能够采取措施保护美国制造的产品。特朗普强调：“请记住，几乎所有的芯片都是在中国台湾制造的。” 特朗普最后表示，他本人不会签署该法案，因为它对美国和美国的国家安全“极其有害”。 延伸阅读 特朗普披露拒签芯片法案原因：我是那个坚持理性的孤独声音，这项法案严重损害我们与中国的关系，会损害我能想到的所有人，包括美国纳税人 美国总统特朗普12月27日表示，他不会签署《2026年出口管制现代化法案》。",
-     "source": "东方财富资讯",
-     "zh": "特朗普发文称不会签署芯片管制法案 因为它“没有必要”且会严重损害美中关系"
-    },
-    {
-     "title": "从批量翻倍到收益回吐！2026年公募大考：风格漂移难解 信任修复道阻且长",
-     "link": "https://stock.eastmoney.com/news/11215,202612283965364079.html",
-     "pubDate": "Mon, 28 Dec 2026 07:19:34 +0800",
-     "summary": "2026年的公募基金行业，经历了一场颇具戏剧性的市场考验。 今年一季度， AI应用 行情点燃市场热情，一只此前规模并不突出的基金因短期业绩迅速走红，甚至传出单日吸金超百亿元的消息，相关基金公司由此陷入违规营销风波； 二季度，科技行情极致演绎，超200只主动权益基金一度实现收益翻倍，一众基金经理再度被捧上神坛； 到了下半年，行情风向突变，科技板块大幅调整，曾经的翻倍基金纷纷褪去光环，部分产品甚至由盈转亏，风格漂移问题也再度凸显。 从追逐热点到业绩回撤，从流量狂欢到监管问责，2026年的市场变化，某种程度上成为公募基金行业的一次压力测试。当市场从单边上涨转向快速轮动，当投资者从追逐短期收益转向重新",
-     "source": "东方财富资讯",
-     "zh": "从批量翻倍到收益回吐！2026年公募大考：风格漂移难解 信任修复道阻且长"
     },
     {
      "title": "华尔街见闻早餐FM-Radio | 2026年12月28日",
@@ -2346,22 +2314,6 @@ window.INDUSTRY_DATA = {
      "zh": "US builds up military presence near Cuba as speculation of strike mounts"
     },
     {
-     "title": "AI黑客“抄后门”！超50家支付机构遭攻击 多股获融资净买入(名单)",
-     "link": "https://finance.eastmoney.com/news/11822,202612283965343111.html",
-     "pubDate": "Mon, 28 Dec 2026 06:07:18 +0800",
-     "summary": "AI黑客绕开 银行 防火墙，转攻企业银企直联与第三方支付机构。 机构认为，资金安全与身份认证需求升温， 网络安全 投入持续增长。 AI黑客\"抄后门\"，银企直联成攻击目标 近日， 超50家 第三方支付机构的银企直联业务端口及相关结算账户遭AI黑客集中入侵，个别企业账户数百万元资金被盗划，最近的一波攻击发生在12月24日夜间。12月27日，多家支付机构向媒体证实近期确实受到了攻击，有机构人士表示\"攻击不只一天了，尤其集中在某一时间段\"。 银企直联，即企业财务系统与 银行 账户直接打通、在ERP财务软件内自动发起转账对账的操作，成为本次攻击的主要目标。银企直联业务的网银接口多通过金蝶等ERP系统对接",
-     "source": "东方财富资讯",
-     "zh": "AI黑客“抄后门”！超50家支付机构遭攻击 多股获融资净买入(名单)"
-    },
-    {
-     "title": "12月28日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
-     "link": "https://finance.eastmoney.com/news/1345,202612283965338323.html",
-     "pubDate": "Mon, 28 Dec 2026 06:03:26 +0800",
-     "summary": "12月28日(星期一)，今日报刊头条主要内容精华如下： 中国证券报 看好中国资产！外资密集开展调研 数据显示，从7月1日至12月27日，下半年已有601家外资机构出现在A股上市公司调研名单中，累计调研A股公司4572次，覆盖849只股票，参与机构数量和调研频次均较上半年有所增加，显示出外资机构对中国公司的关注度在上升。 A股2026年行情收官在即 机构建议关注这些方向 A股2026年行情收官在即，结合对近期市场内外部因素的研判，业内机构认为，展望后市，短期外部约束条件仍然存在，后续行情启动仍需要等待多个信号出现，市场或仍以震荡为主。在具体配置上，机构建议以红利板块作为底仓降低组合波动，逢低布局",
-     "source": "东方财富资讯",
-     "zh": "12月28日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
-    },
-    {
      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
      "pubDate": "Sun, 27 Dec 2026 21:54:00 GMT",
@@ -2392,6 +2344,54 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Trump says chip bill would lead to 'inevitable' Chinese attack on Taiwan: report"
+    },
+    {
+     "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+     "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+     "pubDate": "Sun, 27 Dec 2026 18:29:00 GMT",
+     "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+     "source": "MarketWatch",
+     "zh": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway."
+    },
+    {
+     "title": "制造强国建设步伐坚定有支撑",
+     "link": "http://www.eeo.com.cn/2026/1228/1142694.shtml",
+     "pubDate": "Mon, 28 Dec 2026 01:26:29 +0800",
+     "summary": "■寇佳丽 近日，由中国工程院与国家制造强国建设战略咨询委员会联合发布的《2026中国制造强国发展指数报告》披露，从2012年到2025年，中国制造强国发展指数排名跃居全球第三，实现了从制造大国向制造强国的跃升。 这一跃升并非偶然。我国制造强国建设步伐坚定、成果丰硕，其背后是政策精准供给、产业结构优化升级、创新链产业链深度对接、各类企业协同发展的有力支撑。 首先，从顶层设计到细分领域行业规划、...",
+     "source": "经济观察网",
+     "zh": "制造强国建设步伐坚定有支撑"
+    },
+    {
+     "title": "公示",
+     "link": "http://www.eeo.com.cn/2026/1228/1142693.shtml",
+     "pubDate": "Mon, 28 Dec 2026 01:26:27 +0800",
+     "summary": "为做好驻地方新闻采编工作，《证券日报》社有限责任公司通过严格考察、审查，录用以下人员并拟派驻至各地从事新闻采编工作。于2026年12月28日至2027年1月4日期间进行公示，如有异议请致电《证券日报》社有限责任公司。 拟派驻人员：江苏地区李亚男、毕凤杰，浙江地区戚辰琪，宁波地区吴奕萱、王楠。 联系电话：010-83251817/010-83251700 《证券日报》社有限责任公司 2026年12月28日",
+     "source": "经济观察网",
+     "zh": "公示"
+    },
+    {
+     "title": "让词元券红利落到真实场景中",
+     "link": "http://www.eeo.com.cn/2026/1228/1142692.shtml",
+     "pubDate": "Mon, 28 Dec 2026 01:26:24 +0800",
+     "summary": "■苏诗钰 近日，《成都市词元券实施方案（试行）》正式印发，根据方案，单个主体词元券支持额度不超过实际购买金额30%（小微企业不超过50%）、全年最高200万元，全市每年发放词元券总额不超过1亿元。此前，江苏省级层面已推出词元券，苏州、常州等地陆续启动相关申报，支持企业、高校、科研机构及一人公司（OPC）等主体采购词元服务。 梳理各地文件可以看到，政策普遍遵循按需使用、全程溯源、据实结算原则，要求调...",
+     "source": "经济观察网",
+     "zh": "让词元券红利落到真实场景中"
+    },
+    {
+     "title": "房地产回稳态势增强 基础性制度建设取得进展",
+     "link": "http://www.eeo.com.cn/2026/1228/1142691.shtml",
+     "pubDate": "Mon, 28 Dec 2026 01:26:19 +0800",
+     "summary": "2026年，房地产发展新模式稳步构建，房地产市场回稳态势增强，房地产行业逐步摆脱过去以规模扩张为主的发展路径，探索更加注重品质和可持续性的发展方式。 12月23日至24日召开的全国住房城乡建设工作会议提出，着力推动房地产高质量发展，不断提高人民群众居住水平。随着制度建设持续推进、住房市场交易结构加快调整、房地产企业经营方式转变，房地产高质量发展基础进一步夯实。展望未来，行业将逐步实现平稳转型，迈向更...",
+     "source": "经济观察网",
+     "zh": "房地产回稳态势增强 基础性制度建设取得进展"
+    },
+    {
+     "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+     "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+     "pubDate": "Sun, 27 Dec 2026 17:00:00 GMT",
+     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+     "source": "MarketWatch",
+     "zh": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart"
     }
    ]
   },

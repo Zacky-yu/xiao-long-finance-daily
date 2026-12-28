@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/28 22:12:07",
+ "generated_at": "2026/12/28 22:32:00",
  "recent_days": 7,
  "industries": [
   {
@@ -26,6 +26,14 @@ window.INDUSTRY_DATA = {
      "zh": "手搓“豆包手机”iPhone版！40B模型本地可跑"
     },
     {
+     "title": "刚刚，中国第一家年销百万的新势力诞生了",
+     "link": "https://www.qbitai.com/2026/12/519965.html",
+     "pubDate": "Mon, 28 Dec 2026 11:49:55 +0000",
+     "summary": "在慢行业里做确定的事",
+     "source": "量子位",
+     "zh": "刚刚，中国第一家年销百万的新势力诞生了"
+    },
+    {
      "title": "直击上海海思首届开发者大会：轻智能时代，如何让AI走进百亿IoT终端？",
      "link": "https://zhidx.com/p/624355.html",
      "pubDate": "Mon, 28 Dec 2026 19:45:09 +0800",
@@ -42,12 +50,28 @@ window.INDUSTRY_DATA = {
      "zh": "DeepSeek研究员：别“大睡”了，明年AI强到难以想象"
     },
     {
+     "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+     "link": "https://www.qbitai.com/2026/12/519961.html",
+     "pubDate": "Mon, 28 Dec 2026 09:56:53 +0000",
+     "summary": "",
+     "source": "量子位",
+     "zh": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布"
+    },
+    {
      "title": "What Is a Decision Model? How It Works, Best Models and Limits",
      "link": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
      "pubDate": "Mon, 28 Dec 2026 09:55:58 +0000",
      "summary": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail. The post What Is a Decision Model? How It Works, Best Models and Limits appeared",
      "source": "MarkTechPost",
      "zh": "What Is a Decision Model? How It Works, Best Models and Limits"
+    },
+    {
+     "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
+     "link": "https://www.qbitai.com/2026/12/519952.html",
+     "pubDate": "Mon, 28 Dec 2026 09:03:02 +0000",
+     "summary": "工业仿真迎来Scaling新维度",
+     "source": "量子位",
+     "zh": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环"
     },
     {
      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
@@ -106,22 +130,6 @@ window.INDUSTRY_DATA = {
      "zh": "物理AI该Scale什么？通吃12大领域，物理仿真的「大一统」来了？"
     },
     {
-     "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
-     "link": "https://www.qbitai.com/2026/12/519893.html",
-     "pubDate": "Mon, 28 Dec 2026 03:59:39 +0000",
-     "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
-     "source": "量子位",
-     "zh": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案"
-    },
-    {
-     "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
-     "link": "https://www.qbitai.com/2026/12/519889.html",
-     "pubDate": "Mon, 28 Dec 2026 02:58:09 +0000",
-     "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
-     "source": "量子位",
-     "zh": "20%任务吃掉80%Token预算！大模型算账指南来了"
-    },
-    {
      "title": "VLA一直在绕弯路！具身学习新范式RoLT：标准VLM+极简设计就够了",
      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752887&idx=3&sn=fcab70ecf0272b675382488d8921d859",
      "pubDate": "Mon, 28 Dec 2026 10:32:00 +0800",
@@ -144,14 +152,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "中国AI被美国榜坑惨！换张中国考卷，14万帧级铁证让它现原形"
-    },
-    {
-     "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
-     "link": "https://www.qbitai.com/2026/12/519877.html",
-     "pubDate": "Mon, 28 Dec 2026 00:37:34 +0000",
-     "summary": "6天时间，从弱BSD干到强BSD",
-     "source": "量子位",
-     "zh": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求"
     },
     {
      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -610,6 +610,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Tesla (TSLA) needs 483,900 Q4 deliveries to match its 2023 record",
+     "link": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/",
+     "pubDate": "Mon, 28 Dec 2026 14:14:48 +0000",
+     "summary": "Tesla (TSLA) has to deliver 483,900 vehicles in the fourth quarter just to match its annual delivery record. That record is from 2023. Wall Street’s consensus for Tesla’s Q4 2026 deliveries is 479,600, which would leave it about 4,300 short for the year. Either way, Tesla is on track for its first y",
+     "source": "Electrek",
+     "zh": "Tesla (TSLA) needs 483,900 Q4 deliveries to match its 2023 record"
+    },
+    {
      "title": "Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery",
      "link": "https://electrek.co/2026/12/28/powerful-plugboat-new-electric-tug-packs-over-7000-hp-and-a-6-mwh-battery/",
      "pubDate": "Mon, 28 Dec 2026 13:50:22 +0000",
@@ -720,14 +728,6 @@ window.INDUSTRY_DATA = {
      "summary": "While many American trucking fleets continue to wait for someone else to start delivering its semi trucks at scale, 4 Gen Logistics is gettin’ the goods with the deployment of twenty new Volvo VNR Electric semi trucks at Port of Long Beach. more…",
      "source": "Electrek",
      "zh": "There’s more than one way to electrify trucking: Volvo Electric semis get to work"
-    },
-    {
-     "title": "Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive",
-     "link": "https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive/",
-     "pubDate": "Sun, 27 Dec 2026 14:19:55 +0000",
-     "summary": "With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on non-electrified lines, Siemens’ new Vectron X Dual Mode locomotives are a huge efficiency win, allowing operators move cargo from electrified mainlines on to industr",
-     "source": "Electrek",
-     "zh": "Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive"
     },
     {
      "title": "VinFast Will Give You A Free E-Bike If You Buy A VF8 (You Still Shouldn't)",
@@ -1202,6 +1202,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026",
+     "link": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026",
+     "pubDate": "Mon, 28 Dec 2026 14:22:49 +0000",
+     "summary": "NASA's Artemis III Space Launch System \"short stack\" is rolled out to Kennedy Space Center's Launch Pad 39B for a tanking test on Dec. 28, 2026.",
+     "source": "Space.com",
+     "zh": "'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026"
+    },
+    {
      "title": "The 10 best sci-fi movies of 2026: From 'Dune' to 'Project Hail Mary'",
      "link": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-movies-of-2026-from-dune-to-project-hail-mary",
      "pubDate": "Mon, 28 Dec 2026 14:00:00 +0000",
@@ -1288,14 +1296,6 @@ window.INDUSTRY_DATA = {
      "summary": "On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica. Here's why it matters to this day.",
      "source": "Space.com",
      "zh": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica"
-    },
-    {
-     "title": "Our 6 favorite astrophotos of 2026, captured by you",
-     "link": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
-     "pubDate": "Sun, 27 Dec 2026 13:00:00 +0000",
-     "summary": "From northern lights dancing above a Boeing Dreamliner to totality over Greenland, we celebrate some of the most spectacular images shared by our readers and contributors this year.",
-     "source": "Space.com",
-     "zh": "Our 6 favorite astrophotos of 2026, captured by you"
     },
     {
      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
@@ -1658,6 +1658,62 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "AI改单？金蝶让客户先关掉自动付款，钱还是被划走了",
+     "link": "https://www.huxiu.com/article/4917820.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 22:23:36 +0800",
+     "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 12月27日，乌鲁木齐公安通报一家企业对公账户一夜之间被划走数百笔资金，同一天杭州银行发提示，让企业排查银企直联前置机。银行核心系统没被攻破，钱却出了账。攻击者进的是企业自己的ERP、OA，在数字签名之前改掉收款人和金额，再借企业已有的电子章发给银行；银行验章通过，付款就自动放行。这笔账要回到签名之前去看：谁接触服务器，谁握着免按键的U盾，谁能在银行网银端再按一次确认。 银行没丢章，钱是怎么从一笔合规指令里出去的 12月27日，乌鲁木齐市公安局网络安全保卫支队在公众号上发了一段警情：乌市一家企业报警，12月22日18时到23日11时",
+     "source": "虎嗅",
+     "zh": "AI改单？金蝶让客户先关掉自动付款，钱还是被划走了"
+    },
+    {
+     "title": "被锁在实验室里的RSI",
+     "link": "https://www.huxiu.com/article/4917821.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 22:22:09 +0800",
+     "summary": "本文来自微信公众号： 未尽研究 ，作者：未尽研究 递归自我改进（RSI）正伴随着2027年呼啸而来，前沿AI实验室却开始点刹。 问题已经超越了今年夏天OpenAI智能体意外攻击HuggingFace这一里程碑事件。安全瓶颈正在将前沿AI推入一场困境。面对激烈的竞争，没有一家实验室敢单方面放缓研发，也无法确信竞争对手会同步放缓；但如果研发投入持续加码，最前沿的模型能力却无法向用户开放，巨额投入就难以转化为商业收入。 这场困境可能贯穿2027年全年，并重新定义前沿AI的竞争重点，也将改变中美AI差距的衡量方式。 两份“失控”报告 Anthropic与OpenAI暂时处于“休兵”状态。Anthrop",
+     "source": "虎嗅",
+     "zh": "被锁在实验室里的RSI"
+    },
+    {
+     "title": "音乐会在赚当场的钱，完整剧集在还制作债",
+     "link": "https://www.huxiu.com/article/4917817.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 22:17:57 +0800",
+     "summary": "本文来自微信公众号： 我即风口我即方位 ，作者：癫峰玩家Gara大大 一、两份曲目单：一边卖存量记忆，一边背记忆负债 2026年3月，上海交通银行前滩31演艺中心，《剧强音》音乐剧明星音乐会。这是它全国巡演的首站，3月6日至8日连演三天，六位活跃于伦敦西区与百老汇的国际演员、16位乐手组成的现场乐队，曲目全部甄选西方经典剧目选段。 作者摄：上海交通银行前滩31演艺中心，《剧强音》音乐剧明星音乐会展板（2026年3月6—8日） 曲目单：Act I 15首、Act II 14首，共29首，全部来自《马戏之王》《妈妈咪呀》《汉密尔顿》《怪物史莱克》《魔法坏女巫》《剧院魅影》《悲惨世界》等早已上演多年",
+     "source": "虎嗅",
+     "zh": "音乐会在赚当场的钱，完整剧集在还制作债"
+    },
+    {
+     "title": "那就跟我回文学院吧：我们呼唤“不合时宜”的权力",
+     "link": "https://www.huxiu.com/article/4917818.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 22:17:36 +0800",
+     "summary": "本文来自微信公众号： 知著网 ，作者：卢思，原文标题：《那就跟我回文学院吧——我们呼唤“不合时宜”的权力》 「这像是一场集体参与的葬礼，凭吊的不只是校园里的青春，还有一个个可以为一句诗动容，为一个问题争论，为心中的理想坚持，在现实面前不肯妥协的我们。」 >>> 写满的笔记和泛黄堆积的手写信件； 教学楼前悬挂着的带有岁月痕迹的牌匾； 投影仪上那首耳熟能详的诗，意象简单但意味万千； 还有白发苍苍的教授站在讲台前，用自己前半生的经验讲述两三行字句时的共鸣与哽咽…… （“跟我回文学院吧”） 最近，一篇篇“外面的世界太残酷了，跟我回文学院吧”的帖子在社交媒体上引发了广泛的共鸣。那些关于课堂、校园与文学的",
+     "source": "虎嗅",
+     "zh": "那就跟我回文学院吧：我们呼唤“不合时宜”的权力"
+    },
+    {
+     "title": "AI巨头毁灭文明，有人却在拯救互联网记忆",
+     "link": "https://www.huxiu.com/article/4917816.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 22:13:13 +0800",
+     "summary": "本文来自微信公众号： 酷玩实验室 ，作者：酷玩实验室，原文标题：《AI巨头毁灭文明，有人却在拯救互联网记忆！》 01：数字衰退 AI突飞猛进的时候，人类文明却在遭受毁灭。 毫不夸张地说，这种毁灭既是精神上的，也是物理上的。 Anthropic大搞“焚书坑儒”的事情，沸沸扬扬已经吵了大半年，这个代号为“巴拿马计划”的秘密项目，旨在世界范围内收集巨量实体书扫描以供大模型训练。 “不希望外界知道” 问题在于，在喂给AI后，所有书都被彻底销毁，甚至可以这么说，在扫描前，这些书都是直接被切开书脊的，根本就没想过要保留这些文明结晶（很多都是孤本）。 前情提要完后，最近韩国媒体又调查出了许多书籍的具体来源与",
+     "source": "虎嗅",
+     "zh": "AI巨头毁灭文明，有人却在拯救互联网记忆"
+    },
+    {
+     "title": "智界郭锐回应海口马拉松计时车起跑滞留：工作人员不熟悉卡片钥匙操作方式，智界 RX 是完全没问题的！",
+     "link": "https://www.ithome.com/1/048/781.htm",
+     "pubDate": "Mon, 28 Dec 2026 14:12:48 GMT",
+     "summary": "IT之家 12 月 28 日消息，2026 海口马拉松 12 月 27 日 7:30 在海口日月广场起跑，一辆担任计时任务的智界 RX 发令枪响后短时滞留在起跑路段中央，赛后相关画面在社交平台传播并引发关注。 智界汽车董事长兼首席执行官郭锐今晚在微博表示，此事由于工作人员不熟悉卡片钥匙的操作方式。 在这里也提醒大家，使用卡片钥匙， 需要放置在左前无线充电区并踩下制动踏板，才可以启动车辆 。智界 RX 是完全没问题的！ IT之家注意到，“海口马拉松”官方账号在相关视频评论区回应称，赛事方对计时车故障问题深表歉意，将积极整改，现场未发生安全事故。 相关阅读： 《 海口马拉松智界 RX 计时车起跑滞",
+     "source": "IT之家",
+     "zh": "智界郭锐回应海口马拉松计时车起跑滞留：工作人员不熟悉卡片钥匙操作方式，智界 RX 是完全没问题的！"
+    },
+    {
+     "title": "英伟达研究员透露公司正研发 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布",
+     "link": "https://www.ithome.com/1/048/780.htm",
+     "pubDate": "Mon, 28 Dec 2026 14:07:19 GMT",
+     "summary": "IT之家 12 月 28 日消息，英伟达正持续发力开放权重（open-weight）AI 模型领域，其预训练研究员乔治 · 格里戈列夫（George Grigorev）在 MTS Markets 当地时间 12 月 28 日发布于 X 平台的采访中透露，公司正在研发一款旗舰级大模型，预计将于明年晚些时候推出。 格里戈列夫在采访中证实， 这款正在开发中的旗舰级 Nemotron 模型总参数量约为 2 万亿，其中每次激活的参数量约为 1000 亿。 该模型将采用稀疏混合专家（sparse MoE）架构。通过为每个 Token 仅激活总计 2 万亿参数中的 1000 亿参数，英伟达可以在不引入全稠密",
+     "source": "IT之家",
+     "zh": "英伟达研究员透露公司正研发 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布"
+    },
+    {
      "title": "东北第一城，“单挑”长三角",
      "link": "https://www.huxiu.com/article/4917815.html?f=rss",
      "pubDate": "Mon, 28 Dec 2026 22:05:22 +0800",
@@ -1674,6 +1730,14 @@ window.INDUSTRY_DATA = {
      "zh": "Energy storage had a big 2026. Its future looks even brighter."
     },
     {
+     "title": "TCL 115C12M 上市：超大尺寸 SQD-Mini LED 电视，5184 万象分区 II，XDR6500，69999 元",
+     "link": "https://www.ithome.com/1/048/779.htm",
+     "pubDate": "Mon, 28 Dec 2026 14:00:53 GMT",
+     "summary": "IT之家 12 月 28 日消息，TCL 现已在电商平台销售超大尺寸 SQD-Mini LED 电视 115C12M。这一型号拥有 5,184 个第二代万象分区，XDR 亮度 6500nits， 上市价 69999 元 。 该型号搭载第二代 SQD-Mini LED 技术，通过光回收系统实现 30% 发光效率改进，同时 SQD 超级量子点材料的改进让光谱纯净度提升 24%。 其色域 100% BT.2020，色偏 ΔE＜0.99，全屏色纯度 95%；支持 38bit 动态调光；搭载新一代 TSR AI 光色同控芯片；原生支持 4K 150Hz，提供至高 300Hz 游戏模式；配备 B&amp;",
+     "source": "IT之家",
+     "zh": "TCL 115C12M 上市：超大尺寸 SQD-Mini LED 电视，5184 万象分区 II，XDR6500，69999 元"
+    },
+    {
      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
      "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
      "pubDate": "Mon, 28 Dec 2026 14:00:34 +0000",
@@ -1682,12 +1746,12 @@ window.INDUSTRY_DATA = {
      "zh": "Pigeons in mo-cap gear show how attention spreads predator alerts"
     },
     {
-     "title": "这届智驾供应商，做起了“两轮车”生意",
-     "link": "https://www.huxiu.com/article/4917813.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 21:59:21 +0800",
-     "summary": "本文来自微信公众号： 汽车之心 ，作者：苏佳灵 这两年，智能汽车产业链上的熟面孔，开始出现在汽车之外的牌桌上。 禾赛、法雷奥、福瑞泰克、斑马智能，纷纷入局两轮车赛道。 今年3月，禾赛的纯固态激光雷达FTX拿下小牛全新两轮车型的定点。 9月，法雷奥的高级骑行辅助系统，在春风动力旗下极核的电摩上量产。 四维图新旗下杰发科技的仪表芯片方案，也装进了张雪机车的820RR和500RR。 现在，骑车途中想喝杯咖啡，可以直接问小牛电动的灵犀AIOS，「找一家附近人少的咖啡店」。小电驴理解需求后，就能提供相应的导航服务。这套系统，由小牛与斑马智能合作打造。 爱玛黑翼旗舰电摩的部分版本，搭载上海海思AI视觉芯片",
-     "source": "虎嗅",
-     "zh": "这届智驾供应商，做起了“两轮车”生意"
+     "title": "月之暗面 Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度",
+     "link": "https://www.ithome.com/1/048/778.htm",
+     "pubDate": "Mon, 28 Dec 2026 13:56:39 GMT",
+     "summary": "IT之家 12 月 28 日消息，12 月 22 日，月之暗面推出首个 Flash 模型 Kimi 3.2 Flash。 月之暗面今日宣布，Kimi K3.2 Flash 模型 API 正式上线 Kimi 开放平台， 支持 5 档推理强度 （low、medium、high、xhigh 和 max）。 官方表示，考虑到 max 档位为了追求最高性能，可能会过度思考，推荐默认使用 medium 或 high，仅在最具挑战性的复杂任务中使用 xhigh 或 max。 价格方面，Kimi K3.2 Flash 模型每百万 token 输入 2 元，输出 8 元；命中缓存的输入 0.04 元，相比未命中",
+     "source": "IT之家",
+     "zh": "月之暗面 Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度"
     },
     {
      "title": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don&apos;t Worry About the Vase)",
@@ -1698,76 +1762,28 @@ window.INDUSTRY_DATA = {
      "zh": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don&apos;t Worry About the Vase)"
     },
     {
-     "title": "DeepSeek研究员：今年来了很多华为卡，“大睡”无异于慢性自杀",
-     "link": "https://www.huxiu.com/article/4917812.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 21:54:15 +0800",
-     "summary": "本文来自微信公众号： 大橘财经 ，作者：万肇生 “我或许还宝刀未老，但这个时代的人们已经不用刀了。”12月27日晚，刘胜与在自己个人公众号上发布的年终总结中，写下了这句话。 今年夏天，刘胜与还可以花上一天时间设计一个算子，再用一天编写代码、半天调试，以及两三天优化性能。几个月后，这位DeepSeek研究员正在教人工智能如何接手自己的工作。 9月，刘胜与的一篇长文《我不得不把才华埋葬在昨天》刷屏AI圈，彼时他在文章中提到，面对AI能力的快速进步，自己未来不至于会“失业”，但可能必须要“转业”。 而现在，他认为AI的海啸逐渐吞没越来越多的领域，但自己作为研究员还不能“大睡”。他还预测在2027年，",
-     "source": "虎嗅",
-     "zh": "DeepSeek研究员：今年来了很多华为卡，“大睡”无异于慢性自杀"
-    },
-    {
-     "title": "为什么网红在大规模破产，科技公司却在大搞自媒体？",
-     "link": "https://www.huxiu.com/article/4917811.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 21:51:05 +0800",
-     "summary": "本文来自微信公众号： 不懂经 ，作者：不懂经也叔的Rust 在前两天的文章中，我们谈了一个话题，网红阶层的破产，象征着一个时代的终结。这个事其实还有另外一面，也很值得琢磨。今天再接着上次的文章深入探讨一下。 之前的文章重点分享了美国杂志《The Cut》的一份访谈，《破产网红阶层的自白》，报道里有两个细节，很说明网红现在面临的问题。 美妆博主Maya参加今年二月的纽约时装周，在梅西百货刷卡买了条5000美元的绿色设计师礼服，留着吊牌穿完活动再退回商场，秋季时装周又自己掏了8000美元雇摄影和妆发团队。她今年接的合作比两年前翻了一倍，收入却只剩一半，现在靠每个月刷丈夫6000美元的信用卡硬撑。 ",
-     "source": "虎嗅",
-     "zh": "为什么网红在大规模破产，科技公司却在大搞自媒体？"
-    },
-    {
-     "title": "《喜人3》《笑声大会》年末“对打”，2026喜综如何集体破局？",
-     "link": "https://www.huxiu.com/article/4916866.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 21:50:09 +0800",
-     "summary": "作者：星野，编辑：美圻，题图来自：AI生成 临近2026年收官，综艺市场最热闹的依然是喜综。 12月25日，爱奇艺原创喜剧综艺《一年一度笑声大会》开播，与热播中的腾讯视频《喜人奇妙夜3》正面撞档。继暑期档脱口秀节目交锋之后，&ldquo;腾爱&rdquo;在喜综赛道再度上演&ldquo;同台打擂&rdquo;。 这种高热度与争议并存的状态，贯穿了整个2026年。虽然综艺市场整体缩水，但长视频平台对喜剧的投入依然不减。为了打破&ldquo;综N代&rdquo;创作瓶颈，化解观众的审美疲劳，各家都在想方设法求新求变。表面上是针锋相对的激烈竞争，背后是一场联手找寻出路的集体破局。 2026年也是被称",
-     "source": "虎嗅",
-     "zh": "《喜人3》《笑声大会》年末“对打”，2026喜综如何集体破局？"
-    },
-    {
-     "title": "OpenAI初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
-     "link": "https://www.huxiu.com/article/4917810.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 21:47:32 +0800",
-     "summary": "本文来自微信公众号： 量子位 ，作者：关注前沿科技 具身智能的行业明灯OpenAI，又来语不惊人死不休了。 大圣诞的，OpenAI副总裁、消费级硬件负责人、早期机器人研究负责人Peter Welinder还不忘上网扔炸弹： 我没想到，我们最终会通过把机器人工程师的工作自动化，来实现通用机器人。 这话什么意思呢？ 简单来说就是，过去十年，具身社区之所以大举转向基于学习（Learning-based）的机器人范式，很大程度上是因为传统机器人学难以泛化。 每换一个任务、一个场景，都得工程师重新写代码、调参数。 可随着大模型编程能力愈来越强，它恰好就补上了传统机器人学缺的泛化性。 大模型可以像过去的机",
-     "source": "虎嗅",
-     "zh": "OpenAI初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码"
-    },
-    {
-     "title": "TCL SQD-Mini LED 电视 115X11M 上线：20736 万象分区，XDR10000",
-     "link": "https://www.ithome.com/1/048/775.htm",
-     "pubDate": "Mon, 28 Dec 2026 13:42:36 GMT",
-     "summary": "IT之家 12 月 28 日消息，TCL 现已在电商平台上架新一代 SQD-Mini LED 电视“机皇”115X11M。这一型号 拥有 20,736 个第二代万象分区 ， XDR 亮度达 10000nit ，预计将在明日正式发布。 得益于万象分区背光、SQD 超级量子点材料的升级，115X11M 实现了 30% 的光效提升 、 24% 的光谱纯净度提升 。 其 色域达 100% BT.2020 ，分辨率 4K UHD， 原生刷新率 150Hz ，支持双频 Wi-Fi 连接，提供 4 个 HDMI 2.1、1 个 USB 5Gbps、2 个 USB 480Mbps、1 个 RJ-45，另有 A",
+     "title": "DRAM 直接堆叠在 GPU 上，消息称 SK 海力士明年拟推出 sHBM 样品",
+     "link": "https://www.ithome.com/1/048/777.htm",
+     "pubDate": "Mon, 28 Dec 2026 13:49:33 GMT",
+     "summary": "IT之家 12 月 28 日消息，据韩国经济新闻今日报道，在存储半导体行业的领先地位之争中，焦点正从高带宽内存（HBM）转向“3D 堆叠 DRAM”。继三星电子和美光科技之后，SK 海力士也加入了该技术的研发竞争。这项技术的核心在于 将 DRAM 直接堆叠在 GPU 之上 。 业内人士 28 日透露，SK 海力士将其 3D 堆叠 DRAM 命名为“sHBM”。该公司目前正在其位于忠清北道清州市的尖端封装工厂（P&amp;T6）内安装相关设备，以验证 sHBM 的性能，并计划于明年推出原型产品。 IT之家注意到，三星电子将其版本命名为“zHBM”，而美光科技则将其产品称为“垂直 HBM（vHBM",
      "source": "IT之家",
-     "zh": "TCL SQD-Mini LED 电视 115X11M 上线：20736 万象分区，XDR10000"
+     "zh": "DRAM 直接堆叠在 GPU 上，消息称 SK 海力士明年拟推出 sHBM 样品"
+    },
+    {
+     "title": "华为应用市场面向开发者推出“预约 1v1 专家沟通服务”，提升上架效率",
+     "link": "https://www.ithome.com/1/048/776.htm",
+     "pubDate": "Mon, 28 Dec 2026 13:49:19 GMT",
+     "summary": "IT之家 12 月 28 日消息，HarmonyOS 开发者今日宣布，为帮助开发者更清晰地理解应用审核指南、规则理念及相关要求，提升应用上架效率，华为应用市场正式面向开发者推出“预约 1v1 专家沟通服务”。 IT之家从官方介绍获悉，若开发者需探讨审核指南 / 规则理念，或希望通过提前研讨规划提升通过率，可申请预约 1v1 专家沟通服务。申请通过后，审核专家将通过 华为云会议 展开深度交流。 预约场次 2026 年 1 月 6 日-1 月 7 日：1 月 4 日下午 18:00 之前提交申请 2026 年 1 月 20 日-1 月 21 日：1 月 6 日上午 9:00-1 月 18 日下午 ",
+     "source": "IT之家",
+     "zh": "华为应用市场面向开发者推出“预约 1v1 专家沟通服务”，提升上架效率"
     },
     {
      "title": "OpenSSH 10.7 Released",
      "link": "https://www.openssh.org/releasenotes.html",
      "pubDate": "Mon, 28 Dec 2026 13:41:43 +0000",
-     "summary": "Article URL: https://www.openssh.org/releasenotes.html Comments URL: https://news.ycombinator.com/item?id=51087429 Points: 20 # Comments: 1",
+     "summary": "Article URL: https://www.openssh.org/releasenotes.html Comments URL: https://news.ycombinator.com/item?id=51087429 Points: 97 # Comments: 8",
      "source": "Hacker News",
      "zh": "OpenSSH 10.7 Released"
-    },
-    {
-     "title": "Aptera 三轮太阳能电动车实测：树荫下发电功率直接腰斩",
-     "link": "https://www.ithome.com/1/048/774.htm",
-     "pubDate": "Mon, 28 Dec 2026 13:39:31 GMT",
-     "summary": "IT之家 12 月 28 日消息，据外媒 InsideEVs 于美国东部时间 12 月 28 日报道，Top Gear Tech 主持人杰克 · 斯卡利特（Jack Scarlett）近日驾驶 Aptera 三轮太阳能电动车前往南加州沙漠进行了过夜露营实测，展示了这款车在真实道路场景下的太阳能自充电潜力。 在测试途中， 仅仅是将车辆挪出棕榈树阴影，太阳能板的发电功率便从 87 瓦翻倍增至 200 瓦，而在加州阳光下停留一个下午所发的电号称可提供约 20 英里（约 32.2 公里）的额外续航。 根据 Aptera 事后从车辆提取的数据，该车在测试首日共发电 2 kWh（2 度电）—— 考虑到斯卡",
-     "source": "IT之家",
-     "zh": "Aptera 三轮太阳能电动车实测：树荫下发电功率直接腰斩"
-    },
-    {
-     "title": "摩尔线程拟发布 MTT S6000 等多款新品，应用于 AI 大模型训练、推理等",
-     "link": "https://www.ithome.com/1/048/773.htm",
-     "pubDate": "Mon, 28 Dec 2026 13:35:38 GMT",
-     "summary": "IT之家 12 月 28 日消息，摩尔线程今晚公告称，拟在 2026 摩尔线程 MUSA 开发者大会（12 月 29 日至 30 日在北京中关村国际创新中心举行）发布应用于 AI 大模型训练、推理等场景的新产品。 IT之家附新产品基本情况及进展： MTT S6000 及相关 AI 基础设施产品 MTT S6000 系继公司 MTT S5000 后的新一代驱动 AI 基础设施核心算力的旗舰级 GPU，主要面向云端大模型训练、推理等 AI 应用场景。产品覆盖训练和推理，支撑大规模参数模型训练，并满足大模型复杂推理高吞吐需求。基于 MTT S6000，公司构建了从智算卡、智算服务器、超节点到智算集群",
-     "source": "IT之家",
-     "zh": "摩尔线程拟发布 MTT S6000 等多款新品，应用于 AI 大模型训练、推理等"
-    },
-    {
-     "title": "三星首款耳挂式无线入耳耳机 Galaxy Buds Active 外观曝光",
-     "link": "https://www.ithome.com/1/048/772.htm",
-     "pubDate": "Mon, 28 Dec 2026 13:31:02 GMT",
-     "summary": "IT之家 12 月 28 日消息，据 SamMobile 今日报道，三星未发布的 Galaxy Buds Active 无线耳机外观图流出；该产品型号为 SM-R545，采用耳挂式入耳设计，提供米色与黑色两款配色。 据报道，耳机主体为入耳式耳塞结构，外侧连接绕耳塑料耳挂，图中可见多麦克风设计； 每只耳机外侧平面将作为触控区域 ，用于播放控制。 IT之家此前报道，Galaxy Buds Active 已通过蓝牙技术联盟认证，认证信息显示型号为 SM-R545。此前爆料信息称，该耳机支持主动降噪、环境音模式、360 度音频、Auracast 蓝牙广播音频、触控操作、IP68 级防尘防水、设备自动切",
-     "source": "IT之家",
-     "zh": "三星首款耳挂式无线入耳耳机 Galaxy Buds Active 外观曝光"
     },
     {
      "title": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)",
@@ -1778,28 +1794,12 @@ window.INDUSTRY_DATA = {
      "zh": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)"
     },
     {
-     "title": "渣打银行亚洲多地网银再度服务中断，官方称“与安全事件无关”",
-     "link": "https://www.ithome.com/1/048/771.htm",
-     "pubDate": "Mon, 28 Dec 2026 13:18:43 GMT",
-     "summary": "IT之家 12 月 28 日消息，据彭博社当地时间 12 月 28 日报道，渣打银行（Standard Chartered Plc）在新加坡、中国香港和马来西亚的网上银行服务于当地时间周一出现中断，这家银行近期正持续应对数字服务故障问题。 渣打银行在一份声明中表示：“我们目前正遭遇技术故障，影响部分市场的一些银行服务访问。截至目前的调查显示，该问题与安全事件无关。” 渣打银行周一同时强调，保护客户并维持银行服务的韧性仍是其首要任务。 本月早些时候，渣打银行曾在检测到“异常”活动后，在一个周末暂停了亚洲和非洲多个市场的手机银行与网上银行服务，以控制潜在影响。根据网络故障监测平台 Downdete",
-     "source": "IT之家",
-     "zh": "渣打银行亚洲多地网银再度服务中断，官方称“与安全事件无关”"
-    },
-    {
      "title": "微软将 AI 辅助开发的照片应用称之为 VibePhotos",
      "link": "https://www.solidot.org/story?sid=86278",
      "pubDate": "Mon, 28 Dec 2026 21:18:23 +0800",
      "summary": "微软官方博客最近承认 Windows 11 内置的照片应用的图库（Gallery）功能使用 AI 进行了重构，它一开始使用了 Claude Code，之后转向了 GitHub Copilot。对照片应用的逆向工程发现，微软开发者在重构过程中将部分代码命名为 VibePhotos。开发者还将两个源文件称为是 VibePhotosUtilities.cpp 和 VibePhotosSqlPool.cpp。微软用 WinUI 3 重构了照片编辑器，但新的图库功能使用的仍然是 Edge WebView2。",
      "source": "Solidot",
      "zh": "微软将 AI 辅助开发的照片应用称之为 VibePhotos"
-    },
-    {
-     "title": "一汽解放首台固态储氢重卡试制下线：系统储氢量达 43kg，计划 2027 年投入示范运营",
-     "link": "https://www.ithome.com/1/048/770.htm",
-     "pubDate": "Mon, 28 Dec 2026 13:17:53 GMT",
-     "summary": "IT之家 12 月 28 日消息，一汽解放今日宣布，近日，一汽解放首台固态储氢燃料电池商用车样车完成试制下线，标志着企业在多元储氢技术路线上取得关键突破。 据介绍，作为氢能储运领域的前瞻技术，固态储氢具备本征安全、体积储氢密度高等核心优势。不过，固态储氢车载化集成面临热管理耦合、系统轻量化、整车空间适配等多重技术挑战。 项目团队联动储氢材料、燃料电池、高压系统、整车网络、热管理、整车布置等六大专业方向协同攻关： 采用钛基储氢合金方案，实现 5MPa 低压下快速加氢，系统储氢量达 43kg。 攻克吸放氢过程中的热控难题，将吸放氢温区稳定在 5℃-60℃。 优化底盘模块化布置方案，整车轴荷分配偏差",
-     "source": "IT之家",
-     "zh": "一汽解放首台固态储氢重卡试制下线：系统储氢量达 43kg，计划 2027 年投入示范运营"
     },
     {
      "title": "仁信新材上市三年半再融资，押注光学PMMA突围",
@@ -1813,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
      "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
      "pubDate": "Mon, 28 Dec 2026 13:07:00 +0000",
-     "summary": "Article URL: https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/ Comments URL: https://news.ycombinator.com/item?id=51086990 Points: 11 # Comments: 1",
+     "summary": "Article URL: https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/ Comments URL: https://news.ycombinator.com/item?id=51086990 Points: 32 # Comments: 4",
      "source": "Hacker News",
      "zh": "A SpaceX Odyssey: Hacking the Starlink User Terminal"
     },
@@ -1837,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "FastAPI now supports MCP (powered by FastMCP)",
      "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
      "pubDate": "Mon, 28 Dec 2026 12:43:26 +0000",
-     "summary": "Article URL: https://fastapi.tiangolo.com/tutorial/mcp/ Comments URL: https://news.ycombinator.com/item?id=51086720 Points: 21 # Comments: 4",
+     "summary": "Article URL: https://fastapi.tiangolo.com/tutorial/mcp/ Comments URL: https://news.ycombinator.com/item?id=51086720 Points: 31 # Comments: 7",
      "source": "Hacker News",
      "zh": "FastAPI now supports MCP (powered by FastMCP)"
     },
@@ -1845,9 +1845,17 @@ window.INDUSTRY_DATA = {
      "title": "SomebodyGPT – Humans Replace AI",
      "link": "https://somebodygpt.com/",
      "pubDate": "Mon, 28 Dec 2026 12:39:41 +0000",
-     "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 51 # Comments: 20",
+     "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 103 # Comments: 55",
      "source": "Hacker News",
      "zh": "SomebodyGPT – Humans Replace AI"
+    },
+    {
+     "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+     "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+     "pubDate": "Mon, 28 Dec 2026 12:36:17 +0000",
+     "summary": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211 Comments URL: https://news.ycombinator.com/item?id=51086611 Points: 54 # Comments: 4",
+     "source": "Hacker News",
+     "zh": "Anthropic is stealing researchers' work worldwide–and banning their accounts"
     },
     {
      "title": "A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor (Elisabeth Rosenthal/Washington Post)",
@@ -1888,14 +1896,6 @@ window.INDUSTRY_DATA = {
      "summary": "最近，AI 板块估值集体回调，英伟达股价近乎腰斩，软银自身市值自今夏以来跌去过半，市场开始质疑动辄千亿级的 AI 投入能否兑现回报？这一轮 AI 热潮，会不会只是重演 2000 年的互联网泡沫？",
      "source": "钛媒体",
      "zh": "孙正义到底在害怕什么？"
-    },
-    {
-     "title": "迈瑞、南微、时代天使：中国医械龙头，如何完成从“中国制造”向“全球品牌”的惊险一跃？",
-     "link": "https://www.tmtpost.com/8254758.html",
-     "pubDate": "Mon, 28 Dec 2026 19:40:43 +0800",
-     "summary": "中国医械龙头正在重构增长引擎，探索穿越周期的全球化路径。",
-     "source": "钛媒体",
-     "zh": "迈瑞、南微、时代天使：中国医械龙头，如何完成从“中国制造”向“全球品牌”的惊险一跃？"
     }
    ]
   },
@@ -1905,6 +1905,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "How to stop the endless spinning wheel on your MacBook Pro",
+     "link": "https://www.engadget.com/2354284/how-stop-endless-spinning-wheel-macbook-pro/",
+     "pubDate": "Mon, 28 Dec 2026 14:15:00 +0000",
+     "summary": "Is your MacBook Pro stuck on the spinning beachball? Find out why it happens and try a few easy fixes before you book a trip to the Apple Store.",
+     "source": "Engadget",
+     "zh": "How to stop the endless spinning wheel on your MacBook Pro"
+    },
     {
      "title": "Wyze ‘Muscle Scale’ helps GLP-1 users track muscle vs fat loss for $120",
      "link": "https://9to5google.com/2026/12/28/wyze-muscle-scale-glp-1-users/",
@@ -2106,14 +2114,6 @@ window.INDUSTRY_DATA = {
      "zh": "My top 5 phones of 2026 - Kaloyan"
     },
     {
-     "title": "The sound system setup mistakes you do not want to make",
-     "link": "https://www.engadget.com/2354144/sound-system-setup-mistakes/",
-     "pubDate": "Mon, 28 Dec 2026 01:00:00 +0000",
-     "summary": "Spending more on gear won't fix a poor setup. Find out which common sound system mistakes could be hurting your music and how to correct them.",
-     "source": "Engadget",
-     "zh": "The sound system setup mistakes you do not want to make"
-    },
-    {
      "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
      "link": "https://sspai.com/post/121734",
      "pubDate": "Mon, 28 Dec 2026 07:21:09 +0800",
@@ -2154,60 +2154,92 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Virax Biolabs to implement 1-for-4 reverse stock split amid Nasdaq delisting appeal",
+     "link": "https://seekingalpha.com/news/4686881-virax-biolabs-to-implement-1-forminus-4-reverse-stock-split-amid-nasdaq-delisting-appeal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 09:22:45 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Virax Biolabs to implement 1-for-4 reverse stock split amid Nasdaq delisting appeal"
+    },
+    {
+     "title": "Corgi U.S. Equities 15% Structured Buffer ETF - September Series announces $0.0319 cash dividend, $0.2257 short-term capital gain",
+     "link": "https://seekingalpha.com/news/4686882-corgi-us-equities-15-structured-buffer-etf-september-series-announces-00319-cash-dividend-02257-short-term-capital-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 09:22:09 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi U.S. Equities 15% Structured Buffer ETF - September Series announces $0.0319 cash dividend, $0.2257 short-term capital gain"
+    },
+    {
+     "title": "Trump says he will let export control bill become law without his signature",
+     "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+     "pubDate": "Mon, 28 Dec 2026 14:21:13 GMT",
+     "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+     "source": "CNBC",
+     "zh": "Trump says he will let export control bill become law without his signature"
+    },
+    {
+     "title": "FangDD agrees to acquire online consumer platform for $96M",
+     "link": "https://seekingalpha.com/news/4686869-fangdd-agrees-to-acquire-online-consumer-platform-for-96m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 09:19:24 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "FangDD agrees to acquire online consumer platform for $96M"
+    },
+    {
+     "title": "Corgi FTSE High Yield Corporate Bond ETF declares $0.1988 dividend",
+     "link": "https://seekingalpha.com/news/4686879-corgi-ftse-high-yield-corporate-bond-etf-declares-0_1988-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 09:19:18 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi FTSE High Yield Corporate Bond ETF declares $0.1988 dividend"
+    },
+    {
+     "title": "Corgi U.S. Equities 30% Strctrd Bffr ETF - Aug S declares $0.0428 dividend",
+     "link": "https://seekingalpha.com/news/4686878-corgi-us-equities-30-strctrd-bffr-etf---aug-s-declares-00428-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 09:19:12 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi U.S. Equities 30% Strctrd Bffr ETF - Aug S declares $0.0428 dividend"
+    },
+    {
+     "title": "Corgi US Equities 100% Strctrd Buffer ETF - Aug S declares $0.0712 dividend",
+     "link": "https://seekingalpha.com/news/4686877-corgi-us-equities-100-percent-strctrd-buffer-etf-aug-s-declares-0_0712-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 09:18:36 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi US Equities 100% Strctrd Buffer ETF - Aug S declares $0.0712 dividend"
+    },
+    {
      "title": "FAA bars U.S. commercial flights from Cuba airspace after attack",
      "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-     "pubDate": "Mon, 28 Dec 2026 14:07:55 GMT",
+     "pubDate": "Mon, 28 Dec 2026 14:15:59 GMT",
      "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
      "source": "CNBC",
      "zh": "FAA bars U.S. commercial flights from Cuba airspace after attack"
     },
     {
-     "title": "Corgi 1-3 Year Treasury Bond ETF declares $0.1192 dividend",
-     "link": "https://seekingalpha.com/news/4686860-corgi-1-3-year-treasury-bond-etf-declares-01192-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 09:04:19 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi 1-3 Year Treasury Bond ETF declares $0.1192 dividend"
+     "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+     "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+     "pubDate": "Mon, 28 Dec 2026 14:15:27 GMT",
+     "summary": "Trump said a military facility was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+     "source": "CNBC",
+     "zh": "Trump says U.S. launched a ‘precision strike’ against Cuba"
     },
     {
-     "title": "WisdomTree Target Range Fund declares quarterly distribution of $1.7550",
-     "link": "https://seekingalpha.com/news/4686859-wisdomtree-target-range-fund-declares-quarterly-distribution-of-17550?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 09:03:51 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "WisdomTree Target Range Fund declares quarterly distribution of $1.7550"
+     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+     "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+     "pubDate": "Mon, 28 Dec 2026 14:15:00 GMT",
+     "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+     "source": "MarketWatch",
+     "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
     },
     {
-     "title": "\"WisdomTree Japan Opportunities Fund\n declares quarterly distribution of $0.4568",
-     "link": "https://seekingalpha.com/news/4686858-wisdomtree-japan-opportunities-fund-declares-quarterly-distribution-of-04568?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 09:03:28 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "\"WisdomTree Japan Opportunities Fund\n declares quarterly distribution of $0.4568"
-    },
-    {
-     "title": "Corgi Bloomberg 500 Dividend ETF declares $0.0342 dividend",
-     "link": "https://seekingalpha.com/news/4686857-corgi-bloomberg-500-dividend-etf-declares-00342-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 09:03:13 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi Bloomberg 500 Dividend ETF declares $0.0342 dividend"
-    },
-    {
-     "title": "\"WisdomTree European Opportunities Fund\n declares quarterly distribution of $0.3873\"",
-     "link": "https://seekingalpha.com/news/4686855-wisdomtree-european-opportunities-fund-declares-quarterly-distribution-of-03873?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 09:02:16 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "\"WisdomTree European Opportunities Fund\n declares quarterly distribution of $0.3873\""
-    },
-    {
-     "title": "WisdomTree U.S. Value Fund declares quarterly distribution of $0.6050",
-     "link": "https://seekingalpha.com/news/4686854-wisdomtree-us-value-fund-declares-quarterly-distribution-of-06050?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 09:01:43 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "WisdomTree U.S. Value Fund declares quarterly distribution of $0.6050"
+     "title": "必贝特：聘任翁运幄为公司副总经理",
+     "link": "http://www.eeo.com.cn/2026/1228/1143488.shtml",
+     "pubDate": "Mon, 28 Dec 2026 22:13:26 +0800",
+     "summary": "证券日报网讯12月28日，必贝特发布公告称，公司于2026年12月28日召开的第二届董事会第十四次（临时）会议，审议通过了《关于聘任公司副总经理的议案》，同意聘任翁运幄先生为公司副总经理，任期自本次董事会审议通过之日起至本届董事会任期届满之日止。 （编辑 吴越）",
+     "source": "经济观察网",
+     "zh": "必贝特：聘任翁运幄为公司副总经理"
     },
     {
      "title": "远望谷：董事会审议通过《关于为全资子公司申请授信提供担保的议案》",
@@ -2314,12 +2346,12 @@ window.INDUSTRY_DATA = {
      "zh": "Trump to speak after US strike on Cuba"
     },
     {
-     "title": "Trump says US has launched ‘precision strike’ on Cuba",
+     "title": "US attacks Havana naval base in escalation of pressure campaign",
      "link": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
      "pubDate": "Mon, 28 Dec 2026 13:47:50 GMT",
      "summary": "Cuba denounces ‘limited but completely unjustified attack’",
      "source": "Financial Times",
-     "zh": "Trump says US has launched ‘precision strike’ on Cuba"
+     "zh": "US attacks Havana naval base in escalation of pressure campaign"
     },
     {
      "title": "“把钱放银行最安全”正在崩塌？圣诞3天，全球10国银行连环失守",
@@ -2328,22 +2360,6 @@ window.INDUSTRY_DATA = {
      "summary": "圣诞假期期间，全球银行业接连拉响网络安全警报。从亚洲到欧洲再到南美洲，多家金融机构相继遭遇网络攻击、客户数据泄露及未经授权的资金转账，部分银行被迫紧急关闭网上银行、限制支付服务。 12月27日，加密货币媒体Cointelegraph发布的一份统计显示， 圣诞节前后短短三天内，全球10个国家和地区的银行相继报告网络安全事件或可疑活动。 其中，印度银行暂停线上转账，日本邮储银行确认客户信息泄露，柬埔寨多家银行客户账户遭非法访问，法国巴黎银行旗下保理公司紧急关闭客户门户网站。新加坡马来亚银行也确认遭遇网络攻击，约1160名客户受到影响，其中138名客户发生未经授权的资金转账，涉及金额合计22.7万新",
      "source": "华尔街见闻",
      "zh": "“把钱放银行最安全”正在崩塌？圣诞3天，全球10国银行连环失守"
-    },
-    {
-     "title": "燧原科技：拟使用不超过200000万元闲置募集资金临时补充流动资金",
-     "link": "http://www.eeo.com.cn/2026/1228/1143467.shtml",
-     "pubDate": "Mon, 28 Dec 2026 21:46:12 +0800",
-     "summary": "证券日报网讯12月28日，燧原科技发布公告称，2026年12月25日，公司召开第一届董事会第二十五次会议，审议通过《关于使用部分闲置募集资金临时补充流动资金并开立募集资金临时补流专项账户的议案》，同意公司使用不超过200,000万元（含本数）的闲置募集资金临时补充流动资金，并开立募集资金临时补流专项账户及签署募集资金监管协议，使用期限为自董事会审议通过之日起不超过12个月，本事项无需提交股东会审议。 （编辑 赵...",
-     "source": "经济观察网",
-     "zh": "燧原科技：拟使用不超过200000万元闲置募集资金临时补充流动资金"
-    },
-    {
-     "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-     "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-     "pubDate": "Mon, 28 Dec 2026 13:45:44 GMT",
-     "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
-     "source": "CNBC",
-     "zh": "Trump says U.S. launched a ‘precision strike’ against Cuba"
     },
     {
      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
@@ -2376,22 +2392,6 @@ window.INDUSTRY_DATA = {
      "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
      "source": "CNBC",
      "zh": "From AI bets to oil shocks: turbulent 2026 in six charts"
-    },
-    {
-     "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-     "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-     "pubDate": "Mon, 28 Dec 2026 13:15:00 GMT",
-     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-     "source": "MarketWatch",
-     "zh": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart"
-    },
-    {
-     "title": "银企直连遇袭，为什么只修补企业端的漏洞还不够？",
-     "link": "https://wallstreetcn.com/articles/3789058",
-     "pubDate": "Mon, 28 Dec 2026 21:06:33 +0800",
-     "summary": "银企直连安全事件暴露的风险不止于企业系统。加固企业端有助于减少入侵，但要守住资金安全，银行支付系统还需提升识别客户真实业务意图的能力。 据21世纪经济报道，此前多家支付机构的银企直连端口被入侵，造成企业资金损失。 德邦证券在最新行业周报中指出，本次攻击主要集中在企业系统侧，但也暴露出银行支付系统无法识别客户真实业务意图的问题。该机构认为，金融软硬件基础设施需要针对AI等前沿技术进行革新和升级。 这意味着相关投资需求可能从网络安全产品，延伸至企业核心系统和银行支付基础设施。德邦证券认为，真实的资产损失更容易增强企业建设安全系统的动力。 防线缺口：企业端之外还有支付端 从攻击位置看，企业系统是首先",
-     "source": "华尔街见闻",
-     "zh": "银企直连遇袭，为什么只修补企业端的漏洞还不够？"
     }
    ]
   },
@@ -2624,14 +2624,6 @@ window.INDUSTRY_DATA = {
      "summary": "Many chronic diseases could disappear with lifestyle changes. But policy makers are ignoring people's lack of available time.",
      "source": "Science News",
      "zh": "Following health tips can take up to 22 hours daily. Who has that?"
-    },
-    {
-     "title": "“Galileo” briefly brought science to Broadway",
-     "link": "https://www.sciencenews.org/article/galileo-musical-science-broadway-review",
-     "pubDate": "Mon, 21 Dec 2026 14:20:49 +0000",
-     "summary": "The rock musical fails to hit all the right notes but succeeds where it counts.",
-     "source": "Science News",
-     "zh": "“Galileo” briefly brought science to Broadway"
     }
    ]
   }

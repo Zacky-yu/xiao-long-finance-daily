@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/29 01:52:19",
+ "generated_at": "2026/12/29 01:59:59",
  "recent_days": 7,
  "industries": [
   {
@@ -281,14 +281,6 @@
      "zh": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India"
     },
     {
-     "title": "Where Tourists Matter",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/where-tourists-matter-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 14:25:24 +0000",
-     "summary": "Travel and tourism is projected to contribute 88.7% of Macau’s GDP in 2026, according to a report from the WTTC. Macau, a special administrative region of China, is a small […] The post Where Tourists Matter appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Where Tourists Matter"
-    },
-    {
      "title": "ChipAgents Named Startup of the Year: From Agentic AI to the Future of Semiconductor Engineering",
      "link": "https://semiwiki.com/eda/chipagents-ai/377774-chipagents-named-startup-of-the-year-from-agentic-ai-to-the-future-of-semiconductor-engineering/",
      "pubDate": "Mon, 28 Dec 2026 14:00:34 +0000",
@@ -377,46 +369,6 @@
      "zh": "SK Hynix eyes AI partners in Taiwan beyond TSMC"
     },
     {
-     "title": "HBM4E moves into mass production early",
-     "link": "https://www.electronicsweekly.com/news/business/hbm4e-moves-into-mass-production-early-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 06:16:00 +0000",
-     "summary": "SK hynix has started mass production of HBM4E earlier than expected. “By starting mass production early, we can supply production-grade units for qualification to multiple global customers and accelerate system-level […] The post HBM4E moves into mass production early appeared first on Electronics W",
-     "source": "Electronics Weekly",
-     "zh": "HBM4E moves into mass production early"
-    },
-    {
-     "title": "Trump says he won’t sign tech export bill but it will become law",
-     "link": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 06:15:50 +0000",
-     "summary": "President Trump has said he will not sign the tech export bill passed by Congress last week but it will still become the law. Legislation passed by Congress can become […] The post Trump says he won’t sign tech export bill but it will become law appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Trump says he won’t sign tech export bill but it will become law"
-    },
-    {
-     "title": "AI pushing network ICs towards chiplet architectures",
-     "link": "https://www.electronicsweekly.com/news/business/ai-demands-pushing-networking-ics-to-chiplet-architectures-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 06:09:27 +0000",
-     "summary": "AI datacentres are driving demand for networking silicon that delivers higher bandwidth, lower latency, and greater power efficiency, says TrendForce. Switch ASICs have advanced from 51.2 Tbps to 102.4 Tbps […] The post AI pushing network ICs towards chiplet architectures appeared first on Electroni",
-     "source": "Electronics Weekly",
-     "zh": "AI pushing network ICs towards chiplet architectures"
-    },
-    {
-     "title": "SK Hynix  to set up $10bn tech investment fund",
-     "link": "https://www.electronicsweekly.com/news/business/sk-hynix-to-set-up-10bn-tech-investment-fund-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 06:09:03 +0000",
-     "summary": "SK Hynix is putting up $10 billion to invest in AI and IC companies. The money will be paid, in $2.5 billion quarterly instalments, into a fund which will be […] The post SK Hynix to set up $10bn tech investment fund appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "SK Hynix  to set up $10bn tech investment fund"
-    },
-    {
-     "title": "Samsung to retake DRAM crown",
-     "link": "https://www.electronicsweekly.com/news/business/samsung-to-retake-dram-crown-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 06:04:03 +0000",
-     "summary": "Samsung is expected to rank No. 1 in global DRAM revenue share in 2026 on an annual basis, at 38%, says Counterpoint Research. In 2025, SK hynix narrowly led Samsung […] The post Samsung to retake DRAM crown appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Samsung to retake DRAM crown"
-    },
-    {
      "title": "PDF Solutions: From a Niche Yield Improvement Software Company to a Toll Collector on Semiconductor Autonomy",
      "link": "https://semiwiki.com/eda/pdf-solutions/377421-pdf-solutions-from-a-niche-yield-improvement-software-company-to-a-toll-collector-on-semiconductor-autonomy/",
      "pubDate": "Sun, 27 Dec 2026 18:00:21 +0000",
@@ -495,6 +447,54 @@
      "summary": "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides. The post ADEPT FV in the AI Era: Who Checks the Proof Statement? appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "ADEPT FV in the AI Era: Who Checks the Proof Statement?"
+    },
+    {
+     "title": "EPC mass producing EPC2375 100V GaN FET for AI data-center, industrial and motor drive power systems",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/epc-231226.shtml",
+     "pubDate": "Wed, 23 Dec 2026 14:46:13 GMT",
+     "summary": "Efficient Power Conversion Corp (EPC) of El Segundo, CA, USA — which makes enhancement-mode gallium nitride on silicon (eGaN) power field-effect transistors (FETs) and integrated circuits for power management applications — has started mass production of the EPC2375, a 100V eGaN FET that delivers wh",
+     "source": "Semiconductor Today",
+     "zh": "EPC mass producing EPC2375 100V GaN FET for AI data-center, industrial and motor drive power systems"
+    },
+    {
+     "title": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/innoscience-infineon-231226.shtml",
+     "pubDate": "Wed, 23 Dec 2026 14:34:56 GMT",
+     "summary": "China-based Innoscience (Suzhou) Technology Holding Co Ltd (which manufactures GaN-on-silicon power chips on 8” silicon wafers) has reported what it describes as two favorable developments in its German dispute over the gallium nitride (GaN) patent DE 10 2017 103 054 B4 of Infineon Technologies AG o",
+     "source": "Semiconductor Today",
+     "zh": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience"
+    },
+    {
+     "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+     "link": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:51 +0000",
+     "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
+    },
+    {
+     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
+     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
+     "source": "Semiconductor Engineering",
+     "zh": "Chip Industry Technical Paper Roundup: Dec. 23"
+    },
+    {
+     "title": "Blog Review: Dec. 23",
+     "link": "https://semiengineering.com/blog-review-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
+     "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Blog Review: Dec. 23"
+    },
+    {
+     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
+     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
+     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
     }
    ]
   },
@@ -641,6 +641,14 @@
    "total": 5,
    "items": [
     {
+     "title": "BYD Exec Says The U.S. EV Market Needs More Competition, Not Protection",
+     "link": "https://insideevs.com/news/820219/byd-us-needs-more-ev-competition/",
+     "pubDate": "Mon, 28 Dec 2026 17:55:20 +0000",
+     "summary": "BYD Executive Vice President Stella Li said the U.S. should invite it to invest and build locally.",
+     "source": "InsideEVs",
+     "zh": "BYD Exec Says The U.S. EV Market Needs More Competition, Not Protection"
+    },
+    {
      "title": "Volkswagen’s next affordable EV has just been spotted for the first time [Images]",
      "link": "https://electrek.co/2026/12/28/volkswagens-next-affordable-ev-spotted-images/",
      "pubDate": "Mon, 28 Dec 2026 17:36:16 +0000",
@@ -775,14 +783,6 @@
      "summary": "After thousands of miles driving EVs around Europe, my range anxiety faded away. Modern cars and chargers are just that good.",
      "source": "InsideEVs",
      "zh": "2026 Was The Year I Stopped Worrying About EV Range"
-    },
-    {
-     "title": "The Rivian R2PD Is The First R2 Police Car",
-     "link": "https://insideevs.com/news/819939/rivian-r2-police-interceptor-upfitting/",
-     "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
-     "summary": "Meet the R2PD, the first Rivian R2 turned into a police vehicle.",
-     "source": "InsideEVs",
-     "zh": "The Rivian R2PD Is The First R2 Police Car"
     },
     {
      "title": "Tesla delivers its first Cybercab to a private customer",
@@ -1225,6 +1225,14 @@
    "total": 6,
    "items": [
     {
+     "title": "Avio’s Vega C launches all-Italian radar constellation",
+     "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+     "pubDate": "Mon, 28 Dec 2026 16:38:40 +0000",
+     "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Avio’s Vega C launches all-Italian radar constellation"
+    },
+    {
      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
      "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
      "pubDate": "Mon, 28 Dec 2026 15:25:51 +0000",
@@ -1305,6 +1313,14 @@
      "zh": "Counting Down to 2027: Four"
     },
     {
+     "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+     "link": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+     "pubDate": "Mon, 28 Dec 2026 04:44:00 +0000",
+     "summary": "NASA plans to roll the Artemis III Space Launch System (SLS) rocket out to Launch… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "SLS Short Stack primed for 39B testing ahead of Artemis III"
+    },
+    {
      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
      "link": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
      "pubDate": "Sun, 27 Dec 2026 21:16:14 +0000",
@@ -1361,6 +1377,14 @@
      "zh": "Top 5 of 2026: Lunar"
     },
     {
+     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
+     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
+    },
+    {
      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
      "pubDate": "Thu, 24 Dec 2026 13:35:32 +0000",
@@ -1385,6 +1409,14 @@
      "zh": "NASA orders emergency spacewalks to replace space station cooling system pump"
     },
     {
+     "title": "Humanity now has its first Fully Recoverable Rocket",
+     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
+     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Humanity now has its first Fully Recoverable Rocket"
+    },
+    {
      "title": "2026 Wrapped: Funding Boom",
      "link": "https://payloadspace.com/2026-wrapped-funding-boom/",
      "pubDate": "Wed, 23 Dec 2026 13:30:00 +0000",
@@ -1399,6 +1431,14 @@
      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
      "source": "Spaceflight Now",
      "zh": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher"
+    },
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
+     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship"
     },
     {
      "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
@@ -1423,14 +1463,6 @@
      "summary": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment […] The post Sparkwing is ready for GEO: First geostationary flight wing co",
      "source": "SpaceNews",
      "zh": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat"
-    },
-    {
-     "title": "Exclusive: Xona Loses Test Sat, Says Service Still on Track",
-     "link": "https://payloadspace.com/exclusive-xona-loses-test-satellite-retires-pulsar-0/",
-     "pubDate": "Tue, 22 Dec 2026 13:55:00 +0000",
-     "summary": "Xona recently weathered anomalies on both its first satellite, Pulsar-0, and one of the experimental satellites it launched in October. The post Exclusive: Xona Loses Test Sat, Says Service Still on Track appeared first on Payload .",
-     "source": "Payload",
-     "zh": "Exclusive: Xona Loses Test Sat, Says Service Still on Track"
     }
    ]
   },
@@ -1657,12 +1689,36 @@
      "zh": "Defense tech startups fear closures or consolidation as Pentagon&apos;s $500B budget flows slowly, with rules favoring incumbents, ahead of a Democratic-led Congress (Politico)"
     },
     {
+     "title": "Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba",
+     "link": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w",
+     "pubDate": "Mon, 28 Dec 2026 17:23:58 +0000",
+     "summary": "Article URL: https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w Comments URL: https://news.ycombinator.com/item?id=51090817 Points: 14 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba"
+    },
+    {
+     "title": "US Military attack on Cuba violates international law says UN chief",
+     "link": "https://news.un.org/en/story/2026/12/1169081",
+     "pubDate": "Mon, 28 Dec 2026 17:23:45 +0000",
+     "summary": "Article URL: https://news.un.org/en/story/2026/12/1169081 Comments URL: https://news.ycombinator.com/item?id=51090812 Points: 9 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "US Military attack on Cuba violates international law says UN chief"
+    },
+    {
      "title": "Why zombie-ant corpses linger longer",
      "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
      "pubDate": "Mon, 28 Dec 2026 17:05:07 +0000",
      "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
      "source": "Ars Technica",
      "zh": "Why zombie-ant corpses linger longer"
+    },
+    {
+     "title": "Major Breach of Ansible's Official Registry",
+     "link": "https://lava.security/blog/ansible-galaxy-compromise",
+     "pubDate": "Mon, 28 Dec 2026 17:00:54 +0000",
+     "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 12 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Major Breach of Ansible's Official Registry"
     },
     {
      "title": "Everything We Know About the US Attack on Cuba",
@@ -1676,7 +1732,7 @@
      "title": "Claymation with Three.js",
      "link": "https://github.com/fournarin/claymation",
      "pubDate": "Mon, 28 Dec 2026 16:52:49 +0000",
-     "summary": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 78 # Comments: 8",
+     "summary": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 119 # Comments: 16",
      "source": "Hacker News",
      "zh": "Claymation with Three.js"
     },
@@ -1684,7 +1740,7 @@
      "title": "Geoffrey Hinton wants open weights banned",
      "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
      "pubDate": "Mon, 28 Dec 2026 16:47:41 +0000",
-     "summary": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban Comments URL: https://news.ycombinator.com/item?id=51090253 Points: 16 # Comments: 5",
+     "summary": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban Comments URL: https://news.ycombinator.com/item?id=51090253 Points: 31 # Comments: 34",
      "source": "Hacker News",
      "zh": "Geoffrey Hinton wants open weights banned"
     },
@@ -1772,17 +1828,9 @@
      "title": "Magic the Gathering and D&D staff have unionized",
      "link": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
      "pubDate": "Mon, 28 Dec 2026 15:43:25 +0000",
-     "summary": "Article URL: https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory Comments URL: https://news.ycombinator.com/item?id=51089303 Points: 144 # Comments: 49",
+     "summary": "Article URL: https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory Comments URL: https://news.ycombinator.com/item?id=51089303 Points: 164 # Comments: 58",
      "source": "Hacker News",
      "zh": "Magic the Gathering and D&D staff have unionized"
-    },
-    {
-     "title": "QBasically",
-     "link": "https://www.qbasically.com/",
-     "pubDate": "Mon, 28 Dec 2026 15:40:59 +0000",
-     "summary": "Article URL: https://www.qbasically.com/ Comments URL: https://news.ycombinator.com/item?id=51089265 Points: 62 # Comments: 15",
-     "source": "Hacker News",
-     "zh": "QBasically"
     },
     {
      "title": "The US removes CXMT from the Pentagon&apos;s \"Chinese military companies\" list, citing an August appeals court ruling, after CXMT sued earlier this year (Reuters)",
@@ -1871,22 +1919,6 @@
      "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further.",
      "source": "TechCrunch",
      "zh": "Energy storage had a big 2026. Its future looks even brighter."
-    },
-    {
-     "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-     "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-     "pubDate": "Mon, 28 Dec 2026 14:00:34 +0000",
-     "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
-     "source": "Ars Technica",
-     "zh": "Pigeons in mo-cap gear show how attention spreads predator alerts"
-    },
-    {
-     "title": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don&apos;t Worry About the Vase)",
-     "link": "https://www.techmeme.com/261228/p15#a261228p15",
-     "pubDate": "Mon, 28 Dec 2026 08:55:00 -0500",
-     "summary": "Zvi Mowshowitz / Don't Worry About the Vase : Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls &ldquo;a serious alignment issue&rdquo; &nbsp; &mdash;&nbsp; I am a fan of both Opus 5.6 and Astra 6.3.&nbsp; They are ex",
-     "source": "Techmeme",
-     "zh": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don&apos;t Worry About the Vase)"
     }
    ]
   },
@@ -1896,6 +1928,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "The clever trick Costco and other retailers use to sell TVs",
+     "link": "https://www.engadget.com/2354293/costco-tv-models-different-than-anywhere-else/",
+     "pubDate": "Mon, 28 Dec 2026 17:45:00 +0000",
+     "summary": "Costco's TVs look just like the ones at Walmart or Best Buy, but one small detail changes how you shop. Here's what to check before you buy.",
+     "source": "Engadget",
+     "zh": "The clever trick Costco and other retailers use to sell TVs"
+    },
     {
      "title": "Samsung takes notes from Google Pixel with AI photo history in One UI 9.5",
      "link": "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/",
@@ -2065,14 +2105,6 @@
      "zh": "Android’s file picker redesign also adds full-screen previews for PDFs, photos, and videos"
     },
     {
-     "title": "Common problems with FaceTime and how to fix them",
-     "link": "https://www.engadget.com/2354286/facetime-common-problems-and-fixes/",
-     "pubDate": "Mon, 28 Dec 2026 14:45:00 +0000",
-     "summary": "FaceTime is a delight until it isn't. Here are the most common problems Apple users run into and a few easy ways to get your calls working again.",
-     "source": "Engadget",
-     "zh": "Common problems with FaceTime and how to fix them"
-    },
-    {
      "title": "iPhone 20 Pro rumored to have these two changes compared to iPhone 18 Pro",
      "link": "https://9to5mac.com/2026/12/28/iphone-20-pro-battery-wider-design/",
      "pubDate": "Mon, 28 Dec 2026 13:58:41 +0000",
@@ -2145,12 +2177,60 @@
    "total": 13,
    "items": [
     {
+     "title": "Inside Ownership 100 ETF declares $0.1163 dividend",
+     "link": "https://seekingalpha.com/news/4687005-inside-ownership-100-etf-declares-0_1163-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 12:52:14 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Inside Ownership 100 ETF declares $0.1163 dividend"
+    },
+    {
+     "title": "Corgi Bloomberg 3000 ETF declares $0.0115 dividend",
+     "link": "https://seekingalpha.com/news/4687004-corgi-bloomberg-3000-etf-declares-0_0115-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 12:49:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi Bloomberg 3000 ETF declares $0.0115 dividend"
+    },
+    {
+     "title": "Claude桌面版被曝内置设备检测模块 账号风控手段引发隐私争议",
+     "link": "https://stock.eastmoney.com/news/1416,202612293966077116.html",
+     "pubDate": "Tue, 29 Dec 2026 01:48:23 +0800",
+     "summary": "Anthropic 旗下Claude桌面应用近日被曝内置设备检测模块，可获取用户电脑的多项信息。尽管公司工程师表示，该功能旨在防范账号滥用且相关测试已关闭，但其数据收集范围及透明度仍引发争议。 据媒体当地时间12月28日报道，第三方开源项目LiteLoaderCC的开发者于27日公开披露，在分析Claude桌面应用时发现了一项代号为“Umber Finch”的设备检测功能。 根据其在GitHub上发布的技术调查报告，该模块以加密文件的形式内置于应用程序中，具备查询用户电脑硬件配置、系统环境及安全软件等信息的能力。 Claude能获取哪些信息？ 根据LiteLoaderCC公开的技术调查报告，在",
+     "source": "东方财富股票",
+     "zh": "Claude桌面版被曝内置设备检测模块 账号风控手段引发隐私争议"
+    },
+    {
+     "title": "Corgi Sports Betting & Gambling ETF declares $0.1361 dividend",
+     "link": "https://seekingalpha.com/news/4687002-corgi-sports-betting-and-gambling-etf-declares-0_1361-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 12:46:55 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi Sports Betting & Gambling ETF declares $0.1361 dividend"
+    },
+    {
+     "title": "Corgi NYC Based ETF declares $2.0846 dividend",
+     "link": "https://seekingalpha.com/news/4687001-corgi-nyc-based-etf-declares-2_0846-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 12:45:09 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Corgi NYC Based ETF declares $2.0846 dividend"
+    },
+    {
      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
      "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
      "pubDate": "Mon, 28 Dec 2026 17:45:00 GMT",
      "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
      "source": "MarketWatch",
      "zh": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way"
+    },
+    {
+     "title": "消费级现货跌价 存储市场呈现结构性分化",
+     "link": "https://finance.eastmoney.com/news/1354,202612293966075648.html",
+     "pubDate": "Tue, 29 Dec 2026 01:44:34 +0800",
+     "summary": "进入12月，存储市场呈现“冰火两重天”态势。 一方面， 现货市场明显降温 。据TrendForce统计，在截至12月7日的一周内，作为基准的512Gb TLC NAND晶圆现货价下跌20.46%至10.069美元，加上前一周8.18%的跌幅，两周累计下跌约27%。该价格此前曾接近22美元的峰值。DRAM现货跟着走弱：16Gb DDR5颗粒从10月底的61.50美元高点跌至12月23日的50.17美元，跌幅约18%；DDR4 16Gb从10月高点93.5美元跌至66美元，跌幅约29%。 另一方面， 原厂的长约价仍在上涨 。据TrendForce统计，2026年四季度常规DRAM合约价环比仍上涨1",
+     "source": "东方财富股票",
+     "zh": "消费级现货跌价 存储市场呈现结构性分化"
     },
     {
      "title": "Corgi Bloomberg U.S. Multifactor ETF declares $0.0313 dividend",
@@ -2177,46 +2257,6 @@
      "zh": "规模站上200万亿元 2026债市校准发展“新坐标”"
     },
     {
-     "title": "Corgi Money Market ETF declares $0.0412 dividend",
-     "link": "https://seekingalpha.com/news/4686997-corgi-money-market-etf-declares-0_0412-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 12:38:23 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi Money Market ETF declares $0.0412 dividend"
-    },
-    {
-     "title": "Corgi Bloomberg U.S. Mid Cap ETF declares $0.0125 dividend",
-     "link": "https://seekingalpha.com/news/4686996-corgi-bloomberg-u-s-mid-cap-etf-declares-0_0125-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 12:36:30 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi Bloomberg U.S. Mid Cap ETF declares $0.0125 dividend"
-    },
-    {
-     "title": "Corgi U.S. Equities 10% Structured Buffr ETF-May S declares $0.5165 dividend",
-     "link": "https://seekingalpha.com/news/4686995-corgi-u-s-equities-10-percent-structured-buffr-etf-may-s-declares-0_5165-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 12:34:56 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Corgi U.S. Equities 10% Structured Buffr ETF-May S declares $0.5165 dividend"
-    },
-    {
-     "title": "WhiteFiber continues slide, retreats another 7%",
-     "link": "https://seekingalpha.com/news/4686989-whitefiber-continues-slide-retreats-another-7?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 12:34:13 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "WhiteFiber continues slide, retreats another 7%"
-    },
-    {
-     "title": "Claude桌面版被曝内置设备检测模块 账号风控手段引发隐私争议",
-     "link": "https://finance.eastmoney.com/news/1416,202612293966077116.html",
-     "pubDate": "Tue, 29 Dec 2026 01:33:16 +0800",
-     "summary": "Anthropic 旗下Claude桌面应用近日被曝内置设备检测模块，可获取用户电脑的多项信息。尽管公司工程师表示，该功能旨在防范账号滥用且相关测试已关闭，但其数据收集范围及透明度仍引发争议。 据媒体当地时间12月28日报道，第三方开源项目LiteLoaderCC的开发者于27日公开披露，在分析Claude桌面应用时发现了一项代号为“Umber Finch”的设备检测功能。 根据其在GitHub上发布的技术调查报告，该模块以加密文件的形式内置于应用程序中，具备查询用户电脑硬件配置、系统环境及安全软件等信息的能力。 Claude能获取哪些信息？ 根据LiteLoaderCC公开的技术调查报告，在",
-     "source": "东方财富股票",
-     "zh": "Claude桌面版被曝内置设备检测模块 账号风控手段引发隐私争议"
-    },
-    {
      "title": "一条研发管线的“突围考”——“十五五”开局之年创新药产业一线观察",
      "link": "https://finance.eastmoney.com/news/11134,202612293966076778.html",
      "pubDate": "Tue, 29 Dec 2026 01:29:37 +0800",
@@ -2239,14 +2279,6 @@
      "summary": "◎记者费天元 12月28日，A股全天横盘震荡，CPO（共封装光学）、光纤等AI硬件板块局部复苏，带动创业板指走强。截至收盘，上证指数报3553.67点，跌0.11%；深证成指报10274.88点，跌0.34%；创业板指报2194.40点，涨0.23%；科创综指报1402.01点，跌1.17%。 沪深两市合计成交11346亿元，较上周五缩量919亿元 。 近期，与AI工具相关的全球网络攻击事件密集发生， 网络安全 相关题材持续升温 。昨日，A股 网络安全 板块多股大涨， 天融信 再度涨停，近9个交易日录得5个涨停； 通鼎互联 、 永鼎股份 、 榕基软件 同样收获涨停， 麒麟信安 、 永信至诚 、",
      "source": "东方财富股票",
      "zh": "A股市场缩量盘整 网络安全板块持续升温"
-    },
-    {
-     "title": "以军宣布设立“机器人”军种",
-     "link": "https://finance.eastmoney.com/news/11790,202612293966075354.html",
-     "pubDate": "Tue, 29 Dec 2026 01:29:17 +0800",
-     "summary": "当地时间28日，以色列国防军将负责跨境作战的原纵深司令部改组为“ 机器人 、自主与纵深”军种，简称“ 机器人 ”军种。这是继陆军、空军和海军之后，以军设立的第四个军种，同样由少将担任司令。 设立第四军种的计划由以军总参谋长扎米尔于今年9月首次宣布，原纵深司令部司令丹·戈德富斯少将出任新军种司令。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "以军宣布设立“机器人”军种"
     },
     {
      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",

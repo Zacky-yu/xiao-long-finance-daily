@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/28 16:50:06",
+ "generated_at": "2026/12/28 16:53:40",
  "recent_days": 7,
  "industries": [
   {
@@ -143,7 +143,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sun, 27 Dec 2026 17:00:00 +0000",
      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
      "source": "TechCrunch AI",
-     "zh": "亚太地区 2026 年结束时保持高度网络警惕"
+     "zh": "2026 年亚太地区网络高度戒备"
     },
     {
      "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -794,6 +794,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Iraq Shifts the Risks of Hormuz Oil Shipments to Buyers",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Shifts-the-Risks-of-Hormuz-Oil-Shipments-to-Buyers.html",
+     "pubDate": "Mon, 28 Dec 2026 02:50:25 -0600",
+     "summary": "Iraq has changed its oil marketing approach to get its oil to buyers, adopting a port-delivery approach that places more responsibility for the transportation of the fuel on the buyer. Under the new policy, Iraq’s SOMO, the state oil marketing company, will shift the responsibility for finding safe ",
+     "source": "OilPrice",
+     "zh": "伊拉克将霍尔木兹石油运输的风险转移给买家"
+    },
+    {
      "title": "South Korea deploys 11 MW of solar along highways",
      "link": "https://www.pv-magazine.com/2026/12/28/south-korea-deploys-11-mw-of-solar-along-highways/",
      "pubDate": "Mon, 28 Dec 2026 08:35:57 +0000",
@@ -823,7 +831,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 28 Dec 2026 07:24:48 +0000",
      "summary": "Sumitomo says its new SC Smart Energy unit will offer Japanese homebuilders a zero-upfront solar, battery, and home energy management bundle as a battery requirement for higher-tier new detached homes takes effect in April 2027. The post Sumitomo offers zero-upfront PV-storage PPA for Japanese homes",
      "source": "pv magazine",
-     "zh": "住友商事为日本家庭提供零预付光伏存储购电协议"
+     "zh": "住友为日本家庭提供零预付光伏存储购电协议"
     },
     {
      "title": "Chinese city approves 720 MW offshore solar project with 800 MWh of storage",
@@ -928,14 +936,6 @@ window.INDUSTRY_DATA = {
      "summary": "We all know that lithium is absolutely critical to the clean energy transition, but it’s far from the only make-or-break critical mineral increasingly upholding the global energy sector. A wide range of obscure metals are now cash cows with increasing sway in the global economy. “The transition coul",
      "source": "OilPrice",
      "zh": "七种可能阻碍清洁能源热潮的商品"
-    },
-    {
-     "title": "World’s Largest Wind Farm Begins Operations in North Sea",
-     "link": "https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html",
-     "pubDate": "Fri, 25 Dec 2026 16:00:00 -0600",
-     "summary": "The blades have started turning on the world’s largest wind farm, located about 74 miles off England’s Norfolk coast. First power was generated from the Hornsea 3 offshore wind farm project, which is jointly owned by Denmark’s Ørsted and Apollo-managed funds. The site covers about 269 square miles o",
-     "source": "OilPrice",
-     "zh": "世界上最大的风电场在北海开始运营"
     },
     {
      "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
@@ -1047,7 +1047,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 19:00:00 +0000",
      "summary": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
      "source": "STAT News",
-     "zh": "STAT+：人工智能聊天机器人可以提供安全的医疗建议——直到遭到反对"
+     "zh": "STAT+：人工智能聊天机器人可以提供安全的医疗建议——直到遭到抵制"
     },
     {
      "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
@@ -1063,7 +1063,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 09:30:00 +0000",
      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
      "source": "STAT News",
-     "zh": "STAT+：重大医疗改革的 3 个障碍可能会阻碍新国会"
+     "zh": "STAT+：重大医疗改革的三大障碍可能会阻碍新国会"
     },
     {
      "title": "Opinion: Women’s health needs more than recognition. It needs science",
@@ -1183,7 +1183,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 22 Dec 2026 16:49:14 +0000",
      "summary": "Plus news about K2, AstraZeneca, XtalPi, ReviR, Sana and Regeneron. BioAge scores win in mid-stage trial: BioAge Labs’ oral NLRP3 inhibitor drug called BGE-102 met its primary endpoint in a Phase 2 study called QUELL-CV ...",
      "source": "Endpoints News",
-     "zh": "BioAge 达到有氧运动终点，但股价下跌； Incyte皮肤数据参差不齐"
+     "zh": "BioAge 达到有氧运动终点但股价下跌； Incyte皮肤数据参差不齐"
     },
     {
      "title": "Undergrad Researcher Engineers Proteins to Study Lung Carcinoma",
@@ -1575,7 +1575,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 25 Dec 2026 12:33:46 +0000",
      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
      "source": "SecurityWeek",
-     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 缺陷"
+     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 漏洞"
     },
     {
      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -1770,6 +1770,22 @@ window.INDUSTRY_DATA = {
      "zh": "阻断一种蛋白质能显著增强免疫系统抗癌能力"
     },
     {
+     "title": "US Launches Strike on Cuba",
+     "link": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
+     "pubDate": "Mon, 28 Dec 2026 07:39:31 +0000",
+     "summary": "Article URL: https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk Comments URL: https://news.ycombinator.com/item?id=51083354 Points: 188 # Comments: 164",
+     "source": "Hacker News",
+     "zh": "美国对古巴发动空袭"
+    },
+    {
+     "title": "I'm Exhausted",
+     "link": "https://news.ycombinator.com/item?id=51083345",
+     "pubDate": "Mon, 28 Dec 2026 07:38:47 +0000",
+     "summary": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this chan",
+     "source": "Hacker News",
+     "zh": "我累极了"
+    },
+    {
      "title": "韩国上线后因GRAC分级被要求整改，本地化合规该怎么补？",
      "link": "https://www.baijing.cn/question/639735",
      "pubDate": "Mon, 28 Dec 2026 07:01:55 +0000",
@@ -1850,36 +1866,12 @@ window.INDUSTRY_DATA = {
      "zh": "AppMagic 估计玩家在中国“乙女”浪漫游戏《Love and Deepspace》上花费了超过 10 亿美元，因为一些女性将此类游戏的角色变成了定制的 AI 聊天机器人（K. Oanh Ha/Bloomberg）"
     },
     {
-     "title": "吴永辉，意难平",
-     "link": "https://www.tmtpost.com/8254705.html",
-     "pubDate": "Mon, 28 Dec 2026 13:49:37 +0800",
-     "summary": "招来一位世界级科学家不容易，如何让他留下来，同样是一道摆在中国科技大厂面前的考题。",
-     "source": "钛媒体",
-     "zh": "吴永辉，意难平"
-    },
-    {
-     "title": "显示产业的新生意，藏在一张纸里",
-     "link": "https://www.tmtpost.com/8254762.html",
-     "pubDate": "Mon, 28 Dec 2026 13:49:35 +0800",
-     "summary": "显示产业的增长，不必局限已有的屏幕。",
-     "source": "钛媒体",
-     "zh": "显示产业的新生意，藏在一张纸里"
-    },
-    {
      "title": "Singapore accuses Megaspeed of conspiring with Aperia in 2024 to transfer 576 Nvidia H800-equipped servers worth $161.84M that Aperia later sold to Superphi (Shikhar Gupta/CNBC)",
      "link": "https://www.techmeme.com/261228/p2#a261228p2",
      "pubDate": "Mon, 28 Dec 2026 00:35:01 -0500",
      "summary": "Shikhar Gupta / CNBC : Singapore accuses Megaspeed of conspiring with Aperia in 2024 to transfer 576 Nvidia H800-equipped servers worth $161.84M that Aperia later sold to Superphi &nbsp; &mdash;&nbsp; Singapore charged former Nvidia customer Megaspeed on Monday with conspiring to transfer 576 server",
      "source": "Techmeme",
      "zh": "新加坡指控 Megaspeed 与 Aperia 于 2024 年合谋转让 576 台配备 Nvidia H800 的服务器，价值 1.6184 亿美元，Aperia 后来将这些服务器卖给了 Superphi（Shikhar Gupta/CNBC）"
-    },
-    {
-     "title": "InfiX.ai创始人杨红霞：Scaling Law没有失效，枯竭的是互联网数据",
-     "link": "https://www.tmtpost.com/8253975.html",
-     "pubDate": "Mon, 28 Dec 2026 13:14:30 +0800",
-     "summary": "大模型造不出知识，行业知识要靠“模型飞轮”流动起来。",
-     "source": "钛媒体",
-     "zh": "InfiX.ai创始人杨红霞：Scaling Law没有失效，枯竭的是互联网数据"
     },
     {
      "title": "Hong Kong&apos;s $52.8B IPO boom is losing steam as AI exuberance fades and regulatory scrutiny grows; nine of this year&apos;s 10 largest listings are trading underwater (Sangmi Cha/Bloomberg)",
@@ -1890,12 +1882,20 @@ window.INDUSTRY_DATA = {
      "zh": "随着人工智能繁荣的消退和监管审查的加强，香港 52.8B 美元的 IPO 热潮正在失去动力；今年 10 家最大的上市公司中有 9 家正在水下交易（Sangmi Cha/彭博社）"
     },
     {
-     "title": "京东最“贵”的一群人",
-     "link": "https://www.tmtpost.com/8254777.html",
-     "pubDate": "Mon, 28 Dec 2026 12:53:32 +0800",
-     "summary": "对一家一年花九千多亿元进货的公司来说，26薪的人力成本并不算贵，买错货的代价要贵得多。",
-     "source": "钛媒体",
-     "zh": "京东最“贵”的一群人"
+     "title": "FM Radio Cartridge for Game Boy",
+     "link": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+     "pubDate": "Mon, 28 Dec 2026 04:39:26 +0000",
+     "summary": "Article URL: https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html Comments URL: https://news.ycombinator.com/item?id=51081936 Points: 80 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "适用于 Game Boy 的 FM 收音机盒"
+    },
+    {
+     "title": "How China is remaking universities for tech, axing 12,000+ degrees in five years, mostly in arts and humanities, and approving 15 new AI and tech majors in 2026 (Sylvie Zhuang/CNN)",
+     "link": "https://www.techmeme.com/261227/p20#a261227p20",
+     "pubDate": "Sun, 27 Dec 2026 23:30:01 -0500",
+     "summary": "Sylvie Zhuang / CNN : How China is remaking universities for tech, axing 12,000+ degrees in five years, mostly in arts and humanities, and approving 15 new AI and tech majors in 2026 &nbsp; &mdash;&nbsp; As artificial intelligence forces its way into every area of human life, many teachers and stude",
+     "source": "Techmeme",
+     "zh": "中国如何重塑科技大学，五年内削减 12,000 多个学位，其中大部分是艺术和人文学科，并在 2026 年批准 15 个新的人工智能和科技专业（Sylvie Zhuang/CNN）"
     }
    ]
   },
@@ -2154,12 +2154,60 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "14只白酒股下跌 贵州茅台1528.00元/股收盘",
+     "link": "https://finance.eastmoney.com/news/11215,202612283965640652.html",
+     "pubDate": "Mon, 28 Dec 2026 16:46:46 +0800",
+     "summary": "北京商报讯（记者冯若男）12月28日尾盘，沪指3553.67点下跌0.11%。 白酒 板块以1748.05点收盘下跌0.92%，其中 14只 白酒 股下跌 。从个股来看， 贵州茅台 收盘价达1528.00元/股，下跌0.23% ； 五粮液 收盘价达74.97元/股，下跌0.94%； 山西汾酒 收盘价达153.10元/股，上涨0.14%； 泸州老窖 收盘价达90.84元/股，下跌2.48%； 洋河股份 收盘价达39.45元/股，上涨1.44%。 国泰海通 证券在其研报中指出， 白酒 行业春节验证窗口即将到来，重点关注开瓶与动销、大单品批价表现与渠道回款节奏。行业经历2025年下半年至2026年逐",
+     "source": "东方财富股票",
+     "zh": "14只白酒股下跌 贵州茅台1528.00元/股收盘"
+    },
+    {
+     "title": "据伊朗国家电视台：一名安全官员的话报道称，如果伊朗提出的七项条件得到满足，谈判将启动，霍尔木兹海峡也将重新开放",
+     "link": "https://hk.eastmoney.com/news/1533,202612283965640079.html",
+     "pubDate": "Mon, 28 Dec 2026 16:46:19 +0800",
+     "summary": "据伊朗国家电视台：一名安全官员的话报道称，如果伊朗提出的七项条件得到满足，谈判将启动，霍尔木兹海峡也将重新开放。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "据伊朗国家电视台：一名安全官员的话报道称，如果伊朗提出的七项条件得到满足，谈判将启动，霍尔木兹海峡也将重新开放"
+    },
+    {
      "title": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”",
      "link": "https://wallstreetcn.com/articles/3789040",
      "pubDate": "Mon, 28 Dec 2026 16:44:55 +0800",
      "summary": "美国对古巴的施压已从制裁和燃料封锁升级为军事打击。特朗普政府再度动用军事力量，美古对峙风险急剧上升。 据 新华社 ， 美国总统特朗普28日在社交媒体上说，在他的命令下，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。特朗普称，美军已摧毁哈瓦那港的军事设施和海军造船厂。 古巴一直在哈瓦那港建造、组装和测试各类攻击型无人机，“这些无人机可能直接威胁美国”。 据新华社报道， 特朗普称，美军对古巴的打击取得“完全成功” ，所有进攻性武器均已被摧毁。如果古巴对美国采取任何进攻性行动，将遭到更强大、更严厉的打击。“我们已子弹上膛、准备就绪！”特朗普称，古巴不能建造和储存强大武器。 特朗普表示，",
      "source": "华尔街见闻",
      "zh": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”"
+    },
+    {
+     "title": "古巴副外长：为了祖国 不惜牺牲",
+     "link": "https://finance.eastmoney.com/news/1345,202612283965639526.html",
+     "pubDate": "Mon, 28 Dec 2026 16:44:30 +0800",
+     "summary": "古巴外交部副部长德科西奥28日在社交媒体上说：“为了祖国，不惜牺牲；我们终将胜利！” （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "古巴副外长：为了祖国 不惜牺牲"
+    },
+    {
+     "title": "华侨城A：控股股东拟增持1亿元至2亿元公司股份",
+     "link": "https://finance.eastmoney.com/news/11215,202612283965640148.html",
+     "pubDate": "Mon, 28 Dec 2026 16:44:19 +0800",
+     "summary": "华侨城A (000069.SZ)公告称，公司控股股东华侨城集团计划自公告披露之日起6个月内，通过集中竞价或大宗交易方式增持公司股份，增持金额不低于1亿元且不超过2亿元，增持资金来源为自有资金或自筹资金。华侨城集团承诺在增持期间及法定期限内不减持公司股份。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "华侨城A：控股股东拟增持1亿元至2亿元公司股份"
+    },
+    {
+     "title": "古巴首都的居民报告多次爆炸，事发时未响起防空警报",
+     "link": "https://finance.eastmoney.com/news/1351,202612283965639936.html",
+     "pubDate": "Mon, 28 Dec 2026 16:43:35 +0800",
+     "summary": "据CNN报道，古巴首都哈瓦那当地居民表示，周一凌晨时分，他们听到了“多次爆炸声”，声响之大足以将他们从睡梦中惊醒。当地没有响起警报或防空警报，古巴国家电视台迄今也尚未对此事作出回应。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "古巴首都的居民报告多次爆炸，事发时未响起防空警报"
+    },
+    {
+     "title": "甘李药业：全资子公司获达格列净片药品注册批件",
+     "link": "https://finance.eastmoney.com/news/11219,202612283965640219.html",
+     "pubDate": "Mon, 28 Dec 2026 16:43:08 +0800",
+     "summary": "甘李药业 (603087.SH)公告称，公司全资子公司 甘李药业 山东有限公司近日收到国家药监局下发的达格列净片产品注册批件，药品注册证书编号为2026S04597。达格列净片适用于成人2型糖尿病患者的血糖控制及症状性慢性心力衰竭成人患者的治疗。该药物为薄膜衣片，每日给药一次。据公开数据，2026年前三季度达格列净片销售额为73.73亿元。本品是公司继磷酸西格列汀片、恩格列净片、西格列汀二甲双胍片(Ⅱ)之后获批的又一款降糖药物，进一步丰富了公司在内分泌治疗领域的产品布局。截至2026年9月30日，公司在该项目累计投入研发费用809.43万元。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "甘李药业：全资子公司获达格列净片药品注册批件"
     },
     {
      "title": "盘龙城遗址博物馆：在这里找到武汉之根",
@@ -2170,60 +2218,12 @@ window.INDUSTRY_DATA = {
      "zh": "盘龙城遗址博物馆：在这里找到武汉之根"
     },
     {
-     "title": "大宗交易：华测导航成交308.48万元，折价0.87%（12-28）",
-     "link": "https://stock.eastmoney.com/news/11264,202612283965636651.html",
-     "pubDate": "Mon, 28 Dec 2026 16:39:49 +0800",
-     "summary": "2026年12月28日， 华测导航 发生1笔大宗交易，共成交16.00万股，成交金额308.48万元 ，占其流通市值比例为0.02% 。 该笔大宗交易成交均价19.28元， 较该股当日收盘价19.45元折价0.87%。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "大宗交易：华测导航成交308.48万元，折价0.87%（12-28）"
-    },
-    {
-     "title": "大宗交易：中国稀土成交336.41万元，折价7.53%（12-28）",
-     "link": "https://stock.eastmoney.com/news/11264,202612283965636547.html",
-     "pubDate": "Mon, 28 Dec 2026 16:39:49 +0800",
-     "summary": "2026年12月28日， 中国稀土 发生1笔大宗交易，共成交8.56万股，成交金额336.41万元 。 该笔大宗交易成交均价39.30元， 较该股当日收盘价42.50元折价7.53%。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "大宗交易：中国稀土成交336.41万元，折价7.53%（12-28）"
-    },
-    {
-     "title": "大宗交易：美邦服饰成交63.78万元（12-28）",
-     "link": "https://stock.eastmoney.com/news/11264,202612283965636465.html",
-     "pubDate": "Mon, 28 Dec 2026 16:39:49 +0800",
-     "summary": "2026年12月28日， 美邦服饰 发生2笔大宗交易，共成交127.56万股，成交金额63.78万元 ，占其流通市值比例为0.05% 。 2笔大宗交易成交均价0.50元， 较该股当日收盘价0.50元持平。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "大宗交易：美邦服饰成交63.78万元（12-28）"
-    },
-    {
      "title": "Trump says US has launched ‘precision strike’ on Cuba",
      "link": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
      "pubDate": "Mon, 28 Dec 2026 08:39:17 GMT",
      "summary": "Attack targeted drone and missile programme following days of American military build-up",
      "source": "Financial Times",
      "zh": "特朗普称美国对古巴发动“精确打击”"
-    },
-    {
-     "title": "恒瑞医药：获两款药物临床试验批准通知书",
-     "link": "https://finance.eastmoney.com/news/11219,202612283965636943.html",
-     "pubDate": "Mon, 28 Dec 2026 16:39:04 +0800",
-     "summary": "恒瑞医药 (600276.SH)公告称，公司及子公司成都盛迪医药近日收到国家药监局核准签发的HRS-3095片、HRS-5041片的《药物临床试验批准通知书》，将于近期开展临床试验。其中，HRS-3095片为自主研发的靶向免疫细胞小分子化合物，拟用于原发性膜性肾病，目前国内外暂无同靶点药物获批上市，相关项目累计研发投入约6390万元；HRS-5041片为新型AR-PROTAC小分子，拟联合HS-10502片用于晚期前列腺癌临床试验，目前国内外暂无同类产品获批上市，相关项目累计研发投入约1.32亿元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "恒瑞医药：获两款药物临床试验批准通知书"
-    },
-    {
-     "title": "大宗交易：湖南裕能成交1947.47万元，折价1.57%（12-28）",
-     "link": "https://stock.eastmoney.com/news/11264,202612283965636333.html",
-     "pubDate": "Mon, 28 Dec 2026 16:38:46 +0800",
-     "summary": "2026年12月28日，湖南裕能发生1笔大宗交易，共成交47.20万股，成交金额1947.47万元 ，占其流通市值比例为0.05% 。 该笔大宗交易成交均价41.26元， 较该股当日收盘价41.92元折价1.57%。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "大宗交易：湖南裕能成交1947.47万元，折价1.57%（12-28）"
-    },
-    {
-     "title": "大宗交易：泽润新能成交499.20万元，折价20.15%（12-28）",
-     "link": "https://stock.eastmoney.com/news/11264,202612283965636249.html",
-     "pubDate": "Mon, 28 Dec 2026 16:38:45 +0800",
-     "summary": "2026年12月28日，泽润新能发生1笔大宗交易，共成交20.00万股，成交金额499.20万元 ，占其流通市值比例为0.42% 。 该笔大宗交易成交均价24.96元， 较该股当日收盘价31.26元折价20.15%。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "大宗交易：泽润新能成交499.20万元，折价20.15%（12-28）"
     },
     {
      "title": "以土地续期政策撬动社会资本加速进场",
@@ -2239,7 +2239,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 28 Dec 2026 03:34:55 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "野村同意将加密货币部门 Laser Digital 出售给 Marex Group"
+     "zh": "野村证券同意将加密货币部门 Laser Digital 出售给 Marex Group"
     },
     {
      "title": "明年起我国将调整部分商品关税税率税目",
@@ -2256,6 +2256,14 @@ window.INDUSTRY_DATA = {
      "summary": "他认为，工程师的时代已经在2026年分界了。2026年之前是古时，工程师练的东西好比骑马射箭；2026年之后是新时代，工程师要练开车打枪。",
      "source": "经济观察网",
      "zh": "青年工程师人生第一次失眠｜我和我的AI搭子"
+    },
+    {
+     "title": "科创50跌近2%，光通信、电路板局部反弹，网络安全活跃，国债全线拉升，恒科指大跌超3%，智谱跌近20%",
+     "link": "https://wallstreetcn.com/articles/3789012",
+     "pubDate": "Mon, 28 Dec 2026 16:28:39 +0800",
+     "summary": "12月28日，A股全天震荡盘整，沪指、深成指承压，创业板冲高回落，收盘微涨0.2%。科创综指、科创50再跌超1%，AI硬件、芯片半导体等科技股局部反弹，光模块、光通信、电路板等AI硬件回暖，半导体等科技股继续下挫。网络安全、AI安全、稀土等概念股活跃，煤炭、港口、电力等板块走强。值得注意的是，中证500ETF嘉实成交额超70亿元，较上一交易日放量超20倍，创历史最高纪录。此前历史最高成交额为2026年12月9日52.09亿元。 针对市场动荡，据 中国基金报 ，市场担忧美国收紧芯片出口限制，美国总统特朗普表示，他将允许芯片出口限制的法案正式生效。这一表态引发市场担忧。隔夜交易中，美国半导体制造商",
+     "source": "华尔街见闻",
+     "zh": "科创50跌近2%，光通信、电路板局部反弹，网络安全活跃，国债全线拉升，恒科指大跌超3%，智谱跌近20%"
     },
     {
      "title": "在麦麦粉丝大会，发现一群比麦当劳还会玩麦当劳的人",
@@ -2376,14 +2384,6 @@ window.INDUSTRY_DATA = {
      "summary": "AI驱动的网络攻击近期突穿企业资金通道，暴露出传统防御体系的脆弱性。 在威胁激增的催化下，网络安全产业的经济价值正面临根本性重估，其角色正加速从被动的合规成本项，转变为保障核心业务连续性的刚需底座。 12月28日早盘， A股网络安全与量子科技概念股再度走强 ，天融信，麒麟信安，永信至诚等个股涨幅居前。市场的敏锐反应直接源于一则行业突发事件： 国内50余家第三方支付机构的银企直连业务端口及相关结算账户，遭到黑客借助AI工具发起的入侵 。 据 第一财经 ， 中国新闻周刊 等媒体报道，此次攻击波及多家使用金蝶，用友等主流ERP系统的企业，部分企业遭遇数百万元乃至千万级的资金盗划。为阻断风险，软件厂商",
      "source": "华尔街见闻",
      "zh": "50余家支付机构被AI黑客入侵，东方证券：安全从“成本项”变刚需、网安开支将持续抬升"
-    },
-    {
-     "title": "A股成交额再创年内新低！“率先回踩”的创业板 今天率先止跌了",
-     "link": "https://stock.eastmoney.com/news/11622,202612283965581947.html",
-     "pubDate": "Mon, 28 Dec 2026 15:32:06 +0800",
-     "summary": "12月28日，创业板指冲高回落，此前一度涨超1%，科创50指数震荡回落跌1.83%。截至收盘，沪指跌0.11%，深成指跌0.34%，创业板指涨0.23%。 盘面上， 工业母机 概念表现活跃， PCB 概念盘中震荡反弹， 网络安全 局部活跃， 电力 、 可控核聚变 概念震荡拉升。下跌方面， 贵金属 概念震荡回落， 房地产 板块调整。 全市场超3300只个股下跌。沪深两市成交额1.13万亿元，较上一个交易日缩量919亿。 截至收盘，全A成交额仅11411亿元， 继续刷新年内地量 。受此限制，今天（周一）市场对上周五的下跌，仍然只有弱修复，力度甚至不如上周四。 这样的盘面，看起来让人感觉无力，但我们",
-     "source": "东方财富资讯",
-     "zh": "A股成交额再创年内新低！“率先回踩”的创业板 今天率先止跌了"
     },
     {
      "title": "OpenAI misses internal Q4 revenue targets as growth slows ahead of IPO - report",

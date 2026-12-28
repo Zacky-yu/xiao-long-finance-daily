@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/29 05:32:11",
+ "generated_at": "2026/12/29 05:52:26",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "What Is a Token Factory? How It Works, Costs and Limits",
+     "link": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
+     "pubDate": "Mon, 28 Dec 2026 21:47:17 +0000",
+     "summary": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider. The post What Is a Token Facto",
+     "source": "MarkTechPost",
+     "zh": "What Is a Token Factory? How It Works, Costs and Limits"
+    },
     {
      "title": "Can a word-guessing game keep AI under control?",
      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "把VLA当工具，具身大脑如何下令？南洋理工双系统协作指南"
-    },
-    {
-     "title": "Claude营收增速恐从47%掉到14%，9000亿账单还得付",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752644&idx=2&sn=d9652b9d7f9541ccb35af68e019d5765",
-     "pubDate": "Sun, 27 Dec 2026 15:00:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "Claude营收增速恐从47%掉到14%，9000亿账单还得付"
     }
    ]
   },
@@ -257,6 +257,14 @@ window.INDUSTRY_DATA = {
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
+     "link": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
+     "pubDate": "Mon, 28 Dec 2026 21:46:35 +0000",
+     "summary": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University. Abstract Excerpt: “Contemporary large language models (LLMs) exhibit heterogeneous memory access patterns: bulk sequential",
+     "source": "Semiconductor Engineering",
+     "zh": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)"
+    },
     {
      "title": "Silicon carbide UV single-photon detector with record-low dark count rate",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/nanjing-281226.shtml",
@@ -488,14 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products. The post Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal"
-    },
-    {
-     "title": "1AU emerges from stealth with $325m to deliver directed energy systems for US defense",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/1au-231226.shtml",
-     "pubDate": "Wed, 23 Dec 2026 20:42:18 GMT",
-     "summary": "1AU Technologies of Austin, TX, USA — a directed energy company building semiconductor-based high-energy laser (HEL) and high-power microwave (HPM) systems — has secured multiple direct prime contracts with the US government designed to “advance national missile defense priorities and US Space Force",
-     "source": "Semiconductor Today",
-     "zh": "1AU emerges from stealth with $325m to deliver directed energy systems for US defense"
     }
    ]
   },
@@ -816,14 +816,6 @@ window.INDUSTRY_DATA = {
      "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
      "source": "TechCrunch Transport",
      "zh": "Uber and WeRide expand self-driving vehicle partnership to London"
-    },
-    {
-     "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-     "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-     "pubDate": "Mon, 21 Dec 2026 21:31:09 +0000",
-     "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
-     "source": "TechCrunch Transport",
-     "zh": "Slate Auto starts production of its low-cost analog EV pickup truck"
     }
    ]
   },
@@ -1450,6 +1442,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Blackboard confirms security breach behind global LMS outage",
+     "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+     "pubDate": "Mon, 28 Dec 2026 16:37:41 -0500",
+     "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+     "source": "BleepingComputer",
+     "zh": "Blackboard confirms security breach behind global LMS outage"
+    },
+    {
      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
      "pubDate": "Mon, 28 Dec 2026 14:59:35 -0500",
@@ -1536,14 +1536,6 @@ window.INDUSTRY_DATA = {
      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
      "source": "BleepingComputer",
      "zh": "Microsoft Teams now lets admins block custom file extensions"
-    },
-    {
-     "title": "Academic publishing giant Springer Nature hit by cyberattack",
-     "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-     "pubDate": "Mon, 28 Dec 2026 07:23:41 -0500",
-     "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-     "source": "BleepingComputer",
-     "zh": "Academic publishing giant Springer Nature hit by cyberattack"
     },
     {
      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
@@ -1677,7 +1669,7 @@ window.INDUSTRY_DATA = {
      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
      "link": "https://lamaterial.com/p/x2-six-flags-investigation",
      "pubDate": "Mon, 28 Dec 2026 20:39:24 +0000",
-     "summary": "Article URL: https://lamaterial.com/p/x2-six-flags-investigation Comments URL: https://news.ycombinator.com/item?id=51093891 Points: 29 # Comments: 2",
+     "summary": "Article URL: https://lamaterial.com/p/x2-six-flags-investigation Comments URL: https://news.ycombinator.com/item?id=51093891 Points: 38 # Comments: 4",
      "source": "Hacker News",
      "zh": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders"
     },
@@ -1685,7 +1677,7 @@ window.INDUSTRY_DATA = {
      "title": "Check if Claude's trojan ran on your device",
      "link": "https://github.com/LayoutXML/Umber-Finch-check",
      "pubDate": "Mon, 28 Dec 2026 20:36:56 +0000",
-     "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 121 # Comments: 26",
+     "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 184 # Comments: 45",
      "source": "Hacker News",
      "zh": "Check if Claude's trojan ran on your device"
     },
@@ -1693,7 +1685,7 @@ window.INDUSTRY_DATA = {
      "title": "Beyond the Git bottleneck: scaling Git on any server",
      "link": "https://www.source.dev/journal/beyond-the-git-bottleneck",
      "pubDate": "Mon, 28 Dec 2026 20:36:38 +0000",
-     "summary": "Article URL: https://www.source.dev/journal/beyond-the-git-bottleneck Comments URL: https://news.ycombinator.com/item?id=51093845 Points: 13 # Comments: 2",
+     "summary": "Article URL: https://www.source.dev/journal/beyond-the-git-bottleneck Comments URL: https://news.ycombinator.com/item?id=51093845 Points: 17 # Comments: 4",
      "source": "Hacker News",
      "zh": "Beyond the Git bottleneck: scaling Git on any server"
     },
@@ -1701,7 +1693,7 @@ window.INDUSTRY_DATA = {
      "title": "Time to DeClaude",
      "link": "https://de-claude.net/",
      "pubDate": "Mon, 28 Dec 2026 20:36:07 +0000",
-     "summary": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 175 # Comments: 28",
+     "summary": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 275 # Comments: 45",
      "source": "Hacker News",
      "zh": "Time to DeClaude"
     },
@@ -1709,7 +1701,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
      "link": "https://yacht-simulator.up.railway.app",
      "pubDate": "Mon, 28 Dec 2026 20:35:37 +0000",
-     "summary": "Article URL: https://yacht-simulator.up.railway.app Comments URL: https://news.ycombinator.com/item?id=51093827 Points: 12 # Comments: 4",
+     "summary": "Article URL: https://yacht-simulator.up.railway.app Comments URL: https://news.ycombinator.com/item?id=51093827 Points: 14 # Comments: 4",
      "source": "Hacker News",
      "zh": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises"
     },
@@ -1725,7 +1717,7 @@ window.INDUSTRY_DATA = {
      "title": "Linux man-pages are no longer maintained due to lack of funding",
      "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
      "pubDate": "Mon, 28 Dec 2026 20:16:25 +0000",
-     "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 210 # Comments: 104",
+     "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 268 # Comments: 121",
      "source": "Hacker News",
      "zh": "Linux man-pages are no longer maintained due to lack of funding"
     },
@@ -2154,20 +2146,84 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "富时A50期指连续夜盘收涨0.48% 报12696点",
-     "link": "https://finance.eastmoney.com/news/1351,202612293966110028.html",
-     "pubDate": "Tue, 29 Dec 2026 05:21:32 +0800",
-     "summary": "富时A50期指连续夜盘收涨0.48%，报12696点。",
-     "source": "东方财富股票",
-     "zh": "富时A50期指连续夜盘收涨0.48% 报12696点"
+     "title": "Medical Properties Trust closes on $866M credit facility refinancing",
+     "link": "https://seekingalpha.com/news/4687055-medical-properties-trust-closes-on-866m-credit-facility-refinancing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 16:43:13 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Medical Properties Trust closes on $866M credit facility refinancing"
     },
     {
-     "title": "美民主党称将传唤鲁比奥就对古巴军事行动作证",
-     "link": "https://finance.eastmoney.com/news/1351,202612293966110182.html",
-     "pubDate": "Tue, 29 Dec 2026 05:21:24 +0800",
-     "summary": "当地时间28日，美国民主党参议员、参议院外交委员会候任主席库恩斯在接受采访时称， 明年1月民主党接管国会多数席位后，该委员会将要求美国国务卿鲁比奥就此次对古巴的军事行动作证。 库恩斯称，鲁比奥于当天凌晨向他“发短信通报对古巴的打击计划”，两人随后于上午通话。鲁比奥称，行动的安排“旨在减少伤亡”“目前没有强行控制古巴国家元首或高级领导人的计划”。 28日稍晚时，库恩斯表示，他已与鲁比奥就出席听证会事宜进行沟通。据库恩斯发言人透露，鲁比奥预计于明年1月27日出席听证会。鲁比奥本人对此暂无回应。 美国多名国会议员批评特朗普政府军事打击古巴 美国国会两党多名议员28日在社交媒体发文，对美军事打击古巴的",
+     "title": "Ocean Power Technologies receives NYSE notice over delayed quarterly filing",
+     "link": "https://seekingalpha.com/news/4687054-ocean-power-technologies-receives-nyse-notice-over-delayed-quarterly-filing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 16:42:31 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Ocean Power Technologies receives NYSE notice over delayed quarterly filing"
+    },
+    {
+     "title": "Azitra receives NYSE American noncompliance notice over stockholders' equity shortfall",
+     "link": "https://seekingalpha.com/news/4687057-azitra-receives-nyse-american-noncompliance-notice-over-stockholders-equity-shortfall?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 16:37:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Azitra receives NYSE American noncompliance notice over stockholders' equity shortfall"
+    },
+    {
+     "title": "How Trump’s Cuba campaign unfolded",
+     "link": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1",
+     "pubDate": "Mon, 28 Dec 2026 21:35:27 GMT",
+     "summary": "US president has had the communist island in his sights since American forces captured Venezuela’s Maduro in January",
+     "source": "Financial Times",
+     "zh": "How Trump’s Cuba campaign unfolded"
+    },
+    {
+     "title": "早知天下事〔2026.12.29〕",
+     "link": "https://finance.eastmoney.com/news/11219,202612293966112898.html",
+     "pubDate": "Tue, 29 Dec 2026 05:34:25 +0800",
+     "summary": "中央军委发出通知，部署军队出席党的二十一大代表选举工作。 中办印发《国家哲学社会科学发展“十五五”规划》。 国办印发《全民科学素质行动规划纲要实施方案》，提出“十五五”时期新目标：到2030年，我国公民具备科学素质比例达到22%，各地区、各人群科学素质发展不均衡状况进一步改善。 外交部发言人就美国对古巴发动打击答记者问。中方敦促美方立即停止对古巴的军事行动、封锁制裁等任何形式的胁迫施压。 国务院关税税则委员会对外发布公告，2027年1月1日起调整部分商品的进口关税税率和税目，我国将对936项商品实施低于最惠国税率的进口暂定税率。 中华人民共和国出入境管理局公告，自12月28日起，将往来港澳人才",
      "source": "东方财富股票",
-     "zh": "美民主党称将传唤鲁比奥就对古巴军事行动作证"
+     "zh": "早知天下事〔2026.12.29〕"
+    },
+    {
+     "title": "美国至12月23日当周外国央行持有美国国债50.86亿美元 前值287.67亿美元",
+     "link": "https://finance.eastmoney.com/news/1351,202612293966111797.html",
+     "pubDate": "Tue, 29 Dec 2026 05:34:24 +0800",
+     "summary": "美国至12月23日当周外国央行持有美国国债50.86亿美元，前值287.67亿美元。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国至12月23日当周外国央行持有美国国债50.86亿美元 前值287.67亿美元"
+    },
+    {
+     "title": "美国11月商品贸易逆差达1627亿美元",
+     "link": "https://finance.eastmoney.com/news/1351,202612293966113140.html",
+     "pubDate": "Tue, 29 Dec 2026 05:30:15 +0800",
+     "summary": "当地时间12月28日，美国人口普查局公布的初步数据显示，美国11月的商品贸易逆差环比扩大8.7%至1627亿美元，超过2025年3月创下的1615亿美元纪录。其中，商品进口额升至3736亿美元，出口额降至2109亿美元。（央视新闻） （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "美国11月商品贸易逆差达1627亿美元"
+    },
+    {
+     "title": "中概股多数下跌，纳斯达克中国金龙指数跌2.77%",
+     "link": "https://finance.eastmoney.com/news/11134,202612293966111870.html",
+     "pubDate": "Tue, 29 Dec 2026 05:26:49 +0800",
+     "summary": "当地时间12月28日，中概股多数下跌， 纳斯达克 中国金龙指数跌2.77%， 哔哩哔哩 跌超8%， 金山云 跌逾6.5%，小鹏 汽车 、传奇生物跌超5%， 蔚来 、 禾赛 科技跌超4%， 百度 集团跌近4%， 霸王茶姬 涨超2%，盛美 半导体 涨超1%。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "中概股多数下跌，纳斯达克中国金龙指数跌2.77%"
+    },
+    {
+     "title": "恒指期货夜盘收涨0.49%",
+     "link": "https://stock.eastmoney.com/news/11233,202612293966112519.html",
+     "pubDate": "Tue, 29 Dec 2026 05:25:13 +0800",
+     "summary": "12月29日，港股期指夜盘收盘，恒生指数 期货 涨0.49%，恒生科技指数 期货 涨0.66%。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "恒指期货夜盘收涨0.49%"
+    },
+    {
+     "title": "应中俄要求 联合国安理会将召开涉古巴问题紧急会议",
+     "link": "https://finance.eastmoney.com/news/1351,202612293966110853.html",
+     "pubDate": "Tue, 29 Dec 2026 05:25:09 +0800",
+     "summary": "记者 获悉，应中国和俄罗斯要求，联合国安理会将于29日上午召开紧急会议，讨论美国对古巴使用武力问题。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "应中俄要求 联合国安理会将召开涉古巴问题紧急会议"
     },
     {
      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
@@ -2202,30 +2258,6 @@ window.INDUSTRY_DATA = {
      "zh": "FT Vest Laddered Autocallable Barrr & Res Inc ETF declares $0.1324 dividend"
     },
     {
-     "title": "FT Vest Autocallable Barrier & High Income ETF declares $0.2186 dividend",
-     "link": "https://seekingalpha.com/news/4687049-ft-vest-autocallable-barrier-and-high-income-etf-declares-0_2186-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 16:18:15 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "FT Vest Autocallable Barrier & High Income ETF declares $0.2186 dividend"
-    },
-    {
-     "title": "FT Vest Laddered Autocallable Barrier & Income ETF declares $0.1716 dividend",
-     "link": "https://seekingalpha.com/news/4687048-ft-vest-laddered-autocallable-barrier-and-income-etf-declares-0_1716-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 16:17:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "FT Vest Laddered Autocallable Barrier & Income ETF declares $0.1716 dividend"
-    },
-    {
-     "title": "FT Vest Laddered Autocallable Bffr & Rslnt Inc ETF declares $0.1229 dividend",
-     "link": "https://seekingalpha.com/news/4687047-ft-vest-laddered-autocallable-bffr-and-rslnt-inc-etf-declares-0_1229-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 16:17:04 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "FT Vest Laddered Autocallable Bffr & Rslnt Inc ETF declares $0.1229 dividend"
-    },
-    {
      "title": "比特币熊市达425天创史上最长纪录，市场对触底信号现分歧",
      "link": "https://wallstreetcn.com/articles/3789068",
      "pubDate": "Tue, 29 Dec 2026 05:13:26 +0800",
@@ -2240,38 +2272,6 @@ window.INDUSTRY_DATA = {
      "summary": "美国战略石油储备（SPR）连续第四周刷新有记录以来的最低水平，而这可能仍未见底。 当地时间12月28日，美国能源部最新数据显示，截至12月25日当周，美国战略石油储备中的原油库存减少约370万桶，降至 2.557亿桶，创1982年有周度统计记录以来的最低水平。 自今年2月底伊朗战争爆发以来，美国战略石油储备已累计减少近1.6亿桶，降幅超过38%。为缓解战争引发的全球石油供应冲击，美国此前承诺释放1.72亿桶战略石油储备。 美国能源信息署（EIA）最新预测显示， 美国战略石油储备将在2027年一季度末进一步降至2.414亿桶，并在二季度末维持这一水平，直至下半年才出现明显回升。 与此同时，尽管美",
      "source": "华尔街见闻",
      "zh": "美国战略石油储备连续四周创历史新低，EIA预计明年下半年明显回升"
-    },
-    {
-     "title": "WTI原油期货结算价为每桶79.89美元",
-     "link": "https://finance.eastmoney.com/news/11233,202612293966108319.html",
-     "pubDate": "Tue, 29 Dec 2026 05:08:01 +0800",
-     "summary": "每经AI快讯，12月29日，WTI原油 期货 结算价为每桶79.89美元，下跌1.04美元，跌幅1.29%。布伦特原油 期货 结算价为每桶90.15美元，下跌0.65美元，跌幅0.72%。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "WTI原油期货结算价为每桶79.89美元"
-    },
-    {
-     "title": "上期所原油期货夜盘收跌0.91%，报565.7元/桶",
-     "link": "https://finance.eastmoney.com/news/11233,202612293966108288.html",
-     "pubDate": "Tue, 29 Dec 2026 05:08:01 +0800",
-     "summary": "每经AI快讯，12月29日，上期所原油 期货 夜盘收跌0.91%，报565.7元/桶。沪金主力合约收跌0.83%，报774元/克，沪银主力合约收跌1.48%，报9933元/千克。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "上期所原油期货夜盘收跌0.91%，报565.7元/桶"
-    },
-    {
-     "title": "墨西哥总统：支持就当前古巴局势召开联合国安理会会议",
-     "link": "https://finance.eastmoney.com/news/1351,202612293966107042.html",
-     "pubDate": "Tue, 29 Dec 2026 05:04:52 +0800",
-     "summary": "当地时间12月28日，墨西哥总统辛鲍姆在社交媒体上发文表示，她已同联合国秘书长古特雷斯和古巴国家主席迪亚斯-卡内尔通电话，重申墨西哥在古巴问题上的立场，并支持就当前局势召开联合国安理会会议，以推动和平与对话。 辛鲍姆强调，墨西哥始终坚持以促进和平、不干涉内政和充分尊重各国主权为基础的外交政策。 当天稍早时，辛鲍姆表示，墨西哥坚决反对美国对古巴发动军事袭击，要求停止一切威胁和平的行动。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "墨西哥总统：支持就当前古巴局势召开联合国安理会会议"
-    },
-    {
-     "title": "塞尔维亚公布总统选举初步计票结果 萨伊契奇获胜",
-     "link": "https://finance.eastmoney.com/news/1351,202612293966106651.html",
-     "pubDate": "Tue, 29 Dec 2026 05:04:14 +0800",
-     "summary": "当地时间12月28日，塞尔维亚共和国选举委员会公布总统选举初步计票结果，由公民团体“学生再次获胜”推举的候选人拉多米尔·萨伊契奇获胜。 萨伊契奇1961年出生于贝尔格莱德，是塞尔维亚著名有机化学家，现任贝尔格莱德大学化学教授、塞尔维亚科学与艺术院院士。今年11月，他获得“学生再次获胜”公民团体推举，参加此次总统选举。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "塞尔维亚公布总统选举初步计票结果 萨伊契奇获胜"
     },
     {
      "title": "美股三大指数集体收跌 大型科技股普遍走低",
@@ -2370,28 +2370,20 @@ window.INDUSTRY_DATA = {
      "zh": "Trump gives Cuba a ‘short’ window to negotiate after US strikes"
     },
     {
-     "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
-     "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
-     "pubDate": "Mon, 28 Dec 2026 18:13:00 GMT",
-     "summary": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.",
-     "source": "MarketWatch",
-     "zh": "It’s not just chips — how new controls on exports to China could hit the broader AI trade"
+     "title": "金融法草案三审 进一步规范金融产品营销行为",
+     "link": "http://www.eeo.com.cn/2026/1229/1143540.shtml",
+     "pubDate": "Tue, 29 Dec 2026 02:13:23 +0800",
+     "summary": "《中华人民共和国金融法（草案）》（以下简称“金融法草案”或“草案”）12月28日提请十四届全国人大常委会第二十六次会议三次审议。草案三审稿进一步规范金融产品营销行为，针对不同类型的金融消费者、投资者实行差异化的保护制度。 金融法是我国金融领域管总的基础性、综合性、统领性法律，定位于金融法律体系中的“1”，发挥指导、统领、规范作用。2026年6月、11月，全国人大常委会会议对金融法草案先后进行了两次审议...",
+     "source": "经济观察网",
+     "zh": "金融法草案三审 进一步规范金融产品营销行为"
     },
     {
-     "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-     "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-     "pubDate": "Mon, 28 Dec 2026 18:11:48 GMT",
-     "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-     "source": "CNBC",
-     "zh": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island"
-    },
-    {
-     "title": "Strikes on Cuba draw outrage from US lawmakers",
-     "link": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
-     "pubDate": "Mon, 28 Dec 2026 17:49:54 GMT",
-     "summary": "US president’s latest foreign military action condemned in Washington and global capitals",
-     "source": "Financial Times",
-     "zh": "Strikes on Cuba draw outrage from US lawmakers"
+     "title": "前11个月万能险保费近6000亿元",
+     "link": "http://www.eeo.com.cn/2026/1229/1143539.shtml",
+     "pubDate": "Tue, 29 Dec 2026 02:13:20 +0800",
+     "summary": "近日，国家金融监督管理总局发布前11个月人身险公司经营情况。从各细分险种来看，今年前11个月，寿险保费收入同比增长2.5%，意外险、健康险、投连险的保费收入同比下降。相较之下，保户投资款新增交费（以万能险相关资金为主）为5962亿元，同比增长6.9%，增速较高。 万能险是指包含保险保障功能并可追加保费或调整保险金额、设立单独保单账户、提供最低收益保证，且产品名称中包含“万能型”字样的人身保险产品。 ...",
+     "source": "经济观察网",
+     "zh": "前11个月万能险保费近6000亿元"
     }
    ]
   },

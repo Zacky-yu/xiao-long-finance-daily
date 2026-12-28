@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/28 15:51:58",
+ "generated_at": "2026/12/28 16:00:57",
  "recent_days": 7,
  "industries": [
   {
@@ -9,12 +9,52 @@
    "total": 16,
    "items": [
     {
+     "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+     "link": "https://www.qbitai.com/2026/12/519915.html",
+     "pubDate": "Mon, 28 Dec 2026 07:02:16 +0000",
+     "summary": "成本节省率最高达66.5%",
+     "source": "量子位",
+     "zh": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本"
+    },
+    {
      "title": "12条技巧让Claude干大活，Anthropic工程师亲授独门诀窍",
      "link": "https://zhidx.com/p/624225.html",
      "pubDate": "Mon, 28 Dec 2026 14:15:43 +0800",
      "summary": "智东西 作者 | 王涵 编辑 | 心缘 AI发展到今天，越来越多开发者已经在工作和生活中用上了Claude Code，但你真的会用它吗？ 智东西12月28日报道，12月26日，Anthropic Claude Code团队核心工程师Addy Osmani，在海外社交媒体X上分享了 12条Claude Code使用技巧 。 在Addy Osmani看来，让Claude Code具备 自我验证能力 ，是提升其任务执行效果的重要一步。当 Claude能够启动应用、运行测试并检查自己的判断时，它就不再只是一个被动修复代码问题的工具，而是 能够独立定位问题、验证方案并持续解决复杂任务的智能体 。 Add",
      "source": "智东西",
      "zh": "12条技巧让Claude干大活，Anthropic工程师亲授独门诀窍"
+    },
+    {
+     "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+     "link": "https://www.qbitai.com/2026/12/519897.html",
+     "pubDate": "Mon, 28 Dec 2026 05:51:57 +0000",
+     "summary": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+     "source": "量子位",
+     "zh": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务"
+    },
+    {
+     "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+     "link": "https://www.qbitai.com/2026/12/519893.html",
+     "pubDate": "Mon, 28 Dec 2026 03:59:39 +0000",
+     "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+     "source": "量子位",
+     "zh": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案"
+    },
+    {
+     "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+     "link": "https://www.qbitai.com/2026/12/519889.html",
+     "pubDate": "Mon, 28 Dec 2026 02:58:09 +0000",
+     "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+     "source": "量子位",
+     "zh": "20%任务吃掉80%Token预算！大模型算账指南来了"
+    },
+    {
+     "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+     "link": "https://www.qbitai.com/2026/12/519877.html",
+     "pubDate": "Mon, 28 Dec 2026 00:37:34 +0000",
+     "summary": "6天时间，从弱BSD干到强BSD",
+     "source": "量子位",
+     "zh": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求"
     },
     {
      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -65,6 +105,14 @@
      "zh": "再获菲奖级成果？OpenAI攻克完整强BSD猜想"
     },
     {
+     "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+     "link": "https://www.qbitai.com/2026/12/519851.html",
+     "pubDate": "Sun, 27 Dec 2026 11:16:52 +0000",
+     "summary": "",
+     "source": "量子位",
+     "zh": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！"
+    },
+    {
      "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
      "link": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
      "pubDate": "Sun, 27 Dec 2026 10:47:20 +0000",
@@ -113,22 +161,6 @@
      "zh": "Meet Orion: A New Superhuman Optimization Software"
     },
     {
-     "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
-     "link": "https://www.qbitai.com/2026/12/519794.html",
-     "pubDate": "Sun, 27 Dec 2026 04:35:02 +0000",
-     "summary": "AI正式进入许愿创作时代",
-     "source": "量子位",
-     "zh": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了"
-    },
-    {
-     "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-     "link": "https://www.qbitai.com/2026/12/519778.html",
-     "pubDate": "Sun, 27 Dec 2026 04:32:38 +0000",
-     "summary": "神经网络只是通向AGI的「脚手架」吗？",
-     "source": "量子位",
-     "zh": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」"
-    },
-    {
      "title": "一条Rollout就够了，多模态OPD提速11.5倍，性能反超在线蒸馏",
      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083424&idx=3&sn=78741c8e9f0a21790eb02b57231c6d6d",
      "pubDate": "Sun, 27 Dec 2026 12:28:00 +0800",
@@ -151,22 +183,6 @@
      "summary": "相信未来的10年，我们会看到更多的AI设计的新一代药物分子成功的进入三期，并且成功上市。",
      "source": "机器之心",
      "zh": "十年内用AI攻克所有疾病？一家中国AI制药公司的解题思路"
-    },
-    {
-     "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-     "link": "https://www.qbitai.com/2026/12/519770.html",
-     "pubDate": "Sun, 27 Dec 2026 02:20:08 +0000",
-     "summary": "终极目标是亲手下架Claude Code",
-     "source": "量子位",
-     "zh": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness"
-    },
-    {
-     "title": "原来OpenAI找到了数学猜想的万能钥匙！",
-     "link": "https://www.qbitai.com/2026/12/519757.html",
-     "pubDate": "Sun, 27 Dec 2026 02:15:14 +0000",
-     "summary": "张量的欧几里得几何",
-     "source": "量子位",
-     "zh": "原来OpenAI找到了数学猜想的万能钥匙！"
     },
     {
      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -193,14 +209,6 @@
      "zh": "OpenAI华人研究员：纯代码击败神经网络"
     },
     {
-     "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
-     "link": "https://www.qbitai.com/2026/12/519737.html",
-     "pubDate": "Sat, 26 Dec 2026 13:50:45 +0000",
-     "summary": "一场AI之外的创业潮，已悄然展开",
-     "source": "量子位",
-     "zh": "旧时代密码告危，量子计算创业投资已经抢起来了"
-    },
-    {
      "title": "12 New Python Libraries You Need to Try in 2027",
      "link": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
      "pubDate": "Sat, 26 Dec 2026 13:00:00 +0000",
@@ -215,14 +223,6 @@
      "summary": "智东西 作者 | ZeR0 编辑 | 漠影 智东西12月26日报道，在CES 2027开幕前夕，谷歌中国大客户部行业副总裁Katherine Zhang与智东西等媒体进行交流，分享了谷歌对中国智能硬件出海下一程的最新观察与助力。 “AI Search（AI搜索）是最大的变化。”Katherine谈道，从挖掘潜在消费需求、借助YouTube创作者拓展用户群体，到将广告融入AI多轮对话，谷歌正将其在搜索、视频、广告和AI领域的能力串联起来，帮助中国智能硬件走进更多海外普通家庭。 Katherine告诉智东西，谷歌正在推进智能体电商（ Agentic Commerce ），已有一些中国出海客户在积极",
      "source": "智东西",
      "zh": "中国智能硬件出海迎下一轮机会，谷歌掏独家经验教你避坑"
-    },
-    {
-     "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
-     "link": "https://www.qbitai.com/2026/12/519715.html",
-     "pubDate": "Sat, 26 Dec 2026 11:41:30 +0000",
-     "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
-     "source": "量子位",
-     "zh": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜"
     },
     {
      "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
@@ -1449,6 +1449,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+     "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+     "pubDate": "Mon, 28 Dec 2026 07:50:08 +0000",
+     "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns"
+    },
+    {
      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
      "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
      "pubDate": "Mon, 28 Dec 2026 07:27:09 +0000",
@@ -1601,14 +1609,6 @@
      "zh": "Three Movable Type Vulnerabilities Exploited in Attacks"
     },
     {
-     "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-     "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-     "pubDate": "Thu, 24 Dec 2026 12:19:04 +0000",
-     "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
-     "source": "SecurityWeek",
-     "zh": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code"
-    },
-    {
      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
      "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
      "pubDate": "Wed, 23 Dec 2026 22:51:14 GMT",
@@ -1656,6 +1656,22 @@
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "实地探访美国数据中心：抗议者到底在反对什么？",
+     "link": "https://www.huxiu.com/article/4916981.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 15:50:33 +0800",
+     "summary": "一边是硅谷史无前例的AI基建浪潮，另一边，却是美国愈演愈烈的数据中心抗议运动。 2026年美国中期选举中，10个州的地方选票上出现了47项与数据中心有关的议案，其中46项的结果都倾向于限制数据中心开发。那些曾经以税收优惠大力吸引数据中心投资的地方政府，也开始转变立场。 当数据中心成为一个跨党派的政治议题，争议的焦点早已不只是噪音、污染、水电资源和选址。反对数据中心的声音背后，是部分美国民众对AI革命的焦虑，也是硅谷与美国普通民众之间日益扩大的裂痕。 谁在享受AI创造的经济红利？谁又在承担这场技术革命的现实成本？硅谷所描绘的美好未来，又有多少普通人能够真正参与其中？",
+     "source": "虎嗅",
+     "zh": "实地探访美国数据中心：抗议者到底在反对什么？"
+    },
+    {
+     "title": "2026年，105家加密财库大溃败",
+     "link": "https://www.huxiu.com/article/4917648.html?f=rss",
+     "pubDate": "Mon, 28 Dec 2026 15:48:50 +0800",
+     "summary": "本文来自微信公众号： Odaily ，作者：Golem 年底仅剩11家还在买币。 2026年，加密财库（DAT）遭遇大溃败。Odaily星球日报统计了市场上105家主流加密财库公司2026年的动向，结果如下： 至少36家加密财库上市公司在2026年至少减持过一次；其中16家完全清空了至少一种财库代币，8家明确终止原有财库战略； 全年至少有一次公开增持记录的公司有39家；截至12月，当年仍能查到公开增持记录的仅剩11家，其中9家为BTC财库公司，另外两家分别为ETH财库公司BitMine和TRX财库公司Tron Inc.； 4家加密财库公司的上市交易计划告吹； 另有40家加密财库公司在2026年",
+     "source": "虎嗅",
+     "zh": "2026年，105家加密财库大溃败"
+    },
     {
      "title": "快舟十二号运载火箭一级发动机系统试车试验取得圆满成功，计划 2027 年完成首飞并投入市场",
      "link": "https://www.ithome.com/1/048/491.htm",
@@ -1724,7 +1740,7 @@
      "title": "今年“最大”破产案诞生了",
      "link": "https://www.huxiu.com/article/4917635.html?f=rss",
      "pubDate": "Mon, 28 Dec 2026 15:16:59 +0800",
-     "summary": "本文来自微信公众号： 投中网 ，作者：陈美，编辑：王庆武 市值跌超96%，股价不足1美元。 本文字数2483 手搓量丨93%AI含量丨7% 250亿美元债务，10年时间，一家美国第四大有线电视运营商，轰然倒塌。 这便是Optimum的“一生”，这家曾经被视为美国宽带与有线电视领域“最后堡垒”的电信巨头，曾靠着疯狂的杠杆并购席卷全美。如今，承载着昔日媒体帝国梦的亿万富豪德拉希（Patrick Drahi），却背负着超250亿美元（约合人民币1675亿元）的巨额债务，成为今年“最大”破产案。 近日，随着得克萨斯州法院正式收到宽带和有线电视运营商Optimum递交的《破产法》第11章破产保护。自此，",
+     "summary": "本文来自微信公众号： 投中网 ，作者：陈美，编辑：王庆武，题图来自：AI生成 250亿美元债务，10年时间，一家美国第四大有线电视运营商，轰然倒塌。 这便是Optimum的&ldquo;一生&rdquo;，这家曾经被视为美国宽带与有线电视领域&ldquo;最后堡垒&rdquo;的电信巨头，曾靠着疯狂的杠杆并购席卷全美。如今，承载着昔日媒体帝国梦的亿万富豪德拉希 （Patrick Drahi） ，却背负着超250亿美元 （约合人民币1675亿元） 的巨额债务，成为今年&ldquo;最大&rdquo;破产案。 近日，随着得克萨斯州法院正式收到宽带和有线电视运营商Optimum递交的《破产法》第11",
      "source": "虎嗅",
      "zh": "今年“最大”破产案诞生了"
     },
@@ -1743,22 +1759,6 @@
      "summary": "我们30人团队做休闲模拟经营手游，去年Q4在韩国Google Play上线，起量期DAU约3万。最近收到平台通知，要求补齐GRAC分级信息并调整游戏内付费抽奖展示，否则面临下架风险。我们已对照GRAC自查表修改了年龄提示和广告标识，但发现韩语本地化文本里仍有未标注的概率说明，审核反馈也说不清具体哪一条不合规。现在卡在不知道是按平台要求先整改还是按GRAC分级标准重做提审材料，想判断：韩国这类分级合规问题，通常以平台审核口径为准还是以GRAC官方标准为准？",
      "source": "白鲸出海",
      "zh": "韩国上线后因GRAC分级被要求整改，本地化合规该怎么补？"
-    },
-    {
-     "title": "可扩展的心智、记忆与人的一生：心智的边界",
-     "link": "https://www.huxiu.com/article/4917604.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 15:01:18 +0800",
-     "summary": "本文来自微信公众号： 互联世界的记忆 ，作者：鲍捷，原文标题：《可扩展的心智、记忆与人的一生（一）：心智的边界》，题图来自：AI生成 2026 年 11 月，我把能找到的文档、邮件、微博、论文都导进了自己写的日记系统&ldquo;起居注&rdquo;。导完我算了一笔账。我以前说过，一个人的一生是由 5 亿个字描述的。我丢掉的那 4 亿多字，就是我丢掉的认知盈余。我丢掉的算是少的，大部分人的一生，99.9% 都丢掉了。我只丢掉了 90%。 这一组文章讲三个问题： 1. 心智能不能不在脑子里？ 2. 记忆放到脑子外面以后，应该怎么组织？ 3. 如果一个人的一生主要由记忆构成，那么记忆留下来，意味着",
-     "source": "虎嗅",
-     "zh": "可扩展的心智、记忆与人的一生：心智的边界"
-    },
-    {
-     "title": "大模型进入执行阶段：企业真正缺的不是更多智能体",
-     "link": "https://www.huxiu.com/article/4917610.html?f=rss",
-     "pubDate": "Mon, 28 Dec 2026 15:00:38 +0800",
-     "summary": "本文来自微信公众号： 路演时间 ，作者：马建伟 大模型产业正在发生一个容易被误读的变化。 过去几年，企业讨论AI，主要看模型能不能写得更好、答得更准、总结得更快。现在，越来越多的系统开始进入业务流程：检索资料、调用工具、修改代码、处理订单、协调供应链、生成方案，甚至在有限权限内完成多步骤操作。 这不是简单的产品升级。它改变了企业购买AI的方式，也改变了企业需要沉淀的能力。 但问题也随之出现。智能体数量、token消耗量和试点项目数量都在增长，真正进入稳定生产、并被财务结果验证的项目仍然有限。 Gartner在2026年12月发布的调查显示，35%的组织仍把AI限制在少数生产场景中；在接受调查的",
-     "source": "虎嗅",
-     "zh": "大模型进入执行阶段：企业真正缺的不是更多智能体"
     },
     {
      "title": "日本丙午年迷信如何在几十年后产生影响",
@@ -1881,20 +1881,20 @@
      "zh": "京东最“贵”的一群人"
     },
     {
-     "title": "Do we need a cloud for small software?",
-     "link": "https://www.ycombinator.com/rfs#a-cloud-for-small-software",
-     "pubDate": "Mon, 28 Dec 2026 04:52:40 +0000",
-     "summary": "Article URL: https://www.ycombinator.com/rfs#a-cloud-for-small-software Comments URL: https://news.ycombinator.com/item?id=51082059 Points: 21 # Comments: 19",
-     "source": "Hacker News",
-     "zh": "Do we need a cloud for small software?"
+     "title": "How China is remaking universities for tech, axing 12,000+ degrees in five years, mostly in arts and humanities, and approving 15 new AI and tech majors in 2026 (Sylvie Zhuang/CNN)",
+     "link": "https://www.techmeme.com/261227/p20#a261227p20",
+     "pubDate": "Sun, 27 Dec 2026 23:30:01 -0500",
+     "summary": "Sylvie Zhuang / CNN : How China is remaking universities for tech, axing 12,000+ degrees in five years, mostly in arts and humanities, and approving 15 new AI and tech majors in 2026 &nbsp; &mdash;&nbsp; As artificial intelligence forces its way into every area of human life, many teachers and stude",
+     "source": "Techmeme",
+     "zh": "How China is remaking universities for tech, axing 12,000+ degrees in five years, mostly in arts and humanities, and approving 15 new AI and tech majors in 2026 (Sylvie Zhuang/CNN)"
     },
     {
-     "title": "FM Radio Cartridge for Game Boy",
-     "link": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-     "pubDate": "Mon, 28 Dec 2026 04:39:26 +0000",
-     "summary": "Article URL: https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html Comments URL: https://news.ycombinator.com/item?id=51081936 Points: 54 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "FM Radio Cartridge for Game Boy"
+     "title": "ByteDance is betting on microdramas to be its next global hit; Sensor Tower: its PineDrama app has hit 144M downloads and 50M MAUs since its January launch (Juro Osawa/The Information)",
+     "link": "https://www.techmeme.com/261227/p19#a261227p19",
+     "pubDate": "Sun, 27 Dec 2026 22:55:01 -0500",
+     "summary": "Juro Osawa / The Information : ByteDance is betting on microdramas to be its next global hit; Sensor Tower: its PineDrama app has hit 144M downloads and 50M MAUs since its January launch &nbsp; &mdash;&nbsp; For its next global hit, TikTok creator ByteDance is looking to a new entertainment format t",
+     "source": "Techmeme",
+     "zh": "ByteDance is betting on microdramas to be its next global hit; Sensor Tower: its PineDrama app has hit 144M downloads and 50M MAUs since its January launch (Juro Osawa/The Information)"
     }
    ]
   },
@@ -2153,12 +2153,84 @@
    "total": 13,
    "items": [
     {
+     "title": "国内商品期货收盘，多晶硅涨超5%",
+     "link": "http://www.eeo.com.cn/2026/1228/1143192.shtml",
+     "pubDate": "Mon, 28 Dec 2026 15:52:10 +0800",
+     "summary": "【国内商品期货收盘，多晶硅涨超5%】12月28日，国内商品期货收盘，涨跌不一。多晶硅涨超5%，沥青、丙烯涨超4%，PVC、燃料油等涨超2%，聚丙烯、沪铜等涨超1%，花生、乙二醇等小幅上涨；苹果跌超4%，沪锡、棉花等跌超3%，烧碱、豆二等跌超2%，红枣、工业硅等跌超1%，菜籽粕、瓶片等小幅下跌。(中新经纬APP)",
+     "source": "经济观察网",
+     "zh": "国内商品期货收盘，多晶硅涨超5%"
+    },
+    {
+     "title": "外交部回应中俄在天然气领域合作",
+     "link": "https://finance.eastmoney.com/news/11790,202612283965589793.html",
+     "pubDate": "Mon, 28 Dec 2026 15:51:40 +0800",
+     "summary": "12月28日，外交部发言人毛宁主持例行记者会。有记者就中俄在 天然气 领域合作提问。 对此，毛宁表示，中国和俄罗斯在包括能源在内的各个领域都保持着良好的合作。我们愿意同俄罗斯方面继续本着相互尊重、互利共赢的原则，推动两国务实合作取得更多成果，更好地造福两国人民。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "外交部回应中俄在天然气领域合作"
+    },
+    {
+     "title": "【调研快报】皓元医药接待东吴证券等41家机构调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612283965589343.html",
+     "pubDate": "Mon, 28 Dec 2026 15:51:21 +0800",
+     "summary": "皓元医药 12月28日公告称， 12月9日至12月25日 接待 东吴证券 等41家机构 调研。 接待人员包括董事会秘书 沈卫红。 公司就以下问题进行了回复： 1、据公司已披露的定期报告,生命科学试剂业务近年保持较快增长。请介绍该业务增长的主要驱动因素? 回答:2026年前三季度,公司前端生命科学试剂业务实现收入18.95亿元,同比增长30.83%,占公司主营业务收入比重为72%。该业务保持较快增长,主要由需求、产品和渠道三方面因素共同支撑。 需求端,... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与",
+     "source": "东方财富股票",
+     "zh": "【调研快报】皓元医药接待东吴证券等41家机构调研"
+    },
+    {
+     "title": "美防长称F-35战机对古巴实施打击",
+     "link": "https://finance.eastmoney.com/news/11790,202612283965589153.html",
+     "pubDate": "Mon, 28 Dec 2026 15:49:39 +0800",
+     "summary": "美国国防部长赫格塞思28日说，对古巴的打击由美军南方司令部主导，由美国F-35战斗机执行。 赫格塞思说，美军当天凌晨对古巴哈瓦那海军造船厂实施了精确打击，“摧毁了古巴的进攻性武器，特别是空中和海上攻击 无人机 ”。赫格塞思指责古巴“秘密采购、组装、储存和测试攻击 无人机 ”。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "美防长称F-35战机对古巴实施打击"
+    },
+    {
+     "title": "日元跌至7月以来低点，年末流动性不足加剧贬值压力",
+     "link": "https://finance.eastmoney.com/news/1351,202612283965589570.html",
+     "pubDate": "Mon, 28 Dec 2026 15:49:34 +0800",
+     "summary": "由于年末市场流动性偏低，加剧了外汇市场的价格波动，同时投资者持续警惕官方干预风险，日元跌至去年7月以来的最低水平。当时，日本和美国当局曾出手干预以支撑日元汇率。日元兑美元周一一度下跌0.5%，至162.72日元。去年7月，日元兑美元汇率曾短暂触及163.99，为20世纪80年代以来最低水平。三井住友日兴证券外汇及利率策略师Rinto Maruyama表示：“主要驱动因素只是年末市场流动性不足，这使市场更容易出现幅度较大的波动。”他表示：“随着进入1月，美联储与其他央行在加息立场上的分歧，显然更有利于美元进一步走强。” （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "日元跌至7月以来低点，年末流动性不足加剧贬值压力"
+    },
+    {
      "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
      "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-     "pubDate": "Mon, 28 Dec 2026 07:49:05 GMT",
+     "pubDate": "Mon, 28 Dec 2026 07:49:31 GMT",
      "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
      "source": "CNBC",
      "zh": "Trump says U.S. launched a ‘precision strike’ against Cuba"
+    },
+    {
+     "title": "【调研快报】影石创新接待国金证券等38家机构调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612283965589087.html",
+     "pubDate": "Mon, 28 Dec 2026 15:49:27 +0800",
+     "summary": "影石创新 12月28日公告称， 11月9日至12月25日 接待 国金证券 等38家机构 调研。 接待人员包括董事会秘书 厉扬,IR 沈锦婷。 公司就以下问题进行了回复： Q1:近期公司推出了Ace Pro3新品,市场关注度比较高,公司可以介绍一下Ace Pro3新品的销量表现怎么样吗? 尊敬的投资者您好!影石Ace Pro3上市首日包揽多平台单品销量第一,截至2026年12月1日,实时榜单显示Ace Pro3位列抖音运动相机实时商品排行榜/ 京东 运动相机实时热销商品... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨",
+     "source": "东方财富股票",
+     "zh": "【调研快报】影石创新接待国金证券等38家机构调研"
+    },
+    {
+     "title": "报道：台积电2027年涨价方案确定 先进制程涨5-10%",
+     "link": "https://stock.eastmoney.com/news/1611,202612283965589479.html",
+     "pubDate": "Mon, 28 Dec 2026 15:46:47 +0800",
+     "summary": "据报道， 台积电 2027年涨价方案已确定，依据个别客户采用制程与用量涨价幅度不一，先进制程定案涨幅约5-10%。 台积电 此前已多次对外指出，不评论价格问题，并强调定价以策略导向为主。 （文章来源：华尔街见闻）",
+     "source": "东方财富股票",
+     "zh": "报道：台积电2027年涨价方案确定 先进制程涨5-10%"
+    },
+    {
+     "title": "台积电被曝敲定2027年涨价定案：先进制程涨幅约5%至10%，2纳米订单排到2028年以后",
+     "link": "https://wallstreetcn.com/articles/3789041",
+     "pubDate": "Mon, 28 Dec 2026 15:45:45 +0800",
+     "summary": "台积电先进制程涨价预期进一步升温。随着2027年临近，市场再度传出台积电已敲定新一轮涨价方案， 先进制程涨幅预计约为5%至10% ，但具体幅度将根据客户采用的制程节点及晶圆采购量有所不同。 据中国台湾省《经济日报》12月28日报道，业界传出台积电2027年调涨报价已定案，主要是为了反映生产成本上升。不过，业内人士认为，未来四年台积电的定价能力仍不是主要问题，真正值得关注的是产能扩张速度、美国出口管制政策以及市场需求变化。 台积电方面此前多次表示，不评论价格问题，并强调公司的定价策略始终以策略导向而非机会导向为原则。台积电董事长魏哲家在2026年6月股东会后曾表示，晶圆价格需要反映产品应有的价值",
+     "source": "华尔街见闻",
+     "zh": "台积电被曝敲定2027年涨价定案：先进制程涨幅约5%至10%，2纳米订单排到2028年以后"
+    },
+    {
+     "title": "《机动车号牌自动识别系统》国家标准发布 明年6月1日起实施",
+     "link": "http://www.eeo.com.cn/2026/1228/1143186.shtml",
+     "pubDate": "Mon, 28 Dec 2026 15:45:19 +0800",
+     "summary": "市场监管总局近日批准发布《机动车号牌自动识别系统》国家标准，将自2027年6月1日起实施。",
+     "source": "经济观察网",
+     "zh": "《机动车号牌自动识别系统》国家标准发布 明年6月1日起实施"
     },
     {
      "title": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”",
@@ -2175,14 +2247,6 @@
      "summary": "2026年1—11月，全国各电力交易机构累计完成交易电量71564亿千瓦时，同比增长18.7%。从交易范围看，省内交易电量56019亿千瓦时，同比增长22.2%；跨省跨区交易电量15545亿千瓦时，同比增长7.4%。",
      "source": "经济观察网",
      "zh": "2026年1—11月全国电力市场交易电量突破7万亿千瓦时 同比增长18.7%"
-    },
-    {
-     "title": "美称打击古巴“规模有限” 无进一步行动计划",
-     "link": "https://finance.eastmoney.com/news/1345,202612283965582728.html",
-     "pubDate": "Mon, 28 Dec 2026 15:36:14 +0800",
-     "summary": "据美国方面消息，美国于美国东部时间28日凌晨2时对古巴军事基础设施发动打击，击中了首都哈瓦那的四个仓库。两名美国官员表示，此次打击“规模有限”，目前没有进一步行动的计划。 （文章来源：央视新闻客户端）",
-     "source": "东方财富资讯",
-     "zh": "美称打击古巴“规模有限” 无进一步行动计划"
     },
     {
      "title": "Vodafone discloses cyberattack on digital systems; network unaffected",
@@ -2225,14 +2289,6 @@
      "zh": "Trump announces U.S. strikes on Cuba in 'completely successful' operation"
     },
     {
-     "title": "特朗普称不会签署相关芯片法案 外交部回应",
-     "link": "https://finance.eastmoney.com/news/1345,202612283965573656.html",
-     "pubDate": "Mon, 28 Dec 2026 15:25:00 +0800",
-     "summary": "12月28日，外交部发言人毛宁主持例行记者会。 路透社记者提问，美国总统特朗普表示他不会签署相关芯片法案，但会任由该法案继续走完立法程序并成为法律。中方如何看待这一动向？中方有关部门是否会与特朗普总统沟通，探讨如何尽可能减少该法案对中国 人工智能 （AI）发展的影响？ “中方已经多次就有关法案阐明了立场，我们也注意到各方都对这一法案表达了反对和关切。”毛宁指出，这一法案严重背离两国元首达成的重要共识和中美的经贸磋商安排，严重损害两国关系。法案一旦落地实施，将对国际经贸秩序，全球 半导体 产供链的稳定和国际 人工智能 合作带来严重的冲击和影响，损人害己，不得人心。 “我们再次敦促美方停止将经贸和",
-     "source": "东方财富资讯",
-     "zh": "特朗普称不会签署相关芯片法案 外交部回应"
-    },
-    {
      "title": "安全公司称亚马逊AI健康助手在测试中泄露内部信息，还列出了自身潜在代码缺陷",
      "link": "https://wallstreetcn.com/articles/3789034",
      "pubDate": "Mon, 28 Dec 2026 15:24:09 +0800",
@@ -2241,44 +2297,12 @@
      "zh": "安全公司称亚马逊AI健康助手在测试中泄露内部信息，还列出了自身潜在代码缺陷"
     },
     {
-     "title": "外交部：敦促美方停止将经贸和科技问题政治化、武器化",
-     "link": "https://finance.eastmoney.com/news/1345,202612283965572363.html",
-     "pubDate": "Mon, 28 Dec 2026 15:21:33 +0800",
-     "summary": "12月28日，外交部发言人毛宁主持例行记者会。有记者问，针对美国国会日前通过出口管制相关法案，荷兰、欧盟等领导人纷纷表示反对，指出相关管制损害各国政策自主权，强迫欧洲公司为美政策买单，毫无正当理由，没有必要且不明智。不少美国企业也表达担忧，请问中方对此有何评论？ 毛宁表示，我们注意到各方的反应， 美方为维系自身的科技霸权，不惜损害他国甚至盟友的主权和发展利益，破坏全球产业链、供应链稳定，损人害己，不得人心 。 历史已经反复证明，遏制打压阻挡不了中国的发展，只会增强中国科技自立自强的决心和能力。中方维护自身正当发展权利的决心坚定不移， 强烈敦促美方正视产业发展的客观规律 ，认真倾听各方合理诉求，",
-     "source": "东方财富资讯",
-     "zh": "外交部：敦促美方停止将经贸和科技问题政治化、武器化"
-    },
-    {
      "title": "Trump says US has launched ‘precision strike’ on Cuba",
      "link": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
      "pubDate": "Mon, 28 Dec 2026 07:17:41 GMT",
      "summary": "Attack targeted drone and missile programme following days of military build-up",
      "source": "Financial Times",
      "zh": "Trump says US has launched ‘precision strike’ on Cuba"
-    },
-    {
-     "title": "【风口研报】AI攻击周末刷屏!全球网安事件急剧上升  行业有望迎价值重估新机遇",
-     "link": "https://stock.eastmoney.com/news/1405,202612283965569882.html",
-     "pubDate": "Mon, 28 Dec 2026 15:10:00 +0800",
-     "summary": "A股三大指数今日涨跌不一，截止收盘，沪指跌0.11%，深证成指跌0.34%，创业板指涨0.23%。沪深京三市成交额不足1.2万亿，较上一交易日缩量近千亿。行业板块涨少跌多， 玻璃玻纤 、 稀土 、房屋建设板块涨幅居前， 酒店餐饮 、 贵金属 、 教育 、 乘用车 、 影视院线 板块跌幅居前。个股方面，上涨股票数量超过2000只，逾50只股票涨停。 据媒体周末报道，多位支付行业人士反映，50多家第三方支付机构的银企直连业务端口所涉及的结算账户遭到黑客借助AI工具入侵，个别企业账户资金被盗划数百万元。最近一波攻击发生在12月24日夜间。这是自2026年9月末以来，黑客借助AI密集攻击全球金融系统大",
-     "source": "东方财富资讯",
-     "zh": "【风口研报】AI攻击周末刷屏!全球网安事件急剧上升  行业有望迎价值重估新机遇"
-    },
-    {
-     "title": "特朗普称美军已对古巴发动精确打击",
-     "link": "https://finance.eastmoney.com/news/1345,202612283965568163.html",
-     "pubDate": "Mon, 28 Dec 2026 15:09:27 +0800",
-     "summary": "当地时间28日，美国总统特朗普在社交媒体平台“真实社交”上发文表示，在他的命令下，美国军方已对古巴发动精确打击，摧毁其进攻性 无人机 和导弹项目。 特朗普称，美军已摧毁哈瓦那港的军事设施和海军造船厂。古巴一直在哈瓦那港建造、组装和测试各类攻击型 无人机 ，“这些 无人机 可能直接威胁美国”。 特朗普称，美军对古巴的打击取得“完全成功”，所有进攻性武器均已被摧毁。如果古巴对美国采取任何进攻性行动，将遭到更强大、更严厉的打击。“我们已子弹上膛、准备就绪！” 特朗普称，古巴不能建造和储存强大武器。 （文章来源：央视新闻客户端）",
-     "source": "东方财富资讯",
-     "zh": "特朗普称美军已对古巴发动精确打击"
-    },
-    {
-     "title": "涉非法经营犯罪、上市公司退市等 最高法发布指导性案例",
-     "link": "https://finance.eastmoney.com/news/1352,202612283965566357.html",
-     "pubDate": "Mon, 28 Dec 2026 15:03:21 +0800",
-     "summary": "为进一步指导各级人民法院依法审理涉金融领域案件，依法惩治违法犯罪，妥善化解矛盾纠纷，不断筑牢金融安全法治屏障，服务防范化解金融风险，同时充分发挥司法裁判规范、 教育 、引领功能，促进金融市场健康发展，今天， 最高人民法院发布6件维护金融安全专题指导性案例，涉及非法经营犯罪、金融机构破产清算、上市公司退市、操纵证券市场行政处罚等领域的法律适用 ，以及证券虚假陈述责任纠纷的批量实质性化解等社会高度关注的问题。 本次发布具有 两个“首次” 特点，既是最高人民法院首次发布维护金融安全专题的指导性案例，也是首次发布调解类指导性案例，有以下三个方面的意义： 一是依法严惩金融领域违法犯罪。 依法严厉打击金融",
-     "source": "东方财富资讯",
-     "zh": "涉非法经营犯罪、上市公司退市等 最高法发布指导性案例"
     },
     {
      "title": "Elon Musk says SpaceX will transfer two shares to more children 'as soon as possible'",
@@ -2305,14 +2329,6 @@
      "zh": "A股三大股指午后震荡盘整，光模块反弹，网络安全活跃，国债全线上扬，恒科指跌超3%，智谱跌近15%"
     },
     {
-     "title": "MiniMax版SkyDive来了？动动嘴就能指挥AI操控浏览器：8.3秒画出火箭，5.7秒填完表单",
-     "link": "https://wallstreetcn.com/articles/3789036",
-     "pubDate": "Mon, 28 Dec 2026 14:32:23 +0800",
-     "summary": "OpenAI发布实时桌面操控功能Skydive仅两周，国内大模型厂商已交出首批工程化答卷。MiniMax Code研发负责人何涛近日在X平台宣布，团队跟进Skydive方案的预研已经跑通，实时浏览器操控功能即将登陆MiniMax Code插件，整机桌面版也在推进中。 据其放出的原速录屏，用户在Chrome侧边栏开口下达指令，AI即可直接接管网页。实测中，插件在飞书画板用8.3秒画出火箭、10.3秒画出小红花；5.7秒填完双栏表单，并在“提交”前自动暂停等待确认；1.86秒建好空白问卷后，用19.83秒连续排完标题、单选、评分与问答等题型。 何涛在后续说明中坦言，该方案并未动用原生实时语音模型，",
-     "source": "华尔街见闻",
-     "zh": "MiniMax版SkyDive来了？动动嘴就能指挥AI操控浏览器：8.3秒画出火箭，5.7秒填完表单"
-    },
-    {
      "title": "Asian equities slide ahead of final trading week as softer China industrial data, U.S. chip curbs weigh on sentiment",
      "link": "https://seekingalpha.com/news/4686765-asian-equities-slide-ahead-of-final-trading-week-as-softer-china-industrial-data-us-chip-curbs-weigh-on-sentiment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 28 Dec 2026 01:25:39 -0500",
@@ -2321,44 +2337,12 @@
      "zh": "Asian equities slide ahead of final trading week as softer China industrial data, U.S. chip curbs weigh on sentiment"
     },
     {
-     "title": "主体性成长指南｜16 掌声与嘘声，都是外界噪声",
-     "link": "http://www.eeo.com.cn/2026/1228/1143088.shtml",
-     "pubDate": "Mon, 28 Dec 2026 14:18:45 +0800",
-     "summary": "长期追着掌声走，人会形成一种“认可依赖”：做事不再问自己愿不愿意，而是问别人喜不喜欢。一旦掌声停了，心里反而空了。",
-     "source": "经济观察网",
-     "zh": "主体性成长指南｜16 掌声与嘘声，都是外界噪声"
-    },
-    {
-     "title": "那些帮患者筹款的人｜穿梭在病房里的人",
-     "link": "http://www.eeo.com.cn/2026/1228/1143168.shtml",
-     "pubDate": "Mon, 28 Dec 2026 14:18:00 +0800",
-     "summary": "一条求助链接能传多远，关系着一个家庭能筹到多少医药费，也关系着筹款顾问能拿到多少奖金。点开链接、给患者捐钱的人，也可能成为水滴公司的保险客户。",
-     "source": "经济观察网",
-     "zh": "那些帮患者筹款的人｜穿梭在病房里的人"
-    },
-    {
-     "title": "陈春花：资源共通，让资源在共生中生长的价值创造",
-     "link": "http://www.eeo.com.cn/2026/1228/1143086.shtml",
-     "pubDate": "Mon, 28 Dec 2026 14:16:21 +0800",
-     "summary": "共生型组织不是简单拥有更多资源，也不是把资源开放给更多伙伴。本期《共生课堂》回到共生型组织的重要特征“资源共通”，理解为什么资源只有进入共同价值创造，才可能从静态拥有转化为共生能力。",
-     "source": "经济观察网",
-     "zh": "陈春花：资源共通，让资源在共生中生长的价值创造"
-    },
-    {
      "title": "Amazon struggles to catch Musk's Starlink as launch setbacks mount - report",
      "link": "https://seekingalpha.com/news/4686768-amazon-struggles-to-catch-musks-starlink-as-launch-setbacks-mount---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 28 Dec 2026 01:16:16 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Amazon struggles to catch Musk's Starlink as launch setbacks mount - report"
-    },
-    {
-     "title": "中欧混动出口有进展，欧盟为何另筑防线",
-     "link": "http://www.eeo.com.cn/2026/1228/1143084.shtml",
-     "pubDate": "Mon, 28 Dec 2026 14:14:49 +0800",
-     "summary": "从出口配额到产业保护，欧洲希望争取更多调整时间，但时间不会自动变成订单、技术和利润。贸易防御之后，欧洲汽车业仍要回答如何找回竞争力。",
-     "source": "经济观察网",
-     "zh": "中欧混动出口有进展，欧盟为何另筑防线"
     },
     {
      "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
@@ -2391,6 +2375,22 @@
      "summary": "Slowdown in investment comes as world’s second-largest economy relies heavily on exports for growth",
      "source": "Financial Times",
      "zh": "China puts brakes on infrastructure spending splurge"
+    },
+    {
+     "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+     "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+     "pubDate": "Mon, 28 Dec 2026 04:04:59 GMT",
+     "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+     "source": "CNBC",
+     "zh": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds"
+    },
+    {
+     "title": "Why sleep is a leadership superpower",
+     "link": "https://www.ft.com/content/5fde4b2c-3ccf-4a11-9dc5-293219dd1b50?syn-25a6b1a6=1",
+     "pubDate": "Mon, 28 Dec 2026 04:00:01 GMT",
+     "summary": "Expensive coaching and courses often overlook the simplest way to boost health and judgment: more rest",
+     "source": "Financial Times",
+     "zh": "Why sleep is a leadership superpower"
     }
    ]
   },

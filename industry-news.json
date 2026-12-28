@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/29 04:15:16",
+ "generated_at": "2026/12/29 04:32:00",
  "recent_days": 7,
  "industries": [
   {
@@ -297,14 +297,6 @@
      "zh": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India"
     },
     {
-     "title": "Where Tourists Matter",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/where-tourists-matter-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 14:25:24 +0000",
-     "summary": "Travel and tourism is projected to contribute 88.7% of Macau’s GDP in 2026, according to a report from the WTTC. Macau, a special administrative region of China, is a small […] The post Where Tourists Matter appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Where Tourists Matter"
-    },
-    {
      "title": "ChipAgents Named Startup of the Year: From Agentic AI to the Future of Semiconductor Engineering",
      "link": "https://semiwiki.com/eda/chipagents-ai/377774-chipagents-named-startup-of-the-year-from-agentic-ai-to-the-future-of-semiconductor-engineering/",
      "pubDate": "Mon, 28 Dec 2026 14:00:34 +0000",
@@ -393,46 +385,6 @@
      "zh": "SK Hynix eyes AI partners in Taiwan beyond TSMC"
     },
     {
-     "title": "HBM4E moves into mass production early",
-     "link": "https://www.electronicsweekly.com/news/business/hbm4e-moves-into-mass-production-early-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 06:16:00 +0000",
-     "summary": "SK hynix has started mass production of HBM4E earlier than expected. “By starting mass production early, we can supply production-grade units for qualification to multiple global customers and accelerate system-level […] The post HBM4E moves into mass production early appeared first on Electronics W",
-     "source": "Electronics Weekly",
-     "zh": "HBM4E moves into mass production early"
-    },
-    {
-     "title": "Trump says he won’t sign tech export bill but it will become law",
-     "link": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 06:15:50 +0000",
-     "summary": "President Trump has said he will not sign the tech export bill passed by Congress last week but it will still become the law. Legislation passed by Congress can become […] The post Trump says he won’t sign tech export bill but it will become law appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Trump says he won’t sign tech export bill but it will become law"
-    },
-    {
-     "title": "AI pushing network ICs towards chiplet architectures",
-     "link": "https://www.electronicsweekly.com/news/business/ai-demands-pushing-networking-ics-to-chiplet-architectures-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 06:09:27 +0000",
-     "summary": "AI datacentres are driving demand for networking silicon that delivers higher bandwidth, lower latency, and greater power efficiency, says TrendForce. Switch ASICs have advanced from 51.2 Tbps to 102.4 Tbps […] The post AI pushing network ICs towards chiplet architectures appeared first on Electroni",
-     "source": "Electronics Weekly",
-     "zh": "AI pushing network ICs towards chiplet architectures"
-    },
-    {
-     "title": "SK Hynix  to set up $10bn tech investment fund",
-     "link": "https://www.electronicsweekly.com/news/business/sk-hynix-to-set-up-10bn-tech-investment-fund-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 06:09:03 +0000",
-     "summary": "SK Hynix is putting up $10 billion to invest in AI and IC companies. The money will be paid, in $2.5 billion quarterly instalments, into a fund which will be […] The post SK Hynix to set up $10bn tech investment fund appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "SK Hynix  to set up $10bn tech investment fund"
-    },
-    {
-     "title": "Samsung to retake DRAM crown",
-     "link": "https://www.electronicsweekly.com/news/business/samsung-to-retake-dram-crown-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 06:04:03 +0000",
-     "summary": "Samsung is expected to rank No. 1 in global DRAM revenue share in 2026 on an annual basis, at 38%, says Counterpoint Research. In 2025, SK hynix narrowly led Samsung […] The post Samsung to retake DRAM crown appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Samsung to retake DRAM crown"
-    },
-    {
      "title": "PDF Solutions: From a Niche Yield Improvement Software Company to a Toll Collector on Semiconductor Autonomy",
      "link": "https://semiwiki.com/eda/pdf-solutions/377421-pdf-solutions-from-a-niche-yield-improvement-software-company-to-a-toll-collector-on-semiconductor-autonomy/",
      "pubDate": "Sun, 27 Dec 2026 18:00:21 +0000",
@@ -495,6 +447,54 @@
      "summary": "1AU Technologies of Austin, TX, USA — a directed energy company building semiconductor-based high-energy laser (HEL) and high-power microwave (HPM) systems — has secured multiple direct prime contracts with the US government designed to “advance national missile defense priorities and US Space Force",
      "source": "Semiconductor Today",
      "zh": "1AU emerges from stealth with $325m to deliver directed energy systems for US defense"
+    },
+    {
+     "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
+     "link": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/",
+     "pubDate": "Wed, 23 Dec 2026 16:04:32 +0000",
+     "summary": "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides. The post ADEPT FV in the AI Era: Who Checks the Proof Statement? appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "ADEPT FV in the AI Era: Who Checks the Proof Statement?"
+    },
+    {
+     "title": "EPC mass producing EPC2375 100V GaN FET for AI data-center, industrial and motor drive power systems",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/epc-231226.shtml",
+     "pubDate": "Wed, 23 Dec 2026 14:46:13 GMT",
+     "summary": "Efficient Power Conversion Corp (EPC) of El Segundo, CA, USA — which makes enhancement-mode gallium nitride on silicon (eGaN) power field-effect transistors (FETs) and integrated circuits for power management applications — has started mass production of the EPC2375, a 100V eGaN FET that delivers wh",
+     "source": "Semiconductor Today",
+     "zh": "EPC mass producing EPC2375 100V GaN FET for AI data-center, industrial and motor drive power systems"
+    },
+    {
+     "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+     "link": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:51 +0000",
+     "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
+    },
+    {
+     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
+     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
+     "source": "Semiconductor Engineering",
+     "zh": "Chip Industry Technical Paper Roundup: Dec. 23"
+    },
+    {
+     "title": "Blog Review: Dec. 23",
+     "link": "https://semiengineering.com/blog-review-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
+     "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Blog Review: Dec. 23"
+    },
+    {
+     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
+     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
+     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
     }
    ]
   },
@@ -504,14 +504,6 @@
    "accent": "#14b8a6",
    "total": 5,
    "items": [
-    {
-     "title": "10 most popular robotics stories of 2026",
-     "link": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
-     "pubDate": "Mon, 28 Dec 2026 20:03:10 +0000",
-     "summary": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026. The post 10 most popular robotics stories of 2026 appeared first on The Robot Report .",
-     "source": "The Robot Report",
-     "zh": "10 most popular robotics stories of 2026"
-    },
     {
      "title": "Robotics Summit 2027 call for speakers ends Dec. 30",
      "link": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
@@ -649,6 +641,22 @@
    "total": 5,
    "items": [
     {
+     "title": "Chevy’s bigger electric SUV could be running out of time",
+     "link": "https://electrek.co/2026/12/28/chevys-bigger-electric-suv-could-be-running-out-of-time/",
+     "pubDate": "Mon, 28 Dec 2026 20:22:21 +0000",
+     "summary": "The Chevy Blazer EV has plenty going for it, including an available 615-horsepower performance model, but its future is looking less certain. more…",
+     "source": "Electrek",
+     "zh": "Chevy’s bigger electric SUV could be running out of time"
+    },
+    {
+     "title": "Ireland just broke its wind power record – but there’s a catch",
+     "link": "https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch/",
+     "pubDate": "Mon, 28 Dec 2026 20:20:12 +0000",
+     "summary": "Ireland’s wind farms generated more power than ever before on December 18, breaking a record that was 10 months old. more…",
+     "source": "Electrek",
+     "zh": "Ireland just broke its wind power record – but there’s a catch"
+    },
+    {
      "title": "The UK’s largest offshore wind turbines just came online",
      "link": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online/",
      "pubDate": "Mon, 28 Dec 2026 19:33:41 +0000",
@@ -711,22 +719,6 @@
      "summary": "Volkswagen is preparing to introduce the ID. Up, which will be its smallest, most affordable electric car built with Rivian DNA. more…",
      "source": "Electrek",
      "zh": "Volkswagen’s next affordable EV has just been spotted for the first time [Images]"
-    },
-    {
-     "title": "Tesla still doesn’t know how much compute self-driving needs",
-     "link": "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/",
-     "pubDate": "Mon, 28 Dec 2026 16:51:36 +0000",
-     "summary": "Tesla has applied for two patents on a self-driving computer that can lose a chip and still bring the car to a safe stop. Tesla says AI4, the computer in the cars it sells today, already has “full fail-over redundancy.” The original idea behind Tesla’s two-chip computers was simple: one chip is enou",
-     "source": "Electrek",
-     "zh": "Tesla still doesn’t know how much compute self-driving needs"
-    },
-    {
-     "title": "Toyota reveals a closer look at the next Corolla [Video]",
-     "link": "https://electrek.co/2026/12/28/toyota-reveals-closer-look-at-next-corolla-video/",
-     "pubDate": "Mon, 28 Dec 2026 15:39:29 +0000",
-     "summary": "Toyota’s best-selling vehicle is getting a complete makeover, and the next version looks anything but familiar. more…",
-     "source": "Electrek",
-     "zh": "Toyota reveals a closer look at the next Corolla [Video]"
     },
     {
      "title": "The Aptera Solar EV Went On A Road Trip. Here's How Much It Charged Itself",
@@ -1689,6 +1681,14 @@
    "total": 18,
    "items": [
     {
+     "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+     "link": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
+     "pubDate": "Mon, 28 Dec 2026 20:11:43 +0000",
+     "summary": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from China.",
+     "source": "WIRED",
+     "zh": "The Truth About Cuba’s ‘Dangerous’ Drone Program"
+    },
+    {
      "title": "Tell HN: Read more \"noob\" stories and comments",
      "link": "https://news.ycombinator.com/item?id=51093184",
      "pubDate": "Mon, 28 Dec 2026 19:55:10 +0000",
@@ -1700,7 +1700,7 @@
      "title": "Old cRPGs on a Cheap Plastic Handheld",
      "link": "https://max.engineer/miyoo-flip-crpgs",
      "pubDate": "Mon, 28 Dec 2026 19:48:43 +0000",
-     "summary": "Article URL: https://max.engineer/miyoo-flip-crpgs Comments URL: https://news.ycombinator.com/item?id=51093092 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://max.engineer/miyoo-flip-crpgs Comments URL: https://news.ycombinator.com/item?id=51093092 Points: 6 # Comments: 3",
      "source": "Hacker News",
      "zh": "Old cRPGs on a Cheap Plastic Handheld"
     },
@@ -1713,20 +1713,20 @@
      "zh": "Talk softly and carry a smart ring? Six dictation gadgets for the new year"
     },
     {
-     "title": "What Will Enter the Public Domain in 2027?",
+     "title": "What will enter the public domain in 2027?",
      "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
      "pubDate": "Mon, 28 Dec 2026 19:39:32 +0000",
-     "summary": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 40 # Comments: 6",
+     "summary": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 66 # Comments: 9",
      "source": "Hacker News",
-     "zh": "What Will Enter the Public Domain in 2027?"
+     "zh": "What will enter the public domain in 2027?"
     },
     {
-     "title": "Blood, sweat, and beers: Mosquito biting preferences at a large music festival",
+     "title": "Mosquito biting preferences at a large music festival",
      "link": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
      "pubDate": "Mon, 28 Dec 2026 19:36:56 +0000",
-     "summary": "Article URL: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875 Comments URL: https://news.ycombinator.com/item?id=51092939 Points: 3 # Comments: 1",
+     "summary": "Article URL: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875 Comments URL: https://news.ycombinator.com/item?id=51092939 Points: 9 # Comments: 3",
      "source": "Hacker News",
-     "zh": "Blood, sweat, and beers: Mosquito biting preferences at a large music festival"
+     "zh": "Mosquito biting preferences at a large music festival"
     },
     {
      "title": "Scientists turned fish cells into lasers",
@@ -1737,12 +1737,12 @@
      "zh": "Scientists turned fish cells into lasers"
     },
     {
-     "title": "I am still not convinced",
+     "title": "Tell HN: I am still not convinced",
      "link": "https://news.ycombinator.com/item?id=51092820",
      "pubDate": "Mon, 28 Dec 2026 19:28:44 +0000",
      "summary": "I still don't think AI code output is that great. I don't think that humans can reason about all the code LLMs output. And I don't think that not knowing your codebase in any strong capacity is a sustainable solution for any business. I think we are still at a point where a lot of businesses have a ",
      "source": "Hacker News",
-     "zh": "I am still not convinced"
+     "zh": "Tell HN: I am still not convinced"
     },
     {
      "title": "How Hinge is courting an AI-wary Gen Z",
@@ -1764,7 +1764,7 @@
      "title": "Wyoming Gov. Announces State of Emergency Designation Following Cyber Attacks",
      "link": "https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z",
      "pubDate": "Mon, 28 Dec 2026 18:28:15 +0000",
-     "summary": "Article URL: https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z Comments URL: https://news.ycombinator.com/item?id=51091911 Points: 35 # Comments: 3",
+     "summary": "Article URL: https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z Comments URL: https://news.ycombinator.com/item?id=51091911 Points: 38 # Comments: 4",
      "source": "Hacker News",
      "zh": "Wyoming Gov. Announces State of Emergency Designation Following Cyber Attacks"
     },
@@ -1919,14 +1919,6 @@
      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
      "source": "Ars Technica",
      "zh": "Big scientific publisher down for five days due to cybersecurity incident"
-    },
-    {
-     "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-     "link": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
-     "pubDate": "Mon, 28 Dec 2026 15:00:00 +0000",
-     "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
-     "source": "TechCrunch",
-     "zh": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield"
     }
    ]
   },
@@ -1936,6 +1928,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Redmi starts teasing the A8 Pro 5G, here's when it will launch",
+     "link": "https://www.gsmarena.com/redmi_starts_teasing_the_a8_pro_5g_heres_when_it_will_launch-news-76082.php",
+     "pubDate": "Mon, 28 Dec 2026 21:21:02 +0100",
+     "summary": "Redmi launched the A7 Pro 5G in April, and now it's almost time for its successor to arrive. The brand has just announced that the A8 Pro 5G will make its official debut on January 11, at least in India. The device's tagline is \"Marathon Battery. Lightning Speed\", and while we don't doubt the former",
+     "source": "GSMArena",
+     "zh": "Redmi starts teasing the A8 Pro 5G, here's when it will launch"
+    },
+    {
+     "title": "AYANEO’s spiritual Xperia Play successor opens Kickstarter pledges next month",
+     "link": "https://www.androidauthority.com/ayaneo-pocket-play-orders-3750311/",
+     "pubDate": "Mon, 28 Dec 2026 20:19:28 +0000",
+     "summary": "The Pocket Play with its slide-out hardware controls is just about to become a reality.",
+     "source": "Android Authority",
+     "zh": "AYANEO’s spiritual Xperia Play successor opens Kickstarter pledges next month"
+    },
     {
      "title": "Samsung’s latest 200MP camera sensor is 40% larger than the one in the Galaxy S26 Ultra",
      "link": "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra/",
@@ -2159,22 +2167,6 @@
      "summary": "Realme has been teasing the 17 Ultra for weeks, first confirming its existence alongside a new slogan, then revealing its design and colors. A tipster later claimed it would come with a very special case, and today, another tipster on X has shared real-life photos of the phone and that case, and the",
      "source": "GSMArena",
      "zh": "Realme 17 Ultra shows up in real-life photos with its cooling fan case"
-    },
-    {
-     "title": "The camera gear DPReview editors have loved most over the past decade",
-     "link": "https://www.dpreview.com/articles/the-camera-gear-dpreview-editors-have-loved-most-over-the-past-decade/",
-     "pubDate": "Mon, 28 Dec 2026 13:00:00 +0000",
-     "summary": "Our annual Gear of the Year awards have just one rule: write about the gear you most enjoyed using. Here's every pick from DPReview staff, past and present.",
-     "source": "DPReview",
-     "zh": "The camera gear DPReview editors have loved most over the past decade"
-    },
-    {
-     "title": "Leak provides our best look yet at the Galaxy Buds Active and Galaxy Studio",
-     "link": "https://www.androidauthority.com/samsung-galaxy-buds-active-studio-colors-leak-3750160/",
-     "pubDate": "Mon, 28 Dec 2026 12:56:01 +0000",
-     "summary": "Samsung could launch these audio products alongside the Galaxy S27 series in early 2027.",
-     "source": "Android Authority",
-     "zh": "Leak provides our best look yet at the Galaxy Buds Active and Galaxy Studio"
     }
    ]
   },
@@ -2423,14 +2415,6 @@
      "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
      "source": "CNBC",
      "zh": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted"
-    },
-    {
-     "title": "美袭古巴冲击“圣诞行情”，三大美股指回落，芯片指数盘中跌超1%，稀土股大涨",
-     "link": "https://wallstreetcn.com/articles/3789038",
-     "pubDate": "Tue, 29 Dec 2026 00:31:19 +0800",
-     "summary": "美东时间12月28日周一，美股三大股指集体回落，上周四启动的年末“圣诞行情”未能延续。美国袭击古巴叠加特朗普考虑放行芯片出口限制法案，令科技股、尤其是半导体股承压，稀土矿商股则逆势大涨。 芯片股领跌，英伟达、美光走弱 周一早盘尾声时，三大美股指均跌不足1%，费城半导体指数（SOX）跌超1%。 上周四、圣诞节前最后一个交易日，三大股指已连续第二个交易日收涨，其中，标普500和纳指收创约六周新高，道指刷新两周高位。市场原本期待季节性“圣诞老人行情”延续，但周一的下跌令这一势头遭遇挑战。 芯片股成为抛售焦点。盘中英伟达（NVDA）曾跌超2%，美光（MU）跌超3%，英特尔（INTC）跌近2%。闪迪（S",
-     "source": "华尔街见闻",
-     "zh": "美袭古巴冲击“圣诞行情”，三大美股指回落，芯片指数盘中跌超1%，稀土股大涨"
     }
    ]
   },

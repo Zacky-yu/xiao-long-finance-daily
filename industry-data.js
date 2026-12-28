@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/29 01:59:59",
+ "generated_at": "2026/12/29 02:12:08",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Post-Quantum Cryptography in the Hardware Root of Trust",
+     "link": "https://semiwiki.com/security/377704-post-quantum-cryptography-in-the-hardware-root-of-trust/",
+     "pubDate": "Mon, 28 Dec 2026 18:00:19 +0000",
+     "summary": "By Dr. Paul Lo Premise. Post-quantum cryptography (PQC) has to be built into the hardware root of trust, and the decision belongs to designs that are in progress now. U.S. guidance issued in December 2026 calls for a faster migration, and the root of trust is the one part of a system that cannot be ",
+     "source": "SemiWiki",
+     "zh": "Post-Quantum Cryptography in the Hardware Root of Trust"
+    },
+    {
      "title": "New model predicts how GaN grows along boundary between liquid metal and solid crystal",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/universityofmichigan-281226.shtml",
      "pubDate": "Mon, 28 Dec 2026 16:53:37 GMT",
@@ -280,6 +288,14 @@ window.INDUSTRY_DATA = {
      "summary": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy. The post MacDermid Alpha Brings SiC, GaN Packaging Materials to India appeared first on EE Times .",
      "source": "EE Times",
      "zh": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India"
+    },
+    {
+     "title": "Where Tourists Matter",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/where-tourists-matter-2026-12/",
+     "pubDate": "Mon, 28 Dec 2026 14:25:24 +0000",
+     "summary": "Travel and tourism is projected to contribute 88.7% of Macau’s GDP in 2026, according to a report from the WTTC. Macau, a special administrative region of China, is a small […] The post Where Tourists Matter appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Where Tourists Matter"
     },
     {
      "title": "ChipAgents Named Startup of the Year: From Agentic AI to the Future of Semiconductor Engineering",
@@ -370,6 +386,46 @@ window.INDUSTRY_DATA = {
      "zh": "SK Hynix eyes AI partners in Taiwan beyond TSMC"
     },
     {
+     "title": "HBM4E moves into mass production early",
+     "link": "https://www.electronicsweekly.com/news/business/hbm4e-moves-into-mass-production-early-2026-12/",
+     "pubDate": "Mon, 28 Dec 2026 06:16:00 +0000",
+     "summary": "SK hynix has started mass production of HBM4E earlier than expected. “By starting mass production early, we can supply production-grade units for qualification to multiple global customers and accelerate system-level […] The post HBM4E moves into mass production early appeared first on Electronics W",
+     "source": "Electronics Weekly",
+     "zh": "HBM4E moves into mass production early"
+    },
+    {
+     "title": "Trump says he won’t sign tech export bill but it will become law",
+     "link": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
+     "pubDate": "Mon, 28 Dec 2026 06:15:50 +0000",
+     "summary": "President Trump has said he will not sign the tech export bill passed by Congress last week but it will still become the law. Legislation passed by Congress can become […] The post Trump says he won’t sign tech export bill but it will become law appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Trump says he won’t sign tech export bill but it will become law"
+    },
+    {
+     "title": "AI pushing network ICs towards chiplet architectures",
+     "link": "https://www.electronicsweekly.com/news/business/ai-demands-pushing-networking-ics-to-chiplet-architectures-2026-12/",
+     "pubDate": "Mon, 28 Dec 2026 06:09:27 +0000",
+     "summary": "AI datacentres are driving demand for networking silicon that delivers higher bandwidth, lower latency, and greater power efficiency, says TrendForce. Switch ASICs have advanced from 51.2 Tbps to 102.4 Tbps […] The post AI pushing network ICs towards chiplet architectures appeared first on Electroni",
+     "source": "Electronics Weekly",
+     "zh": "AI pushing network ICs towards chiplet architectures"
+    },
+    {
+     "title": "SK Hynix  to set up $10bn tech investment fund",
+     "link": "https://www.electronicsweekly.com/news/business/sk-hynix-to-set-up-10bn-tech-investment-fund-2026-12/",
+     "pubDate": "Mon, 28 Dec 2026 06:09:03 +0000",
+     "summary": "SK Hynix is putting up $10 billion to invest in AI and IC companies. The money will be paid, in $2.5 billion quarterly instalments, into a fund which will be […] The post SK Hynix to set up $10bn tech investment fund appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "SK Hynix  to set up $10bn tech investment fund"
+    },
+    {
+     "title": "Samsung to retake DRAM crown",
+     "link": "https://www.electronicsweekly.com/news/business/samsung-to-retake-dram-crown-2026-12/",
+     "pubDate": "Mon, 28 Dec 2026 06:04:03 +0000",
+     "summary": "Samsung is expected to rank No. 1 in global DRAM revenue share in 2026 on an annual basis, at 38%, says Counterpoint Research. In 2025, SK hynix narrowly led Samsung […] The post Samsung to retake DRAM crown appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Samsung to retake DRAM crown"
+    },
+    {
      "title": "PDF Solutions: From a Niche Yield Improvement Software Company to a Toll Collector on Semiconductor Autonomy",
      "link": "https://semiwiki.com/eda/pdf-solutions/377421-pdf-solutions-from-a-niche-yield-improvement-software-company-to-a-toll-collector-on-semiconductor-autonomy/",
      "pubDate": "Sun, 27 Dec 2026 18:00:21 +0000",
@@ -384,14 +440,6 @@ window.INDUSTRY_DATA = {
      "summary": "Kevin Berghoff is co-founder and CEO of QuantumDiamonds, where he leads commercial strategy, fundraising and partnerships. Before starting the company he was a consultant at McKinsey & Company, advising high-technology companies on growth strategy. He holds a master’s in international management, an",
      "source": "SemiWiki",
      "zh": "CEO Interview with Kevin Berghoff of QuantumDiamonds"
-    },
-    {
-     "title": "How Hardware Labs Uses Traffic Emulators to Test AI Network Workloads",
-     "link": "https://semiwiki.com/eda/keysight-eda/377862-how-hardware-labs-uses-traffic-emulators-to-test-ai-network-workloads/",
-     "pubDate": "Sun, 27 Dec 2026 14:00:15 +0000",
-     "summary": "Power measurements are a crucial indicator when evaluating the ideal network switch for your data center. Validation engineers first set up their DUT (device under test) and prepare their lab bench with a chamber that can simulate the thermal environment. For validating a data center switch, network",
-     "source": "SemiWiki",
-     "zh": "How Hardware Labs Uses Traffic Emulators to Test AI Network Workloads"
     },
     {
      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides. The post ADEPT FV in the AI Era: Who Checks the Proof Statement? appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "ADEPT FV in the AI Era: Who Checks the Proof Statement?"
-    },
-    {
-     "title": "EPC mass producing EPC2375 100V GaN FET for AI data-center, industrial and motor drive power systems",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/epc-231226.shtml",
-     "pubDate": "Wed, 23 Dec 2026 14:46:13 GMT",
-     "summary": "Efficient Power Conversion Corp (EPC) of El Segundo, CA, USA — which makes enhancement-mode gallium nitride on silicon (eGaN) power field-effect transistors (FETs) and integrated circuits for power management applications — has started mass production of the EPC2375, a 100V eGaN FET that delivers wh",
-     "source": "Semiconductor Today",
-     "zh": "EPC mass producing EPC2375 100V GaN FET for AI data-center, industrial and motor drive power systems"
-    },
-    {
-     "title": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/innoscience-infineon-231226.shtml",
-     "pubDate": "Wed, 23 Dec 2026 14:34:56 GMT",
-     "summary": "China-based Innoscience (Suzhou) Technology Holding Co Ltd (which manufactures GaN-on-silicon power chips on 8” silicon wafers) has reported what it describes as two favorable developments in its German dispute over the gallium nitride (GaN) patent DE 10 2017 103 054 B4 of Infineon Technologies AG o",
-     "source": "Semiconductor Today",
-     "zh": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience"
-    },
-    {
-     "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
-     "link": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:51 +0000",
-     "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
-    },
-    {
-     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
-     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
-     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
-     "source": "Semiconductor Engineering",
-     "zh": "Chip Industry Technical Paper Roundup: Dec. 23"
-    },
-    {
-     "title": "Blog Review: Dec. 23",
-     "link": "https://semiengineering.com/blog-review-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
-     "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Blog Review: Dec. 23"
-    },
-    {
-     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
-     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
-     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
-     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
     }
    ]
   },
@@ -642,6 +642,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "I Finally Drove A Bunch Of Chinese EVs. Here's What Surprised Me",
+     "link": "https://insideevs.com/reviews/820227/what-surprised-me-about-chinese-evs/",
+     "pubDate": "Mon, 28 Dec 2026 18:04:10 +0000",
+     "summary": "Yes, these were impressive cars. But they weren't quite what I expected.",
+     "source": "InsideEVs",
+     "zh": "I Finally Drove A Bunch Of Chinese EVs. Here's What Surprised Me"
+    },
+    {
      "title": "BYD Exec Says The U.S. EV Market Needs More Competition, Not Protection",
      "link": "https://insideevs.com/news/820219/byd-us-needs-more-ev-competition/",
      "pubDate": "Mon, 28 Dec 2026 17:55:20 +0000",
@@ -778,14 +786,6 @@ window.INDUSTRY_DATA = {
      "zh": "VinFast Will Give You A Free E-Bike If You Buy A VF8 (You Still Shouldn't)"
     },
     {
-     "title": "2026 Was The Year I Stopped Worrying About EV Range",
-     "link": "https://insideevs.com/features/819868/range-anxiety-stopped-worrying/",
-     "pubDate": "Sat, 26 Dec 2026 14:00:00 +0000",
-     "summary": "After thousands of miles driving EVs around Europe, my range anxiety faded away. Modern cars and chargers are just that good.",
-     "source": "InsideEVs",
-     "zh": "2026 Was The Year I Stopped Worrying About EV Range"
-    },
-    {
      "title": "Tesla delivers its first Cybercab to a private customer",
      "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
      "pubDate": "Wed, 23 Dec 2026 19:27:01 +0000",
@@ -825,6 +825,14 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit",
+     "link": "https://oilprice.com/Energy/Natural-Gas/Trumps-LNG-Play-to-Pull-Iraq-Out-of-Irans-Orbit.html",
+     "pubDate": "Mon, 28 Dec 2026 12:00:00 -0600",
+     "summary": "With liquefied natural gas (LNG) having become the world’s top emergency energy supply after Russia invaded Ukraine on 24 February 2022 and U.S. President Donald Trump looking to expedite the rollout of his Abraham Accords-based foreign policy in the Middle East, it makes perfect sense for Washingto",
+     "source": "OilPrice",
+     "zh": "Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit"
+    },
     {
      "title": "Grid Constraints Threaten UK Truck and Bus Electrification Goals",
      "link": "https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Threaten-UK-Truck-and-Bus-Electrification-Goals.html",
@@ -872,14 +880,6 @@ window.INDUSTRY_DATA = {
      "summary": "Lucid Motors is banking on its new Atlas family of 800V+ electric drive units to help drive down the cost of its forthcoming Cosmos and Earth EVs. The post Hope Springs Eternal For Tesla Rival Lucid Motors appeared first on CleanTechnica .",
      "source": "CleanTechnica",
      "zh": "Hope Springs Eternal For Tesla Rival Lucid Motors"
-    },
-    {
-     "title": "The 10 Biggest Energy Stories of 2026",
-     "link": "https://oilprice.com/Energy/Energy-General/The-10-Biggest-Energy-Stories-of-2026.html",
-     "pubDate": "Mon, 28 Dec 2026 09:00:00 -0600",
-     "summary": "Few years have demonstrated the complexities of the global energy system quite like 2026. In January, the U.S. Energy Information Administration (EIA) forecast that Brent crude oil would average $56 per barrel this year. By December, that estimate had increased to $96 per barrel, reflecting one of t",
-     "source": "OilPrice",
-     "zh": "The 10 Biggest Energy Stories of 2026"
     },
     {
      "title": "New England’s 19-Day Freeze Put Grid Flexibility to an Endurance Test",
@@ -1074,6 +1074,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Former HHS spokesperson calls Trump administration 'a joke'",
+     "link": "https://endpoints.news/former-hhs-spokesperson-calls-trump-administration-a-joke/",
+     "pubDate": "Mon, 28 Dec 2026 18:00:22 +0000",
+     "summary": "Andrew Nixon, a former spokesperson for President Donald Trump’s health department, went scorched earth in a series of tweets over the weekend criticizing current senior officials. At the center of his frustrations is Stefanie Spear ...",
+     "source": "Endpoints News",
+     "zh": "Former HHS spokesperson calls Trump administration 'a joke'"
+    },
+    {
      "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
      "link": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
      "pubDate": "Mon, 28 Dec 2026 09:30:00 +0000",
@@ -1208,14 +1216,6 @@ window.INDUSTRY_DATA = {
      "summary": "Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class.",
      "source": "BioPharma Dive",
      "zh": "Gilead’s multiple myeloma cell therapy approved by FDA"
-    },
-    {
-     "title": "BioAge meets cardio endpoint but stock falls; Incyte skin data are uneven",
-     "link": "https://endpoints.news/bioage-meets-cardio-endpoint-but-stock-falls-incyte-skin-data-are-uneven/",
-     "pubDate": "Tue, 22 Dec 2026 16:49:14 +0000",
-     "summary": "Plus news about K2, AstraZeneca, XtalPi, ReviR, Sana and Regeneron. BioAge scores win in mid-stage trial: BioAge Labs’ oral NLRP3 inhibitor drug called BGE-102 met its primary endpoint in a Phase 2 study called QUELL-CV ...",
-     "source": "Endpoints News",
-     "zh": "BioAge meets cardio endpoint but stock falls; Incyte skin data are uneven"
     }
    ]
   },
@@ -1693,7 +1693,7 @@ window.INDUSTRY_DATA = {
      "title": "Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba",
      "link": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w",
      "pubDate": "Mon, 28 Dec 2026 17:23:58 +0000",
-     "summary": "Article URL: https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w Comments URL: https://news.ycombinator.com/item?id=51090817 Points: 14 # Comments: 2",
+     "summary": "Article URL: https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w Comments URL: https://news.ycombinator.com/item?id=51090817 Points: 32 # Comments: 11",
      "source": "Hacker News",
      "zh": "Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba"
     },
@@ -1701,7 +1701,7 @@ window.INDUSTRY_DATA = {
      "title": "US Military attack on Cuba violates international law says UN chief",
      "link": "https://news.un.org/en/story/2026/12/1169081",
      "pubDate": "Mon, 28 Dec 2026 17:23:45 +0000",
-     "summary": "Article URL: https://news.un.org/en/story/2026/12/1169081 Comments URL: https://news.ycombinator.com/item?id=51090812 Points: 9 # Comments: 1",
+     "summary": "Article URL: https://news.un.org/en/story/2026/12/1169081 Comments URL: https://news.ycombinator.com/item?id=51090812 Points: 22 # Comments: 3",
      "source": "Hacker News",
      "zh": "US Military attack on Cuba violates international law says UN chief"
     },
@@ -1717,7 +1717,7 @@ window.INDUSTRY_DATA = {
      "title": "Major Breach of Ansible's Official Registry",
      "link": "https://lava.security/blog/ansible-galaxy-compromise",
      "pubDate": "Mon, 28 Dec 2026 17:00:54 +0000",
-     "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 12 # Comments: 2",
+     "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 32 # Comments: 5",
      "source": "Hacker News",
      "zh": "Major Breach of Ansible's Official Registry"
     },
@@ -1733,17 +1733,9 @@ window.INDUSTRY_DATA = {
      "title": "Claymation with Three.js",
      "link": "https://github.com/fournarin/claymation",
      "pubDate": "Mon, 28 Dec 2026 16:52:49 +0000",
-     "summary": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 119 # Comments: 16",
+     "summary": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 148 # Comments: 31",
      "source": "Hacker News",
      "zh": "Claymation with Three.js"
-    },
-    {
-     "title": "Geoffrey Hinton wants open weights banned",
-     "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-     "pubDate": "Mon, 28 Dec 2026 16:47:41 +0000",
-     "summary": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban Comments URL: https://news.ycombinator.com/item?id=51090253 Points: 31 # Comments: 34",
-     "source": "Hacker News",
-     "zh": "Geoffrey Hinton wants open weights banned"
     },
     {
      "title": "Amazon&apos;s $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, and it&apos;s too big for most counters and pricey (Jennifer Pattison Tuohy/The Verge)",
@@ -1829,9 +1821,17 @@ window.INDUSTRY_DATA = {
      "title": "Magic the Gathering and D&D staff have unionized",
      "link": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
      "pubDate": "Mon, 28 Dec 2026 15:43:25 +0000",
-     "summary": "Article URL: https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory Comments URL: https://news.ycombinator.com/item?id=51089303 Points: 164 # Comments: 58",
+     "summary": "Article URL: https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory Comments URL: https://news.ycombinator.com/item?id=51089303 Points: 184 # Comments: 67",
      "source": "Hacker News",
      "zh": "Magic the Gathering and D&D staff have unionized"
+    },
+    {
+     "title": "QBasically",
+     "link": "https://www.qbasically.com/",
+     "pubDate": "Mon, 28 Dec 2026 15:40:59 +0000",
+     "summary": "Article URL: https://www.qbasically.com/ Comments URL: https://news.ycombinator.com/item?id=51089265 Points: 76 # Comments: 26",
+     "source": "Hacker News",
+     "zh": "QBasically"
     },
     {
      "title": "The US removes CXMT from the Pentagon&apos;s \"Chinese military companies\" list, citing an August appeals court ruling, after CXMT sued earlier this year (Reuters)",
@@ -1917,7 +1917,7 @@ window.INDUSTRY_DATA = {
      "title": "Energy storage had a big 2026. Its future looks even brighter.",
      "link": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
      "pubDate": "Mon, 28 Dec 2026 14:04:00 +0000",
-     "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further.",
+     "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
      "source": "TechCrunch",
      "zh": "Energy storage had a big 2026. Its future looks even brighter."
     }
@@ -1929,6 +1929,30 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Motorola pokes fun at ‘big’ iPhone Duo while teasing its tiny Razr Flex foldable",
+     "link": "https://9to5google.com/2026/12/28/motorola-razr-flex-iphone-duo-size-teaser/",
+     "pubDate": "Mon, 28 Dec 2026 18:05:00 +0000",
+     "summary": "Ahead of its unveiling next week, Motorola has shared more Razr Flex teasers, including poking fun at its rival, the iPhone Duo. more…",
+     "source": "9to5Google",
+     "zh": "Motorola pokes fun at ‘big’ iPhone Duo while teasing its tiny Razr Flex foldable"
+    },
+    {
+     "title": "Just unwrap a new iPhone? These are my favorite MagSafe accessories",
+     "link": "https://9to5mac.com/2026/12/28/just-get-a-new-iphone-here-are-my-favorite-magsafe-accessories/",
+     "pubDate": "Mon, 28 Dec 2026 18:02:00 +0000",
+     "summary": "If you just unwrapped a new iPhone this holiday season, it’s time to shop for new accessories. There’s a robust ecosystem of MagSafe accessories for iPhone on the market, and these are some of my favorites. more…",
+     "source": "9to5Mac",
+     "zh": "Just unwrap a new iPhone? These are my favorite MagSafe accessories"
+    },
+    {
+     "title": "Samsung Galaxy XCover8 renders leak showing a new design",
+     "link": "https://www.gsmarena.com/samsung_galaxy_xcover8_renders_leak_showing_a_new_design-news-76083.php",
+     "pubDate": "Mon, 28 Dec 2026 19:01:03 +0100",
+     "summary": "Samsung's rugged Galaxy XCover line is due for a refresh, and today the Galaxy XCover8 has surfaced in some leaked promotional images. It is the regular model in the upcoming range, sitting below the XCover8 Pro Scan with its built-in barcode scanner, and it succeeds the Galaxy XCover7 from 2024. Th",
+     "source": "GSMArena",
+     "zh": "Samsung Galaxy XCover8 renders leak showing a new design"
+    },
     {
      "title": "The clever trick Costco and other retailers use to sell TVs",
      "link": "https://www.engadget.com/2354293/costco-tv-models-different-than-anywhere-else/",
@@ -2090,14 +2114,6 @@ window.INDUSTRY_DATA = {
      "zh": "My favorite tips and tricks for new AirPods users"
     },
     {
-     "title": "Gmail will keep ‘send as’ feature as Gmailify shutdown approaches",
-     "link": "https://9to5google.com/2026/12/28/gmail-will-keep-send-as-feature-as-gmailify-shutdown-approaches/",
-     "pubDate": "Mon, 28 Dec 2026 14:55:00 +0000",
-     "summary": "Despite shutting down some key features early next year, Google has confirmed that Gmail will keep its “send as” feature in place moving forward. more…",
-     "source": "9to5Google",
-     "zh": "Gmail will keep ‘send as’ feature as Gmailify shutdown approaches"
-    },
-    {
      "title": "Android’s file picker redesign also adds full-screen previews for PDFs, photos, and videos",
      "link": "https://www.androidauthority.com/android-file-picker-preview-files-apk-teardown-3750264/",
      "pubDate": "Mon, 28 Dec 2026 14:47:22 +0000",
@@ -2152,22 +2168,6 @@ window.INDUSTRY_DATA = {
      "summary": "Before you decide if Google Fi and its Super Network is right for you, here's what you should know.",
      "source": "Android Authority",
      "zh": "Google Fi’s new Super Network: What it costs, what you need, and how it compares to US Mobile"
-    },
-    {
-     "title": "Samsung Galaxy S27 Ultra colors leak",
-     "link": "https://www.gsmarena.com/samsung_galaxy_s27_ultra_colors_leak-news-76079.php",
-     "pubDate": "Mon, 28 Dec 2026 12:33:02 +0100",
-     "summary": "There's been some confusion about when Samsung plans on announcing the Galaxy S27 series, with different reports claiming different months. Now, legendary leaker Evan Blass has weighed in on the matter, and according to him, the Galaxy S27 devices will be made official in February. Furthermore, he a",
-     "source": "GSMArena",
-     "zh": "Samsung Galaxy S27 Ultra colors leak"
-    },
-    {
-     "title": "派评 | 近期值得关注的 App",
-     "link": "https://sspai.com/post/121804",
-     "pubDate": "Mon, 28 Dec 2026 18:03:12 +0800",
-     "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
-     "source": "少数派",
-     "zh": "派评 | 近期值得关注的 App"
     }
    ]
   },
@@ -2178,12 +2178,28 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+     "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+     "pubDate": "Mon, 28 Dec 2026 18:03:11 GMT",
+     "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+     "source": "CNBC",
+     "zh": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island"
+    },
+    {
      "title": "Inside Ownership 100 ETF declares $0.1163 dividend",
      "link": "https://seekingalpha.com/news/4687005-inside-ownership-100-etf-declares-0_1163-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 28 Dec 2026 12:52:14 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Inside Ownership 100 ETF declares $0.1163 dividend"
+    },
+    {
+     "title": "Trump’s Cuban strikes draw outrage from US lawmakers",
+     "link": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
+     "pubDate": "Mon, 28 Dec 2026 17:49:54 GMT",
+     "summary": "US president’s latest foreign military action condemned in Washington and global capitals",
+     "source": "Financial Times",
+     "zh": "Trump’s Cuban strikes draw outrage from US lawmakers"
     },
     {
      "title": "Corgi Bloomberg 3000 ETF declares $0.0115 dividend",
@@ -2280,14 +2296,6 @@ window.INDUSTRY_DATA = {
      "summary": "◎记者费天元 12月28日，A股全天横盘震荡，CPO（共封装光学）、光纤等AI硬件板块局部复苏，带动创业板指走强。截至收盘，上证指数报3553.67点，跌0.11%；深证成指报10274.88点，跌0.34%；创业板指报2194.40点，涨0.23%；科创综指报1402.01点，跌1.17%。 沪深两市合计成交11346亿元，较上周五缩量919亿元 。 近期，与AI工具相关的全球网络攻击事件密集发生， 网络安全 相关题材持续升温 。昨日，A股 网络安全 板块多股大涨， 天融信 再度涨停，近9个交易日录得5个涨停； 通鼎互联 、 永鼎股份 、 榕基软件 同样收获涨停， 麒麟信安 、 永信至诚 、",
      "source": "东方财富股票",
      "zh": "A股市场缩量盘整 网络安全板块持续升温"
-    },
-    {
-     "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-     "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-     "pubDate": "Mon, 28 Dec 2026 17:13:36 GMT",
-     "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-     "source": "CNBC",
-     "zh": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island"
     },
     {
      "title": "美股三大指数集体下跌 国际原油、金银价格同步下挫",
@@ -2408,14 +2416,6 @@ window.INDUSTRY_DATA = {
      "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
      "source": "CNBC",
      "zh": "The Federal Reserve is the &apos;most dangerous enemy&apos; of the U.S., Trump says, calling for lower rates"
-    },
-    {
-     "title": "美古关系骤然紧张！古巴宣布与美国断交、誓言军事回击，特朗普威胁追加打击",
-     "link": "https://wallstreetcn.com/articles/3789045",
-     "pubDate": "Mon, 28 Dec 2026 22:30:28 +0800",
-     "summary": "美国对古巴发动军事打击后，美古关系骤然紧张。 据央视新闻，当地时间12月28日，古巴宣布与美国断绝外交关系，誓言对任何侵略行为作出强有力的军事回应，并已请求召开联合国大会和安全理事会紧急会议。 据新华社报道，古巴外长罗德里格斯28日表示，古巴革命武装力量已做好充分战斗准备，随时准备击退任何侵略。他同时否认古巴与美国政府在美军袭击前、袭击期间及袭击后进行过任何谈判，反驳特朗普此前关于美国国务卿鲁比奥正在与古巴官员对话的说法。 据新华社稍早报道，古巴国家主席迪亚斯-卡内尔同日宣布，古巴武装力量处于全面战备状态，随时准备击退任何侵略，并警告将依据国际法行使自卫权，有力回击任何侵略。 据央视新闻，美国",
-     "source": "华尔街见闻",
-     "zh": "美古关系骤然紧张！古巴宣布与美国断交、誓言军事回击，特朗普威胁追加打击"
     }
    ]
   },
@@ -2425,6 +2425,14 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Evolution keeps returning to a simple leaf shape — but it's not why you think",
+     "link": "https://www.livescience.com/planet-earth/plants/evolution-keeps-returning-to-a-simple-leaf-shape-but-its-not-why-you-think",
+     "pubDate": "Mon, 28 Dec 2026 18:00:00 +0000",
+     "summary": "For the last 150 million years, plant species have developed complex leaf shapes, but then reverted to simple shapes. Some scientists think they know why.",
+     "source": "Live Science",
+     "zh": "Evolution keeps returning to a simple leaf shape — but it's not why you think"
+    },
     {
      "title": "Strange distortions in cosmic light could unmask dark matter",
      "link": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
@@ -2480,14 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "Almost nothing is known about the enigmatic Nok culture that lived in central Nigeria two millennia ago, but they left behind dozens of life-size clay sculptures.",
      "source": "Live Science",
      "zh": "Nok head: A 2,500-year-old sculpture from Nigeria made by a lost African culture"
-    },
-    {
-     "title": "Why does time seem to speed up as we age?",
-     "link": "https://www.livescience.com/health/neuroscience/why-does-time-seem-to-speed-up-as-we-age",
-     "pubDate": "Mon, 28 Dec 2026 10:00:00 +0000",
-     "summary": "Time races as we get older. The clues for why can be found in the brain.",
-     "source": "Live Science",
-     "zh": "Why does time seem to speed up as we age?"
     },
     {
      "title": "Scientists discover a strange form of magnetism that exists in just one dimension",

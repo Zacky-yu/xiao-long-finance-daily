@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/29 11:11:51",
+ "generated_at": "2026/12/29 11:31:40",
  "recent_days": 7,
  "industries": [
   {
@@ -1474,6 +1474,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+     "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+     "pubDate": "Tue, 29 Dec 2026 08:31:25 +0530",
+     "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the ",
+     "source": "The Hacker News",
+     "zh": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server"
+    },
+    {
      "title": "Japan suspends some online services after My Number Portal breach",
      "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
      "pubDate": "Mon, 28 Dec 2026 17:51:08 -0500",
@@ -1618,14 +1626,6 @@ window.INDUSTRY_DATA = {
      "zh": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks"
     },
     {
-     "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-     "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-     "pubDate": "Mon, 28 Dec 2026 11:16:55 +0530",
-     "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on th",
-     "source": "The Hacker News",
-     "zh": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups"
-    },
-    {
      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
      "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
      "pubDate": "Mon, 28 Dec 2026 05:41:08 +0000",
@@ -1674,6 +1674,46 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "博士点自主审核名单公布后，矿业大学开始上太空",
+     "link": "https://www.huxiu.com/article/4917952.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 11:29:01 +0800",
+     "summary": "本文来自微信公众号： 高校历史现况研究 ，作者：高历研 12月23日，教育部公布《2026年新增学位授予资格自主审核单位名单》：新增28所博士自主审核单位、41所硕士自主审核单位。 数字不起眼，事情不小。从2018年首批19所985加国科大开始，博士学位授权自主审核这张门票，被985攥了整整八年。这一次，28所新增单位里，没有一所985。109所有资格申报的“双一流”高校挤在门口，最后只放进来28个。 被挡在门外八年的那批行业高校，一夜之间拿到了许可。 而仅仅两天之后，就有人用行动告诉你，这张许可能干什么。12月25日，中国矿业大学在徐州揭牌太空采矿研究院。 一所挖了117年煤的大学，宣布要去",
+     "source": "虎嗅",
+     "zh": "博士点自主审核名单公布后，矿业大学开始上太空"
+    },
+    {
+     "title": "一文盘点古巴主要矿产",
+     "link": "https://www.huxiu.com/article/4917950.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 11:22:17 +0800",
+     "summary": "本文来自微信公众号： 财联社 ，作者：潇湘 美国于当地时间周一凌晨对古巴发动的空袭，一度引发了全球市场对潜在经济冲击的担忧，不少投资者不禁联想到伊朗战争带来的连锁反应。不过，至少就目前而言，业内专家普遍预计此次最新军事行动的影响将相对温和。 “古巴既不是委内瑞拉，也不是伊朗，”美国战略与国际研究中心(CSIS)研究员Henry Ziemer表示，“这次的局势要可控得多。” 事实上，今年早些时候两段全球地缘风波对金融市场的影响，可以说各不相同： 伊朗战争对全球经济的影响在短短几天内便显现出来。在美国最初发动袭击后，伊朗军方开始在霍尔木兹海峡针对商船采取行动，导致全球约五分之一的石油贸易陷入停滞。",
+     "source": "虎嗅",
+     "zh": "一文盘点古巴主要矿产"
+    },
+    {
+     "title": "词元工厂，正在成为城市竞争的新筹码",
+     "link": "https://www.huxiu.com/article/4917947.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 11:18:33 +0800",
+     "summary": "本文来自微信公众号： 巨潮WAVE ，编辑：杨旭然，作者：小卢鱼，原文标题：《2026词元经济观察：词元工厂，正在成为城市竞争的新筹码 | 巨潮》 今年三月份，Token的中文名被正式确定为“词元”，标志着这个人工智能领域最重要的技术计量单位，真正获得了自己在经济学意义上的身份。 国家数据局将其定义为“智能时代的价值锚点”，与“连接技术供给和商业需求的结算单位”，十余个省区市在年内密集出台了专项政策或推出创新工具，词元套餐甚至被摆上“双十一”电商货架，一周卖出20万亿额度。 在制度身份确立的节点上，有一条信息尤其惹人注目：中国日均词元调用量从2024年初约1000亿，到2026年6月已攀升至5",
+     "source": "虎嗅",
+     "zh": "词元工厂，正在成为城市竞争的新筹码"
+    },
+    {
+     "title": "法国站法语本地化描述不到位，退货率飙到18%该怎么取舍？",
+     "link": "https://www.baijing.cn/question/639742",
+     "pubDate": "Tue, 29 Dec 2026 03:17:57 +0000",
+     "summary": "做家居收纳的，团队12人，刚在法国站起量，月GMV约8万欧。商品详情页和售后邮件只做了英法双语机翻，法语描述里尺寸和材质表述不准确，近两个月退货率从9%涨到18%，退货集中在大件收纳柜，单件退货运费约25欧。试过找翻译公司重写前20个SKU的页面，但改完后备货周期拉长到45天，退货只降了2个点。现在卡在：是先继续投钱做全量法语本地化，还是砍掉大件SKU、只留轻小件？判断标准该看退货成本还是转化提升？",
+     "source": "白鲸出海",
+     "zh": "法国站法语本地化描述不到位，退货率飙到18%该怎么取舍？"
+    },
+    {
+     "title": "2026头部手游氪金量大跌，AI短剧负全责？",
+     "link": "https://www.huxiu.com/article/4917944.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 11:13:07 +0800",
+     "summary": "本文来自微信公众号： 文娱价值官 ，编辑：美圻，作者：文娱价值官，原文标题：《2026头部手游氪金量大跌，AI短剧负全责？​》 2026年即将画上句号。 临近年末，移动应用数据平台AppMagic公布了截至12月22日的全球手游收入榜Top 10（统计口径为全球App Store与Google Play净收入，不含官网直充、中国大陆安卓渠道及广告收入）。 这份榜单呈现出一组极具张力的行业图景：一方面，中国厂商6席占比创下历史新高，《王者荣耀》重回全球第一；另一方面，Top 10手游在双端应用商店的总支出却同比大跌13.5%，仅有两款进入“十亿美元俱乐部”。 一时间，关于“手游失速”的讨论迅速升",
+     "source": "虎嗅",
+     "zh": "2026头部手游氪金量大跌，AI短剧负全责？"
+    },
+    {
      "title": "明年黄金怎么走？最新判断",
      "link": "https://www.huxiu.com/article/4917941.html?f=rss",
      "pubDate": "Tue, 29 Dec 2026 11:07:15 +0800",
@@ -1690,12 +1730,12 @@ window.INDUSTRY_DATA = {
      "zh": "北师大孙晓敏教授对话索珊：比管理时间更重要的，是认识自己"
     },
     {
-     "title": "中国商业的深层变局：人们正在重新定义消费的价值",
-     "link": "https://www.huxiu.com/article/4917935.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 11:00:15 +0800",
-     "summary": "本文来自微信公众号： RET睿意德 ，作者：这里是 过去二十多年，中国商业有一种极其重要、却很少被单独讨论的增长动力：人们对未来的信心。消费者相信未来的收入会增长，因此愿意提前提高生活标准；品牌商相信未来的市场会扩大，因此愿意开设今天还不赚钱的门店；商业地产业主相信城市会继续发展，因此愿意在尚未成熟的商圈投入大量资本。三个看似独立的经济主体，在相当长的时间里，共同享受着一种由增长预期提供的信用。 但今天，这种信用正在被重新定价。消费者更加在意每一笔支出的实际价值，品牌商开始重新审视单店的盈利能力，商业地产业主也越来越重视资产真实的现金流表现。这些变化看似发生在不同领域，却存在着一个共同的逻辑：",
-     "source": "虎嗅",
-     "zh": "中国商业的深层变局：人们正在重新定义消费的价值"
+     "title": "盘点丨2026年，谁的IPO梦碎了？",
+     "link": "https://www.tmtpost.com/8256023.html",
+     "pubDate": "Tue, 29 Dec 2026 11:03:11 +0800",
+     "summary": "98家企业告别A股IPO。",
+     "source": "钛媒体",
+     "zh": "盘点丨2026年，谁的IPO梦碎了？"
     },
     {
      "title": "换视角看风景：兰博基尼 Temerario Spyder 敞篷版首秀洛杉矶街头",
@@ -1714,36 +1754,12 @@ window.INDUSTRY_DATA = {
      "zh": "沙特COD签收率掉到68%，物流时效和回款怎么抠？"
     },
     {
-     "title": "Claude 被曝安装间谍程序，你的电脑被扒光了",
-     "link": "https://www.huxiu.com/article/4917932.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 10:55:59 +0800",
-     "summary": "本文来自微信公众号： 夕小瑶科技说 ，作者：阿雅 为了抓倒卖账号的人，Anthropic到底有多拼？ 竟然在大家使用的Claude桌面端里，偷偷塞了一个加密程序，专门用来监控我们的电脑。 监控的内容也是事无巨细啊，包括电脑上装了什么杀毒软件、有没有使用代理、硬盘有没有加密，甚至连在Claude窗口里5秒钟敲了几次键盘、动了几次鼠标，它都能统计。 事情曝光后，Anthropic的工程师赶紧出来解释，说这是为了打击批量养号和倒卖账号的行为，没有读取用户的聊天内容，目前已经停止了这项测试。 虽然官方目前已经删除了加密程序，但网友们并不买账，直接指出： 未经用户同意收集设备数据，符合间谍软件（Spyw",
-     "source": "虎嗅",
-     "zh": "Claude 被曝安装间谍程序，你的电脑被扒光了"
-    },
-    {
-     "title": "美国南瓜咋搞那么大的？",
-     "link": "https://www.huxiu.com/article/4917389.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 10:55:00 +0800",
-     "summary": "南瓜原产美洲，又苦又毒靠葫芦素防小动物，靠乳齿象等大客户粪便传播，巨兽灭绝后因人类要容器才没断根。 南瓜藤大叶大、吸肥如八车道抽水泵，体型容易夸张：加拿大马车匠种出360斤巨瓜，记录稳了70多年。化肥、定制施肥、摘光多余果实、注射真菌、滴灌恒温全上，巨型南瓜一路破千磅甚至数千磅。",
-     "source": "虎嗅",
-     "zh": "美国南瓜咋搞那么大的？"
-    },
-    {
      "title": "摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 发布：192GB 显存，还有 32 卡互联超节点",
      "link": "https://www.ithome.com/1/048/915.htm",
      "pubDate": "Tue, 29 Dec 2026 02:54:52 GMT",
      "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中， 摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 正式发布。 MTT T1000 支持原生 FP4 精度， 搭载 192GB 大显存，宣称可单卡支撑全场景 AI 应用 。“一般的中小企业，可能买一张卡就可以完成推理。” IT之家在大会现场获悉，对于需要更强推理能力的企业，摩尔线程为其打造了 MTT C32 超节点 ，可以放置最多 32 张 MTT T1000 推理卡，AI 算力可达 28 PFLOPS。 MTT C32 超节点宣称单卡吞吐超越国际主流 30%，视频生成",
      "source": "IT之家",
      "zh": "摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 发布：192GB 显存，还有 32 卡互联超节点"
-    },
-    {
-     "title": "“大空头”伯里谈Anthropic：会做空，而且时机已近",
-     "link": "https://www.huxiu.com/article/4917926.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 10:53:38 +0800",
-     "summary": "本文来自微信公众号： AI价值官 ，作者：AI价值官 美东时间12月21日上午9点21分，离开盘还有9分钟，24/7 Wall St.刊出了迈克尔·伯里在专栏Cassandra Unchained订户群里的回复。 有订户嫌看跌期权太贵，想知道Anthropic股价涨到多少，伯里才会考虑大举做空。 “对，会做空，而且很近了。” （“Right,it would be a short,and it is getting close”）伯里答得很干脆。 他同时回复：“AI泡沫已经破了。到了2027年，这一点就会显现出来。” 伯里还没开空单，倒计时先开始了？ 12月21日，美股开盘前九分钟，一条订阅者",
-     "source": "虎嗅",
-     "zh": "“大空头”伯里谈Anthropic：会做空，而且时机已近"
     },
     {
      "title": "定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布",
@@ -1778,6 +1794,14 @@ window.INDUSTRY_DATA = {
      "zh": "摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数 AI 训练"
     },
     {
+     "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+     "link": "https://facebookresearch.github.io/DeFormer/",
+     "pubDate": "Tue, 29 Dec 2026 02:34:20 +0000",
+     "summary": "Article URL: https://facebookresearch.github.io/DeFormer/ Comments URL: https://news.ycombinator.com/item?id=51098063 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems"
+    },
+    {
      "title": "巴西跨境店税制调整后，投放CPA涨到多少才该停投？",
      "link": "https://www.baijing.cn/question/639740",
      "pubDate": "Tue, 29 Dec 2026 02:33:29 +0000",
@@ -1810,6 +1834,14 @@ window.INDUSTRY_DATA = {
      "zh": "从四轮到两轮，这届打工人不再困在通勤里"
     },
     {
+     "title": "Linux man-pages are no longer maintained due to lack of funding",
+     "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+     "pubDate": "Tue, 29 Dec 2026 02:05:49 +0000",
+     "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/ Comments URL: https://news.ycombinator.com/item?id=51097830 Points: 10 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Linux man-pages are no longer maintained due to lack of funding"
+    },
+    {
      "title": "韩国网红报价比日本低三成，但素材转化差一半，怎么判断？",
      "link": "https://www.baijing.cn/question/639738",
      "pubDate": "Tue, 29 Dec 2026 01:50:07 +0000",
@@ -1829,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "OpenRouter for Uncensored Models",
      "link": "https://openuncensored.com",
      "pubDate": "Tue, 29 Dec 2026 01:30:04 +0000",
-     "summary": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 7 # Comments: 0",
+     "summary": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 17 # Comments: 5",
      "source": "Hacker News",
      "zh": "OpenRouter for Uncensored Models"
     },
@@ -1861,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "Removing a fraud prevention test from Claude",
      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
      "pubDate": "Tue, 29 Dec 2026 01:18:53 +0000",
-     "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 97 # Comments: 76",
+     "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 113 # Comments: 91",
      "source": "Hacker News",
      "zh": "Removing a fraud prevention test from Claude"
     },
@@ -1869,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "Humane",
      "link": "https://www.yanirnulman.com/humane",
      "pubDate": "Tue, 29 Dec 2026 01:13:50 +0000",
-     "summary": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 25 # Comments: 4",
+     "summary": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 43 # Comments: 10",
      "source": "Hacker News",
      "zh": "Humane"
     },
@@ -1877,41 +1909,9 @@ window.INDUSTRY_DATA = {
      "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
      "link": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
      "pubDate": "Tue, 29 Dec 2026 01:12:08 +0000",
-     "summary": "Article URL: https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg Comments URL: https://news.ycombinator.com/item?id=51097384 Points: 30 # Comments: 17",
+     "summary": "Article URL: https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg Comments URL: https://news.ycombinator.com/item?id=51097384 Points: 40 # Comments: 23",
      "source": "Hacker News",
      "zh": "The future of electronics is European: A sovereign factory in Hamburg [video]"
-    },
-    {
-     "title": "2026年，国产大模型企业的“大结果”",
-     "link": "https://www.tmtpost.com/8255748.html",
-     "pubDate": "Tue, 29 Dec 2026 09:10:17 +0800",
-     "summary": "今年，大模型公司不再被问「除了聊天还能干什么」，而被问「算力够不够用」。",
-     "source": "钛媒体",
-     "zh": "2026年，国产大模型企业的“大结果”"
-    },
-    {
-     "title": "Springer Nature websites offline for days after cyberattack",
-     "link": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
-     "pubDate": "Tue, 29 Dec 2026 01:05:50 +0000",
-     "summary": "Article URL: https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack Comments URL: https://news.ycombinator.com/item?id=51097345 Points: 43 # Comments: 20",
-     "source": "Hacker News",
-     "zh": "Springer Nature websites offline for days after cyberattack"
-    },
-    {
-     "title": "CCPA 新规生效后，美国站用户删除请求量翻倍该怎么接？",
-     "link": "https://www.baijing.cn/question/639736",
-     "pubDate": "Tue, 29 Dec 2026 00:57:29 +0000",
-     "summary": "我们是一款在北美上线的订阅制 SaaS 工具，团队 12 人，月投放预算约 6 万美元，主要走 Google Ads 和 Meta 拉新。上个月收到平台合规提醒后，我们把 CCPA 的“Do Not Sell/Share”入口和删除请求流程重新梳理了一遍，结果发现删除请求从每月 30 条涨到 70 多条，其中不少用户同时要求导出数据。目前用自建表单加人工处理，平均响应要 6 天，已经超过法定时限。想先确认：在 45 天时限内，删除请求和可携带导出请求是否必须拆成两条独立流程分别计时，还是可以合并处理？",
-     "source": "白鲸出海",
-     "zh": "CCPA 新规生效后，美国站用户删除请求量翻倍该怎么接？"
-    },
-    {
-     "title": "Rein Security says it was able to manipulate Amazon&apos;s Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
-     "link": "https://www.techmeme.com/261228/p22#a261228p22",
-     "pubDate": "Mon, 28 Dec 2026 19:50:32 -0500",
-     "summary": "Financial Times : Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes &nbsp; &mdash;&nbsp; Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be ta",
-     "source": "Techmeme",
-     "zh": "Rein Security says it was able to manipulate Amazon&apos;s Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)"
     }
    ]
   },
@@ -1921,6 +1921,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Dolphin’s latest update fixes broken graphics and adds hotkey support",
+     "link": "https://www.androidauthority.com/dolphin-emulator-2612-snapdragon-graphics-fix-hotkeys-3750434/",
+     "pubDate": "Tue, 29 Dec 2026 03:23:10 +0000",
+     "summary": "Your GameCube and Wii games can finally look right again.",
+     "source": "Android Authority",
+     "zh": "Dolphin’s latest update fixes broken graphics and adds hotkey support"
+    },
     {
      "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
      "link": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
@@ -2152,14 +2160,6 @@ window.INDUSTRY_DATA = {
      "summary": "New software leaks suggest that Samsung’s One UI 9.5 update will add a new way to identify the history of a photo, helping users to tell if AI was involved in what they’re seeing. more…",
      "source": "9to5Google",
      "zh": "Samsung takes notes from Google Pixel with AI photo history in One UI 9.5"
-    },
-    {
-     "title": "Leica says it was working on a mirrorless camera years before the Panasonic G1",
-     "link": "https://www.dpreview.com/news/leica-says-it-was-working-on-a-mirrorless-camera-years-before-the-panasonic-g1/",
-     "pubDate": "Mon, 28 Dec 2026 17:21:12 +0000",
-     "summary": "What if the first mirrorless camera had come out in 2001, rather than 2008?",
-     "source": "DPReview",
-     "zh": "Leica says it was working on a mirrorless camera years before the Panasonic G1"
     }
    ]
   },
@@ -2169,6 +2169,78 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "智谱股价上扬，GLM-5.4近日开放模型权重，机构指收入性质变化值得重视",
+     "link": "https://hk.eastmoney.com/news/1797,202612293966643336.html",
+     "pubDate": "Tue, 29 Dec 2026 11:21:51 +0800",
+     "summary": "12月29日消息， 智谱 (02513.HK)涨近8%，报409.6港元，成交额20.64亿港元。 消息面上，近日， 智谱 GLM-5.4正式开放模型权重。新模型拥有约754B总参数、32B激活参数，支持百万Token上下文，以及文本、图像和视频输入。作为 智谱 首款采用Loop Transformer架构的旗舰模型，它通过复用中间层的计算，在保持参数规模的同时增加推理深度。智谱将这一代模型的能力方向称为Generalized Coding（通用化编程）。 中航证券此前发布研报称，智谱的变化主要体现在收入性质上：API及开放平台收入占比持续提升，ARR不断上修，客户由项目采购转向按token付",
+     "source": "东方财富股票",
+     "zh": "智谱股价上扬，GLM-5.4近日开放模型权重，机构指收入性质变化值得重视"
+    },
+    {
+     "title": "杭州2宗宅地总价79.21亿元成交 最高溢价率7.77%",
+     "link": "https://hk.eastmoney.com/news/1535,202612293966643632.html",
+     "pubDate": "Tue, 29 Dec 2026 11:21:48 +0800",
+     "summary": "今日，杭州有2宗宅地出让，最终均溢价成交，总成交金额79.21亿元。其中，西湖区地块出让面积126159平方米，规划建筑面积127420.59平方米，起始价51.5亿元，起始楼面价40419元/平方米，经过41轮竞价，由 华润置地 以55.5亿元竞得，成交楼面价43558元/平方米，溢价率7.77%。上城区地块出让面积35224平方米，规划建筑面积77492.8平方米，起始价23.61亿元，起始楼面价30461元/平方米，经过2轮竞价，由 滨江集团 以23.71亿元竞得，成交楼面价30590元/平方米，溢价率0.42%。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "杭州2宗宅地总价79.21亿元成交 最高溢价率7.77%"
+    },
+    {
+     "title": "金融及政企客户网络安全应急需求激增，云计算ETF鹏华涨超3%",
+     "link": "https://finance.eastmoney.com/news/1353,202612293966643482.html",
+     "pubDate": "Tue, 29 Dec 2026 11:21:44 +0800",
+     "summary": "网络安全概念再度走高，消息面上，多家网络安全公司透露，近期金融及政企客户的安全应急请求远超以往，部分企业正紧急追加网络安全预算，支出重心从“被动合规建设”加速转向“保障资金安全与业务连续性”。 华创证券指出，生成式AI已渗透至攻击链各环节，IBM数据显示AI驱动的攻击占比同比增加56%，防守侧因此由单点工具转向AI赋能的平台协同。同时，合规驱动下，备案、安全评估等要求使AI安全成为模型上线的前置成本，中国企业级AI智能体市场的高速扩容也将带动相关安全基础设施的需求升级。 截至2026年12月29日 11:21，云计算ETF鹏华(159739)上涨4.52%，成分股奇安信上涨20.00%，启明星",
+     "source": "东方财富股票",
+     "zh": "金融及政企客户网络安全应急需求激增，云计算ETF鹏华涨超3%"
+    },
+    {
+     "title": "人工智能主线催化密集 科创人工智能ETF易方达涨3.75%",
+     "link": "https://finance.eastmoney.com/news/1353,202612293966643279.html",
+     "pubDate": "Tue, 29 Dec 2026 11:21:22 +0800",
+     "summary": "12月29日11时19分实时行情显示，科创人工智能ETF易方达（588730）场内价格上涨3.75%，报1.19元，较昨收1.147元上涨0.043元；今日以1.147元平开，盘中最高触及1.19元、最低下探1.147元，价格运行区间清晰，振幅约3.75%；截至该时点成交额约2397万元。 科创人工智能板块今日集体走强，驱动因素主要有以下几方面。首先，人工智能法草案提请全国人大常委会会议初次审议，为行业提供制度框架，行业规范化发展有利于头部合规企业，板块内大模型、AI应用、AI安全公司的成长空间打开。其次，国产GPU龙头摩尔线程拟发四款GPU新品，前三季度营收增逾3倍，国产GPU新品发布与营收",
+     "source": "东方财富股票",
+     "zh": "人工智能主线催化密集 科创人工智能ETF易方达涨3.75%"
+    },
+    {
+     "title": "光通信与算力网络共振 通信ETF易方达涨3.48%",
+     "link": "https://finance.eastmoney.com/news/1353,202612293966643565.html",
+     "pubDate": "Tue, 29 Dec 2026 11:21:06 +0800",
+     "summary": "2026年12月29日11时19分，通信ETF易方达上涨3.48%，最新价报0.952元，较昨日收盘价0.92元上涨0.032元；该ETF今日以0.92元平开，盘中最高触及0.955元，最低下探0.92元，成交额约597万元。 通信板块今日集体走强，驱动因素主要有以下几方面。首先，光通信板块集体走强，AI交易热度回升，光模块、光芯片、光纤的景气回升直接拉动通信板块，通信板块中光模块、光芯片、光纤光缆公司的订单能见度同步强化，产业链需求改善预期持续升温。其次，光纤与光模块需求修复预期升温，“白犀牛”显现，光纤涨停潮带动板块关注度提升，明年或迎来强劲修复，光纤光缆、光模块、光器件公司的成长空间进一",
+     "source": "东方财富股票",
+     "zh": "光通信与算力网络共振 通信ETF易方达涨3.48%"
+    },
+    {
+     "title": "创业板算力板块走强 创业板算力ETF易方达+3.07%",
+     "link": "https://finance.eastmoney.com/news/1353,202612293966643167.html",
+     "pubDate": "Tue, 29 Dec 2026 11:21:05 +0800",
+     "summary": "截至2026年12月29日11时19分，创业板算力ETF易方达（158050）早盘涨3.07%，最新价格报0.605元，较前一交易日收盘价0.587元上涨0.018元，今日以0.587元平开，盘初下探至0.586元后震荡走高，盘中最高上探至0.607元，最低下探至0.586元，截至该时点成交额约2.95亿元，交投较为活跃。 创业板算力板块今日集体走强，驱动因素主要有以下几方面。首先，政策与事件催化密集。上海提出提升市级智能算力公共服务平台能力，加大算力券、模型券等政策支持力度；摩尔线程宣布全国产化“庐山”工程，打通先进算力全链条国产化，为算力方向带来事件驱动。其次，产业基本面支撑强化。光纤涨停",
+     "source": "东方财富股票",
+     "zh": "创业板算力板块走强 创业板算力ETF易方达+3.07%"
+    },
+    {
+     "title": "美国四季度增长预估跌破1%，为何未必能挡住美联储1月加息？",
+     "link": "https://wallstreetcn.com/articles/3789093",
+     "pubDate": "Tue, 29 Dec 2026 11:03:28 +0800",
+     "summary": "亚特兰大联储GDPNow模型对2026年四季度美国GDP环比折年率的预测已下修至0.78%，较12月初3.1%的高点累计回落2.3个百分点。但这一数字未必意味着美国经济动能崩塌，也未必构成美联储1月加息的障碍。 东吴证券在12月28日发布的海外周报中指出， 预测值走低主要来自净出口拖累，反映内生增长动能的私人国内最终购买预测值仍维持在3.11%的高位。真正需要警惕的，是模型所揭示的美国经济对AI投资的高依赖度。 需要先厘清一个关键区别：0.78%是12月23日GDPNow模型给出的估算值，并非美国经济分析局（BEA）的正式GDP数据。东吴证券认为，无需对这一预测值跌破1%过于担忧，因为模型对相",
+     "source": "华尔街见闻",
+     "zh": "美国四季度增长预估跌破1%，为何未必能挡住美联储1月加息？"
+    },
+    {
+     "title": "“古巴不是伊朗”！美军空袭后业内如何研判？一文盘点古巴主要矿产",
+     "link": "https://futures.eastmoney.com/news/1765,202612293966631537.html",
+     "pubDate": "Tue, 29 Dec 2026 10:54:29 +0800",
+     "summary": "美国于当地时间周一凌晨对古巴发动的空袭，一度引发了全球市场对潜在经济冲击的担忧，不少投资者不禁联想到伊朗战争带来的连锁反应。不过，至少就目前而言，业内专家普遍预计此次最新军事行动的影响将相对温和。 “古巴既不是委内瑞拉，也不是伊朗，” 美国战略与国际研究中心(CSIS)研究员Henry Ziemer表示，“这次的局势要可控得多。” 事实上，今年早些时候两段全球地缘风波对金融市场的影响，可以说各不相同： 伊朗战争对全球经济的影响在短短几天内便显现出来。在美国最初发动袭击后，伊朗军方开始在霍尔木兹海峡针对商船采取行动，导致全球约五分之一的石油贸易陷入停滞。然而，美国旨在推翻委内瑞拉总统尼古拉斯·马",
+     "source": "东方财富资讯",
+     "zh": "“古巴不是伊朗”！美军空袭后业内如何研判？一文盘点古巴主要矿产"
+    },
+    {
+     "title": "教育部、财政部部署进一步推进义务教育薄弱环节改善与能力提升工作",
+     "link": "http://www.eeo.com.cn/2026/1229/1143862.shtml",
+     "pubDate": "Tue, 29 Dec 2026 10:53:15 +0800",
+     "summary": "《意见》提出四项重点任务，分别是加强学校标准化建设，逐步缩小城乡、区域、校际差距，推动城乡义务教育一体化发展；优化教育资源配置，科学合理调整布局教育资源，加快闲置教育资源分类处置利用；支持教育数字化水平提升，加强学校教育数字化设施设备配备，缩小城乡数字教育差距；深入推进学校内涵发展，加强科技实验室等教学设施的建设和改造，推进健康学校建设，建好满足美育、劳动教育课程教学和实践活动需求的场地设施，积极打造特色校园文化。",
+     "source": "经济观察网",
+     "zh": "教育部、财政部部署进一步推进义务教育薄弱环节改善与能力提升工作"
+    },
     {
      "title": "存储涨价放缓，AI通胀就能退潮？电容和硅片或接力涨价",
      "link": "https://wallstreetcn.com/articles/3789095",
@@ -2186,12 +2258,28 @@ window.INDUSTRY_DATA = {
      "zh": "A股三大股指盘中集体拉升，光模块“易中天”反弹，网络安全再爆发，电池产业链下挫，恒科指涨超1%，科网股多数走高"
     },
     {
+     "title": "特朗普称古巴对美构成“直接威胁” 两党议员和专家齐声质疑",
+     "link": "https://finance.eastmoney.com/news/1344,202612293966629050.html",
+     "pubDate": "Tue, 29 Dec 2026 10:49:50 +0800",
+     "summary": "美国总统特朗普周一下令对古巴发动打击， 并为此次行动辩护称，古巴的 无人机 和导弹项目对美国构成威胁。然而，这一说法遭到两党多位议员和专家的质疑 。 “这不是远在千里之外的遥远或理论上的危险，而是对我们国土的直接威胁。”特朗普在佛罗里达州海湖庄园举行的新闻发布会上说道。而不到八小时前，他宣布已对古巴发动“精确打击”。 不过，特朗普也表示，美国没有证据表明古巴正在策划一场迫在眉睫的袭击。但他坚持认为，古巴“积累”先进武器表明，该国最终会采取行动。“有非常强烈的迹象表明，基于事实，迟早会发生一些事情。但现在不会再发生了。”他说道。 古巴总统迪亚斯-卡内尔强烈反驳了特朗普的说法，称这次袭击“完全没有",
+     "source": "东方财富资讯",
+     "zh": "特朗普称古巴对美构成“直接威胁” 两党议员和专家齐声质疑"
+    },
+    {
      "title": "酝酿安全系统升级，中国国有大行2027年网安预算增速升至15%",
      "link": "https://wallstreetcn.com/articles/3789094",
      "pubDate": "Tue, 29 Dec 2026 10:48:22 +0800",
      "summary": "国内大型国有银行正酝酿新一轮网络安全投入。 据路透周二报道，三位知情人士透露，工商银行、农业银行和建设银行计划在2027年将网络安全支出提高约10%至15%，用于升级计算机系统、收紧安全控制，并扩大后量子加密技术的试点。 其中一家银行2027年的网安预算增幅约为15%，而今年的增幅不到5%。如果明年发生重大网络攻击，银行可能进一步上调安全预算。 这一轮加码的直接动因，是AI辅助黑客攻击带来的威胁上升，以及现有加密体系面临的长期风险。知情人士称，银行担心AI的进步会让黑客更容易发现软件漏洞、绕过现有加密系统。与此同时，向抗量子密码（PQC）迁移的成本高昂，一家大型中资银行每年可能为此支出超过50",
      "source": "华尔街见闻",
      "zh": "酝酿安全系统升级，中国国有大行2027年网安预算增速升至15%"
+    },
+    {
+     "title": "阿联酋央行：石油产量回升之下 2027年经济预计重拾增长势头",
+     "link": "https://finance.eastmoney.com/news/1352,202612293966639425.html",
+     "pubDate": "Tue, 29 Dec 2026 10:47:43 +0800",
+     "summary": "阿联酋中央 银行 （CBUAE）预测， 2027年该国实际国内生产总值（GDP）将增长9.4% ，较2026年预计的1.3%增速有所加快，得益于石油产量回升以及非石油部门活动增强。 此前央行9月发布的《2026年经济回顾》预计今年整体GDP增长1.6%，2027年将增长10.4%；其中，预计非石油GDP今年增长0.9%，而2027预测将增长6.2%；石油 天然气 产业GDP预测2027年将增长19%，较2026年预计的2.6%增长大幅加速。 虽然2027年油气产业的增长预测从26.8%下调至19%，但非石油行业的增长前景有所改善，预期增长从4.9%升至6.2%。 阿联酋经济在2026年上半年实",
+     "source": "东方财富资讯",
+     "zh": "阿联酋央行：石油产量回升之下 2027年经济预计重拾增长势头"
     },
     {
      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
@@ -2202,6 +2290,14 @@ window.INDUSTRY_DATA = {
      "zh": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island"
     },
     {
+     "title": "2027养老金上调信号：适当提高，向低待遇群体倾斜",
+     "link": "http://www.eeo.com.cn/2026/1229/1143843.shtml",
+     "pubDate": "Tue, 29 Dec 2026 10:43:03 +0800",
+     "summary": "养老金上调一直是关乎民生的重要议题，但提多少、怎么提、钱从哪里来、能不能持续等，都是必须直面的现实问题。",
+     "source": "经济观察网",
+     "zh": "2027养老金上调信号：适当提高，向低待遇群体倾斜"
+    },
+    {
      "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
      "pubDate": "Tue, 29 Dec 2026 02:39:00 GMT",
@@ -2210,12 +2306,68 @@ window.INDUSTRY_DATA = {
      "zh": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?"
     },
     {
+     "title": "定陵博物馆：十三陵中唯一经过考古发掘的帝陵",
+     "link": "http://www.eeo.com.cn/2026/1229/1143825.shtml",
+     "pubDate": "Tue, 29 Dec 2026 10:37:24 +0800",
+     "summary": "看孝靖皇后的十二龙九凤冠与万历皇帝的金丝翼善冠。",
+     "source": "经济观察网",
+     "zh": "定陵博物馆：十三陵中唯一经过考古发掘的帝陵"
+    },
+    {
+     "title": "涉及电动自行车、童车等领域 35家实验室3C指定资格被注销",
+     "link": "http://www.eeo.com.cn/2026/1229/1143819.shtml",
+     "pubDate": "Tue, 29 Dec 2026 10:33:33 +0800",
+     "summary": "场监管总局近期对电动自行车、电线电缆、照明电器、玩具、童车类产品等5种CCC认证领域指定实验室组织开展了能力核查，覆盖指定实验室115家、指定资格172项。",
+     "source": "经济观察网",
+     "zh": "涉及电动自行车、童车等领域 35家实验室3C指定资格被注销"
+    },
+    {
+     "title": "标普500明年“剑指”8400点！富国银行提醒投资逻辑生变 看好两大板块",
+     "link": "https://fund.eastmoney.com/news/11383,202612293966620472.html",
+     "pubDate": "Tue, 29 Dec 2026 10:27:00 +0800",
+     "summary": "富国银行 投资研究所（WFII）将标普500指数2027年底的目标区间设定为 8200点至8400点 ，较本月早些时候给出的8600点至8800点的区间有所下调。 标普500指数周一收报7418.97点，上述目标位意味着 富国银行 预计明年美股还能 涨逾一成 。 在美股牛市进入第五年之际，这一判断体现出“建设性但谨慎”的态度：一方面， 人工智能 资本开支、消费韧性和劳动力市场仍为经济提供支撑；另一方面，高利率、通胀反复、企业现金流兑现以及估值重估风险仍可能放大市场波动。 富国银行 预计，2027年美国经济增速约为2.2%，与长期平均水平大致持平。该机构认为， 人工智能 领域的持续投入、家庭财富",
+     "source": "东方财富资讯",
+     "zh": "标普500明年“剑指”8400点！富国银行提醒投资逻辑生变 看好两大板块"
+    },
+    {
      "title": "The six leaders running Cuba",
      "link": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1",
      "pubDate": "Tue, 29 Dec 2026 02:22:58 GMT",
      "summary": "Communist regime’s complex power structure has hampered negotiations with the US",
      "source": "Financial Times",
      "zh": "The six leaders running Cuba"
+    },
+    {
+     "title": "毕马威中国副主席吴旭初：云值守重构便利店成本逻辑",
+     "link": "http://www.eeo.com.cn/2026/1229/1143783.shtml",
+     "pubDate": "Tue, 29 Dec 2026 10:14:04 +0800",
+     "summary": "在即时零售与数字化浪潮的双重推动下，便利店行业正迎来一场关于运营效率与成本结构的深刻变革。当夜间时段的“沉没成本”被重新计价，当人力成本从固定支出转向弹性配置，一种名为“云值守”的新模式正在悄然改写零售门店的底层逻辑。 近日，毕马威中国副主席、北方区首席合伙人、零售及消费品行业主管合伙人吴旭初接受《证券日报》记者专访，深入剖析了这一技术变革背后的商业价值与行业挑战。 吴旭初认为，“云...",
+     "source": "经济观察网",
+     "zh": "毕马威中国副主席吴旭初：云值守重构便利店成本逻辑"
+    },
+    {
+     "title": "OpenAI突生变数！第四季度业绩未达内部目标",
+     "link": "https://stock.eastmoney.com/news/1416,202612293966607370.html",
+     "pubDate": "Tue, 29 Dec 2026 10:09:24 +0800",
+     "summary": "AI巨头之一的OpenAI，传出“利空”消息！ 据最新消息，OpenAI的收入增长已放缓，其 第四季度业绩未达内部目标 ，这引发外界担忧：该公司在2027年IPO前能否支撑超过1万亿美元的估值。 英国《金融时报》报道称，截至11月底，OpenAI 年化营收仍停滞在约500亿美元 ，较第四季度内部预期低近20%。其中， 企业级业务表现尤为疲软，较内部季度目标落后达42% ，新兴广告业务也未达预期。 业绩承压主要受两方面因素拖累：此前发布的 GPT-6.2模型反响平淡 ，部分核心大客户支出下滑；竞争对手 Anthropic 强势抢占企业市场。为此，OpenAI已于12月中旬紧急推出升级版GPT-6",
+     "source": "东方财富资讯",
+     "zh": "OpenAI突生变数！第四季度业绩未达内部目标"
+    },
+    {
+     "title": "2027年黄金能否重启牛市？专家：美联储加息空间有限 新涨势正充能！",
+     "link": "https://finance.eastmoney.com/news/11253,202612293966604243.html",
+     "pubDate": "Tue, 29 Dec 2026 10:02:34 +0800",
+     "summary": "由于美联储维持其“鹰派倾向”， 黄金 市场在2027 年开局就将面临挑战，价格目前在每盎司3600美元附近盘整。但一位分析师认为， 美联储大幅提高利率的能力正变得越来越有限，这可能为 黄金 的又一次历史性上涨创造条件。 美国投资公司GraniteShares的首席执行官Will Rhind在接受最新采访时表示， 在美联储货币政策出现重大转向之前， 黄金 价格将维持震荡盘整格局。他预计美联储将在新年伊始至少再加息一次，但他认为不太可能出现长期紧缩周期。 Rhind解释称，由于债券收益率接近二十年来的最高水平，政府债务也处于高位，美联储在对抗通胀方面面临着巨大的制约。与此同时，能源价格的下降可能会",
+     "source": "东方财富资讯",
+     "zh": "2027年黄金能否重启牛市？专家：美联储加息空间有限 新涨势正充能！"
+    },
+    {
+     "title": "赵露思爆款耳机被指品控差：断线、开裂、配件脱落，生产商成立仅8个月，线上吸金超千万元",
+     "link": "http://www.eeo.com.cn/2026/1229/1143727.shtml",
+     "pubDate": "Tue, 29 Dec 2026 09:52:25 +0800",
+     "summary": "蓝鲸新闻12月29日讯（记者 陆鹏鹏）明星生意越做越大，品控越来越差？ 上架两天卖出14万份，狂揽超1000万元，二手市场成交价一度达到原价的3倍多，随着消费者陆续收到货，赵露思旗下的爆款有线耳机陷入品控争议。 断线、开裂、配件脱落 <p c...",
+     "source": "经济观察网",
+     "zh": "赵露思爆款耳机被指品控差：断线、开裂、配件脱落，生产商成立仅8个月，线上吸金超千万元"
     },
     {
      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
@@ -2256,158 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "CoreWeave的估值已接近自建同等规模算力的成本。 若股价进一步走低，这家AI新型云服务商（neocloud）可能成为大型云厂商或私募股权机构 的收购目标。 今年以来，随着市场对其前景的信心减弱， CoreWeave股价已下跌超20% 。计入620亿美元债务，截至周四，公司企业价值为 937亿美元 ，相当于每吉瓦在运容量约 550亿美元 。英伟达首席执行官黄仁勋估计，建设1吉瓦数据中心的成本为500亿至600亿美元。 据科技媒体The Information 12月28日报道，潜在买家中，微软兼具财力和业务动机，亚马逊可借收购扩大自研AI芯片的应用，私募股权机构也被视为可能人选。Meta同",
      "source": "华尔街见闻",
      "zh": "估值逼近重置成本，CoreWeave成并购资本口中的“肥肉”"
-    },
-    {
-     "title": "Trump set for showdown with Congress over Cuba strikes",
-     "link": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
-     "pubDate": "Tue, 29 Dec 2026 00:52:44 GMT",
-     "summary": "Democrats promise motion to curtail military force, setting up clash over president’s powers",
-     "source": "Financial Times",
-     "zh": "Trump set for showdown with Congress over Cuba strikes"
-    },
-    {
-     "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
-     "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-     "pubDate": "Tue, 29 Dec 2026 00:50:00 GMT",
-     "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
-     "source": "MarketWatch",
-     "zh": "Sound smart this holiday season with these conversation starters around AI, wealth and more"
-    },
-    {
-     "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
-     "link": "https://wallstreetcn.com/articles/3782813",
-     "pubDate": "Tue, 29 Dec 2026 08:43:28 +0800",
-     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
-     "source": "华尔街见闻",
-     "zh": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！"
-    },
-    {
-     "title": "The Iran war tested crypto. Here&apos;s how Dubai and bitcoin fared",
-     "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-     "pubDate": "Tue, 29 Dec 2026 00:21:14 GMT",
-     "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
-     "source": "CNBC",
-     "zh": "The Iran war tested crypto. Here&apos;s how Dubai and bitcoin fared"
-    },
-    {
-     "title": "Cuba’s president leads anti-US rallies in Havana",
-     "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1",
-     "pubDate": "Mon, 28 Dec 2026 23:27:26 GMT",
-     "summary": "Donald Trump’s air strikes on the island nation’s drone and missile programme prompted swift international condemnation",
-     "source": "Financial Times",
-     "zh": "Cuba’s president leads anti-US rallies in Havana"
-    },
-    {
-     "title": "Jensen Huang gifts Nvidia shares to foundation started by him and his wife",
-     "link": "https://seekingalpha.com/news/4687061-jensen-huang-gifts-nvidia-shares-foundation-started-by-him-and-his-wife?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 18:11:31 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Jensen Huang gifts Nvidia shares to foundation started by him and his wife"
-    },
-    {
-     "title": "Verastem enrolls first-line pancreatic cancer patients in late-stage VS-7375 trial",
-     "link": "https://seekingalpha.com/news/4687060-verastem-enrolls-first-line-pancreatic-cancer-patients-in-late-stage-vs-7375-trial?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 17:54:56 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Verastem enrolls first-line pancreatic cancer patients in late-stage VS-7375 trial"
-    },
-    {
-     "title": "Southland secures NYSE American compliance extension through March 2028",
-     "link": "https://seekingalpha.com/news/4687059-southland-secures-nyse-american-compliance-extension-through-march-2028?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 17:24:30 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Southland secures NYSE American compliance extension through March 2028"
-    },
-    {
-     "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-     "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-     "pubDate": "Mon, 28 Dec 2026 22:02:35 GMT",
-     "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
-     "source": "CNBC",
-     "zh": "U.S. investors double down on domestic prediction markets after regulatory losses in India"
-    },
-    {
-     "title": "Block gets preliminary court approval for $150M shareholder suit settlement",
-     "link": "https://seekingalpha.com/news/4687058-block-gets-preliminary-court-approval-for-150m-shareholder-suit-settlement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 16:57:39 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Block gets preliminary court approval for $150M shareholder suit settlement"
-    },
-    {
-     "title": "Medical Properties Trust closes on $866M credit facility refinancing",
-     "link": "https://seekingalpha.com/news/4687055-medical-properties-trust-closes-on-866m-credit-facility-refinancing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 16:43:13 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Medical Properties Trust closes on $866M credit facility refinancing"
-    },
-    {
-     "title": "Ocean Power Technologies receives NYSE notice over delayed quarterly filing",
-     "link": "https://seekingalpha.com/news/4687054-ocean-power-technologies-receives-nyse-notice-over-delayed-quarterly-filing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 16:42:31 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Ocean Power Technologies receives NYSE notice over delayed quarterly filing"
-    },
-    {
-     "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-     "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-     "pubDate": "Mon, 28 Dec 2026 20:59:00 GMT",
-     "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
-     "source": "MarketWatch",
-     "zh": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes."
-    },
-    {
-     "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
-     "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
-     "pubDate": "Mon, 28 Dec 2026 20:55:00 GMT",
-     "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut",
-     "source": "MarketWatch",
-     "zh": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears"
-    },
-    {
-     "title": "The housing market is still struggling, but prices keep rising. Here&apos;s why",
-     "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-     "pubDate": "Mon, 28 Dec 2026 19:56:55 GMT",
-     "summary": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
-     "source": "CNBC",
-     "zh": "The housing market is still struggling, but prices keep rising. Here&apos;s why"
-    },
-    {
-     "title": "US gives Cuba a ‘short’ window to negotiate after strikes",
-     "link": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
-     "pubDate": "Mon, 28 Dec 2026 18:48:58 GMT",
-     "summary": "President declines to set out demands but threatens further military action if Havana resists talks",
-     "source": "Financial Times",
-     "zh": "US gives Cuba a ‘short’ window to negotiate after strikes"
-    },
-    {
-     "title": "The Cuban drones that the US claimed were a threat",
-     "link": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1",
-     "pubDate": "Mon, 28 Dec 2026 15:46:07 GMT",
-     "summary": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited",
-     "source": "Financial Times",
-     "zh": "The Cuban drones that the US claimed were a threat"
-    },
-    {
-     "title": "The Federal Reserve is the &apos;most dangerous enemy&apos; of the U.S., Trump says, calling for lower rates",
-     "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-     "pubDate": "Mon, 28 Dec 2026 14:33:25 GMT",
-     "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
-     "source": "CNBC",
-     "zh": "The Federal Reserve is the &apos;most dangerous enemy&apos; of the U.S., Trump says, calling for lower rates"
-    },
-    {
-     "title": "Trump’s Cuban fireworks are a gamble",
-     "link": "https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5?syn-25a6b1a6=1",
-     "pubDate": "Mon, 28 Dec 2026 12:39:45 GMT",
-     "summary": "Will the leadership in Havana retaliate or dig in?",
-     "source": "Financial Times",
-     "zh": "Trump’s Cuban fireworks are a gamble"
     }
    ]
   },

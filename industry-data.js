@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/29 18:12:00",
+ "generated_at": "2026/12/29 18:34:53",
  "recent_days": 7,
  "industries": [
   {
@@ -16,22 +16,6 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | 云鹏 编辑 | 心缘 做AI陪伴App，月收入过亿，实现盈利，估值超10亿美元， 这件事，刚刚被一家 北京AI创企 实现了。 ▲Tipsy Chat 智东西12月29日报道，刚刚，据彭博社援引知情人士消息，上架仅两年， 中国AI陪伴App Tipsy Chat 估值已翻倍至 10亿美元（约合人民币66亿元） 以上，其背后主体刚刚完成约 3000万美元（约合人民币2亿元）融资。 本轮融资由 五源资本 领投，硅谷互动娱乐风投机构Makers Fund参投，具体出资额未披露。天眼查显示， 阿里巴巴、百度、经纬创投 此前已投资该公司。 根据天眼查工商信息，Tipsy Chat国内主体",
      "source": "智东西",
      "zh": "一家中国AI乙游，榨干欧美女性钱包，朱啸虎直呼“藏不住”了"
-    },
-    {
-     "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
-     "link": "https://www.qbitai.com/2026/12/520025.html",
-     "pubDate": "Tue, 29 Dec 2026 06:47:36 +0000",
-     "summary": "国产算力快速适配",
-     "source": "量子位",
-     "zh": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重"
-    },
-    {
-     "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
-     "link": "https://www.qbitai.com/2026/12/520014.html",
-     "pubDate": "Tue, 29 Dec 2026 04:56:02 +0000",
-     "summary": "OpenAI又把编程门槛打下来了！",
-     "source": "量子位",
-     "zh": "用iPhone直接开发App，OpenAI新功能把Mac省了"
     },
     {
      "title": "机器人需要每一步都「想象」未来吗？KIWI让世界模型带来的额外延迟减半",
@@ -66,28 +50,12 @@ window.INDUSTRY_DATA = {
      "zh": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon"
     },
     {
-     "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
-     "link": "https://www.qbitai.com/2026/12/519999.html",
-     "pubDate": "Tue, 29 Dec 2026 03:17:30 +0000",
-     "summary": "教机器人新本领，只需三步",
-     "source": "量子位",
-     "zh": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！"
-    },
-    {
      "title": "60亿，上海具身最大单笔融资诞生！",
      "link": "https://zhidx.com/p/624544.html",
      "pubDate": "Tue, 29 Dec 2026 10:52:47 +0800",
      "summary": "智东西（公众号： zhidxcom ） 作者 | 刘俐杉 编辑 | 许丽思 智东西12月29日报道，今天，蚂蚁灵波科技宣布完成60亿元A轮融资，本轮融资资金将主要用于具身原生基础模型研发以及商业化落地。企查查信息显示，本轮为蚂蚁灵波科技的首轮融资。 参与本轮融资的投资机构 有20余家， 包括：中国电信人工智能基金、汇川产投、西子联合、鱼跃科技、航民股份、蓝思科技、长飞基金、杭州数据集团、西湖科创投等产业资本，以及深创投、君联资本、金石投资、北京机器人基金、浦东创投、春华资本、凯辉基金、上海国方创投、中信证券投资、前海方舟、复星锐正、长江创投等财务投资者，蚂蚁集团持续参投。 蚂蚁灵波成立于202",
      "source": "智东西",
      "zh": "60亿，上海具身最大单笔融资诞生！"
-    },
-    {
-     "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
-     "link": "https://www.qbitai.com/2026/12/519988.html",
-     "pubDate": "Tue, 29 Dec 2026 02:51:21 +0000",
-     "summary": "“Agent一天，地上一年”",
-     "source": "量子位",
-     "zh": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代"
     },
     {
      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -154,14 +122,6 @@ window.INDUSTRY_DATA = {
      "zh": "手搓“豆包手机”iPhone版！40B模型本地可跑"
     },
     {
-     "title": "刚刚，中国第一家年销百万的新势力诞生了",
-     "link": "https://www.qbitai.com/2026/12/519965.html",
-     "pubDate": "Mon, 28 Dec 2026 11:49:55 +0000",
-     "summary": "在慢行业里做确定的事",
-     "source": "量子位",
-     "zh": "刚刚，中国第一家年销百万的新势力诞生了"
-    },
-    {
      "title": "直击上海海思首届开发者大会：轻智能时代，如何让AI走进百亿IoT终端？",
      "link": "https://zhidx.com/p/624355.html",
      "pubDate": "Mon, 28 Dec 2026 19:45:09 +0800",
@@ -184,14 +144,6 @@ window.INDUSTRY_DATA = {
      "summary": "这个加密模块名为「褐雀」Umber Finch，会拎着放大镜在你电脑里一顿翻箱倒柜。 这事儿刚在全网炸锅，百万围观直接冲上外网热搜。有人扒完代码一看，好家伙，这简直是「赛博查水表」！ Windows版离线都能连查153次，扒出136项信息；Mac版也没逃掉，查了70项，两个版本连加密模块的哈希值都一模一样。 它查得多细？看看显卡、内存就算了，它连你开没开杀毒软件、挂没挂VPN、开没开远程桌面和SSH、电脑叫啥名全记小本本上！ 更离谱的是，它每5秒还要数一遍你敲了几下键盘、点了几下鼠标。想去设置里关掉隐私统计？根本没用，关了照样查！ Anthropic说，这是防黑产「养账号」薅羊毛，想给你的电脑",
      "source": "新智元",
      "zh": "刚刚，Claude Desktop被曝暗藏加密模块！"
-    },
-    {
-     "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
-     "link": "https://www.qbitai.com/2026/12/519961.html",
-     "pubDate": "Mon, 28 Dec 2026 09:56:53 +0000",
-     "summary": "",
-     "source": "量子位",
-     "zh": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布"
     },
     {
      "title": "What Is a Decision Model? How It Works, Best Models and Limits",
@@ -248,6 +200,54 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "中国AI被美国榜坑惨！换张中国考卷，14万帧级铁证让它现原形"
+    },
+    {
+     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+     "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+     "pubDate": "Sun, 27 Dec 2026 22:15:00 +0000",
+     "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+     "source": "TechCrunch AI",
+     "zh": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’"
+    },
+    {
+     "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+     "link": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+     "pubDate": "Sun, 27 Dec 2026 21:30:22 +0000",
+     "summary": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks. The post From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 appeared first on MarkTechPos",
+     "source": "MarkTechPost",
+     "zh": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026"
+    },
+    {
+     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+     "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "pubDate": "Sun, 27 Dec 2026 19:32:22 +0000",
+     "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+     "source": "TechCrunch AI",
+     "zh": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
+    },
+    {
+     "title": "Asia-Pacific ends 2026 on high cyber alert",
+     "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+     "pubDate": "Sun, 27 Dec 2026 17:00:00 +0000",
+     "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+     "source": "TechCrunch AI",
+     "zh": "Asia-Pacific ends 2026 on high cyber alert"
+    },
+    {
+     "title": "Dedicated cryptanalysis safeguards for Gemini",
+     "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "pubDate": "Sun, 27 Dec 2026 14:50:31 +0000",
+     "summary": "",
+     "source": "DeepMind",
+     "zh": "Dedicated cryptanalysis safeguards for Gemini"
+    },
+    {
+     "title": "再获菲奖级成果？OpenAI攻克完整强BSD猜想",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752812&idx=1&sn=e4b4baf8d4f0c992883bf64cbeb24fdd",
+     "pubDate": "Sun, 27 Dec 2026 20:59:00 +0800",
+     "summary": "刚刚，OpenAI向GitHub一口气推送了6篇数学手稿。 总裁Greg Brockman表示：这次突破，直指「七大千禧难题」之一的完整强BSD猜想。 耐人寻味的是，在这组足以改写数论史的巨著旁，他们顺手给6天前论文的「命题18.3」附了一句勘误——人类苦磨数十年的学术丰碑，此刻竟被AI推入了以「周」为单位的极速迭代。 12月19日的4篇论文，已证出指r与沙群有限性，相当于拿到了克雷百万美元悬赏的入场券（弱版BSD），但最关键的首项系数c依然空着。 12月25日，圣诞新手稿彻底填补了空白：AI不仅把周期、正则子、沙群阶数、局部玉河数与挠点阶数严丝合缝地锁进系数c，更把结论从一维「椭圆曲线」，一",
+     "source": "新智元",
+     "zh": "再获菲奖级成果？OpenAI攻克完整强BSD猜想"
     }
    ]
   },
@@ -506,6 +506,22 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "From the Kettering Bug to FPV: A Short History of Kamikaze Drones",
+     "link": "https://roboticsandautomationnews.com/2026/12/29/from-the-kettering-bug-to-fpv-a-short-history-of-kamikaze-drones/109469/",
+     "pubDate": "Tue, 29 Dec 2026 10:17:59 +0000",
+     "summary": "In 1918 the US Army funded a small biplane made of papier-mâché, cardboard and wood, with no pilot on board. A mechanical counter tracked engine revolutions, and once it hit the set number, the wings came off and the fuselage dropped on whatever happened to be below. Charles Kettering, the engineer ",
+     "source": "Robotics & Automation",
+     "zh": "From the Kettering Bug to FPV: A Short History of Kamikaze Drones"
+    },
+    {
+     "title": "Ukraine’s Drone Makers Are Now Building Europe’s Defense",
+     "link": "https://roboticsandautomationnews.com/2026/12/29/ukraines-drone-makers-are-now-building-europes-defense/109468/",
+     "pubDate": "Tue, 29 Dec 2026 10:14:10 +0000",
+     "summary": "In spring 2022, many of Ukraine’s emerging drone manufacturers were small teams operating out of makeshift workshops with commercially available components and 3D printers. By 2026, some of these same companies were renting the biggest stands at European defense fairs and signing letters of intent w",
+     "source": "Robotics & Automation",
+     "zh": "Ukraine’s Drone Makers Are Now Building Europe’s Defense"
+    },
+    {
      "title": "Buying Used Agitated Reactors: What Plant Teams Check Before Signing",
      "link": "https://roboticsandautomationnews.com/2026/12/29/buying-used-agitated-reactors-what-plant-teams-check-before-signing/109464/",
      "pubDate": "Tue, 29 Dec 2026 09:58:14 +0000",
@@ -536,22 +552,6 @@ window.INDUSTRY_DATA = {
      "summary": "Every automation project hits the same wall at roughly the same point. Someone asks for the current process to be written down before anybody changes it, and it emerges that there is no current drawing. There is a Visio file from two integrations ago, a whiteboard photograph on somebody’s phone, and",
      "source": "Robotics & Automation",
      "zh": "Documenting a Process with AI: Flowcharts, Diagrams and Where They Still Need a Human"
-    },
-    {
-     "title": "Stainless Steel vs. Galvanized Wire Rope: How to Choose the Right Cable for Your Application",
-     "link": "https://roboticsandautomationnews.com/2026/12/29/stainless-steel-vs-galvanized-wire-rope-how-to-choose-the-right-cable-for-your-application/109445/",
-     "pubDate": "Tue, 29 Dec 2026 02:18:23 +0000",
-     "summary": "Wire rope is widely used in industrial equipment, construction, marine operations, lifting systems, and material handling applications. Selecting the right cable material is essential for ensuring strength, durability, and reliable performance. Two commonly used options are stainless steel and galva",
-     "source": "Robotics & Automation",
-     "zh": "Stainless Steel vs. Galvanized Wire Rope: How to Choose the Right Cable for Your Application"
-    },
-    {
-     "title": "From Meta’s Bombyx to NBN’s Cable Rover: The evolution of robotic fibre installation",
-     "link": "https://roboticsandautomationnews.com/2026/12/29/from-metas-bombyx-to-nbns-cable-rover-the-evolution-of-robotic-fibre-installation/109441/",
-     "pubDate": "Tue, 29 Dec 2026 01:56:46 +0000",
-     "summary": "In a waterlogged telecommunications duct in Lindfield, a suburb of Sydney, two cables were already competing for space. A third object was making its way through the mud. When it reached the next access pit, 62 metres away, its tip emerged entirely underwater. The journey took 16 minutes. The machin",
-     "source": "Robotics & Automation",
-     "zh": "From Meta’s Bombyx to NBN’s Cable Rover: The evolution of robotic fibre installation"
     },
     {
      "title": "10 most popular robotics stories of 2026",
@@ -649,6 +649,14 @@ window.INDUSTRY_DATA = {
    "accent": "#fb7185",
    "total": 5,
    "items": [
+    {
+     "title": "Dongfeng Honda adopts Voyah playbook and local supply chain under new leadership, breaking from slow JV pace",
+     "link": "https://cnevpost.com/2026/12/29/dongfeng-honda-adopts-voyah-playbook-under-new-leadership/?ref=rss",
+     "pubDate": "Tue, 29 Dec 2026 10:15:41 +0000",
+     "summary": "Dongfeng Honda reportedly plans to launch 3 new NEV models between 2027 and 2029, featuring smart driving solutions from Huawei and Momenta. Read the full article on CnEVPost .",
+     "source": "CnEVPost",
+     "zh": "Dongfeng Honda adopts Voyah playbook and local supply chain under new leadership, breaking from slow JV pace"
+    },
     {
      "title": "Waymo Is Bringing Its Driverless Taxis to Pennsylvania. Winter Weather Will Be the Real Test",
      "link": "https://insideevs.com/news/820257/waymo-pennsilvania-philadelphia-pittsburgh-next/",
@@ -786,14 +794,6 @@ window.INDUSTRY_DATA = {
      "zh": "Nio's battery asset operator Mirattery issues 2 ABS tranches totaling $204 million"
     },
     {
-     "title": "Nio rolls out latest vehicle system updates, bringing NWM 3.0 to over 800,000 users",
-     "link": "https://cnevpost.com/2026/12/28/nio-system-updates-nwm-3-0/?ref=rss",
-     "pubDate": "Mon, 28 Dec 2026 03:49:56 +0000",
-     "summary": "Compared with the previous generation, NWM 3.0 cuts vehicle control latency by 54% and reduces driver interventions in complex scenarios by 40%. Read the full article on CnEVPost .",
-     "source": "CnEVPost",
-     "zh": "Nio rolls out latest vehicle system updates, bringing NWM 3.0 to over 800,000 users"
-    },
-    {
      "title": "Tesla delivers its first Cybercab to a private customer",
      "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
      "pubDate": "Wed, 23 Dec 2026 19:27:01 +0000",
@@ -825,6 +825,14 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "German researchers propose new designs for more sustainable, repairable solar modules",
+     "link": "https://www.pv-magazine.com/2026/12/29/german-researchers-propose-new-designs-for-more-sustainable-repairable-solar-modules/",
+     "pubDate": "Tue, 29 Dec 2026 10:15:00 +0000",
+     "summary": "Researchers at TH Köln have identified ways to improve the sustainability and repairability of solar modules, including thinner glass, alternative encapsulation materials and junction boxes designed to allow component replacement. The findings also suggest that existing testing standards may need to",
+     "source": "pv magazine",
+     "zh": "German researchers propose new designs for more sustainable, repairable solar modules"
+    },
     {
      "title": "The World’s Craziest EV Is Back (Exclusive CleanTechnica Interview, Part 2)",
      "link": "https://cleantechnica.com/2026/12/29/electric-float-rose-bowl-parade-evs-lcftra/",
@@ -912,14 +920,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Bangladesh Power Development Board (BPDB) has launched a tender for the construction of the country’s largest solar power plant. The $200 million project will feature eight hours of battery storage, with bids due by Feb. 16, 2027. The post Bangladesh launches EPC tender for 442 MW solar-plus-sto",
      "source": "pv magazine",
      "zh": "Bangladesh launches EPC tender for 442 MW solar-plus-storage project"
-    },
-    {
-     "title": "How plug-in solar captured the American imagination in 2026",
-     "link": "https://www.pv-magazine.com/2026/12/29/how-plug-in-solar-captured-the-american-imagination-in-2026/",
-     "pubDate": "Tue, 29 Dec 2026 08:20:39 +0000",
-     "summary": "2026 was the year plug-in solar went mainstream in the U.S., with bills to enable the use of plug-in solar devices introduced by lawmakers in 36 states and the U.S. House of Representatives. Ten states have now enacted plug-in solar rules, with new additions all but certain in 2027. The post How plu",
-     "source": "pv magazine",
-     "zh": "How plug-in solar captured the American imagination in 2026"
     },
     {
      "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
@@ -1250,6 +1250,14 @@ window.INDUSTRY_DATA = {
      "zh": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration"
     },
     {
+     "title": "Avio’s Vega C launches all-Italian radar constellation",
+     "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+     "pubDate": "Mon, 28 Dec 2026 16:38:40 +0000",
+     "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Avio’s Vega C launches all-Italian radar constellation"
+    },
+    {
      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
      "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
      "pubDate": "Mon, 28 Dec 2026 15:25:51 +0000",
@@ -1322,6 +1330,14 @@ window.INDUSTRY_DATA = {
      "zh": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba"
     },
     {
+     "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+     "link": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+     "pubDate": "Mon, 28 Dec 2026 04:44:00 +0000",
+     "summary": "NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "SLS Short Stack primed for 39B testing ahead of Artemis III"
+    },
+    {
      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
      "link": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
      "pubDate": "Sun, 27 Dec 2026 21:16:14 +0000",
@@ -1362,6 +1378,14 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Lunar"
     },
     {
+     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
+     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
+    },
+    {
      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
      "pubDate": "Thu, 24 Dec 2026 13:35:32 +0000",
@@ -1386,6 +1410,14 @@ window.INDUSTRY_DATA = {
      "zh": "NASA orders emergency spacewalks to replace space station cooling system pump"
     },
     {
+     "title": "Humanity now has its first Fully Recoverable Rocket",
+     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
+     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Humanity now has its first Fully Recoverable Rocket"
+    },
+    {
      "title": "2026 Wrapped: Funding Boom",
      "link": "https://payloadspace.com/2026-wrapped-funding-boom/",
      "pubDate": "Wed, 23 Dec 2026 13:30:00 +0000",
@@ -1400,6 +1432,14 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
      "source": "Spaceflight Now",
      "zh": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher"
+    },
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
+     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship"
     },
     {
      "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
@@ -1424,14 +1464,6 @@ window.INDUSTRY_DATA = {
      "summary": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment […] The post Sparkwing is ready for GEO: First geostationary flight wing co",
      "source": "SpaceNews",
      "zh": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat"
-    },
-    {
-     "title": "Exclusive: Xona Loses Test Sat, Says Service Still on Track",
-     "link": "https://payloadspace.com/exclusive-xona-loses-test-satellite-retires-pulsar-0/",
-     "pubDate": "Tue, 22 Dec 2026 13:55:00 +0000",
-     "summary": "Xona recently weathered anomalies on both its first satellite, Pulsar-0, and one of the experimental satellites it launched in October. The post Exclusive: Xona Loses Test Sat, Says Service Still on Track appeared first on Payload .",
-     "source": "Payload",
-     "zh": "Exclusive: Xona Loses Test Sat, Says Service Still on Track"
     }
    ]
   },
@@ -1441,6 +1473,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+     "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+     "pubDate": "Tue, 29 Dec 2026 10:25:43 +0000",
+     "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure"
+    },
     {
      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
      "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
@@ -1594,14 +1634,6 @@ window.INDUSTRY_DATA = {
      "zh": "Blackboard Breach Triggers Global Learning Platform Outage"
     },
     {
-     "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-     "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-     "pubDate": "Mon, 28 Dec 2026 07:50:08 +0000",
-     "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .",
-     "source": "SecurityWeek",
-     "zh": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns"
-    },
-    {
      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
      "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
      "pubDate": "Thu, 24 Dec 2026 14:30:00 GMT",
@@ -1642,6 +1674,134 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "把古巴打成委内瑞拉, 还是伊朗? 起底特朗普的真实算盘",
+     "link": "https://www.huxiu.com/article/4918122.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 18:28:44 +0800",
+     "summary": "本文来自微信公众号： 文化纵横 ，编辑：魏嘉怡，作者：杨承润 李俊霖 【导读】当地时间12月28日凌晨2时左右，美军对古巴发动军事打击。特朗普称，此次“精确打击”摧毁了哈瓦那港的军事设施和海军造船厂；美军参谋长联席会议主席丹·凯恩披露，行动由南方司令部主导，至少4架F-35A参与执行，美军在古巴领空之外投放32枚小直径精确制导炸弹，目标指向攻击型无人机及无人艇，一小时内即告结束。然而，这场看似雷厉风行的空袭，规模远小于外界此前根据兵力调动所作出的预期：遭袭的只是哈瓦那港的四个仓库，古巴方面称仅一人受伤，尚无独立影像证实美方宣称的战果，两名美国官员也表示目前没有进一步打击计划。此前集中至佛罗里达",
+     "source": "虎嗅",
+     "zh": "把古巴打成委内瑞拉, 还是伊朗? 起底特朗普的真实算盘"
+    },
+    {
+     "title": "闪极口红充电宝新品 12 月 31 日发布：符合 2027 年新国标，一机一码安全可查",
+     "link": "https://www.ithome.com/1/049/338.htm",
+     "pubDate": "Tue, 29 Dec 2026 10:28:11 GMT",
+     "summary": "IT之家 12 月 29 日消息，闪极官方今日发布新品预告，宣布将于 12 月 31 日揭晓一款全新“口红充电宝”，并称此次新品“不止于颜值”。 闪极官方宣布，这款新品符合 2027 年新国标（指 GB 47327-2026 执行标准，2027 年 4 月 1 日强制实施），新增一块屏幕，可让用户一眼掌握设备状态，同时支持一机一码、安全可查。 IT之家注：口红充电宝通常指外形尺寸接近口红、便于随身携带的便携式移动电源。",
+     "source": "IT之家",
+     "zh": "闪极口红充电宝新品 12 月 31 日发布：符合 2027 年新国标，一机一码安全可查"
+    },
+    {
+     "title": "传Nike将与泡泡玛特合作",
+     "link": "https://www.huxiu.com/article/4918117.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 18:26:15 +0800",
+     "summary": "本文来自微信公众号： LADYMAX ，作者：Drizzie Nike在中国面对的是对产品更精明的年轻消费者 Nike正在寻找吸引中国年轻女性消费者的办法。 据多个球鞋情报账号披露，Nike可能与泡泡玛特合作，为2027年巴西FIFA女足世界杯推出联名服饰和鞋履系列，引发市场的广泛关注。 据悉，合作共涉及六个品牌，包括Cactus Plant Flea Market、COMME des GARÇONS PLAY、Martine Rose、Ottolinger、PIET和泡泡玛特，分别对应美国队、法国队，英国、德国、巴西和中国队。 泡泡玛特在这份名单里最特别，其他合作方均为时装设计师品牌，泡泡玛",
+     "source": "虎嗅",
+     "zh": "传Nike将与泡泡玛特合作"
+    },
+    {
+     "title": "海航股价跌破1元，国内民航大合并要来了？",
+     "link": "https://www.huxiu.com/article/4918116.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 18:23:16 +0800",
+     "summary": "本文来自微信公众号： 环球旅讯 ，作者：胡彪 01 2026年即将收官，海航控股却迎来了一场“1元保卫战”。 12月29日，海航控股A股股价盘中一度跌至0.96元，收盘报0.97元，跌幅达到9.35%。 不过，海航控股距离真正触发面值退市，还有一定距离。 根据上交所的规则，对于海航控股这样同时发行A股和B股的上市公司，只有当A股和B股连续20个交易日的每日收盘价均低于人民币1元时，才会触发相应的交易类强制退市条件。 截至12月29日收盘，海控B股报约0.16美元，按照当天人民币汇率中间价折算，仍高于人民币1元。 对于海航控股而言，一旦触发强制退市，将会直接失去一条至关重要的融资通道。 据公开资",
+     "source": "虎嗅",
+     "zh": "海航股价跌破1元，国内民航大合并要来了？"
+    },
+    {
+     "title": "车门把手、组合驾驶辅助系统安全要求即将落地：新申报车型 2027 年 1 月 1 日起执行",
+     "link": "https://www.ithome.com/1/049/337.htm",
+     "pubDate": "Tue, 29 Dec 2026 10:21:16 GMT",
+     "summary": "IT之家 12 月 29 日消息，工业和信息化部装备工业发展中心 12 月 28 日向各车辆生产企业及检验机构发布《关于做好〈公告〉标准实施及整改工作的通知》，明确多项汽车、摩托车国家标准自 2027 年 1 月 1 日起分批执行。 《通知》要求，新申请型式批准的车型须按标准实施节点执行。其中： GB 15740-2024《汽车防盗装置》规定，M 类和 N 类汽车的防盗装置及 M1 类汽车的动力止动装置自 2027 年 1 月 1 日起执行；最大设计总质量不大于 2000kg 的 N1 类汽车动力止动装置延至 2028 年 1 月 1 日。 GB 11562-2025《轻型汽车驾驶员前方视野要",
+     "source": "IT之家",
+     "zh": "车门把手、组合驾驶辅助系统安全要求即将落地：新申报车型 2027 年 1 月 1 日起执行"
+    },
+    {
+     "title": "AOC“AG277QZDP”26.5 英寸显示器发售：2K 280Hz WOLED，3188 元",
+     "link": "https://www.ithome.com/1/049/336.htm",
+     "pubDate": "Tue, 29 Dec 2026 10:17:36 GMT",
+     "summary": "IT之家 12 月 29 日消息，AOC 旗下“AG277QZDP”26.5 英寸显示器现已在京东发售，该机主打 2K 280Hz， 定价为 3188 元 ，部分地区国补后低至 2869.2 元。 京东 AOC“AG277QZDP”显示器上 3188 元 直达链接 该机基于 LG Display 的 26.5\" QHD 280Hz 规格 Primary RGB Tandem 2.0 WOLED 显示面板。获得 VESA DisplayHDR True Black 500 认证，SDR 亮度 335nits、HDR 峰值亮度 1500nits；色域 99.5% DCI-P3，sRGB 下色偏（平",
+     "source": "IT之家",
+     "zh": "AOC“AG277QZDP”26.5 英寸显示器发售：2K 280Hz WOLED，3188 元"
+    },
+    {
+     "title": "降租、无转让费后仍无人接手，烟酒店加速洗牌",
+     "link": "https://www.huxiu.com/article/4918115.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 18:17:11 +0800",
+     "summary": "本文来自微信公众号： 烈酒商业 ，作者：WBO 近日，烈酒商业注意到，部分烟酒店开始发布转让、转租等信息，一些门店甚至打出“无转让费”的信息，却依然难以找到接手者。有酒商表示，店铺转让信息挂出数月，几乎无人问津。 从烟酒利润收窄、线上渠道分流，到团购需求下降、经营成本难以消化，部分传统烟酒店正面临多重压力。一些经营者选择退出，也有不少门店开始缩小规模、调整经营模式，寻找新的生存空间。 01 烟酒店转让增多，免转让费也难寻接手者 烟酒店经营压力正在逐渐显现，转让、转租成为部分经营者不得不考虑的选择。 河南郑州一家烟酒店老板郑毅表示，今年以来，当地传统烟酒店闭店、转让的情况确实存在，据其估计，其所",
+     "source": "虎嗅",
+     "zh": "降租、无转让费后仍无人接手，烟酒店加速洗牌"
+    },
+    {
+     "title": "销量增长近四成的北汽新能源没等到外部投资人",
+     "link": "https://www.huxiu.com/article/4918114.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 18:17:11 +0800",
+     "summary": "本文来自微信公众号： 界面新闻 ，制图：界面新闻武凯，作者：武凯 公开寻求外部投资近一个月，北汽新能源始终没能等到意向投资人。这家汽车公司所需的经营资金仍全部由北汽体系内提供。 今年四季度，北汽蓝谷控股子公司北汽新能源启动新一轮增资扩股。按照原定方案，除北汽蓝谷及其控股股东北汽集团共同出资外，北汽新能源还计划通过公开挂牌引入不超过5亿元的外部投资。 日前，北汽蓝谷公告称，北汽新能源此次增资扩股项目于11月25日至12月23日在北京产权交易所公开挂牌，披露期满未征集到意向投资人，本次挂牌终止。 北汽蓝谷和北汽集团将按原定方案分别出资10亿元和6.37亿元。根据增资协议，这笔资金将用于北汽新能源偿",
+     "source": "虎嗅",
+     "zh": "销量增长近四成的北汽新能源没等到外部投资人"
+    },
+    {
+     "title": "卫健委年度会议之后，医改不能只靠医保局",
+     "link": "https://www.huxiu.com/article/4918109.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 18:15:45 +0800",
+     "summary": "本文来自微信公众号： 西直门洞健 ，作者：医研堂堂主 12月29日，为期两天的2027年全国卫生与健康工作会议在北京闭幕。 在部署明年卫生健康工作的11项任务中，有一句话，笔者来回读了几遍。 “统筹推进医疗卫生事业单位改革和公立医院改革重点任务。” 过去几年，一家公立医院的院长，恐怕从来没有像今天这样熟悉医保局的文件。 一枚支架多少钱，一台手术能结算多少钱，一个病人住院多长时间，都可能影响医院一年的收支。 但有几件事，医保局解决不了。 譬如，一家公立医院究竟应该养多少人。 01 今年1月5日至6日，国家卫健委在北京召开全国卫生健康工作会议，部署2026年的工作。 当时，关于医改，会议提出了几项",
+     "source": "虎嗅",
+     "zh": "卫健委年度会议之后，医改不能只靠医保局"
+    },
+    {
+     "title": "全球首次：中国电信联合中兴完成面向 6G 的 50Gb/s 前传光模块试验，零丢包",
+     "link": "https://www.ithome.com/1/049/328.htm",
+     "pubDate": "Tue, 29 Dec 2026 10:12:01 GMT",
+     "summary": "IT之家 12 月 29 日消息，中国电信研究院今日发文，宣布其与中兴通讯依托中国电信北京 6G 应用创新实验室，采用单通道 50Gb/s 光模块完成了全球首次面向 6G 前传的 40 公里实时传输试验，验证了 6G 前传在大带宽与长距离双重条件下的承载能力。 作为 5G-A 之后的下一代移动通信系统，6G 将在容量、覆盖与演进灵活性之间取得更好平衡，成为支撑未来数字经济发展的重要基础设施。 据中国电信研究院介绍，6G 前传设备预计至少支持 32 流空分复用，前传带宽需求随之大幅增长。在中低流量密度区域，单通道 50Gb/s 光模块可复用现有前传产业链，是一条成本较低的技术路线，但其能否胜任 ",
+     "source": "IT之家",
+     "zh": "全球首次：中国电信联合中兴完成面向 6G 的 50Gb/s 前传光模块试验，零丢包"
+    },
+    {
+     "title": "机器人“教官”：时薪10元，宝妈是主力",
+     "link": "https://www.tmtpost.com/8256603.html",
+     "pubDate": "Tue, 29 Dec 2026 18:11:31 +0800",
+     "summary": "数据采集，正顺着数据采集众包平台，下沉到县城宝妈、失意小老板、待岗中年人的手里。",
+     "source": "钛媒体",
+     "zh": "机器人“教官”：时薪10元，宝妈是主力"
+    },
+    {
+     "title": "反共识的古茗忘记了常识",
+     "link": "https://www.tmtpost.com/8256558.html",
+     "pubDate": "Tue, 29 Dec 2026 18:11:25 +0800",
+     "summary": "快公司有泡沫，慢公司有借口。",
+     "source": "钛媒体",
+     "zh": "反共识的古茗忘记了常识"
+    },
+    {
+     "title": "刘强东内部启动“涅槃计划”：在 AI、机器人浪潮下力保京东一线员工岗位",
+     "link": "https://www.ithome.com/1/049/324.htm",
+     "pubDate": "Tue, 29 Dec 2026 10:11:25 GMT",
+     "summary": "IT之家 12 月 29 日消息，京东集团今日宣布在江苏宿迁布局智能体、机器人、无人车、无人机四大全球运控中心，与当地已有的全球客服中心、全球培训中心共同组成六大全球运营中心。 京东集团 SEC 副主席、京东集团 CEO 许冉现场表示，京东创始人刘强东今年在京东内部启动了“涅槃计划”， 根本目的是在 AI、机器人的浪潮中，尽最大努力保住员工，尤其是一线员工的就业岗位 。 “京东不希望任何一名员工在新时代中掉队， 为此京东已在全国签约超过 120 所学校，计划分批对员工开展新技能培训 ，计划在全国建立 80 个机器人产业基地、10 个培训认证中心，帮助一线员工学习机器人维修等新的技能。”许冉进一",
+     "source": "IT之家",
+     "zh": "刘强东内部启动“涅槃计划”：在 AI、机器人浪潮下力保京东一线员工岗位"
+    },
+    {
+     "title": "连亏三年大富科技拟控股塞一澳，小而美标的难解上市公司巨亏困境 ｜并购一线",
+     "link": "https://www.tmtpost.com/8256478.html",
+     "pubDate": "Tue, 29 Dec 2026 18:05:38 +0800",
+     "summary": "高溢价收购难解巨亏",
+     "source": "钛媒体",
+     "zh": "连亏三年大富科技拟控股塞一澳，小而美标的难解上市公司巨亏困境 ｜并购一线"
+    },
+    {
+     "title": "韩国首个 AI 除雪机器人项目开启试点：首批两台落地首尔江西区，支持行人识别与语音交互",
+     "link": "https://www.ithome.com/1/049/297.htm",
+     "pubDate": "Tue, 29 Dec 2026 10:03:03 GMT",
+     "summary": "IT之家 12 月 29 日消息，据韩媒 ETNews 报道，韩国宣布在首尔江西区启动全国首个基于 AI 的除雪机器人试点项目，在麻谷站附近的人行道部署了两台除雪机器人，以保障行人出行安全。 据报道，此次投入使用的除雪机器人高度约 1.2 米、长度约 1.4 米，重量约 150 千克， 其能够推动积雪、喷洒融雪剂，还具备行人识别、自动停车和语音识别等功能 ，可在执行除雪任务的同时兼顾周围行人的安全。 江西区政府表示，相关负责人及工作人员从今年 4 月开始调研除雪机器人市场，寻找具备发展潜力的企业，最终与初创公司 Physics AI 签署业务合作协议。此后，双方于 9 月至 12 月期间开展多",
+     "source": "IT之家",
+     "zh": "韩国首个 AI 除雪机器人项目开启试点：首批两台落地首尔江西区，支持行人识别与语音交互"
+    },
+    {
+     "title": "字节跳动再发声：员工不得收费提供面试辅导",
+     "link": "https://www.tmtpost.com/8256726.html",
+     "pubDate": "Tue, 29 Dec 2026 18:01:30 +0800",
+     "summary": "字节跳动再发声：员工不得收费提供面试辅导",
+     "source": "钛媒体",
+     "zh": "字节跳动再发声：员工不得收费提供面试辅导"
+    },
+    {
      "title": "The Worst Hacks of 2026",
      "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
      "pubDate": "Tue, 29 Dec 2026 10:00:00 +0000",
@@ -1650,108 +1810,12 @@ window.INDUSTRY_DATA = {
      "zh": "The Worst Hacks of 2026"
     },
     {
-     "title": "30元一杯的咖啡，又被资本盯上了",
-     "link": "https://www.huxiu.com/article/4918104.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 17:58:56 +0800",
-     "summary": "本文来自微信公众号： 界面新闻 ，作者：卢奕贝 从星巴克中国、蓝瓶咖啡到M Stand，今年资本接连出手买入中高端咖啡品牌。 12月29日，据36氪报道，方源资本拟收购精品咖啡品牌M Stand的60%股权，后者估值约25亿元，今年营收约20亿元，净利润接近2亿元。这笔交易还吸引了中信资本、IDG等多家私募股权投资机构参与竞购。 M Stand和方源资本对界面新闻表示不予置评。 2017年，M Stand在上海建国西路开出第一家咖啡店。凭借“一店一设计”的门店风格、用燕麦曲奇做成杯子的拿铁等创意产品，它逐渐在年轻消费者中建立起知名度，并成为上一轮新消费投资热潮中的明星咖啡品牌。2021年，只有",
-     "source": "虎嗅",
-     "zh": "30元一杯的咖啡，又被资本盯上了"
-    },
-    {
-     "title": "一边加征关税，一边扩大进口：美国AI战略的贸易困局",
-     "link": "https://www.huxiu.com/article/4918102.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 17:56:40 +0800",
-     "summary": "本文来自微信公众号： 数字经济发展评论 ，作者：数字经济发展评论 导语 特朗普政府试图通过加征关税缩减贸易逆差、推动制造业回流，却面临一个难以回避的矛盾：美国要加快人工智能发展，就必须依赖全球供应链，为数据中心建设进口大量设备与原材料。随着AI相关进口持续增长，关税豁免反而成为美国贸易逆差扩大的重要因素，贸易保护与技术发展之间的政策冲突日益凸显。 洛伊研究所刊文分析特朗普政府最新关税方案及其影响，指出新一轮关税不仅加重部分贸易伙伴的负担，也面临法律授权和政策调整方面的阻力。文章强调，美国发展AI所依赖的贸易伙伴，恰恰也是其关税政策试图限制的对象。推动AI发展，本质上也是押注全球化贸易，这使特朗",
-     "source": "虎嗅",
-     "zh": "一边加征关税，一边扩大进口：美国AI战略的贸易困局"
-    },
-    {
-     "title": "大厂在用AI重塑工作，你的实习又该怎么找？",
-     "link": "https://www.huxiu.com/article/4918101.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 17:54:32 +0800",
-     "summary": "本文来自微信公众号： BeBeyond ，作者：关注你职业发展的 如果你正在准备27年的实习，有一个很值得关注的变化：AI正在改变大厂内部的工作方式，也在重新定义一些岗位的工作内容。 这意味着，那些被学长姐印证过的、能提升竞争力的准备方式，可能也需要重新审视。 过去，实习经历对求职的加成，很大程度上来自你做过什么、接触过什么业务，以及在哪家公司积累了经验。这些经历让企业相信，你已经了解一定的工作流程，能够承担相应的任务。 但当AI开始承担越来越多的基础任务，企业可能就不再只关注你过去做过什么，也会更加关注你能否理解业务、判断结果，并借助AI解决问题。 实习的数量和垂度并非不重要，但它们可能不再",
-     "source": "虎嗅",
-     "zh": "大厂在用AI重塑工作，你的实习又该怎么找？"
-    },
-    {
-     "title": "消息称 Googlebook 平台神秘迷你主机 Lime 产品涉及两条独立开发路线，谷歌与华勤同步推进",
-     "link": "https://www.ithome.com/1/049/285.htm",
-     "pubDate": "Tue, 29 Dec 2026 09:51:41 GMT",
-     "summary": "IT之家 12 月 29 日消息，外媒 Chrome Unboxed 近日 发现 Chromium Gerrit 开发代码库中出现了一款代号为 Lime 的新设备 ，其相关固件改动显示这可能是一款搭载英特尔 Core Ultra Series 3（Panther Lake）处理器的迷你 PC，暗示谷歌正在准备将 Googlebook 平台从笔记本领域拓展至桌面级设备。 从代码库信息来看，Lime 被明确标记为 Fatcat 参考平台的“桌面版本”，而 Fatcat 平台目前已经被宏碁、华硕和联想等厂商用于开发多款商用 Googlebook 笔记本电脑。值得注意的是，Lime 似乎既没有内置电池",
-     "source": "IT之家",
-     "zh": "消息称 Googlebook 平台神秘迷你主机 Lime 产品涉及两条独立开发路线，谷歌与华勤同步推进"
-    },
-    {
-     "title": "反共识的古茗忘记了常识",
-     "link": "https://www.huxiu.com/article/4918090.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 17:50:38 +0800",
-     "summary": "本文来自微信公众号： 市象 ，作者：李昱佳 “慢公司”是一个商业上的反共识。 它意味着不追逐短期风口，不为了规模牺牲效率，也不轻易改变已经验证过的经营方法。 古茗曾经就是这样一家“慢公司”。去年初，古茗创始人王云安在接受晚点采访时，分享了一串自己验证多年的数字： 70、200、1000、3000、8000、15000。 这是连锁行业前辈李培芬告诉他的门店规模密码。按照王云安的理解，每当门店数量跨过其中一个节点，公司组织形态和管理方法都要发生一次大的变化。 古茗过去的扩张原则是坚持让加盟商驻店，等加盟商赚到钱，再通过“老带新”继续扩张；为了降低鲜果损耗和配送成本，又坚持在同一区域密集开店。 即便",
-     "source": "虎嗅",
-     "zh": "反共识的古茗忘记了常识"
-    },
-    {
-     "title": "破产基金的份额，被挂上淘宝",
-     "link": "https://www.huxiu.com/article/4918099.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 17:47:19 +0800",
-     "summary": "本文来自微信公众号： 投中网 ，作者：韦香惠 创投造富下的另一角景象。 接连三次流拍后，重庆观天下壹号旅游股权投资基金90%的出资份额，近日再度挂上阿里资产。 从2.7亿元到2.16亿元再到1.728亿元，每流拍一次，起拍价就打八折。前三场拍卖加起来，围观1202次，报名的一个也没有。最新一次的起拍价已经降到了1.3824亿元，比最初低了近一半。 投资机构破产倒也算不上什么稀罕事。据不完全统计，仅12月，阿里资产、京东拍卖上就有至少8家股权基金的份额进入拍卖排期，起拍价从1元到上亿元不等。有些是当年需要托关系才能拿到的基金份额，到现在即便打了折，想找个买家也没那么容易。 一级市场向来多的是造富",
-     "source": "虎嗅",
-     "zh": "破产基金的份额，被挂上淘宝"
-    },
-    {
-     "title": "Anthropic 承认 Claude Desktop 反欺诈检测测试：仅涉及不到 10% 个人账号，正在删除已收集数据",
-     "link": "https://www.ithome.com/1/049/283.htm",
-     "pubDate": "Tue, 29 Dec 2026 09:45:00 GMT",
-     "summary": "IT之家 12 月 29 日消息，Anthropic 今日在官网发文，宣布已关闭此前在 Claude Desktop 开展的反欺诈检测测试，并开始删除测试期间收集的数据。 Anthropic 称此次测试于 2026 年 12 月 15 日至 27 日运行，仅覆盖使用 Claude Desktop 的不到 10% 的 Free、Pro、Max 和 Ultra 个人账号，Team、Enterprise 企业账号均未受影响，且未曾读取用户的聊天或文档内容。 Anthropic 表示，此次测试旨在识别批量创建虚假账号、转售账号等滥用行为，以加强账号安全。不过，公司承认，测试中加入应用程序的代码访问范围",
-     "source": "IT之家",
-     "zh": "Anthropic 承认 Claude Desktop 反欺诈检测测试：仅涉及不到 10% 个人账号，正在删除已收集数据"
-    },
-    {
-     "title": "Ai用的电子布，一年暴涨286%",
-     "link": "https://www.huxiu.com/article/4918096.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 17:43:48 +0800",
-     "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 12月29日，卓创资讯给出一块电路板用玻璃布的价格：7628厚布12月中下旬站在16元/米，年初4.15元/米，一年涨了286%。前一天，建滔积层板把这笔成本往下传，FR-4覆铜板全系上调10%，薄布做的半固化片上调20%。布在覆铜板成本里只占两成，上半年板厂的成本涨27%、售价涨33%，毛利率从18.4%走到30.7%。同一轮涨价里，先收到钱的不是布，是手里既有布又有板的人。 16元一米，和一张涨价通知 12月29日，证券日报引卓创资讯数据：主流7628电子布从2026年初每米4.15元，走到12月中下旬站稳每米16元附近，年内累",
-     "source": "虎嗅",
-     "zh": "Ai用的电子布，一年暴涨286%"
-    },
-    {
-     "title": "加拿大主要电信运营商罗杰斯出现客户数据泄露，不涉及财务信息",
-     "link": "https://www.ithome.com/1/049/282.htm",
-     "pubDate": "Tue, 29 Dec 2026 09:40:38 GMT",
-     "summary": "IT之家 12 月 29 日消息，据外媒 Bleeping Computer 报道，加拿大三大电信运营商之一的 Rogers（罗杰斯）确认出现一起网络安全事件， 部分客户数据遭遇泄露 ，但不涉及财务信息。罗杰斯尚未透露本事件的具体影响范围。 罗杰斯表示，该企业于当地时间 12 月 20 日发现未经授权的第三方访问了企业的一套内部系统，该平台由部分为安大略、新不伦瑞克、纽芬兰的互联网及电视客户提供服务的员工使用。 攻击者获取的信息 可能包括用户的姓名、线下地址、电子邮箱地址、电话号码、罗杰斯账号 ，但不包括财务信息、出生日期、密码。 罗杰斯立即启动了安全保护，对这一事件展开调查，通知相关执法部门",
-     "source": "IT之家",
-     "zh": "加拿大主要电信运营商罗杰斯出现客户数据泄露，不涉及财务信息"
-    },
-    {
      "title": "Windows 3.1&apos;s source code seems to have leaked on the Internet Archive; developers say it is Microsoft&apos;s March 1992 release and have compiled a build for MS-DOS (Yuval Goel/Notebookcheck)",
      "link": "https://www.techmeme.com/261229/p2#a261229p2",
      "pubDate": "Tue, 29 Dec 2026 04:40:01 -0500",
      "summary": "Yuval Goel / Notebookcheck : Windows 3.1's source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS &nbsp; &mdash;&nbsp; More than 34 years after its launch, Microsoft's original Windows 3.1 source code has sur",
      "source": "Techmeme",
      "zh": "Windows 3.1&apos;s source code seems to have leaked on the Internet Archive; developers say it is Microsoft&apos;s March 1992 release and have compiled a build for MS-DOS (Yuval Goel/Notebookcheck)"
-    },
-    {
-     "title": "韩国呼叫中心服务商网络攻击影响扩大：10 家客户约 2.4 万条电话号码泄露",
-     "link": "https://www.ithome.com/1/049/280.htm",
-     "pubDate": "Tue, 29 Dec 2026 09:39:38 GMT",
-     "summary": "IT之家 12 月 29 日消息，据韩联社于韩国标准时间 12 月 29 日报道，客服（呼叫中心）解决方案运营商 Matrix Cloud 服务器遭黑客入侵的余波，正从韩国食品行业向美妆与更广泛的零售流通领域蔓延。 Matrix Cloud 在官网发布的致歉声明中披露，12 月 25 日黑客利用 Web 程序漏洞（SQL 注入）发起外部入侵， 导致旗下使用语音回拨服务的 10 家客户企业约 2.4 万条电话号码泄露 。据悉，泄露内容为语音回拨录音文件列表中所记录的电话号码及通话日期。 Matrix Cloud 是一家云端解决方案企业，主营将电话、录音、短信及 Kakao 咨询聊天等渠道与客户关",
-     "source": "IT之家",
-     "zh": "韩国呼叫中心服务商网络攻击影响扩大：10 家客户约 2.4 万条电话号码泄露"
-    },
-    {
-     "title": "二维码扫码充电成历史：跨欧洲交通运输网络公路沿线 50kW 以上老旧快充桩将强制支持刷银行卡",
-     "link": "https://www.ithome.com/1/049/278.htm",
-     "pubDate": "Tue, 29 Dec 2026 09:39:23 GMT",
-     "summary": "IT之家 12 月 29 日消息，据外媒 motor.es 报道，根据欧盟生效的《替代燃料基础设施条例》，自 2027 年 1 月 1 日起，欧盟跨欧洲交通运输网络沿线部分早期建设的公共电动汽车充电桩将必须支持银行卡支付。 IT之家获悉，《替代燃料基础设施条例》第 5 条对公共充电设施的支付方式作出了明确要求。自 2024 年 4 月 13 日起，欧盟境内新建的功率达到或超过 50 kW 的公共充电点，就已经必须提供银行卡支付功能。 而即将于 2027 年 1 月生效的新要求， 主要针对此前已经投入运营的老旧设备，适用范围包括位于跨欧洲交通运输网络公路沿线、功率达到或超过 50 kW 的公共充",
-     "source": "IT之家",
-     "zh": "二维码扫码充电成历史：跨欧洲交通运输网络公路沿线 50kW 以上老旧快充桩将强制支持刷银行卡"
-    },
-    {
-     "title": "锤子 / 坚果手机 SmartisanOS 欢喜云“云相册”官宣明年 3 月 29 日停止服务",
-     "link": "https://www.ithome.com/1/049/276.htm",
-     "pubDate": "Tue, 29 Dec 2026 09:33:36 GMT",
-     "summary": "IT之家 12 月 29 日消息，公众号“SmartisanOS”今日发布通知，宣布因业务调整，欢喜云服务中的“云相册”将于 2027 年 3 月 29 日停止服务。 IT之家附通知原文如下： 尊敬的锤子 / 坚果手机 / Smartisan 用户： 因业务调整， 欢喜云服务中的“云相册”将于 2027 年 3 月 29 日停止服务 ，届时云端照片无法继续上传、同步、查看和下载。手机本地的相册、通话、短信、拍照不受影响，已安装的应用仍可正常使用。 云相册是同步功能：多数用户云相册的照片在本机中存在 。但如果曾恢复出厂设置或刷机后未长时间联网完成回同步、已更换手机、手机丢失或损坏无法开机，或因存",
-     "source": "IT之家",
-     "zh": "锤子 / 坚果手机 SmartisanOS 欢喜云“云相册”官宣明年 3 月 29 日停止服务"
     },
     {
      "title": "流量机遇之外，出海企业如何获得经营复利？｜出海参考",
@@ -1794,14 +1858,6 @@ window.INDUSTRY_DATA = {
      "zh": "GPSR 标签合规，3 人团队怎么排期才不耽误上架？"
     },
     {
-     "title": "“国补最后三天”，是谁在催你下单？",
-     "link": "https://www.tmtpost.com/8256552.html",
-     "pubDate": "Tue, 29 Dec 2026 16:56:12 +0800",
-     "summary": "为什么一件商品要标出四个价格？",
-     "source": "钛媒体",
-     "zh": "“国补最后三天”，是谁在催你下单？"
-    },
-    {
      "title": "时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长",
      "link": "https://www.solidot.org/story?sid=86284",
      "pubDate": "Tue, 29 Dec 2026 16:51:39 +0800",
@@ -1818,26 +1874,10 @@ window.INDUSTRY_DATA = {
      "zh": "Tempo Shop巴西直播带货，备货和退货怎么算才不亏？"
     },
     {
-     "title": "AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
-     "link": "https://www.tmtpost.com/8256406.html",
-     "pubDate": "Tue, 29 Dec 2026 16:46:49 +0800",
-     "summary": "语言模型是不是在吃掉一切？",
-     "source": "钛媒体",
-     "zh": "AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型"
-    },
-    {
-     "title": "追觅复产再添信号：配件排产落地，供应商继续供货｜首发",
-     "link": "https://www.tmtpost.com/8256519.html",
-     "pubDate": "Tue, 29 Dec 2026 16:45:36 +0800",
-     "summary": "追觅的复工复产，又有了新的一线信号。",
-     "source": "钛媒体",
-     "zh": "追觅复产再添信号：配件排产落地，供应商继续供货｜首发"
-    },
-    {
      "title": "LinkedIn is increasingly being used as a dating site",
      "link": "https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site",
      "pubDate": "Tue, 29 Dec 2026 08:28:10 +0000",
-     "summary": "Article URL: https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site Comments URL: https://news.ycombinator.com/item?id=51100778 Points: 19 # Comments: 7",
+     "summary": "Article URL: https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site Comments URL: https://news.ycombinator.com/item?id=51100778 Points: 24 # Comments: 17",
      "source": "Hacker News",
      "zh": "LinkedIn is increasingly being used as a dating site"
     },
@@ -1861,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "Building a joyful and extensive font-testing machine",
      "link": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
      "pubDate": "Tue, 29 Dec 2026 07:39:35 +0000",
-     "summary": "Article URL: https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/ Comments URL: https://news.ycombinator.com/item?id=51100388 Points: 12 # Comments: 0",
+     "summary": "Article URL: https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/ Comments URL: https://news.ycombinator.com/item?id=51100388 Points: 12 # Comments: 1",
      "source": "Hacker News",
      "zh": "Building a joyful and extensive font-testing machine"
     },
@@ -1872,14 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "12人团队做肯尼亚和尼日利亚两地的小家电，月出货约40个柜，走海运到拉各斯港后清关平均要7天，加上末端派送，从下单到签收整体35天左右。用Paystack和Flutterwave收款，客户确认收货后才放款，实际回款周期被拉到45天，现金流压力很大。试过改走拉各斯海外仓前置备货，但滞销SKU占了两成库存；也试过空运补货，单件物流成本涨了3倍多。现在卡在时效和回款怎么平衡上，想直接问结论：这种量级下是该压海外仓比例，还是换清关代理和末端派送商？",
      "source": "白鲸出海",
      "zh": "尼日利亚拉各斯清关平均7天，回款周期拉到45天该怎么压？"
-    },
-    {
-     "title": "MIT 工程师将塑料垃圾变成食品原料",
-     "link": "https://www.solidot.org/story?sid=86283",
-     "pubDate": "Tue, 29 Dec 2026 15:29:34 +0800",
-     "summary": "MIT 研究团队通过基因工程改造细菌，将塑料废弃物分解产生的有机化合物转化为维生素和蛋白质等营养物质，并将其制成食品原料，用于制作蛋白棒。这项发表于最新一期《自然·化学工程》杂志的研究，为塑料废弃物资源化利用提供了新思路。中聚乙烯等塑料富含碳元素，却因分子结构稳定，难以直接被生物利用。团队开发了一种两阶段工艺，首先在强酸环境下将塑料分解为不同长度的二羧酸链，再利用微生物将其转化为营养物质。他们选用的是一种名为贝利阿西尼托杆菌的细菌。这种细菌具有较强的代谢能力，常被用于生物分子合成。通过基因工程改造，研究团队使其能够利用更多类型的二羧酸，包括含 5 个和 7个 碳原子的碳链。这些有机化合物进入细",
-     "source": "Solidot",
-     "zh": "MIT 工程师将塑料垃圾变成食品原料"
     }
    ]
   },
@@ -1889,6 +1921,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Android’s storage notifications can now double as a checkout for Google One upgrades",
+     "link": "https://www.androidauthority.com/google-one-storage-upgrade-android-notifications-3750575/",
+     "pubDate": "Tue, 29 Dec 2026 10:24:32 +0000",
+     "summary": "Paying for more Google storage just got easier.",
+     "source": "Android Authority",
+     "zh": "Android’s storage notifications can now double as a checkout for Google One upgrades"
+    },
+    {
+     "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
+     "link": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
+     "pubDate": "Tue, 29 Dec 2026 10:06:37 +0000",
+     "summary": "Google is responding to the government's warnings around AI and cybersecurity.",
+     "source": "Engadget",
+     "zh": "Google finally pledges to stop Gemini breaking widely used cryptography"
+    },
     {
      "title": "I tested a 10MB Chrome alternative that blocks ads and uses less RAM",
      "link": "https://www.androidauthority.com/via-browser-lightweight-chrome-alternative-android-3749932/",
@@ -1952,14 +2000,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Galaxy S27 Ultra might use aggressive overprocessing on 3x crops in lieu of a dedicated 3x camera.",
      "source": "Android Authority",
      "zh": "Galaxy S27 Ultra may not have a 3x camera, and a new leak says 3x shots are a hot mess"
-    },
-    {
-     "title": "Samsung’s ‘Origin’ Android laptops could feature a dedicated Bixby button",
-     "link": "https://www.androidauthority.com/samsung-android-laptops-bixby-key-3750503/",
-     "pubDate": "Tue, 29 Dec 2026 06:49:29 +0000",
-     "summary": "Remember the Galaxy S8's Bixby button?",
-     "source": "Android Authority",
-     "zh": "Samsung’s ‘Origin’ Android laptops could feature a dedicated Bixby button"
     },
     {
      "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
@@ -2074,14 +2114,6 @@ window.INDUSTRY_DATA = {
      "zh": "Department of Defense removes potential Apple memory supplier from military blocklist"
     },
     {
-     "title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
-     "link": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/",
-     "pubDate": "Mon, 28 Dec 2026 21:00:00 +0000",
-     "summary": "Your old Fitbit still tracks steps, sleep, and heart rate in the Google Health app. Here's what works, what doesn't and how to reconnect third-party apps.",
-     "source": "Engadget",
-     "zh": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch"
-    },
-    {
      "title": "My MX Master 4 is even better now with this TextSniper shortcut",
      "link": "https://9to5mac.com/2026/12/28/my-mx-master-4-is-even-better-now-with-this-textsniper-shortcut/",
      "pubDate": "Mon, 28 Dec 2026 20:50:38 +0000",
@@ -2138,6 +2170,94 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "XPENG’s chip arm XENITH partners with SENIOR AUTO, JOYNEXT on L4 heavy-duty AI",
+     "link": "https://seekingalpha.com/news/4687132-xpengs-chip-arm-xenith-partners-with-senior-auto-joynext-on-l4-heavy-duty-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 05:27:04 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "XPENG’s chip arm XENITH partners with SENIOR AUTO, JOYNEXT on L4 heavy-duty AI"
+    },
+    {
+     "title": "浦江中国称股权集中问题已解决，跨界布局AI Token生意",
+     "link": "https://wallstreetcn.com/articles/3789134",
+     "pubDate": "Tue, 29 Dec 2026 18:25:24 +0800",
+     "summary": "在微盟集团创始人孙涛勇入主后，港股物业公司浦江中国（01417.HK）的股权结构和业务布局正发生变化。 12月29日，浦江中国发布自愿公告称，根据对截至11月30日股权结构的分析，董事会认为，此前香港证监会指出的股权高度集中问题已得到解决。 今年9月1日，香港证监会发布公告指出，截至8月14日，浦江中国两名主要股东合计持股74.12%，连同另外20名股东及部分未存入中央结算系统的股份，合计占已发行股本的92.42%。香港证监会提醒，即使少量股份成交，也可能导致公司股价大幅波动。 此后，孙涛勇、杨兴运分别通过旗下持股平台出售3000万股及5298万股股份。与此同时，浦江中国于10月完成3300万",
+     "source": "华尔街见闻",
+     "zh": "浦江中国称股权集中问题已解决，跨界布局AI Token生意"
+    },
+    {
+     "title": "SEALSQ stock pops on $150M capital allocation plan",
+     "link": "https://seekingalpha.com/news/4687133-sealsq-stock-pops-on-150m-capital-allocation-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 05:24:24 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "SEALSQ stock pops on $150M capital allocation plan"
+    },
+    {
+     "title": "京东布局六大全球运营中心，加码物理AI",
+     "link": "https://wallstreetcn.com/articles/3789133",
+     "pubDate": "Tue, 29 Dec 2026 18:24:18 +0800",
+     "summary": "京东正加快建设智能设备的运营管理体系。 12月29日，京东集团在江苏宿迁披露六大全球中心建设进展。其中，智能体全球运控中心已投入运行，机器人、无人机和无人车三大全球运控中心同步启用，与此前已运行的全球客服中心和全球培训中心共同构成京东的全球运营服务体系。 京东集团CEO许冉表示，未来五年，京东计划布局80余个机器人产业基地，采购300万台机器人、100万台无人车及10万架无人机，采集超过1000万小时具身智能数据，完成超百亿次真实世界任务。 此次布局意味着，京东在宿迁开展的业务将从传统的客户服务、人员培训，进一步延伸至智能体和智能设备的运营管理。 据京东披露，智能体全球运控中心已支撑集团内部上",
+     "source": "华尔街见闻",
+     "zh": "京东布局六大全球运营中心，加码物理AI"
+    },
+    {
+     "title": "俄乌谈判俄方首席谈判代表梅金斯基：俄罗斯与乌克兰将于12月30日至31日各自释放700名战俘，进行战俘交换",
+     "link": "https://finance.eastmoney.com/news/1351,202612293966891632.html",
+     "pubDate": "Tue, 29 Dec 2026 18:23:22 +0800",
+     "summary": "俄乌谈判俄方首席谈判代表梅金斯基：俄罗斯与乌克兰将于12月30日至31日各自释放700名战俘，进行战俘交换。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "俄乌谈判俄方首席谈判代表梅金斯基：俄罗斯与乌克兰将于12月30日至31日各自释放700名战俘，进行战俘交换"
+    },
+    {
+     "title": "伯恩斯坦：美军打击古巴，美国军工股未必受益",
+     "link": "https://wallstreetcn.com/articles/3789132",
+     "pubDate": "Tue, 29 Dec 2026 18:21:46 +0800",
+     "summary": "美军打击古巴再度引发市场对地缘局势及美国国防支出走向的关注，军事行动背后的政治与财政影响逐渐浮现。 伯恩斯坦研报指出，美军此次对古巴的军事打击规模有限，不会对美国军工企业产生实质性直接影响。 相比军事行动本身，国防预算审批才是更值得关注的变量，而国会反对声浪可能拖慢拨款进程，对美股军工板块构成温和利空。 报告认为，短期内美国军工股预计不会受到实质性影响。即使冲突扩大、弹药消耗增加，也不意味着军工企业能够立即获得更多订单。美国军工业面临产能约束，新增采购还需要国防预算提供资金支持，两者都可能限制需求向实际收入的转化。 政治阻力上升，军事行动缺乏广泛支持 报告表示，目前尚无迹象显示美国将立即进一步",
+     "source": "华尔街见闻",
+     "zh": "伯恩斯坦：美军打击古巴，美国军工股未必受益"
+    },
+    {
+     "title": "安琪酵母：子公司拟3.58亿元实施年产2万吨酵母抽提物绿色制造项目",
+     "link": "https://finance.eastmoney.com/news/11219,202612293966890834.html",
+     "pubDate": "Tue, 29 Dec 2026 18:21:06 +0800",
+     "summary": "安琪酵母 (600298.SH)公告称，公司全资子公司赤峰公司拟实施年产2万吨酵母抽提物绿色制造项目，项目总投资3.58亿元，建设期9个月，预计2027年上半年开工，预计投资收益率11.36%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "安琪酵母：子公司拟3.58亿元实施年产2万吨酵母抽提物绿色制造项目"
+    },
+    {
+     "title": "信托业迎增资“大动作”，今年新增注册资本翻倍达145亿，为业务转型释放空间",
+     "link": "https://finance.eastmoney.com/news/11219,202612293966891116.html",
+     "pubDate": "Tue, 29 Dec 2026 18:19:30 +0800",
+     "summary": "财联社12月29日讯（编辑杨斌） 为适配监管要求，并为业务转型释放空间， 信托 公司频频增资。 据财联社梳理，今年有6家 信托 公司增资获批， 新增注册资本145.29亿元 ， 几乎是去年的一倍 。第三方机构分析认为，后续资本实力将拉开 信托 机构差距，行业分化与洗牌将进一步加剧。 今年信托增加注册资本超145亿元 据财联社梳理，年内至少有6家信托公司增资获批， 合计新增注册资本145.29亿元 。华宸信托、爱建信托、国民信托、西藏信托、上海信托、紫金信托今年先后获批变更注册资本。 图：今年获批新增注资的信托公司 （资料来源：公开信息，财联社整理） 另外，厦门国际信托、粤财信托分别于2025年",
+     "source": "东方财富股票",
+     "zh": "信托业迎增资“大动作”，今年新增注册资本翻倍达145亿，为业务转型释放空间"
+    },
+    {
+     "title": "光云科技：拟2250万元—4500万元回购公司股份",
+     "link": "https://finance.eastmoney.com/news/11134,202612293966891373.html",
+     "pubDate": "Tue, 29 Dec 2026 18:17:00 +0800",
+     "summary": "人民财讯12月29日电， 光云科技 (688365)12月29日公告，拟2250万元—4500万元回购公司股份，用于注销并减少公司注册资本，回购价格不超过18元/股（含）。 （文章来源：证券时报网）",
+     "source": "东方财富股票",
+     "zh": "光云科技：拟2250万元—4500万元回购公司股份"
+    },
+    {
+     "title": "爱旭股份（600732.SH）脱水研报：BC组件放量，10家券商预计2027年扭亏，竞争加剧或压缩产品溢价",
+     "link": "https://finance.eastmoney.com/news/11215,202612293966891823.html",
+     "pubDate": "Tue, 29 Dec 2026 18:16:45 +0800",
+     "summary": "核心结论 ：ABC（全背接触）组件量价改善，推动 爱旭股份 （600732.SH）于2026年第三季度再度实现单季度扭亏，但扣非归母净利润仍为负。 10家券商均预计该公司2027年扭亏 ，盈利修复的持续性仍取决于后续产品溢价和产能释放。 一、核心结论速览 二、再次实现单季度扭亏，扣非后仍亏损 2024—2025年， 爱旭股份 累计归母净亏损71.41亿元 。2025年第二季度，该公司归母净利润及扣非归母净利润曾分别达0.63亿元和0.42亿元，随后连续四个季度亏损，直至2026年第三季度再次扭亏。 相较上次， 爱旭股份 此次扭亏的主营业务盈利基础更为扎实。受益于组件量价改善，2026年第三季度",
+     "source": "东方财富股票",
+     "zh": "爱旭股份（600732.SH）脱水研报：BC组件放量，10家券商预计2027年扭亏，竞争加剧或压缩产品溢价"
+    },
+    {
+     "title": "长飞光纤：子公司参与设立私募基金 出资3.51亿元",
+     "link": "https://finance.eastmoney.com/news/11065,202612293966890159.html",
+     "pubDate": "Tue, 29 Dec 2026 18:16:06 +0800",
+     "summary": "长飞光纤 (601869.SH)公告称，公司全资子公司武汉市长飞资本管理有限责任公司作为有限合伙人参与设立江苏 国泰海通 长飞智能并购产业基金合伙企业(有限合伙)，私募基金规模为14.18亿元，其中长飞资本以自有资金认缴出资3.51亿元，占出资总额的24.75%。该基金聚焦 人工智能 、光 电子 、激光、 半导体 及应用等领域产业并购整合和战略投资。本次投资不构成重大资产重组，亦不构成关联交易，无需经董事会或股东会审议。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "长飞光纤：子公司参与设立私募基金 出资3.51亿元"
+    },
+    {
      "title": "Taylor Swift’s former Beverly Hills estate, where she wrote ‘1989,’ sells for $6.9 million",
      "link": "https://www.marketwatch.com/story/taylor-swifts-former-beverly-hills-estate-where-she-wrote-1989-sells-for-6-9-million-6523fbca?mod=mw_rss_topstories",
      "pubDate": "Tue, 29 Dec 2026 10:03:00 GMT",
@@ -2154,60 +2274,12 @@ window.INDUSTRY_DATA = {
      "zh": "Singer Børns sells charming L.A. bungalow for $1.3 million, just 2 years after buying it"
     },
     {
-     "title": "12月29日龙虎榜复盘：中国长城净买额居首",
-     "link": "https://stock.eastmoney.com/news/11783,202612293966882049.html",
-     "pubDate": "Tue, 29 Dec 2026 18:00:24 +0800",
-     "summary": "12月29日共有75只个股 （含2只可转债） 上榜龙虎榜，总上榜成交额140.89亿元。上榜个股中净买入额最高的是 中国长城 ， 金额为 3.90亿元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "12月29日龙虎榜复盘：中国长城净买额居首"
-    },
-    {
-     "title": "【调研快报】中化国际接待中泰证券等6家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612293966881335.html",
-     "pubDate": "Tue, 29 Dec 2026 18:00:17 +0800",
-     "summary": "中化国际 12月29日公告称， 12月25日 接待 中泰证券 等6家机构 调研。 接待人员包括 中化国际 董事会秘书 浦江, 中化国际 证券事务代表 沈双逸,中化国际战略发展部业务发展总监 徐凤娟,中化国际下属南通星辰执行董事、党委书记、总经理 陈铭铸,相关业务负责人。 公司就以下问题进行了回复： 一、公司简要介绍 (一)公司总体情况 中化国际(控股)股份有限公司(以下简称“中化国际”、“公司”)是中国中化控股有限责任公司(以下简称“中国中化”、“集团”)重要的材料科学平台,近年来落实中国中化“科学至上”理念,实施创新驱动战略,聚焦化工 新材料 核心主业,优化升级高性能材料、聚合物添加... ",
-     "source": "东方财富股票",
-     "zh": "【调研快报】中化国际接待中泰证券等6家机构调研"
-    },
-    {
      "title": "Saudi Prince Alwaleed's firm sells $2B of global stocks",
      "link": "https://seekingalpha.com/news/4687131-saudi-prince-alwaleeds-firm-sells-2b-of-global-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 29 Dec 2026 05:00:01 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Saudi Prince Alwaleed's firm sells $2B of global stocks"
-    },
-    {
-     "title": "ST国晟：拟申请全资光伏子公司乾景睿科破产清算",
-     "link": "https://finance.eastmoney.com/news/11219,202612293966882764.html",
-     "pubDate": "Tue, 29 Dec 2026 17:58:22 +0800",
-     "summary": "ST国晟 (603778.SH)公告称，公司拟作为债权人向人民法院申请全资子公司江苏乾景睿科 新能源 有限公司破产清算。乾景睿科主营异质结、TOPCON等 电池 /组件光伏业务，受光伏行业产能过剩、组件价格长期低位影响，2025年光伏板块营收7.95亿元，同比下降59.51%，毛利率-20.68%，整体经营持续亏损。乾景睿科旗下三家主要子公司自2026年9月8日起因无订单停产至今，乾景睿科已资不抵债，2026年9月末净资产-4.25亿元。 若法院受理破产申请并指定管理人，公司将不再拥有乾景睿科控制权，其不再纳入合并报表范围，公司短期内将无主要经营业务，持续经营能力将受重大影响，公司将积极拓展 ",
-     "source": "东方财富股票",
-     "zh": "ST国晟：拟申请全资光伏子公司乾景睿科破产清算"
-    },
-    {
-     "title": "前三季亏了1.5亿元，却要投超70亿元加码泰国二期项目！超颖电子的底气从哪来？",
-     "link": "https://finance.eastmoney.com/news/11215,202612293966882678.html",
-     "pubDate": "Tue, 29 Dec 2026 17:57:34 +0800",
-     "summary": "12月29日盘后，超颖电子（603175.SH，股价87.88元）披露公告，公司全资子公司泰国超颖拟在泰国巴真府304工业园建设AI算力高阶印制电路板项目第二期，预计总投资金额为 70.4亿元人民币 或等值外币。 该项目聚焦服务器及存储领域的高多层板与高阶HDI印制电路板，项目规划建设期限为30个月。 在营收逐季提速的同时，超颖电子2026年前三季度归属于上市公司股东的 净利润仍为负值 。在海外一期产能尚处爬坡阶段的背景下，公司抛出逾70亿元的二期投资计划，其资金安排与后续产能消化受到市场关注。 泰国二期拟斥资逾70亿元扩建AI算力高阶产能 根据公告披露的投资方案，本次AI算力高阶印制电路板项",
-     "source": "东方财富股票",
-     "zh": "前三季亏了1.5亿元，却要投超70亿元加码泰国二期项目！超颖电子的底气从哪来？"
-    },
-    {
-     "title": "欣战江冲刺北交所IPO：毛利率显著高于同行，多处披露存矛盾，募投扩产必要性受关注",
-     "link": "https://finance.eastmoney.com/news/11215,202612293966882561.html",
-     "pubDate": "Tue, 29 Dec 2026 17:57:33 +0800",
-     "summary": "目前，江苏欣战江纤维科技股份有限公司（以下简称欣战江）正冲刺北交所IPO（首次公开募股）。招股书（申报稿）显示，欣战江在报告期内（2023年至2025年，下同）的 毛利率远高于同行业可比公司的平均水平 ，公司将此归因于产品售价较高。 此外，欣战江在此次IPO和此前挂牌新三板时的 披露信息存在多处出入 。例如，对2023年第四大和第五大客户的信息明显“打架”，与报告期内主要贸易商客户常州国兴新材料有限公司（以下简称常州国兴）的开始合作时间点也存在出入。 《每日经济新闻》记者注意到，欣战江的FDY（全拉伸丝）和DTY（拉伸变形丝）在2025年的产能利用率分别为59.88%和81.85%，在此情况下",
-     "source": "东方财富股票",
-     "zh": "欣战江冲刺北交所IPO：毛利率显著高于同行，多处披露存矛盾，募投扩产必要性受关注"
-    },
-    {
-     "title": "丰林集团：拟5000万元—8000万元回购公司股份",
-     "link": "https://finance.eastmoney.com/news/11215,202612293966880055.html",
-     "pubDate": "Tue, 29 Dec 2026 17:57:00 +0800",
-     "summary": "丰林集团 (601996)12月29日公告，拟5000万元—8000万元回购公司股份，本次回购的目的系维护公司价值及股东权益，回购价格不超过2.75元/股（含）。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "丰林集团：拟5000万元—8000万元回购公司股份"
     },
     {
      "title": "古巴局势扰动，美股期指涨跌互现，美股盘前量子计算、芯片股普涨，金油齐涨，美债下挫",
@@ -2250,14 +2322,6 @@ window.INDUSTRY_DATA = {
      "zh": "Biggest stock movers Tuesday: IonQ, Aveanna Healthcare climb ahead of S&P index inclusions"
     },
     {
-     "title": "深交所正式发布！稳市力量再壮大 带来增量资金 提升市场流动性",
-     "link": "https://finance.eastmoney.com/news/1345,202612293966874393.html",
-     "pubDate": "Tue, 29 Dec 2026 17:47:35 +0800",
-     "summary": "创业板做市商制度正式落地。 12月29日，深交所发布《深圳证券交易所创业板股票做市交易业务细则》（以下简称《做市业务细则》），明确了创业板做市服务申请与终止、做市商权利与义务、监督管理等内容，对创业板股票做市交易业务进行规范管理。 业内人士指出，创业板引入做市商制度，是在深化投资端改革方面，壮大稳市力量、增强市场韧性、提升运行质量的重要机制安排。能够带来增量资金，提升市场流动性，降低价格波动，促进市场稳健运行，提升定价效率，减少买卖价差，提升市场吸引力，服务新质生产力发展。 券商以备案方式申请做市服务 《做市业务细则》明确了做市交易业务的定义和对做市商的基本要求。 在做市服务申请与终止方面，《",
-     "source": "东方财富资讯",
-     "zh": "深交所正式发布！稳市力量再壮大 带来增量资金 提升市场流动性"
-    },
-    {
      "title": "Santa leaves a gap: SPY's worst post-Christmas open on record",
      "link": "https://seekingalpha.com/news/4687129-santa-leaves-a-gap-spys-worst-post-christmas-open-on-record?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 29 Dec 2026 04:43:27 -0500",
@@ -2266,28 +2330,12 @@ window.INDUSTRY_DATA = {
      "zh": "Santa leaves a gap: SPY's worst post-Christmas open on record"
     },
     {
-     "title": "深圳市地方金融管理局发布关于警惕企业银企直连业务端口及相关结算账户遭遇入侵的风险提示",
-     "link": "https://finance.eastmoney.com/news/1345,202612293966870358.html",
-     "pubDate": "Tue, 29 Dec 2026 17:40:42 +0800",
-     "summary": "近期，媒体报道，国内连续发生多起企业账户资金被盗刷案件，不法分子借助AI工具非法入侵企业办公系统和财务系统，窃取“银企直连”接口支付权限，造成企业财产损失。此类案件作案手法隐蔽、资金转移迅速。现做出以下 风险提示 : 请辖内商业 银行 和第三方支付机构等加强对银企直连业务的风险防范、排查和监测，对已开通银企直连业务端口的企业做好业务指导和 风险提示 ；对发现的异常交易及时核查管控，并将线索及时推送公安机关。 请广大企业增强风险防范意识，妥善安排资金结算，必要时按照 银行 、支付机构告知的替代渠道办理相关业务，加强服务器、网络及账号权限管理，强化财务系统安全防护。如发现账户异常交易或涉嫌违法犯罪",
-     "source": "东方财富资讯",
-     "zh": "深圳市地方金融管理局发布关于警惕企业银企直连业务端口及相关结算账户遭遇入侵的风险提示"
-    },
-    {
      "title": "摩尔线程今日大宗交易折价成交50万股，成交额1.59亿元",
      "link": "http://www.eeo.com.cn/2026/1229/1144727.shtml",
      "pubDate": "Tue, 29 Dec 2026 17:39:11 +0800",
      "summary": "12月29日，摩尔线程大宗交易成交50万股，成交额1.59亿元，占当日总成交额的2.97%，成交价318.45元，较市场收盘价320.82元折价0.74%。",
      "source": "经济观察网",
      "zh": "摩尔线程今日大宗交易折价成交50万股，成交额1.59亿元"
-    },
-    {
-     "title": "创业板做市商制度落地 解读来了！",
-     "link": "https://finance.eastmoney.com/news/1345,202612293966868958.html",
-     "pubDate": "Tue, 29 Dec 2026 17:30:37 +0800",
-     "summary": "12月29日，深交所正式发布创业板做市商制度配套业务细则、指南，创业板做市商制度正式落地。 市场分析人士表示，创业板引入做市商制度，是资本市场微观结构持续完善的重要体现。随着交易机制不断优化、中长期资金持续入市、上市公司质量稳步提升，创业板市场定价效率、活力和韧性将持续提升，更好支持科技创新和服务新质生产力发展。 明确做市服务申请与终止等 《做市业务细则》共五章三十一条，包括总则、做市服务申请与终止、做市商权利与义务、监督管理和附则。 其中，明确做市服务申请与终止。关于申请，明确经中国证监会核准取得上市证券做市交易业务资格的证券公司，以备案方式向深交所申请为创业板股票提供做市服务；在首次向深交",
-     "source": "东方财富资讯",
-     "zh": "创业板做市商制度落地 解读来了！"
     },
     {
      "title": "Stock futures edge lower in holiday-shortened week",
@@ -2301,7 +2349,7 @@ window.INDUSTRY_DATA = {
      "title": "“大空头”Burry：AI泡沫已破，但现在还不是做空英伟达的时候",
      "link": "https://wallstreetcn.com/articles/3789127",
      "pubDate": "Tue, 29 Dec 2026 17:27:20 +0800",
-     "summary": "“大空头”警告， AI泡沫可能已经破裂。 曾因精准做空美国次贷市场而声名大噪的投资人Michael Burry近日接受媒体采访时表示， 当前产业链的资本投入远超终端需求所能支撑的水平，AI资本开支可能在未来一年内见顶，随后进入持续数年的下行周期。 不过，他并不认为眼下是全面做空的最佳时机，市场仍可能出现一轮强劲反弹。 临近2026年底，Burry重新建立了针对Palantir的空头仓位，直指其近5000亿美元的估值“可笑”，但尚未对其他AI股票建立新的空头头寸。 谈及做空计划，他表示：“我的打算是做空，但不是现在。”在他看来，英伟达仍可能重新逼近前期高点，甚至再创新高。 Burry的谨慎源于对",
+     "summary": "“大空头”认为， AI泡沫已经破裂，但现在还不是全面做空的时候。 曾因精准做空美国次贷市场而声名大噪的投资人Michael Burry近日接受媒体采访时表示， 当前产业链的资本投入远超终端需求所能支撑的水平，AI资本开支可能在未来一年内见顶，随后进入持续数年的下行周期。 不过，他并不认为眼下是全面做空的最佳时机，市场仍可能出现一轮强劲反弹。 临近2026年底，Burry重新建立了针对Palantir的空头仓位，直指其近5000亿美元的估值“可笑”，但尚未对其他AI股票建立新的空头头寸。 谈及做空计划，他表示：“我的打算是做空，但不是现在。”在他看来，英伟达仍可能重新逼近前期高点，甚至再创新高。",
      "source": "华尔街见闻",
      "zh": "“大空头”Burry：AI泡沫已破，但现在还不是做空英伟达的时候"
     },
@@ -2322,14 +2370,6 @@ window.INDUSTRY_DATA = {
      "zh": "广州、深圳、珠海元旦领证线上约满，广州将增开窗口，可现场办理"
     },
     {
-     "title": "深交所发布创业板股票做市交易业务规则及配套业务指南",
-     "link": "https://finance.eastmoney.com/news/1345,202612293966856957.html",
-     "pubDate": "Tue, 29 Dec 2026 17:25:12 +0800",
-     "summary": "为落实深化创业板改革部署要求，促进增强市场内在稳定性，在中国证监会统筹指导下，深交所制定了《 深圳证券交易所创业板股票做市交易业务细则 》（以下简称《做市业务细则》）和《 深圳证券交易所创业板股票做市交易业务指南 》（以下简称《做市业务指南》），已于今日正式发布实施。 创业板股票在竞价交易的基础上引入做市商机制，能够丰富市场参与主体，提升投资机构和交易策略多元化水平，有助于壮大稳市力量，提高定价效率，降低交易成本，减少股价波动，增强市场韧性。 前期，深交所就《做市业务细则》《做市业务指南》分别对外征求意见。市场各方积极支持创业板做市商机制推出，总体认可相关业务安排，也提出一些宝贵的意见建议。经",
-     "source": "东方财富资讯",
-     "zh": "深交所发布创业板股票做市交易业务规则及配套业务指南"
-    },
-    {
      "title": "Treasury yields rise as investors await Fed Minutes",
      "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
      "pubDate": "Tue, 29 Dec 2026 09:23:15 GMT",
@@ -2338,12 +2378,12 @@ window.INDUSTRY_DATA = {
      "zh": "Treasury yields rise as investors await Fed Minutes"
     },
     {
-     "title": "Europe markets extend gains in subdued trading as oil prices and yields rise",
-     "link": "https://seekingalpha.com/news/4687082-europe-markets-extend-gains-in-subdued-trading-as-oil-prices-and-yields-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 04:13:34 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Europe markets extend gains in subdued trading as oil prices and yields rise"
+     "title": "持续多年分批买入！平安人寿农行 H 股持仓突破 25%",
+     "link": "https://wallstreetcn.com/articles/3789130",
+     "pubDate": "Tue, 29 Dec 2026 17:17:37 +0800",
+     "summary": "寿险资金的这次权益变动，可以看出头部险资的配置倾向。 根据港交所披露权益系统（DION）公示记录，平安人寿在 2026 年 12 月 22 日增持农业银行 H 股 7289.8 万股。增持完成后，平安人寿单独持有的农行 H 股占该行 H 股股本的 25.10%，按要求提交了权益变动通知。 这次加仓并非临时买入，而是长期分批布局中的最新动作。从中可以看清平安人寿的投资策略。 持股升至 25% 2026年12月22日，平安人寿增持农业银行H股7289.8万股，对应每股均价6.7906港元。交易完成后，其单独持有的农行H股占该行H股股本的比例达到25.10%，相关变动已在港交所DION系统提交披露。",
+     "source": "华尔街见闻",
+     "zh": "持续多年分批买入！平安人寿农行 H 股持仓突破 25%"
     },
     {
      "title": "发布首款国产96G消费级显卡，摩尔线程盯上游戏玩家",
@@ -2354,28 +2394,20 @@ window.INDUSTRY_DATA = {
      "zh": "发布首款国产96G消费级显卡，摩尔线程盯上游戏玩家"
     },
     {
-     "title": "Skanska wins $57M contract to replace Market Street Bridge in California",
-     "link": "https://seekingalpha.com/news/4687127-skanska-wins-57m-contract-to-replace-market-street-bridge-in-california?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 04:07:34 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Skanska wins $57M contract to replace Market Street Bridge in California"
+     "title": "UK financial services workers are concerned about the AI skills gap - Imperial College London",
+     "link": "https://www.finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Tue, 29 Dec 2026 09:00:00 GMT",
+     "summary": "Research from Imperial College London found that a third (34%) of financial services professionals fear their skillsets are falling short amid tech innovations.",
+     "source": "Finextra",
+     "zh": "UK financial services workers are concerned about the AI skills gap - Imperial College London"
     },
     {
-     "title": "固态电池产业化渐近 17股未来业绩有望高增长",
-     "link": "https://stock.eastmoney.com/news/11134,202612293966840291.html",
-     "pubDate": "Tue, 29 Dec 2026 17:01:00 +0800",
-     "summary": "固态电池 产业化渐近。 固态电池 产业近期利好频现。近期丰田通过官方媒体披露全 固态电池 最新进展：项目已进入生产筹备和产线工艺搭建阶段，量产目标窗口锁定 2027年至2028年 ，计划在此期间实现首次商业化装车。 宁德时代 也传出大消息，公司 250MWh新型动力 电池 生产项目 已于近期取得环评批复，项目投资约2.61亿元。此外，截至12月27日，开源证券统计了 宁德时代 12月公开的核心固态 电池 专利技术布局共10项（剔除同族重合），集中指向硫化物全固态 电池 在正极界面、电解质膜抗裂、 锂 金属负极及状态监测等环节的工程进步。 开源证券认为10项专利体现 宁德时代 持续推进硫化物路线",
-     "source": "东方财富资讯",
-     "zh": "固态电池产业化渐近 17股未来业绩有望高增长"
-    },
-    {
-     "title": "兴源环境、永泰能源、海航控股收盘价跌破1元",
-     "link": "https://stock.eastmoney.com/news/11215,202612293966837120.html",
-     "pubDate": "Tue, 29 Dec 2026 16:58:54 +0800",
-     "summary": "今日，A股又有3家公司收盘价跌破1元， 兴源环境 、 永泰能源 、 海航控股 股价集体大跌，收盘价均在1元以下。 兴源环境 兴源环境 （300266）今日大跌11.21%，报收于0.95元/股，收盘首次跌破1元，最新总市值为14.76亿元。该股今日盘中一度下探至0.91元，创上市以来股价新低。 公开资料显示，公司主营装备制造、数智能碳、 环境治理 三大业务，主要产品包括 环保 及农牧装备、环境 综合 治理、数智能碳。 业绩方面，公司2026年前三季度实现营业收入5.73亿元，同比下降13.69%；净利润亏损1.66亿元。 永泰能源 永泰能源 （600157）今日股价跌停，报收0.95元/股，收",
-     "source": "东方财富资讯",
-     "zh": "兴源环境、永泰能源、海航控股收盘价跌破1元"
+     "title": "划走一笔钱之前，谁来核验？",
+     "link": "http://www.eeo.com.cn/2026/1229/1144621.shtml",
+     "pubDate": "Tue, 29 Dec 2026 16:53:40 +0800",
+     "summary": "资金流转的效率提升了。但原本分散于不同岗位、不同人员之间的制衡机制，是否也在数字化过程中得到了同等有效的保留？",
+     "source": "经济观察网",
+     "zh": "划走一笔钱之前，谁来核验？"
     }
    ]
   },

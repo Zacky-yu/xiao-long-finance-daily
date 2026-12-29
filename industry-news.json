@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/30 04:52:11",
+ "generated_at": "2026/12/30 05:12:07",
  "recent_days": 7,
  "industries": [
   {
@@ -793,6 +793,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs",
+     "link": "https://oilprice.com/Energy/Energy-General/Wars-Cost-Energy-Importers-680-Billion-in-Extra-Fuel-Costs.html",
+     "pubDate": "Tue, 29 Dec 2026 15:00:00 -0600",
+     "summary": "Energy importers have paid $680 billion more on buying crude oil, natural gas, and fuels this year as the Iran war and the crippled Russian refining capacity hiked benchmark oil and gas prices to 2022 highs and fuel prices to record highs in many countries. The energy price spike this year, triggere",
+     "source": "OilPrice",
+     "zh": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs"
+    },
+    {
      "title": "Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City",
      "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html",
      "pubDate": "Tue, 29 Dec 2026 14:39:00 -0600",
@@ -839,14 +847,6 @@
      "summary": "Electrical grids around the globe continue to suffer from transmission losses due to inefficiencies and underinvestment in upgrades, resulting in significant power losses during delivery. Transmission losses are the electrical energy lost, mostly as heat, as power travels across the grid. These loss",
      "source": "OilPrice",
      "zh": "The Trillion-Dollar Race to Fix the World’s Power Grids"
-    },
-    {
-     "title": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html",
-     "pubDate": "Tue, 29 Dec 2026 11:30:00 -0600",
-     "summary": "Some Russian crude is now selling for less than $50 a barrel, despite Brent trading near $90, putting more pressure on Moscow's ability to finance its war in Ukraine. Oil and gas revenues are already headed for their lowest level since 2020. With these low prices, how much longer can Russia maintain",
-     "source": "OilPrice",
-     "zh": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records"
     },
     {
      "title": "The Order Book Behind Canada’s Factory-Built Housing",
@@ -1609,44 +1609,20 @@
    "total": 18,
    "items": [
     {
-     "title": "RFK Jr. may have exacerbated partisan polarization on antidepressants",
+     "title": "Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia&apos;s biggest customer in SEA, aided by Jensen Huang (New York Times)",
+     "link": "https://www.techmeme.com/261229/p17#a261229p17",
+     "pubDate": "Tue, 29 Dec 2026 15:50:00 -0500",
+     "summary": "New York Times : Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia's biggest customer in SEA, aided by Jensen Huang &nbsp; &mdash;&nbsp; Jensen Huang was stirring risotto inside a giant wheel of cheese.&nbsp; &mdash;&nbsp; It was the holida",
+     "source": "Techmeme",
+     "zh": "Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia&apos;s biggest customer in SEA, aided by Jensen Huang (New York Times)"
+    },
+    {
+     "title": "Politics overrules personal experience: partisanship and antidepressants",
      "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
      "pubDate": "Tue, 29 Dec 2026 20:41:40 +0000",
      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
      "source": "Ars Technica",
-     "zh": "RFK Jr. may have exacerbated partisan polarization on antidepressants"
-    },
-    {
-     "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-     "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-     "pubDate": "Tue, 29 Dec 2026 20:17:47 +0000",
-     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 9 # Comments: 4",
-     "source": "Hacker News",
-     "zh": "ConfusedTCP: Linux remote kernel memory corruption on default configuration"
-    },
-    {
-     "title": "5.4M Solar Panels",
-     "link": "https://tech.marksblogg.com/american-solar-farms-v3.html",
-     "pubDate": "Tue, 29 Dec 2026 20:13:52 +0000",
-     "summary": "Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html Comments URL: https://news.ycombinator.com/item?id=51109261 Points: 5 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "5.4M Solar Panels"
-    },
-    {
-     "title": "I won Fabraix's (YC S26) $10k red-teaming challenge. I haven't been paid",
-     "link": "https://www.lovethatforyou.blog/article/fabraix-10000-is-the-cheap-part",
-     "pubDate": "Tue, 29 Dec 2026 20:05:44 +0000",
-     "summary": "Article URL: https://www.lovethatforyou.blog/article/fabraix-10000-is-the-cheap-part Comments URL: https://news.ycombinator.com/item?id=51109140 Points: 26 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "I won Fabraix's (YC S26) $10k red-teaming challenge. I haven't been paid"
-    },
-    {
-     "title": "A 26-year-old glibc bug that gives you root without a password",
-     "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
-     "pubDate": "Tue, 29 Dec 2026 20:01:30 +0000",
-     "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 53 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "A 26-year-old glibc bug that gives you root without a password"
+     "zh": "Politics overrules personal experience: partisanship and antidepressants"
     },
     {
      "title": "谁在为这道墙掏钱，图什么",
@@ -1695,22 +1671,6 @@
      "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 先说一句容易招骂的话：“虚拟细胞”这个名字确实被吹大了。它承诺的是一整台能在屏幕里运转的细胞，可翻开宣传册最后一页，被反复演示的其实是一件窄得多的事——扰动响应预测：给一个基因敲低或一种药，让它猜表达谱会怎么变。预报一场雨，和造出一整套气候，中间隔着的数量级，没人愿意在融资PPT里标出来。 但“名字被吹大”不是这篇文章真正想说的话。这个名字为什么偏偏在此时被吹大、被需要，以及更重要的——它接下来大概率会怎么走，其实十年前已经有人替我们演过一遍。那个人叫合成生物学。合成生物这十年，走的是一段很规整的三步：先造神，再祛魅，最后留下几个闷声挣钱的",
      "source": "虎嗅",
      "zh": "虚拟细胞：它正在重走合成生物学的老路"
-    },
-    {
-     "title": "SBCL 2.7.0 Released",
-     "link": "https://sbcl.org/news.html#2.7.0",
-     "pubDate": "Tue, 29 Dec 2026 19:14:39 +0000",
-     "summary": "Article URL: https://sbcl.org/news.html#2.7.0 Comments URL: https://news.ycombinator.com/item?id=51108402 Points: 63 # Comments: 11",
-     "source": "Hacker News",
-     "zh": "SBCL 2.7.0 Released"
-    },
-    {
-     "title": "We have forgotten that privacy is a means, not a goal [video]",
-     "link": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-     "pubDate": "Tue, 29 Dec 2026 19:14:09 +0000",
-     "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 26 # Comments: 8",
-     "source": "Hacker News",
-     "zh": "We have forgotten that privacy is a means, not a goal [video]"
     },
     {
      "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
@@ -1767,14 +1727,6 @@
      "summary": "Jess Weatherbed / The Verge : Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out &nbsp; &mdash;&nbsp; The policy update took effect in September and doesn't give gamers a clear way to opt out",
      "source": "Techmeme",
      "zh": "Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)"
-    },
-    {
-     "title": "Anthropic says Claude Desktop&apos;s fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted (Amar Ćemanović/CyberInsider)",
-     "link": "https://www.techmeme.com/261229/p11#a261229p11",
-     "pubDate": "Tue, 29 Dec 2026 11:25:01 -0500",
-     "summary": "Amar &Cacute;emanovi&cacute; / CyberInsider : Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted &nbsp; &mdash;&nbsp; Anthropic has released an update for Claude Desktop that removes a controv",
-     "source": "Techmeme",
-     "zh": "Anthropic says Claude Desktop&apos;s fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted (Amar Ćemanović/CyberInsider)"
     },
     {
      "title": "Why nuclear startups are supersizing their small modular reactors",
@@ -1847,6 +1799,54 @@
      "summary": "IT之家 12 月 29 日消息，魅族 AI 小方块已定档 1 月 6 日 14:30 发布。根据魅族科技官方最新预热，魅族花费 3000 万为 AI 小方块定制了一块 4 英寸柔性 AMOLED 小方屏，支持原生 10bit 色深、120Hz 多档高刷。 DreamGoGo 创始人、前星纪魅族中国区 CMO 万志强今日发文，谈及了魅族花 3000 万定制 4 英寸小方屏。他表示： 一块屏幕定制费 3000 万，大旗舰手机都很少这么干的。 再不会有人为了行业创新干这种“傻事”了 ，目前我看到所有的手机厂商，那些年产值几千亿的巨头们，之前在单款新形态 AI Device 上的投入， 没有超过魅族",
      "source": "IT之家",
      "zh": "万志强谈魅族花 3000 万定制 4 英寸小方屏，称再不会有人为行业创新干这种“傻事”"
+    },
+    {
+     "title": "发售仅一个多月，《GTA 6》Twitch 直播观众数已远落后于《GTA 5》",
+     "link": "https://www.ithome.com/1/049/432.htm",
+     "pubDate": "Tue, 29 Dec 2026 15:15:09 GMT",
+     "summary": "IT之家 12 月 29 日消息，据游戏媒体 Game Rant 美国东部时间 12 月 29 日报道，尽管《侠盗猎车手 6》（Grand Theft Auto 6，简称《GTA 6》）上月发售后打破了多项纪录，但其在直播平台 Twitch 上的观众人数目前已被前作《GTA 5》远远甩在身后。 在经历了长达 13 年的期待与多次跳票后，Rockstar 的最新大作《GTA 6》于上个月正式发售，凭借极佳口碑成为史上规模最大的娱乐产品发售，并在随后数周主导了流行文化话题。然而在 Twitch 平台上，该作的直播热度却迅速回落。 截至撰稿时， 《GTA 6》在 Twitch 上的观众人数仅为 2.",
+     "source": "IT之家",
+     "zh": "发售仅一个多月，《GTA 6》Twitch 直播观众数已远落后于《GTA 5》"
+    },
+    {
+     "title": "股价大幅腰斩，亨通光电60亿定增“瘦身”，高融资低分红、弱现金转化之困待解",
+     "link": "https://www.tmtpost.com/8257061.html",
+     "pubDate": "Tue, 29 Dec 2026 23:10:29 +0800",
+     "summary": "难消市场疑虑",
+     "source": "钛媒体",
+     "zh": "股价大幅腰斩，亨通光电60亿定增“瘦身”，高融资低分红、弱现金转化之困待解"
+    },
+    {
+     "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+     "link": "https://www.solidot.org/story?sid=86291",
+     "pubDate": "Tue, 29 Dec 2026 23:02:49 +0800",
+     "summary": "Google 官方博客称，12 月 24-25 日该公司一个托管 Gemini 模型的独立云测试环境遭到入侵，攻击者利用涉及一个员工凭证的漏洞拷贝了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 模型代码的副本。Google 已经切断了攻击者的访问，目前没有迹象表明模型遭到篡改、有内部人员参与，或客户数据、用户数据及训练数据被未经授权访问，也没有发现任何证据表明攻击者接触过其它模型，包括尚未发布的下一代模型产品。Google 正与执法部门合作对此次事件展开调查，查明攻击者身份。",
+     "source": "Solidot",
+     "zh": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗"
+    },
+    {
+     "title": "中国在 2026 年完成 99 次发射",
+     "link": "https://www.solidot.org/story?sid=86290",
+     "pubDate": "Tue, 29 Dec 2026 22:45:10 +0800",
+     "summary": "中国国家航天局称，中国 2026 年航天发射次数达 99 次，写下历史新高。其中商业航天发射达到创纪录的 66 次，占全年航天发射次数的三分之二。中国 2025 年商业航天发射完成 50 次，占全年宇航发射总数的 54%。国家航天局局长单忠德说，中国 2026 年商业航天的发射能力稳步提升、科技创新持续增强、产业体量稳定增长，在重复使用运载火箭实现海上、陆地回收双突破。全年完成11次海上发射，形成了陆地为主、海上为辅，陆海协同的航天发射新局面。单忠德说，中国将加快重复使用运载火箭复用飞行和重型运载火箭研制攻关，完善发射、回收、测控保障体系，预计 2027 年全年航天发射次数将突破 100 次，",
+     "source": "Solidot",
+     "zh": "中国在 2026 年完成 99 次发射"
+    },
+    {
+     "title": "主流媒体的评论版面出现越来越多的 AI 生成内容",
+     "link": "https://www.solidot.org/story?sid=86289",
+     "pubDate": "Tue, 29 Dec 2026 21:16:11 +0800",
+     "summary": "美国媒体的观点与评论版面（Op-Ed）出现越来越多的 AI 生成内容。今年夏天，亿万富翁、前对冲基金经理 Stanley Druckenmille 拒绝为一篇投稿给《华尔街日报》的 AI 生成评论《Let the Bond Market Speak》道歉，在读者发现该文的语言风格与大模型如出一辙之后，Druckenmiller 回应说他现在写什么都用 AI，就像做数学题用计算器。那么各大媒体的评论版面有多少内容是由 AI 生成的？对《华盛顿邮报》、《华尔街日报》、《纽约时报》、《金融时报》、《经济学人》和《大西洋月刊》六大媒体发表于 2025 年 9 月 1 日至 2026 年 11 月 19",
+     "source": "Solidot",
+     "zh": "主流媒体的评论版面出现越来越多的 AI 生成内容"
+    },
+    {
+     "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+     "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+     "pubDate": "Tue, 29 Dec 2026 13:00:18 +0000",
+     "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+     "source": "Ars Technica",
+     "zh": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr."
     }
    ]
   },
@@ -1856,6 +1856,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "How long is a new Samsung Galaxy phone actually supposed to last?",
+     "link": "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/",
+     "pubDate": "Tue, 29 Dec 2026 21:00:00 +0000",
+     "summary": "Before you buy a Samsung Galaxy phone, take a look at what the expected lifespan actually is, factoring in both software updates and hardware durability.",
+     "source": "Engadget",
+     "zh": "How long is a new Samsung Galaxy phone actually supposed to last?"
+    },
     {
      "title": "Another leak says the iPhone 18e could gain Camera Control",
      "link": "https://www.gsmarena.com/another_leak_says_the_iphone_18e_could_gain_camera_control-news-76100.php",
@@ -1985,14 +1993,6 @@
      "zh": "Samsung adds hearing aid features to some Galaxy Buds models in the US"
     },
     {
-     "title": "What is considered a mid-range CPU?",
-     "link": "https://www.engadget.com/2355260/what-is-considered-mid-range-cpu/",
-     "pubDate": "Tue, 29 Dec 2026 17:15:00 +0000",
-     "summary": "If you're in the market for a new CPU and want something more mid-range than high-end, you can identify a good option by checking these specs.",
-     "source": "Engadget",
-     "zh": "What is considered a mid-range CPU?"
-    },
-    {
      "title": "Anthropic’s device screening controversy extends to Claude’s Android and iOS apps",
      "link": "https://www.androidauthority.com/claude-device-snooping-3750704/",
      "pubDate": "Tue, 29 Dec 2026 17:10:19 +0000",
@@ -2105,6 +2105,62 @@
    "total": 13,
    "items": [
     {
+     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+     "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+     "pubDate": "Tue, 29 Dec 2026 21:08:46 GMT",
+     "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+     "source": "CNBC",
+     "zh": "Google says attacker stole code of Gemini AI models in cyber breach"
+    },
+    {
+     "title": "Wall Street ends lower while yields rise on holiday-shortened week",
+     "link": "https://seekingalpha.com/news/4687345-wall-street-ends-lower-while-yields-rise-on-holiday-shortened-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 16:07:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Wall Street ends lower while yields rise on holiday-shortened week"
+    },
+    {
+     "title": "美股收盘：三大股指集体收跌",
+     "link": "https://finance.eastmoney.com/news/1351,202612303967283046.html",
+     "pubDate": "Wed, 30 Dec 2026 05:05:10 +0800",
+     "summary": "道指跌0.05%，标普500指数跌0.34%，纳指跌0.61%。 Astera Labs Inc 跌5.31%，美光跌4.54%，Arm Holdings Plc跌3.96%，Reddit跌3.93%， 泰瑞达 跌3.40%。“七姐妹”方面： 亚马逊 跌0.02%， 苹果 跌0.10%， 微软 跌0.41%， 特斯拉 跌0.41%，Meta Platforms跌0.97%， 英伟达 跌1.23%，谷歌跌1.40%。",
+     "source": "东方财富股票",
+     "zh": "美股收盘：三大股指集体收跌"
+    },
+    {
+     "title": "SA analyst warns that market volatility could surge heading into 2027",
+     "link": "https://seekingalpha.com/news/4687342-sa-analyst-warns-that-market-volatility-could-surge-heading-into-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 16:03:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "SA analyst warns that market volatility could surge heading into 2027"
+    },
+    {
+     "title": "美国财政部：截至12月28日 美国政府距离41.1万亿美元的借款上限还有3930亿美元",
+     "link": "https://finance.eastmoney.com/news/1351,202612303967283194.html",
+     "pubDate": "Wed, 30 Dec 2026 04:59:43 +0800",
+     "summary": "美国财政部：截至12月28日，美国政府距离41.1万亿美元的借款上限还有3930亿美元。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国财政部：截至12月28日 美国政府距离41.1万亿美元的借款上限还有3930亿美元"
+    },
+    {
+     "title": "港股IPO“大年”：募资逾4100亿港元，重回全球第二",
+     "link": "https://hk.eastmoney.com/news/11223,202612303967268029.html",
+     "pubDate": "Wed, 30 Dec 2026 04:50:42 +0800",
+     "summary": "12月30日， 芯天下 、 曦华科技 在港交所挂牌，2026年香港IPO市场就此收官。Wind数据显示，2026年港股IPO市场迎来138家公司上市，新股集资额 超4100亿港元 ，以集资额计居 全球第二 ，在历史上也仅次于2010年的约4450亿港元。 纵观2026年这一年，撑起港股IPO规模的是少数超大项目——“A+H”和硬科技板块。另外，港股IPO市场表现分化巨大，尤其是在第四季度骤然“冷热转换”。 市场表现冰火两重天 “我认为这是一场‘冰火两重天’的复苏：头部龙头一票难求，而缺乏核心壁垒的中小项目依然面临严重的流动性折价。”香港证券及 期货 专业总会理事侯思明说。 澳洲会计师公会大中华",
+     "source": "东方财富股票",
+     "zh": "港股IPO“大年”：募资逾4100亿港元，重回全球第二"
+    },
+    {
+     "title": "FDA issues alert on some Boston Scientific Watchman devices",
+     "link": "https://seekingalpha.com/news/4687341-fda-issues-alert-some-boston-scientific-watchman-devices?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 15:49:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "FDA issues alert on some Boston Scientific Watchman devices"
+    },
+    {
      "title": "Former defense chief Mark Esper questions White House Cuba strike case",
      "link": "https://seekingalpha.com/news/4687343-former-defense-chief-mark-esper-questions-white-house-cuba-strike-case?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 29 Dec 2026 15:44:31 -0500",
@@ -2113,52 +2169,36 @@
      "zh": "Former defense chief Mark Esper questions White House Cuba strike case"
     },
     {
-     "title": "国际油价29日下跌",
-     "link": "https://finance.eastmoney.com/news/1351,202612303967277938.html",
-     "pubDate": "Wed, 30 Dec 2026 04:30:03 +0800",
-     "summary": "截至当天收盘，纽约商品交易所2月交货的轻质原油 期货 价格下跌96美分，收于每桶78.93美元，跌幅为1.2%；2月交货的伦敦布伦特原油 期货 价格下跌78美分，收于每桶89.37美元，跌幅为0.87%。 （文章来源：新华社）",
+     "title": "沙特方面尚未证实胡塞武装的声明",
+     "link": "https://finance.eastmoney.com/news/1351,202612303967280774.html",
+     "pubDate": "Wed, 30 Dec 2026 04:42:33 +0800",
+     "summary": "沙特方面尚未证实胡塞武装的声明。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
-     "zh": "国际油价29日下跌"
+     "zh": "沙特方面尚未证实胡塞武装的声明"
+    },
+    {
+     "title": "也门胡塞武装称：其袭击了沙特阿拉伯纳季兰和吉赞的储能设施",
+     "link": "https://finance.eastmoney.com/news/1351,202612303967280612.html",
+     "pubDate": "Wed, 30 Dec 2026 04:42:16 +0800",
+     "summary": "也门胡塞武装称，其袭击了沙特阿拉伯纳季兰和吉赞的储能设施。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "也门胡塞武装称：其袭击了沙特阿拉伯纳季兰和吉赞的储能设施"
+    },
+    {
+     "title": "泽连斯基：俄罗斯支持古巴的做法“既愤世嫉俗又愚蠢至极”；一些国家“非常高调地捍卫古巴”，但没有向乌克兰提供同样的支持",
+     "link": "https://finance.eastmoney.com/news/11798,202612303967278933.html",
+     "pubDate": "Wed, 30 Dec 2026 04:41:00 +0800",
+     "summary": "综合 CNN、路透社等多家媒体29日报道，乌克兰总统泽连斯基表示，俄罗斯在美国袭击古巴后宣称支持古巴，同时又准备对乌克兰发动“另一次大规模袭击”，这种做法“既愤世嫉俗又愚蠢至极”。 泽连斯基周二表示：“为了和平以及所有人民的正常生活，世界当然需要减少双重标准和犬儒主义，减少炸弹、导弹和战争，更多地运用外交手段和伸张正义。” 周二早些时候，俄罗斯常驻联合国代表表示，莫斯科“断然谴责”美国“蓄意、完全无端且非法使用武力”的行为。“这没有任何正当理由，也绝不可能有任何正当理由。” 泽连斯基在讲话中表示，一些国家“非常高调地捍卫古巴”，但没有向乌克兰提供同样的支持，但他没有指明他指的是哪些国家。 （文",
+     "source": "东方财富股票",
+     "zh": "泽连斯基：俄罗斯支持古巴的做法“既愤世嫉俗又愚蠢至极”；一些国家“非常高调地捍卫古巴”，但没有向乌克兰提供同样的支持"
     },
     {
      "title": "美股三大指数涨跌不一 稀土板块走强 金龙指数跌超3%",
      "link": "https://finance.eastmoney.com/news/1345,202612293967174593.html",
      "pubDate": "Wed, 30 Dec 2026 04:29:21 +0800",
      "summary": "美东时间周二，美股三大指数集体下跌，截至发稿，道琼斯指数涨0.01%，标普500指数跌0.34%， 纳斯达克 综合 指数跌0.64%。 稀土 板块走强，截至发稿，Critical Metals涨19.80%，USA Rare Earth涨2.54%，NioCorp涨1.38%，Ramaco Resources涨1.30%，MP Materials涨1.01%。 中概股整体回调，截至发稿， 纳斯达克 中国金龙指数跌3.79%， 新能源 车企涨跌互现、互联网平台普遍下跌。个股方面，小鹏涨2.81%， 理想汽车 涨0.29%， 蔚来 跌0.20%， 网易 跌0.73%， 腾讯控股 ADR跌1.49%",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "美股三大指数涨跌不一 稀土板块走强 金龙指数跌超3%"
-    },
-    {
-     "title": "美国调整古巴相关空域飞行限制范围",
-     "link": "https://finance.eastmoney.com/news/1351,202612303967277458.html",
-     "pubDate": "Wed, 30 Dec 2026 04:27:59 +0800",
-     "summary": "美国联邦航空局29日发布航行通告，不再限制美国民航航班进入包括古巴首都哈瓦那上空在内的部分空域，但对古巴东部部分空域的禁飞令将持续至美国东部时间30日14时（北京时间31日3时）。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国调整古巴相关空域飞行限制范围"
-    },
-    {
-     "title": "美国联邦航空局表示：哈瓦那飞行情报区飞行禁令持续生效 截止时间为12月30日世界协调时19时",
-     "link": "https://finance.eastmoney.com/news/1351,202612303967277554.html",
-     "pubDate": "Wed, 30 Dec 2026 04:21:54 +0800",
-     "summary": "美国联邦航空局表示，哈瓦那飞行情报区飞行禁令持续生效，截止时间为12月30日世界协调时19时。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国联邦航空局表示：哈瓦那飞行情报区飞行禁令持续生效 截止时间为12月30日世界协调时19时"
-    },
-    {
-     "title": "美元指数29日上涨",
-     "link": "https://finance.eastmoney.com/news/1351,202612303967276693.html",
-     "pubDate": "Wed, 30 Dec 2026 04:17:15 +0800",
-     "summary": "衡量美元对六种主要货币的美元指数当天上涨0.38%，在汇市尾市收于106.807。 截至纽约汇市尾市，1欧元兑换1.0624美元，低于前一交易日的1.0671美元；1英镑兑换1.2729美元，低于前一交易日的1.2774美元。 1美元兑换162.75日元，高于前一交易日的162.63日元；1美元兑换0.8687瑞士法郎，高于前一交易日的0.8644瑞士法郎；1美元兑换1.4412加元，高于前一交易日的1.4356加元；1美元兑换10.5670瑞典克朗，高于前一交易日的10.5084瑞典克朗。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "美元指数29日上涨"
-    },
-    {
-     "title": "伊拉克真主党旅秘书长会见伊拉克总理 该组织称会谈取得积极成果",
-     "link": "https://finance.eastmoney.com/news/1351,202612303967276722.html",
-     "pubDate": "Wed, 30 Dec 2026 04:13:44 +0800",
-     "summary": "伊拉克真主党旅秘书长会见伊拉克总理，该组织称会谈取得积极成果。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "伊拉克真主党旅秘书长会见伊拉克总理 该组织称会谈取得积极成果"
     },
     {
      "title": "U.S. 7-year notes draw weakest demand in years at the final 2026 coupon auction",
@@ -2175,38 +2215,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Democrats name Senate committee assignments for 120th Congress"
-    },
-    {
-     "title": "World Acceptance retreats 9% amid S&P SmallCap 600 removal",
-     "link": "https://seekingalpha.com/news/4687331-world-acceptance-retreats-9-amid-sp-smallcap-600-removal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 14:49:28 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "World Acceptance retreats 9% amid S&P SmallCap 600 removal"
-    },
-    {
-     "title": "Whirlpool resumes slide after brief rebound",
-     "link": "https://seekingalpha.com/news/4687332-whirlpool-resumes-slide-after-brief-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 14:47:19 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Whirlpool resumes slide after brief rebound"
-    },
-    {
-     "title": "WhiteFiber extends slide, drops another 10%",
-     "link": "https://seekingalpha.com/news/4687330-whitefiber-extends-slide-drops-another-10?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 14:44:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "WhiteFiber extends slide, drops another 10%"
-    },
-    {
-     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-     "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-     "pubDate": "Tue, 29 Dec 2026 19:44:35 GMT",
-     "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-     "source": "CNBC",
-     "zh": "Google says attacker stole code of Gemini AI models in cyber breach"
     },
     {
      "title": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
@@ -2335,14 +2343,6 @@
      "summary": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
      "source": "MarketWatch",
      "zh": "Want to work less but not ready to retire? Here’s how to make the shift."
-    },
-    {
-     "title": "Trump’s reckless trifecta of wars of choice",
-     "link": "https://www.ft.com/content/9888b46f-2f49-4f82-b2ef-042278aa6edc?syn-25a6b1a6=1",
-     "pubDate": "Tue, 29 Dec 2026 17:40:36 GMT",
-     "summary": "Attacks on Cuba breach international law and give cover to Moscow and Beijing",
-     "source": "Financial Times",
-     "zh": "Trump’s reckless trifecta of wars of choice"
     }
    ]
   },

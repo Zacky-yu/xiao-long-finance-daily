@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/30 02:12:07",
+ "generated_at": "2026/12/30 02:17:51",
  "recent_days": 7,
  "industries": [
   {
@@ -441,28 +441,12 @@
      "zh": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)"
     },
     {
-     "title": "Silicon carbide UV single-photon detector with record-low dark count rate",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nanjing-281226.shtml",
-     "pubDate": "Mon, 28 Dec 2026 18:56:42 GMT",
-     "summary": "At the 72nd annual IEEE International Electron Devices Meeting (IEDM 2026) in San Francisco, CA, USA (12–16 December), researchers at Nanjing University and Hefei Laboratory in China presented a silicon carbide (SiC) ultraviolet single-photon avalanche diode (SPAD) with more than a 100-fold reductio",
-     "source": "Semiconductor Today",
-     "zh": "Silicon carbide UV single-photon detector with record-low dark count rate"
-    },
-    {
      "title": "Post-Quantum Cryptography in the Hardware Root of Trust",
      "link": "https://semiwiki.com/security/377704-post-quantum-cryptography-in-the-hardware-root-of-trust/",
      "pubDate": "Mon, 28 Dec 2026 18:00:19 +0000",
      "summary": "Premise. Post-quantum cryptography (PQC) has to be built into the hardware root of trust, and the decision belongs to designs that are in progress now. U.S. guidance issued in December 2026 calls for a faster migration, and the root of trust is the one part of a system that cannot be patched after i",
      "source": "SemiWiki",
      "zh": "Post-Quantum Cryptography in the Hardware Root of Trust"
-    },
-    {
-     "title": "New model predicts how GaN grows along boundary between liquid metal and solid crystal",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/universityofmichigan-281226.shtml",
-     "pubDate": "Mon, 28 Dec 2026 16:53:37 GMT",
-     "summary": "In findings that are said to help to solve a major challenge in semiconductor manufacturing, a new computational framework predicts how gallium nitride (GaN) crystals grow along the boundary between liquid metal and solid crystal, according to a University of Michigan Engineering-led study (‘The rol",
-     "source": "Semiconductor Today",
-     "zh": "New model predicts how GaN grows along boundary between liquid metal and solid crystal"
     },
     {
      "title": "China’s AI Agents Take on Chip Verification, Challenging U.S. EDA Dominance",
@@ -489,12 +473,28 @@
      "zh": "The Top 5 Semiconductor Stories of 2026"
     },
     {
-     "title": "Fraunhofer IAF contributes InGaAs-mHEMT-based circuits and modules to Open6GHub",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/fraunhoferiaf-281226.shtml",
-     "pubDate": "Mon, 28 Dec 2026 10:21:54 GMT",
-     "summary": "Fraunhofer Institute for Applied Solid State Physics IAF of Freiburg, Germany has developed circuits and modules for terahertz (THz) radio links based on its proprietary indium gallium arsenide (InGaAs) metamorphic high-electron-mobility transistor (mHEMT) technology...",
-     "source": "Semiconductor Today",
-     "zh": "Fraunhofer IAF contributes InGaAs-mHEMT-based circuits and modules to Open6GHub"
+     "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
+     "link": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/",
+     "pubDate": "Mon, 28 Dec 2026 09:15:42 +0000",
+     "summary": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure. The post From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement"
+    },
+    {
+     "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+     "link": "https://spectrum.ieee.org/analog-ai-chips",
+     "pubDate": "Sat, 26 Dec 2026 15:00:02 +0000",
+     "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI i",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "Power-Hungry Data Centers Welcome Analog Chips in 2027"
+    },
+    {
+     "title": "What Do You Want to Build This Holiday?",
+     "link": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
+     "pubDate": "Thu, 24 Dec 2026 17:16:22 +0000",
+     "summary": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp. The post What Do You Want to Build This Holiday? appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "What Do You Want to Build This Holiday?"
     }
    ]
   },
@@ -742,7 +742,7 @@
      "pubDate": "Tue, 29 Dec 2026 01:58:50 +0000",
      "summary": "New patent drawings have emerged in Vietnam showing what could be a new Ferrari hypercar just in time for the Italian automaker’s 80th anniversary – and the futuristic-looking machine appears to have something conspicuously missing: exhaust pipes . more…",
      "source": "Electrek",
-     "zh": "Patent drawings may show the next Ferrari EV – and it is NOTHING like the Luce"
+     "zh": "专利图可能会展示下一代法拉利电动汽车——它与 Luce 完全不同"
     },
     {
      "title": "Leapmotor reportedly in talks with CATL on battery swap for premium models",
@@ -766,7 +766,7 @@
      "pubDate": "Mon, 28 Dec 2026 19:22:55 +0000",
      "summary": "Leapmotor announced that it hit 1 million sales this year, up 46% from last year.",
      "source": "InsideEVs",
-     "zh": "Leapmotor Was A Tiny Chinese Startup. Now It Has A Partnership With Stellantis And A Million Annual Sales"
+     "zh": "零跑汽车是一家小型中国初创公司。现与 Stellantis 合作，年销售额达 100 万"
     },
     {
      "title": "Every New Electric Car Coming To The U.S. In 2027, From A $30,000 Ford To A $560,000 Ferrari",
@@ -790,7 +790,7 @@
      "pubDate": "Wed, 23 Dec 2026 19:27:01 +0000",
      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
      "source": "TechCrunch Transport",
-     "zh": "Tesla delivers its first Cybercab to a private customer"
+     "zh": "特斯拉向私人客户交付第一辆 Cyber​​cab"
     },
     {
      "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
@@ -814,7 +814,7 @@
      "pubDate": "Tue, 29 Dec 2026 12:00:00 -0600",
      "summary": "Electrical grids around the globe continue to suffer from transmission losses due to inefficiencies and underinvestment in upgrades, resulting in significant power losses during delivery. Transmission losses are the electrical energy lost, mostly as heat, as power travels across the grid. These loss",
      "source": "OilPrice",
-     "zh": "The Trillion-Dollar Race to Fix the World’s Power Grids"
+     "zh": "修复世界电网的万亿美元竞赛"
     },
     {
      "title": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
@@ -838,7 +838,7 @@
      "pubDate": "Tue, 29 Dec 2026 10:30:00 -0600",
      "summary": "The Dangote refinery in Nigeria, Africa’s newest and largest by capacity, is increasingly relying on domestically sourced crude oil, the latest data by the Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) showed. Crude oil receipts by all active domestic refineries inched do",
      "source": "OilPrice",
-     "zh": "Dangote Refinery Increasingly Relies on Domestic Nigerian Crude"
+     "zh": "丹格特炼油厂越来越依赖尼日利亚国内原油"
     },
     {
      "title": "The Order Book Behind Canada’s Factory-Built Housing",
@@ -878,7 +878,7 @@
      "pubDate": "Tue, 29 Dec 2026 14:00:00 +0000",
      "summary": "Industry experts expect battery-led sales, service revenue, virtual power plants and artificial intelligence to reshape the US residential solar market in 2027, while weak demand, installer failures and financing constraints continue to weigh on the sector. The post US residential solar market faces",
      "source": "pv magazine",
-     "zh": "US residential solar market faces another year of consolidation"
+     "zh": "美国住宅太阳能市场又面临一年的整合"
     },
     {
      "title": "The PV Review, 2026: Global inverter industry redrawn by policy upheaval and regional reshoring",
@@ -886,7 +886,7 @@
      "pubDate": "Tue, 29 Dec 2026 14:00:00 +0000",
      "summary": "This year inverters became an instrument of industrial policy and a matter of national security.",
      "source": "PV Tech",
-     "zh": "The PV Review, 2026: Global inverter industry redrawn by policy upheaval and regional reshoring"
+     "zh": "2026 年光伏评论：政策动荡和区域回流重塑全球逆变器行业"
     },
     {
      "title": "Hitachi, Kyoto University build AI platform for lead-free perovskites",
@@ -926,7 +926,7 @@
      "pubDate": "Tue, 29 Dec 2026 10:00:00 +0000",
      "summary": "UK solar broke new records in 2026 as government auctions secured 4.9 GW of capacity, rooftop installations surged and balcony PV became legal across Great Britain. The arrival of plug-in solar opened new opportunities for households, while large solar-plus-storage projects and growing battery adopt",
      "source": "pv magazine",
-     "zh": "Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market"
+     "zh": "2026 年太阳能年鉴：英国太阳能打破记录，阳台光伏开辟新市场"
     },
     {
      "title": "‘This year was a small hiccup’ – ISC Konstanz head on optimism and technology shifts",
@@ -958,7 +958,7 @@
      "pubDate": "Tue, 29 Dec 2026 07:05:20 +0000",
      "summary": "I WAS in China in the middle of “airpocalypse” in 2013. The stamp on my passport read November 2013, landing in Beijing then taking a train to Anhui. I was with Dr. Si-Chung Chang, then CEO of what was going to be Chery Motors Philippines, Inc. We were headed to ... [continued] The post How Choking ",
      "source": "CleanTechnica",
-     "zh": "How Choking Megacities Made China the World’s EV Superpower"
+     "zh": "令人窒息的大城市如何让中国成为世界电动汽车超级大国"
     },
     {
      "title": "Elon Musk’s Hilarious Statements on BYD in 2011",
@@ -974,7 +974,7 @@
      "pubDate": "Tue, 29 Dec 2026 04:53:58 +0000",
      "summary": "At briefings held for European and U.S. investors from September to November, Toyota presented the development status of the core technologies bringing its multi-pathway approach to life—spanning battery electric vehicles (BEVs) and next-generation batteries, hybrid electric vehicles (HEVs), and fue",
      "source": "CleanTechnica",
-     "zh": "Tech Development at Toyota: Batteries & Powertrains"
+     "zh": "丰田的技术开发：电池和动力系统"
     },
     {
      "title": "Q&A on 2027 Nissan LEAF — $35,190",
@@ -1014,7 +1014,7 @@
      "pubDate": "Thu, 24 Dec 2026 14:00:00 +0000",
      "summary": "2026 saw marginal growth, or even a contraction, in capacity additions, as the business case for new solar deployments struggled.",
      "source": "PV Tech",
-     "zh": "The PV Review, 2026: High prices, low deployment and company shutdowns highlight uncertain solar financial dynamics"
+     "zh": "2026 年光伏评论：高价格、低部署和公司关闭凸显了太阳能金融动态的不确定性"
     },
     {
      "title": "Cybersecurity and balcony solar lead PV Tech’s top ten stories of 2026",
@@ -1022,7 +1022,7 @@
      "pubDate": "Thu, 24 Dec 2026 11:35:00 +0000",
      "summary": "As the year comes to an end, we bring you a recap of the most-read stories in 2026 covering cybersecurity, balcony solar and data centres.",
      "source": "PV Tech",
-     "zh": "Cybersecurity and balcony solar lead PV Tech’s top ten stories of 2026"
+     "zh": "网络安全和阳台太阳能引领 PV Tech 2026 年十大故事"
     },
     {
      "title": "Canary Media’s most-read stories of 2026",
@@ -1030,7 +1030,7 @@
      "pubDate": "Thu, 24 Dec 2026 03:30:00 -0500",
      "summary": "Canary Media published hundreds of stories this year, but readers like you loved 10 of them more than the rest. From balcony solar updates to charts, charts, and more charts, here are our most-read stories of 2026. 10. Balcony solar is taking state legislatures by storm If 2026 was the year of anyth",
      "source": "Canary Media",
-     "zh": "Canary Media’s most-read stories of 2026"
+     "zh": "Canary Media 2026 年阅读次数最多的故事"
     },
     {
      "title": "Upstream integration to take centre stage in India’s next solar manufacturing phase in 2027",
@@ -1046,7 +1046,7 @@
      "pubDate": "Thu, 24 Dec 2026 07:09:39 +0000",
      "summary": "Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.",
      "source": "Energy Storage News",
-     "zh": "Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics"
+     "zh": "年度回顾：TWAICE 探讨 BESS 行业电池分析方法的转变"
     }
    ]
   },
@@ -1086,7 +1086,7 @@
      "pubDate": "Tue, 29 Dec 2026 05:30:00 +0000",
      "summary": "“I think we’re getting closer to talking about dementia for what it is: a problem of the mind,” writes Jason Karlawish.",
      "source": "STAT News",
-     "zh": "Opinion: STAT+: Why I’m so hopeful about the future of dementia"
+     "zh": "意见：STAT+：为什么我对痴呆症的未来如此充满希望"
     },
     {
      "title": "Former HHS spokesperson calls Trump administration 'a joke'",
@@ -1190,7 +1190,7 @@
      "pubDate": "Tue, 29 Dec 2026 17:56:06 +0000",
      "summary": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 5:28 p.m. PST (8:28 p.m. EST / 0128 UTC).",
      "source": "Spaceflight Now",
-     "zh": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force"
+     "zh": "现场报道：SpaceX 猎鹰 9 号将为美国太空部队发射数据卫星"
     },
     {
      "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
@@ -1238,15 +1238,7 @@
      "pubDate": "Tue, 29 Dec 2026 13:00:00 +0000",
      "summary": "In 2026, SpaceX caught both stages of its Starship megarocket, went public and made more money from AI than from rockets and satellites.",
      "source": "Space.com",
-     "zh": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026"
-    },
-    {
-     "title": "The top 10 astronomical discoveries of 2026",
-     "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
-     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
-     "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
-     "source": "Space.com",
-     "zh": "The top 10 astronomical discoveries of 2026"
+     "zh": "SpaceX 变成了什么？埃隆·马斯克 (Elon Musk) 的公司在 2026 年发生了怎样的变革"
     },
     {
      "title": "Watch live as 2 astronauts finish coolant pump fix on ISS  spacewalk today",
@@ -1255,6 +1247,14 @@
      "summary": "Two astronauts will perform the third in a series of three spacewalks to replace a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
      "source": "Space.com",
      "zh": "Watch live as 2 astronauts finish coolant pump fix on ISS  spacewalk today"
+    },
+    {
+     "title": "The top 10 astronomical discoveries of 2026",
+     "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
+     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
+     "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
+     "source": "Space.com",
+     "zh": "The top 10 astronomical discoveries of 2026"
     },
     {
      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
@@ -1881,6 +1881,14 @@
    "total": 7,
    "items": [
     {
+     "title": "Why your GoPro Webcam app won't open and how to fix it",
+     "link": "https://www.engadget.com/2349461/why-gopro-webcam-app-wont-open-fixes/",
+     "pubDate": "Tue, 29 Dec 2026 18:00:00 +0000",
+     "summary": "These fixes can prod GoPro's Webcam app into working again when it won't open. The camera app has some inherent limitations to know about, though.",
+     "source": "Engadget",
+     "zh": "Why your GoPro Webcam app won't open and how to fix it"
+    },
+    {
      "title": "The meaning behind the little arrow icons on your Android phone",
      "link": "https://www.engadget.com/2355523/little-arrow-icons-meaning-android-phone/",
      "pubDate": "Tue, 29 Dec 2026 17:45:00 +0000",
@@ -1975,14 +1983,6 @@
      "summary": "As annoying as it is when wireless Apple CarPlay suddenly disconnects, it isn't without explanation. Several culprits can cause disruption.",
      "source": "Engadget",
      "zh": "Here's the real reason why Apple CarPlay cuts out in some areas"
-    },
-    {
-     "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
-     "link": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
-     "pubDate": "Tue, 29 Dec 2026 16:40:41 +0000",
-     "summary": "The company says fewer than 10 percent of Claude Desktop users on personal plans were enrolled in the test.",
-     "source": "Engadget",
-     "zh": "Anthropic removes device fingerprinting code from Claude apps following public backlash"
     },
     {
      "title": "Samsung wants to make Galaxy phones smarter, but our readers just want them to last longer",
@@ -2135,6 +2135,14 @@
      "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
      "source": "MarketWatch",
      "zh": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027."
+    },
+    {
+     "title": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
+     "link": "https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1",
+     "pubDate": "Tue, 29 Dec 2026 18:00:09 GMT",
+     "summary": "The incoming opposition majority in Congress has no sure-fire way to halt strikes until a budget showdown in mid-March, analysts say",
+     "source": "Financial Times",
+     "zh": "Democrats have limited options to quickly halt Trump’s Cuba campaign"
     },
     {
      "title": "马斯克要把“星链”搬上月球！SpaceX申请部署605颗卫星，打造地月高速通信网络",
@@ -2359,14 +2367,6 @@
      "summary": "美国房地产市场正在经历一场不易察觉的调整。尽管名义房价仍在缓慢上涨，但通胀正在持续侵蚀房产的实际价值，而高企的抵押贷款利率则令住房交易陷入冰冻。 美东时间12月29日周二，美国联邦住房金融局（FHFA）公布的数据显示， 10月美国房价指数环比意外下跌0.6%，远逊于市场预期的上涨0.1%，9月数据由持平上修至上涨0.1%。同比来看，10月房价仅上涨1.5%。 与此同时，美国10月S&P Cotality Case-Shiller 20座大城市房价指数同比上涨2.45%，略高于预期的2.4%，但较前值2.56%有所放缓。季调后环比上涨0.17%，高于预期的0.03%和前值的0.13%。 据Tra",
      "source": "华尔街见闻",
      "zh": "美国楼市降温：10月FHFA房价意外下跌0.6%，实际房价连续17个月下跌"
-    },
-    {
-     "title": "美国餐饮业陷入破产潮！申请破产保护数量超过疫情时期，大批品牌濒临破产",
-     "link": "https://wallstreetcn.com/articles/3789158",
-     "pubDate": "Tue, 29 Dec 2026 23:28:02 +0800",
-     "summary": "美国餐饮业正面临需求走弱、成本高企和融资昂贵的多重挤压，破产压力已超过疫情时期，高负债连锁企业的经营困境仍在加深。 据彭博报道， 截至今年年底，美国餐饮运营商的Chapter 11破产保护申请数量已超过疫情时期水平，数百家餐厅门店被卷入破产程序，涉及主要连锁品牌和区域特许经营商。 餐饮行业顾问Aaron Allen警告称，“有很多品牌正处于破产边缘”。他预计，2027年的Chapter 11申请量将跻身过去30年最高的五个年份之列。 对投资者而言，餐饮企业的经营缓冲空间正在持续收窄。多年涨价后，消费者的价格承受能力接近极限，企业难以继续通过提价转嫁成本，高负债连锁品牌面临的压力尤为突出。 客流",
-     "source": "华尔街见闻",
-     "zh": "美国餐饮业陷入破产潮！申请破产保护数量超过疫情时期，大批品牌濒临破产"
     }
    ]
   },

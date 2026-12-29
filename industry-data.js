@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/29 08:12:15",
+ "generated_at": "2026/12/29 08:31:54",
  "recent_days": 7,
  "industries": [
   {
@@ -258,52 +258,52 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
-     "title": "Taiwan memory firms Winbond, ESMT, Innodisk report cyber incidents",
-     "link": "https://www.digitimes.com/news/a20261228PD234/taiwan-cybersecurity-supply-chain-esmt-innodisk.html",
-     "pubDate": "Mon, 28 Dec 2026 23:59:49 GMT",
-     "summary": "Three companies in Taiwan's memory supply chain have disclosed cybersecurity incidents within a week, with one confirming a data leak and another reporting unauthorized access to employee information. Winbond Electronics, Elite Semiconductor Microelectronics Technology (ESMT) and Innodisk each said ",
+     "title": "Tencent seeks AI chip deal with Enflame through 2028",
+     "link": "https://www.digitimes.com/news/a20261228VL220/tencent-2028-2027-nvidia-chips.html",
+     "pubDate": "Tue, 29 Dec 2026 00:18:12 GMT",
+     "summary": "Tencent Holdings is seeking to secure supplies of artificial intelligence (AI) accelerators from Chinese chipmaker Enflame Technology through 2028 as tightening US export controls threaten access to Nvidia products.",
      "source": "DIGITIMES",
-     "zh": "Taiwan memory firms Winbond, ESMT, Innodisk report cyber incidents"
+     "zh": "Tencent seeks AI chip deal with Enflame through 2028"
     },
     {
-     "title": "Scammers to exploit trust in AI tools in 2027, Trend Micro unit warns",
-     "link": "https://www.digitimes.com/news/a20261229PD202/trend-micro-cybersecurity-taiwan-business-2027.html",
-     "pubDate": "Mon, 28 Dec 2026 23:36:43 GMT",
-     "summary": "Scammers are expected to hide behind the AI tools, platforms and services that people already trust in 2027, according to consumer digital risk predictions released on December 28 by TrendLife, a Trend Micro business unit. Impersonation and enticement tactics will be familiar, but AI will help fraud",
+     "title": "Analysis: China needs its own ASML, US chip curbs won't wait",
+     "link": "https://www.digitimes.com/news/a20261228VL213/donald-trump-asml-taiwan-equipment-beijing.html",
+     "pubDate": "Tue, 29 Dec 2026 00:17:57 GMT",
+     "summary": "Donald Trump says new export controls make an attack on Taiwan \"inevitable\". The likelier result is a faster Chinese drive for homegrown chip equipment, with rare earths as leverage while it catches up.",
      "source": "DIGITIMES",
-     "zh": "Scammers to exploit trust in AI tools in 2027, Trend Micro unit warns"
+     "zh": "Analysis: China needs its own ASML, US chip curbs won't wait"
     },
     {
-     "title": "Samsung to launch 1,100Hz Odyssey G6 gaming monitor in Taiwan in January",
-     "link": "https://www.digitimes.com/news/a20261229PD204/samsung-gaming-monitor-msi-asus.html",
-     "pubDate": "Mon, 28 Dec 2026 23:35:55 GMT",
-     "summary": "Samsung Electronics said on December 28 that it will launch a new 27-inch Odyssey G6 gaming monitor in Taiwan in January 2027. The company describes the model as the world's first 27-inch gaming monitor to support a refresh rate of up to 1,100Hz at HD resolution.",
+     "title": "Taiwanese IPC makers eye continued growth in 2027 on semiconductors, defense and physical AI",
+     "link": "https://www.digitimes.com/news/a20261228PD222/ipc-growth-2027-revenue-expansion.html",
+     "pubDate": "Tue, 29 Dec 2026 00:17:42 GMT",
+     "summary": "Driven by physical AI and semiconductor capacity expansion, Taiwanese industrial PC (IPC) makers are broadly expected to see stronger performance in 2026, with total revenue forecast by DIGITIMES to exceed NT$400 billion (US$12.1 billion). Revenue growth in the second half is expected to top 40%, wh",
      "source": "DIGITIMES",
-     "zh": "Samsung to launch 1,100Hz Odyssey G6 gaming monitor in Taiwan in January"
+     "zh": "Taiwanese IPC makers eye continued growth in 2027 on semiconductors, defense and physical AI"
     },
     {
-     "title": "Oppo launches Reno 17 and wearables as 2027 phone competition intensifies",
-     "link": "https://www.digitimes.com/news/a20261229PD205/oppo-2027-competition-taiwan-design.html",
-     "pubDate": "Mon, 28 Dec 2026 23:35:13 GMT",
-     "summary": "Oppo launched its Reno 17 smartphones in Taiwan on December 28, along with the Watch 5 and other wearables, as it looks to new products, clearer positioning and AI features to lift sales. The launch comes as the company is expected to offer fewer low- to mid-range models in 2027 and ship fewer phone",
+     "title": "Arm sees agentic AI accelerating CPU demand, with pace of deployment key",
+     "link": "https://www.digitimes.com/news/a20261228PD221/arm-demand-cpu-2027-technology.html",
+     "pubDate": "Tue, 29 Dec 2026 00:17:30 GMT",
+     "summary": "Arm recently released its predictions for the top 10 AI and technology trends for 2027 and beyond, naming agentic AI as a force that will speed up growth in CPU demand.",
      "source": "DIGITIMES",
-     "zh": "Oppo launches Reno 17 and wearables as 2027 phone competition intensifies"
+     "zh": "Arm sees agentic AI accelerating CPU demand, with pace of deployment key"
     },
     {
-     "title": "Taiwan seeks microgrid and power research to support AI data centers",
-     "link": "https://www.digitimes.com/news/a20261229PD206/data-taiwan-nstc-electricity-development.html",
-     "pubDate": "Mon, 28 Dec 2026 23:34:26 GMT",
-     "summary": "Taiwan's National Science and Technology Council (NSTC) is asking researchers to develop microgrid, power conversion and energy storage technologies as AI data centers drive up electricity demand and more operators look to supply their own power.",
+     "title": "Nvidia's share of HBM demand set to fall below 50% in 2027",
+     "link": "https://www.digitimes.com/news/a20261228VL224/hbm-nvidia-2027-demand-samsung.html",
+     "pubDate": "Tue, 29 Dec 2026 00:16:56 GMT",
+     "summary": "Nvidia's share of global high-bandwidth memory (HBM) demand is forecast to fall below 50% in 2027 as rival artificial intelligence (AI) chip developers expand purchases, creating an opportunity for Samsung Electronics to overtake SK Hynix in HBM shipments.",
      "source": "DIGITIMES",
-     "zh": "Taiwan seeks microgrid and power research to support AI data centers"
+     "zh": "Nvidia's share of HBM demand set to fall below 50% in 2027"
     },
     {
-     "title": "Anthropic's AI agents raise fresh questions about human oversight",
-     "link": "https://www.digitimes.com/news/a20261229PD201/anthropic-monitor-openai.html",
-     "pubDate": "Mon, 28 Dec 2026 23:29:37 GMT",
-     "summary": "AI agents are expanding across major technology companies, but new observations at Anthropic suggest their growing autonomy may outpace human oversight. The findings have implications for organizations worldwide that rely on agents to access systems, coordinate work, and make decisions on humans' be",
+     "title": "CXMT wins a Pentagon reprieve, but US chip tool curbs threaten its DRAM expansion",
+     "link": "https://www.digitimes.com/news/a20261229VL203/cxmt-dram-chips-military-hesai.html",
+     "pubDate": "Tue, 29 Dec 2026 00:16:51 GMT",
+     "summary": "The Pentagon is removing CXMT, China's largest maker of DRAM memory chips, from its list of companies accused of aiding the Chinese military, according to a Federal Register notice filed on Monday. Investors read it as a win for a fast-growing rival: Micron and the US-listed shares of SK Hynix fell ",
      "source": "DIGITIMES",
-     "zh": "Anthropic's AI agents raise fresh questions about human oversight"
+     "zh": "CXMT wins a Pentagon reprieve, but US chip tool curbs threaten its DRAM expansion"
     },
     {
      "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
@@ -552,6 +552,54 @@ window.INDUSTRY_DATA = {
      "summary": "Ion uses fiber-optic shape-sensing technology to navigate the lung’s intricate airways, helping physicians biopsy and pinpoint tiny tumors. The post Finding tiny lung tumors is just the beginning for Intuitive’s Ion robot appeared first on The Robot Report .",
      "source": "The Robot Report",
      "zh": "Finding tiny lung tumors is just the beginning for Intuitive’s Ion robot"
+    },
+    {
+     "title": "Trains, brains and the politics of electricity: Canopy Compute and the AI revolution",
+     "link": "https://roboticsandautomationnews.com/2026/12/23/trains-brains-and-the-politics-of-electricity-canopy-compute-and-the-ai-revolution/109254/",
+     "pubDate": "Wed, 23 Dec 2026 20:23:16 +0000",
+     "summary": "One of the privileges of working as a journalist in London is the opportunity to visit a few of the many magnificent old buildings in the city, usually when invited to some illustrious event that I might otherwise have little reason to attend. (See video below.) Walking out of Westminster Undergroun",
+     "source": "Robotics & Automation",
+     "zh": "Trains, brains and the politics of electricity: Canopy Compute and the AI revolution"
+    },
+    {
+     "title": "Who Holds Negligent Parties Fully Accountable for Your Injuries?",
+     "link": "https://roboticsandautomationnews.com/2026/12/23/who-holds-negligent-parties-fully-accountable-for-your-injuries/109386/",
+     "pubDate": "Wed, 23 Dec 2026 17:16:28 +0000",
+     "summary": "For many families, an injury changes far more than one day. It can disrupt paychecks, school runs, sleep, and the simple comfort of feeling safe. Harm can follow a car crash, a fall, a medical error, a dog bite, or a dangerous job. In New York, 217 workers suffered fatal injuries in 2024, and transp",
+     "source": "Robotics & Automation",
+     "zh": "Who Holds Negligent Parties Fully Accountable for Your Injuries?"
+    },
+    {
+     "title": "The Hidden Costs of Picking the Wrong Forklift Rental Service",
+     "link": "https://roboticsandautomationnews.com/2026/12/23/the-hidden-costs-of-picking-the-wrong-forklift-rental-service/109385/",
+     "pubDate": "Wed, 23 Dec 2026 17:13:21 +0000",
+     "summary": "A forklift rental can look affordable on paper, yet the wrong machine or contract can disrupt a shift and increase expenses well beyond the quoted rate. Capacity, operating conditions, delivery timing, and maintenance arrangements all affect what a rental actually costs. A careful comparison helps a",
+     "source": "Robotics & Automation",
+     "zh": "The Hidden Costs of Picking the Wrong Forklift Rental Service"
+    },
+    {
+     "title": "Beyond the Factory Floor: The Growing Role of Enterprise Software in Industrial Automation",
+     "link": "https://roboticsandautomationnews.com/2026/12/23/beyond-the-factory-floor-the-growing-role-of-enterprise-software-in-industrial-automation/109384/",
+     "pubDate": "Wed, 23 Dec 2026 17:10:17 +0000",
+     "summary": "Enterprise software shapes industrial automation through production data, updates and integrations, making software change a factory-floor reliability concern.",
+     "source": "Robotics & Automation",
+     "zh": "Beyond the Factory Floor: The Growing Role of Enterprise Software in Industrial Automation"
+    },
+    {
+     "title": "EU adopts around 800 harmonized machinery standards ahead of new regulations",
+     "link": "https://roboticsandautomationnews.com/2026/12/23/eu-adopts-around-800-harmonized-machinery-standards-ahead-of-new-regulations/109371/",
+     "pubDate": "Wed, 23 Dec 2026 15:51:04 +0000",
+     "summary": "The European Commission has adopted an implementing decision covering around 800 harmonized standards to help manufacturers meet the safety requirements of the European Union’s new Machinery Regulation. The decision was adopted on December 16, with its publication in the Official Journal of the Euro",
+     "source": "Robotics & Automation",
+     "zh": "EU adopts around 800 harmonized machinery standards ahead of new regulations"
+    },
+    {
+     "title": "Munters to sell foodtech business to farm automation specialist Big Dutchman for SEK 2.7 billion",
+     "link": "https://roboticsandautomationnews.com/2026/12/23/munters-to-sell-foodtech-business-to-farm-automation-specialist-big-dutchman-for-sek-2-7-billion/109370/",
+     "pubDate": "Wed, 23 Dec 2026 15:48:00 +0000",
+     "summary": "Swedish climate control technology company Munters has signed a binding agreement to sell its foodtech business, operating under the Speria brand, to German farm automation specialist Big Dutchman at an enterprise value of SEK 2.7 billion (approximately $256.83 million), on a cash- and debt-free bas",
+     "source": "Robotics & Automation",
+     "zh": "Munters to sell foodtech business to farm automation specialist Big Dutchman for SEK 2.7 billion"
     },
     {
      "title": "The Top 5 Robotics Stories of 2026",
@@ -1626,6 +1674,46 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "财富的算术：最贵的代价，往往没有价签",
+     "link": "https://www.huxiu.com/article/4917857.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 08:27:50 +0800",
+     "summary": "本文作者：刘劲（刘劲系长江商学院会计与金融学教授、投资研究部主任），题图来自：视觉中国 财富是怎么积累的？道理并不复杂：收益减去成本。人人都会算账，但在财富这笔账上，大多数人只算了一半。 收益这一栏，人们通常记得很清楚：工资多少、头衔多大、认识了哪些新朋友。成本这一栏却常常空着，因为很多成本看不见、来得晚，或者分摊在许多人身上，以至于无人察觉。中国人讲&ldquo;舍得&rdquo;，有舍才有得。但真正算账时，我们往往只说得清&ldquo;得&rdquo;了什么，却说不清&ldquo;舍&rdquo;了什么。个人如此，企业如此，政府也一样。 舍与得：一切成本都是机会成本 孟子说：&ldquo;",
+     "source": "虎嗅",
+     "zh": "财富的算术：最贵的代价，往往没有价签"
+    },
+    {
+     "title": "微软CEO的年终发文：别让后人听我们吐槽，AI时代究竟有多糟糕",
+     "link": "https://www.huxiu.com/article/4917861.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 08:26:27 +0800",
+     "summary": "本文来自微信公众号： 混沌学园 ，作者：混的Z 2026年的最后几天，又到全平台发“年终总结”的时候了。而这一年的每个总结几乎都离不开“技术”的身影：token（词元）、AI、Agent、古法手搓、全民过日子、大睡理论...... 就在这片喧嚣与未知里，12月27日晚，微软CEO萨提亚·纳德拉在X上发了一篇岁末长文，《属于在世者的黄金时代》，引发全网刷屏。 他没有谈「算力集群」，也没有测「模型跑分」，反而在开头写了一句：一个给我们留下了黄金宝藏的时代，对活在其中的人来说，未必是黄金时代。 翻译后的原文 最近，我一直在读阿达·帕尔默（Ada Palmer）的《发明文艺复兴：黄金时代的神话》。 这",
+     "source": "虎嗅",
+     "zh": "微软CEO的年终发文：别让后人听我们吐槽，AI时代究竟有多糟糕"
+    },
+    {
+     "title": "2027年AI会十倍加速，最重要的事情是……",
+     "link": "https://www.huxiu.com/article/4917859.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 08:18:22 +0800",
+     "summary": "本文来自微信公众号： TOP创新区研究院 ，作者：AI研究组 2026年9月，OpenAI放出一万个AI智能体，并行跑了88个小时，把纳维–斯托克斯方程的存在性与光滑性问题给解了。 这道题1822年出，2000年入选千禧年大奖难题，悬赏一百万美元，人类两百年没啃动，机器一出手，只用了三天半。 旋转流体漩涡解法、OpenAI 同一个星期，无数个办公室里，打工人第一次打开聊天机器人，让它帮忙把周报写得\"更有抓手一点\"。 一边是两百年数学难题，一边是周报。 大家都说自己活在AI时代，但显然，不是同一个。 2026年12月，Elad Gil发了一篇文章，标题叫， 《2027年AI会十倍加速AI，10X",
+     "source": "虎嗅",
+     "zh": "2027年AI会十倍加速，最重要的事情是……"
+    },
+    {
+     "title": "中国创新药敲定4笔内循环BD，总额突破78亿",
+     "link": "https://www.huxiu.com/article/4917858.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 08:16:49 +0800",
+     "summary": "本文来自微信公众号： 动脉网 ，作者：姚敬，原文标题：《就在刚刚，中国创新药敲定4笔内循环BD，总额突破78亿》 12月28日，三家上市公司同时公告达成新的BD合作，分别是益方生物与江苏先声，神州细胞与云顶新耀以及复宏汉霖与复星万邦。这都是国内创新药企之间的商业化合作，创新药研发的商业化分工正在重排。 当天，益方生物披露，前一日已与江苏先声签署两项合作协议，将诺美昔替尼（D-2570）在中国内地的独家商业化权益交给对方。内地合作的首付款为2.5亿元，研发、技术转移和销售里程碑合计不超过12.45亿元。再加上港澳台地区授权对应的5000万元首付款，益方生物在这项合作中获得的首付款合计3亿元。 合",
+     "source": "虎嗅",
+     "zh": "中国创新药敲定4笔内循环BD，总额突破78亿"
+    },
+    {
+     "title": "天味食品“吃定”坛坛香",
+     "link": "https://www.huxiu.com/article/4917856.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 08:12:07 +0800",
+     "summary": "本文来自微信公众号： 斑马消费 ，作者：陈晓京 天味食品持续加码剁椒赛道。半年前，完成对坛坛香科技的控制权收购，日前再次出手进一步巩固对这家剁椒标杆企业的主导权。 坛坛香科技深耕剁椒赛道20余年，既是国内剁椒品类的C端标杆，也是一款辨识度极强的风味大单品。 对天味食品而言，拿下这罐剁椒，仅仅是切入赛道的起点。背后规模庞大、持续向外扩张的湘菜产业，才是它瞄准的广阔市场。 依托坛坛香科技沉淀的风味和供应链基础，搭建川味、湘味双风味矩阵，抓住湘菜连锁化、标准化的产业机遇，掌握湘菜后厨的底层调味资产，才是本次布局更深层的战略意图。 待交易落地后，天味食品如何统筹坛坛香科技的经营，联动剁椒原料、湘式复合",
+     "source": "虎嗅",
+     "zh": "天味食品“吃定”坛坛香"
+    },
+    {
      "title": "软件报价低到离谱，连甲方都受不了了",
      "link": "https://www.huxiu.com/article/4917855.html?f=rss",
      "pubDate": "Tue, 29 Dec 2026 08:08:35 +0800",
@@ -1634,36 +1722,12 @@ window.INDUSTRY_DATA = {
      "zh": "软件报价低到离谱，连甲方都受不了了"
     },
     {
-     "title": "手机“小年”：推新越猛，跌得越惨",
-     "link": "https://www.huxiu.com/article/4917854.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 08:06:24 +0800",
-     "summary": "本文来自微信公众号： 斑马消费 ，作者：任建新 2026年，手机市场迎来“小年”。 1-11月，国内市场手机出货量2.39亿部，同比下降15.2%，下半年下降尤为严重，其中11月单月降幅达30.7%。 手机不好卖，市场推新品节奏明显放缓。前11个月，国内手机新品314款，同比下降33.8%；11月单月降幅高达58.1%。 潮水退去后，才能看出谁在裸泳。OPPO系、vivo系、荣耀推新数量处于第一梯队，荣耀单品牌领先；但正是这三家，市场震荡更为激烈，荣耀更是已经连续几个季度跌出市场前五。苹果推新数量最少，但市场声量最大；华为逆势领跑；小米分一半业务重心给新能源汽车后，在手机市场依旧能扛压。 市场",
-     "source": "虎嗅",
-     "zh": "手机“小年”：推新越猛，跌得越惨"
-    },
-    {
-     "title": "年底复盘，一定要问自己的20个问题",
-     "link": "https://www.huxiu.com/article/4917834.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 08:01:47 +0800",
-     "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，原文标题：《年底复盘，一定要问自己的 20 个问题》 十二月走到尾声的时候，人总会莫名进入，一种很微妙的恍惚状态。 每天还是照常上班、生活，但只要一意识到，这一年只剩下几天了，心里就会突然空落落一下。 而当你试着，回忆过去这一年，往往又会发现，记忆糊成了一团。 好像每天都很忙，忙到连喘口气的时间都不够。但真要让你回答“这一年到底留下了什么”，你又会卡壳，半天答不上来。 我一直觉得，经验本身不会自动变成成长，只有被反思加工过的经验才会。只靠脑子空想，很容易就会掉进模糊的反刍状态，而精准的提问，才能帮大脑切换视角。 今天",
-     "source": "虎嗅",
-     "zh": "年底复盘，一定要问自己的20个问题"
-    },
-    {
      "title": "华硕预告新一代灵耀双屏笔记本：“新一代 DUO”即将到来",
      "link": "https://www.ithome.com/1/048/828.htm",
      "pubDate": "Mon, 28 Dec 2026 23:59:01 GMT",
      "summary": "IT之家 12 月 29 日消息，今天（29 日）凌晨，华硕发布了新一代灵耀双屏（Zenbook DUO）笔记本电脑的预告片。不过，这段视频只让新机短暂露了个面，具体配置、售价和发售日期均未公布。 镜头跟随设计师走进工作室，记录其绘制草图、检查零部件、摆弄原型机的过程，片尾打出一行字：“新一代 DUO 即将到来（A New DUO is coming）。” 据悉，拉斯维加斯当地时间 1 月 5 日下午 3 时，华硕将揭晓新一代灵耀双屏的全部细节。 作为参考，2026 款灵耀双屏配备 两块 14 英寸 3K OLED 屏幕 ，最高支持 144Hz 刷新率，搭载 99Wh 电池和可拆卸键盘，最高可",
      "source": "IT之家",
      "zh": "华硕预告新一代灵耀双屏笔记本：“新一代 DUO”即将到来"
-    },
-    {
-     "title": "周鸿祎、傅盛，谁更懂AI？",
-     "link": "https://www.huxiu.com/article/4917853.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 07:55:36 +0800",
-     "summary": "本文来自微信公众号： 人人都是产品经理 ，作者：怪哥 年底了，周鸿祎又开始预测AI了。 12月28日，周鸿祎发布了2027年十大AI预测。 这让我想起了三年前的一件事。 2024年1月21日，决裂16年的周鸿祎和傅盛首次公开同台。昔日的老冤家，因为AI又坐到了一起。 不过，对于AI接下来的发展，两个人当时就产生了分歧。 三年过去了，正好翻翻两人的预测，看看谁说得更准。 周鸿祎过去三年一共做了38条预测，按照我的评分标准，16条说中了，19条半对半错，3条说错了。 傅盛也没少发表对AI未来发展的判断。 012024年，两人就有了分歧 2024年初，傅盛预测千亿大模型过半将凋零，私有化百亿大模型将",
-     "source": "虎嗅",
-     "zh": "周鸿祎、傅盛，谁更懂AI？"
     },
     {
      "title": "《幻兽帕鲁》开发商 Pocketpair 高管认为 Steam 不应封禁 AI 游戏，交给评价机制自然淘汰即可",
@@ -1688,22 +1752,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 29 日消息，当地时间 28 日，据英国《金融时报》报道，在 OpenAI 投资者看来，公司若想明年以 超过 1 万亿美元 （IT之家注：现汇率约合 6.69 万亿元人民币） 的估值 成功上市，就必须削减成本，同时证明自己有能力靠庞大的用户群赚钱。 今年，OpenAI 不仅在业务表现上落后于劲敌 Anthropic，上市也让对手抢了先。增长乏力本就令投资者忧心，Anthropic 率先上市又让人对 OpenAI 能否顺利完成 IPO 多了一层顾虑。 2027 年初将是 OpenAI 的关键时期，公司必须证明自己能够 超越对手、大幅压缩开支并提高回报 。 据知情人士透露，今年",
      "source": "IT之家",
      "zh": "投资者认为，OpenAI 必须大幅提高营收才能支撑超万亿美元潜在估值"
-    },
-    {
-     "title": "朱杨柱刷新连续在轨纪录 但这仅仅是开始",
-     "link": "https://www.huxiu.com/article/4917852.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 07:38:58 +0800",
-     "summary": "本文来自微信公众号： 天文茶餐厅 ，作者：水兄，原文标题：《朱杨柱刷新连续在轨纪录 但这仅仅是开始》 12月25日，215天，一项纪录悄悄被刷新。航天员朱杨柱在太空的连续驻留时间已达215天，打破了此前由神舟二十一号乘组保持的中国航天员连续210天在轨时长纪录，继续一年期在轨驻留试验。 今年5月24日，朱杨柱作为神舟二十三号载人飞行任务指令长，与张志远、黎家盈飞赴中国空间站。11月30日，在轨驻留189天的张志远、黎家盈与在轨驻留5天的首位外籍到访航天员齐尚·阿里一同搭乘神舟二十三号飞船返回东风着陆场；而朱杨柱奉命继续留轨，加入汤洪波、武毅所在的神舟二十四号乘组，成为首位参与为期一年在轨驻留试",
-     "source": "虎嗅",
-     "zh": "朱杨柱刷新连续在轨纪录 但这仅仅是开始"
-    },
-    {
-     "title": "全球酒店巨头，围猎爱彼迎",
-     "link": "https://www.huxiu.com/article/4917851.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 07:38:58 +0800",
-     "summary": "本文来自微信公众号： 旅界 ，作者：theodore熙少 Airbnb最害怕的事，还是发生了。 01 最近，传统酒店业往爱彼迎的后院扔下了一颗重磅炸弹。 12月23日，洲际酒店集团正式官宣收购英国高端度假住宅预订平台Plum Guide。 这家诞生于伦敦的平台手握超过3.5万套房源，覆盖全球逾250个目的地，从意大利科莫湖和托斯卡纳的庄园、英国科茨沃尔德的乡间别墅，到美国约书亚树国家公园的沙漠住宅和巴厘岛的海景豪宅。 按照洲际披露的时间表，这批精选房源将在2027年接入集团官方预订渠道，直面旗下1.6亿优悦会会员。 不少业内人士第一反应是洲际也要下场抢民宿生意，但Plum Guide和国内按间",
-     "source": "虎嗅",
-     "zh": "全球酒店巨头，围猎爱彼迎"
     },
     {
      "title": "民间移植 PC 版《羊蹄山之魂》游戏登场，支持 DLSS、光追与帧生成",
@@ -1733,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
      "link": "https://www.petervijeh.com/projects/cuba-strike",
      "pubDate": "Mon, 28 Dec 2026 22:35:04 +0000",
-     "summary": "Article URL: https://www.petervijeh.com/projects/cuba-strike Comments URL: https://news.ycombinator.com/item?id=51095595 Points: 74 # Comments: 17",
+     "summary": "Article URL: https://www.petervijeh.com/projects/cuba-strike Comments URL: https://news.ycombinator.com/item?id=51095595 Points: 85 # Comments: 26",
      "source": "Hacker News",
      "zh": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike"
     },
@@ -1741,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent",
      "link": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
      "pubDate": "Mon, 28 Dec 2026 22:25:55 +0000",
-     "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent Comments URL: https://news.ycombinator.com/item?id=51095482 Points: 26 # Comments: 25",
+     "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent Comments URL: https://news.ycombinator.com/item?id=51095482 Points: 32 # Comments: 26",
      "source": "Hacker News",
      "zh": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent"
     },
@@ -1749,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "The recovery of the Morris Worm's original source code, after 38 years",
      "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
      "pubDate": "Mon, 28 Dec 2026 22:13:22 +0000",
-     "summary": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 42 # Comments: 4",
+     "summary": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 48 # Comments: 8",
      "source": "Hacker News",
      "zh": "The recovery of the Morris Worm's original source code, after 38 years"
     },
@@ -1789,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "Fraude – Anthropic Wall of Shame",
      "link": "https://edison-land.github.io/fraude/?lang=en",
      "pubDate": "Mon, 28 Dec 2026 20:39:57 +0000",
-     "summary": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 280 # Comments: 54",
+     "summary": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 300 # Comments: 58",
      "source": "Hacker News",
      "zh": "Fraude – Anthropic Wall of Shame"
     },
@@ -1873,6 +1921,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Samsung ISOCELL HPU brings a nearly 1-inch format to its 200MP sensors",
+     "link": "https://www.gsmarena.com/samsung_isocell_hpu_brings_a_nearly_1inch_format_to_its_200mp_sensors-news-76087.php",
+     "pubDate": "Tue, 29 Dec 2026 01:23:01 +0100",
+     "summary": "Samsung has unveiled the ISOCELL HPU, its largest mobile image sensor yet. It is a 200MP sensor in a 1/1.1-inch optical format, up from the 1/1.3-inch format of the ISOCELL HPC it introduced in August, and its individual pixels grow from 0.6µm to 0.7µm in the process. The HPU builds on the DeepPix t",
+     "source": "GSMArena",
+     "zh": "Samsung ISOCELL HPU brings a nearly 1-inch format to its 200MP sensors"
+    },
+    {
+     "title": "What causes your phone to get hot while charging and when should you be worried?",
+     "link": "https://www.engadget.com/2354132/causes-phone-hot-while-charging/",
+     "pubDate": "Tue, 29 Dec 2026 00:00:00 +0000",
+     "summary": "Smartphone batteries do some surprising physics once plugged in. Find out why warmth builds, which red flags matter, plus ways of cooling things off.",
+     "source": "Engadget",
+     "zh": "What causes your phone to get hot while charging and when should you be worried?"
+    },
     {
      "title": "What is Sleep Mode on your Fitbit and when should you use it?",
      "link": "https://www.engadget.com/2354134/what-is-sleep-mode-on-fitbit/",
@@ -2058,14 +2122,6 @@ window.INDUSTRY_DATA = {
      "zh": "Samsung Galaxy XCover8 renders leak showing a new design"
     },
     {
-     "title": "The clever trick Costco and other retailers use to sell TVs",
-     "link": "https://www.engadget.com/2354293/costco-tv-models-different-than-anywhere-else/",
-     "pubDate": "Mon, 28 Dec 2026 17:45:00 +0000",
-     "summary": "Costco's TVs look just like the ones at Walmart or Best Buy, but one small detail changes how you shop. Here's what to check before you buy.",
-     "source": "Engadget",
-     "zh": "The clever trick Costco and other retailers use to sell TVs"
-    },
-    {
      "title": "Samsung takes notes from Google Pixel with AI photo history in One UI 9.5",
      "link": "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/",
      "pubDate": "Mon, 28 Dec 2026 17:45:00 +0000",
@@ -2104,14 +2160,6 @@ window.INDUSTRY_DATA = {
      "summary": "It’s rare that we get the chance to put a camera with a monochrome sensor in front of our studio scene, so it’s a treat when one comes around. We recently had the chance to test out the ultra-niche Leica Q3 43 Monochrom, which features a 61MP full-frame sensor, sans color filter array, and during […",
      "source": "DPReview",
      "zh": "The Leica Q3 43 Monochrom: incredible sensor, sharp lens. Any questions?"
-    },
-    {
-     "title": "Honor X90 Pro Max with 7-inch display and 13,500mAh battery launching January 4",
-     "link": "https://www.gsmarena.com/honor_x90_pro_max_with_7inch_display_and_13500mah_battery_launching_january_4-news-76081.php",
-     "pubDate": "Mon, 28 Dec 2026 16:49:02 +0100",
-     "summary": "After revealing the phone’s design and color options last week, Honor has now revealed the launch date for the X90 Pro Max. The brand has also confirmed the phone’s battery and display specs. The Honor X90 Pro Max will debut in China on January 4, the company revealed in a Weibo post. Honor also con",
-     "source": "GSMArena",
-     "zh": "Honor X90 Pro Max with 7-inch display and 13,500mAh battery launching January 4"
     }
    ]
   },
@@ -2121,6 +2169,14 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "The Iran war tested crypto. Here&apos;s how Dubai and bitcoin fared",
+     "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+     "pubDate": "Tue, 29 Dec 2026 00:21:14 GMT",
+     "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+     "source": "CNBC",
+     "zh": "The Iran war tested crypto. Here&apos;s how Dubai and bitcoin fared"
+    },
     {
      "title": "特朗普称他可能会与古巴领导层沟通，古巴国家主席否认遭袭后寻求对话",
      "link": "https://wallstreetcn.com/articles/3789080",
@@ -2352,14 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
      "source": "MarketWatch",
      "zh": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes."
-    },
-    {
-     "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
-     "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
-     "pubDate": "Mon, 28 Dec 2026 20:55:00 GMT",
-     "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut",
-     "source": "MarketWatch",
-     "zh": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears"
     }
    ]
   },

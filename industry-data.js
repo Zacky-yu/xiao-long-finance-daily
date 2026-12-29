@@ -50,14 +50,6 @@ window.INDUSTRY_DATA = {
      "zh": "AI will get cheaper to use, and pricier to build, in 2027"
     },
     {
-     "title": "The 10 GitHub Repositories That Defined 2026 (and Are Still Worth Starring)",
-     "link": "https://www.kdnuggets.com/the-10-github-repositories-that-defined-2026-and-are-still-worth-starring",
-     "pubDate": "Tue, 29 Dec 2026 13:00:00 +0000",
-     "summary": "Explore the most popular GitHub repositories of 2026, featuring open-source AI agents, agent skills, coding tools, context optimization, workflow automation, and autonomous research.",
-     "source": "KDnuggets",
-     "zh": "The 10 GitHub Repositories That Defined 2026 (and Are Still Worth Starring)"
-    },
-    {
      "title": "齐俊元做中国版Skydive！实测嘴控电脑打王者，AI帮我谈恋爱",
      "link": "https://zhidx.com/p/624565.html",
      "pubDate": "Tue, 29 Dec 2026 20:34:47 +0800",
@@ -210,14 +202,6 @@ window.INDUSTRY_DATA = {
      "zh": "What Is MCP? How It Works, What It Costs and Where It Fails"
     },
     {
-     "title": "5 Open-Source Tools to Debug and Monitor AI Agents",
-     "link": "https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents",
-     "pubDate": "Mon, 28 Dec 2026 13:00:00 +0000",
-     "summary": "Compare Langfuse, Opik, OpenLLMetry, MLflow Tracing and Laminar for tracing, evaluating and self-hosting AI agents, with the same example agent instrumented in each so you can pick the right one for your stack.",
-     "source": "KDnuggets",
-     "zh": "5 Open-Source Tools to Debug and Monitor AI Agents"
-    },
-    {
      "title": "全球视频生成开源生态，终于等来一款王牌基模",
      "link": "https://zhidx.com/p/624454.html",
      "pubDate": "Mon, 28 Dec 2026 20:47:19 +0800",
@@ -248,6 +232,22 @@ window.INDUSTRY_DATA = {
      "summary": "这个加密模块名为「褐雀」Umber Finch，会拎着放大镜在你电脑里一顿翻箱倒柜。 这事儿刚在全网炸锅，百万围观直接冲上外网热搜。有人扒完代码一看，好家伙，这简直是「赛博查水表」！ Windows版离线都能连查153次，扒出136项信息；Mac版也没逃掉，查了70项，两个版本连加密模块的哈希值都一模一样。 它查得多细？看看显卡、内存就算了，它连你开没开杀毒软件、挂没挂VPN、开没开远程桌面和SSH、电脑叫啥名全记小本本上！ 更离谱的是，它每5秒还要数一遍你敲了几下键盘、点了几下鼠标。想去设置里关掉隐私统计？根本没用，关了照样查！ Anthropic说，这是防黑产「养账号」薅羊毛，想给你的电脑",
      "source": "新智元",
      "zh": "刚刚，Claude Desktop被曝暗藏加密模块！"
+    },
+    {
+     "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+     "link": "https://www.qbitai.com/2026/12/519961.html",
+     "pubDate": "Mon, 28 Dec 2026 09:56:53 +0000",
+     "summary": "",
+     "source": "量子位",
+     "zh": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布"
+    },
+    {
+     "title": "What Is a Decision Model? How It Works, Best Models and Limits",
+     "link": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+     "pubDate": "Mon, 28 Dec 2026 09:55:58 +0000",
+     "summary": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail. The post What Is a Decision Model? How It Works, Best Models and Limits appeared",
+     "source": "MarkTechPost",
+     "zh": "What Is a Decision Model? How It Works, Best Models and Limits"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/30 04:12:16",
+ "generated_at": "2026/12/30 04:32:11",
  "recent_days": 7,
  "industries": [
   {
@@ -258,8 +258,16 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Enabling Next-Generation Industrial Robotics",
+     "link": "https://www.eetimes.com/enabling-next-generation-industrial-robotics/",
+     "pubDate": "Tue, 29 Dec 2026 20:15:18 +0000",
+     "summary": "This webinar delves into system-level design strategies for modern industrial robotics, emphasizing sensing, motion control, and power management. Participants will gain insights into how advanced current and position sensors, motor drivers, and high-efficiency power solutions contribute to enhanced",
+     "source": "EE Times",
+     "zh": "Enabling Next-Generation Industrial Robotics"
+    },
+    {
      "title": "Executive Interview with Christophe Lacroix of Motul",
-     "link": "https://semiwiki.com/ceo-interviews/377477-377477/",
+     "link": "https://semiwiki.com/ceo-interviews/377477-executive-interview-with-christophe-lacroix-of-motul/",
      "pubDate": "Tue, 29 Dec 2026 18:00:43 +0000",
      "summary": "Christophe Lacroix is Chief Innovation and Sustainability Officer at Motul. His focus now is to draw the pathway of an established and recognized brand with a historical heritage towards the energy transition and all the associated impacts both from a technical standpoint but also from a culture poi",
      "source": "SemiWiki",
@@ -488,14 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "I saw a lot of presentations on new semiconductor R&D this year . As you might expect, most of them had something to do with AI. As a technology sector, AI makes a lot of demands on semiconductors—more and weirder memory, chips wholly dedicated to its structure, new ways to keep silicon from melting",
      "source": "IEEE Spectrum 半导体",
      "zh": "The Top 5 Semiconductor Stories of 2026"
-    },
-    {
-     "title": "Fraunhofer IAF contributes InGaAs-mHEMT-based circuits and modules to Open6GHub",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/fraunhoferiaf-281226.shtml",
-     "pubDate": "Mon, 28 Dec 2026 10:21:54 GMT",
-     "summary": "Fraunhofer Institute for Applied Solid State Physics IAF of Freiburg, Germany has developed circuits and modules for terahertz (THz) radio links based on its proprietary indium gallium arsenide (InGaAs) metamorphic high-electron-mobility transistor (mHEMT) technology...",
-     "source": "Semiconductor Today",
-     "zh": "Fraunhofer IAF contributes InGaAs-mHEMT-based circuits and modules to Open6GHub"
     }
    ]
   },
@@ -505,6 +505,14 @@ window.INDUSTRY_DATA = {
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "Interview: Where factory automation offers the strongest returns in 2027",
+     "link": "https://roboticsandautomationnews.com/2026/12/29/interview-where-factory-automation-offers-the-strongest-returns-in-2027/109498/",
+     "pubDate": "Tue, 29 Dec 2026 20:10:31 +0000",
+     "summary": "Manufacturers assessing automation investments for 2027 face a choice between emerging technologies such as humanoid robots and more established systems that can increase factory capacity and workforce productivity immediately. For businesses facing limited access to skilled labor and increasing pre",
+     "source": "Robotics & Automation",
+     "zh": "Interview: Where factory automation offers the strongest returns in 2027"
+    },
     {
      "title": "FF EAI Robotics begins pilot production at California factory",
      "link": "https://roboticsandautomationnews.com/2026/12/29/ff-eai-robotics-begins-pilot-production-at-california-factory/109497/",
@@ -544,14 +552,6 @@ window.INDUSTRY_DATA = {
      "summary": "Foundry Robotics has secured $40 million in debt financing from Erebor Bank to expand its autonomous assembly factory in Emeryville, California, and increase its manufacturing workforce. The financing follows the company’s $100 million Series A equity investment, announced in October and led by Marl",
      "source": "Robotics & Automation",
      "zh": "Foundry Robotics secures $40 million in debt financing to expand autonomous manufacturing"
-    },
-    {
-     "title": "LG Innotek to unveil robotic hand and vision sensing technologies at CES",
-     "link": "https://roboticsandautomationnews.com/2026/12/29/lg-innotek-to-unveil-robotic-hand-and-vision-sensing-technologies-at-ces/109492/",
-     "pubDate": "Tue, 29 Dec 2026 19:47:19 +0000",
-     "summary": "LG Innotek will introduce a range of technologies for robotic manipulation and perception at CES 2027, including camera modules for humanoid hands and an intelligent robotic hand incorporating miniature actuators and tactile sensing. The South Korean electronics components supplier is preparing an e",
-     "source": "Robotics & Automation",
-     "zh": "LG Innotek to unveil robotic hand and vision sensing technologies at CES"
     },
     {
      "title": "10 most popular robotics stories of 2026",
@@ -951,7 +951,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 07:05:20 +0000",
      "summary": "I WAS in China in the middle of “airpocalypse” in 2013. The stamp on my passport read November 2013, landing in Beijing then taking a train to Anhui. I was with Dr. Si-Chung Chang, then CEO of what was going to be Chery Motors Philippines, Inc. We were headed to ... [continued] The post How Choking ",
      "source": "CleanTechnica",
-     "zh": "令人窒息的大城市如何让中国成为世界电动汽车超级大国"
+     "zh": "How Choking Megacities Made China the World’s EV Superpower"
     },
     {
      "title": "Elon Musk’s Hilarious Statements on BYD in 2011",
@@ -1015,7 +1015,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 03:30:00 -0500",
      "summary": "Canary Media published hundreds of stories this year, but readers like you loved 10 of them more than the rest. From balcony solar updates to charts, charts, and more charts, here are our most-read stories of 2026. 10. Balcony solar is taking state legislatures by storm If 2026 was the year of anyth",
      "source": "Canary Media",
-     "zh": "Canary Media 2026 年阅读次数最多的故事"
+     "zh": "Canary Media’s most-read stories of 2026"
     },
     {
      "title": "Upstream integration to take centre stage in India’s next solar manufacturing phase in 2027",
@@ -1087,7 +1087,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 28 Dec 2026 18:00:22 +0000",
      "summary": "Andrew Nixon, a former spokesperson for President Donald Trump’s health department, went scorched earth in a series of tweets over the weekend criticizing current senior officials. At the center of his frustrations is Stefanie Spear ...",
      "source": "Endpoints News",
-     "zh": "前美国卫生与公众服务部发言人称特朗普政府是“一个笑话”"
+     "zh": "Former HHS spokesperson calls Trump administration 'a joke'"
     },
     {
      "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
@@ -1127,7 +1127,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 23 Dec 2026 16:03:07 +0000",
      "summary": "Plus news about Pfizer, Servier, LeonaBio, Italfarmaco, JCR Pharmaceuticals, Foresee Pharmaceuticals, Mitovera, Protara Therapeutics and Camurus. MediciNova sinks on ALS failure: The company said its most advanced clinical trial, the Phase ...",
      "source": "Endpoints News",
-     "zh": "ALS 结果导致 MediciNova 股价下跌； Grail 发行筹集了 4.03 亿美元"
+     "zh": "MediciNova's stock falls on ALS result; Grail offering raises $403M"
     },
     {
      "title": "Compass’ closely watched psychedelic medicine to get speedy FDA review",
@@ -1169,6 +1169,14 @@ window.INDUSTRY_DATA = {
    "accent": "#8b5cf6",
    "total": 6,
    "items": [
+    {
+     "title": "On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the Northwest Passage",
+     "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026",
+     "pubDate": "Tue, 29 Dec 2026 20:11:35 +0000",
+     "summary": "On Dec. 29, 1777, Captain James Cook observed an annular solar eclipse, also known as a ring of fire in the sky. Here's why it mattered.",
+     "source": "Space.com",
+     "zh": "On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the Northwest Passage"
+    },
     {
      "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
      "link": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
@@ -1231,7 +1239,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
      "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
      "source": "Space.com",
-     "zh": "2026年十大天文发现"
+     "zh": "The top 10 astronomical discoveries of 2026"
     },
     {
      "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
@@ -1263,7 +1271,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 28 Dec 2026 20:58:44 +0000",
      "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed",
      "source": "NASA",
-     "zh": "美国宇航局与阿耳忒弥斯协议合作伙伴为月球探索注入动力"
+     "zh": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration"
     },
     {
      "title": "Avio’s Vega C launches all-Italian radar constellation",
@@ -1288,14 +1296,6 @@ window.INDUSTRY_DATA = {
      "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or",
      "source": "NASA",
      "zh": "Webb Telescope Brings Hidden Stars to Light"
-    },
-    {
-     "title": "'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026",
-     "link": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026",
-     "pubDate": "Mon, 28 Dec 2026 14:22:49 +0000",
-     "summary": "NASA's Artemis III Space Launch System \"short stack\" is rolled out to Kennedy Space Center's Launch Pad 39B for a tanking test on Dec. 28, 2026.",
-     "source": "Space.com",
-     "zh": "'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026"
     },
     {
      "title": "Top 5 of 2026: Nuclear",
@@ -1399,7 +1399,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
      "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "发射预览：Falcon 9、Soyuz 和 Electron 将于 2026 年倒数第二周发射，Starship 重点强调"
+     "zh": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship"
     }
    ]
   },
@@ -1431,7 +1431,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 11:32:43 -0500",
      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
      "source": "BleepingComputer",
-     "zh": "怀俄明州在遭受大量网络攻击后宣布进入紧急状态"
+     "zh": "Wyoming declares state of emergency after flood of cyberattacks"
     },
     {
      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
@@ -1455,7 +1455,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 21:37:53 +0530",
      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host ma",
      "source": "The Hacker News",
-     "zh": "QEMU VM 逃逸缺陷迫使 VPS 重新启动，因为托管提供商警告重新启动还不够"
+     "zh": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough"
     },
     {
      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
@@ -1610,6 +1610,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+     "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+     "pubDate": "Tue, 29 Dec 2026 20:15:00 +0000",
+     "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+     "source": "TechCrunch",
+     "zh": "XPeng CEO says humanoid robots could become more profitable than its cars"
+    },
+    {
+     "title": "A 26-year-old glibc bug that gives you root without a password",
+     "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+     "pubDate": "Tue, 29 Dec 2026 20:01:30 +0000",
+     "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 9 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "A 26-year-old glibc bug that gives you root without a password"
+    },
+    {
      "title": "谁在为这道墙掏钱，图什么",
      "link": "https://www.huxiu.com/article/4918235.html?f=rss",
      "pubDate": "Wed, 30 Dec 2026 03:58:13 +0800",
@@ -1661,7 +1677,7 @@ window.INDUSTRY_DATA = {
      "title": "SBCL 2.7.0 Released",
      "link": "https://sbcl.org/news.html#2.7.0",
      "pubDate": "Tue, 29 Dec 2026 19:14:39 +0000",
-     "summary": "Article URL: https://sbcl.org/news.html#2.7.0 Comments URL: https://news.ycombinator.com/item?id=51108402 Points: 44 # Comments: 6",
+     "summary": "Article URL: https://sbcl.org/news.html#2.7.0 Comments URL: https://news.ycombinator.com/item?id=51108402 Points: 55 # Comments: 8",
      "source": "Hacker News",
      "zh": "SBCL 2.7.0 Released"
     },
@@ -1669,9 +1685,17 @@ window.INDUSTRY_DATA = {
      "title": "We have forgotten that privacy is a means, not a goal [video]",
      "link": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
      "pubDate": "Tue, 29 Dec 2026 19:14:09 +0000",
-     "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 10 # Comments: 4",
+     "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 19 # Comments: 6",
      "source": "Hacker News",
      "zh": "We have forgotten that privacy is a means, not a goal [video]"
+    },
+    {
+     "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+     "link": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+     "pubDate": "Tue, 29 Dec 2026 19:02:16 +0000",
+     "summary": "Article URL: https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability Comments URL: https://news.ycombinator.com/item?id=51108219 Points: 48 # Comments: 12",
+     "source": "Hacker News",
+     "zh": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag"
     },
     {
      "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
@@ -1685,33 +1709,17 @@ window.INDUSTRY_DATA = {
      "title": "Discovery of radio emission from the exoplanet β Pictoris b",
      "link": "https://arxiv.org/abs/2609.16720",
      "pubDate": "Tue, 29 Dec 2026 18:48:53 +0000",
-     "summary": "Article URL: https://arxiv.org/abs/2609.16720 Comments URL: https://news.ycombinator.com/item?id=51108037 Points: 23 # Comments: 7",
+     "summary": "Article URL: https://arxiv.org/abs/2609.16720 Comments URL: https://news.ycombinator.com/item?id=51108037 Points: 31 # Comments: 9",
      "source": "Hacker News",
-     "zh": "发现系外行星 β Pictoris b 的射电发射"
+     "zh": "Discovery of radio emission from the exoplanet β Pictoris b"
     },
     {
      "title": "Cybersecurity's Holiday from Hell",
      "link": "https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout",
      "pubDate": "Tue, 29 Dec 2026 18:40:17 +0000",
-     "summary": "Article URL: https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout Comments URL: https://news.ycombinator.com/item?id=51107919 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout Comments URL: https://news.ycombinator.com/item?id=51107919 Points: 12 # Comments: 1",
      "source": "Hacker News",
      "zh": "Cybersecurity's Holiday from Hell"
-    },
-    {
-     "title": "The great de-skilling of tech workers",
-     "link": "https://johncodes.com/archive/2026/12-29-im-angry/",
-     "pubDate": "Tue, 29 Dec 2026 18:35:58 +0000",
-     "summary": "Article URL: https://johncodes.com/archive/2026/12-29-im-angry/ Comments URL: https://news.ycombinator.com/item?id=51107861 Points: 77 # Comments: 81",
-     "source": "Hacker News",
-     "zh": "The great de-skilling of tech workers"
-    },
-    {
-     "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-     "link": "https://osano.ai/words/anthropic-is-evil",
-     "pubDate": "Tue, 29 Dec 2026 18:35:08 +0000",
-     "summary": "Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 233 # Comments: 102",
-     "source": "Hacker News",
-     "zh": "Anthropic: The Terrible, Horrible, No Good, Bad Company"
     },
     {
      "title": "Anthropic 的道歉，难平Claude“偷窥”的争议",
@@ -1759,7 +1767,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 11:35:01 -0500",
      "summary": "Jess Weatherbed / The Verge : Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out &nbsp; &mdash;&nbsp; The policy update took effect in September and doesn't give gamers a clear way to opt out",
      "source": "Techmeme",
-     "zh": "索尼正在通知 PlayStation 用户隐私政策的变更，该变更自 9 月 29 日起生效，允许其使用个人信息来训练人工智能，并且没有明确的选择退出（Jess Weatherbed/The Verge）"
+     "zh": "Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)"
     },
     {
      "title": "Anthropic says Claude Desktop&apos;s fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted (Amar Ćemanović/CyberInsider)",
@@ -1807,7 +1815,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 16:00:00 +0000",
      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Bl",
      "source": "GitHub Blog",
-     "zh": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错"
+     "zh": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong"
     },
     {
      "title": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能",
@@ -1840,14 +1848,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 29 日消息，魅族 AI 小方块已定档 1 月 6 日 14:30 发布。根据魅族科技官方最新预热，魅族花费 3000 万为 AI 小方块定制了一块 4 英寸柔性 AMOLED 小方屏，支持原生 10bit 色深、120Hz 多档高刷。 DreamGoGo 创始人、前星纪魅族中国区 CMO 万志强今日发文，谈及了魅族花 3000 万定制 4 英寸小方屏。他表示： 一块屏幕定制费 3000 万，大旗舰手机都很少这么干的。 再不会有人为了行业创新干这种“傻事”了 ，目前我看到所有的手机厂商，那些年产值几千亿的巨头们，之前在单款新形态 AI Device 上的投入， 没有超过魅族",
      "source": "IT之家",
      "zh": "万志强谈魅族花 3000 万定制 4 英寸小方屏，称再不会有人为行业创新干这种“傻事”"
-    },
-    {
-     "title": "发售仅一个多月，《GTA 6》Twitch 直播观众数已远落后于《GTA 5》",
-     "link": "https://www.ithome.com/1/049/432.htm",
-     "pubDate": "Tue, 29 Dec 2026 15:15:09 GMT",
-     "summary": "IT之家 12 月 29 日消息，据游戏媒体 Game Rant 美国东部时间 12 月 29 日报道，尽管《侠盗猎车手 6》（Grand Theft Auto 6，简称《GTA 6》）上月发售后打破了多项纪录，但其在直播平台 Twitch 上的观众人数目前已被前作《GTA 5》远远甩在身后。 在经历了长达 13 年的期待与多次跳票后，Rockstar 的最新大作《GTA 6》于上个月正式发售，凭借极佳口碑成为史上规模最大的娱乐产品发售，并在随后数周主导了流行文化话题。然而在 Twitch 平台上，该作的直播热度却迅速回落。 截至撰稿时， 《GTA 6》在 Twitch 上的观众人数仅为 2.",
-     "source": "IT之家",
-     "zh": "发售仅一个多月，《GTA 6》Twitch 直播观众数已远落后于《GTA 5》"
     }
    ]
   },
@@ -1857,6 +1857,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "HomeView is getting a new wall mount option with one key advantage",
+     "link": "https://9to5mac.com/2026/12/29/homeview-is-getting-a-new-wall-mount-option-with-one-key-advantage/",
+     "pubDate": "Tue, 29 Dec 2026 20:13:56 +0000",
+     "summary": "If you’ve been eyeing a wall-mounted Apple HomeView, Schneider Electric will soon launch a new mount with a key feature that has been missing from the other options currently available. Here are the details. more…",
+     "source": "9to5Mac",
+     "zh": "HomeView is getting a new wall mount option with one key advantage"
+    },
+    {
+     "title": "watchOS 27 has three new updates for Apple Watch faces",
+     "link": "https://9to5mac.com/2026/12/29/watchos-27-has-three-new-updates-for-apple-watch-faces/",
+     "pubDate": "Tue, 29 Dec 2026 20:11:12 +0000",
+     "summary": "watchOS 27 packs a variety of new Apple Watch features, including three improvements for watch faces. Here’s what’s new. more…",
+     "source": "9to5Mac",
+     "zh": "watchOS 27 has three new updates for Apple Watch faces"
+    },
     {
      "title": "How to watch the New Year’s Eve ball drop for free on Apple TV, iPhone, and iPad",
      "link": "https://9to5mac.com/2026/12/29/watch-new-years-eve-ball-drop-free-apple-tv-iphone-ipad/",
@@ -1895,7 +1911,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 20:02:02 +0100",
      "summary": "The Motorola Razr Flex 27, Moto’s first wide foldable, will debut at CES 2027. In the meantime, the phone has leaked numerous times – we can add another mark to the tally as the Flex just appeared on eBay Italy. The listing is for a 12/512GB Moto Razr Flex 27 and is priced at €1,796. Of course, this",
      "source": "GSMArena",
-     "zh": "摩托罗拉 Razr Flex 27 提前在 eBay 上架"
+     "zh": "The Motorola Razr Flex 27 gets prematurely listed on eBay"
     },
     {
      "title": "These 5 MacBook Pro settings can help boost your productivity",
@@ -1935,7 +1951,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 18:00:00 +0000",
      "summary": "These fixes can prod GoPro's Webcam app into working again when it won't open. The camera app has some inherent limitations to know about, though.",
      "source": "Engadget",
-     "zh": "为什么您的 GoPro 网络摄像头应用程序无法打开以及如何修复它"
+     "zh": "Why your GoPro Webcam app won't open and how to fix it"
     },
     {
      "title": "The meaning behind the little arrow icons on your Android phone",
@@ -1975,7 +1991,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 17:10:19 +0000",
      "summary": "Claude’s Android and iOS apps had device screening code too, and Anthropic is removing it.",
      "source": "Android Authority",
-     "zh": "Anthropic 的设备筛选争议延伸至 Claude 的 Android 和 iOS 应用程序"
+     "zh": "Anthropic’s device screening controversy extends to Claude’s Android and iOS apps"
     },
     {
      "title": "Hands-on: This MagSafe accessory optimizes the way you charge your iPhone [Video]",
@@ -1991,7 +2007,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 17:02:54 +0000",
      "summary": "Pei claims Apple’s own supply chain cost it a head start.",
      "source": "Android Authority",
-     "zh": "首席执行官没有对苹果的可折叠趋势大加赞赏，声称竞争对手抢先推出了他们的产品"
+     "zh": "Nothing CEO gives Apple credit for the wide foldable trend, claims rivals rushed their products"
     },
     {
      "title": "Pixel Watch 5 long-term review: Maybe this ain’t for me anymore [Video]",
@@ -1999,7 +2015,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 17:00:00 +0000",
      "summary": "The Pixel Watch 5 is a stunning product that, somewhat confusingly, I haven’t quite loved enough to keep wearing…but not for the reasons you would expect. more…",
      "source": "9to5Google",
-     "zh": "Pixel Watch 5 长期评测：也许这不再适合我了 [视频]"
+     "zh": "Pixel Watch 5 long-term review: Maybe this ain’t for me anymore [Video]"
     },
     {
      "title": "Leak reveals vivo X500 Ultra's main and zoom camera apertures",
@@ -2007,7 +2023,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 17:59:02 +0100",
      "summary": "vivo's next Ultra flagship, the X500 Ultra, is expected to launch in China in March or April 2027, followed by a global release later in the year. The handset is rumored to bring upgraded camera hardware, and a new leak has now shed more light on its rear cameras. The vivo X500 Ultra is rumored to f",
      "source": "GSMArena",
-     "zh": "泄露的vivo X500 Ultra的主摄像头和变焦摄像头光圈"
+     "zh": "Leak reveals vivo X500 Ultra's main and zoom camera apertures"
     },
     {
      "title": "Fitbit Air is already tracking your breathing quality stats ahead of Google Health support",
@@ -2042,20 +2058,12 @@ window.INDUSTRY_DATA = {
      "zh": "Galaxy S27 Ultra’s replacement for missing 3x telephoto camera sounds bad"
     },
     {
-     "title": "New Home Screen changes in the works for iPhone, per leak",
-     "link": "https://9to5mac.com/2026/12/29/new-home-screen-changes-in-the-works-for-iphone-per-leak/",
-     "pubDate": "Tue, 29 Dec 2026 16:27:09 +0000",
-     "summary": "Apple is working on a variety of changes for the iPhone’s Home Screen, and leaker pdfu has just uncovered them in iOS 27 code. Here’s what’s in the works. more…",
-     "source": "9to5Mac",
-     "zh": "根据泄漏，iPhone 的新主屏幕正在变化"
-    },
-    {
      "title": "This slim but mighty magnetic Qi2 power bank is over $45 off",
      "link": "https://9to5google.com/2026/12/29/baseus-qi2-slim-battery-goes-on-sale/",
      "pubDate": "Tue, 29 Dec 2026 16:16:07 +0000",
      "summary": "Since Qi2 gained support on newer Android devices, and with Pixel devices having built-in magnetic support, slim magnetic battery packs have easily become an essential accessory. One of our favorite Qi2 battery choices just went on sale. more…",
      "source": "9to5Google",
-     "zh": "这款纤薄但功能强大的磁性 Qi2 移动电源优惠超过 45 美元"
+     "zh": "This slim but mighty magnetic Qi2 power bank is over $45 off"
     },
     {
      "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
@@ -2063,15 +2071,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 15:57:12 +0000",
      "summary": "Google announced today that a “cyber intrusion” last week resulted in an attacker obtaining the code of Gemini 4 Hydrogen and Gemini 4 Carbon. more…",
      "source": "9to5Google",
-     "zh": "谷歌圣诞节期间遭受“网络入侵”，双子座碳氢代码被盗"
-    },
-    {
-     "title": "New details arrive for iPhone 20 Pro, iPhone Air 2, and more",
-     "link": "https://9to5mac.com/2026/12/29/new-details-arrive-for-iphone-20-pro-iphone-air-2-and-more/",
-     "pubDate": "Tue, 29 Dec 2026 15:52:03 +0000",
-     "summary": "A variety of new reports and leaks today offer updates on what to expect from the iPhone 20 Pro, iPhone Air 2, and a potential iPhone 18e upgrade. more…",
-     "source": "9to5Mac",
-     "zh": "New details arrive for iPhone 20 Pro, iPhone Air 2, and more"
+     "zh": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen"
     },
     {
      "title": "One UI 9.5 to get Suggest framing and Multi-select for text in photos",
@@ -2111,7 +2111,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 15:07:06 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "在 2026 年最后一次息票拍卖中，美国 7 年期国债的需求达到多年来最疲软的水平"
+     "zh": "U.S. 7-year notes draw weakest demand in years at the final 2026 coupon auction"
     },
     {
      "title": "俄常驻联合国代表：美国对古巴动武毫无正当理由",
@@ -2143,7 +2143,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 14:51:21 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "民主党指定第 120 届国会参议院委员会的任务"
+     "zh": "Democrats name Senate committee assignments for 120th Congress"
     },
     {
      "title": "World Acceptance retreats 9% amid S&P SmallCap 600 removal",
@@ -2167,7 +2167,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 14:47:19 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "惠而浦短暂反弹后恢复下滑"
+     "zh": "Whirlpool resumes slide after brief rebound"
     },
     {
      "title": "早知天下事｜特朗普：可能还会打古巴；古巴前领导人：宁死也不能被活捉；美国超70城爆发反战示威；C罗疾呼世界和平",
@@ -2263,7 +2263,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 18:28:32 GMT",
      "summary": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
      "source": "CNBC",
-     "zh": "储蓄者比赛将于 2027 年开始。谁可以获得高达 1,000 美元的退休金"
+     "zh": "The Saver’s Match starts in 2027. Here&apos;s who can get up to $1,000 for retirement"
     },
     {
      "title": "光伏供给侧治理升级 低效产能出清加速",
@@ -2279,7 +2279,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 18:23:10 GMT",
      "summary": "Prominent human rights defender detained and police patrols deployed as communist regime seeks show of strength",
      "source": "Financial Times",
-     "zh": "美国袭击促使古巴镇压持不同政见者"
+     "zh": "US attack prompts Cuban clampdown on dissidents"
     },
     {
      "title": "Russia and China condemn US strikes on Cuba",
@@ -2343,7 +2343,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 17:52:00 GMT",
      "summary": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
      "source": "MarketWatch",
-     "zh": "想减少工作量但还没有准备好退休吗？以下是如何进行转变。"
+     "zh": "Want to work less but not ready to retire? Here’s how to make the shift."
     }
    ]
   },
@@ -2359,7 +2359,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 18:00:00 +0000",
      "summary": "Researchers and the public shared a stream of astonishing animal videos in 2026, capturing plenty of never-before-seen behaviors and scientific firsts. Here are 10 of the best examples we covered at Live Science.",
      "source": "Live Science",
-     "zh": "逆戟鲸炸毁翻车鱼和黑猩猩“内战”：2026 年最野生的动物视频"
+     "zh": "Orcas blowing up sunfish and chimp 'civil war': The wildest animal videos of 2026"
     },
     {
      "title": "10 of the biggest findings about the first Americans in 2026",
@@ -2367,7 +2367,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 16:00:00 +0000",
      "summary": "Here are the biggest findings from 2026 about the first Americans who arrived during the last ice age.",
      "source": "Live Science",
-     "zh": "关于 2026 年第一批美国人的 10 个最大发现"
+     "zh": "10 of the biggest findings about the first Americans in 2026"
     },
     {
      "title": "These 2026 findings are preliminary, but could have huge impacts",
@@ -2391,7 +2391,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 14:00:00 +0000",
      "summary": "Pronunciation: doo-TEER'-ee-uhm",
      "source": "Live Science",
-     "zh": "“氘”是什么意思？"
+     "zh": "What does 'deuterium' mean?"
     },
     {
      "title": "Droughts are syncing up across the world — but why?",
@@ -2431,7 +2431,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 28 Dec 2026 11:53:48 EST",
      "summary": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.",
      "source": "ScienceDaily",
-     "zh": "宇宙光的奇怪扭曲可能会揭露暗物质"
+     "zh": "Strange distortions in cosmic light could unmask dark matter"
     },
     {
      "title": "In 2026, AI agents got better at doing tasks. What comes next?",
@@ -2463,7 +2463,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sun, 27 Dec 2026 20:38:02 EST",
      "summary": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual nonmagnetic state as neighboring electron spins pair up.",
      "source": "ScienceDaily",
-     "zh": "科学家发现一种仅存在于一个维度的奇怪形式的磁性"
+     "zh": "Scientists discover a strange form of magnetism that exists in just one dimension"
     },
     {
      "title": "Pancreatic cancer research leapt forward in 2026",

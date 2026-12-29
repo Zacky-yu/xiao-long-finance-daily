@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/29 09:11:52",
+ "generated_at": "2026/12/29 09:28:11",
  "recent_days": 7,
  "industries": [
   {
@@ -394,14 +394,6 @@ window.INDUSTRY_DATA = {
      "zh": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India"
     },
     {
-     "title": "Where Tourists Matter",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/where-tourists-matter-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 14:25:24 +0000",
-     "summary": "Travel and tourism is projected to contribute 88.7% of Macau’s GDP in 2026, according to a report from the WTTC. Macau, a special administrative region of China, is a small […] The post Where Tourists Matter appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Where Tourists Matter"
-    },
-    {
      "title": "ChipAgents Named Startup of the Year: From Agentic AI to the Future of Semiconductor Engineering",
      "link": "https://semiwiki.com/eda/chipagents-ai/377774-chipagents-named-startup-of-the-year-from-agentic-ai-to-the-future-of-semiconductor-engineering/",
      "pubDate": "Mon, 28 Dec 2026 14:00:34 +0000",
@@ -442,46 +434,6 @@ window.INDUSTRY_DATA = {
      "zh": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement"
     },
     {
-     "title": "HBM4E moves into mass production early",
-     "link": "https://www.electronicsweekly.com/news/business/hbm4e-moves-into-mass-production-early-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 06:16:00 +0000",
-     "summary": "SK hynix has started mass production of HBM4E earlier than expected. “By starting mass production early, we can supply production-grade units for qualification to multiple global customers and accelerate system-level […] The post HBM4E moves into mass production early appeared first on Electronics W",
-     "source": "Electronics Weekly",
-     "zh": "HBM4E moves into mass production early"
-    },
-    {
-     "title": "Trump says he won’t sign tech export bill but it will become law",
-     "link": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 06:15:50 +0000",
-     "summary": "President Trump has said he will not sign the tech export bill passed by Congress last week but it will still become the law. Legislation passed by Congress can become […] The post Trump says he won’t sign tech export bill but it will become law appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Trump says he won’t sign tech export bill but it will become law"
-    },
-    {
-     "title": "AI pushing network ICs towards chiplet architectures",
-     "link": "https://www.electronicsweekly.com/news/business/ai-demands-pushing-networking-ics-to-chiplet-architectures-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 06:09:27 +0000",
-     "summary": "AI datacentres are driving demand for networking silicon that delivers higher bandwidth, lower latency, and greater power efficiency, says TrendForce. Switch ASICs have advanced from 51.2 Tbps to 102.4 Tbps […] The post AI pushing network ICs towards chiplet architectures appeared first on Electroni",
-     "source": "Electronics Weekly",
-     "zh": "AI pushing network ICs towards chiplet architectures"
-    },
-    {
-     "title": "SK Hynix  to set up $10bn tech investment fund",
-     "link": "https://www.electronicsweekly.com/news/business/sk-hynix-to-set-up-10bn-tech-investment-fund-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 06:09:03 +0000",
-     "summary": "SK Hynix is putting up $10 billion to invest in AI and IC companies. The money will be paid, in $2.5 billion quarterly instalments, into a fund which will be […] The post SK Hynix to set up $10bn tech investment fund appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "SK Hynix  to set up $10bn tech investment fund"
-    },
-    {
-     "title": "Samsung to retake DRAM crown",
-     "link": "https://www.electronicsweekly.com/news/business/samsung-to-retake-dram-crown-2026-12/",
-     "pubDate": "Mon, 28 Dec 2026 06:04:03 +0000",
-     "summary": "Samsung is expected to rank No. 1 in global DRAM revenue share in 2026 on an annual basis, at 38%, says Counterpoint Research. In 2025, SK hynix narrowly led Samsung […] The post Samsung to retake DRAM crown appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Samsung to retake DRAM crown"
-    },
-    {
      "title": "PDF Solutions: From a Niche Yield Improvement Software Company to a Toll Collector on Semiconductor Autonomy",
      "link": "https://semiwiki.com/eda/pdf-solutions/377421-pdf-solutions-from-a-niche-yield-improvement-software-company-to-a-toll-collector-on-semiconductor-autonomy/",
      "pubDate": "Sun, 27 Dec 2026 18:00:21 +0000",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "Kevin Berghoff is co-founder and CEO of QuantumDiamonds, where he leads commercial strategy, fundraising and partnerships. Before starting the company he was a consultant at McKinsey & Company, advising high-technology companies on growth strategy. He holds a master’s in international management, an",
      "source": "SemiWiki",
      "zh": "CEO Interview with Kevin Berghoff of QuantumDiamonds"
+    },
+    {
+     "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+     "link": "https://spectrum.ieee.org/analog-ai-chips",
+     "pubDate": "Sat, 26 Dec 2026 15:00:02 +0000",
+     "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI i",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "Power-Hungry Data Centers Welcome Analog Chips in 2027"
+    },
+    {
+     "title": "What Do You Want to Build This Holiday?",
+     "link": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
+     "pubDate": "Thu, 24 Dec 2026 17:16:22 +0000",
+     "summary": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp. The post What Do You Want to Build This Holiday? appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "What Do You Want to Build This Holiday?"
+    },
+    {
+     "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+     "link": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
+     "pubDate": "Thu, 24 Dec 2026 12:05:53 +0000",
+     "summary": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared",
+     "source": "EE Times",
+     "zh": "Spain’s Tech Investment Chief Outlines a Photonics Strategy"
+    },
+    {
+     "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
+     "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
+     "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
+     "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
+     "source": "EE Times",
+     "zh": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia"
+    },
+    {
+     "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
+     "link": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/",
+     "pubDate": "Wed, 23 Dec 2026 23:00:00 +0000",
+     "summary": "As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products. The post Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal"
+    },
+    {
+     "title": "1AU emerges from stealth with $325m to deliver directed energy systems for US defense",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/1au-231226.shtml",
+     "pubDate": "Wed, 23 Dec 2026 20:42:18 GMT",
+     "summary": "1AU Technologies of Austin, TX, USA — a directed energy company building semiconductor-based high-energy laser (HEL) and high-power microwave (HPM) systems — has secured multiple direct prime contracts with the US government designed to “advance national missile defense priorities and US Space Force",
+     "source": "Semiconductor Today",
+     "zh": "1AU emerges from stealth with $325m to deliver directed energy systems for US defense"
     }
    ]
   },
@@ -1674,20 +1674,108 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "全球银行业眼下头号任务：不惜代价防止AI网攻",
-     "link": "https://www.huxiu.com/article/4917875.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 09:02:53 +0800",
-     "summary": "本文来自微信公众号： 财联社 ，作者：卞纯 在AI技术遭黑客大肆滥用的背景下，全球银行业正面临前所未有的网络安全威胁。银行业正努力应对网络攻击的激增，这促使一些高管重新分配技术支出和资源，将重点放在保护公司安全上。 随着先进AI工具让黑客更容易发现系统漏洞，并以前所未有的效率精准锁定目标企业，这种防御压力未来或进一步加剧。 银行在多个方面面临网络风险。它们掌握着海量的客户数据，一旦泄露，可能会破坏客户的信任。它们还依赖密码学来保护最敏感的信息——从支付到数字签名——而AI进步正威胁这种密码体系。 在整个银行业，首席执行官们已将网络安全列为首要关切，他们正投入大量时间以及资金，以加固系统以防患于",
+     "title": "OpenAI让iPhone用户造App，苹果审核员要头大了",
+     "link": "https://www.huxiu.com/article/4917878.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 09:15:56 +0800",
+     "summary": "本文来自微信公众号： 字母AI ，作者：袁心玥 OpenAI发布了一项新功能，网友们却开始心疼苹果的审核员。 今天凌晨，OpenAI宣布，旗下AI编程工具Codex Cloud正式支持iOS应用的实时交互预览。用户可以直接在iPhone上用自然语言描述自己想要的App，边用边改，全程无需配置苹果的开发工具Xcode。 这意味着，哪怕没有Mac，也不懂编程，普通iPhone用户也能动手造App了。 评论区里，有人高兴自己终于可以把Xcode卸了，也有人调侃：这周五之前，App Store审核员就能见到9000个打卡App。 巧的是，英国监管机构两周前刚刚披露，随着AI编程工具的普及，提交审核的应",
      "source": "虎嗅",
-     "zh": "全球银行业眼下头号任务：不惜代价防止AI网攻"
+     "zh": "OpenAI让iPhone用户造App，苹果审核员要头大了"
     },
     {
-     "title": "温和的通胀有利于打破阶级固化",
-     "link": "https://www.huxiu.com/article/4917864.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 09:00:04 +0800",
-     "summary": "本文来自微信公众号： 唐僧的碎碎念 ，作者：唐二僧 天塌不下来的 在国内生活、就业，特别是创业和搞金融，有一点非常非常非常重要：你一定要认识到这是一个社会主义国家！ 这是一切经济活动的大前提。 很多接受了“西式教育”的学生，特别是英美留学的“海归”们，经常因为国内社会架构，法律架构似乎跟欧美有那么一点相像，就把在那边学到的东西套回来用，一顿又一顿的被社会毒打后开始怀疑自己怀疑人生：“这TMD是我没学好？” 别怀疑，可能就是因为你当时学的太好了。一般来说西方那套学的越好，在国内“学以致用”就被打的越惨。 举个例子：你在驾校学了个自动挡的C2驾照，现在给你一辆坦克让你开。你能因为这都是有轮子的都能",
+     "title": "中药餐饮，别急着做“万店梦”",
+     "link": "https://www.huxiu.com/article/4917883.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 09:15:30 +0800",
+     "summary": "本文来自微信公众号： 商业评论零售现场 ，作者：贾贺辉 到了冬天，很多商场的负一楼或写字楼底商，很容易看到这样的门店：招牌上写着药膳、本草、食养，门口摆着一台AI脉诊机。进店后，店员会先让顾客扫码测体质，三分钟后拿来一份检测报告并顺势推荐相应的餐品。 你很难说这是一次正经的问诊，也很难说这只是为了填饱肚子的一顿饭，它更像是当下这个消费市场所诞生的新仪式：先把脉，再干饭。 事实上，中药餐饮的风来得并不突然。从中药奶茶、中药咖啡、草本面包，到如今又有了“先把脉再吃饭”的药膳餐厅。以前养生是家里炖汤、秋冬进补；现在养生变成了很多小场景，工作日午餐要少负担，熬夜之后想补救，体检报告出来有点慌，周末吃饭",
      "source": "虎嗅",
-     "zh": "温和的通胀有利于打破阶级固化"
+     "zh": "中药餐饮，别急着做“万店梦”"
+    },
+    {
+     "title": "美国不允许古巴存在，不是因为古巴做错了什么",
+     "link": "https://www.huxiu.com/article/4917827.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 09:15:15 +0800",
+     "summary": "本文来自微信公众号： 新潮沉思录 ，作者：潮思 “美帝国主义者很傲慢，凡是可以不讲理的地方就一定不讲理，要是讲一点理的话，那是被逼得不得已了。” ——《抗美援朝的伟大胜利和今后的任务》，一九五三年九月十二日 2026年12月28日，特朗普在海湖庄园下令，美军出动大批战机入侵古巴领空，F-35战斗机发射32枚精确制导炸弹，击中了哈瓦那港的海军造船厂和四处仓库。特朗普指责古巴“秘密采购、组装、储存和测试攻击无人机”，空袭哈瓦那是为了避免古巴武器“可能直接威胁美国”。宣布摧毁古巴所有进攻性武器之后，特朗普警告如果古巴采取任何进攻性行动，“将遭到更强大、更严厉的打击”。 要理解美国为什么突然攻击古巴，",
+     "source": "虎嗅",
+     "zh": "美国不允许古巴存在，不是因为古巴做错了什么"
+    },
+    {
+     "title": "VZMORE 预告 AX9 Max (Gen 2) 迷你主机，首批采用 LPCAMM2 内存模组",
+     "link": "https://www.ithome.com/1/048/845.htm",
+     "pubDate": "Tue, 29 Dec 2026 01:11:57 GMT",
+     "summary": "IT之家 12 月 29 日消息，迷你主机制造商 VZMORE 当地时间 28 日宣布，将在 CES 2027 发布全新机型 AX9 Max (Gen 2)。该产品 基于 AMD 下一代锐龙 AI 处理器 (\"Medusa Point\") 。 在内存方面，AX9 Max (Gen 2) 并未选择传统的 DDR SO-DIMM 或板载 LPDDR，而是 采用 LPDDR5X-8533 LPCAMM2 内存模组 ，结合 LPDDR5X 的高速高能效和模块化设计的可更换性。这一机型也是首批选择 LPCAMM2 的迷你主机之一。 VZMORE AX9 Max (Gen 2) 配备 V-Boost Pr",
+     "source": "IT之家",
+     "zh": "VZMORE 预告 AX9 Max (Gen 2) 迷你主机，首批采用 LPCAMM2 内存模组"
+    },
+    {
+     "title": "他说：“软件已经死了，”：来自一个真实朋友的故事",
+     "link": "https://www.huxiu.com/article/4917880.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 09:11:55 +0800",
+     "summary": "本文来自微信公众号： ToB产品创新研习社 ，作者：ToB SaaS 大D，原文标题：《他说：“软件已经死了！”——来自一个真实朋友的故事》 他说：“软件已经死了！” 这句话，从我跟他见面的半个小时里，他反复说了13次。 我问他：“老杨，你怎么这么笃定呢？” 老杨用手扶了下那双厚厚的黑框眼镜，眼镜的背面是一双熬的发红的眼睛。 他长叹口气，随后缓缓道来。 老杨原本是鹅厂某产品线的高级产品经理，有着一份体面的收入。今年3月份被迫接受了毕业礼包，然后马不停蹄的召集了几个同样是鹅厂毕业的开发技术人员，一起在深圳郊区大厦租了间办公室。 上半年agent企业平台落地很火，他们将所有的精力都ALL In.在",
+     "source": "虎嗅",
+     "zh": "他说：“软件已经死了，”：来自一个真实朋友的故事"
+    },
+    {
+     "title": "微软更新 Copilot Cowork 模型清单：5 款 Claude 在列，自家 MAI 缺席",
+     "link": "https://www.ithome.com/1/048/844.htm",
+     "pubDate": "Tue, 29 Dec 2026 01:11:28 GMT",
+     "summary": "IT之家 12 月 29 日消息，科技媒体 Windows Latest 昨日（12 月 28 日）发布博文， 报道称微软于圣诞节（25 日）更新 Copilot Cowork 列表，自家 MAI 系列模型依然缺席。 模型 说明 备注 Auto 为任务选择最合适的模型。 默认选项。包含 Fast (快速) 选项, 响应更快。Cowork 会根据请求的类型和复杂度, 从贵组织已启用的模型中挑选模型。 OpenAI GPT 6.2 Sol 智能高效, 适合处理高难度工作。 由 Microsoft 托管。即使租户关闭了 \"OpenAI 作为子处理器 \", 仍可使用。包含 Fast 选项, 该选项由 ",
+     "source": "IT之家",
+     "zh": "微软更新 Copilot Cowork 模型清单：5 款 Claude 在列，自家 MAI 缺席"
+    },
+    {
+     "title": "腾讯首款 3D 枪战手游《全民突击》今日停服，已运营 11 年",
+     "link": "https://www.ithome.com/1/048/843.htm",
+     "pubDate": "Tue, 29 Dec 2026 01:11:07 GMT",
+     "summary": "IT之家 12 月 29 日消息，腾讯首款 3D 枪战手游《全民突击》将于今日 11 点正式停服， 在此之后用户将无法登陆游戏 。 腾讯表示，本次关服是因为业务调整，官方将依据《个人信息保护法》在游戏服务器关闭后对玩家的账号数据及角色资料等信息进行删除。 作为参考，《全民突击》是腾讯于 2015 年推出的全 3D 射击类手机游戏，支持 iOS 与 Android 双平台运行。该作融合 FPS 与 TPS 双重视角，采用定点瞄准射击与掩体躲避机制，并推出自由移动模式实现全地图探索。 IT之家注意到，腾讯对《全民突击》发起了停运补偿活动。2026 年 10 月 29 日 11 点前购买过《全民突击",
+     "source": "IT之家",
+     "zh": "腾讯首款 3D 枪战手游《全民突击》今日停服，已运营 11 年"
+    },
+    {
+     "title": "我，就是公司",
+     "link": "https://www.huxiu.com/article/4917879.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 09:10:30 +0800",
+     "summary": "本文来自微信公众号： 守候微光 ，编辑：|曲俊燕，作者：中国青年报 2026年被业内称为“OPC（一人公司）元年”。前不久，“OPC”还获评“年度十大流行语”之一。在AI驱动下成立一人公司，跑通从创意到产品、从生产到交付的全链条，正成为越来越多年轻人在快速变革时代中的“破局”行动。 中青报·中青网记者赵迪摄影报道 4月29日，北京经济技术开发区，一家OPC社区内，45岁的魏宪伟在工位旁眺望窗外。离开工作近20年的互联网“大厂”岗位后，他将育儿过程中的真实痛点转化为创业方向，带领小团队聚焦AI儿童陪伴相关的硬件开发。中青报·中青网记者赵迪/摄 3月29日，北京，王景初在家中测试自己研发的智能聊天",
+     "source": "虎嗅",
+     "zh": "我，就是公司"
+    },
+    {
+     "title": "2026年，国产大模型企业的“大结果”",
+     "link": "https://www.tmtpost.com/8255748.html",
+     "pubDate": "Tue, 29 Dec 2026 09:10:17 +0800",
+     "summary": "今年，大模型公司不再被问「除了聊天还能干什么」，而被问「算力够不够用」。",
+     "source": "钛媒体",
+     "zh": "2026年，国产大模型企业的“大结果”"
+    },
+    {
+     "title": "企业并不需要Agent，这不可思议，但现实如此",
+     "link": "https://www.huxiu.com/article/4917877.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 09:09:20 +0800",
+     "summary": "本文来自微信公众号： 叶小钗 ，作者：叶小钗，原文标题：《企业并不需要 Agent，这不可思议，但现实如此》 一转眼2026接近尾声，本周会有2-3篇总结性的文章，关于工作感悟和AI发展，今天是第一篇，会概括介绍一下我对Agent发展的一些理解，这里要注意：个人倾向性较强，如果有错漏，大家可以多评论虎正： 业内同学都在说2025是Agent元年、2026是Agent大年，而我们课程体系也是这样设计的，他分为四个阶段： FDE基础方法论，核心关注基础AI工具，如CodeX/WorkBuddy、AI表格的深浅度使用； 简单AI客服，核心关注当前AI最擅长、降本增效最容易的客服场景； 数字分身/复杂",
+     "source": "虎嗅",
+     "zh": "企业并不需要Agent，这不可思议，但现实如此"
+    },
+    {
+     "title": "行业首款阔直板 + 背屏，DOOGEE 宽屏智能手机系列官宣亮相 CES 2027",
+     "link": "https://www.ithome.com/1/048/842.htm",
+     "pubDate": "Tue, 29 Dec 2026 01:06:22 GMT",
+     "summary": "IT之家 12 月 29 日消息，国产三防手机品牌 DOOGEE 官宣，2027 年 1 月 6—9 日，DOOGEE 将在拉斯维加斯 CES 2027 与大家见面。 DOOGEE 宽屏智能手机系列 根据官方预热， DOOGEE 将带来宽屏智能手机系列 ，搭载超大显示屏、交互式双屏、沉浸式音效，以及装进口袋的 AI 智能体验。 IT之家注意到，海报显示，DOOGEE 宽屏智能手机系列包含四款： Wide Mini ，类方形屏幕，尺寸最小 Wide Ace ，背部有环形彩灯和扬声器开孔 Wide Ace Pro ，背部搭载大尺寸背屏 Wide View Ultra ，最大屏幕尺寸 DOOGEE ",
+     "source": "IT之家",
+     "zh": "行业首款阔直板 + 背屏，DOOGEE 宽屏智能手机系列官宣亮相 CES 2027"
+    },
+    {
+     "title": "Springer Nature websites offline for days after cyberattack",
+     "link": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+     "pubDate": "Tue, 29 Dec 2026 01:05:50 +0000",
+     "summary": "Article URL: https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack Comments URL: https://news.ycombinator.com/item?id=51097345 Points: 8 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Springer Nature websites offline for days after cyberattack"
+    },
+    {
+     "title": "英国监管机构提醒消费者：别把你的银行密码交给 AI 智能体",
+     "link": "https://www.ithome.com/1/048/841.htm",
+     "pubDate": "Tue, 29 Dec 2026 01:05:37 GMT",
+     "summary": "IT之家 12 月 29 日消息，据路透社报道，当地时间 29 日，英国金融行为监管局（FCA）提醒消费者，切勿将银行账户密码或登录信息交给 AI 智能体。随着能够自主处理日常事务的 AI 智能体越来越受欢迎，英国金融行为监管局也加强了监管审查。 英国金融行为监管局公布的一项调查显示，八分之一的受访成年人 愿意拿出 100 英镑（IT之家注：现汇率约合 854.4 元人民币）交给 AI 智能体投资，不必每笔交易都经本人批准 。监管机构为此提醒用户，在让 AI 智能体代为操作前，务必弄清楚自己究竟给了它哪些权限。 个人 AI 智能体日渐普及，OpenAI 推出了 ChatGPT Dots，Met",
+     "source": "IT之家",
+     "zh": "英国监管机构提醒消费者：别把你的银行密码交给 AI 智能体"
     },
     {
      "title": "CCPA 新规生效后，美国站用户删除请求量翻倍该怎么接？",
@@ -1698,20 +1786,12 @@ window.INDUSTRY_DATA = {
      "zh": "CCPA 新规生效后，美国站用户删除请求量翻倍该怎么接？"
     },
     {
-     "title": "哈佛大学Pol Antràs：美国加征关税后，中国商品转销会怎样影响其他市场？",
-     "link": "https://www.huxiu.com/article/4917873.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 08:53:56 +0800",
-     "summary": "本文来自微信公众号： 复旦金融评论 ，作者：Pol Antràs 等，原文标题：《哈佛大学 Pol Antràs：美国加征关税后，中国商品转销会怎样影响其他市场？》 ■作者：波尔·安特拉斯（Pol Antràs）；阿德里安·库莱沙（Adrian Kulesza）；安德里亚·F.普雷斯比特罗（Andrea F.Presbitero） ■‍公众号：复旦金融评论 编者按： 美国加征关税后，一些原本销往美国的中国商品转向了其他市场。哪些经济体受到的影响更大？同一批商品进入当地市场，为什么可能让本土生产商面临更激烈的竞争，却让消费者买得更便宜、下游企业的采购成本更低？ 中国商品转销其他市场，哪些经济体受",
-     "source": "虎嗅",
-     "zh": "哈佛大学Pol Antràs：美国加征关税后，中国商品转销会怎样影响其他市场？"
-    },
-    {
-     "title": "银企直联风波：银行验签全部通过，钱为什么还是转走了？",
-     "link": "https://www.huxiu.com/article/4917870.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 08:51:08 +0800",
-     "summary": "本文来自微信公众号： 旧叔笔谈 ，作者：旧叔 近期，由AI攻击导致的银企直联风波走向台前。 随着此前用友和金蝶先后向银企直联客户发出风险提示，提醒客户尽快在银行端开通“网银二次审核”，并建议在开通前先关闭银企直联支付结算服务，关于现阶段AI能力的安全隐患，也再一次引发舆论关注。 两家软件厂商给出的理由很直白，他们收到了来自银行或金融监管机构的风险提示：近期有不法分子入侵企业OA、ERP或司库系统，伪造转账订单，通过银企直联、司库等通道非法划转资金。 值得注意的是，ERP厂商建议关闭的不是企业整套ERP系统，也不是永久取消银企直联，而是暂时切断企业财务系统直接向银行发出付款指令、系统自动出款的通",
-     "source": "虎嗅",
-     "zh": "银企直联风波：银行验签全部通过，钱为什么还是转走了？"
+     "title": "消息称零跑已与宁德时代接洽：高端车型评估接入巧克力换电，把价格打下来",
+     "link": "https://www.ithome.com/1/048/840.htm",
+     "pubDate": "Tue, 29 Dec 2026 00:54:59 GMT",
+     "summary": "IT之家 12 月 29 日消息，今天（29 日）上午，据极片 Lab 独家获悉，零跑汽车正与宁德时代洽谈换电相关事宜，其高端车型正评估 接入巧克力换电 的可行性。 接近零跑的人士透露，零跑希望明年有机会 借换电把价格打下来 ，让高端车型取得更好销量。根据零跑昨天（28 日）公布的信息，零跑汽车董事长朱江明将 2027 年销量目标定为 140 万辆 。 报道指出，换电的价值不只是补能的新方式，更可通过 车电分离 将电池成本从整车售价中剥离出来，直接降低整车的购买门槛。 今年以来，加入换电阵营的车企越来越多。仅在上半年，与宁德时代巧克力换电签约的车企就多达 11 家，涉及 18 个乘用车品牌和 ",
+     "source": "IT之家",
+     "zh": "消息称零跑已与宁德时代接洽：高端车型评估接入巧克力换电，把价格打下来"
     },
     {
      "title": "Rein Security says it was able to manipulate Amazon&apos;s Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
@@ -1720,62 +1800,6 @@ window.INDUSTRY_DATA = {
      "summary": "Financial Times : Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes &nbsp; &mdash;&nbsp; Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be ta",
      "source": "Techmeme",
      "zh": "Rein Security says it was able to manipulate Amazon&apos;s Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)"
-    },
-    {
-     "title": "28省份最新陪读政策盘点：一年最高2万元，直接补给陪读家庭",
-     "link": "https://www.huxiu.com/article/4917872.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 08:49:54 +0800",
-     "summary": "本文来自微信公众号： 大米和小米 ，编辑：何言苏渡，作者：看懂助教陪读，原文标题：《28 省份最新陪读政策盘点：一年最高2万元，直接补给陪读家庭》 孩子进了普通小学，班里能不能有一个人专门跟着他？ 这是很多家长开学季最头疼的事。这个人从哪找？谁来发工资？懂不懂干预？万一出了状况谁来兜底？ 2021年12月，国务院办公厅转发的《“十四五”特殊教育发展提升行动计划》里，首次写入“积极探索科学适宜的孤独症儿童培养方式，研究制定孤独症儿童教育指南，逐步建立助教陪读制度，为孤独症儿童更好融入普通学校学习生活提供支持”。自闭症儿童义务教育入学率97%！国务院公布“十四五”特殊教育发展提升行动计划！ 202",
-     "source": "虎嗅",
-     "zh": "28省份最新陪读政策盘点：一年最高2万元，直接补给陪读家庭"
-    },
-    {
-     "title": "李斌夫妇，联手“收割”中产",
-     "link": "https://www.huxiu.com/article/4917868.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 08:44:21 +0800",
-     "summary": "本文来自微信公众号： 大橘财经 ，作者：周琦 李斌卖蔚来汽车，妻子王奕芝卖女装，一个把车卖到数十万元，一个把衣服卖到数千元。 2020年，王奕芝联合创立Fabrique，通过与全球设计师合作，由自有团队完成产品开发、生产、运营和销售，品牌主力产品定价在1000元至2500元。有媒体爆料，2025年该品牌总销售额达到17亿元，2026年的目标是“冲刺30亿元”。 12月27日，观察者网来到Fabrique位于成都太古里的门店。 “周末这两天是试营业，明天才正式营业，还会有明星到场。”店员向观察者网介绍。 12月28日，Fabrique成都太古里店正式开业，这也是品牌线下的第十家门店。 设计师生意",
-     "source": "虎嗅",
-     "zh": "李斌夫妇，联手“收割”中产"
-    },
-    {
-     "title": "三星首款“安卓本”新线索浮出水面，Bixby 代码暗示 AI 键唤醒、文本拖放等功能",
-     "link": "https://www.ithome.com/1/048/836.htm",
-     "pubDate": "Tue, 29 Dec 2026 00:36:31 GMT",
-     "summary": "IT之家 12 月 29 日消息，外媒 Sammobile 今天（29 日）上午披露，三星正在开发搭载安卓和 One UI 的笔记本电脑。新版 Bixby 应用透露了三星语音助手在电脑上的部分使用方式：或支持 通过 AI 按键唤醒 Bixby 。 应用开发者法哈德 · 阿里 · 贾韦德在分析 Bixby 5.0.20.14 版时发现，应用内有一段代码 专门判断设备是否为笔记本电脑 。一旦识别出电脑，Bixby 就会在设置页面显示专门的说明文字，并有望支持文本拖放。 此前，Galaxy 手机用户就可允许 Bixby 在锁屏状态下工作。新版 Bixby 为电脑上的同一选项编写了专门的说明，其中提到",
-     "source": "IT之家",
-     "zh": "三星首款“安卓本”新线索浮出水面，Bixby 代码暗示 AI 键唤醒、文本拖放等功能"
-    },
-    {
-     "title": "三星 Galaxy A18 5G 手机曝光：续航提升约 17%，国际版将支持卫星连接",
-     "link": "https://www.ithome.com/1/048/835.htm",
-     "pubDate": "Tue, 29 Dec 2026 00:36:08 GMT",
-     "summary": "IT之家 12 月 29 日消息，科技媒体 sammyguru 昨日（12 月 28 日）发布博文，报道称三星 Galaxy A18 5G 手机再获多项认证，续航有望提升 17%，国际版加入卫星连接支持。 报道称 Galaxy A18 5G 手机现身加拿大创新、科学和经济发展部（ISED）数据库及全球认证论坛（GCF）。认证列表证实，这款手机支持 5G、Wi-Fi、蓝牙、NFC 和卫星连接。 Galaxy A18 5G 的国际版（型号 SM-A186B）和美国版（型号 SM-A186U）均已获得美国联邦通信委员会（FCC）认证，且都包含“空间补充覆盖”（Supplemental Coverag",
-     "source": "IT之家",
-     "zh": "三星 Galaxy A18 5G 手机曝光：续航提升约 17%，国际版将支持卫星连接"
-    },
-    {
-     "title": "谷歌工程师用 Rust 重构 Chrome 浏览器标签页、地址栏和工具栏，减少 C++ 依赖",
-     "link": "https://www.ithome.com/1/048/834.htm",
-     "pubDate": "Tue, 29 Dec 2026 00:34:57 GMT",
-     "summary": "IT之家 12 月 29 日消息，据科技媒体 Windows Latest 今天报道，谷歌正稳步推进 Rust 重写 Chrome 浏览器部分界面的工作，目前 Chrome 主要使用 C++ 语言编写，但越来越多需要保障内存安全的组件已开始使用 Rust。 谷歌曾在此前表示，公司正探索使用 Rust 或 Web 技术（HTML、CSS 和 TypeScript）重写 Chrome 顶层用户界面的可能性，希望借此减少传统 C++ 框架的依赖。 谷歌工程师 Alex Attar 于本月下旬提交代码，用 Rust 实现 Chrome 工具栏的按钮。该原型的后续版本甚至加入了“Rust 驱动的浏览器顶",
-     "source": "IT之家",
-     "zh": "谷歌工程师用 Rust 重构 Chrome 浏览器标签页、地址栏和工具栏，减少 C++ 依赖"
-    },
-    {
-     "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-     "link": "https://omalled.com/projects/apps/uncraq/",
-     "pubDate": "Tue, 29 Dec 2026 00:28:19 +0000",
-     "summary": "I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI's Image 2.6 models, which struggle to rem",
-     "source": "Hacker News",
-     "zh": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser"
-    },
-    {
-     "title": "苹果 iOS 27 隐藏桌面编辑功能曝光：浮动工具栏、轻点多选等",
-     "link": "https://www.ithome.com/1/048/833.htm",
-     "pubDate": "Tue, 29 Dec 2026 00:27:23 GMT",
-     "summary": "IT之家 12 月 29 日消息，消息源 @itspdfu 今天（12 月 29 日）在 X 平台发布推文，分享了一段演示视频，并透露在 iOS 27 早期测试版中， 苹果针对主屏幕编辑功能试验过多项相关改动，但最终都没有发布。 IT之家附上相关演示如下： 消息源称苹果公司在 iOS 27 首个开发者预览版 Beta 中尝试测试，开发者可以通过 PrototypeTools 在 SBHIconEditingSettings 中找到。 本次改动中最值得关注的是浮动工具栏，用户可以把它拖到屏幕上的任意位置，让其不遮挡操作，它也可以折叠到屏幕侧边。工具栏提供创建文件夹、创建页面的选项，还有一个撤销按",
-     "source": "IT之家",
-     "zh": "苹果 iOS 27 隐藏桌面编辑功能曝光：浮动工具栏、轻点多选等"
     },
     {
      "title": "Edge AI Daily 早报（12月29日）",
@@ -1789,25 +1813,9 @@ window.INDUSTRY_DATA = {
      "title": "Inference Cooperative",
      "link": "https://inference.coop/",
      "pubDate": "Tue, 29 Dec 2026 00:18:46 +0000",
-     "summary": "Article URL: https://inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51096845 Points: 10 # Comments: 2",
+     "summary": "Article URL: https://inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51096845 Points: 15 # Comments: 2",
      "source": "Hacker News",
      "zh": "Inference Cooperative"
-    },
-    {
-     "title": "华为何刚预热 FreeClip 2 耳夹耳机匠心系列：充电盒变身“玲珑宝匣”，用上细木镶嵌手艺",
-     "link": "https://www.ithome.com/1/048/831.htm",
-     "pubDate": "Tue, 29 Dec 2026 00:17:02 GMT",
-     "summary": "IT之家 12 月 29 日消息，今天（29 日）上午，华为董事、终端 BG CEO@华为何刚 在微博发文，预热华为 FreeClip 2 耳夹耳机“匠心系列”。何刚直言，自己看到的实物“确实很精致，越看越喜欢”。 何刚透露，华为此次尝试把细木镶嵌的手艺放进一只小小的充电盒里，还有一个很特别的名字 —— 玲珑宝匣。 5 种木材，裁成 130 多枚木嵌片，10 层精密嵌套 ，一点点嵌合、敲平。盒盖上的“飞鸟缠枝”，盒底的“并蒂花开”，藏着很美好的祝福；金缃、瑞红两款配色，也带着新年的喜气。 今年 11 月，华为终端 BG 音频产品领域总经理杨光伟宣布，FreeClip 系列耳夹耳机 2024 年",
-     "source": "IT之家",
-     "zh": "华为何刚预热 FreeClip 2 耳夹耳机匠心系列：充电盒变身“玲珑宝匣”，用上细木镶嵌手艺"
-    },
-    {
-     "title": "戴耳机也能把 iPhone 存储空间塞满？苹果 AirPods Pro 3 被曝固件更新 Bug",
-     "link": "https://www.ithome.com/1/048/830.htm",
-     "pubDate": "Tue, 29 Dec 2026 00:09:21 GMT",
-     "summary": "IT之家 12 月 29 日消息，据科技媒体 Macrumors 昨天报道，苹果 AirPods Pro 3 耳机的固件存在一个 Bug，可能导致 iPhone 大量存储空间被占用。 据报道，当 AirPods Pro 3 连接到 iPhone 时，手机会检查耳机是否有可用固件更新。这时苹果的固件检查机制会告知手机有新固件可用，于是 iPhone 开始下载。但解压后系统才发现其中的固件（IT之家注：9B47）已在耳机中安装，因此 AirPods 会拒绝安装。 等到 iPhone 下次检查更新时 ， 整个过程又会重演 。 新的固件副本就这样一遍遍被解压、拒绝安装，每份副本的大小为 18MB。这些",
-     "source": "IT之家",
-     "zh": "戴耳机也能把 iPhone 存储空间塞满？苹果 AirPods Pro 3 被曝固件更新 Bug"
     },
     {
      "title": "【钛晨报】2027年1月1日起中国调整部分商品关税税率税目；据报OpenAI Q4业绩未达自身设定的目标；财政部、税务总局发布《关于明确契税有关事项的公告》",
@@ -1821,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "Progress in the slow removal of high memory",
      "link": "https://lwn.net/Articles/1111617/",
      "pubDate": "Mon, 28 Dec 2026 23:09:32 +0000",
-     "summary": "Article URL: https://lwn.net/Articles/1111617/ Comments URL: https://news.ycombinator.com/item?id=51096046 Points: 11 # Comments: 0",
+     "summary": "Article URL: https://lwn.net/Articles/1111617/ Comments URL: https://news.ycombinator.com/item?id=51096046 Points: 14 # Comments: 0",
      "source": "Hacker News",
      "zh": "Progress in the slow removal of high memory"
     },
@@ -1829,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
      "link": "https://www.petervijeh.com/projects/cuba-strike",
      "pubDate": "Mon, 28 Dec 2026 22:35:04 +0000",
-     "summary": "Article URL: https://www.petervijeh.com/projects/cuba-strike Comments URL: https://news.ycombinator.com/item?id=51095595 Points: 139 # Comments: 51",
+     "summary": "Article URL: https://www.petervijeh.com/projects/cuba-strike Comments URL: https://news.ycombinator.com/item?id=51095595 Points: 142 # Comments: 57",
      "source": "Hacker News",
      "zh": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike"
     },
@@ -1837,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent",
      "link": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
      "pubDate": "Mon, 28 Dec 2026 22:25:55 +0000",
-     "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent Comments URL: https://news.ycombinator.com/item?id=51095482 Points: 52 # Comments: 42",
+     "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent Comments URL: https://news.ycombinator.com/item?id=51095482 Points: 56 # Comments: 44",
      "source": "Hacker News",
      "zh": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent"
     },
@@ -1845,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "The recovery of the Morris Worm's original source code, after 38 years",
      "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
      "pubDate": "Mon, 28 Dec 2026 22:13:22 +0000",
-     "summary": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 62 # Comments: 12",
+     "summary": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 63 # Comments: 14",
      "source": "Hacker News",
      "zh": "The recovery of the Morris Worm's original source code, after 38 years"
     },
@@ -1904,14 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
      "source": "TechCrunch",
      "zh": "How Hinge is courting an AI-wary Gen Z"
-    },
-    {
-     "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)",
-     "link": "https://www.techmeme.com/261228/p20#a261228p20",
-     "pubDate": "Mon, 28 Dec 2026 14:05:20 -0500",
-     "summary": "Zac Hall / 9to5Mac : OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode &nbsp; &mdash;&nbsp; OpenAI has added live iPhone and iPad app previews to Codex Cloud.&nbsp; You can now describe an app",
-     "source": "Techmeme",
-     "zh": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)"
     }
    ]
   },
@@ -1921,6 +1921,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "What’s new in Android’s December 2026 Google System Updates",
+     "link": "https://9to5google.com/2026/12/28/december-2026-google-system-updates/",
+     "pubDate": "Tue, 29 Dec 2026 01:21:00 +0000",
+     "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC. Some features apply to end users, while others are aimed at developers. more…",
+     "source": "9to5Google",
+     "zh": "What’s new in Android’s December 2026 Google System Updates"
+    },
     {
      "title": "What actually happens when an EV runs out of battery power while you're driving?",
      "link": "https://www.engadget.com/2354127/ev-runs-out-of-battery-power-while-driving-what-happens/",
@@ -2130,14 +2138,6 @@ window.INDUSTRY_DATA = {
      "zh": "Samsung takes notes from Google Pixel with AI photo history in One UI 9.5"
     },
     {
-     "title": "Galaxy Buds Active leak with a more traditional over-ear design",
-     "link": "https://9to5google.com/2026/12/28/galaxy-buds-active-leaks-over-ear-design/",
-     "pubDate": "Mon, 28 Dec 2026 17:25:53 +0000",
-     "summary": "Samsung is getting things together for a big Galaxy S27 launch next year, which means accessories like these leaked Galaxy Buds Active earbuds will need to be ready at their side. These opt for a more familiar experience as true workout earbuds. more…",
-     "source": "9to5Google",
-     "zh": "Galaxy Buds Active leak with a more traditional over-ear design"
-    },
-    {
      "title": "Leica says it was working on a mirrorless camera years before the Panasonic G1",
      "link": "https://www.dpreview.com/news/leica-says-it-was-working-on-a-mirrorless-camera-years-before-the-panasonic-g1/",
      "pubDate": "Mon, 28 Dec 2026 17:21:12 +0000",
@@ -2170,52 +2170,28 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "大北农：融资净偿还67.88万元，融资余额5.26亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612293966423473.html",
-     "pubDate": "Tue, 29 Dec 2026 09:00:49 +0800",
-     "summary": "交易所最新数据显示，大北农于2026年12月28日获融资买入409.70万元，融资偿还477.57万元， 当日融资净偿还67.88万元。 目前，该股融资余额5.26亿，占流通市值比例为5.07%。 该股当日融券卖出34.99万股，融券偿还9500股， 融券净卖出34.04万股。 目前，该股融券余量173.44万股，融券余额480.43万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引",
-     "source": "东方财富股票",
-     "zh": "大北农：融资净偿还67.88万元，融资余额5.26亿元"
+     "title": "传台积电明年涨价5%~10% 预期连续四年调高报价 英伟达、Meta争抢产能",
+     "link": "https://finance.eastmoney.com/news/1345,202612293966514273.html",
+     "pubDate": "Tue, 29 Dec 2026 09:16:01 +0800",
+     "summary": "12月29日，财闻海外资讯援引台湾经济日报消息， 台积电 （TSM.US） 明年将再度涨价，依客户制程与下单量不同， 涨幅约5%至10% 。 台积电 重申不评论价格问题，强调定价策略始终以策略导向。 据悉，AI驱动 半导体 与 先进封装 需求超乎预期，叠加生产成本上扬与通膨等因素，是此次涨价主因。 台积电 去年第4季已对客户预告，并陆续协商将 连续四年（2026年至2029年）调高报价 ，调幅依个别客户情况而定。 业界透露，AI与高速运算（HPC）需求强劲，台积电 2纳米家族包含A16制程产能严重供不应求 ，连 英伟达 （NVDA.US） 都不够用， Meta（META.US） 也加入抢产能，",
+     "source": "东方财富资讯",
+     "zh": "传台积电明年涨价5%~10% 预期连续四年调高报价 英伟达、Meta争抢产能"
     },
     {
-     "title": "融发核电：融资净买入395.46万元，融资余额3.27亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612293966423159.html",
-     "pubDate": "Tue, 29 Dec 2026 09:00:48 +0800",
-     "summary": "交易所最新数据显示，融发核电于2026年12月28日获融资买入3480.12万元，融资偿还3084.66万元， 当日融资净买入395.46万元。 目前，该股融资余额3.27亿，占流通市值比例为3.38%。 该股当日无融券交易。目前，该股融券余量4.05万股，融券余额21.18万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富",
-     "source": "东方财富股票",
-     "zh": "融发核电：融资净买入395.46万元，融资余额3.27亿元"
+     "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+     "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+     "pubDate": "Tue, 29 Dec 2026 01:15:00 GMT",
+     "summary": "“He has given them until March 2027 to move out.”",
+     "source": "MarketWatch",
+     "zh": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?"
     },
     {
-     "title": "天海电子：融资净买入4.71万元，融资余额9377.12万元",
-     "link": "https://stock.eastmoney.com/news/1697,202612293966422772.html",
-     "pubDate": "Tue, 29 Dec 2026 09:00:46 +0800",
-     "summary": "交易所最新数据显示，天海电子于2026年12月28日获融资买入349.13万元，融资偿还344.42万元， 当日融资净买入4.71万元。 目前，该股融资余额9377.12万，占流通市值比例为5.91%。 该股当日无融券交易。目前，该股融券余量8500股，融券余额21.34万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此",
-     "source": "东方财富股票",
-     "zh": "天海电子：融资净买入4.71万元，融资余额9377.12万元"
-    },
-    {
-     "title": "英华特：融资净买入83.4万元，融资余额4414.44万元",
-     "link": "https://stock.eastmoney.com/news/1697,202612293966422581.html",
-     "pubDate": "Tue, 29 Dec 2026 09:00:46 +0800",
-     "summary": "交易所最新数据显示，英华特于2026年12月28日获融资买入263.23万元，融资偿还179.83万元， 当日融资净买入83.4万元。 目前，该股融资余额4414.44万，占流通市值比例为4.01%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "英华特：融资净买入83.4万元，融资余额4414.44万元"
-    },
-    {
-     "title": "泽宇智能：融资净偿还133.48万元，融资余额1.4亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612293966422111.html",
-     "pubDate": "Tue, 29 Dec 2026 09:00:42 +0800",
-     "summary": "交易所最新数据显示， 泽宇智能 于2026年12月28日获融资买入458.83万元，融资偿还592.31万元， 当日融资净偿还133.48万元。 目前，该股融资余额1.40亿，占流通市值比例为3.72%。 该股当日融券卖出900股，融券偿还0股， 融券净卖出900股。 目前，该股融券余量1.91万股，融券余额30.29万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的",
-     "source": "东方财富股票",
-     "zh": "泽宇智能：融资净偿还133.48万元，融资余额1.4亿元"
-    },
-    {
-     "title": "中锐股份：融资净偿还56.89万元，融资余额1.09亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612293966422014.html",
-     "pubDate": "Tue, 29 Dec 2026 09:00:40 +0800",
-     "summary": "交易所最新数据显示， 中锐股份 于2026年12月28日获融资买入251.12万元，融资偿还308.01万元， 当日融资净偿还56.89万元。 目前，该股融资余额1.09亿，占流通市值比例为4.98%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "中锐股份：融资净偿还56.89万元，融资余额1.09亿元"
+     "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+     "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+     "pubDate": "Tue, 29 Dec 2026 01:13:25 GMT",
+     "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+     "source": "CNBC",
+     "zh": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA"
     },
     {
      "title": "防御预算“无上限”！全球银行业眼下头号任务：不惜代价防止AI网攻",
@@ -2224,6 +2200,30 @@ window.INDUSTRY_DATA = {
      "summary": "在AI技术遭黑客大肆滥用的背景下，全球 银行 业正面临前所未有的 网络安全 威胁。 银行 业正努力应对网络攻击的激增，这促使一些高管重新分配技术支出和资源，将重点放在保护公司安全上。 随着先进AI工具让黑客更容易发现系统漏洞，并以前所未有的效率精准锁定目标企业，这种防御压力未来或进一步加剧。 银行 在多个方面面临网络风险。它们掌握着海量的客户数据，一旦泄露，可能会破坏客户的信任。它们还依赖密码学来保护最敏感的信息——从支付到数字签名——而AI进步正威胁这种密码体系。 在整个银行业，首席执行官们已将 网络安全 列为首要关切，他们正投入大量时间以及资金，以加固系统以防患于未然。 位于罗德岛州普罗维",
      "source": "东方财富资讯",
      "zh": "防御预算“无上限”！全球银行业眼下头号任务：不惜代价防止AI网攻"
+    },
+    {
+     "title": "AI正在引爆网络安全需求",
+     "link": "https://wallstreetcn.com/articles/3789088",
+     "pubDate": "Tue, 29 Dec 2026 08:58:58 +0800",
+     "summary": "一场席卷全球金融机构的网络攻击潮正在蔓延。 今年9月底以来，韩国至少9家银行被曝遭遇网络攻击。进入12月，香港多家券商陆续发现客户账户出现未经授权的证券交易。12月27日，马来亚银行新加坡方面也证实，旗下138名客户遭遇未经授权的资金转账，涉及金额22.7万新元。 国内金融机构同样未能幸免。 据财新12月26日报道，涉及国内50多家第三方支付机构银企直连业务的结算账户遭到黑客借助AI工具发起的入侵，个别企业账户资金被盗划数百万元。 在这轮网络攻击潮中，AI的身影愈发频繁地出现。国际网络安全公司Group-IB于12月披露的一组数据显示，今年上半年，该公司仅发现1家金融机构遭遇AI驱动的入侵，而",
+     "source": "华尔街见闻",
+     "zh": "AI正在引爆网络安全需求"
+    },
+    {
+     "title": "估值逼近重置成本，CoreWeave成并购资本口中的“肥肉”",
+     "link": "https://wallstreetcn.com/articles/3789085",
+     "pubDate": "Tue, 29 Dec 2026 08:57:24 +0800",
+     "summary": "CoreWeave的估值已接近自建同等规模算力的成本。 若股价进一步走低，这家AI新型云服务商（neocloud）可能成为大型云厂商或私募股权机构 的收购目标。 今年以来，随着市场对其前景的信心减弱， CoreWeave股价已下跌超20% 。计入620亿美元债务，截至周四，公司企业价值为 937亿美元 ，相当于每吉瓦在运容量约 550亿美元 。英伟达首席执行官黄仁勋估计，建设1吉瓦数据中心的成本为500亿至600亿美元。 据科技媒体The Information 12月28日报道，潜在买家中，微软兼具财力和业务动机，亚马逊可借收购扩大自研AI芯片的应用，私募股权机构也被视为可能人选。Meta同",
+     "source": "华尔街见闻",
+     "zh": "估值逼近重置成本，CoreWeave成并购资本口中的“肥肉”"
+    },
+    {
+     "title": "标普500大规模调仓：伟创力分拆公司Axiom纳入 安波福降至小盘指数",
+     "link": "https://stock.eastmoney.com/news/11228,202612293966434128.html",
+     "pubDate": "Tue, 29 Dec 2026 08:57:24 +0800",
+     "summary": "美东时间周一，标普道琼斯指数公司宣布，对其旗舰股票基准指数进行大规模调整，其中最引人关注的是将云与 电力 基础设施公司 Axiom Solutions International I nc纳入标普500指数。 Axiom Solutions是现有成分股 伟创力 （Flex Ltd，NASDAQ：FLEX）分拆出的子公司，主营业务为云与 电力 基础设施建设，预计于2027年1月4日完成分拆。 在同日开盘前，Axiom Solutions将取代 汽车 技术公司安波福 Aptiv PLC （NYSE：APTV）在指数中的位置；随后于1月5日按照全球行业分类标准（GICS）重新归类至工业板块。 与此同",
+     "source": "东方财富资讯",
+     "zh": "标普500大规模调仓：伟创力分拆公司Axiom纳入 安波福降至小盘指数"
     },
     {
      "title": "Trump set for showdown with Congress over Cuba strikes",
@@ -2250,20 +2250,20 @@ window.INDUSTRY_DATA = {
      "zh": "今日看点｜五大交易所标准仓单和国债作为保证金业务手续费标准调整为0"
     },
     {
-     "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-     "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-     "pubDate": "Tue, 29 Dec 2026 00:43:42 GMT",
-     "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
-     "source": "CNBC",
-     "zh": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA"
-    },
-    {
      "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
      "link": "https://wallstreetcn.com/articles/3782813",
      "pubDate": "Tue, 29 Dec 2026 08:43:28 +0800",
      "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
      "source": "华尔街见闻",
      "zh": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！"
+    },
+    {
+     "title": "美国国防部：将长鑫科技移出“中国军事企业”名单",
+     "link": "https://finance.eastmoney.com/news/1344,202612293966367176.html",
+     "pubDate": "Tue, 29 Dec 2026 08:43:07 +0800",
+     "summary": "当地时间12月28日，美国国防部发布公告，决定将中国 存储芯片 制造商长鑫存储移出“中国军方企业”名单。美国国防部同时表示，不排除基于其他或补充理由重新将该公司列入名单。 长鑫存储于2025年1月首次被列入美国国防部“中国军方企业”名单。2026年8月28日，长鑫存储向美国法院提起诉讼，称其生产的DRAM芯片用于民用和商业领域，与中国军方没有关联，并指美国国防部将其列入名单的决定缺乏证据、违反正当程序。公司还表示，在正式起诉前一年多，已持续向美方提交材料，要求重新审查相关认定。 中方多次就美方无理打压中企作出表态。今年6月，中国外交部发言人在例行记者会上表示，中方一贯坚决反对美方泛化国家安全概",
+     "source": "东方财富资讯",
+     "zh": "美国国防部：将长鑫科技移出“中国军事企业”名单"
     },
     {
      "title": "“真间谍软件”？Anthropic被曝在Claude隐藏扫描软件，详细收集用户电脑信息",
@@ -2298,14 +2298,6 @@ window.INDUSTRY_DATA = {
      "zh": "A股热点前瞻丨人工智能法草案提请审议；美国对古巴发动精确打击"
     },
     {
-     "title": "单抗类生物药集采今日合肥开标：涉15个品规 近30家企业角逐超300亿元市场",
-     "link": "https://hk.eastmoney.com/news/11362,202612293966362450.html",
-     "pubDate": "Tue, 29 Dec 2026 08:23:42 +0800",
-     "summary": "单抗类生物药首次全国联盟集采 今日将在安徽合肥开标。 12月29日，全国药品联盟集中带量采购（单克隆抗体）报价信息公开大会在安徽合肥举办。按照安排，上午8时至9时30分受理申报材料，此后进入申报信息公开大会，10时30分公布第一阶段拟中选结果以及规则二、规则三、规则四名单，11时30分至12时30分进入第二阶段报价信息公开，此后公布第二阶段拟中选结果。 此次集采涉及阿达木单抗、贝伐珠单抗、地舒单抗、利妥昔单抗、曲妥珠单抗、托珠单抗、英夫利西单抗7个通用名，划分为8个报价单元、15个品规。业内估算，相关药品市场规模 超300亿元 。 近30家企业 通过资格审核，将同台报价，覆盖罗氏、 艾伯维 、",
-     "source": "东方财富资讯",
-     "zh": "单抗类生物药集采今日合肥开标：涉15个品规 近30家企业角逐超300亿元市场"
-    },
-    {
      "title": "The Iran war tested crypto. Here&apos;s how Dubai and bitcoin fared",
      "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
      "pubDate": "Tue, 29 Dec 2026 00:21:14 GMT",
@@ -2320,38 +2312,6 @@ window.INDUSTRY_DATA = {
      "summary": "OpenAI曾向投资者承诺2027年实现1050亿美元营收，但按11月的增速推算，其面临约440亿美元的巨大缺口，这正引发支持者对该公司1万亿美元IPO估值的强烈担忧。 据《金融时报》和《华尔街日报》报道，自今年夏季年化收入达到500亿美元以来，这家ChatGPT开发商的收入增长已明显放缓，第四季度业绩不及内部预期。 投资者目前的最新表态是，在任何人准备为其支付1万亿美元的估值之前，OpenAI必须证明其能够从超10亿的用户群体中实现真正的商业化变现。 负面预期已经对资本市场产生直接冲击。受此消息以及算法交易的抛售影响，周一软银在东京市场的股价下跌2.3%，并拖累日经指数跌破60000点大关。",
      "source": "华尔街见闻",
      "zh": "收入缺口440亿美元！OpenAI增长放缓，万亿美元IPO面临考验"
-    },
-    {
-     "title": "普京确认俄导弹曾飞入芬兰 称将展开调查",
-     "link": "https://finance.eastmoney.com/news/1344,202612293966344677.html",
-     "pubDate": "Tue, 29 Dec 2026 08:10:13 +0800",
-     "summary": "当地时间12月28日，芬兰总统府发布通报称，芬兰总统斯图布当天同俄罗斯总统普京通电话，讨论了23日俄罗斯巡航导弹进入芬兰领空并被芬方击落一事。 通报称，普京表示，俄罗斯导弹因技术故障进入芬兰领空。斯图布表示，此类事件不应重演，芬兰将在国家层面以及与欧盟和北约盟友的协作层面，就后续行动作出决定。 据俄罗斯方面28日消息， 俄总统普京确认，飞入芬兰的是俄制KH-101导弹，携带了400公斤高爆弹头，射程2800公里。导弹因技术故障偏离指定航线，并非蓄意飞向芬兰。 普京称，击落KH-101导弹的命令已经下达，但军方没来得及采取任何行动，因为当时距离太短，导弹瞬间已进入芬兰境内。他认为，若由俄军在某一",
-     "source": "东方财富资讯",
-     "zh": "普京确认俄导弹曾飞入芬兰 称将展开调查"
-    },
-    {
-     "title": "特朗普称他可能会与古巴领导层沟通，古巴国家主席否认遭袭后寻求对话",
-     "link": "https://wallstreetcn.com/articles/3789080",
-     "pubDate": "Tue, 29 Dec 2026 08:07:01 +0800",
-     "summary": "美国总统特朗普28日在佛罗里达州海湖庄园一场新闻发布会上表示，美国将与古巴展开对话，他本人可能会与古巴领导层沟通，如果事情的发展“达不到让我们满意的程度，我们不会善罢甘休”。 美军当天凌晨对古巴发动军事行动。特朗普称，接下来事态如何发展，还需要一段时间才能见分晓，美国国务卿鲁比奥定于28日和29日与古巴高层人士通电话，如果“他们不能给出令人满意的答复……我们将像处理委内瑞拉问题那样，有条不紊地推进”。 特朗普还说：“我们现在开始第一阶段。但第一阶段并不是结束。” 被问及是否有证据表明古巴此前计划袭击美国时，特朗普表示，“没有”发现古巴准备袭美的相关声明。按照他的说法，古巴拥有先进的武器且储备规",
-     "source": "华尔街见闻",
-     "zh": "特朗普称他可能会与古巴领导层沟通，古巴国家主席否认遭袭后寻求对话"
-    },
-    {
-     "title": "12月29日投资日历 | 腿式机器人出口管制生效",
-     "link": "https://finance.eastmoney.com/news/11848,202612293966318047.html",
-     "pubDate": "Tue, 29 Dec 2026 08:01:24 +0800",
-     "summary": "（1）国务院新闻办公室于12月29日下午3时举行“新征程上的奋斗者”中外记者见面会，第48届世界技能大赛获奖选手代表围绕“技能改变世界技能照亮前程”与中外记者见面交流。 （2）中国贸促会于12月29日上午10:00在中国贸促会礼堂组织召开12月例行新闻发布会。 （3）商务部、海关总署公告2026年第63号，对部分腿式 机器人 相关物项实施出口管制，自12月29日起正式实施。 （4）央行有4000亿元14天期逆回购到期。 （5）2026摩尔线程MUSA开发者大会（MDC2026）于12月29日至30日在北京 中关村 国际创新中心举行，预计发布10余项新品、技术及解决方案，新一代GPU产品进展为关",
-     "source": "东方财富资讯",
-     "zh": "12月29日投资日历 | 腿式机器人出口管制生效"
-    },
-    {
-     "title": "避险光环褪色：2026年黄金走势更像股票",
-     "link": "https://wallstreetcn.com/articles/3789078",
-     "pubDate": "Tue, 29 Dec 2026 07:59:48 +0800",
-     "summary": "黄金在2026年交出了一份反常的成绩单。中东战事未歇、通胀顽固、美联储转向加息，这些传统上利好金价的条件悉数出现，金价却正走向十多年来最差的一年。更反常的是，它越来越像一只股票：标普500指数下跌的日子里，黄金多数时候跟着跌。 据《华尔街日报》12月28日报道，金价在1月底一度突破每盎司5500美元的历史高位，此后自盘中高点回落逾30%。衡量黄金与股市联动程度的相关系数，今年从长期接近零的水平升至约0.41。 按0代表毫无关联、1代表完全同步的尺度衡量，全球最大黄金ETF——GLD与标普500指数的相关系数在2005年至2025年间平均约为0.04。今年这一数字升至约0.41。 9月以来，标普",
-     "source": "华尔街见闻",
-     "zh": "避险光环褪色：2026年黄金走势更像股票"
     },
     {
      "title": "Cuba’s president leads anti-US rallies in Havana",
@@ -2408,6 +2368,46 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Block gets preliminary court approval for $150M shareholder suit settlement"
+    },
+    {
+     "title": "Medical Properties Trust closes on $866M credit facility refinancing",
+     "link": "https://seekingalpha.com/news/4687055-medical-properties-trust-closes-on-866m-credit-facility-refinancing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 16:43:13 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Medical Properties Trust closes on $866M credit facility refinancing"
+    },
+    {
+     "title": "Ocean Power Technologies receives NYSE notice over delayed quarterly filing",
+     "link": "https://seekingalpha.com/news/4687054-ocean-power-technologies-receives-nyse-notice-over-delayed-quarterly-filing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 28 Dec 2026 16:42:31 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Ocean Power Technologies receives NYSE notice over delayed quarterly filing"
+    },
+    {
+     "title": "How Trump’s Cuba campaign unfolded",
+     "link": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1",
+     "pubDate": "Mon, 28 Dec 2026 21:35:27 GMT",
+     "summary": "US president has had the communist island in his sights since American forces captured Venezuela’s Maduro in January",
+     "source": "Financial Times",
+     "zh": "How Trump’s Cuba campaign unfolded"
+    },
+    {
+     "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+     "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+     "pubDate": "Mon, 28 Dec 2026 20:59:00 GMT",
+     "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
+     "source": "MarketWatch",
+     "zh": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes."
+    },
+    {
+     "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+     "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+     "pubDate": "Mon, 28 Dec 2026 20:55:00 GMT",
+     "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut",
+     "source": "MarketWatch",
+     "zh": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears"
     }
    ]
   },

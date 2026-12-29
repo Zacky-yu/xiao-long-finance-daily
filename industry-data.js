@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/29 17:51:41",
+ "generated_at": "2026/12/29 18:00:42",
  "recent_days": 7,
  "industries": [
   {
@@ -1250,14 +1250,6 @@ window.INDUSTRY_DATA = {
      "zh": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration"
     },
     {
-     "title": "Avio’s Vega C launches all-Italian radar constellation",
-     "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
-     "pubDate": "Mon, 28 Dec 2026 16:38:40 +0000",
-     "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Avio’s Vega C launches all-Italian radar constellation"
-    },
-    {
      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
      "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
      "pubDate": "Mon, 28 Dec 2026 15:25:51 +0000",
@@ -1330,14 +1322,6 @@ window.INDUSTRY_DATA = {
      "zh": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba"
     },
     {
-     "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
-     "link": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
-     "pubDate": "Mon, 28 Dec 2026 04:44:00 +0000",
-     "summary": "NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "SLS Short Stack primed for 39B testing ahead of Artemis III"
-    },
-    {
      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
      "link": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
      "pubDate": "Sun, 27 Dec 2026 21:16:14 +0000",
@@ -1378,14 +1362,6 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Lunar"
     },
     {
-     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
-     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
-     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
-     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
-    },
-    {
      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
      "pubDate": "Thu, 24 Dec 2026 13:35:32 +0000",
@@ -1410,14 +1386,6 @@ window.INDUSTRY_DATA = {
      "zh": "NASA orders emergency spacewalks to replace space station cooling system pump"
     },
     {
-     "title": "Humanity now has its first Fully Recoverable Rocket",
-     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
-     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
-     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Humanity now has its first Fully Recoverable Rocket"
-    },
-    {
      "title": "2026 Wrapped: Funding Boom",
      "link": "https://payloadspace.com/2026-wrapped-funding-boom/",
      "pubDate": "Wed, 23 Dec 2026 13:30:00 +0000",
@@ -1432,14 +1400,6 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
      "source": "Spaceflight Now",
      "zh": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher"
-    },
-    {
-     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
-     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
-     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship"
     },
     {
      "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
@@ -1464,6 +1424,14 @@ window.INDUSTRY_DATA = {
      "summary": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment […] The post Sparkwing is ready for GEO: First geostationary flight wing co",
      "source": "SpaceNews",
      "zh": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat"
+    },
+    {
+     "title": "Exclusive: Xona Loses Test Sat, Says Service Still on Track",
+     "link": "https://payloadspace.com/exclusive-xona-loses-test-satellite-retires-pulsar-0/",
+     "pubDate": "Tue, 22 Dec 2026 13:55:00 +0000",
+     "summary": "Xona recently weathered anomalies on both its first satellite, Pulsar-0, and one of the experimental satellites it launched in October. The post Exclusive: Xona Loses Test Sat, Says Service Still on Track appeared first on Payload .",
+     "source": "Payload",
+     "zh": "Exclusive: Xona Loses Test Sat, Says Service Still on Track"
     }
    ]
   },
@@ -1674,6 +1642,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "破产基金的份额，被挂上淘宝",
+     "link": "https://www.huxiu.com/article/4918099.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 17:47:19 +0800",
+     "summary": "本文来自微信公众号： 投中网 ，作者：韦香惠 创投造富下的另一角景象。 接连三次流拍后，重庆观天下壹号旅游股权投资基金90%的出资份额，近日再度挂上阿里资产。 从2.7亿元到2.16亿元再到1.728亿元，每流拍一次，起拍价就打八折。前三场拍卖加起来，围观1202次，报名的一个也没有。最新一次的起拍价已经降到了1.3824亿元，比最初低了近一半。 投资机构破产倒也算不上什么稀罕事。据不完全统计，仅12月，阿里资产、京东拍卖上就有至少8家股权基金的份额进入拍卖排期，起拍价从1元到上亿元不等。有些是当年需要托关系才能拿到的基金份额，到现在即便打了折，想找个买家也没那么容易。 一级市场向来多的是造富",
+     "source": "虎嗅",
+     "zh": "破产基金的份额，被挂上淘宝"
+    },
+    {
+     "title": "Ai用的电子布，一年暴涨286%",
+     "link": "https://www.huxiu.com/article/4918096.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 17:43:48 +0800",
+     "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 12月29日，卓创资讯给出一块电路板用玻璃布的价格：7628厚布12月中下旬站在16元/米，年初4.15元/米，一年涨了286%。前一天，建滔积层板把这笔成本往下传，FR-4覆铜板全系上调10%，薄布做的半固化片上调20%。布在覆铜板成本里只占两成，上半年板厂的成本涨27%、售价涨33%，毛利率从18.4%走到30.7%。同一轮涨价里，先收到钱的不是布，是手里既有布又有板的人。 16元一米，和一张涨价通知 12月29日，证券日报引卓创资讯数据：主流7628电子布从2026年初每米4.15元，走到12月中下旬站稳每米16元附近，年内累",
+     "source": "虎嗅",
+     "zh": "Ai用的电子布，一年暴涨286%"
+    },
+    {
      "title": "Windows 3.1&apos;s source code seems to have leaked on the Internet Archive; developers say it is Microsoft&apos;s March 1992 release and have compiled a build for MS-DOS (Yuval Goel/Notebookcheck)",
      "link": "https://www.techmeme.com/261229/p2#a261229p2",
      "pubDate": "Tue, 29 Dec 2026 04:40:01 -0500",
@@ -1682,12 +1666,12 @@ window.INDUSTRY_DATA = {
      "zh": "Windows 3.1&apos;s source code seems to have leaked on the Internet Archive; developers say it is Microsoft&apos;s March 1992 release and have compiled a build for MS-DOS (Yuval Goel/Notebookcheck)"
     },
     {
-     "title": "流量机遇之外，出海企业如何获得经营复利？｜钛媒体出海参考",
+     "title": "流量机遇之外，出海企业如何获得经营复利？｜出海参考",
      "link": "https://www.tmtpost.com/8256432.html",
      "pubDate": "Tue, 29 Dec 2026 17:31:12 +0800",
      "summary": "一次经营经验如何转为持续增长？",
      "source": "钛媒体",
-     "zh": "流量机遇之外，出海企业如何获得经营复利？｜钛媒体出海参考"
+     "zh": "流量机遇之外，出海企业如何获得经营复利？｜出海参考"
     },
     {
      "title": "如果你执行力不强，就不要再许什么新年愿望了",
@@ -1762,22 +1746,6 @@ window.INDUSTRY_DATA = {
      "zh": "《龙之家族 3》成 2026 年盗版下载量最高电视剧，力压《辐射 2》《七王国的骑士》"
     },
     {
-     "title": "把止痛写成了治愈，把清单变回了心情",
-     "link": "https://www.huxiu.com/article/4918083.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 17:07:14 +0800",
-     "summary": "本文来自微信公众号： ICT解读者 ，作者：ICT解读者 老解，原文标题：《南方周末2027新年献词：把止痛写成了治愈，把清单变回了心情》 南方周末今年的新年献词，年度词选了Human，面对读者，开篇就问“人类寻找人类，是怎样的场景”，结尾收在“每个人都是自己的未来”。 作为新年献词，它保持着一贯的温度，用词虽暖，但对于读者所面临的时代压力，这篇献词所能做的，也就是情绪止痛而已。 献词铺开的困境很沉重：厄尔尼诺肆虐、百年变局加速演进，周期折叠、内卷涌动，机器越来越像人，而人越来越像机器。 叩问随之而来：“人之所以为人者，何已也？” 追问连番再至：“你是甘心做流水线的产品、大模型的参数，还是要走",
-     "source": "虎嗅",
-     "zh": "把止痛写成了治愈，把清单变回了心情"
-    },
-    {
-     "title": "灵童机器人完成Pre-A轮融资：硬件卖一次，IP和陪伴如何卖第二次",
-     "link": "https://www.huxiu.com/article/4918081.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 17:07:13 +0800",
-     "summary": "本文来自微信公众号： 科技C位 ，作者：东木褚 近日，灵童机器人完成新一轮Pre-A轮融资，投资方包括清智资本、西湖科创投等。 公司同时披露，FR-NIA在日本GREEN FUNDING平台筹集约5000万日元，获得近500位支持者，并登上平台日榜第一。 这组数字让灵童获得了比展会围观更扎实的验证： 确实有一小群消费者愿意为微型仿生机器人预付款。 但众筹金额尚不能直接记作营收，更不能证明长期陪伴需求已经成立。 灵童接下来要回答的，除了如何把机器人做小，还有如何把一次心动变成持续使用和反复付费。 一支老团队，绕开了家庭全能机器人 灵童的团队对机器人并不陌生。 创始人陆杰从1998年开始创业，曾参",
-     "source": "虎嗅",
-     "zh": "灵童机器人完成Pre-A轮融资：硬件卖一次，IP和陪伴如何卖第二次"
-    },
-    {
      "title": "GPSR 标签合规，3 人团队怎么排期才不耽误上架？",
      "link": "https://www.baijing.cn/question/639756",
      "pubDate": "Tue, 29 Dec 2026 09:02:57 +0000",
@@ -1808,14 +1776,6 @@ window.INDUSTRY_DATA = {
      "summary": "为什么一件商品要标出四个价格？",
      "source": "钛媒体",
      "zh": "“国补最后三天”，是谁在催你下单？"
-    },
-    {
-     "title": "时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长",
-     "link": "https://www.solidot.org/story?sid=86284",
-     "pubDate": "Tue, 29 Dec 2026 16:51:39 +0800",
-     "summary": "时差反应会严重干扰睡眠结构。发表在柳叶刀子刊《eClinical Medicine》上的一项研究分析了 68,229 名 Google Health 用户在 2025 年 6 月 7 日到 2026 年 6 月 8 日期间的 92,864 次跨时区旅行事件（≥2 个时区），根据可穿戴传感器数据评估了总睡眠时长和快速眼动（REM）睡眠的每日偏差。结果显示，睡眠时长通常会在 24-48 小时内恢复，但 REM 睡眠需要更长时间才能恢复。如果向东旅行且跨越多个时区，REM 睡眠需要长达 14 天才能恢复正常。",
-     "source": "Solidot",
-     "zh": "时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长"
     },
     {
      "title": "12 月第十次故障：DeepSeek 网页与 API 性能下降约 34 分钟，服务恢复后短时间内再次遇到问题",
@@ -1853,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "LinkedIn is increasingly being used as a dating site",
      "link": "https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site",
      "pubDate": "Tue, 29 Dec 2026 08:28:10 +0000",
-     "summary": "Article URL: https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site Comments URL: https://news.ycombinator.com/item?id=51100778 Points: 13 # Comments: 5",
+     "summary": "Article URL: https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site Comments URL: https://news.ycombinator.com/item?id=51100778 Points: 19 # Comments: 7",
      "source": "Hacker News",
      "zh": "LinkedIn is increasingly being used as a dating site"
     },
@@ -1874,20 +1834,20 @@ window.INDUSTRY_DATA = {
      "zh": "巴西Pix接入排期只剩三周，两人团队怎么排才不压垮上线？"
     },
     {
+     "title": "Building a joyful and extensive font-testing machine",
+     "link": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+     "pubDate": "Tue, 29 Dec 2026 07:39:35 +0000",
+     "summary": "Article URL: https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/ Comments URL: https://news.ycombinator.com/item?id=51100388 Points: 12 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Building a joyful and extensive font-testing machine"
+    },
+    {
      "title": "尼日利亚拉各斯清关平均7天，回款周期拉到45天该怎么压？",
      "link": "https://www.baijing.cn/question/639752",
      "pubDate": "Tue, 29 Dec 2026 07:31:00 +0000",
      "summary": "12人团队做肯尼亚和尼日利亚两地的小家电，月出货约40个柜，走海运到拉各斯港后清关平均要7天，加上末端派送，从下单到签收整体35天左右。用Paystack和Flutterwave收款，客户确认收货后才放款，实际回款周期被拉到45天，现金流压力很大。试过改走拉各斯海外仓前置备货，但滞销SKU占了两成库存；也试过空运补货，单件物流成本涨了3倍多。现在卡在时效和回款怎么平衡上，想直接问结论：这种量级下是该压海外仓比例，还是换清关代理和末端派送商？",
      "source": "白鲸出海",
      "zh": "尼日利亚拉各斯清关平均7天，回款周期拉到45天该怎么压？"
-    },
-    {
-     "title": "MIT 工程师将塑料垃圾变成食品原料",
-     "link": "https://www.solidot.org/story?sid=86283",
-     "pubDate": "Tue, 29 Dec 2026 15:29:34 +0800",
-     "summary": "MIT 研究团队通过基因工程改造细菌，将塑料废弃物分解产生的有机化合物转化为维生素和蛋白质等营养物质，并将其制成食品原料，用于制作蛋白棒。这项发表于最新一期《自然·化学工程》杂志的研究，为塑料废弃物资源化利用提供了新思路。中聚乙烯等塑料富含碳元素，却因分子结构稳定，难以直接被生物利用。团队开发了一种两阶段工艺，首先在强酸环境下将塑料分解为不同长度的二羧酸链，再利用微生物将其转化为营养物质。他们选用的是一种名为贝利阿西尼托杆菌的细菌。这种细菌具有较强的代谢能力，常被用于生物分子合成。通过基因工程改造，研究团队使其能够利用更多类型的二羧酸，包括含 5 个和 7个 碳原子的碳链。这些有机化合物进入细",
-     "source": "Solidot",
-     "zh": "MIT 工程师将塑料垃圾变成食品原料"
     },
     {
      "title": "净利跌七成、前次募投“无法判断效益”，海正生材再募5亿加码3D打印",
@@ -1906,12 +1866,20 @@ window.INDUSTRY_DATA = {
      "zh": "A look at Ohio State&apos;s bet on an \"AI first\" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wall Street Journal)"
     },
     {
-     "title": "Linux Man pages 再次因缺乏资金停止维护",
-     "link": "https://www.solidot.org/story?sid=86282",
-     "pubDate": "Tue, 29 Dec 2026 14:04:36 +0800",
-     "summary": "Linux Man pages 维护者 Alejandro Colomar 再次宣布无限期暂停维护工作。Man pages 是 manual page 的缩写。Alejandro 称在经济上已无法继续工作，将暂时且无限期停止 Linux man-pages 和 shadow 项目的工作。他曾在 2024 年 8 月因相同的原因而停止维护 Man pages 项目，几个月后获得赞助恢复了工作。",
-     "source": "Solidot",
-     "zh": "Linux Man pages 再次因缺乏资金停止维护"
+     "title": "rm -rf /usr (2011)",
+     "link": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+     "pubDate": "Tue, 29 Dec 2026 05:28:12 +0000",
+     "summary": "Article URL: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123 Comments URL: https://news.ycombinator.com/item?id=51099356 Points: 86 # Comments: 29",
+     "source": "Hacker News",
+     "zh": "rm -rf /usr (2011)"
+    },
+    {
+     "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+     "link": "https://github.com/JacksonDam/32Silicon",
+     "pubDate": "Tue, 29 Dec 2026 05:21:30 +0000",
+     "summary": "Article URL: https://github.com/JacksonDam/32Silicon Comments URL: https://news.ycombinator.com/item?id=51099304 Points: 25 # Comments: 5",
+     "source": "Hacker News",
+     "zh": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta"
     }
    ]
   },
@@ -2170,6 +2138,30 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+     "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+     "pubDate": "Tue, 29 Dec 2026 09:55:34 GMT",
+     "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+     "source": "CNBC",
+     "zh": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island"
+    },
+    {
+     "title": "Biggest stock movers Tuesday: IonQ, Aveanna Healthcare climb ahead of S&P index inclusions",
+     "link": "https://seekingalpha.com/news/4687074-biggest-stock-movers-tuesday-ionq-aveanna-healthcare-climb-ahead-of-sp-index-inclusions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 04:48:41 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Biggest stock movers Tuesday: IonQ, Aveanna Healthcare climb ahead of S&P index inclusions"
+    },
+    {
+     "title": "深交所正式发布！稳市力量再壮大 带来增量资金 提升市场流动性",
+     "link": "https://finance.eastmoney.com/news/1345,202612293966874393.html",
+     "pubDate": "Tue, 29 Dec 2026 17:47:35 +0800",
+     "summary": "创业板做市商制度正式落地。 12月29日，深交所发布《深圳证券交易所创业板股票做市交易业务细则》（以下简称《做市业务细则》），明确了创业板做市服务申请与终止、做市商权利与义务、监督管理等内容，对创业板股票做市交易业务进行规范管理。 业内人士指出，创业板引入做市商制度，是在深化投资端改革方面，壮大稳市力量、增强市场韧性、提升运行质量的重要机制安排。能够带来增量资金，提升市场流动性，降低价格波动，促进市场稳健运行，提升定价效率，减少买卖价差，提升市场吸引力，服务新质生产力发展。 券商以备案方式申请做市服务 《做市业务细则》明确了做市交易业务的定义和对做市商的基本要求。 在做市服务申请与终止方面，《",
+     "source": "东方财富资讯",
+     "zh": "深交所正式发布！稳市力量再壮大 带来增量资金 提升市场流动性"
+    },
+    {
      "title": "Santa leaves a gap: SPY's worst post-Christmas open on record",
      "link": "https://seekingalpha.com/news/4687129-santa-leaves-a-gap-spys-worst-post-christmas-open-on-record?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 29 Dec 2026 04:43:27 -0500",
@@ -2192,54 +2184,6 @@ window.INDUSTRY_DATA = {
      "summary": "12月29日，摩尔线程大宗交易成交50万股，成交额1.59亿元，占当日总成交额的2.97%，成交价318.45元，较市场收盘价320.82元折价0.74%。",
      "source": "经济观察网",
      "zh": "摩尔线程今日大宗交易折价成交50万股，成交额1.59亿元"
-    },
-    {
-     "title": "12月29日南向资金净卖逾24亿港元，近7亿抢筹农业银行",
-     "link": "https://stock.eastmoney.com/news/11761,202612293966867789.html",
-     "pubDate": "Tue, 29 Dec 2026 17:38:29 +0800",
-     "summary": "恒生指数12月29日 涨0.5%， 收报22496.09点。南向资金今日 净卖出港股24.21亿港元。 南向资金今日成交额631.13亿港元，港股大市成交1386.61亿港元。 南向十大成交股中， 农业银行 、 建设银行 、 工商银行 分别获净买入6.82亿港元、6.19亿港元、3.97亿港元。 药明生物 、 腾讯控股 、 中芯国际 分别遭净卖出1.86亿港元、1.66亿港元、1.00亿港元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上",
-     "source": "东方财富股票",
-     "zh": "12月29日南向资金净卖逾24亿港元，近7亿抢筹农业银行"
-    },
-    {
-     "title": "南向资金净卖逾24亿港元，近7亿抢筹农业银行",
-     "link": "https://stock.eastmoney.com/news/11762,202612293966867522.html",
-     "pubDate": "Tue, 29 Dec 2026 17:38:19 +0800",
-     "summary": "恒生指数12月29日涨0.5%，收报22496.09点。南向资金今日净卖出港股24.21亿港元。南向资金今日成交额631.13亿港元，港股大市成交1386.61亿港元。 南向十大成交股中， 农业银行 、 建设银行 、 工商银行 分别获净买入6.82亿港元、6.19亿港元、3.97亿港元。 药明生物 、 腾讯控股 、 中芯国际 分别遭净卖出1.86亿港元、1.66亿港元、1.00亿港元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信",
-     "source": "东方财富股票",
-     "zh": "南向资金净卖逾24亿港元，近7亿抢筹农业银行"
-    },
-    {
-     "title": "12月29日北向资金最新动向（附十大成交股）",
-     "link": "https://stock.eastmoney.com/news/11780,202612293966867412.html",
-     "pubDate": "Tue, 29 Dec 2026 17:38:19 +0800",
-     "summary": "交易所最新数据显示，12月29日北向资金共成交1439.37亿元，占两市总成交额的12.36%。 药明康德 、 贵州茅台 、 寒武纪 位列 沪股通 成交前三，成交额分别为10.67亿、10.24亿、7.74亿； 中际旭创 、 宁德时代 、 深信服 位列 深股通 成交前三，成交额分别为17.45亿、13.82亿、11.51亿。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的",
-     "source": "东方财富股票",
-     "zh": "12月29日北向资金最新动向（附十大成交股）"
-    },
-    {
-     "title": "国网蒙东电力构建全链条防御体系 守护冬季民生用电",
-     "link": "https://finance.eastmoney.com/news/1355,202612293966866677.html",
-     "pubDate": "Tue, 29 Dec 2026 17:36:43 +0800",
-     "summary": "近日，内蒙古出现低温降雪天气，带动供暖用电负荷攀升，电网运行压力加大。国网蒙东 电力 以安全韧性电网建设为主线，推动防灾抗灾从“灾后抢修”向全链条防御转变，筑牢民生用电保障防线。 精准预判是主动防灾的关键一环。蒙东电网供电区域横跨高寒林区、草原和丘陵，输电线路走廊长，气象灾害差异大。国网蒙东 电力 防灾减灾系统可实现对覆冰、山火、雷电、风害、强对流等13类灾害风险的预警。今年以来，该系统已累计推送预警1.3万余条，其中覆冰风险预警命中率达84%，为灾害处置抢出“窗口期”。 与此同时，蒙东电网线路抗灾能力也在持续提升。今年以来，国网蒙东 电力 完成96项抗冰防舞动治理技术改造，投运35千伏及以上",
-     "source": "东方财富股票",
-     "zh": "国网蒙东电力构建全链条防御体系 守护冬季民生用电"
-    },
-    {
-     "title": "梦网科技：子公司遭合同诈骗 涉案预付款约2.34亿元",
-     "link": "https://finance.eastmoney.com/news/11215,202612293966867990.html",
-     "pubDate": "Tue, 29 Dec 2026 17:34:50 +0800",
-     "summary": "梦网科技 (002123.SZ)公告称，公司子公司鞍山市云数科技发展有限公司与山东民生集团、联陆智能科技(上海)、天津开发区中环系统 电子 工程三家交易对手方签署设备采购合同，并分别支付预付款1.96亿元、3149万元、711万元， 合计约2.34亿元 。三家交易对手方均未按合同约定时间交付设备，预付款项及相应违约金暂未退回。鉴于对方涉嫌合同诈骗，鞍山云数已向公安机关报案并收到《立案告知书》， 案件已立案侦查 。该事项尚处侦查阶段，可能对公司本期或期后利润造成不利影响，公司生产经营正常。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "梦网科技：子公司遭合同诈骗 涉案预付款约2.34亿元"
-    },
-    {
-     "title": "摩尔线程推出具身智能全栈平台MT LambdaX",
-     "link": "https://finance.eastmoney.com/news/11134,202612293966862638.html",
-     "pubDate": "Tue, 29 Dec 2026 17:34:49 +0800",
-     "summary": "北京商报讯（记者王天逸）12月29日，摩尔线程在MDC 2026上推出面向 物理AI 打造的具身智能全栈平台MT LambdaX，打通仿真、训练与部署全流程，以“一个平台、一站开发、一键部署”推动 物理AI 发展。 同时，摩尔线程发起成立“LambdaX伙伴联盟”，凝聚生态合力，加速 物理AI 规模化应用。 现场，搭载MTT E300 AI模组的人形 机器人 登台互动，依托“云端S5000训练+端侧E300部署”，展示了全身运动控制模型Anchor 1的端侧落地能力。 （文章来源：北京商报）",
-     "source": "东方财富股票",
-     "zh": "摩尔线程推出具身智能全栈平台MT LambdaX"
     },
     {
      "title": "创业板做市商制度落地 解读来了！",
@@ -2322,14 +2266,6 @@ window.INDUSTRY_DATA = {
      "zh": "Skanska wins $57M contract to replace Market Street Bridge in California"
     },
     {
-     "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-     "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-     "pubDate": "Tue, 29 Dec 2026 09:05:36 GMT",
-     "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-     "source": "CNBC",
-     "zh": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island"
-    },
-    {
      "title": "固态电池产业化渐近 17股未来业绩有望高增长",
      "link": "https://stock.eastmoney.com/news/11134,202612293966840291.html",
      "pubDate": "Tue, 29 Dec 2026 17:01:00 +0800",
@@ -2338,12 +2274,12 @@ window.INDUSTRY_DATA = {
      "zh": "固态电池产业化渐近 17股未来业绩有望高增长"
     },
     {
-     "title": "UK financial services workers are concerned about the AI skills gap - Imperial College London",
-     "link": "https://www.finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Tue, 29 Dec 2026 09:00:00 GMT",
-     "summary": "Research from Imperial College London found that a third (34%) of financial services professionals fear their skillsets are falling short amid tech innovations.",
-     "source": "Finextra",
-     "zh": "UK financial services workers are concerned about the AI skills gap - Imperial College London"
+     "title": "兴源环境、永泰能源、海航控股收盘价跌破1元",
+     "link": "https://stock.eastmoney.com/news/11215,202612293966837120.html",
+     "pubDate": "Tue, 29 Dec 2026 16:58:54 +0800",
+     "summary": "今日，A股又有3家公司收盘价跌破1元， 兴源环境 、 永泰能源 、 海航控股 股价集体大跌，收盘价均在1元以下。 兴源环境 兴源环境 （300266）今日大跌11.21%，报收于0.95元/股，收盘首次跌破1元，最新总市值为14.76亿元。该股今日盘中一度下探至0.91元，创上市以来股价新低。 公开资料显示，公司主营装备制造、数智能碳、 环境治理 三大业务，主要产品包括 环保 及农牧装备、环境 综合 治理、数智能碳。 业绩方面，公司2026年前三季度实现营业收入5.73亿元，同比下降13.69%；净利润亏损1.66亿元。 永泰能源 永泰能源 （600157）今日股价跌停，报收0.95元/股，收",
+     "source": "东方财富资讯",
+     "zh": "兴源环境、永泰能源、海航控股收盘价跌破1元"
     },
     {
      "title": "划走一笔钱之前，谁来核验？",
@@ -2352,22 +2288,6 @@ window.INDUSTRY_DATA = {
      "summary": "资金流转的效率提升了。但原本分散于不同岗位、不同人员之间的制衡机制，是否也在数字化过程中得到了同等有效的保留？",
      "source": "经济观察网",
      "zh": "划走一笔钱之前，谁来核验？"
-    },
-    {
-     "title": "从降额到清理存量睡眠卡 银行信用卡风控年末再升级 背后有何原因？",
-     "link": "https://stock.eastmoney.com/news/11219,202612293966832949.html",
-     "pubDate": "Tue, 29 Dec 2026 16:50:30 +0800",
-     "summary": "财联社12月29日讯（记者邹俊涛） 临近年末， 银行 信用卡风控管理进一步收紧。 12月28日，抚顺 银行 发布《关于加强信用卡交易管理的公告》，表示将进一步加强信用卡（含公务卡）交易管理，持续开展交易监测，对 异常交易及行为采取警示提醒、限制或取消交易、中止或停止信用卡使用等措施 。 值得关注的是，此次公告还将 存量账户清理纳入管控范围 。抚顺 银行 表示，将对过期卡、长期睡眠卡、长期未激活卡加强管理，采取包括但不限于止付、调额、注销等措施。 该行表示，上述措施旨在防范信用卡被用于电信网络诈骗、赌博、洗钱等非法交易。 据了解，这并非近期银行信用卡风控收紧的孤立案例。此前，多家银行已陆续对部分",
-     "source": "东方财富资讯",
-     "zh": "从降额到清理存量睡眠卡 银行信用卡风控年末再升级 背后有何原因？"
-    },
-    {
-     "title": "机构调研丨人形机器人+物联网 这家公司聚焦关键执行部件 自研灵巧手已跑通“0-1”工程验证",
-     "link": "https://finance.eastmoney.com/news/11822,202612293966817964.html",
-     "pubDate": "Tue, 29 Dec 2026 16:34:43 +0800",
-     "summary": "12月29日，多家上市公司发布投资者关系活动记录表公告，披露各自与机构之间的业务交流内容，其中透露出公司业务布局的诸多进展与亮点。 拓邦股份 ：自研灵巧手电机产线直播一次通过率97.5% 拓邦股份 近日接受长盛基金、 国泰海通 、大摩基金、信达澳亚、泰康资产等多家机构调研，交流主要聚焦于公司人形 机器人 业务进展与经营近况。 经营层面，公司称，今年第三季度实现收入 32.66亿元 、 同比增长21.63% ，恢复至两位数增速，收入增速已出现边际改善。利润端主要受汇率波动、原材料价格上涨、供需波动及新业务投入的 综合 影响。 拓邦股份 认为，公司自身盈利能力和经营质量并未发生重大变化，随着外部阶",
-     "source": "东方财富资讯",
-     "zh": "机构调研丨人形机器人+物联网 这家公司聚焦关键执行部件 自研灵巧手已跑通“0-1”工程验证"
     },
     {
      "title": "创业板午后回落一度转跌，网络安全再掀涨停潮，国债集体反弹，恒指、恒科指齐涨，半导体活跃",
@@ -2394,20 +2314,68 @@ window.INDUSTRY_DATA = {
      "zh": "Michael Burry says AI bubble is busted, questions Nvidia's reliance on Jensen Huang"
     },
     {
-     "title": "VanEck Technology TruSector ETF declares quarterly distribution of $0.0313",
-     "link": "https://seekingalpha.com/news/4687117-vaneck-technology-trusector-etf-declares-quarterly-distribution-of-00313?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 03:27:17 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "VanEck Technology TruSector ETF declares quarterly distribution of $0.0313"
-    },
-    {
      "title": "日元逼近年内低点，日本散户押注干预，多家机构为何认为还没到出手时机？",
      "link": "https://wallstreetcn.com/articles/3789114",
      "pubDate": "Tue, 29 Dec 2026 15:55:52 +0800",
      "summary": "日元跌势重燃干预预期，但多位策略师认为，当前行情尚不足以促使日本当局出手。即便干预落地，在美元全面走强的背景下，效果也可能难以持久。 据彭博报道，日元兑美元周一一度下跌0.6%，至162.91，为7月触及年内低点163.99以来的最弱水平。美国对古巴发动空袭，推升了美元需求。周二东京早盘，日元收复部分失地，在162.62附近交投。 部分机构将干预门槛指向更弱的位置。Resona Holdings和三井住友银行的策略师认为，美元兑日元可能要升破165或开始测试该水平，日本当局才会采取行动。 日本散户则已提前布局。自周一上午以来，押注干预的个人投资者大幅增持日元多头。一旦这些仓位遭到挤压，美元兑日",
      "source": "华尔街见闻",
      "zh": "日元逼近年内低点，日本散户押注干预，多家机构为何认为还没到出手时机？"
+    },
+    {
+     "title": "最卷的机构“卷”出了问题，一周内四家券商被“点名”",
+     "link": "https://wallstreetcn.com/articles/3789116",
+     "pubDate": "Tue, 29 Dec 2026 15:32:52 +0800",
+     "summary": "12月21日至25日，不到一周内，监管密集出手。银行间市场交易商协会、深圳证监局、青岛证监局和中国人民银行甘肃省分行先后披露四份监管文件，涉及国泰海通、中山证券、联储证券、华龙证券四家券商及两名从业人员。 年末这一轮集中“点名”，释放出更明确的信号。券商机构的执业质量与从业人员的行为边界，正在被逐项核查、从严把关。 不该做的事情不能做，该有的风控流程一个也不能疏忽。 国泰海通：因内卷被查 2026年12月25日晚间，银行间市场交易商协会（后简称“银行间协会”）再度出手，公告对国泰海通证券股份有限公司启动自律调查，理由是其不遵守所签署的自律公约，在提供中介服务过程中存在“内卷式”竞争，干扰市场正",
+     "source": "华尔街见闻",
+     "zh": "最卷的机构“卷”出了问题，一周内四家券商被“点名”"
+    },
+    {
+     "title": "英伟达预训练研究员：2万亿参数Nemotron AI模型正在开发中，预计2027年发布",
+     "link": "https://wallstreetcn.com/articles/3789113",
+     "pubDate": "Tue, 29 Dec 2026 15:27:40 +0800",
+     "summary": "英伟达正将其开放权重模型推向更大规模，同时把推理速度和部署效率置于研发重点。 据预训练研究员 George Grigorev 在接受 MTS 采访时透露， 公司正在研发旗舰级 Nemotron 模型，总参数量约 2 万亿，活跃参数量为 1000 亿，计划明年（2027 年）晚些时候发布。 尽管这款 2 万亿参数的 AI 模型采用了稀疏架构，但作为一款前沿级大语言模型（LLM），其对显存（VRAM）的需求依然会非常巨大。 此前，英伟达凭借可在本地运行的小型模型已引起广泛关注；而此次即将发布的新模型，则标志着该公司在“稀疏混合专家”（sparse mixture-of-experts）架构领域迈出",
+     "source": "华尔街见闻",
+     "zh": "英伟达预训练研究员：2万亿参数Nemotron AI模型正在开发中，预计2027年发布"
+    },
+    {
+     "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+     "link": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+     "pubDate": "Tue, 29 Dec 2026 06:20:47 GMT",
+     "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+     "source": "CNBC",
+     "zh": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets"
+    },
+    {
+     "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+     "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+     "pubDate": "Tue, 29 Dec 2026 05:30:00 GMT",
+     "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+     "source": "MarketWatch",
+     "zh": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?"
+    },
+    {
+     "title": "Trump says U.S. has &apos;total control&apos; of Hormuz as Iran questions Washington&apos;s commitment to talks",
+     "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+     "pubDate": "Tue, 29 Dec 2026 05:17:31 GMT",
+     "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+     "source": "CNBC",
+     "zh": "Trump says U.S. has &apos;total control&apos; of Hormuz as Iran questions Washington&apos;s commitment to talks"
+    },
+    {
+     "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+     "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+     "pubDate": "Tue, 29 Dec 2026 04:42:42 GMT",
+     "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+     "source": "CNBC",
+     "zh": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test"
+    },
+    {
+     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+     "pubDate": "Tue, 29 Dec 2026 04:25:00 GMT",
+     "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+     "source": "MarketWatch",
+     "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
     }
    ]
   },

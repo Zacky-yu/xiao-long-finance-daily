@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/29 09:28:11",
+ "generated_at": "2026/12/29 09:31:50",
  "recent_days": 7,
  "industries": [
   {
@@ -394,6 +394,14 @@ window.INDUSTRY_DATA = {
      "zh": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India"
     },
     {
+     "title": "Where Tourists Matter",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/where-tourists-matter-2026-12/",
+     "pubDate": "Mon, 28 Dec 2026 14:25:24 +0000",
+     "summary": "Travel and tourism is projected to contribute 88.7% of Macau’s GDP in 2026, according to a report from the WTTC. Macau, a special administrative region of China, is a small […] The post Where Tourists Matter appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Where Tourists Matter"
+    },
+    {
      "title": "ChipAgents Named Startup of the Year: From Agentic AI to the Future of Semiconductor Engineering",
      "link": "https://semiwiki.com/eda/chipagents-ai/377774-chipagents-named-startup-of-the-year-from-agentic-ai-to-the-future-of-semiconductor-engineering/",
      "pubDate": "Mon, 28 Dec 2026 14:00:34 +0000",
@@ -434,6 +442,46 @@ window.INDUSTRY_DATA = {
      "zh": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement"
     },
     {
+     "title": "HBM4E moves into mass production early",
+     "link": "https://www.electronicsweekly.com/news/business/hbm4e-moves-into-mass-production-early-2026-12/",
+     "pubDate": "Mon, 28 Dec 2026 06:16:00 +0000",
+     "summary": "SK hynix has started mass production of HBM4E earlier than expected. “By starting mass production early, we can supply production-grade units for qualification to multiple global customers and accelerate system-level […] The post HBM4E moves into mass production early appeared first on Electronics W",
+     "source": "Electronics Weekly",
+     "zh": "HBM4E moves into mass production early"
+    },
+    {
+     "title": "Trump says he won’t sign tech export bill but it will become law",
+     "link": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
+     "pubDate": "Mon, 28 Dec 2026 06:15:50 +0000",
+     "summary": "President Trump has said he will not sign the tech export bill passed by Congress last week but it will still become the law. Legislation passed by Congress can become […] The post Trump says he won’t sign tech export bill but it will become law appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Trump says he won’t sign tech export bill but it will become law"
+    },
+    {
+     "title": "AI pushing network ICs towards chiplet architectures",
+     "link": "https://www.electronicsweekly.com/news/business/ai-demands-pushing-networking-ics-to-chiplet-architectures-2026-12/",
+     "pubDate": "Mon, 28 Dec 2026 06:09:27 +0000",
+     "summary": "AI datacentres are driving demand for networking silicon that delivers higher bandwidth, lower latency, and greater power efficiency, says TrendForce. Switch ASICs have advanced from 51.2 Tbps to 102.4 Tbps […] The post AI pushing network ICs towards chiplet architectures appeared first on Electroni",
+     "source": "Electronics Weekly",
+     "zh": "AI pushing network ICs towards chiplet architectures"
+    },
+    {
+     "title": "SK Hynix  to set up $10bn tech investment fund",
+     "link": "https://www.electronicsweekly.com/news/business/sk-hynix-to-set-up-10bn-tech-investment-fund-2026-12/",
+     "pubDate": "Mon, 28 Dec 2026 06:09:03 +0000",
+     "summary": "SK Hynix is putting up $10 billion to invest in AI and IC companies. The money will be paid, in $2.5 billion quarterly instalments, into a fund which will be […] The post SK Hynix to set up $10bn tech investment fund appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "SK Hynix  to set up $10bn tech investment fund"
+    },
+    {
+     "title": "Samsung to retake DRAM crown",
+     "link": "https://www.electronicsweekly.com/news/business/samsung-to-retake-dram-crown-2026-12/",
+     "pubDate": "Mon, 28 Dec 2026 06:04:03 +0000",
+     "summary": "Samsung is expected to rank No. 1 in global DRAM revenue share in 2026 on an annual basis, at 38%, says Counterpoint Research. In 2025, SK hynix narrowly led Samsung […] The post Samsung to retake DRAM crown appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Samsung to retake DRAM crown"
+    },
+    {
      "title": "PDF Solutions: From a Niche Yield Improvement Software Company to a Toll Collector on Semiconductor Autonomy",
      "link": "https://semiwiki.com/eda/pdf-solutions/377421-pdf-solutions-from-a-niche-yield-improvement-software-company-to-a-toll-collector-on-semiconductor-autonomy/",
      "pubDate": "Sun, 27 Dec 2026 18:00:21 +0000",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Kevin Berghoff is co-founder and CEO of QuantumDiamonds, where he leads commercial strategy, fundraising and partnerships. Before starting the company he was a consultant at McKinsey & Company, advising high-technology companies on growth strategy. He holds a master’s in international management, an",
      "source": "SemiWiki",
      "zh": "CEO Interview with Kevin Berghoff of QuantumDiamonds"
-    },
-    {
-     "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-     "link": "https://spectrum.ieee.org/analog-ai-chips",
-     "pubDate": "Sat, 26 Dec 2026 15:00:02 +0000",
-     "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI i",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "Power-Hungry Data Centers Welcome Analog Chips in 2027"
-    },
-    {
-     "title": "What Do You Want to Build This Holiday?",
-     "link": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
-     "pubDate": "Thu, 24 Dec 2026 17:16:22 +0000",
-     "summary": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp. The post What Do You Want to Build This Holiday? appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "What Do You Want to Build This Holiday?"
-    },
-    {
-     "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
-     "link": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
-     "pubDate": "Thu, 24 Dec 2026 12:05:53 +0000",
-     "summary": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared",
-     "source": "EE Times",
-     "zh": "Spain’s Tech Investment Chief Outlines a Photonics Strategy"
-    },
-    {
-     "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
-     "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
-     "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
-     "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
-     "source": "EE Times",
-     "zh": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia"
-    },
-    {
-     "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
-     "link": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/",
-     "pubDate": "Wed, 23 Dec 2026 23:00:00 +0000",
-     "summary": "As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products. The post Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal"
-    },
-    {
-     "title": "1AU emerges from stealth with $325m to deliver directed energy systems for US defense",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/1au-231226.shtml",
-     "pubDate": "Wed, 23 Dec 2026 20:42:18 GMT",
-     "summary": "1AU Technologies of Austin, TX, USA — a directed energy company building semiconductor-based high-energy laser (HEL) and high-power microwave (HPM) systems — has secured multiple direct prime contracts with the US government designed to “advance national missile defense priorities and US Space Force",
-     "source": "Semiconductor Today",
-     "zh": "1AU emerges from stealth with $325m to deliver directed energy systems for US defense"
     }
    ]
   },
@@ -1674,6 +1674,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "筹钱续命，HJT跨界者还能“挺”多久？",
+     "link": "https://www.huxiu.com/article/4917885.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 09:22:44 +0800",
+     "summary": "本文来自微信公众号： 北极星太阳能光伏网 ，作者：燕七 近期，琏升科技接连传来融资消息：向控股股东海南琏升定增募资4.7亿元获证监会同意注册，全部用于偿还有息负债及利息；12月11日，隆华科技旗下晶联光电又出资567万元，增资入股其HJT业务主体眉山琏升。 与琏升科技通过股权融资偿债、引入产业资本不同，*ST泉为获得的“输血”更为直接。2026年12月以来，公司累计获得2.56亿元现金捐赠，捐赠方为预重整投资主体，目的同样指向维持上市地位和正常经营。 融资仍在继续，但资金指向已不再是扩产，而是偿债与维系运转。 这也是HJT跨界者现状的缩影：它们曾集体把HJT当作“换道超车”的跳板，如今却被其固",
+     "source": "虎嗅",
+     "zh": "筹钱续命，HJT跨界者还能“挺”多久？"
+    },
+    {
+     "title": "AI时代的文本技术",
+     "link": "https://www.huxiu.com/article/4917884.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 09:19:44 +0800",
+     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 副标题：AI文本分析打不中十环：它被训练成只认弹着点最密的地方，而文本岗位的价值正在被重新定价 文｜作者：发宏商业（郎发宏）2026年12月29日消费者第一视角一致性营销 一个反复出现的体感：让AI分析一份文本，它总能交出一份结构完整、引用齐整、语气笃定的报告。高频词抓得准，主题归类看起来也合理，甚至还会贴心地分好“核心观点”和“次要观点”。但只要把报告和原文对一遍，就会发现一个不太对劲的地方——它选出来的主线，往往是最常出现的那些词；而文本里真正想让读者停下来的那个判断，那个可能只出现过一次、但处在转折或结论位置上的东西，要么被放进了“其他”",
+     "source": "虎嗅",
+     "zh": "AI时代的文本技术"
+    },
+    {
      "title": "OpenAI让iPhone用户造App，苹果审核员要头大了",
      "link": "https://www.huxiu.com/article/4917878.html?f=rss",
      "pubDate": "Tue, 29 Dec 2026 09:15:56 +0800",
@@ -1698,44 +1714,12 @@ window.INDUSTRY_DATA = {
      "zh": "美国不允许古巴存在，不是因为古巴做错了什么"
     },
     {
-     "title": "VZMORE 预告 AX9 Max (Gen 2) 迷你主机，首批采用 LPCAMM2 内存模组",
-     "link": "https://www.ithome.com/1/048/845.htm",
-     "pubDate": "Tue, 29 Dec 2026 01:11:57 GMT",
-     "summary": "IT之家 12 月 29 日消息，迷你主机制造商 VZMORE 当地时间 28 日宣布，将在 CES 2027 发布全新机型 AX9 Max (Gen 2)。该产品 基于 AMD 下一代锐龙 AI 处理器 (\"Medusa Point\") 。 在内存方面，AX9 Max (Gen 2) 并未选择传统的 DDR SO-DIMM 或板载 LPDDR，而是 采用 LPDDR5X-8533 LPCAMM2 内存模组 ，结合 LPDDR5X 的高速高能效和模块化设计的可更换性。这一机型也是首批选择 LPCAMM2 的迷你主机之一。 VZMORE AX9 Max (Gen 2) 配备 V-Boost Pr",
-     "source": "IT之家",
-     "zh": "VZMORE 预告 AX9 Max (Gen 2) 迷你主机，首批采用 LPCAMM2 内存模组"
-    },
-    {
      "title": "他说：“软件已经死了，”：来自一个真实朋友的故事",
      "link": "https://www.huxiu.com/article/4917880.html?f=rss",
      "pubDate": "Tue, 29 Dec 2026 09:11:55 +0800",
      "summary": "本文来自微信公众号： ToB产品创新研习社 ，作者：ToB SaaS 大D，原文标题：《他说：“软件已经死了！”——来自一个真实朋友的故事》 他说：“软件已经死了！” 这句话，从我跟他见面的半个小时里，他反复说了13次。 我问他：“老杨，你怎么这么笃定呢？” 老杨用手扶了下那双厚厚的黑框眼镜，眼镜的背面是一双熬的发红的眼睛。 他长叹口气，随后缓缓道来。 老杨原本是鹅厂某产品线的高级产品经理，有着一份体面的收入。今年3月份被迫接受了毕业礼包，然后马不停蹄的召集了几个同样是鹅厂毕业的开发技术人员，一起在深圳郊区大厦租了间办公室。 上半年agent企业平台落地很火，他们将所有的精力都ALL In.在",
      "source": "虎嗅",
      "zh": "他说：“软件已经死了，”：来自一个真实朋友的故事"
-    },
-    {
-     "title": "微软更新 Copilot Cowork 模型清单：5 款 Claude 在列，自家 MAI 缺席",
-     "link": "https://www.ithome.com/1/048/844.htm",
-     "pubDate": "Tue, 29 Dec 2026 01:11:28 GMT",
-     "summary": "IT之家 12 月 29 日消息，科技媒体 Windows Latest 昨日（12 月 28 日）发布博文， 报道称微软于圣诞节（25 日）更新 Copilot Cowork 列表，自家 MAI 系列模型依然缺席。 模型 说明 备注 Auto 为任务选择最合适的模型。 默认选项。包含 Fast (快速) 选项, 响应更快。Cowork 会根据请求的类型和复杂度, 从贵组织已启用的模型中挑选模型。 OpenAI GPT 6.2 Sol 智能高效, 适合处理高难度工作。 由 Microsoft 托管。即使租户关闭了 \"OpenAI 作为子处理器 \", 仍可使用。包含 Fast 选项, 该选项由 ",
-     "source": "IT之家",
-     "zh": "微软更新 Copilot Cowork 模型清单：5 款 Claude 在列，自家 MAI 缺席"
-    },
-    {
-     "title": "腾讯首款 3D 枪战手游《全民突击》今日停服，已运营 11 年",
-     "link": "https://www.ithome.com/1/048/843.htm",
-     "pubDate": "Tue, 29 Dec 2026 01:11:07 GMT",
-     "summary": "IT之家 12 月 29 日消息，腾讯首款 3D 枪战手游《全民突击》将于今日 11 点正式停服， 在此之后用户将无法登陆游戏 。 腾讯表示，本次关服是因为业务调整，官方将依据《个人信息保护法》在游戏服务器关闭后对玩家的账号数据及角色资料等信息进行删除。 作为参考，《全民突击》是腾讯于 2015 年推出的全 3D 射击类手机游戏，支持 iOS 与 Android 双平台运行。该作融合 FPS 与 TPS 双重视角，采用定点瞄准射击与掩体躲避机制，并推出自由移动模式实现全地图探索。 IT之家注意到，腾讯对《全民突击》发起了停运补偿活动。2026 年 10 月 29 日 11 点前购买过《全民突击",
-     "source": "IT之家",
-     "zh": "腾讯首款 3D 枪战手游《全民突击》今日停服，已运营 11 年"
-    },
-    {
-     "title": "我，就是公司",
-     "link": "https://www.huxiu.com/article/4917879.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 09:10:30 +0800",
-     "summary": "本文来自微信公众号： 守候微光 ，编辑：|曲俊燕，作者：中国青年报 2026年被业内称为“OPC（一人公司）元年”。前不久，“OPC”还获评“年度十大流行语”之一。在AI驱动下成立一人公司，跑通从创意到产品、从生产到交付的全链条，正成为越来越多年轻人在快速变革时代中的“破局”行动。 中青报·中青网记者赵迪摄影报道 4月29日，北京经济技术开发区，一家OPC社区内，45岁的魏宪伟在工位旁眺望窗外。离开工作近20年的互联网“大厂”岗位后，他将育儿过程中的真实痛点转化为创业方向，带领小团队聚焦AI儿童陪伴相关的硬件开发。中青报·中青网记者赵迪/摄 3月29日，北京，王景初在家中测试自己研发的智能聊天",
-     "source": "虎嗅",
-     "zh": "我，就是公司"
     },
     {
      "title": "2026年，国产大模型企业的“大结果”",
@@ -1746,36 +1730,12 @@ window.INDUSTRY_DATA = {
      "zh": "2026年，国产大模型企业的“大结果”"
     },
     {
-     "title": "企业并不需要Agent，这不可思议，但现实如此",
-     "link": "https://www.huxiu.com/article/4917877.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 09:09:20 +0800",
-     "summary": "本文来自微信公众号： 叶小钗 ，作者：叶小钗，原文标题：《企业并不需要 Agent，这不可思议，但现实如此》 一转眼2026接近尾声，本周会有2-3篇总结性的文章，关于工作感悟和AI发展，今天是第一篇，会概括介绍一下我对Agent发展的一些理解，这里要注意：个人倾向性较强，如果有错漏，大家可以多评论虎正： 业内同学都在说2025是Agent元年、2026是Agent大年，而我们课程体系也是这样设计的，他分为四个阶段： FDE基础方法论，核心关注基础AI工具，如CodeX/WorkBuddy、AI表格的深浅度使用； 简单AI客服，核心关注当前AI最擅长、降本增效最容易的客服场景； 数字分身/复杂",
-     "source": "虎嗅",
-     "zh": "企业并不需要Agent，这不可思议，但现实如此"
-    },
-    {
-     "title": "行业首款阔直板 + 背屏，DOOGEE 宽屏智能手机系列官宣亮相 CES 2027",
-     "link": "https://www.ithome.com/1/048/842.htm",
-     "pubDate": "Tue, 29 Dec 2026 01:06:22 GMT",
-     "summary": "IT之家 12 月 29 日消息，国产三防手机品牌 DOOGEE 官宣，2027 年 1 月 6—9 日，DOOGEE 将在拉斯维加斯 CES 2027 与大家见面。 DOOGEE 宽屏智能手机系列 根据官方预热， DOOGEE 将带来宽屏智能手机系列 ，搭载超大显示屏、交互式双屏、沉浸式音效，以及装进口袋的 AI 智能体验。 IT之家注意到，海报显示，DOOGEE 宽屏智能手机系列包含四款： Wide Mini ，类方形屏幕，尺寸最小 Wide Ace ，背部有环形彩灯和扬声器开孔 Wide Ace Pro ，背部搭载大尺寸背屏 Wide View Ultra ，最大屏幕尺寸 DOOGEE ",
-     "source": "IT之家",
-     "zh": "行业首款阔直板 + 背屏，DOOGEE 宽屏智能手机系列官宣亮相 CES 2027"
-    },
-    {
      "title": "Springer Nature websites offline for days after cyberattack",
      "link": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
      "pubDate": "Tue, 29 Dec 2026 01:05:50 +0000",
      "summary": "Article URL: https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack Comments URL: https://news.ycombinator.com/item?id=51097345 Points: 8 # Comments: 1",
      "source": "Hacker News",
      "zh": "Springer Nature websites offline for days after cyberattack"
-    },
-    {
-     "title": "英国监管机构提醒消费者：别把你的银行密码交给 AI 智能体",
-     "link": "https://www.ithome.com/1/048/841.htm",
-     "pubDate": "Tue, 29 Dec 2026 01:05:37 GMT",
-     "summary": "IT之家 12 月 29 日消息，据路透社报道，当地时间 29 日，英国金融行为监管局（FCA）提醒消费者，切勿将银行账户密码或登录信息交给 AI 智能体。随着能够自主处理日常事务的 AI 智能体越来越受欢迎，英国金融行为监管局也加强了监管审查。 英国金融行为监管局公布的一项调查显示，八分之一的受访成年人 愿意拿出 100 英镑（IT之家注：现汇率约合 854.4 元人民币）交给 AI 智能体投资，不必每笔交易都经本人批准 。监管机构为此提醒用户，在让 AI 智能体代为操作前，务必弄清楚自己究竟给了它哪些权限。 个人 AI 智能体日渐普及，OpenAI 推出了 ChatGPT Dots，Met",
-     "source": "IT之家",
-     "zh": "英国监管机构提醒消费者：别把你的银行密码交给 AI 智能体"
     },
     {
      "title": "CCPA 新规生效后，美国站用户删除请求量翻倍该怎么接？",
@@ -1794,12 +1754,52 @@ window.INDUSTRY_DATA = {
      "zh": "消息称零跑已与宁德时代接洽：高端车型评估接入巧克力换电，把价格打下来"
     },
     {
+     "title": "微软承认 Win11 原生 WinUI 应用密度低，注册表同窗口大小行数相差一倍",
+     "link": "https://www.ithome.com/1/048/839.htm",
+     "pubDate": "Tue, 29 Dec 2026 00:53:15 GMT",
+     "summary": "IT之家 12 月 29 日消息，科技媒体 Windows Latest 于 12 月 27 日发布博文，报道称微软设计团队承认 WinUI 重构的原生应用信息密度较低， 导致留白过多，相比较传统工具，同一屏幕显示的内容较少。 微软 Windows 与设备设计与研究副总裁 Marcus Ash 在 X 平台发帖称，打造新版“运行”对话框，让微软重新思考 WinUI 如何从完整应用一直适配到 Windows 中最小的组件。 网友 @Sruck888 转发该推文，讨论指出自微软管理控制台（MMC，系统自带管理工具框架）之后，无论是 WinUI 还是其他界面项目，都没拿出像样的信息密集型界面，没有看",
+     "source": "IT之家",
+     "zh": "微软承认 Win11 原生 WinUI 应用密度低，注册表同窗口大小行数相差一倍"
+    },
+    {
      "title": "Rein Security says it was able to manipulate Amazon&apos;s Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
      "link": "https://www.techmeme.com/261228/p22#a261228p22",
      "pubDate": "Mon, 28 Dec 2026 19:50:32 -0500",
      "summary": "Financial Times : Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes &nbsp; &mdash;&nbsp; Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be ta",
      "source": "Techmeme",
      "zh": "Rein Security says it was able to manipulate Amazon&apos;s Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)"
+    },
+    {
+     "title": "美国将长鑫存储从“涉军企业”名单移除",
+     "link": "https://www.ithome.com/1/048/838.htm",
+     "pubDate": "Tue, 29 Dec 2026 00:49:13 GMT",
+     "summary": "IT之家 12 月 29 日消息，据路透社今天报道，美国将中国存储芯片制造商长鑫存储从五角大楼所谓“涉军企业”名单中移除。在美国进一步试图收紧中国获取先进技术之际， 这次决定对长鑫存储来说是一场胜利 。 美国国防部周一更新《联邦公报》，作出上述决定。该公告援引美国哥伦比亚特区巡回上诉法院今年 8 月作出的裁决。该裁决认为，五角大楼在没有给予中国激光雷达制造商禾赛科技提出质疑的机会，就将其列入黑名单，侵犯该公司权利。 美国国防部表示，此次将长鑫存储移出名单的决定，不影响其今后依据新理由将该公司重新列入名单的权利。 按营收计算，长鑫存储是中国最大的 DRAM 制造商，这家公司正逐渐成为三星、SK ",
+     "source": "IT之家",
+     "zh": "美国将长鑫存储从“涉军企业”名单移除"
+    },
+    {
+     "title": "三星首款“安卓本”新线索浮出水面，Bixby 代码暗示 AI 键唤醒、文本拖放等功能",
+     "link": "https://www.ithome.com/1/048/836.htm",
+     "pubDate": "Tue, 29 Dec 2026 00:36:31 GMT",
+     "summary": "IT之家 12 月 29 日消息，外媒 Sammobile 今天（29 日）上午披露，三星正在开发搭载安卓和 One UI 的笔记本电脑。新版 Bixby 应用透露了三星语音助手在电脑上的部分使用方式：或支持 通过 AI 按键唤醒 Bixby 。 应用开发者法哈德 · 阿里 · 贾韦德在分析 Bixby 5.0.20.14 版时发现，应用内有一段代码 专门判断设备是否为笔记本电脑 。一旦识别出电脑，Bixby 就会在设置页面显示专门的说明文字，并有望支持文本拖放。 此前，Galaxy 手机用户就可允许 Bixby 在锁屏状态下工作。新版 Bixby 为电脑上的同一选项编写了专门的说明，其中提到",
+     "source": "IT之家",
+     "zh": "三星首款“安卓本”新线索浮出水面，Bixby 代码暗示 AI 键唤醒、文本拖放等功能"
+    },
+    {
+     "title": "三星 Galaxy A18 5G 手机曝光：续航提升约 17%，国际版将支持卫星连接",
+     "link": "https://www.ithome.com/1/048/835.htm",
+     "pubDate": "Tue, 29 Dec 2026 00:36:08 GMT",
+     "summary": "IT之家 12 月 29 日消息，科技媒体 sammyguru 昨日（12 月 28 日）发布博文，报道称三星 Galaxy A18 5G 手机再获多项认证，续航有望提升 17%，国际版加入卫星连接支持。 报道称 Galaxy A18 5G 手机现身加拿大创新、科学和经济发展部（ISED）数据库及全球认证论坛（GCF）。认证列表证实，这款手机支持 5G、Wi-Fi、蓝牙、NFC 和卫星连接。 Galaxy A18 5G 的国际版（型号 SM-A186B）和美国版（型号 SM-A186U）均已获得美国联邦通信委员会（FCC）认证，且都包含“空间补充覆盖”（Supplemental Coverag",
+     "source": "IT之家",
+     "zh": "三星 Galaxy A18 5G 手机曝光：续航提升约 17%，国际版将支持卫星连接"
+    },
+    {
+     "title": "谷歌工程师用 Rust 重构 Chrome 浏览器标签页、地址栏和工具栏，减少 C++ 依赖",
+     "link": "https://www.ithome.com/1/048/834.htm",
+     "pubDate": "Tue, 29 Dec 2026 00:34:57 GMT",
+     "summary": "IT之家 12 月 29 日消息，据科技媒体 Windows Latest 今天报道，谷歌正稳步推进 Rust 重写 Chrome 浏览器部分界面的工作，目前 Chrome 主要使用 C++ 语言编写，但越来越多需要保障内存安全的组件已开始使用 Rust。 谷歌曾在此前表示，公司正探索使用 Rust 或 Web 技术（HTML、CSS 和 TypeScript）重写 Chrome 顶层用户界面的可能性，希望借此减少传统 C++ 框架的依赖。 谷歌工程师 Alex Attar 于本月下旬提交代码，用 Rust 实现 Chrome 工具栏的按钮。该原型的后续版本甚至加入了“Rust 驱动的浏览器顶",
+     "source": "IT之家",
+     "zh": "谷歌工程师用 Rust 重构 Chrome 浏览器标签页、地址栏和工具栏，减少 C++ 依赖"
     },
     {
      "title": "Edge AI Daily 早报（12月29日）",
@@ -1936,6 +1936,14 @@ window.INDUSTRY_DATA = {
      "summary": "Running out of juice in an EV is a very different can of worms than doing so in a gas car. Here's what actually happens when that battery reaches 0 percent.",
      "source": "Engadget",
      "zh": "What actually happens when an EV runs out of battery power while you're driving?"
+    },
+    {
+     "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+     "link": "https://sspai.com/post/121835",
+     "pubDate": "Tue, 29 Dec 2026 08:26:12 +0800",
+     "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ... 查看全文",
+     "source": "少数派",
+     "zh": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等"
     },
     {
      "title": "Samsung ISOCELL HPU brings a nearly 1-inch format to its 200MP sensors",
@@ -2152,14 +2160,6 @@ window.INDUSTRY_DATA = {
      "summary": "Samsung's next wireless earbuds may end up skipping this Buds 4 feature.",
      "source": "Android Authority",
      "zh": "Samsung Galaxy Buds Active may arrive without wireless charging support"
-    },
-    {
-     "title": "The Leica Q3 43 Monochrom: incredible sensor, sharp lens. Any questions?",
-     "link": "https://www.dpreview.com/photography/the-leica-q3-43-monochrom-incredible-sensor-sharp-lens-any-questions/",
-     "pubDate": "Mon, 28 Dec 2026 16:04:49 +0000",
-     "summary": "It’s rare that we get the chance to put a camera with a monochrome sensor in front of our studio scene, so it’s a treat when one comes around. We recently had the chance to test out the ultra-niche Leica Q3 43 Monochrom, which features a 61MP full-frame sensor, sans color filter array, and during […",
-     "source": "DPReview",
-     "zh": "The Leica Q3 43 Monochrom: incredible sensor, sharp lens. Any questions?"
     }
    ]
   },
@@ -2169,6 +2169,54 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "西测测试：融资净偿还47.93万元，融资余额1.52亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612293966563269.html",
+     "pubDate": "Tue, 29 Dec 2026 09:23:51 +0800",
+     "summary": "交易所最新数据显示，西测测试于2026年12月28日获融资买入1069.07万元，融资偿还1117.00万元， 当日融资净偿还47.93万元。 目前，该股融资余额1.52亿，占流通市值比例为4.70%。 该股当日融券卖出200股，融券偿还100股， 融券净卖出100股。 目前，该股融券余量2800股，融券余额15.5万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责",
+     "source": "东方财富股票",
+     "zh": "西测测试：融资净偿还47.93万元，融资余额1.52亿元"
+    },
+    {
+     "title": "安洁科技：融资净买入28.94万元，融资余额2.53亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612293966562664.html",
+     "pubDate": "Tue, 29 Dec 2026 09:23:48 +0800",
+     "summary": "交易所最新数据显示，安洁科技于2026年12月28日获融资买入876.50万元，融资偿还847.56万元， 当日融资净买入28.94万元。 目前，该股融资余额2.53亿，占流通市值比例为5.12%。 该股当日融券卖出1000股，融券偿还3.32万股， 融券净偿还3.22万股。 目前，该股融券余量3.24万股，融券余额40.53万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏",
+     "source": "东方财富股票",
+     "zh": "安洁科技：融资净买入28.94万元，融资余额2.53亿元"
+    },
+    {
+     "title": "中捷精工：融资净偿还235.27万元，融资余额1.01亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612293966561972.html",
+     "pubDate": "Tue, 29 Dec 2026 09:23:45 +0800",
+     "summary": "交易所最新数据显示，中捷精工于2026年12月28日获融资买入998.39万元，融资偿还1233.66万元， 当日融资净偿还235.27万元。 目前，该股融资余额1.01亿，占流通市值比例为3.50%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "中捷精工：融资净偿还235.27万元，融资余额1.01亿元"
+    },
+    {
+     "title": "宁波银行：融资净偿还1598.94万元，融资余额21亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612293966561535.html",
+     "pubDate": "Tue, 29 Dec 2026 09:23:44 +0800",
+     "summary": "交易所最新数据显示，宁波银行于2026年12月28日获融资买入4790.62万元，融资偿还6389.56万元， 当日融资净偿还1598.94万元。 目前，该股融资余额21.00亿，占流通市值比例为0.90%。 该股当日融券卖出2.97万股，融券偿还2.19万股， 融券净卖出7800股。 目前，该股融券余量128.37万股，融券余额4558.35万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部",
+     "source": "东方财富股票",
+     "zh": "宁波银行：融资净偿还1598.94万元，融资余额21亿元"
+    },
+    {
+     "title": "奇德新材：融资净买入69.53万元，融资余额6741.2万元",
+     "link": "https://stock.eastmoney.com/news/1697,202612293966561686.html",
+     "pubDate": "Tue, 29 Dec 2026 09:23:44 +0800",
+     "summary": "交易所最新数据显示，奇德新材于2026年12月28日获融资买入338.29万元，融资偿还268.76万元， 当日融资净买入69.53万元。 目前，该股融资余额6741.20万，占流通市值比例为5.51%。 该股当日融券卖出0股，融券偿还2700股， 融券净偿还2700股。 目前，该股融券余量7100股，融券余额12.6万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何",
+     "source": "东方财富股票",
+     "zh": "奇德新材：融资净买入69.53万元，融资余额6741.2万元"
+    },
+    {
+     "title": "天府文旅：融资净偿还155.19万元，融资余额1.35亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612293966561212.html",
+     "pubDate": "Tue, 29 Dec 2026 09:23:43 +0800",
+     "summary": "交易所最新数据显示，天府文旅于2026年12月28日获融资买入313.05万元，融资偿还468.23万元， 当日融资净偿还155.19万元。 目前，该股融资余额1.35亿，占流通市值比例为3.93%。 该股当日融券卖出1.66万股，融券偿还0股， 融券净卖出1.66万股。 目前，该股融券余量5.5万股，融券余额14.69万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任",
+     "source": "东方财富股票",
+     "zh": "天府文旅：融资净偿还155.19万元，融资余额1.35亿元"
+    },
     {
      "title": "传台积电明年涨价5%~10% 预期连续四年调高报价 英伟达、Meta争抢产能",
      "link": "https://finance.eastmoney.com/news/1345,202612293966514273.html",
@@ -2360,54 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
      "source": "CNBC",
      "zh": "U.S. investors double down on domestic prediction markets after regulatory losses in India"
-    },
-    {
-     "title": "Block gets preliminary court approval for $150M shareholder suit settlement",
-     "link": "https://seekingalpha.com/news/4687058-block-gets-preliminary-court-approval-for-150m-shareholder-suit-settlement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 16:57:39 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Block gets preliminary court approval for $150M shareholder suit settlement"
-    },
-    {
-     "title": "Medical Properties Trust closes on $866M credit facility refinancing",
-     "link": "https://seekingalpha.com/news/4687055-medical-properties-trust-closes-on-866m-credit-facility-refinancing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 16:43:13 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Medical Properties Trust closes on $866M credit facility refinancing"
-    },
-    {
-     "title": "Ocean Power Technologies receives NYSE notice over delayed quarterly filing",
-     "link": "https://seekingalpha.com/news/4687054-ocean-power-technologies-receives-nyse-notice-over-delayed-quarterly-filing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 28 Dec 2026 16:42:31 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Ocean Power Technologies receives NYSE notice over delayed quarterly filing"
-    },
-    {
-     "title": "How Trump’s Cuba campaign unfolded",
-     "link": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1",
-     "pubDate": "Mon, 28 Dec 2026 21:35:27 GMT",
-     "summary": "US president has had the communist island in his sights since American forces captured Venezuela’s Maduro in January",
-     "source": "Financial Times",
-     "zh": "How Trump’s Cuba campaign unfolded"
-    },
-    {
-     "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-     "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-     "pubDate": "Mon, 28 Dec 2026 20:59:00 GMT",
-     "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
-     "source": "MarketWatch",
-     "zh": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes."
-    },
-    {
-     "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
-     "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
-     "pubDate": "Mon, 28 Dec 2026 20:55:00 GMT",
-     "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut",
-     "source": "MarketWatch",
-     "zh": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears"
     }
    ]
   },

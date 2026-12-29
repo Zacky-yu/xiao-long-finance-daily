@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/30 06:10:04",
+ "generated_at": "2026/12/30 06:29:41",
  "recent_days": 7,
  "industries": [
   {
@@ -793,6 +793,14 @@
    "total": 9,
    "items": [
     {
+     "title": "API Sees US Crude Inventories Surging",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html",
+     "pubDate": "Tue, 29 Dec 2026 16:19:00 -0600",
+     "summary": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States jumped by 8.5 million barrels in the week ending December 25. In the week prior, US crude oil inventories rose 2.484 million barrels. Commercial crude oil inventories excluding the SPR have lost almost 3",
+     "source": "OilPrice",
+     "zh": "API看到美国原油库存激增"
+    },
+    {
      "title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
      "link": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
      "pubDate": "Tue, 29 Dec 2026 16:00:00 -0600",
@@ -847,14 +855,6 @@
      "summary": "Ford is pitching the new Fathom electric truck as a \"lifestyle truck\" in a nod to the American penchant for using pickup trucks as display. The post Ford’s Closing Argument For The New Fathom Electric Pickup Truck Is…Puppies?!? appeared first on CleanTechnica .",
      "source": "CleanTechnica",
      "zh": "福特对新款 Fathom 电动皮卡的结案陈词是……小狗？！？"
-    },
-    {
-     "title": "What Comes Next for Cuba After the U.S. Strikes on Havana?",
-     "link": "https://oilprice.com/Geopolitics/International/What-Comes-Next-for-Cuba-After-the-US-Strikes-on-Havana.html",
-     "pubDate": "Tue, 29 Dec 2026 13:00:00 -0600",
-     "summary": "Washington has spent all year choking off Cuba's fuel, and over the past couple of weeks things really started heating up. The U.S. rolled out new sanctions, including on companies bringing solar panels to the island, then on Christmas Eve President Donald Trump was calling Cuba a failed nation, and",
-     "source": "OilPrice",
-     "zh": "美国袭击哈瓦那后古巴接下来会发生什么？"
     },
     {
      "title": "The Order Book Behind Canada’s Factory-Built Housing",
@@ -1249,20 +1249,20 @@
      "zh": "SpaceX 变成了什么？埃隆·马斯克 (Elon Musk) 的公司在 2026 年发生了怎样的变革"
     },
     {
-     "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
-     "link": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
-     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
-     "summary": "Two astronauts performed the third in a series of three spacewalks and replaced a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
-     "source": "Space.com",
-     "zh": "宇航员在国际空间站 3 次太空行走中的第 3 次成功完成冷却系统修复"
-    },
-    {
      "title": "The top 10 astronomical discoveries of 2026",
      "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
      "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
      "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
      "source": "Space.com",
      "zh": "2026年十大天文发现"
+    },
+    {
+     "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
+     "link": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
+     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
+     "summary": "Two astronauts performed the third in a series of three spacewalks and replaced a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
+     "source": "Space.com",
+     "zh": "宇航员在国际空间站 3 次太空行走中的第 3 次成功完成冷却系统修复"
     },
     {
      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
@@ -1601,6 +1601,22 @@
    "total": 18,
    "items": [
     {
+     "title": "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from the stolen copies (Financial Times)",
+     "link": "https://www.techmeme.com/261229/p22#a261229p22",
+     "pubDate": "Tue, 29 Dec 2026 17:25:02 -0500",
+     "summary": "Financial Times : Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be &ldquo;hard&rdquo; to recreate from the stolen copies &nbsp; &mdash;&nbsp; A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber sec",
+     "source": "Techmeme",
+     "zh": "谷歌正在与 FBI 合作调查 Gemini 4 碳氢代码被盗事件；消息人士称，这些模型“很难”从被盗的副本中重新创建（金融时报）"
+    },
+    {
+     "title": "China&apos;s Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability (Jeffrey Kampman/Tom&apos;s Hardware)",
+     "link": "https://www.techmeme.com/261229/p21#a261229p21",
+     "pubDate": "Tue, 29 Dec 2026 17:10:01 -0500",
+     "summary": "Jeffrey Kampman / Tom's Hardware : China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability &nbsp; &mdash;&nbsp; Moore Threads throws down with the most VRAM of any consumer GPU. &hellip; Chinese ",
+     "source": "Techmeme",
+     "zh": "中国的 Moore Threads 推出了 S180，这是一款用于游戏和本地 AI 的 GPU，具有 96GB VRAM，标榜 RTX 5080 级性能；没有价格或供货情况的详细信息（Jeffrey Kampman/Tom's Hardware）"
+    },
+    {
      "title": "A US judge blocks the CFTC&apos;s approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures (Douglas Gillison/Reuters)",
      "link": "https://www.techmeme.com/261229/p20#a261229p20",
      "pubDate": "Tue, 29 Dec 2026 17:00:46 -0500",
@@ -1615,6 +1631,14 @@
      "summary": "glib*hit : Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password &nbsp; &mdash;&nbsp; For 26 years, any user on most Linux systems could pick the character set su uses for its error messages.",
      "source": "Techmeme",
      "zh": "研究人员详细介绍了一个现已修补的 26 年之久的 glibc 错误，该错误可让本地用户利用 UTF-7 文本编码无需密码即可在主要 Linux 发行版上获得 root 权限 (glib*hit)"
+    },
+    {
+     "title": "String operations are evil, pick a better data structure instead",
+     "link": "https://boppreh.com/strings",
+     "pubDate": "Tue, 29 Dec 2026 21:29:12 +0000",
+     "summary": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 8 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "字符串操作是邪恶的，应该选择更好的数据结构"
     },
     {
      "title": "At an event this summer, Alexandr Wang said AI will create \"incredible abundance\", build better businesses than humans, show \"capitalism is a false aim\", more (Cade Metz/New York Times)",
@@ -1641,14 +1665,6 @@
      "zh": "消息来源和文件详细介绍了 Alice Huang 如何在 Jensen Huang 的帮助下将 Megaspeed 转变为向中国和 Nvidia 在东南亚最大客户提供人工智能芯片的渠道（《纽约时报》）"
     },
     {
-     "title": "BamboUI: C++20 UI Framework",
-     "link": "https://bamboui.art/",
-     "pubDate": "Tue, 29 Dec 2026 20:45:35 +0000",
-     "summary": "Article URL: https://bamboui.art/ Comments URL: https://news.ycombinator.com/item?id=51109699 Points: 7 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "BamboUI：C++20 UI 框架"
-    },
-    {
      "title": "Politics overrules personal experience: partisanship and antidepressants",
      "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
      "pubDate": "Tue, 29 Dec 2026 20:41:40 +0000",
@@ -1657,26 +1673,26 @@
      "zh": "政治凌驾于个人经历之上：党派之争和抗抑郁药"
     },
     {
-     "title": "3D globe showing where 12,000 movies were filmed",
-     "link": "https://tenthrow.com/places/",
-     "pubDate": "Tue, 29 Dec 2026 20:41:26 +0000",
-     "summary": "Article URL: https://tenthrow.com/places/ Comments URL: https://news.ycombinator.com/item?id=51109651 Points: 17 # Comments: 8",
-     "source": "Hacker News",
-     "zh": "3D 地球仪显示 12,000 部电影的拍摄地"
-    },
-    {
      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
      "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
      "pubDate": "Tue, 29 Dec 2026 20:17:47 +0000",
-     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 61 # Comments: 9",
+     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 83 # Comments: 13",
      "source": "Hacker News",
      "zh": "ConfusedTCP：默认配置下的 Linux 远程内核内存损坏"
+    },
+    {
+     "title": "How Postgres Gets Developed",
+     "link": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+     "pubDate": "Tue, 29 Dec 2026 20:16:18 +0000",
+     "summary": "Article URL: https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/ Comments URL: https://news.ycombinator.com/item?id=51109285 Points: 8 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Postgres 是如何开发的"
     },
     {
      "title": "5.4M Solar Panels",
      "link": "https://tech.marksblogg.com/american-solar-farms-v3.html",
      "pubDate": "Tue, 29 Dec 2026 20:13:52 +0000",
-     "summary": "Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html Comments URL: https://news.ycombinator.com/item?id=51109261 Points: 35 # Comments: 4",
+     "summary": "Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html Comments URL: https://news.ycombinator.com/item?id=51109261 Points: 44 # Comments: 7",
      "source": "Hacker News",
      "zh": "540万块太阳能电池板"
     },
@@ -1684,7 +1700,7 @@
      "title": "A 26-year-old glibc bug that gives you root without a password",
      "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
      "pubDate": "Tue, 29 Dec 2026 20:01:30 +0000",
-     "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 289 # Comments: 81",
+     "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 379 # Comments: 106",
      "source": "Hacker News",
      "zh": "一个 26 年的 glibc bug 让你无需密码即可获得 root 权限"
     },
@@ -1703,14 +1719,6 @@
      "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 先说个数字：长鑫科技一上科创板，合肥国资账面浮盈最高摸到过万亿。 万亿是什么概念？差不多等于这座城市一整年的财政收入。一笔投资，赚出一座城。 从那天起，“股权财政”这四个字就变了味——它不再是学术期刊里的冷词，而成了各地招商会上人人挂在嘴边的作业模板。全国近15万亿的政府引导基金，心里揣的是同一个念头：我也要造一个合肥。 就在这时，追觅登场了。 天空工场底下管着几十只基金，认缴规模两百多亿、往上是四百多亿，地方国资认缴占六成还多。玩法总结成一句话就是：“两成自己出、八成地方出”。两百多个BU在货架上排开，像自助餐，地方想要什么,伸手就能夹什",
      "source": "虎嗅",
      "zh": "把“合肥模式”抄成“追觅模式”：是青春期躁动，还是一次成长探索"
-    },
-    {
-     "title": "An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math&apos;s \"grand unified theory\"; an ongoing audit has found no errors (Joseph Howlett/Scientific American)",
-     "link": "https://www.techmeme.com/261229/p16#a261229p16",
-     "pubDate": "Tue, 29 Dec 2026 14:45:11 -0500",
-     "summary": "Joseph Howlett / Scientific American : An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's &ldquo;grand unified theory&rdquo;; an ongoing audit has found no errors &nbsp; &mdash;&nbsp; An anonymous AI-using researcher just gave mathematicians a late Ch",
-     "source": "Techmeme",
-     "zh": "一位匿名 GitHub 用户发布了一份声称由人工智能辅助证明的朗兰兹计划的一部分，即数学的“大统一理论”；正在进行的审计未发现任何错误（约瑟夫·豪利特/科学美国人）"
     },
     {
      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
@@ -1735,14 +1743,6 @@
      "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 先说一句容易招骂的话：“虚拟细胞”这个名字确实被吹大了。它承诺的是一整台能在屏幕里运转的细胞，可翻开宣传册最后一页，被反复演示的其实是一件窄得多的事——扰动响应预测：给一个基因敲低或一种药，让它猜表达谱会怎么变。预报一场雨，和造出一整套气候，中间隔着的数量级，没人愿意在融资PPT里标出来。 但“名字被吹大”不是这篇文章真正想说的话。这个名字为什么偏偏在此时被吹大、被需要，以及更重要的——它接下来大概率会怎么走，其实十年前已经有人替我们演过一遍。那个人叫合成生物学。合成生物这十年，走的是一段很规整的三步：先造神，再祛魅，最后留下几个闷声挣钱的",
      "source": "虎嗅",
      "zh": "虚拟细胞：它正在重走合成生物学的老路"
-    },
-    {
-     "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
-     "link": "https://www.techmeme.com/261229/p15#a261229p15",
-     "pubDate": "Tue, 29 Dec 2026 13:55:01 -0500",
-     "summary": "Reuters : Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a &ldquo;security incident&rdquo; &nbsp; &mdash;&nbsp; A hacker stole software code from two of Google's widely available AI models, Gemini 4 Hydrogen a",
-     "source": "Techmeme",
-     "zh": "专家称谷歌黑客事件是首起公开已知的领先人工智能公司代码盗窃案；这是在米斯特拉尔宣布“安全事件”几天后披露的（路透社）"
     },
     {
      "title": "Anthropic 的道歉，难平Claude“偷窥”的争议",
@@ -1871,14 +1871,6 @@
      "summary": "Camera Coach was introduced alongside the Pixel 10 series, but Google has now decided to ditch it.",
      "source": "Android Authority",
      "zh": "谷歌正在取消 Pixel 手机上的 Camera Coach，因为没有足够多的人使用它"
-    },
-    {
-     "title": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera",
-     "link": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach/",
-     "pubDate": "Tue, 29 Dec 2026 22:00:00 +0000",
-     "summary": "After introducing in 2025 , Google is removing Camera Coach from the Pixel 10 and Pixel 11 in January 2027. more…",
-     "source": "9to5Google",
-     "zh": "谷歌从 Pixel 10 和 11 相机中删除“Camera Coach”"
     },
     {
      "title": "YouTube Music’s crossfade rollout appears to have hit a snag",
@@ -2087,6 +2079,14 @@
      "summary": "Samsung’s Galaxy S27 Ultra is bringing some notable changes, but one of those is the removal of its 3x telephoto camera and the replacement, according to one leaker, sounds pretty… bad . more…",
      "source": "9to5Google",
      "zh": "Galaxy S27 Ultra 替换缺失的 3 倍长焦摄像头听起来很糟糕"
+    },
+    {
+     "title": "This slim but mighty magnetic Qi2 power bank is over $45 off",
+     "link": "https://9to5google.com/2026/12/29/baseus-qi2-slim-battery-goes-on-sale/",
+     "pubDate": "Tue, 29 Dec 2026 16:16:07 +0000",
+     "summary": "Since Qi2 gained support on newer Android devices, and with Pixel devices having built-in magnetic support, slim magnetic battery packs have easily become an essential accessory. One of our favorite Qi2 battery choices just went on sale. more…",
+     "source": "9to5Google",
+     "zh": "这款纤薄但功能强大的磁性 Qi2 移动电源优惠超过 45 美元"
     }
    ]
   },
@@ -2097,28 +2097,60 @@
    "total": 13,
    "items": [
     {
-     "title": "SureNano Science CFO resigns",
-     "link": "https://seekingalpha.com/news/4687361-surenano-science-cfo-resigns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 17:06:20 -0500",
+     "title": "Devonian Health Group GAAP EPS of -C$0.58",
+     "link": "https://seekingalpha.com/news/4687368-devonian-health-group-gaap-eps-of-c-0_58?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 17:17:47 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "SureNano Science 首席财务官辞职"
+     "zh": "泥盆纪健康集团 GAAP 每股收益 -C$0.58"
     },
     {
-     "title": "J-Long Group Limited 1H 2027 GAAP EPS of $0.77, revenue of $21.77M",
-     "link": "https://seekingalpha.com/news/4687360-j-long-group-limited-1h-2027-gaap-eps-of-0_77-revenue-of-21_77m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 17:01:27 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "J-Long Group Limited 2027 年上半年 GAAP 每股收益为 0.77 美元，收入为 2,177 万美元"
+     "title": "440亿美元七年期美债拍卖需求疲弱，尾差创三年最大，投标倍数降至五年最低",
+     "link": "https://wallstreetcn.com/articles/3789170",
+     "pubDate": "Wed, 30 Dec 2026 06:17:18 +0800",
+     "summary": "美国财政部2026年最后一场附息国债标售遭遇明显遇冷。 美东时间2026年12月29日下午1点过后， 美国财政部完成了440亿美元7年期国债标售，得标利率逼近5%关口，尾部利差创下三年来最高水平，投标倍数跌至五年低点。 衡量海外需求的关键指标大幅下滑至2021年2月以来最低水平，导致一级交易商被迫承接了三年来最高比例的发行份额。 此次标售为本就表现低迷的2026年美国债市画上句号，市场对2027年美国国债发行规模进一步扩大的担忧随之升温。 得标利率逼近5%，尾部利差创三年新高 在经历了假期缩短的一周内前两场表现欠佳的标售后，美国财政部完成了440亿美元7年期国债的标售。 数据显示，本次标售的最",
+     "source": "华尔街见闻",
+     "zh": "440亿美元七年期美债拍卖需求疲弱，尾差创三年最大，投标倍数降至五年最低"
     },
     {
-     "title": "Concord Medical 1H 2026 GAAP EPS of -$0.20",
-     "link": "https://seekingalpha.com/news/4687358-concord-medical-1h-2026-gaap-eps-of-0_20?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 16:59:23 -0500",
+     "title": "AllianceBernstein National Municipal Income reports results",
+     "link": "https://seekingalpha.com/news/4687367-alliancebernstein-national-municipal-income-reports-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 17:14:59 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Concord Medical 2026 年上半年 GAAP 每股收益 - 0.20 美元"
+     "zh": "联伯恩斯坦国家市政收入报告结果"
+    },
+    {
+     "title": "Ascend Wellness repurchases 2.68M shares at discount",
+     "link": "https://seekingalpha.com/news/4687366-ascend-wellness-repurchases-2_68m-shares-at-discount?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 17:13:13 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Ascend Wellness 以折扣价回购 268 万股股票"
+    },
+    {
+     "title": "Kane Biotech secures additional $500K unsecured loan",
+     "link": "https://seekingalpha.com/news/4687364-kane-biotech-secures-additional-500k-unsecured-loan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 17:11:58 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Kane Biotech 获得额外 50 万美元无抵押贷款"
+    },
+    {
+     "title": "American Overseas Group GAAP EPS of $44.69, revenue of $17.28M",
+     "link": "https://seekingalpha.com/news/4687365-american-overseas-group-gaap-eps-of-44_69-revenue-of-17_28m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 17:11:43 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "美国海外集团 GAAP 每股收益为 44.69 美元，收入为 1728 万美元"
+    },
+    {
+     "title": "Fairfax Financial increases stake in Helios Fairfax Partners",
+     "link": "https://seekingalpha.com/news/4687363-fairfax-financial-increases-stake-in-helios-fairfax-partners?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 17:09:26 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "费尔法克斯金融公司增持 Helios Fairfax Partners 股份"
     },
     {
      "title": "以决战决胜姿态推进“北转型”，宝山“百日攻坚”成效显现",
@@ -2161,14 +2193,6 @@
      "zh": "经济日报财经早餐【12月30日星期三】"
     },
     {
-     "title": "Sumitomo Mitsui Financial 1H GAAP EPS of ¥96.28",
-     "link": "https://seekingalpha.com/news/4687357-sumitomo-mitsui-financial-1h-gaap-eps-of-9628?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 16:53:16 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "三井住友金融 1H GAAP EPS 为 96.28 日元"
-    },
-    {
      "title": "伊朗官员告诉古巴人：不要害怕美国，美军“极其懦弱”且“比他们声称的要弱”，古巴主力部队应该勇敢而坚定地站出来",
      "link": "https://finance.eastmoney.com/news/11798,202612303967287839.html",
      "pubDate": "Wed, 30 Dec 2026 05:52:21 +0800",
@@ -2177,28 +2201,12 @@
      "zh": "伊朗官员告诉古巴人：不要害怕美国，美军“极其懦弱”且“比他们声称的要弱”，古巴主力部队应该勇敢而坚定地站出来"
     },
     {
-     "title": "DocGo stock plunges on 1-for-10 reverse stock split",
-     "link": "https://seekingalpha.com/news/4687356-docgo-stock-plunges-on-1-for-10-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 16:51:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "DocGo 股票因 1-10 反向股票分割而暴跌"
-    },
-    {
      "title": "两架F-16战机在美国亚利桑那州一机场发生碰撞并起火",
      "link": "https://stock.eastmoney.com/news/1768,202612303967287562.html",
      "pubDate": "Wed, 30 Dec 2026 05:49:35 +0800",
      "summary": "当地时间12月29日获悉，两架美国空军F-16战斗机当天在亚利桑那州图森国际 机场 发生碰撞，随后起火，两名飞行员均安全。目前尚无人员伤亡报告，事故造成的飞机损毁程度仍不明确。 图森国际 机场 与亚利桑那州国民警卫队第162联队共用 机场 跑道及相关设施。该部队驻扎于机场旁的莫里斯空军国民警卫队基地，主要承担F-16战斗机飞行员训练任务。 目前，事故具体原因及两架战机的受损情况尚未公布，相关部门预计将进一步调查。 （文章来源：央视新闻）",
      "source": "东方财富股票",
      "zh": "两架F-16战机在美国亚利桑那州一机场发生碰撞并起火"
-    },
-    {
-     "title": "GEE Group GAAP EPS of -$3.81, revenue of $21.74M",
-     "link": "https://seekingalpha.com/news/4687355-gee-group-gaap-eps-of-3_81-revenue-of-21_74m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 16:42:05 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "GEE Group GAAP 每股收益 - 3.81 美元，收入 2,174 万美元"
     },
     {
      "title": "Coinbase等平台“股票永续合约”被叫停！美国法官：风险太大，7天内暂停",
@@ -2327,14 +2335,6 @@
      "summary": "Putin expresses solidarity with Cuban leader during call as UN Security Council holds emergency session",
      "source": "Financial Times",
      "zh": "俄罗斯和中国谴责美国对古巴的袭击"
-    },
-    {
-     "title": "财政部等六部门：延续并优化实施财政金融协同促内需政策",
-     "link": "http://www.eeo.com.cn/2026/1230/1145049.shtml",
-     "pubDate": "Wed, 30 Dec 2026 02:13:24 +0800",
-     "summary": "12月29日，财政部发布消息称，为贯彻落实党中央、国务院关于扩大内需的决策部署，充分发挥财政金融协同促内需政策效应，助力激发民间投资，促进居民消费，财政部、国家发展改革委、工业和信息化部、商务部、中国人民银行、金融监管总局联合发布《关于延续并优化实施财政金融协同促内需政策有关工作的通知》（以下简称《通知》）。 根据《通知》，政策在延长实施期限、增加经办机构、拓展支持范围等方面作出优化调整，自20...",
-     "source": "经济观察网",
-     "zh": "财政部等六部门：延续并优化实施财政金融协同促内需政策"
     }
    ]
   },

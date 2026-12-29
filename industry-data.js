@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/30 02:52:12",
+ "generated_at": "2026/12/30 03:00:02",
  "recent_days": 7,
  "industries": [
   {
@@ -506,6 +506,22 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Leekr brings automotive-grade electronic braking technology to autonomous industrial vehicles",
+     "link": "https://roboticsandautomationnews.com/2026/12/29/leekr-brings-automotive-grade-electronic-braking-technology-to-autonomous-industrial-vehicles/109429/",
+     "pubDate": "Tue, 29 Dec 2026 18:56:32 +0000",
+     "summary": "Chinese chassis technology company Leekr Technology is introducing its automotive brake-by-wire systems to manufacturers of low-speed autonomous vehicles, including logistics robots, airport baggage tractors and street sweepers. The technology enables braking to be controlled electronically, without",
+     "source": "Robotics & Automation",
+     "zh": "Leekr brings automotive-grade electronic braking technology to autonomous industrial vehicles"
+    },
+    {
+     "title": "Interview: Misumi executive on the manufacturing bottlenecks behind the AI revolution",
+     "link": "https://roboticsandautomationnews.com/2026/12/29/interview-misumi-executive-on-the-manufacturing-bottlenecks-behind-the-ai-revolution/109499/",
+     "pubDate": "Tue, 29 Dec 2026 18:50:15 +0000",
+     "summary": "The growth of artificial intelligence depends on an extensive physical manufacturing infrastructure, from the electrical equipment that powers data centers to cooling systems, precision components and the automated machinery used to produce them. As AI infrastructure investment accelerates, manufact",
+     "source": "Robotics & Automation",
+     "zh": "Interview: Misumi executive on the manufacturing bottlenecks behind the AI revolution"
+    },
+    {
      "title": "Opinion: Could physical AI make American manufacturing competitive again?",
      "link": "https://roboticsandautomationnews.com/2026/12/29/opinion-could-physical-ai-make-american-manufacturing-competitive-again/109428/",
      "pubDate": "Tue, 29 Dec 2026 18:09:18 +0000",
@@ -536,22 +552,6 @@ window.INDUSTRY_DATA = {
      "summary": "In commercial robotics, the companies that last tend to be the ones whose software outlives any single machine. Warehouse automation vendors run the same motion-planning stack across different fleets. Self-driving developers adapt one driving system to several vehicle models. The value accumulates i",
      "source": "Robotics & Automation",
      "zh": "One autonomy stack, many airframes: Shield AI’s platform play"
-    },
-    {
-     "title": "Buying Used Agitated Reactors: What Plant Teams Check Before Signing",
-     "link": "https://roboticsandautomationnews.com/2026/12/29/buying-used-agitated-reactors-what-plant-teams-check-before-signing/109464/",
-     "pubDate": "Tue, 29 Dec 2026 09:58:14 +0000",
-     "summary": "A new 1,000-gallon stainless reactor is a slow purchase. A used one can be landed in months, sometimes weeks, and that gap is why buyers keep circling the second-hand market. The trouble is that a reactor’s condition is hidden in places a photograph never shows, and the paperwork tells you less than",
-     "source": "Robotics & Automation",
-     "zh": "Buying Used Agitated Reactors: What Plant Teams Check Before Signing"
-    },
-    {
-     "title": "Why Window Hardware Deserves More Attention Before You Buy",
-     "link": "https://roboticsandautomationnews.com/2026/12/29/why-window-hardware-deserves-more-attention-before-you-buy/109460/",
-     "pubDate": "Tue, 29 Dec 2026 09:36:22 +0000",
-     "summary": "When people shop for replacement windows, they usually start with the big stuff: glass packages, frame materials, energy ratings, maybe the color. Fair enough. Those things matter. But there’s another part of the window you’re going to touch every single day, and it deserves more than a quick glance",
-     "source": "Robotics & Automation",
-     "zh": "Why Window Hardware Deserves More Attention Before You Buy"
     },
     {
      "title": "10 most popular robotics stories of 2026",
@@ -1226,20 +1226,20 @@ window.INDUSTRY_DATA = {
      "zh": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026"
     },
     {
-     "title": "Watch live as 2 astronauts finish coolant pump fix on ISS  spacewalk today",
-     "link": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
-     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
-     "summary": "Two astronauts will perform the third in a series of three spacewalks to replace a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
-     "source": "Space.com",
-     "zh": "Watch live as 2 astronauts finish coolant pump fix on ISS  spacewalk today"
-    },
-    {
      "title": "The top 10 astronomical discoveries of 2026",
      "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
      "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
      "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
      "source": "Space.com",
      "zh": "The top 10 astronomical discoveries of 2026"
+    },
+    {
+     "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
+     "link": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
+     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
+     "summary": "Two astronauts performed the third in a series of three spacewalks and replaced a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
+     "source": "Space.com",
+     "zh": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks"
     },
     {
      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
@@ -1618,6 +1618,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
+     "link": "https://www.techmeme.com/261229/p15#a261229p15",
+     "pubDate": "Tue, 29 Dec 2026 13:55:01 -0500",
+     "summary": "Reuters : Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a &ldquo;security incident&rdquo; &nbsp; &mdash;&nbsp; A hacker stole software code from two of Google's widely available AI models, Gemini 4 Hydrogen a",
+     "source": "Techmeme",
+     "zh": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)"
+    },
+    {
      "title": "Anthropic 的道歉，难平Claude“偷窥”的争议",
      "link": "https://www.huxiu.com/article/4918229.html?f=rss",
      "pubDate": "Wed, 30 Dec 2026 02:18:43 +0800",
@@ -1642,14 +1650,6 @@ window.INDUSTRY_DATA = {
      "zh": "Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon (Loren Grush/Bloomberg)"
     },
     {
-     "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-     "link": "https://github.com/kpdyer/dualcoll",
-     "pubDate": "Tue, 29 Dec 2026 17:38:47 +0000",
-     "summary": "Article URL: https://github.com/kpdyer/dualcoll Comments URL: https://news.ycombinator.com/item?id=51107070 Points: 21 # Comments: 6",
-     "source": "Hacker News",
-     "zh": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0"
-    },
-    {
      "title": "国企改革的稀缺资源不是资本",
      "link": "https://www.huxiu.com/article/4918228.html?f=rss",
      "pubDate": "Wed, 30 Dec 2026 01:30:32 +0800",
@@ -1658,44 +1658,12 @@ window.INDUSTRY_DATA = {
      "zh": "国企改革的稀缺资源不是资本"
     },
     {
-     "title": "I put a 2048 game in front of fake admin routes; bots play it",
-     "link": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap",
-     "pubDate": "Tue, 29 Dec 2026 17:03:22 +0000",
-     "summary": "Article URL: https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap Comments URL: https://news.ycombinator.com/item?id=51106526 Points: 29 # Comments: 25",
-     "source": "Hacker News",
-     "zh": "I put a 2048 game in front of fake admin routes; bots play it"
-    },
-    {
-     "title": "Europe's Electricity, Live",
-     "link": "https://380kv.eu/",
-     "pubDate": "Tue, 29 Dec 2026 16:56:17 +0000",
-     "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 148 # Comments: 38",
-     "source": "Hacker News",
-     "zh": "Europe's Electricity, Live"
-    },
-    {
      "title": "Claude Desktop&apos;s Umber Finch is the second undisclosed tracker Anthropic pulled after a backlash in 2026; in July, it removed a tool to identify users in China (Axios)",
      "link": "https://www.techmeme.com/261229/p13#a261229p13",
      "pubDate": "Tue, 29 Dec 2026 11:50:01 -0500",
      "summary": "Axios : Claude Desktop's Umber Finch is the second undisclosed tracker Anthropic pulled after a backlash in 2026; in July, it removed a tool to identify users in China &nbsp; &mdash;&nbsp; Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surve",
      "source": "Techmeme",
      "zh": "Claude Desktop&apos;s Umber Finch is the second undisclosed tracker Anthropic pulled after a backlash in 2026; in July, it removed a tool to identify users in China (Axios)"
-    },
-    {
-     "title": "TSMC is looking to raise prices by 5% to 10% next year",
-     "link": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
-     "pubDate": "Tue, 29 Dec 2026 16:49:53 +0000",
-     "summary": "Article URL: https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/ Comments URL: https://news.ycombinator.com/item?id=51106320 Points: 34 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "TSMC is looking to raise prices by 5% to 10% next year"
-    },
-    {
-     "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-     "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-     "pubDate": "Tue, 29 Dec 2026 16:35:56 +0000",
-     "summary": "Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/ Comments URL: https://news.ycombinator.com/item?id=51106096 Points: 13 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong"
     },
     {
      "title": "Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)",
@@ -1712,14 +1680,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 四年时间里，梅赛德斯-奔驰乘用车业务的调整后销售利润率从14.6%降至2.5%。 2022年5月，奔驰董事会主席康林松发布“豪华战略”，宣布缩减入门级车型，将资源集中投向S级、迈巴赫、G级和AMG等高单价车型，计划在2030年实现全面电动化，并向资本市场设定了14%左右的销售利润率目标。 四年后的2026年底，2030年全面电动化目标已经撤回，高单价车型在中国市场销量下滑，公司将2026年全年销售利润率预期下调至2%至3%，第四季度盈利水平接近盈亏平衡。 12月27日，《商业内幕》（Business Insider）援引德国《世界报》专访",
      "source": "虎嗅",
      "zh": "未来的奔驰，可能不是“德国制造”了"
-    },
-    {
-     "title": "Building language models from scratch [video]",
-     "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-     "pubDate": "Tue, 29 Dec 2026 16:30:26 +0000",
-     "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 97 # Comments: 12",
-     "source": "Hacker News",
-     "zh": "Building language models from scratch [video]"
     },
     {
      "title": "Anthropic says Claude Desktop&apos;s fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted (Amar Ćemanović/CyberInsider)",
@@ -1794,20 +1754,20 @@ window.INDUSTRY_DATA = {
      "zh": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield"
     },
     {
+     "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+     "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+     "pubDate": "Tue, 29 Dec 2026 16:00:00 +0000",
+     "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Bl",
+     "source": "GitHub Blog",
+     "zh": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong"
+    },
+    {
      "title": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能",
      "link": "https://www.ithome.com/1/049/437.htm",
      "pubDate": "Tue, 29 Dec 2026 15:59:42 GMT",
      "summary": "IT之家 12 月 29 日消息，华为 MatePad Pro 13.2 2023 等旧款平板现已开启鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级，带来了 AI 快捷栏，同时还新增小艺帮记跨端同步、笔记胶带、文件标签、轮班制闹钟等功能。 ▲ IT之家开箱：华为 MatePad Pro 13.2 英寸「罗兰紫」图赏 IT之家附华为 MatePad Pro 13.2 2023 等平板此次更新内容如下： 亮点功能 桌面 1.桌面新增 AI 快捷栏，按住 AI 圆环可直接说话，点击可探索更多 AI 服务（设置 > 桌面和个性化 > 桌面设置 > AI 快捷栏）。 2.在桌面不同区域下",
      "source": "IT之家",
      "zh": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能"
-    },
-    {
-     "title": "Anthropic&apos;s Addy Osmani apologizes for Claude&apos;s \"system fingerprinting\", says its code was \"broader than it needed to be\", and vows stronger pre-release reviews (Addy Osmani/@addyosmani)",
-     "link": "https://www.techmeme.com/261229/p9#a261229p9",
-     "pubDate": "Tue, 29 Dec 2026 10:50:26 -0500",
-     "summary": "Addy Osmani / @addyosmani : Anthropic's Addy Osmani apologizes for Claude's &ldquo;system fingerprinting&rdquo;, says its code was &ldquo;broader than it needed to be&rdquo;, and vows stronger pre-release reviews &nbsp; &mdash;&nbsp; I want to say that we're sorry. This system fingerprinting check i",
-     "source": "Techmeme",
-     "zh": "Anthropic&apos;s Addy Osmani apologizes for Claude&apos;s \"system fingerprinting\", says its code was \"broader than it needed to be\", and vows stronger pre-release reviews (Addy Osmani/@addyosmani)"
     },
     {
      "title": "没可能选骁龙：消息称小米中折叠手机属最高端系列产品，下一代继续搭载自研芯片",
@@ -1856,6 +1816,46 @@ window.INDUSTRY_DATA = {
      "summary": "Google 官方博客称，12 月 24-25 日该公司一个托管 Gemini 模型的独立云测试环境遭到入侵，攻击者利用涉及一个员工凭证的漏洞拷贝了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 模型代码的副本。Google 已经切断了攻击者的访问，目前没有迹象表明模型遭到篡改、有内部人员参与，或客户数据、用户数据及训练数据被未经授权访问，也没有发现任何证据表明攻击者接触过其它模型，包括尚未发布的下一代模型产品。Google 正与执法部门合作对此次事件展开调查，查明攻击者身份。",
      "source": "Solidot",
      "zh": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗"
+    },
+    {
+     "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+     "link": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+     "pubDate": "Tue, 29 Dec 2026 15:00:00 +0000",
+     "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
+     "source": "TechCrunch",
+     "zh": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield"
+    },
+    {
+     "title": "中国在 2026 年完成 99 次发射",
+     "link": "https://www.solidot.org/story?sid=86290",
+     "pubDate": "Tue, 29 Dec 2026 22:45:10 +0800",
+     "summary": "中国国家航天局称，中国 2026 年航天发射次数达 99 次，写下历史新高。其中商业航天发射达到创纪录的 66 次，占全年航天发射次数的三分之二。中国 2025 年商业航天发射完成 50 次，占全年宇航发射总数的 54%。国家航天局局长单忠德说，中国 2026 年商业航天的发射能力稳步提升、科技创新持续增强、产业体量稳定增长，在重复使用运载火箭实现海上、陆地回收双突破。全年完成11次海上发射，形成了陆地为主、海上为辅，陆海协同的航天发射新局面。单忠德说，中国将加快重复使用运载火箭复用飞行和重型运载火箭研制攻关，完善发射、回收、测控保障体系，预计 2027 年全年航天发射次数将突破 100 次，",
+     "source": "Solidot",
+     "zh": "中国在 2026 年完成 99 次发射"
+    },
+    {
+     "title": "主流媒体的评论版面出现越来越多的 AI 生成内容",
+     "link": "https://www.solidot.org/story?sid=86289",
+     "pubDate": "Tue, 29 Dec 2026 21:16:11 +0800",
+     "summary": "美国媒体的观点与评论版面（Op-Ed）出现越来越多的 AI 生成内容。今年夏天，亿万富翁、前对冲基金经理 Stanley Druckenmille 拒绝为一篇投稿给《华尔街日报》的 AI 生成评论《Let the Bond Market Speak》道歉，在读者发现该文的语言风格与大模型如出一辙之后，Druckenmiller 回应说他现在写什么都用 AI，就像做数学题用计算器。那么各大媒体的评论版面有多少内容是由 AI 生成的？对《华盛顿邮报》、《华尔街日报》、《纽约时报》、《金融时报》、《经济学人》和《大西洋月刊》六大媒体发表于 2025 年 9 月 1 日至 2026 年 11 月 19",
+     "source": "Solidot",
+     "zh": "主流媒体的评论版面出现越来越多的 AI 生成内容"
+    },
+    {
+     "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+     "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+     "pubDate": "Tue, 29 Dec 2026 13:00:18 +0000",
+     "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+     "source": "Ars Technica",
+     "zh": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr."
+    },
+    {
+     "title": "拒绝退休的 NetBSD",
+     "link": "https://www.solidot.org/story?sid=86288",
+     "pubDate": "Tue, 29 Dec 2026 20:53:21 +0800",
+     "summary": "NetBSD 项目在上个月释出了一个更新，修复了 Raspberry Pi 上 USB 设备不稳定问题，修复了 1990 年发布的计算机 Atari TT030 无法启动的问题，以及改进了 2000 年代中期发布的 Sun 工作站温度传感器和风扇支持。NetBSD 发布工程师显然对现代计算机有着宽泛的定义。NetBSD 项目源自 1993 年四名程序员对于 386BSD 非官方补丁质量的不满以及难以将补丁合并进上游，他们因此开发了自己的版本，将架构独立性作为优先目标，NetBSD 0.8 于当年 4 月 20 日发布。可移植性（Portability）远不止是让编译器能接受源代码那么简单。不同",
+     "source": "Solidot",
+     "zh": "拒绝退休的 NetBSD"
     }
    ]
   },
@@ -1880,14 +1880,6 @@ window.INDUSTRY_DATA = {
      "summary": "Anthropic CEO Dario Amodei and Google CEO Sundar Pichai will also attend the Feb 9 hearing.",
      "source": "Engadget",
      "zh": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety"
-    },
-    {
-     "title": "Insta360’s mirrorless camera might not be Micro Four Thirds after all",
-     "link": "https://www.dpreview.com/news/insta360s-mirrorless-camera-might-not-be-micro-four-thirds-after-all/",
-     "pubDate": "Tue, 29 Dec 2026 18:15:39 +0000",
-     "summary": "A recent financial filing says the camera will have a \"self-developed quick-release lens mount.\"",
-     "source": "DPReview",
-     "zh": "Insta360’s mirrorless camera might not be Micro Four Thirds after all"
     },
     {
      "title": "Why your GoPro Webcam app won't open and how to fix it",
@@ -2104,6 +2096,14 @@ window.INDUSTRY_DATA = {
      "summary": "iPhones already share their exact battery level over Bluetooth, but Android could add charging details.",
      "source": "Android Authority",
      "zh": "Android 18 could tell your car or watch exactly how much battery your phone has left"
+    },
+    {
+     "title": "The dive computer features on the Galaxy Watch Ultra2 are still coming soon",
+     "link": "https://www.gsmarena.com/the_dive_computer_features_on_the_galaxy_watch_ultra2_are_still_coming_soon-news-76095.php",
+     "pubDate": "Tue, 29 Dec 2026 13:02:02 +0100",
+     "summary": "When Samsung unveiled the Galaxy Watch Ultra2, it announced a partnership with scuba gear maker Mares whose smartwatch app promised exclusive features. These were “coming soon” and they still are – Samsung published a press release announcing their launch a few hours ago and then retracted it. Exclu",
+     "source": "GSMArena",
+     "zh": "The dive computer features on the Galaxy Watch Ultra2 are still coming soon"
     }
    ]
   },
@@ -2113,6 +2113,30 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "LME金属期货收盘多数下跌",
+     "link": "https://finance.eastmoney.com/news/1351,202612303967271431.html",
+     "pubDate": "Wed, 30 Dec 2026 02:52:56 +0800",
+     "summary": "LME金属 期货 收盘多数下跌，LME期 铜 跌1.02%，报11882美元/吨。LME期 铝 跌1.18%，报2552美元/吨。LME期锌跌0.76%，报3633美元/吨。LME期铅涨0.24%，报1890.50美元/吨。LME期 镍 跌1.61%，报14640美元/吨。LME期锡跌7.29%，报38886美元/吨。",
+     "source": "东方财富股票",
+     "zh": "LME金属期货收盘多数下跌"
+    },
+    {
+     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+     "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+     "pubDate": "Tue, 29 Dec 2026 18:51:49 GMT",
+     "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+     "source": "CNBC",
+     "zh": "Google says attacker stole code of Gemini AI models in cyber breach"
+    },
+    {
+     "title": "中国地震台网正式测定：12月30日02时38分在西藏那曲市巴青县发生3.6级地震",
+     "link": "https://finance.eastmoney.com/news/1350,202612303967271339.html",
+     "pubDate": "Wed, 30 Dec 2026 02:50:46 +0800",
+     "summary": "中国地震台网正式测定：12月30日02时38分在西藏那曲市巴青县（北纬32.33度，东经93.85度）发生3.6级地震，震源深度10千米。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "中国地震台网正式测定：12月30日02时38分在西藏那曲市巴青县发生3.6级地震"
+    },
     {
      "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
      "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
@@ -2170,22 +2194,6 @@ window.INDUSTRY_DATA = {
      "zh": "据巴西全国谷物出口商协会（ANEC）预测，2026年巴西大豆出口量将达到创纪录的1.139亿吨，而2025年为1.087亿吨"
     },
     {
-     "title": "Alphabet(GOOG.O)旗下自动驾驶公司Waymo获准在宾夕法尼亚州启动运营",
-     "link": "https://stock.eastmoney.com/news/11228,202612303967270554.html",
-     "pubDate": "Wed, 30 Dec 2026 02:31:00 +0800",
-     "summary": "Alphabet(GOOG.O)旗下自动驾驶公司Waymo获准在宾夕法尼亚州启动运营。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "Alphabet(GOOG.O)旗下自动驾驶公司Waymo获准在宾夕法尼亚州启动运营"
-    },
-    {
-     "title": "上期所原油期货夜盘收跌1.24%，报566.5元/桶",
-     "link": "https://finance.eastmoney.com/news/11233,202612303967270428.html",
-     "pubDate": "Wed, 30 Dec 2026 02:30:34 +0800",
-     "summary": "上期所原油 期货 夜盘收跌1.24%，报566.5元/桶。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "上期所原油期货夜盘收跌1.24%，报566.5元/桶"
-    },
-    {
      "title": "Six Flags to demolish X2 rollercoaster",
      "link": "https://seekingalpha.com/news/4687314-six-flags-to-demolish-x2-rollercoaster?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 29 Dec 2026 13:30:13 -0500",
@@ -2200,14 +2208,6 @@ window.INDUSTRY_DATA = {
      "summary": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
      "source": "CNBC",
      "zh": "The Saver’s Match starts in 2027. Here&apos;s who can get up to $1,000 for retirement"
-    },
-    {
-     "title": "光伏供给侧治理升级 低效产能出清加速",
-     "link": "http://www.eeo.com.cn/2026/1230/1145053.shtml",
-     "pubDate": "Wed, 30 Dec 2026 02:26:13 +0800",
-     "summary": "光伏供给侧的治理在2027年将进一步升级。日前召开的全国工业和信息化工作会议明确提出，2027年将“综合整治无序非理性竞争，做好光伏、锂电池等的产能调控”。 “此轮治理转向产能调控，代表治理重心正在从‘管价格’转向‘管供给’。”上海有色网光伏高级分析师郑天鸿在接受《证券日报》记者采访时表示，2027年1月1日实施的能耗能效等三项强制性国家标准，把供给端从软约束变成硬门槛。 治理升级并非突然发生。工...",
-     "source": "经济观察网",
-     "zh": "光伏供给侧治理升级 低效产能出清加速"
     },
     {
      "title": "US attack prompts Cuban clampdown on dissidents",
@@ -2240,30 +2240,6 @@ window.INDUSTRY_DATA = {
      "summary": "Putin expresses solidarity with Cuban leader during call as UN Security Council holds emergency session",
      "source": "Financial Times",
      "zh": "Russia and China condemn US strikes on Cuba"
-    },
-    {
-     "title": "财政部等六部门：延续并优化实施财政金融协同促内需政策",
-     "link": "http://www.eeo.com.cn/2026/1230/1145049.shtml",
-     "pubDate": "Wed, 30 Dec 2026 02:13:24 +0800",
-     "summary": "12月29日，财政部发布消息称，为贯彻落实党中央、国务院关于扩大内需的决策部署，充分发挥财政金融协同促内需政策效应，助力激发民间投资，促进居民消费，财政部、国家发展改革委、工业和信息化部、商务部、中国人民银行、金融监管总局联合发布《关于延续并优化实施财政金融协同促内需政策有关工作的通知》（以下简称《通知》）。 根据《通知》，政策在延长实施期限、增加经办机构、拓展支持范围等方面作出优化调整，自20...",
-     "source": "经济观察网",
-     "zh": "财政部等六部门：延续并优化实施财政金融协同促内需政策"
-    },
-    {
-     "title": "休刊启事",
-     "link": "http://www.eeo.com.cn/2026/1230/1145050.shtml",
-     "pubDate": "Wed, 30 Dec 2026 02:13:20 +0800",
-     "summary": "根据国家有关2027年部分节假日安排的通知和沪深北交易所2027年元旦休市的规定，本报2027年1月1日至1月3日休刊，1月4日恢复正常出报。 本报编辑部",
-     "source": "经济观察网",
-     "zh": "休刊启事"
-    },
-    {
-     "title": "支付破题：商保创新药目录纾解高值药“用不起”困境",
-     "link": "http://www.eeo.com.cn/2026/1230/1145048.shtml",
-     "pubDate": "Wed, 30 Dec 2026 02:13:14 +0800",
-     "summary": "创新药加速上市，支付端却横着一道坎。部分CAR-T（嵌合抗原受体T细胞）细胞疗法、罕见病特效药、阿尔茨海默病创新药等陆续进入临床，费用动辄数十万元、上百万元，患者面临沉重的支付压力。如何让高临床价值药品从“有药可用”走向“患者用得起”，成为多层次医疗保障体系建设的重要课题。 针对这一难题，2025年12月，国家医保局、人力资源社会保障部发布《商业健康保险创新药品目录（2025年）》（以下简称“商保创新药目...",
-     "source": "经济观察网",
-     "zh": "支付破题：商保创新药目录纾解高值药“用不起”困境"
     },
     {
      "title": "美股三大指数集体下跌 稀土板块走强 金龙指数跌超3%",
@@ -2352,6 +2328,30 @@ window.INDUSTRY_DATA = {
      "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
      "source": "CNBC",
      "zh": "Amazon shares are doing something unusual"
+    },
+    {
+     "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+     "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+     "pubDate": "Tue, 29 Dec 2026 16:12:58 GMT",
+     "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+     "source": "CNBC",
+     "zh": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February"
+    },
+    {
+     "title": "谷歌圣诞节遭黑客入侵，两款Gemini 4模型代码被盗，硅谷AI安全警报拉响",
+     "link": "https://wallstreetcn.com/articles/3789156",
+     "pubDate": "Tue, 29 Dec 2026 23:59:13 +0800",
+     "summary": "硅谷科技巨头斥资数千亿美元展开的AI军备竞赛，正面临日益严峻的技术失窃风险。 当地时间12月29日周二，谷歌在官方博客发布声明，确认公司在圣诞节期间遭遇网络入侵，攻击者成功窃取旗下两款AI模型Gemini 4 Hydrogen和Gemini 4 Carbon的代码副本。 据路透社报道，这是硅谷大型科技公司最早公开披露的AI技术失窃事件之一。 此次事件发生之际，针对全球头部AI企业的网络攻击正引发越来越多的关注。谷歌呼吁行业加强联合防御。 截至发稿，谷歌周二盘中下跌1.06%。 黑客利用员工凭证相关漏洞，窃取两款Gemini模型代码 根据谷歌官方声明，此次网络入侵发生在2026年12月24日至2",
+     "source": "华尔街见闻",
+     "zh": "谷歌圣诞节遭黑客入侵，两款Gemini 4模型代码被盗，硅谷AI安全警报拉响"
+    },
+    {
+     "title": "美国楼市降温：10月FHFA房价意外下跌0.6%，实际房价连续17个月下跌",
+     "link": "https://wallstreetcn.com/articles/3789157",
+     "pubDate": "Tue, 29 Dec 2026 23:29:32 +0800",
+     "summary": "美国房地产市场正在经历一场不易察觉的调整。尽管名义房价仍在缓慢上涨，但通胀正在持续侵蚀房产的实际价值，而高企的抵押贷款利率则令住房交易陷入冰冻。 美东时间12月29日周二，美国联邦住房金融局（FHFA）公布的数据显示， 10月美国房价指数环比意外下跌0.6%，远逊于市场预期的上涨0.1%，9月数据由持平上修至上涨0.1%。同比来看，10月房价仅上涨1.5%。 与此同时，美国10月S&P Cotality Case-Shiller 20座大城市房价指数同比上涨2.45%，略高于预期的2.4%，但较前值2.56%有所放缓。季调后环比上涨0.17%，高于预期的0.03%和前值的0.13%。 据Tra",
+     "source": "华尔街见闻",
+     "zh": "美国楼市降温：10月FHFA房价意外下跌0.6%，实际房价连续17个月下跌"
     }
    ]
   },

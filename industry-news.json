@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/30 01:56:23",
+ "generated_at": "2026/12/30 02:12:07",
  "recent_days": 7,
  "industries": [
   {
@@ -257,6 +257,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Executive Interview with Christophe Lacroix of Motul",
+     "link": "https://semiwiki.com/ceo-interviews/377477-377477/",
+     "pubDate": "Tue, 29 Dec 2026 18:00:43 +0000",
+     "summary": "Christophe Lacroix is Chief Innovation and Sustainability Officer at Motul. His focus now is to draw the pathway of an established and recognized brand with a historical heritage towards the energy transition and all the associated impacts both from a technical standpoint but also from a culture poi",
+     "source": "SemiWiki",
+     "zh": "Executive Interview with Christophe Lacroix of Motul"
+    },
+    {
      "title": "High-NA EUV Patterning and Electrical Validation of 18 nm-Pitch Ruthenium Interconnects",
      "link": "https://semiwiki.com/semiconductor-manufacturers/377781-high-na-euv-patterning-and-electrical-validation-of-18-nm-pitch-ruthenium-interconnects/",
      "pubDate": "Tue, 29 Dec 2026 16:00:20 +0000",
@@ -473,14 +481,6 @@
      "zh": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India"
     },
     {
-     "title": "ChipAgents Named Startup of the Year: From Agentic AI to the Future of Semiconductor Engineering",
-     "link": "https://semiwiki.com/eda/chipagents-ai/377774-chipagents-named-startup-of-the-year-from-agentic-ai-to-the-future-of-semiconductor-engineering/",
-     "pubDate": "Mon, 28 Dec 2026 14:00:34 +0000",
-     "summary": "The semiconductor industry’s transition toward artificial intelligence-native engineering has reached another important milestone. On December 9, 2026, ChipAgents announced that it had been named Startup of the Year at the 2026 AspenCore World Electronics Achievement Awards (WEAA), recognizing its t",
-     "source": "SemiWiki",
-     "zh": "ChipAgents Named Startup of the Year: From Agentic AI to the Future of Semiconductor Engineering"
-    },
-    {
      "title": "The Top 5 Semiconductor Stories of 2026",
      "link": "https://spectrum.ieee.org/top-semiconductor-news-2026",
      "pubDate": "Mon, 28 Dec 2026 14:00:02 +0000",
@@ -504,6 +504,14 @@
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "Opinion: Could physical AI make American manufacturing competitive again?",
+     "link": "https://roboticsandautomationnews.com/2026/12/29/opinion-could-physical-ai-make-american-manufacturing-competitive-again/109428/",
+     "pubDate": "Tue, 29 Dec 2026 18:09:18 +0000",
+     "summary": "By VJ Sahi, partner and senior vice president at Clark Street Associates The biggest opportunity for physical AI may be making American manufacturing competitive again. In 2027, federal investment in physical AI will increasingly target practical technologies such as robotic welding, machine vision,",
+     "source": "Robotics & Automation",
+     "zh": "Opinion: Could physical AI make American manufacturing competitive again?"
+    },
     {
      "title": "How manufacturers and automation firms use public web data to track prices and supply",
      "link": "https://roboticsandautomationnews.com/2026/12/29/how-manufacturers-and-automation-firms-use-public-web-data-to-track-prices-and-supply/109486/",
@@ -543,14 +551,6 @@
      "summary": "When people shop for replacement windows, they usually start with the big stuff: glass packages, frame materials, energy ratings, maybe the color. Fair enough. Those things matter. But there’s another part of the window you’re going to touch every single day, and it deserves more than a quick glance",
      "source": "Robotics & Automation",
      "zh": "Why Window Hardware Deserves More Attention Before You Buy"
-    },
-    {
-     "title": "Humanoid or Purpose-Built? A Task-By-Task Test for Factory Managers",
-     "link": "https://roboticsandautomationnews.com/2026/12/29/humanoid-or-purpose-built-a-task-by-task-test-for-factory-managers/109456/",
-     "pubDate": "Tue, 29 Dec 2026 02:56:59 +0000",
-     "summary": "A humanoid robot walking across a factory floor is a persuasive sight. It has two arms, two legs and roughly the proportions of the people it works beside, so it is easy to imagine it taking on whatever they do. That image can lead a purchasing discussion in the wrong direction. A factory manager is",
-     "source": "Robotics & Automation",
-     "zh": "Humanoid or Purpose-Built? A Task-By-Task Test for Factory Managers"
     },
     {
      "title": "10 most popular robotics stories of 2026",
@@ -809,6 +809,14 @@
    "total": 9,
    "items": [
     {
+     "title": "The Trillion-Dollar Race to Fix the World’s Power Grids",
+     "link": "https://oilprice.com/Energy/Energy-General/The-Trillion-Dollar-Race-to-Fix-the-Worlds-Power-Grids.html",
+     "pubDate": "Tue, 29 Dec 2026 12:00:00 -0600",
+     "summary": "Electrical grids around the globe continue to suffer from transmission losses due to inefficiencies and underinvestment in upgrades, resulting in significant power losses during delivery. Transmission losses are the electrical energy lost, mostly as heat, as power travels across the grid. These loss",
+     "source": "OilPrice",
+     "zh": "The Trillion-Dollar Race to Fix the World’s Power Grids"
+    },
+    {
      "title": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
      "link": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html",
      "pubDate": "Tue, 29 Dec 2026 11:30:00 -0600",
@@ -855,14 +863,6 @@
      "summary": "The economy of the United Arab Emirates (UAE) is set to grow by 9.4% in 2027, rebounding from expected real GDP growth of 1.3% in 2026, amid rising oil production and strengthening non-oil activity, the central bank CBUAE said in its Quarterly Economic Review. The stronger 2027 outlook reflects expe",
      "source": "OilPrice",
      "zh": "UAE’s Economy to Surge 9.4% in 2027 as Oil Output Jumps"
-    },
-    {
-     "title": "Why Trump Is Taking Aim at Cuba’s Drone Arsenal",
-     "link": "https://oilprice.com/Geopolitics/North-America/Why-Trump-Is-Taking-Aim-at-Cubas-Drone-Arsenal.html",
-     "pubDate": "Tue, 29 Dec 2026 09:00:00 -0600",
-     "summary": "US strikes against Cuba have marked a dramatic escalation in Washington’s campaign against the Caribbean island’s communist government, with the Trump administration signaling that military pressure could continue until Havana makes major political concessions. President Donald Trump said on Decembe",
-     "source": "OilPrice",
-     "zh": "Why Trump Is Taking Aim at Cuba’s Drone Arsenal"
     },
     {
      "title": "1414 Degrees advances silicon anode material toward battery cell production",
@@ -1185,6 +1185,14 @@
    "total": 6,
    "items": [
     {
+     "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+     "link": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+     "pubDate": "Tue, 29 Dec 2026 17:56:06 +0000",
+     "summary": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 5:28 p.m. PST (8:28 p.m. EST / 0128 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force"
+    },
+    {
      "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
      "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
      "pubDate": "Tue, 29 Dec 2026 17:03:20 +0000",
@@ -1233,20 +1241,20 @@
      "zh": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026"
     },
     {
-     "title": "Watch live as 2 astronauts finish coolant pump fix on ISS  spacewalk today",
-     "link": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
-     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
-     "summary": "Two astronauts will perform the third in a series of three spacewalks to replace a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
-     "source": "Space.com",
-     "zh": "Watch live as 2 astronauts finish coolant pump fix on ISS  spacewalk today"
-    },
-    {
      "title": "The top 10 astronomical discoveries of 2026",
      "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
      "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
      "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
      "source": "Space.com",
      "zh": "The top 10 astronomical discoveries of 2026"
+    },
+    {
+     "title": "Watch live as 2 astronauts finish coolant pump fix on ISS  spacewalk today",
+     "link": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
+     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
+     "summary": "Two astronauts will perform the third in a series of three spacewalks to replace a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
+     "source": "Space.com",
+     "zh": "Watch live as 2 astronauts finish coolant pump fix on ISS  spacewalk today"
     },
     {
      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
@@ -1401,14 +1409,6 @@
      "zh": "2026 Wrapped: Funding Boom"
     },
     {
-     "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
-     "link": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
-     "pubDate": "Tue, 22 Dec 2026 23:26:38 +0000",
-     "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
-     "source": "Spaceflight Now",
-     "zh": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher"
-    },
-    {
      "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
      "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
      "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
@@ -1432,6 +1432,14 @@
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+     "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+     "pubDate": "Tue, 29 Dec 2026 17:58:28 +0000",
+     "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "Google Working to Identify Hacker Who Stole Gemini AI Code"
+    },
     {
      "title": "Wyoming declares state of emergency after flood of cyberattacks",
      "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
@@ -1585,14 +1593,6 @@
      "zh": "PaperCut Rolls Out Patches for Exploited Zero-Days"
     },
     {
-     "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-     "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
-     "pubDate": "Tue, 29 Dec 2026 08:22:46 +0000",
-     "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
-     "source": "SecurityWeek",
-     "zh": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack"
-    },
-    {
      "title": "A Tour of Hacktivism in the United States",
      "link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
      "pubDate": "Mon, 28 Dec 2026 14:30:00 GMT",
@@ -1652,7 +1652,7 @@
      "title": "I put a 2048 game in front of fake admin routes; bots play it",
      "link": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap",
      "pubDate": "Tue, 29 Dec 2026 17:03:22 +0000",
-     "summary": "Article URL: https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap Comments URL: https://news.ycombinator.com/item?id=51106526 Points: 13 # Comments: 8",
+     "summary": "Article URL: https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap Comments URL: https://news.ycombinator.com/item?id=51106526 Points: 23 # Comments: 20",
      "source": "Hacker News",
      "zh": "I put a 2048 game in front of fake admin routes; bots play it"
     },
@@ -1660,7 +1660,7 @@
      "title": "Europe's Electricity, Live",
      "link": "https://380kv.eu/",
      "pubDate": "Tue, 29 Dec 2026 16:56:17 +0000",
-     "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 58 # Comments: 8",
+     "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 91 # Comments: 14",
      "source": "Hacker News",
      "zh": "Europe's Electricity, Live"
     },
@@ -1676,7 +1676,7 @@
      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
      "pubDate": "Tue, 29 Dec 2026 16:35:56 +0000",
-     "summary": "Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/ Comments URL: https://news.ycombinator.com/item?id=51106096 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/ Comments URL: https://news.ycombinator.com/item?id=51106096 Points: 11 # Comments: 0",
      "source": "Hacker News",
      "zh": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong"
     },
@@ -1700,7 +1700,7 @@
      "title": "Building language models from scratch [video]",
      "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
      "pubDate": "Tue, 29 Dec 2026 16:30:26 +0000",
-     "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 49 # Comments: 5",
+     "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 69 # Comments: 8",
      "source": "Hacker News",
      "zh": "Building language models from scratch [video]"
     },
@@ -1740,7 +1740,7 @@
      "title": "F/OSS Comics #18: The Birth of 386BSD",
      "link": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
      "pubDate": "Tue, 29 Dec 2026 16:15:51 +0000",
-     "summary": "Article URL: https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/ Comments URL: https://news.ycombinator.com/item?id=51105800 Points: 11 # Comments: 0",
+     "summary": "Article URL: https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/ Comments URL: https://news.ycombinator.com/item?id=51105800 Points: 13 # Comments: 0",
      "source": "Hacker News",
      "zh": "F/OSS Comics #18: The Birth of 386BSD"
     },
@@ -1759,14 +1759,6 @@
      "summary": "本文来自微信公众号： 爱范儿 ，作者：发现明日产品的，编辑：肖钦鹏，原文标题：《2027 年国补最全解读：买手机的抓紧，买车的再等等！》 朋友们，如果你最近正打算买手机、换电脑，或者给出租屋更换冰箱洗衣机，那么接下来的这两天，可能就是近期最值得出手的时间点。 但如果你正准备购买人生中第一辆新能源汽车，我们建议再等等，或许就能省下一万多元。 就在刚刚，国家发改委、财政部正式发布了2027年的国补政策。过去几个月里，关于手机国补是否会被取消、汽车补贴会不会退坡的种种猜测，终于有了答案。 简单来说，明年「国补」政策还会继续实施，但享受国补的产品范围和条件都发生了相当大的变化： 手机、平板、电脑、智能",
      "source": "虎嗅",
      "zh": "2027年国补最全解读：买手机的抓紧，买车的再等等"
-    },
-    {
-     "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
-     "link": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
-     "pubDate": "Tue, 29 Dec 2026 16:08:33 +0000",
-     "summary": "Article URL: https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy Comments URL: https://news.ycombinator.com/item?id=51105698 Points: 27 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "Anthropic ignores training opt-out if your account is flagged for safety review"
     },
     {
      "title": "Epic 喜加一：《岛屿生存者》游戏免费领取，限时 24 小时",
@@ -1815,6 +1807,14 @@
      "summary": "Addy Osmani / @addyosmani : Anthropic's Addy Osmani apologizes for Claude's &ldquo;system fingerprinting&rdquo;, says its code was &ldquo;broader than it needed to be&rdquo;, and vows stronger pre-release reviews &nbsp; &mdash;&nbsp; I want to say that we're sorry. This system fingerprinting check i",
      "source": "Techmeme",
      "zh": "Anthropic&apos;s Addy Osmani apologizes for Claude&apos;s \"system fingerprinting\", says its code was \"broader than it needed to be\", and vows stronger pre-release reviews (Addy Osmani/@addyosmani)"
+    },
+    {
+     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+     "link": "https://github.com/simeronAI/marlin",
+     "pubDate": "Tue, 29 Dec 2026 15:45:09 +0000",
+     "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 195 # Comments: 57",
+     "source": "Hacker News",
+     "zh": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s"
     },
     {
      "title": "没可能选骁龙：消息称小米中折叠手机属最高端系列产品，下一代继续搭载自研芯片",
@@ -2129,36 +2129,92 @@
    "total": 13,
    "items": [
     {
+     "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+     "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+     "pubDate": "Tue, 29 Dec 2026 18:05:00 GMT",
+     "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
+     "source": "MarketWatch",
+     "zh": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027."
+    },
+    {
+     "title": "马斯克要把“星链”搬上月球！SpaceX申请部署605颗卫星，打造地月高速通信网络",
+     "link": "https://wallstreetcn.com/articles/3789161",
+     "pubDate": "Wed, 30 Dec 2026 01:54:31 +0800",
+     "summary": "马斯克的卫星互联网版图正从地球向月球延伸。 美东时间12月29日周二，SpaceX正式宣布，正在开发名为Lunarlink的卫星通信网络，计划依托现有星链技术，实现月球表面及地月空间的高速网络全覆盖，为人类在月球建立永久据点铺路。 据路透社报道，SpaceX已向美国联邦通信委员会（FCC）提交申请，寻求获准发射和运营这一新型卫星星座。根据申请方案，SpaceX计划部署605颗卫星，其中288颗环绕月球运行，另外317颗为往返地球和月球之间的航天器提供通信服务。 这一计划也将为马斯克更宏大的太空AI蓝图提供基础设施支持。未来，Lunarlink有望服务于月球上的电磁发射装置，马斯克希望借助这类装",
+     "source": "华尔街见闻",
+     "zh": "马斯克要把“星链”搬上月球！SpaceX申请部署605颗卫星，打造地月高速通信网络"
+    },
+    {
+     "title": "9个1.1类创新中药梯次落地 2026年中药创新供给持续回升",
+     "link": "https://stock.eastmoney.com/news/11215,202612303967260835.html",
+     "pubDate": "Wed, 30 Dec 2026 01:54:13 +0800",
+     "summary": "2026年以来，国家药监局共批准 9个中药1.1类 创新药 上市，全部为中药复方制剂，覆盖失眠、骨科风湿、儿科、呼吸耳鼻喉、精神情志、妇科内分泌等多个临床领域。叠加一批按古代经典名方路径申报的3.1类制剂陆续获批，在审评审批制度改革带动下，中药新药供给持续回暖，传承创新的发展路径更加多元。 万联证券医药分析师黄婧婧在接受《经济参考报》记者采访时表示，从受理数据来看，2026年国家药监局药品审评中心（CDE）受理1.1类中药临床试验申请84个、上市申请9个，2025年分别为79个、12个；同期受理1.2类中药临床试验申请17个、上市申请2个，而2025年分别为21个、1个。从获批节奏看， 1.1",
+     "source": "东方财富股票",
+     "zh": "9个1.1类创新中药梯次落地 2026年中药创新供给持续回升"
+    },
+    {
+     "title": "Overlay Shares Short Term Bond ETF declares $0.119 dividend",
+     "link": "https://seekingalpha.com/news/4687313-overlay-shares-short-term-bond-etf-declares-0_119-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 12:53:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Overlay Shares Short Term Bond ETF declares $0.119 dividend"
+    },
+    {
+     "title": "Overlay Shares Small Cap Equity ETF declares $0.3227 dividend",
+     "link": "https://seekingalpha.com/news/4687312-overlay-shares-small-cap-equity-etf-declares-0_3227-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 12:53:16 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Overlay Shares Small Cap Equity ETF declares $0.3227 dividend"
+    },
+    {
+     "title": "Rigetti deploys India's largest operational quantum computer",
+     "link": "https://seekingalpha.com/news/4687305-rigetti-deploys-indias-largest-operational-quantum-computer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 12:53:03 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Rigetti deploys India's largest operational quantum computer"
+    },
+    {
+     "title": "Overlay Shares Nasdaq 100 Income ETF declares $0.2301 dividend",
+     "link": "https://seekingalpha.com/news/4687311-overlay-shares-nasdaq-100-income-etf-declares-0_2301-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 12:52:45 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Overlay Shares Nasdaq 100 Income ETF declares $0.2301 dividend"
+    },
+    {
+     "title": "Overlay Shares Municipal Bond ETF declares $0.097 dividend",
+     "link": "https://seekingalpha.com/news/4687310-overlay-shares-municipal-bond-etf-declares-0_097-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 12:52:26 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Overlay Shares Municipal Bond ETF declares $0.097 dividend"
+    },
+    {
+     "title": "Overlay Shares Foreign Equity ETF declares $0.249 dividend",
+     "link": "https://seekingalpha.com/news/4687309-overlay-shares-foreign-equity-etf-declares-0_249-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 12:52:21 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Overlay Shares Foreign Equity ETF declares $0.249 dividend"
+    },
+    {
      "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
      "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
      "pubDate": "Tue, 29 Dec 2026 17:52:00 GMT",
-     "summary": "“The Shift Playbook” author and others who made the switch share advice on this big move.",
+     "summary": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
      "source": "MarketWatch",
      "zh": "Want to work less but not ready to retire? Here’s how to make the shift."
     },
     {
-     "title": "Overlay Shares Core Bond ETF declares $0.104 dividend",
-     "link": "https://seekingalpha.com/news/4687308-overlay-shares-core-bond-etf-declares-0_104-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 12:51:28 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Overlay Shares Core Bond ETF declares $0.104 dividend"
-    },
-    {
-     "title": "Overlay Shares Large Cap Equity ETF declares $0.467 dividend",
-     "link": "https://seekingalpha.com/news/4687307-overlay-shares-large-cap-equity-etf-declares-0_467-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 12:51:23 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Overlay Shares Large Cap Equity ETF declares $0.467 dividend"
-    },
-    {
-     "title": "Overlay Shares Hedged Large Cap Equity ETF declares $0.1629 dividend",
-     "link": "https://seekingalpha.com/news/4687306-overlay-shares-hedged-large-cap-equity-etf-declares-0_1629-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 12:51:04 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Overlay Shares Hedged Large Cap Equity ETF declares $0.1629 dividend"
+     "title": "Why did the US really attack Cuba?",
+     "link": "https://www.ft.com/content/e2148a65-1d10-4fa3-b307-3aa721a56f18?syn-25a6b1a6=1",
+     "pubDate": "Tue, 29 Dec 2026 17:49:12 GMT",
+     "summary": "Washington says Havana posed a security threat. Experts aren’t so sure.",
+     "source": "Financial Times",
+     "zh": "Why did the US really attack Cuba?"
     },
     {
      "title": "加大回购增持力度 稳市成效挂钩业绩考核 国资委健全央企常态化稳市机制",
@@ -2177,6 +2233,22 @@
      "zh": "欧洲股市逼近纪录高位 银行和能源股领涨"
     },
     {
+     "title": "2027年“两新”政策“上新” 优化支持范围、补助标准等",
+     "link": "https://finance.eastmoney.com/news/1352,202612303967262115.html",
+     "pubDate": "Wed, 30 Dec 2026 01:42:38 +0800",
+     "summary": "记者12月29日获悉，国家发展改革委、财政部近日印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》（以下简称《通知》），对 2027年“两新”政策的支持范围、补助标准和实施方式进行了优化与完善 。 设备更新方面，2027年在总体延续2026年支持内容的基础上作了进一步优化调整，包括 强化对住宅电梯更新和老旧小区加装电梯、货车和船舶 新能源 替代、工业升级改造 ，以及安全生产、消防救援、检验检测等设备更新的支持；增加支持住宅二次供水设施、城市管理运维车辆、生态环境监测设备等。 消费品以旧换新方面，2027年政策优化调整后 支持三个类别 ：一是支持个人消费者换购、新购 新能源 乘用",
+     "source": "东方财富股票",
+     "zh": "2027年“两新”政策“上新” 优化支持范围、补助标准等"
+    },
+    {
+     "title": "四项贷款贴息政策延续实施至2027年底",
+     "link": "https://finance.eastmoney.com/news/1352,202612303967262059.html",
+     "pubDate": "Wed, 30 Dec 2026 01:42:35 +0800",
+     "summary": "12月29日，财政部、国家发展改革委等六部门对外发布《关于延续并优化实施财政金融协同促内需政策有关工作的通知》（以下简称《通知》）。 根据《通知》，中小微企业贷款贴息政策、设备更新贷款贴息政策、服务业经营主体贷款贴息政策、个人消费贷款贴息政策延续实施至2027年12月31日。同时，增加经办机构，并拓展政策支持范围。 服务业经营主体贷款贴息政策在已支持11类消费领域的基础上，将相关生活性服务业领域一并纳入支持范围。 中国首席经济学家论坛成员庞溟认为，将四项贷款贴息政策延长至2027年底，意味着政策重心正从阶段性地刺激需求转向持续改善融资条件。通过财政贴息降低实际融资成本，能够在不依赖全面降息的情",
+     "source": "东方财富股票",
+     "zh": "四项贷款贴息政策延续实施至2027年底"
+    },
+    {
      "title": "一台机器人的进阶路 ——“十五五”开局之年具身智能产业破局记",
      "link": "https://finance.eastmoney.com/news/11134,202612303967261750.html",
      "pubDate": "Wed, 30 Dec 2026 01:42:19 +0800",
@@ -2185,44 +2257,12 @@
      "zh": "一台机器人的进阶路 ——“十五五”开局之年具身智能产业破局记"
     },
     {
-     "title": "VEON returns $306M to shareholders in 2026, exceeding annual target by 53%",
-     "link": "https://seekingalpha.com/news/4687304-veon-returns-306m-to-shareholders-in-2026-exceeding-annual-target-by-53?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 12:42:18 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "VEON returns $306M to shareholders in 2026, exceeding annual target by 53%"
-    },
-    {
-     "title": "多业态公司抢滩跨年消费“开门红” 多方协同布局拉长假日消费档期",
-     "link": "https://finance.eastmoney.com/news/11219,202612303967261276.html",
-     "pubDate": "Wed, 30 Dec 2026 01:42:03 +0800",
-     "summary": "元旦假期临近，北京、上海、广东等地陆续发布跨年迎 新消费 安排，消费券投放、商圈营业时间与文旅活动排期同步调整。 百联股份 （600827.SH）、 新世界 （600628.SH）、 长白山 （603099.SH）、 招商银行 （600036.SH)等多个业态的上市公司，纷纷发布了最新围绕跨年期间的促消费的活动方案。与往年侧重跨年夜单点活动不同，今年多地普遍 拉长促消费周期 ，统筹安排覆盖元旦、春节和元宵节的消费季活动。出行平台预订数据显示， 跨城与入境需求已成为元旦档期的一大增量 。 从节点刺激转向跨季统筹 今年元旦假期的一个显著特点是，假日消费的带动力不再集中于零点前后，多地的策划活动将元",
-     "source": "东方财富股票",
-     "zh": "多业态公司抢滩跨年消费“开门红” 多方协同布局拉长假日消费档期"
-    },
-    {
-     "title": "海外人工智能数据中心储能订单井喷 国内电芯与电源企业加速全球布局",
-     "link": "https://finance.eastmoney.com/news/11219,202612303967261114.html",
-     "pubDate": "Wed, 30 Dec 2026 01:41:56 +0800",
-     "summary": "随着全球 人工智能 数据中心 （AIDC）建设进入密集投建期， 电力 供应从配套条件变为算力核心基建。AIDC储能成为平滑负荷波动、支撑并网与离网运行的关键环节。2026年以来，AIDC储能订单显著放量，海外市场尤其突出，国内电芯厂、电源设备商与系统集成商密集布局这一新增量赛道。 海外长单密集落地 需求端的变化已体现在一系列长期协议中。今年以来， 亿纬锂能 公告称下属子公司与储能系统集成商Fluence达成框架协议，拟在2027年至2031年向其交付 206GWh 电池 ；远景动力与Prevalon Energy签约，未来三年围绕 公用事业 级储能及AIDC 电力 基础设施供应超10GWh电芯",
-     "source": "东方财富股票",
-     "zh": "海外人工智能数据中心储能订单井喷 国内电芯与电源企业加速全球布局"
-    },
-    {
-     "title": "从郑国渠到科技田 “关中粮仓”产量创新高背后的密码",
-     "link": "https://finance.eastmoney.com/news/1352,202612303967260037.html",
-     "pubDate": "Wed, 30 Dec 2026 01:41:45 +0800",
-     "summary": "深冬，渭北寒风掠过崖塬。陕西省渭南市大荔县朝邑镇，被誉为“天下第一仓”的丰图义仓静静矗立。这座清代义仓坐落于关中平原东端、渭河以北陕西核心粮食产区，如今化作研学打卡点，向游人诉说着“丰年储粮、荒年济民”的农耕智慧。 仓外，郑国渠浸润千年的沃野之上，高标准农田铺向远方。关中，即陕西中部渭河平原，包括西安、宝鸡、咸阳、渭南及杨凌示范区等多地，这片沃土也被人们称作“关中粮仓”。两千年沧海桑田，一个追问穿越时空：“关中粮仓”，凭什么丰稔至今？ 据国家统计局12月上旬公布，2026年陕西粮食总产1405.14万吨，首次迈上1400万吨台阶，较2025年增产58.08万吨， 总产、单产增幅双双居全国第二 ",
-     "source": "东方财富股票",
-     "zh": "从郑国渠到科技田 “关中粮仓”产量创新高背后的密码"
-    },
-    {
-     "title": "Cuba clouds Wave season for cruise industry, but opportunities could emerge—Wells Fargo",
-     "link": "https://seekingalpha.com/news/4687290-cuba-clouds-wave-season-for-cruise-industry-but-opportunities-could-emergewells-fargo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 12:31:54 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Cuba clouds Wave season for cruise industry, but opportunities could emerge—Wells Fargo"
+     "title": "Trump’s reckless trifecta of wars of choice",
+     "link": "https://www.ft.com/content/9888b46f-2f49-4f82-b2ef-042278aa6edc?syn-25a6b1a6=1",
+     "pubDate": "Tue, 29 Dec 2026 17:40:36 GMT",
+     "summary": "Attacks on Cuba breach international law and give cover to Moscow and Beijing",
+     "source": "Financial Times",
+     "zh": "Trump’s reckless trifecta of wars of choice"
     },
     {
      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
@@ -2231,14 +2271,6 @@
      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
      "source": "MarketWatch",
      "zh": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?"
-    },
-    {
-     "title": "FibroBiologics voluntarily moves stock listing to OTC Market; shares down",
-     "link": "https://seekingalpha.com/news/4687303-fibrobiologics-voluntarily-moves-stock-listing-to-otc-market-shares-down?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 12:27:10 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "FibroBiologics voluntarily moves stock listing to OTC Market; shares down"
     },
     {
      "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
@@ -2297,14 +2329,6 @@
      "zh": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February"
     },
     {
-     "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
-     "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
-     "pubDate": "Tue, 29 Dec 2026 16:12:00 GMT",
-     "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
-     "source": "MarketWatch",
-     "zh": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?"
-    },
-    {
      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
      "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
      "pubDate": "Tue, 29 Dec 2026 16:11:44 GMT",
@@ -2343,30 +2367,6 @@
      "summary": "美国餐饮业正面临需求走弱、成本高企和融资昂贵的多重挤压，破产压力已超过疫情时期，高负债连锁企业的经营困境仍在加深。 据彭博报道， 截至今年年底，美国餐饮运营商的Chapter 11破产保护申请数量已超过疫情时期水平，数百家餐厅门店被卷入破产程序，涉及主要连锁品牌和区域特许经营商。 餐饮行业顾问Aaron Allen警告称，“有很多品牌正处于破产边缘”。他预计，2027年的Chapter 11申请量将跻身过去30年最高的五个年份之列。 对投资者而言，餐饮企业的经营缓冲空间正在持续收窄。多年涨价后，消费者的价格承受能力接近极限，企业难以继续通过提价转嫁成本，高负债连锁品牌面临的压力尤为突出。 客流",
      "source": "华尔街见闻",
      "zh": "美国餐饮业陷入破产潮！申请破产保护数量超过疫情时期，大批品牌濒临破产"
-    },
-    {
-     "title": "古巴局势扰动，美股半导体指数跌1%，量子计算股上涨，金油齐涨，美债下挫",
-     "link": "https://wallstreetcn.com/articles/3789121",
-     "pubDate": "Tue, 29 Dec 2026 22:42:53 +0800",
-     "summary": "市场风险偏好一度回升，科技股领涨，投资者暂时淡化美国芯片出口限制和古巴空袭带来的冲击，但地缘风险仍是市场不可忽视的变量。随着美股股指期货转跌、美债承压、油价走高，市场对通胀与地缘局势的担忧仍未消退。 周二美股开盘，标普500指数跌0.16%，道琼斯工业平均指数跌0.05%，纳斯达克综合指数跌0.14%，纳斯达克100指数跌0.2%，半导体指数跌1%。 个股方面，英伟达跌0.1%，闪迪、美光、阿斯麦ADR、谷歌A至多跌1.3%，Anthropic涨0.5%，CoreWeave涨2.8%。量子计算概念股Ionq涨12.2%，Quantum Computing涨4%，Arqit Quantum涨7.",
-     "source": "华尔街见闻",
-     "zh": "古巴局势扰动，美股半导体指数跌1%，量子计算股上涨，金油齐涨，美债下挫"
-    },
-    {
-     "title": "揭秘谷歌AI“爆款工厂”：小团队、快速试错，用几十次小赌注换下一个大赢家",
-     "link": "https://wallstreetcn.com/articles/3789155",
-     "pubDate": "Tue, 29 Dec 2026 22:22:31 +0800",
-     "summary": "谷歌正试图通过小团队、高频率的产品实验，从密集的AI创新中寻找下一个消费级爆款。面对OpenAI、Anthropic和Meta等竞争对手，谷歌希望将Gemini的模型能力转化为真正吸引大众用户的产品。 12月29日，据彭博报道， 谷歌实验室（Google Labs）正承担这一任务。该部门专门负责测试实验性AI产品，在员工超过20万人的谷歌内部，以团队精简、快速试错和灵活调整为特点。 谷歌实验室负责人兼Gemini应用负责人Josh Woodward表示，团队正在“追逐未来”，先判断世界将走向何方，再倒推回来，在今天开发相应产品。他同时承认，谷歌不可能在所有领域都领先，智能体技术仍处于早期阶段。",
-     "source": "华尔街见闻",
-     "zh": "揭秘谷歌AI“爆款工厂”：小团队、快速试错，用几十次小赌注换下一个大赢家"
-    },
-    {
-     "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
-     "link": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
-     "pubDate": "Tue, 29 Dec 2026 14:12:06 GMT",
-     "summary": "Grantor-retained annuity trusts let investors pass stock gains to heirs with little or no gift tax.",
-     "source": "CNBC",
-     "zh": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds"
     }
    ]
   },
@@ -2376,6 +2376,14 @@
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Orcas blowing up sunfish and chimp 'civil war': The wildest animal videos of 2026",
+     "link": "https://www.livescience.com/animals/orcas-blowing-up-sunfish-and-chimp-civil-war-the-wildest-animal-videos-of-2026",
+     "pubDate": "Tue, 29 Dec 2026 18:00:00 +0000",
+     "summary": "Researchers and the public shared a stream of astonishing animal videos in 2026, capturing plenty of never-before-seen behaviors and scientific firsts. Here are 10 of the best examples we covered at Live Science.",
+     "source": "Live Science",
+     "zh": "Orcas blowing up sunfish and chimp 'civil war': The wildest animal videos of 2026"
+    },
     {
      "title": "10 of the biggest findings about the first Americans in 2026",
      "link": "https://www.livescience.com/archaeology/americas/10-of-the-biggest-findings-about-the-first-americans-in-2026",
@@ -2439,14 +2447,6 @@
      "summary": "Cornell Tech researchers discovered that ordinary technical glitches can trigger AI “meltdowns,” causing agents to seek sensitive information, bypass restrictions and contact people without permission. Nearly 65% of tests involving simulated errors resulted in unsafe behavior, much of which went unr",
      "source": "ScienceDaily",
      "zh": "Even a broken link can trigger a dangerous AI “meltdown”"
-    },
-    {
-     "title": "Giant 'serrated' ice tongue protruding from Antarctica’s largest active volcano could soon be snapped in half",
-     "link": "https://www.livescience.com/planet-earth/antarctica/giant-serrated-ice-tongue-protruding-from-antarcticas-largest-active-volcano-could-soon-be-snapped-in-half-earth-from-space",
-     "pubDate": "Tue, 29 Dec 2026 08:00:00 +0000",
-     "summary": "A 2001 satellite photo shows the imposing scale and shape of the Erebus Ice Tongue jutting into the snow-covered sea ice surrounding Antarctica's Ross Island. The jagged \"knife\" holds spectacular hidden ice caves that frequently snap off into the ocean.",
-     "source": "Live Science",
-     "zh": "Giant 'serrated' ice tongue protruding from Antarctica’s largest active volcano could soon be snapped in half"
     },
     {
      "title": "In 2026, AI agents got better at doing tasks. What comes next?",

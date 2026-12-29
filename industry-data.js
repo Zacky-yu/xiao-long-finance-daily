@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/29 19:09:52",
+ "generated_at": "2026/12/29 19:17:45",
  "recent_days": 7,
  "industries": [
   {
@@ -650,6 +650,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "China steps up NEV purchase subsidies for 2027, adding direct buys and dropping gasoline cars",
+     "link": "https://cnevpost.com/2026/12/29/china-steps-up-nev-purchase-subsidies-for-2027/?ref=rss",
+     "pubDate": "Tue, 29 Dec 2026 11:15:50 +0000",
+     "summary": "China will offer a 6% subsidy for direct purchases of new NEVs in 2027, while adding new energy pickup trucks to the program. Read the full article on CnEVPost .",
+     "source": "CnEVPost",
+     "zh": "中国2027年加大新能源汽车购置补贴力度，增加直购，取消汽油车"
+    },
+    {
      "title": "Volkswagen ID. Up: VW’s $22,000 EV With Rivian Software Has A Name",
      "link": "https://insideevs.com/news/819748/volkswagen-id-up-every1-ev-name-official/",
      "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
@@ -784,14 +792,6 @@ window.INDUSTRY_DATA = {
      "summary": "Lang Xianpeng will oversee Neolix's technology strategy and R&D system, taking on the goal of mass-producing 1 million L4 autonomous vehicles. Read the full article on CnEVPost .",
      "source": "CnEVPost",
      "zh": "前理想汽车智能驾驶负责人加入自动驾驶货车制造商新石器成为技术合作伙伴"
-    },
-    {
-     "title": "Nio's battery asset operator Mirattery issues 2 ABS tranches totaling $204 million",
-     "link": "https://cnevpost.com/2026/12/28/mirattery-issues-2-abs-tranches/?ref=rss",
-     "pubDate": "Mon, 28 Dec 2026 06:48:28 +0000",
-     "summary": "This marks Mirattery's latest financing move following the first expansion of its power battery institutional REIT last week. Read the full article on CnEVPost .",
-     "source": "CnEVPost",
-     "zh": "蔚来电池资产运营商Mittery发行两笔ABS，总额达2.04亿美元"
     },
     {
      "title": "Tesla delivers its first Cybercab to a private customer",
@@ -1242,12 +1242,52 @@ window.INDUSTRY_DATA = {
      "zh": "今天观看两名宇航员在国际空间站太空行走中完成冷却剂泵修复的现场直播"
     },
     {
+     "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+     "pubDate": "Tue, 29 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wr",
+     "source": "NASA",
+     "zh": "APOD：2026 年 12 月 29 日——天王星的光环和卫星"
+    },
+    {
+     "title": "Counting Down to 2027: Three",
+     "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+     "pubDate": "Tue, 29 Dec 2026 05:00:00 +0000",
+     "summary": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+     "source": "NASA",
+     "zh": "2027 年倒计时：三"
+    },
+    {
+     "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+     "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+     "pubDate": "Mon, 28 Dec 2026 20:58:44 +0000",
+     "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed",
+     "source": "NASA",
+     "zh": "美国宇航局与阿耳忒弥斯协议合作伙伴为月球探索注入动力"
+    },
+    {
      "title": "Avio’s Vega C launches all-Italian radar constellation",
      "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
      "pubDate": "Mon, 28 Dec 2026 16:38:40 +0000",
      "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "Avio 的 Vega C 推出全意大利雷达星座"
+    },
+    {
+     "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+     "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+     "pubDate": "Mon, 28 Dec 2026 15:25:51 +0000",
+     "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+     "source": "NASA",
+     "zh": "从获取到应用：CSDA 计划如何评估商业卫星数据"
+    },
+    {
+     "title": "Webb Telescope Brings Hidden Stars to Light",
+     "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+     "pubDate": "Mon, 28 Dec 2026 15:13:01 +0000",
+     "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or",
+     "source": "NASA",
+     "zh": "韦伯望远镜让隐藏的星星重见天日"
     },
     {
      "title": "'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026",
@@ -1288,6 +1328,14 @@ window.INDUSTRY_DATA = {
      "summary": "Research and news surrounding the James Webb Space Telescope's Little Red Dots came in thick and fast over the last 12 months.",
      "source": "Space.com",
      "zh": "2026 年：詹姆斯·韦伯太空望远镜小红点之年"
+    },
+    {
+     "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+     "pubDate": "Mon, 28 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
+     "source": "NASA",
+     "zh": "APOD：2026 年 12 月 28 日 – 马尼托巴上空的月冕、光环和弧"
     },
     {
      "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
@@ -1416,14 +1464,6 @@ window.INDUSTRY_DATA = {
      "summary": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment […] The post Sparkwing is ready for GEO: First geostationary flight wing co",
      "source": "SpaceNews",
      "zh": "Sparkwing 已为 GEO 做好准备：为 SWISSto12 的 HummingSat 完成第一个对地静止飞行翼"
-    },
-    {
-     "title": "Exclusive: Xona Loses Test Sat, Says Service Still on Track",
-     "link": "https://payloadspace.com/exclusive-xona-loses-test-satellite-retires-pulsar-0/",
-     "pubDate": "Tue, 22 Dec 2026 13:55:00 +0000",
-     "summary": "Xona recently weathered anomalies on both its first satellite, Pulsar-0, and one of the experimental satellites it launched in October. The post Exclusive: Xona Loses Test Sat, Says Service Still on Track appeared first on Payload .",
-     "source": "Payload",
-     "zh": "独家：Xona 在周六测试中失利，称服务仍按计划进行"
     }
    ]
   },
@@ -1634,6 +1674,46 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "西贝第11个子品牌遇挫！贾国龙押注鲜羊店，为何仅撑了4个月？",
+     "link": "https://www.tmtpost.com/8256435.html",
+     "pubDate": "Tue, 29 Dec 2026 19:15:45 +0800",
+     "summary": "全国首店已暂停营业。",
+     "source": "钛媒体",
+     "zh": "西贝第11个子品牌遇挫！贾国龙押注鲜羊店，为何仅撑了4个月？"
+    },
+    {
+     "title": "超市卖货不够，还要开火做饭？一批商超把1/3面积给了餐饮",
+     "link": "https://www.tmtpost.com/8256312.html",
+     "pubDate": "Tue, 29 Dec 2026 19:15:43 +0800",
+     "summary": "一批商超集体加码餐饮。",
+     "source": "钛媒体",
+     "zh": "超市卖货不够，还要开火做饭？一批商超把1/3面积给了餐饮"
+    },
+    {
+     "title": "AI蓝领火了，36家公司干出5家独角兽，老师傅的饭碗也不稳了",
+     "link": "https://www.huxiu.com/article/4918138.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 19:10:13 +0800",
+     "summary": "本文来自微信公众号： 硅基观察Pro ，作者：硅基君，原文标题：《AI蓝领火了！36家公司干出5家独角兽，老师傅的饭碗也不稳了》 过去几年，关于AI冲击就业的讨论，基本围绕着白领展开。 程序员、文案、设计师轮番被拉出来焦虑，而焊工、电工、管道工这些技术型蓝领，则常被视为“安全区。毕竟，大模型再能写代码，也得有人去拧螺丝。 但这种分工的默契正在被打破。 据硅基君不完全统计，目前全球至少有36家AI创业公司瞄准了蓝领工作，涉及工业制造、建筑施工、设备维修等多个领域。 全球蓝领AI创业公司图谱 其中，估值超过10亿美元的独角兽就有5家。比如，做AI焊接机器人的Path Robotics，估值已达24",
+     "source": "虎嗅",
+     "zh": "AI蓝领火了，36家公司干出5家独角兽，老师傅的饭碗也不稳了"
+    },
+    {
+     "title": "牛肉越来越贵，谁还在猛开店？",
+     "link": "https://www.huxiu.com/article/4918137.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 19:07:59 +0800",
+     "summary": "本文来自微信公众号： 餐企老板内参 ，作者：楚雨寻 牛New涨价，排队却更厉害了 “之前周末9:50到还能排上第一波，现在7:00到才能排上”。 这是牛New北京门店近期排队情况。有消费者表示，9:50到店还能排上第一波，而现在要更早到店。从公开反馈看，牛New排队热度并未明显回落，反而继续维持在高位。 12月25日，其湖南首店在长沙万象城正式开业，有报道也显示“取号秒没，第一天就遇限号，黄牛代排号最高开价200元”；而北京门店这边王府井apm店因为排队火爆、黄牛抬价，不得不改规则线上取号，网友表示“卡点进，一秒没”。 上月，品牌的北京门店调整了多个套餐价格。除了159元/位的最低档和399元",
+     "source": "虎嗅",
+     "zh": "牛肉越来越贵，谁还在猛开店？"
+    },
+    {
+     "title": "关于比亚迪进F1，这些事你可能不知道",
+     "link": "https://www.huxiu.com/article/4918134.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 19:07:04 +0800",
+     "summary": "本文来自微信公众号： AutoReport 汽车产经 ，编辑：甘猛，作者：聚焦车企洞见人物 12月28日，西班牙媒体报道，国际汽联（FIA）主席本·苏拉耶姆向媒体透露，目前国际汽联正在和吉利、比亚迪两家中国车企洽谈，探讨他们加入F1赛事的可能性。 比亚迪和吉利有意进军F1的传闻，已经存在数月了。从公开报道来看，比亚迪的动作似乎要更快一点。 就在几天前，巴西媒体《圣保罗州报》报道称，比亚迪目前正在评估两条路径：一是收购一支现有车队，红牛集团旗下的Racing Bulls（俗称“小红牛”）已经进入其考察范围； 二是与威廉姆斯车队展开合作，由威廉姆斯负责底盘，比亚迪提供动力单元，模式类似当年宝马与威",
+     "source": "虎嗅",
+     "zh": "关于比亚迪进F1，这些事你可能不知道"
+    },
+    {
      "title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
      "link": "https://www.wired.com/story/arcteryx-sperro-sv-system-0/",
      "pubDate": "Tue, 29 Dec 2026 11:01:00 +0000",
@@ -1650,20 +1730,20 @@ window.INDUSTRY_DATA = {
      "zh": "盗走超4亿美元的朝鲜黑客，也是美国AI的付费用户"
     },
     {
-     "title": "Get Ready for AI in Your Brain",
-     "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
-     "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-     "source": "WIRED",
-     "zh": "为大脑中的人工智能做好准备"
-    },
-    {
      "title": "Getting Government Contracts Is the New Government Efficiency",
      "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
      "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
      "summary": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
      "source": "WIRED",
      "zh": "获得政府合同是新的政府效率"
+    },
+    {
+     "title": "Get Ready for AI in Your Brain",
+     "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
+     "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+     "source": "WIRED",
+     "zh": "为大脑中的人工智能做好准备"
     },
     {
      "title": "Mistral 坦言无法确认遭黑客复制走的具体数据内容，敦促用户速换密码及 API 密钥",
@@ -1754,28 +1834,12 @@ window.INDUSTRY_DATA = {
      "zh": "美国扩大特斯拉电子门把手调查范围至 370 万辆，覆盖 Model S/X/3/Y 及 Cybertruck 全系车型"
     },
     {
-     "title": "抽身华为的赛豆，又站到了豆包门面里",
-     "link": "https://www.huxiu.com/article/4918127.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 18:41:39 +0800",
-     "summary": "本文来自微信公众号： 数智奔流 ，作者：白芨 成立蓝电、改名换姓，一番折腾之后，赛力斯脱身华为体系，打出赛豆这张独立自主的牌。 但眼下，这个刚刚开始建立用户心智的独立品牌，似乎又被供应链合作伙伴的光芒遮住了。 赛豆正陷入一种微妙的矛盾：一方面，它希望借助豆包的品牌和技术影响力，摆脱外界对“华为汽车”的固有认知；另一方面，它又希望消费者记住的仍然是赛豆自己，而不是把它简单理解成“豆包汽车”。 四年前，一位问界M5车主曾自费购买替换车标，将车尾的赛力斯标识拆下，换上“HUAWEI”标识，并把换标视频发到了社交平台。 这个细节曾直观呈现出华为在合作汽车品牌中的强大品牌存在感：车是合作伙伴造的，但消费",
-     "source": "虎嗅",
-     "zh": "抽身华为的赛豆，又站到了豆包门面里"
-    },
-    {
-     "title": "146亿元首付、221亿元上限，强生超高比例首付拿走中国创新药资产",
-     "link": "https://www.huxiu.com/article/4918126.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 18:36:07 +0800",
-     "summary": "本文来自微信公众号： 动脉网 ，作者：陈鹏 12月28日，强生公告完成对Ollin Biosciences的收购，首付22亿美元（约146亿元人民币），加上最高约11.25亿美元的监管与商业化里程碑，交易上限约33.25亿美元（约221亿人民币）。距离这家公司2025年9月亮相，仅过了一年出头的时间。 强生买下的这家公司刚刚在2025年9月亮相，距今不过一年出头时间。其核心资产OLN324更是来自中国，这个已进入Ⅲ期临床试验的VEGF/Ang2双特异性抗体主要用于湿性老年黄斑变性和糖尿病黄斑水肿。 强生的眼科业务向来强在镜片和手术器械上，药物一直是其短板所在。这个还没有完成Ⅲ期临床试验的分子凭",
-     "source": "虎嗅",
-     "zh": "146亿元首付、221亿元上限，强生超高比例首付拿走中国创新药资产"
-    },
-    {
-     "title": "AI进入组织之后，组织架构图最先过时",
-     "link": "https://www.huxiu.com/article/4918125.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 18:34:11 +0800",
-     "summary": "本文来自微信公众号： 经济观察报 ，作者：魏浩征 当AI已经能够承担越来越多的任务、角色、协同甚至部分管理职能，我们为什么还要沿用以岗位、部门、职级和层级为基础的组织架构？ 10月28日，OpenAI在其新推出的Intelligence Age专题栏目发表了文章《The Future of the Firm》。文章作者从AI智能体（Agent）进入企业的方式出发，提出了值得所有管理者思考的问题：当AI开始成为企业的劳动力，未来的公司将变成什么样？ 文章描绘了三种可能的组织形态：AI成为员工的下属、与员工并肩工作，或者进入管理者与员工之间，承担组织协调和管理职能。文章进一步讨论了AI对企业官僚制",
-     "source": "虎嗅",
-     "zh": "AI进入组织之后，组织架构图最先过时"
+     "title": "UK jobs being 'devoured' by AI",
+     "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+     "pubDate": "Tue, 29 Dec 2026 10:41:16 +0000",
+     "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed Comments URL: https://news.ycombinator.com/item?id=51101734 Points: 12 # Comments: 6",
+     "source": "Hacker News",
+     "zh": "英国工作岗位正被人工智能“吞噬”"
     },
     {
      "title": "AT&T Review: Reliable Service, No Frills",
@@ -1789,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "Weight-loss drugs could slow ageing process, say scientists",
      "link": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
      "pubDate": "Tue, 29 Dec 2026 10:28:33 +0000",
-     "summary": "Article URL: https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists Comments URL: https://news.ycombinator.com/item?id=51101638 Points: 9 # Comments: 0",
+     "summary": "Article URL: https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists Comments URL: https://news.ycombinator.com/item?id=51101638 Points: 11 # Comments: 1",
      "source": "Hacker News",
      "zh": "科学家称减肥药可以延缓衰老过程"
     },
@@ -1816,22 +1880,6 @@ window.INDUSTRY_DATA = {
      "summary": "职业社交平台 LinkedIn 一直试图用户在其平台上交友约会，但它正意外成为一个日益受欢迎的约会网站。调查显示，四分之一职场人士认为 LinkedIn 是一个可接受的交友工具。部分原因在于平台上的个人资料不仅包含清晰的头像，还详细记录了个人的成长与职业历程。“如果你对伴侣有些具体的要求，上面全都列得清清楚楚，”一位加拿大女性在接受采访时表示。她提到 LinkedIn 在她步入婚姻过程中发挥了一定作用。",
      "source": "Solidot",
      "zh": "LinkedIn 变成约会平台"
-    },
-    {
-     "title": "连亏三年大富科技拟控股塞一澳，小而美标的难解上市公司巨亏困境 ｜并购一线",
-     "link": "https://www.tmtpost.com/8256478.html",
-     "pubDate": "Tue, 29 Dec 2026 18:05:38 +0800",
-     "summary": "高溢价收购难解巨亏",
-     "source": "钛媒体",
-     "zh": "连亏三年大富科技拟控股塞一澳，小而美标的难解上市公司巨亏困境 ｜并购一线"
-    },
-    {
-     "title": "字节跳动再发声：员工不得收费提供面试辅导",
-     "link": "https://www.tmtpost.com/8256726.html",
-     "pubDate": "Tue, 29 Dec 2026 18:01:30 +0800",
-     "summary": "字节跳动再发声：员工不得收费提供面试辅导",
-     "source": "钛媒体",
-     "zh": "字节跳动再发声：员工不得收费提供面试辅导"
     },
     {
      "title": "The Worst Hacks of 2026",
@@ -1864,14 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "TikTok Shop英国站直播佣金从10%调到12%后，我们15人团队把德语区素材直接搬到英国直播间，投了约£3万/月，结果GPM掉到£6.2，比纯英式口播低40%。已经试过换本地主播、重拍开场钩子，但英式幽默和价格锚点的接受度还是对不上，卡在素材本地化到底该改脚本还是改投流节奏。判断标准该看哪一项？",
      "source": "白鲸出海",
      "zh": "英国TikTok Shop直播佣金涨到12%，本地化素材转化却腰斩怎么办？"
-    },
-    {
-     "title": "GPSR 标签合规，3 人团队怎么排期才不耽误上架？",
-     "link": "https://www.baijing.cn/question/639756",
-     "pubDate": "Tue, 29 Dec 2026 09:02:57 +0000",
-     "summary": "我们做智能小家电，欧洲站德国、法国、西班牙同步在卖，团队就 3 个人，其中 1 个兼管合规。GPSR 生效后，我发现每个 SKU 都要补欧盟负责人信息和安全警示，现有 120 个 SKU 里约 40 个还没改完标签。试过让工厂统一印贴纸，但补货周期 45 天，赶不上 3 月的新品上架；自己打标又怕格式不合规被下架。现在卡在“先改哪批、按什么节奏改”这一步，想直接问：小团队做 GPSR 标签整改，你们是按销量优先级排还是按补货批次排？",
-     "source": "白鲸出海",
-     "zh": "GPSR 标签合规，3 人团队怎么排期才不耽误上架？"
     }
    ]
   },
@@ -2130,6 +2170,46 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "We fear our 401(k)s will run out. So why do we treat our paychecks as infinite?",
+     "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+     "pubDate": "Tue, 29 Dec 2026 11:15:00 GMT",
+     "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+     "source": "MarketWatch",
+     "zh": "我们担心我们的 401(k) 计划会用完。那么为什么我们将薪水视为无限呢？"
+    },
+    {
+     "title": "My brother left 70% of his estate to charities. Can I challenge these beneficiary designations?",
+     "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+     "pubDate": "Tue, 29 Dec 2026 11:15:00 GMT",
+     "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+     "source": "MarketWatch",
+     "zh": "我哥哥把他 70% 的遗产留给了慈善机构。我可以对这些受益人指定提出质疑吗？"
+    },
+    {
+     "title": "国家发改委就《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》答记者问",
+     "link": "https://finance.eastmoney.com/news/1345,202612293966930477.html",
+     "pubDate": "Tue, 29 Dec 2026 19:10:13 +0800",
+     "summary": "近日，经国务院同意，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897号，以下简称《通知》）。国家发展改革委有关负责同志就《通知》有关情况回答了记者的提问。 问：请介绍一下“两新”政策实施成效和《通知》出台的背景？ 答：推动大规模设备更新和消费品以旧换新，是党中央和国务院着眼于我国高质量发展大局作出的重大决策部署。2024年实施“两新”政策以来，在支撑产业升级、释放消费潜能、促进绿色转型、改善民生福祉等方面取得了显著成效。在“两新”政策带动下，2024年、2025年和2026年前11个月，设备工器具购置投资分别同比增长15.7",
+     "source": "东方财富资讯",
+     "zh": "国家发改委就《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》答记者问"
+    },
+    {
+     "title": "2027年，AI巨头最怕听到的三个字：“够用了”",
+     "link": "https://wallstreetcn.com/articles/3789138",
+     "pubDate": "Tue, 29 Dec 2026 19:07:22 +0800",
+     "summary": "AI行业的竞争焦点正在从模型能力转向商业效率。当模型之间的性能差距逐渐缩小，企业开始更加关注成本、实际效果和应用体验，顶尖模型的技术领先还能否支撑高昂定价，正成为新的问题。 据彭博近日发布的观点文章分析， 随着“够用就好”的模型加速普及，2027年，AI巨头将面临更严峻的商业化考验：一边是不断攀升的前沿模型研发成本，另一边是越来越难以维持的技术领先优势，如何收回巨额投入将成为关键。 微软已经释放出这一信号。微软AI业务负责人Mustafa Suleyman本月早些时候表示，公司有意落后于绝对前沿大约两到三个月。微软CEO Satya Nadella此前也表示，如果落后能够换来便宜得多的AI，这",
+     "source": "华尔街见闻",
+     "zh": "2027年，AI巨头最怕听到的三个字：“够用了”"
+    },
+    {
+     "title": "大机构已出资多少？宽基ETF净流入1.3万亿已回补七成 成本约在3708点",
+     "link": "https://stock.eastmoney.com/news/11215,202612293966926798.html",
+     "pubDate": "Tue, 29 Dec 2026 19:03:12 +0800",
+     "summary": "财联社12月29日讯 截至12月28日，宽基ETF仍获资金净流入，已 连续18日净流入 。自7月以来，宽基ETF 累计净流入1.30万亿元 ，相当于上半年1.85万亿元净流出规模的七成。 财联社记者按月度净申购额与当月指数均价加权测算，本轮大机构资金的加权进场成本约对应上证综指 3708点 、沪深300指数4110点，分别较上半年净流出的加权点位分别低约10%、14%；以12月28日收盘价计算，本轮大机构资金的加权成本点位，分别较上证综指、沪深300指数高出4.34%和5.39%。 已回补七成，还差约5500亿 Wind数据显示，2026年上半年宽基ETF净流出1.85万亿元，其中1月单月净流",
+     "source": "东方财富资讯",
+     "zh": "大机构已出资多少？宽基ETF净流入1.3万亿已回补七成 成本约在3708点"
+    },
+    {
      "title": "DRAM price gains to slow in Q1, NAND flash prices set to decline: TrendForce",
      "link": "https://seekingalpha.com/news/4687134-dram-price-gains-to-slow-in-q1-nand-flash-prices-set-to-decline-trendforce?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 29 Dec 2026 05:58:34 -0500",
@@ -2194,14 +2274,6 @@ window.INDUSTRY_DATA = {
      "zh": "国务院国资委：将加大回购增持力度 持续督导中央企业及控股上市公司积极落实增持回购计划"
     },
     {
-     "title": "国务院国资委有关负责同志就健全中央企业常态化稳市机制答记者问",
-     "link": "https://finance.eastmoney.com/news/1345,202612293966896673.html",
-     "pubDate": "Tue, 29 Dec 2026 18:30:42 +0800",
-     "summary": "贯彻落实中央经济工作会议关于“完善资本市场稳市机制，促进资本市场平稳健康发展”要求和国务院常务会议工作部署，国务院国资委配合中国证监会等有关部门，建立健全中央企业常态化稳市机制，积极维护资本市场稳定。 近年来国务院国资委和中央企业在稳市方面开展了哪些工作？下一步将如何指导中央企业开展常态化稳市工作？国务院国资委有关负责同志29日接受新华社记者采访。 问：请简要介绍央企控股上市公司基本情况。 答：截至目前，共有82家中央企业控股403户境内上市公司，总市值17.47万亿元。2026年半年报数据显示，中央企业资产总额的68%已进入上市公司，营业总收入的71%、利润总额的84%来自于上市公司；央企控",
-     "source": "东方财富资讯",
-     "zh": "国务院国资委有关负责同志就健全中央企业常态化稳市机制答记者问"
-    },
-    {
      "title": "XPENG’s chip arm XENITH partners with SENIOR AUTO, JOYNEXT on L4 heavy-duty AI",
      "link": "https://seekingalpha.com/news/4687132-xpengs-chip-arm-xenith-partners-with-senior-auto-joynext-on-l4-heavy-duty-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 29 Dec 2026 05:27:04 -0500",
@@ -2240,14 +2312,6 @@ window.INDUSTRY_DATA = {
      "summary": "美军打击古巴再度引发市场对地缘局势及美国国防支出走向的关注，军事行动背后的政治与财政影响逐渐浮现。 伯恩斯坦研报指出，美军此次对古巴的军事打击规模有限，不会对美国军工企业产生实质性直接影响。 相比军事行动本身，国防预算审批才是更值得关注的变量，而国会反对声浪可能拖慢拨款进程，对美股军工板块构成温和利空。 报告认为，短期内美国军工股预计不会受到实质性影响。即使冲突扩大、弹药消耗增加，也不意味着军工企业能够立即获得更多订单。美国军工业面临产能约束，新增采购还需要国防预算提供资金支持，两者都可能限制需求向实际收入的转化。 政治阻力上升，军事行动缺乏广泛支持 报告表示，目前尚无迹象显示美国将立即进一步",
      "source": "华尔街见闻",
      "zh": "伯恩斯坦：美军打击古巴，美国军工股未必受益"
-    },
-    {
-     "title": "AI攻击全球金融系统！“信”字辈股票火了",
-     "link": "https://finance.eastmoney.com/news/11137,202612293966889990.html",
-     "pubDate": "Tue, 29 Dec 2026 18:15:23 +0800",
-     "summary": "当下，AI所引发的安全风险正在资本市场刮起旋风。12月29日，A股 网络安全 、 数据安全 等题材走强。这些题材中，由于不少涨幅靠前的个股简称中含有“信”字， “信”字辈成为了市场焦点 。比如 永信至诚 、奇安信、 天融信 、 航天信息 均是涨停收盘。 消息面上，12月29日，公安部刑侦局微信公众号发文称，近日 网络黑客借助AI攻击全球金融系统 ，多家支付机构的银企直联业务端口遭到入侵，已有企业账户资金被盗。 报道称，这是自2026年9月末以来，黑客借助AI密集攻击全球金融系统潮的首个中国大陆案例。事件发生后，多方连夜补漏。金蝶、用友已于12月25日向客户发出紧急 风险提示 ，其中，金蝶建议银",
-     "source": "东方财富资讯",
-     "zh": "AI攻击全球金融系统！“信”字辈股票火了"
     },
     {
      "title": "Taylor Swift’s former Beverly Hills estate, where she wrote ‘1989,’ sells for $6.9 million",
@@ -2290,14 +2354,6 @@ window.INDUSTRY_DATA = {
      "zh": "特朗普称美国袭击岛屿后古巴对我们的祖国构成“直接威胁”"
     },
     {
-     "title": "在思想风暴里摇摆的“多余人”",
-     "link": "http://www.eeo.com.cn/2026/1229/1144757.shtml",
-     "pubDate": "Tue, 29 Dec 2026 17:52:37 +0800",
-     "summary": "屠格涅夫横跨在传统与现代、俄国与西欧、文学与政治、保守与激进之间，在光谱的两端内摇摆、游移甚至挣扎，拥有一段丰厚、复杂而矛盾的人生。",
-     "source": "经济观察网",
-     "zh": "在思想风暴里摇摆的“多余人”"
-    },
-    {
      "title": "UK cannot support US strikes on Cuba, says Miliband",
      "link": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
      "pubDate": "Tue, 29 Dec 2026 09:49:06 GMT",
@@ -2322,28 +2378,12 @@ window.INDUSTRY_DATA = {
      "zh": "投资者等待美联储会议纪要，国债收益率上升"
     },
     {
-     "title": "持续多年分批买入！平安人寿农行 H 股持仓突破 25%",
-     "link": "https://wallstreetcn.com/articles/3789130",
-     "pubDate": "Tue, 29 Dec 2026 17:17:37 +0800",
-     "summary": "寿险资金的这次权益变动，可以看出头部险资的配置倾向。 根据港交所披露权益系统（DION）公示记录，平安人寿在 2026 年 12 月 22 日增持农业银行 H 股 7289.8 万股。增持完成后，平安人寿单独持有的农行 H 股占该行 H 股股本的 25.10%，按要求提交了权益变动通知。 这次加仓并非临时买入，而是长期分批布局中的最新动作。从中可以看清平安人寿的投资策略。 持股升至 25% 2026年12月22日，平安人寿增持农业银行H股7289.8万股，对应每股均价6.7906港元。交易完成后，其单独持有的农行H股占该行H股股本的比例达到25.10%，相关变动已在港交所DION系统提交披露。",
-     "source": "华尔街见闻",
-     "zh": "持续多年分批买入！平安人寿农行 H 股持仓突破 25%"
-    },
-    {
      "title": "UK financial services workers are concerned about the AI skills gap - Imperial College London",
      "link": "https://www.finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london?utm_medium=rssfinextra&utm_source=finextrafeed",
      "pubDate": "Tue, 29 Dec 2026 09:00:00 GMT",
      "summary": "Research from Imperial College London found that a third (34%) of financial services professionals fear their skillsets are falling short amid tech innovations.",
      "source": "Finextra",
      "zh": "英国金融服务从业者担心人工智能技能差距 - 伦敦帝国理工学院"
-    },
-    {
-     "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
-     "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-     "pubDate": "Tue, 29 Dec 2026 05:30:00 GMT",
-     "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-     "source": "MarketWatch",
-     "zh": "我们担心我们的 401(k) 计划会用完——那为什么我们要把我们的薪水视为无限的呢？"
     },
     {
      "title": "Trump says U.S. has &apos;total control&apos; of Hormuz as Iran questions Washington&apos;s commitment to talks",

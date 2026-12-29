@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/29 10:22:03",
+ "generated_at": "2026/12/29 10:31:50",
  "recent_days": 7,
  "industries": [
   {
@@ -505,6 +505,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Documenting a Process with AI: Flowcharts, Diagrams and Where They Still Need a Human",
+     "link": "https://roboticsandautomationnews.com/2026/12/29/documenting-a-process-with-ai-flowcharts-diagrams-and-where-they-still-need-a-human/109452/",
+     "pubDate": "Tue, 29 Dec 2026 02:27:26 +0000",
+     "summary": "Every automation project hits the same wall at roughly the same point. Someone asks for the current process to be written down before anybody changes it, and it emerges that there is no current drawing. There is a Visio file from two integrations ago, a whiteboard photograph on somebody’s phone, and",
+     "source": "Robotics & Automation",
+     "zh": "Documenting a Process with AI: Flowcharts, Diagrams and Where They Still Need a Human"
+    },
+    {
      "title": "Stainless Steel vs. Galvanized Wire Rope: How to Choose the Right Cable for Your Application",
      "link": "https://roboticsandautomationnews.com/2026/12/29/stainless-steel-vs-galvanized-wire-rope-how-to-choose-the-right-cable-for-your-application/109445/",
      "pubDate": "Tue, 29 Dec 2026 02:18:23 +0000",
@@ -591,14 +599,6 @@
      "summary": "One of the privileges of working as a journalist in London is the opportunity to visit a few of the many magnificent old buildings in the city, usually when invited to some illustrious event that I might otherwise have little reason to attend. (See video below.) Walking out of Westminster Undergroun",
      "source": "Robotics & Automation",
      "zh": "Trains, brains and the politics of electricity: Canopy Compute and the AI revolution"
-    },
-    {
-     "title": "Who Holds Negligent Parties Fully Accountable for Your Injuries?",
-     "link": "https://roboticsandautomationnews.com/2026/12/23/who-holds-negligent-parties-fully-accountable-for-your-injuries/109386/",
-     "pubDate": "Wed, 23 Dec 2026 17:16:28 +0000",
-     "summary": "For many families, an injury changes far more than one day. It can disrupt paychecks, school runs, sleep, and the simple comfort of feeling safe. Harm can follow a car crash, a fall, a medical error, a dog bite, or a dangerous job. In New York, 217 workers suffered fatal injuries in 2024, and transp",
-     "source": "Robotics & Automation",
-     "zh": "Who Holds Negligent Parties Fully Accountable for Your Injuries?"
     },
     {
      "title": "The Top 5 Robotics Stories of 2026",
@@ -1673,6 +1673,14 @@
    "total": 18,
    "items": [
     {
+     "title": "自建了一套本地知识库，近千万字的稿件能管起来了",
+     "link": "https://www.huxiu.com/article/4917906.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 10:22:04 +0800",
+     "summary": "本文来自微信公众号： EarlMind ，作者：张翼轸Earl 作为一个码字人，日常高频更新EarlETF这个谈投资的账号，今年开始也颇为高频的更新EarlMind这个更多聊AI的账号。 写的多了，随之而来的麻烦就是找资料麻烦，想看自己以前关于某个话题写过几篇，分别是什么时候，去微信后台搜索，这种精准的关键词匹配模型，往往效果不好，比如搜“减仓”，如果用“降低仓位”表达的，就搜不到了。 AI时代，让大模型手搓一个，是最简单的。 下图就是我昨天早上加晚上花了不到2小时手搓的自用知识库EchoVault——这个名字同样是AI建议的，因为我中学时编辑过一份叫Echo的班级小报，所以在一堆备选名称中看",
+     "source": "虎嗅",
+     "zh": "自建了一套本地知识库，近千万字的稿件能管起来了"
+    },
+    {
      "title": "开盘大涨100%，上海功率芯片公司港股敲钟，前中芯国际老兵创办",
      "link": "https://www.huxiu.com/article/4917904.html?f=rss",
      "pubDate": "Tue, 29 Dec 2026 10:18:53 +0800",
@@ -1729,12 +1737,20 @@
      "zh": "毛线帽上，为啥老有个大毛球？"
     },
     {
-     "title": "连测多个量化策略,华尔街经典指标8成没用了?把世坤的alpha101量化指标搬到A股,能赚钱吗?",
-     "link": "https://www.huxiu.com/article/4916925.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 09:54:51 +0800",
-     "summary": "华尔街经典量化指标，&nbsp;在A股还能赚到钱吗？&nbsp; 测试1000多个策略后，&nbsp;alpha101因子表现如何？&nbsp; 量化机构如何构建指标，&nbsp;有什么可以学习的思路？",
-     "source": "虎嗅",
-     "zh": "连测多个量化策略,华尔街经典指标8成没用了?把世坤的alpha101量化指标搬到A股,能赚钱吗?"
+     "title": "特斯拉 Cybercab 首位个人买家晒日常：车去自助充电，人去遛狗",
+     "link": "https://www.ithome.com/1/048/869.htm",
+     "pubDate": "Tue, 29 Dec 2026 01:58:24 GMT",
+     "summary": "IT之家 12 月 29 日消息，特斯拉私人版 Cybercab 首位车主马特 · 霍尔姆（Matt Holm）于 12 月 27 日在社交平台 X 上发布视频， 展示了“车辆自助充电”体验。 IT之家曾于 12 月 25 日报道，美国得州房地产经纪人霍尔姆家里虽有 4 个充电桩，但都是普通家用桩，无法为 Cybercab 供电。 特斯拉的购车协议写明，Cybercab 只能使用特斯拉专用直流快充接口。特斯拉建议，需要充电时让车自动驾驶前往有工作人员的超级充电站，由工作人员代为充电后再送回家。 在 12 月 27 日晒出的视频中，Cybercab 在无人驾驶状态下自行驶离住所，前往充电。而他本",
+     "source": "IT之家",
+     "zh": "特斯拉 Cybercab 首位个人买家晒日常：车去自助充电，人去遛狗"
+    },
+    {
+     "title": "鑫谷推出 M-ATX 机箱卓灵 M400s：左侧下部 45° 斜切进气，169 元",
+     "link": "https://www.ithome.com/1/048/868.htm",
+     "pubDate": "Tue, 29 Dec 2026 01:57:34 GMT",
+     "summary": "IT之家 12 月 29 日消息，鑫谷 (Segotep) 近日推出了卓灵 (Gremlin) M400s 侧透机箱。其拥有 4 条扩展槽，兼容 Micro-ATX 主板，采用上下布局， 左侧下部 45° 斜切进气 ，搭配高风量格栅前板，标价 169 元。 鑫谷表示， 这一特殊设计可大幅增加底部吸风面积 ，提升冷空气流量，在双烤压力测试下处理器封装温度下降 4℃、独立显卡核心温度下降 3℃。 卓灵 M400s 三维 362×205×395 (mm)， 兼容 310mm 显卡、150mm 电源、162mm 处理器散热器 ，提供 1 个 3.5\" / 2.5\" 盘位、1 个 2.5\" 盘位，设有背",
+     "source": "IT之家",
+     "zh": "鑫谷推出 M-ATX 机箱卓灵 M400s：左侧下部 45° 斜切进气，169 元"
     },
     {
      "title": "韩国网红报价比日本低三成，但素材转化差一半，怎么判断？",
@@ -1785,22 +1801,6 @@
      "zh": "理想汽车拟向李想授出 1.03 亿股购股权，但得做到万亿港元市值才能拿满"
     },
     {
-     "title": "索尼 PS5 Pro 原生运行微软 Win11 跑分曝光，追平 RTX 3070 Ti",
-     "link": "https://www.ithome.com/1/048/853.htm",
-     "pubDate": "Tue, 29 Dec 2026 01:30:57 GMT",
-     "summary": "IT之家 12 月 29 日消息，科技媒体 Windows Latest 昨日（12 月 28 日）发布博文，报道称索尼 PlayStation 5 Pro 原生运行 Windows 11 系统后执行跑分测试， GeekBench GPU 得分追平桌面版 RTX 3070 Ti 显卡。 IT之家曾于 12 月 24 日报道，GitHub 开发者 mr-Native 开源了 PSWloader 项目，可让索尼 PlayStation 5 游戏主机原生运行 Windows 11，将主机变成一台基于 AMD 硬件的 Windows 游戏 PC。 PSWloader 项目不借助虚拟机，且没有绕过 Wi",
-     "source": "IT之家",
-     "zh": "索尼 PS5 Pro 原生运行微软 Win11 跑分曝光，追平 RTX 3070 Ti"
-    },
-    {
-     "title": "通过对话就能检测可疑文件，国家计算机病毒协同分析平台推出智能体技能包",
-     "link": "https://www.ithome.com/1/048/850.htm",
-     "pubDate": "Tue, 29 Dec 2026 01:30:16 GMT",
-     "summary": "IT之家 12 月 29 日消息，国家计算机病毒应急处理中心今天（29 日）上午宣布，国家计算机病毒协同分析平台正式面向广大用户提供智能体技能包。 IT之家获悉，安装后，用户可 无需手动登录协同分析平台网页端 ，在智能体提供的对话界面即可完成 可疑文件上传检测、文件信誉批量核验 等操作，也可直接通过提示词指挥智能体 自动通过协同分析平台对网络检索结果中的可疑文件进行安全鉴别 。 根据介绍，当前，各类 AI 大模型服务已经成为广大网民获取信息资讯、专业知识和软件工具等网络资源的主要渠道之一，其往往可以提供比传统渠道更高质量的内容，从而赢得了众多网民的青睐和信任。 然而，一些不法分子也正在通过 生",
-     "source": "IT之家",
-     "zh": "通过对话就能检测可疑文件，国家计算机病毒协同分析平台推出智能体技能包"
-    },
-    {
      "title": "北美旺季备货压到仓里，选品和供应链该怎么调？",
      "link": "https://www.baijing.cn/question/639737",
      "pubDate": "Tue, 29 Dec 2026 01:27:52 +0000",
@@ -1828,7 +1828,7 @@
      "title": "Removing a fraud prevention test from Claude",
      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
      "pubDate": "Tue, 29 Dec 2026 01:18:53 +0000",
-     "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 24 # Comments: 8",
+     "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 60 # Comments: 26",
      "source": "Hacker News",
      "zh": "Removing a fraud prevention test from Claude"
     },
@@ -1836,7 +1836,7 @@
      "title": "Humane",
      "link": "https://www.yanirnulman.com/humane",
      "pubDate": "Tue, 29 Dec 2026 01:13:50 +0000",
-     "summary": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 11 # Comments: 0",
+     "summary": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 18 # Comments: 1",
      "source": "Hacker News",
      "zh": "Humane"
     },
@@ -1844,7 +1844,7 @@
      "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
      "link": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
      "pubDate": "Tue, 29 Dec 2026 01:12:08 +0000",
-     "summary": "Article URL: https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg Comments URL: https://news.ycombinator.com/item?id=51097384 Points: 20 # Comments: 7",
+     "summary": "Article URL: https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg Comments URL: https://news.ycombinator.com/item?id=51097384 Points: 24 # Comments: 11",
      "source": "Hacker News",
      "zh": "The future of electronics is European: A sovereign factory in Hamburg [video]"
     },
@@ -1860,7 +1860,7 @@
      "title": "Springer Nature websites offline for days after cyberattack",
      "link": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
      "pubDate": "Tue, 29 Dec 2026 01:05:50 +0000",
-     "summary": "Article URL: https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack Comments URL: https://news.ycombinator.com/item?id=51097345 Points: 30 # Comments: 12",
+     "summary": "Article URL: https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack Comments URL: https://news.ycombinator.com/item?id=51097345 Points: 36 # Comments: 15",
      "source": "Hacker News",
      "zh": "Springer Nature websites offline for days after cyberattack"
     },
@@ -1892,7 +1892,7 @@
      "title": "Inference Cooperative",
      "link": "https://inference.coop/",
      "pubDate": "Tue, 29 Dec 2026 00:18:46 +0000",
-     "summary": "Article URL: https://inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51096845 Points: 29 # Comments: 6",
+     "summary": "Article URL: https://inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51096845 Points: 34 # Comments: 6",
      "source": "Hacker News",
      "zh": "Inference Cooperative"
     },
@@ -1908,7 +1908,7 @@
      "title": "Progress in the slow removal of high memory",
      "link": "https://lwn.net/Articles/1111617/",
      "pubDate": "Mon, 28 Dec 2026 23:09:32 +0000",
-     "summary": "Article URL: https://lwn.net/Articles/1111617/ Comments URL: https://news.ycombinator.com/item?id=51096046 Points: 23 # Comments: 0",
+     "summary": "Article URL: https://lwn.net/Articles/1111617/ Comments URL: https://news.ycombinator.com/item?id=51096046 Points: 26 # Comments: 0",
      "source": "Hacker News",
      "zh": "Progress in the slow removal of high memory"
     }
@@ -1920,6 +1920,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Samsung's first over-ear headphones and ear-hook earbuds leak in images",
+     "link": "https://www.gsmarena.com/samsungs_first_overear_headphones_and_earhook_earbuds_leak_in_images-news-76085.php",
+     "pubDate": "Tue, 29 Dec 2026 03:21:02 +0100",
+     "summary": "Samsung is preparing two new audio products, the Galaxy Studio over-ear headphones and the Galaxy Buds Active ear-hook earbuds, and today both have leaked in clear images. They have already received Bluetooth SIG certification earlier this month, and the Buds Active previously surfaced in a One UI 9",
+     "source": "GSMArena",
+     "zh": "Samsung's first over-ear headphones and ear-hook earbuds leak in images"
+    },
     {
      "title": "Here's how much a cell phone plan cost in 2016 vs 2026",
      "link": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026/",
@@ -2151,14 +2159,6 @@
      "summary": "What if the first mirrorless camera had come out in 2001, rather than 2008?",
      "source": "DPReview",
      "zh": "Leica says it was working on a mirrorless camera years before the Panasonic G1"
-    },
-    {
-     "title": "Samsung Galaxy Buds Active may arrive without wireless charging support",
-     "link": "https://www.androidauthority.com/galaxy-buds-active-wireless-charging-3750295/",
-     "pubDate": "Mon, 28 Dec 2026 16:55:42 +0000",
-     "summary": "Samsung's next wireless earbuds may end up skipping this Buds 4 feature.",
-     "source": "Android Authority",
-     "zh": "Samsung Galaxy Buds Active may arrive without wireless charging support"
     }
    ]
   },
@@ -2168,6 +2168,22 @@
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "毕马威中国副主席吴旭初：云值守重构便利店成本逻辑",
+     "link": "http://www.eeo.com.cn/2026/1229/1143783.shtml",
+     "pubDate": "Tue, 29 Dec 2026 10:14:04 +0800",
+     "summary": "在即时零售与数字化浪潮的双重推动下，便利店行业正迎来一场关于运营效率与成本结构的深刻变革。当夜间时段的“沉没成本”被重新计价，当人力成本从固定支出转向弹性配置，一种名为“云值守”的新模式正在悄然改写零售门店的底层逻辑。 近日，毕马威中国副主席、北方区首席合伙人、零售及消费品行业主管合伙人吴旭初接受《证券日报》记者专访，深入剖析了这一技术变革背后的商业价值与行业挑战。 吴旭初认为，“云...",
+     "source": "经济观察网",
+     "zh": "毕马威中国副主席吴旭初：云值守重构便利店成本逻辑"
+    },
+    {
+     "title": "A股三大股指早盘震荡走低，网络安全再爆发，电池产业链下挫，恒科指涨超1%，科网股反弹",
+     "link": "https://wallstreetcn.com/articles/3789092",
+     "pubDate": "Tue, 29 Dec 2026 10:11:07 +0800",
+     "summary": "12月29日，A股早盘高开，三大股指盘初震荡回落，先后转跌，科创50、科创综指亦高开低走。AI安全、网络安全概念股再度爆发，奇安信、启明星辰涨幅居前。锂电池、固态电池、动力电池等电池产业链大幅走低，稀土概念股调整。生物科技有所反弹，餐饮旅游、银行、走强。房地产、基本金属等回落。 港股集体高开，恒指、恒科指早盘双双维持涨势，恒科指涨超1%，权重科网股多数反弹，联想集团大涨超7%，光模块、光纤等科技股反弹，海光芯正涨超10%。AI大模型股亦有所走高。债市方面，国债期货震荡走高。商品方面，国内商品期货多数下跌。核心市场走势： A股 ：截至发稿，沪指跌0.10%，深成指跌0.17%，创业板指跌0.28",
+     "source": "华尔街见闻",
+     "zh": "A股三大股指早盘震荡走低，网络安全再爆发，电池产业链下挫，恒科指涨超1%，科网股反弹"
+    },
     {
      "title": "中际旭创股价走高 市传800G光模块涨价10% 业内反馈DSP紧缺",
      "link": "https://hk.eastmoney.com/news/1797,202612293966599366.html",
@@ -2369,14 +2385,6 @@
      "zh": "The Iran war tested crypto. Here&apos;s how Dubai and bitcoin fared"
     },
     {
-     "title": "收入缺口440亿美元！OpenAI增长放缓，万亿美元IPO面临考验",
-     "link": "https://wallstreetcn.com/articles/3789076",
-     "pubDate": "Tue, 29 Dec 2026 08:13:42 +0800",
-     "summary": "OpenAI曾向投资者承诺2027年实现1050亿美元营收，但按11月的增速推算，其面临约440亿美元的巨大缺口，这正引发支持者对该公司1万亿美元IPO估值的强烈担忧。 据《金融时报》和《华尔街日报》报道，自今年夏季年化收入达到500亿美元以来，这家ChatGPT开发商的收入增长已明显放缓，第四季度业绩不及内部预期。 投资者目前的最新表态是，在任何人准备为其支付1万亿美元的估值之前，OpenAI必须证明其能够从超10亿的用户群体中实现真正的商业化变现。 负面预期已经对资本市场产生直接冲击。受此消息以及算法交易的抛售影响，周一软银在东京市场的股价下跌2.3%，并拖累日经指数跌破60000点大关。",
-     "source": "华尔街见闻",
-     "zh": "收入缺口440亿美元！OpenAI增长放缓，万亿美元IPO面临考验"
-    },
-    {
      "title": "Cuba’s president leads anti-US rallies in Havana",
      "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1",
      "pubDate": "Mon, 28 Dec 2026 23:27:26 GMT",
@@ -2399,14 +2407,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Verastem enrolls first-line pancreatic cancer patients in late-stage VS-7375 trial"
-    },
-    {
-     "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-     "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-     "pubDate": "Mon, 28 Dec 2026 22:49:48 GMT",
-     "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-     "source": "CNBC",
-     "zh": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/30 01:52:09",
+ "generated_at": "2026/12/30 01:56:23",
  "recent_days": 7,
  "industries": [
   {
@@ -1234,20 +1234,20 @@ window.INDUSTRY_DATA = {
      "zh": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026"
     },
     {
-     "title": "The top 10 astronomical discoveries of 2026",
-     "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
-     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
-     "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
-     "source": "Space.com",
-     "zh": "The top 10 astronomical discoveries of 2026"
-    },
-    {
      "title": "Watch live as 2 astronauts finish coolant pump fix on ISS  spacewalk today",
      "link": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
      "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
      "summary": "Two astronauts will perform the third in a series of three spacewalks to replace a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
      "source": "Space.com",
      "zh": "Watch live as 2 astronauts finish coolant pump fix on ISS  spacewalk today"
+    },
+    {
+     "title": "The top 10 astronomical discoveries of 2026",
+     "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
+     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
+     "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
+     "source": "Space.com",
+     "zh": "The top 10 astronomical discoveries of 2026"
     },
     {
      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
@@ -1882,6 +1882,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "The meaning behind the little arrow icons on your Android phone",
+     "link": "https://www.engadget.com/2355523/little-arrow-icons-meaning-android-phone/",
+     "pubDate": "Tue, 29 Dec 2026 17:45:00 +0000",
+     "summary": "Understanding the up and down arrows on your Android phone, or an arrow with a phone symbol in the status bar, is easy with a few simple tips",
+     "source": "Engadget",
+     "zh": "The meaning behind the little arrow icons on your Android phone"
+    },
+    {
      "title": "Samsung Galaxy S27 Ultra trade records point to Sony for its 5x zoom camera",
      "link": "https://www.gsmarena.com/galaxy_s27_ultra_trade_records_point_to_sony_for_its_5x_zoom_camera-news-76101.php",
      "pubDate": "Tue, 29 Dec 2026 18:31:02 +0100",
@@ -2000,14 +2008,6 @@ window.INDUSTRY_DATA = {
      "summary": "Apple is working on a variety of changes for the iPhone’s Home Screen, and leaker pdfu has just uncovered them in iOS 27 code. Here’s what’s in the works. more…",
      "source": "9to5Mac",
      "zh": "New Home Screen changes in the works for iPhone, per leak"
-    },
-    {
-     "title": "New LG Gram Pro laptops just dropped ahead of CES 2027",
-     "link": "https://www.engadget.com/2358915/lg-just-unveiled-several/",
-     "pubDate": "Tue, 29 Dec 2026 16:21:06 +0000",
-     "summary": "Babe wake up!",
-     "source": "Engadget",
-     "zh": "New LG Gram Pro laptops just dropped ahead of CES 2027"
     },
     {
      "title": "This slim but mighty magnetic Qi2 power bank is over $45 off",
@@ -2130,6 +2130,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
+     "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+     "pubDate": "Tue, 29 Dec 2026 17:52:00 GMT",
+     "summary": "“The Shift Playbook” author and others who made the switch share advice on this big move.",
+     "source": "MarketWatch",
+     "zh": "Want to work less but not ready to retire? Here’s how to make the shift."
+    },
+    {
+     "title": "Overlay Shares Core Bond ETF declares $0.104 dividend",
+     "link": "https://seekingalpha.com/news/4687308-overlay-shares-core-bond-etf-declares-0_104-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 12:51:28 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Overlay Shares Core Bond ETF declares $0.104 dividend"
+    },
+    {
+     "title": "Overlay Shares Large Cap Equity ETF declares $0.467 dividend",
+     "link": "https://seekingalpha.com/news/4687307-overlay-shares-large-cap-equity-etf-declares-0_467-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 12:51:23 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Overlay Shares Large Cap Equity ETF declares $0.467 dividend"
+    },
+    {
+     "title": "Overlay Shares Hedged Large Cap Equity ETF declares $0.1629 dividend",
+     "link": "https://seekingalpha.com/news/4687306-overlay-shares-hedged-large-cap-equity-etf-declares-0_1629-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 12:51:04 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Overlay Shares Hedged Large Cap Equity ETF declares $0.1629 dividend"
+    },
+    {
+     "title": "加大回购增持力度 稳市成效挂钩业绩考核 国资委健全央企常态化稳市机制",
+     "link": "https://finance.eastmoney.com/news/11215,202612303967261922.html",
+     "pubDate": "Wed, 30 Dec 2026 01:42:48 +0800",
+     "summary": "国务院国资委12月29日提出 健全中央企业常态化稳市机制 ，下一步将从 加大回购增持力度、用好配套支持政策、坚守依法合规底线、强化各方协同联动、支持地方国资稳市 五个方面，指导中央企业开展常态化稳市工作。 央企控股上市公司是资本市场的“基本盘”。国务院国资委数据显示，截至目前，共有82家中央企业控股403户境内上市公司， 总市值17.47万亿元 。2026年半年报数据显示，央企资产总额的68%已进入上市公司，营业总收入的71%、利润总额的84%来自于上市公司；央企控股上市公司以7%的户数，贡献了境内股票市场46%的净资产、38%的营业收入、51%的利润总额。 “国务院国资委配合中国证监会等有关",
+     "source": "东方财富股票",
+     "zh": "加大回购增持力度 稳市成效挂钩业绩考核 国资委健全央企常态化稳市机制"
+    },
+    {
+     "title": "欧洲股市逼近纪录高位 银行和能源股领涨",
+     "link": "https://finance.eastmoney.com/news/1355,202612303967261663.html",
+     "pubDate": "Wed, 30 Dec 2026 01:42:39 +0800",
+     "summary": "在 银行 和能源股引领下，欧洲股市连续第八个交易日上涨，创2025年5月以来最长连涨纪录。斯托克欧洲600指数盘中基本持稳，收盘上涨0.07%，略低于11月13日创下的纪录高位。该指数今年迄今已上涨约12%。年末交投清淡，成交量仅为20日均值的三分之一左右。斯托克600科技股指数上涨0.3%。随着中东 航运 持续遭到袭击，布伦特原油价格在每桶90美元附近交投，能源股表现跑赢大盘。 壳牌 、 英国石油 和 道达尔 能源等股票对基准指数涨幅贡献居前。其他个股方面，波兰炼油商和燃料零售商Orlen上涨3.5%，此前该国政府决定延长大部分旨在保护消费者免受高油价冲击的措施。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "欧洲股市逼近纪录高位 银行和能源股领涨"
+    },
+    {
+     "title": "一台机器人的进阶路 ——“十五五”开局之年具身智能产业破局记",
+     "link": "https://finance.eastmoney.com/news/11134,202612303967261750.html",
+     "pubDate": "Wed, 30 Dec 2026 01:42:19 +0800",
+     "summary": "“一开始还要人盯着，现在已经放心交给它们。”在位于杭州萧山区兆丰机电三厂区的智能化产线上，浙江兆丰机电股份有限公司总经理孔辰寰指着正在执行上下料作业的几台人形 机器人 说，“它们按排班表作业，自动充电，我们不用管。” 这个小场景反映了今年具身智能产业发展的一大变化：从“演示表演”进入“常态化作业”阶段，并在制造、 物流 、商业服务等领域实现商业化部署。业内预判，随着数据质量、成本控制和商业闭环等问题得到解决，具身智能将越来越快地走进日常生产生活。 规模化商用元年：从“演”到“干”的关键转变 兆丰机电是一家生产 汽车零部件 的传统制造业企业，正在向具身智能全链条布局转型。“在产线上部署人形 机器",
+     "source": "东方财富股票",
+     "zh": "一台机器人的进阶路 ——“十五五”开局之年具身智能产业破局记"
+    },
+    {
      "title": "VEON returns $306M to shareholders in 2026, exceeding annual target by 53%",
      "link": "https://seekingalpha.com/news/4687304-veon-returns-306m-to-shareholders-in-2026-exceeding-annual-target-by-53?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 29 Dec 2026 12:42:18 -0500",
@@ -2162,30 +2218,6 @@ window.INDUSTRY_DATA = {
      "zh": "从郑国渠到科技田 “关中粮仓”产量创新高背后的密码"
     },
     {
-     "title": "大连市甘井子区求解数字政务“九龙治水”难题",
-     "link": "https://finance.eastmoney.com/news/1350,202612303967260175.html",
-     "pubDate": "Wed, 30 Dec 2026 01:41:44 +0800",
-     "summary": "近年来，各地数字政务风起云涌，但办事效果难如预期。各种网络名称如 “云帮办”“线上导办” 等让办事百姓云里雾里，不仅找不到网络入口，实际操作起来更是难上加难。辽宁省大连市甘井子区把各种零散窗口统一打造成 “网络 综合 窗口”，通过微信小程序或支付宝碰一碰就能进入统一的政务网络平台，既能实现线上马上办理，又能通过窗口协调到企业或居民家里线下现场办，不仅破解了数字政务 “九龙治水” 责任不清难题，又实现了政务中心的服务功能，有效优化了营商环境。 一个窗口破解“九龙治水”各管一段难题 数字政务的“百花齐放”，在办事群众眼里常常是一头雾水。记者梳理多地政府网站公开信息发现，同样是远程视频加专员代办，有",
-     "source": "东方财富股票",
-     "zh": "大连市甘井子区求解数字政务“九龙治水”难题"
-    },
-    {
-     "title": "企业稳产保供 医院接力释放惠民红利 ——集采常态化落地一线观察",
-     "link": "https://finance.eastmoney.com/news/11219,202612303967260988.html",
-     "pubDate": "Wed, 30 Dec 2026 01:41:42 +0800",
-     "summary": "第十二批国家组织药品集中采购落地执行已十余天。在广州绿十字制药股份有限公司（以下简称“广州绿十字制药”）氨基酸制剂装配车间，袋装氨基酸生产线正以每分钟60袋的速度稳定运转，企业同步推进包装设备自动化改造，全力保障集采放量后的药品供应。 与此同时，广东省人民 医院 依规与中选企业及配送商签订三方采购协议，加快推进中选药品落地临床，全力保障门诊及住院部的中选药品稳定供应。 近日，记者跟随国家医保局“自信中国药媒体企业行”调研团队，走访药企、耗材企业、三甲 医院 及基层社区卫生机构，探寻集采常态化下企业保供创新、 医院 顺畅衔接的实践路径，促进行业提质升级，让优质优价的集采药品惠及更多患者。 产线协",
-     "source": "东方财富股票",
-     "zh": "企业稳产保供 医院接力释放惠民红利 ——集采常态化落地一线观察"
-    },
-    {
-     "title": "9个1.1类创新中药梯次落地 2026年中药创新供给持续回升",
-     "link": "https://finance.eastmoney.com/news/11215,202612303967260835.html",
-     "pubDate": "Wed, 30 Dec 2026 01:41:41 +0800",
-     "summary": "2026年以来，国家药监局共批准 9个中药1.1类 创新药 上市，全部为中药复方制剂，覆盖失眠、骨科风湿、儿科、呼吸耳鼻喉、精神情志、妇科内分泌等多个临床领域。叠加一批按古代经典名方路径申报的3.1类制剂陆续获批，在审评审批制度改革带动下，中药新药供给持续回暖，传承创新的发展路径更加多元。 万联证券医药分析师黄婧婧在接受《经济参考报》记者采访时表示，从受理数据来看，2026年国家药监局药品审评中心（CDE）受理1.1类中药临床试验申请84个、上市申请9个，2025年分别为79个、12个；同期受理1.2类中药临床试验申请17个、上市申请2个，而2025年分别为21个、1个。从获批节奏看， 1.1",
-     "source": "东方财富股票",
-     "zh": "9个1.1类创新中药梯次落地 2026年中药创新供给持续回升"
-    },
-    {
      "title": "Cuba clouds Wave season for cruise industry, but opportunities could emerge—Wells Fargo",
      "link": "https://seekingalpha.com/news/4687290-cuba-clouds-wave-season-for-cruise-industry-but-opportunities-could-emergewells-fargo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 29 Dec 2026 12:31:54 -0500",
@@ -2210,14 +2242,6 @@ window.INDUSTRY_DATA = {
      "zh": "FibroBiologics voluntarily moves stock listing to OTC Market; shares down"
     },
     {
-     "title": "WidePoint names Zeesuon Grace Park as CFO",
-     "link": "https://seekingalpha.com/news/4687299-widepoint-names-zeesuon-grace-park-as-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 12:26:45 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "WidePoint names Zeesuon Grace Park as CFO"
-    },
-    {
      "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
      "link": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
      "pubDate": "Tue, 29 Dec 2026 17:26:00 GMT",
@@ -2226,28 +2250,12 @@ window.INDUSTRY_DATA = {
      "zh": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off."
     },
     {
-     "title": "Procure Space ETF declares $0.0214 dividend",
-     "link": "https://seekingalpha.com/news/4687298-procure-space-etf-declares-0_0214-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 12:21:17 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Procure Space ETF declares $0.0214 dividend"
-    },
-    {
      "title": "美股三大指数集体下跌 稀土板块走强 金龙指数跌超3%",
      "link": "https://finance.eastmoney.com/news/1345,202612293967174593.html",
      "pubDate": "Wed, 30 Dec 2026 01:20:27 +0800",
      "summary": "美东时间周二，美股三大指数集体下跌，截至发稿，道琼斯指数跌0.10%，标普500指数跌0.37%， 纳斯达克 综合 指数跌0.44%。 稀土 板块走强，截至发稿，Critical Metals涨20.80%，USA Rare Earth涨6.60%，NioCorp涨3.35%，MP Materials涨3.05%，United States Antimony涨2.08%，Ramaco Resources涨1.73%。 中概股整体回调，截至发稿， 纳斯达克 中国金龙指数跌3.55%， 新能源 车企涨跌互现、互联网平台普遍下跌。个股方面，小鹏涨3.03%， 理想汽车 涨0.46%， 蔚来 跌0.2",
      "source": "东方财富资讯",
      "zh": "美股三大指数集体下跌 稀土板块走强 金龙指数跌超3%"
-    },
-    {
-     "title": "SPDR Bridgewater All Weather ETF declares annual distribution of $1.600776",
-     "link": "https://seekingalpha.com/news/4687297-spdr-bridgewater-all-weather-etf-declares-annual-distribution-of-1600776?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 12:16:27 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SPDR Bridgewater All Weather ETF declares annual distribution of $1.600776"
     },
     {
      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
@@ -2304,14 +2312,6 @@ window.INDUSTRY_DATA = {
      "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
      "source": "CNBC",
      "zh": "Google says attacker stole code of Gemini AI models in cyber breach"
-    },
-    {
-     "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-     "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-     "pubDate": "Tue, 29 Dec 2026 16:07:00 GMT",
-     "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-     "source": "MarketWatch",
-     "zh": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year"
     },
     {
      "title": "谷歌圣诞节遭黑客入侵，两款Gemini 4模型代码被盗，硅谷AI安全警报拉响",

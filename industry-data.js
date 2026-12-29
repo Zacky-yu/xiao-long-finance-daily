@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/30 05:50:16",
+ "generated_at": "2026/12/30 06:10:04",
  "recent_days": 7,
  "industries": [
   {
@@ -794,6 +794,22 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
+     "link": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
+     "pubDate": "Tue, 29 Dec 2026 16:00:00 -0600",
+     "summary": "The U.S. strikes on Cuba this Monday prompted a brief spike in oil prices due to the potential for escalation. According to President Trump himself, the strikes aimed at eliminating Cuban drone capabilities without presenting proof of those. According to U.S. Ambassador to the UN Mike Waltz, Cuba pr",
+     "source": "OilPrice",
+     "zh": "分析人士质疑古巴对美国石油和液化天然气出口的威胁"
+    },
+    {
+     "title": "Stella Li Just Called Washington’s Bluff on Building Cars in America",
+     "link": "https://cleantechnica.com/2026/12/29/stella-li-just-called-washingtons-bluff-on-building-cars-in-america/",
+     "pubDate": "Tue, 29 Dec 2026 21:51:40 +0000",
+     "summary": "Two weeks ago, the House of Representatives passed a bill to lock Chinese vehicles and connected software out of the United States until 2042. Lawmakers argued that Beijing posed a national security threat to American highways. On December 16, the Senate unanimously passed an amended version of the ",
+     "source": "CleanTechnica",
+     "zh": "斯特拉·李 (Stella Li) 揭穿了华盛顿关于在美国制造汽车的虚张声势"
+    },
+    {
      "title": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs",
      "link": "https://oilprice.com/Energy/Energy-General/Wars-Cost-Energy-Importers-680-Billion-in-Extra-Fuel-Costs.html",
      "pubDate": "Tue, 29 Dec 2026 15:00:00 -0600",
@@ -840,14 +856,6 @@ window.INDUSTRY_DATA = {
      "summary": "Washington has spent all year choking off Cuba's fuel, and over the past couple of weeks things really started heating up. The U.S. rolled out new sanctions, including on companies bringing solar panels to the island, then on Christmas Eve President Donald Trump was calling Cuba a failed nation, and",
      "source": "OilPrice",
      "zh": "美国袭击哈瓦那后古巴接下来会发生什么？"
-    },
-    {
-     "title": "The Trillion-Dollar Race to Fix the World’s Power Grids",
-     "link": "https://oilprice.com/Energy/Energy-General/The-Trillion-Dollar-Race-to-Fix-the-Worlds-Power-Grids.html",
-     "pubDate": "Tue, 29 Dec 2026 12:00:00 -0600",
-     "summary": "Electrical grids around the globe continue to suffer from transmission losses due to inefficiencies and underinvestment in upgrades, resulting in significant power losses during delivery. Transmission losses are the electrical energy lost, mostly as heat, as power travels across the grid. These loss",
-     "source": "OilPrice",
-     "zh": "修复世界电网的万亿美元竞赛"
     },
     {
      "title": "The Order Book Behind Canada’s Factory-Built Housing",
@@ -962,14 +970,6 @@ window.INDUSTRY_DATA = {
      "zh": "埃隆·马斯克 (Elon Musk) 2011 年对比亚迪的搞笑言论"
     },
     {
-     "title": "Tech Development at Toyota: Batteries & Powertrains",
-     "link": "https://cleantechnica.com/2026/12/28/tech-development-at-toyota-batteries-powertrains/",
-     "pubDate": "Tue, 29 Dec 2026 04:53:58 +0000",
-     "summary": "At briefings held for European and U.S. investors from September to November, Toyota presented the development status of the core technologies bringing its multi-pathway approach to life—spanning battery electric vehicles (BEVs) and next-generation batteries, hybrid electric vehicles (HEVs), and fue",
-     "source": "CleanTechnica",
-     "zh": "丰田的技术开发：电池和动力系统"
-    },
-    {
      "title": "In 2026, Americans soured on data centers and their energy demands",
      "link": "https://www.canarymedia.com/articles/data-centers/americans-soured-on-data-centers",
      "pubDate": "Mon, 28 Dec 2026 03:30:00 -0500",
@@ -1063,7 +1063,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 09:30:00 +0000",
      "summary": "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why.",
      "source": "STAT News",
-     "zh": "STAT+：随着健康人工智能在 2026 年爆发，研究人员如何用证据迎接这一时刻"
+     "zh": "STAT+：随着健康人工智能在 2026 年爆发，研究人员如何用证据来应对这一时刻"
     },
     {
      "title": "3 questions about drug and addiction policy to watch",
@@ -1162,6 +1162,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Successful spacewalk complete; replacement coolant pump up and running",
+     "link": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
+     "pubDate": "Tue, 29 Dec 2026 22:00:53 +0000",
+     "summary": "he spacewalkers ran into problem disconnecting a broken 780-pound ammonia coolant pump during their first outing on Christmas Eve and finally managed to install a replacement pump Sunday. During Tuesday's excursion, they successfully re-connected ammonia coolant lines to the new pump, clearing the w",
+     "source": "Spaceflight Now",
+     "zh": "太空行走成功完成；更换冷却剂泵启动并运行"
+    },
+    {
      "title": "As it happened: Third spacewalk to complete repairs to space station cooling system",
      "link": "https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/",
      "pubDate": "Tue, 29 Dec 2026 21:47:58 +0000",
@@ -1183,7 +1191,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 20:11:35 +0000",
      "summary": "On Dec. 29, 1777, Captain James Cook observed an annular solar eclipse, also known as a ring of fire in the sky. Here's why it mattered.",
      "source": "Space.com",
-     "zh": "在太空的这一天！ 1777 年 12 月 29 日：詹姆斯·库克船长在寻找西北航道时观察到日环食"
+     "zh": "在太空的这一天！ 1777 年 12 月 29 日：詹姆斯·库克船长在寻找西北航道时观测到日环食"
     },
     {
      "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
@@ -1351,15 +1359,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
      "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "美国宇航局在文件中概述了从月球基地到火星的计划；确定月球探索的技术差距"
-    },
-    {
-     "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
-     "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
-     "pubDate": "Thu, 24 Dec 2026 13:35:32 +0000",
-     "summary": "Two astronauts floated outside the International Space Station Thursday for an urgent Christmas Eve spacewalk, the first of at least two needed to replace an ammonia pump that failed Monday, shutting down one of two coolant loops that are used to keep the lab's electronics from overheating.",
-     "source": "Spaceflight Now",
-     "zh": "卡住的冷却剂管路连接器将扳手扔进太空行走时间线"
+     "zh": "美国宇航局在文件中概述了月球基地到火星的计划；确定月球探索的技术差距"
     },
     {
      "title": "Top 5 of 2026: National Security",
@@ -1471,7 +1471,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 09:43:10 -0500",
      "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
      "source": "BleepingComputer",
-     "zh": "不到 10% 的用户使用隐藏的 Claude Code 数据收集器"
+     "zh": "不到 10% 的用户使用隐藏的克劳德代码数据收集器"
     },
     {
      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
@@ -1602,12 +1602,28 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "A US judge blocks the CFTC&apos;s approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures (Douglas Gillison/Reuters)",
+     "link": "https://www.techmeme.com/261229/p20#a261229p20",
+     "pubDate": "Tue, 29 Dec 2026 17:00:46 -0500",
+     "summary": "Douglas Gillison / Reuters : A US judge blocks the CFTC's approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures &nbsp; &mdash;&nbsp; A federal judge in Manhattan on Tuesday blocked US regulators' decision last month to allow the ",
+     "source": "Techmeme",
+     "zh": "一位美国法官阻止 CFTC 批准 Kalshi、Bitnomial 和 Coinbase 上的单一股票永续合约，称 CFTC 非法地将它们错误分类为期货（Douglas Gillison/路透社）"
+    },
+    {
+     "title": "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password (glib*hit)",
+     "link": "https://www.techmeme.com/261229/p19#a261229p19",
+     "pubDate": "Tue, 29 Dec 2026 16:50:00 -0500",
+     "summary": "glib*hit : Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password &nbsp; &mdash;&nbsp; For 26 years, any user on most Linux systems could pick the character set su uses for its error messages.",
+     "source": "Techmeme",
+     "zh": "研究人员详细介绍了一个现已修补的 26 年之久的 glibc 错误，该错误可让本地用户利用 UTF-7 文本编码无需密码即可在主要 Linux 发行版上获得 root 权限 (glib*hit)"
+    },
+    {
      "title": "At an event this summer, Alexandr Wang said AI will create \"incredible abundance\", build better businesses than humans, show \"capitalism is a false aim\", more (Cade Metz/New York Times)",
      "link": "https://www.techmeme.com/261229/p18#a261229p18",
      "pubDate": "Tue, 29 Dec 2026 16:15:04 -0500",
      "summary": "Cade Metz / New York Times : At an event this summer, Alexandr Wang said AI will create &ldquo;incredible abundance&rdquo;, build better businesses than humans, show &ldquo;capitalism is a false aim&rdquo;, more &nbsp; &mdash;&nbsp; In unsparing and at times offensive terms, the 29-year-old executiv",
      "source": "Techmeme",
-     "zh": "在今年夏天的一次活动中，亚历山大·王表示人工智能将创造“令人难以置信的丰富”，建立比人类更好的企业，表明“资本主义是一个错误的目标”等等（凯德·梅茨/纽约时报）"
+     "zh": "在今年夏天的一次活动中，亚历山大·王表示人工智能将创造“令人难以置信的丰富”，建立比人类更好的企业，表明“资本主义是一个错误的目标”等等（Cade Metz/纽约时报）"
     },
     {
      "title": "Ask HN: Best short but information dense books?",
@@ -1629,7 +1645,7 @@ window.INDUSTRY_DATA = {
      "title": "BamboUI: C++20 UI Framework",
      "link": "https://bamboui.art/",
      "pubDate": "Tue, 29 Dec 2026 20:45:35 +0000",
-     "summary": "Article URL: https://bamboui.art/ Comments URL: https://news.ycombinator.com/item?id=51109699 Points: 6 # Comments: 2",
+     "summary": "Article URL: https://bamboui.art/ Comments URL: https://news.ycombinator.com/item?id=51109699 Points: 7 # Comments: 2",
      "source": "Hacker News",
      "zh": "BamboUI：C++20 UI 框架"
     },
@@ -1645,7 +1661,7 @@ window.INDUSTRY_DATA = {
      "title": "3D globe showing where 12,000 movies were filmed",
      "link": "https://tenthrow.com/places/",
      "pubDate": "Tue, 29 Dec 2026 20:41:26 +0000",
-     "summary": "Article URL: https://tenthrow.com/places/ Comments URL: https://news.ycombinator.com/item?id=51109651 Points: 13 # Comments: 3",
+     "summary": "Article URL: https://tenthrow.com/places/ Comments URL: https://news.ycombinator.com/item?id=51109651 Points: 17 # Comments: 8",
      "source": "Hacker News",
      "zh": "3D 地球仪显示 12,000 部电影的拍摄地"
     },
@@ -1653,7 +1669,7 @@ window.INDUSTRY_DATA = {
      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
      "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
      "pubDate": "Tue, 29 Dec 2026 20:17:47 +0000",
-     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 49 # Comments: 9",
+     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 61 # Comments: 9",
      "source": "Hacker News",
      "zh": "ConfusedTCP：默认配置下的 Linux 远程内核内存损坏"
     },
@@ -1661,7 +1677,7 @@ window.INDUSTRY_DATA = {
      "title": "5.4M Solar Panels",
      "link": "https://tech.marksblogg.com/american-solar-farms-v3.html",
      "pubDate": "Tue, 29 Dec 2026 20:13:52 +0000",
-     "summary": "Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html Comments URL: https://news.ycombinator.com/item?id=51109261 Points: 30 # Comments: 4",
+     "summary": "Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html Comments URL: https://news.ycombinator.com/item?id=51109261 Points: 35 # Comments: 4",
      "source": "Hacker News",
      "zh": "540万块太阳能电池板"
     },
@@ -1669,7 +1685,7 @@ window.INDUSTRY_DATA = {
      "title": "A 26-year-old glibc bug that gives you root without a password",
      "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
      "pubDate": "Tue, 29 Dec 2026 20:01:30 +0000",
-     "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 235 # Comments: 60",
+     "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 289 # Comments: 81",
      "source": "Hacker News",
      "zh": "一个 26 年的 glibc bug 让你无需密码即可获得 root 权限"
     },
@@ -1746,28 +1762,12 @@ window.INDUSTRY_DATA = {
      "zh": "得益于浸有水凝胶的海绵，鸡蛋能够从 13 米高处跌落幸存"
     },
     {
-     "title": "Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon (Loren Grush/Bloomberg)",
-     "link": "https://www.techmeme.com/261229/p14#a261229p14",
-     "pubDate": "Tue, 29 Dec 2026 12:45:00 -0500",
-     "summary": "Loren Grush / Bloomberg : Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon &nbsp; &mdash;&nbsp; SpaceX is requesting permission from the US government to launch a new satellite network around th",
-     "source": "Techmeme",
-     "zh": "备案：SpaceX 寻求 FCC 批准发射 Lunarlink，这是一个由 605 颗卫星组成的星座，为月球及其附近的操作提供通信服务（Loren Grush/彭博社）"
-    },
-    {
      "title": "国企改革的稀缺资源不是资本",
      "link": "https://www.huxiu.com/article/4918228.html?f=rss",
      "pubDate": "Wed, 30 Dec 2026 01:30:32 +0800",
      "summary": "本文来自微信公众号： 路演时间 ，作者：马建伟 2026年12月，\"多家央国企股价跌入1元区、国资委出手\"进入热榜，短视频端随即出现\"大利好\"式解读。国资委在健全中央企业常态化稳市机制的答问里提出，下一步将指导中国诚通、中国国新和具备条件的中央企业用好用足股票回购增持贷款；其中与本文问题直接相关的一项，是\"因稳市工作对经济效益、资产负债率等考核指标产生负面影响的，在考核评价中予以剔除\"，以及按规定程序的容错免责。需先界定其性质：这是答问中提出的推进安排，并非已落地的三项独立政策。 截至12月29日收盘，据第一财经按Wind企业所有制口径统计，沪深两市2元以下个股160只，创年内新高；其中民营企",
      "source": "虎嗅",
      "zh": "国企改革的稀缺资源不是资本"
-    },
-    {
-     "title": "Claude Desktop&apos;s Umber Finch is the second undisclosed tracker Anthropic pulled after a backlash in 2026; in July, it removed a tool to identify users in China (Axios)",
-     "link": "https://www.techmeme.com/261229/p13#a261229p13",
-     "pubDate": "Tue, 29 Dec 2026 11:50:01 -0500",
-     "summary": "Axios : Claude Desktop's Umber Finch is the second undisclosed tracker Anthropic pulled after a backlash in 2026; in July, it removed a tool to identify users in China &nbsp; &mdash;&nbsp; Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surve",
-     "source": "Techmeme",
-     "zh": "Claude Desktop 的 Umber Finch 是 Anthropic 在 2026 年遭遇强烈反对后撤下的第二个未公开的追踪器； 7 月，它删除了一个识别中国用户身份的工具（Axios）"
     },
     {
      "title": "Why nuclear startups are supersizing their small modular reactors",
@@ -1850,6 +1850,46 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Samsung Galaxy Fit4 official-looking renders leak in all three colors",
+     "link": "https://www.gsmarena.com/samsung_galaxy_fit4_officiallooking_renders_leak_in_all_three_colors-news-76099.php",
+     "pubDate": "Tue, 29 Dec 2026 23:03:02 +0100",
+     "summary": "Legendary leaker Evan Blass has shared official-looking images of the Samsung Galaxy Fit4, showing the fitness band from every angle in black, silver with a white strap, and green. We first saw the Fit4 in leaked renders back in October, and the design will look familiar to anyone who has seen its p",
+     "source": "GSMArena",
+     "zh": "三星 Galaxy Fit4 三种颜色的官方外观渲染图泄露"
+    },
+    {
+     "title": "AirPods Pro 3 update bug is filling phone storage with gigabytes of duplicate downloads",
+     "link": "https://www.androidauthority.com/airpods-update-bug-3750787/",
+     "pubDate": "Tue, 29 Dec 2026 22:01:03 +0000",
+     "summary": "A bad update version number is causing storage to fill up with unnecessary downloads.",
+     "source": "Android Authority",
+     "zh": "AirPods Pro 3 更新错误导致手机存储空间被重复下载填满"
+    },
+    {
+     "title": "Google is killing Camera Coach on Pixel phones because not enough people used it",
+     "link": "https://www.androidauthority.com/google-killing-camera-coach-pixel-phones-3750531/",
+     "pubDate": "Tue, 29 Dec 2026 22:00:10 +0000",
+     "summary": "Camera Coach was introduced alongside the Pixel 10 series, but Google has now decided to ditch it.",
+     "source": "Android Authority",
+     "zh": "谷歌正在取消 Pixel 手机上的 Camera Coach，因为没有足够多的人使用它"
+    },
+    {
+     "title": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera",
+     "link": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach/",
+     "pubDate": "Tue, 29 Dec 2026 22:00:00 +0000",
+     "summary": "After introducing in 2025 , Google is removing Camera Coach from the Pixel 10 and Pixel 11 in January 2027. more…",
+     "source": "9to5Google",
+     "zh": "谷歌从 Pixel 10 和 11 相机中删除“Camera Coach”"
+    },
+    {
+     "title": "YouTube Music’s crossfade rollout appears to have hit a snag",
+     "link": "https://www.androidauthority.com/youtube-music-crossfade-disappearing-3750774/",
+     "pubDate": "Tue, 29 Dec 2026 21:54:54 +0000",
+     "summary": "Google may need more time to get song transitions right.",
+     "source": "Android Authority",
+     "zh": "YouTube Music 的交叉淡入淡出功能似乎遇到了障碍"
+    },
+    {
      "title": "WhatsApp testing easier way to find recent photos, videos and links on iPhone",
      "link": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/",
      "pubDate": "Tue, 29 Dec 2026 21:16:50 +0000",
@@ -1927,7 +1967,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 20:02:02 +0100",
      "summary": "The Motorola Razr Flex 27, Moto’s first wide foldable, will debut at CES 2027. In the meantime, the phone has leaked numerous times – we can add another mark to the tally as the Flex just appeared on eBay Italy. The listing is for a 12/512GB Moto Razr Flex 27 and is priced at €1,796. Of course, this",
      "source": "GSMArena",
-     "zh": "摩托罗拉 Razr Flex 27 提前在 eBay 上架"
+     "zh": "摩托罗拉 Razr Flex 27 提前在 eBay 上上市"
     },
     {
      "title": "These 5 MacBook Pro settings can help boost your productivity",
@@ -2018,14 +2058,6 @@ window.INDUSTRY_DATA = {
      "zh": "动手实践：这款 MagSafe 配件优化了您的 iPhone 充电方式 [视频]"
     },
     {
-     "title": "Nothing CEO gives Apple credit for the wide foldable trend, claims rivals rushed their products",
-     "link": "https://www.androidauthority.com/nothing-ceo-apple-iphone-duo-wide-foldable-copying-3750701/",
-     "pubDate": "Tue, 29 Dec 2026 17:02:54 +0000",
-     "summary": "Pei claims Apple’s own supply chain cost it a head start.",
-     "source": "Android Authority",
-     "zh": "首席执行官没有对苹果的可折叠趋势大加赞赏，声称竞争对手抢先推出了他们的产品"
-    },
-    {
      "title": "Pixel Watch 5 long-term review: Maybe this ain’t for me anymore [Video]",
      "link": "https://9to5google.com/2026/12/29/pixel-watch-5-long-term-review-maybe-this-aint-for-me-anymore-video/",
      "pubDate": "Tue, 29 Dec 2026 17:00:00 +0000",
@@ -2047,15 +2079,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 16:55:00 +0000",
      "summary": "Google Health’s new breathing quality metric is promised to come to Fitbit Air eventually and, as it turns out, trackers are already collecting this data. more…",
      "source": "9to5Google",
-     "zh": "Fitbit Air 已经在 Google Health 支持之前跟踪您的呼吸质量统计数据"
-    },
-    {
-     "title": "Samsung wants to make Galaxy phones smarter, but our readers just want them to last longer",
-     "link": "https://www.androidauthority.com/samsung-galaxy-upgrade-priorities-poll-results-3750689/",
-     "pubDate": "Tue, 29 Dec 2026 16:30:29 +0000",
-     "summary": "Better trade-in deals could go a long way too.",
-     "source": "Android Authority",
-     "zh": "三星希望让 Galaxy 手机变得更智能，但我们的读者只是希望它们的使用寿命更长"
+     "zh": "Fitbit Air 已在 Google Health 支持之前跟踪您的呼吸质量统计数据"
     },
     {
      "title": "Galaxy S27 Ultra’s replacement for missing 3x telephoto camera sounds bad",
@@ -2064,30 +2088,6 @@ window.INDUSTRY_DATA = {
      "summary": "Samsung’s Galaxy S27 Ultra is bringing some notable changes, but one of those is the removal of its 3x telephoto camera and the replacement, according to one leaker, sounds pretty… bad . more…",
      "source": "9to5Google",
      "zh": "Galaxy S27 Ultra 替换缺失的 3 倍长焦摄像头听起来很糟糕"
-    },
-    {
-     "title": "This slim but mighty magnetic Qi2 power bank is over $45 off",
-     "link": "https://9to5google.com/2026/12/29/baseus-qi2-slim-battery-goes-on-sale/",
-     "pubDate": "Tue, 29 Dec 2026 16:16:07 +0000",
-     "summary": "Since Qi2 gained support on newer Android devices, and with Pixel devices having built-in magnetic support, slim magnetic battery packs have easily become an essential accessory. One of our favorite Qi2 battery choices just went on sale. more…",
-     "source": "9to5Google",
-     "zh": "这款纤薄但功能强大的磁性 Qi2 移动电源优惠超过 45 美元"
-    },
-    {
-     "title": "One UI 9.5 to get Suggest framing and Multi-select for text in photos",
-     "link": "https://www.gsmarena.com/one_ui_95_to_get_suggest_framing_and_multiselect_for_text_in_photos-news-76092.php",
-     "pubDate": "Tue, 29 Dec 2026 16:41:02 +0100",
-     "summary": "Samsung started the One UI 9.5 beta program for the S26 series last month and has been working on testing out new features since. Here are two more features: Suggest framing for the camera and Multi-select for copying text from photos. These features don’t actually work yet, but they were spotted in",
-     "source": "GSMArena",
-     "zh": "一个 UI 9.5 可获取照片中文本的建议取景和多选功能"
-    },
-    {
-     "title": "Google Gemini could soon let you send files over Quick Share",
-     "link": "https://www.androidauthority.com/google-gemini-quick-share-files-apk-teardown-3750654/",
-     "pubDate": "Tue, 29 Dec 2026 14:50:54 +0000",
-     "summary": "This file sharing solution could let you send up to 10 files.",
-     "source": "Android Authority",
-     "zh": "Google Gemini 很快就能让你通过 Quick Share 发送文件"
     }
    ]
   },
@@ -2098,12 +2098,100 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "美国至12月25日当周API原油库存报850.8万桶",
-     "link": "https://finance.eastmoney.com/news/1351,202612303967286853.html",
-     "pubDate": "Wed, 30 Dec 2026 05:42:24 +0800",
-     "summary": "美国至12月25日当周API原油库存报850.8万桶。 （文章来源：财联社）",
+     "title": "SureNano Science CFO resigns",
+     "link": "https://seekingalpha.com/news/4687361-surenano-science-cfo-resigns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 17:06:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "SureNano Science 首席财务官辞职"
+    },
+    {
+     "title": "J-Long Group Limited 1H 2027 GAAP EPS of $0.77, revenue of $21.77M",
+     "link": "https://seekingalpha.com/news/4687360-j-long-group-limited-1h-2027-gaap-eps-of-0_77-revenue-of-21_77m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 17:01:27 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "J-Long Group Limited 2027 年上半年 GAAP 每股收益为 0.77 美元，收入为 2,177 万美元"
+    },
+    {
+     "title": "Concord Medical 1H 2026 GAAP EPS of -$0.20",
+     "link": "https://seekingalpha.com/news/4687358-concord-medical-1h-2026-gaap-eps-of-0_20?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 16:59:23 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Concord Medical 2026 年上半年 GAAP 每股收益 - 0.20 美元"
+    },
+    {
+     "title": "以决战决胜姿态推进“北转型”，宝山“百日攻坚”成效显现",
+     "link": "https://finance.eastmoney.com/news/1355,202612303967288717.html",
+     "pubDate": "Wed, 30 Dec 2026 05:55:04 +0800",
+     "summary": "今年四季度以来，宝山转型发展接连落子。10月31日， 高铁 宝山站主体结构封顶 ，全面转入 钢结构 安装、机电安装及装饰装修阶段；11月6日， 吴淞创新城启动区控详规划正式获批 ；12月9日， 罗泾港区集装箱码头改造二期取得《 港口 经营许可证》 ，同步获批危险货物 港口 作业资质……一连串标志性节点，密集落在宝山这座老工业基地的版图上。 这些重大进展，发生在宝山区推进落实年度重点工作“百日攻坚”的进程中。今年9月22日，距离2026年结束还有整整一百天，宝山区委发出“ 大干一百天、冲刺全年胜 ”的动员令，集中实施20项重点攻坚任务。三个多月来，各项攻坚任务迎来进展：一批重点指标持续向好，一批",
      "source": "东方财富股票",
-     "zh": "美国至12月25日当周API原油库存报850.8万桶"
+     "zh": "以决战决胜姿态推进“北转型”，宝山“百日攻坚”成效显现"
+    },
+    {
+     "title": "光模块涨价？多家A股公司回应！",
+     "link": "https://stock.eastmoney.com/news/11215,202612293967166062.html",
+     "pubDate": "Wed, 30 Dec 2026 05:54:51 +0800",
+     "summary": "针对近期光模块价格上涨消息，有光模块上市公司向记者承认涨价，近期上游物料持续紧张，同时正在推动国产芯片验证进程。 另据记者获悉， 电子 分销商最新并未收到相关DSP涨价函，而产业链正在加速扩产，保障产能供应。12月29日，A股光模块板块反弹， 中际旭创 和 剑桥科技 均上涨超3%。 有上市公司确认涨价 消息显示，由于高速数字信号处理器（DSP）等核心物料紧缺， 800G光模块涨价10%，1.6T光模块涨价25%至30% 。对此，A股二线光模块上市公司向记者确认近期光模块有涨价，但不能确认具体涨幅。 “DSP等核心物料一直都很紧缺，近期供应链未发生重大变化。”前述上市公司向记者表示。 其他同行上",
+     "source": "东方财富股票",
+     "zh": "光模块涨价？多家A股公司回应！"
+    },
+    {
+     "title": "美国联邦航空管理局：将展开调查 并发布图森国际机场事件的初步情况",
+     "link": "https://finance.eastmoney.com/news/1351,202612303967288123.html",
+     "pubDate": "Wed, 30 Dec 2026 05:53:58 +0800",
+     "summary": "美国联邦航空管理局：将展开调查，并发布图森国际 机场 事件的初步情况。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国联邦航空管理局：将展开调查 并发布图森国际机场事件的初步情况"
+    },
+    {
+     "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+     "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+     "pubDate": "Tue, 29 Dec 2026 21:53:43 GMT",
+     "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+     "source": "CNBC",
+     "zh": "众议院民主党人要求马斯克、阿莫代、奥尔特曼、扎克伯格在二月份作证"
+    },
+    {
+     "title": "经济日报财经早餐【12月30日星期三】",
+     "link": "https://finance.eastmoney.com/news/1350,202612303967288091.html",
+     "pubDate": "Wed, 30 Dec 2026 05:53:32 +0800",
+     "summary": "■ 全国人大常委会会议29日听取十四届全国人大四次会议代表建议、批评和意见办理情况的报告。报告显示，十四届全国人大四次会议期间，8406件代表建议已全部办理完毕并答复代表。 ■ 29日，2026年全国人大常委会备案审查“成绩单”发布：全国人大常委会办公厅一年来收到报送备案的法规、司法解释等规范性文件3376件，全国人大常委会法工委收到公民、组织提出的审查建议3834件。 ■ 日前，中央军委印发通报，对10个全军军事训练先进单位和20名全军军事训练先进个人予以表彰。 ■ 财政部、国家发展改革委、工业和信息化部等六部门近日联合发布《关于延续并优化实施财政金融协同促内需政策有关工作的通知》，助力激发",
+     "source": "东方财富股票",
+     "zh": "经济日报财经早餐【12月30日星期三】"
+    },
+    {
+     "title": "Sumitomo Mitsui Financial 1H GAAP EPS of ¥96.28",
+     "link": "https://seekingalpha.com/news/4687357-sumitomo-mitsui-financial-1h-gaap-eps-of-9628?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 16:53:16 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "三井住友金融 1H GAAP EPS 为 96.28 日元"
+    },
+    {
+     "title": "伊朗官员告诉古巴人：不要害怕美国，美军“极其懦弱”且“比他们声称的要弱”，古巴主力部队应该勇敢而坚定地站出来",
+     "link": "https://finance.eastmoney.com/news/11798,202612303967287839.html",
+     "pubDate": "Wed, 30 Dec 2026 05:52:21 +0800",
+     "summary": "综合 CNN等多家媒体报道，在华盛顿对哈瓦那发动袭击后，一名伊朗高级官员告诉“勇敢的古巴人民”不要害怕美国，同时称美军“软弱”且“懦弱”。 “我对勇敢的古巴人民的建议是：不要被吓倒。不要害怕。勇敢地站稳脚跟。在这个领域坚守阵地。站出来，表达你们的支持。”伊朗议会国家安全委员会主席、颇具影响力的阿齐兹说道。 阿齐兹周一在其 X 账户上发布的一段视频采访中表示，美军“极其懦弱”且“比他们声称的要弱”。 阿齐兹告诉伊朗国家广播电视台IRIB：“古巴主力部队不应该感到害怕。他们应该勇敢而坚定地站出来。” 不久前，伊朗常驻联合国副代表戈拉姆侯赛因·达尔齐在联合国安理会表示，美国对古巴的袭击“绝对没有任何",
+     "source": "东方财富股票",
+     "zh": "伊朗官员告诉古巴人：不要害怕美国，美军“极其懦弱”且“比他们声称的要弱”，古巴主力部队应该勇敢而坚定地站出来"
+    },
+    {
+     "title": "DocGo stock plunges on 1-for-10 reverse stock split",
+     "link": "https://seekingalpha.com/news/4687356-docgo-stock-plunges-on-1-for-10-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 16:51:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "DocGo 股票因 1-10 反向股票分割而暴跌"
+    },
+    {
+     "title": "两架F-16战机在美国亚利桑那州一机场发生碰撞并起火",
+     "link": "https://stock.eastmoney.com/news/1768,202612303967287562.html",
+     "pubDate": "Wed, 30 Dec 2026 05:49:35 +0800",
+     "summary": "当地时间12月29日获悉，两架美国空军F-16战斗机当天在亚利桑那州图森国际 机场 发生碰撞，随后起火，两名飞行员均安全。目前尚无人员伤亡报告，事故造成的飞机损毁程度仍不明确。 图森国际 机场 与亚利桑那州国民警卫队第162联队共用 机场 跑道及相关设施。该部队驻扎于机场旁的莫里斯空军国民警卫队基地，主要承担F-16战斗机飞行员训练任务。 目前，事故具体原因及两架战机的受损情况尚未公布，相关部门预计将进一步调查。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "两架F-16战机在美国亚利桑那州一机场发生碰撞并起火"
     },
     {
      "title": "GEE Group GAAP EPS of -$3.81, revenue of $21.74M",
@@ -2112,78 +2200,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "GEE Group GAAP 每股收益 - 3.81 美元，收入 2,174 万美元"
-    },
-    {
-     "title": "DMG Blockchain Solutions Inc. FY 2026 GAAP EPS of -C$0.07, revenue of C$29.69M",
-     "link": "https://seekingalpha.com/news/4687344-dmg-blockchain-solutions-inc-fy-2026-gaap-eps-of--c007-revenue-of-c2969m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 16:38:52 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "DMG Blockchain Solutions Inc. 2026 财年 GAAP 每股收益为 -0.07 加元，收入为 2,969 万加元"
-    },
-    {
-     "title": "Kayne Power Equity ETF declares $0.06 dividend",
-     "link": "https://seekingalpha.com/news/4687354-kayne-power-equity-etf-declares-0_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 16:37:26 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Kayne Power 股票 ETF 宣布派息 0.06 美元"
-    },
-    {
-     "title": "Kayne Energy Equity ETF declares $0.105 dividend",
-     "link": "https://seekingalpha.com/news/4687353-kayne-energy-equity-etf-declares-0_105-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 16:36:51 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Kayne Energy Equity ETF 宣布派息 0.105 美元"
-    },
-    {
-     "title": "Anavex Life Sciences GAAP EPS of -$0.20",
-     "link": "https://seekingalpha.com/news/4687352-anavex-life-sciences-gaap-eps-of-0_20?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 16:35:23 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Anavex 生命科学 GAAP 每股收益 - 0.20 美元"
-    },
-    {
-     "title": "消息人士透露：美国总统特朗普去年获悉一项以色列情报结论 称古巴已从伊朗接收无人机",
-     "link": "https://finance.eastmoney.com/news/1351,202612303967286972.html",
-     "pubDate": "Wed, 30 Dec 2026 05:33:43 +0800",
-     "summary": "消息人士透露，美国总统特朗普去年获悉一项以色列情报结论，称古巴已从伊朗接收 无人机 。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "消息人士透露：美国总统特朗普去年获悉一项以色列情报结论 称古巴已从伊朗接收无人机"
-    },
-    {
-     "title": "Coinbase等平台“股票永续合约”被叫停！美国法官：风险太大 7天内暂停",
-     "link": "https://stock.eastmoney.com/news/1611,202612303967286671.html",
-     "pubDate": "Wed, 30 Dec 2026 05:33:24 +0800",
-     "summary": "12月29日周二，美国曼哈顿联邦法官发布禁令，临时叫停了商品 期货 交易委员会（CFTC）此前批准的单只股票“永续合约”交易 ，直接波及预测市场平台Kalshi、加密货币交易所Coinbase以及Kraken旗下的Bitnomial。 裁决要求相关平台在七天内暂停此类合约的交易，直至诉讼有进一步结果。 受此消息影响，Coinbase股价周二一度跌超3%，尾盘收窄跌幅，最终仍收跌1.71%。 提起或支持诉讼的传统金融交易所迎来小幅上涨，其中 芝加哥期权交易所 （Cboe）股价上涨1.0%，芝加哥商品交易所集团（CME Group）股价上涨0.6%。 美国地区法官Lorna Schofield在裁",
-     "source": "东方财富股票",
-     "zh": "Coinbase等平台“股票永续合约”被叫停！美国法官：风险太大 7天内暂停"
-    },
-    {
-     "title": "苹果初步批准三星显示M17 OLED材料套装 拟用于iPhone 20周年款",
-     "link": "https://stock.eastmoney.com/news/1611,202612303967286558.html",
-     "pubDate": "Wed, 30 Dec 2026 05:33:23 +0800",
-     "summary": "苹果 已初步批准三星显示（Samsung Display）专为2027年iPhone 20周年纪念机型开发的下一代 OLED 材料套装“M17”。 12月29日，据韩国媒体The Elec报道，此次批准仅涵盖用于制造 OLED 面板 的化学材料。 成品 面板 的最终量产审批预计将于2027年5月至6月进行，届时 苹果 将对画面质量、功耗、耐用性及可靠性进行全面评估。 通常情况下， OLED 面板 在量产前一至两个月才会获得客户最终签字确认。 作为iPhone 18 Pro所使用的M16材料的继任者，M17的核心升级在于绿色发光层的技术重构。 这一材料变更不仅关系到20周年款旗舰机型的显示竞争力",
-     "source": "东方财富股票",
-     "zh": "苹果初步批准三星显示M17 OLED材料套装 拟用于iPhone 20周年款"
-    },
-    {
-     "title": "史无前例！美国五大AI巨头CEO首次同台 2月9日直面民主党主导的国会“烤问”",
-     "link": "https://stock.eastmoney.com/news/1611,202612303967286449.html",
-     "pubDate": "Wed, 30 Dec 2026 05:33:23 +0800",
-     "summary": "美国五大前沿 人工智能 企业掌门人将于2月9日首次同台出席众议院能源和商业委员会听证会，标志着即将在明年1月掌控参众两院的民主党正式拉开强化AI监管的序幕。 12月29日周二，据彭博报道，即将出任众议院能源和商业委员会主席的民主党众议员Frank Pallone在发出的信函和声明中确认， SpaceX 首席执行官马斯克、OpenAI首席执行官Sam Altman、 Anthropic 首席执行官Dario Amodei、谷歌首席执行官Sundar Pichai以及Meta首席执行官扎克伯格已同意自愿出席作证，无需国会发出传票。 此举释放出明确信号，国会民主党人正计划对AI模型开发商采取比特朗普",
-     "source": "东方财富股票",
-     "zh": "史无前例！美国五大AI巨头CEO首次同台 2月9日直面民主党主导的国会“烤问”"
-    },
-    {
-     "title": "英伟达AI霸权松动：谷歌预计明年芯片产量追平 客户转向谷歌和AMD 黄仁勋麻烦继续",
-     "link": "https://stock.eastmoney.com/news/1611,202612303967286359.html",
-     "pubDate": "Wed, 30 Dec 2026 05:33:22 +0800",
-     "summary": "黄仁勋突然辞职又重返 英伟达 CEO岗位一个月后，这家 AI芯片 巨头正面临来自自身最大客户的日益激烈的竞争，而黄仁勋本人在华盛顿的政治麻烦仍在持续。 据路透社12月29日报道，两名知情人士透露， 谷歌预计，2027年其在 台积电 等芯片代工厂的 AI芯片 产量将与 英伟达 大致持平。 作为 英伟达 的大客户之一，谷歌正加速向自有 数据中心 以外的客户销售自研 AI芯片 。 另一名知情人士透露， 英伟达的另一大客户Meta近期已同意 租赁 谷歌与黑石支持的合资企业Crux AI所掌握的2027年大部分谷歌张量处理器（TPU）算力。 多年来，英伟达凭借在AI计算领域的主导地位，对客户拥有极强的议",
-     "source": "东方财富股票",
-     "zh": "英伟达AI霸权松动：谷歌预计明年芯片产量追平 客户转向谷歌和AMD 黄仁勋麻烦继续"
     },
     {
      "title": "Coinbase等平台“股票永续合约”被叫停！美国法官：风险太大，7天内暂停",
@@ -2210,12 +2226,20 @@ window.INDUSTRY_DATA = {
      "zh": "特朗普的古巴袭击对中国的台湾计划意味着什么"
     },
     {
-     "title": "Concord Medical sells Ascendium Group for $4.48M",
-     "link": "https://seekingalpha.com/news/4687349-concord-medical-sells-ascendium-group-for-448m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 16:31:20 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Concord Medical 以 448 万美元出售 Ascendium Group"
+     "title": "东方财富财经早餐 12月30日周三",
+     "link": "https://finance.eastmoney.com/news/1344,202612293967205684.html",
+     "pubDate": "Wed, 30 Dec 2026 05:17:48 +0800",
+     "summary": "每日精选 国务院国资委答记者问 ： 国务院国资委有关负责同志就健全中央企业常态化稳市机制答记者问。有关负责同志表示，下一步，国务院国资委将指导中央企业进一步深化落实《关于支持中央企业控股上市公司股票回购增持的意见》， 将股票回购注销作为市值管理的重要工具和长期性基础性投资者回报安排，在央企控股上市公司股价非理性下跌等情况下积极增持股票 ；指导中央企业提前筹划回购增持预案，健全决策和执行的快速反应机制，提升稳市工作的敏捷度和精准性；持续督导中央企业及控股上市公司积极落实增持 回购计划 ，引导中央企业在稳定资本市场预期、提振投资者信心方面当好表率、作出示范。 此外国务院国资委将指导中国诚通、中国国",
+     "source": "东方财富资讯",
+     "zh": "东方财富财经早餐 12月30日周三"
+    },
+    {
+     "title": "全球市场：美股三大指数收跌 存储、贵金属、加密板块下挫 稀土股延续涨势",
+     "link": "https://stock.eastmoney.com/news/11784,202612303967283745.html",
+     "pubDate": "Wed, 30 Dec 2026 05:15:21 +0800",
+     "summary": "美股市场： 美股三大指数12月29日收盘全线下跌。截至收盘，道琼斯工业平均指数比前一交易日下跌25.98点，收于50455.94点，跌幅为0.05%； 标准普尔 500种股票指数下跌25.57点，收于7393.4点，跌幅为0.34%； 纳斯达克 综合 指数下跌154.3点，收于24936.33点，跌幅为0.61%。 热门科技股普遍下跌， Anthropic 跌超2%， 英伟达 、谷歌、 博通 跌超1%。消息面上，谷歌称其Gemini云端测试环境遭入侵、两款Gemini模型代码被窃取。 存储、 贵金属 、加密矿企跌幅居前， 美光科技 跌超4%， SK海力士 跌超3%， 西部数据 、Circle、",
+     "source": "东方财富资讯",
+     "zh": "全球市场：美股三大指数收跌 存储、贵金属、加密板块下挫 稀土股延续涨势"
     },
     {
      "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
@@ -2226,20 +2250,20 @@ window.INDUSTRY_DATA = {
      "zh": "道琼斯指数和标准普尔 500 指数自 2025 年 4 月以来首次出现“死亡交叉”"
     },
     {
+     "title": "12月30日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
+     "link": "https://finance.eastmoney.com/news/1344,202612293967246666.html",
+     "pubDate": "Wed, 30 Dec 2026 05:10:36 +0800",
+     "summary": "12月30日(星期三)，今日报刊头条主要内容精华如下： 上海证券报 国务院国资委健全中央企业常态化稳市机制 加大回购增持力度 进一步强化考核引领 贯彻落实中央经济工作会议关于“完善资本市场稳市机制，促进资本市场平稳健康发展”要求和国务院常务会议工作部署，国务院国资委配合中国证监会等有关部门，建立健全中央企业常态化稳市机制，积极维护资本市场稳定。 创业板做市商制度落地 稳市力量进一步壮大 科创板优化做市商管理 12月29日，《深圳证券交易所创业板股票做市交易业务细则》（以下简称《做市业务细则》）和《深圳证券交易所创业板股票做市交易业务指南》（以下简称《做市业务指南》）正式发布实施，创业板做市商制",
+     "source": "东方财富资讯",
+     "zh": "12月30日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
+    },
+    {
      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
      "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
      "pubDate": "Tue, 29 Dec 2026 21:08:46 GMT",
      "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
      "source": "CNBC",
      "zh": "谷歌称攻击者在网络漏洞中窃取了 Gemini AI 模型的代码"
-    },
-    {
-     "title": "美股三大指数集体收跌 存储、加密矿企跌幅居前",
-     "link": "https://finance.eastmoney.com/news/1345,202612293967174593.html",
-     "pubDate": "Wed, 30 Dec 2026 05:00:21 +0800",
-     "summary": "美东时间周二，美股三大指数集体下跌，截至收盘，道指跌0.05%，纳指跌0.61%，标普500指数跌0.34%。 热门科技股普遍下跌， Anthropic 跌超2%， 英伟达 、谷歌、 博通 跌超1%。 存储、 贵金属 、加密矿企跌幅居前， 美光科技 跌超4%， SK海力士 跌超3%， 西部数据 、Circle、Robinhood、 泛美白银 跌超2%。 油气能源、 稀土 板块走高， 埃尼石油 、 英国石油 、 康菲石油 涨超1%。 纳斯达克 中国金龙指数收跌3.79%，MAAS跌40.19%，FXHO跌2.82%， 世纪互联 跌5.64%， 哔哩哔哩 跌5.37%， 天演药业 跌4.55%。 ",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数集体收跌 存储、加密矿企跌幅居前"
     },
     {
      "title": "报道：苹果初步批准三星显示M17 OLED材料套装，拟用于iPhone 20周年款",
@@ -2264,14 +2288,6 @@ window.INDUSTRY_DATA = {
      "summary": "黄仁勋突然辞职又重返英伟达CEO岗位一个月后，这家AI芯片巨头正面临来自自身最大客户的日益激烈的竞争，而黄仁勋本人在华盛顿的政治麻烦仍在持续。 据路透社12月29日报道，两名知情人士透露， 谷歌预计，2027年其在台积电等芯片代工厂的AI芯片产量将与英伟达大致持平。 作为英伟达的大客户之一，谷歌正加速向自有数据中心以外的客户销售自研AI芯片。 另一名知情人士透露， 英伟达的另一大客户Meta近期已同意租赁谷歌与黑石支持的合资企业Crux AI所掌握的2027年大部分谷歌张量处理器（TPU）算力。 多年来，英伟达凭借在AI计算领域的主导地位，对客户拥有极强的议价权。如今，随着竞争加剧以及黄仁勋个",
      "source": "华尔街见闻",
      "zh": "英伟达AI霸权松动：谷歌预计明年芯片产量追平，客户转向谷歌和AMD，黄仁勋麻烦继续"
-    },
-    {
-     "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-     "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-     "pubDate": "Tue, 29 Dec 2026 19:01:43 GMT",
-     "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
-     "source": "CNBC",
-     "zh": "众议院民主党人要求马斯克、阿莫代、奥尔特曼、扎克伯格在二月份作证"
     },
     {
      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
@@ -2320,22 +2336,6 @@ window.INDUSTRY_DATA = {
      "summary": "12月29日，财政部发布消息称，为贯彻落实党中央、国务院关于扩大内需的决策部署，充分发挥财政金融协同促内需政策效应，助力激发民间投资，促进居民消费，财政部、国家发展改革委、工业和信息化部、商务部、中国人民银行、金融监管总局联合发布《关于延续并优化实施财政金融协同促内需政策有关工作的通知》（以下简称《通知》）。 根据《通知》，政策在延长实施期限、增加经办机构、拓展支持范围等方面作出优化调整，自20...",
      "source": "经济观察网",
      "zh": "财政部等六部门：延续并优化实施财政金融协同促内需政策"
-    },
-    {
-     "title": "休刊启事",
-     "link": "http://www.eeo.com.cn/2026/1230/1145050.shtml",
-     "pubDate": "Wed, 30 Dec 2026 02:13:20 +0800",
-     "summary": "根据国家有关2027年部分节假日安排的通知和沪深北交易所2027年元旦休市的规定，本报2027年1月1日至1月3日休刊，1月4日恢复正常出报。 本报编辑部",
-     "source": "经济观察网",
-     "zh": "休刊启事"
-    },
-    {
-     "title": "支付破题：商保创新药目录纾解高值药“用不起”困境",
-     "link": "http://www.eeo.com.cn/2026/1230/1145048.shtml",
-     "pubDate": "Wed, 30 Dec 2026 02:13:14 +0800",
-     "summary": "创新药加速上市，支付端却横着一道坎。部分CAR-T（嵌合抗原受体T细胞）细胞疗法、罕见病特效药、阿尔茨海默病创新药等陆续进入临床，费用动辄数十万元、上百万元，患者面临沉重的支付压力。如何让高临床价值药品从“有药可用”走向“患者用得起”，成为多层次医疗保障体系建设的重要课题。 针对这一难题，2025年12月，国家医保局、人力资源社会保障部发布《商业健康保险创新药品目录（2025年）》（以下简称“商保创新药目...",
-     "source": "经济观察网",
-     "zh": "支付破题：商保创新药目录纾解高值药“用不起”困境"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/29 17:09:43",
+ "generated_at": "2026/12/29 17:29:51",
  "recent_days": 7,
  "industries": [
   {
@@ -322,54 +322,6 @@ window.INDUSTRY_DATA = {
      "zh": "上海10万亿参数AI梦想遭遇中国芯片危机"
     },
     {
-     "title": "Pentagon takes CXMT off military list",
-     "link": "https://www.electronicsweekly.com/news/business/pentagon-takes-cxmt-off-military-list-2026-12/",
-     "pubDate": "Tue, 29 Dec 2026 06:14:00 +0000",
-     "summary": "Yesterday the Pentagon took CXMT, the Chinese DRAM supplier, off its 1260H list of designated military suppliers. The main consequence is that US federal agencies and defence contractors can now […] The post Pentagon takes CXMT off military list appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "五角大楼将CXMT从军事名单中删除"
-    },
-    {
-     "title": "Samsung mass producing ISOCELL HPU",
-     "link": "https://www.electronicsweekly.com/news/business/samsung-mass-producing-isocell-hpu-2026-12/",
-     "pubDate": "Tue, 29 Dec 2026 06:11:37 +0000",
-     "summary": "Samsung is in mass production of its largest 200MP mobile camera sensor to date – the ISOCELL HPU. Measuring nearly 1-inch, it is designed to capture substantially more light and […] The post Samsung mass producing ISOCELL HPU appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "三星量产ISOCELL HPU"
-    },
-    {
-     "title": "Elucidating how molecules are accommodated within disordered materials.",
-     "link": "https://www.electronicsweekly.com/news/business/elucidating-how-molecules-are-accommodated-within-disordered-materials-2026-12/",
-     "pubDate": "Tue, 29 Dec 2026 06:05:21 +0000",
-     "summary": "Researchers at Keio University and Kanazawa University have found that when solvent molecules enter the amorphous regions of a polymer, a distinctive X-ray diffraction signal known as the first sharp […] The post Elucidating how molecules are accommodated within disordered materials. appeared first ",
-     "source": "Electronics Weekly",
-     "zh": "阐明分子如何在无序材料中容纳。"
-    },
-    {
-     "title": "Gartner’s Tech Trends",
-     "link": "https://www.electronicsweekly.com/news/business/gartners-tech-trends-for-cios-2026-12/",
-     "pubDate": "Tue, 29 Dec 2026 06:01:18 +0000",
-     "summary": "Organisations have spent the past several years experimenting with AI, deploying agents and modernizing digital capabilities. In 2027, the conversation shifts from adoption to governance. The Gartner Top 10 Strategic […] The post Gartner’s Tech Trends appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Gartner 的技术趋势"
-    },
-    {
-     "title": "New assembly option on Bourns SSD-CANbus and SSD-RS485 Series digital current sensors",
-     "link": "https://www.electronicsweekly.com/news/business/new-assembly-options-on-bourns-ssd-canbus-and-ssd-rs485-series-digital-current-sensors-2026-12/",
-     "pubDate": "Tue, 29 Dec 2026 06:01:11 +0000",
-     "summary": "Bourns has announced a new assembly option for its SSD-CANbus and SSD-RS485 Series digital current sensors, for AEC-Q requirements. The SSD Series sensors are digital DC shunt‑based current sensors that […] The post New assembly option on Bourns SSD-CANbus and SSD-RS485 Series digital current sensor",
-     "source": "Electronics Weekly",
-     "zh": "Bourns SSD-CANbus 和 SSD-RS485 系列数字电流传感器的新装配选项"
-    },
-    {
-     "title": "MO Valve to focus on solid state devices up to 6,000 Mc/s",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/mo-valve-to-focus-on-solid-state-devices-up-to-6000-mc-s-2026-12/",
-     "pubDate": "Tue, 29 Dec 2026 01:01:18 +0000",
-     "summary": "THE arrival of the solid state device on the domestic market has resulted in a concentration by the MO Valve Co. on industrial devices up to a present limit of […] The post MO Valve to focus on solid state devices up to 6,000 Mc/s appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "MO Valve 将专注于速度高达 6,000 Mc/s 的固态器件"
-    },
-    {
      "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
      "link": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
      "pubDate": "Mon, 28 Dec 2026 22:41:38 +0000",
@@ -455,7 +407,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 28 Dec 2026 14:00:34 +0000",
      "summary": "The semiconductor industry’s transition toward artificial intelligence-native engineering has reached another important milestone. On December 9, 2026, ChipAgents announced that it had been named Startup of the Year at the 2026 AspenCore World Electronics Achievement Awards (WEAA), recognizing its t",
      "source": "SemiWiki",
-     "zh": "ChipAgents 被评为年度初创公司：从代理人工智能到半导体工程的未来"
+     "zh": "ChipAgents 被评为年度初创公司：从 Agentic AI 到半导体工程的未来"
     },
     {
      "title": "The Top 5 Semiconductor Stories of 2026",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "Why PDF Solutions should increasingly be valued as infrastructure for autonomous semiconductor manufacturing. Looking Back I first bought shares of PDF Solutions after the company was introduced to me with a simple investment thesis: IYR would cover the company’s overhead, while Gainshare would prov",
      "source": "SemiWiki",
      "zh": "PDF 解决方案：从利基产量提高软件公司到半导体自主权收费站"
+    },
+    {
+     "title": "CEO Interview with Kevin Berghoff of QuantumDiamonds",
+     "link": "https://semiwiki.com/ceo-interviews/377719-ceo-interview-with-kevin-berghoff-of-quantumdiamonds/",
+     "pubDate": "Sun, 27 Dec 2026 16:00:00 +0000",
+     "summary": "Kevin Berghoff is co-founder and CEO of QuantumDiamonds, where he leads commercial strategy, fundraising and partnerships. Before starting the company he was a consultant at McKinsey & Company, advising high-technology companies on growth strategy. He holds a master’s in international management, an",
+     "source": "SemiWiki",
+     "zh": "QuantumDiamonds 首席执行官 Kevin Berghoff 专访"
+    },
+    {
+     "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+     "link": "https://spectrum.ieee.org/analog-ai-chips",
+     "pubDate": "Sat, 26 Dec 2026 15:00:02 +0000",
+     "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI i",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "高耗能数据中心将于 2027 年迎来模拟芯片"
+    },
+    {
+     "title": "What Do You Want to Build This Holiday?",
+     "link": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
+     "pubDate": "Thu, 24 Dec 2026 17:16:22 +0000",
+     "summary": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp. The post What Do You Want to Build This Holiday? appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "这个假期你想做什么？"
+    },
+    {
+     "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+     "link": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
+     "pubDate": "Thu, 24 Dec 2026 12:05:53 +0000",
+     "summary": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared",
+     "source": "EE Times",
+     "zh": "西班牙科技投资主管概述了光子学战略"
+    },
+    {
+     "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
+     "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
+     "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
+     "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
+     "source": "EE Times",
+     "zh": "Microchip PIC32CM PL10 MCU 在 2026 年 EE Awards Asia 荣获两项荣誉"
+    },
+    {
+     "title": "1AU emerges from stealth with $325m to deliver directed energy systems for US defense",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/1au-231226.shtml",
+     "pubDate": "Wed, 23 Dec 2026 20:42:18 GMT",
+     "summary": "1AU Technologies of Austin, TX, USA — a directed energy company building semiconductor-based high-energy laser (HEL) and high-power microwave (HPM) systems — has secured multiple direct prime contracts with the US government designed to “advance national missile defense priorities and US Space Force",
+     "source": "Semiconductor Today",
+     "zh": "1AU 斥资 3.25 亿美元走出隐秘，为美国国防提供定向能系统"
     }
    ]
   },
@@ -687,7 +687,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 28 Dec 2026 22:19:11 +0000",
      "summary": "The 2027 Genesis Electrified GV70 may drive a bit further than its official EPA numbers suggest. Here’s how it compares to other luxury electric SUVs in the real world. more…",
      "source": "Electrek",
-     "zh": "Genesis GV70 EV 超越了 EPA 系列，但它与豪华竞争对手相比如何呢？"
+     "zh": "Genesis GV70 EV 击败了 EPA 系列产品，但它与豪华竞争对手的表现如何呢？"
     },
     {
      "title": "Chevy’s bigger electric SUV could be running out of time",
@@ -767,7 +767,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 28 Dec 2026 10:12:25 +0000",
      "summary": "CATL will supply its Tener Sodium energy storage system to projects built by Entech in France and elsewhere in Europe. Read the full article on CnEVPost .",
      "source": "CnEVPost",
-     "zh": "随着 Tener 系统在欧洲的扩张，CATL 与法国 Entech 合作开发钠离子储能"
+     "zh": "随着Tener系统在欧洲的扩张，CATL与法国Entech合作开发钠离子储能"
     },
     {
      "title": "Former Li Auto smart driving chief joins robo-van maker Neolix as tech partner",
@@ -1474,6 +1474,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+     "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+     "pubDate": "Tue, 29 Dec 2026 04:16:32 -0500",
+     "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+     "source": "BleepingComputer",
+     "zh": "CISA 确认 SonicWall 身份验证绕过现已在攻击中被利用"
+    },
+    {
      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
      "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
      "pubDate": "Tue, 29 Dec 2026 08:42:00 +0000",
@@ -1519,7 +1527,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 09:37:44 +0530",
      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence ",
      "source": "The Hacker News",
-     "zh": "Lantern VPN 漏洞暴露了 Android 和 Linux 签名密钥，直接 APK 下载仍然使用一个"
+     "zh": "Lantern VPN 漏洞暴露 Android 和 Linux 签名密钥，直接 APK 下载仍使用一个"
     },
     {
      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
@@ -1576,14 +1584,6 @@ window.INDUSTRY_DATA = {
      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
      "source": "BleepingComputer",
      "zh": "Mistral AI 披露违规行为，要求用户轮换凭证"
-    },
-    {
-     "title": "Anthropic removes Claude app system scanner after privacy backlash",
-     "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-     "pubDate": "Mon, 28 Dec 2026 10:23:54 -0500",
-     "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
-     "source": "BleepingComputer",
-     "zh": "在隐私强烈反对后，Anthropic 删除了 Claude 应用程序系统扫描仪"
     },
     {
      "title": "A Tour of Hacktivism in the United States",
@@ -1674,12 +1674,68 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "一分钱不花，你能享有多少城市？",
+     "link": "https://www.huxiu.com/article/4918085.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 17:16:05 +0800",
+     "summary": "本文来自微信公众号： 沙丘研究所 ，作者：徐之非、张子墨 简要释义 用黑色标出私密空间、用白色连起公共空间的平面地图 诺利《罗马新地图》（1748），图版5局部。从广场到标着“837”的万神殿，白色连成一片。图源为Wikimedia Commons。 回看「诺利地图」完整词条 沙丘研究所按 回声 徐之非、张子墨/蹊径设计ELSE 读到这个词条的第一反应是，如果把今天的中国城市画成诺利地图，会是什么样子？ 我估计画出来的结果可能会更接近一张城市地铁线路图：沿着地铁站点，分布着大大小小的购物中心，它们构成地图上白色的底图；周围则是成片黑压压的住宅小区。 罗马的教堂和广场所提供的公共空间以及它们所承",
+     "source": "虎嗅",
+     "zh": "一分钱不花，你能享有多少城市？"
+    },
+    {
+     "title": "“天价索赔”缩水近九成：爱美客被判赔3.3亿，股价却触上市新低",
+     "link": "https://www.tmtpost.com/8256522.html",
+     "pubDate": "Tue, 29 Dec 2026 17:14:47 +0800",
+     "summary": "在业绩下行、股价探底的阶段，这笔大额赔付预计还将冲击当期利润。",
+     "source": "钛媒体",
+     "zh": "“天价索赔”缩水近九成：爱美客被判赔3.3亿，股价却触上市新低"
+    },
+    {
+     "title": "京东挥泪斩马谡，外卖大战彻底结束了",
+     "link": "https://www.huxiu.com/article/4917390.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 17:14:19 +0800",
+     "summary": "外卖大战快要结束，免费奶茶恐怕很难再白嫖了。 烧光466亿真金白银，京东外卖又一场失败证明撒钱留不住人心。",
+     "source": "虎嗅",
+     "zh": "京东挥泪斩马谡，外卖大战彻底结束了"
+    },
+    {
+     "title": "北京新房，是不是在变成消费品",
+     "link": "https://www.huxiu.com/article/4918084.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 17:11:24 +0800",
+     "summary": "本文来自微信公众号： 买房90后 ，作者：屋顶上的十万 2018年，大兴瀛海府开盘。 194套房，88平方米左右，均价5.24万元/平方米，600多组人摇号，日光。 抢到的人觉得捡了便宜：限价5.24万元，旁边商品房更贵，5年限售，锁住的是涨幅。 五年后，2025年三季度，瀛海府解禁。 2026年3月，一套88平方米，挂牌415万元，375万元成交。 单价4.3万元，比开盘跌了近1万元。 有意思的是，同一小区，一套223平方米的下跃（叠拼），2025年11月挂620万元，2026年4月降到599万元，半年调价四次，近一周带看4次，没成交。毛坯，地上88平方米，地下两层135平方米，地下50年产",
+     "source": "虎嗅",
+     "zh": "北京新房，是不是在变成消费品"
+    },
+    {
      "title": "英国TikTok Shop直播佣金涨到12%，本地化素材转化却腰斩怎么办？",
      "link": "https://www.baijing.cn/question/639757",
      "pubDate": "Tue, 29 Dec 2026 09:08:59 +0000",
      "summary": "TikTok Shop英国站直播佣金从10%调到12%后，我们15人团队把德语区素材直接搬到英国直播间，投了约£3万/月，结果GPM掉到£6.2，比纯英式口播低40%。已经试过换本地主播、重拍开场钩子，但英式幽默和价格锚点的接受度还是对不上，卡在素材本地化到底该改脚本还是改投流节奏。判断标准该看哪一项？",
      "source": "白鲸出海",
      "zh": "英国TikTok Shop直播佣金涨到12%，本地化素材转化却腰斩怎么办？"
+    },
+    {
+     "title": "把止痛写成了治愈，把清单变回了心情",
+     "link": "https://www.huxiu.com/article/4918083.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 17:07:14 +0800",
+     "summary": "本文来自微信公众号： ICT解读者 ，作者：ICT解读者 老解，原文标题：《南方周末2027新年献词：把止痛写成了治愈，把清单变回了心情》 南方周末今年的新年献词，年度词选了Human，面对读者，开篇就问“人类寻找人类，是怎样的场景”，结尾收在“每个人都是自己的未来”。 作为新年献词，它保持着一贯的温度，用词虽暖，但对于读者所面临的时代压力，这篇献词所能做的，也就是情绪止痛而已。 献词铺开的困境很沉重：厄尔尼诺肆虐、百年变局加速演进，周期折叠、内卷涌动，机器越来越像人，而人越来越像机器。 叩问随之而来：“人之所以为人者，何已也？” 追问连番再至：“你是甘心做流水线的产品、大模型的参数，还是要走",
+     "source": "虎嗅",
+     "zh": "把止痛写成了治愈，把清单变回了心情"
+    },
+    {
+     "title": "灵童机器人完成Pre-A轮融资：硬件卖一次，IP和陪伴如何卖第二次",
+     "link": "https://www.huxiu.com/article/4918081.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 17:07:13 +0800",
+     "summary": "本文来自微信公众号： 科技C位 ，作者：东木褚 近日，灵童机器人完成新一轮Pre-A轮融资，投资方包括清智资本、西湖科创投等。 公司同时披露，FR-NIA在日本GREEN FUNDING平台筹集约5000万日元，获得近500位支持者，并登上平台日榜第一。 这组数字让灵童获得了比展会围观更扎实的验证： 确实有一小群消费者愿意为微型仿生机器人预付款。 但众筹金额尚不能直接记作营收，更不能证明长期陪伴需求已经成立。 灵童接下来要回答的，除了如何把机器人做小，还有如何把一次心动变成持续使用和反复付费。 一支老团队，绕开了家庭全能机器人 灵童的团队对机器人并不陌生。 创始人陆杰从1998年开始创业，曾参",
+     "source": "虎嗅",
+     "zh": "灵童机器人完成Pre-A轮融资：硬件卖一次，IP和陪伴如何卖第二次"
+    },
+    {
+     "title": "深圳100事件，比判罚更重要的是程序",
+     "link": "https://www.huxiu.com/article/4918082.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 17:06:54 +0800",
+     "summary": "本文来自微信公众号： 体坛经济观察 ，作者：吾彦，原文标题：《深圳100事件，比判罚更重要的是程序｜行业观察》 一根充电线和一个被取消的冠军，深圳100的判罚，谁说了算？ 过去两天，一根充电线，让深圳100成为了今年国内越野跑赛季末最具争议的一场比赛： 当陈霖于12月26日17时19分以第一名抵达终点，本以为冠军落定时，意外发生了，赛事组委会随后通过运营方发布情况——陈霖携带的充电宝没有内置或分离的充电线，也不属无线充电款，无法为电子设备充电，因此，成绩被取消。 随后，陈霖在社交平台表达了自己的意见：不接受本次取消成绩的判罚。 在她看来，赛事要求的是可正常使用的充电宝，并没有“充电线”这三个字",
+     "source": "虎嗅",
+     "zh": "深圳100事件，比判罚更重要的是程序"
     },
     {
      "title": "GPSR 标签合规，3 人团队怎么排期才不耽误上架？",
@@ -1690,20 +1746,20 @@ window.INDUSTRY_DATA = {
      "zh": "GPSR 标签合规，3 人团队怎么排期才不耽误上架？"
     },
     {
+     "title": "惠科首个 M-LED 芯片制造基地在四川南充点亮，一期计划投资 31 亿元",
+     "link": "https://www.ithome.com/1/049/230.htm",
+     "pubDate": "Tue, 29 Dec 2026 08:57:08 GMT",
+     "summary": "IT之家 12 月 29 日消息，惠科 (HKC) 今日宣布，其位于四川南充的 全色系 M-LED 新型显示芯片项目一期正式点亮 。该项目是企业首个 M-LED 芯片制造基地，规划占地 475 亩，其中一期计划投资 31 亿元。 IT之家了解到，南充惠科芯晶显示科技有限公司聚焦色系 M-LED 新型显示芯片的研发与制造，覆盖外延生长、芯片制造与封装等关键工艺。 其 一期主要建设 4 英寸全色系 M-LED 新型显示芯片生产线 ，设计月产能为 15 万片。 M-LED 微型发光器件可为更小点间距、更高分辨率的直显产品及精细化分区控光的背光产品提供技术支撑，满足多元化应用需求。本项目将进一步拓展惠",
+     "source": "IT之家",
+     "zh": "惠科首个 M-LED 芯片制造基地在四川南充点亮，一期计划投资 31 亿元"
+    },
+    {
      "title": "“国补最后三天”，是谁在催你下单？",
      "link": "https://www.tmtpost.com/8256552.html",
      "pubDate": "Tue, 29 Dec 2026 16:56:12 +0800",
      "summary": "为什么一件商品要标出四个价格？",
      "source": "钛媒体",
      "zh": "“国补最后三天”，是谁在催你下单？"
-    },
-    {
-     "title": "人物｜谭秦东去世：我们记住了鸿茅药酒，却忘了他",
-     "link": "https://www.huxiu.com/article/4918074.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 16:55:21 +0800",
-     "summary": "本文来自微信公众号： 人间正传 ，作者：老孙去也，原文标题：《人物｜谭秦东去世：我们记住了鸿茅药酒，却忘了他》 12月29日，谭秦东的妻子刘璇发布讣告。因发文质疑鸿茅药酒、曾被内蒙古警方跨省抓捕的医生谭秦东，在与尿毒症、冠心病抗争近三年后，于12月28日因病去世，终年47岁。 距离那场轰动全国的公共事件，已经过去了八年。 01 丈夫去世后的第二天，刘璇在讣告里特意向网友解释了一件事：谭秦东的直播间还会继续开播。 “直播收入是我们家目前重要的经济来源，希望广大网友能够理解、体谅。” 谭秦东的母亲因为悲痛病倒住院，女儿只有13岁。按照家属的安排，丧事从简，不举行追悼会，遗体火化后安葬于湖南益阳老家",
-     "source": "虎嗅",
-     "zh": "人物｜谭秦东去世：我们记住了鸿茅药酒，却忘了他"
     },
     {
      "title": "时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长",
@@ -1770,14 +1826,6 @@ window.INDUSTRY_DATA = {
      "zh": "NASA 阿耳忒弥斯 3 号“短构型”SLS 火箭运抵发射台，下月迎燃料加注大考"
     },
     {
-     "title": "超市不让捏方便面了，于是他们搞出了脆皮捏捏",
-     "link": "https://www.huxiu.com/article/4917646.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 16:35:00 +0800",
-     "summary": "脆皮捏捏不是情绪解药，只是轻精神出口，瞬间主义即无用之用。",
-     "source": "虎嗅",
-     "zh": "超市不让捏方便面了，于是他们搞出了脆皮捏捏"
-    },
-    {
      "title": "追觅将 642 个商标质押给京东",
      "link": "https://www.ithome.com/1/049/225.htm",
      "pubDate": "Tue, 29 Dec 2026 08:33:05 GMT",
@@ -1786,20 +1834,12 @@ window.INDUSTRY_DATA = {
      "zh": "追觅将 642 个商标质押给京东"
     },
     {
-     "title": "上市未果、反遇崩盘：北美尾程独角兽UniUni全面停摆，资产遭银行接管",
-     "link": "https://www.huxiu.com/article/4918067.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 16:33:02 +0800",
-     "summary": "本文来自微信公众号： 亿邦动力 ，作者：王昱，原文标题：《上市未果、反遇崩盘：北美尾程独角兽UniUni全面停摆 资产遭银行接管》 据外媒消息，北美跨境电商尾程配送的重要服务商UniUni，日前已事实上停止在加拿大的包裹配送业务。 消息人士透露，UniUni位于温哥华的最后一公里配送服务已于上周三下午5时停止。一名加拿大货主表示，此前曾尝试向UniUni配送枢纽批量交付包裹，但遭到拒绝——这被视为承运商已停止接收新货物的迹象。 与此同时，UniUni内部人士称，公司所有系统均已断开，他们已经无法与客户取得联系。社交媒体上也陆续出现UniUni员工发布的消息，不少人告知同事和朋友，自己已被裁员。",
-     "source": "虎嗅",
-     "zh": "上市未果、反遇崩盘：北美尾程独角兽UniUni全面停摆，资产遭银行接管"
-    },
-    {
-     "title": "德国邻居哭着说不想过了，听完原因我感慨万千",
-     "link": "https://www.huxiu.com/article/4918066.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 16:31:39 +0800",
-     "summary": "本文来自微信公众号： 潜伏的木马君 ，作者：木马君 前几天，是个周六的早晨，我突然接到一位德国女邻居的电话。 众所周知，德国人普遍特别注重私人时间和空间，在周末没有通知就直接打电话，用脱口秀演员小鹿的话来说，就好像突然钻进人家的被窝里。 一般来说，必定是什么十万火急的事，才会突然给邻居朋友打电话。 这位邻居朋友，也是中德跨文化家庭，太太是中国人，先生是德国人。两个孩子都十几岁了，在上中学。 因为住得很近，我们常有走动，但也仅仅是夏天偶尔一起烧烤这样的交流层面。 我接起电话，听到朋友低沉的声音。 她说，你现在有空吗？ 我说，我在吃早饭，啥事啊？ 她说，你能不能来我家一趟，我想和你聊聊。 我一听，",
-     "source": "虎嗅",
-     "zh": "德国邻居哭着说不想过了，听完原因我感慨万千"
+     "title": "LinkedIn is increasingly being used as a dating site",
+     "link": "https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site",
+     "pubDate": "Tue, 29 Dec 2026 08:28:10 +0000",
+     "summary": "Article URL: https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site Comments URL: https://news.ycombinator.com/item?id=51100778 Points: 12 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "LinkedIn 越来越多地被用作约会网站"
     },
     {
      "title": "北美AI订阅应用ACU从42美元涨到71美元，问题出在哪？",
@@ -1808,14 +1848,6 @@ window.INDUSTRY_DATA = {
      "summary": "北美市场投放三个月，ACU从42美元涨到71美元，付费转化率只有1.8%，7日留存28%。我们做AI写作助手，团队12人，月投放预算约3.5万美元，主要跑Meta和Google，落地页用Webflow做A/B测试，订阅套餐分月付和年付两档。已经试过换素材、加首月折扣、把引导页改成先体验后付费，转化率只从1.5%提到1.8%，卡在付费意愿和定价结构上。想直接问：北美AI工具订阅场景下，ACU到多少算健康，该继续压CPA还是先改定价？",
      "source": "白鲸出海",
      "zh": "北美AI订阅应用ACU从42美元涨到71美元，问题出在哪？"
-    },
-    {
-     "title": "深度 deepin 27 系统前瞻：锚定 Agent OS，计划向 ChatGPT、Claude、WorkBuddy 等智能体开放系统上下文与安全能力",
-     "link": "https://www.ithome.com/1/049/223.htm",
-     "pubDate": "Tue, 29 Dec 2026 08:20:47 GMT",
-     "summary": "IT之家 12 月 29 日消息，深度操作系统昨日发布 deepin 27 前瞻，提出打造面向各类 AI Agent 的操作系统安全底座 ——Agent OS。 该方案围绕系统上下文、任务执行、权限管理、记忆和安全审计等能力展开，希望通过操作系统层面的统一管理，让不同 Agent 在获得系统能力的同时，受到可追踪、可撤销的权限约束。 据深度 deepin 官方介绍，小 U 同学已经历多个版本迭代：1.0 主要提供 AI 问答能力，2.0 开始支持文档编写和应用调用，3.0 则进一步具备任务规划与执行能力。 随着 Agent 从提供建议转向直接操作电脑，如何获取完整上下文、保证任务稳定执行、管理",
-     "source": "IT之家",
-     "zh": "深度 deepin 27 系统前瞻：锚定 Agent OS，计划向 ChatGPT、Claude、WorkBuddy 等智能体开放系统上下文与安全能力"
     },
     {
      "title": "巴西Pix接入排期只剩三周，两人团队怎么排才不压垮上线？",
@@ -1829,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "Building a joyful and extensive font-testing machine",
      "link": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
      "pubDate": "Tue, 29 Dec 2026 07:39:35 +0000",
-     "summary": "Article URL: https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/ Comments URL: https://news.ycombinator.com/item?id=51100388 Points: 8 # Comments: 0",
+     "summary": "Article URL: https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/ Comments URL: https://news.ycombinator.com/item?id=51100388 Points: 10 # Comments: 0",
      "source": "Hacker News",
      "zh": "构建一个有趣且广泛的字体测试机器"
     },
@@ -1866,14 +1898,6 @@ window.INDUSTRY_DATA = {
      "zh": "独家：华为中国新任政企业务负责人"
     },
     {
-     "title": "机器人亏本进厂，优艾智合上市前两天“踩刹车”",
-     "link": "https://www.tmtpost.com/8255984.html",
-     "pubDate": "Tue, 29 Dec 2026 15:11:04 +0800",
-     "summary": "优艾智合表示，将全额退回认购款，同时仍致力于在适当时候完成全球发售及上市。",
-     "source": "钛媒体",
-     "zh": "机器人亏本进厂，优艾智合上市前两天“踩刹车”"
-    },
-    {
      "title": "A look at Ohio State&apos;s bet on an \"AI first\" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wall Street Journal)",
      "link": "https://www.techmeme.com/261229/p1#a261229p1",
      "pubDate": "Tue, 29 Dec 2026 02:10:01 -0500",
@@ -1888,30 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "Linux Man pages 维护者 Alejandro Colomar 再次宣布无限期暂停维护工作。Man pages 是 manual page 的缩写。Alejandro 称在经济上已无法继续工作，将暂时且无限期停止 Linux man-pages 和 shadow 项目的工作。他曾在 2024 年 8 月因相同的原因而停止维护 Man pages 项目，几个月后获得赞助恢复了工作。",
      "source": "Solidot",
      "zh": "Linux Man pages 再次因缺乏资金停止维护"
-    },
-    {
-     "title": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息",
-     "link": "https://www.solidot.org/story?sid=86281",
-     "pubDate": "Tue, 29 Dec 2026 13:37:33 +0800",
-     "summary": "Anthropic 的客户端 Claude Desktop 被发现包含了一个加密模块 Umber Finch，会收集大量用户系统信息，包括地理位置与语言设置、设备唯一标识符、计算机硬件信息、网络及代理配置、用户活动记录、Windows 系统与安全状态、虚拟机及云服务器环境等。Anthropic 工程师 Addy Osmani 之后证实，该设备检测模块是为了识别账号农场等违反公司政策的行为，目前已被停用。Anthropic 官方网站对此做出了进一步说明，它已经释出了更新移除了 Umber Finch 模块。Anthropic 表示它于 2026 年 12 月 15 日至 27 日期间对不到十分之",
-     "source": "Solidot",
-     "zh": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息"
-    },
-    {
-     "title": "rm -rf /usr (2011)",
-     "link": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
-     "pubDate": "Tue, 29 Dec 2026 05:28:12 +0000",
-     "summary": "Article URL: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123 Comments URL: https://news.ycombinator.com/item?id=51099356 Points: 70 # Comments: 16",
-     "source": "Hacker News",
-     "zh": "rm -rf /usr (2011)"
-    },
-    {
-     "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
-     "link": "https://github.com/JacksonDam/32Silicon",
-     "pubDate": "Tue, 29 Dec 2026 05:21:30 +0000",
-     "summary": "Article URL: https://github.com/JacksonDam/32Silicon Comments URL: https://news.ycombinator.com/item?id=51099304 Points: 17 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "32Silicon – 在 Apple Silicon 上运行 32 位 Mac 应用程序，无需 Rosetta"
     }
    ]
   },
@@ -2087,7 +2087,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 28 Dec 2026 23:30:00 +0000",
      "summary": "Keep your screen dim when you toss and turn.",
      "source": "Engadget",
-     "zh": "Fitbit 上的睡眠模式是什么？什么时候应该使用它？"
+     "zh": "Fitbit 上的睡眠模式是什么？何时应该使用它？"
     },
     {
      "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
@@ -2111,7 +2111,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 28 Dec 2026 20:50:38 +0000",
      "summary": "Though it took me a while to give TextSniper a try, pairing it with a dedicated button on my MX Master 4 made copying text on my Mac a whole lot easier. Here’s how I set it up. more…",
      "source": "9to5Mac",
-     "zh": "有了这个 TextSniper 快捷键，我的 MX Master 4 现在变得更好了"
+     "zh": "有了这个 TextSniper 快捷键，我的 MX Master 4 变得更好了"
     },
     {
      "title": "Samsung’s latest 200MP camera sensor is 40% larger than the one in the Galaxy S26 Ultra",
@@ -2170,6 +2170,86 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "【调研快报】健康元接待易方达基金等16家机构调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612293966855225.html",
+     "pubDate": "Tue, 29 Dec 2026 17:23:17 +0800",
+     "summary": "健康元 12月29日公告称， 12月7日 接待易方达基金 等16家机构 调研。 接待人员包括董事会秘书 朱一帆,董事会办公室主任、证券事务代表 李洪涛。 公司就以下问题进行了回复： 问:请介绍公司分红的主要考虑,以及未来分红的可持续性。 答:公司一直重视股东回报,近年来持续通过股份回购和现金分红与股东分享经营成果,今年已实施半年度分红和第三季度分红,与以往的做法一脉相承。在确定分红方案时,公司 综合 考虑了盈利情况、现金流状况和未来资金需求,在保障研发创新、产品商业化和国际化投入... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 ",
+     "source": "东方财富股票",
+     "zh": "【调研快报】健康元接待易方达基金等16家机构调研"
+    },
+    {
+     "title": "Treasury yields rise as investors await Fed Minutes",
+     "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+     "pubDate": "Tue, 29 Dec 2026 09:23:15 GMT",
+     "summary": "",
+     "source": "CNBC",
+     "zh": "投资者等待美联储会议纪要，国债收益率上升"
+    },
+    {
+     "title": "大宗交易：比依股份成交6909.96万元，折价1.41%（12-29）",
+     "link": "https://stock.eastmoney.com/news/11264,202612293966854293.html",
+     "pubDate": "Tue, 29 Dec 2026 17:22:46 +0800",
+     "summary": "2026年12月29日， 比依股份 发生2笔大宗交易，共成交429.19万股，成交金额6909.96万元 ，占其流通市值比例为1.97% 。 2笔大宗交易成交均价16.10元， 较该股当日收盘价16.33元折价1.41%。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "大宗交易：比依股份成交6909.96万元，折价1.41%（12-29）"
+    },
+    {
+     "title": "大宗交易：源杰科技成交415.74万元（12-29）",
+     "link": "https://stock.eastmoney.com/news/11264,202612293966854066.html",
+     "pubDate": "Tue, 29 Dec 2026 17:22:36 +0800",
+     "summary": "2026年12月29日， 源杰科技 发生2笔大宗交易，共成交5800股，成交金额415.74万元 。 2笔大宗交易成交均价716.79元， 较该股当日收盘价716.80元持平。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "大宗交易：源杰科技成交415.74万元（12-29）"
+    },
+    {
+     "title": "大宗交易：兴业证券成交415.54万元（12-29）",
+     "link": "https://stock.eastmoney.com/news/11264,202612293966853948.html",
+     "pubDate": "Tue, 29 Dec 2026 17:22:36 +0800",
+     "summary": "2026年12月29日， 兴业证券 发生2笔大宗交易，共成交81.00万股，成交金额415.54万元 。 2笔大宗交易成交均价5.13元， 较该股当日收盘价5.13元持平。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "大宗交易：兴业证券成交415.54万元（12-29）"
+    },
+    {
+     "title": "大宗交易：紫金龙净成交419.42万元（12-29）",
+     "link": "https://stock.eastmoney.com/news/11264,202612293966853825.html",
+     "pubDate": "Tue, 29 Dec 2026 17:22:36 +0800",
+     "summary": "2026年12月29日， 紫金龙净 发生2笔大宗交易，共成交26.80万股，成交金额419.42万元 ，占其流通市值比例为0.02% 。 2笔大宗交易成交均价15.65元， 较该股当日收盘价15.65元持平。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "大宗交易：紫金龙净成交419.42万元（12-29）"
+    },
+    {
+     "title": "大宗交易：安恒信息成交992.46万元，折价12.00%（12-29）",
+     "link": "https://stock.eastmoney.com/news/11264,202612293966852998.html",
+     "pubDate": "Tue, 29 Dec 2026 17:22:27 +0800",
+     "summary": "2026年12月29日，安恒信息发生1笔大宗交易，共成交17.81万股，成交金额992.46万元 ，占其流通市值比例为0.15% 。 该笔大宗交易成交均价55.74元， 较该股当日收盘价63.34元折价12.00%。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富股票",
+     "zh": "大宗交易：安恒信息成交992.46万元，折价12.00%（12-29）"
+    },
+    {
+     "title": "Europe markets extend gains in subdued trading as oil prices and yields rise",
+     "link": "https://seekingalpha.com/news/4687082-europe-markets-extend-gains-in-subdued-trading-as-oil-prices-and-yields-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 04:13:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "随着油价和收益率上涨，欧洲市场在低迷的交易中扩大涨幅"
+    },
+    {
+     "title": "发布首款国产96G消费级显卡，摩尔线程盯上游戏玩家",
+     "link": "http://www.eeo.com.cn/2026/1229/1144678.shtml",
+     "pubDate": "Tue, 29 Dec 2026 17:13:24 +0800",
+     "summary": "本文来源：时代财经 12月29日，摩尔线程创始人、CEO张建中在MUSE开发者大会上，推出面向个人用户的消费级全功能GPU显卡MTT S180。 对比英伟达50系游戏显卡的8GB起显存，最高RTX 5090的32GB显存，摩尔线程新一代消费级别显卡将显存提升至96GB，增长约三倍。 摩尔线程方面重点介绍面向3A游戏的适配，新一代S180显卡完整支持DirectX 12 Ultimate（DX12U，光追接口）、OpenGL 4.6（开源图形接口）等主流图形API...",
+     "source": "经济观察网",
+     "zh": "发布首款国产96G消费级显卡，摩尔线程盯上游戏玩家"
+    },
+    {
+     "title": "Skanska wins $57M contract to replace Market Street Bridge in California",
+     "link": "https://seekingalpha.com/news/4687127-skanska-wins-57m-contract-to-replace-market-street-bridge-in-california?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 04:07:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Skanska 赢得价值 5700 万美元的合同，更换加州市场街大桥"
+    },
+    {
      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
      "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
      "pubDate": "Tue, 29 Dec 2026 09:05:36 GMT",
@@ -2178,60 +2258,12 @@ window.INDUSTRY_DATA = {
      "zh": "特朗普称美国袭击岛屿后古巴对我们的祖国构成“直接威胁”"
     },
     {
-     "title": "【调研快报】国电南自接待永赢基金调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612293966835546.html",
-     "pubDate": "Tue, 29 Dec 2026 17:03:14 +0800",
-     "summary": "国电南自 12月29日公告称， 12月29日 接待永赢基金 调研。 接待人员包括公司财务总监、董事会秘书 董文。 公司就以下问题进行了回复： 投资者关系活动主要内容 问题1:公司“华电睿”有哪些产品?具体进展如何? 回答1:公司在国内率先构建起覆盖燃机、煤电、水电、光伏、风电、输变电等 电力 全谱系且拥有完整自主 知识产权 的“华电睿”系列国产化 电力 工控系统,包括“睿蓝”分散控制系统、“睿信”水电智能控制系统、“睿风”风电主控及监控系统、“睿... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平",
-     "source": "东方财富股票",
-     "zh": "【调研快报】国电南自接待永赢基金调研"
-    },
-    {
-     "title": "【调研快报】步科股份接待光大证券策略会等14家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612293966834083.html",
-     "pubDate": "Tue, 29 Dec 2026 17:01:16 +0800",
-     "summary": "步科股份 12月29日公告称， 12月16日至12月22日 接待 光大证券 策略会 等14家机构 调研。 接待人员包括董事会秘书 刘耘,证券事务代表 邵凯真。 公司就以下问题进行了回复： 1、公司在无框力矩电机规模化制造方面形成了哪些能力,以保障产品一致性与大批量交付? 答:公司围绕 机器人 核心部件战略,持续推进无框力矩电机的大批量制造能力建设。随着出货规模扩大,产品一致性与工艺稳定性成为保障批量交付的关键。 在产品设计与制造工艺层面,公司围绕电磁设计及绕线、部件拼接、灌胶等关键工... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财",
-     "source": "东方财富股票",
-     "zh": "【调研快报】步科股份接待光大证券策略会等14家机构调研"
-    },
-    {
-     "title": "【调研快报】晶升股份接待泰康资产等2家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612293966833186.html",
-     "pubDate": "Tue, 29 Dec 2026 17:00:17 +0800",
-     "summary": "晶升股份 12月29日公告称， 12月28日 接待泰康资产 等2家机构 调研。 接待人员包括董事长、总经理 李辉,董事会秘书 吴春生。 公司就以下问题进行了回复： 问答环节 Q:请问 碳化硅 行业尺寸迭代格局如何? A:6英寸 碳化硅 需求保持稳定,主要面向 白色家电 等中低端应用领域,但没有大规模资本开支计划;8英寸是当前产业链资本开支的核心方向,随着其良率的不断改善,今年下半年资本投入稳步提升。目前8英寸产能偏紧,但价格暂未明显上涨,产业链各环节以抢占市场... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更",
-     "source": "东方财富股票",
-     "zh": "【调研快报】晶升股份接待泰康资产等2家机构调研"
-    },
-    {
      "title": "UK financial services workers are concerned about the AI skills gap - Imperial College London",
      "link": "https://www.finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london?utm_medium=rssfinextra&utm_source=finextrafeed",
      "pubDate": "Tue, 29 Dec 2026 09:00:00 GMT",
      "summary": "Research from Imperial College London found that a third (34%) of financial services professionals fear their skillsets are falling short amid tech innovations.",
      "source": "Finextra",
      "zh": "英国金融服务从业者担心人工智能技能差距 - 伦敦帝国理工学院"
-    },
-    {
-     "title": "盛邦安全(688651)龙虎榜数据(12-29)",
-     "link": "https://stock.eastmoney.com/news/1696,202612293966832057.html",
-     "pubDate": "Tue, 29 Dec 2026 16:58:04 +0800",
-     "summary": "交易所2026年12月29日公布的交易公开信息显示， 盛邦安全 因成为 有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券、 有价格涨跌幅限制的日换手率达到30%的前五只证券 上榜。 盛邦安全 当日收报 36.84元，涨跌幅20.00%， 偏离值20.00%， 换手率40.92%，成交额6.44亿。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户",
-     "source": "东方财富股票",
-     "zh": "盛邦安全(688651)龙虎榜数据(12-29)"
-    },
-    {
-     "title": "*ST亿晶(600537)龙虎榜数据(12-29)",
-     "link": "https://stock.eastmoney.com/news/1696,202612293966831911.html",
-     "pubDate": "Tue, 29 Dec 2026 16:57:53 +0800",
-     "summary": "交易所2026年12月29日公布的交易公开信息显示， *ST亿晶 因成为 有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券、 非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券 上榜。 *ST亿晶 当日收报 0.26元，涨跌幅-10.34%， 偏离值-10.59%， 换手率0.20%，成交额62.67万。 异常期间12月25日至12月29日，期间涨幅-25.71%， 累计偏离值-25.12%， 区间成交额183.28万。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但",
-     "source": "东方财富股票",
-     "zh": "*ST亿晶(600537)龙虎榜数据(12-29)"
-    },
-    {
-     "title": "ST龙元(600491)龙虎榜数据(12-29)",
-     "link": "https://stock.eastmoney.com/news/1696,202612293966831864.html",
-     "pubDate": "Tue, 29 Dec 2026 16:57:53 +0800",
-     "summary": "交易所2026年12月29日公布的交易公开信息显示， ST龙元 因成为 有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券、 非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券 上榜。 ST龙元 当日收报 1.05元，涨跌幅10.53%， 偏离值10.28%， 换手率0.15%，成交额234.79万。 异常期间12月28日至12月29日，期间涨幅22.09%， 累计偏离值21.96%， 区间成交额419.67万。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据",
-     "source": "东方财富股票",
-     "zh": "ST龙元(600491)龙虎榜数据(12-29)"
     },
     {
      "title": "划走一笔钱之前，谁来核验？",
@@ -2314,22 +2346,6 @@ window.INDUSTRY_DATA = {
      "zh": "VanEck Vectors Pharmaceutical ETF 宣布季度分配为 0.4679 美元"
     },
     {
-     "title": "VanEck Vectors Mortgage REIT Income ETF declares quarterly distribution of $0.3077",
-     "link": "https://seekingalpha.com/news/4687114-vaneck-vectors-mortgage-reit-income-etf-declares-quarterly-distribution-of-03077?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 03:25:36 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "VanEck Vectors Mortgage REIT 收入 ETF 宣布季度分配为 0.3077 美元"
-    },
-    {
-     "title": "VanEck Vectors Morningstar Durable Dividend ETF declares quarterly distribution of $0.3773",
-     "link": "https://seekingalpha.com/news/4687113-vaneck-vectors-morningstar-durable-dividend-etf-declares-quarterly-distribution-of-03773?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 03:25:01 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "VanEck Vectors Morningstar 持久股息 ETF 宣布季度分配为 0.3773 美元"
-    },
-    {
      "title": "外资集体出手上海“扫楼”？真的吗？",
      "link": "https://finance.eastmoney.com/news/1345,202612293966792025.html",
      "pubDate": "Tue, 29 Dec 2026 16:11:45 +0800",
@@ -2360,22 +2376,6 @@ window.INDUSTRY_DATA = {
      "summary": "日元跌势重燃干预预期，但多位策略师认为，当前行情尚不足以促使日本当局出手。即便干预落地，在美元全面走强的背景下，效果也可能难以持久。 据彭博报道，日元兑美元周一一度下跌0.6%，至162.91，为7月触及年内低点163.99以来的最弱水平。美国对古巴发动空袭，推升了美元需求。周二东京早盘，日元收复部分失地，在162.62附近交投。 部分机构将干预门槛指向更弱的位置。Resona Holdings和三井住友银行的策略师认为，美元兑日元可能要升破165或开始测试该水平，日本当局才会采取行动。 日本散户则已提前布局。自周一上午以来，押注干预的个人投资者大幅增持日元多头。一旦这些仓位遭到挤压，美元兑日",
      "source": "华尔街见闻",
      "zh": "日元逼近年内低点，日本散户押注干预，多家机构为何认为还没到出手时机？"
-    },
-    {
-     "title": "在船舱里干“脏活”的特种机器人| 我和我的AI搭子",
-     "link": "http://www.eeo.com.cn/2026/1229/1144495.shtml",
-     "pubDate": "Tue, 29 Dec 2026 15:55:51 +0800",
-     "summary": "王可庆说，做物理AI的人，第一课学的不是怎么让它更聪明，而是怎么让它少犯错，甚至不犯错。",
-     "source": "经济观察网",
-     "zh": "在船舱里干“脏活”的特种机器人| 我和我的AI搭子"
-    },
-    {
-     "title": "在管理制度上学习华为 徐军出任零跑汽车首任轮值CEO",
-     "link": "http://www.eeo.com.cn/2026/1229/1144493.shtml",
-     "pubDate": "Tue, 29 Dec 2026 15:55:16 +0800",
-     "summary": "IPD最早由美国IBM公司提出，华为在90年代引入后对其进行了本土化改造，形成自家特色版本。IPMS则是结合自身2C转型实践，从IPD衍生摸索出来的体系。目前，多家车企在管理制度上都在向华为学习，核心即是其IPD与IPMS流程。",
-     "source": "经济观察网",
-     "zh": "在管理制度上学习华为 徐军出任零跑汽车首任轮值CEO"
     },
     {
      "title": "最卷的机构“卷”出了问题，一周内四家券商被“点名”",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/29 19:17:45",
+ "generated_at": "2026/12/29 19:30:08",
  "recent_days": 7,
  "industries": [
   {
@@ -262,7 +262,7 @@
      "pubDate": "Tue, 29 Dec 2026 09:08:51 GMT",
      "summary": "Zhang Jianzhong, founder, chairman and CEO of Chinese GPU maker Moore Threads, said at the MUSA Developer Conference in Beijing on December 29, 2026, that the ratio of US-China AI computing power is about 7:1 and that chips are needed to close the gap. He also expects models to need more than 5 tril",
      "source": "DIGITIMES",
-     "zh": "Moore Threads 预计中美人工智能计算差距为 7 倍，并推出新 GPU"
+     "zh": "Moore Threads 估计中美人工智能计算差距为 7 倍，推出新 GPU"
     },
     {
      "title": "AI Demand Pushes Lead Times for Motion Control Components to 12 Months",
@@ -454,7 +454,7 @@
      "pubDate": "Mon, 28 Dec 2026 14:00:34 +0000",
      "summary": "The semiconductor industry’s transition toward artificial intelligence-native engineering has reached another important milestone. On December 9, 2026, ChipAgents announced that it had been named Startup of the Year at the 2026 AspenCore World Electronics Achievement Awards (WEAA), recognizing its t",
      "source": "SemiWiki",
-     "zh": "ChipAgents 被评为年度初创公司：从代理人工智能到半导体工程的未来"
+     "zh": "ChipAgents 被评为年度初创公司：从 Agentic AI 到半导体工程的未来"
     },
     {
      "title": "The Top 5 Semiconductor Stories of 2026",
@@ -1414,7 +1414,7 @@
      "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
      "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "人类现在拥有第一枚完全可回收火箭"
+     "zh": "人类现在拥有了第一个完全可回收的火箭"
     },
     {
      "title": "2026 Wrapped: Funding Boom",
@@ -1574,7 +1574,7 @@
      "pubDate": "Tue, 29 Dec 2026 08:48:00 +0530",
      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostl",
      "source": "The Hacker News",
-     "zh": "当安全团队为人工智能提供目标而不是任务时会发生什么"
+     "zh": "当安全团队给人工智能一个目标而不是任务时会发生什么"
     },
     {
      "title": "Japan suspends some online services after My Number Portal breach",
@@ -1673,6 +1673,30 @@
    "total": 18,
    "items": [
     {
+     "title": "7月以来，宽基ETF累计净流入1.3万亿元",
+     "link": "https://www.huxiu.com/article/4918144.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 19:19:24 +0800",
+     "summary": "本文来自微信公众号： 财联社 ，作者：陈永辉 截至12月28日，宽基ETF仍获资金净流入，已连续18日净流入。自7月以来，宽基ETF累计净流入1.30万亿元，相当于上半年1.85万亿元净流出规模的七成。 财联社记者按月度净申购额与当月指数均价加权测算，本轮大机构资金的加权进场成本约对应上证综指3708点、沪深300指数4110点，分别较上半年净流出的加权点位分别低约10%、14%；以12月28日收盘价计算，本轮大机构资金的加权成本点位，分别较上证综指、沪深300指数高出4.34%和5.39%。 已回补七成，还差约5500亿 Wind数据显示，2026年上半年宽基ETF净流出1.85万亿元，其中",
+     "source": "虎嗅",
+     "zh": "7月以来，宽基ETF累计净流入1.3万亿元"
+    },
+    {
+     "title": "联合健康：从保险公司到医疗帝国，美国医保之王凭何炼成？",
+     "link": "https://www.huxiu.com/article/4918142.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 19:17:18 +0800",
+     "summary": "本文来自微信公众号： 海豚研究 ，作者：海豚君 在2024年之前，如果要在美股里挑一只“闭着眼睛拿”的股票，联合健康大概率会出现在名单的前几位：2018年和2022年两次大盘下跌，它都逆势收涨，长期明显跑赢标普500，并一度成为道指第一大权重股。 但从2024年开始，剧本被撕碎：医疗成本持续超预期，2025年一季报罕见下调全年指引，股价单日暴跌22%；随后CEO下课、股价从630美元的历史高点一路跌到2025年8月的234美元，不到九个月跌掉63%。 从“闭着眼睛拿”到九个月腰斩，联合健康究竟发生了什么？要回答这个问题，得先弄清楚它到底是一门什么生意。海豚君将分上、下两篇展开：上篇聚焦商业模式",
+     "source": "虎嗅",
+     "zh": "联合健康：从保险公司到医疗帝国，美国医保之王凭何炼成？"
+    },
+    {
+     "title": "连亏14个月，股价先涨30%",
+     "link": "https://www.huxiu.com/article/4918141.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 19:16:21 +0800",
+     "summary": "本文来自微信公众号： 格隆汇APP ，作者：远禾，原文标题：《连亏14个月，股价先涨30%！》 数据支持|勾股大数据（www.gogudata.com） 几头病猪，让猪价再砍了一刀。 近一段时间，伴随着病猪事件的发酵，本就持续低迷的猪价更是跌破10/公斤大关，下探到8.63元的年内冰点。 生猪期货主连，更是从4年前24300的高点，一路下滑至近期8385的最低点。 行业内，自繁自养模式头均亏损接近300元，行业累计亏损时长已经超过14个月，创下历史极值。 而资本市场另一端，生猪养殖板块却在下半年逆势走强。 申万生猪养殖指数7月至12月上涨超过30%，温氏股份涨幅接近40%，牧原股价也涨了接近3",
+     "source": "虎嗅",
+     "zh": "连亏14个月，股价先涨30%"
+    },
+    {
      "title": "西贝第11个子品牌遇挫！贾国龙押注鲜羊店，为何仅撑了4个月？",
      "link": "https://www.tmtpost.com/8256435.html",
      "pubDate": "Tue, 29 Dec 2026 19:15:45 +0800",
@@ -1687,6 +1711,14 @@
      "summary": "一批商超集体加码餐饮。",
      "source": "钛媒体",
      "zh": "超市卖货不够，还要开火做饭？一批商超把1/3面积给了餐饮"
+    },
+    {
+     "title": "停不下来的槟榔背后：农户一亩地收入就有10万",
+     "link": "https://www.huxiu.com/article/4918140.html?f=rss",
+     "pubDate": "Tue, 29 Dec 2026 19:13:11 +0800",
+     "summary": "本文来自微信公众号： 知危 ，编辑：Rick、大饼，作者：知危编辑部 “每年都有这个现象的，价钱涨得太高了，加工厂想把价格降下来就选择稍微停那么一两天，然后让价格往下调一点，我们都习惯它每年这样搞了。”海南乐东县某槟榔种植户邵阳（化名）这样跟知危说道。 邵阳口中的这个现象指的是，十一月底，多家槟榔企业均以槟榔行业政策存在不确定性因素为由，宣布即日起暂停原果收购。 这份在外界看来预示着槟榔行业将进入监管、面临整顿的通知，据邵阳表示，不过是加工厂应对槟榔价格上涨过快的手段罢了。 停收期间槟榔价格经历了腰斩，但在停收两日后，加工厂们很快恢复了收购，价格也回到三十块左右。 知危编辑部与槟榔相关从业者们",
+     "source": "虎嗅",
+     "zh": "停不下来的槟榔背后：农户一亩地收入就有10万"
     },
     {
      "title": "AI蓝领火了，36家公司干出5家独角兽，老师傅的饭碗也不稳了",
@@ -1705,14 +1737,6 @@
      "zh": "牛肉越来越贵，谁还在猛开店？"
     },
     {
-     "title": "关于比亚迪进F1，这些事你可能不知道",
-     "link": "https://www.huxiu.com/article/4918134.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 19:07:04 +0800",
-     "summary": "本文来自微信公众号： AutoReport 汽车产经 ，编辑：甘猛，作者：聚焦车企洞见人物 12月28日，西班牙媒体报道，国际汽联（FIA）主席本·苏拉耶姆向媒体透露，目前国际汽联正在和吉利、比亚迪两家中国车企洽谈，探讨他们加入F1赛事的可能性。 比亚迪和吉利有意进军F1的传闻，已经存在数月了。从公开报道来看，比亚迪的动作似乎要更快一点。 就在几天前，巴西媒体《圣保罗州报》报道称，比亚迪目前正在评估两条路径：一是收购一支现有车队，红牛集团旗下的Racing Bulls（俗称“小红牛”）已经进入其考察范围； 二是与威廉姆斯车队展开合作，由威廉姆斯负责底盘，比亚迪提供动力单元，模式类似当年宝马与威",
-     "source": "虎嗅",
-     "zh": "关于比亚迪进F1，这些事你可能不知道"
-    },
-    {
      "title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
      "link": "https://www.wired.com/story/arcteryx-sperro-sv-system-0/",
      "pubDate": "Tue, 29 Dec 2026 11:01:00 +0000",
@@ -1721,12 +1745,12 @@
      "zh": "我穿着 Arc’teryx 的新款 Sperro SV 硬壳一个月了：以下是我学到的东西"
     },
     {
-     "title": "盗走超4亿美元的朝鲜黑客，也是美国AI的付费用户",
-     "link": "https://www.huxiu.com/article/4918132.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 19:00:22 +0800",
-     "summary": "本文来自微信公众号： 字母AI ，作者：小金牙 在神秘的朝鲜，有这么一群人。他们靠冒充熟人、邀请受害者参加虚假视频会议的办法，在18个月内盗走了价值超过4亿美元的加密货币。受害者包括企业高管、开发者，甚至网络安全专家。 这伙黑客叫BlueNoroff，是朝鲜黑客组织拉撒路集团（Lazarus Group）旗下一个专门负责盗取金融资产的分支。 近几年，这伙人的主要目标转向了加密货币行业。他们盗用受害者的社交账号，邀请其亲朋好友参加虚假视频会议，在视频过程中诱骗对方安装恶意软件，以此窃取下一位受害者的加密货币。 美国联邦调查局（FBI）把他们这种骗局命名为FaceStealer，直译过来就是“盗脸",
-     "source": "虎嗅",
-     "zh": "盗走超4亿美元的朝鲜黑客，也是美国AI的付费用户"
+     "title": "Get Ready for AI in Your Brain",
+     "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
+     "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+     "source": "WIRED",
+     "zh": "为大脑中的人工智能做好准备"
     },
     {
      "title": "Getting Government Contracts Is the New Government Efficiency",
@@ -1735,14 +1759,6 @@
      "summary": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
      "source": "WIRED",
      "zh": "获得政府合同是新的政府效率"
-    },
-    {
-     "title": "Get Ready for AI in Your Brain",
-     "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
-     "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-     "source": "WIRED",
-     "zh": "为大脑中的人工智能做好准备"
     },
     {
      "title": "Mistral 坦言无法确认遭黑客复制走的具体数据内容，敦促用户速换密码及 API 密钥",
@@ -1769,12 +1785,12 @@
      "zh": "科龙发布无音感磁悬浮技术：噪音降至 13 分贝，刷新全球空调静音纪录"
     },
     {
-     "title": "办公Agent 卷向千万日活，年末三大主力轻量模型实测",
-     "link": "https://www.huxiu.com/article/4918130.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 18:53:32 +0800",
-     "summary": "本文来自微信公众号： Z Finance ，作者：ZF编辑部，原文标题：《ZPedia｜办公 Agent 卷向千万日活，年末三大主力轻量模型实测》 2026年，大模型和Agent的格局变化很快，最明显的一条主线是轻量的日常模型开始扛大旗。年初这类模型大多用来做摘要和简单客服，随着办公场景逐渐被高性价比模型攻克，它们早已坐稳了办公Agent的主力席位。 到了12月，竞争进一步往深处走。12月14日，DeepSeek发布V4.1 Flash-1214，重点强化长程任务与并行工具调用。 16日火山引擎FORCE大会上，字节正式推出豆包2.2 Turbo，随着12月24日多家媒体传出字节Seed基础研",
-     "source": "虎嗅",
-     "zh": "办公Agent 卷向千万日活，年末三大主力轻量模型实测"
+     "title": "Those times the US military tried to shoot down the planet Venus",
+     "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+     "pubDate": "Tue, 29 Dec 2026 10:54:19 +0000",
+     "summary": "Article URL: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html Comments URL: https://news.ycombinator.com/item?id=51101836 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "那些时候美军试图击落金星"
     },
     {
      "title": "因类似“千年虫”软件漏洞，2038 年英国数百万台电视机可能无法使用",
@@ -1817,14 +1833,6 @@
      "zh": "行业最高 3313 万可视色立体色域：TCL 推出 SQD-Mini LED 技术及 X11M、Q10N / Pro 系列电视，6299-99999 元"
     },
     {
-     "title": "万科把13只债券摆上谈判桌，130亿境内债谋划整体求解",
-     "link": "https://www.huxiu.com/article/4918128.html?f=rss",
-     "pubDate": "Tue, 29 Dec 2026 18:43:18 +0800",
-     "summary": "本文来自微信公众号： 每经房产 ，作者：陈荣浩 ｜正积极研究境内债券整体解决方案。 全文约2900字▼ 12月28日晚间，万科A（SZ000002，股价：2.40元）同时披露《关于公司债券相关事项的提示性公告》和《关于债务融资工具相关事项的提示性公告》，将13只境内债券纳入同一整体解决方案的研究框架。 万科A在公告中披露，涉及7只公司债券和6只中期票据，共13只，余额合计130.34亿元。 公告的表述是“正积极研究境内债券整体解决方案”，如形成最终方案并确定实施，公司拟通过召开债券持有人会议的方式推进，具体方案以债券持有人会议通知所载议案为准。 《每日经济新闻》记者（以下简称每经记者）注意到，",
-     "source": "虎嗅",
-     "zh": "万科把13只债券摆上谈判桌，130亿境内债谋划整体求解"
-    },
-    {
      "title": "美国扩大特斯拉电子门把手调查范围至 370 万辆，覆盖 Model S/X/3/Y 及 Cybertruck 全系车型",
      "link": "https://www.ithome.com/1/049/340.htm",
      "pubDate": "Tue, 29 Dec 2026 10:42:42 GMT",
@@ -1836,7 +1844,7 @@
      "title": "UK jobs being 'devoured' by AI",
      "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
      "pubDate": "Tue, 29 Dec 2026 10:41:16 +0000",
-     "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed Comments URL: https://news.ycombinator.com/item?id=51101734 Points: 12 # Comments: 6",
+     "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed Comments URL: https://news.ycombinator.com/item?id=51101734 Points: 20 # Comments: 17",
      "source": "Hacker News",
      "zh": "英国工作岗位正被人工智能“吞噬”"
     },
@@ -1852,7 +1860,7 @@
      "title": "Weight-loss drugs could slow ageing process, say scientists",
      "link": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
      "pubDate": "Tue, 29 Dec 2026 10:28:33 +0000",
-     "summary": "Article URL: https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists Comments URL: https://news.ycombinator.com/item?id=51101638 Points: 11 # Comments: 1",
+     "summary": "Article URL: https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists Comments URL: https://news.ycombinator.com/item?id=51101638 Points: 13 # Comments: 1",
      "source": "Hacker News",
      "zh": "科学家称减肥药可以延缓衰老过程"
     },
@@ -1876,7 +1884,7 @@
      "title": "LinkedIn 变成约会平台",
      "link": "https://www.solidot.org/story?sid=86287",
      "pubDate": "Tue, 29 Dec 2026 18:10:06 +0800",
-     "summary": "职业社交平台 LinkedIn 一直试图用户在其平台上交友约会，但它正意外成为一个日益受欢迎的约会网站。调查显示，四分之一职场人士认为 LinkedIn 是一个可接受的交友工具。部分原因在于平台上的个人资料不仅包含清晰的头像，还详细记录了个人的成长与职业历程。“如果你对伴侣有些具体的要求，上面全都列得清清楚楚，”一位加拿大女性在接受采访时表示。她提到 LinkedIn 在她步入婚姻过程中发挥了一定作用。",
+     "summary": "职业社交平台 LinkedIn 一直试图阻止用户在其平台上交友约会，但它正意外成为一个日益受欢迎的约会网站。调查显示，四分之一职场人士认为 LinkedIn 是一个可接受的交友工具。部分原因在于平台上的个人资料不仅包含清晰的头像，还详细记录了个人的成长与职业历程。“如果你对伴侣有些具体的要求，上面全都列得清清楚楚，”一位加拿大女性在接受采访时表示。她提到 LinkedIn 在她步入婚姻过程中发挥了一定作用。",
      "source": "Solidot",
      "zh": "LinkedIn 变成约会平台"
     },
@@ -1903,14 +1911,6 @@
      "summary": "每年都会有一批新作品进入公有领域，根据不同国家的版权政策：美国是作品发表 95 年之后，这意味着 1931 年发表的作品将于 2027 年进入公有领域；英国、澳大利亚等国是作者去世 70 年后，即 1956 年去世的作者作品进入公有领域；包括中国在内的亚洲多国是作者去世后 50 年，即 1976 年去世者的作品将进入公有领域。以美国为例，卓别林的《城市之光》、Tod Browning 的《德古拉》、James Whale 的《弗兰肯斯坦》等电影、George S. Schuyler 的《Black No More》、威廉·福克纳的《圣殿》、伍尔夫的《海浪》等书进入公有领域。",
      "source": "Solidot",
      "zh": "《城市之光》将进入公有领域"
-    },
-    {
-     "title": "英国TikTok Shop直播佣金涨到12%，本地化素材转化却腰斩怎么办？",
-     "link": "https://www.baijing.cn/question/639757",
-     "pubDate": "Tue, 29 Dec 2026 09:08:59 +0000",
-     "summary": "TikTok Shop英国站直播佣金从10%调到12%后，我们15人团队把德语区素材直接搬到英国直播间，投了约£3万/月，结果GPM掉到£6.2，比纯英式口播低40%。已经试过换本地主播、重拍开场钩子，但英式幽默和价格锚点的接受度还是对不上，卡在素材本地化到底该改脚本还是改投流节奏。判断标准该看哪一项？",
-     "source": "白鲸出海",
-     "zh": "英国TikTok Shop直播佣金涨到12%，本地化素材转化却腰斩怎么办？"
     }
    ]
   },
@@ -2169,6 +2169,14 @@
    "total": 13,
    "items": [
     {
+     "title": "AM Markets: Burry flags AI risks, Kingdom sells stakes, and more",
+     "link": "https://seekingalpha.com/news/4687136-am-markets-burry-flags-ai-risks-kingdom-sells-stakes-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 06:21:17 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "AM Markets：Burry 指出人工智能风险、Kingdom 出售股份等"
+    },
+    {
      "title": "We fear our 401(k)s will run out. So why do we treat our paychecks as infinite?",
      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
      "pubDate": "Tue, 29 Dec 2026 11:15:00 GMT",
@@ -2185,14 +2193,6 @@
      "zh": "我哥哥把他 70% 的遗产留给了慈善机构。我可以对这些受益人指定提出质疑吗？"
     },
     {
-     "title": "国家发改委就《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》答记者问",
-     "link": "https://finance.eastmoney.com/news/1345,202612293966930477.html",
-     "pubDate": "Tue, 29 Dec 2026 19:10:13 +0800",
-     "summary": "近日，经国务院同意，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897号，以下简称《通知》）。国家发展改革委有关负责同志就《通知》有关情况回答了记者的提问。 问：请介绍一下“两新”政策实施成效和《通知》出台的背景？ 答：推动大规模设备更新和消费品以旧换新，是党中央和国务院着眼于我国高质量发展大局作出的重大决策部署。2024年实施“两新”政策以来，在支撑产业升级、释放消费潜能、促进绿色转型、改善民生福祉等方面取得了显著成效。在“两新”政策带动下，2024年、2025年和2026年前11个月，设备工器具购置投资分别同比增长15.7",
-     "source": "东方财富资讯",
-     "zh": "国家发改委就《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》答记者问"
-    },
-    {
      "title": "2027年，AI巨头最怕听到的三个字：“够用了”",
      "link": "https://wallstreetcn.com/articles/3789138",
      "pubDate": "Tue, 29 Dec 2026 19:07:22 +0800",
@@ -2201,28 +2201,12 @@
      "zh": "2027年，AI巨头最怕听到的三个字：“够用了”"
     },
     {
-     "title": "大机构已出资多少？宽基ETF净流入1.3万亿已回补七成 成本约在3708点",
-     "link": "https://stock.eastmoney.com/news/11215,202612293966926798.html",
-     "pubDate": "Tue, 29 Dec 2026 19:03:12 +0800",
-     "summary": "财联社12月29日讯 截至12月28日，宽基ETF仍获资金净流入，已 连续18日净流入 。自7月以来，宽基ETF 累计净流入1.30万亿元 ，相当于上半年1.85万亿元净流出规模的七成。 财联社记者按月度净申购额与当月指数均价加权测算，本轮大机构资金的加权进场成本约对应上证综指 3708点 、沪深300指数4110点，分别较上半年净流出的加权点位分别低约10%、14%；以12月28日收盘价计算，本轮大机构资金的加权成本点位，分别较上证综指、沪深300指数高出4.34%和5.39%。 已回补七成，还差约5500亿 Wind数据显示，2026年上半年宽基ETF净流出1.85万亿元，其中1月单月净流",
-     "source": "东方财富资讯",
-     "zh": "大机构已出资多少？宽基ETF净流入1.3万亿已回补七成 成本约在3708点"
-    },
-    {
      "title": "DRAM price gains to slow in Q1, NAND flash prices set to decline: TrendForce",
      "link": "https://seekingalpha.com/news/4687134-dram-price-gains-to-slow-in-q1-nand-flash-prices-set-to-decline-trendforce?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 29 Dec 2026 05:58:34 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "TrendForce：第一季度 DRAM 价格涨幅放缓，NAND 闪存价格将下降"
-    },
-    {
-     "title": "2027年“两新”政策“上新” 消费品以旧换新支持3个类别",
-     "link": "https://finance.eastmoney.com/news/1345,202612293966917973.html",
-     "pubDate": "Tue, 29 Dec 2026 18:52:44 +0800",
-     "summary": "记者12月29日从国家发展改革委获悉，近日，经国务院同意，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。 在总体延续2026年支持内容的基础上，2027年设备更新作了进一步优化调整，包括支持住宅电梯更新和老旧小区加装电梯、住宅二次供水设施更新改造、 教育 文体和医疗养老设备更新，支持 新能源 城市 公交 车及动力 电池 更新等。 2027年消费品以旧换新支持3个类别：一是支持个人消费者换购、新购 新能源 乘用车 和 新能源 皮卡车；二是支持居民家庭厨房燃气安防配件和燃烧器具安全节能改造、卫生间节水和适老化改造，以及家庭清洁 机器人 购置；三是支持北方",
-     "source": "东方财富资讯",
-     "zh": "2027年“两新”政策“上新” 消费品以旧换新支持3个类别"
     },
     {
      "title": "Taiwan pushes back at Trump over China claims, says 'America's AI ambitions need Taiwan'",
@@ -2247,30 +2231,6 @@
      "summary": "国家“八纵八横”主通道基本成型后，山东高铁建设的重点正从搭建大骨架转向织密区域网络、提升枢纽转换效率和都市圈通勤能力。新开通高铁大多深入县域腹地，站点直抵产业强县、人口大县；对县域经济占比高的山东来说，这是路网下沉与县域经济的匹配。",
      "source": "经济观察网",
      "zh": "山东高铁再夺第一，下一程怎么走？"
-    },
-    {
-     "title": "两部委发布2027年实施大规模设备更新和消费品以旧换新政策",
-     "link": "https://finance.eastmoney.com/news/1345,202612293966910779.html",
-     "pubDate": "Tue, 29 Dec 2026 18:45:32 +0800",
-     "summary": "国家发展改革委 财政部关于2027年实施大规模 设备更新和消费品以旧换新政策的通知 发改环资〔2026〕1897号 各省、自治区、直辖市人民政府，国务院各部委、各直属机构： 为全面贯彻党的二十大和二十届历次全会精神，认真落实中央经济工作会议部署，根据《推动大规模设备更新和消费品以旧换新行动方案》（国发〔2024〕7号），经国务院同意，现就2027年实施大规模设备更新和消费品以旧换新政策通知如下。 一、深入推进设备更新 （一）优化设备更新支持内容。 保持设备更新政策支持力度，聚焦民生改善、绿色低碳、产业升级、安全韧性，优化支持领域和内容。改善居民生活品质，支持住宅电梯更新和老旧小区加装电梯、住宅",
-     "source": "东方财富资讯",
-     "zh": "两部委发布2027年实施大规模设备更新和消费品以旧换新政策"
-    },
-    {
-     "title": "国务院国资委：将指导中国诚通、中国国新和具备条件的中央企业用好用足股票回购增持贷款 积极开展有关股票回购和增持",
-     "link": "https://finance.eastmoney.com/news/1345,202612293966900084.html",
-     "pubDate": "Tue, 29 Dec 2026 18:37:48 +0800",
-     "summary": "国务院国资委有关负责同志就健全中央企业常态化稳市机制答记者问。 下一步，国务院国资委在指导中央企业开展常态化稳市工作方面将开展哪些工作？ 答：用好配套支持政策。国务院国资委将指导中国诚通、中国国新和具备条件的中央企业用好用足股票回购增持贷款，积极开展有关股票回购和增持。进一步强化考核引领，对稳市工作取得积极成效的，在中央企业负责人经营业绩考核中给予加分奖励；因稳市工作对经济效益、资产负债率等考核指标产生负面影响的，在考核评价中予以剔除。坚持包容审慎监管，对忠实勤勉、未牟私利前提下，股票回购增持可能产生的损失给予客观评价，坚决落实“三个区分开来”，按规定程序容错免责。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "国务院国资委：将指导中国诚通、中国国新和具备条件的中央企业用好用足股票回购增持贷款 积极开展有关股票回购和增持"
-    },
-    {
-     "title": "国务院国资委：将加大回购增持力度 持续督导中央企业及控股上市公司积极落实增持回购计划",
-     "link": "https://finance.eastmoney.com/news/1345,202612293966898919.html",
-     "pubDate": "Tue, 29 Dec 2026 18:35:29 +0800",
-     "summary": "国务院国资委有关负责同志就健全中央企业常态化稳市机制答记者问。 下一步，国务院国资委在指导中央企业开展常态化稳市工作方面将开展哪些工作？ 国务院国资委有关负责同志表示，加大回购增持力度。国务院国资委将指导中央企业进一步深化落实《关于支持中央企业控股上市公司股票回购增持的意见》，将股票回购注销作为市值管理的重要工具和长期性基础性投资者回报安排，在央企控股上市公司股价非理性下跌等情况下积极增持股票；指导中央企业提前筹划回购增持预案，健全决策和执行的快速反应机制，提升稳市工作的敏捷度和精准性；持续督导中央企业及控股上市公司积极落实增持 回购计划 ，引导中央企业在稳定资本市场预期、提振投资者信心方面当",
-     "source": "东方财富资讯",
-     "zh": "国务院国资委：将加大回购增持力度 持续督导中央企业及控股上市公司积极落实增持回购计划"
     },
     {
      "title": "XPENG’s chip arm XENITH partners with SENIOR AUTO, JOYNEXT on L4 heavy-duty AI",
@@ -2327,14 +2287,6 @@
      "summary": "“Electric Love” hitmaker Børns has sold his California property for $1.3 million—just two years after he purchased it.",
      "source": "MarketWatch",
      "zh": "歌手 Børns 在购买洛杉矶迷人平房仅两年后就以 130 万美元的价格出售"
-    },
-    {
-     "title": "Saudi Prince Alwaleed's firm sells $2B of global stocks",
-     "link": "https://seekingalpha.com/news/4687131-saudi-prince-alwaleeds-firm-sells-2b-of-global-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 05:00:01 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "沙特王子阿尔瓦利德的公司出售价值 20 亿美元的全球股票"
     },
     {
      "title": "古巴局势扰动，美股期指涨跌互现，美股盘前量子计算、芯片股普涨，金油齐涨，美债下挫",
@@ -2407,6 +2359,54 @@
      "summary": "Communist regime’s complex power structure has hampered negotiations with the US",
      "source": "Financial Times",
      "zh": "谁才是古巴真正的统治者？"
+    },
+    {
+     "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+     "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+     "pubDate": "Tue, 29 Dec 2026 01:30:00 GMT",
+     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+     "source": "MarketWatch",
+     "zh": "今年最受欢迎的金钱主义信件来自一位 70 多岁的沃尔玛员工"
+    },
+    {
+     "title": "Trump set for showdown with Congress over Cuba strikes",
+     "link": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
+     "pubDate": "Tue, 29 Dec 2026 00:52:44 GMT",
+     "summary": "Democrats promise motion to curtail military force, setting up clash over president’s powers",
+     "source": "Financial Times",
+     "zh": "特朗普将就古巴袭击问题与国会摊牌"
+    },
+    {
+     "title": "The housing market is still struggling, but prices keep rising. Here&apos;s why",
+     "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+     "pubDate": "Mon, 28 Dec 2026 19:56:55 GMT",
+     "summary": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
+     "source": "CNBC",
+     "zh": "房地产市场仍在苦苦挣扎，但价格却持续上涨。这就是为什么"
+    },
+    {
+     "title": "US gives Cuba a ‘short’ window to negotiate after strikes",
+     "link": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
+     "pubDate": "Mon, 28 Dec 2026 18:48:58 GMT",
+     "summary": "President declines to set out demands but threatens further military action if Havana resists talks",
+     "source": "Financial Times",
+     "zh": "美国在袭击后给予古巴“短暂”谈判窗口"
+    },
+    {
+     "title": "Nvidia may be a coiled spring. Here&apos;s how Mike Khouw is trading it",
+     "link": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+     "pubDate": "Mon, 28 Dec 2026 16:59:21 GMT",
+     "summary": "Nvidia could be the surprise 'contrarian' pick of 2027",
+     "source": "CNBC",
+     "zh": "Nvidia 可能是一个螺旋弹簧。以下是 Mike Khouw 的交易方式"
+    },
+    {
+     "title": "The Cuban drones that the US claimed were a threat",
+     "link": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1",
+     "pubDate": "Mon, 28 Dec 2026 15:46:07 GMT",
+     "summary": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited",
+     "source": "Financial Times",
+     "zh": "美国声称古巴无人机构成威胁"
     }
    ]
   },

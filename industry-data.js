@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/30 11:42:54",
+ "generated_at": "2026/12/30 11:49:45",
  "recent_days": 7,
  "industries": [
   {
@@ -1071,7 +1071,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 09:30:00 +0000",
      "summary": "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why.",
      "source": "STAT News",
-     "zh": "STAT+：随着健康人工智能在 2026 年爆发，研究人员如何用证据迎接这一时刻"
+     "zh": "STAT+：随着健康人工智能在 2026 年爆发，研究人员如何用证据来应对这一时刻"
     },
     {
      "title": "3 questions about drug and addiction policy to watch",
@@ -1170,14 +1170,6 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
-     "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
-     "link": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
-     "pubDate": "Tue, 29 Dec 2026 22:41:56 +0000",
-     "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed… The post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "SpaceX 推出用于月球和月地空间的 605 颗卫星 Lunarlink 网络"
-    },
-    {
      "title": "Successful spacewalk complete; replacement coolant pump up and running",
      "link": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
      "pubDate": "Tue, 29 Dec 2026 22:00:53 +0000",
@@ -1207,7 +1199,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 20:11:35 +0000",
      "summary": "On Dec. 29, 1777, Captain James Cook observed an annular solar eclipse, also known as a ring of fire in the sky. Here's why it mattered.",
      "source": "Space.com",
-     "zh": "在太空的这一天！ 1777 年 12 月 29 日：詹姆斯·库克船长在寻找西北航道时观察到日环食"
+     "zh": "在太空的这一天！ 1777 年 12 月 29 日：詹姆斯·库克船长在寻找西北航道时观测到日环食"
     },
     {
      "title": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force",
@@ -1216,14 +1208,6 @@ window.INDUSTRY_DATA = {
      "summary": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is delayed to no earlier than Jan. 3, 2027.",
      "source": "Spaceflight Now",
      "zh": "恶劣天气阻碍了 SpaceX 猎鹰 9 号为美国太空军发射数据卫星的计划"
-    },
-    {
-     "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
-     "pubDate": "Tue, 29 Dec 2026 17:03:20 +0000",
-     "summary": "The final days of 2026 will see a quiet launch manifest, with only three launches… The post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "发射预览：Vega C、Falcon 9 将于 2026 年结束并于 2027 年开放"
     },
     {
      "title": "Dramatic, Colorful Scene in Orion A",
@@ -1266,20 +1250,20 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX 变成了什么？埃隆·马斯克 (Elon Musk) 的公司在 2026 年发生了怎样的变革"
     },
     {
-     "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
-     "link": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
-     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
-     "summary": "Two astronauts performed the third in a series of three spacewalks and replaced a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
-     "source": "Space.com",
-     "zh": "宇航员在国际空间站 3 次太空行走中的第 3 次成功完成冷却系统修复"
-    },
-    {
      "title": "The top 10 astronomical discoveries of 2026",
      "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
      "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
      "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
      "source": "Space.com",
      "zh": "2026年十大天文发现"
+    },
+    {
+     "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
+     "link": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
+     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
+     "summary": "Two astronauts performed the third in a series of three spacewalks and replaced a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
+     "source": "Space.com",
+     "zh": "宇航员在国际空间站 3 次太空行走中的第 3 次成功完成冷却系统修复"
     },
     {
      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
@@ -1306,14 +1290,6 @@ window.INDUSTRY_DATA = {
      "zh": "美国宇航局与阿耳忒弥斯协议合作伙伴为月球探索注入动力"
     },
     {
-     "title": "Avio’s Vega C launches all-Italian radar constellation",
-     "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
-     "pubDate": "Mon, 28 Dec 2026 16:38:40 +0000",
-     "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Avio 的 Vega C 推出全意大利雷达星座"
-    },
-    {
      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
      "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
      "pubDate": "Mon, 28 Dec 2026 15:25:51 +0000",
@@ -1328,14 +1304,6 @@ window.INDUSTRY_DATA = {
      "summary": "A lunar economy only works if the hardware sent to the Moon can operate for more than 14 days of lunar sunshine at a time. That’s where nuclear power comes in. The post Top 5 of 2026: Nuclear appeared first on Payload .",
      "source": "Payload",
      "zh": "2026 年前 5 名：核能"
-    },
-    {
-     "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
-     "link": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
-     "pubDate": "Mon, 28 Dec 2026 04:44:00 +0000",
-     "summary": "NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "SLS 短堆栈已准备好在 Artemis III 之前进行 39B 测试"
     },
     {
      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
@@ -1370,28 +1338,12 @@ window.INDUSTRY_DATA = {
      "zh": "2026 年前 5 名：农历"
     },
     {
-     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
-     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
-     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
-     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "美国宇航局在文件中概述了从月球基地到火星的计划；确定月球探索的技术差距"
-    },
-    {
      "title": "Top 5 of 2026: National Security",
      "link": "https://payloadspace.com/top-5-of-2026-national-security/",
      "pubDate": "Thu, 24 Dec 2026 13:30:00 +0000",
      "summary": "From Golden Dome to dogfighting in space to international actors ensuring they’re protected in orbit, here are some of our top national security stories of the year. The post Top 5 of 2026: National Security appeared first on Payload .",
      "source": "Payload",
      "zh": "2026 年前 5 名：国家安全"
-    },
-    {
-     "title": "Humanity now has its first Fully Recoverable Rocket",
-     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
-     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
-     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "人类现在拥有第一枚完全可回收火箭"
     },
     {
      "title": "2026 Wrapped: Funding Boom",
@@ -1503,7 +1455,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 09:43:10 -0500",
      "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
      "source": "BleepingComputer",
-     "zh": "不到 10% 的用户使用隐藏的 Claude Code 数据收集器"
+     "zh": "不到 10% 的用户使用隐藏的克劳德代码数据收集器"
     },
     {
      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
@@ -1618,6 +1570,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "人人都在造软件却没人用了，2026年底硅谷为什么集体疲惫？",
+     "link": "https://www.huxiu.com/article/4918325.html?f=rss",
+     "pubDate": "Wed, 30 Dec 2026 11:39:28 +0800",
+     "summary": "本文来自微信公众号： 深思圈 ，作者：深思圈，原文标题：《人人都在造软件却没人用了，2026 年底硅谷为什么集体疲惫？》 2026年最后一周，硅谷技术圈讨论最热的不是新模型发布，也不是大额融资，而是一位写了15年代码的工程师在Hacker News上发的一篇短文。标题只有两个词：I'm Exhausted，我精疲力竭了。不到两天，这篇没有任何技术干货的帖子就冲上了2000多个赞、840多条评论。 同一周，社区里还有两场吵得很凶的讨论，一场说“人人都在造软件，却根本没人用”，另一场争论“工程师还要不要继续读代码”。差不多时候，日本词典出版社公布的2026年度新词也指向了类似的情绪，三省堂选了“被",
+     "source": "虎嗅",
+     "zh": "人人都在造软件却没人用了，2026年底硅谷为什么集体疲惫？"
+    },
+    {
      "title": "墨西哥独立站本地支付方式，哪种最适合高退货品类？",
      "link": "https://www.baijing.cn/question/639764",
      "pubDate": "Wed, 30 Dec 2026 03:39:26 +0000",
@@ -1640,6 +1600,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 赛博商人 ，作者：赛博商人，原文标题：《60 亿到账后，蚂蚁灵波要做的 “通用大脑”，还轮得到它做吗？》 12月29日上午，蚂蚁灵波发了一封全员信，宣布60亿元A轮融资落地。 中国电信人工智能基金、汇川产投、蓝思科技、鱼跃科技、航民股份等产业资本，加上深创投、君联资本、春华资本、凯辉、复星锐正等财务机构，一共20多家一起进场，蚂蚁集团继续跟投。 有消息说，这轮采用三批同时签约，对应估值分别是100亿、150亿、200亿，各家入股价格并不一样。 这个时间点很微妙。 今年8月宇树上市之后，人形机器人的一级市场其实在变冷，财新采访的投资人里，已经有人明确说：通用模型有颠覆风险，",
      "source": "虎嗅",
      "zh": "60 亿到账后，蚂蚁灵波要做的 “通用大脑”，还轮得到它做吗？"
+    },
+    {
+     "title": "华为新年致辞：战略聚焦，激发活力，全力以赴抓住时代机遇",
+     "link": "https://www.ithome.com/1/049/574.htm",
+     "pubDate": "Wed, 30 Dec 2026 03:25:21 GMT",
+     "summary": "IT之家 12 月 30 日消息，今天（30 日）上午，华为轮值董事长徐直军发表 2027 年新年致辞，主题为“战略聚焦，激发活力，全力以赴抓住时代机遇”。 IT之家附致辞全文如下： 迎难而上，再启新程。经过全体员工八年的艰苦努力，在客户、伙伴的支持下，我们迈上了新的台阶：2026 年销售收入预计超过 1 万亿元人民币，创历史新高！ 公司通过战略聚焦，实现稳健经营，业务发展态势良好。我们助力运营商建成 60 万个 5G-A站点，为 1.8 亿用户带来极速体验；昇腾 950 系列产品开始规模服务互联网企业和模型公司，为大模型训练与推理应用提供强劲的算力支撑；在金融、公共事业、制造、电力等行业，发",
+     "source": "IT之家",
+     "zh": "华为新年致辞：战略聚焦，激发活力，全力以赴抓住时代机遇"
     },
     {
      "title": "爱美客3.3亿赎回童颜针，但医美行业的牌照红利到期了",
@@ -1696,14 +1664,6 @@ window.INDUSTRY_DATA = {
      "summary": "大厂换骨，算力入表。",
      "source": "钛媒体",
      "zh": "互联网大厂，全面重资产化"
-    },
-    {
-     "title": "美军空袭之前，被陈志搅乱的古巴雪茄生意",
-     "link": "https://www.huxiu.com/article/4918315.html?f=rss",
-     "pubDate": "Wed, 30 Dec 2026 11:15:20 +0800",
-     "summary": "本文来自微信公众号： 深潮 TechFlow ，作者：值得关注的 12月28日凌晨，美军空袭了哈瓦那港。 古巴当天宣布与美国断交，加勒比海的紧张局势骤然升级，全球资本市场也随之动荡。 每逢一个地方燃起战火，大家总会下意识地盘点世界有什么东西离不开它。中东是石油，乌克兰是粮食。轮到古巴这个被封锁了六十多年的岛国，早已很难左右哪一种大宗商品的价格。 想来想去，只剩下雪茄。 于是空袭消息传开后，社媒上最有流量效果的感叹是：「完了，古巴雪茄要涨价了。」 这份担心并非没有来由。不过就目前的公开信息看，这次空袭的目标是港口的军事设施和船厂，还没有烟田或雪茄工厂受损的报道。 但一个冷知识是，古巴雪茄的短缺，",
-     "source": "虎嗅",
-     "zh": "美军空袭之前，被陈志搅乱的古巴雪茄生意"
     },
     {
      "title": "某厂子系阔直板曝光：测试 6.3 英寸-6.4 英寸左右阔屏，预计为小米 REDMI 旗下",
@@ -1768,14 +1728,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 30 日消息，汽车媒体 Electrek 昨日（12 月 29 日）发布博文， 披露了特斯拉私人版 Cybercab 的更多协议细节。 转售受限，违约代价高 在转售方面，车主可以用 29,990 美元 （IT之家注：现汇率约合 20 万元人民币） 购得这款车，但不能自由处置。协议规定，未经特斯拉事先书面同意，不得出售、转让（收泛指转移所有权或占有，包括赠与、过户）、让与（法律上转移权利或合同地位）车辆，亦不得在车辆上设定抵押等权利负担。 车主若擅自出售，特斯拉可以停用车辆，直至车辆归还特斯拉或转交给其认可的人。车主还需支付 5 万美元 （现汇率约合 33.4 万元人民币） ",
      "source": "IT之家",
      "zh": "买 Cybercab 像签“卖身契”？想卖车得官方点头，特斯拉却能随时收回"
-    },
-    {
-     "title": "技嘉发布 7 款 CES 2027 电竞显示器新品：6 款 OLED + 1 款 IPS LCD",
-     "link": "https://www.ithome.com/1/049/518.htm",
-     "pubDate": "Wed, 30 Dec 2026 02:51:33 GMT",
-     "summary": "IT之家 12 月 30 日消息，技嘉 (GIGABYTE) 提前发布了 7 款将于 CES 2027 正式亮相的电竞显示器新品，包括 6 款 OLED 面板型号和 1 款 IPS LCD 面板型号。 其中 6 款 OLED 显示器均获得 VESA DisplayHDR True Black 600 认证 ；3 款定位更高的 AORUS ‎FO 产品和 GIGABYTE ‎MO27Q54GP 均提供 Display Port 2.1b (UHBR20) 接口，HDMI 2.1 接口则支持 eARC（增强型音频回传讯道）功能。 GO25F54G、M27U16M、MO27Q40、FO32U24MP",
-     "source": "IT之家",
-     "zh": "技嘉发布 7 款 CES 2027 电竞显示器新品：6 款 OLED + 1 款 IPS LCD"
     },
     {
      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
@@ -1866,14 +1818,6 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
-     "title": "The iPhone 18, 18e and Air 2 are rumored to launch in early March",
-     "link": "https://www.gsmarena.com/the_iphone_18_18e_and_air_2_are_rumored_to_launch_in_early_march-news-76104.php",
-     "pubDate": "Wed, 30 Dec 2026 04:04:02 +0100",
-     "summary": "Bloomberg’s Mark Gurman has reported that Apple’s first order of business for 2027 is to launch the iPhone 18, iPhone 18e and iPhone Air 2, which will happen in a February-March time frame, roughly speaking. X poster @earlyappleleaks writes “iPhone 18 Delivers on March 10”, which does fall within th",
-     "source": "GSMArena",
-     "zh": "据传 iPhone 18、18e 和 Air 2 将于 3 月初推出"
-    },
-    {
      "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
      "link": "https://sspai.com/post/121562",
      "pubDate": "Wed, 30 Dec 2026 10:13:39 +0800",
@@ -1882,28 +1826,12 @@ window.INDUSTRY_DATA = {
      "zh": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标"
     },
     {
-     "title": "Galaxy Buds4 Pro and Buds3 Pro can now work as hearing aids in the US",
-     "link": "https://www.gsmarena.com/galaxy_buds4_pro_and_buds3_pro_can_now_work_as_hearing_aids_in_the_us-news-76107.php",
-     "pubDate": "Wed, 30 Dec 2026 02:31:02 +0100",
-     "summary": "Back in the summer, Samsung's Hearing Aid feature for the Galaxy Buds got cleared by the FDA in the US. Today the company has announced that the feature, along with the hearing test that tunes it and a loud-noise protection mode, is finally rolling out to Galaxy Buds4 Pro and Galaxy Buds3 Pro users ",
-     "source": "GSMArena",
-     "zh": "Galaxy Buds4 Pro 和 Buds3 Pro 现在可以在美国用作助听器"
-    },
-    {
      "title": "How to block any website on Chrome",
      "link": "https://www.engadget.com/2355973/how-to-block-websites-on-chrome/",
      "pubDate": "Wed, 30 Dec 2026 01:00:00 +0000",
      "summary": "The internet can be dangerous, and sometimes the only way to keep the threat at bay is to block certain sites outright. Here's how to do that in Chrome.",
      "source": "Engadget",
      "zh": "如何阻止 Chrome 上的任何网站"
-    },
-    {
-     "title": "The Elec: The iPhone 20 Pro models will use next-gen Samsung displays",
-     "link": "https://www.gsmarena.com/the_elec_the_iphone_20_pro_models_will_use_next_gen_samsung_displays-news-76103.php",
-     "pubDate": "Wed, 30 Dec 2026 01:31:03 +0100",
-     "summary": "Samsung announced the M16 luminescent material back in September – this display tech made its way into the iPhone 18 Pro series and the iPhone Duo (and Android phones like the iQOO 16). Its sequel will reportedly be used for the 20th anniversary edition iPhones. Samsung M17 uses Phosphorescent Sensi",
-     "source": "GSMArena",
-     "zh": "The Elec：iPhone 20 Pro 机型将使用下一代三星显示屏"
     },
     {
      "title": "Apple rolls out age confirmation for new Apple Accounts in California",
@@ -1970,14 +1898,6 @@ window.INDUSTRY_DATA = {
      "zh": "Meta AI 负责人在泄露的评论中表示“人类是如此愚蠢”"
     },
     {
-     "title": "Samsung Galaxy Fit4 official-looking renders leak in all three colors",
-     "link": "https://www.gsmarena.com/samsung_galaxy_fit4_officiallooking_renders_leak_in_all_three_colors-news-76099.php",
-     "pubDate": "Tue, 29 Dec 2026 23:03:02 +0100",
-     "summary": "Legendary leaker Evan Blass has shared official-looking images of the Samsung Galaxy Fit4, showing the fitness band from every angle in black, silver with a white strap, and green. We first saw the Fit4 in leaked renders back in October, and the design will look familiar to anyone who has seen its p",
-     "source": "GSMArena",
-     "zh": "三星 Galaxy Fit4 三种颜色的官方外观渲染图泄露"
-    },
-    {
      "title": "AirPods Pro 3 update bug is filling phone storage with gigabytes of duplicate downloads",
      "link": "https://www.androidauthority.com/airpods-update-bug-3750787/",
      "pubDate": "Tue, 29 Dec 2026 22:01:03 +0000",
@@ -2026,14 +1946,6 @@ window.INDUSTRY_DATA = {
      "zh": "新款三星 Galaxy 手机的实际使用寿命是多长？"
     },
     {
-     "title": "Another leak says the iPhone 18e could gain Camera Control",
-     "link": "https://www.gsmarena.com/another_leak_says_the_iphone_18e_could_gain_camera_control-news-76100.php",
-     "pubDate": "Tue, 29 Dec 2026 21:31:02 +0100",
-     "summary": "A recent leak suggested that the iPhone 18e would feature Apple's Camera Control button, and now a well-known tipster has backed up that claim. If true, the iPhone 18e will be the first model in Apple's \"e\" lineup to get Camera Control, which debuted with the iPhone 16 series. Tipster Digital Chat S",
-     "source": "GSMArena",
-     "zh": "另一则泄密称 iPhone 18e 可能获得相机控制功能"
-    },
-    {
      "title": "HomeView is getting a new wall mount option with one key advantage",
      "link": "https://9to5mac.com/2026/12/29/homeview-is-getting-a-new-wall-mount-option-with-one-key-advantage/",
      "pubDate": "Tue, 29 Dec 2026 20:13:56 +0000",
@@ -2074,14 +1986,6 @@ window.INDUSTRY_DATA = {
      "zh": "新视频预览展示了 One UI 9.5 的文本提取升级如何工作"
     },
     {
-     "title": "The Motorola Razr Flex 27 gets prematurely listed on eBay",
-     "link": "https://www.gsmarena.com/the_motorola_razr_flex_27_gets_prematurely_listed_on_ebay-news-76102.php",
-     "pubDate": "Tue, 29 Dec 2026 20:02:02 +0100",
-     "summary": "The Motorola Razr Flex 27, Moto’s first wide foldable, will debut at CES 2027. In the meantime, the phone has leaked numerous times – we can add another mark to the tally as the Flex just appeared on eBay Italy. The listing is for a 12/512GB Moto Razr Flex 27 and is priced at €1,796. Of course, this",
-     "source": "GSMArena",
-     "zh": "摩托罗拉 Razr Flex 27 提前在 eBay 上架"
-    },
-    {
      "title": "These 5 MacBook Pro settings can help boost your productivity",
      "link": "https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity/",
      "pubDate": "Tue, 29 Dec 2026 19:00:00 +0000",
@@ -2104,6 +2008,54 @@ window.INDUSTRY_DATA = {
      "summary": "Claude’s Android and iOS apps had device screening code too, and Anthropic is removing it.",
      "source": "Android Authority",
      "zh": "Anthropic 的设备筛选争议延伸至 Claude 的 Android 和 iOS 应用程序"
+    },
+    {
+     "title": "Samsung’s latest Galaxy Buds Pro update introduces hearing aid support",
+     "link": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
+     "pubDate": "Tue, 29 Dec 2026 17:10:00 +0000",
+     "summary": "Samsung is rolling out a new FDA-approved update to Galaxy Buds 4 Pro and Galaxy Buds 3 Pro users in the US designed around both improving your current ability to hear and protecting your hearing in the years to come. more…",
+     "source": "9to5Google",
+     "zh": "三星最新的 Galaxy Buds Pro 更新引入了助听器支持"
+    },
+    {
+     "title": "Pixel Watch 5 long-term review: Maybe this ain’t for me anymore [Video]",
+     "link": "https://9to5google.com/2026/12/29/pixel-watch-5-long-term-review-maybe-this-aint-for-me-anymore-video/",
+     "pubDate": "Tue, 29 Dec 2026 17:00:00 +0000",
+     "summary": "The Pixel Watch 5 is a stunning product that, somewhat confusingly, I haven’t quite loved enough to keep wearing…but not for the reasons you would expect. more…",
+     "source": "9to5Google",
+     "zh": "Pixel Watch 5 长期评测：也许这不再适合我了 [视频]"
+    },
+    {
+     "title": "Fitbit Air is already tracking your breathing quality stats ahead of Google Health support",
+     "link": "https://9to5google.com/2026/12/29/fitbit-air-breathing-quality-stats/",
+     "pubDate": "Tue, 29 Dec 2026 16:55:00 +0000",
+     "summary": "Google Health’s new breathing quality metric is promised to come to Fitbit Air eventually and, as it turns out, trackers are already collecting this data. more…",
+     "source": "9to5Google",
+     "zh": "Fitbit Air 已在 Google Health 支持之前跟踪您的呼吸质量统计数据"
+    },
+    {
+     "title": "Galaxy S27 Ultra’s replacement for missing 3x telephoto camera sounds bad",
+     "link": "https://9to5google.com/2026/12/29/samsung-galaxy-s27-ultra-3x-telephoto-camera-leak/",
+     "pubDate": "Tue, 29 Dec 2026 16:30:00 +0000",
+     "summary": "Samsung’s Galaxy S27 Ultra is bringing some notable changes, but one of those is the removal of its 3x telephoto camera and the replacement, according to one leaker, sounds pretty… bad . more…",
+     "source": "9to5Google",
+     "zh": "Galaxy S27 Ultra 替换缺失的 3 倍长焦摄像头听起来很糟糕"
+    },
+    {
+     "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+     "link": "https://sspai.com/post/121846",
+     "pubDate": "Tue, 29 Dec 2026 17:03:00 +0800",
+     "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
+     "source": "少数派",
+     "zh": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单"
+    },
+    {
+     "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+     "link": "https://sspai.com/post/121807",
+     "pubDate": "Tue, 29 Dec 2026 14:23:05 +0800",
+     "summary": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。 查看全文",
+     "source": "少数派",
+     "zh": "对话 INFTYLAB：一个「设计师团队」的产品哲学"
     }
    ]
   },
@@ -2114,6 +2066,54 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Trump says patience with &apos;Cuban dictatorship is not unlimited&apos; as UN condemns American strikes",
+     "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+     "pubDate": "Wed, 30 Dec 2026 03:48:39 GMT",
+     "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+     "source": "CNBC",
+     "zh": "联合国谴责美国空袭，特朗普表示对“古巴独裁政权的耐心不是无限的”"
+    },
+    {
+     "title": "Sand.ai发布MAGI-2.5，价格与MAGI-2一致",
+     "link": "https://finance.eastmoney.com/news/1360,202612303967823926.html",
+     "pubDate": "Wed, 30 Dec 2026 11:42:11 +0800",
+     "summary": "12月30日，Sand.ai（三呆科技）正式发布新一代视频生成模型MAGI-2.5。相比MAGI-2，新模型在高速运动场景下的画面更加稳定，单次生成可使用的参考素材由20个增加至70个。MAGI-2.5的价格与此前MAGI-2的定价一致，1080p即时生成API输出价格为0.5元/秒，参考图片限时免费，参考视频按输入时长0.3元/秒。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "Sand.ai发布MAGI-2.5，价格与MAGI-2一致"
+    },
+    {
+     "title": "政策延长优化 六大行明确个人消费贷财政贴息细则",
+     "link": "https://finance.eastmoney.com/news/1345,202612303967823843.html",
+     "pubDate": "Wed, 30 Dec 2026 11:42:01 +0800",
+     "summary": "工商银行 、 农业银行 、 中国银行 、 建设银行 、 交通银行 、 邮储银行 表示，积极落实有关要求，个人消费贷款（含信用卡分期）财政贴息政策延续实施至2027年12月31日，居民在政策实施期内发生的符合贴息条件的消费可按规定享受最长1年的贴息。 财政部、国家发展改革委等六部门12月29日对外发布通知，明确自2027年1月1日起，延续并优化实施财政金融协同促内需政策。 六大行表示，为最大程度便利客户，此前已签署过相关贴息服务协议的客户，适用最新贴息政策，无需重新签订协议。同时，办理个人消费贷款和信用卡分期贴息不额外收取服务费用。 建设银行 介绍，贴息比例为年化1个百分点，且最高不超过贷款合同",
+     "source": "东方财富股票",
+     "zh": "政策延长优化 六大行明确个人消费贷财政贴息细则"
+    },
+    {
+     "title": "“宁王”放量大涨重返万亿 电池板块逆势拉升 发生了什么？",
+     "link": "https://finance.eastmoney.com/news/11822,202612303967823728.html",
+     "pubDate": "Wed, 30 Dec 2026 11:41:01 +0800",
+     "summary": "年内倒数第二个交易日，A股延续盘整，双创再度走低，上证50逆市涨0.7%，全市场共4678股飘绿。 盘面上， 电池 板块触底回升， 时代万恒 、 石大胜华 、 丰元股份 、 龙蟠科技 强势涨停， 海科新源 再度20cm封板， 华盛锂电 、 恩捷股份 、 当升科技 等多股跟涨。 板块“一哥” 宁德时代 A股大涨3.84%，H股涨2.80%，按证监会算法，公司 总市值重回万亿大关 ；其半日成交额亦高达85.60亿元，位居A股首位。 比亚迪 A+H股均涨约5%。 政策、产业与龙头动作共振 综合 市场观点， 电池 产业链今日的反弹，最直接催化来自政策端的供需“双管齐下”。 需求侧，国家发改委印发《关于",
+     "source": "东方财富股票",
+     "zh": "“宁王”放量大涨重返万亿 电池板块逆势拉升 发生了什么？"
+    },
+    {
+     "title": "香港金管局人工智能生成网络风险专责小组发布公共资源加强网络防卫韧性",
+     "link": "https://finance.eastmoney.com/news/1350,202612303967823633.html",
+     "pubDate": "Wed, 30 Dec 2026 11:40:28 +0800",
+     "summary": "12月30日，香港金管局牵头成立的 人工智能 生成网络风险专责小组今日发布两份刊物，共同协助香港金融业及早部署A.I.迅速发展带来的网络风险，提升应对能力。两份刊物为： 一、《应对 人工智能 相关网络风险的实务指引》，把专责小组成员的专业知识和经验整合成良好做法，供金融机构在管理网络风险的各阶段采用。 二、《A.I.网络防卫用例集》，透过例子展示金融机构如何安全和负责任地采用以A.I. 对抗A.I.策略，加强网络防卫。 专责小组将考虑把当中具潜力的用例纳入生成式 人工智能 (GenA.I.)沙盒++下新设的网络专用通道，并于2027年进行实际测试。香港金管局将继续通过专责小组和其他渠道，监察A",
+     "source": "东方财富股票",
+     "zh": "香港金管局人工智能生成网络风险专责小组发布公共资源加强网络防卫韧性"
+    },
+    {
+     "title": "珈伟新能：深圳坪山区野宝1.3MW分布式光伏项目开工",
+     "link": "https://finance.eastmoney.com/news/11219,202612303967823478.html",
+     "pubDate": "Wed, 30 Dec 2026 11:37:00 +0800",
+     "summary": "据 珈伟新能 消息，12月29日，由 珈伟新能 旗下子公司珈伟绿能承建的深圳坪山野宝1.3MW分布式光伏项目正式开工。经计算，电站建成后预计25年总发电量可达2992.36万kWh，25年运营期年均发电量约119.69万kWh。可有效降低园区企业用电成本，提升园区绿色 电力 使用比例。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "珈伟新能：深圳坪山区野宝1.3MW分布式光伏项目开工"
+    },
+    {
      "title": "“确定性大机会”！华为定调AI基建：资源争夺白热化 三个环节持续紧张",
      "link": "https://stock.eastmoney.com/news/11215,202612303967821240.html",
      "pubDate": "Wed, 30 Dec 2026 11:36:11 +0800",
@@ -2122,44 +2122,12 @@ window.INDUSTRY_DATA = {
      "zh": "“确定性大机会”！华为定调AI基建：资源争夺白热化 三个环节持续紧张"
     },
     {
-     "title": "美国今年麻疹确诊病例逼近1万例 死亡人数升至23人",
-     "link": "https://finance.eastmoney.com/news/11790,202612303967823279.html",
-     "pubDate": "Wed, 30 Dec 2026 11:34:10 +0800",
-     "summary": "当地时间12月29日，美国疾病控制与预防中心（CDC）将今年麻疹相关死亡人数从12月18日公布的22人上调至23人。美国正经历35年来最严重的麻疹疫情。截至12月28日，美国累计报告9934例麻疹确诊病例，1025人因麻疹住院。（央视新闻） （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "美国今年麻疹确诊病例逼近1万例 死亡人数升至23人"
-    },
-    {
-     "title": "英国海事贸易组织：收到有关沙特阿拉伯吉赞炼油厂发生事件的报告",
-     "link": "https://finance.eastmoney.com/news/1356,202612303967823381.html",
-     "pubDate": "Wed, 30 Dec 2026 11:33:57 +0800",
-     "summary": "英国海事贸易组织称，收到有关沙特阿拉伯吉赞炼油厂发生事件的报告。经核实的消息来源报道，一艘油轮被不明抛射物击中。船员报告安全，未发现环境影响。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "英国海事贸易组织：收到有关沙特阿拉伯吉赞炼油厂发生事件的报告"
-    },
-    {
-     "title": "机构：2035年全球物理AI设备出货量预计突破3500万台",
-     "link": "https://finance.eastmoney.com/news/1360,202612303967822840.html",
-     "pubDate": "Wed, 30 Dec 2026 11:33:54 +0800",
-     "summary": "根据Counterpoint Research的 物理AI 研究，全球 物理AI 设备出货量预计将从2025年的280万台增长至2035年的3,500万台以上，年复合增长率为29%。目前， 无人机 、工业 机器人 和服务 机器人 占据市场出货量的主要份额；未来，人形 机器人 和自动驾驶 汽车 预计将在出货量及市场价值方面成为重要增长 驱动力 。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "机构：2035年全球物理AI设备出货量预计突破3500万台"
-    },
-    {
-     "title": "ETF午盘：锂电池ETF工银领涨2.2% 机器人ETF华安领跌4.37%",
-     "link": "https://stock.eastmoney.com/news/11622,202612303967823119.html",
-     "pubDate": "Wed, 30 Dec 2026 11:32:24 +0800",
-     "summary": "数据显示，ETF午间收盘， 锂 电池 ETF工银领涨2.2%， 电池 ETF建信涨2.14%， 电池 ETF广发涨2.08%； 机器人 ETF华安领跌4.37%， 机器人 ETF易方达跌4.2%， 机器人 ETF广发跌4.14%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "ETF午盘：锂电池ETF工银领涨2.2% 机器人ETF华安领跌4.37%"
-    },
-    {
-     "title": "ETF两市成交额2616.95亿 同比减少354.88亿",
-     "link": "https://fund.eastmoney.com/news/11794,202612303967823047.html",
-     "pubDate": "Wed, 30 Dec 2026 11:32:16 +0800",
-     "summary": "数据显示，截至午间收盘，ETF两市成交额报2616.95亿元，较昨日此时减少354.88亿元。 分类型来看，股票型ETF成交额752.21亿元，减少42.10亿元；债券型ETF成交额1343.43亿元，减少223.14亿元；货币型ETF成交额152.89亿元，减少61.64亿元；商品型ETF成交额41.28亿元，增加8.68亿元；QDII型ETF成交额275.13亿元，减少33.44亿元。 其中，成交额最高的股票型ETF分别是创业板ETF易方达、科创 半导体 ETF华夏、科创50ETF华夏，成交额分别为42.10亿元、41.00亿元、38.43亿元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "ETF两市成交额2616.95亿 同比减少354.88亿"
+     "title": "平安夜被偷家，5TB截图疯传，谷歌到底丢了什么？最值钱的模型权重丢没丢？",
+     "link": "https://wallstreetcn.com/articles/3789192",
+     "pubDate": "Wed, 30 Dec 2026 11:30:57 +0800",
+     "summary": "平安夜、圣诞节，谷歌被“偷家”了。 12月29日，谷歌发布一篇安全公告，承认两款闭源大模型代码在平安夜和圣诞节两天遭外部复制，母公司Alphabet已向美国证券交易委员会申报重大网络安全事件。公告只用了“代码”一词，没有交代模型权重是否外流。 公告称，攻击者利用涉及员工凭证的漏洞，进入一个独立的云端测试环境， 复制了Gemini 4 Hydrogen和Gemini 4 Carbon相关版本的代码 。安全团队已阻断访问，正在配合执法部门调查。 按路透社的说法， 这是硅谷科技巨头最早公开承认的AI技术失窃案之一。 黑色幽默的地方在于，“闭源模型被盗”，有人调侃谷歌终于开始“引领开源”。更有节目效果",
+     "source": "华尔街见闻",
+     "zh": "平安夜被偷家，5TB截图疯传，谷歌到底丢了什么？最值钱的模型权重丢没丢？"
     },
     {
      "title": "创业板指下跌1.01% 中字头概念走强 机器人板块跌幅居前",
@@ -2178,6 +2146,14 @@ window.INDUSTRY_DATA = {
      "zh": "Claude Desktop 隐私强烈反对考验 Anthropic 的安全宣传"
     },
     {
+     "title": "2022年7月首次！人民币中间价升破6.70，明年升值势头能否延续？",
+     "link": "https://wallstreetcn.com/articles/3789194",
+     "pubDate": "Wed, 30 Dec 2026 11:25:44 +0800",
+     "summary": "人民币中间价升破6.7关口，释放出升值趋势延续的信号，汇率正成为影响国内资产定价和A股风格的关键变量。 周三最新公布的人民币兑美元中间价报6.6998，较前一交易日的6.7002上调4个基点，为2022年7月以来首次强于6.70。 前一交易日，人民币官方收盘价报6.6722，夜盘收报6.6723。 沧海一土狗分析认为，这一突破可视为政策层面继续维持人民币升值趋势的信号。其影响可能延伸至楼市和股市，内需、价值和低波动资产相对受益，外需链、成长股和小市值股票则可能承压。 招商宏观认为，央行目前并未释放希望人民币贬值的明确信号。尽管政策层面已着手调节升值节奏， 人民币明年仍可能保持震荡升值。 汇率成",
+     "source": "华尔街见闻",
+     "zh": "2022年7月首次！人民币中间价升破6.70，明年升值势头能否延续？"
+    },
+    {
      "title": "贴息政策延续！银行板块指数盘中创历史新高 14只银行股年内涨幅已超20%(名单)",
      "link": "https://finance.eastmoney.com/news/11822,202612303967813019.html",
      "pubDate": "Wed, 30 Dec 2026 11:12:39 +0800",
@@ -2192,14 +2168,6 @@ window.INDUSTRY_DATA = {
      "summary": "2027年1月1日起，《智能网联汽车 组合驾驶辅助系统安全要求》强制性国家标准将实施。",
      "source": "经济观察网",
      "zh": "2027年1月1日起实施！组合驾驶辅助系统首项强制性国家标准将实施"
-    },
-    {
-     "title": "Trump says patience with &apos;Cuban dictatorship is not unlimited&apos; as UN condemns American strikes",
-     "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-     "pubDate": "Wed, 30 Dec 2026 03:07:50 GMT",
-     "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
-     "source": "CNBC",
-     "zh": "联合国谴责美国空袭，特朗普表示对“古巴独裁政权的耐心不是无限的”"
     },
     {
      "title": "公募问策2027：科技之外，谁将接棒？",
@@ -2282,36 +2250,12 @@ window.INDUSTRY_DATA = {
      "zh": "A股三大股指早盘冲高回落，双创指数齐跌，中字头央企走强，网络安全再涨，恒指、恒科指均涨1%，半导体股调整"
     },
     {
-     "title": "利好突袭！直线拉升！“中字头”赛道彻底引爆",
-     "link": "https://stock.eastmoney.com/news/11215,202612303967786952.html",
-     "pubDate": "Wed, 30 Dec 2026 10:20:16 +0800",
-     "summary": "中字头 概念股集体走强！ 今日（12月30日）盘中，A股 中字头 概念股集体异动， 中铁装配 直线拉升至20%涨停 ， 中铝国际 、 中国海诚 、 中成股份 、 中国一重 等直线拉升至10%涨停， 中国交建 、 中建环能 、 中储股份 、 中远海能 、 中国核建 、 中国铁建 、 中国中铁 、 中国建筑 等纷纷冲高。截至发稿， 中字头 概念板块获得 主力资金净流入超10亿元 。其中， 中铁装配 的涨停板封单高达18.888万手。 消息面上，国务院国资委昨晚释放大利好。据新华社报道，国务院国资委12月29日提出 健全中央企业常态化稳市机制 ，将指导中央企业进一步深化落实《关于支持中央企业控股上市",
-     "source": "东方财富资讯",
-     "zh": "利好突袭！直线拉升！“中字头”赛道彻底引爆"
-    },
-    {
-     "title": "年末的海外市场：抛售一切，只买美元？",
-     "link": "https://wallstreetcn.com/articles/3789185",
-     "pubDate": "Wed, 30 Dec 2026 10:13:28 +0800",
-     "summary": "年末海外市场的主线很清晰：流动性稀薄，风险偏好降温，多类资产同步承压，美元成为少数上涨资产。传统上偏弱的季节性窗口内，美元逆势走强，凸显投资者对利率、避险和相对增长优势的重新定价。 隔夜交易中，美股、美债、黄金、比特币和部分大宗商品均遭抛售。标普500指数跌回200日均线下方并触发“死亡交叉”，科技股和半导体板块表现落后；美债收益率突然上行，5年期收益率升破5.10%，市场对财政支出和通胀的担忧升温。油价回落，古巴相关冲突带来的初始冲击消退，供应过剩担忧仍在。 美元则延续强势。美元兑欧元升至22个月高位，美元指数上涨0.36%至106.76，今年以来涨幅有望达到8.6%， 将创2015年以来最",
-     "source": "华尔街见闻",
-     "zh": "年末的海外市场：抛售一切，只买美元？"
-    },
-    {
      "title": "Trump says US in ‘extremely good talks’ with Cuba",
      "link": "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1",
      "pubDate": "Wed, 30 Dec 2026 02:07:42 GMT",
      "summary": "President gathers Latin American allies in a show of defiance against global criticism of air strikes",
      "source": "Financial Times",
      "zh": "特朗普称美国与古巴的谈判“非常顺利”"
-    },
-    {
-     "title": "美股年末还有钱进场吗？高盛：养老金买盘缩水八成，CTA量化资金或接棒",
-     "link": "https://wallstreetcn.com/articles/3789177",
-     "pubDate": "Wed, 30 Dec 2026 10:04:07 +0800",
-     "summary": "原本被寄予厚望的养老金年末买盘，只剩下不到两成。高盛最新估算，美国养老金在12月31日前需买入120亿美元美股，较12月15日的630亿美元下降约81%。 据高盛衍生品团队Shayna Peart在12月28日月末报告中写道：买盘缩水的主要原因是美股自月中低点反弹，养老金对股票与债券的配置缺口大幅收窄。而120亿美元这一数字是估算的潜在买入需求，并非已经成交的金额。 接下来的买盘，高盛模型指向趋势跟踪基金（CTA），随着标普500指数突破关键点位，CTA预计转为买入。但这类资金追涨杀跌，一旦市场转跌，买盘可能迅速逆转。 买盘为何自己消失 高盛分析师Shayna Peart在发给专业客户的年底展",
-     "source": "华尔街见闻",
-     "zh": "美股年末还有钱进场吗？高盛：养老金买盘缩水八成，CTA量化资金或接棒"
     },
     {
      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
@@ -2352,6 +2296,14 @@ window.INDUSTRY_DATA = {
      "summary": "“He has given them until March 2027 to move out.”",
      "source": "MarketWatch",
      "zh": "我哥哥好心地收留了我们的父亲，但现在他要把我的姐妹们赶出我们家。我能做些什么？"
+    },
+    {
+     "title": "China&apos;s stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+     "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+     "pubDate": "Tue, 29 Dec 2026 23:59:49 GMT",
+     "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+     "source": "CNBC",
+     "zh": "中国股市将迎来2022年以来最糟糕的一年。以下是2027年的预期"
     }
    ]
   },

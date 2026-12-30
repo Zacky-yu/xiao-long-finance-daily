@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/31 05:29:53",
+ "generated_at": "2026/12/31 05:42:03",
  "recent_days": 7,
  "industries": [
   {
@@ -322,14 +322,6 @@ window.INDUSTRY_DATA = {
      "zh": "2050年全球机器人销量将达14亿台，带动关键零部件需求增长超100倍"
     },
     {
-     "title": "New Year’s Resolutions",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/new-years-resolutions-2026-12/",
-     "pubDate": "Wed, 30 Dec 2026 14:18:53 +0000",
-     "summary": "Saving more money tops the list of New Year Resolutions for Americans according to a Statista Consumer Survey. Saving more money – at 46% – is closely followed by eating […] The post New Year’s Resolutions appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "新年决心"
-    },
-    {
      "title": "Retrospective and a Farewell. Innovation in Verification",
      "link": "https://semiwiki.com/eda/cadence/377917-retrospective-and-a-farewell-innovation-in-verification/",
      "pubDate": "Wed, 30 Dec 2026 14:00:39 +0000",
@@ -376,46 +368,6 @@ window.INDUSTRY_DATA = {
      "summary": "Breakthroughs, bottlenecks, and open questions chip engineers will carry into 2027. The post What This Year’s Special Reports Say About Where Chips Are Headed appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "今年的特别报告如何谈论芯片的发展方向"
-    },
-    {
-     "title": "SpaceX plans 605 satellites for the Moon",
-     "link": "https://www.electronicsweekly.com/news/business/spacex-files-for-605-satellites-to-orbit-the-moon-2026-12/",
-     "pubDate": "Wed, 30 Dec 2026 06:16:57 +0000",
-     "summary": "On Monday SpaceX filed an application with the US FCC for a licence to put a constellation of 288 orbiting satellites around the Moon. The purpose of the network is […] The post SpaceX plans 605 satellites for the Moon appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "SpaceX 计划为月球发射 605 颗卫星"
-    },
-    {
-     "title": "Moore Threads presents ICs for AI training and inference",
-     "link": "https://www.electronicsweekly.com/news/business/moore-threads-2026-12/",
-     "pubDate": "Wed, 30 Dec 2026 06:14:44 +0000",
-     "summary": "Moore Threads, the Beijing AI fabless startup, presented new AI ICs at MDC 2026 in Beijing on Tuesday. One of the chips – the MTT S6000 for AI model training […] The post Moore Threads presents ICs for AI training and inference appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Moore Threads 推出用于人工智能训练和推理的 IC"
-    },
-    {
-     "title": "Italy passes on AI",
-     "link": "https://www.electronicsweekly.com/news/business/italy-passes-on-ai-2026-12/",
-     "pubDate": "Wed, 30 Dec 2026 06:13:31 +0000",
-     "summary": "Italy will not bid for EU funding to build a datacentre because the consortium involved is not convinced there will be enough demand to make it profitable. The consortium involved, […] The post Italy passes on AI appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "意大利传承人工智能"
-    },
-    {
-     "title": "Nvidia’s new sales strategy",
-     "link": "https://www.electronicsweekly.com/news/business/nvidias-new-sales-strategy-2026-12/",
-     "pubDate": "Wed, 30 Dec 2026 06:12:03 +0000",
-     "summary": "Nvidia is shifting from selling ICs outright to supplying complete computer systems while retaining ownership of them for their useful lifetime. This moves Nvidia towards a rental/lease model for certain […] The post Nvidia’s new sales strategy appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Nvidia的新销售策略"
-    },
-    {
-     "title": "Q1  contract price price up 3-8% for DRAM  down 3-8% for Flash",
-     "link": "https://www.electronicsweekly.com/news/business/dram-contract-price-2026-12/",
-     "pubDate": "Wed, 30 Dec 2026 06:08:09 +0000",
-     "summary": "Conventional DRAM contract prices are projected to rise by 3–8% QoQ in 1Q27, while overall NAND Flash contract prices are expected to decline by 3–8%, says TrendForce, Enterprise SSDs will […] The post Q1 contract price price up 3-8% for DRAM down 3-8% for Flash appeared first on Electronics Weekly ",
-     "source": "Electronics Weekly",
-     "zh": "第一季度 DRAM 合约价上涨 3-8%，闪存下跌 3-8%"
     },
     {
      "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent co",
      "source": "Semiconductor Engineering",
      "zh": "提高基于 Chiplet 的 GPU 的 LLM 服务性能（威斯康星大学麦迪逊分校、加州大学戴维斯分校）"
+    },
+    {
+     "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
+     "link": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
+     "pubDate": "Mon, 28 Dec 2026 22:22:59 +0000",
+     "summary": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Research. Abstract: “Cu–Cu hybrid bonding at reduced thermal budgets depends critically on reliable grain intermixing across the bonding interface. Yet interfacia",
+     "source": "Semiconductor Engineering",
+     "zh": "使用基于图像的计量量化混合键合中的铜粒混合（Lam Research）"
+    },
+    {
+     "title": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
+     "link": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/",
+     "pubDate": "Mon, 28 Dec 2026 22:16:42 +0000",
+     "summary": "A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at University of California, Los Angeles (UCLA). Abstract Excerpt: “Cache-based side channels continue to pose a major security risk in contemporary computer syst",
+     "source": "Semiconductor Engineering",
+     "zh": "通过微架构建模检测缓存侧通道泄漏 (UCLA)"
+    },
+    {
+     "title": "Silicon carbide UV single-photon detector with record-low dark count rate",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nanjing-281226.shtml",
+     "pubDate": "Mon, 28 Dec 2026 18:56:42 GMT",
+     "summary": "At the 72nd annual IEEE International Electron Devices Meeting (IEDM 2026) in San Francisco, CA, USA (12–16 December), researchers at Nanjing University and Hefei Laboratory in China presented a silicon carbide (SiC) ultraviolet single-photon avalanche diode (SPAD) with more than a 100-fold reductio",
+     "source": "Semiconductor Today",
+     "zh": "碳化硅紫外单光子探测器具有创纪录的低暗计数率"
+    },
+    {
+     "title": "New model predicts how GaN grows along boundary between liquid metal and solid crystal",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/universityofmichigan-281226.shtml",
+     "pubDate": "Mon, 28 Dec 2026 16:53:37 GMT",
+     "summary": "In findings that are said to help to solve a major challenge in semiconductor manufacturing, a new computational framework predicts how gallium nitride (GaN) crystals grow along the boundary between liquid metal and solid crystal, according to a University of Michigan Engineering-led study (‘The rol",
+     "source": "Semiconductor Today",
+     "zh": "新模型预测 GaN 如何沿着液态金属和固态晶体之间的边界生长"
+    },
+    {
+     "title": "The Top 5 Semiconductor Stories of 2026",
+     "link": "https://spectrum.ieee.org/top-semiconductor-news-2026",
+     "pubDate": "Mon, 28 Dec 2026 14:00:02 +0000",
+     "summary": "I saw a lot of presentations on new semiconductor R&D this year . As you might expect, most of them had something to do with AI. As a technology sector, AI makes a lot of demands on semiconductors—more and weirder memory, chips wholly dedicated to its structure, new ways to keep silicon from melting",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "2026 年 5 大半导体故事"
+    },
+    {
+     "title": "Fraunhofer IAF contributes InGaAs-mHEMT-based circuits and modules to Open6GHub",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/fraunhoferiaf-281226.shtml",
+     "pubDate": "Mon, 28 Dec 2026 10:21:54 GMT",
+     "summary": "Fraunhofer Institute for Applied Solid State Physics IAF of Freiburg, Germany has developed circuits and modules for terahertz (THz) radio links based on its proprietary indium gallium arsenide (InGaAs) metamorphic high-electron-mobility transistor (mHEMT) technology...",
+     "source": "Semiconductor Today",
+     "zh": "Fraunhofer IAF 向 Open6GHub 贡献基于 InGaAs-mHEMT 的电路和模块"
     }
    ]
   },
@@ -505,6 +505,14 @@ window.INDUSTRY_DATA = {
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+     "link": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
+     "pubDate": "Wed, 30 Dec 2026 21:19:04 +0000",
+     "summary": "Anyware Robotics pairs foundation models with Instinct memory and Pixmo robots to turn 90% AI demos into reliable 99.9% industrial labor. The post Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI appeared first on The Robot Report .",
+     "source": "The Robot Report",
+     "zh": "为什么演示不发布：Anyware Robotics 的物理 AI 部署引擎内部"
+    },
     {
      "title": "Agibot’s NORA humanoid explores a new business for robots: Entertainment",
      "link": "https://roboticsandautomationnews.com/2026/12/30/agibots-nora-humanoid-explores-a-new-business-for-robots-entertainment/109603/",
@@ -535,7 +543,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 14:33:51 +0000",
      "summary": "Finding a specific aging barrel should take a quick record lookup, not a walk through rows of racks. Yet many distilleries still depend on handwritten maps, spreadsheet notes, or staff memory to match a barrel’s identity with its location and history. Every move creates another chance for records to",
      "source": "Robotics & Automation",
-     "zh": "还在里克屋里走来走去只是为了找到一个陈年的木桶吗？"
+     "zh": "还在里克屋里走来走去只是为了找到一个陈年桶吗？"
     },
     {
      "title": "What a mobile robot platform has to survive before it reaches an inspection site",
@@ -719,7 +727,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 10:27:11 +0000",
      "summary": "Chinese regulators have urged automakers and battery giants to pay their suppliers on time. Read the full article on CnEVPost .",
      "source": "CnEVPost",
-     "zh": "工信部检查比亚迪、赛力斯、上汽集团、欣旺达、中航租赁等供应商支付行为"
+     "zh": "工信部检查比亚迪、赛力斯、上汽集团、欣旺达、中航锂电供应商付款情况"
     },
     {
      "title": "China NEV retail sales fall 6% year-on-year in December 1-27, penetration at 69.5%",
@@ -1135,7 +1143,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 16:44:32 +0000",
      "summary": "On Dec. 30, 1930, the first-ever photo of the Earth's curvature was taken by a US Army Air Corps balloonist. Here's why it mattered.",
      "source": "Space.com",
-     "zh": "在太空的这一天！ 1930 年 12 月 30 日：美国陆军气球驾驶员拍摄了第一张地球曲率照片"
+     "zh": "在太空的这一天！ 1930 年 12 月 30 日：美国陆军热气球驾驶员拍摄了第一张地球曲率照片"
     },
     {
      "title": "Snowy Chicago",
@@ -1210,6 +1218,14 @@ window.INDUSTRY_DATA = {
      "zh": "2027 年倒计时：二"
     },
     {
+     "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+     "link": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+     "pubDate": "Tue, 29 Dec 2026 22:41:56 +0000",
+     "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed… The post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "SpaceX 推出用于月球和月地空间的 605 颗卫星 Lunarlink 网络"
+    },
+    {
      "title": "Successful spacewalk complete; replacement coolant pump up and running",
      "link": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
      "pubDate": "Tue, 29 Dec 2026 22:00:53 +0000",
@@ -1234,6 +1250,14 @@ window.INDUSTRY_DATA = {
      "zh": "恶劣天气阻碍了 SpaceX 猎鹰 9 号为美国太空军发射数据卫星的计划"
     },
     {
+     "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
+     "pubDate": "Tue, 29 Dec 2026 17:03:20 +0000",
+     "summary": "The final days of 2026 will see a quiet launch manifest, with only three launches… The post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "发射预览：Vega C、Falcon 9 将于 2026 年结束并于 2027 年开放"
+    },
+    {
      "title": "Top 5 of 2026: Satcom",
      "link": "https://payloadspace.com/top-5-of-2026-satcom/",
      "pubDate": "Tue, 29 Dec 2026 13:30:00 +0000",
@@ -1242,12 +1266,28 @@ window.INDUSTRY_DATA = {
      "zh": "2026 年前 5 名：卫星通信"
     },
     {
+     "title": "Avio’s Vega C launches all-Italian radar constellation",
+     "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+     "pubDate": "Mon, 28 Dec 2026 16:38:40 +0000",
+     "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Avio 的 Vega C 推出全意大利雷达星座"
+    },
+    {
      "title": "Top 5 of 2026: Nuclear",
      "link": "https://payloadspace.com/top-5-of-2026-nuclear/",
      "pubDate": "Mon, 28 Dec 2026 13:30:00 +0000",
      "summary": "A lunar economy only works if the hardware sent to the Moon can operate for more than 14 days of lunar sunshine at a time. That’s where nuclear power comes in. The post Top 5 of 2026: Nuclear appeared first on Payload .",
      "source": "Payload",
      "zh": "2026 年前 5 名：核能"
+    },
+    {
+     "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+     "link": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+     "pubDate": "Mon, 28 Dec 2026 04:44:00 +0000",
+     "summary": "NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "SLS 短堆栈已准备好在 Artemis III 之前进行 39B 测试"
     },
     {
      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
@@ -1282,12 +1322,28 @@ window.INDUSTRY_DATA = {
      "zh": "2026 年前 5 名：农历"
     },
     {
+     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
+     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "美国宇航局在文件中概述了月球基地到火星的计划；确定月球探索的技术差距"
+    },
+    {
      "title": "Top 5 of 2026: National Security",
      "link": "https://payloadspace.com/top-5-of-2026-national-security/",
      "pubDate": "Thu, 24 Dec 2026 13:30:00 +0000",
      "summary": "From Golden Dome to dogfighting in space to international actors ensuring they’re protected in orbit, here are some of our top national security stories of the year. The post Top 5 of 2026: National Security appeared first on Payload .",
      "source": "Payload",
      "zh": "2026 年前 5 名：国家安全"
+    },
+    {
+     "title": "Humanity now has its first Fully Recoverable Rocket",
+     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
+     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "人类现在拥有了第一个完全可回收的火箭"
     }
    ]
   },
@@ -1415,7 +1471,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 13:27:59 +0530",
      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal pass",
      "source": "The Hacker News",
-     "zh": "数千部 iPhone 感染恶意软件，读取隐藏在品牌徽标中的 C2 地址"
+     "zh": "数千部 iPhone 感染恶意软件，可读取隐藏在品牌徽标中的 C2 地址"
     },
     {
      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
@@ -1525,7 +1581,7 @@ window.INDUSTRY_DATA = {
      "title": "Nobody asked for this AI future",
      "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
      "pubDate": "Wed, 30 Dec 2026 20:14:05 +0000",
-     "summary": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 54 # Comments: 15",
+     "summary": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 69 # Comments: 35",
      "source": "Hacker News",
      "zh": "没有人要求人工智能的未来"
     },
@@ -1541,7 +1597,7 @@ window.INDUSTRY_DATA = {
      "title": "RSS is the best social media network/platform/protocol, here's why",
      "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
      "pubDate": "Wed, 30 Dec 2026 20:12:23 +0000",
-     "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 124 # Comments: 38",
+     "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 148 # Comments: 45",
      "source": "Hacker News",
      "zh": "RSS 是最好的社交媒体网络/平台/协议，原因如下"
     },
@@ -1549,7 +1605,7 @@ window.INDUSTRY_DATA = {
      "title": "Terminal Graphics Kit",
      "link": "https://www.tgk.dev/",
      "pubDate": "Wed, 30 Dec 2026 19:51:05 +0000",
-     "summary": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 17 # Comments: 9",
+     "summary": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 19 # Comments: 10",
      "source": "Hacker News",
      "zh": "终端图形套件"
     },
@@ -1557,7 +1613,7 @@ window.INDUSTRY_DATA = {
      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
      "link": "https://massr.net/maths/two-synthetic-rh/",
      "pubDate": "Wed, 30 Dec 2026 19:38:51 +0000",
-     "summary": "Article URL: https://massr.net/maths/two-synthetic-rh/ Comments URL: https://news.ycombinator.com/item?id=51123175 Points: 29 # Comments: 14",
+     "summary": "Article URL: https://massr.net/maths/two-synthetic-rh/ Comments URL: https://news.ycombinator.com/item?id=51123175 Points: 34 # Comments: 15",
      "source": "Hacker News",
      "zh": "Constantterm/gln 中的两个不相交的黎曼猜想证明，无 Challenge.lean"
     },
@@ -1573,7 +1629,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
      "link": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
      "pubDate": "Wed, 30 Dec 2026 19:16:35 +0000",
-     "summary": "Article URL: https://strict.ai/blog/peer-to-peer-mac-screen-sharing Comments URL: https://news.ycombinator.com/item?id=51122864 Points: 30 # Comments: 10",
+     "summary": "Article URL: https://strict.ai/blog/peer-to-peer-mac-screen-sharing Comments URL: https://news.ycombinator.com/item?id=51122864 Points: 33 # Comments: 11",
      "source": "Hacker News",
      "zh": "Show HN：严格 – 由 Tailscale 提供支持的点对点 Mac 屏幕共享"
     },
@@ -1753,6 +1809,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Snapchat's $350 million settlement brings teen time limits and nighttime restrictions",
+     "link": "https://www.gsmarena.com/snapchats_350_million_settlement_brings_teen_time_limits_and_nighttime_restrictions-news-76124.php",
+     "pubDate": "Wed, 30 Dec 2026 22:31:02 +0100",
+     "summary": "Today, Snap has announced a settlement with 38 US attorneys general, the District of Columbia, and Nevada over claims that Snapchat's design harmed children and teenagers. The company will pay about $350 million over eight years, in roughly equal annual installments starting within 30 days of the ag",
+     "source": "GSMArena",
+     "zh": "Snapchat 3.5 亿美元和解协议带来青少年时间限制和夜间限制"
+    },
     {
      "title": "Motorola Razr Flex 27 case leak raises questions about Qi2 accessory fit",
      "link": "https://www.androidauthority.com/motorola-razr-flex-case-leak-3751127/",
@@ -1984,14 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "In this edition of our Question of the week series, we're interested in hearing what your 2027 New Year's photography resolutions are!",
      "source": "DPReview",
      "zh": "新的一年，新的镜头：你的 2027 年决心是什么？"
-    },
-    {
-     "title": "New Apple Accounts in California now come with age checks",
-     "link": "https://www.gsmarena.com/new_apple_accounts_in_california_now_come_with_age_checks-news-76112.php",
-     "pubDate": "Wed, 30 Dec 2026 15:44:02 +0100",
-     "summary": "Apple already added age verification in the UK earlier this year, and now a similar system is arriving in California. Ahead of a state age assurance law taking effect on January 1, the company has published the rules for new Apple Accounts created in California on or after December 29. If you are an",
-     "source": "GSMArena",
-     "zh": "加利福尼亚州的新 Apple 帐户现已支持年龄检查"
     }
    ]
   },
@@ -2001,6 +2057,54 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "NIP Group 1H 2026 GAAP EPS of -$0.09, revenue of $44.91M",
+     "link": "https://seekingalpha.com/news/4687717-nip-group-1h-2026-gaap-eps-of-0_09-revenue-of-44_91m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 30 Dec 2026 16:33:18 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "NIP 集团 2026 年上半年 GAAP 每股收益 - 0.09 美元，收入 4,491 万美元"
+    },
+    {
+     "title": "纳斯达克金龙中国指数收跌0.89%，热门中概股多数下跌",
+     "link": "https://finance.eastmoney.com/news/11228,202612313968514268.html",
+     "pubDate": "Thu, 31 Dec 2026 05:29:48 +0800",
+     "summary": "当地时间12月30日， 纳斯达克 金龙中国指数收跌0.89%，报5194.63点，整体持续走低，热门中概股多数下跌， 拼多多 跌超2%， 爱奇艺 、 小鹏集团 、 百度 、 蔚来 跌超1%， 哔哩哔哩 涨超4%， 世纪互联 涨超2%。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "纳斯达克金龙中国指数收跌0.89%，热门中概股多数下跌"
+    },
+    {
+     "title": "截至最新一周，美国原油日产量四周移动平均值升至历史最高水平",
+     "link": "https://finance.eastmoney.com/news/1356,202612313968514363.html",
+     "pubDate": "Thu, 31 Dec 2026 05:29:24 +0800",
+     "summary": "每经AI快讯，12月30日，美国能源信息署（EIA）公布数据显示，截至最新一周，美国原油日产量四周移动平均值升至历史最高水平。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "截至最新一周，美国原油日产量四周移动平均值升至历史最高水平"
+    },
+    {
+     "title": "Seres Therapeutics stock rises on strategic review",
+     "link": "https://seekingalpha.com/news/4687713-seres-therapeutics-stock-rises-on-strategic-review?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 30 Dec 2026 16:28:13 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Seres Therapeutics 股票因战略审查而上涨"
+    },
+    {
+     "title": "特朗普否决针对标志性许可改革法案的两党修正方案",
+     "link": "https://finance.eastmoney.com/news/1351,202612313968513850.html",
+     "pubDate": "Thu, 31 Dec 2026 05:24:50 +0800",
+     "summary": "美国总统特朗普于周三否决了刚刚生效的重磅许可改革法案的配套修正议案，该修正案此前在众议院、参议院均获得全票通过。这份S.5848法案旨在回应两党议员对于原住民部落、土地所有者权利的关切，同时对《两党美国可负担性与就业法案》（BAAJA）作出部分技术性修订。特朗普在周三的否决咨文中表示，这些修改会严重损害他本人所支持的BAAJA法案。否决咨文写道：“这份修正案会迅速删除、模糊许可改革当中诸多极具价值、至关重要的内容”，还称修正案将“彻底毁掉”这部法律。最初参与谈判该许可改革法案的四名参议员之一，新墨西哥州民主党参议员马丁·海因里希发表声明称，特朗普的否决“是对本可从中获益的原住民部落、农场主与牧",
+     "source": "东方财富股票",
+     "zh": "特朗普否决针对标志性许可改革法案的两党修正方案"
+    },
+    {
+     "title": "据美联社：乌干达总统表示，将于1月开始出口原油",
+     "link": "https://finance.eastmoney.com/news/1351,202612313968513279.html",
+     "pubDate": "Thu, 31 Dec 2026 05:22:13 +0800",
+     "summary": "据美联社：乌干达总统表示，将于1月开始出口原油。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "据美联社：乌干达总统表示，将于1月开始出口原油"
+    },
     {
      "title": "产融链动赋能先进制造 ——2026先进制造业投资大会聚焦发展新课题",
      "link": "https://finance.eastmoney.com/news/11134,202612313968511323.html",
@@ -2016,38 +2120,6 @@ window.INDUSTRY_DATA = {
      "summary": "● 本报记者王婧涵 在一次采访间隙，有位头部商业火箭企业的负责人半开玩笑地许了个愿：都说现在火箭产能不够，卫星要等火箭，希望以后也有火箭等卫星的一天。 记者听到过不少关于 商业航天 的雄心壮志，细想起来，偏偏是这个愿望格外有意思。 卫星等火箭的这一年，恰恰是中国火箭最忙的一年。 这一年，火箭发射不再是每次都要加粗标红的重点事件——如今平均每周两次的频率下，火箭发射已经变成记者案头的寻常事。 翻开公开记录，最近的一次火箭发射是12月27日，捷龙三号运载火箭将吉利星座07组卫星送入预定轨道。至此，中国航天2026年的发射次数定格在 99次 ，较2025年增加7次。其中， 商业航天 发射达到创纪录的",
      "source": "东方财富股票",
      "zh": "盼着有一天 火箭等卫星"
-    },
-    {
-     "title": "尹艳林：让资金链跟随创新链产业链走",
-     "link": "https://finance.eastmoney.com/news/1352,202612313968511535.html",
-     "pubDate": "Thu, 31 Dec 2026 05:21:15 +0800",
-     "summary": "● 本报记者王辉 12月30日，在中国证券报主办、北京基金小镇全面战略支持的“2026先进制造业投资大会”上，第十四届全国政协委员尹艳林表示，金融赋能新质生产力，本质是推动资本逻辑适配创新逻辑，让资金链跟随创新链、产业链走，这是一场系统性变革，需要持续改革探索。 尹艳林认为，当前我国科技金融建设持续推进，多层次资本市场不断完善，但仍存在一些突出问题。对此，他提出五点建议：一是深化商业 银行 改革，设立专业化科技金融事业部，实行独立考核机制，优化尽职免责安排，扩大“贷款+外部直投”试点，探索“利息+期权”等股债结合模式；二是深化无形资产融资改革试点，推动 知识产权 、数据资产“确权-评估-流转”",
-     "source": "东方财富股票",
-     "zh": "尹艳林：让资金链跟随创新链产业链走"
-    },
-    {
-     "title": "AI4S加速迈向“验证时代” ——人工智能赋能科学研究年终观察",
-     "link": "https://finance.eastmoney.com/news/11231,202612313968511050.html",
-     "pubDate": "Thu, 31 Dec 2026 05:21:08 +0800",
-     "summary": "2026年，全球主要经济体纷纷加码AI for Science（AI4S，即 人工智能 赋能科学研究）。在英诺科创基金合伙人王晟看来， 人工智能 正在催生一个科学发现与技术发明更加活跃的时代，一批兼具商业效率与前沿探索能力的“Neo Lab”（新生代实验室），正在科技创新与产业创新之间破土而出。 AI4S领域创新创业热度持续升温。第三方统计显示， 2026年前10个月，国内AI4S融资超80笔，已披露金额超200亿元 。 晶泰控股 董事长温书豪在接受中国证券报记者采访时表示，科学探索的边界不断拓展，参与科学创造的人群更加广泛，科学发现与 人工智能 进化相互促进，一个新的周期正在开启。 ● 本报",
-     "source": "东方财富股票",
-     "zh": "AI4S加速迈向“验证时代” ——人工智能赋能科学研究年终观察"
-    },
-    {
-     "title": "让科学发现形成自己的“飞轮”",
-     "link": "https://finance.eastmoney.com/news/1360,202612313968511995.html",
-     "pubDate": "Thu, 31 Dec 2026 05:21:06 +0800",
-     "summary": "● 本报记者杨洁 2026年， AI4S （AI for Science）无疑是 人工智能 领域最具想象空间的关键词之一。从大模型加速科学计算、辅助科研攻关，到AI走进实验室、参与药物和材料研发， 人工智能 的能力边界正从数字世界延伸至科学发现和产业创新的更深处。 “我觉得AI4S可能把科技创新和产业创新这一层比较好地击穿了。”北京深势科技股份有限公司创始人、首席科学家张林峰在接受中国证券报记者专访时如是说。在他看来，AI4S不只是让科研效率更高，更重要的是通过模型、数据、工具和实验构成的基础设施，把科学发现与产业需求连接起来，让科研创新和产业创新之间形成更紧密、更高效的互动。 AI4S并非2",
-     "source": "东方财富股票",
-     "zh": "让科学发现形成自己的“飞轮”"
-    },
-    {
-     "title": "以新提质 擘画“十五五”科创蓝图",
-     "link": "https://finance.eastmoney.com/news/11065,202612313968512069.html",
-     "pubDate": "Thu, 31 Dec 2026 05:21:00 +0800",
-     "summary": "● 本报记者王宇露 12月30日，在中国证券报主办、北京基金小镇全面战略支持的“2026先进制造业投资大会”上，盛世投资董事长姜明明在题为《以新提质擘画“十五五”科创蓝图》的主旨演讲中表示，“十五五”时期，要理解政策主线、产业升级和股权投资机会的统领性变量，股权投资应围绕科技创新与新质生产力，以长期资本、耐心资本助力先进制造业发展。他判断，随着政策、科技、资金、产业因素四重共振， 2026年至2028年或成为中国资本市场价值重估与AI驱动的“ 黄金 三年” 。 投资主线锚定“十五五”产业变革 围绕“十五五”规划对股权投资的指引，姜明明认为，大国博弈是最核心的统领性变量，是理解政策主线、产业升级",
-     "source": "东方财富股票",
-     "zh": "以新提质 擘画“十五五”科创蓝图"
     },
     {
      "title": "Cemtrex reports FY 2026 results",
@@ -2082,20 +2154,12 @@ window.INDUSTRY_DATA = {
      "zh": "Fiserv 任命 Andrew Gelb 为首席运营官"
     },
     {
-     "title": "SLB shares on track to snap nine-session winning streak",
-     "link": "https://seekingalpha.com/news/4687698-slb-shares-on-track-to-snap-nine-session-winning-streak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 30 Dec 2026 16:06:53 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SLB 股价有望终结九连胜"
-    },
-    {
-     "title": "Enbridge snaps eight straight sessions of gains",
-     "link": "https://seekingalpha.com/news/4687674-enbridge-snaps-eight-straight-sessions-of-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 30 Dec 2026 16:06:44 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "安桥连续八个交易日上涨"
+     "title": "SpaceX被曝盗用Claude训练Grok、一度遭“断供”，马斯克反驳、自曝特斯拉上周与Anthropic签长约",
+     "link": "https://wallstreetcn.com/articles/3789254",
+     "pubDate": "Thu, 31 Dec 2026 05:04:25 +0800",
+     "summary": "马斯克旗下SpaceX被曝长期秘密利用Anthropic的Claude模型训练自家AI聊天机器人Grok，双方一度因此中断模型访问，他旗下的特斯拉也曾因此被“断供”。马斯克此后反驳相关报道称，是自己主动暂停了SpaceX和特斯拉使用Anthropic的模型，同Anthropic已迅速解决分歧，特斯拉上周还与Anthropic签署了长期使用协议。 美东时间12月30日，《纽约时报》援引多名SpaceX和特斯拉员工及前员工等知情人士的消息称，过去一年多，SpaceX一直秘密利用Anthropic的AI模型改进Grok，甚至在部分情况下直接将Claude生成的答案输入Grok。在了解相关行为的规模后",
+     "source": "华尔街见闻",
+     "zh": "SpaceX被曝盗用Claude训练Grok、一度遭“断供”，马斯克反驳、自曝特斯拉上周与Anthropic签长约"
     },
     {
      "title": "美股三大指数集体收跌 热门科技股普跌",
@@ -2127,7 +2191,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 20:15:00 GMT",
      "summary": "“Sometimes I wonder whether wealthier Americans should trade places with people like me.”",
      "source": "MarketWatch",
-     "zh": "“我没有财务安全网”：我今年 66 岁，依靠社会保障生活，只有 500 美元的积蓄。我还有什么希望？"
+     "zh": "“我没有财务安全网”：我 66 岁，依靠社会保障生活，只有 500 美元的积蓄。我还有什么希望？"
     },
     {
      "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
@@ -2226,20 +2290,12 @@ window.INDUSTRY_DATA = {
      "zh": "汇丰调查：新兴市场投资者信心跌至两年最低，美国高利率和AI热潮消退是两大担忧"
     },
     {
-     "title": "Restaurant bankruptcies hit record high in 2026",
-     "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-     "pubDate": "Wed, 30 Dec 2026 17:39:28 GMT",
-     "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
-     "source": "CNBC",
-     "zh": "2026年餐馆破产数量创历史新高"
-    },
-    {
-     "title": "How Trump is wielding Venezuela&apos;s oil to push for regime change in Cuba",
-     "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
-     "pubDate": "Wed, 30 Dec 2026 16:35:48 GMT",
-     "summary": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
-     "source": "CNBC",
-     "zh": "特朗普如何利用委内瑞拉的石油推动古巴政权更迭"
+     "title": "券商数字化转型要从“建系统”到“强能力”",
+     "link": "http://www.eeo.com.cn/2026/1231/1146726.shtml",
+     "pubDate": "Thu, 31 Dec 2026 01:52:17 +0800",
+     "summary": "■周尚伃 近年来，券商不断推动数字化转型，成效如何颇受市场关注。近日，中证协公布券商数字化能力成熟度评估结果，今年共有106家券商参与，行业总体得分2.85分（满分5分），成熟度等级为三级“发展级”，56%的券商达到行业平均成熟度水平；超过平均水平的券商占比较上年提升8个百分点。 从这组数据来看，行业数字化转型已有实质进展，但“发展级”位于五档评价的中间档，也说明多数券商仍处在有序推进阶段。证券...",
+     "source": "经济观察网",
+     "zh": "券商数字化转型要从“建系统”到“强能力”"
     }
    ]
   },
@@ -2327,7 +2383,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 12:00:00 +0000",
      "summary": "The Roman Empire fell more than 1,500 years ago, but we're still finding traces of its existence, from mosaics and luxury houses to bodies dumped in wells.",
      "source": "Live Science",
-     "zh": "2026 年罗马帝国的 10 个发现证明我们仍在对古代文明有更多的了解"
+     "zh": "2026 年罗马帝国的 10 个发现证明我们仍在更多地了解古代文明"
     },
     {
      "title": "Eating undercooked bear meat caused a hunter's respiratory failure — Diagnostic dilemma",

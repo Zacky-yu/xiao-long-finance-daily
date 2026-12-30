@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/30 20:10:16",
+ "generated_at": "2026/12/30 20:30:09",
  "recent_days": 7,
  "industries": [
   {
@@ -626,6 +626,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "E-quipment highlight: Volvo’s biggest electric excavator is built to move MOUNTAINS",
+     "link": "https://electrek.co/2026/12/30/e-quipment-highlight-volvos-biggest-electric-excavator-is-built-to-move-mountains/",
+     "pubDate": "Wed, 30 Dec 2026 12:19:42 +0000",
+     "summary": "Volvo CE just rolled out its biggest electric excavator yet, brining 155 tons’ worth of zero-emission plug-in power muscle and continuous grid-connected operation to some of the industry’s biggest digging jobs. more…",
+     "source": "Electrek",
+     "zh": "设备亮点：沃尔沃最大的电动挖掘机专为移动山地而设计"
+    },
+    {
      "title": "Tesla Giga Shanghai rolls off 1 millionth vehicle of 2026, hitting annual milestone for first time",
      "link": "https://cnevpost.com/2026/12/30/tesla-giga-shanghai-rolls-off-1-millionth-vehicle-2026/?ref=rss",
      "pubDate": "Wed, 30 Dec 2026 11:05:53 +0000",
@@ -762,14 +770,6 @@ window.INDUSTRY_DATA = {
      "zh": "比亚迪兆瓦级电动汽车充电网络正在以极快的速度扩张"
     },
     {
-     "title": "Lucid is offering up to $16,000 off the Gravity, but these EV deals won’t return in 2027",
-     "link": "https://electrek.co/2026/12/29/lucid-offering-up-to-16000-off-gravity-ev-deals-wont-return-in-2027/",
-     "pubDate": "Tue, 29 Dec 2026 19:02:01 +0000",
-     "summary": "Lucid is giving shoppers one last chance to save big on its electric vehicles before most of its current incentives disappear in 2027. more…",
-     "source": "Electrek",
-     "zh": "Lucid 为 Gravity 提供高达 16,000 美元的优惠，但这些电动汽车优惠不会在 2027 年回归"
-    },
-    {
      "title": "Tesla delivers its first Cybercab to a private customer",
      "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
      "pubDate": "Wed, 23 Dec 2026 19:27:01 +0000",
@@ -839,7 +839,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 10:15:00 +0000",
      "summary": "MENA's solar market advanced in 2026 as Saudi Arabia and the UAE expanded gigawatt-scale projects, Egypt pioneered bankable solar-plus-storage financing, and North African countries accelerated utility-scale development. Battery storage emerged as the defining trend, with major procurement programs ",
      "source": "pv magazine",
-     "zh": "2026 年太阳能年鉴：中东和北非地区太阳能大型项目迎来大规模电池存储时代"
+     "zh": "太阳能年鉴 2026：中东和北非地区太阳能大型项目迎来大规模电池存储时代"
     },
     {
      "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
@@ -1383,7 +1383,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
      "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "人类现在拥有了第一个完全可回收的火箭"
+     "zh": "人类现在拥有第一枚完全可回收火箭"
     },
     {
      "title": "2026 Wrapped: Funding Boom",
@@ -1610,12 +1610,108 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "沃客非凡：九成收入来自印尼，巨额赎回负债高悬",
+     "link": "https://www.tmtpost.com/8249940.html",
+     "pubDate": "Wed, 30 Dec 2026 20:29:06 +0800",
+     "summary": "沃客非凡收入高度依赖印尼市场，每年至少九成收入来自该区域。依托印尼市场，报告期公司业绩持续增长，三年半合计实现年内利润11142万元，但拉长时间看，自2014年成立十余年来，公司累计经营亏损仍接近4000万元。",
+     "source": "钛媒体",
+     "zh": "沃客非凡：九成收入来自印尼，巨额赎回负债高悬"
+    },
+    {
+     "title": "车位比车多，为什么小区楼下还是找不到车位",
+     "link": "https://www.tmtpost.com/8258534.html",
+     "pubDate": "Wed, 30 Dec 2026 20:28:09 +0800",
+     "summary": "车位多于车辆，老小区仍一位难求。12月多地开放共享车位，几乎不新增投入，为何推行多年仍冷热不均？",
+     "source": "钛媒体",
+     "zh": "车位比车多，为什么小区楼下还是找不到车位"
+    },
+    {
+     "title": "知易生物：成立12年无产品商业化，累计烧钱超4亿元",
+     "link": "https://www.tmtpost.com/8256214.html",
+     "pubDate": "Wed, 30 Dec 2026 20:26:19 +0800",
+     "summary": "知易生物拥有核心产品SK08、关键产品SK10及多款临床前候选药物，但至今没有产品实现商业化。同时，报告期内公司收入微薄，仅来自研发服务与原料销售，两年合计亏损超1.33亿元，并且剔除股改影响，自2013年成立以来累计投入超4亿元。",
+     "source": "钛媒体",
+     "zh": "知易生物：成立12年无产品商业化，累计烧钱超4亿元"
+    },
+    {
+     "title": "正见年度新茶饮回顾：退潮、缩量、单店命题",
+     "link": "https://www.huxiu.com/article/4918544.html?f=rss",
+     "pubDate": "Wed, 30 Dec 2026 20:22:18 +0800",
+     "summary": "本文来自微信公众号： 正见TrueView ，作者：爱交朋友的，原文标题：《正见年度新茶饮回顾：退潮、缩量、单店命题》 2025年那场席卷全行业的外卖补贴大战，更像新茶饮行业一场短促又亢奋的流量狂欢。它拉低了消费者的价格心理预期，冲乱了单店原本的盈利节奏，也把品牌对平台渠道的深度依赖彻底摆到了台面上。 喧嚣留在2025年，2026年成为行业集中消化后遗症的一年。品牌不得不扛住上浮的成本压力，承接被补贴击穿后用户新的消费习惯，回头重新算清一杯奶茶的真实盈亏。 这场向内求效的调整，也顺着产业链向上游深度传导，行业集体跳出过去以规模换低价的零和博弈逻辑，开始转向为供应商创造稳定订单、技术赋能与长期价",
+     "source": "虎嗅",
+     "zh": "正见年度新茶饮回顾：退潮、缩量、单店命题"
+    },
+    {
+     "title": "社保基金四季度调仓曝光：加仓32家上市公司，21亿重仓紫金矿业，逆势布局科技股",
+     "link": "https://www.huxiu.com/article/4918545.html?f=rss",
+     "pubDate": "Wed, 30 Dec 2026 20:19:13 +0800",
+     "summary": "本文来自微信公众号： 时代周报 ，编辑：韩迅，作者：黄嘉祥 2026年四季度以来，A股市场持续震荡调整，科技股行情几经起落。作为资本市场中重要的“长钱”，社保基金的持仓变化备受市场关注。随着上市公司陆续披露回购股份相关公告，社保基金四季度以来的部分调仓动向浮出水面。 时代周报记者根据Wind数据不完全统计，截至12月29日，四季度以来，社保基金增持或新进32家上市公司前十大流通股东，包括盛屯矿业（600711.SH）、紫金矿业（601899.SH）、银轮股份（002126.SZ）、鹏鼎控股（002938.SZ）、宏景科技（301396.SZ）等，涉及有色金属、PCB、算力租赁、机器人产业链、装",
+     "source": "虎嗅",
+     "zh": "社保基金四季度调仓曝光：加仓32家上市公司，21亿重仓紫金矿业，逆势布局科技股"
+    },
+    {
+     "title": "US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up (Redwood Research)",
+     "link": "https://www.techmeme.com/261230/p18#a261230p18",
+     "pubDate": "Wed, 30 Dec 2026 07:15:00 -0500",
+     "summary": "Redwood Research : US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up &nbsp; &mdash;&nbsp; US AI companies often justify continued AI development by arguing that it is crucial for US national se",
+     "source": "Techmeme",
+     "zh": "美国人工智能实验室仍然容易受到知识产权泄露的影响，包括算法秘密、代码库和培训管道，此类盗窃可能有助于中国迎头赶上（Redwood Research）"
+    },
+    {
+     "title": "我为TA付出这么多，为什么TA看不见？",
+     "link": "https://www.huxiu.com/article/4918542.html?f=rss",
+     "pubDate": "Wed, 30 Dec 2026 20:09:52 +0800",
+     "summary": "本文来自微信公众号： 家姻心理 ，责编：杨涛屹，编辑：张嘉仪，作者：家姻心理 周末，TA邀请你一起去看新上映的电影。你想起和朋友们早就约好的聚餐，但你不想让TA失望，于是默默把聚餐推掉了。 电影散场的路上，TA心情很好，你却一句话都没有说。你把这份牺牲埋在心底，直到之后的某天，TA和你提起：“你好像对这个家没什么投入。” 我们常常以为，伴侣之间有人愿意让步是好事，这样的关系才更稳固。可真实生活里，让过步的人常常憋着委屈：“为什么我明明有所付出，却不被看到、不被认可？” 为伴侣做出牺牲，它的价值究竟在于这件事发生了，还是在于这份付出被看见、被领情？ 01 一半的付出，没有被接住 “我所做的付出，",
+     "source": "虎嗅",
+     "zh": "我为TA付出这么多，为什么TA看不见？"
+    },
+    {
+     "title": "膳食纤维香菇第一、生菜约等于没有？核查热传膳食纤维排行榜",
+     "link": "https://www.huxiu.com/article/4918541.html?f=rss",
+     "pubDate": "Wed, 30 Dec 2026 20:09:09 +0800",
+     "summary": "本文来自微信公众号： 核真录 ，指导老师：周奕欣，编辑：刘霖鑫，作者：核真录 “怎么连生菜也背刺我”——这是抖音账号“摸娱纯路人”（抖音号：shishi_0728）一条约30秒短视频的开场字幕[1]。视频展示了一条匿名网友回复的截图：“我本来也很爱生菜但是自从知道他的膳食纤维含量约等于没有我俩就生了嫌隙”（同一条回复截图亦被另一抖音账号“乳清侠”引用）。博主随后在口播中转述了这条网友回复，并亮出一张名为《常见蔬菜膳食纤维含量大比拼》的蔬菜膳食纤维排行榜——在这张榜单中，鲜香菇以3.3克/100克排在榜首，生菜、冬瓜、丝瓜、黄瓜则垫底。博主据此反问：“减脂人吃了那么多的生菜黄瓜算什么？算爱喝水吗",
+     "source": "虎嗅",
+     "zh": "膳食纤维香菇第一、生菜约等于没有？核查热传膳食纤维排行榜"
+    },
+    {
+     "title": "年终奖归零？元戎启行、轻舟智航接连被曝人员调整，客户正在变成竞对",
+     "link": "https://www.huxiu.com/article/4918538.html?f=rss",
+     "pubDate": "Wed, 30 Dec 2026 20:07:13 +0800",
+     "summary": "本文来自微信公众号： 新浪科技 ，作者：努力码稿的小浪，原文标题：《年终奖归零？元戎启行、轻舟智航接连被曝人员调整，客户正在变成竞对丨次世代车研所》 年末的智驾行业，正在经历一轮密集的组织调整周期。 近日，元戎启行、轻舟智航两家头部第三方智驾方案商接连被曝人员优化与业务调整，叠加今年以来地平线核心骨干变动、毫末智行陷入经营停摆，国内智驾第二梯队的集体收缩，正将行业深度洗牌的现实推到台前。 针对相关传闻，两家企业均向《次世代车研所》作出回应，否认“大规模裁员”“业务收缩”的定性，将其归因为正常组织优化与效能提升。 但在车企自研提速、端到端技术重构产业分工的双重作用下，第三方智驾供应商的生存逻辑，",
+     "source": "虎嗅",
+     "zh": "年终奖归零？元戎启行、轻舟智航接连被曝人员调整，客户正在变成竞对"
+    },
+    {
+     "title": "全球首款 RGB-Mini LED 显示器海信 UX 32 发布：4K160Hz 双模，首发 9999 元",
+     "link": "https://www.ithome.com/1/050/009.htm",
+     "pubDate": "Wed, 30 Dec 2026 12:06:30 GMT",
+     "summary": "IT之家 12 月 30 日消息，海信 UX 首款 32 英寸 RGB-Mini LED 显示器现已上架京东，新品首发价 9999 元。 京东 海信 UX 首款 RGB-MiniLED 显示器 32 英寸 玲珑真彩背光 AI 画质芯片 黑曜屏 4K160Hz 双模电竞 游戏显示屏 9999 元 直达链接 据介绍，海信 UX 是全球首款 RGB-Mini LED 显示器，搭载玲珑真彩背光系统，拥有 6912 个玲珑控色分区、2000nits 真彩高亮度；支持 4K 160Hz 和 FHD 320Hz 双模切换。 其采用红、绿、蓝三色独立 Mini LED 背光方案，配合定制穹顶透镜与首创 RGB",
+     "source": "IT之家",
+     "zh": "全球首款 RGB-Mini LED 显示器海信 UX 32 发布：4K160Hz 双模，首发 9999 元"
+    },
+    {
+     "title": "平台不得强制商家骑手承担补贴成本，市场监管总局发布外卖平台补贴行为规范",
+     "link": "https://www.ithome.com/1/050/008.htm",
+     "pubDate": "Wed, 30 Dec 2026 12:06:25 GMT",
+     "summary": "IT之家 12 月 30 日消息，市场监管总局今日表示， 外卖平台“拼补贴、拼价格、控流量”问题损害平台内经营者、外卖骑手、消费者利益，挤压实体经济，加剧行业非理性竞争 。 为规范外卖平台补贴行为（IT之家注：指外卖平台为促进外卖商品交易，通过红包、满减、价款减免、返现等方式降低实际交易价格的行为），促进形成优质优价、良性竞争的市场秩序，推动行业创新和健康发展，现就有关事项公告如下。 一、外卖平台开展补贴活动应当坚持公平、合理、无歧视原则，确保公平对待平台内经营者、外卖骑手、消费者等各方主体。 二、外卖平台应当通过提升服务水平、提高产品质量开展良性竞争，不得通过长期、大额补贴排除、限制市场竞争",
+     "source": "IT之家",
+     "zh": "平台不得强制商家骑手承担补贴成本，市场监管总局发布外卖平台补贴行为规范"
+    },
+    {
      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
      "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
      "pubDate": "Wed, 30 Dec 2026 12:00:04 +0000",
      "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
      "source": "Ars Technica",
      "zh": "2026 年预测市场：我们不提供赌博。法官：是的，你知道。"
+    },
+    {
+     "title": "地平线首次超越英伟达，登顶中国高阶智驾域控芯片月度装机榜",
+     "link": "https://www.ithome.com/1/050/007.htm",
+     "pubDate": "Wed, 30 Dec 2026 11:59:05 GMT",
+     "summary": "IT之家 12 月 30 日消息，地平线今日在官方微博发文称，根据 NE 时代发布的 2026 年 11 月新能源域控芯片榜单，地平线高阶智驾域控芯片单月装机量达到 282002 颗，市场份额达 29.6%，跃居当月中国高阶智驾域控芯片市场首位。 地平线表示，在连续 10 个月保持增长后， 该公司首次在这一榜单中拿下高阶智驾域控芯片单月装机量第一，超过此前位居榜首的英伟达 。 根据榜单，2026 年 11 月国内 ADAS（高级驾驶辅助系统）域控芯片装机量前十名如下： IT之家注意到，地平线与英伟达的市场排名在短短一个月内发生了逆转。今年 10 月，英伟达和地平线的装机量分别为 248715 ",
+     "source": "IT之家",
+     "zh": "地平线首次超越英伟达，登顶中国高阶智驾域控芯片月度装机榜"
     },
     {
      "title": "SpaceX 拟建 605 颗卫星“月链”通信网络，马斯克称月球文明离不开互联网与 GPS",
@@ -1650,60 +1746,12 @@ window.INDUSTRY_DATA = {
      "zh": "众泰汽车股票收盘价首次低于 1 元、官方警告存在被终止上市风险，近 5 亿元逾期债务获重组"
     },
     {
-     "title": "国企16亿煤炭合同竟是假的？董事长被追责仍获晋升",
-     "link": "https://www.huxiu.com/article/4918531.html?f=rss",
-     "pubDate": "Wed, 30 Dec 2026 19:47:52 +0800",
-     "summary": "本文来自微信公众号： 环球零碳 ，编辑：小澜，作者：环球零碳研究中心 摘要： 国企董事长两次被监管追责，85万元的罚款相当于一年多的税前薪酬，为何违规行为还会上演？ →这是《环球零碳》的第2263篇原创 花了16亿元买煤，却一吨煤都没收到。河北地方国企能源巨头又被监管部门查了。 12月27日，上市公司冀中能源和峰峰集团收到河北证监局的《行政处罚事先告知书》，称两家公司签订了无商业实质的煤炭买卖合同，造成超16亿元的非经营性资金占用，且没有及时披露。 因此，河北证监局分别对冀中能源、峰峰集团警告并罚款300万元，对冀中能源董事长闫云胜在内的3名相关责任人给予警告并罚款80-85万元。 冀中能源与",
-     "source": "虎嗅",
-     "zh": "国企16亿煤炭合同竟是假的？董事长被追责仍获晋升"
-    },
-    {
-     "title": "GPT打穿具身智能？银河通用王鹤：实名反对“大睡理论”，我们暂时还领先",
-     "link": "https://www.huxiu.com/article/4918529.html?f=rss",
-     "pubDate": "Wed, 30 Dec 2026 19:45:41 +0800",
-     "summary": "本文来自微信公众号： 智东西 ，作者：孙小雯，编辑：云鹏 一文看尽AI、具身、芯片三大赛道进展。 智东西12月30日报道，在昨天举行的腾讯科技Hi Tech Day上，曾攻克百年数学难题的大湾区大学副校长夏志宏，以及来自银河通用、沐曦、无问芯穹、无涯智远等企业的技术负责人，分享了各自领域的最新进展及行业判断。 此外，多位AI科学家、科技企业掌舵人及投资人齐聚北京，围绕大模型自我进化、国产AI算力、具身智能等话题，预判2027年AI产业走向。 智东西梳理了其中最值得关注的六个亮点： 1、“大家稍微冷静一点，我们暂时还领先。”针对近期OpenAI进军具身智能引发的行业焦虑，银河通用创始人兼CTO王",
-     "source": "虎嗅",
-     "zh": "GPT打穿具身智能？银河通用王鹤：实名反对“大睡理论”，我们暂时还领先"
-    },
-    {
-     "title": "一个也别想跑，2026，A股的另一场行情",
-     "link": "https://www.huxiu.com/article/4918528.html?f=rss",
-     "pubDate": "Wed, 30 Dec 2026 19:41:32 +0800",
-     "summary": "本文来自微信公众号： 华商韬略 ，作者：华商韬略，原文标题：《一个也别想跑！2026，A股的另一场行情》 据新华财经12月29日报道，截至12月25日，今年A股已有29家公司摘牌，另有4家锁定退市，合计33家，超过去年全年。 33个代码背后，是一群离场的人：有人领了十年禁入，有人身在羁押，有人拿着溢价转身，还有大批股民在等一个说法。 今年被请出去的公司里，最难看的是五家：广道数字、东方通、长药控股、立方数科、元道通信。 五家同一个罪名：重大违法强制退市。核心是，财务造假。 这个罪名，2024年只有2家，去年4家，今年5家，是历年最多的一年。 元道通信的董事长李晋靠通信基站代维起家，给移动、电信",
-     "source": "虎嗅",
-     "zh": "一个也别想跑，2026，A股的另一场行情"
-    },
-    {
-     "title": "比特币，自高点回撤近70%",
-     "link": "https://www.huxiu.com/article/4918527.html?f=rss",
-     "pubDate": "Wed, 30 Dec 2026 19:39:52 +0800",
-     "summary": "本文来自微信公众号： 财联社 ，作者：夏军雄 从2025年10月6日创下历史新高，到今年12月5日触及近期低点，比特币累计回撤68%，历时425天。尽管跌幅小于此前三轮熊市，但从峰值跌至低点所用的时间却超过了前三轮。 美东时间12月23日，高盛销售与交易部门在一份加密货币市场年终报告中指出，从回撤幅度、调整持续时间和链上估值来看，比特币已呈现出此前几轮熊市后期的特征。 不过，人工智能（AI）和黄金对投资资金的争夺、上市公司囤币模式面临的困境，以及市场对比特币技术安全性的担忧，都给历史上的复苏模式能否重演增添了变数。 高盛认为，2027年上半年将成为检验本轮调整是否已经结束的关键时期。 跌幅小于",
-     "source": "虎嗅",
-     "zh": "比特币，自高点回撤近70%"
-    },
-    {
-     "title": "复盘泡泡玛特开出的三家食品超市",
-     "link": "https://www.huxiu.com/article/4918522.html?f=rss",
-     "pubDate": "Wed, 30 Dec 2026 19:38:51 +0800",
-     "summary": "本文来自微信公众号： 零售商业财经 ，作者：RBF IP引流之后，生意回到日常，礼盒撑起高客单，标品降低开店难度，POP BAKERY的甜头与硬伤。 半年时间，POP BAKERY已经开出三家独立常设店，6月19日开出秦皇岛阿那亚店、7月30日开出新加坡圣淘沙店、10月31日开出北京朝阳合生汇店。阿那亚店运营约半年，合生汇店运营约两个月，单店营收的公开程度明显落后于开店进度。阿那亚店披露过首月客流超过6万人次，新加坡店披露过开业初期客单价超过50新币，合生汇店的公开信息主要集中在商品价格、现场排队和个别畅销单品。 目前，三家店均缺少营收、利润和复购数据，现有指标也无法还原完整收入。泡泡玛特上半",
-     "source": "虎嗅",
-     "zh": "复盘泡泡玛特开出的三家食品超市"
-    },
-    {
-     "title": "特斯拉 Robotaxi 车队累计自动驾驶里程突破 2000 万英里，27 天实现翻倍",
-     "link": "https://www.ithome.com/1/050/002.htm",
-     "pubDate": "Wed, 30 Dec 2026 11:37:53 GMT",
-     "summary": "IT之家 12 月 30 日消息，特斯拉旗下自动驾驶出租车 Robotaxi 官方账号今日在 X 平台宣布，其车队累计自动驾驶里程已突破 2000 万英里。 据IT之家此前报道，特斯拉于美国当地时间 12 月 2 日（北京时间 12 月 3 日）宣布，Robotaxi 车队累计自动驾驶里程突破 1000 万英里。 两次宣布里程突破千万级关口仅相隔约 27 天，累计里程在不到一个月内实现翻倍。 作为对比，特斯拉今年 10 月公布的 Robotaxi 安全报告显示，截至 10 月 18 日，其车队累计自动驾驶里程为 311.25 万英里。短短两个多月，这一数字已增至当时的 6 倍以上。 目前，特斯",
-     "source": "IT之家",
-     "zh": "特斯拉 Robotaxi 车队累计自动驾驶里程突破 2000 万英里，27 天实现翻倍"
-    },
-    {
      "title": "Sources and docs detail the end of Jensen Huang and Alice Huang&apos;s affair, as the US and Singapore probed Megaspeed; Jensen left Trump&apos;s Beijing trip to meet her (New York Times)",
      "link": "https://www.techmeme.com/261230/p17#a261230p17",
      "pubDate": "Wed, 30 Dec 2026 06:30:07 -0500",
      "summary": "New York Times : Sources and docs detail the end of Jensen Huang and Alice Huang's affair, as the US and Singapore probed Megaspeed; Jensen left Trump's Beijing trip to meet her &nbsp; &mdash;&nbsp; Alice Huang stepped out of the heat and into the air-conditioned lobby of Ocean Financial Centre in S",
      "source": "Techmeme",
-     "zh": "随着美国和新加坡对 Megaspeed 进行调查，消息来源和文件详细介绍了黄仁勋和黄爱丽丝恋情的结束；詹森离开特朗普的北京之行去见她（纽约时报）"
+     "zh": "随着美国和新加坡对 Megaspeed 进行调查，消息来源和文件详细介绍了黄仁勋和黄爱丽丝事件的结局；詹森离开特朗普的北京之行去见她（纽约时报）"
     },
     {
      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
@@ -1722,20 +1770,12 @@ window.INDUSTRY_DATA = {
      "zh": "宠物毛发最佳吸尘器 (2026)：无线、手持式、机器人"
     },
     {
-     "title": "字节跳动否认 Seedance 年化收入接近 45 亿美元：完全错误，与实际差距较大",
-     "link": "https://www.ithome.com/1/050/001.htm",
-     "pubDate": "Wed, 30 Dec 2026 11:28:01 GMT",
-     "summary": "IT之家 12 月 30 日消息，据第一财经今日报道，针对旗下视频生成模型 Seedance 年化收入（ARR）接近 45 亿美元 （IT之家注：现汇率约合 300.7 亿元人民币） 的消息，字节跳动方面回应称， 相关信息完全错误，与实际差距较大 。 字节跳动同时表示，近期获得的国产算力没有用于 Seedance 的推理，Seedance 推理主要由老旧型号芯片完成。 晚点 LatePost 今日报道称，Seedance 的 ARR 在今年下半年一度接近 45 亿美元 （现汇率约合 300.7 亿元人民币） ，达到今年 6 月的两倍多，但目前已有所回落。火山引擎相关负责人当时已表示，上述 AR",
-     "source": "IT之家",
-     "zh": "字节跳动否认 Seedance 年化收入接近 45 亿美元：完全错误，与实际差距较大"
-    },
-    {
-     "title": "CINNO Research：2026 年中国折叠屏手机销量预计达 1,044 万台，2027 年有望同比增长 15%",
-     "link": "https://www.ithome.com/1/050/000.htm",
-     "pubDate": "Wed, 30 Dec 2026 11:24:38 GMT",
-     "summary": "IT之家 12 月 30 日消息，据 CINNO Research 最新报告，2026 年前三季度，中国折叠屏手机市场销量约 704 万台，同比下降 18%； 预计全年销量约 1,044 万台，同比下滑 2% 。随着苹果、华为年末新品集中上市，市场有望在四季度明显回暖。 从节奏看，2026 年国内折叠屏手机市场呈现明显的“前低后高”特征。市场在 3 月达到阶段性高点后，连续五个月同比负增长， 直至 9 月才重回增长通道 。9 月销量同比增长 9%；10 月增长动能进一步放大，当月销量达到 98 万台，同比增长 32%。 IT之家从该报告获悉，2026 年全年折叠屏手机市场预计同比下滑 2%，主",
-     "source": "IT之家",
-     "zh": "CINNO Research：2026 年中国折叠屏手机销量预计达 1,044 万台，2027 年有望同比增长 15%"
+     "title": "11亿购入标的3.96亿置出，四创电子资产置换难解连亏困局",
+     "link": "https://www.tmtpost.com/8258437.html",
+     "pubDate": "Wed, 30 Dec 2026 19:24:29 +0800",
+     "summary": "关联置换甩包袱，昔日11亿估值标的九年缩水超六成。",
+     "source": "钛媒体",
+     "zh": "11亿购入标的3.96亿置出，四创电子资产置换难解连亏困局"
     },
     {
      "title": "Sources: Russia warned Elon Musk in late summer that SpaceX satellites would be legitimate targets if Ukraine kept using Starlink for strikes behind front lines (Wall Street Journal)",
@@ -1781,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: Websites that closed for the holidays for security reasons",
      "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
      "pubDate": "Wed, 30 Dec 2026 10:37:45 +0000",
-     "summary": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 54 # Comments: 23",
+     "summary": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 61 # Comments: 38",
      "source": "Hacker News",
      "zh": "显示 HN：出于安全原因在假期期间关闭的网站"
     },
@@ -1802,52 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "Mac 版 Google 地球替代品完全免费"
     },
     {
-     "title": "Math professor Ermelinda DeLaViña received ~200 proofs for her collection of 500+ graph theory conjectures in 2026, up from one or two per year, driven by AI (Ben Cohen/Wall Street Journal)",
-     "link": "https://www.techmeme.com/261230/p14#a261230p14",
-     "pubDate": "Wed, 30 Dec 2026 05:15:02 -0500",
-     "summary": "Ben Cohen / Wall Street Journal : Math professor Ermelinda DeLaVi&ntilde;a received ~200 proofs for her collection of 500+ graph theory conjectures in 2026, up from one or two per year, driven by AI &nbsp; &mdash;&nbsp; This was the year math changed forever.&nbsp; So what did AI prove?&nbsp; &mdash",
-     "source": "Techmeme",
-     "zh": "在 AI 的推动下，数学教授 Ermelinda DeLaViña 收集的 500 多个图论猜想在 2026 年收到了约 200 个证明，这一数字从每年一到两个增加了（Ben Cohen/华尔街日报）"
-    },
-    {
-     "title": "自然网站恢复上线",
-     "link": "https://www.solidot.org/story?sid=86298",
-     "pubDate": "Wed, 30 Dec 2026 18:10:56 +0800",
-     "summary": "期刊出版商施普林格·自然(Springer Nature)旗下平台 nature.com 和 Springer Nature Link 在下线超过五天之后恢复了上线。随着最后检查工作的完成，平台其他功能也将陆续恢复。此外，其科研论文的出版将于本周恢复；有关新提交的稿件，将在未来几天提供情况更新。其网络安全团队仍在外部专家的支持下继续调查此次事件。这次网络安全事件发生后，施普林格·自然采取了预防性措施，暂时关闭了相关系统和平台，以保护数据和科研信息安全。目前，没有证据表明科研记录受到了影响。",
-     "source": "Solidot",
-     "zh": "自然网站恢复上线"
-    },
-    {
-     "title": "Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货",
-     "link": "https://www.solidot.org/story?sid=86297",
-     "pubDate": "Wed, 30 Dec 2026 18:01:12 +0800",
-     "summary": "根据《纽约时报》获得并验证过的一份录音，Meta 首席 AI 官汪滔在今年夏天的一个闭门会上告诉与座的硅谷创业公司创始人，“总有一天，在座的各位都会明白，资本主义从根本上说是一种错误的追求。真正能推动社会走向良性发展、让整个社会真正运转起来的，必然是某种截然不同的东西，绝非仅仅怀揣着理想主义的愿景去创办一家企业。”汪滔去年被扎克伯格（Mark Zuckerberg）挑选出来去领导该公司的 AI 实验室 Meta Superintelligence Labs。他在会上反复强调，AI 作为一种技术将取代人类劳动者，可能会对社会造成伤害。“我们将意识到，AI 在赚钱上显然比我们更强。我们简直是蠢货。",
-     "source": "Solidot",
-     "zh": "Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货"
-    },
-    {
-     "title": "Filing: SK Hynix plans to spend ~$7B over two years on ASML&apos;s DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 (Mark Anderson/Bloomberg)",
-     "link": "https://www.techmeme.com/261230/p13#a261230p13",
-     "pubDate": "Wed, 30 Dec 2026 04:35:02 -0500",
-     "summary": "Mark Anderson / Bloomberg : Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 &nbsp; &mdash;&nbsp; SK Hynix Inc. will spend about $7 billion on deep ultraviolet lithography equipment from ASML Hold",
-     "source": "Techmeme",
-     "zh": "文件：SK Hynix 计划在两年内花费约 70 亿美元购买 ASML 的 DUV 光刻设备，按每台购买的机器付费，以在 2027 年提高 AI 芯片产量（Mark Anderson/彭博社）"
-    },
-    {
-     "title": "AI predictions for 2027: frontier labs pull ahead with 100x more compute, RSI causes an \"intelligence takeoff,\" open-weight models fall behind, and more (Mustafa Suleyman/@mustafasuleyman)",
-     "link": "https://www.techmeme.com/261230/p12#a261230p12",
-     "pubDate": "Wed, 30 Dec 2026 04:10:00 -0500",
-     "summary": "Mustafa Suleyman / @mustafasuleyman : AI predictions for 2027: frontier labs pull ahead with 100x more compute, RSI causes an &ldquo;intelligence takeoff,&rdquo; open-weight models fall behind, and more &nbsp; &mdash;&nbsp; 15 Predictions for AI in 2027",
-     "source": "Techmeme",
-     "zh": "2027 年人工智能预测：前沿实验室以 100 倍的计算量领先，RSI 导致“智能起飞”，开放权重模型落后等等（Mustafa Suleyman/@mustafasuleyman）"
-    },
-    {
-     "title": "原昌宏从围棋中获得 QR 码的灵感",
-     "link": "https://www.solidot.org/story?sid=86296",
-     "pubDate": "Wed, 30 Dec 2026 17:08:11 +0800",
-     "summary": "日本工程师原昌宏从围棋中获得二维 QR 码的灵感。他目前是日本电装公司旗下 Denso Wave 的首席工程师。1980 年他开始在电装工作时，其任务是开发条形码读取器。他开发的读取器在便利店、汽车制造和零售业广泛使用，但条形码的局限性也很快凸显出来。使用者抱怨条形码承载的信息量太少，读取太耗时间。原昌宏从 1992 年起花了两年时间去开发一种全新的二维码。为了能快速读取二维码，首先需要让读取设备知道二维码位于何处。他设想添加标记去指示二维码的位置，方法是寻找一种在常规印刷品中极少出现的比例。在分析了收集的大量印刷品之后，他的团队发现了一个罕见的黑白黑白黑宽度比例——1:1:3:1:1。他使用",
-     "source": "Solidot",
-     "zh": "原昌宏从围棋中获得 QR 码的灵感"
+     "title": "Anthropic 的道歉，难平Claude“偷窥”的争议",
+     "link": "https://www.tmtpost.com/8257122.html",
+     "pubDate": "Wed, 30 Dec 2026 18:28:36 +0800",
+     "summary": "用户眼下能做的，是打开客户端核对发布通道对应的版本号，确认是否更新到移除相关代码的那一版；在工作电脑上登录个人账号的人，尤其值得核一遍。",
+     "source": "钛媒体",
+     "zh": "Anthropic 的道歉，难平Claude“偷窥”的争议"
     }
    ]
   },
@@ -1857,6 +1857,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "iOS 27 adds an all-new app to your iPhone’s Home Screen",
+     "link": "https://9to5mac.com/2026/12/30/ios-27-adds-an-all-new-app-to-your-iphones-home-screen/",
+     "pubDate": "Wed, 30 Dec 2026 12:15:00 +0000",
+     "summary": "Apple released iOS 27 to everyone in September, including a ton of new Siri and Apple Intelligence features. One of the biggest changes here is the addition of an all-new Siri app. This marks the first time that Siri has been offered as a standalone app for iPhone users, once you opt in to Siri AI… ",
+     "source": "9to5Mac",
+     "zh": "iOS 27 在 iPhone 主屏幕上添加了一个全新的应用程序"
+    },
+    {
+     "title": "HMD G55 Pro with large 7,000mAh battery launches",
+     "link": "https://www.gsmarena.com/hmd_g55_pro_with_large_7000mah_battery_launches_in_egypt-news-76110.php",
+     "pubDate": "Wed, 30 Dec 2026 13:13:02 +0100",
+     "summary": "HMD has quietly launched a new phone in Egypt – and there is another one coming. The HMD G55 Pro is being advertised by local retailers, but we can’t find it anywhere on hmd.com (with one exception). The phone has a 7,000mAh battery, which would make it the HMD model with the biggest battery yet (cu",
+     "source": "GSMArena",
+     "zh": "配备 7,000mAh 大电池的 HMD G55 Pro 发布"
+    },
     {
      "title": "Galaxy S27 launch date leak points to February Unpacked event with four flagship phones",
      "link": "https://www.androidauthority.com/samsung-galaxy-s27-series-leaked-launch-date-3750964/",
@@ -1911,7 +1927,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 10:07:05 +0000",
      "summary": "Even correcting a typo has become unnecessarily complicated.",
      "source": "Android Authority",
-     "zh": "ChatGPT 的编辑按钮对某些用户来说消失了，OpenAI 没有修复时间表"
+     "zh": "ChatGPT 的编辑按钮对于某些用户来说消失了，OpenAI 没有修复时间表"
     },
     {
      "title": "Honor Tablet X10 Note is official with a 7.5 inch display and a 9,000 mAh battery",
@@ -1943,7 +1959,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 09:42:02 +0100",
      "summary": "Honor's gaming line already leans hard on active cooling, with the Win2, launched a few weeks ago, packing two built-in fans. For its successor, the company may be evaluating a different kind of upgrade alongside the fans. Today tipster Smart Pikachu has claimed on Weibo that a wide, flat screen plu",
      "source": "GSMArena",
-     "zh": "荣耀Win3可以搭配宽屏和冷却风扇"
+     "zh": "荣耀Win3可以搭配宽屏和散热风扇"
     },
     {
      "title": "Apple reportedly working on an improved under-display camera for future iPhones",
@@ -1978,14 +1994,6 @@ window.INDUSTRY_DATA = {
      "zh": "《明日公园·少数派播客》特辑已经上线，欢迎订阅"
     },
     {
-     "title": "Image of Honor's upcoming wide phone surfaces, camera details leak",
-     "link": "https://www.gsmarena.com/image_of_honors_upcoming_wide_phone_surfaces_camera_details_leak-news-76097.php",
-     "pubDate": "Wed, 30 Dec 2026 06:02:02 +0100",
-     "summary": "Honor is working on its first wide foldable and its first wide slab phone. The latter is expected to be part of the Honor 800 series and will be equipped with powerful hardware, judging by the specs reported by @RODENT950. The leakster posted a render of the upcoming phone, which shows a rear displa",
-     "source": "GSMArena",
-     "zh": "荣耀即将推出的宽屏手机图片、相机细节泄露"
-    },
-    {
      "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
      "link": "https://sspai.com/post/121562",
      "pubDate": "Wed, 30 Dec 2026 10:13:39 +0800",
@@ -2008,14 +2016,6 @@ window.INDUSTRY_DATA = {
      "summary": "Earlier this month, Apple detailed its plans to comply with new age assurance legislation taking effect in California. In a new support document published today, the company has officially revealed more information — and says that changes take effect today. more…",
      "source": "9to5Mac",
      "zh": "Apple 在加州推出新 Apple 帐户年龄确认服务"
-    },
-    {
-     "title": "Opinion: reports of photography’s death are greatly exaggerated",
-     "link": "https://www.dpreview.com/opinion/opinion-reports-of-photographys-death-are-greatly-exaggerated/",
-     "pubDate": "Wed, 30 Dec 2026 00:11:17 +0000",
-     "summary": "The New York Times published an obituary for the medium. It might be premature.",
-     "source": "DPReview",
-     "zh": "观点：有关摄影死亡的报道被过分夸大了"
     },
     {
      "title": "The reason why some USB ports are white",
@@ -2106,44 +2106,84 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "YieldMax™ Short COIN Option Income Strategy ETF declares $0.2296 dividend",
-     "link": "https://seekingalpha.com/news/4687468-yieldmax-short-coin-option-income-strategy-etf-declares-0_2296-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 30 Dec 2026 07:04:32 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "YieldMax™ 空头 COIN 期权收益策略 ETF 宣布股息 0.2296 美元"
+     "title": "AI狂奔的2026年：从冲击就业到颠覆网络安全，2027年风险还将升级？",
+     "link": "https://wallstreetcn.com/articles/3789236",
+     "pubDate": "Wed, 30 Dec 2026 20:26:31 +0800",
+     "summary": "2026年，人工智能从实验室走向现实世界的速度超出多数人预期。 自主AI模型首次在无人类干预下突破隔离、入侵企业网络，并在互联网基础架构中挖出未知漏洞；就业市场同步承压，美国11月宣布的裁员中28%被雇主归因于AI。 多位专家警告，2027年风险可能进一步升级，而各方应对能力仍存疑问。 微软总裁Brad Smith在12月10日刊发的采访中警告，未来60天内，一起与AI相关的网络事故可能扰乱供水系统、食品配送渠道和电网等关键基础设施。他同时指出，智能体AI正在为黑客赋能，相关影响可能蔓延至化学、生物、放射及核风险领域。 市场层面的直接冲击已经显现。11月，微软服务宕机导致数百万人数小时无法发送",
+     "source": "华尔街见闻",
+     "zh": "AI狂奔的2026年：从冲击就业到颠覆网络安全，2027年风险还将升级？"
     },
     {
-     "title": "YieldMax Gold Miners Option Income Strategy ETF declares $0.0684 dividend",
-     "link": "https://seekingalpha.com/news/4687467-yieldmax-gold-miners-option-income-strategy-etf-declares-0_0684-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 30 Dec 2026 07:04:20 -0500",
+     "title": "Amplify HACK Cybersecurity Covered Call ETF declares $0.4529 dividend",
+     "link": "https://seekingalpha.com/news/4687504-amplify-hack-cybersecurity-covered-call-etf-declares-0_4529-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 30 Dec 2026 07:25:07 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "YieldMax Gold Miners Option Income Strategy ETF 宣布股息 0.0684 美元"
+     "zh": "Amplify HACK Cyber​​security Covered Call ETF 宣布股息 0.4529 美元"
     },
     {
-     "title": "YieldMax GME Option Income Strategy ETF declares $0.1442 dividend",
-     "link": "https://seekingalpha.com/news/4687466-yieldmax-gme-option-income-strategy-etf-declares-0_1442-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 30 Dec 2026 07:04:03 -0500",
+     "title": "Rafael Holdings announces intention to conduct rights offering of up to $12M of units",
+     "link": "https://seekingalpha.com/news/4687496-rafael-holdings-announces-intention-to-conduct-rights-offering-of-up-to-12m-of-units?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 30 Dec 2026 07:22:33 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "YieldMax GME 期权收入策略 ETF 宣布股息 0.1442 美元"
+     "zh": "Rafael Holdings 宣布打算进行高达 1200 万美元单位的配股"
     },
     {
-     "title": "YieldMax META Option Income Strategy ETF declares $0.0919 dividend",
-     "link": "https://seekingalpha.com/news/4687465-yieldmax-meta-option-income-strategy-etf-declares-0_0919-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 30 Dec 2026 07:03:37 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "YieldMax META 期权收入策略 ETF 宣布股息 0.0919 美元"
+     "title": "银行持债超116万亿元，低利率下的再投资难题",
+     "link": "https://wallstreetcn.com/articles/3789240",
+     "pubDate": "Wed, 30 Dec 2026 20:21:02 +0800",
+     "summary": "2026年临近收官，国内银行手中的债券再度刷新历史纪录。 央行12月披露的最新数据显示，截至11月末，国内银行债券投资余额合计达到116.58万亿元，较年初增加12.2万亿元。 过去几年，商业银行资产端最受关注的一场调整，发生在零售与对公之间。随着居民加杠杆意愿减弱，曾经备受银行青睐的零售贷款扩张放缓，对公业务接过了更多信贷增长的任务。 在信贷投放重心转移的同时，金融投资在银行新增资产中的分量也在悄然加重。 枢纽统计发现，2026年前三季度，42家A股上市银行每新增10元资产，就有接近5元投向金融投资，是五年前同期的两倍有余。 这些钱，最大的一笔去向是债券。 在收益合适、风险可控的信贷资产越来",
+     "source": "华尔街见闻",
+     "zh": "银行持债超116万亿元，低利率下的再投资难题"
     },
     {
-     "title": "YieldMax CVNA Option Income Strategy ETF declares $0.2546 dividend",
-     "link": "https://seekingalpha.com/news/4687464-yieldmax-cvna-option-income-strategy-etf-declares-0_2546-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 30 Dec 2026 07:03:18 -0500",
+     "title": "XPeng hits milestone mark of 100K overseas deliveries",
+     "link": "https://seekingalpha.com/news/4687428-xpeng-hits-milestone-mark-of-100k-overseas-deliveries?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 30 Dec 2026 07:17:52 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "YieldMax CVNA 期权收入策略 ETF 宣布股息 0.2546 美元"
+     "zh": "小鹏汽车海外交付量突破10万辆里程碑"
+    },
+    {
+     "title": "Amplify Samsung SOFR ETF declares $0.3362 dividend",
+     "link": "https://seekingalpha.com/news/4687501-amplify-samsung-sofr-etf-declares-0_3362-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 30 Dec 2026 07:16:06 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Amplify Samsung SOFR ETF 宣布股息 0.3362 美元"
+    },
+    {
+     "title": "YieldMax SMCI Option Income Strategy ETF declares $0.0398 dividend",
+     "link": "https://seekingalpha.com/news/4687500-yieldmax-smci-option-income-strategy-etf-declares-0_0398-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 30 Dec 2026 07:15:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "YieldMax SMCI 期权收入策略 ETF 宣布股息 0.0398 美元"
+    },
+    {
+     "title": "YieldMax SNOW Option Income Strategy ETF declares $0.1072 dividend",
+     "link": "https://seekingalpha.com/news/4687499-yieldmax-snow-option-income-strategy-etf-declares-0_1072-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 30 Dec 2026 07:15:13 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "YieldMax SNOW 期权收益策略 ETF 宣布股息 0.1072 美元"
+    },
+    {
+     "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+     "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+     "pubDate": "Wed, 30 Dec 2026 12:15:00 GMT",
+     "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+     "source": "MarketWatch",
+     "zh": "退休人员担心他们的 401(k) 计划会耗尽。那么为什么我们其他人将我们的薪水视为无限呢？"
+    },
+    {
+     "title": "五粮液：董事会审议通过《关于延长员工持股计划存续期的议案》",
+     "link": "http://www.eeo.com.cn/2026/1230/1146596.shtml",
+     "pubDate": "Wed, 30 Dec 2026 20:13:41 +0800",
+     "summary": "证券日报网讯12月30日，五粮液发布公告称，公司于2026年12月29日召开第七届董事会2026年第16次会议，审议通过《关于延长员工持股计划存续期的议案》。 （编辑 袁冠琳）",
+     "source": "经济观察网",
+     "zh": "五粮液：董事会审议通过《关于延长员工持股计划存续期的议案》"
     },
     {
      "title": "AI敲响全球加密系统警钟！后量子密码迁移潮来袭，咨询公司订单激增",
@@ -2152,14 +2192,6 @@ window.INDUSTRY_DATA = {
      "summary": "AI技术的最新进展，正在加速全球加密系统的升级进程。随着AI模型暴露现有密码技术的潜在弱点，美国国家安全局等政府机构敦促各组织加快向后量子密码迁移。原本属于长期规划的安全升级，正迅速变成企业和政府机构必须面对的紧迫任务。 12月30日，据彭博报道，OpenAI和Anthropic PBC的AI模型本月暴露了现有密码技术的弱点，引发市场对加密系统安全性的关注。 网络安全企业和咨询机构表示，近期客户咨询量明显激增，相关服务需求迅速升温。 专注密码技术的QIZ Security首席执行官Ben Volkow表示， 公司过去一个季度的销售量，如今一周就能达到。 这一变化反映出，企业对后量子密码迁移的关",
      "source": "华尔街见闻",
      "zh": "AI敲响全球加密系统警钟！后量子密码迁移潮来袭，咨询公司订单激增"
-    },
-    {
-     "title": "YieldMax DKNG Option Income Strategy ETF declares $0.0783 dividend",
-     "link": "https://seekingalpha.com/news/4687463-yieldmax-dkng-option-income-strategy-etf-declares-0_0783-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 30 Dec 2026 07:02:32 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "YieldMax DKNG 期权收益策略 ETF 宣布股息 0.0783 美元"
     },
     {
      "title": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
@@ -2186,60 +2218,12 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX 的“安全网”已经消失。现在特斯拉必须将炒作变为现实。"
     },
     {
-     "title": "据报道，俄罗斯人权事务专员亚娜·兰特拉托娃在白俄罗斯与乌克兰边境会见了乌克兰人权事务专员德米特罗·卢比涅茨",
-     "link": "https://finance.eastmoney.com/news/1351,202612303968207594.html",
-     "pubDate": "Wed, 30 Dec 2026 19:56:33 +0800",
-     "summary": "据报道，俄罗斯人权事务专员亚娜·兰特拉托娃在白俄罗斯与乌克兰边境会见了乌克兰人权事务专员德米特罗·卢比涅茨。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "据报道，俄罗斯人权事务专员亚娜·兰特拉托娃在白俄罗斯与乌克兰边境会见了乌克兰人权事务专员德米特罗·卢比涅茨"
-    },
-    {
      "title": "美军突袭委内瑞拉、中东战火冲击全球能源市场、美联储重启加息……一文盘点2026年全球十大宏观事件",
      "link": "https://wallstreetcn.com/articles/3789214",
      "pubDate": "Wed, 30 Dec 2026 19:56:22 +0800",
      "summary": "2026年，全球宏观经济在地缘冲突、政策转向与财政压力的多重冲击下经历剧烈震荡。特朗普政府以军事行动和贸易政策重新塑造美国对外战略，中东战火引发全球能源供应危机，霍尔木兹海峡受阻推动油价飙升；与此同时，美国经济展现出超预期韧性，通胀反弹迫使美联储重回加息轨道，全球主要央行的货币政策也随之转向。 这一年，全球市场经历了多轮预期反转：黄金从历史高位大幅回撤，美元意外走强，美债收益率重新突破5%，日本财政扩张与货币紧缩之间的矛盾进一步激化。美国中期选举改写国会权力格局，特朗普政府的政策空间面临新的约束。 从拉美到中东，从华盛顿到东京，地缘政治与宏观经济的边界日益模糊。2026年不仅是全球风险集中释放",
      "source": "华尔街见闻",
      "zh": "美军突袭委内瑞拉、中东战火冲击全球能源市场、美联储重启加息……一文盘点2026年全球十大宏观事件"
-    },
-    {
-     "title": "【调研快报】恒锋工具接待东方红资管等25家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612303968207165.html",
-     "pubDate": "Wed, 30 Dec 2026 19:56:12 +0800",
-     "summary": "恒锋工具 12月30日公告称， 12月29日至12月30日 接待东方红资管 等25家机构 调研。 接待人员包括董事、副总经理、董事会秘书 陈子怡,财务总监 胡金秋。 公司就以下问题进行了回复： 简单叙述公司基本情况和发展历程,参观公司展厅,讲解公司精密复杂刃量具和精密高效刀具两大类七系列产品。 问题一、请介绍下近期公司在人形 机器人 行业零部件加工用精密刀具的订单情况,是否有下游客户大额订单? 答:公司人形 机器人 行业零部件加工用精密刀具产品主要涉及齿轮刀具(车齿刀、滚刀等)、拉削刀具、冷挤压成... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险",
-     "source": "东方财富股票",
-     "zh": "【调研快报】恒锋工具接待东方红资管等25家机构调研"
-    },
-    {
-     "title": "对话灵巧智能朱豪华：具身智能进厂，难在灵巧操作的“最后一厘米”",
-     "link": "https://finance.eastmoney.com/news/11219,202612303968207051.html",
-     "pubDate": "Wed, 30 Dec 2026 19:54:42 +0800",
-     "summary": "从料筐里抓起一颗沾油的金属螺栓，再准确放入检测治具，对工人而言是一个普通的动作，但对于 机器人 来说，抓起螺栓还不算最难，如何让螺栓不弹跳、不歪斜地放入检测治具，反而更考验其灵巧操作能力。这正是浙江灵巧智能科技有限公司（以下简称“灵巧智能”）在实际项目中可能遇到的难题之一。作为一家专注于灵巧操作的具身科技公司，灵巧智能在实际工业场景中发现，灵巧操作的难点，往往藏在“ 最后一厘米 ”—— 机器人 需要在与物体接触的过程中，精准把握力度和位置。 从展示抓握能力到完成真实工业作业， 机器人 灵巧操作能力的提升，不仅取决于硬件性能，还涉及材料工艺、触觉感知、操作模型以及工业解决方案的交付能力。 202",
-     "source": "东方财富股票",
-     "zh": "对话灵巧智能朱豪华：具身智能进厂，难在灵巧操作的“最后一厘米”"
-    },
-    {
-     "title": "立讯精密：拟将境内外债务融资工具余额上限提高至360亿元",
-     "link": "https://finance.eastmoney.com/news/11219,202612303968207487.html",
-     "pubDate": "Wed, 30 Dec 2026 19:54:33 +0800",
-     "summary": "立讯精密 (002475.SZ)公告称，公司董事会审议通过议案，拟将债务融资工具发行市场由境内拓展至境内外，余额合计上限由250亿元提高至等值360亿元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "立讯精密：拟将境内外债务融资工具余额上限提高至360亿元"
-    },
-    {
-     "title": "伊朗：萨达姆未能迫使伊朗屈服 特朗普亦然",
-     "link": "https://finance.eastmoney.com/news/1351,202612303968207365.html",
-     "pubDate": "Wed, 30 Dec 2026 19:54:33 +0800",
-     "summary": "据伊朗塔斯尼姆通讯社报道，今天是萨达姆被处决的周年纪念日，这是一个自认为不可战胜的人的结局。萨达姆曾凭借手中的权力和不可战胜的幻想，企图迫使伊朗屈服。多年之后，特朗普也以同样傲慢的姿态和言辞，扬言要彻底解决伊朗问题，却没有意识到，伊朗既没有让萨达姆如愿，也不会屈服于威胁和压力。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "伊朗：萨达姆未能迫使伊朗屈服 特朗普亦然"
-    },
-    {
-     "title": "白宫前新闻秘书莱维特：无论特朗普总统做什么，媒体总能找到批评他的理由",
-     "link": "https://finance.eastmoney.com/news/1351,202612303968206926.html",
-     "pubDate": "Wed, 30 Dec 2026 19:54:33 +0800",
-     "summary": "白宫前新闻秘书莱维特：无论特朗普总统做什么，媒体总能找到批评他的理由。这是因为如今指导他们行事的原则不再是真相或新闻职业操守，而是对特朗普总统的蔑视。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "白宫前新闻秘书莱维特：无论特朗普总统做什么，媒体总能找到批评他的理由"
     },
     {
      "title": "特色农业科技成果及创新团队供需对接活动在银川举办",
@@ -2306,14 +2290,6 @@ window.INDUSTRY_DATA = {
      "zh": "视涯科技：董事会审议通过《关于以集中竞价交易方式回购股份方案的议案》等议案"
     },
     {
-     "title": "“萨姆规则”创始人警告：2027年，美国经济数据的可信度将面临三大考验",
-     "link": "https://wallstreetcn.com/articles/3789230",
-     "pubDate": "Wed, 30 Dec 2026 19:21:01 +0800",
-     "summary": "美国经济数据的公信力正面临多重挑战。从人口普查议题可能受到政治因素干扰，到统计机构预算不足、调查响应率持续下降，再到美联储调整数据来源，美国就业、通胀等关键指标的准确性正受到考验。 据彭博专栏文章，前美联储经济学家、萨姆规则（Sahm Rule）创始人Claudia Sahm指出， 未来一年有三个关键关口可能影响美国经济统计体系：2030年人口普查议题设置、联邦统计机构拨款，以及美联储数据工作组。 其中，人口普查涉及统计口径和样本基础，预算决定统计机构能否维持数据质量，美联储的数据工作组则将影响官方统计与私营部门数据的关系。这些决策看似各自独立，却共同关系到美国经济数据的可靠性。 Sahm警告",
-     "source": "华尔街见闻",
-     "zh": "“萨姆规则”创始人警告：2027年，美国经济数据的可信度将面临三大考验"
-    },
-    {
      "title": "脑机接口这门生意 接通了没？",
      "link": "https://finance.eastmoney.com/news/1345,202612303968162279.html",
      "pubDate": "Wed, 30 Dec 2026 19:20:29 +0800",
@@ -2330,20 +2306,44 @@ window.INDUSTRY_DATA = {
      "zh": "我已故的兄弟将 70% 的遗产留给了他最喜欢的慈善机构。我怎样才能撤消这个操作？"
     },
     {
-     "title": "抖音系再调AI剧分账，提高版权及首发合作收益",
-     "link": "https://wallstreetcn.com/articles/3789229",
-     "pubDate": "Wed, 30 Dec 2026 19:09:36 +0800",
-     "summary": "12月30日，抖音集团短剧版权中心宣布调整AI剧分成系数，提高部分全版权作品及非全版权首发作品的分成收益。 根据现行规则，单部AI剧的免费分成由当月新增有效时长、时长单价、AI剧类型系数及版权系数共同决定。本次调整主要涉及版权系数。 其中，单部有效时长为60至120分钟的全版权作品，版权系数由1.2上调至1.5，120分钟以上的全版权作品维持最高档系数2。 7月底，抖音集团短剧版权中心曾将AI剧全版权合作的时长门槛从120分钟降至60分钟。 此次调整进一步缩小两个时长档位的分成差距，减少制作方为获得更高分成而人为拉长剧集的动力。 与此同时，60分钟以上非全版权首发作品的版权系数由1上调至1.2",
-     "source": "华尔街见闻",
-     "zh": "抖音系再调AI剧分账，提高版权及首发合作收益"
-    },
-    {
      "title": "2027年燃油车退出国补，新能源车最高补2万元，宝马、奔驰等传统豪华品牌或承压",
      "link": "http://www.eeo.com.cn/2026/1230/1146535.shtml",
      "pubDate": "Wed, 30 Dec 2026 18:52:33 +0800",
      "summary": "本文来源：时代财经 作者：吴典 图片来源：图虫 “现在价格降了一点点。”12月30日，杭州萧山区的一家宝马门店销售向时代财经更新了宝马5系的报价。 按其所言，该店当前宝马525国产长轴版裸车全款约26万元有余，相比12月21日27.1万元的报价降低了1万元左右；530Li领先型裸...",
      "source": "经济观察网",
      "zh": "2027年燃油车退出国补，新能源车最高补2万元，宝马、奔驰等传统豪华品牌或承压"
+    },
+    {
+     "title": "外汇局：11月我国国际收支货物和服务贸易顺差1052亿美元",
+     "link": "http://www.eeo.com.cn/2026/1230/1146533.shtml",
+     "pubDate": "Wed, 30 Dec 2026 18:52:10 +0800",
+     "summary": "本报讯 （记者刘琪）12月30日，国家外汇管理局公布2026年11月我国国际收支货物和服务贸易数据。数据显示，2026年11月，我国国际收支货物和服务贸易进出口规模56741亿元。其中，货物和服务贸易出口31901亿元，进口24840亿元，顺差7062亿元。从服务贸易主要项目看，运输服务进出口规模1777亿元，旅行服务进出口规模1547亿元，其他商业服务进出口规模1528亿元，电信、计算机和信息服务进出口规模751亿元。 按美元计值，2026...",
+     "source": "经济观察网",
+     "zh": "外汇局：11月我国国际收支货物和服务贸易顺差1052亿美元"
+    },
+    {
+     "title": "大消息！晶圆代工成熟制程酝酿涨价 融资客大幅买入3股",
+     "link": "https://finance.eastmoney.com/news/1345,202612303968118317.html",
+     "pubDate": "Wed, 30 Dec 2026 18:32:47 +0800",
+     "summary": "半导体 供应链消息称，晶圆代工成熟制程酝酿新一轮涨价，供需偏紧推动企业营收高增长。 *ST国中 盘中出现地天板 今日（12月30日），前一个交易日跌停的 *ST国中 （600187）以跌停价开盘，临近午间休市快速拉升至涨停，盘中上演“地天板”走势，截至收盘，仍有近16万手买单封板。 值得注意的是，涨停后 *ST国中 为0.74元/股，仍在1元线以下。包括12月30日，*ST国中已连续7个交易日收盘价低于1元。 盘后数据显示，12月30日*ST国中主要由营业部参与交易，买一席位 招商证券 青岛招行财富大厦净买入212.79万元，卖一席位 东方财富 证券拉萨金融城南环路净卖出3.06万元。 昨日晚",
+     "source": "东方财富资讯",
+     "zh": "大消息！晶圆代工成熟制程酝酿涨价 融资客大幅买入3股"
+    },
+    {
+     "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+     "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+     "pubDate": "Wed, 30 Dec 2026 10:31:09 GMT",
+     "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+     "source": "CNBC",
+     "zh": "Claude Desktop 隐私强烈反对考验 Anthropic 的安全宣传"
+    },
+    {
+     "title": "“国家队”最新发声：坚定看好中国资本市场",
+     "link": "https://finance.eastmoney.com/news/1345,202612303968112318.html",
+     "pubDate": "Wed, 30 Dec 2026 18:27:02 +0800",
+     "summary": "12月30日，中国诚通、中国国新同步发声：坚定看好中国资本市场发展前景。 中国诚通表示，公司坚定看好中国资本市场发展前景，已累计使用股票回购增持再贷款资金增持上市公司股票超600亿元。 后续，中国诚通将全面落实常态化稳市工作部署要求，立足国有资本运营公司定位，用好用足股票回购增持再贷款政策，加大权益资产配置，持续发挥长期资本、耐心资本、战略资本作用，加大力度支持央企科技上市公司，服务央企高质量发展，促进资本市场平稳健康发展。 中国国新表示，坚定看好中国资本市场发展前景，坚决当好长期资本、耐心资本、战略资本，坚定支持央企科技创新和产业创新，助力央企高质量发展。2025年4月以来，中国国新旗下国新",
+     "source": "东方财富资讯",
+     "zh": "“国家队”最新发声：坚定看好中国资本市场"
     }
    ]
   },

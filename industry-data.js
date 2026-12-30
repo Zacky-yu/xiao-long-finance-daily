@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/30 23:30:02",
+ "generated_at": "2026/12/30 23:36:22",
  "recent_days": 7,
  "industries": [
   {
@@ -283,7 +283,7 @@ window.INDUSTRY_DATA = {
     },
     {
      "title": "Retrospective and a Farewell. Innovation in Verification",
-     "link": "https://semiwiki.com/eda/377917-retrospective-and-a-farewell-innovation-in-verification/",
+     "link": "https://semiwiki.com/eda/cadence/377917-retrospective-and-a-farewell-innovation-in-verification/",
      "pubDate": "Wed, 30 Dec 2026 14:00:39 +0000",
      "summary": "We’re pulling in our retrospective by a month. Paul Cunningham (GM, Verification at Cadence), Raúl Camposano (Silicon Catalyst, entrepreneur, former Synopsys CTO and lecturer at Stanford, EE292A) and I reflect on our six years of reviews. As always, feedback welcome. A Review of Six Years of Innovat",
      "source": "SemiWiki",
@@ -679,7 +679,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 10:27:11 +0000",
      "summary": "Chinese regulators have urged automakers and battery giants to pay their suppliers on time. Read the full article on CnEVPost .",
      "source": "CnEVPost",
-     "zh": "工信部检查比亚迪、赛力斯、上汽集团、欣旺达、中航锂电供应商付款情况"
+     "zh": "工信部检查比亚迪、赛力斯、上汽集团、欣旺达、中航租赁等供应商支付行为"
     },
     {
      "title": "China NEV retail sales fall 6% year-on-year in December 1-27, penetration at 69.5%",
@@ -778,6 +778,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Boosts-Oil-Production-as-It-Targets-2-Million-Bpd-Next-Year.html",
+     "pubDate": "Wed, 30 Dec 2026 09:30:00 -0600",
+     "summary": "Nigeria’s crude oil and condensate production has increased by 1% over the past year, averaging 1.66 million barrels per day (bpd) year to date, the Nigerian Upstream Petroleum Regulatory Commission (NUPRC) said in its one-year performance overview. Nigerian oil production hit its highest daily leve",
+     "source": "OilPrice",
+     "zh": "尼日利亚提高石油产量，目标明年产量为 200 万桶/日"
+    },
+    {
      "title": "Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire",
      "link": "https://oilprice.com/Energy/Energy-General/Russia-Pounds-Ukraines-Power-Grid-Hours-Before-New-Year-Cease-Fire.html",
      "pubDate": "Wed, 30 Dec 2026 09:00:00 -0600",
@@ -871,7 +879,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 10:15:00 +0000",
      "summary": "MENA's solar market advanced in 2026 as Saudi Arabia and the UAE expanded gigawatt-scale projects, Egypt pioneered bankable solar-plus-storage financing, and North African countries accelerated utility-scale development. Battery storage emerged as the defining trend, with major procurement programs ",
      "source": "pv magazine",
-     "zh": "太阳能年鉴 2026：中东和北非地区太阳能大型项目迎来大规模电池存储时代"
+     "zh": "2026 年太阳能年鉴：中东和北非地区太阳能大型项目迎来大规模电池存储时代"
     },
     {
      "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
@@ -906,20 +914,12 @@ window.INDUSTRY_DATA = {
      "zh": "特朗普袭击古巴后液化天然气油轮改变航线"
     },
     {
-     "title": "India’s Oil Refiners Could Derail the Rupee’s Recovery",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Oil-Refiners-Could-Derail-the-Rupees-Recovery.html",
-     "pubDate": "Wed, 30 Dec 2026 01:15:00 -0600",
-     "summary": "The Indian central bank has granted state oil refiners greater access to the open foreign exchange market, covering most of their U.S. dollar needs, Reuters reported today, citing unnamed sources familiar with the matter. The move, according to the report, aims to reduce dollar draws from the centra",
-     "source": "OilPrice",
-     "zh": "印度炼油厂可能会破坏卢比的复苏"
-    },
-    {
      "title": "What Drove 2026’s Extraordinary Heat & Storms? El Niño Is Only Part of the Answer",
      "link": "https://cleantechnica.com/2026/12/29/what-drove-2026s-extraordinary-heat-storms-el-nino-is-only-part-of-the-answer/",
      "pubDate": "Wed, 30 Dec 2026 04:57:54 +0000",
      "summary": "In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world. For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than 2 degrees Celsius (3.6 degrees Fahrenheit) warmer than in the preindustrial era.",
      "source": "CleanTechnica",
-     "zh": "是什么导致 2026 年出现异常炎热和风暴？厄尔尼诺现象只是答案的一部分"
+     "zh": "是什么导致了 2026 年的异常炎热和风暴？厄尔尼诺现象只是答案的一部分"
     },
     {
      "title": "10 Years as a One-Car Family: Saving Thousands in Atlanta with E-bikes, Public Transit, & EVs",
@@ -1079,7 +1079,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 09:30:00 +0000",
      "summary": "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why.",
      "source": "STAT News",
-     "zh": "STAT+：随着健康人工智能在 2026 年爆发，研究人员如何用证据来应对这一时刻"
+     "zh": "STAT+：随着健康人工智能在 2026 年爆发，研究人员如何用证据迎接这一时刻"
     },
     {
      "title": "Former HHS spokesperson calls Trump administration 'a joke'",
@@ -1343,7 +1343,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
      "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "美国宇航局在文件中概述了月球基地到火星的计划；确定月球探索的技术差距"
+     "zh": "美国宇航局在文件中概述了从月球基地到火星的计划；确定月球探索的技术差距"
     },
     {
      "title": "Top 5 of 2026: National Security",
@@ -1743,7 +1743,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 08:30:01 -0500",
      "summary": "Pranav Mathur / Reuters : NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW &nbsp; &mdash;&nbsp; NRG Energy (NRG.N) on Wednesday signed a 15-year deal to supply about 1 GW of power to a cloud and",
      "source": "Techmeme",
-     "zh": "NRG 签署了一项为期 15 年的协议，从计划中的价值 3.2 亿美元的德克萨斯州天然气工厂向一家未命名的 AI 超大规模企业供应约 1GW 的电力，并正在就供应另外 2.4GW 的电力进行谈判（Pranav Mathur/路透社）"
+     "zh": "NRG 签署了一项为期 15 年的协议，将从计划中的价值 3.2 亿美元的德克萨斯州天然气工厂向一家未命名的 AI 超大规模企业供应约 1GW 的电力，并正在就供应另外 2.4GW 的电力进行谈判（Pranav Mathur/路透社）"
     },
     {
      "title": "拟再豪掷70亿押注泰国，超颖电子在AI PCB景气周期里负重扩产",
@@ -1807,7 +1807,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 12:00:04 +0000",
      "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
      "source": "Ars Technica",
-     "zh": "2026 年预测市场：我们不提供赌博。法官：是的，你知道。"
+     "zh": "2026 年预测市场：我们不提供赌博服务。法官：是的，你知道。"
     },
     {
      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
@@ -1831,7 +1831,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 15:24:39 +0000",
      "summary": "The holiday season might be wrapping up, but that just means gadget season is only beginning. Alongside CES taking over Las Vegas next week — and, apparently, the arrival of an all-new Moto Razr — Samsung is preparing for its first Galaxy Unpacked since the launch of this past summer’s Galaxy Z Fold",
      "source": "9to5Google",
-     "zh": "泄密称三星 Galaxy S27 发布时间可能定于 2 月中旬"
+     "zh": "泄露消息称三星 Galaxy S27 发布时间可能定于 2 月中旬"
     },
     {
      "title": "New year, new shots: What are your 2027 resolutions?",
@@ -1935,7 +1935,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 13:00:00 +0000",
      "summary": "A look at the stats that explain the year that DPReview, and the camera industry at large, had.",
      "source": "DPReview",
-     "zh": "2026 年数字：13 个摄像头、一个新网站和近千篇文章"
+     "zh": "2026 年的数字：13 个摄像头、一个新网站和近千篇文章"
     },
     {
      "title": "iOS 27 adds an all-new app to your iPhone’s Home Screen",
@@ -1959,7 +1959,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 11:59:28 +0000",
      "summary": "Roses are red, February is near, four Galaxies could appear.",
      "source": "Android Authority",
-     "zh": "Galaxy S27 发布日期泄露，二月份将有四款旗舰手机参加 Unpacked 活动"
+     "zh": "Galaxy S27 发布日期泄露指出 2 月份 Unpacked 活动将有四款旗舰手机"
     },
     {
      "title": "Motorola Razr 27 leak shows off three colors, each with its own textured finish",
@@ -2074,12 +2074,60 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "The secret to value stocks’ blowout success in 2026 came from an unlikely source",
+     "link": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
+     "pubDate": "Wed, 30 Dec 2026 15:33:00 GMT",
+     "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
+     "source": "MarketWatch",
+     "zh": "2026 年股票估值井喷式成功的秘诀来自一个意想不到的来源"
+    },
+    {
+     "title": "Datadog climbs 7% as software peers also gain",
+     "link": "https://seekingalpha.com/news/4687589-datadog-climbs-7-percent-as-software-peers-also-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 30 Dec 2026 10:32:35 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Datadog 上涨 7%，软件同行也上涨"
+    },
+    {
+     "title": "Micropolis Robotics, Orbital Gridworks to develop nuclear power systems for autonomous robotics",
+     "link": "https://seekingalpha.com/news/4687580-micropolis-robotics-orbital-gridworks-to-develop-nuclear-power-systems-for-autonomous-robotics?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 30 Dec 2026 10:31:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Micropolis Robotics 与 Orbital Gridworks 合作开发用于自主机器人的核动力系统"
+    },
+    {
+     "title": "Crude inventory rises by 5M barrels for the week ended December 25 – EIA",
+     "link": "https://seekingalpha.com/news/4687588-crude-inventory-rises-by-5m-barrels-for-the-week-ended-december-25-eia?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 30 Dec 2026 10:30:36 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "截至12月25日当周原油库存增加500万桶——EIA"
+    },
+    {
+     "title": "Learn how to moneymaxx in the new year",
+     "link": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
+     "pubDate": "Wed, 30 Dec 2026 15:30:00 GMT",
+     "summary": "Join the MarketWatch Money Challenge to set yourself up for financial success in 2027.",
+     "source": "MarketWatch",
+     "zh": "学习如何在新的一年里赚钱"
+    },
+    {
+     "title": "PBT Land and Minerals advances 11% on $250M share repurchase plan",
+     "link": "https://seekingalpha.com/news/4687584-pbt-land-and-minerals-advances-11-percent-on-250m-share-repurchase-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 30 Dec 2026 10:29:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "PBT Land and Minerals 因 2.5 亿美元的股票回购计划而上涨 11%"
+    },
+    {
      "title": "Rubrik advances 10% amid cybersecurity stock gains",
      "link": "https://seekingalpha.com/news/4687585-rubrik-advances-10-amid-cybersecurity-stock-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 30 Dec 2026 10:27:44 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Rubrik 因网络安全股上涨而上涨 10%"
+     "zh": "Rubrik 因网络安全股票上涨而上涨 10%"
     },
     {
      "title": "SentinelOne climbs 9% as cybersecurity shares rise on Google AI-code breach",
@@ -2090,14 +2138,6 @@ window.INDUSTRY_DATA = {
      "zh": "谷歌 AI 代码泄露导致网络安全股上涨，SentinelOne 股价上涨 9%"
     },
     {
-     "title": "China fires off new EV subsidies to spark demand",
-     "link": "https://seekingalpha.com/news/4687579-china-fires-off-new-ev-subsidies-to-spark-demand?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 30 Dec 2026 10:23:30 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "中国取消新的电动汽车补贴以刺激需求"
-    },
-    {
      "title": "应对气候变化 中国以务实行动引领全球绿色转型发展",
      "link": "https://finance.eastmoney.com/news/1352,202612303968434821.html",
      "pubDate": "Wed, 30 Dec 2026 23:21:44 +0800",
@@ -2106,28 +2146,44 @@ window.INDUSTRY_DATA = {
      "zh": "应对气候变化 中国以务实行动引领全球绿色转型发展"
     },
     {
-     "title": "世纪互联：Triata Capital Ltd持股8564.04万股，占比5.1%",
-     "link": "https://finance.eastmoney.com/news/11231,202612303968434176.html",
+     "title": "电往东送，厂往西来：内蒙古想把绿电变成产业",
+     "link": "https://finance.eastmoney.com/news/1355,202612303968434734.html",
+     "pubDate": "Wed, 30 Dec 2026 23:21:43 +0800",
+     "summary": "中新网呼和浩特12月30日电 题：电往东送，厂往西来：内蒙古想把绿电变成产业 中新网记者刘文华 内蒙古自治区党委经济工作会议30日在呼和浩特市召开。会议提出，充分利用国家“ 引导高载能产业向 新能源 富集地区有序转移 ”的政策，靶向开展招商引资，加快已签约项目落地建设。 高载能产业，通俗地说就是工业里的“用能大户”，如电解 铝 、铁合金、煤焦化工等。哪里的电便宜、稳定、干净，哪里对它们就有吸引力。风光资源丰富的内蒙古，想抓住这个机会。 图为会议现场。中新网记者 刘文华 摄 电送得出，厂引得来 中国的风光资源多在西部和北部，用电大户多在东部。过去的主要办法是架线送电，如今仍在加码：12月15日，",
+     "source": "东方财富股票",
+     "zh": "电往东送，厂往西来：内蒙古想把绿电变成产业"
+    },
+    {
+     "title": "沙特民防部门就奈季兰潜在危险发布警报",
+     "link": "https://finance.eastmoney.com/news/1351,202612303968435640.html",
+     "pubDate": "Wed, 30 Dec 2026 23:21:10 +0800",
+     "summary": "沙特民防部门就奈季兰潜在危险发布警报。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "沙特民防部门就奈季兰潜在危险发布警报"
+    },
+    {
+     "title": "美国至12月25日当周EIA原油库存、库欣原油库存、战略石油储备库存将于十分钟后公布",
+     "link": "https://finance.eastmoney.com/news/1351,202612303968435438.html",
+     "pubDate": "Wed, 30 Dec 2026 23:21:10 +0800",
+     "summary": "美国至12月25日当周EIA原油库存、库欣原油库存、战略石油储备库存将于十分钟后公布。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国至12月25日当周EIA原油库存、库欣原油库存、战略石油储备库存将于十分钟后公布"
+    },
+    {
+     "title": "伊朗武装部队最高统帅办公室副主任：敌方正通过网络空间等渠道发动认知战",
+     "link": "https://finance.eastmoney.com/news/1351,202612303968435230.html",
+     "pubDate": "Wed, 30 Dec 2026 23:19:10 +0800",
+     "summary": "伊朗武装部队最高统帅办公室副主任：敌方正通过网络空间等渠道发动认知战，为实施经济封锁和引发国内冲突创造条件，而加强宣传阐释是应对敌方认知战的有效途径。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "伊朗武装部队最高统帅办公室副主任：敌方正通过网络空间等渠道发动认知战"
+    },
+    {
+     "title": "奇富科技：Triata Capital Ltd持股1254.39万股，占比5.2%",
+     "link": "https://finance.eastmoney.com/news/11228,202612303968436163.html",
      "pubDate": "Wed, 30 Dec 2026 23:19:00 +0800",
-     "summary": "世纪互联 （VNETGroup,Inc.， 纳斯达克 ：VNET）向SEC提交了Schedule13G被动大股东持股声明文件。文件显示，截至当地时间12月23日，申报人Triata Capital Ltd合计 持有 公司8564.04万股A类普通股，占已发行普通股约5.1%；该等股份以1427.34万份美国存托股份（ADS）形式持有，每份美国存托股份代表6股A类普通股。 （文章来源：21财经）",
+     "summary": "奇富科技 （QfinHoldings,Inc.， 纳斯达克 ：QFIN）向SEC提交了Schedule13G被动大股东持股声明文件。文件显示，截至当地时间12月23日，申报人Triata Capital Ltd合计 受益持有 公司1254.39万股A类普通股，占已发行普通股约5.2%；该等股份以627.20万份美国存托股份（ADS）形式持有，每份美国存托股份代表2股A类普通股。 （文章来源：21财经）",
      "source": "东方财富股票",
-     "zh": "世纪互联：Triata Capital Ltd持股8564.04万股，占比5.1%"
-    },
-    {
-     "title": "三连“20cm”涨停！688066，周四停牌核查",
-     "link": "https://finance.eastmoney.com/news/11134,202612303968431777.html",
-     "pubDate": "Wed, 30 Dec 2026 23:17:19 +0800",
-     "summary": "今日看点 ▼聚焦一： *ST航图 （688066）：短期股价涨幅较大 31日起停牌核查 公司股价自2026年12月28日以来 连续3个交易日涨幅较大 ，鉴于公司存在重大退市风险，投资者较为关注，为维护投资者利益，公司将就股票交易情况进行核查。经向上海证券交易所申请，公司股票自2026年12月31日（星期四）开市起停牌，自披露核查公告后复牌。 公司提醒广大投资者注意二级市场交易风险，审慎决策，理性投资，避免产生较大投资损失。 截至12月30日收盘， *ST航图 报0.96元/股，该股已 连续3个交易日实现“20cm”涨停 。 ▼聚焦二： 京东 方A：控股股东拟以15亿至30亿元增持公司股份 公司",
-     "source": "东方财富股票",
-     "zh": "三连“20cm”涨停！688066，周四停牌核查"
-    },
-    {
-     "title": "摩根士丹利将招商蛇口评级下调至低配 目标价6元",
-     "link": "https://finance.eastmoney.com/news/11215,202612303968430771.html",
-     "pubDate": "Wed, 30 Dec 2026 23:15:14 +0800",
-     "summary": "摩根士丹利 将 招商蛇口 评级下调至低配，目标价6元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "摩根士丹利将招商蛇口评级下调至低配 目标价6元"
+     "zh": "奇富科技：Triata Capital Ltd持股1254.39万股，占比5.2%"
     },
     {
      "title": "Where investors see opportunity in commercial real estate in 2027",
@@ -2138,44 +2194,12 @@ window.INDUSTRY_DATA = {
      "zh": "投资者在 2027 年看到商业地产机会"
     },
     {
-     "title": "俄罗斯总统助理乌沙科夫：特朗普在与普京通话时强调，希望尽快解决乌克兰冲突",
-     "link": "https://finance.eastmoney.com/news/1351,202612303968434635.html",
-     "pubDate": "Wed, 30 Dec 2026 23:12:53 +0800",
-     "summary": "俄罗斯总统助理乌沙科夫：特朗普在与普京通话时强调，希望尽快解决乌克兰冲突。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "俄罗斯总统助理乌沙科夫：特朗普在与普京通话时强调，希望尽快解决乌克兰冲突"
-    },
-    {
-     "title": "舟岱大桥通车五年：飞虹贯浙东 山海共富启新程",
-     "link": "https://finance.eastmoney.com/news/1355,202612303968428930.html",
-     "pubDate": "Wed, 30 Dec 2026 23:12:24 +0800",
-     "summary": "中新网舟山12月30日电(蓝伊旎姚弘张玲玥)12月29日，浙江舟山岱山岛连接大陆的唯一陆路通道——舟岱大桥迎来通车5周年。2021年，舟岱大桥建成通车，结束了岱山岛不通高速的历史。五年来，这条跨海通道串联山海、服务民生、赋能产业，成为浙东沿海交通格局重塑与海岛共同富裕纵深推进的重要支撑。 舟岱大桥。浙江交通集团 供图 从“掐点等船、望浪兴叹”到“随时出发、一路畅行”，舟岱大桥正悄然重塑岱山人的出行与生活。岱山居民刘莹说：“以前出岛只能靠渡船，排队耗时久，遇上大风天气还会停航。现在从岱山收费站直接上高速，出行时间比坐轮渡节省了三分之一。” 据浙江交通集团 高速公路 舟山管理中心(以下简称“舟山管",
-     "source": "东方财富股票",
-     "zh": "舟岱大桥通车五年：飞虹贯浙东 山海共富启新程"
-    },
-    {
-     "title": "U.S. equities and yields tread water into year-end",
-     "link": "https://seekingalpha.com/news/4687575-u-s-equities-and-yields-tread-water-into-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 30 Dec 2026 10:08:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "美国股市和收益率在年底前停滞不前"
-    },
-    {
      "title": "美股三大指数涨跌不一 网络安全板块走强 国际原油价格下挫",
      "link": "https://finance.eastmoney.com/news/1345,202612303968397772.html",
      "pubDate": "Wed, 30 Dec 2026 23:06:05 +0800",
      "summary": "美东时间周三，美股三大指数涨跌不一，截至发稿，道琼斯指数跌0.24%，标普500指数跌0.06%， 纳斯达克 综合 指数涨0.10%。 网络安全 板块走强，截至发稿，Cloudflare涨5.90%， 派拓网络 涨4.61%，CrowdStrike涨5.18%。 商品市场方面，国际原油价格下挫，截至发稿，布伦特原油跌2.57%，报84.94美元/桶。 全球要闻 美元年末再创近22个月新高！去年看走眼的华尔街 如今怎么看？ 即将走完2026年的全球外汇市场，给一年前普遍看低美元的华尔街分析师们，开了一个颇为尴尬的玩笑。截至北京时间周三（12月30日）晚间，衡量美元兑六种主要货币表现的美元指数（D",
      "source": "东方财富资讯",
      "zh": "美股三大指数涨跌不一 网络安全板块走强 国际原油价格下挫"
-    },
-    {
-     "title": "Terreno Realty acquires Virginia property for $66M",
-     "link": "https://seekingalpha.com/news/4687576-terreno-realty-acquire-virginia-property-for-66m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 30 Dec 2026 10:01:09 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Terreno Realty 以 6600 万美元收购弗吉尼亚州房产"
     },
     {
      "title": "芯片繁荣没传导给老百姓！野村：消费恐连缩两季，韩国Q4 GDP增速或归零",
@@ -2194,30 +2218,6 @@ window.INDUSTRY_DATA = {
      "zh": "美联储纪要公布在即，美股窄幅震荡，美债企稳，日元拉升，美油五连跌"
     },
     {
-     "title": "雷颐：火车是如何落地近代中国的？（下）",
-     "link": "http://www.eeo.com.cn/2026/1230/1146684.shtml",
-     "pubDate": "Wed, 30 Dec 2026 22:46:35 +0800",
-     "summary": "从“骡马拉火车”到“大蓝拉火车”，铁路在近代中国才最终获得“合法性”，这段荒诞曲折的历史，正是中国现代性转型的隐喻和象征。",
-     "source": "经济观察网",
-     "zh": "雷颐：火车是如何落地近代中国的？（下）"
-    },
-    {
-     "title": "雷颐：火车是如何落地近代中国的？（上）",
-     "link": "http://www.eeo.com.cn/2026/1230/1146683.shtml",
-     "pubDate": "Wed, 30 Dec 2026 22:46:17 +0800",
-     "summary": "铁路是现代性的重要器物，甚至是工业文明的象征、现代化的重要标志，因为铁路体现了一个国家调动钢铁、机械、资本等资源并进行组织协调的能力。但是铁路引进中国的过程却极其曲折，先是骡马拉火车，后用太监拉火车，最后才获批落地中国。",
-     "source": "经济观察网",
-     "zh": "雷颐：火车是如何落地近代中国的？（上）"
-    },
-    {
-     "title": "Chicago PMI suggests growth slowed more than expected in December",
-     "link": "https://seekingalpha.com/news/4687573-chicago-pmi-drops-more-than-expected-in-december?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 30 Dec 2026 09:45:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "芝加哥 PMI 显示 12 月增长放缓幅度超过预期"
-    },
-    {
      "title": "Restaurant bankruptcies hit record high in 2026",
      "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
      "pubDate": "Wed, 30 Dec 2026 14:42:56 GMT",
@@ -2234,44 +2234,20 @@ window.INDUSTRY_DATA = {
      "zh": "今年最受欢迎的金钱主义信件来自一位 70 多岁的沃尔玛员工"
     },
     {
-     "title": "9月末我国全口径外债余额25731亿美元",
-     "link": "http://www.eeo.com.cn/2026/1230/1146673.shtml",
-     "pubDate": "Wed, 30 Dec 2026 22:26:24 +0800",
-     "summary": "12月30日，国家外汇管理局公布2026年9月末中国全口径外债数据。数据显示，截至2026年9月末，我国全口径（含本外币）外债余额为25731亿美元（不包括中国香港特区、中国澳门特区和中国台湾地区对外负债，下同）。 从期限结构看，中长期外债余额为10212亿美元，占40%；短期外债余额为15519亿美元，占60%。短期外债余额中，与贸易有关的信贷占44%。 从机构部门看，广义政府外债余额为3822亿美元，占15%；中央银行外债余...",
-     "source": "经济观察网",
-     "zh": "9月末我国全口径外债余额25731亿美元"
-    },
-    {
-     "title": "元旦假期出入境需求双向升温 出境机票预订量同比增长约14%",
-     "link": "http://www.eeo.com.cn/2026/1230/1146672.shtml",
-     "pubDate": "Wed, 30 Dec 2026 22:26:20 +0800",
-     "summary": "本报讯 （记者李乔宇）2027年元旦假期临近，旅游市场热度提前升温，民航出入境需求双向增长。航旅纵横民航官方直销平台（以下简称“航旅纵横”）大数据显示，截至12月29日，元旦假期（1月1日至1月3日）国内航线机票预订量超308万张；出境航线机票预订量超40万张，同比增长约14%；入境航线机票预订量超36万张，同比增长超7%。 航旅纵横大数据显示，元旦假期出境游热门目的地主要集中在韩国、新加坡、马来西亚、泰国等国家...",
-     "source": "经济观察网",
-     "zh": "元旦假期出入境需求双向升温 出境机票预订量同比增长约14%"
-    },
-    {
-     "title": "沪银期货夜盘低开2.22%",
-     "link": "http://www.eeo.com.cn/2026/1230/1146671.shtml",
-     "pubDate": "Wed, 30 Dec 2026 22:26:10 +0800",
-     "summary": "国内商品期货夜盘开盘涨跌不一，纯碱涨0.68%，pvc涨0.68%，焦煤涨0.58%，原油跌3.5%，甲醇跌2.96%，沪银跌2.22%，燃油跌2.12%。(中新经纬APP)",
-     "source": "经济观察网",
-     "zh": "沪银期货夜盘低开2.22%"
-    },
-    {
-     "title": "埃夫特：董事会审议通过《关于批准本次交易相关的加期评估报告的议案》等议案",
-     "link": "http://www.eeo.com.cn/2026/1230/1146670.shtml",
-     "pubDate": "Wed, 30 Dec 2026 22:13:54 +0800",
-     "summary": "证券日报网讯12月30日，埃夫特发布公告称，公司于2026年12月30日召开第四届董事会第十三次会议，审议通过《关于公司发行股份及支付现金购买资产报告书（三次修订稿）及其摘要的议案》《关于批准本次交易相关的加期评估报告的议案》《关于评估机构的独立性、评估假设前提的合理性、评估方法与评估目的的相关性以及评估定价的公允性的议案》等多项议案。 （编辑 任世碧）",
-     "source": "经济观察网",
-     "zh": "埃夫特：董事会审议通过《关于批准本次交易相关的加期评估报告的议案》等议案"
-    },
-    {
      "title": "国家广播电视总局召开微短剧繁荣发展推进会",
      "link": "https://finance.eastmoney.com/news/1345,202612303968362369.html",
      "pubDate": "Wed, 30 Dec 2026 22:05:41 +0800",
      "summary": "12月29日，国家广播电视总局召开微短剧繁荣发展推进会，深入学习贯彻习近平文化思想和习近平总书记在中国文联十二大、中国作协十一大开幕式上的重要讲话精神，部署推动微短剧繁荣发展相关举措。国家广播电视总局党组成员、副局长何飚出席会议并讲话。 会议指出，习近平总书记在中国文联十二大、中国作协十一大开幕式上发表重要讲话强调，要丰富网络优质文艺内容供给，引导规范网络视听等健康发展。习近平总书记的重要讲话为新时代新征程文艺工作指明了前进方向、提供了重要遵循。微短剧是互联网条件下新大众文艺的典型代表，具有旺盛生命力和广阔发展前景。在全行业共同努力下，微短剧呈现向上向好、向新向优的发展态势，加速迈入精品化、大",
      "source": "东方财富资讯",
      "zh": "国家广播电视总局召开微短剧繁荣发展推进会"
+    },
+    {
+     "title": "Documentaries in 2026: you can see everything and still learn nothing",
+     "link": "https://www.ft.com/content/cb8ee4e3-2adb-4422-a483-51e46065acb3?syn-25a6b1a6=1",
+     "pubDate": "Wed, 30 Dec 2026 14:00:03 GMT",
+     "summary": "Reactions to three very different confessionals proved a poor guide to what a documentary can and can’t achieve",
+     "source": "Financial Times",
+     "zh": "2026年的纪录片：你可以看到一切，但仍然一无所获"
     },
     {
      "title": "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
@@ -2312,6 +2288,30 @@ window.INDUSTRY_DATA = {
      "summary": "作者 | 周智宇 距离2027年还有两天，福特中国先把本土的牌桌重新排了一遍。 2026年12月30日，福特汽车（中国）有限公司宣布新一轮高层任命，2027年1月1日起生效。这轮调整一口气新设了“福特中国总裁”和“福特中国首席营销官”两个岗位，同时敲定了江铃汽车与长安福特两家合资公司的管理层衔接。 最核心的变化，是把“福特中国总裁”单独拆了出来。 2023年3月，吴胜波全面接掌福特中国，通过聚焦核心产品、轻资产经营和依托本土供应链发力整车出口，推动业务快速回暖。2024年，福特中国实现7年来首次全年盈利。据福特副董事长John Lawler披露，计入向东南亚和南美市场的出口业务后，2024年福",
      "source": "华尔街见闻",
      "zh": "福特中国设两新职破局本土转型"
+    },
+    {
+     "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+     "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+     "pubDate": "Wed, 30 Dec 2026 13:33:31 GMT",
+     "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+     "source": "CNBC",
+     "zh": "报告称，甲骨文准备从博通公司斥资 157 亿美元购买 OpenAI 芯片"
+    },
+    {
+     "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
+     "link": "https://wallstreetcn.com/articles/3782813",
+     "pubDate": "Wed, 30 Dec 2026 21:30:27 +0800",
+     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
+     "source": "华尔街见闻",
+     "zh": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！"
+    },
+    {
+     "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+     "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+     "pubDate": "Wed, 30 Dec 2026 13:25:09 GMT",
+     "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+     "source": "CNBC",
+     "zh": "爆炸性的法院裁决取消了加密货币最热门的交易之一"
     }
    ]
   },
@@ -2351,7 +2351,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 12:00:00 +0000",
      "summary": "The Roman Empire fell more than 1,500 years ago, but we're still finding traces of its existence, from mosaics and luxury houses to bodies dumped in wells.",
      "source": "Live Science",
-     "zh": "2026 年罗马帝国的 10 个发现证明我们仍在更多地了解古代文明"
+     "zh": "2026 年罗马帝国的 10 个发现证明我们仍在对古代文明有更多的了解"
     },
     {
      "title": "Eating undercooked bear meat caused a hunter's respiratory failure — Diagnostic dilemma",

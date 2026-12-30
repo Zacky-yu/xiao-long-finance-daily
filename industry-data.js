@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/30 12:29:53",
+ "generated_at": "2026/12/30 12:49:49",
  "recent_days": 7,
  "industries": [
   {
@@ -56,6 +56,14 @@ window.INDUSTRY_DATA = {
      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
      "source": "TechCrunch AI",
      "zh": "到 2027 年，人工智能的使用成本将变得更低，构建成本将更高"
+    },
+    {
+     "title": "The 10 GitHub Repositories That Defined 2026 (and Are Still Worth Starring)",
+     "link": "https://www.kdnuggets.com/the-10-github-repositories-that-defined-2026-and-are-still-worth-starring",
+     "pubDate": "Tue, 29 Dec 2026 13:00:00 +0000",
+     "summary": "Explore the most popular GitHub repositories of 2026, featuring open-source AI agents, agent skills, coding tools, context optimization, workflow automation, and autonomous research.",
+     "source": "KDnuggets",
+     "zh": "定义 2026 年（并且仍然值得关注）的 10 个 GitHub 存储库"
     },
     {
      "title": "齐俊元做中国版Skydive！实测嘴控电脑打王者，AI帮我谈恋爱",
@@ -202,6 +210,14 @@ window.INDUSTRY_DATA = {
      "zh": "什么是MCP？它是如何工作的、成本是多少以及失败的地方"
     },
     {
+     "title": "5 Open-Source Tools to Debug and Monitor AI Agents",
+     "link": "https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents",
+     "pubDate": "Mon, 28 Dec 2026 13:00:00 +0000",
+     "summary": "Compare Langfuse, Opik, OpenLLMetry, MLflow Tracing and Laminar for tracing, evaluating and self-hosting AI agents, with the same example agent instrumented in each so you can pick the right one for your stack.",
+     "source": "KDnuggets",
+     "zh": "5 个用于调试和监控 AI 代理的开源工具"
+    },
+    {
      "title": "全球视频生成开源生态，终于等来一款王牌基模",
      "link": "https://zhidx.com/p/624454.html",
      "pubDate": "Mon, 28 Dec 2026 20:47:19 +0800",
@@ -232,22 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "这个加密模块名为「褐雀」Umber Finch，会拎着放大镜在你电脑里一顿翻箱倒柜。 这事儿刚在全网炸锅，百万围观直接冲上外网热搜。有人扒完代码一看，好家伙，这简直是「赛博查水表」！ Windows版离线都能连查153次，扒出136项信息；Mac版也没逃掉，查了70项，两个版本连加密模块的哈希值都一模一样。 它查得多细？看看显卡、内存就算了，它连你开没开杀毒软件、挂没挂VPN、开没开远程桌面和SSH、电脑叫啥名全记小本本上！ 更离谱的是，它每5秒还要数一遍你敲了几下键盘、点了几下鼠标。想去设置里关掉隐私统计？根本没用，关了照样查！ Anthropic说，这是防黑产「养账号」薅羊毛，想给你的电脑",
      "source": "新智元",
      "zh": "刚刚，Claude Desktop被曝暗藏加密模块！"
-    },
-    {
-     "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
-     "link": "https://www.qbitai.com/2026/12/519961.html",
-     "pubDate": "Mon, 28 Dec 2026 09:56:53 +0000",
-     "summary": "",
-     "source": "量子位",
-     "zh": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布"
-    },
-    {
-     "title": "What Is a Decision Model? How It Works, Best Models and Limits",
-     "link": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
-     "pubDate": "Mon, 28 Dec 2026 09:55:58 +0000",
-     "summary": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail. The post What Is a Decision Model? How It Works, Best Models and Limits appeared",
-     "source": "MarkTechPost",
-     "zh": "什么是决策模型？它是如何工作的、最佳模型和限制"
     }
    ]
   },
@@ -1618,6 +1618,78 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "2027 年汽车国补重磅更新：名下无车、不用置换也能享受，买新能源车最高补贴 1.3 万元",
+     "link": "https://www.ithome.com/1/049/659.htm",
+     "pubDate": "Wed, 30 Dec 2026 04:39:52 GMT",
+     "summary": "IT之家 12 月 30 日消息，据澎湃新闻今日报道，2027 年汽车国补迎来重磅更新， 消费者名下无车，无需报废、置换也有机会享受到国补 。 据新华社 12 月 29 日消息，经国务院同意，国家发展改革委、财政部印发《 关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知 》。通知明确，支持个人消费者报废或置换本人名下乘用车、皮卡车，并购置新能源乘用车、新能源皮卡车； 同时支持个人消费者新购新能源乘用车、新能源皮卡车 。 《2027 年消费品以旧换新支持内容和补助标准》明确了三档补贴： 个人消费者报废个人名下乘用车、皮卡车，并购置新能源乘用车、新能源皮卡车，补助车价的 12%， 每",
+     "source": "IT之家",
+     "zh": "2027 年汽车国补重磅更新：名下无车、不用置换也能享受，买新能源车最高补贴 1.3 万元"
+    },
+    {
+     "title": "Shopee菲律宾COD拒收率飙到18%，选品和备货该怎么调？",
+     "link": "https://www.baijing.cn/question/639766",
+     "pubDate": "Wed, 30 Dec 2026 04:36:14 +0000",
+     "summary": "Shopee菲律宾站做家居收纳，团队5人，月GMV约40万比索，上个月COD订单拒收率从9%涨到18%，退货集中在大件塑料收纳柜，光是退回马尼拉的仓储和二次处理就吃掉近7%毛利。已经把详情页的尺寸图、承重参数补全，也换了本地物流商，但拒收没降。现在纠结要不要砍掉大件SKU、只留轻小件走COD，可轻小件客单价又撑不起利润。从选品和备货角度，你们判断该保留哪些品类、砍哪些，安全库存按什么标准压？",
+     "source": "白鲸出海",
+     "zh": "Shopee菲律宾COD拒收率飙到18%，选品和备货该怎么调？"
+    },
+    {
+     "title": "Nature：华人团队发现，AI幻觉已导致大量虚假论文引用，人类知识大厦面临坍塌危险",
+     "link": "https://www.huxiu.com/article/4918346.html?f=rss",
+     "pubDate": "Wed, 30 Dec 2026 12:34:34 +0800",
+     "summary": "本文来自微信公众号： 生物世界 ，编辑：王多鱼，作者：生物世界 大语言模型（LLM）以“幻觉”（Hallucinate）现象著称，即生成看似合理但实则虚假的信息。当这些幻觉内容出现在被后续工作所引用的文档中时，它们会被纳入下游产出，从而可能侵蚀高风险决策的事实基础。近期研究已记录了令人警惕的实例——幻觉信息进入医学证据、政府政策报告、法院文件及科学出版物，引发了关于AI工具监管与合理使用的广泛讨论。 这种日益增长的担忧凸显了对“真实世界幻觉现象普遍性”进行审计的必要性。然而，这一现象研究起来颇具挑战——既缺乏事实基准，人工审计又难以规模化，自动化评估本身也可能因幻觉而引入错误。科学引文为理解真",
+     "source": "虎嗅",
+     "zh": "Nature：华人团队发现，AI幻觉已导致大量虚假论文引用，人类知识大厦面临坍塌危险"
+    },
+    {
+     "title": "抢滩，华润、招商、上实等豪掷80亿杀入新赛道",
+     "link": "https://www.huxiu.com/article/4918344.html?f=rss",
+     "pubDate": "Wed, 30 Dec 2026 12:31:16 +0800",
+     "summary": "本文来自微信公众号： 风财讯 ，作者：W=T=T，原文标题：《抢滩！华润、招商、上实等豪掷80亿杀入新赛道》 *多家巨头涌入学生公寓，抢滩新商机 12月23日，华润隆地宣布以4.39亿港元收购香港葵涌两项酒店物业，330间客房将改造成为学生公寓，预计2027年二季度起招租。 加上此前华润在青山公路、圳边街、嘉庆路发展的项目，华润学生公寓在葵涌的宿位规模将超1230个，实现从单个项目转向连片经营。 12月17日，上海实业旗下上实城开主导的香港首个学生公寓项目“阡舍”开工。项目由伟晴轩酒店改造，楼高21层，配置147间客房、188个床位，预计2027年下半年投入运营。 12月7日，宜必思香港中上环",
+     "source": "虎嗅",
+     "zh": "抢滩，华润、招商、上实等豪掷80亿杀入新赛道"
+    },
+    {
+     "title": "“碎片化信息，导致我22岁就得了痛风和高血糖”",
+     "link": "https://www.huxiu.com/article/4918342.html?f=rss",
+     "pubDate": "Wed, 30 Dec 2026 12:30:25 +0800",
+     "summary": "本文来自微信公众号： 雷叔说事 ，作者：小林 最近有一个笔记很火。 博主说被高血糖并发症和痛风折磨得痛不欲生，都怪自己太自律了。 因为口渴了，她就觉得要控糖，每天只吃50克碳水，两年后确诊糖尿病； 要吃对代谢好且不吸收的东西了，一周就吃800克香菇，一个月后确诊痛风； 要少吃脂肪，每天只吃一点点油，确诊胆固醇超标。 不得不说执行力很强。 22岁的她这么做都是因为网上告诉她的，所以她觉得问题就出在自己轻信了网友的话。 信网友说的低碳和粗粮绝对不会得糖尿病，信网友说的女生怎么吃都不会痛风，结果一次一次不幸中招。 她这才知道每个人情况不一样，开始好好接受医生的建议。 就像所有的警世恒言一样，笔记最后",
+     "source": "虎嗅",
+     "zh": "“碎片化信息，导致我22岁就得了痛风和高血糖”"
+    },
+    {
+     "title": "中国第三个800公里地铁城市，来了",
+     "link": "https://www.huxiu.com/article/4918341.html?f=rss",
+     "pubDate": "Wed, 30 Dec 2026 12:27:30 +0800",
+     "summary": "本文来自微信公众号： 国民经略 ，作者：凯风 地铁建设，迎来转折点。 01 地铁10强市，又变了。 刚刚，广州12号线、13号线全线打通，地铁运营里程达814公里，成为继北京、上海之后第三座800公里地铁城市。 这还只是地铁统计口径。如果加上“大号地铁”城际铁路、有轨电车等，广州城市轨道交通路网总里程已超1400公里。 不只广州，今年以来，近半城市都有新线开通，北京、武汉、重庆、长春新增里程更是超过50公里。 随着新线开通，全国地铁10强市为之一变： 北京、上海、广州、成都、深圳、武汉、重庆、南京、杭州、西安。 最大的变化，当属广州站上800公里，直追上海；武汉站上600公里，直逼深圳。 重庆",
+     "source": "虎嗅",
+     "zh": "中国第三个800公里地铁城市，来了"
+    },
+    {
+     "title": "总台发布 2026 年度国内、国际十大科技新闻：我国可回收火箭历史性突破、邓煜王虹获菲尔兹奖等入选",
+     "link": "https://www.ithome.com/1/049/657.htm",
+     "pubDate": "Wed, 30 Dec 2026 04:26:47 GMT",
+     "summary": "IT之家 12 月 30 日消息，中央广播电视总台今日发布 2026 年度国内十大科技新闻、2026 年度国际十大科技新闻。IT之家汇总信息如下： 2026 年度国内十大科技新闻 国家科学技术奖励大会、两院院士大会、中国科协第十一次全国代表大会在京召开 陈立泉院士、贲德院士获 2025 年度国家最高科学技术奖。本届国家自然科学奖评出 3 项一等奖，系 1999 年《国家科学技术奖励条例》施行以来的首次。 加强基础研究座谈会举行 4 月 30 日在上海举行。强调基础研究是整个科学体系的源头，是所有技术问题的总机关。要以更大力度、更实举措加强基础研究，提升我国原始创新能力，进一步打牢科技强国建设根",
+     "source": "IT之家",
+     "zh": "总台发布 2026 年度国内、国际十大科技新闻：我国可回收火箭历史性突破、邓煜王虹获菲尔兹奖等入选"
+    },
+    {
+     "title": "十几家巨头，抢着掏钱",
+     "link": "https://www.huxiu.com/article/4918340.html?f=rss",
+     "pubDate": "Wed, 30 Dec 2026 12:24:05 +0800",
+     "summary": "本文来自微信公众号： 小饭桌 ，作者：小饭桌，编辑：张丽娟 科技产业链占据了相当大的比重。 一级市场的出资人名单里，上市公司正在重新变得活跃。 12月以来，多家A股上市公司密集披露参与产业基金、创业投资基金的公告。从复星医药、通富微电，到领益智造、厦门国贸，再到勤上股份、高新发展，一批上市公司及其旗下子公司接连出手。 这轮出资的金额并不小。 复星医药旗下控股企业拟出资5.88亿元，参与设立一只总规模20亿元的生物医药产业基金；勤上股份旗下全资子公司拟出资2.695亿元，参与一只总认缴规模5.4亿元的产业基金；高新发展则拟出资2.25亿元，参与成都高新区相关基金。 与此同时，通富微电、领益智造、",
+     "source": "虎嗅",
+     "zh": "十几家巨头，抢着掏钱"
+    },
+    {
+     "title": "I Can't Afford to Quit Facebook",
+     "link": "https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/",
+     "pubDate": "Wed, 30 Dec 2026 04:23:57 +0000",
+     "summary": "Article URL: https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/ Comments URL: https://news.ycombinator.com/item?id=51114340 Points: 5 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "我无法承担退出 Facebook 的费用"
+    },
+    {
      "title": "第一批“脆皮捏捏”的受害者已出现",
      "link": "https://www.huxiu.com/article/4918339.html?f=rss",
      "pubDate": "Wed, 30 Dec 2026 12:21:20 +0800",
@@ -1626,44 +1698,36 @@ window.INDUSTRY_DATA = {
      "zh": "第一批“脆皮捏捏”的受害者已出现"
     },
     {
-     "title": "平安夜被“偷家”，5TB下载截图疯传，谷歌到底丢了什么？",
-     "link": "https://www.huxiu.com/article/4918338.html?f=rss",
-     "pubDate": "Wed, 30 Dec 2026 12:20:26 +0800",
-     "summary": "本文来自微信公众号： 华尔街见闻 ，作者：龙玥 平安夜、圣诞节，谷歌被“偷家”了。 12月29日，谷歌发布一篇安全公告，承认两款闭源大模型代码在平安夜和圣诞节两天遭外部复制，母公司Alphabet已向美国证券交易委员会申报重大网络安全事件。公告只用了“代码”一词，没有交代模型权重是否外流。 公告称，攻击者利用涉及员工凭证的漏洞，进入一个独立的云端测试环境，复制了Gemini 4 Hydrogen和Gemini 4 Carbon相关版本的代码。安全团队已阻断访问，正在配合执法部门调查。 按路透社的说法，这是硅谷科技巨头最早公开承认的AI技术失窃案之一。 黑色幽默的地方在于，“闭源模型被盗”，有人",
-     "source": "虎嗅",
-     "zh": "平安夜被“偷家”，5TB下载截图疯传，谷歌到底丢了什么？"
+     "title": "用自研真武 810 练出世界最强音：阿里 Qwen-Audio-4-TTS 模型登顶权威 AI 榜单双第一",
+     "link": "https://www.ithome.com/1/049/656.htm",
+     "pubDate": "Wed, 30 Dec 2026 04:20:19 GMT",
+     "summary": "IT之家 12 月 30 日消息， 阿里巴巴今天（12 月 30 日）发布新一代 Qwen-Audio-4 系列语音模型，涵盖实时交互（Live）、语音合成（TTS）和语音识别（ASR），部分后训练在阿里自研的平头哥真武 AI 芯片上完成。 费用方面，三款模型均已通过千问 AI 平台提供 API 服务，其中 Live 模型每分钟低至 0.18 元。 Qwen-Audio-4-Live 是原生全双工实时语音模型，可以“边听边说、边聊边办”，能根据上下文、语气和停顿，自主判断何时倾听、接话或介入。 在 FDB 全双工评测中，它超越 GPT-Live-1.2 和 SeedDuplex，在六项指标中拿",
+     "source": "IT之家",
+     "zh": "用自研真武 810 练出世界最强音：阿里 Qwen-Audio-4-TTS 模型登顶权威 AI 榜单双第一"
     },
     {
-     "title": "硅谷明星机器人被宝马工厂退货了",
-     "link": "https://www.huxiu.com/article/4918336.html?f=rss",
-     "pubDate": "Wed, 30 Dec 2026 12:16:38 +0800",
-     "summary": "本文来自微信公众号： 量子位ROBO ，作者：关注前沿科技 硅谷具身明星公司Figure的机器人，被宝马退货了。 据博主“@wholemars”最新爆料，宝马已结束与Figure公司的人形机器人试点项目。 据媒体此前报道，Figure的02和03号机器人都在宝马工厂试点工作过。 双方合作是从2025年开始的，经过两代机器人和两类工作验证，现在却结束了。 机器人和车厂结束合作不稀奇，但这可是figure啊，人形机器人领域最受关注的公司之一，也是估值最高的人形机器人公司之一。 大家好奇的是，连Figure这样的明星机器人公司都被退货，进车厂造车到底是机器人公司的一厢情愿，还是车厂真的需要机器人？ ",
-     "source": "虎嗅",
-     "zh": "硅谷明星机器人被宝马工厂退货了"
+     "title": "科乐美确认：有意推出第二波、第三波《寂静岭》系列新作",
+     "link": "https://www.ithome.com/1/049/655.htm",
+     "pubDate": "Wed, 30 Dec 2026 04:20:12 GMT",
+     "summary": "IT之家 12 月 30 日消息，科乐美确认有意推出第二波、第三波《寂静岭》系列新作，延续系列的复兴势头。 在《Fami 通》的年度年终特辑中，《寂静岭》系列制作人冈本基与另外 180 多名日本游戏开发者分享了新年计划。他为 2027 年选定的关键词是“ 下一波，以及再下一波 ”，同时承诺带来更多初代《寂静岭》重制版的消息。 2024 年和 2025 年相继发售的《寂静岭 2》重制版和《寂静岭 f》均大获成功，今年早些时候《寂静岭：小镇陷落》也正式发售。冈本基透露，至此，科乐美在 2022 年公布的《寂静岭》系列游戏已悉数推出。团队希望 乘势推出第二波、第三波作品 ，至于具体有哪些游戏，他没有",
+     "source": "IT之家",
+     "zh": "科乐美确认：有意推出第二波、第三波《寂静岭》系列新作"
     },
     {
-     "title": "脱下袜子闭上眼，轻碰6个脚趾就预测死亡风险？",
-     "link": "https://www.huxiu.com/article/4918335.html?f=rss",
-     "pubDate": "Wed, 30 Dec 2026 12:12:11 +0800",
-     "summary": "本文来自微信公众号： 果壳 ，作者：代天医 如果有人轻轻碰了你的脚，你却没有感觉到，就要小心了。 2026年12月发表在《神经病学》（Neurology）的一项研究提示，脚不敏感的人，未来十几年里的死亡风险明显更高。 想知道自己安不安全？接着往下看研究怎么说、脚与寿命的联系、哪些麻木更危险，文末还有一个不需要任何工具的足部敏感度小测试。 图｜小红书@117832718 神经越“糊”，风险越大 这项研究在2197名老年人中进行，每人接受了三个测试。 除了下图的尼龙丝测触觉，还有脚底振动觉和小腿运动神经信号的检测。这三项测的都是周围经神经的功能。 尼龙丝测试/单丝测试，用于测试皮肤的轻触觉/压觉阈",
-     "source": "虎嗅",
-     "zh": "脱下袜子闭上眼，轻碰6个脚趾就预测死亡风险？"
+     "title": "《明日方舟：终末地》联动水月雨，合作款耳夹式耳机公布",
+     "link": "https://www.ithome.com/1/049/654.htm",
+     "pubDate": "Wed, 30 Dec 2026 04:12:03 GMT",
+     "summary": "IT之家 12 月 30 日消息，《明日方舟：终末地》昨日宣布将与水月雨合作推出联名耳夹式无线耳机产品。 这一耳机 拥有 E.F.F.E.C.T . 终末地边境通讯终端主题设计 ，拥有专属定制开模外仓，采用单向碳纤维球顶发声单元，搭载专属定制语音。 IT之家注意到，《明日方舟：终末地》昨日还宣布了一系列其它联名产品，除各类手办、玩偶、模型外还有金属茶托。",
+     "source": "IT之家",
+     "zh": "《明日方舟：终末地》联动水月雨，合作款耳夹式耳机公布"
     },
     {
-     "title": "大厂看不上的生意，安克如何年卖300亿？",
-     "link": "https://www.huxiu.com/article/4918334.html?f=rss",
-     "pubDate": "Wed, 30 Dec 2026 12:09:29 +0800",
-     "summary": "本文来自微信公众号： 投资人黄海 ，作者：投资人黄海，原文标题：《大厂看不上的生意，安克如何年卖 300亿？》 有一个公司面向全球消费者，一年能做300亿的生意。但这个公司的名字，国内很多朋友都不熟悉。 这个公司叫做安克创新，它有95%的收入来自海外。 当然，哪怕听过它的名字，很多人也会认为这就是一个做充电宝的公司。 实际上，充电宝只占安克创新收入的10%，它有90%的生意和充电宝毫无关系。 安克创新早就是A股上市公司，最近半年还在港股完成了双重上市。在当下的市场环境，市值还有接近100亿美金。 安克在全球主要城市都有门店。例如在东京表参道，安克门店就在最显眼的位置。我每次去日本考察的时候，总",
-     "source": "虎嗅",
-     "zh": "大厂看不上的生意，安克如何年卖300亿？"
-    },
-    {
-     "title": "单手零食，火了",
-     "link": "https://www.huxiu.com/article/4918333.html?f=rss",
-     "pubDate": "Wed, 30 Dec 2026 12:06:51 +0800",
-     "summary": "本文来自微信公众号： 零售圈 ，作者：零售荆言，原文标题：《单手零食，火了！》 单手零食崛起，消费动作正在改造货架。 追短剧的人有个一致的动作。一只手钉在屏幕上等下一集，挪不开。另一只手吃零食，不敢沾油，也不敢分心，撕袋、取食、收袋，全靠单手完成。 零食行业这两年最实在的变化，不在配料和口味，是这只手在改写包装、产品形态和货架上的话语权。 01 先变的是动作，不是口味 手机挤占双手，早已不是新鲜事。 短视频是划一下就走，手指不需要长时间停留在屏幕上。短剧的逻辑完全不同，单集一两分钟，片尾埋好剧情钩子，不需要反复滑动，但看的人手反而被黏在屏幕上，等着触发下一集。从主动划动变成被动等待，表面看操作",
-     "source": "虎嗅",
-     "zh": "单手零食，火了"
+     "title": "iQOO 16R 手机开启预约，预计搭载 6.59 英寸 185Hz 中屏、9100mAh 超大电池",
+     "link": "https://www.ithome.com/1/049/653.htm",
+     "pubDate": "Wed, 30 Dec 2026 04:10:33 GMT",
+     "summary": "IT之家 12 月 30 日消息， iQOO 16 R 手机现已在电商平台开启预约，售价暂未公布。现阶段预约并在发布后购机可获赠价值 299 元的 vivo TWS A5 耳机、价值 159 元 4 年电池宝等。 京东 vivoiQOO 16R 待公布 立即预约 结合IT之家此前援引博主消息 ， 该机预计搭载 6.59 英寸 185Hz 中屏 ，内置 9100mAh 超大电池，同尺寸最大电池； 独家定制天玑 9600M 竞速版 + 独显芯片 Q ，支持上百款 185FPS 游戏；影像有 200Mp 大底主摄 +50Mp 索尼潜望长焦等。 截至目前，iQOO 暂未宣布这款手机的发布时间，我们将持",
+     "source": "IT之家",
+     "zh": "iQOO 16R 手机开启预约，预计搭载 6.59 英寸 185Hz 中屏、9100mAh 超大电池"
     },
     {
      "title": "南非站点入驻被卡在本地税号环节，平台新规后该怎么办？",
@@ -1674,12 +1738,12 @@ window.INDUSTRY_DATA = {
      "zh": "南非站点入驻被卡在本地税号环节，平台新规后该怎么办？"
     },
     {
-     "title": "继 AMD、英伟达后曝英特尔也会频繁写入 SSD：可选遥测软件实测单日可达 11.5GB",
-     "link": "https://www.ithome.com/1/049/646.htm",
-     "pubDate": "Wed, 30 Dec 2026 03:56:44 GMT",
-     "summary": "IT之家 12 月 30 日消息，继 AMD Radeon 驱动、英伟达 GeForce 驱动甚至 NVIDIA App 游戏内覆盖功能接连被曝 SSD 写入量过大后，英特尔也遇到了类似质疑。有用户发现，英特尔供用户自愿参加的计算改进计划（CIP）会在后台 写入数 GB 数据 ，其中大部分写入本可避免。 当地时间 29 日，据外媒 Wccftech 报道，正在开发开源 SSD 写入监测工具 WearWarden 的 Reddit 用户 R8Z3RX，在两套 Windows 11 环境中测试了英特尔遥测软件的运行情况。 其中一台测试设备为 Framework Laptop 13 Pro 笔记本电",
-     "source": "IT之家",
-     "zh": "继 AMD、英伟达后曝英特尔也会频繁写入 SSD：可选遥测软件实测单日可达 11.5GB"
+     "title": "France's National Assembly website defaced",
+     "link": "https://www.assemblee-nationale.fr/",
+     "pubDate": "Wed, 30 Dec 2026 04:01:11 +0000",
+     "summary": "Article URL: https://www.assemblee-nationale.fr/ Comments URL: https://news.ycombinator.com/item?id=51114179 Points: 8 # Comments: 4",
+     "source": "Hacker News",
+     "zh": "法国国民议会网站遭污损"
     },
     {
      "title": "原力灵机临界点签约共研，回应大模型冲击",
@@ -1690,52 +1754,12 @@ window.INDUSTRY_DATA = {
      "zh": "原力灵机临界点签约共研，回应大模型冲击"
     },
     {
-     "title": "卡普空耗时一年半，为 RE 引擎集成实时路径追踪",
-     "link": "https://www.ithome.com/1/049/637.htm",
-     "pubDate": "Wed, 30 Dec 2026 03:54:53 GMT",
-     "summary": "IT之家 12 月 30 日消息，日媒 4Gamer 今日发文，解析卡普空旗下游戏《生化危机 9：安魂曲》《识质存在》使用的 RE 引擎如何实现实时路径追踪。 据卡普空首席渲染工程师三嶋仁介绍，RE 引擎团队仅用两名专职工程师从零开发路径追踪系统，整个开发过程耗时约一年半，其中大部分时间都花在了功能验证和完善上。 IT之家从原报道获悉，卡普空最初基于微软 DirectX 光线追踪（DXR）1.1 开发路径追踪，采用内联光线追踪技术，底层方案兼容支持该标准的 AMD、英特尔、英伟达 GPU。随后在英伟达工程师的协助下，卡普空将路径追踪技术升级至 DXR 1.2，并引入着色器执行重排序（SER）技",
-     "source": "IT之家",
-     "zh": "卡普空耗时一年半，为 RE 引擎集成实时路径追踪"
-    },
-    {
-     "title": "Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台",
-     "link": "https://www.ithome.com/1/049/598.htm",
-     "pubDate": "Wed, 30 Dec 2026 03:42:49 GMT",
-     "summary": "IT之家 12 月 30 日消息，CES 2027 即将开幕，物理 AI 预计将成为本届展会的核心焦点。随着人形机器人与自动驾驶技术逐步从概念演示走向商业落地，相关产业链也在持续扩张。 据 Counterpoint Research 物理 AI 研究数据，全球物理 AI 设备出货量预计将从 2025 年的 280 万台 增长至 2035 年的 3500 万台以上 ，年复合增长率达 29% 。当前，无人机、工业机器人与服务机器人占据市场出货量的主要份额；未来， 人形机器人与自动驾驶汽车 将在出货量与市场价值两个维度成为关键增长驱动力。 全球物理 AI 设备出货量及增长预测（2025—2035） ",
-     "source": "IT之家",
-     "zh": "Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台"
-    },
-    {
-     "title": "deepin 27 正式版发布：时尚任务栏回归，小 U 同学升级桌面级 AI 能力",
-     "link": "https://www.ithome.com/1/049/594.htm",
-     "pubDate": "Wed, 30 Dec 2026 03:40:44 GMT",
-     "summary": "IT之家 12 月 30 日消息，deepin 27 正式版今日发布，该版本回归三段式悬浮“时尚模式”任务栏、将内置 AI 助手“小 U 同学”升级为桌面级 Agent 形态，同时带来离线语音输入、截图表格识别等能力，系统底层覆盖 X86_64、ARM64、Loong64、RISC-V 64 四大架构。 IT之家附官方发布说明链接（ https://www.deepin.org.cn/2026/12/30/deepin-27.0.0-release-notes/ ）。 本版本核心亮点集中在任务栏、AI 助手、Treeland 桌面、语音输入与截图录屏五大方向： 任务栏“时尚模式”回归，采用三段",
-     "source": "IT之家",
-     "zh": "deepin 27 正式版发布：时尚任务栏回归，小 U 同学升级桌面级 AI 能力"
-    },
-    {
      "title": "墨西哥独立站本地支付方式，哪种最适合高退货品类？",
      "link": "https://www.baijing.cn/question/639764",
      "pubDate": "Wed, 30 Dec 2026 03:39:26 +0000",
      "summary": "我们在墨西哥做独立站，主推小家电类目，团队12人，月广告预算约8万美金，用Mercado Pago和OXXO收单。上线三个月发现拒付率偏高，COD订单退货率接近28%，备货压在墨西哥城仓，滞销和逆向物流成本吃掉近一半毛利。试过在结账页加本地分期和电子钱包提示，转化率涨了约6%，但退款流程仍要人工核对，平均处理周期5天。现在卡在选支付方式时，是优先降拒付还是优先控退货？本地分期、便利店现金、电子钱包这几种组合，哪种更适合高客单、高退货的家电品类？",
      "source": "白鲸出海",
      "zh": "墨西哥独立站本地支付方式，哪种最适合高退货品类？"
-    },
-    {
-     "title": "甲骨文拟向博通借款 157 亿美元，采购 OpenAI 定制芯片 Jalapeño",
-     "link": "https://www.ithome.com/1/049/591.htm",
-     "pubDate": "Wed, 30 Dec 2026 03:37:55 GMT",
-     "summary": "IT之家 12 月 30 日消息，据 The Information 今日报道，知情人士透露，甲骨文已安排向博通借款至多 157 亿美元 （IT之家注：现汇率约合 1,049.11 亿元人民币） ，用于采购 OpenAI 定制数据中心芯片 Jalapeño。 据报道，甲骨文或将直接拥有该批芯片并出租给 OpenAI，总采购金额可能超过上述贷款规模。 此外，甲骨文与英伟达曾就为 OpenAI 融资采购额外芯片进行单独磋商，但双方在融资结构上存在分歧，目前谈判进展尚不明确。 IT之家此前报道 ，Jalapeño 是 OpenAI 与博通联合设计的定制 AI 芯片，该产品主要用于 AI 推理，专门针",
-     "source": "IT之家",
-     "zh": "甲骨文拟向博通借款 157 亿美元，采购 OpenAI 定制芯片 Jalapeño"
-    },
-    {
-     "title": "Wooting 公布全配列磁轴键盘 100HE，预计 2027 年第 3 季度推出",
-     "link": "https://www.ithome.com/1/049/588.htm",
-     "pubDate": "Wed, 30 Dec 2026 03:37:12 GMT",
-     "summary": "IT之家 12 月 30 日消息，磁轴键盘品牌 Wooting（无停）昨日宣布 ，计划在 2027 年第 3 季度推出新一代全配列产品 100HE 。 IT之家注意到，由于触发原理上的天生电竞属性， 磁轴键盘通常采用更紧凑的小配列设计 ，采用全配列的磁轴产品相对少见。但如果一款磁轴键盘具备编辑键和数字键，那就能兼顾游戏与工作负载，实现一把键盘通用，无需双键盘切换。 Wooting 此前就推出过全配列的 Two HE，新产品有望在诸多方面进行改进。这一项目 当前处于设计验证测试 (DVT) 节点 ，预计 2027Q2 进入生产验证测试 (PVT) 阶段，2027Q3 实现量产、预购、发货。 相关",
-     "source": "IT之家",
-     "zh": "Wooting 公布全配列磁轴键盘 100HE，预计 2027 年第 3 季度推出"
     },
     {
      "title": "爱美客3.3亿赎回童颜针，但医美行业的牌照红利到期了",
@@ -1789,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
      "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
      "pubDate": "Wed, 30 Dec 2026 02:47:06 +0000",
-     "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 41 # Comments: 40",
+     "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 47 # Comments: 47",
      "source": "Hacker News",
      "zh": "AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众"
     },
@@ -1818,22 +1842,6 @@ window.INDUSTRY_DATA = {
      "zh": "Shopee菲律宾COD拒收率飙到18%，投放CPA怎么压下来？"
     },
     {
-     "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
-     "link": "https://github.com/Kaiyao-Ge/vg-api",
-     "pubDate": "Wed, 30 Dec 2026 02:00:08 +0000",
-     "summary": "Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes. At very begining I was just tormented by CG homework, because I really don't like the way GL pass data between CPU and GPU. I want a language which can pass data by ",
-     "source": "Hacker News",
-     "zh": "Show HN：VG – 用于 CPU 和 GPU 的异构并行语言"
-    },
-    {
-     "title": "同样的广告素材，为什么美国站点击率比加拿大站低一半？",
-     "link": "https://www.baijing.cn/question/639760",
-     "pubDate": "Wed, 30 Dec 2026 01:50:45 +0000",
-     "summary": "我们做宠物智能饮水机，北美站起量阶段，团队6人，亚马逊美国站和加拿大站共用一套素材和竞价策略。美国站素材点击率0.32%，加拿大站0.68%，但加拿大站转化率反而低，ACOS从22%涨到31%。试过把美国站素材换成加拿大站版本投美国，点击率只回升到0.41%，说明不是纯素材问题。现在卡在不知道该按市场拆素材还是拆竞价，大家判断素材本地化差异时，更看点击率还是看转化率？",
-     "source": "白鲸出海",
-     "zh": "同样的广告素材，为什么美国站点击率比加拿大站低一半？"
-    },
-    {
      "title": "How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography&apos;s credibility as a 200-year-old institution (Jason Farago/New York Times)",
      "link": "https://www.techmeme.com/261229/p26#a261229p26",
      "pubDate": "Tue, 29 Dec 2026 20:10:01 -0500",
@@ -1845,17 +1853,9 @@ window.INDUSTRY_DATA = {
      "title": "ChatGPT is not your friend",
      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
      "pubDate": "Wed, 30 Dec 2026 01:09:28 +0000",
-     "summary": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112813 Points: 128 # Comments: 138",
+     "summary": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112813 Points: 131 # Comments: 141",
      "source": "Hacker News",
      "zh": "ChatGPT 不是你的朋友"
-    },
-    {
-     "title": "Smugglers detail schemes to get Nvidia chips into China, including a seller&apos;s pitch to set fire to a South Korean data center and report the chips destroyed (The Information)",
-     "link": "https://www.techmeme.com/261229/p25#a261229p25",
-     "pubDate": "Tue, 29 Dec 2026 19:20:00 -0500",
-     "summary": "The Information : Smugglers detail schemes to get Nvidia chips into China, including a seller's pitch to set fire to a South Korean data center and report the chips destroyed &nbsp; &mdash;&nbsp; Last year, two chip smugglers in China got an unusual pitch from an overseas seller.&nbsp; The seller cl",
-     "source": "Techmeme",
-     "zh": "走私者详细介绍了将 Nvidia 芯片带入中国的计划，其中包括一名卖家声称纵火焚烧韩国数据中心并报告芯片已被销毁（The Information）"
     }
    ]
   },
@@ -2114,6 +2114,94 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "深圳中信城开信悦湾三开三捷 一年销售额超200亿元",
+     "link": "https://finance.eastmoney.com/news/11261,202612303967834355.html",
+     "pubDate": "Wed, 30 Dec 2026 12:41:34 +0800",
+     "summary": "中信城开信悦湾12月29日加推第三批住宅产品，推出建面约211—218平方米户型。这是项目一年内第三次开盘，三批房源累计销售额超200亿元。其中，首批开盘两小时成交额破百亿元，5月加推房源半小时售罄。 据统计，2026年信悦湾单套总价亿元以上房源成交套数居深圳首位，随着三批房源持续去化，项目已形成以亿元级置业客群为主体的买方结构。产品端，中信城开以“好房子”建设为导向，将品质要求贯穿建筑规划、户型设计、社区配套及交付服务全流程。 在 房地产 市场向高质量发展转型的背景下，项目持续热销也反映出核心城市高品质改善型住房需求的释放。业内认为，优质住宅供给的稳定入市与去化，有助于稳定市场预期、提振楼市",
+     "source": "东方财富股票",
+     "zh": "深圳中信城开信悦湾三开三捷 一年销售额超200亿元"
+    },
+    {
+     "title": "日本物价上涨 抓娃娃机变身“抓食材机”",
+     "link": "https://finance.eastmoney.com/news/1351,202612303967834148.html",
+     "pubDate": "Wed, 30 Dec 2026 12:39:31 +0800",
+     "summary": "随着日本食品价格不断攀升，一些民众开始到一个意想不到的地方采购食材——游戏厅。 据日本共同社29日报道，埼玉县桶川市一家名为“每日抓抓屋”的抓娃娃机店从11月起特别开辟“ 超市 ”区域，将大约300台机器中的三分之一改装成 抓食材机 ，让消费者有机会赢得从新鲜蔬菜到主食、调料甚至火锅食材套装等超过200种食品和日用品。 有些抓食材机内置冷冻柜，里面存放着牛肉、烤鳗鱼、提拉米苏等各种冷冻食品。玩家赢得游戏后，柜门会自动打开并放出奖品。有的机器主打烘焙，玩家有可能投币一次就赢得四种面包。 这些新鲜 农产品 直接采购自农业合作社和产区。该公司还利用 人工智能 ，根据天气、日期等因素预测客流量，从而帮",
+     "source": "东方财富股票",
+     "zh": "日本物价上涨 抓娃娃机变身“抓食材机”"
+    },
+    {
+     "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+     "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+     "pubDate": "Wed, 30 Dec 2026 04:38:07 GMT",
+     "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+     "source": "CNBC",
+     "zh": "亚洲银行网络攻击导致 2000 万美元未经授权的转账。 2027 年可能会发生什么变化"
+    },
+    {
+     "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+     "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+     "pubDate": "Wed, 30 Dec 2026 04:37:33 GMT",
+     "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+     "source": "CNBC",
+     "zh": "Claude Desktop 隐私强烈反对考验 Anthropic 的安全宣传"
+    },
+    {
+     "title": "永信至诚实控人蔡晶晶被留置 曾因围标串标被罚 公司回应：不清楚是否有关",
+     "link": "https://stock.eastmoney.com/news/11134,202612303967833293.html",
+     "pubDate": "Wed, 30 Dec 2026 12:36:54 +0800",
+     "summary": "12月29日晚间， 网络安全 行业上市公司 永信至诚 （688244.SH）公告称，公司近日收到相关监察机关通知，公司 实际控制人、董事长蔡晶晶被有关监察机关留置 。 公告称，目前控制权未发生变化，其他董事及高级管理人员正常履职，生产经营管理情况正常，相关事项不会对公司生产经营管理产生重大影响。 12月30日，对于董事长被留置一事， 永信至诚 回应蓝鲸新闻记者称，“在蔡晶晶被留置期间，副董事长、总经理陈俊会依法代为履行相关职责。” 值得注意的是，今年9月1日， 因围标串标，军队采购网发布关于对 永信至诚 、蔡晶晶的采购活动资格暂停处理公告 。 根据军采网公告信息，自公告发布之日起，暂停该公司参",
+     "source": "东方财富股票",
+     "zh": "永信至诚实控人蔡晶晶被留置 曾因围标串标被罚 公司回应：不清楚是否有关"
+    },
+    {
+     "title": "超强厄尔尼诺峰值持续至2027年1月 2月起逐步衰减",
+     "link": "https://finance.eastmoney.com/news/1352,202612303967833148.html",
+     "pubDate": "Wed, 30 Dec 2026 12:36:45 +0800",
+     "summary": "国家气候中心最新监测显示，赤道中东 太平洋 2026年5月进入厄尔尼诺状态，9月形成超强厄尔尼诺事件；12月前5候赤道中东 太平洋 的关键监测区域平均海表温度比常年同期偏高3.6℃，预计峰值状态将持续至2027年1月，峰值强度在3.5℃左右，2月起逐步衰减。（央视新闻） （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "超强厄尔尼诺峰值持续至2027年1月 2月起逐步衰减"
+    },
+    {
+     "title": "燃油车退出、皮卡加入，2027年汽车“两新”补贴政策影响几何",
+     "link": "http://www.eeo.com.cn/2026/1230/1145637.shtml",
+     "pubDate": "Wed, 30 Dec 2026 12:31:47 +0800",
+     "summary": "对比前两年的“两新”政策，本次政策受到广泛关注的一点在于，消费品以旧换新板块不再设置燃油乘用车置换、报废更新补贴。",
+     "source": "经济观察网",
+     "zh": "燃油车退出、皮卡加入，2027年汽车“两新”补贴政策影响几何"
+    },
+    {
+     "title": "莫刻机器人获数亿元天使+轮融资 引入多家国资平台与产业资本",
+     "link": "http://www.eeo.com.cn/2026/1230/1145634.shtml",
+     "pubDate": "Wed, 30 Dec 2026 12:31:20 +0800",
+     "summary": "八个月三轮融资，只能证明资本现阶段看好莫刻机器人。从商业化的角度来看，莫刻机器人还有很长的路要走。",
+     "source": "经济观察网",
+     "zh": "莫刻机器人获数亿元天使+轮融资 引入多家国资平台与产业资本"
+    },
+    {
+     "title": "2026上海土拍风云：全年卖地1400亿，保利登顶、金茂掉队，民企重返牌桌",
+     "link": "https://finance.eastmoney.com/news/11219,202612303967832263.html",
+     "pubDate": "Wed, 30 Dec 2026 12:27:22 +0800",
+     "summary": "12月29日，上海迎来年内最后一场住宅用地土拍。此次出让的是浦东新区北蔡楔形绿地C08-06地块和闵行区MHP0-1301单元01C-01地块，两宗纯宅地的规划总建筑面积为12.02万平方米，起始总价合计43.95亿元。 最终，浦东新区北蔡楔形绿地C08-06地块，经过78轮竞价，由 绿城中国 、山西星河、浙江交控组成的联合体竞得，成交总价21.74亿元，溢价率17.89%；闵行区浦锦MHP0-1301单元01C-01地块，则历经146轮竞价，被大华集团以33.86亿元拿下，溢价率32.74%。 对此，上海中原地产资深分析师卢文曦对时代周报表示，临近年末，上海土拍走出翘尾行情，本轮土拍两宗地块",
+     "source": "东方财富股票",
+     "zh": "2026上海土拍风云：全年卖地1400亿，保利登顶、金茂掉队，民企重返牌桌"
+    },
+    {
+     "title": "中国飞鹤总裁蔡方良因身体原因辞任，去年薪酬总额1526万元",
+     "link": "https://finance.eastmoney.com/news/11223,202612303967830622.html",
+     "pubDate": "Wed, 30 Dec 2026 12:27:04 +0800",
+     "summary": "红星资本局12月30日消息，今日， 中国飞鹤 （06186.HK）发布总裁辞任公告， 蔡方良因个人身体原因，已自12月29日起辞任公司总裁 。辞任后，蔡方良将继续担任公司执行董事，并出任 中国飞鹤 集团战略顾问。 中国飞鹤 2025年年报显示，蔡方良1969年出生，2010年11月加入黑龙江飞鹤 乳业 有限公司担任总裁，2013年6月任中国飞鹤董事兼总裁，2017年4月调任为中国飞鹤执行董事，期间专注于中国飞鹤的营销管理事宜以及整体管理及业务发展。在加入中国飞鹤之前，蔡方良任职于江西美庐 乳业 有限公司、广东雅士利集团有限公司。 2025年蔡方良全年薪酬总额为 1526.4万元 ，较2024年",
+     "source": "东方财富股票",
+     "zh": "中国飞鹤总裁蔡方良因身体原因辞任，去年薪酬总额1526万元"
+    },
+    {
+     "title": "华为2026年销售收入预计超万亿元，徐直军定调2027年七项重点工作",
+     "link": "http://www.eeo.com.cn/2026/1230/1145613.shtml",
+     "pubDate": "Wed, 30 Dec 2026 12:26:17 +0800",
+     "summary": "本文来源：时代财经 12月30日，华为轮值董事长徐直军发表2027年新年致辞《战略聚焦，激发活力，全力以赴抓住时代机遇》。徐直军透露，2026年华为销售收入预计超过1万亿元人民币，创历史新高。过去一年，华为助力运营商建成60万个5G-A站点，昇腾950系列产品开始规模服务互联网企业和模型公司，鸿蒙手机及平板/PC设备数超过1亿台。 徐直军表示，算力基础设施是确定性的大机会，2027年是迈向发展的关键一年。围绕2027...",
+     "source": "经济观察网",
+     "zh": "华为2026年销售收入预计超万亿元，徐直军定调2027年七项重点工作"
+    },
+    {
      "title": "Trump says patience with &apos;Cuban dictatorship is not unlimited&apos; as UN chief condemns American strikes",
      "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
      "pubDate": "Wed, 30 Dec 2026 04:09:25 GMT",
@@ -2138,44 +2226,12 @@ window.INDUSTRY_DATA = {
      "zh": "A股三大股指早盘齐跌，创业板跌1%，中字头个股逆势走强，AI硬件再度下跌，恒指涨1%，半导体股调整"
     },
     {
-     "title": "网安支出已成刚性投资？高盛研判：AI相关安全支出年增速或达50%",
-     "link": "https://finance.eastmoney.com/news/1344,202612303967824894.html",
-     "pubDate": "Wed, 30 Dec 2026 11:59:03 +0800",
-     "summary": "随着AI被越来越多地用于挖掘漏洞并实施网络攻击，全球 网络安全 防护需求持续升温，企业也不断加码安全防护投入， 网络安全 正成为最受投资者关注的赛道之一。 高盛 销售与交易部门评估认为， 全球 网络安全 支出正从可推迟的IT升级，转变为难以延期的刚性投资 。 该行近日预计， 全球网络安全市场规模将从2026年的3080亿美元增长至2029年的4300亿美元以上，年均增速约为12%，其中与AI相关的安全支出年增速或达45%至50% 。 支撑这一判断的核心事实是，企业云架构中的非人类身份数量已激增至人类员工数量的50倍以上。自主 AI智能体 、API密钥和OAuth令牌大量涌现，这类机器身份通常拥",
-     "source": "东方财富资讯",
-     "zh": "网安支出已成刚性投资？高盛研判：AI相关安全支出年增速或达50%"
-    },
-    {
-     "title": "政策延长优化 六大行明确个人消费贷财政贴息细则",
-     "link": "https://finance.eastmoney.com/news/1345,202612303967823843.html",
-     "pubDate": "Wed, 30 Dec 2026 11:42:01 +0800",
-     "summary": "工商银行 、 农业银行 、 中国银行 、 建设银行 、 交通银行 、 邮储银行 表示，积极落实有关要求，个人消费贷款（含信用卡分期）财政贴息政策延续实施至2027年12月31日，居民在政策实施期内发生的符合贴息条件的消费可按规定享受最长1年的贴息。 财政部、国家发展改革委等六部门12月29日对外发布通知，明确自2027年1月1日起，延续并优化实施财政金融协同促内需政策。 六大行表示，为最大程度便利客户，此前已签署过相关贴息服务协议的客户，适用最新贴息政策，无需重新签订协议。同时，办理个人消费贷款和信用卡分期贴息不额外收取服务费用。 建设银行 介绍，贴息比例为年化1个百分点，且最高不超过贷款合同",
-     "source": "东方财富资讯",
-     "zh": "政策延长优化 六大行明确个人消费贷财政贴息细则"
-    },
-    {
      "title": "平安夜被偷家，5TB截图疯传，谷歌到底丢了什么？最值钱的模型权重丢没丢？",
      "link": "https://wallstreetcn.com/articles/3789192",
      "pubDate": "Wed, 30 Dec 2026 11:30:57 +0800",
      "summary": "平安夜、圣诞节，谷歌被“偷家”了。 12月29日，谷歌发布一篇安全公告，承认两款闭源大模型代码在平安夜和圣诞节两天遭外部复制，母公司Alphabet已向美国证券交易委员会申报重大网络安全事件。公告只用了“代码”一词，没有交代模型权重是否外流。 公告称，攻击者利用涉及员工凭证的漏洞，进入一个独立的云端测试环境， 复制了Gemini 4 Hydrogen和Gemini 4 Carbon相关版本的代码 。安全团队已阻断访问，正在配合执法部门调查。 按路透社的说法， 这是硅谷科技巨头最早公开承认的AI技术失窃案之一。 黑色幽默的地方在于，“闭源模型被盗”，有人调侃谷歌终于开始“引领开源”。更有节目效果",
      "source": "华尔街见闻",
      "zh": "平安夜被偷家，5TB截图疯传，谷歌到底丢了什么？最值钱的模型权重丢没丢？"
-    },
-    {
-     "title": "创业板指下跌1.01% 中字头概念走强 机器人板块跌幅居前",
-     "link": "https://finance.eastmoney.com/news/1345,202612303967822998.html",
-     "pubDate": "Wed, 30 Dec 2026 11:30:26 +0800",
-     "summary": "A股三大指数集体下跌，创业板指跌1%。盘面上， 中字头 、保险、 电池 、 白酒 板块走强， 3D玻璃 、电机、 渔业 、照明设备、 机器人 执行器、 空间计算 、 工业母机 、 光通信模块 表现不佳，领跌市场。 截至午间收盘，沪指下跌0.13%，报3557.79点；深成指下跌0.83%，报10232.34点；创业板指下跌1.01%，报2177.28点；科创50指数下跌0.86%，报1206.12点；北证50指数下跌1.61%，报757.68点。全市场上涨个股有803家，下跌个股有4678家，32只股涨停。两市半日合计成交7655亿。 今日要闻 多方合力稳市！国资委部署央企稳市 部分上市国企已",
-     "source": "东方财富资讯",
-     "zh": "创业板指下跌1.01% 中字头概念走强 机器人板块跌幅居前"
-    },
-    {
-     "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-     "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-     "pubDate": "Wed, 30 Dec 2026 03:26:36 GMT",
-     "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
-     "source": "CNBC",
-     "zh": "Claude Desktop 隐私强烈反对考验 Anthropic 的安全宣传"
     },
     {
      "title": "2022年7月以来首次！人民币中间价升破6.70，明年升值势头能否延续？",
@@ -2186,36 +2242,12 @@ window.INDUSTRY_DATA = {
      "zh": "2022年7月以来首次！人民币中间价升破6.70，明年升值势头能否延续？"
     },
     {
-     "title": "贴息政策延续！银行板块指数盘中创历史新高 14只银行股年内涨幅已超20%(名单)",
-     "link": "https://finance.eastmoney.com/news/11822,202612303967813019.html",
-     "pubDate": "Wed, 30 Dec 2026 11:12:39 +0800",
-     "summary": "12月30日， 银行 板块指数 创 历史新高 ，多只 银行 股同步刷新年内新高。 四项贷款贴息政策延续至2027年底， 14只 银行 股年内涨幅已超20% 。 贷款贴息新政：延长期限、扩大机构、拓展范围 12月29日，财政部、国家发展改革委等六部门联合发布《关于延续并优化实施财政金融协同促内需政策有关工作的通知》，明确中小微企业、设备更新、服务业经营主体、个人消费四项贷款贴息政策统一 延续实施至2027年12月31日 ，到期后可视情研究延长。 通知同时扩大经办机构范围，开展相关信贷业务的银行均可按规定办理中小微企业、服务业经营主体贷款贴息业务，银行、消费金融公司、 汽车 金融公司均可办理个人消",
-     "source": "东方财富资讯",
-     "zh": "贴息政策延续！银行板块指数盘中创历史新高 14只银行股年内涨幅已超20%(名单)"
-    },
-    {
      "title": "2027年1月1日起实施！组合驾驶辅助系统首项强制性国家标准将实施",
      "link": "http://www.eeo.com.cn/2026/1230/1145368.shtml",
      "pubDate": "Wed, 30 Dec 2026 11:11:59 +0800",
      "summary": "2027年1月1日起，《智能网联汽车 组合驾驶辅助系统安全要求》强制性国家标准将实施。",
      "source": "经济观察网",
      "zh": "2027年1月1日起实施！组合驾驶辅助系统首项强制性国家标准将实施"
-    },
-    {
-     "title": "公募问策2027：科技之外，谁将接棒？",
-     "link": "http://www.eeo.com.cn/2026/1230/1145381.shtml",
-     "pubDate": "Wed, 30 Dec 2026 11:06:00 +0800",
-     "summary": "经历了下半年的市场调整，多家公募机构对2027年权益市场的投资机会持相对积极的态度。不过，对于推动下一轮行情的力量究竟来自哪里，基金经理们给出了不同的答案。",
-     "source": "经济观察网",
-     "zh": "公募问策2027：科技之外，谁将接棒？"
-    },
-    {
-     "title": "多国呼吁民众备好现金？华尔街力荐八大“网络瘫痪投资组合”！",
-     "link": "https://stock.eastmoney.com/news/11215,202612303967803546.html",
-     "pubDate": "Wed, 30 Dec 2026 10:57:21 +0800",
-     "summary": "随着 人工智能 驱动下的 网络安全 风险持续攀升，一场前所未有的“物理回归”正在全球范围内上演—— 多国政府罕见呼吁民众储备实物现金与应急物资 。而最新迹象显示，嗅觉敏锐的华尔街也开始将目光从高高在上的 网络安全 概念股，转向那些主营现金处理、纸笔文具和实体零售的“传统线下”防御型标的。 在过去几周里，全球多国已罕见地将数字系统瘫痪纳入民事应急范畴，直接提醒民众未雨绸缪。 本月中旬以来，新西兰、加拿大及英国官方与政界人士先后发出预警，建议家庭储备小面额实物现金、纸质重要单据及数日生活物资，以防 电子 支付、ATM机及网银系统在突发故障中陷入停摆。 与此同时， 美国金融 与地方政务系统的防御警报",
-     "source": "东方财富资讯",
-     "zh": "多国呼吁民众备好现金？华尔街力荐八大“网络瘫痪投资组合”！"
     },
     {
      "title": "OpenAI销售人员秋季称，一半潜在客户只考虑Anthropic的模型",
@@ -2234,44 +2266,12 @@ window.INDUSTRY_DATA = {
      "zh": "下一阶段财税改革方向：资本所得或成增收重点，房产税短期难落地"
     },
     {
-     "title": "文化和旅游部元旦、春节假期出游提示",
-     "link": "http://www.eeo.com.cn/2026/1230/1145346.shtml",
-     "pubDate": "Wed, 30 Dec 2026 10:56:52 +0800",
-     "summary": "2027年元旦、春节假期即将来临，文化和旅游部发布元旦、春节假期出游提示。",
-     "source": "经济观察网",
-     "zh": "文化和旅游部元旦、春节假期出游提示"
-    },
-    {
-     "title": "贵州茅台涨超1%创26个月新高 下半年累计上涨超33%",
-     "link": "https://stock.eastmoney.com/news/11215,202612303967807055.html",
-     "pubDate": "Wed, 30 Dec 2026 10:50:30 +0800",
-     "summary": "“股王” 贵州茅台 日内涨超1%，股价创2024年10月以来新高，下半年累计涨幅超33%，现总市值超1.94万亿元。 延伸阅读 主动ETF最新持仓：贵州茅台稳居首位，银行股获大幅增持 12月30日，共18只主动ETF披露申购赎回清单（PCF）。根据上述ETF申赎清单整理，12月29日，主动ETF十大重仓股较上期未变；持仓变动个股中，366只获增持、11只新进、466只遭减持。 主动ETF十大重仓股名单较上期未变，无个股进出，也无位次互换。 持股市值前三位是 贵州茅台 、 美的集团 、 招商银行 ，市值分别为4.37亿元、3.49亿元、2.79亿元。 药明康德 、 长江电力 、 宁德时代 、 中",
-     "source": "东方财富资讯",
-     "zh": "贵州茅台涨超1%创26个月新高 下半年累计上涨超33%"
-    },
-    {
-     "title": "“十五五”时期我国妇幼健康将推动中西医协同发展",
-     "link": "http://www.eeo.com.cn/2026/1230/1145308.shtml",
-     "pubDate": "Wed, 30 Dec 2026 10:37:28 +0800",
-     "summary": "国家卫生健康委和国家中医药局今天联合印发了《关于推进“十五五”时期妇幼健康中西医协同发展的通知》，对“十五五”时期妇幼健康中西医协同发展作出部署，包括总体要求、工作措施和组织实施三部分。",
-     "source": "经济观察网",
-     "zh": "“十五五”时期我国妇幼健康将推动中西医协同发展"
-    },
-    {
      "title": "Trump says US in ‘extremely good talks’ with Cuba",
      "link": "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1",
      "pubDate": "Wed, 30 Dec 2026 02:07:42 GMT",
      "summary": "President gathers Latin American allies in a show of defiance against global criticism of air strikes",
      "source": "Financial Times",
      "zh": "特朗普称美国与古巴的谈判“非常顺利”"
-    },
-    {
-     "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-     "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-     "pubDate": "Wed, 30 Dec 2026 01:46:12 GMT",
-     "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-     "source": "CNBC",
-     "zh": "亚洲银行网络攻击导致 2000 万美元未经授权的转账。 2027 年可能会发生什么变化"
     },
     {
      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",

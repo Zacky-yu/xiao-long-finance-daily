@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/30 08:48:27",
+ "generated_at": "2026/12/30 08:49:56",
  "recent_days": 7,
  "industries": [
   {
@@ -367,7 +367,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 09:08:51 GMT",
      "summary": "Zhang Jianzhong, founder, chairman and CEO of Chinese GPU maker Moore Threads, said at the MUSA Developer Conference in Beijing on December 29, 2026, that the ratio of US-China AI computing power is about 7:1 and that chips are needed to close the gap. He also expects models to need more than 5 tril",
      "source": "DIGITIMES",
-     "zh": "Moore Threads 估计中美人工智能计算差距为 7 倍，推出新 GPU"
+     "zh": "Moore Threads 预计中美人工智能计算差距为 7 倍，并推出新 GPU"
     },
     {
      "title": "AI Demand Pushes Lead Times for Motion Control Components to 12 Months",
@@ -535,7 +535,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 20:10:31 +0000",
      "summary": "Manufacturers assessing automation investments for 2027 face a choice between emerging technologies such as humanoid robots and more established systems that can increase factory capacity and workforce productivity immediately. For businesses facing limited access to skilled labor and increasing pre",
      "source": "Robotics & Automation",
-     "zh": "采访：工厂自动化在 2027 年将带来最强劲的回报"
+     "zh": "专访：工厂自动化在 2027 年将带来最强劲的回报"
     },
     {
      "title": "FF EAI Robotics begins pilot production at California factory",
@@ -1071,7 +1071,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 09:30:00 +0000",
      "summary": "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why.",
      "source": "STAT News",
-     "zh": "STAT+：随着健康人工智能在 2026 年爆发，研究人员如何用证据来应对这一时刻"
+     "zh": "STAT+：随着健康人工智能在 2026 年爆发，研究人员如何用证据迎接这一时刻"
     },
     {
      "title": "3 questions about drug and addiction policy to watch",
@@ -1375,7 +1375,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
      "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "美国宇航局在文件中概述了月球基地到火星的计划；确定月球探索的技术差距"
+     "zh": "美国宇航局在文件中概述了从月球基地到火星的计划；确定月球探索的技术差距"
     },
     {
      "title": "Top 5 of 2026: National Security",
@@ -1391,7 +1391,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
      "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "人类现在拥有了第一个完全可回收的火箭"
+     "zh": "人类现在拥有第一枚完全可回收火箭"
     },
     {
      "title": "2026 Wrapped: Funding Boom",
@@ -1487,7 +1487,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 09:43:10 -0500",
      "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
      "source": "BleepingComputer",
-     "zh": "不到 10% 的用户使用隐藏的克劳德代码数据收集器"
+     "zh": "不到 10% 的用户使用隐藏的 Claude Code 数据收集器"
     },
     {
      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
@@ -1626,6 +1626,22 @@ window.INDUSTRY_DATA = {
      "zh": "“我们被漫威抛弃了？”"
     },
     {
+     "title": "20 → 24 核：英特尔酷睿 Ultra 7 4850K 处理器性能较前代暴涨 32%",
+     "link": "https://www.ithome.com/1/049/459.htm",
+     "pubDate": "Wed, 30 Dec 2026 00:37:42 GMT",
+     "summary": "IT之家 12 月 30 日消息，科技媒体 Wccftech 昨日（12 月 29 日）发布博文，报道称 英特尔酷睿 Ultra 7 4850K 处理器现身 GeekBench 跑分库 后，近期再次现身 BAPCo CrossMark 2 测试数据库，再度曝光性能成绩。 BAPCo 页面确认，该芯片拥有 24 个核心，由 8 个性能核心、12 个高效核心和 4 个低功耗高效核心组成。测试平台搭配 GeForce RTX 5060 Ti 显卡、32GB 内存和 Windows 11 系统。IT之家附上相关截图如下： 成绩方面，酷睿 Ultra 7 4850K 的生产力得分为 2234 分，创造力",
+     "source": "IT之家",
+     "zh": "20 → 24 核：英特尔酷睿 Ultra 7 4850K 处理器性能较前代暴涨 32%"
+    },
+    {
+     "title": "提前备货叠加需求疲软，华硕、宏碁、微星三大 PC 厂商库存合计同比激增 140%",
+     "link": "https://www.ithome.com/1/049/458.htm",
+     "pubDate": "Wed, 30 Dec 2026 00:30:07 GMT",
+     "summary": "IT之家 12 月 30 日消息，综合多家台媒报道，中国台湾地区的多家 PC 厂商面临严峻库存压力，原因是提前采购零部件、终端市场需求疲软相互叠加。 据科技新报报道，为应对内存等零部件进一步涨价，PC 厂商们一直在囤积零部件。华硕、宏碁及微星的财报显示，截至 2026 年第三季度末，三家厂商的库存总额同比激增近 140%，达到 6,454 亿新台币 （IT之家注：现汇率约合 1,303.06 亿元人民币） 。 这三家厂商的库存周转天数均有所增加，部分厂商还面临存货跌价损失、经营活动现金流出持续增加等问题，但这几家厂商的三季度盈利仍保持增长。 三家厂商中，华硕的库存金额占近四分之三。截至 202",
+     "source": "IT之家",
+     "zh": "提前备货叠加需求疲软，华硕、宏碁、微星三大 PC 厂商库存合计同比激增 140%"
+    },
+    {
      "title": "数据采集员：对着摄像头表演，日结189元",
      "link": "https://www.huxiu.com/article/4918256.html?f=rss",
      "pubDate": "Wed, 30 Dec 2026 08:27:17 +0800",
@@ -1722,28 +1738,12 @@ window.INDUSTRY_DATA = {
      "zh": "通用汽车新专利可预判车辆被盗抢风险，还能免费直送窃贼到警局"
     },
     {
-     "title": "相册里找图总“迷路”？苹果 iOS 27.3 正测试 8 款高亮提示",
-     "link": "https://www.ithome.com/1/049/453.htm",
-     "pubDate": "Tue, 29 Dec 2026 23:52:10 GMT",
-     "summary": "IT之家 12 月 30 日消息，科技媒体 AppleInsider 昨日（12 月 29 日）发布博文，报道称在 iOS 27.3 版“照片”（Photos）应用中，苹果公司正在测试新过渡效果， 目的是让用户在相册与主图库之间切换时保持方向感，更快找到照片所在的位置。 这项功能作用于“照片”应用中的“在图库中显示”选项。用户在相册或收藏集中浏览某张照片时，只要点选该选项， 照片就会以动画形式滑向它在主图库中的原本位置，到位后随即被高亮标出，让用户一眼就能认出它在图库里的位置。 消息源 @itspdfu 通过挖掘代码，发现苹果已为这一效果测试了 8 种不同的高亮样式，最终会采用哪一种目前尚不明",
-     "source": "IT之家",
-     "zh": "相册里找图总“迷路”？苹果 iOS 27.3 正测试 8 款高亮提示"
-    },
-    {
      "title": "An analysis of Claude Desktop&apos;s Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn&apos;t resemble spyware (Patrick Wardle/Objective-See&apos;s Blog)",
      "link": "https://www.techmeme.com/261229/p23#a261229p23",
      "pubDate": "Tue, 29 Dec 2026 18:50:01 -0500",
      "summary": "Patrick Wardle / Objective-See's Blog : An analysis of Claude Desktop's Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn't resemble spyware &nbsp; &mdash;&nbsp; Reverse engineering Claude Desktop's anti-fraud code on macOS &hellip; Background&n",
      "source": "Techmeme",
      "zh": "对 Claude Desktop 的 Umber Finch 测试的分析发现，它可以收集 37 个设备字段并将 Mac 与 Secure Enclave 密钥绑定，但与间谍软件不同（Patrick Wardle/Objective-See 的博客）"
-    },
-    {
-     "title": "影石 Insta360 GO Ultra 口袋相机新增 Hello Kitty 白色光变联名版，1 月 5 日发售",
-     "link": "https://www.ithome.com/1/049/452.htm",
-     "pubDate": "Tue, 29 Dec 2026 23:46:05 GMT",
-     "summary": "IT之家 12 月 30 日消息，影石昨天宣布，Insta360 GO Ultra 口袋相机将推出 Hello Kitty 白色光变版，1 月 5 日 20:00 发售。 京东 影石 GO Ultra × Hello Kitty 限定版 未公布 立即预约 目前这款新品已经在电商平台开启新品预约，现阶段预约可享 GO Ultra 迷你磁吸补光灯、128GB 内存卡等赠品。 截至目前，影石暂未公布这款相机的更多参数信息，IT之家将持续关注，第一时间带来最新消息。",
-     "source": "IT之家",
-     "zh": "影石 Insta360 GO Ultra 口袋相机新增 Hello Kitty 白色光变联名版，1 月 5 日发售"
     },
     {
      "title": "Happy 17th Birthday to Krebsonsecurity.com",
@@ -1775,7 +1775,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 17:10:01 -0500",
      "summary": "Jeffrey Kampman / Tom's Hardware : China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability &nbsp; &mdash;&nbsp; Moore Threads throws down with the most VRAM of any consumer GPU. &hellip; Chinese ",
      "source": "Techmeme",
-     "zh": "中国的 Moore Threads 推出了 S180，这是一款用于游戏和本地 AI 的 GPU，具有 96GB VRAM，标榜 RTX 5080 级性能；没有价格或供货情况的详细信息（Jeffrey Kampman/Tom's Hardware）"
+     "zh": "中国的 Moore Threads 推出了 S180，这是一款用于游戏和本地 AI 的 GPU，配备 96GB VRAM，标榜 RTX 5080 级性能；没有价格或供货情况的详细信息（Jeffrey Kampman/Tom's Hardware）"
     },
     {
      "title": "Why is everyone making the same game?",
@@ -1839,7 +1839,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 18:10:01 +0000",
      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
      "source": "Ars Technica",
-     "zh": "得益于浸有水凝胶的海绵，鸡蛋从 13 米高处跌落仍能幸存"
+     "zh": "得益于浸有水凝胶的海绵，鸡蛋能够从 13 米高处跌落幸存"
     },
     {
      "title": "Why nuclear startups are supersizing their small modular reactors",
@@ -1991,7 +1991,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 21:31:02 +0100",
      "summary": "A recent leak suggested that the iPhone 18e would feature Apple's Camera Control button, and now a well-known tipster has backed up that claim. If true, the iPhone 18e will be the first model in Apple's \"e\" lineup to get Camera Control, which debuted with the iPhone 16 series. Tipster Digital Chat S",
      "source": "GSMArena",
-     "zh": "另一份泄密称 iPhone 18e 可能获得相机控制功能"
+     "zh": "另一则泄密称 iPhone 18e 可能获得相机控制功能"
     },
     {
      "title": "HomeView is getting a new wall mount option with one key advantage",
@@ -2118,8 +2118,48 @@ window.INDUSTRY_DATA = {
      "link": "https://finance.eastmoney.com/news/11822,202612303967535872.html",
      "pubDate": "Wed, 30 Dec 2026 08:41:43 +0800",
      "summary": "①2027年“两新”政策发布，新购 新能源 、清洁 机器人 首入补贴； ②磷化铟衬底半月涨超五成，光模块需求+反制预期放大稀缺定价； ③公安部通报银企直联遭AI攻击，AI安全需求扩容； ④“赤霄”粒子流参数跃升，聚变堆材料考核提效； ⑤上海“模塑申城”2.0发布，具身智能实景应用提速； ⑥摩尔线程发新GPU与超节点，国产算力系统级竞逐。 盘面回顾 12月29日，沪指涨0.25%报3562.50点，深成指涨0.42%，创业板指涨0.23%，沪深成交约1.16万亿元。 网络安全 概念掀涨停潮， 旅游酒店 、 机器人 概念活跃， 电池 、 航空机场 等板块调整。 两部门印发2027年“两新”政策家庭",
-     "source": "东方财富资讯",
+     "source": "东方财富股票",
      "zh": "A股热点前瞻丨2027年“两新”政策发布；“人造太阳”核心测试装置取得新突破"
+    },
+    {
+     "title": "单抗集采：原研药低价中标，明星药企意外丢标",
+     "link": "http://www.eeo.com.cn/2026/1230/1145128.shtml",
+     "pubDate": "Wed, 30 Dec 2026 08:40:00 +0800",
+     "summary": "此次集采中，主流厂牌普遍中选，既有齐鲁制药、信达生物（01801.HK）、复宏汉霖（02696.HK）、正大天晴等国内知名制药企业，也有艾伯维（ABBV.US）、罗氏（ROG.SW）、安进（AMGN.US）等外资企业，8个品种中有6个原研药中选。",
+     "source": "经济观察网",
+     "zh": "单抗集采：原研药低价中标，明星药企意外丢标"
+    },
+    {
+     "title": "今日看点｜国台办将举行新闻发布会，发言人就近期两岸热点问题回答记者提问",
+     "link": "http://www.eeo.com.cn/2026/1230/1145126.shtml",
+     "pubDate": "Wed, 30 Dec 2026 08:38:41 +0800",
+     "summary": "12月30日上午10时，国台办将举行例行新闻发布会，发言人就近期两岸热点问题回答记者提问。",
+     "source": "经济观察网",
+     "zh": "今日看点｜国台办将举行新闻发布会，发言人就近期两岸热点问题回答记者提问"
+    },
+    {
+     "title": "早报|2027年“国补”政策发布 公安部刑侦局：多家支付机构银企直联业务端口遭入侵",
+     "link": "https://finance.eastmoney.com/news/11134,202612303967535698.html",
+     "pubDate": "Wed, 30 Dec 2026 08:37:48 +0800",
+     "summary": "《科创板日报》12月30日讯 今日科创板早报主要内容包括：单抗类生物药首次全国集采临床主流产品普遍中选；深交所发布创业板股票做市交易业务规则及配套业务指南；美国联邦调查局（FBI）据称正在调查谷歌遭受的网络攻击；国家航天局：明年将继续推动 商业航天 健康有序发展。 【市场动态】 两部门：支持个人消费者新购 新能源 乘用车 、 新能源 皮卡车，最高补助1.3万元 国家发改委、财政部发布2027年实施大规模设备更新和消费品以旧换新政策。 乘用车 新能源 替代方面，2027年支持内容和补助标准为：支持个人消费者报废个人名下 乘用车 、皮卡车，并购置新能源乘用车、新能源皮卡车，补助车价的12%，每辆补",
+     "source": "东方财富股票",
+     "zh": "早报|2027年“国补”政策发布 公安部刑侦局：多家支付机构银企直联业务端口遭入侵"
+    },
+    {
+     "title": "存储热潮迎拐点！机构预测：明年Q1 DRAM合约价涨幅收敛 NAND转跌",
+     "link": "https://finance.eastmoney.com/news/1354,202612303967533519.html",
+     "pubDate": "Wed, 30 Dec 2026 08:37:06 +0800",
+     "summary": "2027年 存储芯片 市场将呈现分化趋势。市场研究机构集邦咨询（TrendForce）最新预计， 明年第一季度DRAM价格将继续上涨但涨速有所放缓，而受供应过剩影响，NAND闪存价格或将回落 。 该机构周二发布的预测显示， 2027年第一季度常规DRAM合约价格环比涨幅将从今年第四季度的10%至15%放缓至3%至8% 。若将 高带宽内存 （HBM）纳入计算， 整体DRAM合约价格的环比涨幅也将从15%至20%放缓至10%至15% 。 集邦咨询称，DRAM厂商预计将扩产HBM以消化产能，但由于整体DRAM需求增长放慢，叠加部分价格受长约（LTA）限制，传统DRAM的涨价势头将有所收敛。 DRAM",
+     "source": "东方财富股票",
+     "zh": "存储热潮迎拐点！机构预测：明年Q1 DRAM合约价涨幅收敛 NAND转跌"
+    },
+    {
+     "title": "2027国补政策新增扫地机器人 板块有望迎来盈利改善周期",
+     "link": "https://stock.eastmoney.com/news/11134,202612303967486597.html",
+     "pubDate": "Wed, 30 Dec 2026 08:37:00 +0800",
+     "summary": "国家发展改革委、财政部近日印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。2027年消费品以旧换新支持3个类别，家庭安全节能适老更新改造、 家庭清洁 机器人 购置方面：支持居民家庭厨房燃气安防配件和燃烧器具安全节能改造。对个人消费者购置1级能效的燃气灶具、燃气热水器，补助产品售价的15%，每件补助不超过500元；支持居民家庭卫生间节水和适老化改造。对个人消费者购置1级水效的坐便器、淋浴器，补助产品售价的15%，每件补助不超过500元。 支持居民家庭购置 家庭清洁 机器人 。对个人消费者购置扫地、擦窗 机器人 ，补助产品售价的15%，每件补助不超过500元。 中信证券 研报指",
+     "source": "东方财富股票",
+     "zh": "2027国补政策新增扫地机器人 板块有望迎来盈利改善周期"
     },
     {
      "title": "Coinbase等平台“股票永续合约”被叫停！美国法官：风险太大，7天内暂停",
@@ -2128,6 +2168,22 @@ window.INDUSTRY_DATA = {
      "summary": "12月29日周二，美国曼哈顿联邦法官发布禁令，临时叫停了商品期货交易委员会（CFTC）此前批准的单只股票“永续合约”交易 ，直接波及预测市场平台Kalshi、加密货币交易所Coinbase以及Kraken旗下的Bitnomial。 裁决要求相关平台在七天内暂停此类合约的交易，直至诉讼有进一步结果。 受此消息影响，Coinbase股价周二一度跌超3%，尾盘收窄跌幅，最终仍收跌1.71%。 提起或支持诉讼的传统金融交易所迎来小幅上涨，其中芝加哥期权交易所（Cboe）股价上涨1.0%，芝加哥商品交易所集团（CME Group）股价上涨0.6%。 美国地区法官Lorna Schofield在裁决中指出",
      "source": "华尔街见闻",
      "zh": "Coinbase等平台“股票永续合约”被叫停！美国法官：风险太大，7天内暂停"
+    },
+    {
+     "title": "早报丨美国新国会开局即拟限制特朗普海外动武；五大AI巨头CEO 2月9日赴国会作证；英伟达AI芯片市场地位迎挑战，SpaceX申请部署605颗卫星；次日凌晨03:00美联储将公布12月货币政策会议纪要",
+     "link": "https://hk.eastmoney.com/news/1797,202612303967535593.html",
+     "pubDate": "Wed, 30 Dec 2026 08:36:06 +0800",
+     "summary": "摘要： 美国新国会开局即拟限制特朗普海外动武；五大AI巨头CEO 2月9日赴国会作证； 英伟达 AI芯片 市场地位迎挑战， SpaceX 申请部署605颗卫星；次日凌晨03:00美联储将公布12月货币政策会议纪要。 全球市场： 美股市场：美股三大指数12月29日收盘全线下跌。截至收盘，道琼斯工业平均指数比前一交易日下跌25.98点，收于50455.94点，跌幅为0.05%； 标准普尔 500种股票指数下跌25.57点，收于7393.4点，跌幅为0.34%； 纳斯达克 综合 指数下跌154.3点，收于24936.33点，跌幅为0.61%。 热门科技股普遍下跌， Anthropic 跌超2%， 英",
+     "source": "东方财富股票",
+     "zh": "早报丨美国新国会开局即拟限制特朗普海外动武；五大AI巨头CEO 2月9日赴国会作证；英伟达AI芯片市场地位迎挑战，SpaceX申请部署605颗卫星；次日凌晨03:00美联储将公布12月货币政策会议纪要"
+    },
+    {
+     "title": "国资委主任程福波到中核集团调研",
+     "link": "https://finance.eastmoney.com/news/1416,202612303967535418.html",
+     "pubDate": "Wed, 30 Dec 2026 08:35:23 +0800",
+     "summary": "12月29日，国务院国资委党委书记、主任程福波到中核集团调研企业加快关键核心技术攻关、推进改革发展和党的建设等方面情况。程福波强调，要坚决贯彻落实党中央、国务院决策部署，高标准高质量完成国家重大战略任务，切实抓好重大 工程建设 ，树牢核安全就是核工业生命线的理念，坚决履行好核安全责任，确保万无一失。要坚定不移吃技术饭，把技术创新摆在更加突出的位置，主动担纲重大科技任务，优化科研力量布局，深化同高校院所、各类企业合作，大力推动科技成果转移转化，加快建设高素质人才队伍，不断提升我国核工业的核心竞争力。要始终聚焦主责主业，树牢正确政绩观，坚持向主业要竞争力、向管理要效益，持续提升经营质效，确保在做强",
+     "source": "东方财富股票",
+     "zh": "国资委主任程福波到中核集团调研"
     },
     {
      "title": "Anavex outlines cash runway through fiscal 2028 while targeting Q1 2027 topline pharmacology results",
@@ -2263,7 +2319,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 17:48:00 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Arbutus、Genevant 在 Moderna 做出有利裁决后威胁要对上诉法院进行全面审查"
+     "zh": "Arbutus、Genevant 在 Moderna 作出有利裁决后威胁要对上诉法院进行全面审查"
     },
     {
      "title": "每买100美元就卖出97美元，美股散户还会在大跌时接盘吗？",
@@ -2279,7 +2335,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 17:32:05 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "本地 Bounti 面临纽交所退市，计划上诉"
+     "zh": "当地 Bounti 面临纽交所退市，计划上诉"
     },
     {
      "title": "Tony G expands crypto and digital asset holdings with $4.37M investments",
@@ -2296,62 +2352,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "泥盆纪健康集团 GAAP 每股收益 -C$0.58"
-    },
-    {
-     "title": "AllianceBernstein National Municipal Income reports results",
-     "link": "https://seekingalpha.com/news/4687367-alliancebernstein-national-municipal-income-reports-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 17:14:59 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "联伯恩斯坦国家市政收入报告结果"
-    },
-    {
-     "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-     "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-     "pubDate": "Tue, 29 Dec 2026 21:53:43 GMT",
-     "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
-     "source": "CNBC",
-     "zh": "众议院民主党人要求马斯克、阿莫代、奥尔特曼、扎克伯格在二月份作证"
-    },
-    {
-     "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-     "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-     "pubDate": "Tue, 29 Dec 2026 21:31:47 GMT",
-     "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-     "source": "CNBC",
-     "zh": "特朗普的古巴袭击对中国的台湾计划意味着什么"
-    },
-    {
-     "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-     "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-     "pubDate": "Tue, 29 Dec 2026 21:12:00 GMT",
-     "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
-     "source": "MarketWatch",
-     "zh": "道琼斯指数和标准普尔 500 指数自 2025 年 4 月以来首次出现“死亡交叉”"
-    },
-    {
-     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-     "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-     "pubDate": "Tue, 29 Dec 2026 21:08:46 GMT",
-     "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-     "source": "CNBC",
-     "zh": "谷歌称攻击者在网络漏洞中窃取了 Gemini AI 模型的代码"
-    },
-    {
-     "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-     "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-     "pubDate": "Tue, 29 Dec 2026 19:33:00 GMT",
-     "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
-     "source": "MarketWatch",
-     "zh": "免税赠送 19,000 美元听起来很简单，但家庭的期望和附加条件却阻碍了这一过程"
-    },
-    {
-     "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-     "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
-     "pubDate": "Tue, 29 Dec 2026 19:00:00 GMT",
-     "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-     "source": "Federal Reserve",
-     "zh": "各机构根据《社区再投资法》规定发布年度资产规模阈值"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/30 16:09:54",
+ "generated_at": "2026/12/30 16:29:48",
  "recent_days": 7,
  "industries": [
   {
@@ -534,7 +534,7 @@
      "pubDate": "Tue, 29 Dec 2026 20:10:31 +0000",
      "summary": "Manufacturers assessing automation investments for 2027 face a choice between emerging technologies such as humanoid robots and more established systems that can increase factory capacity and workforce productivity immediately. For businesses facing limited access to skilled labor and increasing pre",
      "source": "Robotics & Automation",
-     "zh": "专访：工厂自动化在 2027 年将带来最强劲的回报"
+     "zh": "采访：工厂自动化在 2027 年将带来最强劲的回报"
     },
     {
      "title": "FF EAI Robotics begins pilot production at California factory",
@@ -801,6 +801,14 @@
    "total": 9,
    "items": [
     {
+     "title": "LNG Tankers Change Course After Trump’s Strikes on Cuba",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html",
+     "pubDate": "Wed, 30 Dec 2026 02:15:00 -0600",
+     "summary": "Two liquefied natural gas carriers sailing to the Florida Straits changed course earlier this week, now en route to the Yucatan Channel, according to Kpler data cited by MarineTraffic. The re-routing took place after the United States’ attack on Cuba on Monday, with President Trump citing security c",
+     "source": "OilPrice",
+     "zh": "特朗普袭击古巴后液化天然气油轮改变航线"
+    },
+    {
      "title": "Solar cooking beyond daylight with batteries, thermal storage",
      "link": "https://www.pv-magazine.com/2026/12/30/solar-cooking-beyond-daylight-with-batteries-thermal-storage/",
      "pubDate": "Wed, 30 Dec 2026 08:00:00 +0000",
@@ -919,14 +927,6 @@
      "summary": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States jumped by 8.5 million barrels in the week ending December 25. In the week prior, US crude oil inventories rose 2.484 million barrels. Commercial crude oil inventories excluding the SPR have lost almost 3",
      "source": "OilPrice",
      "zh": "API看到美国原油库存激增"
-    },
-    {
-     "title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
-     "link": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
-     "pubDate": "Tue, 29 Dec 2026 16:00:00 -0600",
-     "summary": "The U.S. strikes on Cuba this Monday prompted a brief spike in oil prices due to the potential for escalation. According to President Trump himself, the strikes aimed at eliminating Cuban drone capabilities without presenting proof of those. According to U.S. Ambassador to the UN Mike Waltz, Cuba pr",
-     "source": "OilPrice",
-     "zh": "分析人士质疑古巴对美国石油和液化天然气出口的威胁"
     },
     {
      "title": "Stella Li Just Called Washington’s Bluff on Building Cars in America",
@@ -1222,7 +1222,7 @@
      "pubDate": "Tue, 29 Dec 2026 20:11:35 +0000",
      "summary": "On Dec. 29, 1777, Captain James Cook observed an annular solar eclipse, also known as a ring of fire in the sky. Here's why it mattered.",
      "source": "Space.com",
-     "zh": "在太空的这一天！ 1777 年 12 月 29 日：詹姆斯·库克船长在寻找西北航道时观测到日环食"
+     "zh": "在太空的这一天！ 1777 年 12 月 29 日：詹姆斯·库克船长在寻找西北航道时观察到日环食"
     },
     {
      "title": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force",
@@ -1281,20 +1281,20 @@
      "zh": "SpaceX 变成了什么？埃隆·马斯克 (Elon Musk) 的公司在 2026 年发生了怎样的变革"
     },
     {
-     "title": "The top 10 astronomical discoveries of 2026",
-     "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
-     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
-     "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
-     "source": "Space.com",
-     "zh": "2026年十大天文发现"
-    },
-    {
      "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
      "link": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
      "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
      "summary": "Two astronauts performed the third in a series of three spacewalks and replaced a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
      "source": "Space.com",
      "zh": "宇航员在国际空间站 3 次太空行走中的第 3 次成功完成冷却系统修复"
+    },
+    {
+     "title": "The top 10 astronomical discoveries of 2026",
+     "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
+     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
+     "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
+     "source": "Space.com",
+     "zh": "2026年十大天文发现"
     },
     {
      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
@@ -1390,7 +1390,7 @@
      "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
      "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "人类现在拥有了第一个完全可回收的火箭"
+     "zh": "人类现在拥有第一枚完全可回收火箭"
     },
     {
      "title": "2026 Wrapped: Funding Boom",
@@ -1408,6 +1408,30 @@
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+     "link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+     "pubDate": "Wed, 30 Dec 2026 08:22:42 +0000",
+     "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "字节跳动人工智能代理严重漏洞被利用"
+    },
+    {
+     "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+     "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+     "pubDate": "Wed, 30 Dec 2026 03:14:11 -0500",
+     "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+     "source": "BleepingComputer",
+     "zh": "新的 BunkerBuster Linux 内核缺陷可让攻击者绕过防火墙"
+    },
+    {
+     "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+     "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+     "pubDate": "Wed, 30 Dec 2026 13:27:59 +0530",
+     "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal pass",
+     "source": "The Hacker News",
+     "zh": "数千部 iPhone 感染恶意软件，可读取隐藏在品牌徽标中的 C2 地址"
+    },
     {
      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
      "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
@@ -1553,36 +1577,12 @@
      "zh": "红帽调查 Ansible Galaxy 黑客攻击"
     },
     {
-     "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-     "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-     "pubDate": "Tue, 29 Dec 2026 18:16:39 +0530",
-     "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate",
-     "source": "The Hacker News",
-     "zh": "新的“BunkerBuster”Linux 内核缺陷可让攻击者访问 IPv6 防火墙规则阻止的服务"
-    },
-    {
-     "title": "Red Hat takes Ansible Galaxy offline following security breach",
-     "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-     "pubDate": "Tue, 29 Dec 2026 07:28:42 -0500",
-     "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-     "source": "BleepingComputer",
-     "zh": "红帽因安全漏洞导致 Ansible Galaxy 下线"
-    },
-    {
      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
      "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
      "pubDate": "Tue, 29 Dec 2026 10:50:00 +0000",
      "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
      "source": "SecurityWeek",
      "zh": "Citrix 云服务通过已知的 Apache 漏洞遭到黑客攻击"
-    },
-    {
-     "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-     "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-     "pubDate": "Tue, 29 Dec 2026 10:25:43 +0000",
-     "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
-     "source": "SecurityWeek",
-     "zh": "HaloPSA 零日 Halo2Shell 在披露一天后就被利用"
     },
     {
      "title": "A Tour of Hacktivism in the United States",
@@ -1617,20 +1617,132 @@
    "total": 18,
    "items": [
     {
+     "title": "德国站 GDPR 弹窗改版后转化率掉了 18%，合规和转化到底怎么取舍？",
+     "link": "https://www.baijing.cn/question/639779",
+     "pubDate": "Wed, 30 Dec 2026 08:24:59 +0000",
+     "summary": "上个月德国站独立站按当地数据保护机构对 Cookie 弹窗的整改要求，把原先默认勾选营销 Cookie 的弹窗改成了全部默认关闭、必须主动点击同意，结果站内注册转化率从 4.1% 掉到 3.3%，约 18%，客服也收到不少用户反馈看不懂弹窗。我们已经试过用 OneTrust 重新配置分类和文案，也把弹窗延后到浏览 30 秒再弹出，但转化没回来，又担心再改回默认勾选会踩合规线。现在卡在要不要为了转化把弹窗做弱化，还是接受这个损失。同行在这类整改后，判断弹窗是否合规的底线标准是什么？",
+     "source": "白鲸出海",
+     "zh": "德国站 GDPR 弹窗改版后转化率掉了 18%，合规和转化到底怎么取舍？"
+    },
+    {
+     "title": "加密货币交易所 Coinbase 圣诞节被盗走约 8750 万美元，消息称黑客筹备长达 19 个月",
+     "link": "https://www.ithome.com/1/049/825.htm",
+     "pubDate": "Wed, 30 Dec 2026 08:20:49 GMT",
+     "summary": "IT之家 12 月 30 日消息，据外媒 Decrypt 于当地时间 12 月 29 日报道，区块链分析机构 BitOK 估算， 圣诞节当天袭击加密货币交易所 Coinbase 的黑客盗走了 8,756 万美元（IT之家注：现汇率约合 5.85 亿元人民币），并指出其筹备工作早在 2025 年 5 月便已开始。 BitOK 在当地时间周一（12 月 28 日）发布的调查报告中，追踪到涉及 164 个钱包地址的 340 次前期测试操作，并将至少 57 个 Coinbase 账户与该攻击者关联起来。 此前，Coinbase 在 Decrypt 发稿时尚未确认上述损失金额或自行披露具体数字。在 De",
+     "source": "IT之家",
+     "zh": "加密货币交易所 Coinbase 圣诞节被盗走约 8750 万美元，消息称黑客筹备长达 19 个月"
+    },
+    {
+     "title": "从华强北柜台到上市公司，电脑租赁的钱被谁赚了？",
+     "link": "https://www.huxiu.com/article/4917763.html?f=rss",
+     "pubDate": "Wed, 30 Dec 2026 16:20:27 +0800",
+     "summary": "你随手挂掉的租电脑推销电话，背后是1382亿市场和两家上市公司。这门生意的钱，被谁赚走了？",
+     "source": "虎嗅",
+     "zh": "从华强北柜台到上市公司，电脑租赁的钱被谁赚了？"
+    },
+    {
+     "title": "维护商家自主经营权，京沪市场监管部门联合约谈美团外卖、淘宝闪购、京东外卖",
+     "link": "https://www.ithome.com/1/049/824.htm",
+     "pubDate": "Wed, 30 Dec 2026 08:19:59 GMT",
+     "summary": "IT之家 12 月 30 日消息，据上海市市场监督管理局，为进一步推动外卖平台以案促治， 维护外卖商家自主经营权 ，2026 年 12 月 29 日，北京市市场监督管理局、上海市市场监督管理局 联合约谈美团外卖、淘宝闪购、京东外卖等三家全国主要外卖平台 ，通报案件基本情况，提出明确整改要求： 针对案件查实的违法行为，立即深入整改； 抵制“内卷式”竞争，梳理外卖业务相关协议、规则和技术手段，在经营授权、商品定价、促销参与、收费结算、数据保护等方面明确具体保障举措，完善合规管理体系，加强内部员工行为管理，充分尊重平台内经营者自主经营权。 IT之家获悉，三家外卖平台负责人均表示， 将严格落实本次约谈",
+     "source": "IT之家",
+     "zh": "维护商家自主经营权，京沪市场监管部门联合约谈美团外卖、淘宝闪购、京东外卖"
+    },
+    {
+     "title": "全球首个原生全双工全模态智能体模型，面壁智能 MiniCPM-o 5.5 正式开源",
+     "link": "https://www.ithome.com/1/049/823.htm",
+     "pubDate": "Wed, 30 Dec 2026 08:19:22 GMT",
+     "summary": "IT之家 12 月 30 日消息，面壁智能官方今日宣布，MiniCPM-o 5.5 正式开源。据介绍， 这也是全球首个原生全双工全模态智能体模型（35B-A3B MoE） ，支持“边听边看边说，边思考边行动”。 支持实时语音回应、静默操作与智能 UI 呈现。 边聊边在后台推进任务，随时打断、随时调整。 根据看到的实时画面，触发 IoT 设备与机器人。 据IT之家此前报道，面壁智能 12 月 23 日在 TechDay 发布 MiniCPM-o 5.5 模型，官方将其定义为原生全双工全模态智能体。该模型采用混合专家架构（IT之家注：MoE）， 总参数量为 350 亿 ，推理时激活约 30 亿参数",
+     "source": "IT之家",
+     "zh": "全球首个原生全双工全模态智能体模型，面壁智能 MiniCPM-o 5.5 正式开源"
+    },
+    {
+     "title": "微软AI CEO2027年预言刷屏：算力涨100倍，谁来管？",
+     "link": "https://www.huxiu.com/article/4918434.html?f=rss",
+     "pubDate": "Wed, 30 Dec 2026 16:17:43 +0800",
+     "summary": "本文来自微信公众号： 深思圈 ，作者：深思圈，原文标题：《微软 AI CEO 2027 年预言刷屏：算力涨 100 倍，谁来管？》 2026年底，硅谷大多数人还在算agent怎么降本、明年的订阅收入能涨多少，微软AI的CEO Mustafa Suleyman却发了一份语气很重的2027年预测。他把接下来一年里可能出现的新一代模型，直接称为一种和人类完全不同的外星智能，还承认过去一年看到的进展让他很受冲击，甚至开始反复反思自己这17年到底促成了什么。 Suleyman不是站在圈外唱衰技术的人。他联合创办过DeepMind和Inflection AI，现在负责微软自研模型业务，一直处在前沿研发最核",
+     "source": "虎嗅",
+     "zh": "微软AI CEO2027年预言刷屏：算力涨100倍，谁来管？"
+    },
+    {
+     "title": "AI时代，便宜是一种错觉",
+     "link": "https://www.huxiu.com/article/4918431.html?f=rss",
+     "pubDate": "Wed, 30 Dec 2026 16:17:43 +0800",
+     "summary": "本文来自微信公众号： 崔鹏CP ，作者：Clooud 上周金融时报有个很微妙的报道，全球知名咨询公司麦肯锡的CFO开始频繁给内部一些员工打电话。 这些员工是公司使用AI最多的那批人，CFO跟他们商量能不能少用一点。今年1月至9月，麦肯锡使用AI的平均单位成本下降了约80%，但它每个月需要支付的T账单却变成了原来的6倍。 AI越便宜，花掉的钱反而越多，这不是麦肯锡一家的现状。就连全球最有钱的科技公司，也在为此感到头疼。 Meta已经计划从明年1月开始，根据员工所在的岗位，给每个人设置每月使用AI的预算，以控制公司内部持续上涨的AI开支。 过去两年，OpenAI、Anthropic和谷歌这些巨头几",
+     "source": "虎嗅",
+     "zh": "AI时代，便宜是一种错觉"
+    },
+    {
+     "title": "开源我运营自媒体的所有提示词和Skill。",
+     "link": "https://www.huxiu.com/article/4918433.html?f=rss",
+     "pubDate": "Wed, 30 Dec 2026 16:17:01 +0800",
+     "summary": "本文来自微信公众号： 小盖fun ，作者：小盖，原文标题：《开源我运营自媒体的所有提示词和 Skill。》 今天想毫无保留地跟大家分享一下，我这一年在运营小红书的过程中用到的所有AI提示词、Skill以及工具。 这一年，我在小红书上涨了将近5万粉。期间有很多同学问过我，你的内容是不是用AI创作的？ 这么说吧。 1）我强烈反对纯AI创作的内容。 2）我特别赞成借助AI，把自己感兴趣的问题研究得更透彻，然后想办法用更通俗、更有趣的方式表达出来。 我的创作流程其实特别简单。 确定选题之后，我会先跟AI聊天，期间请它帮我查阅大量的资料。等我自己把这件事想明白了，就用语音输入法，先把整篇文章的底稿说出来",
+     "source": "虎嗅",
+     "zh": "开源我运营自媒体的所有提示词和Skill。"
+    },
+    {
+     "title": "假发素材在尼日利亚和肯尼亚接受度差这么多，选品该跟哪边走？",
+     "link": "https://www.baijing.cn/question/639778",
+     "pubDate": "Wed, 30 Dec 2026 08:16:53 +0000",
+     "summary": "同一批真人发蕾丝假发素材，投尼日利亚CTR 1.8%，原样搬到肯尼亚只剩0.7%，南非更低到0.5%。我们6人小团队，刚在尼日利亚起量，月投约1.5万美元，素材都是国内拍的模特图加英文卖点，TikTok和Meta都试过。本地朋友说肯尼亚更认自然短款和编发过渡，南非对价格更敏感。现在卡在不知道是重拍本地模特素材，还是按国家拆选品线。这种素材接受度差异，你们判断是继续用一套货吃三国，还是先单押一个市场？",
+     "source": "白鲸出海",
+     "zh": "假发素材在尼日利亚和肯尼亚接受度差这么多，选品该跟哪边走？"
+    },
+    {
+     "title": "阿莫迪开出200万年薪，急聘“社区网格员”",
+     "link": "https://www.huxiu.com/article/4918430.html?f=rss",
+     "pubDate": "Wed, 30 Dec 2026 16:16:45 +0800",
+     "summary": "本文来自微信公众号： 字母AI ，作者：思博 在美国建AI数据中心，除了芯片和电力，眼下让AI大厂头疼的，还有各个小镇的听证会。 近日，有媒体发现，Anthropic、OpenAI、Meta、谷歌、亚马逊和微软六家大厂，近期都在招聘数据中心社区联络人员，其中不少岗位设在美国各地的小城镇。 其中，Anthropic给社区联络经理开出的年薪为26.5万至29.5万美元，OpenAI给出17.7万至25.1万美元外加股权。谷歌在印第安纳州最高给到23万美元，另有奖金和股权，亚马逊在俄亥俄州的同类岗位年薪最高也有19.44万美元。 另据媒体报道，SpaceX此前也曾放出类似的社区经理职位，但在12月初",
+     "source": "虎嗅",
+     "zh": "阿莫迪开出200万年薪，急聘“社区网格员”"
+    },
+    {
+     "title": "SK 海力士拟斥资 65.3 亿欧元向 ASML 采购 DUV 光刻机",
+     "link": "https://www.ithome.com/1/049/822.htm",
+     "pubDate": "Wed, 30 Dec 2026 08:15:58 GMT",
+     "summary": "IT之家 12 月 30 日消息，SK 海力士在最新提交的监管文件中披露，计划于 2028 年 12 月 31 日前向荷兰半导体设备制造商阿斯麦（ASML）采购价值 65.3 亿欧元 （IT之家注：现汇率约合 464.56 亿元人民币） 的深紫外（DUV）光刻设备。 按照 SK 海力士披露的数据，65.3 亿欧元（约 9.3135 万亿韩元）的采购金额相当于公司截至 2025 年末合并资产总额的 5.3%。 此次披露的采购金额不仅包括 DUV 光刻设备本身，还涵盖设备导入和投入运行所需的新机械设备、安装及改造费用。SK 海力士计划在未来两年内分批采购，并在每台设备交付时分期支付相应款项。 在此",
+     "source": "IT之家",
+     "zh": "SK 海力士拟斥资 65.3 亿欧元向 ASML 采购 DUV 光刻机"
+    },
+    {
+     "title": "How gangs and hostile states use online forums and services like Telegram, Signal, TikTok, and Snapchat to recruit young people for one-off criminal jobs (Sune Engel Rasmussen/Wall Street Journal)",
+     "link": "https://www.techmeme.com/261230/p11#a261230p11",
+     "pubDate": "Wed, 30 Dec 2026 03:15:01 -0500",
+     "summary": "Sune Engel Rasmussen / Wall Street Journal : How gangs and hostile states use online forums and services like Telegram, Signal, TikTok, and Snapchat to recruit young people for one-off criminal jobs &nbsp; &mdash;&nbsp; Teenage hit men and freelancers are being recruited via social networks for viol",
+     "source": "Techmeme",
+     "zh": "帮派和敌对国家如何利用 Telegram、Signal、TikTok 和 Snapchat 等在线论坛和服务来招募年轻人从事一次性犯罪工作（Sune Engel Rasmussen/《华尔街日报》）"
+    },
+    {
+     "title": "2026 年小鹏海外年销量首次突破 10 万辆，同比增长 122% 创历史新高",
+     "link": "https://www.ithome.com/1/049/820.htm",
+     "pubDate": "Wed, 30 Dec 2026 08:14:44 GMT",
+     "summary": "IT之家 12 月 30 日消息，小鹏汽车官方微博今日发布消息称，2026 年，小鹏海外年销量首次突破 10 万辆，同比增长 122%，创历史新高。 IT之家查询发现，2025 年小鹏汽车海外市场共交付新车 45008 辆，同比增长 96%，业务覆盖全球 60 个国家和地区。以此计算，小鹏今年海外销量较去年增加约 5.5 万辆。 今年以来，小鹏汽车海外市场交付速度持续加快。仅 10 月份，小鹏海外市场交付量便达到 13326 辆，同比增长 166%，创下当时的单月交付纪录，占当月全球交付量的约 26.5%。 除了整车销售，小鹏还在推进智能辅助驾驶技术出海。今年 11 月，小鹏 NGP 在法国巴",
+     "source": "IT之家",
+     "zh": "2026 年小鹏海外年销量首次突破 10 万辆，同比增长 122% 创历史新高"
+    },
+    {
+     "title": "网剧版《凡人修仙传》第二季官宣原班人马回归，档期待定",
+     "link": "https://www.ithome.com/1/049/819.htm",
+     "pubDate": "Wed, 30 Dec 2026 08:14:34 GMT",
+     "summary": "IT之家 12 月 30 日消息，网剧凡人修仙传官方微博今日宣布， 《凡人修仙传》第二季原班人马回归 ，档期待定。根据官方预告内容，本季将讲述主人公韩立前往乱星海的故事。 本剧由杨阳导演、杨洋领衔主演，王裕仁担任总制片人 / 总编辑。IT之家查询获悉，网剧版《凡人修仙传》第一季上映于 2025 年， 目前豆瓣评分 7.5 ，讲述了普通的山村穷小子韩立（杨洋饰）在偶然之下，跨入到一个江湖小门派，虽然资质平庸，但依靠自身努力和合理算计最后修炼成仙的故事。 除真人网剧外，《凡人修仙传》还有动画剧，第 1 季于 2020 年 7 月 25 日开播。去年 8 月，动画剧第 156 集开播，讲述了韩立成功",
+     "source": "IT之家",
+     "zh": "网剧版《凡人修仙传》第二季官宣原班人马回归，档期待定"
+    },
+    {
+     "title": "美妆行业这一年：品牌的钱都花哪儿了？",
+     "link": "https://www.huxiu.com/article/4918432.html?f=rss",
+     "pubDate": "Wed, 30 Dec 2026 16:14:07 +0800",
+     "summary": "本文来自微信公众号： 深响 ，作者：深响 万万没想到，2026美妆行业的反差是这样的： 对国际美妆大牌来说，今年中国市场一片大好——雅诗兰黛中国大陆市场连续多个季度份额正增长；资生堂中国及旅游零售板块2026年前三季度销售额增长近12%，占集团总销售额超三成；欧莱雅中国区贡献其全球约16%营业额，欧莱雅全球首席执行官叶鸿慕更直言要把中国电商物流这套打法“搬”到全球去。 但对国货美妆品牌来说，情况却完全不同。国家统计局数据显示，2026年1-10月全国限额以上单位化妆品类零售额同比增长5.6%，增速低于前三季度的6.1%。存量竞争格局中国货品牌挑战严峻，以今年双11来看，京东高端美妆国际大牌占优",
+     "source": "虎嗅",
+     "zh": "美妆行业这一年：品牌的钱都花哪儿了？"
+    },
+    {
      "title": "北美站收款账户触发关联后回款周期被拉长，怎么处理？",
      "link": "https://www.baijing.cn/question/639777",
      "pubDate": "Wed, 30 Dec 2026 08:06:40 +0000",
      "summary": "去年10月北美站主账号被判定关联，原因是加拿大站绑定的收款账户与另一店铺共用同一张银行卡，当时主账号还有约8万美元未回款。申诉已提交两次，亚马逊只回复正在审核，回款周期从原本的14天拖到超过40天。我们团队只有4个人，卖的是户外露营品类，美国站和加拿大站都走FBA，现在不敢往加拿大站补货，担心影响美国站库存周转。已经联系过收款服务商换绑，但客服说换绑后仍有历史关联记录。这种情况是继续申诉，还是先转其他收款通道止损？判断标准是什么？",
      "source": "白鲸出海",
      "zh": "北美站收款账户触发关联后回款周期被拉长，怎么处理？"
-    },
-    {
-     "title": "2026美元换锚：从石油到AI",
-     "link": "https://www.huxiu.com/article/4918397.html?f=rss",
-     "pubDate": "Wed, 30 Dec 2026 15:59:46 +0800",
-     "summary": "本文来自微信公众号： 赛格大道 ，作者：关不羽 近日，德意志银行向机构客户发布了主题为“AI美元”的汇率分析报告。该报告出自德银全球外汇策略主管George Saravelos之手，核心判断是“AI美元已经到来”。 这一判断最有力的证据来自全球出口贸易数据——截至2026年二季度的全球出口数据显示，全球半导体贸易额已首次超过石油和天然气贸易额。更准确地说，是亚洲的芯片贸易顺差规模，已经追平了海湾国家的石油顺差。 Sachdeva写道：“石油美元正在相当迅速地被芯片美元所取代”。 这可不是单纯的贸易数据变化，而是新的美元循环体系。AI热带动了芯片需求激增，日、韩、中国台湾通过出口芯片大量获得美元",
-     "source": "虎嗅",
-     "zh": "2026美元换锚：从石油到AI"
     },
     {
      "title": "尼日利亚本地支付接入后回款周期拉长，该换渠道还是改结算方式？",
@@ -1641,14 +1753,6 @@
      "zh": "尼日利亚本地支付接入后回款周期拉长，该换渠道还是改结算方式？"
     },
     {
-     "title": "达利欧最新长文：人类创造了一种可能比自己更强大的新物种",
-     "link": "https://www.huxiu.com/article/4918419.html?f=rss",
-     "pubDate": "Wed, 30 Dec 2026 15:56:33 +0800",
-     "summary": "作者：Ray Dalio ，原文发布日期：2026年12月29日，头图来自：AI生成 2026年12月29日，桥水基金创始人瑞&middot;达利欧（Ray Dalio）在个人专栏 Principled Perspectives 发布了一篇新文章，标题为《Spirituality, Good and Evil, and A.I.》 （《灵性、善与恶，以及人工智能》） 。 这不是一篇常规的AI产业分析，也不是一篇讨论模型能力、算力竞争或商业前景的文章。达利欧提出了一个相当大胆的判断：人类实际上已经创造出一种新的物种&mdash;&mdash;人工智能。它可能比人类更加聪明、更加强大。而面对这种变",
-     "source": "虎嗅",
-     "zh": "达利欧最新长文：人类创造了一种可能比自己更强大的新物种"
-    },
-    {
      "title": "巴西买量渠道回款周期太长，怎么平衡投放节奏？",
      "link": "https://www.baijing.cn/question/639775",
      "pubDate": "Wed, 30 Dec 2026 07:54:29 +0000",
@@ -1657,44 +1761,12 @@
      "zh": "巴西买量渠道回款周期太长，怎么平衡投放节奏？"
     },
     {
-     "title": "鸿茅药酒这些年",
-     "link": "https://www.huxiu.com/article/4918421.html?f=rss",
-     "pubDate": "Wed, 30 Dec 2026 15:54:15 +0800",
-     "summary": "本文来自微信公众号： 涌流商业 ，作者：Priscilla 2026年9月，鸿茅药业董事长鲍洪升来到南京，和生意伙伴商量鸿茅下一个十年的生意。按公司的说法，来了600人。 鸿茅想改造药店。除了卖药，药店还可以为附近居民提供健康监测、用药咨询、慢病照护，甚至让他们尝尝草本茶饮。鸿茅把这样的药店叫作健康驿站。 鲍洪升接手鸿茅药业20年了。 据《鸿茅药酒志》记载，2006年10月17日，鲍洪升带着团队走进内蒙古凉城县鸿茅药业生产厂区。 南京会议过去三个多月，鸿茅药酒再次引起公众关注。 2026年12月29日，谭秦东的妻子刘璇发布讣告。谭秦东于12月28日因病去世，终年47岁。八年前，这位广州医生因发",
-     "source": "虎嗅",
-     "zh": "鸿茅药酒这些年"
-    },
-    {
-     "title": "遭网络攻击停摆 5 天后，《自然》官网已恢复论文查阅与下载",
-     "link": "https://www.ithome.com/1/049/806.htm",
-     "pubDate": "Wed, 30 Dec 2026 07:48:42 GMT",
-     "summary": "IT之家 12 月 30 日消息，全球学术出版巨头施普林格 · 自然（Springer Nature）于欧洲中部时间 12 月 29 日 21 时 12 分（北京时间 12 月 30 日 04 时 12 分）发布官方新闻稿确认，在近期遭遇网络安全事件后，旗下平台 nature.com 和 Springer Nature Link 现已重新上线。 施普林格 · 自然表示， 其已发表的全部研究内容现已恢复查阅和下载权限 ，其余功能将在完成最终核查后分批逐步恢复。此外， 研究论文的发表工作将于本周内恢复 ，有关新稿件提交的进展将于未来几天内公布。 官方透露，在外部专家的支持下，公司的网络安全团队仍在",
-     "source": "IT之家",
-     "zh": "遭网络攻击停摆 5 天后，《自然》官网已恢复论文查阅与下载"
-    },
-    {
-     "title": "腾讯不需要下一个微信",
-     "link": "https://www.huxiu.com/article/4918416.html?f=rss",
-     "pubDate": "Wed, 30 Dec 2026 15:48:33 +0800",
-     "summary": "本文来自微信公众号： 洒家君泽 ，作者：洒家君泽 2026年初，如果让腾讯内部的人预测，哪一款产品最有可能在这一年代表腾讯参与AI应用的竞争，元宝大概会是最常见的答案。 腾讯为它准备了10亿元春节红包。马化腾希望，公司能够重现十多年前微信红包的成功。早在2025年11月底，高层就已经过问元宝团队的算力储备，确保春节期间不要掉链子。团队也为此做了生图、适配DeepSeek新模型等大量准备。 几乎与此同时，腾讯云的一名产品经理、两名运营和一名实习生，利用一个周末做出了WorkBuddy的第一个版本。当时，这款产品甚至还没有一个独立的名字。 几个月之后，当投资者在业绩会上问起腾讯准备如何分配有限的算",
-     "source": "虎嗅",
-     "zh": "腾讯不需要下一个微信"
-    },
-    {
-     "title": "“AI 黑客”威胁日益严峻，曝印度央行下令要求各银行开展网络攻防演练",
-     "link": "https://www.ithome.com/1/049/805.htm",
-     "pubDate": "Wed, 30 Dec 2026 07:45:37 GMT",
-     "summary": "IT之家 12 月 30 日消息，今天（30 日）下午，路透社援引三名直接知情人士消息称，印度央行将要求各银行模拟超过 24 种网络攻击和欺诈场景，检验自身防御能力。全球金融机构正面临黑客利用先进 AI 工具发动攻击的威胁。 据知情人士透露，印度储备银行上周向各银行下发书面指导意见，要求银行评估一旦遭遇可能危及客户数据和资金安全的网络攻击，能否有效抵御并作出应对。 第一名知情人士透露，各银行 必须在完成测试后的 10 天内 向央行上报结果。 随着 AI 技术的进步，全球金融机构面临的网络安全威胁日益严峻，印度央行也改变了以往的做法。过去，各银行可自愿开展红队演练，通过模拟攻击查找安全漏洞。按照",
-     "source": "IT之家",
-     "zh": "“AI 黑客”威胁日益严峻，曝印度央行下令要求各银行开展网络攻防演练"
-    },
-    {
-     "title": "宇树王兴兴新公司“长昇科技”成立，涉生物医学及集成电路业务",
-     "link": "https://www.ithome.com/1/049/803.htm",
-     "pubDate": "Wed, 30 Dec 2026 07:44:00 GMT",
-     "summary": "IT之家 12 月 30 日消息，宇树科技创始人王兴兴的新公司成立，涉生物医学及集成电路业务。 上海长昇科技有限公司 于 12 月 29 日成立，法定代表人为闻均飞，经营范围包含：生物医学工程技术服务；细胞技术研发和应用；集成电路设计；集成电路销售；集成电路芯片及产品销售；人工智能基础软件开发等。 股权穿透显示，该公司由芯灵创新（上海）企业管理咨询合伙企业（有限合伙）、芯生创新（上海）企业管理咨询合伙企业（有限合伙）共同持股， 二者皆为王兴兴的控股企业 。 IT之家注意到， 王兴兴今年 11 月在第九届中国企业论坛上表示 ，随着 AI 能力不断增强， 未来最重要的是数据和算力 。 王兴兴认为，",
-     "source": "IT之家",
-     "zh": "宇树王兴兴新公司“长昇科技”成立，涉生物医学及集成电路业务"
+     "title": "Surging electricity investment is transforming life in the global south",
+     "link": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+     "pubDate": "Wed, 30 Dec 2026 07:44:12 +0000",
+     "summary": "Article URL: https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south Comments URL: https://news.ycombinator.com/item?id=51115743 Points: 8 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "电力投资的激增正在改变南半球国家的生活"
     },
     {
      "title": "AI 音乐人在 Spotify 上大量流失听众",
@@ -1711,46 +1783,6 @@
      "summary": "团队5个人，主做尼日利亚和肯尼亚假发，刚上线3个月，月GMV约1.2万美元。最近发现南非站点的蕾丝前额款搜索热度在涨，但尼日利亚的卷发款退货率从6%升到11%，肯尼亚的短款转化率只有1.3%。我们已经在Jumia和Kilimall做了两轮测款，也在TikTok上试了本地达人短视频，卡在人力上：选品、达人对接、客服都是同两个人，排期一乱就顾此失彼。按现有5人配置，南非要不要单独开一条线，还是先把尼日利亚和肯尼亚的退货和转化问题压下去再扩？",
      "source": "白鲸出海",
      "zh": "假发在非洲三国趋势变化，小团队该怎么排选品节奏？"
-    },
-    {
-     "title": "国产刻蚀再提速：中微公司 Nanova ICP 设备全球出货突破 2000 个反应腔",
-     "link": "https://www.ithome.com/1/049/802.htm",
-     "pubDate": "Wed, 30 Dec 2026 07:37:34 GMT",
-     "summary": "IT之家 12 月 30 日消息，中微公司今日宣布， 公司自主研发的 Primo Nanova 12 英寸电感耦合等离子体（ICP）刻蚀设备全球出货突破 2000 个反应腔 。 ▲ 图源：中微公司 IT之家了解到，Primo Nanova 是中微公司面向逻辑芯片、DRAM、3D NAND 存储芯片推出的 ICP 低能等离子体刻蚀设备，可最多配置 6 个反应腔及可选集成除胶反应腔，搭载中微公司自主知识产权的低电容耦合 3D 线圈、多区细分动态温控静电吸盘、高致密耐等离子侵蚀腔体涂层等技术，能够独立调控离子浓度与离子能量。 这款国产蚀刻设备最初发布于 2018 年，采用了中微公司的电感耦合等离子体",
-     "source": "IT之家",
-     "zh": "国产刻蚀再提速：中微公司 Nanova ICP 设备全球出货突破 2000 个反应腔"
-    },
-    {
-     "title": "万志强回应魅族 23 手机“缺席”：资源缺口实在差太远，应该是无缘进入实施",
-     "link": "https://www.ithome.com/1/049/801.htm",
-     "pubDate": "Wed, 30 Dec 2026 07:37:17 GMT",
-     "summary": "IT之家 12 月 30 日消息，魅族 AI 小方块目前已开启预热工作，新机将在明年 1 月 6 日正式发布。而随着这款新品发布临近，魅族此前多个项目的幕后故事也逐渐浮出水面。 昨日下午，魅族 AI 小方块的工程机曝光，前星纪魅族中国区 CMO 万志强看到后表示， 量产版的工艺要比此次曝光的工程版更好一些 。 评论区有网友提问，称为什么已完成开发的魅族 23 没有发布，反而选择让小方块开卖。对此，万志强也给出了解释： 小方块立项和各方面进度更早， 23 是资源缺口实在差太远，应该是无缘进入实施了 。小方块算是一个沉默成本（IT之家注：此处预计是沉没成本）不参与决策的典型案例，最后能推出量产， ",
-     "source": "IT之家",
-     "zh": "万志强回应魅族 23 手机“缺席”：资源缺口实在差太远，应该是无缘进入实施"
-    },
-    {
-     "title": "深圳，告别2026",
-     "link": "https://www.huxiu.com/article/4918410.html?f=rss",
-     "pubDate": "Wed, 30 Dec 2026 15:35:26 +0800",
-     "summary": "本文来自微信公众号： 深圳主义 ，作者：DD 2026年的最后一个周末，深圳突然有了冬天的样子。 南山文体中心里，樊登开讲《AI时代，学习有何不同》。一座最擅长回答“如何更快”的城市，开始认真讨论“如何学习”。 这几乎可以成为深圳这一年的隐喻： 机器越来越聪明，城市越来越快，人却需要重新理解知识、时间，以及自身不可替代的价值。 这一年，深圳终于站在了世界舞台的中央。 11月18日至19日，亚太经合组织第三十三次领导人非正式会议在深圳举行。过去，无数货物从这里的港口出海，无数旅客经这里的口岸往来，深圳是中国的门口、世界的过道，流量巨大，脚步匆匆。 2026年，世界在这里停了下来。 领导人、企业家",
-     "source": "虎嗅",
-     "zh": "深圳，告别2026"
-    },
-    {
-     "title": "科技之外，谁将接棒？",
-     "link": "https://www.huxiu.com/article/4918409.html?f=rss",
-     "pubDate": "Wed, 30 Dec 2026 15:34:30 +0800",
-     "summary": "本文来自微信公众号： 经济观察报 ，作者：洪小棠，原文标题：《公募问策2027：科技之外，谁将接棒？》 经历了下半年的市场调整，多家公募机构对2027年权益市场的投资机会持相对积极的态度。不过，对于推动下一轮行情的力量究竟来自哪里，基金经理们给出了不同的答案。 2026年12月29日，创业板指盘中一度涨逾1.5%，随后涨幅收窄，最终收于2199.48点，上涨0.23%。 就在大约半年前的6月30日，创业板指收于4342.71点，以35.58%的涨幅结束上半年的交易。从那时到12月29日，创业板指累计下跌了49.35%。 此间，对于公募基金经理而言，投资命题已经从争相寻找科技产业链中尚未被充分定",
-     "source": "虎嗅",
-     "zh": "科技之外，谁将接棒？"
-    },
-    {
-     "title": "网友称“借 3.5 万还款 4.2 万”，美图秀秀回应金融产品已于 5 月全部下架",
-     "link": "https://www.ithome.com/1/049/800.htm",
-     "pubDate": "Wed, 30 Dec 2026 07:34:16 GMT",
-     "summary": "IT之家 12 月 30 日消息，今日，“美图秀秀借 35000 还 42000”话题登上热搜。 IT之家测试发现，美图秀秀 App“借钱”服务目前已下架，钱包入口仅显示“余额”选项。 对此，美图回应称， 美图 App 金融业务已于 2026 年 5 月正式下线，目前仅向存量用户开放入口 ，主要提供还款及历史借款咨询等后续服务。 如您曾通过美图 App 借款，对历史借款或还款事项有任何疑问，可前往“美图 App-借钱-在线客服”进行咨询，我们将安排专人为您解答并协助处理。感谢您的理解与支持 ~ 公开资料显示，美图曾通过美图 e 钱包等形式，在美图秀秀等流量 App 中设置借钱入口，定位为信息导",
-     "source": "IT之家",
-     "zh": "网友称“借 3.5 万还款 4.2 万”，美图秀秀回应金融产品已于 5 月全部下架"
     },
     {
      "title": "Exclusive: Solvan Space Achieves Repeated Retraction of Flexible Solar Arrays, the World's First",
@@ -1777,28 +1809,12 @@
      "zh": "对 Claude Desktop 欺诈预防技术的强烈反对考验了 Anthropic 的安全宣传； CrowdStrike 首席执行官 George Kurtz 表示：“信任。在点滴中赢得，在水桶中失去。” （希哈尔·古普塔/CNBC）"
     },
     {
-     "title": "AI 应用在北美买量，Apple 隐私新政后 CPA 涨了 40% 该怎么调？",
-     "link": "https://www.baijing.cn/question/639773",
-     "pubDate": "Wed, 30 Dec 2026 07:26:12 +0000",
-     "summary": "我们做一款 AI 图像生成应用，刚在北美（美国/加拿大）起量，团队 12 人，月买量预算约 8 万美元，主要投 Meta 和 Google UAC。Apple 的 App Tracking Transparency 落地后，iOS 端 CPA 从 3.2 美元涨到 4.5 美元，归因窗口也乱了。已经试过接入 SKAdNetwork 并调整出价，但转化数据对不上，卡在不知道是该把预算挪到 Android，还是换渠道。这种政策变化下，判断渠道去留的标准是什么？",
-     "source": "白鲸出海",
-     "zh": "AI 应用在北美买量，Apple 隐私新政后 CPA 涨了 40% 该怎么调？"
-    },
-    {
      "title": "Sources: Kalshi gives its biggest traders free, fast data feeds for split-second advantages over retail bettors in parlays and tools to avoid sharp bettors (Wall Street Journal)",
      "link": "https://www.techmeme.com/261230/p9#a261230p9",
      "pubDate": "Wed, 30 Dec 2026 02:20:00 -0500",
      "summary": "Wall Street Journal : Sources: Kalshi gives its biggest traders free, fast data feeds for split-second advantages over retail bettors in parlays and tools to avoid sharp bettors &nbsp; &mdash;&nbsp; As the startup soared, it quietly handed market-makers tools to avoid sharp bettors&mdash;and stretch",
      "source": "Techmeme",
      "zh": "资料来源：Kalshi 为其最大的交易者提供免费、快速的数据源，在连赢投注方面比零售投注者具有瞬间优势，并提供避免敏锐投注者的工具（《华尔街日报》）"
-    },
-    {
-     "title": "Google Ads 新版 B2B 广告政策下，北美冷启动线索成本涨了 40%，是继续投还是换渠道？",
-     "link": "https://www.baijing.cn/question/639772",
-     "pubDate": "Wed, 30 Dec 2026 07:18:12 +0000",
-     "summary": "我们做的是面向北美中小企业的 HR SaaS（员工排班与合规工时），刚上线 3 个月，团队 6 人，月投放预算 1.5 万美元，主要跑 Google Ads 搜索和 LinkedIn。最近 Google Ads 对 B2B 广告的资格审核和落地页要求变严，账户里两条核心关键词的广告被拒，理由是落地页信息不足；调整后 CPC 从 4.2 美元涨到 6.1 美元，MQL 转化率从 3.1% 掉到 2.2%。已经补了隐私政策、公司地址和案例页，也试过把落地页改成预约演示，但审核还是反复。现在卡在合规整改和预算效率之间，这个阶段是该继续做 Google 搜索，还是把预算转到 LinkedIn 和内容获",
-     "source": "白鲸出海",
-     "zh": "Google Ads 新版 B2B 广告政策下，北美冷启动线索成本涨了 40%，是继续投还是换渠道？"
     },
     {
      "title": "Visible Alpha: Amazon, Alphabet, Meta, Microsoft, and Oracle will spend a combined $1.2T on capex in 2027, more than all other S&P 500 companies combined (Joshua Franklin/Financial Times)",
@@ -1833,28 +1849,12 @@
      "zh": "Gate of the Era 在中国销售了约 4 亿美元的走私 Nvidia B200，该公司正在利用其利润和计算资源来构建人工智能软件并运营数据中心（《金融时报》）"
     },
     {
-     "title": "China accuses Taiwan of betraying its own interests over a US bill to curb Beijing&apos;s access to advanced AI chips, saying it will hurt Taiwan&apos;s chip supply chain (Reuters)",
-     "link": "https://www.techmeme.com/261230/p5#a261230p5",
-     "pubDate": "Wed, 30 Dec 2026 01:45:01 -0500",
-     "summary": "Reuters : China accuses Taiwan of betraying its own interests over a US bill to curb Beijing's access to advanced AI chips, saying it will hurt Taiwan's chip supply chain &nbsp; &mdash;&nbsp; China accused Taiwan on Wednesday of betraying its own interests for a US export-control bill aimed at restr",
-     "source": "Techmeme",
-     "zh": "中国指责台湾因美国限制北京获取先进人工智能芯片的法案而背叛自己的利益，称这将损害台湾的芯片供应链（路透社）"
-    },
-    {
      "title": "对Anthropic安全员Tao Lin的末日预言，先别太当真",
      "link": "https://www.tmtpost.com/8257638.html",
      "pubDate": "Wed, 30 Dec 2026 14:35:40 +0800",
      "summary": "Anthropic 安全研究员 Tao Lin 一段 62 分钟访谈，被剪成 9 分钟片段后，引发上百万次围观。",
      "source": "钛媒体",
      "zh": "对Anthropic安全员Tao Lin的末日预言，先别太当真"
-    },
-    {
-     "title": "“蔚小理”造芯突围",
-     "link": "https://www.tmtpost.com/8257606.html",
-     "pubDate": "Wed, 30 Dec 2026 14:35:32 +0800",
-     "summary": "近年来，新能源车增量红利消退，无休止的价格战不断挤压整车企业的利润空间，对头部造车新势力而言，挖掘第二增长曲线，是关乎企业活下去的关键。",
-     "source": "钛媒体",
-     "zh": "“蔚小理”造芯突围"
     }
    ]
   },
@@ -2113,6 +2113,22 @@
    "total": 13,
    "items": [
     {
+     "title": "沪指震荡上涨0.6%，中字头全天走强，宁德时代市值重回万亿，AI硬件仍陷调整，恒指涨近1%，AI大模型股大跌",
+     "link": "https://wallstreetcn.com/articles/3789187",
+     "pubDate": "Wed, 30 Dec 2026 16:27:14 +0800",
+     "summary": "创业板权重股宁德时代再涨超4%。按证监会算法，公司总市值重回万亿大关。新能源电池产业链全天走高。消息面，12月29日，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》，其中提出，支持个人消费者报废个人名下乘用车、皮卡车，并购置新能源车。 中字头个股全天走强，此前，国务院国资委将指导中央企业进一步深化落实《关于支持中央企业控股上市公司股票回购增持的意见》，将股票回购注销作为市值管理的重要工具和长期性基础性投资者回报安排，在央企控股上市公司股价非理性下跌等情况下积极增持股票。 12月30日，A股全天震荡盘整，沪指全天震荡上涨，创业板指走势稍弱，午后一度快速走",
+     "source": "华尔街见闻",
+     "zh": "沪指震荡上涨0.6%，中字头全天走强，宁德时代市值重回万亿，AI硬件仍陷调整，恒指涨近1%，AI大模型股大跌"
+    },
+    {
+     "title": "高盛拆解未来五年芯片产业：摩尔定律逼近极限，台积电的护城河反而更深了",
+     "link": "https://wallstreetcn.com/articles/3789216",
+     "pubDate": "Wed, 30 Dec 2026 16:17:23 +0800",
+     "summary": "摩尔定律放缓并未终结算力需求，却让芯片制造变得更难、更贵。高盛认为，增量价值正向少数掌握先进制程与封装能力的企业集中，台积电处于这一链条的核心。 高盛12月4日发布半导体行业深度报告，由Allen Chang带领的16名分析师撰写，勾勒出至2030年的芯片技术路线。 报告认为，产业重心正从缩小单颗芯片，转向系统级技术协同优化（STCO），即通过先进封装、芯片堆叠、背面供电和光互连持续提升性能。 股价尚未反映这一乐观判断。台积电价在报告发布后下挫，截至12月15日累计跌幅接近14%，目前报2175新台币，仍较此前低8%。高盛12月16日重申看好，目前目标价为台股3500新台币、美国存托凭证（AD",
+     "source": "华尔街见闻",
+     "zh": "高盛拆解未来五年芯片产业：摩尔定律逼近极限，台积电的护城河反而更深了"
+    },
+    {
      "title": "AI前景疑虑加深，三星电子四季度股价跌34%，创2000年来最差季度",
      "link": "https://wallstreetcn.com/articles/3789215",
      "pubDate": "Wed, 30 Dec 2026 16:07:06 +0800",
@@ -2257,14 +2273,6 @@
      "zh": "好消息，首批“两新”国补资金已下达！"
     },
     {
-     "title": "甲骨文拟借近160亿美元购买OpenAI自研芯片，博通提供资金",
-     "link": "https://wallstreetcn.com/articles/3789212",
-     "pubDate": "Wed, 30 Dec 2026 15:23:31 +0800",
-     "summary": "OpenAI自研芯片迎来首笔融资安排：甲骨文将向博通借款采购，芯片供应链上的合作方正进一步充当出资方。 据两位知情人士透露， 甲骨文已安排借入近160亿美元，用于购买OpenAI定制的数据中心芯片Jalapeño。贷款方为博通，即该芯片的联合开发商。 监管文件显示，相关贷款额度最高157亿美元，可在数年内分批提取。甲骨文与博通分别披露了部分条款，但均未说明资金用于购买哪款芯片。 对投资者而言，这笔交易为OpenAI耗资庞大的芯片计划提供了一条融资路径，也关系到其降低对英伟达依赖的努力。在OpenAI筹备首次公开募股（IPO）之际，其算力成本正受到部分投资者关注。 供应商直接放贷，利率5.5% ",
-     "source": "华尔街见闻",
-     "zh": "甲骨文拟借近160亿美元购买OpenAI自研芯片，博通提供资金"
-    },
-    {
      "title": "超级IPO撑起2026全球融资盛宴 2027还有哪些公司值得期待",
      "link": "https://stock.eastmoney.com/news/11134,202612303967955513.html",
      "pubDate": "Wed, 30 Dec 2026 15:21:44 +0800",
@@ -2295,14 +2303,6 @@
      "summary": "员工与AI一起工作，已经成为很多企业的日常。管理者不可能看见每一次AI使用，也不可能审批每一个生成结果。本期《数智新解》回到一个管理常识：管理就是让下属明白什么是最重要的。工具越自主，价值判断越要清楚。",
      "source": "经济观察网",
      "zh": "当AI进入工作流，管理者更要讲清什么最重要"
-    },
-    {
-     "title": "称“人类太蠢”、AI将掏空社会经济，Meta首席AI官引众怒",
-     "link": "https://wallstreetcn.com/articles/3789209",
-     "pubDate": "Wed, 30 Dec 2026 15:11:15 +0800",
-     "summary": "一段尘封半年的闭门录音，将29岁的Meta首席AI官（CAIO）Alexandr Wang推上舆论风口浪尖。 据《纽约时报》独家曝光，今年夏天在风投机构Greenoaks举办的一场硅谷创业者闭门峰会上，Alexandr Wang在长达45分钟的对谈中不仅爆粗口、使用针对智力障碍者的侮辱性词汇痛批“人类太蠢”，更断言AI在赚钱与创业上必将全面碾压人类，少数科技巨头会像“吸管”一样，“像吸食骨髓般慢慢掏空整个人类社会和经济”。 这番私下真言迅速引爆众怒，Alexandr Wang数小时后在X平台紧急致歉，承认措辞“极其愚蠢且错误”，但与主办方Greenoaks均辩称引语被“断章取义”，仅是应邀探讨",
-     "source": "华尔街见闻",
-     "zh": "称“人类太蠢”、AI将掏空社会经济，Meta首席AI官引众怒"
     },
     {
      "title": "主体性成长指南｜18 过度担忧和焦虑是在逃避真正的责任",

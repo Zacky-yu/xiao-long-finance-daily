@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/30 15:25:25",
+ "generated_at": "2026/12/30 15:29:54",
  "recent_days": 7,
  "industries": [
   {
@@ -290,46 +290,6 @@ window.INDUSTRY_DATA = {
      "zh": "Samsung Display 与 Everysight 合作开发用于 AR 眼镜的 OLEDoS 显示器"
     },
     {
-     "title": "SpaceX plans 605 satellites for the moon",
-     "link": "https://www.electronicsweekly.com/news/business/spacex-files-for-605-satellites-to-orbit-the-moon-2026-12/",
-     "pubDate": "Wed, 30 Dec 2026 06:16:57 +0000",
-     "summary": "On Monday SpaceX filed an application with the US FCC for a licence to put a constellation of 288 orbiting satellites around the moon. The purpose of the network is […] The post SpaceX plans 605 satellites for the moon appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "SpaceX计划为月球发射605颗卫星"
-    },
-    {
-     "title": "Moore Threads presents ICs for AI training and inference",
-     "link": "https://www.electronicsweekly.com/news/business/moore-threads-2026-12/",
-     "pubDate": "Wed, 30 Dec 2026 06:14:44 +0000",
-     "summary": "Moore Threads, the Beijing AI fabless startup, presented new AI ICs at MDC 2026 in Beijing on Tuesday One of the chips – the MTT S6000 for AI model training […] The post Moore Threads presents ICs for AI training and inference appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Moore Threads 推出用于人工智能训练和推理的 IC"
-    },
-    {
-     "title": "Italy passes on AI",
-     "link": "https://www.electronicsweekly.com/news/business/italy-passes-on-ai-2026-12/",
-     "pubDate": "Wed, 30 Dec 2026 06:13:31 +0000",
-     "summary": "Italy will not bid for EU funding to build a datacentre because the consortium involved isn’t convinced there’ll be enough demand to make it profitable. The consortium involved, which included […] The post Italy passes on AI appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "意大利传承人工智能"
-    },
-    {
-     "title": "Nvidia’s New Sales Strategy",
-     "link": "https://www.electronicsweekly.com/news/business/nvidias-new-sales-strategy-2026-12/",
-     "pubDate": "Wed, 30 Dec 2026 06:12:03 +0000",
-     "summary": "Nvidia is shifting from selling ICs outright to supplying complete computer systems while retaining ownership of them for their useful lifetime. This moves Nvidia toward a rental/lease model for certain […] The post Nvidia’s New Sales Strategy appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Nvidia 的新销售策略"
-    },
-    {
-     "title": "Q1  contract price price up 3-8% for DRAM  down 3-8% for Flash",
-     "link": "https://www.electronicsweekly.com/news/business/dram-contract-price-2026-12/",
-     "pubDate": "Wed, 30 Dec 2026 06:08:09 +0000",
-     "summary": "Conventional DRAM contract prices are projected to rise by 3–8% QoQ in 1Q27, while overall NAND Flash contract prices are expected to decline by 3–8%, says TrendForce, Enterprise SSDs will […] The post Q1 contract price price up 3-8% for DRAM down 3-8% for Flash appeared first on Electronics Weekly ",
-     "source": "Electronics Weekly",
-     "zh": "第一季度 DRAM 合约价上涨 3-8%，闪存下跌 3-8%"
-    },
-    {
      "title": "Broadcom reportedly agrees to lend Oracle up to US$15.7 billion for OpenAI chips",
      "link": "https://www.digitimes.com/news/a20261230VL214/broadcom-oracle-openai-chips-financing.html",
      "pubDate": "Wed, 30 Dec 2026 05:49:46 GMT",
@@ -344,14 +304,6 @@ window.INDUSTRY_DATA = {
      "summary": "A court ruling took China's biggest DRAM maker off the 1260H list. Tougher chip-tool controls, a 2027 federal ban and weak HBM yields still stand in its way. ChangXin Memory Technologies (CXMT) has spent two years trying to shed the label of Chinese military company. When the Pentagon finally remove",
      "source": "DIGITIMES",
      "zh": "解说：长鑫存储五角大楼的缓刑并非美中芯片解冻"
-    },
-    {
-     "title": "Top Ten CEOs 2026",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-ceos-2026-12/",
-     "pubDate": "Wed, 30 Dec 2026 01:01:16 +0000",
-     "summary": "The top ten semiconductor CEOs in 2026 were: C. C. Wei Jensen Huang Lisa Su Hock Tan Rick Tsai Jochen Hanebeck Matt Murphy Rene Haas Haijun Zhao Jean-Marc Chery The post Top Ten CEOs 2026 appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "2026 年十大首席执行官"
     },
     {
      "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "In 1994, an undetected error in the division logic of the Pentium processor cost Intel $475 million. It only occurred in about one in nine billion calculations. Simulation-based testing missed it. In 2024, Arm disclosed a flaw in about 20 of its processor designs that forced Linux developers to buil",
      "source": "SemiWiki",
      "zh": "中国AI代理发起芯片验证挑战美国EDA主导地位"
+    },
+    {
+     "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
+     "link": "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india/",
+     "pubDate": "Mon, 28 Dec 2026 16:00:00 +0000",
+     "summary": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy. The post MacDermid Alpha Brings SiC, GaN Packaging Materials to India appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "MacDermid Alpha 将 SiC、GaN 封装材料引入印度"
+    },
+    {
+     "title": "The Top 5 Semiconductor Stories of 2026",
+     "link": "https://spectrum.ieee.org/top-semiconductor-news-2026",
+     "pubDate": "Mon, 28 Dec 2026 14:00:02 +0000",
+     "summary": "I saw a lot of presentations on new semiconductor R&D this year . As you might expect, most of them had something to do with AI. As a technology sector, AI makes a lot of demands on semiconductors—more and weirder memory, chips wholly dedicated to its structure, new ways to keep silicon from melting",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "2026 年 5 大半导体故事"
+    },
+    {
+     "title": "Fraunhofer IAF contributes InGaAs-mHEMT-based circuits and modules to Open6GHub",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/fraunhoferiaf-281226.shtml",
+     "pubDate": "Mon, 28 Dec 2026 10:21:54 GMT",
+     "summary": "Fraunhofer Institute for Applied Solid State Physics IAF of Freiburg, Germany has developed circuits and modules for terahertz (THz) radio links based on its proprietary indium gallium arsenide (InGaAs) metamorphic high-electron-mobility transistor (mHEMT) technology...",
+     "source": "Semiconductor Today",
+     "zh": "Fraunhofer IAF 向 Open6GHub 贡献基于 InGaAs-mHEMT 的电路和模块"
+    },
+    {
+     "title": "Kara raises $8.2m in seed funding",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/kara-281226.shtml",
+     "pubDate": "Mon, 28 Dec 2026 09:51:18 GMT",
+     "summary": "Kara Labs Inc of San Francisco, CA, USA — a Y Combinator-backed startup developing diamond wafers — has closed a $8.2m seed funding round led by Initialized Capital, with participation from angel investors including Paul Graham, Matt Bellamy and Jason Miller, as well as other venture funds...",
+     "source": "Semiconductor Today",
+     "zh": "Kara 筹集 820 万美元种子资金"
+    },
+    {
+     "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
+     "link": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/",
+     "pubDate": "Mon, 28 Dec 2026 09:15:42 +0000",
+     "summary": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure. The post From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "从硅晶圆厂到人工智能工厂：摩尔定律和资本替代经济学"
+    },
+    {
+     "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+     "link": "https://spectrum.ieee.org/analog-ai-chips",
+     "pubDate": "Sat, 26 Dec 2026 15:00:02 +0000",
+     "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI i",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "高耗能数据中心将于 2027 年迎来模拟芯片"
     }
    ]
   },
@@ -1282,20 +1282,20 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX 变成了什么？埃隆·马斯克 (Elon Musk) 的公司在 2026 年发生了怎样的变革"
     },
     {
-     "title": "The top 10 astronomical discoveries of 2026",
-     "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
-     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
-     "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
-     "source": "Space.com",
-     "zh": "2026年十大天文发现"
-    },
-    {
      "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
      "link": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
      "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
      "summary": "Two astronauts performed the third in a series of three spacewalks and replaced a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
      "source": "Space.com",
      "zh": "宇航员在国际空间站 3 次太空行走中的第 3 次成功完成冷却系统修复"
+    },
+    {
+     "title": "The top 10 astronomical discoveries of 2026",
+     "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
+     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
+     "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
+     "source": "Space.com",
+     "zh": "2026年十大天文发现"
     },
     {
      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
@@ -1618,6 +1618,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "AI 应用在北美买量，Apple 隐私新政后 CPA 涨了 40% 该怎么调？",
+     "link": "https://www.baijing.cn/question/639773",
+     "pubDate": "Wed, 30 Dec 2026 07:26:12 +0000",
+     "summary": "我们做一款 AI 图像生成应用，刚在北美（美国/加拿大）起量，团队 12 人，月买量预算约 8 万美元，主要投 Meta 和 Google UAC。Apple 的 App Tracking Transparency 落地后，iOS 端 CPA 从 3.2 美元涨到 4.5 美元，归因窗口也乱了。已经试过接入 SKAdNetwork 并调整出价，但转化数据对不上，卡在不知道是该把预算挪到 Android，还是换渠道。这种政策变化下，判断渠道去留的标准是什么？",
+     "source": "白鲸出海",
+     "zh": "AI 应用在北美买量，Apple 隐私新政后 CPA 涨了 40% 该怎么调？"
+    },
+    {
      "title": "BBA为保住中国市场还能牺牲多少身价？",
      "link": "https://www.huxiu.com/article/4918404.html?f=rss",
      "pubDate": "Wed, 30 Dec 2026 15:22:45 +0800",
@@ -1656,22 +1664,6 @@ window.INDUSTRY_DATA = {
      "summary": "我们做的是面向北美中小企业的 HR SaaS（员工排班与合规工时），刚上线 3 个月，团队 6 人，月投放预算 1.5 万美元，主要跑 Google Ads 搜索和 LinkedIn。最近 Google Ads 对 B2B 广告的资格审核和落地页要求变严，账户里两条核心关键词的广告被拒，理由是落地页信息不足；调整后 CPC 从 4.2 美元涨到 6.1 美元，MQL 转化率从 3.1% 掉到 2.2%。已经补了隐私政策、公司地址和案例页，也试过把落地页改成预约演示，但审核还是反复。现在卡在合规整改和预算效率之间，这个阶段是该继续做 Google 搜索，还是把预算转到 LinkedIn 和内容获",
      "source": "白鲸出海",
      "zh": "Google Ads 新版 B2B 广告政策下，北美冷启动线索成本涨了 40%，是继续投还是换渠道？"
-    },
-    {
-     "title": "樟宜机场、银行、博彩公司接连中招，新加坡遭遇大规模 AI 辅助网络攻击",
-     "link": "https://www.ithome.com/1/049/748.htm",
-     "pubDate": "Wed, 30 Dec 2026 07:14:34 GMT",
-     "summary": "IT之家 12 月 30 日消息，据彭博社当地时间 12 月 30 日报道，新加坡正遭遇一波波网络攻击浪潮，导致数百万人的个人数据遭到泄露，暴露出这一全球数字化程度最高经济体之一的薄弱环节，也让这座国际金融中心面临在 AI 辅助威胁下加固防线的巨大压力。 作为全球最繁忙、最受赞誉的航空枢纽之一，樟宜机场的运营商已出现在近来不断扩大的遭袭机构名单中，一同中招的还有多家银行以及国有博彩运营商。作为回应， 新加坡政府已提高国家网络威胁警戒级别 ，承诺加强对数字威胁的监测，并敦促企业更好地保护个人数据。 人工智能（AI）的进步让黑客变得愈发肆无忌惮，也为新一代网络犯罪分子提供了渗透全球机构的利器。身为",
-     "source": "IT之家",
-     "zh": "樟宜机场、银行、博彩公司接连中招，新加坡遭遇大规模 AI 辅助网络攻击"
-    },
-    {
-     "title": "2027 年元旦档新片预售票房破亿",
-     "link": "https://www.ithome.com/1/049/746.htm",
-     "pubDate": "Wed, 30 Dec 2026 07:14:02 GMT",
-     "summary": "IT之家 12 月 30 日消息，据猫眼专业版数据， 2027 年元旦档新片预售总票房破亿 。《五月天 5525 大电影：昨日重现》《活久久》《无名之辈：意义非凡》《沙丘 3》《愤怒的小鸟 3》暂列元旦档新片预售票房榜前五位。 IT之家注意到，本月 28 日，2026 贺岁档、2027 元旦档电影片单发布，上映的影片涵盖喜剧、动作、爱情、历史、动画等多种题材类型，包括《无名之辈：意义非凡》《活久久》《见春天》《王俊凯“当・潮汐漫溢”演唱会》《林冲：风雪山神庙》等。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！",
-     "source": "IT之家",
-     "zh": "2027 年元旦档新片预售票房破亿"
     },
     {
      "title": "2026，普通人的护城河失守后",
@@ -1746,6 +1738,22 @@ window.INDUSTRY_DATA = {
      "zh": "三星、SK 海力士 2027 年 NAND 投资从扩产转向制程升级，聚焦韩国工厂"
     },
     {
+     "title": "长城坦克 300 汽车全球销量官宣突破 60 万台，现款 19.98 万元起",
+     "link": "https://www.ithome.com/1/049/708.htm",
+     "pubDate": "Wed, 30 Dec 2026 06:58:29 GMT",
+     "summary": "IT之家 12 月 30 日消息，长城汽车坦克 SUV 官方微博今日宣布， 坦克 300 汽车全球销量官宣突破 60 万台 （数据来源：终端零售数）。 据IT之家此前报道， 现款长城坦克 300 已于今年 7 月 19 日正式上市 ，包括 Hi4-T / Hi4-Z 混动、汽油、柴油版，售价 19.98 万元起。该车的车头整体延续了现款方盒子造型与复古圆灯设计，但中网处的车标 Logo 改为了黑化的“TANK”英文标识。 Hi4-T 版本配备非解耦四驱结构（电池布置在后备厢），配备 130kW 前电机 +37.1kWh 电池 + 电控分时四驱，WLTC 纯电续航 105km、WLTC 综合续航",
+     "source": "IT之家",
+     "zh": "长城坦克 300 汽车全球销量官宣突破 60 万台，现款 19.98 万元起"
+    },
+    {
+     "title": "没有方向盘、踏板，特斯拉 Cybercab 首批私人车主评测出炉",
+     "link": "https://www.ithome.com/1/049/707.htm",
+     "pubDate": "Wed, 30 Dec 2026 06:57:49 GMT",
+     "summary": "IT之家 12 月 30 日消息，据《商业内幕》（Business Insider）当地时间 12 月 30 日报道，特斯拉新款无人驾驶出租车 Cybercab 正陆续交付给首批私人车主，与之伴随的早期评价则呈现出一定的两极分化。 Cybercab 首位私人车主马特・霍尔姆（Matt Holm）于当地时间 12 月 23 日在得克萨斯州奥斯汀提到了这辆金色涂装的新车，此后他给出了大多正面的评价。身为房产经纪人兼奥斯汀特斯拉车主俱乐部主席的霍尔姆，已在 X 平台发布了约 50 条新车视频。根据其在俱乐部官网的简介，他自 2012 年购入首辆 Model S 起便是特斯拉的忠实拥趸。在一段乘坐 C",
+     "source": "IT之家",
+     "zh": "没有方向盘、踏板，特斯拉 Cybercab 首批私人车主评测出炉"
+    },
+    {
      "title": "Gate of the Era, which sold ~$400M in smuggled Nvidia B200s in China, is using its profits and compute resources to build AI software and operate a data center (Financial Times)",
      "link": "https://www.techmeme.com/261230/p6#a261230p6",
      "pubDate": "Wed, 30 Dec 2026 01:50:01 -0500",
@@ -1784,6 +1792,14 @@ window.INDUSTRY_DATA = {
      "summary": "近年来，新能源车增量红利消退，无休止的价格战不断挤压整车企业的利润空间，对头部造车新势力而言，挖掘第二增长曲线，是关乎企业活下去的关键。",
      "source": "钛媒体",
      "zh": "“蔚小理”造芯突围"
+    },
+    {
+     "title": "Beating Neural Nets with Code",
+     "link": "https://trinkle23897.github.io/beating-neural-nets/",
+     "pubDate": "Wed, 30 Dec 2026 06:35:19 +0000",
+     "summary": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 15 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "用代码击败神经网络"
     },
     {
      "title": "Anthropic的野望，与L5的逻辑不自洽",
@@ -1840,22 +1856,6 @@ window.INDUSTRY_DATA = {
      "summary": "我们一款竖屏短剧在韩国上线两个月，团队12人，月投放预算约50万人民币，走TikTok和Instagram引流。用户付费集中在第3-5集，但结算走本地支付渠道，回款周期约45天，现金流压得紧；同时银行卡支付失败率接近18%，用户常在付款页流失。已试过接入本地运营商代扣和调整单集价格，回款没变，失败率只降到15%。现在卡在是继续加渠道还是改订阅制，想直接问结论：韩国短剧这阶段该优先压回款周期，还是先保转化率？",
      "source": "白鲸出海",
      "zh": "韩国短剧付费转化卡在支付回款，是换渠道还是改定价？"
-    },
-    {
-     "title": "月光博客2026年推荐阅读文章",
-     "link": "https://www.williamlong.info/archives/7575.html",
-     "pubDate": "Wed, 30 Dec 2026 13:02:35 +0800",
-     "summary": "距去年总结的《 月光博客2025年推荐阅读文章 》已经有一年多的时间了，现在，旧的一年已经过去，新的一年已经到来，为了让大家不错过任何一篇好文章，我这里推荐一些全年度我觉得写的比较精彩、比较有意义的文章给大家。 今年我不再手动选择文章了，我让AI来读取今年所有文章，然后根据文章内容进行推荐，并给出推荐理由，推荐文章的列表如下。 折腾博客：Z-Blog静态化改造，从Windows换到Linux 记录博客从 Windows 迁到 2 核 2G Debian 服务器的实际做法：因不习惯 Hugo 缺少可视化后台，最终保留 Z-Blog 的内容生成逻辑，改为在本地 Windows 11 搭建 IIS、",
-     "source": "月光博客",
-     "zh": "月光博客2026年推荐阅读文章"
-    },
-    {
-     "title": "巴西独立站接Pix后，本地素材转化率为何差这么多？",
-     "link": "https://www.baijing.cn/question/639767",
-     "pubDate": "Wed, 30 Dec 2026 05:02:24 +0000",
-     "summary": "巴西站点接入Pix后，支付页转化率从信用卡的2.1%提到4.3%，但发现同一套葡语素材在圣保罗和东北部表现差一倍：圣保罗点击率1.8%，累西腓只有0.7%。团队8人，月投放预算约6万美元，目前用Meta和Google，素材只是把英文版直译成葡语，没用本地主播和雷亚尔价格锚点。试过换本地KOL口播，CTR提到1.1%但CPA涨了40%，卡在素材本地化到什么颗粒度才值得。是按区域拆素材，还是统一用一套葡语？判断标准看什么？",
-     "source": "白鲸出海",
-     "zh": "巴西独立站接Pix后，本地素材转化率为何差这么多？"
     }
    ]
   },
@@ -2114,52 +2114,52 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "今年全国新增普惠托位20万个",
+     "link": "https://finance.eastmoney.com/news/1350,202612303967954924.html",
+     "pubDate": "Wed, 30 Dec 2026 15:22:36 +0800",
+     "summary": "国家卫生健康委今天举行新闻发布会，介绍2026年为民服务实事进展成效。 国家卫生健康委人口家庭司司长王海东介绍，今年年初提出的“新增15万个普惠托位”的目标任务已经顺利完成。近年来，国家卫生健康委以实施普惠托育为民服务实事为抓手，推动普惠托育资源增量、扩面、提质，更好满足育儿家庭托育需求。增量方面， 2026年全国31个省份6130家托育机构共新增普惠托位20万个，其中幼儿园托班新增托位占72% ；东部、中部、西部和东北地区的新增托位分别占38%、20%、35%、7%。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "今年全国新增普惠托位20万个"
+    },
+    {
+     "title": "神思电子等成立芯智辰行科技公司 含AI及机器人业务",
+     "link": "https://finance.eastmoney.com/news/11219,202612303967953343.html",
+     "pubDate": "Wed, 30 Dec 2026 15:21:05 +0800",
+     "summary": "企查查APP显示，近日，山东芯智辰行科技有限公司成立，经营范围包含 人工智能 理论与算法 软件开发 ； 人工智能 基础 软件开发 ； 人工智能 应用 软件开发 ；智能 机器人 的研发；智能 机器人 销售等。企查查股权穿透显示，该公司由 神思电子 (300479)等共同持股。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "神思电子等成立芯智辰行科技公司 含AI及机器人业务"
+    },
+    {
+     "title": "中微公司ICP刻蚀设备Nanova全球出货超2000腔",
+     "link": "https://finance.eastmoney.com/news/11134,202612303967953264.html",
+     "pubDate": "Wed, 30 Dec 2026 15:20:18 +0800",
+     "summary": "新华财经上海12月30日电（记者高少华） 中微半导 体设备（上海）股份有限公司（简称“ 中微公司 ”）30日宣布，公司自主研发的Primo Nanova 12英寸电感耦合等离子体（ICP）刻蚀设备迎来关键里程碑，全球出货突破2000个反应腔。 Primo Nanova是 中微公司 面向逻辑芯片、内存、三维闪存（3D NAND）芯片推出的ICP低能等离子体刻蚀设备，最多可配置6个反应腔及可选集成除胶反应腔，搭载 中微公司 自主 知识产权 的低电容耦合3D线圈等一系列创新技术，能够独立调控离子浓度与离子能量，保证晶圆刻蚀关键尺寸的均匀性、工艺重复性与生产稳定性，可支撑多代先进工艺节点的量产需求。 ",
+     "source": "东方财富股票",
+     "zh": "中微公司ICP刻蚀设备Nanova全球出货超2000腔"
+    },
+    {
+     "title": "元点机器人5000台消费级人形机器人量产交付",
+     "link": "https://finance.eastmoney.com/news/1355,202612303967953827.html",
+     "pubDate": "Wed, 30 Dec 2026 15:20:17 +0800",
+     "summary": "新华财经上海12月30日电（记者高少华） 乐享科技旗下元点 机器人 29日举行M1人形 机器人 5000台量产下线交付仪式 。据元点方面介绍，M1是 行业率先达到这一量产规模的消费级人形 机器人 。 从率先进入家庭、康养、 教育 等真实应用场景，到实现5000台规模化量产，元点消费级 人形机器人 致力于打造下一代家庭端侧 物理AI 入口，为更多家庭提供具备主动感知、自然交互与自主行动能力的智能服务。 2026年初，元点 机器人 推出面向家庭场景的小尺寸 人形机器人 M1。经过持续产品迭代，M1于10月开启批量交付，已率先部署进入幼儿园、康养机构、家庭等真实应用场景。 在幼儿园场景中，M1可以与",
+     "source": "东方财富股票",
+     "zh": "元点机器人5000台消费级人形机器人量产交付"
+    },
+    {
+     "title": "土耳其2026年11月季调后失业率从8.4%升至9.3%",
+     "link": "https://finance.eastmoney.com/news/1352,202612303967952773.html",
+     "pubDate": "Wed, 30 Dec 2026 15:19:12 +0800",
+     "summary": "土耳其2026年11月季调后失业率从8.4%升至9.3%，为2023年7月以来最高水平，失业人数增加36.1万至335万。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "土耳其2026年11月季调后失业率从8.4%升至9.3%"
+    },
+    {
      "title": "主力资金全天净流出165亿元 固态电池获资金承接",
      "link": "https://stock.eastmoney.com/news/11878,202612303967951465.html",
      "pubDate": "Wed, 30 Dec 2026 15:18:52 +0800",
      "summary": "12月30日，A股主力资金整体净流出。 截至收盘，沪深两市主力资金净流出165.46亿元，其中超大单净流出78.51亿元，大单净流出86.95亿元。概念热力图中， 固态电池 主力资金净流入32.92亿元。 固态电池 获资金承接 从资金结构看，中单、小单分别净流入8.13亿元和净流入157.33亿元，超大单净流出78.51亿元，大单净流出86.95亿元。 概念热力图显示， 固态电池 主力净流入32.92亿元，跌幅0.33%； 锂电池概念 主力净流入31.37亿元，跌幅0.90%； 小金属概念 主力净流入23.10亿元，涨幅0.35%。 电池 技术、 储能概念 、 锂矿概念 、动力 电池 回收主力",
      "source": "东方财富股票",
      "zh": "主力资金全天净流出165亿元 固态电池获资金承接"
-    },
-    {
-     "title": "煤炭板块走强，煤炭ETF国泰（515220）标的指数收涨1.95%",
-     "link": "https://stock.eastmoney.com/news/11622,202612303967951569.html",
-     "pubDate": "Wed, 30 Dec 2026 15:14:54 +0800",
-     "summary": "12月30日，A股市场主要指数呈现分化走势，上证指数收涨0.59%，深证成指收涨0.06%，创业板指收跌0.19%。 煤炭 板块全天表现亮眼，相关ETF表现活跃， 煤炭 ETF国泰（515220）标的指数收涨1.95% 。 资金流向方面， 煤炭 板块受到配置型资金关注。最新数据显示，煤炭ETF国泰上一交易日实现 资金净流入1068.33万元 。 行业板块价值层面，进入冬季用煤旺季，寒潮天气持续带动电厂日耗水平提升，下游补库需求稳步释放， 供需两端共同对煤价形成坚实支撑 。与此同时，在市场风格注重确定性与稳健收益的背景下，煤炭行业凭借 充沛的现金流和持续的高股息红利属性 ，展现出良好的防御价值与",
-     "source": "东方财富股票",
-     "zh": "煤炭板块走强，煤炭ETF国泰（515220）标的指数收涨1.95%"
-    },
-    {
-     "title": "外交部回应联合国安理会讨论美国武力打击古巴",
-     "link": "https://finance.eastmoney.com/news/1345,202612303967947154.html",
-     "pubDate": "Wed, 30 Dec 2026 15:14:53 +0800",
-     "summary": "12月30日，外交部发言人毛宁主持例行记者会。有记者提问：我们注意到29日联合国安理会召开了紧急公开会，讨论美国武力打击古巴的问题，请问中方对此有何评论？ 对此，毛宁表示，中国代表在会上全面阐述了中方立场。我想强调，中方支持古巴维护独立自主，谋求发展进步的正义事业，支持古巴走符合本国国情的发展道路。滥用武力只会打开潘多拉的盒子，丛林法则损害的是全人类的共同利益。中方敦促美方正视国际社会的强烈呼声，避免紧张局势进一步升级，回到对话协商的正确轨道上来。 （文章来源：央视新闻客户端）",
-     "source": "东方财富股票",
-     "zh": "外交部回应联合国安理会讨论美国武力打击古巴"
-    },
-    {
-     "title": "金融板块持续走强，金融ETF国泰（510230）标的指数收涨1.29%，近20日吸金超6300万元",
-     "link": "https://stock.eastmoney.com/news/11622,202612303967952092.html",
-     "pubDate": "Wed, 30 Dec 2026 15:14:53 +0800",
-     "summary": "12月30日，A股三大指数涨跌不一，上证指数收涨0.59%，深证成指收涨0.06%，创业板指收跌0.19%。 金融板块全天表现亮眼 ，发挥了良好的压舱石作用，金融ETF国泰（510230）标的指数表现强势，单日收涨1.29%。 资金流向方面，金融板块近期持续受到市场中长期资金的青睐。最新数据显示，金融ETF国泰（510230） 近20日资金净流入达6396.61万元 ，反映出在复杂的宏观市场环境与震荡行情下，资金对于估值处于历史相对低位、股息率具备较强吸引力的大金融资产展现出积极的配置意愿。 从板块配置价值来看，金融行业整体具备较强的防御属性与顺周期弹性。当前在无风险利率中枢下行的背景下，以 ",
-     "source": "东方财富股票",
-     "zh": "金融板块持续走强，金融ETF国泰（510230）标的指数收涨1.29%，近20日吸金超6300万元"
-    },
-    {
-     "title": "标的指数收涨2%！交运板块走强，交运ETF国泰（561320）近20日获资金净流入",
-     "link": "https://stock.eastmoney.com/news/11622,202612303967951992.html",
-     "pubDate": "Wed, 30 Dec 2026 15:14:53 +0800",
-     "summary": "12月30日，A股市场主要指数多数收涨。截至收盘，上证指数收涨0.59%，深证成指收涨0.06%，创业板指收跌0.19%。 交通运输 板块表现亮眼， 交运ETF国泰（561320）标的指数收涨2.00% 。 资金流向方面， 交通运输 板块持续受到市场资金的青睐。最新数据显示，交运ETF国泰 近20日资金净流入290.31万元 ，反映出资金对交运板块核心资产中长期配置价值的关注。 从行业板块投资价值来看，在全球贸易与宏观格局多变的背景下，供应链安全性与有效运力价值日益凸显。 关于 交通运输 行业的后续展望与布局主线， 中金公司 认为，受全球地缘因素多变、主要海运咽喉要道受阻和 港口 产能瓶颈影响",
-     "source": "东方财富股票",
-     "zh": "标的指数收涨2%！交运板块走强，交运ETF国泰（561320）近20日获资金净流入"
-    },
-    {
-     "title": "中方宣布：弗罗斯塔多蒂尔，将访华",
-     "link": "https://finance.eastmoney.com/news/1959,202612303967948123.html",
-     "pubDate": "Wed, 30 Dec 2026 15:13:05 +0800",
-     "summary": "外交部网站12月30日消息，外交部发言人宣布： 应国务院总理李强邀请，冰岛总理弗罗斯塔多蒂尔将于2027年1月5日至11日对中国进行正式访问。 （文章来源：政事儿）",
-     "source": "东方财富股票",
-     "zh": "中方宣布：弗罗斯塔多蒂尔，将访华"
     },
     {
      "title": "当AI进入工作流，管理者更要讲清什么最重要",
@@ -2186,28 +2186,12 @@ window.INDUSTRY_DATA = {
      "zh": "房车从小众爱好走向大众消费"
     },
     {
-     "title": "【风口研报】国补首纳“购新”!宁德时代中试线获批  新能源电池迎“需求+技术”双击风口",
-     "link": "https://finance.eastmoney.com/news/1345,202612303967945038.html",
-     "pubDate": "Wed, 30 Dec 2026 15:10:00 +0800",
-     "summary": "A股主要指数今日涨跌不一，截止收盘，沪指涨0.59%，收报3583.57点；深证成指涨0.06%，收报10324.18点；创业板指跌0.19%，收报2195.34点；科创综指跌1.03%，收报1396.35点。沪深京三市成交额1.26万亿，较昨日放量861亿。行业板块涨少跌多， 稀土 、 小金属 、 航运港口 、 核力发电 板块涨幅居前， 机器人 、 军工 电子 、 通用设备 、 消费电子 、 汽车零部件 板块跌幅居前。个股方面，上涨股票数量接近1400只，近50只股票涨停。 国补首次新增 新能源 车\"购新\"补贴， 汽车 消费政策全面向 新能源 倾斜。12月29日晚间，国家发展改革委和财政部联",
-     "source": "东方财富资讯",
-     "zh": "【风口研报】国补首纳“购新”!宁德时代中试线获批  新能源电池迎“需求+技术”双击风口"
-    },
-    {
      "title": "联想凌拓：锚定AI规模化时代，构建下一代数据基础设施",
      "link": "http://www.eeo.com.cn/2026/1230/1145940.shtml",
      "pubDate": "Wed, 30 Dec 2026 15:06:37 +0800",
      "summary": "随着生成式AI逐步渗透产业，企业AI应用正从试点验证走向规模化的拐点。从单纯存储硬件，升级为“存储+数据治理+算存协同+生态服务”的完整体系，联想凌拓正以“从存储到AI就绪”回应产业落地的真实挑战。",
      "source": "经济观察网",
      "zh": "联想凌拓：锚定AI规模化时代，构建下一代数据基础设施"
-    },
-    {
-     "title": "沪指收盘涨0.59% 小金属与航运港口板块涨幅居前",
-     "link": "https://finance.eastmoney.com/news/1345,202612303967931454.html",
-     "pubDate": "Wed, 30 Dec 2026 15:00:51 +0800",
-     "summary": "A股主要指数今日涨跌不一，截止收盘，沪指涨0.59%，收报3583.57点；深证成指涨0.06%，收报10324.18点；创业板指跌0.19%，收报2195.34点；科创综指跌1.03%，收报1396.35点。沪深京三市成交额1.26万亿，较昨日放量861亿。 行业板块涨少跌多，稀土、小金属、航运港口、核力发电板块涨幅居前，机器人、军工电子、通用设备、消费电子、汽车零部件板块跌幅居前。 个股方面，上涨股票数量接近1400只，近50只股票涨停。红利股表现活跃，中国外运、交通银行、青岛港、瀚蓝环境、长沙银行、成都银行、华新建材均创历史新高；固态电池概念盘中异动，鼎胜新材、丰元股份、龙蟠科技涨停，海",
-     "source": "东方财富资讯",
-     "zh": "沪指收盘涨0.59% 小金属与航运港口板块涨幅居前"
     },
     {
      "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
@@ -2250,14 +2234,6 @@ window.INDUSTRY_DATA = {
      "zh": "韩国阻止 Naver 以 $11.34B 收购加密货币交易所 Upbit 的母公司 Dunamu"
     },
     {
-     "title": "国家中小企业发展基金二期成立",
-     "link": "https://finance.eastmoney.com/news/1345,202612303967910416.html",
-     "pubDate": "Wed, 30 Dec 2026 14:39:51 +0800",
-     "summary": "12月30日，国家中小企业发展基金（以下简称“基金”）二期成立大会在北京举行。工业和信息化部总经济师高东升出席大会并致辞。 国家中小企业发展基金是依据《中小企业促进法》，由国务院批准设立的国家级母基金，旨在发挥财政资金引导带动作用，吸引社会资本扩大中小企业股权投资规模。自2020年6月设立以来，基金聚焦服务国家战略，坚持专业化管理、市场化运营，引领示范带动社会资本“投早、投小、投长期、投硬科技”，投资支持了大量 专精特新 中小企业，在构建中小企业长期投资生态、促进 专精特新 发展等方面取得良好成效。截至2026年11月底，基金首期已设立46支子基金，认缴规模超过1200亿元，投资项目数量超过2",
-     "source": "东方财富资讯",
-     "zh": "国家中小企业发展基金二期成立"
-    },
-    {
      "title": "越南将于1月5日起开放加密货币市场和比特币交易",
      "link": "https://wallstreetcn.com/articles/3789206",
      "pubDate": "Wed, 30 Dec 2026 14:39:05 +0800",
@@ -2272,14 +2248,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Meta 的 Alexandr Wang 在泄露有关人工智能将在商业上超越人类的言论后道歉"
-    },
-    {
-     "title": "闪崩44% 3天跌超80%！港股深演智能 发生了什么？",
-     "link": "https://hk.eastmoney.com/news/11223,202612303967909918.html",
-     "pubDate": "Wed, 30 Dec 2026 14:36:00 +0800",
-     "summary": "12月30日，港股 深演智能 （02723）盘中再度跌超44%，本周连续3个交易日 累计跌幅超80% 。而此前一周，该股刚刚 大涨245% 。 资料显示， 深演智能 主要从事提供营销服务。该公司主要通过旗下两个平台AlphaDesk和AlphaData分别提供智能广告投放服务和智能数据管理业务。 12月29日， 深演智能 在港交所公告称，计划根据一般授权在港交所公开市场回购H股， 回购总金额上限为2亿港元 ，回购股份数量不超过股份拆细前已发行股份总数的10%，即股份拆细后不超过9067.92万股。 （文章来源：证券时报）",
-     "source": "东方财富资讯",
-     "zh": "闪崩44% 3天跌超80%！港股深演智能 发生了什么？"
     },
     {
      "title": "Oracle to secure up to $15.7B from Broadcom for OpenAI's Jalapeño chips - report",
@@ -2304,14 +2272,6 @@ window.INDUSTRY_DATA = {
      "summary": "本报讯 （记者金婉霞）12月29日，上海峰飞航空科技有限公司（以下简称“峰飞航空”）旗下V2000CG凯瑞鸥在中国香港梅窝完成公开飞行演示。这是香港首次2吨级无人驾驶电动垂直起降航空器（eVTOL）公开飞行展示，也是香港特别行政区政府低空经济“监管沙盒X”试点项目取得的阶段性进展。 据悉，“监管沙盒X”是香港特别行政区政府在原有“监管沙盒”基础上推出的深化试点项目，聚焦技术要求更高、运行环境更复杂的低空应用场...",
      "source": "经济观察网",
      "zh": "峰飞航空在中国香港完成2吨级eVTOL公开飞行"
-    },
-    {
-     "title": "告别“卖铲人”神话？华尔街预言：明年AI赢家要变",
-     "link": "https://stock.eastmoney.com/news/1768,202612303967881866.html",
-     "pubDate": "Wed, 30 Dec 2026 14:11:09 +0800",
-     "summary": "在连续多年重仓押注AI基础设施建设企业之后，不少华尔街投资人正准备在2027年打破原有的思维定式——他们中的一些人正将目光投向科技板块之外，积极寻找那些能够借助AI削减成本、提升生产率并增厚利润的实体企业。 当然，随着市场焦点逐步从主导本轮AI浪潮的“卖铲人”转向最能从技术落地中获益的“应用者”，精准挖掘赢家的难度也将随之加大。 “未来 人工智能 的最大赢家可能并非技术开发者，而是那些能够利用 人工智能 切实降低成本的、劳动密集型且利润微薄的企业——例如餐馆、 酒店 和旅游业。在低利润率的商业模式中，利润率的提升哪怕只有几个百分点，也能产生巨大影响，”Aptus Capital Advisor",
-     "source": "东方财富资讯",
-     "zh": "告别“卖铲人”神话？华尔街预言：明年AI赢家要变"
     },
     {
      "title": "十个月新高！茅台股价重回“924”高位，高盛看好渠道改革：非标酒一季度销售有望加速",
@@ -2352,6 +2312,46 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "由于中美新的科技限制和美国期货稳定，亚洲股市出现分化"
+    },
+    {
+     "title": "A股三大股指午后拉升翻红，双创指数齐涨，宁德时代市值重回万亿，恒指涨超1%，科网股普涨",
+     "link": "https://wallstreetcn.com/articles/3789187",
+     "pubDate": "Wed, 30 Dec 2026 13:42:20 +0800",
+     "summary": "中字头个股逆势走强，此前，国务院国资委将指导中央企业进一步深化落实《关于支持中央企业控股上市公司股票回购增持的意见》，将股票回购注销作为市值管理的重要工具和长期性基础性投资者回报安排，在央企控股上市公司股价非理性下跌等情况下积极增持股票。 12月30日，A股午后快速走高，三大股指集体翻红，创业板此前一度跌1%，光模块、电路板、光纤等AI硬件股反弹，带动科创综指、科创50拉升转涨，AI安全、网络安全概念股继续活跃，电池产业链反弹，央企、海运、保险等板块走强。物理AI、机器人、CRO等概念股承压。 港股早盘冲高回落，恒指、恒科指一度均涨超1%，权重科网股多数上涨，CPO、光纤、芯片半导体等科技股普",
+     "source": "华尔街见闻",
+     "zh": "A股三大股指午后拉升翻红，双创指数齐涨，宁德时代市值重回万亿，恒指涨超1%，科网股普涨"
+    },
+    {
+     "title": "Valion Bio files Form S-1 for resale of up to 25M shares by Tumim Stone Capital",
+     "link": "https://seekingalpha.com/news/4687385-valion-bio-files-form-s-1-for-resale-of-up-to-25m-shares-by-tumim-stone-capital?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 30 Dec 2026 00:32:39 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Valion Bio 提交表格 S-1，要求 Tumim Stone Capital 转售最多 2500 万股股票"
+    },
+    {
+     "title": "美元兑日元突发跳水！是日本央行“突袭”还是年末平仓潮？",
+     "link": "https://wallstreetcn.com/articles/3789198",
+     "pubDate": "Wed, 30 Dec 2026 13:18:02 +0800",
+     "summary": "美元兑日元年末突然下挫，市场猜测日本当局进行了汇率问询，但交易员年末清仓是可能性更高的解释，日元能否持续走强仍待验证。 美元兑日元直线走低，日内跌约0.4%，现报162.29。据彭博的Mark Cranfield分析， 在市场猜测日本当局询价之际，这轮下跌更可能源于外汇交易员了结头寸，对许多人而言，这可能是2026年的最后一个交易时段。 即使官方确实采取了行动，日本官员也可能要在很久之后才会确认。这意味着市场短期内难以获得明确答案。 对投资者而言，关键在于跌势能否延续。Cranfield指出，美元兑日元需跌破9月以来的上升趋势线（约161.20），才可能形成可持续的下行走势。 跳水之谜：平仓解",
+     "source": "华尔街见闻",
+     "zh": "美元兑日元突发跳水！是日本央行“突袭”还是年末平仓潮？"
+    },
+    {
+     "title": "What drives Cuba’s economy?",
+     "link": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
+     "pubDate": "Wed, 30 Dec 2026 05:00:24 GMT",
+     "summary": "Washington pulls Havana more tightly into its own orbit while seeking to sever the island’s connections to other nations",
+     "source": "Financial Times",
+     "zh": "古巴经济的动力是什么？"
+    },
+    {
+     "title": "Rubio and the political perils of Trump’s Cuba offensive",
+     "link": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5?syn-25a6b1a6=1",
+     "pubDate": "Wed, 30 Dec 2026 05:00:23 GMT",
+     "summary": "US secretary of state’s decades-long campaign against regime could complicate campaign for presidency in 2028",
+     "source": "Financial Times",
+     "zh": "卢比奥和特朗普攻势古巴的政治危险"
     }
    ]
   },

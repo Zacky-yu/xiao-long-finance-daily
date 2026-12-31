@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2027/1/1 06:34:22",
+ "generated_at": "2027/1/1 06:51:52",
  "recent_days": 7,
  "industries": [
   {
@@ -1122,14 +1122,6 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
-     "title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
-     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
-     "pubDate": "Thu, 31 Dec 2026 22:26:38 +0000",
-     "summary": "December aboard the International Space Station was expected to wind down with routine cargo unpacking,… The post Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December"
-    },
-    {
      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
      "pubDate": "Thu, 31 Dec 2026 17:00:05 +0000",
@@ -1242,14 +1234,6 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Commercial Deep Space"
     },
     {
-     "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
-     "link": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
-     "pubDate": "Tue, 29 Dec 2026 22:41:56 +0000",
-     "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed… The post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space"
-    },
-    {
      "title": "Successful spacewalk complete; replacement coolant pump up and running",
      "link": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
      "pubDate": "Tue, 29 Dec 2026 22:00:53 +0000",
@@ -1274,14 +1258,6 @@ window.INDUSTRY_DATA = {
      "zh": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force"
     },
     {
-     "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
-     "pubDate": "Tue, 29 Dec 2026 17:03:20 +0000",
-     "summary": "The final days of 2026 will see a quiet launch manifest, with only three launches… The post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027"
-    },
-    {
      "title": "Top 5 of 2026: Satcom",
      "link": "https://payloadspace.com/top-5-of-2026-satcom/",
      "pubDate": "Tue, 29 Dec 2026 13:30:00 +0000",
@@ -1290,28 +1266,12 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Satcom"
     },
     {
-     "title": "Avio’s Vega C launches all-Italian radar constellation",
-     "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
-     "pubDate": "Mon, 28 Dec 2026 16:38:40 +0000",
-     "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Avio’s Vega C launches all-Italian radar constellation"
-    },
-    {
      "title": "Top 5 of 2026: Nuclear",
      "link": "https://payloadspace.com/top-5-of-2026-nuclear/",
      "pubDate": "Mon, 28 Dec 2026 13:30:00 +0000",
      "summary": "A lunar economy only works if the hardware sent to the Moon can operate for more than 14 days of lunar sunshine at a time. That’s where nuclear power comes in. The post Top 5 of 2026: Nuclear appeared first on Payload .",
      "source": "Payload",
      "zh": "Top 5 of 2026: Nuclear"
-    },
-    {
-     "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
-     "link": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
-     "pubDate": "Mon, 28 Dec 2026 04:44:00 +0000",
-     "summary": "NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "SLS Short Stack primed for 39B testing ahead of Artemis III"
     },
     {
      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
@@ -1562,6 +1522,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Open Problems in History",
+     "link": "https://historyproblems.com/about",
+     "pubDate": "Thu, 31 Dec 2026 22:28:34 +0000",
+     "summary": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Open Problems in History"
+    },
+    {
+     "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+     "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+     "pubDate": "Thu, 31 Dec 2026 22:05:10 +0000",
+     "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 16 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Honest errors or fraud? AI audits of scientific papers raise host of questions"
+    },
+    {
      "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
      "link": "https://www.techmeme.com/261231/p22#a261231p22",
      "pubDate": "Thu, 31 Dec 2026 16:40:01 -0500",
@@ -1581,7 +1557,7 @@ window.INDUSTRY_DATA = {
      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
      "link": "https://twitter.com/thdxr/status/2138493207973376212",
      "pubDate": "Thu, 31 Dec 2026 21:12:35 +0000",
-     "summary": "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 110 # Comments: 47",
+     "summary": "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 154 # Comments: 64",
      "source": "Hacker News",
      "zh": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario"
     },
@@ -1605,7 +1581,7 @@ window.INDUSTRY_DATA = {
      "title": "Grok 5",
      "link": "https://spacexsi.com/news/grok-5",
      "pubDate": "Thu, 31 Dec 2026 20:43:39 +0000",
-     "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 363 # Comments: 276",
+     "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 409 # Comments: 298",
      "source": "Hacker News",
      "zh": "Grok 5"
     },
@@ -1613,7 +1589,7 @@ window.INDUSTRY_DATA = {
      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
      "pubDate": "Thu, 31 Dec 2026 20:11:10 +0000",
-     "summary": "Article URL: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf Comments URL: https://news.ycombinator.com/item?id=51138194 Points: 34 # Comments: 5",
+     "summary": "Article URL: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf Comments URL: https://news.ycombinator.com/item?id=51138194 Points: 36 # Comments: 6",
      "source": "Hacker News",
      "zh": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)"
     },
@@ -1642,28 +1618,12 @@ window.INDUSTRY_DATA = {
      "zh": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)"
     },
     {
-     "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
-     "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-     "pubDate": "Thu, 31 Dec 2026 19:27:22 +0000",
-     "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 83 # Comments: 32",
-     "source": "Hacker News",
-     "zh": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation"
-    },
-    {
      "title": "Humans will walk on the Moon again before HS2 is finished",
      "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
      "pubDate": "Thu, 31 Dec 2026 19:26:24 +0000",
-     "summary": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 56 # Comments: 48",
+     "summary": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 61 # Comments: 54",
      "source": "Hacker News",
      "zh": "Humans will walk on the Moon again before HS2 is finished"
-    },
-    {
-     "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-     "link": "https://orlp.net/blog/anchorsort/",
-     "pubDate": "Thu, 31 Dec 2026 19:20:25 +0000",
-     "summary": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 65 # Comments: 11",
-     "source": "Hacker News",
-     "zh": "Anchorsort: Simple Stable In-Place O(n log n) Sorting"
     },
     {
      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
@@ -1730,6 +1690,14 @@ window.INDUSTRY_DATA = {
      "zh": "The next wave of fusion power startups promises to do it cheaper and faster"
     },
     {
+     "title": "暴跌 30.7%：信通院报告 2026 年 11 月国内手机出货量遇冷，厂商集体按下“减速键”",
+     "link": "https://www.ithome.com/1/050/670.htm",
+     "pubDate": "Thu, 31 Dec 2026 16:00:48 GMT",
+     "summary": "IT之家 1 月 1 日消息，中国信通院发布 2026 年 11 月国内手机市场运行分析报告： 出货量 2090.3 万部，同比下降 30.7%，其中，5G 手机 1927.0 万部，同比下降 30.2% ，占同期手机出货量的 92.2%。 国内手机市场总体情况 2026 年 1-11 月，国内市场手机出货量 2.39 亿部，同比下降 15.2%，其中，5G 手机 2.17 亿部，同比下降 11.0%，占同期手机出货量的 90.9%。IT之家附上相关截图如下： ▲ 国内手机市场出货量及 5G 手机占比 2026 年 11 月，国内手机上市新机型 13 款，同比下降 58.1%，其中 5G 手机",
+     "source": "IT之家",
+     "zh": "暴跌 30.7%：信通院报告 2026 年 11 月国内手机出货量遇冷，厂商集体按下“减速键”"
+    },
+    {
      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
      "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
      "pubDate": "Thu, 31 Dec 2026 16:00:00 +0000",
@@ -1776,14 +1744,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 31 日消息，借助开源工具 nv-uefi-unlocker，GitHub 用户 ZuzeTt 于当地时间 12 月 31 日提交了首个 TU106 版 GTX 1650 的解锁报告。 他成功将这款原本只有 896 个 CUDA 核心的 GPU 恢复了完整的 TU106 配置，使其 CUDA 核心增至 2304 个，同时激活了“RTX”显卡才有的 RT 核心与 Tensor 核心，整体规格直接提升到 RTX 2070 级别，《赛博朋克 2077》游戏帧率达到解锁前的 3.54 倍之高。 ZuzeTt 使用的是 NV UEFI Unlocker 最新 v2.3.0-rc7 实",
      "source": "IT之家",
      "zh": "英伟达 GTX 1650 显卡上演“开核”奇迹：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070"
-    },
-    {
-     "title": "苹果 9500 万美元 Siri 隐私和解案启动第二轮赔付：每人普遍不足 10 美元",
-     "link": "https://www.ithome.com/1/050/664.htm",
-     "pubDate": "Thu, 31 Dec 2026 15:11:12 GMT",
-     "summary": "IT之家 12 月 31 日消息，据外媒 9to5Mac 于美国太平洋时间 12 月 31 日报道，继今年早些时候完成首轮赔付后， 苹果 9,500 万美元 （IT之家注：现汇率约合 6.34 亿元人民币） Siri 隐私和解案今天开始向符合条件的美国用户发放第二轮较小金额的和解金 。 报道称，如果美国用户在银行账户中看到来自“Lopez Voice Asst”的入账记录，即对应这笔针对 2025 年 Siri 隐私和解协议的二次打款。 IT之家回顾事件背景了解到，2019 年的一项诉讼指控苹果对 Siri 交互进行了“非法且故意的录音”。苹果否认所有不当行为，但最终同意支付 9,500 万美",
-     "source": "IT之家",
-     "zh": "苹果 9500 万美元 Siri 隐私和解案启动第二轮赔付：每人普遍不足 10 美元"
     },
     {
      "title": "4chan 全站限制色情内容",
@@ -2082,6 +2042,70 @@ window.INDUSTRY_DATA = {
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "Trump hikes Canada auto tariffs to 35%",
+     "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "pubDate": "Thu, 31 Dec 2026 22:42:42 GMT",
+     "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+     "source": "CNBC",
+     "zh": "Trump hikes Canada auto tariffs to 35%"
+    },
+    {
+     "title": "Trump to hit Canadian cars and parts with 35% tariff",
+     "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+     "pubDate": "Thu, 31 Dec 2026 22:40:48 GMT",
+     "summary": "President’s decision to increase import taxes on autos and parts will heap fresh pressure on supply chains",
+     "source": "Financial Times",
+     "zh": "Trump to hit Canadian cars and parts with 35% tariff"
+    },
+    {
+     "title": "美股2026年最后一个交易日收盘：三大指数四连跌；Anthropic暴跌超5%；半导体、存储芯片又遭挫，闪迪跌超2%；黄金股多数上涨，铜业爆发",
+     "link": "https://finance.eastmoney.com/news/1354,202701013969625965.html",
+     "pubDate": "Fri, 01 Jan 2027 06:38:15 +0800",
+     "summary": "美东时间周四（2026年12月31日），美股以四连跌结束2026年交易。 截至2026年12月美股最后一个交易日收盘，道指跌0.88%报49520.78点，标普500指数跌0.9%报7265.61点，纳指跌0.96%报24493.17点。2026年， 道指涨3.03%，标普500指数涨6.14%，纳指涨5.38% 。 盘面上， 美国 铜 关税落地刺激 铜 业股大涨 ，Trekor Metals涨超24%，Hudbay Minerals涨超13%，Ero Copper涨超5%， 泰克资源 、 南方铜业 超4%。 大型科技股多数收跌， 特斯拉 涨0.63%，谷歌跌0.28%，脸书跌0.29%， 亚",
+     "source": "东方财富股票",
+     "zh": "美股2026年最后一个交易日收盘：三大指数四连跌；Anthropic暴跌超5%；半导体、存储芯片又遭挫，闪迪跌超2%；黄金股多数上涨，铜业爆发"
+    },
+    {
+     "title": "一张图看懂2026年环球资产表现：油气价格飙升、美元强势回归、黄金黯然失色",
+     "link": "https://finance.eastmoney.com/news/11142,202701013969625647.html",
+     "pubDate": "Fri, 01 Jan 2027 06:32:37 +0800",
+     "summary": "财联社1月1日讯（编辑牛占林） 地缘冲突、 人工智能 (AI)投资热潮与货币政策转向交织，2026年全球资本市场经历了剧烈的行情切换。 从年初AI产业链带动亚洲股市狂飙，到中东战事推升能源价格，再到年末投资者重新审视AI资本开支、美国关税政策冲击 工业金属 市场，全球资产在多重变量的拉扯下走出截然不同的轨迹。 全球股市：日韩领跑，欧洲跑赢美股，AI交易从狂热走向分化 2026年全球股市并未延续此前由美国科技巨头主导的单边行情。日韩市场表现突出，欧洲传统行业展现韧性，而美股虽然维持上涨，却明显失去了过去几年的领跑优势。 日本日经225指数全年上涨21.3%，成为表现最好的主要发达市场股指之一。日",
+     "source": "东方财富股票",
+     "zh": "一张图看懂2026年环球资产表现：油气价格飙升、美元强势回归、黄金黯然失色"
+    },
+    {
+     "title": "哥伦比亚将于1月1日将汽油价格上调10.8%",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969625819.html",
+     "pubDate": "Fri, 01 Jan 2027 06:29:05 +0800",
+     "summary": "哥伦比亚将于1月1日将汽油价格上调10.8%，柴油价格上调2.8%。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "哥伦比亚将于1月1日将汽油价格上调10.8%"
+    },
+    {
+     "title": "美国能源信息署：10月份美国石油总需求环比下降0.2%",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969625762.html",
+     "pubDate": "Fri, 01 Jan 2027 06:28:10 +0800",
+     "summary": "美国能源信息署：10月份美国石油总需求环比下降0.2%，即每日减少3.9万桶，降至每日2057万桶，9月份为每日2061万桶。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国能源信息署：10月份美国石油总需求环比下降0.2%"
+    },
+    {
+     "title": "就在下周，坐飞机要便宜了！",
+     "link": "https://finance.eastmoney.com/news/1350,202701013969624432.html",
+     "pubDate": "Fri, 01 Jan 2027 06:25:42 +0800",
+     "summary": "记者从多家航空公司获悉，自2027年1月5日0时起销售的中国内地航线客票，燃油附加费将下调。 下调后的具体标准为：800公里（含）以下航线每航段50元，800公里以上航线每航段90元。婴儿旅客免收燃油附加费，儿童、革命伤残军人、因公致残人民警察客票燃油附加费减半收取。 据悉，对比现行燃油附加费标准，800公里（含）以下航段将下调30元，800公里以上航段将下调60元。 （文章来源：央视财经）",
+     "source": "东方财富股票",
+     "zh": "就在下周，坐飞机要便宜了！"
+    },
+    {
+     "title": "据美国财经媒体Semafor：人工智能实验室根据白宫协议聘请外部安全审计机构",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969624697.html",
+     "pubDate": "Fri, 01 Jan 2027 06:25:01 +0800",
+     "summary": "据美国财经媒体Semafor： 人工智能 实验室根据白宫协议聘请外部安全审计机构。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "据美国财经媒体Semafor：人工智能实验室根据白宫协议聘请外部安全审计机构"
+    },
+    {
      "title": "特朗普将加拿大汽车关税提高至35%，赴美扩产可享10%优惠税率",
      "link": "https://wallstreetcn.com/articles/3789351",
      "pubDate": "Fri, 01 Jan 2027 06:21:18 +0800",
@@ -2114,14 +2138,6 @@ window.INDUSTRY_DATA = {
      "zh": "MindWalk Holdings receives Nasdaq notice over minimum bid price deficiency"
     },
     {
-     "title": "Trump hikes Canada auto tariffs to 35%",
-     "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-     "pubDate": "Thu, 31 Dec 2026 22:06:02 GMT",
-     "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-     "source": "CNBC",
-     "zh": "Trump hikes Canada auto tariffs to 35%"
-    },
-    {
      "title": "布油盘中涨超7%！特朗普被曝考虑再次大规模打击伊朗，后称尚未决定动武",
      "link": "https://wallstreetcn.com/articles/3789298",
      "pubDate": "Fri, 01 Jan 2027 06:00:39 +0800",
@@ -2130,60 +2146,12 @@ window.INDUSTRY_DATA = {
      "zh": "布油盘中涨超7%！特朗普被曝考虑再次大规模打击伊朗，后称尚未决定动武"
     },
     {
-     "title": "挪威将担任2027年欧安组织轮值主席国",
-     "link": "https://finance.eastmoney.com/news/1959,202701013969618862.html",
-     "pubDate": "Fri, 01 Jan 2027 06:00:00 +0800",
-     "summary": "挪威外交部12月31日发表声明说，欧洲安全与合作组织（欧安组织）57个成员国当天达成共识，同意由挪威担任2027年轮值主席国。 声明说，挪威将于2027年1月1日正式接任欧安组织轮值主席国，挪威外交大臣艾德将担任该组织轮值主席。阿塞拜疆、奥地利和亚美尼亚将分别担任2028年、2029年和2030年该组织轮值主席国。 艾德表示，在国际合作面临诸多挑战的背景下，确保欧安组织稳定运行十分重要。欧洲需要能够跨越分歧、开展对话的平台，这对未来政治解决乌克兰危机尤为重要。 欧安组织的决定必须由所有成员国达成一致才能通过。俄罗斯和乌克兰同为欧安组织成员国，自乌克兰危机2022年升级以来，欧安组织内部陷入严重",
-     "source": "东方财富股票",
-     "zh": "挪威将担任2027年欧安组织轮值主席国"
-    },
-    {
-     "title": "以人民利益丈量社会进步",
-     "link": "https://finance.eastmoney.com/news/11790,202701013969619931.html",
-     "pubDate": "Fri, 01 Jan 2027 05:58:01 +0800",
-     "summary": "当新年的第一缕曙光洒向大地，我们挥别2026，迎来了2027。 2026年，世界百年变局加速演进，动荡与变化交织出了这一年全球的时间线。我们正见证着旧时代的远去，也亲历着一个新时代的到来。2026年中国继续稳健前行，进入经济转型发展的关键时期。在充满不确定性的全球环境中，这份稳定难能可贵。 这一年，我们扬帆启序， 实现“十五五”良好开局 。2026年，中国经济动能向新、结构向优态势更趋明显。以高端制造、数智经济、现代服务为代表的新动能对经济增长的贡献率上升，新质生产力引领带动作用增强。 这一年，我们敞开大门， 以开放之姿展大国形象 。外国游客的镜头传递出美丽真实的中国；时隔12年，中国再次担任",
-     "source": "东方财富股票",
-     "zh": "以人民利益丈量社会进步"
-    },
-    {
      "title": "Arbor Realty Trust gets non-compliance notice from NYSE",
      "link": "https://seekingalpha.com/news/4687879-arbor-realty-trust-gets-non-compliance-notice-from-nyse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 31 Dec 2026 16:57:51 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Arbor Realty Trust gets non-compliance notice from NYSE"
-    },
-    {
-     "title": "市场消息：Meta与得克萨斯州就剑桥分析相关案件达成和解",
-     "link": "https://stock.eastmoney.com/news/1611,202701013969619616.html",
-     "pubDate": "Fri, 01 Jan 2027 05:49:18 +0800",
-     "summary": "市场消息：Meta与得克萨斯州就剑桥分析相关案件达成和解，和解金额为1.5亿美元。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "市场消息：Meta与得克萨斯州就剑桥分析相关案件达成和解"
-    },
-    {
-     "title": "乌克兰总统泽连斯基表示 乌克兰正与美国谈判 以接收100架F-16战机",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969619720.html",
-     "pubDate": "Fri, 01 Jan 2027 05:46:29 +0800",
-     "summary": "乌克兰总统泽连斯基表示，乌克兰正与美国谈判，以接收100架F-16战机。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "乌克兰总统泽连斯基表示 乌克兰正与美国谈判 以接收100架F-16战机"
-    },
-    {
-     "title": "白宫发布关于加拿大汽车关税的情况说明 确认将加拿大汽车关税提高至35%",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969619488.html",
-     "pubDate": "Fri, 01 Jan 2027 05:44:49 +0800",
-     "summary": "白宫发布关于加拿大 汽车 关税的情况说明，确认将加拿大 汽车 关税提高至35%。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "白宫发布关于加拿大汽车关税的情况说明 确认将加拿大汽车关税提高至35%"
-    },
-    {
-     "title": "美国电力公司Xcel Energy签下20年期数据中心供电协议 涉及约80亿美元新增投资",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969618577.html",
-     "pubDate": "Fri, 01 Jan 2027 05:44:18 +0800",
-     "summary": "美国电力 公司Xcel Energy本月与一家超大规模计算服务商签署了为期20年的供电协议，将为其AI 数据中心 供电，涉及约80亿美元的新增资本投资。该项目将配套新增约4.4吉瓦（440万千瓦）发电能力，其中约3吉瓦来自Xcel Energy自有发电设施，其余约1.4吉瓦将通过与其他发电商签订购电协议获得。公司预计于2027年就供电协议及配套发电项目申请监管批准，尚未披露客户名称、项目所在地及合同总金额。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国电力公司Xcel Energy签下20年期数据中心供电协议 涉及约80亿美元新增投资"
     },
     {
      "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
@@ -2226,14 +2194,6 @@ window.INDUSTRY_DATA = {
      "zh": "美国总统特朗普将加拿大汽车关税设定为35%"
     },
     {
-     "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
-     "link": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
-     "pubDate": "Thu, 31 Dec 2026 21:18:51 GMT",
-     "summary": "Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025.",
-     "source": "CNBC",
-     "zh": "Trump taps EPA boss Lee Zeldin for acting UN ambassador"
-    },
-    {
      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
      "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
      "pubDate": "Thu, 31 Dec 2026 21:18:13 GMT",
@@ -2242,20 +2202,20 @@ window.INDUSTRY_DATA = {
      "zh": "FAA strikes deal for potential stake in AI firm Air Space Intelligence"
     },
     {
+     "title": "全球市场：美股三大指数全年涨幅创四年来最小 英伟达全年累跌超27%",
+     "link": "https://stock.eastmoney.com/news/11784,202701013969613635.html",
+     "pubDate": "Fri, 01 Jan 2027 05:15:25 +0800",
+     "summary": "美股市场： 美股三大指数12月31日收盘全线下跌。截至收盘，道琼斯工业平均指数比前一交易日下跌441.73点，收于49520.78点，跌幅为0.88%，12月累跌2.56%，2026年累涨3.03%； 标准普尔 500种股票指数下跌65.83点，收于7265.61点，跌幅为0.9%，12月累跌1.08%，2026年累涨6.14%； 纳斯达克 综合 指数下跌236.65点，收于24493.17点，跌幅为0.96%，12月累涨0.06%，2026年累涨5.38%。三大指数涨幅创近四年来最小。受元旦假期影响，美国股市将于当地时间2027年1月1日(星期五)休市一天，1月4日(星期一)恢复交易。 七巨",
+     "source": "东方财富资讯",
+     "zh": "全球市场：美股三大指数全年涨幅创四年来最小 英伟达全年累跌超27%"
+    },
+    {
      "title": "US stocks post slim gains in worst year since 2022",
      "link": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
      "pubDate": "Thu, 31 Dec 2026 21:03:17 GMT",
      "summary": "Rising interest rates and worries over AI spending have brought a storming rally to a screeching halt",
      "source": "Financial Times",
      "zh": "US stocks post slim gains in worst year since 2022"
-    },
-    {
-     "title": "美股三大指数集体收跌 Anthropic跌超5%",
-     "link": "https://finance.eastmoney.com/news/1345,202612313969517236.html",
-     "pubDate": "Fri, 01 Jan 2027 05:00:11 +0800",
-     "summary": "美东时间周四，美股三大指数集体下跌，截至收盘，道指跌0.88%，纳指跌0.96%，标普500指数跌0.90%，今年道指累涨3.03%，纳指累涨5.38%，标普500指数累涨6.14%。 热门科技股普跌， Anthropic 跌超5%， 美光科技 、Arm、 闪迪 跌超2%， 微软 、 英伟达 、 博通 跌超1%。 贵金属 、金属与采矿涨幅居前，航空服务、邮轮、旅游服务跌幅居前， 捷蓝航空 跌超13%， 挪威邮轮 跌超5%， 嘉年华邮轮 跌4%， 美国航空 、 达美航空 、美国 西南航空 跌超3%。 纳斯达克 中国金龙指数收涨0.36%， 天演药业 涨5.00%， 金山云 涨5.53%， 万物新",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数集体收跌 Anthropic跌超5%"
     },
     {
      "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",

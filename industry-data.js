@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/31 16:11:42",
+ "generated_at": "2026/12/31 16:24:17",
  "recent_days": 7,
  "industries": [
   {
@@ -274,12 +274,60 @@ window.INDUSTRY_DATA = {
      "zh": "Bruce Cheng, who built Delta Electronics into the world's top power supply maker, dies at 92"
     },
     {
+     "title": "Electronics figures in New Year Honours",
+     "link": "https://www.electronicsweekly.com/news/business/electronics-figures-in-new-year-honours-2026-12/",
+     "pubDate": "Thu, 31 Dec 2026 06:48:08 +0000",
+     "summary": "The New Years Honours List includes a number of people from the electronics industry including: Professor Qammer Abbasi (OBE): Professor at the University of Glasgow, honoured for services to communication […] The post Electronics figures in New Year Honours appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Electronics figures in New Year Honours"
+    },
+    {
      "title": "AWS hikes Nvidia B200 reservation rates by 10%",
      "link": "https://www.digitimes.com/news/a20261231VL220/aws-amazon-nvidia-2027-cost.html",
      "pubDate": "Thu, 31 Dec 2026 06:20:49 GMT",
      "summary": "Amazon Web Services (AWS) will raise the cost of reserving Nvidia's B200 artificial intelligence (AI) chips by about 10% on January 7, 2027, marking the fifth recorded price increase since the instances launched in May 2025. The new rate is nearly double what AWS charged less than two years ago.",
      "source": "DIGITIMES",
      "zh": "AWS hikes Nvidia B200 reservation rates by 10%"
+    },
+    {
+     "title": "Intel said to be looking at buying CPU startup Rosaic Labs",
+     "link": "https://www.electronicsweekly.com/news/business/intel-said-to-be-looking-at-buying-cpu-startup-rosaic-2026-12/",
+     "pubDate": "Thu, 31 Dec 2026 06:16:13 +0000",
+     "summary": "Six month-old Rosaic Labs is said to be in the acquisition sights of Intel, reports The Information. Its CEO is Amarjit Gill who has co-invested with Intel CEO Lip-Bu Tan. […] The post Intel said to be looking at buying CPU startup Rosaic Labs appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Intel said to be looking at buying CPU startup Rosaic Labs"
+    },
+    {
+     "title": "Huawei revenues hit $150bn",
+     "link": "https://www.electronicsweekly.com/news/business/huawei-revenues-hit-150bn-2026-12/",
+     "pubDate": "Thu, 31 Dec 2026 06:14:15 +0000",
+     "summary": "Huawei had sales of $150 billion in 2026 and is “off to a good start” on AI, according to Rotating Chairman Eric Xu (pictured), “Geopolitical uncertainty will keep the supply […] The post Huawei revenues hit $150bn appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Huawei revenues hit $150bn"
+    },
+    {
+     "title": "TSMC bags up $9 of every $10 of 2026 foundry market growth",
+     "link": "https://www.electronicsweekly.com/news/business/tsmc-bags-up-9-of-every-10-of-2026-foundry-market-growth-2026-12/",
+     "pubDate": "Thu, 31 Dec 2026 06:11:26 +0000",
+     "summary": "Of every $10 added to Q4 foundry market sales, this year, almost $9 will go to TSMC, says Counterpoint Research. 2026 foundry sales are estimated at $236 billion and TSMC’s […] The post TSMC bags up $9 of every $10 of 2026 foundry market growth appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "TSMC bags up $9 of every $10 of 2026 foundry market growth"
+    },
+    {
+     "title": "Diamond interposers route heat away from processor  hot spots",
+     "link": "https://www.electronicsweekly.com/news/business/diamond-interposers-2026-12/",
+     "pubDate": "Thu, 31 Dec 2026 06:06:11 +0000",
+     "summary": "Diamond Quanta, developer of the Adamantine Platform, will demonstrate its Adamantine Thermal diamond-glass interposer at CES 2027. The interposer is designed to route heat away from hot spots that can […] The post Diamond interposers route heat away from processor hot spots appeared first on Electr",
+     "source": "Electronics Weekly",
+     "zh": "Diamond interposers route heat away from processor  hot spots"
+    },
+    {
+     "title": "OWC preps innovations for CES",
+     "link": "https://www.electronicsweekly.com/news/owc-preps-innovations-for-ces-2026-12/",
+     "pubDate": "Thu, 31 Dec 2026 06:03:25 +0000",
+     "summary": "Other World Computing (OWC) will present various innovations at the Pepcom Digital Experience! and/or ShowStoppers @CES events. OWC Atlas Dual Reader for CFexpress Type A & SD Card (pictured ) […] The post OWC preps innovations for CES appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "OWC preps innovations for CES"
     },
     {
      "title": "SMIC-backed fund invests in former ASML employee's lithography startup",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent co",
      "source": "Semiconductor Engineering",
      "zh": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)"
-    },
-    {
-     "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
-     "link": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
-     "pubDate": "Mon, 28 Dec 2026 22:22:59 +0000",
-     "summary": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Research. Abstract: “Cu–Cu hybrid bonding at reduced thermal budgets depends critically on reliable grain intermixing across the bonding interface. Yet interfacia",
-     "source": "Semiconductor Engineering",
-     "zh": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)"
-    },
-    {
-     "title": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
-     "link": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/",
-     "pubDate": "Mon, 28 Dec 2026 22:16:42 +0000",
-     "summary": "A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at University of California, Los Angeles (UCLA). Abstract Excerpt: “Cache-based side channels continue to pose a major security risk in contemporary computer syst",
-     "source": "Semiconductor Engineering",
-     "zh": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)"
-    },
-    {
-     "title": "Silicon carbide UV single-photon detector with record-low dark count rate",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nanjing-281226.shtml",
-     "pubDate": "Mon, 28 Dec 2026 18:56:42 GMT",
-     "summary": "At the 72nd annual IEEE International Electron Devices Meeting (IEDM 2026) in San Francisco, CA, USA (12–16 December), researchers at Nanjing University and Hefei Laboratory in China presented a silicon carbide (SiC) ultraviolet single-photon avalanche diode (SPAD) with more than a 100-fold reductio",
-     "source": "Semiconductor Today",
-     "zh": "Silicon carbide UV single-photon detector with record-low dark count rate"
-    },
-    {
-     "title": "New model predicts how GaN grows along boundary between liquid metal and solid crystal",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/universityofmichigan-281226.shtml",
-     "pubDate": "Mon, 28 Dec 2026 16:53:37 GMT",
-     "summary": "In findings that are said to help to solve a major challenge in semiconductor manufacturing, a new computational framework predicts how gallium nitride (GaN) crystals grow along the boundary between liquid metal and solid crystal, according to a University of Michigan Engineering-led study (‘The rol",
-     "source": "Semiconductor Today",
-     "zh": "New model predicts how GaN grows along boundary between liquid metal and solid crystal"
-    },
-    {
-     "title": "The Top 5 Semiconductor Stories of 2026",
-     "link": "https://spectrum.ieee.org/top-semiconductor-news-2026",
-     "pubDate": "Mon, 28 Dec 2026 14:00:02 +0000",
-     "summary": "I saw a lot of presentations on new semiconductor R&D this year . As you might expect, most of them had something to do with AI. As a technology sector, AI makes a lot of demands on semiconductors—more and weirder memory, chips wholly dedicated to its structure, new ways to keep silicon from melting",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "The Top 5 Semiconductor Stories of 2026"
-    },
-    {
-     "title": "Fraunhofer IAF contributes InGaAs-mHEMT-based circuits and modules to Open6GHub",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/fraunhoferiaf-281226.shtml",
-     "pubDate": "Mon, 28 Dec 2026 10:21:54 GMT",
-     "summary": "Fraunhofer Institute for Applied Solid State Physics IAF of Freiburg, Germany has developed circuits and modules for terahertz (THz) radio links based on its proprietary indium gallium arsenide (InGaAs) metamorphic high-electron-mobility transistor (mHEMT) technology...",
-     "source": "Semiconductor Today",
-     "zh": "Fraunhofer IAF contributes InGaAs-mHEMT-based circuits and modules to Open6GHub"
     }
    ]
   },
@@ -1346,6 +1346,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Vim flaw lets a crafted text file run commands when opened",
+     "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+     "pubDate": "Thu, 31 Dec 2026 03:15:23 -0500",
+     "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+     "source": "BleepingComputer",
+     "zh": "Vim flaw lets a crafted text file run commands when opened"
+    },
+    {
      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
      "pubDate": "Thu, 31 Dec 2026 07:47:50 +0530",
@@ -1440,14 +1448,6 @@ window.INDUSTRY_DATA = {
      "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
      "source": "BleepingComputer",
      "zh": "Webinar: Why protecting passwords is no longer enough"
-    },
-    {
-     "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-     "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-     "pubDate": "Wed, 30 Dec 2026 07:51:52 -0500",
-     "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
-     "source": "BleepingComputer",
-     "zh": "26-year-old Linux glibc flaw gives hackers root on most distros"
     },
     {
      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
@@ -1554,6 +1554,86 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时报》",
+     "link": "https://www.huxiu.com/article/4918835.html?f=rss",
+     "pubDate": "Thu, 31 Dec 2026 16:18:48 +0800",
+     "summary": "本文来自微信公众号： 机器之心 ，编辑：Neo，作者：关注AI的 2026年的最后几天，马斯克又和《纽约时报》杠上了。 12月30日，《纽约时报》发表调查报道，披露在过去一年多里，SpaceX的工程师一直在秘密利用Anthropic的AI模型训练Grok。每当Anthropic切断访问权限，他们就会寻找新的渠道继续使用Claude。 据报道，SpaceX甚至曾制定一项专门针对编程能力的训练计划，试图收集100万条Claude完成编程任务的过程样本，涉及约5000亿Token。 直到今年11月，在Anthropic高管向SpaceX管理层提出交涉后，SpaceX和特斯拉员工一度失去了使用Clau",
+     "source": "虎嗅",
+     "zh": "Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时报》"
+    },
+    {
+     "title": "生物医药2026：繁荣背后的温差",
+     "link": "https://www.huxiu.com/article/4918834.html?f=rss",
+     "pubDate": "Thu, 31 Dec 2026 16:17:16 +0800",
+     "summary": "本文来自微信公众号： 深蓝观 ，编辑：王晨，作者：深蓝观团队 2026年，中国生物医药行业呈现出两幅截然不同的图景。 一边是不断被刷新的BD交易纪录，中国创新药在国际学术会议上越来越有分量，跨国药企争相买入中国资产，AI制药的融资额节节攀升，头部CXO企业的订单重新进入高速增长区间。 另一边，曾经风光无限的药企市场准入高管相继离职，惠民保在多地退潮，创新药的国内商业化仍然面临重重阻力。二级市场几经起伏，年中一度燃起的牛市期待，到年底又归于沉寂。 如果只看研发数据和交易金额，这无疑是中国生物医药产业颇有成就的一年。但如果把视线从实验室、国际学术会议和BD谈判桌移向医院、药企销售部门和投资人的账户",
+     "source": "虎嗅",
+     "zh": "生物医药2026：繁荣背后的温差"
+    },
+    {
+     "title": "2026，谁还在消费者雷区上反复横跳？",
+     "link": "https://www.huxiu.com/article/4918831.html?f=rss",
+     "pubDate": "Thu, 31 Dec 2026 16:14:59 +0800",
+     "summary": "本文来自微信公众号： 亿邦动力 ，编辑：黄俊峰，作者：姜琪，原文标题：《2026，谁还在消费者雷区上反复横跳？｜品牌翻车年度盘点》 往者不可谏，来者犹可追。 2026年，品牌营销翻车事件以高密度、强冲击的姿态集中爆发。从罗技“像狗一样跑过来”的公然辱客，到滴露将女性情感经历污名化为“不洁”的低俗剧情，接连登上热搜的营销事故，像一面被社会情绪擦亮的透镜，把当下品牌传播中潜藏的矛盾、错位与傲慢，一一投射到公众视野中。 AI爆火，让内容生产门槛达到前所未有的低点，一条短视频或文案从创意到上线可能只需几小时。只不过，技术可以压缩制作周期，却无助于品牌对受众的认知校准。当社会情绪已悄然完成新一轮迭代，品",
+     "source": "虎嗅",
+     "zh": "2026，谁还在消费者雷区上反复横跳？"
+    },
+    {
+     "title": "AI算力的下一个瓶颈在网络建设丨ToB产业观察",
+     "link": "https://www.tmtpost.com/8259245.html",
+     "pubDate": "Thu, 31 Dec 2026 16:13:03 +0800",
+     "summary": "如今，网络从算力基础设施背后的“管道”，变成决定算力能否被真正用起来的“发动机”之一。",
+     "source": "钛媒体",
+     "zh": "AI算力的下一个瓶颈在网络建设丨ToB产业观察"
+    },
+    {
+     "title": "中国汽车工业协会：2026 年 1-11 月汽车整车出口 1092.1 万辆，同比增长 49%",
+     "link": "https://www.ithome.com/1/050/398.htm",
+     "pubDate": "Thu, 31 Dec 2026 08:11:55 GMT",
+     "summary": "IT之家 12 月 31 日消息，据中国汽车工业协会整理的海关总署数据显示，据中国汽车工业协会整理的海关总署数据显示，2026 年 11 月，汽车整车出口 118.6 万辆，环比增长 7.1%，同比增长 45%；出口金额达 210.8 亿美元 （IT之家注：现汇率约合 1,407.17 亿元人民币） ，环比增长 7%，同比增长 52%。2026 年 1-11 月，汽车整车出口 1092.1 万辆，同比增长 49%；出口金额达 1,906.1 亿美元 （现汇率约合 1.27 万亿元人民币） ，同比增长 52.1%。 11 月，汽车整车进口 2.4 万辆，环比增长 5.4%，同比下降 43.8%；",
+     "source": "IT之家",
+     "zh": "中国汽车工业协会：2026 年 1-11 月汽车整车出口 1092.1 万辆，同比增长 49%"
+    },
+    {
+     "title": "巴西葡语客服外包，退货率涨到11%该自建还是继续外包？",
+     "link": "https://www.baijing.cn/question/639799",
+     "pubDate": "Thu, 31 Dec 2026 08:11:45 +0000",
+     "summary": "在巴西卖家居收纳，备货走圣保罗海外仓，最近退货率从6%涨到11%，退货原因里一半是安装和尺寸问题。现在用一家葡语客服外包，月费约3万雷亚尔、8个坐席，但响应超2小时，客户投诉集中在退换货流程。试过加FAQ和视频教程，退货率只降到9%。卡在备货节奏和客服话术对不上，退货处理周期拖到7天。这种规模下该自建葡语客服还是换外包？判断标准看退货率还是响应时长？",
+     "source": "白鲸出海",
+     "zh": "巴西葡语客服外包，退货率涨到11%该自建还是继续外包？"
+    },
+    {
+     "title": "特斯拉海外推出 Model 3 高性能版赛道套件：4950 美元，含倍耐力定制鸳鸯胎",
+     "link": "https://www.ithome.com/1/050/397.htm",
+     "pubDate": "Thu, 31 Dec 2026 08:11:21 GMT",
+     "summary": "IT之家 12 月 31 日消息，今天（31 日）下午，据外媒 InsideEVs 报道，特斯拉为 Model 3 高性能版推出全新赛道轮毂轮胎套件，号称能帮助车主在封闭赛道上刷新圈速。 这套赛道套件售价 4,950 美元 （IT之家注：现汇率约合 33,043 元人民币） ，适用于 2024 及后续年款的 Model 3 高性能版。套件中的 Trofeo RS 轮胎需要向意大利轮胎厂商倍耐力专门定制，预计下单后 2 至 3 个月交付。 套件还配备一套 前窄后宽的 Warp 高性能轮毂 ，前后轮胎规格分别为 235/35R20 和 275/30R20 ，另附一套 Warp 轮毂空气动力学饰件及",
+     "source": "IT之家",
+     "zh": "特斯拉海外推出 Model 3 高性能版赛道套件：4950 美元，含倍耐力定制鸳鸯胎"
+    },
+    {
+     "title": "苹果糖爆单，奶茶店爆雷",
+     "link": "https://www.huxiu.com/article/4918829.html?f=rss",
+     "pubDate": "Thu, 31 Dec 2026 16:10:59 +0800",
+     "summary": "本文来自微信公众号： 品牌棱镜BrandPrism ，作者：刘懿，编辑：田甜 节日爆款如何沉淀为长期产品？ ” 通透的糖壳，鲜红的果肉，叠加冬日氛围感，近一个月来，苹果糖在社交平台迅速出圈，成为茶饮界新晋网红。 据澎湃新闻报道，仅在12月4日至6日的预售期间，茶百道的“初雪苹果糖”全渠道销量突破150万杯。 然而，爆款热度之下，舆论风向骤然反转。 12月12日，“网友喊话茶百道下架苹果糖”登上热搜。除了糖衣融化、果肉发黑、粘牙等产品瑕疵，争议更多落在门店用工方面：产品需要现场熬糖、裹糖、冷却，工序繁琐，耗时长，可上手制作的，说不定是入职不到一个月的新手。 不少曾经种草的消费者开始共情店员，直言",
+     "source": "虎嗅",
+     "zh": "苹果糖爆单，奶茶店爆雷"
+    },
+    {
+     "title": "“大号安卓手机”：三星 16 英寸 Googlebook 笔记本证件照首曝",
+     "link": "https://www.ithome.com/1/050/396.htm",
+     "pubDate": "Thu, 31 Dec 2026 08:10:48 GMT",
+     "summary": "IT之家 12 月 31 日消息，科技媒体 SamMobile 今天（12 月 31 日）发布博文， 称在韩国 Safety Korea 数据库中发现三星 16 英寸 Googlebook 安卓笔记本的踪迹，型号为 XE960XSA。 系统方面，这款安卓笔记本搭载基于安卓的 Googlebook OS 平台，三星可能会在原版基础上略作定制，并加入 One UI 的界面与功能。 配置方面，该机预计采用高通骁龙 X Elite 系列处理器，配备 16GB 内存，并支持 6GHz 频段的 Wi-Fi，即 Wi-Fi 6E 或 Wi-Fi 7。 电池方面，IT之家此前报道，贸易记录显示， 16 英寸版",
+     "source": "IT之家",
+     "zh": "“大号安卓手机”：三星 16 英寸 Googlebook 笔记本证件照首曝"
+    },
+    {
+     "title": "元戎启行、轻舟智航否认大规模裁员，称属正常组织优化",
+     "link": "https://www.ithome.com/1/050/395.htm",
+     "pubDate": "Thu, 31 Dec 2026 08:02:51 GMT",
+     "summary": "IT之家 12 月 31 日消息，近日，元戎启行、轻舟智航两家头部第三方智驾方案商接连被曝人员优化与业务调整。 据新浪科技报道，针对相关传闻，两家企业均作出回应， 否认“大规模裁员”“业务收缩”的定性，将其归因为正常组织优化与效能提升。 元戎启行回应表示， 本次调整是公司结合业务发展与组织管理安排开展的正常组织优化 ，旨在对组织架构和人员配置进行适配调整、提升运营效率，目前各项核心业务均在正常推进。针对网传 30% 的裁员比例，公司明确称“说法并不准确”，未对外发布相关数据。 轻舟智航同样回应称，相关报道存在事实依据不足、因果关系错误、统计口径不完整及标题误导等问题。公司表示，科创企业人员流动",
+     "source": "IT之家",
+     "zh": "元戎启行、轻舟智航否认大规模裁员，称属正常组织优化"
+    },
+    {
      "title": "清退不合规运力之后，网约车能挣钱吗？",
      "link": "https://www.huxiu.com/article/4918826.html?f=rss",
      "pubDate": "Thu, 31 Dec 2026 16:02:48 +0800",
@@ -1570,36 +1650,20 @@ window.INDUSTRY_DATA = {
      "zh": "2026年，中国养老行业开始走向分层"
     },
     {
-     "title": "美国芯片出口管制法案临近生效，产业界如何应对？",
-     "link": "https://www.huxiu.com/article/4918824.html?f=rss",
-     "pubDate": "Thu, 31 Dec 2026 16:00:34 +0800",
-     "summary": "本文来自微信公众号： 科创板日报 ，作者：曾乐、陈俊清等 美国《2026年出口管制现代化法案》正进入法定生效的关键窗口期。 多位中国国产半导体产业链人士对《科创板日报》记者表示，该法案主要涉及芯片管制，可能由弹性较大的行政裁量转向持续性更强的法律框架，后续规则调整门槛将明显提高。法案采取结构性收紧思路，拟将前沿数据中心芯片、浸没式DUV、先进封装设备、原厂维保、远程算力访问等列为重点约束方向。配套实施细则尚待美国商务部工业与安全局出台，成熟制程和中低端算力产品仍保留流通通道。 产业链人士表示，管制法定化并不意味着“一刀切”断供。若法案如期落地，新增国会前置报备等机制后，审批链条可能拉长，许可不",
-     "source": "虎嗅",
-     "zh": "美国芯片出口管制法案临近生效，产业界如何应对？"
+     "title": "Claude 偷偷采集“电脑指纹”，Anthropic 遭用户起诉",
+     "link": "https://www.ithome.com/1/050/394.htm",
+     "pubDate": "Thu, 31 Dec 2026 08:00:10 GMT",
+     "summary": "IT之家 12 月 31 日消息，据 MLQ.ai 报道，两名 Claude 订阅用户于当地时间 2026 年 12 月 30 日向美国加州北区联邦地区法院旧金山分院提起拟议集体诉讼，起诉 Anthropic。案号为 3:26-cv-17205，案件由原告律所 Hall Attorneys 等提交，核心争议直指 Anthropic 于 12 月在 Claude 桌面端暗中运行的隐藏设备检测程序“Umber Finch”。 根据原告律所 Hall Attorneys 公布的盖章起诉书副本，两名原告分别是来自得克萨斯州科利维尔的瑞安・博斯韦尔（Ryan Boswell）与来自密歇根州弗拉特罗克的詹",
+     "source": "IT之家",
+     "zh": "Claude 偷偷采集“电脑指纹”，Anthropic 遭用户起诉"
     },
     {
-     "title": "盘点2026：一切都在重新定价",
-     "link": "https://www.huxiu.com/article/4918822.html?f=rss",
-     "pubDate": "Thu, 31 Dec 2026 16:00:07 +0800",
-     "summary": "本文来自微信公众号： 金角财经 ，作者：金角财经团队 1969年年底，中国第一颗人造卫星的电池进入总装阶段，一名科研人员突然发现，手中的镊子少了一截约两毫米长的尖端。 如果这截金属掉进已经装好的电池里，此前的努力就可能前功尽弃。直到大家在一团棉球中找到那截镊子尖，才终于松了一口气。 几个月后，1970年4月24日，中国第一颗人造卫星“东方红一号”升空。在中国电科十八所研制的电源保障下，星上仪器连续工作了28天。 56年后，整合了十八所宇航电源业务的电科蓝天登陆科创板，上市首日股价暴涨近600%，市值达到1145亿元。 半个多世纪的技术积累，资本市场只用一个交易日，就开出了千亿元的价码。 但仅仅",
-     "source": "虎嗅",
-     "zh": "盘点2026：一切都在重新定价"
-    },
-    {
-     "title": "把脸租给AI短剧后，我发现这是下一个视觉中国",
-     "link": "https://www.huxiu.com/article/4916508.html?f=rss",
-     "pubDate": "Thu, 31 Dec 2026 16:00:00 +0800",
-     "summary": "只要在AI授权平台上动动手指，就能把自己的脸&ldquo;租&rdquo;给广告和短剧。对于普通人来说，这钱真有那么好赚吗？ 为了帮大家看看这事儿到底靠不靠谱，我们派出了一位曾经靠脸拿到过百万播放的同事在某平台上，亲自体验了一下&ldquo;卖脸&rdquo;的流程。",
-     "source": "虎嗅",
-     "zh": "把脸租给AI短剧后，我发现这是下一个视觉中国"
-    },
-    {
-     "title": "断链的代价：美国AI芯片管制法案为何招致全球反对？",
-     "link": "https://www.huxiu.com/article/4918820.html?f=rss",
-     "pubDate": "Thu, 31 Dec 2026 15:56:42 +0800",
-     "summary": "本文来自微信公众号： 界面新闻 ，作者：徐美慧周末刘婷，原文标题：《断链的代价：美国AI芯片管制法案为何招致全球反对？| 商业头条No.158》 美国《2026年出口管制现代化法案》（下称“法案”）于2026年12月由美国国会审议通过，该法案整合了此前多项立法内容，包括《硬件技术控制多边协同法案》（MATCH法案）、《人工智能监管法案》、《芯片安全法案》等，核心目的是进一步收紧对华先进芯片及半导体制造设备的出口管制。 美国主要盟友欧洲和日本均对法案表示强烈反对，核心是不满法案通过“长臂管辖”强迫盟友对齐美国对华管制，侵犯其政策自主权并损害本国企业利益。 针对这部法案，诺贝尔经济学奖得主保罗·克",
-     "source": "虎嗅",
-     "zh": "断链的代价：美国AI芯片管制法案为何招致全球反对？"
+     "title": "California Outlaws Free AI Tools That Won't Tag Your Pictures",
+     "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+     "pubDate": "Thu, 31 Dec 2026 08:00:01 +0000",
+     "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 12 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "California Outlaws Free AI Tools That Won't Tag Your Pictures"
     },
     {
      "title": "孟加拉达卡清关卡了11天，这个时效还能做吗？",
@@ -1610,36 +1674,20 @@ window.INDUSTRY_DATA = {
      "zh": "孟加拉达卡清关卡了11天，这个时效还能做吗？"
     },
     {
-     "title": "从发现金到雇居民当说客，美国数据中心开发商想方设法化解建设阻力",
-     "link": "https://www.ithome.com/1/050/391.htm",
-     "pubDate": "Thu, 31 Dec 2026 07:43:25 GMT",
-     "summary": "IT之家 12 月 31 日消息，据英国《金融时报》当地时间今日报道，随着美国各地反对 AI 基础设施建设的声浪日益高涨，数据中心开发商正投入数百万美元改善与当地社区的关系，甚至直接向居民发放现金，以争取他们对项目建设的支持。 黑石集团旗下数据中心开发商 QTS 联席首席执行官塔格・格里森（Tag Greason）发现，就连自己 87 岁的母亲都开始过问公司项目的用水问题，这让他意识到，公众对数据中心建设的担忧已经相当普遍，公司必须改变以往的做法。 IT之家注意到，数据中心开发商 NorthPoint 已提出一项总额达 4,500 万美元 （IT之家注：现汇率约合 3 亿元人民币） 的居民补贴",
+     "title": "七彩虹将推《凡人修仙传》动画联名 iGame AMD 主板",
+     "link": "https://www.ithome.com/1/050/392.htm",
+     "pubDate": "Thu, 31 Dec 2026 07:47:38 GMT",
+     "summary": "IT之家 12 月 31 日消息，七彩虹 (Colorful) 今日预热了 iGame × 《凡人修仙传》动画联名产品系列中的主板产品。从右上角的图标可以确认， 这款主板基于 AMD 芯片组 。 如果仔细观察预热媒体资源中的这款主板，可以发现其 右上角散热装甲处印有《凡人修仙传》主题图案 ，同时其外形规格至少达到 Micro-ATX 水平。 结合主板电池位置、左下角电容排布，内存插槽反光、右下侧单一 SATA 接口凸出等细节来看，这款联名主板 有可能基于 iGame B850M ULTRA-OC V14 打造 ，当然也有可能基于全新设计。 ▲ iGame B850M ULTRA-OC V14 ",
      "source": "IT之家",
-     "zh": "从发现金到雇居民当说客，美国数据中心开发商想方设法化解建设阻力"
+     "zh": "七彩虹将推《凡人修仙传》动画联名 iGame AMD 主板"
     },
     {
-     "title": "以为你出车祸了：英国窃贼撞墙抢提款机被判刑，智能手表为警方送上“神助攻”",
-     "link": "https://www.ithome.com/1/050/390.htm",
-     "pubDate": "Thu, 31 Dec 2026 07:41:48 GMT",
-     "summary": "IT之家 12 月 31 日消息，英国北约克郡警方于 12 月 29 日发布案情通报，称窃贼驾驶被盗伸缩臂叉车（农用工程车辆）撞进商店，搬走装有近 3.5 万英镑 （现汇率约合 29.7 万元人民币） 现金的自动取款机，而佩戴的智能手表却把这次撞击识别为严重车祸， 自动拨打了英国报警电话 999，这也成为其落网的关键线索。 根据案情通报，本次盗窃发生于当地时间 2025 年 2 月 7 日凌晨 1 点 48 分，32 岁的阿尔菲 · 托马斯驾驶当天被盗的伸缩臂叉车，撞入西约克郡阿丁厄姆的一家合作社商店。 IT之家注：伸缩臂叉车（Telehandler）主要部件是一根可伸缩的液压臂，臂端可换装货",
-     "source": "IT之家",
-     "zh": "以为你出车祸了：英国窃贼撞墙抢提款机被判刑，智能手表为警方送上“神助攻”"
-    },
-    {
-     "title": "机械革命将推 RTX Spark 笔记本电脑，CES 2027 公布",
-     "link": "https://www.ithome.com/1/050/389.htm",
-     "pubDate": "Thu, 31 Dec 2026 07:39:30 GMT",
-     "summary": "IT之家 12 月 31 日消息，机械革命 (Mechrevo) 的 CES 2027 预热仍在继续。该品牌今日晒出了一张半透明的笔记本电脑内部结构图，中间是金属框封装中的条状长方形芯片，四周则是绿色的电路板线条。 从这一系列设计元素可以推断出， 此图 指向应该就是英伟达 GB10 RTX Spark 超级芯片处理器 （尽管英伟达官方的 GB10 渲染图和机械革命预热图存在一定差异）。 消息人士 @巨炮快评 此前暗示过非迷你主机形态的机械革命 RTX Spark 产品。作为知名笔电制造商， 机械革命将以何种方式呈现其对移动端 RTX Spark 终端设备的理解值得关注 。 相关阅读： 《 机械",
-     "source": "IT之家",
-     "zh": "机械革命将推 RTX Spark 笔记本电脑，CES 2027 公布"
-    },
-    {
-     "title": "寄件人名称变成“骨灰盒”，圆通称解释道歉并协商补偿 50 元、客户不接受",
-     "link": "https://www.ithome.com/1/050/388.htm",
-     "pubDate": "Thu, 31 Dec 2026 07:39:22 GMT",
-     "summary": "IT之家 12 月 31 日消息，近日，有网友发帖称，其通过圆通速递寄送包裹，寄件人名称竟被改成了“骨灰盒”这一带有侮辱性的词语。 该网友晒出的小程序截图显示，其通过圆通发出的两个包裹， 寄件人名称均显示为“骨灰盒” 。 据该网友在评论区描述，包裹是通过网购退件时自动分配的快递，自己把取件码写在包裹上后放在门口，全程没有与快递小哥联系过。 IT之家注意到，该网友向上海市浦东邮政管理局投诉后，圆通速递有限公司 12 月 29 日回复：“针对客户反馈的面单发件人名字问题， 我司解释道歉 ，按公司管理制度处理，后期加强管理和培训， 协商补偿 50 元 ， 客户不接受 ，我司于 12 月 29 日联系",
-     "source": "IT之家",
-     "zh": "寄件人名称变成“骨灰盒”，圆通称解释道歉并协商补偿 50 元、客户不接受"
+     "title": "The Global Impact of El Niño, as Shown in NASA Imagery",
+     "link": "https://e360.yale.edu/digest/nasa-satellite-images-2026",
+     "pubDate": "Thu, 31 Dec 2026 07:40:04 +0000",
+     "summary": "Article URL: https://e360.yale.edu/digest/nasa-satellite-images-2026 Comments URL: https://news.ycombinator.com/item?id=51129748 Points: 6 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "The Global Impact of El Niño, as Shown in NASA Imagery"
     },
     {
      "title": "南亚红人素材本地化后播放涨了，报价和结算却卡住了怎么办？",
@@ -1658,28 +1706,12 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)"
     },
     {
-     "title": "意大利政府警告：近三个月来遭遇的网络攻击次数超去年同期 10 倍",
-     "link": "https://www.ithome.com/1/050/387.htm",
-     "pubDate": "Thu, 31 Dec 2026 07:32:31 GMT",
-     "summary": "IT之家 12 月 31 日消息，据彭博社报道，意大利政府官员透露，近三个月来，意大利遭遇的网络攻击次数达到去年同期的 10 倍以上，多个关键行业面临系统性风险。 当地时间 30 日，意大利情报及网络安全部门负责人召开会议。会后，总理焦尔吉娅 · 梅洛尼办公室发表声明称，今年 10 月 1 日至 12 月 28 日，意大利政府 共记录 1422 起网络安全事件 ，去年同期仅有 137 起。 意大利正着手筹备明年的大选。此次公布的数据也凸显了 AI 技术快速发展带来的风险，法国等国此前也发出类似警告。当地时间 30 日，法国总理塞巴斯蒂安 · 勒科尔尼透露，法国正遭遇一波由 AI 助推的网络攻击",
-     "source": "IT之家",
-     "zh": "意大利政府警告：近三个月来遭遇的网络攻击次数超去年同期 10 倍"
-    },
-    {
      "title": "印尼短剧素材本地化后完播率反而跌了，该怎么判断？",
      "link": "https://www.baijing.cn/question/639796",
      "pubDate": "Thu, 31 Dec 2026 07:32:13 +0000",
      "summary": "一条豪门虐恋短剧在印尼上线两周，同一剧情剪了三版素材：纯中文字幕版、印尼语配音版、印尼本地演员重拍版。投放 TikTok 后，本地演员版 CTR 高出 40%，但 3 秒完播率反而比配音版低 12%，评论区大量吐槽“演员不像印尼人”“剧情太中国”。团队 6 人、月投放预算约 15 万美元，已找本地编剧改过台词，也试过把开头 5 秒换成雅加达街景，效果不明显。现在卡在：是继续押本地实拍，还是回到配音+字幕并只改前 3 秒钩子？判断素材本地化深浅的标准该怎么定？",
      "source": "白鲸出海",
      "zh": "印尼短剧素材本地化后完播率反而跌了，该怎么判断？"
-    },
-    {
-     "title": "工信部发布风险提示：防范攻击篡改银企直联支付指令实施资金盗转",
-     "link": "https://www.ithome.com/1/050/384.htm",
-     "pubDate": "Thu, 31 Dec 2026 07:30:12 GMT",
-     "summary": "IT之家 12 月 31 日消息，网络安全威胁和漏洞信息共享平台官方微信公众号今日发布《关于防范攻击篡改银企直联支付指令实施资金盗转的风险提示》。 IT之家附原文如下： 近日，工业和信息化部网络安全威胁和漏洞信息共享平台（NVDB）监测发现，有攻击者借助人工智能等攻击工具，利用暴露在公共互联网的办公系统、财务系统、银企直联系统及基础软件等高危漏洞，以及相关系统 API 接口无认证或弱鉴权等缺陷实施网络攻击，伪造付款指令并通过银企直联通道盗转企业和机构账户资金，危害严重。 建议相关单位及时排查并采取防范措施。一是全面排查修复办公系统、财务系统、银企直联系统，以及 Windows 操作系统等基础软",
-     "source": "IT之家",
-     "zh": "工信部发布风险提示：防范攻击篡改银企直联支付指令实施资金盗转"
     },
     {
      "title": "SpaceX 利用 Anthropic 蒸馏训练 Grok",
@@ -1754,44 +1786,12 @@ window.INDUSTRY_DATA = {
      "zh": "Hedge funds are on track for their worst year since the 2022 tech stock slump, after the AI trade began to unwind in the second half of 2026 (Financial Times)"
     },
     {
-     "title": "北美B2B SaaS冷启动，支付和履约周期拖慢回款怎么办？",
-     "link": "https://www.baijing.cn/question/639793",
-     "pubDate": "Thu, 31 Dec 2026 06:24:36 +0000",
-     "summary": "我们做北美中小型仓储企业的库存对账SaaS，团队9人，刚上线3个月，月投放预算约1.2万美元，主要跑LinkedIn和Google Ads。试用转付费率只有4%，客户签约后走ACH扣款和Stripe发票，平均回款周期42天，还有两笔因加拿大客户银行信息填错被退回。我们试过缩短账期到Net15、加收年付折扣，但销售说客户财务流程卡住，转化反而降了。现在卡在获客成本高、现金流被回款拖住，不知道是该先改支付方式还是先做履约交付提速，判断标准该怎么定？",
-     "source": "白鲸出海",
-     "zh": "北美B2B SaaS冷启动，支付和履约周期拖慢回款怎么办？"
-    },
-    {
      "title": "Documents show Chinese chipmakers rely heavily on foreign machinery and expertise; SemiAnalysis says China produced just five immersion DUV machines in 2026 (Eduardo Baptista/Reuters)",
      "link": "https://www.techmeme.com/261231/p3#a261231p3",
      "pubDate": "Thu, 31 Dec 2026 01:15:03 -0500",
      "summary": "Eduardo Baptista / Reuters : Documents show Chinese chipmakers rely heavily on foreign machinery and expertise; SemiAnalysis says China produced just five immersion DUV machines in 2026 &nbsp; &mdash;&nbsp; Chinese chipmakers are relying heavily on foreign machinery and technical expertise, corporat",
      "source": "Techmeme",
      "zh": "Documents show Chinese chipmakers rely heavily on foreign machinery and expertise; SemiAnalysis says China produced just five immersion DUV machines in 2026 (Eduardo Baptista/Reuters)"
-    },
-    {
-     "title": "WhatsApp's Metadata Collection Undermines End-to-End Encryption",
-     "link": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-     "pubDate": "Thu, 31 Dec 2026 06:05:35 +0000",
-     "summary": "Article URL: https://symbolic.software/blog/2026-12-30-whatsapp/ Comments URL: https://news.ycombinator.com/item?id=51129195 Points: 5 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "WhatsApp's Metadata Collection Undermines End-to-End Encryption"
-    },
-    {
-     "title": "FDM CCS Insight: Chinese manufacturers accounted for just 19% of smartphones in Europe and 12% in the UK in 2026, down from 25% and 16%, respectively, in 2025 (Kieran Smith/Financial Times)",
-     "link": "https://www.techmeme.com/261231/p2#a261231p2",
-     "pubDate": "Thu, 31 Dec 2026 00:50:01 -0500",
-     "summary": "Kieran Smith / Financial Times : FDM CCS Insight: Chinese manufacturers accounted for just 19% of smartphones in Europe and 12% in the UK in 2026, down from 25% and 16%, respectively, in 2025 &nbsp; &mdash;&nbsp; Rising memory chip prices hit manufacturers in low-cost handset market&nbsp; &mdash;&nb",
-     "source": "Techmeme",
-     "zh": "FDM CCS Insight: Chinese manufacturers accounted for just 19% of smartphones in Europe and 12% in the UK in 2026, down from 25% and 16%, respectively, in 2025 (Kieran Smith/Financial Times)"
-    },
-    {
-     "title": "Following a probe, China&apos;s market regulator issues 10 food delivery rules, including a ban on subsidies that drive prices below cost or disrupt \"normal pricing\" (Aileen Chuang/Bloomberg)",
-     "link": "https://www.techmeme.com/261231/p1#a261231p1",
-     "pubDate": "Thu, 31 Dec 2026 00:30:02 -0500",
-     "summary": "Aileen Chuang / Bloomberg : Following a probe, China's market regulator issues 10 food delivery rules, including a ban on subsidies that drive prices below cost or disrupt &ldquo;normal pricing&rdquo; &nbsp; &mdash;&nbsp; Tesla Stock Faces Rare Yearly Drop as AI, Deal Hopes Atrophy &hellip; Subscrib",
-     "source": "Techmeme",
-     "zh": "Following a probe, China&apos;s market regulator issues 10 food delivery rules, including a ban on subsidies that drive prices below cost or disrupt \"normal pricing\" (Aileen Chuang/Bloomberg)"
     }
    ]
   },
@@ -2058,6 +2058,62 @@ window.INDUSTRY_DATA = {
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "JPMorgan Flexible Income ETF declares monthly distribution of $0.3059",
+     "link": "https://seekingalpha.com/news/4687773-jpmorgan-flexible-income-etf-declares-monthly-distribution-of-03059?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 03:12:56 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "JPMorgan Flexible Income ETF declares monthly distribution of $0.3059"
+    },
+    {
+     "title": "JPMorgan Ultra-Short Income ETF declares monthly distribution of $0.1833",
+     "link": "https://seekingalpha.com/news/4687772-jpmorgan-ultra-short-income-etf-declares-monthly-distribution-of-01833?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 03:12:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "JPMorgan Ultra-Short Income ETF declares monthly distribution of $0.1833"
+    },
+    {
+     "title": "JPMorgan USD Emerging Markets Sovereign Bond ETF declares monthly distribution of $0.2303",
+     "link": "https://seekingalpha.com/news/4687771-jpmorgan-usd-emerging-markets-sovereign-bond-etf-declares-monthly-distribution-of-02303?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 03:11:52 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "JPMorgan USD Emerging Markets Sovereign Bond ETF declares monthly distribution of $0.2303"
+    },
+    {
+     "title": "A股2026收官！沪指重新站上3600点，全年跌超9%，网络安全再爆发，铜金属大涨，银行逆势下跌",
+     "link": "https://wallstreetcn.com/articles/3789286",
+     "pubDate": "Thu, 31 Dec 2026 16:11:24 +0800",
+     "summary": "12月31日，A股A股早盘震荡走强，午后科创阵营进一步发力，主要指数悉数拉升，沪指重新站上3600点，深成指、创业板指涨超1%，科创总值涨超2%。网络安全、数据安全等概念股继续爆发，奇安信、盛邦安全等大幅拉升，AI办公、AI编程等亦走强。文化传媒、航天军工、生物科技等板块走强。银行、地产等板块调整。有色金属板块走强，受到LME铜价大涨5%，COMEX铜价飙升18%影响。 港股今年交易半天，下午休市。恒指、恒科指震荡上涨，权重科网股多数回升，哔哩哔哩涨超3%。光模块、光通信、存储芯片等科技股整体承压。AI大模型股继续走低，MINIMAX一度跌近6%。债市方面，国债期货集体大幅下跌。商品方面，国内",
+     "source": "华尔街见闻",
+     "zh": "A股2026收官！沪指重新站上3600点，全年跌超9%，网络安全再爆发，铜金属大涨，银行逆势下跌"
+    },
+    {
+     "title": "JPMorgan Income ETF declares monthly distribution of $0.2061",
+     "link": "https://seekingalpha.com/news/4687770-jpmorgan-income-etf-declares-monthly-distribution-of-02061?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 03:11:22 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "JPMorgan Income ETF declares monthly distribution of $0.2061"
+    },
+    {
+     "title": "JPMorgan International Bond Opportunities ETF declares monthly distribution of $0.1194",
+     "link": "https://seekingalpha.com/news/4687769-jpmorgan-international-bond-opportunities-etf-declares-monthly-distribution-of-01194?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 03:10:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "JPMorgan International Bond Opportunities ETF declares monthly distribution of $0.1194"
+    },
+    {
+     "title": "JPMorgan Municipal ETF declares monthly distribution of $0.1619",
+     "link": "https://seekingalpha.com/news/4687768-jpmorgan-municipal-etf-declares-monthly-distribution-of-01619?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 03:09:05 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "JPMorgan Municipal ETF declares monthly distribution of $0.1619"
+    },
+    {
      "title": "2万卡交付后 摩尔线程离10万卡集群还有多远？",
      "link": "https://finance.eastmoney.com/news/11134,202612313969183918.html",
      "pubDate": "Thu, 31 Dec 2026 15:57:26 +0800",
@@ -2120,14 +2176,6 @@ window.INDUSTRY_DATA = {
      "summary": "国家能源局、国家矿山安监局近日联合修订印发《煤矿智能化建设指南（2026年）》，提出到2030年，井工煤矿、露天煤矿、选煤厂核心生产环节实现少人无人常态化作业，智能化煤矿产能比例提升至75%以上。",
      "source": "经济观察网",
      "zh": "到2030年 我国智能化煤矿产能比例将达到75%以上"
-    },
-    {
-     "title": "Trump imposes 15% tariff on refined copper, with rate doubling in 2028",
-     "link": "https://seekingalpha.com/news/4687765-trump-imposes-15-tariff-on-refined-copper-with-rate-doubling-in-2028?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 02:31:14 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Trump imposes 15% tariff on refined copper, with rate doubling in 2028"
     },
     {
      "title": "工信部发布关于防范攻击篡改银企直联支付指令实施资金盗转的风险提示",
@@ -2202,46 +2250,6 @@ window.INDUSTRY_DATA = {
      "zh": "收官！一图回顾A股的2026"
     },
     {
-     "title": "JPMorgan Ultra-Short Municipal Income ETF declares monthly distribution of $0.1172",
-     "link": "https://seekingalpha.com/news/4687764-jpmorgan-ultra-short-municipal-income-etf-declares-monthly-distribution-of-01172?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 01:58:38 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "JPMorgan Ultra-Short Municipal Income ETF declares monthly distribution of $0.1172"
-    },
-    {
-     "title": "JPMorgan Nasdaq Equity Premium Income ETF declares monthly distribution of $0.7266",
-     "link": "https://seekingalpha.com/news/4687763-jpmorgan-nasdaq-equity-premium-income-etf-declares-monthly-distribution-of-07266?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 01:58:10 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "JPMorgan Nasdaq Equity Premium Income ETF declares monthly distribution of $0.7266"
-    },
-    {
-     "title": "JPMorgan Mortgage-Backed Securities ETF declares monthly distribution of $0.1861",
-     "link": "https://seekingalpha.com/news/4687762-jpmorgan-mortgage-backed-securities-etf-declares-monthly-distribution-of-01861?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 01:57:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "JPMorgan Mortgage-Backed Securities ETF declares monthly distribution of $0.1861"
-    },
-    {
-     "title": "JPMorgan Inflation Managed Bond ETF declares monthly distribution of $0.1560",
-     "link": "https://seekingalpha.com/news/4687761-jpmorgan-inflation-managed-bond-etf-declares-monthly-distribution-of-01560?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 01:57:07 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "JPMorgan Inflation Managed Bond ETF declares monthly distribution of $0.1560"
-    },
-    {
-     "title": "JPMorgan Sustainable Municipal Income ETF declares monthly distribution of $0.1655",
-     "link": "https://seekingalpha.com/news/4687760-jpmorgan-sustainable-municipal-income-etf-declares-monthly-distribution-of-01655?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 01:56:06 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "JPMorgan Sustainable Municipal Income ETF declares monthly distribution of $0.1655"
-    },
-    {
      "title": "美国关税引爆铜价，纽铜一度飙升18%，美股期货下跌，美伊战事重燃风险推高布油，黄金走强",
      "link": "https://wallstreetcn.com/articles/3789302",
      "pubDate": "Thu, 31 Dec 2026 14:53:31 +0800",
@@ -2272,14 +2280,6 @@ window.INDUSTRY_DATA = {
      "summary": "Trump reported to be seriously weighing return to major military strikes",
      "source": "Financial Times",
      "zh": "Oil rises on fears of fresh Iran attack"
-    },
-    {
-     "title": "A股午后进一步拉升，沪指重新站上3600点，网络安全再爆发，铜金属大涨，银行逆势下跌",
-     "link": "https://wallstreetcn.com/articles/3789286",
-     "pubDate": "Thu, 31 Dec 2026 14:01:44 +0800",
-     "summary": "12月31日，A股午后进一步走强，沪指重新站上3600点，深成指、创业板指盘中涨超1%。网络安全、数据安全等概念股继续爆发，奇安信、盛邦安全等大幅拉升，AI办公、AI编程等亦走强。文化传媒、航天军工、生物科技等板块走强。银行、地产等板块调整。AI硬件、芯片半导体等科技股卖压较大。有色金属板块走强，受到LME铜价大涨5%，COMEX铜价飙升18%影响。 港股低开低走，恒指、恒科指双双下跌，临近午盘跌幅收窄，恒指接近平盘，权重科网股快速回升，快手、腾讯、阿里快速翻红转涨。光模块、光通信、存储芯片等科技股仍然承压。AI大模型股继续走低，MINIMAX一度跌近6%。债市方面，国债期货集体下跌。商品方面",
-     "source": "华尔街见闻",
-     "zh": "A股午后进一步拉升，沪指重新站上3600点，网络安全再爆发，铜金属大涨，银行逆势下跌"
     },
     {
      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",

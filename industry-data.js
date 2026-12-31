@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2027/1/1 02:51:57",
+ "generated_at": "2027/1/1 03:09:03",
  "recent_days": 7,
  "industries": [
   {
@@ -50,14 +50,6 @@ window.INDUSTRY_DATA = {
      "zh": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models"
     },
     {
-     "title": "这年头具身大模型的就业面，属实有点广了啊…",
-     "link": "https://www.qbitai.com/2026/12/520408.html",
-     "pubDate": "Thu, 31 Dec 2026 08:16:03 +0000",
-     "summary": "模型能力用于新的行业作业任务",
-     "source": "量子位",
-     "zh": "这年头具身大模型的就业面，属实有点广了啊…"
-    },
-    {
      "title": "Meta蔡志鹏新作Robot Learning with Text（RoLT）：VLA时代正式结束",
      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084414&idx=3&sn=c3379fb26a0dac258576adfc2a2a6291",
      "pubDate": "Thu, 31 Dec 2026 16:10:00 +0800",
@@ -82,52 +74,12 @@ window.INDUSTRY_DATA = {
      "zh": "灵巧手真进厂造自己了！我们去车间看了看"
     },
     {
-     "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
-     "link": "https://www.qbitai.com/2026/12/520409.html",
-     "pubDate": "Thu, 31 Dec 2026 08:08:17 +0000",
-     "summary": "「我们真是一群弱智。」",
-     "source": "量子位",
-     "zh": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞"
-    },
-    {
      "title": "原来，GPU除了训AI，还可以用来种菜、养鱼、烤番茄……",
      "link": "https://zhidx.com/p/625357.html",
      "pubDate": "Thu, 31 Dec 2026 16:07:27 +0800",
      "summary": "智东西 作者 | 江宇 编辑 | 心缘 一颗价值数万美元的英伟达GPU，除了训练大模型、生成视频、编写代码，还能用来干什么？ 有人还想到，用它去烤番茄干。 智东西12月31日报道，据日本农业媒体Mynavi Agriculture 12月24日报道，日本福井县一座总投资约216亿日元（约合人民币8.8亿元）的AI数据中心近日举行开工仪式，首期计划部署96台服务器，最多搭载768颗英伟达B300 GPU。 有意思的是， 这座AI数据中心直接建在了一家番茄农场里 。 ▲日本福井县AI数据中心项目开工仪式现场，身后为番茄大棚和集装箱式数据中心（图源：Mynavi Agriculture） 冬天，GP",
      "source": "智东西",
      "zh": "原来，GPU除了训AI，还可以用来种菜、养鱼、烤番茄……"
-    },
-    {
-     "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
-     "link": "https://www.qbitai.com/2026/12/520392.html",
-     "pubDate": "Thu, 31 Dec 2026 07:51:19 +0000",
-     "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
-     "source": "量子位",
-     "zh": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗"
-    },
-    {
-     "title": "清华三兄弟：Skydive还需要更本质的创新",
-     "link": "https://www.qbitai.com/2026/12/520348.html",
-     "pubDate": "Thu, 31 Dec 2026 07:40:32 +0000",
-     "summary": "时空稀疏视觉大模型XeeAGI，面世了",
-     "source": "量子位",
-     "zh": "清华三兄弟：Skydive还需要更本质的创新"
-    },
-    {
-     "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
-     "link": "https://www.qbitai.com/2026/12/520322.html",
-     "pubDate": "Thu, 31 Dec 2026 06:30:02 +0000",
-     "summary": "连10后都进命题组了",
-     "source": "量子位",
-     "zh": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！"
-    },
-    {
-     "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
-     "link": "https://www.qbitai.com/2026/12/520317.html",
-     "pubDate": "Thu, 31 Dec 2026 05:28:39 +0000",
-     "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
-     "source": "量子位",
-     "zh": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」"
     },
     {
      "title": "别再单聊窗口了！AI时代的最后一个工作台已开源，专攻多任务",
@@ -152,6 +104,22 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "老黄对医疗AI的判断，让京东健康干出了眉目！"
+    },
+    {
+     "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+     "link": "https://www.qbitai.com/2026/12/520277.html",
+     "pubDate": "Thu, 31 Dec 2026 03:41:23 +0000",
+     "summary": "",
+     "source": "量子位",
+     "zh": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了"
+    },
+    {
+     "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+     "link": "https://www.qbitai.com/2026/12/520260.html",
+     "pubDate": "Thu, 31 Dec 2026 03:16:53 +0000",
+     "summary": "让前沿模型真正服务于生产",
+     "source": "量子位",
+     "zh": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地"
     },
     {
      "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
@@ -194,12 +162,28 @@ window.INDUSTRY_DATA = {
      "zh": "王虹和Levent Alpoge是男女朋友？？"
     },
     {
+     "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+     "link": "https://www.qbitai.com/2026/12/520243.html",
+     "pubDate": "Wed, 30 Dec 2026 13:32:06 +0000",
+     "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
+     "source": "量子位",
+     "zh": "这款空间相机抢先打入硅谷供应链，数据荒有解了！"
+    },
+    {
      "title": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026",
      "link": "https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026",
      "pubDate": "Wed, 30 Dec 2026 13:00:00 +0000",
      "summary": "From zero-shot basics to production-grade techniques, here’s how to get consistent, reliable results from large language models in your data science work.",
      "source": "KDnuggets",
      "zh": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026"
+    },
+    {
+     "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+     "link": "https://www.qbitai.com/2026/12/520127.html",
+     "pubDate": "Wed, 30 Dec 2026 11:51:56 +0000",
+     "summary": "10余款新品齐发，开发者突破100万",
+     "source": "量子位",
+     "zh": "国产GPU高光时刻：这片晶圆，纯国产的！"
     },
     {
      "title": "我用AI创业开发游戏，居然真赚到广告费了",
@@ -226,6 +210,14 @@ window.INDUSTRY_DATA = {
      "zh": "AI开始攻克基础科学，国产算力迎来新战场"
     },
     {
+     "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+     "link": "https://www.qbitai.com/2026/12/520116.html",
+     "pubDate": "Wed, 30 Dec 2026 10:13:28 +0000",
+     "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+     "source": "量子位",
+     "zh": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂"
+    },
+    {
      "title": "支撑Agent跑起来，推理节点真正比拼什么？海光用两套方案给出答案",
      "link": "https://zhidx.com/p/624631.html",
      "pubDate": "Wed, 30 Dec 2026 18:05:50 +0800",
@@ -240,6 +232,14 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | 毕伟豪 编辑｜漠影 如果AI已经能够生成一份近乎完美的会议纪要， 原始录音还有必要留着吗 ？ 放在两年前，我可能会犹豫一下。但放在今天，我的答案是，太有必要了。 临近年底，在准备一些年度盘点选题时，我发现自己 对过去一年采访中那些没能写进稿子里的内容 ，产生了浓厚的兴趣。 比如，一家AI公司对未来技术路线的判断，一名开发者随口提及的产品设想，甚至是某位高管在群访环节对竞争对手的评价。 这些内容放在当时，或许受限于文章篇幅，或许与选题主线关系不大，最终都没有出现在文章里。但放在几个月后的今天，其中一些内容却 可能成为一篇新文章的起点 。 恰好，最近在 梳理腾讯会议这一年的产品更",
      "source": "智东西",
      "zh": "回看腾讯会议这一年，我可能低估了每一段录音的价值"
+    },
+    {
+     "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+     "link": "https://www.qbitai.com/2026/12/520106.html",
+     "pubDate": "Wed, 30 Dec 2026 08:09:17 +0000",
+     "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+     "source": "量子位",
+     "zh": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%"
     },
     {
      "title": "AI圈的疯狂预言，可能半年内就要实现了｜对话面壁智能李宇轩",
@@ -1226,14 +1226,6 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Commercial Deep Space"
     },
     {
-     "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
-     "link": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
-     "pubDate": "Tue, 29 Dec 2026 22:41:56 +0000",
-     "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed… The post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space"
-    },
-    {
      "title": "Successful spacewalk complete; replacement coolant pump up and running",
      "link": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
      "pubDate": "Tue, 29 Dec 2026 22:00:53 +0000",
@@ -1258,14 +1250,6 @@ window.INDUSTRY_DATA = {
      "zh": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force"
     },
     {
-     "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
-     "pubDate": "Tue, 29 Dec 2026 17:03:20 +0000",
-     "summary": "The final days of 2026 will see a quiet launch manifest, with only three launches… The post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027"
-    },
-    {
      "title": "Top 5 of 2026: Satcom",
      "link": "https://payloadspace.com/top-5-of-2026-satcom/",
      "pubDate": "Tue, 29 Dec 2026 13:30:00 +0000",
@@ -1274,28 +1258,12 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Satcom"
     },
     {
-     "title": "Avio’s Vega C launches all-Italian radar constellation",
-     "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
-     "pubDate": "Mon, 28 Dec 2026 16:38:40 +0000",
-     "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Avio’s Vega C launches all-Italian radar constellation"
-    },
-    {
      "title": "Top 5 of 2026: Nuclear",
      "link": "https://payloadspace.com/top-5-of-2026-nuclear/",
      "pubDate": "Mon, 28 Dec 2026 13:30:00 +0000",
      "summary": "A lunar economy only works if the hardware sent to the Moon can operate for more than 14 days of lunar sunshine at a time. That’s where nuclear power comes in. The post Top 5 of 2026: Nuclear appeared first on Payload .",
      "source": "Payload",
      "zh": "Top 5 of 2026: Nuclear"
-    },
-    {
-     "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
-     "link": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
-     "pubDate": "Mon, 28 Dec 2026 04:44:00 +0000",
-     "summary": "NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "SLS Short Stack primed for 39B testing ahead of Artemis III"
     },
     {
      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
@@ -1328,14 +1296,6 @@ window.INDUSTRY_DATA = {
      "summary": "2026 was an exciting year for lunar lovers, with April’s round-the-Moon Artemis II mission providing a daily dose of “Moon joy”—and enough high-def photos and videos to satisfy even the biggest space nerds. The post Top 5 of 2026: Lunar appeared first on Payload .",
      "source": "Payload",
      "zh": "Top 5 of 2026: Lunar"
-    },
-    {
-     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
-     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
-     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
-     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
     }
    ]
   },
@@ -1554,6 +1514,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "xAI co-founder Igor Babuschkin&apos;s River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)",
+     "link": "https://www.techmeme.com/261231/p14#a261231p14",
+     "pubDate": "Thu, 31 Dec 2026 13:54:34 -0500",
+     "summary": "River AI : xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window &nbsp; &mdash;&nbsp; Open-Weight Pretraining Beyond Frontier Efficiency&nbsp; &mdash;&nbsp; Today we are releasing River-1-Base,",
+     "source": "Techmeme",
+     "zh": "xAI co-founder Igor Babuschkin&apos;s River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)"
+    },
+    {
      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
      "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
      "pubDate": "Thu, 31 Dec 2026 18:13:23 +0000",
@@ -1565,7 +1533,7 @@ window.INDUSTRY_DATA = {
      "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
      "link": "https://packages.ubuntu.com/",
      "pubDate": "Thu, 31 Dec 2026 18:04:40 +0000",
-     "summary": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 26 # Comments: 9",
+     "summary": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 34 # Comments: 12",
      "source": "Hacker News",
      "zh": "Packages.ubuntu.com certificate expired on 12/30/2026"
     },
@@ -1589,7 +1557,7 @@ window.INDUSTRY_DATA = {
      "title": "Most frontier labs are tracking you, and you cannot stop them",
      "link": "https://awfulaitools.com/blog",
      "pubDate": "Thu, 31 Dec 2026 17:22:05 +0000",
-     "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 222 # Comments: 99",
+     "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 264 # Comments: 116",
      "source": "Hacker News",
      "zh": "Most frontier labs are tracking you, and you cannot stop them"
     },
@@ -1610,18 +1578,10 @@ window.INDUSTRY_DATA = {
      "zh": "日本寿险大减值"
     },
     {
-     "title": "US National Debt Reaches $40.86T",
-     "link": "https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708",
-     "pubDate": "Thu, 31 Dec 2026 17:18:23 +0000",
-     "summary": "Article URL: https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708 Comments URL: https://news.ycombinator.com/item?id=51135704 Points: 29 # Comments: 20",
-     "source": "Hacker News",
-     "zh": "US National Debt Reaches $40.86T"
-    },
-    {
      "title": "Nimony 6.0.0 – The final evolution of Nim",
      "link": "https://nimony.org/version_6_0_0.html",
      "pubDate": "Thu, 31 Dec 2026 16:39:45 +0000",
-     "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 72 # Comments: 13",
+     "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 78 # Comments: 15",
      "source": "Hacker News",
      "zh": "Nimony 6.0.0 – The final evolution of Nim"
     },
@@ -1765,7 +1725,7 @@ window.INDUSTRY_DATA = {
      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
      "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
      "pubDate": "Thu, 31 Dec 2026 15:09:24 +0000",
-     "summary": "Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ Comments URL: https://news.ycombinator.com/item?id=51133791 Points: 162 # Comments: 163",
+     "summary": "Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ Comments URL: https://news.ycombinator.com/item?id=51133791 Points: 175 # Comments: 178",
      "source": "Hacker News",
      "zh": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History"
     },
@@ -1778,20 +1738,20 @@ window.INDUSTRY_DATA = {
      "zh": "职业经理人担任 CEO 的企业更可能降低薪水"
     },
     {
+     "title": "ChatGPT Desktop uploads local code with training and analytics off",
+     "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+     "pubDate": "Thu, 31 Dec 2026 15:01:25 +0000",
+     "summary": "Article URL: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 934 # Comments: 345",
+     "source": "Hacker News",
+     "zh": "ChatGPT Desktop uploads local code with training and analytics off"
+    },
+    {
      "title": "Firefox 通过欧盟的浏览器选择法律获得 800 万新用户",
      "link": "https://www.solidot.org/story?sid=86310",
      "pubDate": "Thu, 31 Dec 2026 22:45:37 +0800",
      "summary": "Mozilla CEO Anthony Enzor-DeMeo 透露，受益于欧盟的监管法律 Digital Markets Act（DMA），它获得了逾 800 万新用户。DMA 要求苹果和 Google 从 2024 年起向欧盟用户展示浏览器选择屏，允许用户选择非平台默认的浏览器。在此之前，iPhone 默认使用 Safari，而 Android 手机默认使用 Chrome。Mozilla 的统计显示，截至今年 5 月，浏览器选择屏为它带来了逾 600 万新用户。Mozilla 表示用户的留存率都很高。Firefox 的市场规模仍然较小，月活用户数为 2.05 亿，欧洲的市场份额约 5%，美",
      "source": "Solidot",
      "zh": "Firefox 通过欧盟的浏览器选择法律获得 800 万新用户"
-    },
-    {
-     "title": "换主半年后签下31.61亿算力大单，金海高科第二曲线待验收",
-     "link": "https://www.tmtpost.com/8259607.html",
-     "pubDate": "Thu, 31 Dec 2026 21:45:51 +0800",
-     "summary": "算力大单是否能转化为业绩，还要看后面几个交付节点。",
-     "source": "钛媒体",
-     "zh": "换主半年后签下31.61亿算力大单，金海高科第二曲线待验收"
     }
    ]
   },
@@ -2074,6 +2034,30 @@ window.INDUSTRY_DATA = {
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "特朗普被曝尚未决定对伊朗动武",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969607585.html",
+     "pubDate": "Fri, 01 Jan 2027 02:59:47 +0800",
+     "summary": "据以色列方面12月31日消息，美国总统特朗普当天在与以色列记者巴拉克·拉维德简短通话时表示，他尚未决定是否再次对伊朗动武。当被问及30日与高级国家安全顾问举行的伊朗问题会议时，特朗普说：“我不能告诉你。我们还没有作出决定。目前还没有决定。” 据悉，美国官员近期透露，特朗普正在考虑未来几天对伊朗发动新的军事行动，30日的会议引发外界猜测新打击是否迫在眉睫。两名听取会议简报的美国官员称，特朗普在会上权衡了相关选项，重点讨论了保持战备的必要性、美国对伊朗的海上封锁以及升级施压行动。与会者还讨论了伊朗是否会先发制人发动袭击，以试图打破当前僵局。分析指出，特朗普随时可能作出决定。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "特朗普被曝尚未决定对伊朗动武"
+    },
+    {
+     "title": "美国国债在月末延续跌势 期货成交量巨大",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969607311.html",
+     "pubDate": "Fri, 01 Jan 2027 02:54:01 +0800",
+     "summary": "在月末临近提前收盘之际，各期限美国国债收益率进一步攀升，日内涨幅均达到至少10个基点，国债 期货 成交量显著放大。2027年3月到期的10年期美国国债 期货 在纽约时间12:57至13:02期间成交约39.2万份合约，相当于过去一个月日均成交量约165万份的近四分之一。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国国债在月末延续跌势 期货成交量巨大"
+    },
+    {
+     "title": "Gamma“缓冲垫”消失 美股直面宏观风险 标普跌破7300点或引发年末抛售",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969607469.html",
+     "pubDate": "Fri, 01 Jan 2027 02:47:27 +0800",
+     "summary": "美股迎来2026年最后一个交易日，恰逢期权市场的“减震器”失灵，地缘政治和通胀风险却再度升温。 12月31日，彭博分析师Michael Ball撰文指出，随着负Gamma敞口扩大，美股对宏观风险的敏感性正在上升，年末最后一个交易日或将迎来剧烈震荡。 一方面，美国 铜 关税政策落地引发 铜 价飙升，美联储会议纪要进一步强化鹰派立场，叠加美国可能再次军事打击伊朗的担忧，市场风险偏好面临多重考验。另一方面，标普500指数净Gamma敞口已于周三转负，做市商的对冲行为正从抑制波动转向放大波动。 眼下，7300点成为标普500指数的关键防线。一旦有效跌破这一水平并向7250点靠拢，美股可能面临一场更为无",
+     "source": "东方财富股票",
+     "zh": "Gamma“缓冲垫”消失 美股直面宏观风险 标普跌破7300点或引发年末抛售"
+    },
+    {
      "title": "Gamma“缓冲垫”消失，美股直面宏观风险，标普跌破7300点或引发年末抛售",
      "link": "https://wallstreetcn.com/articles/3789342",
      "pubDate": "Fri, 01 Jan 2027 02:45:29 +0800",
@@ -2090,12 +2074,12 @@ window.INDUSTRY_DATA = {
      "zh": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027"
     },
     {
-     "title": "临近收盘 现货黄金2026年预计下跌超16% 为2013年以来最差年度表现",
+     "title": "贵金属2026年料录得大跌",
      "link": "https://finance.eastmoney.com/news/1351,202701013969607028.html",
      "pubDate": "Fri, 01 Jan 2027 02:42:32 +0800",
-     "summary": "临近收盘，现货 黄金 2026年预计下跌超16%，为2013年以来最差年度表现。 （文章来源：财联社）",
+     "summary": "临近收盘，现货 黄金 2026年预计下跌超16%，为2013年以来最差年度表现。现货 白银 2026年预计下跌超40%，据LSEG可追溯至1983年的数据，为有记录以来最差年度表现。现货铂金2026年预计下跌29%，为2008年以来最差年度；现货钯金2026年预计下跌超40%，同为2008年以来最差年度。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "临近收盘 现货黄金2026年预计下跌超16% 为2013年以来最差年度表现"
+     "zh": "贵金属2026年料录得大跌"
     },
     {
      "title": "临近收盘，现货黄金2026年预计下跌超16%，为2013年以来最差年度表现",
@@ -2106,28 +2090,12 @@ window.INDUSTRY_DATA = {
      "zh": "临近收盘，现货黄金2026年预计下跌超16%，为2013年以来最差年度表现"
     },
     {
-     "title": "Meta人工智能负责人就泄露言论向员工致歉",
+     "title": "Meta首席AI官就争议言论向员工道歉",
      "link": "https://finance.eastmoney.com/news/1351,202701013969606966.html",
      "pubDate": "Fri, 01 Jan 2027 02:33:31 +0800",
-     "summary": "Meta 人工智能 负责人就泄露言论向员工致歉。 （文章来源：财联社）",
+     "summary": "Meta Platforms首席AI官 亚历山大 ·王就此前在私人聚会上贬低人类能力的言论向员工发送内部道歉信，称相关措辞完全不当，尤其不应以Meta代表的身份发表。他强调，自己不认为人类“愚蠢或可以被取代”，并承诺今后会更加谨慎。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "Meta人工智能负责人就泄露言论向员工致歉"
-    },
-    {
-     "title": "泽连斯基签署总统令 解除扎卢日内乌克兰驻英国大使职务",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969607211.html",
-     "pubDate": "Fri, 01 Jan 2027 02:30:33 +0800",
-     "summary": "当地时间12月31日，乌克兰总统泽连斯基签署总统令，解除扎卢日内乌克兰驻英国特命全权大使职务。总统令已于当天在乌总统府网站公布。 扎卢日内的媒体顾问奥克萨娜·托罗普12月18日表示，乌克兰驻英国大使、乌克兰武装部队前任总司令扎卢日内当天已提交辞职申请。 此外，泽连斯基当天签署总统令，解除了苏哈乔夫乌克兰国家调查局局长职务。苏哈乔夫于2021年12月31日获任国家调查局局长，任期已满五年。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "泽连斯基签署总统令 解除扎卢日内乌克兰驻英国大使职务"
-    },
-    {
-     "title": "“圣诞行情”恐落空！美股年末四连跌 AI泡沫担忧、鹰派美联储与油价冲击三重打压",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969606720.html",
-     "pubDate": "Fri, 01 Jan 2027 02:29:12 +0800",
-     "summary": "2026年最后一个交易日，美股仍未能摆脱抛售压力，未到午盘，标普500指数、道指和纳指的日内跌幅就已经扩大至1%以上、势将连续第四个交易日收跌。此前市场期待的“圣诞行情”不仅迟迟没有兑现，反而在年末最后几个交易日遭遇连续打击。 这轮回落并非单纯的年末获利了结。AI投资回报的不确定性、美联储释放的进一步加息信号、美国国债收益率走高，以及美伊紧张局势推升油价，共同削弱了投资者的风险偏好。尤其值得注意的是，2026年美股虽然仍有望录得年度上涨，但三大指数全年涨幅均可能创四年来最小，标普500更面临自1957年以来首次连续四个月月线收跌的局面。 主流财经媒体将2026年美股市场概括为一个受到AI交易不",
-     "source": "东方财富股票",
-     "zh": "“圣诞行情”恐落空！美股年末四连跌 AI泡沫担忧、鹰派美联储与油价冲击三重打压"
+     "zh": "Meta首席AI官就争议言论向员工道歉"
     },
     {
      "title": "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices",
@@ -2250,6 +2218,14 @@ window.INDUSTRY_DATA = {
      "zh": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades"
     },
     {
+     "title": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal",
+     "link": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+     "pubDate": "Thu, 31 Dec 2026 17:32:38 GMT",
+     "summary": "Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&A law is inapplicable",
+     "source": "Financial Times",
+     "zh": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal"
+    },
+    {
      "title": "U.S. natural gas inventory net change of -79 Bcf for week ended December 25 – EIA",
      "link": "https://seekingalpha.com/news/4687745-us-natural-gas-inventory-net-change-of--79-bcf-for-week-ended-december-25-eia?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 31 Dec 2026 12:29:43 -0500",
@@ -2272,22 +2248,6 @@ window.INDUSTRY_DATA = {
      "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
      "source": "CNBC",
      "zh": "Energy investing outlook for 2027: Four themes to watch"
-    },
-    {
-     "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-     "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
-     "pubDate": "Thu, 31 Dec 2026 16:20:58 GMT",
-     "summary": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.",
-     "source": "CNBC",
-     "zh": "New Medicaid work requirements are about to go into effect. Many states are not ready"
-    },
-    {
-     "title": "报道：英伟达拟投68亿美元支持三星电机建厂，加码AI芯片先进封装基板产能",
-     "link": "https://wallstreetcn.com/articles/3789339",
-     "pubDate": "Thu, 31 Dec 2026 23:55:17 +0800",
-     "summary": "AI算力竞赛持续升温，英伟达正将巨额资金投向芯片供应链上游，以确保关键零部件的供应。 12月31日，据《韩国经济日报》报道， 英伟达计划投资约9万亿韩元（约合68亿美元），支持三星电机（Samsung Electro-Mechanics）扩大先进半导体封装基板产能。 据报道，这笔资金将用于支持三星电机在韩国世宗和釜山建设新工厂，生产用于AI芯片的先进封装基板。 若消息属实，这将是英伟达首次被披露向三星电机两座工厂提供资金支持的具体规模。 此前，双方已于11月宣布扩大合作，但并未公布投资金额。 《韩国经济日报》未披露消息来源，也未说明这笔资金将以何种形式提供。截至目前，英伟达和三星电机均未证实上",
-     "source": "华尔街见闻",
-     "zh": "报道：英伟达拟投68亿美元支持三星电机建厂，加码AI芯片先进封装基板产能"
     }
    ]
   },
@@ -2297,6 +2257,14 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Can 'slow earthquakes' help scientists predict where the next mega-quake will hit?",
+     "link": "https://www.livescience.com/planet-earth/earthquakes/can-slow-earthquakes-help-scientists-predict-where-the-next-mega-quake-will-hit",
+     "pubDate": "Thu, 31 Dec 2026 19:00:00 +0000",
+     "summary": "Monitoring these silent movements of tectonic plates is enabling seismologists to determine the precise location — and the approximate magnitude — of future major earthquakes",
+     "source": "Live Science",
+     "zh": "Can 'slow earthquakes' help scientists predict where the next mega-quake will hit?"
+    },
     {
      "title": "The 'mono' virus — a key trigger for MS — may push immune cells into overdrive",
      "link": "https://www.livescience.com/health/immune-system/the-mono-virus-a-key-trigger-for-ms-may-push-immune-cells-into-overdrive",
@@ -2352,14 +2320,6 @@ window.INDUSTRY_DATA = {
      "summary": "Findings about our human ancestors continue to surprise us, especially those from 2026.",
      "source": "Live Science",
      "zh": "10 wild things we learned about our human ancestors in 2026, from a new face for Denisovans to the fact we're part 'ghost'"
-    },
-    {
-     "title": "12 of our most mind-blowing neuroscience stories from 2026",
-     "link": "https://www.livescience.com/health/neuroscience/12-of-our-most-mind-blowing-neuroscience-stories-from-2026",
-     "pubDate": "Wed, 30 Dec 2026 21:00:00 +0000",
-     "summary": "Here are 12 intriguing neuroscience stories we covered in 2026, describing artificial neurons, lab-grown minibrains, psychedelics and more.",
-     "source": "Live Science",
-     "zh": "12 of our most mind-blowing neuroscience stories from 2026"
     },
     {
      "title": "This year’s fossil finds make us glad we’re living in 2026",

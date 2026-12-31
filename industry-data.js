@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2027/1/1 03:31:52",
+ "generated_at": "2027/1/1 03:51:55",
  "recent_days": 7,
  "industries": [
   {
@@ -314,14 +314,6 @@ window.INDUSTRY_DATA = {
      "zh": "2026 in Review: Readers’ Top 10 Articles"
     },
     {
-     "title": "Fable: An Egg Boiled By A Genius",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-an-egg-boiled-by-a-genius-2026-12/",
-     "pubDate": "Thu, 31 Dec 2026 14:11:36 +0000",
-     "summary": "One of the greatest mathematicians of all time and a foundational pioneer of computing was famously absent minded. When his wife was ill in bed, she asked him for a […] The post Fable: An Egg Boiled By A Genius appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Fable: An Egg Boiled By A Genius"
-    },
-    {
      "title": "A Bigger Design Space Is Only as Valuable as Your Ability to Explore It",
      "link": "https://semiwiki.com/artificial-intelligence/378078-a-bigger-design-space-is-only-as-valuable-as-your-ability-to-explore-it/",
      "pubDate": "Thu, 31 Dec 2026 14:00:30 +0000",
@@ -352,46 +344,6 @@ window.INDUSTRY_DATA = {
      "summary": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry Two Weeks In Review appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Chip Industry Two Weeks In Review"
-    },
-    {
-     "title": "Electronics figures in New Year Honours",
-     "link": "https://www.electronicsweekly.com/news/business/electronics-figures-in-new-year-honours-2026-12/",
-     "pubDate": "Thu, 31 Dec 2026 06:48:08 +0000",
-     "summary": "The New Years Honours List includes a number of people from the electronics industry including: Professor Qammer Abbasi (OBE): Professor at the University of Glasgow, honoured for services to communication […] The post Electronics figures in New Year Honours appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Electronics figures in New Year Honours"
-    },
-    {
-     "title": "Intel said to be looking at buying CPU startup Rosaic Labs",
-     "link": "https://www.electronicsweekly.com/news/business/intel-said-to-be-looking-at-buying-cpu-startup-rosaic-2026-12/",
-     "pubDate": "Thu, 31 Dec 2026 06:16:13 +0000",
-     "summary": "Six month-old Rosaic Labs is said to be in the acquisition sights of Intel, reports The Information. Its CEO is Amarjit Gill who has co-invested with Intel CEO Lip-Bu Tan. […] The post Intel said to be looking at buying CPU startup Rosaic Labs appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Intel said to be looking at buying CPU startup Rosaic Labs"
-    },
-    {
-     "title": "Huawei revenues hit $150bn",
-     "link": "https://www.electronicsweekly.com/news/business/huawei-revenues-hit-150bn-2026-12/",
-     "pubDate": "Thu, 31 Dec 2026 06:14:15 +0000",
-     "summary": "Huawei had sales of $150 billion in 2026 and is “off to a good start” on AI, according to Rotating Chairman Eric Xu (pictured), “Geopolitical uncertainty will keep the supply […] The post Huawei revenues hit $150bn appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Huawei revenues hit $150bn"
-    },
-    {
-     "title": "TSMC bags up $9 of every $10 of 2026 foundry market growth",
-     "link": "https://www.electronicsweekly.com/news/business/tsmc-bags-up-9-of-every-10-of-2026-foundry-market-growth-2026-12/",
-     "pubDate": "Thu, 31 Dec 2026 06:11:26 +0000",
-     "summary": "Of every $10 added to Q4 foundry market sales, this year, almost $9 will go to TSMC, says Counterpoint Research. 2026 foundry sales are estimated at $236 billion and TSMC’s […] The post TSMC bags up $9 of every $10 of 2026 foundry market growth appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "TSMC bags up $9 of every $10 of 2026 foundry market growth"
-    },
-    {
-     "title": "Diamond interposers route heat away from processor  hot spots",
-     "link": "https://www.electronicsweekly.com/news/business/diamond-interposers-2026-12/",
-     "pubDate": "Thu, 31 Dec 2026 06:06:11 +0000",
-     "summary": "Diamond Quanta, developer of the Adamantine Platform, will demonstrate its Adamantine Thermal diamond-glass interposer at CES 2027. The interposer is designed to route heat away from hot spots that can […] The post Diamond interposers route heat away from processor hot spots appeared first on Electr",
-     "source": "Electronics Weekly",
-     "zh": "Diamond interposers route heat away from processor  hot spots"
     },
     {
      "title": "Titanium nitride buffer allows low-temperature AlScN epi on 4-inch sapphire",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al. Abstract Excerpt: “We present ALDTwin, a hybrid physics-ba",
      "source": "Semiconductor Engineering",
      "zh": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)"
+    },
+    {
+     "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+     "link": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
+     "pubDate": "Mon, 28 Dec 2026 22:32:18 +0000",
+     "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent co",
+     "source": "Semiconductor Engineering",
+     "zh": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)"
+    },
+    {
+     "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
+     "link": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
+     "pubDate": "Mon, 28 Dec 2026 22:22:59 +0000",
+     "summary": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Research. Abstract: “Cu–Cu hybrid bonding at reduced thermal budgets depends critically on reliable grain intermixing across the bonding interface. Yet interfacia",
+     "source": "Semiconductor Engineering",
+     "zh": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)"
+    },
+    {
+     "title": "Silicon carbide UV single-photon detector with record-low dark count rate",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nanjing-281226.shtml",
+     "pubDate": "Mon, 28 Dec 2026 18:56:42 GMT",
+     "summary": "At the 72nd annual IEEE International Electron Devices Meeting (IEDM 2026) in San Francisco, CA, USA (12–16 December), researchers at Nanjing University and Hefei Laboratory in China presented a silicon carbide (SiC) ultraviolet single-photon avalanche diode (SPAD) with more than a 100-fold reductio",
+     "source": "Semiconductor Today",
+     "zh": "Silicon carbide UV single-photon detector with record-low dark count rate"
+    },
+    {
+     "title": "New model predicts how GaN grows along boundary between liquid metal and solid crystal",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/universityofmichigan-281226.shtml",
+     "pubDate": "Mon, 28 Dec 2026 16:53:37 GMT",
+     "summary": "In findings that are said to help to solve a major challenge in semiconductor manufacturing, a new computational framework predicts how gallium nitride (GaN) crystals grow along the boundary between liquid metal and solid crystal, according to a University of Michigan Engineering-led study (‘The rol",
+     "source": "Semiconductor Today",
+     "zh": "New model predicts how GaN grows along boundary between liquid metal and solid crystal"
+    },
+    {
+     "title": "The Top 5 Semiconductor Stories of 2026",
+     "link": "https://spectrum.ieee.org/top-semiconductor-news-2026",
+     "pubDate": "Mon, 28 Dec 2026 14:00:02 +0000",
+     "summary": "I saw a lot of presentations on new semiconductor R&D this year . As you might expect, most of them had something to do with AI. As a technology sector, AI makes a lot of demands on semiconductors—more and weirder memory, chips wholly dedicated to its structure, new ways to keep silicon from melting",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "The Top 5 Semiconductor Stories of 2026"
+    },
+    {
+     "title": "Fraunhofer IAF contributes InGaAs-mHEMT-based circuits and modules to Open6GHub",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/fraunhoferiaf-281226.shtml",
+     "pubDate": "Mon, 28 Dec 2026 10:21:54 GMT",
+     "summary": "Fraunhofer Institute for Applied Solid State Physics IAF of Freiburg, Germany has developed circuits and modules for terahertz (THz) radio links based on its proprietary indium gallium arsenide (InGaAs) metamorphic high-electron-mobility transistor (mHEMT) technology...",
+     "source": "Semiconductor Today",
+     "zh": "Fraunhofer IAF contributes InGaAs-mHEMT-based circuits and modules to Open6GHub"
     }
    ]
   },
@@ -1226,6 +1226,14 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Commercial Deep Space"
     },
     {
+     "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+     "link": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+     "pubDate": "Tue, 29 Dec 2026 22:41:56 +0000",
+     "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed… The post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space"
+    },
+    {
      "title": "Successful spacewalk complete; replacement coolant pump up and running",
      "link": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
      "pubDate": "Tue, 29 Dec 2026 22:00:53 +0000",
@@ -1250,6 +1258,14 @@ window.INDUSTRY_DATA = {
      "zh": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force"
     },
     {
+     "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
+     "pubDate": "Tue, 29 Dec 2026 17:03:20 +0000",
+     "summary": "The final days of 2026 will see a quiet launch manifest, with only three launches… The post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027"
+    },
+    {
      "title": "Top 5 of 2026: Satcom",
      "link": "https://payloadspace.com/top-5-of-2026-satcom/",
      "pubDate": "Tue, 29 Dec 2026 13:30:00 +0000",
@@ -1258,12 +1274,28 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Satcom"
     },
     {
+     "title": "Avio’s Vega C launches all-Italian radar constellation",
+     "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+     "pubDate": "Mon, 28 Dec 2026 16:38:40 +0000",
+     "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Avio’s Vega C launches all-Italian radar constellation"
+    },
+    {
      "title": "Top 5 of 2026: Nuclear",
      "link": "https://payloadspace.com/top-5-of-2026-nuclear/",
      "pubDate": "Mon, 28 Dec 2026 13:30:00 +0000",
      "summary": "A lunar economy only works if the hardware sent to the Moon can operate for more than 14 days of lunar sunshine at a time. That’s where nuclear power comes in. The post Top 5 of 2026: Nuclear appeared first on Payload .",
      "source": "Payload",
      "zh": "Top 5 of 2026: Nuclear"
+    },
+    {
+     "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+     "link": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+     "pubDate": "Mon, 28 Dec 2026 04:44:00 +0000",
+     "summary": "NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "SLS Short Stack primed for 39B testing ahead of Artemis III"
     },
     {
      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
@@ -1296,6 +1328,14 @@ window.INDUSTRY_DATA = {
      "summary": "2026 was an exciting year for lunar lovers, with April’s round-the-Moon Artemis II mission providing a daily dose of “Moon joy”—and enough high-def photos and videos to satisfy even the biggest space nerds. The post Top 5 of 2026: Lunar appeared first on Payload .",
      "source": "Payload",
      "zh": "Top 5 of 2026: Lunar"
+    },
+    {
+     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
+     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
     }
    ]
   },
@@ -1482,6 +1522,14 @@ window.INDUSTRY_DATA = {
      "zh": "Why One-Size-Fits-All AI Governance Fails in APAC"
     },
     {
+     "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+     "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+     "pubDate": "Tue, 29 Dec 2026 23:17:21 +0000",
+     "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeb",
+     "source": "Krebs on Security",
+     "zh": "Happy 17th Birthday to KrebsOnSecurity.com"
+    },
+    {
      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
      "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
      "pubDate": "Tue, 29 Dec 2026 14:30:00 GMT",
@@ -1506,6 +1554,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Sources: Alexandr Wang apologized to Meta staff, saying he doesn&apos;t believe humans are \"stupid or replaceable\" and he will be \"more thoughtful\" in the future (Jyoti Mann/The Information)",
+     "link": "https://www.techmeme.com/261231/p18#a261231p18",
+     "pubDate": "Thu, 31 Dec 2026 14:45:01 -0500",
+     "summary": "Jyoti Mann / The Information : Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are &ldquo;stupid or replaceable&rdquo; and he will be &ldquo;more thoughtful&rdquo; in the future &nbsp; &mdash;&nbsp; Meta Platforms' Chief AI Officer Alexandr Wang told employees that ",
+     "source": "Techmeme",
+     "zh": "Sources: Alexandr Wang apologized to Meta staff, saying he doesn&apos;t believe humans are \"stupid or replaceable\" and he will be \"more thoughtful\" in the future (Jyoti Mann/The Information)"
+    },
+    {
+     "title": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)",
+     "link": "https://www.techmeme.com/261231/p17#a261231p17",
+     "pubDate": "Thu, 31 Dec 2026 14:35:01 -0500",
+     "summary": "Andrew Tangel / Wall Street Journal : The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September &nbsp; &mdash;&nbsp; Agreement allows U.S. government to own up to 10% of startup Air Space Intelligence, ",
+     "source": "Techmeme",
+     "zh": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)"
+    },
+    {
      "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
      "link": "https://www.techmeme.com/261231/p16#a261231p16",
      "pubDate": "Thu, 31 Dec 2026 14:15:03 -0500",
@@ -1525,7 +1589,7 @@ window.INDUSTRY_DATA = {
      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
      "link": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
      "pubDate": "Thu, 31 Dec 2026 19:00:34 +0000",
-     "summary": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 163 # Comments: 63",
+     "summary": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 192 # Comments: 104",
      "source": "Hacker News",
      "zh": "Every new Democrat in the House has campaign money from people at Anthropic"
     },
@@ -1541,7 +1605,7 @@ window.INDUSTRY_DATA = {
      "title": "River-1-Base (2.66T-parameter open-weight model)",
      "link": "https://river.ai/river-1-base",
      "pubDate": "Thu, 31 Dec 2026 18:35:42 +0000",
-     "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 3 # Comments: 1",
+     "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 47 # Comments: 5",
      "source": "Hacker News",
      "zh": "River-1-Base (2.66T-parameter open-weight model)"
     },
@@ -1557,7 +1621,7 @@ window.INDUSTRY_DATA = {
      "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
      "link": "https://packages.ubuntu.com/",
      "pubDate": "Thu, 31 Dec 2026 18:04:40 +0000",
-     "summary": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 57 # Comments: 21",
+     "summary": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 64 # Comments: 24",
      "source": "Hacker News",
      "zh": "Packages.ubuntu.com certificate expired on 12/30/2026"
     },
@@ -1570,18 +1634,10 @@ window.INDUSTRY_DATA = {
      "zh": "In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys (Stephanie Palazzolo/The Information)"
     },
     {
-     "title": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)",
-     "link": "https://www.techmeme.com/261231/p12#a261231p12",
-     "pubDate": "Thu, 31 Dec 2026 12:35:02 -0500",
-     "summary": "Justin Drake / @drakefjustin : Ethereum researcher Justin Drake urges users to &ldquo;safely&rdquo; exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI &nbsp; &mdash;&nbsp; Disclaimer: this is a personal take, not an EF one. I am posting it because ",
-     "source": "Techmeme",
-     "zh": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)"
-    },
-    {
      "title": "Most frontier labs are tracking you, and you cannot stop them",
      "link": "https://awfulaitools.com/blog",
      "pubDate": "Thu, 31 Dec 2026 17:22:05 +0000",
-     "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 314 # Comments: 135",
+     "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 338 # Comments: 145",
      "source": "Hacker News",
      "zh": "Most frontier labs are tracking you, and you cannot stop them"
     },
@@ -1605,17 +1661,9 @@ window.INDUSTRY_DATA = {
      "title": "Nimony 6.0.0 – The final evolution of Nim",
      "link": "https://nimony.org/version_6_0_0.html",
      "pubDate": "Thu, 31 Dec 2026 16:39:45 +0000",
-     "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 86 # Comments: 20",
+     "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 88 # Comments: 22",
      "source": "Hacker News",
      "zh": "Nimony 6.0.0 – The final evolution of Nim"
-    },
-    {
-     "title": "France&apos;s Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services (William Horobin/Bloomberg)",
-     "link": "https://www.techmeme.com/261231/p11#a261231p11",
-     "pubDate": "Thu, 31 Dec 2026 11:25:03 -0500",
-     "summary": "William Horobin / Bloomberg : France's Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services &nbsp; &mdash;&nbsp; France's Interior Ministry suspended services on the website of the agency that manages id",
-     "source": "Techmeme",
-     "zh": "France&apos;s Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services (William Horobin/Bloomberg)"
     },
     {
      "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
@@ -2026,6 +2074,86 @@ window.INDUSTRY_DATA = {
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "Micron stock on track for first 9-day losing streak since 2015",
+     "link": "https://seekingalpha.com/news/4687867-micron-stock-on-track-for-first-9-day-losing-streak-since-2015?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 14:39:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Micron stock on track for first 9-day losing streak since 2015"
+    },
+    {
+     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+     "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+     "pubDate": "Thu, 31 Dec 2026 19:38:25 GMT",
+     "summary": "Wall Street stocks slide as traders fret over spectre of fresh flare-up of hostilities in the Middle East",
+     "source": "Financial Times",
+     "zh": "Oil and Treasury yields jump as Trump weighs new strikes on Iran"
+    },
+    {
+     "title": "WTI原油期货结算价为每桶80.87美元 布伦特原油期货结算价为每桶90.33美元",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969609952.html",
+     "pubDate": "Fri, 01 Jan 2027 03:37:14 +0800",
+     "summary": "WTI原油 期货 结算价为每桶80.87美元，上涨4.51美元，涨幅5.91%。布伦特原油 期货 结算价为每桶90.33美元，上涨6.01美元，涨幅7.13%。",
+     "source": "东方财富股票",
+     "zh": "WTI原油期货结算价为每桶80.87美元 布伦特原油期货结算价为每桶90.33美元"
+    },
+    {
+     "title": "美国天然气期货2026年累计下跌约27% 创2023年以来最差年度表现",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969609865.html",
+     "pubDate": "Fri, 01 Jan 2027 03:37:14 +0800",
+     "summary": "美国 天然气 期货 2026年累计下跌约27%，创2023年以来最差年度表现。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国天然气期货2026年累计下跌约27% 创2023年以来最差年度表现"
+    },
+    {
+     "title": "Starcloud, backed by Nvidia, gets FCC approval for orbital data centers",
+     "link": "https://seekingalpha.com/news/4687866-starcloud-backed-by-nvidia-gets-fcc-approval-for-orbital-data-centers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 14:37:07 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Starcloud, backed by Nvidia, gets FCC approval for orbital data centers"
+    },
+    {
+     "title": "WTI原油期货结算价为每桶80.87美元，上涨4.51美元，涨幅5.91%",
+     "link": "https://finance.eastmoney.com/news/11233,202701013969610042.html",
+     "pubDate": "Fri, 01 Jan 2027 03:35:29 +0800",
+     "summary": "WTI原油 期货 结算价为每桶80.87美元，上涨4.51美元，涨幅5.91%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "WTI原油期货结算价为每桶80.87美元，上涨4.51美元，涨幅5.91%"
+    },
+    {
+     "title": "After late 2026 defensive rotation, Deutsche turns cautious on CPG valuations",
+     "link": "https://seekingalpha.com/news/4687865-after-late-2026-defensive-rotation-deutsche-turns-cautious-on-cpg-valuations?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 14:33:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "After late 2026 defensive rotation, Deutsche turns cautious on CPG valuations"
+    },
+    {
+     "title": "中国地震台网自动测定：01月01日03时21分在宁夏固原市原州区附近发生3.8级左右地震",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969609764.html",
+     "pubDate": "Fri, 01 Jan 2027 03:25:18 +0800",
+     "summary": "中国地震台网自动测定：01月01日03时21分在宁夏固原市原州区附近（北纬36.00度，东经106.10度）发生3.8级左右地震，最终结果以正式速报为准。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "中国地震台网自动测定：01月01日03时21分在宁夏固原市原州区附近发生3.8级左右地震"
+    },
+    {
+     "title": "中国地震台网自动测定：01月01日03时21分在宁夏固原市原州区附近（北纬36.00度，东经106.10度）发生3.8级左右地震，最终结果以正式速报为准",
+     "link": "https://finance.eastmoney.com/news/11790,202701013969609631.html",
+     "pubDate": "Fri, 01 Jan 2027 03:23:56 +0800",
+     "summary": "中国地震台网自动测定：01月01日03时21分在宁夏固原市原州区附近（北纬36.00度，东经106.10度）发生3.8级左右地震，最终结果以正式速报为准。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "中国地震台网自动测定：01月01日03时21分在宁夏固原市原州区附近（北纬36.00度，东经106.10度）发生3.8级左右地震，最终结果以正式速报为准"
+    },
+    {
+     "title": "伊朗称霍尔木兹海峡附近发生四起油轮爆炸事件",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969609582.html",
+     "pubDate": "Fri, 01 Jan 2027 03:22:49 +0800",
+     "summary": "当地时间31日晚，伊朗伊斯兰革命卫队海军表示，当天早些时候，四艘油轮在霍尔木兹海峡附近发生爆炸。其中一艘油轮在盖奈姆岛以北发生爆炸并起火，另一艘在霍尔木兹海峡以西发生爆炸，另外两艘则在霍尔木兹海峡以东发生爆炸并起火。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "伊朗称霍尔木兹海峡附近发生四起油轮爆炸事件"
+    },
+    {
      "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
      "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
      "pubDate": "Thu, 31 Dec 2026 19:21:31 GMT",
@@ -2046,48 +2174,8 @@ window.INDUSTRY_DATA = {
      "link": "https://finance.eastmoney.com/news/1345,202612313969517236.html",
      "pubDate": "Fri, 01 Jan 2027 03:17:11 +0800",
      "summary": "美东时间周四，美股三大指数集体下跌，截至发稿，道琼斯指数跌1.13%， 纳斯达克 综合 指数跌1.38%，标普500指数跌1.22%。 航空股走低， 美国航空 、 联合航空 跌超4%， 达美航空 跌超3%。 美股“科技七巨头”普跌， 苹果 股价下跌1.26%， 微软 股价下跌1.89%， 谷歌-C 股价下跌1.10%， 英伟达 股价下跌1.71%， 亚马逊 股价下跌1.27%，Meta股价下跌1.53%， 特斯拉 股价下跌0.42%。 美股矿业及金属股走高， 南方铜业 涨超5%， 泰克资源 涨超4%， 力拓 涨超1%。 国际油价大涨，美、布两油 期货 涨幅均超过6%，消息面上，特朗普正在考虑对",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "美股三大指数集体下跌 纳指跌超1% 国际油价大涨"
-    },
-    {
-     "title": "iPhone遭恶意攻击！苹果回应→",
-     "link": "https://finance.eastmoney.com/news/1354,202701013969609124.html",
-     "pubDate": "Fri, 01 Jan 2027 03:16:54 +0800",
-     "summary": "近日， 网络安全 机构ReconX发布公告称，其发现全球超过2000个网站存在针对 苹果 iPhone手机的恶意代码或可加载相关代码的脚本，其中超过500个网站属于 银行 、政府、 医院 和学校等多种公共机构，且调查发现被植入恶意代码的网页数量还在增加。 在运行部分旧版iOS的iPhone上，即便用户不点击广告、不下载任何应用程序，仅打开相关网页，就可能遭受网络攻击。 根据ReconX的调查，此次发现的恶意代码主要与两款名为DarkSword和Coruna的网络攻击工具有关，其中DarkSword针对iOS 18.4至18.7.2版本的iPhone进行攻击；Coruna的针对目标为更旧的iOS",
-     "source": "东方财富股票",
-     "zh": "iPhone遭恶意攻击！苹果回应→"
-    },
-    {
-     "title": "美国五年期国债收益率涨15个基点 刷新日高至5.04%",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969609085.html",
-     "pubDate": "Fri, 01 Jan 2027 03:15:35 +0800",
-     "summary": "美国五年期国债收益率涨15个基点，刷新日高至5.04%。",
-     "source": "东方财富股票",
-     "zh": "美国五年期国债收益率涨15个基点 刷新日高至5.04%"
-    },
-    {
-     "title": "美国联邦航空管理局敲定了一项协议 授予美国政府一项认购权",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969608939.html",
-     "pubDate": "Fri, 01 Jan 2027 03:04:37 +0800",
-     "summary": "美国联邦航空管理局（FAA）敲定了一项协议，授予美国政府一项认购权，可收购总部位于波士顿的初创公司Air Space Intelligence最多10%的股权。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国联邦航空管理局敲定了一项协议 授予美国政府一项认购权"
-    },
-    {
-     "title": "美国联邦航空管理局（FAA）敲定了一项协议，授予美国政府一项认购权，可收购总部位于波士顿的初创公司Air Space Intelligence最多10%的股权",
-     "link": "https://finance.eastmoney.com/news/1354,202701013969608856.html",
-     "pubDate": "Fri, 01 Jan 2027 03:02:35 +0800",
-     "summary": "美国联邦航空管理局（FAA）敲定了一项协议，授予美国政府一项认购权，可收购总部位于波士顿的初创公司Air Space Intelligence最多10%的股权。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国联邦航空管理局（FAA）敲定了一项协议，授予美国政府一项认购权，可收购总部位于波士顿的初创公司Air Space Intelligence最多10%的股权"
-    },
-    {
-     "title": "波兰外交部：已就无人机侵犯领空向俄方递交抗议照会",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969607688.html",
-     "pubDate": "Fri, 01 Jan 2027 03:00:54 +0800",
-     "summary": "当地时间12月31日，波兰外交部发言人马切伊·韦维乌尔表示，外交部已就俄罗斯攻击型 无人机 12月26日侵犯波兰领空一事，在莫斯科和华沙两地同时向俄方递交抗议照会，并附有明确证实 无人机 来源的图片资料。 该发言人表示，波兰坚决谴责俄方违反国际法、威胁波兰及其公民安全的行为，要求停止此类行为，并保留采取国际法所规定的一切必要措施的权利。 12月26日晚，一架俄罗斯 无人机 进入波兰领空，随后在靠近乌克兰边境的卢布林省赫鲁别舒夫附近坠落。波兰总理图斯克29日表示，有关部门已确认该无人机为俄罗斯所有。波兰国防部长科希尼亚克-卡梅什称，该无人机在波兰领空停留约2分30秒，飞行约20公里。 此前，普京",
-     "source": "东方财富股票",
-     "zh": "波兰外交部：已就无人机侵犯领空向俄方递交抗议照会"
     },
     {
      "title": "Gamma“缓冲垫”消失，美股直面宏观风险，标普跌破7300点或引发年末抛售",
@@ -2138,18 +2226,10 @@ window.INDUSTRY_DATA = {
      "zh": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?"
     },
     {
-     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-     "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-     "pubDate": "Thu, 31 Dec 2026 18:08:29 GMT",
-     "summary": "Wall Street stocks slide as traders fret over spectre of fresh flare-up of hostilities in the Middle East",
-     "source": "Financial Times",
-     "zh": "Oil and Treasury yields jump as Trump weighs new strikes on Iran"
-    },
-    {
      "title": "通胀担忧扼杀“圣诞行情”！美股年末四连跌，创1996年以来最差收官日",
      "link": "https://wallstreetcn.com/articles/3789343",
      "pubDate": "Fri, 01 Jan 2027 02:05:55 +0800",
-     "summary": "2026年最后一个交易日，美股仍未能摆脱抛售压力，未到午盘，标普500指数、道指和纳指的日内跌幅就已经扩大至1%以上、势将连续第四个交易日收跌。此前市场期待的“圣诞行情”不仅迟迟没有兑现，反而在年末最后几个交易日遭遇连续打击，创1996年来最糟糕的年末收官日表现。 这轮回落并非单纯的年末获利了结。AI投资回报的不确定性、美联储释放的进一步加息信号、美国国债收益率走高，以及美伊紧张局势推升油价，共同削弱了投资者的风险偏好。尤其值得注意的是，2026年美股虽然仍有望录得年度上涨，但三大指数全年涨幅均可能创四年来最小，标普500更面临自1957年以来首次连续四个月月线收跌的局面。 主流财经媒体将20",
+     "summary": "2026年最后一个交易日，美股仍未能摆脱抛售压力，未到午盘，标普500指数、道指和纳指的日内跌幅就已经扩大至1%以上、势将连续第四个交易日收跌。此前市场期待的“圣诞行情”迟迟未能兑现，反而在年末最后几个交易日遭遇连续打击，创1996年来最糟糕的年末收官日表现。 这轮回落并非单纯的年末获利了结。AI投资回报的不确定性、美联储释放的进一步加息信号、美国国债收益率走高，以及美伊紧张局势推升油价，共同削弱了投资者的风险偏好。尤其值得注意的是，2026年美股虽然仍有望录得年度上涨，但三大指数的年度涨幅均为四年来最低，标普500更面临自1957年以来首次四个月连跌。 主流财经媒体将2026年美股市场概括为",
      "source": "华尔街见闻",
      "zh": "通胀担忧扼杀“圣诞行情”！美股年末四连跌，创1996年以来最差收官日"
     },
@@ -2178,22 +2258,6 @@ window.INDUSTRY_DATA = {
      "zh": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s"
     },
     {
-     "title": "Family health coverage costs climb to nearly $30K in 2026",
-     "link": "https://seekingalpha.com/news/4687861-family-health-coverage-costs-climbs-to-nearly-30k-in-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 12:59:17 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Family health coverage costs climb to nearly $30K in 2026"
-    },
-    {
-     "title": "Kiniksa, Regeneron down as FDA flags risks related to Arcalyst",
-     "link": "https://seekingalpha.com/news/4687860-kiniksa-regeneron-down-as-fda-cites-arcalyst-over-safety?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 12:49:53 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Kiniksa, Regeneron down as FDA flags risks related to Arcalyst"
-    },
-    {
      "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
      "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
      "pubDate": "Thu, 31 Dec 2026 17:37:44 GMT",
@@ -2210,14 +2274,6 @@ window.INDUSTRY_DATA = {
      "zh": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal"
     },
     {
-     "title": "U.S. natural gas inventory net change of -79 Bcf for week ended December 25 – EIA",
-     "link": "https://seekingalpha.com/news/4687745-us-natural-gas-inventory-net-change-of--79-bcf-for-week-ended-december-25-eia?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 12:29:43 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "U.S. natural gas inventory net change of -79 Bcf for week ended December 25 – EIA"
-    },
-    {
      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
      "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
      "pubDate": "Thu, 31 Dec 2026 17:03:21 GMT",
@@ -2232,14 +2288,6 @@ window.INDUSTRY_DATA = {
      "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
      "source": "CNBC",
      "zh": "Energy investing outlook for 2027: Four themes to watch"
-    },
-    {
-     "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-     "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
-     "pubDate": "Thu, 31 Dec 2026 16:20:58 GMT",
-     "summary": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.",
-     "source": "CNBC",
-     "zh": "New Medicaid work requirements are about to go into effect. Many states are not ready"
     }
    ]
   },

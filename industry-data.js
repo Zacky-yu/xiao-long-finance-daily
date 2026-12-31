@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/31 16:24:17",
+ "generated_at": "2026/12/31 16:31:53",
  "recent_days": 7,
  "industries": [
   {
@@ -1554,6 +1554,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "“飞行汽车”未兑现，小鹏汇天研发人员大调整",
+     "link": "https://www.huxiu.com/article/4918840.html?f=rss",
+     "pubDate": "Thu, 31 Dec 2026 16:28:42 +0800",
+     "summary": "本文来自微信公众号： 界面新闻 ，作者：陈怡轩 小鹏汇天曾宣布陆地航母分体式“飞行汽车”X3要在2026年实现规模化量产和交付。 一年过去，小鹏汇天没能兑现诺言。 2025年9月，小鹏汇天位于广州黄埔的飞行汽车量产工厂竣工，直指X3初期年产能5000台目标；今年3月，部分供应商同步放出小鹏汇天X3部件量产下线消息。 2026年底，X3项目飞行体形态X3-F没能取得民航局型号合格证（TC），量产工厂仅保持低速运行。 多位接近小鹏汇天的人士向界面新闻表示，公司正在进行一轮人员大调整，计划到明年6月前分三批次裁员60%左右，涉及研发岗。 “X3项目取证已经非常临近最后一环，只是时间已经不能再拖下去了",
+     "source": "虎嗅",
+     "zh": "“飞行汽车”未兑现，小鹏汇天研发人员大调整"
+    },
+    {
+     "title": "比特币大涨，近12万人爆仓",
+     "link": "https://www.huxiu.com/article/4918837.html?f=rss",
+     "pubDate": "Thu, 31 Dec 2026 16:24:30 +0800",
+     "summary": "本文来自微信公众号： 财联社 ，作者：史正丞 在2026年的最后一天，近来饱受量子计算威胁困扰的比特币，迎来了一场久违的“释然反弹”。 从今天清晨5时13分开始，比特币突然从48200美元附近快速拉升，随后在亚洲交易时段接连突破4.9万美元和5万美元两道整数关口，最高触及51628美元，24小时涨幅一度超过7%。 （比特币分钟线图，来源：TradingView） 据加密货币衍生品数据平台CoinGlass统计，截至发稿，过去24小时内，全球加密货币市场有近11.8万名交易者遭遇爆仓，涉及合约金额达7.59亿美元。其中，空头爆仓金额高达5.95亿美元，占比超过78%。 尤其值得注意的是，在隔夜美",
+     "source": "虎嗅",
+     "zh": "比特币大涨，近12万人爆仓"
+    },
+    {
+     "title": "体验完腾讯小元，我开始想象一个人的互联网",
+     "link": "https://www.huxiu.com/article/4918833.html?f=rss",
+     "pubDate": "Thu, 31 Dec 2026 16:19:12 +0800",
+     "summary": "本文来自微信公众号： ZTalk@青龙老贼 ，作者：青龙老贼 我们在互联网上，究竟有多少个自己？ 淘宝知道你的消费能力，美团知道你的饮食偏好，携程知道你的诗和远方，抖音知道你的内容喜好，微信知道你的社会关系。 过去二十多年，我们在互联网上留下了无数个自己，每一个都很真实，却又都不那么完整。 如果有一天，有人能把这些散落在互联网各个角落的自己重新拼凑起来，会不会比我们自己还了解自己？ 这也是我对Personal Agent最大的期待。 继字节的小豆、阿里的千问Go之后，腾讯也推出了自己的Personal Agent，取名小元。 呵呵，微信的小微还在灰度测试，混元的小元倒是先出来打工了。 我给自己",
+     "source": "虎嗅",
+     "zh": "体验完腾讯小元，我开始想象一个人的互联网"
+    },
+    {
      "title": "Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时报》",
      "link": "https://www.huxiu.com/article/4918835.html?f=rss",
      "pubDate": "Thu, 31 Dec 2026 16:18:48 +0800",
@@ -1610,14 +1634,6 @@ window.INDUSTRY_DATA = {
      "zh": "特斯拉海外推出 Model 3 高性能版赛道套件：4950 美元，含倍耐力定制鸳鸯胎"
     },
     {
-     "title": "苹果糖爆单，奶茶店爆雷",
-     "link": "https://www.huxiu.com/article/4918829.html?f=rss",
-     "pubDate": "Thu, 31 Dec 2026 16:10:59 +0800",
-     "summary": "本文来自微信公众号： 品牌棱镜BrandPrism ，作者：刘懿，编辑：田甜 节日爆款如何沉淀为长期产品？ ” 通透的糖壳，鲜红的果肉，叠加冬日氛围感，近一个月来，苹果糖在社交平台迅速出圈，成为茶饮界新晋网红。 据澎湃新闻报道，仅在12月4日至6日的预售期间，茶百道的“初雪苹果糖”全渠道销量突破150万杯。 然而，爆款热度之下，舆论风向骤然反转。 12月12日，“网友喊话茶百道下架苹果糖”登上热搜。除了糖衣融化、果肉发黑、粘牙等产品瑕疵，争议更多落在门店用工方面：产品需要现场熬糖、裹糖、冷却，工序繁琐，耗时长，可上手制作的，说不定是入职不到一个月的新手。 不少曾经种草的消费者开始共情店员，直言",
-     "source": "虎嗅",
-     "zh": "苹果糖爆单，奶茶店爆雷"
-    },
-    {
      "title": "“大号安卓手机”：三星 16 英寸 Googlebook 笔记本证件照首曝",
      "link": "https://www.ithome.com/1/050/396.htm",
      "pubDate": "Thu, 31 Dec 2026 08:10:48 GMT",
@@ -1632,22 +1648,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 31 日消息，近日，元戎启行、轻舟智航两家头部第三方智驾方案商接连被曝人员优化与业务调整。 据新浪科技报道，针对相关传闻，两家企业均作出回应， 否认“大规模裁员”“业务收缩”的定性，将其归因为正常组织优化与效能提升。 元戎启行回应表示， 本次调整是公司结合业务发展与组织管理安排开展的正常组织优化 ，旨在对组织架构和人员配置进行适配调整、提升运营效率，目前各项核心业务均在正常推进。针对网传 30% 的裁员比例，公司明确称“说法并不准确”，未对外发布相关数据。 轻舟智航同样回应称，相关报道存在事实依据不足、因果关系错误、统计口径不完整及标题误导等问题。公司表示，科创企业人员流动",
      "source": "IT之家",
      "zh": "元戎启行、轻舟智航否认大规模裁员，称属正常组织优化"
-    },
-    {
-     "title": "清退不合规运力之后，网约车能挣钱吗？",
-     "link": "https://www.huxiu.com/article/4918826.html?f=rss",
-     "pubDate": "Thu, 31 Dec 2026 16:02:48 +0800",
-     "summary": "本文来自微信公众号： 界面新闻 ，作者：李家琦 周末 12月20日，新修订的《上海市出租汽车条例》正式施行。据上海市交通委在12月23日举行的新闻通气会上介绍，12月20日至22日，上海网约车在线车辆较上周同期分别下降11.1%、14.4%和11.6%；市场特惠低价订单数量下降约60%，不含专车品类的网约车每公里运价上涨约0.2元。同期，平台抽样统计显示，网约车订单应答率保持在97%以上，但平均接驾时长约15分钟，较上周同期增长28%。上海市交通委将在线车辆减少的主要原因归结为不合规运力有序清退。 新规实施后，一位上海巡游出租车司机告诉界面新闻，过去他一天流水五六百元；新规实施后的前两天，他的",
-     "source": "虎嗅",
-     "zh": "清退不合规运力之后，网约车能挣钱吗？"
-    },
-    {
-     "title": "2026年，中国养老行业开始走向分层",
-     "link": "https://www.huxiu.com/article/4918825.html?f=rss",
-     "pubDate": "Thu, 31 Dec 2026 16:01:02 +0800",
-     "summary": "本文来自微信公众号： 阿沐养老 ，作者：阿沐养老 如果要用一个词来概括2026年中国养老服务行业的变化，我觉得是：分层。 一方面，一批位于一线城市核心区域、由成熟品牌打造的养老项目，开始展现出相当不错的入住速度。另一方面，县域、乡镇养老机构仍然面临着完全不同的经营环境，甚至连800元的消费补贴，都可能对它们产生实实在在的影响。 与此同时，行业监管持续规范，普惠养老政策逐渐明确，长期护理保险制度加快建立，养老服务的价格体系也开始进入新的调整阶段。 这些变化看起来各自独立，但实际上都指向同一个趋势：中国养老服务市场正在逐渐告别过去相对模糊的发展阶段，不同类型的市场、机构和企业，开始寻找各自更加明确",
-     "source": "虎嗅",
-     "zh": "2026年，中国养老行业开始走向分层"
     },
     {
      "title": "Claude 偷偷采集“电脑指纹”，Anthropic 遭用户起诉",
@@ -2058,6 +2058,22 @@ window.INDUSTRY_DATA = {
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "Google, Meta and TikTok lose bid to block California's youth social media law",
+     "link": "https://seekingalpha.com/news/4687766-google-meta-and-tiktok-lose-bid-to-block-californias-youth-social-media-law?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 03:23:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Google, Meta and TikTok lose bid to block California's youth social media law"
+    },
+    {
+     "title": "美国关税引爆铜价，纽铜一度飙升18%，美股期货下跌，美伊战事重燃风险升温，美油大涨5%，黄金走强",
+     "link": "https://wallstreetcn.com/articles/3789302",
+     "pubDate": "Thu, 31 Dec 2026 16:20:57 +0800",
+     "summary": "地缘政治与贸易政策风险在2026年最后一个交易日同时升温，大宗商品剧烈波动，全球市场带着多重不确定性迈向2027年。 据纽约时报报道，美国总统特朗普正认真考虑重新对伊朗发动大规模军事打击，但尚未作出最终决定。消息推动布伦特原油日内涨幅达4.5%，报88.12美元/桶。WTI原油日内涨幅达5.0%，突破80美元/桶。 美国宣布将自1月1日起对进口精炼铜加征15%的关税。纽约铜价盘中一度飙升18%，伦敦金属交易所（LME）铜价最多上涨8.5%，黄金、白银和铂金同步走高。 股市情绪则偏谨慎。美联储进一步加息的前景，加上市场对科技板块的疑虑，令亚太股市在清淡的年末交易中小幅走低，标普500指数期货同步",
+     "source": "华尔街见闻",
+     "zh": "美国关税引爆铜价，纽铜一度飙升18%，美股期货下跌，美伊战事重燃风险升温，美油大涨5%，黄金走强"
+    },
+    {
      "title": "JPMorgan Flexible Income ETF declares monthly distribution of $0.3059",
      "link": "https://seekingalpha.com/news/4687773-jpmorgan-flexible-income-etf-declares-monthly-distribution-of-03059?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 31 Dec 2026 03:12:56 -0500",
@@ -2106,62 +2122,6 @@ window.INDUSTRY_DATA = {
      "zh": "JPMorgan International Bond Opportunities ETF declares monthly distribution of $0.1194"
     },
     {
-     "title": "JPMorgan Municipal ETF declares monthly distribution of $0.1619",
-     "link": "https://seekingalpha.com/news/4687768-jpmorgan-municipal-etf-declares-monthly-distribution-of-01619?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 03:09:05 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "JPMorgan Municipal ETF declares monthly distribution of $0.1619"
-    },
-    {
-     "title": "2万卡交付后 摩尔线程离10万卡集群还有多远？",
-     "link": "https://finance.eastmoney.com/news/11134,202612313969183918.html",
-     "pubDate": "Thu, 31 Dec 2026 15:57:26 +0800",
-     "summary": "中经记者李玉洋上海报道 2万卡和10万卡 ，相隔22天，摩尔线程（688795.SH）先后在两份公告中披露其智算集群规模。 12月29日，在2026年度MUSA开发者大会（以下简称“MDC 2026”）上，摩尔线程创始人、董事长兼CEO张建中手持一整片晶圆，展示该公司全国产化的“庐山”工程——从芯片设计、晶圆制造、封装测试，到模组与加速卡、整机服务器、超节点及智算集群，公司已打通先进算力全链条国产化链条。 《中国经营报》记者注意到，摩尔线程在MDC 2025上正式推出花港架构，“庐山”正是其中一条芯片路线。当“庐山工程”第一片晶圆出现MDC 2026时，这不只是摩尔线程花港架构的一次交卷，张建",
-     "source": "东方财富股票",
-     "zh": "2万卡交付后 摩尔线程离10万卡集群还有多远？"
-    },
-    {
-     "title": "阿里云：ClickHouse旧管控架构实例停止续费及迭代更新支持",
-     "link": "https://finance.eastmoney.com/news/11231,202612313969183859.html",
-     "pubDate": "Thu, 31 Dec 2026 15:56:34 +0800",
-     "summary": "阿里云12月31日公告，由于2022年前创建的旧管控架构下集群性能较差、监控能力不足、备份能力缺失，云数据库ClickHouse社区兼容版旧管控架构集群计划于2027年7月1日起停止续费及迭代更新支持，进入EOFS（End of Full Support）阶段。此后，阿里云将不再对该历史版本提供功能更新、安全修复与技术支持，请尽快迁移实例至更高版本。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "阿里云：ClickHouse旧管控架构实例停止续费及迭代更新支持"
-    },
-    {
-     "title": "国防部回应孟加拉国宣布采购歼10CE",
-     "link": "https://finance.eastmoney.com/news/11790,202612313969183016.html",
-     "pubDate": "Thu, 31 Dec 2026 15:56:08 +0800",
-     "summary": "今天，国防部新闻发言人张晓刚表示，中方在军品出口方面一贯坚持慎重、负责的态度，愿意与友好国家分享中国装备建设成果，为地区与世界和平稳定发挥建设性作用。 （文章来源：央视军事）",
-     "source": "东方财富股票",
-     "zh": "国防部回应孟加拉国宣布采购歼10CE"
-    },
-    {
-     "title": "广汽资本有限公司增资至约36.6亿",
-     "link": "https://finance.eastmoney.com/news/1416,202612313969182915.html",
-     "pubDate": "Thu, 31 Dec 2026 15:54:33 +0800",
-     "summary": "天眼查App显示，近日，广汽资本有限公司发生工商变更，注册资本由约33.8亿人民币增至约36.6亿人民币。广汽资本有限公司成立于2013年4月，法定代表人为刘祥能，经营范围为企业自有资金投资、投资管理服务、投资咨询服务，由广州 汽车 集团股份有限公司全资持股。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "广汽资本有限公司增资至约36.6亿"
-    },
-    {
-     "title": "光智科技：控股子公司签署6.01亿美元磷化铟衬底长期供货协议",
-     "link": "https://finance.eastmoney.com/news/11215,202612313969182734.html",
-     "pubDate": "Thu, 31 Dec 2026 15:54:13 +0800",
-     "summary": "每经AI快讯，12月31日， 光智科技 (300489.SZ)公告称，公司控股子公司香港光智与CoherentCorp.签署长期供货协议，约定2027—2029年期间为CoherentCorp.位于欧洲的工厂提供6英寸磷化铟衬底，协议总金额6.01亿美元，三年预付款合计1.65亿美元。CoherentCorp.系纽约证券交易所上市公司，为全球光子领域头部企业，具备相应履约能力。本协议金额占公司最近一个会计年度经审计主营业务收入的比例超过100%，若顺利履行预计将对公司履约年度经营成果产生积极影响。协议履行存在出口许可审批进度不及预期、客户需求及政策市场环境变化等风险，实际交易金额以采购订单及出",
-     "source": "东方财富股票",
-     "zh": "光智科技：控股子公司签署6.01亿美元磷化铟衬底长期供货协议"
-    },
-    {
-     "title": "占比近30% 地平线高阶域控芯片市场份额第一",
-     "link": "https://finance.eastmoney.com/news/11262,202612313969182883.html",
-     "pubDate": "Thu, 31 Dec 2026 15:53:52 +0800",
-     "summary": "中经记者陈燕南北京报道 2026年12月30日，NE时代发布11月 新能源 域控芯片榜单。数据显示，地平线高阶智驾域控芯片单月装机量达到 282002颗 ，市占率为 29.65% ，位居当月中国高阶智驾域控芯片市场第一，标志着地平线在高阶智驾芯片市场实现重要突破。 11月登顶市场第一，是全年逐月增长累积的结果。2026年以来，地平线高阶域控芯片月度装机量逐月提升，多次刷新单月装机纪录， 从年初约7万颗增至11月的28.2万颗 。 近期地平线在技术生态大会上官宣，地平线征程系列芯片累计出货量已达 1700万套 ，覆盖超过40个 汽车 品牌、近500款车型，服务超过1000万名车主。 （文章来源：",
-     "source": "东方财富股票",
-     "zh": "占比近30% 地平线高阶域控芯片市场份额第一"
-    },
-    {
      "title": "宁夏举办绿色低碳发展科技成果及创新团队供需对接活动",
      "link": "http://www.eeo.com.cn/2026/1231/1147781.shtml",
      "pubDate": "Thu, 31 Dec 2026 15:52:25 +0800",
@@ -2176,14 +2136,6 @@ window.INDUSTRY_DATA = {
      "summary": "国家能源局、国家矿山安监局近日联合修订印发《煤矿智能化建设指南（2026年）》，提出到2030年，井工煤矿、露天煤矿、选煤厂核心生产环节实现少人无人常态化作业，智能化煤矿产能比例提升至75%以上。",
      "source": "经济观察网",
      "zh": "到2030年 我国智能化煤矿产能比例将达到75%以上"
-    },
-    {
-     "title": "工信部发布关于防范攻击篡改银企直联支付指令实施资金盗转的风险提示",
-     "link": "https://finance.eastmoney.com/news/1345,202612313969155052.html",
-     "pubDate": "Thu, 31 Dec 2026 15:28:46 +0800",
-     "summary": "近日，工业和信息化部 网络安全 威胁和漏洞信息共享平台（NVDB）监测发现，有攻击者借助 人工智能 等攻击工具，利用暴露在公共互联网的办公系统、财务系统、银企直联系统及基础软件等高危漏洞，以及相关系统API接口无认证或弱鉴权等缺陷实施网络攻击，伪造付款指令并通过银企直联通道盗转企业和机构账户资金，危害严重。 建议相关单位及时排查并采取防范措施。一是全面排查修复办公系统、财务系统、银企直联系统，以及Windows操作系统等基础软件安全漏洞，并关注相关厂商安全公告，及时更新产品版本。二是全面排查银企直联相关系统API接口鉴权和认证机制，确保使用强口令并定期轮换。同时，可采取增加API接口限流、非工",
-     "source": "东方财富资讯",
-     "zh": "工信部发布关于防范攻击篡改银企直联支付指令实施资金盗转的风险提示"
     },
     {
      "title": "宁夏：打造国内知名葡萄酒旅游目的地",
@@ -2202,60 +2154,12 @@ window.INDUSTRY_DATA = {
      "zh": "“受害单位”审案 一企业家涉寻衅滋事获刑三年"
     },
     {
-     "title": "特朗普签署法案禁止中国汽车进入美国市场 中方：强烈不满 坚决反对",
-     "link": "https://finance.eastmoney.com/news/1345,202612313969149948.html",
-     "pubDate": "Thu, 31 Dec 2026 15:17:26 +0800",
-     "summary": "12月31日，外交部发言人毛宁主持例行记者会。 有记者提问，据彭博社援引知情人士报道，美国总统特朗普已于周三签署了《联网 汽车 安全法案》，该法案将禁止中国 汽车 进入美国市场。外交部对此有何评论？ 毛宁表示，美方违背市场经济规律，泛化国家安全概念，将经贸问题政治化、武器化，中方对此强烈不满，坚决反对。 毛宁指出，这种保护主义措施，损害美国消费者的利益，无助于美国产业发展，破坏全球产供链稳定。中方将坚决维护自身的正当合法权益。 （文章来源：北京日报）",
-     "source": "东方财富资讯",
-     "zh": "特朗普签署法案禁止中国汽车进入美国市场 中方：强烈不满 坚决反对"
-    },
-    {
      "title": "国家统计局解读2026年12月中国采购经理指数",
      "link": "http://www.eeo.com.cn/2026/1231/1147673.shtml",
      "pubDate": "Thu, 31 Dec 2026 15:15:30 +0800",
      "summary": "12月份，制造业采购经理指数、非制造业商务活动指数和综合PMI产出指数分别为49.5%、50.0%和50.4%，比上月上升0.1个、0.3个和0.4个百分点，我国经济总体产出较上月扩张。",
      "source": "经济观察网",
      "zh": "国家统计局解读2026年12月中国采购经理指数"
-    },
-    {
-     "title": "2027年全国两会召开时间来了",
-     "link": "https://finance.eastmoney.com/news/1345,202612313969149030.html",
-     "pubDate": "Thu, 31 Dec 2026 15:12:47 +0800",
-     "summary": "十四届全国人大常委会第二十六次会议今天表决通过了关于召开十四届全国人大五次会议的决定。根据决定，十四届全国人大五次会议将于2027年3月5日在北京召开。 日前召开的政协第十四届全国委员会第五十九次主席会议，审议通过了关于召开政协第十四届全国委员会第五次会议的决定（草案），建议全国政协十四届五次会议于2027年3月4日在北京召开。 （文章来源：新华社）",
-     "source": "东方财富资讯",
-     "zh": "2027年全国两会召开时间来了"
-    },
-    {
-     "title": "【风口研报】官媒发文催化“国芯国模”！华为定调AI基建 国产算力有望进入兑现窗口",
-     "link": "https://stock.eastmoney.com/news/1405,202612313969148728.html",
-     "pubDate": "Thu, 31 Dec 2026 15:10:00 +0800",
-     "summary": "12月31日，A股市场迎来2026年收官行情，主要指数今日集体上涨，截止收盘，沪指涨0.76%，沪指重回3600点；深证成指涨1.68%，创业板指涨1.45%。沪深京三市成交额13185亿，较昨日放量607亿。上证指数年内累计下跌9.02%，深证成指年内累计下跌22.38%，创业板指年内累计下跌30.47%。 12月30日，华为对外公开轮值董事长徐直军2027年新年致辞。徐直军表示，2026年华为销售收入预计超过1万亿元人民币，创 历史新高 。昇腾950系列产品开始规模服务互联网企业和模型公司，为大模型训练与推理应用提供算力支撑。徐直军称，算力基础设施是确定性的大机会。2027年华为将进一步战",
-     "source": "东方财富资讯",
-     "zh": "【风口研报】官媒发文催化“国芯国模”！华为定调AI基建 国产算力有望进入兑现窗口"
-    },
-    {
-     "title": "全国人大常委会会议表决通过金融法！4月1日起施行",
-     "link": "https://finance.eastmoney.com/news/1345,202612313969148269.html",
-     "pubDate": "Thu, 31 Dec 2026 15:08:46 +0800",
-     "summary": "12月31日下午，十四届全国人大常委会第二十六次会议表决通过金融法，自2027年4月1日起施行。 相关报道 三部金融领域重要法律完成制定修改 12月31日，十四届全国人大常委会第二十六次会议表决通过金融法、新修订的 银行 业监督管理法、关于修改中国人民 银行 法的决定，均自2027年4月1日起施行。 金融法是我国金融领域管总的基础性、 综合 性、统领性法律，定位于金融法律体系中的“1”，发挥指导、统领、规范作用。新修订的 银行 业监督管理法强化穿透式监管，完善监管举措，加强金融消费者权益保护，加强数字化监管等。修改中国人民银行法，加快完善中央银行制度，进一步健全宏观审慎制度框架，明确宏观审慎管",
-     "source": "东方财富资讯",
-     "zh": "全国人大常委会会议表决通过金融法！4月1日起施行"
-    },
-    {
-     "title": "收官！一图回顾A股的2026",
-     "link": "https://finance.eastmoney.com/news/1353,202612313969148473.html",
-     "pubDate": "Thu, 31 Dec 2026 15:08:12 +0800",
-     "summary": "2026年A股正式收官。这一年，地缘冲突、货币政策转向、科技叙事的起落轮番登场。有人在时代的浪潮中赚得盆满钵满，也有人在追逐热点的路上几度沉浮。回望来时路，那一幕幕令人难忘的时刻，如今都成了值得玩味的注脚。 开年首日，上证指数跳空高开，收盘站稳4000点，之后又连续走出5根阳线，加上去年末，实现 17连阳 。盘面上，跨年行情延续， 商业航天 与 AI应用 双线并行。1月14日，三市成交 3.99万亿元 ，刷新历史纪录，而同一天，融资保证金最低比例上调至100%，多空分歧暗暗埋下。与此同时， 黄金 势不可挡，连续上涨，于1月29日创出5626美元/盎司的高点。 2月28日， 美伊冲突爆发 ，霍尔",
-     "source": "东方财富资讯",
-     "zh": "收官！一图回顾A股的2026"
-    },
-    {
-     "title": "美国关税引爆铜价，纽铜一度飙升18%，美股期货下跌，美伊战事重燃风险推高布油，黄金走强",
-     "link": "https://wallstreetcn.com/articles/3789302",
-     "pubDate": "Thu, 31 Dec 2026 14:53:31 +0800",
-     "summary": "地缘政治与贸易政策风险在2026年最后一个交易日同时升温，大宗商品剧烈波动，全球市场带着多重不确定性迈向2027年。 据纽约时报报道，美国总统特朗普正认真考虑重新对伊朗发动大规模军事打击，但尚未作出最终决定。消息推动布伦特原油上涨3.5%，至每桶87.28美元。 美国宣布将自1月1日起对进口精炼铜加征15%的关税。纽约铜价盘中一度飙升18%，伦敦金属交易所（LME）铜价最多上涨8.5%，黄金、白银和铂金同步走高。 股市情绪则偏谨慎。美联储进一步加息的前景，加上市场对科技板块的疑虑，令亚太股市在清淡的年末交易中小幅走低，标普500指数期货同步下跌。 日本、韩国等多个区域市场因除夕休市。 标普50",
-     "source": "华尔街见闻",
-     "zh": "美国关税引爆铜价，纽铜一度飙升18%，美股期货下跌，美伊战事重燃风险推高布油，黄金走强"
     },
     {
      "title": "澳大利亚最大零售商遭黑客攻击，圣诞节销售额损失6.5亿美元",
@@ -2288,6 +2192,102 @@ window.INDUSTRY_DATA = {
      "summary": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
      "source": "CNBC",
      "zh": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs"
+    },
+    {
+     "title": "三重大山压顶，黄金创13年来最差年度表现，2027年还会更差吗？",
+     "link": "https://wallstreetcn.com/articles/3789299",
+     "pubDate": "Thu, 31 Dec 2026 13:52:50 +0800",
+     "summary": "开年冲上每盎司5595美元的历史峰值，年末却录得约17%的年度跌幅——2026年，黄金创下2013年以来最差年度表现，自1月高点回撤逾三分之一。美伊战争推升的能源通胀、全球央行的同步紧缩，以及人工智能（AI）交易退潮引发的流动性抛售形成“三重大山”，不仅终结了持续数年的贵金属牛市，更让黄金在动荡中罕见失灵。 市场剧烈反转的核心在于利率预期的彻底重估。 中东战事推高能源价格，迫使七国集团（G7）五大央行年内集体加息；在美联储主席凯文·沃什（Kevin Warsh）的强硬抗通胀立场下，实际利率攀升并推动美元指数全年上涨近6%，大幅抬高了持有无息黄金的机会成本。市场剧烈波动，伦敦证券交易所集团（LS",
+     "source": "华尔街见闻",
+     "zh": "三重大山压顶，黄金创13年来最差年度表现，2027年还会更差吗？"
+    },
+    {
+     "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+     "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+     "pubDate": "Thu, 31 Dec 2026 05:39:43 GMT",
+     "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+     "source": "CNBC",
+     "zh": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says"
+    },
+    {
+     "title": "布油一度涨3.5%！特朗普被曝考虑再次大规模打击伊朗",
+     "link": "https://wallstreetcn.com/articles/3789298",
+     "pubDate": "Thu, 31 Dec 2026 13:31:15 +0800",
+     "summary": "美伊战事再现升级风险，油价在年末清淡交投中急升。 据媒体12月31日报道，美国和以色列官员透露， 美国总统特朗普正考虑对伊朗发动新一轮大规模军事打击。 特朗普政府官员已开会讨论相关选项，以色列军方处于高度戒备状态，但最终决定尚未作出，行动的时间和规模仍不明确。消息传出后， 布伦特原油在年末清淡交易中一度上涨3.5%，升破每桶87美元 。黄金亦同步上涨。 报道称，以色列方面已收到美方可能发动大规模袭击的通报。特朗普的顾问们对恢复大规模作战是否有用意见不一， 财政部长Scott Bessent担心能源价格，副总统万斯则顾虑政治代价 。另 环球网 此前报道，美国Axios新闻网12月29日援引两名美",
+     "source": "华尔街见闻",
+     "zh": "布油一度涨3.5%！特朗普被曝考虑再次大规模打击伊朗"
+    },
+    {
+     "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
+     "link": "https://wallstreetcn.com/articles/3782813",
+     "pubDate": "Thu, 31 Dec 2026 13:08:37 +0800",
+     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
+     "source": "华尔街见闻",
+     "zh": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！"
+    },
+    {
+     "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+     "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+     "pubDate": "Thu, 31 Dec 2026 05:01:00 GMT",
+     "summary": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
+     "source": "MarketWatch",
+     "zh": "Is the stock market open on New Year’s Eve and New Year’s Day?"
+    },
+    {
+     "title": "Communist Cuba isolated as Latin allies turn rightwing",
+     "link": "https://www.ft.com/content/b5eccd91-de6c-4454-9084-1755a6db3487?syn-25a6b1a6=1",
+     "pubDate": "Thu, 31 Dec 2026 05:00:36 GMT",
+     "summary": "Traditional supporters in the region have given the island little more than warm words and rhetoric",
+     "source": "Financial Times",
+     "zh": "Communist Cuba isolated as Latin allies turn rightwing"
+    },
+    {
+     "title": "Test your knowledge of this year’s biggest corporate stories",
+     "link": "https://www.ft.com/content/c9b89682-58d8-47b9-90e5-efe8c043aca5?syn-25a6b1a6=1",
+     "pubDate": "Thu, 31 Dec 2026 05:00:28 GMT",
+     "summary": "It was a year for blockbuster IPOs, AI disruption and high energy prices. How much attention were you paying to some of the biggest corporate news stories?",
+     "source": "Financial Times",
+     "zh": "Test your knowledge of this year’s biggest corporate stories"
+    },
+    {
+     "title": "The new faces of American populism",
+     "link": "https://www.ft.com/content/a7465965-48c5-4b97-9a77-049198f990a1?syn-25a6b1a6=1",
+     "pubDate": "Thu, 31 Dec 2026 05:00:19 GMT",
+     "summary": "Blue-collar Democrats are taking on Washington",
+     "source": "Financial Times",
+     "zh": "The new faces of American populism"
+    },
+    {
+     "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+     "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+     "pubDate": "Thu, 31 Dec 2026 03:26:20 GMT",
+     "summary": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
+     "source": "CNBC",
+     "zh": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion"
+    },
+    {
+     "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+     "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+     "pubDate": "Thu, 31 Dec 2026 02:15:00 GMT",
+     "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+     "source": "MarketWatch",
+     "zh": "My late brother left 70% of his estate to his favorite charities. How can I undo this?"
+    },
+    {
+     "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
+     "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+     "pubDate": "Thu, 31 Dec 2026 02:00:00 GMT",
+     "summary": "“He has given them until March 2027 to move out.”",
+     "source": "MarketWatch",
+     "zh": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?"
+    },
+    {
+     "title": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
+     "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+     "pubDate": "Thu, 31 Dec 2026 01:45:00 GMT",
+     "summary": "“I don’t like the idea of him being retired while I’m still working.”",
+     "source": "MarketWatch",
+     "zh": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?"
     }
    ]
   },

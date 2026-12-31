@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2027/1/1 04:11:54",
+ "generated_at": "2027/1/1 04:31:58",
  "recent_days": 7,
  "industries": [
   {
@@ -1226,14 +1226,6 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Commercial Deep Space"
     },
     {
-     "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
-     "link": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
-     "pubDate": "Tue, 29 Dec 2026 22:41:56 +0000",
-     "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed… The post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space"
-    },
-    {
      "title": "Successful spacewalk complete; replacement coolant pump up and running",
      "link": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
      "pubDate": "Tue, 29 Dec 2026 22:00:53 +0000",
@@ -1258,14 +1250,6 @@ window.INDUSTRY_DATA = {
      "zh": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force"
     },
     {
-     "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
-     "pubDate": "Tue, 29 Dec 2026 17:03:20 +0000",
-     "summary": "The final days of 2026 will see a quiet launch manifest, with only three launches… The post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027"
-    },
-    {
      "title": "Top 5 of 2026: Satcom",
      "link": "https://payloadspace.com/top-5-of-2026-satcom/",
      "pubDate": "Tue, 29 Dec 2026 13:30:00 +0000",
@@ -1274,28 +1258,12 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Satcom"
     },
     {
-     "title": "Avio’s Vega C launches all-Italian radar constellation",
-     "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
-     "pubDate": "Mon, 28 Dec 2026 16:38:40 +0000",
-     "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Avio’s Vega C launches all-Italian radar constellation"
-    },
-    {
      "title": "Top 5 of 2026: Nuclear",
      "link": "https://payloadspace.com/top-5-of-2026-nuclear/",
      "pubDate": "Mon, 28 Dec 2026 13:30:00 +0000",
      "summary": "A lunar economy only works if the hardware sent to the Moon can operate for more than 14 days of lunar sunshine at a time. That’s where nuclear power comes in. The post Top 5 of 2026: Nuclear appeared first on Payload .",
      "source": "Payload",
      "zh": "Top 5 of 2026: Nuclear"
-    },
-    {
-     "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
-     "link": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
-     "pubDate": "Mon, 28 Dec 2026 04:44:00 +0000",
-     "summary": "NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "SLS Short Stack primed for 39B testing ahead of Artemis III"
     },
     {
      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
@@ -1328,14 +1296,6 @@ window.INDUSTRY_DATA = {
      "summary": "2026 was an exciting year for lunar lovers, with April’s round-the-Moon Artemis II mission providing a daily dose of “Moon joy”—and enough high-def photos and videos to satisfy even the biggest space nerds. The post Top 5 of 2026: Lunar appeared first on Payload .",
      "source": "Payload",
      "zh": "Top 5 of 2026: Lunar"
-    },
-    {
-     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
-     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
-     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
-     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
     }
    ]
   },
@@ -1554,6 +1514,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
+     "link": "https://www.techmeme.com/261231/p19#a261231p19",
+     "pubDate": "Thu, 31 Dec 2026 15:10:01 -0500",
+     "summary": "Summer Maxwell / Bloomberg : The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November &nbsp; &mdash;&nbsp; The US Federal Communications Commission issued its second approval for an orbital data cen",
+     "source": "Techmeme",
+     "zh": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)"
+    },
+    {
      "title": "Sources: Alexandr Wang apologized to Meta staff, saying he doesn&apos;t believe humans are \"stupid or replaceable\" and he will be \"more thoughtful\" in the future (Jyoti Mann/The Information)",
      "link": "https://www.techmeme.com/261231/p18#a261231p18",
      "pubDate": "Thu, 31 Dec 2026 14:45:01 -0500",
@@ -1573,7 +1541,7 @@ window.INDUSTRY_DATA = {
      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
      "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
      "pubDate": "Thu, 31 Dec 2026 19:27:22 +0000",
-     "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 13 # Comments: 3",
+     "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 23 # Comments: 9",
      "source": "Hacker News",
      "zh": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation"
     },
@@ -1581,7 +1549,7 @@ window.INDUSTRY_DATA = {
      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
      "link": "https://orlp.net/blog/anchorsort/",
      "pubDate": "Thu, 31 Dec 2026 19:20:25 +0000",
-     "summary": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 11 # Comments: 1",
+     "summary": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 17 # Comments: 3",
      "source": "Hacker News",
      "zh": "Anchorsort: Simple Stable In-Place O(n log n) Sorting"
     },
@@ -1605,7 +1573,7 @@ window.INDUSTRY_DATA = {
      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
      "link": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
      "pubDate": "Thu, 31 Dec 2026 19:00:34 +0000",
-     "summary": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 218 # Comments: 131",
+     "summary": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 231 # Comments: 142",
      "source": "Hacker News",
      "zh": "Every new Democrat in the House has campaign money from people at Anthropic"
     },
@@ -1621,7 +1589,7 @@ window.INDUSTRY_DATA = {
      "title": "River-1-Base: 2.66T-parameter open-weight model",
      "link": "https://river.ai/river-1-base",
      "pubDate": "Thu, 31 Dec 2026 18:35:42 +0000",
-     "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 89 # Comments: 15",
+     "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 112 # Comments: 23",
      "source": "Hacker News",
      "zh": "River-1-Base: 2.66T-parameter open-weight model"
     },
@@ -1637,23 +1605,15 @@ window.INDUSTRY_DATA = {
      "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
      "link": "https://packages.ubuntu.com/",
      "pubDate": "Thu, 31 Dec 2026 18:04:40 +0000",
-     "summary": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 74 # Comments: 26",
+     "summary": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 80 # Comments: 31",
      "source": "Hacker News",
      "zh": "Packages.ubuntu.com certificate expired on 12/30/2026"
-    },
-    {
-     "title": "In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys (Stephanie Palazzolo/The Information)",
-     "link": "https://www.techmeme.com/261231/p13#a261231p13",
-     "pubDate": "Thu, 31 Dec 2026 12:55:00 -0500",
-     "summary": "Stephanie Palazzolo / The Information : In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys &nbsp; &mdash;&nbsp; An unauthorized party gained access to a Datadog system earlier this week and w",
-     "source": "Techmeme",
-     "zh": "In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys (Stephanie Palazzolo/The Information)"
     },
     {
      "title": "Most frontier labs are tracking you, and you cannot stop them",
      "link": "https://awfulaitools.com/blog",
      "pubDate": "Thu, 31 Dec 2026 17:22:05 +0000",
-     "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 353 # Comments: 159",
+     "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 358 # Comments: 164",
      "source": "Hacker News",
      "zh": "Most frontier labs are tracking you, and you cannot stop them"
     },
@@ -1802,6 +1762,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Apple pushes back as OpenAI seeks more time to turn over documents",
+     "link": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
+     "pubDate": "Thu, 31 Dec 2026 20:27:31 +0000",
+     "summary": "In a new court filing, Apple says OpenAI is refusing to conduct a court-mandated search for documents it had previously agreed to look for. Here are the details. more…",
+     "source": "9to5Mac",
+     "zh": "Apple pushes back as OpenAI seeks more time to turn over documents"
+    },
+    {
      "title": "Security Bite Podcast: 2026 recap, the biggest stories in Apple security and privacy",
      "link": "https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/",
      "pubDate": "Thu, 31 Dec 2026 20:03:56 +0000",
@@ -1864,14 +1832,6 @@ window.INDUSTRY_DATA = {
      "summary": "Apple has already announced several new iOS 27 features that haven’t yet launched publicly, but will soon. Here’s what we know is coming in iOS 27.4 and later updates. more…",
      "source": "9to5Mac",
      "zh": "iOS 27.4 features and later: Here’s what Apple has announced is coming"
-    },
-    {
-     "title": "Apple Card is moving to Chase soon, here’s what we know",
-     "link": "https://9to5mac.com/2026/12/31/apple-card-is-moving-to-chase-heres-everything-we-know/",
-     "pubDate": "Thu, 31 Dec 2026 16:08:00 +0000",
-     "summary": "In January, Apple officially announced that Chase is set to become the new issuer of Apple Card. At the time, Apple said the the transition from Goldman Sachs to Chase will occur in approximately 24 months. Here’s everything we know about what this transition means for Apple Card users, as year one ",
-     "source": "9to5Mac",
-     "zh": "Apple Card is moving to Chase soon, here’s what we know"
     },
     {
      "title": "From Paris to the Grand Canyon, this reader has photographed whatever catches his eye for 66 years",

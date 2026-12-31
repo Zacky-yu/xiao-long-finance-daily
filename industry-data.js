@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2027/1/1 01:34:59",
+ "generated_at": "2027/1/1 01:51:53",
  "recent_days": 7,
  "industries": [
   {
@@ -1554,6 +1554,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)",
+     "link": "https://www.techmeme.com/261231/p12#a261231p12",
+     "pubDate": "Thu, 31 Dec 2026 12:35:02 -0500",
+     "summary": "Justin Drake / @drakefjustin : Ethereum researcher Justin Drake urges users to &ldquo;safely&rdquo; exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI &nbsp; &mdash;&nbsp; Disclaimer: this is a personal take, not an EF one. I am posting it because ",
+     "source": "Techmeme",
+     "zh": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)"
+    },
+    {
+     "title": "Most frontier labs are tracking you, and you cannot stop them",
+     "link": "https://awfulaitools.com/blog",
+     "pubDate": "Thu, 31 Dec 2026 17:22:05 +0000",
+     "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 48 # Comments: 15",
+     "source": "Hacker News",
+     "zh": "Most frontier labs are tracking you, and you cannot stop them"
+    },
+    {
      "title": "赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词",
      "link": "https://www.tmtpost.com/8259736.html",
      "pubDate": "Fri, 01 Jan 2027 01:21:18 +0800",
@@ -1573,7 +1589,7 @@ window.INDUSTRY_DATA = {
      "title": "Nimony 6.0.0 – The final evolution of Nim",
      "link": "https://nimony.org/version_6_0_0.html",
      "pubDate": "Thu, 31 Dec 2026 16:39:45 +0000",
-     "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 29 # Comments: 1",
+     "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 42 # Comments: 2",
      "source": "Hacker News",
      "zh": "Nimony 6.0.0 – The final evolution of Nim"
     },
@@ -1717,7 +1733,7 @@ window.INDUSTRY_DATA = {
      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
      "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
      "pubDate": "Thu, 31 Dec 2026 15:09:24 +0000",
-     "summary": "Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ Comments URL: https://news.ycombinator.com/item?id=51133791 Points: 113 # Comments: 100",
+     "summary": "Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ Comments URL: https://news.ycombinator.com/item?id=51133791 Points: 121 # Comments: 121",
      "source": "Hacker News",
      "zh": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History"
     },
@@ -1733,7 +1749,7 @@ window.INDUSTRY_DATA = {
      "title": "ChatGPT Desktop uploads local code with training and analytics off",
      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
      "pubDate": "Thu, 31 Dec 2026 15:01:25 +0000",
-     "summary": "Article URL: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 617 # Comments: 256",
+     "summary": "Article URL: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 674 # Comments: 273",
      "source": "Hacker News",
      "zh": "ChatGPT Desktop uploads local code with training and analytics off"
     },
@@ -1741,17 +1757,9 @@ window.INDUSTRY_DATA = {
      "title": "Niri 26.12 Released",
      "link": "https://lwn.net/Articles/1117144/",
      "pubDate": "Thu, 31 Dec 2026 14:58:42 +0000",
-     "summary": "Article URL: https://lwn.net/Articles/1117144/ Comments URL: https://news.ycombinator.com/item?id=51133629 Points: 92 # Comments: 39",
+     "summary": "Article URL: https://lwn.net/Articles/1117144/ Comments URL: https://news.ycombinator.com/item?id=51133629 Points: 98 # Comments: 42",
      "source": "Hacker News",
      "zh": "Niri 26.12 Released"
-    },
-    {
-     "title": "Home Assistant, beyond the light switch",
-     "link": "https://dr-knz.net/ha/",
-     "pubDate": "Thu, 31 Dec 2026 14:51:14 +0000",
-     "summary": "Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 70 # Comments: 33",
-     "source": "Hacker News",
-     "zh": "Home Assistant, beyond the light switch"
     },
     {
      "title": "Firefox 通过欧盟的浏览器选择法律获得 800 万新用户",
@@ -1784,14 +1792,6 @@ window.INDUSTRY_DATA = {
      "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
      "source": "Ars Technica",
      "zh": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread"
-    },
-    {
-     "title": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don&apos;t work on the bots (Christopher Otts/Wall Street Journal)",
-     "link": "https://www.techmeme.com/261231/p9#a261231p9",
-     "pubDate": "Thu, 31 Dec 2026 07:25:01 -0500",
-     "summary": "Christopher Otts / Wall Street Journal : Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots &nbsp; &mdash;&nbsp; Auto dealers find themselves pitted against AI bots that can't be worn down by th",
-     "source": "Techmeme",
-     "zh": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don&apos;t work on the bots (Christopher Otts/Wall Street Journal)"
     }
    ]
   },
@@ -1801,6 +1801,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "5 free diagnostic apps any PC owner can use",
+     "link": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use/",
+     "pubDate": "Thu, 31 Dec 2026 17:45:00 +0000",
+     "summary": "Our PCs don't provide much information about what's going on behind the scenes, which is why diagnostic apps are so useful - especially when they're free.",
+     "source": "Engadget",
+     "zh": "5 free diagnostic apps any PC owner can use"
+    },
     {
      "title": "iOS 27.4 features and later: Here’s what Apple has announced is coming",
      "link": "https://9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming/",
@@ -1994,14 +2002,6 @@ window.INDUSTRY_DATA = {
      "zh": "CES 2027: What to expect from the world’s biggest tech expo?"
     },
     {
-     "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
-     "link": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
-     "pubDate": "Thu, 31 Dec 2026 05:06:20 +0000",
-     "summary": "The The Death Bets Act has been signed into law.",
-     "source": "Engadget",
-     "zh": "Trump signs Death Bets Act banning prediction market wagers on wars and death"
-    },
-    {
      "title": "城市漫游指南：在神户、在山与海之间散步",
      "link": "https://sspai.com/post/121822",
      "pubDate": "Thu, 31 Dec 2026 11:04:55 +0800",
@@ -2074,12 +2074,52 @@ window.INDUSTRY_DATA = {
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
+     "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+     "pubDate": "Thu, 31 Dec 2026 17:45:00 GMT",
+     "summary": "“I don’t like the idea of him being retired while I’m still working.”",
+     "source": "MarketWatch",
+     "zh": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?"
+    },
+    {
+     "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+     "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+     "pubDate": "Thu, 31 Dec 2026 17:37:44 GMT",
+     "summary": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
+     "source": "CNBC",
+     "zh": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades"
+    },
+    {
+     "title": "长江存储中止IPO审核",
+     "link": "https://stock.eastmoney.com/news/11215,202701013969601474.html",
+     "pubDate": "Fri, 01 Jan 2027 01:35:32 +0800",
+     "summary": "2026年12月31日，上交所官网显示，长江存储控股股份有限公司（以下简称“长存控股”）首次公开发行股票并在科创板上市IPO审核状态变更为 中止 。 中止 原因为财报更新。 长存控股科创板IPO申请于2026年8月21日获上交所受理，9月3日进入“已问询”阶段，12月31日变更为“中止（财报更新）”。 招股说明书申报稿显示，公司拟募资 330亿元 ，其中208亿元用于长江存储量产线技术升级项目，122亿元用于研发相关募投项目。 财报方面 ，长存控股自2024年扭亏后盈利水平快速提升，2026年1—3月实现营业收入470.42亿元、归母净利润333.79亿元。根据TrendForce数据计算，2",
+     "source": "东方财富股票",
+     "zh": "长江存储中止IPO审核"
+    },
+    {
+     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+     "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+     "pubDate": "Thu, 31 Dec 2026 17:33:08 GMT",
+     "summary": "US short-term borrowing costs hit highest level in more than two years as rising crude prices bolster Fed rate rise bets",
+     "source": "Financial Times",
+     "zh": "Oil and Treasury yields jump as Trump weighs new strikes on Iran"
+    },
+    {
      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
      "pubDate": "Thu, 31 Dec 2026 17:30:00 GMT",
      "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
      "source": "MarketWatch",
      "zh": "My late brother left 70% of his estate to his favorite charities. How can I undo this?"
+    },
+    {
+     "title": "U.S. natural gas inventory net change of -79 Bcf for week ended December 25 – EIA",
+     "link": "https://seekingalpha.com/news/4687745-us-natural-gas-inventory-net-change-of--79-bcf-for-week-ended-december-25-eia?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 12:29:43 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "U.S. natural gas inventory net change of -79 Bcf for week ended December 25 – EIA"
     },
     {
      "title": "美股三大指数集体下跌 纳指跌超1% 国际油价大涨",
@@ -2136,14 +2176,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Record NFL streaming audience defies lawmakers' claims against paywalled games"
-    },
-    {
-     "title": "灵巧手有了新生意",
-     "link": "https://finance.eastmoney.com/news/1355,202701013969601678.html",
-     "pubDate": "Fri, 01 Jan 2027 01:12:32 +0800",
-     "summary": "在浙江绍兴的一家工厂里，一只灵巧手找到了一份有些特殊的工作——参与生产自己的同类。 它需要将另一只灵巧手放置到指定位置，拿起电动螺丝刀，拧紧螺丝，随后启动测试设备。待测试完成后，再将螺丝卸下，取走完成测试的灵巧手，开始下一轮工作。 完成这一系列工作，并不需要一台完整的人形 机器人 。 2026年12月31日，在绍兴卧龙希尔 机器人 工厂，临界点 第2万只OmniHand系列灵巧手正式下线 。与此同时，一只搭载在机械臂上的灵巧手也正式进入生产线，在出厂测试工位上承担包括上下料、扫码、打螺丝在内的72个作业步骤。 过去，作为人形 机器人 身上最为精密的零部件之一，灵巧手的市场前景往往与 人形机器人",
-     "source": "东方财富股票",
-     "zh": "灵巧手有了新生意"
     },
     {
      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
@@ -2234,30 +2266,6 @@ window.INDUSTRY_DATA = {
      "zh": "ServiceNow stands out on this list of beaten-down stocks expected to recover in 2027"
     },
     {
-     "title": "Weschester's Roy Behren picks best deal spreads for the New Year",
-     "link": "https://seekingalpha.com/news/4686646-weschesters-roy-behren-picks-best-deal-spreads-for-the-new-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 11:38:24 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Weschester's Roy Behren picks best deal spreads for the New Year"
-    },
-    {
-     "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-     "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
-     "pubDate": "Thu, 31 Dec 2026 16:30:24 GMT",
-     "summary": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
-     "source": "CNBC",
-     "zh": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades"
-    },
-    {
-     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-     "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-     "pubDate": "Thu, 31 Dec 2026 16:30:17 GMT",
-     "summary": "US short-term borrowing costs hit highest level in more than two years as rising crude prices bolster Fed rate rise bets",
-     "source": "Financial Times",
-     "zh": "Oil and Treasury yields jump as Trump weighs new strikes on Iran"
-    },
-    {
      "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
      "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
      "pubDate": "Thu, 31 Dec 2026 16:20:58 GMT",
@@ -2280,14 +2288,6 @@ window.INDUSTRY_DATA = {
      "summary": "三星电子正押注下一代光刻技术，试图在DRAM制程迈向10纳米以下之际，抢占存储芯片制造的技术制高点。 据韩媒Chosun Biz援引业内人士消息报道，三星电子计划于 2027年对高数值孔径极紫外光刻（High-NA EUV）技术展开验证 ，重点评估设备性能、良率及生产效率， 力争于2028年成为全球首家将该技术应用于DRAM量产的芯片制造商。 为此，三星预计将在2027年至2028年期间追加采购2至3台High-NA EUV光刻机，总耗资约1.1万亿至1.65万亿韩元。与此同时，竞争对手SK海力士也将2028年定为该技术导入DRAM量产的目标时间。 随着DRAM制程不断微缩，芯片制造工序日益复",
      "source": "华尔街见闻",
      "zh": "押注下一代光刻机！三星拟2027年验证High-NA EUV，剑指2028年全球首家用于DRAM量产"
-    },
-    {
-     "title": "美股2026年最后一个交易日开盘：存储芯片、光通信板块普跌",
-     "link": "http://www.eeo.com.cn/2026/1231/1148409.shtml",
-     "pubDate": "Thu, 31 Dec 2026 23:52:10 +0800",
-     "summary": "北京时间31日晚间，美股2026年最后一个交易日，三大指数集体低开，道琼斯指数跌0.30%，标普500指数跌0.19%，纳斯达克综合指数跌0.16%。 存储芯片、光通信板块普跌，美光科技跌超1%，Lumentum跌超1%。 大宗商品方面，国际油价集体大涨，WTI原油期货价格涨5.73%，报80.732美元/桶；布伦特原油涨5.42%，报88.89美元/桶。贵金属走高，现货黄金短线拉升，现涨1.64%，报3583.99美元/盎司；现货白银大涨近6%，现报42.847美...",
-     "source": "经济观察网",
-     "zh": "美股2026年最后一个交易日开盘：存储芯片、光通信板块普跌"
     }
    ]
   },

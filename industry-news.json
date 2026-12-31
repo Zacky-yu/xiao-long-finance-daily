@@ -1,5 +1,5 @@
 {
- "generated_at": "2027/1/1 01:51:53",
+ "generated_at": "2027/1/1 02:12:06",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+     "link": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+     "pubDate": "Thu, 31 Dec 2026 17:58:14 +0000",
+     "summary": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified. The post CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics",
+     "source": "MarkTechPost",
+     "zh": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ"
+    },
     {
      "title": "Claude Code, AI Engineering, and Python: The 10 Most-Read KDnuggets Articles of 2026",
      "link": "https://www.kdnuggets.com/claude-code-ai-engineering-and-python-the-10-most-read-kdnuggets-articles-of-2026",
@@ -185,14 +193,6 @@
      "zh": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails"
     },
     {
-     "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
-     "link": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
-     "pubDate": "Wed, 30 Dec 2026 10:43:15 +0000",
-     "summary": "Alibaba's Qwen team released Qwen-Image-3.5, a hosted image generation and editing model. It scores 1,481 on Arena's single image edit board, accepts 10 reference images, and charges $0.012 per 1K output. No weights are available. The post Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Ed",
-     "source": "MarkTechPost",
-     "zh": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing"
-    },
-    {
      "title": "AI开始攻克基础科学，国产算力迎来新战场",
      "link": "https://zhidx.com/p/625197.html",
      "pubDate": "Wed, 30 Dec 2026 18:40:09 +0800",
@@ -257,6 +257,30 @@
    "total": 9,
    "items": [
     {
+     "title": "Beyond Moore’s Law: Huawei’s Three-Dimensional LogicFolding Technology",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/378027-beyond-moores-law-huaweis-three-dimensional-logicfolding-technology/",
+     "pubDate": "Thu, 31 Dec 2026 18:00:24 +0000",
+     "summary": "Huawei’s Kirin 9050 Pro, powering the Mate 90 Pro Max, introduces LogicFolding, a three-dimensional semiconductor integration technology designed to overcome conventional planar scaling limitations. Rather than relying exclusively on transistor miniaturization, HiSilicon increases integration densit",
+     "source": "SemiWiki",
+     "zh": "Beyond Moore’s Law: Huawei’s Three-Dimensional LogicFolding Technology"
+    },
+    {
+     "title": "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
+     "link": "https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html",
+     "pubDate": "Thu, 31 Dec 2026 17:21:00 GMT",
+     "summary": "As the artificial intelligence (AI) inference market expands, faster memory access does not necessarily translate into greater energy efficiency. Semiconductor development is moving beyond design-technology co-optimization (DTCO) toward system-technology co-optimization (STCO). Future high-bandwidth",
+     "source": "DIGITIMES",
+     "zh": "SK Hynix looks beyond bandwidth to improve AI inference efficiency"
+    },
+    {
+     "title": "Interview: Taiwan&rsquo;s chip research chief says international cooperation should prioritize results over rankings",
+     "link": "https://www.digitimes.com/news/a20261228PD229/taiwan-legal-development-nstc-talent.html",
+     "pubDate": "Thu, 31 Dec 2026 17:18:00 GMT",
+     "summary": "The National Institutes of Applied Research (NIAR) is the largest research-oriented legal entity under the National Science and Technology Council (NSTC), in charge of coordinating academic research efforts across Taiwan, with some comparing its status to that of the Interuniversity Microelectronics",
+     "source": "DIGITIMES",
+     "zh": "Interview: Taiwan&rsquo;s chip research chief says international cooperation should prioritize results over rankings"
+    },
+    {
      "title": "What keeps Taiwan's AI supply chain growing over 50% through Nvidia's transition?",
      "link": "https://www.digitimes.com/news/a20261231VL209/taiwan-revenue-supply-chain-nvidia-growth.html",
      "pubDate": "Thu, 31 Dec 2026 16:41:00 GMT",
@@ -319,22 +343,6 @@
      "summary": "Teradyne expands Bengaluru test and robotics hubs to tap India’s OSAT, power chip, and advanced packaging growth. The post Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth"
-    },
-    {
-     "title": "Sharon AI lands US$920 million GPU deal after US export curbs",
-     "link": "https://www.digitimes.com/news/a20261231VL230/gpu-capacity-stark.html",
-     "pubDate": "Thu, 31 Dec 2026 09:26:10 GMT",
-     "summary": "Sharon AI Holdings has signed a US$920 million graphics processing unit (GPU) computing contract with a US-based artificial intelligence (AI) company after terminating customer agreements affected by tighter US export controls. The Austin, Texas-based cloud provider, which operates in Australia and ",
-     "source": "DIGITIMES",
-     "zh": "Sharon AI lands US$920 million GPU deal after US export curbs"
-    },
-    {
-     "title": "Trump reportedly signs 15-year US ban on Chinese cars",
-     "link": "https://www.digitimes.com/news/a20261231VL227/donald-trump-automotive-hardware-technology-software.html",
-     "pubDate": "Thu, 31 Dec 2026 08:37:35 GMT",
-     "summary": "US President Donald Trump signed legislation on December 30 barring Chinese cars from the US market, Reuters and Bloomberg reported. The measure also restricts automotive software and connectivity hardware, extending US curbs on Chinese technology across the global automotive supply chain.",
-     "source": "DIGITIMES",
-     "zh": "Trump reportedly signs 15-year US ban on Chinese cars"
     },
     {
      "title": "Chip Industry Two Weeks In Review",
@@ -471,14 +479,6 @@
      "summary": "This webinar delves into system-level design strategies for modern industrial robotics, emphasizing sensing, motion control, and power management. Participants will gain insights into how advanced current and position sensors, motor drivers, and high-efficiency power solutions contribute to enhanced",
      "source": "EE Times",
      "zh": "Enabling Next-Generation Industrial Robotics"
-    },
-    {
-     "title": "Executive Interview with Christophe Lacroix of Motul",
-     "link": "https://semiwiki.com/ceo-interviews/377477-executive-interview-with-christophe-lacroix-of-motul/",
-     "pubDate": "Tue, 29 Dec 2026 18:00:43 +0000",
-     "summary": "Christophe Lacroix is Chief Innovation and Sustainability Officer at Motul. His focus now is to draw the pathway of an established and recognized brand with a historical heritage towards the energy transition and all the associated impacts both from a technical standpoint but also from a culture poi",
-     "source": "SemiWiki",
-     "zh": "Executive Interview with Christophe Lacroix of Motul"
     },
     {
      "title": "Semiconductor Engineering’s Top Tech Videos",
@@ -1113,6 +1113,14 @@
    "total": 6,
    "items": [
     {
+     "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+     "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+     "pubDate": "Thu, 31 Dec 2026 17:00:05 +0000",
+     "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors o",
+     "source": "NASA",
+     "zh": "What’s Up: January 2027 Skywatching Tips from NASA"
+    },
+    {
      "title": "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
      "link": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets",
      "pubDate": "Thu, 31 Dec 2026 16:00:00 +0000",
@@ -1201,14 +1209,6 @@
      "zh": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained"
     },
     {
-     "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-     "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
-     "pubDate": "Wed, 30 Dec 2026 19:07:59 +0000",
-     "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey",
-     "source": "NASA",
-     "zh": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment"
-    },
-    {
      "title": "On this day in space! Dec. 30, 1930: US Army balloonist snaps 1st photo of the curvature of the Earth",
      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-30-2026",
      "pubDate": "Wed, 30 Dec 2026 16:44:32 +0000",
@@ -1223,14 +1223,6 @@
      "summary": "This year, several commercial-space players, including rocket builders and satellite manufacturers, decided to try their hands at planetary-science missions. The post Top 5 of 2026: Commercial Deep Space appeared first on Payload .",
      "source": "Payload",
      "zh": "Top 5 of 2026: Commercial Deep Space"
-    },
-    {
-     "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
-     "link": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
-     "pubDate": "Tue, 29 Dec 2026 22:41:56 +0000",
-     "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed… The post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space"
     },
     {
      "title": "Successful spacewalk complete; replacement coolant pump up and running",
@@ -1257,14 +1249,6 @@
      "zh": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force"
     },
     {
-     "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
-     "pubDate": "Tue, 29 Dec 2026 17:03:20 +0000",
-     "summary": "The final days of 2026 will see a quiet launch manifest, with only three launches… The post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027"
-    },
-    {
      "title": "Top 5 of 2026: Satcom",
      "link": "https://payloadspace.com/top-5-of-2026-satcom/",
      "pubDate": "Tue, 29 Dec 2026 13:30:00 +0000",
@@ -1273,28 +1257,12 @@
      "zh": "Top 5 of 2026: Satcom"
     },
     {
-     "title": "Avio’s Vega C launches all-Italian radar constellation",
-     "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
-     "pubDate": "Mon, 28 Dec 2026 16:38:40 +0000",
-     "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Avio’s Vega C launches all-Italian radar constellation"
-    },
-    {
      "title": "Top 5 of 2026: Nuclear",
      "link": "https://payloadspace.com/top-5-of-2026-nuclear/",
      "pubDate": "Mon, 28 Dec 2026 13:30:00 +0000",
      "summary": "A lunar economy only works if the hardware sent to the Moon can operate for more than 14 days of lunar sunshine at a time. That’s where nuclear power comes in. The post Top 5 of 2026: Nuclear appeared first on Payload .",
      "source": "Payload",
      "zh": "Top 5 of 2026: Nuclear"
-    },
-    {
-     "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
-     "link": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
-     "pubDate": "Mon, 28 Dec 2026 04:44:00 +0000",
-     "summary": "NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "SLS Short Stack primed for 39B testing ahead of Artemis III"
     },
     {
      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
@@ -1327,14 +1295,6 @@
      "summary": "2026 was an exciting year for lunar lovers, with April’s round-the-Moon Artemis II mission providing a daily dose of “Moon joy”—and enough high-def photos and videos to satisfy even the biggest space nerds. The post Top 5 of 2026: Lunar appeared first on Payload .",
      "source": "Payload",
      "zh": "Top 5 of 2026: Lunar"
-    },
-    {
-     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
-     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
-     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
-     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
     }
    ]
   },
@@ -1553,6 +1513,14 @@
    "total": 18,
    "items": [
     {
+     "title": "In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys (Stephanie Palazzolo/The Information)",
+     "link": "https://www.techmeme.com/261231/p13#a261231p13",
+     "pubDate": "Thu, 31 Dec 2026 12:55:00 -0500",
+     "summary": "Stephanie Palazzolo / The Information : In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys &nbsp; &mdash;&nbsp; An unauthorized party gained access to a Datadog system earlier this week and w",
+     "source": "Techmeme",
+     "zh": "In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys (Stephanie Palazzolo/The Information)"
+    },
+    {
      "title": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)",
      "link": "https://www.techmeme.com/261231/p12#a261231p12",
      "pubDate": "Thu, 31 Dec 2026 12:35:02 -0500",
@@ -1564,7 +1532,7 @@
      "title": "Most frontier labs are tracking you, and you cannot stop them",
      "link": "https://awfulaitools.com/blog",
      "pubDate": "Thu, 31 Dec 2026 17:22:05 +0000",
-     "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 48 # Comments: 15",
+     "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 93 # Comments: 41",
      "source": "Hacker News",
      "zh": "Most frontier labs are tracking you, and you cannot stop them"
     },
@@ -1588,7 +1556,7 @@
      "title": "Nimony 6.0.0 – The final evolution of Nim",
      "link": "https://nimony.org/version_6_0_0.html",
      "pubDate": "Thu, 31 Dec 2026 16:39:45 +0000",
-     "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 42 # Comments: 2",
+     "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 52 # Comments: 4",
      "source": "Hacker News",
      "zh": "Nimony 6.0.0 – The final evolution of Nim"
     },
@@ -1607,6 +1575,14 @@
      "summary": "William Horobin / Bloomberg : France's Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services &nbsp; &mdash;&nbsp; France's Interior Ministry suspended services on the website of the agency that manages id",
      "source": "Techmeme",
      "zh": "France&apos;s Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services (William Horobin/Bloomberg)"
+    },
+    {
+     "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+     "link": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+     "pubDate": "Thu, 31 Dec 2026 16:22:24 +0000",
+     "summary": "Article URL: https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers Comments URL: https://ne",
+     "source": "Hacker News",
+     "zh": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain"
     },
     {
      "title": "希望，就是我们自己",
@@ -1732,7 +1708,7 @@
      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
      "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
      "pubDate": "Thu, 31 Dec 2026 15:09:24 +0000",
-     "summary": "Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ Comments URL: https://news.ycombinator.com/item?id=51133791 Points: 121 # Comments: 121",
+     "summary": "Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ Comments URL: https://news.ycombinator.com/item?id=51133791 Points: 132 # Comments: 134",
      "source": "Hacker News",
      "zh": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History"
     },
@@ -1748,17 +1724,9 @@
      "title": "ChatGPT Desktop uploads local code with training and analytics off",
      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
      "pubDate": "Thu, 31 Dec 2026 15:01:25 +0000",
-     "summary": "Article URL: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 674 # Comments: 273",
+     "summary": "Article URL: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 723 # Comments: 288",
      "source": "Hacker News",
      "zh": "ChatGPT Desktop uploads local code with training and analytics off"
-    },
-    {
-     "title": "Niri 26.12 Released",
-     "link": "https://lwn.net/Articles/1117144/",
-     "pubDate": "Thu, 31 Dec 2026 14:58:42 +0000",
-     "summary": "Article URL: https://lwn.net/Articles/1117144/ Comments URL: https://news.ycombinator.com/item?id=51133629 Points: 98 # Comments: 42",
-     "source": "Hacker News",
-     "zh": "Niri 26.12 Released"
     },
     {
      "title": "Firefox 通过欧盟的浏览器选择法律获得 800 万新用户",
@@ -1783,14 +1751,6 @@
      "summary": "正在发生的厄尔尼诺现象被认为是有记录以来最强的，其影响在卫星图像中也清晰可见。在厄尔尼诺现象期间，温暖的海水会在东太平洋聚集。这会导致世界一部分地区干旱加剧，另一部分地区降雨量增加，同时也推高了全球气温。在气候变化的影响叠加下，厄尔尼诺现象可能会使 2027 年成为有记录以来最热的一年。NASA 卫星的监视显示，中太平洋地区的叶绿素含量急剧下降，反映了过去一年浮游植物数量的减少。厄尔尼诺会削弱信风，而信风会将深海中较冷且富含营养的海水带至表层。营养物质的流失会抑制浮游植物的生长，进而对整个食物链产生连锁反应。",
      "source": "Solidot",
      "zh": "卫星图像展示厄尔尼诺的全球影响"
-    },
-    {
-     "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-     "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
-     "pubDate": "Thu, 31 Dec 2026 13:00:55 +0000",
-     "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
-     "source": "Ars Technica",
-     "zh": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread"
     }
    ]
   },
@@ -2073,12 +2033,84 @@
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+     "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+     "pubDate": "Thu, 31 Dec 2026 18:04:43 GMT",
+     "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+     "source": "CNBC",
+     "zh": "Copper prices surge as Trump puts 15% tariff on refined product"
+    },
+    {
+     "title": "Datadog reports security incident involving partner data",
+     "link": "https://seekingalpha.com/news/4687859-datadog-reports-security-incident-involving-partner-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 13:01:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Datadog reports security incident involving partner data"
+    },
+    {
+     "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+     "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+     "pubDate": "Thu, 31 Dec 2026 18:01:00 GMT",
+     "summary": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
+     "source": "MarketWatch",
+     "zh": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk"
+    },
+    {
+     "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+     "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+     "pubDate": "Thu, 31 Dec 2026 18:00:00 GMT",
+     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+     "source": "MarketWatch",
+     "zh": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s"
+    },
+    {
+     "title": "Family health coverage costs climb to nearly $30K in 2026",
+     "link": "https://seekingalpha.com/news/4687861-family-health-coverage-costs-climbs-to-nearly-30k-in-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 12:59:17 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Family health coverage costs climb to nearly $30K in 2026"
+    },
+    {
+     "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
+     "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+     "pubDate": "Thu, 31 Dec 2026 17:57:00 GMT",
+     "summary": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
+     "source": "MarketWatch",
+     "zh": "Want to work less but not ready to retire? Here’s how to make the shift."
+    },
+    {
+     "title": "伊朗称已做好准备应对战争 中东能源危机阴云再起",
+     "link": "https://finance.eastmoney.com/news/11233,202701013969606011.html",
+     "pubDate": "Fri, 01 Jan 2027 01:53:21 +0800",
+     "summary": "财联社1月1日讯 2027年伊始，中东局势再度面临升级风险。随着美国总统特朗普据称正在考虑对伊朗发动新一轮军事打击，伊朗方面发出强硬警告，称已做好应对战争的准备，并强调任何新的军事行动都可能将整个中东地区拖入更大范围的冲突。 据央视新闻报道，当地时间周四，伊朗外交部长阿拉格齐在伊朗南部米纳卜市一所遭袭小学前发表新年讲话时表示：“不要威胁我们，我们已做好比以往任何时候都更加充分的战争准备，并且意志坚定。” 阿拉格齐指出，美国和以色列此前对伊朗发动的军事行动未能实现其政治和军事目标，伊朗也不会因外部军事压力而放弃国家独立与主权。 他同时警告，新的军事打击不仅会威胁伊朗，还将危及整个中东地区，并破坏",
+     "source": "东方财富股票",
+     "zh": "伊朗称已做好准备应对战争 中东能源危机阴云再起"
+    },
+    {
+     "title": "Kiniksa, Regeneron down as FDA flags risks related to Arcalyst",
+     "link": "https://seekingalpha.com/news/4687860-kiniksa-regeneron-down-as-fda-cites-arcalyst-over-safety?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 12:49:53 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Kiniksa, Regeneron down as FDA flags risks related to Arcalyst"
+    },
+    {
      "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
      "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
      "pubDate": "Thu, 31 Dec 2026 17:45:00 GMT",
      "summary": "“I don’t like the idea of him being retired while I’m still working.”",
      "source": "MarketWatch",
      "zh": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?"
+    },
+    {
+     "title": "报道称黑客入侵Datadog系统 获取了合作伙伴数据",
+     "link": "https://finance.eastmoney.com/news/11228,202701013969605227.html",
+     "pubDate": "Fri, 01 Jan 2027 01:40:05 +0800",
+     "summary": "据报道，黑客入侵了Datadog系统，获取了合作伙伴数据。Datadog短线跳水跌近4%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "报道称黑客入侵Datadog系统 获取了合作伙伴数据"
     },
     {
      "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
@@ -2124,7 +2156,7 @@
      "title": "美股三大指数集体下跌 纳指跌超1% 国际油价大涨",
      "link": "https://finance.eastmoney.com/news/1345,202612313969517236.html",
      "pubDate": "Fri, 01 Jan 2027 01:21:12 +0800",
-     "summary": "美东时间周四，美股三大指数集体下跌，截至发稿，道琼斯指数跌1.25%， 纳斯达克 综合 指数跌1.56%，标普500指数跌1.32%。 加密货币概念股走高，Strategy涨超2%，Coinbase、Circle涨近1%。 航空股走低， 美国航空 、 联合航空 跌超4%， 达美航空 跌超3%。 美股“科技七巨头”普跌， 苹果 股价下跌1.15%， 微软 股价下跌1.79%， 谷歌-C 股价下跌1.12%， 英伟达 股价下跌1.58%， 亚马逊 股价下跌1.44%，Meta股价下跌1.53%， 特斯拉 股价下跌0.12%。 美股矿业及金属股走高， 南方铜业 涨超5%， 泰克资源 涨超4%， 力拓",
+     "summary": "美东时间周四，美股三大指数集体下跌，截至发稿，道琼斯指数跌1.28%， 纳斯达克 综合 指数跌1.58%，标普500指数跌1.35%。 航空股走低， 美国航空 、 联合航空 跌超4%， 达美航空 跌超3%。 美股“科技七巨头”普跌， 苹果 股价下跌1.26%， 微软 股价下跌1.89%， 谷歌-C 股价下跌1.10%， 英伟达 股价下跌1.71%， 亚马逊 股价下跌1.27%，Meta股价下跌1.53%， 特斯拉 股价下跌0.42%。 美股矿业及金属股走高， 南方铜业 涨超5%， 泰克资源 涨超4%， 力拓 涨超1%。 国际油价大涨，美、布两油 期货 涨幅均超过6%，消息面上，特朗普正在考虑对",
      "source": "东方财富股票",
      "zh": "美股三大指数集体下跌 纳指跌超1% 国际油价大涨"
     },
@@ -2153,22 +2185,6 @@
      "zh": "消息人士：美情报机构未发现古巴正在研发可打击美国本土的导弹"
     },
     {
-     "title": "锦州港特别代表人诉讼一审判决：公司赔偿38674名投资者，原董事长、总经理承担全部连带责任",
-     "link": "https://finance.eastmoney.com/news/11215,202701013969602095.html",
-     "pubDate": "Fri, 01 Jan 2027 01:16:19 +0800",
-     "summary": "中经记者孙汝祥夏欣北京报道 2026年12月31日，辽宁省沈阳市中级人民法院（以下简称“沈阳中院”）适用特别代表人诉讼程序，对原告投资者要求锦州港股份有限公司（以下简称“锦州港公司”）等31名被告承担民事赔偿责任的诉讼请求，作出一审判决。 沈阳中院判令锦州港公司赔偿A股31798名投资者投资损失共计人民币 9160.28万元 、 B股 6876名投资者投资损失共计 212.14万美元 ，锦州港公司原董事长徐健、原副董事长兼总经理刘辉就锦州港公司应当承担的债务 承担全部连带赔偿责任 ，其余20名锦州港公司相关责任人员按过错程度承担部分连带赔偿责任，6名自然人被告和2名锦州港非控股股东被告不承担赔",
-     "source": "东方财富股票",
-     "zh": "锦州港特别代表人诉讼一审判决：公司赔偿38674名投资者，原董事长、总经理承担全部连带责任"
-    },
-    {
-     "title": "明确支持鼓励实施先行赔付 证监会发布指导意见",
-     "link": "https://stock.eastmoney.com/news/11215,202701013969601995.html",
-     "pubDate": "Fri, 01 Jan 2027 01:16:19 +0800",
-     "summary": "中经记者孙汝祥夏欣北京报道 2026年12月31日，中国证监会发布《证券市场先行赔付指导意见》（以下简称《指导意见》），自公布之日起施行。 《指导意见》共二十一条，主要内容包括：一是明确先行赔付的适用主体和基本定位，规范先行赔付的主要实施程序。二是明确投资者保护机构受托服务方式和范围，以及先行赔付过程中相关单位的协同机制。三是明确支持、鼓励实施先行赔付，证监会可以依法依规将先行赔付相关情况作为行政许可审查、行政处罚裁量、证券 期货 市场诚信监督管理等的考量因素等。 证监会表示，该会于2026年10月19日至11月18日就《指导意见》向社会公开征求意见，并通过立法联系点等途径听取了有关方面的意见",
-     "source": "东方财富股票",
-     "zh": "明确支持鼓励实施先行赔付 证监会发布指导意见"
-    },
-    {
      "title": "Record NFL streaming audience defies lawmakers' claims against paywalled games",
      "link": "https://seekingalpha.com/news/4687854-record-nfl-streaming-audience-defies-lawmakers-claims-against-paywalled-games?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 31 Dec 2026 12:15:26 -0500",
@@ -2177,28 +2193,12 @@
      "zh": "Record NFL streaming audience defies lawmakers' claims against paywalled games"
     },
     {
-     "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-     "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-     "pubDate": "Thu, 31 Dec 2026 17:08:51 GMT",
-     "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-     "source": "CNBC",
-     "zh": "Copper prices surge as Trump puts 15% tariff on refined product"
-    },
-    {
      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
      "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
      "pubDate": "Thu, 31 Dec 2026 17:03:21 GMT",
      "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
      "source": "CNBC",
      "zh": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says"
-    },
-    {
-     "title": "Mortgage rates tick up to 7.25% in the final print of the year",
-     "link": "https://seekingalpha.com/news/4687857-mortgage-rates-tick-up-to-725-in-final-print-of-the-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 12:02:40 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Mortgage rates tick up to 7.25% in the final print of the year"
     },
     {
      "title": "Energy investing outlook for 2027: Four themes to watch",
@@ -2217,52 +2217,12 @@
      "zh": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?"
     },
     {
-     "title": "China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives",
-     "link": "https://seekingalpha.com/news/4687856-chinas-response-to-export-controls-is-a-wild-card-but-ai-demand-unchanged-ives?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 11:55:57 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives"
-    },
-    {
      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
      "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
      "pubDate": "Thu, 31 Dec 2026 16:52:54 GMT",
      "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
      "source": "CNBC",
      "zh": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
-    },
-    {
-     "title": "Three big things that will shape the U.S. economy in 2027",
-     "link": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
-     "pubDate": "Thu, 31 Dec 2026 16:52:00 GMT",
-     "summary": "Will inflation slow? Is the AI boom over? What about the “low-hire, low-fire” labor market?",
-     "source": "MarketWatch",
-     "zh": "Three big things that will shape the U.S. economy in 2027"
-    },
-    {
-     "title": "Wall Street slides on New Year's Eve as oil and copper climb",
-     "link": "https://seekingalpha.com/news/4687839-wall-street-slides-on-new-years-eve-as-oil-and-copper-climb?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 11:47:59 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Wall Street slides on New Year's Eve as oil and copper climb"
-    },
-    {
-     "title": "Why wealth advisers scrambled to get clients into a strategy that  books losses on purpose",
-     "link": "https://www.marketwatch.com/story/why-wealth-advisers-scrambled-to-get-clients-into-a-strategy-that-books-losses-on-purpose-7709e483?mod=mw_rss_topstories",
-     "pubDate": "Thu, 31 Dec 2026 16:47:00 GMT",
-     "summary": "A hot new financial product supercharges tax-loss harvesting.",
-     "source": "MarketWatch",
-     "zh": "Why wealth advisers scrambled to get clients into a strategy that  books losses on purpose"
-    },
-    {
-     "title": "ServiceNow stands out on this list of beaten-down stocks expected to recover in 2027",
-     "link": "https://www.marketwatch.com/story/servicenow-stands-out-on-this-list-of-beaten-down-stocks-expected-to-recover-in-2027-000ed415?mod=mw_rss_topstories",
-     "pubDate": "Thu, 31 Dec 2026 16:43:00 GMT",
-     "summary": "Among the S&P 500’s worst 15 performers of 2026, Wall Street analysts expect four to roar back by over 50% in 2027.",
-     "source": "MarketWatch",
-     "zh": "ServiceNow stands out on this list of beaten-down stocks expected to recover in 2027"
     },
     {
      "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",

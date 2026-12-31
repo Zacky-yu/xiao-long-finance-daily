@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2027/1/1 03:11:51",
+ "generated_at": "2027/1/1 03:31:52",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "AI is coming up with math that even experts find strange",
+     "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "pubDate": "Thu, 31 Dec 2026 19:27:58 +0000",
+     "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+     "source": "TechCrunch AI",
+     "zh": "AI is coming up with math that even experts find strange"
+    },
     {
      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
@@ -50,14 +58,6 @@ window.INDUSTRY_DATA = {
      "zh": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models"
     },
     {
-     "title": "这年头具身大模型的就业面，属实有点广了啊…",
-     "link": "https://www.qbitai.com/2026/12/520408.html",
-     "pubDate": "Thu, 31 Dec 2026 08:16:03 +0000",
-     "summary": "模型能力用于新的行业作业任务",
-     "source": "量子位",
-     "zh": "这年头具身大模型的就业面，属实有点广了啊…"
-    },
-    {
      "title": "Meta蔡志鹏新作Robot Learning with Text（RoLT）：VLA时代正式结束",
      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084414&idx=3&sn=c3379fb26a0dac258576adfc2a2a6291",
      "pubDate": "Thu, 31 Dec 2026 16:10:00 +0800",
@@ -82,52 +82,12 @@ window.INDUSTRY_DATA = {
      "zh": "灵巧手真进厂造自己了！我们去车间看了看"
     },
     {
-     "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
-     "link": "https://www.qbitai.com/2026/12/520409.html",
-     "pubDate": "Thu, 31 Dec 2026 08:08:17 +0000",
-     "summary": "「我们真是一群弱智。」",
-     "source": "量子位",
-     "zh": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞"
-    },
-    {
      "title": "原来，GPU除了训AI，还可以用来种菜、养鱼、烤番茄……",
      "link": "https://zhidx.com/p/625357.html",
      "pubDate": "Thu, 31 Dec 2026 16:07:27 +0800",
      "summary": "智东西 作者 | 江宇 编辑 | 心缘 一颗价值数万美元的英伟达GPU，除了训练大模型、生成视频、编写代码，还能用来干什么？ 有人还想到，用它去烤番茄干。 智东西12月31日报道，据日本农业媒体Mynavi Agriculture 12月24日报道，日本福井县一座总投资约216亿日元（约合人民币8.8亿元）的AI数据中心近日举行开工仪式，首期计划部署96台服务器，最多搭载768颗英伟达B300 GPU。 有意思的是， 这座AI数据中心直接建在了一家番茄农场里 。 ▲日本福井县AI数据中心项目开工仪式现场，身后为番茄大棚和集装箱式数据中心（图源：Mynavi Agriculture） 冬天，GP",
      "source": "智东西",
      "zh": "原来，GPU除了训AI，还可以用来种菜、养鱼、烤番茄……"
-    },
-    {
-     "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
-     "link": "https://www.qbitai.com/2026/12/520392.html",
-     "pubDate": "Thu, 31 Dec 2026 07:51:19 +0000",
-     "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
-     "source": "量子位",
-     "zh": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗"
-    },
-    {
-     "title": "清华三兄弟：Skydive还需要更本质的创新",
-     "link": "https://www.qbitai.com/2026/12/520348.html",
-     "pubDate": "Thu, 31 Dec 2026 07:40:32 +0000",
-     "summary": "时空稀疏视觉大模型XeeAGI，面世了",
-     "source": "量子位",
-     "zh": "清华三兄弟：Skydive还需要更本质的创新"
-    },
-    {
-     "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
-     "link": "https://www.qbitai.com/2026/12/520322.html",
-     "pubDate": "Thu, 31 Dec 2026 06:30:02 +0000",
-     "summary": "连10后都进命题组了",
-     "source": "量子位",
-     "zh": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！"
-    },
-    {
-     "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
-     "link": "https://www.qbitai.com/2026/12/520317.html",
-     "pubDate": "Thu, 31 Dec 2026 05:28:39 +0000",
-     "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
-     "source": "量子位",
-     "zh": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」"
     },
     {
      "title": "别再单聊窗口了！AI时代的最后一个工作台已开源，专攻多任务",
@@ -152,6 +112,22 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "老黄对医疗AI的判断，让京东健康干出了眉目！"
+    },
+    {
+     "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+     "link": "https://www.qbitai.com/2026/12/520277.html",
+     "pubDate": "Thu, 31 Dec 2026 03:41:23 +0000",
+     "summary": "",
+     "source": "量子位",
+     "zh": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了"
+    },
+    {
+     "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+     "link": "https://www.qbitai.com/2026/12/520260.html",
+     "pubDate": "Thu, 31 Dec 2026 03:16:53 +0000",
+     "summary": "让前沿模型真正服务于生产",
+     "source": "量子位",
+     "zh": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地"
     },
     {
      "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
@@ -194,12 +170,28 @@ window.INDUSTRY_DATA = {
      "zh": "王虹和Levent Alpoge是男女朋友？？"
     },
     {
+     "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+     "link": "https://www.qbitai.com/2026/12/520243.html",
+     "pubDate": "Wed, 30 Dec 2026 13:32:06 +0000",
+     "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
+     "source": "量子位",
+     "zh": "这款空间相机抢先打入硅谷供应链，数据荒有解了！"
+    },
+    {
      "title": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026",
      "link": "https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026",
      "pubDate": "Wed, 30 Dec 2026 13:00:00 +0000",
      "summary": "From zero-shot basics to production-grade techniques, here’s how to get consistent, reliable results from large language models in your data science work.",
      "source": "KDnuggets",
      "zh": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026"
+    },
+    {
+     "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+     "link": "https://www.qbitai.com/2026/12/520127.html",
+     "pubDate": "Wed, 30 Dec 2026 11:51:56 +0000",
+     "summary": "10余款新品齐发，开发者突破100万",
+     "source": "量子位",
+     "zh": "国产GPU高光时刻：这片晶圆，纯国产的！"
     },
     {
      "title": "我用AI创业开发游戏，居然真赚到广告费了",
@@ -226,6 +218,14 @@ window.INDUSTRY_DATA = {
      "zh": "AI开始攻克基础科学，国产算力迎来新战场"
     },
     {
+     "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+     "link": "https://www.qbitai.com/2026/12/520116.html",
+     "pubDate": "Wed, 30 Dec 2026 10:13:28 +0000",
+     "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+     "source": "量子位",
+     "zh": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂"
+    },
+    {
      "title": "支撑Agent跑起来，推理节点真正比拼什么？海光用两套方案给出答案",
      "link": "https://zhidx.com/p/624631.html",
      "pubDate": "Wed, 30 Dec 2026 18:05:50 +0800",
@@ -242,12 +242,12 @@ window.INDUSTRY_DATA = {
      "zh": "回看腾讯会议这一年，我可能低估了每一段录音的价值"
     },
     {
-     "title": "AI圈的疯狂预言，可能半年内就要实现了｜对话面壁智能李宇轩",
-     "link": "https://zhidx.com/p/624361.html",
-     "pubDate": "Wed, 30 Dec 2026 14:22:09 +0800",
-     "summary": "智东西 作者 | 江宇 编辑 | 心缘 10天前，硅谷知名投资人Elad Gil的一篇长文引爆硅谷，马斯克、李飞飞等大佬纷纷评论。其中提到的一项关键技术趋势，就是令大模型能力突飞猛进的RSI（递归自我改进，Recursive Self-Improvement）。 智东西12月28日报道，近日，在面壁智能TechDay期间，智东西与 国内RSI领域的一线研究者、面壁智能智能进化首席科学家李宇轩 进行了一场深度对话。 李宇轩的研究方向——RSI，简单来说，就是让AI一代比一代更擅长制造AI。AI研发出更强的AI，后者又具备更强的研发能力，进而以更快的速度造出下一代AI。如此循环往复，智能进化的速度",
-     "source": "智东西",
-     "zh": "AI圈的疯狂预言，可能半年内就要实现了｜对话面壁智能李宇轩"
+     "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+     "link": "https://www.qbitai.com/2026/12/520106.html",
+     "pubDate": "Wed, 30 Dec 2026 08:09:17 +0000",
+     "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+     "source": "量子位",
+     "zh": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%"
     }
    ]
   },
@@ -618,6 +618,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "EV Charging Is Set To Improve In A Big Way In 2027. Here’s How",
+     "link": "https://insideevs.com/news/820589/ev-charging-improves-in-2027/",
+     "pubDate": "Thu, 31 Dec 2026 19:24:47 +0000",
+     "summary": "Faster charging, bigger stations, and more retail locations are on the way.",
+     "source": "InsideEVs",
+     "zh": "EV Charging Is Set To Improve In A Big Way In 2027. Here’s How"
+    },
+    {
      "title": "The 15-Year Ban On Chinese Cars Is Way, Way Too Long",
      "link": "https://insideevs.com/features/820586/china-car-ban-2042/",
      "pubDate": "Thu, 31 Dec 2026 18:16:18 +0000",
@@ -752,14 +760,6 @@ window.INDUSTRY_DATA = {
      "summary": "On the Electrek Podcast , we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss our predictions in electrification in 2027. more…",
      "source": "Electrek",
      "zh": "Podcast: our predictions in electrification in 2027"
-    },
-    {
-     "title": "The Tesla Cybercab's First Owners Are Discovering The Limits Of A Self-Driving Car",
-     "link": "https://insideevs.com/news/820517/tesla-cybercab-first-owner-impressions/",
-     "pubDate": "Wed, 30 Dec 2026 20:52:10 +0000",
-     "summary": "The first private Tesla Cybercab owners have had some time to live with their cars. Here's how robotaxi ownership is going.",
-     "source": "InsideEVs",
-     "zh": "The Tesla Cybercab's First Owners Are Discovering The Limits Of A Self-Driving Car"
     }
    ]
   },
@@ -769,6 +769,14 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "Sans AI Type Face Is AI Resistant",
+     "link": "https://cleantechnica.com/2026/12/31/sans-ai-type-face-is-ai-resistant/",
+     "pubDate": "Thu, 31 Dec 2026 19:08:05 +0000",
+     "summary": "AI is eating our brains — and everything else that makes humans the strange and mysterious creatures we are! As you read this, the US National Security Agency is warning everyone who will listen that artificial intelligence will soon be able to break virtually all the computer encryption systems tha",
+     "source": "CleanTechnica",
+     "zh": "Sans AI Type Face Is AI Resistant"
+    },
     {
      "title": "High Gas Prices Push Americans Toward Electric Vehicles, But Market & Policies Still Way Behind",
      "link": "https://cleantechnica.com/2026/12/31/high-gas-prices-push-americans-toward-electric-vehicles-but-market-policies-still-way-behind/",
@@ -928,14 +936,6 @@ window.INDUSTRY_DATA = {
      "summary": "AHMEDABAD, India — India added a record 44.7 gigawatts of solar capacity in the first 11 months of 2026, up 27.9% from a year earlier and more than the 37.9 GW installed in all of 2025. Adani Green Energy Limited, India’s largest pure-play renewable power producer, reached 20.76 GW of ... [continued",
      "source": "CleanTechnica",
      "zh": "India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout"
-    },
-    {
-     "title": "NHTSA  Delivers A Surprise Holiday Gift To Tesla",
-     "link": "https://cleantechnica.com/2026/12/30/tesla-door-handles-nhtsa-investigation-spacex-grok-elon-musk-congress/",
-     "pubDate": "Thu, 31 Dec 2026 01:33:40 +0000",
-     "summary": "The NHTSA has just expanded its investigation into Tesla door handle malfunctions to cover all models and all years. The post NHTSA Delivers A Surprise Holiday Gift To Tesla appeared first on CleanTechnica .",
-     "source": "CleanTechnica",
-     "zh": "NHTSA  Delivers A Surprise Holiday Gift To Tesla"
     },
     {
      "title": "China’s Diesel Exports Set for 40% Jump in January",
@@ -1226,14 +1226,6 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Commercial Deep Space"
     },
     {
-     "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
-     "link": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
-     "pubDate": "Tue, 29 Dec 2026 22:41:56 +0000",
-     "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed… The post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space"
-    },
-    {
      "title": "Successful spacewalk complete; replacement coolant pump up and running",
      "link": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
      "pubDate": "Tue, 29 Dec 2026 22:00:53 +0000",
@@ -1258,14 +1250,6 @@ window.INDUSTRY_DATA = {
      "zh": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force"
     },
     {
-     "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
-     "pubDate": "Tue, 29 Dec 2026 17:03:20 +0000",
-     "summary": "The final days of 2026 will see a quiet launch manifest, with only three launches… The post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027"
-    },
-    {
      "title": "Top 5 of 2026: Satcom",
      "link": "https://payloadspace.com/top-5-of-2026-satcom/",
      "pubDate": "Tue, 29 Dec 2026 13:30:00 +0000",
@@ -1274,28 +1258,12 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Satcom"
     },
     {
-     "title": "Avio’s Vega C launches all-Italian radar constellation",
-     "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
-     "pubDate": "Mon, 28 Dec 2026 16:38:40 +0000",
-     "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Avio’s Vega C launches all-Italian radar constellation"
-    },
-    {
      "title": "Top 5 of 2026: Nuclear",
      "link": "https://payloadspace.com/top-5-of-2026-nuclear/",
      "pubDate": "Mon, 28 Dec 2026 13:30:00 +0000",
      "summary": "A lunar economy only works if the hardware sent to the Moon can operate for more than 14 days of lunar sunshine at a time. That’s where nuclear power comes in. The post Top 5 of 2026: Nuclear appeared first on Payload .",
      "source": "Payload",
      "zh": "Top 5 of 2026: Nuclear"
-    },
-    {
-     "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
-     "link": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
-     "pubDate": "Mon, 28 Dec 2026 04:44:00 +0000",
-     "summary": "NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "SLS Short Stack primed for 39B testing ahead of Artemis III"
     },
     {
      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
@@ -1328,14 +1296,6 @@ window.INDUSTRY_DATA = {
      "summary": "2026 was an exciting year for lunar lovers, with April’s round-the-Moon Artemis II mission providing a daily dose of “Moon joy”—and enough high-def photos and videos to satisfy even the biggest space nerds. The post Top 5 of 2026: Lunar appeared first on Payload .",
      "source": "Payload",
      "zh": "Top 5 of 2026: Lunar"
-    },
-    {
-     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
-     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
-     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
-     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
     }
    ]
   },
@@ -1522,14 +1482,6 @@ window.INDUSTRY_DATA = {
      "zh": "Why One-Size-Fits-All AI Governance Fails in APAC"
     },
     {
-     "title": "Happy 17th Birthday to KrebsOnSecurity.com",
-     "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-     "pubDate": "Tue, 29 Dec 2026 23:17:21 +0000",
-     "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeb",
-     "source": "Krebs on Security",
-     "zh": "Happy 17th Birthday to KrebsOnSecurity.com"
-    },
-    {
      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
      "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
      "pubDate": "Tue, 29 Dec 2026 14:30:00 GMT",
@@ -1554,12 +1506,44 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
+     "link": "https://www.techmeme.com/261231/p16#a261231p16",
+     "pubDate": "Thu, 31 Dec 2026 14:15:03 -0500",
+     "summary": "Tibo / @thsottiaux : OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature &nbsp; &mdash;&nbsp; On https://github.com/... First, if you have training turned off in Codex, we don't use your data ",
+     "source": "Techmeme",
+     "zh": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)"
+    },
+    {
+     "title": "Security company Mooth: ChatGPT&apos;s Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)",
+     "link": "https://www.techmeme.com/261231/p15#a261231p15",
+     "pubDate": "Thu, 31 Dec 2026 14:10:01 -0500",
+     "summary": "Clark Holton / Mooth : Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics &nbsp; &mdash;&nbsp; Copy as Markdown&nbsp; &mdash;&nbsp; Picture a careful developer working inside a proprietary G",
+     "source": "Techmeme",
+     "zh": "Security company Mooth: ChatGPT&apos;s Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)"
+    },
+    {
+     "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+     "link": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+     "pubDate": "Thu, 31 Dec 2026 19:00:34 +0000",
+     "summary": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 163 # Comments: 63",
+     "source": "Hacker News",
+     "zh": "Every new Democrat in the House has campaign money from people at Anthropic"
+    },
+    {
      "title": "xAI co-founder Igor Babuschkin&apos;s River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)",
      "link": "https://www.techmeme.com/261231/p14#a261231p14",
      "pubDate": "Thu, 31 Dec 2026 13:54:34 -0500",
      "summary": "River AI : xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window &nbsp; &mdash;&nbsp; Open-Weight Pretraining Beyond Frontier Efficiency&nbsp; &mdash;&nbsp; Today we are releasing River-1-Base,",
      "source": "Techmeme",
      "zh": "xAI co-founder Igor Babuschkin&apos;s River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)"
+    },
+    {
+     "title": "River-1-Base (2.66T-parameter open-weight model)",
+     "link": "https://river.ai/river-1-base",
+     "pubDate": "Thu, 31 Dec 2026 18:35:42 +0000",
+     "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 3 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "River-1-Base (2.66T-parameter open-weight model)"
     },
     {
      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
@@ -1573,7 +1557,7 @@ window.INDUSTRY_DATA = {
      "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
      "link": "https://packages.ubuntu.com/",
      "pubDate": "Thu, 31 Dec 2026 18:04:40 +0000",
-     "summary": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 34 # Comments: 12",
+     "summary": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 57 # Comments: 21",
      "source": "Hacker News",
      "zh": "Packages.ubuntu.com certificate expired on 12/30/2026"
     },
@@ -1597,7 +1581,7 @@ window.INDUSTRY_DATA = {
      "title": "Most frontier labs are tracking you, and you cannot stop them",
      "link": "https://awfulaitools.com/blog",
      "pubDate": "Thu, 31 Dec 2026 17:22:05 +0000",
-     "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 264 # Comments: 116",
+     "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 314 # Comments: 135",
      "source": "Hacker News",
      "zh": "Most frontier labs are tracking you, and you cannot stop them"
     },
@@ -1621,7 +1605,7 @@ window.INDUSTRY_DATA = {
      "title": "Nimony 6.0.0 – The final evolution of Nim",
      "link": "https://nimony.org/version_6_0_0.html",
      "pubDate": "Thu, 31 Dec 2026 16:39:45 +0000",
-     "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 78 # Comments: 15",
+     "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 86 # Comments: 20",
      "source": "Hacker News",
      "zh": "Nimony 6.0.0 – The final evolution of Nim"
     },
@@ -1722,14 +1706,6 @@ window.INDUSTRY_DATA = {
      "zh": "上海约谈滴滴、享道、T3、曹操、高德等 10 家重点网约车及聚合平台，规范计价、加价、抽成与费用公示"
     },
     {
-     "title": "Filing: US utility Xcel Energy signs a 20-year deal to power an unnamed hyperscaler&apos;s data center, with an ~$8B investment and ~4.4GW of new generation planned (Katha Kalia/Reuters)",
-     "link": "https://www.techmeme.com/261231/p10#a261231p10",
-     "pubDate": "Thu, 31 Dec 2026 10:20:02 -0500",
-     "summary": "Katha Kalia / Reuters : Filing: US utility Xcel Energy signs a 20-year deal to power an unnamed hyperscaler's data center, with an ~$8B investment and ~4.4GW of new generation planned &nbsp; &mdash;&nbsp; US utility Xcel Energy (XEL.O) said in a regulatory filing on Thursday that it had entered into",
-     "source": "Techmeme",
-     "zh": "Filing: US utility Xcel Energy signs a 20-year deal to power an unnamed hyperscaler&apos;s data center, with an ~$8B investment and ~4.4GW of new generation planned (Katha Kalia/Reuters)"
-    },
-    {
      "title": "小鹏汇天：网传“大规模裁员”说法不属实",
      "link": "https://www.ithome.com/1/050/666.htm",
      "pubDate": "Thu, 31 Dec 2026 15:14:58 GMT",
@@ -1762,36 +1738,12 @@ window.INDUSTRY_DATA = {
      "zh": "4chan 全站限制色情内容"
     },
     {
-     "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-     "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-     "pubDate": "Thu, 31 Dec 2026 15:09:24 +0000",
-     "summary": "Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ Comments URL: https://news.ycombinator.com/item?id=51133791 Points: 175 # Comments: 178",
-     "source": "Hacker News",
-     "zh": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History"
-    },
-    {
      "title": "职业经理人担任 CEO 的企业更可能降低薪水",
      "link": "https://www.solidot.org/story?sid=86311",
      "pubDate": "Thu, 31 Dec 2026 23:02:51 +0800",
      "summary": "马里兰大学研究人员分析美国和丹麦的数据后发现，相比非商科背景，有商科学位的 CEO 更可能降低工资水平和劳动收入份额。在美国，在聘请商科背景管理者五年内，工资水平下降 6%，劳动收入份额下降 5 个百分点；在丹麦，两项指标分别下降了 3% 和 3 个百分点。聘请商科背景管理者的企业，其发展趋势并无特殊之处，且在任命后并未实现更高的产出、投资或就业增长。研究人员证实上述影响具有因果关系，商科背景管理者上任后，企业改变了租金分享（rent-sharing）实践，原因是商科背景管理者将股东价值置于优先地位。",
      "source": "Solidot",
      "zh": "职业经理人担任 CEO 的企业更可能降低薪水"
-    },
-    {
-     "title": "ChatGPT Desktop uploads local code with training and analytics off",
-     "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-     "pubDate": "Thu, 31 Dec 2026 15:01:25 +0000",
-     "summary": "Article URL: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 934 # Comments: 345",
-     "source": "Hacker News",
-     "zh": "ChatGPT Desktop uploads local code with training and analytics off"
-    },
-    {
-     "title": "Firefox 通过欧盟的浏览器选择法律获得 800 万新用户",
-     "link": "https://www.solidot.org/story?sid=86310",
-     "pubDate": "Thu, 31 Dec 2026 22:45:37 +0800",
-     "summary": "Mozilla CEO Anthony Enzor-DeMeo 透露，受益于欧盟的监管法律 Digital Markets Act（DMA），它获得了逾 800 万新用户。DMA 要求苹果和 Google 从 2024 年起向欧盟用户展示浏览器选择屏，允许用户选择非平台默认的浏览器。在此之前，iPhone 默认使用 Safari，而 Android 手机默认使用 Chrome。Mozilla 的统计显示，截至今年 5 月，浏览器选择屏为它带来了逾 600 万新用户。Mozilla 表示用户的留存率都很高。Firefox 的市场规模仍然较小，月活用户数为 2.05 亿，欧洲的市场份额约 5%，美",
-     "source": "Solidot",
-     "zh": "Firefox 通过欧盟的浏览器选择法律获得 800 万新用户"
     }
    ]
   },
@@ -1801,6 +1753,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Car Keys in Apple Wallet rolling out for two major new vehicle brands",
+     "link": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/",
+     "pubDate": "Thu, 31 Dec 2026 19:26:08 +0000",
+     "summary": "Car Keys in Apple Wallet keep expanding to more vehicles, and the latest rollouts include vehicles from two popular new brands: Chevrolet and GMC. more…",
+     "source": "9to5Mac",
+     "zh": "Car Keys in Apple Wallet rolling out for two major new vehicle brands"
+    },
     {
      "title": "Honor confirms its wide foldable will debut at MWC 2027",
      "link": "https://9to5google.com/2026/12/31/honor-confirms-its-wide-foldable-will-debut-at-mwc-2027/",
@@ -1888,14 +1848,6 @@ window.INDUSTRY_DATA = {
      "summary": "Wireless communication as we know it owes a lot to this Hollywood actress and the patent she filed during the early years of WWII. Here's the story.",
      "source": "Engadget",
      "zh": "This Hollywood actress helped pave the way for Wi-Fi and Bluetooth"
-    },
-    {
-     "title": "iPhone 20 Pro’s new leaks cover all-glass design, MagSafe change",
-     "link": "https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change/",
-     "pubDate": "Thu, 31 Dec 2026 15:25:28 +0000",
-     "summary": "Next year’s iPhone 20 Pro is rumored to have an all-new design, and the latest leaks offer more details on two potential updates. more…",
-     "source": "9to5Mac",
-     "zh": "iPhone 20 Pro’s new leaks cover all-glass design, MagSafe change"
     },
     {
      "title": "The one kitchen upgrade that can help your New Year’s water habit stick",
@@ -2074,36 +2026,68 @@ window.INDUSTRY_DATA = {
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+     "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+     "pubDate": "Thu, 31 Dec 2026 19:21:31 GMT",
+     "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+     "source": "CNBC",
+     "zh": "Copper prices jump the most since July 2025 after Trump’s 15% tariff"
+    },
+    {
+     "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+     "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+     "pubDate": "Thu, 31 Dec 2026 19:21:00 GMT",
+     "summary": "2026 was supposed to be a reset for the housing market. It wasn’t.",
+     "source": "MarketWatch",
+     "zh": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better."
+    },
+    {
+     "title": "美股三大指数集体下跌 纳指跌超1% 国际油价大涨",
+     "link": "https://finance.eastmoney.com/news/1345,202612313969517236.html",
+     "pubDate": "Fri, 01 Jan 2027 03:17:11 +0800",
+     "summary": "美东时间周四，美股三大指数集体下跌，截至发稿，道琼斯指数跌1.13%， 纳斯达克 综合 指数跌1.38%，标普500指数跌1.22%。 航空股走低， 美国航空 、 联合航空 跌超4%， 达美航空 跌超3%。 美股“科技七巨头”普跌， 苹果 股价下跌1.26%， 微软 股价下跌1.89%， 谷歌-C 股价下跌1.10%， 英伟达 股价下跌1.71%， 亚马逊 股价下跌1.27%，Meta股价下跌1.53%， 特斯拉 股价下跌0.42%。 美股矿业及金属股走高， 南方铜业 涨超5%， 泰克资源 涨超4%， 力拓 涨超1%。 国际油价大涨，美、布两油 期货 涨幅均超过6%，消息面上，特朗普正在考虑对",
+     "source": "东方财富股票",
+     "zh": "美股三大指数集体下跌 纳指跌超1% 国际油价大涨"
+    },
+    {
+     "title": "iPhone遭恶意攻击！苹果回应→",
+     "link": "https://finance.eastmoney.com/news/1354,202701013969609124.html",
+     "pubDate": "Fri, 01 Jan 2027 03:16:54 +0800",
+     "summary": "近日， 网络安全 机构ReconX发布公告称，其发现全球超过2000个网站存在针对 苹果 iPhone手机的恶意代码或可加载相关代码的脚本，其中超过500个网站属于 银行 、政府、 医院 和学校等多种公共机构，且调查发现被植入恶意代码的网页数量还在增加。 在运行部分旧版iOS的iPhone上，即便用户不点击广告、不下载任何应用程序，仅打开相关网页，就可能遭受网络攻击。 根据ReconX的调查，此次发现的恶意代码主要与两款名为DarkSword和Coruna的网络攻击工具有关，其中DarkSword针对iOS 18.4至18.7.2版本的iPhone进行攻击；Coruna的针对目标为更旧的iOS",
+     "source": "东方财富股票",
+     "zh": "iPhone遭恶意攻击！苹果回应→"
+    },
+    {
+     "title": "美国五年期国债收益率涨15个基点 刷新日高至5.04%",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969609085.html",
+     "pubDate": "Fri, 01 Jan 2027 03:15:35 +0800",
+     "summary": "美国五年期国债收益率涨15个基点，刷新日高至5.04%。",
+     "source": "东方财富股票",
+     "zh": "美国五年期国债收益率涨15个基点 刷新日高至5.04%"
+    },
+    {
+     "title": "美国联邦航空管理局敲定了一项协议 授予美国政府一项认购权",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969608939.html",
+     "pubDate": "Fri, 01 Jan 2027 03:04:37 +0800",
+     "summary": "美国联邦航空管理局（FAA）敲定了一项协议，授予美国政府一项认购权，可收购总部位于波士顿的初创公司Air Space Intelligence最多10%的股权。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国联邦航空管理局敲定了一项协议 授予美国政府一项认购权"
+    },
+    {
+     "title": "美国联邦航空管理局（FAA）敲定了一项协议，授予美国政府一项认购权，可收购总部位于波士顿的初创公司Air Space Intelligence最多10%的股权",
+     "link": "https://finance.eastmoney.com/news/1354,202701013969608856.html",
+     "pubDate": "Fri, 01 Jan 2027 03:02:35 +0800",
+     "summary": "美国联邦航空管理局（FAA）敲定了一项协议，授予美国政府一项认购权，可收购总部位于波士顿的初创公司Air Space Intelligence最多10%的股权。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国联邦航空管理局（FAA）敲定了一项协议，授予美国政府一项认购权，可收购总部位于波士顿的初创公司Air Space Intelligence最多10%的股权"
+    },
+    {
      "title": "波兰外交部：已就无人机侵犯领空向俄方递交抗议照会",
      "link": "https://finance.eastmoney.com/news/1351,202701013969607688.html",
      "pubDate": "Fri, 01 Jan 2027 03:00:54 +0800",
      "summary": "当地时间12月31日，波兰外交部发言人马切伊·韦维乌尔表示，外交部已就俄罗斯攻击型 无人机 12月26日侵犯波兰领空一事，在莫斯科和华沙两地同时向俄方递交抗议照会，并附有明确证实 无人机 来源的图片资料。 该发言人表示，波兰坚决谴责俄方违反国际法、威胁波兰及其公民安全的行为，要求停止此类行为，并保留采取国际法所规定的一切必要措施的权利。 12月26日晚，一架俄罗斯 无人机 进入波兰领空，随后在靠近乌克兰边境的卢布林省赫鲁别舒夫附近坠落。波兰总理图斯克29日表示，有关部门已确认该无人机为俄罗斯所有。波兰国防部长科希尼亚克-卡梅什称，该无人机在波兰领空停留约2分30秒，飞行约20公里。 此前，普京",
      "source": "东方财富股票",
      "zh": "波兰外交部：已就无人机侵犯领空向俄方递交抗议照会"
-    },
-    {
-     "title": "特朗普被曝尚未决定对伊朗动武",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969607585.html",
-     "pubDate": "Fri, 01 Jan 2027 02:59:47 +0800",
-     "summary": "据以色列方面12月31日消息，美国总统特朗普当天在与以色列记者巴拉克·拉维德简短通话时表示，他尚未决定是否再次对伊朗动武。当被问及30日与高级国家安全顾问举行的伊朗问题会议时，特朗普说：“我不能告诉你。我们还没有作出决定。目前还没有决定。” 据悉，美国官员近期透露，特朗普正在考虑未来几天对伊朗发动新的军事行动，30日的会议引发外界猜测新打击是否迫在眉睫。两名听取会议简报的美国官员称，特朗普在会上权衡了相关选项，重点讨论了保持战备的必要性、美国对伊朗的海上封锁以及升级施压行动。与会者还讨论了伊朗是否会先发制人发动袭击，以试图打破当前僵局。分析指出，特朗普随时可能作出决定。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "特朗普被曝尚未决定对伊朗动武"
-    },
-    {
-     "title": "美国国债在月末延续跌势 期货成交量巨大",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969607311.html",
-     "pubDate": "Fri, 01 Jan 2027 02:54:01 +0800",
-     "summary": "在月末临近提前收盘之际，各期限美国国债收益率进一步攀升，日内涨幅均达到至少10个基点，国债 期货 成交量显著放大。2027年3月到期的10年期美国国债 期货 在纽约时间12:57至13:02期间成交约39.2万份合约，相当于过去一个月日均成交量约165万份的近四分之一。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国国债在月末延续跌势 期货成交量巨大"
-    },
-    {
-     "title": "Gamma“缓冲垫”消失 美股直面宏观风险 标普跌破7300点或引发年末抛售",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969607469.html",
-     "pubDate": "Fri, 01 Jan 2027 02:47:27 +0800",
-     "summary": "美股迎来2026年最后一个交易日，恰逢期权市场的“减震器”失灵，地缘政治和通胀风险却再度升温。 12月31日，彭博分析师Michael Ball撰文指出，随着负Gamma敞口扩大，美股对宏观风险的敏感性正在上升，年末最后一个交易日或将迎来剧烈震荡。 一方面，美国 铜 关税政策落地引发 铜 价飙升，美联储会议纪要进一步强化鹰派立场，叠加美国可能再次军事打击伊朗的担忧，市场风险偏好面临多重考验。另一方面，标普500指数净Gamma敞口已于周三转负，做市商的对冲行为正从抑制波动转向放大波动。 眼下，7300点成为标普500指数的关键防线。一旦有效跌破这一水平并向7250点靠拢，美股可能面临一场更为无",
-     "source": "东方财富股票",
-     "zh": "Gamma“缓冲垫”消失 美股直面宏观风险 标普跌破7300点或引发年末抛售"
     },
     {
      "title": "Gamma“缓冲垫”消失，美股直面宏观风险，标普跌破7300点或引发年末抛售",
@@ -2120,22 +2104,6 @@ window.INDUSTRY_DATA = {
      "summary": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
      "source": "MarketWatch",
      "zh": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027"
-    },
-    {
-     "title": "贵金属2026年料录得大跌",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969607028.html",
-     "pubDate": "Fri, 01 Jan 2027 02:42:32 +0800",
-     "summary": "临近收盘，现货 黄金 2026年预计下跌超16%，为2013年以来最差年度表现。现货 白银 2026年预计下跌超40%，据LSEG可追溯至1983年的数据，为有记录以来最差年度表现。现货铂金2026年预计下跌29%，为2008年以来最差年度；现货钯金2026年预计下跌超40%，同为2008年以来最差年度。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "贵金属2026年料录得大跌"
-    },
-    {
-     "title": "临近收盘，现货黄金2026年预计下跌超16%，为2013年以来最差年度表现",
-     "link": "https://finance.eastmoney.com/news/11253,202701013969607168.html",
-     "pubDate": "Fri, 01 Jan 2027 02:34:25 +0800",
-     "summary": "临近收盘，现货 黄金 2026年预计下跌超16%，为2013年以来最差年度表现。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "临近收盘，现货黄金2026年预计下跌超16%，为2013年以来最差年度表现"
     },
     {
      "title": "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices",
@@ -2178,28 +2146,12 @@ window.INDUSTRY_DATA = {
      "zh": "Oil and Treasury yields jump as Trump weighs new strikes on Iran"
     },
     {
-     "title": "“圣诞行情”恐落空！美股年末四连跌，AI泡沫担忧、鹰派美联储与油价冲击三重打压",
+     "title": "通胀担忧扼杀“圣诞行情”！美股年末四连跌，创1996年以来最差收官日",
      "link": "https://wallstreetcn.com/articles/3789343",
      "pubDate": "Fri, 01 Jan 2027 02:05:55 +0800",
-     "summary": "2026年最后一个交易日，美股仍未能摆脱抛售压力，未到午盘 ，标普500指数、道指和纳指的日内跌幅就已经扩大至1%以上、势将连续第四个交易日收跌。此前市场期待的“圣诞行情”不仅迟迟没有兑现，反而在年末最后几个交易日遭遇连续打击。 这轮回落并非单纯的年末获利了结。AI投资回报的不确定性、美联储释放的进一步加息信号、美国国债收益率走高，以及美伊紧张局势推升油价，共同削弱了投资者的风险偏好。尤其值得注意的是，2026年美股虽然仍有望录得年度上涨，但三大指数全年涨幅均可能创四年来最小，标普500更面临自1957年以来首次连续四个月月线收跌的局面。 主流财经媒体将2026年美股市场概括为一个受到AI交易",
+     "summary": "2026年最后一个交易日，美股仍未能摆脱抛售压力，未到午盘，标普500指数、道指和纳指的日内跌幅就已经扩大至1%以上、势将连续第四个交易日收跌。此前市场期待的“圣诞行情”不仅迟迟没有兑现，反而在年末最后几个交易日遭遇连续打击，创1996年来最糟糕的年末收官日表现。 这轮回落并非单纯的年末获利了结。AI投资回报的不确定性、美联储释放的进一步加息信号、美国国债收益率走高，以及美伊紧张局势推升油价，共同削弱了投资者的风险偏好。尤其值得注意的是，2026年美股虽然仍有望录得年度上涨，但三大指数全年涨幅均可能创四年来最小，标普500更面临自1957年以来首次连续四个月月线收跌的局面。 主流财经媒体将20",
      "source": "华尔街见闻",
-     "zh": "“圣诞行情”恐落空！美股年末四连跌，AI泡沫担忧、鹰派美联储与油价冲击三重打压"
-    },
-    {
-     "title": "美股三大指数集体下跌 纳指跌超1% 国际油价大涨",
-     "link": "https://finance.eastmoney.com/news/1345,202612313969517236.html",
-     "pubDate": "Fri, 01 Jan 2027 02:05:11 +0800",
-     "summary": "美东时间周四，美股三大指数集体下跌，截至发稿，道琼斯指数跌1.28%， 纳斯达克 综合 指数跌1.58%，标普500指数跌1.35%。 航空股走低， 美国航空 、 联合航空 跌超4%， 达美航空 跌超3%。 美股“科技七巨头”普跌， 苹果 股价下跌1.26%， 微软 股价下跌1.89%， 谷歌-C 股价下跌1.10%， 英伟达 股价下跌1.71%， 亚马逊 股价下跌1.27%，Meta股价下跌1.53%， 特斯拉 股价下跌0.42%。 美股矿业及金属股走高， 南方铜业 涨超5%， 泰克资源 涨超4%， 力拓 涨超1%。 国际油价大涨，美、布两油 期货 涨幅均超过6%，消息面上，特朗普正在考虑对",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数集体下跌 纳指跌超1% 国际油价大涨"
-    },
-    {
-     "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-     "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-     "pubDate": "Thu, 31 Dec 2026 18:04:43 GMT",
-     "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-     "source": "CNBC",
-     "zh": "Copper prices surge as Trump puts 15% tariff on refined product"
+     "zh": "通胀担忧扼杀“圣诞行情”！美股年末四连跌，创1996年以来最差收官日"
     },
     {
      "title": "Datadog reports security incident involving partner data",
@@ -2232,14 +2184,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Family health coverage costs climb to nearly $30K in 2026"
-    },
-    {
-     "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
-     "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
-     "pubDate": "Thu, 31 Dec 2026 17:57:00 GMT",
-     "summary": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
-     "source": "MarketWatch",
-     "zh": "Want to work less but not ready to retire? Here’s how to make the shift."
     },
     {
      "title": "Kiniksa, Regeneron down as FDA flags risks related to Arcalyst",
@@ -2288,6 +2232,14 @@ window.INDUSTRY_DATA = {
      "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
      "source": "CNBC",
      "zh": "Energy investing outlook for 2027: Four themes to watch"
+    },
+    {
+     "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+     "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+     "pubDate": "Thu, 31 Dec 2026 16:20:58 GMT",
+     "summary": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.",
+     "source": "CNBC",
+     "zh": "New Medicaid work requirements are about to go into effect. Many states are not ready"
     }
    ]
   },

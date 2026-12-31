@@ -1,5 +1,5 @@
 {
- "generated_at": "2027/1/1 05:11:54",
+ "generated_at": "2027/1/1 05:31:46",
  "recent_days": 7,
  "industries": [
   {
@@ -504,6 +504,14 @@
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "Is your organization ready for robots?",
+     "link": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
+     "pubDate": "Thu, 31 Dec 2026 21:14:21 +0000",
+     "summary": "John Healy from Intel joins us this week to highlight the results from Intel's recent Robotics Readiness Gap report. The post Is your organization ready for robots? appeared first on The Robot Report .",
+     "source": "The Robot Report",
+     "zh": "Is your organization ready for robots?"
+    },
     {
      "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
      "link": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
@@ -1545,6 +1553,14 @@
    "total": 18,
    "items": [
     {
+     "title": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
+     "link": "https://www.techmeme.com/261231/p21#a261231p21",
+     "pubDate": "Thu, 31 Dec 2026 16:20:01 -0500",
+     "summary": "Zac Hall / 9to5Mac : Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta &nbsp; &mdash;&nbsp; SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers.&nbsp; The company sa",
+     "source": "Techmeme",
+     "zh": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)"
+    },
+    {
      "title": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)",
      "link": "https://www.techmeme.com/261231/p20#a261231p20",
      "pubDate": "Thu, 31 Dec 2026 16:02:43 -0500",
@@ -1556,7 +1572,7 @@
      "title": "Grok 5",
      "link": "https://spacexsi.com/news/grok-5",
      "pubDate": "Thu, 31 Dec 2026 20:43:39 +0000",
-     "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 85 # Comments: 39",
+     "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 166 # Comments: 123",
      "source": "Hacker News",
      "zh": "Grok 5"
     },
@@ -1564,7 +1580,7 @@
      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
      "pubDate": "Thu, 31 Dec 2026 20:11:10 +0000",
-     "summary": "Article URL: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf Comments URL: https://news.ycombinator.com/item?id=51138194 Points: 11 # Comments: 3",
+     "summary": "Article URL: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf Comments URL: https://news.ycombinator.com/item?id=51138194 Points: 16 # Comments: 4",
      "source": "Hacker News",
      "zh": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]"
     },
@@ -1596,7 +1612,7 @@
      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
      "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
      "pubDate": "Thu, 31 Dec 2026 19:27:22 +0000",
-     "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 48 # Comments: 20",
+     "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 56 # Comments: 24",
      "source": "Hacker News",
      "zh": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation"
     },
@@ -1604,7 +1620,7 @@
      "title": "Humans will walk on the Moon again before HS2 is finished",
      "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
      "pubDate": "Thu, 31 Dec 2026 19:26:24 +0000",
-     "summary": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 27 # Comments: 9",
+     "summary": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 38 # Comments: 23",
      "source": "Hacker News",
      "zh": "Humans will walk on the Moon again before HS2 is finished"
     },
@@ -1612,7 +1628,7 @@
      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
      "link": "https://orlp.net/blog/anchorsort/",
      "pubDate": "Thu, 31 Dec 2026 19:20:25 +0000",
-     "summary": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 38 # Comments: 7",
+     "summary": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 45 # Comments: 7",
      "source": "Hacker News",
      "zh": "Anchorsort: Simple Stable In-Place O(n log n) Sorting"
     },
@@ -1625,18 +1641,10 @@
      "zh": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)"
     },
     {
-     "title": "Security company Mooth: ChatGPT&apos;s Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)",
-     "link": "https://www.techmeme.com/261231/p15#a261231p15",
-     "pubDate": "Thu, 31 Dec 2026 14:10:01 -0500",
-     "summary": "Clark Holton / Mooth : Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics &nbsp; &mdash;&nbsp; Copy as Markdown&nbsp; &mdash;&nbsp; Picture a careful developer working inside a proprietary G",
-     "source": "Techmeme",
-     "zh": "Security company Mooth: ChatGPT&apos;s Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)"
-    },
-    {
      "title": "River-1-Base: 2.66T-parameter open-weight model",
      "link": "https://river.ai/river-1-base",
      "pubDate": "Thu, 31 Dec 2026 18:35:42 +0000",
-     "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 194 # Comments: 42",
+     "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 226 # Comments: 48",
      "source": "Hacker News",
      "zh": "River-1-Base: 2.66T-parameter open-weight model"
     },
@@ -1793,6 +1801,14 @@
    "total": 7,
    "items": [
     {
+     "title": "Every 15-inch MacBook Pro with a Touch Bar is now obsolete",
+     "link": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/",
+     "pubDate": "Thu, 31 Dec 2026 21:25:30 +0000",
+     "summary": "Apple today updated its list of vintage and obsolete products, moving the 2019 15-inch MacBook Pro to the latter category. Here’s what that means. more…",
+     "source": "9to5Mac",
+     "zh": "Every 15-inch MacBook Pro with a Touch Bar is now obsolete"
+    },
+    {
      "title": "Galaxy Z Fold9 S Pen return gets backed by a second report",
      "link": "https://www.gsmarena.com/galaxy_z_fold9_s_pen_return_gets_backed_by_a_second_report-news-76131.php",
      "pubDate": "Thu, 31 Dec 2026 22:01:02 +0100",
@@ -1863,14 +1879,6 @@
      "summary": "Introduction Motorola is a legendary phone maker from the early days and it even handled the transition to a smartphone-dominated world better than most of its contemporaries, many of which are now out of the phone business. However, last year was a mixed success for Moto with the Razr phones being ",
      "source": "GSMArena",
      "zh": "2026 Winners and losers: Motorola"
-    },
-    {
-     "title": "Disney pulls its Star Wars app for iPhone and iPad after 11 years",
-     "link": "https://9to5mac.com/2026/12/31/disney-pulls-star-wars-app-iphone-ipad/",
-     "pubDate": "Thu, 31 Dec 2026 18:31:52 +0000",
-     "summary": "Disney pulled its official Star Wars app for iPhone and iPad from the US App Store on New Year’s Eve. The Android version is also gone from Google Play. Disney hasn’t publicly explained why it retired the app. more…",
-     "source": "9to5Mac",
-     "zh": "Disney pulls its Star Wars app for iPhone and iPad after 11 years"
     },
     {
      "title": "5 free diagnostic apps any PC owner can use",
@@ -2065,12 +2073,76 @@
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "Financial markets 2026 review: stocks' surge damped, bitcoin melted, and Treasury yields climbed",
+     "link": "https://seekingalpha.com/news/4687864-financial-markets-2026-review-stocks-surge-damped-bitcoin-melted-treasury-yields-climbed?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 16:23:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Financial markets 2026 review: stocks' surge damped, bitcoin melted, and Treasury yields climbed"
+    },
+    {
+     "title": "美国总统特朗普将加拿大汽车关税设定为35%",
+     "link": "https://finance.eastmoney.com/news/1345,202701013969615378.html",
+     "pubDate": "Fri, 01 Jan 2027 05:21:20 +0800",
+     "summary": "美国总统特朗普将加拿大 汽车 关税设定为35%。 （文章来源：新浪财经）",
+     "source": "东方财富股票",
+     "zh": "美国总统特朗普将加拿大汽车关税设定为35%"
+    },
+    {
+     "title": "America's Car-Mart to delist from Nasdaq",
+     "link": "https://seekingalpha.com/news/4687874-americas-car-mart-to-delist-from-nasdaq?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 16:18:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "America's Car-Mart to delist from Nasdaq"
+    },
+    {
+     "title": "F3 to issue shares for debt settlement with Denison Mines",
+     "link": "https://seekingalpha.com/news/4687875-f3-to-issue-shares-for-debt-settlement-with-denison-mines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 16:15:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "F3 to issue shares for debt settlement with Denison Mines"
+    },
+    {
+     "title": "S&P 500 logs weekly decline as broad-based sector weakness weighs",
+     "link": "https://seekingalpha.com/news/4687872-s-and-p-500-logs-weekly-decline-as-broad-based-sector-weakness-weighs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 16:11:04 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "S&P 500 logs weekly decline as broad-based sector weakness weighs"
+    },
+    {
+     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+     "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+     "pubDate": "Thu, 31 Dec 2026 21:09:42 GMT",
+     "summary": "Wall Street stocks slide as traders fret over spectre of fresh flare-up of hostilities in the Middle East",
+     "source": "Financial Times",
+     "zh": "Oil and Treasury yields jump as Trump weighs new strikes on Iran"
+    },
+    {
+     "title": "美国证监会文件显示 英特尔任命 Vishnu Gangaswamy Venkatesh 担任企业副总裁",
+     "link": "https://stock.eastmoney.com/news/1611,202701013969613355.html",
+     "pubDate": "Fri, 01 Jan 2027 05:09:13 +0800",
+     "summary": "美国证监会文件显示， 英特尔 任命 Vishnu Gangaswamy Venkatesh 担任企业副总裁、首席会计官，自 2027 年 2 月 1 日起生效。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国证监会文件显示 英特尔任命 Vishnu Gangaswamy Venkatesh 担任企业副总裁"
+    },
+    {
      "title": "SpaceX rises as it gives update on its Grok 5 AI model",
      "link": "https://seekingalpha.com/news/4687871-spacex-rises-as-it-gives-update-on-its-grok-5-ai-model?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 31 Dec 2026 16:07:49 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "SpaceX rises as it gives update on its Grok 5 AI model"
+    },
+    {
+     "title": "美国总统特朗普表示 李·泽尔丁将出任美国常驻联合国代理大使",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969613470.html",
+     "pubDate": "Fri, 01 Jan 2027 05:06:29 +0800",
+     "summary": "美国总统特朗普表示，李·泽尔丁将出任美国常驻联合国代理大使，即刻生效。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国总统特朗普表示 李·泽尔丁将出任美国常驻联合国代理大使"
     },
     {
      "title": "U.S. equities finish in the red on the last 2026 trading day",
@@ -2081,44 +2153,36 @@
      "zh": "U.S. equities finish in the red on the last 2026 trading day"
     },
     {
-     "title": "SA analyst: Higher-for-longer rates set the stage for 2027",
-     "link": "https://seekingalpha.com/news/4687870-sa-analyst-higher-for-longer-rates-set-the-stage-for-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 16:03:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SA analyst: Higher-for-longer rates set the stage for 2027"
+     "title": "美国弗吉尼亚州因网络攻击宣布进入紧急状态",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969612383.html",
+     "pubDate": "Fri, 01 Jan 2027 05:05:10 +0800",
+     "summary": "记者 当地时间12月31日获悉，弗吉尼亚州成为美国本月第五个宣布进入紧急状态的州。 在近期发生一系列针对弗吉尼亚州政府机构的网络攻击后，该州州长斯潘伯格于当日签署了一项行政命令。斯潘伯格在签署该命令时发表声明称：“我们州所面临的网络威胁，无论是在频率还是在复杂程度上都在不断增加，我们正以紧迫的态度采取应对措施。” （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "美国弗吉尼亚州因网络攻击宣布进入紧急状态"
     },
     {
-     "title": "马斯克称 Grok5的100万词元上下文版本正在开发中 预计将在未来几天内发布",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969612192.html",
-     "pubDate": "Fri, 01 Jan 2027 05:02:15 +0800",
-     "summary": "马斯克称，Grok5的100万词元上下文版本正在开发中，预计将在未来几天内发布。 （文章来源：财联社）",
+     "title": "纳斯达克100指数下跌1.1%",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969613548.html",
+     "pubDate": "Fri, 01 Jan 2027 05:04:55 +0800",
+     "summary": "纳斯达克 100指数下跌1.1%，2026年的涨幅收窄至8%。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
-     "zh": "马斯克称 Grok5的100万词元上下文版本正在开发中 预计将在未来几天内发布"
+     "zh": "纳斯达克100指数下跌1.1%"
     },
     {
-     "title": "美股三大指数集体收跌",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969612031.html",
-     "pubDate": "Fri, 01 Jan 2027 05:01:22 +0800",
-     "summary": "美股三大指数集体收跌，道指跌0.89%，纳指跌0.96%，标普500指数跌0.9%， Anthropic 跌超5%， 微软 、 英伟达 、 博通 跌超1%。",
+     "title": "纳斯达克中国金龙指数收涨0.36%",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969612252.html",
+     "pubDate": "Fri, 01 Jan 2027 05:03:57 +0800",
+     "summary": "天演药业 涨5.00%， 金山云 涨5.53%， 万物新生 涨5.08%， 震坤行 涨4.31%，AIFU涨4.13%。",
      "source": "东方财富股票",
-     "zh": "美股三大指数集体收跌"
+     "zh": "纳斯达克中国金龙指数收涨0.36%"
     },
     {
-     "title": "古巴国家主席：可通过相互尊重的对话处理古美矛盾",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969611953.html",
-     "pubDate": "Fri, 01 Jan 2027 05:00:11 +0800",
-     "summary": "古巴国家主席迪亚斯-卡内尔12月31日说，古巴坚信可以通过相互尊重、严肃且负责任的对话处理同美国的矛盾。 迪亚斯-卡内尔当天在社交媒体发文说，就古巴遭受的残酷侵略，多位外国政要近日与他沟通，向古巴表达了真诚声援。他向这些领导人表示，古美对话应以国际法为依据，不干涉古巴内政，不设先决条件，在平等的基础上进行。 迪亚斯-卡内尔说，他还向这些领导人讲述了古巴人民在即将过去的一年里面临的巨大挑战，以及面对诸多困难和限制，古巴举国上下为依靠自身力量寻找出路所作努力。 迪亚斯-卡内尔表示，古巴不是威胁，封锁才是威胁。 美军28日凌晨对古巴发动空袭。迪亚斯-卡内尔当天表示，美国声称古巴对其国家安全构成威胁的",
-     "source": "东方财富股票",
-     "zh": "古巴国家主席：可通过相互尊重的对话处理古美矛盾"
-    },
-    {
-     "title": "美元指数31日上涨",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969611834.html",
-     "pubDate": "Fri, 01 Jan 2027 04:59:35 +0800",
-     "summary": "衡量美元对六种主要货币的美元指数当天上涨0.41%，在汇市尾市收于107.441。 截至纽约汇市尾市，1欧元兑换1.0545美元，低于前一交易日的1.0597美元；1英镑兑换1.2673美元，低于前一交易日的1.2699美元。 1美元兑换162.87日元，高于前一交易日的162.39日元；1美元兑换0.8741瑞士法郎，高于前一交易日的0.8690瑞士法郎；1美元兑换1.4450加元，高于前一交易日的1.4432加元；1美元兑换10.6559瑞典克朗，高于前一交易日的10.5942瑞典克朗。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "美元指数31日上涨"
+     "title": "US stocks post slim gains in worst year since 2022",
+     "link": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
+     "pubDate": "Thu, 31 Dec 2026 21:03:17 GMT",
+     "summary": "Rising interest rates and worries over AI spending have brought a storming rally to a screeching halt",
+     "source": "Financial Times",
+     "zh": "US stocks post slim gains in worst year since 2022"
     },
     {
      "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
@@ -2153,22 +2217,6 @@
      "zh": "比特币年内重挫42%，2027年恐难翻身？美联储加息、量子计算威胁挥之不去，渣打将目标价砍半"
     },
     {
-     "title": "2026年美股赢家输家大洗牌 能源股狂飙40%领跑 AI交易退潮、价值股逆袭",
-     "link": "https://stock.eastmoney.com/news/1611,202701013969611684.html",
-     "pubDate": "Fri, 01 Jan 2027 04:45:23 +0800",
-     "summary": "2026年美股市场以一场剧烈的行业轮动收官。伊朗战争冲击全球能源供应，推动能源股成为全年最大赢家，能源板块涨幅超过40%；医疗保健、必需消费品等防御型板块也表现突出。与之形成鲜明对比的是， 通信服务 板块成为标普11大板块中唯一全年累跌的板块。 这场行业排名大洗牌的背后，是投资者对AI交易的态度发生变化。随着市场开始质疑巨额AI资本开支的投资回报，加之美联储转向鹰派、通胀和利率压力持续，资金逐渐从高估值成长股转向 价值股 和防御型资产。2026年，美国 价值股 大幅跑赢成长股，创下本世纪以来最大的相对领先优势之一。 路透社12月31日的年度行业盘点显示，标普500指数11大板块中，有7个板块全",
-     "source": "东方财富股票",
-     "zh": "2026年美股赢家输家大洗牌 能源股狂飙40%领跑 AI交易退潮、价值股逆袭"
-    },
-    {
-     "title": "2026收官日油价狂飙！布油单日飙升7% 美油大涨近6% 双创五年最大年度涨幅",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969611738.html",
-     "pubDate": "Fri, 01 Jan 2027 04:45:22 +0800",
-     "summary": "受美国总统特朗普被曝正权衡对伊朗发动新一轮大规模军事打击的消息刺激，全球原油基准价格在2026年全年创下五年来最大年度涨幅。 12月31日截至收盘，WTI 2月原油 期货 收涨4.51美元，涨幅5.91%，报80.87美元/桶； 布伦特原油日内涨幅一度达7.0%，报90.23美元/桶。 与此同时，欧洲 天然气 期货 价格周四上涨逾4%，全年价格水平接近去年同期的两倍。 据报道，特朗普在周四与以色列记者Barak Ravid的简短通话中表示， 尚未决定是否再次对伊朗动武，称“我不能告诉你。我们还没有作出决定。目前还没有决定。” 伊朗外交部长Abbas Araghchi则强硬回应， 称伊朗已“做好",
-     "source": "东方财富股票",
-     "zh": "2026收官日油价狂飙！布油单日飙升7% 美油大涨近6% 双创五年最大年度涨幅"
-    },
-    {
      "title": "美股三大指数集体下跌 纳指跌超1% 国际油价大涨",
      "link": "https://finance.eastmoney.com/news/1345,202612313969517236.html",
      "pubDate": "Fri, 01 Jan 2027 04:35:11 +0800",
@@ -2193,44 +2241,20 @@
      "zh": "Copper surges after Trump imposes new tariff"
     },
     {
+     "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+     "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+     "pubDate": "Thu, 31 Dec 2026 20:07:56 GMT",
+     "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+     "source": "CNBC",
+     "zh": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
+    },
+    {
      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
      "pubDate": "Thu, 31 Dec 2026 20:00:00 GMT",
      "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
      "source": "MarketWatch",
      "zh": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?"
-    },
-    {
-     "title": "FDA drug approvals hit a record in 2026 despite internal turmoil",
-     "link": "https://seekingalpha.com/news/4687868-fda-drug-approvals-hit-record-in-2026-despite-turmoil?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 14:52:21 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "FDA drug approvals hit a record in 2026 despite internal turmoil"
-    },
-    {
-     "title": "Micron stock on track for first 9-day losing streak since 2015",
-     "link": "https://seekingalpha.com/news/4687867-micron-stock-on-track-for-first-9-day-losing-streak-since-2015?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 14:39:00 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Micron stock on track for first 9-day losing streak since 2015"
-    },
-    {
-     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-     "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-     "pubDate": "Thu, 31 Dec 2026 19:38:25 GMT",
-     "summary": "Wall Street stocks slide as traders fret over spectre of fresh flare-up of hostilities in the Middle East",
-     "source": "Financial Times",
-     "zh": "Oil and Treasury yields jump as Trump weighs new strikes on Iran"
-    },
-    {
-     "title": "Starcloud, backed by Nvidia, gets FCC approval for orbital data centers",
-     "link": "https://seekingalpha.com/news/4687866-starcloud-backed-by-nvidia-gets-fcc-approval-for-orbital-data-centers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 14:37:07 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Starcloud, backed by Nvidia, gets FCC approval for orbital data centers"
     },
     {
      "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
@@ -2263,22 +2287,6 @@
      "summary": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
      "source": "MarketWatch",
      "zh": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027"
-    },
-    {
-     "title": "How the stock market has been transformed heading into 2027",
-     "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-     "pubDate": "Thu, 31 Dec 2026 18:16:00 GMT",
-     "summary": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
-     "source": "MarketWatch",
-     "zh": "How the stock market has been transformed heading into 2027"
-    },
-    {
-     "title": "通胀担忧扼杀“圣诞行情”！美股年末四连跌，创1996年以来最差收官日",
-     "link": "https://wallstreetcn.com/articles/3789343",
-     "pubDate": "Fri, 01 Jan 2027 02:05:55 +0800",
-     "summary": "2026年最后一个交易日，美股仍未能摆脱抛售压力，未到午盘，标普500指数、道指和纳指的日内跌幅就已经扩大至1%以上、势将连续第四个交易日收跌。此前市场期待的“圣诞行情”迟迟未能兑现，反而在年末最后几个交易日遭遇连续打击，创1996年来最糟糕的年末收官日表现。 这轮回落并非单纯的年末获利了结。AI投资回报的不确定性、美联储释放的进一步加息信号、美国国债收益率走高，以及美伊紧张局势推升油价，共同削弱了投资者的风险偏好。尤其值得注意的是，2026年美股虽然仍有望录得年度上涨，但三大指数的年度涨幅均为四年来最低，标普500更面临自1957年以来首次四个月连跌。 主流财经媒体将2026年美股市场概括为",
-     "source": "华尔街见闻",
-     "zh": "通胀担忧扼杀“圣诞行情”！美股年末四连跌，创1996年以来最差收官日"
     }
    ]
   },

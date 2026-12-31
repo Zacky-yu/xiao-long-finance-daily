@@ -1,5 +1,5 @@
 {
- "generated_at": "2027/1/1 00:12:07",
+ "generated_at": "2027/1/1 00:32:08",
  "recent_days": 7,
  "industries": [
   {
@@ -1345,6 +1345,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+     "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+     "pubDate": "Thu, 31 Dec 2026 11:14:11 -0500",
+     "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+     "source": "BleepingComputer",
+     "zh": "Anthropic confirms failed cyberattacks amid Google AI breach"
+    },
+    {
      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
      "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
      "pubDate": "Thu, 31 Dec 2026 10:49:47 -0500",
@@ -1489,14 +1497,6 @@
      "zh": "Princess Cruises phishing emails use real customer booking data"
     },
     {
-     "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-     "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-     "pubDate": "Wed, 30 Dec 2026 10:26:18 -0500",
-     "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
-     "source": "BleepingComputer",
-     "zh": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes"
-    },
-    {
      "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
      "link": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
      "pubDate": "Wed, 30 Dec 2026 14:00:00 GMT",
@@ -1553,12 +1553,84 @@
    "total": 18,
    "items": [
     {
+     "title": "France&apos;s Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services (William Horobin/Bloomberg)",
+     "link": "https://www.techmeme.com/261231/p11#a261231p11",
+     "pubDate": "Thu, 31 Dec 2026 11:25:03 -0500",
+     "summary": "William Horobin / Bloomberg : France's Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services &nbsp; &mdash;&nbsp; France's Interior Ministry suspended services on the website of the agency that manages id",
+     "source": "Techmeme",
+     "zh": "France&apos;s Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services (William Horobin/Bloomberg)"
+    },
+    {
+     "title": "希望，就是我们自己",
+     "link": "https://www.huxiu.com/article/4918998.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 00:16:04 +0800",
+     "summary": "本文来自微信公众号： 版面之外 ，作者：画画、版君 2026年，有些告别来得很突然。 12月1日，沃伦·巴菲特去世，96岁。 12月22日，克林特·伊斯特伍德去世，96岁。 两个几乎不可能产生交集的名字，却在同一个冬天，先后走到了人生的终点。 一个在漫长的投资生涯里，影响了几代人理解商业和财富。一个用几十年的时间，在银幕上留下了关于勇气、衰老、暴力与宽恕的故事。 而就在这一年即将结束的时候，世界又传来了另一种令人不安的消息。 12月28日，美国对古巴发动军事打击，哈瓦那的军事设施和海军造船厂遭到袭击。 距离佛罗里达州只有约90英里的古巴，再一次被推到了大国冲突的前沿。 一个漫长的时代正在落幕，",
+     "source": "虎嗅",
+     "zh": "希望，就是我们自己"
+    },
+    {
+     "title": "祝愿腾讯，在2027年找到大航海时代的答案",
+     "link": "https://www.huxiu.com/article/4918993.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 00:12:34 +0800",
+     "summary": "本文来自微信公众号： AI超维度 ，作者：北京汉·索罗 一个多月前，腾讯28岁生日那天，腾讯总办给员工上了一堂历史课。 “大航海时代，不进则退；工业革命，落后就挨打。” “陆战变海战，陆军变海军，大家都要搬运物资，转变技能，迅速上船应战。” 照腾讯方面的解释，一半人继续当陆军，守住现有的核心业务，想办法提效。另一半人当海军，出海去做AI新业务。 一个多月过去了，腾讯员工对这堂历史课的领会，似乎出现了一点偏差。 总办说的是，陆军变海军。 而此刻甚嚣尘上的，却是陆军打海军。 几天前，网上疯狂流传一张帖子截图，据称出自脉脉的腾讯同事圈。有人提议，用AI把混元这两年高薪招进来的年轻人发过的论文扫一遍，",
+     "source": "虎嗅",
+     "zh": "祝愿腾讯，在2027年找到大航海时代的答案"
+    },
+    {
+     "title": "本田在印度越来越卖不动，却越来越离不开印度",
+     "link": "https://www.huxiu.com/article/4918989.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 00:10:48 +0800",
+     "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 2026年12月3日，本田在印度拉贾斯坦邦的Tapukara工厂，正式投产了旗下首款印度制造的纯电动SUV。 这款名为Alpha的汽车，搭载51.3千瓦时磷酸铁锂电池，印度认证续航里程502公里，起售价189.9万印度卢比，约合人民币14万元。 按照本田的规划，2027年1月，Alpha将在印度开始交付，3月底前向日本、欧洲及其他亚洲市场出口。全球销售的这款纯电动汽车，将全部由印度工厂生产。 为了在印度生产Alpha，本田投入了120亿印度卢比，约合1.3亿美元。 九个月前，本田刚刚做出了公司历史上代价最为高昂的战略调整之一。 3月12日",
+     "source": "虎嗅",
+     "zh": "本田在印度越来越卖不动，却越来越离不开印度"
+    },
+    {
+     "title": "0.34元的股票，有人1.18元收购",
+     "link": "https://www.huxiu.com/article/4918992.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 00:10:28 +0800",
+     "summary": "本文来自微信公众号： 财联社 ，作者：徐锐 纸业同行发起的部分要约收购，最终也未能改变山鹰国际的A股命运走向。 2026年12月31日，山鹰国际（600567.SH）股价仍被牢牢摁在跌停板上，报收于0.34元/股，至此公司股价已连续20个交易日低于1元，触及交易类强制退市。收盘逾5亿股的跌停封单，意味着大部分投资者未能在最后时刻“出逃”。不过，与其他“1元退市”的公司不同，山鹰国际此番退市的看点在于：公司目前仍处在要约收购申报期内，中小投资者可通过申请预受要约的方式，将部分持股高价卖给要约收购方，进而“弥补”一些投资损失。而12月31日全天的放量成交，也显示出部分投资者在博弈山鹰国际若有似无的",
+     "source": "虎嗅",
+     "zh": "0.34元的股票，有人1.18元收购"
+    },
+    {
+     "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+     "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+     "pubDate": "Thu, 31 Dec 2026 16:10:00 +0000",
+     "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+     "source": "TechCrunch",
+     "zh": "The next wave of fusion power startups promise to do it cheaper and faster"
+    },
+    {
+     "title": "别再做时间的朋友了，AI时代“空间”才是你致富的朋友",
+     "link": "https://www.huxiu.com/article/4918991.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 00:08:35 +0800",
+     "summary": "本文来自微信公众号： 不懂经 ，作者：不懂经也叔的Rust 一、AI压缩的正是时间 中文互联网流行一句话：做时间的朋友。 这句话之所以能流行，是因为它确实曾经说中了一个时代的真相。 在那个时代，时间意味着积累，意味着复利，意味着壁垒，意味着只要你熬得够久、做得够深、守得够稳，优势就会慢慢站到你这一边。 公司如此，个人也是如此。 企业可以靠时间建立品牌、渠道、规模和客户关系；个人可以靠时间积累经验、资历、信用和职业位置。资本市场也默认这一点：一家公司只要护城河够深，未来十年、二十年的现金流都值得提前定价。 现代资本市场长期建立在一个核心假设上：竞争优势会随着时间复利，护城河会持续存在，品牌会延续",
+     "source": "虎嗅",
+     "zh": "别再做时间的朋友了，AI时代“空间”才是你致富的朋友"
+    },
+    {
+     "title": "一根充电线的争议：源头把关才是真安全",
+     "link": "https://www.huxiu.com/article/4918990.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 00:08:22 +0800",
+     "summary": "本文来自微信公众号： 经济观察报 ，作者：言咏 从安全的角度出发，更要在前置环节把强装检查落实到位。防患于未然，才是对安全的真正负责。 一根充电线，让深圳100跑山赛陷入持续争议。 12月26日，百公里女子组选手陈霖完赛，获得该组别冠军。其后，在强制装备检查环节，她的充电宝因缺少充电线，也不是无线充电款，不能为电子设备充电，被判定为不能正常使用。赛事规程要求百公里选手须携带容量1万毫安且可正常使用的充电宝，不符合者按退赛处理，裁判据此取消了陈霖的比赛成绩。 强制装备（简称“强装”）是组委会规定越野跑选手在比赛全程必须随身携带的安全装备，一般来说，在长距离越野赛中，压胶冲锋衣、头灯、保温毯是必备",
+     "source": "虎嗅",
+     "zh": "一根充电线的争议：源头把关才是真安全"
+    },
+    {
      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
      "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
      "pubDate": "Thu, 31 Dec 2026 16:00:00 +0000",
      "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
      "source": "TechCrunch",
      "zh": "Nearly 190 new unicorns were minted in 2026 — here they are"
+    },
+    {
+     "title": "Epic 新年献礼：原价 102 元《收获日 3》一周内免费领，圣诞 15 连送正式收官",
+     "link": "https://www.ithome.com/1/050/669.htm",
+     "pubDate": "Thu, 31 Dec 2026 15:49:04 GMT",
+     "summary": "IT之家 12 月 31 日消息，恰逢元旦佳节，Epic 游戏商城 2026 年圣诞假期“15 连送”的最后一款神秘游戏现已揭晓，为合作射击游戏《收获日 3》（PAYDAY 3）。 领取窗口从北京时间 2027 年 1 月 1 日 0 时开启，持续至 1 月 8 日 0 时，入库后永久保留。 作为参考，这款游戏在 Steam 国区价格为 102 元，目前五折 51 元促销中，历史最低价为三折 30.6 元。 《收获日 3》是 Starbreeze Studios 开发的《收获日》系列正统续作，2023 年 9 月发售，主打四人合作的第一人称抢劫射击玩法。 值得一提的是，Epic 平台也曾在 2",
+     "source": "IT之家",
+     "zh": "Epic 新年献礼：原价 102 元《收获日 3》一周内免费领，圣诞 15 连送正式收官"
     },
     {
      "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
@@ -1620,17 +1692,9 @@
      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
      "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
      "pubDate": "Thu, 31 Dec 2026 15:09:24 +0000",
-     "summary": "Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ Comments URL: https://news.ycombinator.com/item?id=51133791 Points: 36 # Comments: 12",
+     "summary": "Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ Comments URL: https://news.ycombinator.com/item?id=51133791 Points: 52 # Comments: 30",
      "source": "Hacker News",
      "zh": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History"
-    },
-    {
-     "title": "Titanium Cutting Boards Tested – Worst for Knife Dulling",
-     "link": "https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/",
-     "pubDate": "Thu, 31 Dec 2026 15:07:29 +0000",
-     "summary": "Article URL: https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/ Comments URL: https://news.ycombinator.com/item?id=51133761 Points: 18 # Comments: 24",
-     "source": "Hacker News",
-     "zh": "Titanium Cutting Boards Tested – Worst for Knife Dulling"
     },
     {
      "title": "职业经理人担任 CEO 的企业更可能降低薪水",
@@ -1644,7 +1708,7 @@
      "title": "ChatGPT Desktop uploads local code with training and analytics off",
      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
      "pubDate": "Thu, 31 Dec 2026 15:01:25 +0000",
-     "summary": "Article URL: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 283 # Comments: 112",
+     "summary": "Article URL: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 358 # Comments: 141",
      "source": "Hacker News",
      "zh": "ChatGPT Desktop uploads local code with training and analytics off"
     },
@@ -1652,23 +1716,15 @@
      "title": "Niri 26.12 Released",
      "link": "https://lwn.net/Articles/1117144/",
      "pubDate": "Thu, 31 Dec 2026 14:58:42 +0000",
-     "summary": "Article URL: https://lwn.net/Articles/1117144/ Comments URL: https://news.ycombinator.com/item?id=51133629 Points: 34 # Comments: 9",
+     "summary": "Article URL: https://lwn.net/Articles/1117144/ Comments URL: https://news.ycombinator.com/item?id=51133629 Points: 47 # Comments: 16",
      "source": "Hacker News",
      "zh": "Niri 26.12 Released"
-    },
-    {
-     "title": "SemiAnalysis：通用 DRAM 毛利率约 92%，价格腰斩仍能超 80%",
-     "link": "https://www.ithome.com/1/050/663.htm",
-     "pubDate": "Thu, 31 Dec 2026 14:53:10 GMT",
-     "summary": "IT之家 12 月 31 日消息，SemiAnalysis 于当地时间 12 月 30 日发布年终特别播客节目，对 2027 年 AI 行业与存储芯片市场作出展望。 节目中，多位分析师指出，CPU 与存储芯片的需求正在与 AI 加速器周期脱钩。分析师 Sagar Kumathe 预计，即便 AI 加速器增速在 2028 年放缓，2027 年至 2028 年的 CPU 需求也不会减弱。 针对存储芯片，Sagar Kumathe 给出了各类产品的当前毛利率估算： 通用 DRAM 约 92% 、服务器 DRAM 约 93%、移动及 PC 端 DRAM 处于 80% 高位至 90% 出头的区间。此外，",
-     "source": "IT之家",
-     "zh": "SemiAnalysis：通用 DRAM 毛利率约 92%，价格腰斩仍能超 80%"
     },
     {
      "title": "Home Assistant, beyond the light switch",
      "link": "https://dr-knz.net/ha/",
      "pubDate": "Thu, 31 Dec 2026 14:51:14 +0000",
-     "summary": "Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 37 # Comments: 15",
+     "summary": "Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 46 # Comments: 18",
      "source": "Hacker News",
      "zh": "Home Assistant, beyond the light switch"
     },
@@ -1676,7 +1732,7 @@
      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
      "link": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
      "pubDate": "Thu, 31 Dec 2026 14:48:13 +0000",
-     "summary": "Article URL: https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html Comments URL: https://news.ycombinator.com/item?id=51133483 Points: 64 # Comments: 39",
+     "summary": "Article URL: https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html Comments URL: https://news.ycombinator.com/item?id=51133483 Points: 75 # Comments: 44",
      "source": "Hacker News",
      "zh": "US enacts first law banning prediction market contracts tied to war, terrorism"
     },
@@ -1687,6 +1743,14 @@
      "summary": "Mozilla CEO Anthony Enzor-DeMeo 透露，受益于欧盟的监管法律 Digital Markets Act（DMA），它获得了逾 800 万新用户。DMA 要求苹果和 Google 从 2024 年起向欧盟用户展示浏览器选择屏，允许用户选择非平台默认的浏览器。在此之前，iPhone 默认使用 Safari，而 Android 手机默认使用 Chrome。Mozilla 的统计显示，截至今年 5 月，浏览器选择屏为它带来了逾 600 万新用户。Mozilla 表示用户的留存率都很高。Firefox 的市场规模仍然较小，月活用户数为 2.05 亿，欧洲的市场份额约 5%，美",
      "source": "Solidot",
      "zh": "Firefox 通过欧盟的浏览器选择法律获得 800 万新用户"
+    },
+    {
+     "title": "\"Good Enough\" Local Inference on Mac",
+     "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+     "pubDate": "Thu, 31 Dec 2026 14:04:36 +0000",
+     "summary": "Article URL: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/ Comments URL: https://news.ycombinator.com/item?id=51132881 Points: 85 # Comments: 47",
+     "source": "Hacker News",
+     "zh": "\"Good Enough\" Local Inference on Mac"
     },
     {
      "title": "换主半年后签下31.61亿算力大单，金海高科第二曲线待验收",
@@ -1727,70 +1791,6 @@
      "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
      "source": "Ars Technica",
      "zh": "The best cars Ars Technica drove in 2026"
-    },
-    {
-     "title": "6 App Settings I Changed for a Better New Year",
-     "link": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
-     "pubDate": "Thu, 31 Dec 2026 12:00:00 +0000",
-     "summary": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
-     "source": "WIRED",
-     "zh": "6 App Settings I Changed for a Better New Year"
-    },
-    {
-     "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
-     "link": "https://www.wired.com/review/razer-basilisk-v4-pro/",
-     "pubDate": "Thu, 31 Dec 2026 11:30:00 +0000",
-     "summary": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
-     "source": "WIRED",
-     "zh": "Razer Basilisk V4 Pro Review: Excellent for Work and Play"
-    },
-    {
-     "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
-     "link": "https://www.wired.com/story/best-air-purifiers/",
-     "pubDate": "Thu, 31 Dec 2026 11:30:00 +0000",
-     "summary": "Protect your home against allergens and more with the best air purifiers, tested firsthand.",
-     "source": "WIRED",
-     "zh": "Best Air Purifier of 2027: Tested Picks for Every Room"
-    },
-    {
-     "title": "37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products (Marcus Mendes/9to5Mac)",
-     "link": "https://www.techmeme.com/261231/p8#a261231p8",
-     "pubDate": "Thu, 31 Dec 2026 06:25:00 -0500",
-     "summary": "Marcus Mendes / 9to5Mac : 37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products &nbsp; &mdash;&nbsp; 37signals today confirmed that someone accessed details from about 76,000 accounts across it",
-     "source": "Techmeme",
-     "zh": "37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products (Marcus Mendes/9to5Mac)"
-    },
-    {
-     "title": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish",
-     "link": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5/",
-     "pubDate": "Thu, 31 Dec 2026 11:15:00 +0000",
-     "summary": "The Sennheiser Momentum True Wireless 5 have mature sound, useful features, and replaceable batteries. If only they stayed in my ears.",
-     "source": "WIRED",
-     "zh": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish"
-    },
-    {
-     "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-     "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-     "pubDate": "Thu, 31 Dec 2026 11:00:00 +0000",
-     "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
-     "source": "WIRED",
-     "zh": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons"
-    },
-    {
-     "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
-     "link": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
-     "pubDate": "Thu, 31 Dec 2026 11:00:00 +0000",
-     "summary": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
-     "source": "WIRED",
-     "zh": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’"
-    },
-    {
-     "title": "4.98亿收编四家疏散企业，青鸟智控更名后首笔并购落子",
-     "link": "https://www.tmtpost.com/8259557.html",
-     "pubDate": "Thu, 31 Dec 2026 18:57:05 +0800",
-     "summary": "无业绩承诺的家族资产包，现金底线替代对赌风控。",
-     "source": "钛媒体",
-     "zh": "4.98亿收编四家疏散企业，青鸟智控更名后首笔并购落子"
     }
    ]
   },
@@ -1800,6 +1800,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Apple Card is moving to Chase soon, here’s what we know",
+     "link": "https://9to5mac.com/2026/12/31/apple-card-is-moving-to-chase-heres-everything-we-know/",
+     "pubDate": "Thu, 31 Dec 2026 16:08:00 +0000",
+     "summary": "In January, Apple officially announced that Chase is set to become the new issuer of Apple Card. At the time, Apple said the the transition from Goldman Sachs to Chase will occur in approximately 24 months. Here’s everything we know about what this transition means for Apple Card users, as year one ",
+     "source": "9to5Mac",
+     "zh": "Apple Card is moving to Chase soon, here’s what we know"
+    },
+    {
+     "title": "From Paris to the Grand Canyon, this reader has photographed whatever catches his eye for 66 years",
+     "link": "https://www.dpreview.com/articles/from-paris-to-the-grand-canyon-this-reader-has-photographed-whatever-catches-his-eye-for-66-years/",
+     "pubDate": "Thu, 31 Dec 2026 16:07:40 +0000",
+     "summary": "Community member BratPix got his start with a Kodak Brownie Flash at age 10. Now he shares the Sony and Nikon gear he carries, from weddings to U.S. national parks.",
+     "source": "DPReview",
+     "zh": "From Paris to the Grand Canyon, this reader has photographed whatever catches his eye for 66 years"
+    },
     {
      "title": "iCloud+ has new perk in iOS 27 if you pay for more storage",
      "link": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage/",
@@ -1879,6 +1895,14 @@
      "summary": "The economic climate and the launch of the MacBook Neo made 2026 a terrible time to debut Googlebooks.",
      "source": "Engadget",
      "zh": "Google picked the wrong year to try premium laptops again"
+    },
+    {
+     "title": "Looking for something to do? Try watching a documentary about photography",
+     "link": "https://www.dpreview.com/opinion/looking-for-something-to-do-try-watching-a-documentary-about-photography/",
+     "pubDate": "Thu, 31 Dec 2026 13:00:00 +0000",
+     "summary": "Many of our picks are available to watch for free.",
+     "source": "DPReview",
+     "zh": "Looking for something to do? Try watching a documentary about photography"
     },
     {
      "title": "Best-sounding phones and tablets we tested in 2026",
@@ -1993,14 +2017,6 @@
      "zh": "派早报：阿里巴巴推出 Qwen 系列新款模型等"
     },
     {
-     "title": "Mozilla says Europe’s DMA helped Firefox gain 8 million users",
-     "link": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/",
-     "pubDate": "Wed, 30 Dec 2026 23:09:50 +0000",
-     "summary": "In an interview with Fortune , Mozilla CEO Anthony Enzor-DeMeo said that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million users. Here are the details. more…",
-     "source": "9to5Mac",
-     "zh": "Mozilla says Europe’s DMA helped Firefox gain 8 million users"
-    },
-    {
      "title": "Gmail for Android gets big M3 Expressive settings redesign",
      "link": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android/",
      "pubDate": "Wed, 30 Dec 2026 22:03:04 +0000",
@@ -2023,22 +2039,6 @@
      "summary": "YouTube's auto scroll feature likely isn't to blame.",
      "source": "Android Authority",
      "zh": "YouTube Shorts bug is skipping videos before they’ve even finished playing"
-    },
-    {
-     "title": "Withings apologizes for update that broke GrapheneOS support, fix coming next week",
-     "link": "https://www.androidauthority.com/withings-grapheneos-3751112/",
-     "pubDate": "Wed, 30 Dec 2026 19:54:42 +0000",
-     "summary": "The company is reversing its recent Android app security change after custom ROM users lost access.",
-     "source": "Android Authority",
-     "zh": "Withings apologizes for update that broke GrapheneOS support, fix coming next week"
-    },
-    {
-     "title": "Google Antigravity for Android hits 1 million downloads on Play Store",
-     "link": "https://9to5google.com/2026/12/30/google-antigravity-million-downloads/",
-     "pubDate": "Wed, 30 Dec 2026 19:29:33 +0000",
-     "summary": "Following last week’s launch , the Google Antigravity app now has over 1 million downloads on the Play Store. more…",
-     "source": "9to5Google",
-     "zh": "Google Antigravity for Android hits 1 million downloads on Play Store"
     }
    ]
   },
@@ -2071,6 +2071,30 @@
      "summary": "How are financial institutions combatting increasingly complex trade-based financial crime?",
      "source": "Finextra",
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
+    },
+    {
+     "title": "Nissan considers stock sale to raise money -- report",
+     "link": "https://seekingalpha.com/news/4687851-nissan-considers-stock-sale-to-raise-money---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 11:25:53 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Nissan considers stock sale to raise money -- report"
+    },
+    {
+     "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+     "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+     "pubDate": "Thu, 31 Dec 2026 16:20:46 GMT",
+     "summary": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+     "source": "CNBC",
+     "zh": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says"
+    },
+    {
+     "title": "U.S. 10-year yield is on pace for third-largest Dec. 31 move ever",
+     "link": "https://seekingalpha.com/news/4687852-u-s-10-year-yield-is-on-pace-for-third-largest-dec-31-move-ever?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 11:18:31 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "U.S. 10-year yield is on pace for third-largest Dec. 31 move ever"
     },
     {
      "title": "Dan Ives sees tech selloff as temporary growth scare, flags AI upside",
@@ -2193,18 +2217,10 @@
      "zh": "特朗普据报考虑再度大规模打击伊朗，油价飙升6%，美股美债跌幅扩大，纽约铜一度暴涨18%"
     },
     {
-     "title": "EHang granted air operator certificate for passenger flights in Sri Lanka",
-     "link": "https://seekingalpha.com/news/4687841-ehang-granted-air-operator-certificate-for-passenger-flights-in-sri-lanka?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 10:45:56 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "EHang granted air operator certificate for passenger flights in Sri Lanka"
-    },
-    {
      "title": "美股三大指数集体下跌 纳指跌超1% 加密货币概念股走高 国际油价大涨",
      "link": "https://finance.eastmoney.com/news/1345,202612313969517236.html",
      "pubDate": "Thu, 31 Dec 2026 23:45:36 +0800",
-     "summary": "美东时间周四，美股三大指数集体下跌，截至发稿，道琼斯指数跌0.91%， 纳斯达克 综合 指数跌1.16%，标普500指数跌0.97%。 加密货币概念股走高，Strategy涨超5%，Coinbase涨超3%，Circle涨近3%。 航空股走低， 美国航空 、 联合航空 跌超4%， 达美航空 跌超3% 。 美股“科技七巨头”普跌， 苹果 股价下跌0.67%， 微软 股价下跌1.10%， 谷歌-C 股价下跌0.79%， 英伟达 股价下跌1.04%， 亚马逊 股价下跌0.93%，Meta股价下跌0.97%， 特斯拉 股价下跌0.33%。 美股矿业及金属股走高， 南方铜业 涨超6%， 泰克资源 涨超4",
+     "summary": "美东时间周四，美股三大指数集体下跌，截至发稿，道琼斯指数跌1.00%， 纳斯达克 综合 指数跌1.34%，标普500指数跌1.09%。 加密货币概念股走高，Strategy涨超5%，Coinbase、Circle涨超2%。 航空股走低， 联合航空 跌超4%， 美国航空 、 达美航空 跌超3%。 美股“科技七巨头”普跌， 苹果 股价下跌0.98%， 微软 股价下跌1.27%， 谷歌-C 股价下跌0.99%， 英伟达 股价下跌1.26%， 亚马逊 股价下跌1.13%，Meta股价下跌1.30%， 特斯拉 股价下跌0.78%。 美股矿业及金属股走高， 南方铜业 涨超5%， 泰克资源 涨超4%， 力拓",
      "source": "东方财富资讯",
      "zh": "美股三大指数集体下跌 纳指跌超1% 加密货币概念股走高 国际油价大涨"
     },
@@ -2223,14 +2239,6 @@
      "summary": "The last time jobless claims were this low was in 1969, when the U.S. population was much smaller.",
      "source": "MarketWatch",
      "zh": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news."
-    },
-    {
-     "title": "Julong jumps 27%, extending its sharp run",
-     "link": "https://seekingalpha.com/news/4687842-julong-jumps-27-extending-its-sharp-run?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 10:33:45 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Julong jumps 27%, extending its sharp run"
     },
     {
      "title": "Gucci parent CEO’s leaked remarks about ‘crazy’ consumers show the luxury industry is losing its way",
@@ -2279,14 +2287,6 @@
      "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
      "source": "MarketWatch",
      "zh": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027."
-    },
-    {
-     "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-     "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-     "pubDate": "Thu, 31 Dec 2026 14:38:59 GMT",
-     "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-     "source": "CNBC",
-     "zh": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says"
     }
    ]
   },

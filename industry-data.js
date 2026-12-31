@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2027/1/1 06:11:58",
+ "generated_at": "2027/1/1 06:34:22",
  "recent_days": 7,
  "industries": [
   {
@@ -114,6 +114,22 @@ window.INDUSTRY_DATA = {
      "zh": "老黄对医疗AI的判断，让京东健康干出了眉目！"
     },
     {
+     "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+     "link": "https://www.qbitai.com/2026/12/520277.html",
+     "pubDate": "Thu, 31 Dec 2026 03:41:23 +0000",
+     "summary": "",
+     "source": "量子位",
+     "zh": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了"
+    },
+    {
+     "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+     "link": "https://www.qbitai.com/2026/12/520260.html",
+     "pubDate": "Thu, 31 Dec 2026 03:16:53 +0000",
+     "summary": "让前沿模型真正服务于生产",
+     "source": "量子位",
+     "zh": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地"
+    },
+    {
      "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
      "link": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
      "pubDate": "Wed, 30 Dec 2026 22:40:23 +0000",
@@ -154,12 +170,28 @@ window.INDUSTRY_DATA = {
      "zh": "王虹和Levent Alpoge是男女朋友？？"
     },
     {
+     "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+     "link": "https://www.qbitai.com/2026/12/520243.html",
+     "pubDate": "Wed, 30 Dec 2026 13:32:06 +0000",
+     "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
+     "source": "量子位",
+     "zh": "这款空间相机抢先打入硅谷供应链，数据荒有解了！"
+    },
+    {
      "title": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026",
      "link": "https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026",
      "pubDate": "Wed, 30 Dec 2026 13:00:00 +0000",
      "summary": "From zero-shot basics to production-grade techniques, here’s how to get consistent, reliable results from large language models in your data science work.",
      "source": "KDnuggets",
      "zh": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026"
+    },
+    {
+     "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+     "link": "https://www.qbitai.com/2026/12/520127.html",
+     "pubDate": "Wed, 30 Dec 2026 11:51:56 +0000",
+     "summary": "10余款新品齐发，开发者突破100万",
+     "source": "量子位",
+     "zh": "国产GPU高光时刻：这片晶圆，纯国产的！"
     },
     {
      "title": "我用AI创业开发游戏，居然真赚到广告费了",
@@ -186,6 +218,14 @@ window.INDUSTRY_DATA = {
      "zh": "AI开始攻克基础科学，国产算力迎来新战场"
     },
     {
+     "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+     "link": "https://www.qbitai.com/2026/12/520116.html",
+     "pubDate": "Wed, 30 Dec 2026 10:13:28 +0000",
+     "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+     "source": "量子位",
+     "zh": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂"
+    },
+    {
      "title": "支撑Agent跑起来，推理节点真正比拼什么？海光用两套方案给出答案",
      "link": "https://zhidx.com/p/624631.html",
      "pubDate": "Wed, 30 Dec 2026 18:05:50 +0800",
@@ -202,52 +242,12 @@ window.INDUSTRY_DATA = {
      "zh": "回看腾讯会议这一年，我可能低估了每一段录音的价值"
     },
     {
-     "title": "AI圈的疯狂预言，可能半年内就要实现了｜对话面壁智能李宇轩",
-     "link": "https://zhidx.com/p/624361.html",
-     "pubDate": "Wed, 30 Dec 2026 14:22:09 +0800",
-     "summary": "智东西 作者 | 江宇 编辑 | 心缘 10天前，硅谷知名投资人Elad Gil的一篇长文引爆硅谷，马斯克、李飞飞等大佬纷纷评论。其中提到的一项关键技术趋势，就是令大模型能力突飞猛进的RSI（递归自我改进，Recursive Self-Improvement）。 智东西12月28日报道，近日，在面壁智能TechDay期间，智东西与 国内RSI领域的一线研究者、面壁智能智能进化首席科学家李宇轩 进行了一场深度对话。 李宇轩的研究方向——RSI，简单来说，就是让AI一代比一代更擅长制造AI。AI研发出更强的AI，后者又具备更强的研发能力，进而以更快的速度造出下一代AI。如此循环往复，智能进化的速度",
-     "source": "智东西",
-     "zh": "AI圈的疯狂预言，可能半年内就要实现了｜对话面壁智能李宇轩"
-    },
-    {
-     "title": "英伟达给世界模型补物理课，16B在固体力学场景预测中追平64B！",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753303&idx=3&sn=5b38bd998cd96b80b7f1a36b55fbf227",
-     "pubDate": "Wed, 30 Dec 2026 14:19:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "英伟达给世界模型补物理课，16B在固体力学场景预测中追平64B！"
-    },
-    {
-     "title": "突发：数学「大一统理论」或已被AI彻底攻克！",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753303&idx=2&sn=6f22b0ab2918515b6f4d3dac2850d4ae",
-     "pubDate": "Wed, 30 Dec 2026 14:19:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "突发：数学「大一统理论」或已被AI彻底攻克！"
-    },
-    {
-     "title": "3DGS后处理时代终结！浙大、ETH、微软联手，0.57秒照片直出可仿真3D网格，提速249倍",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084024&idx=3&sn=28dc6df2bd85c1d2b63bd7b7e3a1c50b",
-     "pubDate": "Wed, 30 Dec 2026 12:00:00 +0800",
-     "summary": "无需逐场景优化，TriSplat 将三维重建与仿真资产导出合为一步。",
-     "source": "机器之心",
-     "zh": "3DGS后处理时代终结！浙大、ETH、微软联手，0.57秒照片直出可仿真3D网格，提速249倍"
-    },
-    {
-     "title": "「为什么Anthropic是一家糟糕的公司？」一篇长文引爆开发者社区",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084024&idx=2&sn=0652620d8f201480522cc2fe2884a466",
-     "pubDate": "Wed, 30 Dec 2026 12:00:00 +0800",
-     "summary": "开发者苦 Claude 久矣",
-     "source": "机器之心",
-     "zh": "「为什么Anthropic是一家糟糕的公司？」一篇长文引爆开发者社区"
-    },
-    {
-     "title": "MAGI-2正式开源，全球开发者有了新的前沿视频模型",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084024&idx=1&sn=5ad4d020dd93269779be1b3c017ad01c",
-     "pubDate": "Wed, 30 Dec 2026 12:00:00 +0800",
-     "summary": "4800 亿参数、近 1 TB 权重。",
-     "source": "机器之心",
-     "zh": "MAGI-2正式开源，全球开发者有了新的前沿视频模型"
+     "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+     "link": "https://www.qbitai.com/2026/12/520106.html",
+     "pubDate": "Wed, 30 Dec 2026 08:09:17 +0000",
+     "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+     "source": "量子位",
+     "zh": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%"
     }
    ]
   },
@@ -1122,6 +1122,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
+     "pubDate": "Thu, 31 Dec 2026 22:26:38 +0000",
+     "summary": "December aboard the International Space Station was expected to wind down with routine cargo unpacking,… The post Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December"
+    },
+    {
      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
      "pubDate": "Thu, 31 Dec 2026 17:00:05 +0000",
@@ -1573,7 +1581,7 @@ window.INDUSTRY_DATA = {
      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
      "link": "https://twitter.com/thdxr/status/2138493207973376212",
      "pubDate": "Thu, 31 Dec 2026 21:12:35 +0000",
-     "summary": "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 76 # Comments: 34",
+     "summary": "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 110 # Comments: 47",
      "source": "Hacker News",
      "zh": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario"
     },
@@ -1597,17 +1605,17 @@ window.INDUSTRY_DATA = {
      "title": "Grok 5",
      "link": "https://spacexsi.com/news/grok-5",
      "pubDate": "Thu, 31 Dec 2026 20:43:39 +0000",
-     "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 319 # Comments: 244",
+     "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 363 # Comments: 276",
      "source": "Hacker News",
      "zh": "Grok 5"
     },
     {
-     "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
+     "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
      "pubDate": "Thu, 31 Dec 2026 20:11:10 +0000",
-     "summary": "Article URL: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf Comments URL: https://news.ycombinator.com/item?id=51138194 Points: 29 # Comments: 4",
+     "summary": "Article URL: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf Comments URL: https://news.ycombinator.com/item?id=51138194 Points: 34 # Comments: 5",
      "source": "Hacker News",
-     "zh": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]"
+     "zh": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)"
     },
     {
      "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
@@ -1637,7 +1645,7 @@ window.INDUSTRY_DATA = {
      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
      "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
      "pubDate": "Thu, 31 Dec 2026 19:27:22 +0000",
-     "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 77 # Comments: 28",
+     "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 83 # Comments: 32",
      "source": "Hacker News",
      "zh": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation"
     },
@@ -1645,7 +1653,7 @@ window.INDUSTRY_DATA = {
      "title": "Humans will walk on the Moon again before HS2 is finished",
      "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
      "pubDate": "Thu, 31 Dec 2026 19:26:24 +0000",
-     "summary": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 55 # Comments: 45",
+     "summary": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 56 # Comments: 48",
      "source": "Hacker News",
      "zh": "Humans will walk on the Moon again before HS2 is finished"
     },
@@ -1653,7 +1661,7 @@ window.INDUSTRY_DATA = {
      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
      "link": "https://orlp.net/blog/anchorsort/",
      "pubDate": "Thu, 31 Dec 2026 19:20:25 +0000",
-     "summary": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 63 # Comments: 11",
+     "summary": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 65 # Comments: 11",
      "source": "Hacker News",
      "zh": "Anchorsort: Simple Stable In-Place O(n log n) Sorting"
     },
@@ -1802,6 +1810,22 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Apple stock closes 2026 up 24%, continues longest positive streak since 2014",
+     "link": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/",
+     "pubDate": "Thu, 31 Dec 2026 22:27:26 +0000",
+     "summary": "In a year marked by AI-related headwinds , component shortages , a CEO transition , and regulatory uncertainty , Apple closed 2026 as the best-performing company among its peers. Here are the details. more…",
+     "source": "9to5Mac",
+     "zh": "Apple stock closes 2026 up 24%, continues longest positive streak since 2014"
+    },
+    {
+     "title": "Want to use a HomePod mini 2 as the default speaker for your Mac? Watch this first… [Video]",
+     "link": "https://9to5mac.com/2026/12/31/homepod-mini-2-default-mac-speaker-low-latency-troubleshooting-help-5-ghz-6-ghz-airplay-direct/",
+     "pubDate": "Thu, 31 Dec 2026 22:22:02 +0000",
+     "summary": "One of the flagship features of the HomePod mini 2 is being able to use it as the default speaker for your Mac. In theory, this sounds like a great idea, especially for those who are aiming for a minimalistic desktop setup. In practice, though? It’s not always that straightforward. In this hands-on ",
+     "source": "9to5Mac",
+     "zh": "Want to use a HomePod mini 2 as the default speaker for your Mac? Watch this first… [Video]"
+    },
+    {
      "title": "9to5Mac Overtime 096: Favorite Apple products of 2026",
      "link": "https://9to5mac.com/2026/12/31/9to5mac-overtime-096-favorite-apple-products-of-2026/",
      "pubDate": "Thu, 31 Dec 2026 22:05:48 +0000",
@@ -1848,22 +1872,6 @@ window.INDUSTRY_DATA = {
      "summary": "In a new court filing, Apple says OpenAI is refusing to conduct a court-mandated search for documents it had previously agreed to look for. Here are the details. more…",
      "source": "9to5Mac",
      "zh": "Apple pushes back as OpenAI seeks more time to turn over documents"
-    },
-    {
-     "title": "Security Bite Podcast: 2026 recap, the biggest stories in Apple security and privacy",
-     "link": "https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/",
-     "pubDate": "Thu, 31 Dec 2026 20:03:56 +0000",
-     "summary": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform . Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated",
-     "source": "9to5Mac",
-     "zh": "Security Bite Podcast: 2026 recap, the biggest stories in Apple security and privacy"
-    },
-    {
-     "title": "Car Keys in Apple Wallet rolling out for two major new vehicle brands",
-     "link": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/",
-     "pubDate": "Thu, 31 Dec 2026 19:26:08 +0000",
-     "summary": "Car Keys in Apple Wallet keep expanding to more vehicles, and the latest rollouts include vehicles from two popular new brands: Chevrolet and GMC. more…",
-     "source": "9to5Mac",
-     "zh": "Car Keys in Apple Wallet rolling out for two major new vehicle brands"
     },
     {
      "title": "Honor confirms its wide foldable will debut at MWC 2027",
@@ -2074,10 +2082,50 @@ window.INDUSTRY_DATA = {
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "特朗普将加拿大汽车关税提高至35%，赴美扩产可享10%优惠税率",
+     "link": "https://wallstreetcn.com/articles/3789351",
+     "pubDate": "Fri, 01 Jan 2027 06:21:18 +0800",
+     "summary": "在新年到来之际，特朗普对汽车行业祭出关税“大棒”和投资“胡萝卜”。 当地时间12月31日，美国白宫发布两份由特朗普签署的总统公告， 宣布将加拿大乘用车及核心汽车零部件的关税提高至35% ，同时推出新的投资激励计划，鼓励汽车制造商扩大美国本土汽车及发动机产能。 根据新规， 承诺扩大美国本土产能并获得批准的企业可享受关税减免，包括将部分进口产品的综合关税税率降至10%，或对符合美墨加协定（USMCA）条件的汽车，仅就其非美国含量部分征收20%的关税。 优惠期限与美国本土新增产能的建设及形成周期挂钩，具体由美国商务部长确定。 特朗普还在公告中透露，美国与加拿大正接近达成一项贸易协议，但强调维持关税是",
+     "source": "华尔街见闻",
+     "zh": "特朗普将加拿大汽车关税提高至35%，赴美扩产可享10%优惠税率"
+    },
+    {
+     "title": "A2Z Cust2Mate extends $20M share repurchase program through June 2027",
+     "link": "https://seekingalpha.com/news/4687883-a2z-cust2mate-extends-20m-share-repurchase-program-through-june-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 17:14:06 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "A2Z Cust2Mate extends $20M share repurchase program through June 2027"
+    },
+    {
+     "title": "Lundin Mining repurchased 16.2M shares for approximately $350M in 2026",
+     "link": "https://seekingalpha.com/news/4687882-lundin-mining-repurchased-16_2m-shares-for-approximately-350m-in-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 17:11:51 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Lundin Mining repurchased 16.2M shares for approximately $350M in 2026"
+    },
+    {
+     "title": "MindWalk Holdings receives Nasdaq notice over minimum bid price deficiency",
+     "link": "https://seekingalpha.com/news/4687881-mindwalk-holdings-receives-nasdaq-notice-over-minimum-bid-price-deficiency?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 17:09:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "MindWalk Holdings receives Nasdaq notice over minimum bid price deficiency"
+    },
+    {
+     "title": "Trump hikes Canada auto tariffs to 35%",
+     "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "pubDate": "Thu, 31 Dec 2026 22:06:02 GMT",
+     "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+     "source": "CNBC",
+     "zh": "Trump hikes Canada auto tariffs to 35%"
+    },
+    {
      "title": "布油盘中涨超7%！特朗普被曝考虑再次大规模打击伊朗，后称尚未决定动武",
      "link": "https://wallstreetcn.com/articles/3789298",
      "pubDate": "Fri, 01 Jan 2027 06:00:39 +0800",
-     "summary": "美伊战事再现升级风险，油价在年末清淡交投中急升。 据媒体12月31日报道，美国和以色列官员透露， 美国总统特朗普正考虑对伊朗发动新一轮大规模军事打击。 特朗普政府官员已开会讨论相关选项，以色列军方处于高度戒备状态，但最终决定尚未作出，行动的时间和规模仍不明确。消息传出后， 国际原油周四大反弹 ，布伦特原油盘中涨幅扩大到3.5%，黄金同步上涨。 报道称，以色列方面已收到美方可能发动大规模袭击的通报。特朗普的顾问们对恢复大规模作战是否有用意见不一， 财政部长贝森特担心能源价格，副总统万斯则顾虑政治代价 。另 环球网 此前报道，美国Axios新闻网12月29日援引两名美国消息人士报道，特朗普仍在考虑",
+     "summary": "美伊战事再现升级风险，油价在年末清淡交投中急升。 据媒体12月31日报道，美国和以色列官员透露， 美国总统特朗普正考虑对伊朗发动新一轮大规模军事打击。 特朗普政府官员已开会讨论相关选项，以色列军方处于高度戒备状态，但最终决定尚未作出，行动的时间和规模仍不明确。消息传出后， 国际原油周四大反弹 ，布伦特原油盘中涨幅扩大到3.5%、后继续走高，黄金同步上涨。 报道称，以色列方面已收到美方可能发动大规模袭击的通报。特朗普的顾问们对恢复大规模作战是否有用意见不一， 财政部长贝森特担心能源价格，副总统万斯则顾虑政治代价 。另 环球网 此前报道，美国Axios新闻网12月29日援引两名美国消息人士报道，特",
      "source": "华尔街见闻",
      "zh": "布油盘中涨超7%！特朗普被曝考虑再次大规模打击伊朗，后称尚未决定动武"
     },
@@ -2194,30 +2242,6 @@ window.INDUSTRY_DATA = {
      "zh": "FAA strikes deal for potential stake in AI firm Air Space Intelligence"
     },
     {
-     "title": "America's Car-Mart to delist from Nasdaq",
-     "link": "https://seekingalpha.com/news/4687874-americas-car-mart-to-delist-from-nasdaq?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 16:18:00 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "America's Car-Mart to delist from Nasdaq"
-    },
-    {
-     "title": "F3 to issue shares for debt settlement with Denison Mines",
-     "link": "https://seekingalpha.com/news/4687875-f3-to-issue-shares-for-debt-settlement-with-denison-mines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 16:15:59 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "F3 to issue shares for debt settlement with Denison Mines"
-    },
-    {
-     "title": "S&P 500 logs weekly decline as broad-based sector weakness weighs",
-     "link": "https://seekingalpha.com/news/4687872-s-and-p-500-logs-weekly-decline-as-broad-based-sector-weakness-weighs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 16:11:04 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "S&P 500 logs weekly decline as broad-based sector weakness weighs"
-    },
-    {
      "title": "US stocks post slim gains in worst year since 2022",
      "link": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
      "pubDate": "Thu, 31 Dec 2026 21:03:17 GMT",
@@ -2272,22 +2296,6 @@ window.INDUSTRY_DATA = {
      "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
      "source": "MarketWatch",
      "zh": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback."
-    },
-    {
-     "title": "Copper surges after Trump imposes new tariff",
-     "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
-     "pubDate": "Thu, 31 Dec 2026 20:31:21 GMT",
-     "summary": "15% levy on refined metal imports due to take effect from January 1",
-     "source": "Financial Times",
-     "zh": "Copper surges after Trump imposes new tariff"
-    },
-    {
-     "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-     "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-     "pubDate": "Thu, 31 Dec 2026 20:07:56 GMT",
-     "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-     "source": "CNBC",
-     "zh": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
     }
    ]
   },

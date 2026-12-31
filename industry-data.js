@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2027/1/1 03:51:55",
+ "generated_at": "2027/1/1 04:11:54",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
+     "link": "https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions/",
+     "pubDate": "Thu, 31 Dec 2026 20:00:00 +0000",
+     "summary": "See 2026’s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy. The post 2026 in Review: 10 Major Semiconductor and Electronics Acquisitions appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions"
+    },
+    {
      "title": "Beyond Moore’s Law: Huawei’s Three-Dimensional LogicFolding Technology",
      "link": "https://semiwiki.com/semiconductor-manufacturers/378027-beyond-moores-law-huaweis-three-dimensional-logicfolding-technology/",
      "pubDate": "Thu, 31 Dec 2026 18:00:24 +0000",
@@ -314,6 +322,14 @@ window.INDUSTRY_DATA = {
      "zh": "2026 in Review: Readers’ Top 10 Articles"
     },
     {
+     "title": "Fable: An Egg Boiled By A Genius",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-an-egg-boiled-by-a-genius-2026-12/",
+     "pubDate": "Thu, 31 Dec 2026 14:11:36 +0000",
+     "summary": "One of the greatest mathematicians of all time and a foundational pioneer of computing was famously absent minded. When his wife was ill in bed, she asked him for a […] The post Fable: An Egg Boiled By A Genius appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Fable: An Egg Boiled By A Genius"
+    },
+    {
      "title": "A Bigger Design Space Is Only as Valuable as Your Ability to Explore It",
      "link": "https://semiwiki.com/artificial-intelligence/378078-a-bigger-design-space-is-only-as-valuable-as-your-ability-to-explore-it/",
      "pubDate": "Thu, 31 Dec 2026 14:00:30 +0000",
@@ -344,6 +360,46 @@ window.INDUSTRY_DATA = {
      "summary": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry Two Weeks In Review appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Chip Industry Two Weeks In Review"
+    },
+    {
+     "title": "Electronics figures in New Year Honours",
+     "link": "https://www.electronicsweekly.com/news/business/electronics-figures-in-new-year-honours-2026-12/",
+     "pubDate": "Thu, 31 Dec 2026 06:48:08 +0000",
+     "summary": "The New Years Honours List includes a number of people from the electronics industry including: Professor Qammer Abbasi (OBE): Professor at the University of Glasgow, honoured for services to communication […] The post Electronics figures in New Year Honours appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Electronics figures in New Year Honours"
+    },
+    {
+     "title": "Intel said to be looking at buying CPU startup Rosaic Labs",
+     "link": "https://www.electronicsweekly.com/news/business/intel-said-to-be-looking-at-buying-cpu-startup-rosaic-2026-12/",
+     "pubDate": "Thu, 31 Dec 2026 06:16:13 +0000",
+     "summary": "Six month-old Rosaic Labs is said to be in the acquisition sights of Intel, reports The Information. Its CEO is Amarjit Gill who has co-invested with Intel CEO Lip-Bu Tan. […] The post Intel said to be looking at buying CPU startup Rosaic Labs appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Intel said to be looking at buying CPU startup Rosaic Labs"
+    },
+    {
+     "title": "Huawei revenues hit $150bn",
+     "link": "https://www.electronicsweekly.com/news/business/huawei-revenues-hit-150bn-2026-12/",
+     "pubDate": "Thu, 31 Dec 2026 06:14:15 +0000",
+     "summary": "Huawei had sales of $150 billion in 2026 and is “off to a good start” on AI, according to Rotating Chairman Eric Xu (pictured), “Geopolitical uncertainty will keep the supply […] The post Huawei revenues hit $150bn appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Huawei revenues hit $150bn"
+    },
+    {
+     "title": "TSMC bags up $9 of every $10 of 2026 foundry market growth",
+     "link": "https://www.electronicsweekly.com/news/business/tsmc-bags-up-9-of-every-10-of-2026-foundry-market-growth-2026-12/",
+     "pubDate": "Thu, 31 Dec 2026 06:11:26 +0000",
+     "summary": "Of every $10 added to Q4 foundry market sales, this year, almost $9 will go to TSMC, says Counterpoint Research. 2026 foundry sales are estimated at $236 billion and TSMC’s […] The post TSMC bags up $9 of every $10 of 2026 foundry market growth appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "TSMC bags up $9 of every $10 of 2026 foundry market growth"
+    },
+    {
+     "title": "Diamond interposers route heat away from processor  hot spots",
+     "link": "https://www.electronicsweekly.com/news/business/diamond-interposers-2026-12/",
+     "pubDate": "Thu, 31 Dec 2026 06:06:11 +0000",
+     "summary": "Diamond Quanta, developer of the Adamantine Platform, will demonstrate its Adamantine Thermal diamond-glass interposer at CES 2027. The interposer is designed to route heat away from hot spots that can […] The post Diamond interposers route heat away from processor hot spots appeared first on Electr",
+     "source": "Electronics Weekly",
+     "zh": "Diamond interposers route heat away from processor  hot spots"
     },
     {
      "title": "Titanium nitride buffer allows low-temperature AlScN epi on 4-inch sapphire",
@@ -426,14 +482,6 @@ window.INDUSTRY_DATA = {
      "zh": "Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee"
     },
     {
-     "title": "Enabling Next-Generation Industrial Robotics",
-     "link": "https://www.eetimes.com/enabling-next-generation-industrial-robotics/",
-     "pubDate": "Tue, 29 Dec 2026 20:15:18 +0000",
-     "summary": "This webinar delves into system-level design strategies for modern industrial robotics, emphasizing sensing, motion control, and power management. Participants will gain insights into how advanced current and position sensors, motor drivers, and high-efficiency power solutions contribute to enhanced",
-     "source": "EE Times",
-     "zh": "Enabling Next-Generation Industrial Robotics"
-    },
-    {
      "title": "Semiconductor Engineering’s Top Tech Videos",
      "link": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/",
      "pubDate": "Tue, 29 Dec 2026 08:01:00 +0000",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al. Abstract Excerpt: “We present ALDTwin, a hybrid physics-ba",
      "source": "Semiconductor Engineering",
      "zh": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)"
-    },
-    {
-     "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
-     "link": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
-     "pubDate": "Mon, 28 Dec 2026 22:32:18 +0000",
-     "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent co",
-     "source": "Semiconductor Engineering",
-     "zh": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)"
-    },
-    {
-     "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
-     "link": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
-     "pubDate": "Mon, 28 Dec 2026 22:22:59 +0000",
-     "summary": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Research. Abstract: “Cu–Cu hybrid bonding at reduced thermal budgets depends critically on reliable grain intermixing across the bonding interface. Yet interfacia",
-     "source": "Semiconductor Engineering",
-     "zh": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)"
-    },
-    {
-     "title": "Silicon carbide UV single-photon detector with record-low dark count rate",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nanjing-281226.shtml",
-     "pubDate": "Mon, 28 Dec 2026 18:56:42 GMT",
-     "summary": "At the 72nd annual IEEE International Electron Devices Meeting (IEDM 2026) in San Francisco, CA, USA (12–16 December), researchers at Nanjing University and Hefei Laboratory in China presented a silicon carbide (SiC) ultraviolet single-photon avalanche diode (SPAD) with more than a 100-fold reductio",
-     "source": "Semiconductor Today",
-     "zh": "Silicon carbide UV single-photon detector with record-low dark count rate"
-    },
-    {
-     "title": "New model predicts how GaN grows along boundary between liquid metal and solid crystal",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/universityofmichigan-281226.shtml",
-     "pubDate": "Mon, 28 Dec 2026 16:53:37 GMT",
-     "summary": "In findings that are said to help to solve a major challenge in semiconductor manufacturing, a new computational framework predicts how gallium nitride (GaN) crystals grow along the boundary between liquid metal and solid crystal, according to a University of Michigan Engineering-led study (‘The rol",
-     "source": "Semiconductor Today",
-     "zh": "New model predicts how GaN grows along boundary between liquid metal and solid crystal"
-    },
-    {
-     "title": "The Top 5 Semiconductor Stories of 2026",
-     "link": "https://spectrum.ieee.org/top-semiconductor-news-2026",
-     "pubDate": "Mon, 28 Dec 2026 14:00:02 +0000",
-     "summary": "I saw a lot of presentations on new semiconductor R&D this year . As you might expect, most of them had something to do with AI. As a technology sector, AI makes a lot of demands on semiconductors—more and weirder memory, chips wholly dedicated to its structure, new ways to keep silicon from melting",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "The Top 5 Semiconductor Stories of 2026"
-    },
-    {
-     "title": "Fraunhofer IAF contributes InGaAs-mHEMT-based circuits and modules to Open6GHub",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/fraunhoferiaf-281226.shtml",
-     "pubDate": "Mon, 28 Dec 2026 10:21:54 GMT",
-     "summary": "Fraunhofer Institute for Applied Solid State Physics IAF of Freiburg, Germany has developed circuits and modules for terahertz (THz) radio links based on its proprietary indium gallium arsenide (InGaAs) metamorphic high-electron-mobility transistor (mHEMT) technology...",
-     "source": "Semiconductor Today",
-     "zh": "Fraunhofer IAF contributes InGaAs-mHEMT-based circuits and modules to Open6GHub"
     }
    ]
   },
@@ -1570,6 +1570,22 @@ window.INDUSTRY_DATA = {
      "zh": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)"
     },
     {
+     "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+     "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+     "pubDate": "Thu, 31 Dec 2026 19:27:22 +0000",
+     "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 13 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation"
+    },
+    {
+     "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+     "link": "https://orlp.net/blog/anchorsort/",
+     "pubDate": "Thu, 31 Dec 2026 19:20:25 +0000",
+     "summary": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 11 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Anchorsort: Simple Stable In-Place O(n log n) Sorting"
+    },
+    {
      "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
      "link": "https://www.techmeme.com/261231/p16#a261231p16",
      "pubDate": "Thu, 31 Dec 2026 14:15:03 -0500",
@@ -1589,7 +1605,7 @@ window.INDUSTRY_DATA = {
      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
      "link": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
      "pubDate": "Thu, 31 Dec 2026 19:00:34 +0000",
-     "summary": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 192 # Comments: 104",
+     "summary": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 218 # Comments: 131",
      "source": "Hacker News",
      "zh": "Every new Democrat in the House has campaign money from people at Anthropic"
     },
@@ -1602,12 +1618,12 @@ window.INDUSTRY_DATA = {
      "zh": "xAI co-founder Igor Babuschkin&apos;s River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)"
     },
     {
-     "title": "River-1-Base (2.66T-parameter open-weight model)",
+     "title": "River-1-Base: 2.66T-parameter open-weight model",
      "link": "https://river.ai/river-1-base",
      "pubDate": "Thu, 31 Dec 2026 18:35:42 +0000",
-     "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 47 # Comments: 5",
+     "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 89 # Comments: 15",
      "source": "Hacker News",
-     "zh": "River-1-Base (2.66T-parameter open-weight model)"
+     "zh": "River-1-Base: 2.66T-parameter open-weight model"
     },
     {
      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
@@ -1621,7 +1637,7 @@ window.INDUSTRY_DATA = {
      "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
      "link": "https://packages.ubuntu.com/",
      "pubDate": "Thu, 31 Dec 2026 18:04:40 +0000",
-     "summary": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 64 # Comments: 24",
+     "summary": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 74 # Comments: 26",
      "source": "Hacker News",
      "zh": "Packages.ubuntu.com certificate expired on 12/30/2026"
     },
@@ -1637,7 +1653,7 @@ window.INDUSTRY_DATA = {
      "title": "Most frontier labs are tracking you, and you cannot stop them",
      "link": "https://awfulaitools.com/blog",
      "pubDate": "Thu, 31 Dec 2026 17:22:05 +0000",
-     "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 338 # Comments: 145",
+     "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 353 # Comments: 159",
      "source": "Hacker News",
      "zh": "Most frontier labs are tracking you, and you cannot stop them"
     },
@@ -1656,22 +1672,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 日本经济新闻8月17日公布的调查显示，回复问卷的13家主要寿险公司截至6月末持有国内债券浮亏合计30.869万亿日元，同比增长60%，比同期国内股票浮盈30.0318万亿还多8,372亿。四大寿险4月至9月卖出低利率时期买入的国内债券，合计录得逾1.2万亿日元实亏。而计入利润表的日本国债减值，2025财年可核到的只有日本生命约700亿日元。 日本寿险的国债浮亏已大到必须卖债、卖资产，而满期保有摊余成本、其他有价证券50%自定线、10月16日新规排除其他有价证券这三层分类，把绝大部分浮亏挡在利润表之外；已核的五家主要寿险中只有索尼生命",
      "source": "虎嗅",
      "zh": "日本寿险大减值"
-    },
-    {
-     "title": "Nimony 6.0.0 – The final evolution of Nim",
-     "link": "https://nimony.org/version_6_0_0.html",
-     "pubDate": "Thu, 31 Dec 2026 16:39:45 +0000",
-     "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 88 # Comments: 22",
-     "source": "Hacker News",
-     "zh": "Nimony 6.0.0 – The final evolution of Nim"
-    },
-    {
-     "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
-     "link": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-     "pubDate": "Thu, 31 Dec 2026 16:22:24 +0000",
-     "summary": "Article URL: https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers Comments URL: https://ne",
-     "source": "Hacker News",
-     "zh": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain"
     },
     {
      "title": "希望，就是我们自己",
@@ -1802,6 +1802,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Security Bite Podcast: 2026 recap, the biggest stories in Apple security and privacy",
+     "link": "https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/",
+     "pubDate": "Thu, 31 Dec 2026 20:03:56 +0000",
+     "summary": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform . Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated",
+     "source": "9to5Mac",
+     "zh": "Security Bite Podcast: 2026 recap, the biggest stories in Apple security and privacy"
+    },
+    {
      "title": "Car Keys in Apple Wallet rolling out for two major new vehicle brands",
      "link": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/",
      "pubDate": "Thu, 31 Dec 2026 19:26:08 +0000",
@@ -1872,14 +1880,6 @@ window.INDUSTRY_DATA = {
      "summary": "Community member BratPix got his start with a Kodak Brownie Flash at age 10. Now he shares the Sony and Nikon gear he carries, from weddings to U.S. national parks.",
      "source": "DPReview",
      "zh": "From Paris to the Grand Canyon, this reader has photographed whatever catches his eye for 66 years"
-    },
-    {
-     "title": "iCloud+ has new perk in iOS 27 if you pay for more storage",
-     "link": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage/",
-     "pubDate": "Thu, 31 Dec 2026 16:07:38 +0000",
-     "summary": "The tentpole feature of iCloud+ is cloud storage, but Apple keeps improving and expanding the service to include other perks too. And in iOS 27, iCloud+ has a new benefit for high-storage tiers: AI features for HomeKit cameras. more…",
-     "source": "9to5Mac",
-     "zh": "iCloud+ has new perk in iOS 27 if you pay for more storage"
     },
     {
      "title": "Galaxy Buds Active, Galaxy Studio, and Galaxy Watch Ultra2 Golf Edition leak from all angles",
@@ -2074,6 +2074,30 @@ window.INDUSTRY_DATA = {
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+     "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+     "pubDate": "Thu, 31 Dec 2026 20:00:00 GMT",
+     "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+     "source": "MarketWatch",
+     "zh": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?"
+    },
+    {
+     "title": "伦敦股市31日上涨",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969610361.html",
+     "pubDate": "Fri, 01 Jan 2027 03:55:40 +0800",
+     "summary": "英国伦敦股市《金融时报》100种股票平均价格指数12月31日报收于10960.29点，较前一交易日上涨11.66点，涨幅为0.11%。 当天伦敦股市成分股中位于涨幅前五位的个股分别为：矿业公司安托法加斯塔股价上涨6.24%， 嘉能可 公司股价上涨5.42%，英美资源股价上涨4.81%，资源开采和矿产品供应商 力拓 集团股价上涨1.54%，伊萨卡能源公司股价上涨1.28%。 当天伦敦股市成分股中位于跌幅前五位的个股分别为：商用物业公司 土地证券集团 股价下跌1.71%，地产商 英国土地公司 股价下跌1.53%，国际 联合航空 集团股价下跌1.42%，金融投资公司3i集团股价下跌1.41%， 英国",
+     "source": "东方财富股票",
+     "zh": "伦敦股市31日上涨"
+    },
+    {
+     "title": "FDA drug approvals hit a record in 2026 despite internal turmoil",
+     "link": "https://seekingalpha.com/news/4687868-fda-drug-approvals-hit-record-in-2026-despite-turmoil?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 14:52:21 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "FDA drug approvals hit a record in 2026 despite internal turmoil"
+    },
+    {
      "title": "Micron stock on track for first 9-day losing streak since 2015",
      "link": "https://seekingalpha.com/news/4687867-micron-stock-on-track-for-first-9-day-losing-streak-since-2015?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 31 Dec 2026 14:39:00 -0500",
@@ -2090,12 +2114,12 @@ window.INDUSTRY_DATA = {
      "zh": "Oil and Treasury yields jump as Trump weighs new strikes on Iran"
     },
     {
-     "title": "WTI原油期货结算价为每桶80.87美元 布伦特原油期货结算价为每桶90.33美元",
+     "title": "国际原油期货收盘大涨",
      "link": "https://finance.eastmoney.com/news/1351,202701013969609952.html",
      "pubDate": "Fri, 01 Jan 2027 03:37:14 +0800",
-     "summary": "WTI原油 期货 结算价为每桶80.87美元，上涨4.51美元，涨幅5.91%。布伦特原油 期货 结算价为每桶90.33美元，上涨6.01美元，涨幅7.13%。",
+     "summary": "WTI原油 期货 结算价为每桶80.87美元，上涨4.51美元，涨幅5.91%。布伦特原油 期货 结算价为每桶90.33美元，上涨6.01美元，涨幅7.13%。WTI原油 期货 2026年累计上涨超40%，为2021年以来最大涨幅。布伦特原油期货2026年累计上涨超48%，为2021年以来最大涨幅。",
      "source": "东方财富股票",
-     "zh": "WTI原油期货结算价为每桶80.87美元 布伦特原油期货结算价为每桶90.33美元"
+     "zh": "国际原油期货收盘大涨"
     },
     {
      "title": "美国天然气期货2026年累计下跌约27% 创2023年以来最差年度表现",
@@ -2144,14 +2168,6 @@ window.INDUSTRY_DATA = {
      "summary": "中国地震台网自动测定：01月01日03时21分在宁夏固原市原州区附近（北纬36.00度，东经106.10度）发生3.8级左右地震，最终结果以正式速报为准。 （文章来源：财联社）",
      "source": "东方财富股票",
      "zh": "中国地震台网自动测定：01月01日03时21分在宁夏固原市原州区附近（北纬36.00度，东经106.10度）发生3.8级左右地震，最终结果以正式速报为准"
-    },
-    {
-     "title": "伊朗称霍尔木兹海峡附近发生四起油轮爆炸事件",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969609582.html",
-     "pubDate": "Fri, 01 Jan 2027 03:22:49 +0800",
-     "summary": "当地时间31日晚，伊朗伊斯兰革命卫队海军表示，当天早些时候，四艘油轮在霍尔木兹海峡附近发生爆炸。其中一艘油轮在盖奈姆岛以北发生爆炸并起火，另一艘在霍尔木兹海峡以西发生爆炸，另外两艘则在霍尔木兹海峡以东发生爆炸并起火。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "伊朗称霍尔木兹海峡附近发生四起油轮爆炸事件"
     },
     {
      "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
@@ -2234,28 +2250,12 @@ window.INDUSTRY_DATA = {
      "zh": "通胀担忧扼杀“圣诞行情”！美股年末四连跌，创1996年以来最差收官日"
     },
     {
-     "title": "Datadog reports security incident involving partner data",
-     "link": "https://seekingalpha.com/news/4687859-datadog-reports-security-incident-involving-partner-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 13:01:48 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Datadog reports security incident involving partner data"
-    },
-    {
      "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
      "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
      "pubDate": "Thu, 31 Dec 2026 18:01:00 GMT",
      "summary": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
      "source": "MarketWatch",
      "zh": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk"
-    },
-    {
-     "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-     "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-     "pubDate": "Thu, 31 Dec 2026 18:00:00 GMT",
-     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-     "source": "MarketWatch",
-     "zh": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s"
     },
     {
      "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",

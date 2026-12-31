@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2027/1/1 04:31:58",
+ "generated_at": "2027/1/1 04:52:01",
  "recent_days": 7,
  "industries": [
   {
@@ -322,14 +322,6 @@ window.INDUSTRY_DATA = {
      "zh": "2026 in Review: Readers’ Top 10 Articles"
     },
     {
-     "title": "Fable: An Egg Boiled By A Genius",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-an-egg-boiled-by-a-genius-2026-12/",
-     "pubDate": "Thu, 31 Dec 2026 14:11:36 +0000",
-     "summary": "One of the greatest mathematicians of all time and a foundational pioneer of computing was famously absent minded. When his wife was ill in bed, she asked him for a […] The post Fable: An Egg Boiled By A Genius appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Fable: An Egg Boiled By A Genius"
-    },
-    {
      "title": "A Bigger Design Space Is Only as Valuable as Your Ability to Explore It",
      "link": "https://semiwiki.com/artificial-intelligence/378078-a-bigger-design-space-is-only-as-valuable-as-your-ability-to-explore-it/",
      "pubDate": "Thu, 31 Dec 2026 14:00:30 +0000",
@@ -360,46 +352,6 @@ window.INDUSTRY_DATA = {
      "summary": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry Two Weeks In Review appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Chip Industry Two Weeks In Review"
-    },
-    {
-     "title": "Electronics figures in New Year Honours",
-     "link": "https://www.electronicsweekly.com/news/business/electronics-figures-in-new-year-honours-2026-12/",
-     "pubDate": "Thu, 31 Dec 2026 06:48:08 +0000",
-     "summary": "The New Years Honours List includes a number of people from the electronics industry including: Professor Qammer Abbasi (OBE): Professor at the University of Glasgow, honoured for services to communication […] The post Electronics figures in New Year Honours appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Electronics figures in New Year Honours"
-    },
-    {
-     "title": "Intel said to be looking at buying CPU startup Rosaic Labs",
-     "link": "https://www.electronicsweekly.com/news/business/intel-said-to-be-looking-at-buying-cpu-startup-rosaic-2026-12/",
-     "pubDate": "Thu, 31 Dec 2026 06:16:13 +0000",
-     "summary": "Six month-old Rosaic Labs is said to be in the acquisition sights of Intel, reports The Information. Its CEO is Amarjit Gill who has co-invested with Intel CEO Lip-Bu Tan. […] The post Intel said to be looking at buying CPU startup Rosaic Labs appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Intel said to be looking at buying CPU startup Rosaic Labs"
-    },
-    {
-     "title": "Huawei revenues hit $150bn",
-     "link": "https://www.electronicsweekly.com/news/business/huawei-revenues-hit-150bn-2026-12/",
-     "pubDate": "Thu, 31 Dec 2026 06:14:15 +0000",
-     "summary": "Huawei had sales of $150 billion in 2026 and is “off to a good start” on AI, according to Rotating Chairman Eric Xu (pictured), “Geopolitical uncertainty will keep the supply […] The post Huawei revenues hit $150bn appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Huawei revenues hit $150bn"
-    },
-    {
-     "title": "TSMC bags up $9 of every $10 of 2026 foundry market growth",
-     "link": "https://www.electronicsweekly.com/news/business/tsmc-bags-up-9-of-every-10-of-2026-foundry-market-growth-2026-12/",
-     "pubDate": "Thu, 31 Dec 2026 06:11:26 +0000",
-     "summary": "Of every $10 added to Q4 foundry market sales, this year, almost $9 will go to TSMC, says Counterpoint Research. 2026 foundry sales are estimated at $236 billion and TSMC’s […] The post TSMC bags up $9 of every $10 of 2026 foundry market growth appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "TSMC bags up $9 of every $10 of 2026 foundry market growth"
-    },
-    {
-     "title": "Diamond interposers route heat away from processor  hot spots",
-     "link": "https://www.electronicsweekly.com/news/business/diamond-interposers-2026-12/",
-     "pubDate": "Thu, 31 Dec 2026 06:06:11 +0000",
-     "summary": "Diamond Quanta, developer of the Adamantine Platform, will demonstrate its Adamantine Thermal diamond-glass interposer at CES 2027. The interposer is designed to route heat away from hot spots that can […] The post Diamond interposers route heat away from processor hot spots appeared first on Electr",
-     "source": "Electronics Weekly",
-     "zh": "Diamond interposers route heat away from processor  hot spots"
     },
     {
      "title": "Titanium nitride buffer allows low-temperature AlScN epi on 4-inch sapphire",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al. Abstract Excerpt: “We present ALDTwin, a hybrid physics-ba",
      "source": "Semiconductor Engineering",
      "zh": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)"
+    },
+    {
+     "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+     "link": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
+     "pubDate": "Mon, 28 Dec 2026 22:32:18 +0000",
+     "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent co",
+     "source": "Semiconductor Engineering",
+     "zh": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)"
+    },
+    {
+     "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
+     "link": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
+     "pubDate": "Mon, 28 Dec 2026 22:22:59 +0000",
+     "summary": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Research. Abstract: “Cu–Cu hybrid bonding at reduced thermal budgets depends critically on reliable grain intermixing across the bonding interface. Yet interfacia",
+     "source": "Semiconductor Engineering",
+     "zh": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)"
+    },
+    {
+     "title": "Silicon carbide UV single-photon detector with record-low dark count rate",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nanjing-281226.shtml",
+     "pubDate": "Mon, 28 Dec 2026 18:56:42 GMT",
+     "summary": "At the 72nd annual IEEE International Electron Devices Meeting (IEDM 2026) in San Francisco, CA, USA (12–16 December), researchers at Nanjing University and Hefei Laboratory in China presented a silicon carbide (SiC) ultraviolet single-photon avalanche diode (SPAD) with more than a 100-fold reductio",
+     "source": "Semiconductor Today",
+     "zh": "Silicon carbide UV single-photon detector with record-low dark count rate"
+    },
+    {
+     "title": "New model predicts how GaN grows along boundary between liquid metal and solid crystal",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/universityofmichigan-281226.shtml",
+     "pubDate": "Mon, 28 Dec 2026 16:53:37 GMT",
+     "summary": "In findings that are said to help to solve a major challenge in semiconductor manufacturing, a new computational framework predicts how gallium nitride (GaN) crystals grow along the boundary between liquid metal and solid crystal, according to a University of Michigan Engineering-led study (‘The rol",
+     "source": "Semiconductor Today",
+     "zh": "New model predicts how GaN grows along boundary between liquid metal and solid crystal"
+    },
+    {
+     "title": "The Top 5 Semiconductor Stories of 2026",
+     "link": "https://spectrum.ieee.org/top-semiconductor-news-2026",
+     "pubDate": "Mon, 28 Dec 2026 14:00:02 +0000",
+     "summary": "I saw a lot of presentations on new semiconductor R&D this year . As you might expect, most of them had something to do with AI. As a technology sector, AI makes a lot of demands on semiconductors—more and weirder memory, chips wholly dedicated to its structure, new ways to keep silicon from melting",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "The Top 5 Semiconductor Stories of 2026"
+    },
+    {
+     "title": "Fraunhofer IAF contributes InGaAs-mHEMT-based circuits and modules to Open6GHub",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/fraunhoferiaf-281226.shtml",
+     "pubDate": "Mon, 28 Dec 2026 10:21:54 GMT",
+     "summary": "Fraunhofer Institute for Applied Solid State Physics IAF of Freiburg, Germany has developed circuits and modules for terahertz (THz) radio links based on its proprietary indium gallium arsenide (InGaAs) metamorphic high-electron-mobility transistor (mHEMT) technology...",
+     "source": "Semiconductor Today",
+     "zh": "Fraunhofer IAF contributes InGaAs-mHEMT-based circuits and modules to Open6GHub"
     }
    ]
   },
@@ -770,6 +770,22 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "What New Year’s Resolutions Should We Make About The Food We’ll Eat In 2027?",
+     "link": "https://cleantechnica.com/2026/12/31/what-new-years-resolutions-should-we-make-about-the-food-well-eat-in-2027/",
+     "pubDate": "Thu, 31 Dec 2026 20:38:01 +0000",
+     "summary": "Predictions for 2027 trends are everywhere in the media this week. It makes sense, after the largesse of the December holiday season, for us all to pull back, settle down, and regroup for a better self as the new year rings in. We make New Year’s resolutions to set goals ... [continued] The post Wha",
+     "source": "CleanTechnica",
+     "zh": "What New Year’s Resolutions Should We Make About The Food We’ll Eat In 2027?"
+    },
+    {
+     "title": "Trump & Congress Ban Chinese Cars in USA",
+     "link": "https://cleantechnica.com/2026/12/31/trump-congress-ban-chinese-cars-in-usa/",
+     "pubDate": "Thu, 31 Dec 2026 20:32:17 +0000",
+     "summary": "If you can’t compete with a major product that’s very popular around the world, what do you do? If you’re the USA, you ban the competition. One of the top cleantech stories of the year (see video below) has been the rapid, broad adoption of electric vehicles in various markets ... [continued] The po",
+     "source": "CleanTechnica",
+     "zh": "Trump & Congress Ban Chinese Cars in USA"
+    },
+    {
      "title": "Sans AI Type Face Is AI Resistant",
      "link": "https://cleantechnica.com/2026/12/31/sans-ai-type-face-is-ai-resistant/",
      "pubDate": "Thu, 31 Dec 2026 19:08:05 +0000",
@@ -920,22 +936,6 @@ window.INDUSTRY_DATA = {
      "summary": "From offshore wind buybacks to a once-in-a-generation permitting law, a lot happened in the U.S. on clean energy this year. Take this quiz to see just how much you can recall. https://public.flourish.studio/visualisation/31305747/visualisation.json?ref=embed-script",
      "source": "Canary Media",
      "zh": "Quiz: How closely did you follow clean energy news in 2026?"
-    },
-    {
-     "title": "Media Predicts Massive Charging Chaos Over Holidays",
-     "link": "https://cleantechnica.com/2026/12/30/media-predicts-massive-charging-chaos-over-holidays/",
-     "pubDate": "Thu, 31 Dec 2026 03:59:44 +0000",
-     "summary": "Leading up to the Christmas holidays in Australia, mainstream media headlines screamed about “chaos” for EV drivers as they attempted to charge their cars. This is what EV owners attempting to charge were expected to face! The reality proved to be: busy but coping; short queues if any at all. ... [c",
-     "source": "CleanTechnica",
-     "zh": "Media Predicts Massive Charging Chaos Over Holidays"
-    },
-    {
-     "title": "India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout",
-     "link": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/",
-     "pubDate": "Thu, 31 Dec 2026 02:55:40 +0000",
-     "summary": "AHMEDABAD, India — India added a record 44.7 gigawatts of solar capacity in the first 11 months of 2026, up 27.9% from a year earlier and more than the 37.9 GW installed in all of 2025. Adani Green Energy Limited, India’s largest pure-play renewable power producer, reached 20.76 GW of ... [continued",
-     "source": "CleanTechnica",
-     "zh": "India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout"
     },
     {
      "title": "China’s Diesel Exports Set for 40% Jump in January",
@@ -1226,6 +1226,14 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Commercial Deep Space"
     },
     {
+     "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+     "link": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+     "pubDate": "Tue, 29 Dec 2026 22:41:56 +0000",
+     "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed… The post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space"
+    },
+    {
      "title": "Successful spacewalk complete; replacement coolant pump up and running",
      "link": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
      "pubDate": "Tue, 29 Dec 2026 22:00:53 +0000",
@@ -1250,6 +1258,14 @@ window.INDUSTRY_DATA = {
      "zh": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force"
     },
     {
+     "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
+     "pubDate": "Tue, 29 Dec 2026 17:03:20 +0000",
+     "summary": "The final days of 2026 will see a quiet launch manifest, with only three launches… The post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027"
+    },
+    {
      "title": "Top 5 of 2026: Satcom",
      "link": "https://payloadspace.com/top-5-of-2026-satcom/",
      "pubDate": "Tue, 29 Dec 2026 13:30:00 +0000",
@@ -1258,12 +1274,28 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Satcom"
     },
     {
+     "title": "Avio’s Vega C launches all-Italian radar constellation",
+     "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+     "pubDate": "Mon, 28 Dec 2026 16:38:40 +0000",
+     "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Avio’s Vega C launches all-Italian radar constellation"
+    },
+    {
      "title": "Top 5 of 2026: Nuclear",
      "link": "https://payloadspace.com/top-5-of-2026-nuclear/",
      "pubDate": "Mon, 28 Dec 2026 13:30:00 +0000",
      "summary": "A lunar economy only works if the hardware sent to the Moon can operate for more than 14 days of lunar sunshine at a time. That’s where nuclear power comes in. The post Top 5 of 2026: Nuclear appeared first on Payload .",
      "source": "Payload",
      "zh": "Top 5 of 2026: Nuclear"
+    },
+    {
+     "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+     "link": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+     "pubDate": "Mon, 28 Dec 2026 04:44:00 +0000",
+     "summary": "NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "SLS Short Stack primed for 39B testing ahead of Artemis III"
     },
     {
      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
@@ -1514,6 +1546,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
+     "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+     "pubDate": "Thu, 31 Dec 2026 20:11:10 +0000",
+     "summary": "Article URL: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf Comments URL: https://news.ycombinator.com/item?id=51138194 Points: 10 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]"
+    },
+    {
      "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
      "link": "https://www.techmeme.com/261231/p19#a261231p19",
      "pubDate": "Thu, 31 Dec 2026 15:10:01 -0500",
@@ -1541,15 +1581,23 @@ window.INDUSTRY_DATA = {
      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
      "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
      "pubDate": "Thu, 31 Dec 2026 19:27:22 +0000",
-     "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 23 # Comments: 9",
+     "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 44 # Comments: 18",
      "source": "Hacker News",
      "zh": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation"
+    },
+    {
+     "title": "Humans will walk on the Moon again before HS2 is finished",
+     "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+     "pubDate": "Thu, 31 Dec 2026 19:26:24 +0000",
+     "summary": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 16 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "Humans will walk on the Moon again before HS2 is finished"
     },
     {
      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
      "link": "https://orlp.net/blog/anchorsort/",
      "pubDate": "Thu, 31 Dec 2026 19:20:25 +0000",
-     "summary": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 17 # Comments: 3",
+     "summary": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 34 # Comments: 6",
      "source": "Hacker News",
      "zh": "Anchorsort: Simple Stable In-Place O(n log n) Sorting"
     },
@@ -1573,7 +1621,7 @@ window.INDUSTRY_DATA = {
      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
      "link": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
      "pubDate": "Thu, 31 Dec 2026 19:00:34 +0000",
-     "summary": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 231 # Comments: 142",
+     "summary": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 265 # Comments: 151",
      "source": "Hacker News",
      "zh": "Every new Democrat in the House has campaign money from people at Anthropic"
     },
@@ -1589,7 +1637,7 @@ window.INDUSTRY_DATA = {
      "title": "River-1-Base: 2.66T-parameter open-weight model",
      "link": "https://river.ai/river-1-base",
      "pubDate": "Thu, 31 Dec 2026 18:35:42 +0000",
-     "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 112 # Comments: 23",
+     "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 163 # Comments: 36",
      "source": "Hacker News",
      "zh": "River-1-Base: 2.66T-parameter open-weight model"
     },
@@ -1600,22 +1648,6 @@ window.INDUSTRY_DATA = {
      "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
      "source": "TechCrunch",
      "zh": "Elizabeth Holmes heads into 2027 still fighting her conviction"
-    },
-    {
-     "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
-     "link": "https://packages.ubuntu.com/",
-     "pubDate": "Thu, 31 Dec 2026 18:04:40 +0000",
-     "summary": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 80 # Comments: 31",
-     "source": "Hacker News",
-     "zh": "Packages.ubuntu.com certificate expired on 12/30/2026"
-    },
-    {
-     "title": "Most frontier labs are tracking you, and you cannot stop them",
-     "link": "https://awfulaitools.com/blog",
-     "pubDate": "Thu, 31 Dec 2026 17:22:05 +0000",
-     "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 358 # Comments: 164",
-     "source": "Hacker News",
-     "zh": "Most frontier labs are tracking you, and you cannot stop them"
     },
     {
      "title": "赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词",
@@ -2034,20 +2066,100 @@ window.INDUSTRY_DATA = {
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "2026年美股赢家输家大洗牌，能源股狂飙40%领跑，AI交易退潮、价值股逆袭",
+     "link": "https://wallstreetcn.com/articles/3789347",
+     "pubDate": "Fri, 01 Jan 2027 04:46:08 +0800",
+     "summary": "2026年美股市场以一场剧烈的行业轮动收官。伊朗战争冲击全球能源供应，推动能源股成为全年最大赢家，能源板块涨幅超过40%；医疗保健、必需消费品等防御型板块也表现突出。与之形成鲜明对比的是，通信服务板块成为标普11大板块中唯一全年累跌的板块。 这场行业排名大洗牌的背后，是投资者对AI交易的态度发生变化。随着市场开始质疑巨额AI资本开支的投资回报，加之美联储转向鹰派、通胀和利率压力持续，资金逐渐从高估值成长股转向价值股和防御型资产。2026年，美国价值股大幅跑赢成长股，创下本世纪以来最大的相对领先优势之一。 路透社12月31日的年度行业盘点显示，标普500指数11大板块中，有7个板块全年涨幅超过大",
+     "source": "华尔街见闻",
+     "zh": "2026年美股赢家输家大洗牌，能源股狂飙40%领跑，AI交易退潮、价值股逆袭"
+    },
+    {
+     "title": "2026收官日油价狂飙！布油单日飙升7%，美油大涨近6%，双创五年最大年度涨幅",
+     "link": "https://wallstreetcn.com/articles/3789348",
+     "pubDate": "Fri, 01 Jan 2027 04:46:04 +0800",
+     "summary": "受美国总统特朗普被曝正权衡对伊朗发动新一轮大规模军事打击的消息刺激，全球原油基准价格在2026年全年创下五年来最大年度涨幅。 12月31日截至收盘，WTI 2月原油期货收涨4.51美元，涨幅5.91%，报80.87美元/桶； 布伦特原油日内涨幅一度达7.0%，报90.23美元/桶。 与此同时，欧洲天然气期货价格周四上涨逾4%，全年价格水平接近去年同期的两倍。 据报道，特朗普在周四与以色列记者Barak Ravid的简短通话中表示， 尚未决定是否再次对伊朗动武，称“我不能告诉你。我们还没有作出决定。目前还没有决定。” 伊朗外交部长Abbas Araghchi则强硬回应， 称伊朗已“做好战争准备”",
+     "source": "华尔街见闻",
+     "zh": "2026收官日油价狂飙！布油单日飙升7%，美油大涨近6%，双创五年最大年度涨幅"
+    },
+    {
+     "title": "比特币年内重挫42%，2027年恐难翻身？美联储加息、量子计算威胁挥之不去，渣打将目标价砍半",
+     "link": "https://wallstreetcn.com/articles/3789345",
+     "pubDate": "Fri, 01 Jan 2027 04:45:59 +0800",
+     "summary": "经历了四年来最惨淡的一年后，比特币在2027年可能仍难摆脱低迷走势，美联储加息和量子计算技术的快速突破正成为压制其价格的两大风险。 据路透社12月18日报道，多位分析师和加密货币行业高管预计，宏观经济和网络安全风险将在2027年持续拖累比特币表现。 受美联储加息、AI交易剧烈波动以及量子计算威胁日益加剧等因素影响，比特币2026年以来已累计下跌约42%，势将创下2022年以来最差年度表现。 尽管多位分析师仍预计比特币将在2027年迎来复苏，但华尔街机构已大幅下调此前的乐观预期。 渣打银行将2027年底比特币目标价直接砍半至10万美元，TD Cowen也将同期目标价下调逾三分之一，均明显低于20",
+     "source": "华尔街见闻",
+     "zh": "比特币年内重挫42%，2027年恐难翻身？美联储加息、量子计算威胁挥之不去，渣打将目标价砍半"
+    },
+    {
+     "title": "中国地震台网自动测定：01月01日04时37分在四川甘孜州康定市附近发生4.0级左右地震",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969611496.html",
+     "pubDate": "Fri, 01 Jan 2027 04:43:28 +0800",
+     "summary": "中国地震台网自动测定：01月01日04时37分在四川甘孜州康定市附近（北纬29.92度，东经101.97度）发生4.0级左右地震，最终结果以正式速报为准。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "中国地震台网自动测定：01月01日04时37分在四川甘孜州康定市附近发生4.0级左右地震"
+    },
+    {
+     "title": "美股三大指数集体下跌 纳指跌超1% 国际油价大涨",
+     "link": "https://finance.eastmoney.com/news/1345,202612313969517236.html",
+     "pubDate": "Fri, 01 Jan 2027 04:35:11 +0800",
+     "summary": "美东时间周四，美股三大指数集体下跌，截至发稿，道琼斯指数跌0.94%， 纳斯达克 综合 指数跌1.01%，标普500指数跌0.95%。 航空股走低， 美国航空 、 联合航空 跌超4%， 达美航空 跌超3%。 美股“科技七巨头”普跌， 苹果 股价下跌1.26%， 微软 股价下跌1.89%， 谷歌-C 股价下跌1.10%， 英伟达 股价下跌1.71%， 亚马逊 股价下跌1.27%，Meta股价下跌1.53%， 特斯拉 股价下跌0.42%。 美股矿业及金属股走高， 南方铜业 涨超5%， 泰克资源 涨超4%， 力拓 涨超1%。 国际油价大涨，美、布两油 期货 涨幅均超过6%，消息面上，特朗普正在考虑对",
+     "source": "东方财富股票",
+     "zh": "美股三大指数集体下跌 纳指跌超1% 国际油价大涨"
+    },
+    {
+     "title": "Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback",
+     "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+     "pubDate": "Thu, 31 Dec 2026 20:35:00 GMT",
+     "summary": "The chip maker has been weighed down by concerns over competition and a national security scandal, but Nvidia’s recent moves have given investors reason to be optimistic.",
+     "source": "MarketWatch",
+     "zh": "Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback"
+    },
+    {
+     "title": "涉及Datadog合作伙伴网络的部分账户受到影响",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969611277.html",
+     "pubDate": "Fri, 01 Jan 2027 04:34:39 +0800",
+     "summary": "Datadog发言人表示，由于一名员工的凭证泄露，公司已通知少数合作伙伴，涉及Datadog合作伙伴网络的部分账户受到影响。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "涉及Datadog合作伙伴网络的部分账户受到影响"
+    },
+    {
+     "title": "Datadog发言人表示，由于一名员工的凭证泄露，公司已通知少数合作伙伴，涉及Datadog合作伙伴网络的部分账户受到影响",
+     "link": "https://finance.eastmoney.com/news/11228,202701013969611388.html",
+     "pubDate": "Fri, 01 Jan 2027 04:32:14 +0800",
+     "summary": "Datadog发言人表示，由于一名员工的凭证泄露，公司已通知少数合作伙伴，涉及Datadog合作伙伴网络的部分账户受到影响。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "Datadog发言人表示，由于一名员工的凭证泄露，公司已通知少数合作伙伴，涉及Datadog合作伙伴网络的部分账户受到影响"
+    },
+    {
+     "title": "阿巴斯承诺巴勒斯坦2027年举行总统和立法委员会选举",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969611063.html",
+     "pubDate": "Fri, 01 Jan 2027 04:31:39 +0800",
+     "summary": "据巴勒斯坦方面消息，巴勒斯坦总统阿巴斯当地时间12月31日发表声明，庆祝巴勒斯坦民族解放运动（法塔赫）成立62周年， 并承诺巴勒斯坦将在2027年举行总统选举和立法委员会选举。 声明说，巴勒斯坦将努力创造必要条件，使选举能在包括东耶路撒冷和加沙地带在内的整个巴勒斯坦地区举行。 声明强调，巴勒斯坦解放组织（巴解组织）是巴勒斯坦人民唯一合法代表，应在这一框架内实现民族团结，使巴勒斯坦在“一个国家、一个政府、一套法律、一支合法武装”的治理下实现统一。 声明说，当前首要任务仍是结束巴勒斯坦人民遭受的苦难，确保人道主义援助进入加沙，推动以色列从加沙撤军，并对加沙进行重建。 巴勒斯坦立法委员会选举原定于2",
+     "source": "东方财富股票",
+     "zh": "阿巴斯承诺巴勒斯坦2027年举行总统和立法委员会选举"
+    },
+    {
+     "title": "Copper surges after Trump imposes new tariff",
+     "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+     "pubDate": "Thu, 31 Dec 2026 20:31:21 GMT",
+     "summary": "15% levy on refined metal imports due to take effect from January 1",
+     "source": "Financial Times",
+     "zh": "Copper surges after Trump imposes new tariff"
+    },
+    {
+     "title": "今日数据精选：国补退出，多款手机主动降价；儿童手表强制性国家标准发布",
+     "link": "https://finance.eastmoney.com/news/11219,202701013969611158.html",
+     "pubDate": "Fri, 01 Jan 2027 04:31:04 +0800",
+     "summary": "【宏观经济及政策】 国家统计局：12月服务业景气重返扩张 国家统计局服务业调查中心首席统计师霍丽慧解读2026年12月中国采购经理指数表示，服务业景气重返扩张。服务业商务活动指数为50.2%，比上月上升0.5个百分点，升至扩张区间，服务业市场活跃度有所增强。 从行业看，电信广播电视及卫星传输服务、货币金融服务、保险等行业商务活动指数均位于55.0%以上较高景气区间，业务总量较快增长；零售、 餐饮 、 房地产 等行业商务活动指数低于临界点，市场活跃度不足。（第一财经） 1月1日将迎元旦假期铁路客流最高峰 12月31日，记者从国铁集团获悉，铁路元旦假期运输2026年12月31日启动，至2027年1",
+     "source": "东方财富股票",
+     "zh": "今日数据精选：国补退出，多款手机主动降价；儿童手表强制性国家标准发布"
+    },
+    {
      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
      "pubDate": "Thu, 31 Dec 2026 20:00:00 GMT",
      "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
      "source": "MarketWatch",
      "zh": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?"
-    },
-    {
-     "title": "伦敦股市31日上涨",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969610361.html",
-     "pubDate": "Fri, 01 Jan 2027 03:55:40 +0800",
-     "summary": "英国伦敦股市《金融时报》100种股票平均价格指数12月31日报收于10960.29点，较前一交易日上涨11.66点，涨幅为0.11%。 当天伦敦股市成分股中位于涨幅前五位的个股分别为：矿业公司安托法加斯塔股价上涨6.24%， 嘉能可 公司股价上涨5.42%，英美资源股价上涨4.81%，资源开采和矿产品供应商 力拓 集团股价上涨1.54%，伊萨卡能源公司股价上涨1.28%。 当天伦敦股市成分股中位于跌幅前五位的个股分别为：商用物业公司 土地证券集团 股价下跌1.71%，地产商 英国土地公司 股价下跌1.53%，国际 联合航空 集团股价下跌1.42%，金融投资公司3i集团股价下跌1.41%， 英国",
-     "source": "东方财富股票",
-     "zh": "伦敦股市31日上涨"
     },
     {
      "title": "FDA drug approvals hit a record in 2026 despite internal turmoil",
@@ -2074,22 +2186,6 @@ window.INDUSTRY_DATA = {
      "zh": "Oil and Treasury yields jump as Trump weighs new strikes on Iran"
     },
     {
-     "title": "国际原油期货收盘大涨",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969609952.html",
-     "pubDate": "Fri, 01 Jan 2027 03:37:14 +0800",
-     "summary": "WTI原油 期货 结算价为每桶80.87美元，上涨4.51美元，涨幅5.91%。布伦特原油 期货 结算价为每桶90.33美元，上涨6.01美元，涨幅7.13%。WTI原油 期货 2026年累计上涨超40%，为2021年以来最大涨幅。布伦特原油期货2026年累计上涨超48%，为2021年以来最大涨幅。",
-     "source": "东方财富股票",
-     "zh": "国际原油期货收盘大涨"
-    },
-    {
-     "title": "美国天然气期货2026年累计下跌约27% 创2023年以来最差年度表现",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969609865.html",
-     "pubDate": "Fri, 01 Jan 2027 03:37:14 +0800",
-     "summary": "美国 天然气 期货 2026年累计下跌约27%，创2023年以来最差年度表现。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国天然气期货2026年累计下跌约27% 创2023年以来最差年度表现"
-    },
-    {
      "title": "Starcloud, backed by Nvidia, gets FCC approval for orbital data centers",
      "link": "https://seekingalpha.com/news/4687866-starcloud-backed-by-nvidia-gets-fcc-approval-for-orbital-data-centers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 31 Dec 2026 14:37:07 -0500",
@@ -2098,36 +2194,12 @@ window.INDUSTRY_DATA = {
      "zh": "Starcloud, backed by Nvidia, gets FCC approval for orbital data centers"
     },
     {
-     "title": "WTI原油期货结算价为每桶80.87美元，上涨4.51美元，涨幅5.91%",
-     "link": "https://finance.eastmoney.com/news/11233,202701013969610042.html",
-     "pubDate": "Fri, 01 Jan 2027 03:35:29 +0800",
-     "summary": "WTI原油 期货 结算价为每桶80.87美元，上涨4.51美元，涨幅5.91%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "WTI原油期货结算价为每桶80.87美元，上涨4.51美元，涨幅5.91%"
-    },
-    {
      "title": "After late 2026 defensive rotation, Deutsche turns cautious on CPG valuations",
      "link": "https://seekingalpha.com/news/4687865-after-late-2026-defensive-rotation-deutsche-turns-cautious-on-cpg-valuations?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 31 Dec 2026 14:33:29 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "After late 2026 defensive rotation, Deutsche turns cautious on CPG valuations"
-    },
-    {
-     "title": "中国地震台网自动测定：01月01日03时21分在宁夏固原市原州区附近发生3.8级左右地震",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969609764.html",
-     "pubDate": "Fri, 01 Jan 2027 03:25:18 +0800",
-     "summary": "中国地震台网自动测定：01月01日03时21分在宁夏固原市原州区附近（北纬36.00度，东经106.10度）发生3.8级左右地震，最终结果以正式速报为准。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "中国地震台网自动测定：01月01日03时21分在宁夏固原市原州区附近发生3.8级左右地震"
-    },
-    {
-     "title": "中国地震台网自动测定：01月01日03时21分在宁夏固原市原州区附近（北纬36.00度，东经106.10度）发生3.8级左右地震，最终结果以正式速报为准",
-     "link": "https://finance.eastmoney.com/news/11790,202701013969609631.html",
-     "pubDate": "Fri, 01 Jan 2027 03:23:56 +0800",
-     "summary": "中国地震台网自动测定：01月01日03时21分在宁夏固原市原州区附近（北纬36.00度，东经106.10度）发生3.8级左右地震，最终结果以正式速报为准。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "中国地震台网自动测定：01月01日03时21分在宁夏固原市原州区附近（北纬36.00度，东经106.10度）发生3.8级左右地震，最终结果以正式速报为准"
     },
     {
      "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
@@ -2144,14 +2216,6 @@ window.INDUSTRY_DATA = {
      "summary": "2026 was supposed to be a reset for the housing market. It wasn’t.",
      "source": "MarketWatch",
      "zh": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better."
-    },
-    {
-     "title": "美股三大指数集体下跌 纳指跌超1% 国际油价大涨",
-     "link": "https://finance.eastmoney.com/news/1345,202612313969517236.html",
-     "pubDate": "Fri, 01 Jan 2027 03:17:11 +0800",
-     "summary": "美东时间周四，美股三大指数集体下跌，截至发稿，道琼斯指数跌1.13%， 纳斯达克 综合 指数跌1.38%，标普500指数跌1.22%。 航空股走低， 美国航空 、 联合航空 跌超4%， 达美航空 跌超3%。 美股“科技七巨头”普跌， 苹果 股价下跌1.26%， 微软 股价下跌1.89%， 谷歌-C 股价下跌1.10%， 英伟达 股价下跌1.71%， 亚马逊 股价下跌1.27%，Meta股价下跌1.53%， 特斯拉 股价下跌0.42%。 美股矿业及金属股走高， 南方铜业 涨超5%， 泰克资源 涨超4%， 力拓 涨超1%。 国际油价大涨，美、布两油 期货 涨幅均超过6%，消息面上，特朗普正在考虑对",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数集体下跌 纳指跌超1% 国际油价大涨"
     },
     {
      "title": "Gamma“缓冲垫”消失，美股直面宏观风险，标普跌破7300点或引发年末抛售",
@@ -2210,44 +2274,12 @@ window.INDUSTRY_DATA = {
      "zh": "通胀担忧扼杀“圣诞行情”！美股年末四连跌，创1996年以来最差收官日"
     },
     {
-     "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
-     "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
-     "pubDate": "Thu, 31 Dec 2026 18:01:00 GMT",
-     "summary": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
-     "source": "MarketWatch",
-     "zh": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk"
-    },
-    {
      "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
      "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
      "pubDate": "Thu, 31 Dec 2026 17:37:44 GMT",
      "summary": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
      "source": "CNBC",
      "zh": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades"
-    },
-    {
-     "title": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal",
-     "link": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
-     "pubDate": "Thu, 31 Dec 2026 17:32:38 GMT",
-     "summary": "Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&A law is inapplicable",
-     "source": "Financial Times",
-     "zh": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal"
-    },
-    {
-     "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-     "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-     "pubDate": "Thu, 31 Dec 2026 17:03:21 GMT",
-     "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-     "source": "CNBC",
-     "zh": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says"
-    },
-    {
-     "title": "Energy investing outlook for 2027: Four themes to watch",
-     "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-     "pubDate": "Thu, 31 Dec 2026 17:02:05 GMT",
-     "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
-     "source": "CNBC",
-     "zh": "Energy investing outlook for 2027: Four themes to watch"
     }
    ]
   },

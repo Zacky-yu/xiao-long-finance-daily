@@ -1103,7 +1103,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 19:25:45 +0000",
      "summary": "Moderna may be done paying settlement money to Roivant and Arbutus Biopharma, after an appeals court sided with the global Covid-19 vaccinemaker in a closely watched patent case. A federal appeals court for the federal ...",
      "source": "Endpoints News",
-     "zh": "Moderna wins appeal in patent case against Roivant, Arbutus"
+     "zh": "Moderna 在针对 Roivant、Arbutus 的专利案上诉中获胜"
     },
     {
      "title": "Former HHS spokesperson calls Trump administration 'a joke'",
@@ -1111,7 +1111,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 28 Dec 2026 18:00:22 +0000",
      "summary": "Andrew Nixon, a former spokesperson for President Donald Trump’s health department, went scorched earth in a series of tweets over the weekend criticizing current senior officials. At the center of his frustrations is Stefanie Spear ...",
      "source": "Endpoints News",
-     "zh": "Former HHS spokesperson calls Trump administration 'a joke'"
+     "zh": "前美国卫生与公众服务部发言人称特朗普政府是“一个笑话”"
     }
    ]
   },
@@ -1159,7 +1159,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 31 Dec 2026 15:38:20 +0000",
      "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin ",
      "source": "NASA",
-     "zh": "Artemis III SLS Short Stack Rolls Out"
+     "zh": "Artemis III SLS 短堆栈推出"
     },
     {
      "title": "On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus",
@@ -1183,7 +1183,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 31 Dec 2026 13:00:00 +0000",
      "summary": "Two solar eclipses, a brilliant Mars and Jupiter, two supermoons and meteor showers under dark skies will make 2027 an exceptional year for skywatchers. Here are the dates you need to know.",
      "source": "Space.com",
-     "zh": "15 must-see skywatching events in 2027, from supermoons to the 'eclipse of the century'"
+     "zh": "2027 年 15 个必看的观天事件，从超级月亮到“世纪日食”"
     },
     {
      "title": "Travel through cosmic time with the best astronomy images of 2026",
@@ -1207,7 +1207,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 31 Dec 2026 05:00:00 +0000",
      "summary": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
      "source": "NASA",
-     "zh": "Counting Down to 2027: One"
+     "zh": "2027 年倒计时：一"
     },
     {
      "title": "2026 NASA Engineering & Safety Center Honor Awards",
@@ -1231,7 +1231,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 16:44:32 +0000",
      "summary": "On Dec. 30, 1930, the first-ever photo of the Earth's curvature was taken by a US Army Air Corps balloonist. Here's why it mattered.",
      "source": "Space.com",
-     "zh": "On this day in space! Dec. 30, 1930: US Army balloonist snaps 1st photo of the curvature of the Earth"
+     "zh": "在太空的这一天！ 1930 年 12 月 30 日：美国陆军热气球驾驶员拍摄了第一张地球曲率照片"
     },
     {
      "title": "Top 5 of 2026: Commercial Deep Space",
@@ -1359,7 +1359,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 31 Dec 2026 15:56:54 -0500",
      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
      "source": "BleepingComputer",
-     "zh": "Virginia declares state of emergency over escalating AI cyberattacks"
+     "zh": "弗吉尼亚州因人工智能网络攻击升级而宣布进入紧急状态"
     },
     {
      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -1391,7 +1391,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 31 Dec 2026 09:45:30 -0500",
      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
      "source": "BleepingComputer",
-     "zh": "Zoho confirms data breach after hackers compromise employee accounts"
+     "zh": "Zoho 确认黑客入侵员工账户后数据泄露"
     },
     {
      "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
@@ -1423,7 +1423,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 31 Dec 2026 10:47:21 +0000",
      "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWee",
      "source": "SecurityWeek",
-     "zh": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor"
+     "zh": "其他新闻：Anthropic 挫败网络攻击、价值 10 万美元的 Starlink 黑客攻击、Linux 后门"
     },
     {
      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
@@ -1471,7 +1471,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 31 Dec 2026 08:33:19 +0000",
      "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "US Government Names Crypto Algorithms at Risk From AI Discoveries"
+     "zh": "美国政府称加密算法面临人工智能发现的风险"
     },
     {
      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
@@ -1543,7 +1543,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 14:30:00 GMT",
      "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
      "source": "Dark Reading",
-     "zh": "3 AI Adoption Risks That Can Be Corrected — If You Act Now"
+     "zh": "人工智能采用的 3 个风险是可以纠正的——如果你现在就采取行动"
     },
     {
      "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
@@ -1671,7 +1671,15 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 31 Dec 2026 23:45:18 +0000",
      "summary": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 25 # Comments: 3",
      "source": "Hacker News",
-     "zh": "What Do People Do All Day?"
+     "zh": "人们整天都在做什么？"
+    },
+    {
+     "title": "Grok 5 and River-1-Base",
+     "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+     "pubDate": "Thu, 31 Dec 2026 23:40:31 +0000",
+     "summary": "Article URL: https://simonwillison.net/2026/Dec/31/grok-5-river-1/ Comments URL: https://news.ycombinator.com/item?id=51140320 Points: 8 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Grok 5 and River-1-Base"
     },
     {
      "title": "Grok 5 and River-1-Base",
@@ -1754,14 +1762,6 @@ window.INDUSTRY_DATA = {
      "zh": "Elizabeth Holmes heads into 2027 still fighting her conviction"
     },
     {
-     "title": "赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词",
-     "link": "https://www.tmtpost.com/8259736.html",
-     "pubDate": "Fri, 01 Jan 2027 01:21:18 +0800",
-     "summary": "2027年，人类正在同时进入一个智慧越来越便宜、资本却越来越昂贵的时代。当人工智能开始大规模参与财富的创造，谁将最终拥有这些财富？这里是关于2027的12个重要判断。",
-     "source": "钛媒体",
-     "zh": "赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词"
-    },
-    {
      "title": "日本寿险大减值",
      "link": "https://www.huxiu.com/article/4919000.html?f=rss",
      "pubDate": "Fri, 01 Jan 2027 01:18:25 +0800",
@@ -1800,6 +1800,14 @@ window.INDUSTRY_DATA = {
      "summary": "美国匿名图像讨论版 4chan 修改了其 Global Rule 5 规则，全站限制色情内容。新规则禁止用户在任何板块发布以下图片或视频：其中包含可识别身份的真人，且该人物处于裸体状态或正在进行性行为，且内容具有露骨的色情性质。这项规则同样适用于通过计算机生成的、能识别出具体人物身份的内容（如 Deepfake）。很多人认为这代表着一个时代的结束。",
      "source": "Solidot",
      "zh": "4chan 全站限制色情内容"
+    },
+    {
+     "title": "职业经理人担任 CEO 的企业更可能降低薪水",
+     "link": "https://www.solidot.org/story?sid=86311",
+     "pubDate": "Thu, 31 Dec 2026 23:02:51 +0800",
+     "summary": "马里兰大学研究人员分析美国和丹麦的数据后发现，相比非商科背景，有商科学位的 CEO 更可能降低工资水平和劳动收入份额。在美国，在聘请商科背景管理者五年内，工资水平下降 6%，劳动收入份额下降 5 个百分点；在丹麦，两项指标分别下降了 3% 和 3 个百分点。聘请商科背景管理者的企业，其发展趋势并无特殊之处，且在任命后并未实现更高的产出、投资或就业增长。研究人员证实上述影响具有因果关系，商科背景管理者上任后，企业改变了租金分享（rent-sharing）实践，原因是商科背景管理者将股东价值置于优先地位。",
+     "source": "Solidot",
+     "zh": "职业经理人担任 CEO 的企业更可能降低薪水"
     }
    ]
   },
@@ -2080,6 +2088,14 @@ window.INDUSTRY_DATA = {
      "summary": "How are financial institutions combatting increasingly complex trade-based financial crime?",
      "source": "Finextra",
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
+    },
+    {
+     "title": "跨年夜“突生变局”！交易员火速押注美联储年中前加息三次",
+     "link": "https://futures.eastmoney.com/news/11233,202701013969805573.html",
+     "pubDate": "Fri, 01 Jan 2027 08:10:01 +0800",
+     "summary": "或许鲜有人能预想到，在2027年新年伊始，全球利率市场的紧缩预期便骤然升温…… 在刚刚过去的2026年最后一个交易日，随着中东地缘局势再度引爆油价，利率 期货 交易员大幅上调了对美联储进一步收紧货币政策的押注—— 市场眼下普遍预计，美联储决策者将在2027年上半年加快抗击通胀的步伐，年中前极有可能累计加息三次，每次25个基点。 这一剧烈的预期重定价，彻底打破了部分投资者对新一年政策趋缓的幻想，也标志着华尔街正以一种极具紧迫感的“鹰派姿态”迈入2027年。 芝商所的美联储观察工具显示，利率 期货 市场的交易员最新预计，美联储在6月利率决议后将联邦基金利率目标区间升至4.75%-5%的概率—— 即",
+     "source": "东方财富资讯",
+     "zh": "跨年夜“突生变局”！交易员火速押注美联储年中前加息三次"
     },
     {
      "title": "Trump raises tariff on Canadian cars to 35%",

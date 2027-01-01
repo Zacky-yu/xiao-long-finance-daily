@@ -1,5 +1,5 @@
 {
- "generated_at": "2027/1/1 19:42:15",
+ "generated_at": "2027/1/1 19:51:36",
  "recent_days": 7,
  "industries": [
   {
@@ -97,6 +97,14 @@
      "zh": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models"
     },
     {
+     "title": "这年头具身大模型的就业面，属实有点广了啊…",
+     "link": "https://www.qbitai.com/2026/12/520408.html",
+     "pubDate": "Thu, 31 Dec 2026 08:16:03 +0000",
+     "summary": "模型能力用于新的行业作业任务",
+     "source": "量子位",
+     "zh": "这年头具身大模型的就业面，属实有点广了啊…"
+    },
+    {
      "title": "Meta蔡志鹏新作Robot Learning with Text（RoLT）：VLA时代正式结束",
      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084414&idx=3&sn=c3379fb26a0dac258576adfc2a2a6291",
      "pubDate": "Thu, 31 Dec 2026 16:10:00 +0800",
@@ -121,12 +129,52 @@
      "zh": "灵巧手真进厂造自己了！我们去车间看了看"
     },
     {
+     "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+     "link": "https://www.qbitai.com/2026/12/520409.html",
+     "pubDate": "Thu, 31 Dec 2026 08:08:17 +0000",
+     "summary": "「我们真是一群弱智。」",
+     "source": "量子位",
+     "zh": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞"
+    },
+    {
      "title": "原来，GPU除了训AI，还可以用来种菜、养鱼、烤番茄……",
      "link": "https://zhidx.com/p/625357.html",
      "pubDate": "Thu, 31 Dec 2026 16:07:27 +0800",
      "summary": "智东西 作者 | 江宇 编辑 | 心缘 一颗价值数万美元的英伟达GPU，除了训练大模型、生成视频、编写代码，还能用来干什么？ 有人还想到，用它去烤番茄干。 智东西12月31日报道，据日本农业媒体Mynavi Agriculture 12月24日报道，日本福井县一座总投资约216亿日元（约合人民币8.8亿元）的AI数据中心近日举行开工仪式，首期计划部署96台服务器，最多搭载768颗英伟达B300 GPU。 有意思的是， 这座AI数据中心直接建在了一家番茄农场里 。 ▲日本福井县AI数据中心项目开工仪式现场，身后为番茄大棚和集装箱式数据中心（图源：Mynavi Agriculture） 冬天，GP",
      "source": "智东西",
      "zh": "原来，GPU除了训AI，还可以用来种菜、养鱼、烤番茄……"
+    },
+    {
+     "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+     "link": "https://www.qbitai.com/2026/12/520392.html",
+     "pubDate": "Thu, 31 Dec 2026 07:51:19 +0000",
+     "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
+     "source": "量子位",
+     "zh": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗"
+    },
+    {
+     "title": "清华三兄弟：Skydive还需要更本质的创新",
+     "link": "https://www.qbitai.com/2026/12/520348.html",
+     "pubDate": "Thu, 31 Dec 2026 07:40:32 +0000",
+     "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+     "source": "量子位",
+     "zh": "清华三兄弟：Skydive还需要更本质的创新"
+    },
+    {
+     "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+     "link": "https://www.qbitai.com/2026/12/520322.html",
+     "pubDate": "Thu, 31 Dec 2026 06:30:02 +0000",
+     "summary": "连10后都进命题组了",
+     "source": "量子位",
+     "zh": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！"
+    },
+    {
+     "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+     "link": "https://www.qbitai.com/2026/12/520317.html",
+     "pubDate": "Thu, 31 Dec 2026 05:28:39 +0000",
+     "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+     "source": "量子位",
+     "zh": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」"
     },
     {
      "title": "别再单聊窗口了！AI时代的最后一个工作台已开源，专攻多任务",
@@ -199,54 +247,6 @@
      "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 我一直很讨厌小游戏看广告复活这件事，直到发现了一个 能干大（缺）好（德）事儿 的应用。 智东西12月30日报道，事情还得从我前几天扫荡应用商店说起，那天我看到了一个 用AI快速生成应用和游戏的App ，简洁十分简陋，名字非常魔丸—— 灵珠AI 。 我当时就纳闷了，凭什么叫灵珠AI，不叫魔丸AI，不敢破鼎是吧！ 结果点进去一看，还真有个 专门用来做游戏的智能体，就叫魔丸 。 如果你打开的是网页版灵珠AI的应用广场，就会有一种小时候逛4399小游戏网站的感觉，满屏的小游戏，点开就能玩，移动App的感觉则有点像刷视频。 而且，",
      "source": "智东西",
      "zh": "我用AI创业开发游戏，居然真赚到广告费了"
-    },
-    {
-     "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
-     "link": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
-     "pubDate": "Wed, 30 Dec 2026 10:56:04 +0000",
-     "summary": "An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where it fails. The post What Is an Agent Harness? How It Works, What It Costs and Wher",
-     "source": "MarkTechPost",
-     "zh": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails"
-    },
-    {
-     "title": "AI开始攻克基础科学，国产算力迎来新战场",
-     "link": "https://zhidx.com/p/625197.html",
-     "pubDate": "Wed, 30 Dec 2026 18:40:09 +0800",
-     "summary": "智东西 作者 | 王涵 编辑 | 漠影 一项始于近20年前的科研构想，最终走到了全球高性能计算领域的领奖台。 最近，2026年ACM戈登·贝尔奖揭晓，中国科学技术大学团队联合多家单位凭借 铁钼辅因子电子结构研究 获奖，依托包括全国产十万卡AI超集群 曙光8000 在内的国产高端计算机完成。 这项研究试图借助计算方法，揭示固氮酶如何在常温常压下将空气中的氮气转化为氨，为理解自然固氮机制提供新的依据。 其背后，是一支科研团队近20年的持续探索，也是 国产算力与科学应用不断磨合的过程 。 12月24日，在2026 CCF高性能计算专委算力生态战略研讨会上，2026年ACM戈登·贝尔奖得主、 中国科学",
-     "source": "智东西",
-     "zh": "AI开始攻克基础科学，国产算力迎来新战场"
-    },
-    {
-     "title": "支撑Agent跑起来，推理节点真正比拼什么？海光用两套方案给出答案",
-     "link": "https://zhidx.com/p/624631.html",
-     "pubDate": "Wed, 30 Dec 2026 18:05:50 +0800",
-     "summary": "智东西 作者 | 程茜 编辑 | 漠影 OpenRouter汇总了2025年12月至2026年11月的调用数据发现，过去12个月其总Token消耗量达到3130万亿，同比暴涨25倍。 Token使用量爆发的首要原因，是具备自主能力的智能体走上台前，模型不再局限于单轮文本对话，而是具备规划、调用工具、处理超长上下文的能力。 这样的变化，正在重新定义算力消耗的底层逻辑。 在Agentic时代算力底座这个系列专题中，我们用一条公式概括了智能体时代的资源消耗规律： Token消耗量≈多智能体协同×单智能体资源消耗×单任务执行次数 。 正如前文所述，智能体的核心特点，就是需要持续、反复地推理，其在执行任",
-     "source": "智东西",
-     "zh": "支撑Agent跑起来，推理节点真正比拼什么？海光用两套方案给出答案"
-    },
-    {
-     "title": "回看腾讯会议这一年，我可能低估了每一段录音的价值",
-     "link": "https://zhidx.com/p/624500.html",
-     "pubDate": "Wed, 30 Dec 2026 18:05:22 +0800",
-     "summary": "智东西 作者 | 毕伟豪 编辑｜漠影 如果AI已经能够生成一份近乎完美的会议纪要， 原始录音还有必要留着吗 ？ 放在两年前，我可能会犹豫一下。但放在今天，我的答案是，太有必要了。 临近年底，在准备一些年度盘点选题时，我发现自己 对过去一年采访中那些没能写进稿子里的内容 ，产生了浓厚的兴趣。 比如，一家AI公司对未来技术路线的判断，一名开发者随口提及的产品设想，甚至是某位高管在群访环节对竞争对手的评价。 这些内容放在当时，或许受限于文章篇幅，或许与选题主线关系不大，最终都没有出现在文章里。但放在几个月后的今天，其中一些内容却 可能成为一篇新文章的起点 。 恰好，最近在 梳理腾讯会议这一年的产品更",
-     "source": "智东西",
-     "zh": "回看腾讯会议这一年，我可能低估了每一段录音的价值"
-    },
-    {
-     "title": "AI圈的疯狂预言，可能半年内就要实现了｜对话面壁智能李宇轩",
-     "link": "https://zhidx.com/p/624361.html",
-     "pubDate": "Wed, 30 Dec 2026 14:22:09 +0800",
-     "summary": "智东西 作者 | 江宇 编辑 | 心缘 10天前，硅谷知名投资人Elad Gil的一篇长文引爆硅谷，马斯克、李飞飞等大佬纷纷评论。其中提到的一项关键技术趋势，就是令大模型能力突飞猛进的RSI（递归自我改进，Recursive Self-Improvement）。 智东西12月28日报道，近日，在面壁智能TechDay期间，智东西与 国内RSI领域的一线研究者、面壁智能智能进化首席科学家李宇轩 进行了一场深度对话。 李宇轩的研究方向——RSI，简单来说，就是让AI一代比一代更擅长制造AI。AI研发出更强的AI，后者又具备更强的研发能力，进而以更快的速度造出下一代AI。如此循环往复，智能进化的速度",
-     "source": "智东西",
-     "zh": "AI圈的疯狂预言，可能半年内就要实现了｜对话面壁智能李宇轩"
-    },
-    {
-     "title": "3DGS后处理时代终结！浙大、ETH、微软联手，0.57秒照片直出可仿真3D网格，提速249倍",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084024&idx=3&sn=28dc6df2bd85c1d2b63bd7b7e3a1c50b",
-     "pubDate": "Wed, 30 Dec 2026 12:00:00 +0800",
-     "summary": "无需逐场景优化，TriSplat 将三维重建与仿真资产导出合为一步。",
-     "source": "机器之心",
-     "zh": "3DGS后处理时代终结！浙大、ETH、微软联手，0.57秒照片直出可仿真3D网格，提速249倍"
     }
    ]
   },
@@ -777,6 +777,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands",
+     "link": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installations-as-manufacturing-expands/",
+     "pubDate": "Fri, 01 Jan 2027 11:45:00 +0000",
+     "summary": "India’s solar market surged in 2026, with 35.2 GW installed in the first nine months, driven by utility-scale projects, rooftop PV and rapid domestic manufacturing expansion. However, grid bottlenecks, supply chain constraints and manufacturing overcapacity posed challenges, while energy storage gai",
+     "source": "pv magazine",
+     "zh": "Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands"
+    },
+    {
      "title": "Energy Shifts 2026: Grid fees give German batteries a hard deadline",
      "link": "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-grid-fees-give-german-batteries-a-hard-deadline/",
      "pubDate": "Fri, 01 Jan 2027 10:45:00 +0000",
@@ -815,14 +823,6 @@
      "summary": "South Korean government institution KIND and power producer KOMIPO have become co-owners of Danish developer European Energy’s 130 MW Winton North solar park and 220 MWh battery in Australia. The post South Korean investors buy into Australian solar park with 220 MWh BESS appeared first on pv magazi",
      "source": "pv magazine",
      "zh": "South Korean investors buy into Australian solar park with 220 MWh BESS"
-    },
-    {
-     "title": "Chile grid restrictions could increase renewable curtailment by 20%",
-     "link": "https://www.pv-magazine.com/2027/01/01/chile-grid-restrictions-could-increase-renewable-curtailment-by-20/",
-     "pubDate": "Fri, 01 Jan 2027 07:15:00 +0000",
-     "summary": "New operating measures due to take effect on Jan. 5 could have added 400 GWh to renewable energy curtailment in October and November 2026, while also restricting battery energy storage system (BESS) operations, according to Aurora Energy Research. The post Chile grid restrictions could increase rene",
-     "source": "pv magazine",
-     "zh": "Chile grid restrictions could increase renewable curtailment by 20%"
     },
     {
      "title": "Tesla & BYD Shine in 34% BEV Share European Market — November EV Sales Update",
@@ -1561,12 +1561,28 @@
    "total": 18,
    "items": [
     {
+     "title": "Visa、万事达信用卡，境外盗刷又现",
+     "link": "https://www.huxiu.com/article/4919137.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 19:40:09 +0800",
+     "summary": "本文来自微信公众号： 财联社 ，作者：郭子硕 人在国内，信用卡也在身边，却突然收到境外消费通知。近期，部分持卡人在社交平台反映，名下Visa、万事达信用卡出现非本人发起的境外交易，部分交易被银行风控系统拦截，也有交易成功扣款。 近期境外信用卡盗刷是否明显增多？财联社记者从一家头部网络安全厂商了解到，据其研判，近期信用卡盗刷事件数量未见明显增长。另有一家股份行信用卡业务人士透露，该行近期已就相关情况开展内部核查，暂未发现信用卡盗刷集中出现的情况。 有业内人士建议，国际卡组织进一步加强跨机构风险情报共享，发卡行则可优化境外支付权限的默认设置，考虑默认关闭境外无卡支付功能，由持卡人按需开启。 针对近",
+     "source": "虎嗅",
+     "zh": "Visa、万事达信用卡，境外盗刷又现"
+    },
+    {
      "title": "Best Humidifier for Home, Travel & More (2026)",
      "link": "https://www.wired.com/story/best-humidifiers/",
      "pubDate": "Fri, 01 Jan 2027 11:34:00 +0000",
      "summary": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
      "source": "WIRED",
      "zh": "Best Humidifier for Home, Travel & More (2026)"
+    },
+    {
+     "title": "新年第一天扫地机器人“罢工”，科沃斯回应称正在处理",
+     "link": "https://www.ithome.com/1/050/811.htm",
+     "pubDate": "Fri, 01 Jan 2027 11:24:59 GMT",
+     "summary": "IT之家 1 月 1 日消息，今天（1 月 1 日），有多位网友在社交平台发文称，科沃斯扫地机器人长时间离线，无法正常工作。 根据用户分享的截图，科沃斯官方回应称：“我们正在处理机器人配网不成功、离线的情况 (配网键、AUTO 键无响应)，请您稍晚重新尝试。给您带来的不便，敬请谅解。” 不过也有网友表示，自家的扫地机器人当天可以正常打扫，故障并未覆盖全部设备。从公开反馈看，出现问题的设备多表现为 App 端无法配网、显示离线 ，机身配网键与 AUTO 键无响应。 截至IT之家发稿，科沃斯尚未就此次故障发布正式公告，也未说明具体原因、受影响的机型范围以及预计恢复时间。",
+     "source": "IT之家",
+     "zh": "新年第一天扫地机器人“罢工”，科沃斯回应称正在处理"
     },
     {
      "title": "启境汽车 12 月交付 3128 台：均价超 26.8 万元，GX7 中高配占比超九成",
@@ -1657,14 +1673,6 @@
      "zh": "蔚来李斌发全员信：2026 年营收增速超交付量增速、2027 是关键之年，乐道“全新战略车型”为中大型 SUV 定档 Q2"
     },
     {
-     "title": "华硕、ROG 预热 CES 2027 新品阵容，神秘三风扇显卡在列",
-     "link": "https://www.ithome.com/1/050/804.htm",
-     "pubDate": "Fri, 01 Jan 2027 10:27:19 GMT",
-     "summary": "IT之家 1 月 1 日消息，华硕 (ASUS) 主品牌及旗下游戏电竞子品牌玩家国度 (ROG) 今日发布 CES 2027 展前预热， 各自预热了四款即将发布的新品 。 其中在华硕主品牌部分，四款新品包含 ProArt Z990 主板（左）、迷你主机（左下）；剩下的两款中较大尺寸的（右上）似乎包含多个网口，可能是网络服务器；右下方则是一款三风扇显卡。 从目前的情况来看，英伟达、AMD、英特尔三家都不会在 CES 2027 发布新的消费级 GPU 芯片，因此 该显卡应该基于已推出的 GPU 。 值得注意的是， 该显卡三颗风扇的轴心装饰徽标似乎都是 \"ASUS\" 。根据IT之家的查询，华硕 Pr",
-     "source": "IT之家",
-     "zh": "华硕、ROG 预热 CES 2027 新品阵容，神秘三风扇显卡在列"
-    },
-    {
      "title": "2026年财经年度总结",
      "link": "https://www.williamlong.info/archives/7576.html",
      "pubDate": "Fri, 01 Jan 2027 18:26:10 +0800",
@@ -1711,14 +1719,6 @@
      "summary": "本文来自微信公众号： 华尔街见闻 ，作者：卜淑情，原文标题：《“股王”21次易主、茅台笑到最后！A股2026年度图鉴》 2026年的A股，在最后一个交易日迎来普涨，却很难用一场跨年红包行情概括全年。 这一年，市场经历了从高位冲刺到深度调整的反复拉锯。上证指数年初一度逼近4000点，5月中旬冲上4258.86点，创下十年新高，此后震荡回落；创业板指全年下跌30.47%，创近15年来最大年度跌幅。与此同时，全年成交额首次突破560万亿元，市场交投规模再创新高。 指数表现与交易热度背道而驰，成为2026年A股最鲜明的特征。 截至12月31日，全年上涨的个股仅958只，占比17.15%；超过4600只",
      "source": "虎嗅",
      "zh": "“股王”21次易主、茅台笑到最后，A股2026年度图鉴"
-    },
-    {
-     "title": "跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？",
-     "link": "https://www.huxiu.com/article/4919126.html?f=rss",
-     "pubDate": "Fri, 01 Jan 2027 18:06:58 +0800",
-     "summary": "本文来自微信公众号： 华尔街见闻 ，作者：董静 2026年，标普500指数全年上涨6%，但这条上涨之路远非坦途。全年有八个月收跌，却仍以年度上涨收官，这在标普历史上尚属首次。 拉长时间轴来看，2026年真正主导市场的是三条主线：霍尔木兹海峡关闭引发的史上最大石油供应冲击、沃什执掌的美联储从降息转向加息，以及AI资本开支热潮撞上融资账单。 油价、美联储与AI建设争夺同一笔稀缺的美元，谁需要融资，谁就得付出代价。高盛Tony Pasquariello将其概括为一条“令人不安的真相”：盈利增长非常强劲，但市场失去了为其付费的兴趣，所有十个主要市场都出现了每股收益上升、市盈率下降的局面。摩根士丹利的M",
-     "source": "虎嗅",
-     "zh": "跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？"
     },
     {
      "title": "How to Start (and Keep) a Healthy Habit (2027)",
@@ -2089,6 +2089,14 @@
      "zh": "Leaders and laggards: 5 charts to understand the market in 2026"
     },
     {
+     "title": "2026年A股资金画像：万亿成交常态化 融资退潮 宽基ETF“越跌越买”",
+     "link": "https://stock.eastmoney.com/news/11134,202701013969873858.html",
+     "pubDate": "Fri, 01 Jan 2027 19:31:09 +0800",
+     "summary": "2026年，A股市场走出一轮“抛物线”行情。沪指5月中旬触及4258.86点十年高点，随后在AI叙事降温与全球流动性收紧的共振下深度回撤。与回撤形成鲜明反差的，是流动性的空前扩张，“万亿成交”成为常态。证券时报·数据宝从融资、宽基ETF、龙虎榜三大维度，勾勒2026年资金画像。 融资画像 2026年，A股市场融资余额从2.52万亿元起步，一路攀升至6月末的 3.01万亿元 。随后，融资余额持续回落，最新为21510.17亿元（截至12月30日），处于年内较低水平。融资资金整体呈现 净偿还态势 ，金额合计约3722.60亿元。 一、12个申万一级行业融资偿还额超百亿元 12个申万一级行业遭到融资",
+     "source": "东方财富资讯",
+     "zh": "2026年A股资金画像：万亿成交常态化 融资退潮 宽基ETF“越跌越买”"
+    },
+    {
      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
      "pubDate": "Fri, 01 Jan 2027 11:30:00 GMT",
@@ -2207,14 +2215,6 @@
      "summary": "头部存储厂正押注下一代光刻技术。 据朝鲜日报（ChosunBiz）援引业内人士消息， 三星预计将在2027至2028年追加采购2至3台高数值孔径极紫外（High-NA EUV） 光刻机 ，设备采购总额预估在1.1万亿至1.65万亿韩元 。三星此前已在京畿道华城园区引入一台研发机型， 规划完成工艺、良率与生产效率验证后，在2028年成为全球首家将该设备导入DRAM量产线的芯片制造商 。 与此同时，据TheElec报道，三星的竞争对手 SK海力士 也设定了2028年将High-NA EUV导入DRAM量产的目标 。2025年9月，该公司宣布，已在韩国利川M16晶圆厂安装 阿斯麦 （ASML）量产级",
      "source": "东方财富资讯",
      "zh": "存储巨头押注下一代光刻技术 计划明年将High-NA EUV导入DRAM量产"
-    },
-    {
-     "title": "12家券商发布1月金股：两家热门网安企业上榜 家电龙头最受青睐",
-     "link": "https://stock.eastmoney.com/news/11134,202701013969859144.html",
-     "pubDate": "Fri, 01 Jan 2027 17:01:09 +0800",
-     "summary": "岁末年初，已有 申万宏源 、平安证券、 中信建投 、 国信证券 等12家券商发布1月金股。从发布的个股数量看， 美的集团 获得4家券商青睐 （ 申万宏源 、 太平洋 证券、 西部证券 、爱建证券）， 贵州茅台 、 桐昆股份 、 深信服 、 海螺水泥 、 吉利汽车 、 海康威视 、 中航沈飞 、 北方华创 、 山西汾酒 、 恒立液压 、锦江饭店、 石头科技 分别获两家券商推荐。 美的集团 股价2026年全年上涨27.45%，并触及 历史新高 。业绩上，2026年前三季度，公司实现营收3690.87亿元，同比+1.20%，实现归母净利润413.93亿元，同比+9.27%，扣非归母净利润为287.8",
-     "source": "东方财富资讯",
-     "zh": "12家券商发布1月金股：两家热门网安企业上榜 家电龙头最受青睐"
     },
     {
      "title": "SmartStop Self Storage REIT declares $0.1333 dividend",

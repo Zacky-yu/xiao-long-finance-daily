@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2027/1/1 18:57:29",
+ "generated_at": "2027/1/1 19:11:48",
  "recent_days": 7,
  "industries": [
   {
@@ -626,6 +626,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Nio CEO warns of harsher 2027 competition in New Year letter, calls smart EVs largest physical AI product",
+     "link": "https://cnevpost.com/2027/01/01/nio-ceo-harsher-2027-competition-evs-physical-ai/?ref=rss",
+     "pubDate": "Fri, 01 Jan 2027 11:00:18 +0000",
+     "summary": "The third-generation Nio ES6 will launch in 2027, and Onvo will roll out a new SUV in the second quarter of 2027. Read the full article on CnEVPost .",
+     "source": "CnEVPost",
+     "zh": "Nio CEO warns of harsher 2027 competition in New Year letter, calls smart EVs largest physical AI product"
+    },
+    {
      "title": "Geely Auto sells 262,632 cars in December, sets 2027 sales target at 3.5 million",
      "link": "https://cnevpost.com/2027/01/01/geely-sales-dec-2026-sets-2027-sales-target/?ref=rss",
      "pubDate": "Fri, 01 Jan 2027 10:25:53 +0000",
@@ -664,14 +672,6 @@ window.INDUSTRY_DATA = {
      "summary": "This marks HIMA's seventh consecutive month of year-on-year delivery declines, with the drop widening from November. Read the full article on CnEVPost .",
      "source": "CnEVPost",
      "zh": "Huawei-led HIMA delivers 38,930 cars in December, down over 56% year-on-year"
-    },
-    {
-     "title": "Nio delivers 35,581 cars in December, beating Q4 guidance upper end",
-     "link": "https://cnevpost.com/2027/01/01/nio-deliveries-dec-2026/?ref=rss",
-     "pubDate": "Fri, 01 Jan 2027 04:48:50 +0000",
-     "summary": "Nio Inc delivered 104,150 vehicles in the fourth quarter, exceeding the upper end of its previous guidance range of 101,000 to 104,000 units. Read the full article on CnEVPost .",
-     "source": "CnEVPost",
-     "zh": "Nio delivers 35,581 cars in December, beating Q4 guidance upper end"
     },
     {
      "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
@@ -1562,6 +1562,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "阿维塔 12 月交付 7277 辆，2026 全年约 79726 辆",
+     "link": "https://www.ithome.com/1/050/808.htm",
+     "pubDate": "Fri, 01 Jan 2027 11:08:46 GMT",
+     "summary": "IT之家 1 月 1 日消息，阿维塔 2026 年 12 月全系交付 7277 辆，环比微增约 2%。同时，阿维塔还提到海外销量同比翻番，但并未披露海外销量的具体数值。另外，阿维塔泰国工厂将于 2027 年投产。 将 12 月数据与已公布的 1-11 月度数据（72449 辆）合并，阿维塔 2026 年全年累计交付约 79726 辆。对比 2025 年全年的 122702 辆，同比下滑约 35%。年初阿维塔定下的全年销量目标为 22 万辆，按此推算完成率约 36%。",
+     "source": "IT之家",
+     "zh": "阿维塔 12 月交付 7277 辆，2026 全年约 79726 辆"
+    },
+    {
+     "title": "A draft for China&apos;s new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press)",
+     "link": "https://www.techmeme.com/270101/p6#a270101p6",
+     "pubDate": "Fri, 01 Jan 2027 06:00:59 -0500",
+     "summary": "Huizhong Wu / Associated Press : A draft for China's new AI law says &ldquo;critical AI&rdquo;, or systems that serve a foundational role across multiple industries, will be controlled by the government &nbsp; &mdash;&nbsp; China released a draft proposal Friday for a new comprehensive law addressin",
+     "source": "Techmeme",
+     "zh": "A draft for China&apos;s new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press)"
+    },
+    {
+     "title": "原道首款耳夹式耳机 OriG Clip 日常价 259 元，1 月 6 日 20:00 开售",
+     "link": "https://www.ithome.com/1/050/806.htm",
+     "pubDate": "Fri, 01 Jan 2027 10:56:25 GMT",
+     "summary": "IT之家 1 月 1 日消息，原道 (NICEHCK) 昨日确认，其首款耳夹式耳机 OriG Clip 即将以 259 元的日常价于 1 月 6 日 20:00 开始销售。 OriG Clip 可选月光白 / 暗夜黑 / 星云紫 3 种配色。其 采用 11mm 双磁钛球顶动圈单元 ，搭载灵犀定向聚音系统，支持 360° 全景环绕空间音频， 配备四麦克风 AI 通话降噪 。 这款耳机物理上采用广域五点分压设计，立体浮雕的羽毛纹理提升固定摩擦力；C 型桥架内嵌 0.5mm 钛丝，适当延长以扩大耳型适配面； 具备 IPX5 生活防水 ，可湿手触控；支持左右声道智能切换。 其支持蓝牙 6.0 协议，支",
+     "source": "IT之家",
+     "zh": "原道首款耳夹式耳机 OriG Clip 日常价 259 元，1 月 6 日 20:00 开售"
+    },
+    {
      "title": "智能体卖的是结果，还是账期？",
      "link": "https://www.huxiu.com/article/4919133.html?f=rss",
      "pubDate": "Fri, 01 Jan 2027 18:45:43 +0800",
@@ -1578,12 +1602,12 @@ window.INDUSTRY_DATA = {
      "zh": "The 17 Best EVs Coming in 2027"
     },
     {
-     "title": "蔚来李斌发全员信：预计 2027 年 Q4 纯电渗透率有机会突破三分之二",
+     "title": "蔚来李斌发全员信：2026 年营收增速超交付量增速、2027 是关键之年，乐道“全新战略车型”为中大型 SUV 定档 Q2",
      "link": "https://www.ithome.com/1/050/805.htm",
      "pubDate": "Fri, 01 Jan 2027 10:29:52 GMT",
-     "summary": "IT之家 1 月 1 日消息，蔚来创始人、董事长兼 CEO 李斌今日发布 2027 年元旦全员信。他判断：2027 年第四季度，纯电车型在新车市场的渗透率“有机会突破三分之二”。 李斌在 2026 年 12 月 30 日就已表达过同一预测，当时表述为“接近三分之二”，此次全员信中措辞调整为“有机会突破”。 蔚来同日公布的交付数据显示，蔚来、乐道、firefly 萤火虫三品牌全年共交付 404451 台，同比增长 24.1%，创历史新高；其中蔚来品牌 233541 台，乐道 93720 台，萤火虫 77190 台（同比增长 95.8%）。 李斌在信中披露，公司营收增速超过交付量增速，毛利总额增速",
+     "summary": "IT之家 1 月 1 日消息，蔚来创始人、董事长兼 CEO 李斌今日发布 2027 年元旦全员信。他判断：到 2027 年第四季度，纯电车型在新车市场的渗透率“有机会突破三分之二”。 李斌在 2026 年 12 月 30 日就已表达过同一预测，当时表述为“接近三分之二”，此次全员信中措辞调整为“有机会突破”。 蔚来同日公布的交付数据显示，蔚来、乐道、firefly 萤火虫三品牌全年共交付 404451 台，同比增长 24.1%，创历史新高；其中蔚来品牌 233541 台，乐道 93720 台，萤火虫 77190 台（同比增长 95.8%）。 李斌在信中披露，公司营收增速超过交付量增速，毛利总额",
      "source": "IT之家",
-     "zh": "蔚来李斌发全员信：预计 2027 年 Q4 纯电渗透率有机会突破三分之二"
+     "zh": "蔚来李斌发全员信：2026 年营收增速超交付量增速、2027 是关键之年，乐道“全新战略车型”为中大型 SUV 定档 Q2"
     },
     {
      "title": "华硕、ROG 预热 CES 2027 新品阵容，神秘三风扇显卡在列",
@@ -1674,14 +1698,6 @@ window.INDUSTRY_DATA = {
      "zh": "2026年，黄金白银史诗级暴跌"
     },
     {
-     "title": "打响公版大战：“推理女王”阿加莎《无人生还》《东方快车谋杀案》等作品今日起进入中国大陆公版领域，40 余家出版机构争相入局",
-     "link": "https://www.ithome.com/1/050/800.htm",
-     "pubDate": "Fri, 01 Jan 2027 10:04:05 GMT",
-     "summary": "IT之家 1 月 1 日消息，2027 年 1 月 1 日零点起，阿加莎 · 克里斯蒂独立创作的作品正式进入中国大陆公版领域。 依据中国著作权法“作者终身加死后 50 年、止于第 50 年 12 月 31 日”的保护期规则，1976 年 1 月 12 日去世的阿加莎，其作品著作权于 2026 年 12 月 31 日届满，从元旦起任何出版社均可自行组织翻译、出版，无须再向版权方购买授权。 出版界早已为这场“阿婆公版大战”做足准备。据《出版人》、北京青年报等报道，不完全统计显示，已有 40 余家出版机构计划加入这场竞争，包括人民文学出版社、作家出版社、上海译文出版社、译林出版社，以及九久读书人、读",
-     "source": "IT之家",
-     "zh": "打响公版大战：“推理女王”阿加莎《无人生还》《东方快车谋杀案》等作品今日起进入中国大陆公版领域，40 余家出版机构争相入局"
-    },
-    {
      "title": "How to Start (and Keep) a Healthy Habit (2027)",
      "link": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
      "pubDate": "Fri, 01 Jan 2027 10:00:00 +0000",
@@ -1690,12 +1706,12 @@ window.INDUSTRY_DATA = {
      "zh": "How to Start (and Keep) a Healthy Habit (2027)"
     },
     {
-     "title": "五菱星光 M 七座插混 MPV 官宣，本月中旬预售",
-     "link": "https://www.ithome.com/1/050/799.htm",
-     "pubDate": "Fri, 01 Jan 2027 09:59:59 GMT",
-     "summary": "IT之家 1 月 1 日消息，五菱银标今日宣布星光 M 正式亮相，并确认该车将于 2027 年 1 月中旬开启预售；官方给出的定位是“为家而来的移动大开间”。 星光 M 定位中大型插混 MPV，采用 2+2+3 七座布局，长宽高为 5150×1920×1800（1820）mm， 轴距 3000mm 。 外观延续星光家族设计，前脸为封闭式，上部是一条贯穿式灯带，配大尺寸横向镀铬格栅与主动进气格栅。车侧为平直 MPV 轮廓，配侧滑门与传统物理门把手，车尾为贯穿式尾灯。 座舱为 2+2+3 布局，第二排是两张带腿托与独立扶手的 独立座椅 ，高配版本有望支持零重力姿态；二排提供吸顶娱乐屏、车载冷暖冰箱",
-     "source": "IT之家",
-     "zh": "五菱星光 M 七座插混 MPV 官宣，本月中旬预售"
+     "title": "Welp, my thesis problem is probably solved now",
+     "link": "https://juliptic.github.io/posts/2026/12/welp/",
+     "pubDate": "Fri, 01 Jan 2027 09:35:36 +0000",
+     "summary": "Article URL: https://juliptic.github.io/posts/2026/12/welp/ Comments URL: https://news.ycombinator.com/item?id=51144680 Points: 47 # Comments: 43",
+     "source": "Hacker News",
+     "zh": "Welp, my thesis problem is probably solved now"
     },
     {
      "title": "从「中国科技大航海」到「智能涌现·价值考验」",
@@ -1712,6 +1728,14 @@ window.INDUSTRY_DATA = {
      "summary": "从内蒙古出发，传统煤炭央企加快转型。",
      "source": "钛媒体",
      "zh": "23.5亿元落子内蒙古，中国中煤织起煤、路、电、新能源一体化棋局。"
+    },
+    {
+     "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+     "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+     "pubDate": "Fri, 01 Jan 2027 08:13:18 +0000",
+     "summary": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 65 # Comments: 17",
+     "source": "Hacker News",
+     "zh": "A toy phone sold on Amazon had a hidden program in it to check in and send texts"
     },
     {
      "title": "日本站本土店消费税新规后，我的店铺还能怎么合规运营？",
@@ -1770,36 +1794,12 @@ window.INDUSTRY_DATA = {
      "zh": "肯尼亚M-Pesa接入后投放CPA反而涨了，该怎么判断？"
     },
     {
-     "title": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)",
-     "link": "https://www.techmeme.com/270101/p3#a270101p3",
-     "pubDate": "Fri, 01 Jan 2027 01:55:04 -0500",
-     "summary": "Collin Binkley / Associated Press : Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years &nbsp; &mdash;&nbsp; President Donald Trump has signed a bill that will ban Chinese vehicles from the U",
-     "source": "Techmeme",
-     "zh": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)"
-    },
-    {
-     "title": "造车新势力晒2026年成绩单，集体押注新一年海外市场增长",
-     "link": "https://www.tmtpost.com/8260083.html",
-     "pubDate": "Fri, 01 Jan 2027 14:39:11 +0800",
-     "summary": "造车新势力晒2026年成绩单，集体押注新一年海外市场增长",
-     "source": "钛媒体",
-     "zh": "造车新势力晒2026年成绩单，集体押注新一年海外市场增长"
-    },
-    {
-     "title": "30% Off Canon Promo Codes | January 2026",
-     "link": "https://www.wired.com/story/canon-promo-code/",
-     "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000",
-     "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.",
-     "source": "WIRED",
-     "zh": "30% Off Canon Promo Codes | January 2026"
-    },
-    {
-     "title": "Columbia Promo Codes: 15% Off | January 2027",
-     "link": "https://www.wired.com/story/columbia-promo-code/",
-     "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000",
-     "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
-     "source": "WIRED",
-     "zh": "Columbia Promo Codes: 15% Off | January 2027"
+     "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+     "link": "https://github.com/openai/codex/issues/71902",
+     "pubDate": "Fri, 01 Jan 2027 07:21:10 +0000",
+     "summary": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 374 # Comments: 82",
+     "source": "Hacker News",
+     "zh": "Codex Desktop sends raw Git diffs to analytics with analytics disabled"
     }
    ]
   },
@@ -1954,6 +1954,14 @@ window.INDUSTRY_DATA = {
      "zh": "5 free diagnostic apps any PC owner can use"
     },
     {
+     "title": "From Paris to the Grand Canyon, this reader has photographed whatever catches his eye for 66 years",
+     "link": "https://www.dpreview.com/articles/from-paris-to-the-grand-canyon-this-reader-has-photographed-whatever-catches-his-eye-for-66-years/",
+     "pubDate": "Thu, 31 Dec 2026 16:07:40 +0000",
+     "summary": "Community member BratPix got his start with a Kodak Brownie Flash at age 10. Now he shares the Sony and Nikon gear he carries, from weddings to U.S. national parks.",
+     "source": "DPReview",
+     "zh": "From Paris to the Grand Canyon, this reader has photographed whatever catches his eye for 66 years"
+    },
+    {
      "title": "This Hollywood actress helped pave the way for Wi-Fi and Bluetooth",
      "link": "https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth/",
      "pubDate": "Thu, 31 Dec 2026 15:45:00 +0000",
@@ -1984,6 +1992,14 @@ window.INDUSTRY_DATA = {
      "summary": "The economic climate and the launch of the MacBook Neo made 2026 a terrible time to debut Googlebooks.",
      "source": "Engadget",
      "zh": "Google picked the wrong year to try premium laptops again"
+    },
+    {
+     "title": "Looking for something to do? Try watching a documentary about photography",
+     "link": "https://www.dpreview.com/opinion/looking-for-something-to-do-try-watching-a-documentary-about-photography/",
+     "pubDate": "Thu, 31 Dec 2026 13:00:00 +0000",
+     "summary": "Many of our picks are available to watch for free.",
+     "source": "DPReview",
+     "zh": "Looking for something to do? Try watching a documentary about photography"
     },
     {
      "title": "新玩意 258｜少数派的编辑们最近买了啥？",
@@ -2032,22 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。 查看全文",
      "source": "少数派",
      "zh": "派早报：阿里巴巴推出 Qwen 系列新款模型等"
-    },
-    {
-     "title": "Gmail for Android gets big M3 Expressive settings redesign",
-     "link": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android/",
-     "pubDate": "Wed, 30 Dec 2026 22:03:04 +0000",
-     "summary": "A quality-of-life update to Gmail for Android redesigns settings with Material 3 Expressive for a more streamlined and user-friendly experience. more…",
-     "source": "9to5Google",
-     "zh": "Gmail for Android gets big M3 Expressive settings redesign"
-    },
-    {
-     "title": "Motorola Razr Flex 27 case leak raises questions about Qi2 accessory fit",
-     "link": "https://www.androidauthority.com/motorola-razr-flex-case-leak-3751127/",
-     "pubDate": "Wed, 30 Dec 2026 21:24:43 +0000",
-     "summary": "The especially short size of the device poses a problem.",
-     "source": "Android Authority",
-     "zh": "Motorola Razr Flex 27 case leak raises questions about Qi2 accessory fit"
     }
    ]
   },
@@ -2082,6 +2082,54 @@ window.INDUSTRY_DATA = {
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "飞捷科思完成股改，同期获数亿元A2轮融资",
+     "link": "https://finance.eastmoney.com/news/1416,202701013969868620.html",
+     "pubDate": "Fri, 01 Jan 2027 19:01:17 +0800",
+     "summary": "中经记者杨让晨上海报道 2027年1月1日，《中国经营报》记者从 物理AI 企业飞捷科思方面获悉，公司已完成数亿元A2轮融资，同时完成股份制改造，公司名称正式变更为飞捷科思智能科技（上海）股份有限公司。 据了解，本轮融资由优势未来、嘉荣基金、踊跃资本、国沃资本、亚昌投资、硅港资本、银盛泰资本等机构参与。其中，优势未来、踊跃资本、硅港资本为老股东追加投资。本轮募集资金将主要用于核心技术研发、产业合作拓展及商业化应用。 值得注意的是，自2026年年初完成Pre-A1轮融资以来，飞捷科思在一年内已累计完成5轮融资。 相关资料显示，飞捷科思主要聚焦 物理AI 底层技术研发，依托自研的Fysics可微分",
+     "source": "东方财富股票",
+     "zh": "飞捷科思完成股改，同期获数亿元A2轮融资"
+    },
+    {
+     "title": "伊朗否认向古巴提供无人机和进攻性武器",
+     "link": "https://finance.eastmoney.com/news/11790,202701013969868256.html",
+     "pubDate": "Fri, 01 Jan 2027 19:00:15 +0800",
+     "summary": "伊朗外交部发言人巴加埃2026年12月31日接受伊朗伊斯兰共和国广播电视台采访时，否认有关伊朗向古巴提供 无人机 和进攻性武器的说法，称相关指控“完全是谎言”。 巴加埃表示，以色列向美国散布虚假信息，美方重复这些谎言，并以此作为袭击古巴的借口。这一借口毫无国际法依据，实质上是在为侵略行径和罪行辩护。 巴加埃说，古巴长期遭受严厉制裁，古巴人民所追求的是自主决定本国政治和经济制度的权利。他还批评部分欧洲国家对美国袭击古巴的行为袖手旁观。（ 新华网 ） （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "伊朗否认向古巴提供无人机和进攻性武器"
+    },
+    {
+     "title": "幻方招聘刷屏！百亿量化私募2026年净增近650人，追求极致人才密度、AI杠杆、研究“品味”，量化私募“抢人”策略变了",
+     "link": "https://fund.eastmoney.com/news/11065,202701013969869045.html",
+     "pubDate": "Fri, 01 Jan 2027 18:58:40 +0800",
+     "summary": "【导读】AI正在重新定义“谁值钱” 超额收益萎缩、技术迭代加速，量化私募的人才争夺战却愈发白热化。 近期，幻方量化一则招聘刷屏：投研、数据分析、战略研究及人力、财务、市场等岗位，上海、杭州、北京三地同步在招，955工作制、提供六险一金与全球培训体系等福利。 量化“一哥”也下场抢人，量化私募在2026年的招聘节奏明显加快。私募排排网数据显示，截至2026年11月底，国内存续的7114家证券类私募员工合计7.12万人，比年初净增2715人（不含年内新备案私募）；其中 百亿量化私募净增646人，占全行业净增量约24%，断层领跑 。75家百亿量化私募中近九成实现人员净增长。 多家受访量化私募表示，20",
+     "source": "东方财富股票",
+     "zh": "幻方招聘刷屏！百亿量化私募2026年净增近650人，追求极致人才密度、AI杠杆、研究“品味”，量化私募“抢人”策略变了"
+    },
+    {
+     "title": "2027年1月全国自然灾害风险形势发布",
+     "link": "https://finance.eastmoney.com/news/11790,202701013969868192.html",
+     "pubDate": "Fri, 01 Jan 2027 18:58:00 +0800",
+     "summary": "近日，国家防灾减灾救灾委员会办公室、应急管理部会同自然资源部、水利部、农业农村部、中国气象局、国家能源局、国家林草局等部门召开会商会，对2027年1月全国自然灾害风险形势进行会商研判。 综合 分析认为，1月份，东北、西北和内蒙古等部分地区阶段性雪灾风险高，华东、华中、西南、华南等部分地区阶段性低温雨雪冰冻灾害风险较高；广东、四川、云南局地森林火险等级高；华东、中南、西南、西北等部分地区地质灾害风险较高；西南部分地区可能出现阶段性干旱。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "2027年1月全国自然灾害风险形势发布"
+    },
+    {
+     "title": "丰田印度2026年总销量同比增长1%，达到391308辆",
+     "link": "https://finance.eastmoney.com/news/1354,202701013969868719.html",
+     "pubDate": "Fri, 01 Jan 2027 18:54:21 +0800",
+     "summary": "丰田印度2026年总销量同比增长1%，达到391308辆。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "丰田印度2026年总销量同比增长1%，达到391308辆"
+    },
+    {
+     "title": "印度Nifty 50指数收盘下跌0.14%，报25275.50点",
+     "link": "https://stock.eastmoney.com/news/1439,202701013969868890.html",
+     "pubDate": "Fri, 01 Jan 2027 18:52:23 +0800",
+     "summary": "1月1日，印度Nifty 50指数收盘下跌0.14%，报25275.50点；印度Sensex指数下跌0.12%，报82154.55点。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "印度Nifty 50指数收盘下跌0.14%，报25275.50点"
+    },
+    {
      "title": "美国加征关税，但高库存或抑制进口、令上半年伦铜承压",
      "link": "https://wallstreetcn.com/articles/3789357",
      "pubDate": "Fri, 01 Jan 2027 18:48:05 +0800",
@@ -2090,12 +2138,12 @@ window.INDUSTRY_DATA = {
      "zh": "美国加征关税，但高库存或抑制进口、令上半年伦铜承压"
     },
     {
-     "title": "Anthropic致歉，承认隐私保护和反欺诈失误",
-     "link": "http://www.eeo.com.cn/2027/0101/1149322.shtml",
-     "pubDate": "Fri, 01 Jan 2027 18:26:11 +0800",
-     "summary": "据财联社报道，Anthropic首席技术官Rahul Patil就公司近期披露的两起用户隐私事件公开发文道歉，承认在隐私保护和反欺诈系统方面存在失误，并承诺在未来数周内采取一系列整改措施。 他坦言，公司未能达到应有标准：过去一周披露了两起隐私事件，而用户很可能在收到公司直接通报之前已从其他渠道获悉，且公司在沟通上“太慢了”。为此，他列出了接下来几天到几周内用户可以期待的举措：公司将公布一套原则，明确公司在用户...",
-     "source": "经济观察网",
-     "zh": "Anthropic致歉，承认隐私保护和反欺诈失误"
+     "title": "2026年上市公司买私募规模同比翻倍 哪些私募更入眼？",
+     "link": "https://simujigou.eastmoney.com/news/11065,202701013969866556.html",
+     "pubDate": "Fri, 01 Jan 2027 18:27:19 +0800",
+     "summary": "2026年，上市公司认购私募产品的热度明显上升，共有10家上市公司认购15家私募管理人旗下的16只私募证券产品，合计认购金额达 19.84亿元 ，较2025年的9.68亿元增长 104.96% 。 百亿私募是上市公司的主要选择。2026年，上市公司认购5家百亿私募旗下5只产品，合计12.80亿元，占认购总额的 64.52% 。 业内人士表示，上市公司认购私募的相关资金多为闲置资金，通常更看重现金管理和风险收益的稳定性，因此偏好波动较小的产品；部分公司也会配置指数增强等权益类策略。 由于相关投资需要履行内部审批和信息披露程序，上市公司对合规管理、风险控制及投后沟通要求较高，运营体系相对成熟的百亿",
+     "source": "东方财富资讯",
+     "zh": "2026年上市公司买私募规模同比翻倍 哪些私募更入眼？"
     },
     {
      "title": "NIO December deliveries rise 3.7% M/M, full-year total climbs 24.1%",
@@ -2106,12 +2154,36 @@ window.INDUSTRY_DATA = {
      "zh": "NIO December deliveries rise 3.7% M/M, full-year total climbs 24.1%"
     },
     {
-     "title": "Gucci母公司一年扔掉15.7万件包和鞋，宁可销毁也不打折",
-     "link": "http://www.eeo.com.cn/2027/0101/1149260.shtml",
-     "pubDate": "Fri, 01 Jan 2027 17:26:12 +0800",
-     "summary": "Gucci母公司开云集团（Kering）在2025年丢弃了15.7万件包袋和鞋子，价值数千万美元。 据中新经纬援引路透社2026年12月31日消息，Gucci母公司开云集团首次公开披露未售库存的浪费规模：2025年，该公司丢弃了超过15万件手提包、鞋子和其他奢侈品，估计零售价值高达数千万美元。 根据欧盟新规要求提交的报告显示，这家法国奢侈品集团表示，已将157000件产品送去回收，其中包括53600件手提包、钱包和其他皮革制品，67...",
-     "source": "经济观察网",
-     "zh": "Gucci母公司一年扔掉15.7万件包和鞋，宁可销毁也不打折"
+     "title": "冲上热搜！比亚迪电子一执行董事被刑拘",
+     "link": "https://hk.eastmoney.com/news/11223,202701013969861883.html",
+     "pubDate": "Fri, 01 Jan 2027 17:44:57 +0800",
+     "summary": "2026年12月31日晚， 比亚迪电子 公告称，董事会获悉，公司执行董事、提名委员会成员、战略及可持续发展委员会成员 江向荣目前被公安机关刑事拘留 。 随后，话题“ 比亚迪电子 执行董事江向荣被刑拘”，冲上 微博 科技热搜榜。 来源： 微博 比亚迪电子 公告显示，有关部门正进行调查，而江向荣将就该事宜寻求法律意见。根据董事会可得的资料， 相关指称事项不涉及上市公司及其任何附属公司 ，也与公司运营、业务活动或财务事务无关。董事会预计该事项不会对公司运营或财务状况产生重大不利影响。 比亚迪 电子 称，鉴于江向荣因刑事拘留无法履行相关职务职责，董事会于2026年12月31日决议， 暂停江向荣作为公司",
+     "source": "东方财富资讯",
+     "zh": "冲上热搜！比亚迪电子一执行董事被刑拘"
+    },
+    {
+     "title": "白宫超级智能协议落地 美头部AI企业引入第三方监管机构 OpenAI、Anthropic、Meta在列",
+     "link": "https://stock.eastmoney.com/news/1416,202701013969859632.html",
+     "pubDate": "Fri, 01 Jan 2027 17:09:00 +0800",
+     "summary": "据Semafor报道，当地时间周四，美国国家情报总监杰伊克莱顿（Jay Clayton）透露，OpenAI、 Anthropic 、Meta等头部科技企业，已经聘请第三方独立机构开展AI安全监督。这是它们今年早些时候与白宫签署一份非约束性协议的配套举措。 作为白宫《超级智能协议》签署方，这些企业还按要求设立了内部安全保障团队，并成立独立的董事会层级委员会，监督内部管控机制，在12月31日的截止日前完成相关安排。 谷歌、 SpaceX 、 英伟达 ，以及后续加入的 亚马逊 、 微软 等企业代表，同样签署了这份协议。 报道称，在截止日前搭建完外部监督机制，有助于美国政府传递一个信号： AI企业可以",
+     "source": "东方财富资讯",
+     "zh": "白宫超级智能协议落地 美头部AI企业引入第三方监管机构 OpenAI、Anthropic、Meta在列"
+    },
+    {
+     "title": "存储巨头押注下一代光刻技术 计划明年将High-NA EUV导入DRAM量产",
+     "link": "https://finance.eastmoney.com/news/1355,202701013969859294.html",
+     "pubDate": "Fri, 01 Jan 2027 17:05:44 +0800",
+     "summary": "头部存储厂正押注下一代光刻技术。 据朝鲜日报（ChosunBiz）援引业内人士消息， 三星预计将在2027至2028年追加采购2至3台高数值孔径极紫外（High-NA EUV） 光刻机 ，设备采购总额预估在1.1万亿至1.65万亿韩元 。三星此前已在京畿道华城园区引入一台研发机型， 规划完成工艺、良率与生产效率验证后，在2028年成为全球首家将该设备导入DRAM量产线的芯片制造商 。 与此同时，据TheElec报道，三星的竞争对手 SK海力士 也设定了2028年将High-NA EUV导入DRAM量产的目标 。2025年9月，该公司宣布，已在韩国利川M16晶圆厂安装 阿斯麦 （ASML）量产级",
+     "source": "东方财富资讯",
+     "zh": "存储巨头押注下一代光刻技术 计划明年将High-NA EUV导入DRAM量产"
+    },
+    {
+     "title": "12家券商发布1月金股：两家热门网安企业上榜 家电龙头最受青睐",
+     "link": "https://stock.eastmoney.com/news/11134,202701013969859144.html",
+     "pubDate": "Fri, 01 Jan 2027 17:01:09 +0800",
+     "summary": "岁末年初，已有 申万宏源 、平安证券、 中信建投 、 国信证券 等12家券商发布1月金股。从发布的个股数量看， 美的集团 获得4家券商青睐 （ 申万宏源 、 太平洋 证券、 西部证券 、爱建证券）， 贵州茅台 、 桐昆股份 、 深信服 、 海螺水泥 、 吉利汽车 、 海康威视 、 中航沈飞 、 北方华创 、 山西汾酒 、 恒立液压 、锦江饭店、 石头科技 分别获两家券商推荐。 美的集团 股价2026年全年上涨27.45%，并触及 历史新高 。业绩上，2026年前三季度，公司实现营收3690.87亿元，同比+1.20%，实现归母净利润413.93亿元，同比+9.27%，扣非归母净利润为287.8",
+     "source": "东方财富资讯",
+     "zh": "12家券商发布1月金股：两家热门网安企业上榜 家电龙头最受青睐"
     },
     {
      "title": "SmartStop Self Storage REIT declares $0.1333 dividend",
@@ -2154,20 +2226,20 @@ window.INDUSTRY_DATA = {
      "zh": "Neuberger Real Estate Secs Inc Fund Inc. declares $0.0312 dividend"
     },
     {
+     "title": "人形机器人商业化进阶：文旅投放加码 工业应用闯关",
+     "link": "https://stock.eastmoney.com/news/11134,202701013969853277.html",
+     "pubDate": "Fri, 01 Jan 2027 16:47:55 +0800",
+     "summary": "为满足高峰时段每15分钟一场的比赛需求，长隆乐园一处 机器人 障碍赛点位将设备增加到三台轮值；在汽配工厂， 机器人 则需要适应柔性片材、壳体等不同工件，验证上下料能力。真实业务中的客流、工件和生产节拍，正在影响 机器人 的配置与应用进度。 智元联合创始人、联席总裁熊彦近日接受财联社记者采访时表示，长隆项目开园首周补充投放50多台 机器人 ，追加的直接依据是游客参与意愿和点位服务需求。工业领域，智元披露与 龙旗科技 的合作已出现 跨产线、跨工序和跨机型复购 ；宇树科技（688836.SH）公布的汽配上下料项目则仍处于阶段性试点。 不同项目的推进阶段，也反映出客户需求的差异。宇树科技相关人士向财联",
+     "source": "东方财富资讯",
+     "zh": "人形机器人商业化进阶：文旅投放加码 工业应用闯关"
+    },
+    {
      "title": "从“开门红”到“关门黑”！AI交易退潮，对冲基金或迎2022年以来最差年份",
      "link": "https://wallstreetcn.com/articles/3789372",
      "pubDate": "Fri, 01 Jan 2027 16:29:22 +0800",
      "summary": "随着近年来主导金融市场的AI交易开始瓦解，对冲基金正走向2022年科技股重挫以来表现最差的一年，行业收益对AI板块的高度依赖随之暴露。 研究机构PivotalPath数据显示， 2026年前11个月，对冲基金平均收益率仅为4.7% 。2026年下半年，AI相关股票遭遇猛烈抛售，基金经理随之蒙受亏损。对冲基金收益与AI股票指数的相关性目前已升至 历史最高水平 。 行情在2026年的年中急转。2026年上半年，对冲基金平均上涨7.2%，创下2009年以来最佳上半年表现。7月底，Leopold Aschenbrenner旗下聚焦AI的对冲基金Situational Awareness险些爆仓。10月",
      "source": "华尔街见闻",
      "zh": "从“开门红”到“关门黑”！AI交易退潮，对冲基金或迎2022年以来最差年份"
-    },
-    {
-     "title": "Anthropic首席技术官致歉，承认隐私处理失误",
-     "link": "http://www.eeo.com.cn/2027/0101/1149165.shtml",
-     "pubDate": "Fri, 01 Jan 2027 16:26:11 +0800",
-     "summary": "中新经纬1月1日电 据路透社报道，Anthropic首席技术官拉胡尔 · 帕蒂尔(Rahul Patil)周四就近期披露的两起用户隐私事件致歉，承认公司隐私保护和反欺诈系统方面存在失误，并承诺发布隐私原则、审查供应商和自身数据收集。 Patil通过公司X账号发文称，Anthropic在核查用户隐私机制和反欺诈系统的过程中存在失误，但并未披露具体漏洞细节。他同时就事件处置方式、延迟通知用户一事致歉。 Patil表示，Anthropic后续将...",
-     "source": "经济观察网",
-     "zh": "Anthropic首席技术官致歉，承认隐私处理失误"
     },
     {
      "title": "全球主权基金2026年减配美国，加码亚洲市场，对华投资翻四倍",
@@ -2184,30 +2256,6 @@ window.INDUSTRY_DATA = {
      "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
      "source": "CNBC",
      "zh": "Will the Iran war end in 2027? Why experts see a prolonged standoff"
-    },
-    {
-     "title": "原研退场、国产接棒，20个药品注册证书注销",
-     "link": "http://www.eeo.com.cn/2027/0101/1149119.shtml",
-     "pubDate": "Fri, 01 Jan 2027 15:56:28 +0800",
-     "summary": "注销20个药品注册证书，下一步国产能否接棒？",
-     "source": "经济观察网",
-     "zh": "原研退场、国产接棒，20个药品注册证书注销"
-    },
-    {
-     "title": "陈春花：AI时代，如何做出有效决策？",
-     "link": "http://www.eeo.com.cn/2027/0101/1149101.shtml",
-     "pubDate": "Fri, 01 Jan 2027 15:46:58 +0800",
-     "summary": "这是“数智新解”栏目的新一篇。在前面的文章中，我们探讨了AI时代管理职能的种种新解。今天，我们聚焦一个更根本的问题——决策。当数字化解决了“用什么数据做决策”，智能化要追问的是“如何处理数据之外的判断”。当AI能提供预测、模拟情景、甚至给出建议时，管理者该如何做出有效的决策？这篇文章，我们从《管理的常识》出发，探讨AI时代决策的本质与方法。",
-     "source": "经济观察网",
-     "zh": "陈春花：AI时代，如何做出有效决策？"
-    },
-    {
-     "title": "心理观察｜从“无限责任”到“课题分离”：原子化时代的亲子围城",
-     "link": "http://www.eeo.com.cn/2027/0101/1149098.shtml",
-     "pubDate": "Fri, 01 Jan 2027 15:45:30 +0800",
-     "summary": "社会学家贝克与吉登斯用\"个体化\"与\"去传统化\"描述现代人的处境：个体正从家庭、血缘、阶级这些既定结构中\"解放\"出来，吉登斯则称之为社会关系的\"脱嵌\"。",
-     "source": "经济观察网",
-     "zh": "心理观察｜从“无限责任”到“课题分离”：原子化时代的亲子围城"
     },
     {
      "title": "2026年，金银史诗级暴跌",
@@ -2245,57 +2293,9 @@ window.INDUSTRY_DATA = {
      "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
      "link": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
      "pubDate": "Fri, 01 Jan 2027 05:00:19 GMT",
-     "summary": "Survey shows economists believe younger workers are vulnerable, and AI over-investment and cyber attacks pose risks to global growth",
+     "summary": "Survey shows economists believe younger workers are vulnerable, and a pullback in AI investment poses a risk to global growth",
      "source": "Financial Times",
      "zh": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds"
-    },
-    {
-     "title": "Did we misread the youth mental health crisis?",
-     "link": "https://www.ft.com/content/c5fcd454-3558-4c20-998f-03db45ed1fd8?syn-25a6b1a6=1",
-     "pubDate": "Fri, 01 Jan 2027 05:00:19 GMT",
-     "summary": "Shifts in norms around discussing and interpreting mental health make trends in prevalence hard to unpick",
-     "source": "Financial Times",
-     "zh": "Did we misread the youth mental health crisis?"
-    },
-    {
-     "title": "This is the year to celebrate our humanity",
-     "link": "https://www.ft.com/content/e834d4ed-d851-4947-9afc-7841bb86be4c?syn-25a6b1a6=1",
-     "pubDate": "Fri, 01 Jan 2027 05:00:19 GMT",
-     "summary": "Growing demand for bespoke ‘experiences’ suggests people crave a sense of agency",
-     "source": "Financial Times",
-     "zh": "This is the year to celebrate our humanity"
-    },
-    {
-     "title": "The world in business for 2027",
-     "link": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1",
-     "pubDate": "Fri, 01 Jan 2027 05:00:09 GMT",
-     "summary": "Where power, profits and pressure points are likely to emerge across key sectors",
-     "source": "Financial Times",
-     "zh": "The world in business for 2027"
-    },
-    {
-     "title": "Switzerland’s surplus bankers: unemployment in sector hits record high",
-     "link": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
-     "pubDate": "Fri, 01 Jan 2027 05:00:09 GMT",
-     "summary": "Collapse of Credit Suisse and adoption of AI reshape jobs market in one of world’s leading financial centres",
-     "source": "Financial Times",
-     "zh": "Switzerland’s surplus bankers: unemployment in sector hits record high"
-    },
-    {
-     "title": "Trump says ‘nothing imminent’ on Iran",
-     "link": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
-     "pubDate": "Fri, 01 Jan 2027 02:55:23 GMT",
-     "summary": "Oil prices rose on Thursday amid speculation that the US plans a new wave of strikes",
-     "source": "Financial Times",
-     "zh": "Trump says ‘nothing imminent’ on Iran"
-    },
-    {
-     "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-     "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-     "pubDate": "Thu, 31 Dec 2026 23:45:00 GMT",
-     "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-     "source": "MarketWatch",
-     "zh": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?"
     }
    ]
   },

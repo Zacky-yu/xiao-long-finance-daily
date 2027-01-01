@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2027/1/1 09:31:39",
+ "generated_at": "2027/1/1 09:51:53",
  "recent_days": 7,
  "industries": [
   {
@@ -58,14 +58,6 @@ window.INDUSTRY_DATA = {
      "zh": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models"
     },
     {
-     "title": "这年头具身大模型的就业面，属实有点广了啊…",
-     "link": "https://www.qbitai.com/2026/12/520408.html",
-     "pubDate": "Thu, 31 Dec 2026 08:16:03 +0000",
-     "summary": "模型能力用于新的行业作业任务",
-     "source": "量子位",
-     "zh": "这年头具身大模型的就业面，属实有点广了啊…"
-    },
-    {
      "title": "Meta蔡志鹏新作Robot Learning with Text（RoLT）：VLA时代正式结束",
      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084414&idx=3&sn=c3379fb26a0dac258576adfc2a2a6291",
      "pubDate": "Thu, 31 Dec 2026 16:10:00 +0800",
@@ -90,52 +82,12 @@ window.INDUSTRY_DATA = {
      "zh": "灵巧手真进厂造自己了！我们去车间看了看"
     },
     {
-     "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
-     "link": "https://www.qbitai.com/2026/12/520409.html",
-     "pubDate": "Thu, 31 Dec 2026 08:08:17 +0000",
-     "summary": "「我们真是一群弱智。」",
-     "source": "量子位",
-     "zh": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞"
-    },
-    {
      "title": "原来，GPU除了训AI，还可以用来种菜、养鱼、烤番茄……",
      "link": "https://zhidx.com/p/625357.html",
      "pubDate": "Thu, 31 Dec 2026 16:07:27 +0800",
      "summary": "智东西 作者 | 江宇 编辑 | 心缘 一颗价值数万美元的英伟达GPU，除了训练大模型、生成视频、编写代码，还能用来干什么？ 有人还想到，用它去烤番茄干。 智东西12月31日报道，据日本农业媒体Mynavi Agriculture 12月24日报道，日本福井县一座总投资约216亿日元（约合人民币8.8亿元）的AI数据中心近日举行开工仪式，首期计划部署96台服务器，最多搭载768颗英伟达B300 GPU。 有意思的是， 这座AI数据中心直接建在了一家番茄农场里 。 ▲日本福井县AI数据中心项目开工仪式现场，身后为番茄大棚和集装箱式数据中心（图源：Mynavi Agriculture） 冬天，GP",
      "source": "智东西",
      "zh": "原来，GPU除了训AI，还可以用来种菜、养鱼、烤番茄……"
-    },
-    {
-     "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
-     "link": "https://www.qbitai.com/2026/12/520392.html",
-     "pubDate": "Thu, 31 Dec 2026 07:51:19 +0000",
-     "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
-     "source": "量子位",
-     "zh": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗"
-    },
-    {
-     "title": "清华三兄弟：Skydive还需要更本质的创新",
-     "link": "https://www.qbitai.com/2026/12/520348.html",
-     "pubDate": "Thu, 31 Dec 2026 07:40:32 +0000",
-     "summary": "时空稀疏视觉大模型XeeAGI，面世了",
-     "source": "量子位",
-     "zh": "清华三兄弟：Skydive还需要更本质的创新"
-    },
-    {
-     "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
-     "link": "https://www.qbitai.com/2026/12/520322.html",
-     "pubDate": "Thu, 31 Dec 2026 06:30:02 +0000",
-     "summary": "连10后都进命题组了",
-     "source": "量子位",
-     "zh": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！"
-    },
-    {
-     "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
-     "link": "https://www.qbitai.com/2026/12/520317.html",
-     "pubDate": "Thu, 31 Dec 2026 05:28:39 +0000",
-     "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
-     "source": "量子位",
-     "zh": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」"
     },
     {
      "title": "别再单聊窗口了！AI时代的最后一个工作台已开源，专攻多任务",
@@ -160,6 +112,22 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "老黄对医疗AI的判断，让京东健康干出了眉目！"
+    },
+    {
+     "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+     "link": "https://www.qbitai.com/2026/12/520277.html",
+     "pubDate": "Thu, 31 Dec 2026 03:41:23 +0000",
+     "summary": "",
+     "source": "量子位",
+     "zh": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了"
+    },
+    {
+     "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+     "link": "https://www.qbitai.com/2026/12/520260.html",
+     "pubDate": "Thu, 31 Dec 2026 03:16:53 +0000",
+     "summary": "让前沿模型真正服务于生产",
+     "source": "量子位",
+     "zh": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地"
     },
     {
      "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
@@ -202,12 +170,28 @@ window.INDUSTRY_DATA = {
      "zh": "王虹和Levent Alpoge是男女朋友？？"
     },
     {
+     "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+     "link": "https://www.qbitai.com/2026/12/520243.html",
+     "pubDate": "Wed, 30 Dec 2026 13:32:06 +0000",
+     "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
+     "source": "量子位",
+     "zh": "这款空间相机抢先打入硅谷供应链，数据荒有解了！"
+    },
+    {
      "title": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026",
      "link": "https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026",
      "pubDate": "Wed, 30 Dec 2026 13:00:00 +0000",
      "summary": "From zero-shot basics to production-grade techniques, here’s how to get consistent, reliable results from large language models in your data science work.",
      "source": "KDnuggets",
      "zh": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026"
+    },
+    {
+     "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+     "link": "https://www.qbitai.com/2026/12/520127.html",
+     "pubDate": "Wed, 30 Dec 2026 11:51:56 +0000",
+     "summary": "10余款新品齐发，开发者突破100万",
+     "source": "量子位",
+     "zh": "国产GPU高光时刻：这片晶圆，纯国产的！"
     },
     {
      "title": "我用AI创业开发游戏，居然真赚到广告费了",
@@ -234,6 +218,14 @@ window.INDUSTRY_DATA = {
      "zh": "AI开始攻克基础科学，国产算力迎来新战场"
     },
     {
+     "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+     "link": "https://www.qbitai.com/2026/12/520116.html",
+     "pubDate": "Wed, 30 Dec 2026 10:13:28 +0000",
+     "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+     "source": "量子位",
+     "zh": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂"
+    },
+    {
      "title": "支撑Agent跑起来，推理节点真正比拼什么？海光用两套方案给出答案",
      "link": "https://zhidx.com/p/624631.html",
      "pubDate": "Wed, 30 Dec 2026 18:05:50 +0800",
@@ -248,6 +240,14 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | 毕伟豪 编辑｜漠影 如果AI已经能够生成一份近乎完美的会议纪要， 原始录音还有必要留着吗 ？ 放在两年前，我可能会犹豫一下。但放在今天，我的答案是，太有必要了。 临近年底，在准备一些年度盘点选题时，我发现自己 对过去一年采访中那些没能写进稿子里的内容 ，产生了浓厚的兴趣。 比如，一家AI公司对未来技术路线的判断，一名开发者随口提及的产品设想，甚至是某位高管在群访环节对竞争对手的评价。 这些内容放在当时，或许受限于文章篇幅，或许与选题主线关系不大，最终都没有出现在文章里。但放在几个月后的今天，其中一些内容却 可能成为一篇新文章的起点 。 恰好，最近在 梳理腾讯会议这一年的产品更",
      "source": "智东西",
      "zh": "回看腾讯会议这一年，我可能低估了每一段录音的价值"
+    },
+    {
+     "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+     "link": "https://www.qbitai.com/2026/12/520106.html",
+     "pubDate": "Wed, 30 Dec 2026 08:09:17 +0000",
+     "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+     "source": "量子位",
+     "zh": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%"
     }
    ]
   },
@@ -626,6 +626,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Xiaomi Auto delivers over 430,000 cars in 2026, implying over 42,000 in December",
+     "link": "https://cnevpost.com/2027/01/01/xiaomi-auto-deliveries-dec-2026/?ref=rss",
+     "pubDate": "Fri, 01 Jan 2027 01:35:31 +0000",
+     "summary": "Based on the lower limit of 430,000 vehicles, Xiaomi Auto achieved about 78% of its 2026 annual delivery target of 550,000 vehicles. Read the full article on CnEVPost .",
+     "source": "CnEVPost",
+     "zh": "Xiaomi Auto delivers over 430,000 cars in 2026, implying over 42,000 in December"
+    },
+    {
      "title": "BYD Electronic says executive director held in criminal custody, matter unrelated to operations",
      "link": "https://cnevpost.com/2027/01/01/byd-electronic-executive-director-held-in-criminal-custody/?ref=rss",
      "pubDate": "Fri, 01 Jan 2027 01:02:54 +0000",
@@ -736,14 +744,6 @@ window.INDUSTRY_DATA = {
      "summary": "Shanghai will continue issuing free license plates for battery electric and fuel cell vehicles to individual buyers in 2027. Read the full article on CnEVPost .",
      "source": "CnEVPost",
      "zh": "Shanghai extends free EV license plate policy for 2027, ends eligibility for corporate buyers"
-    },
-    {
-     "title": "Leapmotor to start dealer recruitment for second brand's independent channel next year, report says",
-     "link": "https://cnevpost.com/2026/12/31/leapmotor-dealer-recruitment-2nd-brand-channel-2027/?ref=rss",
-     "pubDate": "Thu, 31 Dec 2026 07:38:39 +0000",
-     "summary": "Leapmotor's second brand will focus on recruiting partners with luxury brand experience, with its first model positioned as a \"new species.\" Read the full article on CnEVPost .",
-     "source": "CnEVPost",
-     "zh": "Leapmotor to start dealer recruitment for second brand's independent channel next year, report says"
     },
     {
      "title": "Tesla Is Now Selling A Track-Optimized Wheel Option For The Refreshed Model 3 Performance",
@@ -1122,14 +1122,6 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
-     "title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
-     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
-     "pubDate": "Thu, 31 Dec 2026 22:26:38 +0000",
-     "summary": "December aboard the International Space Station was expected to wind down with routine cargo unpacking,… The post Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December"
-    },
-    {
      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
      "pubDate": "Thu, 31 Dec 2026 17:00:05 +0000",
@@ -1242,14 +1234,6 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Commercial Deep Space"
     },
     {
-     "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
-     "link": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
-     "pubDate": "Tue, 29 Dec 2026 22:41:56 +0000",
-     "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed… The post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space"
-    },
-    {
      "title": "Successful spacewalk complete; replacement coolant pump up and running",
      "link": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
      "pubDate": "Tue, 29 Dec 2026 22:00:53 +0000",
@@ -1274,14 +1258,6 @@ window.INDUSTRY_DATA = {
      "zh": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force"
     },
     {
-     "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
-     "pubDate": "Tue, 29 Dec 2026 17:03:20 +0000",
-     "summary": "The final days of 2026 will see a quiet launch manifest, with only three launches… The post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027"
-    },
-    {
      "title": "Top 5 of 2026: Satcom",
      "link": "https://payloadspace.com/top-5-of-2026-satcom/",
      "pubDate": "Tue, 29 Dec 2026 13:30:00 +0000",
@@ -1290,28 +1266,12 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Satcom"
     },
     {
-     "title": "Avio’s Vega C launches all-Italian radar constellation",
-     "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
-     "pubDate": "Mon, 28 Dec 2026 16:38:40 +0000",
-     "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Avio’s Vega C launches all-Italian radar constellation"
-    },
-    {
      "title": "Top 5 of 2026: Nuclear",
      "link": "https://payloadspace.com/top-5-of-2026-nuclear/",
      "pubDate": "Mon, 28 Dec 2026 13:30:00 +0000",
      "summary": "A lunar economy only works if the hardware sent to the Moon can operate for more than 14 days of lunar sunshine at a time. That’s where nuclear power comes in. The post Top 5 of 2026: Nuclear appeared first on Payload .",
      "source": "Payload",
      "zh": "Top 5 of 2026: Nuclear"
-    },
-    {
-     "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
-     "link": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
-     "pubDate": "Mon, 28 Dec 2026 04:44:00 +0000",
-     "summary": "NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "SLS Short Stack primed for 39B testing ahead of Artemis III"
     },
     {
      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
@@ -1562,6 +1522,38 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "DNI Jay Clayton says the signatories of the White House&apos;s AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)",
+     "link": "https://www.techmeme.com/261231/p25#a261231p25",
+     "pubDate": "Thu, 31 Dec 2026 20:35:01 -0500",
+     "summary": "Ashley Gold / Semafor : DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety &nbsp; &mdash;&nbsp; OpenAI, Anthropic, Meta, and other major tech companies have tapped independent firms to monitor ",
+     "source": "Techmeme",
+     "zh": "DNI Jay Clayton says the signatories of the White House&apos;s AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)"
+    },
+    {
+     "title": "五天线设计 + 9 颗 FEM：腾达泰山 BE7200 Ultra 路由器 429 → 238 元直降",
+     "link": "https://www.ithome.com/1/050/696.htm",
+     "pubDate": "Fri, 01 Jan 2027 01:33:05 GMT",
+     "summary": "腾达泰山 BE7200 Ultra WiFi 7 路由器 2026 年 1 月开售，售价 549 元，首发价 429 元。 今日下单返 20%，评价赠 20 元红包，小红书晒单返 15 元（返现优惠需下单前联系客服确认），返现后折合仅需 69 元： 先领 20 元黑五券： 点此领券 （仅限今日） 再领 40 元惊喜红包： 点此领券 （点击会场自动领券） 京东 腾达泰山 BE7200 Ultra 路由器 五天线设计 + 9 颗 FEM 券后 338 元 直达链接 双频并发速率高达 7141Mbps，配 2 个 2.5G 口 + 3 个千兆口。 IT之家获悉，腾达泰山 BE7200 Ultra 路",
+     "source": "IT之家",
+     "zh": "五天线设计 + 9 颗 FEM：腾达泰山 BE7200 Ultra 路由器 429 → 238 元直降"
+    },
+    {
+     "title": "2026 年 12 月及全年汽车销量 / 交付汇总：零跑超百万台，小米超 43 万台（实时更新）",
+     "link": "https://www.ithome.com/1/050/695.htm",
+     "pubDate": "Fri, 01 Jan 2027 01:32:06 GMT",
+     "summary": "IT之家 1 月 1 日消息，开年首日，各家汽车品牌也陆续交出了上个月和过去一年的成绩单。IT之家为大家实时更新和汇总如下。 零跑汽车： 超额达成年度百万目标，全球交付 1,003,337 台，同比增长超 68%；海外出口超 24 万台。 小米汽车： 全年交付超 43 万台（单月交付情况未公布）。",
+     "source": "IT之家",
+     "zh": "2026 年 12 月及全年汽车销量 / 交付汇总：零跑超百万台，小米超 43 万台（实时更新）"
+    },
+    {
+     "title": "vivo 自带线数显充电宝 20000mAh 蓝色上新，限时优惠价 189 元起",
+     "link": "https://www.ithome.com/1/050/694.htm",
+     "pubDate": "Fri, 01 Jan 2027 01:31:22 GMT",
+     "summary": "IT之家 1 月 1 日消息，vivo 今日官宣，vivo 自带线数显充电宝 20000mAh 蓝色上新： 33W 今日正式开售，零售价 199 元， 限时优惠价 189 元 66W 开启预售，零售价 259 元， 限时优惠价 229 元 这款充电宝内置两颗 10000mAh 锂离子聚合物电芯，等效 20000mAh 电池能量，宣称可为 vivo X500 Pro 充满约 2.15 次、iPhone 18 Pro 充满约 3.2 次、vivo Pad6 Pro 充满约 1.26 次。 33W 版本支持最高 33W 双向快充，30 分钟可为 vivo X500 Pro 充至 37%，为 iPho",
+     "source": "IT之家",
+     "zh": "vivo 自带线数显充电宝 20000mAh 蓝色上新，限时优惠价 189 元起"
+    },
+    {
      "title": "巴西关税清关变化后，投放CPA涨了四成还该继续加预算吗？",
      "link": "https://www.baijing.cn/question/639803",
      "pubDate": "Fri, 01 Jan 2027 01:27:12 +0000",
@@ -1570,12 +1562,36 @@ window.INDUSTRY_DATA = {
      "zh": "巴西关税清关变化后，投放CPA涨了四成还该继续加预算吗？"
     },
     {
-     "title": "Edge AI Daily 早报（1月1日）",
-     "link": "https://www.tmtpost.com/8259821.html",
-     "pubDate": "Fri, 01 Jan 2027 09:12:00 +0800",
-     "summary": "谷歌Gemini Flash API涨价、英伟达加码开放模型并投资三星电机封装基板，OpenAI与苹果竞逐后手机入口，微软称AI办公工具仍属“玩具”并改造Office。美对华半导体设备维护、H200销售受限、二次电池337调查与后量子迁移同步推进，Anthropic阻断入侵，Meta与Grok训练版权争议持续，加州青少年推荐限制生效，开源NVIDIA驱动性能达官方约六成。",
-     "source": "钛媒体",
-     "zh": "Edge AI Daily 早报（1月1日）"
+     "title": "Interesting Research from 1926",
+     "link": "https://bcmullins.github.io/research-from-1926/",
+     "pubDate": "Fri, 01 Jan 2027 01:27:11 +0000",
+     "summary": "Article URL: https://bcmullins.github.io/research-from-1926/ Comments URL: https://news.ycombinator.com/item?id=51141396 Points: 4 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Interesting Research from 1926"
+    },
+    {
+     "title": "299 → 69 元：腾达 Wi-Fi 6 路由器泰山 AX3000 Ultra 京东破冰新低",
+     "link": "https://www.ithome.com/1/050/693.htm",
+     "pubDate": "Fri, 01 Jan 2027 01:24:59 GMT",
+     "summary": "腾达“泰山 AX3000 Ultra”旗舰级 Wi-Fi 6 路由器于 2026 年 2 月上市，型号为 AX12 Pro，定价 229 元。 今日按下方步骤下单，实付约 105 元。 今日下单返 20%，评价赠 10 元红包，小红书晒单返 5 元（返现优惠需下单前联系客服确认）， 返现后折合仅需 69 元 ： 先领 20 元黑五券： 点此领券 （仅限今日） 再领 20 元惊喜红包： 点此领券 （点击会场自动领券） 下方两款各加购物车 1 件，一起付款即可： 京东 腾达 泰山 AX3000 Ultra WiFi6 路由器 AX12 Pro 加购物车 1 件 直达链接 京东 凑单品 下单后可立即",
+     "source": "IT之家",
+     "zh": "299 → 69 元：腾达 Wi-Fi 6 路由器泰山 AX3000 Ultra 京东破冰新低"
+    },
+    {
+     "title": "零跑汽车 2026 年全球交付 1,003,337 台超额达成年度百万目标，同比大增 68.2%",
+     "link": "https://www.ithome.com/1/050/692.htm",
+     "pubDate": "Fri, 01 Jan 2027 01:15:37 GMT",
+     "summary": "IT之家 1 月 1 日消息，今天（1 日）上午，零跑汽车公布了 2026 年的交付成绩：全球交付 1,003,337 台，同比增长超 68%，海外出口超 24 万台，超额达成年度百万目标。12 月，全球交付达 118,848 台，同比增长 96.7%。 根据介绍，零跑自研的世界模型辅助驾驶将于今年量产上车，带动实现全球 140 万台的目标。 据IT之家此前报道，2026 年 12 月 28 日，零跑汽车宣布 年度总交付量达到 100 万辆 。数据显示，其中单价 10 万以上产品占比超 7 成。 这是零跑年销量首次突破 100 万辆 ，零跑也是目前首个年销量超过 100 万辆的新势力车企。 同",
+     "source": "IT之家",
+     "zh": "零跑汽车 2026 年全球交付 1,003,337 台超额达成年度百万目标，同比大增 68.2%"
+    },
+    {
+     "title": "首销补贴价 1349 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”今日开售",
+     "link": "https://www.ithome.com/1/050/691.htm",
+     "pubDate": "Fri, 01 Jan 2027 01:10:52 GMT",
+     "summary": "IT之家 1 月 1 日消息，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”官宣今日（1 月 1 日）10:08 正式开售， 定价 1499 元 。 购机可享至高 378 元赠礼优惠，其中包括限时 50 元立减优惠。京东可叠加焕新补贴 100 元， 到手价 1349 元 。 综合IT之家此前报道， 华为 FreeClip 2 典藏版耳夹耳机 于 6 月 1 日在华为 nova 16 系列及全场景新品发布会亮相，采用鎏光宝盒 + 珠宝盒设计，充电舱采用真空镀膜工艺，主打“圆润璀璨”，同时内部空间提升 20%。 华为 FreeClip 2 耳夹耳机典藏版首发推出了 星海蓝、珠光银 两",
+     "source": "IT之家",
+     "zh": "首销补贴价 1349 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”今日开售"
     },
     {
      "title": "有研硅，为何要27亿买一家亏损公司？",
@@ -1602,14 +1618,6 @@ window.INDUSTRY_DATA = {
      "zh": "2026全球AI4S融资Top10：生成假设便宜，验证假设昂贵"
     },
     {
-     "title": "港铁站上演“炸弹惊魂”：警方封锁疏散出动拆弹车，打开后竟是两个“充电宝”",
-     "link": "https://www.ithome.com/1/050/688.htm",
-     "pubDate": "Fri, 01 Jan 2027 01:00:47 GMT",
-     "summary": "IT之家 1 月 1 日消息，根据 hk01 等媒体报道， 香港港铁九龙塘站大堂于 12 月 30 日上午发现一件无人认领的可疑行李箱。 IT之家附上相关视频如下： 警方爆炸品处理课（EOD）出动拆弹车处置， 最终确认箱内只有两个大型锂电池，没有爆炸物，事件中无人受伤。 当天上午约 11 时，一名乘客向站内巡逻警员反映，E 出口近电梯处有一个可疑行李箱。警员初步检查后，发现箱内疑似有电池类物体，随即将案件列为“可疑物品发现”，并通知爆炸品处理课到场。 为配合警方行动，港铁一度关闭九龙塘站 A1、A2 及 E 出入口。由东铁线抵达的乘客被分批疏散离站，或改到月台转乘前往调景岭、黄埔方向的列车，站",
-     "source": "IT之家",
-     "zh": "港铁站上演“炸弹惊魂”：警方封锁疏散出动拆弹车，打开后竟是两个“充电宝”"
-    },
-    {
      "title": "印尼清真认证卡在工厂端，备货和退货该怎么算？",
      "link": "https://www.baijing.cn/question/639802",
      "pubDate": "Fri, 01 Jan 2027 01:00:04 +0000",
@@ -1634,14 +1642,6 @@ window.INDUSTRY_DATA = {
      "zh": "新年贺词释放信号：高质量发展“向新向优”，背后是一场用人机制之变"
     },
     {
-     "title": "微信官宣：公众号评论区能发语音了",
-     "link": "https://www.ithome.com/1/050/687.htm",
-     "pubDate": "Fri, 01 Jan 2027 00:52:21 GMT",
-     "summary": "IT之家 1 月 1 日消息，微信官方今日发文宣布， 微信公众号评论区可以发语音了 。 微信官方还在官宣文的评论区发了一段 21 秒的语音，祝大家 2027 新年快乐。 IT之家小伙伴们也可以去IT之家微信公众号评论区试试呀。 大家在 IT之家微信号 回复“ 微信 ”两字，即可获取当前最新官方内部版微信下载。",
-     "source": "IT之家",
-     "zh": "微信官宣：公众号评论区能发语音了"
-    },
-    {
      "title": "Wriston, Havelock, and the Return of Orality",
      "link": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
      "pubDate": "Fri, 01 Jan 2027 00:47:08 +0000",
@@ -1650,18 +1650,10 @@ window.INDUSTRY_DATA = {
      "zh": "Wriston, Havelock, and the Return of Orality"
     },
     {
-     "title": "惨烈！英伟达 2026 股价大跌近 28%、市值蒸发 43.75%，三个月跌去近半个自己",
-     "link": "https://www.ithome.com/1/050/686.htm",
-     "pubDate": "Fri, 01 Jan 2027 00:42:48 GMT",
-     "summary": "IT之家 1 月 1 日消息，截至 2026 年最后一个交易日， 英伟达公司 2026 年股价下跌 27.69%，市值蒸发 2.52 万亿美元 （IT之家注：现汇率约合 16.82 万亿元人民币） ，创 2022 年以来最差年度表现。 IT之家发稿前查询英伟达股价，当地时间 2026 年 12 月 31 日美股收盘（北京时间 2027 年 1 月 1 日凌晨 5 点）报收 134.85 美元 （现汇率约合 900.3 元人民币） ，2026 年全年跌幅达 27.69%。 英伟达当前市值为 3.24 万亿美元 （现汇率约合 21.63 万亿元人民币） ， 相比较 2026 年 10 月 6 日创",
-     "source": "IT之家",
-     "zh": "惨烈！英伟达 2026 股价大跌近 28%、市值蒸发 43.75%，三个月跌去近半个自己"
-    },
-    {
      "title": "Unkernel",
      "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
      "pubDate": "Fri, 01 Jan 2027 00:35:26 +0000",
-     "summary": "https://github.com/pithings/unkernel Comments URL: https://news.ycombinator.com/item?id=51140847 Points: 15 # Comments: 3",
+     "summary": "https://github.com/pithings/unkernel Comments URL: https://news.ycombinator.com/item?id=51140847 Points: 17 # Comments: 4",
      "source": "Hacker News",
      "zh": "Unkernel"
     },
@@ -1677,7 +1669,7 @@ window.INDUSTRY_DATA = {
      "title": "The $25B Eigenvector [pdf]",
      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
      "pubDate": "Fri, 01 Jan 2027 00:33:49 +0000",
-     "summary": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 26 # Comments: 8",
+     "summary": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 31 # Comments: 9",
      "source": "Hacker News",
      "zh": "The $25B Eigenvector [pdf]"
     },
@@ -1690,28 +1682,12 @@ window.INDUSTRY_DATA = {
      "zh": "The government squeezes in one more startup stake before 2027"
     },
     {
-     "title": "Win11 将迎史诗级视觉统一：微软改造约 30 年 MMC 老古董界面，全力优化 WinUI 显示密度",
-     "link": "https://www.ithome.com/1/050/684.htm",
-     "pubDate": "Fri, 01 Jan 2027 00:19:24 GMT",
-     "summary": "IT之家 1 月 1 日消息，科技媒体 Windows Latest 今天（1 月 1 日）发布博文，通过审查 GitHub 仓库代码变动， 发现微软正在推进 Windows 11 界面原生 WinUI 改造，覆盖设备管理器、磁盘管理等。 IT之家援引博文介绍，微软已着手现代化改造管理控制台（MMC），后者是 Windows 系统自带的管理框架，从 Windows 2000 开始提供，已有约 30 年历史。 MMC 本身不提供具体功能，但作为容器，承载各种管理工具，让管理员用统一界面管理硬件、软件和网络组件。 针对 MMC 改造， 微软 Windows 和设备设计与研究主管马库斯 · 阿什（M",
-     "source": "IT之家",
-     "zh": "Win11 将迎史诗级视觉统一：微软改造约 30 年 MMC 老古董界面，全力优化 WinUI 显示密度"
-    },
-    {
-     "title": "雷军率先“交卷”：2026 年，小米汽车全年交付超 43 万台",
-     "link": "https://www.ithome.com/1/050/683.htm",
-     "pubDate": "Fri, 01 Jan 2027 00:13:12 GMT",
-     "summary": "IT之家 1 月 1 日消息，小米创办人、董事长兼 CEO@雷军 在新年第一天汇报了小米汽车的新进展：2026 年，小米汽车全年交付量 超过 43 万台 。 IT之家附小米汽车 2026 年各月交付量： 1 月交付量超 39,000 台 2 月交付量超 20,000 台 3 月交付量超 20,000 台 4 月交付量超 30,000 台 5 月交付量超 30,000 台 6 月交付量超 30,000 台 7 月交付量超 30,000 台 8 月交付量超 30,000 台 9 月交付量超 40,000 台 10 月交付量超 50,000 台 11 月交付量超 50,000 台 值得一提的是，小米",
-     "source": "IT之家",
-     "zh": "雷军率先“交卷”：2026 年，小米汽车全年交付超 43 万台"
-    },
-    {
-     "title": "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿",
-     "link": "https://www.ithome.com/1/050/682.htm",
-     "pubDate": "Fri, 01 Jan 2027 00:01:35 GMT",
-     "summary": "IT之家 1 月 1 日消息，北京时间今天（1 日）凌晨，SpaceXSI 正式推出 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者 开放。根据介绍，换用新模型后，Grok Bot 首次回复用户消息的速度提升约 60%。 订阅了 Ultra 的用户可直接体验新模型，其他用户则需前往 Grok 测试版页面，点击“申请测试（Request Beta）”，登录 Grok 账户后提交申请。需要提醒的是，Grok 官网的 Ultra 订阅月费为 200 美元 （IT之家注：现汇率约合 1,335 元人民币） 。 Grok 5 主攻编程和工程领域。为了检验模型的能力，SpaceXSI 甚",
-     "source": "IT之家",
-     "zh": "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿"
+     "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+     "link": "https://news.ycombinator.com/item?id=51140488",
+     "pubDate": "Thu, 31 Dec 2026 23:58:38 +0000",
+     "summary": "Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" ( http",
+     "source": "Hacker News",
+     "zh": "Ask HN: What explains Anthropic's recent string of unpopular decisions?"
     },
     {
      "title": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
@@ -1722,28 +1698,12 @@ window.INDUSTRY_DATA = {
      "zh": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)"
     },
     {
-     "title": "What Do People Do All Day?",
-     "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-     "pubDate": "Thu, 31 Dec 2026 23:45:18 +0000",
-     "summary": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 115 # Comments: 60",
+     "title": "AI prevents racism by erasing races",
+     "link": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
+     "pubDate": "Thu, 31 Dec 2026 23:46:35 +0000",
+     "summary": "Article URL: https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races Comments URL: https://news.ycombinator.com/item?id=51140384 Points: 6 # Comments: 0",
      "source": "Hacker News",
-     "zh": "What Do People Do All Day?"
-    },
-    {
-     "title": "Grok 5 and River-1-Base",
-     "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-     "pubDate": "Thu, 31 Dec 2026 23:40:31 +0000",
-     "summary": "Article URL: https://simonwillison.net/2026/Dec/31/grok-5-river-1/ Comments URL: https://news.ycombinator.com/item?id=51140320 Points: 34 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Grok 5 and River-1-Base"
-    },
-    {
-     "title": "Plaud – Cybersecurity Incident",
-     "link": "https://security.plaud.ai/notice",
-     "pubDate": "Thu, 31 Dec 2026 23:32:05 +0000",
-     "summary": "Article URL: https://security.plaud.ai/notice Comments URL: https://news.ycombinator.com/item?id=51140232 Points: 28 # Comments: 6",
-     "source": "Hacker News",
-     "zh": "Plaud – Cybersecurity Incident"
+     "zh": "AI prevents racism by erasing races"
     },
     {
      "title": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes)",
@@ -1778,14 +1738,6 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)"
     },
     {
-     "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
-     "link": "https://www.techmeme.com/261231/p19#a261231p19",
-     "pubDate": "Thu, 31 Dec 2026 15:10:01 -0500",
-     "summary": "Summer Maxwell / Bloomberg : The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November &nbsp; &mdash;&nbsp; The US Federal Communications Commission issued its second approval for an orbital data cen",
-     "source": "Techmeme",
-     "zh": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)"
-    },
-    {
      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
      "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
      "pubDate": "Thu, 31 Dec 2026 18:13:23 +0000",
@@ -1794,12 +1746,20 @@ window.INDUSTRY_DATA = {
      "zh": "Elizabeth Holmes heads into 2027 still fighting her conviction"
     },
     {
-     "title": "赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词",
-     "link": "https://www.tmtpost.com/8259736.html",
-     "pubDate": "Fri, 01 Jan 2027 01:21:18 +0800",
-     "summary": "2027年，人类正在同时进入一个智慧越来越便宜、资本却越来越昂贵的时代。当人工智能开始大规模参与财富的创造，谁将最终拥有这些财富？这里是关于2027的12个重要判断。",
-     "source": "钛媒体",
-     "zh": "赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词"
+     "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+     "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+     "pubDate": "Thu, 31 Dec 2026 16:10:00 +0000",
+     "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+     "source": "TechCrunch",
+     "zh": "The next wave of fusion power startups promises to do it cheaper and faster"
+    },
+    {
+     "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+     "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+     "pubDate": "Thu, 31 Dec 2026 16:00:00 +0000",
+     "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+     "source": "TechCrunch",
+     "zh": "Nearly 190 new unicorns were minted in 2026 — here they are"
     }
    ]
   },
@@ -2058,28 +2018,76 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Agentic commerce at scale: Why trust is the new foundation for payments",
-     "link": "https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Thu, 21 Jan 2027 15:00:00 GMT",
-     "summary": "How will the ecosystem in Europe adapt as agentic commerce payments move from experimentation towards real world acceptance?",
-     "source": "Finextra",
-     "zh": "Agentic commerce at scale: Why trust is the new foundation for payments"
+     "title": "奥运攀岩热之后 岩馆酝酿“下一条线”",
+     "link": "http://www.eeo.com.cn/2027/0101/1148544.shtml",
+     "pubDate": "Fri, 01 Jan 2027 09:43:19 +0800",
+     "summary": "奥运带火了攀岩这项运动，比赛结束后，关注很快变成了搜索和订单到2026年，攀岩已成为美团休闲运动第一大搜索项，全年搜索量同比增长80%。",
+     "source": "经济观察网",
+     "zh": "奥运攀岩热之后 岩馆酝酿“下一条线”"
     },
     {
-     "title": "How SMEs can simplify cross-border money movement while reducing costs and complexity",
-     "link": "https://www.finextra.com/event-info/641/how-smes-can-simplify-cross-border-money-movement-while-reducing-costs-and-complexity?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Wed, 20 Jan 2027 15:00:00 GMT",
-     "summary": "How can financial institutions build trust through payment certainty, transparent pricing, and consistent execution?",
-     "source": "Finextra",
-     "zh": "How SMEs can simplify cross-border money movement while reducing costs and complexity"
+     "title": "在沈阳，澡堂装下了游客的一天",
+     "link": "http://www.eeo.com.cn/2027/0101/1148541.shtml",
+     "pubDate": "Fri, 01 Jan 2027 09:43:04 +0800",
+     "summary": "一件对沈阳人来说再普通不过的生活小事，正在变成外地游客认识沈阳的新方式。",
+     "source": "经济观察网",
+     "zh": "在沈阳，澡堂装下了游客的一天"
     },
     {
-     "title": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust",
-     "link": "https://www.finextra.com/event-info/651/trade-based-financial-crime-in-2027-exploring-threats-ai-and-portable-trust?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Tue, 19 Jan 2027 15:00:00 GMT",
-     "summary": "How are financial institutions combatting increasingly complex trade-based financial crime?",
-     "source": "Finextra",
-     "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
+     "title": "比亚迪电子执行董事江向荣被刑拘 去年薪酬超900万元",
+     "link": "https://finance.eastmoney.com/news/1350,202701013969813820.html",
+     "pubDate": "Fri, 01 Jan 2027 09:40:17 +0800",
+     "summary": "2026年12月31日晚间， 比亚迪电子 （00285.HK）公告称，公司执行董事江向荣已被公安机关刑事拘留，有关部门正在进行调查。 比亚迪电子 董事会于2026年12月30日获悉此事，并于次日决定暂停江向荣作为执行董事及相关董事委员会成员的所有行政及执行职务与权力，即时生效，直至另行通知。 公司表示，根据目前掌握的资料，该事项不涉及公司或其任何附属公司，亦与集团运营、业务活动或财务事务无关。 新黄河记者注意到，江向荣是 比亚迪电子 仅有的两名执行董事之一，2026年6月刚刚获得连任。 公开履历显示，江向荣生于1977年，1999年毕业于复旦大学应用化学专业，同年7月加入 比亚迪 ，2019年",
+     "source": "东方财富股票",
+     "zh": "比亚迪电子执行董事江向荣被刑拘 去年薪酬超900万元"
+    },
+    {
+     "title": "美债年末大抛售，10年期收益率逼近5.2%，创1999年来最高年终水平",
+     "link": "https://wallstreetcn.com/articles/3789356",
+     "pubDate": "Fri, 01 Jan 2027 09:36:05 +0800",
+     "summary": "2026年最后一个交易日，美国国债遭遇集中抛售，短期与长期收益率同步大幅上行。 12月31日，2年期至30年期所有主要美债收益率至少上行10个基点。 10年期美债收益率大幅上行11基点，逼近5.2%，创下1999年以来的最高年终水平。 WisdomTree指出，10年期美债今年停留在5%上方的时间已创下2006年以来之最。 两年期美债收益率当日则跳升13个基点，报4.996%，创2024年5月以来新高，并逼近5%的强技术阻力位。 此前， 美国政府宣布自1月1日起对精炼铜产品进口加征15%的关税 ，刺激铜价飙升；同时， 报道称特朗普正考虑对伊朗发动新一轮重大军事打击 ，推动国际油价和黄金走高。 ",
+     "source": "华尔街见闻",
+     "zh": "美债年末大抛售，10年期收益率逼近5.2%，创1999年来最高年终水平"
+    },
+    {
+     "title": "汽车国补只补新能源，2027年车市怎么走",
+     "link": "http://www.eeo.com.cn/2027/0101/1148534.shtml",
+     "pubDate": "Fri, 01 Jan 2027 09:35:38 +0800",
+     "summary": "燃油车此次退出以旧换新补贴，消费者购买燃油车将增加支出，可能更多转向新能源车，燃油车企将面临更大的调整压力。",
+     "source": "经济观察网",
+     "zh": "汽车国补只补新能源，2027年车市怎么走"
+    },
+    {
+     "title": "华为乾崑智驾云端智算规模占全国2%",
+     "link": "https://finance.eastmoney.com/news/1360,202701013969813767.html",
+     "pubDate": "Fri, 01 Jan 2027 09:35:04 +0800",
+     "summary": "1月1日，界面新闻获悉，华为乾崑智驾2026年研发投入接近200亿元，其中云端训练算力投入80亿元，云端智算规模达60 EFLOPS，约占全国智算总规模的2%。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "华为乾崑智驾云端智算规模占全国2%"
+    },
+    {
+     "title": "美国对加拿大加征汽车关税 提高至35%！卡尼怒斥美方违约：若落地 将毫不犹豫地采取相应行动",
+     "link": "https://finance.eastmoney.com/news/1344,202701013969813523.html",
+     "pubDate": "Fri, 01 Jan 2027 09:30:36 +0800",
+     "summary": "当地时间2026年12月31日，针对美国宣布将加拿大产 乘用车 及核心 汽车零部件 附加关税提高至35%，加拿大总理马克·卡尼表态称，美方这些关税措施完全缺乏正当理由，且直接违反了美国在《加拿大-美国-墨西哥协定》项下的义务。 卡尼表示，加拿大方面正在认真评估美国这些新的关税举措。卡尼称，如果这些关税付诸实施，加方“将毫不犹豫地采取相应行动，以保护加拿大工人和企业”。 美方当天在2025年3月启动的“232条款” 汽车 及零部件关税框架下签署公告，称将加拿大产 乘用车 及核心 汽车零部件 附加关税提高至35%（符合美墨加协定优惠条件的仅就非美国产值部分计征）。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "美国对加拿大加征汽车关税 提高至35%！卡尼怒斥美方违约：若落地 将毫不犹豫地采取相应行动"
+    },
+    {
+     "title": "科技巨头年度成绩单：苹果与亚马逊表现强劲 英伟达垫底",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969813398.html",
+     "pubDate": "Fri, 01 Jan 2027 09:30:30 +0800",
+     "summary": "1月1日，财闻海外资讯消息，过去一年，引领美国股市的七大科技巨头平均股价仅微涨0.1%，跑输标普500指数。 综合 去年12月31日 美国金融 市场数据，在七大科技巨头（M7）中， 苹果 （Apple）去年以24.1%的涨幅位居首位。 亚马逊 （Amazon）和Meta Platforms分别上涨18.8%和11.6%紧随其后。 相反， 微软 （Microsoft）下跌3.5%，Alphabet和 特斯拉 （Tesla）分别下跌10.3%和12.5%。 人工智能 半导体 龙头 英伟达 （Nvidia）大跌27.7%，在七只股票中表现最差。 同期，标普500指数上涨6.1%，M7的平均涨幅与之形",
+     "source": "东方财富股票",
+     "zh": "科技巨头年度成绩单：苹果与亚马逊表现强劲 英伟达垫底"
+    },
+    {
+     "title": "零跑汽车2026年累计交付超100万台",
+     "link": "https://finance.eastmoney.com/news/11262,202701013969813481.html",
+     "pubDate": "Fri, 01 Jan 2027 09:30:17 +0800",
+     "summary": "2026年，零跑全年累计交付1,003,337台，同比增长超68%。12月，全球交付达118,848台，连续6个月月销突破10万台。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "零跑汽车2026年累计交付超100万台"
     },
     {
      "title": "长期拧巴的人，往往有这4种表现",
@@ -2090,27 +2098,19 @@ window.INDUSTRY_DATA = {
      "zh": "长期拧巴的人，往往有这4种表现"
     },
     {
-     "title": "北交所将启动市值配售规则 网上申购设1万元市值门槛",
-     "link": "https://stock.eastmoney.com/news/11215,202701013969811246.html",
-     "pubDate": "Fri, 01 Jan 2027 09:20:14 +0800",
-     "summary": "2026年最后一天，12月31日晚间，北交所发布公告称，为落实中国证监会关于促进北交所新三板一体化高质量发展的决策部署，进一步强化一二级市场联动，修订了《北京证券交易所证券发行与承销管理细则》，同时会同中国证券登记结算有限责任公司（以下简称“中国结算”）修订了《北京证券交易所股票向不特定合格投资者公开发行与承销业务实施细则》，自2026年12月31日起向社会公开征求意见。 本次两项规则的修订内容主要包括：一是调整申购、配售模式。 投资者申购新股时，需持有北交所非限售股票及经北交所认可的其他非限售股票市值（以下简称“市值”），其他非限售股票的范围由北交所另行规定。投资者参与网上申购，需持有 1万",
+     "title": "2026深圳市人工智能生态大会举行 深圳模力营新主营启用",
+     "link": "https://finance.eastmoney.com/news/1355,202701013969812688.html",
+     "pubDate": "Fri, 01 Jan 2027 09:21:00 +0800",
+     "summary": "据 深圳特区 报，2026年12月31日，2026深圳市 人工智能 生态大会在南山智城举行。市委副书记、市长李运出席活动并致辞。 李运代表市委、市政府向大会召开和模力营 新主营 启用表示祝贺。他说，深圳将锚定打造全球 人工智能 先锋城市目标，加快向上游挺进、向下游延伸，聚焦 人工智能 所需的芯片、模型、数据、算力等领域，加大政策支持和资源投入，深入实施“人工智能+”行动，开发开放更多应用示范场景，完善人工智能安全防护体系，培育智能经济新形态。深圳将一如既往做好服务保障，为人工智能企业、科研机构、投资机构发展创造更好条件，携手抢抓人工智能发展机遇，共同创造AI时代美 好未来 。 会上发布了深圳市",
      "source": "东方财富股票",
-     "zh": "北交所将启动市值配售规则 网上申购设1万元市值门槛"
-    },
-    {
-     "title": "【财经分析】德国股市DAX指数连续四年上涨 企业盈利与利率走向或影响后市",
-     "link": "https://finance.eastmoney.com/news/1354,202701013969812388.html",
-     "pubDate": "Fri, 01 Jan 2027 09:14:30 +0800",
-     "summary": "新华财经法兰克福1月1日电（记者尹亮） 德国法兰克福股市12月30日结束2026年最后一个交易日的交易，DAX指数当日上涨0.35%，收于26585.06点。2026年，DAX指数屡次刷新历史高点纪录，全年累计上涨8.55%， 连续第四年实现年度上涨 。 分析人士指出，尽管受地缘政治冲突、能源价格上涨、货币政策收紧等多重因素冲击，2026年德国股市展现出较强韧性。展望2027年，德国上市企业能否兑现较高的盈利增长预期、 人工智能 投资能否产生更广泛的经济效益以及高利率环境下市场估值如何变化，将成为影响德国股市走势的关键。 德国股市四年涨近九成 2026年多次刷新高点纪录 综合 德国多家财经媒体",
-     "source": "东方财富股票",
-     "zh": "【财经分析】德国股市DAX指数连续四年上涨 企业盈利与利率走向或影响后市"
+     "zh": "2026深圳市人工智能生态大会举行 深圳模力营新主营启用"
     },
     {
      "title": "分化成2026年公募关键词 绩优基金经理怎么看2027年投资主线？",
      "link": "https://finance.eastmoney.com/news/1344,202701013969811186.html",
      "pubDate": "Fri, 01 Jan 2027 09:14:28 +0800",
      "summary": "整体来看，分化才是2026年的公募基金的关键字。 截至2026年12月31日，纳入统计的13222只产品中，正收益5742只，负收益则是7474只，占比56.53%，全部基金的收益均值在-6.84%。上半年排名前十的基金彼时收益均超150%，但到了年底，这些前十的产品近半回吐上半年盈利，甚至陷入年度亏损。 分化之下怎么看2027年的行情，部分绩优基金经理也亮出观点。 极致分化后关注什么？ 就当下的行情分化，2026季军基嘉实科技创新的基金经理王贵重给出自己的判断。他认为，2026年极致分化之后，2027年价值与成长或都有再平衡需求：市场风险偏好偏低或盈利验证不足时，现金流稳定、估值合理的价值红",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "分化成2026年公募关键词 绩优基金经理怎么看2027年投资主线？"
     },
     {
@@ -2118,16 +2118,8 @@ window.INDUSTRY_DATA = {
      "link": "https://finance.eastmoney.com/news/11158,202701013969810971.html",
      "pubDate": "Fri, 01 Jan 2027 09:08:27 +0800",
      "summary": "【导读】2026年度冠军基金业绩接近翻倍 2026年A股行情正式收官，基金业绩年度榜单也随之出炉。 这一年，A股先扬后挫：二季度科技主线极致单边上扬，下半年整体承压。全年沪深300指数下跌13.91%，创业板指跌幅达30.47%。上半年全市场199只主动权益基金收益翻倍，而走完全年，已无一只“翻倍基”。 在这样的市场环境中，主动权益基金年度排名出现明显分化。全市场5048只主动权益基金（按基金主代码计）2026年平均单位净值增长率为-12.12%，仅957只产品取得正收益，正收益占比为18.96%，年度回报率首尾相差166个百分点。 作为年度“重头戏”，今年主动权益年度冠军基金并无悬念，易方达",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "榜单出炉！96.93% 杨宗昌一人包揽冠亚军 五年期业绩冠军也是他"
-    },
-    {
-     "title": "卢伟冰：小米汽车2026年全年交付量超过43万台",
-     "link": "https://finance.eastmoney.com/news/1350,202701013969810758.html",
-     "pubDate": "Fri, 01 Jan 2027 09:00:54 +0800",
-     "summary": "1月1日小米集团合伙人、总裁卢伟冰在社交平台发文披露， 2026年 小米汽车 全年交付量超过43万台 ，并附上了“2026年交付量超过430000台”的官方数据图。 这一数字意味着 小米汽车 连续第二年站上40万辆关口，但对照年初雷军定下的55万辆年度目标， 完成率约为 78.2% 。 从月度节奏看，2026年交付呈前低后高走势：1月交付超3.9万台，2月至3月回落至2万台区间，4月至8月稳定在3万台上下，9月升至4万台以上，10月和11月连续两个月站上5万台。 11月单月交付51,254辆，在当月新势力阵营中排名第一 。 产能端为这一节奏提供了支撑。北京亦庄二期、三期与武汉工厂陆续投产， 四",
-     "source": "东方财富股票",
-     "zh": "卢伟冰：小米汽车2026年全年交付量超过43万台"
     },
     {
      "title": "Why China is worried about AI’s encryption threat",
@@ -2136,14 +2128,6 @@ window.INDUSTRY_DATA = {
      "summary": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
      "source": "Financial Times",
      "zh": "Why China is worried about AI’s encryption threat"
-    },
-    {
-     "title": "英国重新加入欧盟教育交流与合作项目",
-     "link": "https://stock.eastmoney.com/news/1438,202701013969810877.html",
-     "pubDate": "Fri, 01 Jan 2027 09:00:15 +0800",
-     "summary": "当地时间2027年1月1日，根据英国与欧盟此前达成的协议， 英国正式重新加入欧盟的 教育 交流与合作项目“伊拉斯谟+计划” 。这是英国“脱欧”后推动英欧关系重启的又一重要举措。 根据协议，英国将于2027年投入约5.7亿英镑参与该项目。英国学生可从2027年1月起通过这一项目赴欧盟国家留学最多一年，第一学年可有超过10万人受惠，包括高校学生以及参加继续 教育 和学徒培训项目者。 “伊拉斯谟+计划”前身为“伊拉斯谟计划”，为欧盟1987年设置的青年 教育 培训项目，旨在促进欧盟内高校合作与人才流动，2014年升级为“伊拉斯谟+计划”。英国2020年1月底正式脱离欧盟，2021年初退出这一项目。 ",
-     "source": "东方财富股票",
-     "zh": "英国重新加入欧盟教育交流与合作项目"
     },
     {
      "title": "保险公司资产负债管理新规今起实施 监管指标不达标险企可获三年过渡期",
@@ -2162,28 +2146,12 @@ window.INDUSTRY_DATA = {
      "zh": "2026公募业绩榜单出炉：杨宗昌包揽冠亚基 全市场六成产品亏损"
     },
     {
-     "title": "连续两年升值后 人民币对美元汇率2027如何走",
-     "link": "https://forex.eastmoney.com/news/11142,202701013969808698.html",
-     "pubDate": "Fri, 01 Jan 2027 08:41:14 +0800",
-     "summary": "在贸易顺差、企业结汇的支撑下，2026年全年，人民币对美元即期汇率 升值超4.5% ，人民币对美元中间价升幅达到 4.69% 。这是人民币对美元 连续第二年升值 ，2025年，人民币对美元即期汇率升值超4.2%。 展望2027年， 综合 多家机构的观点，人民币汇率或将呈现 偏强震荡走势 。 中国人民 银行 货币政策委员会2026年第四季度例会在研究下阶段货币政策主要思路时指出，要坚持市场在汇率形成中的决定性作用，增强外汇市场韧性，稳定市场预期，保持人民币汇率在合理均衡水平上的基本稳定。 中国 民生银行 研究院认为，尽管美中利差已升到历史高位水平，但在汇率政策持续稳定市场预期情况下，预计2027",
-     "source": "东方财富资讯",
-     "zh": "连续两年升值后 人民币对美元汇率2027如何走"
-    },
-    {
      "title": "网传广西百色一货车推行小轿车，警方通报：未造成人员受伤，双方已就赔偿达成一致",
      "link": "http://www.eeo.com.cn/2027/0101/1148464.shtml",
      "pubDate": "Fri, 01 Jan 2027 08:13:11 +0800",
      "summary": "2027年1月1日，广西百色市公安局交通管理支队发布警情通报：2026年12月31日，网传我辖区一辆货车推行小轿车的视频引发关注。经查，当日12时50分许，李某某（男，53岁）驾驶一辆重型仓栅式货车通过站前大道与城东大道交叉路口时，与同向行驶的一辆小型普通客车发生剐蹭，因货车存在视线盲区且车内音响音量过大，小车在被推行约100米后，货车司机才发现异常并及时停车查看。事故未造成人员受伤。经检测，已排除双方驾驶人酒驾、毒...",
      "source": "经济观察网",
      "zh": "网传广西百色一货车推行小轿车，警方通报：未造成人员受伤，双方已就赔偿达成一致"
-    },
-    {
-     "title": "跨年夜“突生变局”！交易员火速押注美联储年中前加息三次",
-     "link": "https://futures.eastmoney.com/news/11233,202701013969805573.html",
-     "pubDate": "Fri, 01 Jan 2027 08:10:01 +0800",
-     "summary": "或许鲜有人能预想到，在2027年新年伊始，全球利率市场的紧缩预期便骤然升温…… 在刚刚过去的2026年最后一个交易日，随着中东地缘局势再度引爆油价，利率 期货 交易员大幅上调了对美联储进一步收紧货币政策的押注—— 市场眼下普遍预计，美联储决策者将在2027年上半年加快抗击通胀的步伐，年中前极有可能累计加息三次，每次25个基点。 这一剧烈的预期重定价，彻底打破了部分投资者对新一年政策趋缓的幻想，也标志着华尔街正以一种极具紧迫感的“鹰派姿态”迈入2027年。 芝商所的美联储观察工具显示，利率 期货 市场的交易员最新预计，美联储在6月利率决议后将联邦基金利率目标区间升至4.75%-5%的概率—— 即",
-     "source": "东方财富资讯",
-     "zh": "跨年夜“突生变局”！交易员火速押注美联储年中前加息三次"
     },
     {
      "title": "Trump raises tariff on Canadian cars to 35%",
@@ -2288,14 +2256,6 @@ window.INDUSTRY_DATA = {
      "summary": "2026年的美股可谓跌宕起伏。 受伊朗战争影响，四大股指在3月下旬几乎同时触底（纳斯达克100指数下跌9%，标普500指数下跌7%），随后一路飙升。 罗素2000指数率先见顶，在8月中旬上涨24%，纳斯达克100指数在10月6日与标普500指数创下历史新高后也紧随其后，但随后人工智能的冲击使其在11月20日之前回落至接近平局。 最终收盘时，涨幅最高和最低的指数之间的差距仅为5点：纳斯达克100指数上涨7.8%，标普500指数上涨6.0%，罗素2000指数上涨5.6%，道琼斯指数上涨2.9%。 板块方面，伊朗战事冲击全球能源供应，推动能源股成为全年最大赢家，能源板块累涨约40%；医疗保健、必需消",
      "source": "华尔街见闻",
      "zh": "2026年美股赢家输家大洗牌，能源股狂飙40%领跑，AI交易退烧、价值股逆袭"
-    },
-    {
-     "title": "特朗普将加拿大汽车关税提高至35%，赴美扩产可享10%优惠税率",
-     "link": "https://wallstreetcn.com/articles/3789351",
-     "pubDate": "Fri, 01 Jan 2027 06:21:18 +0800",
-     "summary": "在新年到来之际，特朗普对汽车行业祭出关税“大棒”和投资“胡萝卜”。 当地时间12月31日，美国白宫发布两份由特朗普签署的总统公告， 宣布将加拿大乘用车及核心汽车零部件的关税提高至35% ，同时推出新的投资激励计划，鼓励汽车制造商扩大美国本土汽车及发动机产能。 根据新规， 承诺扩大美国本土产能并获得批准的企业可享受关税减免，包括将部分进口产品的综合关税税率降至10%，或对符合美墨加协定（USMCA）条件的汽车，仅就其非美国含量部分征收20%的关税。 优惠期限与美国本土新增产能的建设及形成周期挂钩，具体由美国商务部长确定。 特朗普还在公告中透露，美国与加拿大正接近达成一项贸易协议，但强调维持关税是",
-     "source": "华尔街见闻",
-     "zh": "特朗普将加拿大汽车关税提高至35%，赴美扩产可享10%优惠税率"
     }
    ]
   },

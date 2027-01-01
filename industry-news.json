@@ -1,5 +1,5 @@
 {
- "generated_at": "2027/1/1 17:11:38",
+ "generated_at": "2027/1/1 17:31:41",
  "recent_days": 7,
  "industries": [
   {
@@ -777,6 +777,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Solar Yearbook 2026: Mexico revives utility-scale PV development",
+     "link": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-mexico-revives-utility-scale-pv-development/",
+     "pubDate": "Fri, 01 Jan 2027 09:15:00 +0000",
+     "summary": "Mexico’s utility-scale solar market regained momentum in 2026 as new public-private investment schemes unlocked gigawatts of renewable energy projects. Major financing deals, regulatory approvals and solar-plus-storage developments signaled renewed investor confidence after years of uncertainty. The",
+     "source": "pv magazine",
+     "zh": "Solar Yearbook 2026: Mexico revives utility-scale PV development"
+    },
+    {
      "title": "Greece installs record 2.9 GW of solar in first 10 months of 2026",
      "link": "https://www.pv-magazine.com/2027/01/01/greece-installs-record-2-9-gw-of-solar-in-first-10-months-of-2026/",
      "pubDate": "Fri, 01 Jan 2027 08:30:00 +0000",
@@ -895,14 +903,6 @@
      "summary": "Researchers in Switzerland have found that energy communities could significantly accelerate rooftop solar deployment, particularly in multifamily buildings. A nationwide simulation estimates that electricity sharing could support approximately 26,000 additional photovoltaic installations and 650 MW",
      "source": "pv magazine",
      "zh": "Swiss energy communities could unlock 650 MW of additional solar"
-    },
-    {
-     "title": "Solar Yearbook 2026: Italy closes in on 7 GW of annual solar installations",
-     "link": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-italy-closes-in-on-7-gw-of-annual-solar-installations/",
-     "pubDate": "Thu, 31 Dec 2026 12:00:00 +0000",
-     "summary": "Italy could install around 7 GW of solar capacity in 2026, surpassing last year's deployment as utility-scale and commercial projects drive growth and cumulative capacity approaches 50 GW. New incentives and expanding battery storage support the outlook, although weaker residential demand, permittin",
-     "source": "pv magazine",
-     "zh": "Solar Yearbook 2026: Italy closes in on 7 GW of annual solar installations"
     },
     {
      "title": "Oil’s War Premium Returns With a Vengeance",
@@ -1652,7 +1652,7 @@
      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
      "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
      "pubDate": "Fri, 01 Jan 2027 08:13:18 +0000",
-     "summary": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 7 # Comments: 0",
      "source": "Hacker News",
      "zh": "A toy phone sold on Amazon had a hidden program in it to check in and send texts"
     },
@@ -1732,7 +1732,7 @@
      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
      "link": "https://github.com/openai/codex/issues/71902",
      "pubDate": "Fri, 01 Jan 2027 07:21:10 +0000",
-     "summary": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 105 # Comments: 22",
+     "summary": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 141 # Comments: 37",
      "source": "Hacker News",
      "zh": "Codex Desktop sends raw Git diffs to analytics with analytics disabled"
     },
@@ -2081,6 +2081,62 @@
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "新增31家 北京经开区知识产权试点优势单位持续扩容",
+     "link": "https://finance.eastmoney.com/news/1350,202701013969859829.html",
+     "pubDate": "Fri, 01 Jan 2027 17:11:00 +0800",
+     "summary": "据北京亦庄公众号消息，近日，北京市 知识产权 局公布2026年认定北京市 知识产权 试点优势单位及复审通过单位名单。根据名单，北京经济技术开发区（北京亦庄）共计31家企业被认定为2026年北京市 知识产权 试点优势单位，其中，北京市知识产权试点单位25家，北京市知识产权优势单位6家。截至目前，北京经开区拥有北京市知识产权试点优势单位375家。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "新增31家 北京经开区知识产权试点优势单位持续扩容"
+    },
+    {
+     "title": "杨宗昌拿下双料冠军，化学学科出身，如何练成冠军体？",
+     "link": "https://stock.eastmoney.com/news/11246,202701013969859767.html",
+     "pubDate": "Fri, 01 Jan 2027 17:10:31 +0800",
+     "summary": "财联社1月1日讯 2026年已经过去，年度基金业绩排名落定，易方达基金的杨宗昌也成为市场关注的焦点。 Choice数据显示，截至2026年12月31日，杨宗昌管理的易方达供给改革、易方达产业机遇全年回报分别为 96.93%、93.26% ，包揽主动权益基金业绩冠亚军，且两只产品的全年收益比季军高出30个百分点，形成 断层领先优势 。此外，易方达供给改革近五年单位净值增长率为 193.38% ，同样位居主动权益基金第一。 在科技主线快速上行阶段，杨宗昌抓住科技板块上行机遇，产品净值大幅上涨，上半年收益均实现翻倍。 进入下半年，市场震荡加剧，而杨宗昌早在二季度便止盈部分涨幅较高的科技股，并逐步配置",
+     "source": "东方财富股票",
+     "zh": "杨宗昌拿下双料冠军，化学学科出身，如何练成冠军体？"
+    },
+    {
+     "title": "美国情报部门未认定古巴有能威胁美国的导弹",
+     "link": "https://finance.eastmoney.com/news/11790,202701013969859936.html",
+     "pubDate": "Fri, 01 Jan 2027 17:09:36 +0800",
+     "summary": "美国情报部门日前称，并未认定古巴有能威胁美国的导弹。这再次令美国政府对古巴动武的理由站不住脚。 路透社2026年12月31日以3名知情人士为消息源报道，美国情报界无法认定古巴正在测试或制造能够袭击美国本土的导弹。虽然他们没有提供更多细节，但其他可靠渠道也显示，并无证据显示古巴有足以对美国构成威胁的导弹开发项目。（ 新华网 ） （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "美国情报部门未认定古巴有能威胁美国的导弹"
+    },
+    {
+     "title": "白宫超级智能协议落地 美头部AI企业引入第三方监管机构 OpenAI、Anthropic、Meta在列",
+     "link": "https://finance.eastmoney.com/news/1416,202701013969859632.html",
+     "pubDate": "Fri, 01 Jan 2027 17:09:00 +0800",
+     "summary": "《科创板日报》1月1日讯 据Semafor报道，当地时间周四，美国国家情报总监杰伊克莱顿（Jay Clayton）透露，OpenAI、 Anthropic 、Meta等头部科技企业，已经聘请第三方独立机构开展AI安全监督。这是它们今年早些时候与白宫签署一份非约束性协议的配套举措。 作为白宫《超级智能协议》签署方，这些企业还按要求设立了内部安全保障团队，并成立独立的董事会层级委员会，监督内部管控机制，在12月31日的截止日前完成相关安排。 谷歌、 SpaceX 、 英伟达 ，以及后续加入的 亚马逊 、 微软 等企业代表，同样签署了这份协议。 报道称，在截止日前搭建完外部监督机制，有助于美国政府传",
+     "source": "东方财富股票",
+     "zh": "白宫超级智能协议落地 美头部AI企业引入第三方监管机构 OpenAI、Anthropic、Meta在列"
+    },
+    {
+     "title": "连跌四天后 国内品牌金饰克价全线上涨",
+     "link": "https://stock.eastmoney.com/news/11219,202701013969859539.html",
+     "pubDate": "Fri, 01 Jan 2027 17:07:22 +0800",
+     "summary": "1月1日，国内品牌金饰克价集体上调，此前已 连跌4天 。 其中， 周生生 金饰克价报1076元，单日上涨18元；老庙 黄金 金饰克价报1075元，单日上涨18元； 老凤祥 足金 饰品 克价报1075元，单日上涨15元； 周大福 金饰克价报1075元，单日上涨13元。 现货 黄金 连跌4个交易日后迎来上涨。美东时间2026年12月31日， 现货 黄金 价日内涨1.44%，收报3577.17美元/盎司 。 纵观全年，现货黄金2026年 累计下跌超17%，创下2013年以来最大年度跌幅 。 每日经济新闻 综合 21财经、行情信息 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "连跌四天后 国内品牌金饰克价全线上涨"
+    },
+    {
+     "title": "存储巨头押注下一代光刻技术 计划明年将High-NA EUV导入DRAM量产",
+     "link": "https://finance.eastmoney.com/news/1355,202701013969859294.html",
+     "pubDate": "Fri, 01 Jan 2027 17:05:44 +0800",
+     "summary": "《科创板日报》1月1日讯 头部存储厂正押注下一代光刻技术。 据朝鲜日报（ChosunBiz）援引业内人士消息， 三星预计将在2027至2028年追加采购2至3台高数值孔径极紫外（High-NA EUV） 光刻机 ，设备采购总额预估在1.1万亿至1.65万亿韩元 。三星此前已在京畿道华城园区引入一台研发机型， 规划完成工艺、良率与生产效率验证后，在2028年成为全球首家将该设备导入DRAM量产线的芯片制造商 。 与此同时，据TheElec报道，三星的竞争对手 SK海力士 也设定了2028年将High-NA EUV导入DRAM量产的目标 。2025年9月，该公司宣布，已在韩国利川M16晶圆厂安装 ",
+     "source": "东方财富股票",
+     "zh": "存储巨头押注下一代光刻技术 计划明年将High-NA EUV导入DRAM量产"
+    },
+    {
+     "title": "12家券商发布1月金股：两家热门网安企业上榜 家电龙头最受青睐",
+     "link": "https://stock.eastmoney.com/news/11134,202701013969859144.html",
+     "pubDate": "Fri, 01 Jan 2027 17:01:09 +0800",
+     "summary": "岁末年初，已有 申万宏源 、平安证券、 中信建投 、 国信证券 等12家券商发布1月金股。从发布的个股数量看， 美的集团 获得4家券商青睐 （ 申万宏源 、 太平洋 证券、 西部证券 、爱建证券）， 贵州茅台 、 桐昆股份 、 深信服 、 海螺水泥 、 吉利汽车 、 海康威视 、 中航沈飞 、 北方华创 、 山西汾酒 、 恒立液压 、锦江饭店、 石头科技 分别获两家券商推荐。 美的集团 股价2026年全年上涨27.45%，并触及 历史新高 。业绩上，2026年前三季度，公司实现营收3690.87亿元，同比+1.20%，实现归母净利润413.93亿元，同比+9.27%，扣非归母净利润为287.8",
+     "source": "东方财富资讯",
+     "zh": "12家券商发布1月金股：两家热门网安企业上榜 家电龙头最受青睐"
+    },
+    {
      "title": "SmartStop Self Storage REIT declares $0.1333 dividend",
      "link": "https://seekingalpha.com/news/4687942-smartstop-self-storage-reit-declares-01333-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 01 Jan 2027 03:58:26 -0500",
@@ -2129,6 +2185,22 @@
      "zh": "UDR declares $0.145 dividend"
     },
     {
+     "title": "人形机器人商业化进阶：文旅投放加码 工业应用闯关",
+     "link": "https://stock.eastmoney.com/news/11134,202701013969853277.html",
+     "pubDate": "Fri, 01 Jan 2027 16:47:55 +0800",
+     "summary": "为满足高峰时段每15分钟一场的比赛需求，长隆乐园一处 机器人 障碍赛点位将设备增加到三台轮值；在汽配工厂， 机器人 则需要适应柔性片材、壳体等不同工件，验证上下料能力。真实业务中的客流、工件和生产节拍，正在影响 机器人 的配置与应用进度。 智元联合创始人、联席总裁熊彦近日接受财联社记者采访时表示，长隆项目开园首周补充投放50多台 机器人 ，追加的直接依据是游客参与意愿和点位服务需求。工业领域，智元披露与 龙旗科技 的合作已出现 跨产线、跨工序和跨机型复购 ；宇树科技（688836.SH）公布的汽配上下料项目则仍处于阶段性试点。 不同项目的推进阶段，也反映出客户需求的差异。宇树科技相关人士向财联",
+     "source": "东方财富资讯",
+     "zh": "人形机器人商业化进阶：文旅投放加码 工业应用闯关"
+    },
+    {
+     "title": "刚刚 利好来了！芯片大消息 韩国2026年12月芯片出口额同比暴增258.5%",
+     "link": "https://finance.eastmoney.com/news/1360,202701013969851179.html",
+     "pubDate": "Fri, 01 Jan 2027 16:44:20 +0800",
+     "summary": "【导读】芯片的好消息 大家好啊，2027年的第一天，简单关注一下芯片的好消息。 去年，韩国出口额 逼近1.2万亿美元 ，创下历史最高纪录；成为继美国、德国和中国之后， 全球第四个加入“出口万亿美元俱乐部”的国家 。预计全年出口额也将位居全球第四。 1月1日，数据显示，韩国去年12月出口延续强劲增长，主要受到全球 半导体 需求的推动， 人工智能 投资热潮带来的增长势头几乎没有减弱迹象。 韩国关税厅周五公布的数据显示，经工作日因素调整后，去年12月出口额 同比增长103.3% ，高于11月修正后的100.3%。12月出口总额达到1413亿美元。自2025年6月以来，韩国出口每个月都实现了同比增长。",
+     "source": "东方财富资讯",
+     "zh": "刚刚 利好来了！芯片大消息 韩国2026年12月芯片出口额同比暴增258.5%"
+    },
+    {
      "title": "从“开门红”到“关门黑”！AI交易退潮，对冲基金或迎2022年以来最差年份",
      "link": "https://wallstreetcn.com/articles/3789372",
      "pubDate": "Fri, 01 Jan 2027 16:29:22 +0800",
@@ -2159,6 +2231,14 @@
      "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
      "source": "CNBC",
      "zh": "Will the Iran war end in 2027? Why experts see a prolonged standoff"
+    },
+    {
+     "title": "楼市新信号！北京、上海，二手房成交创近五年新高",
+     "link": "https://money.eastmoney.com/news/11261,202701013969845715.html",
+     "pubDate": "Fri, 01 Jan 2027 15:58:00 +0800",
+     "summary": "最新数据显示，京沪两地2026年二手房成交规模 创近五年新高 。 一线城市 房地产 市场正加快复苏。 上海方面，安居客上海统计显示，2026年上海二手房累计网签 29.24万套 （含商业），比2025年多卖3.8万套，同比增长约15%，创下近5年来新高。其中，12月单月二手房成交约2.42万套（含商业），已 连续10个月突破2.3万套 、连续3个月突破2.4万套。房价方面，国家统计局数据显示，自2026年2月以来，上海二手房价连续多月环比上涨，并在同年9月首次实现同比回升，到11月同比涨幅扩大至3.3%。 北京方面，据北京链家研究院数据统计，2026年12月，北京市二手住宅网签量为1.55万套",
+     "source": "东方财富资讯",
+     "zh": "楼市新信号！北京、上海，二手房成交创近五年新高"
     },
     {
      "title": "原研退场、国产接棒，20个药品注册证书注销",
@@ -2201,100 +2281,20 @@
      "zh": "分子圆桌派第二期：Biotech 如何持续盈利"
     },
     {
+     "title": "新势力收官2026：零跑全年交付首破百万 小鹏“逆袭”至榜眼、蔚来进入“蓄力期”",
+     "link": "https://stock.eastmoney.com/news/11231,202701013969842231.html",
+     "pubDate": "Fri, 01 Jan 2027 15:23:14 +0800",
+     "summary": "随着零跑、小鹏、理想、 蔚来 于2027年首日先后披露2026年12月及全年交付数据，造车新势力2026年收官战局尘埃落定。 零跑汽车 以全年交付突破100万辆高居榜首 ； 小鹏集团 凭借单月交付连续三个月刷新历史纪录，全年排名升至第二 ； 理想汽车 和 蔚来 汽车 虽完成四季度交付指引，但二者12月均未迎来年末“翘尾”。 零跑汽车 2026年12月交付新车118,848辆，同比增长96.69%，连续六个月实现单月交付过10万辆；2026年全年交付 1,003,337辆 ， 同比增长68.19% ，完成全年交付100万辆目标。其中，海外出口全年累计超过24万辆。 “2027年预计新增四款车型，",
+     "source": "东方财富资讯",
+     "zh": "新势力收官2026：零跑全年交付首破百万 小鹏“逆袭”至榜眼、蔚来进入“蓄力期”"
+    },
+    {
      "title": "2026年，金银史诗级暴跌",
      "link": "https://wallstreetcn.com/articles/3789370",
      "pubDate": "Fri, 01 Jan 2027 15:20:46 +0800",
      "summary": "2026年，黄金和白银由年初的历史高位急转直下， 以美元计的年度下跌金额双双创下纪录 。 加息预期、通胀压力、美元走强和获利资金撤离 ，终结了此前的涨势 。 道琼斯市场数据显示，周四（2026年12月31日）收盘， Comex黄金2026全年下跌17.13%，报3584.70美元/盎司 ，创2013年以来最大年度跌幅。 Comex白银全年重挫39.48%，报42.442美元 ，跌幅为1981年以来最大。 两大贵金属2026年最后一个交易日反弹，黄金结算价上涨1.82%，白银上涨5.38%，均结束三连跌。在美国宣布对精炼铜加征进口关税后，金属市场整体走高。 市场焦点已转向2027年。 美联储20",
      "source": "华尔街见闻",
      "zh": "2026年，金银史诗级暴跌"
-    },
-    {
-     "title": "马斯克Grok 5发布，2.9万个智能体重建曼哈顿，科技投资人：Grok已跻身\"AI四强\"",
-     "link": "https://wallstreetcn.com/articles/3789368",
-     "pubDate": "Fri, 01 Jan 2027 13:49:22 +0800",
-     "summary": "让AI写一个小游戏，已经不是什么稀奇事了。但如果让它把整个曼哈顿搬进电脑里呢？马斯克的Grok 5交出了一份这样的作业。 当地时间12月31日，马斯克旗下SpaceX超级智能部门（SpaceXSI）正式发布新一代旗舰模型Grok 5 Beta。 这款被官方定义为专为编程、工程和知识工作打造的旗舰模型，在多项核心指标上实现了惊人的跨越式增长。 在SpaceX公布的测试中，Grok 5在模拟SpaceX可重复使用火箭研发问题的导航与控制测试中取得94.8%的成绩，远高于上一代Grok 4.7的33.1%。 第三方评测机构Artificial Analysis公布的数据同样显示， Grok 5的综合",
-     "source": "华尔街见闻",
-     "zh": "马斯克Grok 5发布，2.9万个智能体重建曼哈顿，科技投资人：Grok已跻身\"AI四强\""
-    },
-    {
-     "title": "韩国12月出口翻倍，芯片贡献近四分之三增量",
-     "link": "https://wallstreetcn.com/articles/3789369",
-     "pubDate": "Fri, 01 Jan 2027 13:30:53 +0800",
-     "summary": "AI基础设施投资热潮推动韩国出口升至单月历史新高，半导体是最主要的增长来源，贸易顺差首次突破600亿美元。 韩国1月1日（周五）公布的数据显示，2026年 12月出口额同比增长103.3%，达到1413亿美元 。其中， 半导体出口增长约258%，至744.5亿美元 。据测算，芯片贡献了当月出口同比增量的近四分之三。 强劲出口为韩国创纪录的一年收官。 2026年全年出口增长68.2%，达到1.19万亿美元 ，半导体约占45%。韩国央行已将 2027年经济增长预期从2.9%大幅上调至4.1% ，理由是芯片热潮带动的出口和投资持续强劲。 前景能否延续，部分取决于AI投资热潮的持续性。 市场对数据中心",
-     "source": "华尔街见闻",
-     "zh": "韩国12月出口翻倍，芯片贡献近四分之三增量"
-    },
-    {
-     "title": "跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？",
-     "link": "https://wallstreetcn.com/articles/3789365",
-     "pubDate": "Fri, 01 Jan 2027 13:30:37 +0800",
-     "summary": "2026年，标普500指数全年上涨6%，但这条上涨之路远非坦途。全年有八个月收跌，却仍以年度上涨收官，这在标普历史上尚属首次。拉长时间轴来看，2026年真正主导市场的是三条主线： 霍尔木兹海峡关闭引发的史上最大石油供应冲击 、 沃什执掌的美联储从降息转向加息 ，以及 AI资本开支热潮撞上融资账单 。 油价、美联储与AI建设争夺同一笔稀缺的美元，谁需要融资，谁就得付出代价。高盛Tony Pasquariello将其概括为一条“令人不安的真相”： 盈利增长非常强劲，但市场失去了为其付费的兴趣 ，所有十个主要市场都出现了每股收益上升、市盈率下降的局面。摩根士丹利的Matthew Garman则称这一",
-     "source": "华尔街见闻",
-     "zh": "跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？"
-    },
-    {
-     "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
-     "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
-     "pubDate": "Fri, 01 Jan 2027 05:01:01 GMT",
-     "summary": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
-     "source": "CNBC",
-     "zh": "The strongest El Niño in decades is set to push up shipping and food prices in 2027"
-    },
-    {
-     "title": "Did we misread the youth mental health crisis?",
-     "link": "https://www.ft.com/content/c5fcd454-3558-4c20-998f-03db45ed1fd8?syn-25a6b1a6=1",
-     "pubDate": "Fri, 01 Jan 2027 05:00:19 GMT",
-     "summary": "Shifts in norms around discussing and interpreting mental health make trends in prevalence hard to unpick",
-     "source": "Financial Times",
-     "zh": "Did we misread the youth mental health crisis?"
-    },
-    {
-     "title": "This is the year to celebrate our humanity",
-     "link": "https://www.ft.com/content/e834d4ed-d851-4947-9afc-7841bb86be4c?syn-25a6b1a6=1",
-     "pubDate": "Fri, 01 Jan 2027 05:00:19 GMT",
-     "summary": "Growing demand for bespoke ‘experiences’ suggests people crave a sense of agency",
-     "source": "Financial Times",
-     "zh": "This is the year to celebrate our humanity"
-    },
-    {
-     "title": "The world in business for 2027",
-     "link": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1",
-     "pubDate": "Fri, 01 Jan 2027 05:00:09 GMT",
-     "summary": "Where power, profits and pressure points are likely to emerge across key sectors",
-     "source": "Financial Times",
-     "zh": "The world in business for 2027"
-    },
-    {
-     "title": "Switzerland’s surplus bankers: unemployment in sector hits record high",
-     "link": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
-     "pubDate": "Fri, 01 Jan 2027 05:00:09 GMT",
-     "summary": "Collapse of Credit Suisse and adoption of AI reshape jobs market in one of world’s leading financial centres",
-     "source": "Financial Times",
-     "zh": "Switzerland’s surplus bankers: unemployment in sector hits record high"
-    },
-    {
-     "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-     "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-     "pubDate": "Fri, 01 Jan 2027 03:19:36 GMT",
-     "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame affordability crisis",
-     "source": "Financial Times",
-     "zh": "Trump to hit Canadian cars with 35% tariff in escalation of trade war"
-    },
-    {
-     "title": "Trump says ‘nothing imminent’ on Iran",
-     "link": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
-     "pubDate": "Fri, 01 Jan 2027 02:55:23 GMT",
-     "summary": "Oil prices rose on Thursday amid speculation that the US plans a new wave of strikes",
-     "source": "Financial Times",
-     "zh": "Trump says ‘nothing imminent’ on Iran"
-    },
-    {
-     "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-     "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-     "pubDate": "Thu, 31 Dec 2026 23:45:00 GMT",
-     "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-     "source": "MarketWatch",
-     "zh": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?"
     }
    ]
   },

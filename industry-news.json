@@ -1,5 +1,5 @@
 {
- "generated_at": "2027/1/1 11:54:19",
+ "generated_at": "2027/1/1 12:11:34",
  "recent_days": 7,
  "industries": [
   {
@@ -1561,6 +1561,46 @@
    "total": 18,
    "items": [
     {
+     "title": "美国站收款和履约数据回传CCPA，隐私合规怎么划边界？",
+     "link": "https://www.baijing.cn/question/639809",
+     "pubDate": "Fri, 01 Jan 2027 04:04:47 +0000",
+     "summary": "做北美DTC家居，月流水约80万美元，用Shopify加Stripe收款、ShipBob发货，平均回款周期7天、妥投3天。上个月法务提醒：支付与物流链路回传的邮箱、地址、订单号都可能算CCPA下的个人信息，用户要求删除时我们只删了CRM，支付侧和物流侧没同步。试过在Stripe后台导出再人工核对，但每天3000单根本追不上。卡在“履约必需”和“可删除”怎么划边界，需不需要在结算页单独加披露并留存同意记录。",
+     "source": "白鲸出海",
+     "zh": "美国站收款和履约数据回传CCPA，隐私合规怎么划边界？"
+    },
+    {
+     "title": "对谈罗振宇：2027年值得关注的趋势及信号",
+     "link": "https://www.huxiu.com/article/4918461.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 12:00:00 +0800",
+     "summary": "每年底，罗老师都会用一场跨年演讲，来总结和预判新的趋势。罗老师说，未来10年、20年的关键词，可能都是一个词：门槛。 我很好奇，什么是他眼中的新共识？什么会是新泡沫？这期我们就会深度聊一聊这些话题。在AI把大家能力快速拉齐后，我们又该如何建立自己的独特性。",
+     "source": "虎嗅",
+     "zh": "对谈罗振宇：2027年值得关注的趋势及信号"
+    },
+    {
+     "title": "Analysis: WhatsApp for Mac can compile a history of a user&apos;s relationships with others without reading messages; one analytics record has 198 fields per chat (Symbolic Software)",
+     "link": "https://www.techmeme.com/261231/p26#a261231p26",
+     "pubDate": "Thu, 31 Dec 2026 22:55:00 -0500",
+     "summary": "Symbolic Software : Analysis: WhatsApp for Mac can compile a history of a user's relationships with others without reading messages; one analytics record has 198 fields per chat &nbsp; &mdash;&nbsp; We reverse engineered WhatsApp for Mac (27.1.19) and found that it can compile a detailed history of ",
+     "source": "Techmeme",
+     "zh": "Analysis: WhatsApp for Mac can compile a history of a user&apos;s relationships with others without reading messages; one analytics record has 198 fields per chat (Symbolic Software)"
+    },
+    {
+     "title": "汽车国补只补新能源，2027年车市怎么走",
+     "link": "https://www.huxiu.com/article/4919053.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 11:53:00 +0800",
+     "summary": "本文来自微信公众号： 经济观察网 ，作者：霍婷婷 燃油车此次退出以旧换新补贴，消费者购买燃油车将增加支出，可能更多转向新能源车，燃油车企将面临更大的调整压力。 2026年12月29日，经国务院同意，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。通知明确，支持个人消费者报废或置换本人名下乘用车、皮卡车，并购置新能源乘用车、新能源皮卡车；同时支持个人消费者新购新能源乘用车、新能源皮卡车。 此次政策在保持新能源车报废更新和置换更新补贴力度稳定的基础上，进一步扩大了新能源车的补贴范围。但燃油车退出以旧换新补贴，燃油车市场将面临一定压力。 三档补贴落地 按照文",
+     "source": "虎嗅",
+     "zh": "汽车国补只补新能源，2027年车市怎么走"
+    },
+    {
+     "title": "在沈阳，澡堂装下了游客的一天",
+     "link": "https://www.huxiu.com/article/4919052.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 11:53:00 +0800",
+     "summary": "本文来自微信公众号： 经济观察网 ，作者：苏斯楠 一件对沈阳人来说再普通不过的生活小事，正在变成外地游客认识沈阳的新方式。 2026年年初，“做强沐浴休闲之都”被写入沈阳市2026年政府工作报告。政策支持之下，洗浴业正从一项本地日常消费，变成沈阳拉动文旅消费的重要抓手。 2026年前三季度，沈阳规模以上洗浴企业营业收入超过6亿元，同比增长73.8%。 另据美团统计，2026年前10个月，省外游客在东北三省的洗浴消费额同比增长超35%。其中，省外游客在沈阳的洗浴消费额同比增长超38%，占东北三省总额的一半以上。赴沈阳的省外游客中，有24%在出行前搜索过当地洗浴信息，高于东北三省整体的17%。 那",
+     "source": "虎嗅",
+     "zh": "在沈阳，澡堂装下了游客的一天"
+    },
+    {
      "title": "上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠",
      "link": "https://www.ithome.com/1/050/727.htm",
      "pubDate": "Fri, 01 Jan 2027 03:48:51 GMT",
@@ -1633,36 +1673,12 @@
      "zh": "比亚迪电子执行董事江向荣被刑事拘留"
     },
     {
-     "title": "春风如日到人间",
-     "link": "https://www.huxiu.com/article/4919032.html?f=rss",
-     "pubDate": "Fri, 01 Jan 2027 11:31:42 +0800",
-     "summary": "本文来自微信公众号： 青黎台 ，作者：虞山钧清，题图来自：AI生成 诸君，新年好。 每逢岁序更迭，总有些想念江南。 早年在苏州住过两载，喜欢冬日里的太湖。水天寥廓，远山淡得几乎看不分明，偶有白鹭掠过芦荡，夕阳渐渐沉下去，沿岸村舍次第亮起灯火。那时年轻，读范石湖的田园诗，爱极了&ldquo;日长篱落无人过，惟有蜻蜓蛱蝶飞&rdquo;的清幽。后来年岁稍长，离开江南，渐渐读懂了他笔下另外几句。 昼出耘田夜绩麻，村庄儿女各当家。 江南千百年的风流富庶，原来有这样长的白昼，这样深的夜。 浸淫经济金融多年，愈来愈觉得，中国经济有许多道理，须得走出书斋，沿着江河湖海，去寻访那些世代在这片土地上谋生的人，方",
-     "source": "虎嗅",
-     "zh": "春风如日到人间"
-    },
-    {
      "title": "盖世小鸡公布 Project Tarantula 2 概念项目：模块化手柄，预计 2028 年落地",
      "link": "https://www.ithome.com/1/050/722.htm",
      "pubDate": "Fri, 01 Jan 2027 03:30:19 GMT",
      "summary": "IT之家 1 月 1 日消息，盖世小鸡 (GameSir) 官方昨日公布了将在 CES 2027 首次正式展出的模块化手柄控制器概念项目 Project Tarantula 2。 这一产品预计要到 2028 年方能正式落地 。 Project Tarantula 2 整体采用白-黑-银 3 色基调。其左侧的 D-Pad 与摇杆支持对调位置 ，实现对称或非对称布局；右侧的 ABXY 采用光学微动搭配 彩色矩阵屏显键帽 ，支持用户自定义图标，同时右摇杆模块也可转换为 2 个额外按键。 IT之家了解到，Project Tarantula 2 还 支持更换握把马达 ，可选配 TITAN Haptics",
      "source": "IT之家",
      "zh": "盖世小鸡公布 Project Tarantula 2 概念项目：模块化手柄，预计 2028 年落地"
-    },
-    {
-     "title": "AI 正在让政府变得越来越穷",
-     "link": "https://www.huxiu.com/article/4919045.html?f=rss",
-     "pubDate": "Fri, 01 Jan 2027 11:30:05 +0800",
-     "summary": "本文来自微信公众号： 针尖 ，作者：年纪轻轻干这个 要说2026年下半年最出名的互联网暴论，莫过于“大睡理论”了。 “大睡理论”是从游客科学创始人冯骥热文中提炼出的核心论点，因为AI技术迭代太快，人们被技术裹挟已经没有必要，不如把身体养好以应对未来，别透支睡眠，即所谓“AI负责卷，人负责睡”。 除了现实的考量外，“大睡理论”还带有一种左派的浪漫预期：AI飞速迭代，生产力持续爆炸，未来人类不必再拼命内卷。大家可以把思考、工作交给模型，静静等待一个时代到来——社会足够富裕，国家发放全民基本收入，普通人不用上班也能安稳生活。 这套想象有一个极易被忽略的底层前提：所有福利，本质都是税收的二次分配。AI",
-     "source": "虎嗅",
-     "zh": "AI 正在让政府变得越来越穷"
-    },
-    {
-     "title": "为什么独立AI 浏览器几乎全军覆没？从Arc12月关停、ChatGPT Atlas 下架与Comet 的安全泥潭说起",
-     "link": "https://www.huxiu.com/article/4919042.html?f=rss",
-     "pubDate": "Fri, 01 Jan 2027 11:14:46 +0800",
-     "summary": "本文来自微信公众号： 深思圈 ，作者：深思圈，原文标题：《为什么独立 AI 浏览器几乎全军覆没？从 Arc 12 月关停、ChatGPT Atlas 下架与 Comet 的安全泥潭说起》 2026年12月22日，曾经被硅谷设计师和极客追捧的浏览器Arc在macOS和Windows上停止运行。老用户打开软件，屏幕上只剩一封感谢信和下载新产品Dia的按钮，所有账号全部注销。几个月前，OpenAI也停掉了独立浏览器ChatGPT Atlas，生命周期不到十个月。它给老用户写的停服指南第一步，就是教大家导出书签，打开Google Chrome，再照着谷歌教程导回去。 2025年春夏，硅谷还普遍押注浏览",
-     "source": "虎嗅",
-     "zh": "为什么独立AI 浏览器几乎全军覆没？从Arc12月关停、ChatGPT Atlas 下架与Comet 的安全泥潭说起"
     },
     {
      "title": "北美仓旺季备货，广告成本暴涨下该不该提前锁仓？",
@@ -1676,7 +1692,7 @@
      "title": "Bingo 2027",
      "link": "https://fi-le.net/bingo/",
      "pubDate": "Fri, 01 Jan 2027 03:05:17 +0000",
-     "summary": "Article URL: https://fi-le.net/bingo/ Comments URL: https://news.ycombinator.com/item?id=51142316 Points: 6 # Comments: 1",
+     "summary": "Article URL: https://fi-le.net/bingo/ Comments URL: https://news.ycombinator.com/item?id=51142316 Points: 6 # Comments: 3",
      "source": "Hacker News",
      "zh": "Bingo 2027"
     },
@@ -1695,22 +1711,6 @@
      "summary": "today i got rid of chatgpt after having gotten rid of claude a while back. i can't deal with the creeping lies and sneakiness. it wasn't a hard decision. i went into some of my code to see for myself a bunch of complicated mechanisms that haven't been working well. it's so bad in there and written i",
      "source": "Hacker News",
      "zh": "Tell HN: Today I have some hope about programming"
-    },
-    {
-     "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-     "link": "https://pathguided.com/reports/workhorses",
-     "pubDate": "Fri, 01 Jan 2027 02:27:19 +0000",
-     "summary": "Article URL: https://pathguided.com/reports/workhorses Comments URL: https://news.ycombinator.com/item?id=51141956 Points: 44 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks"
-    },
-    {
-     "title": "Chat titles and location data erroneously shared with fraud prevention provider",
-     "link": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-     "pubDate": "Fri, 01 Jan 2027 02:25:31 +0000",
-     "summary": "Article URL: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider Comments URL: https://news.ycombinator.com/item?id=51141937 Points: 67 # Comments: 24",
-     "source": "Hacker News",
-     "zh": "Chat titles and location data erroneously shared with fraud prevention provider"
     },
     {
      "title": "尼日利亚本地网红短视频带货，回款和履约时效怎么算才不亏？",
@@ -1737,14 +1737,6 @@
      "zh": "DNI Jay Clayton says the signatories of the White House&apos;s AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)"
     },
     {
-     "title": "巴西关税清关变化后，投放CPA涨了四成还该继续加预算吗？",
-     "link": "https://www.baijing.cn/question/639803",
-     "pubDate": "Fri, 01 Jan 2027 01:27:12 +0000",
-     "summary": "做巴西站家居收纳类目，团队12人，起量阶段月投放预算约8万美元，主投Meta和Google。最近巴西关税和清关规则调整后，Shopee巴西站后台订单履约时长从平均9天拉到16天，签收率掉到72%，投放CPA从18雷亚尔涨到25雷亚尔，退货率也升了6个点。已经试过压缩低效素材、把预算往高客单价SKU倾斜、调整清关资料预审，但转化还是起不来。现在卡在要不要继续加预算冲量，判断标准该看哪些指标？",
-     "source": "白鲸出海",
-     "zh": "巴西关税清关变化后，投放CPA涨了四成还该继续加预算吗？"
-    },
-    {
      "title": "Interesting Research from 1926",
      "link": "https://bcmullins.github.io/research-from-1926/",
      "pubDate": "Fri, 01 Jan 2027 01:27:11 +0000",
@@ -1756,9 +1748,25 @@
      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
      "link": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
      "pubDate": "Fri, 01 Jan 2027 01:24:45 +0000",
-     "summary": "Article URL: https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling Comments URL: https://news.ycombinator.com/item?id=51141363 Points: 13 # Comments: 0",
+     "summary": "Article URL: https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling Comments URL: https://news.ycombinator.com/item?id=51141363 Points: 14 # Comments: 0",
      "source": "Hacker News",
      "zh": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router"
+    },
+    {
+     "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+     "link": "https://opengamemaster.com/",
+     "pubDate": "Fri, 01 Jan 2027 01:22:38 +0000",
+     "summary": "Article URL: https://opengamemaster.com/ Comments URL: https://news.ycombinator.com/item?id=51141341 Points: 27 # Comments: 18",
+     "source": "Hacker News",
+     "zh": "Open Game Master – Self Hosted D&D Server with AI DM"
+    },
+    {
+     "title": "AI isn't out of control. Its CEOs are",
+     "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+     "pubDate": "Fri, 01 Jan 2027 01:20:18 +0000",
+     "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 139 # Comments: 29",
+     "source": "Hacker News",
+     "zh": "AI isn't out of control. Its CEOs are"
     },
     {
      "title": "The government squeezes in one more startup stake before 2027",
@@ -1791,14 +1799,6 @@
      "summary": "Artificial Analysis : Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon &nbsp; &mdash;&nbsp; Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agent",
      "source": "Techmeme",
      "zh": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)"
-    },
-    {
-     "title": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
-     "link": "https://www.techmeme.com/261231/p21#a261231p21",
-     "pubDate": "Thu, 31 Dec 2026 16:20:01 -0500",
-     "summary": "Zac Hall / 9to5Mac : Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta &nbsp; &mdash;&nbsp; SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers.&nbsp; The company sa",
-     "source": "Techmeme",
-     "zh": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)"
     }
    ]
   },
@@ -1808,6 +1808,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "New report points to a 10% Galaxy S27 price hike across the lineup",
+     "link": "https://www.gsmarena.com/new_report_points_to_a_10_galaxy_s27_price_hike_across_the_lineup-news-76133.php",
+     "pubDate": "Fri, 01 Jan 2027 05:01:02 +0100",
+     "summary": "We have heard this one before, more than once. Back in October, a rumor claimed the Galaxy S27 series would cost at least $95 more than its predecessors in South Korea, and earlier this month another tip suggested only the Pro and Ultra would go up, and only by single-digit percentages. Today a new ",
+     "source": "GSMArena",
+     "zh": "New report points to a 10% Galaxy S27 price hike across the lineup"
+    },
     {
      "title": "FCC grants second approval for an orbital AI data center",
      "link": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
@@ -1977,14 +1985,6 @@
      "zh": "Looking for something to do? Try watching a documentary about photography"
     },
     {
-     "title": "Best-sounding phones and tablets we tested in 2026",
-     "link": "https://www.gsmarena.com/best_sounding_smartphones_and_tablets_tested_2026-review-3018.php",
-     "pubDate": "Thu, 31 Dec 2026 13:26:33 +0100",
-     "summary": "",
-     "source": "GSMArena",
-     "zh": "Best-sounding phones and tablets we tested in 2026"
-    },
-    {
      "title": "新玩意 258｜少数派的编辑们最近买了啥？",
      "link": "https://sspai.com/post/122084",
      "pubDate": "Thu, 31 Dec 2026 18:29:45 +0800",
@@ -2081,20 +2081,84 @@
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "贵州：支持房地产和建筑业转型发展",
+     "link": "https://finance.eastmoney.com/news/11261,202701013969826155.html",
+     "pubDate": "Fri, 01 Jan 2027 11:55:00 +0800",
+     "summary": "据“贵州发布”消息，贵州省人民政府办公厅近日印发《贵州省巩固拓展经济稳中向好的若干政策举措》，其中提出，支持 房地产 和建筑业转型发展。制定贵州省旅居产业发展重点任务清单，统筹各类增量和存量资源，支持旅居地产项目落地。深化建筑业企业服务，支持企业拓展资质和业务，促进行业转型升级发展。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "贵州：支持房地产和建筑业转型发展"
+    },
+    {
+     "title": "三峡枢纽2026年通过量达1.64亿吨",
+     "link": "https://finance.eastmoney.com/news/1350,202701013969826045.html",
+     "pubDate": "Fri, 01 Jan 2027 11:54:39 +0800",
+     "summary": "据长江三峡通航管理局统计数据，三峡枢纽2026年通过量达1.64亿吨，共保障4000余万吨民生物资顺利过坝。其中，三峡升船机2026年客运量达65.7万人次，创 历史新高 。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "三峡枢纽2026年通过量达1.64亿吨"
+    },
+    {
+     "title": "OpenAI、Anthropic等头部科技公司引入独立机构监管AI",
+     "link": "http://www.eeo.com.cn/2027/0101/1148743.shtml",
+     "pubDate": "Fri, 01 Jan 2027 11:52:11 +0800",
+     "summary": "中新经纬1月1日电 据科技媒体Semafor报道，美国国家情报总监杰伊·克莱顿(Jay Clayton)于周四透露，OpenAI、Anthropic、Meta等主要大型科技公司已聘请独立机构，对其AI安全进行监督。此举是这些公司今年早些时候与白宫签署的一项非约束性协议的一部分。 作为《白宫超级智能协议：前沿责任联合承诺》的签署方，这些公司还指定了内部保障团队，并设立了独立的董事会级委员会来监督内部控制，以在2026年12月31日的最后期限前...",
+     "source": "经济观察网",
+     "zh": "OpenAI、Anthropic等头部科技公司引入独立机构监管AI"
+    },
+    {
+     "title": "贵州：大力实施“数据赋能人工智能”行动",
+     "link": "https://finance.eastmoney.com/news/1360,202701013969825956.html",
+     "pubDate": "Fri, 01 Jan 2027 11:52:00 +0800",
+     "summary": "据“贵州发布”消息，贵州省人民政府办公厅近日印发《贵州省巩固拓展经济稳中向好的若干政策举措》，其中提出，支持企业加快“智改数转”。支持实施一批“智改数转”项目，提升企业数智化水平。大力实施“数据赋能 人工智能 ”行动。围绕文旅、医疗、 教育 、矿产等重点领域，支持建设一批应用广泛、带动性强的高质量数据集项目。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "贵州：大力实施“数据赋能人工智能”行动"
+    },
+    {
+     "title": "贵州：加快“六张网”项目规划建设",
+     "link": "https://finance.eastmoney.com/news/1352,202701013969825847.html",
+     "pubDate": "Fri, 01 Jan 2027 11:51:00 +0800",
+     "summary": "据“贵州发布”消息，贵州省人民政府办公厅近日印发《贵州省巩固拓展经济稳中向好的若干政策举措》，其中提出，加快“六张网”项目规划建设。安排省级专项资金支持“六张网”等领域项目开展前期工作，引导省相关产业基金按照市场化、法治化、专业化原则参与符合规定的“六张网”项目建设。扩大中央资金项目省级全额配套支持范围。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "贵州：加快“六张网”项目规划建设"
+    },
+    {
+     "title": "内外联动，双向互济，2026年西部陆海新通道班列发送货物创新高",
+     "link": "https://finance.eastmoney.com/news/1355,202701013969825767.html",
+     "pubDate": "Fri, 01 Jan 2027 11:48:51 +0800",
+     "summary": "据国铁南宁局消息，2026年西部陆海新通道班列发送集装箱货物142.8万标箱、创 历史新高 ；其中发送机电、化工、 农产品 等出海货物74.7万标箱，同比增长6.9%。越来越多的货物乘班列畅销海内外，架起我国西部地区与通道沿线国家、地区便捷的 贸易通 道，助推形成“陆海内外联动、东西双向互济”的对外开放新格局。 数据显示，截至2026年底，西部陆海新通道图定班列运行线达54条，较2025年底增加15条，有效满足重庆、昆明、百色等需求旺盛方向运输，为通道沿线经济社会发展提供有力的运输保障。据海关统计，2026年前11个月，西部陆海新通道沿线“13+2”省区市经通道进出口9675.3亿元，同比增长",
+     "source": "东方财富股票",
+     "zh": "内外联动，双向互济，2026年西部陆海新通道班列发送货物创新高"
+    },
+    {
+     "title": "融资热、产业冷 固态电池“2027年量产”恐难兑现",
+     "link": "http://www.eeo.com.cn/2027/0101/1148736.shtml",
+     "pubDate": "Fri, 01 Jan 2027 11:48:20 +0800",
+     "summary": "一级市场抢着押注固态电池的未来，产业端却还在为良率、成本和交付发愁。这种反差，是当前固态电池产业最真实的写照。",
+     "source": "经济观察网",
+     "zh": "融资热、产业冷 固态电池“2027年量产”恐难兑现"
+    },
+    {
+     "title": "百万级豪车的新入口：中国车企为何集体押注MPV？",
+     "link": "http://www.eeo.com.cn/2027/0101/1148735.shtml",
+     "pubDate": "Fri, 01 Jan 2027 11:48:00 +0800",
+     "summary": "与超跑轿车和SUV相比，在MPV领域，中国品牌过去鲜有百万元级产品。而如今，多款百万级MPV集中出现，其意味十分明显——高端MPV，或是中国品牌最有可能站稳的豪华新赛道。",
+     "source": "经济观察网",
+     "zh": "百万级豪车的新入口：中国车企为何集体押注MPV？"
+    },
+    {
+     "title": "2027年A股将怎么走？2026年3股涨超200% 煤炭行业默默涨了20%！",
+     "link": "https://stock.eastmoney.com/news/11134,202701013969825310.html",
+     "pubDate": "Fri, 01 Jan 2027 11:39:31 +0800",
+     "summary": "2026年， 煤炭 行业上涨超20% ，成为申万一级行业中涨幅最大的行业。你赚钱了吗？ 回顾2026年A股： 煤炭 行业涨超20% 2026年，A股市场整体呈现 冲高回落 走势。年初，上证指数走高，5月一度涨至4258点，创近11年新高；随后逐级调整，年线以跌约9%报收。深证成指走势相似，先高后低全年跌约22%。 科创综指全年振幅高达逾78%，创业板指全年振幅也超过69%，北证50全年振幅亦超过60%。 A股成交量在1月14日一度达到 3.99万亿元 的历史天量，随后慢慢缩量，至年底最低日成交不及高峰期三分之一，全年累计成交逾561万亿元。 煤炭 行业默默地上涨超20%，成为2026年申万一级",
+     "source": "东方财富股票",
+     "zh": "2027年A股将怎么走？2026年3股涨超200% 煤炭行业默默涨了20%！"
+    },
+    {
      "title": "XPeng December deliveries rise 61% Y/Y to 60,252, full-year total hits record",
      "link": "https://seekingalpha.com/news/4687887-xpeng-december-deliveries-rise-61-yy-to-60252-full-year-total-hits-record?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 31 Dec 2026 22:39:12 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "XPeng December deliveries rise 61% Y/Y to 60,252, full-year total hits record"
-    },
-    {
-     "title": "海尔加码数据中心业务 在深圳补齐液冷等能力",
-     "link": "https://stock.eastmoney.com/news/11219,202701013969825265.html",
-     "pubDate": "Fri, 01 Jan 2027 11:38:01 +0800",
-     "summary": "在拓展 数据中心 业务的过程中，海尔想在深圳补充原有制冷技术之外的产品能力。 海尔暖通商用 数据中心 市场负责人石军华对界面新闻等媒体表示，海尔部分以磁悬浮为技术特点的产品已进入头部客户供应体系，包括水冷和风冷磁悬浮产品。但他认为，海尔整体尚未进入算力设备核心供应圈，在液冷、液冷分配单元（CDU）和传统风冷产品方面仍需补齐能力。 12月29日，海尔在深圳成立 数据中心 研究院。按照石军华的说法，研究院的设立与补齐上述短板有关。 数据中心是海尔正在重点拓展的市场。截至2026年11月，海尔数据中心业务收入 同比增长165% ，2026年全年 预计增长200% 。 服务器运行时会产生热量，需要冷却",
-     "source": "东方财富股票",
-     "zh": "海尔加码数据中心业务 在深圳补齐液冷等能力"
     },
     {
      "title": "Anthropic工程主管道歉：承认隐私处理失误，正在审查数据收集做法",
@@ -2105,19 +2169,11 @@
      "zh": "Anthropic工程主管道歉：承认隐私处理失误，正在审查数据收集做法"
     },
     {
-     "title": "彭先觉：可控核聚变科技持续升温 聚变产业链有望成长",
-     "link": "https://finance.eastmoney.com/news/1355,202701013969825063.html",
-     "pubDate": "Fri, 01 Jan 2027 11:31:00 +0800",
-     "summary": "2027年一开年，人类将两次在银幕上驶向宇宙深处。1月14日，Netflix版《三体》第二季上线；2月6日，《流浪地球3（上）》上映。一个飞向宇宙，一个带着地球流浪，却都绕不开同一个问题，支撑人类走向未来的能量，究竟从哪里来？ 镜头之外，85岁的原子核物理学与核能专家、中国工程院院士、泽塔聚变科技（北京）有限公司（简称“泽塔聚变”）联合创始人彭先觉思考的是更贴近现实的命题：人类如何获得稳定、廉价又安全 环保 的 电力 ？北方的土地能否在冬日里持续产出粮食？此类朴素的问题，架起了 可控核聚变 能源研究与普通人生活之间的桥梁。 近日，新京报 贝壳 财经记者专访彭先觉。他选择的2027年关键字是“续",
-     "source": "东方财富股票",
-     "zh": "彭先觉：可控核聚变科技持续升温 聚变产业链有望成长"
-    },
-    {
      "title": "2027新年首日即迎两大标准、一大新规 涉L2辅助驾驶、隐藏式门把手",
      "link": "https://finance.eastmoney.com/news/1344,202701013969825163.html",
      "pubDate": "Fri, 01 Jan 2027 11:30:25 +0800",
      "summary": "新规、标准密集生效，成为中国 汽车 产业在2027年伊始的核心关键词，其为全年 新能源 智能网联 汽车 合规化、技术商业化定下清晰的监管基线。 2027年1月1日，《智能网联 汽车 组合驾驶辅助系统安全要求》（GB 47955—2026）强制性国家标准（下称《组合驾驶辅助强标》）实施。工信部对此解读，首先，充分考虑了不同产品形态和技术路线，针对基础单车道、基础多车道、领航驾驶辅助等三类组合驾驶辅助系统产品，分别提出所适用的安全要求；第二，结合我国道路交通特征，从功能要求、数据记录、车辆制造商安全保障等维度，提出了保障组合驾驶辅助系统安全运行的基线要求；第三，考虑到系统“辅助”驾驶这一核心定位，",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "2027新年首日即迎两大标准、一大新规 涉L2辅助驾驶、隐藏式门把手"
     },
     {
@@ -2137,19 +2193,11 @@
      "zh": "特斯拉亮出第三代“擎天柱”，全程自主无遥控、手部灵巧丝滑，网友：“真实得像在骗人”"
     },
     {
-     "title": "攀西特高压交流工程全面进入组塔阶段",
-     "link": "https://finance.eastmoney.com/news/1355,202701013969824115.html",
-     "pubDate": "Fri, 01 Jan 2027 11:22:03 +0800",
-     "summary": "今天（1月1日），国家电网“十五五”时期首个开工的 特高压 交流工程——攀西 特高压 交流工程全面进入铁塔组立阶段。 据介绍，攀西 特高压 交流工程于2026年3月在四川开工，线路全长994公里。工程穿行于四川西南山地峡谷间，沿线最高海拔达3750米，大量塔位在坡度超过50度的陡坡之上，物资运输索道架设总量刷新同类工程纪录。 四川攀西地区是我国西南重要清洁能源基地，也是“西电东送”关键送端，清洁能源装机规模已突破5000万千瓦。工程2028年投运后，每年输送电能最多能达到182亿千瓦时，将进一步满足清洁能源外送需要。（央视新闻） （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "攀西特高压交流工程全面进入组塔阶段"
-    },
-    {
      "title": "突然“官宣”！他俩已正式离婚！分手费27亿元",
      "link": "https://finance.eastmoney.com/news/1344,202701013969824073.html",
      "pubDate": "Fri, 01 Jan 2027 11:21:19 +0800",
      "summary": "2026年12月30日晚间， 佰仁医疗 （688198.SH）发布公告称，近日收到公司控股股东、实际控制人金磊通知，获悉其与李凤玲已办理解除婚姻关系手续。根据财产分割约定，金磊拟分两批将其直接持有的4408.33万股股份（占总股本的31.9844%）非交易过户给李凤玲。以12月30日收盘价61.35元/股计算，该部分股份市值约27.04亿元。 公告同时明确，金磊与李凤玲已签署《一致行动协议》，李凤玲就公司所有重大事项的决议与金磊保持一致意见。本次权益变动后，金磊及一致行动人合计控制公司73.2845%股份不变，不会导致控股股东、实控人发生变化，不涉及 控制权变更 ，亦不触及要约收购。 佰仁医疗",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "突然“官宣”！他俩已正式离婚！分手费27亿元"
     },
     {
@@ -2161,28 +2209,12 @@
      "zh": "Trump to hit Canadian cars with 35% tariff in escalation of trade war"
     },
     {
-     "title": "特斯拉发布第三代人形机器人演示视频：全自主踢球、抬沙发",
-     "link": "https://finance.eastmoney.com/news/11228,202701013969824259.html",
-     "pubDate": "Fri, 01 Jan 2027 11:19:25 +0800",
-     "summary": "当地时间2026年12月31日， 特斯拉 发布第三代人形 机器人 （Optimus Gen 3）的首支官方演示视频。视频中展示了两台 机器人 户外1对1足球对抗、双机协同搬运三人座沙发，以及在“Optimus Academy”训练场进行货架分拣和掉落物自主纠错拾取等复杂动作。 特斯拉 表示，演示中的动作不涉及遥控操作，完全基于 机器人 自身的摄像头和机载AI算力运行。马斯克转发该视频并表示，这些并非预先录制的demo， 机器人 能全天候自主执行上述任务。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "特斯拉发布第三代人形机器人演示视频：全自主踢球、抬沙发"
-    },
-    {
      "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
      "link": "https://wallstreetcn.com/articles/3782813",
      "pubDate": "Fri, 01 Jan 2027 11:19:17 +0800",
      "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
      "source": "华尔街见闻",
      "zh": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！"
-    },
-    {
-     "title": "多家新势力车企公布2026年全年销量：小米交付超43万台；理想交付超40万台；零跑交付超100万台；小鹏交付超45万台；广汽丰田交付超66万台",
-     "link": "https://finance.eastmoney.com/news/11219,202701013969824326.html",
-     "pubDate": "Fri, 01 Jan 2027 11:19:12 +0800",
-     "summary": "1月第一天，多家新势力 汽车 品牌公布2026年12月及全年交付量。 小米汽车 ：2026年， 小米汽车 全年交付量 超过43万台 。 理想汽车 ：2026年12月， 理想汽车 交付新车41,553辆。2026年， 理想汽车 全年交付新车409,264辆。 截至2026年12月31日，理想 汽车 在全国已有479家零售中心，覆盖161个城市；售后维修中心及授权服务中心526家，覆盖219个城市。理想 汽车 在全国已投入使用4274座理想超充站，拥有23,485个 充电桩 。 零跑汽车 ：2026年，零跑全年累计交付 1003337台 ，同比增长超68%，海外出口超24万台。12月，全球交付达1",
-     "source": "东方财富股票",
-     "zh": "多家新势力车企公布2026年全年销量：小米交付超43万台；理想交付超40万台；零跑交付超100万台；小鹏交付超45万台；广汽丰田交付超66万台"
     },
     {
      "title": "“手机式改款”失灵，2027车企重回长周期",
@@ -2241,12 +2273,12 @@
      "zh": "存储芯片价格持续刹车！NAND闪存两个月内暴跌21%"
     },
     {
-     "title": "开年王炸！特斯拉第三代Optimus震撼首秀：球场穿裆过人惊艳全网",
-     "link": "https://finance.eastmoney.com/news/1344,202701013969814486.html",
-     "pubDate": "Fri, 01 Jan 2027 09:50:36 +0800",
-     "summary": "在北京时间1月1日的新年钟声敲响后不久， 特斯拉 可以说给全球 机器人 行业带来了一个“开年王炸”…… 特斯拉 通过社交媒体平台X首度发布了一段时长2分39秒的第三代人形 机器人 Optimus Gen 3的演示视频——这距离2023年12月第二代Optimus亮相已过去整整三年。 特斯拉 表示，视频中的所有 机器人 均仅依靠自身搭载的摄像头和AI计算单元进行环境感知与自主决策。 这段视频目前已在X平台上获得了约1270万次浏览。令人惊艳的是，在无需人工远程操控的情况下，Optimus Gen 3不仅能独立踢足球，甚至能完成穿裆过人、双足连续运球等类似人类运动员的高难度动作。此外，特斯拉还展示",
-     "source": "东方财富资讯",
-     "zh": "开年王炸！特斯拉第三代Optimus震撼首秀：球场穿裆过人惊艳全网"
+     "title": "奥运攀岩热之后 岩馆酝酿“下一条线”",
+     "link": "http://www.eeo.com.cn/2027/0101/1148544.shtml",
+     "pubDate": "Fri, 01 Jan 2027 09:43:19 +0800",
+     "summary": "奥运带火了攀岩这项运动，比赛结束后，关注很快变成了搜索和订单到2026年，攀岩已成为美团休闲运动第一大搜索项，全年搜索量同比增长80%。",
+     "source": "经济观察网",
+     "zh": "奥运攀岩热之后 岩馆酝酿“下一条线”"
     },
     {
      "title": "Why China is worried about AI’s encryption threat",
@@ -2263,46 +2295,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Trump raises tariff on Canadian cars to 35%"
-    },
-    {
-     "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-     "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-     "pubDate": "Thu, 31 Dec 2026 23:45:00 GMT",
-     "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-     "source": "MarketWatch",
-     "zh": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?"
-    },
-    {
-     "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-     "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-     "pubDate": "Thu, 31 Dec 2026 23:31:00 GMT",
-     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-     "source": "MarketWatch",
-     "zh": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s"
-    },
-    {
-     "title": "Trump hikes Canada auto tariffs to 35%",
-     "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-     "pubDate": "Thu, 31 Dec 2026 23:22:08 GMT",
-     "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-     "source": "CNBC",
-     "zh": "Trump hikes Canada auto tariffs to 35%"
-    },
-    {
-     "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-     "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-     "pubDate": "Thu, 31 Dec 2026 23:15:00 GMT",
-     "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-     "source": "MarketWatch",
-     "zh": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?"
-    },
-    {
-     "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-     "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-     "pubDate": "Thu, 31 Dec 2026 23:07:00 GMT",
-     "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
-     "source": "MarketWatch",
-     "zh": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027."
     }
    ]
   },

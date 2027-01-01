@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2027/1/2 03:32:51",
+ "generated_at": "2027/1/2 04:57:06",
  "recent_days": 7,
  "industries": [
   {
@@ -1194,6 +1194,14 @@ window.INDUSTRY_DATA = {
      "zh": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act"
     },
     {
+     "title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
+     "pubDate": "Thu, 31 Dec 2026 22:26:38 +0000",
+     "summary": "December aboard the International Space Station was expected to wind down with routine cargo unpacking,… The post Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December"
+    },
+    {
      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
      "pubDate": "Thu, 31 Dec 2026 17:00:05 +0000",
@@ -1242,6 +1250,14 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Commercial Deep Space"
     },
     {
+     "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+     "link": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+     "pubDate": "Tue, 29 Dec 2026 22:41:56 +0000",
+     "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed… The post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space"
+    },
+    {
      "title": "Successful spacewalk complete; replacement coolant pump up and running",
      "link": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
      "pubDate": "Tue, 29 Dec 2026 22:00:53 +0000",
@@ -1266,6 +1282,14 @@ window.INDUSTRY_DATA = {
      "zh": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force"
     },
     {
+     "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
+     "pubDate": "Tue, 29 Dec 2026 17:03:20 +0000",
+     "summary": "The final days of 2026 will see a quiet launch manifest, with only three launches… The post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027"
+    },
+    {
      "title": "Top 5 of 2026: Satcom",
      "link": "https://payloadspace.com/top-5-of-2026-satcom/",
      "pubDate": "Tue, 29 Dec 2026 13:30:00 +0000",
@@ -1274,12 +1298,28 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Satcom"
     },
     {
+     "title": "Avio’s Vega C launches all-Italian radar constellation",
+     "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+     "pubDate": "Mon, 28 Dec 2026 16:38:40 +0000",
+     "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Avio’s Vega C launches all-Italian radar constellation"
+    },
+    {
      "title": "Top 5 of 2026: Nuclear",
      "link": "https://payloadspace.com/top-5-of-2026-nuclear/",
      "pubDate": "Mon, 28 Dec 2026 13:30:00 +0000",
      "summary": "A lunar economy only works if the hardware sent to the Moon can operate for more than 14 days of lunar sunshine at a time. That’s where nuclear power comes in. The post Top 5 of 2026: Nuclear appeared first on Payload .",
      "source": "Payload",
      "zh": "Top 5 of 2026: Nuclear"
+    },
+    {
+     "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+     "link": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+     "pubDate": "Mon, 28 Dec 2026 04:44:00 +0000",
+     "summary": "NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "SLS Short Stack primed for 39B testing ahead of Artemis III"
     },
     {
      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
@@ -1522,6 +1562,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)",
+     "link": "https://www.techmeme.com/270101/p13#a270101p13",
+     "pubDate": "Fri, 01 Jan 2027 15:45:45 -0500",
+     "summary": "Arcee AI : US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens &nbsp; &mdash;&nbsp; To kick off the new year, we're sharing our latest pre-training results and a look at how we've improved our trai",
+     "source": "Techmeme",
+     "zh": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)"
+    },
+    {
+     "title": "Fil-C's Legacy Capability Models",
+     "link": "https://fil-c.org/legacy_capability_models",
+     "pubDate": "Fri, 01 Jan 2027 20:03:12 +0000",
+     "summary": "Article URL: https://fil-c.org/legacy_capability_models Comments URL: https://news.ycombinator.com/item?id=51151467 Points: 15 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Fil-C's Legacy Capability Models"
+    },
+    {
+     "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+     "link": "https://news.ycombinator.com/item?id=51150910",
+     "pubDate": "Fri, 01 Jan 2027 19:22:16 +0000",
+     "summary": "I run a small checkout platform. Businesses use it to sell tickets, memberships and products. Every store on our platform has their own subdomain. On January 1 at 16:58 UTC, Cloudflare, our registrar, put our domain on clientHold, removing it from DNS. This caused every store, every embedded checkou",
+     "source": "Hacker News",
+     "zh": "Tell HN: Cloudflare took our platform offline over one customer's phishing"
+    },
+    {
      "title": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids&apos; feeds in New York (The Verge)",
      "link": "https://www.techmeme.com/270101/p12#a270101p12",
      "pubDate": "Fri, 01 Jan 2027 14:15:36 -0500",
@@ -1538,28 +1602,20 @@ window.INDUSTRY_DATA = {
      "zh": "Exotic quantum vortexes can be modeled with soap bubbles"
     },
     {
-     "title": "Travis CI shutting down by July 2027",
+     "title": "Tell HN: Travis CI shutting down by July 2027",
      "link": "https://news.ycombinator.com/item?id=51150413",
      "pubDate": "Fri, 01 Jan 2027 18:48:35 +0000",
      "summary": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive lands",
      "source": "Hacker News",
-     "zh": "Travis CI shutting down by July 2027"
+     "zh": "Tell HN: Travis CI shutting down by July 2027"
     },
     {
      "title": "OoOpsie: A new project from Matt Godbolt",
      "link": "https://ooopsie.dev/#program=sum-array",
      "pubDate": "Fri, 01 Jan 2027 18:32:25 +0000",
-     "summary": "Article URL: https://ooopsie.dev/#program=sum-array Comments URL: https://news.ycombinator.com/item?id=51150192 Points: 83 # Comments: 7",
+     "summary": "Article URL: https://ooopsie.dev/#program=sum-array Comments URL: https://news.ycombinator.com/item?id=51150192 Points: 208 # Comments: 50",
      "source": "Hacker News",
      "zh": "OoOpsie: A new project from Matt Godbolt"
-    },
-    {
-     "title": "Ask HN: Print Magazines Worth Supporting?",
-     "link": "https://news.ycombinator.com/item?id=51149801",
-     "pubDate": "Fri, 01 Jan 2027 18:06:48 +0000",
-     "summary": "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting. Comments URL: https://news.ycombinator.com/item?id=51149801 P",
-     "source": "Hacker News",
-     "zh": "Ask HN: Print Magazines Worth Supporting?"
     },
     {
      "title": "AI notetaking startup Plaud says an unauthorized actor accessed some customers&apos; recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 (Cheyenne MacDonald/Engadget)",
@@ -1581,7 +1637,7 @@ window.INDUSTRY_DATA = {
      "title": "SpaceX takes ownership of all inputs to Grok",
      "link": "https://twitter.com/Senerman/status/2138786177440219534",
      "pubDate": "Fri, 01 Jan 2027 17:37:41 +0000",
-     "summary": "Article URL: https://twitter.com/Senerman/status/2138786177440219534 Comments URL: https://news.ycombinator.com/item?id=51149357 Points: 66 # Comments: 16",
+     "summary": "Article URL: https://twitter.com/Senerman/status/2138786177440219534 Comments URL: https://news.ycombinator.com/item?id=51149357 Points: 150 # Comments: 33",
      "source": "Hacker News",
      "zh": "SpaceX takes ownership of all inputs to Grok"
     },
@@ -1597,17 +1653,9 @@ window.INDUSTRY_DATA = {
      "title": "TRELLIS.3",
      "link": "https://microsoft.github.io/TRELLIS.3/",
      "pubDate": "Fri, 01 Jan 2027 17:06:58 +0000",
-     "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 262 # Comments: 96",
+     "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 372 # Comments: 126",
      "source": "Hacker News",
      "zh": "TRELLIS.3"
-    },
-    {
-     "title": "A list of disposable email domains",
-     "link": "https://github.com/disposable-email-domains/disposable-email-domains",
-     "pubDate": "Fri, 01 Jan 2027 17:06:39 +0000",
-     "summary": "Article URL: https://github.com/disposable-email-domains/disposable-email-domains Comments URL: https://news.ycombinator.com/item?id=51148908 Points: 37 # Comments: 22",
-     "source": "Hacker News",
-     "zh": "A list of disposable email domains"
     },
     {
      "title": "Bacterial debris can reset cells' internal clocks",
@@ -1752,14 +1800,6 @@ window.INDUSTRY_DATA = {
      "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
      "source": "Ars Technica",
      "zh": "Disney rings in the new year with full trailer for Ahsoka S2"
-    },
-    {
-     "title": "Some US data center developers are offering cash payments and \"rebates\" to residents to back their projects, as well as hiring \"local liaisons\" to persuade them (Zehra Munir/Financial Times)",
-     "link": "https://www.techmeme.com/270101/p7#a270101p7",
-     "pubDate": "Fri, 01 Jan 2027 09:01:22 -0500",
-     "summary": "Zehra Munir / Financial Times : Some US data center developers are offering cash payments and &ldquo;rebates&rdquo; to residents to back their projects, as well as hiring &ldquo;local liaisons&rdquo; to persuade them &nbsp; &mdash;&nbsp; Groups are increasingly offering cheques to households or brin",
-     "source": "Techmeme",
-     "zh": "Some US data center developers are offering cash payments and \"rebates\" to residents to back their projects, as well as hiring \"local liaisons\" to persuade them (Zehra Munir/Financial Times)"
     }
    ]
   },
@@ -1769,6 +1809,30 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Samsung Galaxy Buds On could get two new colors",
+     "link": "https://www.gsmarena.com/samsung_galaxy_buds_on_could_get_two_new_colors_for_europe-news-76143.php",
+     "pubDate": "Fri, 01 Jan 2027 21:01:03 +0100",
+     "summary": "Samsung's first clip-on earbuds, the Samsung Galaxy Buds On, launched in South Korea and the US last year in black only. That could change soon, as evidence of two additional colors has surfaced ahead of their European launch. Digging through One UI 9.5 Beta 3 has turned up three color identifiers f",
+     "source": "GSMArena",
+     "zh": "Samsung Galaxy Buds On could get two new colors"
+    },
+    {
+     "title": "Google botched the Pixel HiLight launch, but potential remains",
+     "link": "https://9to5google.com/2027/01/01/pixel-hilight-potential/",
+     "pubDate": "Fri, 01 Jan 2027 20:00:00 +0000",
+     "summary": "You only get one chance to make a first impression. The HiLight notification light on the Pixel 11 Pro, Pro XL, and Fold botched its debut by launching with too few features. That said, it’s now something I use regularly, and I think Google should keep iterating on it. There is potential for HiLight",
+     "source": "9to5Google",
+     "zh": "Google botched the Pixel HiLight launch, but potential remains"
+    },
+    {
+     "title": "HomeKit Weekly: Aqara’s new smart lights bring Adaptive Lighting indoors and out",
+     "link": "https://9to5mac.com/2027/01/01/homekit-weekly-aqaras-new-smart-lights-bring-adaptive-lighting-indoors-and-out/",
+     "pubDate": "Fri, 01 Jan 2027 19:58:00 +0000",
+     "summary": "Adaptive Lighting is one of my favorite features in Apple Home, and it’s still frustrating that so few third-party lights support it. Once you get used to it, a lamp stuck at one color temperature all day feels broken. Aqara’s new smart lighting lineup includes six new products with plenty of great ",
+     "source": "9to5Mac",
+     "zh": "HomeKit Weekly: Aqara’s new smart lights bring Adaptive Lighting indoors and out"
+    },
     {
      "title": "Google Pixel 11 series prices go up across the board",
      "link": "https://www.gsmarena.com/google_pixel_11_series_prices_go_up_across_the_board-news-76142.php",
@@ -1890,14 +1954,6 @@ window.INDUSTRY_DATA = {
      "zh": "本周看什么 | 最近值得一看的 9 部作品"
     },
     {
-     "title": "Huawei nova 17 and nova 17 View full specs leak",
-     "link": "https://www.gsmarena.com/huawei_nova_17_and_nova_17_view_full_specs_leak-news-76136.php",
-     "pubDate": "Fri, 01 Jan 2027 09:35:02 +0100",
-     "summary": "Huawei is launching the nova 17 series in China on January 5, and Digital Chat Station has now shared the full specifications of the standard nova 17 and the wide nova 17 View on Weibo. The vanilla model is said to feature a 6.68-inch \"1.5K\" LTPS flat display and the Kirin 9010S chipset. Its cameras",
-     "source": "GSMArena",
-     "zh": "Huawei nova 17 and nova 17 View full specs leak"
-    },
-    {
      "title": "FCC grants second approval for an orbital AI data center",
      "link": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
      "pubDate": "Fri, 01 Jan 2027 03:39:33 +0000",
@@ -1912,14 +1968,6 @@ window.INDUSTRY_DATA = {
      "summary": "In a year marked by AI-related headwinds , component shortages , a CEO transition , and regulatory uncertainty , Apple closed 2026 as the best-performing company among its peers. Here are the details. more…",
      "source": "9to5Mac",
      "zh": "Apple stock closes 2026 up 24%, continues longest positive streak since 2014"
-    },
-    {
-     "title": "Want to use a HomePod mini 2 as the default speaker for your Mac? Watch this first… [Video]",
-     "link": "https://9to5mac.com/2026/12/31/homepod-mini-2-default-mac-speaker-low-latency-troubleshooting-help-5-ghz-6-ghz-airplay-direct/",
-     "pubDate": "Thu, 31 Dec 2026 22:22:02 +0000",
-     "summary": "One of the flagship features of the HomePod mini 2 is being able to use it as the default speaker for your Mac. In theory, this sounds like a great idea, especially for those who are aiming for a minimalistic desktop setup. In practice, though? It’s not always that straightforward. In this hands-on ",
-     "source": "9to5Mac",
-     "zh": "Want to use a HomePod mini 2 as the default speaker for your Mac? Watch this first… [Video]"
     },
     {
      "title": "Are Googlebooks powerful enough to replace your daily laptop?",
@@ -2000,14 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "The 2026 Google Graveyard roundup.",
      "source": "Android Authority",
      "zh": "Every notable Google app and feature that died in 2026"
-    },
-    {
-     "title": "告别 2026，用这些数据回顾这一年",
-     "link": "https://sspai.com/post/121840",
-     "pubDate": "Thu, 31 Dec 2026 15:58:46 +0800",
-     "summary": "一起来看看你在这些数字载体上留下的痕迹吧。 查看全文",
-     "source": "少数派",
-     "zh": "告别 2026，用这些数据回顾这一年"
     }
    ]
   },
@@ -2042,12 +2082,68 @@ window.INDUSTRY_DATA = {
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
-     "title": "古巴军方官员：遭美军空袭企业所产装备仅用于防御",
-     "link": "https://finance.eastmoney.com/news/11790,202701023969902780.html",
-     "pubDate": "Sat, 02 Jan 2027 02:55:32 +0800",
-     "summary": "古巴军方官员1月1日说，遭美军轰炸的格拉玛 军工 企业生产的军用装备仅用于防御性目的。古巴军方官员、格拉玛 军工 企业总经理拉萨罗·埃尔南德斯·戈麦斯当天在位于古巴首都哈瓦那的企业受袭现场说，据统计，在2026年12月28日凌晨美军对古巴发动的军事打击中，有16枚炸弹落在该企业厂区内，造成两座厂房完全被毁，另有两座严重受损。 （文章来源：财联社）",
+     "title": "绿色金融增效：从“重规模”向“重质量”转变",
+     "link": "https://stock.eastmoney.com/news/11219,202701023969903682.html",
+     "pubDate": "Sat, 02 Jan 2027 04:35:37 +0800",
+     "summary": "文慈玉鹏 2026年，我国绿色金融在规模扩张中加速转向结构优化。 2026年前三季度， 绿色贷款余额近50万亿元 ，绿色债券、绿色资产证券化（ABS）、绿色融资 租赁 、可持续发展挂钩债券（SLB）等品种加快落地。 银行 正从单纯持有绿色资产，转向资产形成、管理、流转和盘活的全生命周期服务。 而在绿色金融迈向高质量发展过程中，依然存在若干突出现实矛盾。例如，信贷资源集中于大型国企与成熟绿色项目，企业碳排放、转型相关信息披露不够充分统一，风险收益错配问题尚未完全化解，环境效益未能充分反映到信贷定价体系之中等。 对此，应持续完善统一标准与数据基础设施，打通各部门碳排放数据，健全企业环境信息强制披露",
      "source": "东方财富股票",
-     "zh": "古巴军方官员：遭美军空袭企业所产装备仅用于防御"
+     "zh": "绿色金融增效：从“重规模”向“重质量”转变"
+    },
+    {
+     "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+     "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+     "pubDate": "Fri, 01 Jan 2027 20:30:00 GMT",
+     "summary": "“After we married, we both started saving for retirement.”",
+     "source": "MarketWatch",
+     "zh": "My husband has two kids. Should they get a share of his $650,000 401(k)?"
+    },
+    {
+     "title": "创新药的下半场：从分子到生意",
+     "link": "https://finance.eastmoney.com/news/11134,202701023969905923.html",
+     "pubDate": "Sat, 02 Jan 2027 04:16:39 +0800",
+     "summary": "文陈婷赵毅 自主出海的 百济神州 （688235.SH，06160.HK）已成为A股医药板块市值“老大” 。表面看，这是一只股票的行情；往深看，这是中国 创新药 叙事的换轨——市场不再只为“签了多大的单”鼓掌，开始追问“药到底卖出去多少、钱到底收回来多少”。 2026年11月， 百济神州 管理层在电话会上披露称， 泽布替尼已成为全球销售额第一的BTK抑制剂 。在此基础上，新一代BCL2抑制剂索托克拉已于中美两国获批上市。 全球大单品之后，持续增长的驱动何来？近日， 百济神州 方面在接受《中国经营报》记者采访时表示：“泽布替尼已在血液肿瘤领域打下了坚实的基础，但这仅仅是我们血液肿瘤产品矩阵价值释",
+     "source": "东方财富股票",
+     "zh": "创新药的下半场：从分子到生意"
+    },
+    {
+     "title": "新疆阿克苏地区沙雅县发生3.2级地震 震源深度16千米",
+     "link": "https://finance.eastmoney.com/news/1355,202701023969905553.html",
+     "pubDate": "Sat, 02 Jan 2027 04:15:23 +0800",
+     "summary": "中国地震台网正式测定：1月2日3时43分在新疆阿克苏地区沙雅县（北纬41.09度，东经83.60度）发生3.2级地震，震源深度16千米。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "新疆阿克苏地区沙雅县发生3.2级地震 震源深度16千米"
+    },
+    {
+     "title": "科技巨头将与美国会对峙最明确信号！候任众议长呼吁暂停先进AI模型开发",
+     "link": "https://wallstreetcn.com/articles/3789381",
+     "pubDate": "Sat, 02 Jan 2027 04:13:50 +0800",
+     "summary": "2027年开年，即将接掌国会的美国民主党人就放出收紧人工智能（AI）领域监管的风声。 据《金融时报》于美东时间1月1日周五刊发的采访，美国众议院候任议长杰弗里斯（Hakeem Jeffries）呼吁AI企业暂停开发先进模型，直至能够将美国民众与人类安全置于首位。这位纽约州民主党人表示：“我们需要放慢这些先进模型的开发，并暂停它们，直到我们能够以美国民众和人类的安全为中心。” 上述媒体认为，杰弗里斯的表态是科技巨头与即将由民主党主导的国会之间对峙的最明确信号。 杰弗里斯同时表示，他正密切关注市场中正在积聚的“AI泡沫”担忧。他警告，不能让普通美国人因部分人只顾自身利益、不顾民众福祉的不负责任行为",
+     "source": "华尔街见闻",
+     "zh": "科技巨头将与美国会对峙最明确信号！候任众议长呼吁暂停先进AI模型开发"
+    },
+    {
+     "title": "老牌龙头药企转型进阶：从发现分子到兑现价值",
+     "link": "https://finance.eastmoney.com/news/11215,202701023969905674.html",
+     "pubDate": "Sat, 02 Jan 2027 04:13:34 +0800",
+     "summary": "文晏国文卢志坤 2026年，两家中国 创新药 龙头企业 恒瑞医药 （600276.SH，01276.HK）、 石药集团 （01093.HK）交出转型成绩单。 恒瑞医药 第三季度单季净利润同比增长 88.92% ， 石药集团 前三季度基本溢利同比增长 134.5% ——两份亮眼答卷背后，是两笔百亿美元级海外授权。但授权费具有偶发性，2027年靠什么继续增长？ 恒瑞医药 的答案是新产品上市：双艾组合肝癌适应证的FDA目标审评日期定在2027年4月9日，瑞康曲妥珠单抗新适应证、瑞普泊肽有望在2027年获批； 石药集团 的答案是管线拐点：TG103、EGFR ADC（SYS6010）、JMT101等3",
+     "source": "东方财富股票",
+     "zh": "老牌龙头药企转型进阶：从发现分子到兑现价值"
+    },
+    {
+     "title": "AI席卷游戏行业：已成为研发“标配”",
+     "link": "https://finance.eastmoney.com/news/11219,202701023969905714.html",
+     "pubDate": "Sat, 02 Jan 2027 04:10:28 +0800",
+     "summary": "文李哲 “惨绝人寰。”2026年12月12日，游戏科学创始人、《黑神话：悟空》制作人冯骥在实测OpenAI模型GPT-6.3 Astra后发文，感慨AI带来的降维打击。 过去一年，AI技术快速迭代，席卷各行各业。特别是对游戏行业而言，AI工具的应用，不但在快速重构美术、音频、测试、买量、发行等环节，同时大幅压低内容生产门槛。不过，当前多数应用仍停留在辅助生产工具层面，真正意义上的 AI原生游戏尚处在发展初期阶段 。 “全员AI” 《2026中国游戏产业AI发展报告》显示，收入前50的国内游戏企业中 约八成已公开披露AI布局 ，56%组建AI实验室或专项团队，约36%开展自研模型、工具平台或引擎",
+     "source": "东方财富股票",
+     "zh": "AI席卷游戏行业：已成为研发“标配”"
+    },
+    {
+     "title": "褪去规模滤镜 精耕提效成消费领域主线",
+     "link": "https://finance.eastmoney.com/news/11219,202701023969905266.html",
+     "pubDate": "Sat, 02 Jan 2027 04:04:55 +0800",
+     "summary": "文阎娜孙吉正 当前，国内鞋服、茶饮咖啡、食品零售等快消赛道步入存量竞争的关键节点。消费市场告别过去依靠开店扩张、流量营销驱动的增长模式，行业整体增速放缓，存量竞争特征更加明显。一边是头部品牌主动收回渠道权限、优化门店网络、打磨单店盈利模型；另一边是产业并购、跨界授权持续活跃，出海布局更强调供应链适配与本地化运营。 此外，市场经历了一轮优胜劣汰，部分依赖营销造势的网红品牌出清，供应链效率、渠道管控、产品力成为企业穿越周期的核心砝码。可以说，2026年的快消行业，是告别粗放扩张、全面转向价值深耕的调整之年。 “消费行业的调整，本质上是从流量驱动转向价值驱动的深层变革，是市场对过往规模扩张模式的系统",
+     "source": "东方财富股票",
+     "zh": "褪去规模滤镜 精耕提效成消费领域主线"
     },
     {
      "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
@@ -2058,34 +2154,10 @@ window.INDUSTRY_DATA = {
      "zh": "UK withdraws diplomats from Iran as fears rise of new US military strikes"
     },
     {
-     "title": "伊朗一架警用直升机失踪 机上载有3人",
-     "link": "https://finance.eastmoney.com/news/1351,202701023969902659.html",
-     "pubDate": "Sat, 02 Jan 2027 02:40:15 +0800",
-     "summary": "当地时间1月1日晚，伊朗亚兹德省危机管理总局表示，一架隶属于警察部门的直升机于当地时间16时20分左右在亚兹德省一山区失踪。 亚兹德省副省长表示，失踪直升机上共有三人，救援队和军方正在相关飞行航线区域展开搜寻，但受天气状况以及地形崎岖、难以进入等因素影响，搜寻工作尚未取得进展。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "伊朗一架警用直升机失踪 机上载有3人"
-    },
-    {
-     "title": "以军空袭加沙已致20人死亡 巴勒斯坦副总统发声谴责",
-     "link": "https://finance.eastmoney.com/news/1959,202701023969902578.html",
-     "pubDate": "Sat, 02 Jan 2027 02:33:09 +0800",
-     "summary": "据巴勒斯坦方面1月1日消息，以军 无人机 当天晚些时候再度空袭加沙地带中部代尔拜拉赫，造成1人死亡、多人受伤。自当天黎明以来，加沙地带累计已有20人死亡。巴勒斯坦副总统侯赛因·谢赫当天发表声明，谴责以色列方面持续袭击加沙地带，并要求埃森科特领导的以色列政府遵守停火协议。谢赫在声明中表示，持续杀戮会破坏地区和平、稳定与安全。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "以军空袭加沙已致20人死亡 巴勒斯坦副总统发声谴责"
-    },
-    {
-     "title": "秘鲁宣布多地进入紧急状态 应对厄尔尼诺引发的灾害",
-     "link": "https://finance.eastmoney.com/news/1351,202701023969902490.html",
-     "pubDate": "Sat, 02 Jan 2027 02:20:35 +0800",
-     "summary": "据秘鲁媒体1月1日报道，秘鲁政府宣布22个省及卡亚俄直辖区的1296个区市进入为期60天的紧急状态，以应对厄尔尼诺现象引发的强降雨及相关灾害风险。 秘鲁官方媒体《秘鲁人报》当天刊载政府发布的最高政令说，当前灾害风险已超出地方政府的应对能力，达到该国灾害风险管理体系划定的四级紧急状态，需要中央政府提供技术和行动支持。 根据法令，地方政府将在国家民防研究所协调下，联合卫生、国防、交通等部门采取紧急措施，降低灾害风险，并开展应急处置和灾后恢复工作。 近期，受厄尔尼诺现象影响，秘鲁多地遭遇强降雨和洪涝灾害，多地基础设施受损，居民正常生活受到影响。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "秘鲁宣布多地进入紧急状态 应对厄尔尼诺引发的灾害"
-    },
-    {
      "title": "Meta租用谷歌TPU，替掉了多少英伟达订单？",
      "link": "https://wallstreetcn.com/articles/3789380",
      "pubDate": "Sat, 02 Jan 2027 02:11:54 +0800",
-     "summary": "Meta大举租用谷歌AI芯片，正在给英伟达的AI芯片霸权带来新的竞争压力。但这是否意味着英伟达已经丢失了Meta的订单？ 目前公开信息尚不足以得出这一结论。Meta已同意租用谷歌与黑石支持的合资企业Crux AI明年大部分TPU算力，另有与谷歌云的算力租赁安排正在推进。相关交易规模可能达到数百亿美元，显示Meta正加快AI算力供应多元化。 但关键问题在于：这些新增TPU算力究竟用于训练下一代大模型，还是承担现有模型的推理任务？更重要的是，Meta是否因此取消或推迟了原本计划采购的英伟达GPU？ 目前能够确认的是，Meta已经在生产环境中使用谷歌TPU执行推理任务，同时仍在推进与英伟达覆盖数百万",
+     "summary": "Meta大举租用谷歌AI芯片，正在给英伟达的AI芯片霸权带来新的竞争压力。但这是否意味着英伟达已经丢失了Meta的订单？ 目前公开信息尚不足以得出这一结论。Meta已同意租用谷歌与黑石支持的合资企业Crux AI 2027年大部分TPU算力，另有与谷歌云的算力租赁安排正在推进。相关交易规模可能达到数百亿美元，显示Meta正加快AI算力供应多元化。 但关键问题在于：这些新增TPU算力究竟用于训练下一代大模型，还是承担现有模型的推理任务？更重要的是，Meta是否因此取消或推迟了原本计划采购的英伟达GPU？ 目前能够确认的是，Meta已经在生产环境中使用谷歌TPU执行推理任务，同时仍在推进与英伟达覆",
      "source": "华尔街见闻",
      "zh": "Meta租用谷歌TPU，替掉了多少英伟达订单？"
     },
@@ -2106,36 +2178,12 @@ window.INDUSTRY_DATA = {
      "zh": "6 stocks that look attractive because they are beaten down by tax-loss selling"
     },
     {
-     "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
-     "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
-     "pubDate": "Fri, 01 Jan 2027 18:04:00 GMT",
-     "summary": "“After we married, we both started saving for retirement.”",
-     "source": "MarketWatch",
-     "zh": "My husband has two kids. Should they get a share of his $650,000 401(k)?"
-    },
-    {
-     "title": "“百万抗癌针”有了医保报销 患者能省多少钱？哪些人能用上？",
-     "link": "https://finance.eastmoney.com/news/1350,202701023969902373.html",
-     "pubDate": "Sat, 02 Jan 2027 02:00:58 +0800",
-     "summary": "作为新版医保目录最受关注的创新疗法之一——CAR-T，也就是嵌合抗原受体T细胞治疗药品也首次被纳入国家基本医保。昨天，多名接受治疗的患者拿到了CAR-T医保治疗“账单”，曾经百万元级的“天价抗癌药”实现临床可及。 此外值得注意的是：CAR-T有着明确的适用条件，并不是“人人适用”的“万能抗癌药”。曾经公开价格上百万元的CAR-T（嵌合抗原受体T细胞）治疗药品，进入医保支付范围后，能为患者减轻多少负担？哪些患者用得上它？ 1月1日上午，重庆大学附属肿瘤 医院 血液肿瘤中心层流病房内，淋巴瘤患者陈女士看着为自己量身定制的CAR-T免疫细胞缓缓输入体内。回输完成的同时，医保结算系统同步生成报销单据。",
-     "source": "东方财富股票",
-     "zh": "“百万抗癌针”有了医保报销 患者能省多少钱？哪些人能用上？"
-    },
-    {
      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
      "pubDate": "Fri, 01 Jan 2027 18:00:00 GMT",
      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
      "source": "MarketWatch",
      "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
-    },
-    {
-     "title": "哥伦比亚一军营遭爆炸袭击致2死4伤",
-     "link": "https://finance.eastmoney.com/news/1351,202701023969902265.html",
-     "pubDate": "Sat, 02 Jan 2027 01:45:06 +0800",
-     "summary": "哥伦比亚总统德拉埃斯普列亚1月1日通过社交媒体证实，该国东北部北桑坦德省潘普洛纳市一处军营当天凌晨遭袭，造成2人死亡、4人受伤。 德拉埃斯普列亚称，该事件系反政府武装“哥伦比亚民族解放武装”所为。他已下令军警加强安保，动用情报和侦查力量，追查袭击者。 哥陆军当天发表声明说，袭击者使用的是一辆装有爆炸物的 汽车 。军方已启动安全预案，并对营区周边展开排查，以确认是否还有其他爆炸装置。 “哥伦比亚民族解放武装”1964年成立，据信有数千名成员。该组织被美国和欧盟列为恐怖组织，主要在哥伦比亚境内 太平洋 沿岸地区以及哥伦比亚与委内瑞拉接壤的边境地区活动。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "哥伦比亚一军营遭爆炸袭击致2死4伤"
     },
     {
      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -2248,14 +2296,6 @@ window.INDUSTRY_DATA = {
      "summary": "2026年12月31日晚，各大平台的跨年晚会受到广泛关注，其中，安徽卫视跨年晚会因全程使用AI引发热议。 1月1日，话题“安徽卫视跨年主持人演员观众都是AI”登上微博热搜。 社交平台上，不少网友发布晚会片段：AI主持人报幕、AI演员表演节目，还有AI古人的形象亮相，甚至连观众都是AI生成...",
      "source": "经济观察网",
      "zh": "主持人、演员、观众都是AI！安徽卫视跨年晚会冲上热搜第一，部分画面还出现撞脸"
-    },
-    {
-     "title": "Geely Auto sets full-year sales target of 3.5M vehicles for FY 2027",
-     "link": "https://seekingalpha.com/news/4687949-geely-auto-sets-full-year-sales-target-of-35m-vehicles-for-fy-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 01 Jan 2027 07:31:16 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Geely Auto sets full-year sales target of 3.5M vehicles for FY 2027"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027/1/1 10:11:41",
+ "generated_at": "2027/1/1 10:31:42",
  "recent_days": 7,
  "industries": [
   {
@@ -625,6 +625,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Xpeng delivers record 60,252 cars in December, Q4 volume meets guidance",
+     "link": "https://cnevpost.com/2027/01/01/xpeng-deliveries-dec-2026/?ref=rss",
+     "pubDate": "Fri, 01 Jan 2027 02:28:26 +0000",
+     "summary": "Xpeng delivered a record 170,530 vehicles in the fourth quarter, falling within its previous guidance range of 169,000 to 174,000. Read the full article on CnEVPost .",
+     "source": "CnEVPost",
+     "zh": "Xpeng delivers record 60,252 cars in December, Q4 volume meets guidance"
+    },
+    {
      "title": "Leapmotor delivers record 118,848 cars in December, topping 100,000 for sixth straight month",
      "link": "https://cnevpost.com/2027/01/01/leapmotor-deliveries-dec-2026/?ref=rss",
      "pubDate": "Fri, 01 Jan 2027 02:04:20 +0000",
@@ -727,14 +735,6 @@
      "summary": "Aridge's modular flying car X3 failed to obtain a type certificate by the end of 2026 as planned, and the company is shifting its R&D focus to the A868 project. Read the full article on CnEVPost .",
      "source": "CnEVPost",
      "zh": "Xpeng flying car unit Aridge reportedly to cut about 60% of staff after missing mass production goal"
-    },
-    {
-     "title": "CATL-backed AutoFlight's 2-ton hybrid eVTOL sets world record with 905.6 km single flight",
-     "link": "https://cnevpost.com/2026/12/31/autoflights-2-ton-hybrid-evtol-sets-record-single-flight/?ref=rss",
-     "pubDate": "Thu, 31 Dec 2026 10:21:12 +0000",
-     "summary": "The eVTOL, equipped with a custom hybrid aviation battery from CATL, flew continuously for 4 hours and 27 minutes at an average speed of 206 km/h. Read the full article on CnEVPost .",
-     "source": "CnEVPost",
-     "zh": "CATL-backed AutoFlight's 2-ton hybrid eVTOL sets world record with 905.6 km single flight"
     },
     {
      "title": "Trump Signs Law Banning Chinese Cars In The U.S. Until At Least 2042",
@@ -1353,6 +1353,14 @@
    "total": 5,
    "items": [
     {
+     "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+     "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+     "pubDate": "Fri, 01 Jan 2027 07:33:26 +0530",
+     "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI ",
+     "source": "The Hacker News",
+     "zh": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories"
+    },
+    {
      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
      "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
      "pubDate": "Thu, 31 Dec 2026 15:56:54 -0500",
@@ -1481,14 +1489,6 @@
      "zh": "New Vim flaw allows Linux, macOS command execution when opening files"
     },
     {
-     "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-     "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-     "pubDate": "Thu, 31 Dec 2026 07:47:50 +0530",
-     "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the pla",
-     "source": "The Hacker News",
-     "zh": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries"
-    },
-    {
      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
      "pubDate": "Wed, 30 Dec 2026 17:47:28 -0500",
@@ -1561,6 +1561,30 @@
    "total": 18,
    "items": [
     {
+     "title": "尼日利亚本地网红短视频带货，回款和履约时效怎么算才不亏？",
+     "link": "https://www.baijing.cn/question/639805",
+     "pubDate": "Fri, 01 Jan 2027 02:20:54 +0000",
+     "summary": "在尼日利亚做美妆个护，团队12人，月投放预算约1.5万美元，主要跑TikTok本地网红短视频。起量后发现两个卡点：一是本地网红结算多用奈拉银行转账，从确认到账平均要5-7个工作日，部分达人要求先付50%定金；二是短视频带来的COD订单，拉各斯以外配送签收周期普遍10-14天，拒收率约18%，回款要等签收后T+7。已经试过和两家本地履约商谈预付账期、把部分达人改成按成交结算，但达人接受度低。现在纠结的是，这种回款周期下，投放预算和达人佣金结构该怎么设才不至于现金流被拖死？",
+     "source": "白鲸出海",
+     "zh": "尼日利亚本地网红短视频带货，回款和履约时效怎么算才不亏？"
+    },
+    {
+     "title": "当科学足够发达，命运的不公也将被精确定价",
+     "link": "https://www.huxiu.com/article/4919029.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 10:09:47 +0800",
+     "summary": "本文来自微信公众号： 防冷书斋 ，作者：防冷涂的蜡 2026年10月8日，澳大利亚一项颇为反常的法律正式生效。 从这一天起，澳大利亚的寿险公司即便得知一个人携带某种致病变异，也不得依据他的基因检测报告提高保费或拒绝承保。 几百年来，保险业一直在努力提高一种能力。如今，澳大利亚却要立法限制它的使用。 更准确地预测一个人的未来。 过去几百年间，概率论、统计学和医学的进步，使保险公司能够更加准确地评估风险，也让越来越多的人有机会获得保障。 然而，基因测序和人工智能的进步，可能使这个过程发生逆转。 医学若能提前三十年发现一个人患癌症的风险远高于常人，医生便多了三十年时间设法预防。倘若寿险公司也能据此定",
+     "source": "虎嗅",
+     "zh": "当科学足够发达，命运的不公也将被精确定价"
+    },
+    {
+     "title": "玩家将 Windows NT 装进索尼 PS2 主机，Word、IE、《毁灭战士》统统顺利运行",
+     "link": "https://www.ithome.com/1/050/701.htm",
+     "pubDate": "Fri, 01 Jan 2027 02:01:24 GMT",
+     "summary": "IT之家 1 月 1 日消息，据外媒 Neowin 当地时间 12 月 31 日报道，技术爱好者里卡多 · 席尔瓦又整出了新花样，把 Windows NT 装进了索尼 PS2 游戏机。 席尔瓦之所以萌生这个想法，是因为 PS2 搭载的 Emotion Engine 处理器 支持 MIPS 架构 ，恰好符合自己手头 Windows NT 的硬件架构要求。在 AI 工具的帮助下，席尔瓦用相对较短的时间实现了这一设想。不过，想让 PS2 跑起 Windows NT，远没有放入一张系统光盘、开机启动那么简单。 第一道难关是 PS2 的 R5900 处理器 缺少 Windows NT 所需的部分指令 。",
+     "source": "IT之家",
+     "zh": "玩家将 Windows NT 装进索尼 PS2 主机，Word、IE、《毁灭战士》统统顺利运行"
+    },
+    {
      "title": "微信鸿蒙版 App 安装量破亿！首个实现 1 亿里程碑的非华为官方应用",
      "link": "https://www.ithome.com/1/050/700.htm",
      "pubDate": "Fri, 01 Jan 2027 01:58:12 GMT",
@@ -1625,14 +1649,6 @@
      "zh": "五天线设计 + 9 颗 FEM：腾达泰山 BE7200 Ultra 路由器 429 → 238 元直降"
     },
     {
-     "title": "2026 年全年及 12 月汽车销量 / 交付汇总：零跑超百万台，小米超 43 万台（实时更新）",
-     "link": "https://www.ithome.com/1/050/695.htm",
-     "pubDate": "Fri, 01 Jan 2027 01:32:06 GMT",
-     "summary": "IT之家 1 月 1 日消息，开年首日，各家汽车品牌也陆续交出了上个月和过去一年的成绩单。IT之家为大家实时更新和汇总如下。 零跑汽车： 超额达成年度百万目标，全球交付 1,003,337 台，同比增长超 68%；海外出口超 24 万台。 小米汽车： 全年交付超 43 万台（单月交付情况未公布）。",
-     "source": "IT之家",
-     "zh": "2026 年全年及 12 月汽车销量 / 交付汇总：零跑超百万台，小米超 43 万台（实时更新）"
-    },
-    {
      "title": "巴西关税清关变化后，投放CPA涨了四成还该继续加预算吗？",
      "link": "https://www.baijing.cn/question/639803",
      "pubDate": "Fri, 01 Jan 2027 01:27:12 +0000",
@@ -1644,7 +1660,7 @@
      "title": "Interesting Research from 1926",
      "link": "https://bcmullins.github.io/research-from-1926/",
      "pubDate": "Fri, 01 Jan 2027 01:27:11 +0000",
-     "summary": "Article URL: https://bcmullins.github.io/research-from-1926/ Comments URL: https://news.ycombinator.com/item?id=51141396 Points: 8 # Comments: 1",
+     "summary": "Article URL: https://bcmullins.github.io/research-from-1926/ Comments URL: https://news.ycombinator.com/item?id=51141396 Points: 9 # Comments: 1",
      "source": "Hacker News",
      "zh": "Interesting Research from 1926"
     },
@@ -1668,7 +1684,7 @@
      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
      "link": "https://opengamemaster.com/",
      "pubDate": "Fri, 01 Jan 2027 01:22:38 +0000",
-     "summary": "Article URL: https://opengamemaster.com/ Comments URL: https://news.ycombinator.com/item?id=51141341 Points: 7 # Comments: 2",
+     "summary": "Article URL: https://opengamemaster.com/ Comments URL: https://news.ycombinator.com/item?id=51141341 Points: 8 # Comments: 5",
      "source": "Hacker News",
      "zh": "Open Game Master – Self Hosted D&D Server with AI DM"
     },
@@ -1676,7 +1692,7 @@
      "title": "AI isn't out of control. Its CEOs are",
      "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
      "pubDate": "Fri, 01 Jan 2027 01:20:18 +0000",
-     "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 17 # Comments: 2",
+     "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 28 # Comments: 3",
      "source": "Hacker News",
      "zh": "AI isn't out of control. Its CEOs are"
     },
@@ -1713,18 +1729,10 @@
      "zh": "印尼清真认证卡在工厂端，备货和退货该怎么算？"
     },
     {
-     "title": "年年有今日，岁岁有豹骨的某药酒",
-     "link": "https://www.huxiu.com/article/4919013.html?f=rss",
-     "pubDate": "Fri, 01 Jan 2027 08:56:34 +0800",
-     "summary": "本文来自微信公众号： 一个生物狗的科普小园 ，作者：Y博的科普园 当地时间12月28日，多年前因质疑某著名药酒而生活发生巨大变故的谭秦东医生不幸因病去世，年仅47岁。 一转眼就是2027，祝有缘看到这篇文章的各位新年快乐。 年年有今日，岁岁有今朝是新年很常见的一个祝福。但作为比较爱较真的人，我个人对这话有点疑虑，即便是在喜庆的日子，有些人可能因为各种原因未必真开心，就算心意良好，碰上对方是这种情况，年年有今日听上去多少有点奇怪。 更何况，我们都说人不可能踏入同一条河流，今日、今朝严格来说都是唯一的，岂能年年岁岁皆有？ 但在现实里，我们也确实看到一些本来是不可持续的事，变成了永恒。 比如石油，几",
-     "source": "虎嗅",
-     "zh": "年年有今日，岁岁有豹骨的某药酒"
-    },
-    {
      "title": "Wriston, Havelock, and the Return of Orality",
      "link": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
      "pubDate": "Fri, 01 Jan 2027 00:47:08 +0000",
-     "summary": "Article URL: https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of Comments URL: https://news.ycombinator.com/item?id=51140979 Points: 10 # Comments: 1",
+     "summary": "Article URL: https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of Comments URL: https://news.ycombinator.com/item?id=51140979 Points: 12 # Comments: 1",
      "source": "Hacker News",
      "zh": "Wriston, Havelock, and the Return of Orality"
     },
@@ -1732,7 +1740,7 @@
      "title": "The $25B Eigenvector [pdf]",
      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
      "pubDate": "Fri, 01 Jan 2027 00:33:49 +0000",
-     "summary": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 36 # Comments: 11",
+     "summary": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 40 # Comments: 12",
      "source": "Hacker News",
      "zh": "The $25B Eigenvector [pdf]"
     },
@@ -1791,14 +1799,6 @@
      "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
      "source": "TechCrunch",
      "zh": "Elizabeth Holmes heads into 2027 still fighting her conviction"
-    },
-    {
-     "title": "The next wave of fusion power startups promises to do it cheaper and faster",
-     "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
-     "pubDate": "Thu, 31 Dec 2026 16:10:00 +0000",
-     "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
-     "source": "TechCrunch",
-     "zh": "The next wave of fusion power startups promises to do it cheaper and faster"
     }
    ]
   },
@@ -2105,44 +2105,20 @@
      "zh": "生活终将追上科技的速度"
     },
     {
-     "title": "存储芯片价格持续刹车！NAND闪存两个月内暴跌21%",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969814616.html",
-     "pubDate": "Fri, 01 Jan 2027 09:56:51 +0800",
-     "summary": "1月1日，财闻援引首尔经济报消息，受 人工智能 热潮推动而持续攀升的 存储芯片 价格已踩下刹车 。通用DRAM（DDR4）的固定合约价在12月结束了连续八个月的上涨势头，而主力产品DDR5的价格下跌了近10%。NAND闪存自11月出现23个月以来的首次下跌后， 短短两个月内价格已下挫逾20% 。 据市场研究机构DRAMeXchange的数据，12月通用PC DRAM（DDR4 8Gb 1Gx8）的平均固定合约价为28美元，与上月持平。该价格自4月起连续八个月创下 历史新高 后，11月涨幅放缓至1.8%，并在12月趋于平稳。 领先DDR4一代的DDR5价格则出现下行。DRAM制造商供应给内存模组",
-     "source": "东方财富股票",
-     "zh": "存储芯片价格持续刹车！NAND闪存两个月内暴跌21%"
-    },
-    {
      "title": "开年王炸！特斯拉第三代Optimus震撼首秀：球场穿裆过人惊艳全网",
      "link": "https://finance.eastmoney.com/news/1344,202701013969814486.html",
      "pubDate": "Fri, 01 Jan 2027 09:50:36 +0800",
      "summary": "在北京时间1月1日的新年钟声敲响后不久， 特斯拉 可以说给全球 机器人 行业带来了一个“开年王炸”…… 特斯拉 通过社交媒体平台X首度发布了一段时长2分39秒的第三代人形 机器人 Optimus Gen 3的演示视频——这距离2023年12月第二代Optimus亮相已过去整整三年。 特斯拉 表示，视频中的所有 机器人 均仅依靠自身搭载的摄像头和AI计算单元进行环境感知与自主决策。 这段视频目前已在X平台上获得了约1270万次浏览。令人惊艳的是，在无需人工远程操控的情况下，Optimus Gen 3不仅能独立踢足球，甚至能完成穿裆过人、双足连续运球等类似人类运动员的高难度动作。此外，特斯拉还展示",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "开年王炸！特斯拉第三代Optimus震撼首秀：球场穿裆过人惊艳全网"
-    },
-    {
-     "title": "税务总局公布《非居民企业机构、场所企业所得税管理办法》",
-     "link": "https://finance.eastmoney.com/news/1350,202701013969814224.html",
-     "pubDate": "Fri, 01 Jan 2027 09:47:38 +0800",
-     "summary": "为进一步适应新经济新业态发展，减轻非居民企业和扣缴义务人办税负担，推动做好新形势下吸引、服务外资工作，近日，税务总局以部门规章形式发布施行《非居民企业机构、场所企业所得税管理办法》（以下简称《办法》），原《非居民承包工程作业和提供劳务税收管理暂行办法》同步废止。 《办法》明确了非居民企业机构、场所所在地确定方法、企业所得税计算标准、申报要求等内容，并大幅精简了报送资料，将需人工填报的数据项 由113项精简至31项 ，切实减轻纳税人填报负担，进一步方便纳税人。 同时，《办法》规范了非居民企业在我国境内设立各类机构、场所的企业所得税管理，进一步提升了制度统一性。《办法》更好落实企业所得税法及其实施",
-     "source": "东方财富股票",
-     "zh": "税务总局公布《非居民企业机构、场所企业所得税管理办法》"
     },
     {
      "title": "中国武夷：子公司存货被交易对手擅自处置 报案已受理 预计最大损失敞口约5.3亿元",
      "link": "https://finance.eastmoney.com/news/1344,202701013969814148.html",
      "pubDate": "Fri, 01 Jan 2027 09:44:30 +0800",
      "summary": "2026年12月31日， 中国武夷 (000797.SZ)发布关于全资子公司重大事项的公告。 根据公告，近期，公司全资子公司中武（福建）跨境 电子 商务有限责任公司（简称“中武电商”）发现部分贸易项目存货（石材及纸浆）存在异常，贸易合同交易对手方厦门大亮贸易有限公司负责人承认前述货物被其处置。经核查，发现该货物是在未取得中武电商书面出库指令的情形下被其擅自处置，且仓储、货运相关方存在提供虚假入库单及库存记录等情形。因此，中武电商以相关主体行为涉嫌合同诈骗向具有管辖权的公安机关提起刑事控告，已收到福州市公安局鼓楼分局出具的《受案回执》，案件已受理。 中国武夷 称，鉴于司法程序尚在推进中，货物去向",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "中国武夷：子公司存货被交易对手擅自处置 报案已受理 预计最大损失敞口约5.3亿元"
-    },
-    {
-     "title": "德国股市DAX指数连续四年上涨 企业盈利与利率走向或影响后市",
-     "link": "https://finance.eastmoney.com/news/1354,202701013969812388.html",
-     "pubDate": "Fri, 01 Jan 2027 09:44:00 +0800",
-     "summary": "德国法兰克福股市12月30日结束2026年最后一个交易日的交易，DAX指数当日上涨0.35%，收于26585.06点。2026年，DAX指数屡次刷新历史高点纪录，全年累计上涨8.55%， 连续第四年实现年度上涨 。 分析人士指出，尽管受地缘政治冲突、能源价格上涨、货币政策收紧等多重因素冲击，2026年德国股市展现出较强韧性。展望2027年，德国上市企业能否兑现较高的盈利增长预期、 人工智能 投资能否产生更广泛的经济效益以及高利率环境下市场估值如何变化，将成为影响德国股市走势的关键。 德国股市四年涨近九成 2026年多次刷新高点纪录 综合 德国多家财经媒体公布的数据，继2022年下跌12.35%",
-     "source": "东方财富股票",
-     "zh": "德国股市DAX指数连续四年上涨 企业盈利与利率走向或影响后市"
     },
     {
      "title": "奥运攀岩热之后 岩馆酝酿“下一条线”",
@@ -2151,14 +2127,6 @@
      "summary": "奥运带火了攀岩这项运动，比赛结束后，关注很快变成了搜索和订单到2026年，攀岩已成为美团休闲运动第一大搜索项，全年搜索量同比增长80%。",
      "source": "经济观察网",
      "zh": "奥运攀岩热之后 岩馆酝酿“下一条线”"
-    },
-    {
-     "title": "国家统计局今年将继续组织开展劳动力调查",
-     "link": "https://finance.eastmoney.com/news/1352,202701013969814068.html",
-     "pubDate": "Fri, 01 Jan 2027 09:43:09 +0800",
-     "summary": "国家统计局发布公告，为真实准确地监测和反映我国的就业状况，为党和政府制定就业政策、完善就业服务、保障和改善民生提供基础依据，根据国家统计调查制度安排，国家统计局今年将继续组织开展劳动力调查。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "国家统计局今年将继续组织开展劳动力调查"
     },
     {
      "title": "在沈阳，澡堂装下了游客的一天",
@@ -2185,6 +2153,22 @@
      "zh": "汽车国补只补新能源，2027年车市怎么走"
     },
     {
+     "title": "美国对加拿大加征汽车关税 提高至35%！卡尼怒斥美方违约：若落地 将毫不犹豫地采取相应行动",
+     "link": "https://finance.eastmoney.com/news/1344,202701013969813523.html",
+     "pubDate": "Fri, 01 Jan 2027 09:30:36 +0800",
+     "summary": "当地时间2026年12月31日，针对美国宣布将加拿大产 乘用车 及核心 汽车零部件 附加关税提高至35%，加拿大总理马克·卡尼表态称，美方这些关税措施完全缺乏正当理由，且直接违反了美国在《加拿大-美国-墨西哥协定》项下的义务。 卡尼表示，加拿大方面正在认真评估美国这些新的关税举措。卡尼称，如果这些关税付诸实施，加方“将毫不犹豫地采取相应行动，以保护加拿大工人和企业”。 美方当天在2025年3月启动的“232条款” 汽车 及零部件关税框架下签署公告，称将加拿大产 乘用车 及核心 汽车零部件 附加关税提高至35%（符合美墨加协定优惠条件的仅就非美国产值部分计征）。 （文章来源：每日经济新闻）",
+     "source": "东方财富资讯",
+     "zh": "美国对加拿大加征汽车关税 提高至35%！卡尼怒斥美方违约：若落地 将毫不犹豫地采取相应行动"
+    },
+    {
+     "title": "科技巨头年度成绩单：苹果与亚马逊表现强劲 英伟达垫底",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969813398.html",
+     "pubDate": "Fri, 01 Jan 2027 09:30:30 +0800",
+     "summary": "1月1日，财闻海外资讯消息，过去一年，引领美国股市的七大科技巨头平均股价仅微涨0.1%，跑输标普500指数。 综合 去年12月31日 美国金融 市场数据，在七大科技巨头（M7）中， 苹果 （Apple）去年以24.1%的涨幅位居首位。 亚马逊 （Amazon）和Meta Platforms分别上涨18.8%和11.6%紧随其后。 相反， 微软 （Microsoft）下跌3.5%，Alphabet和 特斯拉 （Tesla）分别下跌10.3%和12.5%。 人工智能 半导体 龙头 英伟达 （Nvidia）大跌27.7%，在七只股票中表现最差。 同期，标普500指数上涨6.1%，M7的平均涨幅与之形",
+     "source": "东方财富资讯",
+     "zh": "科技巨头年度成绩单：苹果与亚马逊表现强劲 英伟达垫底"
+    },
+    {
      "title": "长期拧巴的人，往往有这4种表现",
      "link": "http://www.eeo.com.cn/2027/0101/1144641.shtml",
      "pubDate": "Fri, 01 Jan 2027 09:22:01 +0800",
@@ -2193,12 +2177,44 @@
      "zh": "长期拧巴的人，往往有这4种表现"
     },
     {
+     "title": "博道基金董事长莫泰山：A股权益投资将重回阿尔法时代",
+     "link": "https://wallstreetcn.com/articles/3789364",
+     "pubDate": "Fri, 01 Jan 2027 09:15:13 +0800",
+     "summary": "每年年初，博道基金董事长莫泰山都会发文总结过去，展望未来。这篇文章也成为了业内的一个阅读习惯。2027年元旦，莫泰山的新年展望再次如期而至。这次他对宏观经济、产业动向、投资前瞻和AI对人类社会的影响，都做了独到的分析总结，值得关注。全文如下： 2026年，A股市场跌宕起伏，上半年科技板块一枝独秀，气势如虹，下半年却迅速降温。受此影响，沪深300指数全年下跌了13.9%，市场参与者再次对“市场先生”的变化无常，多了一份切身体验。 宏观经济：稳中求进，负重前行 对于2027年，刚刚结束的中央经济工作会议提出，“坚持稳中求进工作总基调”，“把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的",
+     "source": "华尔街见闻",
+     "zh": "博道基金董事长莫泰山：A股权益投资将重回阿尔法时代"
+    },
+    {
+     "title": "分化成2026年公募关键词 绩优基金经理怎么看2027年投资主线？",
+     "link": "https://finance.eastmoney.com/news/1344,202701013969811186.html",
+     "pubDate": "Fri, 01 Jan 2027 09:14:28 +0800",
+     "summary": "整体来看，分化才是2026年的公募基金的关键字。 截至2026年12月31日，纳入统计的13222只产品中，正收益5742只，负收益则是7474只，占比56.53%，全部基金的收益均值在-6.84%。上半年排名前十的基金彼时收益均超150%，但到了年底，这些前十的产品近半回吐上半年盈利，甚至陷入年度亏损。 分化之下怎么看2027年的行情，部分绩优基金经理也亮出观点。 极致分化后关注什么？ 就当下的行情分化，2026季军基嘉实科技创新的基金经理王贵重给出自己的判断。他认为，2026年极致分化之后，2027年价值与成长或都有再平衡需求：市场风险偏好偏低或盈利验证不足时，现金流稳定、估值合理的价值红",
+     "source": "东方财富资讯",
+     "zh": "分化成2026年公募关键词 绩优基金经理怎么看2027年投资主线？"
+    },
+    {
+     "title": "榜单出炉！96.93% 杨宗昌一人包揽冠亚军 五年期业绩冠军也是他",
+     "link": "https://finance.eastmoney.com/news/11158,202701013969810971.html",
+     "pubDate": "Fri, 01 Jan 2027 09:08:27 +0800",
+     "summary": "【导读】2026年度冠军基金业绩接近翻倍 2026年A股行情正式收官，基金业绩年度榜单也随之出炉。 这一年，A股先扬后挫：二季度科技主线极致单边上扬，下半年整体承压。全年沪深300指数下跌13.91%，创业板指跌幅达30.47%。上半年全市场199只主动权益基金收益翻倍，而走完全年，已无一只“翻倍基”。 在这样的市场环境中，主动权益基金年度排名出现明显分化。全市场5048只主动权益基金（按基金主代码计）2026年平均单位净值增长率为-12.12%，仅957只产品取得正收益，正收益占比为18.96%，年度回报率首尾相差166个百分点。 作为年度“重头戏”，今年主动权益年度冠军基金并无悬念，易方达",
+     "source": "东方财富资讯",
+     "zh": "榜单出炉！96.93% 杨宗昌一人包揽冠亚军 五年期业绩冠军也是他"
+    },
+    {
      "title": "Why China is worried about AI’s encryption threat",
      "link": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
      "pubDate": "Fri, 01 Jan 2027 01:00:17 GMT",
      "summary": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
      "source": "Financial Times",
      "zh": "Why China is worried about AI’s encryption threat"
+    },
+    {
+     "title": "新年社论 | 回到人",
+     "link": "http://www.eeo.com.cn/2027/0101/1148588.shtml",
+     "pubDate": "Fri, 01 Jan 2027 09:00:00 +0800",
+     "summary": "当AI似乎正在拥有某种逼近人类的掌控力之时，人自己的视线是不是正在偏离碳基生命。如果忙乱中丢掉了人的尺度，这个世界还会好吗？有个声音在大声地呼唤：回到人，牢牢守住人的价值，守护人的尊严。",
+     "source": "经济观察网",
+     "zh": "新年社论 | 回到人"
     },
     {
      "title": "网传广西百色一货车推行小轿车，警方通报：未造成人员受伤，双方已就赔偿达成一致",
@@ -2249,14 +2265,6 @@
      "zh": "美股四连跌收官2026、标普全年仍涨6%，油价与美铜暴涨，通胀预期重挫美债，美元全年涨超9%"
     },
     {
-     "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息",
-     "link": "https://wallstreetcn.com/articles/3789355",
-     "pubDate": "Fri, 01 Jan 2027 07:30:20 +0800",
-     "summary": "经历了从历史高点回撤逾三成的剧烈调整后，黄金牛市结束了吗？长江证券认为，黄金新周期正在进入下半场，而下一轮行情的启动，可能早于美联储首次降息。 12月31日，长江证券王鹤涛、赵超、叶如祯团队发布贵金属行业2027年度投资策略报告《新周期下半场：黄金的压力测试与路径选择》，指出2026年金价深度回撤主要源于高实际利率、强美元与黄金ETF资金流出的共同冲击，支撑本轮黄金牛市的央行购金趋势依然稳固。 长江证券将美国经济弱衰退视为2027年的基准情景，预计金价有望在一季度震荡筑底，二季度迎来首轮修复。若美国10年期实际利率与美元同步回落、黄金ETF资金重新流入，年末金价基准区间约为3990至4600美",
-     "source": "华尔街见闻",
-     "zh": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息"
-    },
-    {
      "title": "Trump hikes Canada auto tariffs to 35%",
      "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
      "pubDate": "Thu, 31 Dec 2026 23:22:08 GMT",
@@ -2287,14 +2295,6 @@
      "summary": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East",
      "source": "Financial Times",
      "zh": "Oil and Treasury yields jump as Trump weighs new strikes on Iran"
-    },
-    {
-     "title": "A2Z Cust2Mate extends $20M share repurchase program through June 2027",
-     "link": "https://seekingalpha.com/news/4687883-a2z-cust2mate-extends-20m-share-repurchase-program-through-june-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 17:14:06 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "A2Z Cust2Mate extends $20M share repurchase program through June 2027"
     }
    ]
   },

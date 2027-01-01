@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2027/1/1 12:31:56",
+ "generated_at": "2027/1/1 12:51:38",
  "recent_days": 7,
  "industries": [
   {
@@ -58,6 +58,14 @@ window.INDUSTRY_DATA = {
      "zh": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models"
     },
     {
+     "title": "这年头具身大模型的就业面，属实有点广了啊…",
+     "link": "https://www.qbitai.com/2026/12/520408.html",
+     "pubDate": "Thu, 31 Dec 2026 08:16:03 +0000",
+     "summary": "模型能力用于新的行业作业任务",
+     "source": "量子位",
+     "zh": "这年头具身大模型的就业面，属实有点广了啊…"
+    },
+    {
      "title": "Meta蔡志鹏新作Robot Learning with Text（RoLT）：VLA时代正式结束",
      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084414&idx=3&sn=c3379fb26a0dac258576adfc2a2a6291",
      "pubDate": "Thu, 31 Dec 2026 16:10:00 +0800",
@@ -82,12 +90,52 @@ window.INDUSTRY_DATA = {
      "zh": "灵巧手真进厂造自己了！我们去车间看了看"
     },
     {
+     "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+     "link": "https://www.qbitai.com/2026/12/520409.html",
+     "pubDate": "Thu, 31 Dec 2026 08:08:17 +0000",
+     "summary": "「我们真是一群弱智。」",
+     "source": "量子位",
+     "zh": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞"
+    },
+    {
      "title": "原来，GPU除了训AI，还可以用来种菜、养鱼、烤番茄……",
      "link": "https://zhidx.com/p/625357.html",
      "pubDate": "Thu, 31 Dec 2026 16:07:27 +0800",
      "summary": "智东西 作者 | 江宇 编辑 | 心缘 一颗价值数万美元的英伟达GPU，除了训练大模型、生成视频、编写代码，还能用来干什么？ 有人还想到，用它去烤番茄干。 智东西12月31日报道，据日本农业媒体Mynavi Agriculture 12月24日报道，日本福井县一座总投资约216亿日元（约合人民币8.8亿元）的AI数据中心近日举行开工仪式，首期计划部署96台服务器，最多搭载768颗英伟达B300 GPU。 有意思的是， 这座AI数据中心直接建在了一家番茄农场里 。 ▲日本福井县AI数据中心项目开工仪式现场，身后为番茄大棚和集装箱式数据中心（图源：Mynavi Agriculture） 冬天，GP",
      "source": "智东西",
      "zh": "原来，GPU除了训AI，还可以用来种菜、养鱼、烤番茄……"
+    },
+    {
+     "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+     "link": "https://www.qbitai.com/2026/12/520392.html",
+     "pubDate": "Thu, 31 Dec 2026 07:51:19 +0000",
+     "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
+     "source": "量子位",
+     "zh": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗"
+    },
+    {
+     "title": "清华三兄弟：Skydive还需要更本质的创新",
+     "link": "https://www.qbitai.com/2026/12/520348.html",
+     "pubDate": "Thu, 31 Dec 2026 07:40:32 +0000",
+     "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+     "source": "量子位",
+     "zh": "清华三兄弟：Skydive还需要更本质的创新"
+    },
+    {
+     "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+     "link": "https://www.qbitai.com/2026/12/520322.html",
+     "pubDate": "Thu, 31 Dec 2026 06:30:02 +0000",
+     "summary": "连10后都进命题组了",
+     "source": "量子位",
+     "zh": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！"
+    },
+    {
+     "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+     "link": "https://www.qbitai.com/2026/12/520317.html",
+     "pubDate": "Thu, 31 Dec 2026 05:28:39 +0000",
+     "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+     "source": "量子位",
+     "zh": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」"
     },
     {
      "title": "别再单聊窗口了！AI时代的最后一个工作台已开源，专攻多任务",
@@ -112,22 +160,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "老黄对医疗AI的判断，让京东健康干出了眉目！"
-    },
-    {
-     "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-     "link": "https://www.qbitai.com/2026/12/520277.html",
-     "pubDate": "Thu, 31 Dec 2026 03:41:23 +0000",
-     "summary": "",
-     "source": "量子位",
-     "zh": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了"
-    },
-    {
-     "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-     "link": "https://www.qbitai.com/2026/12/520260.html",
-     "pubDate": "Thu, 31 Dec 2026 03:16:53 +0000",
-     "summary": "让前沿模型真正服务于生产",
-     "source": "量子位",
-     "zh": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地"
     },
     {
      "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
@@ -170,28 +202,12 @@ window.INDUSTRY_DATA = {
      "zh": "王虹和Levent Alpoge是男女朋友？？"
     },
     {
-     "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
-     "link": "https://www.qbitai.com/2026/12/520243.html",
-     "pubDate": "Wed, 30 Dec 2026 13:32:06 +0000",
-     "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
-     "source": "量子位",
-     "zh": "这款空间相机抢先打入硅谷供应链，数据荒有解了！"
-    },
-    {
      "title": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026",
      "link": "https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026",
      "pubDate": "Wed, 30 Dec 2026 13:00:00 +0000",
      "summary": "From zero-shot basics to production-grade techniques, here’s how to get consistent, reliable results from large language models in your data science work.",
      "source": "KDnuggets",
      "zh": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026"
-    },
-    {
-     "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
-     "link": "https://www.qbitai.com/2026/12/520127.html",
-     "pubDate": "Wed, 30 Dec 2026 11:51:56 +0000",
-     "summary": "10余款新品齐发，开发者突破100万",
-     "source": "量子位",
-     "zh": "国产GPU高光时刻：这片晶圆，纯国产的！"
     },
     {
      "title": "我用AI创业开发游戏，居然真赚到广告费了",
@@ -218,14 +234,6 @@ window.INDUSTRY_DATA = {
      "zh": "AI开始攻克基础科学，国产算力迎来新战场"
     },
     {
-     "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-     "link": "https://www.qbitai.com/2026/12/520116.html",
-     "pubDate": "Wed, 30 Dec 2026 10:13:28 +0000",
-     "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
-     "source": "量子位",
-     "zh": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂"
-    },
-    {
      "title": "支撑Agent跑起来，推理节点真正比拼什么？海光用两套方案给出答案",
      "link": "https://zhidx.com/p/624631.html",
      "pubDate": "Wed, 30 Dec 2026 18:05:50 +0800",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | 毕伟豪 编辑｜漠影 如果AI已经能够生成一份近乎完美的会议纪要， 原始录音还有必要留着吗 ？ 放在两年前，我可能会犹豫一下。但放在今天，我的答案是，太有必要了。 临近年底，在准备一些年度盘点选题时，我发现自己 对过去一年采访中那些没能写进稿子里的内容 ，产生了浓厚的兴趣。 比如，一家AI公司对未来技术路线的判断，一名开发者随口提及的产品设想，甚至是某位高管在群访环节对竞争对手的评价。 这些内容放在当时，或许受限于文章篇幅，或许与选题主线关系不大，最终都没有出现在文章里。但放在几个月后的今天，其中一些内容却 可能成为一篇新文章的起点 。 恰好，最近在 梳理腾讯会议这一年的产品更",
      "source": "智东西",
      "zh": "回看腾讯会议这一年，我可能低估了每一段录音的价值"
-    },
-    {
-     "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
-     "link": "https://www.qbitai.com/2026/12/520106.html",
-     "pubDate": "Wed, 30 Dec 2026 08:09:17 +0000",
-     "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
-     "source": "量子位",
-     "zh": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%"
     }
    ]
   },
@@ -626,6 +626,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Nio delivers 35,581 cars in December, beating Q4 guidance upper end",
+     "link": "https://cnevpost.com/2027/01/01/nio-deliveries-dec-2026/?ref=rss",
+     "pubDate": "Fri, 01 Jan 2027 04:48:50 +0000",
+     "summary": "Nio delivered a record 404,451 vehicles in 2026, up 24.1% year-on-year. Read the full article on CnEVPost .",
+     "source": "CnEVPost",
+     "zh": "Nio delivers 35,581 cars in December, beating Q4 guidance upper end"
+    },
+    {
      "title": "Li Auto December deliveries fall 6% to 41,553, Q4 beats upper end of guidance",
      "link": "https://cnevpost.com/2027/01/01/li-auto-deliveries-dec-2026/?ref=rss",
      "pubDate": "Fri, 01 Jan 2027 03:07:04 +0000",
@@ -664,14 +672,6 @@ window.INDUSTRY_DATA = {
      "summary": "BYD Electronic said the matter is unrelated to the group's operations or finances, and is not expected to have a material adverse impact. Read the full article on CnEVPost .",
      "source": "CnEVPost",
      "zh": "BYD Electronic says executive director held in criminal custody, matter unrelated to operations"
-    },
-    {
-     "title": "Nio Onvo drops 60-kWh option for L60 SUV, making 85-kWh battery standard across lineup",
-     "link": "https://cnevpost.com/2027/01/01/nio-onvo-drops-60-kwh-option-l60-85-kwh-standard/?ref=rss",
-     "pubDate": "Fri, 01 Jan 2027 00:18:45 +0000",
-     "summary": "Onvo L60 dropped the 60-kWh battery option, raising its starting price for whole-vehicle purchase by 15.04% to 221,800 yuan ($33,110). Read the full article on CnEVPost .",
-     "source": "CnEVPost",
-     "zh": "Nio Onvo drops 60-kWh option for L60 SUV, making 85-kWh battery standard across lineup"
     },
     {
      "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
@@ -1562,6 +1562,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "日本App Store买量CPA翻倍后，ASO还能把自然量拉回来吗？",
+     "link": "https://www.baijing.cn/question/639810",
+     "pubDate": "Fri, 01 Jan 2027 04:32:12 +0000",
+     "summary": "日本市场投放半年，工具类App（日语版，起量中，团队8人，月预算约300万日元），Apple Search Ads品牌词CPA从180日元涨到420日元，非品牌词更到900日元上下，同期自然下载占比从41%掉到19%。已把标题、副标题、截图的首图都换成日语关键词，描述也做了本地化，榜单排名仍在40名外，评分4.2没动。现在纠结是继续加ASA预算硬撑，还是先砍投放把ASO评论和关键词密度补上——判断该优先补哪一块的标准是什么？",
+     "source": "白鲸出海",
+     "zh": "日本App Store买量CPA翻倍后，ASO还能把自然量拉回来吗？"
+    },
+    {
+     "title": "The Joy of Kintsugi",
+     "link": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+     "pubDate": "Fri, 01 Jan 2027 04:28:53 +0000",
+     "summary": "Article URL: https://www.autodidacts.io/the-joy-of-kintsugi/ Comments URL: https://news.ycombinator.com/item?id=51142878 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "The Joy of Kintsugi"
+    },
+    {
      "title": "铁路 12306 优化候补购票，新增夜间兑现、预填转候补等四项功能",
      "link": "https://www.ithome.com/1/050/734.htm",
      "pubDate": "Fri, 01 Jan 2027 04:17:45 GMT",
@@ -1717,33 +1733,9 @@ window.INDUSTRY_DATA = {
      "title": "Prime Curious 2027",
      "link": "https://t5k.org/curios/page.php?number_id=6053386",
      "pubDate": "Fri, 01 Jan 2027 02:06:55 +0000",
-     "summary": "Article URL: https://t5k.org/curios/page.php?number_id=6053386 Comments URL: https://news.ycombinator.com/item?id=51141760 Points: 9 # Comments: 1",
+     "summary": "Article URL: https://t5k.org/curios/page.php?number_id=6053386 Comments URL: https://news.ycombinator.com/item?id=51141760 Points: 10 # Comments: 1",
      "source": "Hacker News",
      "zh": "Prime Curious 2027"
-    },
-    {
-     "title": "北美短剧投流回款周期拉长到45天，是继续压预算还是换支付通道？",
-     "link": "https://www.baijing.cn/question/639804",
-     "pubDate": "Fri, 01 Jan 2027 01:51:32 +0000",
-     "summary": "我们做北美（美国/加拿大）竖屏短剧，团队18人，月投流预算约15万美元，主要跑TikTok和Meta，上线两个月DAU涨到6万。但卡在支付与履约：订阅扣款失败率约9%，App Store和Google Play结算到账周期约45天，加上北美本地支付渠道的退款争议处理慢，现金流被压得很紧。已经试过接入Stripe和本地钱包，也调整了订阅档位和催款邮件，失败率只降到7%左右。现在不确定该继续压投流预算保现金流，还是换支付通道并重谈结算周期，判断标准该怎么定？",
-     "source": "白鲸出海",
-     "zh": "北美短剧投流回款周期拉长到45天，是继续压预算还是换支付通道？"
-    },
-    {
-     "title": "Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit",
-     "link": "https://off-by-some.github.io/VectorRabbit/",
-     "pubDate": "Fri, 01 Jan 2027 01:48:44 +0000",
-     "summary": "Article URL: https://off-by-some.github.io/VectorRabbit/ Comments URL: https://news.ycombinator.com/item?id=51141609 Points: 10 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit"
-    },
-    {
-     "title": "Database-Backed Durable Python Workflows",
-     "link": "https://github.com/dbos-inc/dbos-transact-py",
-     "pubDate": "Fri, 01 Jan 2027 01:45:34 +0000",
-     "summary": "Article URL: https://github.com/dbos-inc/dbos-transact-py Comments URL: https://news.ycombinator.com/item?id=51141572 Points: 8 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Database-Backed Durable Python Workflows"
     },
     {
      "title": "DNI Jay Clayton says the signatories of the White House&apos;s AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)",
@@ -1762,20 +1754,28 @@ window.INDUSTRY_DATA = {
      "zh": "2026 年全年及 12 月汽车销量 / 交付汇总：鸿蒙智行 47.6 万辆，深蓝汽车 34.7 万辆（实时更新）"
     },
     {
-     "title": "Interesting Research from 1926",
-     "link": "https://bcmullins.github.io/research-from-1926/",
-     "pubDate": "Fri, 01 Jan 2027 01:27:11 +0000",
-     "summary": "Article URL: https://bcmullins.github.io/research-from-1926/ Comments URL: https://news.ycombinator.com/item?id=51141396 Points: 16 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "Interesting Research from 1926"
-    },
-    {
      "title": "The Rest Is Noise",
      "link": "https://blog.coredump.cx/p/the-rest-is-noise",
      "pubDate": "Fri, 01 Jan 2027 01:23:40 +0000",
-     "summary": "Article URL: https://blog.coredump.cx/p/the-rest-is-noise Comments URL: https://news.ycombinator.com/item?id=51141353 Points: 9 # Comments: 1",
+     "summary": "Article URL: https://blog.coredump.cx/p/the-rest-is-noise Comments URL: https://news.ycombinator.com/item?id=51141353 Points: 13 # Comments: 1",
      "source": "Hacker News",
      "zh": "The Rest Is Noise"
+    },
+    {
+     "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+     "link": "https://opengamemaster.com/",
+     "pubDate": "Fri, 01 Jan 2027 01:22:38 +0000",
+     "summary": "Article URL: https://opengamemaster.com/ Comments URL: https://news.ycombinator.com/item?id=51141341 Points: 30 # Comments: 19",
+     "source": "Hacker News",
+     "zh": "Open Game Master – Self Hosted D&D Server with AI DM"
+    },
+    {
+     "title": "Keeping SSH keys off my laptop",
+     "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+     "pubDate": "Fri, 01 Jan 2027 01:13:03 +0000",
+     "summary": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 29 # Comments: 6",
+     "source": "Hacker News",
+     "zh": "Keeping SSH keys off my laptop"
     },
     {
      "title": "The government squeezes in one more startup stake before 2027",
@@ -2082,6 +2082,54 @@ window.INDUSTRY_DATA = {
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "特朗普跨年夜称和中国关系非常好",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969828991.html",
+     "pubDate": "Fri, 01 Jan 2027 12:40:54 +0800",
+     "summary": "当地时间2026年12月31日晚间，美国总统特朗普出席佛罗里达州棕榈滩海湖庄园跨年夜晚宴时就中美关系表态。 特朗普称：“目前，我们与中国的关系非常好，而且我们将继续保持这种良好关系。” 特朗普还表示：“美中关系取得了很大进展，我期待发生一些好的事情。” （文章来源：东西问）",
+     "source": "东方财富股票",
+     "zh": "特朗普跨年夜称和中国关系非常好"
+    },
+    {
+     "title": "蔚来公司2026年全年共交付新车404451台 创历史新高",
+     "link": "https://finance.eastmoney.com/news/11262,202701013969828848.html",
+     "pubDate": "Fri, 01 Jan 2027 12:36:07 +0800",
+     "summary": "蔚来 公司2026年全年共交付新车404,451台，创 历史新高 ，同比增长24.1%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "蔚来公司2026年全年共交付新车404451台 创历史新高"
+    },
+    {
+     "title": "单粒价格从300元降至62元 一款罕见病药的新年破冰",
+     "link": "https://hk.eastmoney.com/news/11362,202701013969828431.html",
+     "pubDate": "Fri, 01 Jan 2027 12:34:54 +0800",
+     "summary": "2027年1月1日，2026年版国家基本医保目录正式落地实施。 对全国高苯丙氨酸血症患儿家庭来说，这个新年带来了一份期盼已久的“减负礼”：他们终身依赖的国内独家罕见病药物——鲁南制药集团旗下山东新时代药业有限公司（以下简称“新时代药业”）研发的盐酸沙丙蝶呤片（商品名：海普益），正式以 每片62元 的医保支付价进入基本医保，患儿家庭每月的自付药费将从过去的七八千元降至五六百元。 盐酸沙丙蝶呤片进入2026版医保目录 2026年12月中旬，澎湃新闻记者随国家医保局组织的“自信中国药”媒体调研团走进新时代药业。据公司介绍，为了让患者在新年伊始就能在离家最近的地方买到药、报上销，过去一个多月里，其产销",
+     "source": "东方财富股票",
+     "zh": "单粒价格从300元降至62元 一款罕见病药的新年破冰"
+    },
+    {
+     "title": "于东来：胖东来2026年销售额292亿元 茶叶卖了超14亿元",
+     "link": "https://finance.eastmoney.com/news/1373,202701013969828197.html",
+     "pubDate": "Fri, 01 Jan 2027 12:30:09 +0800",
+     "summary": "今日，于东来在社交媒体分享胖东来2026年经营数据。 胖东来2026年集团累计销售额为 292.16亿元 ，其中 超市 业务销售额约160.35亿元，珠宝约26.27亿元，茶叶销售额约 14.42亿元 。 2025年胖东来集团年销售额为235.31亿元，2024年胖东来全年销售额为169亿元。 （文章来源：蓝鲸新闻）",
+     "source": "东方财富股票",
+     "zh": "于东来：胖东来2026年销售额292亿元 茶叶卖了超14亿元"
+    },
+    {
+     "title": "美国禁售中国汽车，美汽车博主对BBC说了句大实话；本田社长参观中国高科技汽车工厂感叹：面对这一局面，我们毫无胜算",
+     "link": "https://finance.eastmoney.com/news/11219,202701013969828278.html",
+     "pubDate": "Fri, 01 Jan 2027 12:29:07 +0800",
+     "summary": "据英国广播公司（BBC）2026年12月31日报道，美国总统特朗普签署了数十年来最重要的 汽车 行业立法之一， 禁止中国 汽车 在美国销售，禁令持续至2042年 。 此前，美国议员已游说数月，主张美国本土企业需要受到保护，以免遭遇中国车企（如 比亚迪 ）带来的“ 灭绝级冲击 ”。 这项禁令涵盖中国机动车及相关技术的进口、制造和销售。不过，由于高额关税实际上已将中国 汽车 挡在美国市场之外，其 象征意义大于实际影响 。超过100%的关税，已经使在美国购买中国汽车的成本高得令人难以承受。 评测中国汽车的美国视频博主伊森·罗伯逊表示，中国电动汽车在全球广受欢迎，原因很简单： 价格更低、配置更多 。 ",
+     "source": "东方财富股票",
+     "zh": "美国禁售中国汽车，美汽车博主对BBC说了句大实话；本田社长参观中国高科技汽车工厂感叹：面对这一局面，我们毫无胜算"
+    },
+    {
+     "title": "浙江三门核电“华龙一号”机组建设全面铺开",
+     "link": "https://finance.eastmoney.com/news/11219,202701013969828559.html",
+     "pubDate": "Fri, 01 Jan 2027 12:26:46 +0800",
+     "summary": "今天（1月1日），中核集团浙江三门核电6号机组顺利浇筑核岛第一罐混凝土，标志着三门核电三期 工程建设 全面铺开。 三门核电三期工程6号机组采用我国完全自主 知识产权 的三代核电“华龙一号”技术，每台机组年发电超100亿度，能够满足中等发达国家100万人口的年度生产和生活用电需求。 中核三门核电基地规划建设6台百万千瓦级压水堆核电机组。目前，一期两台机组已累计安全发电超1500亿千瓦时。二期两台机组正在高质量推进调试工作。 三期两台机组建成投产后。基地总装机容量将达到740万千瓦，年发电量可达600亿千瓦时。每年可减少二氧化碳排放约4500万吨。（央视新闻） （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "浙江三门核电“华龙一号”机组建设全面铺开"
+    },
+    {
      "title": "小鹏2026年交付45.4万台创新高全年增速收窄至6%",
      "link": "http://www.eeo.com.cn/2027/0101/1148772.shtml",
      "pubDate": "Fri, 01 Jan 2027 12:13:15 +0800",
@@ -2098,52 +2146,12 @@ window.INDUSTRY_DATA = {
      "zh": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问"
     },
     {
-     "title": "贵州：支持房地产和建筑业转型发展",
-     "link": "https://finance.eastmoney.com/news/11261,202701013969826155.html",
-     "pubDate": "Fri, 01 Jan 2027 11:55:00 +0800",
-     "summary": "据“贵州发布”消息，贵州省人民政府办公厅近日印发《贵州省巩固拓展经济稳中向好的若干政策举措》，其中提出，支持 房地产 和建筑业转型发展。制定贵州省旅居产业发展重点任务清单，统筹各类增量和存量资源，支持旅居地产项目落地。深化建筑业企业服务，支持企业拓展资质和业务，促进行业转型升级发展。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "贵州：支持房地产和建筑业转型发展"
-    },
-    {
-     "title": "三峡枢纽2026年通过量达1.64亿吨",
-     "link": "https://finance.eastmoney.com/news/1350,202701013969826045.html",
-     "pubDate": "Fri, 01 Jan 2027 11:54:39 +0800",
-     "summary": "据长江三峡通航管理局统计数据，三峡枢纽2026年通过量达1.64亿吨，共保障4000余万吨民生物资顺利过坝。其中，三峡升船机2026年客运量达65.7万人次，创 历史新高 。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "三峡枢纽2026年通过量达1.64亿吨"
-    },
-    {
      "title": "OpenAI、Anthropic等头部科技公司引入独立机构监管AI",
      "link": "http://www.eeo.com.cn/2027/0101/1148743.shtml",
      "pubDate": "Fri, 01 Jan 2027 11:52:11 +0800",
      "summary": "中新经纬1月1日电 据科技媒体Semafor报道，美国国家情报总监杰伊·克莱顿(Jay Clayton)于周四透露，OpenAI、Anthropic、Meta等主要大型科技公司已聘请独立机构，对其AI安全进行监督。此举是这些公司今年早些时候与白宫签署的一项非约束性协议的一部分。 作为《白宫超级智能协议：前沿责任联合承诺》的签署方，这些公司还指定了内部保障团队，并设立了独立的董事会级委员会来监督内部控制，以在2026年12月31日的最后期限前...",
      "source": "经济观察网",
      "zh": "OpenAI、Anthropic等头部科技公司引入独立机构监管AI"
-    },
-    {
-     "title": "贵州：大力实施“数据赋能人工智能”行动",
-     "link": "https://finance.eastmoney.com/news/1360,202701013969825956.html",
-     "pubDate": "Fri, 01 Jan 2027 11:52:00 +0800",
-     "summary": "据“贵州发布”消息，贵州省人民政府办公厅近日印发《贵州省巩固拓展经济稳中向好的若干政策举措》，其中提出，支持企业加快“智改数转”。支持实施一批“智改数转”项目，提升企业数智化水平。大力实施“数据赋能 人工智能 ”行动。围绕文旅、医疗、 教育 、矿产等重点领域，支持建设一批应用广泛、带动性强的高质量数据集项目。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "贵州：大力实施“数据赋能人工智能”行动"
-    },
-    {
-     "title": "贵州：加快“六张网”项目规划建设",
-     "link": "https://finance.eastmoney.com/news/1352,202701013969825847.html",
-     "pubDate": "Fri, 01 Jan 2027 11:51:00 +0800",
-     "summary": "据“贵州发布”消息，贵州省人民政府办公厅近日印发《贵州省巩固拓展经济稳中向好的若干政策举措》，其中提出，加快“六张网”项目规划建设。安排省级专项资金支持“六张网”等领域项目开展前期工作，引导省相关产业基金按照市场化、法治化、专业化原则参与符合规定的“六张网”项目建设。扩大中央资金项目省级全额配套支持范围。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "贵州：加快“六张网”项目规划建设"
-    },
-    {
-     "title": "内外联动，双向互济，2026年西部陆海新通道班列发送货物创新高",
-     "link": "https://finance.eastmoney.com/news/1355,202701013969825767.html",
-     "pubDate": "Fri, 01 Jan 2027 11:48:51 +0800",
-     "summary": "据国铁南宁局消息，2026年西部陆海新通道班列发送集装箱货物142.8万标箱、创 历史新高 ；其中发送机电、化工、 农产品 等出海货物74.7万标箱，同比增长6.9%。越来越多的货物乘班列畅销海内外，架起我国西部地区与通道沿线国家、地区便捷的 贸易通 道，助推形成“陆海内外联动、东西双向互济”的对外开放新格局。 数据显示，截至2026年底，西部陆海新通道图定班列运行线达54条，较2025年底增加15条，有效满足重庆、昆明、百色等需求旺盛方向运输，为通道沿线经济社会发展提供有力的运输保障。据海关统计，2026年前11个月，西部陆海新通道沿线“13+2”省区市经通道进出口9675.3亿元，同比增长",
-     "source": "东方财富股票",
-     "zh": "内外联动，双向互济，2026年西部陆海新通道班列发送货物创新高"
     },
     {
      "title": "融资热、产业冷 固态电池“2027年量产”恐难兑现",
@@ -2162,14 +2170,6 @@ window.INDUSTRY_DATA = {
      "zh": "百万级豪车的新入口：中国车企为何集体押注MPV？"
     },
     {
-     "title": "2027年A股将怎么走？2026年3股涨超200% 煤炭行业默默涨了20%！",
-     "link": "https://stock.eastmoney.com/news/11134,202701013969825310.html",
-     "pubDate": "Fri, 01 Jan 2027 11:39:31 +0800",
-     "summary": "2026年， 煤炭 行业上涨超20% ，成为申万一级行业中涨幅最大的行业。你赚钱了吗？ 回顾2026年A股： 煤炭 行业涨超20% 2026年，A股市场整体呈现 冲高回落 走势。年初，上证指数走高，5月一度涨至4258点，创近11年新高；随后逐级调整，年线以跌约9%报收。深证成指走势相似，先高后低全年跌约22%。 科创综指全年振幅高达逾78%，创业板指全年振幅也超过69%，北证50全年振幅亦超过60%。 A股成交量在1月14日一度达到 3.99万亿元 的历史天量，随后慢慢缩量，至年底最低日成交不及高峰期三分之一，全年累计成交逾561万亿元。 煤炭 行业默默地上涨超20%，成为2026年申万一级",
-     "source": "东方财富股票",
-     "zh": "2027年A股将怎么走？2026年3股涨超200% 煤炭行业默默涨了20%！"
-    },
-    {
      "title": "XPeng December deliveries rise 61% Y/Y to 60,252, full-year total hits record",
      "link": "https://seekingalpha.com/news/4687887-xpeng-december-deliveries-rise-61-yy-to-60252-full-year-total-hits-record?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 31 Dec 2026 22:39:12 -0500",
@@ -2186,14 +2186,6 @@ window.INDUSTRY_DATA = {
      "zh": "Anthropic工程主管道歉：承认隐私处理失误，正在审查数据收集做法"
     },
     {
-     "title": "2027新年首日即迎两大标准、一大新规 涉L2辅助驾驶、隐藏式门把手",
-     "link": "https://finance.eastmoney.com/news/1344,202701013969825163.html",
-     "pubDate": "Fri, 01 Jan 2027 11:30:25 +0800",
-     "summary": "新规、标准密集生效，成为中国 汽车 产业在2027年伊始的核心关键词，其为全年 新能源 智能网联 汽车 合规化、技术商业化定下清晰的监管基线。 2027年1月1日，《智能网联 汽车 组合驾驶辅助系统安全要求》（GB 47955—2026）强制性国家标准（下称《组合驾驶辅助强标》）实施。工信部对此解读，首先，充分考虑了不同产品形态和技术路线，针对基础单车道、基础多车道、领航驾驶辅助等三类组合驾驶辅助系统产品，分别提出所适用的安全要求；第二，结合我国道路交通特征，从功能要求、数据记录、车辆制造商安全保障等维度，提出了保障组合驾驶辅助系统安全运行的基线要求；第三，考虑到系统“辅助”驾驶这一核心定位，",
-     "source": "东方财富资讯",
-     "zh": "2027新年首日即迎两大标准、一大新规 涉L2辅助驾驶、隐藏式门把手"
-    },
-    {
      "title": "Li Auto delivers 41,553 vehicles in December, full-year deliveries reach 409,264",
      "link": "https://seekingalpha.com/news/4687886-li-auto-delivers-41553-vehicles-in-december-full-year-deliveries-reach-409264?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 31 Dec 2026 22:25:51 -0500",
@@ -2208,14 +2200,6 @@ window.INDUSTRY_DATA = {
      "summary": "2026年的最后一天，马斯克在社交媒体上放出了特斯拉迄今从未公开亮相的第三代人形机器人擎天柱（Optimus Gen 3）。 没有繁琐的发布会预热，特斯拉官方账号直接用一段实机演示视频刷屏了全球科技圈与资本市场。 画面中，这台新一代人形机器人不仅在绿茵场上踢起足球。 可以协作抬起笨重的沙发。 还能把杂货准确地分拣进箱子里。 随视频一同发布的官方声明特别强调没有远程操控： 你看到的一切都是完全自主的，没有远程操控（no teleop），完全依靠机器人自身的摄像头和机载AI算力运行。 如果说过去几年，外界对人形机器人的印象还停留在“概念玩具”阶段，那么Optimus Gen 3的跨年首秀，则正式拉",
      "source": "华尔街见闻",
      "zh": "特斯拉亮出第三代“擎天柱”，全程自主无遥控、手部灵巧丝滑，网友：“真实得像在骗人”"
-    },
-    {
-     "title": "突然“官宣”！他俩已正式离婚！分手费27亿元",
-     "link": "https://finance.eastmoney.com/news/1344,202701013969824073.html",
-     "pubDate": "Fri, 01 Jan 2027 11:21:19 +0800",
-     "summary": "2026年12月30日晚间， 佰仁医疗 （688198.SH）发布公告称，近日收到公司控股股东、实际控制人金磊通知，获悉其与李凤玲已办理解除婚姻关系手续。根据财产分割约定，金磊拟分两批将其直接持有的4408.33万股股份（占总股本的31.9844%）非交易过户给李凤玲。以12月30日收盘价61.35元/股计算，该部分股份市值约27.04亿元。 公告同时明确，金磊与李凤玲已签署《一致行动协议》，李凤玲就公司所有重大事项的决议与金磊保持一致意见。本次权益变动后，金磊及一致行动人合计控制公司73.2845%股份不变，不会导致控股股东、实控人发生变化，不涉及 控制权变更 ，亦不触及要约收购。 佰仁医疗",
-     "source": "东方财富资讯",
-     "zh": "突然“官宣”！他俩已正式离婚！分手费27亿元"
     },
     {
      "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
@@ -2250,22 +2234,6 @@ window.INDUSTRY_DATA = {
      "zh": "Trump says ‘nothing imminent’ on Iran"
     },
     {
-     "title": "炸裂！特斯拉重大发布！",
-     "link": "https://stock.eastmoney.com/news/11228,202701013969818723.html",
-     "pubDate": "Fri, 01 Jan 2027 10:47:30 +0800",
-     "summary": "特斯拉 ，传来两则利好消息！ 当地时间2026年12月31日（周四）， 特斯拉 正式发布第三代人形 机器人 Optimus Gen 3（V3） 的首支官方演示视频。 特斯拉 强调，演示中所有动作均由 机器人 依靠机载摄像头与本地AI算力自主完成，全程无人工远程操控。 视频展示了两台 机器人 户外1对1足球对抗、攀爬泥泞斜坡、双机协同搬运三人座沙发，以及在“Optimus Academy”训练场进行货架分拣和掉落物自主纠错拾取等复杂动作。 图源：特斯拉Optimus V3视频 外观方面，第三代产品采用香槟金与银色胸部背壳，四肢与灵巧手均由黑色材料全包裹，隐藏了此前外露的机械线束。目前，特斯拉加州",
-     "source": "东方财富资讯",
-     "zh": "炸裂！特斯拉重大发布！"
-    },
-    {
-     "title": "华为、小米、OPPO等手机厂商宣布：降价",
-     "link": "https://hk.eastmoney.com/news/11362,202701013969817089.html",
-     "pubDate": "Fri, 01 Jan 2027 10:35:12 +0800",
-     "summary": "2026年12月29日，国家发展改革委、财政部发布《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。根据通知， 2027年手机品类不再享有全国统一实施的中央财政补贴 。目前，多个电商平台已陆续下架手机国补商品。 记者注意到，过去两年，国补已成为手机厂商及销售渠道的重要促销手段。不少手机厂商在新品发布会上，除了公布产品官方售价，还会同步公布叠加首销优惠及国补后的实际到手价。不过，随着全国统一补贴范围调整，手机市场需求将更多依托厂商自主促销、渠道让利、以旧换新等手段拉动。目前，部分手机厂商已率先开启降价促销。 2026年12月31日早间， 华为对Mate 90系列多款机型进行价格下调",
-     "source": "东方财富资讯",
-     "zh": "华为、小米、OPPO等手机厂商宣布：降价"
-    },
-    {
      "title": "四连涨强势收官！美元2026年涨超9%，创2015年来最强年度表现",
      "link": "https://wallstreetcn.com/articles/3789358",
      "pubDate": "Fri, 01 Jan 2027 10:21:52 +0800",
@@ -2282,20 +2250,52 @@ window.INDUSTRY_DATA = {
      "zh": "存储“年末翻车”：DDR5合约价跌近10%，NAND两个月挫逾20%"
     },
     {
-     "title": "存储芯片价格持续刹车！NAND闪存两个月内暴跌21%",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969814616.html",
-     "pubDate": "Fri, 01 Jan 2027 09:56:51 +0800",
-     "summary": "1月1日，财闻援引首尔经济报消息，受 人工智能 热潮推动而持续攀升的 存储芯片 价格已踩下刹车 。通用DRAM（DDR4）的固定合约价在12月结束了连续八个月的上涨势头，而主力产品DDR5的价格下跌了近10%。NAND闪存自11月出现23个月以来的首次下跌后， 短短两个月内价格已下挫逾20% 。 据市场研究机构DRAMeXchange的数据，12月通用PC DRAM（DDR4 8Gb 1Gx8）的平均固定合约价为28美元，与上月持平。该价格自4月起连续八个月创下 历史新高 后，11月涨幅放缓至1.8%，并在12月趋于平稳。 领先DDR4一代的DDR5价格则出现下行。DRAM制造商供应给内存模组",
-     "source": "东方财富资讯",
-     "zh": "存储芯片价格持续刹车！NAND闪存两个月内暴跌21%"
-    },
-    {
      "title": "奥运攀岩热之后 岩馆酝酿“下一条线”",
      "link": "http://www.eeo.com.cn/2027/0101/1148544.shtml",
      "pubDate": "Fri, 01 Jan 2027 09:43:19 +0800",
      "summary": "奥运带火了攀岩这项运动，比赛结束后，关注很快变成了搜索和订单到2026年，攀岩已成为美团休闲运动第一大搜索项，全年搜索量同比增长80%。",
      "source": "经济观察网",
      "zh": "奥运攀岩热之后 岩馆酝酿“下一条线”"
+    },
+    {
+     "title": "Why China is worried about AI’s encryption threat",
+     "link": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+     "pubDate": "Fri, 01 Jan 2027 01:00:17 GMT",
+     "summary": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
+     "source": "Financial Times",
+     "zh": "Why China is worried about AI’s encryption threat"
+    },
+    {
+     "title": "Trump raises tariff on Canadian cars to 35%",
+     "link": "https://seekingalpha.com/news/4687885-trump-raises-tariff-canadian-cars-35-percent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 19:03:58 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Trump raises tariff on Canadian cars to 35%"
+    },
+    {
+     "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+     "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+     "pubDate": "Thu, 31 Dec 2026 23:45:00 GMT",
+     "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+     "source": "MarketWatch",
+     "zh": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?"
+    },
+    {
+     "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+     "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+     "pubDate": "Thu, 31 Dec 2026 23:31:00 GMT",
+     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+     "source": "MarketWatch",
+     "zh": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s"
+    },
+    {
+     "title": "Trump hikes Canada auto tariffs to 35%",
+     "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "pubDate": "Thu, 31 Dec 2026 23:22:08 GMT",
+     "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+     "source": "CNBC",
+     "zh": "Trump hikes Canada auto tariffs to 35%"
     }
    ]
   },
@@ -2391,7 +2391,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 09:13:57 EST",
      "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be w",
      "source": "ScienceDaily",
-     "zh": "Do New Year’s resolutions really work? Scientists have a surprising answer"
+     "zh": "新年决心真的有效吗？科学家给出了令人惊讶的答案"
     },
     {
      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
@@ -2399,7 +2399,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 08:40:21 EST",
      "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
      "source": "ScienceDaily",
-     "zh": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s"
+     "zh": "科学家发现废弃的草莓叶如何帮助对抗帕金森病"
     },
     {
      "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
@@ -2407,7 +2407,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 07:56:44 EST",
      "summary": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong. The FDA-cleared test could help patients get answers sooner, potentially opening the door to treatments when they are mo",
      "source": "ScienceDaily",
-     "zh": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors"
+     "zh": "一项简单的血液测试可发现四分之三的阿尔茨海默病诊断错误"
     },
     {
      "title": "Politics overrules personal experience: partisanship and antidepressants",
@@ -2415,7 +2415,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 20:41:40 +0000",
      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
      "source": "Ars Technica Science",
-     "zh": "Politics overrules personal experience: partisanship and antidepressants"
+     "zh": "政治凌驾于个人经历之上：党派之争和抗抑郁药"
     },
     {
      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
@@ -2423,7 +2423,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 18:10:01 +0000",
      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
      "source": "Ars Technica Science",
-     "zh": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel"
+     "zh": "得益于浸有水凝胶的海绵，鸡蛋能够从 13 米高处跌落幸存"
     },
     {
      "title": "These 2026 findings are preliminary, but could have huge impacts",
@@ -2431,7 +2431,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 16:00:00 +0000",
      "summary": "If true, these early findings from 2026, including dinosaur blood, dark matter and a hot mathematical proof, could be groundbreaking.",
      "source": "Science News",
-     "zh": "These 2026 findings are preliminary, but could have huge impacts"
+     "zh": "这些 2026 年的调查结果是初步的，但可能会产生巨大的影响"
     },
     {
      "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
@@ -2439,7 +2439,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 04:46:34 EST",
      "summary": "Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical models, offering hope for a new treatment strategy.",
      "source": "ScienceDaily",
-     "zh": "Scientists discover a hidden weakness in drug-resistant breast cancer"
+     "zh": "科学家发现耐药乳腺癌的隐藏弱点"
     },
     {
      "title": "Trump's attempts to prop up coal aren't working",
@@ -2447,7 +2447,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 28 Dec 2026 21:06:04 +0000",
      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
      "source": "Ars Technica Science",
-     "zh": "Trump's attempts to prop up coal aren't working"
+     "zh": "特朗普支撑煤炭的尝试并未奏效"
     },
     {
      "title": "In 2026, AI agents got better at doing tasks. What comes next?",
@@ -2455,7 +2455,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 28 Dec 2026 16:00:00 +0000",
      "summary": "AI agents got better at tackling tasks in 2026, with results ranging from the brilliant to the downright bizarre.",
      "source": "Science News",
-     "zh": "In 2026, AI agents got better at doing tasks. What comes next?"
+     "zh": "2026 年，人工智能代理在执行任务方面变得更加出色。接下来会发生什么？"
     }
    ]
   }

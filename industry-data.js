@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2027/1/1 12:11:34",
+ "generated_at": "2027/1/1 12:31:56",
  "recent_days": 7,
  "industries": [
   {
@@ -1562,6 +1562,46 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "铁路 12306 优化候补购票，新增夜间兑现、预填转候补等四项功能",
+     "link": "https://www.ithome.com/1/050/734.htm",
+     "pubDate": "Fri, 01 Jan 2027 04:17:45 GMT",
+     "summary": "IT之家 1 月 1 日消息，中国铁路公众号今天（1 日）午间发文宣布，近期，铁路 12306 系统优化了候补购票功能，新增 “接受夜间兑现和通知 ”自主选项 和 “关联候补订单”“预填信息转候补”功能 ， 调整候补订单“车次 + 日期”组合数量 ，进一步提升旅客购票体验。 IT之家从公告获悉，近期，铁路部门深入分析候补购票运行情况，充分听取旅客建议，对部分功能进行了优化完善，为旅客提供更加便捷的购票服务。 一是新增“接受夜间兑现和通知”选项 ，主要考虑凌晨时段旅客能否及时接收兑现通知，旅客可根据实际情况自主选择，铁路 12306 系统默认为关闭该选项，在夜间 23 时至次日 5 时不兑现候补",
+     "source": "IT之家",
+     "zh": "铁路 12306 优化候补购票，新增夜间兑现、预填转候补等四项功能"
+    },
+    {
+     "title": "天钡 AI 迷你主机 NEX S 上市预售：192GB 内存 + 2TB 存储，39999 元",
+     "link": "https://www.ithome.com/1/050/732.htm",
+     "pubDate": "Fri, 01 Jan 2027 04:15:45 GMT",
+     "summary": "IT之家 1 月 1 日消息，天钡 (AOOSTAR) 现已启动 AI 迷你主机 NEX S 的预售。其基于非 \"PRO\" 的 AMD 锐龙 AI Max+ 495 处理器，配备 192GB LPDDR5X-8533 内存、2TB PCIe Gen4 存储，预售价 39,999 元。 NEX S 三维 195×150×85 (mm)， 体积约 2.5L ；拥有 CNC 工艺全金属铝合金一体机身，内置 3 热管 3 风扇冰山 4.0 散热系统；外置电源， 本体质量约 2kg 。 该机型内部具备 3 个 M.2 2280 (PCIe Gen4 ×4) M.2 插槽，搭载 Wi-Fi 7 无线网卡。",
+     "source": "IT之家",
+     "zh": "天钡 AI 迷你主机 NEX S 上市预售：192GB 内存 + 2TB 存储，39999 元"
+    },
+    {
+     "title": "Anthropic&apos;s Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic&apos;s data collection practices (@anthropicai)",
+     "link": "https://www.techmeme.com/261231/p27#a261231p27",
+     "pubDate": "Thu, 31 Dec 2026 23:15:02 -0500",
+     "summary": "@anthropicai : Anthropic's Rahul Patil apologizes for &ldquo;two privacy incidents&rdquo; and lists privacy measures, including audits of vendors and Anthropic's data collection practices &nbsp; &mdash;&nbsp; Hi, I am Rahul Patil and I lead engineering here at Anthropic. I've been going deep with th",
+     "source": "Techmeme",
+     "zh": "Anthropic&apos;s Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic&apos;s data collection practices (@anthropicai)"
+    },
+    {
+     "title": "欧洲车企的危机有多大？路虎利润暴跌99%，比亚迪被禁售后要废掉路虎“设计权”",
+     "link": "https://www.huxiu.com/article/4919056.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 12:14:38 +0800",
+     "summary": "本文来自微信公众号： 新浪科技 ，作者：努力码稿的小浪，原文标题：《欧洲车企的危机有多大？路虎利润暴跌 99%，比亚迪被禁售后要废掉路虎「设计权」| 欧陆志》 不久前，英国知名汽车博主迈特-沃特森（Mat Watson）做了一场测评：一边是售价约4.8万英镑、搭载1.5T插电式混合动力系统的比亚迪方程豹钛7；另一边则是一辆售价超过8万英镑、搭载5.0升V8机械增压发动机的路虎卫士110。 两辆车进行了一场直线加速赛。 从静止加速到60英里（约97公里）时速，钛7用时3.7秒，路虎卫士则用了5.1秒。如果以四分之一英里（约402米）为距离，钛7同样以13.3秒领先卫士的13.7秒。 沃特森当场来",
+     "source": "虎嗅",
+     "zh": "欧洲车企的危机有多大？路虎利润暴跌99%，比亚迪被禁售后要废掉路虎“设计权”"
+    },
+    {
+     "title": "住2000万的大平层，也要忍受邻居蹲坑的噪音啊",
+     "link": "https://www.huxiu.com/article/4919054.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 12:09:15 +0800",
+     "summary": "本文来自微信公众号： 雷叔说事 ，作者：猫猫 今天刷到个帖子，帖主在深圳有套新房，价值一千多万。 住“老破小”的网友猜，这房子一定很舒服吧，然而帖主表示： “并不！” 因为房子隔音太差了，住在里头，全天候要忍受楼上邻居的噪音透过地板传下来。 找物业去沟通，也没用，楼上邻居直接把物业骂了一通。 听起来很惨吧，评论区里，还有比他更惨的人。 有人每天被楼上的吸尘器吵醒。 有人天天能听到邻居如厕的响动。 即便是两三千万的大平层，也未必能提供安静的居住环境。 楼上的咳嗽声、电视声、走路声，照样听得一清二楚。 那么，不住楼房住别墅，是不是就能免受邻里噪音打扰了呢？ 家里有大别野的朋友表示，并不会。 “因为",
+     "source": "虎嗅",
+     "zh": "住2000万的大平层，也要忍受邻居蹲坑的噪音啊"
+    },
+    {
      "title": "美国站收款和履约数据回传CCPA，隐私合规怎么划边界？",
      "link": "https://www.baijing.cn/question/639809",
      "pubDate": "Fri, 01 Jan 2027 04:04:47 +0000",
@@ -1570,12 +1610,36 @@ window.INDUSTRY_DATA = {
      "zh": "美国站收款和履约数据回传CCPA，隐私合规怎么划边界？"
     },
     {
+     "title": "马斯克开年放话：Grok 5 几乎每天都在快速进化，通往全球第一 AI 的路已清晰",
+     "link": "https://www.ithome.com/1/050/731.htm",
+     "pubDate": "Fri, 01 Jan 2027 04:02:43 GMT",
+     "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（1 月 1 日）在 X 平台发布推文， Grok 5 模型开发已进入高速路，几乎每天都在快速改进，并称目前已拥有一条“通往第一的清晰路径”。 IT之家今天报道， SpaceXSI 今天发布 Grok 5 测试版，定位为面向编程、工程和知识工作的新一代前沿模型 ，目前已经向部分企业团队开放 API 调用。 SpaceXSI 称，在针对 SpaceX 和特斯拉真实工程任务设计的基准测试中，Grok 5 的表现超过所有公开发布的前沿模型，让 SpaceX 跻身全球超级智能公司前三强。 在 Artificial Anal",
+     "source": "IT之家",
+     "zh": "马斯克开年放话：Grok 5 几乎每天都在快速进化，通往全球第一 AI 的路已清晰"
+    },
+    {
+     "title": "鸿蒙智行 2026 年 12 月交付 38930 辆，全年交付 47.6 万辆",
+     "link": "https://www.ithome.com/1/050/730.htm",
+     "pubDate": "Fri, 01 Jan 2027 04:00:38 GMT",
+     "summary": "IT之家 1 月 1 日消息，鸿蒙智行今日官宣， 2026 年 12 月交付 38,930 辆 ，全系成交均价近 42 万元，创年内新高；全年交付 47.6 万辆，累计交付达 167 万辆。 IT之家从鸿蒙智行公告获悉，2026 年 12 月，鸿蒙智行各品牌迎来交付新进展： 问界新 M7 上市两周交付突破 5,000 辆； 智界品牌累计交付突破 20 万辆； 享界 G9 累计交付突破 12,000 辆； 尊界单月交付突破 3,000 辆，尊界 V800/V680 系列累计交付突破 6,000 辆； 尚界 Z7 系列累计交付突破 40,000 辆。 相关阅读： 《 2026 年全年及 12 月汽",
+     "source": "IT之家",
+     "zh": "鸿蒙智行 2026 年 12 月交付 38930 辆，全年交付 47.6 万辆"
+    },
+    {
      "title": "对谈罗振宇：2027年值得关注的趋势及信号",
      "link": "https://www.huxiu.com/article/4918461.html?f=rss",
      "pubDate": "Fri, 01 Jan 2027 12:00:00 +0800",
      "summary": "每年底，罗老师都会用一场跨年演讲，来总结和预判新的趋势。罗老师说，未来10年、20年的关键词，可能都是一个词：门槛。 我很好奇，什么是他眼中的新共识？什么会是新泡沫？这期我们就会深度聊一聊这些话题。在AI把大家能力快速拉齐后，我们又该如何建立自己的独特性。",
      "source": "虎嗅",
      "zh": "对谈罗振宇：2027年值得关注的趋势及信号"
+    },
+    {
+     "title": "深蓝汽车 2026 年全球销量 347,583 辆，同比增长 4.34%",
+     "link": "https://www.ithome.com/1/050/729.htm",
+     "pubDate": "Fri, 01 Jan 2027 03:59:09 GMT",
+     "summary": "IT之家 1 月 1 日消息，深蓝汽车今天（1 日）上午公布了 2026 年 12 月及全年销量成绩单：2026 全球累计销量 347,583 辆同比增长 4.34%，同年 12 月全球销量 32,680 辆，连续四个月实现月销超 3 万辆。 根据介绍，深蓝汽车 2026 年实现了 第 100 万辆整车量产落地 ，金钟罩电池获得 2025 年度国家科学技术进步奖；深蓝 S05 车型累计销量 34 万辆，外销全球 79 个国家及地区。 IT之家从过往数据获悉，深蓝汽车 2026 年 11 月的全球销量为 30,088 辆。 此外，同年 10 月，深蓝 SL03 汽车的“小蓝灯”持证上岗；同年 1",
+     "source": "IT之家",
+     "zh": "深蓝汽车 2026 年全球销量 347,583 辆，同比增长 4.34%"
     },
     {
      "title": "Analysis: WhatsApp for Mac can compile a history of a user&apos;s relationships with others without reading messages; one analytics record has 198 fields per chat (Symbolic Software)",
@@ -1602,36 +1666,12 @@ window.INDUSTRY_DATA = {
      "zh": "在沈阳，澡堂装下了游客的一天"
     },
     {
-     "title": "上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠",
-     "link": "https://www.ithome.com/1/050/727.htm",
-     "pubDate": "Fri, 01 Jan 2027 03:48:51 GMT",
-     "summary": "IT之家 1 月 1 日消息，路透社昨日（2026 年 12 月 31 日）发布博文，援引美国资产管理公司 Aptus Capital Advisors 投资组合经理兼股票业务负责人戴维 · 瓦格纳（David Wagner）观点， 称网络安全成为新风口，Claude 母公司 Anthropic 有望成为这一趋势的主要受益者。 瓦格纳指出，Anthropic 近几个月在整体承压的 AI 板块中表现相对强势，上市以来涨幅已超过 35%。他认为，当前网络攻击的威胁正来自前沿大模型，而最了解如何发起和阻止此类攻击的，恰恰是这些模型的开发者。 因此，他更看好 Anthropic 和尚未上市的 Open",
-     "source": "IT之家",
-     "zh": "上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠"
-    },
-    {
-     "title": "大众安徽 2026 年 12 月全球交付 7002 辆，国内销量 3513 辆同比增长 74.4%",
-     "link": "https://www.ithome.com/1/050/726.htm",
-     "pubDate": "Fri, 01 Jan 2027 03:45:45 GMT",
-     "summary": "IT之家 1 月 1 日消息，大众安徽今日官宣， 2026 年 12 月全球交付 7,002 辆 。 大众安徽 2026 年 12 月 国内销量 3,513 辆年内最高 ，同比增长 74.4%，环比增长 33%；出口销量 3,489 辆。 据IT之家 2026 广州车展报道，大众安徽 CEO 刘展术曾透露， 2027 年 1 月与众 06、07 四驱高性能版将上市 ，售后网络将从 2026 年的 180 家扩充至 2027 年的 300 家。此外，与众 09 将推出特殊版型和颜色，并对软件做较大升级。 相关阅读： 《 2026 年全年及 12 月汽车销量 / 交付汇总 》 2026 年 12 ",
-     "source": "IT之家",
-     "zh": "大众安徽 2026 年 12 月全球交付 7002 辆，国内销量 3513 辆同比增长 74.4%"
-    },
-    {
      "title": "巴西税制变动下，5人跨境团队怎么重排申报与上新节奏？",
      "link": "https://www.baijing.cn/question/639808",
      "pubDate": "Fri, 01 Jan 2027 03:41:37 +0000",
      "summary": "巴西税制调整后，我们5人跨境店团队（3运营、1物流、1财务）在Mercado Libre巴西站卖手机壳和数据线，月销约800单。新规要求更严格的税号与申报信息，财务每周要花20小时核对，运营被迫停掉每周两次上新，物流追踪时效从7天拖到12天。我们试过用ERP自动抓单、外包报税，但税号校验仍频繁驳回。现在人手只有这些，是该先砍SKU保申报，还是加人保上新节奏？",
      "source": "白鲸出海",
      "zh": "巴西税制变动下，5人跨境团队怎么重排申报与上新节奏？"
-    },
-    {
-     "title": "美国《超音速航空现代化法案》正式生效，离解禁陆上超音速民航飞行再近一步",
-     "link": "https://www.ithome.com/1/050/402.htm",
-     "pubDate": "Fri, 01 Jan 2027 03:41:25 GMT",
-     "summary": "IT之家 1 月 1 日消息，美国总统唐纳德 · 特朗普当地时间 2026 年 12 月 30 日签署了此前已在参众两院通过的《超音速航空现代化法案》。这使得其于 2025 年 6 月发布的行政命令正式成为具备效力的法律。 根据这一法案， 美国联邦航空管理局 (FAA) 需在 2 年内完成基于噪声影响的民航超音速飞行认证标准 ，取代自 1973 年以来一直使用的“一刀切”禁令。这一沿用 53 年的规定禁止民用飞机在未获得特殊授权的情况下在美国陆地上空以超过 1 马赫的速度飞行。 ▲ Boom Supersonic 的 Overture，最可能商业化新一代超音速客机之一 参考美国联邦航空管理局今",
-     "source": "IT之家",
-     "zh": "美国《超音速航空现代化法案》正式生效，离解禁陆上超音速民航飞行再近一步"
     },
     {
      "title": "全球央行集体“叛变”：2026，降息梦碎的加息年",
@@ -1642,60 +1682,12 @@ window.INDUSTRY_DATA = {
      "zh": "全球央行集体“叛变”：2026，降息梦碎的加息年"
     },
     {
-     "title": "为汽车安全划红线，车门把手、辅助驾驶国标今起实施",
-     "link": "https://www.ithome.com/1/050/725.htm",
-     "pubDate": "Fri, 01 Jan 2027 03:38:16 GMT",
-     "summary": "IT之家 1 月 1 日消息，据新华社报道，2027 年 1 月 1 日起，《汽车车门把手安全技术要求》和《智能网联汽车组合驾驶辅助系统安全要求》两项强制性国家标准正式实施，分别从 车门把手、组合驾驶辅助 两方面给汽车安全划下硬杠杠。 近年来，随着汽车电动化、智能化快速发展，“杠杆式”“电控弹出式”等隐藏式车门把手被广泛应用，但也出现了碰撞断电后打不开车门、把手不好抓、识别性差等风险隐患。 中汽中心首席专家孙振东介绍，《汽车车门把手安全技术要求》正是针对此类问题出台的强制性国家标准。标准明确，车辆侧门内外把手都要有机械释放能力， 就算出现车辆断电、动力电池热扩散等极端情况，也能靠机械方式开门逃",
-     "source": "IT之家",
-     "zh": "为汽车安全划红线，车门把手、辅助驾驶国标今起实施"
-    },
-    {
-     "title": "新年第一天，允许我们问12个关于AI的无用问题",
-     "link": "https://www.huxiu.com/article/4919048.html?f=rss",
-     "pubDate": "Fri, 01 Jan 2027 11:37:30 +0800",
-     "summary": "本文来自微信公众号： 动察Beating ，作者：动察Beating 今天，恐怕很少有哪项技术像人工智能这样，吸引了如此多的人来做量化研究。 我们知道一款模型在数学竞赛中能够击败百分之多少的人类选手，知道训练它所消耗的电力足够供养多少户美国家庭，甚至有人试图计算，一台计算机究竟需要具备多大的算力，才能够容纳一个人的心智。 每年，斯坦福大学还要出版一本厚达数百页的《人工智能指数报告》，试图用统计学的方法，描述这项技术在人类社会中所取得的种种进展。 读这些报告的时候，我偶尔会生出一些古怪的求知欲。全世界有这么多人研究人工智能，有些问题竟然很难找到现成的答案。 1974年10月，法国作家乔治·佩雷克",
-     "source": "虎嗅",
-     "zh": "新年第一天，允许我们问12个关于AI的无用问题"
-    },
-    {
-     "title": "蚂蚁又孵化出一个超级独角兽",
-     "link": "https://www.huxiu.com/article/4919047.html?f=rss",
-     "pubDate": "Fri, 01 Jan 2027 11:36:30 +0800",
-     "summary": "本文来自微信公众号： 东四十条资本 ，作者：张雪 一个被认为正在降温的赛道，一条面临极大分歧的技术路线，却诞生了一笔超级融资，这件事值得琢磨。 在具身“人人喊冷”的下半年，一笔热闹的融资给行业提了提气。12月29日，蚂蚁灵波科技宣布完成60亿元A轮融资，超过20家产业和财务投资机构参与其中，蚂蚁集团持续参投，这一天恰好是蚂蚁灵波成立两周年。 本月初，在《智元又融资了》的文章里，我们曾判断，“K型分化才是具身赛道更准确的描述”。但60亿这个数字，还是多少有些出乎意料。 今年8月，市场传出蚂蚁灵波启动首轮外部融资的消息，当时拟募资金额为15亿元。四个多月后，蚂蚁灵波正式官宣的A轮融资金额达到了60",
-     "source": "虎嗅",
-     "zh": "蚂蚁又孵化出一个超级独角兽"
-    },
-    {
-     "title": "比亚迪电子执行董事江向荣被刑事拘留",
-     "link": "https://www.ithome.com/1/050/724.htm",
-     "pubDate": "Fri, 01 Jan 2027 03:32:02 GMT",
-     "summary": "IT之家 1 月 1 日消息，比亚迪电子 2026 年 12 月 31 日晚发布公告， 公司执行董事江向荣已被公安机关刑事拘留 ，有关部门正在进行调查。 比亚迪电子董事会于 2026 年 12 月 30 日获悉此事，并于次日决定暂停江向荣作为执行董事及相关董事委员会成员的所有行政及执行职务与权力，即时生效，直至另行通知。 比亚迪电子表示，根据目前掌握的资料，该事项不涉及公司或其任何附属公司，亦与集团运营、业务活动或财务事务无关。 IT之家附公告全文如下：",
-     "source": "IT之家",
-     "zh": "比亚迪电子执行董事江向荣被刑事拘留"
-    },
-    {
-     "title": "盖世小鸡公布 Project Tarantula 2 概念项目：模块化手柄，预计 2028 年落地",
-     "link": "https://www.ithome.com/1/050/722.htm",
-     "pubDate": "Fri, 01 Jan 2027 03:30:19 GMT",
-     "summary": "IT之家 1 月 1 日消息，盖世小鸡 (GameSir) 官方昨日公布了将在 CES 2027 首次正式展出的模块化手柄控制器概念项目 Project Tarantula 2。 这一产品预计要到 2028 年方能正式落地 。 Project Tarantula 2 整体采用白-黑-银 3 色基调。其左侧的 D-Pad 与摇杆支持对调位置 ，实现对称或非对称布局；右侧的 ABXY 采用光学微动搭配 彩色矩阵屏显键帽 ，支持用户自定义图标，同时右摇杆模块也可转换为 2 个额外按键。 IT之家了解到，Project Tarantula 2 还 支持更换握把马达 ，可选配 TITAN Haptics",
-     "source": "IT之家",
-     "zh": "盖世小鸡公布 Project Tarantula 2 概念项目：模块化手柄，预计 2028 年落地"
-    },
-    {
      "title": "北美仓旺季备货，广告成本暴涨下该不该提前锁仓？",
      "link": "https://www.baijing.cn/question/639807",
      "pubDate": "Fri, 01 Jan 2027 03:12:22 +0000",
      "summary": "我们做北美（美国/加拿大）宠物用品独立站，旺季前一个月在Meta和Google投广告，CPA从平时的18美元涨到32美元，广告花费日均4000美元，但转化没跟上。现在纠结要不要提前把库存压到美国海外仓，锁仓费加尾程配送成本会让单均成本再涨约2.5美元。之前试过按去年销量备货，结果加拿大仓周转慢了近40天。卡在备货节奏和广告放量怎么配合上，是提前锁仓保时效，还是先控广告等库存到位？",
      "source": "白鲸出海",
      "zh": "北美仓旺季备货，广告成本暴涨下该不该提前锁仓？"
-    },
-    {
-     "title": "Bingo 2027",
-     "link": "https://fi-le.net/bingo/",
-     "pubDate": "Fri, 01 Jan 2027 03:05:17 +0000",
-     "summary": "Article URL: https://fi-le.net/bingo/ Comments URL: https://news.ycombinator.com/item?id=51142316 Points: 6 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "Bingo 2027"
     },
     {
      "title": "Temu美国半托管备货，退货率这么高该怎么调整选品？",
@@ -1722,12 +1714,36 @@ window.INDUSTRY_DATA = {
      "zh": "尼日利亚本地网红短视频带货，回款和履约时效怎么算才不亏？"
     },
     {
+     "title": "Prime Curious 2027",
+     "link": "https://t5k.org/curios/page.php?number_id=6053386",
+     "pubDate": "Fri, 01 Jan 2027 02:06:55 +0000",
+     "summary": "Article URL: https://t5k.org/curios/page.php?number_id=6053386 Comments URL: https://news.ycombinator.com/item?id=51141760 Points: 9 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Prime Curious 2027"
+    },
+    {
      "title": "北美短剧投流回款周期拉长到45天，是继续压预算还是换支付通道？",
      "link": "https://www.baijing.cn/question/639804",
      "pubDate": "Fri, 01 Jan 2027 01:51:32 +0000",
      "summary": "我们做北美（美国/加拿大）竖屏短剧，团队18人，月投流预算约15万美元，主要跑TikTok和Meta，上线两个月DAU涨到6万。但卡在支付与履约：订阅扣款失败率约9%，App Store和Google Play结算到账周期约45天，加上北美本地支付渠道的退款争议处理慢，现金流被压得很紧。已经试过接入Stripe和本地钱包，也调整了订阅档位和催款邮件，失败率只降到7%左右。现在不确定该继续压投流预算保现金流，还是换支付通道并重谈结算周期，判断标准该怎么定？",
      "source": "白鲸出海",
      "zh": "北美短剧投流回款周期拉长到45天，是继续压预算还是换支付通道？"
+    },
+    {
+     "title": "Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit",
+     "link": "https://off-by-some.github.io/VectorRabbit/",
+     "pubDate": "Fri, 01 Jan 2027 01:48:44 +0000",
+     "summary": "Article URL: https://off-by-some.github.io/VectorRabbit/ Comments URL: https://news.ycombinator.com/item?id=51141609 Points: 10 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit"
+    },
+    {
+     "title": "Database-Backed Durable Python Workflows",
+     "link": "https://github.com/dbos-inc/dbos-transact-py",
+     "pubDate": "Fri, 01 Jan 2027 01:45:34 +0000",
+     "summary": "Article URL: https://github.com/dbos-inc/dbos-transact-py Comments URL: https://news.ycombinator.com/item?id=51141572 Points: 8 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Database-Backed Durable Python Workflows"
     },
     {
      "title": "DNI Jay Clayton says the signatories of the White House&apos;s AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)",
@@ -1738,36 +1754,28 @@ window.INDUSTRY_DATA = {
      "zh": "DNI Jay Clayton says the signatories of the White House&apos;s AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)"
     },
     {
+     "title": "2026 年全年及 12 月汽车销量 / 交付汇总：鸿蒙智行 47.6 万辆，深蓝汽车 34.7 万辆（实时更新）",
+     "link": "https://www.ithome.com/1/050/695.htm",
+     "pubDate": "Fri, 01 Jan 2027 01:32:06 GMT",
+     "summary": "IT之家 1 月 1 日消息，2027 开年首日，各家汽车品牌也陆续交出了上个月和过去一年的成绩单。IT之家为大家实时更新和汇总如下。 上汽乘用车 ：2026 年全年销量超 123.9 万辆，累计同比增长近 40%。2026 年 MG 品牌全球累计销量突破 111 万辆。 零跑汽车： 超额达成年度百万目标，全球交付 1,003,337 辆，同比增长超 68%；海外出口超 24 万辆。 广汽丰田 ：2026 年销量 660,106 辆，铂智品牌全年交付 118,236 辆，占比达 17.91%。 长安启源 ：2026 年全球销量突破 50 万辆，达到 509,829 辆，AQ 系列同比增长 14",
+     "source": "IT之家",
+     "zh": "2026 年全年及 12 月汽车销量 / 交付汇总：鸿蒙智行 47.6 万辆，深蓝汽车 34.7 万辆（实时更新）"
+    },
+    {
      "title": "Interesting Research from 1926",
      "link": "https://bcmullins.github.io/research-from-1926/",
      "pubDate": "Fri, 01 Jan 2027 01:27:11 +0000",
-     "summary": "Article URL: https://bcmullins.github.io/research-from-1926/ Comments URL: https://news.ycombinator.com/item?id=51141396 Points: 15 # Comments: 1",
+     "summary": "Article URL: https://bcmullins.github.io/research-from-1926/ Comments URL: https://news.ycombinator.com/item?id=51141396 Points: 16 # Comments: 1",
      "source": "Hacker News",
      "zh": "Interesting Research from 1926"
     },
     {
-     "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-     "link": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
-     "pubDate": "Fri, 01 Jan 2027 01:24:45 +0000",
-     "summary": "Article URL: https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling Comments URL: https://news.ycombinator.com/item?id=51141363 Points: 14 # Comments: 0",
+     "title": "The Rest Is Noise",
+     "link": "https://blog.coredump.cx/p/the-rest-is-noise",
+     "pubDate": "Fri, 01 Jan 2027 01:23:40 +0000",
+     "summary": "Article URL: https://blog.coredump.cx/p/the-rest-is-noise Comments URL: https://news.ycombinator.com/item?id=51141353 Points: 9 # Comments: 1",
      "source": "Hacker News",
-     "zh": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router"
-    },
-    {
-     "title": "Open Game Master – Self Hosted D&D Server with AI DM",
-     "link": "https://opengamemaster.com/",
-     "pubDate": "Fri, 01 Jan 2027 01:22:38 +0000",
-     "summary": "Article URL: https://opengamemaster.com/ Comments URL: https://news.ycombinator.com/item?id=51141341 Points: 27 # Comments: 18",
-     "source": "Hacker News",
-     "zh": "Open Game Master – Self Hosted D&D Server with AI DM"
-    },
-    {
-     "title": "AI isn't out of control. Its CEOs are",
-     "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-     "pubDate": "Fri, 01 Jan 2027 01:20:18 +0000",
-     "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 139 # Comments: 29",
-     "source": "Hacker News",
-     "zh": "AI isn't out of control. Its CEOs are"
+     "zh": "The Rest Is Noise"
     },
     {
      "title": "The government squeezes in one more startup stake before 2027",
@@ -1792,14 +1800,6 @@ window.INDUSTRY_DATA = {
      "summary": "John Koetsier / Forbes : Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation &nbsp; &mdash;&nbsp; Tesla finally showed the world Optimus Gen 3 today, and the first thing its new humanoid robot",
      "source": "Techmeme",
      "zh": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes)"
-    },
-    {
-     "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
-     "link": "https://www.techmeme.com/261231/p22#a261231p22",
-     "pubDate": "Thu, 31 Dec 2026 16:40:01 -0500",
-     "summary": "Artificial Analysis : Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon &nbsp; &mdash;&nbsp; Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agent",
-     "source": "Techmeme",
-     "zh": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)"
     }
    ]
   },
@@ -2082,6 +2082,22 @@ window.INDUSTRY_DATA = {
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "小鹏2026年交付45.4万台创新高全年增速收窄至6%",
+     "link": "http://www.eeo.com.cn/2027/0101/1148772.shtml",
+     "pubDate": "Fri, 01 Jan 2027 12:13:15 +0800",
+     "summary": "凤凰网科技讯 （编辑/宋淑美） 1月1日，小鹏汽车在官方微博公布2026年12月及全年交付数据：12月交付新车60,252台，同比增长61%，连续两个月站上6万台；第四季度交付170,530台，同比增长47%，环比增长44%；全年累计交付454,897台，同比增长6%，单月、季度、全年交付量均创历史新高。 <img loading=\"lazy\" decoding=\"async\" src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/png/151...",
+     "source": "经济观察网",
+     "zh": "小鹏2026年交付45.4万台创新高全年增速收窄至6%"
+    },
+    {
+     "title": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问",
+     "link": "http://www.eeo.com.cn/2027/0101/1148758.shtml",
+     "pubDate": "Fri, 01 Jan 2027 12:05:03 +0800",
+     "summary": "经济观察网 1月1日，商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问。 问：美东时间12月31日，白宫网站发布新闻稿，宣布美国总统特朗普已于12月30日签署《2026年网联汽车安全法案》，请问中方对此有何评论？ 答：我们注意到有关情况。此前中方已多次充分表达对该法案的严正立场。中方重申，美方做法是典型的单边主义、保护主义措施，严重违反世贸组织最惠国待遇、国民待遇等基本原则，性质极其恶劣。...",
+     "source": "经济观察网",
+     "zh": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问"
+    },
+    {
      "title": "贵州：支持房地产和建筑业转型发展",
      "link": "https://finance.eastmoney.com/news/11261,202701013969826155.html",
      "pubDate": "Fri, 01 Jan 2027 11:55:00 +0800",
@@ -2280,22 +2296,6 @@ window.INDUSTRY_DATA = {
      "summary": "奥运带火了攀岩这项运动，比赛结束后，关注很快变成了搜索和订单到2026年，攀岩已成为美团休闲运动第一大搜索项，全年搜索量同比增长80%。",
      "source": "经济观察网",
      "zh": "奥运攀岩热之后 岩馆酝酿“下一条线”"
-    },
-    {
-     "title": "Why China is worried about AI’s encryption threat",
-     "link": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
-     "pubDate": "Fri, 01 Jan 2027 01:00:17 GMT",
-     "summary": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
-     "source": "Financial Times",
-     "zh": "Why China is worried about AI’s encryption threat"
-    },
-    {
-     "title": "Trump raises tariff on Canadian cars to 35%",
-     "link": "https://seekingalpha.com/news/4687885-trump-raises-tariff-canadian-cars-35-percent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 19:03:58 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Trump raises tariff on Canadian cars to 35%"
     }
    ]
   },

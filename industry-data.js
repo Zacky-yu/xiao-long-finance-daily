@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2027/1/1 11:31:51",
+ "generated_at": "2027/1/1 11:51:46",
  "recent_days": 7,
  "industries": [
   {
@@ -1522,6 +1522,54 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "巴西税制变动下，5人跨境团队怎么重排申报与上新节奏？",
+     "link": "https://www.baijing.cn/question/639808",
+     "pubDate": "Fri, 01 Jan 2027 03:41:37 +0000",
+     "summary": "巴西税制调整后，我们5人跨境店团队（3运营、1物流、1财务）在Mercado Libre巴西站卖手机壳和数据线，月销约800单。新规要求更严格的税号与申报信息，财务每周要花20小时核对，运营被迫停掉每周两次上新，物流追踪时效从7天拖到12天。我们试过用ERP自动抓单、外包报税，但税号校验仍频繁驳回。现在人手只有这些，是该先砍SKU保申报，还是加人保上新节奏？",
+     "source": "白鲸出海",
+     "zh": "巴西税制变动下，5人跨境团队怎么重排申报与上新节奏？"
+    },
+    {
+     "title": "全球央行集体“叛变”：2026，降息梦碎的加息年",
+     "link": "https://www.huxiu.com/article/4919049.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 11:40:47 +0800",
+     "summary": "本文来自微信公众号： 格隆 ，作者：林春木，原文标题：《全球央行集体“叛变”：2026，降息梦碎的加息年！》 2026年，全球央行货币政策以“急转弯”收官。 年初，市场还在讨论“降息终点”；年底，全球央行上演加息僵局。 2月底，美以空袭伊朗成为全年资产价格与政策路径的分水岭。 战火点燃了油价，也点燃了通胀。 此后，全球降息周期共识瓦解，再紧缩成为主流。 本文复盘了11家央行2026年的货币政策，从政策利率、加降息路径与预期差等方向还原这场反转剧本。 美联储掉头 2026年，美联储共计加息2次，累计50个基点。 去年12月，华尔街还在笃定美联储2026年会降息两次，把利率带到3.00%–3.25",
+     "source": "虎嗅",
+     "zh": "全球央行集体“叛变”：2026，降息梦碎的加息年"
+    },
+    {
+     "title": "新年第一天，允许我们问12个关于AI的无用问题",
+     "link": "https://www.huxiu.com/article/4919048.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 11:37:30 +0800",
+     "summary": "本文来自微信公众号： 动察Beating ，作者：动察Beating 今天，恐怕很少有哪项技术像人工智能这样，吸引了如此多的人来做量化研究。 我们知道一款模型在数学竞赛中能够击败百分之多少的人类选手，知道训练它所消耗的电力足够供养多少户美国家庭，甚至有人试图计算，一台计算机究竟需要具备多大的算力，才能够容纳一个人的心智。 每年，斯坦福大学还要出版一本厚达数百页的《人工智能指数报告》，试图用统计学的方法，描述这项技术在人类社会中所取得的种种进展。 读这些报告的时候，我偶尔会生出一些古怪的求知欲。全世界有这么多人研究人工智能，有些问题竟然很难找到现成的答案。 1974年10月，法国作家乔治·佩雷克",
+     "source": "虎嗅",
+     "zh": "新年第一天，允许我们问12个关于AI的无用问题"
+    },
+    {
+     "title": "蚂蚁又孵化出一个超级独角兽",
+     "link": "https://www.huxiu.com/article/4919047.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 11:36:30 +0800",
+     "summary": "本文来自微信公众号： 东四十条资本 ，作者：张雪 一个被认为正在降温的赛道，一条面临极大分歧的技术路线，却诞生了一笔超级融资，这件事值得琢磨。 在具身“人人喊冷”的下半年，一笔热闹的融资给行业提了提气。12月29日，蚂蚁灵波科技宣布完成60亿元A轮融资，超过20家产业和财务投资机构参与其中，蚂蚁集团持续参投，这一天恰好是蚂蚁灵波成立两周年。 本月初，在《智元又融资了》的文章里，我们曾判断，“K型分化才是具身赛道更准确的描述”。但60亿这个数字，还是多少有些出乎意料。 今年8月，市场传出蚂蚁灵波启动首轮外部融资的消息，当时拟募资金额为15亿元。四个多月后，蚂蚁灵波正式官宣的A轮融资金额达到了60",
+     "source": "虎嗅",
+     "zh": "蚂蚁又孵化出一个超级独角兽"
+    },
+    {
+     "title": "春风如日到人间",
+     "link": "https://www.huxiu.com/article/4919032.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 11:31:42 +0800",
+     "summary": "本文来自微信公众号： 青黎台 ，作者：虞山钧清，题图来自：AI生成 诸君，新年好。 每逢岁序更迭，总有些想念江南。 早年在苏州住过两载，喜欢冬日里的太湖。水天寥廓，远山淡得几乎看不分明，偶有白鹭掠过芦荡，夕阳渐渐沉下去，沿岸村舍次第亮起灯火。那时年轻，读范石湖的田园诗，爱极了&ldquo;日长篱落无人过，惟有蜻蜓蛱蝶飞&rdquo;的清幽。后来年岁稍长，离开江南，渐渐读懂了他笔下另外几句。 昼出耘田夜绩麻，村庄儿女各当家。 江南千百年的风流富庶，原来有这样长的白昼，这样深的夜。 浸淫经济金融多年，愈来愈觉得，中国经济有许多道理，须得走出书斋，沿着江河湖海，去寻访那些世代在这片土地上谋生的人，方",
+     "source": "虎嗅",
+     "zh": "春风如日到人间"
+    },
+    {
+     "title": "AI 正在让政府变得越来越穷",
+     "link": "https://www.huxiu.com/article/4919045.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 11:30:05 +0800",
+     "summary": "本文来自微信公众号： 针尖 ，作者：年纪轻轻干这个 要说2026年下半年最出名的互联网暴论，莫过于“大睡理论”了。 “大睡理论”是从游客科学创始人冯骥热文中提炼出的核心论点，因为AI技术迭代太快，人们被技术裹挟已经没有必要，不如把身体养好以应对未来，别透支睡眠，即所谓“AI负责卷，人负责睡”。 除了现实的考量外，“大睡理论”还带有一种左派的浪漫预期：AI飞速迭代，生产力持续爆炸，未来人类不必再拼命内卷。大家可以把思考、工作交给模型，静静等待一个时代到来——社会足够富裕，国家发放全民基本收入，普通人不用上班也能安稳生活。 这套想象有一个极易被忽略的底层前提：所有福利，本质都是税收的二次分配。AI",
+     "source": "虎嗅",
+     "zh": "AI 正在让政府变得越来越穷"
+    },
+    {
      "title": "为什么独立AI 浏览器几乎全军覆没？从Arc12月关停、ChatGPT Atlas 下架与Comet 的安全泥潭说起",
      "link": "https://www.huxiu.com/article/4919042.html?f=rss",
      "pubDate": "Fri, 01 Jan 2027 11:14:46 +0800",
@@ -1538,52 +1586,36 @@ window.INDUSTRY_DATA = {
      "zh": "北美仓旺季备货，广告成本暴涨下该不该提前锁仓？"
     },
     {
-     "title": "宋志平新年寄语：2027，重塑企业经营新范式",
-     "link": "https://www.huxiu.com/article/4919041.html?f=rss",
-     "pubDate": "Fri, 01 Jan 2027 11:11:05 +0800",
-     "summary": "本文来自微信公众号： 正和岛 ，作者：宋志平 这几年，很多企业家都有一个共同感受。产品越做越好，管理越来越精细，生产效率越来越高，赚钱却越来越难了。 有的企业花了一年时间，好不容易把成本降了几个点，到了新一轮价格谈判，这几个点又让出去了。 宋志平会长在这篇新年寄语中提出了一个非常重要的判断，今天是一个存量时代，经营比管理更重要。 管理解决的是效率问题，经营解决的是效益问题。管理的功夫在企业内部，经营的功夫更多的是在外部市场。 一家设备制造企业，帮助客户减少一天的停产损失，可能比降低几个点的设备价格创造更大的价值。而要让设备越少出故障，维修服务商反而越赚钱，就需要重新设计产业链上的分工和利益分配",
-     "source": "虎嗅",
-     "zh": "宋志平新年寄语：2027，重塑企业经营新范式"
-    },
-    {
-     "title": "马斯克开年放大招，Grok5和第三代擎天柱实测亮相，继续力大飞砖",
-     "link": "https://www.huxiu.com/article/4919040.html?f=rss",
-     "pubDate": "Fri, 01 Jan 2027 11:11:04 +0800",
-     "summary": "本文来自微信公众号： APPSO ，作者：发布明日产品的，原文标题：《刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖》 2027年刚开年，马斯克就在大模型和人形机器人领域接连放出两个大招。 就在刚刚，Grok 5 Beta版正式发布。据官方介绍，新模型拥有1.8万亿参数，使用100万亿Token进行训练，动用22万张英伟达GPU，仅耗时11天便完成基础模型的预训练。 就在昨天，还有媒体曝出SpaceX工程师秘密利用Claude训练Grok，引发访问权限纠纷。马斯克随后回应称，是自己主动暂停了SpaceX和特斯拉对Claude的使用，双方很快便解决了争议。 如今，Gr",
-     "source": "虎嗅",
-     "zh": "马斯克开年放大招，Grok5和第三代擎天柱实测亮相，继续力大飞砖"
-    },
-    {
-     "title": "跨年夜“突生变局”，交易员火速押注美联储年中前加息三次",
-     "link": "https://www.huxiu.com/article/4919039.html?f=rss",
-     "pubDate": "Fri, 01 Jan 2027 11:08:18 +0800",
-     "summary": "本文来自微信公众号： 财联社 ，作者：潇湘，原文标题：《跨年夜“突生变局”！交易员火速押注美联储年中前加息三次》 或许鲜有人能预想到，在2027年新年伊始，全球利率市场的紧缩预期便骤然升温…… 在刚刚过去的2026年最后一个交易日，随着中东地缘局势再度引爆油价，利率期货交易员大幅上调了对美联储进一步收紧货币政策的押注——市场眼下普遍预计，美联储决策者将在2027年上半年加快抗击通胀的步伐，年中前极有可能累计加息三次，每次25个基点。 这一剧烈的预期重定价，彻底打破了部分投资者对新一年政策趋缓的幻想，也标志着华尔街正以一种极具紧迫感的“鹰派姿态”迈入2027年。 芝商所的美联储观察工具显示，利率",
-     "source": "虎嗅",
-     "zh": "跨年夜“突生变局”，交易员火速押注美联储年中前加息三次"
+     "title": "挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿",
+     "link": "https://www.ithome.com/1/050/719.htm",
+     "pubDate": "Fri, 01 Jan 2027 03:09:32 GMT",
+     "summary": "IT之家 1 月 1 日消息，在 2026 年最后 1 天，OpenAI 更新其 GitHub 数学研究项目，一次性公布 55 篇由内部 AI 模型生成的研究手稿，涵盖广义相对论、流体力学、牛顿引力与数论四大领域。 这批手稿分为四组：39 篇数论、6 篇广义相对论、5 篇流体力学和 5 篇牛顿多体引力。其中最受关注的，是一篇题为《真空中弱宇宙监督猜想与强宇宙监督猜想的失效》的理论物理论文。 这是 6 篇《真空引力坍缩》系列论文（爱因斯坦的引力场方程）中的第一篇，矛头指向诺贝尔物理学奖得主罗杰 · 彭罗斯等人提出的宇宙监督猜想。 宇宙监督猜想被视为维护广义相对论经典决定论的重要支柱： 弱宇宙监督",
+     "source": "IT之家",
+     "zh": "挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿"
     },
     {
      "title": "Bingo 2027",
      "link": "https://fi-le.net/bingo/",
      "pubDate": "Fri, 01 Jan 2027 03:05:17 +0000",
-     "summary": "Article URL: https://fi-le.net/bingo/ Comments URL: https://news.ycombinator.com/item?id=51142316 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://fi-le.net/bingo/ Comments URL: https://news.ycombinator.com/item?id=51142316 Points: 6 # Comments: 1",
      "source": "Hacker News",
      "zh": "Bingo 2027"
     },
     {
-     "title": "AI时代抖音正面临困境——抖音的麻烦不是AI内容太多，是“认真”这个信号变廉价了",
-     "link": "https://www.huxiu.com/article/4919035.html?f=rss",
-     "pubDate": "Fri, 01 Jan 2027 11:00:38 +0800",
-     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业，原文标题：《AI时代抖音正面临困境——抖音的麻烦不是AI内容太多，是“认真”这个信号变廉价了》 一个达州的AI漫剧创作者，账号做了8.7万粉丝，巅峰期单条播放120万，商单报价3000到5000块。到2026年8月停更前，播放跌到不足2万，商单跌到800到1500，整整一个月只接到一单，1200块，不够覆盖算力和会员成本。他说了一句话，比任何行业报告都准：“不是我不努力，是整个池子的水在退。” 这句话很容易被读成一个老故事：内容多了，竞争激烈了，创作者被卷死了。但把“池子的水在退”当成“供给过剩”的后果，恰恰绕过了抖音眼下真正在打的仗。 表层归",
-     "source": "虎嗅",
-     "zh": "AI时代抖音正面临困境——抖音的麻烦不是AI内容太多，是“认真”这个信号变廉价了"
+     "title": "东风本田 2026 年累计销量超 22 万辆，12 月销量 19851 辆环比增长 49.8%",
+     "link": "https://www.ithome.com/1/050/718.htm",
+     "pubDate": "Fri, 01 Jan 2027 03:05:09 GMT",
+     "summary": "IT之家 1 月 1 日消息，东风本田今日官宣，2026 年全系终端累计销量 220,378 辆； 2026 年 12 月全系累计销量 19,851 辆，环比增长 49.8% 。 IT之家注意到，东风本田官方 2026 年 12 月 18 日发文披露， 原岚图汽车董事长卢放出任东风本田董事长 。 据未来汽车 Daily 消息，东风本田在卢放的牵头下， 内部正在筹划关于产品、流程以及决策权的多项变革 。报道称，东风本田针对 2027-2029 年的新能源转型， 规划了三款全新车型 ，分别为 MPV、SUV 和轿车车型，三款车型均挂本田的“H 标识”，并搭载 800V 高压平台和 5C 超充，并且",
+     "source": "IT之家",
+     "zh": "东风本田 2026 年累计销量超 22 万辆，12 月销量 19851 辆环比增长 49.8%"
     },
     {
-     "title": "我按照这篇Nature论文，把人类首张黑洞照片复现了",
-     "link": "https://www.huxiu.com/article/4918112.html?f=rss",
-     "pubDate": "Fri, 01 Jan 2027 11:00:00 +0800",
-     "summary": "7年前，人类首张黑洞照片发布。最近我用Nature上发表的AI算法，和公开的望远镜数据，直接在我的电脑上重新&ldquo;洗&rdquo;了一遍黑洞照片。你也可以去试试！",
-     "source": "虎嗅",
-     "zh": "我按照这篇Nature论文，把人类首张黑洞照片复现了"
+     "title": "Anthropic 工程负责人就 Claude 收集用户数据公开致歉，承诺加强隐私保护",
+     "link": "https://www.ithome.com/1/050/716.htm",
+     "pubDate": "Fri, 01 Jan 2027 03:03:57 GMT",
+     "summary": "IT之家 1 月 1 日消息，Anthropic 工程负责人拉胡尔 · 帕蒂尔就旗下 Claude 系列 AI 产品涉及的隐私事件公开道歉，承诺加强隐私保护、开展审计，并加大在隐私保护方面的投入。 北京时间今天（1 日）上午，Anthropic 通过官方 X 账号发布了这份道歉声明。此时距离有关事件曝光已过去约一周。帕蒂尔承认，Anthropic 在向用户通报事情原委方面 反应迟缓 。 风波源于 Anthropic 在 2026 年 12 月 15 日至 27 日期间开展的一项内部测试。为了打击账户欺诈和倒卖行为，Anthropic 在测试中 引入了设备指纹识别代码 。 测试期间，Anthro",
+     "source": "IT之家",
+     "zh": "Anthropic 工程负责人就 Claude 收集用户数据公开致歉，承诺加强隐私保护"
     },
     {
      "title": "政府补贴 500 元：iPhone 18 Pro Max 手机新年 10999 → 10099 元直降 900 元",
@@ -1602,22 +1634,6 @@ window.INDUSTRY_DATA = {
      "zh": "上汽乘用车 2026 年销量超 123.9 万辆同比增长近 40%，MG 中国大陆市场正式停产燃油车"
     },
     {
-     "title": "马斯克的“赛博保姆”又进化：特斯拉第三代 Optimus 秀肌肉，能 1v1 踢足球、配合抬三人座大沙发",
-     "link": "https://www.ithome.com/1/050/713.htm",
-     "pubDate": "Fri, 01 Jan 2027 02:49:58 GMT",
-     "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）旗下特斯拉公司于美国当地时间昨日（2026 年 12 月 31 日）发布视频， 首次公开演示了第三代人形机器人 Optimus 实际运行画面。 在官方推文中，特斯拉特别强调演示中所有动作，均由机器人依靠机载摄像头与本地 AI 算力自主完成，全程无人工远程操控。 在官方演示中，特斯拉展示了多项复杂动作： 两台机器人在户外进行 1 对 1 足球对抗 双机协同搬运三人座沙发 在“Optimus Academy”训练场中，机器人还完成了货架分拣，并能对掉落物自主纠错拾取。 外观方面，第三代产品采用香槟金与银色胸部背壳，四肢与灵",
-     "source": "IT之家",
-     "zh": "马斯克的“赛博保姆”又进化：特斯拉第三代 Optimus 秀肌肉，能 1v1 踢足球、配合抬三人座大沙发"
-    },
-    {
-     "title": "蔡磊发布致渐冻症病友的 2027 新年公开信：除了胜利别无选择，将全面拥抱人工智能 +",
-     "link": "https://www.ithome.com/1/050/712.htm",
-     "pubDate": "Fri, 01 Jan 2027 02:48:34 GMT",
-     "summary": "IT之家 1 月 1 日消息，今天（1 日）上午，渐冻症患者、京东前副总裁蔡磊发布《2027 年蔡磊致渐冻症病友的新年公开信：除了胜利，我们别无选择》。 蔡磊自曝已经近两年没有尝过饭菜的味道，快三年几乎没有离开过卧室。躺下时必须佩戴呼吸机，全身瘫软，完全丧失语言能力，甚至连自己的一口唾液都无法吞咽。 绝大多数晚期患者除了进 ICU 抢救，根本无法去医院，专家们看不到、摸不着，更无从研究他们生命最后阶段的真实痛楚。在我心中： 每一个坚持活着的晚期患者，都是英雄！他们承受着每天 24 小时的严刑拷打，却从未屈服和投降！ 蔡磊在公开信中表示：“2027 年，站在新一轮科技爆发的浪潮之巅，我们将全面拥",
-     "source": "IT之家",
-     "zh": "蔡磊发布致渐冻症病友的 2027 新年公开信：除了胜利别无选择，将全面拥抱人工智能 +"
-    },
-    {
      "title": "Temu美国半托管备货，退货率这么高该怎么调整选品？",
      "link": "https://www.baijing.cn/question/639806",
      "pubDate": "Fri, 01 Jan 2027 02:48:08 +0000",
@@ -1634,18 +1650,10 @@ window.INDUSTRY_DATA = {
      "zh": "Tell HN: Today I have some hope about programming"
     },
     {
-     "title": "我国 2026 年电影总票房 341.1 亿元，票价 6 年来最低",
-     "link": "https://www.ithome.com/1/050/710.htm",
-     "pubDate": "Fri, 01 Jan 2027 02:37:43 GMT",
-     "summary": "IT之家 1 月 1 日消息，据新华社报道，国家电影局 1 月 1 日发布数据， 我国 2026 年电影总票房为 341.1 亿元，观影总人次为 8.69 亿 。 其中，国产影片票房为 254.16 亿元，占比为 74.51%。 IT之家从报道获悉，《飞驰人生 3》《欢迎来龙餐馆》《功夫女足》《八仙！》《给阿嬷的情书》位列票房榜前五位。 2026 年电影平均票价 39.25 元， 为 6 年以来最低票价 。全年票房过亿元影片共 45 部，其中国产影片 29 部。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！",
-     "source": "IT之家",
-     "zh": "我国 2026 年电影总票房 341.1 亿元，票价 6 年来最低"
-    },
-    {
      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
      "link": "https://pathguided.com/reports/workhorses",
      "pubDate": "Fri, 01 Jan 2027 02:27:19 +0000",
-     "summary": "Article URL: https://pathguided.com/reports/workhorses Comments URL: https://news.ycombinator.com/item?id=51141956 Points: 20 # Comments: 2",
+     "summary": "Article URL: https://pathguided.com/reports/workhorses Comments URL: https://news.ycombinator.com/item?id=51141956 Points: 44 # Comments: 3",
      "source": "Hacker News",
      "zh": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks"
     },
@@ -1653,7 +1661,7 @@ window.INDUSTRY_DATA = {
      "title": "Chat titles and location data erroneously shared with fraud prevention provider",
      "link": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
      "pubDate": "Fri, 01 Jan 2027 02:25:31 +0000",
-     "summary": "Article URL: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider Comments URL: https://news.ycombinator.com/item?id=51141937 Points: 26 # Comments: 4",
+     "summary": "Article URL: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider Comments URL: https://news.ycombinator.com/item?id=51141937 Points: 67 # Comments: 24",
      "source": "Hacker News",
      "zh": "Chat titles and location data erroneously shared with fraud prevention provider"
     },
@@ -1701,7 +1709,7 @@ window.INDUSTRY_DATA = {
      "title": "Interesting Research from 1926",
      "link": "https://bcmullins.github.io/research-from-1926/",
      "pubDate": "Fri, 01 Jan 2027 01:27:11 +0000",
-     "summary": "Article URL: https://bcmullins.github.io/research-from-1926/ Comments URL: https://news.ycombinator.com/item?id=51141396 Points: 14 # Comments: 1",
+     "summary": "Article URL: https://bcmullins.github.io/research-from-1926/ Comments URL: https://news.ycombinator.com/item?id=51141396 Points: 15 # Comments: 1",
      "source": "Hacker News",
      "zh": "Interesting Research from 1926"
     },
@@ -1709,17 +1717,9 @@ window.INDUSTRY_DATA = {
      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
      "link": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
      "pubDate": "Fri, 01 Jan 2027 01:24:45 +0000",
-     "summary": "Article URL: https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling Comments URL: https://news.ycombinator.com/item?id=51141363 Points: 11 # Comments: 0",
+     "summary": "Article URL: https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling Comments URL: https://news.ycombinator.com/item?id=51141363 Points: 13 # Comments: 0",
      "source": "Hacker News",
      "zh": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router"
-    },
-    {
-     "title": "印尼清真认证卡在工厂端，备货和退货该怎么算？",
-     "link": "https://www.baijing.cn/question/639802",
-     "pubDate": "Fri, 01 Jan 2027 01:00:04 +0000",
-     "summary": "做印尼食品跨境，主推椰浆、咖喱酱一类，团队8人，月投放约6万人民币，起量中。BPJPH强制清真认证落地后，代工厂说产线不能单独为我做清真排产，只能等他们整体认证，交期从30天拖到60天。已经试过换两家本地代工厂、找认证咨询，卡在原料和产线共用怎么界定。现在备货压在仓里，退货率从4%升到9%。这种阶段是该先砍SKU等认证，还是先锁一家有认证的工厂？",
-     "source": "白鲸出海",
-     "zh": "印尼清真认证卡在工厂端，备货和退货该怎么算？"
     },
     {
      "title": "The government squeezes in one more startup stake before 2027",
@@ -1769,6 +1769,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "FCC grants second approval for an orbital AI data center",
+     "link": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+     "pubDate": "Fri, 01 Jan 2027 03:39:33 +0000",
+     "summary": "The company, which received the FCC's second approval for an AI data center, got permission to launch 88,000 satellites.",
+     "source": "Engadget",
+     "zh": "FCC grants second approval for an orbital AI data center"
+    },
     {
      "title": "Happy New Year!",
      "link": "https://www.gsmarena.com/happy_new_year-news-76078.php",
@@ -1938,14 +1946,6 @@ window.INDUSTRY_DATA = {
      "zh": "Best-sounding phones and tablets we tested in 2026"
     },
     {
-     "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
-     "link": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
-     "pubDate": "Thu, 31 Dec 2026 11:38:47 +0000",
-     "summary": "A judge has denied the companies' request to block the California law, which prohibits them from offering kids features that could lead to compulsive use.",
-     "source": "Engadget",
-     "zh": "Google, Meta and TikTok fail to block California social media law intended to protect kids"
-    },
-    {
      "title": "新玩意 258｜少数派的编辑们最近买了啥？",
      "link": "https://sspai.com/post/122084",
      "pubDate": "Thu, 31 Dec 2026 18:29:45 +0800",
@@ -2042,6 +2042,54 @@ window.INDUSTRY_DATA = {
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "融资热、产业冷 固态电池“2027年量产”恐难兑现",
+     "link": "http://www.eeo.com.cn/2027/0101/1148736.shtml",
+     "pubDate": "Fri, 01 Jan 2027 11:48:20 +0800",
+     "summary": "一级市场抢着押注固态电池的未来，产业端却还在为良率、成本和交付发愁。这种反差，是当前固态电池产业最真实的写照。",
+     "source": "经济观察网",
+     "zh": "融资热、产业冷 固态电池“2027年量产”恐难兑现"
+    },
+    {
+     "title": "百万级豪车的新入口：中国车企为何集体押注MPV？",
+     "link": "http://www.eeo.com.cn/2027/0101/1148735.shtml",
+     "pubDate": "Fri, 01 Jan 2027 11:48:00 +0800",
+     "summary": "与超跑轿车和SUV相比，在MPV领域，中国品牌过去鲜有百万元级产品。而如今，多款百万级MPV集中出现，其意味十分明显——高端MPV，或是中国品牌最有可能站稳的豪华新赛道。",
+     "source": "经济观察网",
+     "zh": "百万级豪车的新入口：中国车企为何集体押注MPV？"
+    },
+    {
+     "title": "XPeng December deliveries rise 61% Y/Y to 60,252, full-year total hits record",
+     "link": "https://seekingalpha.com/news/4687887-xpeng-december-deliveries-rise-61-yy-to-60252-full-year-total-hits-record?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 22:39:12 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "XPeng December deliveries rise 61% Y/Y to 60,252, full-year total hits record"
+    },
+    {
+     "title": "Anthropic工程主管道歉：承认隐私处理失误，正在审查数据收集做法",
+     "link": "https://wallstreetcn.com/articles/3789367",
+     "pubDate": "Fri, 01 Jan 2027 11:36:22 +0800",
+     "summary": "Anthropic工程主管Rahul Patil 就公司隐私处理失误公开道歉，并承诺发布隐私原则、审查供应商和自身数据收集。 与此同时，公司正面对数据误传和隐藏设备扫描两方面的争议，后者已进入司法程序。 Anthropic 1月1日在社交平台X上发帖称，Patil表示，团队过去几天深入排查了用户隐私与反欺诈系统，发现了一些错误。 Anthropic过去一周披露了两起隐私事件，他承认用户很可能先从别处得知消息，公司的沟通太慢。 Claude官网披露， 聊天、项目和Artifact标题被意外发送给反欺诈供应商Sift，少数情况下还涉及移动端位置数据 。部分产品受影响的时间最早可追溯至2024年6月",
+     "source": "华尔街见闻",
+     "zh": "Anthropic工程主管道歉：承认隐私处理失误，正在审查数据收集做法"
+    },
+    {
+     "title": "彭先觉：可控核聚变科技持续升温 聚变产业链有望成长",
+     "link": "https://finance.eastmoney.com/news/1355,202701013969825063.html",
+     "pubDate": "Fri, 01 Jan 2027 11:31:00 +0800",
+     "summary": "2027年一开年，人类将两次在银幕上驶向宇宙深处。1月14日，Netflix版《三体》第二季上线；2月6日，《流浪地球3（上）》上映。一个飞向宇宙，一个带着地球流浪，却都绕不开同一个问题，支撑人类走向未来的能量，究竟从哪里来？ 镜头之外，85岁的原子核物理学与核能专家、中国工程院院士、泽塔聚变科技（北京）有限公司（简称“泽塔聚变”）联合创始人彭先觉思考的是更贴近现实的命题：人类如何获得稳定、廉价又安全 环保 的 电力 ？北方的土地能否在冬日里持续产出粮食？此类朴素的问题，架起了 可控核聚变 能源研究与普通人生活之间的桥梁。 近日，新京报 贝壳 财经记者专访彭先觉。他选择的2027年关键字是“续",
+     "source": "东方财富股票",
+     "zh": "彭先觉：可控核聚变科技持续升温 聚变产业链有望成长"
+    },
+    {
+     "title": "2027新年首日即迎两大标准、一大新规 涉L2辅助驾驶、隐藏式门把手",
+     "link": "https://finance.eastmoney.com/news/1344,202701013969825163.html",
+     "pubDate": "Fri, 01 Jan 2027 11:30:25 +0800",
+     "summary": "新规、标准密集生效，成为中国 汽车 产业在2027年伊始的核心关键词，其为全年 新能源 智能网联 汽车 合规化、技术商业化定下清晰的监管基线。 2027年1月1日，《智能网联 汽车 组合驾驶辅助系统安全要求》（GB 47955—2026）强制性国家标准（下称《组合驾驶辅助强标》）实施。工信部对此解读，首先，充分考虑了不同产品形态和技术路线，针对基础单车道、基础多车道、领航驾驶辅助等三类组合驾驶辅助系统产品，分别提出所适用的安全要求；第二，结合我国道路交通特征，从功能要求、数据记录、车辆制造商安全保障等维度，提出了保障组合驾驶辅助系统安全运行的基线要求；第三，考虑到系统“辅助”驾驶这一核心定位，",
+     "source": "东方财富股票",
+     "zh": "2027新年首日即迎两大标准、一大新规 涉L2辅助驾驶、隐藏式门把手"
+    },
+    {
      "title": "Li Auto delivers 41,553 vehicles in December, full-year deliveries reach 409,264",
      "link": "https://seekingalpha.com/news/4687886-li-auto-delivers-41553-vehicles-in-december-full-year-deliveries-reach-409264?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 31 Dec 2026 22:25:51 -0500",
@@ -2074,6 +2122,22 @@ window.INDUSTRY_DATA = {
      "zh": "突然“官宣”！他俩已正式离婚！分手费27亿元"
     },
     {
+     "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+     "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+     "pubDate": "Fri, 01 Jan 2027 03:19:36 GMT",
+     "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis",
+     "source": "Financial Times",
+     "zh": "Trump to hit Canadian cars with 35% tariff in escalation of trade war"
+    },
+    {
+     "title": "特斯拉发布第三代人形机器人演示视频：全自主踢球、抬沙发",
+     "link": "https://finance.eastmoney.com/news/11228,202701013969824259.html",
+     "pubDate": "Fri, 01 Jan 2027 11:19:25 +0800",
+     "summary": "当地时间2026年12月31日， 特斯拉 发布第三代人形 机器人 （Optimus Gen 3）的首支官方演示视频。视频中展示了两台 机器人 户外1对1足球对抗、双机协同搬运三人座沙发，以及在“Optimus Academy”训练场进行货架分拣和掉落物自主纠错拾取等复杂动作。 特斯拉 表示，演示中的动作不涉及遥控操作，完全基于 机器人 自身的摄像头和机载AI算力运行。马斯克转发该视频并表示，这些并非预先录制的demo， 机器人 能全天候自主执行上述任务。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "特斯拉发布第三代人形机器人演示视频：全自主踢球、抬沙发"
+    },
+    {
      "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
      "link": "https://wallstreetcn.com/articles/3782813",
      "pubDate": "Fri, 01 Jan 2027 11:19:17 +0800",
@@ -2082,44 +2146,20 @@ window.INDUSTRY_DATA = {
      "zh": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！"
     },
     {
+     "title": "多家新势力车企公布2026年全年销量：小米交付超43万台；理想交付超40万台；零跑交付超100万台；小鹏交付超45万台；广汽丰田交付超66万台",
+     "link": "https://finance.eastmoney.com/news/11219,202701013969824326.html",
+     "pubDate": "Fri, 01 Jan 2027 11:19:12 +0800",
+     "summary": "1月第一天，多家新势力 汽车 品牌公布2026年12月及全年交付量。 小米汽车 ：2026年， 小米汽车 全年交付量 超过43万台 。 理想汽车 ：2026年12月， 理想汽车 交付新车41,553辆。2026年， 理想汽车 全年交付新车409,264辆。 截至2026年12月31日，理想 汽车 在全国已有479家零售中心，覆盖161个城市；售后维修中心及授权服务中心526家，覆盖219个城市。理想 汽车 在全国已投入使用4274座理想超充站，拥有23,485个 充电桩 。 零跑汽车 ：2026年，零跑全年累计交付 1003337台 ，同比增长超68%，海外出口超24万台。12月，全球交付达1",
+     "source": "东方财富股票",
+     "zh": "多家新势力车企公布2026年全年销量：小米交付超43万台；理想交付超40万台；零跑交付超100万台；小鹏交付超45万台；广汽丰田交付超66万台"
+    },
+    {
      "title": "“手机式改款”失灵，2027车企重回长周期",
      "link": "https://wallstreetcn.com/articles/3789366",
      "pubDate": "Fri, 01 Jan 2027 11:17:51 +0800",
      "summary": "过去五年，中国汽车业跑得太快，快到我们几乎习惯了“一年改三回”的节奏、年年降价的硬件，以及装船出海就能赚回的毛利。 可走到2026年底，熟悉的剧本同时失灵了：前11个月国内乘用车少卖近500万辆，全行业利润率压到3.1%；车规内存一年暴涨超5倍，AI开始向汽车业“收税”；出口首破千万辆当口，欧盟封死混动配额，国内退税同步退坡。 曾经并肩狂奔的新势力座次碎裂，车企间的合纵连横带上了求生的紧迫；安全强标、L3权责与保险精算师把狂热拉回敬畏，增程、方盒子、豪华车与新能源重卡等战场也接连换庄。 告别把汽车当手机卖的五年后，留在牌桌上的每个人都得重新算账，回到造车最朴素的常识里。2027年不会更轻松，但",
      "source": "华尔街见闻",
      "zh": "“手机式改款”失灵，2027车企重回长周期"
-    },
-    {
-     "title": "2026年A股回购全景盘点：超千家上市公司抛出回购方案 实际回购金额突破1800亿元",
-     "link": "https://stock.eastmoney.com/news/11215,202701013969823937.html",
-     "pubDate": "Fri, 01 Jan 2027 11:17:25 +0800",
-     "summary": "回购是上市公司向市场传递信心最直接的“真金 白银 ”。2026年，A股回购浪潮再度刷新历史纪录： 超千家上市公司抛出回购预案，预案上限总额逼近3300亿元 ； 全年实际实施回购规模突破1800亿元 。一边是 美的集团 、 宁德时代 、 五粮液 等巨头拿出百亿级资金护盘，一边是市场行情先扬后抑、宽幅震荡。大手笔 回购计划 背后，企业有着怎样的财务底气？谁在真金 白银 大手笔实施回购？每经投研院研究员梳理数据，盘点2026年A股回购全景。 回购预案规模靠前的公司具有三大共性 每经投研院研究员梳理发现， 同花顺 iFinD数据显示，2026年共有超过1000家上市公司发布 回购计划 ，按照回购预案金",
-     "source": "东方财富股票",
-     "zh": "2026年A股回购全景盘点：超千家上市公司抛出回购方案 实际回购金额突破1800亿元"
-    },
-    {
-     "title": "法国发生新年篝火爆燃致20人受伤",
-     "link": "https://finance.eastmoney.com/news/11790,202701013969823466.html",
-     "pubDate": "Fri, 01 Jan 2027 11:12:57 +0800",
-     "summary": "据法国媒体报道，法国北部瓦兹省2026年12月31日发生新年篝火爆燃事故，已造成20人受伤，其中6人伤势严重。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "法国发生新年篝火爆燃致20人受伤"
-    },
-    {
-     "title": "2026年全年大跌超27%，英伟达市值从第一掉到第四",
-     "link": "https://finance.eastmoney.com/news/11228,202701013969823833.html",
-     "pubDate": "Fri, 01 Jan 2027 11:12:44 +0800",
-     "summary": "不到三个月的时间里， 英伟达 市值较历史峰值蒸发约2.6万亿美元。这家年初市值位居全美第一的科技巨头，如今已滑落至第四位。 今年年初， 英伟达 市值约为4.5万亿美元。在 人工智能 （AI）投资热潮的推动下， 英伟达 股价自4月低点震荡上行，并于10月6日创下 历史新高 ，市值一度达到约5.8万亿美元，距离6万亿美元大关仅一步之遥。 然而，随着芯片出口合规争议、监管调查消息以及管理层人事变动等一系列负面消息接踵而至，英伟达股价在第四季度遭遇猛烈抛售。 截至当地时间12月31日收盘，英伟达股价报134.85美元，今年以来累计下跌超27%，市值缩水约1.3万亿美元至3.2万亿美元。 经纬科创综自财",
-     "source": "东方财富股票",
-     "zh": "2026年全年大跌超27%，英伟达市值从第一掉到第四"
-    },
-    {
-     "title": "古巴首都街头部署军警加强防卫",
-     "link": "https://finance.eastmoney.com/news/11790,202701013969822812.html",
-     "pubDate": "Fri, 01 Jan 2027 11:12:21 +0800",
-     "summary": "当地时间2026年12月31日，古巴军警部门在首都哈瓦那革命广场以及该市西部多个街区部署武装军用车辆。据执勤警察介绍，部署从前一晚开始，以加强新年期间的防卫安保力量。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "古巴首都街头部署军警加强防卫"
     },
     {
      "title": "Trump says ‘nothing imminent’ on Iran",
@@ -2162,14 +2202,6 @@ window.INDUSTRY_DATA = {
      "zh": "存储“年末翻车”：DDR5合约价跌近10%，NAND两个月挫逾20%"
     },
     {
-     "title": "断返佣、堵黑市，电车八年旧账集中到期",
-     "link": "https://wallstreetcn.com/articles/3789359",
-     "pubDate": "Fri, 01 Jan 2027 10:06:44 +0800",
-     "summary": "作者 | 周智宇 2026年入冬以来，小红书和微博上密集冒出一类对比晒单。一张是二手车商发来的两三万元收车估价，另一张则是售后工位开出的五六万乃至十四万元动力电池维修报价。评论区点赞最高的一句自嘲写着，“当年省下的油钱，全攒着给电池当嫁妆了”。 发帖的大多是2018年前后购入第一批纯电车的老车主，或是刚跑满16万公里质保线的高里程用户。有人面对购买两台旧车的换包报价进退两难，也有人翻出当年签下的“终身保养”协议想讨说法，导航过去却发现展厅玻璃门上早已贴了退网停业告示。 2026年年底最后一周，监管与渠道的几条新动态把这笔账摊到了台面上。2026年12月25日至26日，全国工业和信息化工作会议明",
-     "source": "华尔街见闻",
-     "zh": "断返佣、堵黑市，电车八年旧账集中到期"
-    },
-    {
      "title": "存储芯片价格持续刹车！NAND闪存两个月内暴跌21%",
      "link": "https://finance.eastmoney.com/news/1351,202701013969814616.html",
      "pubDate": "Fri, 01 Jan 2027 09:56:51 +0800",
@@ -2184,14 +2216,6 @@ window.INDUSTRY_DATA = {
      "summary": "在北京时间1月1日的新年钟声敲响后不久， 特斯拉 可以说给全球 机器人 行业带来了一个“开年王炸”…… 特斯拉 通过社交媒体平台X首度发布了一段时长2分39秒的第三代人形 机器人 Optimus Gen 3的演示视频——这距离2023年12月第二代Optimus亮相已过去整整三年。 特斯拉 表示，视频中的所有 机器人 均仅依靠自身搭载的摄像头和AI计算单元进行环境感知与自主决策。 这段视频目前已在X平台上获得了约1270万次浏览。令人惊艳的是，在无需人工远程操控的情况下，Optimus Gen 3不仅能独立踢足球，甚至能完成穿裆过人、双足连续运球等类似人类运动员的高难度动作。此外，特斯拉还展示",
      "source": "东方财富资讯",
      "zh": "开年王炸！特斯拉第三代Optimus震撼首秀：球场穿裆过人惊艳全网"
-    },
-    {
-     "title": "中国武夷：子公司存货被交易对手擅自处置 报案已受理 预计最大损失敞口约5.3亿元",
-     "link": "https://finance.eastmoney.com/news/1344,202701013969814148.html",
-     "pubDate": "Fri, 01 Jan 2027 09:44:30 +0800",
-     "summary": "2026年12月31日， 中国武夷 (000797.SZ)发布关于全资子公司重大事项的公告。 根据公告，近期，公司全资子公司中武（福建）跨境 电子 商务有限责任公司（简称“中武电商”）发现部分贸易项目存货（石材及纸浆）存在异常，贸易合同交易对手方厦门大亮贸易有限公司负责人承认前述货物被其处置。经核查，发现该货物是在未取得中武电商书面出库指令的情形下被其擅自处置，且仓储、货运相关方存在提供虚假入库单及库存记录等情形。因此，中武电商以相关主体行为涉嫌合同诈骗向具有管辖权的公安机关提起刑事控告，已收到福州市公安局鼓楼分局出具的《受案回执》，案件已受理。 中国武夷 称，鉴于司法程序尚在推进中，货物去向",
-     "source": "东方财富资讯",
-     "zh": "中国武夷：子公司存货被交易对手擅自处置 报案已受理 预计最大损失敞口约5.3亿元"
     },
     {
      "title": "奥运攀岩热之后 岩馆酝酿“下一条线”",
@@ -2232,30 +2256,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Trump raises tariff on Canadian cars to 35%"
-    },
-    {
-     "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-     "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-     "pubDate": "Thu, 31 Dec 2026 23:45:00 GMT",
-     "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-     "source": "MarketWatch",
-     "zh": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?"
-    },
-    {
-     "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-     "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-     "pubDate": "Thu, 31 Dec 2026 23:41:46 GMT",
-     "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis",
-     "source": "Financial Times",
-     "zh": "Trump to hit Canadian cars with 35% tariff in escalation of trade war"
-    },
-    {
-     "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-     "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-     "pubDate": "Thu, 31 Dec 2026 23:31:00 GMT",
-     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-     "source": "MarketWatch",
-     "zh": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s"
     }
    ]
   },

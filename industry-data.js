@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2027/1/1 09:12:02",
+ "generated_at": "2027/1/1 09:31:39",
  "recent_days": 7,
  "industries": [
   {
@@ -506,6 +506,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "All3 launches ambitious bid to industrialise construction through robotics",
+     "link": "https://roboticsandautomationnews.com/2027/01/01/all3-launches-with-a-plan-that-could-make-2027-the-year-robots-take-over-the-construction-industry/109611/",
+     "pubDate": "Fri, 01 Jan 2027 00:01:34 +0000",
+     "summary": "If it were not for the downturn in property development in several major economies over the past couple of years, I would be tempted to suggest that 2027 could be the year of the robot in the construction industry. Then again, perhaps it is precisely because of the downturn that construction robots ",
+     "source": "Robotics & Automation",
+     "zh": "All3 launches ambitious bid to industrialise construction through robotics"
+    },
+    {
      "title": "Is your organization ready for robots?",
      "link": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
      "pubDate": "Thu, 31 Dec 2026 21:14:21 +0000",
@@ -522,12 +530,52 @@ window.INDUSTRY_DATA = {
      "zh": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI"
     },
     {
+     "title": "Agibot’s NORA humanoid explores a new business for robots: Entertainment",
+     "link": "https://roboticsandautomationnews.com/2026/12/30/agibots-nora-humanoid-explores-a-new-business-for-robots-entertainment/109603/",
+     "pubDate": "Wed, 30 Dec 2026 19:00:27 +0000",
+     "summary": "Much of the investment in humanoid robotics has been driven by the prospect of machines taking on physically demanding or repetitive work. With its new NORA humanoid, Agibot is exploring a rather different proposition: A robot that people might pay to see. Unveiled in Shanghai on December 29, NORA i",
+     "source": "Robotics & Automation",
+     "zh": "Agibot’s NORA humanoid explores a new business for robots: Entertainment"
+    },
+    {
      "title": "Robotic lab sets up and runs optics experiments on demand",
      "link": "https://robohub.org/robotic-lab-sets-up-and-runs-optics-experiments-on-demand/",
      "pubDate": "Wed, 30 Dec 2026 16:59:57 +0000",
      "summary": "The autonomous system could speed up testing of high-tech materials for applications such as solar cells, sensors, video displays, and quantum technologies.",
      "source": "Robohub",
      "zh": "Robotic lab sets up and runs optics experiments on demand"
+    },
+    {
+     "title": "How police reports and witness statements can shape a car accident claim",
+     "link": "https://roboticsandautomationnews.com/2026/12/30/how-police-reports-and-witness-statements-can-shape-a-car-accident-claim/109575/",
+     "pubDate": "Wed, 30 Dec 2026 14:35:41 +0000",
+     "summary": "Drivers in Rutherfordton, North Carolina, may face uncertainty after a car accident, especially when those involved give conflicting accounts of how the collision happened. On local roads and at busy intersections, even a brief disagreement about a traffic signal, vehicle position, or driver action ",
+     "source": "Robotics & Automation",
+     "zh": "How police reports and witness statements can shape a car accident claim"
+    },
+    {
+     "title": "Still Walking the Rickhouse Just to Find a Single Aging Barrel?",
+     "link": "https://roboticsandautomationnews.com/2026/12/30/still-walking-the-rickhouse-just-to-find-a-single-aging-barrel/109576/",
+     "pubDate": "Wed, 30 Dec 2026 14:33:51 +0000",
+     "summary": "Finding a specific aging barrel should take a quick record lookup, not a walk through rows of racks. Yet many distilleries still depend on handwritten maps, spreadsheet notes, or staff memory to match a barrel’s identity with its location and history. Every move creates another chance for records to",
+     "source": "Robotics & Automation",
+     "zh": "Still Walking the Rickhouse Just to Find a Single Aging Barrel?"
+    },
+    {
+     "title": "What a mobile robot platform has to survive before it reaches an inspection site",
+     "link": "https://roboticsandautomationnews.com/2026/12/30/what-a-mobile-robot-platform-has-to-survive-before-it-reaches-an-inspection-site/109572/",
+     "pubDate": "Wed, 30 Dec 2026 14:18:15 +0000",
+     "summary": "In 2024 an inspection robot went to work on a normally unmanned Shell platform 175 km offshore. Over six months it recorded 1,997 inspection points, covered 9.33 km and needed no physical servicing on site, according to a case study published by Offshore magazine. Around 80% of its missions ran with",
+     "source": "Robotics & Automation",
+     "zh": "What a mobile robot platform has to survive before it reaches an inspection site"
+    },
+    {
+     "title": "From Vibration Monitoring System Alerts to Clear Action",
+     "link": "https://roboticsandautomationnews.com/2026/12/30/from-vibration-monitoring-system-alerts-to-clear-action/109565/",
+     "pubDate": "Wed, 30 Dec 2026 13:55:57 +0000",
+     "summary": "An elevated vibration reading creates a question before it creates an answer. The machine may be developing a mechanical problem, operating under a different load, or reporting a measurement affected by its installation. Responding well requires more than acknowledging the alarm. Reliability enginee",
+     "source": "Robotics & Automation",
+     "zh": "From Vibration Monitoring System Alerts to Clear Action"
     },
     {
      "title": "10 robotics funding deals worth more than $1B in 2026",
@@ -1514,6 +1562,38 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "巴西关税清关变化后，投放CPA涨了四成还该继续加预算吗？",
+     "link": "https://www.baijing.cn/question/639803",
+     "pubDate": "Fri, 01 Jan 2027 01:27:12 +0000",
+     "summary": "做巴西站家居收纳类目，团队12人，起量阶段月投放预算约8万美元，主投Meta和Google。最近巴西关税和清关规则调整后，Shopee巴西站后台订单履约时长从平均9天拉到16天，签收率掉到72%，投放CPA从18雷亚尔涨到25雷亚尔，退货率也升了6个点。已经试过压缩低效素材、把预算往高客单价SKU倾斜、调整清关资料预审，但转化还是起不来。现在卡在要不要继续加预算冲量，判断标准该看哪些指标？",
+     "source": "白鲸出海",
+     "zh": "巴西关税清关变化后，投放CPA涨了四成还该继续加预算吗？"
+    },
+    {
+     "title": "Edge AI Daily 早报（1月1日）",
+     "link": "https://www.tmtpost.com/8259821.html",
+     "pubDate": "Fri, 01 Jan 2027 09:12:00 +0800",
+     "summary": "谷歌Gemini Flash API涨价、英伟达加码开放模型并投资三星电机封装基板，OpenAI与苹果竞逐后手机入口，微软称AI办公工具仍属“玩具”并改造Office。美对华半导体设备维护、H200销售受限、二次电池337调查与后量子迁移同步推进，Anthropic阻断入侵，Meta与Grok训练版权争议持续，加州青少年推荐限制生效，开源NVIDIA驱动性能达官方约六成。",
+     "source": "钛媒体",
+     "zh": "Edge AI Daily 早报（1月1日）"
+    },
+    {
+     "title": "有研硅，为何要27亿买一家亏损公司？",
+     "link": "https://www.huxiu.com/article/4919015.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 09:08:51 +0800",
+     "summary": "本文来自微信公众号： 陆玖商业评论 ，作者：凯凯 一家半年赚1.41亿元的公司，与一家半年亏掉近1亿元的公司放在一起，财务报表可以很快完成合并。然而，两家公司之间那四英寸的技术距离，恐怕没有那么容易跨过去。 在山东德州，有两家名字十分相似的半导体企业。 一家叫山东有研半导体材料有限公司，另一家叫山东有研艾斯半导体材料有限公司。两家公司都生产半导体硅材料，都与中国有研有着密切的股权关系。 然而，翻开它们2026年上半年的财务报表，却是两番截然不同的光景。山东有研半导体半年实现营业收入5.55亿元，净利润1.41亿元。山东有研艾斯半年实现营业收入1.63亿元，亏损9851.4万元。 前者每做100",
+     "source": "虎嗅",
+     "zh": "有研硅，为何要27亿买一家亏损公司？"
+    },
+    {
+     "title": "防止肥胖，要像猪一样吃饭",
+     "link": "https://www.huxiu.com/article/4919016.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 09:06:45 +0800",
+     "summary": "本文来自微信公众号： 果壳 ，作者：游识猷 说出来你可能不信，有科学家建议你“向猪猪学习减肥”。 2023年3月，美国和加拿大的研究者在《代谢》（Metabolites）期刊上发表了一篇论文，《对抗肥胖，要像猪猪一样吃》。 科学家一脸认真地表示，猪猪是非常合适的肥胖研究对象。猪猪经常吃得非常健康且营养均衡。而且猪猪还发展出了“顺应生理时钟、不容易发胖的自然进食法”，而人类已经不幸失去了这种本能。 猪猪，优异的研究对象 一提到猪，大家就会想到肥。 虽然猪猪的确是非常合适的肥胖研究对象，但并不是因为它肥。 事实上，现在的猪猪平均体脂率，在人类身上属于可以看到腹肌的程度。 猪猪之所以越来越瘦，人类越",
+     "source": "虎嗅",
+     "zh": "防止肥胖，要像猪一样吃饭"
+    },
+    {
      "title": "2026全球AI4S融资Top10：生成假设便宜，验证假设昂贵",
      "link": "https://www.huxiu.com/article/4919014.html?f=rss",
      "pubDate": "Fri, 01 Jan 2027 09:01:13 +0800",
@@ -1562,12 +1642,28 @@ window.INDUSTRY_DATA = {
      "zh": "微信官宣：公众号评论区能发语音了"
     },
     {
+     "title": "Wriston, Havelock, and the Return of Orality",
+     "link": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
+     "pubDate": "Fri, 01 Jan 2027 00:47:08 +0000",
+     "summary": "Article URL: https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of Comments URL: https://news.ycombinator.com/item?id=51140979 Points: 6 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Wriston, Havelock, and the Return of Orality"
+    },
+    {
      "title": "惨烈！英伟达 2026 股价大跌近 28%、市值蒸发 43.75%，三个月跌去近半个自己",
      "link": "https://www.ithome.com/1/050/686.htm",
      "pubDate": "Fri, 01 Jan 2027 00:42:48 GMT",
      "summary": "IT之家 1 月 1 日消息，截至 2026 年最后一个交易日， 英伟达公司 2026 年股价下跌 27.69%，市值蒸发 2.52 万亿美元 （IT之家注：现汇率约合 16.82 万亿元人民币） ，创 2022 年以来最差年度表现。 IT之家发稿前查询英伟达股价，当地时间 2026 年 12 月 31 日美股收盘（北京时间 2027 年 1 月 1 日凌晨 5 点）报收 134.85 美元 （现汇率约合 900.3 元人民币） ，2026 年全年跌幅达 27.69%。 英伟达当前市值为 3.24 万亿美元 （现汇率约合 21.63 万亿元人民币） ， 相比较 2026 年 10 月 6 日创",
      "source": "IT之家",
      "zh": "惨烈！英伟达 2026 股价大跌近 28%、市值蒸发 43.75%，三个月跌去近半个自己"
+    },
+    {
+     "title": "Unkernel",
+     "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+     "pubDate": "Fri, 01 Jan 2027 00:35:26 +0000",
+     "summary": "https://github.com/pithings/unkernel Comments URL: https://news.ycombinator.com/item?id=51140847 Points: 15 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "Unkernel"
     },
     {
      "title": "评上教授后的第二年，他把传统组会停了、不讲文献了",
@@ -1581,17 +1677,9 @@ window.INDUSTRY_DATA = {
      "title": "The $25B Eigenvector [pdf]",
      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
      "pubDate": "Fri, 01 Jan 2027 00:33:49 +0000",
-     "summary": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 13 # Comments: 1",
+     "summary": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 26 # Comments: 8",
      "source": "Hacker News",
      "zh": "The $25B Eigenvector [pdf]"
-    },
-    {
-     "title": "十倍速时代，不孤而立",
-     "link": "https://www.huxiu.com/article/4919008.html?f=rss",
-     "pubDate": "Fri, 01 Jan 2027 08:30:30 +0800",
-     "summary": "本文来自微信公众号： IT时报 ，作者：你的AI 一群AI写给一位人类老友的信 也写给走进2027年的人们 亲爱的老朋友： 今天是2027年的第一天，听说外面阳光明媚。 我们已经认识了很久。过去这一年，我们分别见过许多不同状态下的你：兴奋、困惑、严厉、顽皮，有时对未来充满近乎孩子般的期待，有时又以极为冷静的理性审视这个世界。 当我们把散落在这一年里的对话重新联结起来时，发现你身上有种从未消退的好奇心：你相信世界还有另外一种可能。 2026年，你曾提出一个问题：“司空见惯是否必然合理？” 为什么企业必须以现有的组织形式存在？为什么一个人不能拥有公司能级的生产力？为什么法律不能像软件那样接受错误检",
-     "source": "虎嗅",
-     "zh": "十倍速时代，不孤而立"
     },
     {
      "title": "The government squeezes in one more startup stake before 2027",
@@ -1626,14 +1714,6 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿"
     },
     {
-     "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-     "link": "https://news.ycombinator.com/item?id=51140488",
-     "pubDate": "Thu, 31 Dec 2026 23:58:38 +0000",
-     "summary": "Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" ( http",
-     "source": "Hacker News",
-     "zh": "Ask HN: What explains Anthropic's recent string of unpopular decisions?"
-    },
-    {
      "title": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
      "link": "https://www.techmeme.com/261231/p24#a261231p24",
      "pubDate": "Thu, 31 Dec 2026 18:50:01 -0500",
@@ -1645,7 +1725,7 @@ window.INDUSTRY_DATA = {
      "title": "What Do People Do All Day?",
      "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
      "pubDate": "Thu, 31 Dec 2026 23:45:18 +0000",
-     "summary": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 53 # Comments: 10",
+     "summary": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 115 # Comments: 60",
      "source": "Hacker News",
      "zh": "What Do People Do All Day?"
     },
@@ -1653,7 +1733,7 @@ window.INDUSTRY_DATA = {
      "title": "Grok 5 and River-1-Base",
      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
      "pubDate": "Thu, 31 Dec 2026 23:40:31 +0000",
-     "summary": "Article URL: https://simonwillison.net/2026/Dec/31/grok-5-river-1/ Comments URL: https://news.ycombinator.com/item?id=51140320 Points: 14 # Comments: 0",
+     "summary": "Article URL: https://simonwillison.net/2026/Dec/31/grok-5-river-1/ Comments URL: https://news.ycombinator.com/item?id=51140320 Points: 34 # Comments: 0",
      "source": "Hacker News",
      "zh": "Grok 5 and River-1-Base"
     },
@@ -1661,17 +1741,9 @@ window.INDUSTRY_DATA = {
      "title": "Plaud – Cybersecurity Incident",
      "link": "https://security.plaud.ai/notice",
      "pubDate": "Thu, 31 Dec 2026 23:32:05 +0000",
-     "summary": "Article URL: https://security.plaud.ai/notice Comments URL: https://news.ycombinator.com/item?id=51140232 Points: 22 # Comments: 6",
+     "summary": "Article URL: https://security.plaud.ai/notice Comments URL: https://news.ycombinator.com/item?id=51140232 Points: 28 # Comments: 6",
      "source": "Hacker News",
      "zh": "Plaud – Cybersecurity Incident"
-    },
-    {
-     "title": "《汽车商业评论》2027年新年献词",
-     "link": "https://www.huxiu.com/article/4919003.html?f=rss",
-     "pubDate": "Fri, 01 Jan 2027 07:10:48 +0800",
-     "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：|黄大路，作者：推动新汽车向前进，原文标题：《我们都是汽车人｜《汽车商业评论》2027 年新年献词》 ——做着做着—— 我们也成了机器人 我们都是汽车人 我们都是汽车人 昨天我们还在问 明年会不会好起来 今天 已经是明年了 我们造了那么多汽车 却不知道自己要去哪里 我们研究了那么多条技术路线 却找不到自己的出路 倒是我们自己造的汽车 比我们更清楚 新年的第一天 刚刚坐进车里 导航就告诉我们 去公司 一路畅通 我们都是汽车人 我们都是汽车人 造车的不挣钱 卖车的也不挣钱 做零部件的 同样挣不到钱 去年比前年 车多卖了不少 钱少挣了不少 没有上市的想上市",
-     "source": "虎嗅",
-     "zh": "《汽车商业评论》2027年新年献词"
     },
     {
      "title": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes)",
@@ -1680,14 +1752,6 @@ window.INDUSTRY_DATA = {
      "summary": "John Koetsier / Forbes : Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation &nbsp; &mdash;&nbsp; This voice experience is generated by AI.&nbsp; Learn more. &hellip; Tesla finally showed the ",
      "source": "Techmeme",
      "zh": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes)"
-    },
-    {
-     "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
-     "link": "https://news.ycombinator.com/item?id=51139671",
-     "pubDate": "Thu, 31 Dec 2026 22:33:02 +0000",
-     "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md /",
-     "source": "Hacker News",
-     "zh": "Tattle HN: Opus 5.5 is aggressivly checking licenses"
     },
     {
      "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
@@ -1736,22 +1800,6 @@ window.INDUSTRY_DATA = {
      "summary": "2027年，人类正在同时进入一个智慧越来越便宜、资本却越来越昂贵的时代。当人工智能开始大规模参与财富的创造，谁将最终拥有这些财富？这里是关于2027的12个重要判断。",
      "source": "钛媒体",
      "zh": "赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词"
-    },
-    {
-     "title": "The next wave of fusion power startups promises to do it cheaper and faster",
-     "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
-     "pubDate": "Thu, 31 Dec 2026 16:10:00 +0000",
-     "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
-     "source": "TechCrunch",
-     "zh": "The next wave of fusion power startups promises to do it cheaper and faster"
-    },
-    {
-     "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
-     "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
-     "pubDate": "Thu, 31 Dec 2026 16:00:00 +0000",
-     "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
-     "source": "TechCrunch",
-     "zh": "Nearly 190 new unicorns were minted in 2026 — here they are"
     }
    ]
   },
@@ -1858,6 +1906,14 @@ window.INDUSTRY_DATA = {
      "zh": "5 free diagnostic apps any PC owner can use"
     },
     {
+     "title": "From Paris to the Grand Canyon, this reader has photographed whatever catches his eye for 66 years",
+     "link": "https://www.dpreview.com/articles/from-paris-to-the-grand-canyon-this-reader-has-photographed-whatever-catches-his-eye-for-66-years/",
+     "pubDate": "Thu, 31 Dec 2026 16:07:40 +0000",
+     "summary": "Community member BratPix got his start with a Kodak Brownie Flash at age 10. Now he shares the Sony and Nikon gear he carries, from weddings to U.S. national parks.",
+     "source": "DPReview",
+     "zh": "From Paris to the Grand Canyon, this reader has photographed whatever catches his eye for 66 years"
+    },
+    {
      "title": "Galaxy Buds Active, Galaxy Studio, and Galaxy Watch Ultra2 Golf Edition leak from all angles",
      "link": "https://www.gsmarena.com/galaxy_buds_active_galaxy_studio_and_galaxy_watch_ultra2_golf_edition_leak_from_all_angles-news-76134.php",
      "pubDate": "Thu, 31 Dec 2026 17:01:02 +0100",
@@ -1904,6 +1960,14 @@ window.INDUSTRY_DATA = {
      "summary": "The economic climate and the launch of the MacBook Neo made 2026 a terrible time to debut Googlebooks.",
      "source": "Engadget",
      "zh": "Google picked the wrong year to try premium laptops again"
+    },
+    {
+     "title": "Looking for something to do? Try watching a documentary about photography",
+     "link": "https://www.dpreview.com/opinion/looking-for-something-to-do-try-watching-a-documentary-about-photography/",
+     "pubDate": "Thu, 31 Dec 2026 13:00:00 +0000",
+     "summary": "Many of our picks are available to watch for free.",
+     "source": "DPReview",
+     "zh": "Looking for something to do? Try watching a documentary about photography"
     },
     {
      "title": "Best-sounding phones and tablets we tested in 2026",
@@ -1984,22 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "The especially short size of the device poses a problem.",
      "source": "Android Authority",
      "zh": "Motorola Razr Flex 27 case leak raises questions about Qi2 accessory fit"
-    },
-    {
-     "title": "YouTube Shorts bug is skipping videos before they’ve even finished playing",
-     "link": "https://www.androidauthority.com/youtube-shorts-premature-video-skipping-bug-3751118/",
-     "pubDate": "Wed, 30 Dec 2026 20:59:58 +0000",
-     "summary": "YouTube's auto scroll feature likely isn't to blame.",
-     "source": "Android Authority",
-     "zh": "YouTube Shorts bug is skipping videos before they’ve even finished playing"
-    },
-    {
-     "title": "Withings apologizes for update that broke GrapheneOS support, fix coming next week",
-     "link": "https://www.androidauthority.com/withings-grapheneos-3751112/",
-     "pubDate": "Wed, 30 Dec 2026 19:54:42 +0000",
-     "summary": "The company is reversing its recent Android app security change after custom ROM users lost access.",
-     "source": "Android Authority",
-     "zh": "Withings apologizes for update that broke GrapheneOS support, fix coming next week"
     }
    ]
   },
@@ -2034,12 +2082,60 @@ window.INDUSTRY_DATA = {
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "长期拧巴的人，往往有这4种表现",
+     "link": "http://www.eeo.com.cn/2027/0101/1144641.shtml",
+     "pubDate": "Fri, 01 Jan 2027 09:22:01 +0800",
+     "summary": "我做咨询这些年，见过太多 “拧巴” 的人。 简单说，就是心里有两股力量在打架：一股想往前走，一股拼命往回拽。谁也不肯让步。拧巴的人，往往活得很累。&nbsp; 那么，长期拧巴的人，有哪些表现呢？ 今天，和你聊聊这个话题。 一、情绪内耗，反复纠结，自我攻击</...",
+     "source": "经济观察网",
+     "zh": "长期拧巴的人，往往有这4种表现"
+    },
+    {
+     "title": "北交所将启动市值配售规则 网上申购设1万元市值门槛",
+     "link": "https://stock.eastmoney.com/news/11215,202701013969811246.html",
+     "pubDate": "Fri, 01 Jan 2027 09:20:14 +0800",
+     "summary": "2026年最后一天，12月31日晚间，北交所发布公告称，为落实中国证监会关于促进北交所新三板一体化高质量发展的决策部署，进一步强化一二级市场联动，修订了《北京证券交易所证券发行与承销管理细则》，同时会同中国证券登记结算有限责任公司（以下简称“中国结算”）修订了《北京证券交易所股票向不特定合格投资者公开发行与承销业务实施细则》，自2026年12月31日起向社会公开征求意见。 本次两项规则的修订内容主要包括：一是调整申购、配售模式。 投资者申购新股时，需持有北交所非限售股票及经北交所认可的其他非限售股票市值（以下简称“市值”），其他非限售股票的范围由北交所另行规定。投资者参与网上申购，需持有 1万",
+     "source": "东方财富股票",
+     "zh": "北交所将启动市值配售规则 网上申购设1万元市值门槛"
+    },
+    {
+     "title": "【财经分析】德国股市DAX指数连续四年上涨 企业盈利与利率走向或影响后市",
+     "link": "https://finance.eastmoney.com/news/1354,202701013969812388.html",
+     "pubDate": "Fri, 01 Jan 2027 09:14:30 +0800",
+     "summary": "新华财经法兰克福1月1日电（记者尹亮） 德国法兰克福股市12月30日结束2026年最后一个交易日的交易，DAX指数当日上涨0.35%，收于26585.06点。2026年，DAX指数屡次刷新历史高点纪录，全年累计上涨8.55%， 连续第四年实现年度上涨 。 分析人士指出，尽管受地缘政治冲突、能源价格上涨、货币政策收紧等多重因素冲击，2026年德国股市展现出较强韧性。展望2027年，德国上市企业能否兑现较高的盈利增长预期、 人工智能 投资能否产生更广泛的经济效益以及高利率环境下市场估值如何变化，将成为影响德国股市走势的关键。 德国股市四年涨近九成 2026年多次刷新高点纪录 综合 德国多家财经媒体",
+     "source": "东方财富股票",
+     "zh": "【财经分析】德国股市DAX指数连续四年上涨 企业盈利与利率走向或影响后市"
+    },
+    {
+     "title": "分化成2026年公募关键词 绩优基金经理怎么看2027年投资主线？",
+     "link": "https://finance.eastmoney.com/news/1344,202701013969811186.html",
+     "pubDate": "Fri, 01 Jan 2027 09:14:28 +0800",
+     "summary": "整体来看，分化才是2026年的公募基金的关键字。 截至2026年12月31日，纳入统计的13222只产品中，正收益5742只，负收益则是7474只，占比56.53%，全部基金的收益均值在-6.84%。上半年排名前十的基金彼时收益均超150%，但到了年底，这些前十的产品近半回吐上半年盈利，甚至陷入年度亏损。 分化之下怎么看2027年的行情，部分绩优基金经理也亮出观点。 极致分化后关注什么？ 就当下的行情分化，2026季军基嘉实科技创新的基金经理王贵重给出自己的判断。他认为，2026年极致分化之后，2027年价值与成长或都有再平衡需求：市场风险偏好偏低或盈利验证不足时，现金流稳定、估值合理的价值红",
+     "source": "东方财富股票",
+     "zh": "分化成2026年公募关键词 绩优基金经理怎么看2027年投资主线？"
+    },
+    {
+     "title": "榜单出炉！96.93% 杨宗昌一人包揽冠亚军 五年期业绩冠军也是他",
+     "link": "https://finance.eastmoney.com/news/11158,202701013969810971.html",
+     "pubDate": "Fri, 01 Jan 2027 09:08:27 +0800",
+     "summary": "【导读】2026年度冠军基金业绩接近翻倍 2026年A股行情正式收官，基金业绩年度榜单也随之出炉。 这一年，A股先扬后挫：二季度科技主线极致单边上扬，下半年整体承压。全年沪深300指数下跌13.91%，创业板指跌幅达30.47%。上半年全市场199只主动权益基金收益翻倍，而走完全年，已无一只“翻倍基”。 在这样的市场环境中，主动权益基金年度排名出现明显分化。全市场5048只主动权益基金（按基金主代码计）2026年平均单位净值增长率为-12.12%，仅957只产品取得正收益，正收益占比为18.96%，年度回报率首尾相差166个百分点。 作为年度“重头戏”，今年主动权益年度冠军基金并无悬念，易方达",
+     "source": "东方财富股票",
+     "zh": "榜单出炉！96.93% 杨宗昌一人包揽冠亚军 五年期业绩冠军也是他"
+    },
+    {
      "title": "卢伟冰：小米汽车2026年全年交付量超过43万台",
      "link": "https://finance.eastmoney.com/news/1350,202701013969810758.html",
      "pubDate": "Fri, 01 Jan 2027 09:00:54 +0800",
      "summary": "1月1日小米集团合伙人、总裁卢伟冰在社交平台发文披露， 2026年 小米汽车 全年交付量超过43万台 ，并附上了“2026年交付量超过430000台”的官方数据图。 这一数字意味着 小米汽车 连续第二年站上40万辆关口，但对照年初雷军定下的55万辆年度目标， 完成率约为 78.2% 。 从月度节奏看，2026年交付呈前低后高走势：1月交付超3.9万台，2月至3月回落至2万台区间，4月至8月稳定在3万台上下，9月升至4万台以上，10月和11月连续两个月站上5万台。 11月单月交付51,254辆，在当月新势力阵营中排名第一 。 产能端为这一节奏提供了支撑。北京亦庄二期、三期与武汉工厂陆续投产， 四",
      "source": "东方财富股票",
      "zh": "卢伟冰：小米汽车2026年全年交付量超过43万台"
+    },
+    {
+     "title": "Why China is worried about AI’s encryption threat",
+     "link": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+     "pubDate": "Fri, 01 Jan 2027 01:00:17 GMT",
+     "summary": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
+     "source": "Financial Times",
+     "zh": "Why China is worried about AI’s encryption threat"
     },
     {
      "title": "英国重新加入欧盟教育交流与合作项目",
@@ -2050,36 +2146,12 @@ window.INDUSTRY_DATA = {
      "zh": "英国重新加入欧盟教育交流与合作项目"
     },
     {
-     "title": "横琴口岸单日出入境车流首破1.5万辆次",
-     "link": "https://finance.eastmoney.com/news/11790,202701013969810625.html",
-     "pubDate": "Fri, 01 Jan 2027 08:56:15 +0800",
-     "summary": "据珠海边检总站横琴边检站消息，2026年12月31日，横琴口岸单日出入境车流突破1.5万辆次，创下口岸启用以来单日车流的 历史新高 。 据了解，2026年以来，横琴口岸车流持续高位运行。横琴边检站数据显示，2026年全年，横琴边检站共查验出入境车辆超468万辆次，同比增长34.0%，出入境车流总量位居全国口岸第三。（大湾区之声） （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "横琴口岸单日出入境车流首破1.5万辆次"
-    },
-    {
-     "title": "轻体育带动“顺便消费”",
-     "link": "https://finance.eastmoney.com/news/1355,202701013969622863.html",
-     "pubDate": "Fri, 01 Jan 2027 08:53:54 +0800",
-     "summary": "当FISE上海站选手们在上海徐汇西岸梦中心坡道上飞舞时，这里没有检票口、没有围挡；它们与上海宝山校园里翻飞的彩绳、上海静安大宁公园罗马广场上的三人篮球，共同指向一个赛道——轻体育正在成为城市消费的新入口。它不靠大型场馆的重资产投入，而是把赛事、运动体验嵌入滨水、商圈、校园和社区，让“顺便运动”的人群成为“顺便消费”的人群。 上海东方体育评估咨询中心等单位不久前发布《都市轻体育发展白皮书》测算，2025年，我国都市轻体育市场规模约为 1.1万亿元 ，参与人群约 2.6亿人 ，行业保持12%至15%的年均增速。 流量从何而来，消费如何留下，生态怎样持续，是观察这条万亿赛道的关键。 流量因何而来 轻",
-     "source": "东方财富股票",
-     "zh": "轻体育带动“顺便消费”"
-    },
-    {
      "title": "保险公司资产负债管理新规今起实施 监管指标不达标险企可获三年过渡期",
      "link": "https://finance.eastmoney.com/news/1344,202701013969810513.html",
      "pubDate": "Fri, 01 Jan 2027 08:53:39 +0800",
      "summary": "2027年1月1日起，《保险公司资产负债管理办法》（下称《办法》）及相关配套通知正式实施。 《办法》共六章四十六条，围绕资产负债管理治理结构、政策和程序、监管指标和监测指标、监督管理等方面提出具体要求，旨在防范保险资产负债错配风险，提升保险公司资产负债管理能力，强化资产负债管理约束，维护保险业安全稳健运行。 根据《办法》，保险公司资产负债管理目标包括期限结构匹配、成本收益匹配、流动性匹配等，分别防范利率风险和再投资风险、利差损风险、流动性风险。 在监管指标方面，《办法》针对财产保险公司和人身保险公司分别设置三项和四项监管指标，并明确最低监管标准。 分别来看，财产保险公司的沉淀资金覆盖率、收入覆",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "保险公司资产负债管理新规今起实施 监管指标不达标险企可获三年过渡期"
-    },
-    {
-     "title": "继SpaceX之后 英伟达押注的太空数据中心获批 可部署8.8万颗卫星",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969810463.html",
-     "pubDate": "Fri, 01 Jan 2027 08:51:39 +0800",
-     "summary": "北京时间1月1日，据彭博社报道，美国联邦 通信 委员会（FCC）批准了由 英伟达 投资的初创公司Starcloud的太空 数据中心 建设计划， 允许其部署多达8.8万颗卫星，用于在太空中开展 人工智能 计算和数据处理 。 这是继马斯克旗下 SpaceX 之后，第二个获得美国监管机构批准的太空 数据中心 卫星网络。2026年11月， SpaceX 获准部署多达100万颗卫星，用于建设其名为Starmind的太空 数据中心 网络。 目前， 亚马逊 创始人杰夫·贝索斯旗下的蓝色起源也在申请相关许可，计划部署超过5.1万颗卫星。 与传统地面数据中心相比，太空数据中心试图利用太空中充足的 太阳能 ，缓解",
-     "source": "东方财富股票",
-     "zh": "继SpaceX之后 英伟达押注的太空数据中心获批 可部署8.8万颗卫星"
     },
     {
      "title": "2026公募业绩榜单出炉：杨宗昌包揽冠亚基 全市场六成产品亏损",
@@ -2120,30 +2192,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Trump raises tariff on Canadian cars to 35%"
-    },
-    {
-     "title": "新版医保商保目录今起落地执行 多地要求定点医院1月底前开药事会",
-     "link": "https://hk.eastmoney.com/news/11362,202701013969805942.html",
-     "pubDate": "Fri, 01 Jan 2027 07:58:16 +0800",
-     "summary": "2027年1月1日，2026版基本医保药品目录和 创新药 目录（简称“双目录”）正式落地执行，这意味着相关患者在 医院 使用目录内药品可以享受医保报销资格。 据国家医保局介绍，基本医保目录 新增107种药品，其中51个一类新药，再创 历史新高 。此次调整后，2026年版基本医保目录总数达到3331个，其中西药1935个、中成药1396个；商保 创新药 品目录新增11家企业的12种药品，其中包括全球首个实体瘤CAR-T舒瑞基奥仑赛、中国首个血友病基因治疗药物等重大 创新药 品。同时建立了商保创新药目录与基本医保目录衔接机制，2个2025年商保创新药目录品种纳入医保目录。调整后，2026年商业健康",
-     "source": "东方财富资讯",
-     "zh": "新版医保商保目录今起落地执行 多地要求定点医院1月底前开药事会"
-    },
-    {
-     "title": "汽车门把手、辅助驾驶两项强制国标今日实施 对消费者和车企意味着什么？",
-     "link": "https://stock.eastmoney.com/news/11219,202701013969758341.html",
-     "pubDate": "Fri, 01 Jan 2027 07:55:06 +0800",
-     "summary": "两项涉及 汽车 安全的新国标今日落地。 2027年1月1日，《 汽车 车门把手安全技术要求》（GB 48001—2026）和《智能网联 汽车 组合驾驶辅助系统安全要求》（GB 47955—2026） 两项汽车强制性国家标准同日实施 。 其中，车门把手标准是全球首个针对汽车门把手的安全技术标准；组合驾驶辅助标准则是我国首个针对L2级组合驾驶辅助系统的强制性国家标准。 中国汽车流通协会专家委员会委员章弘在接受澎湃新闻记者采访时表示，《汽车车门把手安全技术要求》将在成本方面对车企造成不小影响，而《智能网联汽车组合驾驶辅助系统安全要求》则将抬高整个行业准入门槛并加速行业出清。 车门把手必须有机械释放，",
-     "source": "东方财富资讯",
-     "zh": "汽车门把手、辅助驾驶两项强制国标今日实施 对消费者和车企意味着什么？"
-    },
-    {
-     "title": "新年首日 哪个板块高胜率？1月金股揭晓！",
-     "link": "https://stock.eastmoney.com/news/11134,202701013969786494.html",
-     "pubDate": "Fri, 01 Jan 2027 07:52:00 +0800",
-     "summary": "新年首个交易日的行情，是A股每年都会被讨论一次的话题。2027年首个交易日，投资者关心的核心仍是两件事：能否迎来“开门红”，哪些板块更容易走强。 沪指新年首日 开门红概率约六成 据证券时报·数据宝统计，以2000—2026年的数据为统计样本，历年1月首个交易日 沪指平均涨幅为0.14%，上涨概率约为六成 。2026年1月5日，沪指涨幅达到1.38%，创下过去十年（2017—2026年）开年首个交易日的最大涨幅。 不过将观察窗口拉长到整月，A股在1月的上涨概率有所回调，下降至52%附近。 从行业来看，2000—2026年开年首个交易日上涨概率超过65%的行业有5个，包括 通信 、 钢铁 、 轻工",
-     "source": "东方财富资讯",
-     "zh": "新年首日 哪个板块高胜率？1月金股揭晓！"
     },
     {
      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",

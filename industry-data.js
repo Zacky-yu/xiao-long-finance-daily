@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2027/1/1 18:11:38",
+ "generated_at": "2027/1/1 18:31:39",
  "recent_days": 7,
  "industries": [
   {
@@ -626,6 +626,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Geely Auto sells 262,632 cars in December, sets 2027 sales target at 3.5 million",
+     "link": "https://cnevpost.com/2027/01/01/geely-sales-dec-2026-sets-2027-sales-target/?ref=rss",
+     "pubDate": "Fri, 01 Jan 2027 10:25:53 +0000",
+     "summary": "Geely Auto's full-year 2026 sales reached 3,120,533 units, up 3.17% year-on-year, hitting a record high but falling short of its 3.45 million annual target. Read the full article on CnEVPost .",
+     "source": "CnEVPost",
+     "zh": "Geely Auto sells 262,632 cars in December, sets 2027 sales target at 3.5 million"
+    },
+    {
      "title": "BYD sells 483,860 NEVs in December, full-year 2026 sales flat",
      "link": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/?ref=rss",
      "pubDate": "Fri, 01 Jan 2027 09:30:06 +0000",
@@ -664,14 +672,6 @@ window.INDUSTRY_DATA = {
      "summary": "Nio Inc delivered 104,150 vehicles in the fourth quarter, exceeding the upper end of its previous guidance range of 101,000 to 104,000 units. Read the full article on CnEVPost .",
      "source": "CnEVPost",
      "zh": "Nio delivers 35,581 cars in December, beating Q4 guidance upper end"
-    },
-    {
-     "title": "Li Auto December deliveries fall 6% to 41,553, Q4 beats upper end of guidance",
-     "link": "https://cnevpost.com/2027/01/01/li-auto-deliveries-dec-2026/?ref=rss",
-     "pubDate": "Fri, 01 Jan 2027 03:07:04 +0000",
-     "summary": "Li Auto delivered 115,828 vehicles in the fourth quarter, exceeding the upper end of its previous guidance of 110,000 to 115,000 units. Read the full article on CnEVPost .",
-     "source": "CnEVPost",
-     "zh": "Li Auto December deliveries fall 6% to 41,553, Q4 beats upper end of guidance"
     },
     {
      "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
@@ -1562,6 +1562,46 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Dating apps turn to group events as growth slows across the industry after its pandemic-era peak; Bumble hosted ~100 events in 15 US cities in 2026 (Kieran Smith/Financial Times)",
+     "link": "https://www.techmeme.com/270101/p5#a270101p5",
+     "pubDate": "Fri, 01 Jan 2027 05:25:11 -0500",
+     "summary": "Kieran Smith / Financial Times : Dating apps turn to group events as growth slows across the industry after its pandemic-era peak; Bumble hosted ~100 events in 15 US cities in 2026 &nbsp; &mdash;&nbsp; Tinder, Bumble and Feeld are bringing singles together at gigs and socials rather than arranging o",
+     "source": "Techmeme",
+     "zh": "Dating apps turn to group events as growth slows across the industry after its pandemic-era peak; Bumble hosted ~100 events in 15 US cities in 2026 (Kieran Smith/Financial Times)"
+    },
+    {
+     "title": "“股王”21次易主、茅台笑到最后，A股2026年度图鉴",
+     "link": "https://www.huxiu.com/article/4919127.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 18:09:29 +0800",
+     "summary": "本文来自微信公众号： 华尔街见闻 ，作者：卜淑情，原文标题：《“股王”21次易主、茅台笑到最后！A股2026年度图鉴》 2026年的A股，在最后一个交易日迎来普涨，却很难用一场跨年红包行情概括全年。 这一年，市场经历了从高位冲刺到深度调整的反复拉锯。上证指数年初一度逼近4000点，5月中旬冲上4258.86点，创下十年新高，此后震荡回落；创业板指全年下跌30.47%，创近15年来最大年度跌幅。与此同时，全年成交额首次突破560万亿元，市场交投规模再创新高。 指数表现与交易热度背道而驰，成为2026年A股最鲜明的特征。 截至12月31日，全年上涨的个股仅958只，占比17.15%；超过4600只",
+     "source": "虎嗅",
+     "zh": "“股王”21次易主、茅台笑到最后，A股2026年度图鉴"
+    },
+    {
+     "title": "跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？",
+     "link": "https://www.huxiu.com/article/4919126.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 18:06:58 +0800",
+     "summary": "本文来自微信公众号： 华尔街见闻 ，作者：董静 2026年，标普500指数全年上涨6%，但这条上涨之路远非坦途。全年有八个月收跌，却仍以年度上涨收官，这在标普历史上尚属首次。 拉长时间轴来看，2026年真正主导市场的是三条主线：霍尔木兹海峡关闭引发的史上最大石油供应冲击、沃什执掌的美联储从降息转向加息，以及AI资本开支热潮撞上融资账单。 油价、美联储与AI建设争夺同一笔稀缺的美元，谁需要融资，谁就得付出代价。高盛Tony Pasquariello将其概括为一条“令人不安的真相”：盈利增长非常强劲，但市场失去了为其付费的兴趣，所有十个主要市场都出现了每股收益上升、市盈率下降的局面。摩根士丹利的M",
+     "source": "虎嗅",
+     "zh": "跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？"
+    },
+    {
+     "title": "谷歌 TPU 外售、AMD 机柜反攻：英伟达的算力霸权，终于裂了一道缝",
+     "link": "https://www.huxiu.com/article/4919123.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 18:04:58 +0800",
+     "summary": "本文来自微信公众号： 浪潮之巅开发笔记 ，作者：采微，原文标题：《谷歌 TPU 外售、AMD 机柜反攻：英伟达的算力霸权，终于裂了一道缝》 摘要 谷歌TPU外售提速、AMD凭借开放机柜反攻，英伟达的算力霸权出现裂缝。结合x86服务器CPU的历史演变，拆解三方竞争格局，以及不同买方如何在性能、价格与迁移成本之间取舍。 英伟达仍在上调营收指引，高端GPU的租金还在上涨。可就在2026年12月29日，路透社援引十余位行业高管与知情人士披露了两个动向：谷歌预计2027年在台积电等晶圆代工厂生产的自研张量处理器（TPU），数量将与英伟达大致持平；英伟达的核心大客户Meta，已同意租用谷歌与黑石集团合资企",
+     "source": "虎嗅",
+     "zh": "谷歌 TPU 外售、AMD 机柜反攻：英伟达的算力霸权，终于裂了一道缝"
+    },
+    {
+     "title": "2026年，黄金白银史诗级暴跌",
+     "link": "https://www.huxiu.com/article/4919125.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 18:04:19 +0800",
+     "summary": "本文来自微信公众号： 华尔街见闻 ，作者：董静 2026年，黄金和白银由年初的历史高位急转直下，以美元计的年度下跌金额双双创下纪录。加息预期、通胀压力、美元走强和获利资金撤离，终结了此前的涨势。 道琼斯市场数据显示，周四（2026年12月31日）收盘，Comex黄金2026全年下跌17.13%，报3584.70美元/盎司，创2013年以来最大年度跌幅。Comex白银全年重挫39.48%，报42.442美元，跌幅为1981年以来最大。 两大贵金属2026年最后一个交易日反弹，黄金结算价上涨1.82%，白银上涨5.38%，均结束三连跌。在美国宣布对精炼铜加征进口关税后，金属市场整体走高。 市场焦点",
+     "source": "虎嗅",
+     "zh": "2026年，黄金白银史诗级暴跌"
+    },
+    {
      "title": "打响公版大战：“推理女王”阿加莎《无人生还》《东方快车谋杀案》等作品今日起进入中国大陆公版领域，40 余家出版机构争相入局",
      "link": "https://www.ithome.com/1/050/800.htm",
      "pubDate": "Fri, 01 Jan 2027 10:04:05 GMT",
@@ -1610,38 +1650,6 @@ window.INDUSTRY_DATA = {
      "zh": "融资热、产业冷，固态电池“2027年量产”恐难兑现"
     },
     {
-     "title": "又一所“医学院”来了，北京高校牵手三甲医院",
-     "link": "https://www.huxiu.com/article/4919119.html?f=rss",
-     "pubDate": "Fri, 01 Jan 2027 17:50:39 +0800",
-     "summary": "本文来自微信公众号： 医学界 ，责编：汪航，作者：科学·专业·善良 从联合科研到携手办学，越来越多的理工科高校跨界涉足医学教育。这一次，中日友好医院和北京信息科技大学也合作了。 又一所以工科见长的北京市属高校，办起了“医学院”。 2026年12月20日，北京市朝阳区人民政府、北京信息科技大学和中日友好医院签署战略合作协议。由北京信息科技大学与中日友好医院共建的智能医学工程学院（智能工程医学院）同日揭牌。 据中日友好医院介绍，新学院将以研究生培养为主，拟从2027级起开展联合培养。届时，研究生将由高校教师和医院导师共同指导，围绕智能医疗装备、医学人工智能等领域开展研究与实践。 近年来，从北京理工",
-     "source": "虎嗅",
-     "zh": "又一所“医学院”来了，北京高校牵手三甲医院"
-    },
-    {
-     "title": "大疆与拓竹，竞业罗生门",
-     "link": "https://www.huxiu.com/article/4919116.html?f=rss",
-     "pubDate": "Fri, 01 Jan 2027 17:49:20 +0800",
-     "summary": "本文来自微信公众号： 字母榜 ，作者：思博 “签了字拿了钱就要如何如何，你给他们不签字的选项了吗？”一句直击职场人神经的反问，让拓竹科技CEO陶冶在知乎上的一篇回答迅速引发关注。 回答里，他晒出了自己早年在大疆工作时签署的一份竞业协议——名单上密密麻麻列着202家企业。 这场风波的导火索，是大疆与三名跳槽至拓竹的前员工之间的竞业仲裁裁决。 12月28日，这三起劳动仲裁的结果流出，大疆的核心请求获得仲裁委支持。 消息传出后，拓竹迅速发布内部声明回应，称相关员工面临一两百万元的违约金，三人计划进一步提起诉讼，拓竹将为其提供法律援助并承担相应的经济负担。 从三起仲裁结果，到公司内部信，再到CEO亲自",
-     "source": "虎嗅",
-     "zh": "大疆与拓竹，竞业罗生门"
-    },
-    {
-     "title": "2027，AI上市潮和泡沫大破裂，会同时到来吗？",
-     "link": "https://www.huxiu.com/article/4919117.html?f=rss",
-     "pubDate": "Fri, 01 Jan 2027 17:47:12 +0800",
-     "summary": "本文来自微信公众号： 字母榜 ，作者：袁心玥 2027年，人类或许将迎来史上最大规模的科技企业上市潮，也可能迎来史上最严重的一场科技泡沫破裂。 在刚刚过去的2026年，全球最大规模IPO的纪录被接连刷新了两次。 6月12日，已经将xAI收入麾下的SpaceX登陆纳斯达克，最终IPO规模达到862.5亿美元，接近此前纪录保持者、全球石油巨头沙特阿美的三倍。仅仅五个月后，11月19日，Anthropic登陆纳斯达克，以约935亿美元的IPO规模取而代之。 而在它们身后，还有一支更加庞大的上市队伍。 据媒体报道，DeepSeek最早可能在明年春节前递交上市申请，以2500亿美元的目标估值冲击上海科创",
-     "source": "虎嗅",
-     "zh": "2027，AI上市潮和泡沫大破裂，会同时到来吗？"
-    },
-    {
-     "title": "复盘2026，快消行业十大关键词",
-     "link": "https://www.huxiu.com/article/4919113.html?f=rss",
-     "pubDate": "Fri, 01 Jan 2027 17:39:49 +0800",
-     "summary": "本文来自微信公众号： 新经销 ，作者：冯瑶 如果只看行业数据，2026年的快消市场，似乎没有太大的变化。 贝恩与纽锐拓消费者指数联合发布的《2026年中国购物者报告，系列二》显示，今年前三季度，中国城镇快消品销量增长1.5%，平均售价下降1.4%，销售额仅增长0.1%。 但对身处其中的快消人来说，这一年的变化一点也不少。 做了十几年电商的互联网巨头，开始在全国各地抢铺开超市；靠卖零食分走传统超市生意的量贩零食店，如今也卖起了蔬菜、鸡蛋和粮油…… 回望2026年，「新经销」结合一年来的市场走访和行业观察，梳理了十个关键词，与大家一起回顾这一年的中国快消行业。 价格倒挂 2026年，快消行业出现了",
-     "source": "虎嗅",
-     "zh": "复盘2026，快消行业十大关键词"
-    },
-    {
      "title": "中国移动拟采购 1.1 万张阿里平头哥加速卡，自筹资金加码 AI 服务器",
      "link": "https://www.ithome.com/1/050/796.htm",
      "pubDate": "Fri, 01 Jan 2027 09:36:56 GMT",
@@ -1656,6 +1664,14 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 1 月 1 日消息，吉利汽车集团 2026 年全年累计销量 3120533 辆创历史新高，同比增长 3%；同期海外出口累计 1080242 辆，同比增长 157%；新能源累计销量 1959603 辆，同比增长 16%，两项均创历史新高。 另外，吉利汽车集团 2027 年度销量目标为 350 万辆，较 2026 年实际销量高出约 38 万辆。 吉利汽车 2026 年的年度销量目标为 345 万辆，同比增长约 14%。上半年完成 142.3 万辆后，下半年未能追回节奏，全年落定 312 万辆，完成率约 90.4%。 分品牌看，吉利银河品牌 2026 年累计销量 1340244 辆，同比增",
      "source": "IT之家",
      "zh": "吉利汽车集团 2026 年销量 312 万辆创历史新高，海外出口暴涨 157%"
+    },
+    {
+     "title": "Welp, my thesis problem is probably solved now",
+     "link": "https://juliptic.github.io/posts/2026/12/welp/",
+     "pubDate": "Fri, 01 Jan 2027 09:35:36 +0000",
+     "summary": "Article URL: https://juliptic.github.io/posts/2026/12/welp/ Comments URL: https://news.ycombinator.com/item?id=51144680 Points: 9 # Comments: 6",
+     "source": "Hacker News",
+     "zh": "Welp, my thesis problem is probably solved now"
     },
     {
      "title": "从「中国科技大航海」到「智能涌现·价值考验」",
@@ -1677,7 +1693,7 @@ window.INDUSTRY_DATA = {
      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
      "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
      "pubDate": "Fri, 01 Jan 2027 08:13:18 +0000",
-     "summary": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 41 # Comments: 8",
+     "summary": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 45 # Comments: 11",
      "source": "Hacker News",
      "zh": "A toy phone sold on Amazon had a hidden program in it to check in and send texts"
     },
@@ -1741,7 +1757,7 @@ window.INDUSTRY_DATA = {
      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
      "link": "https://github.com/openai/codex/issues/71902",
      "pubDate": "Fri, 01 Jan 2027 07:21:10 +0000",
-     "summary": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 250 # Comments: 63",
+     "summary": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 278 # Comments: 67",
      "source": "Hacker News",
      "zh": "Codex Desktop sends raw Git diffs to analytics with analytics disabled"
     },
@@ -1754,6 +1770,14 @@ window.INDUSTRY_DATA = {
      "zh": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)"
     },
     {
+     "title": "造车新势力晒2026年成绩单，集体押注新一年海外市场增长",
+     "link": "https://www.tmtpost.com/8260083.html",
+     "pubDate": "Fri, 01 Jan 2027 14:39:11 +0800",
+     "summary": "造车新势力晒2026年成绩单，集体押注新一年海外市场增长",
+     "source": "钛媒体",
+     "zh": "造车新势力晒2026年成绩单，集体押注新一年海外市场增长"
+    },
+    {
      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
      "link": "https://henrygetz.github.io/PhotoBomb3D/",
      "pubDate": "Fri, 01 Jan 2027 06:00:27 +0000",
@@ -1762,20 +1786,12 @@ window.INDUSTRY_DATA = {
      "zh": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube"
     },
     {
-     "title": "50% Off DoorDash Promo Code | January 2027",
-     "link": "https://www.wired.com/story/doordash-promo-code/",
+     "title": "Columbia Promo Codes: 15% Off | January 2027",
+     "link": "https://www.wired.com/story/columbia-promo-code/",
      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000",
-     "summary": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
+     "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
      "source": "WIRED",
-     "zh": "50% Off DoorDash Promo Code | January 2027"
-    },
-    {
-     "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
-     "link": "https://www.wired.com/story/home-depot-promo-code/",
-     "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000",
-     "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.",
-     "source": "WIRED",
-     "zh": "Top Home Depot Promo Codes: 30% Off in January 2027"
+     "zh": "Columbia Promo Codes: 15% Off | January 2027"
     },
     {
      "title": "Peacock Promo Codes: 40% Off January 2027",
@@ -1784,22 +1800,6 @@ window.INDUSTRY_DATA = {
      "summary": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
      "source": "WIRED",
      "zh": "Peacock Promo Codes: 40% Off January 2027"
-    },
-    {
-     "title": "TurboTax Full Service Coupons This January 2027",
-     "link": "https://www.wired.com/story/turbotax-coupon/",
-     "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000",
-     "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
-     "source": "WIRED",
-     "zh": "TurboTax Full Service Coupons This January 2027"
-    },
-    {
-     "title": "Disney Plus Discount Codes: 52% Off January 2027",
-     "link": "https://www.wired.com/story/disney-plus-discounts/",
-     "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000",
-     "summary": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
-     "source": "WIRED",
-     "zh": "Disney Plus Discount Codes: 52% Off January 2027"
     }
    ]
   },
@@ -2082,6 +2082,14 @@ window.INDUSTRY_DATA = {
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "Anthropic致歉，承认隐私保护和反欺诈失误",
+     "link": "http://www.eeo.com.cn/2027/0101/1149322.shtml",
+     "pubDate": "Fri, 01 Jan 2027 18:26:11 +0800",
+     "summary": "据财联社报道，Anthropic首席技术官Rahul Patil就公司近期披露的两起用户隐私事件公开发文道歉，承认在隐私保护和反欺诈系统方面存在失误，并承诺在未来数周内采取一系列整改措施。 他坦言，公司未能达到应有标准：过去一周披露了两起隐私事件，而用户很可能在收到公司直接通报之前已从其他渠道获悉，且公司在沟通上“太慢了”。为此，他列出了接下来几天到几周内用户可以期待的举措：公司将公布一套原则，明确公司在用户...",
+     "source": "经济观察网",
+     "zh": "Anthropic致歉，承认隐私保护和反欺诈失误"
+    },
+    {
      "title": "NIO December deliveries rise 3.7% M/M, full-year total climbs 24.1%",
      "link": "https://seekingalpha.com/news/4687943-nio-december-deliveries-rise-37-mm-full-year-total-climbs-241?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 01 Jan 2027 04:53:12 -0500",
@@ -2146,30 +2154,6 @@ window.INDUSTRY_DATA = {
      "zh": "Gucci母公司一年扔掉15.7万件包和鞋，宁可销毁也不打折"
     },
     {
-     "title": "白宫超级智能协议落地 美头部AI企业引入第三方监管机构 OpenAI、Anthropic、Meta在列",
-     "link": "https://stock.eastmoney.com/news/1416,202701013969859632.html",
-     "pubDate": "Fri, 01 Jan 2027 17:09:00 +0800",
-     "summary": "据Semafor报道，当地时间周四，美国国家情报总监杰伊克莱顿（Jay Clayton）透露，OpenAI、 Anthropic 、Meta等头部科技企业，已经聘请第三方独立机构开展AI安全监督。这是它们今年早些时候与白宫签署一份非约束性协议的配套举措。 作为白宫《超级智能协议》签署方，这些企业还按要求设立了内部安全保障团队，并成立独立的董事会层级委员会，监督内部管控机制，在12月31日的截止日前完成相关安排。 谷歌、 SpaceX 、 英伟达 ，以及后续加入的 亚马逊 、 微软 等企业代表，同样签署了这份协议。 报道称，在截止日前搭建完外部监督机制，有助于美国政府传递一个信号： AI企业可以",
-     "source": "东方财富资讯",
-     "zh": "白宫超级智能协议落地 美头部AI企业引入第三方监管机构 OpenAI、Anthropic、Meta在列"
-    },
-    {
-     "title": "存储巨头押注下一代光刻技术 计划明年将High-NA EUV导入DRAM量产",
-     "link": "https://finance.eastmoney.com/news/1355,202701013969859294.html",
-     "pubDate": "Fri, 01 Jan 2027 17:05:44 +0800",
-     "summary": "头部存储厂正押注下一代光刻技术。 据朝鲜日报（ChosunBiz）援引业内人士消息， 三星预计将在2027至2028年追加采购2至3台高数值孔径极紫外（High-NA EUV） 光刻机 ，设备采购总额预估在1.1万亿至1.65万亿韩元 。三星此前已在京畿道华城园区引入一台研发机型， 规划完成工艺、良率与生产效率验证后，在2028年成为全球首家将该设备导入DRAM量产线的芯片制造商 。 与此同时，据TheElec报道，三星的竞争对手 SK海力士 也设定了2028年将High-NA EUV导入DRAM量产的目标 。2025年9月，该公司宣布，已在韩国利川M16晶圆厂安装 阿斯麦 （ASML）量产级",
-     "source": "东方财富资讯",
-     "zh": "存储巨头押注下一代光刻技术 计划明年将High-NA EUV导入DRAM量产"
-    },
-    {
-     "title": "12家券商发布1月金股：两家热门网安企业上榜 家电龙头最受青睐",
-     "link": "https://stock.eastmoney.com/news/11134,202701013969859144.html",
-     "pubDate": "Fri, 01 Jan 2027 17:01:09 +0800",
-     "summary": "岁末年初，已有 申万宏源 、平安证券、 中信建投 、 国信证券 等12家券商发布1月金股。从发布的个股数量看， 美的集团 获得4家券商青睐 （ 申万宏源 、 太平洋 证券、 西部证券 、爱建证券）， 贵州茅台 、 桐昆股份 、 深信服 、 海螺水泥 、 吉利汽车 、 海康威视 、 中航沈飞 、 北方华创 、 山西汾酒 、 恒立液压 、锦江饭店、 石头科技 分别获两家券商推荐。 美的集团 股价2026年全年上涨27.45%，并触及 历史新高 。业绩上，2026年前三季度，公司实现营收3690.87亿元，同比+1.20%，实现归母净利润413.93亿元，同比+9.27%，扣非归母净利润为287.8",
-     "source": "东方财富资讯",
-     "zh": "12家券商发布1月金股：两家热门网安企业上榜 家电龙头最受青睐"
-    },
-    {
      "title": "SmartStop Self Storage REIT declares $0.1333 dividend",
      "link": "https://seekingalpha.com/news/4687942-smartstop-self-storage-reit-declares-01333-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 01 Jan 2027 03:58:26 -0500",
@@ -2210,22 +2194,6 @@ window.INDUSTRY_DATA = {
      "zh": "Neuberger Real Estate Secs Inc Fund Inc. declares $0.0312 dividend"
     },
     {
-     "title": "人形机器人商业化进阶：文旅投放加码 工业应用闯关",
-     "link": "https://stock.eastmoney.com/news/11134,202701013969853277.html",
-     "pubDate": "Fri, 01 Jan 2027 16:47:55 +0800",
-     "summary": "为满足高峰时段每15分钟一场的比赛需求，长隆乐园一处 机器人 障碍赛点位将设备增加到三台轮值；在汽配工厂， 机器人 则需要适应柔性片材、壳体等不同工件，验证上下料能力。真实业务中的客流、工件和生产节拍，正在影响 机器人 的配置与应用进度。 智元联合创始人、联席总裁熊彦近日接受财联社记者采访时表示，长隆项目开园首周补充投放50多台 机器人 ，追加的直接依据是游客参与意愿和点位服务需求。工业领域，智元披露与 龙旗科技 的合作已出现 跨产线、跨工序和跨机型复购 ；宇树科技（688836.SH）公布的汽配上下料项目则仍处于阶段性试点。 不同项目的推进阶段，也反映出客户需求的差异。宇树科技相关人士向财联",
-     "source": "东方财富资讯",
-     "zh": "人形机器人商业化进阶：文旅投放加码 工业应用闯关"
-    },
-    {
-     "title": "刚刚 利好来了！芯片大消息 韩国2026年12月芯片出口额同比暴增258.5%",
-     "link": "https://finance.eastmoney.com/news/1360,202701013969851179.html",
-     "pubDate": "Fri, 01 Jan 2027 16:44:20 +0800",
-     "summary": "【导读】芯片的好消息 大家好啊，2027年的第一天，简单关注一下芯片的好消息。 去年，韩国出口额 逼近1.2万亿美元 ，创下历史最高纪录；成为继美国、德国和中国之后， 全球第四个加入“出口万亿美元俱乐部”的国家 。预计全年出口额也将位居全球第四。 1月1日，数据显示，韩国去年12月出口延续强劲增长，主要受到全球 半导体 需求的推动， 人工智能 投资热潮带来的增长势头几乎没有减弱迹象。 韩国关税厅周五公布的数据显示，经工作日因素调整后，去年12月出口额 同比增长103.3% ，高于11月修正后的100.3%。12月出口总额达到1413亿美元。自2025年6月以来，韩国出口每个月都实现了同比增长。",
-     "source": "东方财富资讯",
-     "zh": "刚刚 利好来了！芯片大消息 韩国2026年12月芯片出口额同比暴增258.5%"
-    },
-    {
      "title": "从“开门红”到“关门黑”！AI交易退潮，对冲基金或迎2022年以来最差年份",
      "link": "https://wallstreetcn.com/articles/3789372",
      "pubDate": "Fri, 01 Jan 2027 16:29:22 +0800",
@@ -2245,7 +2213,7 @@ window.INDUSTRY_DATA = {
      "title": "全球主权基金2026年减配美国，加码亚洲市场，对华投资翻四倍",
      "link": "https://wallstreetcn.com/articles/3789373",
      "pubDate": "Fri, 01 Jan 2027 16:25:15 +0800",
-     "summary": "全球主权主权财富基金及国有投资者的投向在2026年明显调整： 投向美国的资金大幅回落，对中国的投资增至上年的四倍，亚洲其他市场和人工智能（AI）领域同步升温。 根据Global SWF周五（1月1日）发布的年度报告，主权财富基金及其他国有投资者2026年向美国投入 1070亿美元 ，占全部投资额的 35% ，低于2025年创纪录的1320亿美元和48%。美国仍是这类资金的最大投资目的地。 亚洲市场吸引力上升。 对中国（含香港）的投资增至200亿美元，为上年的四倍 ；亚太发达市场获得的资金较2025年增长 42% 。包括AI在内的科技投资增至 623亿美元 ，占国有投资者投资总额的五分之一。 整",
+     "summary": "全球主权财富基金及国有投资者的投向在2026年明显调整： 投向美国的资金大幅回落，对中国的投资增至上年的四倍，亚洲其他市场和人工智能（AI）领域同步升温。 根据Global SWF周五（1月1日）发布的年度报告，主权财富基金及其他国有投资者2026年向美国投入 1070亿美元 ，占全部投资额的 35% ，低于2025年创纪录的1320亿美元和48%。美国仍是这类资金的最大投资目的地。 亚洲市场吸引力上升。 对中国（含香港）的投资增至200亿美元，为上年的四倍 ；亚太发达市场获得的资金较2025年增长 42% 。包括AI在内的科技投资增至 623亿美元 ，占国有投资者投资总额的五分之一。 整体投",
      "source": "华尔街见闻",
      "zh": "全球主权基金2026年减配美国，加码亚洲市场，对华投资翻四倍"
     },
@@ -2256,14 +2224,6 @@ window.INDUSTRY_DATA = {
      "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
      "source": "CNBC",
      "zh": "Will the Iran war end in 2027? Why experts see a prolonged standoff"
-    },
-    {
-     "title": "楼市新信号！北京、上海，二手房成交创近五年新高",
-     "link": "https://money.eastmoney.com/news/11261,202701013969845715.html",
-     "pubDate": "Fri, 01 Jan 2027 15:58:00 +0800",
-     "summary": "最新数据显示，京沪两地2026年二手房成交规模 创近五年新高 。 一线城市 房地产 市场正加快复苏。 上海方面，安居客上海统计显示，2026年上海二手房累计网签 29.24万套 （含商业），比2025年多卖3.8万套，同比增长约15%，创下近5年来新高。其中，12月单月二手房成交约2.42万套（含商业），已 连续10个月突破2.3万套 、连续3个月突破2.4万套。房价方面，国家统计局数据显示，自2026年2月以来，上海二手房价连续多月环比上涨，并在同年9月首次实现同比回升，到11月同比涨幅扩大至3.3%。 北京方面，据北京链家研究院数据统计，2026年12月，北京市二手住宅网签量为1.55万套",
-     "source": "东方财富资讯",
-     "zh": "楼市新信号！北京、上海，二手房成交创近五年新高"
     },
     {
      "title": "原研退场、国产接棒，20个药品注册证书注销",
@@ -2290,12 +2250,52 @@ window.INDUSTRY_DATA = {
      "zh": "心理观察｜从“无限责任”到“课题分离”：原子化时代的亲子围城"
     },
     {
-     "title": "首年跳水、三年筑底 , 新能源二手车何去何从",
-     "link": "http://www.eeo.com.cn/2027/0101/1149097.shtml",
-     "pubDate": "Fri, 01 Jan 2027 15:44:25 +0800",
-     "summary": "在新车市场的价格战愈演愈烈的同时，一个更醒目的价格洼地正在二手车市场形成。",
-     "source": "经济观察网",
-     "zh": "首年跳水、三年筑底 , 新能源二手车何去何从"
+     "title": "2026年，金银史诗级暴跌",
+     "link": "https://wallstreetcn.com/articles/3789370",
+     "pubDate": "Fri, 01 Jan 2027 15:20:46 +0800",
+     "summary": "2026年，黄金和白银由年初的历史高位急转直下， 以美元计的年度下跌金额双双创下纪录 。 加息预期、通胀压力、美元走强和获利资金撤离 ，终结了此前的涨势 。 道琼斯市场数据显示，周四（2026年12月31日）收盘， Comex黄金2026全年下跌17.13%，报3584.70美元/盎司 ，创2013年以来最大年度跌幅。 Comex白银全年重挫39.48%，报42.442美元 ，跌幅为1981年以来最大。 两大贵金属2026年最后一个交易日反弹，黄金结算价上涨1.82%，白银上涨5.38%，均结束三连跌。在美国宣布对精炼铜加征进口关税后，金属市场整体走高。 市场焦点已转向2027年。 美联储20",
+     "source": "华尔街见闻",
+     "zh": "2026年，金银史诗级暴跌"
+    },
+    {
+     "title": "马斯克Grok 5发布，2.9万个智能体重建曼哈顿，科技投资人：Grok已跻身\"AI四强\"",
+     "link": "https://wallstreetcn.com/articles/3789368",
+     "pubDate": "Fri, 01 Jan 2027 13:49:22 +0800",
+     "summary": "让AI写一个小游戏，已经不是什么稀奇事了。但如果让它把整个曼哈顿搬进电脑里呢？马斯克的Grok 5交出了一份这样的作业。 当地时间12月31日，马斯克旗下SpaceX超级智能部门（SpaceXSI）正式发布新一代旗舰模型Grok 5 Beta。 这款被官方定义为专为编程、工程和知识工作打造的旗舰模型，在多项核心指标上实现了惊人的跨越式增长。 在SpaceX公布的测试中，Grok 5在模拟SpaceX可重复使用火箭研发问题的导航与控制测试中取得94.8%的成绩，远高于上一代Grok 4.7的33.1%。 第三方评测机构Artificial Analysis公布的数据同样显示， Grok 5的综合",
+     "source": "华尔街见闻",
+     "zh": "马斯克Grok 5发布，2.9万个智能体重建曼哈顿，科技投资人：Grok已跻身\"AI四强\""
+    },
+    {
+     "title": "韩国12月出口翻倍，芯片贡献近四分之三增量",
+     "link": "https://wallstreetcn.com/articles/3789369",
+     "pubDate": "Fri, 01 Jan 2027 13:30:53 +0800",
+     "summary": "AI基础设施投资热潮推动韩国出口升至单月历史新高，半导体是最主要的增长来源，贸易顺差首次突破600亿美元。 韩国1月1日（周五）公布的数据显示，2026年 12月出口额同比增长103.3%，达到1413亿美元 。其中， 半导体出口增长约258%，至744.5亿美元 。据测算，芯片贡献了当月出口同比增量的近四分之三。 强劲出口为韩国创纪录的一年收官。 2026年全年出口增长68.2%，达到1.19万亿美元 ，半导体约占45%。韩国央行已将 2027年经济增长预期从2.9%大幅上调至4.1% ，理由是芯片热潮带动的出口和投资持续强劲。 前景能否延续，部分取决于AI投资热潮的持续性。 市场对数据中心",
+     "source": "华尔街见闻",
+     "zh": "韩国12月出口翻倍，芯片贡献近四分之三增量"
+    },
+    {
+     "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+     "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+     "pubDate": "Fri, 01 Jan 2027 05:01:01 GMT",
+     "summary": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+     "source": "CNBC",
+     "zh": "The strongest El Niño in decades is set to push up shipping and food prices in 2027"
+    },
+    {
+     "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
+     "link": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+     "pubDate": "Fri, 01 Jan 2027 05:00:19 GMT",
+     "summary": "Survey shows economists believe younger workers are vulnerable, and AI over-investment and cyber attacks pose risks to global growth",
+     "source": "Financial Times",
+     "zh": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds"
+    },
+    {
+     "title": "Did we misread the youth mental health crisis?",
+     "link": "https://www.ft.com/content/c5fcd454-3558-4c20-998f-03db45ed1fd8?syn-25a6b1a6=1",
+     "pubDate": "Fri, 01 Jan 2027 05:00:19 GMT",
+     "summary": "Shifts in norms around discussing and interpreting mental health make trends in prevalence hard to unpick",
+     "source": "Financial Times",
+     "zh": "Did we misread the youth mental health crisis?"
     }
    ]
   },

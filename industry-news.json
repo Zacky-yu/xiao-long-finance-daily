@@ -1,5 +1,5 @@
 {
- "generated_at": "2027/1/2 04:57:06",
+ "generated_at": "2027/1/2 06:23:29",
  "recent_days": 7,
  "industries": [
   {
@@ -777,6 +777,22 @@
    "total": 9,
    "items": [
     {
+     "title": "Democrats Prepare to Challenge Trump’s Grip on US Foreign Policy",
+     "link": "https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html",
+     "pubDate": "Fri, 01 Jan 2027 16:00:00 -0600",
+     "summary": "When the 120th US Congress is sworn in on January 3, Democrats will take control of both chambers with their largest House majority in decades and their largest Senate majority since 2009, opening a new front in Washington's increasingly contentious debate over President Donald Trump's foreign and d",
+     "source": "OilPrice",
+     "zh": "Democrats Prepare to Challenge Trump’s Grip on US Foreign Policy"
+    },
+    {
+     "title": "Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage",
+     "link": "https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage/",
+     "pubDate": "Fri, 01 Jan 2027 21:30:18 +0000",
+     "summary": "XIAMEN, China — According to the Energy Storage Inverter (PCS) Report 2026 published by S&P Global Energy, Kehua Tech ranks No. 1 in global PCS (>750 kW) shipments among Chinese brands and No. 2 globally. This recognition highlights its strong position in utility-scale energy storage, backed by deca",
+     "source": "CleanTechnica",
+     "zh": "Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage"
+    },
+    {
      "title": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance",
      "link": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html",
      "pubDate": "Fri, 01 Jan 2027 12:00:00 -0600",
@@ -889,14 +905,6 @@
      "zh": "Trump & Congress Ban Chinese Cars in USA"
     },
     {
-     "title": "Sans AI Type Face Is AI Resistant",
-     "link": "https://cleantechnica.com/2026/12/31/sans-ai-type-face-is-ai-resistant/",
-     "pubDate": "Thu, 31 Dec 2026 19:08:05 +0000",
-     "summary": "AI is eating our brains — and everything else that makes humans the strange and mysterious creatures we are! As you read this, the US National Security Agency is warning everyone who will listen that artificial intelligence will soon be able to break virtually all the computer encryption systems tha",
-     "source": "CleanTechnica",
-     "zh": "Sans AI Type Face Is AI Resistant"
-    },
-    {
      "title": "Central Asia Courts Global Investors as Its Energy Crisis Deepens",
      "link": "https://oilprice.com/Energy/Energy-General/Central-Asia-Courts-Global-Investors-as-Its-Energy-Crisis-Deepens.html",
      "pubDate": "Thu, 31 Dec 2026 10:00:00 -0600",
@@ -919,14 +927,6 @@
      "summary": "Oil traders had several reasons to put a war premium into crude this week. Until Thursday, they had even more reason to take it back out. The U.S. strike on Cuba briefly brought in buyers, tanker attacks kept the Strait of Hormuz in focus, and Yemen’s Houthis claimed new strikes on Saudi energy faci",
      "source": "OilPrice",
      "zh": "Oil’s War Premium Returns With a Vengeance"
-    },
-    {
-     "title": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear",
-     "link": "https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html",
-     "pubDate": "Thu, 31 Dec 2026 04:36:51 -0600",
-     "summary": "Two key elements form the core view of the leadership of the ‘Five Eyes’ security collective (U.S., Great Britain, Canada, Australia and New Zealand) and the European Union (EU) of 27 member states regarding Russia. First, that the weak collective security response to Russia’s invasion of the indepe",
-     "source": "OilPrice",
-     "zh": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear"
     },
     {
      "title": "The PV Review, 2026: Insolvency, inflexibility and IPPs define the year for Europe’s solar developers",
@@ -1561,6 +1561,38 @@
    "total": 18,
    "items": [
     {
+     "title": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)",
+     "link": "https://www.techmeme.com/270101/p14#a270101p14",
+     "pubDate": "Fri, 01 Jan 2027 17:10:01 -0500",
+     "summary": "Todd Bishop / GeekWire : PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding &nbsp; &mdash;&nbsp; Blue Origin's $10 billion funding round was the largest venture capital deal in the world in the",
+     "source": "Techmeme",
+     "zh": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)"
+    },
+    {
+     "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+     "link": "https://www.heliosinc.ai/engineer",
+     "pubDate": "Fri, 01 Jan 2027 21:00:50 +0000",
+     "summary": "Article URL: https://www.heliosinc.ai/engineer Comments URL: https://news.ycombinator.com/item?id=51152127 Points: 0 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Helios (YC F26) Is Hiring a Founding Engineer in Boston"
+    },
+    {
+     "title": "Detecting speech without AI in just 18 KiB of C",
+     "link": "https://arxiv.org/abs/2612.49265",
+     "pubDate": "Fri, 01 Jan 2027 20:54:03 +0000",
+     "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 39 # Comments: 7",
+     "source": "Hacker News",
+     "zh": "Detecting speech without AI in just 18 KiB of C"
+    },
+    {
+     "title": "Show HN: Math Skill Trees",
+     "link": "https://mathy.game/skill-trees",
+     "pubDate": "Fri, 01 Jan 2027 20:53:05 +0000",
+     "summary": "Article URL: https://mathy.game/skill-trees Comments URL: https://news.ycombinator.com/item?id=51152027 Points: 12 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Show HN: Math Skill Trees"
+    },
+    {
      "title": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)",
      "link": "https://www.techmeme.com/270101/p13#a270101p13",
      "pubDate": "Fri, 01 Jan 2027 15:45:45 -0500",
@@ -1569,20 +1601,20 @@
      "zh": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)"
     },
     {
+     "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+     "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+     "pubDate": "Fri, 01 Jan 2027 20:14:16 +0000",
+     "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 63 # Comments: 13",
+     "source": "Hacker News",
+     "zh": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader"
+    },
+    {
      "title": "Fil-C's Legacy Capability Models",
      "link": "https://fil-c.org/legacy_capability_models",
      "pubDate": "Fri, 01 Jan 2027 20:03:12 +0000",
-     "summary": "Article URL: https://fil-c.org/legacy_capability_models Comments URL: https://news.ycombinator.com/item?id=51151467 Points: 15 # Comments: 1",
+     "summary": "Article URL: https://fil-c.org/legacy_capability_models Comments URL: https://news.ycombinator.com/item?id=51151467 Points: 39 # Comments: 2",
      "source": "Hacker News",
      "zh": "Fil-C's Legacy Capability Models"
-    },
-    {
-     "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
-     "link": "https://news.ycombinator.com/item?id=51150910",
-     "pubDate": "Fri, 01 Jan 2027 19:22:16 +0000",
-     "summary": "I run a small checkout platform. Businesses use it to sell tickets, memberships and products. Every store on our platform has their own subdomain. On January 1 at 16:58 UTC, Cloudflare, our registrar, put our domain on clientHold, removing it from DNS. This caused every store, every embedded checkou",
-     "source": "Hacker News",
-     "zh": "Tell HN: Cloudflare took our platform offline over one customer's phishing"
     },
     {
      "title": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids&apos; feeds in New York (The Verge)",
@@ -1601,20 +1633,12 @@
      "zh": "Exotic quantum vortexes can be modeled with soap bubbles"
     },
     {
-     "title": "Tell HN: Travis CI shutting down by July 2027",
-     "link": "https://news.ycombinator.com/item?id=51150413",
-     "pubDate": "Fri, 01 Jan 2027 18:48:35 +0000",
-     "summary": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive lands",
+     "title": "2026 Letter",
+     "link": "https://danwang.co/2026-letter/",
+     "pubDate": "Fri, 01 Jan 2027 18:57:19 +0000",
+     "summary": "Article URL: https://danwang.co/2026-letter/ Comments URL: https://news.ycombinator.com/item?id=51150548 Points: 16 # Comments: 2",
      "source": "Hacker News",
-     "zh": "Tell HN: Travis CI shutting down by July 2027"
-    },
-    {
-     "title": "OoOpsie: A new project from Matt Godbolt",
-     "link": "https://ooopsie.dev/#program=sum-array",
-     "pubDate": "Fri, 01 Jan 2027 18:32:25 +0000",
-     "summary": "Article URL: https://ooopsie.dev/#program=sum-array Comments URL: https://news.ycombinator.com/item?id=51150192 Points: 208 # Comments: 50",
-     "source": "Hacker News",
-     "zh": "OoOpsie: A new project from Matt Godbolt"
+     "zh": "2026 Letter"
     },
     {
      "title": "AI notetaking startup Plaud says an unauthorized actor accessed some customers&apos; recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 (Cheyenne MacDonald/Engadget)",
@@ -1633,28 +1657,12 @@
      "zh": "算力美元：美元霸权的新形态，私人信用的新风险"
     },
     {
-     "title": "SpaceX takes ownership of all inputs to Grok",
-     "link": "https://twitter.com/Senerman/status/2138786177440219534",
-     "pubDate": "Fri, 01 Jan 2027 17:37:41 +0000",
-     "summary": "Article URL: https://twitter.com/Senerman/status/2138786177440219534 Comments URL: https://news.ycombinator.com/item?id=51149357 Points: 150 # Comments: 33",
-     "source": "Hacker News",
-     "zh": "SpaceX takes ownership of all inputs to Grok"
-    },
-    {
      "title": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)",
      "link": "https://www.techmeme.com/270101/p10#a270101p10",
      "pubDate": "Fri, 01 Jan 2027 12:35:01 -0500",
      "summary": "Claude Support : Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases &nbsp; &mdash;&nbsp; We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a ven",
      "source": "Techmeme",
      "zh": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)"
-    },
-    {
-     "title": "TRELLIS.3",
-     "link": "https://microsoft.github.io/TRELLIS.3/",
-     "pubDate": "Fri, 01 Jan 2027 17:06:58 +0000",
-     "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 372 # Comments: 126",
-     "source": "Hacker News",
-     "zh": "TRELLIS.3"
     },
     {
      "title": "Bacterial debris can reset cells' internal clocks",
@@ -1695,14 +1703,6 @@
      "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
      "source": "Ars Technica",
      "zh": "Meet the NSA's top secret hidden figures: the Queens of Code"
-    },
-    {
-     "title": "Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard (Daniel Arkin/NBC News)",
-     "link": "https://www.techmeme.com/270101/p8#a270101p8",
-     "pubDate": "Fri, 01 Jan 2027 11:15:46 -0500",
-     "summary": "Daniel Arkin / NBC News : Virginia declares an emergency over &ldquo;escalating cyber threats&rdquo;, the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard &nbsp; &mdash;&nbsp; Virginia is the fifth state this month to declare a state of emergency in direct r",
-     "source": "Techmeme",
-     "zh": "Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard (Daniel Arkin/NBC News)"
     },
     {
      "title": "交通运维进入结果付费时代，但合同还没完全跑通",
@@ -1808,6 +1808,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Deals: the Galaxy Z Fold8 is $300 off, while the Z Fold8 Ultra is $400 off",
+     "link": "https://www.gsmarena.com/deals_the_galaxy_z_fold8_is_300_off_while_the_z_fold8_ultra_is_400_off-news-76120.php",
+     "pubDate": "Fri, 01 Jan 2027 23:02:02 +0100",
+     "summary": "As we wave goodbye to 2026, we are preparing to welcome the first batch of 2027 flagships. Samsung is gearing up to launch the Galaxy S27 series and maybe that is why offers on the S26 models have dried up. However, the Samsung Galaxy Z Fold8 is still holding on to a good discount – the Z foldables ",
+     "source": "GSMArena",
+     "zh": "Deals: the Galaxy Z Fold8 is $300 off, while the Z Fold8 Ultra is $400 off"
+    },
     {
      "title": "Samsung Galaxy Buds On could get two new colors",
      "link": "https://www.gsmarena.com/samsung_galaxy_buds_on_could_get_two_new_colors_for_europe-news-76143.php",
@@ -1927,14 +1935,6 @@
      "summary": "Back in November last year, a new Motorola One smartphone appeared on the Wireless Power Consortium (WPC) website, revealing support for 15W Qi wireless charging. The phone has now received TENAA and CMIIT certifications, which have revealed its battery capacity. According to the TENAA and CMIIT dat",
      "source": "GSMArena",
      "zh": "Motorola One spotted on TENAA CMIIT, battery capacity leaked"
-    },
-    {
-     "title": "Galaxy S27 Ultra and Galaxy S27 Pro dummy units show off Samsung's new design",
-     "link": "https://www.gsmarena.com/galaxy_s27_ultra_and_galaxy_s27_pro_dummy_units_show_off_samsungs_new_design-news-76135.php",
-     "pubDate": "Fri, 01 Jan 2027 11:35:02 +0100",
-     "summary": "Dummy units of the Galaxy S27 Ultra in White and the Galaxy S27 Pro in Black have surfaced in some live images, following the dummy units that leaked earlier. These are non-working mockups, so finishes and small details can still change, but the overall design direction is clear. Both phones are not",
-     "source": "GSMArena",
-     "zh": "Galaxy S27 Ultra and Galaxy S27 Pro dummy units show off Samsung's new design"
     },
     {
      "title": "I tried 3 free Phone Link alternatives that don’t need a Microsoft account",
@@ -2081,6 +2081,46 @@
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "伊朗高级官员：如敌人发动新的侵略 将面临伊朗的反击",
+     "link": "https://finance.eastmoney.com/news/1351,202701023969906362.html",
+     "pubDate": "Sat, 02 Jan 2027 05:39:20 +0800",
+     "summary": "当地时间1月1日晚，伊朗最高国家安全委员会秘书雷扎伊在社交媒体发文表示，敌人应当知晓，若对伊朗发动任何新的侵略，他们将面临来自伊朗武装部队的前所未有的攻击。雷扎伊说，“你们将要为一场史无前例的全球经济危机承担责任”。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "伊朗高级官员：如敌人发动新的侵略 将面临伊朗的反击"
+    },
+    {
+     "title": "消息人士称以色列进入“最高戒备状态” 将跟随美方行动",
+     "link": "https://finance.eastmoney.com/news/1351,202701023969906249.html",
+     "pubDate": "Sat, 02 Jan 2027 05:35:20 +0800",
+     "summary": "当地时间1月1日，据以色列方面消息，随着近期美国对伊朗再次发动军事打击的可能性上升， 以色列目前处于“最高戒备状态”。以色列安全部门消息人士称，如果美方决定动武，以色列将参与相关军事行动。 据称，若美以对伊朗发起军事行动，将不以更迭伊朗政权为目标，而是开展一次“精准且有限的行动”，打击目标可能是伊朗的核设施、基础和能源设施。 目前，美以两国正进行多层级协调，美总统特使威特科夫与美总统特朗普的女婿库什纳预计将于近期访问以色列。 特朗普2026年12月31日表示，目前没有对伊朗采取新一轮军事行动“迫在眉睫”的计划。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "消息人士称以色列进入“最高戒备状态” 将跟随美方行动"
+    },
+    {
+     "title": "哥伦比亚政府军击毙约29名非法武装人员",
+     "link": "https://finance.eastmoney.com/news/1351,202701023969906173.html",
+     "pubDate": "Sat, 02 Jan 2027 05:15:59 +0800",
+     "summary": "哥伦比亚总统德拉埃斯普列亚1月1日说，哥政府军当天凌晨对该国北部瓜希拉省一非法武装组织实施空袭。据初步统计，约29名非法武装人员被击毙。 德拉埃斯普列亚说，哥空军对非法武装组织“内华达山征服者自卫队”实施空袭，此外他下令加强马格达莱纳省和瓜希拉省的安全保障，重点加强加勒比海沿岸公路、旅游线路及主要道路的安保工作。 “内华达山征服者自卫队”主要活跃在该国北部马格达莱纳、塞萨尔和瓜希拉等省，涉嫌从事贩毒、敲诈勒索等犯罪活动，并长期与其他犯罪组织争夺地盘。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "哥伦比亚政府军击毙约29名非法武装人员"
+    },
+    {
+     "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+     "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+     "pubDate": "Fri, 01 Jan 2027 21:01:48 GMT",
+     "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+     "source": "CNBC",
+     "zh": "UK withdraws embassy staff from Iran as Trump weighs major military strikes"
+    },
+    {
+     "title": "玻利维亚一客车坠谷致10人死亡",
+     "link": "https://finance.eastmoney.com/news/1351,202701023969906059.html",
+     "pubDate": "Sat, 02 Jan 2027 04:55:59 +0800",
+     "summary": "拉巴斯消息：据玻利维亚媒体报道，玻利维亚拉巴斯省北部1月1日凌晨发生一起交通事故，一辆小型客车坠入山谷，造成10人死亡、5人受伤。 报道说，事故车辆坠入约250至300米深的山谷，救援人员在现场发现10具遗体，持续降雨和小规模塌方给救援工作带来困难。 目前，有关部门正在开展搜救和遇难者身份确认工作，事故具体原因仍在调查中。 玻利维亚交通事故多发，路况复杂、车况不佳以及司机酒驾、超速行驶等是主要原因。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "玻利维亚一客车坠谷致10人死亡"
+    },
+    {
      "title": "绿色金融增效：从“重规模”向“重质量”转变",
      "link": "https://stock.eastmoney.com/news/11219,202701023969903682.html",
      "pubDate": "Sat, 02 Jan 2027 04:35:37 +0800",
@@ -2105,44 +2145,12 @@
      "zh": "创新药的下半场：从分子到生意"
     },
     {
-     "title": "新疆阿克苏地区沙雅县发生3.2级地震 震源深度16千米",
-     "link": "https://finance.eastmoney.com/news/1355,202701023969905553.html",
-     "pubDate": "Sat, 02 Jan 2027 04:15:23 +0800",
-     "summary": "中国地震台网正式测定：1月2日3时43分在新疆阿克苏地区沙雅县（北纬41.09度，东经83.60度）发生3.2级地震，震源深度16千米。 （文章来源：央视新闻客户端）",
-     "source": "东方财富股票",
-     "zh": "新疆阿克苏地区沙雅县发生3.2级地震 震源深度16千米"
-    },
-    {
      "title": "科技巨头将与美国会对峙最明确信号！候任众议长呼吁暂停先进AI模型开发",
      "link": "https://wallstreetcn.com/articles/3789381",
      "pubDate": "Sat, 02 Jan 2027 04:13:50 +0800",
      "summary": "2027年开年，即将接掌国会的美国民主党人就放出收紧人工智能（AI）领域监管的风声。 据《金融时报》于美东时间1月1日周五刊发的采访，美国众议院候任议长杰弗里斯（Hakeem Jeffries）呼吁AI企业暂停开发先进模型，直至能够将美国民众与人类安全置于首位。这位纽约州民主党人表示：“我们需要放慢这些先进模型的开发，并暂停它们，直到我们能够以美国民众和人类的安全为中心。” 上述媒体认为，杰弗里斯的表态是科技巨头与即将由民主党主导的国会之间对峙的最明确信号。 杰弗里斯同时表示，他正密切关注市场中正在积聚的“AI泡沫”担忧。他警告，不能让普通美国人因部分人只顾自身利益、不顾民众福祉的不负责任行为",
      "source": "华尔街见闻",
      "zh": "科技巨头将与美国会对峙最明确信号！候任众议长呼吁暂停先进AI模型开发"
-    },
-    {
-     "title": "老牌龙头药企转型进阶：从发现分子到兑现价值",
-     "link": "https://finance.eastmoney.com/news/11215,202701023969905674.html",
-     "pubDate": "Sat, 02 Jan 2027 04:13:34 +0800",
-     "summary": "文晏国文卢志坤 2026年，两家中国 创新药 龙头企业 恒瑞医药 （600276.SH，01276.HK）、 石药集团 （01093.HK）交出转型成绩单。 恒瑞医药 第三季度单季净利润同比增长 88.92% ， 石药集团 前三季度基本溢利同比增长 134.5% ——两份亮眼答卷背后，是两笔百亿美元级海外授权。但授权费具有偶发性，2027年靠什么继续增长？ 恒瑞医药 的答案是新产品上市：双艾组合肝癌适应证的FDA目标审评日期定在2027年4月9日，瑞康曲妥珠单抗新适应证、瑞普泊肽有望在2027年获批； 石药集团 的答案是管线拐点：TG103、EGFR ADC（SYS6010）、JMT101等3",
-     "source": "东方财富股票",
-     "zh": "老牌龙头药企转型进阶：从发现分子到兑现价值"
-    },
-    {
-     "title": "AI席卷游戏行业：已成为研发“标配”",
-     "link": "https://finance.eastmoney.com/news/11219,202701023969905714.html",
-     "pubDate": "Sat, 02 Jan 2027 04:10:28 +0800",
-     "summary": "文李哲 “惨绝人寰。”2026年12月12日，游戏科学创始人、《黑神话：悟空》制作人冯骥在实测OpenAI模型GPT-6.3 Astra后发文，感慨AI带来的降维打击。 过去一年，AI技术快速迭代，席卷各行各业。特别是对游戏行业而言，AI工具的应用，不但在快速重构美术、音频、测试、买量、发行等环节，同时大幅压低内容生产门槛。不过，当前多数应用仍停留在辅助生产工具层面，真正意义上的 AI原生游戏尚处在发展初期阶段 。 “全员AI” 《2026中国游戏产业AI发展报告》显示，收入前50的国内游戏企业中 约八成已公开披露AI布局 ，56%组建AI实验室或专项团队，约36%开展自研模型、工具平台或引擎",
-     "source": "东方财富股票",
-     "zh": "AI席卷游戏行业：已成为研发“标配”"
-    },
-    {
-     "title": "褪去规模滤镜 精耕提效成消费领域主线",
-     "link": "https://finance.eastmoney.com/news/11219,202701023969905266.html",
-     "pubDate": "Sat, 02 Jan 2027 04:04:55 +0800",
-     "summary": "文阎娜孙吉正 当前，国内鞋服、茶饮咖啡、食品零售等快消赛道步入存量竞争的关键节点。消费市场告别过去依靠开店扩张、流量营销驱动的增长模式，行业整体增速放缓，存量竞争特征更加明显。一边是头部品牌主动收回渠道权限、优化门店网络、打磨单店盈利模型；另一边是产业并购、跨界授权持续活跃，出海布局更强调供应链适配与本地化运营。 此外，市场经历了一轮优胜劣汰，部分依赖营销造势的网红品牌出清，供应链效率、渠道管控、产品力成为企业穿越周期的核心砝码。可以说，2026年的快消行业，是告别粗放扩张、全面转向价值深耕的调整之年。 “消费行业的调整，本质上是从流量驱动转向价值驱动的深层变革，是市场对过往规模扩张模式的系统",
-     "source": "东方财富股票",
-     "zh": "褪去规模滤镜 精耕提效成消费领域主线"
     },
     {
      "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
@@ -2233,14 +2241,6 @@
      "zh": "Catalyst Watch: Jobs report, CES, and SCOTUS eyes prediction markets"
     },
     {
-     "title": "2027年的第一站 广东人先吃为敬",
-     "link": "http://www.eeo.com.cn/2027/0101/1149487.shtml",
-     "pubDate": "Fri, 01 Jan 2027 23:52:11 +0800",
-     "summary": "2027年的第一天，老城这条街的队伍比闹钟还准时。雪糕配油炸、糖画配钵仔糕，一路吃过去，手上就没停过。假期的第一天，先把胃安排好。",
-     "source": "经济观察网",
-     "zh": "2027年的第一站 广东人先吃为敬"
-    },
-    {
      "title": "Hakeem Jeffries calls for pause of advanced AI models",
      "link": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
      "pubDate": "Fri, 01 Jan 2027 15:45:08 GMT",
@@ -2273,28 +2273,28 @@
      "zh": "Stocks are a cushion, not a spending spree, Fed economist finds"
     },
     {
-     "title": "经济观察报 第1303期",
-     "link": "http://www.eeo.com.cn/2027/0101/1149474.shtml",
-     "pubDate": "Fri, 01 Jan 2027 21:29:16 +0800",
-     "summary": "经济观察报 第1303期",
-     "source": "经济观察网",
-     "zh": "经济观察报 第1303期"
+     "title": "Geely Auto sets full-year sales target of 3.5M vehicles for FY 2027",
+     "link": "https://seekingalpha.com/news/4687949-geely-auto-sets-full-year-sales-target-of-35m-vehicles-for-fy-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 01 Jan 2027 07:31:16 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Geely Auto sets full-year sales target of 3.5M vehicles for FY 2027"
     },
     {
-     "title": "iPhone遭恶意攻击！苹果回应",
-     "link": "http://www.eeo.com.cn/2027/0101/1149464.shtml",
-     "pubDate": "Fri, 01 Jan 2027 21:26:12 +0800",
-     "summary": "据央视财经，近日，网络安全机构ReconX发布公告称，其发现全球超过2000个网站存在针对苹果iPhone手机的恶意代码或可加载相关代码的脚本，其中超过500个网站属于银行、政府、医院和学校等多种公共机构，且调查发现被植入恶意代码的网页数量还在增加。 在运行部分旧版iOS的iPhone上，即便用户不点击广告、不下载任何应用程序，仅打开相关网页，就可能遭受网络攻击。 根据ReconX的调查，此次发现的恶意代码主要与两款...",
-     "source": "经济观察网",
-     "zh": "iPhone遭恶意攻击！苹果回应"
+     "title": "Actor Lesley Manville: ‘I don’t want to tiptoe into a role’",
+     "link": "https://www.ft.com/content/cad27cdd-30f8-4877-898c-bdc356647ca9?syn-25a6b1a6=1",
+     "pubDate": "Fri, 01 Jan 2027 12:30:09 GMT",
+     "summary": "The star of stage and screen on how Mike Leigh transformed her career — and the ‘gut and instinct’ behind her upcoming performance in ‘August: Osage County’",
+     "source": "Financial Times",
+     "zh": "Actor Lesley Manville: ‘I don’t want to tiptoe into a role’"
     },
     {
-     "title": "主持人、演员、观众都是AI！安徽卫视跨年晚会冲上热搜第一，部分画面还出现撞脸",
-     "link": "http://www.eeo.com.cn/2027/0101/1149435.shtml",
-     "pubDate": "Fri, 01 Jan 2027 20:52:22 +0800",
-     "summary": "2026年12月31日晚，各大平台的跨年晚会受到广泛关注，其中，安徽卫视跨年晚会因全程使用AI引发热议。 1月1日，话题“安徽卫视跨年主持人演员观众都是AI”登上微博热搜。 社交平台上，不少网友发布晚会片段：AI主持人报幕、AI演员表演节目，还有AI古人的形象亮相，甚至连观众都是AI生成...",
-     "source": "经济观察网",
-     "zh": "主持人、演员、观众都是AI！安徽卫视跨年晚会冲上热搜第一，部分画面还出现撞脸"
+     "title": "1月1日晚间央视新闻联播要闻集锦",
+     "link": "https://finance.eastmoney.com/news/1345,202701013969879180.html",
+     "pubDate": "Fri, 01 Jan 2027 20:20:26 +0800",
+     "summary": "今日摘要 1、《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神》。 2、习近平向瑞士新任联邦主席致贺电。 3、习近平主席二〇二七年新年贺词引发广大干部群众热烈反响。大家表示，新征程上，要更加紧密地团结在以习近平同志为核心的党中央周围，扎扎实实做好各项工作，奋力将中国式现代化宏伟蓝图变成美好现实。 4、习近平总书记致信祝贺中国国际电视台开播10周年引发热烈反响。 5、各地举行丰富多彩的活动共迎新年。 6、国际人士高度评价习近平主席二〇二七年新年贺词。 内容速览 《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神》 1月1日 出版 的第1期《求是》杂志",
+     "source": "东方财富资讯",
+     "zh": "1月1日晚间央视新闻联播要闻集锦"
     }
    ]
   },

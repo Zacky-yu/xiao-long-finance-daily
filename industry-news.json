@@ -1,5 +1,5 @@
 {
- "generated_at": "2027/1/2 10:04:09",
+ "generated_at": "2027/1/2 10:47:55",
  "recent_days": 7,
  "industries": [
   {
@@ -1353,6 +1353,14 @@
    "total": 5,
    "items": [
     {
+     "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+     "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+     "pubDate": "Sat, 02 Jan 2027 07:22:58 +0530",
+     "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on",
+     "source": "The Hacker News",
+     "zh": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction"
+    },
+    {
      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
      "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
      "pubDate": "Fri, 01 Jan 2027 08:31:39 -0500",
@@ -1399,14 +1407,6 @@
      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query",
      "source": "The Hacker News",
      "zh": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens"
-    },
-    {
-     "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-     "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-     "pubDate": "Fri, 01 Jan 2027 11:17:13 +0530",
-     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vuln",
-     "source": "The Hacker News",
-     "zh": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation"
     },
     {
      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -1561,12 +1561,116 @@
    "total": 18,
    "items": [
     {
-     "title": "中国面板产业，正在重新定义增长",
-     "link": "https://www.huxiu.com/article/4919185.html?f=rss",
-     "pubDate": "Sat, 02 Jan 2027 09:52:47 +0800",
-     "summary": "本文来自微信公众号： 反熵 ，作者：一笑 如果CINNO Research的预测成立，2027年，中国面板企业在全球市场上将同时迎来两个方向相反的变化。 在桌面显示器面板市场，中国大陆厂商的出货量份额预计从71%升至74%，在笔记本电脑面板市场，则有望从58%升至60%。与此同时，中国大陆厂商在全球面板产业的营收份额，或将从51%回落至50%以下。 这份于2026年最后一天发布的研究，还给出了另一组数据。2026年全球面板出货面积预计增长0.3%，营收下降2.5%；2027年出货面积增幅有望扩大至1.5%，营收依然面临0.7%的降幅。 十多年前，中国面板厂每拿下一个百分点的全球市场份额，都意味",
+     "title": "国模算力收紧，先卡了老年大学的脖子",
+     "link": "https://www.huxiu.com/article/4919195.html?f=rss",
+     "pubDate": "Sat, 02 Jan 2027 10:44:21 +0800",
+     "summary": "本文来自微信公众号： 经济观察报 ，作者：田进 步入老年之后，世界的变化持续加速。如果他们不想像移动互联网时代那样，被数字化挤到社会的边缘，就需要尽快掌握这个新工具的用法。 国产模型免费算力收紧后，徐豫鄂感觉自己的老年大学AI（人工智能）班快要办不下去了。 2025年，国产AI大模型有大量免费使用额度，徐豫鄂可以充分利用这些额度，教老人们用AI生成图片、视频。但现在，免费额度越来越少，等待回复的时间也越来越长。一堂课，只能展示两到三个视频。 2025年初，随着DeepSeek等AI大模型爆火，徐豫鄂受聘成为武汉洪山区老年大学首批AI课程教师。 第一个学期，学校唯一的AI班都没能招满学员。随着A",
      "source": "虎嗅",
-     "zh": "中国面板产业，正在重新定义增长"
+     "zh": "国模算力收紧，先卡了老年大学的脖子"
+    },
+    {
+     "title": "演语科技的32亿美元，还只是一个数字",
+     "link": "https://www.huxiu.com/article/4919193.html?f=rss",
+     "pubDate": "Sat, 02 Jan 2027 10:43:45 +0800",
+     "summary": "本文来自微信公众号： 陆玖商业评论 ，作者：明明 演语的机会，在于多个模型并存时，需要一个统一的创作入口。但这个入口目前并不稳固。32亿美元是一轮报道中的估值，它不是收入、利润或用户留存的证明。若要支撑更高的估值，陈冕需要回答一个具体问题：当几家大模型公司的视频生成价格都足够低时，创作者是否仍然愿意为LibTV额外付费？ 12月18日，火山引擎在冬季原动力大会上展示了多项技术。会上，演语科技创始人兼CEO陈冕宣布，其AI视频创作平台LibTV已接入火山引擎的视频生成模型Seedance 2.6。 演语自己不做底层视频大模型，却能在模型厂商的发布会上占据一席之地，这恰好说明它的定位：卖的是创作流",
+     "source": "虎嗅",
+     "zh": "演语科技的32亿美元，还只是一个数字"
+    },
+    {
+     "title": "别急着给程序员判死刑，也别急着说AI 会毁灭人类：LinkedIn 联创复盘AI 这一年",
+     "link": "https://www.huxiu.com/article/4919192.html?f=rss",
+     "pubDate": "Sat, 02 Jan 2027 10:38:34 +0800",
+     "summary": "本文来自微信公众号： InfoQ ，编译：林绮蓓，编辑：蔡芳芳，作者：林绮蓓、蔡芳芳，原文标题：《别急着给程序员判死刑，也别急着说 AI 会毁灭人类：LinkedIn 联创复盘 AI 这一年》 过去一年，硅谷花了大量时间讨论AI将取代哪些人、颠覆哪些行业，甚至会不会终结人类文明。但在预测AI将产生怎样的影响这件事上，即便是最熟悉这项技术的人，也未必比其他人高明多少。 LinkedIn联合创始人Reid Hoffman就有两个落空的期待：他原本以为，大多数企业已经开始采用Agent工作流；他也曾希望，在AI大规模增强网络攻击能力之前，防御技术能够率先成熟。 然而，Coding Agent已经掀起",
+     "source": "虎嗅",
+     "zh": "别急着给程序员判死刑，也别急着说AI 会毁灭人类：LinkedIn 联创复盘AI 这一年"
+    },
+    {
+     "title": "继任天堂后，索尼集团旗下 5 家公司向美国政府提起诉讼，要求返还关税",
+     "link": "https://www.ithome.com/1/050/882.htm",
+     "pubDate": "Sat, 02 Jan 2027 02:36:41 GMT",
+     "summary": "IT之家 1 月 2 日消息，据外媒 kotaku 报道，索尼集团旗下包括索尼互动娱乐（SIE）在内的 5 家公司，于当地时间 2026 年 12 月 28 日向美国政府提起诉讼，要求尽快全额退还此前缴纳的关税，并支付相应利息。 IT之家获悉，这起诉讼源于美国 2025 年 4 月公布的对等关税政策。当时，美国政府对来自各国的进口商品征收 10% 的基础关税，并根据美国贸易逆差等因素，对部分国家地区进一步提高税率。 不过，美国联邦最高法院于 2026 年 2 月裁定政府《国际紧急经济权力法》（IEEPA）实施的相关关税措施已超越总统权限，随后美国政府开始处理已征收税款的退款事宜。截至 2026",
+     "source": "IT之家",
+     "zh": "继任天堂后，索尼集团旗下 5 家公司向美国政府提起诉讼，要求返还关税"
+    },
+    {
+     "title": "1985 年的 40MHz “386 处理器”成功跑起 WinXP，光是装系统就要 12 小时",
+     "link": "https://www.ithome.com/1/050/880.htm",
+     "pubDate": "Sat, 02 Jan 2027 02:33:43 GMT",
+     "summary": "IT之家 1 月 2 日消息，复古 Windows 爱好者 Bob Pony 于去年 12 月 19 日宣布，借助自制开源补丁 WINNT386，自己成功让 Windows XP 专业版 SP3 在 诞生于 1985 年的 386 处理器 上运行。 此次测试借助 老式 PC 硬件模拟器 86Box 完成 ，模拟的是一台搭载 40MHz 386DX 处理器、配备 64MB 内存的电脑。 据介绍，从开始安装 Windows XP 到进入桌面， 整整花了 12 个小时 。令他颇感意外的是，尽管微软从未打算让 XP 支持 386，但打开“系统属性”窗口后，系统 准确识别出了“386 处理器” ，主频也",
+     "source": "IT之家",
+     "zh": "1985 年的 40MHz “386 处理器”成功跑起 WinXP，光是装系统就要 12 小时"
+    },
+    {
+     "title": "比亚迪乘用车 2026 年销量明细曝光：王朝元系列近 80 万辆，方程豹钛 7 超 29 万辆",
+     "link": "https://www.ithome.com/1/050/879.htm",
+     "pubDate": "Sat, 02 Jan 2027 02:29:03 GMT",
+     "summary": "IT之家 1 月 2 日消息，博主 @小迪快报 今日曝光了比亚迪乘用车 2026 年 12 月暨 2026 全年的销量明细，2026 年 12 月乘用车总销 477,129 辆，2026 全年乘用车累销 4,531,885 辆。 IT之家附具体车型销量如下： 王朝 12 月总销 187,840 辆 ，全年累计 1,827,936 辆 夏 ：12 月 1,136 辆，全年累计 15,456 辆 秦 ：12 月 18,752 辆，全年累计 272,778 辆 汉 ：12 月 5,007 辆，全年累计 61,808 辆 唐 ：12 月 23,242 辆，全年累计 147,768 辆 宋 ：12 月 ",
+     "source": "IT之家",
+     "zh": "比亚迪乘用车 2026 年销量明细曝光：王朝元系列近 80 万辆，方程豹钛 7 超 29 万辆"
+    },
+    {
+     "title": "沙特TikTok阿语直播投流CPA飙到22美元，问题出在哪？",
+     "link": "https://www.baijing.cn/question/639827",
+     "pubDate": "Sat, 02 Jan 2027 02:21:03 +0000",
+     "summary": "起量中的语音聊天室在沙特做TikTok直播，用阿拉伯语主播每天播4小时，配合TikTok Ads投流，月预算约1.5万美元。最近CPA从11美元涨到22美元，直播间进人却留不住，平均停留不到40秒，主播话术也调整过、投流素材换过三版，转化仍没起色。卡在不知道是主播阿语表达不够本土、还是投放定向与直播间承接不匹配。这个CPA水平在沙特算正常吗？先调定向还是先换主播？",
+     "source": "白鲸出海",
+     "zh": "沙特TikTok阿语直播投流CPA飙到22美元，问题出在哪？"
+    },
+    {
+     "title": "九州风神 CG570 4F 海景房机箱上架：预装 4 把 ARGB 风扇、兼容 360mm 水冷，459 元",
+     "link": "https://www.ithome.com/1/050/878.htm",
+     "pubDate": "Sat, 02 Jan 2027 02:17:20 GMT",
+     "summary": "IT之家 1 月 2 日消息，九州风神现已在京东上架 CG570 4F 中塔海景房机箱，该产品采用电源侧置设计，使用立体风道，预装 4 把 ARGB 风扇， 定价为 459 元 。 京东 九州风神 CG570 4F 星空全景风道机箱 459 元 直达链接 该机箱尺寸为 430×235×409mm，采用前侧与左侧双面无立柱钢化玻璃结构，侧板支持免工具快拆，便于展示内部硬件并进行装机维护。前面板配备点阵风格的星光闪烁灯板与品牌标识，内置 Addressable RGB LED 照明系统，既可通过主板软件同步调控，也能利用机身底部的实体灯光控制键切换灯效。I/O 面板设置于机箱底部边缘，集成了 2 ",
+     "source": "IT之家",
+     "zh": "九州风神 CG570 4F 海景房机箱上架：预装 4 把 ARGB 风扇、兼容 360mm 水冷，459 元"
+    },
+    {
+     "title": "AI越来越\"全能\"，哈佛耶鲁们决定重做文科",
+     "link": "https://www.huxiu.com/article/4919175.html?f=rss",
+     "pubDate": "Sat, 02 Jan 2027 10:17:00 +0800",
+     "summary": "本文来自微信公众号： AI时代仍不辍思考 ，作者：创业思考碎片 2026年12月15日，耶鲁第24任校长Maurie McInnis发表公开信，宣布成立\"耶鲁教育未来委员会\"，重新审视AI时代本科教育的目的与内容。这位艺术史学者没有先谈算力和就业，而是搬出1828年的《耶鲁报告》：大学教育要同时塑造\"心智的训练\"（discipline of the mind）和\"心智的装备\"（furniture of the mind），并且警告\"一座昂贵的建筑，不应只靠一根柱子支撑\"。麦金尼斯把问题写成：当机器能完成越来越多认知任务，哪些人类能力仍然至关重要，大学又该如何诚实、有效地衡量学生是否真正掌握了它",
+     "source": "虎嗅",
+     "zh": "AI越来越\"全能\"，哈佛耶鲁们决定重做文科"
+    },
+    {
+     "title": "魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起",
+     "link": "https://www.ithome.com/1/050/877.htm",
+     "pubDate": "Sat, 02 Jan 2027 02:13:38 GMT",
+     "summary": "IT之家 1 月 2 日消息，魅族 AI 小方块将于 1 月 6 日 14:30 发布，官方今日进行预热，宣布新品搭载 5000 万像素手机级主摄三星 JN1（IT之家注：1/2.76 英寸）。 此外，这款产品采用 纯平背板，镜头无突起 ，官方宣称“不只拍照，更是 AI 视觉入口”。 据介绍，魅族 AI 小方块的定位是“手机之外的第二随身设备”：正面配备 4 英寸四边等宽小方屏，背面采用 Unibody 一体式设计。 博主 @数码闲聊站 此前（2026 年 12 月 30 日）爆料称，该机采用聚碳酸酯机身，重量 99g，屏幕为 4 英寸 1200*1080p 120Hz OLED，工程版是紫光",
+     "source": "IT之家",
+     "zh": "魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起"
+    },
+    {
+     "title": "韩国“尸皮针” 想进中国，人体数据规模太小拿不了证，也撑不起十四亿人大市场",
+     "link": "https://www.huxiu.com/article/4919189.html?f=rss",
+     "pubDate": "Sat, 02 Jan 2027 10:08:25 +0800",
+     "summary": "本文来自微信公众号： 动脉网 ，作者：黄雨柔 据《首尔经济日报》报道，韩国多家布局ECM（细胞外基质）产品的企业计划针对中国、美国等海外市场调整产品。 具体来看，Hans Biomed正在调整旗下CellREDM的粒径和物理性能；L&C Bio已经开发了标准版、Fine和V系列等不同粒径产品，目前正计划开发保留Re2O作用机制、同时结合高分子等成分的新产品；与此同时，韩国还有更多企业已经开发和销售液状、水凝胶等不同剂型和组织来源的ECM产品。 ECM或许对不少消费者来说还比较陌生，但今年多次引发热议的“尸皮针”，正是这一领域的代表性产品之一。 它指的是L&C Bio旗下的Re2O。该产品于20",
+     "source": "虎嗅",
+     "zh": "韩国“尸皮针” 想进中国，人体数据规模太小拿不了证，也撑不起十四亿人大市场"
+    },
+    {
+     "title": "AI可否写商业策划文案——AI文案的悖论：越顺滑，越无效",
+     "link": "https://www.huxiu.com/article/4919188.html?f=rss",
+     "pubDate": "Sat, 02 Jan 2027 10:07:29 +0800",
+     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业，原文标题：《AI可否写商业策划文案——AI文案的悖论：越顺滑，越无效》 文｜作者：发宏商业（郎发宏）2027年1月2日消费者第一视角一致性营销 一个做品牌的朋友最近跟我聊起一件事。他们公司花了几万块找外包写一套新品详情页，交上来的稿子读起来磕磕巴巴，卖点堆得东一榔头西一棒子，改了三轮还是那股“拼凑感”。他转头把同样的brief扔给AI，十分钟出了五版，句子顺滑、结构完整、语气挑不出毛病。他跟我说了一句挺狠的话：“AI写得比我们花钱请的人好。” 这句话放在三年前，会被当成笑话。放在今天，是很多品牌负责人心里默认的事实。但问题不在这里。问题在于：“",
+     "source": "虎嗅",
+     "zh": "AI可否写商业策划文案——AI文案的悖论：越顺滑，越无效"
+    },
+    {
+     "title": "酷态科 CP25 电能块（单 C 线）发售：55W 功率，2C+1A 设计，20000mAh 售 179 元",
+     "link": "https://www.ithome.com/1/050/876.htm",
+     "pubDate": "Sat, 02 Jan 2027 02:05:41 GMT",
+     "summary": "IT之家 1 月 2 日消息，酷态科旗下 CP25 电能块（单 C 线）岩灰配色现已在京东发售，该产品内置 20000mAh 电芯，提供 55W 功率，采用 2C+1A 设计，定价为 179 元，月白配色后续发售。 京东 酷态科 CP25 电能块（单 C 线） 179 元 直达链接 该产品延续酷态科家族式外观，整体造型圆润，尺寸为 125x72x31.9mm，重量 369g，正面配备数显屏，顶部配备了一根 13 厘米长度 USB-C 55W 自带线、USB-C 55W 接口、USB-A 33W 接口。 IT之家附产品参数：",
+     "source": "IT之家",
+     "zh": "酷态科 CP25 电能块（单 C 线）发售：55W 功率，2C+1A 设计，20000mAh 售 179 元"
+    },
+    {
+     "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+     "link": "https://www.petervijeh.com/projects/iran-strike",
+     "pubDate": "Sat, 02 Jan 2027 01:59:26 +0000",
+     "summary": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 59 # Comments: 21",
+     "source": "Hacker News",
+     "zh": "174 new Polymarket accounts bet 18.6x normal before the Iran strike"
     },
     {
      "title": "Shopee菲律宾COD拒收率涨到18%，3人团队该先改哪一环？",
@@ -1577,84 +1681,12 @@
      "zh": "Shopee菲律宾COD拒收率涨到18%，3人团队该先改哪一环？"
     },
     {
-     "title": "本田在印度越来越卖不动，却越来越离不开印度",
-     "link": "https://www.tmtpost.com/8259805.html",
-     "pubDate": "Sat, 02 Jan 2027 09:52:36 +0800",
-     "summary": "本田在印度的市场份额已经接近历史低点，印度在本田全球制造与研发体系中的重要性，却有可能达到历史新高。",
-     "source": "钛媒体",
-     "zh": "本田在印度越来越卖不动，却越来越离不开印度"
-    },
-    {
-     "title": "马斯克的机器人又刷屏了，但两位工程师的发言里藏着2027年的行业趋势",
-     "link": "https://www.tmtpost.com/8260200.html",
-     "pubDate": "Sat, 02 Jan 2027 09:52:13 +0800",
-     "summary": "2027年，人形机器人行业要卷什么？特斯拉两位工程师的发言，透露了两个重要方向：全身运控与多机协同。",
-     "source": "钛媒体",
-     "zh": "马斯克的机器人又刷屏了，但两位工程师的发言里藏着2027年的行业趋势"
-    },
-    {
-     "title": "古巴的咖啡产业，为什么输给了蔗糖？",
-     "link": "https://www.tmtpost.com/8260224.html",
-     "pubDate": "Sat, 02 Jan 2027 09:51:49 +0800",
-     "summary": "巴西和哥伦比亚，为什么留住了咖啡？",
-     "source": "钛媒体",
-     "zh": "古巴的咖啡产业，为什么输给了蔗糖？"
-    },
-    {
-     "title": "造车六年，富士康交了多少学费？",
-     "link": "https://www.tmtpost.com/8260225.html",
-     "pubDate": "Sat, 02 Jan 2027 09:49:27 +0800",
-     "summary": "照搬手机代工去北美接单，前几年为什么没走通？",
-     "source": "钛媒体",
-     "zh": "造车六年，富士康交了多少学费？"
-    },
-    {
-     "title": "10亿元砸下在华工厂后，三养为什么还卖“临期酱”？",
-     "link": "https://www.tmtpost.com/8260230.html",
-     "pubDate": "Sat, 02 Jan 2027 09:49:01 +0800",
-     "summary": "“火鸡面大王”，复刻不了自己。",
-     "source": "钛媒体",
-     "zh": "10亿元砸下在华工厂后，三养为什么还卖“临期酱”？"
-    },
-    {
-     "title": "死人在认错，伪人开晚会",
-     "link": "https://www.huxiu.com/article/4919184.html?f=rss",
-     "pubDate": "Sat, 02 Jan 2027 09:40:24 +0800",
-     "summary": "本文来自微信公众号： 阑夕 ，作者：→ 昨天连着刷到几件和AI相关的、让人极其不适的事情。 一个是在短视频平台，有人在AI博主的评论区留言，说儿子在和自己大吵一架后，在半夜里自杀身亡了，她很想再见见儿子，还附上了儿子照片。 于是博主满足她的愿望，用AI制作视频「复活」了这孩子，还给他妈妈道歉，说自己那天晚上不该赌气，而在「他」身后，是万家烟火在夜空里绽放⋯⋯ 实在是过于地狱、过于东亚、过于赛博朋克了。 当然这条信息在被转发扩散时有所磨损，传成了母亲用AI复活儿子给自己道歉，这个是不准确的。 被委托的博主，做的是一个专门为网友免费制作「复活」去世亲人视频的号，会在评论区翻牌子，基于被贴出来的逝者",
-     "source": "虎嗅",
-     "zh": "死人在认错，伪人开晚会"
-    },
-    {
      "title": "How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media (Erika Kinetz/Associated Press)",
      "link": "https://www.techmeme.com/270101/p16#a270101p16",
      "pubDate": "Fri, 01 Jan 2027 20:40:01 -0500",
      "summary": "Erika Kinetz / Associated Press : How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media &nbsp; &mdash;&nbsp; Trapped in a scam compound in Cambodia, the man was running out of time.&nbsp; A colleague had",
      "source": "Techmeme",
      "zh": "How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media (Erika Kinetz/Associated Press)"
-    },
-    {
-     "title": "Gemini 4 Neon is in a sustained nerf",
-     "link": "https://www.nerfcheck.com",
-     "pubDate": "Sat, 02 Jan 2027 01:39:18 +0000",
-     "summary": "Article URL: https://www.nerfcheck.com Comments URL: https://news.ycombinator.com/item?id=51155017 Points: 14 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "Gemini 4 Neon is in a sustained nerf"
-    },
-    {
-     "title": "上汽 MG：因关键零部件涨价，全系车型自 2 月起下定将取消无门槛置换补贴政策",
-     "link": "https://www.ithome.com/1/050/870.htm",
-     "pubDate": "Sat, 02 Jan 2027 01:37:45 GMT",
-     "summary": "IT之家 1 月 2 日消息，上汽 MG 今日宣布，MG 品牌全系车型自 2027 年 2 月 1 日起下定， 将取消无门槛置换补贴政策，调整为常规置换补贴政策 。 IT之家从官方公告获悉，本次置换补贴政策调整是受到上游原材料及芯片、内存、电池等关键零部件价格上涨影响，2027 年 1 月 31 日前（含当日）完成定金支付的订单仍可享受无门槛置换补贴政策，消费者可通过 MG 当地授权经销商了解具体置换补贴政策。 MG 品牌关于置换补贴政策调整的公告 受上游原材料及芯片、内存、电池等关键零部件价格上涨影响，为保障品牌的长期健康发展，确保产品及服务持续稳定，经研究并审慎评估，MG 品牌全系车型自 ",
-     "source": "IT之家",
-     "zh": "上汽 MG：因关键零部件涨价，全系车型自 2 月起下定将取消无门槛置换补贴政策"
-    },
-    {
-     "title": "求求各大APP的年终报告，不要再假装懂我",
-     "link": "https://www.huxiu.com/article/4919183.html?f=rss",
-     "pubDate": "Sat, 02 Jan 2027 09:27:18 +0800",
-     "summary": "本文来自微信公众号： 新周刊 ，作者：腾宇，编辑：桃子酱 近年来，晒年度报告成了一种重要的年终仪式。但是，这一年，我打算不分享任何报告。 我要的不多，只想要不被他人盘点甚至是暴力拆解、利用的一年。这一年说到底是我的，怎么过的，我自己心里有数，用不着谁来替我起标题，谁也别来提醒我。 都2027年了，但2026年的年度报告追着我打的情景还历历在目。一过12月中旬，各大App就像约好了一样，排着队往你的脸上堆年度报告。 互联网重度爱好者晒出了各家的年度报告。（图/社交媒体截图） 说起来，晒年度报告依然是一种重要的年终仪式，回顾自己这一年的起落悲喜是有意义的。只不过，如今这个仪式越来越像一场公开处刑。",
-     "source": "虎嗅",
-     "zh": "求求各大APP的年终报告，不要再假装懂我"
     },
     {
      "title": "同一套阿语素材在沙特签收率高、在阿联酋却掉签收，问题出在哪？",
@@ -1665,84 +1697,12 @@
      "zh": "同一套阿语素材在沙特签收率高、在阿联酋却掉签收，问题出在哪？"
     },
     {
-     "title": "继格力、小米之后，美的宣布家用空调提供 10 年免费包修、整机配件人工全免",
-     "link": "https://www.ithome.com/1/050/868.htm",
-     "pubDate": "Sat, 02 Jan 2027 01:23:20 GMT",
-     "summary": "IT之家 1 月 2 日消息，美的官方昨日（1 日）宣布，2027 年 1 月 1 日起，美的空调服务全面升级， 挂机、柜机、一拖二壁挂式家用空调 10 年免费包修 。 整机免费：内外机及管路等所有部件 配件免费：原厂配件 人工免费：上门费、远程费、维修人工费等 2027 年 1 月 1 日起安装 的“美的”品牌挂机、柜机、一拖二壁挂式家用空调即可享受 10 年免费包修，包修期内， 因产品原因出现的故障， 上门费、备件费、人工费、远程费、高空作业费等，全部免收 。 包修期从安装完结之日起算 ，用户可直接查询电子包修卡查看详情。美的特别提醒，空调纸质说明书上仍然可能印着“6 年”，因购买日期在调",
-     "source": "IT之家",
-     "zh": "继格力、小米之后，美的宣布家用空调提供 10 年免费包修、整机配件人工全免"
-    },
-    {
-     "title": "有些公关稿得晚点再看",
-     "link": "https://www.huxiu.com/article/4919182.html?f=rss",
-     "pubDate": "Sat, 02 Jan 2027 09:22:35 +0800",
-     "summary": "本文来自微信公众号： 王智远 ，作者：王智远 我认为，一家企业的产品做得再好，也得有机会让客户知道它好在哪儿。 做To B业务的朋友，对这件事儿应该深有体会。 销售好不容易约上一个客户，见面一聊，人家已经找了三家供应商，方案都快比完了。 这时候销售心里最憋屈的问题是，当初客户列名单时，怎么就没想到我们公司？ 咱们顺着这个问题往下捋。 客户那三家供应商是怎么来的？找同行打听过，跑过行业展会，也可能自己上网搜了不少资料，这些事儿，现在AI也能干。 比如：你是一家公司的采购负责人，想找几家做工业视觉检测的供应商；你把工厂的情况、预算、设备要求跟AI说清楚，让它帮你找几家合适的，顺便把各家的优势比一比",
-     "source": "虎嗅",
-     "zh": "有些公关稿得晚点再看"
-    },
-    {
-     "title": "GOG 喜加一：点击式冒险解谜游戏《Anna's Quest》免费领",
-     "link": "https://www.ithome.com/1/050/867.htm",
-     "pubDate": "Sat, 02 Jan 2027 01:17:20 GMT",
-     "summary": "IT之家 1 月 2 日消息，由 Daedalic Entertainment 开发的点击式冒险解谜游戏《Anna's Quest》现已在 GOG 平台开放免费领取， 玩家可以在北京时间 2027 年 1 月 2 日晚间 10 点前免费领取本作 ，IT之家附领取地址（ https://www.gog.com/en/game/annas_quest ）。 《Anna's Quest》于 2015 年 7 月推出，是一款采用经典童话手绘美术风格的冒险解谜游戏。玩家将扮演拥有念动力的少女安娜，运用超能力、各种道具以及临场应变能力破解谜题，展开一段充满巨龙、女巫、巨魔与黑魔法的奇幻冒险。 冒险过程中，",
-     "source": "IT之家",
-     "zh": "GOG 喜加一：点击式冒险解谜游戏《Anna's Quest》免费领"
-    },
-    {
-     "title": "AI 越强律师越忙，美国私营律所就业人数创近 40 年新高",
-     "link": "https://www.ithome.com/1/050/866.htm",
-     "pubDate": "Sat, 02 Jan 2027 01:15:43 GMT",
-     "summary": "IT之家 1 月 2 日消息，据《华尔街日报》1 月 1 日报道，人们一度以为，人工智能的出现将让传统律师事务所成为历史。过去一年，AI 产品越来越普及，功能也越来越强大，私营律所的就业人数却 不降反升，营收大涨 ，律师的工作时长更是创下历史新高。 法律行业能有如此繁荣的景象，AI 本身也有一份功劳。随着 AI 兴起， 科技企业并购、数据中心融资协议、版权纠纷 等业务纷纷找上了律所。 Wilson Sonsini 律师事务所诉讼律师戴维 · 克雷默形容道：“AI 业务就像一顿自助餐，要多少有多少。” 图源：Pexels 谷歌及 OpenAI 都选择了该律所，为版权侵权、诽谤等纠纷应诉。克雷默为",
-     "source": "IT之家",
-     "zh": "AI 越强律师越忙，美国私营律所就业人数创近 40 年新高"
-    },
-    {
      "title": "2026 in LLMs: The year of tools in a loop",
      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
      "pubDate": "Sat, 02 Jan 2027 01:14:47 +0000",
-     "summary": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 4 # Comments: 1",
+     "summary": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 18 # Comments: 2",
      "source": "Hacker News",
      "zh": "2026 in LLMs: The year of tools in a loop"
-    },
-    {
-     "title": "2027年AI 往哪走？三强分立，OpenAI 迎生死年",
-     "link": "https://www.huxiu.com/article/4919178.html?f=rss",
-     "pubDate": "Sat, 02 Jan 2027 09:13:22 +0800",
-     "summary": "本文来自微信公众号： 深思圈 ，作者：深思圈，原文标题：《开年大预测｜2027 年 AI 往哪走？三强分立，OpenAI 迎生死年》 过去这一年，硅谷和华尔街对AI的判断几乎正好相反。硅谷觉得，外界严重低估了模型进步的速度；华尔街觉得，硅谷严重高估了全世界愿意为AI能力付多少钱。进2027年之前，Foundation Capital合伙人Ashu Garg说，这两边大概率都是对的。 Ashu Garg长期投企业软件和数据基础设施，当过微软总经理，早期押中过Databricks、Anyscale和Turing。年底他发了一篇对2027年AI格局的预测。我把他的判断，和年底流出的企业支出数据、Op",
-     "source": "虎嗅",
-     "zh": "2027年AI 往哪走？三强分立，OpenAI 迎生死年"
-    },
-    {
-     "title": "Arch Linux 发布 2027 年首个 ISO 镜像：内核升至 7.3.11、核心库与桌面环境全面焕新",
-     "link": "https://www.ithome.com/1/050/865.htm",
-     "pubDate": "Sat, 02 Jan 2027 01:13:17 GMT",
-     "summary": "IT之家 1 月 2 日消息，据 linuxiac 报道，Arch Linux 项目现已发布 2027 年首个安装镜像，版本号为 2027.01.01，体积约为 1.2 GB，搭载 Linux 7.3.11 内核，取代去年 12 月版本中的 Linux 7.3.6，用户可通过项目官方网站及全球镜像站下载，IT之家附地址（ https://archlinux.org/releng/releases/2027.01.01/ ）。 值得注意的是，Linux 7.3 已于近日正式确认为 2026 年长期支持（LTS）内核，当前计划维护至 2028 年 10 月。不过，Arch Linux 专用的 li",
-     "source": "IT之家",
-     "zh": "Arch Linux 发布 2027 年首个 ISO 镜像：内核升至 7.3.11、核心库与桌面环境全面焕新"
-    },
-    {
-     "title": "Relay 发布 AI 智能体遥控器 Relay Q：主打按键式语音交互，按住说话松开直接发邮件",
-     "link": "https://www.ithome.com/1/050/864.htm",
-     "pubDate": "Sat, 02 Jan 2027 01:08:13 GMT",
-     "summary": "IT之家 1 月 2 日消息，制造商 Relay &nbsp;宣布推出一款名为 Relay Q 的 AI 智能体遥控器，其主打按键式语音交互，能够将用户的口述内容转换为经过整理、润色的文字，还可以通过语音操作电脑应用，早期支持者套装售价为 150 美元 （IT之家注：现汇率约合 1,002 元人民币） 。 Relay 将 Relay Q 定位为键盘和鼠标之外的“第三种输入设备”，用户按住设备顶部按键即可开始说话，松开后，配套的 Relay 应用便会将语音转换为可直接使用的文本，便于复制到电子邮件、Slack、文档、聊天工具等场景。 与普通语音听写工具相比，Relay Q 还支持复杂语音指令。用",
-     "source": "IT之家",
-     "zh": "Relay 发布 AI 智能体遥控器 Relay Q：主打按键式语音交互，按住说话松开直接发邮件"
-    },
-    {
-     "title": "连韦神都被AI 逼急了，8年心血422页论文紧急交卷，只因有人靠AI 抢跑",
-     "link": "https://www.huxiu.com/article/4919177.html?f=rss",
-     "pubDate": "Sat, 02 Jan 2027 09:07:08 +0800",
-     "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《连韦神都被 AI 逼急了！8 年心血 422 页论文紧急交卷，只因有人靠 AI 抢跑》 连韦神都得提防AI抢在自己前面发论文了。 2026年12月29日，一篇长达422页的数学论文被上传至arXiv，四位作者分别是浙江大学的陈琦、纽约大学的Nader Masmoudi，以及北京大学的韦东奕和章志飞。 图｜arXiv页面截图，🔗https://arxiv.org/abs/2612.46348 论文末尾的AI使用声明，记录了一段颇为戏剧性的研究经历。 为了证明一道数学猜想，四位作者花了近八年时间，积累了超过1000页的研究笔记",
-     "source": "虎嗅",
-     "zh": "连韦神都被AI 逼急了，8年心血422页论文紧急交卷，只因有人靠AI 抢跑"
-    },
-    {
-     "title": "2027开年，马斯克只用对手27%的成本把Grok 5推上牌桌",
-     "link": "https://www.tmtpost.com/8260199.html",
-     "pubDate": "Sat, 02 Jan 2027 09:05:56 +0800",
-     "summary": "这比拿到第一名更接近商业意义上的变化，而这是马斯克一直以来最擅长的事。",
-     "source": "钛媒体",
-     "zh": "2027开年，马斯克只用对手27%的成本把Grok 5推上牌桌"
     },
     {
      "title": "新加坡团队的数据合规问题会拖慢肯尼亚买量吗？",
@@ -1753,12 +1713,12 @@
      "zh": "新加坡团队的数据合规问题会拖慢肯尼亚买量吗？"
     },
     {
-     "title": "OpenAudible Has Been Discontinued",
+     "title": "OpenAudible has been discontinued",
      "link": "https://openaudible.org/",
      "pubDate": "Sat, 02 Jan 2027 00:52:42 +0000",
-     "summary": "Article URL: https://openaudible.org/ Comments URL: https://news.ycombinator.com/item?id=51154626 Points: 19 # Comments: 10",
+     "summary": "Article URL: https://openaudible.org/ Comments URL: https://news.ycombinator.com/item?id=51154626 Points: 32 # Comments: 15",
      "source": "Hacker News",
-     "zh": "OpenAudible Has Been Discontinued"
+     "zh": "OpenAudible has been discontinued"
     },
     {
      "title": "China&apos;s draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)",
@@ -1772,7 +1732,7 @@
      "title": "Outperforming Rust's HashMap with 300 Lines of C",
      "link": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
      "pubDate": "Fri, 01 Jan 2027 23:40:58 +0000",
-     "summary": "Article URL: https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/ Comments URL: https://news.ycombinator.com/item?id=51153896 Points: 31 # Comments: 20",
+     "summary": "Article URL: https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/ Comments URL: https://news.ycombinator.com/item?id=51153896 Points: 35 # Comments: 21",
      "source": "Hacker News",
      "zh": "Outperforming Rust's HashMap with 300 Lines of C"
     },
@@ -1780,7 +1740,7 @@
      "title": "Is there anything left in the dream of cold fusion?",
      "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
      "pubDate": "Fri, 01 Jan 2027 22:25:11 +0000",
-     "summary": "Article URL: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/ Comments URL: https://news.ycombinator.com/item?id=51153027 Points: 63 # Comments: 93",
+     "summary": "Article URL: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/ Comments URL: https://news.ycombinator.com/item?id=51153027 Points: 67 # Comments: 103",
      "source": "Hacker News",
      "zh": "Is there anything left in the dream of cold fusion?"
     },
@@ -1788,7 +1748,7 @@
      "title": "Weirdstuff Warehouse Reopens",
      "link": "https://weirdstuff.com/",
      "pubDate": "Fri, 01 Jan 2027 22:17:40 +0000",
-     "summary": "Article URL: https://weirdstuff.com/ Comments URL: https://news.ycombinator.com/item?id=51152947 Points: 50 # Comments: 10",
+     "summary": "Article URL: https://weirdstuff.com/ Comments URL: https://news.ycombinator.com/item?id=51152947 Points: 51 # Comments: 10",
      "source": "Hacker News",
      "zh": "Weirdstuff Warehouse Reopens"
     },
@@ -1799,6 +1759,46 @@
      "summary": "Todd Bishop / GeekWire : PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding &nbsp; &mdash;&nbsp; Blue Origin's $10 billion funding round was the largest venture capital deal in the world in the",
      "source": "Techmeme",
      "zh": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)"
+    },
+    {
+     "title": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)",
+     "link": "https://www.techmeme.com/270101/p13#a270101p13",
+     "pubDate": "Fri, 01 Jan 2027 15:45:45 -0500",
+     "summary": "Arcee AI : US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens &nbsp; &mdash;&nbsp; To kick off the new year, we're sharing our latest pre-training results and a look at how we've improved our trai",
+     "source": "Techmeme",
+     "zh": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)"
+    },
+    {
+     "title": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids&apos; feeds in New York (The Verge)",
+     "link": "https://www.techmeme.com/270101/p12#a270101p12",
+     "pubDate": "Fri, 01 Jan 2027 14:15:36 -0500",
+     "summary": "The Verge : A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York &nbsp; &mdash;&nbsp; As of today, AI and social media users in many states are living under new rules meant to limit online men",
+     "source": "Techmeme",
+     "zh": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids&apos; feeds in New York (The Verge)"
+    },
+    {
+     "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+     "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+     "pubDate": "Fri, 01 Jan 2027 19:01:50 +0000",
+     "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+     "source": "Ars Technica",
+     "zh": "Exotic quantum vortexes can be modeled with soap bubbles"
+    },
+    {
+     "title": "AI notetaking startup Plaud says an unauthorized actor accessed some customers&apos; recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 (Cheyenne MacDonald/Engadget)",
+     "link": "https://www.techmeme.com/270101/p11#a270101p11",
+     "pubDate": "Fri, 01 Jan 2027 13:01:42 -0500",
+     "summary": "Cheyenne MacDonald / Engadget : AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 &nbsp; &mdash;&nbsp; The AI notetaking company said it is notifying affected customers by email.&nbsp; &mdash",
+     "source": "Techmeme",
+     "zh": "AI notetaking startup Plaud says an unauthorized actor accessed some customers&apos; recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 (Cheyenne MacDonald/Engadget)"
+    },
+    {
+     "title": "Bacterial debris can reset cells' internal clocks",
+     "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+     "pubDate": "Fri, 01 Jan 2027 17:01:02 +0000",
+     "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+     "source": "Ars Technica",
+     "zh": "Bacterial debris can reset cells' internal clocks"
     }
    ]
   },
@@ -2081,52 +2081,132 @@
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
-     "title": "伊朗敦促地区邻国切勿向美以提供任何形式的协助",
-     "link": "https://finance.eastmoney.com/news/1351,202701023969940396.html",
-     "pubDate": "Sat, 02 Jan 2027 09:55:59 +0800",
-     "summary": "伊朗外交部2日发表声明，敦促地区邻国切勿向美以提供任何形式的协助，并阻止美以利用它们的领土或设施对伊朗采取敌对行动。 （文章来源：新华社）",
+     "title": "美军证实对伊朗动用“炸弹之母”",
+     "link": "https://finance.eastmoney.com/news/1351,202701023969945695.html",
+     "pubDate": "Sat, 02 Jan 2027 10:36:49 +0800",
+     "summary": "美军中央司令部1日在社交媒体上说，美军在对伊朗重启军事行动的第一个小时内，向伊朗伊斯兰革命卫队所在的一处岛屿投掷一枚GBU-43炸弹。该炸弹被称为“炸弹之母”。 （文章来源：新华社）",
      "source": "东方财富股票",
-     "zh": "伊朗敦促地区邻国切勿向美以提供任何形式的协助"
+     "zh": "美军证实对伊朗动用“炸弹之母”"
     },
     {
-     "title": "沙特称拦截5枚伊朗弹道导弹",
-     "link": "https://finance.eastmoney.com/news/1351,202701023969940130.html",
-     "pubDate": "Sat, 02 Jan 2027 09:55:18 +0800",
-     "summary": "沙特阿拉伯国防部2日凌晨说，沙特拦截并摧毁5枚伊朗射向沙特海尔季市的弹道导弹。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "沙特称拦截5枚伊朗弹道导弹"
+     "title": "三部门联合印发《网络交易小程序平台合规经营指引》",
+     "link": "https://finance.eastmoney.com/news/1350,202701023969944248.html",
+     "pubDate": "Sat, 02 Jan 2027 10:32:09 +0800",
+     "summary": "记者今天（2日）了解到，市场监管总局、税务总局、国家网信办联合印发 《网络交易小程序平台合规经营指引》 （以下简称《指引》）， 为小程序平台经营者的规范化发展提供了明确的制度框架和行为准则。 《指引》根据《中华人民共和国 电子 商务法》《中华人民共和国消费者权益保护法》《网络交易监督管理办法》《网络交易平台规则监督管理办法》等有关规定，对网络交易小程序平台经营者提出具体合规要求，指导平台建立健全管理制度，落实主体责任，维护网络交易市场秩序。 一是落实小程序平台资质信息审核责任 ，要求小程序平台经营者对进入平台的网络交易小程序经营者真实信息进行审核，并至少每六个月更新核验，对于未依法取得行政许可",
+     "source": "东方财富资讯",
+     "zh": "三部门联合印发《网络交易小程序平台合规经营指引》"
     },
     {
-     "title": "特朗普：对伊朗的袭击远未结束",
-     "link": "https://finance.eastmoney.com/news/1959,202701023969940255.html",
-     "pubDate": "Sat, 02 Jan 2027 09:52:36 +0800",
-     "summary": "据报道，美国总统特朗普表示，对伊朗的袭击远未结束，击败伊朗比达成协议更容易。美军今晚出动B-1轰炸机袭击伊朗；如有需要，B-2轰炸机也已做好出动准备。 （文章来源：财联社）",
+     "title": "艺感科技撤回创业板IPO，原拟募资9.51亿元",
+     "link": "https://finance.eastmoney.com/news/11215,202701023969945574.html",
+     "pubDate": "Sat, 02 Jan 2027 10:31:37 +0800",
+     "summary": "1月1日，据深交所披露的信息，因深圳市艺感科技股份有限公司(简称“艺感科技”)、保荐人 广发证券 撤回发行上市申请 ，深交所决定终止其创业板发行上市审核。 根据过往时间线来看，艺感科技于2025年5月27日完成股改，同年11月10日向深圳证监局提交上市辅导备案，2026年4月完成辅导验收，2026年5月15日申报获深交所受理，2026年5月29日即收到首轮问询函，2026年8月20日艺感科技披露了首轮问询回复，此后更新招股说明书申报稿。2026年9月30日，因申请文件中财务资料超过有效期，公司审核状态由已问询转为中止。此后公司始终未补交2026年中报恢复审核，最终选择撤单。 艺感科技原计划募资",
      "source": "东方财富股票",
-     "zh": "特朗普：对伊朗的袭击远未结束"
+     "zh": "艺感科技撤回创业板IPO，原拟募资9.51亿元"
     },
     {
-     "title": "美国候任众议长呼吁暂停先进AI模型开发 五大科技巨头下月将罕见同时出席众议院听证会",
-     "link": "https://finance.eastmoney.com/news/1354,202701023969939457.html",
-     "pubDate": "Sat, 02 Jan 2027 09:51:00 +0800",
-     "summary": "据英国《金融时报》2日报道，即将出任众议院议长的众议院民主党领袖哈基姆杰弗里斯，呼吁暂停先进 人工智能 模型研发。 哈基姆杰弗里斯表示：“我们应当放缓并暂停这类先进模型的研发，直至将美国民众与全人类的安全摆在首要位置。”他同时称，正在密切关注市场上不断发酵的“ 人工智能 泡沫”担忧。 报道称，哈基姆杰弗里斯希望将新一届民主党的监管思路，和近年来不受约束的 人工智能 发展模式加以区分。他说，放任发展已经造成“多次模型失控事件”。 据报道， Anthropic 、OpenAI、Alphabet、Meta、 SpaceX 五家科技和人工智能公司的负责人，将于2月9日出席美国众议院能源和商业委员会听证",
+     "title": "央企运营商下单，开普云子公司签4.18亿元算力大单，金额接近2025年全年营收",
+     "link": "https://finance.eastmoney.com/news/11134,202701023969944852.html",
+     "pubDate": "Sat, 02 Jan 2027 10:30:50 +0800",
+     "summary": "1月1日， 开普云 （SH688228）公告，公司全资子公司北京 开普云 信息科技有限公司（乙方）近日与某央企运营商（甲方）签订两份《高性能算力一体机采购协议》，合同约定甲方向 开普云 采购算力服务器和智能推理上下文缓存管理系统软件（以下简称“高性能算力一体机”）。合计合同总价为 4.18亿元 。 合同主要条款显示，甲方向乙方采购高性能算力一体机，涉及两份合同，两份合同价款分别为1.57亿元和2.61亿元，最终金额以双方验收通过的设备数量计算。合同经双方盖章后生效，设备验收合格后由子公司安排运输至客户指定地点；客户完成到货验收后，北京开普云在合同项下的义务即履行完毕。客户应按合同约定支付验收合",
      "source": "东方财富股票",
-     "zh": "美国候任众议长呼吁暂停先进AI模型开发 五大科技巨头下月将罕见同时出席众议院听证会"
+     "zh": "央企运营商下单，开普云子公司签4.18亿元算力大单，金额接近2025年全年营收"
     },
     {
-     "title": "阿联酋防空系统再次监测到针对该国的导弹威胁",
-     "link": "https://finance.eastmoney.com/news/11790,202701023969939654.html",
-     "pubDate": "Sat, 02 Jan 2027 09:50:01 +0800",
-     "summary": "阿联酋防空系统当地时间1月2日凌晨再次监测到针对该国的导弹威胁。 （文章来源：财联社）",
+     "title": "美以袭击已造成阿巴斯港4名平民遇难",
+     "link": "https://finance.eastmoney.com/news/1351,202701023969943538.html",
+     "pubDate": "Sat, 02 Jan 2027 10:30:24 +0800",
+     "summary": "伊朗媒体2日报道称，美以袭击该国阿巴斯港一处居民区，已造成4名平民遇难。 （文章来源：新华社）",
      "source": "东方财富股票",
-     "zh": "阿联酋防空系统再次监测到针对该国的导弹威胁"
+     "zh": "美以袭击已造成阿巴斯港4名平民遇难"
     },
     {
-     "title": "总投资6.89亿元，海口空港综保区扩区建设项目开工",
-     "link": "https://finance.eastmoney.com/news/1348,202701023969939987.html",
-     "pubDate": "Sat, 02 Jan 2027 09:50:00 +0800",
-     "summary": "据海口日报，1月1日上午，海口空港 综合 保税区扩区建设项目开工仪式在海口空港 综合 保税区举行。该项目总投资6.89亿元，计划于2027年12月建成投用，将有效提升海口空港综保区产业承载能力。 （文章来源：人民财讯）",
+     "title": "特朗普称火力是史诗怒火2倍",
+     "link": "https://finance.eastmoney.com/news/1356,202701023969943323.html",
+     "pubDate": "Sat, 02 Jan 2027 10:27:23 +0800",
+     "summary": "美国总统特朗普证实，美军此次军事行动使用了“战斧”巡航导弹和B-1轰炸机，主要针对伊朗的进攻性军事能力，并称B-2隐形轰炸机也已做好准备。特朗普还称，美方很可能在此次军事行动结束前打击伊朗纳坦兹附近的镐山地下核设施。此外，特朗普再次警告，如果伊朗袭击海湾地区的能源设施，美国将对伊朗能源设施实施报复性打击。（CCTV国际时讯） （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "总投资6.89亿元，海口空港综保区扩区建设项目开工"
+     "zh": "特朗普称火力是史诗怒火2倍"
+    },
+    {
+     "title": "隐瞒两项重大事项“按下不报”，豪尔赛及4名责任人被罚290万元，公司已持续两年亏损",
+     "link": "https://finance.eastmoney.com/news/11215,202701023969944718.html",
+     "pubDate": "Sat, 02 Jan 2027 10:26:26 +0800",
+     "summary": "2026年12月31日晚间， 豪尔赛 （002963）公告称，公司近日收到北京证监局《行政处罚决定书》，因未按规定及时披露“公司涉嫌犯罪被立案调查”和“控股股东、实控人戴宝林被采取强制措施”两项重大事项，公司及4名责任人 合计被罚290万元 。 根据《行政处罚决定书》， 2025年6月19日， 豪尔赛 控股股东、实际控制人戴宝林涉嫌犯罪被依法采取强制措施， 豪尔赛 于当日知悉该事项，但戴宝林指使豪尔赛暂不披露该事项。此外，豪尔赛不晚于2025年7月25日知悉公司因涉嫌犯罪被依法立案调查。 根据《证券法》第七十八条第一款、第八十条第一款及第二款第十一项的规定，豪尔赛涉嫌犯罪被依法立案调查及其控股",
+     "source": "东方财富股票",
+     "zh": "隐瞒两项重大事项“按下不报”，豪尔赛及4名责任人被罚290万元，公司已持续两年亏损"
+    },
+    {
+     "title": "始祖鸟羊年限定冲锋衣多店售罄：原价8200元被炒至1万6，年消费6000元才能抢",
+     "link": "http://www.eeo.com.cn/2027/0102/1149648.shtml",
+     "pubDate": "Sat, 02 Jan 2027 10:26:16 +0800",
+     "summary": "蓝鲸新闻1月2日讯（记者 陆鹏鹏 ）新年第一天，始祖鸟生肖限定冲锋衣便遭到抢购。 1月1日，始祖鸟羊年限定冲锋衣正式发售，单件售价8200元。今年，始祖鸟将生肖限定款重新定在了旗下旗舰产品Alpha SV上，衣身内外藏有三只山羊图案，寓意“三羊开泰”。 不过，想要...",
+     "source": "经济观察网",
+     "zh": "始祖鸟羊年限定冲锋衣多店售罄：原价8200元被炒至1万6，年消费6000元才能抢"
+    },
+    {
+     "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+     "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+     "pubDate": "Sat, 02 Jan 2027 02:26:00 GMT",
+     "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+     "source": "MarketWatch",
+     "zh": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran"
+    },
+    {
+     "title": "黑天鹅突袭！比特币、多只个股暗盘直线跳水",
+     "link": "https://finance.eastmoney.com/news/1345,202701023969943285.html",
+     "pubDate": "Sat, 02 Jan 2027 10:22:54 +0800",
+     "summary": "没想到新年的第二天，特朗普就搞出了一个黑天鹅事件。 1月2日，比特币、多只个股暗盘直线跳水。 消息面上，美国和以色列对伊朗各地发动新一轮空袭，让这场已持续近一年、曾使该地区陷入动荡却未能迫使德黑兰政府屈服的冲突再度燃起。 伊朗官方媒体报道称，德黑兰、伊斯法罕和马什哈德等全国多地传出爆炸声。努尔新闻社则报道称，伊朗已对美国在该地区的军事基地实施报复。以色列表示，监测到伊朗向其多个城市发射导弹，耶路撒冷和特拉维夫均传出爆炸声。阿联酋城市迪拜也响起爆炸声。 特朗普发文称，美国对伊朗发动了“导弹、空中和 无人机 袭击，其规模在现代军事史上极为罕见”。他将行动归因于伊朗所谓“日益肆无忌惮的行为”，包括企",
+     "source": "东方财富资讯",
+     "zh": "黑天鹅突袭！比特币、多只个股暗盘直线跳水"
+    },
+    {
+     "title": "Trump and Eisenkot signal prolonged conflict as Iran retaliates",
+     "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
+     "pubDate": "Sat, 02 Jan 2027 02:14:41 GMT",
+     "summary": "US president accuses Tehran of planning ‘assassination campaign’ against top officials",
+     "source": "Financial Times",
+     "zh": "Trump and Eisenkot signal prolonged conflict as Iran retaliates"
+    },
+    {
+     "title": "美媒称以色列正在评估伊朗最高领袖是否在袭击死亡",
+     "link": "https://finance.eastmoney.com/news/1351,202701023969942447.html",
+     "pubDate": "Sat, 02 Jan 2027 10:13:15 +0800",
+     "summary": "美国《纽约时报》援引两名国防官员的话报道说，以色列正在评估伊朗最高领袖穆杰塔巴·哈梅内伊是否在美以首轮打击中死亡。 东财图解·加点干货 （文章来源：新华社）",
+     "source": "东方财富资讯",
+     "zh": "美媒称以色列正在评估伊朗最高领袖是否在袭击死亡"
+    },
+    {
+     "title": "伊朗前最高国家安全委员会秘书赛义德·贾利利在美以空袭中死亡",
+     "link": "https://finance.eastmoney.com/news/1345,202701023969941013.html",
+     "pubDate": "Sat, 02 Jan 2027 10:05:13 +0800",
+     "summary": "△伊朗前最高国家安全委员会秘书赛义德·贾利利（资料图） 当地时间2日凌晨，伊朗塔司尼姆通讯社报道称，伊朗前最高国家安全委员会秘书赛义德·贾利利在稍早前的美以对伊朗的空袭中死亡。 赛义德·贾利利曾于2007年至2013年期间担任伊朗最高国家安全委员会秘书。曾任伊朗核问题谈判代表、伊朗外交部副部长等职务。 伊朗官方目前未证实此消息。 （文章来源：央视新闻客户端）",
+     "source": "东方财富资讯",
+     "zh": "伊朗前最高国家安全委员会秘书赛义德·贾利利在美以空袭中死亡"
+    },
+    {
+     "title": "被曝打包上传用户隐私数据 OpenAI回应：系程序错误 已存储但未使用 正分批删除",
+     "link": "https://finance.eastmoney.com/news/1345,202701023969940964.html",
+     "pubDate": "Sat, 02 Jan 2027 10:03:06 +0800",
+     "summary": "只发了一句“hi”，电脑上尚未提交的代码改动就被上传到了OpenAI的服务器。 1月1日，针对安全研究机构Mooth在测试ChatGPT桌面端时发现的这一情况，OpenAI Codex负责人蒂博·索蒂奥（Thibault Sottiaux，网名Tibo）回应称，2026年6月的一次更新引入了一个程序错误，导致即便用户关闭了数据分析功能，Codex仍会在一轮对话结束后向OpenAI的服务器发送本地代码改动。 Tibo称，服务器存储了这些数据，但没有使用。他起初表示，误收的数据将于当天删完。当天晚间，他更新进展称，团队已开始分批删除数据，按目前的速度预计需要约5天，正在想办法加快进度。 Tibo回",
+     "source": "东方财富资讯",
+     "zh": "被曝打包上传用户隐私数据 OpenAI回应：系程序错误 已存储但未使用 正分批删除"
+    },
+    {
+     "title": "利空突袭！英伟达、英特尔、SK海力士、闪迪直线跳水！美军使用GBU-43炸弹 伊朗果断回击",
+     "link": "https://stock.eastmoney.com/news/11228,202701023969941351.html",
+     "pubDate": "Sat, 02 Jan 2027 10:01:00 +0800",
+     "summary": "美伊局势突变！ 北京时间1月2日上午，受美国对伊朗发动袭击的影响，全球市场避险情绪升温， AI硬件股在暗盘市场全线跳水 。截至发稿， 英伟达 、 英特尔 、 SK海力士 、 闪迪 跌超2%， 美光科技 跌近2%， 迈威尔科技 跌1.89%， 康宁 、 超威半导体 跌超1.50%。 市场分析人士指出，美伊冲突升级或推升氦气断供风险、抬高能源成本，直接压制AI硬件股盈利预期；通胀—利率—折现率链条同步抬升，令科技股估值承压，形成盈利与估值双重“打击”。 美伊局势最新消息方面，据新华社援引美国媒体1日援引美军官员的话报道，美军在对伊朗军事行动中使用了被称为“炸弹之母”的 GBU-43炸弹 ，这是美军",
+     "source": "东方财富资讯",
+     "zh": "利空突袭！英伟达、英特尔、SK海力士、闪迪直线跳水！美军使用GBU-43炸弹 伊朗果断回击"
+    },
+    {
+     "title": "美军正在为可能再袭古巴做准备，施压古巴同意“一系列全面要求”",
+     "link": "https://wallstreetcn.com/articles/3789386",
+     "pubDate": "Sat, 02 Jan 2027 09:55:43 +0800",
+     "summary": "美军正调动军事装备，为对古巴第二轮打击做准备。 据新华社1月1日援引《华尔街日报》报道，美国官员透露，美军正调动进攻性军事装备，为总统特朗普一旦下令对古巴发动第二轮打击做准备。自2026年12月28日空袭古巴以来，特朗普政府已向哈瓦那提出“一系列全面要求”。 部分美方官员称，特朗普尚未就是否再次动武作出最终决定，仍希望为外交留出空间。新年前夜在海湖庄园受访时，他拒绝透露是否计划再袭古巴，且不排除派遣地面部队，称“所有选项都在桌面上”。 白宫试图借空袭迫使古巴领导层在政治经济改革及对外安全合作上让步，以加速正式谈判，但迄今受挫。古巴在遇袭后态度强硬，公开拒绝在武力威胁下谈判。 华盛顿内部对动武依",
+     "source": "华尔街见闻",
+     "zh": "美军正在为可能再袭古巴做准备，施压古巴同意“一系列全面要求”"
     },
     {
      "title": "Trump says the U.S. has launched airstrikes against Iran",
@@ -2137,60 +2217,12 @@
      "zh": "Trump says the U.S. has launched airstrikes against Iran"
     },
     {
-     "title": "特朗普宣称打击伊朗“十分成功” 将于美东时间2日早上9时召开新闻发布会 美媒：他新年前夜决定打击",
-     "link": "https://finance.eastmoney.com/news/1345,202701023969938536.html",
-     "pubDate": "Sat, 02 Jan 2027 09:45:24 +0800",
-     "summary": "美国总统特朗普1日在社交媒体上宣称，将于美国东部时间2日早上9时就对伊朗“十分成功的”打击召开新闻发布会。 据美国有线电视新闻网报道，三名知情人士称，美国总统特朗普当地时间2026年12月31日晚已决定重启对伊朗大规模军事打击，并于2027年1月1日向军方下达了最终指令。 值得注意的是，特朗普12月31日当晚在佛罗里达州海湖庄园参加跨年派对时还对媒体说：“如果我准备采取行动，我是不会提前告诉你们的……目前没有什么迫在眉睫的行动……” 报道还提到，特朗普12月30日晚在佛罗里达州会见多位国家安全高级顾问，并在1月1日袭击开始前几个小时再次会见了他的团队。 以媒：特朗普与埃森科特去年就商定打击伊朗",
-     "source": "东方财富资讯",
-     "zh": "特朗普宣称打击伊朗“十分成功” 将于美东时间2日早上9时召开新闻发布会 美媒：他新年前夜决定打击"
-    },
-    {
-     "title": "国产芯片大单来了！中国移动拟采购1.1万张阿里平头哥加速卡",
-     "link": "https://finance.eastmoney.com/news/1345,202701023969933216.html",
-     "pubDate": "Sat, 02 Jan 2027 09:26:34 +0800",
-     "summary": "阿里旗下平头哥，将迎大单！ 近期， 中国移动 发布2027年至2028年 人工智能 服务器（类CUDA生态）集中采购项目资格预审公告，拟采购1375台搭载平头哥PPU 1.5加速卡的 人工智能 服务器，对应加速卡总规模合计为1.1万张。 此次 中国移动 单独针对平头哥芯片开展集中采购，每台服务器均配置8张加速卡，其中：搭载144GB显存版本PPU 1.5加速卡的服务器375台（3000卡）；搭载96GB显存版本PPU 1.5加速卡的服务器1000台（8000卡）。 公告显示，此次采购资金由 中国移动 自筹，资金已落实。投标人必须提供所投标包全部典配产品，资格预审申请截止时间为2027年1月11",
-     "source": "东方财富资讯",
-     "zh": "国产芯片大单来了！中国移动拟采购1.1万张阿里平头哥加速卡"
-    },
-    {
-     "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-     "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-     "pubDate": "Sat, 02 Jan 2027 01:16:00 GMT",
-     "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
-     "source": "MarketWatch",
-     "zh": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran"
-    },
-    {
      "title": "暗示的可怕力量，有些话绝对不要对孩子说",
      "link": "http://www.eeo.com.cn/2027/0102/1147568.shtml",
      "pubDate": "Sat, 02 Jan 2027 09:00:01 +0800",
      "summary": "如果孩子在学习过程中总是遭遇挫折，又得不到及时的鼓励和支持，就会觉得自己无法胜任学习任务，从而产生消极情绪。",
      "source": "经济观察网",
      "zh": "暗示的可怕力量，有些话绝对不要对孩子说"
-    },
-    {
-     "title": "美媒称伊朗最高领袖位于马什哈德的地堡遭袭",
-     "link": "https://finance.eastmoney.com/news/1351,202701023969930163.html",
-     "pubDate": "Sat, 02 Jan 2027 08:37:03 +0800",
-     "summary": "美国《纽约时报》1月1日报道称，伊朗最高领袖穆杰塔巴位于马什哈德的地堡遭到打击。伊斯兰革命卫队总司令瓦希迪当时与穆杰塔巴在一起。 东财图解·加点干货 （文章来源：新华社）",
-     "source": "东方财富资讯",
-     "zh": "美媒称伊朗最高领袖位于马什哈德的地堡遭袭"
-    },
-    {
-     "title": "美以伊局势一文速览：美以重启对伊朗大规模空袭 美军出动B-1远程轰炸机 袭击将持续3至7天 伊朗展开毁灭性且果断的回击",
-     "link": "https://finance.eastmoney.com/news/1345,202701023969929292.html",
-     "pubDate": "Sat, 02 Jan 2027 08:31:43 +0800",
-     "summary": "当地时间2日凌晨，伊朗多地传出爆炸声。随后，美国总统特朗普、以色列国防军发言人先后证实，美以军队对伊朗发起联合军事打击。 特朗普证实对伊朗发动新一轮军事打击 美国总统特朗普声明称，美国动用导弹、航空力量和 无人机 ，对伊朗发动了袭击，其规模在现代军事史上实属罕见。 以美打击行动首轮目标为伊军事资产 以色列国防军发言人办公室2日凌晨证实，以国防军与美军针对伊朗境内目标发起联合军事打击。 声明称，以美已重启对伊朗的打击行动，首轮目标是伊朗境内的军事资产，包括军事指挥官、导弹发射阵地以及位于伊朗中部和西部的防空系统。 知情人士称美以袭击将持续3至7天 B-1远程轰炸机等数十架美军机参与空袭 美国有线",
-     "source": "东方财富资讯",
-     "zh": "美以伊局势一文速览：美以重启对伊朗大规模空袭 美军出动B-1远程轰炸机 袭击将持续3至7天 伊朗展开毁灭性且果断的回击"
-    },
-    {
-     "title": "美众议员说将提交针对特朗普的弹劾条款",
-     "link": "https://finance.eastmoney.com/news/1345,202701023969927770.html",
-     "pubDate": "Sat, 02 Jan 2027 08:30:16 +0800",
-     "summary": "美国众议员康纳1日在社交媒体发文说，正与众议员安杰拉·冈萨雷斯-托雷斯合作，后者将于1月3日提交针对美国总统特朗普的弹劾条款。 （文章来源：新华社）",
-     "source": "东方财富资讯",
-     "zh": "美众议员说将提交针对特朗普的弹劾条款"
     },
     {
      "title": "国际油价暗盘大涨，比特币跳水跌4%",
@@ -2209,12 +2241,28 @@
      "zh": "U.S., Israel launch joint strikes on Iran"
     },
     {
+     "title": "华尔街见闻早餐FM-Radio | 2027年1月2日",
+     "link": "https://wallstreetcn.com/articles/3789378",
+     "pubDate": "Sat, 02 Jan 2027 07:23:53 +0800",
+     "summary": "华见早安之声 市场概述 元旦假期，全球主要市场休市。1月1日，美股、美债市场休市，纽交所和纳斯达克将于1月4日恢复常规交易；欧洲、日本、韩国主要股市同日休市，A股、港股亦因元旦假期休市。 要闻精选 中国 中国商务部 ： 坚决反对美国《2026年网联汽车安全法案》成法 ， 中方将适时公布反制措施 。 一针降价百万， “抗癌针”医保支付新标准 落地 实施。 广州中院 裁定： 恒大地产集团破产 。 碧桂园 宣布 暂停偿付部分境外债务本息 。 2026年国内 造车新势力 交付成绩单： 零跑 超100万辆摘销冠 ，鸿蒙智行超47万辆，小鹏超45万辆，小米超43万辆，理想超40万辆。 李斌2027新年全员",
+     "source": "华尔街见闻",
+     "zh": "华尔街见闻早餐FM-Radio | 2027年1月2日"
+    },
+    {
      "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
      "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
      "pubDate": "Fri, 01 Jan 2027 23:14:46 GMT",
      "summary": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
      "source": "Financial Times",
      "zh": "US and Israel launch new strikes on Iran as Middle East war reignites"
+    },
+    {
+     "title": "美以发动新一轮空袭，预计将持续数天，伊朗最高领袖地堡和镐山核设施遭打击",
+     "link": "https://wallstreetcn.com/articles/3789384",
+     "pubDate": "Sat, 02 Jan 2027 06:56:32 +0800",
+     "summary": "当地时间1月2日凌晨，美国和以色列对伊朗发动新一轮空袭。 据央视新闻报道，美国官员表示，数十架美军军机参与了此次对伊朗的军事行动，这基本上是“史诗之怒”行动的重启。美国在这次行动中出动了多架B-1轰炸机，机上携带了极重的载荷。美国有线电视新闻网（CNN）报道称， 美国和以色列此次对伊朗发动的联合军事行动预计将持续数日。 据新华社报道，伊朗最高领袖穆杰塔巴位于马什哈德的地堡遭到打击。伊斯兰革命卫队总司令瓦希迪当时与穆杰塔巴在一起。 据伊朗媒体2日凌晨报道，该国多处重要桥梁在美以袭击中被毁，西北部主要高速公路被切断。 伊朗方面已展开反击，央视报道，当地时间1月2日，伊朗国家电视台称伊朗武装部队已向",
+     "source": "华尔街见闻",
+     "zh": "美以发动新一轮空袭，预计将持续数天，伊朗最高领袖地堡和镐山核设施遭打击"
     },
     {
      "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
@@ -2225,76 +2273,28 @@
      "zh": "My husband has two kids. Should they get a share of his $650,000 401(k)?"
     },
     {
+     "title": "科技巨头将与美国会对峙最明确信号！民主党候任众议长呼吁暂停先进AI模型开发",
+     "link": "https://wallstreetcn.com/articles/3789381",
+     "pubDate": "Sat, 02 Jan 2027 04:13:50 +0800",
+     "summary": "2027年开年，即将接掌国会的美国民主党人就放出收紧人工智能（AI）领域监管的风声。 据《金融时报》于美东时间1月1日周五刊发的采访，美国众议院候任议长杰弗里斯（Hakeem Jeffries）呼吁AI企业暂停开发先进模型，直至能够将美国民众与人类安全置于首位。这位纽约州民主党人表示：“我们需要放慢这些先进模型的开发，并暂停它们，直到我们能够以美国民众和人类的安全为中心。” 上述媒体认为，杰弗里斯的表态是科技巨头与即将由民主党主导的国会之间对峙的最明确信号。 杰弗里斯同时表示，他正密切关注市场中正在积聚的“AI泡沫”担忧。他警告，不能让普通美国人因部分人只顾自身利益、不顾民众福祉的不负责任行为",
+     "source": "华尔街见闻",
+     "zh": "科技巨头将与美国会对峙最明确信号！民主党候任众议长呼吁暂停先进AI模型开发"
+    },
+    {
+     "title": "Meta租用谷歌TPU，替掉了多少英伟达订单？",
+     "link": "https://wallstreetcn.com/articles/3789380",
+     "pubDate": "Sat, 02 Jan 2027 02:11:54 +0800",
+     "summary": "Meta大举租用谷歌AI芯片，正在给英伟达的AI芯片霸权带来新的竞争压力。但这是否意味着英伟达已经丢失了Meta的订单？ 目前公开信息尚不足以得出这一结论。Meta已同意租用谷歌与黑石支持的合资企业Crux AI 2027年大部分TPU算力，另有与谷歌云的算力租赁安排正在推进。相关交易规模可能达到数百亿美元，显示Meta正加快AI算力供应多元化。 但关键问题在于：这些新增TPU算力究竟用于训练下一代大模型，还是承担现有模型的推理任务？更重要的是，Meta是否因此取消或推迟了原本计划采购的英伟达GPU？ 目前能够确认的是，Meta已经在生产环境中使用谷歌TPU执行推理任务，同时仍在推进与英伟达覆",
+     "source": "华尔街见闻",
+     "zh": "Meta租用谷歌TPU，替掉了多少英伟达订单？"
+    },
+    {
      "title": "‘Get ready for Monday’ as data point to New Year’s swings - Jim Bianco",
      "link": "https://seekingalpha.com/news/4687873-get-ready-for-monday-as-data-point-to-new-year-s-swings-jim-bianco?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 01 Jan 2027 13:10:25 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "‘Get ready for Monday’ as data point to New Year’s swings - Jim Bianco"
-    },
-    {
-     "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-     "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-     "pubDate": "Fri, 01 Jan 2027 18:04:00 GMT",
-     "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
-     "source": "MarketWatch",
-     "zh": "6 stocks that look attractive because they are beaten down by tax-loss selling"
-    },
-    {
-     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-     "pubDate": "Fri, 01 Jan 2027 18:00:00 GMT",
-     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-     "source": "MarketWatch",
-     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
-    },
-    {
-     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-     "pubDate": "Fri, 01 Jan 2027 17:45:00 GMT",
-     "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-     "source": "MarketWatch",
-     "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
-    },
-    {
-     "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York&apos;s RAISE Act, which goes into effect Jan. 1",
-     "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-     "pubDate": "Fri, 01 Jan 2027 17:22:10 GMT",
-     "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
-     "source": "CNBC",
-     "zh": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York&apos;s RAISE Act, which goes into effect Jan. 1"
-    },
-    {
-     "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
-     "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-     "pubDate": "Fri, 01 Jan 2027 17:22:00 GMT",
-     "summary": "“This is a luxury problem, I know.”",
-     "source": "MarketWatch",
-     "zh": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?"
-    },
-    {
-     "title": "Catalyst Watch: Jobs report, CES, and SCOTUS eyes prediction markets",
-     "link": "https://seekingalpha.com/news/4687624-catalyst-watch-jobs-report-ces-and-scotus-eyes-prediction-markets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 01 Jan 2027 12:00:36 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Catalyst Watch: Jobs report, CES, and SCOTUS eyes prediction markets"
-    },
-    {
-     "title": "2027年的第一站 广东人先吃为敬",
-     "link": "http://www.eeo.com.cn/2027/0101/1149487.shtml",
-     "pubDate": "Fri, 01 Jan 2027 23:52:11 +0800",
-     "summary": "2027年的第一天，老城这条街的队伍比闹钟还准时。雪糕配油炸、糖画配钵仔糕，一路吃过去，手上就没停过。假期的第一天，先把胃安排好。",
-     "source": "经济观察网",
-     "zh": "2027年的第一站 广东人先吃为敬"
-    },
-    {
-     "title": "Hakeem Jeffries calls for pause of advanced AI models",
-     "link": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
-     "pubDate": "Fri, 01 Jan 2027 15:45:08 GMT",
-     "summary": "Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
-     "source": "Financial Times",
-     "zh": "Hakeem Jeffries calls for pause of advanced AI models"
     }
    ]
   },
